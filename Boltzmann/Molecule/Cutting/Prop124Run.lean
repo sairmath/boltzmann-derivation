@@ -80,6 +80,14 @@ sequence of steps, so it does not by itself rule out two distinct reachable
 steps cutting the same atom; the dichotomy is therefore a hypothesis
 (`hcase`) of `prop124Run_cover_and_good` rather than a theorem.
 
+That shortfall is closed downstream.  `Boltzmann.Molecule.Cutting.Prop124Sequence`
+records an execution as an actual list of steps, proves the printed "an atom is
+cut only once" as `RawIncidence.seq124_step_unique_of_cuts_atom`, derives the
+dichotomy from it as `RawIncidence.seq124_case_of_cut_atoms`, and restates this
+theorem without `hcase` as `RawIncidence.seq124_cover_and_good`.  Note also
+that `hcase` as written here is STRICTLY STRONGER than excluded middle, because
+of its `u1 = u2` conjunct.
+
 *"Neither `p1` nor `p2` has deg 2 when it is cut".*  This is the hypothesis
 `hdeg`.  It is not assumed out of thin air:
 `prop124Run_allDegreeAtLeastThree_of_upRun` and

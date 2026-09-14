@@ -1,4 +1,5 @@
 import Boltzmann.Molecule.Cutting.Section122
+import Boltzmann.Molecule.Cutting.Lemma127Cycle
 import Boltzmann.Molecule.Clusters
 
 /-!
@@ -11,7 +12,7 @@ structure `LayerData.Refinement` whose guarantees are the assumed fields of
 `LayerData.Refinement.WellFormed`, and nothing in the repository builds one.
 This file runs the deletion process of Definition 12.8(1) as an actual finite
 process, builds the thin layer assignment of Definition 12.8(1)-(2) out of the
-proved Lemma 12.7 (`RawIncidence.lemma127`), and proves Proposition
+proved Lemma 12.7 (`RawIncidence.cyc127_lemma127`), and proves Proposition
 12.9(1)-(5) of the object so constructed.
 
 Definition 12.8 (Layer refining), printed page 137, verbatim:
@@ -180,12 +181,18 @@ recorded as a gap in the list below.
   `def128ComponentRankFromCluster`.
 * Proposition 10.4(4) itself: this is the named predicate
   `def128Proposition104Four`.
-* The word "tree" in Lemma 12.7(i).  `RawIncidence.TreeSplitting` weakens it to
-  "forest", so the connectedness of the fibers `Qk`, which the component count
-  of Proposition 12.9(3) needs, is the named predicate
-  `def128FibersConnected`.
 * Proposition 12.9(6), (7) and (8), which are statements about the particle
   line sets `p(M_l')` and `r(M_l')` and about initial links.
+
+The cycle-extraction input `RawIncidence.lemma127HasLowestCycleAtom` is not
+assumed anywhere in this file and is not a parameter of anything built here.
+Lemma 12.7 is invoked once, in `RawIncidence.def128_lemma127_applicable`,
+through `RawIncidence.cyc127_lemma127` of
+`Boltzmann.Molecule.Cutting.Lemma127Cycle`, which proves Lemma 12.7 outright
+out of the acyclicity of Definition 3.1(5b).  Accordingly the construction
+below carries `hacyclic : M.ParentAcyclic` where it used to carry the
+cycle-extraction assumption: a certificate that every molecule of Definition
+3.1 already has, in place of an unproved input.
 -/
 
 set_option autoImplicit false
@@ -1168,20 +1175,26 @@ theorem def128_proposition129_two (M : RawIncidence)
 applicable in Definition 12.8".
 
 Every component of the terminal set of the deletion process, cyclic or not,
-splits into at most `gamma + 1` thin layers by the proved Lemma 12.7
-`RawIncidence.lemma127`: a cyclic component because Proposition 12.9(2) bounds
-its circuit rank by `gamma`, and an acyclic one because its circuit rank is
-zero. -/
+splits into at most `gamma + 1` thin layers by Lemma 12.7 in the form
+`RawIncidence.cyc127_lemma127`: a cyclic component because Proposition
+12.9(2) bounds its circuit rank by `gamma`, and an acyclic one because its
+circuit rank is zero.
+
+Nothing beyond the two structural certificates is used.
+`RawIncidence.cyc127_lemma127` of `Boltzmann.Molecule.Cutting.Lemma127Cycle`
+proves Lemma 12.7 out of `M.ParentAcyclic`, the acyclicity of Definition
+3.1(5b) that every molecule of Definition 3.1 carries as a field, plus the
+bond orientation certificate, and assumes no cycle extraction at all. -/
 theorem def128_lemma127_applicable (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed)
-    (hcycle : M.lemma127HasLowestCycleAtom hbond) (gamma : ℕ)
+    (hacyclic : M.ParentAcyclic) (gamma : ℕ)
     {T : Finset M.Atom}
     (hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
       M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ))
     (c : M.BondComponent T) :
     Nonempty (M.TreeSplitting hbond (M.componentOfClass T c) gamma) := by
   obtain ⟨x, hx, hEq⟩ := M.def128_exists_atom_componentOfClass T c
-  refine M.lemma127 hbond hcycle gamma
+  refine M.cyc127_lemma127 hacyclic hbond gamma
     (M.lemma127_isConnectedIn_componentOfClass T c) ?_
   by_cases hcyc : M.IsCyclic hbond (M.def128CompOf T x)
   · rw [hEq]
@@ -1207,17 +1220,17 @@ Here `T` is the terminal set of the deletion process and `hrank` is the
 conclusion of Proposition 12.9(2). -/
 
 /-- The splitting of one component of the terminal set supplied by the proved
-Lemma 12.7 `RawIncidence.lemma127`.  This is the `Qk` of Definition
+Lemma 12.7 `RawIncidence.cyc127_lemma127`.  This is the `Qk` of Definition
 12.8(2). -/
 noncomputable def def128Splitting (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed)
-    (hcycle : M.lemma127HasLowestCycleAtom hbond) (gamma : ℕ)
+    (hacyclic : M.ParentAcyclic) (gamma : ℕ)
     {T : Finset M.Atom}
     (hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
       M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ))
     (c : M.BondComponent T) :
     M.TreeSplitting hbond (M.componentOfClass T c) gamma :=
-  Classical.choice (M.def128_lemma127_applicable hbond hcycle gamma hrank c)
+  Classical.choice (M.def128_lemma127_applicable hbond hacyclic gamma hrank c)
 
 /-- Definition 12.8(1)-(2): the refined layer number `k` of an atom.  An atom
 of a component that carries no cycle, and every atom outside the layer, gets
@@ -1225,7 +1238,7 @@ the special value `0` of Definition 12.8(1); an atom of a component that
 carries a cycle gets the index that Lemma 12.7 assigns to it. -/
 noncomputable def def128ThinIndex (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed)
-    (hcycle : M.lemma127HasLowestCycleAtom hbond) (gamma : ℕ)
+    (hacyclic : M.ParentAcyclic) (gamma : ℕ)
     {T : Finset M.Atom}
     (hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
       M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ))
@@ -1233,7 +1246,7 @@ noncomputable def def128ThinIndex (M : RawIncidence)
   classical
   exact if ha : a ∈ T then
       if M.IsCyclic hbond (M.def128CompOf T a) then
-        (M.def128Splitting hbond hcycle gamma hrank
+        (M.def128Splitting hbond hacyclic gamma hrank
           (M.atomBondComponent T ⟨a, ha⟩)).index a
       else 0
     else 0
@@ -1241,14 +1254,14 @@ noncomputable def def128ThinIndex (M : RawIncidence)
 section ThinIndex
 
 variable {M : RawIncidence} {hbond : M.BondOrientationWellFormed}
-variable {hcycle : M.lemma127HasLowestCycleAtom hbond} {gamma : ℕ}
+variable {hacyclic : M.ParentAcyclic} {gamma : ℕ}
 variable {T : Finset M.Atom}
 variable {hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
   M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ)}
 
 /-- Atoms outside the layer keep the special index `0`. -/
 theorem def128_thinIndex_of_notMem {a : M.Atom} (ha : a ∉ T) :
-    M.def128ThinIndex hbond hcycle gamma hrank a = 0 := by
+    M.def128ThinIndex hbond hacyclic gamma hrank a = 0 := by
   classical
   unfold def128ThinIndex
   rw [dif_neg ha]
@@ -1257,7 +1270,7 @@ theorem def128_thinIndex_of_notMem {a : M.Atom} (ha : a ∉ T) :
 special index `0`. -/
 theorem def128_thinIndex_of_not_cyclic {a : M.Atom} (ha : a ∈ T)
     (hcyc : ¬ M.IsCyclic hbond (M.def128CompOf T a)) :
-    M.def128ThinIndex hbond hcycle gamma hrank a = 0 := by
+    M.def128ThinIndex hbond hacyclic gamma hrank a = 0 := by
   classical
   unfold def128ThinIndex
   rw [dif_pos ha, if_neg hcyc]
@@ -1266,8 +1279,8 @@ theorem def128_thinIndex_of_not_cyclic {a : M.Atom} (ha : a ∈ T)
 that Lemma 12.7 assigns. -/
 theorem def128_thinIndex_of_cyclic {a : M.Atom} (ha : a ∈ T)
     (hcyc : M.IsCyclic hbond (M.def128CompOf T a)) :
-    M.def128ThinIndex hbond hcycle gamma hrank a =
-      (M.def128Splitting hbond hcycle gamma hrank
+    M.def128ThinIndex hbond hacyclic gamma hrank a =
+      (M.def128Splitting hbond hacyclic gamma hrank
         (M.atomBondComponent T ⟨a, ha⟩)).index a := by
   classical
   unfold def128ThinIndex
@@ -1278,8 +1291,8 @@ same splitting. -/
 theorem def128_thinIndex_eq_splitting {x y : M.Atom} (hx : x ∈ T)
     (hcyc : M.IsCyclic hbond (M.def128CompOf T x))
     (hy : y ∈ M.def128CompOf T x) :
-    M.def128ThinIndex hbond hcycle gamma hrank y =
-      (M.def128Splitting hbond hcycle gamma hrank
+    M.def128ThinIndex hbond hacyclic gamma hrank y =
+      (M.def128Splitting hbond hacyclic gamma hrank
         (M.atomBondComponent T ⟨x, hx⟩)).index y := by
   have hyT : y ∈ T := M.def128_compOf_subset T x hy
   have hEq : M.def128CompOf T y = M.def128CompOf T x :=
@@ -1295,10 +1308,10 @@ theorem def128_thinIndex_eq_splitting {x y : M.Atom} (hx : x ∈ T)
 least `1`. -/
 theorem def128_one_le_thinIndex {a : M.Atom} (ha : a ∈ T)
     (hcyc : M.IsCyclic hbond (M.def128CompOf T a)) :
-    1 ≤ M.def128ThinIndex hbond hcycle gamma hrank a := by
-  rw [M.def128_thinIndex_of_cyclic (hcycle := hcycle) (gamma := gamma)
+    1 ≤ M.def128ThinIndex hbond hacyclic gamma hrank a := by
+  rw [M.def128_thinIndex_of_cyclic (hacyclic := hacyclic) (gamma := gamma)
     (hrank := hrank) ha hcyc]
-  refine (M.def128Splitting hbond hcycle gamma hrank
+  refine (M.def128Splitting hbond hacyclic gamma hrank
     (M.atomBondComponent T ⟨a, ha⟩)).index_pos a ?_
   rw [← M.def128_compOf_eq_componentOfClass ha]
   exact M.def128_self_mem_compOf ha
@@ -1306,35 +1319,35 @@ theorem def128_one_le_thinIndex {a : M.Atom} (ha : a ∈ T)
 /-- Definition 12.8: "the atoms in `M~_l'` are divided into at most
 `Gamma + 2` disjoint subsets", so every index is at most `gamma + 1`. -/
 theorem def128_thinIndex_le (a : M.Atom) :
-    M.def128ThinIndex hbond hcycle gamma hrank a ≤ gamma + 1 := by
+    M.def128ThinIndex hbond hacyclic gamma hrank a ≤ gamma + 1 := by
   classical
   by_cases ha : a ∈ T
   · by_cases hcyc : M.IsCyclic hbond (M.def128CompOf T a)
-    · rw [M.def128_thinIndex_of_cyclic (hcycle := hcycle) (gamma := gamma)
+    · rw [M.def128_thinIndex_of_cyclic (hacyclic := hacyclic) (gamma := gamma)
         (hrank := hrank) ha hcyc]
-      refine (M.def128Splitting hbond hcycle gamma hrank
+      refine (M.def128Splitting hbond hacyclic gamma hrank
         (M.atomBondComponent T ⟨a, ha⟩)).index_le a ?_
       rw [← M.def128_compOf_eq_componentOfClass ha]
       exact M.def128_self_mem_compOf ha
-    · rw [M.def128_thinIndex_of_not_cyclic (hcycle := hcycle) (gamma := gamma)
-        (hrank := hrank) ha hcyc]
+    · rw [M.def128_thinIndex_of_not_cyclic (hacyclic := hacyclic)
+        (gamma := gamma) (hrank := hrank) ha hcyc]
       omega
-  · rw [M.def128_thinIndex_of_notMem (hcycle := hcycle) (gamma := gamma)
+  · rw [M.def128_thinIndex_of_notMem (hacyclic := hacyclic) (gamma := gamma)
       (hrank := hrank) ha]
     omega
 
 /-- A positive index detects a selected atom of a component with a cycle. -/
 theorem def128_cyclic_of_one_le_thinIndex {a : M.Atom}
-    (h : 1 ≤ M.def128ThinIndex hbond hcycle gamma hrank a) :
+    (h : 1 ≤ M.def128ThinIndex hbond hacyclic gamma hrank a) :
     a ∈ T ∧ M.IsCyclic hbond (M.def128CompOf T a) := by
   classical
   by_cases ha : a ∈ T
   · refine ⟨ha, ?_⟩
     by_contra hcyc
-    rw [M.def128_thinIndex_of_not_cyclic (hcycle := hcycle) (gamma := gamma)
+    rw [M.def128_thinIndex_of_not_cyclic (hacyclic := hacyclic) (gamma := gamma)
       (hrank := hrank) ha hcyc] at h
     omega
-  · rw [M.def128_thinIndex_of_notMem (hcycle := hcycle) (gamma := gamma)
+  · rw [M.def128_thinIndex_of_notMem (hacyclic := hacyclic) (gamma := gamma)
       (hrank := hrank) ha] at h
     omega
 
@@ -1344,77 +1357,87 @@ end ThinIndex
 placed inside a `LayerData.Refinement`. -/
 noncomputable def def128ThinSet (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed)
-    (hcycle : M.lemma127HasLowestCycleAtom hbond) (gamma : ℕ)
+    (hacyclic : M.ParentAcyclic) (gamma : ℕ)
     {T : Finset M.Atom}
     (hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
       M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ))
     (k : ℕ) : Finset M.Atom := by
   classical
-  exact T.filter fun a => M.def128ThinIndex hbond hcycle gamma hrank a = k
+  exact T.filter fun a => M.def128ThinIndex hbond hacyclic gamma hrank a = k
 
 section ThinSet
 
 variable {M : RawIncidence} {hbond : M.BondOrientationWellFormed}
-variable {hcycle : M.lemma127HasLowestCycleAtom hbond} {gamma : ℕ}
+variable {hacyclic : M.ParentAcyclic} {gamma : ℕ}
 variable {T : Finset M.Atom}
 variable {hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
   M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ)}
 
 /-- Membership in a thin layer. -/
 theorem def128_mem_thinSet (k : ℕ) (a : M.Atom) :
-    a ∈ M.def128ThinSet hbond hcycle gamma hrank k ↔
-      a ∈ T ∧ M.def128ThinIndex hbond hcycle gamma hrank a = k := by
+    a ∈ M.def128ThinSet hbond hacyclic gamma hrank k ↔
+      a ∈ T ∧ M.def128ThinIndex hbond hacyclic gamma hrank a = k := by
   classical
   simp [def128ThinSet]
 
 /-- A thin layer is part of the surviving atoms of the layer. -/
 theorem def128_thinSet_subset (k : ℕ) :
-    M.def128ThinSet hbond hcycle gamma hrank k ⊆ T := by
+    M.def128ThinSet hbond hacyclic gamma hrank k ⊆ T := by
   intro a ha
-  exact ((M.def128_mem_thinSet (hcycle := hcycle) (gamma := gamma)
+  exact ((M.def128_mem_thinSet (hacyclic := hacyclic) (gamma := gamma)
     (hrank := hrank) k a).mp ha).1
+
+/-- For a component of the terminal set that carries a cycle, the part of that
+component with a fixed refined index is exactly the corresponding thin layer
+`Qk` of the splitting that Lemma 12.7 supplies for the component.  Both the
+forest half and the connectedness half of Lemma 12.7(i) are read off from this
+identity. -/
+theorem fcn_def128_component_filter_eq {x : M.Atom} (hx : x ∈ T)
+    (hcyc : M.IsCyclic hbond (M.def128CompOf T x)) (k : ℕ) :
+    ((M.def128CompOf T x).filter fun a =>
+        M.def128ThinIndex hbond hacyclic gamma hrank a = k) =
+      (M.componentOfClass T (M.atomBondComponent T ⟨x, hx⟩)).filter
+        fun a => (M.def128Splitting hbond hacyclic gamma hrank
+          (M.atomBondComponent T ⟨x, hx⟩)).index a = k := by
+  classical
+  ext a
+  have hmem : a ∈ M.def128CompOf T x ↔
+      a ∈ M.componentOfClass T (M.atomBondComponent T ⟨x, hx⟩) := by
+    rw [M.def128_compOf_eq_componentOfClass hx]
+  simp only [Finset.mem_filter]
+  constructor
+  · rintro ⟨haC, hai⟩
+    refine ⟨hmem.mp haC, ?_⟩
+    rw [← M.def128_thinIndex_eq_splitting hx hcyc haC]
+    exact hai
+  · rintro ⟨haC, hai⟩
+    have haC' : a ∈ M.def128CompOf T x := hmem.mpr haC
+    refine ⟨haC', ?_⟩
+    rw [M.def128_thinIndex_eq_splitting hx hcyc haC']
+    exact hai
 
 /-- The part of one component of the terminal set carrying a fixed index is a
 forest: for a component with a cycle this is Lemma 12.7(i), and for a component
 without a cycle the part is the whole component, whose circuit rank is zero. -/
 theorem def128_isForestIn_component_filter {x : M.Atom} (hx : x ∈ T)
-    (k : ℕ) (hk : M.def128ThinIndex hbond hcycle gamma hrank x = k) :
+    (k : ℕ) (hk : M.def128ThinIndex hbond hacyclic gamma hrank x = k) :
     M.IsForestIn hbond ((M.def128CompOf T x).filter fun a =>
-      M.def128ThinIndex hbond hcycle gamma hrank a = k) := by
+      M.def128ThinIndex hbond hacyclic gamma hrank a = k) := by
   classical
   by_cases hcyc : M.IsCyclic hbond (M.def128CompOf T x)
-  · have hsplit : ((M.def128CompOf T x).filter fun a =>
-        M.def128ThinIndex hbond hcycle gamma hrank a = k) =
-        (M.componentOfClass T (M.atomBondComponent T ⟨x, hx⟩)).filter
-          fun a => (M.def128Splitting hbond hcycle gamma hrank
-            (M.atomBondComponent T ⟨x, hx⟩)).index a = k := by
-      ext a
-      have hmem : a ∈ M.def128CompOf T x ↔
-          a ∈ M.componentOfClass T (M.atomBondComponent T ⟨x, hx⟩) := by
-        rw [M.def128_compOf_eq_componentOfClass hx]
-      simp only [Finset.mem_filter]
-      constructor
-      · rintro ⟨haC, hai⟩
-        refine ⟨hmem.mp haC, ?_⟩
-        rw [← M.def128_thinIndex_eq_splitting hx hcyc haC]
-        exact hai
-      · rintro ⟨haC, hai⟩
-        have haC' : a ∈ M.def128CompOf T x := hmem.mpr haC
-        refine ⟨haC', ?_⟩
-        rw [M.def128_thinIndex_eq_splitting hx hcyc haC']
-        exact hai
-    rw [hsplit]
-    refine (M.def128Splitting hbond hcycle gamma hrank
+  · rw [M.fcn_def128_component_filter_eq (hacyclic := hacyclic) (gamma := gamma)
+      (hrank := hrank) hx hcyc k]
+    refine (M.def128Splitting hbond hacyclic gamma hrank
       (M.atomBondComponent T ⟨x, hx⟩)).forest k ?_ ?_
     · rw [← hk]
       exact M.def128_one_le_thinIndex hx hcyc
     · rw [← hk]
       exact M.def128_thinIndex_le x
-  · have hzero : M.def128ThinIndex hbond hcycle gamma hrank x = 0 :=
+  · have hzero : M.def128ThinIndex hbond hacyclic gamma hrank x = 0 :=
       M.def128_thinIndex_of_not_cyclic hx hcyc
     have hk0 : k = 0 := by omega
     have hall : ((M.def128CompOf T x).filter fun a =>
-        M.def128ThinIndex hbond hcycle gamma hrank a = k) =
+        M.def128ThinIndex hbond hacyclic gamma hrank a = k) =
         M.def128CompOf T x := by
       refine Finset.filter_true_of_mem ?_
       intro a ha
@@ -1447,31 +1470,31 @@ thin layer is a component of the part of one component of the terminal set
 carrying that index, which is a forest by
 `def128_isForestIn_component_filter`. -/
 theorem def128_isForestIn_thinSet (k : ℕ) :
-    M.IsForestIn hbond (M.def128ThinSet hbond hcycle gamma hrank k) := by
+    M.IsForestIn hbond (M.def128ThinSet hbond hacyclic gamma hrank k) := by
   classical
   rw [M.def128_isForestIn_iff_compOf hbond]
   intro x hx
-  obtain ⟨hxT, hxk⟩ := (M.def128_mem_thinSet (hcycle := hcycle)
+  obtain ⟨hxT, hxk⟩ := (M.def128_mem_thinSet (hacyclic := hacyclic)
     (gamma := gamma) (hrank := hrank) k x).mp hx
   refine M.def128_isForestIn_of_closed hbond ?_ ?_
     (M.def128_isForestIn_component_filter hxT k hxk)
   · intro y hy
-    have hyT : y ∈ M.def128ThinSet hbond hcycle gamma hrank k :=
+    have hyT : y ∈ M.def128ThinSet hbond hacyclic gamma hrank k :=
       M.def128_compOf_subset _ x hy
-    obtain ⟨hyT', hyk⟩ := (M.def128_mem_thinSet (hcycle := hcycle)
+    obtain ⟨hyT', hyk⟩ := (M.def128_mem_thinSet (hacyclic := hacyclic)
       (gamma := gamma) (hrank := hrank) k y).mp hyT
     refine Finset.mem_filter.mpr ⟨?_, hyk⟩
     obtain ⟨_, _, hsame⟩ := (M.def128_mem_compOf _ x y).mp hy
     rw [M.def128_mem_compOf]
     exact ⟨hyT', hxT, M.lemma127_sameBondComponentWithin_mono
-      (M.def128_thinSet_subset (hcycle := hcycle) (gamma := gamma)
+      (M.def128_thinSet_subset (hacyclic := hacyclic) (gamma := gamma)
         (hrank := hrank) k) hsame⟩
   · intro u hu v hv hadj
     obtain ⟨hvC, hvk⟩ := Finset.mem_filter.mp hv
-    have hvT : v ∈ M.def128ThinSet hbond hcycle gamma hrank k :=
-      (M.def128_mem_thinSet (hcycle := hcycle) (gamma := gamma)
+    have hvT : v ∈ M.def128ThinSet hbond hacyclic gamma hrank k :=
+      (M.def128_mem_thinSet (hacyclic := hacyclic) (gamma := gamma)
         (hrank := hrank) k v).mpr ⟨M.def128_compOf_subset T x hvC, hvk⟩
-    have huT : u ∈ M.def128ThinSet hbond hcycle gamma hrank k :=
+    have huT : u ∈ M.def128ThinSet hbond hacyclic gamma hrank k :=
       M.def128_compOf_subset _ x hu
     have hEq := M.def128_compOf_eq_of_bondAdjacent huT hvT hadj
     rw [← M.def128_compOf_eq_of_mem hu, hEq]
@@ -1486,19 +1509,19 @@ end ThinSet
 
 > "(i) each `M^(k)` is a tree".
 
-`RawIncidence.TreeSplitting` of `RefinedLayers` states clause (i) as "forest",
-that is, circuit rank zero, and the proved Lemma 12.7 `RawIncidence.lemma127`
-delivers only that.  The component count of Proposition 12.9(3), printed page
-138, verbatim:
+The component count of Proposition 12.9(3), printed page 138, verbatim:
 
 > "the number of components of `M~_(l',k)` (`k >= 1`) is at most `R_l'` because
 > this is an upper bound for the number of components of `M_l'` containing one
 > cyclic cluster"
 
-uses the stronger reading: it counts one component of `M~_(l',k)` per component
-of `M_l'`, which needs each `Qk` to be connected.  That is this named
-predicate, taken as an explicit hypothesis by
-`def128_bondComponentNumber_thinSet_le` below. -/
+counts one component of `M~_(l',k)` per component of `M_l'`, which needs each
+`Qk` to be connected -- the half of the printed clause (i) that circuit rank
+zero alone does not give.  This predicate names that connectedness.  It is NOT
+an assumption: the `fibers_connected` field of `RawIncidence.TreeSplitting`
+carries it through the whole induction of Lemma 12.7, and
+`fcn_def128_fibersConnected` below discharges this predicate for the splitting
+that Definition 12.8 actually chooses. -/
 def def128FibersConnected (M : RawIncidence) (T : Finset M.Atom)
     (idx : M.Atom → ℕ) : Prop :=
   ∀ (x : M.Atom) (k : ℕ), M.lemma127IsConnectedIn
@@ -1507,48 +1530,109 @@ def def128FibersConnected (M : RawIncidence) (T : Finset M.Atom)
 section Counts
 
 variable {M : RawIncidence} {hbond : M.BondOrientationWellFormed}
-variable {hcycle : M.lemma127HasLowestCycleAtom hbond} {gamma : ℕ}
+variable {hacyclic : M.ParentAcyclic} {gamma : ℕ}
 variable {T : Finset M.Atom}
 variable {hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
   M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ)}
 
+/-- **Lemma 12.7(i)** for the thin layers of Definition 12.8, printed page
+136: "each `M^(k)` is a tree".  The predicate `def128FibersConnected` is not an
+assumption: it is the `fibers_connected` field of `RawIncidence.TreeSplitting`,
+read through `fcn_def128_component_filter_eq`.
+
+Three cases, matching the three ways an atom `x` can sit in the terminal set.
+If `x` is not selected, its component is empty and so is every part of it.  If
+the component of `x` carries a cycle, the part with index `k` is the thin layer
+`Qk` of the splitting Lemma 12.7 supplies for that component, connected by the
+`fibers_connected` field.  If the component of `x` carries no cycle, every one
+of its atoms has the special index `0` of Definition 12.8(1), so the part with
+index `0` is the whole component, connected because a component is, and every
+other part is empty. -/
+theorem fcn_def128_fibersConnected :
+    M.def128FibersConnected T
+      (M.def128ThinIndex hbond hacyclic gamma hrank) := by
+  classical
+  intro x k
+  by_cases hxT : x ∈ T
+  · by_cases hcyc : M.IsCyclic hbond (M.def128CompOf T x)
+    · rw [M.fcn_def128_component_filter_eq (hacyclic := hacyclic)
+        (gamma := gamma) (hrank := hrank) hxT hcyc k]
+      exact (M.def128Splitting hbond hacyclic gamma hrank
+        (M.atomBondComponent T ⟨x, hxT⟩)).fibers_connected k
+    · have hzero : ∀ a ∈ M.def128CompOf T x,
+          M.def128ThinIndex hbond hacyclic gamma hrank a = 0 := by
+        intro a ha
+        have haT : a ∈ T := M.def128_compOf_subset T x ha
+        have hEq : M.def128CompOf T a = M.def128CompOf T x :=
+          M.def128_compOf_eq_of_mem ha
+        have hacyc : ¬ M.IsCyclic hbond (M.def128CompOf T a) := by
+          rw [hEq]; exact hcyc
+        exact M.def128_thinIndex_of_not_cyclic haT hacyc
+      by_cases hk0 : k = 0
+      · subst hk0
+        have hall : ((M.def128CompOf T x).filter fun a =>
+            M.def128ThinIndex hbond hacyclic gamma hrank a = 0) =
+            M.def128CompOf T x :=
+          Finset.filter_true_of_mem hzero
+        rw [hall, M.def128_compOf_eq_componentOfClass hxT]
+        exact M.lemma127_isConnectedIn_componentOfClass T _
+      · have hnone : ((M.def128CompOf T x).filter fun a =>
+            M.def128ThinIndex hbond hacyclic gamma hrank a = k) = ∅ :=
+          Finset.filter_false_of_mem fun a ha hval =>
+            hk0 (hval.symm.trans (hzero a ha))
+        rw [hnone]
+        exact M.fcn_isConnectedIn_empty
+  · have hnone : ((M.def128CompOf T x).filter fun a =>
+        M.def128ThinIndex hbond hacyclic gamma hrank a = k) = ∅ := by
+      refine Finset.eq_empty_of_forall_notMem ?_
+      intro y hy
+      obtain ⟨hyC, _⟩ := Finset.mem_filter.mp hy
+      obtain ⟨_, hx, _⟩ := (M.def128_mem_compOf T x y).mp hyC
+      exact hxT hx
+    rw [hnone]
+    exact M.fcn_isConnectedIn_empty
+
 /-- **Proposition 12.9(3)**, the component count, printed page 138: a thin
 layer with a positive index has at most one component per cyclic component of
-the terminal set. -/
-theorem def128_bondComponentNumber_thinSet_le {k : ℕ} (hk : 1 ≤ k)
-    (hconn : M.def128FibersConnected T
-      (M.def128ThinIndex hbond hcycle gamma hrank)) :
-    M.bondComponentNumber (M.def128ThinSet hbond hcycle gamma hrank k) ≤
+the terminal set.  The connectedness of the fibers `Qk` this count needs is
+`fcn_def128_fibersConnected`, that is, Lemma 12.7(i) in the printed reading
+"each `M^(k)` is a tree"; it is no longer a hypothesis. -/
+theorem def128_bondComponentNumber_thinSet_le {k : ℕ} (hk : 1 ≤ k) :
+    M.bondComponentNumber (M.def128ThinSet hbond hacyclic gamma hrank k) ≤
       M.cyclicComponentNumber hbond T := by
   classical
-  have hsub : M.def128ThinSet hbond hcycle gamma hrank k ⊆ T :=
-    M.def128_thinSet_subset (hcycle := hcycle) (gamma := gamma)
+  have hconn : M.def128FibersConnected T
+      (M.def128ThinIndex hbond hacyclic gamma hrank) :=
+    M.fcn_def128_fibersConnected (hacyclic := hacyclic) (gamma := gamma)
+      (hrank := hrank)
+  have hsub : M.def128ThinSet hbond hacyclic gamma hrank k ⊆ T :=
+    M.def128_thinSet_subset (hacyclic := hacyclic) (gamma := gamma)
       (hrank := hrank) k
   have hrep : ∀ c :
-      M.BondComponent (M.def128ThinSet hbond hcycle gamma hrank k),
+      M.BondComponent (M.def128ThinSet hbond hacyclic gamma hrank k),
       (Quotient.out c).1 ∈ T ∧
-        M.def128ThinIndex hbond hcycle gamma hrank (Quotient.out c).1 = k := by
+        M.def128ThinIndex hbond hacyclic gamma hrank
+          (Quotient.out c).1 = k := by
     intro c
-    exact (M.def128_mem_thinSet (hcycle := hcycle) (gamma := gamma)
+    exact (M.def128_mem_thinSet (hacyclic := hacyclic) (gamma := gamma)
       (hrank := hrank) k _).mp (Quotient.out c).2
   have hcyc : ∀ c :
-      M.BondComponent (M.def128ThinSet hbond hcycle gamma hrank k),
+      M.BondComponent (M.def128ThinSet hbond hacyclic gamma hrank k),
       M.IsCyclic hbond (M.def128CompOf T (Quotient.out c).1) := by
     intro c
-    have := M.def128_cyclic_of_one_le_thinIndex (hcycle := hcycle)
+    have := M.def128_cyclic_of_one_le_thinIndex (hacyclic := hacyclic)
       (gamma := gamma) (hrank := hrank) (a := (Quotient.out c).1)
       (by rw [(hrep c).2]; exact hk)
     exact this.2
   have hcard := Finset.card_le_card_of_injOn
     (s := (Finset.univ :
-      Finset (M.BondComponent (M.def128ThinSet hbond hcycle gamma hrank k))))
+      Finset (M.BondComponent (M.def128ThinSet hbond hacyclic gamma hrank k))))
     (t := Finset.univ.filter fun c : M.BondComponent T =>
       M.IsCyclic hbond (M.componentOfClass T c))
     (fun c => M.atomBondComponent T ⟨(Quotient.out c).1, (hrep c).1⟩)
     ?maps ?inj
-  · rw [Finset.card_univ,
-      M.def128_card_bondComponent (M.def128ThinSet hbond hcycle gamma hrank k)]
-      at hcard
+  · rw [Finset.card_univ, M.def128_card_bondComponent
+      (M.def128ThinSet hbond hacyclic gamma hrank k)] at hcard
     unfold cyclicComponentNumber
     exact hcard
   case maps =>
@@ -1566,53 +1650,53 @@ theorem def128_bondComponentNumber_thinSet_le {k : ℕ} (hk : 1 ≤ k)
         M.def128_compOf_eq_componentOfClass (hrep c').1, hEq2]
     have hmemG : (Quotient.out c').1 ∈
         (M.def128CompOf T (Quotient.out c).1).filter fun a =>
-          M.def128ThinIndex hbond hcycle gamma hrank a = k := by
+          M.def128ThinIndex hbond hacyclic gamma hrank a = k := by
       refine Finset.mem_filter.mpr ⟨?_, (hrep c').2⟩
       rw [hcompEq]
       exact M.def128_self_mem_compOf (hrep c').1
     have hmemGc : (Quotient.out c).1 ∈
         (M.def128CompOf T (Quotient.out c).1).filter fun a =>
-          M.def128ThinIndex hbond hcycle gamma hrank a = k :=
+          M.def128ThinIndex hbond hacyclic gamma hrank a = k :=
       Finset.mem_filter.mpr
         ⟨M.def128_self_mem_compOf (hrep c).1, (hrep c).2⟩
     have hGsub : ((M.def128CompOf T (Quotient.out c).1).filter fun a =>
-        M.def128ThinIndex hbond hcycle gamma hrank a = k) ⊆
-        M.def128ThinSet hbond hcycle gamma hrank k := by
+        M.def128ThinIndex hbond hacyclic gamma hrank a = k) ⊆
+        M.def128ThinSet hbond hacyclic gamma hrank k := by
       intro a ha
       obtain ⟨haC, hai⟩ := Finset.mem_filter.mp ha
-      exact (M.def128_mem_thinSet (hcycle := hcycle) (gamma := gamma)
+      exact (M.def128_mem_thinSet (hacyclic := hacyclic) (gamma := gamma)
         (hrank := hrank) k a).mpr
         ⟨M.def128_compOf_subset T (Quotient.out c).1 haC, hai⟩
     have hsame := hconn (Quotient.out c).1 k ⟨_, hmemGc⟩ ⟨_, hmemG⟩
     have hsame' := M.lemma127_sameBondComponentWithin_mono hGsub hsame
     refine M.def128_bondComponent_eq_of_compOf_eq
-      (M.def128ThinSet hbond hcycle gamma hrank k) ?_
+      (M.def128ThinSet hbond hacyclic gamma hrank k) ?_
     exact M.def128_compOf_eq_of_same _ _ hsame'
 
 /-- The atoms of the zero thin layer are exactly the surviving atoms whose
 component carries no cycle. -/
 theorem def128_mem_thinSet_zero (a : M.Atom) :
-    a ∈ M.def128ThinSet hbond hcycle gamma hrank 0 ↔
+    a ∈ M.def128ThinSet hbond hacyclic gamma hrank 0 ↔
       a ∈ T ∧ ¬ M.IsCyclic hbond (M.def128CompOf T a) := by
-  rw [M.def128_mem_thinSet (hcycle := hcycle) (gamma := gamma)
+  rw [M.def128_mem_thinSet (hacyclic := hacyclic) (gamma := gamma)
     (hrank := hrank)]
   constructor
   · rintro ⟨ha, hzero⟩
     refine ⟨ha, fun hcon => ?_⟩
-    have := M.def128_one_le_thinIndex (hcycle := hcycle) (gamma := gamma)
+    have := M.def128_one_le_thinIndex (hacyclic := hacyclic) (gamma := gamma)
       (hrank := hrank) ha hcon
     omega
   · rintro ⟨ha, hacyc⟩
-    exact ⟨ha, M.def128_thinIndex_of_not_cyclic (hcycle := hcycle)
+    exact ⟨ha, M.def128_thinIndex_of_not_cyclic (hacyclic := hacyclic)
       (gamma := gamma) (hrank := hrank) ha hacyc⟩
 
 /-- The zero thin layer is closed under the bonds of the terminal set. -/
 theorem def128_closedIn_thinSet_zero :
-    M.def128ClosedIn (M.def128ThinSet hbond hcycle gamma hrank 0) T := by
+    M.def128ClosedIn (M.def128ThinSet hbond hacyclic gamma hrank 0) T := by
   intro u hu v hv hadj
-  obtain ⟨huT, hucyc⟩ := (M.def128_mem_thinSet_zero (hcycle := hcycle)
+  obtain ⟨huT, hucyc⟩ := (M.def128_mem_thinSet_zero (hacyclic := hacyclic)
     (gamma := gamma) (hrank := hrank) u).mp hu
-  refine (M.def128_mem_thinSet_zero (hcycle := hcycle) (gamma := gamma)
+  refine (M.def128_mem_thinSet_zero (hacyclic := hacyclic) (gamma := gamma)
     (hrank := hrank) v).mpr ⟨hv, ?_⟩
   rw [← M.def128_compOf_eq_of_bondAdjacent huT hv hadj]
   exact hucyc
@@ -1623,7 +1707,7 @@ end Counts
 section ZeroCount
 
 variable {M : RawIncidence} {hbond : M.BondOrientationWellFormed}
-variable {hcycle : M.lemma127HasLowestCycleAtom hbond} {gamma : ℕ}
+variable {hacyclic : M.ParentAcyclic} {gamma : ℕ}
 variable {L T : Finset M.Atom}
 variable {hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
   M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ)}
@@ -1632,15 +1716,15 @@ variable {hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
 affected by the deletion of O-atoms".  A component of the zero thin layer is
 already a component of the layer before any deletion. -/
 theorem def128_compOf_thinSet_zero (hreach : M.def128Reaches hbond L T)
-    {x : M.Atom} (hx : x ∈ M.def128ThinSet hbond hcycle gamma hrank 0) :
-    M.def128CompOf (M.def128ThinSet hbond hcycle gamma hrank 0) x =
+    {x : M.Atom} (hx : x ∈ M.def128ThinSet hbond hacyclic gamma hrank 0) :
+    M.def128CompOf (M.def128ThinSet hbond hacyclic gamma hrank 0) x =
       M.def128CompOf L x := by
-  obtain ⟨hxT, hacyc⟩ := (M.def128_mem_thinSet_zero (hcycle := hcycle)
+  obtain ⟨hxT, hacyc⟩ := (M.def128_mem_thinSet_zero (hacyclic := hacyclic)
     (gamma := gamma) (hrank := hrank) x).mp hx
   rw [M.def128_compOf_eq_of_closed
-    (M.def128_thinSet_subset (hcycle := hcycle) (gamma := gamma)
+    (M.def128_thinSet_subset (hacyclic := hacyclic) (gamma := gamma)
       (hrank := hrank) 0)
-    (M.def128_closedIn_thinSet_zero (hcycle := hcycle) (gamma := gamma)
+    (M.def128_closedIn_thinSet_zero (hacyclic := hacyclic) (gamma := gamma)
       (hrank := hrank)) hx]
   exact M.def128_reaches_acyclic_compOf hreach x hxT hacyc
 
@@ -1650,15 +1734,15 @@ theorem def128_compOf_thinSet_zero (hreach : M.def128Reaches hbond L T)
 > components of `M_l'` before refining". -/
 theorem def128_bondComponentNumber_thinSet_zero_le
     (hreach : M.def128Reaches hbond L T) :
-    M.bondComponentNumber (M.def128ThinSet hbond hcycle gamma hrank 0) ≤
+    M.bondComponentNumber (M.def128ThinSet hbond hacyclic gamma hrank 0) ≤
       M.bondComponentNumber L := by
   classical
-  have hT0T : M.def128ThinSet hbond hcycle gamma hrank 0 ⊆ T :=
-    M.def128_thinSet_subset (hcycle := hcycle) (gamma := gamma)
+  have hT0T : M.def128ThinSet hbond hacyclic gamma hrank 0 ⊆ T :=
+    M.def128_thinSet_subset (hacyclic := hacyclic) (gamma := gamma)
       (hrank := hrank) 0
   have hTL : T ⊆ L := M.def128_reaches_subset hreach
   have hinj : Function.Injective
-      (fun c : M.BondComponent (M.def128ThinSet hbond hcycle gamma hrank 0) =>
+      (fun c : M.BondComponent (M.def128ThinSet hbond hacyclic gamma hrank 0) =>
         M.atomBondComponent L
           ⟨(Quotient.out c).1, hTL (hT0T (Quotient.out c).2)⟩) := by
     intro c c' hEq
@@ -1672,12 +1756,13 @@ theorem def128_bondComponentNumber_thinSet_zero_le
         M.def128_compOf_eq_componentOfClass (hTL (hT0T (Quotient.out c').2)),
         hEq2]
     refine M.def128_bondComponent_eq_of_compOf_eq
-      (M.def128ThinSet hbond hcycle gamma hrank 0) ?_
+      (M.def128ThinSet hbond hacyclic gamma hrank 0) ?_
     rw [M.def128_compOf_thinSet_zero hreach (Quotient.out c).2,
       M.def128_compOf_thinSet_zero hreach (Quotient.out c').2]
     exact h1
   have hcard := Fintype.card_le_of_injective _ hinj
-  rw [M.def128_card_bondComponent (M.def128ThinSet hbond hcycle gamma hrank 0),
+  rw [M.def128_card_bondComponent
+      (M.def128ThinSet hbond hacyclic gamma hrank 0),
     M.def128_card_bondComponent L] at hcard
   exact hcard
 
@@ -1686,7 +1771,7 @@ end ZeroCount
 section ParentOrder
 
 variable {M : RawIncidence} {hbond : M.BondOrientationWellFormed}
-variable {hcycle : M.lemma127HasLowestCycleAtom hbond} {gamma : ℕ}
+variable {hacyclic : M.ParentAcyclic} {gamma : ℕ}
 variable {T : Finset M.Atom}
 variable {hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
   M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ)}
@@ -1701,11 +1786,12 @@ they are indexed by one and the same splitting, and Lemma 12.7(ii) for that
 splitting applies. -/
 theorem def128_not_thinIndex_lt_of_parent {a b : M.Atom} (ha : a ∈ T)
     (hb : b ∈ T) (hparent : M.Parent a b) :
-    ¬ M.def128ThinIndex hbond hcycle gamma hrank a <
-      M.def128ThinIndex hbond hcycle gamma hrank b := by
+    ¬ M.def128ThinIndex hbond hacyclic gamma hrank a <
+      M.def128ThinIndex hbond hacyclic gamma hrank b := by
   intro hlt
-  obtain ⟨_, hcycb⟩ := M.def128_cyclic_of_one_le_thinIndex (hcycle := hcycle)
-    (gamma := gamma) (hrank := hrank) (a := b) (by omega)
+  obtain ⟨_, hcycb⟩ := M.def128_cyclic_of_one_le_thinIndex
+    (hacyclic := hacyclic) (gamma := gamma) (hrank := hrank) (a := b)
+    (by omega)
   have hcompEq : M.def128CompOf T a = M.def128CompOf T b :=
     M.def128_compOf_eq_of_bondAdjacent ha hb (Or.inl hparent)
   have hamem : a ∈ M.def128CompOf T b := by
@@ -1716,7 +1802,7 @@ theorem def128_not_thinIndex_lt_of_parent {a b : M.Atom} (ha : a ∈ T)
     M.def128_thinIndex_eq_splitting hb hcycb hbmem] at hlt
   have hcomp : M.componentOfClass T (M.atomBondComponent T ⟨b, hb⟩) =
       M.def128CompOf T b := (M.def128_compOf_eq_componentOfClass hb).symm
-  refine (M.def128Splitting hbond hcycle gamma hrank
+  refine (M.def128Splitting hbond hacyclic gamma hrank
     (M.atomBondComponent T ⟨b, hb⟩)).no_parent_upward a ?_ b ?_ hparent hlt
   · rw [hcomp]; exact hamem
   · rw [hcomp]; exact hbmem
@@ -1741,42 +1827,43 @@ supplied by `RawIncidence.def128_proposition129_two`. -/
 /-- **Definition 12.8**, printed page 137, as an actual `Refinement`. -/
 noncomputable def def128Refinement (data : LayerData M)
     (hbond : M.BondOrientationWellFormed)
-    (hcycle : M.lemma127HasLowestCycleAtom hbond) (gamma : ℕ)
+    (hacyclic : M.ParentAcyclic) (gamma : ℕ)
     (layer : AtomLayer data.bounds) {T : Finset M.Atom}
     (hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
       M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ)) :
     data.Refinement where
   deleted := data.atomsAt layer \ T
-  index := M.def128ThinIndex hbond hcycle gamma hrank
+  index := M.def128ThinIndex hbond hacyclic gamma hrank
 
 section Refined
 
 variable {data : LayerData M} {hbond : M.BondOrientationWellFormed}
-variable {hcycle : M.lemma127HasLowestCycleAtom hbond} {gamma : ℕ}
+variable {hacyclic : M.ParentAcyclic} {gamma : ℕ}
 variable {layer : AtomLayer data.bounds} {T : Finset M.Atom}
 variable {hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
   M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ)}
 
 /-- The deleted set of the constructed refinement. -/
 theorem def128_refinement_deleted :
-    (data.def128Refinement hbond hcycle gamma layer hrank).deleted =
+    (data.def128Refinement hbond hacyclic gamma layer hrank).deleted =
       data.atomsAt layer \ T := rfl
 
 /-- The refined layer number of the constructed refinement. -/
 theorem def128_refinement_index :
-    (data.def128Refinement hbond hcycle gamma layer hrank).index =
-      M.def128ThinIndex hbond hcycle gamma hrank := rfl
+    (data.def128Refinement hbond hacyclic gamma layer hrank).index =
+      M.def128ThinIndex hbond hacyclic gamma hrank := rfl
 
 /-- Definition 12.8's set `M~_(l',k)` of the constructed refinement is the
 thin layer of `RawIncidence.def128ThinSet`. -/
 theorem def128_atomsAtThin_eq (hTlayer : T ⊆ data.atomsAt layer) (k : ℕ) :
-    (data.def128Refinement hbond hcycle gamma layer hrank).atomsAtThin
+    (data.def128Refinement hbond hacyclic gamma layer hrank).atomsAtThin
         ⟨layer, k⟩ =
-      M.def128ThinSet hbond hcycle gamma hrank k := by
+      M.def128ThinSet hbond hacyclic gamma hrank k := by
   classical
   ext a
   rw [Refinement.mem_atomsAtThin, ThinLayer.ext_iff',
-    M.def128_mem_thinSet (hcycle := hcycle) (gamma := gamma) (hrank := hrank),
+    M.def128_mem_thinSet (hacyclic := hacyclic) (gamma := gamma)
+      (hrank := hrank),
     def128_refinement_deleted]
   simp only [Refinement.thinLayer_layer, Refinement.thinLayer_index,
     def128_refinement_index]
@@ -1796,7 +1883,8 @@ theorem def128_atomsAtThin_eq (hTlayer : T ⊆ data.atomsAt layer) (k : ℕ) :
 refinement. -/
 theorem def128_proposition129_one_refinement
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T) :
-    (((data.def128Refinement hbond hcycle gamma layer hrank).deleted.card : ℤ))
+    (((data.def128Refinement hbond hacyclic gamma layer
+      hrank).deleted.card : ℤ))
       ≤ M.recollisionNumber hbond (data.atomsAt layer) := by
   rw [def128_refinement_deleted]
   exact M.def128_proposition129_one hbond hreach
@@ -1809,33 +1897,33 @@ verbatim:
 
 The forest half is `RawIncidence.def128_isForestIn_thinSet`, proved from Lemma
 12.7(i); the component count is
-`RawIncidence.def128_bondComponentNumber_thinSet_le`, which needs the named
-predicate `RawIncidence.def128FibersConnected`, followed by the counting input
+`RawIncidence.def128_bondComponentNumber_thinSet_le`, which gets the
+connectedness of the fibers from `RawIncidence.fcn_def128_fibersConnected`,
+followed by the counting input
 `proposition129_cyclicComponentNumber_le_recollisionNumber` and the circuit
-rank monotonicity `RawIncidence.def128_recollisionNumber_subset_le`. -/
+rank monotonicity `RawIncidence.def128_recollisionNumber_subset_le`.  Nothing
+here is assumed any more. -/
 theorem def128_proposition129_three
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T)
-    (hconn : M.def128FibersConnected T
-      (M.def128ThinIndex hbond hcycle gamma hrank))
     {k : ℕ} (hk : 1 ≤ k) :
     M.IsForestIn hbond
-        ((data.def128Refinement hbond hcycle gamma layer hrank).atomsAtThin
+        ((data.def128Refinement hbond hacyclic gamma layer hrank).atomsAtThin
           ⟨layer, k⟩) ∧
       ((M.bondComponentNumber
-          ((data.def128Refinement hbond hcycle gamma layer hrank).atomsAtThin
+          ((data.def128Refinement hbond hacyclic gamma layer hrank).atomsAtThin
             ⟨layer, k⟩) : ℤ)) ≤
         M.recollisionNumber hbond (data.atomsAt layer) := by
   have hTlayer : T ⊆ data.atomsAt layer := M.def128_reaches_subset hreach
   rw [def128_atomsAtThin_eq hTlayer k]
-  refine ⟨M.def128_isForestIn_thinSet (hcycle := hcycle) (gamma := gamma)
+  refine ⟨M.def128_isForestIn_thinSet (hacyclic := hacyclic) (gamma := gamma)
     (hrank := hrank) k, ?_⟩
-  have hcount := M.def128_bondComponentNumber_thinSet_le (hcycle := hcycle)
-    (gamma := gamma) (hrank := hrank) hk hconn
+  have hcount := M.def128_bondComponentNumber_thinSet_le (hacyclic := hacyclic)
+    (gamma := gamma) (hrank := hrank) hk
   have hcyc :=
     M.proposition129_cyclicComponentNumber_le_recollisionNumber hbond T
   have hmono := M.def128_recollisionNumber_subset_le hbond hTlayer
   have hcast : (M.bondComponentNumber
-      (M.def128ThinSet hbond hcycle gamma hrank k) : ℤ) ≤
+      (M.def128ThinSet hbond hacyclic gamma hrank k) : ℤ) ≤
       (M.cyclicComponentNumber hbond T : ℤ) := by
     exact_mod_cast hcount
   omega
@@ -1852,17 +1940,17 @@ which uses printed fact (ii) along the whole execution. -/
 theorem def128_proposition129_four
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T) :
     M.IsForestIn hbond
-        ((data.def128Refinement hbond hcycle gamma layer hrank).atomsAtThin
+        ((data.def128Refinement hbond hacyclic gamma layer hrank).atomsAtThin
           ⟨layer, 0⟩) ∧
       M.bondComponentNumber
-          ((data.def128Refinement hbond hcycle gamma layer hrank).atomsAtThin
+          ((data.def128Refinement hbond hacyclic gamma layer hrank).atomsAtThin
             ⟨layer, 0⟩) ≤
         M.bondComponentNumber (data.atomsAt layer) := by
   have hTlayer : T ⊆ data.atomsAt layer := M.def128_reaches_subset hreach
   rw [def128_atomsAtThin_eq hTlayer 0]
-  exact ⟨M.def128_isForestIn_thinSet (hcycle := hcycle) (gamma := gamma)
+  exact ⟨M.def128_isForestIn_thinSet (hacyclic := hacyclic) (gamma := gamma)
       (hrank := hrank) 0,
-    M.def128_bondComponentNumber_thinSet_zero_le (hcycle := hcycle)
+    M.def128_bondComponentNumber_thinSet_zero_le (hacyclic := hacyclic)
       (gamma := gamma) (hrank := hrank) hreach⟩
 
 /-- **Proposition 12.9(5)**, printed page 137, for the constructed refinement,
@@ -1887,24 +1975,25 @@ splitting, so `RawIncidence.def128_not_thinIndex_lt_of_parent` applies. -/
 theorem def128_proposition129_five (hTlayer : T ⊆ data.atomsAt layer)
     (hmono : data.ParentLayersMonotone)
     {zeta xi : ThinLayer data.bounds} (hlt : zeta.Lt xi) {a b : M.Atom}
-    (ha : a ∈ (data.def128Refinement hbond hcycle gamma layer hrank).atomsAtThin
-      zeta)
-    (hb : b ∈ (data.def128Refinement hbond hcycle gamma layer hrank).atomsAtThin
-      xi) : ¬ M.Parent a b := by
+    (ha : a ∈ (data.def128Refinement hbond hacyclic gamma layer
+        hrank).atomsAtThin zeta)
+    (hb : b ∈ (data.def128Refinement hbond hacyclic gamma layer
+        hrank).atomsAtThin xi) : ¬ M.Parent a b := by
   classical
   intro hparent
   rw [Refinement.mem_atomsAtThin] at ha hb
   have hza : zeta = ⟨data.atomLayer a,
-      M.def128ThinIndex hbond hcycle gamma hrank a⟩ := ha.2.symm
+      M.def128ThinIndex hbond hacyclic gamma hrank a⟩ := ha.2.symm
   have hxb : xi = ⟨data.atomLayer b,
-      M.def128ThinIndex hbond hcycle gamma hrank b⟩ := hb.2.symm
+      M.def128ThinIndex hbond hacyclic gamma hrank b⟩ := hb.2.symm
   rw [hza, hxb, ThinLayer.Lt] at hlt
   simp only at hlt
   have hlayers := hmono hparent
   rcases hlt with hcase | ⟨hlayerEq, hidx⟩
   · omega
-  · obtain ⟨hbT, _⟩ := M.def128_cyclic_of_one_le_thinIndex (hcycle := hcycle)
-      (gamma := gamma) (hrank := hrank) (a := b) (by omega)
+  · obtain ⟨hbT, _⟩ := M.def128_cyclic_of_one_le_thinIndex
+      (hacyclic := hacyclic) (gamma := gamma) (hrank := hrank) (a := b)
+      (by omega)
     have hblayer : data.atomLayer b = layer :=
       (data.mem_atomsAt layer b).mp (hTlayer hbT)
     have halayer : data.atomLayer a = layer := by
@@ -1916,7 +2005,7 @@ theorem def128_proposition129_five (hTlayer : T ⊆ data.atomsAt layer)
       rw [def128_refinement_deleted]
       exact Finset.mem_sdiff.mpr
         ⟨(data.mem_atomsAt layer a).mpr halayer, hcon⟩
-    exact M.def128_not_thinIndex_lt_of_parent (hcycle := hcycle)
+    exact M.def128_not_thinIndex_lt_of_parent (hacyclic := hacyclic)
       (gamma := gamma) (hrank := hrank) haT hbT hparent hidx
 
 end Refined
@@ -1938,14 +2027,14 @@ Definition 12.8 is carried out from the two printed inputs of Proposition
 Nothing else is assumed about the refinement. -/
 noncomputable def def128RefinementOfLayer (data : LayerData M)
     (hbond : M.BondOrientationWellFormed)
-    (hcycle : M.lemma127HasLowestCycleAtom hbond)
+    (hacyclic : M.ParentAcyclic)
     (hpath : M.LinePathWellFormed) (gamma : ℕ)
     (layer : AtomLayer data.bounds) {T : Finset M.Atom}
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T)
     (h104 : M.def128Proposition104Four hbond hpath gamma (data.atomsAt layer))
     (hcluster : M.def128ComponentRankFromCluster hbond hpath T) :
     data.Refinement :=
-  data.def128Refinement hbond hcycle gamma layer
+  data.def128Refinement hbond hacyclic gamma layer
     (M.def128_proposition129_two hbond hpath gamma
       (M.def128_reaches_subset hreach) h104 hcluster)
 
@@ -1953,13 +2042,13 @@ noncomputable def def128RefinementOfLayer (data : LayerData M)
 removed by the execution. -/
 theorem def128_refinementOfLayer_deleted (data : LayerData M)
     (hbond : M.BondOrientationWellFormed)
-    (hcycle : M.lemma127HasLowestCycleAtom hbond)
+    (hacyclic : M.ParentAcyclic)
     (hpath : M.LinePathWellFormed) (gamma : ℕ)
     (layer : AtomLayer data.bounds) {T : Finset M.Atom}
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T)
     (h104 : M.def128Proposition104Four hbond hpath gamma (data.atomsAt layer))
     (hcluster : M.def128ComponentRankFromCluster hbond hpath T) :
-    (data.def128RefinementOfLayer hbond hcycle hpath gamma layer hreach h104
+    (data.def128RefinementOfLayer hbond hacyclic hpath gamma layer hreach h104
       hcluster).deleted = data.atomsAt layer \ T := rfl
 
 end LayerData

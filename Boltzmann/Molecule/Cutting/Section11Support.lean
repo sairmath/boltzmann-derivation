@@ -82,9 +82,10 @@ reworked in Sections 12--13 and belong to those files), the existence of the
 layer indices in Definition 11.23 (1)--(2), which is an asymptotic selection
 statement about the sequences `s_l'` and `v*_l''` rather than a combinatorial
 one, and the three quantitative clauses of Proposition 11.24 (that `M_U` is a
-forest, that it has few components, and that every bond between `M_U` and
-`M_D` is joined to another one inside `M_D`), whose printed proofs use
-Proposition 10.4 (5), (7) and (9), which this development does not carry.
+forest, that it has few components, and that at least `rho''` bonds between
+`M_U` and `M_D` are each joined to another one of them inside `M_D`), whose
+printed proofs use Proposition 10.4 (5), (7) and (9), which this development
+does not carry.
 -/
 
 set_option autoImplicit false
@@ -1102,6 +1103,28 @@ def ToyCrossingDownEnd (M : RawIncidence)
     (e : M.BondEdge) (a : M.Atom) : Prop :=
   a ∈ down ∧ (hbond.parentAtom e = a ∨ hbond.childAtom e = a)
 
+/-- **Proposition 11.24, printed page 121, second bullet, read on a family of
+bonds.**
+
+> "There exist at least `rho''` bonds between `M_U` and `M_D`, and each such
+> bond is connected to another bond between `M_U` and `M_D`, by a path within
+> `M_D`."
+
+The printed "each such bond" ranges over the `rho''` bonds just asserted to
+exist, not over every bond between `M_U` and `M_D`: the printed proof
+produces those bonds only for the `rho'' = v*_{l_D}` selected particle lines.
+The clause is therefore a statement about one family `E` of bonds, namely
+that every bond of `E` is joined to another bond of `E` by a path inside
+`M_D`.  The printed "path within `M_D`" is Definition 3.13's connectivity
+inside `M_D`, taken between the lower endpoints of the two bonds. -/
+def c2bCrossingJoinedFamily (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (down : Finset M.Atom)
+    (E : Finset M.BondEdge) : Prop :=
+  ∀ e ∈ E, ∀ (a : M.Atom) (ha : M.ToyCrossingDownEnd hbond down e a),
+    ∃ e' ∈ E, e' ≠ e ∧ ∃ (a' : M.Atom)
+      (ha' : M.ToyCrossingDownEnd hbond down e' a'),
+        M.SameBondComponentWithin down ⟨a, ha.1⟩ ⟨a', ha'.1⟩
+
 /-- **Proposition 11.24**, printed page 121, verbatim:
 
 > "Proposition 11.24.  Assume `M` satisfies Proposition 10.4 and
@@ -1136,18 +1159,26 @@ structure Prop1124Conclusion (M : RawIncidence)
     bigConstant * M.bondComponentNumber up ≤ rhoSecond
   /-- No atom in `M_D` is a parent of an atom in `M_U`. -/
   no_down_parent_of_up : ∀ b ∈ down, ∀ a ∈ up, ¬ M.Parent b a
-  /-- There are at least `rho''` bonds between `M_U` and `M_D`. -/
-  rhoSecond_le_crossing :
-    rhoSecond ≤ (M.toyCrossingBonds hbond up down).card
-  /-- Each bond between `M_U` and `M_D` is joined to another one by a path
-  inside `M_D`. -/
+  /-- The printed second bullet: "There exist at least `rho''` bonds between
+  `M_U` and `M_D`, and each such bond is connected to another bond between
+  `M_U` and `M_D`, by a path within `M_D`."  The printed "each such bond"
+  ranges over the `rho''` bonds just asserted to exist, so the clause is the
+  existence of a family of at least `rho''` bonds between the two parts, each
+  joined inside `M_D` to another bond of that family. -/
   crossing_joined_within_down :
-    ∀ e ∈ M.toyCrossingBonds hbond up down, ∀ a : M.Atom,
-      M.ToyCrossingDownEnd hbond down e a →
-        ∃ e' ∈ M.toyCrossingBonds hbond up down, e' ≠ e ∧
-          ∃ a' : M.Atom, M.ToyCrossingDownEnd hbond down e' a' ∧
-            ∃ (ha : a ∈ down) (ha' : a' ∈ down),
-              M.SameBondComponentWithin down ⟨a, ha⟩ ⟨a', ha'⟩
+    ∃ E ⊆ M.toyCrossingBonds hbond up down, rhoSecond ≤ E.card ∧
+      M.c2bCrossingJoinedFamily hbond down E
+
+/-- **The printed count of Proposition 11.24.**  "There exist at least
+`rho''` bonds between `M_U` and `M_D`": the joined family of the second
+bullet consists of that many bonds between the two parts. -/
+theorem c2b_rhoSecond_le_crossing (M : RawIncidence)
+    {hbond : M.BondOrientationWellFormed} {up down : Finset M.Atom}
+    {rhoSecond bigConstant : ℕ}
+    (H : M.Prop1124Conclusion hbond up down rhoSecond bigConstant) :
+    rhoSecond ≤ (M.toyCrossingBonds hbond up down).card := by
+  obtain ⟨E, hsub, hcard, _⟩ := H.crossing_joined_within_down
+  exact le_trans hcard (Finset.card_le_card hsub)
 
 
 /-! ## Lemma 11.6 inside a 2-layer model -/

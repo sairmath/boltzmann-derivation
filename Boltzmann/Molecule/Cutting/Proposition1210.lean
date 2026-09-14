@@ -91,16 +91,21 @@ page 96 and printed page 98:
   `p1210_stepOccursIn_of_indexed` show that the indexed steps are steps of that
   single run, and `p1210_exists_piece_mem_of_indexed` shows the family
   exhaustive: every atom of `M` is cut at one of the `N` steps.
-* `p1210ShapedPieces` and `p1210FourAtoms` read the four counts of (12.13) off
-  that family, and `p1210_conclusion` states (12.13) for it, so no clause can
-  be made true by passing a sub-family or an empty index set.
+* `p1210ShapedPieces` and `p1210FourAtoms` read the counts of (12.13) off that
+  family, and `p1210_conclusion` states the first three clauses of (12.13) for
+  it, so no clause can be made true by passing a sub-family or an empty index
+  set.
 * `p1210_not_pieceIsFortyFour` and `p1210_not_pieceIsThirtyThreeB` are
   `#{44} = 0` and `#{33B} = 0` along any execution of UP, from Proposition
   12.2(1).
 * `p1210OvCycle` is the cycle `theta` of the claim, "formed by ov-segments",
   presented through its endpoints; `p1210_exists_degreeIn_eq_two_of_ovCycle`
   is the printed claim "at least one atom in `A` must be deg 2 when it is cut",
-  stated for `A` a bond component of `MD`.
+  stated for `A` a bond component of `MD`.  Two of its fields,
+  `firstPort_breakFixes` and `secondPort_breakFixes`, ASSUME the printed
+  inference "which creates two fixed ends at `n`" rather than proving it, in
+  the form `p1210BreakFixes`; nothing here proves that the endpoints of a cycle
+  `theta` are of either kind.
 * `p1210_degreeIn_univ_eq_four` is the printed "full molecule" at work: a full
   molecule has no fixed end, so every atom has degree 4 before the first cut.
   `p1210_exists_turning_step` and `p1210_exists_turning_step_of_isFull`
@@ -125,36 +130,51 @@ page 96 and printed page 98:
   is the printed "cutting any deg 2 C-atom in Definition 12.1 (1) requires that
   this atom has two bottom fixed ends" -- and at a C-atom that is the anchor.
   Only the remaining case, a C-atom inside `Sq \ {q}`, uses the forest, and only
-  through `p1210ForestOneTopFixedInUp` below.
+  through `p1210ForestTopAt` below, at the configuration and the atom of the
+  printed sentence.
 * `p1210_exists_thirtyThreeA_of_turning_step` is "By Definition 12.1 (3), we
   then know that `p` belongs to a `{33A}` molecule", and
   `p1210_exists_thirtyThreeA_of_degreeIn_eq_two` prefixes it with the search
   for the turning step, so that its input is the output of the printed claim:
-  an atom of `MD` that survives to a state at which it has degree 2.
+  an atom of `MD` that survives to a state at which it has degree 2.  Because
+  the latter produces the configuration the printed forest sentence speaks
+  about, it carries that sentence in its conclusion, as the antecedent of an
+  implication, rather than as a hypothesis about a configuration not yet
+  named.
 * `p1210_card_eq_zero_of_pieceIsThirtyThreeB`,
   `p1210_card_eq_zero_of_pieceIsFortyFour`,
-  `p1210_four_le_bondComponentNumber` and `p1210_conclusion` assemble (12.13)
-  into `RawIncidence.proposition1210Conclusion` of `Section122.lean`.
+  `p1210_four_le_bondComponentNumber` and `p1210_conclusion` assemble the
+  first three clauses of (12.13), and only those three.
 
 ## What is not proved here
 
-* The forest half of the printed exclusion of degree 2 for `p`: "Suppose `p`
-  belongs to `Sq` for some `q` as in Definition 12.1 (3), since `MU` is a
-  forest, we know that `p` has at most one parent in `Sq` (otherwise we have
-  two different paths going from `p` to `q` that form a cycle in `MU`), so it
-  must have deg 3 when it is cut (the top edge at `p` corresponding to the non
-  `Sq` parent, as well as the two bottom edges at `p`, are not fixed when `p`
-  is cut; see Figure 49)".  It is the named predicate
-  `p1210ForestOneTopFixedInUp`, read at the level of ports: while an atom of
-  `MU` sits in the part `Sq \ {q}` that (MONO) governs, at most one of its two
-  top edges carries a fixed end.  (MONO) supplies the other half of the printed
-  sentence, that the two bottom edges are not fixed.  The predicate is a
-  standing property of the whole of `MU`, quantified over every configuration
-  of UP and every atom of `MU`, and it says nothing about which pieces UP cuts;
-  what is missing is the printed derivation of it from hypothesis (i), that a
-  second parent inside `Sq` would close a cycle in the forest `MU`.  This file
-  has no path theory for `IsForestIn`, so `def128_recollisionNumber_subset_le`
-  and the `ForestUnion` material are not used.
+* The two ingredients of the printed sentence "Suppose `p` belongs to `Sq` for
+  some `q` as in Definition 12.1 (3), since `MU` is a forest, we know that `p`
+  has at most one parent in `Sq` (otherwise we have two different paths going
+  from `p` to `q` that form a cycle in `MU`), so it must have deg 3 when it is
+  cut (the top edge at `p` corresponding to the non `Sq` parent, as well as the
+  two bottom edges at `p`, are not fixed when `p` is cut; see Figure 49)".
+  They are the two fields of the structure `p1210ForestTopAt`, both of them
+  about the one configuration `st` and the one atom `p` the printed sentence
+  speaks of: `oneParentBondInFocus` is the forest half, "at most one bond joins
+  `p` to a parent lying in `Sq`", and `brokenTopParentInFocus` is the step the
+  printed sentence takes silently, that a broken top ov-segment at `p` was
+  broken from inside `Sq`.  What is proved from them is the printed port count,
+  `p1210_card_fixedTopPortsIn_le_one`; (MONO) supplies the rest of the printed
+  sentence, that the two bottom edges at such a C-atom are not fixed.  Neither
+  field is derived from hypothesis (i): this file has no path theory for
+  `IsForestIn`, so `def128_recollisionNumber_subset_le` and the `ForestUnion`
+  material are not used, and `h.split.upIsForest` is used by no proof here.
+  Nor is `brokenTopParentInFocus` derived from the phase structure of
+  Definition 12.1(3); that would need the history of the execution, not just
+  the configuration reached.
+  An earlier version of this predicate quantified over an arbitrary `UpState`,
+  and was therefore FALSE exactly for the printed configuration: at the state
+  `⟨{p}, {p}, ∅⟩` both top ov-segments at `p` are broken, so it forced every
+  C-atom of `MU` to have at most one parent, while the printed `p` has two, one
+  in `Sq` and one outside it.  The present form is asked for only at a
+  configuration UP reaches that carries `UpInvariant`, through
+  `p1210ForestTopIn`, which is why the printed configuration satisfies it.
 * The cycle `theta` of the claim is supplied as the data `p1210OvCycle`.
   Producing one from `rho(A) > 0`, that is, extracting a cycle "formed by
   ov-segments" from a positive circuit rank, is not carried out; and
@@ -184,8 +204,18 @@ page 96 and printed page 98:
   `MU`, hence outside `A`, and belongs to a `{33A}` molecule.  The first
   printed alternative is the negation of the standing hypothesis
   `p1210NoThirtyThreeAIn`, not something this file records.  Accordingly
-  `p1210_conclusion` carries the whole clause as the explicit hypothesis
-  `hprintedCount`, verbatim.
+  PROPOSITION 12.10 IS DELIVERED HERE WITHOUT ITS `#{33A}` BOUND:
+  `p1210_conclusion` states the first three clauses of (12.13) and nothing
+  else, and does not build the record
+  `RawIncidence.proposition1210Conclusion` of `Section122.lean`, whose fourth
+  field is that bound.  Building that record here would mean assuming the
+  bound, and a clause assumed is a clause not proved.
+* `p1210NoThirtyThreeAIn` and `p1210FirstDegTwoCutIn` are both quantified over
+  every execution running between the two states they name, rather than over
+  the prefix of the one execution at hand.  That makes them stronger than the
+  printed "no atom in `A` belongs to a `{33A}` molecule" and "`n` is the first
+  atom in `A` that has deg 2 when it is cut" along the execution at hand, so
+  the theorems taking them are correspondingly weaker.
 * `p1210_fibre_card_le_four` is an honest pigeonhole over abstract finite sets,
   but `p1210_cyclicComponentNumber_le_four_mul_of_assignment` and
   `p1210_cyclicComponentNumber_div_four_le_of_assignment` prove nothing about
@@ -208,16 +238,16 @@ page 96 and printed page 98:
   not produce it.  Closing this gap needs `p1210FirstDegTwoCutIn`,
   `p1210_exists_turning_step` and `p1210_exists_degreeIn_eq_two_of_ovCycle`
   restated over an indexed execution.
-* The two headline theorems are not used by `p1210_conclusion`: its four counts
-  are the two zeros, `hfours` and `hprintedCount`, so the deg-2 / `{33A}`
-  machinery is not what proves (12.13) here.  `p1210_down_eq_sdiff`,
+* The two headline theorems are not used by `p1210_conclusion`: its three
+  counts are the two zeros and `hfours`, so the deg-2 / `{33A}` machinery is
+  not what proves the clauses stated there.  `p1210_down_eq_sdiff`,
   `p1210_cyclicComponentNumber_up_eq_zero`, `p1210_one_le_bondComponentNumber`,
   `p1210_four_le_one_of_connected`, `p1210_piece_eq_singleton_of_pieceIsFour`
   and `p1210_breakFixes_of_cAtom` record parts of the statement but are used by
   nothing here.
 * Nothing in the repository imports this module, and
-  `RawIncidence.proposition1210Conclusion` of `Section122.lean` has no other
-  consumer.
+  `RawIncidence.proposition1210Conclusion` of `Section122.lean` now has no
+  consumer at all.
 -/
 
 set_option autoImplicit false
@@ -1125,8 +1155,18 @@ theorem p1210_ovParentIn_of_mem_up (M : RawIncidence)
     exact hsplit.not_mem_up_of_mem_down hpdown hp
   · exact hov
 
-/-- **NOT PROVED HERE.**  The forest half of the printed exclusion of degree 2
-for `p`, printed page 139:
+/-- **An execution of UP witnesses reachability.**  The predicate below is
+stated only for the configurations that UP actually reaches, and an execution
+recorded by `UpRun` supplies exactly that. -/
+theorem p1210_upReaches_of_upRun (M : RawIncidence) {st fin : UpState M}
+    (hrun : M.UpRun st fin) : M.UpReaches st fin := by
+  induction hrun with
+  | nil _ => exact Relation.ReflTransGen.refl
+  | @cons _ _ _ A hstep _ ih =>
+      exact Relation.ReflTransGen.head ⟨A, hstep⟩ ih
+
+/-- **NOT PROVED HERE.**  The two ingredients of the printed sentence about
+the top edges at `p`, printed page 139:
 
 > "Suppose `p` belongs to `Sq` for some `q` as in Definition 12.1 (3), since
 > `MU` is a forest, we know that `p` has at most one parent in `Sq` (otherwise
@@ -1135,24 +1175,96 @@ for `p`, printed page 139:
 > corresponding to the non `Sq` parent, as well as the two bottom edges at `p`,
 > are not fixed when `p` is cut; see Figure 49)."
 
-The printed sentence is read here at the level of ports: while an atom of `MU`
-sits in the part `Sq \ {q}` of a descendant set that (MONO) governs, at most one
-of its two top edges carries a fixed end.  (MONO) itself supplies the other
-half of the printed sentence, that the two bottom edges at such a C-atom are
-not fixed, so that this predicate and (MONO) together give the printed degree
-bound.
+Both clauses speak about the single configuration `st` and the single atom `p`
+of the printed sentence.  Neither is the printed conclusion "at most one top
+edge at `p` is fixed"; that conclusion is derived from the two of them in
+`p1210_card_fixedTopPortsIn_le_one`.
 
-This is a standing structural property of the whole of `MU`, quantified over
-every configuration of UP and every atom of `MU`; it is *not* a statement about
-the one step or the one atom that the theorem below concludes about, and it
-says nothing about which pieces UP cuts.  What is not formalized is the printed
-derivation of it from hypothesis (i): that a second parent inside `Sq` would
-close a cycle in the forest `MU`.  See the module gap list. -/
-def p1210ForestOneTopFixedInUp (M : RawIncidence) (up : Finset M.Atom) :
+* `oneParentBondInFocus` is the forest half, "`p` has at most one parent in
+  `Sq`", read as "at most one bond joins `p` to a parent lying in `Sq`" -- the
+  reading the printed sentence itself uses when it speaks of "the top edge at
+  `p` corresponding to the non `Sq` parent".  Two bonds joining one pair of
+  atoms are excluded by Proposition 10.4(2), so nothing is lost by indexing the
+  parents by their bonds.  `Sq` is `st.focus`, which `UpInvariant` identifies
+  with the surviving descendant set of Definition 12.1(2).
+* `brokenTopParentInFocus` is the step from "parent in `Sq`" to "fixed top
+  end", which the printed sentence takes silently: a top ov-segment at `p` that
+  has been broken was broken from inside `Sq`.  That is what holds in the
+  printed configuration, because the phase of Definition 12.1(3) cuts only
+  atoms of `Sq`, while at the start of the phase the focus is empty and (MONO)
+  leaves `p` with no top fixed end at all.
+
+The printed configuration satisfies both clauses.  There `p` has two parents,
+one in `Sq` and one outside it; the outside one is still uncut when `p` is cut,
+so the top edge to it is intact and `brokenTopParentInFocus` is met by the
+`Sq` parent alone, while `oneParentBondInFocus` is the printed consequence of
+hypothesis (i).  This is the point at which the earlier global form of this
+predicate was wrong: quantified over an arbitrary `UpState`, it forced every
+C-atom of `MU` to have at most one parent altogether -- for instance at
+`⟨{p}, {p}, ∅⟩`, where both top ov-segments at `p` are broken -- which the
+printed `p`, with its two parents, violates.  See the module gap list. -/
+structure p1210ForestTopAt (M : RawIncidence) (st : UpState M) (p : M.Atom) :
+    Prop where
+  /-- "`p` has at most one parent in `Sq`", the parents indexed by their
+  bonds. -/
+  oneParentBondInFocus : ∀ (e f : M.Edge) (b c : M.Atom), b ∈ st.focus →
+    c ∈ st.focus → M.ParentVia e b p → M.ParentVia f c p → e = f
+  /-- A broken top ov-segment at `p` is the bond to a parent of `p` in `Sq`. -/
+  brokenTopParentInFocus : ∀ r : M.Port, r ∈ M.topPortsAt p →
+    ¬ M.SegmentIntact st.remaining (M.portEdge r) →
+      ∃ b : M.Atom, b ∈ st.focus ∧ M.ParentVia (M.portEdge r) b p
+
+/-- **The printed sentence at the configuration that Definition 12.1(3) has
+reached**, printed page 139.
+
+The scope is the printed one.  The configuration is one that UP reaches from
+the initial configuration and that carries the structural invariant, so
+`st.focus` really is the surviving descendant set `Sq` of Definition 12.1(2);
+the atoms are the atoms of `MU` lying in `Sq \ {q}`, which is where Definition
+12.1(3) cuts and where (MONO) forbids bottom fixed ends.  A configuration UP
+cannot reach, or one whose anchor violates `UpInvariant.anchor_spec` -- the
+state `⟨{p}, {p}, ∅⟩` is both -- puts no condition on `M` whatsoever. -/
+def p1210ForestTopIn (M : RawIncidence) (up : Finset M.Atom) (st : UpState M) :
     Prop :=
-  ∀ (st : UpState M) (a : M.Atom), a ∈ up → a ∈ st.remaining →
-    a ∈ st.focus \ st.anchor → M.atomKind a = .C →
-      (M.fixedPortsIn st.remaining a ∩ M.topPortsAt a).card ≤ 1
+  M.UpReaches (M.initialUpState) st → M.UpInvariant st →
+    ∀ p ∈ up, p ∈ st.focus \ st.anchor → M.p1210ForestTopAt st p
+
+/-- **"so it must have deg 3 when it is cut"**, the port count of the printed
+sentence, printed page 139.
+
+The two printed ingredients of `p1210ForestTopAt` give the printed statement
+about the top edges at `p`.  A fixed end at `p` sits on a broken maximal
+ov-segment, since a full molecule has no fixed end to start with
+(`isFull_iff_no_fixedEnd`); a broken top ov-segment at `p` is the bond to a
+parent of `p` inside `Sq`; the forest leaves at most one such bond; and a bond
+carries exactly one top port, by `BondOrientationWellFormed`.  So at most one
+of the two top ports of `p` is fixed. -/
+theorem p1210_card_fixedTopPortsIn_le_one (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (hfull : M.IsFull)
+    {st : UpState M} {p : M.Atom} (hforest : M.p1210ForestTopAt st p) :
+    (M.fixedPortsIn st.remaining p ∩ M.topPortsAt p).card ≤ 1 := by
+  classical
+  have hbroken : ∀ r : M.Port, r ∈ M.fixedPortsIn st.remaining p →
+      ¬ M.SegmentIntact st.remaining (M.portEdge r) := by
+    intro r hr hint
+    have hform := ((M.mem_fixedPortsIn st.remaining p r).mp hr).2
+    rw [M.portForm_of_intact hint] at hform
+    exact M.isFull_iff_no_fixedEnd.mp hfull (M.portEdge r) hform
+  refine Finset.card_le_one.mpr ?_
+  intro r₁ h₁ r₂ h₂
+  rw [Finset.mem_inter] at h₁ h₂
+  obtain ⟨b₁, hb₁, hvia₁⟩ :=
+    hforest.brokenTopParentInFocus r₁ h₁.2 (hbroken r₁ h₁.1)
+  obtain ⟨b₂, hb₂, hvia₂⟩ :=
+    hforest.brokenTopParentInFocus r₂ h₂.2 (hbroken r₂ h₂.1)
+  have hedge : M.portEdge r₁ = M.portEdge r₂ :=
+    hforest.oneParentBondInFocus _ _ b₁ b₂ hb₁ hb₂ hvia₁ hvia₂
+  have hcard := hbond.topPort_card (M.portEdge r₁) hvia₁.1
+  refine Finset.card_le_one.mp (le_of_eq hcard) r₁ ?_ r₂ ?_
+  · exact (M.mem_portsOfEdgeOnSide _ _ _).mpr
+      ⟨rfl, ((M.mem_topPortsAt p r₁).mp h₁.2).2⟩
+  · exact (M.mem_portsOfEdgeOnSide _ _ _).mpr
+      ⟨hedge.symm, ((M.mem_topPortsAt p r₂).mp h₂.2).2⟩
 
 /-- **"Since `p` is cut before `n`, it cannot be cut in Definition 12.1 (1) (as
 cutting any deg 2 C-atom in Definition 12.1 (1) requires that this atom has two
@@ -1175,17 +1287,22 @@ fixed end.  Then `p` has degree at least three:
   a top fixed end, so all fixed ends are bottom, and the printed "two bottom
   fixed ends" is contradicted by the free bottom port `r`;
 * at a C-atom inside `Sq \ {q}`, (MONO) forbids a bottom fixed end and
-  `p1210ForestOneTopFixedInUp` leaves at most one top fixed end.
+  `p1210ForestTopIn`, through `p1210_card_fixedTopPortsIn_le_one`, leaves at
+  most one top fixed end.
 
-This is the printed exclusion of Definition 12.1(1) for `p`, and it excludes
-degree 2 for `p` at every other step as well. -/
+This is the printed exclusion of Definition 12.1(1) for `p`.  Only the last of
+the four cases appeals to the printed forest sentence, and it appeals to it at
+the configuration named in the statement and for the atom named there: `st` is
+a configuration UP reaches, carrying `UpInvariant` and `MonoProperty`, and the
+atom is the `p` of the printed sentence, in `st.focus \ st.anchor`. -/
 theorem p1210_degreeIn_ne_two_of_mem_up (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
     (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
     (hbottom : M.AtomsHaveTwoBottomPorts)
     {hbond : M.BondOrientationWellFormed} {up down : Finset M.Atom}
-    (hsplit : M.UpDownSplit hbond up down)
-    (hforest : M.p1210ForestOneTopFixedInUp up) {st : UpState M}
+    (hsplit : M.UpDownSplit hbond up down) {st : UpState M}
+    (hreach : M.UpReaches (M.initialUpState) st) (hinv : M.UpInvariant st)
+    (hforest : M.p1210ForestTopIn up st)
     (hmono : M.MonoProperty st) {n p : M.Atom} (hn : n ∈ down) (hp : p ∈ up)
     (hnp : n ≠ p)
     (hov : M.OvParentIn st.remaining n p ∨ M.OvParentIn st.remaining p n) :
@@ -1221,7 +1338,8 @@ theorem p1210_degreeIn_ne_two_of_mem_up (M : RawIncidence)
             | top => rfl
             | bottom =>
                 exact absurd hx.2 (hmono.1 x (hx.1 ▸ hD) (hx.1 ▸ hkind) hsx)
-          have hone := hforest st p hp hprem hD hkind
+          have hone := M.p1210_card_fixedTopPortsIn_le_one hbond
+            hsplit.full (hforest hreach hinv p hp hD)
           rwa [Finset.inter_eq_left.mpr hsub] at hone
         · have hmemU : p ∈ st.remaining \ (st.focus \ st.anchor) :=
             Finset.mem_sdiff.mpr ⟨hprem, hD⟩
@@ -1326,9 +1444,10 @@ case analysis of `p1210_pieceIsThirtyThreeA_or_degreeIn_eq_two` leaves only the
 `hbefore` is no more than the defining property of "the cutting operation that
 turns `n` into deg 2"; that `n` has degree 3 there rather than 4 is derived in
 `p1210_pieceIsThirtyThreeA_or_degreeIn_eq_three`, not assumed.  The only
-hypothesis of the printed argument that is not proved is `hforest`, and it is a
-standing property of `MU` at every configuration of UP, not a statement about
-this step or this piece. -/
+hypothesis of the printed argument that is not proved is `hforest`, and it is
+asked for at the configuration `st₀` of this very step, which the execution
+`hocc` reaches from the initial configuration; see `p1210ForestTopIn` for why
+the printed configuration satisfies it. -/
 theorem p1210_exists_thirtyThreeA_of_turning_step (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
     (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
@@ -1342,7 +1461,7 @@ theorem p1210_exists_thirtyThreeA_of_turning_step (M : RawIncidence)
       (M.componentOfAtomIn down ⟨n, hn⟩))
     (hfirst : M.p1210FirstDegTwoCutIn (M.initialUpState) stn
       (M.componentOfAtomIn down ⟨n, hn⟩))
-    (hforest : M.p1210ForestOneTopFixedInUp up)
+    (hforest : M.p1210ForestTopIn up st₀)
     (hnrem : n ∈ st₀'.remaining)
     (hbefore : M.degreeIn st₀.remaining n ≠ 2)
     (hafterDeg : M.degreeIn st₀'.remaining n = 2) :
@@ -1381,7 +1500,8 @@ theorem p1210_exists_thirtyThreeA_of_turning_step (M : RawIncidence)
       h33A | hdeg2
     · exact h33A
     · exact absurd hdeg2 (M.p1210_degreeIn_ne_two_of_mem_up hpath hacyclic
-        hreg htop hbottom hsplit hforest hmono₀ hn hpup hnp hov)
+        hreg htop hbottom hsplit (M.p1210_upReaches_of_upRun hocc.1) hinv₀
+        hforest hmono₀ hn hpup hnp hov)
 
 /-! ## One execution of UP, indexed step by step -/
 
@@ -1626,11 +1746,19 @@ theorem p1210_card_eq_zero_of_pieceIsFortyFour {iota : Type*}
   exact M.p1210_not_pieceIsFortyFour hpath hacyclic hreg htop hbottom h104
     hcTop (hocc i) ⟨m, by rw [hpair]; exact Finset.mem_insert_self m {k}⟩ hi
 
-/-- **Proposition 12.10, (12.13)**, printed page 139, assembled into the record
-`RawIncidence.proposition1210Conclusion` of `Section122.lean`:
+/-- **Proposition 12.10, (12.13) WITHOUT ITS `#{33A}` CLAUSE**, printed page
+139:
 
 > "after applying the algorithm UP, we have that `#{33B} = #{44} = 0`, and
 >       `#{4} <= #comp(M)`,   and   `#{33A} >= #cyc.comp(MD)/4`."     (12.13)
+
+Three of the four clauses of (12.13) are stated here.  The fourth,
+`#{33A} >= #cyc.comp(MD)/4`, is NOT delivered by this file at all and is not
+stated: this file formalizes neither the printed conclusion paragraph nor
+Remark 10.5, and it attaches no particle-line theory to `MD`.  Accordingly the
+record `RawIncidence.proposition1210Conclusion` of `Section122.lean`, whose
+fourth field is that clause, is not built here; building it would need the
+clause as a hypothesis, and a conclusion assumed is a conclusion not proved.
 
 The hypotheses are the record `p1210Hypotheses`, so `MU`, `MD`, fullness and
 both printed hypotheses (i) and (ii) are in force and `MD` is the `down` of the
@@ -1641,20 +1769,16 @@ its steps: `state 0` is the initial configuration, `state (i+1)` is reached
 from `state i` by the legal step that cuts `piece i`, and `state N` has nothing
 left.  The first conclusion records the resulting exhaustiveness, that every
 atom of `M` is cut at one of the `N` indexed steps; in particular the index set
-cannot be shrunk or emptied, since `hfin` would then fail.  The four counts are
-read off that family: `#{33B}`, `#{44}` and `#{33A}` are the numbers of distinct
-pieces of that shape it cuts (`p1210ShapedPieces`), and `#{4}` is the number of
-atoms it cuts as `{4}` molecules (`p1210FourAtoms`), which by Definition 8.11(3)
-is the number of `{4}` molecules (`p1210_piece_eq_singleton_of_pieceIsFour`).
+cannot be shrunk or emptied, since `hfin` would then fail.  The counts are read
+off that family: `#{33B}` and `#{44}` are the numbers of distinct pieces of
+that shape it cuts (`p1210ShapedPieces`), and `#{4}` is the number of atoms it
+cuts as `{4}` molecules (`p1210FourAtoms`), which by Definition 8.11(3) is the
+number of `{4}` molecules (`p1210_piece_eq_singleton_of_pieceIsFour`).
 
-Of the four clauses, only the first two are proved here, from Proposition
+Of the three clauses stated, the two zeros are proved from Proposition
 12.2(1).  The third rests on the hypothesis `hfours`, which is Proposition
-12.2(2) together with its unformalized reduction to the components of `M`.  The
-fourth is not proved at all and is carried as the explicit hypothesis
-`hprintedCount`, which is that clause verbatim: this file formalizes neither the
-printed conclusion paragraph nor Remark 10.5, and it attaches no particle-line
-theory to `MD`, so presenting the clause as established would be false.  All of
-this is listed in the module gap list. -/
+12.2(2) together with its unformalized reduction to the components of `M`.  All
+of this is listed in the module gap list. -/
 theorem p1210_conclusion (M : RawIncidence)
     {hbond : M.BondOrientationWellFormed} {up down : Finset M.Atom}
     (h : M.p1210Hypotheses hbond up down) (N : ℕ) (state : ℕ → UpState M)
@@ -1665,26 +1789,21 @@ theorem p1210_conclusion (M : RawIncidence)
         (p1210StepPiece N piece),
       ∀ b ∈ M.p1210FourAtoms (p1210StepState N state) (p1210StepPiece N piece),
         M.SameBondComponentWithin (Finset.univ : Finset M.Atom)
-            ⟨a, Finset.mem_univ a⟩ ⟨b, Finset.mem_univ b⟩ → a = b)
-    (hprintedCount : M.cyclicComponentNumber hbond down ≤
-      4 * (M.p1210ShapedPieces (p1210StepState N state) (p1210StepPiece N piece)
-        M.PieceIsThirtyThreeA).card) :
+            ⟨a, Finset.mem_univ a⟩ ⟨b, Finset.mem_univ b⟩ → a = b) :
     (∀ a : M.Atom, ∃ i : Fin N, a ∈ p1210StepPiece N piece i) ∧
-      M.proposition1210Conclusion hbond down
+      (M.p1210ShapedPieces (p1210StepState N state) (p1210StepPiece N piece)
+          M.PieceIsThirtyThreeB).card = 0 ∧
         (M.p1210ShapedPieces (p1210StepState N state) (p1210StepPiece N piece)
-          M.PieceIsThirtyThreeB).card
-        (M.p1210ShapedPieces (p1210StepState N state) (p1210StepPiece N piece)
-          M.PieceIsFortyFour).card
-        (M.p1210FourAtoms (p1210StepState N state)
-          (p1210StepPiece N piece)).card
-        (M.p1210ShapedPieces (p1210StepState N state) (p1210StepPiece N piece)
-          M.PieceIsThirtyThreeA).card := by
+            M.PieceIsFortyFour).card = 0 ∧
+          (M.p1210FourAtoms (p1210StepState N state)
+              (p1210StepPiece N piece)).card ≤
+            M.bondComponentNumber (Finset.univ : Finset M.Atom) := by
   have hcTop : M.NoCTopFixedEnd := M.p1210_noCTopFixedEnd_of_isFull h.split.full
   have hocc : ∀ i : Fin N,
       M.StepOccursIn (M.initialUpState) (state N) (p1210StepState N state i)
         (p1210StepPiece N piece i) (p1210StepNext N state i) :=
     fun i => M.p1210_stepOccursIn_of_indexed state piece hstart hsteps i.2
-  refine ⟨?_, ⟨?_, ?_, ?_, ?_⟩⟩
+  refine ⟨?_, ?_, ?_, ?_⟩
   · intro a
     obtain ⟨i, hi, ha⟩ := M.p1210_exists_piece_mem_of_indexed state piece
       hstart hsteps hfin a
@@ -1700,7 +1819,6 @@ theorem p1210_conclusion (M : RawIncidence)
   · exact M.p1210_four_le_bondComponentNumber
       (M.p1210FourAtoms (p1210StepState N state) (p1210StepPiece N piece))
       hfours
-  · exact hprintedCount
 
 /-! ## The two headline statements under the hypothesis record -/
 
@@ -1735,8 +1853,9 @@ turns `n` into deg 2 lies in `MU` and belongs to a `{33A}` molecule.
 `hbefore` says only that the step is the one that turns `n` into deg 2; that `n`
 has degree 3 there, and not 4, is derived and not assumed, and so is the
 exclusion of Definition 12.1(1) for `p`.  What is still assumed is `hforest`,
-the forest half of that exclusion, and `hfirst`, the printed "suppose `n in A`
-is the first atom in `A` that has deg 2 when it is cut". -/
+the forest half of that exclusion at the configuration `st₀` of this step, and
+`hfirst`, the printed "suppose `n in A` is the first atom in `A` that has deg 2
+when it is cut". -/
 theorem p1210_exists_thirtyThreeA_of_hypotheses (M : RawIncidence)
     {hbond : M.BondOrientationWellFormed} {up down : Finset M.Atom}
     (h : M.p1210Hypotheses hbond up down) {fin stn st₀ st₀' : UpState M}
@@ -1747,7 +1866,7 @@ theorem p1210_exists_thirtyThreeA_of_hypotheses (M : RawIncidence)
       (M.componentOfAtomIn down ⟨n, hn⟩))
     (hfirst : M.p1210FirstDegTwoCutIn (M.initialUpState) stn
       (M.componentOfAtomIn down ⟨n, hn⟩))
-    (hforest : M.p1210ForestOneTopFixedInUp up)
+    (hforest : M.p1210ForestTopIn up st₀)
     (hnrem : n ∈ st₀'.remaining)
     (hbefore : M.degreeIn st₀.remaining n ≠ 2)
     (hafterDeg : M.degreeIn st₀'.remaining n = 2) :
@@ -1767,7 +1886,13 @@ execution.  Its input, "`n` in `MD` survives to a state of the execution at
 which it has degree 2", is exactly what the printed claim
 `p1210_exists_degreeIn_eq_two_of_hypotheses` delivers; what still separates the
 two halves is the printed "suppose `n in A` is the first atom in `A` that has
-deg 2 when it is cut", carried here as `hfirst`. -/
+deg 2 when it is cut", carried here as `hfirst`.
+
+The printed forest sentence is not a hypothesis of this theorem: the turning
+step, and with it the configuration `st₀` the sentence speaks about, is
+produced by the proof, so the sentence can only be asked for afterwards.  It is
+therefore carried in the conclusion, as the implication whose antecedent is
+`p1210ForestTopIn` at the configuration just produced. -/
 theorem p1210_exists_thirtyThreeA_of_degreeIn_eq_two (M : RawIncidence)
     {hbond : M.BondOrientationWellFormed} {up down : Finset M.Atom}
     (h : M.p1210Hypotheses hbond up down) {fin stn : UpState M}
@@ -1777,15 +1902,15 @@ theorem p1210_exists_thirtyThreeA_of_degreeIn_eq_two (M : RawIncidence)
     (hno33A : M.p1210NoThirtyThreeAIn (M.initialUpState) fin
       (M.componentOfAtomIn down ⟨n, hn⟩))
     (hfirst : M.p1210FirstDegTwoCutIn (M.initialUpState) stn
-      (M.componentOfAtomIn down ⟨n, hn⟩))
-    (hforest : M.p1210ForestOneTopFixedInUp up) :
+      (M.componentOfAtomIn down ⟨n, hn⟩)) :
     ∃ (st₀ : UpState M) (A : Finset M.Atom) (st₀' : UpState M),
       M.StepOccursIn (M.initialUpState) stn st₀ A st₀' ∧
-        ∃ p ∈ A, p ∈ up ∧ M.PieceIsThirtyThreeA st₀.remaining A := by
+        (M.p1210ForestTopIn up st₀ →
+          ∃ p ∈ A, p ∈ up ∧ M.PieceIsThirtyThreeA st₀.remaining A) := by
   obtain ⟨st₀, A, st₀', hocc, hnrem', hbefore, hafterDeg⟩ :=
     M.p1210_exists_turning_step_of_isFull h.split.full h.topPorts h.bottomPorts
       hrun hnrem hdeg
-  exact ⟨st₀, A, st₀', hocc,
+  exact ⟨st₀, A, st₀', hocc, fun hforest =>
     M.p1210_exists_thirtyThreeA_of_hypotheses h hocc hafter hn hno33A hfirst
       hforest hnrem' hbefore hafterDeg⟩
 

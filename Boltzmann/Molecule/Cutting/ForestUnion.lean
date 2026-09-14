@@ -75,10 +75,14 @@ sets.
   of `A`", whereas pages 122 and 148 say "a unique edge" and "exactly one
   bond".  Existence of the joining bond is not used by the forest argument
   and is not formalized here.
-* Printed page 122 assumes more than `IsForestIn A`: it assumes that *each
-  component* of `M_(lD:lU)` "is a tree by itself".  `IsForestIn A` only says
-  that `A` carries no cycle.  The counting below needs no more than that, so
-  the stronger per-component premise is not expressed here.
+* Printed page 122 phrases its hypothesis per component -- each component of
+  `M_(lD:lU)` "is a tree by itself" -- where `IsForestIn A` says that `A` as a
+  whole carries no cycle.  These are EQUIVALENT, not a weakening:
+  `p1124_recollisionNumber_eq_sum_components` of `Proposition1124.lean` proves
+  `rho(A)` is the sum of `rho` over the components of `A`, every summand is
+  nonnegative by Remark 3.14, and each component has exactly one component, so
+  `rho(A) = 0` holds exactly when every component is a tree.  Nothing is lost by
+  taking the whole-set form here.
 * The origin of the uniqueness on page 122 -- each component of `M_(lD:lU)`
   "intersects a unique particle line in `r(M_{lU})`" -- is not in this file,
   and neither is the page 123 component bound `#comp(M_U) <= s_{lU}` that the

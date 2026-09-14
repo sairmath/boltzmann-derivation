@@ -2,6 +2,7 @@ import Boltzmann.Molecule.Cutting.Section11Support
 import Boltzmann.Molecule.Cutting.Section122
 import Boltzmann.Molecule.Cutting.PLExceptions
 import Boltzmann.Molecule.Cutting.ForestUnion
+import Boltzmann.Molecule.Cutting.EntryExit
 
 /-!
 # Proposition 11.24: the four remaining clauses
@@ -10,10 +11,11 @@ Locked source: arXiv:2408.07818v3 (Deng-Hani-Ma), printed pages 121-123.
 
 `Boltzmann.Molecule.Cutting.Section11Support` carries Definition 11.23 as
 `Definition1123LayerSelection` and the conclusion of Proposition 11.24 as
-`Prop1124Conclusion`, and proves four of the eight clauses.  This file proves
-the other four: that `M_U` is a forest, that its number of components is
-negligible, that there are at least `rho''` bonds between `M_U` and `M_D`, and
-that each such bond is joined to another one by a path inside `M_D`.
+`Prop1124Conclusion`, and proves four of the seven clauses.  This file proves
+the other three: that `M_U` is a forest, that its number of components is
+negligible, and the printed second bullet, that there are at least `rho''`
+bonds between `M_U` and `M_D` each of which is joined to another one of them
+by a path inside `M_D`.
 
 ## Definition 11.23, printed page 121, verbatim
 
@@ -135,25 +137,37 @@ from them is carried explicitly:
 * `P1124UniqueAttachment` is the printed "each tree connected to the original
   forest by a unique edge", which the printed proof reads off from "intersects
   a unique particle line in `r(M_{l_U})`".
+* `P1124FirstExit` carries the printed path of the last paragraph, one for
+  each selected particle line, together with the two printed reasons why that
+  path meets `M_D` and leaves it again: "because the above-stated property of
+  `p` will not hold without layer `l_D`", and "because `M_D` by itself does
+  not contain a cycle".  Both reasons are separately published facts about the
+  layers, which this development does not carry.
 * `P1124EntryData` is the printed "the first entry bond must be connected to
-  `p` via `M_(l_D : l_U)`, and is thus in bijection with `p`".
-* `P1124FirstExit` is the printed "By considering the first entry and first
-  exit at `M_D`, we obtain two bonds between `M_U` and `M_D` that are
-  connected within `M_D`", stated as the existence of a walk inside `M_D`.
+  `p` via `M_(l_D : l_U)`, and is thus in bijection with `p`", stated at the
+  first entry bond of that path.
 
-Nothing else is assumed: the forest arithmetic, the component counting, the
-ascent repetition and the assembly are proved here.
+Nothing else is assumed.  In particular the printed "By considering the first
+entry and first exit at `M_D`, we obtain two bonds between `M_U` and `M_D`
+that are connected within `M_D`" is no longer assumed: it is proved, from
+`ee_exists_crossing_bonds` of `Boltzmann.Molecule.Cutting.EntryExit`, and the
+printed distinctness of the two bonds is proved here from the forest property
+of `M_D`.  So are the forest arithmetic, the component counting, the ascent
+repetition and the assembly.
 
-Two further readings are recorded.  First, the printed second bullet of
-Proposition 11.24 says "There exist at least `rho''` bonds between `M_U` and
-`M_D`, and each such bond is connected to another bond between `M_U` and
-`M_D`, by a path within `M_D`", and its printed proof produces the joining
-path for the `rho''` first entry bonds it constructs; the field
-`Prop1124Conclusion.crossing_joined_within_down` of `Section11Support` asks
-for it at every bond between `M_U` and `M_D`, so `P1124FirstExit` is stated
-at every such bond too.  Second, the two printed constants `C` and `(C')^l`
-of (11.20) are separate, while `Definition1123LayerSelection` carries a single
-constant; the negligibility clause therefore names the second one explicitly.
+Two readings are recorded.  First, the printed second bullet of Proposition
+11.24 says "There exist at least `rho''` bonds between `M_U` and `M_D`, and
+each such bond is connected to another bond between `M_U` and `M_D`, by a path
+within `M_D`"; its "each such bond" ranges over the `rho''` bonds just
+asserted to exist, not over every bond between `M_U` and `M_D`, because the
+printed proof produces the joining path only for the `rho'' = v*_{l_D}`
+selected particle lines.  The conclusion is recorded that way by
+`Prop1124Conclusion.crossing_joined_within_down` of `Section11Support`, and
+the family produced here is made of the first entry bonds of the printed paths
+together with their first exit bonds.  Second, the two printed constants `C`
+and `(C')^l` of (11.20) are separate, while `Definition1123LayerSelection`
+carries a single constant; the negligibility clause therefore names the second
+one explicitly.
 -/
 
 set_option autoImplicit false
@@ -925,67 +939,323 @@ theorem p1124_selectedLines_card (M : RawIncidence)
   unfold p1124SelectedLines definition1123VStar
   congr 1
 
-/-- **The printed first-entry bond, as carried data.**
+/-! ### Two bonds between `M_U` and `M_D`, connected within `M_D` -/
 
-> "moreover the first entry bond must be connected to `p` via `M_(l_D : l_U)`,
-> and is thus in bijection with `p`."
+/-- **The printed "two bonds between `M_U` and `M_D` that are connected within
+`M_D`".**  Each of `e` and `e'` has exactly one endpoint in `M_D`, the other
+endpoint lying in `M_U`, and the two `M_D`-endpoints lie in one component of
+`M_D`. -/
+def c2bJoinedPair (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (up down : Finset M.Atom)
+    (e e' : M.BondEdge) : Prop :=
+  ∃ (a b a' b' : M.Atom) (hcross : M.eeCrossesAt hbond down e a b)
+    (hcross' : M.eeCrossesAt hbond down e' a' b'), b ∈ up ∧ b' ∈ up ∧
+      M.SameBondComponentWithin down ⟨a, hcross.1⟩ ⟨a', hcross'.1⟩
 
-The map carrying a selected particle line to the first bond by which the
-printed path enters `M_D`, together with the printed statement that it lands
-among the bonds between `M_U` and `M_D` and that it is in bijection with the
-line.  Proposition 10.4 and the first-entry construction are not available in
-this development, so this is a hypothesis. -/
-structure P1124EntryData (M : RawIncidence)
+/-- Being connected within `M_D` does not depend on the order of the two
+bonds. -/
+theorem c2b_joinedPair_symm (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {up down : Finset M.Atom}
+    {e e' : M.BondEdge} (h : M.c2bJoinedPair hbond up down e e') :
+    M.c2bJoinedPair hbond up down e' e := by
+  obtain ⟨a, b, a', b', hcross, hcross', hb, hb', hsame⟩ := h
+  exact ⟨a', b', a, b, hcross', hcross, hb', hb,
+    Relation.EqvGen.symm _ _ hsame⟩
+
+/-- A bond with one endpoint in `M_D` and the other in `M_U` is a bond between
+`M_U` and `M_D` in the sense of Definition 11.1 (4). -/
+theorem c2b_mem_toyCrossingBonds (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {up down : Finset M.Atom}
+    {e : M.BondEdge} {a b : M.Atom}
+    (hcross : M.eeCrossesAt hbond down e a b) (hb : b ∈ up) :
+    e ∈ M.toyCrossingBonds hbond up down := by
+  obtain ⟨ha, _, hjoins⟩ := hcross
+  rw [M.toy_mem_toyCrossingBonds hbond up down e]
+  rcases hjoins with ⟨hp, hc⟩ | ⟨hp, hc⟩
+  · refine Or.inr ⟨?_, ?_⟩
+    · rw [hp]
+      exact ha
+    · rw [hc]
+      exact hb
+  · refine Or.inl ⟨?_, ?_⟩
+    · rw [hp]
+      exact hb
+    · rw [hc]
+      exact ha
+
+/-- Both bonds of such a pair are bonds between `M_U` and `M_D`. -/
+theorem c2b_joinedPair_mem (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {up down : Finset M.Atom}
+    {e e' : M.BondEdge} (h : M.c2bJoinedPair hbond up down e e') :
+    e ∈ M.toyCrossingBonds hbond up down ∧
+      e' ∈ M.toyCrossingBonds hbond up down := by
+  obtain ⟨_, _, _, _, hcross, hcross', hb, hb', _⟩ := h
+  exact ⟨M.c2b_mem_toyCrossingBonds hbond hcross hb,
+    M.c2b_mem_toyCrossingBonds hbond hcross' hb'⟩
+
+/-- The `M_D`-endpoint of such a bond is a lower endpoint in the sense of
+`ToyCrossingDownEnd`. -/
+theorem c2b_toyCrossingDownEnd (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {down : Finset M.Atom}
+    {e : M.BondEdge} {a b : M.Atom}
+    (hcross : M.eeCrossesAt hbond down e a b) :
+    M.ToyCrossingDownEnd hbond down e a := by
+  obtain ⟨ha, _, hjoins⟩ := hcross
+  refine ⟨ha, ?_⟩
+  rcases hjoins with ⟨hp, _⟩ | ⟨_, hc⟩
+  · exact Or.inl hp
+  · exact Or.inr hc
+
+/-- Such a bond has only one endpoint in `M_D`, hence only one lower
+endpoint. -/
+theorem c2b_downEnd_eq (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {down : Finset M.Atom}
+    {e : M.BondEdge} {a b x : M.Atom}
+    (hcross : M.eeCrossesAt hbond down e a b)
+    (hend : M.ToyCrossingDownEnd hbond down e x) : x = a := by
+  obtain ⟨_, hb, hjoins⟩ := hcross
+  obtain ⟨hx, hxend⟩ := hend
+  rcases hjoins with ⟨hp, hc⟩ | ⟨hp, hc⟩
+  · rcases hxend with h | h
+    · rw [← h]
+      exact hp
+    · exfalso
+      refine hb ?_
+      rw [← hc, h]
+      exact hx
+  · rcases hxend with h | h
+    · exfalso
+      refine hb ?_
+      rw [← hp, h]
+      exact hx
+    · rw [← h]
+      exact hc
+
+/-- **The printed clause, read on a family of bonds.**  A family in which
+every bond is paired with a different bond of the family, the two being
+connected within `M_D`, satisfies the second bullet of Proposition 11.24. -/
+theorem c2b_crossingJoinedFamily_of_pairs (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {up down : Finset M.Atom}
+    {E : Finset M.BondEdge}
+    (hpairs : ∀ e ∈ E, ∃ e' ∈ E, e' ≠ e ∧
+      M.c2bJoinedPair hbond up down e e') :
+    M.c2bCrossingJoinedFamily hbond down E := by
+  intro e he a ha
+  obtain ⟨e', he', hne, hpair⟩ := hpairs e he
+  obtain ⟨x, _, x', _, hcross, hcross', _, _, hsame⟩ := hpair
+  have hax : a = x := M.c2b_downEnd_eq hbond hcross ha
+  subst hax
+  exact ⟨e', he', hne, x', M.c2b_toyCrossingDownEnd hbond hcross', hsame⟩
+
+/-! ### The first entry and the first exit -/
+
+/-- **The printed "first entry bond".**  The bond `e` is the one traversed by
+the step at which the walk first enters `M_D`: there is a position `i` of the
+walk that lies in `M_D` while every earlier position lies outside it, and `e`
+is the bond recorded by the step ending at position `i`. -/
+def c2bIsFirstEntryBond (M : RawIncidence) (down : Finset M.Atom)
+    (head : M.Atom) (steps : List (M.BondEdge × M.Atom))
+    (e : M.BondEdge) : Prop :=
+  ∃ i : ℕ, 0 < i ∧ (∀ k : ℕ, k < i → M.eeAtomAt head steps k ∉ down) ∧
+    M.eeAtomAt head steps i ∈ down ∧ M.eeBondAt steps (i - 1) = some e
+
+/-- **The printed bijection between a selected particle line and the bond by
+which its path first enters `M_D`.**
+
+> "moreover the first entry bond must be connected to `p` via
+> `M_(l_D : l_U)`, and is thus in bijection with `p`."
+
+The printed reason is that the stretch of the path before its first entry into
+`M_D` stays inside `M_(l_D : l_U)`, together with Proposition 10.4 and the
+absence of exceptional components in Definition 11.23 (3); those are not
+available in this development, so the bijection is a hypothesis.  It is stated
+at the first entry bond of the printed path, which is the bond the
+construction below produces. -/
+def P1124EntryData (M : RawIncidence) (down : Finset M.Atom)
+    (selected : Finset M.Line) (head : M.Line → M.Atom)
+    (steps : M.Line → List (M.BondEdge × M.Atom)) : Prop :=
+  ∀ p ∈ selected, ∀ q ∈ selected, ∀ e : M.BondEdge,
+    M.c2bIsFirstEntryBond down (head p) (steps p) e →
+      M.c2bIsFirstEntryBond down (head q) (steps q) e → p = q
+
+/-- **The printed "because `M_D` by itself does not contain a cycle".**  The
+first entry bond and the first exit bond are distinct: were they equal, the
+stretch of the walk between them would be a closed walk inside the forest
+`M_D`, which `ee_forest_no_closed_walk` excludes, unless the entry step and
+the exit step are one and the same step, which the no-backtracking hypothesis
+excludes.
+
+This is the argument of `ee_exists_crossing_bonds_of_forest`, restated at the
+data that `ee_exists_crossing_bonds` returns; that data also carries the first
+entry position, which the printed bijection needs and which
+`ee_exists_crossing_bonds_of_forest` does not return. -/
+theorem c2b_entry_ne_exit (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {down : Finset M.Atom}
+    (hforest : M.IsForestIn hbond down) {head : M.Atom}
+    {steps : List (M.BondEdge × M.Atom)}
+    (hwalk : M.eeIsBondWalk hbond head steps)
+    (hnoback : M.eeNoBacktrack steps) {i j : ℕ} {a a' : M.Atom}
+    {entryBond exitBond : M.BondEdge}
+    (hipos : 0 < i) (hij : i ≤ j) (hjlt : j < steps.length)
+    (hentryAt : M.eeBondAt steps (i - 1) = some entryBond)
+    (hexitAt : M.eeBondAt steps j = some exitBond)
+    (ha : a = M.eeAtomAt head steps i) (ha' : a' = M.eeAtomAt head steps j)
+    (hentry : M.eeCrossesAt hbond down entryBond a
+      (M.eeAtomAt head steps (i - 1)))
+    (hexit : M.eeCrossesAt hbond down exitBond a'
+      (M.eeAtomAt head steps (j + 1)))
+    (hsegment : ∀ k : ℕ, i ≤ k → k ≤ j → M.eeAtomAt head steps k ∈ down) :
+    entryBond ≠ exitBond := by
+  intro hEq
+  rw [hEq] at hentry hentryAt
+  obtain ⟨hinside, _⟩ := ee_crossesAt_endpoints_eq hentry hexit
+  have hclosed : M.eeAtomAt head steps i = M.eeAtomAt head steps j := by
+    rw [← ha, ← ha', hinside]
+  rcases Nat.eq_or_lt_of_le hij with hEqij | hltij
+  · refine hnoback (i - 1) exitBond exitBond (by omega) hentryAt ?_ rfl
+    have hidx : i - 1 + 1 = j := by omega
+    rw [hidx]
+    exact hexitAt
+  · have hbondVal : ∀ (m : ℕ) (bond : M.BondEdge),
+        M.eeBondAt steps (i + m) = some bond →
+          (M.eeBondAt steps (i + m)).getD exitBond = bond := by
+      intro m bond hb
+      rw [hb]
+      rfl
+    have hne := ee_forest_no_closed_walk hbond hforest (j - i) (by omega)
+      (fun m => M.eeAtomAt head steps (i + m))
+      (fun m => (M.eeBondAt steps (i + m)).getD exitBond)
+      (fun m hm => hsegment (i + m) (by omega) (by omega))
+      (by
+        intro m hm
+        obtain ⟨bond, hb, hjoin⟩ :=
+          ee_bondWalk_step (i + m) head steps hwalk (by omega)
+        show M.eeJoins hbond ((M.eeBondAt steps (i + m)).getD exitBond)
+          (M.eeAtomAt head steps (i + m))
+          (M.eeAtomAt head steps (i + (m + 1)))
+        rw [hbondVal m bond hb]
+        have hidx : i + (m + 1) = i + m + 1 := by omega
+        rw [hidx]
+        exact hjoin)
+      (by
+        intro m hm
+        obtain ⟨b1, hb1, _⟩ :=
+          ee_bondWalk_step (i + m) head steps hwalk (by omega)
+        obtain ⟨b2, hb2, _⟩ :=
+          ee_bondWalk_step (i + (m + 1)) head steps hwalk (by omega)
+        show (M.eeBondAt steps (i + m)).getD exitBond ≠
+          (M.eeBondAt steps (i + (m + 1))).getD exitBond
+        rw [hbondVal m b1 hb1, hbondVal (m + 1) b2 hb2]
+        refine hnoback (i + m) b1 b2 (by omega) hb1 ?_
+        have hidx : i + m + 1 = i + (m + 1) := by omega
+        rw [hidx]
+        exact hb2)
+    refine hne ?_
+    show M.eeAtomAt head steps (i + 0) = M.eeAtomAt head steps (i + (j - i))
+    have hidx : i + (j - i) = j := by omega
+    rw [hidx, Nat.add_zero]
+    exact hclosed
+
+/-- An atom of `M_UD` that lies outside `M_D` lies in `M_U`. -/
+theorem c2b_mem_up_of_not_mem_down (M : RawIncidence)
+    {up down : Finset M.Atom} {a : M.Atom} (hmem : a ∈ up ∪ down)
+    (hout : a ∉ down) : a ∈ up := by
+  rcases Finset.mem_union.mp hmem with h | h
+  · exact h
+  · exact absurd h hout
+
+/-- **The printed path of the last paragraph, as carried data.**
+
+> "Finally, consider each of the `rho'' = v*_{l_D}` particle lines that is
+> connected to either a particle line in in `r(M_{l_U - 1})` or to a cycle
+> within `M_[l_D : l_U)`, say `p`.  By definition there exists a path going
+> from an atom on `p` to an atom on either a cycle or another particle line in
+> `r(M_{l_U - 1})`.  This path must enter `M_{l_D}`, because the above-stated
+> property of `p` will not hold without layer `l_D`; moreover it also must
+> exist `M_{l_D}` (including exiting `M_D` when getting onto another particle
+> line in `r(M_{l_U - 1})`), because `M_D` by itself does not contain a
+> cycle."
+
+One path for each selected particle line, presented as a walk that records the
+bond identity it traverses at each step.  The printed "must enter" is the
+field `meets` and the printed "must exist `M_{l_D}`" is the field
+`last_not_mem`; both are separately published facts about the layers, the
+first read off from the connectivity property of `p` and the second from the
+absence of a cycle in `M_D`, and neither is available in this development.
+
+What is not assumed is the first entry and the first exit themselves: those
+are constructed from this walk by `c2b_exists_joined_pair` below.  A printed
+path traverses no bond twice, which is the field `noBacktrack`. -/
+structure P1124FirstExit (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed) (up down : Finset M.Atom)
     (selected : Finset M.Line) where
-  /-- The first entry bond of the printed path attached to a line. -/
-  entry : M.Line → M.BondEdge
-  /-- The first entry bond is a bond between `M_U` and `M_D`. -/
-  entry_mem : ∀ p ∈ selected, entry p ∈ M.toyCrossingBonds hbond up down
-  /-- "is thus in bijection with `p`". -/
-  entry_inj : ∀ p ∈ selected, ∀ q ∈ selected, entry p = entry q → p = q
+  /-- The first atom of the printed path attached to a selected line. -/
+  head : M.Line → M.Atom
+  /-- The steps of that path, each recording the bond it traverses. -/
+  steps : M.Line → List (M.BondEdge × M.Atom)
+  /-- The path is a walk in the bond multigraph. -/
+  isWalk : ∀ p ∈ selected, M.eeIsBondWalk hbond (head p) (steps p)
+  /-- The path stays inside `M_UD = M_U u M_D`.  The printed path lies
+  within `M_[l_D : l_U)`, which is contained in `M_UD`. -/
+  mem_upDown : ∀ p ∈ selected,
+    ∀ atom ∈ head p :: (steps p).map Prod.snd, atom ∈ up ∪ down
+  /-- The path leaves no atom by the bond it arrived on. -/
+  noBacktrack : ∀ p ∈ selected, M.eeNoBacktrack (steps p)
+  /-- The printed path starts at an atom on `p`, which lies outside
+  `M_D`. -/
+  head_not_mem : ∀ p ∈ selected, head p ∉ down
+  /-- "it also must exist `M_{l_D}`": the path ends outside `M_D`. -/
+  last_not_mem : ∀ p ∈ selected,
+    M.eeAtomAt (head p) (steps p) (steps p).length ∉ down
+  /-- "This path must enter `M_{l_D}`". -/
+  meets : ∀ p ∈ selected, ∃ k : ℕ, k ≤ (steps p).length ∧
+    M.eeAtomAt (head p) (steps p) k ∈ down
 
-/-- **Proposition 11.24, the crossing-bond count.**
+/-- **The printed first entry and first exit, constructed.**
 
-"the existence of at least `rho''` bonds between `M_U` and `M_D`": the first
-entry bonds of the `rho''` selected particle lines are that many distinct
-bonds between the two parts. -/
-theorem p1124_card_le_crossing (M : RawIncidence)
-    (hbond : M.BondOrientationWellFormed) {up down : Finset M.Atom}
-    {selected : Finset M.Line}
-    (E : M.P1124EntryData hbond up down selected) :
-    selected.card ≤ (M.toyCrossingBonds hbond up down).card := by
-  classical
-  refine Finset.card_le_card_of_injOn E.entry (fun p hp => E.entry_mem p hp)
-    ?_
-  intro p hp q hq heq
-  exact E.entry_inj p hp q hq heq
-
-/-- **The printed first exit, as carried data.**
-
-> "This path must enter `M_{l_D}`, because the above-stated property of `p`
-> will not hold without layer `l_D`; moreover it also must exist `M_{l_D}`
-> (including exiting `M_D` when getting onto another particle line in
-> `r(M_{l_U - 1})`), because `M_D` by itself does not contain a cycle.  By
-> considering the first entry and first exit at `M_D`, we obtain two bonds
+> "By considering the first entry and first exit at `M_D`, we obtain two bonds
 > between `M_U` and `M_D` that are connected within `M_D`."
 
-The printed object is a walk inside `M_D`, from the lower endpoint of one bond
-between `M_U` and `M_D` to the lower endpoint of another one, so that is what
-this predicate records.  Turning the walk into the connectivity statement of
-`Prop1124Conclusion` is proved below. -/
-def P1124FirstExit (M : RawIncidence)
-    (hbond : M.BondOrientationWellFormed) (up down : Finset M.Atom) : Prop :=
-  ∀ e ∈ M.toyCrossingBonds hbond up down, ∀ a : M.Atom,
-    M.ToyCrossingDownEnd hbond down e a →
-      ∃ (a' : M.Atom) (ha : a ∈ down) (ha' : a' ∈ down),
-        Relation.ReflTransGen
-            (fun x y : M.AtomIn down => M.BondAdjacent x.1 y.1)
-            ⟨a, ha⟩ ⟨a', ha'⟩ ∧
-          ∃ e' ∈ M.toyCrossingBonds hbond up down, e' ≠ e ∧
-            M.ToyCrossingDownEnd hbond down e' a'
+The two bonds are the ones the printed path traverses when it first enters
+`M_D` and when it first leaves `M_D` again, read off by
+`ee_exists_crossing_bonds`; the walk lies inside `M_UD`, so the two outer
+endpoints lie in `M_U`.  The two bonds are distinct by `c2b_entry_ne_exit`,
+and the first of them is the printed first entry bond. -/
+theorem c2b_exists_joined_pair (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {up down : Finset M.Atom}
+    (hforest : M.IsForestIn hbond down) {head : M.Atom}
+    {steps : List (M.BondEdge × M.Atom)}
+    (hwalk : M.eeIsBondWalk hbond head steps)
+    (hnoback : M.eeNoBacktrack steps)
+    (hmem : ∀ atom ∈ head :: steps.map Prod.snd, atom ∈ up ∪ down)
+    (hstart : head ∉ down)
+    (hend : M.eeAtomAt head steps steps.length ∉ down)
+    (hmeet : ∃ k : ℕ, k ≤ steps.length ∧ M.eeAtomAt head steps k ∈ down) :
+    ∃ e e' : M.BondEdge, e ≠ e' ∧ M.c2bJoinedPair hbond up down e e' ∧
+      M.c2bIsFirstEntryBond down head steps e := by
+  obtain ⟨i, j, entryBond, exitBond, n, n', hipos, hij, hjlt, hentryAt,
+    hexitAt, hn, hn', hentry, hexit, hsame, hprefix, hsegment⟩ :=
+    ee_exists_crossing_bonds hbond hwalk hstart hend hmeet
+  have hne := M.c2b_entry_ne_exit hbond hforest hwalk hnoback hipos hij hjlt
+    hentryAt hexitAt hn hn' hentry hexit hsegment
+  have hentryUp : M.eeAtomAt head steps (i - 1) ∈ up :=
+    M.c2b_mem_up_of_not_mem_down
+      (hmem _ (M.ee_atomAt_mem head steps (i - 1) (by omega))) hentry.2.1
+  have hexitUp : M.eeAtomAt head steps (j + 1) ∈ up :=
+    M.c2b_mem_up_of_not_mem_down
+      (hmem _ (M.ee_atomAt_mem head steps (j + 1) (by omega))) hexit.2.1
+  refine ⟨entryBond, exitBond, hne,
+    ⟨n.1, M.eeAtomAt head steps (i - 1), n'.1,
+      M.eeAtomAt head steps (j + 1), hentry, hexit, hentryUp, hexitUp,
+      hsame⟩, i, hipos, hprefix, ?_, hentryAt⟩
+  rw [← hn]
+  exact n.2
 
-/-- A walk inside an atom set joins its endpoints inside that atom set. -/
+/-- A walk inside an atom set joins its endpoints inside that atom set.  The
+first entry and the first exit are joined inside `M_D` by
+`ee_exists_crossing_bonds` itself, so the assembly below does not need this
+bridge; it is the general fact that a path within `M_D` witnesses the
+connectivity of Definition 3.13. -/
 theorem p1124_sameBondComponent_of_walk (M : RawIncidence)
     (A : Finset M.Atom) {a b : M.AtomIn A}
     (h : Relation.ReflTransGen
@@ -996,47 +1266,114 @@ theorem p1124_sameBondComponent_of_walk (M : RawIncidence)
   | tail _ hstep ih =>
       exact Relation.EqvGen.trans _ _ _ ih (Relation.EqvGen.rel _ _ hstep)
 
-/-- **Proposition 11.24, the joining clause.**
+/-- **Proposition 11.24, the second bullet.**
 
-"each of which being connected to another by a path within `M_D`": the printed
-walk from the first entry to the first exit joins the two lower endpoints
-inside `M_D`. -/
+> "This proves the desired result, namely the existence of at least `rho''`
+> bonds between `M_U` and `M_D`, each of which being connected to another by a
+> path within `M_D`."
+
+The family is made of the first entry bonds of the printed paths together with
+their first exit bonds.  It has at least one bond per selected particle line,
+because the first entry bonds are in bijection with those lines, and every
+bond of it is joined inside `M_D` to another bond of it: a first entry bond to
+the first exit bond of the same path, and a first exit bond back to the first
+entry bond of that path. -/
 theorem p1124_crossing_joined_within_down (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed) {up down : Finset M.Atom}
-    (hexit : M.P1124FirstExit hbond up down) :
-    ∀ e ∈ M.toyCrossingBonds hbond up down, ∀ a : M.Atom,
-      M.ToyCrossingDownEnd hbond down e a →
-        ∃ e' ∈ M.toyCrossingBonds hbond up down, e' ≠ e ∧
-          ∃ a' : M.Atom, M.ToyCrossingDownEnd hbond down e' a' ∧
-            ∃ (ha : a ∈ down) (ha' : a' ∈ down),
-              M.SameBondComponentWithin down ⟨a, ha⟩ ⟨a', ha'⟩ := by
-  intro e he a hend
-  obtain ⟨a', ha, ha', hwalk, e', he', hne, hend'⟩ := hexit e he a hend
-  exact ⟨e', he', hne, a', hend', ha, ha',
-    M.p1124_sameBondComponent_of_walk down hwalk⟩
+    {selected : Finset M.Line} (hforest : M.IsForestIn hbond down)
+    (F : M.P1124FirstExit hbond up down selected)
+    (hbij : M.P1124EntryData down selected F.head F.steps) :
+    ∃ E ⊆ M.toyCrossingBonds hbond up down, selected.card ≤ E.card ∧
+      M.c2bCrossingJoinedFamily hbond down E := by
+  classical
+  have hexists : ∀ p : {x : M.Line // x ∈ selected},
+      ∃ pair : M.BondEdge × M.BondEdge, pair.1 ≠ pair.2 ∧
+        M.c2bJoinedPair hbond up down pair.1 pair.2 ∧
+        M.c2bIsFirstEntryBond down (F.head p.1) (F.steps p.1) pair.1 := by
+    intro p
+    obtain ⟨e, e', hne, hjoin, hfirst⟩ :=
+      M.c2b_exists_joined_pair hbond hforest (F.isWalk p.1 p.2)
+        (F.noBacktrack p.1 p.2) (F.mem_upDown p.1 p.2)
+        (F.head_not_mem p.1 p.2) (F.last_not_mem p.1 p.2) (F.meets p.1 p.2)
+    exact ⟨(e, e'), hne, hjoin, hfirst⟩
+  choose pair hne hjoin hfirst using hexists
+  refine ⟨selected.attach.image (fun p => (pair p).1) ∪
+    selected.attach.image (fun p => (pair p).2), ?_, ?_, ?_⟩
+  · intro e he
+    rcases Finset.mem_union.mp he with h | h
+    · obtain ⟨p, _, hp⟩ := Finset.mem_image.mp h
+      subst hp
+      exact (M.c2b_joinedPair_mem hbond (hjoin p)).1
+    · obtain ⟨p, _, hp⟩ := Finset.mem_image.mp h
+      subst hp
+      exact (M.c2b_joinedPair_mem hbond (hjoin p)).2
+  · have hcard : (selected.attach.image (fun p => (pair p).1)).card =
+        selected.card := by
+      rw [Finset.card_image_of_injOn, Finset.card_attach]
+      intro p _ q _ heq
+      have heq' : (pair p).1 = (pair q).1 := heq
+      refine Subtype.ext (hbij p.1 p.2 q.1 q.2 (pair p).1 (hfirst p) ?_)
+      rw [heq']
+      exact hfirst q
+    rw [← hcard]
+    exact Finset.card_le_card Finset.subset_union_left
+  · refine M.c2b_crossingJoinedFamily_of_pairs hbond (up := up) ?_
+    intro e he
+    rcases Finset.mem_union.mp he with h | h
+    · obtain ⟨p, _, hp⟩ := Finset.mem_image.mp h
+      subst hp
+      exact ⟨(pair p).2, Finset.mem_union_right _
+        (Finset.mem_image_of_mem _ (Finset.mem_attach _ _)),
+        Ne.symm (hne p), hjoin p⟩
+    · obtain ⟨p, _, hp⟩ := Finset.mem_image.mp h
+      subst hp
+      exact ⟨(pair p).1, Finset.mem_union_left _
+        (Finset.mem_image_of_mem _ (Finset.mem_attach _ _)),
+        hne p, M.c2b_joinedPair_symm hbond (hjoin p)⟩
+
+/-- **Proposition 11.24, the crossing-bond count.**
+
+"the existence of at least `rho''` bonds between `M_U` and `M_D`": the joined
+family of the second bullet consists of bonds between `M_U` and `M_D`, and it
+holds at least one of them for each selected particle line. -/
+theorem p1124_card_le_crossing (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {up down : Finset M.Atom}
+    {selected : Finset M.Line} (hforest : M.IsForestIn hbond down)
+    (F : M.P1124FirstExit hbond up down selected)
+    (hbij : M.P1124EntryData down selected F.head F.steps) :
+    selected.card ≤ (M.toyCrossingBonds hbond up down).card := by
+  obtain ⟨E, hsub, hcard, _⟩ :=
+    M.p1124_crossing_joined_within_down hbond hforest F hbij
+  exact le_trans hcard (Finset.card_le_card hsub)
 
 namespace Definition1123LayerSelection
 
 variable {hbond : M.BondOrientationWellFormed} {data : LayerData M}
   {bigConstant : ℕ}
 
-/-- **Proposition 11.24, the crossing-bond clause.**
+/-- **Proposition 11.24, the crossing-bond count at the selected layers.**
 
 "the existence of at least `rho''` bonds between `M_U` and `M_D`". -/
 theorem p1124_rhoSecond_le_crossing
     (L : M.Definition1123LayerSelection hbond data bigConstant)
-    (E : M.P1124EntryData hbond L.up L.down
-      (M.p1124SelectedLines hbond data L.upIndex L.downIndex)) :
+    (hlayers : ∀ layer : AtomLayer data.bounds,
+      M.IsForestIn hbond (data.atomsAt layer))
+    (F : M.P1124FirstExit hbond L.up L.down
+      (M.p1124SelectedLines hbond data L.upIndex L.downIndex))
+    (hbij : M.P1124EntryData L.down
+      (M.p1124SelectedLines hbond data L.upIndex L.downIndex)
+      F.head F.steps) :
     L.rhoSecond ≤ (M.toyCrossingBonds hbond L.up L.down).card := by
   have hcard :=
     M.p1124_selectedLines_card hbond data L.upIndex L.downIndex
-  have hle := M.p1124_card_le_crossing hbond E
+  have hle := M.p1124_card_le_crossing hbond
+    (L.prop1124_down_isForest hlayers) F hbij
   rw [hcard] at hle
   exact hle
 
 /-- **Proposition 11.24, assembled.**
 
-The four clauses proved in `Section11Support` together with the four proved
+The four clauses proved in `Section11Support` together with the three proved
 here.  `outerConstant` is the constant of the conclusion: the printed
 `#comp(M_U) << rho''` is `outerConstant * #comp(M_U) <= rho''`, and it is
 smaller than the constant `bigConstant` of the layer selection by the printed
@@ -1054,9 +1391,11 @@ theorem p1124_conclusion
     (hremark : ∀ (c₁ c₂ : M.BondComponent L.up) (line : M.Line),
       M.LineIntersectsAtomSet (M.componentOfClass L.up c₁) line →
       M.LineIntersectsAtomSet (M.componentOfClass L.up c₂) line → c₁ = c₂)
-    (E : M.P1124EntryData hbond L.up L.down
+    (F : M.P1124FirstExit hbond L.up L.down
       (M.p1124SelectedLines hbond data L.upIndex L.downIndex))
-    (hexit : M.P1124FirstExit hbond L.up L.down)
+    (hbij : M.P1124EntryData L.down
+      (M.p1124SelectedLines hbond data L.upIndex L.downIndex)
+      F.head F.steps)
     (smallConstant outerConstant : ℕ) (hsmall : 1 ≤ smallConstant)
     (hcompare : M.toyCrossingCount data (L.upIndex - 1) ≤
       smallConstant * L.rhoSecond)
@@ -1070,9 +1409,12 @@ theorem p1124_conclusion
     L.p1124_up_componentNumber_negligible hascent hremark smallConstant
       outerConstant hsmall hcompare hgap
   no_down_parent_of_up := L.prop1124_no_down_parent_of_up hmono
-  rhoSecond_le_crossing := L.p1124_rhoSecond_le_crossing E
-  crossing_joined_within_down :=
-    M.p1124_crossing_joined_within_down hbond hexit
+  crossing_joined_within_down := by
+    obtain ⟨E, hsub, hcard, hfam⟩ := M.p1124_crossing_joined_within_down
+      hbond (L.prop1124_down_isForest hlayers) F hbij
+    refine ⟨E, hsub, ?_, hfam⟩
+    rw [M.p1124_selectedLines_card hbond data L.upIndex L.downIndex] at hcard
+    exact hcard
 
 end Definition1123LayerSelection
 

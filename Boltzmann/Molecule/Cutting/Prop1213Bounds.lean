@@ -1,6 +1,7 @@
 import Boltzmann.Molecule.Cutting.LayerSelection
 import Boltzmann.Molecule.Cutting.Prop129Transfer
 import Boltzmann.Molecule.Cutting.ForestUnion
+import Boltzmann.Molecule.Cutting.PLAscentRecursion
 
 /-!
 # Proposition 12.13(1)-(3): the component bounds
@@ -95,8 +96,9 @@ proves them.
 
 ## What this file assumes, and what it proves
 
-Everything is proved except one step.  The named hypotheses, collected as the
-fields of `b1213Hypotheses`, are:
+The (PL) ascent is no longer assumed.  Everything the printed proof of
+Proposition 12.13 does is carried out, from named printed inputs.  Those
+inputs, collected as the fields of `b1213Hypotheses`, are:
 
 * `wellFormed`, Definition 12.8's requirements on the refinement, and
   `reduction`, Reduction 1's two printed bounds, both already standing
@@ -109,10 +111,13 @@ fields of `b1213Hypotheses`, are:
   `tr129Prop104SevenComponents`;
 * `prop129Three` and `prop129Four`, the component counts of Proposition
   12.9(3) and (4);
-* the seven `remark105...` fields, Remark 10.5(i) for the seven atom sets the
+* the ten `remark105...` fields, Remark 10.5(i) for the ten atom sets the
   printed argument applies it to, through the predicate `b1213Remark105`;
-* the six `pl...` fields, the (PL) ascent, through `b1213PLAscent`: the one
-  genuinely missing step, see the gap note below;
+* `ascent`, the remaining printed inputs of the (PL) ascent, bundled as
+  `pabAscentInputs`: Proposition 10.4(7) second sentence, Proposition
+  12.9(1), the printed "`M~_(l',0)` is not affected by layer refining" behind
+  Proposition 12.9(6), and the port well-formedness of the molecule behind
+  `RawIncidence.card_linesAtAtom`;
 * `hasEta`, Proposition 12.13(3)'s thin layer `eta`, through `b1213HasEta`.
   This is NOT an extra assumption when `zD` is present: `b1213HasEta_of_some`
   proves it outright.  When `zD` is absent it reduces, by
@@ -124,29 +129,79 @@ Proved here: the decomposition of the thin layer intervals, the location of
 positivity of `rho`, `rho'`, `rho''` and `rho'''`, the whole scale chain
 relating them, the existence and the exception count of `eta`, all the
 exception counting, the printed sentence of clause (2)
-(`b1213Isolated_le_closedBelow`), and all the real arithmetic.
+(`b1213Isolated_le_closedBelow`), all the real arithmetic, and the six
+instances of the (PL) ascent.
 
 Every exception count is the cardinality of an explicit finite set: a set of
 particle lines, or a `Nat.card` of an explicit subcollection of the component
 type.
 
+## The (PL) ascent, proved
+
+`b1213PLAscent`, declared in
+`Boltzmann/Molecule/Cutting/PLAscentBase.lean`, is the printed sentence "by
+repeating the (PL) argument using Proposition 12.9 (3), (6) and (7) as in the
+proof of (12.17) in Proposition 12.11, we can bound the number of components
+of `M`, `M~_>zU` and `M~_>zD` by `|H| + (2 Gamma + 4) R`", together with its
+repetition for the thin layer intervals.  It is read as a bound on the number
+of EXCEPTIONAL components: those meeting no particle line of the target set
+and containing no atom of the auxiliary set `extra`.  The complementary
+bound, `|H|` for the non-exceptional components, is proved in that same
+module from Remark 10.5(i).
+
+The ascent itself is PROVED, in
+`Boltzmann/Molecule/Cutting/PLAscentRecursion.lean`, by the recursion the
+printed argument actually performs: the component is held fixed for the whole
+ascent and what moves is the particle line it has reached, so the only
+injectivity used is Remark 10.5(i), from components to particle lines.  The
+earlier route through `PLExceptions.plexcAscent` asked instead that a
+level-to-level map on particle lines be injective off the exceptions, which
+the printed argument never supplies.
+
+`ascPLAscentOfRefinement` there produces literally
+
+    M.b1213PLAscent ground (data.linesCrossingAt hi) extra
+      ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond)
+
+for an atom set `ground` running between two layers `lo` and `hi` and above a
+bottom thin layer index `cut`, and all six occurrences of `b1213PLAscent` in
+Proposition 12.13 are instances of it, with the bound matching term for term:
+
+* `pabPLSurvivors`, for `M`, takes `lo := data.bounds.bottom`, `cut := 0` and
+  `hi := data.bounds.top`; `pabPLAscentIoi`, for `M~_>zU` and for `M~_>zD`,
+  takes `lo` and `cut` from the thin layer the interval opens at and the same
+  `hi`.  Both take `extra := ∅`, and `wirB1213PLAscentRootLines` below turns
+  the produced `data.linesCrossingAt data.bounds.top` into `data.rootLines`;
+  that step is Proposition 10.4(6)'s `r(M_l) = H`.
+* `pabPLClosed`, `pabPLHalfOpen` and `pabPLMiddle` take
+  `hi := sel.upper.layerBelow` and `extra := Rf.survivingLayer
+  sel.upper.layerOne`, and `lo` and `cut` from `zD`, or the lowest layer and
+  `0` when `zD` is absent.  Their line set is already
+  `data.linesCrossingAt sel.upper.layerBelow`, so nothing has to be
+  identified there.  The surviving atoms of the layer `l1`, which these three
+  intervals reach into at the top, are removed from the counted set before
+  the ascent is run and put back by `pabPLAscentOfSdiff`; that is exactly
+  what the printed auxiliary set does.
+* `pabPLMiddleWithoutY`, for `M~_(zD:zU) \ Y`, is `pabPLMiddle` carried
+  across by `pabPLAscentOfBondClosed`, `Y` being a union of whole components
+  of `M~_(zD:zU)`.
+
+The two-module cycle that used to stand in the way is gone:
+`b1213PLAscent`, `b1213PLExceptionalNumber`, `b1213Remark105`,
+`b1213NatCardMeetsLine_le`, `b1213NatCardMeetsSet_le`,
+`b1213BondComponentNumber_eq` and `b1213BondComponentNumber_biUnion_le` now
+live in `Boltzmann/Molecule/Cutting/PLAscentBase.lean`, below both this file
+and the recursion, so this file imports the recursion and discharges the
+ascent outright.
+
 ## The gap
 
-`b1213PLAscent` is the printed sentence "by repeating the (PL) argument using
-Proposition 12.9 (3), (6) and (7) as in the proof of (12.17) in Proposition
-12.11, we can bound the number of components of `M`, `M~_>zU` and `M~_>zD` by
-`|H| + (2 Gamma + 4) R`", together with its repetition for the thin layer
-intervals.  It is read here as a bound on the number of EXCEPTIONAL
-components: those meeting no particle line of the target set and containing no
-atom of the auxiliary set `extra`.  The complementary bound, `|H|` for the
-non-exceptional components, is PROVED here from Remark 10.5(i).
-
-The ascent's own induction over layers is not carried out.
-`PLExceptions.plexcAscent` needs the level-to-level map on particle lines to
-be injective off the exceptions, whereas the printed argument only ever uses
-injectivity of the map from components to particle lines; making the printed
-induction precise needs a recursion producing, for each component and each
-layer, the particle line it has reached, which this file does not build.
+Remark 10.5(i) is assumed, here as the ten `remark105...` fields and
+downstream as `ascContext.remark105`: its printed justification is that a
+particle line cannot leave and re-enter a layer interval, which this
+development does not formalize.  Proposition 10.4(7), Proposition 12.9(1),
+Proposition 12.9(3) and Proposition 12.9(4) are likewise named hypotheses, as
+allowed.  Nothing else of the printed proof is assumed.
 -/
 
 set_option autoImplicit false
@@ -157,126 +212,6 @@ namespace Boltzmann.Molecule
 namespace RawIncidence
 
 variable {M : RawIncidence}
-
-/-! ## Counting connected components
-
-The printed counting uses `bondComponentNumber` through `Nat.card` of
-subtypes of the component type, so that an exception count is always the
-cardinality of an explicit finite collection. -/
-
-/-- The component count as a `Nat.card`. -/
-theorem b1213BondComponentNumber_eq (M : RawIncidence) (A : Finset M.Atom) :
-    M.bondComponentNumber A = Nat.card (M.BondComponent A) := by
-  classical
-  rw [bondComponentNumber, Nat.card_eq_fintype_card]
-
-/-- A subcollection of a finite type injecting into a `Finset` is no larger
-than that `Finset`. -/
-theorem b1213NatCardLe_card {alpha beta : Type*} [Finite alpha]
-    (P : alpha → Prop) (t : Finset beta) (f : {a : alpha // P a} → beta)
-    (hmem : ∀ x, f x ∈ t) (hinj : Function.Injective f) :
-    Nat.card {a : alpha // P a} ≤ t.card := by
-  classical
-  have hinj' : Function.Injective
-      (fun x : {a : alpha // P a} => (⟨f x, hmem x⟩ : {b // b ∈ t})) :=
-    fun x y hxy => hinj (congrArg Subtype.val hxy)
-  have ht : Nat.card {b : beta // b ∈ t} = t.card := by
-    rw [Nat.card_eq_fintype_card]
-    exact Fintype.card_coe t
-  have hle := Nat.card_le_card_of_injective _ hinj'
-  rwa [ht] at hle
-
-/-- Splitting a finite type by a property. -/
-theorem b1213NatCardSplit {alpha : Type*} [Finite alpha] (P : alpha → Prop) :
-    Nat.card alpha ≤
-      Nat.card {a : alpha // P a} + Nat.card {a : alpha // ¬ P a} := by
-  classical
-  rw [← Nat.card_sum]
-  exact le_of_eq (Nat.card_congr (Equiv.sumCompl P)).symm
-
-/-- The empty atom set has no connected components. -/
-theorem b1213BondComponentNumber_empty (M : RawIncidence) :
-    M.bondComponentNumber (∅ : Finset M.Atom) = 0 := by
-  classical
-  haveI : IsEmpty (M.BondComponent (∅ : Finset M.Atom)) :=
-    ⟨fun c => absurd (Quotient.out c).2 (Finset.notMem_empty _)⟩
-  simp [bondComponentNumber]
-
-/-- **Subadditivity of the component count over a finite union.**  Iterating
-`forestUnion_componentNumber_le_add` over a `Finset` of parts. -/
-theorem b1213BondComponentNumber_biUnion_le {iota : Type*} [DecidableEq iota]
-    (M : RawIncidence) (s : Finset iota) (f : iota → Finset M.Atom) :
-    M.bondComponentNumber (s.biUnion f) ≤
-      ∑ i ∈ s, M.bondComponentNumber (f i) := by
-  classical
-  induction s using Finset.induction_on with
-  | empty => simp [M.b1213BondComponentNumber_empty]
-  | @insert a s hnotmem ih =>
-      rw [Finset.biUnion_insert, Finset.sum_insert hnotmem]
-      exact le_trans (M.forestUnion_componentNumber_le_add _ _)
-        (Nat.add_le_add_left ih _)
-
-/-- **Remark 10.5(i)**, printed page 98, verbatim:
-
-> "any particle line `p` can intersect at most one component of `A`."
-
-The printed remark holds for a layer interval, for a union of connected
-components of a layer interval, and for the same notions built from thin
-layers; every atom set it is used for below is of one of those shapes.
-
-This is an ASSUMPTION here, not a theorem: the printed justification is the
-sentence before it, that a particle line cannot leave and re-enter a layer
-interval, which this development does not formalize. -/
-def b1213Remark105 (M : RawIncidence) (A : Finset M.Atom) : Prop :=
-  ∀ (p : M.Line) (c d : M.BondComponent A),
-    M.LineIntersectsAtomSet (M.componentOfClass A c) p →
-      M.LineIntersectsAtomSet (M.componentOfClass A d) p → c = d
-
-/-- The components of `A` that some particle line of `lines` meets are at
-most `lines.card` many, by Remark 10.5(i). -/
-theorem b1213NatCardMeetsLine_le (M : RawIncidence) (A : Finset M.Atom)
-    (lines : Finset M.Line) (huniq : M.b1213Remark105 A) :
-    Nat.card {c : M.BondComponent A //
-        ∃ p ∈ lines, M.LineIntersectsAtomSet (M.componentOfClass A c) p}
-      ≤ lines.card := by
-  classical
-  refine b1213NatCardLe_card _ lines (fun x => x.2.choose)
-    (fun x => x.2.choose_spec.1) ?_
-  intro x y hxy
-  have hEq : x.2.choose = y.2.choose := hxy
-  refine Subtype.ext (huniq x.2.choose x.1 y.1 x.2.choose_spec.2 ?_)
-  rw [hEq]
-  exact y.2.choose_spec.2
-
-/-- The components of `B` that meet a subset `S` are at most `#comp(S)`
-many: every such component contains a whole component of `S`. -/
-theorem b1213NatCardMeetsSet_le (M : RawIncidence) {S B : Finset M.Atom}
-    (hSB : S ⊆ B) :
-    Nat.card {c : M.BondComponent B // ∃ a ∈ S, a ∈ M.componentOfClass B c}
-      ≤ M.bondComponentNumber S := by
-  classical
-  have hrep : ∀ d : M.BondComponent S,
-      ∃ a ∈ S, a ∈ M.componentOfClass B (M.forestUnionInclComponent hSB d) := by
-    intro d
-    refine ⟨(M.bondComponentRepresentative S d).1,
-      (M.bondComponentRepresentative S d).2, ?_⟩
-    rw [M.mem_componentOfClass]
-    exact ⟨hSB (M.bondComponentRepresentative S d).2, rfl⟩
-  have hsurj : Function.Surjective
-      (fun d : M.BondComponent S =>
-        (⟨M.forestUnionInclComponent hSB d, hrep d⟩ :
-          {c : M.BondComponent B //
-            ∃ a ∈ S, a ∈ M.componentOfClass B c})) := by
-    rintro ⟨c, a, haS, hac⟩
-    rw [M.mem_componentOfClass] at hac
-    obtain ⟨haB, hEq⟩ := hac
-    refine ⟨M.atomBondComponent S ⟨a, haS⟩, ?_⟩
-    refine Subtype.ext ?_
-    show M.forestUnionInclComponent hSB (M.atomBondComponent S ⟨a, haS⟩) = c
-    rw [M.forestUnion_inclComponent_atom hSB ⟨a, haS⟩]
-    exact hEq
-  have hle := Nat.card_le_card_of_surjective _ hsurj
-  rwa [← M.b1213BondComponentNumber_eq S] at hle
 
 /-! ## Thin layer intervals
 
@@ -1011,41 +946,30 @@ theorem b1213InclComponent_injective (M : RawIncidence) {S B : Finset M.Atom}
   rw [← hb2]
   exact (Quotient.out_eq c1).symm
 
-/-! ## The (PL) ascent, the one assumed input -/
+/-! ## The (PL) ascent, now proved
 
-/-- The components of `A` that meet no particle line of `lines` and contain no
-atom of `extra`. -/
-noncomputable def b1213PLExceptionalNumber (M : RawIncidence)
-    (A : Finset M.Atom) (lines : Finset M.Line) (extra : Finset M.Atom) :
-    ℕ :=
-  Nat.card {c : M.BondComponent A //
-    (∀ p ∈ lines, ¬ M.LineIntersectsAtomSet (M.componentOfClass A c) p) ∧
-      ∀ a ∈ extra, a ∉ M.componentOfClass A c}
+`b1213PLAscent` and `b1213PLExceptionalNumber` are declared in
+`Boltzmann/Molecule/Cutting/PLAscentBase.lean`, below both this file and the
+recursion that proves the ascent.  All that is left here is the
+identification of the top line set of the ascent with the printed `H`. -/
 
-/-- **The post-refining (PL) argument**, printed pages 141 and 144, verbatim:
+/-- **The top level of the ascent is the root line set.**  Proposition
+10.4(6)'s `r(M_l) = H` in the shape the three counts against `data.rootLines`
+need.
 
-> "by repeating the (PL) argument using Proposition 12.9 (3), (6) and (7) as
-> in the proof of (12.17) in Proposition 12.11, we can bound the number of
-> components of `M`, `M~_>zU` and `M~_>zD` by `|H| + (2 Gamma + 4) R`"
-
-and, for a component `X` of a thin layer interval that meets no thin layer of
-the refined layer `l1`,
-
-> "it must intersect some thin layer `M~_(l',k)` for `l' <= l1 - 1`, which
-> allows us to repeat the (PL) argument using Proposition 12.9 (3), (6) and
-> (7)."
-
-Read as a bound on the EXCEPTIONS of the ascent: the components of `A` that
-reach no particle line of `lines` and are not accounted for by `extra` number
-at most `bound`, which the printed argument takes to be `(2 Gamma + 4) R`.
-The complementary bound `|H|` on the remaining components is PROVED below,
-from Remark 10.5(i).
-
-This is an ASSUMPTION here, not a theorem; it is the one step of the printed
-proof of Proposition 12.13 that this file does not carry out. -/
-def b1213PLAscent (M : RawIncidence) (A : Finset M.Atom)
-    (lines : Finset M.Line) (extra : Finset M.Atom) (bound : ℕ) : Prop :=
-  M.b1213PLExceptionalNumber A lines extra ≤ bound
+`ascPLAscentOfRefinement` of
+`Boltzmann/Molecule/Cutting/PLAscentRecursion.lean` delivers the ascent with
+the line set `data.linesCrossingAt hi` for whichever top layer `hi` it was
+run to; at the top layer of the molecule that set is `data.rootLines`, the
+printed `H`.  This is the only identification the ascents for `M`, `M~_>zU`
+and `M~_>zD` need; the three thin layer intervals of Proposition 12.13(1)
+count against a `data.linesCrossingAt` already. -/
+theorem wirB1213PLAscentRootLines (M : RawIncidence) {data : LayerData M}
+    (A extra : Finset M.Atom) (bound : ℕ)
+    (h : M.b1213PLAscent A (data.linesCrossingAt data.bounds.top) extra
+      bound) :
+    M.b1213PLAscent A data.rootLines extra bound := by
+  rwa [data.linesCrossingAt_top_eq_rootLines] at h
 
 /-- Equation (7.1): one layer's recollision number is at most `R`. -/
 theorem b1213LayerRecollisions_le_total {data : LayerData M}
@@ -2468,6 +2392,650 @@ theorem b1213Components_middleWithoutY
 
 end Final
 
+/-! ## The (PL) ascent of Proposition 12.13, discharged
+
+`ascPLAscentOfRefinement` of
+`Boltzmann/Molecule/Cutting/PLAscentRecursion.lean` proves the printed ascent
+for one atom set of a refined molecule, between two layers and above a bottom
+thin layer index.  This section feeds it the six atom sets of Proposition
+12.13, so that the six `pl...` fields the record below used to carry are
+theorems.
+
+Two reshapings are needed before the recursion applies, and both are proved
+here.  The recursion counts components between two LAYERS, while `M~_[zD:zU]`,
+`M~_(zD:zU]` and `M~_(zD:zU)` reach into the layer `l1` at the top; removing
+the surviving atoms of `l1` from the counted set is exactly what the printed
+auxiliary set `extra` does, and `pabPLAscentOfSdiff` puts it back.  And
+`M~_(zD:zU) \ Y` is not a union of thin layers at all; it is a bond-closed
+part of `M~_(zD:zU)`, and `pabPLAscentOfBondClosed` transfers the ascent to
+it. -/
+
+section Ascent
+
+/-- The component of a subset containing an atom lies inside the component of
+the ambient set containing that same atom. -/
+theorem pabComponentOfClass_mono (M : RawIncidence) {S B : Finset M.Atom}
+    (hSB : S ⊆ B) {a : M.Atom} (haS : a ∈ S) :
+    M.componentOfClass S (M.atomBondComponent S ⟨a, haS⟩) ⊆
+      M.componentOfClass B (M.atomBondComponent B ⟨a, hSB haS⟩) := by
+  intro b hb
+  rw [M.mem_componentOfClass] at hb
+  obtain ⟨hbS, hEq⟩ := hb
+  have hsame : M.SameBondComponentWithin S ⟨b, hbS⟩ ⟨a, haS⟩ :=
+    (M.bondComponentMk_eq_iff S ⟨b, hbS⟩ ⟨a, haS⟩).mp hEq
+  rw [M.mem_componentOfClass]
+  exact ⟨hSB hbS,
+    (M.bondComponentMk_eq_iff B ⟨b, hSB hbS⟩ ⟨a, hSB haS⟩).mpr
+      (M.forestUnion_sameBondComponentWithin_mono hSB hsame)⟩
+
+/-- **The auxiliary set of the (PL) ascent, put back in.**  A component of
+`A` containing no atom of `extra` is a component of `A \ extra` meeting the
+same particle lines, so the ascent run on `A \ extra` with no auxiliary set
+delivers the ascent for `A` with the auxiliary set `extra`.
+
+This is how the printed sentence "we may assume this `p` intersects
+`M~_(l1,k)` for some `k <= gamma`" enters: the components of a thin layer
+interval that reach into the layer `l1` are excluded by hand, and what is
+left is again a thin layer interval, which the recursion can climb. -/
+theorem pabPLAscentOfSdiff (M : RawIncidence) (A extra : Finset M.Atom)
+    (lines : Finset M.Line) (bound : ℕ)
+    (h : M.b1213PLAscent (A \ extra) lines ∅ bound) :
+    M.b1213PLAscent A lines extra bound := by
+  classical
+  have hsub : A \ extra ⊆ A := Finset.sdiff_subset
+  have hmem : ∀ c : M.BondComponent A,
+      ((∀ p ∈ lines,
+          ¬ M.LineIntersectsAtomSet (M.componentOfClass A c) p) ∧
+        ∀ a ∈ extra, a ∉ M.componentOfClass A c) →
+      (M.bondComponentRepresentative A c).1 ∈ A \ extra := by
+    intro c hc
+    have hrepA : (M.bondComponentRepresentative A c).1 ∈ A :=
+      (M.bondComponentRepresentative A c).2
+    have hrepc : (M.bondComponentRepresentative A c).1 ∈
+        M.componentOfClass A c := by
+      rw [M.mem_componentOfClass]
+      exact ⟨hrepA, Quotient.out_eq c⟩
+    rw [Finset.mem_sdiff]
+    exact ⟨hrepA, fun hin => hc.2 _ hin hrepc⟩
+  have hcomp : ∀ (c : M.BondComponent A)
+      (hc : ((∀ p ∈ lines,
+          ¬ M.LineIntersectsAtomSet (M.componentOfClass A c) p) ∧
+        ∀ a ∈ extra, a ∉ M.componentOfClass A c)),
+      M.componentOfClass (A \ extra)
+          (M.atomBondComponent (A \ extra)
+            ⟨(M.bondComponentRepresentative A c).1, hmem c hc⟩) ⊆
+        M.componentOfClass A c := by
+    intro c hc
+    have hmono := pabComponentOfClass_mono M hsub (hmem c hc)
+    have hout : M.atomBondComponent A
+        ⟨(M.bondComponentRepresentative A c).1, hsub (hmem c hc)⟩ = c :=
+      Quotient.out_eq c
+    rwa [hout] at hmono
+  refine le_trans (Nat.card_le_card_of_injective
+    (fun x : {c : M.BondComponent A //
+        (∀ p ∈ lines,
+          ¬ M.LineIntersectsAtomSet (M.componentOfClass A c) p) ∧
+        ∀ a ∈ extra, a ∉ M.componentOfClass A c} =>
+      (⟨M.atomBondComponent (A \ extra)
+          ⟨(M.bondComponentRepresentative A x.1).1, hmem x.1 x.2⟩,
+        ⟨fun p hp hmeet => by
+          obtain ⟨b, hb, hbline⟩ := hmeet
+          exact x.2.1 p hp ⟨b, hcomp x.1 x.2 hb, hbline⟩,
+          fun a ha => absurd ha (Finset.notMem_empty a)⟩⟩ :
+        {d : M.BondComponent (A \ extra) //
+          (∀ p ∈ lines,
+            ¬ M.LineIntersectsAtomSet
+              (M.componentOfClass (A \ extra) d) p) ∧
+          ∀ a ∈ (∅ : Finset M.Atom),
+            a ∉ M.componentOfClass (A \ extra) d})) ?_) h
+  intro x y hxy
+  have hEq : M.atomBondComponent (A \ extra)
+      ⟨(M.bondComponentRepresentative A x.1).1, hmem x.1 x.2⟩ =
+      M.atomBondComponent (A \ extra)
+        ⟨(M.bondComponentRepresentative A y.1).1, hmem y.1 y.2⟩ :=
+    congrArg Subtype.val hxy
+  have hsame := (M.bondComponentMk_eq_iff (A \ extra) _ _).mp hEq
+  have hbig := M.forestUnion_sameBondComponentWithin_mono hsub hsame
+  have hbigEq := (M.bondComponentMk_eq_iff A _ _).mpr hbig
+  have hx : M.atomBondComponent A
+      ⟨(M.bondComponentRepresentative A x.1).1, hsub (hmem x.1 x.2)⟩ = x.1 :=
+    Quotient.out_eq x.1
+  have hy : M.atomBondComponent A
+      ⟨(M.bondComponentRepresentative A y.1).1, hsub (hmem y.1 y.2)⟩ = y.1 :=
+    Quotient.out_eq y.1
+  refine Subtype.ext ?_
+  calc (x.1 : M.BondComponent A)
+      = M.atomBondComponent A
+          ⟨(M.bondComponentRepresentative A x.1).1, hsub (hmem x.1 x.2)⟩ :=
+        hx.symm
+    _ = M.atomBondComponent A
+          ⟨(M.bondComponentRepresentative A y.1).1, hsub (hmem y.1 y.2)⟩ :=
+        hbigEq
+    _ = y.1 := hy
+
+/-- **The (PL) ascent passes to a bond-closed part.**  The components of a
+bond-closed subset are components of the ambient set, meeting the same
+particle lines, so they are no more numerous among the exceptions.
+
+This is what carries the ascent from `M~_(zD:zU)` to `M~_(zD:zU) \ Y`, `Y`
+being a union of whole components. -/
+theorem pabPLAscentOfBondClosed (M : RawIncidence) {S B : Finset M.Atom}
+    (hSB : S ⊆ B) (hclosed : M.tr129BondClosedIn B S)
+    (lines : Finset M.Line) (extra : Finset M.Atom) (bound : ℕ)
+    (h : M.b1213PLAscent B lines extra bound) :
+    M.b1213PLAscent S lines extra bound := by
+  classical
+  refine le_trans (b1213NatCardLe_of_injective (M.forestUnionInclComponent hSB)
+    (M.b1213InclComponent_injective hSB hclosed) _ _ ?_) h
+  intro c hc
+  rw [M.b1213ComponentOfClass_incl hSB hclosed c]
+  exact hc
+
+/-- The printed inputs of the (PL) ascent that do not depend on which atom
+set is being counted.
+
+`prop104SevenLines` is the second sentence of Proposition 10.4(7);
+`zeroThinClosed` is the printed "`M~_(l',0)` is not affected by layer
+refining", the input of Proposition 12.9(6); `prop129One` is Proposition
+12.9(1), "the number of O-atoms deleted in the process is at most `R_l'`";
+and the three port fields are the standing well-formedness of the molecule
+behind `RawIncidence.card_linesAtAtom`, which is where the printed factor `2`
+of the exception count `2 R_l'` comes from. -/
+structure pabAscentInputs (M : RawIncidence) {data : LayerData M}
+    (hbond : M.BondOrientationWellFormed) (Rf : data.Refinement) : Prop where
+  /-- Proposition 10.4(7), second sentence. -/
+  prop104SevenLines : M.tr129Prop104SevenLines data
+  /-- The printed "`M~_(l',0)` is not affected by layer refining". -/
+  zeroThinClosed : ∀ layer : AtomLayer data.bounds,
+    M.tr129ZeroThinLayerClosed Rf layer
+  /-- Particle lines are well-formed paths. -/
+  linePath : M.LinePathWellFormed
+  /-- Every atom carries two top ports. -/
+  twoTopPorts : M.AtomsHaveTwoTopPorts
+  /-- Every atom carries two bottom ports. -/
+  twoBottomPorts : M.AtomsHaveTwoBottomPorts
+  /-- Proposition 12.9(1): "the number of O-atoms deleted in the process
+  is at most `R_l' := rho(M_l')`". -/
+  prop129One : ∀ layer : AtomLayer data.bounds,
+    (Rf.deleted ∩ data.atomsAt layer).card ≤
+      layerSelectionLayerRecollisions data hbond layer
+
+/-- **The (PL) ascent up to the top of the molecule.**  The components of
+`ground` that reach no particle line of `H = r(M_l)` number at most
+`(2 Gamma + 4) R`.
+
+`ground` is any set of surviving atoms lying in the layers from `lo` upwards
+that, at each of those layers, contains every thin layer of index at least
+`cut` at the layer `lo` and every thin layer above it. -/
+theorem pabPLAscentAbove (M : RawIncidence) {data : LayerData M}
+    (hbond : M.BondOrientationWellFormed) (Rf : data.Refinement) (gamma : ℕ)
+    (hin : M.pabAscentInputs hbond Rf) (hwf : Rf.WellFormed hbond gamma)
+    (hfour : M.tr129Prop104SevenComponents data)
+    (hthree : ∀ (layer : AtomLayer data.bounds) (j : ℕ), 1 ≤ j →
+      j ≤ gamma + 1 →
+      M.bondComponentNumber (Rf.atomsAtThin (ThinLayer.mk layer j)) ≤
+        layerSelectionLayerRecollisions data hbond layer)
+    (ground : Finset M.Atom) (lo : AtomLayer data.bounds) (cut : ℕ)
+    (huniq : M.b1213Remark105 ground) (hsurv : ground ⊆ Rf.survivors)
+    (hge : ∀ a ∈ ground, lo.1 ≤ (data.atomLayer a).1)
+    (hcut : ∀ a ∈ ground, (data.atomLayer a).1 = lo.1 → cut ≤ Rf.index a)
+    (hthin : ∀ (layer : AtomLayer data.bounds) (j : ℕ), lo.1 ≤ layer.1 →
+      j ≤ gamma + 1 → (layer.1 = lo.1 → cut ≤ j) →
+      Rf.atomsAtThin ⟨layer, j⟩ ⊆ ground) :
+    M.b1213PLAscent ground data.rootLines ∅
+      ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond) := by
+  refine wirB1213PLAscentRootLines M ground ∅ _ ?_
+  refine ascPLAscentOfRefinement M hbond Rf gamma ground ∅ lo
+    data.bounds.top cut ⟨AtomLayer.le_upper lo, huniq, hsurv, hwf.index_le,
+      fun a ha => ⟨hge a ha, AtomLayer.le_upper (data.atomLayer a)⟩, hcut,
+      fun layer j h1 _ h3 h4 => hthin layer j h1 h3 h4, hfour,
+      hin.prop104SevenLines, hin.zeroThinClosed⟩
+    hin.linePath hin.twoTopPorts hin.twoBottomPorts hin.prop129One hthree
+
+/-- **The (PL) ascent up to the layer below the refined layer.**  The
+components of `base` that reach no particle line of `r(M_{l1-1})` and contain
+no surviving atom of the layer `l1` number at most `(2 Gamma + 4) R`.
+
+The surviving atoms of the layer `l1` are removed from `base` before the
+ascent is run and put back by `pabPLAscentOfSdiff`; what is left is a set of
+atoms of layers at most `l1 - 1`, which is where the ascent lives. -/
+theorem pabPLAscentBelow (M : RawIncidence) {data : LayerData M}
+    (hbond : M.BondOrientationWellFormed) (Rf : data.Refinement) (gamma : ℕ)
+    (hin : M.pabAscentInputs hbond Rf) (hwf : Rf.WellFormed hbond gamma)
+    (hfour : M.tr129Prop104SevenComponents data)
+    (hthree : ∀ (layer : AtomLayer data.bounds) (j : ℕ), 1 ≤ j →
+      j ≤ gamma + 1 →
+      M.bondComponentNumber (Rf.atomsAtThin (ThinLayer.mk layer j)) ≤
+        layerSelectionLayerRecollisions data hbond layer)
+    (base : Finset M.Atom) (lo layerBelow layerOne : AtomLayer data.bounds)
+    (cut : ℕ) (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hlo : lo.1 ≤ layerBelow.1)
+    (huniq : M.b1213Remark105 (base \ Rf.survivingLayer layerOne))
+    (hsurv : base ⊆ Rf.survivors)
+    (hle : ∀ a ∈ base, (data.atomLayer a).1 ≤ layerOne.1)
+    (hge : ∀ a ∈ base, lo.1 ≤ (data.atomLayer a).1)
+    (hcut : ∀ a ∈ base, (data.atomLayer a).1 = lo.1 → cut ≤ Rf.index a)
+    (hthin : ∀ (layer : AtomLayer data.bounds) (j : ℕ), lo.1 ≤ layer.1 →
+      layer.1 ≤ layerBelow.1 → j ≤ gamma + 1 →
+      (layer.1 = lo.1 → cut ≤ j) → Rf.atomsAtThin ⟨layer, j⟩ ⊆ base) :
+    M.b1213PLAscent base (data.linesCrossingAt layerBelow)
+      (Rf.survivingLayer layerOne)
+      ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond) := by
+  classical
+  refine pabPLAscentOfSdiff M base (Rf.survivingLayer layerOne) _ _ ?_
+  have hsdiff : base \ Rf.survivingLayer layerOne ⊆ base := Finset.sdiff_subset
+  have hlayer : ∀ a ∈ base \ Rf.survivingLayer layerOne,
+      (data.atomLayer a).1 ≤ layerBelow.1 := by
+    intro a ha
+    rw [Finset.mem_sdiff] at ha
+    have h1 := hle a ha.1
+    have hdel : a ∉ Rf.deleted := by
+      have hmem := hsurv ha.1
+      rwa [Rf.mem_survivors] at hmem
+    have hne : (data.atomLayer a).1 ≠ layerOne.1 := by
+      intro hv
+      exact ha.2 ((Rf.mem_survivingLayer layerOne a).mpr
+        ⟨hdel, Subtype.ext hv⟩)
+    omega
+  refine ascPLAscentOfRefinement M hbond Rf gamma
+    (base \ Rf.survivingLayer layerOne) ∅ lo layerBelow cut
+    ⟨hlo, huniq, hsdiff.trans hsurv, hwf.index_le,
+      fun a ha => ⟨hge a (hsdiff ha), hlayer a ha⟩,
+      fun a ha => hcut a (hsdiff ha), ?_, hfour, hin.prop104SevenLines,
+      hin.zeroThinClosed⟩
+    hin.linePath hin.twoTopPorts hin.twoBottomPorts hin.prop129One hthree
+  intro layer j h1 h2 h3 h4 a ha
+  have hin' := hthin layer j h1 h2 h3 h4 ha
+  rw [Rf.mem_atomsAtThin] at ha
+  have hlay : (data.atomLayer a).1 = layer.1 :=
+    ((ThinLayer.ext_iff' _ _).mp ha.2).1
+  rw [Finset.mem_sdiff]
+  refine ⟨hin', ?_⟩
+  intro hbad
+  rw [Rf.mem_survivingLayer] at hbad
+  have hv : (data.atomLayer a).1 = layerOne.1 := by rw [hbad.2]
+  omega
+
+/-- **The (PL) ascent for a thin layer interval below the refined layer**, in
+both cases of Definition 12.12(3).
+
+`strict` is `0` for an interval closed at `zD` and `1` for one open at `zD`,
+so that the printed lower endpoint of the interval is the bottom cut of the
+ascent.  When `zD` is absent the ascent starts at the lowest layer of the
+molecule with no cut at all. -/
+theorem pabPLAscentBelowOption (M : RawIncidence) {data : LayerData M}
+    (hbond : M.BondOrientationWellFormed) (Rf : data.Refinement) (gamma : ℕ)
+    (hin : M.pabAscentInputs hbond Rf) (hwf : Rf.WellFormed hbond gamma)
+    (hfour : M.tr129Prop104SevenComponents data)
+    (hthree : ∀ (layer : AtomLayer data.bounds) (j : ℕ), 1 ≤ j →
+      j ≤ gamma + 1 →
+      M.bondComponentNumber (Rf.atomsAtThin (ThinLayer.mk layer j)) ≤
+        layerSelectionLayerRecollisions data hbond layer)
+    (base : Finset M.Atom) (zetaD : Option (ThinLayer data.bounds))
+    (layerBelow layerOne : AtomLayer data.bounds) (strict : ℕ)
+    (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hzD : ∀ z : ThinLayer data.bounds, zetaD = some z →
+      z.layer.1 ≤ layerBelow.1)
+    (huniq : M.b1213Remark105 (base \ Rf.survivingLayer layerOne))
+    (hsurv : base ⊆ Rf.survivors)
+    (hle : ∀ a ∈ base, (data.atomLayer a).1 ≤ layerOne.1)
+    (hlow : ∀ a ∈ base, ∀ z : ThinLayer data.bounds, zetaD = some z →
+      z.layer.1 < (data.atomLayer a).1 ∨
+        (z.layer.1 = (data.atomLayer a).1 ∧ z.index + strict ≤ Rf.index a))
+    (hthin : ∀ (layer : AtomLayer data.bounds) (j : ℕ),
+      layer.1 ≤ layerBelow.1 → j ≤ gamma + 1 →
+      (∀ z : ThinLayer data.bounds, zetaD = some z →
+        z.layer.1 < layer.1 ∨ (z.layer.1 = layer.1 ∧ z.index + strict ≤ j)) →
+      Rf.atomsAtThin ⟨layer, j⟩ ⊆ base) :
+    M.b1213PLAscent base (data.linesCrossingAt layerBelow)
+      (Rf.survivingLayer layerOne)
+      ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond) := by
+  cases hz : zetaD with
+  | none =>
+      refine pabPLAscentBelow M hbond Rf gamma hin hwf hfour hthree base
+        data.bounds.bottom layerBelow layerOne 0 hsucc
+        (AtomLayer.lower_le layerBelow) huniq hsurv hle
+        (fun a _ => AtomLayer.lower_le (data.atomLayer a))
+        (fun _ _ _ => Nat.zero_le _) ?_
+      intro layer j _ h2 h3 _
+      exact hthin layer j h2 h3
+        (fun w hw => absurd (hz.symm.trans hw) (by simp))
+  | some z =>
+      refine pabPLAscentBelow M hbond Rf gamma hin hwf hfour hthree base
+        z.layer layerBelow layerOne (z.index + strict) hsucc (hzD z hz) huniq
+        hsurv hle ?_ ?_ ?_
+      · intro a ha
+        rcases hlow a ha z hz with h | h
+        · omega
+        · omega
+      · intro a ha hEq
+        rcases hlow a ha z hz with h | h
+        · omega
+        · omega
+      · intro layer j _ h2 h3 h4
+        refine hthin layer j h2 h3 ?_
+        intro w hw
+        obtain rfl := Option.some_inj.mp (hz.symm.trans hw)
+        rcases Nat.lt_or_ge z.layer.1 layer.1 with hlt | hgeq
+        · exact Or.inl hlt
+        · exact Or.inr ⟨by omega, h4 (by omega)⟩
+
+/-- Definition 12.8's lexicographic strict order, spelled out. -/
+theorem pabLt_iff {bounds : LayerBounds} (zeta xi : ThinLayer bounds) :
+    zeta.Lt xi ↔ zeta.layer.1 < xi.layer.1 ∨
+      (zeta.layer.1 = xi.layer.1 ∧ zeta.index < xi.index) := Iff.rfl
+
+/-- Definition 12.8's lexicographic order, spelled out. -/
+theorem pabLe_iff {bounds : LayerBounds} (zeta xi : ThinLayer bounds) :
+    zeta.Le xi ↔ zeta.layer.1 < xi.layer.1 ∨
+      (zeta.layer.1 = xi.layer.1 ∧ zeta.index ≤ xi.index) := Iff.rfl
+
+/-- The original layer of the thin layer of an atom. -/
+theorem pabThinLayer_val (M : RawIncidence) {data : LayerData M}
+    (Rf : data.Refinement) (a : M.Atom) :
+    (Rf.thinLayer a).layer.1 = (data.atomLayer a).1 := rfl
+
+/-- The refined index of the thin layer of an atom. -/
+theorem pabThinLayer_index (M : RawIncidence) {data : LayerData M}
+    (Rf : data.Refinement) (a : M.Atom) :
+    (Rf.thinLayer a).index = Rf.index a := rfl
+
+/-- **The (PL) ascent for the refined molecule**, the printed "we can bound
+the number of components of `M` ... by `|H| + (2 Gamma + 4) R`". -/
+theorem pabPLSurvivors (M : RawIncidence) {data : LayerData M}
+    (hbond : M.BondOrientationWellFormed) (Rf : data.Refinement) (gamma : ℕ)
+    (hin : M.pabAscentInputs hbond Rf) (hwf : Rf.WellFormed hbond gamma)
+    (hfour : M.tr129Prop104SevenComponents data)
+    (hthree : ∀ (layer : AtomLayer data.bounds) (j : ℕ), 1 ≤ j →
+      j ≤ gamma + 1 →
+      M.bondComponentNumber (Rf.atomsAtThin (ThinLayer.mk layer j)) ≤
+        layerSelectionLayerRecollisions data hbond layer)
+    (huniq : M.b1213Remark105 Rf.survivors) :
+    M.b1213PLAscent Rf.survivors data.rootLines ∅
+      ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond) :=
+  pabPLAscentAbove M hbond Rf gamma hin hwf hfour hthree Rf.survivors
+    data.bounds.bottom 0 huniq (Finset.Subset.refl _)
+    (fun a _ => AtomLayer.lower_le (data.atomLayer a))
+    (fun _ _ _ => Nat.zero_le _)
+    (fun _ _ _ _ _ => Finset.filter_subset _ _)
+
+/-- **The (PL) ascent for an upper thin layer interval**, the printed "we can
+bound the number of components of ... `M~_>zU` and `M~_>zD` by
+`|H| + (2 Gamma + 4) R`". -/
+theorem pabPLAscentIoi (M : RawIncidence) {data : LayerData M}
+    (hbond : M.BondOrientationWellFormed) (Rf : data.Refinement) (gamma : ℕ)
+    (hin : M.pabAscentInputs hbond Rf) (hwf : Rf.WellFormed hbond gamma)
+    (hfour : M.tr129Prop104SevenComponents data)
+    (hthree : ∀ (layer : AtomLayer data.bounds) (j : ℕ), 1 ≤ j →
+      j ≤ gamma + 1 →
+      M.bondComponentNumber (Rf.atomsAtThin (ThinLayer.mk layer j)) ≤
+        layerSelectionLayerRecollisions data hbond layer)
+    (zeta : ThinLayer data.bounds)
+    (huniq : M.b1213Remark105 (Rf.atomsThinIoi zeta)) :
+    M.b1213PLAscent (Rf.atomsThinIoi zeta) data.rootLines ∅
+      ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond) := by
+  refine pabPLAscentAbove M hbond Rf gamma hin hwf hfour hthree
+    (Rf.atomsThinIoi zeta) zeta.layer (zeta.index + 1) huniq
+    (Finset.filter_subset _ _) ?_ ?_ ?_
+  · intro a ha
+    rw [Rf.mem_atomsThinIoi] at ha
+    obtain ⟨-, hlt⟩ := ha
+    rw [pabLt_iff] at hlt
+    have hv := pabThinLayer_val M Rf a
+    omega
+  · intro a ha hEq
+    rw [Rf.mem_atomsThinIoi] at ha
+    obtain ⟨-, hlt⟩ := ha
+    rw [pabLt_iff] at hlt
+    have hv := pabThinLayer_val M Rf a
+    have hi2 := pabThinLayer_index M Rf a
+    omega
+  · intro layer j h1 _ h3 a ha
+    rw [Rf.mem_atomsAtThin] at ha
+    obtain ⟨hdel, hEq⟩ := ha
+    have hv := pabThinLayer_val M Rf a
+    have hvi := pabThinLayer_index M Rf a
+    have hl : (data.atomLayer a).1 = layer.1 :=
+      ((ThinLayer.ext_iff' _ _).mp hEq).1
+    have hi2 : Rf.index a = j := ((ThinLayer.ext_iff' _ _).mp hEq).2
+    rw [Rf.mem_atomsThinIoi]
+    refine ⟨hdel, ?_⟩
+    rw [pabLt_iff]
+    rcases Nat.lt_or_ge zeta.layer.1 layer.1 with hlt | hge2
+    · omega
+    · have hj := h3 (by omega)
+      omega
+
+/-- **The (PL) ascent for `M~_>zD`**, in both cases of Definition
+12.12(3). -/
+theorem pabPLAboveD (M : RawIncidence) {data : LayerData M}
+    (hbond : M.BondOrientationWellFormed) (Rf : data.Refinement) (gamma : ℕ)
+    (hin : M.pabAscentInputs hbond Rf) (hwf : Rf.WellFormed hbond gamma)
+    (hfour : M.tr129Prop104SevenComponents data)
+    (hthree : ∀ (layer : AtomLayer data.bounds) (j : ℕ), 1 ≤ j →
+      j ≤ gamma + 1 →
+      M.bondComponentNumber (Rf.atomsAtThin (ThinLayer.mk layer j)) ≤
+        layerSelectionLayerRecollisions data hbond layer)
+    (zetaD : Option (ThinLayer data.bounds))
+    (huniq : M.b1213Remark105 (layerSelectionAboveZetaD Rf zetaD)) :
+    M.b1213PLAscent (layerSelectionAboveZetaD Rf zetaD) data.rootLines ∅
+      ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond) := by
+  cases zetaD with
+  | none =>
+      rw [b1213AboveZetaD_none] at huniq ⊢
+      exact pabPLSurvivors M hbond Rf gamma hin hwf hfour hthree huniq
+  | some z =>
+      rw [b1213AboveZetaD_some] at huniq ⊢
+      exact pabPLAscentIoi M hbond Rf gamma hin hwf hfour hthree z huniq
+
+/-- **The (PL) ascent for `M~_[zD:zU]`**, the printed repetition of the
+argument for the thin layer intervals of Proposition 12.13(1). -/
+theorem pabPLClosed (M : RawIncidence) {data : LayerData M}
+    (hbond : M.BondOrientationWellFormed) (Rf : data.Refinement) (gamma : ℕ)
+    (hin : M.pabAscentInputs hbond Rf) (hwf : Rf.WellFormed hbond gamma)
+    (hfour : M.tr129Prop104SevenComponents data)
+    (hthree : ∀ (layer : AtomLayer data.bounds) (j : ℕ), 1 ≤ j →
+      j ≤ gamma + 1 →
+      M.bondComponentNumber (Rf.atomsAtThin (ThinLayer.mk layer j)) ≤
+        layerSelectionLayerRecollisions data hbond layer)
+    (zetaD : Option (ThinLayer data.bounds)) (zetaU : ThinLayer data.bounds)
+    (layerBelow layerOne : AtomLayer data.bounds)
+    (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hzU : zetaU.layer.1 = layerOne.1)
+    (hzD : ∀ z : ThinLayer data.bounds, zetaD = some z →
+      z.layer.1 ≤ layerBelow.1)
+    (huniq : M.b1213Remark105
+      (layerSelectionClosedBelow Rf zetaD zetaU \
+        Rf.survivingLayer layerOne)) :
+    M.b1213PLAscent (layerSelectionClosedBelow Rf zetaD zetaU)
+      (data.linesCrossingAt layerBelow) (Rf.survivingLayer layerOne)
+      ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond) := by
+  refine pabPLAscentBelowOption M hbond Rf gamma hin hwf hfour hthree
+    (layerSelectionClosedBelow Rf zetaD zetaU) zetaD layerBelow layerOne 0
+    hsucc hzD huniq ?_ ?_ ?_ ?_
+  · intro a ha
+    rw [b1213mem_closedBelow] at ha
+    rw [Rf.mem_survivors]
+    exact ha.1
+  · intro a ha
+    rw [b1213mem_closedBelow] at ha
+    obtain ⟨-, -, hup⟩ := ha
+    rw [pabLe_iff] at hup
+    have hv := pabThinLayer_val M Rf a
+    omega
+  · intro a ha z hz
+    rw [b1213mem_closedBelow] at ha
+    have hlow := ha.2.1 z hz
+    rw [pabLe_iff] at hlow
+    have hv := pabThinLayer_val M Rf a
+    have hi2 := pabThinLayer_index M Rf a
+    omega
+  · intro layer j h2 h3 hlow a ha
+    rw [Rf.mem_atomsAtThin] at ha
+    obtain ⟨hdel, hEq⟩ := ha
+    have hv := pabThinLayer_val M Rf a
+    have hvi := pabThinLayer_index M Rf a
+    have hl : (data.atomLayer a).1 = layer.1 :=
+      ((ThinLayer.ext_iff' _ _).mp hEq).1
+    have hi2 : Rf.index a = j := ((ThinLayer.ext_iff' _ _).mp hEq).2
+    rw [b1213mem_closedBelow]
+    refine ⟨hdel, ?_, ?_⟩
+    · intro z hz
+      have hz' := hlow z hz
+      rw [pabLe_iff]
+      omega
+    · rw [pabLe_iff]
+      omega
+
+/-- **The (PL) ascent for `M~_(zD:zU]`**, the printed repetition of the
+argument for the thin layer intervals of Proposition 12.13(1). -/
+theorem pabPLHalfOpen (M : RawIncidence) {data : LayerData M}
+    (hbond : M.BondOrientationWellFormed) (Rf : data.Refinement) (gamma : ℕ)
+    (hin : M.pabAscentInputs hbond Rf) (hwf : Rf.WellFormed hbond gamma)
+    (hfour : M.tr129Prop104SevenComponents data)
+    (hthree : ∀ (layer : AtomLayer data.bounds) (j : ℕ), 1 ≤ j →
+      j ≤ gamma + 1 →
+      M.bondComponentNumber (Rf.atomsAtThin (ThinLayer.mk layer j)) ≤
+        layerSelectionLayerRecollisions data hbond layer)
+    (zetaD : Option (ThinLayer data.bounds)) (zetaU : ThinLayer data.bounds)
+    (layerBelow layerOne : AtomLayer data.bounds)
+    (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hzU : zetaU.layer.1 = layerOne.1)
+    (hzD : ∀ z : ThinLayer data.bounds, zetaD = some z →
+      z.layer.1 ≤ layerBelow.1)
+    (huniq : M.b1213Remark105
+      (layerSelectionHalfOpenBelow Rf zetaD zetaU \
+        Rf.survivingLayer layerOne)) :
+    M.b1213PLAscent (layerSelectionHalfOpenBelow Rf zetaD zetaU)
+      (data.linesCrossingAt layerBelow) (Rf.survivingLayer layerOne)
+      ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond) := by
+  refine pabPLAscentBelowOption M hbond Rf gamma hin hwf hfour hthree
+    (layerSelectionHalfOpenBelow Rf zetaD zetaU) zetaD layerBelow layerOne 1
+    hsucc hzD huniq ?_ ?_ ?_ ?_
+  · intro a ha
+    rw [b1213mem_halfOpenBelow] at ha
+    rw [Rf.mem_survivors]
+    exact ha.1
+  · intro a ha
+    rw [b1213mem_halfOpenBelow] at ha
+    obtain ⟨-, -, hup⟩ := ha
+    rw [pabLe_iff] at hup
+    have hv := pabThinLayer_val M Rf a
+    omega
+  · intro a ha z hz
+    rw [b1213mem_halfOpenBelow] at ha
+    have hlow := ha.2.1 z hz
+    rw [pabLt_iff] at hlow
+    have hv := pabThinLayer_val M Rf a
+    have hi2 := pabThinLayer_index M Rf a
+    omega
+  · intro layer j h2 h3 hlow a ha
+    rw [Rf.mem_atomsAtThin] at ha
+    obtain ⟨hdel, hEq⟩ := ha
+    have hv := pabThinLayer_val M Rf a
+    have hvi := pabThinLayer_index M Rf a
+    have hl : (data.atomLayer a).1 = layer.1 :=
+      ((ThinLayer.ext_iff' _ _).mp hEq).1
+    have hi2 : Rf.index a = j := ((ThinLayer.ext_iff' _ _).mp hEq).2
+    rw [b1213mem_halfOpenBelow]
+    refine ⟨hdel, ?_, ?_⟩
+    · intro z hz
+      have hz' := hlow z hz
+      rw [pabLt_iff]
+      omega
+    · rw [pabLe_iff]
+      omega
+
+/-- **The (PL) ascent for `M~_(zD:zU)`**, the printed repetition of the
+argument for the thin layer intervals of Proposition 12.13(1) and (3). -/
+theorem pabPLMiddle (M : RawIncidence) {data : LayerData M}
+    (hbond : M.BondOrientationWellFormed) (Rf : data.Refinement) (gamma : ℕ)
+    (hin : M.pabAscentInputs hbond Rf) (hwf : Rf.WellFormed hbond gamma)
+    (hfour : M.tr129Prop104SevenComponents data)
+    (hthree : ∀ (layer : AtomLayer data.bounds) (j : ℕ), 1 ≤ j →
+      j ≤ gamma + 1 →
+      M.bondComponentNumber (Rf.atomsAtThin (ThinLayer.mk layer j)) ≤
+        layerSelectionLayerRecollisions data hbond layer)
+    (zetaD : Option (ThinLayer data.bounds)) (zetaU : ThinLayer data.bounds)
+    (layerBelow layerOne : AtomLayer data.bounds)
+    (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hzU : zetaU.layer.1 = layerOne.1)
+    (hzD : ∀ z : ThinLayer data.bounds, zetaD = some z →
+      z.layer.1 ≤ layerBelow.1)
+    (huniq : M.b1213Remark105
+      (layerSelectionMiddle Rf zetaD zetaU \ Rf.survivingLayer layerOne)) :
+    M.b1213PLAscent (layerSelectionMiddle Rf zetaD zetaU)
+      (data.linesCrossingAt layerBelow) (Rf.survivingLayer layerOne)
+      ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond) := by
+  refine pabPLAscentBelowOption M hbond Rf gamma hin hwf hfour hthree
+    (layerSelectionMiddle Rf zetaD zetaU) zetaD layerBelow layerOne 1
+    hsucc hzD huniq ?_ ?_ ?_ ?_
+  · intro a ha
+    rw [b1213mem_middle] at ha
+    rw [Rf.mem_survivors]
+    exact ha.1
+  · intro a ha
+    rw [b1213mem_middle] at ha
+    obtain ⟨-, -, hup⟩ := ha
+    rw [pabLt_iff] at hup
+    have hv := pabThinLayer_val M Rf a
+    omega
+  · intro a ha z hz
+    rw [b1213mem_middle] at ha
+    have hlow := ha.2.1 z hz
+    rw [pabLt_iff] at hlow
+    have hv := pabThinLayer_val M Rf a
+    have hi2 := pabThinLayer_index M Rf a
+    omega
+  · intro layer j h2 h3 hlow a ha
+    rw [Rf.mem_atomsAtThin] at ha
+    obtain ⟨hdel, hEq⟩ := ha
+    have hv := pabThinLayer_val M Rf a
+    have hvi := pabThinLayer_index M Rf a
+    have hl : (data.atomLayer a).1 = layer.1 :=
+      ((ThinLayer.ext_iff' _ _).mp hEq).1
+    have hi2 : Rf.index a = j := ((ThinLayer.ext_iff' _ _).mp hEq).2
+    rw [b1213mem_middle]
+    refine ⟨hdel, ?_, ?_⟩
+    · intro z hz
+      have hz' := hlow z hz
+      rw [pabLt_iff]
+      omega
+    · rw [pabLt_iff]
+      omega
+
+/-- **The (PL) ascent for `M~_(zD:zU) \ Y`**, Proposition 12.13(3).  `Y` is a
+union of whole components of `M~_(zD:zU)`, so its complement there is
+bond-closed and `pabPLAscentOfBondClosed` carries the ascent across. -/
+theorem pabPLMiddleWithoutY (M : RawIncidence) {data : LayerData M}
+    (hbond : M.BondOrientationWellFormed) (Rf : data.Refinement) (gamma : ℕ)
+    (hin : M.pabAscentInputs hbond Rf) (hwf : Rf.WellFormed hbond gamma)
+    (hfour : M.tr129Prop104SevenComponents data)
+    (hthree : ∀ (layer : AtomLayer data.bounds) (j : ℕ), 1 ≤ j →
+      j ≤ gamma + 1 →
+      M.bondComponentNumber (Rf.atomsAtThin (ThinLayer.mk layer j)) ≤
+        layerSelectionLayerRecollisions data hbond layer)
+    (zetaD : Option (ThinLayer data.bounds)) (zetaU : ThinLayer data.bounds)
+    (layerBelow layerOne : AtomLayer data.bounds)
+    (crossingSet lineSet : Finset M.Line)
+    (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hzU : zetaU.layer.1 = layerOne.1)
+    (hzD : ∀ z : ThinLayer data.bounds, zetaD = some z →
+      z.layer.1 ≤ layerBelow.1)
+    (huniq : M.b1213Remark105
+      (layerSelectionMiddle Rf zetaD zetaU \ Rf.survivingLayer layerOne)) :
+    M.b1213PLAscent
+      (layerSelectionMiddle Rf zetaD zetaU \
+        proposition1213Y Rf hbond crossingSet lineSet zetaD zetaU)
+      (data.linesCrossingAt layerBelow) (Rf.survivingLayer layerOne)
+      ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond) :=
+  pabPLAscentOfBondClosed M Finset.sdiff_subset
+    (M.b1213SdiffY_bondClosed Rf hbond crossingSet lineSet zetaD zetaU) _ _ _
+    (pabPLMiddle M hbond Rf gamma hin hwf hfour hthree zetaD zetaU layerBelow
+      layerOne hsucc hzU hzD huniq)
+
+end Ascent
+
 /-! ## Proposition 12.13(1)-(3) -/
 
 section Record
@@ -2521,37 +3089,32 @@ structure b1213Hypotheses (sel : Definition1212 data hbond Rf gamma K) :
   /-- Remark 10.5(i) for `M~_(zD:zU)`. -/
   remark105Middle : M.b1213Remark105
     (layerSelectionMiddle Rf sel.zetaD sel.upper.zetaU)
-  /-- The (PL) ascent for the refined molecule. -/
-  plSurvivors : M.b1213PLAscent Rf.survivors data.rootLines ∅
-    ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond)
-  /-- The (PL) ascent for `M~_>zU`. -/
-  plAboveU : M.b1213PLAscent (Rf.atomsThinIoi sel.upper.zetaU)
-    data.rootLines ∅
-    ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond)
-  /-- The (PL) ascent for `M~_>zD`. -/
-  plAboveD : M.b1213PLAscent (layerSelectionAboveZetaD Rf sel.zetaD)
-    data.rootLines ∅
-    ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond)
-  /-- The (PL) ascent for `M~_[zD:zU]`. -/
-  plClosed : M.b1213PLAscent
-    (layerSelectionClosedBelow Rf sel.zetaD sel.upper.zetaU)
-    (data.linesCrossingAt sel.upper.layerBelow)
-    (Rf.survivingLayer sel.upper.layerOne)
-    ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond)
-  /-- The (PL) ascent for `M~_(zD:zU]`. -/
-  plHalfOpen : M.b1213PLAscent
-    (layerSelectionHalfOpenBelow Rf sel.zetaD sel.upper.zetaU)
-    (data.linesCrossingAt sel.upper.layerBelow)
-    (Rf.survivingLayer sel.upper.layerOne)
-    ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond)
-  /-- The (PL) ascent for `M~_(zD:zU) \ Y`. -/
-  plMiddleWithoutY : M.b1213PLAscent
+  /-- Remark 10.5(i) for the thin layer interval `M~_[zD:(l1-1,Gamma+1)]`,
+  which is `M~_[zD:zU]` with the surviving atoms of the layer `l1`
+  removed. -/
+  remark105ClosedBelowOne : M.b1213Remark105
+    (layerSelectionClosedBelow Rf sel.zetaD sel.upper.zetaU \
+      Rf.survivingLayer sel.upper.layerOne)
+  /-- Remark 10.5(i) for the thin layer interval `M~_(zD:(l1-1,Gamma+1)]`,
+  which is `M~_(zD:zU]` with the surviving atoms of the layer `l1`
+  removed. -/
+  remark105HalfOpenBelowOne : M.b1213Remark105
+    (layerSelectionHalfOpenBelow Rf sel.zetaD sel.upper.zetaU \
+      Rf.survivingLayer sel.upper.layerOne)
+  /-- Remark 10.5(i) for the thin layer interval `M~_(zD:(l1-1,Gamma+1)]`,
+  which is `M~_(zD:zU)` with the surviving atoms of the layer `l1`
+  removed. -/
+  remark105MiddleOne : M.b1213Remark105
     (layerSelectionMiddle Rf sel.zetaD sel.upper.zetaU \
-      proposition1213Y Rf hbond (data.linesCrossingAt sel.upper.layerBelow)
-        sel.upper.lineSet sel.zetaD sel.upper.zetaU)
-    (data.linesCrossingAt sel.upper.layerBelow)
-    (Rf.survivingLayer sel.upper.layerOne)
-    ((2 * gamma + 4) * layerSelectionTotalRecollisions data hbond)
+      Rf.survivingLayer sel.upper.layerOne)
+  /-- The remaining printed inputs of the (PL) ascent: Proposition 10.4(7)
+  second sentence, the closure property behind Proposition 12.9(6),
+  Proposition 12.9(1), and the port well-formedness of the molecule.  These
+  replace the six assumed `pl...` fields this record used to carry: the
+  ascent itself is now PROVED, by `pabPLSurvivors`, `pabPLAscentIoi`,
+  `pabPLAboveD`, `pabPLClosed`, `pabPLHalfOpen` and `pabPLMiddleWithoutY`
+  above. -/
+  ascent : M.pabAscentInputs hbond Rf
   /-- Proposition 12.13(3)'s thin layer `eta`. -/
   hasEta : b1213HasEta sel
 
@@ -2563,6 +3126,19 @@ theorem b1213Proposition1213Bounds
   have hzD : ∀ z : ThinLayer data.bounds, sel.zetaD = some z →
       z.Lt (ThinLayer.mk sel.upper.layerOne 0) :=
     fun z hz => b1213ZetaD_lt_layerOne sel hyp.constants.two_le_cSix z hz
+  have hsucc : sel.upper.layerBelow.1 + 1 = sel.upper.layerOne.1 :=
+    sel.upper.layerBelow_succ
+  have hzUval : sel.upper.zetaU.layer.1 = sel.upper.layerOne.1 := rfl
+  have hzDval : ∀ z : ThinLayer data.bounds, sel.zetaD = some z →
+      z.layer.1 ≤ sel.upper.layerBelow.1 := by
+    intro z hz
+    have h1 : z.layer.1 < sel.upper.layerOne.1 ∨
+        (z.layer.1 = sel.upper.layerOne.1 ∧ z.index < 0) := hzD z hz
+    omega
+  have hplClosed := pabPLClosed M hbond Rf gamma hyp.ascent hyp.wellFormed
+    hyp.prop104Seven hyp.prop129Three sel.zetaD sel.upper.zetaU
+    sel.upper.layerBelow sel.upper.layerOne hsucc hzUval hzDval
+    hyp.remark105ClosedBelowOne
   have hclosedBound :
       (M.bondComponentNumber
         (layerSelectionClosedBelow Rf sel.zetaD sel.upper.zetaU) : ℝ) ≤
@@ -2574,14 +3150,20 @@ theorem b1213Proposition1213Bounds
         sel.upper.thinIndex hzD)
       (fun a ha hl => b1213closedBelow_layerOne Rf sel.zetaD
         sel.upper.layerOne sel.upper.thinIndex a ha hl)
-      hyp.plClosed
+      hplClosed
   refine ⟨?_, ?_, ?_, ?_, hclosedBound, ?_, ?_, ?_⟩
   · exact b1213Components_rootAscent sel hyp.reduction hyp.constants _
-      hyp.remark105Survivors hyp.plSurvivors
+      hyp.remark105Survivors (pabPLSurvivors M hbond Rf gamma hyp.ascent
+        hyp.wellFormed hyp.prop104Seven hyp.prop129Three
+        hyp.remark105Survivors)
   · exact b1213Components_rootAscent sel hyp.reduction hyp.constants _
-      hyp.remark105AboveU hyp.plAboveU
+      hyp.remark105AboveU (pabPLAscentIoi M hbond Rf gamma hyp.ascent
+        hyp.wellFormed hyp.prop104Seven hyp.prop129Three sel.upper.zetaU
+        hyp.remark105AboveU)
   · exact b1213Components_rootAscent sel hyp.reduction hyp.constants _
-      hyp.remark105AboveD hyp.plAboveD
+      hyp.remark105AboveD (pabPLAboveD M hbond Rf gamma hyp.ascent
+        hyp.wellFormed hyp.prop104Seven hyp.prop129Three sel.zetaD
+        hyp.remark105AboveD)
   · exact b1213Components_atZetaU sel hyp.reduction hyp.constants
       hyp.prop129Three hyp.prop129Four hyp.prop104Seven hyp.remark105AtomsAt
   · exact b1213Components_thinInterval sel hyp.reduction hyp.constants
@@ -2591,12 +3173,20 @@ theorem b1213Proposition1213Bounds
         sel.upper.thinIndex hzD)
       (fun a ha hl => b1213halfOpenBelow_layerOne Rf sel.zetaD
         sel.upper.layerOne sel.upper.thinIndex a ha hl)
-      hyp.plHalfOpen
+      (pabPLHalfOpen M hbond Rf gamma hyp.ascent hyp.wellFormed
+        hyp.prop104Seven hyp.prop129Three sel.zetaD sel.upper.zetaU
+        sel.upper.layerBelow sel.upper.layerOne hsucc hzUval hzDval
+        hyp.remark105HalfOpenBelowOne)
   · refine le_trans ?_ hclosedBound
     exact_mod_cast b1213Isolated_le_closedBelow sel
   · exact b1213Components_middleWithoutY sel hyp.reduction hyp.constants
       hyp.wellFormed hyp.prop129Three hyp.prop129Four hyp.prop104Seven
-      hyp.remark105AtomsAt hyp.remark105Middle hyp.plMiddleWithoutY
+      hyp.remark105AtomsAt hyp.remark105Middle
+      (pabPLMiddleWithoutY M hbond Rf gamma hyp.ascent hyp.wellFormed
+        hyp.prop104Seven hyp.prop129Three sel.zetaD sel.upper.zetaU
+        sel.upper.layerBelow sel.upper.layerOne
+        (data.linesCrossingAt sel.upper.layerBelow) sel.upper.lineSet hsucc
+        hzUval hzDval hyp.remark105MiddleOne)
       hyp.hasEta
 
 end Record

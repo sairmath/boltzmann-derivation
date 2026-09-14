@@ -182,16 +182,18 @@ proved in this module.
 3. **"Note that `MU` is a forest by the proof of Proposition 12.15 (1)"** is
    not recorded anywhere: `q1217InitialLinkData` has no forest field, and the
    printed `{2}`-exclusion that uses it is absent (item 2).
-4. **The printed `#good >= rho'''/8` of Proof part 1 is not reached.**  The
-   printed proof quotes `rho'''/4` for the particle lines of Proposition
-   12.15(1) *before* discarding the at most `(C5*)^(-1) · rho'''` lines whose
-   atom `m` lands in a `{4}` molecule, and then reports
+4. **The printed `#good >= rho'''/8` of Proof part 1 is not reached
+   exactly.**  The printed proof quotes `rho'''/4` for the particle lines of
+   Proposition 12.15(1) *before* discarding the at most `(C5*)^(-1) · rho'''`
+   lines whose atom `m` lands in a `{4}` molecule, and then reports
    `rho'''/8 = (rho'''/4)/2` as if nothing had been discarded; no positive
-   number of exceptions can be absorbed into that.  What is proved here is
-   `#good >= rho'''/16` (`q1217_initialLink_goodCount`), under the constant
-   condition `4(C5*)^(-1) · rho''' <= rho'''/4`, an instance of the convention
-   of Definition 1.6(2).  Consequently `q1217_statement_initialLink` fixes
-   `C11*` through `(v/2)·(1/16) - d·200(C5*)^(-1)` rather than the printed
+   number of exceptions can be absorbed into that.  What is proved here is the
+   printed bound minus exactly the printed loss,
+   `#good >= rho'''/8 - (C5*)^(-1) · rho'''`
+   (`q1217_initialLink_goodCount`), with no condition on the constants beyond
+   the ones the printed argument itself carries.  Consequently
+   `q1217_statement_initialLink` fixes `C11*` through
+   `(v/2)·(1/8 - (C5*)^(-1)) - d·200(C5*)^(-1)` rather than the printed
    `(v/2)·(1/8) - d·200(C5*)^(-1)`.
 5. **The exclusion of Proof part 2 is stated at the printed atoms, but the
    number of weak degeneracies it destroys is not printed.**  The printed
@@ -218,18 +220,31 @@ proved in this module.
    What is available is the shape of the piece that the *retained* witnesses
    describe: `q1217_weakDegeneracy_pieceIsThree_of_pair` and
    `q1217_weakDegeneracy_pieceShape_of_atom`.
-9. **The two weak degeneracy witnesses strengthen the printed hypotheses.**
-   They require the two degeneracy edges to be `PieceEndAt` of the piece that
-   the cutting cuts off, which the printed proof leaves implicit.
+9. **Three of the witnesses strengthen the printed hypotheses.**  The two
+   weak degeneracy witnesses require the two degeneracy edges to be
+   `PieceEndAt` of the piece that the cutting cuts off, which the printed
+   proof leaves implicit.  `q1217InitialLinkWitness` likewise asks for more
+   than the printed "`e` is initial linked to some `e'`": the piece must have
+   degree three at `m`, it must have a fixed end, the bottom end `e` must be
+   the edge of a free end of it, and the non-seriality provisos of Definition
+   9.4(3a) must hold at an O-atom.  Every one of these is needed by Definition
+   9.4(3a), so the strengthening is conservative, but it is a strengthening of
+   the printed hypothesis.
 10. **Neither `q1217InitialLinkData` nor `q1217WeakDegeneracyData` is shown
     inhabited.**  No molecule is built here for which either bundle holds with
     `rho''' > 0`, so the three statement theorems are not known to be
     non-vacuous.
-11. **`bottomEnd`, `cutAtom`, `step`, `excStep`, `pairFirst` and `pairSecond`
-    are free choice functions.**  Nothing forces `bottomEnd p` to be the
-    printed bottom end of `p`, or `cutAtom p` to be the first atom cut in the
-    maximal ov-segment containing it; their only constraints are the witness
-    fields that mention them.
+11. **`cutAtom`, `step`, `excStep`, `pairFirst` and `pairSecond` are free
+    choice functions.**  `bottomEnd` is no longer one of them: `bottomEnd_mem`
+    makes it a bottom end of the molecule and `bottomEnd_line` makes it an end
+    of the very line `p` it is chosen for, so distinct selected lines carry
+    distinct bottom ends (`q1217_initialLink_bottomEnd_distinct`); which
+    bottom end of `p` is chosen, when `p` has several, is still free.  Nothing
+    forces `cutAtom p` to be the first atom cut in the maximal ov-segment
+    containing that end -- only that it is an atom of the piece `step p` cuts
+    off (`q1217_initialLink_cutAtom_mem`) -- and `excAtom w` is pinned to the
+    weak degeneracy `w` and to `V` but not to the ov-adjacency that makes `w`
+    a weak degeneracy.
 12. **Proposition 12.18** is neither proved nor assumed: it enters only as the
     hypothesis `hobl` of `q1217_residual_complete_cutting` and
     `q1217_residual_reductionOne_conditions`.
@@ -390,6 +405,20 @@ theorem q1217_quarter_le_of_le_two_mul_add {x y g : ℝ} (hx : x ≤ 2 * g + y)
   rw [h5]
   exact q1217_half_le_of_le_two_mul h4
 
+/-- **Halving with the loss kept visible**: `x <= 2 g + 2 y` gives
+`x / 2 - y <= g`.  This is the halving of Proof part 1 with the printed
+`{4}` exceptions subtracted from the printed bound instead of being absorbed
+into a condition on the constants. -/
+theorem q1217_half_sub_le_of_le_two_mul_add {x y g : ℝ}
+    (h : x ≤ 2 * g + 2 * y) : x / 2 - y ≤ g := by
+  have h1 : x - 2 * y ≤ 2 * g := sub_le_iff_le_add.mpr h
+  have h2 : (x - 2 * y) / 2 ≤ g := q1217_half_le_of_le_two_mul h1
+  have h3 : (x - 2 * y) / 2 = x / 2 - y := by
+    have hy : (2 : ℝ) * y / 2 = y :=
+      mul_div_cancel_left₀ y (by norm_num : (2 : ℝ) ≠ 0)
+    rw [sub_div, hy]
+  rwa [h3] at h2
+
 /-! ## Two more arithmetic steps -/
 
 /-- `100 c` plus `c` is at most `200 c`, for `c >= 0`: the step that turns the
@@ -546,13 +575,17 @@ page 150:
 > `X = {m}`.  Moreover, if `e` is initial linked to some `e'` ... then this
 > `X` must be good molecule due to Definition 9.4."
 
-The first disjunct is the bare structural condition "the piece is a `{33A}`
-molecule"; its goodness is *not* recorded here but derived from the printed
+The printed clause is "*this atom `m`* belongs to a `{33A}` molecule", so the
+first disjunct records both halves of it: the piece is a `{33A}` molecule of
+Definition 8.11, *and* the atom `n` named at the line is one of its atoms.
+Goodness of that molecule is not recorded here; it is derived from the printed
 Reduction 1 convention, carried once for the whole cutting.  The second
-disjunct is the printed hypothesis of the gain step. -/
+disjunct is the printed hypothesis of the gain step, where `A = {n}` already
+pins the atom to the piece. -/
 def q1217InitialLinkOutcome (M : RawIncidence) {d : ℕ} (D : M.SplittingData d)
     (S A : Finset M.Atom) (n : M.Atom) (e : M.Edge) : Prop :=
-  M.PieceIsThirtyThreeA S A ∨ M.q1217InitialLinkWitness D S A n e
+  (M.PieceIsThirtyThreeA S A ∧ n ∈ A) ∨
+    M.q1217InitialLinkWitness D S A n e
 
 /-- **Both printed alternatives produce a good molecule**, the `{33A}` one
 through the Reduction 1 convention "all `{33A}` molecules are good", supplied
@@ -562,8 +595,19 @@ theorem q1217_isGoodPiece_of_outcome {d : ℕ} {D : M.SplittingData d}
     (h33A : M.PieceIsThirtyThreeA S A → M.IsGoodPiece S A D)
     (h : M.q1217InitialLinkOutcome D S A n e) : M.IsGoodPiece S A D := by
   rcases h with h | h
-  · exact h33A h
+  · exact h33A h.1
   · exact q1217_isGoodPiece_of_initialLink h
+
+/-- **"each such atom `m` defined above must belong to"**, printed page 150:
+the atom named at the particle line really is an atom of the piece that the
+cutting cuts off, under either printed alternative. -/
+theorem q1217_mem_of_outcome {d : ℕ} {D : M.SplittingData d}
+    {S A : Finset M.Atom} {n : M.Atom} {e : M.Edge}
+    (h : M.q1217InitialLinkOutcome D S A n e) : n ∈ A := by
+  rcases h with h | h
+  · exact h.2
+  · rw [h.1]
+    exact Finset.mem_singleton_self n
 
 /-- The `{3}` alternative of `q1217InitialLinkOutcome` really cuts off a `{3}`
 molecule in the sense of Definition 8.11(2). -/
@@ -715,14 +759,27 @@ molecule" set, whose members are required to land on `{4}` steps of `upTally`,
 so that the printed bound `(C5*)^(-1) · rho'''` on their number is derived
 from `upTally_four` rather than assumed; and `outcome` gives, for every
 remaining line, the printed dichotomy "`{33A}` molecule (which can be treated
-as good) or `{3}` molecule `X = {m}` with an initial link".  Goodness is
-*derived* from `outcome` by `q1217_isGoodPiece_of_outcome` -- no field of this
-nothing in the structure asserts that any molecule is good, nor any bound
-(12.11).
+as good) or `{3}` molecule `X = {m}` with an initial link".
 
-`fibre` is the printed parenthesis "each bottom end may be involved in two
-initial links": at most two of the selected particle lines produce the same
-molecule. -/
+Goodness of the `{3}` alternative is *derived*, not assumed:
+`q1217_isGoodPiece_of_outcome` gets it from `outcome` through Definition
+9.4(3a).  Goodness of the `{33A}` alternative is not derived; the single
+field `thirtyThreeA_good` assumes it, and that field is the
+printed Reduction 1 convention "under the assumption that all `{33A}`
+molecules are good, which we will assume throughout the rest of the proof"
+(printed page 135), which printed page 151 repeats for this very proof.  Every
+retained particle line may invoke it, so a reader checking for circularity
+should read `thirtyThreeA_good` as the one goodness input of Proof part 1.
+Apart from that convention no field here asserts that a molecule is good, and
+no field asserts a bound on `#good`, a bound on `#{4}` of the composed
+cutting, or (12.11).
+
+`lines` is tied to the molecule and not merely counted: `bottomEnd_mem` and
+`bottomEnd_line` make the bottom end of a selected line a bottom end lying on
+that line, so `q1217_initialLink_bottomEnd_distinct` gives distinct lines
+distinct bottom ends.  `fibre` is the printed parenthesis "each bottom end may
+be involved in two initial links": at most two of the selected particle lines
+produce the same molecule. -/
 structure q1217InitialLinkData (M : RawIncidence) {d : ℕ}
     (D : M.SplittingData d) (cFive rho3 : ℝ) where
   /-- The first stage of the printed cutting, "Option 1 in Definition 12.14",
@@ -762,9 +819,13 @@ structure q1217InitialLinkData (M : RawIncidence) {d : ℕ}
   lines : Finset M.Line
   /-- "from the `>= rho'''/4` particle lines `p` in Proposition 12.15 (1)". -/
   lines_card : rho3 / 4 ≤ (lines.card : ℝ)
-  /-- A choice of "the corresponding bottom end `e`" of a particle line.
-  Nothing here forces it to be the printed bottom end. -/
+  /-- "the corresponding bottom end `e`" of a particle line. -/
   bottomEnd : M.Line → M.Edge
+  /-- The chosen edge is a bottom end of the molecule. -/
+  bottomEnd_mem : ∀ p ∈ lines, bottomEnd p ∈ M.bottomEndEdges
+  /-- The chosen edge lies on the very line it is chosen for.  When `p`
+  carries several bottom ends, which one of them is chosen is still free. -/
+  bottomEnd_line : ∀ p ∈ lines, M.lineOfEdge (bottomEnd p) = p
   /-- A choice of "the first atom `m` that is cut in this ov-segment".
   Nothing here forces it to be the printed atom. -/
   cutAtom : M.Line → M.Atom
@@ -834,6 +895,36 @@ theorem q1217_initialLink_thirtyThreeBCount {d : ℕ} {D : M.SplittingData d}
     data.tally.thirtyThreeBCount = 0 :=
   q1217_appendTally_thirtyThreeBCount_eq_zero data.optionOne data.upTally
     data.upTally_start data.optionOne_noThirtyThreeB data.upTally_thirtyThreeB
+
+/-- **The selected particle lines carry genuine bottom ends, one each**,
+printed page 150:
+
+> "Next, for each `p` as in Proposition 12.15 (1) and the corresponding bottom
+> end `e`, consider the maximal ov-segment containing `e` in `MU`, and the
+> first atom `m` that is cut in this ov-segment."
+
+The bottom end chosen at a selected line is a bottom end of the molecule and
+lies on that line, so the map from selected lines to bottom ends is injective
+and the printed parenthesis "each bottom end may be involved in two initial
+links" is about bottom ends of the selected lines. -/
+theorem q1217_initialLink_bottomEnd_distinct {d : ℕ} {D : M.SplittingData d}
+    {cFive rho3 : ℝ} (data : M.q1217InitialLinkData D cFive rho3) :
+    (∀ p ∈ data.lines, data.bottomEnd p ∈ M.bottomEndEdges) ∧
+      ∀ p ∈ data.lines, ∀ q ∈ data.lines,
+        data.bottomEnd p = data.bottomEnd q → p = q := by
+  refine ⟨data.bottomEnd_mem, ?_⟩
+  intro p hp q hq h
+  rw [← data.bottomEnd_line p hp, ← data.bottomEnd_line q hq, h]
+
+/-- **"each such atom `m` defined above must belong to"**, printed page 150,
+for the data of Proof part 1.  The atom named at a retained particle line is
+an atom of the piece that the second stage cuts off there, under both printed
+alternatives. -/
+theorem q1217_initialLink_cutAtom_mem {d : ℕ} {D : M.SplittingData d}
+    {cFive rho3 : ℝ} (data : M.q1217InitialLinkData D cFive rho3) :
+    ∀ p ∈ data.lines \ data.exceptional,
+      data.cutAtom p ∈ (data.step p).2 :=
+  fun p hp => q1217_mem_of_outcome (data.outcome p hp)
 
 /-- Each retained particle line produces a good molecule: the `{33A}`
 alternative through the Reduction 1 convention, the `{3}` alternative through
@@ -920,32 +1011,25 @@ theorem q1217_initialLink_goodCount_bound {d : ℕ} {D : M.SplittingData d}
           (mul_le_mul_of_nonneg_left htg (by norm_num : (0 : ℝ) ≤ 2))
           (le_refl _)
 
-/-- **The count of Proof part 1**, printed page 150, weakened by the printed
-exceptions.
+/-- **The count of Proof part 1**, printed page 150, with the printed
+exceptions subtracted.
 
 The printed text reports `#good >= rho'''/8`, that is `(rho'''/4)/2`, as if
 the at most `(C5*)^(-1) · rho'''` lines lost to `{4}` molecules had not been
 removed from the `rho'''/4` lines of Proposition 12.15(1); no positive number
 of exceptions can be absorbed into that.  What follows from the printed inputs
-is `#good >= rho'''/16`, once the exceptions are at most a quarter of the
-printed `rho'''/4`, which is the constant convention of Definition 1.6(2). -/
+is the printed bound less exactly the printed loss,
+`#good >= rho'''/8 - (C5*)^(-1) · rho'''`, and no condition on the constants
+is needed for it. -/
 theorem q1217_initialLink_goodCount {d : ℕ} {D : M.SplittingData d}
-    {cFive rho3 : ℝ} (data : M.q1217InitialLinkData D cFive rho3)
-    (hexc : 4 * (cFive⁻¹ * rho3) ≤ rho3 / 4) :
-    rho3 / 16 ≤ (data.tally.goodCount D : ℝ) := by
+    {cFive rho3 : ℝ} (data : M.q1217InitialLinkData D cFive rho3) :
+    rho3 / 8 - cFive⁻¹ * rho3 ≤ (data.tally.goodCount D : ℝ) := by
   have hx := q1217_initialLink_goodCount_bound data
-  have hy : 2 * (2 * (cFive⁻¹ * rho3)) ≤ rho3 / 4 := by
-    have h : (2 : ℝ) * (2 * (cFive⁻¹ * rho3)) = 4 * (cFive⁻¹ * rho3) := by
-      rw [← mul_assoc]
-      norm_num
-    rw [h]
-    exact hexc
-  have hq := q1217_quarter_le_of_le_two_mul_add hx hy
-  have hrw : rho3 / 16 = rho3 / 4 / 4 := by
+  have hq := q1217_half_sub_le_of_le_two_mul_add hx
+  have hrw : rho3 / 4 / 2 = rho3 / 8 := by
     rw [div_div]
     norm_num
-  rw [hrw]
-  exact hq
+  rwa [hrw] at hq
 
 /-- **The `#{4}` bound of Proof part 1**, printed page 150:
 `#{4} <= 200(C5*)^(-1) · rho'''`, from the contribution
@@ -978,7 +1062,8 @@ printed `#{4}` bounds, the density bound `rho''' >= (C7*)^(-10L) · rho` of
 Definition 12.12, and conditions on the constants that fix `C11*`, which the
 paper leaves to the convention of Definition 1.6(2).
 
-The coefficient here is `1/16`, not the printed `1/8`: see
+The coefficient here is `1/8 - (C5*)^(-1)`, not the printed `1/8`: the
+printed `{4}` exceptions are subtracted rather than ignored.  See
 `q1217_initialLink_goodCount` and the gap list in the module header. -/
 theorem q1217_statement_initialLink {d : ℕ} {D : M.SplittingData d}
     {reductionOne layerSelection zetaDAbsent : Prop}
@@ -986,11 +1071,11 @@ theorem q1217_statement_initialLink {d : ℕ} {D : M.SplittingData d}
     (data : reductionOne → layerSelection → zetaDAbsent →
       M.q1217InitialLinkData D cFive rho3)
     (hcFive : 0 < cFive) (hrho3 : 0 ≤ rho3)
-    (hexc : 4 * (cFive⁻¹ * rho3) ≤ rho3 / 4)
     (hrho : cSevenPow * rho ≤ rho3)
-    (hnet : 0 ≤ upsilon d / 2 * (1 / 16) - (d : ℝ) * (200 * cFive⁻¹))
+    (hnet : 0 ≤ upsilon d / 2 * (1 / 8 - cFive⁻¹) -
+      (d : ℝ) * (200 * cFive⁻¹))
     (hconst : cEleven⁻¹ * rho ≤
-      (upsilon d / 2 * (1 / 16) - (d : ℝ) * (200 * cFive⁻¹)) *
+      (upsilon d / 2 * (1 / 8 - cFive⁻¹) - (d : ℝ) * (200 * cFive⁻¹)) *
         (cSevenPow * rho)) :
     M.proposition1217StatementInitialLink D reductionOne layerSelection
       zetaDAbsent cEleven rho := by
@@ -999,8 +1084,8 @@ theorem q1217_statement_initialLink {d : ℕ} {D : M.SplittingData d}
   refine ⟨dat.tally, q1217_initialLink_tally_start dat, ?_⟩
   refine proposition1217_gain_of_bounds ?_
     (q1217_initialLink_fourCount dat hcFive hrho3) hrho hnet hconst
-  rw [one_div_mul_eq_div]
-  exact q1217_initialLink_goodCount dat hexc
+  rw [sub_mul, one_div_mul_eq_div]
+  exact q1217_initialLink_goodCount dat
 
 /-- **Proof part 1 with the two remaining conditions of Reduction 1.**
 Proposition 9.7 asks that `M` be cut into elementary molecules that are good,
@@ -1011,11 +1096,11 @@ them for the same cutting. -/
 theorem q1217_initialLink_reductionOne_conditions {d : ℕ}
     {D : M.SplittingData d} {cFive cSevenPow cEleven rho rho3 : ℝ}
     (data : M.q1217InitialLinkData D cFive rho3) (hcFive : 0 < cFive)
-    (hrho3 : 0 ≤ rho3) (hexc : 4 * (cFive⁻¹ * rho3) ≤ rho3 / 4)
-    (hrho : cSevenPow * rho ≤ rho3)
-    (hnet : 0 ≤ upsilon d / 2 * (1 / 16) - (d : ℝ) * (200 * cFive⁻¹))
+    (hrho3 : 0 ≤ rho3) (hrho : cSevenPow * rho ≤ rho3)
+    (hnet : 0 ≤ upsilon d / 2 * (1 / 8 - cFive⁻¹) -
+      (d : ℝ) * (200 * cFive⁻¹))
     (hconst : cEleven⁻¹ * rho ≤
-      (upsilon d / 2 * (1 / 16) - (d : ℝ) * (200 * cFive⁻¹)) *
+      (upsilon d / 2 * (1 / 8 - cFive⁻¹) - (d : ℝ) * (200 * cFive⁻¹)) *
         (cSevenPow * rho)) :
     ∃ T : M.proposition1217Tally, T.start = M.atomFinset ∧
       (∀ sa ∈ T.steps, M.PieceIsElementary sa.1 sa.2) ∧
@@ -1027,8 +1112,8 @@ theorem q1217_initialLink_reductionOne_conditions {d : ℕ}
     q1217_initialLink_thirtyThreeBCount data, ?_⟩
   refine proposition1217_gain_of_bounds ?_
     (q1217_initialLink_fourCount data hcFive hrho3) hrho hnet hconst
-  rw [one_div_mul_eq_div]
-  exact q1217_initialLink_goodCount data hexc
+  rw [sub_mul, one_div_mul_eq_div]
+  exact q1217_initialLink_goodCount data
 
 /-! ## Proof part 2: the weakly degenerate case -/
 
@@ -1041,6 +1126,15 @@ noncomputable def q1217WeakDegeneracyObjects (M : RawIncidence) {d : ℕ}
     Finset (M.Atom ⊕ Finset M.Atom) :=
   (M.definition1216WeaklyDegenerateAtoms D V).disjSum
     (M.definition1216WeaklyDegeneratePairs D V)
+
+/-- **The atoms a weak degeneracy of Definition 12.16 is a degeneracy of**:
+the atom itself for a weakly degenerate atom, the two atoms of the pair for a
+weakly degenerate pair.  The printed exclusion of Proof part 2 removes the
+weak degeneracies *at* an exceptional atom, so this is what an exceptional
+atom has to be an element of. -/
+def q1217WeakObjectAtoms (M : RawIncidence) (w : M.Atom ⊕ Finset M.Atom) :
+    Finset M.Atom :=
+  Sum.elim (fun n => {n}) id w
 
 /-- The number of these objects is exactly the count of Definition 12.16 that
 Proposition 12.17 compares with `B`. -/
@@ -1065,8 +1159,11 @@ Proposition 12.15(2), carried here.
 "if we exclude the (at most `2(C3*)^(-1) · rho'''`) exceptional atoms in `V`
 that belong to `{4}` molecules" is `exceptional`, whose members are weak
 degeneracies of `V` each of which comes with an atom `excAtom w` of `V` whose
-piece in this very cutting is a `{4}` molecule.  The printed bound on their
-number is therefore *derived* from `four_le` by
+piece in this very cutting is a `{4}` molecule.  That atom is one of the atoms
+of `w` itself (`excAtom_of`), so the exclusion removes weak degeneracies *at*
+exceptional atoms and not an unrelated set of the same size;
+`q1217_weakDegeneracy_exceptional_reason` collects the three conditions.  The
+printed bound on their number is *derived* from `four_le` by
 `q1217_weakDegeneracy_exceptional_card`, not assumed.  How many weak
 degeneracies one exceptional atom destroys is not printed; `excStep_fibre`
 assumes at most two.
@@ -1106,6 +1203,10 @@ structure q1217WeakDegeneracyData (M : RawIncidence) {d : ℕ}
   excAtom : M.Atom ⊕ Finset M.Atom → M.Atom
   /-- "exceptional atoms in `V`". -/
   excAtom_mem : ∀ w ∈ exceptional, excAtom w ∈ V
+  /-- The exceptional atom is one of the atoms of the weak degeneracy it
+  destroys, so that the printed exclusion removes the weak degeneracies *at*
+  the exceptional atoms and not an unrelated set of the same size. -/
+  excAtom_of : ∀ w ∈ exceptional, excAtom w ∈ M.q1217WeakObjectAtoms w
   /-- The step of the cutting that cuts off the exceptional atom. -/
   excStep : M.Atom ⊕ Finset M.Atom → Finset M.Atom × Finset M.Atom
   /-- That step is a step of the cutting. -/
@@ -1167,10 +1268,11 @@ theorem q1217_weakDegeneracy_good {d : ℕ} {D : M.SplittingData d}
   | inl n => exact q1217_isGoodPiece_of_weakAtom (data.atom_witness n hw)
   | inr s => exact q1217_isGoodPiece_of_weakPair (data.pair_witness s hw)
 
-/-- **"then each atom in `V` belongs to a `{3}` molecule"**, printed page 150,
-in the only sense available here: the piece produced by a retained weakly
-degenerate atom is a `{3}` or a `{4}` molecule, the `{4}` case being the one
-Definition 9.4(3e) still makes good. -/
+/-- **The shape of the piece cut off at a retained weakly degenerate atom**:
+it is a `{3}` or a `{4}` molecule, the `{4}` case being the one that
+Definition 9.4(3e) still makes good.  The printed sentence at this point is
+stronger -- "then each atom in `V` belongs to a `{3}` molecule", printed page
+150 -- and is not proved here; see the gap list in the module header. -/
 theorem q1217_weakDegeneracy_pieceShape_of_atom {d : ℕ}
     {D : M.SplittingData d} {V : Finset M.Atom} {G : ℕ}
     {cThree cFive rho3 : ℝ}
@@ -1214,6 +1316,20 @@ theorem q1217_weakDegeneracy_exceptional_le {d : ℕ} {D : M.SplittingData d}
   intro w hw
   exact ⟨data.excAtom w, (data.excStep_four w hw).1,
     (data.excStep_four w hw).2⟩
+
+/-- **"if we exclude the ... exceptional atoms in `V` that belong to `{4}`
+molecules"**, printed page 150, read at the excluded objects: each of them is
+a weak degeneracy of `V`, and it is excluded because one of its own atoms is
+an atom of `V` that this very cutting cuts off alone with degree four. -/
+theorem q1217_weakDegeneracy_exceptional_reason {d : ℕ} {D : M.SplittingData d}
+    {V : Finset M.Atom} {G : ℕ} {cThree cFive rho3 : ℝ}
+    (data : M.q1217WeakDegeneracyData D V G cThree cFive rho3)
+    (w : M.Atom ⊕ Finset M.Atom) (hw : w ∈ data.exceptional) :
+    w ∈ M.q1217WeakDegeneracyObjects D V ∧
+      data.excAtom w ∈ M.q1217WeakObjectAtoms w ∧ data.excAtom w ∈ V ∧
+        M.PieceIsFour (data.excStep w).1 (data.excStep w).2 :=
+  ⟨data.exceptional_subset hw, data.excAtom_of w hw, data.excAtom_mem w hw,
+    data.excAtom w, (data.excStep_four w hw).1, (data.excStep_four w hw).2⟩
 
 /-- **The `#{4}` bound of Proof part 2**, printed page 150:
 
@@ -1384,8 +1500,11 @@ sentences, proved from the printed inputs of its two proof parts.
 
 The two proof parts describe disjoint situations, "if `zD` is absent" and "Now
 assume `zD` exists", so each data bundle is demanded only under the hypotheses
-of its own sentence: no instantiation has to produce both cuttings of the same
-molecule at once. -/
+of its own sentence.  The printed exclusivity of the two situations is *not*
+recorded: `zetaDAbsent` and `zetaDExists` are unrelated free propositions here
+and upstream, and nothing states that one is the negation of the other, so an
+instantiation making both of them true does have to produce both cuttings of
+the same molecule. -/
 theorem q1217_statement {d : ℕ} {D : M.SplittingData d}
     {reductionOne layerSelection zetaDAbsent zetaDExists : Prop}
     {V : Finset M.Atom} {G : ℕ}
@@ -1397,13 +1516,13 @@ theorem q1217_statement {d : ℕ} {D : M.SplittingData d}
       cTwo⁻¹ * rho3 ≤ (M.definition1216WeakDegeneracyCount D V : ℝ) →
         M.q1217WeakDegeneracyData D V G cThree cFive rho3)
     (hcFive : 0 < cFive) (hrho3 : 0 ≤ rho3)
-    (hexc : 4 * (cFive⁻¹ * rho3) ≤ rho3 / 4)
     (hrhoSeven : cSevenPow * rho ≤ rho3) (hrhoEight : cEight⁻¹ * rho ≤ rho3)
     (hconv : 8 * cThree⁻¹ * rho3 ≤ cTwo⁻¹ * rho3)
     (h100 : 100 * cFive⁻¹ * rho3 ≤ cThree⁻¹ * rho3)
-    (hnetOne : 0 ≤ upsilon d / 2 * (1 / 16) - (d : ℝ) * (200 * cFive⁻¹))
+    (hnetOne : 0 ≤ upsilon d / 2 * (1 / 8 - cFive⁻¹) -
+      (d : ℝ) * (200 * cFive⁻¹))
     (hconstOne : cEleven⁻¹ * rho ≤
-      (upsilon d / 2 * (1 / 16) - (d : ℝ) * (200 * cFive⁻¹)) *
+      (upsilon d / 2 * (1 / 8 - cFive⁻¹) - (d : ℝ) * (200 * cFive⁻¹)) *
         (cSevenPow * rho))
     (hnetTwo : 0 ≤ upsilon d / 2 * (4 * cTwo)⁻¹ - (d : ℝ) * (2 * cThree⁻¹))
     (hconstTwo : cEleven⁻¹ * rho ≤
@@ -1411,7 +1530,7 @@ theorem q1217_statement {d : ℕ} {D : M.SplittingData d}
         (cEight⁻¹ * rho)) :
     M.proposition1217Statement D reductionOne layerSelection zetaDAbsent
       zetaDExists V G cTwo cThree cEleven rho rho3 :=
-  ⟨q1217_statement_initialLink dataOne hcFive hrho3 hexc hrhoSeven hnetOne
+  ⟨q1217_statement_initialLink dataOne hcFive hrho3 hrhoSeven hnetOne
       hconstOne,
     q1217_statement_weaklyDegenerate dataTwo hconv h100 hrhoEight hnetTwo
       hconstTwo⟩

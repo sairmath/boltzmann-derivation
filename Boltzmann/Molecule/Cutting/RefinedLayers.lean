@@ -397,6 +397,89 @@ theorem cyclicComponentNumber_le_bondComponentNumber (M : RawIncidence)
   refine le_trans (Finset.card_filter_le _ _) ?_
   rw [Finset.card_univ]
 
+/-! ## Connectedness of a selected atom set, and trees -/
+
+/-- Connectedness of a selected atom set: any two of its atoms are joined by a
+bond path that never leaves the set.  This is the hypothesis "connected
+molecule" of Lemma 12.7, printed page 136, and it is the half of the printed
+clause (i), "each `M^(k)` is a tree", that circuit rank zero alone does not
+supply.  `RawIncidence.lemma127IsConnectedIn` of
+`Boltzmann.Molecule.Cutting.Section122` is the same predicate, restated there
+next to the geometry of the printed proof; `fcn_isConnectedIn_iff_lemma127`
+identifies the two. -/
+def fcnIsConnectedIn (M : RawIncidence) (A : Finset M.Atom) : Prop :=
+  ∀ a b : M.AtomIn A, M.SameBondComponentWithin A a b
+
+/-- The empty atom set is connected: it carries no pair of atoms to join. -/
+theorem fcn_isConnectedIn_empty (M : RawIncidence) :
+    M.fcnIsConnectedIn (∅ : Finset M.Atom) := by
+  intro a
+  exact absurd a.2 (Finset.notMem_empty a.1)
+
+/-- A tree in the sense of Lemma 12.7(i), printed page 136: a connected set
+whose circuit rank vanishes.  This is the printed clause (i) verbatim, and it
+is what the `forest` and `fibers_connected` fields of `TreeSplitting` deliver
+together. -/
+def fcnIsTreeIn (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
+    (A : Finset M.Atom) : Prop :=
+  M.IsForestIn hbond A ∧ M.fcnIsConnectedIn A
+
+/-- Below the cut, the recombined index of the printed proof of Lemma 12.7 has
+exactly the fibers of the lower splitting.  The lower indices run from `1` to
+`p + 1` and the shifted upper indices start at `p + 2`, so a fiber with index
+at most `p + 1` meets only the lower set. -/
+theorem fcn_glue_fiber_low {M : RawIncidence} {low high : Finset M.Atom}
+    {ilow ihigh : M.Atom → ℕ} {p k : ℕ} (hpos : ∀ a ∈ high, 1 ≤ ihigh a)
+    (hk : k ≤ p + 1) :
+    ((low ∪ high).filter fun a =>
+        (if a ∈ low then ilow a else ihigh a + (p + 1)) = k) =
+      low.filter fun a => ilow a = k := by
+  ext c
+  simp only [Finset.mem_filter, Finset.mem_union]
+  constructor
+  · rintro ⟨hmem, hval⟩
+    by_cases hlow : c ∈ low
+    · rw [if_pos hlow] at hval
+      exact ⟨hlow, hval⟩
+    · rw [if_neg hlow] at hval
+      have hhigh : c ∈ high := by
+        rcases hmem with hcase | hcase
+        · exact absurd hcase hlow
+        · exact hcase
+      have := hpos c hhigh
+      omega
+  · rintro ⟨hlow, hval⟩
+    exact ⟨Or.inl hlow, by rw [if_pos hlow]; exact hval⟩
+
+/-- Above the cut, the recombined index of the printed proof of Lemma 12.7 has
+exactly the shifted fibers of the upper splitting. -/
+theorem fcn_glue_fiber_high {M : RawIncidence} {low high : Finset M.Atom}
+    {ilow ihigh : M.Atom → ℕ} {p k : ℕ} (hdisj : Disjoint low high)
+    (hle : ∀ a ∈ low, ilow a ≤ p + 1) (hk : ¬ k ≤ p + 1) :
+    ((low ∪ high).filter fun a =>
+        (if a ∈ low then ilow a else ihigh a + (p + 1)) = k) =
+      high.filter fun a => ihigh a = k - (p + 1) := by
+  ext c
+  simp only [Finset.mem_filter, Finset.mem_union]
+  constructor
+  · rintro ⟨hmem, hval⟩
+    by_cases hlow : c ∈ low
+    · rw [if_pos hlow] at hval
+      have := hle c hlow
+      omega
+    · rw [if_neg hlow] at hval
+      have hhigh : c ∈ high := by
+        rcases hmem with hcase | hcase
+        · exact absurd hcase hlow
+        · exact hcase
+      exact ⟨hhigh, by omega⟩
+  · rintro ⟨hhigh, hval⟩
+    have hlow : c ∉ low := fun hmem =>
+      (Finset.disjoint_left.mp hdisj hmem) hhigh
+    refine ⟨Or.inr hhigh, ?_⟩
+    rw [if_neg hlow, hval]
+    omega
+
 /-! ## Lemma 12.7: splitting a layer into thin layers -/
 
 /-- **Lemma 12.7**, printed page 136, verbatim:
@@ -411,10 +494,10 @@ theorem cyclicComponentNumber_le_bondComponentNumber (M : RawIncidence)
 > parent-child relations."
 
 This structure is the conclusion of Lemma 12.7 as data: the index function
-`k`, the bound `gamma + 1` on its values, the forest clause (i), and the
-parent clause (ii).  Clause (i) is stated as "forest", i.e. circuit rank zero,
-which is what a subset of a connected molecule can satisfy when it is not
-itself connected, and which is exactly what Proposition 12.9(3)-(4) asserts.
+`k`, the bound `gamma + 1` on its values, clause (i) and clause (ii).  Clause
+(i) is carried by the two fields `forest` (circuit rank zero, which is what
+Proposition 12.9(3)-(4) asserts) and `fibers_connected`; together they are the
+printed "each `M^(k)` is a tree", packaged as `fcn_isTreeIn_fiber` below.
 
 The existence of such a splitting for every connected `A` with
 `rho(A) <= Gamma` is NOT proved here: the printed induction needs a cycle
@@ -431,18 +514,30 @@ structure TreeSplitting (M : RawIncidence)
   index_pos : ∀ a ∈ A, 1 ≤ index a
   /-- At most `gamma + 1` indices are used. -/
   index_le : ∀ a ∈ A, index a ≤ gamma + 1
-  /-- Lemma 12.7(i): each index fiber is a forest. -/
+  /-- Lemma 12.7(i), first half: each index fiber is a forest. -/
   forest : ∀ k : ℕ, 1 ≤ k → k ≤ gamma + 1 →
     M.IsForestIn hbond (A.filter fun a => index a = k)
+  /-- Lemma 12.7(i), second half: each index fiber is connected.  With
+  `forest` this is the printed clause (i), "each `M^(k)` is a tree".  Fibers
+  outside the range `1 <= k <= gamma + 1` are empty, hence connected, so no
+  range restriction is needed. -/
+  fibers_connected : ∀ k : ℕ,
+    M.fcnIsConnectedIn (A.filter fun a => index a = k)
   /-- Lemma 12.7(ii): no atom of a lower index is the parent of an atom of a
   higher index. -/
   no_parent_upward : ∀ a ∈ A, ∀ b ∈ A, M.Parent a b → ¬ index a < index b
 
 namespace TreeSplitting
 
-/-- The base case of Lemma 12.7: a forest is already one thin layer. -/
+/-- The base case of Lemma 12.7, printed page 136: "If `rho(M) = 0` then `M`
+is a tree and there is nothing to prove".  A connected forest is already one
+thin layer, and it is that single layer's tree.  The connectedness hypothesis
+is the lemma's own "let `M` be a connected molecule"; it is filled in by
+`assumption` at call sites that keep it in context, so adding it does not
+disturb them. -/
 def ofForest (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
-    {A : Finset M.Atom} (h : M.IsForestIn hbond A) :
+    {A : Finset M.Atom} (h : M.IsForestIn hbond A)
+    (hconn : M.fcnIsConnectedIn A := by assumption) :
     M.TreeSplitting hbond A 0 where
   index := fun _ => 1
   index_pos := fun _ _ => Nat.le_refl 1
@@ -455,6 +550,18 @@ def ofForest (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
       Finset.filter_true_of_mem fun _ _ => rfl
     rw [hfilter]
     exact h
+  fibers_connected := by
+    intro k
+    by_cases hk1 : k = 1
+    · subst hk1
+      have hfilter : (A.filter fun _ => (1 : ℕ) = 1) = A :=
+        Finset.filter_true_of_mem fun _ _ => rfl
+      rw [hfilter]
+      exact hconn
+    · have hempty : (A.filter fun _ => (1 : ℕ) = k) = ∅ :=
+        Finset.filter_false_of_mem fun _ _ hval => hk1 hval.symm
+      rw [hempty]
+      exact M.fcn_isConnectedIn_empty
   no_parent_upward := fun _ _ _ _ _ => by omega
 
 /-- The recombination step of Lemma 12.7: two splittings of disjoint atom sets,
@@ -491,54 +598,17 @@ noncomputable def glue (M : RawIncidence)
   forest := by
     intro k hk hk'
     by_cases hsplit : k ≤ p + 1
-    · have hfilter :
-          ((low ∪ high).filter fun a =>
-            (if a ∈ low then slow.index a else shigh.index a + (p + 1)) = k) =
-            low.filter fun a => slow.index a = k := by
-        ext c
-        simp only [Finset.mem_filter, Finset.mem_union]
-        constructor
-        · rintro ⟨hmem, hval⟩
-          by_cases hlow : c ∈ low
-          · rw [if_pos hlow] at hval
-            exact ⟨hlow, hval⟩
-          · rw [if_neg hlow] at hval
-            have hhigh : c ∈ high := by
-              rcases hmem with hcase | hcase
-              · exact absurd hcase hlow
-              · exact hcase
-            have := shigh.index_pos c hhigh
-            omega
-        · rintro ⟨hlow, hval⟩
-          exact ⟨Or.inl hlow, by rw [if_pos hlow]; exact hval⟩
-      rw [hfilter]
+    · rw [fcn_glue_fiber_low shigh.index_pos hsplit]
       exact slow.forest k hk hsplit
-    · have hfilter :
-          ((low ∪ high).filter fun a =>
-            (if a ∈ low then slow.index a else shigh.index a + (p + 1)) = k) =
-            high.filter fun a => shigh.index a = k - (p + 1) := by
-        ext c
-        simp only [Finset.mem_filter, Finset.mem_union]
-        constructor
-        · rintro ⟨hmem, hval⟩
-          by_cases hlow : c ∈ low
-          · rw [if_pos hlow] at hval
-            have := slow.index_le c hlow
-            omega
-          · rw [if_neg hlow] at hval
-            have hhigh : c ∈ high := by
-              rcases hmem with hcase | hcase
-              · exact absurd hcase hlow
-              · exact hcase
-            exact ⟨hhigh, by omega⟩
-        · rintro ⟨hhigh, hval⟩
-          have hlow : c ∉ low := fun hmem =>
-            (Finset.disjoint_left.mp hdisj hmem) hhigh
-          refine ⟨Or.inr hhigh, ?_⟩
-          rw [if_neg hlow, hval]
-          omega
-      rw [hfilter]
+    · rw [fcn_glue_fiber_high hdisj slow.index_le hsplit]
       exact shigh.forest (k - (p + 1)) (by omega) (by omega)
+  fibers_connected := by
+    intro k
+    by_cases hsplit : k ≤ p + 1
+    · rw [fcn_glue_fiber_low shigh.index_pos hsplit]
+      exact slow.fibers_connected k
+    · rw [fcn_glue_fiber_high hdisj slow.index_le hsplit]
+      exact shigh.fibers_connected (k - (p + 1))
   no_parent_upward := by
     intro a ha b hb hparent hlt
     by_cases hlowa : a ∈ low
@@ -606,6 +676,25 @@ theorem not_parent_of_index_lt {M : RawIncidence}
   refine s.no_parent_upward a ha.1 b hb.1 hparent ?_
   rw [ha.2, hb.2]
   exact hlt
+
+/-- **Lemma 12.7(i)**, printed page 136, verbatim: "each `M^(k)` is a tree".
+The `forest` field gives circuit rank zero and `fibers_connected` gives
+connectedness, and a connected set of circuit rank zero is a tree. -/
+theorem fcn_isTreeIn_fiber {M : RawIncidence}
+    {hbond : M.BondOrientationWellFormed} {A : Finset M.Atom} {gamma : ℕ}
+    (s : M.TreeSplitting hbond A gamma) {k : ℕ} (hk : 1 ≤ k)
+    (hk' : k ≤ gamma + 1) :
+    M.fcnIsTreeIn hbond (A.filter fun a => s.index a = k) :=
+  ⟨s.forest k hk hk', s.fibers_connected k⟩
+
+/-- Outside the printed range `1 <= k <= gamma + 1` a fiber is empty, so every
+fiber whatsoever is connected; this is the unrestricted reading of the
+`fibers_connected` field. -/
+theorem fcn_isConnectedIn_fiber {M : RawIncidence}
+    {hbond : M.BondOrientationWellFormed} {A : Finset M.Atom} {gamma : ℕ}
+    (s : M.TreeSplitting hbond A gamma) (k : ℕ) :
+    M.fcnIsConnectedIn (A.filter fun a => s.index a = k) :=
+  s.fibers_connected k
 
 end TreeSplitting
 

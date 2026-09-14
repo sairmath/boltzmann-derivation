@@ -1,5 +1,6 @@
 import Boltzmann.Molecule.Cutting.Definition128
 import Boltzmann.Molecule.Cutting.LayerSelection
+import Boltzmann.Molecule.Cutting.PLAscentRecursion
 import Boltzmann.Molecule.Cutting.PLExceptions
 import Boltzmann.Molecule.Cutting.Section122
 import Mathlib.Tactic.NormNum
@@ -206,27 +207,79 @@ Every printed step of the combinatorial core is a proved theorem here.
   post-refining (PL) ascent of `PLExceptions`, `p1211_printed_sum_eq` turns
   that sum into the printed `|H| + (2 Gamma + 4) sum_{l' > l1} R_l'`, and
   `p1211_thinTop_lt` is the printed consequence `< C2* (C6*)^{-1} R_l1`.
+* `wirP1211_1217_ofAscent` is (12.17) again, with the ascent itself PROVED
+  rather than assumed.  It reaches the same two conclusions as `p1211_1217`
+  from the recursion of
+  `Boltzmann/Molecule/Cutting/PLAscentRecursion.lean`, and so carries none
+  of the five named hypotheses `hmem`, `hinj`, `htop`, `hexc`, `hbad` that
+  the `PLExceptions` route needs.  `wirP1211ThinTopLeOfAscent` is its first
+  half, `wirComponentNumberIoc_le` and `wirNatCardMissingIoc_le` are the
+  component count and the exception count behind it, and `wirSumShiftIoc_le`
+  is the reindexing that keeps the printed range `l' > l1`.
 * `p1211_exists_thinZeta` is (12.18), again by the largest-element idiom, with
   `p1211_thinDepth_chain` deriving its companion bound from its first.
 * `p1211_comp_le`, `p1211_cyc_ge`, `p1211_yUp_isForest` and
   `p1211_yDown_not_parent_yUp` are (12.19) together with the verification of
   the two hypotheses of Proposition 12.10 for `Y`.
+* `p1211_isForestIn_of_subset` and `p1211_isCyclic_of_superset` are the two
+  uses this file makes of Remark 3.14: a subset of a forest is a forest, and
+  a superset of a cyclic set is cyclic.  Both come from the circuit-rank
+  monotonicity `def128_recollisionNumber_subset_le` of
+  `Boltzmann/Molecule/Cutting/Definition128.lean`, together with the
+  nonnegativity `recollisionNumber_nonneg`; neither is assumed.
 * `p1211_1220`, `p1211_1221` and `p1211_1222` are the final arithmetic.
 
 ## What is NOT proved here
 
 * Proposition 12.10 itself is a named hypothesis (`hprop1210` of
-  `p1211_1221`); it is a separate published proposition.
+  `p1211_1221`); it is a separate published proposition.  Three obstructions
+  keep `Boltzmann/Molecule/Cutting/Proposition1210.lean` from discharging it.
+  First, the two clauses that `hprop1210` asserts are exactly the two clauses
+  that `p1210_conclusion` itself assumes: `#{4} <= #comp(M)` through its
+  hypothesis `hfours` and `#cyc.comp(MD) <= 4 . #{33A}` through its
+  hypothesis `hprintedCount`, whose gap list says of the latter that it "is
+  NOT proved, and nothing here presents it as proved".  Importing that file
+  would move the assumption, not remove it.  Secondly, the hypothesis record
+  `p1210Hypotheses` contains an `UpDownSplit`, whose fields `full` and
+  `cover : MU u MD = M.atomFinset` make `MU u MD` the whole atom set of a
+  full molecule, whereas Proposition 12.11 applies Proposition 12.10 to `Y`,
+  a proper subset of an already cut molecule; restricting a `RawIncidence` to
+  `Y` is not available here, and for the same reason
+  `proposition1210Conclusion.four_le_componentNumber` bounds `#{4}` by
+  `#comp` of `M.atomFinset` and not by `#comp(Y)`, which is what `hprop1210`
+  states.  Thirdly, `#{4}` and `#{33A}` are free reals in `p1211_1221`, while
+  in `p1210_conclusion` they are the cardinalities `p1210FourAtoms` and
+  `p1210ShapedPieces` of one indexed execution of UP, which this file never
+  runs.
+* `p1211CyclicComponentNumber` counts the cyclic components of a set as the
+  `Nat.card` of a subtype, while `RefinedLayers.cyclicComponentNumber`, the
+  count used by `proposition1210Conclusion`, is a `Finset.filter` card; the
+  two agree but no bridge between them is proved here.
 * Proposition 12.2(4), Proposition 12.5's "each cyclic cluster provides one
-  good molecule", Proposition 12.9(3), (6), (7) and Proposition 10.4(4), (5),
-  (7) and Remark 10.5 enter only as named hypotheses, as allowed.
+  good molecule", and Proposition 10.4(4) enter only as named hypotheses, as
+  allowed.
+* The post-refining (PL) ascent of (12.17) is no longer assumed.  On the
+  `wirP1211_1217_ofAscent` route the five hypotheses `hmem`, `hinj`, `htop`,
+  `hexc` and `hbad` are all gone: the recursion of
+  `Boltzmann/Molecule/Cutting/PLAscentRecursion.lean` builds the particle
+  line each component has reached at each level, so `hmem` and `hinj` become
+  Proposition 12.9(6) with Remark 10.5(i) applied to the component-to-line
+  map, `hbad` becomes `ascNatCardNeverEnters_le`, `hexc` becomes the two
+  printed counts `2 R_l'` of Proposition 12.9(7) and `(Gamma + 1) R_l'` of
+  Proposition 12.9(3), and `htop` disappears because `|H|` is read off as
+  `(C.rline C.hi).card`, the lines of the top level itself.  What remains
+  assumed there are the fields of `ascContext`: Proposition 12.9(3), (6),
+  (7), Proposition 10.4(5), (7) and Remark 10.5(i), none of which this file
+  ever claimed to prove.  The older `p1211_1217` is kept unchanged.
+* `wirP1211_1217_ofAscent` needs one printed sentence as the hypothesis
+  `hunrefined`: "note that the layer `l1` or `(l1, 0)` is unrefined", read
+  as `C.posThin C.lo = ∅`.  Without it the recursion's exception sum runs
+  over `Finset.Icc l1 l` and so includes `R_l1`, which (12.15) does not
+  control; with it the sum runs over the printed `Finset.Ioc l1 l`.
 * The purely numerical comparisons between the printed constants (the paper's
   `>>` and `>~`) are named hypotheses in each statement that needs one:
   `hconstTwo`, `hconstFour`, `hconstA`, `hconstB` and `hconstBottom`.  The
   paper never records the constant hierarchy it uses.
-* Remark 3.14's circuit-rank monotonicity is the named hypothesis `hrhoMono`;
-  it is proved in `Boltzmann/Molecule/Cutting/Definition128.lean` as
-  `def128_recollisionNumber_subset_le`, which this file does not import.
 * The cutting algorithms UP and DOWN are not run; `#good`, `#{4}` and
   `#{33A}` enter `p1211_1222` as real numbers constrained by the printed
   bounds (12.20) and (12.21).
@@ -802,6 +855,245 @@ theorem p1211_thinTop_lt (K : P1211Constants) (Hcard S L : ℕ)
     mul_le_mul_of_nonneg_left hS hcoef
   exact lt_of_le_of_lt (add_le_add hH hterm) hconstTwo
 
+/-! ## (12.17) from the printed recursion of `PLAscentRecursion`
+
+`Boltzmann/Molecule/Cutting/PLAscentRecursion.lean` carries out the printed
+ascent as a recursion that holds the component fixed and moves only the
+particle line it has reached, so that the only injectivity it uses is Remark
+10.5(i), the component-to-line injectivity the paper actually states.  The
+statements below feed that recursion into (12.17), replacing the five named
+hypotheses `hmem`, `hinj`, `htop`, `hexc` and `hbad` of
+`p1211_thinTop_printed_sum`.
+
+The recursion's own bound runs over the levels `Finset.Icc l1 l`.  The
+printed (12.17) runs over `l' > l1` only, and the printed reason is "note
+that the layer `l1` or `(l1, 0)` is unrefined": the thin layers
+`M~_(l1,j)` with `j >= 1` are empty, so the level `l1` contributes nothing.
+That printed sentence is the hypothesis `hunrefined` below, and it is what
+sharpens `Finset.Icc l1 l` to `Finset.Ioc l1 l`, which is the range
+(12.15) controls. -/
+
+/-- A closed range of natural numbers is its left endpoint together with the
+corresponding half-open range. -/
+theorem wirIccEqInsertIoc (a b : ℕ) (hab : a ≤ b) :
+    Finset.Icc a b = insert a (Finset.Ioc a b) := by
+  ext k
+  rw [Finset.mem_Icc, Finset.mem_insert, Finset.mem_Ioc]
+  constructor
+  · rintro ⟨h1, h2⟩
+    rcases Nat.eq_or_lt_of_le h1 with heq | hlt
+    · exact Or.inl heq.symm
+    · exact Or.inr ⟨hlt, h2⟩
+  · rintro (rfl | ⟨h1, h2⟩)
+    · exact ⟨le_refl _, hab⟩
+    · exact ⟨le_of_lt h1, h2⟩
+
+/-- The left endpoint is outside the half-open range. -/
+theorem wirNotMemIoc (a b : ℕ) : a ∉ Finset.Ioc a b := by
+  intro h
+  rw [Finset.mem_Ioc] at h
+  omega
+
+/-- The step exceptions of the recursion sit at the levels `l1 + 1, ..., l`,
+so their sum is bounded by a sum over `Finset.Ioc l1 l`, sharpening
+`ascSumShift_le`, which enlarges the same range to `Finset.Icc l1 l`. -/
+theorem wirSumShiftIoc_le (lo hi : ℕ) (F : ℕ → ℕ) :
+    ∑ d ∈ Finset.range (hi - lo), F (lo + d + 1) ≤
+      ∑ k ∈ Finset.Ioc lo hi, F k := by
+  classical
+  have hmem : ∀ d ∈ Finset.range (hi - lo),
+      lo + d + 1 ∈ Finset.Ioc lo hi := by
+    intro d hd
+    rw [Finset.mem_range] at hd
+    rw [Finset.mem_Ioc]
+    omega
+  have hinj : ∀ d₁ ∈ Finset.range (hi - lo),
+      ∀ d₂ ∈ Finset.range (hi - lo),
+        lo + d₁ + 1 = lo + d₂ + 1 → d₁ = d₂ := by
+    intro d₁ _ d₂ _ heq
+    omega
+  calc ∑ d ∈ Finset.range (hi - lo), F (lo + d + 1)
+      = ∑ k ∈ (Finset.range (hi - lo)).image (fun d => lo + d + 1), F k :=
+        (Finset.sum_image hinj).symm
+    _ ≤ ∑ k ∈ Finset.Ioc lo hi, F k :=
+        Finset.sum_le_sum_of_subset (Finset.image_subset_iff.mpr hmem)
+
+/-- **The printed exception count of (12.17), over the printed range.**
+
+The components of `ascContext.ground` reaching no particle line of the top
+level number at most the printed total of exceptions summed over
+`l1 < l' <= l`.  This is `ascNatCardMissing_le` with its range sharpened
+from `Finset.Icc l1 l` to `Finset.Ioc l1 l`, which the printed "the layer
+`l1` or `(l1, 0)` is unrefined" licenses: the start exceptions of the level
+`l1` are counted by the components of the thin layers `M~_(l1,j)` with
+`j >= 1`, and there are none. -/
+theorem wirNatCardMissingIoc_le (C : M.ascContext)
+    (hunrefined : C.posThin C.lo = ∅) :
+    Nat.card {c : M.BondComponent C.ground //
+        ∀ p ∈ C.rline C.hi,
+          ¬ M.LineIntersectsAtomSet (M.componentOfClass C.ground c) p} ≤
+      ∑ k ∈ Finset.Ioc C.lo C.hi,
+        ((C.lineExc k).card + 2 * M.bondComponentNumber (C.posThin k)) := by
+  classical
+  have hsplit := ascNatCardLeAdd
+    (fun c : M.BondComponent C.ground => ∀ p ∈ C.rline C.hi,
+      ¬ M.LineIntersectsAtomSet (M.componentOfClass C.ground c) p)
+    (ascNeverEnters C)
+    (fun c => ∃ d ∈ Finset.range (C.hi - C.lo), ascDrops C d c)
+    (ascMissing_cover C)
+  have hdrop : Nat.card {c : M.BondComponent C.ground //
+      ∃ d ∈ Finset.range (C.hi - C.lo), ascDrops C d c} ≤
+      ∑ d ∈ Finset.range (C.hi - C.lo),
+        Nat.card {c : M.BondComponent C.ground // ascDrops C d c} :=
+    ascNatCardLeSum _ _ _ fun _ hcc => hcc
+  have hdrop2 : ∑ d ∈ Finset.range (C.hi - C.lo),
+      Nat.card {c : M.BondComponent C.ground // ascDrops C d c} ≤
+      ∑ d ∈ Finset.range (C.hi - C.lo),
+        ((C.lineExc (C.lo + d + 1)).card +
+          M.bondComponentNumber (C.posThin (C.lo + d + 1))) := by
+    refine Finset.sum_le_sum fun d hd => ?_
+    rw [Finset.mem_range] at hd
+    exact ascNatCardDrops_le C d (by omega)
+  have hshift : ∑ d ∈ Finset.range (C.hi - C.lo),
+      ((C.lineExc (C.lo + d + 1)).card +
+        M.bondComponentNumber (C.posThin (C.lo + d + 1))) ≤
+      ∑ k ∈ Finset.Ioc C.lo C.hi,
+        ((C.lineExc k).card + M.bondComponentNumber (C.posThin k)) :=
+    wirSumShiftIoc_le C.lo C.hi
+      (fun m => (C.lineExc m).card + M.bondComponentNumber (C.posThin m))
+  have hzero : M.bondComponentNumber (C.posThin C.lo) = 0 := by
+    rw [hunrefined]
+    exact M.b1213BondComponentNumber_empty
+  have hnv : Nat.card {c : M.BondComponent C.ground // ascNeverEnters C c} ≤
+      ∑ k ∈ Finset.Ioc C.lo C.hi,
+        M.bondComponentNumber (C.posThin k) := by
+    refine le_trans (ascNatCardNeverEnters_le C) (le_of_eq ?_)
+    rw [wirIccEqInsertIoc C.lo C.hi C.lo_le_hi,
+      Finset.sum_insert (wirNotMemIoc C.lo C.hi), hzero, Nat.zero_add]
+  have hsum : ∑ k ∈ Finset.Ioc C.lo C.hi,
+        M.bondComponentNumber (C.posThin k) +
+      ∑ k ∈ Finset.Ioc C.lo C.hi,
+        ((C.lineExc k).card + M.bondComponentNumber (C.posThin k)) =
+      ∑ k ∈ Finset.Ioc C.lo C.hi,
+        ((C.lineExc k).card + 2 * M.bondComponentNumber (C.posThin k)) := by
+    rw [← Finset.sum_add_distrib]
+    exact Finset.sum_congr rfl fun k _ => by omega
+  omega
+
+/-- **(12.17) itself, over the printed range.**  The number of components of
+`ascContext.ground` is at most `|H|` plus the printed total of exceptions
+summed over `l1 < l' <= l`, where `|H|` is the number of particle lines of
+the top level.
+
+The `|H|` half is Remark 10.5(i) alone, through
+`RawIncidence.b1213NatCardMeetsLine_le`. -/
+theorem wirComponentNumberIoc_le (C : M.ascContext)
+    (hunrefined : C.posThin C.lo = ∅) :
+    M.bondComponentNumber C.ground ≤
+      (C.rline C.hi).card +
+        ∑ k ∈ Finset.Ioc C.lo C.hi,
+          ((C.lineExc k).card +
+            2 * M.bondComponentNumber (C.posThin k)) := by
+  classical
+  rw [M.b1213BondComponentNumber_eq C.ground]
+  have hsplit := ascNatCardLeAdd (fun _ : M.BondComponent C.ground => True)
+    (fun c => ∃ p ∈ C.rline C.hi,
+      M.LineIntersectsAtomSet (M.componentOfClass C.ground c) p)
+    (fun c => ∀ p ∈ C.rline C.hi,
+      ¬ M.LineIntersectsAtomSet (M.componentOfClass C.ground c) p)
+    (fun c _ => by
+      by_cases hcc : ∃ p ∈ C.rline C.hi,
+          M.LineIntersectsAtomSet (M.componentOfClass C.ground c) p
+      · exact Or.inl hcc
+      · refine Or.inr ?_
+        push Not at hcc
+        exact hcc)
+  have htriv : Nat.card {_c : M.BondComponent C.ground // True} =
+      Nat.card (M.BondComponent C.ground) :=
+    Nat.card_congr (Equiv.subtypeUnivEquiv fun _ => trivial)
+  have hlines := M.b1213NatCardMeetsLine_le C.ground (C.rline C.hi)
+    C.remark105
+  have hmiss := wirNatCardMissingIoc_le C hunrefined
+  omega
+
+/-- **(12.17), first half, from the printed recursion.**
+
+`N_z <= |H| + (2 Gamma + 4) sum_{l' > l1} R_l'` for `z` the highest thin
+layer of `M`, with the same conclusion as `p1211_thinTop_le` but none of its
+five named hypotheses: `hmem`, `hinj`, `htop`, `hexc` and `hbad` are all
+supplied by the recursion of `PLAscentRecursion`, whose own inputs are the
+fields of `ascContext`.
+
+`hexcCard` is Proposition 12.9(7)'s printed `2 R_l'` and `hposCard` is
+Proposition 12.9(3)'s printed `(Gamma + 1) R_l'`; together they are the
+whole content of the old `hexc`.  `hunrefined` is the printed "the layer
+`l1` or `(l1, 0)` is unrefined". -/
+theorem wirP1211ThinTopLeOfAscent (C : M.ascContext) {J : Type*}
+    (X : J → Finset M.Atom) (gamma : ℕ) (Rl : ℕ → ℕ)
+    (hunrefined : C.posThin C.lo = ∅)
+    (hexcCard : ∀ k, (C.lineExc k).card ≤ 2 * Rl k)
+    (hposCard : ∀ k,
+      M.bondComponentNumber (C.posThin k) ≤ (gamma + 1) * Rl k) :
+    p1211ComponentNumber M C.ground X ≤
+      (C.rline C.hi).card +
+        (2 * gamma + 4) * ∑ l' ∈ Finset.Ioc C.lo C.hi, Rl l' := by
+  classical
+  have hcount := M.p1211_componentNumber_le_comp C.ground X
+  have hcomp := wirComponentNumberIoc_le C hunrefined
+  have hbound : ∑ k ∈ Finset.Ioc C.lo C.hi,
+      ((C.lineExc k).card + 2 * M.bondComponentNumber (C.posThin k)) ≤
+      (2 * gamma + 4) * ∑ l' ∈ Finset.Ioc C.lo C.hi, Rl l' := by
+    rw [Finset.mul_sum]
+    refine Finset.sum_le_sum fun k _ => ?_
+    have h1 := hexcCard k
+    have h2 := hposCard k
+    have h3 : (2 * gamma + 4) * Rl k = 2 * (gamma * Rl k) + 4 * Rl k := by
+      rw [Nat.add_mul, Nat.mul_assoc]
+    have h4 : (gamma + 1) * Rl k = gamma * Rl k + Rl k := by
+      rw [Nat.add_mul, Nat.one_mul]
+    omega
+  omega
+
+/-- **(12.17) in full, from the printed recursion.**
+
+`N_z <= |H| + (2 Gamma + 4) sum_{l' > l1} R_l' < C2* (C6*)^{-1} . R_l1` for
+`z` the highest thin layer of `M`: the same conclusion as `p1211_1217`, with
+the ascent supplied by `PLAscentRecursion` instead of by the five named
+hypotheses `hmem`, `hinj`, `htop`, `hexc` and `hbad`.
+
+Here `|H|` is `(C.rline C.hi).card`, the number of particle lines of the top
+level of the ascent, which Proposition 10.4(6)'s `r(M_l) = H` identifies with
+`|H|`; the old `htop` asserted that identification instead. -/
+theorem wirP1211_1217_ofAscent (C : M.ascContext) {J : Type*}
+    (X : J → Finset M.Atom) (K : P1211Constants) (Rl : ℕ → ℕ)
+    (rho Rl1 : ℝ)
+    (hunrefined : C.posThin C.lo = ∅)
+    (hexcCard : ∀ k, (C.lineExc k).card ≤ 2 * Rl k)
+    (hposCard : ∀ k,
+      M.bondComponentNumber (C.posThin k) ≤ (K.gamma + 1) * Rl k)
+    (hH : (((C.rline C.hi).card : ℕ) : ℝ) ≤ K.cTwelve⁻¹ * rho)
+    (hRbound : ∀ l' ∈ Finset.Ioc C.lo C.hi, (Rl l' : ℝ) ≤ K.cSix⁻¹ * Rl1)
+    (hconstTwo : K.cTwelve⁻¹ * rho +
+        (2 * (K.gamma : ℝ) + 4) *
+          (((C.hi - C.lo : ℕ) : ℝ) * (K.cSix⁻¹ * Rl1)) <
+      K.cTwo * (K.cSix⁻¹ * Rl1)) :
+    p1211ComponentNumber M C.ground X ≤
+        (C.rline C.hi).card +
+          (2 * K.gamma + 4) * ∑ l' ∈ Finset.Ioc C.lo C.hi, Rl l' ∧
+      (p1211ComponentNumber M C.ground X : ℝ) <
+        K.cTwo * (K.cSix⁻¹ * Rl1) := by
+  have hnat := wirP1211ThinTopLeOfAscent C X K.gamma Rl hunrefined hexcCard
+    hposCard
+  refine ⟨hnat, ?_⟩
+  have hreal : (p1211ComponentNumber M C.ground X : ℝ) ≤
+      (((C.rline C.hi).card : ℕ) : ℝ) + (2 * (K.gamma : ℝ) + 4) *
+        ((∑ l' ∈ Finset.Ioc C.lo C.hi, Rl l' : ℕ) : ℝ) := by
+    exact_mod_cast hnat
+  refine lt_of_le_of_lt hreal ?_
+  exact p1211_thinTop_lt K (C.rline C.hi).card
+    (∑ l' ∈ Finset.Ioc C.lo C.hi, Rl l') (C.hi - C.lo) rho Rl1 hH
+    (p1211_tail_sum_le K Rl C.lo C.hi Rl1 hRbound) hconstTwo
+
 /-! ## (12.18): the choice of the thin layer `z` -/
 
 /-- The printed exponent of (12.18), `n(z) - n((l1,0)) + 1`, so that
@@ -1055,29 +1347,28 @@ theorem p1211_markedUnion_closed (M : RawIncidence) (A : Finset M.Atom)
 
 /-! ## Remark 3.14's circuit-rank monotonicity, as used below -/
 
-/-- A subset of a forest is a forest.  `hrhoMono` is Remark 3.14's
-circuit-rank monotonicity. -/
+/-- A subset of a forest is a forest.  The circuit rank of Definition 3.13 is
+monotone under inclusion (`def128_recollisionNumber_subset_le`, Remark 3.14)
+and nonnegative (`recollisionNumber_nonneg`, Remark 3.14), so it vanishes on
+every subset of a set on which it vanishes. -/
 theorem p1211_isForestIn_of_subset (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed)
-    (hrhoMono : ∀ S T : Finset M.Atom, S ⊆ T →
-      M.recollisionNumber hbond S ≤ M.recollisionNumber hbond T)
     {S T : Finset M.Atom} (hST : S ⊆ T) (hT : M.IsForestIn hbond T) :
     M.IsForestIn hbond S := by
-  have hle := hrhoMono S T hST
+  have hle := M.def128_recollisionNumber_subset_le hbond hST
   have hnn := M.recollisionNumber_nonneg hbond S
   unfold IsForestIn at hT ⊢
   omega
 
 /-- A superset of a cyclic set is cyclic; this is the printed "each `X_j`
 already contains a cycle, and so does any component that contains some
-`X_j`".  `hrhoMono` is Remark 3.14's circuit-rank monotonicity. -/
+`X_j`".  The step is Remark 3.14's circuit-rank monotonicity, proved as
+`def128_recollisionNumber_subset_le`. -/
 theorem p1211_isCyclic_of_superset (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed)
-    (hrhoMono : ∀ S T : Finset M.Atom, S ⊆ T →
-      M.recollisionNumber hbond S ≤ M.recollisionNumber hbond T)
     {S T : Finset M.Atom} (hST : S ⊆ T) (hS : M.IsCyclic hbond S) :
     M.IsCyclic hbond T :=
-  lt_of_lt_of_le hS (hrhoMono S T hST)
+  lt_of_lt_of_le hS (M.def128_recollisionNumber_subset_le hbond hST)
 
 /-! ## The two hypotheses of Proposition 12.10, verified for `Y` -/
 
@@ -1090,11 +1381,9 @@ page 140. -/
 theorem p1211_yUp_isForest {data : LayerData M} (Rf : data.Refinement)
     (hbond : M.BondOrientationWellFormed) (gamma : ℕ)
     (hwf : Rf.WellFormed hbond gamma)
-    (hrhoMono : ∀ S T : Finset M.Atom, S ⊆ T →
-      M.recollisionNumber hbond S ≤ M.recollisionNumber hbond T)
     (Y : Finset M.Atom) (zetaPlus : ThinLayer data.bounds) :
     M.IsForestIn hbond (Y ∩ Rf.atomsAtThin zetaPlus) :=
-  M.p1211_isForestIn_of_subset hbond hrhoMono Finset.inter_subset_right
+  M.p1211_isForestIn_of_subset hbond Finset.inter_subset_right
     (hwf.isForestIn_atomsAtThin zetaPlus)
 
 /-- **Proposition 12.10(ii) for `Y`: no atom in `YD` is parent of an atom in
@@ -1208,12 +1497,10 @@ theorem p1211_out_mem_componentOfClass (M : RawIncidence)
 that contains some `X_j`; therefore each of the `N_z` components of
 `M~_[(l1,0):z]` containing some `X_j` will contribute to `#cyc.comp(YD)`."
 
-`hXcyclic` is "each `X_j` already contains a cycle", and `hrhoMono` is Remark
-3.14's circuit-rank monotonicity, which is what turns it into "and so does any
-component that contains some `X_j`". -/
+`hXcyclic` is "each `X_j` already contains a cycle"; what turns it into "and
+so does any component that contains some `X_j`" is Remark 3.14's circuit-rank
+monotonicity, through `p1211_isCyclic_of_superset`. -/
 theorem p1211_cyc_ge (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
-    (hrhoMono : ∀ S T : Finset M.Atom, S ⊆ T →
-      M.recollisionNumber hbond S ≤ M.recollisionNumber hbond T)
     (A B : Finset M.Atom) {J : Type*} (X : J → Finset M.Atom)
     (hBA : B ⊆ A) (hXcyclic : ∀ j : J, M.IsCyclic hbond (X j)) :
     p1211ComponentNumber M B X ≤
@@ -1253,7 +1540,7 @@ theorem p1211_cyc_ge (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
           ⟨(Quotient.out c.1).1, hmemYD c⟩
       rw [hcompEq, hout]
       exact c.2.choose_spec
-    exact M.p1211_isCyclic_of_superset hbond hrhoMono hsub (hXcyclic _)
+    exact M.p1211_isCyclic_of_superset hbond hsub (hXcyclic _)
   rw [p1211ComponentNumber, p1211CyclicComponentNumber]
   refine Nat.card_le_card_of_injective
     (fun c => (⟨M.atomBondComponent (p1211MarkedUnion M A X ∩ B)
@@ -1342,10 +1629,15 @@ published proposition, and its two printed hypotheses are supplied to it here
 as `hforest` (verified by `p1211_yUp_isForest`) and `hparent` (verified by
 `p1211_yDown_not_parent_yUp`).  Its two printed conclusions are then combined
 with (12.19), namely `p1211_comp_le` and `p1211_cyc_ge`, to give the two
-printed bounds of (12.21). -/
+printed bounds of (12.21).
+
+The formalization of Proposition 12.10 in
+`Boltzmann/Molecule/Cutting/Proposition1210.lean` cannot be substituted for
+`hprop1210`: its own `p1210_conclusion` assumes both of the two clauses at
+issue, and it states them for a full molecule whose atoms are all of
+`M.atomFinset`, not for the subset `Y` to which Proposition 12.11 applies
+them.  The module header lists the three obstructions in detail. -/
 theorem p1211_1221 (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
-    (hrhoMono : ∀ S T : Finset M.Atom, S ⊆ T →
-      M.recollisionNumber hbond S ≤ M.recollisionNumber hbond T)
     (A B YU : Finset M.Atom) {J : Type*} (X : J → Finset M.Atom)
     (hBA : B ⊆ A) (hXcyclic : ∀ j : J, M.IsCyclic hbond (X j))
     (hsplit : p1211MarkedUnion M A X = YU ∪ p1211MarkedUnion M A X ∩ B)
@@ -1367,7 +1659,7 @@ theorem p1211_1221 (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
   · have hcast : (p1211ComponentNumber M B X : ℝ) ≤
         (p1211CyclicComponentNumber M hbond
           (p1211MarkedUnion M A X ∩ B) : ℝ) := by
-      exact_mod_cast M.p1211_cyc_ge hbond hrhoMono A B X hBA hXcyclic
+      exact_mod_cast M.p1211_cyc_ge hbond A B X hBA hXcyclic
     gcongr
 
 /-- **(12.22), first link.**
@@ -1589,8 +1881,6 @@ are: `YU` is a forest, no atom of `YD` is a parent of an atom of `YU`,
 theorem p1211_1219 {data : LayerData M} (Rf : data.Refinement)
     (hbond : M.BondOrientationWellFormed) (gamma : ℕ)
     (hwf : Rf.WellFormed hbond gamma) (hmonoL : data.ParentLayersMonotone)
-    (hrhoMono : ∀ S T : Finset M.Atom, S ⊆ T →
-      M.recollisionNumber hbond S ≤ M.recollisionNumber hbond T)
     {J : Type*} (X : J → Finset M.Atom)
     (hXcyclic : ∀ j : J, M.IsCyclic hbond (X j))
     (zetaBot zeta zetaPlus : ThinLayer data.bounds)
@@ -1613,13 +1903,13 @@ theorem p1211_1219 {data : LayerData M} (Rf : data.Refinement)
       Rf.atomsThinIcc zetaBot zetaPlus :=
     Rf.atomsThinIcc_subset_atomsThinIcc (ThinLayer.le_refl zetaBot)
       (ThinLayer.le_of_lt hlt)
-  exact ⟨p1211_yUp_isForest Rf hbond gamma hwf hrhoMono
+  exact ⟨p1211_yUp_isForest Rf hbond gamma hwf
       (p1211MarkedUnion M (Rf.atomsThinIcc zetaBot zetaPlus) X) zetaPlus,
     p1211_yDown_not_parent_yUp Rf hbond gamma hwf hmonoL
       (p1211MarkedUnion M (Rf.atomsThinIcc zetaBot zetaPlus) X) zetaBot zeta
       zetaPlus hlt,
     M.p1211_comp_le (Rf.atomsThinIcc zetaBot zetaPlus) X,
-    M.p1211_cyc_ge hbond hrhoMono (Rf.atomsThinIcc zetaBot zetaPlus)
+    M.p1211_cyc_ge hbond (Rf.atomsThinIcc zetaBot zetaPlus)
       (Rf.atomsThinIcc zetaBot zeta) X hsub hXcyclic⟩
 
 end RawIncidence

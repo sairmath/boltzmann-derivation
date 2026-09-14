@@ -449,6 +449,60 @@ which discharges `Option1Run`'s three forest hypotheses and
 `Proposition1211`'s `hrhoMono`; and `EntryExit`'s `ee_exists_entry_exit`
 discharges `Proposition1124`'s `P1124FirstExit`.
 
+## Review pass 4
+
+After the repairs of review pass 3 were applied, the eight repaired modules were
+re-reviewed adversarially, each reviewer being given the earlier review and
+required to state, per defect, whether the repair was genuine, cosmetic, or
+absent, and whether it introduced a new defect. Reviewers were also told what
+the repository had meanwhile proved, so that any gap still assumed but already
+available would be flagged. Verdicts: `ForestUnion.lean`, `Lemma126.lean` and
+`PLExceptions.lean` sound with notes; `Prop129Transfer.lean`,
+`Prop1215Options.lean`, `Prop1217Proof.lean`, `Proposition1210.lean` and
+`UDMolecule.lean` defective, the first three "at strictly lower severity than
+the previous round".
+
+Confirmed genuine repairs:
+
+* `ForestUnion.lean`. All five earlier defects fixed at the root. The reviewer
+  constructed a counterexample showing the new structural hypothesis
+  `ForestUnionUniqueAttachment` is STRICTLY STRONGER than the conclusion, so it
+  is not a renamed smuggle: two atoms joined by one bond, two isolated atoms,
+  and two crossing bonds give a path whose circuit rank is zero while
+  uniqueness fails. It also verified the downstream consequence, that
+  `Opt1MergeCondition` is gone from `Option1Run.lean` and that
+  `opt1_upSet_isForestIn` now takes the structural condition twice with the
+  correct orientation, so Proposition 12.15(3a)'s forest clause is no longer
+  assumed in numeric costume.
+* `PLExceptions.lean`. The earlier defect was that `PLAscentData.step_injOn`
+  was attributed to Remark 10.5 but asks for injectivity of a LINE-TO-LINE map,
+  which the printed argument never supplies. The repair adds
+  `PLComponentAscent` with `pick_injOn`, moving the injectivity to
+  COMPONENT-TO-LINE, which in the printed instantiation IS Remark 10.5(i); and
+  `plexcAscentDataOfPick` derives the old interface from the new one. The
+  reviewer's remaining criticism is that the new interface had no consumer yet.
+
+New findings acted on:
+
+24. `Proposition1210.lean`. The circularity of review pass 3 is genuinely gone --
+    the degree-2 exclusion is now derived from Remark 8.7 and (MONO), and the
+    old converse proof no longer applies to anything. But the residual
+    hypothesis `p1210ForestOneTopFixedInUp` quantifies over an ARBITRARY bare
+    `UpState`, which carries no invariant and no reachability, so it may be
+    instantiated at a state in which both top ov-segments at the atom are
+    broken; the predicate is therefore FALSE whenever a C-atom of `M_U` has two
+    parents, which is exactly the printed configuration it stands in for. The
+    printed sentence is narrower in two ways: "at most one parent IN `S_q`",
+    and the state is the one Definition 12.1(3) has reached.
+25. `Proposition1210.lean`. Clause 4 of `proposition1210Conclusion` is
+    discharged by `exact hprintedCount`, where `hprintedCount` IS that clause.
+    Honest disclosure is not a repair: either the printed fibre argument is
+    proved, or the clause leaves the conclusion record.
+26. `ForestUnion.lean` gap list contained a false mathematical claim, that the
+    printed per-component hypothesis is stronger than `IsForestIn`. They are
+    equivalent, by `p1124_recollisionNumber_eq_sum_components` together with
+    Remark 3.14. Corrected.
+
 ## Verification recipe
 
 ```

@@ -19,7 +19,9 @@ What is added here is, in the order of the printed pages:
   136) -- the sets `M_high` and `M_low`, their connectedness, the direction of
   the bonds between them, and the circuit rank drop -- and the induction that
   assembles them into a `TreeSplitting`, run from an explicitly named
-  cycle-extraction input `lemma127HasLowestCycleAtom`;
+  cycle-extraction input `lemma127HasLowestCycleAtom`; the same induction
+  carries the connectedness of every thin layer, so the printed clause (i),
+  "each `M^(k)` is a tree", is delivered in full by `fcn_lemma127_tree`;
 * the two sub-cases of Lemma 12.6 (printed page 135) with the time estimate
   that makes the `{3}` molecule of the second sub-case good, and the split of a
   `{33A}` molecule into a `{3}` and a `{2}` molecule;
@@ -73,6 +75,15 @@ bond path that never leaves the set.  This is the paper's "connected molecule"
 in the hypothesis of Lemma 12.7, printed page 136. -/
 def lemma127IsConnectedIn (M : RawIncidence) (A : Finset M.Atom) : Prop :=
   ∀ a b : M.AtomIn A, M.SameBondComponentWithin A a b
+
+/-- The connectedness predicate `RawIncidence.fcnIsConnectedIn` of
+`Boltzmann.Molecule.Cutting.RefinedLayers`, which the `fibers_connected` field
+of `RawIncidence.TreeSplitting` uses, is this very predicate; the two are
+definitionally equal and are interchangeable everywhere below. -/
+theorem fcn_isConnectedIn_iff_lemma127 (M : RawIncidence)
+    (A : Finset M.Atom) :
+    M.fcnIsConnectedIn A ↔ M.lemma127IsConnectedIn A :=
+  Iff.rfl
 
 /-- Bond connectivity inside a selected atom set persists in any larger atom
 set: every bond used by a path inside `A` is still a bond inside `B`. -/
@@ -222,6 +233,7 @@ noncomputable def lemma127TreeSplittingMono (M : RawIncidence)
         omega
       rw [hempty]
       exact M.lemma127_isForestIn_empty hbond
+  fibers_connected := s.fibers_connected
   no_parent_upward := s.no_parent_upward
 
 /-- A splitting of an atom set is a splitting of any atom set equal to it.
@@ -597,9 +609,27 @@ which is what places `n2` in the component of `n1` inside `A \ S_n`.
 
 This development has no theory of cycles of atoms, only the circuit rank of
 Definition 3.13, so the passage from `rho(A) > 0` to such a triple `(n, n1,
-n2)` is NOT proved here; it is this named predicate, and the theorems below
-take it as an explicit hypothesis.  It is a statement about all connected atom
-sets because the printed proof applies it again to `M_high` and `M_low`. -/
+n2)` is not carried out here; it is this named predicate, and the theorems
+below take it as an explicit hypothesis.  It is a statement about all connected
+atom sets because the printed proof applies it again to `M_high` and `M_low`.
+
+WARNING, AND WHERE THE REAL STATEMENT LIVES.  Read with `n1 != n2`, this
+predicate is FALSE.  Take `A = {n, n1}` joined by two distinct bonds from `n1`
+to `n`: then `A` is connected and `rho(A) = 2 - 2 + 1 = 1 > 0`, yet no atom of
+`A` has two DISTINCT parents.  That configuration is an elementary recollision,
+which nothing in the certificates of Definition 3.1 excludes.  The printed
+proof never uses the distinctness of the two ATOMS; it uses only the
+distinctness of the two BONDS, at "since there are at least two bonds between
+M_high and M_low ... |B| >= |B_high| + |B_low| + 2", which is what
+`lemma127_bondNumberWithin_add_two_le` below consumes.
+
+That bond-level reading is PROVED, unconditionally, as
+`RawIncidence.cyc127CycleAtBond` and `RawIncidence.cyc127_cycleAtBond` in
+`Boltzmann.Molecule.Cutting.Lemma127Cycle`, and Lemma 12.7 itself is proved
+there with no unproved input at all, as `RawIncidence.cyc127_lemma127`.  That
+module also discharges this predicate verbatim, under the extra hypothesis
+`cyc127NoDoubleBond` which the counterexample above shows to be necessary.
+Prefer `cyc127_lemma127` to `lemma127` below. -/
 def lemma127HasLowestCycleAtom (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed) : Prop :=
   ∀ A : Finset M.Atom, M.lemma127IsConnectedIn A →
@@ -622,7 +652,7 @@ theorem lemma127_nonempty_treeSplitting (M : RawIncidence)
     intro A hconn hrho
     by_cases hzero : M.recollisionNumber hbond A = 0
     · exact ⟨M.lemma127TreeSplittingMono hbond
-        (TreeSplitting.ofForest M hbond hzero) (Nat.zero_le k)⟩
+        (TreeSplitting.ofForest M hbond hzero hconn) (Nat.zero_le k)⟩
     · have hpos : 0 < M.recollisionNumber hbond A := by
         have := M.recollisionNumber_nonneg hbond A
         omega
@@ -679,10 +709,12 @@ theorem lemma127_nonempty_treeSplitting (M : RawIncidence)
 
 The conclusion is the structure `RawIncidence.TreeSplitting` of
 `Boltzmann.Molecule.Cutting.RefinedLayers`: its `index` is the index `k`, its
-`index_pos` and `index_le` are `1 <= k <= Gamma + 1`, its `forest` field is
-clause (i) and its `no_parent_upward` field is clause (ii); the subsets are
-pairwise disjoint and cover `M` by `TreeSplitting.disjoint_fibers` and
-`TreeSplitting.biUnion_fibers`.
+`index_pos` and `index_le` are `1 <= k <= Gamma + 1`, its `forest` and
+`fibers_connected` fields are together clause (i), "each `M^(k)` is a tree",
+and its `no_parent_upward` field is clause (ii); the subsets are pairwise
+disjoint and cover `M` by `TreeSplitting.disjoint_fibers` and
+`TreeSplitting.biUnion_fibers`.  Clause (i) in the printed words is
+`fcn_lemma127_tree` just below.
 
 The only unproved input is `lemma127HasLowestCycleAtom`. -/
 theorem lemma127 (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
@@ -691,6 +723,23 @@ theorem lemma127 (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
     (hrho : M.recollisionNumber hbond A ≤ (gamma : ℤ)) :
     Nonempty (M.TreeSplitting hbond A gamma) :=
   M.lemma127_nonempty_treeSplitting hbond hcycle gamma A hconn hrho
+
+/-- **Lemma 12.7(i)**, printed page 136, verbatim: "each `M^(k)` is a tree".
+
+For every splitting produced by `lemma127` -- indeed for every
+`RawIncidence.TreeSplitting` at all, since the `fibers_connected` field is
+carried through `TreeSplitting.ofForest`, `TreeSplitting.glue`,
+`lemma127TreeSplittingMono` and `lemma127TreeSplittingCongr` -- each subset
+`M^(k) = {a in A : k(a) = k}` with `1 <= k <= Gamma + 1` is connected and has
+circuit rank zero.  That conjunction is the printed "tree", and it is
+`RawIncidence.fcnIsTreeIn` of `Boltzmann.Molecule.Cutting.RefinedLayers`. -/
+theorem fcn_lemma127_tree (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {A : Finset M.Atom} {gamma : ℕ}
+    (s : M.TreeSplitting hbond A gamma) {k : ℕ} (hk : 1 ≤ k)
+    (hk' : k ≤ gamma + 1) :
+    M.IsForestIn hbond (A.filter fun a => s.index a = k) ∧
+      M.lemma127IsConnectedIn (A.filter fun a => s.index a = k) :=
+  s.fcn_isTreeIn_fiber hk hk'
 
 /-- **Lemma 12.7**: the number of thin layers the lemma produces, "at most
 `Gamma + 1` disjoint subsets `M^(k)` for `1 <= k <= gamma <= Gamma + 1`". -/
@@ -1015,7 +1064,15 @@ are NOT proved: `#{4} <= #comp(M)` is the counting half of Proposition 12.2(2),
 and `#cyc.comp(MD) <= 4 * #{33A}` rests on a cycle-extraction argument ("choose
 a cycle `theta` within `A` ... let `n` be the one among these endpoints that is
 cut after all the other endpoints") and on Remark 10.5, neither of which is
-available here. -/
+available here.
+
+NO MODULE BUILDS THIS RECORD.  `Boltzmann.Molecule.Cutting.Proposition1210`
+delivers Proposition 12.10 WITHOUT its `#{33A}` bound: its `p1210_conclusion`
+states exhaustiveness of an indexed execution, `#{33B} = 0`, `#{44} = 0` and
+`#{4} <= #comp(M)`, and deliberately does not assemble this structure, because
+the fourth field would have to be supplied as a hypothesis of the very theorem
+that claims it.  The record is kept as the statement of (12.13) for a future
+worker; it is not evidence that (12.13) holds. -/
 structure proposition1210Conclusion (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed) (down : Finset M.Atom)
     (countThirtyThreeB countFortyFour countFour countThirtyThreeA : ℕ) :

@@ -5,7 +5,7 @@ import Boltzmann.Molecule.LineCollisionGraph
 /-!
 # Proposition 12.9(6)-(8): transferring Proposition 10.4 through refining
 
-Locked source: arXiv:2408.07818v3, printed pages 96-98 and 137-139.
+Locked source: arXiv:2408.07818v3, printed pages 96-97 and 137-139.
 
 This file states clauses (6), (7) and (8) of Proposition 12.9, that is, the
 transfer of Proposition 10.4(5)-(7) and (9) through the layer refining of
@@ -17,7 +17,7 @@ whose `deleted` field is a bare `Finset` about which nothing is known, and
 once for the refinement that the deletion process of Definition 12.8(1)
 actually produces, namely `LayerData.def128Refinement` of
 `Boltzmann/Molecule/Cutting/Definition128.lean`, which runs that process as a
-finite computation and proves Proposition 12.9(1)-(5) of the result.  The
+finite computation and proves Proposition 12.9(1)-(5) for the result.  The
 second kind carries the suffix `_def128`, and for it the hypotheses of the
 first kind are theorems, proved in the section "Definition 12.8 as
 constructed in `Definition128.lean`".
@@ -31,7 +31,8 @@ matters:
   `Refinement.WellFormed.index_eq_zero_iff` together with the assumption
   `tr129NoBondToDeleted`; for the constructed refinement it is PROVED, in
   `tr129zeroThinLayerClosed_def128`, with no `WellFormed` field at all, so
-  `tr129ClauseSix_def128` assumes nothing but Proposition 10.4(7);
+  the only printed input `tr129ClauseSix_def128` still assumes is
+  Proposition 10.4(7);
 * clause (7) is proved from Proposition 10.4(7), second sentence (assumed),
   Definition 12.8's index bound `R.index a <= gamma + 1`, and, for the
   printed constant `2 R_l'`, Proposition 12.9(1).  The printed step "the only
@@ -39,22 +40,29 @@ matters:
   `tr129clauseSevenExceptions_subset`, and the factor `2` is the proved
   `RawIncidence.card_linesAtAtom`.  For the constructed refinement the index
   bound is `tr129index_le_def128` and Proposition 12.9(1) is
-  `tr129deleted_card_le_layerRho_def128`, both proved here, so
-  `tr129ClauseSeven_def128` assumes nothing but Proposition 10.4(7) and the
-  port hypotheses of `RawIncidence.card_linesAtAtom`;
-* clause (8) is NOT proved here.  Its one printed step, "adding back one
-  O-atom at most reduces the number of single particle lines by 2", is
-  assumed as `tr129AddBackBound`, and that assumption is not provable in the
-  form in which it is stated; see Gap 4.  What is proved on top of it is the
-  iteration of the step over the deleted set, the vanishing of the exception
-  set before refining, and the resulting `2R` arithmetic; for the constructed
-  refinement the count of deleted O-atoms is discharged as well, in
-  `tr129ClauseEightRho_def128`.  The printed graph argument BEHIND the
-  assumed step is also proved here, except for its count, in the section
-  "Adding one atom back" and in
-  `tr129exists_atomOnLine_same_of_singleLines`.  The accurate description of
-  (8) here is "states it and reduces it to the count inside one printed
-  step".
+  `tr129deleted_card_le_layerRho_def128`, both proved here, so the only
+  printed input `tr129ClauseSeven_def128` still assumes is Proposition
+  10.4(7);
+* clause (8) is PROVED here from Proposition 10.4(9) and Proposition
+  12.9(1), BUT WITH THE PRINTED CONSTANT `2` REPLACED BY `6`, and for the
+  constructed refinement Proposition 12.9(1) is discharged as well, leaving
+  Proposition 10.4(9).  Nothing about the add-back step is assumed
+  any more: `tr129AddBackBound` now carries its constant as a parameter and
+  `tr129addBackBound_six` proves it for the constant `6`, so
+  `tr129ClauseEightRho_six` and `tr129ClauseEightRho_def128_six` bound the
+  exceptions of clause (8) by `6R`.  The printed `2R` is NOT available in
+  this development, and the reason is structural rather than a missing
+  lemma: Definition 8.1(1) deletes an O-atom by re-splicing two bonds, and
+  this development never re-splices a bond.  See Gap 4.
+
+The three sentences above about what remains assumed are about PRINTED
+inputs.  Every `_def128` theorem also carries the three arguments that
+`LayerData.def128Refinement` itself takes, namely `hacyclic`, `hrank` and
+`hreach`.  Of those, `hacyclic` is the acyclicity of Definition 3.1(5b), a
+certificate every molecule carries, while `hrank` is the conclusion of
+Proposition 12.9(2) and is not part of Proposition 10.4.  See Gap 10: the
+summary "Proposition 10.4 alone" would be false, and is not made anywhere
+below.
 
 Clause (5) of Proposition 12.9 is not restated here.  It is reduced to its
 single-layer case in `Boltzmann/Molecule/Cutting/RefinedLayers.lean`, as
@@ -160,6 +168,22 @@ PROVED for the constructed refinement in
 >       `M_[1:l']`, or connected to a cycle within `M_[1:l']`, or forms an
 >       initial link within `M_[1:l']`.  See Figure 9."
 
+## Definition 8.1(1), printed page 67, verbatim
+
+Definition 12.8 deletes O-atoms "as in Definition 8.1", and the printed
+constant `2` of clause (8) is a consequence of the two bonds this definition
+adds back.  The sentence is quoted here because this development does not
+implement it; see Gap 4.
+
+> "(1) Delete an O-atom.  Let `o` be an O-atom with 4 edges `e_i`
+> (`1 <= i <= 4`) connected to other atoms `n_i`, where `e1` and `e3` are
+> serial and same for `e2` and `e4`.  By deleting the O-atom `o`, we remove
+> `o` and the 4 edges `e_j` from `M`, and add two bonds `e'_1` between `n1`
+> and `n3`, and `e'_2` between `n2` and `n4`, with the same top/bottom
+> assignment as `(e1, e3)` and `(e2, e4)`.  Here if some `ni` is absent, say
+> `e3` is a free end at `o`, then the bond `(e1, e3)` should be replaced by a
+> free end at `n1`, etc."
+
 ## What is assumed rather than proved
 
 For an ARBITRARY `LayerData.Refinement` these inputs are taken as named
@@ -175,18 +199,20 @@ hypotheses, each pinned to one printed sentence:
   docstring for the difference.  The first half of that sentence is derived
   from it, in `tr129zeroThinLayerClosed_of_noBondToDeleted`, using Definition
   12.8(1)'s rule for the vanishing of the refined index;
-* `tr129AddBackBound` is the sentence "adding back one O-atom at most reduces
-  the number of single particle lines by 2".  Everything in the printed
-  justification of that sentence except its count is proved here rather than
-  assumed; see Gap 4;
 * Definition 12.8's index bound `R.index a <= gamma + 1`, and the cardinality
   bounds on `LayerData.Refinement.deleted`, which are Proposition 12.9(1) and
   its sum `R`.
 
+`tr129AddBackBound` is NOT in that list any more.  It is now a named
+predicate with an explicit constant, and `tr129addBackBound_six` proves it
+outright for the constant `6`; the general statements keep it as a parameter
+so that the printed constant `2`, in a model that implements Definition
+8.1(1), would give the printed `2R`.
+
 For the refinement that `Boltzmann/Molecule/Cutting/Definition128.lean`
 builds by running the deletion process of Definition 12.8(1), everything in
-that list except Proposition 10.4 and `tr129AddBackBound` is DISCHARGED here,
-in the section "Definition 12.8 as constructed in `Definition128.lean`":
+the list above except Proposition 10.4 is DISCHARGED here, in the section
+"Definition 12.8 as constructed in `Definition128.lean`":
 
 * `tr129zeroThinLayerClosed_def128` proves the closure property that clause
   (6) needs, from printed fact (ii) along a whole execution of the deletion
@@ -203,7 +229,7 @@ The paper's quantities themselves are defined: `R_l' = rho(M_l')` is
 `tr129layerRho` and `R = sum over l' of R_l'` is `tr129totalRho`, both built
 from Definition 3.13's `RawIncidence.recollisionNumber`, so the printed
 bounds `2 R_l'` and `2R` are stated against them in `tr129ClauseSeven_of_rho`
-and `tr129ClauseEightRho`.
+and `tr129ClauseEightRho`, the latter with its constant as a parameter.
 
 ## Gaps
 
@@ -218,8 +244,8 @@ and `tr129ClauseEightRho`.
    in `Boltzmann/Molecule/Cutting/Definition128.lean`, whose
    `LayerData.def128RefinementOfLayer` assembles a refinement from the
    printed inputs alone.  The `_def128` theorems below discharge, for that
-   refinement, every hypothesis of the general statements except Proposition
-   10.4 and, in clause (8), `tr129AddBackBound`.
+   refinement, every printed hypothesis of the general statements except
+   Proposition 10.4.
 2. `tr129NoBondToDeleted` is assumed only for the O-atoms deleted from the
    layer `l'` itself.  The printed justification (page 138, fact (i), about
    the atoms adjacent to a deleted O-atom along two ov-segments) is an
@@ -236,43 +262,49 @@ and `tr129ClauseEightRho`.
    138) holds here by fiat, not by proof: `M : RawIncidence`,
    `RawIncidence.AtomOnLine` and `RawIncidence.linesAtAtom` are never
    modified, and a refinement is only a `Finset` of survivors together with
-   an index, so no particle line is ever re-spliced.  This modelling
-   assumption underlies clauses (6)-(8) alike.
-4. `tr129AddBackBound` carries the whole mathematical content of clause (8),
-   and it is NOT provable in the form in which it is stated.  It quantifies
-   over an arbitrary atom `a` of an arbitrary set `deleted`, and records
-   neither that `a` is an O-atom of Definition 8.1(1) nor the printed
-   sub-claim "each time we create at most one cycle in one component, or
-   merge at most two components of `M_[1:l']`, and does not affect any
-   initial link", from which the printed constant `2` is read off.  By
-   `tr129notMem_singleLines_of_connectedVia`, every particle line of
-   `r(M_l')` that meets a component which `a` merges into another stops being
-   single at once, so `2` is exactly a bound on the number of components one
-   added atom may merge, and the statement supplies none.  What IS proved
-   here, rather than assumed, is the rest of the printed argument:
-   `tr129same_insert_cases` (an atom added back joins old components only
-   through itself), `tr129connectedComponentAtomsAt_insert` (a component
-   avoiding the atom added back is unchanged),
-   `tr129exists_atomOnLine_same_of_singleLines` (every particle line that
-   stops being single meets the component of the atom added back, which is
-   the printed "the other particle lines are unaffected, as they cannot
-   intersect the relevant components by the single assumption"),
-   `tr129not_same_of_singleLines` (two such lines meet different components,
-   the printed "by the single assumption") and `tr129singleLines_antitone`
-   (adding atoms back can only shrink the single set, so the printed bound is
-   a bound on a genuine difference set).  Of the three printed sub-claims,
-   "merge at most two components" is the missing count, "create at most one
-   cycle in one component" is not separately stated, and "does not affect any
-   initial link" is not proved but is subsumed: a particle line that stops
-   being single through the initial-link alternative also meets the component
-   of the atom added back.
+   an index, so no particle line is ever re-spliced.  Neither is any BOND:
+   the two replacement bonds `e'_1`, `e'_2` of Definition 8.1(1), quoted
+   above, are never added.  That second half is what Gap 4 turns on.  This
+   modelling assumption underlies clauses (6)-(8) alike.
+4. The printed constant `2` of "adding back one O-atom at most reduces the
+   number of single particle lines by 2" is not available in this
+   development, and the reason is structural.  In the paper the four
+   neighbours `n1, n2, n3, n4` of a deleted O-atom lie in at most two
+   components afterwards, because Definition 8.1(1) adds the bonds `e'_1`
+   from `n1` to `n3` and `e'_2` from `n2` to `n4`; adding the atom back
+   therefore merges at most two components, and that is where the printed `2`
+   comes from.  Here `LayerData.Refinement.survivors` is
+   `M.atomFinset \ R.deleted`, `RawIncidence.def128DeletionStep` erases an
+   atom from a `Finset`, and `RawIncidence.BondAdjacent` is read in the bond
+   graph induced on the survivors, so the four neighbours can stay in four
+   different components and the statement with the constant `2` is refutable
+   for configurations that the hypotheses of clause (8) allow.  What is
+   proved instead, in `tr129card_lostLines_le`, is the printed argument with
+   the count this model does supply: a particle line of `r(M_l')` that stops
+   being single when an atom is added back either runs through that atom,
+   and there are two such lines by `RawIncidence.card_linesAtAtom`, or meets
+   a component of `M~_<(l'+1,0)` containing one of its bond neighbours, of
+   which there are at most four by
+   `RawIncidence.tr129card_bondNeighboursIn_le`, and two such lines meet
+   different components.  The constant is therefore `6` and clause (8) reads
+   `6R` here, in `tr129ClauseEightRho_six` and
+   `tr129ClauseEightRho_def128_six`, not the printed `2R`.  Of the three
+   printed sub-claims, "merge at most two components" is replaced by that
+   neighbour count, and "create at most one cycle in one component" and
+   "does not affect any initial link" are not separately stated but are
+   subsumed, because `tr129exists_atomOnLine_same_of_singleLines` shows that
+   a particle line stopping to be single for ANY of the three printed reasons
+   meets the component of the atom added back.
 5. `tr129ClauseEight` does not require its atom set `A` and its set `deleted`
    to be disjoint, so under a degenerate instantiation with `deleted` inside
-   `A` its hypothesis `hfull` already is its conclusion.  The instantiation
-   actually used is not degenerate: `tr129disjoint_atomsThinIio_deleted`
-   proves that `M~_<(l'+1,0)` is disjoint from the deleted set, and
-   `tr129card_atomsThinIio_union_deleted` turns that into the statement that
-   every atom added back is a new atom.
+   `A` its hypothesis `hfull` already is its conclusion.  In
+   `tr129ClauseEightRefined`, the instantiation actually used, that reading
+   is excluded because `hfull` is not assumed there but derived from
+   Proposition 10.4(9).  The two facts that say so directly,
+   `RawIncidence.tr129disjoint_atomsThinIio_deleted` and
+   `RawIncidence.tr129card_atomsThinIio_union_deleted`, are RECORDED and not
+   consumed: no statement below takes either as a hypothesis, because a
+   hypothesis that no proof uses is a style error here.
 6. Inherited from `Boltzmann/Molecule/Cutting/RefinedLayers.lean` and not
    repaired here: `Refinement.WellFormed.index_eq_zero_iff` reads Definition
    12.8(1)'s "component not containing a cyclic cluster" as "component
@@ -290,8 +322,13 @@ and `tr129ClauseEightRho`.
 7. What consumes this file: `Boltzmann/Molecule/Cutting/Prop1213Bounds.lean`
    imports it and uses `tr129BondClosedIn`,
    `tr129SameBondComponentWithin_of_closed` and
-   `tr129Prop104SevenComponents`.  Nothing consumes `tr129ClauseSix`,
-   `tr129ClauseSeven` or `tr129ClauseEight` themselves, and
+   `tr129Prop104SevenComponents`, and
+   `Boltzmann/Molecule/Cutting/PLAscentRecursion.lean`, which imports it
+   through that file, uses `tr129ClauseSix`, `tr129ZeroThinLayerClosed`,
+   `tr129ClauseSevenExceptions`, `tr129clauseSevenHolds_of_notMem`,
+   `tr129ClauseSeven_of_deleted_card_le`, `tr129layerRho`,
+   `tr129Prop104SevenComponents` and `tr129Prop104SevenLines`.  Nothing
+   outside this file consumes the clause (8) statements.
    `Boltzmann/Molecule/Cutting/PLExceptions.lean`, whose header announces
    that it consumes Proposition 12.9(3), (6) and (7), does not import this
    file and restates what it needs.  Both this file and
@@ -300,17 +337,46 @@ and `tr129ClauseEightRho`.
 8. Clause (8) is stated for a single `data.Refinement`, and the refinement
    that `Definition128.lean` builds refines ONE original layer: its deleted
    set is `data.atomsAt layer \ T`.  The printed clause (8) refines any set
-   of layers, so `tr129ClauseEightRho_def128` is clause (8) for a molecule in
-   which exactly one layer has been refined.  A multi-layer refinement is
-   built nowhere in this repository.
+   of layers, so `tr129ClauseEightRho_def128_six` is clause (8) for a
+   molecule in which exactly one layer has been refined.  A multi-layer
+   refinement is built nowhere in this repository.
 9. `R = sum over l' of R_l'`, that is `tr129totalRho`, sums `tr129layerRho`
    over all of `AtomLayer data.bounds`, the closed interval from
    `bounds.ellLo` to `bounds.ellHi`.  Nothing pins `bounds.ellLo = 1`, so the
    sum may include a layer `0`, for which Proposition 10.4(6) defines
    `r(M_0) = H_0` separately.  That only enlarges an upper bound, but it is
    not the printed index set.
+10. What the `_def128` theorems assume beyond Proposition 10.4.
+    `LayerData.def128Refinement` takes three arguments, and the section
+    variables of "Definition 12.8 as constructed in `Definition128.lean`"
+    put all three into every `_def128` statement: `hacyclic`, which is
+    `RawIncidence.ParentAcyclic`, the acyclicity of Definition 3.1(5b);
+    `hrank`, which is the CONCLUSION of Proposition 12.9(2), and
+    which `Boltzmann/Molecule/Cutting/Definition128.lean` proves as
+    `def128_proposition129_two` from Proposition 10.4(4) together with the
+    named predicate `def128ComponentRankFromCluster`, a sentence about the
+    auxiliary cluster graph of Definition 3.11 that is no part of
+    Proposition 10.4; and `hreach`, an execution of the deletion process,
+    supplied there by `def128_exists_terminal_layer_run`.  So no summary
+    here says "Proposition 10.4 alone".  Of the three, `hacyclic` assumes
+    nothing at all: it is a field of `MoleculeData.WellFormed`, so the two
+    `MoleculeData` theorems at the end of this file read it off `h` and do
+    not carry it.  The cycle-extraction input
+    `RawIncidence.lemma127HasLowestCycleAtom` has left this development
+    entirely: `RawIncidence.cyc127_lemma127` of
+    `Boltzmann/Molecule/Cutting/Lemma127Cycle.lean` proves Lemma 12.7 from
+    `hacyclic` and the bond orientation certificate alone, and
+    `RawIncidence.def128_lemma127_applicable` routes Definition 12.8 through
+    it.
+11. `LayerData.def128Refinement` is said above to satisfy Proposition
+    12.9(1)-(5).  Of those, the component-count half of Proposition 12.9(3)
+    passes through the named predicate
+    `RawIncidence.def128FibersConnected`, the connectedness of the fibers of
+    Lemma 12.7's splitting; `Boltzmann/Molecule/Cutting/Definition128.lean`
+    discharges that predicate for the splitting Definition 12.8 chooses, in
+    `RawIncidence.fcn_def128_fibersConnected`, so nothing there is left
+    assumed.
 -/
-
 set_option autoImplicit false
 set_option warningAsError true
 
@@ -402,7 +468,8 @@ theorem tr129SameBondComponentWithin_of_closed (M : RawIncidence)
     {A S : Finset M.Atom} (hclosed : M.tr129BondClosedIn A S)
     {x y : M.AtomIn A} (h : M.SameBondComponentWithin A x y)
     (hx : x.1 ∈ S) :
-    ∃ hy : y.1 ∈ S, M.SameBondComponentWithin S ⟨x.1, hx⟩ ⟨y.1, hy⟩ := by
+    ∃ hy : y.1 ∈ S,
+      M.SameBondComponentWithin S ⟨x.1, hx⟩ ⟨y.1, hy⟩ := by
   obtain ⟨hiff, hconn⟩ := M.tr129Component_closure hclosed h
   exact ⟨hiff.mp hx, hconn hx (hiff.mp hx)⟩
 
@@ -586,9 +653,16 @@ theorem tr129ClauseSix (M : RawIncidence) {data : LayerData M}
   rw [hmk]
   exact Quotient.out_eq comp
 
-/-- **Proposition 12.9(6)** under the narrower assumption
-`tr129NoBondToDeleted`, with the rest of the printed sentence about
-`M~_(l',0)` supplied by `tr129zeroThinLayerClosed_of_noBondToDeleted`. -/
+/-- **Proposition 12.9(6)** from `tr129NoBondToDeleted` together with the
+whole `WellFormed` bundle, the closure property being supplied by
+`tr129zeroThinLayerClosed_of_noBondToDeleted`.
+
+This is WEAKER than `tr129ClauseSix`, not a version under a narrower
+assumption: given `hwf` the two inputs are interderivable, since
+`tr129noBondToDeleted_of_zeroThinLayerClosed` proves the converse
+unconditionally, and this statement carries the `WellFormed` bundle on top,
+including the field `forest`, which asserts the conclusion of Proposition
+12.9(3)-(4) outright.  See Gap 6 of the module docstring. -/
 theorem tr129ClauseSix_of_noBondToDeleted (M : RawIncidence)
     {data : LayerData M} {R : data.Refinement} {gamma : ℕ}
     {hbond : M.BondOrientationWellFormed} (hwf : R.WellFormed hbond gamma)
@@ -695,7 +769,8 @@ theorem tr129clauseSevenExceptions_subset (M : RawIncidence)
       exact hthin
     · exact hbad (Or.inr (Or.inl ⟨R.index a, hpos, hindex a,
         ⟨a, hthin, haline⟩⟩))
-  refine Finset.mem_biUnion.mpr ⟨a, Finset.mem_inter.mpr ⟨hdel, haA⟩, ?_⟩
+  refine Finset.mem_biUnion.mpr
+    ⟨a, Finset.mem_inter.mpr ⟨hdel, haA⟩, ?_⟩
   exact (M.mem_linesAtAtom a p).mpr haline
 
 /-- **Proposition 12.9(7)**, printed page 137, verbatim:
@@ -733,7 +808,8 @@ theorem tr129ClauseSeven (M : RawIncidence) {data : LayerData M}
       2 * (R.deleted ∩ data.atomsAt layer).card := by
   classical
   have hsum : (∑ a ∈ R.deleted ∩ data.atomsAt layer,
-      (M.linesAtAtom a).card) = 2 * (R.deleted ∩ data.atomsAt layer).card := by
+      (M.linesAtAtom a).card) =
+      2 * (R.deleted ∩ data.atomsAt layer).card := by
     rw [Finset.sum_congr rfl fun a _ =>
       M.card_linesAtAtom hpath htop hbottom a, Finset.sum_const,
       smul_eq_mul]
@@ -818,8 +894,14 @@ Definition 12.8(1) as an actual finite process
 layer, of which it proves Proposition 12.9(1)-(5).
 
 For that refinement the hypotheses carried by the statements above are
-theorems, and this section proves them.  What is left assumed in clauses (6)
-and (7) for the constructed refinement is then Proposition 10.4 alone. -/
+theorems, and this section proves them.  The PRINTED input left assumed in
+clauses (6) and (7) for the constructed refinement is then Proposition 10.4.
+That is not the whole list: the section variables below carry `hacyclic`,
+`hrank` and `hreach`, the three arguments of `LayerData.def128Refinement`
+itself.  Of those, `hacyclic` is the acyclicity of Definition 3.1(5b), a
+certificate every molecule carries, while `hrank` is the conclusion of
+Proposition 12.9(2) rather than any part of Proposition 10.4.  See Gap 10 of
+the module docstring. -/
 
 /-- The closure property `tr129ZeroThinLayerClosed` already implies the
 assumption `tr129NoBondToDeleted`: a bond of the layer starting in
@@ -840,7 +922,7 @@ theorem tr129noBondToDeleted_of_zeroThinLayerClosed (M : RawIncidence)
 section Def128
 
 variable {data : LayerData M} {hbond : M.BondOrientationWellFormed}
-variable {hcycle : M.lemma127HasLowestCycleAtom hbond} {gamma : ℕ}
+variable {hacyclic : M.ParentAcyclic} {gamma : ℕ}
 variable {layer : AtomLayer data.bounds} {T : Finset M.Atom}
 variable {hrank : ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
   M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ)}
@@ -864,7 +946,7 @@ assumption of `tr129ClauseSix` outright for the constructed refinement. -/
 theorem tr129zeroThinLayerClosed_def128
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T) :
     M.tr129ZeroThinLayerClosed
-      (data.def128Refinement hbond hcycle gamma layer hrank) layer := by
+      (data.def128Refinement hbond hacyclic gamma layer hrank) layer := by
   classical
   have hTlayer : T ⊆ data.atomsAt layer := M.def128_reaches_subset hreach
   intro a ha b hb hadj
@@ -892,26 +974,28 @@ construction. -/
 theorem tr129noBondToDeleted_def128
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T) :
     M.tr129NoBondToDeleted
-      (data.def128Refinement hbond hcycle gamma layer hrank) layer :=
+      (data.def128Refinement hbond hacyclic gamma layer hrank) layer :=
   M.tr129noBondToDeleted_of_zeroThinLayerClosed
-    (data.def128Refinement hbond hcycle gamma layer hrank) layer
+    (data.def128Refinement hbond hacyclic gamma layer hrank) layer
     (M.tr129zeroThinLayerClosed_def128 hreach)
 
 /-- **Proposition 12.9(6) for the refinement that `Definition128.lean`
 builds**.  The printed sentence about `M~_(l',0)` is supplied by
 `tr129zeroThinLayerClosed_def128`, and no field of
-`LayerData.Refinement.WellFormed` is used, so the only remaining input is
-Proposition 10.4(7), first sentence. -/
+`LayerData.Refinement.WellFormed` is used, so the only printed input left is
+Proposition 10.4(7), first sentence.  The section variables `hacyclic` and
+`hrank` and the argument `hreach` are carried as well; see Gap 10 of the
+module docstring. -/
 theorem tr129ClauseSix_def128 (hseven : M.tr129Prop104SevenComponents data)
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T)
     (comp : M.BondComponent
-      ((data.def128Refinement hbond hcycle gamma layer hrank).atomsAtThin
+      ((data.def128Refinement hbond hacyclic gamma layer hrank).atomsAtThin
         ⟨layer, 0⟩)) :
     ∃ p : M.Line, data.LineCrossesAt p layer ∧
       M.tr129ComponentMeetsLine
-        ((data.def128Refinement hbond hcycle gamma layer hrank).atomsAtThin
+        ((data.def128Refinement hbond hacyclic gamma layer hrank).atomsAtThin
           ⟨layer, 0⟩) comp p :=
-  M.tr129ClauseSix (data.def128Refinement hbond hcycle gamma layer hrank)
+  M.tr129ClauseSix (data.def128Refinement hbond hacyclic gamma layer hrank)
     hseven layer (M.tr129zeroThinLayerClosed_def128 hreach) comp
 
 /-- Definition 12.8's "the atoms in `M~_l'` are divided into at most
@@ -919,7 +1003,7 @@ theorem tr129ClauseSix_def128 (hseven : M.tr129Prop104SevenComponents data)
 the refinement that `Definition128.lean` builds.  This is the hypothesis
 `hindex` of `tr129ClauseSeven`. -/
 theorem tr129index_le_def128 (a : M.Atom) :
-    (data.def128Refinement hbond hcycle gamma layer hrank).index a ≤
+    (data.def128Refinement hbond hacyclic gamma layer hrank).index a ≤
       gamma + 1 := by
   rw [LayerData.def128_refinement_index]
   exact M.def128_thinIndex_le a
@@ -928,9 +1012,9 @@ theorem tr129index_le_def128 (a : M.Atom) :
 original layer that it refines, so intersecting it with that layer changes
 nothing. -/
 theorem tr129deleted_inter_def128 :
-    (data.def128Refinement hbond hcycle gamma layer hrank).deleted ∩
+    (data.def128Refinement hbond hacyclic gamma layer hrank).deleted ∩
         data.atomsAt layer =
-      (data.def128Refinement hbond hcycle gamma layer hrank).deleted := by
+      (data.def128Refinement hbond hacyclic gamma layer hrank).deleted := by
   rw [LayerData.def128_refinement_deleted]
   exact Finset.inter_eq_left.mpr Finset.sdiff_subset
 
@@ -944,10 +1028,10 @@ PROVED here for the refinement that `Definition128.lean` builds, from
 `hdeleted` of `tr129ClauseSeven_of_rho`. -/
 theorem tr129deleted_card_le_layerRho_def128
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T) :
-    ((data.def128Refinement hbond hcycle gamma layer hrank).deleted ∩
+    ((data.def128Refinement hbond hacyclic gamma layer hrank).deleted ∩
         data.atomsAt layer).card ≤ M.tr129layerRho hbond data layer := by
   have hbound :
-      (((data.def128Refinement hbond hcycle gamma layer hrank).deleted.card :
+      (((data.def128Refinement hbond hacyclic gamma layer hrank).deleted.card :
         ℤ)) ≤ M.recollisionNumber hbond (data.atomsAt layer) :=
     LayerData.def128_proposition129_one_refinement hreach
   have hcast := M.tr129layerRho_cast hbond data layer
@@ -961,14 +1045,14 @@ deleted atom at all.  This is the hypothesis `hdeleted` of
 theorem tr129deleted_card_le_layerRho_def128_all
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T)
     (l : AtomLayer data.bounds) :
-    ((data.def128Refinement hbond hcycle gamma layer hrank).deleted ∩
+    ((data.def128Refinement hbond hacyclic gamma layer hrank).deleted ∩
         data.atomsAt l).card ≤ M.tr129layerRho hbond data l := by
   classical
   by_cases hl : l = layer
   · subst hl
     exact M.tr129deleted_card_le_layerRho_def128 hreach
   · have hempty :
-        (data.def128Refinement hbond hcycle gamma layer hrank).deleted ∩
+        (data.def128Refinement hbond hacyclic gamma layer hrank).deleted ∩
           data.atomsAt l = ∅ := by
       refine Finset.eq_empty_of_forall_notMem ?_
       intro a ha
@@ -983,15 +1067,17 @@ theorem tr129deleted_card_le_layerRho_def128_all
 
 /-- **Proposition 12.9(7) for the refinement that `Definition128.lean`
 builds**, with the printed bound `2 R_l'`.  Definition 12.8's index bound and
-Proposition 12.9(1) are discharged, so the remaining inputs are Proposition
-10.4(7), second sentence, and the port hypotheses of
-`RawIncidence.card_linesAtAtom`. -/
+Proposition 12.9(1) are discharged, so the remaining printed input is
+Proposition 10.4(7), second sentence, together with the port hypotheses of
+`RawIncidence.card_linesAtAtom`.  The section variables `hacyclic` and
+`hrank` and the argument `hreach` are carried as well; see Gap 10 of the
+module docstring. -/
 theorem tr129ClauseSeven_def128 (hseven : M.tr129Prop104SevenLines data)
     (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
     (hbottom : M.AtomsHaveTwoBottomPorts)
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T) :
     (M.tr129ClauseSevenExceptions
-        (data.def128Refinement hbond hcycle gamma layer hrank) gamma
+        (data.def128Refinement hbond hacyclic gamma layer hrank) gamma
         layer).card ≤ 2 * M.tr129layerRho hbond data layer :=
   M.tr129ClauseSeven_of_rho hbond hseven M.tr129index_le_def128 hpath htop
     hbottom layer (M.tr129deleted_card_le_layerRho_def128 hreach)
@@ -1027,9 +1113,10 @@ theorem tr129atomsThinIio_union_deleted (M : RawIncidence)
 /-- The atom set `M~_<(l'+1,0)` consists of survivors, so it is disjoint from
 the set of deleted O-atoms.
 
-This is what stops `tr129ClauseEightRefined` from being a degenerate instance
-of `tr129ClauseEight`: the atoms added back there are genuinely outside the
-atom set they are added to. -/
+This is RECORDED, not consumed: the atoms added back in
+`tr129ClauseEightRefined` are genuinely outside the atom set they are added
+to, but no statement below takes this as a hypothesis, since its proof would
+not use it.  See Gap 5 of the module docstring. -/
 theorem tr129disjoint_atomsThinIio_deleted (M : RawIncidence)
     {data : LayerData M} (R : data.Refinement)
     (xi : ThinLayer data.bounds) :
@@ -1041,9 +1128,9 @@ theorem tr129disjoint_atomsThinIio_deleted (M : RawIncidence)
 
 /-- Every O-atom added back to `M~_<(l'+1,0)` in the proof of Proposition
 12.9(8) is a NEW atom: the cardinality of the union is the sum of the two
-cardinalities.  This is `tr129disjoint_atomsThinIio_deleted` in the form that
-records that the instantiation used in `tr129ClauseEightRefined` is not
-degenerate. -/
+cardinalities.  This is `tr129disjoint_atomsThinIio_deleted` in cardinal
+form, and like it is recorded rather than consumed; see Gap 5 of the module
+docstring. -/
 theorem tr129card_atomsThinIio_union_deleted (M : RawIncidence)
     {data : LayerData M} (R : data.Refinement)
     (xi : ThinLayer data.bounds) :
@@ -1166,10 +1253,14 @@ theorem tr129same_insert_cases (M : RawIncidence) {A : Finset M.Atom}
             (Finset.subset_insert a A) ht
         · exact Or.inr ⟨hau, haw⟩
 
-/-- **A component that avoids the atom added back is unchanged.**  This is
-printed fact (ii) of page 138 read in the direction the add-back step needs:
-"the other particle lines are unaffected, as they cannot intersect the
-relevant components". -/
+/-- **A component that avoids the atom added back is unchanged.**
+
+This is a generic statement about `insert a A`, attributed to no printed
+sentence: it is the graph-theoretic step behind the phrase "the other
+particle lines are unaffected, as they cannot intersect the relevant
+components" in the proof of Proposition 12.9(8), printed page 138.  It is not
+printed fact (ii) of that page, which is about components of `M_l'` and
+cyclic clusters. -/
 theorem tr129connectedComponentAtomsAt_insert (M : RawIncidence)
     {A : Finset M.Atom} {a : M.Atom} {x : M.AtomIn (insert a A)}
     (hx : x.1 ∈ A)
@@ -1188,6 +1279,120 @@ theorem tr129connectedComponentAtomsAt_insert (M : RawIncidence)
     refine ⟨Finset.mem_insert_of_mem hzA, ?_⟩
     exact M.lemma127_sameBondComponentWithin_mono
       (Finset.subset_insert a A) hsame
+
+/-! ## How many components one atom added back can merge -/
+
+/-- The bond neighbours inside a selected atom set `A` of an atom `a`: the
+atoms of `A` joined to `a` by a bond of the molecule. -/
+noncomputable def tr129BondNeighboursIn (M : RawIncidence)
+    (A : Finset M.Atom) (a : M.Atom) : Finset M.Atom := by
+  classical
+  exact A.filter fun w => M.BondAdjacent a w
+
+/-- Membership in the bond-neighbour set. -/
+theorem tr129mem_bondNeighboursIn (M : RawIncidence) (A : Finset M.Atom)
+    (a w : M.Atom) :
+    w ∈ M.tr129BondNeighboursIn A a ↔ w ∈ A ∧ M.BondAdjacent a w := by
+  classical
+  simp [tr129BondNeighboursIn]
+
+/-- **An atom has at most four bond neighbours.**  Definition 3.1(1c) gives
+every atom two top and two bottom ports, so at most four bonds meet it, and
+each of those bonds contributes at most one neighbour.
+
+The bond count is `RawIncidence.card_bondEdges_meeting_le` applied to the
+singleton `{a}`.  This is the constant that replaces the printed "merge at
+most two components" of page 138; see Gap 4 of the module docstring. -/
+theorem tr129card_bondNeighboursIn_le (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (A : Finset M.Atom) (a : M.Atom) :
+    (M.tr129BondNeighboursIn A a).card ≤ 4 := by
+  have hmeet := M.card_bondEdges_meeting_le hbond htop hbottom {a}
+  rw [Finset.card_singleton, Nat.mul_one] at hmeet
+  have hsub : M.tr129BondNeighboursIn A a ⊆
+      (Finset.univ.filter fun bond : M.BondEdge =>
+          ¬ (M.portAtom (hbond.portOnSide bond .bottom) ∉
+                ({a} : Finset M.Atom) ∧
+              M.portAtom (hbond.portOnSide bond .top) ∉
+                ({a} : Finset M.Atom))).image
+        fun bond =>
+          if hbond.parentAtom bond = a then hbond.childAtom bond
+          else hbond.parentAtom bond := by
+    intro w hw
+    rw [M.tr129mem_bondNeighboursIn] at hw
+    rcases hw.2 with hp | hp
+    · obtain ⟨bond, hpar, hchi⟩ :=
+        (hbond.parent_iff_exists_bondEdge a w).mp hp
+      refine Finset.mem_image.mpr ⟨bond, ?_, ?_⟩
+      · refine Finset.mem_filter.mpr ⟨Finset.mem_univ _, fun hcon => ?_⟩
+        exact hcon.1 (Finset.mem_singleton.mpr hpar.symm)
+      · rw [if_pos hpar.symm]
+        exact hchi.symm
+    · obtain ⟨bond, hpar, hchi⟩ :=
+        (hbond.parent_iff_exists_bondEdge w a).mp hp
+      refine Finset.mem_image.mpr ⟨bond, ?_, ?_⟩
+      · refine Finset.mem_filter.mpr ⟨Finset.mem_univ _, fun hcon => ?_⟩
+        exact hcon.2 (Finset.mem_singleton.mpr hchi.symm)
+      · by_cases hpa : hbond.parentAtom bond = a
+        · rw [if_pos hpa, ← hchi, hpar, hpa]
+        · rw [if_neg hpa]
+          exact hpar.symm
+  exact le_trans (Finset.card_le_card hsub)
+    (le_trans Finset.card_image_le hmeet)
+
+/-- **An atom added back reaches the old components only through its own bond
+neighbours.**  If an atom `x` of `A` other than `a` is joined to `a` inside
+`insert a A`, then the component of `x` in `A` already contains a bond
+neighbour of `a`.
+
+Together with `tr129card_bondNeighboursIn_le` this is what replaces the
+printed count "merge at most two components" on page 138: the components of
+`A` that one atom added back can merge are indexed by its bond neighbours, of
+which there are at most four. -/
+theorem tr129exists_bondNeighbour_of_same_insert (M : RawIncidence)
+    {A : Finset M.Atom} {a : M.Atom} {x : M.AtomIn (insert a A)}
+    (hxne : x.1 ≠ a) (hx : x.1 ∈ A)
+    (hsame : M.SameBondComponentWithin (insert a A)
+      ⟨a, Finset.mem_insert_self a A⟩ x) :
+    ∃ w : M.Atom, ∃ hw : w ∈ A, M.BondAdjacent a w ∧
+      M.SameBondComponentWithin A ⟨x.1, hx⟩ ⟨w, hw⟩ := by
+  have hstep : ∀ u v : M.AtomIn (insert a A), M.BondAdjacent u.1 v.1 →
+      (u.1 = a ∨ ∃ w : M.Atom, ∃ hw : w ∈ A, ∃ hu : u.1 ∈ A,
+          M.BondAdjacent a w ∧
+            M.SameBondComponentWithin A ⟨u.1, hu⟩ ⟨w, hw⟩) →
+      (v.1 = a ∨ ∃ w : M.Atom, ∃ hw : w ∈ A, ∃ hv : v.1 ∈ A,
+          M.BondAdjacent a w ∧
+            M.SameBondComponentWithin A ⟨v.1, hv⟩ ⟨w, hw⟩) := by
+    intro u v huv hu
+    by_cases hva : v.1 = a
+    · exact Or.inl hva
+    · have hvA : v.1 ∈ A := (Finset.mem_insert.mp v.2).resolve_left hva
+      rcases hu with hua | ⟨w, hw, huA, hadj, hconn⟩
+      · refine Or.inr ⟨v.1, hvA, hvA, ?_, Relation.EqvGen.refl _⟩
+        rw [hua] at huv
+        exact huv
+      · refine Or.inr ⟨w, hw, hvA, hadj, ?_⟩
+        refine Relation.EqvGen.trans _ _ _ ?_ hconn
+        exact Relation.EqvGen.rel (⟨v.1, hvA⟩ : M.AtomIn A) ⟨u.1, huA⟩
+          (M.bondAdjacent_symm huv)
+  have hkey : ∀ u v : M.AtomIn (insert a A),
+      M.SameBondComponentWithin (insert a A) u v →
+      ((u.1 = a ∨ ∃ w : M.Atom, ∃ hw : w ∈ A, ∃ hu : u.1 ∈ A,
+            M.BondAdjacent a w ∧
+              M.SameBondComponentWithin A ⟨u.1, hu⟩ ⟨w, hw⟩) ↔
+        (v.1 = a ∨ ∃ w : M.Atom, ∃ hw : w ∈ A, ∃ hv : v.1 ∈ A,
+            M.BondAdjacent a w ∧
+              M.SameBondComponentWithin A ⟨v.1, hv⟩ ⟨w, hw⟩)) := by
+    intro u v huv
+    induction huv with
+    | rel p q hpq =>
+        exact ⟨hstep p q hpq, hstep q p (M.bondAdjacent_symm hpq)⟩
+    | refl p => exact Iff.rfl
+    | symm p q _ ih => exact ih.symm
+    | trans p q r _ _ ihone ihtwo => exact ihone.trans ihtwo
+  rcases (hkey _ _ hsame).mp (Or.inl rfl) with hxa | ⟨w, hw, _, hadj, hconn⟩
+  · exact absurd hxa hxne
+  · exact ⟨w, hw, hadj, hconn⟩
 
 end RawIncidence
 
@@ -1236,9 +1441,11 @@ theorem tr129mem_singleLines (mdata : MoleculeData) (h : mdata.WellFormed)
 
 /-- Definition 3.19's three alternatives of Proposition 12.9(8) are monotone
 in the atom set: what is connected within `A` is connected within any larger
-set.  For `LineConnectedToCycleWithin` this is Remark 3.14, the monotonicity
-of the recollision number, recorded as
-`RawIncidence.def128_recollisionNumber_subset_le`.
+set.  For `LineConnectedToCycleWithin` the input is the monotonicity of the
+recollision number under enlarging the atom set, proved in this repository as
+`RawIncidence.def128_recollisionNumber_subset_le`.  Remark 3.14, printed page
+29, states the circuit-rank identity and the nonnegativity `rho(A) >= 0`, not
+this monotonicity, so no printed sentence is claimed for it here.
 
 This is the direction the printed proof of (8) needs: adding back a deleted
 O-atom can only destroy single particle lines, never create one. -/
@@ -1297,8 +1504,8 @@ This is the mechanism of the printed proof of (8): when an O-atom added back
 merges components of `M~_<(l'+1,0)`, every particle line of `r(M_l')` meeting
 one of the merged components stops being single at once.  The printed
 constant `2` is therefore a claim about how many components one O-atom can
-merge, which `tr129AddBackBound` does not record; see Gap 4 of the module
-docstring. -/
+merge; the count this development supplies instead is the number of bond
+neighbours, see Gap 4 of the module docstring. -/
 theorem tr129notMem_singleLines_of_connectedVia (mdata : MoleculeData)
     (h : mdata.WellFormed) (layer : AtomLayer mdata.layers.bounds)
     (A : Finset mdata.incidence.Atom) {p p' : mdata.incidence.Line}
@@ -1338,7 +1545,8 @@ theorem tr129singleLines_eq_empty_of_prop104Nine (mdata : MoleculeData)
   rw [mdata.tr129mem_singleLines] at hp
   exact hp.2 (hnine p hp.1)
 
-/-- **Assumed input to Proposition 12.9(8)**, printed page 138, verbatim:
+/-- **The add-back step of Proposition 12.9(8)**, with its constant carried
+as a parameter.  The printed sentence, page 138, verbatim:
 
 > "If we add back these O-atoms one by one, then each time we create at most
 > one cycle in one component, or merge at most two components of `M_[1:l']`,
@@ -1353,31 +1561,20 @@ theorem tr129singleLines_eq_empty_of_prop104Nine (mdata : MoleculeData)
 `A` is `M~_<(l'+1,0)`, `deleted` is the set of O-atoms deleted from
 `M_[1:l']`, and `S` is the subset already added back.
 
-This is an ASSUMPTION, and it is NOT provable in the form in which it is
-stated.  It quantifies over an arbitrary atom `a` of an arbitrary set
-`deleted`, and it records neither that `a` is an O-atom of Definition 8.1(1)
-nor the printed sub-claim from which the constant `2` is read off, "each time
-we create at most one cycle in one component, or merge at most two components
-of `M_[1:l']`, and does not affect any initial link".  By
-`tr129notMem_singleLines_of_connectedVia`, every particle line of `r(M_l')`
-meeting a component that `a` merges into another stops being single at once,
-so the constant `2` is exactly a bound on the number of components that one
-added atom may merge, and nothing in this statement supplies one.
-
-What IS proved about the add-back step, rather than assumed, is everything in
-the printed argument except that count:
-`RawIncidence.tr129same_insert_cases`,
-`RawIncidence.tr129connectedComponentAtomsAt_insert`,
-`tr129exists_atomOnLine_same_of_singleLines`,
-`tr129not_same_of_singleLines`, `tr129singleLines_antitone` and
-`tr129notMem_singleLines_of_connectedVia`.  See Gap 4 of the module
-docstring. -/
+The printed constant is `2`; here the constant is a parameter, because the
+printed `2` is a consequence of Definition 8.1(1)'s two replacement bonds and
+this development never adds them.  This predicate is NOT an assumption of
+this file: `tr129addBackBound_six` proves it for the constant `6`, which is
+what `tr129card_lostLines_le` supplies, and the clause (8) statements below
+are stated for an arbitrary constant so that the printed `2` would still give
+the printed `2R` in a model that implements Definition 8.1(1).  See Gap 4 of
+the module docstring. -/
 def tr129AddBackBound (mdata : MoleculeData) (h : mdata.WellFormed)
     (layer : AtomLayer mdata.layers.bounds)
-    (A deleted : Finset mdata.incidence.Atom) : Prop :=
+    (A deleted : Finset mdata.incidence.Atom) (bound : ℕ) : Prop :=
   ∀ S : Finset mdata.incidence.Atom, S ⊆ deleted → ∀ a ∈ deleted,
     (mdata.tr129SingleLines h layer (A ∪ S)).card ≤
-      (mdata.tr129SingleLines h layer (A ∪ insert a S)).card + 2
+      (mdata.tr129SingleLines h layer (A ∪ insert a S)).card + bound
 
 /-- **The printed "by the single assumption"**, page 138: two distinct
 particle lines of `r(M_l')`, one of them single for `A`, cannot meet one and
@@ -1394,9 +1591,10 @@ theorem tr129not_same_of_singleLines (mdata : MoleculeData)
     (hvq : mdata.incidence.AtomOnLine v.1 q) :
     ¬ mdata.incidence.SameBondComponentWithin A u v := by
   intro hsame
-  rw [mdata.tr129mem_singleLines] at hp hq
-  exact hp.2 (Or.inr (Or.inr ⟨q, hne, hq.1,
-    ⟨u.1, v.1, u.2, v.2, hup, hvq, hsame⟩⟩))
+  have hcross : mdata.layers.LineCrossesAt q layer :=
+    ((mdata.tr129mem_singleLines h layer A q).mp hq).1
+  exact mdata.tr129notMem_singleLines_of_connectedVia h layer A hne hcross
+    ⟨u.1, v.1, u.2, v.2, hup, hvq, hsame⟩ hp
 
 /-- **Every particle line that the add-back step removes from the single set
 meets the component of the atom added back.**  This is the printed sentence
@@ -1404,11 +1602,12 @@ meets the component of the atom added back.**  This is the printed sentence
 relevant components by the single assumption", page 138, PROVED rather than
 assumed.
 
-Together with `tr129not_same_of_singleLines` it is the whole printed argument
-for the add-back step except its count: the lines lost meet pairwise distinct
-components of `A`, all of them merged into `a`.  What `tr129AddBackBound`
-assumes on top of this is that there are at most two of them; see Gap 4 of
-the module docstring. -/
+Together with `tr129not_same_of_singleLines` it gives the whole printed
+argument for the add-back step: the lines lost meet pairwise distinct
+components of `A`, all of them merged into `a`.  Counting those components by
+the bond neighbours of `a` then bounds the number of lines lost, in
+`tr129card_lostLines_le`; the printed count `2` is replaced by `6` there, see
+Gap 4 of the module docstring. -/
 theorem tr129exists_atomOnLine_same_of_singleLines (mdata : MoleculeData)
     (h : mdata.WellFormed) (layer : AtomLayer mdata.layers.bounds)
     (A : Finset mdata.incidence.Atom) (a : mdata.incidence.Atom)
@@ -1456,7 +1655,8 @@ theorem tr129exists_atomOnLine_same_of_singleLines (mdata : MoleculeData)
       by_cases hcona : mdata.incidence.SameBondComponentWithin (insert a A)
           ⟨a, Finset.mem_insert_self a A⟩ anchor
       · exact ⟨anchor, honline, hcona⟩
-      · refine absurd (Or.inr (Or.inl ⟨⟨anchor.1, hanchorA⟩, honline, ?_⟩)) hbad
+      · refine absurd
+          (Or.inr (Or.inl ⟨⟨anchor.1, hanchorA⟩, honline, ?_⟩)) hbad
         rw [← mdata.incidence.tr129connectedComponentAtomsAt_insert hanchorA
           hcona]
         exact hrec
@@ -1464,15 +1664,187 @@ theorem tr129exists_atomOnLine_same_of_singleLines (mdata : MoleculeData)
     · exact absurd (Or.inr (Or.inr ⟨p', hne, hcross', hviaA⟩)) hbad
     · exact hstep p' hvia hviaA
 
-/-- Adding back any subset of the deleted O-atoms, two single particle lines
-at a time: the iteration of `tr129AddBackBound`. -/
+/-! ## The add-back step, proved -/
+
+/-- "Adding back one O-atom": the particle lines that stop being single when
+the atom `a` is added to the atom set `A`.
+
+The printed sentence of page 138 bounds the cardinality of this set by `2`;
+what is proved here is the bound `6`, see `tr129card_lostLines_le` and Gap 4
+of the module docstring. -/
+noncomputable def tr129LostLines (mdata : MoleculeData)
+    (h : mdata.WellFormed) (layer : AtomLayer mdata.layers.bounds)
+    (A : Finset mdata.incidence.Atom) (a : mdata.incidence.Atom) :
+    Finset mdata.incidence.Line :=
+  mdata.tr129SingleLines h layer A \
+    mdata.tr129SingleLines h layer (insert a A)
+
+/-- Membership in the set of particle lines lost at one add-back step. -/
+theorem tr129mem_lostLines (mdata : MoleculeData) (h : mdata.WellFormed)
+    (layer : AtomLayer mdata.layers.bounds)
+    (A : Finset mdata.incidence.Atom) (a : mdata.incidence.Atom)
+    (p : mdata.incidence.Line) :
+    p ∈ mdata.tr129LostLines h layer A a ↔
+      p ∈ mdata.tr129SingleLines h layer A ∧
+        p ∉ mdata.tr129SingleLines h layer (insert a A) :=
+  Finset.mem_sdiff
+
+/-- The single particle lines before one add-back step are the single
+particle lines after it together with the lines lost.
+
+The inclusion is `tr129singleLines_antitone`. -/
+theorem tr129card_singleLines_le_lost (mdata : MoleculeData)
+    (h : mdata.WellFormed) (layer : AtomLayer mdata.layers.bounds)
+    (A : Finset mdata.incidence.Atom) (a : mdata.incidence.Atom) :
+    (mdata.tr129SingleLines h layer A).card ≤
+      (mdata.tr129SingleLines h layer (insert a A)).card +
+        (mdata.tr129LostLines h layer A a).card := by
+  have hsub : mdata.tr129SingleLines h layer (insert a A) ⊆
+      mdata.tr129SingleLines h layer A :=
+    mdata.tr129singleLines_antitone h layer (Finset.subset_insert a A)
+  have hcard : (mdata.tr129LostLines h layer A a).card +
+      (mdata.tr129SingleLines h layer (insert a A)).card =
+      (mdata.tr129SingleLines h layer A).card :=
+    Finset.card_sdiff_add_card_eq_card hsub
+  omega
+
+/-- **The printed add-back argument, with the count this model supplies.**
+A particle line of `r(M_l')` that stops being single when the atom `a` is
+added either runs through `a` itself or meets a component of `A` containing a
+bond neighbour of `a`, and two distinct such lines meet distinct components.
+
+The first alternative is bounded by `RawIncidence.card_linesAtAtom`, the
+second by `RawIncidence.tr129card_bondNeighboursIn_le`.  The printed sentence
+"the other particle lines are unaffected, as they cannot intersect the
+relevant components by the single assumption", page 138, is
+`tr129exists_atomOnLine_same_of_singleLines` together with
+`tr129not_same_of_singleLines`; the printed count "merge at most two
+components" is replaced here by the bond-neighbour count, for the reason
+recorded in Gap 4 of the module docstring. -/
+theorem tr129card_lostLines_le (mdata : MoleculeData) (h : mdata.WellFormed)
+    (layer : AtomLayer mdata.layers.bounds)
+    (A : Finset mdata.incidence.Atom) (a : mdata.incidence.Atom) :
+    (mdata.tr129LostLines h layer A a).card ≤
+      (mdata.incidence.linesAtAtom a).card +
+        (mdata.incidence.tr129BondNeighboursIn A a).card := by
+  classical
+  have hwit : ∀ p ∈ mdata.tr129LostLines h layer A a \
+      mdata.incidence.linesAtAtom a,
+      ∃ w : mdata.incidence.Atom, ∃ hw : w ∈ A,
+        mdata.incidence.BondAdjacent a w ∧
+          ∃ x : mdata.incidence.AtomIn A,
+            mdata.incidence.AtomOnLine x.1 p ∧
+              mdata.incidence.SameBondComponentWithin A x ⟨w, hw⟩ := by
+    intro p hp
+    rw [Finset.mem_sdiff] at hp
+    obtain ⟨hpL, hpK⟩ := hp
+    rw [mdata.tr129mem_lostLines] at hpL
+    obtain ⟨x, honline, hconn⟩ :=
+      mdata.tr129exists_atomOnLine_same_of_singleLines h layer A a hpL.1
+        hpL.2
+    have hxne : x.1 ≠ a := by
+      intro hxa
+      refine hpK ?_
+      rw [mdata.incidence.mem_linesAtAtom, ← hxa]
+      exact honline
+    have hxA : x.1 ∈ A := (Finset.mem_insert.mp x.2).resolve_left hxne
+    obtain ⟨w, hw, hadj, hsame⟩ :=
+      mdata.incidence.tr129exists_bondNeighbour_of_same_insert hxne hxA hconn
+    exact ⟨w, hw, hadj, ⟨x.1, hxA⟩, honline, hsame⟩
+  have hinj : (mdata.tr129LostLines h layer A a \
+      mdata.incidence.linesAtAtom a).card ≤
+      (mdata.incidence.tr129BondNeighboursIn A a).card := by
+    refine Finset.card_le_card_of_injOn
+      (fun p => if hp : ∃ w : mdata.incidence.Atom, ∃ hw : w ∈ A,
+            mdata.incidence.BondAdjacent a w ∧
+              ∃ x : mdata.incidence.AtomIn A,
+                mdata.incidence.AtomOnLine x.1 p ∧
+                  mdata.incidence.SameBondComponentWithin A x ⟨w, hw⟩
+        then hp.choose else a) ?_ ?_
+    · intro p hp
+      have hex := hwit p hp
+      dsimp only
+      rw [dif_pos hex]
+      refine Finset.mem_coe.mpr ?_
+      rw [mdata.incidence.tr129mem_bondNeighboursIn]
+      obtain ⟨hw, hadj, _⟩ := hex.choose_spec
+      exact ⟨hw, hadj⟩
+    · intro p hp q hq hpq
+      have hexp := hwit p (Finset.mem_coe.mp hp)
+      have hexq := hwit q (Finset.mem_coe.mp hq)
+      dsimp only at hpq
+      rw [dif_pos hexp, dif_pos hexq] at hpq
+      obtain ⟨hwp, _, xp, hxp, hsp⟩ := hexp.choose_spec
+      obtain ⟨hwq, _, xq, hxq, hsq⟩ := hexq.choose_spec
+      have heq : (⟨hexq.choose, hwq⟩ : mdata.incidence.AtomIn A) =
+          ⟨hexp.choose, hwp⟩ := Subtype.ext hpq.symm
+      rw [heq] at hsq
+      have hsame : mdata.incidence.SameBondComponentWithin A xp xq :=
+        Relation.EqvGen.trans _ _ _ hsp (Relation.EqvGen.symm _ _ hsq)
+      by_contra hne
+      have hpmem := (mdata.tr129mem_lostLines h layer A a p).mp
+        (Finset.mem_sdiff.mp (Finset.mem_coe.mp hp)).1
+      have hqmem := (mdata.tr129mem_lostLines h layer A a q).mp
+        (Finset.mem_sdiff.mp (Finset.mem_coe.mp hq)).1
+      exact mdata.tr129not_same_of_singleLines h layer A
+        (fun hqp => hne hqp.symm) hpmem.1 hqmem.1 hxp hxq hsame
+  have hcover : mdata.tr129LostLines h layer A a ⊆
+      mdata.incidence.linesAtAtom a ∪
+        (mdata.tr129LostLines h layer A a \
+          mdata.incidence.linesAtAtom a) := by
+    intro p hp
+    by_cases hpk : p ∈ mdata.incidence.linesAtAtom a
+    · exact Finset.mem_union_left _ hpk
+    · exact Finset.mem_union_right _ (Finset.mem_sdiff.mpr ⟨hp, hpk⟩)
+  have hunion := Finset.card_union_le (mdata.incidence.linesAtAtom a)
+    (mdata.tr129LostLines h layer A a \ mdata.incidence.linesAtAtom a)
+  have hle := Finset.card_le_card hcover
+  omega
+
+/-- **Adding back one O-atom reduces by at most six the number of single
+particle lines.**
+
+This is the printed step of page 138 with its constant `2` replaced by the
+constant this development can prove: `2` for the particle lines through the
+atom added back and `4` for its bond neighbours.  See Gap 4 of the module
+docstring for why the printed `2` is not available here. -/
+theorem tr129card_singleLines_le_insert (mdata : MoleculeData)
+    (h : mdata.WellFormed) (layer : AtomLayer mdata.layers.bounds)
+    (A : Finset mdata.incidence.Atom) (a : mdata.incidence.Atom) :
+    (mdata.tr129SingleLines h layer A).card ≤
+      (mdata.tr129SingleLines h layer (insert a A)).card + 6 := by
+  have hlost := mdata.tr129card_singleLines_le_lost h layer A a
+  have hbound := mdata.tr129card_lostLines_le h layer A a
+  have hlines : (mdata.incidence.linesAtAtom a).card = 2 :=
+    mdata.incidence.card_linesAtAtom h.linePathWellFormed
+      h.atomsHaveTwoTopPorts h.atomsHaveTwoBottomPorts a
+  have hnb : (mdata.incidence.tr129BondNeighboursIn A a).card ≤ 4 :=
+    mdata.incidence.tr129card_bondNeighboursIn_le h.bondOrientation
+      h.atomsHaveTwoTopPorts h.atomsHaveTwoBottomPorts A a
+  omega
+
+/-- **The add-back step of Proposition 12.9(8) is a THEOREM here for the
+constant `6`.**  The identity `A ∪ insert a S = insert a (A ∪ S)` is
+`Finset.union_insert`, and the step itself is
+`tr129card_singleLines_le_insert`. -/
+theorem tr129addBackBound_six (mdata : MoleculeData) (h : mdata.WellFormed)
+    (layer : AtomLayer mdata.layers.bounds)
+    (A deleted : Finset mdata.incidence.Atom) :
+    mdata.tr129AddBackBound h layer A deleted 6 := by
+  intro S _ a _
+  rw [Finset.union_insert]
+  exact mdata.tr129card_singleLines_le_insert h layer (A ∪ S) a
+
+/-- Adding back any subset of the deleted O-atoms, `bound` single particle
+lines at a time: the iteration of `tr129AddBackBound`. -/
 theorem tr129card_singleLines_le_add_back (mdata : MoleculeData)
     (h : mdata.WellFormed) (layer : AtomLayer mdata.layers.bounds)
-    (A deleted : Finset mdata.incidence.Atom)
-    (hstep : mdata.tr129AddBackBound h layer A deleted)
+    (A deleted : Finset mdata.incidence.Atom) {bound : ℕ}
+    (hstep : mdata.tr129AddBackBound h layer A deleted bound)
     (T : Finset mdata.incidence.Atom) (hsub : T ⊆ deleted) :
     (mdata.tr129SingleLines h layer A).card ≤
-      (mdata.tr129SingleLines h layer (A ∪ T)).card + 2 * T.card := by
+      (mdata.tr129SingleLines h layer (A ∪ T)).card +
+        bound * T.card := by
   classical
   induction T using Finset.induction_on with
   | empty => simp
@@ -1484,6 +1856,7 @@ theorem tr129card_singleLines_le_add_back (mdata : MoleculeData)
       have hone := hstep T hsubT a hmem
       have hcard : (insert a T).card = T.card + 1 :=
         Finset.card_insert_of_notMem hnotmem
+      rw [hcard, Nat.mul_add, Nat.mul_one]
       omega
 
 /-- **Proposition 12.9(8)**, printed page 138, verbatim:
@@ -1503,28 +1876,29 @@ The printed proof, page 138, verbatim:
 > particle lines is at most `2R`, as desired."
 
 The count is over the finite set `tr129SingleLines`.  `hfull` is the vanishing
-of that set once every deleted O-atom is back, `hstep` is the printed
-add-back bound, and `hdeleted` is "we have deleted at most `R` O-atoms in
-`M_[1:l']`".  The whole content of the printed proof is `hstep`, which is
-assumed; what this theorem adds is the iteration and the arithmetic.
+of that set once every deleted O-atom is back, `hstep` is the add-back bound
+carrying its constant, and `hdeleted` is "we have deleted at most `R` O-atoms
+in `M_[1:l']`".  What this theorem adds to `hstep` is the iteration and the
+arithmetic; `hstep` itself is proved, for the constant `6`, in
+`tr129addBackBound_six`.
 
 `A` and `deleted` are not required to be disjoint, so under a degenerate
 instantiation with `deleted` inside `A` the hypothesis `hfull` already is the
-conclusion.  The instantiation used below, `tr129ClauseEightRefined`, is not
-degenerate: `RawIncidence.tr129disjoint_atomsThinIio_deleted` shows that its
-`A = M~_<(l'+1,0)` avoids the deleted atoms, and
-`RawIncidence.tr129card_atomsThinIio_union_deleted` turns that into the
-statement that every atom added back is a new atom. -/
+conclusion.  That reading is excluded in `tr129ClauseEightRefined` below, for
+a different reason: `hfull` is not assumed there but derived from Proposition
+10.4(9).  See Gap 5 of the module docstring. -/
 theorem tr129ClauseEight (mdata : MoleculeData) (h : mdata.WellFormed)
     (layer : AtomLayer mdata.layers.bounds)
-    (A deleted : Finset mdata.incidence.Atom)
-    (hstep : mdata.tr129AddBackBound h layer A deleted)
+    (A deleted : Finset mdata.incidence.Atom) {bound : ℕ}
+    (hstep : mdata.tr129AddBackBound h layer A deleted bound)
     (hfull : mdata.tr129SingleLines h layer (A ∪ deleted) = ∅)
     {total : ℕ} (hdeleted : deleted.card ≤ total) :
-    (mdata.tr129SingleLines h layer A).card ≤ 2 * total := by
+    (mdata.tr129SingleLines h layer A).card ≤ bound * total := by
   have hbound := mdata.tr129card_singleLines_le_add_back h layer A deleted
     hstep deleted (Finset.Subset.refl deleted)
   rw [hfull, Finset.card_empty] at hbound
+  have hmul : bound * deleted.card ≤ bound * total :=
+    Nat.mul_le_mul (le_refl bound) hdeleted
   omega
 
 /-- **Proposition 12.9(8)** for the atom set the paper names, namely
@@ -1532,7 +1906,8 @@ theorem tr129ClauseEight (mdata : MoleculeData) (h : mdata.WellFormed)
 
 The thin layer `xi` is `(l'+1, 0)`: `hindex` is its index `0` and `hlayer` is
 its first component `l'+1`.  `hnine` is Proposition 10.4(9), `hstep` is the
-printed add-back bound, and `hdeleted` bounds by `R` the number of O-atoms
+add-back bound with its constant, proved for the constant `6` in
+`tr129addBackBound_six`, and `hdeleted` bounds by `R` the number of O-atoms
 deleted from `M_[1:l']`.
 
 The printed restriction "For each `l' < l`" is enforced, silently:
@@ -1540,19 +1915,21 @@ The printed restriction "For each `l' < l`" is enforced, silently:
 `AtomLayer bounds` is `Finset.Icc bounds.ellLo bounds.ellHi`, so
 `layer.1 < bounds.ellHi`.
 
-The instantiation is not degenerate:
-`RawIncidence.tr129card_atomsThinIio_union_deleted` records that every atom
-added back to `A = M~_<(l'+1,0)` is a new atom. -/
+The instantiation is not degenerate: `hfull` is not assumed here but derived
+from `hnine`, that is from Proposition 10.4(9).  See Gap 5 of the module
+docstring. -/
 theorem tr129ClauseEightRefined (mdata : MoleculeData) (h : mdata.WellFormed)
     (R : mdata.layers.Refinement) (layer : AtomLayer mdata.layers.bounds)
     (xi : ThinLayer mdata.layers.bounds) (hindex : xi.index = 0)
     (hlayer : xi.layer.1 = layer.1 + 1)
-    (hnine : mdata.tr129Prop104Nine h layer)
+    (hnine : mdata.tr129Prop104Nine h layer) {bound : ℕ}
     (hstep : mdata.tr129AddBackBound h layer (R.atomsThinIio xi)
-      (R.deleted ∩ mdata.layers.atomsIio xi.layer.1))
+      (R.deleted ∩ mdata.layers.atomsIio xi.layer.1) bound)
     {total : ℕ}
-    (hdeleted : (R.deleted ∩ mdata.layers.atomsIio xi.layer.1).card ≤ total) :
-    (mdata.tr129SingleLines h layer (R.atomsThinIio xi)).card ≤ 2 * total := by
+    (hdeleted :
+      (R.deleted ∩ mdata.layers.atomsIio xi.layer.1).card ≤ total) :
+    (mdata.tr129SingleLines h layer (R.atomsThinIio xi)).card ≤
+      bound * total := by
   refine mdata.tr129ClauseEight h layer (R.atomsThinIio xi)
     (R.deleted ∩ mdata.layers.atomsIio xi.layer.1) hstep ?_ hdeleted
   rw [mdata.incidence.tr129atomsThinIio_union_deleted R hindex, hlayer]
@@ -1565,20 +1942,22 @@ paper's own quantity `R = sum over l' of R_l'`, which is
 `hdeleted` is Proposition 12.9(1) for every layer at once, and the passage
 from the per-layer counts to the count of O-atoms deleted from `M_[1:l']` is
 `RawIncidence.tr129deleted_card_le_sum`.  Everything else is as in
-`tr129ClauseEightRefined`, in particular the assumed printed step
-`tr129AddBackBound`, which carries the content of the printed proof. -/
+`tr129ClauseEightRefined`.  With `bound = 6` supplied by
+`tr129addBackBound_six` this is `tr129ClauseEightRho_six`, the form in which
+clause (8) is actually established here. -/
 theorem tr129ClauseEightRho (mdata : MoleculeData) (h : mdata.WellFormed)
     (R : mdata.layers.Refinement) (layer : AtomLayer mdata.layers.bounds)
     (xi : ThinLayer mdata.layers.bounds) (hindex : xi.index = 0)
     (hlayer : xi.layer.1 = layer.1 + 1)
-    (hnine : mdata.tr129Prop104Nine h layer)
+    (hnine : mdata.tr129Prop104Nine h layer) {bound : ℕ}
     (hstep : mdata.tr129AddBackBound h layer (R.atomsThinIio xi)
-      (R.deleted ∩ mdata.layers.atomsIio xi.layer.1))
+      (R.deleted ∩ mdata.layers.atomsIio xi.layer.1) bound)
     (hdeleted : ∀ l : AtomLayer mdata.layers.bounds,
       (R.deleted ∩ mdata.layers.atomsAt l).card ≤
         mdata.incidence.tr129layerRho h.bondOrientation mdata.layers l) :
     (mdata.tr129SingleLines h layer (R.atomsThinIio xi)).card ≤
-      2 * mdata.incidence.tr129totalRho h.bondOrientation mdata.layers := by
+      bound *
+        mdata.incidence.tr129totalRho h.bondOrientation mdata.layers := by
   refine mdata.tr129ClauseEightRefined h R layer xi hindex hlayer hnine
     hstep ?_
   refine le_trans
@@ -1593,17 +1972,17 @@ theorem tr129ClauseEightRho (mdata : MoleculeData) (h : mdata.WellFormed)
   exact hunion
 
 /-- **Proposition 12.9(8) for the refinement that `Definition128.lean`
-builds**, with the printed bound `2R`.  Proposition 12.9(1) is discharged for
+builds**, with the bound `bound * R`.  Proposition 12.9(1) is discharged for
 every layer by `RawIncidence.tr129deleted_card_le_layerRho_def128_all`, so
-the only remaining inputs are Proposition 10.4(9) and the assumed printed
-step `tr129AddBackBound`.
+the remaining inputs are Proposition 10.4(9) and the add-back bound `hstep`,
+which `tr129addBackBound_six` proves for the constant `6`; that instance is
+`tr129ClauseEightRho_def128_six`.
 
 Exactly one original layer, `refined`, has been refined here, while the
 printed clause (8) refines any set of layers; see Gap 8 of the module
 docstring. -/
 theorem tr129ClauseEightRho_def128 (mdata : MoleculeData)
     (h : mdata.WellFormed)
-    {hcycle : mdata.incidence.lemma127HasLowestCycleAtom h.bondOrientation}
     {gamma : ℕ} {refined : AtomLayer mdata.layers.bounds}
     {T : Finset mdata.incidence.Atom}
     {hrank : ∀ x ∈ T, mdata.incidence.IsCyclic h.bondOrientation
@@ -1615,21 +1994,77 @@ theorem tr129ClauseEightRho_def128 (mdata : MoleculeData)
     (layer : AtomLayer mdata.layers.bounds)
     (xi : ThinLayer mdata.layers.bounds) (hindex : xi.index = 0)
     (hlayer : xi.layer.1 = layer.1 + 1)
-    (hnine : mdata.tr129Prop104Nine h layer)
+    (hnine : mdata.tr129Prop104Nine h layer) {bound : ℕ}
     (hstep : mdata.tr129AddBackBound h layer
-      ((mdata.layers.def128Refinement h.bondOrientation hcycle gamma refined
-        hrank).atomsThinIio xi)
-      ((mdata.layers.def128Refinement h.bondOrientation hcycle gamma refined
-        hrank).deleted ∩ mdata.layers.atomsIio xi.layer.1)) :
+      ((mdata.layers.def128Refinement h.bondOrientation h.parentAcyclic
+        gamma refined hrank).atomsThinIio xi)
+      ((mdata.layers.def128Refinement h.bondOrientation h.parentAcyclic
+        gamma refined hrank).deleted ∩
+        mdata.layers.atomsIio xi.layer.1) bound) :
     (mdata.tr129SingleLines h layer
-        ((mdata.layers.def128Refinement h.bondOrientation hcycle gamma
+        ((mdata.layers.def128Refinement h.bondOrientation h.parentAcyclic gamma
           refined hrank).atomsThinIio xi)).card ≤
-      2 * mdata.incidence.tr129totalRho h.bondOrientation mdata.layers :=
+      bound *
+        mdata.incidence.tr129totalRho h.bondOrientation mdata.layers :=
   mdata.tr129ClauseEightRho h
-    (mdata.layers.def128Refinement h.bondOrientation hcycle gamma refined
-      hrank)
+    (mdata.layers.def128Refinement h.bondOrientation h.parentAcyclic gamma
+      refined hrank)
     layer xi hindex hlayer hnine hstep
     (mdata.incidence.tr129deleted_card_le_layerRho_def128_all hreach)
+
+/-- **Proposition 12.9(8) with the add-back step discharged**, for an
+arbitrary refinement, with the bound `6R` in place of the printed `2R`.
+
+Nothing about the add-back step is assumed: `tr129addBackBound_six` proves it.
+The remaining inputs are Proposition 10.4(9) and Proposition 12.9(1) for every
+layer.  The constant is `6` and not the printed `2` for the structural reason
+recorded in Gap 4 of the module docstring. -/
+theorem tr129ClauseEightRho_six (mdata : MoleculeData) (h : mdata.WellFormed)
+    (R : mdata.layers.Refinement) (layer : AtomLayer mdata.layers.bounds)
+    (xi : ThinLayer mdata.layers.bounds) (hindex : xi.index = 0)
+    (hlayer : xi.layer.1 = layer.1 + 1)
+    (hnine : mdata.tr129Prop104Nine h layer)
+    (hdeleted : ∀ l : AtomLayer mdata.layers.bounds,
+      (R.deleted ∩ mdata.layers.atomsAt l).card ≤
+        mdata.incidence.tr129layerRho h.bondOrientation mdata.layers l) :
+    (mdata.tr129SingleLines h layer (R.atomsThinIio xi)).card ≤
+      6 * mdata.incidence.tr129totalRho h.bondOrientation mdata.layers :=
+  mdata.tr129ClauseEightRho h R layer xi hindex hlayer hnine
+    (mdata.tr129addBackBound_six h layer _ _) hdeleted
+
+/-- **Proposition 12.9(8) for the refinement that `Definition128.lean`
+builds, with nothing left assumed but Proposition 10.4(9)**, and with the
+bound `6R` in place of the printed `2R`.
+
+Proposition 12.9(1) is discharged for every layer by
+`RawIncidence.tr129deleted_card_le_layerRho_def128_all` and the add-back step
+by `tr129addBackBound_six`, so the only printed input that remains an
+assumption is Proposition 10.4(9).  Of the three arguments of
+`LayerData.def128Refinement`, `hrank` and `hreach` are carried as hypotheses
+here, while the acyclicity of Definition 3.1(5b) is read off `h`; see Gap 10
+of the module docstring.  Exactly one original
+layer, `refined`, has been refined, while the printed clause (8) refines any
+set of layers; see Gap 8. -/
+theorem tr129ClauseEightRho_def128_six (mdata : MoleculeData)
+    (h : mdata.WellFormed)
+    {gamma : ℕ} {refined : AtomLayer mdata.layers.bounds}
+    {T : Finset mdata.incidence.Atom}
+    {hrank : ∀ x ∈ T, mdata.incidence.IsCyclic h.bondOrientation
+        (mdata.incidence.def128CompOf T x) →
+      mdata.incidence.recollisionNumber h.bondOrientation
+        (mdata.incidence.def128CompOf T x) ≤ (gamma : ℤ)}
+    (hreach : mdata.incidence.def128Reaches h.bondOrientation
+      (mdata.layers.atomsAt refined) T)
+    (layer : AtomLayer mdata.layers.bounds)
+    (xi : ThinLayer mdata.layers.bounds) (hindex : xi.index = 0)
+    (hlayer : xi.layer.1 = layer.1 + 1)
+    (hnine : mdata.tr129Prop104Nine h layer) :
+    (mdata.tr129SingleLines h layer
+        ((mdata.layers.def128Refinement h.bondOrientation h.parentAcyclic gamma
+          refined hrank).atomsThinIio xi)).card ≤
+      6 * mdata.incidence.tr129totalRho h.bondOrientation mdata.layers :=
+  mdata.tr129ClauseEightRho_def128 h hreach layer xi hindex hlayer hnine
+    (mdata.tr129addBackBound_six h layer _ _)
 
 end MoleculeData
 
