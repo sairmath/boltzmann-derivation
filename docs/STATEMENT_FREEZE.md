@@ -23221,6 +23221,57 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 306: marked-family descent and union deleted-edge statement freeze (2026-09-14)
+
+Base commit:
+`f1a104c282ed9dc34e5a3d7c30a378d1b572ea74`. Locked paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen sources:
+
+- `Definition514MarkedComponentFamilyRelabeling.lean`: 1,364 lines,
+  65,734 bytes, SHA256
+  `ec7b63906ac05473af2cf59481f4ff9662ebaa2e2bcb387e0247c14932d6ef42`;
+- `Definition57DisjointUnionDeletedEdge.lean`: 1,702 lines, 82,556 bytes,
+  SHA256
+  `6f43c02b928c673864529a5833b767bbd5863260b6d2fbcef39541bd2909ddfa`.
+
+The sorted two-source checksum-manifest SHA256 is
+`dcaf8b8d1b93dcf6a63afb0b55f2a61d9f0ed3ec15fb992575032d710cf55633`.
+The ctor/projection-inclusive public census is exactly 101 and 69 names,
+respectively, for 170 registrations in each public registry.
+
+The marked-family freeze transports literal root and component indices,
+dependent label carriers, the ambient decomposition equivalence and every
+allocation block through one marked isomorphism. Its allocation order is the
+transported source order. The forward-family quotient contains only images of
+ambient marked classes, and the fixed-codomain RHS structure includes an
+explicit witness that all four projections arise from the same ambient
+class. Arbitrary unrelated retained/single/allocation values cannot inhabit
+that structure.
+
+The disjoint-union freeze preserves ordered ov-segment lists and builds exact
+coproduct equivalences for maximal segments and C-skeleton edges. It restricts
+these by representative-level cluster ownership to deleted-edge carriers,
+preserves line and C-atom endpoint incidence, and maps each component source
+edge to the actual complete-deletion target edge.
+
+This freeze has no independent component-product RHS carrier, inverse
+assembly, Penrose raw-weight product, equation (5.61), full paper (5.69),
+Proposition 5.16 or complete terminal-component reconstruction equivalence.
+The production closure has no Scratch import. Strict trust-zero compilation,
+independent source review and all 170 public axiom checks pass with only
+`propext`, `Classical.choice` and `Quot.sound`. The unrelated
+`docs/PARALLEL_WORK_SPLIT.md` edit is excluded.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,142 jobs, checked 1,486
+umbrella modules and 3,078 internal edges, trust-scanned 1,487 Lean files,
+audited 10,354 public declarations using only `propext`, `Classical.choice`
+and `Quot.sound`, and checked 12,507 blueprint declarations. Its 645-line,
+57,295-byte log has SHA256
+`5b69a7e919f8a6361343cacc6d46488326e479ff1a52644d39a34445de9bbbe8`.
+
 ## CYCLE 305: disjoint-union deletion and canonical factorization statement freeze (2026-09-14)
 
 Base commit:

@@ -7,36 +7,36 @@ audit trail.
 
 ## Current operational frontier (2026-09-14)
 
-C305 is the current production candidate, based on verified C304 commit
-`1a18b0837c2ffc027efd1c4acaf07ddd4e2e1793`. It promotes the exact
-disjoint-union deleted-cluster and O-deletion developments and instantiates
-the C301 class-series algebra on C304's actual Definition-5.14 component
-classes.
+C306 is the current production candidate, based on verified C305 commit
+`f1a104c282ed9dc34e5a3d7c30a378d1b572ea74`. It closes two representation
+seams left explicit by C305: covariance and quotient descent of the complete
+canonical Definition-5.14 forward family, and exact deleted-edge plus ordered
+maximal-ov-segment transport for a Definition-5.7 disjoint union.
 
-For a genuine one-layer disjoint union, deleted clusters, C-atoms, component
-lines, labels and atom-on-line incidence are transported through explicit
-left/right injections and an actual quotient coproduct equivalence. A
-one-step O-deletion is transported through the full literal union carrier;
-the right-hand case uses an explicit summand-swap isomorphism, and the two
-complete deletion sequences are concatenated into an ambient
-`AllODeletedCMolecule`. This closes the union `globalDeletion` field, but not
-the cluster-owned deleted-edge, ordered maximal-ov-segment or reconstruction
-coherence fields. C619 owns that remaining structural layer.
+The marked-family module transports the retained roots, discarded-root
+labels, dependent component labels, ambient decomposition square and literal
+allocation blocks through one marked molecule isomorphism. Ordered allocation
+uses the transported source order and never claims equality with the target's
+independently generated `Finset.toList` order. The forward family descends to
+the ambient marked quotient. Its fixed-codomain RHS record now carries a
+coherence witness: every inhabitant's four fields come from one and the same
+ambient class, so unrelated quotient values cannot be spliced together.
 
-The class-series module keeps the paper's two root counts distinct. Its
-canonical nonroot label pool is `(Q.card,Q.card+n]`, following all ambient
-roots, while C301's residual parameter remains the retained count `|H_ell|`.
-The literal ambient allocation term and the C301 canonical fiber term are
-proved pointwise equal only after each is independently reduced to the same
-component product. Finiteness of the exact Definition-5.11 quotients then
-discharges the purely discrete summability hypotheses and yields the abstract
-raw-term factorization pattern of (5.67)--(5.69).
+The disjoint-union edge module preserves the literal ordered segment lists,
+constructs `MaximalOvSegment` and `CSkeletonEdge` coproduct equivalences, and
+restricts them to cluster-owned deleted edges using representative-level
+ownership proofs. It also aligns each component deleted edge with the actual
+terminal target of any complete union deletion and proves the source-edge map
+formula. This closes the edge-level fields, not the full terminal-carrier
+presentation.
 
-Do not report equation (5.61), the paper's full (5.69), Proposition 5.16 or
-Theorem 1 as closed. The current theorem neither supplies the ambient marked
-class inverse nor identifies its abstract raw terms with the paper's Penrose
-integrals. C618 owns marked-family covariance and quotient descent; C619 owns
-deleted-edge/oriented-segment coherence. Preserve the external
+Still missing are the inverse assembly from independently chosen RHS
+components, the raw Penrose weight product and equation-(5.61) reindexing. On
+the Definition-5.7 side, the standalone reconstructed component must still be
+identified with the recursively selected terminal component on raw atoms,
+edges, ports, lines, ends and links with all commuting laws; unconditional
+normal form currently covers only C-atoms and C-skeleton edges. Do not claim
+the full paper (5.69), Proposition 5.16 or Theorem 1. Preserve the external
 `docs/PARALLEL_WORK_SPLIT.md` edit and the owner-controlled
 `Boltzmann/Molecule/Cutting/SegmentCount.lean`; do not push without explicit
 authorization.
@@ -14324,6 +14324,58 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 306: marked-family descent and union deleted-edge handoff (2026-09-14)
+
+Start from verified C305 commit
+`f1a104c282ed9dc34e5a3d7c30a378d1b572ea74`; locked-paper SHA256 is
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Production adds `Definition514MarkedComponentFamilyRelabeling` and
+`Definition57DisjointUnionDeletedEdge`.
+
+The first module proves exact covariance of every carrier in the canonical
+forward Definition-5.14 package: literal root sets, the discarded-root index,
+dependent component nonroot labels, the ambient decomposition equivalence,
+the common ambient label permutation, component blocks, and the recursive
+ordered allocation. It then descends the retained class, discarded T-family
+and full forward-family quotient. The `Definition514CanonicalForwardRHSClassData`
+structure has an explicit same-ambient-class coherence witness; this was
+added during independent production review to rule out arbitrary four-field
+splicing.
+
+This quotient is exactly the image of ambient marked representatives, not
+the sigma/product carrier of arbitrary independent components. It therefore
+does not supply an inverse assembly, weight factorization or equation (5.61).
+Transported source allocation order remains explicit and is not identified
+with target `Finset.toList` order.
+
+The second module maps ordered ov-segment lists without reversing them,
+builds the maximal-segment and C-skeleton-edge coproduct equivalences, proves
+cluster ownership representative by representative, and restricts to exact
+cluster deleted-edge equivalences. Edge-on-line and side-resolved C-atom
+incidence commute. Composition with an arbitrary complete union deletion
+gives the concrete source-deleted-edge to terminal-target equivalence and its
+literal source representative formula.
+
+The remaining Definition-5.7 obstruction is a full terminal-component
+presentation on all raw incidence carriers and commuting laws. The existing
+normal form does not provide that unconditionally, so no complete
+reconstruction family or Penrose operator multiplicativity is claimed.
+
+The batch has 3,066 lines, 148,290 bytes and exactly 170 newly registered
+public declarations (`101 + 69`). The sorted two-source checksum-manifest
+SHA256 is
+`dcaf8b8d1b93dcf6a63afb0b55f2a61d9f0ed3ec15fb992575032d710cf55633`.
+Targeted strict builds, 170/170 public axiom checks and independent paper/API
+reviews pass. Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`. Do not push.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,142 jobs, checked 1,486
+umbrella modules and 3,078 internal edges, trust-scanned 1,487 Lean files,
+audited 10,354 public declarations using only `propext`, `Classical.choice`
+and `Quot.sound`, and checked 12,507 blueprint declarations. Its 645-line,
+57,295-byte log has SHA256
+`5b69a7e919f8a6361343cacc6d46488326e479ff1a52644d39a34445de9bbbe8`.
 
 ## CYCLE 305: disjoint-union deletion and class-factorization handoff (2026-09-14)
 

@@ -19461,6 +19461,36 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 306: marked-family descent and union deleted-edge source map (2026-09-14)
+
+Locked source: Definition 3.3, Definition 5.7(2b)--(2c), Definition 5.14,
+Remark 5.17 and equations (5.61)--(5.69) on printed pages 27 and 40--54 of
+the v3 paper. The implementation base is verified C305 at
+`f1a104c282ed9dc34e5a3d7c30a378d1b572ea74`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Marked component carrier covariance | `Definition514MarkedExactFAtRootIso.actualComponentNonrootLabelFamilyEquiv`, `Definition514MarkedExactFAtRootIso.ambientNonrootLabelEquiv_componentDecomposition`, `Definition514MarkedExactFAtRootIso.actualComponentNonrootLabelSet_image` | Root, component and dependent nonroot-label carriers are transported through the same marked molecule isomorphism and ambient Nat permutation. Literal decoder and block maps commute; cardinality alone is never used. |
+| Ordered allocation transport | `Definition514MarkedExactFAtRootIso.transportedCanonicalOrderedNonrootLabelAllocation`, `Definition514MarkedExactFAtRootIso.transportedCanonicalOrderedNonrootLabelAllocation_blocks_indexList` | The recursive allocation uses the transported source index order and has exactly the transported target blocks. It does not identify that order with the target representative's independently generated `Finset.toList`. |
+| Forward-family quotient descent | `Definition514MarkedExactFAtRootIso.definition514CanonicalForwardComponentFamilyClassOfMarkedClass`, `Definition514MarkedExactFAtRootIso.definition514CanonicalForwardRHSClassData`, `Definition514MarkedExactFAtRootIso.Definition514CanonicalForwardRHSClassData.coherent` | Retained and single classes plus the literal allocation descend from the ambient marked quotient. Every RHS record is witnessed to come from one ambient class. This is the forward image, not the independent product carrier or inverse required by (5.61). |
+| Ordered maximal-segment coproduct | `RawIncidence.disjointUnionMaximalOrientedOvSegmentEquiv`, `RawIncidence.disjointUnionMaximalOrientedOvSegmentInl_edges`, `RawIncidence.disjointUnionCSkeletonEdgeEquiv` | Left and right segment lists retain order, chain and nodup. Maximal segments and C-skeleton edges form explicit coproduct equivalences with forward and inverse formulas. |
+| Cluster-owned deleted edges and terminal target | `definition57OneLayerDisjointUnionClusterDeletedEdgeEquiv_inl`, `definition57OneLayerDisjointUnionReconstruction_deletedEdgeOnLine_inr_iff`, `definition57OneLayerDisjointUnionClusterSourceDeletedEdgeTargetEquiv_inl_map_source`, `definition57OneLayerDisjointUnionCanonicalSourceDeletedEdgeTargetEquiv_inr` | Representative-level ownership restricts the segment equivalence to exact-cluster deleted edges; line and C-atom incidence commute. Complete deletion maps each source representative to the actual terminal edge. Full terminal molecule-data coherence remains open. |
+
+The two production sources contain 3,066 lines, 148,290 bytes and 170 exact
+new public declarations. No declaration is mapped as completed equation
+(5.61), full paper (5.69), Proposition 5.16 or the Definition-5.7 Penrose
+operator product. Remaining arrows are the independent RHS carrier and
+inverse assembly, actual raw-weight factorization, and a complete terminal
+component equivalence on all incidence carriers and laws.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,142 jobs, checked 1,486
+umbrella modules and 3,078 internal edges, trust-scanned 1,487 Lean files,
+audited 10,354 public declarations using only `propext`, `Classical.choice`
+and `Quot.sound`, and checked 12,507 blueprint declarations. Its 645-line,
+57,295-byte log has SHA256
+`5b69a7e919f8a6361343cacc6d46488326e479ff1a52644d39a34445de9bbbe8`.
+
 ## CYCLE 305: disjoint-union deletion and canonical factorization source map (2026-09-14)
 
 Locked source: Definition 5.7, Definition 5.14 and equations (5.64)--(5.69)

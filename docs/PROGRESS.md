@@ -37122,6 +37122,81 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 306: marked-family descent and disjoint-union deleted edges (2026-09-14)
+
+Base: verified C305 at
+`f1a104c282ed9dc34e5a3d7c30a378d1b572ea74`. The locked v3 paper remains
+SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 3.3, Definition 5.7(2b)--(2c), Definition 5.14, Remark 5.17 and
+equations (5.61)--(5.69) on printed pages 27 and 40--54 were independently
+reviewed for this promotion.
+
+`Definition514MarkedComponentFamilyRelabeling.lean` proves covariance of the
+complete canonical forward component package under an arbitrary marked
+Definition-3.3 isomorphism. Explicit equivalences transport retained and
+discarded root-label carriers, the `Option` component index, every component
+nonroot-label fiber and their dependent sum. The same ambient Nat permutation
+maps the full nonroot set and every literal component block. The recursive
+ordered allocation is transported using the source order; no theorem equates
+that order with the target representative's independent `Finset.toList`.
+
+The module also introduces an arbitrary-root marked exact-F quotient,
+descends the retained marked class and root-indexed single T-class family,
+and proves both endpoints satisfy the normalized retained eligibility
+predicate. The complete displayed forward family then descends through the
+ambient marked quotient. During independent review, the initial four-field
+RHS summary was found to permit incoherent arbitrary combinations. Production
+repairs this at the type level with an existential same-ambient-class
+coherence field. Thus every inhabitant is a genuine forward image, while the
+carrier remains intentionally smaller than a product of independently chosen
+components.
+
+`Definition57DisjointUnionDeletedEdge.lean` transports literal ordered
+ov-segment lists into each summand without changing their order and proves
+the chain and nodup certificates. It constructs exact coproduct equivalences
+for maximal ov-segments and C-skeleton edges, including forward, inverse and
+oriented-list formulas. Representative-level cluster ownership excludes the
+wrong summand and restricts these maps to genuine
+`Definition57ExactClusterDeletedEdge` equivalences. Deleted-edge-on-line and
+side-resolved or unoriented C-atom endpoint relations commute in both
+summands.
+
+Finally, each component deleted edge is aligned with the actual target edge
+of an arbitrary complete deletion of the union. The map formula identifies
+that terminal edge with the chosen source maximal-segment representative
+after literal summand injection and the full deletion-chain edge map; the
+canonical instance uses C305's combined left-then-right deletion. No
+cardinality equality substitutes for a carrier equivalence.
+
+The two production sources contain 3,066 lines and 148,290 bytes. Their
+SHA256 values are recorded in `STATEMENT_FREEZE.md`; the sorted two-source
+checksum-manifest SHA256 is
+`dcaf8b8d1b93dcf6a63afb0b55f2a61d9f0ed3ec15fb992575032d710cf55633`.
+Their ctor/projection-inclusive APIs contain 101 and 69 declarations, for
+exactly 170 new registrations. The umbrella has 1,486 imports, 3,078 internal
+edges and 1,487 trust-scanned Lean files; the blueprint contains 12,507 names.
+Targeted strict compilation, full umbrella construction, 170/170 public
+axiom checks and independent semantic review pass.
+
+This closes the forward-family quotient descent and the edge-level union
+reconstruction data, not equation (5.61), the full paper (5.69), Proposition
+5.16 or a complete Definition-5.7 reconstruction family. The marked route
+still needs an independently chosen RHS carrier plus inverse assembly and
+actual Penrose weight factorization. The disjoint-union route still needs a
+complete terminal component equivalence on raw atoms, edges, ports, lines,
+ends and links with all commuting laws; its current unconditional normal form
+only identifies C-atoms and C-skeleton edges. The pre-existing
+`docs/PARALLEL_WORK_SPLIT.md` edit remains excluded. No push is authorized.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,142 jobs, checked 1,486
+umbrella modules and 3,078 internal edges, trust-scanned 1,487 Lean files,
+audited 10,354 public declarations using only `propext`, `Classical.choice`
+and `Quot.sound`, and checked 12,507 blueprint declarations. Its 645-line,
+57,295-byte log has SHA256
+`5b69a7e919f8a6361343cacc6d46488326e479ff1a52644d39a34445de9bbbe8`.
+
 ## CYCLE 305: disjoint-union deletion and canonical class factorization (2026-09-14)
 
 Base: verified C304 at
