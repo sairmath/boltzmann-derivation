@@ -37122,6 +37122,59 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 316: Definition 7.3 input-sign isolation (2026-09-14)
+
+Base: verified C315 at `64c70d0`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+This cycle formalizes the input `Q_M` printed in equation (7.8), while
+preserving a genuine sign conflict in the source rather than choosing an
+unstated correction.
+
+`Definition73InputSignIsolation.lean` reindexes the actual bottom-end phase
+carrier through the proved bottom-end/particle-line equivalence and the
+normalized line labeling. The start time is read from each bottom end's exact
+initial layer. The full-molecule hypothesis remains an explicit argument of
+all four paper-facing input functions.
+
+The raw literal function retains the minus sign printed in (7.8). A separately
+named raw proof-compatible function retains the plus sign used in (3.13),
+Remark 7.4 and the proof of Proposition 7.5. Two further, separately named
+magnitude functions use pointwise absolute values. No raw formula is silently
+identified with its magnitude formula. Pointwise nonnegativity is an explicit
+certificate for those equalities, and the two spatial signs are equated only
+under a pointwise shift/reflection compatibility predicate. Raw compatibility
+implies magnitude compatibility, never conversely.
+
+Under the explicit condition that the lowest physical layer is one, exact
+carrier reindexing identifies the raw plus bottom-end product with equation
+(3.13)'s `associatedInputQ`. Positivity of the exact initial-link relation
+then identifies the plus-magnitude product with `absoluteAssociatedInputQ` on
+the strict domain (7.5). These are pointwise identities, not consequences of
+aggregate integrals or finite cardinalities.
+
+The production source has 782 lines and 37,412 bytes, SHA256
+`403e2ff93fa1673c4e8d029ec2fcca53272cd6af0ac1b68a15598e51fce48d7f`.
+Exactly 43 public declarations, including both generated constructors and
+field projections, are registered once in each declaration registry.
+Production strict compilation passes with trust zero, warnings as errors and
+autoImplicit false. The exact 43-declaration audit uses only `propext`,
+`Classical.choice` and `Quot.sound`; its log has 117 lines and SHA256
+`4c2e556dd7ba4951fe6ff0d3979686b7cfb8db5bee0643a89a50588c5e755a5a`.
+
+All ten shared gates pass: 10,159 build jobs, 1,503 production modules,
+1,504 trust-scanned Lean files, 3,107 internal import edges, 11,115 public
+axiom checks and 13,268 blueprint declarations. The final 645-line,
+57,296-byte verification log ends with
+`All local verification checks passed.` and has SHA256
+`08a821de8bf5c85b606ea3c1e4fc1a8262a5c43b8ce9a72d3288f8fecb2351be`.
+
+This cycle does not define the associated distributions `Delta_n`, the
+operator `I_M`, or a volume on `Atom -> NNReal`. It proves none of (7.7) or
+(7.10)--(7.15), Proposition 7.5 or Theorem 1. Joint product-carrier
+measurability and the distributional one-atom identity remain independent
+frontiers. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` is preserved
+and unstaged. No push is authorized in this cycle.
+
 ## CYCLE 315: terminal summand primitive structure factorization (2026-09-14)
 
 Base: verified C314 at `b593a7f`. The locked v3 paper remains SHA256

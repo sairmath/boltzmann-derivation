@@ -23221,6 +23221,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 316: Definition 7.3 input-sign statement freeze (2026-09-14)
+
+Base: verified C315 at `64c70d0`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+The frozen source is
+`Boltzmann/Molecule/Definition73InputSignIsolation.lean`, 782 lines and
+37,412 bytes, SHA256
+`403e2ff93fa1673c4e8d029ec2fcca53272cd6af0ac1b68a15598e51fce48d7f`.
+Its 43 registered declarations preserve the exact bottom-end carrier,
+including empty ends, and transport it through actual carrier equivalences.
+
+Four input functions are frozen distinctly. The two raw functions use the
+literal-minus and proof-compatible-plus spatial phases, respectively. The two
+`Magnitude` functions insert pointwise absolute values and are not presented
+as equation (7.8) without an explicit nonnegativity certificate. The raw sign
+bridge requires raw pointwise shift/reflection compatibility; the magnitude
+bridge has its own weaker absolute-value predicate. No unconditional sign
+bridge is frozen.
+
+The plus-side comparison with equation (3.13) requires
+`Definition73ProofCompatiblePlusCertificate`, whose field states exactly
+`ellLo = 1`. The bridge to `absoluteAssociatedInputQ` additionally retains
+the positive-epsilon premise needed to remove the absolute value from the
+admissible initial-link factor. Fullness is explicit even where finite
+evaluation does not consume its proof.
+
+Strict production compilation and the exact all-public audit pass at trust
+zero with warnings as errors and autoImplicit false. Every declaration uses
+only `propext`, `Classical.choice` and `Quot.sound`. All ten shared gates pass
+with 10,159 build jobs, 1,503 modules, 1,504 trust files, 3,107 import edges,
+11,115 audited declarations and 13,268 blueprint declarations. The final
+verification log has SHA256
+`08a821de8bf5c85b606ea3c1e4fc1a8262a5c43b8ce9a72d3288f8fecb2351be`.
+No statement about
+`Delta_n`, `I_M`, `dt_M`, (7.7), (7.10)--(7.15), Proposition 7.5 or Theorem 1
+is frozen here. No push is authorized.
+
 ## CYCLE 315: terminal summand primitive structure statement freeze (2026-09-14)
 
 Base: verified C314 at `b593a7f`. Locked-paper SHA256:

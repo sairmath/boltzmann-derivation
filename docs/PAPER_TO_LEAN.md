@@ -19461,6 +19461,26 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 316: equation (7.8) input-sign source map (2026-09-14)
+
+Locked source: v3 printed pages 64--67, especially Definition 7.3, Remark 7.4
+and Proposition 7.5 equations (7.7)--(7.10).
+
+| Paper object | Lean declarations | Exact status |
+|---|---|---|
+| Bottom ends and normalized input coordinates | `definition73BottomEndToNormalizedConfigurationMeasurableEquiv`, `definition73NormalizedBottomEndConfiguration` | Uses the actual line/bottom-end bijection and normalized labeling; empty ends remain in the carrier. |
+| Printed (7.8) | `associatedInputQMLiteralEquation78`, `associatedInputQMLiteralEquation78Phase` | Retains raw `f^A`, the printed minus sign, exact initial layers, `1_D`, `1_epsilon^L`, and an explicit full-molecule proof. |
+| Proof-side reading | `associatedInputQMProofCompatiblePlus`, `associatedInputQMProofCompatiblePlusPhase` | Retains the plus free-flight convention in (3.13) and Remark 7.4 under an explicit `ellLo = 1` certificate. |
+| Absolute input | `associatedInputQMLiteralEquation78Magnitude`, `associatedInputQMProofCompatiblePlusMagnitude`, `Definition73ApproximateDensityNonnegative` | Magnitude functions are separately named; equality with raw values requires pointwise nonnegativity. |
+| Sign comparison | `Definition73Equation78ShiftReflectionCompatible`, `Definition73Equation78MagnitudeShiftReflectionCompatible` and their comparison theorems | Raw equality requires raw pointwise compatibility. Absolute-value equality is kept distinct and does not imply raw equality. |
+| Equation-(3.13) bridge | `associatedInputQMProofCompatiblePlus_eq_associatedInputQ`, `associatedInputQMProofCompatiblePlusMagnitude_eq_absoluteAssociatedInputQ` | Exact bottom-end-to-line product reindexing; the magnitude bridge retains positive epsilon. |
+
+The source conflict is substantive: (7.8) prints
+`x_e - (ell_1[e]-1) tau v_e`, while (3.13), Remark 7.4 and the proof's
+identification use the plus transported-to-time-zero convention. The Lean
+mapping records both and supplies no unconditional equality. This slice does
+not map `Delta_n`, `I_M`, (7.7), (7.10)--(7.15), Proposition 7.5 or Theorem 1.
+
 ## CYCLE 315: terminal summand primitive structure source map (2026-09-14)
 
 Locked source: Definition 5.7(2b), especially the disconnected decomposition

@@ -14325,6 +14325,42 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 316: Definition 7.3 input-sign handoff (2026-09-14)
+
+Start from verified C315 commit `64c70d0`. Production adds
+`Boltzmann/Molecule/Definition73InputSignIsolation.lean`.
+
+Use this module for the exact bottom-end coordinate reindexing and for the four
+distinct pointwise readings of equation (7.8): raw literal minus, raw
+proof-compatible plus, and their separately named magnitude versions. Never
+rewrite the minus and plus functions unconditionally. The only raw bridge is
+guarded by `Definition73Equation78ShiftReflectionCompatible`; the magnitude
+bridge has a different absolute-value predicate. Raw-to-magnitude conversion
+requires `Definition73ApproximateDensityNonnegative`.
+
+The plus reading bridges to (3.13) only through
+`Definition73ProofCompatiblePlusCertificate`, which records `ellLo = 1`.
+The absolute-input bridge also requires positive epsilon. Bottom ends are
+transported by the actual line equivalence and normalized labeling; do not
+replace either map with a cardinality equality.
+
+The source is 782 lines / 37,412 bytes / 43 registered declarations, SHA256
+`403e2ff93fa1673c4e8d029ec2fcca53272cd6af0ac1b68a15598e51fce48d7f`.
+Strict production compilation and exact public audit pass with trust zero,
+warnings as errors and autoImplicit false. The audit log has SHA256
+`4c2e556dd7ba4951fe6ff0d3979686b7cfb8db5bee0643a89a50588c5e755a5a`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. All ten
+shared gates pass: 10,159 jobs, 1,503 modules, 1,504 trust files, 3,107
+edges, 11,115 audited declarations and 13,268 blueprint declarations. Final
+verification log SHA256:
+`08a821de8bf5c85b606ea3c1e4fc1a8262a5c43b8ce9a72d3288f8fecb2351be`.
+
+Next, bundle these functions on the genuine full associated-variable carrier
+and prove their measurable pullbacks. Do not invent a canonical measure on
+`Atom -> NNReal`. The distributions `Delta_n`, operator `I_M`, one-atom
+identity (7.15), (7.7), (7.10)--(7.14), Proposition 7.5 and Theorem 1 remain
+open. Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 315: terminal summand structure handoff (2026-09-14)
 
 Start from verified C314 commit `b593a7f`. Production adds five modules from
