@@ -19461,6 +19461,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 326: Definition-7.3 atom-branch coordinate source map (2026-09-14)
+
+Locked source: Definition 7.3(2), especially the choice of bottom edges
+`(e1,e2)` and top edges `(e1',e2')` in matching serial pairs, printed page 64.
+Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Literal local serial pair | `RawIncidence.Definition73SerialPairAt` | Retains the actual bottom and top raw ports, their exact side fibers at one atom, and equality of their literal particle-line owners. |
+| Bidirectional uniqueness | `existsUnique_definition73TopPort_of_bottomPort`, `existsUnique_definition73BottomPort_of_topPort` | Derives the opposite-side port from certified edge-level serial traversal and same-edge/same-side port uniqueness; no renamed carrier or top-cardinality inference is used. |
+| Chosen partners and representation bridge | `definition73TopPartner`, `definition73BottomPartner`, `definition73BottomPartner_topPartner`, `definition73TopPartner_bottomPartner`, `definition73BottomPortEquivTopPort` and their coordinate laws | Gives an explicit inverse equivalence between the literal bottom- and top-port subtypes. The final hypotheses require only `LinePathWellFormed`. |
+| Four-port branch presentation | `Definition73AtomBranchPresentation`, `ofBottomPortPair`, `nonempty`, `bottomPortsAt_eq_pair`, `topPortsAt_eq_pair` | Records four actual ports, exact membership and distinctness, two serial witnesses and pointwise exhaustivity. Top exhaustivity is relationally proved from the inverse partner. |
+| Ordering covariance | `Direct`, `SimultaneouslySwapped`, `direct_or_simultaneouslySwapped` | At one fixed atom, any two presentations are either equal in all four coordinates or exchange both serial branches simultaneously. This is not a single global swap over all atoms. |
+
+The production source has 434 lines / 19,575 bytes / 37 registered public
+declarations, SHA256
+`673b436250468c62ea4f93843c5039263a6990d5c9630566b581fae1a7cdf492`.
+Strict production compilation is silent. The 42-line, 3,452-byte exact audit
+source has SHA256
+`22b16b20deead88b9b2fd7c6b7525fc1ed9d30f73c6aa0d05bd58cf933a048e5`;
+its 101-line, 5,132-byte output has SHA256
+`7ded63cb643320c3c217993fd97f4dd8a3fec9402eeb4343beb75a0918e4bef2`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic and dependency-layer review is PASS. Final staged verification
+passes all ten gates: 10,170 build jobs, 1,515 trust-scanned Lean files,
+1,514 production modules with 3,119 internal edges, 11,366 public axiom checks
+and 13,519 blueprint declarations. The 645-line, 57,296-byte verification log
+has SHA256
+`e04c8467259f96574ad02191a07f1814895bc3c8f78a1806f89300632ffc9bfe`
+and ends with `All local verification checks passed.`
+
+This map does not attach phase values to ports or identify the local
+phase--time kernel with a global `E_*` insertion. Fixed top ends in non-full
+molecules, presentation covariance of phase extraction, shared bonds,
+collision exceptional sets, the complete `Delta_n`, equation (7.15),
+Proposition 7.5 and Theorem 1 remain open.
+
 ## CYCLE 325: Definition-7.3 local phase--time bridge source map (2026-09-14)
 
 Locked source: Definition 7.3(1)--(4), especially the phase-before-time

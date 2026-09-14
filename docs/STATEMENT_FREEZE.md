@@ -23221,6 +23221,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 326: Definition-7.3 atom-branch coordinate statement freeze (2026-09-14)
+
+Base: verified C325 at `bcb7003`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73AtomBranchCoordinates.lean`, 434 lines,
+19,575 bytes, SHA256
+`673b436250468c62ea4f93843c5039263a6990d5c9630566b581fae1a7cdf492`.
+
+The freeze contains the literal bottom/top port serial-pair relation, unique
+opposite-side partner theorems, chosen mutually inverse partners, and the
+resulting equivalence of the actual side subtypes. It also contains a flat
+four-raw-port presentation with exact membership, distinctness, serial
+witnesses and pointwise exhaustivity.
+
+Existence of a presentation is frozen from `BottomPortPair`; top exhaustivity
+is relationally derived rather than inferred from an aggregate cardinality.
+Comparison of two presentations is frozen as a per-atom disjunction between
+coordinatewise agreement and a simultaneous exchange of both branches. No
+global common branch permutation is frozen.
+
+Exactly 37 public declarations are frozen and registered. Strict production
+compilation is silent. The 42-line, 3,452-byte exact audit source has SHA256
+`22b16b20deead88b9b2fd7c6b7525fc1ed9d30f73c6aa0d05bd58cf933a048e5`;
+its 101-line, 5,132-byte output has SHA256
+`7ded63cb643320c3c217993fd97f4dd8a3fec9402eeb4343beb75a0918e4bef2`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic and dependency reviews are PASS. The sole import is pre-cutting;
+its transitive Boltzmann closure contains no `Molecule.Cutting.*`. Final
+staged verification passes all ten gates: 10,170 build jobs, 1,515
+trust-scanned Lean files, 1,514 production modules with 3,119 internal edges,
+11,366 public axiom checks and 13,519 blueprint declarations. The 645-line,
+57,296-byte verification log has SHA256
+`e04c8467259f96574ad02191a07f1814895bc3c8f78a1806f89300632ffc9bfe`
+and ends with `All local verification checks passed.`
+
+This freeze contains no phase extraction or insertion, fixed-parameter fiber
+bridge, choice-independent local measure, shared-bond composition, physical
+collision-indicator equivalence, complete `Delta_n`, equation (7.15), `I_M`,
+Proposition 7.5 or Theorem 1.
+
 ## CYCLE 325: Definition-7.3 local phase--time bridge statement freeze (2026-09-14)
 
 Base: verified C324 at `b7606fd`. Locked-paper SHA256:

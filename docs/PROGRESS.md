@@ -37122,6 +37122,62 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 326: literal atom-branch coordinates for Definition 7.3 (2026-09-14)
+
+Base: verified C325 at `bcb7003`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(2), printed page 64, was reread at the statement that its two
+bottom edges and two top edges must be ordered in matching serial pairs.
+
+`Definition73AtomBranchCoordinates.lean` realizes that statement on the
+literal `RawIncidence.Port` carrier. A bottom port has a unique top port at
+the same atom and on the same particle line, and conversely. Both directions
+are derived from the certified particle-line traversal: edge-level `SerialAt`
+existence and uniqueness are followed by uniqueness of the same-side port on
+the resulting edge. The selected partners are genuine inverses, yielding an
+explicit equivalence between the literal bottom- and top-port subtypes.
+
+A `Definition73AtomBranchPresentation` retains four raw ports, exact side
+membership, distinctness, both serial-pair witnesses, and pointwise
+exhaustivity on both sides. `BottomPortPair` constructs such a presentation;
+top exhaustivity is proved by sending an arbitrary top port through the
+inverse partner and exhausting the bottom pair, not by reading a top-port
+cardinality. At one fixed atom, any two presentations are proved either
+coordinatewise direct or related by one simultaneous swap of both serial
+branches. This is deliberately a per-atom disjunction, not a common global
+swap.
+
+The production source has 434 lines / 19,575 bytes / SHA256
+`673b436250468c62ea4f93843c5039263a6990d5c9630566b581fae1a7cdf492`.
+All 37 public declarations, including the generated structure interface, are
+registered in source order in both registries. Strict production compilation
+is silent. The 42-line, 3,452-byte exact production audit source has SHA256
+`22b16b20deead88b9b2fd7c6b7525fc1ed9d30f73c6aa0d05bd58cf933a048e5`;
+its 101-line, 5,132-byte output has SHA256
+`7ded63cb643320c3c217993fd97f4dd8a3fec9402eeb4343beb75a0918e4bef2`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. A fresh
+independent semantic review is PASS. The sole production import is
+`DeletedClusterGraphComponents`; its 35-module Boltzmann dependency closure
+contains no `Molecule.Cutting.*`, so the earlier Section-8 back-edge has been
+removed. The stronger final interface needs only `LinePathWellFormed`, not
+`ParentAcyclic`.
+
+Final staged verification passes all ten gates: 10,170 build jobs, 1,515
+trust-scanned Lean files, 1,514 production modules with 3,119 internal edges,
+11,366 public axiom checks and 13,519 blueprint declarations. The 645-line,
+57,296-byte verification log has SHA256
+`e04c8467259f96574ad02191a07f1814895bc3c8f78a1806f89300632ffc9bfe`
+and ends with `All local verification checks passed.`
+
+This cycle attaches no phase values and inserts no coordinate into the global
+`E_*` carrier. It proves no presentation-independent measure, atom-wise
+product, shared-bond gluing, physical collision indicator, full `Delta_n`,
+equation (7.15), `I_M`, Proposition 7.5 or Theorem 1. For a non-full molecule,
+one or both selected top edges may be fixed parameters rather than integrated
+`E_*` coordinates; later insertion must preserve that distinction. The
+pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and
+unstaged. No push is authorized.
+
 ## CYCLE 325: explicit local phase--time representation bridge (2026-09-14)
 
 Base: verified C324 at `b7606fd`. The locked v3 paper remains SHA256

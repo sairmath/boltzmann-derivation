@@ -14325,6 +14325,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 326: Definition-7.3 atom-branch coordinate handoff (2026-09-14)
+
+Start from verified C325 commit `bcb7003`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `Definition73AtomBranchPresentation` to name the literal two bottom and
+two top ports at one atom in the serial pairing required by Definition 7.3(2).
+Use `definition73BottomPortEquivTopPort` for the explicit bottom/top carrier
+bridge. It is derived from edge-level serial traversal and is not a renaming
+of either port fiber. The final API requires `LinePathWellFormed` only.
+
+Use `direct_or_simultaneouslySwapped` when comparing two presentations. Its
+disjunction is local to one fixed atom: either all four raw-port coordinates
+agree, or both serial branches are swapped together. Never promote this to a
+single common swap over every atom.
+
+The source has 434 lines / 19,575 bytes / 37 registered declarations, SHA256
+`673b436250468c62ea4f93843c5039263a6990d5c9630566b581fae1a7cdf492`.
+Strict production compilation is silent. The 42-line, 3,452-byte exact audit
+source has SHA256
+`22b16b20deead88b9b2fd7c6b7525fc1ed9d30f73c6aa0d05bd58cf933a048e5`;
+its 101-line, 5,132-byte output has SHA256
+`7ded63cb643320c3c217993fd97f4dd8a3fec9402eeb4343beb75a0918e4bef2`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic review is PASS, and the 35-module transitive Boltzmann dependency
+closure contains no `Molecule.Cutting.*`. Final staged verification passes
+all ten gates: 10,170 build jobs, 1,515 trust-scanned Lean files, 1,514
+production modules with 3,119 internal edges, 11,366 public axiom checks and
+13,519 blueprint declarations. The 645-line, 57,296-byte verification log has
+SHA256
+`e04c8467259f96574ad02191a07f1814895bc3c8f78a1806f89300632ffc9bfe`
+and ends with `All local verification checks passed.`
+
+The next safe layer first extracts the four phases from an all-edge phase
+configuration and proves direct/swap covariance. Do not claim arbitrary
+pair insertion into `E_*` for a non-full molecule: a selected top edge may be
+a fixed parameter. Fullness makes both top outputs integrated; the general
+case needs an explicit fixed-fiber compatibility bridge. Shared bond edges
+still rule out a naive atom-wise `Measure.pi`. No full `Delta_n`, (7.15),
+Proposition 7.5 or Theorem 1 is supplied. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 325: Definition-7.3 local phase--time bridge handoff (2026-09-14)
 
 Start from verified C324 commit `b7606fd`; locked-paper SHA256 remains
