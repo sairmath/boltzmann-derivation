@@ -14325,6 +14325,45 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 355: dynamic-lower scheduled-support handoff (2026-09-14)
+
+Start from verified C354 commit `7e12056`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition75DynamicLowerScheduledFixedStatePrefixSet` for the exact
+self-dependent closed conditions through a bounded prefix and
+`definition75DynamicLowerScheduledFixedStateSet` for the complete schedule.
+The latter recomputes each immediate-predecessor lower endpoint on the final
+state. The full dynamic scheduled kernel has zero mass on its complement and
+equal mass on this set and `univ`; it is not proved normalized.
+
+The mutation lemmas are the authoritative pointwise bridge. For an earlier
+position they preserve both its own time and its predecessor time. The
+prefix-kernel induction then converts old complement-zero support to
+almost-everywhere membership before invoking the one-step theorem. Do not
+reverse this implication or infer individual coordinate identities from
+aggregate mass.
+
+The next prepared milestone separates the time content onto
+`Definition73RealAtomTimes M` and proves a literal preimage equality. After
+that, implement a true smallest-O-atom deletion and auxiliary update
+`ellMin := layer n`, `tMin := t_n`. Do not use `ODeletion` for a C-atom: its
+same-maximal-ov-segment field is false in general. A later kind-neutral
+removal/retag bridge is required for the collision branch.
+
+Closed support is not the strict domain (7.12), and the original molecule
+carrier is still fixed. Deletion/reindexing, physical `1_col`, equations
+(7.13)/(7.15), Proposition 7.5 and Theorem 1 remain open. Preserve the
+external `docs/PARALLEL_WORK_SPLIT.md` edit and do not push without explicit
+authorization.
+
+The staged ten-gate verification passes with 10,199 build jobs, 1,544
+trust-scanned Lean files, 1,543 production modules, 3,164 internal import
+edges, 11,991 public axiom-audited declarations and 14,144 blueprint
+declarations. Its 646-line, 57,323-byte log has SHA256
+`546120bf60558b41cc4e94a1a8b15d08cb54da8abd10d4e9268882df5a130e4f`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 354: dynamic-lower scheduled-kernel handoff (2026-09-14)
 
 Start from verified C353 commit `9b1e50b`; locked-paper SHA256 remains

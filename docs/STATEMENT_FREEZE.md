@@ -23221,6 +23221,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 355: dynamic-lower-scheduled-support statement freeze (2026-09-14)
+
+Base: verified C354 at `7e12056`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75DynamicLowerScheduledStateSupport.lean`, 720
+lines, 35,294 bytes, SHA256
+`6c5799669e956788da733a4b708cc3c53e81339b0c896a00483ad78f8f02a74f`.
+
+The freeze contains the measurable one-index self-dependent closed-window
+set; bounded prefix zero/successor/measurability laws; exact current and
+earlier mutation preimages; current-index, old-prefix and successor one-step
+complement-zero support; prefix support and mass-equals-total induction; and
+the complete measurable set with maximal-prefix equality and full-kernel
+support. The dynamic lower is evaluated on the same final state, and earlier
+conditions preserve both required coordinates pointwise.
+
+No total mass is frozen equal to one. All inequalities are non-strict, and
+no layer-compatibility hypothesis is added. The freeze does not contain a
+literal real-time-domain bridge, dynamic `ellMin`, a suffix/deleted carrier,
+reindexing, strict-boundary or Dirac-null transport, physical selector,
+equations (7.13)/(7.15), Proposition 7.5 or Theorem 1.
+
+Exactly 24 public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation are silent, and
+independent semantic review is CLOSED PASS. The 29-line, 2,845-byte audit
+source has SHA256
+`c8e878d4386f654fed57356bbe0164a96e4b8544ef76ac5a5ab1a4b751e46d32`;
+its 72-line, 3,886-byte output has SHA256
+`bf5cb4c7ef61b5cedf2a82c7c20d19e407e0792e502daa12e58eeac9eab401d5`
+and uses only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged ten-gate verification passes with 10,199 build jobs, 1,544
+trust-scanned Lean files, 1,543 production modules, 3,164 internal import
+edges, 11,991 public axiom-audited declarations and 14,144 blueprint
+declarations. English checks pass for nineteen documentation files and link
+checks for 379 files with eleven local links. The 646-line, 57,323-byte log
+has SHA256
+`546120bf60558b41cc4e94a1a8b15d08cb54da8abd10d4e9268882df5a130e4f`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 354: dynamic-lower-scheduled-kernel statement freeze (2026-09-14)
 
 Base: verified C353 at `9b1e50b`. Locked-paper SHA256:
