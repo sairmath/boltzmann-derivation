@@ -19461,6 +19461,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 335: Definition-7.3 shared-bond read-after-write source map (2026-09-14)
+
+Locked source: Definition 7.3(1)--(4), Remark 7.4 and Proposition 7.5 proof
+part 3, especially propagation of one literal child-output bond phase into the
+later parent input, printed pages 64--66. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Ordered phase selector | `definition73PhasePairAtSlot` and its zero/one laws | Reads exactly the first or second component of a local ordered phase pair. |
+| Bottom input slots | `bottomPortAtSlot`, `bottomEdgeAtSlot` and their zero, one, membership, incidence and injectivity laws | Numbers the two literal bottom inputs by `Fin 2` without relabeling their raw edges. |
+| Slotwise input reader | `incomingPhaseAtSlot` and its two component and phase-pair laws | Identifies the slot reader with C328's existing ordered incoming phase pair. |
+| Slotwise child write | `updateOutgoingAllEdgePhase_apply_topEdgeAtSlot`, `updateAllEdgePhaseTimeState_phase_apply_topEdgeAtSlot` | Proves the child update writes each selected output component at its literal top raw edge. |
+| Unique shared coordinates | `existsUnique_definition73ChildTopSlot_of_parentVia`, `existsUnique_definition73ParentBottomSlot_of_parentVia`, `definition73ParentIncomingEdgePair_alternatives_of_parentVia` | Recovers the unique child-output and parent-input slots for one oriented `ParentVia` edge. |
+| Exact read-after-write | `definition73SharedBond_readAfterWrite`, `existsUnique_definition73SharedBondSlots_readAfterWrite`, `definition73ParentIncomingPhasePair_readAfterWrite_alternatives` | Proves the parent reads the exact child output component at the same raw bond and exposes its first/second ordered-input coordinate. |
+
+The production source has 407 lines / 17,362 bytes / 25 registered public
+declarations, SHA256
+`484a859139fa4ea31ab0915805a2c179eec691ba87c2807794b1cdb478151bfc`.
+Strict production compilation is silent and the named module build succeeds.
+The 30-line, 2,646-byte exact audit source has SHA256
+`5f3346b64839e976a5ab11a7fef656cca532eb6b139b3dc1ba8330f6253f1675`;
+its 69-line, 3,739-byte output has SHA256
+`76b9810fc608e39423073b621ba028229af998e65658fd9336fc7aa5a5f341c1`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+coordinate/orientation review is PASS. Final staged verification passes all
+ten gates: 10,179 build jobs, 1,524 trust-scanned Lean files, 1,523 production
+modules with 3,131 internal edges, 11,602 public axiom checks and 13,755
+blueprint declarations. English checks pass for nineteen documentation files
+and link checks for 379 files with eleven local links. The 646-line,
+57,336-byte log has SHA256
+`f84ba342a39682d863df91be0722148607b0ce8272c579d2be6dbd62471a169b`
+and ends with `All local verification checks passed.`
+
+This map supplies no schedule, chronological measure sector, fixed-fiber
+update, state-dependent kernel bind, complete `Delta_n`, equation (7.15),
+Proposition 7.5 or Theorem 1.
+
 ## CYCLE 334: Definition-7.3 compatible-insertion covariance source map (2026-09-14)
 
 Locked source: Definition 7.3(2), especially simultaneous exchange of the two

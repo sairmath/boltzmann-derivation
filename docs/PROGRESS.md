@@ -37122,6 +37122,61 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 335: exact shared-bond read-after-write (2026-09-14)
+
+Base: verified C334 at `8e64954`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(1)--(4), Remark 7.4 and proof part 3 of Proposition 7.5,
+printed pages 64--66, were reread at the same literal bond phase serving as a
+child's top output and its parent's bottom input.
+
+`Definition73SharedBondReadAfterWrite.lean` indexes ordered phase-pair
+components and each presentation's bottom ports by `Fin 2`, dual to C333's top
+slots. The bottom port and raw-edge maps have exact zero/one formulas,
+membership and incidence laws, and are injective under `LinePathWellFormed`.
+The slotwise incoming phase reader is proved equal to component selection from
+C328's existing ordered incoming pair.
+
+C332's two-edge all-edge update and full phase-time state update now have an
+exact top-slot write law: at each `Fin 2` output slot they return precisely the
+corresponding component of the local ordered phase pair. For every
+`ParentVia edge parent child`, the module separately proves existence and
+uniqueness of the child top slot and parent bottom slot naming that same raw
+edge. The parent's existing incoming-edge pair is correspondingly classified
+as first or second at that edge.
+
+The central read-after-write theorem retains explicit child and parent slots.
+After the child state update, the parent bottom-slot reader at the shared raw
+edge equals the selected child output component. A unique pair-of-slots theorem
+packages both edge identities with this value equality. The final theorem
+expands the result into the exact first-or-second component of the parent's
+ordered incoming pair. These termwise conclusions come from unique coordinate
+witnesses, not from an aggregate identity.
+
+The production source has 407 lines / 17,362 bytes / SHA256
+`484a859139fa4ea31ab0915805a2c179eec691ba87c2807794b1cdb478151bfc`.
+All 25 public declarations are registered in source order in both registries.
+Strict production compilation is silent and the named module build succeeds.
+The 30-line, 2,646-byte exact audit source has SHA256
+`5f3346b64839e976a5ab11a7fef656cca532eb6b139b3dc1ba8330f6253f1675`;
+its 69-line, 3,739-byte output has SHA256
+`76b9810fc608e39423073b621ba028229af998e65658fd9336fc7aa5a5f341c1`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+coordinate/orientation review is PASS.
+
+Final staged verification passes all ten gates: 10,179 build jobs, 1,524
+trust-scanned Lean files, 1,523 production modules with 3,131 internal edges,
+11,602 public axiom checks and 13,755 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,336-byte log has SHA256
+`f84ba342a39682d863df91be0722148607b0ce8272c579d2be6dbd62471a169b`
+and ends with `All local verification checks passed.` This is an all-edge
+reader-state identity. It provides no atom schedule, chronological sector, fixed-fiber
+preservation, kernel bind, measure preservation or independence, complete
+`Delta_n`, equation (7.15), `I_M`, Proposition 7.5 or Theorem 1. The
+pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and
+unstaged. No push is authorized.
+
 ## CYCLE 334: compatible insertion covariance under branch exchange (2026-09-14)
 
 Base: verified C333 at `9bb6dff`. The locked v3 paper remains SHA256

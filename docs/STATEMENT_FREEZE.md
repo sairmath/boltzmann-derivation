@@ -23221,6 +23221,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 335: shared-bond read-after-write statement freeze (2026-09-14)
+
+Base: verified C334 at `8e64954`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73SharedBondReadAfterWrite.lean`, 407 lines,
+17,362 bytes, SHA256
+`484a859139fa4ea31ab0915805a2c179eec691ba87c2807794b1cdb478151bfc`.
+
+The freeze contains the `Fin 2` ordered-phase selector and a matching bottom-
+port and bottom-edge slot family for every atom presentation. All zero/one,
+membership, incidence, injectivity and incoming-pair component laws are frozen.
+The C332 phase and phase-time state updates are frozen to write the exact
+selected output component at every child top slot.
+
+For each `ParentVia edge parent child`, the unique child top slot and unique
+parent bottom slot naming that literal edge are frozen separately. Exact
+read-after-write at these slots, the unique pair-of-slots package, and the
+first-or-second ordered parent-input conclusion are frozen. No aggregate
+identity is used to infer a termwise result.
+
+Exactly 25 public declarations are frozen and registered. Strict production
+compilation is silent and the named module build succeeds. The 30-line,
+2,646-byte exact audit source has SHA256
+`5f3346b64839e976a5ab11a7fef656cca532eb6b139b3dc1ba8330f6253f1675`;
+its 69-line, 3,739-byte output has SHA256
+`76b9810fc608e39423073b621ba028229af998e65658fd9336fc7aa5a5f341c1`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+coordinate/orientation review is PASS. Final staged verification passes all
+ten gates: 10,179 build jobs, 1,524 trust-scanned Lean files, 1,523 production
+modules with 3,131 internal edges, 11,602 public axiom checks and 13,755
+blueprint declarations. English checks pass for nineteen documentation files
+and link checks for 379 files with eleven local links. The 646-line,
+57,336-byte log has SHA256
+`f84ba342a39682d863df91be0722148607b0ce8272c579d2be6dbd62471a169b`
+and ends with `All local verification checks passed.`
+
+This freeze contains no atom schedule, chronological sector, fixed-fiber
+preservation, kernel bind, measure-preserving or independence theorem,
+complete `Delta_n`, equation (7.15), `I_M`, Proposition 7.5 or Theorem 1.
+
 ## CYCLE 334: compatible-insertion swap-covariance statement freeze (2026-09-14)
 
 Base: verified C333 at `9bb6dff`. Locked-paper SHA256:
