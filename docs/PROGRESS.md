@@ -37122,6 +37122,61 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 322: Definition-7.3 radial contact measure and time Jacobian (2026-09-14)
+
+Base: verified C321 at `e75080d`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The scalar radial factors in (7.3)--(7.4), printed page 64, and the local
+calculation leading toward (7.15), printed page 66, were visually reread.
+
+`Definition73RadialContactMeasure.lean` realizes the scalar contact Dirac as
+a genuine singular measure rather than an ordinary function. Its spatial
+coarea representation is unnormalized unit-sphere measure pushed to radius
+`epsilon` and multiplied once by `epsilon^(d-1)`. The proved polar
+pushforward and coarea formula freeze that normalization against ambient
+Lebesgue volume. Physical contact-sphere statements retain positive radius;
+the definitions at nonpositive radius are only totalized extensions.
+
+The second, alternative representation follows the real affine separation
+`x+t*u` on its strict incoming branch. The separation norm is proved strictly
+decreasing there, so its restriction is a measurable embedding. Pulling the
+radius Dirac back through that embedding and weighting by the reciprocal
+radial speed defines `definition73RadialTimeMeasure`. At an actual strict
+incoming contact it is the inverse-flux Dirac at the event time; if no such
+contact exists it is zero. Applying the genuine incoming flux cancels the
+inverse Jacobian exactly.
+
+The spatial coarea measure and the time-pullback measure are two coordinate
+representations of the same radial constraint; they are not multiplied and
+the factor `epsilon^(d-1)` is not duplicated. This module intentionally stops
+before joint parameter measurability and before the local regular-contact
+kernel.
+
+The production source has 319 lines / 16,784 bytes / SHA256
+`90a55862d466f54159be0daa27dd598ce3d49ed9c5a46533f20e988d23101af1`.
+All 18 public declarations are registered in source order in both registries.
+Strict trust-zero compilation is silent. The 23-line, 1,409-byte exact audit
+source has SHA256
+`82210129463314cab6b65f16e2a1ac0810767403fa2c24950cf6e3904919a1ce`;
+its 30-line, 2,145-byte output has SHA256
+`c3825af9c63158aa73b1436bd64b9e5901a52986870a5204d3565ea41da7784d`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Independent radial-normalization review is PASS. Final staged verification
+passes all ten gates: 10,166 build jobs, 1,511 trust-scanned Lean files,
+1,510 production modules with 3,115 internal edges, 11,307 public axiom
+checks and 13,460 blueprint declarations. The 646-line, 57,321-byte
+verification log has SHA256
+`a13375f38882fde18cf221fc7785ef9a873d2d74908121cc3cbdcebedb801562`
+and ends with `All local verification checks passed.`
+
+No theorem here is named or claimed as equation (7.15). Joint measurable
+disintegration, s-finiteness as a kernel, grazing/endpoint/tie null sets,
+`1_col`, atom-port presentation, branch independence, global `Delta_n`,
+`I_M`, Proposition 7.5 and Theorem 1 remain outside this cycle. The
+pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and
+unstaged. No push is authorized.
+
 ## CYCLE 321: Definition-7.3 local vector-Dirac factors (2026-09-14)
 
 Base: verified C320 at `0882f2e`. The locked v3 paper remains SHA256
