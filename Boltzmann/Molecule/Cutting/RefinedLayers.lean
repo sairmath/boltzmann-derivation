@@ -1163,7 +1163,7 @@ process, recorded in `WellFormed.forest` below; clause (5) is proved. -/
 to guarantee, ASSUMED here rather than proved.
 
 The refining process is not run in this development (see `Refinement`), so no
-instance of this structure is constructed anywhere in this repository; every
+no instance of it is constructed anywhere in this repository; every
 declaration below takes one as a hypothesis.
 
 `deleted_isOverlap` is "some O-atoms being deleted"; `index_le` is "divided

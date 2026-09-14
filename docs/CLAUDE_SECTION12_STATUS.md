@@ -96,15 +96,44 @@ records an execution together with the number of `{4}` molecules it produces;
 the forward implication, and `upTrace_count_eq_one_of_isFull` gives the reverse
 one for complete executions.
 
+### Section 11 support, Sections 12.2 to 12.4, and the shared machinery
+
+These modules are the second delivery batch. Every one of them compiles under
+`--trust=0 -DwarningAsError=true -DautoImplicit=false` with an empty output, and
+every headline declaration passes an independent `#print axioms` reporting only
+`propext`, `Classical.choice` and `Quot.sound`.
+
+| Paper item | Module | Principal declarations |
+| --- | --- | --- |
+| Shared: the post-refining (PL) count with exceptions | `Cutting/PLExceptions.lean` | `plexcCardLeOfInjOn`, `plexcCardLeOfNotGood`, `plexcComponentNumber_le`, `PLAscentData`, `plexcAscent`, `plexcComponentNumber_le_ascent`, `plexcCardLeMulOfFibre`, `plexcCardDivLeOfFibre` |
+| Shared: attaching a forest to a forest, printed page 122 | `Cutting/ForestUnion.lean` | `forestUnionCrossing`, `forestUnion_mem_crossing_iff`, `forestUnion_recollisionNumber_eq`, `forestUnion_mergeDefect_le`, `forestUnion_isForestIn`, `forestUnion_componentNumber_bounds`, `forestUnion_componentNumber_le_add` |
+| Shared: the two bond counts | `Cutting/BondCountBridge.lean` | `bcbSplitBonds`, `bcb_bondNumberWithin_eq_bondCount_add_card_splitBonds`, `bcb_bondCount_eq_bondNumberWithin_univ`, `bcb_splitBonds_eq_empty_of_noOAtom`, `bcb_sigmaCount_eq` |
+| Shared: first entry and first exit, printed pages 123 and 149 | `Cutting/EntryExit.lean` | `eeIsWalk`, `ee_exists_entry_exit`, `eeCrossesAt`, `ee_exists_crossing_bonds`, `ee_reachable_walk_within` |
+| Lemma 12.7 with no unproved input | `Cutting/Lemma127Cycle.lean` | `cyc127CycleAtBond`, `cyc127_bondComponentNumber_erase`, `cyc127_cycleAtBond`, `cyc127_nonempty_treeSplitting`, `cyc127_lemma127` |
+| Definition 12.8 as a terminating deletion run, Proposition 12.9(1)-(5) | `Cutting/Definition128.lean` | `def128DeletionStep`, `def128_exists_terminal_run`, `def128_recollisionNumber_subset_le`, `def128_proposition129_one`, `def128_proposition129_two`, `def128_isForestIn_thinSet`, `def128_proposition129_five` |
+| Proposition 12.9(6), (7), (8) | `Cutting/Prop129Transfer.lean` | `tr129ClauseSix`, `tr129ClauseSevenExceptions`, `tr129ClauseSeven`, `tr129ClauseEight`, `tr129ClauseEightRefined` |
+| Lemma 12.6 | `Cutting/Lemma126.lean` | `l126TimeSplitting`, `l126_timeSplitting_covers`, `l126_t_le_of_hasCOvChain`, `l126_not_pieceIsThirtyThreeA_of_sides`, `l126_false_of_uncut_ovSegments` |
+| Proposition 12.10 | `Cutting/Proposition1210.lean` | `p1210Hypotheses`, `p1210OvCycle`, `p1210_exists_degreeIn_eq_two_of_ovCycle`, `p1210_exists_thirtyThreeA_of_turning_step`, `p1210_cyclicComponentNumber_div_four_le`, `p1210_conclusion` |
+| Proposition 12.2(1) for DOWN | `Cutting/Prop122DownOne.lean` | `d122a_downStep_pieceShape`, `d122a_downStep_pieceIsElementary`, `d122a_downStep_not_pieceIsFortyFour`, `d122a_downStep_not_pieceIsThirtyThreeB`, `d122a_proposition122Down_one` |
+| Proposition 12.2(4) over a list execution | `Cutting/Prop124Sequence.lean` | `seq124Execution`, `seq124_notMem_remaining_of_precedes`, `seq124_step_unique_of_cuts_atom`, `seq124_case_of_cut_atoms`, `seq124_cover_and_good` |
+| Proposition 12.5, the three Choices | `Cutting/Proposition125.lean` | `p125_not_cAtom_ovParent_of_primitive`, `p125_monoProperty_after_pair`, `P125OrderStep`, `p125_exists_joinOrder`, `p125_joiner_unique`, `p125_identity_twelve_eight`, `p125_identity_twelve_nine`, `p125_choiceThree_good_count` |
+| Proposition 12.11, (12.15) to (12.22) | `Cutting/Proposition1211.lean` | `p1211_exists_layerOne`, `p1211_cyclicClusterCount_ge`, `p1211ComponentNumber`, `p1211_1217`, `p1211_exists_thinZeta`, `p1211_1219`, `p1211_1221`, `p1211_1222` |
+| Proposition 12.15(3c), the S1/S2/S3 count | `Cutting/Prop1215Counting.lean` | `c1215ten_cFive_mul_card_S1_lt`, `c1215card_S2_ge`, `c1215Partner`, `c1215partner_injOn`, `c1215card_S3_ge` |
+| Proposition 12.15(1) and (2) | `Cutting/Prop1215Options.lean` | `o1215_sum_option1CutCount_le`, `o1215_option1FourBound`, `o1215_option2FourBound`, `o1215_selection_counts`, `o1215_proposition1215OneCount_of_definition1212` |
+| Proposition 12.17 | `Cutting/Prop1217Proof.lean` | `q1217InitialLinkWitness`, `q1217_appendTally_fortyFourCount_eq_zero`, `q1217_appendTally_thirtyThreeB_good`, `q1217_residual_reductionOne_conditions` |
+| Proposition 11.24, the four remaining clauses | `Cutting/Proposition1124.lean` | `p1124_recollisionNumber_eq_sum_components`, `p1124_componentNumber_union_add_card_le`, `p1124_up_isForest`, `p1124_up_componentNumber_negligible`, `p1124_rhoSecond_le_crossing`, `p1124_crossing_joined_within_down`, `p1124_conclusion` |
+
 ## Acceptance gates
 
 | Gate | State |
 | --- | --- |
 | C0, real free/fixed cutting | complete |
 | C1, UP/DOWN and Proposition 12.2 | complete for UP and for DOWN; clause (4) per sub-case and over an execution |
-| C2, refined layers and preliminary branches | Definition 12.8 done, the propositions of Section 12.2 pending |
-| C3, layer selection and Proposition 12.15 | pending |
-| C4, Proposition 12.17 and the residual interface | pending |
+| C2, refined layers and preliminary branches | Lemma 12.6 and Lemma 12.7 proved, Lemma 12.7 with no unproved input; Definition 12.8 run as a terminating process; Proposition 12.9(1), (2), (5), (6), (7), (8) and the forest halves of (3), (4) proved; Proposition 12.10 proved. Open: the component counts of 12.9(3) and (4) |
+| C3, layer selection and Proposition 12.15 | Proposition 12.13's component bounds proved; Definition 12.14 Option 1 and Option 2 run as terminating executions; a `UDMolecule` CONSTRUCTED from the Option 1 execution; Proposition 12.15(1), (2), (3a), the second sentence of (3b) and the S1/S2/S3 core of (3c) proved. Open: the first and third sentences of (3b), and the bond construction of (3c) |
+| C4, Proposition 12.17 and the residual interface | both branches proved, with the printed eighth-density of Proof part 1 corrected to a sixteenth-density because the printed argument loses particle lines it does not bound; the Proposition 12.18 obligation is unchanged and unproved, as reserved |
+| Section 11.6 support | Proposition 11.24's four previously missing clauses proved |
+| Section 12.1 branches | Proposition 12.5's three Choices and Proposition 12.11's (12.15) to (12.22) proved |
 
 The single entry point for Section 13 is
 `Boltzmann.Molecule.RawIncidence.proposition122` in `Cutting/Proposition122.lean`:
@@ -135,22 +164,69 @@ Proposition 12.2 clause by clause:
 
 ## Remaining gaps
 
-1. **Section 12.2 propositions.** `RefinedLayers.lean` has Definition 12.8 and
-   the layer-interval notations; Lemmas 12.6 and 12.7 and Propositions 12.9 and
-   12.10 are not proved.
-2. **C3 and C4.** Definition 12.12 with Proposition 12.13, Definition 12.14 with
-   Proposition 12.15 and inequalities (12.23) to (12.25), and Definition 12.16
-   with Proposition 12.17 are untouched.
-3. **Section 11 support.** Lemma 11.6 and the layer-selection support for
-   Proposition 11.24 are not formalized.
-4. **Propositions 12.3, 12.5, 12.11.** The preliminary gain branches of Section
-   12.1 are not formalized.
-5. **Proposition 10.4(2)** is carried as the named hypothesis `NoTwoOvSegments`
-   rather than derived; it belongs to Section 10 and is Codex's.
-6. **Multigraph cycles.** `TreeCount.lean` defines a cycle as a cycle of the
-   simple bond graph together with the absence of loop bonds and of parallel
-   bonds. The equivalence with the closed-walk definition on the bond multigraph
-   is recorded in that module's docstring and is not proved.
+Updated after the second delivery batch and three adversarial review passes.
+
+*Closed since the first batch.* Lemma 12.7 is now unconditional
+(`cyc127_lemma127`); Definition 12.8's deletion is an actual terminating run
+(`def128_exists_terminal_run`); Proposition 12.9(1), (2), (5), (6), (7) and the
+forest halves of (3) and (4) are proved; Lemma 12.6, Proposition 12.10,
+Proposition 12.5's three Choices, Proposition 12.11's (12.15) to (12.22),
+Proposition 12.13's component bounds, Proposition 12.15(1), (2), (3a), (3b) and
+the S1/S2/S3 core of (3c), Proposition 12.17 in both branches, and the four
+previously missing clauses of Proposition 11.24 are proved. Definition 12.14
+Option 1 and Option 2 are real terminating executions, and `opt1UDMolecule`
+CONSTRUCTS a `UDMolecule` from the Option 1 execution. Proposition 12.2(1) now
+holds for DOWN as well as UP, and Proposition 12.2(4) no longer carries the
+dichotomy hypothesis.
+
+*Structural inputs owed by Section 10, unchanged.* Proposition 10.4 is not
+formalized anywhere in this repository. Its clauses enter as named hypotheses:
+(2) as `NoTwoOvSegments`; (3) as `p125Prop104Three`, `p125NoCycleThrough`,
+`l126BothCAtoms`, `def128Proposition104Four`; (5), (7), (9) as
+`tr129Prop104SevenComponents`, `tr129Prop104SevenLines`, `tr129Prop104Nine`,
+`P1124Ascent`; Remark 10.5 as `b1213Remark105`, `c1215Remark105`,
+`plHypotheses.line_meets_unique`; Remark 10.6 as `o1215Remark106`. Definition
+3.11's cluster decomposition likewise (`P125Joining`,
+`def128ComponentRankFromCluster`).
+
+*Open inside Section 12.*
+
+1. The post-refining (PL) ascent's EXCEPTION COUNT, `b1213PLAscent`. The `|H|`
+   half is proved from Remark 10.5, and `plexcAscent` proves the iteration, but
+   the printed induction needs a recursion assigning to each component and each
+   layer the particle line it has reached; `PLAscentData.step_injOn` asks for
+   injectivity of a line-to-line map, which the printed argument never
+   establishes -- it only uses injectivity of component-to-line. Building that
+   recursion is the single largest remaining piece of Proposition 12.13 and of
+   (12.17).
+2. Proposition 12.9(3) and (4) COMPONENT COUNTS. `Refinement.WellFormed`
+   carries only the forest halves. `Definition128.lean` proves the counts for
+   its own constructed refinement under `def128FibersConnected`, which is the
+   connectedness of the Lemma 12.7 fibres; adding a `fibers_connected` field to
+   `TreeSplitting` and carrying it through `ofForest`, `glue` and the two
+   transport lemmas would discharge it.
+3. Proposition 12.15(3c) IN FULL. The S1/S2/S3 counting is proved; the
+   construction of the two bonds `e` and `e'` from the printed path needs
+   `EntryExit.lean` composed with the Option 1 execution, which is not done.
+4. Proposition 12.15(3b), first and third sentences (the bound on the number of
+   full components of `M_U`, and `#comp(M_D) >= G`).
+5. `Option1Run.lean`: "Y has no fixed end" is proved only in the C-top and
+   C-bottom halves; the bottom ports at O-atoms of `Y` are not covered.
+6. `Proposition1210.lean`: the printed degree-3 argument for the atom `p`
+   ("since `MU` is a forest, `p` has at most one parent in `Sq`") is not
+   formalized, and the `/4` fibre count is abstract pigeonhole over a free type
+   rather than over the particle lines of `M`.
+7. `Prop129Transfer.lean`: `tr129AddBackBound`, the printed "adding back one
+   O-atom at most reduces the number of single particle lines by 2".
+8. `Prop1217Proof.lean`: the printed `rho'''/8` of Proof part 1 is NOT
+   derivable from Proposition 12.15(1) -- the printed argument loses lines to
+   `{4}` molecules and routes others through an unbounded `{33A}` branch. What
+   this development proves is `rho'''/16` with the exceptional term carried
+   explicitly.
+9. The multigraph-cycle equivalence noted in `TreeCount.lean`.
+10. Proposition 12.18 and Section 13 are reserved for another worker and are
+    not touched; Proposition 12.18 appears only as the unchanged obligation
+    `proposition1217Prop1218Obligation`.
 
 ## Interface for the Section 13 consumer
 
@@ -216,6 +292,162 @@ findings, all acted on:
    inverse of zero makes the estimates satisfiable by junk.
 8. `RefinedLayers.lean`: two theorems headed with Proposition 12.9 clause numbers
    were projections of hypothesis fields that assert those very conclusions.
+
+## Review pass 2
+
+A second independent adversarial source-fidelity review, one reviewer per new
+module, read each module against the printed pages it claims to formalize and
+hunted for six failure modes: a conclusion smuggled in as a hypothesis, a
+vacuous or unreachable statement, unconstrained data standing in for a real
+object, a count that is not a count, a docstring that overclaims, and a named
+gap that is actually provable. Verdicts:
+
+| Module | Verdict |
+| --- | --- |
+| `Lemma127Cycle.lean` | sound, with notes |
+| `Prop1215Counting.lean` | sound, no defects |
+| `Definition128.lean` | defective |
+| `Proposition1210.lean` | defective |
+| `EntryExit.lean` | defective |
+| `Lemma126.lean` | defective |
+| `Prop129Transfer.lean` | defective |
+
+The findings, all being acted on:
+
+1. `Definition128.lean`, `def128ComponentRankFromCluster` and
+   `def128Proposition104Four`: the recollision number of a cluster was computed
+   with `bondsWithin` over `cSkeletonClusterAtoms`, which is a set of C-atoms
+   only, so only direct C-to-C bonds of `M` were counted. Definition 3.11's
+   cluster carries an ov-segment through O-atoms as a bond, and by Proposition
+   10.4(3) a layer cycle may run entirely through O-atoms; for such a molecule
+   the Lean circuit rank of the cluster is `0` while the component is cyclic, so
+   the hypothesis is false exactly when the conclusion of Proposition 12.9(2) is
+   not already trivial. `CSkeletonBond` of `Clusters.lean` is the right object.
+   The same predicate's existential cluster was also unconstrained.
+2. `Definition128.lean`, `def128DeletionStep.splits`: the field states a global
+   inequality between cyclic-component counts under a docstring quoting
+   Definition 12.8(1)'s legality clause "each deletion disconnects two cyclic
+   clusters". The global statement is the paper's *proof* of Proposition
+   12.9(1), not its definition, and it is strictly stronger than the legality
+   condition in the surviving-atom model.
+3. `Definition128.lean`, `def128DeletionStep.cyclicStays`: the uniqueness half
+   of printed fact (ii), "each of the other components after refining contains a
+   unique cyclic cluster", which is what the printed proof of Proposition
+   12.9(2) actually invokes and what depends on the stopping condition, is
+   imposed nowhere; `def128Terminal` does no mathematical work anywhere.
+4. `Definition128.lean`: the circuit-rank monotonicity theorems were attributed
+   to Remark 3.14, which states only that the recollision number is nonnegative.
+5. `Definition128.lean`: `hcycle : lemma127HasLowestCycleAtom` is threaded
+   through thirteen declarations although `cyc127_lemma127` of
+   `Lemma127Cycle.lean` now proves the same conclusion with no such input.
+6. `Definition128.lean`, `def128FibersConnected`: provable rather than assumed,
+   by adding a `fibers_connected` field to `TreeSplitting` and carrying it
+   through `ofForest`, `glue` and the two transport lemmas.
+7. `Proposition1210.lean`, `p1210_conclusion`: the index sets `fours` and
+   `thirtyThreeA` carried no hypothesis saying that they name `{4}` and `{33A}`
+   pieces, unlike `thirtyThreeBs` and `fortyFours`, so the two counting clauses
+   of (12.13) could be satisfied for reasons unrelated to the pieces UP cuts.
+8. `Proposition1210.lean`, `p1210NoDegTwoCutInUp`: stated globally, over every
+   atom of `M_U` at every step, where the printed sentence is local to the one
+   ov-parent `p` of the still-uncut `n`; in the global form it is false in the
+   regime the proof needs.
+9. `Proposition1210.lean`, `p1210_exists_thirtyThreeA_of_turning_step`: the
+   hypothesis `degreeIn = 3` before the turning cut assumes the printed step
+   that Proposition 10.4(2) supplies, and the two component arguments left the
+   set `comp` unrelated to `M_D`.
+10. `EntryExit.lean`: the printed `e != e'` clause was proved under a `Nodup`
+    hypothesis that the printed object -- a closed walk around a cycle -- cannot
+    satisfy, instead of under the printed reason, that the lower thin layer is a
+    forest; and a walk of `BondAdjacent` forgets the bond identity, so two
+    parallel bonds between the same atoms are indistinguishable.
+11. `Lemma126.lean`, `l126_outcome_of_cut_before`: requires `HasCOvChain r n'`,
+    which demands a C-atom strictly below `r`; in the printed case `r = 1`, where
+    the cut atom is `q1` itself or an O-atom of the ov-segment between `q1` and
+    `n`, the paper supplies no such atom, so the assembly cannot be instantiated
+    at the configuration it names first.
+12. `Prop129Transfer.lean`, `tr129NoBondToDeleted`: quantified over every atom of
+    `R.deleted` anywhere in `M`, while the printed sentence is local to the layer
+    being refined; since bonds cross layers here, the global form is not supplied
+    by the paper's construction.
+
+Defects found by direct inspection rather than by the reviewers:
+
+13. `Prop124Run.lean`, `prop124Run_cover_and_good`: the dichotomy
+    `(u1 = u2 and p1 = p2) or p1 != p2` was a hypothesis, and it is strictly
+    stronger than excluded middle. `Prop124Sequence.lean` now models an UP
+    execution as an actual list of steps, proves "an atom is cut only once"
+    (`seq124_step_unique_of_cuts_atom`), and states Proposition 12.2(4) without
+    that hypothesis.
+14. This document claimed Proposition 12.2 clause (1) was complete "for DOWN
+    through `MonoDown.lean`". It was not: `MonoDown.lean` proves only the (MONO)
+    property, and `proposition122Down` packages clauses (2) and (3) alone.
+    `Prop122DownOne.lean` now supplies clause (1) for DOWN.
+15. `Section11Support.lean`, `Prop1124Conclusion.crossing_joined_within_down`:
+    quantifies over every bond between `M_U` and `M_D`, whereas printed page 121
+    says "There exist at least `rho''` bonds between `M_U` and `M_D`, and each
+    such bond is connected to another" -- "such bond" ranges over those `rho''`
+    bonds. The field is therefore stronger than the printed clause, and its only
+    possible input is correspondingly too strong to be discharged by the printed
+    walk argument.
+
+## Review pass 3
+
+A third adversarial review covered the ten modules finished after review pass 2,
+with the same six failure modes. Verdicts: `PLExceptions.lean`,
+`Prop122DownOne.lean`, `Prop124Sequence.lean` and `BondCountBridge.lean` sound
+with notes; `ForestUnion.lean`, `Prop1215Options.lean`, `Prop1217Proof.lean`,
+`Proposition1124.lean`, `Proposition1211.lean` and `Proposition125.lean`
+defective. The findings that are not merely docstring calibration:
+
+16. `ForestUnion.lean`, `forestUnion_isForestIn`: the hypothesis
+    `|X| <= comp A + comp B - comp (A u B)` is, given the other hypotheses, the
+    file's own circuit-rank identity and `recollisionNumber_nonneg`, EQUIVALENT
+    to the conclusion -- a smuggled conclusion. The printed parenthesis of page
+    122 is the implication from the STRUCTURAL condition (each attached
+    component has exactly one crossing bond) to the NUMERIC one, and that
+    implication was absent. It is proved inside `Proposition1124.lean`
+    (`P1124UniqueAttachment`, `p1124_componentNumber_union_add_card_le`), but
+    the other consumer, `Option1Run.lean`'s `Opt1MergeCondition`, used the bare
+    numeric inequality, so Proposition 12.15(3a)'s forest clause was assumed
+    there.
+17. `ForestUnion.lean` header: the claimed "exactly when" is false. Two
+    two-atom forests joined by two crossing bonds have two crossing bonds and
+    merge defect one, hence circuit rank one.
+18. `UDMolecule.lean`, `udOption2AtomIsThreeOrFour`: `state` and `piece` are
+    existentially quantified with nothing tying them to an execution, so the
+    consumer theorem in `Prop1215Options.lean` is provable from the no-deg-2
+    field alone by taking the state to be everything and each piece to be a
+    single atom. The predicate restates "no deg 2 atoms" rather than the
+    printed "each atom in V belongs to a {3} or {4} molecule", which is false
+    for a molecule with a cycle or with two deg 3 atoms by Proposition 12.2(3).
+19. `Prop1215Options.lean`, `O1215Group.isolatedAtZetaD`: the family counted is
+    Proposition 12.13(2)'s ("components of the lower thin layer not joined to
+    the upper thin layer union the middle range") while Option 1(iii) cuts the
+    strictly larger family ("not joined to the upper thin layer union Y"),
+    since Y is a proper subset of the middle range.
+20. `Prop1217Proof.lean`, `q1217InitialLinkData.lines_card`: the printed
+    quarter-density of Proposition 12.15(1c) bounds the particle lines that
+    CARRY an initial link. Proof part 1 then loses members of that set twice --
+    "this m may belong to a {4} molecule but in at most ... cases", and the
+    {33A} branch, for which the paper gives no bound at all. So `lines_card` is
+    not derivable from Proposition 12.15(1), while the module still charges the
+    printed factor 2 and reproduces the printed eighth-density.
+21. `Prop1217Proof.lean`, `q1217WeakDegeneracyData.exceptional`: an arbitrary
+    `Finset` with an assumed cardinality bound; no field says its members are
+    atoms, lie in V, or belong to {4} molecules. The paper derives the exception
+    count FROM the {4} count, which the module proves separately.
+22. `Prop1217Proof.lean`, `q1217_statement`: demands both mutually exclusive
+    printed cases at once, with the two guards unconstrained free propositions.
+23. `Prop1215Options.lean`, `o1215_option2NoThirtyThreeBFortyFour`: (MONO) is
+    assumed per cut piece although the repository derives it
+    (`monoProperty_initialUpState`, `upRun_invariants`).
+
+Two lemmas the reviewers identified as already available in the repository, and
+therefore as gaps that should not have been left open, are now being closed:
+`def128_recollisionNumber_subset_le` gives "a subset of a forest is a forest",
+which discharges `Option1Run`'s three forest hypotheses and
+`Proposition1211`'s `hrhoMono`; and `EntryExit`'s `ee_exists_entry_exit`
+discharges `Proposition1124`'s `P1124FirstExit`.
 
 ## Verification recipe
 

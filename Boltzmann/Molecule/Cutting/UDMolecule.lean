@@ -1,3 +1,4 @@
+import Boltzmann.Molecule.Cutting.Down
 import Boltzmann.Molecule.Cutting.RefinedLayers
 import Boltzmann.Molecule.Cutting.TreeCount
 
@@ -231,7 +232,13 @@ contributes its own UD connection).
 
 *Proposition 12.15(1) and (2).*  `udOption1FourBound` and `udOption2FourBound`
 are the two `#{4}` bounds, `udOption2NoThirtyThreeBFortyFour` and
-`udOption2AtomIsThreeOrFour` the remaining sentences of (2).  For (1),
+`udOption2AtomIsThreeOrFour` the remaining sentences of (2).  The last two are
+statements about the elementary molecules that Option 2 actually produces, so
+each is read off a recorded execution of one of the algorithms of Definition
+12.1: `udUpStepOccursIn` and `udDownStepOccursIn` say that an execution factors
+through the step that cuts a given piece, `fin.remaining = ∅` is the printed
+"cut it into elementary molecules", and `ud_exists_upStep_cut` shows that every
+atom the execution starts from is then cut by one of its steps.  For (1),
 `udProposition1215OneTree` is clauses (a) and (b) for a single chosen particle
 line, `udProposition1215ZeroEnds` is the set `E0`, `udProposition1215EndAt` is
 the phrase "at an atom in `T(p)` or along `p`", `udProposition1215OneLink` is
@@ -240,22 +247,52 @@ assembles them into the two printed counting clauses: at least `rho'''/2`
 chosen particle lines satisfying (a) and (b), and at least `rho'''/4` of the
 chosen lines carrying the initial link of (c).
 
-*What is NOT formalized.*  The cutting sequences of Definition 12.14 are
-recorded by the atom sets each step removes, not run as executions of UP and
-DOWN; the deg-2 sweep of Option 1(ii) enters
-`definition1214Option1Remaining` as an abstract parameter.  The count `#{4}`
-of Definition 8.11 and the initial-link matching of Definition 3.1 are outside
-this import closure, so they enter Proposition 12.15(1) and (2) as the
-parameters `fourCount` and `initialLink`, and the pieces of the Option 2
-cutting sequence enter `udOption2NoThirtyThreeBFortyFour` and
-`udOption2AtomIsThreeOrFour` as indexed families of atom sets.  Connected
-components of `M_U` and `M_D` (`bondComponentNumber`, `componentOfClass`,
-`SameDownComponent`) and the forest clauses (`IsForestIn`) are read with the
-bonds of `M` lying inside the set, not with the bonds surviving in `M_UD`; a
-state-relative component theory does not exist in this development, and
-Proposition 12.17 reads components the same way.  No proof of any clause of
-Proposition 12.15 is claimed: the printed proofs rest on Definition 12.12,
-Propositions 12.9, 12.13, 10.4 and Remark 10.6, which are not available here.
+*What is NOT formalized: the gap list.*
+
+1. The cutting sequences of Definition 12.14 are recorded here by the atom sets
+   each numbered step removes (`definition1214Option1...`,
+   `definition1214Option2...`), not run as executions of UP and DOWN; the deg-2
+   sweep of Option 1(ii) enters `definition1214Option1Remaining` as the
+   abstract parameter `degTwoCut`.  Option 1 IS run as a staged execution on
+   `M` itself in `Option1Run`, which is downstream of this file; nothing here
+   connects the two descriptions.
+2. `#{33B} = 0` for the parts of Option 2 that are cut with DOWN.
+   `udOption2NoThirtyThreeBFortyFour` is stated for one execution of UP, which
+   covers `M~_{>zetaU}` and the closing cut of
+   `M~_{zetaU} u M~_{(zetaD:zetaU)}`; the printed sentence also covers
+   `M~_{<zetaD} u (M~_{zetaD}\V)` and the components of `V`, which Option 2
+   cuts with DOWN.  Proposition 12.2(1) for DOWN, which is what forbids `{33B}`
+   there, is not available in this development, so that half is omitted rather
+   than assumed.
+3. `udOption2AtomIsThreeOrFour` takes the execution of DOWN as the parameters
+   `st` and `fin`.  Nothing here forces `st` to be a component of the set `V`
+   of `definition1214LayerV`, nor forces the executions of the several
+   components to be the ones Option 2(ii) performs; the caller chooses them.
+4. The count `#{4}` of Definition 8.11 over a whole cutting SEQUENCE does not
+   exist in this development.  `UpTrace` counts the `{4}` pieces of a single
+   execution of UP, but Option 1 and Option 2 are sequences of several
+   executions of UP and DOWN on different parts of `M`, so the total enters
+   `udOption1FourBound` and `udOption2FourBound` as the parameter `fourCount`,
+   and `G` enters `udOption2FourBound` as a bare natural number rather than as
+   `definition1214LayerG`.
+5. The initial-link matching of Definition 3.1 is outside this import closure,
+   so it enters Proposition 12.15(1)(c) as the parameter `initialLink`.
+6. In `udProposition1215OneCount` the cut state `state`, the set `Y`, the thin
+   layer `upperLayer` and the atoms `alreadyCut` of the components already cut
+   are parameters.  Nothing in the predicate ties `state` to the molecule left
+   by Option 1, `Y` to Proposition 12.13's `Y`, or `alreadyCut` to the atoms
+   Option 1 removes; in particular the printed identification
+   `M_U \ M~_{zetaU} = Y` of clause (1a) is not expressed, and with `Y = ∅`
+   the clauses (a) and (b) hold vacuously.
+7. Connected components of `M_U` and `M_D` (`bondComponentNumber`,
+   `componentOfClass`, `SameDownComponent`) and the forest clauses
+   (`IsForestIn`) are read with the bonds of `M` lying inside the set, not with
+   the bonds surviving in `M_UD`; a state-relative component theory does not
+   exist in this development, and Proposition 12.17 reads components the same
+   way.
+8. No proof of any clause of Proposition 12.15 is claimed here: the printed
+   proofs rest on Definition 12.12, Propositions 12.9, 12.13, 10.4 and Remark
+   10.6, which are not available in this import closure.
 -/
 
 set_option autoImplicit false
@@ -1169,13 +1206,20 @@ def udInequality1225 {bounds : LayerBounds} (v : ThinLayer bounds → ℝ)
 /-- **Proposition 12.15(1), first sentence.**  "The contribution of cuttings in
 Option 1 to `#{4}` is at most `100(C5*)^{-1} . rho'''`."
 
-The count `#{4}` of Definition 8.11 is not available in this development, so it
-enters as the parameter `fourCount`. -/
+`UpTrace` counts the `{4}` molecules of ONE execution of UP, but Option 1 is a
+sequence of several executions of UP and DOWN on different parts of `M`, and no
+count of `{4}` molecules over such a sequence exists in this development, so
+the total enters as the parameter `fourCount` and is tied to nothing. -/
 def udOption1FourBound (fourCount c5 rhoThird : ℝ) : Prop :=
   fourCount ≤ 100 * c5⁻¹ * rhoThird
 
 /-- **Proposition 12.15(2), second sentence.**
-"`#{4} <= 100(C5*)^{-1} . rho''' + G`". -/
+"`#{4} <= 100(C5*)^{-1} . rho''' + G`".
+
+As in `udOption1FourBound` the total `#{4}` enters as the parameter
+`fourCount`; the printed `G`, "the number of components of `V` that are cut as
+free in Option 2 (ii)", enters as the bare natural number `G` and is tied to
+neither `definition1214LayerG` nor `definition1214Option2CutAsFixed`. -/
 def udOption2FourBound (fourCount c5 rhoThird : ℝ) (G : ℕ) : Prop :=
   fourCount ≤ 100 * c5⁻¹ * rhoThird + (G : ℝ)
 
@@ -1238,10 +1282,11 @@ def udProposition1215EndAt (M : RawIncidence) (Tp : Finset M.Atom)
 > "consider the set `E0` of all bottom free ends `e` at atoms in `T(p)` (or
 > along `p` if `T(p) = empty`) for all the chosen `p`".
 
-`state` is the molecule left by Option 1, in which the form carried by a port
-is read (Definition 8.3(2b)); `chosen` is the set of chosen particle lines and
-`T` the assignment `p |-> T(p)`.  A bottom free end is an edge carrying a free
-nonempty end on a bottom port in the state `state`. -/
+`state` is the cut state in which the form carried by a port is read
+(Definition 8.3(2b)) — in the intended reading the molecule left by Option 1,
+though nothing here forces that; `chosen` is the set of chosen particle lines
+and `T` the assignment `p |-> T(p)`.  A bottom free end is an edge carrying a
+free nonempty end on a bottom port in the state `state`. -/
 noncomputable def udProposition1215ZeroEnds (M : RawIncidence)
     (state : Finset M.Atom) (chosen : Finset M.Line)
     (T : M.Line → Finset M.Atom) : Finset M.Edge := by
@@ -1281,7 +1326,13 @@ existence is clause (1)(a), is quantified existentially.  Both printed
 fractions are recorded: `rho'''/2` bounds the chosen particle lines, and
 `rho'''/4` the sub-collection of chosen lines that carry the initial link of
 (1)(c).  The initial-link matching of Definition 3.1 is not available in this
-import closure, so it enters as the parameter `initialLink`. -/
+import closure, so it enters as the parameter `initialLink`.
+
+SHORTFALL.  `state`, `Y`, `upperLayer` and `alreadyCut` are parameters and
+nothing in the predicate ties them to the cutting sequence of Option 1: the
+printed identification `M_U \ M~_{zetaU} = Y` of clause (1a) is not expressed,
+and at `Y = ∅` clauses (a) and (b) hold vacuously for every choice of
+`chosen`. -/
 def udProposition1215OneCount (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed)
     (initialLink : M.Edge → M.Edge → Prop) (S : Finset M.Line)
@@ -1312,24 +1363,165 @@ theorem ud_udProposition1215OneCount_linked_subset (M : RawIncidence)
   obtain ⟨chosen, hS, hhalf, _, _, linked, hsub, hquarter, _⟩ := h
   exact ⟨chosen, linked, hsub, hS, hhalf, hquarter⟩
 
-/-- **Proposition 12.15(2), first sentence.**  "after Option 2, `M` is cut into
-elementary molecules with `#{33B} = #{44} = 0`."
+/-! ## Proposition 12.15(2): the pieces that Option 2 actually cuts
 
-The pieces of the cutting sequence are indexed by `ι`, `state i` being the
-surviving atom set when the piece `piece i` is cut off.  Only the two vanishing
-counts are asserted; that the sequence exhausts `M` into elementary molecules
-is a property of the indexed family, not stated here. -/
-def udOption2NoThirtyThreeBFortyFour (M : RawIncidence) {ι : Type}
-    (state piece : ι → Finset M.Atom) : Prop :=
-  ∀ i : ι, ¬ M.PieceIsThirtyThreeB (state i) (piece i) ∧
-    ¬ M.PieceIsFortyFour (state i) (piece i)
+Both remaining sentences of Proposition 12.15(2) speak of the elementary
+molecules that Option 2 produces, so each is read off a recorded execution of
+one of the algorithms of Definition 12.1 rather than off an unconstrained
+family of atom sets.  An execution is recorded the way `Option1Run` records the
+ones inside Definition 12.14: a start configuration, a final configuration
+reached along legal steps, and `fin.remaining = ∅` for the printed "cut it into
+elementary molecules", which is what makes the execution exhaust its molecule.
+A piece is tied to the execution by requiring the execution to factor through
+the step that cuts it. -/
 
-/-- **Proposition 12.15(2), last sentence.**  "Moreover, each atom in `V`
-belongs to a `{3}` or `{4}` molecule." -/
+/-- **A step of UP occurring inside an execution.**  The execution from `st` to
+`fin` factors through the step that carries `st₀` to `st₀'` cutting `A`. -/
+def udUpStepOccursIn (M : RawIncidence) (st fin st₀ : UpState M)
+    (A : Finset M.Atom) (st₀' : UpState M) : Prop :=
+  M.UpReaches st st₀ ∧ M.UpStep st₀ A st₀' ∧ M.UpReaches st₀' fin
+
+/-- **A step of DOWN occurring inside an execution.**  The execution from `st`
+to `fin` factors through the step that carries `st₀` to `st₀'` cutting `A`. -/
+def udDownStepOccursIn (M : RawIncidence) (st fin st₀ : DownState M)
+    (A : Finset M.Atom) (st₀' : DownState M) : Prop :=
+  M.DownReaches st st₀ ∧ M.DownStep st₀ A st₀' ∧ M.DownReaches st₀' fin
+
+/-- An atom that a legal step of UP removes belongs to the piece that the step
+cuts off as free. -/
+theorem ud_mem_cut_of_upStep (M : RawIncidence) {st : UpState M}
+    {A : Finset M.Atom} {st' : UpState M} (hstep : M.UpStep st A st')
+    {b : M.Atom} (hb : b ∈ st.remaining) (hb' : b ∉ st'.remaining) :
+    b ∈ A := by
+  classical
+  cases hstep with
+  | @degTwo n _ _ _ =>
+      by_contra hcon
+      exact hb' (Finset.mem_erase.mpr ⟨fun hEq => hcon (by simp [hEq]), hb⟩)
+  | chooseDegThree _ _ _ => exact absurd hb hb'
+  | chooseAny _ _ _ _ => exact absurd hb hb'
+  | @cutSingle m _ _ =>
+      by_contra hcon
+      exact hb' (Finset.mem_erase.mpr ⟨fun hEq => hcon (by simp [hEq]), hb⟩)
+  | @cutPair m k _ _ _ _ _ _ =>
+      by_contra hcon
+      exact hb' (Finset.mem_sdiff.mpr ⟨hb, hcon⟩)
+
+/-- **An atom that an execution of UP removes is cut by one of its steps.**
+This is what makes `fin.remaining = ∅` say that the execution cuts the whole
+molecule into the pieces that its steps produce. -/
+theorem ud_exists_upStep_cut (M : RawIncidence) {st fin : UpState M}
+    (hrun : M.UpReaches st fin) {a : M.Atom} (hfin : a ∉ fin.remaining) :
+    a ∈ st.remaining →
+      ∃ (st₀ st₀' : UpState M) (A : Finset M.Atom),
+        M.udUpStepOccursIn st fin st₀ A st₀' ∧ a ∈ A := by
+  have hrun' : Relation.ReflTransGen M.UpNext st fin := hrun
+  clear hrun
+  induction hrun' using Relation.ReflTransGen.head_induction_on with
+  | refl => intro ha; exact absurd ha hfin
+  | @head s c h' hrest ih =>
+      intro ha
+      by_cases hmem : a ∈ c.remaining
+      · obtain ⟨st₀, st₀', A, ⟨hreach, hstep, htail⟩, hA⟩ := ih hmem
+        exact ⟨st₀, st₀', A,
+          ⟨Relation.ReflTransGen.head h' hreach, hstep, htail⟩, hA⟩
+      · obtain ⟨A, hstep⟩ := h'
+        exact ⟨s, c, A, ⟨Relation.ReflTransGen.refl, hstep, hrest⟩,
+          M.ud_mem_cut_of_upStep hstep ha hmem⟩
+
+/-- **Proposition 12.15(2), first sentence**, printed page 147, verbatim:
+
+> "If `zetaD` exists, then after Option 2, `M` is cut into elementary molecules
+> with `#{33B} = #{44} = 0`."
+
+The predicate is about one execution of UP: `st` is the configuration it starts
+from, `fin` the configuration it ends in, and `fin.remaining = ∅` is the printed
+"cut into elementary molecules" — every atom of `st.remaining` is then cut by
+one of the steps, which is `ud_udOption2NoThirtyThreeBFortyFour_cut`.  Every
+nonempty piece that the execution cuts is required to be elementary in the
+sense of Definition 8.11 and to be neither a `{33B}` nor a `{44}` molecule.
+
+SHORTFALL.  Option 2 cuts `M~_{>zetaU}` and, at the end of Option 2(ii),
+`M~_{zetaU} u M~_{(zetaD:zetaU)}` using UP, but it cuts
+`M~_{<zetaD} u (M~_{zetaD}\V)` and each component of `V` using DOWN.  This
+predicate covers only the parts cut with UP.  The DOWN half is omitted rather
+than assumed, because Proposition 12.2(1) for DOWN, which is what forbids
+`{33B}` there, is not available in this development. -/
+def udOption2NoThirtyThreeBFortyFour (M : RawIncidence)
+    (st fin : UpState M) : Prop :=
+  M.UpReaches st fin ∧ fin.remaining = ∅ ∧
+    ∀ (st₀ st₀' : UpState M) (A : Finset M.Atom),
+      M.udUpStepOccursIn st fin st₀ A st₀' → A.Nonempty →
+        M.PieceIsElementary st₀.remaining A ∧
+          ¬ M.PieceIsThirtyThreeB st₀.remaining A ∧
+            ¬ M.PieceIsFortyFour st₀.remaining A
+
+/-- **"`M` is cut into elementary molecules"** for the execution of UP recorded
+by `udOption2NoThirtyThreeBFortyFour`: every atom the execution starts from is
+cut by one of its steps, inside a piece that is elementary and is neither a
+`{33B}` nor a `{44}` molecule. -/
+theorem ud_udOption2NoThirtyThreeBFortyFour_cut (M : RawIncidence)
+    {st fin : UpState M} (h : M.udOption2NoThirtyThreeBFortyFour st fin)
+    {a : M.Atom} (ha : a ∈ st.remaining) :
+    ∃ (st₀ st₀' : UpState M) (A : Finset M.Atom),
+      M.udUpStepOccursIn st fin st₀ A st₀' ∧ a ∈ A ∧
+        M.PieceIsElementary st₀.remaining A ∧
+          ¬ M.PieceIsThirtyThreeB st₀.remaining A ∧
+            ¬ M.PieceIsFortyFour st₀.remaining A := by
+  obtain ⟨hrun, hfin, hpieces⟩ := h
+  obtain ⟨st₀, st₀', A, hocc, hA⟩ :=
+    M.ud_exists_upStep_cut hrun (a := a)
+      (by rw [hfin]; exact Finset.notMem_empty a) ha
+  exact ⟨st₀, st₀', A, hocc, hA, hpieces st₀ st₀' A hocc ⟨a, hA⟩⟩
+
+/-- **Proposition 12.15(2), last sentence**, printed page 147, verbatim:
+
+> "Moreover, each atom in `V` belongs to a `{3}` or `{4}` molecule."
+
+and, for the reason, printed page 147 again:
+
+> "Each atom in `V` belongs to a `{3}` or `{4}` molecule, simply because `V` is
+> a subset of `M~_{zetaD}` which is a forest, and each component of `V` cut as
+> fixed will have exactly one deg 3 atom, so there will not be any `{2}` or
+> `{33}` molecule by Proposition 12.2 (1)."
+
+Option 2(ii) cuts each component of `V` into elementary molecules using DOWN,
+so the sentence is about the pieces one execution of DOWN actually produces:
+`st` is the configuration it starts from, `fin` the configuration it ends in,
+the execution is complete (`fin.remaining = ∅`), `V` is part of what it starts
+from, and each atom of `V` is cut by a step of THAT execution inside a piece
+that is a `{3}` or a `{4}` molecule.
+
+SHORTFALL.  Nothing here forces `st` to be a component of the set `V` of
+`definition1214LayerV`, nor the execution to be the one Option 2(ii) performs;
+the caller chooses them. -/
 def udOption2AtomIsThreeOrFour (M : RawIncidence) (V : Finset M.Atom)
-    (state piece : M.Atom → Finset M.Atom) : Prop :=
-  ∀ a ∈ V, a ∈ piece a ∧
-    (M.PieceIsThree (state a) (piece a) ∨ M.PieceIsFour (state a) (piece a))
+    (st fin : DownState M) : Prop :=
+  V ⊆ st.remaining ∧ M.DownReaches st fin ∧ fin.remaining = ∅ ∧
+    ∀ a ∈ V, ∃ (st₀ st₀' : DownState M) (A : Finset M.Atom),
+      M.udDownStepOccursIn st fin st₀ A st₀' ∧ a ∈ A ∧
+        (M.PieceIsThree st₀.remaining A ∨ M.PieceIsFour st₀.remaining A)
+
+/-- **The content of `udOption2AtomIsThreeOrFour`.**  Each atom of `V` is cut
+by a step of the recorded execution of DOWN as a one-atom piece, and its degree
+in the configuration that step cuts it from is 3 or 4. -/
+theorem ud_udOption2AtomIsThreeOrFour_singleton (M : RawIncidence)
+    {V : Finset M.Atom} {st fin : DownState M}
+    (h : M.udOption2AtomIsThreeOrFour V st fin) {a : M.Atom} (ha : a ∈ V) :
+    ∃ st₀ st₀' : DownState M, M.udDownStepOccursIn st fin st₀ {a} st₀' ∧
+      (M.pieceDegree st₀.remaining {a} a = 3 ∨
+        M.pieceDegree st₀.remaining {a} a = 4) := by
+  obtain ⟨-, -, -, hV⟩ := h
+  obtain ⟨st₀, st₀', A, hocc, hmem, hshape⟩ := hV a ha
+  rcases hshape with ⟨n, hA, hdeg⟩ | ⟨n, hA, hdeg⟩
+  · have han : a = n := Finset.mem_singleton.mp (hA ▸ hmem)
+    subst han
+    subst hA
+    exact ⟨st₀, st₀', hocc, Or.inl hdeg⟩
+  · have han : a = n := Finset.mem_singleton.mp (hA ▸ hmem)
+    subst han
+    subst hA
+    exact ⟨st₀, st₀', hocc, Or.inr hdeg⟩
 
 /-! ## A UD molecule exists
 
