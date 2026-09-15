@@ -210,22 +210,52 @@ remaining obstacle to an unconditional source Proposition 11.24.
 
 ## Verification and commit records
 
-Final integration verification is recorded after the production source freeze.
-The previous 113 production files retain their strictly compiled source
-hashes. Every new production file is separately checked with
-`lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
-The final consolidated manifest binds every production source hash to a
-successful log with those exact flags. Full `scripts/verify.sh` is run after
-committing the generated umbrella and both public declaration registries.
+`bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
+`25dec8c85f7471e8d8654fda673e471557f580f9`. The successful log includes:
 
-Local verification artifacts are in
+- Build completed successfully (10349 jobs).
+- Umbrella import check passed (1693 modules).
+- Trust audit passed (1694 Lean files).
+- Import-layer check passed (1693 modules, 3436 internal edges).
+- Axiom audit passed (13249 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
+- English-documentation check passed (20 files).
+- Documentation-link check passed (20 files, 158 local links).
+- Blueprint declaration check passed (15402 declarations).
+
+All 147 production source hashes match successful executions of
+`lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
+The script's optional explicit Examples target was skipped because
+`Boltzmann/Examples.lean` is absent; production-file strict compilation was
+performed separately for every Toy module.
+The consolidated manifest verifies the 113 unchanged production source/log
+hashes from the previous pass and includes a fresh sequential strict run of
+all 34 new production files. No source changed during its strict compile.
+The full build ran after these strict checks, without concurrent Lean object
+writes. Only `Classical.choice`, `Quot.sound`, and `propext` are admitted by
+the existing public axiom audit; no project axiom is introduced.
+
+This final status-only edit records the completed verification. Production
+sources, umbrella imports, and both public declaration registries retain the
+content verified by the full script. English documentation, document links,
+generated imports, source/log hashes, declaration inventories, allowed file
+scope, and clean working-tree state are checked after recording it.
+
+Local artifacts:
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/resumed`.
-The final `commits.txt`, `sources.txt`, `public-declarations.txt`,
-`production-strict-manifest.json`, and `SHA256SUMS.txt` provide the full
-commit sequence, source hashes, explicit declaration names, and log hashes.
-Read-only source, goodness, and parameter-quantifier audit reports are
-retained with their snapshots; the source list and final strict manifest
-identify the final production state.
+The delivered `commits.txt`, `sources.txt`, `public-declarations.txt`,
+`production-strict-manifest.json`, and `SHA256SUMS.txt` contain the complete
+commit sequence, all production source hashes, all 1,197 explicit public
+names, and the verification log hashes. Earlier logs referenced by the
+consolidated manifest remain in the parent verification directory.
+
+| Artifact | SHA256 |
+| --- | --- |
+| `full-verify.log` | `ed1e8551c815c2d463bae18d883278a5da285157e28974aa8cf3baf4c375c43d` |
+| `production-strict-manifest.json` | `c0543559c260d014b1ec22b3a9955d49cad8460351d6d43aa006953503ad7d9b` |
+| `production-strict-run.log` | `d9422478da2b4550d0daeba4a4ea6dcce943578f768dfe3129ea5eb022cf49a8` |
+| `section11-source-audit.md` | `af847d47bfa50d5418c18346fcd4226af6cc1b4be2d19b7463aff261a7dab4f2` |
+| `section11-goodness-review.md` | `eb12f3525622fc9f6b712c9b8cafa2494f47d6ad9eec1b09ff0838def26b7805` |
+| `section11-source-quantifier-review.md` | `d0ec5ec20fbc371a743848082be4dc5544ccd87febbb22deff4b2734a0d66a4d` |
 
 ### Commit sequence through source integration
 
@@ -260,6 +290,7 @@ status-only commits.
 | `768eef2` | Attach exact F carriers and actual nested good-output semantics |
 | `9ae1713` | Construct actual cycle and connection routes for the conditional source paired-bond bound |
 | `43b135b` | Verify exact finite F membership and quantified upper-incidence obstruction |
+| `25dec8c` | Register complete toy source bridges and document the exact remaining incidence premise |
 
 ## Source and explicit public declaration inventory
 
