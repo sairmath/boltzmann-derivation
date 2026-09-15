@@ -182,22 +182,28 @@ theorem toyThreeComp_sweep_exists (M : RawIncidence)
     (st : ToyThreeCompState M) (hinv : M.ToyThreeCompSweepInvariant S₀ A st) :
     ∃ steps fin, M.ToyThreeCompRun st steps fin ∧
       M.ToyUpRun st.up (steps.map fun entry => (entry.1.up, entry.2)) fin.up ∧
-      M.ToyThreeCompSweepInvariant S₀ A fin ∧ fin.up.remaining ∩ A = ∅ := by
+      M.ToyThreeCompSweepInvariant S₀ A fin ∧ fin.up.remaining ∩ A = ∅ ∧
+      ∀ entry ∈ steps, entry.1.up.focus ⊆ A := by
   classical
   generalize hmeasure : M.upMeasure st.up = fuel
   induction fuel using Nat.strong_induction_on generalizing st with
   | _ fuel ih =>
       by_cases hempty : st.up.remaining ∩ A = ∅
-      · exact ⟨[], st, ToyThreeCompRun.nil st, ToyUpRun.nil st.up, hinv, hempty⟩
+      · exact ⟨[], st, ToyThreeCompRun.nil st, ToyUpRun.nil st.up, hinv, hempty, by simp⟩
       · obtain ⟨cut, st', hs, hup, hinv'⟩ := M.toyThreeComp_sweep_progress
           hpath hacyclic hC htop hbottom hAS hAconn hmarked hAbottom st hinv
           (Finset.nonempty_iff_ne_empty.mpr hempty)
         have hlt : M.upMeasure st'.up < fuel := by
           rw [← hmeasure]
           exact hup.upMeasure_lt hinv.up.focus_subset
-        obtain ⟨steps, fin, hrun, huprun, hfin⟩ := ih _ hlt st' hinv' rfl
-        exact ⟨(st, cut) :: steps, fin, ToyThreeCompRun.cons hs hrun,
-          ToyUpRun.cons hup huprun, hfin⟩
+        obtain ⟨steps, fin, hrun, huprun, hfinInv, hfinEmpty, hfocusAll⟩ :=
+          ih _ hlt st' hinv' rfl
+        refine ⟨(st, cut) :: steps, fin, ToyThreeCompRun.cons hs hrun,
+          ToyUpRun.cons hup huprun, hfinInv, hfinEmpty, ?_⟩
+        intro entry hentry
+        rcases List.mem_cons.mp hentry with rfl | htail
+        · exact hinv.focus.trans Finset.inter_subset_right
+        · exact hfocusAll entry htail
 
 /-- Definition 11.17(1)–(4): a selected connected no-bottom set containing
 exactly two marked atoms admits a finite source-prescribed sweep, with every
@@ -231,7 +237,7 @@ theorem toyThreeComp_selected_region_sweep (M : RawIncidence)
     · simpa only [start, Finset.empty_sdiff, Finset.sdiff_empty] using hnoTop
   have hinv : M.ToyThreeCompSweepInvariant S A start :=
     ⟨rfl, rfl, Finset.Subset.refl _, by simp [start], huinv, hmono⟩
-  obtain ⟨steps, fin, hrun, huprun, hfinInv, hfin⟩ := M.toyThreeComp_sweep_exists
+  obtain ⟨steps, fin, hrun, huprun, hfinInv, hfin, _⟩ := M.toyThreeComp_sweep_exists
     hpath hacyclic hC htop hbottom hAbottom.1 hAconn hmarked hAbottom start hinv
   have hselect : M.ToyThreeCompStep (M.toyThreeCompInitial S) ∅ start :=
     ToyThreeCompStep.select rfl rfl hAbottom hAconn htwo
