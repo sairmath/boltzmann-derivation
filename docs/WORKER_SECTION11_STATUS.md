@@ -768,58 +768,56 @@ states or the missing upper-atom incidence in Proposition 11.24.
 
 ## Verification and commit records
 
-The recorded full verification below is the preceding three-file support
-checkpoint. The new scaling module has passed strict compilation; its
-complete integration verification will be recorded after the script ends.
-
 This is a verified direct continuation checkpoint. The original no-loss
-Proposition 11.24 remains open, and the user-requested fifteen-minute
-heartbeat remains active. Current direct work concerns original goodness
-support and strict collision feasibility; unrelated upstream interface
-reviews are no longer the primary workflow.
+Proposition 11.24 remains open. The user-requested fifteen-minute heartbeat
+remains active and direct mathematical work continues. Existing generic
+upstream interfaces and previously verified finite certificates are not
+being reaudited or recompiled without a new relevant change.
 
 `bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
-`8231c3105d453f44c422c5543fded23ace5e8d5f`. Its successful log includes:
+`e4b3d77fdbc64a73379004ad4d0368bbc909e7c1`. Its successful log includes:
 
-- Build completed successfully (10393 jobs).
-- Umbrella import check passed (1737 modules).
-- Trust audit passed (1738 Lean files).
-- Import-layer check passed (1737 modules, 3526 internal edges).
-- Axiom audit passed (13434 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
+- Build completed successfully (10394 jobs).
+- Umbrella import check passed (1738 modules).
+- Trust audit passed (1739 Lean files).
+- Import-layer check passed (1738 modules, 3527 internal edges).
+- Axiom audit passed (13438 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
 - English-documentation check passed (20 files).
-- Documentation-link check passed (20 files, 202 local links).
-- Blueprint declaration check passed (15587 declarations).
+- Documentation-link check passed (20 files, 203 local links).
+- Blueprint declaration check passed (15591 declarations).
 
-All 191 production sources match successful executions of
+All 192 production sources match successful executions of
 `lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
-The consolidated manifest rechecks the source and log hashes of the 188
-unchanged modules from the preceding production checkpoint and records
-three newly completed strict compiles, each with empty warning/error output
-and explicit olean generation. No production source changed during its
-strict check. The full build ran after all production writers were frozen,
-with no concurrent Lean object writes in this worktree.
+The consolidated manifest rechecks 191 unchanged source/log records and
+records the newly completed strict compile of ToyGoodnessScaling, with
+empty warning/error output and explicit olean generation. The immediately
+preceding support checkpoint contains the three other new modules from
+this direct continuation. No production source changed during its strict
+check; all source and object writers were frozen before the full build.
 
 The optional Examples target is absent, as reported by the existing script;
-the separate per-production strict records cover every Toy module. The
-public audit permits only Classical.choice, Quot.sound and propext, with
-no project axiom. The later status-only commit preserves the production,
-umbrella and registry content verified by the full script. Documentation,
-imports, source/log hashes, public inventory, allowed scope and cleanliness
-are checked again after recording the status.
+separate per-production strict records cover every Toy module. The public
+audit permits only Classical.choice, Quot.sound and propext, with no project
+axiom. The later status-only commit preserves the production, umbrella and
+registry content verified by the full script. Documentation, imports,
+source/log hashes, public inventory, allowed scope and cleanliness are
+checked again after recording the status.
 
-Artifacts are in
-`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-023`.
-They contain the complete commit sequence, 191 source hashes, all 1,382
-explicit public names, the consolidated strict manifest, verification logs,
-and independent source/support reviews. Earlier manifest-referenced logs
-remain in their original verification directories. Historical report
-limitations are superseded only by the specific new results stated above.
+Latest artifacts are in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-024`.
+They contain the complete commit sequence, 192 source hashes, all 1,386
+explicit public names, the consolidated strict manifest and verification
+logs. The four-module direct investigation's source/support and rational
+collision diagnostics are in heartbeat-023; the scaling theorem and its
+independent review are in heartbeat-024. Earlier manifest-referenced logs
+remain in their original verification directories. Ordinary-arithmetic
+physical diagnostics are never counted as production Lean declarations.
 
 | Artifact | SHA256 |
 | --- | --- |
-| `full-verify.log` | `ab14f4e0edeb973c879128b48ef28a45113db600b0b92122a9a691262604eae8` |
-| `production-strict-manifest.json` | `2f4a59788880060ea5dd6d6c413a0a5d5138e8b0389f7b6fbcde25b74124efeb` |
-| `production-strict-run.log` | `7ba89de16ab28738b7fa07bb3e1c89eba8a90867fa9c1e36860a42ea86a67f46` |
+| `full-verify.log` | `0711feba9116a2fd500d080107c4cea0f1f50e5b1da4b0c8543356f0545a456c` |
+| `production-strict-manifest.json` | `60f24843bef4865fe5f761e30c464bbbea2115bea08eea26eeebd5aaa98763d9` |
+| `production-strict-run.log` | `dada1148bea98f65a28ab2047a8144d9e2c8a3118507703094ba1f4df76b7f64` |
 
 ### Commit sequence through source integration
 
@@ -898,6 +896,9 @@ The artifact `commits.txt` also includes the later status-only commit.
 | `59b6038` | Prove all-piece goodness ignores isolated atom coordinates |
 | `e0efa9c` | Extend literal toy goodness to an open splitting neighborhood |
 | `8231c31` | Register isolated-coordinate and open-support toy goodness theorems |
+| `5327fca` | Record verified open-support progress and exact remaining source boundary |
+| `e1b5e4c` | Prove the quantitative obstruction to scaled 33B goodness |
+| `e4b3d77` | Register the exact 33B scaling exclusion and its source scope |
 
 ## Source and explicit public declaration inventory
 
