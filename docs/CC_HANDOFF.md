@@ -7,22 +7,24 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C383 milestone, based on verified C382 `27f4a54`, proves literal
-piece, edge and normalized bottom readers for the constructed full single-C
-reduction, including the exact absolute-clock shear. Explicit head-on data
-inhabit this reduction in every paper dimension with positive diameter;
-contact and reduction certificates are derived, not supplied.
-Two actual admissible extensions of the same closed history disagree on
-the global terminal collision. This disproves that particular history
-detector, NOT prescribed dynamics or the paper. Next establish interior
-event locality and a source-exact prescription bridge, including the
-actual piece carrier and the separate zero-layer band convention.
-C382's actual singular-measure endpoint restriction equality remains
-proved. Cross-component tie nullity is the next independent measure route;
-same-component ties, general O grazing, general label readers, arbitrary
-fixed ends and the printed-minus/proof-plus input issue remain open.
-The complete regular-extension event is not yet the physical indicator.
-Exact freezes and verification evidence are in the C383 section below.
+The C384 milestone, based on verified C383 `d063b7c`, proves nullity of
+fixed countable time differences across distinct complete components,
+both for ordinary complete-extension bottom volume and the actual original
+singular associated measure. Same-component ties remain open.
+Strict-past collisions are history-local. A literal history-only free
+continuation is now proved globally admissible with exactly the original
+strict-past velocity discontinuities, including terminal time zero.
+Actual completed atoms are downward closed and satisfy combinatorial
+readiness, but no history-reduction oracle is constructed.
+Next construct general multi-event trajectories and their actual maximal
+pieces/event bijections, then the source-exact prescription bridge.
+The separate zero-layer band/empty-view convention is unchanged.
+C383's inhabited one-C reduction and exact readers, and C382's actual
+singular-measure strict/closed endpoint equality, remain valid.
+General O grazing, label/bottom readers, arbitrary fixed ends and the
+printed-minus/proof-plus input issue remain open. Complete regular
+extension is not yet the physical indicator. Exact freezes and staged
+verification evidence are in the C384 section below.
 No Proposition 7.5 is closed. Preserve external workers and the unrelated
 work-split edit. No push.
 
@@ -14493,6 +14495,107 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 384: component-time and history-locality handoff (2026-09-15)
+
+Based on verified C383 `d063b7c`.
+
+C838 constructs exact measurable clock equivalences on all original edge
+phases, real atom times and bottom ends, independently for each COMPLETE
+edge-incidence component. Actual port ownership derives local C/O
+regularity in both directions. Ordinary all-bottom volume is preserved,
+including empty ends; no initial-link graph or cluster replaces components.
+
+C840 proves that existence of a complete matching regular state with a
+fixed difference between atom times in DISTINCT complete components is
+bottom-null. Two shifted witnesses are unshifted to the same bottom;
+proved complete-state uniqueness makes each real-shift section
+subsingleton. Measurable Fubini and the actual bottom measure-preserving
+map give nullity. A fixed countable difference set remains outside AE,
+then finite atom-pair intersections control EVERY matching complete state.
+C844 transports this result through the already proved exact time-event
+formula for the ORIGINAL full-star/all-real-time singular associated
+measure. In particular cross-component atom-time ties are null for this
+actual measure, not by pulling ambient time-null sets through Dirac mass.
+
+C839 proves ordered pair/normal collision locality strictly before the
+end of a closed trajectory prefix, and constructs the actual strict-event
+occurrence equivalence with literal times. It deliberately excludes the
+terminal boundary exposed in C383.
+
+C841 defines a literal history-only free continuation, equal to the
+entire closed history and freely transporting its terminal values after
+the endpoint. C843 derives ALL five original AdmissibleTrajectory fields
+from original admissibility; an AdmissibleHistory corollary eliminates its
+extension witness only in the proof, never in the trajectory data.
+Velocity discontinuities are exactly the original ones strictly before
+the terminal time. The affine breakpoint set is the original discrete set
+intersected with the strict prefix: no terminal singleton is adjoined and
+no false finite/closed consequence is drawn from discreteness. Position
+continuity and left velocity continuity derive the crossing-interval
+endpoint phase. Terminal time zero remains included.
+
+C842 constructs the actual reduction's finite set of atoms completed
+strictly before a query. Parent-time order implies strict precedence
+order and downward closure; each actual C atom is enabled, under the
+existing combinatorial predicate, at its own event time. This does not
+construct an admissible-history reduction or a governing oracle.
+
+Remaining frontier: same-component ties and general O grazing are NOT
+removed. The actual complete regular-extension event is not yet the
+physical indicator. General multi-event realization, maximal-piece/event
+bijections, normalized-label/bottom readers and a source-exact prescribed
+gate remain open. Strict-past history locality does not repair the old
+all-extensions terminal detector. The separate literal zero-layer band
+and empty-view convention below tau still require source reconciliation;
+no layer index is silently changed. C382's actual strict/closed endpoint
+measure equality is retained. Arbitrary fixed ends and the independent
+printed-minus/proof-plus input issue remain open. No Proposition 7.5,
+Proposition 7.2, Theorem 1 or whole-paper closure is claimed.
+
+Seven modules contain 1,184 lines / 60,450 bytes: twenty-nine public
+declarations (five definitions, twenty-four theorems) and nine private
+theorems. All seven ignored prototypes passed strict Lean with trust zero,
+warnings as errors and autoImplicit false. An abstract literal bottom
+reader isolates component-pulse elaboration; private shift-section
+factoring and typed measurable events avoid quotient normalization at
+default resources. Literal-function readers and endpoint equalities were
+made explicit. No premise was strengthened, no conclusion weakened, no
+resource limit increased and no linter disabled. Production, umbrella and
+staged full-gate evidence is recorded before committing.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the existing ten-minute heartbeat
+remains active. No push, worker merge or usage reset is part of this node.
+
+C384 preflight and independent saved-blob receipt:
+- Base commit: `d063b7c9b141ad5793ba78e1ad27c2ff3b82404d`.
+- Reviewed staged tree: `2bda4c2c99cc7520fcbbc99db1006ece9086cda8`.
+- All seven production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and eight empty logs.
+- The stable-stage full preflight passed all ten checks: 10,353 build jobs,
+  1,697 modules, 1,698 trust-audited Lean files, 3,456 internal import edges,
+  12,978 public axiom-audit declarations and 15,131 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c384.Dlbon7/verify-preflight.log`;
+  653 lines / 57,914 bytes; SHA256
+  `f2ec92ce2997afe72232a937ae40ee79c730058449e71cb01fbab1efe41e2c5f`.
+- Independent immutable saved-blob QA passed the exact fourteen-path scope,
+  seven source hashes, 1,184-line / 60,450-byte census, twenty-nine public
+  names and nine private theorems, exact registration in both complete
+  duplicate-free registries, source fidelity and historical preservation.
+- Component-nullity and its actual singular-measure transfer, strict-past
+  locality, all five free-continuation admissibility fields, and actual
+  combinatorial readiness were checked without physical-indicator claims.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
 
 ## CYCLE 383: inhabited reduction and history-interface handoff (2026-09-15)
 
