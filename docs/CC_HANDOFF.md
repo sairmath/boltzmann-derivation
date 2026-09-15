@@ -7,17 +7,18 @@ audit trail.
 
 ## Current operational frontier (2026-09-14)
 
-C358 is the current verified production milestone, based on worker merge
-`0bff1e4`. It closes the smallest-atom inherited-order and ordinary closed-time
-coordinate dependencies of Proposition 7.5, including head-dependent Tonelli
-for the O-input. The generic C/O structural wrapper preserves the original
-removed kind and retained atom/order/layer data; its O-deletion certificate
-explicitly starts at the retagged source.
+C359 is the current verified production milestone, based on C358
+`8390419`. Generic original-source C/O time transport is now exposed.
+The smallest-O branch has exact non-bottom edge and phase decomposition,
+product-volume preservation and ordinary Tonelli. The outgoing boundary
+chart reads original upper phases at both target replacements and agrees
+with the integration tail on every non-bottom target edge.
 
-Next expose the generic time API, then prove actual phase-space and
-trajectory-indicator bridges. Singular-kernel endpoint control and
-equations (7.13)/(7.15), Proposition 7.5 and Theorem 1 remain open. The five
-modules and 186 public declarations are listed in the C358 entries below.
+Next audit/promote the C702 retained-reader prototype below, lift the phase
+API to the generic C/O input, combine time and phase, and transport singular kernels through the
+updated boundary and prove the physical indicator recursion. Strict/closed
+endpoint control, equations (7.13)/(7.15), Proposition 7.5 and Theorem 1 remain
+open. Four modules and 81 declarations are listed in the C359 entries below.
 Keep external cutting work independent and preserve the unrelated
 `docs/PARALLEL_WORK_SPLIT.md` edit unstaged. No push.
 
@@ -14366,6 +14367,72 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 359: outgoing phase and integration-coordinate handoff (2026-09-14)
+
+Base: C358 commit `8390419350a31785d272582a6f22d8398b4ff889`.
+Locked source: Definition 7.3 and Proposition 7.5 proof parts 2--3,
+printed pages 64--67, especially (7.13)--(7.14). The complete context was
+reread and printed page 66 was visually checked. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C695 is now production `Definition75SmallestAtomTimeBridge`, not an open
+time-interface task. Use its generic input's original-integrand
+`lintegral_source_closedDomain_eq_iterated`.
+
+For the O phase step, `nonBottomEdgeEquiv` is the exact (7.13) edge split.
+`nonBottomPhaseMeasurableEquiv` and
+`lintegral_nonBottomPhase_eq_iterated` provide actual phase coordinates,
+product-volume preservation and ordinary Tonelli. The tail equals
+`ODeletion.upperRepresentativePhaseTransport` at every non-bottom target
+edge. The latter transport reads original upper phases at replacement edges.
+Do not use the canonical lower representative as the new outgoing boundary.
+
+Next expose the phase results on the original-source generic C/O input,
+combine the exact phase/time charts, and transport each retained atom's
+phase readers and kernel through that boundary update. The singular-kernel
+factorization and physical indicator recursion remain the substantive
+dependencies; an ordinary Lebesgue Tonelli identity does not prove them.
+
+The four sources have 81 public names and no new structural hypotheses.
+Source hashes, namespace census and explicit scope are in the C359 freeze.
+All shared builds, registries, ledgers and Git remain root-owned.
+
+Next verified prototype, not part of C359:
+`ScratchC702Definition75SmallestOAtomRetainedPhaseReaders.lean`, 158 lines,
+7,239 bytes, SHA256
+`22bb8996cd52bce864851325b062fbcf7dfd4fdbc35084a106f81ee858fddfba`.
+Worker strict trust-zero compilation passed silently. Its eight public
+declarations exclude both lower edges from retained-port readers and prove
+exact retained-port, target-port, incoming-pair and outgoing-pair phase
+transport. It requires independent review and registration before promotion.
+It does not identify an arbitrary source branch presentation with the
+transported target presentation and does not prove an atom-kernel identity.
+
+These results do not transport singular atom kernels, justify strict/closed
+endpoint replacement, or prove the physical indicator recursion. The
+phase-integration split remains O-input-specific; the generic C/O time API
+does not silently supply its phase analogue. No complete (7.13)--(7.16),
+Proposition 7.5 or Theorem 1 is claimed. Preserve external cutting/Fable
+ownership and the unrelated unstaged `docs/PARALLEL_WORK_SPLIT.md` edit.
+Local checkpoint only; no push.
+
+C359 verification receipt: all four production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. Staged ten-gate verification passed: 10,211 build jobs, 1,555
+production modules, 1,556 trust-scanned Lean files, 3,187 internal edges,
+12,319 public axiom-audited declarations and 14,472 blueprint names.
+The axiom surface uses only `propext`, `Classical.choice` and `Quot.sound`.
+English checks passed for nineteen documents and link checks for 380 files
+with eleven local links. The standard script skipped the absent Examples
+target. Independent staged QA passed all eleven intended paths, exact
+81-name registration, every frozen hash/count and scope calibration.
+
+The 648-line, 57,497-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`dfe2f29b2fe3b9eb1236d7add5d689b3a9d0afe938de6e7b79f59bbae0decda1`.
+After saving this receipt, rerun the same gates on the final staged index
+before committing. Production source hashes remain unchanged.
 
 ## CYCLE 358: smallest-atom structure and time-domain handoff (2026-09-14)
 
