@@ -52,28 +52,40 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderLinearExceptionalTopology.lean` | `ffc21024d3a4e39040ed706c008d619c68859ee3979363a1406e0aa03b84d132` |
 | `AlexanderLocalJacobianMeasure.lean` | `0220956aba7a7e1e045ec4e7c92fc40d97864fd69f1721f370a09b479562a1ba` |
 | `AlexanderLocalWordTopology.lean` | `69213986a7ebc2c31fce0e6555f4cdbe7bb328ba0e3e155eb7650334af5db03c` |
+| `AlexanderMatchingBackwardAnchor.lean` | `42804ad89c8b9c4403b3208cee2eda9c528a110303a97d2157d7de46d1ed618f` |
+| `AlexanderMatchingBackwardAnchorGluing.lean` | `2db66e9d284c9bc0fd1a9c534ce487b4e2e927796c4774da2aa747b97fad1df5` |
+| `AlexanderMatchingBackwardAnchorLeftInverse.lean` | `3b0e8d29fe2d1865b1cb47bc5f0983315b1440951465cfca7eb0163e09aed931` |
+| `AlexanderMatchingBackwardAnchorRightInverse.lean` | `b9edb647bf8c9011cbc49b9ce837b3d881da581b082aad7d3fe396ec12cf5a03` |
 | `AlexanderMatchingBoundaryUpdates.lean` | `d4eb247d0e505b5bd02c29ad3f01651d63fc5ecd9bbe59108b58bd98eaa9c60d` |
 | `AlexanderMatchingCandidate.lean` | `3d252e65ea46b6894adace06469168b08a543d0d7c5264232803ed42fb6f77a9` |
 | `AlexanderMatchingChronologyDomain.lean` | `c1460ab93c037041ae938306af953ab60036cca91499fe33914c141c3c28e4f2` |
 | `AlexanderMatchingEndcaps.lean` | `0689b9275a0726e67364548eb9386c60b5b755eb4426c17c8d75dbbda3449f66` |
+| `AlexanderMatchingFixedTimeInjectivity.lean` | `a9a4092b046266cb0be81a047671160097a3d2086f6082dfc823b58cdf72c19e` |
 | `AlexanderMatchingLocalComparison.lean` | `ffb359802dbf2a25c0741939b64ee12f99c39d7836720e91e0333cd8ea765a9f` |
 | `AlexanderMatchingLocalInterval.lean` | `57efaa27da64f3b82684bc64627a2bcdb00b1f6dc1c2112a2ade27f65ba9a907` |
+| `AlexanderMatchingOpenEmbedding.lean` | `f9ee6a4c94fde61c63b1503b78b0cd83e64bd69514abe0c37e2cb4db4ecc5fed` |
 | `AlexanderMatchingOrdinaryState.lean` | `b3228dc2a4e1ec4ed01588915960d9e88b267bfa015d88c331538122a756a8eb` |
 | `AlexanderMatchingPositionContinuity.lean` | `88ab0ca191fbf4102c55779551451c10cd443a108dcbc3337bdf5b4a581dfdf3` |
 | `AlexanderMatchingQuotientContinuity.lean` | `bf6b2a4a061edd57ce485de84a41839055c87e2a34315f19d7138f0d99281411` |
 | `AlexanderMatchingSectorGluing.lean` | `ff63f8ae36cfd50b80e4a680e5bd3c40a75cbf48e7c6146388f7622e1d159a2a` |
 | `AlexanderMatchingSectors.lean` | `f3319f12c29cc58844e685303db2d75646f180099d4b417b1408592d7339f7dd` |
+| `AlexanderMatchingTopologicalCharts.lean` | `2a7a11537bc3302ca3e769b7fa1989926d1b727d1b9c517ba3069756460ae69f` |
 | `AlexanderModifiedCollisionCrossing.lean` | `901a3af2555c2c0e8c1ac73d800a95e2682ab43546ddb2bdbc50b69a80d52eb1` |
 | `AlexanderModifiedLocalUniqueness.lean` | `d3aaa432180b07db25ad762a6f59f9029bd550e2f28c4f185ff849902e4ee30d` |
 | `AlexanderModifiedUniqueness.lean` | `91e0abf0a1aae1c7e68dc0bf282a70203d49cabd44dcf25c9d2d42515a41b5ae` |
 | `AlexanderNonoverlapSupport.lean` | `1a288cff710205a2a51d8eccb772577b51cf261fa86508d54e1f932eddf63575` |
 | `AlexanderOneCollision.lean` | `443f868ee0e09325106a399b4eacd526491241fad942124d491e49edc5848759` |
+| `AlexanderOneCollisionBoundaryAlgebra.lean` | `95ff5780b2bd00aa7964db90685b7450bb50ba70271f1cb53c522ad64479cbaa` |
 | `AlexanderOneCollisionInverse.lean` | `2be6ac2c442ae0790f448e2a557a093a08a90d37cb7bfa1a2a7b99cd41d33651` |
 | `AlexanderOneCollisionJacobian.lean` | `9e04580f5fd04f2bef92134a4f363d47525a0be1c015938ad82401fee7cdd71a` |
 | `AlexanderOneCollisionNullPullback.lean` | `81595a1e23f40324829f610d3c6c7148ff282d7156de6a91f00172812858fd9f` |
+| `AlexanderOneCollisionPairCongruence.lean` | `72e92ed1b0f52439e88e525551472ecaed851587caeaa2cf0cdf6009ea41545f` |
 | `AlexanderOneCollisionPairLocal.lean` | `030abbf19719e0530ed7991934bc0c910f8e71e3ee5b93c8e5de8ec4ad6f7d47` |
+| `AlexanderOneCollisionRawSmooth.lean` | `eb5eb311cbdf2f278e95d349c917d9adf5191674d331c6181cbed977192d68a7` |
 | `AlexanderOneCollisionRealization.lean` | `3c6da8b9b020c925b72cd128d6b47e924643834c333ecd98467214fcd75225f2` |
+| `AlexanderOneCollisionRootNonnegative.lean` | `36d89034123be04132b0ff5231841333fb4dcd4c798029b9a7792586a212ea5a` |
 | `AlexanderOneCollisionSeparation.lean` | `43065d1bfa8bb9896da9011b153e1ccdb77d144e43a2b6a94fc593d77937af36` |
+| `AlexanderOneCollisionSymmetries.lean` | `ec0928ba51e173948419dcff247ca74eeba330e99f23746c1b2b801b1289821f` |
 | `AlexanderOneCollisionVolume.lean` | `59fb549d11021ac7df00582d969fc938865688ef54d0725824bfcd7bae582f31` |
 | `AlexanderOrdinaryIncomingEquiv.lean` | `82d8543319e38d8927b6adea9af6f49f4b45454824d54fc06874dc914bc06a0c` |
 | `AlexanderOrdinaryIncomingNormalForm.lean` | `d675096b6a89dcfe269c5ed8c6cbb4edbb7af1b8aa218e81d5d2c6031a8cb5a6` |
@@ -105,6 +117,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderOriginalOneCollisionLocalInterval.lean` | `690c06f3847661f4eadeca71bbeeb287caeb72fd0941c150633ecf6c5ae57b40` |
 | `AlexanderOriginalOpenIntervalAffine.lean` | `8a42c7e7df44201740cdce2834b2ffb25c8887ec7c83562461b2f8c9b14c08a1` |
 | `AlexanderOriginalOpenIntervalBackwardUniqueness.lean` | `32dc7a9c7761858eacced8fd5549f416cd00228643d6de0fc5b05ea3dc102090` |
+| `AlexanderOriginalOpenIntervalFiniteContacts.lean` | `20a8edd3d5c38c08b6e4f24f7a88d21fcf913d3773739e3fd9c58b92fe92ed30` |
 | `AlexanderOriginalOpenIntervalGap.lean` | `c1adeb3cb571c114547015397fd0d69c2210775687cd8981d5df1e07100dbdda` |
 | `AlexanderOriginalOpenIntervalIncoming.lean` | `a83ea5a05ae511d81cdce2cf1d753d8ea19d9147e5fd21e56012ca7df8ea759d` |
 | `AlexanderOriginalOpenIntervalLeftAffine.lean` | `b3bee269ea5af935fb029d9068e2d3471444c0588417af34bcd029268bf49717` |
@@ -593,6 +606,34 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.isSigmaCompact_alexanderRationalWordMap_localPreimage` — [source](../Boltzmann/HardSphere/AlexanderLocalWordTopology.lean#L59)
 - `Boltzmann.HardSphere.isSigmaCompact_alexanderLocalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderLocalWordTopology.lean#L89)
 
+## AlexanderMatchingBackwardAnchor.lean
+
+- `Boltzmann.HardSphere.matchingBackwardAnchorEdgeDomain` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchor.lean#L45)
+- `Boltzmann.HardSphere.isOpen_matchingBackwardAnchorEdgeDomain` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchor.lean#L57)
+- `Boltzmann.HardSphere.matchingBackwardAnchorTestDomain` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchor.lean#L104)
+- `Boltzmann.HardSphere.isOpen_matchingBackwardAnchorTestDomain` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchor.lean#L125)
+- `Boltzmann.HardSphere.matchingBackwardAnchor` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchor.lean#L162)
+- `Boltzmann.HardSphere.matchingBackwardAnchor_apply_of_contains` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchor.lean#L175)
+- `Boltzmann.HardSphere.matchingBackwardAnchor_apply_unused` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchor.lean#L192)
+- `Boltzmann.HardSphere.matchingBackwardAnchor_empty` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchor.lean#L203)
+- `Boltzmann.HardSphere.continuousAt_matchingBackwardAnchor_of_mem` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchor.lean#L253)
+- `Boltzmann.HardSphere.continuousOn_matchingBackwardAnchor` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchor.lean#L283)
+
+## AlexanderMatchingBackwardAnchorGluing.lean
+
+- `Boltzmann.HardSphere.matchingBackwardAnchor_invariants_of_selected_update` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchorGluing.lean#L144)
+- `Boltzmann.HardSphere.matchingBackwardAnchor_invariants_of_step` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchorGluing.lean#L240)
+- `Boltzmann.HardSphere.matchingBackwardAnchor_invariants_of_eqvGen` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchorGluing.lean#L262)
+
+## AlexanderMatchingBackwardAnchorLeftInverse.lean
+
+- `Boltzmann.HardSphere.matchingOrdinaryConfigurationAt_center_mem_backwardAnchorTestDomain` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchorLeftInverse.lean#L180)
+- `Boltzmann.HardSphere.matchingBackwardAnchor_matchingOrdinaryConfigurationAt_center` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchorLeftInverse.lean#L209)
+
+## AlexanderMatchingBackwardAnchorRightInverse.lean
+
+- `Boltzmann.HardSphere.matchingCollisionQuotientAt_backwardAnchor_center` — [source](../Boltzmann/HardSphere/AlexanderMatchingBackwardAnchorRightInverse.lean#L233)
+
 ## AlexanderMatchingBoundaryUpdates.lean
 
 - `Boltzmann.HardSphere.MatchingBoundaryUpdateFormula` — [source](../Boltzmann/HardSphere/AlexanderMatchingBoundaryUpdates.lean#L31)
@@ -647,6 +688,11 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.matchingRealCandidate_original_endcaps` — [source](../Boltzmann/HardSphere/AlexanderMatchingEndcaps.lean#L258)
 - `Boltzmann.HardSphere.matchingRealCandidate_original_neighborhood_closedHorizon` — [source](../Boltzmann/HardSphere/AlexanderMatchingEndcaps.lean#L284)
 
+## AlexanderMatchingFixedTimeInjectivity.lean
+
+- `Boltzmann.HardSphere.injective_matchingRealCandidate_fixedTime` — [source](../Boltzmann/HardSphere/AlexanderMatchingFixedTimeInjectivity.lean#L38)
+- `Boltzmann.HardSphere.injective_matchingCollisionQuotientAt_fixedTime` — [source](../Boltzmann/HardSphere/AlexanderMatchingFixedTimeInjectivity.lean#L62)
+
 ## AlexanderMatchingLocalComparison.lean
 
 - `Boltzmann.HardSphere.matchingRealCandidate_eqOn_of_localOriginal` — [source](../Boltzmann/HardSphere/AlexanderMatchingLocalComparison.lean#L38)
@@ -657,6 +703,13 @@ lines. External source scope and remaining proof obligations are recorded in
 ## AlexanderMatchingLocalInterval.lean
 
 - `Boltzmann.HardSphere.originalOnOpenInterval_matchingRealCandidate` — [source](../Boltzmann/HardSphere/AlexanderMatchingLocalInterval.lean#L217)
+
+## AlexanderMatchingOpenEmbedding.lean
+
+- `Boltzmann.HardSphere.matchingCenteredQuotientEvaluation` — [source](../Boltzmann/HardSphere/AlexanderMatchingOpenEmbedding.lean#L40)
+- `Boltzmann.HardSphere.continuous_matchingCenteredQuotientEvaluation` — [source](../Boltzmann/HardSphere/AlexanderMatchingOpenEmbedding.lean#L49)
+- `Boltzmann.HardSphere.isOpenMap_matchingCenteredQuotientEvaluation` — [source](../Boltzmann/HardSphere/AlexanderMatchingOpenEmbedding.lean#L120)
+- `Boltzmann.HardSphere.isOpenEmbedding_matchingCenteredQuotientEvaluation` — [source](../Boltzmann/HardSphere/AlexanderMatchingOpenEmbedding.lean#L142)
 
 ## AlexanderMatchingOrdinaryState.lean
 
@@ -708,6 +761,17 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.iUnion_matchingClosedSector` — [source](../Boltzmann/HardSphere/AlexanderMatchingSectors.lean#L276)
 - `Boltzmann.HardSphere.locallyFinite_matchingClosedSector` — [source](../Boltzmann/HardSphere/AlexanderMatchingSectors.lean#L292)
 - `Boltzmann.HardSphere.matchingClosedSector_empty` — [source](../Boltzmann/HardSphere/AlexanderMatchingSectors.lean#L299)
+
+## AlexanderMatchingTopologicalCharts.lean
+
+- `Boltzmann.HardSphere.matchingTopologicalChart` — [source](../Boltzmann/HardSphere/AlexanderMatchingTopologicalCharts.lean#L46)
+- `Boltzmann.HardSphere.matchingTopologicalChart_source` — [source](../Boltzmann/HardSphere/AlexanderMatchingTopologicalCharts.lean#L61)
+- `Boltzmann.HardSphere.matchingTopologicalChart_target` — [source](../Boltzmann/HardSphere/AlexanderMatchingTopologicalCharts.lean#L72)
+- `Boltzmann.HardSphere.matchingTopologicalChart_apply_center` — [source](../Boltzmann/HardSphere/AlexanderMatchingTopologicalCharts.lean#L83)
+- `Boltzmann.HardSphere.matchingTopologicalChart_symm_apply` — [source](../Boltzmann/HardSphere/AlexanderMatchingTopologicalCharts.lean#L95)
+- `Boltzmann.HardSphere.alexanderMatchingAtlas` — [source](../Boltzmann/HardSphere/AlexanderMatchingTopologicalCharts.lean#L112)
+- `Boltzmann.HardSphere.exists_alexanderMatchingAtlas_chart` — [source](../Boltzmann/HardSphere/AlexanderMatchingTopologicalCharts.lean#L124)
+- `Boltzmann.HardSphere.alexanderMatchingChartedSpace` — [source](../Boltzmann/HardSphere/AlexanderMatchingTopologicalCharts.lean#L151)
 
 ## AlexanderModifiedCollisionCrossing.lean
 
@@ -763,6 +827,18 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.contDiffOn_oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L284)
 - `Boltzmann.HardSphere.continuousOn_oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L316)
 
+## AlexanderOneCollisionBoundaryAlgebra.lean
+
+- `Boltzmann.HardSphere.oneCollision_rawData_of_strictContact` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionBoundaryAlgebra.lean#L33)
+- `Boltzmann.HardSphere.oneCollisionBranch_raw_eq_of_strictContact` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionBoundaryAlgebra.lean#L80)
+- `Boltzmann.HardSphere.oneCollision_rawData_of_strictContact_zero` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionBoundaryAlgebra.lean#L113)
+- `Boltzmann.HardSphere.oneCollisionBranch_eq_of_strictContact_zero` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionBoundaryAlgebra.lean#L128)
+- `Boltzmann.HardSphere.reverseConfigurationVelocities_configurationFreeTransport` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionBoundaryAlgebra.lean#L145)
+- `Boltzmann.HardSphere.reverseConfigurationVelocities_configurationCollisionUpdate` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionBoundaryAlgebra.lean#L178)
+- `Boltzmann.HardSphere.oneCollision_reversed_rawData_of_strictOutgoingContact` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionBoundaryAlgebra.lean#L210)
+- `Boltzmann.HardSphere.oneCollisionInverse_eq_of_strictOutgoingContact` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionBoundaryAlgebra.lean#L231)
+- `Boltzmann.HardSphere.oneCollisionInverse_collisionUpdate_of_strictIncomingContact` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionBoundaryAlgebra.lean#L253)
+
 ## AlexanderOneCollisionInverse.lean
 
 - `Boltzmann.HardSphere.reverseConfigurationVelocities` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L22)
@@ -799,6 +875,13 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.volume_alexanderConcreteLocalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L146)
 - `Boltzmann.HardSphere.ae_all_alexanderConcreteWords_notMem` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L156)
 
+## AlexanderOneCollisionPairCongruence.lean
+
+- `Boltzmann.HardSphere.oneCollisionTime_eq_of_pair_eq` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionPairCongruence.lean#L33)
+- `Boltzmann.HardSphere.oneCollisionNormal_eq_of_pair_eq` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionPairCongruence.lean#L42)
+- `Boltzmann.HardSphere.oneCollisionBranch_apply_eq_of_pair_eq` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionPairCongruence.lean#L52)
+- `Boltzmann.HardSphere.oneCollisionInverse_apply_eq_of_pair_eq` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionPairCongruence.lean#L65)
+
 ## AlexanderOneCollisionPairLocal.lean
 
 - `Boltzmann.HardSphere.oneCollisionRealCandidate_pair_tendsto_right` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionPairLocal.lean#L34)
@@ -809,10 +892,26 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.oneCollisionRealCandidate_selected_strictSeparation_of_pairDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionPairLocal.lean#L146)
 - `Boltzmann.HardSphere.oneCollisionRealCandidate_selected_dist_eq_iff_of_pairDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionPairLocal.lean#L162)
 
+## AlexanderOneCollisionRawSmooth.lean
+
+- `Boltzmann.HardSphere.contDiffAt_oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRawSmooth.lean#L39)
+- `Boltzmann.HardSphere.contDiffAt_oneCollisionInverse` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRawSmooth.lean#L74)
+- `Boltzmann.HardSphere.oneCollisionRawDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRawSmooth.lean#L92)
+- `Boltzmann.HardSphere.isOpen_oneCollisionRawDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRawSmooth.lean#L100)
+- `Boltzmann.HardSphere.contDiffOn_oneCollisionBranch_rawDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRawSmooth.lean#L116)
+- `Boltzmann.HardSphere.contDiffOn_oneCollisionInverse_rawDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRawSmooth.lean#L125)
+- `Boltzmann.HardSphere.continuousOn_oneCollisionBranch_rawDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRawSmooth.lean#L134)
+- `Boltzmann.HardSphere.continuousOn_oneCollisionInverse_rawDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRawSmooth.lean#L142)
+
 ## AlexanderOneCollisionRealization.lean
 
 - `Boltzmann.HardSphere.oneCollision_data_of_strictContact` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRealization.lean#L26)
 - `Boltzmann.HardSphere.oneCollisionBranch_eq_of_strictContact` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRealization.lean#L71)
+
+## AlexanderOneCollisionRootNonnegative.lean
+
+- `Boltzmann.HardSphere.affineFirstCollisionTime_nonneg_and_eq_zero_iff` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRootNonnegative.lean#L37)
+- `Boltzmann.HardSphere.oneCollisionTime_nonneg_and_eq_zero_iff` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRootNonnegative.lean#L79)
 
 ## AlexanderOneCollisionSeparation.lean
 
@@ -820,6 +919,22 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.contact_strict_separation_along_freeTransport` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSeparation.lean#L47)
 - `Boltzmann.HardSphere.oneCollisionDomain_selected_separated_before` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSeparation.lean#L65)
 - `Boltzmann.HardSphere.oneCollisionDomain_selected_separated_after` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSeparation.lean#L88)
+
+## AlexanderOneCollisionSymmetries.lean
+
+- `Boltzmann.HardSphere.oneCollisionRelativePosition_reverse` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L28)
+- `Boltzmann.HardSphere.oneCollisionRelativeVelocity_reverse` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L34)
+- `Boltzmann.HardSphere.oneCollisionRelativeSpeed_sq_reverse` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L42)
+- `Boltzmann.HardSphere.oneCollisionDiscriminant_reverse` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L49)
+- `Boltzmann.HardSphere.contactNormalVelocityScalar_reverse` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L62)
+- `Boltzmann.HardSphere.oneCollisionRelativePosition_swap` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L73)
+- `Boltzmann.HardSphere.oneCollisionRelativeVelocity_swap` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L80)
+- `Boltzmann.HardSphere.oneCollisionRelativeSpeed_sq_swap` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L87)
+- `Boltzmann.HardSphere.oneCollisionDiscriminant_swap` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L95)
+- `Boltzmann.HardSphere.oneCollisionTime_swap` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L106)
+- `Boltzmann.HardSphere.oneCollisionNormal_swap` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L116)
+- `Boltzmann.HardSphere.oneCollisionBranch_swap` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L129)
+- `Boltzmann.HardSphere.oneCollisionInverse_swap` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionSymmetries.lean#L151)
 
 ## AlexanderOneCollisionVolume.lean
 
@@ -1075,6 +1190,12 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.OriginalHardSphereTrajectoryOnOpenInterval.eq_at_of_eqOn_Ioo_right` — [source](../Boltzmann/HardSphere/AlexanderOriginalOpenIntervalBackwardUniqueness.lean#L103)
 - `Boltzmann.HardSphere.OriginalHardSphereTrajectoryOnOpenInterval.exists_agreement_left_interval` — [source](../Boltzmann/HardSphere/AlexanderOriginalOpenIntervalBackwardUniqueness.lean#L118)
 - `Boltzmann.HardSphere.OriginalHardSphereTrajectoryOnOpenInterval.eqOn_Icc_of_terminal_eq` — [source](../Boltzmann/HardSphere/AlexanderOriginalOpenIntervalBackwardUniqueness.lean#L141)
+
+## AlexanderOriginalOpenIntervalFiniteContacts.lean
+
+- `Boltzmann.HardSphere.OriginalHardSphereTrajectoryOnOpenInterval.realTimeOriginalCollisionTimes_inter_Icc_eq_contactTimes` — [source](../Boltzmann/HardSphere/AlexanderOriginalOpenIntervalFiniteContacts.lean#L39)
+- `Boltzmann.HardSphere.OriginalHardSphereTrajectoryOnOpenInterval.finite_geometricContactTimes_on_Icc` — [source](../Boltzmann/HardSphere/AlexanderOriginalOpenIntervalFiniteContacts.lean#L59)
+- `Boltzmann.HardSphere.OriginalHardSphereTrajectoryOnOpenInterval.finite_realTimeOriginalCollisionTimes_inter_Icc` — [source](../Boltzmann/HardSphere/AlexanderOriginalOpenIntervalFiniteContacts.lean#L125)
 
 ## AlexanderOriginalOpenIntervalGap.lean
 

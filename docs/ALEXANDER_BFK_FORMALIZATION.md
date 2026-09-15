@@ -1131,3 +1131,105 @@ actual smooth chart transitions and the existing invariant quotient
 action's joint continuity. None of these uncompiled temporary drafts is
 counted as proved in this checkpoint. Complete finite-Euclidean source
 closure is not yet asserted; autonomous continuation remains active.
+
+## Actual matching-chart continuation after `306ba98`
+
+The complete local matching-window checkpoint was committed and pushed as
+`306ba9842426b1cf1cd6e1299dd1ae29c33959e1`; the GitHub branch was checked
+against that exact SHA. Author and committer are both
+`sairmath <math@sair.foundation>`. Its 18 strict checks, 16 individual real
+builds and unchanged full-gate evidence remain retained above.
+
+All thirteen promoted modules now pass actual-path trust-zero,
+warnings-as-errors, auto-implicit-false compilation on unchanged source
+bytes. Their 69 explicit public declarations are registered exactly once;
+the inventory now contains 170 modules and 1,104 declarations. The umbrella
+and complete audit also pass strict actual-path checks, giving 15 retained
+checks. All thirteen individual real builds and the unchanged ten-check
+full verification gate pass. The proved exact contracts
+are raw one-pair boundary and reversal identities, nonnegative
+actual roots, pair-coordinate locality, finite local contact carriers,
+fixed-time injectivity, zero-root-safe backward anchors, genuine gluing
+invariance and reconstruction, open fixed-center images and an actual
+topological atlas on the unchanged full ordinary quotient. Neither a
+continuous incoming section nor product-time injectivity is presumed.
+
+The actual ordinary backward test admits zero roots and keeps all
+unselected distinct pairs strictly separated. At outgoing zero-root
+contacts the reconstructed phase is the genuinely reflected incoming
+phase; equality of quotient classes follows through actual finite boundary
+updates. Selected-coordinate congruence never identifies an entire
+matching configuration with an unrelated one-pair branch. Fixed-center
+evaluation is an open embedding by the proved saturated open lift and
+both actual reconstruction directions. The resulting explicit opt-in
+`ChartedSpace` uses the unchanged full ordinary quotient topology and
+actual open Euclidean chronology domains. Hausdorffness, smooth
+compatibility and joint global flow continuity are not conclusions of
+this checkpoint.
+
+Later temporary drafts for quotient closedness/countability/separation,
+actual smooth atlas transitions and joint continuity of the existing
+invariant quotient action remain outside this promoted batch. No draft
+result is counted as source closure. In particular, continuity on the
+residual invariant image does not itself prove the full-quotient open,
+dense, conull finite-window domains or the actual local fixed-time
+measure-preserving diffeomorphisms in the finite Euclidean analogue of
+Alexander II.B.1. The existing ambient completed-Lebesgue theorem is not
+silently relabeled as a measured-quotient theorem. A separately claimed
+quotient-measure statement must construct that actual measure and its
+transport. These are the exact remaining external carrier and local-flow
+interfaces, not new Deng, E-dynamics, truncated-dynamics, wall or unequal-
+sphere completion obligations. No separate globally jointly smooth action
+is added as a requirement beyond the source's stated local flow result.
+
+Local continuation drafts additionally include actual free-anchor time
+translation in `/private/tmp/AlexanderMatchingFreeTimeShift.lean` and the
+literal full-quotient two-sided existence domain in
+`/private/tmp/AlexanderOrdinaryFiniteWindowDomain.lean`. The latter derives
+density and residuality from the existing actual core and deliberately
+does not claim openness or quotient conullness. Neither draft is compiled,
+registered or counted as proved here. Further root drafts construct the
+canonical quotient sigma-algebra, its Borel equality, actual ordinary and
+quotient volumes, conull witness transfer, the same quotient action with
+an explicitly stationary complement, and actual ordinary/quotient volume
+transport with explicit completions. They are temporary files
+`/private/tmp/AlexanderQuotientMeasure.lean`,
+`/private/tmp/AlexanderQuotientConull.lean`,
+`/private/tmp/AlexanderQuotientRealTimeRepresentative.lean`,
+`/private/tmp/AlexanderOrdinaryRealTimeVolume.lean`, and
+`/private/tmp/AlexanderQuotientRealTimeVolume.lean`. None is compiled or
+counted as a completed measure theorem. The next exact local-flow and
+measured-quotient interfaces are recorded in
+`/private/tmp/AlexanderFiniteWindowFlowPlan.md`; they are an implementation
+plan, not extra theorem premises. Parallel workers reported an account
+usage-limit failure during this continuation. Root implementation and
+local verification continued; no credit was purchased or redeemed.
+
+The [15 strict actual-path checks](ALEXANDER_BFK_CHARTS_STRICT.json)
+have SHA-256
+`a18d86566475c8eb823bffff74f64f18af0fb563de0c7e2efa1eafe1bc19fe55`.
+All successful records match final source bytes and actual repository
+paths. The [13 individual real-build results](ALEXANDER_BFK_CHARTS_BUILDS.json)
+have SHA-256
+`8a186ed84c45edf85eb59ab819809d59206d941c605cab7cac0e3c8488ccb23b`.
+The [verbatim unchanged full-gate log](ALEXANDER_BFK_CHARTS_VERIFY.log)
+has SHA-256
+`2129f496d7bdcc5631ab4ae3f02d5674098610086c4cd5a7d73b80b1be924b37`.
+Both retained build results and the full-gate log are byte-identical to
+their raw run records.
+
+The full gate exited zero in 227.676 seconds, with 10,215 successful build
+jobs, 1,559 umbrella/layer modules, 3,241 internal import edges and 1,560
+trust-audited Lean files. The axiom audit checked 10,329 declarations and
+used only `Classical.choice`, `Quot.sound` and `propext`; the blueprint check
+resolved 12,482 declarations. English, documentation-link and generated/
+dependency cleanliness checks passed. The optional examples file was
+absent and explicitly skipped by the unchanged script; no examples build
+is claimed. Both supplied LaTeX sources, the verification script and
+protected parallel work remain unchanged. Every exact public signature,
+source hash and declaration link is in the
+[inventory](ALEXANDER_BFK_DECLARATIONS.md), and the complete deliverable
+manifest is refreshed after finalizing these records. Author and committer
+remain `sairmath <math@sair.foundation>`. Complete external source closure
+is still pending the separately listed actual topology/flow interfaces;
+autonomous continuation remains active.

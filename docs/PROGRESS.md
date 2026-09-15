@@ -1,5 +1,27 @@
 # Progress log
 
+## 2026-09-15: actual matching-chart continuation
+
+The verified local-window checkpoint is pushed as
+`306ba9842426b1cf1cd6e1299dd1ae29c33959e1`, with author and committer
+`sairmath <math@sair.foundation>`. All thirteen new modules pass strict
+actual-path compilation on unchanged source bytes. Their 69 public
+declarations are registered exactly once, giving 170 task-owned modules
+and 1,104 declarations. Actual zero-root-safe inverses, genuine saturated
+open images and the full ordinary quotient's actual topological chart
+coverage are proved. The umbrella and complete audit also pass strict
+checks, giving 15 retained actual-path checks. All 13 individual real
+builds and the unchanged ten-check full gate passed. The full gate exited
+zero in 227.676 seconds, with 10,215 build jobs, 10,329 axiom-audited
+declarations and 12,482 blueprint declarations. Retained strict records,
+byte-identical build results and the verbatim full-gate log are linked in
+the source record. Later smooth, separation and measured-flow drafts are
+not counted as complete external source closure.
+The
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) distinguishes
+them from later temporary topology/flow drafts and the precise remaining
+full-quotient finite-window and local fixed-time flow obligations.
+
 ## 2026-09-15: local original laws and ordinary matching-window continuation
 
 The residual checkpoint is verified and pushed as
