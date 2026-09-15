@@ -37122,6 +37122,141 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 410: actual outer quotient decoder and constructed right inverse (2026-09-15)
+
+Based on verified C409 `8d93bee`, this milestone proves SURJECTIVITY
+of the actual outer marked-class decoder onto the existing independent
+retained/single class-choice carrier. It constructs a right inverse from
+genuine allocated molecules; no ambient-coherence subtype or assumed
+reconstruction is used. Injectivity and the paper's weighted identity remain open.
+
+- C1041 extends EVERY independent class choice to an actual RHS with the
+  original choice literally unchanged. Its displayed order contains every
+  Option slot once, including the retained none slot when empty. The
+  canonical nonroot interval lies strictly above the literal root set.
+  Positive multinomial cardinality supplies an inhabitant of the existing
+  recursive ordered-allocation type, not an isomorphism inferred from counts.
+  Existing representative realization then applies with no new premise.
+- C1042 proves extensionality of the existing dependent class-choice
+  structure at equal literal root labels. Actual marked-isomorphism
+  invariance of retained roots, retained marked class and the full single
+  class family proves equality of the entire forward choice. The original
+  marked quotient therefore admits a genuine Quotient.lift into the
+  independent carrier, with its literal representative reader.
+- C1043 constructs an ambient marked quotient class using C1041 and the
+  actual C409 finite assembly. Complete component recovery identifies
+  retained coordinates and each single coordinate. The forward and
+  reconstructed discarded-root decoders are equated through their actual
+  literal-label readers. Decoding this constructed class returns the full
+  original dependent choice, proving a right inverse and decoder surjectivity.
+
+No arbitrary displayed-order equality or representative independence of
+an inverse quotient map is asserted. The public section selects a genuine
+assembly; injectivity requires separately recovering an arbitrary original
+ambient molecule, not just recovering components of a constructed union.
+
+The next injectivity audit isolates the original initial-link carrier.
+Complete components are atom-incidence edge quotients; canonical restriction
+keeps a link only when both endpoints lie in the selected component set.
+A link joining two retained components stays in the residual and is safe.
+To recover EVERY original link from the residual/single family one needs
+that each original link is internal to some canonical part. The current
+exact-F and arbitrary previous-marking predicates do not supply this law.
+The existing Definition-5.7/3.20 bridge already exposes a separate literal
+no-initial-link compatibility condition. Absence of links for ell != 1
+does not resolve ell = 1. This records an unproved proof contract, NOT a
+newly verified counterexample or impossibility theorem. Continue exact
+source/assembled carrier equivalences and retain any cross-part link
+complement explicitly until a source-justified restriction or bridge is proved.
+
+Proposition 5.16 remains open: decoder injectivity and exact outer
+correspondence, label-average reindexing, pointwise Penrose product (5.59),
+quantitative logarithmic enumeration for (5.46), and physical operator/L1
+realization are separate. The paper explicitly allows Fun to vary inside
+equivalence classes; quotient surjectivity does not prove (5.61).
+C405 forward final-null avoidance is not bad-initial-set null-image control.
+Prescribed-history/Footnote-6, input signs and fixed-end parameters remain
+unresolved. Pointwise Gaussian caps already give all-dimensional classical
+solutions; original Bol-seminorm conversion and Step-3 remainder upgrade
+still need lattice-ball coverage (d <= 4). No altered seminorm, uncontrolled
+B0 dependence, Proposition 7.5, Proposition 7.2 or Theorem 1 closure.
+
+Locked source: arXiv:2408.07818v3, Definition 5.14 and complete Proposition
+5.16, pp. 49--54, especially the unlabeled component correspondence on p. 52
+and (5.61)--(5.67). Definition 3.1(3), p. 26, and Definition 5.7(3), p. 41,
+govern the initial-link audit. The later p. 57--58 construction marks all
+incident initial-link lines separately; that specialization is not silently
+inserted into the arbitrary marked carrier. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All three final scratch modules passed strict trust-zero Lean, warnings
+as errors, autoImplicit false and default resources. Full independent
+source/direct-API QA passed. C1041 only supplies the explicit id argument
+to Finset.le_sup; C1042 eliminates the two intended coordinate equalities
+explicitly instead of allowing subst to select a different proof field.
+Exact reversals recover the reviewed originals. C1043 required no repair.
+Production normalizes two scratch imports, adding 18 bytes. No resource
+increase, linter suppression, trust device or changed public premise.
+
+This staging snapshot preserves Section 11 at
+`9626834ab2a8d2f92b19db28eac04a18a87247a0`, clean, and Claude at
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with its four existing statuses.
+Neither worker is altered or merged; subsequent worker progress is outside
+this checkpoint. The unrelated 41-line work-split edit remains unstaged and
+byte-identical. Root owns compilation, registries and Git. No push or reset.
+
+Production freeze: 309 lines / 14,957 bytes; ten public declarations
+(three definitions and seven theorems), two private theorems.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514IndependentClassChoiceRealization.lean` | 99 | 4678 | `5f531feccc8acaf93600d3d216422db8c15ee5a560da22e2087b512e5f82cff5` |
+| `Boltzmann/HardSphere/Definition514OuterClassChoiceDecoder.lean` | 109 | 5054 | `f36f29d040d1841d0d1ec2d2625b7369bfb635be5d711735a94d30a591f185fe` |
+| `Boltzmann/HardSphere/Definition514OuterClassChoiceSection.lean` | 101 | 5225 | `173bcd5c15379ec13324ac24ec38968d02596fe427137ee5256ef970c91c799b` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514Equation561IndependentRHSOfClassChoice`
+- `Boltzmann.HardSphere.definition514Equation561IndependentRHSOfClassChoice_classChoice`
+- `Boltzmann.HardSphere.definition514Equation561IndependentRHSOfClassChoice_canonicalNonrootCarrier`
+- `Boltzmann.HardSphere.Definition514Equation561IndependentClassChoice.ext_of_literal_singleClasses`
+- `Boltzmann.HardSphere.definition514Equation561ForwardClassChoice_eq_of_markedIso`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceDecoder`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceDecoder_mk`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceSection`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceSection_rightInverse`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceDecoder_surjective`
+
+C410 preflight and independent saved-blob receipt:
+
+- Base commit: `8d93beed0140932b901fd8f6e29b643f81c15b0c`.
+- Reviewed staged tree: `e7d89be6336b17efbc5f010e86bc96f5f41d0c3a`.
+- All three production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and four empty logs.
+- The stable-stage preflight passed all ten checks: 10,552 build jobs,
+  1,896 modules, 1,897 trust-audited Lean files, 3,932 internal import edges,
+  13,498 public axiom-audit declarations and 15,651 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c410.F60UBT/verify-preflight.log`;
+  649 lines / 57,594 bytes; SHA256
+  `6444e29496e633684927119a2498b6c5807aa5e1cef5e1d1167aef173d7b2698`.
+- Independent immutable saved-blob QA passed the exact ten-path scope,
+  three source hashes, 309-line / 14,957-byte census and ten public
+  declarations (three definitions and seven theorems). Both private
+  theorems are excluded from the exact duplicate-free public registries.
+  Two import substitutions recover the audited scratch, adding 18 bytes.
+  Historical documents recover except the current frontier.
+- The genuine quotient decoder has a constructed section, right inverse
+  and surjectivity onto the original independent class-choice carrier.
+  Initial-link partition, decoder injectivity, class-varying weighted
+  factorization and numbered-result closure are not claimed.
+- The unrelated 41-line work-split edit is unstaged and byte-identical.
+  Both external workers are untouched. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-delta QA precede local commit.
+
 ## CYCLE 409: constructed actual permutation-robust component reconstruction (2026-09-15)
 
 Based on verified C408 `f7e6ff2`, this milestone CONSTRUCTS every field
