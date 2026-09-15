@@ -37122,6 +37122,183 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 404: actual trajectory recovery and physical existence integrals (2026-09-15)
+
+Based on verified C403 `077a529`, this milestone recovers actual
+normalized trajectories on their ORIGINAL closed observation window and
+transfers genuine reduction-existence fibers and integrals to ordinary
+PHYSICAL initial configurations with a specified induced labeling.
+
+- C1001 constructs the genuine unique GLOBAL maximal free-flight piece
+  through any specified particle/time in the original closed horizon.
+  Its literal between-time orbit carrier is exactly the order-connected
+  component of the actual free-transport locus. Every extension shares
+  that time and therefore the same virtual phase; connectedness proves
+  global maximality. No admissibility, nontrivial interval, supplied
+  coverage or truncated carrier is used; zero and terminal times remain.
+- C1002 derives actual collision-side carrier bounds. An incoming touch
+  forces EVERY carrier query to be at or before the event, without
+  admissibility. An outgoing touch forces EVERY query strictly after the
+  event, using only original-window local velocity left continuity.
+  The actual collision discontinuity rules out both contrary cases.
+  Queries remain global, and terminal/zero-time germs are not erased.
+- C1003 uses the genuine oriented-segment/class equivalence to recover
+  original first/last member edges. Actual maximality makes each existing
+  outer atom a C-atom; actual collision incidence and C1002 then place
+  every represented piece time in its ORIGINAL ov-segment time cell.
+  There is no query-window, normalized-count, regularity, time-injectivity
+  or boundary-kind hypothesis beyond the actual reduction.
+- C1004 combines C1001 coverage, C1003 cell membership, actual segment
+  equivalence and induced owner injectivity. Every actual normalized
+  trajectory equals its existing local-phase/event-time assembly on the
+  ORIGINAL closed window. The complete inverse absolute-clock form is
+  literal cancellation, not a shifted-query or global trajectory claim.
+  No supplied phase, label or trajectory alignment is used.
+- C1005 proves two actual normalized reductions at the SAME layer width
+  and with equal COMPLETE absolute coordinates have identical trajectories
+  after each is reindexed by its own actual owner of each original line,
+  on that original window. Ordinary ALL-bottom AE coordinate uniqueness
+  gives the uniform version BEFORE choosing either trajectory or reduction.
+  Arbitrary physical labels are not declared equal.
+- C1006 proves the actual general C/O constructor induces exactly its
+  supplied original labels, using its genuine bottom-edge piece owner.
+  Its initial configuration is exactly the existing normalized chart of
+  the inverse-clock original bottom tuple. The inverse clock transports
+  by PLUS the full origin; the original bottom clock still uses MINUS.
+  All original constructor regularity, whole-D and injectivity inputs
+  are retained; neither label alignment nor phase distinctness is added.
+- C1007 derives, at almost every ordinary PHYSICAL initial configuration,
+  equality of complete coordinates and original-window trajectories for
+  any two actual reductions in the SAME induced-label fiber.
+  Same initial data and same actual labels derive bottom equality.
+  Different label fibers are not identified by this theorem.
+- C1008 defines the literal physical labeled-existence event: some actual
+  normalized trajectory starts at that configuration and has an actual
+  reduction with the specified induced labels and unchanged absolute
+  times in the original time set. It is AE the clocked inverse-chart
+  preimage of the EXISTING original-bottom actual-existence event.
+  Forward alignment is derived from the actual initial reader. Reverse
+  realization uses the proved AE regularity/injectivity, the actual C/O
+  constructor and C1006. The time set is an arbitrary subset of WHOLE D;
+  measurability is needed only to conclude NULL measurability of the
+  existential event. No Borel projection or measurable selection is used.
+- C1009 proves the actual time-restricted regular joint measure, mapped
+  to the exact physical initial coordinates, is ordinary physical volume
+  restricted to that actual labeled-existence event. Genuine equivalent-
+  coordinate restriction/map identities apply even to non-Borel sets;
+  the event restriction changes only through proved AE equality.
+  The corresponding measurable ENNReal-weight integral retains infinity.
+- C1010 proves the genuine independent residual time mass at the clocked
+  bottom of almost every physical initial configuration is the indicator
+  of the SAME actual labeled-existence event. This transfers an already
+  proved pointwise bottom-fiber law through the actual measure-preserving
+  chart; it is not inferred termwise from C1009's aggregate identity.
+
+Whole-trajectory recovery on the ORIGINAL window and the constructed
+initial/label seam are now proved. Genuine existence-event measures and
+pointwise residual fibers now have exact physical initial coordinates.
+Neither off-window identity nor uniqueness across different labelings is
+asserted. Actual labeled existence is still NOT the molecule-prescribed
+indicator (3.8); existence is not inferred merely from an AE statement.
+
+Next connect terminal coordinate readers and the genuine growing-live
+measure bounds to actual final physical configurations. At a terminal
+collision the path value is incoming, so any top-end/final-value theorem
+must DERIVE strict terminal exclusion, not erase the left-continuous
+convention. Constructed-versus-prescribed governing dynamics, Footnote 6's
+shortened/zero-layer and terminal-germ interfaces, arbitrary fixed-end
+parameters and the literal plus-(3.13)/minus-(7.8) input bridge remain open.
+No unrestricted physical Delta, Proposition 7.5, Proposition 7.2 or
+Theorem 1 closure is claimed.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1, 3.3, 3.7--3.8,
+3.22 and 7.3, Remarks 3.24 and 7.4, and Proposition 7.5, especially
+(7.10), printed pages 26--28, 32--33 and 64--67. Complete relevant
+source context and actual carrier, germ, clock and measure contracts
+were reread. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All ten final scratch files passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and DEFAULT resources. Independent complete-
+source/direct-API QA passed. C1001's explicit component parameters and
+C1007's implicit EqOn argument plus final definitional reflexivity are
+proof-elaboration repairs only; exact reversal recovers reviewed sources.
+Production only normalizes eight scratch imports (+56 bytes). No public
+statement, carrier, measure, normalization or quantifier is changed; no
+trust device, resource increase or linter suppression is added.
+Root owns compilation, production, registries, staging and local commits.
+
+The unrelated 41-line work-split edit stays unstaged and byte-identical.
+This staging snapshot observes the independent Section 11 worker at
+`9626834ab2a8d2f92b19db28eac04a18a87247a0` with a clean checkout;
+Claude remains `a2156fd7fe09b1cc2ffdc30193df6517016813db` with its
+existing four statuses. Neither worker is altered or merged here; their
+later independent progress is outside this checkpoint. No push or usage reset.
+
+Production freeze: 1,155 lines / 59,392 bytes; seventeen public declarations
+(one definition and sixteen theorems), no private declarations.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/Molecule/TrajectoryMaximalPieceThroughTime.lean` | 118 | 5573 | `fe901079252c60d004467da7118182c4b873c71d1700b1c3ae0d8cb67baebc64` |
+| `Boltzmann/Molecule/TrajectoryPieceCollisionSideBounds.lean` | 114 | 5701 | `51f1db74399ebc7f6fbee52b0948bf4d4850507d424b579643f39f8aa7989cc8` |
+| `Boltzmann/Molecule/AssociatedReductionPieceTimeCell.lean` | 95 | 4819 | `a413a6f75ffae23b05b03b602a0f3925f121b9123818f6e1f4028ebf589e8b70` |
+| `Boltzmann/Molecule/AssociatedReductionTrajectoryRecovery.lean` | 127 | 6306 | `ddaed49c0f1b484f4ed0dc90dbc8680e5445c41d0310c9c362a72e53641f7661` |
+| `Boltzmann/Molecule/Definition73ActualReductionTrajectoryUniqueness.lean` | 109 | 5296 | `994b53d0a1a9c52071aa6109dbd1497c240968b1e6b49a46348ffe57fa39fd9a` |
+| `Boltzmann/Molecule/Definition73ConstructedReductionInitialCoordinates.lean` | 121 | 6360 | `64900eb5ce5baa9457e91c0d82219cdee0b8a7e0cad1d146bed32533bc925732` |
+| `Boltzmann/Molecule/Definition73PhysicalInitialLabeledUniqueness.lean` | 84 | 4374 | `5500d10dcfe0cb6c87ae5b9201a33c236c639f4aa408ab8c3faaa4ce54ebf43b` |
+| `Boltzmann/Molecule/Definition73PhysicalLabeledReductionExistence.lean` | 169 | 8939 | `b543dd31b7b4b2c9cbeedca2cfc394c6772ad68b7d04f604689538d74e167446` |
+| `Boltzmann/Molecule/Definition73PhysicalLabeledReductionIntegral.lean` | 141 | 8132 | `c03f01ed680cc05f53e8f88a5c6c0a8f448a0fe9a2a98d9992c1a161ebd78d09` |
+| `Boltzmann/Molecule/Definition73PhysicalLabeledResidualMass.lean` | 77 | 3892 | `cd89034f386e6fb27a07ea9a1a6a1d67b001051ee91f3f76a0509548d24b6fe0` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.Molecule.existsUnique_maximalTrajectoryLinearPiece_through_time`
+- `Boltzmann.Molecule.TrajectoryLinearPiece.le_collisionTime_of_touchesCollisionOnSide_bottom`
+- `Boltzmann.Molecule.TrajectoryLinearPiece.collisionTime_lt_of_touchesCollisionOnSide_top`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.mem_definition73OvSegmentTimeCell_of_mem_segmentPiece`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.eqOn_definition73AssembledTrajectory_localClock`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.eqOn_definition73AssembledTrajectory_absoluteClock_symm`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.eqOn_lineParticle_reindexed_of_absoluteClockState_eq`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73BottomEndPhase_actualReduction_trajectory_unique_reindexed`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssembledGeneralAssociatedReduction_lineParticleEquiv`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssembledGeneralAssociatedReduction_initialConfiguration`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73PhysicalInitial_actualReduction_unique_of_same_labeling`
+- `Boltzmann.Molecule.definition73PhysicalLabeledReductionTimeSet`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73PhysicalLabeledReductionTimeSet_ae_eq_bottom_preimage`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.nullMeasurableSet_definition73PhysicalLabeledReductionTimeSet`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73ScheduledRegularJointMeasure_restrict_map_initial_eq_labeledReductionExistence`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.setLIntegral_definition73ScheduledRegularJointMeasure_initialWeight_labeledReductionExistence`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.ae_definition73ResidualDirac_time_mass_eq_physicalLabeledReduction_indicator`
+
+C404 preflight and independent saved-blob receipt:
+- Base commit: `077a529bc9fc2028fc4b3c3774b36daff825fcdd`.
+- Reviewed staged tree: `38c4a937fe76e01bed652a9a0d4a1c44c5de61b3`.
+- All ten production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and eleven empty logs.
+- The stable-stage full preflight passed all ten checks: 10,519 build jobs,
+  1,863 modules, 1,864 trust-audited Lean files, 3,853 internal import edges,
+  13,422 public axiom-audit declarations and 15,575 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c404.MUJbfT/verify-preflight.log`;
+  656 lines / 58,230 bytes; SHA256
+  `fe161dc4925dabc511aeb1be644eef7c2e254bac872dc214604e1a54aa1428b6`.
+- Independent immutable saved-blob QA passed the exact seventeen-path
+  scope, ten source hashes, 1,155-line / 59,392-byte census, seventeen
+  public declarations and no private declarations, duplicate-free exact
+  registration and byte-preserved document histories except the current
+  handoff frontier. Eight import normalizations add exactly 56 bytes.
+- Actual trajectories are recovered only on their original closed window;
+  induced labels and the constructor initial coordinates are exact.
+  Genuine physical labeled-existence measures, integrals and pointwise
+  residual fibers are proved, without identifying prescribed dynamics.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both independent external workers remain untouched. No push or usage reset.
+- The identical receipt is added to all four milestone documents. Final
+  stable-stage verification and immutable receipt-delta QA precede commit.
+
 ## CYCLE 403: actual initial coordinates and physical-initial genericity (2026-09-15)
 
 Based on verified C402 `bed2550`, this milestone derives actual
