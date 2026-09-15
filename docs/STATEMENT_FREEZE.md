@@ -23221,6 +23221,112 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 365: fixed-radius and local-kernel statement freeze (2026-09-14)
+
+Base: verified C364 commit `c9707a2dba32ffd8e502bb7e7e529d261cb94a64`.
+Locked source: arXiv:2408.07818v3, Definition 7.3, equations (7.3)--(7.6),
+printed pages 64--65, and Proposition 7.5's local calculation (7.15),
+printed page 66. Complete printed pages 64--67 were reread; page 66 was
+rendered and visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All paths below are relative to `Boltzmann/Molecule/`.
+
+| Source | Lines | Bytes | Public declarations | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `Definition73RadialContactTimeDilation.lean` | 127 | 6282 | 2 | `15ee9acce2d702f3031706adc22b2c28853101cffb7096cbc63b16d80923499a` |
+| `Definition73RadialIncomingDisintegration.lean` | 172 | 9050 | 3 | `a50c63249057ffe002824d8b3f15689664bfccadb938b8a88dada252451a686f` |
+| `Definition73FluxWeightedDisintegration.lean` | 125 | 5932 | 2 | `b2eb64da87aba3983b61c5fdf9191e8285f2e276d8ee3a97976a1bc0e266e000` |
+| `Definition73RegularContactTimePushforward.lean` | 81 | 4034 | 2 | `14936f118cd0b16a37c4c2a25378c97a1627aa571d9869f15411212f5442f831` |
+| `Definition73RegularContactPositionSurface.lean` | 117 | 6153 | 2 | `b7de5379eabca421e607e519e3d2be581c42b311fa732e86e4cd149092f39127` |
+
+Total: 622 lines / 31,451 bytes and eleven public theorems. Exclude private
+`lintegral_realTimeVolume_dilation` in C727 and
+`measurable_regularContactTimeOutput` in C730. There are no new public
+definitions, generated fields or assumption packages. Production promotion
+changes only the remaining scratch imports in C728/C729/C731.
+
+Surface/time scaling has positive a, all real epsilon and arbitrary
+relative velocity; its combined exponent uses exactly 0 < d. Reciprocal
+radius rescaling on the radial-time side permits all dimensions; the
+surface side and each-radius disintegration require 0 < d and epsilon > 0.
+Every fixed positive epsilon is proved, with no exceptional radius choice.
+Tests are arbitrary measurable ENNReal functions; finiteness is not assumed.
+
+The weighted formulas use the actual radial-time withDensity measure and
+the literal negative-part surface coefficient ofReal(-min(inner(u,r)/epsilon,0)).
+The right side is the full existing contact measure, justified by zero
+weight off incoming configurations rather than a null-set assertion.
+Window hypotheses are exactly measurable real sets, with endpoints intact.
+
+The unconditional regular-kernel pushforward retains all dimensions,
+all real epsilon, actual incoming phase pairs and C/O kinds. It supplies
+neither a selected collision time nor a target measure as a premise.
+Its output is time times the original ordered serial phase pair.
+
+The original-position surface formula fixes arbitrary partner position
+and both velocities and integrates original x1 volume. The observable is
+jointly measurable in x1 and the complete output. Its final x1 reader is
+r-t*(v1-v2)+b both in the observable and in serial-output input. The actual
+translation proof supplies coefficient one; no center-of-mass or renamed
+carrier is substituted without a bridge.
+
+The former fixed-positive-radius analytic obstruction is resolved, not
+merely restated conditionally. Every positive epsilon is covered using
+explicit reciprocal rescaling and the actual finite positive scalar.
+No a.e.-radius extraction or aggregate-to-termwise inference is used.
+The contact surface includes its original epsilon^(d-1) and unnormalized
+sphere area. The incoming negative part appears exactly once.
+
+These are identities for the existing strict-incoming regular local
+construction. Removing the incoming restriction after multiplying by its
+zero-supported flux is not a physical grazing-null assertion. Measurable
+time windows retain their exact endpoints. The original first position
+and time-times-ordered-phase-pair output carrier remain explicit.
+
+The global Definition-7.3 Delta product and (7.6) operator remain
+unconstructed; the Definition-3.23 associated integral is not a substitute.
+Full-schedule independence from unprocessed initial phase/time seeds,
+singular endpoint/exceptional-set control and physical-indicator recursion
+remain genuine dependencies. No full (7.13)--(7.16), Proposition 7.5,
+Proposition 7.2 or Theorem 1 is claimed.
+
+Preserve Claude's reserved cutting worktree, Fable's work, and the unrelated
+41-line work-split insertion unstaged. Root owns production, registries,
+gates and Git. Local checkpoint only; no push, usage reset or new automation.
+
+C365 verification receipt: all five production modules and the generated
+umbrella passed explicit --trust=0 compilation with warnings as errors
+and autoImplicit false; all six strict logs are empty. The staged ten-gate
+preflight passed with 10,240 build jobs, 1,584 modules, 1,585 trust-scanned
+Lean files and 3,242 internal import edges. The public audit passed for
+12,509 declarations, using only Classical.choice, Quot.sound and propext;
+the blueprint check passed for 14,662 names. English checks passed for
+nineteen documents and links for 380 files with eleven local links.
+The absent Examples target was explicitly skipped, not claimed compiled.
+Independent initial saved-blob QA passed all twelve intended paths,
+eleven exact registrations, five source hashes, promotion deltas and scope.
+
+The 651-line, 57,768-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`0a243a77d9e064d9d5b1aa900a70b7671abc9d947aea9948eb66c8c317aa73af`.
+After saving this receipt, rerun all gates on the stable final staged index
+before committing. All five frozen production source hashes remain unchanged.
+
+Next-cycle C732 is assigned separately in ignored scratch for an actual
+scheduled-prefix comparison relation and its derived causal/update laws.
+It is unverified and excluded from this production freeze and result count.
+The exact edge partition is BottomEnd plus atom top slots; schedule order
+places every nonbottom input's writer earlier than its reader. Agreement
+must include every bottom end, including empty-line ends, as those are never
+written. A backward suffix proof should compare final fibers after the
+same sampled output, not claim equality of one-step whole-state fibers.
+This preserves possible zero/infinite masses without a Markov premise.
+For Proposition 7.5, IsFull means fixedEndEdges is empty. Use the existing
+full-molecule fixed-to-raw bridge; general Definition 7.3 compatible-output
+restrictions cannot be silently erased. These are next-route findings,
+not an additional completed independence theorem.
+
 ## CYCLE 364: incoming aggregate statement freeze (2026-09-14)
 
 Base: verified C363 commit `0b107fb68c9c90485802b8403ce5694abfafe4ba`.
