@@ -12770,10 +12770,18 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toy_equation1102_good
 #print axioms Boltzmann.Molecule.RawIncidence.toy_equation1106_good
 #print axioms Boltzmann.Molecule.RawIncidence.toy_equation1117_good
+#print axioms Boltzmann.Molecule.RawIncidence.toy_not_mem_pieceIsThirtyThree_of_ovIsolated
+#print axioms Boltzmann.Molecule.RawIncidence.ToyGoodThirtyThree.transfer_away_from_atom
+#print axioms Boltzmann.Molecule.RawIncidence.ToyAllThirtyThreeGood.transfer_away_from_ovIsolated
+#print axioms Boltzmann.Molecule.RawIncidence.toy_allThirtyThreeGood_isolated_cylinder_iff
+#print axioms Boltzmann.Molecule.ToyLayerChainFixture.chain_isolatedAtom_ovIsolated
+#print axioms Boltzmann.Molecule.ToyLayerChainFixture.chain_allThirtyThreeGood_isolated_cylinder_iff
 #print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.entry_subset_current
 #print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.good_count_eq
 #print axioms Boltzmann.Molecule.RawIncidence.toy_equation1109_good_exists
 #print axioms Boltzmann.Molecule.RawIncidence.toy_equation1109_good_all
+#print axioms Boltzmann.Molecule.RawIncidence.toy_exists_open_good_neighborhood
+#print axioms Boltzmann.Molecule.RawIncidence.toy_open_good_neighborhood_splitting
 #print axioms Boltzmann.Molecule.RawIncidence.toyRefinementLayerReaders
 #print axioms Boltzmann.Molecule.RawIncidence.toyRefinementPiece_nested_goodThirtyThreeA
 #print axioms Boltzmann.Molecule.RawIncidence.toyRefinementPiece_nested_goodThirtyThreeB
@@ -12924,6 +12932,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.chain_lower_branchPresentation_nonempty
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_lower_momentum_defect
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_lower_momentum_ne
+#print axioms Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_open_literal_splitting
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.labeled
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.no_initial_link
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.initial_link_label_set

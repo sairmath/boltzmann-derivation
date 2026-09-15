@@ -26,20 +26,22 @@ modules. Integration changes are limited to `Boltzmann.lean`,
 Definition73/Definition75, the Proposition 7.2 route, and Section 12 files
 are not modified.
 
-## Active continuation after the account switch
+## Active direct continuation
 
-The user resumed this task. The local thread heartbeat
-`section-11-toy-algorithms` is ACTIVE with a fifteen-minute interval.
-All work remains local to the milestone branch.
+The user requested continuous direct work and a more effective workflow.
+The local fifteen-minute heartbeat remains active; all work is local.
+Broad reviews of unrelated upstream constructors have stopped. Independent
+work instead examined the exact input-splitting quantifiers, whether good
+pieces inspect isolated atoms, and collision feasibility of the chain.
 
-The preceding verified continuation `fae2cf5a4c2a0fa0f13c0160a8ffa35da0565194`
-registered 186 production modules and 1,369 explicit public declarations.
-It closed the Model II empty-terminal trace scope found in the independent
-source audit. This continuation exposes the three remaining literal finite
-occurrence/initial-root interfaces and combines the existing finite source
-facts on one selected chain and one epsilon witness. It also proves the
-combined original atom-and-particle-line size bound directly. The original
-no-loss Proposition 11.24 conclusion remains separate.
+This continuation adds three production files with nine public declarations:
+isolated-coordinate support transfer, an open neighborhood with uniform
+goodness on all original cuts, and an actual open-cell/complement splitting
+of the same supplied literal equation-(7.8) input. The production inventory
+is now 191 modules and 1,382 explicit public declarations. The generic
+support results and the actual chain specialization have passed strict
+compilation. They do not prove the missing upper-atom incidence or close
+the original no-loss Proposition 11.24.
 
 ## Source coverage
 
@@ -658,7 +660,62 @@ applicability, or a justified correction to the literal assertion; neither
 is currently available. No claim is made that unverified physical
 conditions necessarily exclude the diagnostic.
 
+### Direct support continuation: isolation and open cells
+
+`ToyGoodnessIsolated` proves that an atom with no existing ov-neighbor
+belongs to no actual 33 free piece. The goodness-transfer theorem retains
+each original end witness and the same support-wide alternative while
+allowing readers to vary away from every other atom and its port-edge
+phases. The complete cylinder has exactly the original support's all-33
+goodness. The final two theorems establish the actual original chain atom
+`2n` is isolated and instantiate the same cylinder equivalence on its
+original carriers. Goodness therefore does not itself inspect that extra
+lower component's coordinates; it does not construct a good core support.
+
+`ToyGoodnessNeighborhood` uses strict original time and edge-velocity
+separation to construct an open neighborhood of a supplied reader. Each
+carrier is finite, so the defining intersection of strict continuous
+inequalities is open. The existing separation theorem supplies every
+actual fixed end and same-atom end pair uniformly on the entire set.
+The full-star/all-edge measurable equivalence is reused to split the
+original Q by the preimage of this neighborhood and its complement.
+The two indicator branches sum exactly to Q. The selected support is good
+throughout and contains the original reader if Q at its inverse is nonzero.
+
+`ToyLayerChainNeighborhood` applies this construction to the existing
+chain reader whenever `epsilon^upsilon < tau/(2*(n+1))`. Nonvanishing uses
+the same given density at every original bottom end through the already
+proved literal-Q product identity. No density is chosen or changed.
+The cell is open; its intersection with the support of a merely measurable
+Q need not be open. The theorem asserts neither positive ambient/collision
+measure nor regular collision compatibility. The constructed geometric
+neighborhood need not lie wholly in D; the original literal Q retains its
+own exact time-domain restriction. The complementary branch remains in
+the exact decomposition, with no goodness assertion for that branch.
+
+The direct source review verifies this is a permitted preliminary split:
+Definitions 8.9--8.10 (printed page 70) allow finite indicator partitions
+anywhere in the operation sequence; Proposition 8.18 (page 74) retains
+`Q' = Q * 1_P` as the actual subcase input. Definition 9.4 (page 83) uses
+that selected subcase's entire Q support. Section 11.1's no-further-split
+toy construction does not identify it with the original unsplit Q.
+The current all-S,A assumption is sufficient and stronger than the source's
+informal output wording; this continuation proves that stronger condition
+without changing the fixed-witness order. A failure for unsplit Q alone
+would not establish a source obstruction.
+
+These are new support-level theorems, not a no-loss count repair. The
+original finite lower-root count discrepancy remains on unchanged atoms,
+lines and bonds. Actual regular/physical all-good realization of a large
+chain remains unproved; no full physical-paper counterexample is claimed.
+The independent reports and immutable strict logs are retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-023`.
+
 ## Verification and commit records
+
+The following full verification is the previous checkpoint. The new three
+modules have passed their strict checks; full verification of this
+integration is recorded after the script finishes.
 
 This is a verified continuation checkpoint. The unconditional source
 Proposition 11.24 remains open for the precise reason above; the local
@@ -785,7 +842,7 @@ The artifact `commits.txt` also records the later status-only checkpoint commit.
 
 ## Source and explicit public declaration inventory
 
-The 188 production modules below declare 1373 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 191 production modules below declare 1382 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyBasic.lean
 
@@ -1290,6 +1347,19 @@ Boltzmann.Molecule.RawIncidence.toy_equation1106_good
 Boltzmann.Molecule.RawIncidence.toy_equation1117_good
 ```
 
+### ToyGoodnessIsolated.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyGoodnessIsolated.lean) | SHA256: `fc1d8e9c6b422a2077102104d852cfbe7da774d34e29778d4ec2f672874e89c4`
+
+```text
+Boltzmann.Molecule.RawIncidence.toy_not_mem_pieceIsThirtyThree_of_ovIsolated
+Boltzmann.Molecule.RawIncidence.ToyGoodThirtyThree.transfer_away_from_atom
+Boltzmann.Molecule.RawIncidence.ToyAllThirtyThreeGood.transfer_away_from_ovIsolated
+Boltzmann.Molecule.RawIncidence.toy_allThirtyThreeGood_isolated_cylinder_iff
+Boltzmann.Molecule.ToyLayerChainFixture.chain_isolatedAtom_ovIsolated
+Boltzmann.Molecule.ToyLayerChainFixture.chain_allThirtyThreeGood_isolated_cylinder_iff
+```
+
 ### ToyGoodnessModelII.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyGoodnessModelII.lean) | SHA256: `86ec7e8560f9050f906f615ccddc4cd9a2b872e2f2d6095b20c95e1b8a087d35`
@@ -1306,6 +1376,15 @@ Boltzmann.Molecule.RawIncidence.toy_equation1109_good_exists
 
 ```text
 Boltzmann.Molecule.RawIncidence.toy_equation1109_good_all
+```
+
+### ToyGoodnessNeighborhood.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyGoodnessNeighborhood.lean) | SHA256: `1620de45ad7afa1e783faafe8309062947160ef4bc010767af32493ea1f5a302`
+
+```text
+Boltzmann.Molecule.RawIncidence.toy_exists_open_good_neighborhood
+Boltzmann.Molecule.RawIncidence.toy_open_good_neighborhood_splitting
 ```
 
 ### ToyGoodnessRefinement.lean
@@ -1610,6 +1689,14 @@ Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_literalBranch_good
 Boltzmann.Molecule.ToyLayerChainFixture.chain_lower_branchPresentation_nonempty
 Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_lower_momentum_defect
 Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_lower_momentum_ne
+```
+
+### ToyLayerChainNeighborhood.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerChainNeighborhood.lean) | SHA256: `cc02021f89c87e1a0638a6785092ec7f817a865de566ada8ac0d38f5c6936930`
+
+```text
+Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_open_literal_splitting
 ```
 
 ### ToyLayerChainNumerics.lean
