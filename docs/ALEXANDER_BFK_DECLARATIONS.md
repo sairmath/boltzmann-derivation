@@ -1,0 +1,648 @@
+# Alexander and BFK declaration and source inventory
+
+This inventory lists explicit public declarations in the task-owned modules.
+Automatically generated structure fields and recursors are not additional
+manual registry entries. Every listed declaration has one entry in each of
+`blueprint/lean_decls` and `scripts/AxiomAudit.lean`.
+
+The exact assumptions are the Lean signatures at the linked declaration
+lines. Source scope and remaining integration obligations are recorded in
+[the source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+
+## Source hashes
+
+| Module | SHA-256 |
+|---|---|
+| `AlexanderBlockDeterminant.lean` | `061cb9028ebae4de089a30e8a5940635261d77a5760e17c647eff62dc4946fe7` |
+| `AlexanderCollisionTimeDifferential.lean` | `0eda972f01c6891c1f0e54bf17a15b137fe89037c674821dd5b360ed368adf12` |
+| `AlexanderConcreteRegularSet.lean` | `19200a41aa9e41551cb6e3e3783b4fd942d37ba8b40d67ef2e19b3bc931437cb` |
+| `AlexanderEnabledExtension.lean` | `96116bc795e348af6878254a755c6c5d482c9915d1ba4ca6995513f88823dc0f` |
+| `AlexanderEnabledFirstEvent.lean` | `2fb6a2aabe70b2c5bd49e2f204a9c320bca4929d28c8811133d0d8289024cfa8` |
+| `AlexanderExceptionalSet.lean` | `7344dfb7265fbbfe43fee16ec61a6b0f27628d4da23468fb4693e7211d95a568` |
+| `AlexanderFiniteRationalRepresentation.lean` | `466c5d4d1950dd24c93fc0979fa32fc9d6103df441bb8cba9ece9ae4a967b0c7` |
+| `AlexanderFiniteTrajectory.lean` | `d32b693c9edec6cd92263110b159f7397754d362bd0ed6e3c8a86ce51b97bc82` |
+| `AlexanderFiniteTrajectoryPointwise.lean` | `67ef3075342fe81b872bf9c9b4642269563c6c8e313037d579380f0b09f6f79b` |
+| `AlexanderFiniteTrajectoryPrefix.lean` | `bd7588526df0327f0578936c26d6dceb6ae80301c294d67810eb2416a79d482b` |
+| `AlexanderFirstEvent.lean` | `4cc7cf010eacc78514aacbe6a51af2d3575cd5c7b364c5ff535ccc3131b1cbea` |
+| `AlexanderFixedTimeNullity.lean` | `97a68c9693ab78a413524a9c3e8ccb3a430d4fa7e048bfb4f34bd9317310dd6f` |
+| `AlexanderGlobalConstruction.lean` | `d5a58a851a297a444cf3a7e7b3a67abbfb35a67fde1400086b3aaea580a9cf67` |
+| `AlexanderGrazingBadSet.lean` | `310eb3acbdb0f3cf82a697310570dfdb7de3834a61ab4455b11e4faba4492b66` |
+| `AlexanderInitialSeed.lean` | `26242d1359cdbd26069fff4744ca612c27bfae59571a6010359dc76d216c6ed1` |
+| `AlexanderLinearBadSet.lean` | `3fb0fb0d72d6e3c0bfe2ad7d92f3f9c599da05da4adf82866d292d01d07a75e2` |
+| `AlexanderModifiedCollisionCrossing.lean` | `901a3af2555c2c0e8c1ac73d800a95e2682ab43546ddb2bdbc50b69a80d52eb1` |
+| `AlexanderModifiedLocalUniqueness.lean` | `d3aaa432180b07db25ad762a6f59f9029bd550e2f28c4f185ff849902e4ee30d` |
+| `AlexanderModifiedUniqueness.lean` | `91e0abf0a1aae1c7e68dc0bf282a70203d49cabd44dcf25c9d2d42515a41b5ae` |
+| `AlexanderOneCollision.lean` | `443f868ee0e09325106a399b4eacd526491241fad942124d491e49edc5848759` |
+| `AlexanderOneCollisionInverse.lean` | `2be6ac2c442ae0790f448e2a557a093a08a90d37cb7bfa1a2a7b99cd41d33651` |
+| `AlexanderOneCollisionJacobian.lean` | `9e04580f5fd04f2bef92134a4f363d47525a0be1c015938ad82401fee7cdd71a` |
+| `AlexanderOneCollisionNullPullback.lean` | `81595a1e23f40324829f610d3c6c7148ff282d7156de6a91f00172812858fd9f` |
+| `AlexanderOneCollisionRealization.lean` | `3c6da8b9b020c925b72cd128d6b47e924643834c333ecd98467214fcd75225f2` |
+| `AlexanderOneCollisionVolume.lean` | `59fb549d11021ac7df00582d969fc938865688ef54d0725824bfcd7bae582f31` |
+| `AlexanderPhysicalBranch.lean` | `16090caa7120b816f3d69c0116873e2f4afe96adad3fa2cc05eac91bfb8ce64a` |
+| `AlexanderPostcollisionGap.lean` | `7bce2025677c79e4620caf842b7ff24699435818dc1e427596579d7a2fb04374` |
+| `AlexanderRegularAppend.lean` | `cccee0841bd7c821563005b457869acb4da27cb115a543e4ed640116602dace4` |
+| `AlexanderRegularRealization.lean` | `e57772e876c00c49a245ad1e0bb45f01fdf1f6d6aa006f72ea4a727a32be1008` |
+| `AlexanderSaltationDeterminant.lean` | `083a29ebddedf00b7997a71598b927706ada726282fe57ac573593099233ca08` |
+| `AlexanderWellDefinedness.lean` | `9e523b276b08fb77b677a7d6814630230fdeffa5e651facd365a6086a166c676` |
+| `BFKCollisionBlocks.lean` | `d347198ce392c175726bfba929790180e3d152d2cb8163108992f4266292b3c1` |
+| `BFKCollisionBound.lean` | `9091448c65de63c52f3244fd7f8eee405585cd6df476a03ebbdecf200fb9124e` |
+| `BFKCollisionInduction.lean` | `bd70b2ac25a2c017b8eb65c3eeb3a7e21dd95083a4d6f2dafbfc5ef6f01e5909` |
+| `BFKCollisionNumerics.lean` | `da57ec13c30342e2706fd1e843cf9f59f4a9077fc49f2499b5a5f8b94aed3edf` |
+| `BFKCollisionSet.lean` | `bace2f1e969bacc417882d10cd317edd7286fa7709639a3aa8093c0e5720fd1a` |
+| `BFKEncounterGeometry.lean` | `ae099df7bf3d35079857ede1f55dd55664f6a71ff11e84eb3fc835198fa257e9` |
+| `BFKExtendedBound.lean` | `b918af9a31e018f74360331d73d04f4652dd451b24ec8d402b83313681f05f0c` |
+| `BFKFiniteCollisionBound.lean` | `baa39e61e847309b9e25000a7867d6fbad6972728d26d33555715e9f356d653a` |
+| `BFKFiniteTrajectory.lean` | `beb2492439bb0e021b1e03edf56420c7498e5835b2405e34365d644547d76499` |
+| `BFKHardSphereReflection.lean` | `ac77d869b43dd2083e6eafc1f0ee37f89b9eb548957697a0869fc197f520dbb5` |
+| `BFKNondegeneracy.lean` | `1688f2d2368449e6865af36ac3f440b3b640087b87b4cac0eab6b9a2e8dae88c` |
+| `BFKOriginalTrajectory.lean` | `4cea0bbdb01e512e8ab043e129855c8acff9926b1cee885669b78dda0e25c660` |
+| `BFKPathShortcuts.lean` | `aad616381e5300894b6fc5f7e4f2eb8c418f0ec69d5a8d37a4a5f02c351013e4` |
+| `BFKPhysicalTrajectoryExtension.lean` | `2b6262fa98225e35310bc6a2430a0b86ad1bf38e3c9d4a466ab3698c1d50c7e3` |
+| `BFKPhysicalTrajectoryTermination.lean` | `1cf2dcd7f403ea075155234b5bcd75ffe6eae426790094cdc3608c9ea8167cbf` |
+| `BFKRawCollisionBound.lean` | `2fb92b8b38aabfd490a36d41cdeb9b9e7e1de502a4d45b28e4f0afb6268f73f5` |
+| `BFKRawTrajectoryExtraction.lean` | `18158f8f585187a36cfd804a620ccaae7580d6176295410939ccde25804196a2` |
+| `BFKReflectionLength.lean` | `c57e593db8cce8c4f15e6424b8cabeddb00062539f0574c1b2362eeec47fb63b` |
+| `BFKTrajectoryNormalization.lean` | `c02d25c93bd75f99593668fca3772c05201d26ba3be5dc554ec0f071d4ee47de` |
+| `BFKTriangleExcess.lean` | `ef9c642d7bd6d4c6d789c9aea617c9e7ca4dc44608477dd46a13e233e64de7a3` |
+
+## Public declarations
+
+### AlexanderBlockDeterminant.lean
+
+- `Boltzmann.HardSphere.det_productMap_of_lower_triangular` — [source](../Boltzmann/HardSphere/AlexanderBlockDeterminant.lean#L20)
+- `Boltzmann.HardSphere.det_productMap_of_upper_triangular` — [source](../Boltzmann/HardSphere/AlexanderBlockDeterminant.lean#L41)
+
+### AlexanderCollisionTimeDifferential.lean
+
+- `Boltzmann.HardSphere.fderiv_oneCollisionTime_apply` — [source](../Boltzmann/HardSphere/AlexanderCollisionTimeDifferential.lean#L34)
+- `Boltzmann.HardSphere.fderiv_oneCollisionNormal_apply` — [source](../Boltzmann/HardSphere/AlexanderCollisionTimeDifferential.lean#L106)
+
+### AlexanderConcreteRegularSet.lean
+
+- `Boltzmann.HardSphere.alexanderRationalWordDomain_append` — [source](../Boltzmann/HardSphere/AlexanderConcreteRegularSet.lean#L25)
+- `Boltzmann.HardSphere.alexanderLocalWordMap_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderConcreteRegularSet.lean#L41)
+- `Boltzmann.HardSphere.alexanderDynamicalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderConcreteRegularSet.lean#L58)
+- `Boltzmann.HardSphere.volume_alexanderDynamicalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderConcreteRegularSet.lean#L65)
+- `Boltzmann.HardSphere.notMem_linearExceptionalSet_of_dynamical` — [source](../Boltzmann/HardSphere/AlexanderConcreteRegularSet.lean#L73)
+- `Boltzmann.HardSphere.alexanderConcreteBranch_notMem_dynamicalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderConcreteRegularSet.lean#L83)
+- `Boltzmann.HardSphere.configurationFreeTransport_notMem_dynamicalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderConcreteRegularSet.lean#L94)
+
+### AlexanderEnabledExtension.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.eventTime_le_finalKnot` — [source](../Boltzmann/HardSphere/AlexanderEnabledExtension.lean#L27)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_particlePairCollision_iff` — [source](../Boltzmann/HardSphere/AlexanderEnabledExtension.lean#L36)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_no_collision_on_tail` — [source](../Boltzmann/HardSphere/AlexanderEnabledExtension.lean#L53)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_particlePairCollision_iff_before` — [source](../Boltzmann/HardSphere/AlexanderEnabledExtension.lean#L80)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_particlePairCollision_iff_new` — [source](../Boltzmann/HardSphere/AlexanderEnabledExtension.lean#L108)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.GoverningCorrectThrough` — [source](../Boltzmann/HardSphere/AlexanderEnabledExtension.lean#L124)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.NongrazingThrough` — [source](../Boltzmann/HardSphere/AlexanderEnabledExtension.lean#L132)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_nongrazingThrough` — [source](../Boltzmann/HardSphere/AlexanderEnabledExtension.lean#L153)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_governingCorrectThrough` — [source](../Boltzmann/HardSphere/AlexanderEnabledExtension.lean#L170)
+
+### AlexanderEnabledFirstEvent.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_freeTransport_from_tail` — [source](../Boltzmann/HardSphere/AlexanderEnabledFirstEvent.lean#L30)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.enabledTailContactTimes` — [source](../Boltzmann/HardSphere/AlexanderEnabledFirstEvent.lean#L46)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.finite_enabledTailContactTimes` — [source](../Boltzmann/HardSphere/AlexanderEnabledFirstEvent.lean#L53)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.existsUnique_least_enabledTailContactTime` — [source](../Boltzmann/HardSphere/AlexanderEnabledFirstEvent.lean#L73)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.not_enabled_before_least` — [source](../Boltzmann/HardSphere/AlexanderEnabledFirstEvent.lean#L86)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.tailPrecollisional_coefficient_lt_zero` — [source](../Boltzmann/HardSphere/AlexanderEnabledFirstEvent.lean#L96)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.tailContact_coefficient_ne_zero` — [source](../Boltzmann/HardSphere/AlexanderEnabledFirstEvent.lean#L113)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.tailContact_pair_eq_or_swap` — [source](../Boltzmann/HardSphere/AlexanderEnabledFirstEvent.lean#L129)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.no_enabledContact_or_exists_firstEnabledEvent` — [source](../Boltzmann/HardSphere/AlexanderEnabledFirstEvent.lean#L153)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.no_enabledContact_or_exists_orderedFirstEnabledEvent` — [source](../Boltzmann/HardSphere/AlexanderEnabledFirstEvent.lean#L182)
+
+### AlexanderExceptionalSet.lean
+
+- `Boltzmann.HardSphere.AlexanderCollisionChoice` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L44)
+- `Boltzmann.HardSphere.AlexanderRationalWord` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L50)
+- `Boltzmann.HardSphere.alexanderRationalWordMap` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L54)
+- `Boltzmann.HardSphere.alexanderRationalWordMap_nil` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L60)
+- `Boltzmann.HardSphere.alexanderRationalWordMap_cons` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L64)
+- `Boltzmann.HardSphere.alexanderRationalWordMap_append` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L70)
+- `Boltzmann.HardSphere.measurePreserving_alexanderRationalWordMap` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L82)
+- `Boltzmann.HardSphere.measure_alexanderRationalWordMap_preimage` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L94)
+- `Boltzmann.HardSphere.alexanderExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L105)
+- `Boltzmann.HardSphere.mem_alexanderExceptionalSet_iff` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L109)
+- `Boltzmann.HardSphere.subset_alexanderExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L117)
+- `Boltzmann.HardSphere.measure_alexanderExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L125)
+- `Boltzmann.HardSphere.notMem_alexanderExceptionalSet_iff` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L135)
+- `Boltzmann.HardSphere.ae_all_alexanderRationalWordMap_notMem` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L143)
+- `Boltzmann.HardSphere.alexanderRationalWordMap_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L156)
+- `Boltzmann.HardSphere.measure_alexander_selectedWord_bad` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L168)
+- `Boltzmann.HardSphere.measure_alexander_badCheckpointSet` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L181)
+- `Boltzmann.HardSphere.alexanderRationalWordDomain` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L195)
+- `Boltzmann.HardSphere.measure_alexanderRationalWordMap_localPreimage` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L204)
+- `Boltzmann.HardSphere.alexanderLocalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L230)
+- `Boltzmann.HardSphere.measure_alexanderLocalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L237)
+- `Boltzmann.HardSphere.ae_all_alexanderLocalWords_notMem` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L248)
+- `Boltzmann.HardSphere.measure_alexander_localBadCheckpointSet` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L263)
+- `Boltzmann.HardSphere.exists_rationalCheckpoint_between` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L282)
+- `Boltzmann.HardSphere.measure_preimage_null_of_countable_localBranchCover` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L290)
+- `Boltzmann.HardSphere.measure_preimage_null_of_countable_branchCover` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L314)
+- `Boltzmann.HardSphere.configurationContactBoundary` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L334)
+- `Boltzmann.HardSphere.volume_configurationContactBoundary` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L340)
+- `Boltzmann.HardSphere.volume_preimage_configurationContactBoundary` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L355)
+- `Boltzmann.HardSphere.ae_all_alexanderCollisionWords_noContact` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L365)
+- `Boltzmann.HardSphere.configurationFreeTransport` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L377)
+- `Boltzmann.HardSphere.measurePreserving_configurationFreeTransport` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L382)
+- `Boltzmann.HardSphere.volume_configurationFreeTransport_contact` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L390)
+- `Boltzmann.HardSphere.modifiedCollisionAtFixedTimeInitialSet_subset_contactPreimage` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L399)
+- `Boltzmann.HardSphere.volume_modifiedCollisionAtFixedTime_of_countable_branchCover` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L413)
+- `Boltzmann.HardSphere.volume_modifiedCollisionAtFixedTime_of_countable_localBranchCover` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L437)
+- `Boltzmann.HardSphere.not_nonempty_extendedDynamicsCertificate_of_equalVelocity_contact` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L464)
+- `Boltzmann.HardSphere.not_nonempty_extendedDynamicsRealization_of_two_le` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L487)
+
+### AlexanderFiniteRationalRepresentation.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_rawTrajectory_piece` — [source](../Boltzmann/HardSphere/AlexanderFiniteRationalRepresentation.lean#L215)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_finiteRationalRepresentation` — [source](../Boltzmann/HardSphere/AlexanderFiniteRationalRepresentation.lean#L242)
+
+### AlexanderFiniteTrajectory.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.knotTime` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L31)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.knotTime_lt` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L50)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.eventTime` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L59)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.eventTime_pos` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L65)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.eventTime_strictMono` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L71)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L85)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_zero` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L146)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_at_event` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L155)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_positionContinuous` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L202)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_velocityLeftContinuous` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L209)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_outgoingVelocity` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L231)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_exactlyDiscontinuousPair` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L322)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_collisionAtPair` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L347)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_discontinuityTimes_eq` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L367)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_collisionTimes_eq` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L382)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_freeFlight` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L431)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_admissible` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L447)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_no_collision_zero` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L464)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_straightTail` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L475)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_on_piece` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectory.lean#L517)
+
+### AlexanderFiniteTrajectoryPointwise.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_modifiedFreeFlightAt` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPointwise.lean#L76)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_originalCollisionAtPair` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPointwise.lean#L135)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_originalFreeFlight` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPointwise.lean#L143)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_originalCollisionTimes_eq` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPointwise.lean#L152)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_noSimultaneousCollisions` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPointwise.lean#L178)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_regularTrajectoryOn` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPointwise.lean#L186)
+
+### AlexanderFiniteTrajectoryPrefix.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_knotTime` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPrefix.lean#L37)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_newKnotTime` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPrefix.lean#L47)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_eventTime_castSucc` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPrefix.lean#L55)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_newEventTime` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPrefix.lean#L61)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_rawTrajectory_eq_of_le_eventTime` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPrefix.lean#L67)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_prefixEquivalent` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPrefix.lean#L109)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_governingProperty_eq` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPrefix.lean#L119)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_enabled_iff` — [source](../Boltzmann/HardSphere/AlexanderFiniteTrajectoryPrefix.lean#L130)
+
+### AlexanderFirstEvent.lean
+
+- `Boltzmann.HardSphere.alexanderLinearExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderFirstEvent.lean#L31)
+- `Boltzmann.HardSphere.volume_alexanderLinearExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderFirstEvent.lean#L39)
+- `Boltzmann.HardSphere.linearInwardContactTimes` — [source](../Boltzmann/HardSphere/AlexanderFirstEvent.lean#L50)
+- `Boltzmann.HardSphere.finite_linearInwardContactTimes` — [source](../Boltzmann/HardSphere/AlexanderFirstEvent.lean#L59)
+- `Boltzmann.HardSphere.linearPrecollisional_coefficient_lt_zero` — [source](../Boltzmann/HardSphere/AlexanderFirstEvent.lean#L75)
+- `Boltzmann.HardSphere.linearContact_pair_eq_or_swap` — [source](../Boltzmann/HardSphere/AlexanderFirstEvent.lean#L105)
+- `Boltzmann.HardSphere.existsUnique_least_linearInwardContactTime` — [source](../Boltzmann/HardSphere/AlexanderFirstEvent.lean#L117)
+- `Boltzmann.HardSphere.not_linearPrecollisional_before_least` — [source](../Boltzmann/HardSphere/AlexanderFirstEvent.lean#L131)
+- `Boltzmann.HardSphere.no_inwardContact_or_exists_firstLinearEvent` — [source](../Boltzmann/HardSphere/AlexanderFirstEvent.lean#L154)
+- `Boltzmann.HardSphere.ae_no_inwardContact_or_exists_firstLinearEvent` — [source](../Boltzmann/HardSphere/AlexanderFirstEvent.lean#L184)
+
+### AlexanderFixedTimeNullity.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_physicalRealization_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderFixedTimeNullity.lean#L32)
+- `Boltzmann.HardSphere.volume_preimage_alexanderModifiedFlow_of_null` — [source](../Boltzmann/HardSphere/AlexanderFixedTimeNullity.lean#L51)
+- `Boltzmann.HardSphere.volume_alexanderModifiedCollisionAtFixedTime` — [source](../Boltzmann/HardSphere/AlexanderFixedTimeNullity.lean#L103)
+
+### AlexanderGlobalConstruction.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_initial_regularCheckpoint` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L34)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.collisionExtensionReach_rawTrajectory_zero` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L53)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_terminal_regularPhysicalTrajectory` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L64)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.modifiedDynamicsCertificateOfGlobalGate` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L85)
+- `Boltzmann.HardSphere.exists_modifiedDynamicsCertificate_of_notMem_dynamicalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L119)
+- `Boltzmann.HardSphere.ae_exists_modifiedDynamicsCertificate_nongrazing` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L154)
+
+### AlexanderGrazingBadSet.lean
+
+- `Boltzmann.HardSphere.volume_homogeneousQuadratic_level` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L33)
+- `Boltzmann.HardSphere.affineGrazingDiscriminant` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L69)
+- `Boltzmann.HardSphere.affineGrazingEnvelope` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L76)
+- `Boltzmann.HardSphere.measurableSet_affineGrazingEnvelope` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L81)
+- `Boltzmann.HardSphere.volume_affineGrazingDiscriminant_zero` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L88)
+- `Boltzmann.HardSphere.volume_affineGrazingEnvelope` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L109)
+- `Boltzmann.HardSphere.affineGrazingDiscriminant_eq_zero_of_contact` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L132)
+- `Boltzmann.HardSphere.affineGrazing_initial_mem_envelope` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L149)
+- `Boltzmann.HardSphere.volume_affineGrazingInitialSet` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L161)
+- `Boltzmann.HardSphere.volume_relativeAffineGrazingEnvelope` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L170)
+- `Boltzmann.HardSphere.measure_relativeAffineGrazingEnvelope` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L189)
+- `Boltzmann.HardSphere.volume_configuration_pairGrazingEnvelope` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L204)
+- `Boltzmann.HardSphere.linearGrazingInitialSet` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L228)
+- `Boltzmann.HardSphere.volume_linearGrazingInitialSet` — [source](../Boltzmann/HardSphere/AlexanderGrazingBadSet.lean#L238)
+
+### AlexanderInitialSeed.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.initialSeed` — [source](../Boltzmann/HardSphere/AlexanderInitialSeed.lean#L29)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.initialSeed_rawTrajectory` — [source](../Boltzmann/HardSphere/AlexanderInitialSeed.lean#L37)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_regular_initialSeed` — [source](../Boltzmann/HardSphere/AlexanderInitialSeed.lean#L50)
+- `Boltzmann.HardSphere.emptyParticleModifiedDynamicsCertificate` — [source](../Boltzmann/HardSphere/AlexanderInitialSeed.lean#L103)
+- `Boltzmann.HardSphere.modifiedDynamicsWellDefinedAt_zero_particles` — [source](../Boltzmann/HardSphere/AlexanderInitialSeed.lean#L134)
+
+### AlexanderLinearBadSet.lean
+
+- `Boltzmann.HardSphere.LinearContactAt` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L34)
+- `Boltzmann.HardSphere.finite_affineContactTimes_of_not_initialContact` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L54)
+- `Boltzmann.HardSphere.finite_linearContactTimes_of_not_initialContact` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L73)
+- `Boltzmann.HardSphere.volume_linearContact_phaseFiber` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L87)
+- `Boltzmann.HardSphere.simultaneousLinearContactSet` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L109)
+- `Boltzmann.HardSphere.measurableSet_simultaneousLinearContactSet` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L117)
+- `Boltzmann.HardSphere.measure_simultaneousLinearContactSet` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L162)
+- `Boltzmann.HardSphere.volume_simultaneousLinearContact_extraParticle` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L186)
+- `Boltzmann.HardSphere.linearContactAt_swap_iff` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L205)
+- `Boltzmann.HardSphere.volume_simultaneousLinearContact_exclusiveParticle` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L213)
+- `Boltzmann.HardSphere.volume_simultaneousLinearContact_distinctPairs` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L249)
+- `Boltzmann.HardSphere.linearMultipleContactInitialSet` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L268)
+- `Boltzmann.HardSphere.volume_linearMultipleContactInitialSet` — [source](../Boltzmann/HardSphere/AlexanderLinearBadSet.lean#L277)
+
+### AlexanderModifiedCollisionCrossing.lean
+
+- `Boltzmann.HardSphere.AdmissibleTrajectory.exists_collisionFree_right_interval` — [source](../Boltzmann/HardSphere/AlexanderModifiedCollisionCrossing.lean#L38)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_postCollision_affine_right_interval` — [source](../Boltzmann/HardSphere/AlexanderModifiedCollisionCrossing.lean#L120)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_prefix_extension_of_collision` — [source](../Boltzmann/HardSphere/AlexanderModifiedCollisionCrossing.lean#L137)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_contactFree_right_interval_of_nongrazing` — [source](../Boltzmann/HardSphere/AlexanderModifiedCollisionCrossing.lean#L173)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_affine_right_interval_of_nongrazing` — [source](../Boltzmann/HardSphere/AlexanderModifiedCollisionCrossing.lean#L226)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_prefix_extension_of_nongrazing` — [source](../Boltzmann/HardSphere/AlexanderModifiedCollisionCrossing.lean#L245)
+
+### AlexanderModifiedLocalUniqueness.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.affine_of_contactFree_interval` — [source](../Boltzmann/HardSphere/AlexanderModifiedLocalUniqueness.lean#L45)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_affine_right_interval` — [source](../Boltzmann/HardSphere/AlexanderModifiedLocalUniqueness.lean#L82)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_agreement_right_interval` — [source](../Boltzmann/HardSphere/AlexanderModifiedLocalUniqueness.lean#L109)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_prefix_extension_of_no_contact` — [source](../Boltzmann/HardSphere/AlexanderModifiedLocalUniqueness.lean#L129)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.collisionAtPair_iff_of_prefixEquivalent` — [source](../Boltzmann/HardSphere/AlexanderModifiedLocalUniqueness.lean#L169)
+
+### AlexanderModifiedUniqueness.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.trajectory_eq_of_nongrazing` — [source](../Boltzmann/HardSphere/AlexanderModifiedUniqueness.lean#L69)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.wellDefinedAt_of_nongrazing` — [source](../Boltzmann/HardSphere/AlexanderModifiedUniqueness.lean#L104)
+
+### AlexanderOneCollision.lean
+
+- `Boltzmann.HardSphere.affineCollisionDiscriminant` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L32)
+- `Boltzmann.HardSphere.affineFirstCollisionTime` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L37)
+- `Boltzmann.HardSphere.affineFirstCollisionNormal` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L42)
+- `Boltzmann.HardSphere.affineFirstCollisionTime_quadratic` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L47)
+- `Boltzmann.HardSphere.affineFirstCollisionTime_contact` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L63)
+- `Boltzmann.HardSphere.affineFirstCollisionTime_radial` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L76)
+- `Boltzmann.HardSphere.affineFirstCollisionNormal_contact` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L88)
+- `Boltzmann.HardSphere.affineFirstCollisionNormal_strictIncoming` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L104)
+- `Boltzmann.HardSphere.affineFirstCollisionTime_eq_of_strictContact` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L121)
+- `Boltzmann.HardSphere.oneCollisionRelativePosition` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L150)
+- `Boltzmann.HardSphere.oneCollisionRelativeVelocity` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L155)
+- `Boltzmann.HardSphere.oneCollisionTime` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L160)
+- `Boltzmann.HardSphere.oneCollisionNormal` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L166)
+- `Boltzmann.HardSphere.oneCollisionDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L173)
+- `Boltzmann.HardSphere.oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L183)
+- `Boltzmann.HardSphere.oneCollisionBranch_first` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L192)
+- `Boltzmann.HardSphere.oneCollisionBranch_second` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L202)
+- `Boltzmann.HardSphere.oneCollisionBranch_other` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L212)
+- `Boltzmann.HardSphere.oneCollisionDomain_precollisional` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L219)
+- `Boltzmann.HardSphere.contDiffAt_oneCollisionTime` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L256)
+- `Boltzmann.HardSphere.contDiffAt_oneCollisionNormal` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L271)
+- `Boltzmann.HardSphere.contDiffOn_oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L284)
+- `Boltzmann.HardSphere.continuousOn_oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L316)
+
+### AlexanderOneCollisionInverse.lean
+
+- `Boltzmann.HardSphere.reverseConfigurationVelocities` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L22)
+- `Boltzmann.HardSphere.reverseConfigurationVelocities_involutive` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L26)
+- `Boltzmann.HardSphere.contDiff_reverseConfigurationVelocities` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L33)
+- `Boltzmann.HardSphere.oneCollisionBranch_reverse_data` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L76)
+- `Boltzmann.HardSphere.oneCollisionInverse` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L143)
+- `Boltzmann.HardSphere.oneCollisionInverse_leftInverse` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L150)
+- `Boltzmann.HardSphere.oneCollisionBranch_injOn` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L193)
+- `Boltzmann.HardSphere.oneCollisionInverseDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L202)
+- `Boltzmann.HardSphere.oneCollisionBranch_mapsTo_inverseDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L207)
+- `Boltzmann.HardSphere.oneCollisionInverse_mapsTo_domain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L215)
+- `Boltzmann.HardSphere.oneCollisionInverse_rightInverse` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L224)
+- `Boltzmann.HardSphere.oneCollisionBranch_image_domain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L237)
+- `Boltzmann.HardSphere.isOpen_oneCollisionDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L251)
+- `Boltzmann.HardSphere.isOpen_oneCollisionInverseDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L273)
+- `Boltzmann.HardSphere.contDiffOn_oneCollisionInverse` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L280)
+- `Boltzmann.HardSphere.continuousOn_oneCollisionInverse` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionInverse.lean#L288)
+
+### AlexanderOneCollisionJacobian.lean
+
+- `Boltzmann.HardSphere.det_fderiv_oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionJacobian.lean#L351)
+
+### AlexanderOneCollisionNullPullback.lean
+
+- `Boltzmann.HardSphere.configurationVolume_isAddHaarMeasure` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L33)
+- `Boltzmann.HardSphere.oneCollisionBranch_preimage_eq_inverse_image` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L44)
+- `Boltzmann.HardSphere.volume_oneCollisionBranch_preimage_inter_domain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L61)
+- `Boltzmann.HardSphere.measurable_oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L77)
+- `Boltzmann.HardSphere.quasiMeasurePreserving_oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L108)
+- `Boltzmann.HardSphere.alexanderConcreteBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L121)
+- `Boltzmann.HardSphere.alexanderConcreteBranchDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L127)
+- `Boltzmann.HardSphere.quasiMeasurePreserving_alexanderConcreteBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L133)
+- `Boltzmann.HardSphere.volume_alexanderConcreteLocalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L146)
+- `Boltzmann.HardSphere.ae_all_alexanderConcreteWords_notMem` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionNullPullback.lean#L156)
+
+### AlexanderOneCollisionRealization.lean
+
+- `Boltzmann.HardSphere.oneCollision_data_of_strictContact` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRealization.lean#L26)
+- `Boltzmann.HardSphere.oneCollisionBranch_eq_of_strictContact` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionRealization.lean#L71)
+
+### AlexanderOneCollisionVolume.lean
+
+- `Boltzmann.HardSphere.measurePreserving_oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionVolume.lean#L24)
+- `Boltzmann.HardSphere.alexanderConcreteBranchInverseDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionVolume.lean#L56)
+- `Boltzmann.HardSphere.measurePreserving_alexanderConcreteBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionVolume.lean#L64)
+
+### AlexanderPhysicalBranch.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.finalFlightState` — [source](../Boltzmann/HardSphere/AlexanderPhysicalBranch.lean#L26)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_eq_finalFlightState` — [source](../Boltzmann/HardSphere/AlexanderPhysicalBranch.lean#L33)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_realizes_oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderPhysicalBranch.lean#L43)
+
+### AlexanderPostcollisionGap.lean
+
+- `Boltzmann.HardSphere.finite_affineContactTimes_of_velocity_ne_zero` — [source](../Boltzmann/HardSphere/AlexanderPostcollisionGap.lean#L27)
+- `Boltzmann.HardSphere.exists_linearContactFree_right_gap` — [source](../Boltzmann/HardSphere/AlexanderPostcollisionGap.lean#L53)
+- `Boltzmann.HardSphere.exists_postCollision_contactFree_right_gap` — [source](../Boltzmann/HardSphere/AlexanderPostcollisionGap.lean#L90)
+- `Boltzmann.HardSphere.exists_rational_postCollision_checkpoint` — [source](../Boltzmann/HardSphere/AlexanderPostcollisionGap.lean#L125)
+
+### AlexanderRegularAppend.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.HasRegularCheckpoint` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L32)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.samplingKnot_after_last` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L41)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.HasRegularCheckpoint.noGrazingContact` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L48)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.GoverningCorrectThrough.extend_contactFree` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L70)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.NongrazingThrough.extend_contactFree` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L86)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.GoverningCorrectThrough.global_of_noEnabled_after` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L101)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_finalFlightState_zero` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L139)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_rawTrajectory_after_event` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L167)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.HasRegularCheckpoint.globalGate_or_extension` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L183)
+
+### AlexanderRegularRealization.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L33)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.wellDefinedAt` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L49)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.wellDefinedAE` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L56)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.of_wellDefinedAE` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L63)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.extendTrajectory` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L75)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.extendTrajectory_eq_certificate` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L83)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.extendTrajectory_ae_eq` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L92)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.ae_admissible_extendTrajectory` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L103)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.ae_initial_extendTrajectory` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L113)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.trajectory` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L124)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.trajectory_zero` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L131)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.flowMap` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L139)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.flowMap_ae_eq` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L145)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.collisionAtFixedTimeInitialSet` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L153)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.volume_collisionAtFixedTime_of_localBranchCover` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L161)
+- `Boltzmann.HardSphere.nonempty_modifiedDynamicsRegularRealization_iff` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L184)
+
+### AlexanderSaltationDeterminant.lean
+
+- `Boltzmann.HardSphere.det_id_add_smulRight` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L28)
+- `Boltzmann.HardSphere.det_add_smulRight_image` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L45)
+- `Boltzmann.HardSphere.det_collisionTimeCorrection` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L56)
+
+### AlexanderWellDefinedness.lean
+
+- `Boltzmann.HardSphere.modifiedDynamicsWellDefinedAt_of_notMem_dynamicalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L32)
+- `Boltzmann.HardSphere.modifiedDynamicsWellDefinedAE_of_dimension_diameter` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L43)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.satisfiesBFKCollisionBound_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L54)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.regularTrajectoryOn_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L68)
+- `Boltzmann.HardSphere.alexanderModifiedDynamicsRegularRealization` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L78)
+- `Boltzmann.HardSphere.ae_alexanderModifiedDynamicsRegularRealization_collisionBound` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L92)
+- `Boltzmann.HardSphere.extendedDynamicsWellDefinedAE_of_dimension_diameter` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L107)
+- `Boltzmann.HardSphere.definition43TruncatedDynamicsWellDefinedAE_of_context` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L116)
+- `Boltzmann.HardSphere.proposition45Part1Claim_of_context` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L126)
+
+### BFKCollisionBlocks.lean
+
+- `Boltzmann.HardSphere.collisionWordBlock` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L24)
+- `Boltzmann.HardSphere.collisionWordBlock_isInfix` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L29)
+- `Boltzmann.HardSphere.collisionWordBlock_length` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L35)
+- `Boltzmann.HardSphere.collisionWordBlock_member_index` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L45)
+- `Boltzmann.HardSphere.collisionWordBlock_complete` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L60)
+- `Boltzmann.HardSphere.collisionWordBlock_decomposition` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L74)
+- `Boltzmann.HardSphere.collisionWordPairCount` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L88)
+- `Boltzmann.HardSphere.collisionWordPair_complete` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L93)
+- `Boltzmann.HardSphere.collisionWordPair_ranges_ordered` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L113)
+- `Boltzmann.HardSphere.collisionWordPair_label_encounters` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L121)
+- `Boltzmann.HardSphere.collisionWordPairCount_exact_remainder` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L138)
+- `Boltzmann.HardSphere.collisionWord_length_le_of_pairCount_le` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L149)
+- `Boltzmann.HardSphere.bfk_encounter_pair_card_lt` — [source](../Boltzmann/HardSphere/BFKCollisionBlocks.lean#L161)
+
+### BFKCollisionBound.lean
+
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.collisionCount_le_bFKCollisionBound` — [source](../Boltzmann/HardSphere/BFKCollisionBound.lean#L30)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.collisionCount_le_bFKCollisionBound` — [source](../Boltzmann/HardSphere/BFKCollisionBound.lean#L42)
+- `Boltzmann.HardSphere.BFK.InfiniteCollisionSequence` — [source](../Boltzmann/HardSphere/BFKCollisionBound.lean#L55)
+- `Boltzmann.HardSphere.BFK.InfiniteCollisionSequence.prefix` — [source](../Boltzmann/HardSphere/BFKCollisionBound.lean#L75)
+- `Boltzmann.HardSphere.BFK.not_nonempty_infiniteCollisionSequence` — [source](../Boltzmann/HardSphere/BFKCollisionBound.lean#L95)
+
+### BFKCollisionInduction.lean
+
+- `Boltzmann.HardSphere.bfkCollisionRecurrence` — [source](../Boltzmann/HardSphere/BFKCollisionInduction.lean#L24)
+- `Boltzmann.HardSphere.bfkCollisionRecurrence_zero` — [source](../Boltzmann/HardSphere/BFKCollisionInduction.lean#L29)
+- `Boltzmann.HardSphere.bfkCollisionRecurrence_succ` — [source](../Boltzmann/HardSphere/BFKCollisionInduction.lean#L33)
+- `Boltzmann.HardSphere.bfkCollisionRecurrence_strictMono` — [source](../Boltzmann/HardSphere/BFKCollisionInduction.lean#L38)
+- `Boltzmann.HardSphere.bfkCollisionRecurrence_lt_pow` — [source](../Boltzmann/HardSphere/BFKCollisionInduction.lean#L45)
+- `Boltzmann.HardSphere.infix_alphabet_card_lt_of_not_covers` — [source](../Boltzmann/HardSphere/BFKCollisionInduction.lean#L60)
+- `Boltzmann.HardSphere.collisionWord_length_le_recurrence_of_card_le` — [source](../Boltzmann/HardSphere/BFKCollisionInduction.lean#L74)
+- `Boltzmann.HardSphere.collisionWord_length_le_recurrence` — [source](../Boltzmann/HardSphere/BFKCollisionInduction.lean#L104)
+- `Boltzmann.HardSphere.collisionWord_length_le_recurrence_of_alphabet` — [source](../Boltzmann/HardSphere/BFKCollisionInduction.lean#L119)
+
+### BFKCollisionNumerics.lean
+
+- `Boltzmann.HardSphere.bfk_geometric_pair_coefficient_le` — [source](../Boltzmann/HardSphere/BFKCollisionNumerics.lean#L20)
+- `Boltzmann.HardSphere.bfk_paper_base_sq` — [source](../Boltzmann/HardSphere/BFKCollisionNumerics.lean#L37)
+- `Boltzmann.HardSphere.twice_choose_two_le_sq` — [source](../Boltzmann/HardSphere/BFKCollisionNumerics.lean#L48)
+- `Boltzmann.HardSphere.bfkCollisionRecurrence_le_bFKCollisionBound_of_two_le` — [source](../Boltzmann/HardSphere/BFKCollisionNumerics.lean#L56)
+- `Boltzmann.HardSphere.bfkCollisionRecurrence_le_bFKCollisionBound` — [source](../Boltzmann/HardSphere/BFKCollisionNumerics.lean#L91)
+
+### BFKCollisionSet.lean
+
+- `Boltzmann.HardSphere.finite_and_ncard_le_of_uniform_initial_sections` — [source](../Boltzmann/HardSphere/BFKCollisionSet.lean#L21)
+- `Boltzmann.HardSphere.globalCollisionBound_of_uniform_horizon_bounds` — [source](../Boltzmann/HardSphere/BFKCollisionSet.lean#L47)
+
+### BFKEncounterGeometry.lean
+
+- `Boltzmann.HardSphere.BFK.convex_cylinder` — [source](../Boltzmann/HardSphere/BFKEncounterGeometry.lean#L26)
+- `Boltzmann.HardSphere.BFK.exists_pair_infDist_eq_max` — [source](../Boltzmann/HardSphere/BFKEncounterGeometry.lean#L45)
+- `Boltzmann.HardSphere.BFK.exists_strict_comparison_point` — [source](../Boltzmann/HardSphere/BFKEncounterGeometry.lean#L72)
+
+### BFKExtendedBound.lean
+
+- `Boltzmann.HardSphere.collisionTimes_eq_empty_of_particles_le_one` — [source](../Boltzmann/HardSphere/BFKExtendedBound.lean#L18)
+- `Boltzmann.HardSphere.bFKCollisionBound_le_extendedCollisionBound` — [source](../Boltzmann/HardSphere/BFKExtendedBound.lean#L27)
+- `Boltzmann.HardSphere.SatisfiesBFKCollisionBound.satisfiesExtendedCollisionBound` — [source](../Boltzmann/HardSphere/BFKExtendedBound.lean#L37)
+
+### BFKFiniteCollisionBound.lean
+
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.collisionGraph` — [source](../Boltzmann/HardSphere/BFKFiniteCollisionBound.lean#L30)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.supportedBy_collisionGraph` — [source](../Boltzmann/HardSphere/BFKFiniteCollisionBound.lean#L34)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.collisionGraph_edgeFinset` — [source](../Boltzmann/HardSphere/BFKFiniteCollisionBound.lean#L44)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.exists_block_pair_comparison` — [source](../Boltzmann/HardSphere/BFKFiniteCollisionBound.lean#L59)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.collisionWordPairCount_lt` — [source](../Boltzmann/HardSphere/BFKFiniteCollisionBound.lean#L97)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.collisionWordPairCount_le` — [source](../Boltzmann/HardSphere/BFKFiniteCollisionBound.lean#L174)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.collisionCount_le_recurrence` — [source](../Boltzmann/HardSphere/BFKFiniteCollisionBound.lean#L188)
+
+### BFKFiniteTrajectory.lean
+
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L27)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.collisionPair` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L52)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.collisionWord` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L56)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.SupportedBy` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L60)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.collisionWord_length` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L64)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.collisionWord_getElem` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L69)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.collisionPair_not_isDiag` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L75)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.supportedBy_iff_collisionWord_mem_edgeSet` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L81)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.contact_mem_cylinder_of_collisionPair_eq` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L95)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.incoming_strict` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L112)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.subpath` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L126)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.subpath_supportedBy` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L147)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.subpath_collisionWord` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L155)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.subpath_collisionWord_isInfix` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L165)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.exists_subpath_of_collisionWord_isInfix` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L174)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.length_le_of_common_intersection` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L187)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.length_lt_of_strict_common_intersection` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L199)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.maxCylinderDistance_pos_before_collision` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L226)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.maxCylinderDistance_pos_gap_midpoint` — [source](../Boltzmann/HardSphere/BFKFiniteTrajectory.lean#L236)
+
+### BFKHardSphereReflection.lean
+
+- `Boltzmann.HardSphere.BFK.collisionCylinderNormal` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L24)
+- `Boltzmann.HardSphere.BFK.configurationCollision` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L29)
+- `Boltzmann.HardSphere.BFK.collisionCylinderNormal_swap_neg` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L36)
+- `Boltzmann.HardSphere.BFK.inner_collisionCylinderNormal` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L56)
+- `Boltzmann.HardSphere.BFK.norm_collisionCylinderNormal` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L66)
+- `Boltzmann.HardSphere.BFK.collisionCylinder_support` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L82)
+- `Boltzmann.HardSphere.BFK.collisionCylinder_strict_support` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L99)
+- `Boltzmann.HardSphere.BFK.collisionCylinder_incoming_iff` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L116)
+- `Boltzmann.HardSphere.BFK.configurationCollision_eq_reflection` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L130)
+- `Boltzmann.HardSphere.BFK.configurationCollision_swap_neg` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L156)
+- `Boltzmann.HardSphere.BFK.norm_configurationCollision` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L165)
+- `Boltzmann.HardSphere.BFK.collisionCylinder_strict_incoming_of_change` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L180)
+- `Boltzmann.HardSphere.BFK.infDist_cylinder_pos_before_contact` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L198)
+- `Boltzmann.HardSphere.BFK.finite_hardSphere_path_length_le` — [source](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L223)
+
+### BFKNondegeneracy.lean
+
+- `Boltzmann.HardSphere.BFK.Configuration` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L25)
+- `Boltzmann.HardSphere.BFK.cylinder` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L28)
+- `Boltzmann.HardSphere.BFK.cylinderIntersection` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L32)
+- `Boltzmann.HardSphere.BFK.pair_norm_le_one_add_two_infDist` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L53)
+- `Boltzmann.HardSphere.BFK.exists_mem_cylinderIntersection_dist_le` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L104)
+- `Boltzmann.HardSphere.BFK.infDist_cylinderIntersection_le` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L165)
+- `Boltzmann.HardSphere.BFK.maxCylinderDistance` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L175)
+- `Boltzmann.HardSphere.BFK.infDist_cylinder_le_max` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L182)
+- `Boltzmann.HardSphere.BFK.cylinder_nondegeneracy` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L196)
+- `Boltzmann.HardSphere.BFK.exists_cylinder_nondegeneracy_constant` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L211)
+- `Boltzmann.HardSphere.BFK.exists_strict_cylinderIntersection_dist_le` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L276)
+- `Boltzmann.HardSphere.BFK.exists_strict_cylinderIntersection_dist_le_sqrt` — [source](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L310)
+
+### BFKOriginalTrajectory.lean
+
+- `Boltzmann.HardSphere.OriginalHardSphereTrajectory.incoming_nonpos_of_right_gap` — [source](../Boltzmann/HardSphere/BFKOriginalTrajectory.lean#L68)
+- `Boltzmann.HardSphere.OriginalHardSphereTrajectory.admissible_of_regular` — [source](../Boltzmann/HardSphere/BFKOriginalTrajectory.lean#L147)
+- `Boltzmann.HardSphere.OriginalHardSphereTrajectory.originalGlobalCollisionBound_bFK` — [source](../Boltzmann/HardSphere/BFKOriginalTrajectory.lean#L190)
+
+### BFKPathShortcuts.lean
+
+- `Boltzmann.HardSphere.polygonalIntervalLength` — [source](../Boltzmann/HardSphere/BFKPathShortcuts.lean#L23)
+- `Boltzmann.HardSphere.polygonalIntervalLength_zero` — [source](../Boltzmann/HardSphere/BFKPathShortcuts.lean#L28)
+- `Boltzmann.HardSphere.polygonalIntervalLength_add` — [source](../Boltzmann/HardSphere/BFKPathShortcuts.lean#L33)
+- `Boltzmann.HardSphere.dist_le_polygonalIntervalLength` — [source](../Boltzmann/HardSphere/BFKPathShortcuts.lean#L40)
+- `Boltzmann.HardSphere.polygonalIntervalLoss` — [source](../Boltzmann/HardSphere/BFKPathShortcuts.lean#L46)
+- `Boltzmann.HardSphere.polygonalIntervalLoss_nonneg` — [source](../Boltzmann/HardSphere/BFKPathShortcuts.lean#L50)
+- `Boltzmann.HardSphere.polygonalPath_disjoint_shortcuts` — [source](../Boltzmann/HardSphere/BFKPathShortcuts.lean#L56)
+- `Boltzmann.HardSphere.polygonalPath_disjoint_shortcuts_through` — [source](../Boltzmann/HardSphere/BFKPathShortcuts.lean#L85)
+- `Boltzmann.HardSphere.triangleExcess_le_polygonalIntervalLoss_of_on_edge` — [source](../Boltzmann/HardSphere/BFKPathShortcuts.lean#L125)
+- `Boltzmann.HardSphere.polygonalPath_sum_triangleExcess_lt` — [source](../Boltzmann/HardSphere/BFKPathShortcuts.lean#L146)
+- `Boltzmann.HardSphere.affine_edge_point_dist_add` — [source](../Boltzmann/HardSphere/BFKPathShortcuts.lean#L177)
+
+### BFKPhysicalTrajectoryExtension.lean
+
+- `Boltzmann.HardSphere.BFK.configurationCollision_ne_of_strict_incoming` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L23)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.freeFlight` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L41)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.freeFlight_collisionCount` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L64)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.freeFlight_initial` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L69)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.freeFlight_collisionWord` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L76)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L84)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_collisionCount` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L166)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_position` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L172)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_velocity` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L178)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_flightDuration` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L183)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_eventData` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L189)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_collisionWord` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryExtension.lean#L196)
+
+### BFKPhysicalTrajectoryTermination.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.IsCollisionExtension` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L33)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.IsCollisionExtension.collisionCount` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L44)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.IsCollisionExtension.initial` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L50)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.collisionExtensionReach_initial` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L58)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.collisionExtension_wellFounded` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L68)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_terminal_of_extension_relation` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L83)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_terminal_invariant` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L96)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.NoFutureStrictIncomingContact` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L112)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.no_extension_iff_noFutureStrictIncomingContact` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L122)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_terminal_extension` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L135)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.NoFutureStrictIncomingContact.coefficient_eq_zero` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L147)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.NoFutureStrictIncomingContact.collision_identity` — [source](../Boltzmann/HardSphere/BFKPhysicalTrajectoryTermination.lean#L161)
+
+### BFKRawCollisionBound.lean
+
+- `Boltzmann.HardSphere.RegularTrajectoryOn.collisionCount_le_bFKCollisionBound` — [source](../Boltzmann/HardSphere/BFKRawCollisionBound.lean#L24)
+- `Boltzmann.HardSphere.satisfiesBFKCollisionBound_of_freeFlight_regular` — [source](../Boltzmann/HardSphere/BFKRawCollisionBound.lean#L41)
+
+### BFKRawTrajectoryExtraction.lean
+
+- `Boltzmann.HardSphere.BFK.rawPositionVector` — [source](../Boltzmann/HardSphere/BFKRawTrajectoryExtraction.lean#L27)
+- `Boltzmann.HardSphere.BFK.rawVelocityVector` — [source](../Boltzmann/HardSphere/BFKRawTrajectoryExtraction.lean#L31)
+- `Boltzmann.HardSphere.BFK.rawPositionVector_gap_flight` — [source](../Boltzmann/HardSphere/BFKRawTrajectoryExtraction.lean#L65)
+- `Boltzmann.HardSphere.BFK.hasOutgoingVelocityAt_next_gap` — [source](../Boltzmann/HardSphere/BFKRawTrajectoryExtraction.lean#L77)
+- `Boltzmann.HardSphere.BFK.rawVelocityVector_next_eq_collision` — [source](../Boltzmann/HardSphere/BFKRawTrajectoryExtraction.lean#L87)
+- `Boltzmann.HardSphere.BFK.raw_collision_update_ne` — [source](../Boltzmann/HardSphere/BFKRawTrajectoryExtraction.lean#L115)
+- `Boltzmann.HardSphere.BFK.exists_physicalFiniteTrajectory_of_regular` — [source](../Boltzmann/HardSphere/BFKRawTrajectoryExtraction.lean#L221)
+
+### BFKReflectionLength.lean
+
+- `Boltzmann.HardSphere.specularReflection_radialJump_nonneg` — [source](../Boltzmann/HardSphere/BFKReflectionLength.lean#L30)
+- `Boltzmann.HardSphere.specularReflection_radialJump_pos` — [source](../Boltzmann/HardSphere/BFKReflectionLength.lean#L49)
+- `Boltzmann.HardSphere.polygonalPath_length_radial_identity` — [source](../Boltzmann/HardSphere/BFKReflectionLength.lean#L78)
+- `Boltzmann.HardSphere.polygonalPath_length_add_radialJumps_le` — [source](../Boltzmann/HardSphere/BFKReflectionLength.lean#L108)
+- `Boltzmann.HardSphere.finite_specular_path_length_le` — [source](../Boltzmann/HardSphere/BFKReflectionLength.lean#L139)
+- `Boltzmann.HardSphere.finite_specular_path_length_lt_of_strict_support` — [source](../Boltzmann/HardSphere/BFKReflectionLength.lean#L164)
+- `Boltzmann.HardSphere.finite_specular_path_length_le_of_common_intersection` — [source](../Boltzmann/HardSphere/BFKReflectionLength.lean#L195)
+- `Boltzmann.HardSphere.one_reflection_at_comparison_point_has_equality` — [source](../Boltzmann/HardSphere/BFKReflectionLength.lean#L219)
+
+### BFKTrajectoryNormalization.lean
+
+- `Boltzmann.HardSphere.BFK.configurationCollision_smul` — [source](../Boltzmann/HardSphere/BFKTrajectoryNormalization.lean#L23)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory` — [source](../Boltzmann/HardSphere/BFKTrajectoryNormalization.lean#L34)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.collisionWord` — [source](../Boltzmann/HardSphere/BFKTrajectoryNormalization.lean#L58)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.velocity_norm_eq_initial` — [source](../Boltzmann/HardSphere/BFKTrajectoryNormalization.lean#L64)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.initial_speed_pos_of_collision` — [source](../Boltzmann/HardSphere/BFKTrajectoryNormalization.lean#L74)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.normalize` — [source](../Boltzmann/HardSphere/BFKTrajectoryNormalization.lean#L85)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.normalize_collisionCount` — [source](../Boltzmann/HardSphere/BFKTrajectoryNormalization.lean#L118)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.normalize_collisionWord` — [source](../Boltzmann/HardSphere/BFKTrajectoryNormalization.lean#L123)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_normalized_of_collision` — [source](../Boltzmann/HardSphere/BFKTrajectoryNormalization.lean#L129)
+
+### BFKTriangleExcess.lean
+
+- `Boltzmann.HardSphere.BFK.triangleExcess` — [source](../Boltzmann/HardSphere/BFKTriangleExcess.lean#L22)
+- `Boltzmann.HardSphere.BFK.triangleExcess_nonneg` — [source](../Boltzmann/HardSphere/BFKTriangleExcess.lean#L25)
+- `Boltzmann.HardSphere.BFK.norm_increment_mul_le` — [source](../Boltzmann/HardSphere/BFKTriangleExcess.lean#L29)
+- `Boltzmann.HardSphere.BFK.triangleExcess_le_mul_of_dist_le_infDist` — [source](../Boltzmann/HardSphere/BFKTriangleExcess.lean#L54)
