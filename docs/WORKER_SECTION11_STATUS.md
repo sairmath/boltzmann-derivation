@@ -889,26 +889,46 @@ as either proved or physically disproved by this checkpoint.
 
 ## Verification and commit records
 
-The 208 production sources have strict trust-zero, warnings-as-errors,
-autoImplicit-false records. Checkpoint 026 consolidates the 194 unchanged
-source/log records with the fourteen new strict executions. Independent
-reviews cover original path incidence, native label and segment maps,
-original multigraph forest transport, and concrete ExactF root coverage.
-All source and object writers are frozen for the complete verification.
+`bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
+`fab6db412c7ced530b942429aaf498c6694daf87`. The successful log includes:
 
-The previous complete ten-stage verification passed at
-`eb2641a23594adb3e56e13cc39e9408b6cd1c696`, with log SHA256
-`468c800ceca620aba620935246087a05f6855999e4068dcb90114651e5475dea`.
-The new source integration is ready for `bash scripts/verify.sh`; its result
-and exact log hash will be recorded in the subsequent status-only commit.
-Original Proposition 11.24 and generic Proposition 10.4 remain unclosed.
-The fifteen-minute heartbeat remains active and all work remains local.
+- Build completed successfully (10410 jobs).
+- Umbrella import check passed (1754 modules).
+- Trust audit passed (1755 Lean files).
+- Import-layer check passed (1754 modules, 3562 internal edges).
+- Axiom audit passed (13608 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
+- English-documentation check passed (20 files).
+- Documentation-link check passed (20 files, 219 local links).
+- Blueprint declaration check passed (15761 declarations).
+
+All 208 production sources match successful executions of
+`lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
+The consolidated manifest validates 194 unchanged source/log records and
+archives fourteen new strict executions. All source and object writers were
+frozen during the complete build. The umbrella and both public declaration
+registries include all 1,556 explicit public names.
+
+The optional Examples target is absent, as reported by the existing script.
+The public axiom audit permits only Classical.choice, Quot.sound and propext.
+This subsequent status-only commit preserves all fully verified production
+and integration content; documentation, hashes, scope and cleanliness are
+checked again after recording these results.
+
+Original no-loss Proposition 11.24 and generic Proposition 10.4 remain open.
+The fifteen-minute heartbeat remains active and direct work continues locally.
 
 Current artifacts are in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-026`.
-The final inventory, commit sequence, strict manifest, complete verification
-log, and independent reviews are archived there. Earlier checkpoints remain
+They include all 208 source hashes, 1,556 public names, the commit sequence,
+strict records, independent reviews, complete verification log, and concrete
+plans for the next two-piece construction. Earlier checkpoints remain
 immutable. No ordinary mathematical report counts as a Lean declaration.
+
+| Artifact | SHA256 |
+| --- | --- |
+| `full-verify.log` | `9f916aa5b8761bcf16dacff7abcb906d5ccebf53cbefefba77a7d8fc4c869b5f` |
+| `production-strict-manifest.json` | `cf5e53a109dfbb88915659004221993284029cbd212c073e62a0559494b5c75f` |
+| `production-strict-run.log` | `d7193fc4e17105d851e7bab323549e588bd4f067e2af6150ea576c3f37d6ca62` |
 
 ### Commit sequence through source integration
 
@@ -998,6 +1018,7 @@ The artifact `commits.txt` also records subsequent integration/status commits.
 | `e160ee8` | Construct actual alternating path carriers and their root descent |
 | `5637ef2` | Reuse isolated components and prove native union and label transport |
 | `0f97969` | Derive concrete single-layer path and isolated ExactF membership |
+| `fab6db4` | Register literal path pieces and native ExactF assembly interfaces |
 
 ## Source and explicit public declaration inventory
 
