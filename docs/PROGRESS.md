@@ -1,5 +1,40 @@
 # Progress log
 
+## 2026-09-15: actual all-real-time Euclidean Alexander/BFK measure theorem
+
+The continuation from `29e95aa` proves the actual all-real-time original
+flow on one conull invariant carrier, not only a forward semigroup or a
+conditional physical certificate. The new aggregation is
+`alexanderBFK_euclidean_realTimeFlow_exists` in
+[AlexanderBFKEuclideanFlow.lean](../Boltzmann/HardSphere/AlexanderBFKEuclideanFlow.lean).
+Its only physical hypotheses are `2 <= d` and positive diameter. It gives
+the real-time group law, preservation of completed nonoverlap Lebesgue
+volume by the same actual function, and AE unique literal original
+trajectories with AE nonsimultaneity and one BFK bound on the entire real
+collision-time carrier. No reverse existence, derivative, local finiteness
+or measure-preservation premise is inserted.
+
+There are 37 new modules and 186 new explicit public declarations, bringing
+the external-input inventory to 108 modules and 721 declarations. Every
+new source passed actual-path compilation with trust zero, warnings as
+errors and autoImplicit false. The registries contain every new public
+declaration exactly once. The final full-gate evidence is recorded in
+[the source and continuing handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+The unchanged full verification passed in 231.229 seconds: 10,153 build
+jobs, 9,946 axiom-audited declarations and 12,099 blueprint declarations.
+The retained strict evidence covers 39 actual-path checks, including the
+umbrella and axiom audit; the verbatim full-gate log is retained separately.
+
+This closes the displayed Euclidean measure-theoretic conclusion, not all
+of Alexander II.B.1--2. The remaining same-system source obligations are
+finite-window open dense full-measure good domains, a residual global good
+domain, and the collision-glued topology/smooth atlas with its flow
+correspondence. The complete-task heartbeat remains active. No Deng
+internal molecule, terminal-coherence or proposition work is added to the
+completion criteria, and no reflecting-wall, unequal-mass or infinite-
+system conclusion is claimed. Author and committer remain
+`sairmath <math@sair.foundation>`.
+
 ## 2026-09-15: standalone external trajectory strengthening from `46e63f3`
 
 The user narrowed completion to the external Alexander/BFK results;

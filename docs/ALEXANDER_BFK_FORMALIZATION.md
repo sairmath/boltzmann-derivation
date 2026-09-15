@@ -10,7 +10,7 @@ Its internal C-reduction, molecule, cluster/recollision, and downstream
 proposition obligations are outside this task. Earlier checkpoint records
 below retain their historical scope; this section supersedes that scope.
 
-The relevant specialization is finitely many equal-mass, equal-diameter
+The current physical scope is finitely many equal-mass, equal-diameter
 spheres in Euclidean space. This is neither the full infinite-system
 Alexander thesis nor all unequal-mass, unequal-radius or curved-space BFK
 results. The full real-time and measure-preserving-flow conclusions are
@@ -42,6 +42,20 @@ billiard setting; page 8 discusses transparent walls. This corroboration
 is not mislabeled as inspection of the Annals theorem page. The downloaded
 ESI PDF has SHA-256
 `9d9b84f302a8fa067f2204f8b99ad0edb83fad675c108cb457ec87e8121fbd92`.
+
+A further original-source search located the same-title
+[mp_arc 97-152 record](https://web.ma.utexas.edu/mp_arc-bin/mpa?yn=97-152),
+dated April 1, 1997, with a 38K LaTeX manuscript. Its public static
+[LaTeX source](https://web.ma.utexas.edu/mp_arc/e/97-152.latex) and
+[PostScript rendering](https://web.ma.utexas.edu/mp_arc/c/97/97-152.ps.gz)
+are distinct from the later ESI restatement. The archive's relative links
+incorrectly insert `mp_arc-bin` in those static paths. The corrected
+resources were located, but the reading tool rejected their MIME types
+and local retrieval failed at TLS; the author-uploaded PDF also yielded
+no readable page content through the available tools. No manuscript-byte
+hash or complete original-page inspection is claimed. This remaining
+source-access limitation does not turn the proved numerical estimate
+into an assumed external theorem.
 
 ## Source lock and scope
 
@@ -693,3 +707,132 @@ remain distinct obligations. The signed E-fiber integral also remains
 separate if that supplied extended-dynamics variant is retained. None of
 Deng's internal molecule or proposition work is a completion criterion
 for this external-only task.
+
+## Real-time measure-theoretic continuation from `29e95aa`
+
+This section supersedes the preceding autonomous handoff. Thirty-seven
+new modules and 186 explicit public declarations prove the actual
+Euclidean all-real-time measure-theoretic conclusion. All 37 source files
+have passed individual compilation at their actual project paths with
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`. The complete
+external-input inventory is now 108 modules and 721 public declarations;
+the [declaration inventory](ALEXANDER_BFK_DECLARATIONS.md) records every
+name, exact source-signature link and source SHA-256.
+
+The principal source theorem is
+`alexanderBFK_euclidean_realTimeFlow_exists` in
+[AlexanderBFKEuclideanFlow.lean](../Boltzmann/HardSphere/AlexanderBFKEuclideanFlow.lean).
+It constructs the actual maps rather than asking for an existing flow,
+trajectory-realization, inverse, Jacobian, or measure-preservation
+certificate. Its only physical hypotheses are finite dimension `2 <= d`
+and positive sphere diameter. The particle carrier is `Fin N`, phase space
+is the existing literal Euclidean configuration space, and the measure is
+configuration volume restricted to the literal nonoverlap domain.
+
+### Proof architecture and exact assumptions
+
+1. Arbitrary-original backward uniqueness proves injectivity on the exact
+   forward-existence domain. Full outgoing phases are genuine strict-right
+   limits; their particlewise regularity is derived from actual collision
+   and free-flight laws. Reversal uses the outgoing phase before velocity
+   negation at a contact, not the incoming observation value.
+2. Actual collision-free and isolated one-collision intervals produce
+   genuine chronology cells. The forward map equals the explicit branch
+   only within the exact existence domain. Its unit within-Jacobian is
+   composed through the entire finite horizon by a supremum argument
+   that crosses actual collision cells; differentiability is not assumed
+   closed under time limits. Nonsimultaneity and contact-free endpoints
+   remain explicit in this conditional intermediate theorem.
+3. At a fixed observation time, the explicit exceptional-set exclusion
+   derives the intermediate assumptions on a conull regular source.
+   Genuine forward and reversed original trajectories prove a right inverse
+   for almost every target and thus conullness of the actual image. Ambient
+   Haar change of variables now proves AE measurability and exact
+   nonoverlap-volume transport for the actual original forward map.
+4. The invariant carrier is the exact forward-existence domain intersected
+   with all its actual integer-time images. Conullness uses a countable
+   intersection. Source injectivity and arbitrarily long actual past prove
+   every positive-time map is bijective on this same carrier; surjectivity
+   on the entire forward-existence domain is never asserted.
+5. The positive equivalences extend algebraically to real times. Every
+   real-time suffix is then proved to be an actual original trajectory.
+   Local realization supplies all real-time physical laws, and forward
+   plus backward source uniqueness compares against any literal candidate,
+   not only against the selected representative.
+6. Negative-time volume follows from actual core inversion and the proved
+   reversed-endpoint volume law. The same actual function is measurable
+   and measure preserving between completed nonoverlap measure spaces.
+   Both `NullMeasurableSpace.instMeasurableSpace` instances are explicit:
+   merely writing a type tag can accidentally select the original Borel
+   instance. No Borel claim for the raw null-modified map is made.
+7. Negative integer-time volume pullbacks put every such starting state
+   outside the explicit bad set almost everywhere. Genuine original suffix
+   uniqueness gives their nonsimultaneity; cofinal integer suffixes give
+   whole-real-time nonsimultaneity. The actual whole-real collision carrier
+   is finite with one `bFKCollisionBound N`, not two half-line constants.
+
+The aggregation's AE set is chosen before quantifying over arbitrary
+candidate trajectories. Nonsimultaneity, finite collision count and unique
+existence are conclusions there. Separately, the conditional source theorem
+`RealTimeOriginalHardSphereTrajectory.globalCollisionBound_bFK` applies
+to every literal real-time original path with positive diameter and actual
+unordered nonsimultaneity; it assumes neither AE membership nor local
+finiteness. Incoming endpoint values, physical real time and the exact
+collision carrier remain explicit in both statements.
+
+The total real-time map is stationary outside the proved invariant carrier.
+Its real-time group law holds there algebraically too, but no physical
+trajectory assertion is made for that complement. The actual invariant
+carrier and its conullness are available independently of this totalization.
+
+### Remaining complete-source obligations and next handoff
+
+The displayed measure-theoretic Euclidean conclusion is proved. This does
+not complete all of Alexander II.B.1--2, even after restricting attention
+to a wall-free finite Euclidean system. The remaining topological source
+conclusions are finite-window open dense full-measure good domains, a
+residual global invariant domain, and the ordinary incoming/outgoing
+collision quotient topology and smooth atlas with its flow correspondence.
+An arbitrary conull set is not thereby residual, and a set-level reflection
+quotient is not thereby a manifold. The next autonomous work addresses
+these exact obligations, retaining disjoint simultaneous ordinary contacts.
+Temporary drafts are not counted as checked project modules.
+
+The bounded reflecting-domain hypotheses of Alexander's original theorem
+cannot literally be specialized by dropping boundedness. The present
+wall-free result is its Euclidean measure-theoretic analogue, whereas the
+numerical BFK bound is the equal-mass/equal-radius specialization of the
+authors' stated bound. No wall/corner, infinite-system, unequal-mass/radius
+or general semidispersing-manifold result is claimed.
+
+The supplied `Alexander.tex` also treats E and truncated internal dynamics.
+The new original-flow theorem does not certify every part of that supplied
+file, and Deng internal proposition work remains outside this external-only
+task. In particular it is not a reason to postpone the ordinary external
+measure theorem. The already documented repairs to the supplied BFK strict
+comparison and recurrence are retained; the source texts remain byte-exact.
+
+The ten-minute heartbeat remains active because complete source closure
+has not yet occurred. Commit author and committer remain
+`sairmath <math@sair.foundation>`.
+
+### Final real-time checkpoint verification
+
+The unchanged `./scripts/verify.sh` completed successfully with exit code
+zero in 231.229 seconds. The complete build passed with 10,153 jobs; the
+umbrella and layer checks covered 1,497 modules and 3,110 internal edges.
+The trust scan passed for 1,498 Lean files. The axiom audit checked 9,946
+declarations and used only `Classical.choice`, `Quot.sound` and `propext`.
+The blueprint check resolved 12,099 declarations. All remaining English,
+documentation-link and generated/dependency cleanliness gates passed.
+
+The [verbatim full-gate log](ALEXANDER_BFK_REALTIME_VERIFY.log) has SHA-256
+`cfc0b5afbf38fd0b62ac99bcf6f4e35b74c624c9a937530c147a28394bf5afa6`.
+The [strict actual-path evidence](ALEXANDER_BFK_REALTIME_STRICT.json)
+contains 39 successful checks: all 37 new sources, the umbrella and the
+axiom-audit file, each with the three required strict flags and unchanged
+source bytes. Its SHA-256 is
+`8ae217d20b1f018fb68585e198592ac9fc303c1edabaf9e2e6eb683c757d5195`.
+Both supplied LaTeX files and the protected verification scripts remain
+unchanged. These verification results certify this checkpoint, not the
+remaining complete-source topological obligations listed above.
