@@ -26,14 +26,17 @@ modules. Integration changes are limited to `Boltzmann.lean`,
 Definition73/Definition75, the Proposition 7.2 route, and Section 12 files
 are not modified.
 
-## Continued-work heartbeat
+## Paused for account switch
 
-The local thread heartbeat `section-11-toy-algorithms` is active every
-15 minutes. It continues actual
-proof work and reports meaningful progress, failures, or remaining source
-obligations. This is an ongoing verification checkpoint, not a declaration
-that the unconditional source theorem is complete. The task remains local;
-no push or merge is authorized by the latest instruction.
+The user requested a quick pause to switch accounts. All workers and Lean
+compilers are stopped. The local thread heartbeat
+`section-11-toy-algorithms` is PAUSED; resume it only after the user asks to
+continue. No push or merge has occurred.
+
+The six newest production files passed strict compilation and are saved in
+this pause checkpoint. Their umbrella and public declarations are registered.
+A new full verification has not been run after these six additions; the
+latest completed full verification remains the 155-module checkpoint below.
 
 ## Source coverage
 
@@ -161,35 +164,43 @@ upper-atom premise below.
 
 ### Remaining Model II run quantifier
 
-`toy_proposition1119` currently constructs a complete legal execution with
-the exact printed order, output shapes, counts and atom partition. The
-paper's assertion for arbitrary legal choices in DOWN and 3COMPUP is not
-claimed to follow just from this existential theorem. The generic
-`ToyThreeCompRun` already has atom accounting, while its universal
-phase-invariant, output-shape and potential-gain proofs remain to be
-attached to every complete legal run. The lower DOWN theorems already
-support arbitrary complete runs. This is an outstanding operational
-quantifier obligation, separate from physical realization and from
-Proposition 10.4.
+`toy_proposition1119` constructs a complete legal execution with the exact
+printed order, output shapes, counts and atom partition. The continuation
+now proves arbitrary complete lower DOWN guarantees in `ToyModelIIAllDown`.
+`ToyThreeCompAllSweep` propagates the existing invariant through every
+supplied sweep and proves its actual UP projection and elementarity.
+`ToyThreeCompAllCleanup` proves the same for arbitrary degree-two cleanup
+segments and the exact marked-closure complement. `ToyThreeCompAllOne`
+proves that every supplied complete one-mark component sweep removes exactly
+that component, preserves outside degrees and retained marked components,
+and yields elementary outputs with zero Four count.
 
-### Complete temporal components and empty lines
+`ToyThreeCompPhaseSplit` derives the actual first stage-exit and complete
+select-round decomposition of any supplied trace, preserving empty cuts
+and source operation order. Still to assemble: arbitrary two-mark core
+closure/count guarantees, arbitrary repeated one-component cleanup,
+universal complete-loop potential gain, and the final Proposition 11.19
+statement for every complete legal execution. No count/shape premise may
+replace those remaining proofs.
 
-The current toy upper-component bound uses the original atom-bearing
-component carrier. Complete temporal layer restrictions can also include
-induced empty-line components; the existing `LayerCut*` and
-`ExactLayerComponent` carriers retain those identities. A combined bound
-for that complete carrier remains to be supplied before claiming that
-version of the source component assertion. Empty components create neither
-cycles nor fixed ends, but they cannot simply be omitted from a claim
-about every temporal component.
+### Complete temporal components: root bound proved
 
-This distinction does not supply missing cross bonds. Definition 3.1(1b)
-requires a bond to join two actual atoms. The paper's end-merging prose
-near equation (5.88) and Proposition 7.2 does not specify how its phrase
-about merging into a bond applies to an empty end; no virtual-atom
-convention is introduced here. The two isolated through-root lines have
-upper induced empty restrictions, whose reattachment continues the
-original lower-atom ends and supplies no second atom endpoint.
+`ToyLayerTemporalComponents` fills the previously absent complete interval
+carrier using original lines occurring in the selected physical layers and
+connectivity through the unchanged `toyUpperAtoms`. Its EqvGen quotient
+retains induced empty lines. Existing complete single-layer root results
+lift through the interval and the original lifespan steps. An explicit
+original-root embedding proves the complete component count is bounded by
+the original upper crossing count, from original well-formedness and
+Clause B alone. The adjacent-layer specialization has an explicit identity
+line equivalence and component equivalence with `ExactLayerComponent`;
+neither equivalence comes from a cardinality equality. Attachment of this
+stronger carrier to the final source-facing package is pending integration.
+
+This does not supply missing cross bonds: Definition 3.1(1b) requires two
+actual atom endpoints. The isolated through-root lines have induced empty
+upper restrictions, whose reattachment continues their lower-atom ends
+without supplying an upper atom.
 
 ### Proposition 11.24: the exact additional incidence premise
 
@@ -330,95 +341,32 @@ necessarily exclude the diagnostic.
 
 ## Verification and commit records
 
-This is a verified continuation checkpoint. The unconditional source
-Proposition 11.24 remains open for the precise reason above; the local
-15-minute heartbeat remains active to continue the outstanding proof work.
-
-`bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
-`26887bb45cb3380c6b924b9cd7a1573cdaebb906`. Its successful log includes:
-
-- Build completed successfully (10357 jobs).
-- Umbrella import check passed (1701 modules).
-- Trust audit passed (1702 Lean files).
-- Import-layer check passed (1701 modules, 3452 internal edges).
-- Axiom audit passed (13291 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
-- English-documentation check passed (20 files).
-- Documentation-link check passed (20 files, 166 local links).
-- Blueprint declaration check passed (15444 declarations).
-
-All 155 production sources match successful executions of
-`lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
-The consolidated manifest rechecks the source and log hashes of all 147
-unchanged modules from the preceding checkpoint, then records a fresh
-strict compile of every new continuation module. No production source
-changed during its strict check. The full build ran after strict checks,
-with all workers frozen and no concurrent Lean object writes.
-
-The optional Examples target is absent, as reported by the existing script;
-the separate per-production-file strict checks cover every Toy module.
-The public audit admits only Classical.choice, Quot.sound and propext.
-No project axiom is introduced. This status-only commit preserves the
-production, umbrella and registry content that the full script verified;
-documentation, imports, source/log hashes, registry inventory, allowed
-scope and a clean working tree are checked after recording it.
-
-Current local artifacts are in
+Latest completed full verification: commit
+`26887bb45cb3380c6b924b9cd7a1573cdaebb906`, 155 production modules,
+1,239 explicit public declarations, all ten stages passed with exit 0.
+Full log SHA256:
+`0c8e5937d3f7610f3924574b8e8d54248788df6845ad7e7f867d3371df49e40e`.
+The final status-only checkpoint was `9f4a774322178df4b7755dfe42da734dbd5feac6`.
+Its exact source and verification inventories are preserved in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-001`.
-They contain the complete commit sequence, all 155 source hashes,
-all 1239 explicit public declarations, the strict manifest and
-verification logs. Earlier manifest-referenced logs remain in their
-original verification directories. Source review reports are snapshots;
-their stated historical limitations are superseded only by the specific
-new theorems recorded in this status.
 
-| Artifact | SHA256 |
-| --- | --- |
-| `full-verify.log` | `0c8e5937d3f7610f3924574b8e8d54248788df6845ad7e7f867d3371df49e40e` |
-| `production-strict-manifest.json` | `0fa7aa75d262a3c10a7ad462b71f3000c198c2949a00d668ec8c8789654401b5` |
-| `production-strict-run.log` | `2bc2c3c67a7f05aaf36178b743eaaa4ea7eeaa5a093475d599bc1b9a0c71efa7` |
+The six subsequent production files each passed
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`, including object
+compilation. The pause checkpoint registers their imports and public names
+and checks documentation and whitespace. The complete verification script
+must be rerun on this expanded source set after resumption; the earlier
+155-module result must not be attributed to the new files.
 
-### Commit sequence through source integration
-
-The artifact `commits.txt` also records the later status-only checkpoint commit.
-
-| Commit | Change |
-| --- | --- |
-| `88782f1` | Add toy model incidence carriers, UP runs, and no-bottom selection |
-| `df77e6f` | Add connected-cut boundary proof and exact toy main operation order |
-| `4ddfcbd` | Construct layer selection, component counting maps, and two-connection runs |
-| `172dee4` | Prove toy UP sigma conservation and complete thirty-three criterion |
-| `1fe1c34` | Prove greedy restoration, localized three-component sweeps, and DOWN transport |
-| `4d249dd` | Derive exact forest potential changes, closure runs, and layer path bounds |
-| `312b495` | Complete Proposition 11.7 with actual runs, elementary outputs, and exact counting |
-| `d61c9e5` | Complete Model III with actual two-child counting and unique degree-four output |
-| `daa9cfc` | Prove equation 11.12 by conservation of actual original-atom cuts |
-| `3645e61` | Complete Model I plus with exact component error and finite actual runs |
-| `7488b39` | Prove retained-component potential bounds and relative two-mark selection |
-| `fe0d43a` | Derive layer root paths from exact source clauses and document remaining interfaces |
-| `33f9280` | Prove whole-component cleanup and exact forest loop potential estimates |
-| `c1926c9` | Construct free-piece DOWN and complete upper forest iteration for Model II |
-| `3b16844` | Complete Model II with ordered actual phases and exact original-atom partition |
-| `fa56a3a` | Verify actual layer counts and expose the precise paired-bond route obstruction |
-| `db0dda6` | Prove nested free-macro refinement semantics and exact output count transport |
-| `7ab6a38` | Register toy modules and public declarations with independent Section 11 status |
-| `8cb66ba` | Record full verification hashes and exact remaining Section 11 source interfaces |
-| `327ff11` | Derive toy upper layer selection from the canonical source rho |
-| `39c32da` | Attach literal support goodness to the actual toy output counters |
-| `f15749b` | Derive bottom crossing connectivity from the original layer clauses |
-| `9e8ff05` | Close source layer maxima and selected forest component bounds |
-| `768eef2` | Attach exact F carriers and actual nested good-output semantics |
-| `9ae1713` | Construct actual cycle and connection routes for the conditional source paired-bond bound |
-| `43b135b` | Verify exact finite F membership and quantified upper-incidence obstruction |
-| `25dec8c` | Register complete toy source bridges and document the exact remaining incidence premise |
-| `28a58b3` | Record final strict and full verification with precise Section 11 source limits |
-| `234de35` | Prove fixed-scale exact F diagnostics and original-reader goodness criterion |
-| `f8e84eb` | Construct strict chain times and pointwise missing upper-atom witnesses |
-| `78cd0be` | Combine actual selected-scale diagnostics and derive physical trajectory readers |
-| `26887bb` | Register Section 11 continuation and precise source support frontier |
+Current continuation logs, source/declaration inventories, and the exact
+resume plan are saved in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-002`.
+See `PAUSE_RESUME.md` there before restarting work. The heartbeat is paused,
+and the unconditional source Proposition 11.24 and universal Model II
+assembly remain unfinished.
 
 ## Source and explicit public declaration inventory
 
-The 155 production modules below declare 1239 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 161 production modules below declare 1277 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyBasic.lean
 
@@ -1558,6 +1506,33 @@ Boltzmann.Molecule.LabeledMolecule.toy_crossingCount_le_definition71Rho
 Boltzmann.Molecule.LabeledMolecule.toy_crossing_maximum
 ```
 
+### ToyLayerTemporalComponents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerTemporalComponents.lean) | SHA256: `6333df48b2915be9804951fca06bd0513c47d9f6e5eee10ff0cc003051108b6a`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperLines
+Boltzmann.Molecule.MoleculeData.mem_toyTemporalUpperLines
+Boltzmann.Molecule.MoleculeData.ToyTemporalUpperLine
+Boltzmann.Molecule.MoleculeData.ToyTemporalUpperAdjacent
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperComponentSetoid
+Boltzmann.Molecule.MoleculeData.ToyTemporalUpperComponent
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperComponentOfLine
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperLineOfLayer
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperLineOfLayer_val
+Boltzmann.Molecule.MoleculeData.toyTemporalUpper_related_of_exactLayer
+Boltzmann.Molecule.MoleculeData.exists_crossing_toyTemporalUpperComponentOfLine_eq
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperComponentRootEmbedding
+Boltzmann.Molecule.MoleculeData.card_toyTemporalUpperComponent_le_card_linesCrossingAt
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperLines_eq_of_adjacent
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperLineEquivExactLayer
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperLineEquivExactLayer_val
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperAdjacent_iff_exactLayer
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperRelated_iff_exactLayer
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperComponentEquivExactLayer
+Boltzmann.Molecule.MoleculeData.toyTemporalUpperComponentEquivExactLayer_componentOfLine
+```
+
 ### ToyLowest.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLowest.lean) | SHA256: `82103ff68a0cec388a8c5755606dea03672024724cc7225498b6bad66acdcb4d`
@@ -1743,6 +1718,17 @@ Boltzmann.Molecule.RawIncidence.toyMain_modelI_exists_complete_run
 Boltzmann.Molecule.RawIncidence.ToyTwoLayerStructure.preconnected
 Boltzmann.Molecule.RawIncidence.ToyModelI.cross_nonempty
 Boltzmann.Molecule.RawIncidence.toyModelI_exists_complete_run
+```
+
+### ToyModelIIAllDown.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyModelIIAllDown.lean) | SHA256: `ffb7af8bfc528c3cc4e61446e9a0af556ed503429ae2b389567802d494906f93`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyFreePiece_down_all
+Boltzmann.Molecule.RawIncidence.toyModelII_lower_down_all
+Boltzmann.Molecule.RawIncidence.toyModelII_lower_output_atom_count
+Boltzmann.Molecule.RawIncidence.toyModelII_lower_outputs_all
 ```
 
 ### ToyModelIIComplete.lean
@@ -2166,6 +2152,34 @@ Boltzmann.Molecule.RawIncidence.ToyUpRun.threeComp_remote_atoms_accepted
 Boltzmann.Molecule.RawIncidence.ToyUpRun.threeComp_remote_attachment_bound
 ```
 
+### ToyThreeCompAllCleanup.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyThreeCompAllCleanup.lean) | SHA256: `662879f732937fe8e19957140cc496f6079ffd2485ba53273075f945bf4b3e2c`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyThreeComp_cleanup_step_spec
+Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.cleanup_spec
+Boltzmann.Molecule.RawIncidence.toyThreeComp_cleanup_remaining_eq
+```
+
+### ToyThreeCompAllOne.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyThreeCompAllOne.lean) | SHA256: `17452946a092ac049e6dedb57555ef18f56aae55f2e978f2ddcec84d1fe34e0b`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.one_component_spec
+```
+
+### ToyThreeCompAllSweep.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyThreeCompAllSweep.lean) | SHA256: `7134d80d03723296815b86f88722e034c1c8a2c2bd19cd3a44d56887dfc0b15c`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyThreeComp_sweep_step_spec
+Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.sweep_spec
+Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.sweep_elementary
+```
+
 ### ToyThreeCompCharge.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyThreeCompCharge.lean) | SHA256: `b1b21d0602603733b5a90a8b19dce06e2e3c968e188393b6007e59dc93cae5e7`
@@ -2283,6 +2297,20 @@ Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.entry_atoms_subset
 Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.pairwise_disjoint_cuts
 Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.mem_cut_of_missing
 Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.cut_cover_iff
+```
+
+### ToyThreeCompPhaseSplit.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyThreeCompPhaseSplit.lean) | SHA256: `220ec2797f9cf5dc6d1208ec9ec390a0cd28906c86eb84b970f4a290bc4d5ee7`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.split_first_stage_exit
+Boltzmann.Molecule.RawIncidence.ToyThreeCompStep.sweep_exit
+Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.split_first_finishSweep
+Boltzmann.Molecule.RawIncidence.ToyThreeCompStep.cleanup_exit
+Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.split_first_finishCleanup
+Boltzmann.Molecule.RawIncidence.ToyThreeCompStep.select_of_stage
+Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.split_select_round
 ```
 
 ### ToyThreeCompPotential.lean
