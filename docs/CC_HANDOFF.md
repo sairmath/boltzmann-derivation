@@ -7,31 +7,31 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C388 milestone, based on verified C387 `8373f06`, proves original-D
-bounds on the exact inverse-clock associated local window, local actual
-C-trajectory admissibility, and the COMPLETE original C-only atom/event
-correspondence with exact event times and local layers. Injectivity remains
-explicit, not a consequence of D. The empty O-atom carrier does not assert
-absence of incidental trajectory overlaps.
-Actual terminal and bond pieces are now constructed with GLOBAL Ioi and
-Ioc carriers, original labels and virtual phases. Terminal events must be
-at or before the horizon; for a bond only its child must be, not its parent.
-Both zero and horizon equality are retained. Maximality follows from the
-genuine endpoint jumps, not from supplied piece or continuity assumptions.
-Together with C387's initial and empty cases, all four temporal edge cases
-have constructions. Next prove exact time-cell coverage/uniqueness on each
-original particle line, the full edge/segment-piece equivalence, and its
-side-germ incidence; then assemble the complete associated reduction.
-The atom/event record alone is not that reduction or a prescribed dynamics.
-Whole-domain same-component tie-nullity, general O realization, prescribed
-governing rules and physical-indicator identification remain open. Existing
-admissibility, actual readers, singular endpoint equality and cross-component
-nullity are retained. Clock transport does not preserve D or bottom weights.
+The C389 milestone, based on verified C388 `72372b7`, constructs the
+ENTIRE actual C-only associated topological reduction from a complete
+regular state in original D with EXPLICIT injective times. Original-edge
+time cells give exact coverage and uniqueness; all four temporal cases
+give genuine global pieces, and their actual map is bijective onto every
+global maximal piece. The original C-only segment/edge equivalence gives
+the actual segment chart. Every reduction field, including side-germ
+incidence and local clock/layer bounds, is derived.
+The constructed reduction reads back EXACTLY the original complete edge
+phase and real atom-time functions. No representation alignment is supplied.
+Actual C-only reductions themselves have injective atom times by the
+collision-event bijection. The actual reduction-EXISTENCE bottom event
+equals regular extension on any time subset of D WITH its no-tie restriction;
+its measurability and the corresponding residual-Dirac indicator mass are
+proved. Existence is not the prescribed-trajectory physical indicator.
+Next extend actual O-event continuity, C/O admissibility and maximal
+ov-segment pieces; individual O-edges must not be treated as distinct
+maximal pieces. Same-component singular tie-nullity and prescribed governing
+dynamics remain open. Existing singular endpoint/cross-component results
+remain valid. Do not remove no-tie restrictions using ambient nullity.
 Generic external-label alignment, the literal zero-layer band, arbitrary
-fixed ends and printed-minus/proof-plus input issue remain separate. Exact
-freezes and staged verification evidence are in the C388 section below.
-No Proposition 7.5 is closed. Preserve external workers and the unrelated
-work-split edit. No push.
+fixed-end operator issues and printed-minus/proof-plus input discrepancy
+remain separate. No Proposition 7.5, Proposition 7.2 or Theorem 1 closure.
+Exact freezes and verification evidence are in the C389 section below.
+Preserve external workers and the unrelated work-split edit. No push.
 
 ## Historical operational frontier: C371 (2026-09-14)
 
@@ -14500,6 +14500,134 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 389: complete C-only reduction and exact existence-event handoff (2026-09-15)
+
+Based on verified C388 `72372b7`.
+
+C869 defines each ORIGINAL edge's time cell through its actual incidences:
+strictly after every top-side event and at or before every bottom-side
+event. The complete original line traversal and strict Parent order prove
+that every nonnegative query belongs to exactly one edge of its line.
+This partition needs no phase, contact or time-injectivity hypothesis;
+arbitrary real event times and empty lines remain. It does not claim
+every cell is nonempty when event times are unrestricted.
+
+C870 constructs every original edge's genuine GLOBAL maximal assembled
+piece for complete regular C-data with explicit time injectivity and
+all original times in the closed observation horizon. It proves the
+original particle label, literal time cell and original virtual phase.
+All three EdgeForm constructors and all four temporal cases remain:
+empty univ, initial Iic, terminal Ioi, bond Ioc. Fixed and free nonempty
+ends are both retained. Uniqueness uses particle/carrier extensionality.
+
+C871 derives the actual side-approach predicate from original incidence
+and the exact cell carrier. Opposite-side incidence forces a genuine
+parent bond, hence the needed strict interval. A bottom event at zero
+uses the original membership alternative, not a negative-time germ.
+This helper needs no C/regularity, phase, particle or maximality premise.
+
+C872 proves the actual constructed edge map bijective onto ALL global
+maximal pieces. Injectivity uses genuine nonemptiness and C869's original
+line-cell partition. Surjectivity chooses any point of any actual piece,
+possibly beyond the observation horizon, and applies shared-point
+maximal-piece uniqueness. The existing exact C-only segment/edge
+equivalence then supplies the original maximal-ov-segment/piece chart.
+There is no cardinality, phase-injectivity or supplied-alignment shortcut.
+
+C873 constructs the entire existing AssociatedTopologicalReduction of
+the actual inverse-clock assembly: all thirteen fields, including actual
+local admissibility, event and piece equivalences, forward side-germ
+incidences, strict parent order, same-line ownership and closed local
+layer windows. The original whole D supplies shifted order and every
+window bound. Time injectivity stays explicit. The molecule's actual
+well-formedness, d >= 2, positive lowest layer, diameter and width are
+retained. Empty original O-atom membership does not exclude incidental
+physical overlaps. Exact event and segment-chart readers are included.
+
+C874 proves the required coordinate ROUND TRIP: the actual constructed
+reduction's existing absolute-clock edge phases and atom times are exactly
+the entire original input functions. The actual segment representative
+cancels before freeTransport(-origin) reverses freeTransport(+origin);
+the time reader reverses subtraction. No phase, bottom or label alignment
+is supplied, and no time is clamped.
+
+C875 proves injectivity of event times for ANY actual C-only associated
+reduction, directly from its collision-occurrence equivalence. Absolute
+time injectivity follows by cancelling the same clock origin. This is
+not injectivity for arbitrary regular data or a consequence of D.
+
+C876 defines literal existence of an actual normalized-count trajectory
+and full associated reduction with the stated absolute bottom and time
+restriction. For C-only data and any time set contained in original D,
+that event equals complete regular extension with the same restriction
+AND the explicit original no-tie condition. One direction uses the actual
+reduction's regular coordinates and collision bijection; the other uses
+C873's entire construction and C874's exact round trip. Measurability is
+derived from that equality, not an unjustified existential projection.
+The actual independent residual-Dirac mass on the NO-TIE time restriction
+is exactly this genuine reduction-EXISTENCE indicator at every bottom.
+
+This closes the actual C-only regular-state-to-associated-reduction
+construction on original D with explicit injective times, and its exact
+coordinate representation bridge. The new existence event is NOT the
+molecule-prescribed trajectory indicator. No supplied governing rule or
+flow has been identified with the constructed trajectory.
+The no-tie restriction is retained in the measure identity. Same-component
+singular tie-nullity remains open; ambient time nullity is not transported
+through Dirac measures. Existing singular endpoint and cross-component
+results remain valid. The next independent dependency is actual regular
+O-event continuity, then C/O admissibility and maximal ov-segment (not
+individual-edge) pieces. Prescribed dynamics, arbitrary-reduction external
+label alignment, the literal zero-layer band, fixed-end operator issues,
+and the printed-minus/proof-plus input discrepancy remain separate.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or whole-paper closure is
+claimed.
+
+Eight modules contain 1,229 lines / 62,968 bytes: twenty-two public
+declarations (six definitions and sixteen theorems), six private theorems
+and no generated public constructors. All eight ignored prototypes passed
+strict Lean at trust zero, warnings as errors, autoImplicit false and
+default resources. C870 needed three explicit real inequality readings;
+C872 needed one local choice-function equality normalization. C876 needed
+its exact RawIncidence namespace and explicit proof-only section binders,
+so dimension, positivity, C-only, label and domain dependencies are retained.
+No mathematical premise or conclusion was weakened, no resource limit
+increased and no linter disabled. Production/umbrella compilation and
+stable-stage full verification evidence are recorded before checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees remain untouched. The existing ten-minute heartbeat
+is retained; no push, worker merge or usage reset is part of this node.
+
+
+C389 preflight and independent saved-blob receipt:
+- Base commit: `72372b7d4cbfde8a4b3e41600bd9f89355de8869`.
+- Reviewed staged tree: `284da923952a20341f5eb56492aeafb19485ac63`.
+- All eight production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and nine empty logs.
+- The stable-stage full preflight passed all ten checks: 10,385 build jobs,
+  1,729 modules, 1,730 trust-audited Lean files, 3,537 internal import edges,
+  13,076 public axiom-audit declarations and 15,229 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c389.TCTD4W/verify-preflight.log`;
+  654 lines / 58,017 bytes; SHA256
+  `b0510715d0793ab6e3a6835fb0fbe34b1f431a1a10307eb29640264d82830ab4`.
+- Independent immutable saved-blob QA passed the exact fifteen-path scope,
+  eight source hashes, 1,229-line / 62,968-byte census, twenty-two public names
+  (six definitions and sixteen theorems), six private theorems, exact
+  duplicate-free registration, source fidelity and historical preservation.
+- The complete actual C-only reduction and its exact coordinate round trip
+  were checked. The actual reduction-existence indicator retains the no-tie
+  restriction and is not the prescribed-trajectory physical indicator.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
 
 ## CYCLE 388: local-event and terminal/bond piece handoff (2026-09-15)
 

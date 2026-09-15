@@ -19462,6 +19462,188 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 389: actual reduction and no-tie existence source map (2026-09-15)
+
+Based on verified C388 `72372b7`.
+
+Locked source: arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+C869--C872 map original line/edge incidence in Definition 3.1, actual
+global maximal pieces and side incidences in Definitions 3.7--3.8, and
+virtual phases in Remark 7.4(1), printed pages 25--28 and 64--65.
+C873--C875 additionally map Definition 3.22 and Remark 3.24's actual
+local clock and event correspondence, pages 32--33. C876 maps the original
+regular-contact constraints, whole domain (7.5), and the conditional
+existence issue in Proposition 7.5 proof part 1, pages 64--67, while
+explicitly retaining no-tie restriction and distinguishing existence from
+the prescribed dynamics used in (7.10)--(7.16). The complete relevant
+locked incidence, admissibility, reduction, transport and proof context
+was reread. Incoming values remain non-strict and outgoing cells strict;
+global pieces, all ends, and original real and nonnegative carriers remain.
+
+C869 defines each ORIGINAL edge's time cell through its actual incidences:
+strictly after every top-side event and at or before every bottom-side
+event. The complete original line traversal and strict Parent order prove
+that every nonnegative query belongs to exactly one edge of its line.
+This partition needs no phase, contact or time-injectivity hypothesis;
+arbitrary real event times and empty lines remain. It does not claim
+every cell is nonempty when event times are unrestricted.
+
+C870 constructs every original edge's genuine GLOBAL maximal assembled
+piece for complete regular C-data with explicit time injectivity and
+all original times in the closed observation horizon. It proves the
+original particle label, literal time cell and original virtual phase.
+All three EdgeForm constructors and all four temporal cases remain:
+empty univ, initial Iic, terminal Ioi, bond Ioc. Fixed and free nonempty
+ends are both retained. Uniqueness uses particle/carrier extensionality.
+
+C871 derives the actual side-approach predicate from original incidence
+and the exact cell carrier. Opposite-side incidence forces a genuine
+parent bond, hence the needed strict interval. A bottom event at zero
+uses the original membership alternative, not a negative-time germ.
+This helper needs no C/regularity, phase, particle or maximality premise.
+
+C872 proves the actual constructed edge map bijective onto ALL global
+maximal pieces. Injectivity uses genuine nonemptiness and C869's original
+line-cell partition. Surjectivity chooses any point of any actual piece,
+possibly beyond the observation horizon, and applies shared-point
+maximal-piece uniqueness. The existing exact C-only segment/edge
+equivalence then supplies the original maximal-ov-segment/piece chart.
+There is no cardinality, phase-injectivity or supplied-alignment shortcut.
+
+C873 constructs the entire existing AssociatedTopologicalReduction of
+the actual inverse-clock assembly: all thirteen fields, including actual
+local admissibility, event and piece equivalences, forward side-germ
+incidences, strict parent order, same-line ownership and closed local
+layer windows. The original whole D supplies shifted order and every
+window bound. Time injectivity stays explicit. The molecule's actual
+well-formedness, d >= 2, positive lowest layer, diameter and width are
+retained. Empty original O-atom membership does not exclude incidental
+physical overlaps. Exact event and segment-chart readers are included.
+
+C874 proves the required coordinate ROUND TRIP: the actual constructed
+reduction's existing absolute-clock edge phases and atom times are exactly
+the entire original input functions. The actual segment representative
+cancels before freeTransport(-origin) reverses freeTransport(+origin);
+the time reader reverses subtraction. No phase, bottom or label alignment
+is supplied, and no time is clamped.
+
+C875 proves injectivity of event times for ANY actual C-only associated
+reduction, directly from its collision-occurrence equivalence. Absolute
+time injectivity follows by cancelling the same clock origin. This is
+not injectivity for arbitrary regular data or a consequence of D.
+
+C876 defines literal existence of an actual normalized-count trajectory
+and full associated reduction with the stated absolute bottom and time
+restriction. For C-only data and any time set contained in original D,
+that event equals complete regular extension with the same restriction
+AND the explicit original no-tie condition. One direction uses the actual
+reduction's regular coordinates and collision bijection; the other uses
+C873's entire construction and C874's exact round trip. Measurability is
+derived from that equality, not an unjustified existential projection.
+The actual independent residual-Dirac mass on the NO-TIE time restriction
+is exactly this genuine reduction-EXISTENCE indicator at every bottom.
+
+This closes the actual C-only regular-state-to-associated-reduction
+construction on original D with explicit injective times, and its exact
+coordinate representation bridge. The new existence event is NOT the
+molecule-prescribed trajectory indicator. No supplied governing rule or
+flow has been identified with the constructed trajectory.
+The no-tie restriction is retained in the measure identity. Same-component
+singular tie-nullity remains open; ambient time nullity is not transported
+through Dirac measures. Existing singular endpoint and cross-component
+results remain valid. The next independent dependency is actual regular
+O-event continuity, then C/O admissibility and maximal ov-segment (not
+individual-edge) pieces. Prescribed dynamics, arbitrary-reduction external
+label alignment, the literal zero-layer band, fixed-end operator issues,
+and the printed-minus/proof-plus input discrepancy remain separate.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or whole-paper closure is
+claimed.
+
+- `Boltzmann/Molecule/Definition73EdgeTimeCells.lean`: 187 lines / 9,255 bytes;
+  SHA256 `defd4550c58dc3df07bb21e0c387711456272f438dd1d258de53a33dfc4755f6`.
+  - `Boltzmann.Molecule.definition73EdgeTimeCell`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.existsUnique_edge_mem_definition73EdgeTimeCell`.
+- `Boltzmann/Molecule/Definition73AssembledEdgePiece.lean`: 232 lines / 11,799 bytes;
+  SHA256 `7d6226cacac2d5da009ec81d65c71ed607622e1b58d412add9be9d9985ffabc6`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.existsUnique_definition73AssembledEdgePiece`.
+- `Boltzmann/Molecule/Definition73EdgeTimeCellGerms.lean`: 150 lines / 7,229 bytes;
+  SHA256 `81c88de01f2d40a89fa43b6d2a9af61a9e5c9bb1990a031574cec40562bd2768`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.approachesTimeFromSide_of_times_eq_definition73EdgeTimeCell`.
+- `Boltzmann/Molecule/Definition73AssembledPieceEquivalence.lean`: 152 lines / 7,978 bytes;
+  SHA256 `612a9d2102e81b28147f63a6d12c0cacd5186e8541028e60745ee3870eb92b3a`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledEdgePiece`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledEdgePiece_spec`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledEdgePiece_bijective`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledEdgePieceEquiv`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledEdgePieceEquiv_spec`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledSegmentPieceEquiv`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledSegmentPieceEquiv_spec`.
+- `Boltzmann/Molecule/Definition73AssembledAssociatedReduction.lean`: 222 lines / 11,854 bytes;
+  SHA256 `49e44317e9ab0b7fc03a71907130368403dcf010e3d052876c28f5dd9f05acde`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssembledAssociatedReduction`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssembledAssociatedReduction_eventTime`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssembledAssociatedReduction_segmentPieceEquiv_spec`.
+- `Boltzmann/Molecule/Definition73AssembledReductionRoundTrip.lean`: 89 lines / 4,726 bytes;
+  SHA256 `7af6bad64a10d68eaba01d238d2bf823e49be73872d7a93fe3c3ed01b277e286`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssembledAssociatedReduction_absoluteClockEdgePhase`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssembledAssociatedReduction_absoluteClockAtomTimes`.
+- `Boltzmann/Molecule/AssociatedReductionCollisionTimeInjectivity.lean`: 57 lines / 2,586 bytes;
+  SHA256 `3444b8c3386ea599c3b11731ca89c4ce1c651ef3df315f4d1345d493cfaaa725`.
+  - `Boltzmann.Molecule.AssociatedTopologicalReduction.eventTime_injective_of_isCMolecule`.
+  - `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClockAtomTimes_injective_of_isCMolecule`.
+- `Boltzmann/Molecule/Definition73ActualReductionBottomEvent.lean`: 140 lines / 7,541 bytes;
+  SHA256 `828a4fb33ad38b0315fb7c1b5ba176006a952c3be329fcaaa15f8c220b13f80c`.
+  - `Boltzmann.Molecule.definition73AssociatedReductionTimeBottomSet`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssociatedReductionTimeBottomSet_eq_regularTimeExtension`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.measurableSet_definition73AssociatedReductionTimeBottomSet`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.definition73ResidualDirac_noTieTime_mass_eq_reduction_indicator`.
+
+Eight modules contain 1,229 lines / 62,968 bytes: twenty-two public
+declarations (six definitions and sixteen theorems), six private theorems
+and no generated public constructors. All eight ignored prototypes passed
+strict Lean at trust zero, warnings as errors, autoImplicit false and
+default resources. C870 needed three explicit real inequality readings;
+C872 needed one local choice-function equality normalization. C876 needed
+its exact RawIncidence namespace and explicit proof-only section binders,
+so dimension, positivity, C-only, label and domain dependencies are retained.
+No mathematical premise or conclusion was weakened, no resource limit
+increased and no linter disabled. Production/umbrella compilation and
+stable-stage full verification evidence are recorded before checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees remain untouched. The existing ten-minute heartbeat
+is retained; no push, worker merge or usage reset is part of this node.
+
+
+C389 preflight and independent saved-blob receipt:
+- Base commit: `72372b7d4cbfde8a4b3e41600bd9f89355de8869`.
+- Reviewed staged tree: `284da923952a20341f5eb56492aeafb19485ac63`.
+- All eight production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and nine empty logs.
+- The stable-stage full preflight passed all ten checks: 10,385 build jobs,
+  1,729 modules, 1,730 trust-audited Lean files, 3,537 internal import edges,
+  13,076 public axiom-audit declarations and 15,229 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c389.TCTD4W/verify-preflight.log`;
+  654 lines / 58,017 bytes; SHA256
+  `b0510715d0793ab6e3a6835fb0fbe34b1f431a1a10307eb29640264d82830ab4`.
+- Independent immutable saved-blob QA passed the exact fifteen-path scope,
+  eight source hashes, 1,229-line / 62,968-byte census, twenty-two public names
+  (six definitions and sixteen theorems), six private theorems, exact
+  duplicate-free registration, source fidelity and historical preservation.
+- The complete actual C-only reduction and its exact coordinate round trip
+  were checked. The actual reduction-existence indicator retains the no-tie
+  restriction and is not the prescribed-trajectory physical indicator.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
 ## CYCLE 388: local clocks and global edge-piece source map (2026-09-15)
 
 Based on verified C387 `8373f06`.
