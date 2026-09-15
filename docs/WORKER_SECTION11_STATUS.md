@@ -32,11 +32,13 @@ The user resumed this task. The local thread heartbeat
 `section-11-toy-algorithms` is ACTIVE with a fifteen-minute interval.
 All work remains local to the milestone branch.
 
-The preceding verified continuation `0c51c6a302c278645c3849cd33a288dc7e8818bd`
-registered 173 production modules and 1,306 explicit public names. It proved
-pointwise counted-line loss maps and the selected bound with the explicit
-`2*s_upper` error. This continuation supplies the literal logarithmic size
-bounds and the top-prefix cycle/root alternatives for the same finite chain.
+The preceding verified continuation `64bfa2b657b6597a1e8a13d639d8822118079365`
+registered 177 production modules and 1,320 explicit public names. It proved
+the original logarithmic size bounds, actual top-prefix root cycle and
+all-layer root alternative, nonempty reader goodness, and their simultaneous
+fixed-scale/selected-layer package. This continuation attaches the selected
+reader branch to the original source Q input, preserving its actual
+integrated carrier and exact density nonvanishing conditions.
 The original no-loss Proposition 11.24 conclusion remains separate.
 
 ## Source coverage
@@ -73,7 +75,7 @@ pointwise, not inferred from an aggregate identity.
 | (11.5) | `ToyModelIPlus`: `comp(X) <= delta * |X|` with the ratio parameter supplied explicitly. |
 | (11.6)--(11.7) | `ToyPlusGain`, `ToyPlusFour`, `ToyPlusPotential`: the exact component error and stronger `count4 + splitCount <= comp(X)` bound, using actual cut markers. |
 | (11.8) | `ToyModelII`: the original `X`, its cardinality lower bound, and the explicit component-ratio inequality. |
-| (11.9) | `toy_proposition1119` and `toy_proposition1119_all`: exact `1/10` gain on the concatenated lower/upper chronological output list. |
+| (11.9) | `toy_proposition1119` and `toy_proposition1119_all`: exact `1/10` gain on the concatenated lower/upper chronological output list. `toy_equation1109_good_all` gives the literal good counter for every supplied complete execution. |
 | (11.10) | `toyComponentPotential` in `ToyComponents`: the displayed `1/5` and `1/10` component potential on each actual surviving carrier. |
 | (11.11) | `ToyThreeCompLoopGain`, `ToyThreeCompPotentialForestGain`: the drop through an actual complete loop is paid for by that loop's actual `{33}` outputs. |
 | (11.12) | `ToyThreeCompEquation`: the exact maximum, including `max(1,(lambda-6)/2)`, from conservation of original atoms in the actual cuts. |
@@ -116,7 +118,7 @@ source. Goodness of every relevant `{33}` piece is the explicit Section 11.1
 simplification; it is not inferred from its shape.
 
 `ToyGoodnessCounts` derives each legal output's goodness before counting.
-`ToyGoodnessCarriers` and `ToyGoodnessModelII` use the actual lower free-piece
+`ToyGoodnessCarriers`, `ToyGoodnessModelII`, and `ToyGoodnessModelIIAll` use the actual lower free-piece
 reader-image support and the original upper support. `ToyRefinementThirtyThreeKinds`
 and `ToyGoodnessRefinement*` transport the A/B subtype, actual extra deletion,
 fixed/end witnesses, original edge identities, times, layers, and support-wide
@@ -191,6 +193,15 @@ final theorem. These are statements about all supplied finite complete
 runs; they do not assert a separate theorem excluding every infinite
 scheduling stream. Complete legal runs already exist by the earlier
 termination construction.
+
+`ToyGoodnessModelIIAll.toy_equation1109_good_all` additionally exposes
+that same complete-run statement with the literal support-wide good-33
+counter. It reuses the supplied lower and upper traces, the actual lower
+zero-33 count, and pointwise legality-to-goodness in the upper run. The
+original lower-before-upper typed list, elementary outputs, unique Four,
+and every original atom once are retained. This applies to a certified
+selected Q branch as to any supplied goodness support, with no new
+assumption about the complement or collision distribution.
 
 ### Complete temporal components: root bound proved
 
@@ -387,18 +398,55 @@ existing arbitrary-reader goodness predicate still does not imply the
 literal lossless paired-bond conclusion. This does not remove the explicit
 upper-incidence premise of the proved conditional source theorem.
 
-The source scope remains exact: Definition 9.4 refers to restrictions of
-a given Q arising from splitting, with its inequalities valid throughout
-the selected branch support. The implemented predicate takes a supplied
-all-edge reader set; it has no support-provenance or collision-realization
-field. A singleton is not forbidden by the source, but its nonemptiness
-alone does not identify a branch of Q_M or the collision-kernel support.
-Q_M and the atom collision distributions are distinct factors. No claim
-of positive measure, nonzero integral, or actual dynamics is made.
-A separate read-only formula check shows that this particular edge-index
+`ToyGoodnessSplitting` now provides the actual real integrated-to-reader
+coordinate map, using the existing full-star phase equivalence and the
+identity on original real atom times. The preimage of a supplied singleton
+and its complement form an exact measurable two-branch indicator split
+of the given Q. The image of the selected branch's entire function support
+is contained in the singleton, so the existing goodness certificate
+restricts to that complete branch support. This requires no nonzero-Q
+premise. Selected-support nonemptiness is separately equivalent to the
+same Q being nonzero at the inverse reader.
+
+`ToyLayerChainInput` applies this to the original literal equation-(7.8)
+input and its existing real-time zero extension. Actual chain time-domain
+membership, original layer-one bottom starts, and the empty original link
+product give the exact value as the product of absolute values of the
+given fA at every original bottom end, at time zero. The proof preserves
+the printed minus shift before proving its duration zero; it does not
+substitute the separately named plus-sign input. It uses actual coordinate
+inverse identities to connect the nonnegative and real-time carriers.
+
+The resulting public theorem gives the exact equivalence: the selected
+literal-Q branch's reader support is nonempty if and only if every one of
+those original bottom-end density values is nonzero. The given fA, epsilon,
+tau, normalized labels, and any admissible link-factor witness are retained.
+The all-33-good theorem covers that whole selected literal-Q branch, even
+when the density vanishes. Thus support provenance for this particular
+formal splitting is now proved; it is not an exclusion condition for the
+finite diagnostic, and reader nonemptiness is not substituted for source
+input nonvanishing.
+
+`ToyLayerChainSourceScales.selected_fixedScales_arbitrarily_small_with_size_and_source_goodness`
+preserves the entire preceding selected-scale statement as a literal
+prefix and appends the actual-Q branch conclusions on that same witness.
+Only after the same epsilon is chosen does it quantify over the normalized
+input labels, given density and admissible link factor at that epsilon.
+No new epsilon is selected, and none of these later inputs changes the
+original natural-labeled exact-F representative. The actual branch is good
+for every such supplied input, and its nonempty support is characterized
+by the exact original bottom-end density condition. Thus the finite size,
+root, selection, deficit and branch-goodness statements are simultaneous;
+separate existential parameter records are never identified.
+
+Definition 9.4's whole-selected-branch quantifier is respected. Goodness of
+the complement branch, positivity of a particular source density, positive
+measure or integral, and collision-supported realization do not follow.
+Q_M and the separately multiplied atom collision distributions are distinct
+factors. A read-only formula check shows that this particular edge-index
 velocity assignment does not conserve momentum at a regular lower atom;
-that check is not a new Lean theorem and is not an impossibility result
-for another reader of the same chain.
+that check is not a new Lean theorem and does not make Q_M vanish, exclude
+another reader, or prove this finite chain physically impossible.
 
 The locked source was rechecked: Proposition 11.24 does not explicitly
 restrict its statement to nonzero physical support, and Definition 3.20
@@ -453,111 +501,18 @@ necessarily exclude the diagnostic.
 
 ## Verification and commit records
 
-This is a verified continuation checkpoint. The unconditional source
-Proposition 11.24 remains open for the precise reason above; the local
-15-minute heartbeat remains active to continue the outstanding proof work.
-
-`bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
-`e94afe2cd9323bc6b35d63c9f653183343fd5f9e`. Its successful log includes:
-
-- Build completed successfully (10379 jobs).
-- Umbrella import check passed (1723 modules).
-- Trust audit passed (1724 Lean files).
-- Import-layer check passed (1723 modules, 3499 internal edges).
-- Axiom audit passed (13372 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
-- English-documentation check passed (20 files).
-- Documentation-link check passed (20 files, 188 local links).
-- Blueprint declaration check passed (15525 declarations).
-
-All 177 production sources match successful executions of
-`lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
-The consolidated manifest rechecks the source and log hashes of all 173
-unchanged modules from the preceding checkpoint, then records a fresh
-strict compile of every new continuation module. No production source
-changed during its strict check. The full build ran after strict checks,
-with all workers frozen and no concurrent Lean object writes.
-
-The optional Examples target is absent, as reported by the existing script;
-the separate per-production-file strict checks cover every Toy module.
-The public audit admits only Classical.choice, Quot.sound and propext.
-No project axiom is introduced. This status-only commit preserves the
-production, umbrella and registry content that the full script verified;
-documentation, imports, source/log hashes, registry inventory, allowed
-scope and a clean working tree are checked after recording it.
-
-Current local artifacts are in
-`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-005`.
-They contain the complete commit sequence, all 177 source hashes,
-all 1320 explicit public declarations, the strict manifest and
-verification logs. Earlier manifest-referenced logs remain in their
-original verification directories. Source review reports are snapshots;
-their stated historical limitations are superseded only by the specific
-new theorems recorded in this status.
-
-| Artifact | SHA256 |
-| --- | --- |
-| `full-verify.log` | `da650473ce765bf7ef0d00a0f103f1f0c86eaddc26e7fe74178219a7f3aa9581` |
-| `production-strict-manifest.json` | `ca12c5aa31407494eb2d2ccbd4215ea72ad85a3d58367b947e9cca7f90f14922` |
-| `production-strict-run.log` | `7b6fcda675b4cd5024e3f9d9eb097978d2f668c36884e1ec9ab179a1f43a4405` |
-
-### Commit sequence through source integration
-
-The artifact `commits.txt` also records the later status-only checkpoint commit.
-
-| Commit | Change |
-| --- | --- |
-| `88782f1` | Add toy model incidence carriers, UP runs, and no-bottom selection |
-| `df77e6f` | Add connected-cut boundary proof and exact toy main operation order |
-| `4ddfcbd` | Construct layer selection, component counting maps, and two-connection runs |
-| `172dee4` | Prove toy UP sigma conservation and complete thirty-three criterion |
-| `1fe1c34` | Prove greedy restoration, localized three-component sweeps, and DOWN transport |
-| `4d249dd` | Derive exact forest potential changes, closure runs, and layer path bounds |
-| `312b495` | Complete Proposition 11.7 with actual runs, elementary outputs, and exact counting |
-| `d61c9e5` | Complete Model III with actual two-child counting and unique degree-four output |
-| `daa9cfc` | Prove equation 11.12 by conservation of actual original-atom cuts |
-| `3645e61` | Complete Model I plus with exact component error and finite actual runs |
-| `7488b39` | Prove retained-component potential bounds and relative two-mark selection |
-| `fe0d43a` | Derive layer root paths from exact source clauses and document remaining interfaces |
-| `33f9280` | Prove whole-component cleanup and exact forest loop potential estimates |
-| `c1926c9` | Construct free-piece DOWN and complete upper forest iteration for Model II |
-| `3b16844` | Complete Model II with ordered actual phases and exact original-atom partition |
-| `fa56a3a` | Verify actual layer counts and expose the precise paired-bond route obstruction |
-| `db0dda6` | Prove nested free-macro refinement semantics and exact output count transport |
-| `7ab6a38` | Register toy modules and public declarations with independent Section 11 status |
-| `8cb66ba` | Record full verification hashes and exact remaining Section 11 source interfaces |
-| `327ff11` | Derive toy upper layer selection from the canonical source rho |
-| `39c32da` | Attach literal support goodness to the actual toy output counters |
-| `f15749b` | Derive bottom crossing connectivity from the original layer clauses |
-| `9e8ff05` | Close source layer maxima and selected forest component bounds |
-| `768eef2` | Attach exact F carriers and actual nested good-output semantics |
-| `9ae1713` | Construct actual cycle and connection routes for the conditional source paired-bond bound |
-| `43b135b` | Verify exact finite F membership and quantified upper-incidence obstruction |
-| `25dec8c` | Register complete toy source bridges and document the exact remaining incidence premise |
-| `28a58b3` | Record final strict and full verification with precise Section 11 source limits |
-| `234de35` | Prove fixed-scale exact F diagnostics and original-reader goodness criterion |
-| `f8e84eb` | Construct strict chain times and pointwise missing upper-atom witnesses |
-| `78cd0be` | Combine actual selected-scale diagnostics and derive physical trajectory readers |
-| `26887bb` | Register Section 11 continuation and precise source support frontier |
-| `9f4a774` | Record verified Section 11 continuation and exact remaining source obligation |
-| `ff943ec` | Save strict-checked Section 11 universal-run and temporal-carrier pause checkpoint |
-| `d2b4193` | Prove actual round gain and complete counts for every legal 3COMPUP run |
-| `971981d` | Prove Proposition 11.19 for every supplied complete Model II execution |
-| `090769e` | Attach complete interval component bounds to the actual source layer choices |
-| `73da1a8` | Register universal Model II and temporal component source results |
-| `f51d295` | Record universal Model II verification and the exact remaining layer incidence obstacle |
-| `82c6f8e` | Construct original component witnesses and paired entries for retained crossing lines |
-| `1a689a9` | Prove pointwise incidence loss without replacing the original selected crossing count |
-| `358746c` | Register original-line loss accounting and precise remaining source obligations |
-| `0c51c6a` | Record verified counted-line loss maps and the unchanged exact source obligation |
-| `0a11e41` | Prove the original atom and particle logarithmic bounds with fixed scale quantifiers |
-| `dd3e95e` | Construct the actual top-prefix cycle and every finite chain root alternative |
-| `2928bb0` | Certify nonempty all-33 reader goodness with the exact original chain times |
-| `bb2da0a` | Keep exact selected scales, logarithmic sizes, and nonempty reader goodness on one epsilon |
-| `e94afe2` | Register finite chain size, root alternatives, and simultaneous reader goodness |
+The four new production modules have successful individual strict checks.
+The complete integrated verification for this continuation is pending.
+The preceding checkpoint's complete build and audit covered source commit
+`e94afe2cd9323bc6b35d63c9f653183343fd5f9e`, with full log SHA256
+`da650473ce765bf7ef0d00a0f103f1f0c86eaddc26e7fe74178219a7f3aa9581`.
+That historical result does not certify the newly registered continuation.
+The next status-only checkpoint will record the new full verification,
+consolidated source/log manifest, and complete local commit sequence.
 
 ## Source and explicit public declaration inventory
 
-The 177 production modules below declare 1320 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 181 production modules below declare 1338 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyBasic.lean
 
@@ -1037,6 +992,14 @@ Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.good_count_eq
 Boltzmann.Molecule.RawIncidence.toy_equation1109_good_exists
 ```
 
+### ToyGoodnessModelIIAll.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyGoodnessModelIIAll.lean) | SHA256: `8113b941505370066663813d1bab067af5771efe5a0f05267376e6f7b8720270`
+
+```text
+Boltzmann.Molecule.RawIncidence.toy_equation1109_good_all
+```
+
 ### ToyGoodnessRefinement.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyGoodnessRefinement.lean) | SHA256: `36016f1cee972437b0007d61f9355da31d42a81f9199f7b824b76a6bc8e0f6a5`
@@ -1072,6 +1035,24 @@ Boltzmann.Molecule.RawIncidence.toy_fixed_piece_port_of_degree_three
 Boltzmann.Molecule.RawIncidence.toy_goodThirtyThreeA_of_time_separation
 Boltzmann.Molecule.RawIncidence.toy_goodThirtyThreeB_of_separation
 Boltzmann.Molecule.RawIncidence.toy_allThirtyThreeGood_of_separation
+```
+
+### ToyGoodnessSplitting.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyGoodnessSplitting.lean) | SHA256: `9cd1d76b27308cde7c5fce18b97c675c13d1b942b17fd108a21c8b3b0e8c5c07`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyFullRealAssociatedReaderEquiv
+Boltzmann.Molecule.RawIncidence.toyFullRealAssociatedReaderEquiv_phase
+Boltzmann.Molecule.RawIncidence.toyFullRealAssociatedReaderEquiv_time
+Boltzmann.Molecule.RawIncidence.toyFullRealAssociatedReaderEquiv_symm_phase
+Boltzmann.Molecule.RawIncidence.toyFullRealAssociatedReaderEquiv_symm_time
+Boltzmann.Molecule.RawIncidence.toy_reader_singleton_indicator_add_compl
+Boltzmann.Molecule.RawIncidence.toy_reader_singleton_support_image_subset
+Boltzmann.Molecule.RawIncidence.toy_reader_singleton_support_nonempty_iff
+Boltzmann.Molecule.RawIncidence.toy_reader_singleton_cell_measurable
+Boltzmann.Molecule.RawIncidence.toy_reader_singleton_branches_measurable
+Boltzmann.Molecule.RawIncidence.toy_reader_singleton_branch_good
 ```
 
 ### ToyGreedy.lean
@@ -1301,6 +1282,18 @@ Boltzmann.Molecule.ToyLayerChainFixture.cross_eq
 Boltzmann.Molecule.ToyLayerChainFixture.cross_card
 ```
 
+### ToyLayerChainInput.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerChainInput.lean) | SHA256: `37a243ef8778987fef9299e1d3e6516b31b2740515d5aa857336b381df99acc6`
+
+```text
+Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_literalInput_eq_prod
+Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_literalInput_ne_zero_iff
+Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_realLiteralInput_eq_prod
+Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_literalBranch_support_nonempty_iff
+Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_literalBranch_good
+```
+
 ### ToyLayerChainNumerics.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLayerChainNumerics.lean) | SHA256: `43bb729cbe310c5aa3c27b0939ae285af639c702ce74b7537fe1102c95cce888`
@@ -1393,6 +1386,14 @@ Boltzmann.Molecule.ToyLayerChainFixture.selected_fixedScales_arbitrarily_small
 ```text
 Boltzmann.Molecule.ToyLayerChainFixture.atom_particle_count_sum
 Boltzmann.Molecule.ToyLayerChainFixture.selected_fixedScales_arbitrarily_small_with_size
+```
+
+### ToyLayerChainSourceScales.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerChainSourceScales.lean) | SHA256: `73c4a96768669308004cde3aac9ac7e7d055822e9d32f649abb0c8ddc3253295`
+
+```text
+Boltzmann.Molecule.ToyLayerChainFixture.selected_fixedScales_arbitrarily_small_with_size_and_source_goodness
 ```
 
 ### ToyLayerChainTimes.lean
