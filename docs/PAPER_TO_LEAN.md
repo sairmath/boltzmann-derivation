@@ -19462,6 +19462,173 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 395: exact original-bounds reduction and separate input-preservation bridges (2026-09-15)
+
+Based on verified C394 `fcb9e7a`.
+
+Locked source: arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+C924--C926 and C930/C934 map Definitions 3.1--3.8 and 3.12, printed
+pages 25--29: original physical layers, lifespans, root sentinel, complete
+particle-line paths, original unordered initial links, fullness and C-kind.
+C929 maps ALL existing atom-incidence sub-molecule fields of Definition
+8.1(3), printed page 68. Its empty-line/layer/link completion is explicit,
+not attributed to the underdetermined atom-subset definition.
+C927--C928 use Definition 7.3(1),(3), equation (7.5), Remark 7.4(1),
+pages 64--65, and the original associated-reduction convention of
+Definition 3.22 / Remark 3.24, pages 32--33. Both clock components
+change together. They preserve original horizon and incidence/piece data.
+C931--C933 map equation (3.9) and (3.13), page 33, and the literal
+equation-(7.8) bottom weight, page 65, with every empty bottom end from
+Definition 3.6. Both non-strict initial-link branches, the separate
+density magnitudes and the printed MINUS sign are preserved.
+Definitions 3.15--3.17 with Footnote 6, pages 29--30, were reread completely
+against Governing.lean and GoverningSoundness.lean. The source's terminal
+layer wording is recorded separately from original-bounds completion.
+No clamping, lower-layer renumbering, generic compatible-view assumption
+or inferred termwise fact from an aggregate identity replaces a bridge.
+
+C924 equips the ACTUAL all-line raw prefix with the FULL ORIGINAL
+layer interval. Every original line keeps its literal start/finish map,
+including the root sentinel; each retained atom reads its original layer.
+Reflected Parent steps and the actual atom-on-line equivalence derive
+both LayerData.WellFormed fields from original layer well-formedness alone.
+No artificial ordered lifespan is imposed on a now atom-free line.
+
+C925 transports the ENTIRE original unordered initial-link collection
+through the genuine source and target bottom-end/line bijections. Each
+link keeps exactly its original line pair. Two true pair bijections and
+original endpoint injectivity prove target injectivity; actual target
+endpoint incidence gives the original start-layer-one condition.
+Diagonal pairs, shared endpoints and links on synthetic-empty lines are
+not discarded. The lowest-layer-one condition stays link-indexed.
+C926 combines these actual data with C393's actual paths, both atom
+valences and reflected acyclicity to construct COMPLETE MoleculeData
+and EVERY one of the six existing WellFormed fields. The completed
+molecule's actual assembled trajectory still equals C394's literal
+closed-history incoming free continuation.
+
+C927 proves exact restriction/inverse-clock commutation on both phases
+and real times, including the ORIGINAL bottom phase of each synthetic
+edge. The restricted real time tuple lies in the WHOLE original-bounds
+domain D; both strict layer windows and strict Parent inequalities are
+derived. Original time injectivity restricts by actual finite naming.
+No closure, contact or target certificate is required by these readers.
+C928 supplies the existing general associated-reduction constructor with
+the actual complete prefix, actual presentations, selected regularity,
+derived whole D and injectivity. Exact clock commutation identifies its
+ACTUAL assembly. Equality transport preserves the entire existing
+AssociatedTopologicalReduction certificate, including actual maximal
+pieces, C-event bijection, O-event embedding and side/layer conditions.
+For the actual GENERAL C/O reduction's completedBefore atoms, C923's
+derived selection and closure identify that assembly with the history
+free continuation. Its ORIGINAL layer horizon is unchanged.
+
+C929 constructs a genuine retained-edge/atom-incident-target-edge
+equivalence. A real retained port proves forward incidence; an arbitrary
+target port decoded through exact naming proves surjectivity. Synthetic
+empty edges stay in the full target but outside this incidence carrier.
+Together with the actual atom/port names and original line identity this
+constructs ALL thirteen AtomSubmoleculeRealization fields, including both
+actual well-formedness certificates, induced edge forms and seriality iff.
+
+C930 proves the original bottom really survives on every intersecting
+line, and is the ACTUAL chosen target bottom. It transports an actual
+original-bottom prefix, exhausts target atoms, derives its boundary end
+and uses unique end ownership. The synthetic branch has its unique empty
+edge. Thus every target bottom reads its SAME original line's bottom phase,
+without regularity, time order or chronological selection.
+C931 derives each exact initial-link distance on the same normalized
+configuration. BOTH directions of the original equation-(3.9) product
+relation use the SAME contribution function over every original link.
+Any original admissible measurable factor then transports with the SAME
+whole value function; neither boundary alternative is chosen or removed.
+
+C932 proves equality of the actual normalized bottom configurations and
+of the EXISTING equation-(3.13) input there, including its original PLUS
+shift and exact admissible initial-link factor. Separately, C933 proves
+the EXISTING literal equation-(7.8) bottom weight unchanged, reindexing
+both COMPLETE bottom-end products through their actual line bijections.
+The printed MINUS shift and EACH individual density absolute value remain
+literal. These are two preservation theorems, NOT an equality between
+the plus and minus inputs. No time-domain indicator is deleted.
+C934 proves source fullness implies target fullness by the actual
+internal/crossing/inherited edge-form cases. Inherited statuses are not
+retagged. Target C-kind is equivalent to exactly the selected source
+atoms being C; original-C preservation follows, including empty selections.
+
+The completed target is an ORIGINAL-BOUNDS molecule and its associated
+certificate has the ORIGINAL horizon, not the history terminal. The latter
+may be zero, inside or beyond that horizon. No target certificate,
+coordinate, endpoint, link or trajectory alignment is a new premise.
+C928's generic constructor needs only selected original regularity;
+its actual completed-before instance retains COMPLETE source regular C/O,
+whole D, explicit time injectivity, dimension at least two, positive
+lowest layer, diameter and layer width. Whole D is not silently a total
+time sector. General overlaps remain an embedding, not a surjection.
+The target's original bounds, lifespans, root sentinel, all particles,
+all initial links and every synthetic empty line are retained.
+
+The literal bottom-weight preservation removes no time-domain indicator
+from an integral and asserts no equality of full molecule integrals.
+Initial-link factors retain both non-strict boundary alternatives and
+the actual real exponent; they are not Boolean collision indicators.
+The input bridges require the original positive-lowest-layer premise,
+not fullness, diameter positivity, regularity, chronology or a new
+density sign assumption. The printed-minus/proof-plus discrepancy is
+NOT repaired by either same-input preservation theorem.
+
+The shortened Footnote 6 candidate remains a DISTINCT obligation.
+Complete local source and contract rereads identify a precise obstruction:
+GoverningSoundness.lean's positive-candidate atomLayer_map preserves the
+candidate's physical atom layer plus the ambient lowest-layer offset.
+Consequently a selected ambient atom above the candidate's highest layer
+plus that offset cannot be realized there. When ambient ellLo = 1,
+a selected layer k+1 event before terminal in (k*tau, (k+1)*tau) cannot
+fit a highest-layer-k realization by simply merging or clamping it.
+The zero-layer candidate additionally requires no collisions and realizes
+only the empty subset; strict-past selection alone gives neither claim.
+Original-bounds completion does NOT solve these shortened-layer conditions.
+This is a conditional interface obstruction, not an inhabited counterexample
+or a claim that the paper is false. No source convention is changed.
+
+No shortened PrescribedTopologicalReduction, history-reduction oracle,
+ModifiedDynamicsCertificate or prescribed-flow indicator is constructed.
+Physical grazing removal, same-component singular tie-nullity, arbitrary
+reduction label alignment, fixed-end operators and the original weight-sign
+bridge remain independent work. No Proposition 7.5, Proposition 7.2,
+Theorem 1 or whole-paper closure is claimed.
+
+
+C395 preflight and independent saved-blob receipt:
+- Base commit: `fcb9e7aef7bc46321eb4d4461fab5f2d9b92fd8e`.
+- Reviewed staged tree: `41cc98563d770e6c38ce56c786e6376cc8647a17`.
+- All eleven production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and twelve empty logs.
+- The stable-stage full preflight passed all ten checks: 10,443 build jobs,
+  1,787 modules, 1,788 trust-audited Lean files, 3,683 internal import edges,
+  13,226 public axiom-audit declarations and 15,379 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c395.k794x8/verify-preflight.log`;
+  657 lines / 58,242 bytes; SHA256
+  `bf44ef4740c894cc98e8fab9c66de5563e4b5173daef67404779d9fd08152467`.
+- Independent immutable saved-blob QA passed the exact eighteen-path scope,
+  eleven source hashes, 1,168-line / 62,751-byte census, thirty-one public
+  names (eight definitions and twenty-three theorems), no private declarations,
+  duplicate-free registration and byte-preserved document histories.
+- The complete actual prefix molecule and associated reduction retain the
+  ORIGINAL bounds and horizon. All-line bottoms, actual links and the full
+  relational factor are preserved. The same (3.13) plus input and, separately,
+  the same literal (7.8) minus weight are proved equal across this prefix.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
 ## CYCLE 394: actual branch, state and prefix-history source bridges (2026-09-15)
 
 Based on verified C393 `239861b`.
