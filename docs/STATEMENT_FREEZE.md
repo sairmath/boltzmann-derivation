@@ -23221,6 +23221,77 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 360: retained-kernel and generic-phase statement freeze (2026-09-14)
+
+Base: C359 commit `e12df2108fd6befa55ea9bef30585436df2cfd79`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Proposition 7.5,
+proof part 3, printed pages 64--67, especially (7.13)--(7.14). The complete
+local context was reread and printed page 66 visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All source paths below are relative to `Boltzmann/Molecule/`.
+
+| Source | Lines | Bytes | Public declarations | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `Definition75SmallestOAtomRetainedPhaseReaders.lean` | 158 | 7239 | 8 | `22bb8996cd52bce864851325b062fbcf7dfd4fdbc35084a106f81ee858fddfba` |
+| `Definition75RetainedAtomPresentation.lean` | 211 | 9978 | 11 | `28cea2c1da7fb78f06cdbda12481e33b68e2baaa889c421a293b5f4e55f41fd0` |
+| `Definition75SmallestOAtomRetainedKernelTransport.lean` | 188 | 9701 | 12 | `5d65a9c6fcad8e6267c0bb48db244dfa14ec72560aa7f234a46835deb0d0b171` |
+| `Definition75SmallestAtomPhaseBridge.lean` | 232 | 11595 | 25 | `1ad8f421fe125fc264ee4074a741a71959904c6b4c48aa0496ef0175fbe1fd3f` |
+
+Total: 789 lines, 38,513 bytes, 56 explicit public names. There are no
+generated structure fields. Exclude the private reader helper
+`retainedPort_edge_ne_free_edge_at_site`.
+
+The presentation pullback requires only a certified O-deletion. The reader
+and local-kernel transport require the exact smallest-O input (full,
+well-formed, zero chronological index, O kind). Presentations on the source
+are the explicit pullbacks of arbitrary target presentations, not arbitrary
+independent choices. Diameter, phases, dimension, positive layer width and
+lower time remain universally quantified; no physical event is assumed.
+Each target atom has its literal retained source preimage, kind and layer.
+
+The original-source phase bridge requires the existing kind-neutral input.
+It preserves the actual non-bottom edge subtype and volume under retagging,
+and splits off the two actual upper coordinates, not bottom parameters or
+the entire E_* carrier. Phase volume is the exact finite product of the
+existing PhasePoint volumes, with no Jacobian, epsilon or factorial factor.
+The ordinary Tonelli identity requires a measurable nonnegative integrand.
+
+The full associated-state projection is only measurable; it forgets two
+phases and one time. The raw-kernel comap equality compares identical local
+phase-pair/time output carriers. Closed-window restriction preserves the
+same atom-layer endpoints and the same supplied tMin.
+
+The local kernel results require the existing smallest-O input; they do
+not silently cover removal from an original C-source. The phase integration
+bridge covers either original C/O kind, with an O-deletion certificate only
+on the explicitly retagged source. Retained local fibers are the existing
+strict regular-contact kernels, not an asserted complete distribution Delta.
+No new assumptions or scalar normalization factors are introduced.
+
+Full state-update transport and global singular-kernel factorization remain
+open, as do strict/closed endpoint control and the physical indicator
+recursion. No complete (7.13)--(7.16), Proposition 7.5 or Theorem 1 is claimed.
+Preserve external cutting/Fable ownership and the unrelated unstaged
+`docs/PARALLEL_WORK_SPLIT.md` edit. Local checkpoint only; no push.
+
+C360 verification receipt: all four production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. Staged ten-gate verification passed: 10,215 build jobs, 1,559
+production modules, 1,560 trust-scanned Lean files, 3,197 internal edges,
+12,375 public axiom-audited declarations and 14,528 blueprint names.
+The permitted axiom surface is only `propext`, `Classical.choice` and
+`Quot.sound`. English checks passed for nineteen documents and link checks
+for 380 files with eleven local links. The standard script skipped the
+absent Examples target. Independent staged QA passed all eleven paths,
+exact 56-name registration, frozen source hashes/counts and scope.
+
+The 650-line, 57,689-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`05abe3076836a88f8a9d6662ad269f6fa0a45d9bb4221f2d6245b718a5ecff6b`.
+After saving this receipt, rerun the same gates on the final staged index
+before committing. Production source hashes remain unchanged.
+
 ## CYCLE 359: outgoing and integration-coordinate statement freeze (2026-09-14)
 
 Base: C358 commit `8390419350a31785d272582a6f22d8398b4ff889`.
