@@ -23221,6 +23221,113 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 379: literal residual and actual-reduction statement freeze (2026-09-15)
+
+Base: verified C378 commit `8f1bb9bc46f3a53e6c3246b97aa2ddd4f9e8cbcf`.
+Locked source: arXiv:2408.07818v3, Definitions 3.7--3.8 and 3.12,
+printed pages 27--29, and Definition 7.3 / Proposition 7.5,
+printed pages 64--67. The complete relevant trajectory definitions and
+the associated-operator/induction context were reread in this run.
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All source paths below are relative to `Boltzmann/Molecule/`.
+
+| Source | Lines | Bytes | Public | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `Definition73LiteralRadiusResidualPullback.lean` | 185 | 10050 | 7 | `92389879607aedab745e72dc370daefd2a563c769c479c751df46cf7fce905b8` |
+| `Definition73ResidualDiracTimeRestriction.lean` | 150 | 8809 | 5 | `29355366a82e878b8668a0817e626ee905987362285f865749ddd844ab1b1307` |
+| `Definition73ResidualDiracJointAssembly.lean` | 178 | 9537 | 6 | `022cab4cb729ed0e885b4c108795e7517fb93c951c7c58ea6f523030b5b6dce0` |
+| `AssociatedReductionResidualContact.lean` | 181 | 10041 | 6 | `ec46afd177b18ba6db963c50862068700e72bf2494bfedb2e005f6779a7fbe8a` |
+
+Exact public names, each registered once in both audit and blueprint registries:
+
+```text
+Boltzmann.Molecule.definition73PrintedHistoryRadiusResidualMeasurableEquiv
+Boltzmann.Molecule.definition73FixedBottomLiteralPrintedResidual
+Boltzmann.Molecule.definition73FixedBottomLiteralPrintedResidual_apply
+Boltzmann.Molecule.comap_dirac_definition73FixedBottomLiteralPrintedResidual
+Boltzmann.Molecule.definition73FixedBottomResidualDiracMeasure_eq_literal_pullback
+Boltzmann.Molecule.fderiv_definition73FixedBottomLiteralPrintedResidual
+Boltzmann.Molecule.ofReal_abs_det_fderiv_definition73FixedBottomLiteralPrintedResidual
+Boltzmann.Molecule.definition73ResidualHistoryTimes_pos_of_realAssociatedTimeDomain
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition75ConditionalIntegrationKernel_restrict_time_eq_residualDirac_comap
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.lintegral_definition75ConditionalIntegrationKernel_restrict_time_eq_residualDirac
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition75ConditionalIntegrationKernel_restrict_realAssociated_eq_residualDirac_comap
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.lintegral_definition75ConditionalIntegrationKernel_restrict_realAssociated_eq_residualDirac
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ResidualDiracKernel
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ResidualDiracKernel_eq_raw_map
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.isSFiniteKernel_definition73ResidualDiracKernel
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ResidualDiracJointHistoryMeasure
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ResidualDiracJointHistoryMeasure_map_inverse
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.sFinite_definition73ResidualDiracJointHistoryMeasure
+Boltzmann.Molecule.definition73IncomingTimes_clockOrigin
+Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_localPrintedResidual_eq_zero_radius
+Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_incomingTime_of_C
+Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_fixedBottomPrintedResidual_eq_zero_radius
+Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_regularContact_of_isCMolecule
+Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_residualDirac_eq_dirac_of_isCMolecule
+```
+
+Four modules contain 694 lines / 38,437 bytes and twenty-four public
+declarations: four definitions and twenty theorems, with no private
+declarations. All four promotions normalize imports only. Prototypes
+passed strict default-resource compilation and complete-source independent
+semantic review. The joint Tonelli rewrite required explicit actual
+measure, kernel and test-function arguments; no mathematical premise or
+normalization changed. The physical docstring explicitly distinguishes
+the given actual reduction from any additional event-existence premise.
+No resource limit was raised, linter disabled or statement weakened.
+Strict production/umbrella and stable-stage full-gate evidence must be
+recorded below before the local checkpoint.
+
+The coordinate, derivative, time-transport and measure-assembly results
+retain every real diameter, natural dimension, shared edge, actual atom,
+bottom end (including empty ends), and real atom time. The generic clock
+identity has no diameter parameter. The PHYSICAL results retain their
+given reduction's own d >= 2, positive diameter, positive width, positive
+lowest layer and local admissibility; none is silently discarded.
+
+The physical regularity/Dirac conclusions are C-MOLECULE ONLY. General
+O-event strictness/grazing nullity and physical converse remain open.
+Even C-only actual trajectories currently have CLOSED layer bands; strict
+source D membership, endpoint/tie exclusion and physical-indicator recursion
+do not follow from this checkpoint. Arbitrary fixed-end E_* disintegration,
+full source operator/input identification, external epsilon prefactor and
+the separate printed (7.8) input-sign issue remain open. No Proposition 7.5,
+Proposition 7.2 or Theorem 1 is claimed closed.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion and both external worktrees
+remain untouched. The existing ten-minute heartbeat remains active.
+No push, usage reset or external-worker merge is part of this checkpoint.
+
+C379 verification receipt: all four production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all five strict logs are empty. The stable-index
+preflight passed all ten gates: 10,321 build jobs; 1,665 modules;
+1,666 trust-scanned Lean files; 3,391 internal edges; 12,855 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+15,008 blueprint declarations; nineteen English documents; 381 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent immutable saved-blob QA passed initial tree
+`fe012792c0a1f9fa9fbf449576b0f97b2e657156`: exactly eleven paths,
+all twenty-four new names once in both complete duplicate-free registries,
+four frozen hashes, no private declarations, and all import-only prototype
+comparisons. Original functions, carriers and measures are preserved;
+physical regularity and Dirac conclusions remain C-only. The unrelated
+work-split insertion remains the sole unstaged tracked change.
+
+The preflight log has 650 lines / 57,686 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`61a69dfda385a762eb64053dfdc18a6d641f81b8919f027736a385150e1a63ba`.
+After this receipt, rerun all gates and independent saved-blob QA on the
+stable final staged index before committing locally. C813--C814 original
+full-real-carrier drafts are ignored and uncompiled, outside this
+checkpoint's freeze and verification claim.
+
 ## CYCLE 378: global-Jacobian and residual-Dirac statement freeze (2026-09-15)
 
 Base: verified C377 commit `b53f0643360f40049fdc346a422e370a0ca6a0ff`.
