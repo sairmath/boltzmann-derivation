@@ -7,18 +7,19 @@ audit trail.
 
 ## Current operational frontier (2026-09-14)
 
-C362 is the current verified production milestone, based on verified C361
-`9a54c40`. Original C/O retained state updates and actual raw finite
-compositions commute with deletion. The existing fixed-compatible state
-kernel, every valid scheduled prefix and the full schedule forget exactly
-to raw composition when written top edges are integrated; fullness suffices.
-Literal atom-list bridges preserve inherited positive source-index order.
+C363 is the current verified production milestone, based on verified C362
+`07e41f1`. Actual retained updates preserve the original head time and
+ordered upper phases. Finite raw kernels preserve that head a.e.; their
+joint head/target pushforward is original-head Dirac times the actual
+target fiber, retaining total mass. Exact radial-time and surface dilation
+and positive-radius time inversion are proved in production.
 
-Next prove retained-update invariance of the removed head boundary, then
-connect head-dependent time restrictions and actual global associated
-integration. Singular-kernel factorization, strict/closed endpoint control
-and physical indicator recursion remain open, as do (7.13)/(7.15),
-Proposition 7.5 and Theorem 1. Five modules and 28 names are frozen in C362.
+Next assemble incoming-position/radius disintegration from those actual
+measure identities and apply explicit scaling to reach each positive
+radius. Global Definition-7.3 Delta/(7.6) construction, seed independence,
+chronological restrictions, singular endpoint control and physical-indicator
+recursion remain open, as do Proposition 7.5 and Theorem 1. Six modules
+and 27 public names are frozen in C363 below.
 Keep external cutting work independent and preserve the unrelated
 `docs/PARALLEL_WORK_SPLIT.md` edit unstaged. No push.
 
@@ -14367,6 +14368,103 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 363: head-boundary and radial-measure handoff (2026-09-14)
+
+Base: verified C362 commit `07e41f1d1c57d9450893aa654b3400a42eeca147`.
+Locked source: arXiv:2408.07818v3, Definition 7.3, equations (7.3)--(7.6),
+and Proposition 7.5, especially the fixed-head induction before (7.14)
+and the radial/time calculation in (7.15), printed pages 64--67.
+The complete context was reread and printed page 66 visually inspected.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C715 is now `Definition75HeadBoundaryInvariance`; the prior uncompiled
+draft is resolved. Use `headBoundary` and its actual original-source
+update invariance. C717 is `Definition75HeadBoundaryKernel`; use
+`retainedRawKernelComposition_ae_headBoundary` and
+`retainedRawKernelComposition_map_headBoundary`. The latter retains the
+composition's actual total mass. Do not re-prove the C/O lift or assume
+that these generally unnormalized kernels are probabilities.
+
+C719 is `Definition75JointRetainedKernel`. Its
+`retainedRawKernelComposition_map_jointHeadTail` and joint-observable
+integral prove the concrete fixed-head/target-fiber factorization. Actual
+target s-finiteness is constructed. The inherited-schedule result uses
+literal `List.ofFn`; target replacement bottom phases remain dependent on
+the fixed head, so this is not an independent-coordinate volume identity.
+
+C716 is `Definition73RadialTimeDilation`; use
+`definition73RadialTimeMeasure_dilation`. Its time pushforward has coefficient
+one. C718 is `Definition73RadialContactDilation`; use
+`definition73RadialContactMeasure_dilate`, with exactly
+`ENNReal.ofReal (a ^ (d - 1))`. Both allow all real radii and dimensions
+under positive dilation; physical hard spheres still require positive radius.
+
+C720 is `Definition73RadialTimeRadiusInversion`; use
+`lintegral_definition73RadialTimeMeasure_radius_inversion`, not a new
+assumed inversion package. It integrates ordinary positive-radius volume
+outside the actual radial-time fibers and recovers ordinary incoming time.
+The actual radial-time kernel supplies joint measurability. There is no
+extra time volume in the inner integral and no surface factor in this law.
+
+Next analytic construction: combine radius inversion with incoming-position
+Tonelli and the volume-preserving translation x -> x + t*u, then apply the
+existing unnormalized contact-sphere coarea. This yields the aggregate
+spatial identity. To reach each fixed positive epsilon, apply it to a
+radius-rescaled test supported in a bounded positive interval and cancel
+the common finite positive scalar; do not appeal to an a.e.-radius result.
+The previously identified dilation lemmas are now proved, not queued work.
+
+Head-boundary preservation and the joint product are identities of actual
+raw final-state fibers. They do not impose chronological/layer time windows,
+execute the removed head transition, prove independence from unprocessed
+initial phase/time seeds, or construct the global Definition-7.3 Delta
+product and (7.6) operator. The target all-edge state still contains the
+replacement bottom phases determined by the head; the joint map is not an
+independent phase-coordinate chart. Existing Definition-3.23 associated
+integrals cannot stand in for the unconstructed Definition-7.3 object.
+
+The radial identities are exact local analytic dependencies. Radius-integrated
+inversion is not fixed-radius incoming-position disintegration. Next combine
+it with incoming-position Tonelli, translation invariance and the existing
+polar/coarea identity; recover each positive radius only through explicit
+dilation of the test function and cancellation of one proved finite positive
+scalar on a bounded radius interval, never from an a.e.-radius assertion.
+Global assembly, seed independence, singular endpoint/exceptional-set control
+and physical-indicator recursion remain substantive obligations. No complete
+(7.13)--(7.16), Proposition 7.5, Proposition 7.2 or Theorem 1 is claimed.
+
+Preserve Claude's reserved cutting worktree, Fable ownership and the exact
+unrelated 41-line work-split insertion unstaged. Root alone owns shared
+production, registries, gates and Git. Local checkpoint only; no push,
+usage reset, permission expansion or duplicate automation.
+
+C363 verification receipt: all six production modules and the generated
+umbrella passed explicit trust-zero compilation with warnings as errors
+and automatic implicits disabled; all seven strict logs are empty. The staged
+ten-gate preflight passed with 10,229 build jobs, 1,573 production modules,
+1,574 trust-scanned Lean files and 3,224 internal import edges. The public
+axiom audit passed for 12,478 declarations, using only `Classical.choice`,
+`Quot.sound` and `propext`; the blueprint check passed for 14,631 names.
+English checks passed for nineteen documents and documentation-link checks
+for 380 files with eleven local links. The absent Examples target was
+explicitly skipped. Independent initial exact-index QA passed all thirteen
+intended paths, the 27-name census, source hashes, promotion diffs and scope.
+
+The 652-line, 57,815-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`6a3d4777174e879a50821dbdbcb23932c546c5a6d10024916f7f55c51e70863d`.
+After saving this receipt, rerun every gate on the final staged index
+before committing. The six production source hashes remain unchanged.
+
+Ignored next-cycle drafts C721 (`ScratchC721Definition73RadialContactKernel.lean`)
+and C722 (`ScratchC722Definition73IncomingSpatialCoarea.lean`) prepare,
+respectively, the actual radial-contact kernel's joint measurability and
+s-finiteness, and incoming-position translation plus radial coarea. Neither
+has been compiled or promoted; both are excluded from this freeze and all
+completed-result counts. Strictly compile and independently review them
+before reuse. They do not themselves establish fixed-radius disintegration.
 
 ## CYCLE 362: finite retained and fixed-state kernel handoff (2026-09-14)
 
