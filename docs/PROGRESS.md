@@ -37122,6 +37122,111 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 363: invariant head fibers and exact radial measure identities (2026-09-14)
+
+Base: verified C362 commit `07e41f1d1c57d9450893aa654b3400a42eeca147`.
+Locked source: arXiv:2408.07818v3, Definition 7.3, equations (7.3)--(7.6),
+and Proposition 7.5, especially the fixed-head induction before (7.14)
+and the radial/time calculation in (7.15), printed pages 64--67.
+The complete context was reread and printed page 66 visually inspected.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition75HeadBoundaryInvariance` proves bottom-end phases are never
+written by an atom's top-edge update. Actual target replacement bottom ends
+and the retained-update commuting square then preserve both original head
+upper phases. The original retained-atom subtype excludes the removed time.
+The named head tuple reads exactly that original time and ordered phase pair.
+
+`Definition75HeadBoundaryKernel` lifts those pointwise facts to the actual
+raw atom kernel and its finite forward composition. The generic induction
+preserves a measurable boundary through arbitrary ordered lists, including
+repeated entries and the empty list. The head marginal is actual total mass
+times Dirac, with no Markov assumption; boundary observables have the same
+mass-retaining integral law.
+
+`Definition75JointRetainedKernel` combines actual head preservation with
+C362's exact retained-state map. The joint final-state pushforward equals
+Dirac at the original head times the actual target raw fiber. Target
+s-finiteness is derived from actual atom kernels and finite composition.
+A measurable joint-observable integral and inherited-schedule specialization
+keep literal atom order, presentation pullbacks and the same initial state.
+
+`Definition73RadialTimeDilation` proves that positive scaling of incoming
+relative position and radius, with velocity unchanged, pushes the actual
+radial-time fiber forward by the same time scaling. Separation, incoming
+times, contact existence and radial flux are related explicitly. The singular
+time fiber has no extra scalar. All dimensions, velocities and real radii
+are retained, including the existing no-strict-contact zero branch.
+
+`Definition73RadialContactDilation` independently proves the surface
+coefficient is exactly a^(d-1), with the existing unnormalized sphere area
+appearing once. Its measurable integral consequence adds no finiteness or
+probability premise and does not replace radius by an absolute value.
+
+`Definition73RadialTimeRadiusInversion` proves measurability of the actual
+fiber integral and its exact positive-radius inversion. The integral is
+supported on the actual incoming-radius image, whose radii are positive.
+The proved time Jacobian contributes the flux and the actual Dirac fiber
+its reciprocal; positivity and finiteness justify cancellation even for
+infinite nonnegative observables. The result is unweighted ordinary time
+volume on the strict incoming branch, not a fixed-radius extraction.
+
+Six modules total 849 lines / 42,217 bytes and 27 explicit public names
+(6 + 6 + 8 + 2 + 3 + 2). The private separation helper is excluded.
+Every prototype passed strict compilation and independent semantic review;
+production and exact-index gate evidence is recorded below.
+
+Head-boundary preservation and the joint product are identities of actual
+raw final-state fibers. They do not impose chronological/layer time windows,
+execute the removed head transition, prove independence from unprocessed
+initial phase/time seeds, or construct the global Definition-7.3 Delta
+product and (7.6) operator. The target all-edge state still contains the
+replacement bottom phases determined by the head; the joint map is not an
+independent phase-coordinate chart. Existing Definition-3.23 associated
+integrals cannot stand in for the unconstructed Definition-7.3 object.
+
+The radial identities are exact local analytic dependencies. Radius-integrated
+inversion is not fixed-radius incoming-position disintegration. Next combine
+it with incoming-position Tonelli, translation invariance and the existing
+polar/coarea identity; recover each positive radius only through explicit
+dilation of the test function and cancellation of one proved finite positive
+scalar on a bounded radius interval, never from an a.e.-radius assertion.
+Global assembly, seed independence, singular endpoint/exceptional-set control
+and physical-indicator recursion remain substantive obligations. No complete
+(7.13)--(7.16), Proposition 7.5, Proposition 7.2 or Theorem 1 is claimed.
+
+Preserve Claude's reserved cutting worktree, Fable ownership and the exact
+unrelated 41-line work-split insertion unstaged. Root alone owns shared
+production, registries, gates and Git. Local checkpoint only; no push,
+usage reset, permission expansion or duplicate automation.
+
+C363 verification receipt: all six production modules and the generated
+umbrella passed explicit trust-zero compilation with warnings as errors
+and automatic implicits disabled; all seven strict logs are empty. The staged
+ten-gate preflight passed with 10,229 build jobs, 1,573 production modules,
+1,574 trust-scanned Lean files and 3,224 internal import edges. The public
+axiom audit passed for 12,478 declarations, using only `Classical.choice`,
+`Quot.sound` and `propext`; the blueprint check passed for 14,631 names.
+English checks passed for nineteen documents and documentation-link checks
+for 380 files with eleven local links. The absent Examples target was
+explicitly skipped. Independent initial exact-index QA passed all thirteen
+intended paths, the 27-name census, source hashes, promotion diffs and scope.
+
+The 652-line, 57,815-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`6a3d4777174e879a50821dbdbcb23932c546c5a6d10024916f7f55c51e70863d`.
+After saving this receipt, rerun every gate on the final staged index
+before committing. The six production source hashes remain unchanged.
+
+Ignored next-cycle drafts C721 (`ScratchC721Definition73RadialContactKernel.lean`)
+and C722 (`ScratchC722Definition73IncomingSpatialCoarea.lean`) prepare,
+respectively, the actual radial-contact kernel's joint measurability and
+s-finiteness, and incoming-position translation plus radial coarea. Neither
+has been compiled or promoted; both are excluded from this freeze and all
+completed-result counts. Strictly compile and independently review them
+before reuse. They do not themselves establish fixed-radius disintegration.
+
 ## CYCLE 362: actual finite retained and fixed-to-raw state kernels (2026-09-14)
 
 Base: verified C361 commit `9a54c400637c8e14ffd75bb46c2812103defbfee`.
