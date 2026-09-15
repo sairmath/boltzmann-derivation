@@ -1,5 +1,29 @@
 # Statement review and freeze ledger
 
+## 2026-09-15: actual Euclidean real-time measure theorem
+
+The [source record](ALEXANDER_BFK_FORMALIZATION.md) freezes the exact
+measure-theoretic conclusion of `alexanderBFK_euclidean_realTimeFlow_exists`:
+finite labeled equal spheres in Euclidean space, `2 <= d`, positive
+diameter, a real-time group of actual phase maps, completed nonoverlap
+Lebesgue-volume preservation, and AE unique literal original trajectories
+with nonsimultaneity and one whole-real-line BFK bound as conclusions.
+Completed source and target measurable-space instances are explicit; a
+type alias alone is not used to infer the wrong Borel structure.
+
+The invariant carrier is the exact original forward-existence domain
+intersected with all its actual integer-time images. Its conullness,
+forward invariance and positive-time bijections are proved. Collision
+states retain incoming values. The total map is stationary outside this
+carrier, and its complement is never physically certified.
+
+Full Alexander II.B.1--2 is not frozen as complete: finite-window openness
+and density, the residual global domain, and collision-quotient manifold
+and flow topology remain separate source obligations even in the wall-free
+Euclidean version. The original bounded reflecting-domain theorem is not
+literally specialized by dropping its boundedness assumption. Wall and
+corner laws, infinite systems and non-equal masses/radii are not claimed.
+
 ## 2026-09-15: external original-trajectory and real-time BFK scope
 
 The [standalone source record](ALEXANDER_BFK_FORMALIZATION.md) supersedes
