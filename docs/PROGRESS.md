@@ -37122,6 +37122,108 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 367: exact dynamic restrictions and conditional time bridges (2026-09-14)
+
+Base: verified C366 commit `68e55d530cde994b85389d44621c04aad9c08360`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Proposition 7.5,
+printed pages 64--67, especially (7.5), (7.12)--(7.14). Those complete pages
+were reread during this continuous run; page 66 was rendered and visually
+inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+The operational fixed-state construction has closed local time windows.
+Its prefix update iff law proves that final-prefix membership is exactly
+previous-prefix membership together with the next local output window.
+This permits an actual singular-kernel composition/restriction theorem.
+It does not replace the paper's strict time domain by closed inequalities.
+
+`Definition75DynamicScheduledRestriction` proves every actual dynamic
+fixed-state prefix equals its unwindowed compatible prefix restricted to
+the literal prefix domain. The local compatible update map and its exact
+membership iff discharge the step restriction, and finite prefix induction
+discharges the composition. The full fiber specializes to the final closed
+schedule-time preimage, including an empty schedule.
+
+`Definition75ConditionalKernelTimeRestriction` transports every measurable
+set of complete atom-time tuples between actual raw-bottom and conditional
+fibers. The inverse gluing law uses the already proved actual bottom support.
+Its strict layered chronological specialization changes no inequalities.
+
+`Definition75DynamicBoundaryKernelBridge` proves actual dynamic fixed-state
+seed independence under every-atom integrated-top conditions, with a Full
+corollary. Its actual forgetful pushforward is the closed-time-restricted
+raw bottom kernel; projecting to nonbottom phases and all atom times gives
+the conditional kernel with exactly the same restriction.
+
+`Definition75StrictDynamicRestriction` proves strict layered chronological
+times satisfy the closed schedule constraints. Restricting BOTH dynamic
+and unwindowed compatible fibers to the exact strict domain therefore gives
+equal measures, without claiming closed and strict measures agree.
+
+The four production modules contain 595 lines / 31,301 bytes and eleven
+public theorems (2 + 3 + 4 + 2). The only private helpers are C737's two
+local restriction/composition lemmas and C738's time reader. Every prototype
+passed strict default-resource compilation and independent semantic review.
+C739 required explicit calc witnesses for definitionally equal preimage/map
+expressions; C740 required opening the existing RawIncidence namespace.
+No statement, hypothesis or resource limit was changed.
+
+The fixed-state results retain the same literal schedule, presentations,
+layers, positive tau, real tMin/epsilon and supplied fixed block zFixed.
+The raw/conditional results retain their literal bottom and time parameters.
+Closed schedule windows are exactly the existing measurable prefix domains.
+The strict layered chronological domain is only imposed by an additional
+restriction on BOTH measures; endpoint or simultaneous-time mass may be
+removed. No ambient Lebesgue null-set argument is applied to singular fibers.
+
+The conditional carrier contains every nonbottom phase and every real atom
+time; bottom ends, including empty ends, remain parameters. Coordinate
+pushforward/reconstruction preserves the restricted measure and its actual
+mass, not the mass before restriction. No Markov or unit-mass hypothesis is
+introduced. General fixed-state compatibility remains in C737/C740; C739
+uses the proved integrated-top bridge and its Full specialization explicitly.
+
+These close the actual dynamic-window versus final-time-restriction bridge,
+not global Delta/(7.6), schedule/presentation independence, singular exceptional
+sets, physical-indicator recursion, or a numbered Proposition 7.5 result.
+Proposition 7.2 and Theorem 1 remain unclaimed. The next exact route is the
+head-dependent target bottom datum, inherited-schedule conditional suffix,
+and original head/retained presentation-list alignment, before assembling
+the head transition and target lower bound equal to the head time.
+
+C741--C746 are separate ignored continuations, excluded from this production
+freeze, public census and verification claim. C741--C744 prototypes passed
+strict compilation; C745's cast repair and C746's full head assembly are
+not yet verified. Preserve Claude's
+reserved cutting worktree, Fable's work and the unrelated 41-line work-split
+insertion unstaged. The external Section-11 worker advanced independently;
+no external branch was merged or modified. Root owns all production writes,
+compilers, registries, verification and Git. Local checkpoint only; no push,
+usage reset or new automation.
+
+C367 verification receipt: all four production modules and the generated
+umbrella passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all five strict logs are empty. The staged ten-gate
+preflight passed: 10,249 build jobs, 1,593 modules, 1,594 trust-scanned Lean
+files and 3,261 internal import edges. The public audit passed for 12,555
+declarations with only Classical.choice, Quot.sound and propext; blueprint
+checks passed for 14,708 names. English checks passed for nineteen documents
+and links for 380 files with eleven local links. The absent Examples target
+was explicitly skipped, not claimed compiled.
+
+Independent saved-blob QA passed all eleven intended paths, eleven exact
+registrations, four frozen source hashes, three private exclusions and
+byte-identical promotions. Its two documentation precision suggestions
+were applied here: distinguish fixed-state zFixed from conditional bottom
+parameters, and update the excluded continuation range/status.
+
+The 650-line, 57,680-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`dea567cf4828311bb0449151ece3986056733eeaee45655972b83973fe70dce4`.
+After this receipt, repeat all gates and independent review on the stable
+final staged index before the local checkpoint. All four frozen source
+hashes remain unchanged. No external work or unrelated edit is staged.
+
 ## CYCLE 366: actual seed independence and exact conditional kernel carrier (2026-09-14)
 
 Base: verified C365 commit `ff30c14423ab1c8227d9b8bfc69be8e7056daf57`.
