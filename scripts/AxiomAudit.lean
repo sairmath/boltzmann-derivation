@@ -13006,6 +13006,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.LayerData.toyMiddle_exceptional_card_le_connectedCrossings_of_paths
 #print axioms Boltzmann.Molecule.LayerData.toyUpper_componentNumber_le_crossingCount_of_paths
 #print axioms Boltzmann.Molecule.LabeledMolecule.toy_proposition1124_of_exactF_with_upper_incidence
+#print axioms Boltzmann.Molecule.LabeledMolecule.toy_proposition1124_temporal_component_bounds_of_exactF
+#print axioms Boltzmann.Molecule.LabeledMolecule.toy_proposition1124_temporal_of_exactF_with_upper_incidence
 #print axioms Boltzmann.Molecule.MoleculeData.toy_interval_root_path
 #print axioms Boltzmann.Molecule.MoleculeData.toyUpper_root_path
 #print axioms Boltzmann.Molecule.MoleculeData.toyUpper_componentNumber_le_crossingCount
@@ -13192,6 +13194,11 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.ToyTwoLayerStructure.preconnected
 #print axioms Boltzmann.Molecule.RawIncidence.ToyModelI.cross_nonempty
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelI_exists_complete_run
+#print axioms Boltzmann.Molecule.RawIncidence.toyModelIIOutputs_four_count
+#print axioms Boltzmann.Molecule.RawIncidence.toyModelIIOutputs_thirtyThree_count
+#print axioms Boltzmann.Molecule.RawIncidence.toyModelIIOutputs_atom_count_split
+#print axioms Boltzmann.Molecule.RawIncidence.toyModelIIOutputs_each_atom_once
+#print axioms Boltzmann.Molecule.RawIncidence.toy_proposition1119_all
 #print axioms Boltzmann.Molecule.RawIncidence.toyFreePiece_down_all
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelII_lower_down_all
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelII_lower_output_atom_count
@@ -13438,7 +13445,13 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toyThreeComp_cleanup_step_spec
 #print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.cleanup_spec
 #print axioms Boltzmann.Molecule.RawIncidence.toyThreeComp_cleanup_remaining_eq
+#print axioms Boltzmann.Molecule.RawIncidence.toyThreeComp_core_trace_of_runs
+#print axioms Boltzmann.Molecule.RawIncidence.toyThreeComp_core_gain_of_runs
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.complete_spec
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.upper_partition_spec
 #print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.one_component_spec
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.cleanup_ones_spec
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.first_round_spec
 #print axioms Boltzmann.Molecule.RawIncidence.toyThreeComp_sweep_step_spec
 #print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.sweep_spec
 #print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.sweep_elementary
@@ -13464,6 +13477,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toy_component_positive_after_remove_component
 #print axioms Boltzmann.Molecule.RawIncidence.toy_retained_atoms_eq_of_no_one
 #print axioms Boltzmann.Molecule.RawIncidence.toyThreeComp_cleanup_ones_exists
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.split_initial_cleanup
 #print axioms Boltzmann.Molecule.RawIncidence.ToyUpRun.threeComp_charge_bounds
 #print axioms Boltzmann.Molecule.RawIncidence.ToyUpRun.toy_equation1112
 #print axioms Boltzmann.Molecule.RawIncidence.toyUpStep_cut_subset_focus_of_three_or_four
