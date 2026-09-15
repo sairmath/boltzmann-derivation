@@ -273,7 +273,7 @@ review artifacts, not production Lean declarations.
 All 249 production sources, with 1,742 explicit public declarations, have
 successful trust-zero, warnings-as-errors, autoImplicit-false compilation
 records. The strict manifest SHA256 is
-`acd7007cdc5defd4b8e07e2cd0fbb2e7f6e9c33a65074bcad526ded78862b84c`. The current strict manifest retains
+`4c54db7e2b76456d083b9a25f8041a2d5b8d5381a419186ea917408503275c6b`. The current strict manifest retains
 unchanged verified source/log pairs and adds the new strict executions.
 Final full verification is pending at this source-integration snapshot;
 its exact result and SHA256 will be recorded in the following status-only
@@ -3038,7 +3038,7 @@ Boltzmann.Molecule.toy_rank_offset_contact_iff
 
 ### ToyScheduledGaussianInput.lean
 
-[Source](../Boltzmann/Molecule/Cutting/ToyScheduledGaussianInput.lean) | SHA256: `f45d993bf490faa77fabb4e87da2ca4c3fd9b86d70a74028148f3c5fffe7eaef`
+[Source](../Boltzmann/Molecule/Cutting/ToyScheduledGaussianInput.lean) | SHA256: `bebce4a80005cf40c4ae9c5061587232d2356707ee5a09d40e1369a9bdea88e2`
 
 ```text
 Boltzmann.Molecule.toyScheduledGaussianDensity
