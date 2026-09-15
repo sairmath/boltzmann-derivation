@@ -1370,6 +1370,7 @@ import Boltzmann.Molecule.Cutting.ToyLayerIncidence
 import Boltzmann.Molecule.Cutting.ToyLayerIntegerScales
 import Boltzmann.Molecule.Cutting.ToyLayerPaths
 import Boltzmann.Molecule.Cutting.ToyLayerProposition
+import Boltzmann.Molecule.Cutting.ToyLayerPropositionTemporal
 import Boltzmann.Molecule.Cutting.ToyLayerRoots
 import Boltzmann.Molecule.Cutting.ToyLayerRouteObstruction
 import Boltzmann.Molecule.Cutting.ToyLayerSelection
@@ -1391,6 +1392,7 @@ import Boltzmann.Molecule.Cutting.ToyMainLower
 import Boltzmann.Molecule.Cutting.ToyMainMono
 import Boltzmann.Molecule.Cutting.ToyMainPotential
 import Boltzmann.Molecule.Cutting.ToyMainTermination
+import Boltzmann.Molecule.Cutting.ToyModelIIAll
 import Boltzmann.Molecule.Cutting.ToyModelIIAllDown
 import Boltzmann.Molecule.Cutting.ToyModelIIComplete
 import Boltzmann.Molecule.Cutting.ToyModelIILower
@@ -1419,10 +1421,15 @@ import Boltzmann.Molecule.Cutting.ToySelectedState
 import Boltzmann.Molecule.Cutting.ToyThreeClosure
 import Boltzmann.Molecule.Cutting.ToyThreeCompAggregate
 import Boltzmann.Molecule.Cutting.ToyThreeCompAllCleanup
+import Boltzmann.Molecule.Cutting.ToyThreeCompAllCore
+import Boltzmann.Molecule.Cutting.ToyThreeCompAllIteration
 import Boltzmann.Molecule.Cutting.ToyThreeCompAllOne
+import Boltzmann.Molecule.Cutting.ToyThreeCompAllOnes
+import Boltzmann.Molecule.Cutting.ToyThreeCompAllRound
 import Boltzmann.Molecule.Cutting.ToyThreeCompAllSweep
 import Boltzmann.Molecule.Cutting.ToyThreeCompCharge
 import Boltzmann.Molecule.Cutting.ToyThreeCompCleanup
+import Boltzmann.Molecule.Cutting.ToyThreeCompCleanupSplit
 import Boltzmann.Molecule.Cutting.ToyThreeCompEquation
 import Boltzmann.Molecule.Cutting.ToyThreeCompGain
 import Boltzmann.Molecule.Cutting.ToyThreeCompIteration
