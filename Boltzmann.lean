@@ -316,6 +316,8 @@ import Boltzmann.HardSphere.AlexanderActiveContactEnumeration
 import Boltzmann.HardSphere.AlexanderBFKEuclideanFlow
 import Boltzmann.HardSphere.AlexanderBFKExternalEuclidean
 import Boltzmann.HardSphere.AlexanderBackwardCollision
+import Boltzmann.HardSphere.AlexanderBackwardWord
+import Boltzmann.HardSphere.AlexanderBackwardWordExistence
 import Boltzmann.HardSphere.AlexanderBlockDeterminant
 import Boltzmann.HardSphere.AlexanderCollisionQuotientClosedMap
 import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
@@ -327,6 +329,7 @@ import Boltzmann.HardSphere.AlexanderEnabledExtension
 import Boltzmann.HardSphere.AlexanderEnabledFirstEvent
 import Boltzmann.HardSphere.AlexanderExceptionalMeagreness
 import Boltzmann.HardSphere.AlexanderExceptionalSet
+import Boltzmann.HardSphere.AlexanderExtendedFiniteFibers
 import Boltzmann.HardSphere.AlexanderExtendedLocalFiniteness
 import Boltzmann.HardSphere.AlexanderExtendedSemigroup
 import Boltzmann.HardSphere.AlexanderExtendedSeparation
@@ -395,7 +398,9 @@ import Boltzmann.HardSphere.AlexanderMatchingSmoothAtlas
 import Boltzmann.HardSphere.AlexanderMatchingStableSectors
 import Boltzmann.HardSphere.AlexanderMatchingTopologicalCharts
 import Boltzmann.HardSphere.AlexanderModifiedCollisionCrossing
+import Boltzmann.HardSphere.AlexanderModifiedFiniteFibers
 import Boltzmann.HardSphere.AlexanderModifiedLocalUniqueness
+import Boltzmann.HardSphere.AlexanderModifiedNullImages
 import Boltzmann.HardSphere.AlexanderModifiedUniqueness
 import Boltzmann.HardSphere.AlexanderNonoverlapSupport
 import Boltzmann.HardSphere.AlexanderOneCollision
@@ -500,11 +505,13 @@ import Boltzmann.HardSphere.AlexanderRegularRealization
 import Boltzmann.HardSphere.AlexanderRegularTransfer
 import Boltzmann.HardSphere.AlexanderSaltationDeterminant
 import Boltzmann.HardSphere.AlexanderSeparationContinuation
+import Boltzmann.HardSphere.AlexanderSignedTransfer
 import Boltzmann.HardSphere.AlexanderSmoothPartialTransition
 import Boltzmann.HardSphere.AlexanderTwoSidedRegularSet
 import Boltzmann.HardSphere.AlexanderVelocityReversalMeasure
 import Boltzmann.HardSphere.AlexanderWellDefinedness
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
+import Boltzmann.HardSphere.BFKBoundaryStrictnessCounterexample
 import Boltzmann.HardSphere.BFKCollisionBlocks
 import Boltzmann.HardSphere.BFKCollisionBound
 import Boltzmann.HardSphere.BFKCollisionInduction

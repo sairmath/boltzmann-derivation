@@ -1,5 +1,28 @@
 # Statement review and freeze ledger
 
+## 2026-09-15: full supplied-TeX completion criterion
+
+The [full coverage ledger](ALEXANDER_BFK_TEX_COVERAGE.md) supersedes the
+earlier narrower closure criterion. Every Alexander part (1)-(5), including
+actual E/truncated signed operators and cluster bounds, must be audited and
+closed. BFK source defects, including strict length comparison at a
+boundary comparison point, require explicit counterexamples and precise
+corrected sufficient lemmas, not silent extra hypotheses or a claim that
+a false printed statement was proved. The full task remains OPEN.
+
+The resumed actual-fiber checkpoint keeps the incoming observation
+convention, exact collision times, canonical unordered pairs, both normal
+orientations and actual free-flight gaps. The BFK bound produces a finite
+decoder image containing every physical initial phase; no final inverse
+certificate or summability premise is accepted. Signed E composition uses
+the genuine intermediate-state equivalence of fibers of the SAME raw
+invariant flow. The history-dependent modified extension has finite fibers
+but no claimed semigroup. Its null-image theorem justifies input-AE
+congruence, not unproved measurable selection or integral preservation.
+All nine actual-path strict checks, seven individual real builds and the
+unchanged ten-check full gate pass. Exact source hashes, 37 new public
+declarations and immutable evidence are in the source/handoff record.
+
 ## 2026-09-15: verified finite Euclidean external closure contracts
 
 After verified and pushed `af052f3`, the next root continuation keeps the
