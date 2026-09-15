@@ -12456,6 +12456,14 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.exists_admissible_freeFlight_with_persistent_overlap
 
 -- Section 11 toy cutting algorithms: explicit public declarations.
+#print axioms Boltzmann.Molecule.toyAffineCrossingTime
+#print axioms Boltzmann.Molecule.toyAffineCrossingTimes
+#print axioms Boltzmann.Molecule.toy_affine_eq_iff
+#print axioms Boltzmann.Molecule.toyAffineCrossingTime_eq_iff
+#print axioms Boltzmann.Molecule.toyAffineCrossingTime_existsUnique
+#print axioms Boltzmann.Molecule.mem_toyAffineCrossingTimes_iff
+#print axioms Boltzmann.Molecule.toyAffine_coordinates_injective_of_not_mem
+#print axioms Boltzmann.Molecule.toyAffineCrossingTime_quadratic_shift
 #print axioms Boltzmann.Molecule.RawIncidence.toyCrossBonds
 #print axioms Boltzmann.Molecule.RawIncidence.mem_toyCrossBonds
 #print axioms Boltzmann.Molecule.RawIncidence.toyCrossAt
@@ -13747,6 +13755,14 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toyMain_modelIPlus_exists_complete_run
 #print axioms Boltzmann.Molecule.RawIncidence.ToyModelIPlus.cross_nonempty
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelIPlus_exists_complete_run
+#print axioms Boltzmann.Molecule.toy_polygon_trig_crossing_identity
+#print axioms Boltzmann.Molecule.toy_polygon_ghost_crossing
+#print axioms Boltzmann.Molecule.toy_polygon_ghost_crossing_iff
+#print axioms Boltzmann.Molecule.toy_polygon_mean_cos_ne_zero
+#print axioms Boltzmann.Molecule.toy_polygon_crossingTime_eq
+#print axioms Boltzmann.Molecule.toy_polygon_crossing_iff
+#print axioms Boltzmann.Molecule.toy_polygon_sine_injective
+#print axioms Boltzmann.Molecule.toy_polygon_velocity_injective
 #print axioms Boltzmann.Molecule.RawIncidence.ToyNearProper
 #print axioms Boltzmann.Molecule.RawIncidence.ToyNearProper.degree_three_or_four
 #print axioms Boltzmann.Molecule.RawIncidence.ToyNearProper.pair_has_changed
@@ -13874,6 +13890,27 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toy_selected_portForm
 #print axioms Boltzmann.Molecule.RawIncidence.toy_selected_noTop
 #print axioms Boltzmann.Molecule.RawIncidence.toy_selected_noBottom
+#print axioms Boltzmann.Molecule.toySortedRodTrajectory_precollisional_of_contact
+#print axioms Boltzmann.Molecule.toySortedRodTrajectory_no_contact_outside_crossings
+#print axioms Boltzmann.Molecule.toy_sorted_coordinates_le
+#print axioms Boltzmann.Molecule.toy_sorted_coordinates_abs_sub_le
+#print axioms Boltzmann.Molecule.toy_sorted_coordinates_continuous
+#print axioms Boltzmann.Molecule.toyGhostLabelPermutation_eq_of_preconnected
+#print axioms Boltzmann.Molecule.toySortedRodTrajectory_freeFlightOn
+#print axioms Boltzmann.Molecule.toySortedRodTrajectory_piecewiseAffine
+#print axioms Boltzmann.Molecule.toyGhostKey
+#print axioms Boltzmann.Molecule.toyGhostLabelPermutation
+#print axioms Boltzmann.Molecule.toyGhostLabelPermutation_positions_monotone
+#print axioms Boltzmann.Molecule.toyGhostKey_injective_of_velocity_injective
+#print axioms Boltzmann.Molecule.toyGhostLabelPermutation_rank_lt_iff
+#print axioms Boltzmann.Molecule.toyGhostLabelPermutation_incoming_velocity
+#print axioms Boltzmann.Molecule.toyGhostKey_eventually_lt_left
+#print axioms Boltzmann.Molecule.toyGhostLabelPermutation_eventually_eq_left
+#print axioms Boltzmann.Molecule.toySortedRodTrajectory_velocity_leftContinuous
+#print axioms Boltzmann.Molecule.toySortedRodTrajectory
+#print axioms Boltzmann.Molecule.toySortedRodTrajectory_nonoverlap
+#print axioms Boltzmann.Molecule.toySortedRodTrajectory_position_continuous
+#print axioms Boltzmann.Molecule.toySortedRodTrajectory_contact_iff
 #print axioms Boltzmann.Molecule.RawIncidence.toyThreeAdjacentComponents
 #print axioms Boltzmann.Molecule.RawIncidence.toyThreeClosure
 #print axioms Boltzmann.Molecule.RawIncidence.toyThreeAdjacentComponents_mem_of_meets
