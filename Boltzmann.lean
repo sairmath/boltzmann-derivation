@@ -1303,6 +1303,7 @@ import Boltzmann.Molecule.Cutting.Regular
 import Boltzmann.Molecule.Cutting.SegmentCount
 import Boltzmann.Molecule.Cutting.SegmentLinear
 import Boltzmann.Molecule.Cutting.SegmentOrder
+import Boltzmann.Molecule.Cutting.ToyAffineCrossing
 import Boltzmann.Molecule.Cutting.ToyBasic
 import Boltzmann.Molecule.Cutting.ToyBoundaryCount
 import Boltzmann.Molecule.Cutting.ToyChainCollisionLimits
@@ -1484,6 +1485,9 @@ import Boltzmann.Molecule.Cutting.ToyPlusLower
 import Boltzmann.Molecule.Cutting.ToyPlusMono
 import Boltzmann.Molecule.Cutting.ToyPlusPotential
 import Boltzmann.Molecule.Cutting.ToyPlusTermination
+import Boltzmann.Molecule.Cutting.ToyPolygonCrossing
+import Boltzmann.Molecule.Cutting.ToyPolygonTimes
+import Boltzmann.Molecule.Cutting.ToyPolygonVelocity
 import Boltzmann.Molecule.Cutting.ToyProper
 import Boltzmann.Molecule.Cutting.ToyRefinementCounts
 import Boltzmann.Molecule.Cutting.ToyRefinementDegree
@@ -1499,6 +1503,12 @@ import Boltzmann.Molecule.Cutting.ToyScheduledGaussianInput
 import Boltzmann.Molecule.Cutting.ToyScheduledGoodness
 import Boltzmann.Molecule.Cutting.ToyScheduledInput
 import Boltzmann.Molecule.Cutting.ToySelectedState
+import Boltzmann.Molecule.Cutting.ToySortedContact
+import Boltzmann.Molecule.Cutting.ToySortedContinuity
+import Boltzmann.Molecule.Cutting.ToySortedFreeFlight
+import Boltzmann.Molecule.Cutting.ToySortedGhost
+import Boltzmann.Molecule.Cutting.ToySortedLeftContinuity
+import Boltzmann.Molecule.Cutting.ToySortedRods
 import Boltzmann.Molecule.Cutting.ToyThreeClosure
 import Boltzmann.Molecule.Cutting.ToyThreeCompAggregate
 import Boltzmann.Molecule.Cutting.ToyThreeCompAllCleanup
