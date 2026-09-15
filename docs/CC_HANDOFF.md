@@ -14473,6 +14473,115 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 376: printed-residual and growing-integral handoff (2026-09-15)
+
+Base: verified C375 commit `51fd600d7a98a55c8d333ae2146e05b1811b449e`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 (7.3)--(7.6)
+and Proposition 7.5's local integrations (7.10)--(7.16), printed pages
+64--67. The complete relevant context was reread in the resumed run and
+independently audited. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition73PrintedVectorResidual` names the FOUR literal printed vector
+residuals in their original ordered phase-pair carrier. In particular the C
+position residual retains its time-dependent outgoing-velocity shear.
+Its exact zero set is the existing serial-output graph. Joint continuity
+and measurability, fixed-parameter injectivity and ordinary outgoing-volume
+preservation with scalar one are proved for both original kinds.
+
+`Definition73PrintedPhaseRadiusCoordinates` adjoins the actual separation
+radius to those residuals on the complete phase-pair/time carrier. On the
+actual strict incoming-time preimage, radius equality first recovers time;
+the literal vector residual then recovers the phases. The restriction is a
+derived measurable embedding. Its zero-vector, prescribed-radius fiber is
+exactly the local serial-output and contact conjunction, with no assumed
+inverse or contact-existence witness.
+
+`Definition73PrintedHistoryResidual` retains every actual bottom phase and
+applies those local coordinates using incoming phases decoded from the SAME
+shared-edge history. Its all-atom strict stratum is measurable. Strong
+induction on the actual schedule recovers all earlier full outputs, uses
+the existing causal-reader bridge to identify current incoming phases, and
+then applies local injectivity. Global injectivity is proved, not assumed;
+earlier-output equality is an induction consequence, not a premise.
+
+`Definition73GrowingRegularIntegral` reconstructs the actual original
+all-edge/time boundary from the independently iterated growing kernel.
+The actual regular joint integral is exactly bottom volume followed by
+that kernel and both inverse coordinate charts. Each successor is the
+literal radial-time then incoming-flux/vector integral at its actual causal
+input. Earlier phase outputs and stored times, including zero-fiber mass
+loss, remain unchanged.
+
+`Definition73PrintedHistoryEmbedding` derives the global strict restriction's
+measurable embedding using its actual injectivity and measurable subtype.
+Standard-Borel structure is derived from the actual finite Euclidean
+products, not supplied as a premise. Measurable subevents have measurable
+images. The strict zero-vector, prescribed-radius fiber is proved equivalent
+to the existing all-atom regular-contact conjunction on the decoded state.
+This pointwise equivalence does not assert that any such fiber is inhabited.
+
+Five modules contain 736 lines / 39,187 bytes and twenty-three public
+declarations: four definitions and nineteen theorems. Two helper theorems
+and one derived standard-Borel instance remain private. All five prototypes
+passed strict default-resource compilation and independent semantic/API
+review. Proof repairs isolate composition elaboration with abstract readers
+and separately inferred intermediate proofs, expose the actual scalar field,
+and derive finite-product Borel instances incrementally. No theorem statement
+was weakened, resource limit raised or linter disabled. Vector-residual and
+growing-integral promotions are byte-identical; the other three change imports
+only. The full strict production checks and saved-tree verification receipt
+are recorded below before the local checkpoint.
+
+All natural dimensions, real diameters and times, actual atom identities,
+C/O kinds, ordered ports, shared edges and literal bottom ends are preserved,
+including empty carriers. Path, presentation and schedule dependencies are
+kept exactly where needed. No Markov normalization, independent incoming
+copy, time-domain replacement or assumed global injectivity is introduced.
+
+The actual global residual Jacobian and comparison with an independently
+defined simultaneous residual-Dirac pullback remain unproved. The new
+injectivity/embedding and exact regular-contact fiber close necessary
+coordinate bridges only. The independent growing integral is not renamed
+as a proof of the global Delta formula. An incoming-position volume formula
+cannot be substituted under a prior singular prefix measure.
+
+Physical prescribed dynamics, its converse, grazing and endpoint/tie nullity,
+head deletion, arbitrary fixed-end E_* disintegration, the external epsilon
+prefactor and the printed (7.8) input-sign boundary remain separate.
+No Proposition 7.5, Proposition 7.2 or Theorem 1 is claimed closed.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion stays unstaged; external worker
+worktrees are untouched. The same ten-minute heartbeat remains active.
+No push, usage reset or external-worker merge is part of this checkpoint.
+
+
+C376 verification receipt: all five production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all six strict logs are empty. The stable-index
+preflight passed all ten gates: 10,298 build jobs; 1,642 modules;
+1,643 trust-scanned Lean files; 3,350 internal edges; 12,759 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+14,912 blueprint declarations; nineteen English documents; 381 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent immutable saved-blob QA passed the exact twelve paths, all
+twenty-three new names exactly once in both complete duplicate-free registries,
+five frozen hashes, three excluded private declarations, and every byte-exact
+or import-only prototype comparison. The actual composition and Borel-instance
+proof repairs retain all original statements and carriers. The unrelated
+work-split insertion remains the sole unstaged tracked change.
+
+The preflight log has 651 lines / 57,754 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`e40c47be952977e105e75f77cc7d6c25931d58b1f5f782f7613922237a5868fa`.
+After this receipt, rerun all gates and independent saved-blob QA on the
+stable final staged index before committing locally. C790--C797 derivative,
+Jacobian, change-of-variables and fixed-bottom/slice work remains ignored
+scratch outside this checkpoint's freeze and verification claim.
+
 ## CYCLE 375: growing-history assembly and conditional-event handoff (2026-09-15)
 
 Base: verified C374 commit `32e0bd7569f581b4c1a10582403c3e62f6779e02`.
