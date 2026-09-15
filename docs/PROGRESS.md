@@ -37122,6 +37122,74 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 361: joint induction variables and retained state-update kernels (2026-09-14)
+
+Base: verified C360 commit `a2c0cd3c212e000a7416f22f26c040bcc317caf9`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Proposition 7.5,
+proof part 3, printed pages 64--67, especially the decomposition before
+(7.14). The complete context and printed page 66 were reviewed in this run.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition75SmallestAtomTimePhaseBridge` combines the original-source C/O
+phase and time charts into exactly the blocks fixed before (7.14): head
+time plus the two actual upper phases, followed by actual target non-bottom
+phases and atom times. It proves the four literal readers, inverse
+reconstruction, exact product measures, full closed-domain correspondence
+and restricted-measure transport. Grouped Tonelli retains the target lower
+endpoint equal to the outer head time. Named measure APIs have explicit
+product-equality bridges; sigma-finiteness is proved, not assumed.
+
+`Definition75SmallestAtomRetainedKernelBridge` reconstructs each retained
+presentation on the original source through literal port preimages and
+kind-only retag laws. It proves original phase/time readers, retained atom
+kind, local regular-contact fiber equality, raw-kernel comap and the same
+closed-window restriction. The deleted atom is excluded throughout.
+
+`Definition75SmallestOAtomStateUpdateTransport` proves that actual phase
+writes commute through the injective upper-representative carrier and
+actual retained atom-time writes commute through the atom equivalence.
+Their product gives exact all-edge state-update commutation. Combining this
+pointwise law with C360's local fiber equality proves commutation of the
+raw regular-contact updated-state kernel via measurable pushforwards.
+
+Three modules total 866 lines / 45,962 bytes with 48 public declarations
+(22 + 20 + 6). The three private chart/measure helpers are excluded from
+both exact registries. All scratch sources passed strict compilation and
+independent semantic review; production and staged checks follow below.
+
+The joint integral is ordinary nonnegative Lebesgue integration on the
+closed companion domain. It is not a factorization of singular Delta
+distributions or a replacement of strict endpoints. Retained local-fiber
+transport now covers either original C/O kind. State-update transport and
+the raw updated-state kernel theorem remain smallest-O-input-specific.
+All kernels are the existing strict regular-contact kernels. No equality
+between the removed C and O kernels is asserted.
+
+Remaining: original-source C/O state-update transport, fixed-state and
+scheduled-kernel composition, global associated-distribution identification,
+physical event/indicator recursion, and singular endpoint control. No full
+(7.13)--(7.16), Proposition 7.5 or Theorem 1 is claimed. Preserve external
+cutting/Fable ownership and the unrelated unstaged
+`docs/PARALLEL_WORK_SPLIT.md` edit. Local checkpoint only; no push.
+
+C361 verification receipt: all three production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. Staged ten-gate verification passed: 10,218 build jobs, 1,562
+production modules, 1,563 trust-scanned Lean files, 3,202 internal edges,
+12,423 public axiom-audited declarations and 14,576 blueprint names.
+Only `propext`, `Classical.choice` and `Quot.sound` occur in the permitted
+axiom surface. English checks passed for nineteen documents and link checks
+for 380 files with eleven local links. The standard script skipped the
+absent Examples target. Independent staged QA passed all ten paths,
+exact 48-name registration, source hashes/counts and scope calibration.
+
+The 649-line, 57,610-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`f40e3d1afd62bc0cfd8d6501a8cb007ae3620df3903f3f7b2c6a7dd173a5a988`.
+After saving this receipt, rerun the same gates on the final staged index
+before committing. Production source hashes remain unchanged.
+
 ## CYCLE 360: retained local kernels and original-source phase transport (2026-09-14)
 
 Base: C359 commit `e12df2108fd6befa55ea9bef30585436df2cfd79`.

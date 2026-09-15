@@ -23221,6 +23221,83 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 361: joint-domain and state-kernel statement freeze (2026-09-14)
+
+Base: verified C360 commit `a2c0cd3c212e000a7416f22f26c040bcc317caf9`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Proposition 7.5,
+proof part 3, printed pages 64--67, especially the decomposition before
+(7.14). The complete context and printed page 66 were reviewed in this run.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All source paths below are relative to `Boltzmann/Molecule/`.
+
+| Source | Lines | Bytes | Public declarations | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `Definition75SmallestAtomTimePhaseBridge.lean` | 392 | 21961 | 22 | `9139f7c9761565544cf59018bdc266b6521f9e0726094dfa89bcad2b4bce020e` |
+| `Definition75SmallestAtomRetainedKernelBridge.lean` | 279 | 14175 | 20 | `b86604a678efa647d37c7cd3f7814411960b42d73c76d549f0d3b8390032389f` |
+| `Definition75SmallestOAtomStateUpdateTransport.lean` | 195 | 9826 | 6 | `3d3c74233b1cc0430a8e3cd15208c076ee82634f879ce1c2d1b21fdb4da617e0` |
+
+Exactly 48 explicit public names, no generated structure fields.
+Exclude private `phaseTimeRegroup`,
+`measurePreserving_phaseTimeRegroup`, and
+`integrationPhaseVolume_sigmaFinite`.
+
+The first two modules require the existing kind-neutral smallest-atom input:
+original well-formed/full source, child-before-parent schedule and literal
+zero index. They do not impose an O-kind condition on the original atom.
+The state-update module uses the smallest-O input; its first two phase
+update lemmas separately require only a certified O-deletion and an actual
+upper-representative edge. All other variables remain explicit: dimension,
+diameter, original phases/times, positive layer width and real lower bound.
+
+The source joint measure is literal non-bottom phase volume times real
+atom-time volume. The target is (real head time times two PhasePoint volumes)
+times actual target joint volume, with coefficient one. Both named measure
+definitions have explicit product-equality theorems. Closed time domains
+retain every endpoint and the tail lower time is the head. Change of
+variables uses a measurable equivalence; Tonelli additionally requires
+measurability of the nonnegative integrand.
+
+The original-source retained presentation uses exact port/atom preimages,
+not a cardinality identification. Source and target local fibers retain the
+same original retained C/O kind. State projection is measurable but is not
+claimed volume preserving. The raw updated-state kernel law combines
+actual raw-kernel s-finiteness, equal local fibers and pointwise update
+commutation; it does not add normalization or fixed-output restrictions.
+
+The joint integral is ordinary nonnegative Lebesgue integration on the
+closed companion domain. It is not a factorization of singular Delta
+distributions or a replacement of strict endpoints. Retained local-fiber
+transport now covers either original C/O kind. State-update transport and
+the raw updated-state kernel theorem remain smallest-O-input-specific.
+All kernels are the existing strict regular-contact kernels. No equality
+between the removed C and O kernels is asserted.
+
+Remaining: original-source C/O state-update transport, fixed-state and
+scheduled-kernel composition, global associated-distribution identification,
+physical event/indicator recursion, and singular endpoint control. No full
+(7.13)--(7.16), Proposition 7.5 or Theorem 1 is claimed. Preserve external
+cutting/Fable ownership and the unrelated unstaged
+`docs/PARALLEL_WORK_SPLIT.md` edit. Local checkpoint only; no push.
+
+C361 verification receipt: all three production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. Staged ten-gate verification passed: 10,218 build jobs, 1,562
+production modules, 1,563 trust-scanned Lean files, 3,202 internal edges,
+12,423 public axiom-audited declarations and 14,576 blueprint names.
+Only `propext`, `Classical.choice` and `Quot.sound` occur in the permitted
+axiom surface. English checks passed for nineteen documents and link checks
+for 380 files with eleven local links. The standard script skipped the
+absent Examples target. Independent staged QA passed all ten paths,
+exact 48-name registration, source hashes/counts and scope calibration.
+
+The 649-line, 57,610-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`f40e3d1afd62bc0cfd8d6501a8cb007ae3620df3903f3f7b2c6a7dd173a5a988`.
+After saving this receipt, rerun the same gates on the final staged index
+before committing. Production source hashes remain unchanged.
+
 ## CYCLE 360: retained-kernel and generic-phase statement freeze (2026-09-14)
 
 Base: C359 commit `e12df2108fd6befa55ea9bef30585436df2cfd79`.
