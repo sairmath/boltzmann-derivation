@@ -37122,6 +37122,107 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 372: actual contact constraints and regular joint support (2026-09-14)
+
+Base: verified C371 commit `e4dcacdaaeba615190adaf094336d1b34b6314b4`.
+Locked source: arXiv:2408.07818v3, Definitions 3.7--3.8 and
+Definition 7.3, Remark 7.4 and Proposition 7.5, printed pages 27--28
+and 64--67. Complete relevant context was reread in this continuous run;
+pages 27--28 and 66 were also rendered and visually inspected.
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`AssociatedReductionOverlapPair` derives distinct incoming physical
+particles at an actual O site from maximal-piece uniqueness, then obtains
+the ordered actual overlap witness from the literal unordered pair.
+`AssociatedReductionContactConstraints` uses the actual C/O witness and
+absolute-clock readers to identify the canonical contact normal and prove
+the radius, nonpositive incoming coefficient, and original serial-output
+constraints. Actual O grazing is retained; no extra alignment premise is
+inserted into the reduction consumers.
+
+`Definition73RegularContactSupport` proves almost-everywhere support of
+the actual Dirac-or-zero local kernel, defines the measurable literal
+regular-contact state set, and proves that an actual raw atom step satisfies
+its own constraints while preserving its input reader.
+`Definition73ScheduledContactSupport` proves that later scheduled writes
+preserve every earlier contact set and inducts over literal schedule
+prefixes. Hence every atom's regular-contact constraints hold almost
+everywhere under the actual full scheduled and bottom-boundary kernels.
+No aggregate identity is converted to a termwise claim.
+
+`Definition73ScheduledRegularJointMeasure` constructs a genuine joint
+measure by integrating the actual boundary kernel over ordinary product
+phase volume on ALL literal bottom ends, including empty ends. It proves
+s-finiteness, the defining lower-integral formula, and exact reconstruction
+through the existing conditional-kernel measurable chart. Nonbottom/time
+coordinates retain the actual singular kernel, not ordinary product volume.
+`Definition73ScheduledJointSupport` proves simultaneous all-atom support
+under this joint measure and that restriction to those satisfied constraints
+preserves the measure exactly. These measure statements hold for all real
+epsilon and all dimensions, including zero fibers; they imply no existence
+or positive mass.
+
+Six modules contain 909 lines / 46,734 bytes and twenty-one public
+declarations: two definitions and nineteen theorems. Four private helpers
+are excluded from public registration. All six prototypes passed strict
+default-resource compilation. C762's first attempt exceeded the default
+elaboration budget; explicit proposition transport removed unnecessary
+unfolding without increasing resources. C765 needed locally exposed
+existing finite-carrier instances and a direct composition-product integral
+identity; C766 uses the same derived finite-carrier instance. None changes
+a mathematical premise. C761, C763 and C765 are byte-identical on promotion;
+the other promotion changes only normalize imports.
+
+The physical reduction gives NON-strict contact constraints, whereas the
+regular kernel has STRICT incoming support. This does not discard physical
+O grazing or prove its exceptional set null. Closed actual layer bands
+are not identified with the strict integration domain. The constructed
+joint measure is explicitly schedule/presentation dependent at this stage,
+and is NOT yet the paper's product Delta distribution or the general E_*
+fixed-parameter integral. Bottom-volume integration here integrates every
+bottom end regardless of status. In particular, raw compatible output
+restriction is not fixed-end disintegration.
+
+Global Delta/E_* identification and (7.6) normalization, schedule and
+presentation independence, singular exceptional sets, genuine prescribed
+dynamics/head-deletion equivalence, and physical-indicator recursion remain
+open. The separate printed (7.8) input-sign issue is unchanged.
+No Proposition 7.5, Proposition 7.2 or Theorem 1 is claimed closed.
+Next test an exact fixed-Dirac-state route to schedule independence; support
+alone cannot establish a measure's mass.
+
+Root retains production/compiler/registry/Git ownership. The unrelated
+41-line work-split insertion stays unstaged; external cutting and Section-11
+worktrees are untouched. Local checkpoints only, with no push, reset or
+new automation.
+
+C372 verification receipt: all six production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all seven strict logs are empty. The full staged
+preflight passed all ten gates: 10,275 build jobs; 1,619 modules;
+1,620 trust-scanned Lean files; 3,312 internal edges; 12,655 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+14,808 blueprint declarations; nineteen English documents; 380 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent saved-blob QA verified the exact thirteen-path preflight tree,
+all twenty-one public registrations, six frozen hashes and four private
+exclusions, including all scratch-to-production comparisons. It identified
+one source-map equation pointer: the conditional coordinates belong to
+(7.10)--(7.13), not the (7.8) input formula. The pointer is corrected before
+the final freeze; no Lean source or mathematical statement changed.
+The unrelated work-split insertion remains the sole unstaged tracked change.
+
+The preflight log has 652 lines / 57,842 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`76c0c7fb9549c9af486e94869b0c9dd9922666c3c68685c20abf7cce19b8c635`.
+After this receipt and the source-map correction, repeat the full gates and
+independent saved-blob QA on the stable final staged index before the local
+checkpoint. C767--C770 fixed-point, schedule and presentation-independence
+work remains ignored scratch and is excluded from this freeze.
+
 ## CYCLE 371: actual C-site contact and all-kind serial output (2026-09-14)
 
 Base: verified C370 commit `a7d3593b0b5e7a549b421c76b56ea32c6638f911`.
