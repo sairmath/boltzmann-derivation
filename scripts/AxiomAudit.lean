@@ -12949,6 +12949,11 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.LayerData.crossing_unique_of_no_toyExceptionalComponents
 #print axioms Boltzmann.Molecule.LayerData.toyExceptionalComponents_card_le_connectedCrossings
 #print axioms Boltzmann.Molecule.LayerData.toyUpper_componentNumber_le_crossingCount
+#print axioms Boltzmann.Molecule.LayerData.toyConnection_component_unique
+#print axioms Boltzmann.Molecule.LayerData.toyConnection_lineMeets_of_connected
+#print axioms Boltzmann.Molecule.LayerData.toyConnection_linesConnected_iff_component_eq
+#print axioms Boltzmann.Molecule.LayerData.toyConnectedCrossings_pruning_embedding
+#print axioms Boltzmann.Molecule.LayerData.toyConnectedCrossings_card_le_pruned_add_twice_missing
 #print axioms Boltzmann.Molecule.LayerData.toyConnectionAtoms_eq_middle_union_lower
 #print axioms Boltzmann.Molecule.LayerData.toy_direct_top_lower_bond_of_no_middle_atoms
 #print axioms Boltzmann.Molecule.LayerData.toy_entry_routes_of_upper_atom_coverage
@@ -12999,6 +13004,15 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.Proposition325Parameters.toy_Lambda_cast_eq
 #print axioms Boltzmann.Molecule.Proposition325Parameters.toy_A_previous_cast_eq
 #print axioms Boltzmann.Molecule.Proposition325Parameters.toy_exists_ofFixedScales_exp_neg
+#print axioms Boltzmann.Molecule.LayerData.toyCountedCrossings_paired_or_missing_embedding
+#print axioms Boltzmann.Molecule.LayerData.toyConnectionCount_le_paired_add_twice_missing
+#print axioms Boltzmann.Molecule.MoleculeData.toyConnectionCount_le_paired_add_twice_upperCrossing
+#print axioms Boltzmann.Molecule.LayerData.toy_paired_entry_of_upper_subcarrier
+#print axioms Boltzmann.Molecule.LayerData.toyPairedSubcarrierEntry
+#print axioms Boltzmann.Molecule.LayerData.toyPairedSubcarrierEntry_origin
+#print axioms Boltzmann.Molecule.LayerData.toyPairedSubcarrierEmbedding
+#print axioms Boltzmann.Molecule.LayerData.toyPairedSubcarrierEmbedding_origin
+#print axioms Boltzmann.Molecule.LayerData.toyConnectedCrossings_card_le_paired_of_upper_subcarrier
 #print axioms Boltzmann.Molecule.LayerData.toy_sameLine_connected_of_layer_convex
 #print axioms Boltzmann.Molecule.LayerData.toyUpper_sameLine_connected
 #print axioms Boltzmann.Molecule.LayerData.toyMiddle_sameLine_connected
@@ -13018,6 +13032,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.MoleculeData.toy_counted_without_upper_atom_card_le_crossingCount
 #print axioms Boltzmann.Molecule.toy_layer_route_interface_obstruction
 #print axioms Boltzmann.Molecule.toy_layer_route_rooted_interface_obstruction
+#print axioms Boltzmann.Molecule.LabeledMolecule.toy_selected_paired_loss_of_exactF
 #print axioms Boltzmann.Molecule.LayerData.toyCrossingCount
 #print axioms Boltzmann.Molecule.LayerData.toyUpperAtoms
 #print axioms Boltzmann.Molecule.LayerData.toySelectedAtoms

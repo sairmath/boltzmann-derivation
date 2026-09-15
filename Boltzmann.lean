@@ -1353,6 +1353,8 @@ import Boltzmann.Molecule.Cutting.ToyLayerChainRoots
 import Boltzmann.Molecule.Cutting.ToyLayerChainSelectedScales
 import Boltzmann.Molecule.Cutting.ToyLayerChainTimes
 import Boltzmann.Molecule.Cutting.ToyLayerConnections
+import Boltzmann.Molecule.Cutting.ToyLayerCountedComponents
+import Boltzmann.Molecule.Cutting.ToyLayerCrossingLoss
 import Boltzmann.Molecule.Cutting.ToyLayerEntryBoundary
 import Boltzmann.Molecule.Cutting.ToyLayerEntryComplete
 import Boltzmann.Molecule.Cutting.ToyLayerEntryConnections
@@ -1368,11 +1370,14 @@ import Boltzmann.Molecule.Cutting.ToyLayerFiniteCaps
 import Boltzmann.Molecule.Cutting.ToyLayerForest
 import Boltzmann.Molecule.Cutting.ToyLayerIncidence
 import Boltzmann.Molecule.Cutting.ToyLayerIntegerScales
+import Boltzmann.Molecule.Cutting.ToyLayerPairedLoss
+import Boltzmann.Molecule.Cutting.ToyLayerPairedSubcarrier
 import Boltzmann.Molecule.Cutting.ToyLayerPaths
 import Boltzmann.Molecule.Cutting.ToyLayerProposition
 import Boltzmann.Molecule.Cutting.ToyLayerPropositionTemporal
 import Boltzmann.Molecule.Cutting.ToyLayerRoots
 import Boltzmann.Molecule.Cutting.ToyLayerRouteObstruction
+import Boltzmann.Molecule.Cutting.ToyLayerSelectedLoss
 import Boltzmann.Molecule.Cutting.ToyLayerSelection
 import Boltzmann.Molecule.Cutting.ToyLayerSelectionComplete
 import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteExceptional
