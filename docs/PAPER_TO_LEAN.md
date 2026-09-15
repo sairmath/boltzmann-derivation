@@ -19462,6 +19462,92 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 368: original head conditional-recursion source map (2026-09-14)
+
+Base: verified C367 commit `0f9b01153d613c1e21bd4ad0b9df4bb85610f1bb`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Proposition 7.5,
+printed pages 64--67, particularly the smallest-atom construction and (7.14).
+The complete context was reread during this continuous run and page 66
+rendered and visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+The actual source input retains well-formedness, fullness and its exact
+zero-index atom in the supplied child-before-parent schedule. Deletion is
+structural O-surgery on the kind-retagged source, but every source kernel,
+phase, port, atom time and boundary reader below uses the ORIGINAL C/O
+source. No removed C-kernel is identified with a retagged O-kernel.
+
+| Paper dependency | Production module | Exact proved bridge |
+| --- | --- | --- |
+| Outgoing head phases become target bottom data, (7.14) | `Definition75HeadTargetBottomBoundary` | Actual bottom equivalence and upper-representative transport, including empty replacements. |
+| Retained conditional integral, (7.14) | `Definition75RetainedConditionalKernel` | Actual retained joint measure equals head Dirac times seed-independent target conditional fiber. |
+| Smallest atom followed by inherited order | `Definition75SourceHeadScheduleSplit` | Complete original head-cons-retained list and arbitrary-reader equality. |
+| Original ordered head branches | `Definition75HeadPresentation` | Actual original C/O ports, exhaustive serial presentation, exact outgoing/time update. |
+| Consistent source/target branch choices | `Definition75AssembledPresentationFamily` | Constructed source family with proved head and retained pullback equalities. |
+| Head then retained integration, (7.14) | `Definition75HeadConditionalRecursion` | Actual full source composition and all-real-time joint integral through actual head output and target conditional fiber. |
+
+All 25 explicit public names are registered exactly once in both ledgers.
+These are proved source-linked dependencies, not a completed numbered paper
+proposition or a replacement of the source global singular distribution.
+
+The full source family is explicitly assembled from the site-aligned
+original head and the exact original-source pullbacks of target presentations.
+Equality with an independently selected source presentation family is not
+assumed or proved. The literal source schedule equals head followed by the
+pulled inherited target list, not merely an equal-cardinality enumeration.
+
+All bottom ends, including empty ends and empty splice replacements, remain
+literal boundary coordinates. The target boundary changes only the two
+replacement values to the actual ordered head outputs. Complete target seed
+independence is proved by the previously verified actual conditional kernel,
+not introduced as an extra hypothesis. S-finiteness is derived from the
+actual finite composition; zero/infinite masses and ENNReal integrals remain
+allowed. No unit-mass, finite-mass or Markov premise is introduced.
+
+The new recursion is for all real atom times and the exact joint reader
+(head time, ordered head upper phases, target nonbottom phases/all times).
+It does not yet supply the complete source conditional-carrier equivalence,
+a closed/strict restricted recursion, physical-indicator identity, global
+Delta/(7.6), schedule/presentation independence or singular exceptional-set
+control. Proposition 7.5, Proposition 7.2 and Theorem 1 remain unclaimed.
+The next independent routes are the literal strict head/tail time-domain
+iff (target lower endpoint equal to head time) and the explicit measurable
+joint-carrier equivalence using Fin 2 arrows versus ordered phase pairs.
+
+C747--C750 are ignored independent continuations, excluded from this
+six-module freeze, public census and production verification. C747--C749
+prototypes passed strict compilation: exact strict head/tail domain, complete
+conditional carrier and actual source conditional-kernel recursion. C750's
+literal strict-restricted recursion draft remains unverified. Do not use
+ambient Lebesgue endpoint nullity to erase mass of a singular kernel.
+Preserve Claude's reserved cutting worktree, Fable's work, the active
+external Section-11 worker and the unrelated 41-line work-split insertion
+unstaged. Root owns production, compilers, registries, verification and Git.
+Local checkpoints only; no push, usage reset or new automation.
+
+C368 verification receipt: all six production modules and the generated
+umbrella passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all seven strict logs are empty. The complete staged
+ten-gate preflight passed with 10,255 build jobs, 1,599 modules, 1,600
+trust-scanned Lean files and 3,273 internal import edges. The public audit
+passed for 12,580 declarations with only Classical.choice, Quot.sound and
+propext; the blueprint check passed for 14,733 names. English checks passed
+for nineteen documents and links for 380 files with eleven local links.
+The absent Examples target was explicitly skipped, not claimed compiled.
+
+Independent saved-blob QA passed all thirteen intended paths, 25 exact
+registrations, six frozen source hashes, five private exclusions, and the
+import-only C742/C746 promotion deltas; the other four promotions are
+byte-identical. No code or mathematical scope correction was needed.
+
+The 652-line, 57,844-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`2c9d56ab1e06183a1e096ffc166e9c597acfd7e53e20ffc797a99ce05e57b550`.
+After saving this receipt, repeat all gates and independent saved-blob
+review on the stable final staged index before the local checkpoint.
+All six frozen source hashes remain unchanged. External work and the
+unrelated work-split insertion are excluded from the staged checkpoint.
+
 ## CYCLE 367: actual time-restriction source map (2026-09-14)
 
 Base: verified C366 commit `68e55d530cde994b85389d44621c04aad9c08360`.
