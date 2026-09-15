@@ -23221,6 +23221,138 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 394: exact actual prefix-motion and history-identity freeze (2026-09-15)
+
+Based on verified C393 `239861b`.
+
+Locked source: arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+C914--C919 preserve original atoms, ports, line paths, bond orientation,
+regular C/O serial contacts and virtual phases in Definitions 3.1--3.8,
+7.3 and 8.1(3), with Remark 7.4(1), printed pages 25--28, 64--65
+and 67--68. C918's original free-flight conclusion uses equation (1.3),
+printed page 4; it is not the whole governing dynamics certificate.
+C920--C923 map Definitions 3.5, 3.7--3.8 and 3.15--3.17, including
+Footnote 6, pages 27--30, to the literal closed history and strict-past
+event convention. Their exact trajectory bridge does not change the
+source's layer-band convention. The associated general reduction and its
+clock reader are the existing Definition 3.22 / Remark 3.24 construction,
+pages 32--33, with Definition 7.3 / Remark 7.4(1), pages 64--65.
+The complete relevant locked-paper context was read, including the
+terminal-layer wording and the independent whole-D/input-weight context.
+Implementation naming, original source paths and actual target paths
+are connected by explicit proved equivalences/readers, not presumed.
+
+Exact production freeze (SHA256 of the saved source files):
+
+| Module | Lines | Bytes | Public | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `Boltzmann/Molecule/AllLineAtomPrefixBranchPresentation.lean` | 160 | 9460 | 2 | `13ac6d7549f705f9418fbeacb26e6f8cc0fa842efde25a83da2f041f5390c464` |
+| `Boltzmann/Molecule/AllLineAtomPrefixRegularState.lean` | 126 | 7115 | 5 | `4d82280afa12fe80b77591fb62f7a878debae91889400dba937ac1f716c628ed` |
+| `Boltzmann/Molecule/Definition73MappedLineTraversalPhasePath.lean` | 165 | 9177 | 2 | `d6c998f00c02bd3b596a5a9858188a16a0088a122fa7463d93831ddbd1e87b4c` |
+| `Boltzmann/Molecule/Definition73FullTraversalChoiceIndependence.lean` | 119 | 5708 | 2 | `792a90b05c1f94680ca3c4ce76ef53240157ec95102ad31aea4c97632077d762` |
+| `Boltzmann/Molecule/AllLineAtomPrefixAssembledMotion.lean` | 95 | 5184 | 2 | `8d89ac88fa3a9e576a67867a67930ed44e4ae357659cbdc936da4391c669ecb1` |
+| `Boltzmann/Molecule/AllLineAtomPrefixLinePhaseReader.lean` | 120 | 6293 | 1 | `0d781ee9e4a35fb29aaccf91bad0348b5a977a60da0d88e56995dc3a5228dc9e` |
+| `Boltzmann/Molecule/Definition73StrictPastLinePrefix.lean` | 152 | 7770 | 1 | `cb2aa752d9fce29ce10fa4a161a769a6e8f3ebb6cd4b18a24cd3e4c0a617776e` |
+| `Boltzmann/Molecule/AllLineAtomPrefixEmptyLinePhase.lean` | 120 | 6960 | 2 | `a994e23ebbf5f2aa3bb9c45c39ea070174d404c419d177f756f25d45eea7baf4` |
+| `Boltzmann/Molecule/AllLineAtomPrefixHistoryFreeContinuation.lean` | 95 | 5126 | 1 | `ca0e2880773f549d40dfa52a1e41bc4685c856818607df4762a2922795dd6e5e` |
+| `Boltzmann/Molecule/Definition73AssembledCompletedBeforeHistory.lean` | 103 | 5731 | 2 | `05e6a33b57ed3a4a203fa5f8a1475125fac1f7e5f2d4a84fcf3b0c0c50c616a5` |
+
+Exact public declarations, each registered once in BOTH public registries:
+
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixBranchPresentationFamily`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixBranchPresentationFamily_readers`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRealAssociatedState`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRealAssociatedState_retained`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRealAssociatedState_synthetic`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRealAssociatedState_atomTime`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRealAssociatedState_regular`
+- `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_mapOfLocalRelations`
+- `Boltzmann.Molecule.MoleculeData.exists_allLineAtomPrefixTraversal_phasePath`
+- `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_eq_of_nonbond_terminal`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73LinePhasePath_eq_of_fullTraversal`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixAssembledTrajectory`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixAssembledTrajectory_admissible_and_freeFlight`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixLinePhasePath_eq_of_atom_fiber`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.exists_definition73StrictPastLinePrefix`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixLinePhasePath_of_nonintersecting`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixLinePhasePath_freeContinuation_of_nonintersecting`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixAssembledTrajectory_eq_historyFreeContinuation`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.mem_definition73AssembledGeneralAssociatedReduction_completedBefore_iff`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssembledGeneralAssociatedReduction_completedBefore_history`
+
+Scope remains exact. The C921 identity itself requires neither contact
+regularity, time injectivity, nonnegative atom clocks nor total time order.
+Its explicit selection and descendant closure are original-state facts,
+not target alignment. C923 derives both for the actual constructed
+reduction, retaining that constructor's dimension, lowest layer, diameter,
+whole D, COMPLETE regular C/O and explicit time-injectivity assumptions.
+Every original line/particle is retained. Terminal zero and the empty
+selection are included; an event AT the terminal is incoming and omitted.
+Queries are not truncated at a horizon; other real atom times are not
+clamped. C918's motion law requires only selected original regularity.
+
+The target is still a RAW incidence object with its proved line-path
+certificate, presentations, state and actual trajectory. Target layer
+data, lifespans and initial-link endpoint assignments are NOT constructed
+in this milestone. Original-bounds completion is a separate conservative
+dependency, not automatically the shortened Footnote 6 prefix. The existing
+zero-layer convention and literal layer-preserving gate realization
+cannot be bypassed by clamping, merging a layer or assuming compatibility.
+No prefix AssociatedTopologicalReduction or history oracle is identified;
+no ModifiedDynamicsCertificate or prescribed-flow indicator is obtained.
+
+C392's physical nongrazing/no-tie reduction-existence event stays explicitly
+restricted. Grazing removal, same-component singular tie-nullity, arbitrary
+reduction label alignment, fixed-end operators and the literal printed-
+minus/proof-plus input-weight discrepancy remain open independent work.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or whole-paper closure is claimed.
+
+Ten modules contain 1,255 lines / 68,524 bytes: twenty public
+declarations (three definitions and seventeen theorems), zero private
+declarations and no generated public constructors. All ten ignored
+prototypes passed strict Lean: trust zero, warnings as errors,
+autoImplicit false and default resources. Independent full-source/API
+reviews passed for every prototype and each strict-compilation repair.
+C918 and C919 joined a line-broken dot projection so it parses as the
+actual method call. C921 explicitly applies its actual target reader
+before transitivity and states the REAL inequality coerced from the
+NNReal branch condition; no threshold, label, public premise or conclusion
+changed. No resource bound was raised and no linter was disabled.
+Production promotion changes imports only. Separate strict production
+and umbrella compilation, stable-stage full gates and independent
+immutable saved-blob QA are required before the checkpoint.
+
+
+C394 preflight and independent saved-blob receipt:
+- Base commit: `239861bb5fa63b63dd1e5021fd59ba378130f32a`.
+- Reviewed staged tree: `ace3409567acd7f08d3a89a1255a586b80d885c8`.
+- All ten production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and eleven empty logs.
+- The stable-stage full preflight passed all ten checks: 10,432 build jobs,
+  1,776 modules, 1,777 trust-audited Lean files, 3,654 internal import edges,
+  13,195 public axiom-audit declarations and 15,348 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c394.Vvi6hY/verify-preflight.log`;
+  656 lines / 58,179 bytes; SHA256
+  `0002940f2f19c242c0b78d6f4f3fc4ca748679d785c92ad0081fe05fcd335345`.
+- Independent immutable saved-blob QA passed the exact seventeen-path
+  scope, ten source hashes, 1,255-line / 68,524-byte census, twenty public
+  names (three definitions and seventeen theorems), no private declarations,
+  duplicate-free registration and byte-preserved document histories.
+- The actual full prefix assembly equals the literal history continuation.
+  The actual general C/O completedBefore selection is DERIVED. Original
+  lines, labels and incoming terminal values remain exact. No full target
+  layer/link data, prefix reduction or governing oracle is claimed here.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
 ## CYCLE 393: actual raw prefix and full line-path representation freeze (2026-09-15)
 
 Based on verified C392 `1fcbb29`.
