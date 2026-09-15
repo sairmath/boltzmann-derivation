@@ -23221,6 +23221,154 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 381: actual trajectory and endpoint statement freeze (2026-09-15)
+
+Locked source: arXiv:2408.07818v3, Definitions 3.7--3.8 and 3.12,
+printed pages 27--29, and Definition 7.3, equation (7.5), the complete
+Proposition 7.5 proof and Remark 7.6, printed pages 64--67.
+The complete relevant context was reread; Remark 7.6 is not a premise.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Boltzmann/Molecule/Definition73OneCollisionTrajectory.lean: 213 lines / 10847 bytes;
+SHA256 `63b7439b1cb3dfe60e268bae385f39cbdc5b6689e992a3557fca13eeba8fee74`.
+Public declarations:
+
+- `Boltzmann.Molecule.definition73OneCollisionTrajectory`
+- `Boltzmann.Molecule.continuous_trajectoryPosition_definition73OneCollisionTrajectory`
+- `Boltzmann.Molecule.velocityContinuousAt_definition73OneCollisionTrajectory_of_ne`
+- `Boltzmann.Molecule.collisionAtPair_definition73OneCollisionTrajectory`
+
+Boltzmann/Molecule/Definition73OneCollisionAdmissibility.lean: 155 lines / 7379 bytes;
+SHA256 `389f2ebebb32c4d1722163323185a6e4f3fcf8c02a73dda48ce80feb58f5f7be`.
+Public declarations:
+
+- `Boltzmann.Molecule.piecewiseAffineParticle_definition73OneCollisionTrajectory`
+- `Boltzmann.Molecule.velocityLeftContinuousAt_definition73OneCollisionTrajectory`
+- `Boltzmann.Molecule.velocityDiscontinuityTimes_definition73OneCollisionTrajectory`
+- `Boltzmann.Molecule.admissibleTrajectory_definition73OneCollisionTrajectory`
+
+Boltzmann/Molecule/Definition73RegularClockCoordinates.lean: 198 lines / 9864 bytes;
+SHA256 `4640ca3ef174ab8bfc28e9a2fac41b389f3e48efced7da1c6d4cf132121a9add`.
+Public declarations:
+
+- `Boltzmann.Molecule.definition73BottomClockOriginMeasurableEquiv`
+- `Boltzmann.Molecule.definition73AllEdgeClockOriginMeasurableEquiv`
+- `Boltzmann.Molecule.definition73BottomClockOriginMeasurableEquiv_apply`
+- `Boltzmann.Molecule.definition73AllEdgeClockOriginMeasurableEquiv_apply`
+- `Boltzmann.Molecule.measurePreserving_definition73BottomClockOriginMeasurableEquiv`
+- `Boltzmann.Molecule.measurable_definition73BottomClockOrigin_joint`
+- `Boltzmann.Molecule.definition73BottomEndPhaseRestriction_clockOrigin`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet_clockOrigin_iff`
+
+Boltzmann/Molecule/Definition73FixedEventTimeNullity.lean: 171 lines / 9318 bytes;
+SHA256 `af314bff0581d609e4099b3650845683105cc89b6da1de692ce80e0555a1bf41`.
+Public declarations:
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.volume_definition73RegularTimeExtensionBottomSet_fixedTime`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.volume_definition73RegularTimeExtensionBottomSet_countableTimes`
+
+Boltzmann/Molecule/Definition73OneCollisionMaximalPieces.lean: 236 lines / 11848 bytes;
+SHA256 `ce7ac49dddadabd6c7758cb4965280e9c036bc41e1f5f471dbd146b14a7662a4`.
+Public declarations:
+
+- `Boltzmann.Molecule.definition73OneCollisionMaximalPiece`
+- `Boltzmann.Molecule.definition73OneCollisionMaximalPiece_particle`
+- `Boltzmann.Molecule.definition73OneCollisionMaximalPiece_times`
+- `Boltzmann.Molecule.definition73OneCollisionMaximalPiece_exhaustive`
+- `Boltzmann.Molecule.definition73OneCollisionMaximalPieceEquiv`
+
+Boltzmann/Molecule/Definition73RegularLayerEndpointAvoidance.lean: 111 lines / 5554 bytes;
+SHA256 `f00964e21ce7c1a94eae40138dce216faffbfe3b38cf0424bd5b62b3db3e9c49`.
+Public declarations:
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_regularContact_avoids_atomTimes`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_regularContact_realAssociatedTimeDomain_iff_closedLayers`
+
+Boltzmann/Molecule/AssociatedReductionStrictLayerTimes.lean: 79 lines / 3708 bytes;
+SHA256 `729e00da40df9b4676974dd1350be441a7f3f3e7949612b0a84a68f46a931176`.
+Public declarations:
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_associatedReduction_mem_realAssociatedTimeDomain_of_isCMolecule`
+
+Scope and remaining frontier: regular fixed-time and layer-endpoint nullity,
+and the actual C-only forward strict-time result, are now proved. They do
+NOT prove unrelated event-time ties null, general physical O grazing absent,
+or the converse from a complete regular extension to prescribed dynamics.
+The one-collision trajectory and maximal-piece equivalence do not yet
+construct a molecule, normalized label alignment, prefix reduction oracle,
+or prescribed governing gate. The regular-extension event is still not
+identified with the original physical molecule indicator.
+
+All original bottom ends, including empty ends, remain integrated with
+ordinary phase volume. Clock/regular algebra retains all real diameters
+and natural dimensions; the physical one-collision theorems require actual
+positive diameter and strict contact. No nonoverlap or unrepresented-contact
+exclusion is silently added. The generic associated operator stays
+unwindowed in all real times, with the whole D in the original Q_M.
+Arbitrary fixed-end disintegration and the separate printed-minus/proof-plus
+input issue remain open. No Proposition 7.5, Proposition 7.2, Theorem 1 or
+full-paper closure is claimed.
+
+The immediate indicator-forward attempt has a concrete remaining reader
+obstruction. The actual associated certificate relates represented pieces
+on the same molecule line, but does not identify their physical particle
+with an externally chosen prescribed-flow normalized label. Its actual
+bottom-piece reader also still needs its local initial-time membership
+bridge. Consequently trajectory_zero alone does not identify the given
+indicator input with the canonical reduction bottom, and an AE theorem
+cannot be evaluated at a reduction-dependent bottom map without proof.
+
+With absolute clock origin c=(ellLo-1)*tau, B_c the actual bottom clock
+shear and E the bottom-to-normalized configuration equivalence, the correct
+local input is E(B_c.symm b), not E b in general. The required literal reader
+identity is bottomRestriction(r.absoluteClockEdgePhase)=B_c(E.symm z0).
+No normalized-label or bottom-alignment hypothesis was introduced to hide
+this obstruction. The separate actual one-collision construction proceeds.
+
+Seven modules contain 1,163 lines / 58,518 bytes and twenty-six public
+declarations: five definitions and twenty-one theorems. Six private helpers
+are retained (one definition and five theorems). All seven prototypes passed
+strict default-resource compilation. Membership proofs needed explicit
+Iio/Ioi/Iic unfolding; the actual bottom-volume Fintype enumeration was
+aligned with the independent joint measure. No mathematical premise,
+measure, carrier, normalization or conclusion changed. No resource limit
+was raised or linter disabled. Production/umbrella and stable-stage full
+gate evidence must be recorded before the checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the Section 11 worker advances
+independently. The existing ten-minute heartbeat remains active.
+No push, external-worker merge or usage reset is part of this checkpoint.
+
+C381 preflight and independent saved-blob receipt:
+- Base commit: `9ece6d085bca84b87a88879437fbd737d2a29d59`.
+- Reviewed staged tree: `d38420d0b72071859fad7835c780b9401d9562e2`.
+- Seven production modules and the umbrella passed separate strict Lean
+  compilation with trust zero, warnings as errors and autoImplicit false;
+  all eight strict logs are empty and default resources were retained.
+- The stable-stage full preflight passed all ten checks: 10,334 build jobs,
+  1,678 modules, 1,679 trust-audited Lean files, 3,417 internal import edges,
+  12,905 public axiom-audit declarations and 15,058 blueprint declarations.
+- English documentation passed for 19 files; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped,
+  not reported as compiled.
+- Preflight log: `/tmp/boltzmann-c381.Mt45zK/verify-preflight.log`;
+  653 lines / 57,934 bytes; SHA256
+  `438adbb7c50b44ca92839aac83acb4825f358326c1795d4ae53e5ce2d71414ea`.
+- Independent immutable saved-blob QA passed the exact fourteen-path scope,
+  seven source hashes, 1,163-line / 58,518-byte census, twenty-six public
+  names and six private helpers, exact registration in both complete
+  duplicate-free registries, source fidelity and preserved historical docs.
+- Actual endpoint nullity and maximal-piece carrier claims were checked;
+  no physical-indicator, unrelated-tie or Proposition 7.5 claim was added.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees remain untouched. No push or usage reset occurred.
+- This same receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before committing locally.
+
 ## CYCLE 380: original-carrier regular integral statement freeze (2026-09-15)
 
 Locked source: arXiv:2408.07818v3, Definition 7.3 and equations

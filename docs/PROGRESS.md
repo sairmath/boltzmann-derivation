@@ -37122,6 +37122,148 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 381: genuine one-collision trajectories and endpoint nullity (2026-09-15)
+
+Based on verified C380 `9ece6d0`. This milestone constructs an actual
+collision trajectory and proves endpoint nullity independently of P7.5.
+
+C819 constructs the ACTUAL two-particle incoming/C-serial-output trajectory,
+retaining the incoming value at the event. Position continuity and velocity
+continuity away from the event hold without contact assumptions. Positive
+diameter, strict incoming sign and the literal radius equation derive an
+actual CollisionAtPair: unit contact normal, both nonzero velocity jumps,
+exactly two participating labels and the joint outgoing right limit.
+Time zero is retained, with its nontrivial outgoing right neighborhood.
+
+C820 derives every global AdmissibleTrajectory field from that same formula.
+Its break set and actual velocity-discontinuity set are the singleton event,
+the velocities are left continuous, and every collision law is the actual
+C819 collision. No supplied admissibility, right-limit, jump, alignment,
+no-other-contact or finite-collision certificate is used.
+
+C821 constructs genuine measurable clock equivalences on ALL original edge
+phases/real times and every bottom phase. Times add the common origin and
+virtual phases undergo freeTransport of its negative. Restriction commutes
+exactly; actual C/O strict contact, radius and serial output are invariant.
+The actual ordinary all-bottom volume is preserved with scalar one and the
+bottom map is jointly measurable in the real origin. The numerical layer
+windows and whole D are NOT asserted invariant.
+
+C822 proves fixed-event-time and countable-fixed-time nullity in ORDINARY
+all-bottom volume for COMPLETE regular extensions. For each bottom, shifts
+reaching the event form a subsingleton: unshift both complete witnesses,
+use actual complete-state uniqueness at the same bottom, and compare their
+literal time coordinate. Real-shift sections are null; Fubini and actual
+bottom-clock measure preservation yield nullity of the original event.
+No ambient time-null set is pulled through a Dirac measure, no finite
+total mass is assumed, and no exceptional-set or Proposition 7.5 premise
+is used. The original atom names its event coordinate.
+
+C823 constructs the actual globally maximal free-flight carriers for both
+particles: Iic of the event and Ioi of the event. Nonempty, order-connected,
+horizon-closure and free-flight fields are derived. Actual velocity mismatch
+prevents enlargement across the event. Every other actual maximal piece
+shares a time with one constructed piece and is exactly equal to it by
+maximal-piece uniqueness. The explicit Fin 2 times Side equivalence is an
+equivalence with the ACTUAL COMPLETE maximal-piece carrier, not a cardinality
+or interval surrogate. Time zero retains the incoming singleton; an event
+at the horizon retains the outgoing germ through its closure.
+
+C824 first chooses one ordinary-bottom AE condition controlling EVERY
+complete regular state with that bottom, using only the finite atom
+intersection. Applying C822 to each actual lower and upper layer endpoint
+proves closed-layer bounds equivalent to the WHOLE strict real D whenever
+the unchanged strict parent inequalities hold. There is no uncountable
+intersection over states and no total-order replacement or unrelated-tie
+deletion. Positive lowest layer remains a separate requirement only for
+interpreting this real domain in the source positive orthant.
+
+C825 applies that SAME bottom AE condition to EVERY actual C-only associated
+reduction, over all particle counts and trajectories with matching bottom.
+Its actual C regularity, closed layer bounds and strict parent order derive
+membership in the whole strict real D. The existing IsCMolecule hypothesis
+is explicit; dimension, diameter, lowest layer, admissibility and exact
+represented carriers remain in the original actual reduction. No supplied
+strict endpoint or phase-alignment hypothesis is added.
+
+Scope and remaining frontier: regular fixed-time and layer-endpoint nullity,
+and the actual C-only forward strict-time result, are now proved. They do
+NOT prove unrelated event-time ties null, general physical O grazing absent,
+or the converse from a complete regular extension to prescribed dynamics.
+The one-collision trajectory and maximal-piece equivalence do not yet
+construct a molecule, normalized label alignment, prefix reduction oracle,
+or prescribed governing gate. The regular-extension event is still not
+identified with the original physical molecule indicator.
+
+All original bottom ends, including empty ends, remain integrated with
+ordinary phase volume. Clock/regular algebra retains all real diameters
+and natural dimensions; the physical one-collision theorems require actual
+positive diameter and strict contact. No nonoverlap or unrepresented-contact
+exclusion is silently added. The generic associated operator stays
+unwindowed in all real times, with the whole D in the original Q_M.
+Arbitrary fixed-end disintegration and the separate printed-minus/proof-plus
+input issue remain open. No Proposition 7.5, Proposition 7.2, Theorem 1 or
+full-paper closure is claimed.
+
+The immediate indicator-forward attempt has a concrete remaining reader
+obstruction. The actual associated certificate relates represented pieces
+on the same molecule line, but does not identify their physical particle
+with an externally chosen prescribed-flow normalized label. Its actual
+bottom-piece reader also still needs its local initial-time membership
+bridge. Consequently trajectory_zero alone does not identify the given
+indicator input with the canonical reduction bottom, and an AE theorem
+cannot be evaluated at a reduction-dependent bottom map without proof.
+
+With absolute clock origin c=(ellLo-1)*tau, B_c the actual bottom clock
+shear and E the bottom-to-normalized configuration equivalence, the correct
+local input is E(B_c.symm b), not E b in general. The required literal reader
+identity is bottomRestriction(r.absoluteClockEdgePhase)=B_c(E.symm z0).
+No normalized-label or bottom-alignment hypothesis was introduced to hide
+this obstruction. The separate actual one-collision construction proceeds.
+
+Seven modules contain 1,163 lines / 58,518 bytes and twenty-six public
+declarations: five definitions and twenty-one theorems. Six private helpers
+are retained (one definition and five theorems). All seven prototypes passed
+strict default-resource compilation. Membership proofs needed explicit
+Iio/Ioi/Iic unfolding; the actual bottom-volume Fintype enumeration was
+aligned with the independent joint measure. No mathematical premise,
+measure, carrier, normalization or conclusion changed. No resource limit
+was raised or linter disabled. Production/umbrella and stable-stage full
+gate evidence must be recorded before the checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the Section 11 worker advances
+independently. The existing ten-minute heartbeat remains active.
+No push, external-worker merge or usage reset is part of this checkpoint.
+
+C381 preflight and independent saved-blob receipt:
+- Base commit: `9ece6d085bca84b87a88879437fbd737d2a29d59`.
+- Reviewed staged tree: `d38420d0b72071859fad7835c780b9401d9562e2`.
+- Seven production modules and the umbrella passed separate strict Lean
+  compilation with trust zero, warnings as errors and autoImplicit false;
+  all eight strict logs are empty and default resources were retained.
+- The stable-stage full preflight passed all ten checks: 10,334 build jobs,
+  1,678 modules, 1,679 trust-audited Lean files, 3,417 internal import edges,
+  12,905 public axiom-audit declarations and 15,058 blueprint declarations.
+- English documentation passed for 19 files; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped,
+  not reported as compiled.
+- Preflight log: `/tmp/boltzmann-c381.Mt45zK/verify-preflight.log`;
+  653 lines / 57,934 bytes; SHA256
+  `438adbb7c50b44ca92839aac83acb4825f358326c1795d4ae53e5ce2d71414ea`.
+- Independent immutable saved-blob QA passed the exact fourteen-path scope,
+  seven source hashes, 1,163-line / 58,518-byte census, twenty-six public
+  names and six private helpers, exact registration in both complete
+  duplicate-free registries, source fidelity and preserved historical docs.
+- Actual endpoint nullity and maximal-piece carrier claims were checked;
+  no physical-indicator, unrelated-tie or Proposition 7.5 claim was added.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees remain untouched. No push or usage reset occurred.
+- This same receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before committing locally.
+
 ## CYCLE 380: original literal input and the regular associated integral (2026-09-15)
 
 Based on verified C379 `398088f`, this checkpoint connects the independent
