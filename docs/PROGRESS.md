@@ -37122,6 +37122,121 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 380: original literal input and the regular associated integral (2026-09-15)
+
+Based on verified C379 `398088f`, this checkpoint connects the independent
+residual construction to the original full-real source carrier and evaluates
+the existing literal Q_M over an actual regular-extension bottom event.
+
+Locked source: arXiv:2408.07818v3, Definition 7.3 and equations
+(7.3)--(7.8), printed pages 64--65, with the complete Proposition 7.5 proof
+on pages 65--67 and Definitions 3.7--3.9 on pages 27--28 reread.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C813 lifts the actual full-star phase equivalence by the identity on
+ALL real atom times. Its inverse retains those same real coordinates,
+and its volume theorem uses the original associated Lebesgue volume
+with scalar one. Fullness removes fixed ends, not bottom or empty ends.
+
+C814 transports the INDEPENDENT C811 joint residual measure through the
+inverse history and full-real charts to the ORIGINAL star-phase/real-time
+carrier. Its forward chart recovers the actual scheduled regular joint
+measure, and s-finiteness and Tonelli use the actual all-bottom ordinary
+volume and independent residual kernel. No incoming-position volume is
+substituted beneath a singular prefix.
+
+C815 defines explicitly REGULAR-ONLY real and lower functionals with the
+literal existing epsilon prefactor outside the whole integral. Its edge/atom
+difference remains an INTEGER difference. Real Fubini requires integrability
+of the ORIGINAL observable against the actual associated measure. Lower
+Tonelli retains infinity. The real/lower comparison requires positive epsilon,
+original integrability and almost-everywhere nonnegativity.
+
+C816 proves POINTWISE that the existing real-time zero extension of the
+original literal equation-(7.8) input is the complete real D indicator
+times its exact bottom weight. Positive lowest layer is used for the
+orthant equivalence; no singular-measure null-set substitution occurs.
+The printed MINUS spatial shift, each separate absolute density value,
+actual normalized initial-link factor and every bottom end remain.
+After both inverse charts, the weight depends literally only on bottom.
+
+C817 defines the time-event bottom set by ONE complete all-edge real state
+with the same bottom, EVERY atom regular, and the SAME entire time tuple
+in the supplied measurable event. Actual residual time-event mass is its
+zero-or-one indicator at EVERY bottom, using the proved Dirac/zero
+classification, not aggregate identities or a normalization assumption.
+Measurability follows from the actual kernel characterization, not a
+measurable-projection claim. The source specialization keeps the whole D.
+
+C818 evaluates BOTH regular functionals at the ORIGINAL literal Q_M.
+The result is the literal epsilon factor times ordinary all-bottom volume
+restricted to precisely that regular-extension event in the whole D.
+The weight's measurability and positive-epsilon nonnegativity are proved.
+The lower formula uses ofReal of the COMPLETE real weight for all real
+epsilon; the real formula requires original-Q integrability. Actual event
+mass is zero or one before toReal is used, so totalization hides no infinite
+event mass. This is a proved regular integral identity, not a supplied
+operator or physical-indicator assumption.
+
+Scope and remaining frontier: full molecules only, with the original
+well-formedness, labels, layer width, positive lowest layer, approximate
+density and admissible initial-link factor on the Q_M results. Algebra and
+measure identities retain every real epsilon and natural dimension;
+positivity is explicit wherever the nonnegative source interpretation needs
+it. The generic operator is UNWINDOWED; the whole time-domain indicator
+belongs to Q_M. No total chronological sector replaces the partial-order D.
+
+The existential regular-extension event is NOT identified with the physical
+molecule indicator. General O grazing, physical converse, strict endpoint
+and simultaneous-event exclusions, arbitrary fixed-end disintegration,
+and the separate printed-minus/proof-plus issue remain open. Whole D does
+not order unrelated atoms. No Proposition 7.5, Proposition 7.2, Theorem 1
+or full-paper closure is claimed.
+
+Six modules contain 893 lines / 47,727 bytes and twenty-four public
+declarations: six definitions and eighteen theorems, with no private
+declarations. All six prototypes passed strict default-resource compilation.
+C816 required an explicit rfl identity for the unchanged inverse-chart
+time tuple; C818 required explicit dimension arguments and the literal
+lambda test-function type for rewrite matching. C814's already committed
+scratch dependency was normalized to its production import before the
+combined compile. No premise, measure, function or conclusion changed.
+No resource limit was raised or linter disabled. Production/umbrella and
+stable-stage full-gate evidence must be recorded before the checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged;
+both external worktrees are untouched, including the independently advancing
+Section 11 worker. The existing ten-minute heartbeat remains active.
+No push, external-worker merge or usage reset is part of this checkpoint.
+
+C380 verification receipt: all six production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all seven strict logs are empty. The stable-index
+preflight passed all ten gates: 10,327 build jobs; 1,671 modules;
+1,672 trust-scanned Lean files; 3,403 internal edges; 12,879 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+15,032 blueprint declarations; nineteen English documents; 381 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent immutable saved-blob QA passed initial tree
+`e81af8799c04b50c95dad30fc4d243ec442aa856`: exactly thirteen paths,
+all twenty-four new names once in both complete duplicate-free registries,
+six frozen hashes, no private declarations, and all import-only or
+byte-identical prototype comparisons. Final explicit time-reader and
+test-type repairs preserve the original statements and measures. The
+unrelated work-split insertion remains the sole unstaged tracked change.
+
+The preflight log has 652 lines / 57,869 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`71be2920494561c11d34348fc33a2ad546ea5ec3c4e20aba722b60a8512fb962`.
+After this receipt, rerun all gates and independent saved-blob QA on the
+stable final staged index before committing locally. C819--C820 actual
+single-collision trajectory/admissibility work is ignored and uncompiled,
+outside this checkpoint's freeze and verification claim.
+
 ## CYCLE 379: literal residual pullback, whole time domain and actual C-only fibers (2026-09-15)
 
 Base: verified C378 commit `8f1bb9bc46f3a53e6c3246b97aa2ddd4f9e8cbcf`.

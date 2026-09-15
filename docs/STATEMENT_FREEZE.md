@@ -23221,6 +23221,126 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 380: original-carrier regular integral statement freeze (2026-09-15)
+
+Locked source: arXiv:2408.07818v3, Definition 7.3 and equations
+(7.3)--(7.8), printed pages 64--65, with the complete Proposition 7.5 proof
+on pages 65--67 and Definitions 3.7--3.9 on pages 27--28 reread.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Boltzmann/Molecule/Definition73FullRealAssociatedCoordinates.lean: 75 lines / 3540 bytes;
+SHA256 `ccacae4a0b7f11aa0c6d43f713990b4be5d819ab06ce202b8f7016b90f3c01e5`.
+Public declarations:
+
+- `Boltzmann.Molecule.definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv`
+- `Boltzmann.Molecule.definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv_apply`
+- `Boltzmann.Molecule.definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv_symm_apply`
+- `Boltzmann.Molecule.measurePreserving_definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv`
+
+Boltzmann/Molecule/Definition73FullRegularAssociatedMeasure.lean: 144 lines / 7766 bytes;
+SHA256 `a7aff97faab07d81212b88ec61c6c5a3edfa55ab781c7dc94eaae27110a612ae`.
+Public declarations:
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedMeasure`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedMeasure_map_allEdge`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.sFinite_definition73FullRegularAssociatedMeasure`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.lintegral_definition73FullRegularAssociatedMeasure`
+
+Boltzmann/Molecule/Definition73FullRegularAssociatedIntegral.lean: 158 lines / 8388 bytes;
+SHA256 `92b80a0f5d290074553fe6f0db48e0536ca5e927e37f05625db52f2b532c363c`.
+Public declarations:
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedIntegral`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedIntegral_eq_iterated`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedLIntegral`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedLIntegral_eq_iterated`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ofReal_definition73FullRegularAssociatedIntegral`
+
+Boltzmann/Molecule/Definition73LiteralRealInputHistory.lean: 144 lines / 7985 bytes;
+SHA256 `60f1b7b56b5975e437459bf940ac5b38a8237821970cc2f415979a709d3e4d55`.
+Public declarations:
+
+- `Boltzmann.Molecule.definition73LiteralEquation78BottomWeight`
+- `Boltzmann.Molecule.definition73RealTimeZeroExtension_literalEquation78_eq_bottomWeight`
+- `Boltzmann.Molecule.definition73RealTimeZeroExtension_literalEquation78_history`
+
+Boltzmann/Molecule/Definition73ResidualDiracTimeEventMass.lean: 148 lines / 8107 bytes;
+SHA256 `ab5fb53e52d93dd13d64c8c70a2b0b097b7fbb001524e79be6de475c8234f154`.
+Public declarations:
+
+- `Boltzmann.Molecule.definition73RegularTimeExtensionBottomSet`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.measurableSet_definition73RegularTimeExtensionBottomSet`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FixedBottomResidualDiracMeasure_apply_time_eq_indicator`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FixedBottomResidualDiracMeasure_apply_realAssociated_eq_indicator`
+
+Boltzmann/Molecule/Definition73LiteralRegularAssociatedIntegral.lean: 224 lines / 11941 bytes;
+SHA256 `b0ac1adc8bcc1444332782a70da7b48825b049f1759c32cfc13ee0abb9e5bf25`.
+Public declarations:
+
+- `Boltzmann.Molecule.measurable_definition73LiteralEquation78BottomWeight`
+- `Boltzmann.Molecule.definition73LiteralEquation78BottomWeight_nonneg`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedLIntegral_literalEquation78`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedIntegral_literalEquation78`
+
+Scope and remaining frontier: full molecules only, with the original
+well-formedness, labels, layer width, positive lowest layer, approximate
+density and admissible initial-link factor on the Q_M results. Algebra and
+measure identities retain every real epsilon and natural dimension;
+positivity is explicit wherever the nonnegative source interpretation needs
+it. The generic operator is UNWINDOWED; the whole time-domain indicator
+belongs to Q_M. No total chronological sector replaces the partial-order D.
+
+The existential regular-extension event is NOT identified with the physical
+molecule indicator. General O grazing, physical converse, strict endpoint
+and simultaneous-event exclusions, arbitrary fixed-end disintegration,
+and the separate printed-minus/proof-plus issue remain open. Whole D does
+not order unrelated atoms. No Proposition 7.5, Proposition 7.2, Theorem 1
+or full-paper closure is claimed.
+
+Six modules contain 893 lines / 47,727 bytes and twenty-four public
+declarations: six definitions and eighteen theorems, with no private
+declarations. All six prototypes passed strict default-resource compilation.
+C816 required an explicit rfl identity for the unchanged inverse-chart
+time tuple; C818 required explicit dimension arguments and the literal
+lambda test-function type for rewrite matching. C814's already committed
+scratch dependency was normalized to its production import before the
+combined compile. No premise, measure, function or conclusion changed.
+No resource limit was raised or linter disabled. Production/umbrella and
+stable-stage full-gate evidence must be recorded before the checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged;
+both external worktrees are untouched, including the independently advancing
+Section 11 worker. The existing ten-minute heartbeat remains active.
+No push, external-worker merge or usage reset is part of this checkpoint.
+
+C380 verification receipt: all six production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all seven strict logs are empty. The stable-index
+preflight passed all ten gates: 10,327 build jobs; 1,671 modules;
+1,672 trust-scanned Lean files; 3,403 internal edges; 12,879 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+15,032 blueprint declarations; nineteen English documents; 381 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent immutable saved-blob QA passed initial tree
+`e81af8799c04b50c95dad30fc4d243ec442aa856`: exactly thirteen paths,
+all twenty-four new names once in both complete duplicate-free registries,
+six frozen hashes, no private declarations, and all import-only or
+byte-identical prototype comparisons. Final explicit time-reader and
+test-type repairs preserve the original statements and measures. The
+unrelated work-split insertion remains the sole unstaged tracked change.
+
+The preflight log has 652 lines / 57,869 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`71be2920494561c11d34348fc33a2ad546ea5ec3c4e20aba722b60a8512fb962`.
+After this receipt, rerun all gates and independent saved-blob QA on the
+stable final staged index before committing locally. C819--C820 actual
+single-collision trajectory/admissibility work is ignored and uncompiled,
+outside this checkpoint's freeze and verification claim.
+
 ## CYCLE 379: literal residual and actual-reduction statement freeze (2026-09-15)
 
 Base: verified C378 commit `8f1bb9bc46f3a53e6c3246b97aa2ddd4f9e8cbcf`.
