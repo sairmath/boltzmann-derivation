@@ -23221,6 +23221,165 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 405: terminal volume and physical-final null-avoidance freeze (2026-09-15)
+
+Based on verified C404 `47731ab`, this milestone identifies genuine
+terminal readers, derives actual top-coordinate volume bounds and proves
+uniform FORWARD null-set avoidance at real physical final configurations.
+
+- C1011 proves the actual scheduled frontier after all atoms is the
+  original top end of every line. A genuine top port writes that edge;
+  any later write would contradict the actual next-bottom frontier and
+  the original top-end side/arity. Empty lines retain their single edge.
+  The existing complete history chart then makes the terminal growing-
+  live reader exactly the original top phase for ANY all-edge/time state.
+  No contact, real-time order, regularity or output alignment is supplied.
+- C1012 identifies actual normalized final physical phases with free
+  transport of original absolute top phases at exactly H + clockOrigin.
+  WHOLE strict D, through the literal inverse clock, puts all local events
+  strictly before the ORIGINAL H. The original top cell therefore contains
+  H; actual trajectory recovery supplies its phase reader there.
+  This DERIVES terminal exclusion: a path at a terminal collision would
+  instead keep the incoming value under the left-continuous convention.
+  The AE version derives D for all actual reductions from ordinary
+  physical-initial genericity, without an endpoint or label premise.
+- C1013 maps actual full joint-prefix domination through C1011's genuine
+  terminal reader and uses the already proved stopped live-volume bound.
+  The top-phase image of the actual regular joint measure, restricted to
+  ANY original state event, is below ordinary ALL-line phase volume.
+  The SAME bottom volume's finite-enumeration bridge is explicit.
+  No input domination, independence, future mass restoration, Markov
+  normalization, event measurability or finite-mass assumption is added.
+- C1014 proves the literal labels.symm coordinate reader followed by
+  coordinatewise free transport preserves ordinary configuration volume,
+  for every fixed real reading time. It uses the genuine reindexing
+  equivalence and actual free-transport measure preservation; no chart or
+  measure is replaced. The actual joint clocked-top image is consequently
+  dominated by ordinary normalized-configuration volume, on ANY event.
+- C1015 first derives zero joint mass above a measurable physical target
+  null set. The actual joint law is the original raw kernel integrated
+  against the SAME ordinary ALL-bottom volume. The nonnegative integral-
+  zero theorem gives zero raw fiber mass only AE, never at every bottom.
+  A finite conjunction puts ALL normalized labels after one bottom AE.
+  The genuine actual-reduction Dirac law then excludes that null set
+  for every matching actual reduction's clocked original top tuple.
+  All actual particle counts/horizons follow AE; the tuple is still
+  normalized by original molecular lines, not by arbitrary actual N.
+- C1016 transfers this all-label bottom exclusion through the genuine
+  physical-initial charts, retaining ALL output labelings. Only then is
+  the actual reduction's labeling chosen for input and output. Its actual
+  initial-coordinate theorem derives the bottom match, and C1012 gives
+  the real final configuration at the ORIGINAL H with strict terminal
+  exclusion derived. A fixed measurable target-null set, molecule,
+  dimension, diameter and positive width precede physical-initial AE;
+  ALL actual normalized reductions starting there follow that AE.
+  No measurable choice of trajectory/reduction is needed.
+
+The result is uniform FORWARD null-set pullback for actual reductions,
+not a constructed prescribed flow or a claim of reduction existence.
+It does not give null images of bad INITIAL sets, identify independently
+chosen history oracles, or upgrade AE flow equality to all-output literal
+input-fiber-sum identities.
+
+The next necessary Proposition-7.5 gap is semantic: the selected
+Definition-3.17 relative view is not yet identified with the actual
+completed-before prefix. The existing original-horizon prefix/reduction
+results do not supply the literal Footnote-6 variable-terminal interface.
+Strictly before the first layer endpoint (terminal < tau), the latter
+forces a zero-layer candidate, which requires no collision; a history
+already containing a collision before that terminal would not fit.
+No source-convention correction is silently made,
+and no inhabited counterexample or paper inconsistency is claimed here.
+This obstruction is retained while independent Section-5 and remainder
+dependencies are audited for the strongest non-blocked proof milestone.
+
+For Lemmas 5.5--5.6 and their exact consumers, forward null avoidance
+does not discharge full/component flow comparison or pointwise support
+agreement in literal input-fiber sums. The printed plus-(3.13)/minus-(7.8)
+input bridge and arbitrary fixed-end parameters also remain separate.
+No unrestricted physical Delta, Proposition 7.5, Proposition 7.2 or
+Theorem 1 closure is claimed.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1, 3.3, 3.5--3.8,
+3.22 and 7.3, Remarks 3.24, 7.4 and 7.6, and Proposition 7.5,
+printed pages 25--28, 32--33 and 64--67. The frontier audit also reread
+Definitions 3.15--3.17 with Footnote 6 and Lemmas 5.5--5.6 against their
+actual Lean consumers. Original carrier, germ, clock and reference-volume
+contracts were preserved. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All six final scratch files passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and DEFAULT resources. Independent complete-
+source/direct-API QA passed. C1015 replaces unsuccessful automation by
+the explicit genuine free-transport measurability composition; C1016 only
+marks an implicitly used bound certificate name with an underscore.
+Exact repair reversal recovers reviewed sources. Production normalizes
+six scratch imports (+42 bytes), including the already committed C1004
+dependency of C1012. No public statement, carrier, measure, normalization
+or quantifier changes; no trust device, resource increase or linter
+suppression. Root owns compilation, production, registration and Git.
+
+The unrelated 41-line work-split edit stays unstaged and byte-identical.
+This staging snapshot observes the independent Section 11 worker at
+`9626834ab2a8d2f92b19db28eac04a18a87247a0` with a clean checkout;
+Claude remains `a2156fd7fe09b1cc2ffdc30193df6517016813db` with its
+existing four statuses. Neither worker is altered or merged here; their
+later independent progress is outside this checkpoint. No push or usage reset.
+
+Production freeze: 738 lines / 38,114 bytes; ten public theorems,
+one private persistence theorem and no definitions.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/Molecule/Definition73TerminalGrowingLiveTopPhase.lean` | 163 | 8653 | `f733ec82c475e46aa18e335709b1fac83b15a2aa0bac30face43de1112be98d0` |
+| `Boltzmann/Molecule/Definition73ActualReductionFinalCoordinates.lean` | 130 | 6429 | `03dc429d08872b7cf5b256cad3da3f88a61d306a685ce69ab042d981cc4db375` |
+| `Boltzmann/Molecule/Definition73RegularJointTopVolumeDomination.lean` | 98 | 5092 | `89da102ae297e7b669fda27d64fcd573ee14df03dc34cda28109dfed1bd187c9` |
+| `Boltzmann/Molecule/Definition73ClockedTopConfigurationDomination.lean` | 106 | 5102 | `d71687eb20269790c74899d58e7ee8dfd2e894ece59f9df994383b87ccf6f60a` |
+| `Boltzmann/Molecule/Definition73ActualReductionTopNullAvoidance.lean` | 144 | 7956 | `ce4a4e697a5c5535e2e87d9ef4e041178433285e7edfbe2871c2375d902dd814` |
+| `Boltzmann/Molecule/Definition73PhysicalFinalNullAvoidance.lean` | 97 | 4882 | `e2012366d574f1b37fe6350b764ae8f41050d89a2e5039942d63ac9d11584292` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledFrontierEdges_terminal`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73GrowingLivePhaseReader_terminal_of_state`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.finalPhase_eq_freeTransport_absoluteTop_of_mem_realAssociatedTimeDomain`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73PhysicalInitial_actualReduction_finalPhase_eq_absoluteTop`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledRegularJointMeasure_restrict_map_top_le_volume`
+- `Boltzmann.Molecule.measurePreserving_definition73ClockedLineConfiguration`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledRegularJointMeasure_restrict_map_clockedTop_le_volume`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73RawBottomBoundaryKernel_clockedTop_preimage_null`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73BottomEndPhase_actualReduction_clockedTop_notMem_of_volume_null`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73PhysicalInitial_actualReduction_final_notMem_of_volume_null`
+
+C405 preflight and independent saved-blob receipt:
+- Base commit: `47731ab2f495c5a05d8def1efaa34159c38fd122`.
+- Reviewed staged tree: `c72a81b49562a4315bc4fba32a6ce496389588a2`.
+- All six production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and seven empty logs.
+- The corrected stable-stage preflight passed all ten checks: 10,525 jobs,
+  1,869 modules, 1,870 trust-audited Lean files, 3,868 internal import edges,
+  13,432 public axiom-audit declarations and 15,585 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c405.l78GaC/verify-preflight-corrected.log`;
+  645 lines / 57,296 bytes; SHA256
+  `9a77c62475b7bbbfdf85dd6e036a774798522428c7923d28133260ab4f64d3e7`.
+- Independent immutable saved-blob QA passed the exact thirteen-path
+  scope, six source hashes, 738-line / 38,114-byte census, ten public
+  theorems, one private persistence theorem and zero definitions.
+  Registrations are exact and duplicate-free; document histories remain
+  byte-preserved except the authorized current handoff frontier.
+  Six import-only normalizations add exactly 42 bytes.
+- Actual terminal phases and original-horizon final configurations are
+  identified; genuine joint volume domination yields uniform FORWARD
+  physical-final null-set avoidance, without prescribed-flow existence.
+- The first-band obstruction is restricted to terminal < tau, retaining
+  the closed-band endpoint distinction from the literal locked source.
+- The unrelated 41-line work-split edit and both workers remain untouched.
+- This identical receipt enters all four documents; final stable-stage
+  verification and independent receipt-delta QA precede local commit.
+
 ## CYCLE 404: actual recovery, initial coordinates and physical-fiber freeze (2026-09-15)
 
 Based on verified C403 `077a529`, this milestone recovers actual
