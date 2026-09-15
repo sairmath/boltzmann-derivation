@@ -833,26 +833,49 @@ selected layer choices in the literal Section 11 statement.
 
 ## Verification and commit records
 
-This source-integration checkpoint is undergoing the full ten-stage script.
-The previous successful full run was at
-`e4b3d77fdbc64a73379004ad4d0368bbc909e7c1`, with log SHA256
-`0711feba9116a2fd500d080107c4cea0f1f50e5b1da4b0c8543356f0545a456c`.
-The current original no-loss Proposition 11.24 remains open. The requested
-fifteen-minute heartbeat remains active and direct work continues locally.
+This is a verified direct continuation checkpoint. The original no-loss
+Proposition 11.24 remains open. The requested fifteen-minute heartbeat
+remains active and direct mathematical work continues locally.
+
+`bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
+`eb2641a23594adb3e56e13cc39e9408b6cd1c696`. The successful log includes:
+
+- Build completed successfully (10396 jobs).
+- Umbrella import check passed (1740 modules).
+- Trust audit passed (1741 Lean files).
+- Import-layer check passed (1740 modules, 3529 internal edges).
+- Axiom audit passed (13445 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
+- English-documentation check passed (20 files).
+- Documentation-link check passed (20 files, 205 local links).
+- Blueprint declaration check passed (15598 declarations).
 
 All 194 production sources match successful executions of
 `lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
 The new consolidated manifest rechecks 192 unchanged source/log records
 and archives the two new strict executions with empty warning/error output.
-No production source or object writer is active during the full build.
+All production source and object writers were frozen during the full build.
 The umbrella and both public declaration registries include all 1,393 names.
+
+The optional Examples target is absent, as reported by the existing script.
+The per-production strict records cover every Toy module. The public axiom
+audit permits only Classical.choice, Quot.sound and propext. This later
+status-only commit preserves the fully verified production and integration
+content; documentation, source/log hashes, inventory, scope and cleanliness
+are checked again after recording this status.
 
 Current artifacts are in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-025`.
-They include the strict compilation records, independent reviews, and
-new analytic reports. Earlier referenced logs remain in their original
-immutable verification directories. The complete commit sequence and
-source/public inventories will be frozen after successful verification.
+They include the complete commit sequence, all 194 source hashes and 1,393
+explicit public names, strict compilation records, independent reviews,
+and new analytic reports. Earlier referenced logs remain in their original
+immutable verification directories. Ordinary mathematical diagnostics are
+never counted as production Lean declarations.
+
+| Artifact | SHA256 |
+| --- | --- |
+| `full-verify.log` | `468c800ceca620aba620935246087a05f6855999e4068dcb90114651e5475dea` |
+| `production-strict-manifest.json` | `5d0302a557009da5edc0adb8544156bc721b73deb3ce047c7c7a775174b79678` |
+| `production-strict-run.log` | `4ae24796b6a959ad56cc5db281d3e2173fc4495a78fae436d4fa55a288f2dcd4` |
 
 ### Commit sequence through source integration
 
@@ -937,6 +960,7 @@ The artifact `commits.txt` also includes the later status-only commit.
 | `22956ba` | Record the verified quantitative scaling exclusion checkpoint |
 | `a1b711d` | Prove toy goodness from actual outgoing velocity pairs |
 | `ebf60a1` | Derive outgoing goodness gaps from actual collision coefficients |
+| `eb2641a` | Register collision-based toy goodness and exact construction scope |
 
 ## Source and explicit public declaration inventory
 
