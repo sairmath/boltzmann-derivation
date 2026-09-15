@@ -1,14 +1,109 @@
 # Alexander and BFK source formalization
 
-## Current external-theorem scope (2026-09-15)
+## Superseding objective: both supplied TeX files in full
 
-The user explicitly narrowed the autonomous objective to proving the
+The user corrected the scope after checkpoint `2ba3c40`: ordinary external
+Euclidean closure is not completion of both supplied TeX files. The
+[complete supplied-TeX coverage ledger](ALEXANDER_BFK_TEX_COVERAGE.md)
+now controls completion, including E/truncated dynamics, signed transfer
+operators, integral preservation and cluster constraints. Historical
+narrow-scope closure below remains a verified partial result only.
+The full supplied-TeX objective is OPEN, and its heartbeat is active.
+
+### Verified resumed actual-fiber checkpoint
+
+The new reverse decoder consumes canonical representatives of actual
+unordered colliding pairs in reverse time order. Its realization predicate
+retains the literal collision clocks, oriented normals and open free-flight
+gaps. The observation is incoming: collisions strictly before it are
+decoded, a collision at the observation is not, and a zero-time collision
+is included whenever the observation is positive. Finite collision carriers
+are enumerated at their actual maxima; no inverse witness or collision
+word is supplied by the final flow caller.
+
+The proved physical BFK bound restricts the word length to
+`floor (bFKCollisionBound N)`. Decoding all words up to that length yields
+an explicit finite candidate image containing every genuine initial state.
+This proves actual finite fibers, not global injectivity or segment equality
+inferred from cardinalities. Consequently every real-valued input has
+summable signed fiber series at every target and time, and the genuine
+intermediate-state equivalence proves the E signed operator semigroup.
+The same invariant-domain raw E representative is used in all three claims.
+
+The modified-flow version retains its explicitly constructed exceptional
+set and stationary fallback. It applies to every supplied history-dependent
+governing property. This does not validate a truncation oracle or infer a
+history-dependent semigroup. The null-image continuation uses actual
+differentiable rational words and the finite-dimensional Haar null-image
+theorem, followed by a countable cover. No measurable selection of the
+governing rule is silently assumed. Its proved input-representative
+congruence for signed fiber sums is not integral preservation.
+
+Exact physical assumptions are finite labeled Euclidean configurations,
+`2 <= d`, positive diameter, nonnegative observation clocks, and the
+displayed source certificate laws. Pure decoder and finite-set lemmas use
+only the explicitly displayed weaker assumptions; the E-certificate itself
+retains dimension and positive diameter. No input integrability or caller
+summability hypothesis is needed for the signed series. The BFK strictness
+counterexample uses two particles, source unit diameter, actual reflected
+velocities and two positive unit-length flights. Both supplied TeX files
+remain unchanged.
+
+All seven new source modules pass strict actual-path compilation on their
+final bytes. Their 37 new explicit public declarations are registered
+exactly once; the updated task inventory has 223 modules and 1,321 public
+declarations. The unchanged full gate passed all ten checks with exit code
+zero in 449.283 seconds: 10,268 build jobs, 1,612 modules, 1,613 trust-audited
+Lean files, 3,350 internal import edges, 10,546 axiom-audited declarations
+using only the three permitted standard axioms, and 12,699 blueprint
+declarations. The optional examples target is absent and was explicitly
+skipped by the unchanged gate. The verbatim
+[full verification log](ALEXANDER_BFK_FULL_TEX_FIBERS_VERIFY.log) and
+[runner result](ALEXANDER_BFK_FULL_TEX_FIBERS_VERIFY.json) are retained.
+Their SHA-256 values are respectively
+`4f59b60028ebfc05d9487a93b42490ab47ef6bbcebbce141dc31bb60e0186626`
+and `9eb857c46842547bf7e72198fb8b906b0811f2fceb1c860dce6ddc5cd9e2c135`.
+All nine [strict actual-path checks](ALEXANDER_BFK_FULL_TEX_FIBERS_STRICT.json)
+pass on unchanged final source bytes, including the seven new proof
+modules, generated umbrella and complete axiom audit. The strict record
+SHA-256 is `e9316fd2f32942e67bcd415540c378c413a455d97727590459e13f88f09ae81e`.
+All seven [individual real builds](ALEXANDER_BFK_FULL_TEX_FIBERS_BUILDS.json)
+also pass, with their original runner results retained byte-for-byte.
+The [declaration inventory](ALEXANDER_BFK_DECLARATIONS.md) gives exact
+signatures, public names and source hashes; the
+[delivery manifest](ALEXANDER_BFK_SHA256.txt) covers all changed artifacts,
+excluding its own digest. Delivery remains on the existing milestone branch,
+as author and committer `sairmath <math@sair.foundation>`, without rebasing
+or modifying protected parallel work. This is an incremental checkpoint,
+not full supplied-TeX closure.
+The complete full-TeX objective is not declared closed by this checkpoint.
+
+### Next exact proof boundary
+
+Alexander (4) still needs a measurable partition for the ACTUAL selected
+E and truncated collision histories, followed by signed integrability and
+the exact all-preimage integral identity for those same flow maps. Smooth
+countable branch covers and null-image/null-preimage results do not by
+themselves make arbitrary branch selection measurable. For E, build open
+finite-window chronology tests by excluding the CLOSED non-strict enabled
+contact locus on compact flights; permit initial overlaps and outgoing
+transparent contacts. The existing ordinary chronology domain requires
+strict separation of other pairs and is therefore not a substitute.
+For truncation, preserve the source history-local C-reduction and both
+explicit atom/particle-line readings until their actual semantic bridge is
+proved. These pending statements cannot be replaced by a certificate
+which simply includes the desired conclusion as a field.
+
+## Historical narrower external-theorem scope (2026-09-15)
+
+The earlier checkpoint interpreted the autonomous objective as proving the
 external Alexander/BFK results directly, using the original publications
 and the two supplied proof texts. Deng--Hani--Ma is background for the
 existing trajectory vocabulary, not an additional completion criterion.
 Its internal C-reduction, molecule, cluster/recollision, and downstream
-proposition obligations are outside this task. Earlier checkpoint records
-below retain their historical scope; this section supersedes that scope.
+proposition obligations were excluded by that narrower interpretation.
+The full supplied-TeX coverage ledger above supersedes this interpretation
+where those dependencies are necessary for statements in the supplied texts.
 
 The current physical scope is finitely many equal-mass, equal-diameter
 spheres in Euclidean space. This is neither the full infinite-system
@@ -16,11 +111,11 @@ Alexander thesis nor all unequal-mass, unequal-radius or curved-space BFK
 results. The full real-time and measure-preserving-flow conclusions are
 not silently replaced by forward trajectory existence.
 
-Mathematical and verification closure for this precise finite equal-sphere,
+Mathematical and verification closure for that precise finite equal-sphere,
 wall-free Euclidean scope is recorded in the final checkpoint below.
-Historical partial-checkpoint warnings remain as history, not as current
-obstructions. Broader source theorems and Deng internal work remain
-outside the stated objective.
+The record is a historical partial result, not completion of the current
+full supplied-TeX objective. Broader source theorems absent from the two
+supplied texts remain outside this finite equal-sphere specialization.
 
 ### Primary publication review
 

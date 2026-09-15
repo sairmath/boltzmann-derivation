@@ -1,5 +1,27 @@
 # Progress log
 
+## 2026-09-15: full supplied-TeX scope resumed, not yet complete
+
+The user rejected treating checkpoint `2ba3c40`'s ordinary external-flow
+scope as completion of both supplied files. The full task is OPEN.
+The [coverage ledger](ALEXANDER_BFK_TEX_COVERAGE.md) includes every main
+statement and the exact pending E/truncated transfer and semantic work.
+Seven new modules with 37 explicit public declarations pass strict
+actual-path compilation: actual backward-word decoding and enumeration,
+finite E and constructed modified fibers, signed E operator semigroup,
+modified null images and signed input-AE congruence, and the physical
+two-particle boundary strictness counterexample. Registration is exact
+once across the 223-module/1,321-declaration task inventory. The unchanged
+full gate passed all ten checks, exit zero, in 449.283 seconds: 10,268
+build jobs, 10,546 audited declarations and 12,699 blueprint declarations.
+All nine final strict checks, all seven individual real builds, exact-once
+registration and source/declaration inventory audits also pass. Immutable
+evidence and source hashes are retained in the source/handoff record. The
+checkpoint is delivered on the existing authorized branch as author and
+committer `sairmath <math@sair.foundation>`; it is not full supplied-TeX closure.
+The corrected ten-minute heartbeat is active. No protected parallel work
+or supplied LaTeX source has been changed.
+
 ## 2026-09-15: verified finite Euclidean external-theorem closure
 
 Verified checkpoint `af052f3b5513bec422fa809e50d18a5e10588c3d` is pushed
