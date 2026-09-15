@@ -37,8 +37,9 @@ pieces inspect isolated atoms, and collision feasibility of the chain.
 This continuation adds three production files with nine public declarations:
 isolated-coordinate support transfer, an open neighborhood with uniform
 goodness on all original cuts, and an actual open-cell/complement splitting
-of the same supplied literal equation-(7.8) input. The production inventory
-is now 191 modules and 1,382 explicit public declarations. The generic
+of the same supplied literal equation-(7.8) input. A further quantitative
+continuation adds one module and four public names. The production inventory
+is now 192 modules and 1,386 explicit public declarations. The generic
 support results and the actual chain specialization have passed strict
 compilation. They do not prove the missing upper-atom incidence or close
 the original no-loss Proposition 11.24.
@@ -733,7 +734,43 @@ arbitrarily-small-epsilon all-33 goodness or the large selected-scale case.
 No numerical failure is used as an impossibility proof. The report and
 exact certificate/checker are archived with this continuation's artifacts.
 
+### Quantitative scaling exclusion: compiled
+
+`ToyGoodnessScaling` proves directly from the existing exponent that
+`q = epsilon^upsilon` satisfies `q^(3^(d+1)) = epsilon`. For every natural
+dimension, if epsilon>0, 0<=delta<=1, G>=0 and `G*delta^2<1`, the two
+inequalities `q<=delta` and `q<=G*epsilon` are incompatible. The proof uses
+`3<=3^(d+1)` and `0<q<=1` to get `epsilon<=q^3`, then obtains the strict
+contradiction `q<=q*(G*delta^2)<q`.
+
+The source-facing application takes one actual supported reader and bounds
+its distinct atom-time pairs in the supplied A and its distinct original
+same-atom end-edge velocity pairs. It extracts the original witnesses of
+`ToyGoodThirtyThreeB` and evaluates their two support-wide inequalities at
+that reader. Thus the bounds exclude actual B-goodness. For a genuine B
+shape, the A alternative is separately excluded by that shape's original
+definition, so the full good-33 predicate is false as well. The concrete
+bounds `delta=11/18` and `G=2` are discharged exactly, using
+`2*(11/18)^2=121/162<1`. No physical state or Q support is constructed.
+
+The separate rational-state diagnostic supplies a concrete proposed B
+shape on original n=3 atoms S={0,1,3,4}, A={3,4}. Its internal bond is
+original edge 4; its fixed ports 14 and 16 carry original edges 3 and 5.
+Removing either atom gives opposite-direction fixed ends at the other,
+so neither auxiliary singleton is of type Two. Ordinary exact arithmetic
+finds time gap 11/18 and bounds all six candidate same-atom end-velocity
+gaps by 2. The topology and rational-data encoding of this diagnostic are
+not additional Lean production certificates. The newly compiled theorem
+proves the general implication once the displayed original-piece bounds
+are supplied; it is not an unconditional theorem about that external JSON.
+It excludes a fixed-time pure-epsilon-scaling approach, not all regular
+states or the missing upper-atom incidence in Proposition 11.24.
+
 ## Verification and commit records
+
+The recorded full verification below is the preceding three-file support
+checkpoint. The new scaling module has passed strict compilation; its
+complete integration verification will be recorded after the script ends.
 
 This is a verified direct continuation checkpoint. The original no-loss
 Proposition 11.24 remains open, and the user-requested fifteen-minute
@@ -864,7 +901,7 @@ The artifact `commits.txt` also includes the later status-only commit.
 
 ## Source and explicit public declaration inventory
 
-The 191 production modules below declare 1382 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 192 production modules below declare 1386 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyBasic.lean
 
@@ -1431,6 +1468,17 @@ Boltzmann.Molecule.RawIncidence.ToyMainStep.refinement_nested_good_count
 Boltzmann.Molecule.RawIncidence.ToyMainRun.refinement_nested_good_count
 Boltzmann.Molecule.RawIncidence.toy_equation1102_nested_good
 Boltzmann.Molecule.RawIncidence.toy_equation1106_nested_good
+```
+
+### ToyGoodnessScaling.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyGoodnessScaling.lean) | SHA256: `e1cc7f05a1d1344c8f8724dfbbc566f8fc2f93bc751ef69366e66e7d85436dbc`
+
+```text
+Boltzmann.Molecule.toy_initialLinkFarFactor_scaling_incompatible
+Boltzmann.Molecule.RawIncidence.toy_not_goodThirtyThreeB_of_scaling
+Boltzmann.Molecule.RawIncidence.toy_not_goodThirtyThree_of_B_scaling
+Boltzmann.Molecule.RawIncidence.toy_not_goodThirtyThree_of_B_scaling_two
 ```
 
 ### ToyGoodnessSeparation.lean
