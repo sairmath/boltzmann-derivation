@@ -37122,6 +37122,153 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 413: exact unweighted outer correspondence away from layer one (2026-09-15)
+
+Based on verified C412 `fe4453d`, this milestone closes the exact
+UNWEIGHTED outer marked-class correspondence at ell != 1, on the original
+existing carriers. The forward map is the existing class-choice decoder;
+the inverse is proved equal to the existing actual finite-assembly section.
+The first physical layer and the class-varying weighted identity remain
+separate obligations.
+
+- C1053 derives actual original component isomorphisms from equality of
+  the complete forward class choice. The discarded-root equivalence
+  preserves each original natural label. Quotient exactness gives the
+  retained marked isomorphism and the normalized single isomorphisms.
+  Equality of the ORIGINAL root labels identifies their normalization
+  swaps; injectivity cancels that same swap to recover the original
+  root-label laws. The SAME chosen component isomorphisms preserve the
+  previous marking: the retained law is stored, and both single-side
+  membership assertions are false by actual discarded-component facts.
+- C1054 upgrades C412's unchanged full molecule-data gluing to the existing
+  marked isomorphism. Root status is reflected by the actual restriction,
+  and inherited labels and the literal component-family line square give
+  global root-label and previous-membership laws. The dataIso and line-map
+  readers expose exactly the existing constructions. Both original-link
+  coverage premises remain explicit; no all-label preservation or fixed
+  none-slot condition is added.
+- C1055 proves that ell != 1 forces the ORIGINAL entire initial-link
+  finset to be empty. Exact-F gives the actual bound ellLo = ell and the
+  original well-formedness forces ellLo = 1 for every link identity.
+  This proves, rather than assumes, both canonical-slot coverage laws
+  used in marked gluing. No time shift or deleted-link carrier is used.
+- C1056 combines these results. Equal actual class choices give a genuine
+  marked isomorphism under explicit two-sided link coverage at any layer,
+  and without that additional premise when ell != 1. Quotient induction
+  therefore proves injectivity of the existing marked-class decoder on
+  those layers. Its already-proved surjectivity supplies the equivalence;
+  the forward reader is literal, and the inverse reader proves equality
+  with C410's actual finite-assembly section.
+
+No local isomorphism or ambient-alignment premise remains in the
+ell != 1 decoder injectivity or class equivalence. Both sides are the
+original outer marked quotient and original independent component-class
+choice, not ambient-coherent image subtypes. Exact-F already requires
+ell >= 1; this does not supply an inhabited layer-zero example.
+
+The initial-link boundary is now localized to ell = 1. Original complete
+components ignore initial links; arbitrary previous marking does not prove
+that every link is internal to a canonical slot. Retained-to-retained links
+remain in the residual. C411's incident-label marking condition is still a
+sufficient special case, not a replacement of the unrestricted carrier.
+No new inhabited counterexample or source impossibility result is claimed.
+Next prove actual section-image link coverage and determine the remaining
+first-layer contract, without discarding original links.
+
+Locked source: arXiv:2408.07818v3, Definition 3.1(3), p. 26; Definition
+3.3, pp. 26--27; Definition 5.7, p. 41; Definition 5.14 and complete
+Proposition 5.16, pp. 49--54, especially the component correspondence
+preceding (5.58) and the explicit class-varying Fun warning after (5.61).
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All four scratch modules passed strict trust-zero Lean, warnings as errors,
+autoImplicit false and default resources unchanged on their first runs.
+Independent complete source/direct-API QA passed. Five production import
+substitutions add 45 bytes. No proof repair, resource increase, linter
+suppression, trust device or changed source premise was needed.
+
+The equivalence is UNWEIGHTED. Proposition 5.16 still needs the first-layer
+outer correspondence and label-average reindexing for class-varying Fun,
+pointwise Penrose product (5.59), quantitative (5.46) enumeration and
+physical operator/L1 realization. Forward final-null avoidance gives no
+bad-initial-set null-image theorem. Prescribed-history/Footnote-6, signs
+and fixed-end parameters remain. Pointwise Gaussian caps give
+all-dimensional classical solutions; original Bol-seminorm conversion and
+Step-3 remainder upgrade still need lattice-ball coverage (d <= 4).
+No changed seminorm, uncontrolled B0 dependence, Proposition 7.5,
+Proposition 7.2 or Theorem 1 closure.
+
+Both external workers are preserved without modification or merge. Their
+C412 verification snapshot was Section 11 at
+`9626834ab2a8d2f92b19db28eac04a18a87247a0`, clean, and Claude at
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with four existing statuses.
+Later independent worker progress is outside this checkpoint. The unrelated
+41-line work-split edit remains unstaged and byte-identical. Root owns
+compilation, registries and Git. No push or usage reset.
+
+Production freeze: 566 lines / 30,466 bytes; seventeen public declarations
+(eight definitions and nine theorems), three private definitions and one
+private theorem.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514EqualClassChoiceComponents.lean` | 199 | 10421 | `e92ced4a34a171fe2f713ef0c93ab71c984d92393ec3d84728dbe1b5648c5375` |
+| `Boltzmann/HardSphere/Definition514ComponentFamilyMarkedIsoGluing.lean` | 162 | 9438 | `8fa76bbe1e74921fc895e0431e47b757d67f6c7508a8449f6e34c0c5beabfe7d` |
+| `Boltzmann/HardSphere/Definition514LaterLayerMarkedGluing.lean` | 84 | 4048 | `7c06d2083dd5a4bd08cf60cc51e603596697caf2a475d56855a93e9c50ce2924` |
+| `Boltzmann/HardSphere/Definition514LaterLayerOuterClassEquiv.lean` | 121 | 6559 | `5185fd6b18111de8ffc62f1fcea0e223a4ac23c560d3f0bc5d8f5cc8281e808c` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514EqualForwardClassChoiceSingleRootEquiv`
+- `Boltzmann.HardSphere.definition514EqualForwardClassChoiceSingleRootEquiv_label`
+- `Boltzmann.HardSphere.definition514EqualForwardClassChoiceComponentEquiv`
+- `Boltzmann.HardSphere.definition514EqualForwardClassChoiceComponentIso`
+- `Boltzmann.HardSphere.definition514EqualForwardClassChoiceComponentIso_previous_mem`
+- `Boltzmann.HardSphere.definition514ComponentFamilyMarkedIsoOfInternalLinkCoverage`
+- `Boltzmann.HardSphere.definition514ComponentFamilyMarkedIsoOfInternalLinkCoverage_dataIso`
+- `Boltzmann.HardSphere.definition514ComponentFamilyMarkedIsoOfInternalLinkCoverage_line_map`
+- `Boltzmann.HardSphere.definition57ExactFAtRoot_linkFinset_eq_empty_of_layer_ne_one`
+- `Boltzmann.HardSphere.definition514ComponentLinksInternal_of_layer_ne_one`
+- `Boltzmann.HardSphere.definition514ComponentFamilyMarkedIsoOfLayerNeOne`
+- `Boltzmann.HardSphere.definition514MarkedIsoOfEqualClassChoiceOfInternalLinkCoverage`
+- `Boltzmann.HardSphere.definition514MarkedIsoOfEqualClassChoiceOfLayerNeOne`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceDecoder_injective_of_layer_ne_one`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceEquivOfLayerNeOne`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceEquivOfLayerNeOne_apply`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceEquivOfLayerNeOne_symm_apply`
+
+C413 preflight and independent saved-blob receipt:
+
+- Base commit: `fe4453d1f0a33e4fc805487f1bdcb44dfaa1fd35`.
+- Reviewed staged tree: `3cfac868efdc76cc8ee6011a233bfc1efe589496`.
+- All four production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and five empty logs.
+- The stable-stage preflight passed all ten checks: 10,565 build jobs,
+  1,909 modules, 1,910 trust-audited Lean files, 3,953 internal import edges,
+  13,541 public axiom-audit declarations and 15,694 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c413.PbIzoD/verify-preflight.log`;
+  650 lines / 57,685 bytes; SHA256
+  `b6ed71cde9e02edee51a56a0c78885bb67df15cf31a1d38f771115f9adb124f9`.
+- Independent immutable saved-blob QA passed the exact eleven-path scope,
+  four source hashes, 566-line / 30,466-byte census and seventeen public
+  declarations (eight definitions and nine theorems). Three private
+  definitions and one private theorem are excluded from both exact
+  duplicate-free public registries. Five import substitutions recover
+  the audited scratch, adding 45 bytes. Historical documents recover
+  except the current frontier.
+- The original unweighted marked-class decoder is now a proved
+  equivalence at ell != 1, with the existing actual section as its inverse.
+  Layer-one coverage/correspondence, class-varying weighted (5.61),
+  pointwise physical factorization and numbered-result closure remain.
+- The unrelated 41-line work-split edit is unstaged and byte-identical.
+  Both external workers are untouched. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-delta QA precede local commit.
+
 ## CYCLE 412: complete component data gluing with explicit link coverage (2026-09-15)
 
 Based on verified C411 `90e7025`, this milestone reconstructs a genuine
