@@ -23221,6 +23221,65 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 358: smallest-atom structural and closed-time statement freeze (2026-09-14)
+
+Base: verified worker merge `0bff1e4`, including C357. Locked source:
+Definition 7.3 and Proposition 7.5 proof parts 2--3, printed pages 64--67.
+Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All source paths below are relative to `Boltzmann/Molecule/`.
+
+| Source | Lines | Bytes | Public declarations | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `Definition75AtomKindRetag.lean` | 792 | 31351 | 80 | `8c6d6bf37ce8ddde76e6600b2341298bc342419b60f8628705927a1563412995` |
+| `Definition75SmallestOAtomInheritedSchedule.lean` | 438 | 18342 | 22 | `fd4507a4db6bb19634a3b9c431f3bf613b6e068770ca56a384c94a66615d3d29` |
+| `Definition75SmallestOAtomTimeReindex.lean` | 197 | 8449 | 11 | `e257c8feaf9d13cbca676284b9cf58a6230f4cf7b94aea51d757248730338628` |
+| `Definition75SmallestOAtomClosedTimeDomainReindex.lean` | 473 | 21898 | 19 | `14594bf870c8c46f4cc581086892679e80b93b6db9c66c94fee08d2468cf91e6` |
+| `Definition75SmallestAtomStructuralBridge.lean` | 374 | 15696 | 54 | `bb476272f1378e297a8333fd7a5d6aeb9494fb266c021363e0307c6c5e17a4d0` |
+
+The 186 public names include the generic input's constructor and five
+projections and exclude the schedule's one private helper.
+
+The O-input retains source well-formedness/fullness, a child-before-parent
+schedule, literal zero index and O-kind certificate. The generic input
+omits only that kind certificate and records the original removed kind.
+Its deletion certificate visibly starts at the retagged source. Target
+layer compatibility requires source layer compatibility.
+
+The explicit measurable equivalence identifies each actual atom coordinate.
+Source measure is finite-product real Lebesgue volume; target measure is
+real Lebesgue volume times actual target atom-time volume. No Jacobian,
+factorial or epsilon factor is omitted. Change of variables requires no
+integrand-measurability premise; Tonelli requires `Measurable F`. The target
+lower bound is the head time; the empty target is included. Independent
+review passed the pointwise domain and measure/integral statements.
+
+The closed-time theorems remain stated for the O-input. The generic C/O
+structural wrapper does not yet expose their original-source time API.
+Strict-endpoint replacement under singular kernels, phase-space transport,
+physical indicators, equations (7.13)/(7.15), Proposition 7.5 and Theorem 1
+remain open. The external cutting worker's files and the unrelated unstaged
+`docs/PARALLEL_WORK_SPLIT.md` edit are preserved. No push is authorized.
+
+C358 verification receipt: all five production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. The staged ten-gate script passed: 10,207 build jobs, 1,551
+production modules, 1,552 trust-scanned Lean files, 3,179 internal import
+edges, 12,238 axiom-audited public declarations and 14,391 blueprint names.
+Only `propext`, `Classical.choice` and `Quot.sound` occur in the axiom
+surface. English checks passed for nineteen documents and link checks for
+379 files with eleven local links. The absent Examples target was skipped
+by the standard script.
+
+The 648-line, 57,522-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`afc12a7cee715bc4959bea6f7052a4643acab5d3a35882fc2e4bbd823876a120`.
+Independent staged QA passed exact 186-name registration, every frozen
+source hash/count, scope calibration and exclusion of unrelated changes.
+After saving this receipt, rerun the same gates on the final staged index
+before the local checkpoint. The production source freeze is unchanged.
+
 ## CYCLE 357: smallest-O-atom-removal statement freeze (2026-09-14)
 
 Base: verified C356 at `958bb6d`. Locked-paper SHA256:

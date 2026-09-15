@@ -19462,6 +19462,50 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 358: Proposition-7.5 structural and time-coordinate source map (2026-09-14)
+
+Base: verified worker merge `0bff1e4`, including C357. Locked source:
+Definition 7.3 and Proposition 7.5 proof parts 2--3, printed pages 64--67.
+Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Production module | Exact scope |
+| --- | --- | --- |
+| Kind-neutral structural reduction | `Definition75AtomKindRetag` | Changes only the removed atom's kind; exact carrier/incidence/layer/link and well-formedness transport. |
+| Inherited total order in proof part 3 | `Definition75SmallestOAtomInheritedSchedule` | Positive source index order isomorphism and actual target linearization; parent/path reflection and conditional layer compatibility. |
+| Separating the removed atom's time | `Definition75SmallestOAtomTimeReindex` | Literal head--tail measurable equivalence and product Lebesgue-volume preservation. |
+| The `tMin := t_n` step in (7.14), at closed-time level | `Definition75SmallestOAtomClosedTimeDomainReindex` | Complete closed-domain equivalence, restricted measure, change of variables and measurable-integrand Tonelli with dependent tail domain. |
+| Original-source retained data for either C/O kind | `Definition75SmallestAtomStructuralBridge` | Original removed kind, retained-atom equivalence, retained kinds/order/layers; certified O-deletion only from the retagged source. |
+
+These are implementation bridges, not the paper's complete integral identity.
+Exactly 186 public names are registered in the two declaration ledgers;
+the source hashes and explicit premises are in the C358 statement freeze.
+
+The closed-time theorems remain stated for the O-input. The generic C/O
+structural wrapper does not yet expose their original-source time API.
+Strict-endpoint replacement under singular kernels, phase-space transport,
+physical indicators, equations (7.13)/(7.15), Proposition 7.5 and Theorem 1
+remain open. The external cutting worker's files and the unrelated unstaged
+`docs/PARALLEL_WORK_SPLIT.md` edit are preserved. No push is authorized.
+
+C358 verification receipt: all five production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. The staged ten-gate script passed: 10,207 build jobs, 1,551
+production modules, 1,552 trust-scanned Lean files, 3,179 internal import
+edges, 12,238 axiom-audited public declarations and 14,391 blueprint names.
+Only `propext`, `Classical.choice` and `Quot.sound` occur in the axiom
+surface. English checks passed for nineteen documents and link checks for
+379 files with eleven local links. The absent Examples target was skipped
+by the standard script.
+
+The 648-line, 57,522-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`afc12a7cee715bc4959bea6f7052a4643acab5d3a35882fc2e4bbd823876a120`.
+Independent staged QA passed exact 186-name registration, every frozen
+source hash/count, scope calibration and exclusion of unrelated changes.
+After saving this receipt, rerun the same gates on the final staged index
+before the local checkpoint. The production source freeze is unchanged.
+
 ## CYCLE 357: Proposition-7.5 smallest-O-deletion source map (2026-09-14)
 
 Locked source: Proposition 7.5 proof part 3, printed pages 65--67. Locked v3
