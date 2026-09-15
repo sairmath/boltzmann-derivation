@@ -16,6 +16,12 @@ Alexander thesis nor all unequal-mass, unequal-radius or curved-space BFK
 results. The full real-time and measure-preserving-flow conclusions are
 not silently replaced by forward trajectory existence.
 
+Mathematical and verification closure for this precise finite equal-sphere,
+wall-free Euclidean scope is recorded in the final checkpoint below.
+Historical partial-checkpoint warnings remain as history, not as current
+obstructions. Broader source theorems and Deng internal work remain
+outside the stated objective.
+
 ### Primary publication review
 
 [Alexander's institutional thesis PDF](https://escholarship.org/content/qt77b0c501/qt77b0c501.pdf)
@@ -1371,3 +1377,206 @@ excludes itself. These are verified checkpoint results, not a claim that
 the separately listed finite-window and local physical-flow source
 obligations have already closed. Author and committer remain
 `sairmath <math@sair.foundation>` on the same authorized milestone branch.
+
+## Actual local-flow and full-window continuation after `af052f3`
+
+The smooth/measured quotient checkpoint is committed and pushed as
+`af052f3b5513bec422fa809e50d18a5e10588c3d`, with exact remote SHA
+confirmation and both identities `sairmath <math@sair.foundation>`.
+Its 24 strict checks, 22 individual builds, unchanged ten-check full gate
+and 222-file manifest are retained above without overwriting older evidence.
+
+The continuation contains twenty-four source-reviewed modules and 78 new
+explicit public declarations. Its final inventory has 216 task-owned
+modules and 1,284 public declarations. Final actual-path strict checks,
+exact-once registration, individual real builds and the unchanged full
+gate are recorded separately below; source-level review does not substitute
+for aggregate validation.
+
+The physical local-volume argument derives forward and negative-time
+agreement with the same quotient action, including the exact AE
+source/preimage-target identity. The local and finite interval arguments
+construct genuine partial maps from matching trajectories, then use a
+finite monotone subdivision of a pure real-time open cover. Incoming
+phase equality and literal overlap gluing are required at every cut.
+The proved full-window openness theorem intersects actual past targets and future
+sources; it concerns the unchanged literal domain including initial
+collisions, not a free sufficient subdomain. No generic restriction or
+interval-transition interface is supplied as a replacement premise in
+the physical conclusions.
+
+The finite continuation preserves both forward and inverse smoothness at
+every composition. For arbitrary interior observation times, in either
+order, the same actual partial map has literal original witnesses, both
+smooth directions, and exact source-target quotient-volume preservation.
+Restriction to the proved open full-window domain gives the actual local
+fixed-time diffeomorphism inside that very domain, including its displayed
+closed observation endpoints. No small-clock-only statement is promoted
+to arbitrary finite time.
+
+The final source check of Alexander II.B.1(d), its consistency corollary,
+and Proposition II.B.1 identified a necessary whole-domain interface in
+addition to these local maps. Six further modules construct the single
+actual finite-time evaluation on the ENTIRE literal window domain.
+Genuine incoming trajectory uniqueness proves its injectivity, agreement
+with every local original transition, and consistency across horizons.
+Local physical agreement proves continuity and openness, hence an actual
+open embedding. The resulting partial homeomorphism has source exactly
+the full window domain and target exactly its actual evaluation image.
+Both smooth directions and exact source-target quotient-volume
+preservation concern this SAME whole-domain map. It agrees with every
+given literal original through the initial class, not only with a chosen
+trajectory or almost everywhere. The displayed domain witness supplies
+only nonemptiness for total off-carrier extensions; all physical source
+values are proved independent of that witness. At time zero they are the
+identity. Agreement with the global representative is asserted only on
+its genuine physical core.
+
+Membership in every integer window constructs a whole-real original by
+incoming phase uniqueness and local primitive-law gluing. Every actual
+global original supplies genuine integer-time preimages. These two
+directions identify the SAME invariant quotient image with the exact
+countable intersection of full-window domains. It is therefore genuinely
+G-delta and Borel, not merely a superset of a residual or conull witness.
+This new Borel carrier theorem and the already proved continuous core
+action prove raw Borel measurability of the unchanged total quotient map.
+Its independently proved physical pushforward law gives preservation of
+the uncompleted canonical quotient volume as well. The earlier completed
+theorems remain valid; no regularity of an incoming section is assumed.
+
+### Source conclusion map and exact hypotheses
+
+The [external Euclidean aggregation](../Boltzmann/HardSphere/AlexanderBFKExternalEuclidean.lean)
+keeps the following concrete conclusions separate while using the same
+configuration, quotient, time and volume objects throughout.
+
+| Source conclusion | Exact public theorem or interface |
+|---|---|
+| Actual ordinary quotient topology and matching manifold | `alexander_finiteEuclidean_quotient_topology` |
+| Full finite-window open, dense, residual and conull domains | `alexander_finiteEuclidean_fullWindow_goodDomains` |
+| Exact full-window intersection equals the invariant image | `alexanderOriginalInvariantQuotientCarrier_eq_iInter_ordinaryFiniteWindowDomain` |
+| Genuine local fixed-time physical volume-preserving diffeomorphisms inside that domain | `exists_alexanderFiniteWindow_localDiffeomorphism` |
+| One physical shift on the entire window domain, with exact source and image | `alexanderFiniteWindowShift_source`, `alexanderFiniteWindowShift_target`, `originalIntervalTransition_alexanderFiniteWindowShift` |
+| Both smooth directions and full source-target volume of that same shift | `alexanderSmoothPartialTransition_alexanderFiniteWindowShift`, `measurePreserving_alexanderFiniteWindowShift_sourceTarget` |
+| Agreement with any literal original, horizon consistency and zero-time identity | `alexanderFiniteWindowShift_eq_givenOriginal`, `alexanderFiniteWindowEvaluation_consistent`, `alexanderFiniteWindowShift_zero` |
+| Same G-delta residual conull core, jointly continuous action and Borel volume-preserving group | `alexander_finiteEuclidean_globalQuotientFlow` |
+| Actual whole-real phase flow, AE unique originals and the single whole-line BFK bound | `alexanderBFK_euclidean_realTimeFlow_exists` |
+| Arbitrary literal nonsimultaneous real-time original collision bound | `RealTimeOriginalHardSphereTrajectory.globalCollisionBound_bFK` |
+
+The finite label carrier is always `Fin N` in the existing Euclidean
+configuration space. Local uniqueness, matching charts, finite interval
+continuation, full-window openness and the exact G-delta identification
+require positive diameter but do not introduce a dimension restriction
+they do not use. Conullness and physical volume conclusions retain
+`2 <= d` and `0 < epsilon`. Every local physical map retains positive
+chart horizons where used, both chronology tests, both source/target
+carriers, oriented pair normals, actual incoming collision values and
+the displayed real observation order or its proved inverse. Tied
+disjoint matching events are allowed. The conditional BFK result retains
+actual unordered nonsimultaneity; the AE existence theorem derives that
+condition and the whole-real collision bound on one common AE set.
+
+Only the supplied finite equal-mass, equal-diameter, wall-free Euclidean
+external-input scope is claimed. This is not literal specialization of
+Alexander's bounded reflecting-region hypotheses by dropping boundedness,
+nor the full thesis, unequal-particle/general-manifold BFK theorem, or all
+E/truncated statements in the supplied proof text. Deng internal theorem
+work remains excluded. The exact original-source access distinction at
+the top of this record is unchanged: no complete Annals-PDF inspection
+or unavailable source-byte hash is claimed. The proved numerical theorem
+does not depend on an assumed BFK assertion.
+
+The displayed finite Euclidean source interfaces now include the one
+whole-window physical shift, not merely a collection of local maps.
+The final aggregate checks, exact inventory and manifest validation are
+recorded below. The containing commit is delivered on the existing
+authorized milestone branch with exact remote-SHA confirmation.
+The stationary complement of the global map is still explicitly not a
+physical original trajectory; Borel measurability does not change that
+source boundary. Its values are not substituted for the physical finite
+shift at window points outside the global core. Final primary-source
+review rechecked the finite Alexander statements and the BFK whole-line
+numerical formula, including visual inspection of ESI printed page 4.
+The Alexander screenshot interface returned no viewable image in this
+final check; no new visual or local-byte inspection of that PDF is claimed.
+
+### Final source checks and exact registry
+
+All 24 new modules, the generated umbrella and the complete tracked axiom
+audit pass actual-path compilation with `--trust=0`,
+`-DwarningAsError=true` and `-DautoImplicit=false`. The
+[26 retained strict checks](ALEXANDER_BFK_CLOSURE_STRICT.json) each record
+exit code zero and unchanged final source bytes. Their evidence SHA-256 is
+`1ad7596e0b73f915a928fc2784e701002694ccfaafb7c226a5263c64aa9e8119`.
+The [complete declaration inventory](ALEXANDER_BFK_DECLARATIONS.md)
+contains 216 task-owned modules and 1,284 explicit public declarations,
+including 78 new declarations in this continuation. The exact-once
+registry, source-hash and declaration-link audit passes with no errors.
+The umbrella has 1,605 imports, the trust scanner covers 1,606 Lean files,
+and the acyclic import/layer check covers 3,339 internal edges. Both
+supplied LaTeX hashes and the unchanged verification-script hash remain
+as previously locked. No protected parallel-work file was changed.
+
+### Unchanged full verification gate
+
+The actual unchanged `./scripts/verify.sh` passed all ten checks with exit
+code zero in 597.176 seconds. Its [verbatim log](ALEXANDER_BFK_CLOSURE_VERIFY.log)
+and [actual runner result](ALEXANDER_BFK_CLOSURE_VERIFY.json) are
+byte-identical to the captured originals. Their SHA-256 values are,
+respectively,
+`1b690ff2e5f2db10bfd2a07bc34ef1f71bb917bc59334fd60550e97fa98530fc`
+and
+`9827bf6ec53f63f417e62b1a1f5028c52d2a2d265086d84a67b096f2ca2f69b5`.
+The gate completed 10,261 build jobs and checked 1,605 umbrella modules,
+1,606 Lean source files, 3,339 internal import edges, 10,509 axiom-audited
+declarations and 12,662 blueprint declarations. Only `Classical.choice`,
+`Quot.sound` and `propext` occurred in the axiom results. The English check
+covered 21 documentation files and the in-gate link check covered 1,353
+local links. The unchanged optional examples check explicitly skipped
+the absent `Boltzmann/Examples.lean`; generated/dependency-file cleanliness
+passed. No gate was weakened, replaced or bypassed.
+
+### Final finite Euclidean closure and handoff
+
+All 24 [individual real Lake builds](ALEXANDER_BFK_CLOSURE_BUILDS.json)
+passed with unchanged final source bytes. The retained results are
+byte-identical to the actual runner output and have SHA-256
+`875428958175d17b6c37a1f15f6bc4639751f32abea74f9055809b65b8d97a94`.
+Together with the 26 strict actual-path checks and unchanged full gate,
+these validate the final Lean source and registry bytes. Final record-only
+updates are followed by the English, link, inventory and manifest checks;
+no Lean file is edited after these successful compilations.
+
+The self-excluded [SHA-256 manifest](ALEXANDER_BFK_SHA256.txt) covers all
+250 branch deliverables. All 250 hashes pass, and every one of the 1,284
+task-owned public declarations has exactly one entry in both registries.
+The exact per-file source hashes and declaration signatures are linked in
+the inventory. The source locks, unchanged verification script, protected
+parallel work and unrelated main-line history are preserved. Author and
+committer are both `sairmath <math@sair.foundation>`; the delivery branch
+is `milestone/formalize-alexander-bfk-inputs`, without a force push or an
+unrequested main-line merge.
+
+No mathematical or verification obstruction remains for the displayed
+finite equal-mass, equal-diameter, wall-free Euclidean external conclusions:
+literal whole-real-time AE existence and uniqueness, the single BFK
+whole-line bound, actual ordinary quotient topology and smooth atlas,
+full finite-window domains and their SAME physical volume-preserving
+partial shifts, and the SAME residual G-delta conull global quotient core
+with its continuous action and Borel volume-preserving group. The BFK
+conditional theorem keeps literal original laws, positive diameter and
+unordered nonsimultaneity; the AE existence theorem derives those path
+conditions with `2 <= d` and positive diameter. No assumed Alexander or
+BFK theorem, local-finiteness certificate or replacement physical premise
+occurs in these source aggregations.
+
+Completion does not certify the entire bounded reflecting-domain or
+infinite-system Alexander thesis, unequal-particle or curved-manifold
+BFK theory, internal E/truncated proof-text claims, or a Deng proposition.
+The physical meaning of a finite shift extends to its entire proved
+window source; the total global map's stationary complement remains
+uncertified as a physical path. The documented original Annals access
+limitation remains a provenance limitation, not an unproved theorem
+assumption. After successful authorized push and exact remote-SHA check,
+the external-proof heartbeat may be deleted; no unrelated blocked
+Proposition 10.4 goal should be marked complete.

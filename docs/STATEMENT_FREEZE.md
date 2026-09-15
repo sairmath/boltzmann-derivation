@@ -1,5 +1,37 @@
 # Statement review and freeze ledger
 
+## 2026-09-15: verified finite Euclidean external closure contracts
+
+After verified and pushed `af052f3`, the next root continuation keeps the
+actual matching chart source and target, literal real clock and incoming
+collision states. Local volume must derive both AE value agreement and
+the full source/preimage-target identity. Full-window openness must use
+literal originals on strictly larger intervals and genuine phase gluing;
+an open sufficient subdomain or a local small-clock statement is not a
+substitute. The 24-module continuation has 78 new public declarations.
+Actual finite
+continuation preserves both smooth directions and literal original
+witnesses; forward/inverse physical recognition proves the exact local
+volume law. The SAME invariant image equals the full integer-window
+intersection, so G-delta and Borel regularity are now derived. Borel
+measurability of the same total map does not certify its stationary
+complement as physical. The full-window shift is instead independently
+constructed from actual originals at every source point. Its exact source
+is the entire literal window domain; its target is the precise physical
+image. Both smooth directions and source-target quotient-volume
+preservation apply to this SAME map. The displayed domain witness is
+only for nonempty off-carrier extensions, with witness-independent source
+values, given-original recognition and horizon consistency proved. The
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) freezes the
+finite equal-sphere Euclidean scope and retains all 26 passed strict
+checks and the unchanged ten-check full gate, including the verbatim log
+and actual successful runner result. All 24 individual real builds and
+the 250-file manifest also pass. No mathematical or verification
+obstruction remains in these precise finite equal-sphere, wall-free
+Euclidean source interfaces. Broader thesis/billiard statements and Deng
+internal work are explicitly excluded. No physical source premise was
+added or weakened during final verification.
+
 ## 2026-09-15: exact smooth and measured quotient contracts
 
 After verified and pushed `3eeff24`, all twenty-two new source modules

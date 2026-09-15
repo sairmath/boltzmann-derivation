@@ -1,5 +1,31 @@
 # Progress log
 
+## 2026-09-15: verified finite Euclidean external-theorem closure
+
+Verified checkpoint `af052f3b5513bec422fa809e50d18a5e10588c3d` is pushed
+with exact remote confirmation and both identities
+`sairmath <math@sair.foundation>`. The continuation now contains 24 modules
+and 78 new public declarations; its final inventory has 216 modules and
+1,284 declarations. In addition to full-window openness, actual local
+physical diffeomorphisms and the exact G-delta/Borel global core, the
+whole finite-window domain has ONE physical shift with both smooth
+directions, actual source-target volume preservation, agreement with any
+original trajectory and horizon consistency. All 26 actual-path strict
+checks and the exact-once inventory audit pass. The unchanged full gate
+passed all ten checks with exit code zero in 597.176 seconds: 10,261 build
+jobs, 10,509 axiom-audited declarations and 12,662 blueprint declarations.
+Retained strict checks, the verbatim full log and the byte-identical runner
+result are linked in the source record. All 24 individual real builds
+passed and their byte-identical results are retained. All 250 deliverable
+hashes pass. No mathematical or verification obstruction remains in the
+displayed finite equal-sphere, wall-free Euclidean external scope; the
+source record explicitly excludes broader source theorems and Deng work.
+The containing commit is delivered on the existing authorized milestone
+branch as author and committer `sairmath <math@sair.foundation>`, followed
+by exact remote-SHA confirmation. The
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) retains the
+exact source scope, physical hypotheses and delivery-validation boundary.
+
 ## 2026-09-15: actual smooth and measured quotient continuation
 
 The fully verified chart checkpoint is pushed as
