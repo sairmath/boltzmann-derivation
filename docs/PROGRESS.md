@@ -37122,6 +37122,72 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 358: smallest-atom structural and closed-time induction bridges (2026-09-14)
+
+Base: verified worker merge `0bff1e4`, including C357. Locked source:
+Definition 7.3 and Proposition 7.5 proof parts 2--3, printed pages 64--67.
+Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Five modules close exact structural and real-time dependencies:
+`Definition75AtomKindRetag`, `Definition75SmallestOAtomInheritedSchedule`,
+`Definition75SmallestOAtomTimeReindex`,
+`Definition75SmallestOAtomClosedTimeDomainReindex`, and
+`Definition75SmallestAtomStructuralBridge`.
+
+Retagging changes only the current atom's C/O tag. Every finite carrier,
+incidence map, layer and initial link remains literal, with explicit
+well-formedness and fullness transport. This is not a kind-preserving raw
+isomorphism. The kind-neutral input retains the original removed kind and
+invokes canonical O-surgery only on the explicitly retagged source. Its
+retained-atom equivalence, kind map, inherited schedule, order, parent/path
+reflection and layer laws return exact statements about the original source.
+
+For the O-input, positive source indices are order-isomorphic to actual
+target schedule indices. The inherited order is a child-before-parent
+linearization; layer compatibility requires the explicit source premise.
+The head--tail measurable equivalence uses the literal removed atom and the
+deletion's retained preimages, preserving exact product Lebesgue volume.
+
+The complete closed time domain splits pointwise into the removed atom's
+closed window and the target closed domain with lower bound equal to the
+head time. Singleton source to empty target is included. Restricted-volume
+transport and nonnegative change of variables are proved; a measurable
+integrand admits Tonelli over the genuinely head-dependent tail domain.
+
+The five sources total 2,274 lines and 95,736 bytes. Exactly 186 public names
+are registered: 80 + 22 + 11 + 19 + 54, including the generic input's
+constructor and five projections, excluding the schedule's private helper.
+Individual source hashes are in the C358 statement freeze. Independent
+review passed the domain equivalence, empty-tail case, restricted measures
+and Tonelli. Strict prototype compilation was silent; production rechecks
+and staged-gate evidence are recorded in the receipt below.
+
+The closed-time theorems remain stated for the O-input. The generic C/O
+structural wrapper does not yet expose their original-source time API.
+Strict-endpoint replacement under singular kernels, phase-space transport,
+physical indicators, equations (7.13)/(7.15), Proposition 7.5 and Theorem 1
+remain open. The external cutting worker's files and the unrelated unstaged
+`docs/PARALLEL_WORK_SPLIT.md` edit are preserved. No push is authorized.
+
+C358 verification receipt: all five production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. The staged ten-gate script passed: 10,207 build jobs, 1,551
+production modules, 1,552 trust-scanned Lean files, 3,179 internal import
+edges, 12,238 axiom-audited public declarations and 14,391 blueprint names.
+Only `propext`, `Classical.choice` and `Quot.sound` occur in the axiom
+surface. English checks passed for nineteen documents and link checks for
+379 files with eleven local links. The absent Examples target was skipped
+by the standard script.
+
+The 648-line, 57,522-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`afc12a7cee715bc4959bea6f7052a4643acab5d3a35882fc2e4bbd823876a120`.
+Independent staged QA passed exact 186-name registration, every frozen
+source hash/count, scope calibration and exclusion of unrelated changes.
+After saving this receipt, rerun the same gates on the final staged index
+before the local checkpoint. The production source freeze is unchanged.
+
 ## CYCLE 357: genuine smallest-O-atom deletion boundary (2026-09-14)
 
 Base: verified C356 at `958bb6d`. The locked v3 paper remains SHA256
