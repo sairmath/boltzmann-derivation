@@ -968,14 +968,19 @@ reader/Q-support realization are the next obligations. Generic Proposition
 
 All 223 production sources have successful strict trust-zero,
 warnings-as-errors, autoImplicit-false records. Checkpoint 027 consolidates
-208 unchanged source/log records and fifteen new strict executions. Source
-and object writers are frozen for the new complete verification run.
+208 unchanged source/log records and fifteen new strict executions.
 
-The preceding complete ten-stage verification passed at
-`fab6db412c7ced530b942429aaf498c6694daf87`; its log SHA256 is
-`9f916aa5b8761bcf16dacff7abcb906d5ccebf53cbefefba77a7d8fc4c869b5f`.
-The new integration is ready for `bash scripts/verify.sh`. Its exact result
-and log hash will be recorded in a subsequent status-only commit.
+All ten stages of `bash scripts/verify.sh` passed at
+`d0520e9c86a9ffc839da49e31dc93440ed959f00`. The build completed 10,425 jobs;
+the import audit covered 1,769 modules, the trust audit 1,770 Lean files,
+the layer audit 3,605 internal edges, the axiom audit 13,722 declarations,
+and the blueprint audit 15,875 declarations. Documentation checks passed
+for 20 files and 234 local links. Full verification log SHA256:
+`cafd1d0efd59eae4d05f05d420693c22a57c346b59fe472aef635c5a6280d28f`.
+Strict source/log manifest SHA256:
+`be0c73b03261712b19dbe4e1e6303daa51a93a7b2ba8dc418344347d2a1d048c`.
+The subsequent checkpoint commit changes only this status document.
+
 The original no-loss Proposition 11.24 and generic Proposition 10.4 remain
 open; the requested fifteen-minute heartbeat remains active, and all work
 continues locally without a push or merge.
@@ -1082,6 +1087,7 @@ The artifact `commits.txt` also includes subsequent integration/status commits.
 | `52f2864` | Assemble the actual two-layer ExactF candidate and original crossing counts |
 | `1262a22` | Prove the exact paired-bond deficit on the same native candidate |
 | `4b4c078` | Identify original path end atoms and prove their line uniqueness |
+| `d0520e9` | Register the actual path candidate and its exact finite counting boundary |
 
 ## Source and explicit public declaration inventory
 
