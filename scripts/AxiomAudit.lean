@@ -13530,6 +13530,11 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.ToyPathCore.edge_incident
 #print axioms Boltzmann.Molecule.ToyPathCore.edges_same_component
 #print axioms Boltzmann.Molecule.ToyPathSequence.candidate_selected_fixedScales_with_size_and_gap
+#print axioms Boltzmann.Molecule.ToyPathSequence.candidate_startLayer_eq_one
+#print axioms Boltzmann.Molecule.ToyPathSequence.candidate_bottomEndStartTime_eq_zero
+#print axioms Boltzmann.Molecule.ToyPathSequence.candidate_literalInputPhase_eq
+#print axioms Boltzmann.Molecule.ToyPathSequence.candidate_bottomDensity_pos
+#print axioms Boltzmann.Molecule.ToyPathSequence.candidate_initialDensity_literalBranch_nonempty
 #print axioms Boltzmann.Molecule.ToyPathIsolated.atoms
 #print axioms Boltzmann.Molecule.ToyPathIsolated.piece
 #print axioms Boltzmann.Molecule.ToyPathIsolated.source_ports
@@ -14051,6 +14056,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.toy_incoming_particles_ne
 #print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.toy_collisionAtPair_of_incoming_segments
 #print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.toy_physicalAffineContactBridge_of_incoming_segments
+#print axioms Boltzmann.Molecule.TrajectoryLinearPiece.toy_freeTransport_eq_of_outgoing_limit
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.toy_serialOutput_of_actual_C_reduction
 #print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnStep.lower_of_live_lower
 #print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.split_complete_lower
 #print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.complete_covered_eq_twoConnections

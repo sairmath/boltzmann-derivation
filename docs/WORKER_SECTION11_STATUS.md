@@ -339,9 +339,60 @@ unchanged. Future work must test the actual physical/support bridge rather
 than assume that either the finite obstruction or the external theorems
 already resolve it.
 
+### Actual trajectory readers and genuine initial data (checkpoint 031)
+
+The follow-up has two narrow production bridges, both reusing the original
+types and retaining their premises:
+
+- `ToyTrajectorySerialOutput` identifies an actual outgoing trajectory
+  piece's affine reader with its physical right limit. For a supplied actual
+  associated C-molecule reduction, every original four-port presentation
+  then satisfies the original Definition 7.3 serial output. The proof uses
+  the actual top-side carrier, original serial particle ownership and inverse
+  free transport; it never substitutes the incoming left-continuous velocity
+  for the outgoing limit. It does not construct the supplied reduction.
+- `ToyPathInitialInput` proves pointwise that every original candidate line
+  starts at layer one, every bottom density time is zero, and the original
+  printed-minus phase shift vanishes. The existing source initial-value
+  clause `Proposition325InitialApproximation`, together with positive initial
+  density, then makes every original bottom factor positive for any phase
+  reader. The scheduled original Q split has nonempty selected support for
+  that same source approximation, parameters and epsilon. No time-independent
+  Gaussian solution of the positive-time approximation is required or asserted.
+
+The already proved `ToyGoodnessTopVelocity` and `ToyGoodnessCollision` supply
+the weaker physical goodness criterion: distinct atom-time gaps and a gap
+between each atom's two outgoing velocities. Global injectivity of every
+edge's velocity is unnecessary and would fail for elastic velocity exchange.
+Quantitative gap and common-support premises remain explicit.
+
+Three further read-only reports investigate the concrete physical route.
+An exact rational six-particle example has the native two-layer matching
+word E/O/E/O, with all ten collision times checked both by exhaustive affine
+crossings and independent hard-rod event evolution. An explicit perturbed
+polygon family gives an analytic route for every even N >= 6, at fixed N
+before epsilon is chosen. Independent reviews rederived the crossing times,
+absence of extra events, strict separation and fixed-rank correspondence.
+The existing `ToyPathCore` ports and native compression edges match this
+word directly; no new RawIncidence is needed. An isolated lower collision
+can be placed on a parallel line to keep both upper root continuations free.
+
+These analytic constructions and Python checks are not Lean proofs of the
+whole candidate's trajectory or a nonzero molecular contribution. Global
+admissibility, the original segment/event reduction and the prescribed
+indicator/support remain to be formally connected. The new serial-output
+theorem closes one forward representation step; the initial-input theorem
+removes the separate positive-time-density issue. Neither establishes the
+missing upper incidence or completes Proposition 11.24.
+
+The new artifact directory is
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-031`.
+Its full verification and final state are pending until recorded below.
+Checkpoint 029 and source-reread-030 remain immutable.
+
 ## Verification and commit records
 
-All 249 production sources, with 1,742 explicit public declarations, have
+At checkpoint 029, all 249 production sources, with 1,742 explicit public declarations, had
 successful trust-zero, warnings-as-errors, autoImplicit-false compilation
 records. The strict manifest SHA256 is
 `4c54db7e2b76456d083b9a25f8041a2d5b8d5381a419186ea917408503275c6b`. The current strict manifest retains
@@ -389,7 +440,7 @@ The latest production phases are:
 
 ## Source and explicit public declaration inventory
 
-The 249 production modules below declare 1742 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 251 production modules below declare 1749 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyBasic.lean
 
@@ -2550,6 +2601,18 @@ Boltzmann.Molecule.ToyPathCore.edges_same_component
 Boltzmann.Molecule.ToyPathSequence.candidate_selected_fixedScales_with_size_and_gap
 ```
 
+### ToyPathInitialInput.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathInitialInput.lean) | SHA256: `f735c0e23d1d5ed69a5d9d9a3f8d4ae8b3b80b717d277566a5f452af6ca73b5a`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_startLayer_eq_one
+Boltzmann.Molecule.ToyPathSequence.candidate_bottomEndStartTime_eq_zero
+Boltzmann.Molecule.ToyPathSequence.candidate_literalInputPhase_eq
+Boltzmann.Molecule.ToyPathSequence.candidate_bottomDensity_pos
+Boltzmann.Molecule.ToyPathSequence.candidate_initialDensity_literalBranch_nonempty
+```
+
 ### ToyPathIsolated.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathIsolated.lean) | SHA256: `0cae293a2a4233c80b0e9aa3c206732156b0488399337cd83d66d3448a1378c4`
@@ -3594,6 +3657,15 @@ Boltzmann.Molecule.AssociatedTopologicalReduction.toy_edge_phase_at_collision
 Boltzmann.Molecule.AssociatedTopologicalReduction.toy_incoming_particles_ne
 Boltzmann.Molecule.AssociatedTopologicalReduction.toy_collisionAtPair_of_incoming_segments
 Boltzmann.Molecule.AssociatedTopologicalReduction.toy_physicalAffineContactBridge_of_incoming_segments
+```
+
+### ToyTrajectorySerialOutput.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyTrajectorySerialOutput.lean) | SHA256: `01c5e00a6dac02a9a6f438854f616c65a2852905d9ba5b5f0726234d0786b1f7`
+
+```text
+Boltzmann.Molecule.TrajectoryLinearPiece.toy_freeTransport_eq_of_outgoing_limit
+Boltzmann.Molecule.AssociatedTopologicalReduction.toy_serialOutput_of_actual_C_reduction
 ```
 
 ### ToyTwoConnCompleteGain.lean
