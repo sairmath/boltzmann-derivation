@@ -1,5 +1,34 @@
 # Statement review and freeze ledger
 
+## 2026-09-15: exact residual and simultaneous-matching contracts
+
+The continuation after verified and pushed `e8b1d80` keeps the actual
+dynamical exceptional carrier, real-time witnesses, state-dependent local
+word domains, existing integer-past core and full ordinary quotient image.
+It does not redefine those carriers as free or nonsimultaneous domains.
+All 15 new sources passed actual-path strict verification and independent
+real Lake builds. The unchanged full gate passed all ten checks; the
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) retains the
+exact checks, counts and evidence hashes. No complete-source closure is
+asserted here.
+
+Meagreness follows from actual sigma-compactness and nullity. Relative
+category uses the full support of restricted configuration volume. Actual
+preimages have literal original futures constructed by the true
+outgoing-corrected reverse-prefix splice; preimage regularity is not an
+assumption. The full-quotient residual result uses exact saturated
+open dense witnesses, not an incoming-subtype homeomorphism or quotient
+Baire assumption. Full-quotient density is proved separately from the
+same actual witness. Source existence retains `2 <= d` and positive diameter.
+
+Matching candidates use one common real clock and injectively labeled
+unordered disjoint edges with explicit orientations. Distinct roots may
+coincide. The exact pair-root domains and all other-pair strict separation
+tests remain explicit over the whole compact physical window. Position
+continuity does not assert velocity continuity, geometric nonoverlap does
+not assert all local original laws, and an open geometric domain is not
+yet an ordinary-boundary smooth atlas.
+
 ## 2026-09-15: ordinary quotient and constructed finite-window contracts
 
 The continuation after `dbdbc91` freezes two distinct source contracts;
