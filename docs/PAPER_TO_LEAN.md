@@ -19462,6 +19462,85 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 366: seed independence and conditional-carrier source map (2026-09-14)
+
+Base: verified C365 commit `ff30c14423ab1c8227d9b8bfc69be8e7056daf57`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Remark 7.4,
+equations (7.3)--(7.6), printed pages 64--65, and Proposition 7.5's
+descendant-first conditional construction (7.10)--(7.16), pages 65--67.
+Complete printed pages 64--67 were reread; page 66 was rendered and
+visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper dependency | Production module | Exact proved bridge |
+| --- | --- | --- |
+| Shared edge variables and child-before-parent order | `Definition73ScheduledPrefixAgreement` | Boundary/earlier-write input coverage, same-output successor agreement, complete state coverage. |
+| No arbitrary unprocessed coordinate in the complete construction | `Definition73ScheduledSeedIndependence` | Actual raw full-schedule measure depends only on all bottom phases. |
+| Original fixed-parameter state carrier | `Definition73FixedStateSeedIndependence` | Genuine measurable embedding and measure equality under integrated-top conditions, with Full corollary. |
+| Bottom variables fixed in (7.10)/(7.13) | `Definition73RawBottomBoundaryKernel` | Actual measurable boundary kernel, all-seed factoring, s-finiteness and mass-preserving boundary support. |
+| Remaining nonbottom phases and all atom times in (7.13) | `Definition75ConditionalKernelCarrier` | Exact measurable chart, conditional kernel and full-measure reconstruction. |
+
+All 35 explicit public declarations are registered exactly once in both
+ledgers. These are source-linked construction dependencies, not completed
+numbered paper propositions. No independence or target measure is supplied
+as a new assumption.
+
+These results retain one actual child-before-parent schedule and one
+ordered presentation family. They do not identify different choices.
+Every bottom end, including empty-line ends, remains a boundary parameter.
+The raw results permit all natural dimensions and real epsilon values and
+all real atom times; no chronological or layer restriction is implicit.
+
+The fixed-state theorem retains the same supplied zFixed and requires the
+existing per-atom integrated-top condition, or its proved IsFull corollary.
+IsFull means fixedEndEdges is empty; general compatible-output restrictions
+cannot be erased. No mass-one or Markov premise is introduced.
+
+The former raw full-schedule seed-independence obstruction is resolved.
+The conditional kernel has the exact nonbottom-phase/all-real-time output
+carrier and a proved full-measure reconstruction. This is not ordinary
+phase-time volume, not the complete E_* integration in (7.6), and not yet an
+identified global product of the paper's Delta factors. For full molecules,
+(7.6) additionally integrates the bottom block and retains its exact epsilon
+normalization. General fixed-end distributional assembly, chronological
+restrictions, singular exceptional-set control and physical-indicator
+recursion remain open. No Proposition 7.5, Proposition 7.2 or Theorem 1
+conclusion is claimed.
+
+C737 is assigned separately in ignored scratch for the exact dynamic-window
+composition/restriction identity, using the existing prefix update iff law.
+It is unverified and excluded from this five-module freeze and result count.
+Closed and strict domains must remain distinct; ambient Lebesgue endpoint
+nullity does not justify deleting atoms of a singular kernel.
+
+Preserve Claude's reserved cutting worktree, Fable's work and the unrelated
+41-line work-split insertion unstaged. Root owns production, registries,
+verification and Git. Local checkpoint only; no push or usage reset.
+
+C366 verification receipt: all five production modules and the generated
+umbrella passed explicit --trust=0 compilation with warnings as errors
+and autoImplicit false; all six strict logs are empty. The staged ten-gate
+preflight passed with 10,245 build jobs, 1,589 modules, 1,590 trust-scanned
+Lean files and 3,254 internal import edges. The public audit passed for
+12,544 declarations, using only Classical.choice, Quot.sound and propext;
+the blueprint check passed for 14,697 names. English checks passed for
+nineteen documents and links for 380 files with eleven local links.
+The absent Examples target was explicitly skipped, not claimed compiled.
+Independent initial saved-blob QA passed all twelve intended paths,
+35 exact registrations, five source hashes, promotion deltas and scope.
+
+The 651-line, 57,760-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`97fed972b1456caf164068c2e51ae37fe069a0f0c27602b4eaf6c0075bb8a1dc`.
+After saving this receipt, rerun all gates on the stable final staged index
+before committing. All five frozen production source hashes remain unchanged.
+
+C737's complete ignored dynamic-restriction draft has independent semantic
+review but no strict compilation yet. C738 is a separate ignored continuation
+for exact conditional-kernel time restriction and reconstruction, including
+the existing strict layered chronological domain. Neither continuation is
+part of this production freeze, verification result or 35-name census.
+
 ## CYCLE 365: fixed-radius and actual local-kernel source map (2026-09-14)
 
 Base: verified C364 commit `c9707a2dba32ffd8e502bb7e7e529d261cb94a64`.
