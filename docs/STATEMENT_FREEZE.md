@@ -10,6 +10,18 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The next E chronology continuation freezes the CLOSED non-strict enabled
+contact locus, genuine compact flight windows and both orientations of the
+selected pair. It does not replace allowed overlaps or outgoing transparent
+contacts by ordinary nonoverlap. Zero-collision recognition is proved from
+the least actual event; its same-representative local measure law has the
+explicit full free-shear image as target. One-collision openness and the
+selected incoming root are not yet physical recognition or a global
+integral identity. Computational modified and invariant E representatives
+remain distinct until their exact required image/fiber bridge is proved.
+All 13 new declarations pass strict compilation; final validation is tracked
+in the source/handoff record.
+
 The resumed actual-fiber checkpoint keeps the incoming observation
 convention, exact collision times, canonical unordered pairs, both normal
 orientations and actual free-flight gaps. The BFK bound produces a finite

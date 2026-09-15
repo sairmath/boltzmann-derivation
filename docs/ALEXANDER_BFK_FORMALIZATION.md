@@ -10,7 +10,54 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
-### Verified resumed actual-fiber checkpoint
+### Verified E chronology continuation after `33b7465`
+
+The actual-fiber checkpoint was committed and pushed as
+`33b746575563edd93a698ede29363e7f937a9d80`, with its exact remote SHA
+confirmed. Both identities are `sairmath <math@sair.foundation>`.
+The next three modules have 13 explicit public declarations, all passing
+strict actual-path compilation. Registration is exact once; the current
+task inventory contains 226 modules and 1,334 public declarations.
+All five strict actual-path checks, all three individual real builds and
+the unchanged full ten-check gate passed. The gate exited zero in 276.062
+seconds: 10,271 build jobs, 1,615 modules, 1,616 trust-audited Lean files,
+3,357 internal import edges, 10,559 axiom-audited declarations using only
+the three permitted standard axioms, and 12,712 blueprint declarations.
+The optional examples target remains absent and was explicitly skipped.
+The verbatim [verification log](ALEXANDER_BFK_FULL_TEX_CHRONOLOGY_VERIFY.log)
+and [runner result](ALEXANDER_BFK_FULL_TEX_CHRONOLOGY_VERIFY.json) have hashes
+`15e4d77b9ac5a5af7d681d8fac2768e23a505156ff9ac165ed3c4c27c23369da`
+and `ca3fd298ace0fb9ec9568c8b93669bd966f1a0757e94750e856d81c1df29686e`.
+The [strict checks](ALEXANDER_BFK_FULL_TEX_CHRONOLOGY_STRICT.json) and
+[individual builds](ALEXANDER_BFK_FULL_TEX_CHRONOLOGY_BUILDS.json) have hashes
+`58ae8faf0849d37d6a341dd2ed9ecbb792d5652d081fb6161c1388f196ca3147`
+and `ccb81bcc9f8519e99889faaa01b9b027e7af420dac946e0825baca05da4be7c4`.
+Every retained check matches the unchanged final source bytes. This is an
+incremental delivery on the existing authorized milestone branch, with
+both identities `sairmath <math@sair.foundation>`, not full TeX closure.
+
+The E no-collision domain excludes the CLOSED non-strict enabled contact
+locus over the whole compact free-flight window. It permits initial
+overlaps and outgoing transparent contacts. Openness follows from genuine
+joint free-flight continuity and compactness. A least-actual-collision
+argument then identifies the literal E trajectory with free transport,
+without a caller-provided branch-equivalence premise. For the SAME
+invariant E representative, this proves AE measurability and the exact
+restricted pushforward to the full geometric free-shear image. The actual
+linear shear supplies its derivative and determinant. No pointwise equality
+of that target with an exceptional-modified raw image is asserted.
+
+The one-collision E chronology also has a proved open domain. Both
+orientations of the selected pair are excluded from the OTHER-pair enabled
+locus. Both full compact flights are tested, including the updated outgoing
+endpoint, so a newly enabled second contact cannot be silently skipped.
+The selected collision retains its actual root, normal and strict incoming
+sign. This is geometry, NOT yet recognition by every actual E trajectory
+or its local volume law. Dimension, positive diameter and actual certificates
+remain explicit in physical applications. Pure topological lemmas keep
+their weaker exact signatures. The full signed integral theorem remains OPEN.
+
+### Verified actual-fiber checkpoint `33b7465`
 
 The new reverse decoder consumes canonical representatives of actual
 unordered colliding pairs in reverse time order. Its realization predicate
@@ -51,7 +98,7 @@ remain unchanged.
 
 All seven new source modules pass strict actual-path compilation on their
 final bytes. Their 37 new explicit public declarations are registered
-exactly once; the updated task inventory has 223 modules and 1,321 public
+exactly once; that checkpoint's task inventory has 223 modules and 1,321 public
 declarations. The unchanged full gate passed all ten checks with exit code
 zero in 449.283 seconds: 10,268 build jobs, 1,612 modules, 1,613 trust-audited
 Lean files, 3,350 internal import edges, 10,546 axiom-audited declarations
@@ -84,15 +131,25 @@ Alexander (4) still needs a measurable partition for the ACTUAL selected
 E and truncated collision histories, followed by signed integrability and
 the exact all-preimage integral identity for those same flow maps. Smooth
 countable branch covers and null-image/null-preimage results do not by
-themselves make arbitrary branch selection measurable. For E, build open
-finite-window chronology tests by excluding the CLOSED non-strict enabled
-contact locus on compact flights; permit initial overlaps and outgoing
-transparent contacts. The existing ordinary chronology domain requires
+themselves make arbitrary branch selection measurable. For E, the open
+zero/one-collision tests now exclude the CLOSED non-strict enabled locus
+on compact flights while permitting overlaps and transparent contacts.
+Zero-collision actual recognition and local volume are proved. One-collision
+physical recognition and finite-word assembly remain. The ordinary domain requires
 strict separation of other pairs and is therefore not a substitute.
 For truncation, preserve the source history-local C-reduction and both
 explicit atom/particle-line readings until their actual semantic bridge is
 proved. These pending statements cannot be replaced by a certificate
 which simply includes the desired conclusion as a field.
+
+Keep a representative issue explicit: the generic modified null-image
+theorem concerns the computational regular representative, whereas the
+all-state E semigroup uses the exact invariant-domain representative.
+Their AE equality alone does not identify signed fibers. Actual forward
+collision words, smooth even at a strict zero-time incoming root on their
+discriminant domain, are a possible route to null images for all actual
+E certificates. That route is not yet proved and must retain incoming
+observation values and actual zero-time updates.
 
 ## Historical narrower external-theorem scope (2026-09-15)
 
