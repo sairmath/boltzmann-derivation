@@ -1,0 +1,149 @@
+\documentclass{article}
+\usepackage{graphicx,amsmath,amssymb,amsthm} % Required for inserting images
+\usepackage[margin=1in]{geometry}
+
+\title{Existence of dynamics}
+\author{}
+\date{}
+
+\theoremstyle{definition}
+\newtheorem {definition}{Definition}
+\newtheorem{prop}{Proposition}
+\newtheorem{thm}{Theorem}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\linespread{1.15}
+
+\newcommand{\Ab}{\mathbb A}
+\newcommand{\Bb}{\mathbb B}
+\newcommand{\Cb}{\mathbb C}
+\newcommand{\Db}{\mathbb D}
+\newcommand{\Eb}{\mathbb E}
+\newcommand{\Fb}{\mathbb F}
+\newcommand{\Gb}{\mathbb G}
+\newcommand{\Hb}{\mathbb H}
+\newcommand{\Ib}{\mathbb I}
+\newcommand{\Jb}{\mathbb J}
+\newcommand{\Kb}{\mathbb K}
+\newcommand{\Lb}{\mathbb L}
+\newcommand{\Mb}{\mathbb M}
+\newcommand{\Nb}{\mathbb N}
+\newcommand{\Ob}{\mathbb O}
+\newcommand{\Pb}{\mathbb P}
+\newcommand{\Qb}{\mathbb Q}
+\newcommand{\Rb}{\mathbb R}
+\newcommand{\Sb}{\mathbb S}
+\newcommand{\Tb}{\mathbb T}
+\newcommand{\Ub}{\mathbb U}
+\newcommand{\Vb}{\mathbb V}
+\newcommand{\Wb}{\mathbb W}
+\newcommand{\Xb}{\mathbb X}
+\newcommand{\Yb}{\mathbb Y}
+\newcommand{\Zb}{\mathbb Z}
+\newcommand{\Ac}{\mathcal A}
+\newcommand{\Bc}{\mathcal B}
+\newcommand{\Cc}{\mathcal C}
+\newcommand{\Dc}{\mathcal D}
+\newcommand{\Ec}{\mathcal E}
+\newcommand{\Fc}{\mathcal F}
+\newcommand{\Gc}{\mathcal G}
+\newcommand{\Hc}{\mathcal H}
+\newcommand{\Ic}{\mathcal I}
+\newcommand {\Jc}{\mathcal J}
+\newcommand{\Kc}{\mathcal K}
+\newcommand{\Lc}{\mathcal L}
+\newcommand{\Mc}{\mathcal M}
+\newcommand{\Nc}{\mathcal N}
+\newcommand{\Oc}{\mathcal O}
+\newcommand{\Pc}{\mathcal P}
+\newcommand{\Qc}{\mathcal Q}
+\newcommand{\Rc}{\mathcal R}
+\newcommand{\Sc}{\mathcal S}
+\newcommand{\Tc}{\mathcal T}
+\newcommand{\Uc}{\mathcal U}
+\newcommand{\Vc}{\mathcal V}
+\newcommand{\Wc}{\mathcal W}
+\newcommand{\Xc}{\mathcal X}
+\newcommand{\Yc}{\mathcal Y}
+\newcommand{\Zc}{\mathcal Z}
+\newcommand{\Df}{\mathfrak D}
+\newcommand{\Gf}{\mathfrak G}
+\newcommand{\Sf}{\mathfrak S}
+\newcommand{\Bf}{\mathfrak B}
+\newcommand{\Ef}{\mathfrak E}
+\newcommand{\Rf}{\mathfrak R}
+\newcommand{\af}{\mathfrak a}
+\newcommand{\mf}{\mathfrak m}
+\newcommand{\pf}{\mathfrak p}
+\newcommand{\uf}{\mathfrak u}
+\newcommand{\rf}{\mathfrak r}
+\newcommand{\of}{\mathfrak o}
+\newcommand{\Af}{\mathfrak A}
+\newcommand{\lf}{\mathfrak l}
+\newcommand{\tf}{\mathfrak t}
+\newcommand{\qf}{\mathfrak q}
+\newcommand{\cf}{\mathfrak c}
+\newcommand{\Lf}{\mathfrak L}
+\newcommand{\Pf}{\mathfrak P}
+\newcommand{\Uf}{\mathfrak U}
+\newcommand{\Xf}{\mathfrak X}
+\newcommand{\Cf}{\mathfrak C}
+\newcommand{\Zf}{\mathfrak Z}
+\newcommand{\Mf}{\mathfrak M}
+\newcommand{\Yf}{\mathfrak Y}
+\newcommand{\Wf}{\mathfrak W}
+\newcommand{\nf}{\mathfrak n}
+\newcommand{\Fs}{\mathscr F}
+\newcommand{\As}{\mathscr A}
+\newcommand{\Hs}{\mathscr H}
+\newcommand{\vz}{\boldsymbol{z}}
+\newcommand{\vm}{\boldsymbol{m}}
+\newcommand{\vw}{\boldsymbol{w}}
+\newcommand{\vf}{\boldsymbol{f}}
+\newcommand{\vg}{\boldsymbol{g}}
+\newcommand{\vLambda}{\boldsymbol{\Lambda}}
+\newcommand{\vF}{\boldsymbol{F}}
+\newcommand{\vZ}{\boldsymbol{Z}}
+\newcommand{\vH}{\boldsymbol{H}}
+\newcommand{\vt}{\boldsymbol{t}}
+\newcommand{\vD}{\boldsymbol{D}}
+\newcommand{\ef}{\mathfrak e}
+
+\begin{document}
+\maketitle
+\begin{proof}[Proof of Proposition \ref{prop.dynamics_E_T_property}] We start by proving a lemma on the upper bound for the number of collisions.
+
+\textbf{Lemma.} Let $\Mb$ and $(\Lambda,\Gamma)$ be fixed, consider any dynamics in Proposition \ref{prop.dynamics_E_T_property} with $N$ particles. Suppose some initial configuration $\vz^0$ satisfies that, in some interval $[0,t]$, the number of collisions $M$ is finite, and no two collisions happen at the same time (so the trajectory with initial configuration $\vz^0$ is well-defined). Then $M$ is bounded by an absolute constant depending only on $N$ and the fixed parameters.
+
+In fact, for $\Mb$ prescribed dynamics, it follows by Definition \ref{def.molecule_truncated_dynamics} that $M\leq |\Mb|$. For $(\Lambda,\Gamma)$ truncated dynamics, due to the upper bound on the number of recollisions in each cluster, it is easy to see that $M\leq N-1+\Gamma N$ (where $N$ is the number of particles). For the original and extended (E) dynamics, see the other file.
+
+\textbf{Proof of (1).} There exists a Lebesgue zero set $Z_0$ such that if the initial configuration $\vz^0=\vz(0)\not\in Z_0$, then (there is no collision or) there exists a unique first collision at time $t_1=t_1(\vz^0)>0$; in fact this $Z_0$ just corresponds to the scenario where the \emph{linear} trajectories produce two collisions at the same time, which has positive codimension (thus Lebesgue zero). Next, there also exists a rational time $t_1^+=t_1^+(\vz^0)>t_1$ such that there is no collision between time $t_1$ and $t_1^+$. Then, if $\vz^0\not\in Z_0$, the dynamics starting from $\vz^0$ is well-defined up to time $t_1^+$.
+
+Consider the data $\vz^1:=\vz(t_1^+)$. Between $0$ and $t_1^+$ we have at most one (possible) collision at time $t_1$, and fixing (the no collision case or) the two particles entering this collision leads to at most $N':=\binom{N}{2}+1$ choices. For each such choice (which we index by $\gamma_1$), we have \[\vz^1=\Hc_{\gamma_1}(t_1^+)(\vz^0),\] where $\Hc_{\gamma_1}(t)$ is an explicit, bijective, volume preserving map for each fixed $\gamma_1$ and $t$.
+
+Now start from time $t_1^+$. By the same proof as above, \emph{if $\vz^1\not\in Z_0$}, then (there is no collision or) there exists a unique first collision after $t_1^+$, at time $t_2=t_2(\vz^1)>t_1^+$. There also exists a rational time $t_2^+=t_2^+(\vz^1)>t_2$ (they depend on $\vz^1$ and thus also on $\vz^0$) such that there is no collision between $t_2$ and $t_2^+$. Then, if $\vz^0\not\in Z_0$ and $\vz^1=\vz(t_1^+)\not\in Z_0$, the dynamics starting from $\vz^0$ is well-defined up to time $t_2^+$.
+
+Consider the data $\vz^2:=\vz(t_2^+)$. By the same proof as above but considering the interval between time $t_1^+$ and $t_2^+$, there also exists some index $\gamma_2$ which has at most $N'$ choices, such that \[\vz^2=\Hc_{\gamma_2}(t_2^+-t_1^+)(\vz^1)=\Hc_{\gamma_2}(t_2^+-t_1^+)\circ\Hc_{\gamma_1}(t_1^+)(\vz^0),\] where $\Hc_{\gamma_2}(t)$ is an explicit, bijective, volume preserving map for each fixed $\gamma_2$ and $t$.
+
+Then we start from time $t_2^+$ and argue as above to get $t_3>t_2^+$ and rational $t_3^+>t_3$, and so on. In general, for each $m$, if $\vz^0\not\in Z_0$ and $t_j^+$ is well-defined and $\vz^j=\vz(t_j^+)\not\in Z_0$ for each $j\leq m$, then $t_{m+1}^+$ is well-defined, and the dynamics starting from $\vz^0$ is well-defined up to time $t_{m+1}^+$. Moreover, by the lemma proved in the beginning, we may assume $m\leq M$ (where $M$ is a constant depending only on $N$ and the fixed parameters), as there can be at most $M$ collisions, and after (possible) time $t_M^+$ there is no more collision.
+
+Now, we conclude that the dynamics starting from $\vz^0$ is well-defined for all time (which also produces admissible trajectories by definition), provided that $\vz^0\not\in Z_0$ and $\vz^m=\vz(t_m^+)\not\in Z_0$ for each $m\leq M$. To show that this still only excludes a Lebesgue zero set, simply notice from the above discussions that for each fixed $m\leq M$, we have
+\begin{equation}\label{eq.miter_app}\vz^m=\vz(t_m^+)=\Hc_{\gamma_m}(t_m')\circ\cdots\circ\Hc_{\gamma_1}(t_1')(\vz^0)\end{equation} where $t_j'=t_j^+-t_{j-1}^+$ ($t_0^+=0$). Note that the $(\gamma_1,\cdots,\gamma_m)$ and $(t_1',\cdots,t_m')$ here depend on $\vz^0$. Now if $\vz^m\in Z_0$, then $\vz^0$ must satisfy that, \emph{there exist some choice of $(\gamma_1,\cdots,\gamma_m)$ and $(t_1',\cdots,t_m')$}, such that \[\Hc_{\gamma_m}(t_m')\circ\cdots\circ\Hc_{\gamma_1}(t_1')(\vz^0)\in Z_0\Rightarrow \vz^0\in (\Hc_{\gamma_1}(t_1'))^{-1}\circ\cdots\circ(\Hc_{\gamma_m}(t_m'))^{-1}(Z_0).\] This implies that\footnote{Strictly speaking, the set on the left hand side of \eqref{eq.miter_app2} is defined to contain those initial configurations $\vz^0$ such that (i) $t_j^+$ is well-defined for each $j\leq m-1$, (ii) $\vz^0\not\in Z_0$ and $\vz(t_j^+)\not\in Z_0$ for each $j\leq m-1$ (in particular (i) and (ii) imply that $t_m^+$ is well-defined and the dynamics starting from $\vz^0$ is well-defined up to time $t_m^+$), and (iii) $\vz(t_m^+)\in Z_0$.}
+\begin{equation}\label{eq.miter_app2}\big\{\vz^0:\vz^m=\vz(t_m^+)\in Z_0\big\}\subseteq\bigcup_{(\gamma_1,\cdots,\gamma_m)}\bigcup_{(t_1',\cdots,t_m')}(\Hc_{\gamma_1}(t_1'))^{-1}\circ\cdots\circ(\Hc_{\gamma_m}(t_m'))^{-1}(Z_0).\end{equation} This is a countable union of Lebesgue zero sets (as $m$ is finite, each $\gamma_j$ has finitely many choices, each $t_j'$ is rational, each $\Hc_{\gamma_j}(t_j'))^{-1}$ is volume preserving, and $Z_0$ is Lebesgue zero set), which is again Lebesgue zero. This proves (1).
+
+\textbf{Proof of (2)--(3).} Notice that by Definition \ref{def.E_dynamics}, the motion of the particles starting from any time $t$ depends only on the configuration of the system \emph{at time} $t$ but \emph{not on the collision history before time $t$}. The flow property for $\Hc$ in (3) then follows. Moreover, by Definition \ref{def.E_dynamics}, we know that if the distance between any two particles $i$ and $j$ ever becomes $\geq\varepsilon$ along the E-dynamics, then their distance will remain $\geq\varepsilon$ for the rest of time; therefore, if the distance between any two particles is $>\varepsilon$ initially, then all these distances will remain $\geq\varepsilon$ forever, so the E-dynamics coincide with the O-dynamics, which proves the $\Hc$ equality in (2). Finally, the $\Sc$ equalities in (3) follow by calculating \[\sum_{\vz^0:\Hc_N^E(t+s)\vz^0=\vz}f(\vz^0)=\sum_{\vz^1:\Hc_N^E(t)\vz^1=\vz}\,\sum_{\vz^0:\Hc_N^E(s)\vz^0=\vz^1}f(\vz^0);\] similar for (2).
+
+\textbf{Proof of (4).} We prove it for $\Sc_N^E$, and the $\Sc_N^{\Lambda,\Gamma}$ case is the same. {We decompose $\Rb^{2dN}$ (up to Lebesgue zero sets) into a countable union of disjoint open sets $(O_\alpha)_{\alpha\in\Nb}$ of initial configurations, where each $O_\alpha$ is defined by the total set of (finitely many) collisions, the two particles forming each collision, and the time ordering of these collisions in the E-dynamics of the initial configuration. Therefore, on each $O_\alpha$, the E-dynamics contains only a fixed set of collisions between fixed particles with a fixed time ordering.} The mapping $\Hc_N^E(t)$, when restricted to $O_\alpha$, is injective and volume preserving; we denote it by $\Hc^t$. Then
+\begin{equation}
+\int_{\Rb^{2dN}} (\Sc_N^{E}(t)f)(\vz)\,\mathrm{d}\vz=\int_{\Rb^{2dN}} \bigg(\sum_{\vz^0:\Hc_N^{E}(t)(\vz^0)=\vz}f(\vz^0)\bigg)\,\mathrm{d}\vz=\sum_{\alpha}\int_{\Rb^{2dN}} \bigg(\sum_{\vz^0\in O_\alpha:\Hc^t(\vz^0)=\vz}f(\vz^0)\bigg)\,\mathrm{d}\vz.
+\end{equation}
+The above sum in $\vz^0$ contains at most one element, and is nonzero if and only if $\vz\in\Hc^t(O_\alpha)$. By the above, the mapping $\Hc^t$ is  a volume preserving bijection between $O_\alpha$ and $\Hc^t(O_\alpha)$. Therefore,
+\begin{equation}\label{eq.eq.proof_volume_pres_5}
+\int \Sc_N^{E}(t)f(\vz)\,\mathrm{d}\vz=\sum_{\alpha}\int_{\Hc^t(O_\alpha)}f((\Hc^{t})^{-1}\vz)\,\mathrm{d}\vz=\sum_\alpha\int_{O_\alpha}f(\vz^0)\,\mathrm{d}\vz^0=\int_{\Rb^{2dN}} f(\vz^0)\,\mathrm{d}\vz^0.
+\end{equation}
+
+\textbf{Proof of (5).} This follows from the definition of $(\Lambda,\Gamma)$-truncated dynamics (Definition \ref{def.T_dynamics}): it is easy to see that any collision that is allowed cannot cause $|\Mb_j|>\Lambda$ or $\rho(\Mb_j)>\Gamma$, due to the definition of the condition $\mathtt{Pro}$ in (\ref{eq.trunc_dym}).
+\end{proof}
+
+\end{document}

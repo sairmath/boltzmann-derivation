@@ -1,5 +1,31 @@
 # Progress log
 
+## 2026-09-14: supplied Alexander/BFK proofs
+
+Work is isolated on `milestone/formalize-alexander-bfk-inputs` from the
+verified `origin/main` checkpoint `35e1d17`. The supplied LaTeX sources were
+preserved verbatim and the locked v3 PDF hash was checked again. The new
+development proves the BFK finite-path geometry, complete-block counting,
+finite-alphabet induction, exact numerical comparison, and physical
+normalization without a collision-count assumption. It also proves
+Alexander's actual simultaneous-contact and grazing nullity, genuine
+varying-time/normal one-collision volume preservation, and global modified
+trajectory construction and uniqueness. The exact Proposition 4.5(1)
+predicate follows with no replacement existence premise. The old
+total-certified E-realization obstruction is separately proved by a
+stationary-contact contradiction; the constructive result uses the correct
+regular-domain interface. The actual finite rational branch representation
+also proves fixed-time collision nullity, with no supplied cover premise.
+
+The living [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md)
+distinguishes these proved results from the outstanding actual-flow,
+measure-transport, and downstream-interface obligations. All 51 new modules
+passed per-file strict compilation and individual builds. All 427 public
+declarations were registered exactly once; the complete `scripts/verify.sh`
+passed (10,096 build jobs, 9,652 axiom-audited declarations and 11,805 checked
+blueprint declarations). Source hashes and the complete gate log accompany
+the record. Author and committer identity is `sairmath <math@sair.foundation>`.
+
 ## 2026-08-06 - M0 started
 
 - Locked arXiv:2408.07818v3 by metadata, page count, and SHA-256.

@@ -1,5 +1,26 @@
 # Statement review and freeze ledger
 
+## 2026-09-14: Alexander/BFK finite-path and exceptional-set review
+
+The supplied proof texts are reviewed against the locked-paper collision
+and flow conventions in
+[the Alexander/BFK record](ALEXANDER_BFK_FORMALIZATION.md). The BFK finite
+physical path statement retains arbitrary positive diameter, actual
+Euclidean velocities, positive flight durations, unordered distinct particle
+pairs, and nontrivial incoming-to-outgoing updates. Its bound is the existing
+exact `bFKCollisionBound`, not a newly assumed scalar estimate. The strict
+comparison point and the corrected finite-alphabet recurrence are derived.
+
+Alexander's regular-domain interface is separate from the impossible old
+total-certified E-realization type. The actual finite-history construction,
+the proved BFK termination and the independent arbitrary-certificate
+uniqueness proof now establish the exact Proposition 4.5(1) predicate.
+The genuine single-collision Jacobian and local volume transport are also
+proved. These results do not by themselves construct the complete original
+flow, its quotient atlas, or the global transfer operators. Full
+Propositions 1.2 and 4.5 remain unfrozen pending the obligations in the linked
+record. No unrelated milestone or parallel ownership boundary is changed.
+
 No paper-facing theorem is frozen in M0. A declaration becomes frozen only
 after both a paper-to-Lean and a Lean-to-paper review pass.
 

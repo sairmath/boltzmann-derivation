@@ -1,0 +1,186 @@
+\documentclass{article}
+\usepackage{graphicx,amsmath,amssymb,amsthm} % Required for inserting images
+\usepackage[margin=1in]{geometry}
+
+\title{Proof of the BFK theorem (after Burago-Ferleger-Kononenko)}
+\author{}
+\date{}
+
+\theoremstyle{definition}
+\newtheorem {definition}{Definition}
+\newtheorem{prop}{Proposition}
+\newtheorem{thm}{Theorem}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\linespread{1.15}
+
+\newcommand{\Ab}{\mathbb A}
+\newcommand{\Bb}{\mathbb B}
+\newcommand{\Cb}{\mathbb C}
+\newcommand{\Db}{\mathbb D}
+\newcommand{\Eb}{\mathbb E}
+\newcommand{\Fb}{\mathbb F}
+\newcommand{\Gb}{\mathbb G}
+\newcommand{\Hb}{\mathbb H}
+\newcommand{\Ib}{\mathbb I}
+\newcommand{\Jb}{\mathbb J}
+\newcommand{\Kb}{\mathbb K}
+\newcommand{\Lb}{\mathbb L}
+\newcommand{\Mb}{\mathbb M}
+\newcommand{\Nb}{\mathbb N}
+\newcommand{\Ob}{\mathbb O}
+\newcommand{\Pb}{\mathbb P}
+\newcommand{\Qb}{\mathbb Q}
+\newcommand{\Rb}{\mathbb R}
+\newcommand{\Sb}{\mathbb S}
+\newcommand{\Tb}{\mathbb T}
+\newcommand{\Ub}{\mathbb U}
+\newcommand{\Vb}{\mathbb V}
+\newcommand{\Wb}{\mathbb W}
+\newcommand{\Xb}{\mathbb X}
+\newcommand{\Yb}{\mathbb Y}
+\newcommand{\Zb}{\mathbb Z}
+\newcommand{\Ac}{\mathcal A}
+\newcommand{\Bc}{\mathcal B}
+\newcommand{\Cc}{\mathcal C}
+\newcommand{\Dc}{\mathcal D}
+\newcommand{\Ec}{\mathcal E}
+\newcommand{\Fc}{\mathcal F}
+\newcommand{\Gc}{\mathcal G}
+\newcommand{\Hc}{\mathcal H}
+\newcommand{\Ic}{\mathcal I}
+\newcommand {\Jc}{\mathcal J}
+\newcommand{\Kc}{\mathcal K}
+\newcommand{\Lc}{\mathcal L}
+\newcommand{\Mc}{\mathcal M}
+\newcommand{\Nc}{\mathcal N}
+\newcommand{\Oc}{\mathcal O}
+\newcommand{\Pc}{\mathcal P}
+\newcommand{\Qc}{\mathcal Q}
+\newcommand{\Rc}{\mathcal R}
+\newcommand{\Sc}{\mathcal S}
+\newcommand{\Tc}{\mathcal T}
+\newcommand{\Uc}{\mathcal U}
+\newcommand{\Vc}{\mathcal V}
+\newcommand{\Wc}{\mathcal W}
+\newcommand{\Xc}{\mathcal X}
+\newcommand{\Yc}{\mathcal Y}
+\newcommand{\Zc}{\mathcal Z}
+\newcommand{\Df}{\mathfrak D}
+\newcommand{\Gf}{\mathfrak G}
+\newcommand{\Sf}{\mathfrak S}
+\newcommand{\Bf}{\mathfrak B}
+\newcommand{\Ef}{\mathfrak E}
+\newcommand{\Rf}{\mathfrak R}
+\newcommand{\af}{\mathfrak a}
+\newcommand{\mf}{\mathfrak m}
+\newcommand{\pf}{\mathfrak p}
+\newcommand{\uf}{\mathfrak u}
+\newcommand{\rf}{\mathfrak r}
+\newcommand{\of}{\mathfrak o}
+\newcommand{\Af}{\mathfrak A}
+\newcommand{\lf}{\mathfrak l}
+\newcommand{\tf}{\mathfrak t}
+\newcommand{\qf}{\mathfrak q}
+\newcommand{\cf}{\mathfrak c}
+\newcommand{\Lf}{\mathfrak L}
+\newcommand{\Pf}{\mathfrak P}
+\newcommand{\Uf}{\mathfrak U}
+\newcommand{\Xf}{\mathfrak X}
+\newcommand{\Cf}{\mathfrak C}
+\newcommand{\Zf}{\mathfrak Z}
+\newcommand{\Mf}{\mathfrak M}
+\newcommand{\Yf}{\mathfrak Y}
+\newcommand{\Wf}{\mathfrak W}
+\newcommand{\nf}{\mathfrak n}
+\newcommand{\Fs}{\mathscr F}
+\newcommand{\As}{\mathscr A}
+\newcommand{\Hs}{\mathscr H}
+\newcommand{\vz}{\boldsymbol{z}}
+\newcommand{\vm}{\boldsymbol{m}}
+\newcommand{\vw}{\boldsymbol{w}}
+\newcommand{\vf}{\boldsymbol{f}}
+\newcommand{\vg}{\boldsymbol{g}}
+\newcommand{\vLambda}{\boldsymbol{\Lambda}}
+\newcommand{\vF}{\boldsymbol{F}}
+\newcommand{\vZ}{\boldsymbol{Z}}
+\newcommand{\vH}{\boldsymbol{H}}
+\newcommand{\vt}{\boldsymbol{t}}
+\newcommand{\vD}{\boldsymbol{D}}
+\newcommand{\ef}{\mathfrak e}
+
+\begin{document}
+\maketitle
+\vspace{-30pt}
+\begin{thm}\label{thm.1} Consider the modified hard sphere dynamics of $n$ round balls in $\Rb^d$. Namely:
+\begin{itemize}
+\item We have $n$ points $x_j(t)\in\Rb^d\,(1\leq j\leq n)$.
+\item They travel in straight lines with constant velocity $v_j(t)=v_j$, except at possible \emph{collisions}.
+\item When $|x_i(t)-x_j(t)|=1$ and $\omega\cdot (v_i(t)-v_j(t))\leq 0$ (where $\omega=x_i(t)-x_j(t)\in\Sb^{d-1}$), there is either no collision (and the points keep going linearly), or a collision happens and the velocities switch to 
+\[\left\{
+\begin{aligned}v_i(t^+)&=v_i(t)-((v_i(t)-v_j(t))\cdot \omega)\omega,\\
+v_j(t^+)&=v_j(t)+((v_i(t)-v_j(t))\cdot \omega)\omega.
+\end{aligned}
+\right.\]
+\end{itemize}
+Assume also there is no multiple collision in the trajectory. Then the number of collisions does not exceed $N(n,d)$, which is a constant depending only on $n$ and $d$.
+\end{thm}
+Denote $x(t)=(x_1(t),\cdots,x_n(t))\in\Rb^{nd}$. Note that, geometrically, the collisions in Theorem \ref{thm.1} can be viewed as reflections of the point $x(t)$ at the outer boundary of one of the convex bodies
+\begin{equation}\label{eq.conv}B_{ij}=\{x\in\Rb^{nd}:|x_i-x_j|\leq1\}.\end{equation} Then Theorem \ref{thm.1} follows from the result below:
+\begin{thm}\label{thm.2} Let $B_{ij}\subseteq\Rb^{nd}$ be defined as in (\ref{eq.conv}). Consider a trajectory $x=x(t)\in\Rb^{nd}$, which is formed by straight line segments, with possible reflections happening (only) at the outer boundary of some $B_{ij}$ and no reflection point belonging to more than one $\partial B_{ij}$. Then the number of reflections must not exceed $N(n,d)$.
+\end{thm}
+
+\vspace{20pt}
+From now on we prove Theorem \ref{thm.2}. Below we will use $C$ and $c$ to denote any large and small constant depending only on $n$ and $d$. We start with a nondegeneracy lemma.
+\begin{lemma}\label{lem.1}There exists a small constant $c$, such that for any subset $I\subseteq\{(i,j):i<j\}$ and any point $y\in\Rb^{nd}$, we have
+\begin{equation}\label{eq.nondeg}\max_{(i,j)\in I}\mathrm{dist}(y,B_{ij})\geq c\cdot\mathrm{dist}\bigg(y,\bigcap_{(i,j)\in I}B_{ij}\bigg).
+\end{equation}
+\end{lemma}
+\begin{proof} Draw a graph $G$ with vertex set $\{1,\cdots,n\}$ and edge set $I$, let $G_r$ be the connected components of $G$, and pick a vertex $j_r\in G_r$. Suppose $y\in\Rb^{nd}$ is such that $\mathrm{dist}(y,B_{ij})\leq\lambda$ for each $(i,j)\in I$, then $|y_i-y_j|\leq 1+C\lambda$ for each edge $(i,j)$.
+
+Define a point $z\in\Rb^{nd}$ as follows: for each $j\in G_r$, the vector $z_j\in\Rb^d$ is formed by dilating $y_j$, with center at $y_{j_r}$ and dilation ratio $(1+C\lambda)^{-1}$. For each $(i,j)\in I$, we may assume $i,j\in G_r$, then by dilation we have $|z_i-z_j|=(1+C\lambda)^{-1}|y_i-y_j|\leq 1$, so $z\in \cap_{(i,j)\in I}B_{ij}$. On the other hand, for each $j\in G_r$ we have
+\[|y_j-z_j|=\frac{C\lambda}{1+C\lambda}|y_j-y_{j_r}|\leq \frac{C\lambda}{1+C\lambda}\cdot n(1+C\lambda)=nC\lambda,\] by using triangle inequality, connectedness of $G_r$, and the inequality $|y_i-y_j|\leq 1+C\lambda$ for each edge $(i,j)$. This implies that $\mathrm{dist}(y,\cap_{(i,j)\in I}B_{ij})\leq n^2C\lambda$, hence the result.
+\end{proof}
+
+Now let $I\subseteq \{(i,j):i<j\}$ be fixed, and define \[G:=\bigcap_{(i,j)\in I}B_{ij}\neq\varnothing.\] The next lemma demonstrates the fact that reflections generally provides shortest paths. Below, for simplicity, we will use $|xy|$ to represente the distance between two points $x$ and $y$: $|xy|=|x-y|$.
+\begin{lemma}\label{lem.2} For any points $x,y\in\Rb^{nd}$, any $g\in G$ and any trajectory in Theorem \ref{thm.2} connecting $x$ and $y$ with reflections only at $\partial B_{ij}$ for $(i,j)\in I$, we have $|xg|+|gy|\geq L$, where $L$ is the length of the trajectory. If there is at least one collision, then the inequality is strict.
+\end{lemma}
+\begin{proof} Let the path be $x_0x_1\cdots x_q$, where $x_0=x$, $x_q=y$, and $x_r\,(1\leq r\leq q-1)$ are the intermediate points of reflection. For each $r$, there exists $(i,j)\in I$ such that $x_r\in \partial B_{ij}$ (we shall denote $B_{ij}=B$ which is a convex set), and $x_{r-1},x_{r+1}\not\in B$, and $g\in G\subseteq B$.
+
+We claim that for each $r$, we have \begin{equation}\label{eq.angle}\angle \,x_{r-1}x_rg+\angle \,x_{r+1}x_rg>\pi.\end{equation} In fact, draw the tangent plane $\alpha$ of $B$ at $x_r$ (we may restrict to $\Rb^3$ by considering only the four points $(x_r,x_{r-1},x_{r+1},g)$), then $x_{r-1}$ and $x_{r+1}$ are on the same side of $\alpha$, with the angle between $x_{r-1}x_r$ and $\alpha$ equal to that between $x_{r+1}x_r$ and $\alpha$, while $g$ belongs to the other side of $\alpha$.
+
+To prove (\ref{eq.angle}), we may choose coordinate system such that $\alpha=\{(x,y,z):z=0\}$ and $x_r=(0,0,0)$, with $x_{r-1}=(a,b,c)$ and $x_{r+1}=(-a,-b,c)$ and $g=(d,e,f)$ where $c>0>f$. Then
+\[\cos \angle \,x_{r-1}x_rg+\cos \angle \,x_{r+1}x_rg=\frac{(ad+be+cf)+(-ad-be+cf)}{\sqrt{a^2+b^2+c^2}\sqrt{d^2+e^2+f^2}}<0,\] which implies (\ref{eq.angle}).
+
+Now we choose a plane containing $g$, and points $(y_0,y_1)$ such that the triangle $y_0gy_1$ is congruent to $x_0gx_1$, then draw $y_2$ such that the triangle $y_1gy_2$ is congruent to $x_1gx_2$ (with $y_2$ and $y_0$ on the opposite sides of $gy_1$), then draw $y_3$, and so on. By (\ref{eq.angle}), we know that each $y_j$ is in the interior of the triangle $y_{j-1}gy_{j+1}$, hence $y_0y_1\cdots y_q$ is a convex polygon that lies within the triangle $y_0y_qg$, so it is easy to see that \[\sum_{j=1}^q|x_jx_{j-1}|=\sum_{j=1}^q|y_jy_{j-1}|\leq |y_0g|+|gy_q|=|xg|+|gy|.\qedhere\]
+\end{proof}
+\begin{lemma}\label{lem.3} If points $x$, $y$, $z$ and $g$ satisfy that $\mathrm{dist}(z,xy)\geq  C^{-1}\cdot |zg|$ where $d(z,xy)$ is the distance between $z$ and the line segment connecting $x$ and $y$, then we have $|xg|+|gy|-|xy|\leq C'\cdot (|xz|+|zy|-|xy|)$ for some constant $C'$.
+\end{lemma}
+\begin{proof} Consider the projection $z'$ of $z$ to the line $xy$, let $|xz'|=u$ and $|z'y|=v$, then it is easy to see that
+\[|xz|+|zy|-|xy|\sim\frac{d^2}{d+u}+\frac{d^2}{d+v},\] where $d=\mathrm{dist}(z,xy)$. Similarly, we have
+\[|xq|+|qy|-|xy|\sim\frac{(d')^2}{d'+u'}+\frac{(d')^2}{d'+v'},\] where $(d',u',v')$ are associated with $g$. Note that $\max(|d-d'|,|u-u'|,|v-v'|)\leq|zq|\leq Cd$, it is easy to see that $d'\lesssim d$; moreover, either $u\gg d$ and $d+u\sim d'+u'$ or $u\lesssim d$ and $(d')^2/(d'+u')\leq d'\lesssim d\lesssim d^2/(d+u)$, and the same for $v$, hence the result.
+\end{proof}
+
+Now we finish the proof of Theorem \ref{thm.2}. We may rename the $B_{ij}$ as $(B_\ell)_{1\leq \ell\leq m}$ where $m=\binom{n}{2}$. We prove by induction that, for any subset $I$, if we only allow reflections at the outer boundary of $B_\ell\,(\ell\in I)$, then the number of reflections must not exceed $N_I(n,d)$. Choosing $I$ to be the full set the leads to Theorem \ref{thm.2}. The base case $I=\varnothing$ is obvious. Suppose the result is true for smaller $I$.
+
+For any sequence of reflections, start from the first reflection, each time choose the longest sequence that \emph{does not} contain reflection at every $B_\ell\,(\ell\in I)$. By induction hypothesis, the length of each sequence does not exceed $\max_{I\neq I'\subseteq I}N_{I'}(n,d)$, so we only need to bound the number of such sequences, say $s$. Note that the union of any two successive sequences forms a big sequence, which contains reflection at every $B_\ell\,(\ell\in I)$. We only need to bound the number of such big sequences, which is $s/2$.
+
+For any two successive big sequences, choose a point $z$ in the line segment on thw path connecting these two sequences. For this $z$, by Lemma \ref{lem.1}, there exists $\ell\in I$ such that $\mathrm{dist}(z,B_\ell)\geq C^{-1}\cdot\mathrm{dist}(z,G)$ where $G=\cap_{\ell\in I}B_\ell$. In each of the two big sequences, there exists a collision happing on $\partial B_\ell$, say they are points $x$ and $y$. Then, choose $g\in G$ such that $|zg|=\mathrm{dist}(z,G)$. There are $t:=s/4$ pairs of successive big sequences; for each of them, denote the corresponding points by $(z_j,x_j,y_j,g_j)$. For each $j$, define
+\[|x_jz_j|+|z_jy_j|-|x_jy_j|:=\alpha_j,\quad |x_jg_j|+|g_jy_j|-|x_jy_j|:=\beta_j.\] Since
+\[|z_jg_j|=\mathrm{dist}(z_j,G)\leq C\cdot\mathrm{dist}(z_j,B_\ell)\leq \mathrm{dist}(z_j,x_jy_j),\] by Lemma \ref{lem.3} we have $\beta_j\leq C'\cdot\alpha_j$.
+
+Now, let the endpoints of the path be $x$ and $y$. Choose $j$ such that $\beta_j$ is the smallest. We then have, starting from Lemma \ref{lem.2}, that
+\[
+\begin{aligned}0&\geq (\mathrm{length\ of\ path})-(|xg_j|+|g_jy|)\\
+&\geq |xx_1|+|y_ty|+\sum_{i\leq t}(|x_iz_i|+|z_iy_i|)+\sum_{i<t}|y_ix_{i+1}|-(|xg_j|+|g_jy|)\\
+&=|xx_1|+|y_ty|+\sum_{i\leq t} |x_iy_i|+\sum_{i<t}|y_ix_{i+1}|-(|xg_j|+|g_jy|)+\sum_{i}\alpha_i\\
+&\geq |xx_j|+|x_jy_j|+|y_jy|-(|xg_j|+|g_jy|)+\sum_{i}\alpha_i\\
+&\geq |x_jy_j|-|x_jg_j|-|g_jy_j|+\sum_{i}\alpha_i\\
+&=-\beta_j+\sum_i\alpha_i\geq -\beta_j+(C')^{-1}\sum_i\beta_i\geq (-1+(C')^{-1}t)\cdot\beta_j.
+\end{aligned}
+\] This implies $t\leq C'$ (hence $s\leq 4C'$), as otherwise we must have all $\beta_j=\alpha_j=0$ and all equality signs must hold, which means the whole path has only one reflection at $g_j$, contraditcion. Finally, from $s\leq 4C'$ we get the desired upper bound
+\[N_I(n,d)\leq 4C'\cdot \max_{I\neq I'\subset I}N_{I'}(n,d),\] this completes the proof.
+
+
+\end{document}
