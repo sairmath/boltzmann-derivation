@@ -711,64 +711,82 @@ chain remains unproved; no full physical-paper counterexample is claimed.
 The independent reports and immutable strict logs are retained in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-023`.
 
+### Bounded collision feasibility investigation
+
+A separate algebraic investigation used the original strict incoming
+contact and elastic serial update formulas. For the two-round star with
+n=2, it gives a handwritten contact-chord obstruction for any four strictly
+ordered times and any dimension: the two middle positive impulses would
+satisfy both a<b and b<a. This argument does not rule out larger n and is
+not counted among the Lean declarations.
+
+For n=3 in dimension two, the investigation instead found exact rational
+normals, initial phases, impulses and different strictly layer-ordered times.
+An independent Python Fraction checker verifies all six contact equations,
+negative incoming coefficients, literal virtual-phase updates, momentum,
+energy, and the strict layer windows after a uniform time shift. This is
+an exact arithmetic diagnostic, not Lean-kernel-checked production and not
+a complete physical trajectory. It does not use the equal-spaced original
+chainTimes. For fixed invertible normals/time coefficients its relative
+phases scale linearly with epsilon, so this example does not establish
+arbitrarily-small-epsilon all-33 goodness or the large selected-scale case.
+No numerical failure is used as an impossibility proof. The report and
+exact certificate/checker are archived with this continuation's artifacts.
+
 ## Verification and commit records
 
-The following full verification is the previous checkpoint. The new three
-modules have passed their strict checks; full verification of this
-integration is recorded after the script finishes.
-
-This is a verified continuation checkpoint. The unconditional source
-Proposition 11.24 remains open for the precise reason above; the local
-15-minute heartbeat remains active. The outstanding source assertion needs
-new mathematical or source evidence; repeated assembly and recompilation
-of the checked finite certificate cannot prove the opposite inequality.
+This is a verified direct continuation checkpoint. The original no-loss
+Proposition 11.24 remains open, and the user-requested fifteen-minute
+heartbeat remains active. Current direct work concerns original goodness
+support and strict collision feasibility; unrelated upstream interface
+reviews are no longer the primary workflow.
 
 `bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
-`66ff1e2f69c3a789868c0a843a797eb66cea92b8`. Its successful log includes:
+`8231c3105d453f44c422c5543fded23ace5e8d5f`. Its successful log includes:
 
-- Build completed successfully (10390 jobs).
-- Umbrella import check passed (1734 modules).
-- Trust audit passed (1735 Lean files).
-- Import-layer check passed (1734 modules, 3520 internal edges).
-- Axiom audit passed (13425 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
+- Build completed successfully (10393 jobs).
+- Umbrella import check passed (1737 modules).
+- Trust audit passed (1738 Lean files).
+- Import-layer check passed (1737 modules, 3526 internal edges).
+- Axiom audit passed (13434 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
 - English-documentation check passed (20 files).
-- Documentation-link check passed (20 files, 199 local links).
-- Blueprint declaration check passed (15578 declarations).
+- Documentation-link check passed (20 files, 202 local links).
+- Blueprint declaration check passed (15587 declarations).
 
-All 188 production sources match successful executions of
+All 191 production sources match successful executions of
 `lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
-The consolidated manifest rechecks the source and log hashes of all 186
-unchanged modules from the preceding checkpoint, then records a fresh
-strict compile of every new continuation module. No production source
-changed during its strict check. The full build ran after strict checks,
-with all workers frozen and no concurrent Lean object writes.
+The consolidated manifest rechecks the source and log hashes of the 188
+unchanged modules from the preceding production checkpoint and records
+three newly completed strict compiles, each with empty warning/error output
+and explicit olean generation. No production source changed during its
+strict check. The full build ran after all production writers were frozen,
+with no concurrent Lean object writes in this worktree.
 
 The optional Examples target is absent, as reported by the existing script;
-the separate per-production-file strict checks cover every Toy module.
-The public audit admits only Classical.choice, Quot.sound and propext.
-No project axiom is introduced. This status-only commit preserves the
-production, umbrella and registry content that the full script verified;
-documentation, imports, source/log hashes, registry inventory, allowed
-scope and a clean working tree are checked after recording it.
+the separate per-production strict records cover every Toy module. The
+public audit permits only Classical.choice, Quot.sound and propext, with
+no project axiom. The later status-only commit preserves the production,
+umbrella and registry content verified by the full script. Documentation,
+imports, source/log hashes, public inventory, allowed scope and cleanliness
+are checked again after recording the status.
 
-Current local artifacts are in
-`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-009`.
-They contain the complete commit sequence, all 188 source hashes,
-all 1373 explicit public declarations, the strict manifest and
-verification logs. Earlier manifest-referenced logs remain in their
-original verification directories. Source review reports are snapshots;
-their stated historical limitations are superseded only by the specific
-new theorems recorded in this status.
+Artifacts are in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-023`.
+They contain the complete commit sequence, 191 source hashes, all 1,382
+explicit public names, the consolidated strict manifest, verification logs,
+and independent source/support reviews. Earlier manifest-referenced logs
+remain in their original verification directories. Historical report
+limitations are superseded only by the specific new results stated above.
 
 | Artifact | SHA256 |
 | --- | --- |
-| `full-verify.log` | `6a2d67764dc0c62a4f6457dfef316072130ab4940fa6021481a93b829d70d7ab` |
-| `production-strict-manifest.json` | `8efb7435bb31a86db45263dcab83e4eba5d895e13c4e63e2c0e7a7e21dbc3d33` |
-| `production-strict-run.log` | `da1e437ffb3598bc39fc045aea3dcae879d25f29be60ed0640bf81ad40ff6830` |
+| `full-verify.log` | `ab14f4e0edeb973c879128b48ef28a45113db600b0b92122a9a691262604eae8` |
+| `production-strict-manifest.json` | `2f4a59788880060ea5dd6d6c413a0a5d5138e8b0389f7b6fbcde25b74124efeb` |
+| `production-strict-run.log` | `7ba89de16ab28738b7fa07bb3e1c89eba8a90867fa9c1e36860a42ea86a67f46` |
 
 ### Commit sequence through source integration
 
-The artifact `commits.txt` also records the later status-only checkpoint commit.
+The artifact `commits.txt` also includes the later status-only commit.
 
 | Commit | Change |
 | --- | --- |
@@ -839,6 +857,10 @@ The artifact `commits.txt` also records the later status-only checkpoint commit.
 | `20cd13d` | Expose original chain occurrence and initial-root link clauses |
 | `3de4aec` | Certify the same-witness finite source boundary with the combined size bound |
 | `66ff1e2` | Register the finite source boundary without weakening the original count |
+| `b7fc304` | Record the verified finite source boundary and total size bound |
+| `59b6038` | Prove all-piece goodness ignores isolated atom coordinates |
+| `e0efa9c` | Extend literal toy goodness to an open splitting neighborhood |
+| `8231c31` | Register isolated-coordinate and open-support toy goodness theorems |
 
 ## Source and explicit public declaration inventory
 
