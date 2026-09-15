@@ -7,30 +7,28 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C391 milestone, based on verified C390 `90b52f2`, constructs the
-ENTIRE actual associated topological reduction for complete regular C/O
-data in original D with EXPLICIT injective times. Original maximal
-ov-segment union cells give genuine GLOBAL maximal pieces: boundary
-C-kind and actual particle jumps are derived, and the resulting map is
-bijective onto every global maximal piece. Individual O-edges are not
-incorrectly split into separate maximal pieces.
-Both collision and specified-overlap side incidences are proved from
-original member edges. Actual local admissibility, events, Parent order,
-same-line ownership and layer windows fill all thirteen certificate fields.
-Every original member edge has exact particle, whole-cell and virtual-phase
-readers. The constructed reduction's COMPLETE absolute edge-phase and
-real atom-time functions equal the original input functions.
-Next identify this actual construction with the paper's prescribed
-governing dynamics and audit general forward regularity at O-events.
-Regular-data strict incoming sign is not a proof that arbitrary grazing
-physical overlaps are regular or negligible. Explicit time injectivity
-is not a consequence of D; same-component singular tie-nullity remains open.
-C389's no-tie reduction-EXISTENCE mass identity remains C-only as stated,
-and existence is not the prescribed-trajectory physical indicator.
-Preserve the literal source weights and distinct arbitrary-label,
-zero-layer, fixed-end and printed-minus/proof-plus input obligations.
+The C392 milestone, based on verified C391 `9511cc4`, proves the
+actual assembly's original pointwise free-flight motion law for complete
+regular C/O data. For the actual C-only inverse-clock construction,
+collision of a queried pair is equivalent to pre-collision AND the
+EXISTING gate at its literal completedBefore set, at every nonnegative
+query. No history-oracle equality is supplied.
+For ANY actual C/O reduction, complete original regularity is equivalent
+to PHYSICAL nongrazing at its represented O-events. A new literal
+nongrazing, no-tie reduction-EXISTENCE event equals the existing regular
+extension event and has the exact original residual-Dirac indicator mass.
+C391's complete general reduction and entire-coordinate round trip supply
+the reverse construction. This is not the prescribed-flow indicator.
+Next construct actual descendant-closed prefixes on ALL original lines,
+including empty lines, before proving any history-oracle comparison.
+The source's zero-layer band and Footnote 6 remain an explicit obstruction,
+not a license to clamp layers or assume a realization. General grazing
+nullity and same-component singular tie-nullity remain open; time
+injectivity is not a consequence of original D. Preserve original
+weights, arbitrary-label and fixed-end obligations, and the printed-
+minus/proof-plus input discrepancy.
 No Proposition 7.5, Proposition 7.2 or Theorem 1 closure is claimed.
-Exact freezes and verification evidence are in the C391 section below.
+Exact freezes and verification evidence are in the C392 section below.
 Preserve external workers and the unrelated work-split edit. No push.
 
 ## Historical operational frontier: C371 (2026-09-14)
@@ -14500,6 +14498,137 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 392: actual motion and physical nongrazing event handoff (2026-09-15)
+
+Based on verified C391 `9511cc4`.
+
+C898 proves the actual C-only inverse-clock pair collision equivalence
+with pre-collision AND the EXISTING MoleculePrescribedGate at the actual
+reduction's completedBefore set, at EVERY nonnegative query. Forward
+collision participation determines the original presentation pair and
+strict-past readiness. Conversely, readiness puts both incoming edges in
+their actual query cells; the exact affine phase readers give contact.
+The incoming coefficient remains strict up to the original atom time,
+and strict incoming contact-time uniqueness forces query = atom time.
+No supplied history-view equality or query-window restriction is used.
+
+C899 derives the existing OriginalFreeFlightAt predicate from an actual
+linear piece whose full carrier is a neighborhood of the query. The
+continuous real-to-NNReal map transfers the neighborhood, and the actual
+piece phase/velocity readers give derivative (velocity, zero) WITHIN the
+real nonnegative half-line. Time zero uses this exact one-sided domain.
+Mere membership in a half-open cell is not substituted for a neighborhood.
+
+C900 treats ANY actual full C/O reduction using its OWN segment-piece
+particles. Its physical contact-normal scalar equals positive epsilon
+times the original incoming coefficient after the exact clock transport.
+Actual overlaps already give the weak incoming sign, so physical O
+nongrazing is exactly what upgrades it to strict regularity. Complete
+original regularity is equivalent to nongrazing at the represented
+original O-events; C-events already have strict sign. The original
+independent residual-Dirac kernel is Dirac at that actual complete history
+under this physical condition. No external label alignment is supplied.
+
+C901 proves that the original maximal-segment union cell is a neighborhood
+at any member query where that particle does not jump. An existing outer
+upper boundary is actually C and would cause this very particle's jump,
+so its weak upper inequality becomes strict. Finite original incidences
+give an open neighborhood contained in the whole cell. Negative times at
+other atoms, time zero and queries past any observation horizon remain
+valid; no global nonnegative-time or horizon premise is added.
+C902 chooses the actual segment containing each queried original line,
+forms a genuine auxiliary linear piece with horizon equal to the query
+but UNCHANGED full segment carrier, and applies C901/C899. This proves the
+actual pointwise motion equation whenever that particle has no jump.
+
+C903 defines literal existence of an actual normalized-particle trajectory
+and its ENTIRE associated C/O reduction with the original bottom tuple,
+times in the given set AND outside the original tie set, and nonzero
+PHYSICAL contact-normal scalar at its represented O-events. The event
+contains neither a regularity nor a kernel-mass predicate. For time sets
+inside the original whole D, C900 gives forward regularity; C391's actual
+general construction and complete coordinate round trip give the reverse.
+Equality with the existing regular-extension event proves measurability
+and the exact original residual-Dirac zero/one mass at EVERY bottom.
+Both nongrazing and no-tie restrictions remain explicit in the event.
+
+C904 proves the existing OriginalFreeFlightTrajectory predicate for the
+actual complete regular C/O assembly: genuine admissibility turns any
+selected-particle jump into an actual particle collision, contradicting
+absence of an original collision. C902 supplies the derivative law.
+The C-only inverse-clock consumer uses C898 to obtain the same pointwise
+law whenever that particle has no precollisional partner satisfying the
+LITERAL completedBefore gate. Both conclusions hold for all nonnegative
+queries, not merely inside the associated observation window.
+
+The actual assembled trajectory now has its original free-flight motion
+law, and the C-only construction has the existing strict-past gate
+collision equivalence. Neither result constructs a history-reduction
+oracle or identifies the trajectory with the paper's prescribed flow.
+The new C/O bottom event is explicitly NONGRAZING, NO-TIE reduction
+EXISTENCE; C389's old unrestricted existence event remains C-only.
+Physical grazing overlaps have not been shown negligible. Injectivity
+is not a consequence of D, and same-component singular tie-nullity is
+still open. No termwise or ambient-volume inference removes these sets.
+Next construct actual descendant-closed prefixes on ALL original lines,
+including an empty edge for every nonintersecting line, before attempting
+an oracle comparison. The literal zero-layer band and Footnote 6 require
+a separate source justification; do not clamp layers or assume a target
+realization. Arbitrary-reduction external labels, fixed-end operator
+issues and the printed-minus/proof-plus input discrepancy remain open.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or whole-paper closure is
+claimed.
+
+Seven modules contain 1,028 lines / 55,739 bytes: fourteen public
+declarations (one definition and thirteen theorems), two private theorems
+and no generated public constructors. All seven ignored prototypes passed
+strict Lean with trust zero, warnings as errors, autoImplicit false and
+default resources. C898 needed explicit position/projection conversion
+and elementary additive inequality normalization; C899 needed identity
+and Tendsto normalization; C900 needed an explicit ordered phase-pair
+parameter and corrected O-case indentation. No hypothesis or conclusion
+was changed. Production promotion normalizes imports only; the three
+motion-law source page citations were corrected before freezing.
+No resource limit was increased or linter disabled. Separate production/
+umbrella compilation and stable-stage full gates precede checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees remain untouched. The existing ten-minute heartbeat
+is retained; no push, worker merge or usage reset is part of this node.
+
+
+
+C392 preflight and independent saved-blob receipt:
+- Base commit: `9511cc41bd77d035d58d0101f95864f01206eb96`.
+- Reviewed staged tree: `f2a34f8cd91c31cd9e846b2af177e081511affb2`.
+- All seven production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and eight empty logs.
+- The stable-stage full preflight passed all ten checks: 10,413 build jobs,
+  1,757 modules, 1,758 trust-audited Lean files, 3,605 internal import edges,
+  13,134 public axiom-audit declarations and 15,287 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c392.ptWG29/verify-preflight.log`;
+  653 lines / 57,961 bytes; SHA256
+  `a6973a2cc4025f9edb890869da2b205d06e99caa4552d636a733eba6b80c0938`.
+- Independent immutable saved-blob QA passed the exact fourteen-path scope,
+  seven source hashes, 1,028-line / 55,739-byte census, fourteen public names
+  (one definition and thirteen theorems), two private theorems, exact
+  duplicate-free registration, source fidelity and historical preservation.
+- Actual motion laws and the literal completedBefore gate were checked.
+  The general C/O event retains PHYSICAL nongrazing and original no-tie
+  restrictions. There is no history-oracle identification, prescribed
+  physical-indicator claim or removal of a singular exceptional set.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
 
 ## CYCLE 391: complete general associated-reduction handoff (2026-09-15)
 
