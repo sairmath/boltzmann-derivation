@@ -1,6 +1,6 @@
 import Boltzmann.Molecule.Cutting.ToyScheduledInput
 import Boltzmann.Molecule.AssociatedIntegralNaturality
-import Boltzmann.Estimates.MaxwellianDensity
+import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 
 /-!
 # Nonempty scheduled literal-input support with a finite-mass density
@@ -47,8 +47,10 @@ This is the product of the two existing integrable Euclidean Gaussians. -/
 theorem toyScheduledGaussianDensity_integrable (d : ℕ) (time : ℝ≥0) :
     Integrable (toyScheduledGaussianDensity d time) volume := by
   have hgauss : Integrable (fun x : Boltzmann.Velocity d => Real.exp (-‖x‖ ^ 2)) volume := by
-    simpa only [neg_one_mul] using
-      (Boltzmann.Estimates.integrable_gaussian (d := d) (b := 1) (by norm_num))
+    have hcomplex := GaussianFourier.integrable_cexp_neg_mul_sq_norm_add
+      (V := Boltzmann.Velocity d) (b := (1 : ℂ)) (by norm_num) 0 0
+    refine hcomplex.norm.congr (Filter.Eventually.of_forall fun x => ?_)
+    simp [Complex.norm_exp, ← Complex.ofReal_pow]
   exact hgauss.mul_prod hgauss
 
 namespace MoleculeData
