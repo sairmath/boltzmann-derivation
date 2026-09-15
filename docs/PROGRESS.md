@@ -37122,6 +37122,97 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 370: actual trajectory phases and exact clock transport (2026-09-14)
+
+Base: verified C369 commit `f79e7f3b8509961a1448a7e2e0a057a087c3437d`.
+Locked source: arXiv:2408.07818v3, equation (1.3), Definitions 3.7--3.8,
+equation (3.10), Remark 3.24, Definition 7.3 and Proposition 7.5,
+especially the actual incoming/outgoing phases in (7.15)--(7.16). Relevant
+complete printed-page context was reread in this continuous run; pages
+27--28 and 66 were rendered and visually checked. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+The actual `ParticleFreeFlightOn` predicate is proved equivalent to the
+existing free-transport orbit on the SAME carrier. Its virtual phase is
+unique on any nonempty carrier, including a singleton; inverse transport
+recovers it from any actual carrier value. Empty-carrier uniqueness is not
+claimed, and virtual time zero need not be an actual carrier point.
+
+Actual trajectory pieces inherit this phase. Local closed-window position
+continuity and incoming left continuity give the event-time formula at
+bottom germs. Limit uniqueness uses a proved nontrivial restricted filter;
+the special zero-time branch uses literal carrier membership. Actual C/O
+event constructors now derive phase alignment, with global C strictness and
+explicit O strictness. Genuine right limits similarly identify top-germ
+outgoing phases; the four-piece C conclusion equals the exact ordered
+Definition-7.3 serial output. Outgoing carriers are not clipped at the
+horizon, and closed-window continuity is never used as right continuity
+beyond its terminal endpoint.
+
+For an actual associated reduction, every edge selects its canonical maximal
+ov-segment and that segment's actual represented trajectory piece. Its
+local-clock phase gives actual carrier and incoming-event readings and is
+constant across O-serial passages. No normalized particle labeling or
+supplied phase formula is used. The separate exact clock-origin adapter
+sets c=(ellLo-1)*tau, absoluteTime=localTime+c and absolutePhase=FT(-c)localPhase.
+It proves unchanged physical readings, literal CLOSED absolute layer bands
+and preserved parent order, always evaluating gamma at the original LOCAL
+time rather than silently replacing the trajectory.
+
+Five modules contain 710 lines / 34,743 bytes and 28 explicit public
+declarations (six definitions and 22 theorems). The one private incoming
+continuity helper is excluded from the public ledgers. Root strictly
+compiled the five prototypes at default resources. C751 needed explicit
+velocity/free-transport unfolding; C752 needed explicit interval typing;
+C755 needed the correctly oriented addition-monotonicity proof. These were
+elaboration-only repairs, with no weakened statement or extra hypothesis.
+Production changes only scratch imports, except C751 which is byte-identical.
+Independent semantic reviews passed every module.
+
+These are pointwise representation bridges for ACTUAL supplied trajectory
+and reduction certificates, not existence of such certificates or measurable
+selection over trajectory space. Four-piece C laws still state their physical
+particle identities explicitly. A complete original molecule C-site consumer,
+prescribed-dynamics uniqueness/head-deletion equivalence, actual scheduled
+physical-indicator recursion, singular exceptional-set control, complete
+global Delta/E_* integral and (7.6) normalization remain open. The clock
+adapter neither resolves the independent printed (7.8) minus-sign issue nor
+identifies Q readings or removes InputSignIsolation premises. Closed layer
+bands do not become strict bands. No Proposition 7.5, Proposition 7.2 or
+Theorem 1 is claimed closed.
+
+Next construct the ordered actual collision pair from the reduction's two
+bottom incidences, prove strictness using only local left continuity, and
+consume the exact incoming/outgoing phase laws without extra alignment or
+global-admissibility premises. C756/C757 are separate ignored work toward
+that frontier and are excluded from this production census and freeze.
+Preserve the external cutting/Section-11 worktrees and the unrelated
+41-line work-split insertion unstaged. Root owns production integration,
+compilers and Git; no push, reset or new automation.
+
+C370 verification receipt: all five production files and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all six logs are empty. The staged ten-gate preflight
+passed: 10,264 build jobs; 1,608 modules; 1,609 trust-scanned Lean files;
+3,290 internal import edges; 12,621 axiom-audited declarations (only
+Classical.choice, Quot.sound and propext); 14,774 blueprint names;
+nineteen English documents; 380 link-checked files and eleven local links.
+The absent Examples target was explicitly skipped, not claimed compiled.
+
+Independent saved-blob QA passed the exact twelve-path staged tree, all
+28 public registrations, five frozen hashes and the sole private exclusion.
+C751 is byte-identical to its verified prototype; each other module changes
+only its one scratch import. No mathematical scope correction was needed.
+The unrelated work-split insertion remains the sole unstaged tracked change.
+
+Preflight log: 651 lines / 57,741 bytes, ending with
+`All local verification checks passed.`; SHA256:
+`25ac0f66a0f4b6e2dba46cdb64547970e638dce07755ceeb7582afd3ed133002`.
+After this receipt, rerun all gates and independent saved-blob review on the
+stable final staged index before the local checkpoint. The next actual
+C-site/pair and clock-covariance work, C756--C760, remains in ignored scratch
+and is excluded from this freeze and production verification claim.
+
 ## CYCLE 369: exact strict-time source conditional recursion (2026-09-14)
 
 Base: verified C368 commit `88920cc6789f0a290e790868331b5a831137918c`.
