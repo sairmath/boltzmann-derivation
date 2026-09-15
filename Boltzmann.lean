@@ -1267,7 +1267,10 @@ import Boltzmann.Molecule.AssociatedIntegralNaturality
 import Boltzmann.Molecule.AssociatedOperatorNaturality
 import Boltzmann.Molecule.AssociatedReductionAdjacency
 import Boltzmann.Molecule.AssociatedReductionClockOrigin
+import Boltzmann.Molecule.AssociatedReductionCollisionContact
+import Boltzmann.Molecule.AssociatedReductionCollisionPair
 import Boltzmann.Molecule.AssociatedReductionIsoTransport
+import Boltzmann.Molecule.AssociatedReductionSerialOutput
 import Boltzmann.Molecule.AssociatedReductionVirtualPhases
 import Boltzmann.Molecule.AssociatedSupportNaturality
 import Boltzmann.Molecule.AssociatedTopologicalReduction
@@ -1360,6 +1363,7 @@ import Boltzmann.Molecule.Definition73ScheduledFixedStateKernel
 import Boltzmann.Molecule.Definition73ScheduledKernelSFinite
 import Boltzmann.Molecule.Definition73ScheduledPrefixAgreement
 import Boltzmann.Molecule.Definition73ScheduledSeedIndependence
+import Boltzmann.Molecule.Definition73SerialClockOrigin
 import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 import Boltzmann.Molecule.Definition73SharedBondStateUpdate
 import Boltzmann.Molecule.Definition73TopOutputInsertion
@@ -1522,6 +1526,7 @@ import Boltzmann.Molecule.LineTraversalRestriction
 import Boltzmann.Molecule.LineTraversalSplice
 import Boltzmann.Molecule.LineTraversalSpliceNodup
 import Boltzmann.Molecule.LineTraversalTransport
+import Boltzmann.Molecule.LocalAdmissibleCollisionContact
 import Boltzmann.Molecule.NonrootLabelPermutations
 import Boltzmann.Molecule.OCreationDeletedClusterGraph
 import Boltzmann.Molecule.OCreationDeletedClusters
