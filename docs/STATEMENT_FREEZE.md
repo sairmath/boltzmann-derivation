@@ -1,5 +1,31 @@
 # Statement review and freeze ledger
 
+## 2026-09-15: exact actual matching-chart contracts
+
+After verified and pushed `306ba98`, all thirteen promoted modules pass
+strict actual-path compilation. Their 69 explicit public declarations
+are registered exactly once. The umbrella and complete audit also pass
+strict checks, giving 15 retained checks. All thirteen individual real
+builds and the unchanged ten-check full verification gate pass. The
+proved ordinary backward carrier retains zero actual backward roots;
+outgoing zero-root reconstruction gives the reflected incoming phase and
+only then genuine quotient equality. Fixed-center injectivity is not
+injectivity on configurations times time. Open-image and atlas conclusions
+follow from actual saturation and both reconstruction directions,
+without caller-supplied inverse or homeomorphism premises. The explicit
+opt-in charted-space value uses the unchanged full quotient topology.
+It does not yet assert Hausdorffness, smooth compatibility or joint global
+flow continuity. Raw analytic kernels keep arbitrary fixed parameters;
+the physical reconstruction and chart statements retain positive diameter,
+positive half-horizon and literal finite matching-domain hypotheses.
+
+Finite-window open/dense/conull statements must use the full ordinary
+quotient, and local fixed-time flow regularity must concern the actual
+flow. A residual-carrier continuous action or ambient measure theorem
+does not silently supply either a larger physical domain or a quotient
+measure. Exact validation and remaining external scope are recorded in
+the [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+
 ## 2026-09-15: exact local matching-window contracts
 
 The continuation after verified and pushed `162b675` has passed strict
