@@ -5,7 +5,22 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier (2026-09-14)
+## Current operational frontier (2026-09-15)
+
+The C378 integration milestone, based on verified C377 `b53f064`, proves
+the actual fixed-bottom global Jacobian and independently constructs the
+simultaneous strict residual-Dirac pullback. Its exact measure comparison
+with the sequential raw boundary and original conditional integral holds
+at every given bottom tuple, including the absent-extension case. The
+conditional coordinate chart preserves the original volume by a direct
+proof. Exact freezes and checkpoint verification evidence are in the C378
+section below. Next transport the entire pullback to literal radius-minus-
+epsilon residuals, then the original strict time restriction. Physical
+realization/converse, grazing/endpoints, arbitrary fixed ends and global
+Delta/(7.6) remain separate; no Proposition 7.5 is closed. Preserve the
+external workers and unrelated work-split edit. No push.
+
+## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
 Actual C-site contact and ordered output now follow directly from the
@@ -14472,6 +14487,119 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 378: residual-Dirac and exact conditional-integral handoff (2026-09-15)
+
+Base: verified C377 commit `b53f0643360f40049fdc346a422e370a0ca6a0ff`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 (7.3)--(7.4)
+and Proposition 7.5's fixed-bottom integrations (7.13), printed pages 64--67.
+The full relevant locked context was reread and independently reviewed,
+including the displayed page 66 formulas. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+The actual fixed-bottom global residual Jacobian is now proved, not supplied
+as a block-triangular hypothesis. Actual coordinate-slice derivatives give
+each diagonal local block and zero future block. A finite block-determinant
+lemma is applied only after those actual premises are discharged. The signed
+determinant factors; its absolute value is exactly the product of the actual
+radial fluxes read from one shared inverse-chart state. The associated
+ambient change-of-variables theorem uses the literal atom-Pi local-output
+volume, on any measurable subset of the exact strict stratum, and arbitrary
+nonnegative tests.
+
+An INDEPENDENT simultaneous residual measure is defined by comapping the
+constant zero-vector/prescribed-radius Dirac through the actual strict
+embedding, weighting by inverse radial Jacobian times the printed flux,
+and including the strict subtype. An explicit theorem identifies that
+density with the actual derivative determinant. Separate radius equations
+at each atom identify printed and radial factors; their proved positive
+finite product cancels. The genuine pullback is Dirac at any actual strict
+solution, and zero when no such solution exists.
+
+The resulting measure reconstructs the ACTUAL sequential raw boundary
+kernel for EVERY supplied bottom tuple. Both the unique regular extension
+and absent extension cases are proved separately, without an existence,
+normalization, measure-equality or physical-realization premise. The inverse
+output-history map also recovers the independent measure.
+
+A direct measurable equivalence reindexes the original nonbottom phase
+coordinates and ALL atom times into actual output histories. Its forward
+gluing and inverse restriction identities hold at every given bottom.
+A separate DIRECT volume proof uses actual top-slot reindexing, ordered
+phase-pair packing and time interleaving, with scalar one. It never infers
+a fixed-bottom identity from an ambient bottom-times-history identity.
+The actual conditional kernel equals the independent residual measure
+comapped through this exact chart; its inverse-chart lower-integral formula
+retains arbitrary nonnegative tests and their possibly infinite values.
+
+The target Dirac has the exact four-vector and radius product decomposition
+and finite atom-Pi factorization, including the empty product. A measurable
+radius-minus-epsilon translation and its local/finite target pushforwards
+are proved. Transporting the entire normalized pullback to the translated
+literal residual map is the next explicit representation bridge, not
+silently inferred from target-measure identities alone.
+
+All real diameters, natural dimensions, original C/O kinds, ordered
+ports, shared edges, all bottom ends (including empty ends) and every atom
+time are retained. No aggregate identity is used to infer termwise facts.
+The derivative and coordinate results use only the actual finite carriers;
+volume, Haar, sigma-finiteness and singleton instances are derived.
+
+These are STRICT REGULAR, UNWINDOWED fixed-bottom identities. Physical
+prescribed dynamics and its converse, physical grazing/tie/endpoint nullity,
+head deletion and physical-indicator recursion remain open. The original
+strict time domain must still be transported literally; closed physical
+time bands cannot replace it using ambient null sets under singular
+measures. Arbitrary fixed-end E_* disintegration, the external epsilon
+prefactor and the separate printed (7.8) input-sign issue remain open.
+No Proposition 7.5, Proposition 7.2 or Theorem 1 is claimed closed.
+
+Eleven modules contain 1,742 lines / 89,806 bytes and thirty-eight public
+declarations: six definitions and thirty-two theorems. Eight declarations
+remain private: three helper theorems, one index equivalence and four
+derived actual-volume instances. The block-determinant and conditional-chart
+promotions are byte-identical; the other nine normalize imports only.
+
+All eleven prototypes passed strict default-resource compilation and
+independent complete-source semantic review. Engineering repairs qualify
+Module.Basis, repair field-notation syntax, expose the literal Pi measure
+and actual nested-product instances, use actual measurable inverse-chart
+readers, prove ENNReal product positivity by nonvanishing, and expose the
+actual singleton and zero-coordinate instances. No statement is weakened,
+measure normalization changed, resource limit raised or linter disabled.
+Strict production/umbrella and staged full-gate evidence belongs in the
+verification receipt below before the local checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion and external worker worktrees
+remain untouched. The existing ten-minute heartbeat remains active.
+No push, usage reset or external-worker merge is part of this checkpoint.
+
+C378 verification receipt: all eleven production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all twelve strict logs are empty. The stable-index
+preflight passed all ten gates: 10,317 build jobs; 1,661 modules;
+1,662 trust-scanned Lean files; 3,383 internal edges; 12,831 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+14,984 blueprint declarations; nineteen English documents; 381 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent immutable saved-blob QA passed initial tree
+`9769bfcdaac6b4ba0d23939f83e924c69e29754a`: exactly eighteen paths,
+all thirty-eight new names once in both complete duplicate-free registries,
+eleven frozen hashes, eight excluded private declarations, and every
+byte-identical/import-only prototype comparison. Original functions,
+carriers, measures and regular-only scope are preserved. The unrelated
+work-split insertion remains the sole unstaged tracked change.
+
+The preflight log has 657 lines / 58,287 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`ac877c8f85ca5b44b19e016e85aebe2d52b9419fd83c425b49d75659a1107b6f`.
+After this receipt, rerun all gates and independent saved-blob QA on the
+stable final staged index before committing locally. C809 literal
+radius-minus-epsilon pullback is an ignored uncompiled next-checkpoint draft
+and is outside this checkpoint's freeze and verification claim.
 
 ## CYCLE 377: local-Jacobian and history-derivative handoff (2026-09-15)
 
