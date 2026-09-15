@@ -1,5 +1,42 @@
 # Progress log
 
+## 2026-09-15: standalone external trajectory strengthening from `46e63f3`
+
+The user narrowed completion to the external Alexander/BFK results;
+Deng--Hani--Ma internal molecule, C-reduction and downstream proposition
+obligations are not part of this task. The original publications were
+rechecked with their precise finite-system, time-axis and measure-domain
+distinctions recorded in the
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+
+The continuation proves arbitrary-original local finiteness and uniqueness
+from the actual physical laws, without candidate admissibility, nongrazing,
+contact-pair uniqueness or finite-horizon premises. Combining construction
+and uniqueness gives almost-everywhere unique existence among all original
+paths. The nonsimultaneous BFK theorem no longer assumes finite horizons.
+A new real-time primitive trajectory and exact event restriction bridge
+give one BFK bound on the whole real collision carrier, without doubling
+the constant. Actual original restart and its exact-existence-domain raw
+forward semigroup are proved. Every existing E-certificate also has a BFK
+bound, without an initial exceptional-set exclusion. An actual last-event
+backward decoder retains both time-zero and incoming observation endpoints.
+
+The 12 new modules add 57 explicit public declarations, for 71 inventoried
+Alexander/BFK modules and 535 explicit declarations. All 12 sources passed
+individual trust-zero, warnings-as-errors, autoImplicit-false compilation.
+The umbrella and complete axiom-audit file also passed the same strict
+per-file compilation (14 touched Lean files). The unchanged full gate
+passed in 196.559 seconds: 10,116 build jobs, 1,460 umbrella modules,
+9,760 axiom-audited declarations and 11,913 blueprint entries. Exact
+commands and final source hashes are in the
+[strict evidence](ALEXANDER_BFK_STANDALONE_STRICT.json), and the
+[full gate log](ALEXANDER_BFK_STANDALONE_VERIFY.log) is preserved verbatim.
+No measurable, invertible, measure-preserving all-real-time Alexander flow
+is claimed yet. The next work is backward original-flow injectivity,
+fixed-time original null pullbacks, and actual finite-horizon branch
+chronology/local charts. This remains an active autonomous proof task;
+verified commits use `sairmath <math@sair.foundation>`.
+
 ## 2026-09-15: Alexander/BFK continuation from `32336f6`
 
 The autonomous continuation preserves the isolated branch and verbatim
