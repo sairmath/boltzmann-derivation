@@ -1023,16 +1023,18 @@ non-overlap predicate.
 
 All 235 production sources have successful strict trust-zero,
 warnings-as-errors, autoImplicit-false records. Checkpoint 028 consolidates
-223 unchanged source/log records and twelve new strict executions. Source
-and object writers are frozen for complete verification.
+223 unchanged source/log records and twelve new strict executions.
 
-The preceding complete ten-stage verification passed at
-`d0520e9c86a9ffc839da49e31dc93440ed959f00`; its log SHA256 is
-`cafd1d0efd59eae4d05f05d420693c22a57c346b59fe472aef635c5a6280d28f`.
-The new integration is ready for `bash scripts/verify.sh`; its exact result
-and log hash will be recorded in a subsequent status-only commit.
+All ten stages of `bash scripts/verify.sh` passed at
+`ff98487871e0f26b6e7c2272d11b3a8e85497b08`. The build completed 10,437 jobs;
+the import audit covered 1,781 modules, the trust audit 1,782 Lean files,
+the layer audit 3,634 internal edges, the axiom audit 13,753 declarations,
+and the blueprint audit 15,906 declarations. Documentation checks passed
+for 20 files and 246 local links. Full verification log SHA256:
+`09ee394f0bf41cb178abe8c9a39f75fdc8bb66e7a3e1ba9fac9282a56dbde9e4`.
 Strict source/log manifest SHA256:
 `afd31974d64ea979f5351e13264f421e6228430ef1fc173dc04b260f4671d618`.
+The subsequent checkpoint commit changes only this status document.
 
 The original no-loss Proposition 11.24 and generic Proposition 10.4 remain
 open; the requested fifteen-minute heartbeat remains active. Work continues
@@ -1142,6 +1144,7 @@ The artifact `commits.txt` also includes subsequent integration/status commits.
 | `0438320` | Prove NoTwoOvSegments on the actual native two-layer path candidate |
 | `d4f2643` | Keep actual path selections and logarithmic sizes on one fixed-scale witness |
 | `abb2a87` | Prove original local collision and nonoverlap laws for physical rank offsets |
+| `ff98487` | Register native path NoTwo, selected scales, and original local collision geometry |
 
 ## Source and explicit public declaration inventory
 
