@@ -37122,6 +37122,113 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 373: regular construction choice independence (2026-09-14)
+
+Base: verified C372 commit `d1b807176a3ffa699b2bfee127b0f1b1e814b80b`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 (7.3)--(7.6),
+Proposition 7.5's conditional construction (7.10)--(7.16), and the
+simultaneous serial-branch symmetry in Remark 7.7, printed pages 64--67.
+The complete relevant pages were reread after the account-switch resume;
+printed page 66 was visually rechecked. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition73RegularStateFixedPoint` proves exact read-then-write
+identity on the entire actual state, then shows that a state satisfying an
+atom's literal regular-contact equations has that atom kernel equal to
+its unit Dirac measure. Every finite atom list fixes an already regular
+state, including empty and repeated lists. The coefficient one comes from
+the actual local Dirac formula, not from support.
+
+`Definition73RawScheduleIndependence` combines this fixed-point theorem
+with proved bottom-seed independence. A complete same-bottom regular state
+makes the entire actual boundary fiber its Dirac measure; if no such state
+exists, actual bottom and contact support force the fiber to zero. Both
+classifications use the same schedule-free state condition. Consequently
+any two legitimate atom linearizations give equal raw boundary kernels and
+equal full raw-state kernels, without a new independence assumption.
+
+`Definition73RegularJointScheduleIndependence` transports that actual
+kernel equality to the literal nonbottom/time conditional kernel and the
+all-bottom-integrated joint measure. It also proves uniqueness of a complete
+regular-contact state with prescribed bottom data by injectivity of Dirac
+measures. This is not physical-trajectory uniqueness or an existence claim.
+
+`Definition73RawPresentationIndependence` proves the exact simultaneous
+branch-swap/write square using the actual distinct top edges. Ordered local
+output measures are related by their existing swap pushforward, not naively
+equated. Composing with the actual write yields equality of local raw-state
+kernels for any two presentations, hence equality for any fixed literal atom
+list. `Definition73RegularConstructionChoiceIndependence` combines this
+with schedule independence before either conditional projection or bottom
+integration. Both auxiliary choices are therefore genuinely discharged for
+the raw boundary, conditional and joint measures.
+
+`Definition73RegularExtensionMeasurability` defines the literal bottom
+set admitting a complete all-atom regular-contact state in an arbitrary
+measurable complete-state set S. It proves this existential condition is
+equivalent to the actual fiber assigning mass one to S. Its measurability
+then follows as a measurable kernel level set, not as an unjustified
+projection theorem. Strict, closed and ordered constraints may each be used
+as S without identifying them.
+
+Six modules contain 680 lines / 34,492 bytes and nineteen public
+declarations: one definition and eighteen theorems; there are no private
+helpers. All six prototypes passed strict default-resource compilation
+and independent semantic/API review. C767 needed only a singleton-membership
+simp repair, and C771 needed the existing zero-measure simp rule rather than
+a nonexistent named lemma. Neither repair changes a statement or hypothesis.
+C767, C770 and C771 are byte-identical on promotion; the other promotions
+only normalize imports.
+
+This closes the previously open implementation schedule/presentation
+independence for the RAW UNWINDOWED regular construction. Arbitrary
+chronological restrictions are not made equal by changing a schedule.
+All original C/O kinds, shared edges, complete bottom ends including empty
+ends, all real times, diameters and dimensions remain unchanged. Zero fibers
+are retained; no global Markov or probability normalization follows.
+
+The defined extension set is a regular-coordinate condition, not the
+paper's physical molecule indicator. Actual physical contact remains
+non-strict at O sites; no grazing/tie/endpoint exceptional set is erased.
+The global Delta product and full E_* integral identification, arbitrary
+fixed-end disintegration, prescribed-dynamics realization/head-deletion and
+physical-indicator recursion remain open. The printed (7.8) input-sign
+boundary and all other major theorem dependencies are unchanged.
+No Proposition 7.5, Proposition 7.2 or Theorem 1 is claimed closed.
+Next derive the exact bottom-weighted event integral and regular joint
+marginal, then continue the explicit local-factor/global-carrier bridge.
+
+Root retains production/compiler/registry/docs/Git ownership. Preserve the
+unrelated 41-line work-split insertion unstaged and both external worker
+worktrees. The user explicitly resumed work after the account switch;
+the same ten-minute heartbeat is active, with no duplicate task. No push,
+usage reset or external worker merge is part of this checkpoint.
+
+C373 verification receipt: all six production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all seven strict logs are empty. The complete staged
+preflight passed all ten gates: 10,281 build jobs; 1,625 modules;
+1,626 trust-scanned Lean files; 3,323 internal edges; 12,674 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+14,827 blueprint declarations; nineteen English documents; 381 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent saved-blob QA passed the exact thirteen-path tree, all nineteen
+public registrations, six frozen hashes, zero private declarations, and
+all scratch-to-production comparisons. The C767 singleton-membership and
+C771 zero-measure simp repairs were reviewed in their final sources and
+leave every theorem statement unchanged. The unrelated work-split insertion
+remains the sole unstaged tracked change.
+
+The preflight log has 652 lines / 57,862 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`7d86790ab3062a4487cf534d07bb6e698d2dc728837080847409e7394b0d1476`.
+After this receipt, repeat full gates and independent saved-blob QA on the
+stable final staged index before the local checkpoint. C773--C776 weighted
+extension, output-history coordinates, local-factor and ambient-volume work
+remains ignored scratch, outside this freeze and verification claim.
+
 ## CYCLE 372: actual contact constraints and regular joint support (2026-09-14)
 
 Base: verified C371 commit `e4dcacdaaeba615190adaf094336d1b34b6314b4`.
