@@ -7,18 +7,21 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C381 milestone, based on verified C380 `9ece6d0`, constructs a genuine
-one-collision trajectory, its global admissibility and exact maximal-piece
-carrier equivalence. Actual clock covariance and complete-state uniqueness
-prove fixed-time and layer-endpoint nullity in ordinary bottom volume,
-independently of Proposition 7.5. Almost every bottom simultaneously forces
-strict real layer times for EVERY matching actual C-only reduction.
-The original-Q REGULAR integral formula remains the C380 result; the
-complete regular-extension event is not yet the physical molecule indicator.
-Next construct genuine prescribed-dynamics/indicator bridges. Unrelated
-atom-time ties, general O grazing, arbitrary fixed ends and the separate
-printed-minus/proof-plus input issue remain open. Exact freezes and
-checkpoint verification evidence are in the C381 section below.
+The C382 milestone, based on verified C381 `b849ef9`, constructs actual
+fixed-bottom and newly full single-C reductions of the explicit admissible
+one-collision trajectory, preserving exact maximal-piece and event carriers
+and both endpoint germs. Generic free-end retagging derives complete raw,
+layer and initial-link well-formedness without altering the old molecule;
+it does NOT identify old/new integrated-star carriers or operators.
+Actual time-event masses now transfer bottom endpoint nullity to the
+original singular regular associated measure. Its whole strict-D
+restriction equals closed layer bands with the SAME strict parent order.
+The original-Q REGULAR integral formula remains C380; the complete regular
+event is not yet the physical indicator. Next derive actual phase/label
+readers and general prescribed-dynamics bridges. Unrelated atom-time ties,
+general O grazing, arbitrary fixed ends and the separate printed-minus/
+proof-plus input issue remain open. Exact freezes and verification evidence
+are in the C382 section below.
 No Proposition 7.5 is closed. Preserve external workers and the unrelated
 work-split edit. No push.
 
@@ -14489,6 +14492,138 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 382: full one-collision reduction and actual-measure handoff (2026-09-15)
+
+Based on verified C381 `b849ef9`. A full single-C example is now constructed;
+the general prescribed-dynamics and physical-indicator bridges remain open.
+
+C826 identifies the actual collision-time set of the constructed trajectory
+with the singleton event using its proved global admissibility. It builds
+a genuine CollisionOccurrenceOn and an explicit equivalence of the complete
+occurrence carrier with Unit. Occurrences store time, not ordered-pair or
+normal proof choices, so these are not extra events. Both closed endpoints
+are retained.
+
+C827 constructs EVERY field of an actual AssociatedTopologicalReduction
+to the existing single-C FIXED-bottom molecule. C-only maximal ov-segments
+are the actual singleton edge classes; an explicit literal edge-index/side
+equivalence composes with C823's actual complete maximal-piece equivalence.
+C826 supplies the actual collision-event bijection, while the overlap
+domain is genuinely empty. Incidence yields the correct side germs,
+including the incoming time-zero fallback and outgoing horizon germ.
+Localized admissibility is derived from C820. Actual parent, particle-owner
+and shifted closed layer-window clauses are proved. No supplied reduction,
+event map, phase alignment, or prescribed-flow realization is used.
+
+C828 proves that the ACTUAL original-carrier regular associated measure
+assigns a measurable all-time event precisely the ordinary all-bottom
+volume of its COMPLETE regular-extension event. Original-carrier Tonelli,
+both literal inverse time readers and EVERY bottom's zero-or-one residual
+event mass give this identity. It retains infinite event volumes and zero
+fibers. Fixed and countably many prescribed atom times are consequently
+null for this actual singular measure, using C822's independently proved
+ordinary-bottom nullity, not ambient time-nullity or Remark 7.6.
+
+C829 chooses an AE condition for all original atoms and derives an actual
+MEASURE equality: restriction to whole strict real D equals restriction
+to the explicit closed layer bands AND the SAME strict parent ordering.
+No total schedule, unrelated-time-tie deletion or closed predecessor
+comparison is substituted. No finite mass or test-integrability premise
+is needed; positive lowest layer is still separate for the source
+positive-orthant interpretation.
+
+C830 explicitly creates a NEW raw object by freeing every nonempty end.
+Bonds, empty ends, all identities, atom kinds, ports and line owners remain
+literal. It proves fullness, the exact identity-edge bottom equivalence,
+parent preservation, and complete oriented-line well-formedness. Actual
+traversals are rebuilt with the same nodup edge/atom lists and entire
+line fibers; unique end readers are derived from endpoint uniqueness.
+
+C831 lifts this construction through the actual layer assignments and
+unordered initial-link pairs. Sym2.map of the explicit bottom equivalence
+preserves endpoint incidence and the original unordered line-owner pair,
+including diagonal and shared endpoints. The link-dependent lowest-layer
+condition remains quantified over links; it is not imposed globally when
+there are no links. Complete molecule well-formedness and unchanged C-kind
+predicate follow from the original certificate, without an assumed
+structural transport package.
+
+C832 transports an ACTUAL associated reduction to the newly full retagged
+molecule. The segment/event carriers and their maps are definitionally
+unchanged; parent preservation and new molecule well-formedness are proved.
+Applying this to C827 constructs a new full single-C molecule and a genuine
+reduction of the explicitly admissible one-collision trajectory at any
+positive physical layer, under the original strict contact data. The old
+fixed-end molecule is untouched.
+
+Scope and remaining frontier: the fixed-bottom and newly full single-C
+reductions are genuine constructed instances, conditional only on the
+displayed physical dimension, positive diameter/layer/width, strict incoming
+radius contact and closed event-horizon bound. Their complete carriers and
+all endpoint germs are retained. They do not construct the general
+multi-event prescribed governing dynamics or its reduction oracle.
+
+Free-end retagging is an explicit change of end decorations, NOT a
+RawIncidenceIso or an equivalence of old and new associated operators:
+their integrated star-edge carriers differ. No equality of those integrals
+is asserted. The actual regular-measure endpoint replacement is proved
+for the original full-star/all-real-time carrier, all real diameters and
+natural dimensions, including empty atoms. It does not show unrelated
+event-time ties null or physical O grazing absent.
+
+The original physical indicator is still not identified with the complete
+regular-extension event. The exact normalized-label and bottom-reader
+obstruction recorded in C381 remains open in general, including the
+absolute/local clock shear. The generic associated operator remains
+unwindowed, with whole D in Q_M. Arbitrary fixed-end disintegration and the
+separate printed-minus/proof-plus input issue remain open.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or full-paper closure is claimed.
+
+Seven modules contain 1,064 lines / 50,822 bytes and thirty-two public
+declarations: eleven definitions and twenty-one theorems. Fourteen private
+helpers are retained: one abbreviation, two definitions and eleven
+theorems. All seven prototypes passed strict default-resource compilation.
+Repairs made scalar/test-function types and literal carrier equalities
+explicit, evaluated the finite edge chart with simp, unfolded nonempty-end
+form hypotheses and rewrote the actual parent relation before acyclicity.
+Constructor-like local names were renamed. No mathematical premise,
+carrier, normalization or conclusion was changed, no resource limit raised,
+and no linter disabled. Production/umbrella and stable-stage full-gate
+evidence must be recorded before the checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the Section 11 worker advances
+independently. The existing ten-minute heartbeat remains active.
+No push, external-worker merge or usage reset is part of this checkpoint.
+
+C382 preflight and independent saved-blob receipt:
+- Base commit: `b849ef937399e9916510e590da9c7b1af90f2d8f`.
+- Reviewed staged tree: `68e27112f90823082fadcd03e29755c846f75c4d`.
+- Seven production modules and the umbrella passed separate strict Lean
+  compilation with trust zero, warnings as errors and autoImplicit false;
+  all eight strict logs are empty and default resources were retained.
+- The stable-stage full preflight passed all ten checks: 10,341 build jobs,
+  1,685 modules, 1,686 trust-audited Lean files, 3,432 internal import edges,
+  12,937 public axiom-audit declarations and 15,090 blueprint declarations.
+- English documentation passed for 19 files; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped,
+  not reported as compiled.
+- Preflight log: `/tmp/boltzmann-c382.fUOx2S/verify-preflight.log`;
+  653 lines / 57,924 bytes; SHA256
+  `fc1aebe717c0bf04df79268702ca619893c9937d1a81b0673b07905cce1ddea4`.
+- Independent immutable saved-blob QA passed the exact fourteen-path scope,
+  seven source hashes, 1,064-line / 50,822-byte census, thirty-two public
+  names and fourteen private helpers, exact registration in both complete
+  duplicate-free registries, source fidelity and preserved historical docs.
+- Actual full single-C reductions and singular endpoint restrictions were
+  checked; no fixed/full operator equivalence or Proposition 7.5 was claimed.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees remain untouched. No push or usage reset occurred.
+- This same receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before committing locally.
 
 ## CYCLE 381: actual trajectory and strict-time handoff (2026-09-15)
 

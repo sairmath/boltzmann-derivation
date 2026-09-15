@@ -23221,6 +23221,150 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 382: full one-collision and endpoint measure statement freeze (2026-09-15)
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1--3.2 and 3.7--3.12,
+printed pages 25--29, and Definition 7.3, equations (7.5)--(7.6), the
+complete Proposition 7.5 proof including (7.15), and Remark 7.6,
+printed pages 64--67. The complete relevant context was reread.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Boltzmann/Molecule/Definition73OneCollisionOccurrences.lean: 113 lines / 5223 bytes;
+SHA256 `2a5084387d947e353d8ee0e5c0a98d7417a016b76eb5e3bf324b0c9f96aaf710`.
+Public declarations:
+
+- `Boltzmann.Molecule.collisionTimes_definition73OneCollisionTrajectory`
+- `Boltzmann.Molecule.definition73OneCollisionOccurrence`
+- `Boltzmann.Molecule.definition73OneCollisionOccurrence_time`
+- `Boltzmann.Molecule.definition73OneCollisionOccurrenceEquivUnit`
+
+Boltzmann/Molecule/OneCollisionReductionFixedBottom.lean: 223 lines / 10933 bytes;
+SHA256 `f74c57f8812d9cb3637aa652dc510af6648d3d2f571631604fe03f913f83ab1b`.
+Public declarations:
+
+- `Boltzmann.Molecule.definition73OneCollisionFixedBottomReduction`
+
+Boltzmann/Molecule/Definition73FullRegularTimeEventMeasure.lean: 143 lines / 7463 bytes;
+SHA256 `815a8f159499d4c6e7760d046a2708cd4ce9c1cd1e8ddc55f73e7b0f8137f74c`.
+Public declarations:
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedMeasure_apply_time`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedMeasure_fixedTime_eq_zero`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedMeasure_countableTimes_eq_zero`
+
+Boltzmann/Molecule/Definition73FullRegularEndpointRestriction.lean: 123 lines / 6095 bytes;
+SHA256 `337bdf1ef9f75b67581b3f6a09e8ae029017bc4b370b0b942ce7b4fdea574de7`.
+Public declarations:
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73FullRegularAssociatedMeasure_avoids_atomTimes`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73FullRegularAssociatedMeasure_realAssociatedTimeDomain_iff_closedLayers`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedMeasure_restrict_realAssociated_eq_closedLayers`
+
+Boltzmann/Molecule/Definition73FreeEndRetag.lean: 186 lines / 8859 bytes;
+SHA256 `077fa5562aa617f21b2f48f5e344ce229e1251da7dbf317791ef0e0c42411875`.
+Public declarations:
+
+- `Boltzmann.Molecule.RawIncidence.definition73FreeEndRetag`
+- `Boltzmann.Molecule.RawIncidence.definition73FreeEndRetag_isFull`
+- `Boltzmann.Molecule.RawIncidence.definition73FreeEndRetag_isEndOnSide_iff`
+- `Boltzmann.Molecule.RawIncidence.definition73FreeEndRetagBottomEndEquiv`
+- `Boltzmann.Molecule.RawIncidence.definition73FreeEndRetag_parent_iff`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73FreeEndRetag`
+
+Boltzmann/Molecule/Definition73FreeEndRetagMolecule.lean: 172 lines / 7350 bytes;
+SHA256 `62ad433598bd74866405490f0c3497c8cd1c742c07e3369d4ac1fc81f6049ba7`.
+Public declarations:
+
+- `Boltzmann.Molecule.LayerData.definition73FreeEndRetag`
+- `Boltzmann.Molecule.LayerData.WellFormed.definition73FreeEndRetag`
+- `Boltzmann.Molecule.InitialLinkData.definition73FreeEndRetag`
+- `Boltzmann.Molecule.InitialLinkData.definition73FreeEndRetag_linkEnds`
+- `Boltzmann.Molecule.InitialLinkData.definition73FreeEndRetag_endIncident_iff`
+- `Boltzmann.Molecule.InitialLinkData.definition73FreeEndRetag_linkLines`
+- `Boltzmann.Molecule.InitialLinkData.WellFormed.definition73FreeEndRetag`
+- `Boltzmann.Molecule.MoleculeData.definition73FreeEndRetag`
+- `Boltzmann.Molecule.MoleculeData.definition73FreeEndRetag_isFull`
+- `Boltzmann.Molecule.MoleculeData.definition73FreeEndRetag_isCMolecule_iff`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73FreeEndRetag`
+
+Boltzmann/Molecule/Definition73OneCollisionFullReduction.lean: 104 lines / 4899 bytes;
+SHA256 `21c2cf7a2ad97697a0b4e2a63970ee9533b8700a5a1527f6dea688c1648eb0d4`.
+Public declarations:
+
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.definition73FreeEndRetag`
+- `Boltzmann.Molecule.definition73OneCollisionFullMoleculeData`
+- `Boltzmann.Molecule.definition73OneCollisionFullMoleculeData_spec`
+- `Boltzmann.Molecule.definition73OneCollisionFullReduction`
+
+Scope and remaining frontier: the fixed-bottom and newly full single-C
+reductions are genuine constructed instances, conditional only on the
+displayed physical dimension, positive diameter/layer/width, strict incoming
+radius contact and closed event-horizon bound. Their complete carriers and
+all endpoint germs are retained. They do not construct the general
+multi-event prescribed governing dynamics or its reduction oracle.
+
+Free-end retagging is an explicit change of end decorations, NOT a
+RawIncidenceIso or an equivalence of old and new associated operators:
+their integrated star-edge carriers differ. No equality of those integrals
+is asserted. The actual regular-measure endpoint replacement is proved
+for the original full-star/all-real-time carrier, all real diameters and
+natural dimensions, including empty atoms. It does not show unrelated
+event-time ties null or physical O grazing absent.
+
+The original physical indicator is still not identified with the complete
+regular-extension event. The exact normalized-label and bottom-reader
+obstruction recorded in C381 remains open in general, including the
+absolute/local clock shear. The generic associated operator remains
+unwindowed, with whole D in Q_M. Arbitrary fixed-end disintegration and the
+separate printed-minus/proof-plus input issue remain open.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or full-paper closure is claimed.
+
+Seven modules contain 1,064 lines / 50,822 bytes and thirty-two public
+declarations: eleven definitions and twenty-one theorems. Fourteen private
+helpers are retained: one abbreviation, two definitions and eleven
+theorems. All seven prototypes passed strict default-resource compilation.
+Repairs made scalar/test-function types and literal carrier equalities
+explicit, evaluated the finite edge chart with simp, unfolded nonempty-end
+form hypotheses and rewrote the actual parent relation before acyclicity.
+Constructor-like local names were renamed. No mathematical premise,
+carrier, normalization or conclusion was changed, no resource limit raised,
+and no linter disabled. Production/umbrella and stable-stage full-gate
+evidence must be recorded before the checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the Section 11 worker advances
+independently. The existing ten-minute heartbeat remains active.
+No push, external-worker merge or usage reset is part of this checkpoint.
+
+C382 preflight and independent saved-blob receipt:
+- Base commit: `b849ef937399e9916510e590da9c7b1af90f2d8f`.
+- Reviewed staged tree: `68e27112f90823082fadcd03e29755c846f75c4d`.
+- Seven production modules and the umbrella passed separate strict Lean
+  compilation with trust zero, warnings as errors and autoImplicit false;
+  all eight strict logs are empty and default resources were retained.
+- The stable-stage full preflight passed all ten checks: 10,341 build jobs,
+  1,685 modules, 1,686 trust-audited Lean files, 3,432 internal import edges,
+  12,937 public axiom-audit declarations and 15,090 blueprint declarations.
+- English documentation passed for 19 files; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped,
+  not reported as compiled.
+- Preflight log: `/tmp/boltzmann-c382.fUOx2S/verify-preflight.log`;
+  653 lines / 57,924 bytes; SHA256
+  `fc1aebe717c0bf04df79268702ca619893c9937d1a81b0673b07905cce1ddea4`.
+- Independent immutable saved-blob QA passed the exact fourteen-path scope,
+  seven source hashes, 1,064-line / 50,822-byte census, thirty-two public
+  names and fourteen private helpers, exact registration in both complete
+  duplicate-free registries, source fidelity and preserved historical docs.
+- Actual full single-C reductions and singular endpoint restrictions were
+  checked; no fixed/full operator equivalence or Proposition 7.5 was claimed.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees remain untouched. No push or usage reset occurred.
+- This same receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before committing locally.
+
 ## CYCLE 381: actual trajectory and endpoint statement freeze (2026-09-15)
 
 Locked source: arXiv:2408.07818v3, Definitions 3.7--3.8 and 3.12,
