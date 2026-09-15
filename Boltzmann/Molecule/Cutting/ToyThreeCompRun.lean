@@ -83,7 +83,7 @@ theorem toyThreeComp_exists_region_three (M : RawIncidence)
 /-- The invariant of a fixed selected-region sweep. -/
 structure ToyThreeCompSweepInvariant (M : RawIncidence) (S₀ A : Finset M.Atom)
     (st : ToyThreeCompState M) : Prop where
-  stage : st.stage = .twoMarkSweep
+  stage : st.stage = .twoMarkSweep ∨ st.stage = .oneMarkSweep
   region : st.region = A
   remaining : st.up.remaining ⊆ S₀
   focus : st.up.focus ⊆ st.up.remaining ∩ A
@@ -121,7 +121,7 @@ theorem toyThreeComp_sweep_progress (M : RawIncidence)
     · obtain ⟨n, hn, hd⟩ := htwo
       have hup : M.UpStep st.up {n} ⟨st.up.remaining.erase n, ∅, ∅⟩ :=
         UpStep.degTwo hf hn hd
-      exact ⟨{n}, _, ToyThreeCompStep.cutTwo (Or.inl hinv.stage) hf hn hd, hup,
+      exact ⟨{n}, _, ToyThreeCompStep.cutTwo (hinv.stage.elim Or.inl (fun h => Or.inr (Or.inl h))) hf hn hd, hup,
         hinv.stage, hinv.region, hremNext hup, by simp,
         hup.upInvariant hinv.up, hmonoNext hup⟩
     · have hnoTwo : ∀ n ∈ st.up.remaining, M.degreeIn st.up.remaining n ≠ 2 :=
@@ -141,7 +141,7 @@ theorem toyThreeComp_sweep_progress (M : RawIncidence)
           (Finset.mem_filter.mp hlow.1).1
       have hlow' : M.IsLowestIn ((st.up.remaining ∩ st.region).filter fun m =>
           M.degreeIn st.up.remaining m = 3) n := hinv.region ▸ hlow
-      exact ⟨∅, _, ToyThreeCompStep.chooseThree (Or.inl hinv.stage) hf hnoTwo hlow', hup,
+      exact ⟨∅, _, ToyThreeCompStep.chooseThree hinv.stage hf hnoTwo hlow', hup,
         hinv.stage, hinv.region, hinv.remaining, hfocus,
         hup.upInvariant hinv.up, hmonoNext hup⟩
   · obtain ⟨m, hhigh⟩ := M.exists_isHighestIn hacyclic (Finset.nonempty_iff_ne_empty.mpr hf)
@@ -151,7 +151,7 @@ theorem toyThreeComp_sweep_progress (M : RawIncidence)
       have hup : M.UpStep st.up {m, k}
           ⟨st.up.remaining \ {m, k}, st.up.focus \ {m, k}, st.up.anchor⟩ :=
         UpStep.cutPair hhigh hmd hk hkm hkd hparent
-      refine ⟨{m, k}, _, ToyThreeCompStep.cutActive (Or.inl hinv.stage)
+      refine ⟨{m, k}, _, ToyThreeCompStep.cutActive hinv.stage
         (Finset.nonempty_iff_ne_empty.mpr hf) (by simp) hup, hup,
         hinv.stage, hinv.region, hremNext hup, ?_, hup.upInvariant hinv.up, hmonoNext hup⟩
       intro n hn
@@ -161,7 +161,7 @@ theorem toyThreeComp_sweep_progress (M : RawIncidence)
     · have hup : M.UpStep st.up {m}
           ⟨st.up.remaining.erase m, st.up.focus.erase m, st.up.anchor⟩ :=
         UpStep.cutSingle hhigh hpair
-      refine ⟨{m}, _, ToyThreeCompStep.cutActive (Or.inl hinv.stage)
+      refine ⟨{m}, _, ToyThreeCompStep.cutActive hinv.stage
         (Finset.nonempty_iff_ne_empty.mpr hf) (by simp) hup, hup,
         hinv.stage, hinv.region, hremNext hup, ?_, hup.upInvariant hinv.up, hmonoNext hup⟩
       intro n hn
@@ -236,7 +236,7 @@ theorem toyThreeComp_selected_region_sweep (M : RawIncidence)
       simp [start] at hp
     · simpa only [start, Finset.empty_sdiff, Finset.sdiff_empty] using hnoTop
   have hinv : M.ToyThreeCompSweepInvariant S A start :=
-    ⟨rfl, rfl, Finset.Subset.refl _, by simp [start], huinv, hmono⟩
+    ⟨Or.inl rfl, rfl, Finset.Subset.refl _, by simp [start], huinv, hmono⟩
   obtain ⟨steps, fin, hrun, huprun, hfinInv, hfin, _⟩ := M.toyThreeComp_sweep_exists
     hpath hacyclic hC htop hbottom hAbottom.1 hAconn hmarked hAbottom start hinv
   have hselect : M.ToyThreeCompStep (M.toyThreeCompInitial S) ∅ start :=
