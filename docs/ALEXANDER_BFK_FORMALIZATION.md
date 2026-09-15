@@ -1233,3 +1233,141 @@ manifest is refreshed after finalizing these records. Author and committer
 remain `sairmath <math@sair.foundation>`. Complete external source closure
 is still pending the separately listed actual topology/flow interfaces;
 autonomous continuation remains active.
+
+## Actual smooth and measured quotient continuation after `3eeff24`
+
+The complete chart checkpoint was committed and pushed as
+`3eeff24f195a5c66144c8ff4c0189e94d4eab642`. The remote branch was checked
+against that exact SHA; author and committer are both
+`sairmath <math@sair.foundation>`. Its 15 strict checks, 13 individual
+builds, unchanged full-gate log and 197-file manifest remain retained.
+
+All twenty-two source-reviewed modules now pass strict actual-path
+compilation on their unchanged final source bytes. Their 102 explicit
+public declarations are registered exactly once in both registries;
+the task inventory contains 192 modules and 1,206 declarations. The umbrella
+and complete audit also pass strict checks, giving 24 retained checks.
+All 22 individual real builds and the unchanged ten-check full verification
+gate passed. The proved module-level contracts are literal
+centered local comparison, actual fixed-mask smooth
+formulas and both chart-transition directions, finite genuine gluing-chain
+bounds and quotient separation/countability, and joint continuity of the
+unchanged invariant quotient action. Root continuations add actual
+free-anchor time translation with a uniform open neighborhood, a literal
+full-quotient two-sided finite-window existence domain, the canonical
+quotient sigma-algebra and actual volumes, and genuine conull/physical
+transport into the same explicitly completed quotient measure.
+
+No source equality, Borel section, open embedding, measure preservation or
+global continuity is supplied as a replacement physical premise. Phase
+values at collisions remain incoming; outgoing boundary representatives
+are compared through genuine quotient gluing. The finite-window domain's
+proved density/residual/conull arguments do not assert its openness or
+the actual local fixed-time diffeomorphism theorem. The latter still needs
+the derived uniform local blocks and actual finite-window continuation.
+Any stationary extension outside the invariant core remains explicitly
+uncertified as physical. These module-level results are not full
+external-source closure; the aggregate checks must preserve the exact
+source domains and hypotheses rather than weakening their statements.
+
+### Exact hypotheses and source boundary of this continuation
+
+Local trajectory comparison accepts only the two literal primitive
+original trajectories on their actual open intervals, positive diameter,
+one common interior incoming state and the displayed interior observation
+times. Forward and backward comparison are both used; no global extension,
+finite-event certificate or absence of disjoint simultaneous contacts is
+assumed. Smooth raw masks require the actual nonzero speed square and
+discriminant only on selected outgoing edges. Actual chart compatibility
+retains positive half-horizons, the genuine injective endpoint matchings
+and both literal chronology-domain memberships. The two radius orders
+use genuine forward observation or actual fixed-mask backward recovery.
+No inverse derivative, equality-from-cardinality or smoothness premise is
+supplied. The precise regularity value is the displayed Mathlib `ContDiff`
+parameter in the source signatures.
+
+The actual ordinary projection is closed by a constructed bound of
+`2 * N` genuine reflection steps, including self padding. Canonical normals
+are identified using positive diameter, while both pair orientations and
+all ordinary simultaneous disjoint contacts remain allowed. The unchanged
+quotient is proved Hausdorff, second countable, locally compact and equipped
+with the actual compatible matching atlas. These structural results do
+not need a dimension-at-least-two premise or a replacement quotient topology.
+
+The same existing invariant quotient action is jointly continuous for
+all real times, giving actual fixed-time homeomorphisms on that precise
+invariant image. The measurable space of the full ordinary quotient is
+the actual projection's quotient sigma-algebra; it is proved equal to its
+Borel structure. Ordinary volume is the actual ambient inclusion comap,
+and quotient volume is its actual projection pushforward. The proved
+inclusion embedding and source/target carrier identities prevent a silent
+zero comap or an assumed measurable incoming section.
+
+For `2 <= d`, positive diameter and every real time, the SAME total
+quotient representative has exact group laws, is AE measurable for the
+actual quotient volume, and preserves its explicitly completed measure.
+It is the actual physical action on the unchanged invariant carrier and
+stationary elsewhere. No raw Borel measurability, full-quotient continuity
+or physical original law on that null-modified complement is asserted.
+The measure proof transfers the existing genuine ambient physical volume
+law through the actual ordinary inclusion and actual quotient projection,
+with AE intertwining derived on the conull incoming core.
+
+The full ordinary finite-window domain is defined by literal original
+existence on an open interval strictly containing `[-T,T]`, including
+initial collisions. Its density, residuality and quotient conullness are
+proved with `2 <= d` and positive diameter. Its full-domain openness and
+the actual local fixed-time measure-preserving diffeomorphisms remain the
+exact source obligations from Alexander's finite Euclidean II.B.1--2.
+Walls, infinite systems, unequal spheres, truncated `E` dynamics and Deng's
+internal theorem work are not added to this task's scope.
+
+Seven later temporary root drafts construct actual chart-conjugated free
+local flow maps, local open positive-window existence neighborhoods, and
+genuine quotient continuity of a merely local original trajectory. They
+also separate an internal exact measure-restriction lemma from its actual
+physical application, where both forward/inverse recognition and the
+source/preimage-target identity are derived rather than assumed. An internal
+interval-transition interface composes literal original witnesses by
+incoming phase uniqueness and genuine overlap gluing. Its physical
+matching-chart constructor is also drafted, but neither is verified.
+They are not promoted, registered or counted in this checkpoint. Full
+positive-horizon openness must still use actual finite continuation and
+incoming phase-level gluing. Local volume preservation must prove the
+correct source and target restrictions, not only AE equality of maps.
+
+### Verification evidence for the smooth and measured quotient checkpoint
+
+The [retained strict actual-path checks](ALEXANDER_BFK_SMOOTH_STRICT.json)
+contain 24 successful checks on unchanged final bytes: all 22 new modules,
+the umbrella and complete axiom-audit file. Every command uses `--trust=0`,
+`-DwarningAsError=true` and `-DautoImplicit=false`. The evidence SHA-256 is
+`c7963bd0329ac7e6226270682ea52ec211ec40b25cde26d81df7b55181e785e7`.
+The exact-once registration, source hashes and declaration links all pass
+the inventory audit.
+
+All 22 [individual real-build results](ALEXANDER_BFK_SMOOTH_BUILDS.json)
+record exit code zero and unchanged final source bytes. The retained JSON
+is byte-identical to the actual build runner's results and has SHA-256
+`5c7290fb0a8c230c77060445076f0767afe2f87a5ee42531f27175cdc6815d75`.
+The [verbatim unchanged full-gate log](ALEXANDER_BFK_SMOOTH_VERIFY.log)
+has SHA-256
+`f644a4228cba8699f2b9edde6b7d42bf2f813d20e0c19f0be3e202d24c948400`.
+The actual `./scripts/verify.sh` exited zero in 208.019 seconds. Its ten
+checks passed: 10,237 build jobs, 1,581 umbrella modules, 1,582 trust-scanned
+Lean files, 3,287 internal import edges, 10,431 axiom-audited declarations
+using only `Classical.choice`, `Quot.sound` and `propext`, and 12,584
+blueprint declarations. English checks covered 21 files and the in-gate
+link check covered 1,268 links. The unchanged optional examples check
+explicitly skipped the absent `Boltzmann/Examples.lean`; generated and
+dependency-file cleanliness passed.
+
+Final English, link and inventory checks passed after retaining these
+records: 21 documentation files, 1,270 local links, and 192 task-owned
+modules with 1,206 exact-once public declarations. All 222 deliverable
+hashes in the refreshed manifest passed. Exact per-file source hashes and
+public declaration links remain in the inventory; the SHA-256 manifest
+excludes itself. These are verified checkpoint results, not a claim that
+the separately listed finite-window and local physical-flow source
+obligations have already closed. Author and committer remain
+`sairmath <math@sair.foundation>` on the same authorized milestone branch.

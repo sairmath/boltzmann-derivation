@@ -1,5 +1,25 @@
 # Progress log
 
+## 2026-09-15: actual smooth and measured quotient continuation
+
+The fully verified chart checkpoint is pushed as
+`3eeff24f195a5c66144c8ff4c0189e94d4eab642`, with exact remote confirmation
+and both identities `sairmath <math@sair.foundation>`. All twenty-two
+source-reviewed modules pass strict actual-path checks on unchanged final
+bytes. Their 102 public declarations are registered exactly once; the
+inventory contains 192 modules and 1,206 declarations. The umbrella and
+complete audit also pass strict checks, giving 24 retained checks.
+All 22 individual real builds and the unchanged ten-check full gate passed.
+The full gate exited zero in 208.019 seconds, with 10,237 build jobs,
+10,431 axiom-audited declarations and 12,584 blueprint declarations.
+Retained strict records, byte-identical build results and the verbatim
+full-gate log are linked in the source record.
+Actual smooth charts, separation, unchanged-core joint continuity and
+genuine quotient-measure transport remain distinct
+from the still-required full finite-window openness and local physical
+flow theorem. The [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md)
+retains the exact boundary, carrier and validation distinctions.
+
 ## 2026-09-15: actual matching-chart continuation
 
 The verified local-window checkpoint is pushed as

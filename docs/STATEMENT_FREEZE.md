@@ -1,5 +1,22 @@
 # Statement review and freeze ledger
 
+## 2026-09-15: exact smooth and measured quotient contracts
+
+After verified and pushed `3eeff24`, all twenty-two new source modules
+pass strict actual-path checks on unchanged final bytes. Their 102 public
+declarations are registered exactly once. The umbrella and complete audit
+also pass strict checks, giving 24 retained checks. All 22 individual real
+builds and the unchanged ten-check full gate passed. The proved signatures
+retain genuine finite gluing steps, actual matching
+charts with both radius orders, the same invariant core, literal real
+clocks and original trajectories, and the canonical quotient measure.
+No incoming-section measurable equivalence or physical volume certificate
+is assumed. The actual finite-window existence carrier includes initial
+contacts; density, residuality and conullness do not substitute for its
+openness or actual local fixed-time flow regularity. Stationary complements
+are not certified as physical. Exact continuation and evidence are in the
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+
 ## 2026-09-15: exact actual matching-chart contracts
 
 After verified and pushed `306ba98`, all thirteen promoted modules pass
