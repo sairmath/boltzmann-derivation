@@ -1,60 +1,38 @@
 # Section 11 worker status
 
-## Scope, baseline, and interpretation
+## Scope and result
 
-Local worktree: `/Users/alan/Documents/lean/Boltzmann/boltzmann-section11-toy`.
+Worktree: `/Users/alan/Documents/lean/Boltzmann/boltzmann-section11-toy`.
 Branch: `milestone/section11-toy-algorithms`.
 Base: `0bff1e4743fd2863175ad69bbc8b97fe1dc40a3d`.
-The latest instruction is local only; no push or merge has been performed.
+All work and commits are local. No push or merge has been performed.
 
 The locked source is arXiv:2408.07818v3, printed pages 99--123. The complete
-locked section, its preceding cutting context, Proposition 10.4, and the
-existing `Boltzmann/Molecule/Cutting/` foundations were read before the
-implementation. PDF SHA256:
-`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+section, its preceding cutting context, Proposition 10.4, and existing
+`Boltzmann/Molecule/Cutting/` foundations were read before implementation.
+PDF SHA256: `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
 
-This branch proves the incidence-level cutting algorithms and their exact
-counting statements under the explicitly displayed structural hypotheses.
-It does **not** close Proposition 10.4 or certify the complete physical
-Section 11 statement. Literal support-goodness corollaries are proved under the displayed
-Section 11.1 assumption. Proposition 11.24 has a source-facing theorem
-conditional on the exact additional upper-atom incidence stated below.
+The requested toy algorithms, their original chronological operation orders,
+and equations (11.2)--(11.20) are proved under the explicitly displayed
+structural hypotheses. The remaining exact no-loss assertion in Proposition
+11.24 cannot be derived from the displayed finite source assumptions: the
+native candidate below satisfies them, including its actual NoTwo property,
+all original root alternatives, the quantitative constant regime, and a
+selected branch of the original literal Q with all-33 goodness, while its
+original paired count is strictly below the original v-star count.
 
-Production changes are confined to new `Boltzmann/Molecule/Cutting/Toy*.lean`
-modules. Integration changes are limited to `Boltzmann.lean`,
-`blueprint/lean_decls`, `scripts/AxiomAudit.lean`, and this worker status file.
-Definition73/Definition75, the Proposition 7.2 route, and Section 12 files
-are not modified.
+This is a checked countermodel to that finite structural implication. It is
+not a proof of general Proposition 10.4, a claim that unsplit Q is all-good,
+or a claim of a physically realized nonzero Delta/operator contribution.
+The original no-loss statement is therefore not marked complete. A derivation
+would need an additional source premise excluding the candidate, or a change
+to the printed interval/count statement. Waiting for unrelated chapters does
+not establish the missing upper-atom implication under these same premises.
 
-## Active direct continuation
-
-The user requested continuous direct work and a more effective workflow.
-The local fifteen-minute heartbeat remains active; all work is local.
-Broad reviews of unrelated upstream constructors have stopped. Independent
-work instead examined the exact input-splitting quantifiers, whether good
-pieces inspect isolated atoms, and collision feasibility of the chain.
-
-The actual native two-layer path candidate now has a derived original
-NoTwoOvSegments proof, in addition to exact F membership, full C-incidence,
-pointwise layer forests, and the original crossing counts. The inventory
-has 235 production modules and 1,701 explicit public names. Every production
-source has a successful strict compilation record.
-
-The actual successive maximum choices and original logarithmic size bounds
-now hold on one unchanged candidate and one epsilon, chosen in the displayed
-order. The original selected v-star count is `2*m+4`, while the original
-paired cross-bond count is at most `2*m+2`. The two lost lines are the actual
-upper empty continuations. The result retains the displayed C and C-prime
-threshold hypotheses; it does not assert the separate informal hierarchy
-for every later C-prime or cap height.
-
-This is a proved finite incidence deficit, not a physical-support realization
-or a refutation of the complete physical statement. The remaining direct
-construction concerns the original closed-prefix root/cycle alternative and
-the coherent physical reader and its support. Local affine crossing and
-rank-offset non-overlap are now Lean-proved; the complete polygon trajectory
-and its attachment to this native candidate remain to be formalized.
-Original no-loss Proposition 11.24 and generic Proposition 10.4 remain open.
+Production changes are confined to new `Boltzmann/Molecule/Cutting/Toy*.lean`.
+Integration changes are limited to `Boltzmann.lean`, `blueprint/lean_decls`,
+`scripts/AxiomAudit.lean`, and this status document. Definition73/Definition75,
+the Proposition 7.2 route, and Section 12 files have not been modified.
 
 ## Source coverage
 
@@ -78,7 +56,7 @@ pointwise, not inferred from an aggregate identity.
 | Proposition 11.19 | `ToyModelIIComplete`: an actual lower free-piece DOWN run followed by actual upper 3COMPUP; elementary nonempty outputs; exactly one `{4}`; at least `comp(X)/10` outputs of type `{33}`; every original atom occurs in exactly one output. `ToyModelIIEmptyTerminal.toy_proposition1119_of_remaining_empty` proves the same literal conclusions for every supplied lower/upper execution with empty surviving carriers, in any reachable terminal phase; existence remains separately proved. |
 | Definitions 11.20--11.21; Proposition 11.22 | `ToyModels`, `ToyTwoConn*`: lower ancestor-focused DOWN with mandatory cross-pair priority, then upper UP. Every complete actual run is elementary, has exactly one `{4}` for positive `rho`, and has at least `twoConnections/2 >= c*|X|/2` outputs of type `{33}`. |
 | Definition 11.23 | `ToyLayerSelection`, `ToyLayerConnections`, `ToyLayerSource`, `ToyLayerBottom*`, `ToyLayerSelectionComplete*`, `ToyLayerFSource`: literal interval carriers and crossing lines, canonical empty H0, existing Definition 7.1 rho, pointwise bottom connectivity, and both actual successive maximum choices from existing exact F clauses and displayed source simplifications. Constants and layer-bound dependence remain explicit. |
-| Proposition 11.24 | `LabeledMolecule.toy_proposition1124_of_exactF_with_upper_incidence` in `ToyLayerProposition` combines actual source choices, both forests, free ends, direction, carrier partition, exceptional and component bounds, and the exact paired-bond lower bound. `ToyLayerEntry*` constructs the routes from actual connections/cycles. The additional premise is upper-atom incidence for each original counted line; its derivation from the full physical source remains unproved. |
+| Proposition 11.24 | `LabeledMolecule.toy_proposition1124_of_exactF_with_upper_incidence` in `ToyLayerProposition` combines actual source choices, both forests, free ends, direction, carrier partition, exceptional and component bounds, and the exact paired-bond lower bound. `ToyLayerEntry*` constructs the routes from actual connections/cycles. The additional premise is upper-atom incidence for each original counted line; the displayed finite source assumptions do not imply it, as the checked native candidate below shows. |
 
 ### Numbered equations
 
@@ -141,1014 +119,187 @@ inequalities to every nested macro output. The exact per-entry equivalences
 precede the filter-cardinality and full-run sum identities. Good-output forms
 of (11.2), (11.6), (11.9), and (11.17) retain their printed constants.
 
-## Exact hypotheses and remaining source obstacle
-
-### Proposition 10.4 remains unclosed
-
-`NoTwoOvSegments` remains explicit wherever required, either as a theorem
-input or a field of the supplied toy structure. No declaration proves
-Proposition 10.4 or presents any of its assumed structure as an unconditional
-conclusion. The algorithms also retain their actual line-path,
-parent-acyclicity, port-arity, C-atom, tree/forest, direction, and initial-end
-hypotheses. Empty canonical H0, initial fullness, per-layer forests, and
-support-wide goodness are the displayed source simplifications.
-
-The generic Model I-plus/II/III ratio parameters express the printed counting
-inequalities. They do not by themselves select the physical small/large
-constants or prove the final analytic gain (11.1). Positive rho remains
-explicit in the I-plus/III conclusions which require it.
-
-### Source rho, bottom identity, and both selections: closed
-
-`ToyLayerSource` proves zero initial-link contribution from the existing
-canonical `initialLinkLabelSet = empty`, zero layer recollision from each
-actual layer forest, and the existing Definition 7.1 rho as the sum of actual
-layer crossing counts. Its finite maximum estimates give the upper candidate.
-
-`ToyLayerBottom*` follows original Clause D descent and Clause B ascent.
-It constructs actual routes or a cycle on original bond identities before
-proving the individual bottom-connected predicate and the exact bottom count.
-Thus neither bottom connectivity nor its total identity is assumed.
-
-`ToyLayerSelectionComplete*` chooses the upper maximum first and the lower
-maximum on that actual upper choice, with nonempty candidate sets proved.
-It derives the power inequalities, component bound, free-piece port forms,
-direction, selected-carrier partition, and exceptional-component estimates.
-Zero exceptional components yields the upper forest. `ToyLayerFSource`
-attaches this to existing `MoleculeData.ExactIsFRepresentative`; it also
-proves every original line has an atom and the actual empty-end set is empty
-under canonical H0 emptiness. An atom somewhere is distinct from the selected
-upper-atom premise below.
-
-### Model II complete-run quantifier and empty terminal states
-
-`toy_proposition1119` constructs a complete legal execution.
-`ToyModelIIAll.toy_proposition1119_all` proves the exact source output
-shapes, Four count one, ThirtyThree lower bound `comp(X)/10`, and each
-original atom once for every supplied lower execution with empty survivors
-and every supplied upper execution ending at `toyThreeCompInitial empty`.
-No output, counting, or final-shape certificate is assumed. The explicit
-canonical upper endpoint of that earlier theorem is part of its signature.
-
-`ToyModelIIAllDown` proves the actual lower free-piece DOWN guarantees.
-`ToyThreeCompAllSweep`, `ToyThreeCompAllCleanup`, and `ToyThreeCompAllOne`
-propagate the existing source invariants through every supplied sweep.
-`ToyThreeCompPhaseSplit` and `ToyThreeCompCleanupSplit` extract the actual
-first round and initial degree-two cleanup, keeping every empty administrative
-cut and every original state. `ToyThreeCompAllCore` proves the exact closure
-complement and literal (11.12) gain for that actual core.
-`ToyThreeCompAllOnes` removes the actual selected one-mark components and
-identifies the final retained carrier.
-
-`ToyThreeCompAllRound` combines those given phases into the exact original
-first round and proves its potential gain and strict carrier decrease.
-`ToyThreeCompAllIteration` follows the supplied suffixes by induction,
-telescoping on their actual surviving carriers. The final typed Model II
-counter preserves lower-before-upper order and its two different raw
-carriers. Pointwise original-atom count identities precede their use in the
-final theorem. These are statements about all supplied finite complete
-runs; they do not assert a separate theorem excluding every infinite
-scheduling stream. Complete legal runs already exist by the earlier
-termination construction.
-
-`ToyGoodnessModelIIAll.toy_equation1109_good_all` additionally exposes
-that same complete-run statement with the literal support-wide good-33
-counter. It reuses the supplied lower and upper traces, the actual lower
-zero-33 count, and pointwise legality-to-goodness in the upper run. The
-original lower-before-upper typed list, elementary outputs, unique Four,
-and every original atom once are retained. This applies to a certified
-selected Q branch as to any supplied goodness support, with no new
-assumption about the complement or collision distribution.
-
-The independent source audit identified the need to include an upper
-trace that stops immediately after its last nonempty cut, before the
-administrative stage has reset. Such a trace may end in either sweep stage
-or in cleanup with an empty remaining carrier. The earlier canonical-end
-signature alone does not quantify over those representations. This is a
-terminal-state coverage issue, separate from the already proved gains.
-
-`ToyThreeCompRun.append_empty_terminal` in `ToyThreeCompTerminal` proves that
-every such actual trace extends to the canonical empty endpoint by at most
-two existing empty-cut transitions. Focus inclusion is propagated along
-the original run. Reachable selection states are canonical because the
-only transition entering that stage is `finishCleanup`; both sweep stages
-use `finishSweep` followed by `finishCleanup`, and cleanup needs just its
-last step. The proof assumes no graph invariant, output shape or counting
-estimate. The original states and cuts remain an unchanged prefix.
-The generic empty-suffix counter theorem requires a pointwise proof that
-the counted predicate is false on an empty cut before deducing count equality.
-
-`ToyModelIIEmptyTerminal` exposes the resulting broader public scope.
-`ToyThreeCompRun.complete_spec_of_remaining_empty` applies the established
-canonical-end theorem to that exact extension and removes the empty suffix
-from its Four and ThirtyThree counters. Elementarity restricts to the
-original prefix entries. `toyModelIIOutputs_each_atom_once_of_remaining_empty`
-uses the existing pointwise atom-accounting identity on the original run,
-so no aggregate count supplies atom membership. The final
-`toy_proposition1119_of_remaining_empty` proves elementary nonempty outputs,
-exactly one Four, the original `comp(X)/10` gain and each original atom once
-for arbitrary supplied lower and upper traces with empty surviving carriers.
-The conclusion is the original typed list `lower.map inl ++ upper.map inr`,
-not the extended list used internally in the proof.
-
-`toy_equation1109_good_of_remaining_empty` proves the same statement with
-the literal good counter on that same original list. It reuses the actual
-lower zero-33 theorem and pointwise legality-to-goodness on the supplied
-upper trace. The existing NoTwoOvSegments and source goodness hypotheses,
-all original phase carriers and constants, and support-wide witness order
-are retained. Thus the terminal-state limitation identified by the source
-audit is closed without requiring callers to execute administrative steps.
-
-### Source fidelity audit
-
-Independent reviews compare Definitions 11.1--11.23, the requested lemmas
-and propositions, and equations (11.2)--(11.20) against the locked printed
-pages. They check the original operation priorities, chronological output
-carriers, fixed support-wide witnesses, explicit constants and quantifiers.
-The Model I/UP/I-plus review found no additional semantic mismatch. The
-Model II/III review identified the empty upper terminal coverage above;
-the original typed lower-before-upper order and numerical gains are
-unchanged. The layer-selection review confirmed the exact interval
-endpoints and successive maxima, and retained the separately documented
-Proposition 11.24 upper-incidence obstacle. The reports are included with
-this continuation's external verification artifacts. A missing convenience
-corollary of an already available pointwise port law is not recorded as a
-new structural assumption or a new mathematical obstruction.
-
-### Complete temporal components: root bound proved
-
-`ToyLayerTemporalComponents` fills the previously absent complete interval
-carrier for `(lower, upper]`, using original lines occurring in those physical layers and
-connectivity through the unchanged `toyUpperAtoms`. Its EqvGen quotient
-retains induced empty lines. Existing complete single-layer root results
-lift through the interval and the original lifespan steps. An explicit
-original-root embedding proves the complete component count is bounded by
-the original upper crossing count, from original well-formedness and
-Clause B alone. The adjacent-layer specialization has an explicit identity
-line equivalence and component equivalence with `ExactLayerComponent`;
-neither equivalence comes from a cardinality equality. `ToyLayerPropositionTemporal` attaches this stronger carrier to the actual
-source-selected package. It proves `#components <= s_upper` and
-`K * #components < rho''` with unchanged successive maxima, constants,
-and quantifier dependence. These bounds need no upper-incidence premise.
-The combined paired-bond package keeps that separate premise explicit.
-This is the complete interval line-component quotient and root count;
-a standalone full-interval incidence with all glued edges is not asserted.
-That optional realization is separate from the already proved original
-atom-submolecule forest, port, bond, and component statements. The v-star
-connection interval remains `[lower, upper)` and is never substituted for
-the upper interval `(lower, upper]`.
-
-This does not supply missing cross bonds: Definition 3.1(1b) requires two
-actual atom endpoints. The isolated through-root lines have induced empty
-upper restrictions, whose reattachment continues their lower-atom ends
-without supplying an upper atom.
-
-### Proposition 11.24: the exact additional incidence premise
-
-The final API is
-`LabeledMolecule.toy_proposition1124_of_exactF_with_upper_incidence` in
-`ToyLayerProposition`. On its actual successive Definition 11.23 choices,
-it requires, for every original line in `toyConnectedCrossings` (the literal
-v-star carrier), an actual `AtomIn (toyUpperAtoms lower upper)` on that line.
-This is an extra source bridge, not part of the existing exact F predicate.
-Its derivation from the full physical assumptions is not proved.
-
-Given that incidence, `ToyLayerEntryComplete` constructs all entry and
-edge-avoiding continuation routes. The distinct-line branch first proves
-that the second line is itself counted. The cycle branch uses actual
-component membership, the lower and middle forests, and two distinct bonds
-forced to attach to the same lower component. The original route-to-bond
-proof then constructs an injection into actual paired cross bonds. The
-result is exactly `rho'' <= pairedCrossBonds.card`; it assumes no route or
-count certificate, changes no crossing-line carrier, and loses no constant.
-
-Clause B permits a crossing line without an upper atom to remain an upper
-root line. The proved estimate for such counted lines is at most `s_upper`.
-The smallness of this number cannot turn it into zero. Definition 12.12 later
-selects a set S with actual upper thin-layer atoms; that different carrier
-is not substituted for Definition 11.23's literal v-star carrier here.
-
-### Pointwise incidence loss on the unchanged original carrier
-
-`ToyLayerCountedComponents` derives connection-slab component uniqueness
-from actual same-line paths. `ToyLayerCrossingLoss` constructs an injection
-from the original counted-line set Q to retained connected lines together
-with pairs in B times Fin 2. Here B contains the original counted lines
-missing an actual upper atom. A retained line which loses its partner is
-charged to one actual missing line in the same connection component.
-Component uniqueness proves that charge injective before any count is taken.
-
-`ToyLayerPairedSubcarrier` constructs actual entry and edge-avoiding exit
-routes for the retained lines and maps them injectively to the original
-paired-bond filter. `ToyLayerPairedLoss` composes those maps, preserving the
-whole original Q domain. It proves `rho'' <= paired.card + 2 * B.card`,
-then the existing literal inclusion of B in the upper root lines gives
-`rho'' <= paired.card + 2 * s_upper`. No source-line coverage, route
-certificate, or desired count is a premise of the resulting diagnostic.
-
-`ToyLayerSelectedLoss.toy_selected_paired_loss_of_exactF` instantiates the
-bound at the original successive maxima under exact F, canonical empty
-H0, actual layer forests, zero exceptions, and the original scalar selection
-conditions. It keeps the original interval endpoints, line identities,
-real separation inequality, and rho-double-prime definition.
-The auxiliary retained subset is internal to the injection proof, not a
-replacement for the original counted carrier or Section 12's different S.
-
-The explicit error is essential to this proved statement. This result is
-not the exact final bullet of Proposition 11.24 and does not close it.
-The earlier read-only deficit route is superseded by these specific Lean
-proofs; unverified physical-family discussions remain unverified.
-
-A read-only audit of all nine displayed Proposition 10.4 clauses found no
-displayed condition that forces the isolated lower root pair to have upper
-atoms. The two previously outstanding finite proof tasks are now closed:
-`ToyLayerChainSize` proves the literal original-atom and particle-line
-logarithmic bounds, and `ToyLayerChainTopCycle` proves an actual component
-cycle for the main top root and the root alternative in every physical
-layer. These are statements about this finite fixture; they do not prove
-general Proposition 10.4 or a physical-support counterexample.
-
-### Checked finite diagnostic and its quantifiers
-
-The existing `ToyLayerChain*` family uses actual well-formed `MoleculeData`,
-original clauses B/D, full C incidence, `NoTwoOvSegments`, canonical empty
-H0, and literal layer forests. Its existing rho is `n+6`, its original
-crossing/connection counts are `rho' = rho'' = n+3`, the upper crossing count
-is `3`, and there are only `n+1` actual cross bonds. For `n >= 2`, `C >= 2`,
-`C' >= 1`, and `3*C^2 < n+6`, both actual maximum candidate sets are the
-bottom singleton: the chosen layers are exactly 1 and 2, with no middle
-exceptional components. Hence the paired-bond count is strictly below rho''.
-For natural K and C' >= 1, `C = K*(C')^2+2` and `n = 3*C^2` also satisfy
-the displayed arbitrary numerical separation.
-
-`ToyLayerFiniteCaps` takes finite maxima on the existing original component
-and cluster carriers, with pointwise cap proofs. `ToyLayerChainExactF`
-proves actual all-line lifespans and exact clause-C forests from empty
-O-atom/link edge carriers. Consequently, for each n there exist numerical
-parameters placing this same chain in the existing exact F predicate.
-`ToyLayerChainCoverage` proves its counted-line upper incidence fails, by
-the actual paired-bond theorem and the independently computed strict count.
-
-The continuation strengthens these numerical quantifiers.
-`ToyLayerChainRecollision` proves rank zero for each actual layer cluster
-by embedding its original C-skeleton vertices and bonds into the layer
-forest. Consequently Gamma can be fixed before n; the proof does not infer
-individual cluster ranks from a global sum.
-
-`ToyLayerIntegerScales` reuses the existing `Proposition325Parameters`
-constructor with epsilon equal to `exp(-N)`. This identifies the existing
-natural terminal cap with the exact real value `abs(log epsilon)` and
-proves both real power recurrences without rounding a real value before
-raising it to a power. `ToyLayerChainFixedScales` first proves a terminal
-threshold depending only on a fixed n. It then proves: for fixed n,
-dimension, layer bound, positive time width, Gamma and Cstar, below every
-positive epsilon bound there is an existing parameter record with all
-these scalars preserved, exact real cap recurrences, actual exact-F
-membership at layer 2, and the original paired-bond deficit.
-
-`ToyLayerChainSelectedScales` assembles the simultaneous statement with
-its actual quantifier order: first fix C >= 2, then choose one n depending
-only on C, before quantifying C' >= 1, dimension, L, time width, Gamma,
-Cstar and the positive epsilon bound. The same existing parameter record
-satisfies exact-F, the real cap equations, full C incidence, NoTwoOvSegments,
-empty H0 and every layer forest. Both original candidate sets are
-singletons, and the successive actual previous/upper/lower choices are
-1/2/1. Zero exceptions and the paired-bond deficit are stated on those
-actual chosen indices. Thus the numerical and selected-index conditions
-are simultaneous, not separate incompatible witnesses.
-
-`ToyLayerChainSize.selected_fixedScales_arbitrarily_small_with_size`
-retains that complete package and the original quantifier order. It lowers
-the permitted epsilon threshold after fixing the same n and all subsequent
-scales, so the original atomNumber and particleLineNumber are separately
-bounded by `abs(log epsilon)^Cstar`. The proof uses their nonnegativity and
-the common finite sum to choose epsilon; it does not derive pointwise
-structure from a sum. Cstar remains any fixed positive real exponent.
-
-`ToyLayerChainTopCycle.main_root_top_cycle_component` deletes the literal
-side-0 bond, retains the original owner-0 spine path between its endpoints,
-and proves positive circuit rank in that actual component. The existing
-`LineConnectedToCycleWithin` predicate follows on the exact closed prefix
-`[1,2]`. `root_prefix_alternative` proves the source alternative for every
-actual root of both physical layers: the main top root uses that cycle;
-the two isolated roots connect to each other through their original lower
-atom. These statements depend only on the same fixed n and thus hold
-simultaneously with each selected-scale/size witness. External parameter
-L does not change the fixture's physical interval `[1,2]`.
-
-The epsilon quantifier is an arbitrarily small sequence, not every
-sufficiently small real epsilon. There is no common epsilon for every n;
-a fixed finite particle cap still bounds n. Selection constants C and C'
-are distinct from Cstar. The complete analytic constant hierarchy and
-physical support are not manufactured from the parameter record.
-
-`ToyGoodnessSeparation` derives all literal 33 goodness from pointwise
-separation of original atom-time and edge-velocity readers on a supplied
-nonempty support. It constructs the actual fixed and end witnesses from
-piece incidence before proving goodness. It does not assert that arbitrary
-reader data represent a physical trajectory or the actual kernel support.
-
-`ToyLayerChainGoodness` now constructs one explicit all-edge reader on
-this same chain, with exactly the existing `chainTimes` inclusion into
-real atom times. The strict Definition 7.3 time-domain membership is proved
-for every reader in its nonempty singleton support. Original edge indices
-supply distinct velocities along one existing Euclidean coordinate, spaced
-by the positive time gap. The theorem `chainGoodnessSupport_good` derives
-the complete existing `ToyAllThirtyThreeGood` predicate whenever
-`initialLinkFarFactor d epsilon <= tau/(2*(n+1))`. The reader and support
-are independent of epsilon, and no empty-support argument is used.
-
-`ToyLayerChainGoodScales.selected_fixedScales_arbitrarily_small_with_size_and_goodness`
-combines these facts on one and the same witness: the entire exact-F,
-real-cap, successive-selection, strict paired-count deficit, and both size
-bounds from the preceding theorem are retained verbatim. After fixing
-all scales, it applies that same family below the smaller positive threshold
-`(tau/(2*(n+1)))^(1/upsilon)`. The resulting parameter epsilon certifies
-nonempty support and all-33 goodness simultaneously. The chain n is still
-chosen before all later scales. Thus the finite interface augmented by the
-existing arbitrary-reader goodness predicate still does not imply the
-literal lossless paired-bond conclusion. This does not remove the explicit
-upper-incidence premise of the proved conditional source theorem.
-
-`ToyGoodnessSplitting` now provides the actual real integrated-to-reader
-coordinate map, using the existing full-star phase equivalence and the
-identity on original real atom times. The preimage of a supplied singleton
-and its complement form an exact measurable two-branch indicator split
-of the given Q. The image of the selected branch's entire function support
-is contained in the singleton, so the existing goodness certificate
-restricts to that complete branch support. This requires no nonzero-Q
-premise. Selected-support nonemptiness is separately equivalent to the
-same Q being nonzero at the inverse reader.
-
-`ToyLayerChainInput` applies this to the original literal equation-(7.8)
-input and its existing real-time zero extension. Actual chain time-domain
-membership, original layer-one bottom starts, and the empty original link
-product give the exact value as the product of absolute values of the
-given fA at every original bottom end, at time zero. The proof preserves
-the printed minus shift before proving its duration zero; it does not
-substitute the separately named plus-sign input. It uses actual coordinate
-inverse identities to connect the nonnegative and real-time carriers.
-
-The resulting public theorem gives the exact equivalence: the selected
-literal-Q branch's reader support is nonempty if and only if every one of
-those original bottom-end density values is nonzero. The given fA, epsilon,
-tau, normalized labels, and any admissible link-factor witness are retained.
-The all-33-good theorem covers that whole selected literal-Q branch, even
-when the density vanishes. Thus support provenance for this particular
-formal splitting is now proved; it is not an exclusion condition for the
-finite diagnostic, and reader nonemptiness is not substituted for source
-input nonvanishing.
-
-`ToyLayerChainSourceScales.selected_fixedScales_arbitrarily_small_with_size_and_source_goodness`
-preserves the entire preceding selected-scale statement as a literal
-prefix and appends the actual-Q branch conclusions on that same witness.
-Only after the same epsilon is chosen does it quantify over the normalized
-input labels, given density and admissible link factor at that epsilon.
-No new epsilon is selected, and none of these later inputs changes the
-original natural-labeled exact-F representative. The actual branch is good
-for every such supplied input, and its nonempty support is characterized
-by the exact original bottom-end density condition. Thus the finite size,
-root, selection, deficit and branch-goodness statements are simultaneous;
-separate existential parameter records are never identified.
-
-### One finite source certificate at the same witness
-
-`ToyLayerChainSourceClauses` exposes three literal interfaces on the
-existing carriers. Every original line occurs in both physical layers by
-its original lifespan membership; this does not create an atom on that
-line in each layer. The original adjacent crossing set is exactly the
-intersection of those occurrence sets. If an original natural line label
-belongs to canonical H0, its actual bottom-end link degree is one or two;
-the implication is proved by the already established emptiness of H0 and
-adds no demand on the other bottom ends.
-
-`ToyLayerChainSourceBoundary.selected_fixedScales_finite_source_boundary`
-is the single final assembly of the displayed finite conditions. It keeps
-all the original SourceScales conclusions and attaches the original root
-and label-image identities, adjacent-layer intersection, every actual
-cluster's zero recollision number, the original Clause B at every layer,
-the initial-root endpoint condition, and the distinct-root-or-cycle
-alternative in each actual closed prefix. These facts are proved on the
-same n; no certificate predicate or assumed certificate fields are added.
-The strict paired-bond deficit remains at the same actual successive
-maximum choices, together with the same entire literal-Q branch goodness
-and its exact given-density nonvanishing criterion.
-
-The theorem additionally proves
-`atomNumber + particleLineNumber <= abs(log epsilon)^Cstar` on the original
-count carriers. After n and all later scales have been fixed, it lowers
-the positive epsilon threshold using their actual sum B and the fixed real
-Cstar. It calls the earlier source family exactly once below
-`min(delta, exp(-(B^(1/Cstar))))`, then proves the sum bound from that same
-returned epsilon with logarithm and real-power inequalities. It never
-infers this combined bound from the two separate size bounds. Every old
-scale equality and later input quantifier uses this one returned parameter
-record; epsilon is still chosen before labels, density and link factors.
-The theorem gives arbitrarily small epsilon witnesses, not every small
-prescribed real epsilon.
-
-This finite certificate makes the checked interface boundary explicit.
-It does not prove general Proposition 10.4, identify a complete physical
-kernel, or establish a counterexample to the complete physical paper.
-The statement does not claim a fixed C dominates every later arbitrary
-C'. A compatible `K*(C')^2 <= C` order can be imposed by fixing C' and K,
-choosing C large enough, and then applying its universal-C interface. The
-existing `arbitrary_separation_parameters` gives such unbounded choices;
-its separately displayed n is not identified with the existential n from
-this certificate. The molecule still has physical layers [1,2]; the later
-parameter L is a cap height. No missing upper atom follows merely from
-any of these scalar choices.
-
-Definition 9.4's whole-selected-branch quantifier is respected. Goodness of
-the complement branch, positivity of a particular source density, positive
-measure or integral, and collision-supported realization do not follow.
-Q_M and the separately multiplied atom collision distributions are distinct
-factors. The following local collision results put an exact limit on this
-particular reader; they do not change the proved Q-branch formulas.
-
-### Local momentum limit of the explicit reader
-
-`ToyCollisionMomentum` reuses the actual Definition 7.3 C scattering and O
-identity rules. Both preserve the serial velocity sum for every supplied
-diameter, time and incoming phase pair. The C proof uses the existing
-`HardSphere.postCollision_momentum`, which needs no unit-normal hypothesis;
-the exact source vector-residual constraints imply the same equality.
-The negative-part incoming flux is a weight and supplies no additional
-identity or negative collision branch.
-
-The existing vector, flux-vector and strict-incoming regular-contact
-kernels concentrate on that equality. Their actual topological measure
-supports satisfy it because the equality set is closed. The original
-phase-before-time kernel assigns zero mass to the momentum-violation set.
-The presentation bridge uses the same atom's actual incoming and outgoing
-`portEdge` coordinates and its original stored time. It assumes no new
-physical-support predicate and no per-output conservation certificate.
-
-`ToyLayerChainMomentum` identifies the incoming edges of each original
-lower-chain atom `D_i`, `i < n`, as `i` and `2*n+1+3*i`, and its outgoing
-edges as `i+1` and `2*n+2+3*i`. These identities are obtained from the actual
-port fibers and each supplied branch presentation's exhaustive port list.
-Both possible orders give the exact first-coordinate momentum defect
-`2 * tau/(2*(n+1)) > 0`. A presentation exists by the already proved original
-line-path and port-arity facts. The theorem covers every presentation of
-those atoms and does not claim that its signature includes the additional
-isolated lower atom.
-
-`ToyChainCollisionLimits` composes the actual port calculation with those
-existing local rules. For every epsilon and every presentation of each
-`D_i`, the same reader's outgoing phases fail the exact C serial output
-rule and lie outside its vector and flux-vector supports. Its actual
-output/time coordinates also lie outside the strict-incoming regular-contact
-fiber's topological support, over its own incoming phases. An existential
-presentation corollary uses the independently proved presentation existence,
-so the universal exclusions are not vacuous.
-
-The local kernels here retain their precise existing construction scope.
-A zero fiber outside strict incoming regular contact is that construction's
-totalization; it is not a proof that all grazing or other unrepresented
-physical events are null, nor an identification with the complete global
-product of Delta_n. Function.support of Q, local topological measure support,
-and global collision compatibility are different assertions. The existing
-Definition75 closed schedule state sets inspected here control time windows
-and order; their names do not supply all-atom phase conservation.
-
-Excluding this particular edge-index reader from a local serial rule or
-kernel support does not make Q_M vanish, exclude every other reader, or
-prove that the finite chain has no physical realization. No such conclusion
-is used to close the missing upper-atom incidence implication.
-
-The locked source was rechecked: Proposition 11.24 does not explicitly
-restrict its statement to nonzero physical support, and Definition 3.20
-has no trajectory-existence clause. Physical realization is separately
-selected by the prescribed-dynamics reduction indicator. No source
-condition was found that has been proved to exclude this chain. In
-particular, a line may keep its free flight above its last lower atom;
-no inspected physical rule requires a new collision in each crossed layer.
-The finish-layer convention is consistent: finish layer 2 means stopping
-at time 2*tau and permits layer-2 atom times strictly between tau and
-2*tau. These checks rule out two proposed explanations of the discrepancy;
-they do not construct a physical realization or prove the complete paper
-statement false.
-
-`ToyLayerChainRootWitness` identifies both problematic original root
-lines pointwise. Every atom on either line is its isolated lower atom;
-neither has an atom in the selected upper carrier. Each belongs to the
-original counted crossing carrier and still crosses the upper boundary.
-These statements use original port/edge ownership and do not depend on
-contraposing a total paired-bond count.
-
-`ToyLayerChainTimes` constructs the actual Definition 7.3 strict time tuple:
-lower times `(i+1)*tau/(n+1)`, upper times
-`tau+(i+1)*tau/(n+1)`, and isolated time `tau/(2*(n+1))`.
-It proves every strict layer window and actual parent-time inequality,
-and a uniform gap of `tau/(2*(n+1))` for any distinct original atoms.
-This closes the time-coordinate obligation, not the position/velocity
-collision equations or a nonempty actual kernel support.
-
-`ToyTrajectoryReaders` supplies the missing local representation bridge
-from an actual `AssociatedTopologicalReduction`. Its original edge reader
-is the unique affine phase of the represented nonempty trajectory piece.
-Actual position continuity and incoming left-velocity continuity prove
-the event endpoint identity. Distinct original incoming segments give
-distinct actual particles by existing maximal-piece uniqueness. The
-reduction's local admissibility proves the strict collision sign. Together
-these derive an existing `Definition715PhysicalAffineContactBridge` for
-the actual ordered pair; neither phase-alignment equalities nor additional
-global admissibility are assumed in the final bridge theorem.
-
-This closes a conditional trajectory-to-affine-coordinate bridge. It does
-not construct a trajectory or reduction for the diagnostic, prove original
-particle-label compatibility or prescribed-prefix semantics for it, or
-identify a nonempty support of the actual Section 7 kernel on which every
-required goodness inequality holds.
-
-The exact outstanding source task is still to derive the original
-counted-line upper incidence from a genuinely stated source condition,
-or resolve the literal last structural assertion without changing its
-carrier or constant. The compiled finite certificate includes the strict
-opposite count under its displayed finite hypotheses. Repackaging those
-same hypotheses cannot supply the original no-loss assertion. Further
-closure requires a genuinely missing source premise with a proof of its
-applicability, or a justified correction to the literal assertion; neither
-is currently available. No claim is made that unverified physical
-conditions necessarily exclude the diagnostic.
-
-### Direct support continuation: isolation and open cells
-
-`ToyGoodnessIsolated` proves that an atom with no existing ov-neighbor
-belongs to no actual 33 free piece. The goodness-transfer theorem retains
-each original end witness and the same support-wide alternative while
-allowing readers to vary away from every other atom and its port-edge
-phases. The complete cylinder has exactly the original support's all-33
-goodness. The final two theorems establish the actual original chain atom
-`2n` is isolated and instantiate the same cylinder equivalence on its
-original carriers. Goodness therefore does not itself inspect that extra
-lower component's coordinates; it does not construct a good core support.
-
-`ToyGoodnessNeighborhood` uses strict original time and edge-velocity
-separation to construct an open neighborhood of a supplied reader. Each
-carrier is finite, so the defining intersection of strict continuous
-inequalities is open. The existing separation theorem supplies every
-actual fixed end and same-atom end pair uniformly on the entire set.
-The full-star/all-edge measurable equivalence is reused to split the
-original Q by the preimage of this neighborhood and its complement.
-The two indicator branches sum exactly to Q. The selected support is good
-throughout and contains the original reader if Q at its inverse is nonzero.
-
-`ToyLayerChainNeighborhood` applies this construction to the existing
-chain reader whenever `epsilon^upsilon < tau/(2*(n+1))`. Nonvanishing uses
-the same given density at every original bottom end through the already
-proved literal-Q product identity. No density is chosen or changed.
-The cell is open; its intersection with the support of a merely measurable
-Q need not be open. The theorem asserts neither positive ambient/collision
-measure nor regular collision compatibility. The constructed geometric
-neighborhood need not lie wholly in D; the original literal Q retains its
-own exact time-domain restriction. The complementary branch remains in
-the exact decomposition, with no goodness assertion for that branch.
-
-The direct source review verifies this is a permitted preliminary split:
-Definitions 8.9--8.10 (printed page 70) allow finite indicator partitions
-anywhere in the operation sequence; Proposition 8.18 (page 74) retains
-`Q' = Q * 1_P` as the actual subcase input. Definition 9.4 (page 83) uses
-that selected subcase's entire Q support. Section 11.1's no-further-split
-toy construction does not identify it with the original unsplit Q.
-The current all-S,A assumption is sufficient and stronger than the source's
-informal output wording; this continuation proves that stronger condition
-without changing the fixed-witness order. A failure for unsplit Q alone
-would not establish a source obstruction.
-
-These are new support-level theorems, not a no-loss count repair. The
-original finite lower-root count discrepancy remains on unchanged atoms,
-lines and bonds. Actual regular/physical all-good realization of a large
-chain remains unproved; no full physical-paper counterexample is claimed.
-The independent reports and immutable strict logs are retained in
-`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-023`.
-
-### Bounded collision feasibility investigation
-
-A separate algebraic investigation used the original strict incoming
-contact and elastic serial update formulas. For the two-round star with
-n=2, it gives a handwritten contact-chord obstruction for any four strictly
-ordered times and any dimension: the two middle positive impulses would
-satisfy both a<b and b<a. This argument does not rule out larger n and is
-not counted among the Lean declarations.
-
-For n=3 in dimension two, the investigation instead found exact rational
-normals, initial phases, impulses and different strictly layer-ordered times.
-An independent Python Fraction checker verifies all six contact equations,
-negative incoming coefficients, literal virtual-phase updates, momentum,
-energy, and the strict layer windows after a uniform time shift. This is
-an exact arithmetic diagnostic, not Lean-kernel-checked production and not
-a complete physical trajectory. It does not use the equal-spaced original
-chainTimes. For fixed invertible normals/time coefficients its relative
-phases scale linearly with epsilon, so this example does not establish
-arbitrarily-small-epsilon all-33 goodness or the large selected-scale case.
-No numerical failure is used as an impossibility proof. The report and
-exact certificate/checker are archived with this continuation's artifacts.
-
-### Quantitative scaling exclusion: compiled
-
-`ToyGoodnessScaling` proves directly from the existing exponent that
-`q = epsilon^upsilon` satisfies `q^(3^(d+1)) = epsilon`. For every natural
-dimension, if epsilon>0, 0<=delta<=1, G>=0 and `G*delta^2<1`, the two
-inequalities `q<=delta` and `q<=G*epsilon` are incompatible. The proof uses
-`3<=3^(d+1)` and `0<q<=1` to get `epsilon<=q^3`, then obtains the strict
-contradiction `q<=q*(G*delta^2)<q`.
-
-The source-facing application takes one actual supported reader and bounds
-its distinct atom-time pairs in the supplied A and its distinct original
-same-atom end-edge velocity pairs. It extracts the original witnesses of
-`ToyGoodThirtyThreeB` and evaluates their two support-wide inequalities at
-that reader. Thus the bounds exclude actual B-goodness. For a genuine B
-shape, the A alternative is separately excluded by that shape's original
-definition, so the full good-33 predicate is false as well. The concrete
-bounds `delta=11/18` and `G=2` are discharged exactly, using
-`2*(11/18)^2=121/162<1`. No physical state or Q support is constructed.
-
-The separate rational-state diagnostic supplies a concrete proposed B
-shape on original n=3 atoms S={0,1,3,4}, A={3,4}. Its internal bond is
-original edge 4; its fixed ports 14 and 16 carry original edges 3 and 5.
-Removing either atom gives opposite-direction fixed ends at the other,
-so neither auxiliary singleton is of type Two. Ordinary exact arithmetic
-finds time gap 11/18 and bounds all six candidate same-atom end-velocity
-gaps by 2. The topology and rational-data encoding of this diagnostic are
-not additional Lean production certificates. The newly compiled theorem
-proves the general implication once the displayed original-piece bounds
-are supplied; it is not an unconditional theorem about that external JSON.
-It excludes a fixed-time pure-epsilon-scaling approach, not all regular
-states or the missing upper-atom incidence in Proposition 11.24.
-
-### Actual outgoing pairs and collision strength: compiled
-
-`ToyGoodnessTopVelocity` retains the highest atom's two original top-port
-memberships while proving their distinct edge identities and actual end
-forms in the existing cut piece. Every B-good witness is chosen before
-quantifying over the support. The all-good criterion consequently needs
-only distinct atom-time gaps and the two outgoing velocities at each atom;
-it does not require unrelated original edge velocities to be separated.
-The A case reuses the original fixed-port/time result. Strict inequalities
-at a supplied reader extend to an open all-good neighborhood using exactly
-those original time and top-port pairs.
-
-`ToyGoodnessCollision` reuses the original hard-sphere coefficient reversal
-at a unit normal and Cauchy--Schwarz. It proves that the negative incoming
-coefficient is bounded above by the distance of the actual C serial
-output velocities. The existing branch presentation's exhaustive top-port
-list transfers the inequality to each distinct ordered pair, including the
-swapped case. The support theorem uses one chosen presentation family and
-the same reader, event time, incoming phases, actual contact normal and
-serial equation at every atom. The unit-normal condition and the quantitative
-coefficient lower bound remain explicit; regularity alone does not imply
-the lower bound. This proves a local semantic bridge, not state existence
-or nonzero physical support.
-
-### Direct construction routes under independent review
-
-The fixed-time scaling exclusion above is specific to that fixed family.
-A new exact rational interpolation changes all six n=3 event times while
-preserving a uniform positive time gap. A strictly decreasing common
-quartic denominator has an interior zero; exact coefficient bounds show
-all six incoming impulse magnitudes remain positive and diverge on approach
-from below. After epsilon is fixed, choosing the interpolation parameter
-sufficiently close to that zero gives all six outgoing gaps larger than
-epsilon^upsilon. An independent reconstruction verifies each contact and
-serial update from the original initial phases. This changes the order of
-choices explicitly: for each sufficiently small epsilon it chooses a new
-time parameter and state. It does not supply a fixed state for every epsilon,
-an arbitrary-large-n star, or a complete collision-distribution support.
-
-A separate analytic construction works for every even N>=6. Affine ghost
-lines obtained from a rotated regular polygon have four ordered groups of
-crossings on the time interval [0,2*tau]. Their adjacent physical-rank
-interfaces alternate odd, even, odd, even. An explicit positive quadratic
-perturbation of initial positions splits all ties, retains both strict
-layer windows, and excludes additional pair crossings. Sorting the ghost
-positions and adding rank*epsilon gives actual nonoverlapping head-on
-hard rods with strict incoming contacts and the original elastic velocity
-exchange. Both the distinct event-time gaps and outgoing velocity gaps
-are positive independently of epsilon. Each proposed layer's atom graph
-is a path, and each rank particle supplies one boundary-crossing bond.
-
-These reports are exact handwritten/algebraic work outside the Lean kernel.
-The polygon family has a different incidence carrier from the existing
-star chain. Its root-label, ExactF, NoTwoOvSegments, selection, size and
-original port/edge proofs must be constructed independently; no theorem is
-transferred by a count equality. Native disjoint-union and line-traversal
-interfaces are being checked before constructing that carrier. An independent
-source audit found no applicable connectedness premise before Definition
-11.23. Later Section 12 component deletion does not alter the originally
-selected layer choices in the literal Section 11 statement.
-
-### Actual path carriers and native assembly interfaces: compiled
-
-Fourteen new production modules establish the following source-level facts.
-They extend the locked foundations without modifying any upstream file.
-
-- `ToyPathCoreIncidence` and `ToyPathCore` construct a literal single-layer
-  path with `2*m+2` physical particle lines and `2*m+1` C-atoms. Consecutive
-  atoms collide on neighboring ranks in two alternating matchings. Explicit
-  original port and edge maps establish full incidence, orientation, both
-  arities, complete line walks, and parent acyclicity.
-- `ToyPathForest` proves the actual bond multigraph is a forest through an
-  explicit index-based path isomorphism and native edge identities. Every
-  original edge belongs to the same original complete component.
-- `ToyPathLayer` uses existing single-layer bounds and native rerooting.
-  Original labels are precisely `Icc 1 (2*m+2)`; actual root labels after
-  rerooting are the intersection with the supplied root set.
-- `ToyPathRootDescent` proves that the all-root core descends into the empty
-  label set, using an actual distinct connected root for every line. It
-  also proves descent into the complete original label set.
-- `ToyPathIsolated` reuses the original free piece consisting of atom 4 in
-  the already defined size-two chain. Its actual original lines are 3 and
-  4, with one atom, four edges, two lines, and no bonds.
-- `ToyPathIsolatedLayer` equips that same incidence with existing positive
-  single-layer data and explicit labels `offset+1` and `offset+2`.
-- `ToyPathDisjointSegments` transports actual C-segment atom sets through
-  native atom injections and proves union `NoTwoOvSegments` from the two
-  explicit source premises. This does not prove generic Proposition 10.4.
-- `ToyPathDisjointForest` proves the original native union bond multigraph
-  is a forest when the left multigraph is a forest and the right has no
-  actual bonds. The edge equivalence is constructed from native injections
-  and their endpoint transport, with right-hand isolated atoms retained.
-- `ToyPathDisjointRoots` transports original complete-component root
-  coverage through the existing union component equivalence, including
-  components that consist of an empty particle line.
-- `ToyPathLabelKernel` proves the exact original equation-(5.88) inherited
-  label kernel when every nonterminal source line is a root. Greatest
-  actual occurrence gives a terminal representative; native terminal
-  injectivity and this surjectivity construct the equivalence. Terminal
-  nonroot lines are permitted.
-- `ToyPathExactF` derives original one-layer ExactF membership from actual
-  C-incidence, the bond forest, original component root coverage, and
-  literal scalar caps. Every individual cluster has recollision number
-  zero via its original carrier embedding. No per-cluster fact is inferred
-  from a sum identity.
-- `ToyPathCoreExactF` discharges the core's forest and component hypotheses
-  for any nonempty root subset of its actual labels, with `1 <= k` and
-  `2*m+2 <= Lambda` retained.
-- `ToyPathIsolatedExactF` discharges the isolated component hypotheses;
-  only `1 <= k` and `1 < Lambda` remain for this concrete two-line piece.
-
-Checkpoint 026 established these one-layer source pieces and assembly
-interfaces. The next compiled stage below now constructs their actual
-native two-layer sequence and candidate.
-
-### Actual native two-layer candidate and exact finite deficit: compiled
-
-Fifteen further production modules complete the following construction on
-one actual candidate, preserving the original equation-(5.88) gluing.
-
-- `ToyPathDisjointDescent` lifts real original atoms, ports and parent bonds
-  through native injections. Original label-level descent into separate
-  target sets `HL` and `HR` gives descent into `HL union HR`, retaining both
-  the different-root and target-membership alternatives.
-- `ToyPathIsolatedDescent` uses original ports 16 and 17 on original atom 4
-  to connect the two retained source lines 3 and 4. Each root descends into
-  the empty label set through the other distinct actual root.
-- `ToyPathLocalPieces` defines lower as core plus isolated atom and upper
-  as core plus the first rooted empty line plus the second rooted empty
-  line, in that fixed left-associated order. Both have the original label
-  set `Icc 1 (2*m+4)`. It proves singleton bounds, full C-incidence, actual
-  labels and roots, zero links and H0, and all five raw carrier counts.
-- `ToyPathLocalPiecesExactF` proves actual original local forests and
-  complete-component root coverage, then original Definition-5.7 ExactF
-  under `1 <= k`, a nonempty `R subset Icc 1 (2*m+2)`, and the same explicit
-  sufficient total-line cap `2*m+4 <= Lambda`.
-- `ToyPathLocalIncidence` names the two original upper empty lines through
-  the fixed native injections. Actual atom/line incidence stays within the
-  core, hence has label at most `2*m+2`; both extra lines have no upper atom.
-- `ToyPathSequence` constructs the actual representative sequence and
-  pregluing data with `H0=empty`, `H1=Icc 1 (2*m+4)`, and
-  `H2={1,2*m+3,2*m+4}`. Only the lower piece is all-root. Its proved descent
-  and the actual terminal occurrence map discharge the original inherited
-  label kernel.
-- `ToyPathCandidate` invokes the strongest existing candidate constructor.
-  Given the same `parameters : Proposition325Parameters`, `2 <= L`, and
-  `2*m+4 <= Lambda 1, Lambda 2`, the complete original candidate ExactF
-  predicate and literal root fiber require only `3 <= A 2`. This is distinct
-  from entry into a paper outer-label query domain with unchanged labels,
-  which would additionally require `2*m+4 <= A 2`.
-- `ToyPathCandidateStructure` derives generic candidate full/C facts and
-  actual tagged atom/port counts, first-piece link count, and terminal line
-  count through existing native maps and proved actual equivalences.
-- `ToyPathCandidateForest` constructs an actual C-skeleton/raw layer-bond
-  graph isomorphism using original endpoint incidence and restricted native
-  bond equivalences. Composing the existing candidate layer isomorphism
-  gives every candidate layer forest from the original source-piece forests.
-- `ToyPathCandidateFacts` specializes to this candidate: atom count `4*m+3`,
-  port count `16*m+12`, line count `2*m+4`, zero links, full/C, original label
-  interval, three terminal roots, and each actual layer forest. It does not
-  infer individual layer facts from a total rank or count identity.
-- `ToyPathCandidateCrossings` proves bottom crossings equal all original
-  lines using actual source label witnesses and candidate label injectivity.
-  Original `s1=2*m+4` and `s2=3` follow from the native root/crossing map.
-  Every first root's distinct same-component partner lifts to the actual
-  half-open slab `[1,2)`, so the original bottom `v*` count is `2*m+4`.
-- `ToyPathCrossingBound` proves injectivity of adjacent-layer cross-bond
-  ownership through the existing actual layer-cut bottom-end selector.
-  An excluded original line set having no upper atom is disjoint from that
-  image, giving `paired.card + excluded.card <= original lineCount`.
-- `ToyPathCandidateMissing` maps the two actual upper empty lines to this
-  candidate. Decoding every atom in `(1,2]` through the native layer-atom
-  equivalence proves neither line has an upper atom after gluing.
-- `ToyPathCandidatePairCount` combines these same-carrier facts to prove
-  `paired.card + 2 <= 2*m+4` and failure of the original no-loss inequality
-  at the fixed physical arguments previous/lower 1 and upper 2.
-- `ToyPathCoreEnds` proves six original first/last end selector identities
-  and their actual incident atoms. For `1 <= m`, the ordered pair of actual
-  end atoms distinguishes core lines. The size premise excludes the real
-  two-line/single-atom exception and is not a generic NoTwo theorem.
-
-All fifteen statements retain their displayed hypotheses. They neither
-choose a new parameter record nor assert that the fixed physical arguments
-are already the original successive maximizers. This actual candidate's
-NoTwoOvSegments, original selected-scale size conditions, and physical
-reader/Q-support realization are the next obligations. Generic Proposition
-10.4 and complete physical Proposition 11.24 are not claimed closed.
-
-### Actual NoTwo, original selected scales, and local physical geometry: compiled
-
-Twelve further modules establish the following statements on the original
-carriers. They introduce no new graph, segment, layer, collision, or
-non-overlap predicate.
-
-- `ToyForestEndpoints` derives actual unordered edge endpoint injectivity
-  from the existing ranked forest certificate. Its swapped-endpoint case
-  contradicts the two strict rank inequalities.
-- `ToyLayerEndpoints` compares same-layer bonds in their actual induced
-  forests. Distinct-layer bonds use actual ordered ParentVia uniqueness;
-  original non-strict layer monotonicity excludes a swapped pair.
-- `ToyNoTwoEndpoints` derives the existing NoTwoOvSegments predicate for
-  C-incidence from actual endpoint injectivity. Original segment membership,
-  opposite port sides and ParentVia identify the two original bonds.
-- `ToyPathLocalEnds` identifies matched source lines using their actual
-  lower top and upper bottom end atoms. Upper empty summands are excluded
-  by their actual empty atom carriers. The core end-pair theorem retains
-  `1 <= m`, and original labels identify the same core rank on both sides.
-- `ToyPathCompressionEndpoints` decodes the native selected compression
-  ports, original lower/upper lines and labels, and candidate child/parent
-  tagged atoms. The two actual indices are forced to be 1 and 2.
-- `ToyPathCandidateCrossBondUnique` separates original surviving-source
-  bonds from compression slots. Different endpoint layers exclude the former;
-  the matched end-pair result and native slot uniqueness identify the latter.
-- `ToyPathCandidateNoTwo` composes these pointwise results with the candidate
-  layer forests and C/path structure. No NoTwo or endpoint certificate is
-  assumed for this candidate. Generic Proposition 10.4 remains open.
-- `ToyPathCandidateSelection` computes original rho as `2*m+7` and both
-  actual threshold sets. Under `2 <= C`, `3*C^2 < 2*m+7`, and `1 <= C-prime`,
-  the original previous/lower choices are 1 and the upper choice is 2.
-- `ToyPathCandidateFixedScales` uses the original cap recurrences and
-  integer-log parameter constructor. For a previously fixed m and later
-  fixed dimension, cap height, time width, Gamma, and Cstar, one arbitrarily
-  small epsilon supplies both Lambda caps, the stronger original outer
-  label bound `2*m+4 <= A 2`, exact F, and both original size bounds.
-- `ToyPathCandidateScales` first chooses `m >= 2` from C and then quantifies
-  the later scales. One unchanged parameter/candidate witness has the proved
-  NoTwo, original selections, zero exceptional components and actual
-  `paired.card + 2 <= v-star`, with strict failure of the exact no-loss bound.
-  The separate comparison `K*(C-prime)^ell <= C` is not asserted for every
-  later C-prime; the displayed family may be specialized to compatible
-  constants. No physical support is inferred.
-- `ToyCollisionRodSwap` proves the original C serial update and strict
-  incoming regular-contact kernel at an actual affine ghost crossing.
-  The normal is minus the unit direction, the coefficient is `w-v`, and
-  outgoing virtual positions retain each physical rank's diameter offset.
-  It concerns the existing local time/phase Dirac fiber, not global Delta.
-- `ToyRodNonoverlap` proves the original configuration Nonoverlap predicate
-  for monotone scalar positions with rank offsets. At positive diameter,
-  contact holds exactly for adjacent ranks with equal scalar positions.
-  It does not assume or supply a global collision word or a molecule reader.
+## Exact scope of the remaining hypotheses
+
+### General Proposition 10.4 is not proved
+
+`NoTwoOvSegments` remains an explicit input wherever required by the generic
+cutting theorems. Their original line paths, parent acyclicity, port arity,
+C-atoms, directed upper/lower carriers, tree/forest conditions and fixed-end
+hypotheses are retained. Canonical empty H0, initial fullness, per-layer
+forests and support-wide goodness are the displayed source simplifications.
+No assumed upstream conclusion is renamed as an unconditional theorem.
+
+The path candidate has a separate, constructed proof of its own original
+`NoTwoOvSegments`. This special-case proof does not close Proposition 10.4.
+Its actual cross-layer bonds have unique unordered atom endpoints, while
+each literal layer is a forest. These facts imply the original NoTwo property
+through the existing port and edge identities.
+
+### Complete-run and temporal-component quantifiers
+
+Model II is proved for every supplied complete legal execution with empty
+survivors, including any reachable empty terminal phase. The literal good
+counter uses the same concatenated chronological lower/upper output list.
+No counting, terminal shape or output certificate is assumed. Pointwise atom
+occurrence identities are proved before their summation. The layer upper
+component bound uses the whole original temporal carrier and is also closed.
+
+Administrative transitions use empty cuts, which satisfy none of the counted
+elementary shapes. Elementarity is required of nonempty output cuts. Model
+I-plus/II/III numerical ratio parameters retain the printed constants and
+do not select an unproved analytic regime for the final gain (11.1).
+
+### Native path candidate and the exact failed implication
+
+The final entry point is
+`ToyPathSequence.candidate_selected_fixedScales_literal_source_boundary`
+in `ToyPathSourceBoundary.lean`. It uses the actual native equation-(5.88)
+assembly of the existing exact source pieces, not a cardinality-equivalent
+replacement molecule. Its lower piece is a C-path plus one isolated C-atom;
+its upper piece is a C-path plus two original empty root continuations. Those
+two lines meet the isolated lower atom and have no upper atom. Their global
+lines are nonempty and their lifespans contain both physical layers.
+
+The source quantifiers are retained. First C is fixed, then m is chosen with
+`m >= 2` and `3*C^2 < 2*m+7`. Later C-prime and K must satisfy their displayed
+positive bounds and `K*(C-prime)^2 <= C`. Dimension, ambient cap height L,
+time width, Gamma, positive real Cstar, and every positive epsilon bound are
+then supplied. One original parameter record is chosen for all conclusions.
+The actual physical layer height is 2, not the possibly larger ambient L.
+`two_layer_selection_constants_exist` supplies C for any prescribed finite
+K and C-prime; one fixed C is never claimed to dominate all unbounded later
+C-prime values.
+
+The same native candidate and epsilon satisfy:
+
+- The exact original real A/Lambda recurrences and terminal logarithmic scale.
+- Both local Lambda caps and the literal outer-label cap, including the two
+  empty continuations. A root-cardinality cap is not substituted for a label cap.
+- Existing `ExactIsFRepresentative`, full C-incidence, empty canonical H0,
+  actual `NoTwoOvSegments`, and a forest in each literal layer.
+- The original atom and particle-line size bounds individually and their
+  **sum** with the unchanged exponent and constant. The total bound is proved
+  by a smaller epsilon request, not by combining two bounds incorrectly.
+- Every original line's occurrence in both layers, the exact adjacent
+  crossing/intersection identity, top roots and their original labels.
+- Zero recollision number for each original exact cluster, original clauses
+  B and D, and the original H0-only bottom-link condition.
+- The closed-prefix distinct-root/cycle alternative for every original root
+  in every original layer. The main root meets an actual native bond cycle;
+  the two other roots meet each other through the same original lower atom.
+- Both actual successive Definition 11.23 maxima: previous=lower=1, upper=2.
+  The original open middle is empty, so the original exceptional set is empty.
+- Original rho=`2*m+7`, root cardinality=3, and v-star=`2*m+4`, with exact
+  root/rho `< 1/C^2` and root/v-star `< 1/C` inequalities.
+- The original paired cross-bond count plus two is at most v-star; hence the
+  printed no-loss lower bound `v-star <= paired` fails on this candidate.
+
+The exact obstruction is the interval distinction. Definition 11.23 counts
+connections using `[lower,upper)`, whereas the required actual upper atoms
+lie in `(lower,upper]`. A line may meet the former through its lower atom and
+have an empty upper continuation. The two extra root lines in this native
+candidate do exactly that. A same-component connection need not produce an
+upper atom or an entering and exiting cross-bond. Their same-lower-atom
+connection is valid under the original definition.
+
+The conditional theorem
+`LabeledMolecule.toy_proposition1124_of_exactF_with_upper_incidence`
+in `ToyLayerProposition.lean` remains correct. Its extra premise is literal:
+every original counted crossing line has an actual atom in the selected
+upper carrier. It is not an existing theorem of the displayed finite
+assumptions, and it fails for this candidate. The separate proved loss bound
+retains the missing-line error; it is not substituted for printed 11.24.
+
+### Original Q, fixed witnesses, and nonvacuity
+
+`ToyLayerScheduleTimes` reuses the original parent-order linear extension.
+Its strict layer times remain in the original time domain, satisfy the
+original child-before-parent inequalities, and separate distinct actual
+atoms by `tau/(atomCount+1)`. `ToyScheduledGoodness` assigns velocities using
+actual edge indices. The later epsilon is small enough for that same gap.
+
+`ToyScheduledInput` uses the existing full-star/all-edge real-coordinate
+map, the original time-zero extension, and the original literal equation
+(7.8) input. Its singleton/complement indicator identity is exact and its
+cell is measurable. All-33 goodness holds on the entire selected support,
+with the original fixed witnesses outside the universal reader quantifier.
+The literal bottom start times and printed-minus phase shifts are retained.
+
+Normalized integrated-coordinate labels, the given density, and the
+admissible initial-link factor are quantified only after the same epsilon
+is fixed. The natural labels used in exact F are unchanged. Selected support
+is nonempty if and only if all original bottom-density factors at that same
+constructed reader are nonzero. No theorem claims nonemptiness for every
+density, since the supplied density can vanish identically. Goodness of the
+complement or unsplit Q does not follow from the selected branch.
+
+`ToyScheduledGaussianInput` also constructs actual nonempty selected support
+for a particular original input. Its time-independent density decays as a
+Gaussian in both position and velocity, is everywhere strictly positive,
+and is integrable over the complete phase space. The original canonical
+normalized line chart and admissible per-link constructor instantiate the
+actual input types. The selected support is nonempty, both branches are
+measurable, and the selected branch is all-good. This supplies nonvacuity
+within the existing input interface; it is not a PDE approximation theorem,
+a positive-measure branch, or a nonzero Delta/operator certificate.
+
+The source explicitly permits a finite indicator split and a selected
+subcase. Its displayed structural implication has no additional trajectory
+existence or positive molecular-integral premise. Conversely, Q-support
+goodness does not imply any Delta collision support. A physically realized
+nonzero operator is a separate, stronger assertion and is not claimed.
+
+### Independent source reviews
+
+The frozen reports distinguish the finite implication from stronger physical
+claims and inspect the original definitions, actual carrier maps, support
+quantifiers, explicit constant regime and same-witness dependency order:
+
+- `section11-path-source-support-boundary.md`, SHA256
+  `595ec207125c9edb960f7e98d683a618fd1a213ee11f36d368565cc6b5b8af47`.
+- `section11-scheduled-source-review.md`, SHA256
+  `7c11c872a3a4f0ec29607f19aa8211f8ab60880fe0c81bf3809cb11d1f2dcd9f`.
+- `section11-path-final-source-adversarial-review.md`, SHA256
+  `8130c7a6688f92b37185be41ae016d55fb9c68aea4f2eee980ba0d9aaeae66e0`.
+
+Reports and earlier historical checkpoint details are preserved in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-029`
+and the immutable earlier checkpoint directories. They are mathematical
+review artifacts, not production Lean declarations.
 
 ## Verification and commit records
 
-All 235 production sources have successful strict trust-zero,
-warnings-as-errors, autoImplicit-false records. Checkpoint 028 consolidates
-223 unchanged source/log records and twelve new strict executions.
+All 249 production sources, with 1,742 explicit public declarations, have
+successful trust-zero, warnings-as-errors, autoImplicit-false compilation
+records. The strict manifest SHA256 is
+`acd7007cdc5defd4b8e07e2cd0fbb2e7f6e9c33a65074bcad526ded78862b84c`. The current strict manifest retains
+unchanged verified source/log pairs and adds the new strict executions.
+Final full verification is pending at this source-integration snapshot;
+its exact result and SHA256 will be recorded in the following status-only
+commit. No all-pass result is asserted before the command completes.
 
-All ten stages of `bash scripts/verify.sh` passed at
-`ff98487871e0f26b6e7c2272d11b3a8e85497b08`. The build completed 10,437 jobs;
-the import audit covered 1,781 modules, the trust audit 1,782 Lean files,
-the layer audit 3,634 internal edges, the axiom audit 13,753 declarations,
-and the blueprint audit 15,906 declarations. Documentation checks passed
-for 20 files and 246 local links. Full verification log SHA256:
+The frozen checkpoint 028 passed all ten stages at
+`ff98487871e0f26b6e7c2272d11b3a8e85497b08`, full-log SHA256
 `09ee394f0bf41cb178abe8c9a39f75fdc8bb66e7a3e1ba9fac9282a56dbde9e4`.
-Strict source/log manifest SHA256:
-`afd31974d64ea979f5351e13264f421e6228430ef1fc173dc04b260f4671d618`.
-The subsequent checkpoint commit changes only this status document.
 
-The original no-loss Proposition 11.24 and generic Proposition 10.4 remain
-open; the requested fifteen-minute heartbeat remains active. Work continues
-locally without a push or merge. Current artifacts are in
-`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-028`.
-Earlier checkpoints remain immutable; ordinary mathematical reports are
-not counted as production Lean declarations.
+The complete local commit sequence is exported to `commits.txt` alongside
+`sources.txt`, `public-declarations.txt`, the strict manifest, review reports,
+full verification log, final state and `SHA256SUMS`. Both public declaration
+registries and the generated umbrella are synchronized from the source.
 
-### Commit sequence through source integration
-
-The artifact `commits.txt` also includes subsequent integration/status commits.
+The latest production phases are:
 
 | Commit | Change |
 | --- | --- |
-| `88782f1` | Add toy model incidence carriers, UP runs, and no-bottom selection |
-| `df77e6f` | Add connected-cut boundary proof and exact toy main operation order |
-| `4ddfcbd` | Construct layer selection, component counting maps, and two-connection runs |
-| `172dee4` | Prove toy UP sigma conservation and complete thirty-three criterion |
-| `1fe1c34` | Prove greedy restoration, localized three-component sweeps, and DOWN transport |
-| `4d249dd` | Derive exact forest potential changes, closure runs, and layer path bounds |
-| `312b495` | Complete Proposition 11.7 with actual runs, elementary outputs, and exact counting |
-| `d61c9e5` | Complete Model III with actual two-child counting and unique degree-four output |
-| `daa9cfc` | Prove equation 11.12 by conservation of actual original-atom cuts |
-| `3645e61` | Complete Model I plus with exact component error and finite actual runs |
-| `7488b39` | Prove retained-component potential bounds and relative two-mark selection |
-| `fe0d43a` | Derive layer root paths from exact source clauses and document remaining interfaces |
-| `33f9280` | Prove whole-component cleanup and exact forest loop potential estimates |
-| `c1926c9` | Construct free-piece DOWN and complete upper forest iteration for Model II |
-| `3b16844` | Complete Model II with ordered actual phases and exact original-atom partition |
-| `fa56a3a` | Verify actual layer counts and expose the precise paired-bond route obstruction |
-| `db0dda6` | Prove nested free-macro refinement semantics and exact output count transport |
-| `7ab6a38` | Register toy modules and public declarations with independent Section 11 status |
-| `8cb66ba` | Record full verification hashes and exact remaining Section 11 source interfaces |
-| `327ff11` | Derive toy upper layer selection from the canonical source rho |
-| `39c32da` | Attach literal support goodness to the actual toy output counters |
-| `f15749b` | Derive bottom crossing connectivity from the original layer clauses |
-| `9e8ff05` | Close source layer maxima and selected forest component bounds |
-| `768eef2` | Attach exact F carriers and actual nested good-output semantics |
-| `9ae1713` | Construct actual cycle and connection routes for the conditional source paired-bond bound |
-| `43b135b` | Verify exact finite F membership and quantified upper-incidence obstruction |
-| `25dec8c` | Register complete toy source bridges and document the exact remaining incidence premise |
-| `28a58b3` | Record final strict and full verification with precise Section 11 source limits |
-| `234de35` | Prove fixed-scale exact F diagnostics and original-reader goodness criterion |
-| `f8e84eb` | Construct strict chain times and pointwise missing upper-atom witnesses |
-| `78cd0be` | Combine actual selected-scale diagnostics and derive physical trajectory readers |
-| `26887bb` | Register Section 11 continuation and precise source support frontier |
-| `9f4a774` | Record verified Section 11 continuation and exact remaining source obligation |
-| `ff943ec` | Save strict-checked Section 11 universal-run and temporal-carrier pause checkpoint |
-| `d2b4193` | Prove actual round gain and complete counts for every legal 3COMPUP run |
-| `971981d` | Prove Proposition 11.19 for every supplied complete Model II execution |
-| `090769e` | Attach complete interval component bounds to the actual source layer choices |
-| `73da1a8` | Register universal Model II and temporal component source results |
-| `f51d295` | Record universal Model II verification and the exact remaining layer incidence obstacle |
-| `82c6f8e` | Construct original component witnesses and paired entries for retained crossing lines |
-| `1a689a9` | Prove pointwise incidence loss without replacing the original selected crossing count |
-| `358746c` | Register original-line loss accounting and precise remaining source obligations |
-| `0c51c6a` | Record verified counted-line loss maps and the unchanged exact source obligation |
-| `0a11e41` | Prove the original atom and particle logarithmic bounds with fixed scale quantifiers |
-| `dd3e95e` | Construct the actual top-prefix cycle and every finite chain root alternative |
-| `2928bb0` | Certify nonempty all-33 reader goodness with the exact original chain times |
-| `bb2da0a` | Keep exact selected scales, logarithmic sizes, and nonempty reader goodness on one epsilon |
-| `e94afe2` | Register finite chain size, root alternatives, and simultaneous reader goodness |
-| `64bfa2b` | Record verified finite size, root-cycle, and goodness scope checks |
-| `b335dc6` | Prove actual-coordinate Q splitting and selected support goodness |
-| `9cac65e` | Evaluate the original chain Q input and characterize its selected branch support |
-| `b87d82e` | Expose the literal good-33 gain for every complete Model II execution |
-| `fe26d25` | Preserve the exact selected-scale witness on every given literal Q branch |
-| `cda061c` | Register actual Q branch support and all-run literal good counts |
-| `15f792c` | Record verified actual Q splitting and its precise nonvanishing condition |
-| `0969cb5` | Prove exact momentum defect on every actual lower-chain branch presentation |
-| `010a5f5` | Prove momentum concentration for the original C and O local kernels |
-| `9480f79` | Exclude the explicit chain reader from its actual local collision fibers |
-| `80b6110` | Register actual local collision limits and preserve the open source incidence obligation |
-| `8502dbf` | Record verified local collision limits for the explicit chain reader |
-| `06fa8b0` | Normalize every reachable empty 3COMPUP terminal with actual empty cuts |
-| `e792853` | Prove Model II and literal good counts for arbitrary empty terminal phases |
-| `7077bdc` | Register complete empty-terminal Model II coverage and source fidelity reviews |
-| `fae2cf5` | Record verified Model II counts for every empty terminal state |
-| `20cd13d` | Expose original chain occurrence and initial-root link clauses |
-| `3de4aec` | Certify the same-witness finite source boundary with the combined size bound |
-| `66ff1e2` | Register the finite source boundary without weakening the original count |
-| `b7fc304` | Record the verified finite source boundary and total size bound |
-| `59b6038` | Prove all-piece goodness ignores isolated atom coordinates |
-| `e0efa9c` | Extend literal toy goodness to an open splitting neighborhood |
-| `8231c31` | Register isolated-coordinate and open-support toy goodness theorems |
-| `5327fca` | Record verified open-support progress and exact remaining source boundary |
-| `e1b5e4c` | Prove the quantitative obstruction to scaled 33B goodness |
-| `e4b3d77` | Register the exact 33B scaling exclusion and its source scope |
-| `22956ba` | Record the verified quantitative scaling exclusion checkpoint |
-| `a1b711d` | Prove toy goodness from actual outgoing velocity pairs |
-| `ebf60a1` | Derive outgoing goodness gaps from actual collision coefficients |
-| `eb2641a` | Register collision-based toy goodness and exact construction scope |
-| `8668263` | Record verified collision goodness and the next literal carrier bridge |
-| `e160ee8` | Construct actual alternating path carriers and their root descent |
-| `5637ef2` | Reuse isolated components and prove native union and label transport |
-| `0f97969` | Derive concrete single-layer path and isolated ExactF membership |
-| `fab6db4` | Register literal path pieces and native ExactF assembly interfaces |
-| `4386c88` | Record verified path-carrier and exact local membership checkpoint |
-| `df0d846` | Preserve actual root descent and native candidate structural counts |
-| `bfad4b4` | Construct exact native local pieces with literal empty upper tails |
-| `52f2864` | Assemble the actual two-layer ExactF candidate and original crossing counts |
-| `1262a22` | Prove the exact paired-bond deficit on the same native candidate |
-| `4b4c078` | Identify original path end atoms and prove their line uniqueness |
-| `d0520e9` | Register the actual path candidate and its exact finite counting boundary |
-| `6aec5f5` | Record verified native path candidate and exact original counting deficit |
-| `646778b` | Derive original NoTwo from actual layered bond endpoint uniqueness |
-| `0438320` | Prove NoTwoOvSegments on the actual native two-layer path candidate |
-| `d4f2643` | Keep actual path selections and logarithmic sizes on one fixed-scale witness |
-| `abb2a87` | Prove original local collision and nonoverlap laws for physical rank offsets |
-| `ff98487` | Register native path NoTwo, selected scales, and original local collision geometry |
+| `4a1f6d2` | Construct native compression bonds and close every original path root alternative |
+| `15db658` | Attach strict original schedules and all-good selected support to the literal input |
+| `fe7d8e5` | Combine original finite source premises and literal Q goodness with the selected count deficit |
+| `81fe2be` | Witness nonempty original literal Q branches with a positive finite-mass density |
 
 ## Source and explicit public declaration inventory
 
-The 235 production modules below declare 1701 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 249 production modules below declare 1742 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyBasic.lean
 
@@ -2482,6 +1633,16 @@ Boltzmann.Molecule.toy_layer_route_interface_obstruction
 Boltzmann.Molecule.toy_layer_route_rooted_interface_obstruction
 ```
 
+### ToyLayerScheduleTimes.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerScheduleTimes.lean) | SHA256: `6087b444a3cfa2b4f9b5f5046840b7640970068408a4260b77ea006adb5f6871`
+
+```text
+Boltzmann.Molecule.LayerData.toyScheduledLayerTimes
+Boltzmann.Molecule.LayerData.toyScheduledLayerTimes_mem_domain
+Boltzmann.Molecule.LayerData.toyScheduledLayerTimes_separated
+```
+
 ### ToyLayerSelectedLoss.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLayerSelectedLoss.lean) | SHA256: `5bbec219558f1a61932a1070787a29a6488a59e75bfe4af4cba623205c62d4c6`
@@ -2610,6 +1771,23 @@ Boltzmann.Molecule.MoleculeData.toyTemporalUpperAdjacent_iff_exactLayer
 Boltzmann.Molecule.MoleculeData.toyTemporalUpperRelated_iff_exactLayer
 Boltzmann.Molecule.MoleculeData.toyTemporalUpperComponentEquivExactLayer
 Boltzmann.Molecule.MoleculeData.toyTemporalUpperComponentEquivExactLayer_componentOfLine
+```
+
+### ToyLineCycle.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLineCycle.lean) | SHA256: `6cae93e2fbdf6d627a4d70662b15024aa6c49ed049099225cd5715458ac1346a`
+
+```text
+Boltzmann.Molecule.LayerData.toy_lineConnectedToCycleWithin_of_component_pos
+Boltzmann.Molecule.LayerData.toy_lineConnectedToCycleWithin_of_erase_connected
+```
+
+### ToyLineCycleOwner.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLineCycleOwner.lean) | SHA256: `fd5b109fd7ca31ec5409357949dcda52f043e0ccba40080dfef1bfc628f1f8df`
+
+```text
+Boltzmann.Molecule.LayerData.toy_lineConnectedToCycleWithin_of_other_owner
 ```
 
 ### ToyLowest.lean
@@ -3073,6 +2251,29 @@ Boltzmann.HardSphere.toy_compression_selected_endpoints
 Boltzmann.Molecule.ToyPathSequence.candidate_compression_endpoints
 ```
 
+### ToyPathCompressionExists.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCompressionExists.lean) | SHA256: `44e5dbab090786d5d434d7f0e6612d785b9997ce590153adb0d22c5cdaa511cf`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.coreCompressionBond
+Boltzmann.Molecule.ToyPathSequence.coreCompressionBond_lines
+Boltzmann.Molecule.ToyPathSequence.coreCompressionBond_owner
+Boltzmann.Molecule.ToyPathSequence.coreCompressionBond_label
+Boltzmann.Molecule.ToyPathSequence.coreCompressionBond_endpoints
+```
+
+### ToyPathConstantRegime.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathConstantRegime.lean) | SHA256: `0a6b9ef793cfaf2fb43297131f5343600f3de0ee93f4d6d0e0131df2978ec36e`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_root_mul_lt_previous_crossings
+Boltzmann.Molecule.ToyPathSequence.candidate_root_div_rho_lt
+Boltzmann.Molecule.ToyPathSequence.candidate_root_div_connectionCount_lt
+Boltzmann.Molecule.ToyPathSequence.two_layer_selection_constants_exist
+```
+
 ### ToyPathCore.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathCore.lean) | SHA256: `5fe3540c1d490866c5a1f025e412dc9b2499a5dba9a0f4fb85dea1f62bb0f804`
@@ -3249,6 +2450,14 @@ Boltzmann.Molecule.ToyPathCore.line_intersects
 Boltzmann.Molecule.ToyPathCore.lines_connected
 Boltzmann.Molecule.ToyPathCore.edge_incident
 Boltzmann.Molecule.ToyPathCore.edges_same_component
+```
+
+### ToyPathGoodScales.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathGoodScales.lean) | SHA256: `60eecefacaaf98fd97989dfca2cd9ed80ab9206f36226b3ce469c2eb2ca43d45`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_selected_fixedScales_with_size_and_gap
 ```
 
 ### ToyPathIsolated.lean
@@ -3446,6 +2655,36 @@ Boltzmann.Molecule.ToyPathLocal.lower_exactF
 Boltzmann.Molecule.ToyPathLocal.upper_exactF
 ```
 
+### ToyPathRootAlternatives.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathRootAlternatives.lean) | SHA256: `6639423d3a841bd8c0d82a76214f59b2445c2765c15a6506277ff9a88633ed48`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_root_prefix_alternative
+```
+
+### ToyPathRootAlternativesEndpoints.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathRootAlternativesEndpoints.lean) | SHA256: `94f77d1a6a01c496e09a7c108dee7db6774efe03bcac403c5598ca534caa2c3f`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidateFirstEmptyLine_label
+Boltzmann.Molecule.ToyPathSequence.candidateSecondEmptyLine_label
+Boltzmann.Molecule.ToyPathSequence.candidate_top_crossing_iff_label
+Boltzmann.Molecule.ToyPathSequence.candidateEmptyLines_common_bottom_atom
+Boltzmann.Molecule.ToyPathSequence.candidateEmptyLines_connected_prefix
+Boltzmann.Molecule.ToyPathSequence.candidate_bottom_root_prefix
+```
+
+### ToyPathRootCycle.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathRootCycle.lean) | SHA256: `b45dbc4ed332c78c08736558078864994ae25530687de5a93ba44da8b157bca2`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_main_root_cycle
+Boltzmann.Molecule.ToyPathSequence.candidate_label_one_line_cycle
+```
+
 ### ToyPathRootDescent.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathRootDescent.lean) | SHA256: `f0827fded65cf9ec4da0dcc23be2ca6247f5372491b5d8b7f1908798f5bec056`
@@ -3475,6 +2714,26 @@ Boltzmann.Molecule.ToyPathSequence.pregluing
 Boltzmann.Molecule.ToyPathSequence.pregluing_firstPiece
 Boltzmann.Molecule.ToyPathSequence.sequence_nonterminal_allroot
 Boltzmann.Molecule.ToyPathSequence.inheritedLabelKernel
+```
+
+### ToyPathSourceBoundary.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathSourceBoundary.lean) | SHA256: `7a8a440771ccbee317072fb7bbce9961db7aa1d18ab8aa39976c46cc84bdeb85`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_selected_fixedScales_literal_source_boundary
+```
+
+### ToyPathSourceClauses.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathSourceClauses.lean) | SHA256: `35879e234badfc1f341f7ac3a1f204e4434c8e22a996bfcd6edfd1f64ba32f92`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_linesOccurringAt_eq_univ
+Boltzmann.Molecule.ToyPathSequence.candidate_adjacent_crossing_eq_intersection
+Boltzmann.Molecule.ToyPathSequence.candidate_exact_cluster_recollision_zero
+Boltzmann.Molecule.ToyPathSequence.candidate_source_clauseB_clauseD
+Boltzmann.Molecule.ToyPathSequence.candidate_initial_root_bottom_link_degree
 ```
 
 ### ToyPlusElementary.lean
@@ -3775,6 +3034,37 @@ Boltzmann.Molecule.RawIncidence.toy_lemma1116_relative
 Boltzmann.Molecule.toy_rank_offset_distance
 Boltzmann.Molecule.toy_rank_offset_nonoverlap
 Boltzmann.Molecule.toy_rank_offset_contact_iff
+```
+
+### ToyScheduledGaussianInput.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyScheduledGaussianInput.lean) | SHA256: `f45d993bf490faa77fabb4e87da2ca4c3fd9b86d70a74028148f3c5fffe7eaef`
+
+```text
+Boltzmann.Molecule.toyScheduledGaussianDensity
+Boltzmann.Molecule.toyScheduledGaussianDensity_pos
+Boltzmann.Molecule.toyScheduledGaussianDensity_integrable
+Boltzmann.Molecule.MoleculeData.toy_scheduledGaussian_literalBranch_nonempty
+```
+
+### ToyScheduledGoodness.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyScheduledGoodness.lean) | SHA256: `50d09f3bc580237fbb1724bb56c4b1be150e011306f25a0677a3772565ec2e0b`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyScheduledGoodnessReader
+Boltzmann.Molecule.RawIncidence.toyScheduledGoodnessReader_time_domain
+Boltzmann.Molecule.RawIncidence.toyScheduledGoodnessReader_good
+Boltzmann.Molecule.RawIncidence.toyScheduledGoodnessReader_open_good
+```
+
+### ToyScheduledInput.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyScheduledInput.lean) | SHA256: `dcd2638a8cee79cdfd20daeeb6de9e79b27f3c929ca5cb27c9da025b1b4dc966`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_scheduledReader_realLiteralInput_eq_prod
+Boltzmann.Molecule.MoleculeData.toy_scheduledReader_literalBranch
 ```
 
 ### ToySelectedState.lean
