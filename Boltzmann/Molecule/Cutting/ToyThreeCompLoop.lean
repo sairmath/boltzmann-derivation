@@ -86,7 +86,8 @@ theorem toyThreeComp_cleanup_twos_exists (M : RawIncidence)
     ∃ steps fin, M.ToyThreeCompRun st steps fin ∧
       M.ToyUpRun st.up (steps.map fun entry => (entry.1.up, entry.2)) fin.up ∧
       M.ToyThreeCompCleanupInvariant S A fin ∧ fin.up.remaining ⊆ st.up.remaining ∧
-      ∀ n ∈ fin.up.remaining, M.degreeIn fin.up.remaining n ≠ 2 := by
+      (∀ n ∈ fin.up.remaining, M.degreeIn fin.up.remaining n ≠ 2) ∧
+      ∀ entry ∈ steps, entry.1.up.focus = ∅ := by
   classical
   generalize hmeasure : st.up.remaining.card = fuel
   induction fuel using Nat.strong_induction_on generalizing st with
@@ -114,17 +115,21 @@ theorem toyThreeComp_cleanup_twos_exists (M : RawIncidence)
           have hc := Finset.card_erase_lt_of_mem hn
           change (st.up.remaining.erase n).card < fuel
           omega
-        obtain ⟨steps, fin, hrun, huprun, hfin, hsub, hnoTwo⟩ := ih _ hlt next hinv' rfl
-        exact ⟨(st, {n}) :: steps, fin, ToyThreeCompRun.cons hs hrun,
-          ToyUpRun.cons hup huprun, hfin, hsub.trans (Finset.erase_subset n st.up.remaining), hnoTwo⟩
+        obtain ⟨steps, fin, hrun, huprun, hfin, hsub, hnoTwo, hfocusAll⟩ := ih _ hlt next hinv' rfl
+        refine ⟨(st, {n}) :: steps, fin, ToyThreeCompRun.cons hs hrun,
+          ToyUpRun.cons hup huprun, hfin, hsub.trans (Finset.erase_subset n st.up.remaining), hnoTwo, ?_⟩
+        intro entry he
+        rcases List.mem_cons.mp he with rfl | he
+        · exact hinv.focus
+        · exact hfocusAll entry he
       · exact ⟨[], st, ToyThreeCompRun.nil st, ToyUpRun.nil st.up, hinv,
-          Finset.Subset.refl _, fun n hn hd => htwo ⟨n, hn, hd⟩⟩
+          Finset.Subset.refl _, (fun n hn hd => htwo ⟨n, hn, hd⟩), by simp⟩
 
 /-- The source's exact-`B` assertion is realized by a legal sequence:
 select `A`, perform the restricted UP sweep, and finish degree-two cleanup.
 Every recorded nonempty cut is elementary, and the resulting carrier is
 exactly `S \ B`. Removal of one-mark components is the remaining part of (5). -/
-theorem toyThreeComp_cut_exact_closure (M : RawIncidence)
+theorem toyThreeComp_cut_exact_closure_phases (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
     (hC : M.IsCMolecule) (htop : M.AtomsHaveTwoTopPorts)
     (hbottom : M.AtomsHaveTwoBottomPorts) (h104 : M.NoTwoOvSegments)
@@ -137,8 +142,15 @@ theorem toyThreeComp_cut_exact_closure (M : RawIncidence)
     ∃ steps fin, M.ToyThreeCompRun (M.toyThreeCompInitial S) steps fin ∧
       fin.up.remaining = S \ M.toyThreeClosure S A ∧ fin.up.focus = ∅ ∧
       M.NoCTopFixedEndIn fin.up.remaining fin.up.remaining ∧
-      ∀ entry ∈ steps, entry.2.Nonempty →
-        M.PieceIsElementary entry.1.up.remaining entry.2 := by
+      (∀ entry ∈ steps, entry.2.Nonempty →
+        M.PieceIsElementary entry.1.up.remaining entry.2) ∧
+      fin.stage = .cleanup ∧
+      ∃ sweep mid cleanup,
+        steps = (M.toyThreeCompInitial S, ∅) :: sweep ++ (mid, ∅) :: cleanup ∧
+        M.ToyUpRun ⟨S, ∅, ∅⟩ (sweep.map fun e => (e.1.up, e.2)) mid.up ∧
+        M.ToyUpRun ⟨mid.up.remaining, ∅, ∅⟩ (cleanup.map fun e => (e.1.up, e.2)) fin.up ∧
+        mid.up.focus = ∅ ∧ (∀ entry ∈ sweep, entry.1.up.focus ⊆ A) ∧
+        ∀ entry ∈ cleanup, entry.1.up.focus = ∅ := by
   classical
   have hmarked : ∃ n ∈ A, M.degreeIn S n = 3 := by
     obtain ⟨n, hn⟩ := Finset.card_pos.mp (show 0 < (A ∩ M.toyDegreeThreeAtoms S).card by omega)
@@ -155,7 +167,7 @@ theorem toyThreeComp_cut_exact_closure (M : RawIncidence)
       simp [start] at hp
     · simpa only [start, Finset.empty_sdiff, Finset.sdiff_empty] using hnoTop
   have hinv : M.ToyThreeCompSweepInvariant S A start :=
-    ⟨rfl, rfl, Finset.Subset.refl _, by simp [start], huinv, hmono⟩
+    ⟨Or.inl rfl, rfl, Finset.Subset.refl _, by simp [start], huinv, hmono⟩
   obtain ⟨sweep, mid, hsweep, hupsweep, hmid, hregionEmpty, hfocusAll⟩ :=
     M.toyThreeComp_sweep_exists hpath hacyclic hC htop hbottom hAbottom.1
       hAconn hmarked hAbottom start hinv
@@ -177,7 +189,7 @@ theorem toyThreeComp_cut_exact_closure (M : RawIncidence)
     · simpa only [clean, hmidFocus, Finset.empty_sdiff, Finset.sdiff_empty] using hmid.mono.2
   have hcleanInv : M.ToyThreeCompCleanupInvariant S A clean :=
     ⟨rfl, rfl, hmid.remaining, hcomp, hcleanUp, hcleanMono⟩
-  obtain ⟨cleanup, fin, hcleanup, hupcleanup, hfin, hfinalSub, hnoTwo⟩ :=
+  obtain ⟨cleanup, fin, hcleanup, hupcleanup, hfin, hfinalSub, hnoTwo, hcleanupFocus⟩ :=
     M.toyThreeComp_cleanup_twos_exists hpath hacyclic hC htop hbottom h104 hAbottom.1
       hforest hA hAconn hdeg clean hcleanInv
   have hfinalA : ∀ n ∈ A, n ∉ fin.up.remaining := by
@@ -199,10 +211,10 @@ theorem toyThreeComp_cut_exact_closure (M : RawIncidence)
   have hselect : M.ToyThreeCompStep (M.toyThreeCompInitial S) ∅ start :=
     ToyThreeCompStep.select rfl rfl hAbottom hAconn htwo
   have hfinish : M.ToyThreeCompStep mid ∅ clean :=
-    ToyThreeCompStep.finishSweep (Or.inl hmid.stage) hmidFocus (hmid.region ▸ hregionEmpty)
+    ToyThreeCompStep.finishSweep hmid.stage hmidFocus (hmid.region ▸ hregionEmpty)
   refine ⟨(M.toyThreeCompInitial S, ∅) :: sweep ++ (mid, ∅) :: cleanup, fin,
     ToyThreeCompRun.cons hselect (hsweep.append (ToyThreeCompRun.cons hfinish hcleanup)),
-    hstate, hfin.focus, ?_, ?_⟩
+    hstate, hfin.focus, ?_, ?_, hfin.stage, ?_⟩
   · simpa only [hfin.focus, Finset.empty_sdiff, Finset.sdiff_empty] using hfin.mono.2
   · intro entry hentry hnonempty
     rcases List.mem_cons.mp hentry with rfl | hentry
@@ -218,5 +230,29 @@ theorem toyThreeComp_cut_exact_closure (M : RawIncidence)
             List.mem_map.mpr ⟨entry, hc, rfl⟩
           exact (hupcleanup.entry_spec M hpath hacyclic (M.isRegular_of_isCMolecule hC)
             htop hbottom h104 hcleanUp hcleanMono _ hm).2.2 hnonempty
+
+  · exact ⟨sweep, mid, cleanup, rfl, hupsweep, hupcleanup, hmidFocus, hfocusAll, hcleanupFocus⟩
+
+/-- Definition 11.17's selected-region sweep and degree-two cleanup realize
+the exact marked closure carrier and elementary cuts. -/
+theorem toyThreeComp_cut_exact_closure (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hC : M.IsCMolecule) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (h104 : M.NoTwoOvSegments)
+    (S A : Finset M.Atom) (hnoTop : M.NoCTopFixedEndIn S S)
+    (hAbottom : M.ToyNoBottomIn S A)
+    (hforest : (M.bondSimpleGraph S).IsAcyclic)
+    (hAconn : (M.bondSimpleGraph A).Preconnected)
+    (htwo : (A ∩ M.toyDegreeThreeAtoms S).card = 2)
+    (hdeg : ∀ n ∈ S, M.degreeIn S n = 3 ∨ M.degreeIn S n = 4) :
+    ∃ steps fin, M.ToyThreeCompRun (M.toyThreeCompInitial S) steps fin ∧
+      fin.up.remaining = S \ M.toyThreeClosure S A ∧ fin.up.focus = ∅ ∧
+      M.NoCTopFixedEndIn fin.up.remaining fin.up.remaining ∧
+      ∀ entry ∈ steps, entry.2.Nonempty →
+        M.PieceIsElementary entry.1.up.remaining entry.2 := by
+  obtain ⟨steps, fin, hrun, hrem, hfocus, htopFin, helem, _, _⟩ :=
+    M.toyThreeComp_cut_exact_closure_phases hpath hacyclic hC htop hbottom h104 S A
+      hnoTop hAbottom hforest hAconn htwo hdeg
+  exact ⟨steps, fin, hrun, hrem, hfocus, htopFin, helem⟩
 
 end Boltzmann.Molecule.RawIncidence
