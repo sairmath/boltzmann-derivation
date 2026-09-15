@@ -1,5 +1,43 @@
 # Statement review and freeze ledger
 
+## 2026-09-15: ordinary quotient and constructed finite-window contracts
+
+The continuation after `dbdbc91` freezes two distinct source contracts;
+its verification state is tracked in the
+[source and continuing handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+For arbitrary literal original trajectories and positive diameter,
+matching is derived from the binary jump laws, not imposed by global
+nonsimultaneity. Genuine reflection chains identify the actual full
+outgoing phase with the incoming phase in the existing ordinary quotient.
+The topology is the coinduced topology of that same canonical projection.
+Real-time orbit continuity retains all simultaneous label-disjoint contacts.
+The actual past-complete carrier is equivalent to its projection image,
+not to the entire quotient, and the transferred group uses this exact image.
+
+Finite-word recognition retains genuine original trajectories, positive
+diameter, contact-free cuts and unordered-pair uniqueness on the observed
+window. Construction is separate: actual geometric block/word membership
+produces literal local original laws on an open real interval around the
+entire closed horizon, with exact endpoint phases and true free endpoint
+germs. The word is explicitly nonempty; zero-duration free blocks retain
+their strict-separation domain. Neither global original existence nor a
+word-realization certificate is a premise of the aggregate construction.
+
+All clocks are physical real translations, with no time reversal hidden
+in gluing; an incoming join value and actual strict-right reflected limits
+are preserved. These finite-dimensional local kernels do not require
+`2 <= d`; that hypothesis remains on the Euclidean AE existence results.
+The restricted-volume support result includes the contact boundary and
+gives relative density from conullness only.
+
+Full Alexander topology is not frozen as complete. Initial-data continuity,
+ordinary-boundary and simultaneous-matching chart coverage, the quotient
+smooth atlas and residual global domain remain distinct obligations. A
+set equivalence is not an incoming-slice homeomorphism, continuous orbits
+are not a jointly continuous action, and a conull set is not automatically
+residual. No reflecting-wall, infinite-system or unequal-sphere theorem
+is added to the claim, and protected downstream work is untouched.
+
 ## 2026-09-15: actual Euclidean real-time measure theorem
 
 The [source record](ALEXANDER_BFK_FORMALIZATION.md) freezes the exact

@@ -1,5 +1,39 @@
 # Progress log
 
+## 2026-09-15: ordinary quotient orbits and constructed finite-window paths
+
+The continuation from `dbdbc91` derives matching directly from literal
+original hard-sphere laws and proves the unique incoming representative
+of the genuine ordinary collision quotient. Its topology is induced by
+the canonical projection. Actual incoming and full outgoing phases have
+the same projection; every original real-time trajectory is continuous
+there, including disjoint simultaneous collisions. The actual invariant
+carrier is equivalent to its quotient image, with the conjugated real-time
+group and continuous physical orbits. Initial-data continuity and an
+equivalence with the whole quotient are not asserted.
+
+Separately, geometric nonempty zero/one-collision words construct literal
+local original paths around the entire closed finite window, including
+zero-duration free blocks, with exact endpoints and two-sided free germs.
+Actual trajectory recognition retains free cuts and unordered-pair
+uniqueness. The local clock-translation and germ-gluing proofs do not
+assume global existence. A support theorem includes the actual nonoverlap
+boundary, without confusing relative density with residuality.
+
+All 18 sources passed actual-path trust-zero, warnings-as-errors,
+autoImplicit-false compilation. The 133 new explicit declarations are
+registered exactly once, including the named instance and explicit
+constructors; the task inventory has 126 modules and 854 declarations.
+Full-gate evidence and exact remaining ordinary-boundary, simultaneous-
+matching chart, residual-domain and smooth-atlas obligations are tracked
+in the [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+The unchanged full gate passed in 338.468 seconds: 10,171 build jobs,
+10,079 axiom-audited declarations and 12,232 blueprint declarations.
+All 18 individual Lake builds also passed; the retained strict evidence
+contains 20 actual-path checks, including the umbrella and complete audit.
+Complete source closure is not claimed; autonomous continuation remains
+active. Author and committer remain `sairmath <math@sair.foundation>`.
+
 ## 2026-09-15: actual all-real-time Euclidean Alexander/BFK measure theorem
 
 The continuation from `29e95aa` proves the actual all-real-time original
