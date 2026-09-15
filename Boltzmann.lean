@@ -1336,6 +1336,7 @@ import Boltzmann.Molecule.Cutting.ToyGoodnessModelIIAll
 import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
 import Boltzmann.Molecule.Cutting.ToyGoodnessRefinement
 import Boltzmann.Molecule.Cutting.ToyGoodnessRefinementCounts
+import Boltzmann.Molecule.Cutting.ToyGoodnessScaling
 import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
 import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
 import Boltzmann.Molecule.Cutting.ToyGreedy

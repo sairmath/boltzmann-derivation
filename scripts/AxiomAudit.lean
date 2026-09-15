@@ -12792,6 +12792,10 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.ToyMainRun.refinement_nested_good_count
 #print axioms Boltzmann.Molecule.RawIncidence.toy_equation1102_nested_good
 #print axioms Boltzmann.Molecule.RawIncidence.toy_equation1106_nested_good
+#print axioms Boltzmann.Molecule.toy_initialLinkFarFactor_scaling_incompatible
+#print axioms Boltzmann.Molecule.RawIncidence.toy_not_goodThirtyThreeB_of_scaling
+#print axioms Boltzmann.Molecule.RawIncidence.toy_not_goodThirtyThree_of_B_scaling
+#print axioms Boltzmann.Molecule.RawIncidence.toy_not_goodThirtyThree_of_B_scaling_two
 #print axioms Boltzmann.Molecule.RawIncidence.toy_highest_top_piece_end
 #print axioms Boltzmann.Molecule.RawIncidence.toy_piece_has_distinct_end_edges
 #print axioms Boltzmann.Molecule.RawIncidence.toy_fixed_piece_port_of_degree_three
