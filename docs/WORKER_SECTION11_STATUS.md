@@ -159,6 +159,38 @@ proves every original line has an atom and the actual empty-end set is empty
 under canonical H0 emptiness. An atom somewhere is distinct from the selected
 upper-atom premise below.
 
+### Remaining Model II run quantifier
+
+`toy_proposition1119` currently constructs a complete legal execution with
+the exact printed order, output shapes, counts and atom partition. The
+paper's assertion for arbitrary legal choices in DOWN and 3COMPUP is not
+claimed to follow just from this existential theorem. The generic
+`ToyThreeCompRun` already has atom accounting, while its universal
+phase-invariant, output-shape and potential-gain proofs remain to be
+attached to every complete legal run. The lower DOWN theorems already
+support arbitrary complete runs. This is an outstanding operational
+quantifier obligation, separate from physical realization and from
+Proposition 10.4.
+
+### Complete temporal components and empty lines
+
+The current toy upper-component bound uses the original atom-bearing
+component carrier. Complete temporal layer restrictions can also include
+induced empty-line components; the existing `LayerCut*` and
+`ExactLayerComponent` carriers retain those identities. A combined bound
+for that complete carrier remains to be supplied before claiming that
+version of the source component assertion. Empty components create neither
+cycles nor fixed ends, but they cannot simply be omitted from a claim
+about every temporal component.
+
+This distinction does not supply missing cross bonds. Definition 3.1(1b)
+requires a bond to join two actual atoms. The paper's end-merging prose
+near equation (5.88) and Proposition 7.2 does not specify how its phrase
+about merging into a bond applies to an empty end; no virtual-atom
+convention is introduced here. The two isolated through-root lines have
+upper induced empty restrictions, whose reattachment continues the
+original lower-atom ends and supplies no second atom endpoint.
+
 ### Proposition 11.24: the exact additional incidence premise
 
 The final API is
@@ -298,17 +330,91 @@ necessarily exclude the diagnostic.
 
 ## Verification and commit records
 
-Every continuation production file has passed a direct strict compile with
-`--trust=0 -DwarningAsError=true -DautoImplicit=false`. A fresh sequential
-strict manifest and complete `scripts/verify.sh` run follow this integration
-commit, after all production writers are frozen. Their exact commit and
-log hashes will be recorded by a status-only checkpoint commit.
+This is a verified continuation checkpoint. The unconditional source
+Proposition 11.24 remains open for the precise reason above; the local
+15-minute heartbeat remains active to continue the outstanding proof work.
 
-The preceding complete verification at `25dec8c85f7471e8d8654fda673e471557f580f9`
-covered 147 Toy modules and is preserved in the `resumed` artifact directory.
-Its full log SHA256 is
-`ed1e8551c815c2d463bae18d883278a5da285157e28974aa8cf3baf4c375c43d`.
-That historical result does not certify the new continuation modules.
+`bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
+`26887bb45cb3380c6b924b9cd7a1573cdaebb906`. Its successful log includes:
+
+- Build completed successfully (10357 jobs).
+- Umbrella import check passed (1701 modules).
+- Trust audit passed (1702 Lean files).
+- Import-layer check passed (1701 modules, 3452 internal edges).
+- Axiom audit passed (13291 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
+- English-documentation check passed (20 files).
+- Documentation-link check passed (20 files, 166 local links).
+- Blueprint declaration check passed (15444 declarations).
+
+All 155 production sources match successful executions of
+`lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
+The consolidated manifest rechecks the source and log hashes of all 147
+unchanged modules from the preceding checkpoint, then records a fresh
+strict compile of every new continuation module. No production source
+changed during its strict check. The full build ran after strict checks,
+with all workers frozen and no concurrent Lean object writes.
+
+The optional Examples target is absent, as reported by the existing script;
+the separate per-production-file strict checks cover every Toy module.
+The public audit admits only Classical.choice, Quot.sound and propext.
+No project axiom is introduced. This status-only commit preserves the
+production, umbrella and registry content that the full script verified;
+documentation, imports, source/log hashes, registry inventory, allowed
+scope and a clean working tree are checked after recording it.
+
+Current local artifacts are in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-001`.
+They contain the complete commit sequence, all 155 source hashes,
+all 1239 explicit public declarations, the strict manifest and
+verification logs. Earlier manifest-referenced logs remain in their
+original verification directories. Source review reports are snapshots;
+their stated historical limitations are superseded only by the specific
+new theorems recorded in this status.
+
+| Artifact | SHA256 |
+| --- | --- |
+| `full-verify.log` | `0c8e5937d3f7610f3924574b8e8d54248788df6845ad7e7f867d3371df49e40e` |
+| `production-strict-manifest.json` | `0fa7aa75d262a3c10a7ad462b71f3000c198c2949a00d668ec8c8789654401b5` |
+| `production-strict-run.log` | `2bc2c3c67a7f05aaf36178b743eaaa4ea7eeaa5a093475d599bc1b9a0c71efa7` |
+
+### Commit sequence through source integration
+
+The artifact `commits.txt` also records the later status-only checkpoint commit.
+
+| Commit | Change |
+| --- | --- |
+| `88782f1` | Add toy model incidence carriers, UP runs, and no-bottom selection |
+| `df77e6f` | Add connected-cut boundary proof and exact toy main operation order |
+| `4ddfcbd` | Construct layer selection, component counting maps, and two-connection runs |
+| `172dee4` | Prove toy UP sigma conservation and complete thirty-three criterion |
+| `1fe1c34` | Prove greedy restoration, localized three-component sweeps, and DOWN transport |
+| `4d249dd` | Derive exact forest potential changes, closure runs, and layer path bounds |
+| `312b495` | Complete Proposition 11.7 with actual runs, elementary outputs, and exact counting |
+| `d61c9e5` | Complete Model III with actual two-child counting and unique degree-four output |
+| `daa9cfc` | Prove equation 11.12 by conservation of actual original-atom cuts |
+| `3645e61` | Complete Model I plus with exact component error and finite actual runs |
+| `7488b39` | Prove retained-component potential bounds and relative two-mark selection |
+| `fe0d43a` | Derive layer root paths from exact source clauses and document remaining interfaces |
+| `33f9280` | Prove whole-component cleanup and exact forest loop potential estimates |
+| `c1926c9` | Construct free-piece DOWN and complete upper forest iteration for Model II |
+| `3b16844` | Complete Model II with ordered actual phases and exact original-atom partition |
+| `fa56a3a` | Verify actual layer counts and expose the precise paired-bond route obstruction |
+| `db0dda6` | Prove nested free-macro refinement semantics and exact output count transport |
+| `7ab6a38` | Register toy modules and public declarations with independent Section 11 status |
+| `8cb66ba` | Record full verification hashes and exact remaining Section 11 source interfaces |
+| `327ff11` | Derive toy upper layer selection from the canonical source rho |
+| `39c32da` | Attach literal support goodness to the actual toy output counters |
+| `f15749b` | Derive bottom crossing connectivity from the original layer clauses |
+| `9e8ff05` | Close source layer maxima and selected forest component bounds |
+| `768eef2` | Attach exact F carriers and actual nested good-output semantics |
+| `9ae1713` | Construct actual cycle and connection routes for the conditional source paired-bond bound |
+| `43b135b` | Verify exact finite F membership and quantified upper-incidence obstruction |
+| `25dec8c` | Register complete toy source bridges and document the exact remaining incidence premise |
+| `28a58b3` | Record final strict and full verification with precise Section 11 source limits |
+| `234de35` | Prove fixed-scale exact F diagnostics and original-reader goodness criterion |
+| `f8e84eb` | Construct strict chain times and pointwise missing upper-atom witnesses |
+| `78cd0be` | Combine actual selected-scale diagnostics and derive physical trajectory readers |
+| `26887bb` | Register Section 11 continuation and precise source support frontier |
 
 ## Source and explicit public declaration inventory
 
