@@ -37122,6 +37122,179 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 402: actual reduction existence without grazing or tie restrictions (2026-09-15)
+
+Based on verified C401 `a2ff6b8`, this milestone removes the explicit
+nongrazing and no-tie restrictions from ACTUAL associated-reduction
+EXISTENCE at almost every original bottom. The complete original events,
+time sets, carriers and unnormalized measures are retained.
+
+- C982 proves ordinary incoming pair-phase nullity of the CLOSED affine
+  grazing discriminant. An actual radius contact with zero radial inner
+  product at ANY real time lies in this locus. Genuine polar sections
+  make each nonstationary radial zero set subsingleton; actual phase
+  reordering and product sections include the entire zero-relative-velocity
+  diagonal and prove it null. There is no uncountable time-null union or
+  unproved measurability of the existential time event.
+- C983 proves the actual SAME-count growing prefix fiber is exactly Dirac
+  at the complete projected history of any state regular at every visited
+  atom. Earlier regularity alone suffices; no future regularity or restored
+  mass is assumed. C984 combines this exact coefficient with the derived
+  stopped live-volume domination: at almost every original bottom, EVERY
+  matching regular-prefix state avoids a supplied measurable live null set.
+  The AE quantifier precedes all states, not the reverse.
+- C985 lifts pair-nullity through the actual two-line/complement chart.
+  The full complementary volume, possibly infinite, remains; zero times
+  infinity is zero. The actual ordered incoming pair equals the stopped
+  live pair by the causal-history and actual owner-reading theorems.
+  No pair marginal is falsely identified with ordinary pair volume.
+- C986 proves pointwise from EVERY actual reduction that each original
+  atom is regular or a literal grazing O-event at its actual absolute
+  real time. Actual C-events are strictly incoming; positive diameter
+  converts an O-event's nonpositive coefficient and failure of strictness
+  into zero radial inner product. Actual phase/time clocks are unchanged.
+- C987 takes ONE finite conjunction of the prefix-avoidance AE statements,
+  then inducts on the genuine schedule to derive each earlier regular
+  prefix and exclude the grazing alternative. It controls all compatible
+  states simultaneously, including empty atom/line carriers, with no
+  domain, time injectivity, state measurability or physical oracle premise.
+- C988 similarly converts the actual WHOLE-D joint tie-nullity into zero
+  terminal-kernel fiber mass at almost every original bottom. The true
+  all-regular Dirac law then gives injective times for EVERY matching
+  regular whole-D state. The two finite enumeration implementations of
+  ordinary bottom Pi volume are explicitly equated without normalization.
+- C989 applies the uniform state theorem to actual absolute-clock reduction
+  coordinates. The SAME bottom exceptional set precedes ALL particle
+  counts, trajectories, horizons and actual reductions; epsilon remains
+  fixed. Every such reduction at a matching good bottom is regular, and
+  the proved physical-scalar equivalence gives actual O-event nongrazing.
+  Neither a reduction's existence nor particle-label alignment is assumed.
+- C990 compares the TWO EXISTING bottom events on an arbitrary time set
+  contained in the WHOLE real source domain. Actual reduction existence
+  implies regular extension by C989. Conversely C988 supplies the time
+  injectivity needed by the full general C/O constructor, whose complete
+  original phase/time round trip recovers the same bottom and time set.
+  The original normalized count and associated horizon are retained.
+  This AE set equality needs no time-set measurability. For measurable
+  time sets it gives only NULL measurability of the actual existence event,
+  and the actual independent residual-Dirac time mass is its indicator AE.
+- C991 upgrades the actual event comparison to an exact measure identity:
+  the time-restricted regular joint measure's literal bottom pushforward
+  is ordinary ALL-bottom volume restricted to actual reduction existence.
+  Arbitrary measurable nonnegative bottom weights, including infinite
+  values and integrals, obey the corresponding exact set-integral formula.
+  On the original FULL-star/all-real-time carrier, the unchanged time-event
+  mass is that same actual-existence bottom volume. Fullness is used only
+  for the latter original-carrier chart; AE set restriction does not require
+  a Borel existential projection or measurable choice of reductions.
+
+The former explicit O-nongrazing and no-tie restrictions are thus removed
+from this actual reduction-EXISTENCE comparison, not by an ambient-null
+pullback or a supplied regularity/injectivity hypothesis. Analytic prefix
+and grazing statements use positive dimension/diameter. Actual reverse
+construction retains source well-formedness, dimension at least two,
+positive lowest layer, labels and the original positive layer width.
+
+Actual reduction EXISTENCE is still NOT the molecule-prescribed trajectory
+indicator in (3.8). Constructed-versus-prescribed dynamics, Footnote 6's
+shortened/zero-layer and terminal-germ issues, history/governing oracles,
+arbitrary-reduction label and bottom-clock alignment, fixed-end parameters,
+and the literal plus-(3.13)/minus-(7.8) input bridge remain unresolved.
+No unrestricted physical Delta identity, Proposition 7.5, Proposition 7.2
+or Theorem 1 closure is claimed; no positive mass or inhabited support
+is inferred from an AE statement.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1, 3.7--3.8, 3.22
+and 7.3, Remarks 3.24 and 7.4, and Proposition 7.5 proof part 1 and
+the local contact calculation, printed pages 26--28, 32--33 and 64--67.
+The complete locked Definition 7.3/Remark 7.4/Proposition 7.5 context
+was reread. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All final scratch files passed strict trust-zero Lean, warnings as errors,
+autoImplicit false and DEFAULT resources. Independent complete-source,
+direct-API and exact repair-recovery QA passed. C982's squared absolute
+value simplification, C987's explicit dependent atom-index transport and
+C990's exact proposition-to-indicator congruence are proof-only repairs;
+no public statement is weakened. Production only normalizes scratch imports
+and removes one trailing blank line (+71 bytes in total).
+No trust device, resource increase or linter suppression is introduced.
+Root owns all production, compilation, registration, staging and local commits.
+
+The unrelated 41-line work-split edit stays unstaged and byte-identical.
+This staging snapshot observes the independent Section 11 worker at
+`1ce199add7750754d1ad82ae3e44de15eaeb684e` with a clean checkout;
+Claude remains `a2156fd7fe09b1cc2ffdc30193df6517016813db` with its
+existing four statuses. Neither worker is altered or merged here; their
+later independent progress is outside this checkpoint. No push or usage reset.
+
+Production freeze: 1,191 lines / 64,401 bytes; nineteen public theorems,
+no public definitions, one private discriminant definition and no private theorems.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/Molecule/Definition73IncomingGrazingNullity.lean` | 195 | 10796 | `384bf4ef355d9da74f0e086d4047b4f88ccc4985f6865ae2dec797cdeb82b6a3` |
+| `Boltzmann/Molecule/Definition73RegularPrefixDirac.lean` | 98 | 5146 | `8c5d8570c1bb26a1961f7acb3f27c17a959a1464f8603e6c658f1dc612d800d8` |
+| `Boltzmann/Molecule/Definition73RegularPrefixAvoidsLiveNullSet.lean` | 97 | 5098 | `560c6fd6c922db91f7f4238b2b698dc47037fb5ca5bff7619a39badc1feaa2e1` |
+| `Boltzmann/Molecule/Definition73IncomingPairNullSetAvoidance.lean` | 131 | 7076 | `7bc69ec4e5be58176fa7585f67fc74aa82bb5f8af8183edbd2ae61b20e7384db` |
+| `Boltzmann/Molecule/Definition73ActualReductionRegularOrGrazing.lean` | 84 | 4232 | `7fe22f104cec3a20baedc1ce53275162a081e4710912b27e79b9bf0056a4ec25` |
+| `Boltzmann/Molecule/Definition73AlmostEverywhereRegularContactState.lean` | 118 | 6297 | `4fc82f54ec6537c61609f8c2c59de8154e7d0a6292e13f1d8d4137fb6c7e1579` |
+| `Boltzmann/Molecule/Definition73BottomWholeDomainTimeInjectivity.lean` | 108 | 5683 | `0a1ed3e137dac8b8192f55b31e8d818b704ed25706a0dcf5e7af44d30b2cf14e` |
+| `Boltzmann/Molecule/Definition73AlmostEverywhereActualReductionRegularity.lean` | 87 | 4696 | `dc3f90f997287d4c48eb8846cd6e32fa936847296574e1d608d82795ab818f8d` |
+| `Boltzmann/Molecule/Definition73AlmostEverywhereReductionBottomEvent.lean` | 134 | 7424 | `09048fa148b0bd367b427e172ae19459cf4c0cf447352d539d5bf589454fe99a` |
+| `Boltzmann/Molecule/Definition73ReductionExistenceIntegral.lean` | 139 | 7953 | `1063886ed8cf2b5fdb3196376597b8d128015c404258783a350e602bf60ebef5` |
+
+Exact public names, each registered ONCE in both registries:
+
+- `Boltzmann.Molecule.definition73AffineContactDiscriminant_eq_zero_of_grazing`
+- `Boltzmann.Molecule.volume_definition73AffineContactDiscriminant_zero`
+- `Boltzmann.Molecule.volume_definition73IncomingGrazingDiscriminant_zero`
+- `Boltzmann.Molecule.volume_definition73IncomingGrazingPhasePair`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73GrowingHistoryPrefixKernel_eq_dirac_of_regularPrefix`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73GrowingLivePhaseReader_notMem_of_volume_null`
+- `Boltzmann.Molecule.volume_definition73TwoLinePhasePreimage_eq_zero_of_volume_null`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73IncomingPhasePair_notMem_of_regularPrefix_of_volume_null`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_regularContact_or_grazing`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_all_regularContactState_of_regular_or_grazing`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73BottomEndPhase_regular_wholeDomain_time_injective`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73BottomEndPhase_actualReduction_regularContact`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73BottomEndPhase_actualReduction_overlap_nongrazing`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssociatedReductionTimeBottomSet_ae_eq_regularTimeExtension`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.nullMeasurableSet_definition73AssociatedReductionTimeBottomSet`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.ae_definition73ResidualDirac_time_mass_eq_reduction_indicator`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73ScheduledRegularJointMeasure_restrict_map_bottom_eq_reductionExistence`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.setLIntegral_definition73ScheduledRegularJointMeasure_bottomWeight_reductionExistence`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73FullRegularAssociatedMeasure_apply_time_eq_reductionExistence`
+
+
+C402 preflight and independent saved-blob receipt:
+- Base commit: `a2ff6b896979e1f371259e410dabd95d080c9d43`.
+- Reviewed staged tree: `3d6cce4daefbdbba7bf9b3d69df3c8eaaa21ad5c`.
+- All ten production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and eleven empty logs.
+- The stable-stage full preflight passed all ten checks: 10,500 build jobs,
+  1,844 modules, 1,845 trust-audited Lean files, 3,805 internal import edges,
+  13,382 public axiom-audit declarations and 15,535 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c402.68nNAO/verify-preflight.log`;
+  656 lines / 58,265 bytes; SHA256
+  `f6ba7d7c332c19168882285bec5fbdbab689c25d9dbdc138a2e4e0698bab8716`.
+- Independent immutable saved-blob QA passed the exact seventeen-path
+  scope, ten source hashes, 1,191-line / 64,401-byte census, nineteen public
+  theorems, one private discriminant definition, duplicate-free exact
+  registration and byte-preserved document histories except the current
+  handoff frontier. Scratch-to-production normalization was verified.
+- Ordinary-bottom AE exclusion of grazing and ties precedes ALL matching
+  states and actual reductions. Actual reduction EXISTENCE agrees with
+  complete regular extension on unchanged source time sets; exact residual
+  and associated measure/integral identities follow, not prescribed flow.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both independent external workers remain untouched. No push or usage reset.
+- The identical receipt is added to all four milestone documents. Final
+  stable-stage verification and immutable receipt-delta QA precede commit.
+
 ## CYCLE 401: actual whole-domain tie nullity and almost-everywhere complete reductions (2026-09-15)
 
 Based on verified C400 `b369767`, this milestone proves WHOLE-D
