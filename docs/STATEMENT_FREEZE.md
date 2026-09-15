@@ -23221,6 +23221,111 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 371: actual C-site and serial-output statement freeze (2026-09-14)
+
+Base: verified C370 commit `a7d3593b0b5e7a549b421c76b56ea32c6638f911`.
+Locked source: arXiv:2408.07818v3, Definitions 3.7--3.8, the local clock in
+equation (3.10)/Remark 3.24, and the C/O vector constraints and physical
+phase interpretation in Definition 7.3, Remark 7.4 and (7.15). The complete
+relevant context was reread in this continuous run; printed pages 27--28
+and 66 were rendered and visually inspected. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All paths below are relative to `Boltzmann/Molecule/`.
+
+| Source | Lines | Bytes | Public | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `LocalAdmissibleCollisionContact.lean` | 154 | 7494 | 4 | `2eb088d1af119b2d9c30d39dfca95038b943004e9b4fb1e43460a96c6228cc01` |
+| `AssociatedReductionCollisionPair.lean` | 148 | 7091 | 3 | `48b27b7a911ebb6dfccfbc4f5db08d51b16db1e6bb841c8d5dc5d0a6263e2834` |
+| `AssociatedReductionCollisionContact.lean` | 144 | 7129 | 2 | `e1a49d8cce7d1e10fbfd1ce8ed7d5399ad30fc9e255645f5a8f2435ecab39281` |
+| `Definition73SerialClockOrigin.lean` | 74 | 3209 | 2 | `4b884e0a803f471a23a2f561413df63f600e8a0313c0519ed1d878edd39bf355` |
+| `AssociatedReductionSerialOutput.lean` | 100 | 4913 | 2 | `a159acb359f48602c9c005e65ec9cfde9680643ae0289b92d30f3e3e65f0f6d7` |
+
+`LocalAdmissibleCollisionContact` proves that only incoming left continuity
+is needed for strict C contact: a zero coefficient makes the actual
+outgoing velocity limit equal to the incoming value and contradicts the
+actual velocity jump. Local closed-window admissibility supplies that left
+continuity even at zero or the terminal horizon. Actual incoming/outgoing
+piece laws therefore need no global-admissibility assumption.
+
+`AssociatedReductionCollisionPair` derives distinct physical particles for
+the two actual C bottom pieces. Otherwise maximal-piece uniqueness and the
+reduction's segment equivalence would force their distinct molecular line
+owners equal. The actual two incidence collisions and their proved
+same-or-swapped pair law give the ordered collision witness and normal.
+The actual serial passages give both outgoing/incoming particle identities.
+
+`AssociatedReductionCollisionContact` consumes those derived identities,
+actual event bounds and all four incidence germs. From only the reduction,
+the literal branch presentation and original C-kind, it constructs the
+existing physical-affine contact bridge and proves the exact ordered
+top-phase pair equals the C serial output. No extra phase, particle, normal,
+strict-sign or global-admissibility premise remains in these consumers.
+
+`Definition73SerialClockOrigin` proves contact-normal invariance and exact
+C/O serial-output covariance under time+c and inverse phase transport by c.
+These totalized algebraic identities hold for all real epsilon, including
+zero, without asserting a physical contact on arbitrary input.
+`AssociatedReductionSerialOutput` combines the actual C theorem with
+O-segment phase invariance, then explicitly transports the original-kind
+output equation to the canonical absolute phases and actual absolute atom
+times. Original ordered ports and complete trajectory-piece carriers stay
+unchanged.
+
+Five modules contain 620 lines / 29,836 bytes and thirteen public theorems;
+there are no new public definitions. Four private helpers (one serial-port
+converter in C757, two helpers in C758 and one converter in C760) are
+excluded from the public ledgers. All five prototypes passed strict
+default-resource compilation and independent semantic/API review. C760
+needed explicit incoming-pair arguments when rewriting clock covariance;
+no statement or hypothesis changed. C759 is byte-identical on promotion;
+all other promotion differences are scratch imports only.
+
+Actual C-site consumers now discharge the previous phase, particle and
+global-admissibility interfaces directly from the given physical reduction.
+Existence or measurable selection of that reduction is not claimed.
+The O serial-output identity means unchanged represented phases, not
+strict overlap contact or exclusion of grazing. Only closed layer bands
+and actual parent ordering are known; no strict-domain or all-event
+tie exclusion follows. Clock covariance is pointwise, not a kernel
+pushforward or a resolution of the separate printed (7.8) input-sign issue.
+
+Global Delta/E_* assembly and (7.6) normalization, singular exceptional
+sets, genuine prescribed-dynamics uniqueness/head-deletion equivalence and
+the scheduled physical-indicator recursion remain open. No Proposition
+7.5, Proposition 7.2 or Theorem 1 is claimed closed. Next construct the
+ordered actual overlap pair and place the canonical all-edge phase/time
+state in the existing non-strict contact and original vector-constraint
+predicates. C761/C762 are separate ignored drafts, excluded from this freeze.
+
+Root retains production/compiler/registry/Git ownership. Preserve external
+cutting and Section-11 worktrees and the unrelated 41-line work-split
+insertion unstaged. Local checkpoints only; no push, reset or new automation.
+
+C371 verification receipt: all five production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all six strict logs are empty. The full staged preflight
+passed all ten gates: 10,269 build jobs; 1,613 modules; 1,614 trust-scanned
+Lean files; 3,300 internal edges; 12,634 axiom-audited names (only
+Classical.choice, Quot.sound and propext); 14,787 blueprint names;
+nineteen English documents; 380 link-checked files with eleven local links.
+The absent Examples target was explicitly skipped.
+
+Independent saved-blob QA passed the exact twelve-path tree, thirteen public
+registrations, five frozen source hashes and four private exclusions.
+C759 is byte-identical to the verified scratch; all other promotions only
+normalize imports. The explicit C760 covariance rewrite was reviewed in the
+saved source and changes no mathematical statement. The unrelated work-split
+insertion remains the sole unstaged tracked change.
+
+The preflight log has 651 lines / 57,740 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`8cc16bd90e5c3f49c6b53b90c1142eba272162346d721c2ab3a26015e06782ba`.
+After this receipt, repeat full gates and independent saved-blob QA on the
+stable final staged index before the local checkpoint. C761/C762 actual
+O-contact/geometry and C763 local regular-kernel support remain ignored
+drafts, outside this freeze and production verification claim.
+
 ## CYCLE 370: actual trajectory-phase statement freeze (2026-09-14)
 
 Base: verified C369 commit `f79e7f3b8509961a1448a7e2e0a057a087c3437d`.
