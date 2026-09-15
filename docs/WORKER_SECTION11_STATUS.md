@@ -34,19 +34,19 @@ Broad reviews of unrelated upstream constructors have stopped. Independent
 work instead examined the exact input-splitting quantifiers, whether good
 pieces inspect isolated atoms, and collision feasibility of the chain.
 
-This direct continuation adds isolation, open-cell support splitting, a
-quantitative scaling exclusion, and two further production modules linking
-actual outgoing velocity pairs to literal all-33 goodness. The inventory is
-now 194 production modules and 1,393 explicit public declarations. All
-production sources have successful strict compilation records. Original
+The current direct continuation constructs actual arbitrary-size single-layer
+alternating path carriers, reuses an existing isolated atom as a free piece,
+and proves native disjoint-union and equation-(5.88) label transport. The
+inventory now has 208 production modules and 1,556 explicit public names.
+Every production source has a successful strict compilation record. Original
 upper-atom incidence and the no-loss Proposition 11.24 remain open.
 
-Independent exact algebra now supplies two promising families: a varying-time
-six-contact family with uniformly positive diverging collision impulses,
-and an arbitrarily large even-particle two-layer path collision word. These
-are ordinary mathematical diagnostics, not additional Lean declarations or
-certificates for the complete source assumptions. The next direct work is
-the actual finite path carrier and its original structural interfaces.
+The actual one-layer path and isolated pieces now have original
+Definition-5.7 ExactF membership under explicit positive-layer and literal
+particle-cap hypotheses. The next work constructs their native two-piece
+sequence and applies the existing equation-(5.88) candidate. The polygon
+collision trajectory remains an independently reviewed mathematical route;
+its complete Lean physical realization is not yet established.
 
 ## Source coverage
 
@@ -831,55 +831,88 @@ source audit found no applicable connectedness premise before Definition
 11.23. Later Section 12 component deletion does not alter the originally
 selected layer choices in the literal Section 11 statement.
 
+### Actual path carriers and native assembly interfaces: compiled
+
+Fourteen new production modules establish the following source-level facts.
+They extend the locked foundations without modifying any upstream file.
+
+- `ToyPathCoreIncidence` and `ToyPathCore` construct a literal single-layer
+  path with `2*m+2` physical particle lines and `2*m+1` C-atoms. Consecutive
+  atoms collide on neighboring ranks in two alternating matchings. Explicit
+  original port and edge maps establish full incidence, orientation, both
+  arities, complete line walks, and parent acyclicity.
+- `ToyPathForest` proves the actual bond multigraph is a forest through an
+  explicit index-based path isomorphism and native edge identities. Every
+  original edge belongs to the same original complete component.
+- `ToyPathLayer` uses existing single-layer bounds and native rerooting.
+  Original labels are precisely `Icc 1 (2*m+2)`; actual root labels after
+  rerooting are the intersection with the supplied root set.
+- `ToyPathRootDescent` proves that the all-root core descends into the empty
+  label set, using an actual distinct connected root for every line. It
+  also proves descent into the complete original label set.
+- `ToyPathIsolated` reuses the original free piece consisting of atom 4 in
+  the already defined size-two chain. Its actual original lines are 3 and
+  4, with one atom, four edges, two lines, and no bonds.
+- `ToyPathIsolatedLayer` equips that same incidence with existing positive
+  single-layer data and explicit labels `offset+1` and `offset+2`.
+- `ToyPathDisjointSegments` transports actual C-segment atom sets through
+  native atom injections and proves union `NoTwoOvSegments` from the two
+  explicit source premises. This does not prove generic Proposition 10.4.
+- `ToyPathDisjointForest` proves the original native union bond multigraph
+  is a forest when the left multigraph is a forest and the right has no
+  actual bonds. The edge equivalence is constructed from native injections
+  and their endpoint transport, with right-hand isolated atoms retained.
+- `ToyPathDisjointRoots` transports original complete-component root
+  coverage through the existing union component equivalence, including
+  components that consist of an empty particle line.
+- `ToyPathLabelKernel` proves the exact original equation-(5.88) inherited
+  label kernel when every nonterminal source line is a root. Greatest
+  actual occurrence gives a terminal representative; native terminal
+  injectivity and this surjectivity construct the equivalence. Terminal
+  nonroot lines are permitted.
+- `ToyPathExactF` derives original one-layer ExactF membership from actual
+  C-incidence, the bond forest, original component root coverage, and
+  literal scalar caps. Every individual cluster has recollision number
+  zero via its original carrier embedding. No per-cluster fact is inferred
+  from a sum identity.
+- `ToyPathCoreExactF` discharges the core's forest and component hypotheses
+  for any nonempty root subset of its actual labels, with `1 <= k` and
+  `2*m+2 <= Lambda` retained.
+- `ToyPathIsolatedExactF` discharges the isolated component hypotheses;
+  only `1 <= k` and `1 < Lambda` remain for this concrete two-line piece.
+
+These are one-layer source pieces and assembly theorems. A complete actual
+alternating-path two-layer sequence, its global `NoTwoOvSegments` proof,
+the concrete physical reader, and literal nonzero Q-support realization
+are subsequent obligations. The original Proposition 11.24 is not claimed
+as either proved or physically disproved by this checkpoint.
+
 ## Verification and commit records
 
-This is a verified direct continuation checkpoint. The original no-loss
-Proposition 11.24 remains open. The requested fifteen-minute heartbeat
-remains active and direct mathematical work continues locally.
+The 208 production sources have strict trust-zero, warnings-as-errors,
+autoImplicit-false records. Checkpoint 026 consolidates the 194 unchanged
+source/log records with the fourteen new strict executions. Independent
+reviews cover original path incidence, native label and segment maps,
+original multigraph forest transport, and concrete ExactF root coverage.
+All source and object writers are frozen for the complete verification.
 
-`bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
-`eb2641a23594adb3e56e13cc39e9408b6cd1c696`. The successful log includes:
-
-- Build completed successfully (10396 jobs).
-- Umbrella import check passed (1740 modules).
-- Trust audit passed (1741 Lean files).
-- Import-layer check passed (1740 modules, 3529 internal edges).
-- Axiom audit passed (13445 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
-- English-documentation check passed (20 files).
-- Documentation-link check passed (20 files, 205 local links).
-- Blueprint declaration check passed (15598 declarations).
-
-All 194 production sources match successful executions of
-`lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
-The new consolidated manifest rechecks 192 unchanged source/log records
-and archives the two new strict executions with empty warning/error output.
-All production source and object writers were frozen during the full build.
-The umbrella and both public declaration registries include all 1,393 names.
-
-The optional Examples target is absent, as reported by the existing script.
-The per-production strict records cover every Toy module. The public axiom
-audit permits only Classical.choice, Quot.sound and propext. This later
-status-only commit preserves the fully verified production and integration
-content; documentation, source/log hashes, inventory, scope and cleanliness
-are checked again after recording this status.
+The previous complete ten-stage verification passed at
+`eb2641a23594adb3e56e13cc39e9408b6cd1c696`, with log SHA256
+`468c800ceca620aba620935246087a05f6855999e4068dcb90114651e5475dea`.
+The new source integration is ready for `bash scripts/verify.sh`; its result
+and exact log hash will be recorded in the subsequent status-only commit.
+Original Proposition 11.24 and generic Proposition 10.4 remain unclosed.
+The fifteen-minute heartbeat remains active and all work remains local.
 
 Current artifacts are in
-`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-025`.
-They include the complete commit sequence, all 194 source hashes and 1,393
-explicit public names, strict compilation records, independent reviews,
-and new analytic reports. Earlier referenced logs remain in their original
-immutable verification directories. Ordinary mathematical diagnostics are
-never counted as production Lean declarations.
-
-| Artifact | SHA256 |
-| --- | --- |
-| `full-verify.log` | `468c800ceca620aba620935246087a05f6855999e4068dcb90114651e5475dea` |
-| `production-strict-manifest.json` | `5d0302a557009da5edc0adb8544156bc721b73deb3ce047c7c7a775174b79678` |
-| `production-strict-run.log` | `4ae24796b6a959ad56cc5db281d3e2173fc4495a78fae436d4fa55a288f2dcd4` |
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-026`.
+The final inventory, commit sequence, strict manifest, complete verification
+log, and independent reviews are archived there. Earlier checkpoints remain
+immutable. No ordinary mathematical report counts as a Lean declaration.
 
 ### Commit sequence through source integration
 
-The artifact `commits.txt` also includes the later status-only commit.
+The artifact `commits.txt` also records subsequent integration/status commits.
 
 | Commit | Change |
 | --- | --- |
@@ -961,10 +994,14 @@ The artifact `commits.txt` also includes the later status-only commit.
 | `a1b711d` | Prove toy goodness from actual outgoing velocity pairs |
 | `ebf60a1` | Derive outgoing goodness gaps from actual collision coefficients |
 | `eb2641a` | Register collision-based toy goodness and exact construction scope |
+| `8668263` | Record verified collision goodness and the next literal carrier bridge |
+| `e160ee8` | Construct actual alternating path carriers and their root descent |
+| `5637ef2` | Reuse isolated components and prove native union and label transport |
+| `0f97969` | Derive concrete single-layer path and isolated ExactF membership |
 
 ## Source and explicit public declaration inventory
 
-The 194 production modules below declare 1393 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 208 production modules below declare 1556 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyBasic.lean
 
@@ -2706,6 +2743,267 @@ Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.append
 Boltzmann.Molecule.RawIncidence.toyTwoConn_exists_lowerRun
 Boltzmann.Molecule.RawIncidence.ToyUpRun.to_twoConnUpper
 Boltzmann.Molecule.RawIncidence.toyTwoConn_exists_complete_run
+```
+
+### ToyPathCore.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCore.lean) | SHA256: `5fe3540c1d490866c5a1f025e412dc9b2499a5dba9a0f4fb85dea1f62bb0f804`
+
+```text
+Boltzmann.Molecule.ToyPathCore.lineOfEdge_index
+Boltzmann.Molecule.ToyPathCore.port_line
+Boltzmann.Molecule.ToyPathCore.atom_on_left
+Boltzmann.Molecule.ToyPathCore.atom_on_right
+Boltzmann.Molecule.ToyPathCore.lower_top_at
+Boltzmann.Molecule.ToyPathCore.upper_bottom_at
+Boltzmann.Molecule.ToyPathCore.lower_bottom_at
+Boltzmann.Molecule.ToyPathCore.upper_top_at
+Boltzmann.Molecule.ToyPathCore.boundary_at
+Boltzmann.Molecule.ToyPathCore.lower_serial
+Boltzmann.Molecule.ToyPathCore.upper_serial
+Boltzmann.Molecule.ToyPathCore.interior_parentVia
+Boltzmann.Molecule.ToyPathCore.left_serial
+Boltzmann.Molecule.ToyPathCore.right_serial
+Boltzmann.Molecule.ToyPathCore.leftWalk
+Boltzmann.Molecule.ToyPathCore.rightWalk
+Boltzmann.Molecule.ToyPathCore.interiorWalk
+Boltzmann.Molecule.ToyPathCore.interiorWalk_edges
+Boltzmann.Molecule.ToyPathCore.interiorWalk_atoms
+Boltzmann.Molecule.ToyPathCore.lower_ne_upper
+Boltzmann.Molecule.ToyPathCore.leftWalk_coverage
+Boltzmann.Molecule.ToyPathCore.rightWalk_coverage
+Boltzmann.Molecule.ToyPathCore.interiorWalk_coverage
+Boltzmann.Molecule.ToyPathCore.linePathWellFormed
+Boltzmann.Molecule.ToyPathCore.bond_endpoints
+Boltzmann.Molecule.ToyPathCore.parent_stages
+Boltzmann.Molecule.ToyPathCore.parentAcyclic
+```
+
+### ToyPathCoreExactF.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCoreExactF.lean) | SHA256: `6a23e102415d309fb9f86c91ce9ec76b39cf70faed20f8d9f1cdd026b3506052`
+
+```text
+Boltzmann.Molecule.ToyPathCore.reroot_component_of_line_eq
+Boltzmann.Molecule.ToyPathCore.reroot_components_contain_root
+Boltzmann.Molecule.ToyPathCore.reroot_exactF
+```
+
+### ToyPathCoreIncidence.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCoreIncidence.lean) | SHA256: `cbc43fbb73256800b32aafbc68791c1e47dbe55f9e5ae113cdd444399958a2f2`
+
+```text
+Boltzmann.Molecule.ToyPathCore.raw
+Boltzmann.Molecule.ToyPathCore.atom
+Boltzmann.Molecule.ToyPathCore.line
+Boltzmann.Molecule.ToyPathCore.port
+Boltzmann.Molecule.ToyPathCore.boundaryEdge
+Boltzmann.Molecule.ToyPathCore.interiorEdge
+Boltzmann.Molecule.ToyPathCore.lowerAtom
+Boltzmann.Molecule.ToyPathCore.upperAtom
+Boltzmann.Molecule.ToyPathCore.port_atom
+Boltzmann.Molecule.ToyPathCore.port_side
+Boltzmann.Molecule.ToyPathCore.port_edge_index
+Boltzmann.Molecule.ToyPathCore.boundaryEdge_free
+Boltzmann.Molecule.ToyPathCore.interiorEdge_form
+Boltzmann.Molecule.ToyPathCore.interiorEdge_line
+Boltzmann.Molecule.ToyPathCore.boundaryEdge_line
+Boltzmann.Molecule.ToyPathCore.full
+Boltzmann.Molecule.ToyPathCore.cmolecule
+Boltzmann.Molecule.ToyPathCore.bond_iff
+Boltzmann.Molecule.ToyPathCore.edge_cases
+Boltzmann.Molecule.ToyPathCore.bond_cases
+Boltzmann.Molecule.ToyPathCore.top_fiber
+Boltzmann.Molecule.ToyPathCore.bottom_fiber
+Boltzmann.Molecule.ToyPathCore.twoTop
+Boltzmann.Molecule.ToyPathCore.twoBottom
+Boltzmann.Molecule.ToyPathCore.interior_top_fiber
+Boltzmann.Molecule.ToyPathCore.interior_bottom_fiber
+Boltzmann.Molecule.ToyPathCore.boundary_fiber
+Boltzmann.Molecule.ToyPathCore.interior_lower_end_fiber
+Boltzmann.Molecule.ToyPathCore.interior_upper_end_fiber
+Boltzmann.Molecule.ToyPathCore.orientation
+Boltzmann.Molecule.ToyPathCore.oneArity
+Boltzmann.Molecule.ToyPathCore.emptyArity
+```
+
+### ToyPathDisjointForest.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathDisjointForest.lean) | SHA256: `aef5931a92196d9f9fd7f71a59e78e46d8ce59897cb9e56482ab380e9114d4b3`
+
+```text
+Boltzmann.Molecule.RawIncidence.toy_disjointUnion_bond_forest_of_no_right_bonds
+```
+
+### ToyPathDisjointRoots.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathDisjointRoots.lean) | SHA256: `1d004becca857f5a8f3e9e70e0de2d88bbe18d2b7418467ff57bb5023cf2bde0`
+
+```text
+Boltzmann.HardSphere.toy_disjointUnion_isRootLine_inl_iff
+Boltzmann.HardSphere.toy_disjointUnion_isRootLine_inr_iff
+Boltzmann.HardSphere.toy_disjointUnion_exactComponentOfLine_inl
+Boltzmann.HardSphere.toy_disjointUnion_exactComponentOfLine_inr
+Boltzmann.HardSphere.toy_disjointUnion_exactComponentsContainRoots
+```
+
+### ToyPathDisjointSegments.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathDisjointSegments.lean) | SHA256: `d10c95a93a45320fb293d28e0676cacd17c37dc1e08344fc1c2dc03e1fa4a74f`
+
+```text
+Boltzmann.Molecule.RawIncidence.toy_disjointUnion_segmentAtoms_inl
+Boltzmann.Molecule.RawIncidence.toy_disjointUnion_segmentAtoms_inr
+Boltzmann.Molecule.RawIncidence.toy_disjointUnion_noTwoOvSegments
+```
+
+### ToyPathExactF.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathExactF.lean) | SHA256: `2feccdec4001ff856058865401bc1c6d4d70bd6eec54b0bcdeab14ed72ee9118`
+
+```text
+Boltzmann.HardSphere.toy_definition57_auxiliary_forest_of_isCMolecule
+Boltzmann.HardSphere.toy_definition57_recollision_zero_of_singleLayer_forest
+Boltzmann.HardSphere.toy_definition57_exactF_of_singleLayer_forest
+```
+
+### ToyPathForest.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathForest.lean) | SHA256: `6655b78a97224ba099fbfba17cf7e6d08a922712d84858d55904695aea80354b`
+
+```text
+Boltzmann.Molecule.ToyPathCore.bondAdjacent_iff_consecutive
+Boltzmann.Molecule.ToyPathCore.bondPathIso
+Boltzmann.Molecule.ToyPathCore.bond_tree
+Boltzmann.Molecule.ToyPathCore.bond_forest
+Boltzmann.Molecule.ToyPathCore.line_intersects
+Boltzmann.Molecule.ToyPathCore.lines_connected
+Boltzmann.Molecule.ToyPathCore.edge_incident
+Boltzmann.Molecule.ToyPathCore.edges_same_component
+```
+
+### ToyPathIsolated.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathIsolated.lean) | SHA256: `0cae293a2a4233c80b0e9aa3c206732156b0488399337cd83d66d3448a1378c4`
+
+```text
+Boltzmann.Molecule.ToyPathIsolated.atoms
+Boltzmann.Molecule.ToyPathIsolated.piece
+Boltzmann.Molecule.ToyPathIsolated.source_ports
+Boltzmann.Molecule.ToyPathIsolated.source_edges
+Boltzmann.Molecule.ToyPathIsolated.source_lines
+Boltzmann.Molecule.ToyPathIsolated.atom_source
+Boltzmann.Molecule.ToyPathIsolated.edge_source
+Boltzmann.Molecule.ToyPathIsolated.line_source
+Boltzmann.Molecule.ToyPathIsolated.carrier_counts
+Boltzmann.Molecule.ToyPathIsolated.source_noBottom
+Boltzmann.Molecule.ToyPathIsolated.isFull
+Boltzmann.Molecule.ToyPathIsolated.isCMolecule
+Boltzmann.Molecule.ToyPathIsolated.linePath
+Boltzmann.Molecule.ToyPathIsolated.twoTopPorts
+Boltzmann.Molecule.ToyPathIsolated.twoBottomPorts
+Boltzmann.Molecule.ToyPathIsolated.acyclic
+Boltzmann.Molecule.ToyPathIsolated.noTwoOvSegments
+Boltzmann.Molecule.ToyPathIsolated.edge_form
+Boltzmann.Molecule.ToyPathIsolated.no_bond
+Boltzmann.Molecule.ToyPathIsolated.layers
+Boltzmann.Molecule.ToyPathIsolated.atom_layer
+Boltzmann.Molecule.ToyPathIsolated.start_layer
+Boltzmann.Molecule.ToyPathIsolated.finish_layer
+Boltzmann.Molecule.ToyPathIsolated.layerWellFormed
+Boltzmann.Molecule.ToyPathIsolated.all_roots
+Boltzmann.Molecule.ToyPathIsolated.data
+Boltzmann.Molecule.ToyPathIsolated.wellFormed
+```
+
+### ToyPathIsolatedExactF.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathIsolatedExactF.lean) | SHA256: `4189720328516d67b0e7dfeefda8ac194a6640da9478daa33c28891b138aa115`
+
+```text
+Boltzmann.Molecule.ToyPathIsolated.bond_forest
+Boltzmann.Molecule.ToyPathIsolated.singleLayer_component_contains_root
+Boltzmann.Molecule.ToyPathIsolated.singleLayer_exactF
+```
+
+### ToyPathIsolatedLayer.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathIsolatedLayer.lean) | SHA256: `510a6fcf0ea6a6632bdbcab66aa63332f6276bbf3c9106da337b952cdda6287c`
+
+```text
+Boltzmann.Molecule.ToyPathIsolated.singleLayerLayers
+Boltzmann.Molecule.ToyPathIsolated.singleLayerLayers_wellFormed
+Boltzmann.Molecule.ToyPathIsolated.singleLayerLayers_all_roots
+Boltzmann.Molecule.ToyPathIsolated.singleLayerData
+Boltzmann.Molecule.ToyPathIsolated.singleLayerData_wellFormed
+Boltzmann.Molecule.ToyPathIsolated.singleLayerLabels
+Boltzmann.Molecule.ToyPathIsolated.singleLayerLabels_apply
+Boltzmann.Molecule.ToyPathIsolated.singleLayerLabels_labelSet
+Boltzmann.Molecule.ToyPathIsolated.singleLayerLabels_rootLabelSet
+Boltzmann.Molecule.ToyPathIsolated.singleLayerMolecule
+Boltzmann.Molecule.ToyPathIsolated.oneLayer
+```
+
+### ToyPathLabelKernel.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathLabelKernel.lean) | SHA256: `de53df176e23464829a688706887072a672327126a84e5d83a5505102c57e5d4`
+
+```text
+Boltzmann.HardSphere.toy_equation588PushoutLine_exists_terminal_of_nonterminal_roots
+Boltzmann.HardSphere.toy_equation588TerminalLineEquiv_of_nonterminal_roots
+Boltzmann.HardSphere.toy_equation588InheritedLabelKernelExact_of_nonterminal_roots
+```
+
+### ToyPathLayer.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathLayer.lean) | SHA256: `1dfb30e47e1aa020868d3db6b572d7fff0ab374268ce191e6a2785fb0e252aa9`
+
+```text
+Boltzmann.Molecule.ToyPathCore.layers
+Boltzmann.Molecule.ToyPathCore.layers_bounds
+Boltzmann.Molecule.ToyPathCore.atom_layer
+Boltzmann.Molecule.ToyPathCore.start_layer
+Boltzmann.Molecule.ToyPathCore.allroot
+Boltzmann.Molecule.ToyPathCore.layerWellFormed
+Boltzmann.Molecule.ToyPathCore.data
+Boltzmann.Molecule.ToyPathCore.data_incidence
+Boltzmann.Molecule.ToyPathCore.wellFormed
+Boltzmann.Molecule.ToyPathCore.labeled
+Boltzmann.Molecule.ToyPathCore.label_apply
+Boltzmann.Molecule.ToyPathCore.singleLayer
+Boltzmann.Molecule.ToyPathCore.labelSet
+Boltzmann.Molecule.ToyPathCore.rootLabelSet
+Boltzmann.Molecule.ToyPathCore.no_initial_link
+Boltzmann.Molecule.ToyPathCore.initialLinkLabelSet_empty
+Boltzmann.Molecule.ToyPathCore.reroot
+Boltzmann.Molecule.ToyPathCore.reroot_incidence
+Boltzmann.Molecule.ToyPathCore.reroot_bounds
+Boltzmann.Molecule.ToyPathCore.reroot_label_apply
+Boltzmann.Molecule.ToyPathCore.reroot_singleLayer
+Boltzmann.Molecule.ToyPathCore.reroot_labelSet
+Boltzmann.Molecule.ToyPathCore.reroot_rootLabelSet_inter
+Boltzmann.Molecule.ToyPathCore.reroot_rootLabelSet
+Boltzmann.Molecule.ToyPathCore.reroot_isRootLine_iff
+Boltzmann.Molecule.ToyPathCore.reroot_allroot_labels
+Boltzmann.Molecule.ToyPathCore.reroot_singleton_labels
+Boltzmann.Molecule.ToyPathCore.reroot_singleton_isRootLine_iff
+Boltzmann.Molecule.ToyPathCore.reroot_atom_layer
+Boltzmann.Molecule.ToyPathCore.reroot_start_layer
+Boltzmann.Molecule.ToyPathCore.reroot_zero_links
+Boltzmann.Molecule.ToyPathCore.reroot_no_initial_link
+Boltzmann.Molecule.ToyPathCore.reroot_initialLinkLabelSet_empty
+Boltzmann.Molecule.ToyPathCore.reroot_atom_on_left
+Boltzmann.Molecule.ToyPathCore.reroot_atom_on_right
+```
+
+### ToyPathRootDescent.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathRootDescent.lean) | SHA256: `f0827fded65cf9ec4da0dcc23be2ca6247f5372491b5d8b7f1908798f5bec056`
+
+```text
+Boltzmann.Molecule.ToyPathCore.reroot_allroot_descends_empty
+Boltzmann.Molecule.ToyPathCore.reroot_descends_all_labels
 ```
 
 ### ToyPlusElementary.lean
