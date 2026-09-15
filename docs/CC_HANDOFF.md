@@ -7,31 +7,32 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C393 milestone, based on verified C392 `1fcbb29`, constructs the
-actual descendant-closed RAW atom prefix on ALL original particle lines,
-including one synthetic empty edge per nonintersecting line. Retained
-atoms, edges and ports have explicit finite naming equivalences; original
-incidences, side-specific arities, parent reflection and acyclicity are
-proved. Genuine transported original prefixes have both complete target
-ownership fibers. Their actual nonempty boundary ends, unique ends and
-EVERY LinePathWellFormed field are derived, not assumed.
-The original prefix path equals the closed original history followed by
-exact free transport of the terminal incoming phase under strict-past
-and weak-future event bounds. This is not yet a target-assembly identity.
-Next transport the actual branch presentations and regular edge/time
-state, then construct the prefix assembly/reduction. Target layer bounds,
-lifespans and initial-link endpoints remain unassigned here; the source's
-zero-layer band and Footnote 6 cannot be replaced by clamping or a
-compatible-view assumption. No history-reduction oracle is identified.
-C392's general event retains explicit PHYSICAL nongrazing and no-tie
-restrictions and remains reduction EXISTENCE, not the prescribed-flow
-indicator. Grazing and same-component singular tie-nullity, arbitrary-
-reduction labels, fixed-end operators and the printed-minus/proof-plus
-weight discrepancy remain separate obligations.
+The C394 milestone, based on verified C393 `239861b`, closes the
+ACTUAL all-line prefix trajectory's equality with the existing closed
+history plus incoming terminal free continuation. Actual branch ports,
+regular state, full traversal choice independence and both nonempty
+and synthetic-empty line readers are proved, not assumed alignment.
+The actual completedBefore set of the constructed GENERAL C/O reduction
+has exact inverse-clock strict-past selection and descendant closure;
+both facts instantiate the complete whole-trajectory identity. All
+original lines and particle labels, terminal zero, incoming endpoint
+values and unrestricted nonnegative query times remain literal.
+The actual target also satisfies global admissibility and the original
+pointwise free-flight law from selected regularity, Parent order and
+explicit time injectivity. This is not a governing dynamics certificate.
+Next complete conservative ORIGINAL-BOUNDS layer/lifespan and initial-link
+data, keeping this separate from the source's shortened Footnote 6 prefix.
+Target full MoleculeData and prefix associated reduction are not yet
+constructed. The zero-layer convention and literal layer-preserving
+gate realization cannot be repaired by clamping, merging a layer or
+assuming a compatible view. No history-reduction oracle is identified.
+C392's PHYSICAL nongrazing/no-tie reduction-existence event is not the
+prescribed-flow indicator. Grazing and same-component singular tie-nullity,
+arbitrary-reduction labels, fixed-end operators and the printed-minus/
+proof-plus input-weight discrepancy remain independent obligations.
 No Proposition 7.5, Proposition 7.2 or Theorem 1 closure is claimed.
-Exact freezes and verification evidence are in the C393 section below.
+Exact freezes and verification evidence are in the C394 section below.
 Preserve external workers and the unrelated work-split edit. No push.
-
 ## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
@@ -14499,6 +14500,145 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 394: actual prefix-history identity and exact completed-before handoff (2026-09-15)
+
+Based on verified C393 `239861b`.
+
+C914 constructs the ACTUAL target branch presentation family from the
+four original ordered ports of each inverse-named retained atom. Every
+port is retained because its original atom is selected; target port
+exhaustiveness, serial ownership, distinctness and atom kind are derived.
+C915 restricts every retained edge phase and atom time literally. Each
+synthetic empty edge keeps its ORIGINAL line's actual bottom phase,
+including a line with omitted source atoms. Complete actual target port
+readers transport every selected original regular C/O contact equation.
+No target regularity or coordinate alignment is supplied.
+
+C916 proves covariance of the actual recursive line phase path under
+local serial/parent transport, then constructs the actual mapped prefix
+walk with exact edge/atom lists and full REAL-time phase-path equality.
+Only the generic covariance lemma takes coordinate readers; its actual
+prefix application derives them from the literal C915 restriction.
+C917 proves full-traversal phase paths independent of the chosen genuine
+walk with a common nonbond terminal. Actual unique incoming incidence,
+serial upper-edge uniqueness and bond/nonbond separation close the
+constructor cases. The original chosen full line path therefore reads
+ANY actual full traversal between its genuine selected bottom/top ends.
+
+C918 assembles the ACTUAL target trajectory on the SAME original normalized
+particle labels. Selected original regularity, reflected Parent order
+and inverse atom-naming injectivity prove global admissibility AND the
+original pointwise free-flight law. This includes general regular C/O
+atoms and every nonnegative query, not just a bounded time window.
+
+C919 combines the actual transported phase reader with complete target
+atom coverage. Actual orientation, parent acyclicity and empty arity
+force both boundaries to be genuine ends; unique end ownership identifies
+them with the target's chosen ends. The ACTUAL chosen target line path
+therefore equals a genuine source walk covering the selected atom fiber,
+without a supplied endpoint, phase, path or nodup premise.
+
+C920 constructs the genuine source strict-past prefix on each intersecting
+line. Descendant closure gives an initial selected block, and full-source
+nodup separates the omitted suffix. EXACT selection iff time < terminal
+derives strict retained and weak omitted bounds. The actual source-prefix
+path equals its original full line's closed history and incoming terminal
+free continuation over the ENTIRE real clock.
+C922 proves the complementary actual nonintersecting-line reader. Its
+unique synthetic edge is its actual bottom end, retaining the original
+bottom phase. Exact selection implies terminal <= the first original
+event, so the same full-real free-continuation formula holds without
+discarding an empty line or any original particle.
+
+C921 closes the ACTUAL TARGET-ASSEMBLY identity: every original line has
+the same continuation formula, and the original normalized label
+equivalence proves equality with the EXISTING historyFreeContinuation
+of the original restrictTrajectory. No alternative continuation is chosen.
+C923 applies this to the ACTUAL GENERAL C/O associated reduction.
+Its literal completedBefore filter and proved original event-time reader
+derive the exact inverse-clock strict-past selection; its real parent
+order derives closure. Thus the actual completed-before prefix assembly
+equals the actual closed inverse-clock trajectory's free continuation.
+There is no C-only, selection, target/history-alignment or oracle premise.
+
+Scope remains exact. The C921 identity itself requires neither contact
+regularity, time injectivity, nonnegative atom clocks nor total time order.
+Its explicit selection and descendant closure are original-state facts,
+not target alignment. C923 derives both for the actual constructed
+reduction, retaining that constructor's dimension, lowest layer, diameter,
+whole D, COMPLETE regular C/O and explicit time-injectivity assumptions.
+Every original line/particle is retained. Terminal zero and the empty
+selection are included; an event AT the terminal is incoming and omitted.
+Queries are not truncated at a horizon; other real atom times are not
+clamped. C918's motion law requires only selected original regularity.
+
+The target is still a RAW incidence object with its proved line-path
+certificate, presentations, state and actual trajectory. Target layer
+data, lifespans and initial-link endpoint assignments are NOT constructed
+in this milestone. Original-bounds completion is a separate conservative
+dependency, not automatically the shortened Footnote 6 prefix. The existing
+zero-layer convention and literal layer-preserving gate realization
+cannot be bypassed by clamping, merging a layer or assuming compatibility.
+No prefix AssociatedTopologicalReduction or history oracle is identified;
+no ModifiedDynamicsCertificate or prescribed-flow indicator is obtained.
+
+C392's physical nongrazing/no-tie reduction-existence event stays explicitly
+restricted. Grazing removal, same-component singular tie-nullity, arbitrary
+reduction label alignment, fixed-end operators and the literal printed-
+minus/proof-plus input-weight discrepancy remain open independent work.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or whole-paper closure is claimed.
+
+Ten modules contain 1,255 lines / 68,524 bytes: twenty public
+declarations (three definitions and seventeen theorems), zero private
+declarations and no generated public constructors. All ten ignored
+prototypes passed strict Lean: trust zero, warnings as errors,
+autoImplicit false and default resources. Independent full-source/API
+reviews passed for every prototype and each strict-compilation repair.
+C918 and C919 joined a line-broken dot projection so it parses as the
+actual method call. C921 explicitly applies its actual target reader
+before transitivity and states the REAL inequality coerced from the
+NNReal branch condition; no threshold, label, public premise or conclusion
+changed. No resource bound was raised and no linter was disabled.
+Production promotion changes imports only. Separate strict production
+and umbrella compilation, stable-stage full gates and independent
+immutable saved-blob QA are required before the checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees remain untouched. The existing ten-minute heartbeat
+is retained; no push, worker merge or usage reset is part of this node.
+
+
+
+C394 preflight and independent saved-blob receipt:
+- Base commit: `239861bb5fa63b63dd1e5021fd59ba378130f32a`.
+- Reviewed staged tree: `ace3409567acd7f08d3a89a1255a586b80d885c8`.
+- All ten production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and eleven empty logs.
+- The stable-stage full preflight passed all ten checks: 10,432 build jobs,
+  1,776 modules, 1,777 trust-audited Lean files, 3,654 internal import edges,
+  13,195 public axiom-audit declarations and 15,348 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c394.Vvi6hY/verify-preflight.log`;
+  656 lines / 58,179 bytes; SHA256
+  `0002940f2f19c242c0b78d6f4f3fc4ca748679d785c92ad0081fe05fcd335345`.
+- Independent immutable saved-blob QA passed the exact seventeen-path
+  scope, ten source hashes, 1,255-line / 68,524-byte census, twenty public
+  names (three definitions and seventeen theorems), no private declarations,
+  duplicate-free registration and byte-preserved document histories.
+- The actual full prefix assembly equals the literal history continuation.
+  The actual general C/O completedBefore selection is DERIVED. Original
+  lines, labels and incoming terminal values remain exact. No full target
+  layer/link data, prefix reduction or governing oracle is claimed here.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
 
 ## CYCLE 393: complete actual all-line prefix handoff (2026-09-15)
 
