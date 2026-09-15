@@ -37122,6 +37122,133 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 412: complete component data gluing with explicit link coverage (2026-09-15)
+
+Based on verified C411 `90e7025`, this milestone reconstructs a genuine
+ambient MoleculeDataIso from the actual canonical component restrictions.
+It preserves complete stored data, not just carrier cardinalities. Both
+original molecules explicitly supply coverage of every initial link by
+some canonical residual/single slot.
+
+- C1050 conjugates the five local carrier equivalences through the actual
+  source and target dependent-sum families. The same component data
+  isomorphisms prove all six primitive incidence fields. An exact reader
+  records the five family maps, including the original inverse naming of
+  every link. The only whole-link extension is the explicit coverage law
+  on each side.
+- C1052 decodes each local bottom end through the actual restriction and
+  proves its literal original edge identity. The complete unordered
+  initial-link endpoint pair is recovered through this decoder. Diagonal
+  links, shared endpoints and atom-free line ends are preserved. This
+  reader itself only uses the internal-link subtype and needs no global
+  coverage hypothesis.
+- C1051 upgrades the unchanged raw isomorphism to a full MoleculeDataIso.
+  Genuine restriction bounds compose through the available none slot,
+  without assuming that the slot equivalence fixes none or that this slot
+  contains a line. Actual atom and start indices and the full finish-layer
+  exactCode commute with the local isomorphisms. The bottom-end square is
+  proved from its underlying edge equality; the link law then transports
+  BOTH unordered endpoints through the local isomorphism and exact decoder.
+
+These are constructed implementation bridges from genuine component data
+isomorphisms and a genuine slot equivalence. They do not derive those local
+isomorphisms from equality of the outer class choice. Root-label and
+previous-marking compatibility are also not concluded here. The next step
+is the existing marked-isomorphism upgrade and extraction of appropriate
+local isomorphisms from exact quotient equality.
+
+The initial-link proof contract remains explicit. Original complete
+components ignore initial links, and arbitrary exact-F/previous-marking
+data do not furnish every-link internal coverage at ell = 1. C411's
+incident-label marking theorem supplies a source-motivated sufficient
+condition, not a replacement of the unrestricted Section-5 carrier.
+Links between retained components remain in the residual. No new inhabited
+counterexample or impossibility result is claimed. C410's constructed
+decoder right inverse and surjectivity remain valid; injectivity is open.
+
+Locked source: arXiv:2408.07818v3, Definition 3.1, pp. 25--26; Definition
+5.14 and complete Proposition 5.16, pp. 49--54, particularly the component
+correspondence before (5.58) and its use in (5.61). The initial-link marking
+specialization is motivated by (5.87)--(5.88), pp. 57--58.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All three final scratch modules passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and default resources. Independent complete
+source/direct-API QA passed. C1050's four explicit dependent family-map
+arguments and C1051's three explicit source Sigma entries only repair
+elaboration; exact inverse edits recover the reviewed originals. C1052
+needed no repair. Five production import substitutions add 45 bytes.
+No resource increase, linter suppression, new trust device or changed premise.
+
+Proposition 5.16 still needs exact outer correspondence, label-average
+reindexing for class-varying Fun, pointwise Penrose product (5.59),
+quantitative (5.46) enumeration and physical operator/L1 realization.
+Forward final-null avoidance supplies no bad-initial-set null-image theorem.
+Prescribed-history/Footnote-6, signs and fixed-end parameters remain.
+Pointwise Gaussian caps give all-dimensional classical solutions; original
+Bol-seminorm conversion and Step-3 remainder upgrade still need lattice-ball
+coverage (d <= 4), with no altered seminorm or uncontrolled B0 dependence.
+No Proposition 7.5, Proposition 7.2 or Theorem 1 closure is claimed.
+
+The checkpoint preserves both external workers without modification or
+merge. Their C411 snapshot was Section 11 at
+`9626834ab2a8d2f92b19db28eac04a18a87247a0`, clean, and Claude at
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with four existing statuses.
+Later independent worker progress is outside this checkpoint. The unrelated
+41-line work-split edit remains unstaged and byte-identical. Root owns
+compilation, registries and Git. No push or usage reset.
+
+Production freeze: 527 lines / 27,741 bytes; six public declarations
+(three definitions and three theorems), two private definitions and one
+private theorem.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514ComponentFamilyRawIsoGluing.lean` | 243 | 12274 | `bece8109b8d337dceaf9c6c564e9b3f205ecfdf48bea3cfc91b9130d3862a683` |
+| `Boltzmann/HardSphere/Definition514ComponentLinkEndpointReader.lean` | 80 | 3700 | `62a53a695f2b3b873395f14a60baea529e8e355a431a9c13e862272e62ac2f33` |
+| `Boltzmann/HardSphere/Definition514ComponentFamilyDataIsoGluing.lean` | 204 | 11767 | `f32c06f1a6c8adaade2042d4f04d432291ac02c005ab0c4eca0fd7e0727010ac` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514ComponentFamilyRawIsoOfInternalLinkCoverage`
+- `Boltzmann.HardSphere.definition514ComponentFamilyRawIsoOfInternalLinkCoverage_family_maps`
+- `Boltzmann.HardSphere.definition514ComponentBottomEndSource`
+- `Boltzmann.HardSphere.definition514ComponentBottomEndSource_edge`
+- `Boltzmann.HardSphere.definition514ComponentInternalLinkFamilyEquiv_linkEnds`
+- `Boltzmann.HardSphere.definition514ComponentFamilyDataIsoOfInternalLinkCoverage`
+
+C412 preflight and independent saved-blob receipt:
+
+- Base commit: `90e70254e88198ab1f54f7b8a4cdb107fd088f89`.
+- Reviewed staged tree: `06360bd65aa2240e1abfa56852731054dd4ae4db`.
+- All three production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and four empty logs.
+- The stable-stage preflight passed all ten checks: 10,561 build jobs,
+  1,905 modules, 1,906 trust-audited Lean files, 3,943 internal import edges,
+  13,524 public axiom-audit declarations and 15,677 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c412.lWalsH/verify-preflight.log`;
+  649 lines / 57,599 bytes; SHA256
+  `1c132a1a900e5dd40679cfb8d495db67ed9972cdfb45cf7db8a6167d945b0c8b`.
+- Independent immutable saved-blob QA passed the exact ten-path scope,
+  three source hashes, 527-line / 27,741-byte census and six public
+  declarations (three definitions and three theorems). Two private
+  definitions and one private theorem are excluded from both exact
+  duplicate-free public registries. Five import substitutions recover
+  the audited scratch, adding 45 bytes. Historical documents recover
+  except the current frontier.
+- Full ambient molecule-data gluing is proved from actual component
+  isomorphisms, a slot equivalence and BOTH original-link coverage laws.
+  Root-label/marking compatibility, unrestricted outer injectivity,
+  pointwise physical factorization and numbered-result closure remain.
+- The unrelated 41-line work-split edit is unstaged and byte-identical.
+  Both external workers are untouched. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-delta QA precede local commit.
+
 ## CYCLE 411: exact raw carrier families and marked initial-link coverage (2026-09-15)
 
 Based on verified C410 `be036b4`, this milestone constructs exact
