@@ -23221,6 +23221,126 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 392: actual gate, free flight and nongrazing event freeze (2026-09-15)
+
+Based on verified C391 `9511cc4`.
+
+Locked source: arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+C899/C902/C904 map equation (1.3), printed page 4, to the existing
+within-half-line OriginalFreeFlightAt interface and Definitions 3.7--3.8
+and 3.15--3.17, pages 27--30. The page-2 draft citation was corrected to
+page 4 after rereading the complete local source context; no statement
+or proof was changed. C898 maps Definition 3.17's original molecule gate
+and the actual strictly completed atom set, without equating it with an
+assumed history view. C900/C903 map actual overlap/contact conventions in
+Definitions 3.7--3.8, the local-to-absolute clock of Definition 3.22, and
+the associated variables, domain and regular C/O equations of Definition
+7.3 and Proposition 7.5, printed pages 27--28, 32--33 and 64--67.
+C901 uses the exact original oriented-segment/edge-class bridge, actual
+boundary incidences and global maximal-piece carriers. No carrier is
+horizon-truncated, no nonnegative query is clamped, and the original
+shared edges, end statuses, time-tie set and independent kernel remain.
+The source's literal weights and the separate minus/plus discrepancy
+are unchanged. These are intermediate results, not Proposition 7.5.
+
+The actual assembled trajectory now has its original free-flight motion
+law, and the C-only construction has the existing strict-past gate
+collision equivalence. Neither result constructs a history-reduction
+oracle or identifies the trajectory with the paper's prescribed flow.
+The new C/O bottom event is explicitly NONGRAZING, NO-TIE reduction
+EXISTENCE; C389's old unrestricted existence event remains C-only.
+Physical grazing overlaps have not been shown negligible. Injectivity
+is not a consequence of D, and same-component singular tie-nullity is
+still open. No termwise or ambient-volume inference removes these sets.
+Next construct actual descendant-closed prefixes on ALL original lines,
+including an empty edge for every nonintersecting line, before attempting
+an oracle comparison. The literal zero-layer band and Footnote 6 require
+a separate source justification; do not clamp layers or assume a target
+realization. Arbitrary-reduction external labels, fixed-end operator
+issues and the printed-minus/proof-plus input discrepancy remain open.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or whole-paper closure is
+claimed.
+
+- `Boltzmann/Molecule/Definition73AssembledCompletedBeforeCollisionGate.lean`: 263 lines / 14,649 bytes;
+  SHA256 `64a84a21d25ab68e80cf18e13ca4625c7a4aaf5f2b31f6c5f35568f955caf51a`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.particlePairCollisionAt_definition73AssembledTrajectory_iff_completedBeforeGate`.
+- `Boltzmann/Molecule/TrajectoryPiecePointwiseFreeFlight.lean`: 73 lines / 3,617 bytes;
+  SHA256 `901012c64a854736829b1eae4a873b13dbd34cee2125be5b4ec3b087f717e4aa`.
+  - `Boltzmann.Molecule.TrajectoryLinearPiece.originalFreeFlightAt_of_times_mem_nhds`.
+- `Boltzmann/Molecule/AssociatedReductionRegularityNongrazing.lean`: 180 lines / 10,398 bytes;
+  SHA256 `69e2e1168df2841d9a651d60c4771e3122064b4111199ac6ff61668c01624a2c`.
+  - `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_incomingTime_iff_contactNormalVelocityScalar_neg`.
+  - `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_incomingTime_of_O_of_nongrazing`.
+  - `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_regularContact_iff_overlap_nongrazing`.
+  - `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_residualDirac_eq_dirac_of_overlap_nongrazing`.
+- `Boltzmann/Molecule/Definition73OvSegmentCellNeighborhood.lean`: 118 lines / 6,068 bytes;
+  SHA256 `2b599320e6752b45ccd306f9cb47c4dd4e49855126f094979410a687f586903b`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73OvSegmentTimeCell_mem_nhds_of_not_velocityDiscontinuousAt`.
+- `Boltzmann/Molecule/Definition73AssembledPointwiseFreeFlight.lean`: 84 lines / 4,401 bytes;
+  SHA256 `23d819e2d8088f60ef9a7e1dea34e89f354f33857af6e25badc151e75c19adb8`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.originalFreeFlightAt_definition73AssembledTrajectory_of_not_velocityDiscontinuousAt`.
+- `Boltzmann/Molecule/Definition73NongrazingReductionBottomEvent.lean`: 146 lines / 7,839 bytes;
+  SHA256 `e8cbf37c5d25c0344f5ab0fa5feade250172290816843a17e5ab88274673d097`.
+  - `Boltzmann.Molecule.definition73NongrazingNoTieAssociatedReductionTimeBottomSet`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.definition73NongrazingNoTieAssociatedReductionTimeBottomSet_eq_regularTimeExtension`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.measurableSet_definition73NongrazingNoTieAssociatedReductionTimeBottomSet`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.definition73ResidualDirac_noTieTime_mass_eq_nongrazingReduction_indicator`.
+- `Boltzmann/Molecule/Definition73AssembledFreeFlightLaw.lean`: 164 lines / 8,767 bytes;
+  SHA256 `d95a3abddbc7b16bbf174538de51d7a7066ca850e1f2c3e27cb0851dea1b0e13`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.originalFreeFlightTrajectory_definition73AssembledTrajectory_of_allRegular`.
+  - `Boltzmann.Molecule.MoleculeData.WellFormed.originalFreeFlightAt_definition73AssembledTrajectory_of_no_completedBeforeGatePartner`.
+
+Seven modules contain 1,028 lines / 55,739 bytes: fourteen public
+declarations (one definition and thirteen theorems), two private theorems
+and no generated public constructors. All seven ignored prototypes passed
+strict Lean with trust zero, warnings as errors, autoImplicit false and
+default resources. C898 needed explicit position/projection conversion
+and elementary additive inequality normalization; C899 needed identity
+and Tendsto normalization; C900 needed an explicit ordered phase-pair
+parameter and corrected O-case indentation. No hypothesis or conclusion
+was changed. Production promotion normalizes imports only; the three
+motion-law source page citations were corrected before freezing.
+No resource limit was increased or linter disabled. Separate production/
+umbrella compilation and stable-stage full gates precede checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees remain untouched. The existing ten-minute heartbeat
+is retained; no push, worker merge or usage reset is part of this node.
+
+
+
+C392 preflight and independent saved-blob receipt:
+- Base commit: `9511cc41bd77d035d58d0101f95864f01206eb96`.
+- Reviewed staged tree: `f2a34f8cd91c31cd9e846b2af177e081511affb2`.
+- All seven production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and eight empty logs.
+- The stable-stage full preflight passed all ten checks: 10,413 build jobs,
+  1,757 modules, 1,758 trust-audited Lean files, 3,605 internal import edges,
+  13,134 public axiom-audit declarations and 15,287 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c392.ptWG29/verify-preflight.log`;
+  653 lines / 57,961 bytes; SHA256
+  `a6973a2cc4025f9edb890869da2b205d06e99caa4552d636a733eba6b80c0938`.
+- Independent immutable saved-blob QA passed the exact fourteen-path scope,
+  seven source hashes, 1,028-line / 55,739-byte census, fourteen public names
+  (one definition and thirteen theorems), two private theorems, exact
+  duplicate-free registration, source fidelity and historical preservation.
+- Actual motion laws and the literal completedBefore gate were checked.
+  The general C/O event retains PHYSICAL nongrazing and original no-tie
+  restrictions. There is no history-oracle identification, prescribed
+  physical-indicator claim or removal of a singular exceptional set.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
+
 ## CYCLE 391: complete C/O associated-reduction representation freeze (2026-09-15)
 
 Based on verified C390 `90b52f2`.
