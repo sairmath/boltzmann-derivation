@@ -23221,6 +23221,136 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 378: global-Jacobian and residual-Dirac statement freeze (2026-09-15)
+
+Base: verified C377 commit `b53f0643360f40049fdc346a422e370a0ca6a0ff`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 (7.3)--(7.4)
+and Proposition 7.5's fixed-bottom integrations (7.13), printed pages 64--67.
+The full relevant locked context was reread and independently reviewed,
+including the displayed page 66 formulas. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All source paths below are relative to `Boltzmann/Molecule/`.
+
+| Source | Lines | Bytes | Public | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `Definition73FixedBottomDerivativeBlocks.lean` | 174 | 9154 | 3 | `a04500fee61d43b686a42cc6fa81e32a3e740099c4d8622dc90529b426b534a5` |
+| `Definition73AtomBlockDeterminant.lean` | 144 | 6815 | 1 | `ebef55c457f43ce37a5f450991c82fafd250a42c7e551c52d9041f42cf31b5b8` |
+| `Definition73FixedBottomGlobalJacobian.lean` | 144 | 7648 | 3 | `e1783f25f065d6a1cd6f743a1b933346cce5e6d4c36e3871674e02bd6e25c938` |
+| `Definition73FixedBottomGlobalChangeVariables.lean` | 179 | 9267 | 2 | `5173fda7a5d97876bfed097cf2a54d61cfa29eaf1bc6cac7d8442b777ad562c2` |
+| `Definition73FixedBottomFluxProducts.lean` | 177 | 9476 | 6 | `6871b1b6f843a96747cf6db7bdc50b2ec0c4825531b97395689566ac410354d0` |
+| `Definition73FixedBottomResidualDirac.lean` | 178 | 9977 | 4 | `4ba63bb350b2175c5be9dc26107e3246ce56f65ad326395c6fb3ea7590ca79d1` |
+| `Definition73ConditionalHistoryCoordinates.lean` | 207 | 9506 | 6 | `2798d8d5694b53bb330269ba8d105d3c5f4ac277a74d41387f0df3da0ac0f7fa` |
+| `Definition73ConditionalHistoryVolume.lean` | 128 | 6419 | 2 | `e25eafd9cea64dbd05da2f364f056a7db49cf6864382e20170bb51c898dcbc00` |
+| `Definition73PrintedResidualDirac.lean` | 155 | 7832 | 7 | `0c96e5c86b7258ffe4e35d237dadd8fe8e9a552b460bd51eff07046b2c216250` |
+| `Definition73ResidualDiracRawBoundary.lean` | 143 | 7633 | 2 | `d512cfdfedddbfebfa0e788413513ad7bc4ef6a7933d4e43dcc879be9960f946` |
+| `Definition73ResidualDiracConditionalIntegral.lean` | 113 | 6079 | 2 | `b4b0e7580fc5a1b76b6f551b4505f2eab9a80d82593ce6ae3fb4a6726d53470e` |
+
+Exact public names, each registered once in both audit and blueprint registries:
+
+```text
+Boltzmann.Molecule.differentiableAt_definition73FixedBottomPrintedResidual
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.fderiv_definition73FixedBottomPrintedResidual_diagonalBlock
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.fderiv_definition73FixedBottomPrintedResidual_block_eq_zero_of_indexOf_lt
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.det_atomIndexedLinearMap_of_futureBlocks_zero
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.det_fderiv_definition73FixedBottomPrintedResidual_eq_prod_local
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ofReal_abs_det_fderiv_definition73FixedBottomPrintedResidual
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.abs_det_fderiv_definition73FixedBottomPrintedResidual
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.map_definition73FixedBottomPrintedResidual_radialFlux_volume
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.lintegral_definition73FixedBottomPrintedResidual_radialFlux
+Boltzmann.Molecule.definition73FixedBottomRadialJacobianProduct
+Boltzmann.Molecule.definition73FixedBottomPrintedFluxProduct
+Boltzmann.Molecule.measurable_definition73FixedBottomRadialJacobianProduct
+Boltzmann.Molecule.measurable_definition73FixedBottomPrintedFluxProduct
+Boltzmann.Molecule.definition73FixedBottomRadialJacobianProduct_pos_ne_top
+Boltzmann.Molecule.definition73FixedBottomRadialJacobianProduct_eq_printedFluxProduct_of_contact
+Boltzmann.Molecule.definition73FixedBottomResidualDiracMeasure
+Boltzmann.Molecule.definition73FixedBottomResidualDiracMeasure_eq_actualJacobian_pullback
+Boltzmann.Molecule.definition73FixedBottomResidualDiracMeasure_eq_dirac_of_residual
+Boltzmann.Molecule.definition73FixedBottomResidualDiracMeasure_eq_zero_of_no_residual
+Boltzmann.Molecule.definition73TopSlotsEquivIntegrationEdge
+Boltzmann.Molecule.definition73TopSlotsEquivIntegrationEdge_apply
+Boltzmann.Molecule.definition73ConditionalHistoryMeasurableEquiv
+Boltzmann.Molecule.definition73ConditionalHistoryMeasurableEquiv_apply
+Boltzmann.Molecule.definition73ConditionalHistoryMeasurableEquiv_eq_history_glue
+Boltzmann.Molecule.definition73ConditionalHistoryMeasurableEquiv_symm_eq_restrict_history
+Boltzmann.Molecule.measurePreserving_definition73ConditionalHistoryMeasurableEquiv
+Boltzmann.Molecule.lintegral_definition73ConditionalHistory_glue
+Boltzmann.Molecule.definition73PrintedRadiusResidualMeasurableEquiv
+Boltzmann.Molecule.definition73PrintedRadiusResidualMeasurableEquiv_phaseRadiusCoordinates
+Boltzmann.Molecule.definition73PrintedResidualDirac_eq_vector_prod_radius
+Boltzmann.Molecule.definition73PrintedResidualDirac_eq_four_vector_prod_radius
+Boltzmann.Molecule.definition73PrintedResidualDirac_pi
+Boltzmann.Molecule.map_definition73PrintedRadiusResidualMeasurableEquiv_dirac
+Boltzmann.Molecule.map_definition73PrintedRadiusResidualMeasurableEquiv_pi_dirac
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FixedBottomResidualDiracMeasure_map_state_eq_rawBottomBoundary
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73RawBottomBoundaryKernel_map_outputs_eq_residualDiracMeasure
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition75ConditionalIntegrationKernel_eq_residualDirac_comap
+Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.lintegral_definition75ConditionalIntegrationKernel_eq_residualDirac
+```
+
+Eleven modules contain 1,742 lines / 89,806 bytes and thirty-eight public
+declarations: six definitions and thirty-two theorems. Eight declarations
+remain private: three helper theorems, one index equivalence and four
+derived actual-volume instances. The block-determinant and conditional-chart
+promotions are byte-identical; the other nine normalize imports only.
+
+All eleven prototypes passed strict default-resource compilation and
+independent complete-source semantic review. Engineering repairs qualify
+Module.Basis, repair field-notation syntax, expose the literal Pi measure
+and actual nested-product instances, use actual measurable inverse-chart
+readers, prove ENNReal product positivity by nonvanishing, and expose the
+actual singleton and zero-coordinate instances. No statement is weakened,
+measure normalization changed, resource limit raised or linter disabled.
+Strict production/umbrella and staged full-gate evidence belongs in the
+verification receipt below before the local checkpoint.
+
+All real diameters, natural dimensions, original C/O kinds, ordered
+ports, shared edges, all bottom ends (including empty ends) and every atom
+time are retained. No aggregate identity is used to infer termwise facts.
+The derivative and coordinate results use only the actual finite carriers;
+volume, Haar, sigma-finiteness and singleton instances are derived.
+
+These are STRICT REGULAR, UNWINDOWED fixed-bottom identities. Physical
+prescribed dynamics and its converse, physical grazing/tie/endpoint nullity,
+head deletion and physical-indicator recursion remain open. The original
+strict time domain must still be transported literally; closed physical
+time bands cannot replace it using ambient null sets under singular
+measures. Arbitrary fixed-end E_* disintegration, the external epsilon
+prefactor and the separate printed (7.8) input-sign issue remain open.
+No Proposition 7.5, Proposition 7.2 or Theorem 1 is claimed closed.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion and external worker worktrees
+remain untouched. The existing ten-minute heartbeat remains active.
+No push, usage reset or external-worker merge is part of this checkpoint.
+
+C378 verification receipt: all eleven production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all twelve strict logs are empty. The stable-index
+preflight passed all ten gates: 10,317 build jobs; 1,661 modules;
+1,662 trust-scanned Lean files; 3,383 internal edges; 12,831 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+14,984 blueprint declarations; nineteen English documents; 381 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent immutable saved-blob QA passed initial tree
+`9769bfcdaac6b4ba0d23939f83e924c69e29754a`: exactly eighteen paths,
+all thirty-eight new names once in both complete duplicate-free registries,
+eleven frozen hashes, eight excluded private declarations, and every
+byte-identical/import-only prototype comparison. Original functions,
+carriers, measures and regular-only scope are preserved. The unrelated
+work-split insertion remains the sole unstaged tracked change.
+
+The preflight log has 657 lines / 58,287 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`ac877c8f85ca5b44b19e016e85aebe2d52b9419fd83c425b49d75659a1107b6f`.
+After this receipt, rerun all gates and independent saved-blob QA on the
+stable final staged index before committing locally. C809 literal
+radius-minus-epsilon pullback is an ignored uncompiled next-checkpoint draft
+and is outside this checkpoint's freeze and verification claim.
+
 ## CYCLE 377: local-Jacobian and history-derivative statement freeze (2026-09-15)
 
 Base: verified C376 commit `f13f313c1f4b9be4a713683e2452f79d741bc62e`.
