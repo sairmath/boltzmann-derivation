@@ -37122,6 +37122,106 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 365: every-positive-radius and actual local-kernel surface identities (2026-09-14)
+
+Base: verified C364 commit `c9707a2dba32ffd8e502bb7e7e529d261cb94a64`.
+Locked source: arXiv:2408.07818v3, Definition 7.3, equations (7.3)--(7.6),
+printed pages 64--65, and Proposition 7.5's local calculation (7.15),
+printed page 66. Complete printed pages 64--67 were reread; page 66 was
+rendered and visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition73RadialContactTimeDilation` completes the incoming surface/time
+dilation with coefficient a^(d-1) times a, exactly a^d in positive dimension.
+`Definition73RadialIncomingDisintegration` applies the proved aggregate
+identity to an explicit reciprocal-radius test on (1,2). Each side becomes
+the corresponding fixed-epsilon expression times the same actual scalar.
+Its proved positivity and finiteness permit cancellation even when either
+test integral is infinite. The result holds at each fixed epsilon > 0.
+
+`Definition73FluxWeightedDisintegration` inserts the actual radial flux.
+Actual sphere support replaces the norm denominator by epsilon. The printed
+negative part vanishes pointwise outside strict incoming configurations,
+so the right side uses the whole contact surface. Both all-time and literal
+measurable-window identities are proved without a physical null-set premise.
+
+`Definition73RegularContactTimePushforward` identifies the existing actual
+regular C/O kernel with the pushforward of the flux-weighted radial-time
+measure by time and the ordered serial output. The exhaustive contact/zero
+split is internal; no selected event is a premise. Its test-function
+corollary pulls out the flux exactly once.
+
+`Definition73RegularContactPositionSurface` integrates the actual regular
+kernel over the original first incoming position, with partner position
+and both velocities fixed. A genuine volume-preserving translation changes
+to relative position; the kernel map and weighted disintegration then give
+the contact-surface formula. The original position r-t*(v1-v2)+b appears
+both in the observable and the serial-output input. Arbitrary measurable
+time windows and infinite observables are preserved.
+
+Five modules contain 622 lines / 31,451 bytes and eleven public theorems
+(2 + 3 + 2 + 2 + 2), with no new public definitions or assumption packages.
+Two private helpers are excluded. All prototypes passed default-resource
+strict compilation and independent semantic/API review; only imports,
+a classical indicator-simplification context and an explicit measurable
+lambda needed engineering adjustments.
+
+The former fixed-positive-radius analytic obstruction is resolved, not
+merely restated conditionally. Every positive epsilon is covered using
+explicit reciprocal rescaling and the actual finite positive scalar.
+No a.e.-radius extraction or aggregate-to-termwise inference is used.
+The contact surface includes its original epsilon^(d-1) and unnormalized
+sphere area. The incoming negative part appears exactly once.
+
+These are identities for the existing strict-incoming regular local
+construction. Removing the incoming restriction after multiplying by its
+zero-supported flux is not a physical grazing-null assertion. Measurable
+time windows retain their exact endpoints. The original first position
+and time-times-ordered-phase-pair output carrier remain explicit.
+
+The global Definition-7.3 Delta product and (7.6) operator remain
+unconstructed; the Definition-3.23 associated integral is not a substitute.
+Full-schedule independence from unprocessed initial phase/time seeds,
+singular endpoint/exceptional-set control and physical-indicator recursion
+remain genuine dependencies. No full (7.13)--(7.16), Proposition 7.5,
+Proposition 7.2 or Theorem 1 is claimed.
+
+Preserve Claude's reserved cutting worktree, Fable's work, and the unrelated
+41-line work-split insertion unstaged. Root owns production, registries,
+gates and Git. Local checkpoint only; no push, usage reset or new automation.
+
+C365 verification receipt: all five production modules and the generated
+umbrella passed explicit --trust=0 compilation with warnings as errors
+and autoImplicit false; all six strict logs are empty. The staged ten-gate
+preflight passed with 10,240 build jobs, 1,584 modules, 1,585 trust-scanned
+Lean files and 3,242 internal import edges. The public audit passed for
+12,509 declarations, using only Classical.choice, Quot.sound and propext;
+the blueprint check passed for 14,662 names. English checks passed for
+nineteen documents and links for 380 files with eleven local links.
+The absent Examples target was explicitly skipped, not claimed compiled.
+Independent initial saved-blob QA passed all twelve intended paths,
+eleven exact registrations, five source hashes, promotion deltas and scope.
+
+The 651-line, 57,768-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`0a243a77d9e064d9d5b1aa900a70b7671abc9d947aea9948eb66c8c317aa73af`.
+After saving this receipt, rerun all gates on the stable final staged index
+before committing. All five frozen production source hashes remain unchanged.
+
+Next-cycle C732 is assigned separately in ignored scratch for an actual
+scheduled-prefix comparison relation and its derived causal/update laws.
+It is unverified and excluded from this production freeze and result count.
+The exact edge partition is BottomEnd plus atom top slots; schedule order
+places every nonbottom input's writer earlier than its reader. Agreement
+must include every bottom end, including empty-line ends, as those are never
+written. A backward suffix proof should compare final fibers after the
+same sampled output, not claim equality of one-step whole-state fibers.
+This preserves possible zero/infinite masses without a Markov premise.
+For Proposition 7.5, IsFull means fixedEndEdges is empty. Use the existing
+full-molecule fixed-to-raw bridge; general Definition 7.3 compatible-output
+restrictions cannot be silently erased. These are next-route findings,
+not an additional completed independence theorem.
+
 ## CYCLE 364: actual radius-integrated incoming disintegration (2026-09-14)
 
 Base: verified C363 commit `0b107fb68c9c90485802b8403ce5694abfafe4ba`.
