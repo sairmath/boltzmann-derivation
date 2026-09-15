@@ -37122,6 +37122,116 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 388: actual local events and global terminal and bond pieces (2026-09-15)
+
+Based on verified C387 `8373f06`.
+
+C864 translates the ORIGINAL real domain D using the existing all-edge
+clock equivalence, with origin ((ellLo:Real)-1)*tau. The inverse moves
+phases by freeTransport(+origin) and times by subtraction. Every original
+atom then lies strictly inside its exact associated local layer band and
+strictly between zero and the actual associated-transport horizon.
+The actual shifted C-assembly satisfies all local admissibility fields.
+Parent order comes from D; time injectivity remains EXPLICIT. Restriction
+reuses the genuine global break sets and needs no extra FreeFlightTrajectory.
+
+C865 constructs the complete original AssociatedAtomEventCorrespondence
+for this actual shifted C-trajectory. C864 discharges EVERY atom's window
+bounds; C858's actual occurrence equivalence supplies collisions and inverse
+identities. C-only membership identifies the full collision-atom carrier,
+and the original overlap-atom subtype is empty. This does NOT assert that
+the trajectory has no incidental overlaps. Event times are literally
+originalTime-origin as nonnegative reals; the original closed local layer
+window is proved, not supplied. Negative origins remain valid real
+coordinate changes; no invalid half-line translation is used.
+
+C866 constructs the genuine GLOBAL maximal terminal piece of a nonempty
+line: Ioi(lastEventTime), its actual particle label, and its original
+top-edge virtual phase. Actual top incidence identifies the chosen last
+atom; original ancestor order and the complete C862 reader cover the whole
+outgoing half-line. Any larger carrier would imply right continuity at
+the actual jump, contradicting the existing left continuity and collision.
+The necessary lastEventTime <= horizon condition is explicit and includes
+equality, time zero and horizon zero. Only this endpoint is C and regular.
+
+C867 proves the complete bond-interval reader on original traversals and
+on the actual assembled normalized particle: free transport of the
+original bond phase for childTime < query <= parentTime. Actual ParentVia
+orientation, same-side atom uniqueness and exact chosen line coverage
+identify this interval. An empty line cannot own the bond. No regularity,
+C-kind, time injectivity or path-alignment premise is required here.
+
+C868 constructs the genuine GLOBAL maximal bond piece with that exact
+Ioc carrier, original particle and original bond virtual phase. Both
+endpoint atoms are regular C-events; the actual incidence theorem derives
+their genuine jumps. Extending through the child produces forbidden
+right continuity, and extending beyond the parent produces a full
+constant-velocity neighborhood of its actual jump. Parent time positivity
+follows from the original strict parent order and nonnegative child time.
+Only childTime <= horizon is required: the parent may be beyond the
+observation window. Child time zero and childTime = horizon are retained.
+
+Together with C387, all four temporal edge cases now have genuine piece
+constructions: initial, bond, terminal and empty. A COMPLETE edge/segment
+to maximal-piece equivalence has NOT yet been constructed. Its next exact
+dependency is incidence-based time-cell coverage and uniqueness on each
+original particle line, followed by the corresponding piece readers and
+side-germ incidence. No cardinality or phase-injectivity shortcut is used.
+The C-only atom/event portion is now complete on the original local clock;
+this alone is not the full associated topological reduction.
+Whole D still does not imply time injectivity. Same-component singular
+tie-nullity, general O realization, prescribed governing rules, external
+label alignment for arbitrary reductions and the physical-indicator
+identification remain open. Clock transport does not make D or the
+original bottom weight invariant. The literal zero-layer band, arbitrary
+fixed ends and printed-minus/proof-plus input issue remain separate.
+Existing complete regular-extension and singular endpoint identities are
+retained. No Proposition 7.5, Proposition 7.2, Theorem 1 or paper closure
+is claimed.
+
+Five modules contain 788 lines / 40,828 bytes: nine public declarations
+(one event-correspondence definition and eight theorems), with two private
+theorems and no generated public constructors. All five ignored prototypes
+passed strict Lean with trust zero, warnings as errors and autoImplicit
+false. C865 only needed explicit normalization of its original clock
+reader in the layer proof; C867 only needed a reserved binder renamed.
+No mathematical premise or conclusion changed, no resource limit increased
+and no linter was disabled. Production, umbrella and stable-stage full
+verification evidence is recorded before the local checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the existing ten-minute heartbeat
+remains active. No push, worker merge or usage reset is part of this node.
+
+
+C388 preflight and independent saved-blob receipt:
+- Base commit: `8373f0670f1a3155a5ef0603653080a7340adda8`.
+- Reviewed staged tree: `98dba8120a2b1da62e932a86782748788b63be73`.
+- All five production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and six empty logs.
+- The stable-stage full preflight passed all ten checks: 10,377 build jobs,
+  1,721 modules, 1,722 trust-audited Lean files, 3,514 internal import edges,
+  13,054 public axiom-audit declarations and 15,207 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c388.pC0J4Q/verify-preflight.log`;
+  651 lines / 57,752 bytes; SHA256
+  `0928fe57c9f49da79958a666138226e47d29f0f8e44cb37d6b5c808e2c0bc026`.
+- Independent immutable saved-blob QA passed the exact twelve-path scope,
+  five source hashes, 788-line / 40,828-byte census, nine public names
+  (one definition and eight theorems), two private theorems, exact
+  duplicate-free registration, source fidelity and historical preservation.
+- Local events, terminal and bond maximal pieces retain their actual
+  carriers and explicit injectivity. The handoff heading receives only
+  the agreed terminal/bond wording clarification; no theorem changes.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- This identical receipt is added to all four milestone documents.
+  A final stable-stage full verification and immutable receipt/heading
+  delta QA are required before the local checkpoint.
+
 ## CYCLE 387: actual event correspondence, maximal initial pieces and clock covariance (2026-09-15)
 
 Based on verified C386 `b6ef8e1`.
