@@ -836,3 +836,109 @@ source bytes. Its SHA-256 is
 Both supplied LaTeX files and the protected verification scripts remain
 unchanged. These verification results certify this checkpoint, not the
 remaining complete-source topological obligations listed above.
+
+## Ordinary quotient and constructed finite-window checkpoint after `dbdbc91`
+
+The preceding real-time measure checkpoint was committed and pushed as
+`dbdbc91e7ad9a1411ec332ca70344769c9928cc7`, with both author and committer
+`sairmath <math@sair.foundation>`; the remote branch identity was checked.
+The current continuation integrates the following exact additional proof
+contracts. All 18 new modules passed actual-path compilation with trust
+zero, warnings as errors and autoImplicit false, with unchanged source
+bytes. Their 133 explicit public declarations, including one named
+topological instance and two explicit chronology constructors, are each
+registered exactly once. The external-input inventory now contains 126
+modules and 854 explicit declarations. The successful complete checkpoint
+gate is recorded separately below.
+
+The collision-quotient branch derives matching from arbitrary literal
+original dynamics with positive diameter: two collisions sharing a particle
+give the same actual outgoing impulse, hence the same oriented unit normal
+and partner position, and nonoverlap identifies the partner label. Disjoint
+simultaneous collisions remain permitted. Genuine finite reflection chains
+normalize each ordinary configuration to its unique all-strict-incoming
+representative. The existing quotient relation, not a replacement relation
+or a cardinality argument, justifies this uniqueness and the projection's
+set-level incoming equivalence.
+
+The ordinary carrier's inherited Euclidean topology induces the genuine
+quotient topology. The full actual outgoing state and the incoming state
+are proved equal in that quotient by matching-edge reflection invariants.
+This yields continuity in physical time of arbitrary literal original
+trajectories, including translated real-time trajectories and disjoint
+simultaneous contacts. The past-complete carrier projects injectively to
+its actual quotient image. Conjugation transfers its existing real-time
+group to that image, and its orbits are the actual projected physical
+paths. No surjectivity onto the whole ordinary quotient, Euclidean
+homeomorphism of the incoming slice, or continuity in initial data is
+asserted by these set equivalences and orbit theorems.
+
+The finite-window branch distinguishes geometric recognition from
+construction. Existing actual trajectories with free cut endpoints and
+unordered event-pair uniqueness on the window are recognized by finite
+zero/one-collision words. Each recursive domain tests the next block at the
+previous block's actual endpoint. Separately, geometric block membership
+constructs a literal local original path on an open real interval around
+its entire closed horizon. Strict separation at the free endpoints gives
+true two-sided free-flight germs. Exact real-time translation and local
+germ transport concatenate those constructed paths without an assumed
+global original extension. The aggregate realization theorem requires a
+nonempty word: the empty word's unrestricted domain is not a valid
+physical zero-window existence domain. Zero-duration free blocks remain
+included with their actual strict-separation condition.
+
+The local interface restricts every primitive original law to the stated
+open interval. In particular its discontinuity equivalence is explicitly
+parenthesized under the interval-membership hypothesis. Collision labels,
+normal orientation, strict-right outgoing limits, left-continuous incoming
+values and the unmodified real clock remain in its fields and transport
+proofs. Local realizations make no physical claim outside their displayed
+intervals. They assume neither global existence nor a replacement
+realization certificate in the geometric word theorem.
+
+A separate geometric support lemma dilates actual positions while leaving
+velocities fixed. It identifies the closure of the strictly separated
+zero-horizon domain and the support of restricted Euclidean volume with
+the entire nonoverlap carrier. It supplies relative density from conullness
+only; it does not turn conullness into openness or residuality.
+
+The next complete-source obligations remain genuine finite-window open
+domains covering ordinary boundary configurations, including simultaneous
+matching contacts, a residual global invariant domain, initial-data/flow
+continuity where required, and the ordinary quotient smooth atlas. Current
+zero/one word domains exclude initial contact, and their recognition
+theorem still retains unordered pair uniqueness; neither limitation is
+silently removed by the stronger matching and quotient-orbit results.
+The autonomous task and ten-minute heartbeat therefore remain active.
+
+### Final quotient and finite-window checkpoint verification
+
+The unchanged `./scripts/verify.sh` passed all ten gates with exit code
+zero in 338.468 seconds. The complete build passed with 10,171 jobs;
+the umbrella and layer checks covered 1,515 modules and 3,146 internal
+edges. The trust scan covered 1,516 Lean files. The axiom audit checked
+10,079 declarations and used only `Classical.choice`, `Quot.sound` and
+`propext`. The blueprint check resolved 12,232 declarations. English,
+documentation-link and generated/dependency cleanliness checks passed.
+All 18 new modules also passed separate real Lake builds on unchanged
+source bytes.
+
+The [strict actual-path evidence](ALEXANDER_BFK_QUOTIENT_STRICT.json)
+retains 20 successful checks: the 18 sources, umbrella and complete
+axiom-audit file, each with `--trust=0`, `-DwarningAsError=true` and
+`-DautoImplicit=false`. Its SHA-256 is
+`1dffdd0e8949d2d6e82cde8a1e2134c8b88a968c5c49333a5bc990313adb4d51`.
+The [verbatim full-gate log](ALEXANDER_BFK_QUOTIENT_VERIFY.log) has SHA-256
+`0a95a9dd813d0f7ffd7d17b142014dd956fca9e3820bcf95dbeaf58cfa1065c7`.
+All source hashes and exact declaration links are in the
+[declaration inventory](ALEXANDER_BFK_DECLARATIONS.md); the deliverable
+manifest is regenerated after this evidence record is finalized.
+
+Both supplied LaTeX files, the verification script and protected parallel
+work remain unchanged. These results certify the precise quotient-orbit
+and constructed finite-window contracts above, not the outstanding
+complete-source topology. Subsequent temporary drafts for actual
+exceptional-set meagreness, true reverse-prefix splicing, residuality of
+the unchanged invariant quotient image, and simultaneous matching cells
+remain unverified until individually compiled and integrated in a later
+checkpoint. No result of those drafts is counted here.
