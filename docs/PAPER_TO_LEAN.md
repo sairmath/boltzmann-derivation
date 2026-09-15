@@ -19462,6 +19462,57 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 361: joint induction variables and state-kernel source map (2026-09-14)
+
+Base: verified C360 commit `a2c0cd3c212e000a7416f22f26c040bcc317caf9`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Proposition 7.5,
+proof part 3, printed pages 64--67, especially the decomposition before
+(7.14). The complete context and printed page 66 were reviewed in this run.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper dependency | Production module | Exact bridge |
+| --- | --- | --- |
+| Fix t_n and the two upper phases before (7.14) | `Definition75SmallestAtomTimePhaseBridge` | Original-source joint measurable equivalence, exact measures, head-dependent closed domain and ordinary Tonelli. |
+| Retained Definition-7.3 local factors for original C/O removal | `Definition75SmallestAtomRetainedKernelBridge` | Literal original presentations, retained kind/phase/time, local-fiber equality and raw-kernel comap. |
+| Remaining-variable updates in the reduced molecule | `Definition75SmallestOAtomStateUpdateTransport` | Exact outgoing-edge and retained-time writes, pointwise all-edge state commutation, and raw updated-state kernel commutation. |
+
+The 48 public names are registered once in each declaration ledger.
+These are source-linked proof dependencies, not complete numbered paper
+conclusions. Named volumes have exact product bridges with no scalar loss.
+
+The joint integral is ordinary nonnegative Lebesgue integration on the
+closed companion domain. It is not a factorization of singular Delta
+distributions or a replacement of strict endpoints. Retained local-fiber
+transport now covers either original C/O kind. State-update transport and
+the raw updated-state kernel theorem remain smallest-O-input-specific.
+All kernels are the existing strict regular-contact kernels. No equality
+between the removed C and O kernels is asserted.
+
+Remaining: original-source C/O state-update transport, fixed-state and
+scheduled-kernel composition, global associated-distribution identification,
+physical event/indicator recursion, and singular endpoint control. No full
+(7.13)--(7.16), Proposition 7.5 or Theorem 1 is claimed. Preserve external
+cutting/Fable ownership and the unrelated unstaged
+`docs/PARALLEL_WORK_SPLIT.md` edit. Local checkpoint only; no push.
+
+C361 verification receipt: all three production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. Staged ten-gate verification passed: 10,218 build jobs, 1,562
+production modules, 1,563 trust-scanned Lean files, 3,202 internal edges,
+12,423 public axiom-audited declarations and 14,576 blueprint names.
+Only `propext`, `Classical.choice` and `Quot.sound` occur in the permitted
+axiom surface. English checks passed for nineteen documents and link checks
+for 380 files with eleven local links. The standard script skipped the
+absent Examples target. Independent staged QA passed all ten paths,
+exact 48-name registration, source hashes/counts and scope calibration.
+
+The 649-line, 57,610-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`f40e3d1afd62bc0cfd8d6501a8cb007ae3620df3903f3f7b2c6a7dd173a5a988`.
+After saving this receipt, rerun the same gates on the final staged index
+before committing. Production source hashes remain unchanged.
+
 ## CYCLE 360: retained-kernel and generic-phase source map (2026-09-14)
 
 Base: C359 commit `e12df2108fd6befa55ea9bef30585436df2cfd79`.
