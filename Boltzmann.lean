@@ -1254,6 +1254,13 @@ import Boltzmann.Main.TimeJointSpatialRepresentative
 import Boltzmann.Main.UniformClassicalRestart
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
+import Boltzmann.Molecule.AllLineAtomPrefixBondOrientation
+import Boltzmann.Molecule.AllLineAtomPrefixLinePath
+import Boltzmann.Molecule.AllLineAtomPrefixParentAcyclic
+import Boltzmann.Molecule.AllLineAtomPrefixRawIncidence
+import Boltzmann.Molecule.AllLineAtomPrefixTraversal
+import Boltzmann.Molecule.AllLineAtomPrefixTraversalCoverage
+import Boltzmann.Molecule.AllLineAtomPrefixValence
 import Boltzmann.Molecule.AllODeletionNormalForm
 import Boltzmann.Molecule.AllParticleLineLifespanCoverage
 import Boltzmann.Molecule.AllParticleLineLifespanCoverageIsomorphism
@@ -1418,6 +1425,7 @@ import Boltzmann.Molecule.Definition73InputSignIsolation
 import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
 import Boltzmann.Molecule.Definition73LineTraversalEventReaders
 import Boltzmann.Molecule.Definition73LineTraversalPhasePath
+import Boltzmann.Molecule.Definition73LineTraversalPrefixReaders
 import Boltzmann.Molecule.Definition73LineTraversalRegularity
 import Boltzmann.Molecule.Definition73LineTraversalSuffixReaders
 import Boltzmann.Molecule.Definition73LiteralRadiusResidualPullback
@@ -1557,6 +1565,7 @@ import Boltzmann.Molecule.DeletedClusterGraph
 import Boltzmann.Molecule.DeletedClusterGraphComponents
 import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
 import Boltzmann.Molecule.DeletedClusters
+import Boltzmann.Molecule.DescendantClosedLineTraversalPrefix
 import Boltzmann.Molecule.DisjointUnion
 import Boltzmann.Molecule.DisjointUnionAtomFreeSummand
 import Boltzmann.Molecule.DisjointUnionAtomFreeSummandAuxiliaryClusters
