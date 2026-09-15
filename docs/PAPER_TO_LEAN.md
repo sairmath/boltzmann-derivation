@@ -19462,6 +19462,161 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 384: component clocks and strict-past history source map (2026-09-15)
+
+Based on verified C383 `d063b7c`.
+
+Locked source: arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+C838 maps Definitions 3.1--3.2 and Definition 7.3, printed pages 25--26
+and 64--67. C840/C844 map the original associated measure (7.5)--(7.6),
+Proposition 7.5 and Remark 7.6 on pages 64--67, without claiming those
+numbered conclusions. C839/C841/C843 map Definitions 3.7--3.8 and
+3.15--3.17 on pages 27--30. C842 maps the literal readiness clauses of
+Definition 3.17 on pages 29--30. Complete relevant contact, history,
+Footnote 6 and associated-measure context was reread before this node.
+
+C838 constructs exact measurable clock equivalences on all original edge
+phases, real atom times and bottom ends, independently for each COMPLETE
+edge-incidence component. Actual port ownership derives local C/O
+regularity in both directions. Ordinary all-bottom volume is preserved,
+including empty ends; no initial-link graph or cluster replaces components.
+
+C840 proves that existence of a complete matching regular state with a
+fixed difference between atom times in DISTINCT complete components is
+bottom-null. Two shifted witnesses are unshifted to the same bottom;
+proved complete-state uniqueness makes each real-shift section
+subsingleton. Measurable Fubini and the actual bottom measure-preserving
+map give nullity. A fixed countable difference set remains outside AE,
+then finite atom-pair intersections control EVERY matching complete state.
+C844 transports this result through the already proved exact time-event
+formula for the ORIGINAL full-star/all-real-time singular associated
+measure. In particular cross-component atom-time ties are null for this
+actual measure, not by pulling ambient time-null sets through Dirac mass.
+
+C839 proves ordered pair/normal collision locality strictly before the
+end of a closed trajectory prefix, and constructs the actual strict-event
+occurrence equivalence with literal times. It deliberately excludes the
+terminal boundary exposed in C383.
+
+C841 defines a literal history-only free continuation, equal to the
+entire closed history and freely transporting its terminal values after
+the endpoint. C843 derives ALL five original AdmissibleTrajectory fields
+from original admissibility; an AdmissibleHistory corollary eliminates its
+extension witness only in the proof, never in the trajectory data.
+Velocity discontinuities are exactly the original ones strictly before
+the terminal time. The affine breakpoint set is the original discrete set
+intersected with the strict prefix: no terminal singleton is adjoined and
+no false finite/closed consequence is drawn from discreteness. Position
+continuity and left velocity continuity derive the crossing-interval
+endpoint phase. Terminal time zero remains included.
+
+C842 constructs the actual reduction's finite set of atoms completed
+strictly before a query. Parent-time order implies strict precedence
+order and downward closure; each actual C atom is enabled, under the
+existing combinatorial predicate, at its own event time. This does not
+construct an admissible-history reduction or a governing oracle.
+
+Remaining frontier: same-component ties and general O grazing are NOT
+removed. The actual complete regular-extension event is not yet the
+physical indicator. General multi-event realization, maximal-piece/event
+bijections, normalized-label/bottom readers and a source-exact prescribed
+gate remain open. Strict-past history locality does not repair the old
+all-extensions terminal detector. The separate literal zero-layer band
+and empty-view convention below tau still require source reconciliation;
+no layer index is silently changed. C382's actual strict/closed endpoint
+measure equality is retained. Arbitrary fixed ends and the independent
+printed-minus/proof-plus input issue remain open. No Proposition 7.5,
+Proposition 7.2, Theorem 1 or whole-paper closure is claimed.
+
+- `Boltzmann/Molecule/Definition73ComponentClockCoordinates.lean`: 223 lines / 11,124 bytes;
+  SHA256 `6080596ebdcea41afc4f6023ed3acdb71c43c880f7736cb1c9dacf4e8b8840ce`.
+  - `Boltzmann.Molecule.definition73BottomComponentClockMeasurableEquiv`.
+  - `Boltzmann.Molecule.definition73AllEdgeComponentClockMeasurableEquiv`.
+  - `Boltzmann.Molecule.definition73AllEdgeComponentClockMeasurableEquiv_apply`.
+  - `Boltzmann.Molecule.measurePreserving_definition73BottomComponentClockMeasurableEquiv`.
+  - `Boltzmann.Molecule.measurable_definition73BottomComponentClock_joint`.
+  - `Boltzmann.Molecule.definition73BottomEndPhaseRestriction_componentClock`.
+  - `Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet_componentClock_iff`.
+- `Boltzmann/Molecule/StrictPrefixCollisionLocality.lean`: 135 lines / 6,164 bytes;
+  SHA256 `5000dff2591be557b50f2ec66e7211d88e28ab5eea5cb9986af41a790b21a90c`.
+  - `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.collisionAtPair_iff_of_lt`.
+  - `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictCollisionOccurrenceEquiv`.
+  - `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictCollisionOccurrenceEquiv_time`.
+- `Boltzmann/Molecule/Definition73ComponentTimeDifferenceNullity.lean`: 275 lines / 15,799 bytes;
+  SHA256 `3ec983b5e6b5c058c2363e5f9951608bfeb0e242106afe2442f54391f67fe953`.
+  - `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.volume_definition73RegularTimeExtensionBottomSet_fixedDifference`.
+  - `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.volume_definition73RegularTimeExtensionBottomSet_countableDifferences`.
+  - `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_regularContact_avoids_componentTimeDifferences`.
+- `Boltzmann/Molecule/HistoryFreeContinuation.lean`: 143 lines / 6,883 bytes;
+  SHA256 `dccbbeac72f4389801e6b525e159b52526d2b068d20aa2cd4c4c1aff677df3a9`.
+  - `Boltzmann.HardSphere.historyFreeContinuation`.
+  - `Boltzmann.HardSphere.restrictTrajectory_historyFreeContinuation`.
+  - `Boltzmann.HardSphere.historyFreeContinuation_apply_of_ge`.
+  - `Boltzmann.HardSphere.velocityContinuousAt_historyFreeContinuation_of_ge`.
+  - `Boltzmann.HardSphere.collisionAt_historyFreeContinuation_iff`.
+- `Boltzmann/Molecule/AssociatedReductionCompletedBefore.lean`: 85 lines / 4,024 bytes;
+  SHA256 `a9ca130d3356383dcb1cce5c4161acd058ac3f0f5693f85114d9587ed0bee159`.
+  - `Boltzmann.Molecule.AssociatedTopologicalReduction.completedBefore`.
+  - `Boltzmann.Molecule.AssociatedTopologicalReduction.eventTime_lt_of_precedes`.
+  - `Boltzmann.Molecule.AssociatedTopologicalReduction.completedBefore_descendant_closed`.
+  - `Boltzmann.Molecule.AssociatedTopologicalReduction.isEnabledNextCollisionAtom_completedBefore`.
+- `Boltzmann/Molecule/HistoryFreeContinuationAdmissibility.lean`: 213 lines / 10,625 bytes;
+  SHA256 `c25b0b7b9c9592396d086db3bc0c0aa6770eedd384c1b94286129ed4ba54c321`.
+  - `Boltzmann.HardSphere.piecewiseAffineParticle_historyFreeContinuation`.
+  - `Boltzmann.HardSphere.velocityDiscontinuityTimes_historyFreeContinuation`.
+  - `Boltzmann.HardSphere.admissibleTrajectory_historyFreeContinuation`.
+  - `Boltzmann.HardSphere.admissibleTrajectory_historyFreeContinuation_of_history`.
+- `Boltzmann/Molecule/Definition73ComponentTimeDifferenceMeasure.lean`: 110 lines / 5,831 bytes;
+  SHA256 `18cb87246871ef6bbc9bb8ea44a67c996295fa8950e0d3fa09cd23a36ed7dcbb`.
+  - `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedMeasure_countableDifferences_eq_zero`.
+  - `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73FullRegularAssociatedMeasure_avoids_componentTimeDifferences`.
+  - `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73FullRegularAssociatedMeasure_componentTimes_ne`.
+
+Seven modules contain 1,184 lines / 60,450 bytes: twenty-nine public
+declarations (five definitions, twenty-four theorems) and nine private
+theorems. All seven ignored prototypes passed strict Lean with trust zero,
+warnings as errors and autoImplicit false. An abstract literal bottom
+reader isolates component-pulse elaboration; private shift-section
+factoring and typed measurable events avoid quotient normalization at
+default resources. Literal-function readers and endpoint equalities were
+made explicit. No premise was strengthened, no conclusion weakened, no
+resource limit increased and no linter disabled. Production, umbrella and
+staged full-gate evidence is recorded before committing.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the existing ten-minute heartbeat
+remains active. No push, worker merge or usage reset is part of this node.
+
+C384 preflight and independent saved-blob receipt:
+- Base commit: `d063b7c9b141ad5793ba78e1ad27c2ff3b82404d`.
+- Reviewed staged tree: `2bda4c2c99cc7520fcbbc99db1006ece9086cda8`.
+- All seven production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and eight empty logs.
+- The stable-stage full preflight passed all ten checks: 10,353 build jobs,
+  1,697 modules, 1,698 trust-audited Lean files, 3,456 internal import edges,
+  12,978 public axiom-audit declarations and 15,131 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c384.Dlbon7/verify-preflight.log`;
+  653 lines / 57,914 bytes; SHA256
+  `f2ec92ce2997afe72232a937ae40ee79c730058449e71cb01fbab1efe41e2c5f`.
+- Independent immutable saved-blob QA passed the exact fourteen-path scope,
+  seven source hashes, 1,184-line / 60,450-byte census, twenty-nine public
+  names and nine private theorems, exact registration in both complete
+  duplicate-free registries, source fidelity and historical preservation.
+- Component-nullity and its actual singular-measure transfer, strict-past
+  locality, all five free-continuation admissibility fields, and actual
+  combinatorial readiness were checked without physical-indicator claims.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
 ## CYCLE 383: one-collision and closed-history source map (2026-09-15)
 
 Based on verified C382 `27f4a54`.

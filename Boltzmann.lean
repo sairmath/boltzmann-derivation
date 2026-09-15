@@ -1269,6 +1269,7 @@ import Boltzmann.Molecule.AssociatedReductionAdjacency
 import Boltzmann.Molecule.AssociatedReductionClockOrigin
 import Boltzmann.Molecule.AssociatedReductionCollisionContact
 import Boltzmann.Molecule.AssociatedReductionCollisionPair
+import Boltzmann.Molecule.AssociatedReductionCompletedBefore
 import Boltzmann.Molecule.AssociatedReductionContactConstraints
 import Boltzmann.Molecule.AssociatedReductionIsoTransport
 import Boltzmann.Molecule.AssociatedReductionOverlapPair
@@ -1337,6 +1338,9 @@ import Boltzmann.Molecule.Definition73CausalHistoryIncoming
 import Boltzmann.Molecule.Definition73CompatibleInsertionSwapCovariance
 import Boltzmann.Molecule.Definition73CompatibleKernelFullness
 import Boltzmann.Molecule.Definition73CompatibleOutputInsertion
+import Boltzmann.Molecule.Definition73ComponentClockCoordinates
+import Boltzmann.Molecule.Definition73ComponentTimeDifferenceMeasure
+import Boltzmann.Molecule.Definition73ComponentTimeDifferenceNullity
 import Boltzmann.Molecule.Definition73ConditionalHistoryCoordinates
 import Boltzmann.Molecule.Definition73ConditionalHistoryVolume
 import Boltzmann.Molecule.Definition73DescendantKernelRecursion
@@ -1522,6 +1526,8 @@ import Boltzmann.Molecule.FixedEndMarkEndpoints
 import Boltzmann.Molecule.Governing
 import Boltzmann.Molecule.GoverningGateNaturality
 import Boltzmann.Molecule.GoverningSoundness
+import Boltzmann.Molecule.HistoryFreeContinuation
+import Boltzmann.Molecule.HistoryFreeContinuationAdmissibility
 import Boltzmann.Molecule.Incidence
 import Boltzmann.Molecule.InitialLink
 import Boltzmann.Molecule.InitialLinkBoundaryConvention
@@ -1656,6 +1662,7 @@ import Boltzmann.Molecule.Remark513OrbitAverage
 import Boltzmann.Molecule.Remark513OrbitTransport
 import Boltzmann.Molecule.RootDescent
 import Boltzmann.Molecule.RootDescentLabels
+import Boltzmann.Molecule.StrictPrefixCollisionLocality
 import Boltzmann.Molecule.Submolecule
 import Boltzmann.Molecule.TopologicalReduction
 import Boltzmann.Molecule.TrajectoryPieceEmbedding
