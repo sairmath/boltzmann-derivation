@@ -14473,6 +14473,135 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 375: growing-history assembly and conditional-event handoff (2026-09-15)
+
+Base: verified C374 commit `32e0bd7569f581b4c1a10582403c3e62f6779e02`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 (7.3)--(7.6) and
+Proposition 7.5's conditional finite construction (7.10)--(7.16),
+printed pages 64--67. The complete relevant context was reread in the
+resumed run; a further independent source audit checked all four pages
+and visually rechecked the printed formulas. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition73RegularJointHistoryAssembly` independently defines the full
+scheduled history boundary by composing actual single-entry history kernels
+at the chart of the actual bottom seed. The previously proved finite-list
+transport identifies this construction with the raw boundary pushforward.
+Bottom volume then gives the actual dependent history measure, its equality
+with the regular joint pushforward, inverse reconstruction, s-finiteness and
+the literal lower-integral formula.
+
+`Definition73CausalHistoryIncoming` defines a reduced input prefix containing
+all bottom phases and only earlier output phase pairs, not stored times.
+For each incoming port, the actual inverse edge address is either a bottom
+end or the unique output slot of an earlier atom. The strict earlier index
+is derived from the real shared-edge parent relation and schedule. Exact
+coordinate reconstruction proves the incoming-pair equality and factorization
+of the ACTUAL local output kernel through this reduced prefix. No independent
+incoming copy, default future phase or time agreement is assumed.
+
+`Definition75RegularConditionalEvent` proves, for EVERY bottom input, that
+gluing the conditional fiber restricted by an event's exact preimage yields
+the raw boundary fiber restricted to that event. Its mass is exactly the
+existing regular-extension indicator. The coefficient is proved pointwise
+from genuine zero/Dirac fibers, never inferred from C374's aggregate integral.
+An arbitrary measurable real-time set gives the corresponding literal
+conditional integral without altering its endpoints.
+
+`Definition73GrowingHistoryCoordinates` retains complete ordered phase
+pairs AND event times in every visited prefix. Literal `Fin.snoc` appends
+one output, and the exact history and original-state update squares commute
+with taking the next prefix. The full count is included; the terminal
+measurable equivalence reconstructs every atom output and time, including
+the empty-atom case. Forgetting times is a separate local-input projection,
+not a change to the growing output carrier.
+
+`Definition73GrowingHistoryStepKernel` constructs the actual local law on
+that full prefix through the proved causal input projection. Coupling the
+prefix deterministically with this actual local output and appending it
+gives the changing-carrier step. Actual s-finiteness is established before
+the product-fiber formulas. The proved one-step square uses the actual raw
+local measure and exact update geometry, not an assumed intertwining law.
+
+`Definition73GrowingHistoryRecursion` independently iterates those changing-
+carrier steps from the bottom and an empty output history. It proves
+s-finiteness and equality with the actual whole-history fold stopped at the
+SAME prefix length, for arbitrary initial full histories. The terminal
+inverse chart recovers the literal full history-boundary construction.
+This is a genuine independent recursion equivalence, not a definition of
+the growing kernel as a projected raw kernel.
+
+Six modules contain 1,212 lines / 63,375 bytes and forty-four public
+declarations: twelve definitions, two carrier abbreviations and thirty
+theorems; seven helpers remain private. All six prototypes passed strict
+default-resource compilation and independent semantic/API review.
+Engineering repairs split the actual dependent address match, exposed
+`Fin.snoc`'s constant output family and the inverse measurable function,
+evaluated the constant-one function, removed an unused integral binder,
+and applied the exact product-integral equality directly with its genuine
+kernel arguments. No statement was weakened and no resource limit raised.
+C780--C782 promote byte-identically; the other promotions only normalize
+imports into their exact production modules.
+
+All literal bottom ends, including empty ends, all original atom identities,
+C/O kinds, shared edges, ordered phases, real times, real diameters and
+natural dimensions are retained. The constructions use the actual path
+certificate, presentation family and legitimate child-before-parent schedule.
+Zero fibers keep their mass. Neither local nor global Markov normalization
+is assumed. The stopped-prefix theorem does NOT project a completed future
+composition to recover an earlier marginal; later zero fibers may kill mass.
+
+The pointwise regular-extension indicator is not the paper's physical
+prescribed-dynamics indicator. The history measures remain singular and are
+not replaced by ordinary output volume. Strict, closed, ordered and no-tie
+domains are not identified. Physical grazing, endpoint/tie nullity, physical
+realization and its converse, head deletion, and arbitrary fixed-end E_*
+disintegration remain separate.
+
+The source audit identifies the next substantive global-Delta bridge:
+at fixed bottom data, construct the actual simultaneous chart of the four
+PRINTED vector residuals and separation radius at each atom. The derived
+causal input dependence makes this chart triangular. An exact injectivity/
+measurable-embedding argument and the product radial-flux Jacobian are still
+required to compare a separately defined residual-Dirac pullback with the
+causal construction. Naming an iterated measure is not that comparison.
+The incoming-position surface formula cannot be used under a preceding
+singular prefix measure; its ordinary incoming-position volume premise
+must be respected. No new such coarea assertion is made here.
+The external epsilon prefactor and printed (7.8) input-sign boundary remain
+unchanged. No Proposition 7.5, Proposition 7.2 or Theorem 1 is claimed closed.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion stays unstaged; both external
+worker worktrees are untouched. The same ten-minute heartbeat remains active.
+No push, usage reset or external-worker merge is part of this checkpoint.
+
+C375 verification receipt: all six production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all seven strict logs are empty. The stable-index
+preflight passed all ten gates: 10,293 build jobs; 1,637 modules;
+1,638 trust-scanned Lean files; 3,341 internal edges; 12,736 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+14,889 blueprint declarations; nineteen English documents; 381 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent immutable saved-blob QA passed the exact thirteen paths, all
+forty-four new names exactly once in both complete duplicate-free registries,
+six frozen hashes, seven excluded private helpers, and all byte-exact or
+import-only prototype comparisons. Final proof repairs retain all theorem
+statements, actual carriers and measures. The unrelated work-split insertion
+remains the sole unstaged tracked change.
+
+The preflight log has 652 lines / 57,845 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`5ce7393509fa5f39aae2d99d7d5ffaac245ca08e96d403eaa54dc38979e0abb7`.
+After this receipt, rerun all gates and independent saved-blob QA on the
+stable final staged index before committing locally. C785 printed-vector
+residual work is compiled and independently audited ignored scratch;
+C786--C788 local/global residual coordinates and direct growing-integral
+work remain outside this checkpoint's freeze and verification claim.
+
 ## CYCLE 374: history-coordinate and local-factor handoff (2026-09-15)
 
 Base: verified C373 commit `4fbfaaff6043f6525243555a46ca727ae306adfa`.
