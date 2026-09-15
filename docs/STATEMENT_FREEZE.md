@@ -23221,6 +23221,96 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 364: incoming aggregate statement freeze (2026-09-14)
+
+Base: verified C363 commit `0b107fb68c9c90485802b8403ce5694abfafe4ba`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and equations (7.3)--(7.6),
+printed pages 64--65, and Proposition 7.5's local radial/time calculation
+in (7.15), printed page 66. Complete printed pages 64--67 were reread and
+page 66 visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All source paths below are relative to `Boltzmann/Molecule/`.
+
+| Source | Lines | Bytes | Public declarations | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `Definition73RadialContactKernel.lean` | 118 | 5828 | 7 | `ec2f3875f2ac05066a87e8c633566f93553e60ed3ab1d1e3e7845c214b6c2068` |
+| `Definition73IncomingSpatialCoarea.lean` | 95 | 4421 | 2 | `f88c7c2fde585c2516e4e0edcb9619d8e2e343404feb806e5bee46b04fcfab18` |
+| `Definition73RadialSpatialTimeInversion.lean` | 104 | 4828 | 2 | `a91ddc2818fff14d8bdb718f3eeccdc813aea4fba9fd3d2585bf906ae37a0de0` |
+| `Definition73RadialIncomingDisintegrationAggregate.lean` | 132 | 6739 | 3 | `3542f7b820f5dd9bb221a277f37ecea332fd4592876128e9012f49cfc5a97b5d` |
+| `Definition73RadiusExtractionScalar.lean` | 95 | 4304 | 4 | `49a865eb99edc08ecdcd372f8abe29c0f91a780fa983c8f94ffb5cc92ab5094d` |
+| `Definition73RadialSpatialDilation.lean` | 90 | 4130 | 2 | `b7661260d67d7956b779cc405b3e17d14a2d981a80cab898a74deda401dd5b68` |
+
+Total: 634 lines / 30,250 bytes and twenty explicit public names. There
+are two public definitions and eighteen theorems, no generated fields.
+Exclude the three private C721 sphere-kernel helpers. Promotion changes
+only imports in C724/C726; other sources equal their reviewed prototypes.
+
+The contact kernel retains all natural dimensions and all real radii.
+Its fiber is the original ofReal(epsilon^(d-1))-weighted sphere pushforward,
+including totalized nonpositive-radius cases. Kernel s-finiteness and
+fiberwise finiteness do not imply a radius-uniform finite-kernel bound.
+
+Spatial translation and radius/time inversion retain arbitrary dimensions,
+velocities and real times. Coarea and the aggregate theorem add exactly
+0 < d. All tests are jointly measurable and ENNReal-valued; no integrability
+or finite-value condition is imposed. The positive-radius outer measure is
+ordinary restricted real volume, explicitly bridged from subtype comap.
+The contact support theorem, not aggregate equality, replaces norm(r) by rho.
+
+The extraction scalar is exactly the integral on (1,2), with endpoint-power
+bounds, for all dimensions and epsilon > 0. Its cancellation theorem has
+no finiteness premises on either compared value. Spatial/time dilation has
+only a > 0, retaining every real epsilon and velocity; its coefficient a^d
+comes from ordinary spatial volume, with no extra singular-time Jacobian.
+
+The aggregate theorem permits arbitrary measurable radius-dependent tests.
+It is not a fixed-radius theorem and does not infer a termwise identity
+from aggregate equality. Incoming domains are strictly negative inner
+products; all times remain real, without an imposed chronological window.
+The radial-time fiber receives no extra ordinary time volume. Contact
+fibers already contain the radius^(d-1) factor and unnormalized sphere area.
+
+The global Definition-7.3 Delta product and (7.6) operator remain
+unconstructed. The Definition-3.23 associated integral is not a replacement.
+Initial seed independence, singular endpoint/exceptional-set control and
+physical-indicator recursion remain open. No complete (7.13)--(7.16),
+Proposition 7.5, Proposition 7.2 or Theorem 1 is claimed.
+
+Ignored `ScratchC727Definition73RadialContactTimeDilation.lean` is an
+uncompiled next-cycle draft, excluded from this freeze and result count.
+Review and strictly compile its actual incoming surface/time dilation
+before using it. Then apply the aggregate theorem to the radius-rescaled
+test supported on (1,2), prove both sides share the actual scalar, and use
+the proved infinity-safe cancellation. No a.e.-radius extraction is allowed.
+
+Preserve Claude's reserved cutting worktree, Fable's assignment, and the
+unrelated 41-line work-split edit unstaged. Root owns production, registries,
+verification and Git. Local checkpoint only; no push or usage reset.
+
+C364 verification receipt: all six production modules and the generated
+umbrella passed explicit --trust=0 compilation with warnings as errors
+and autoImplicit false; all seven strict logs are empty. The staged ten-gate
+preflight passed with 10,235 build jobs, 1,579 modules, 1,580 trust-scanned
+Lean files and 3,232 internal import edges. The public audit passed for
+12,498 declarations, using only Classical.choice, Quot.sound and propext;
+the blueprint check passed for 14,651 names. English checks passed for
+nineteen documents and links for 380 files with eleven local links.
+The absent Examples target was explicitly skipped, not claimed compiled.
+Independent initial saved-blob QA passed all thirteen intended paths,
+twenty exact registrations, source hashes, promotion deltas and scope.
+
+The 652-line, 57,840-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`7fa6885bccb2ed3819a99d648f2416e52a7bd1f700cfc61c8071d0dec16b12bf`.
+After saving this receipt, rerun all gates on the stable final staged index
+before committing. All six frozen production source hashes remain unchanged.
+
+C728 is assigned as a separate ignored-scratch continuation for the actual
+fixed-radius rescaled-test application, depending on the uncompiled C727
+surface/time dilation. Neither continuation is part of this production
+freeze, the twenty-name census or the completed-results claim.
+
 ## CYCLE 363: head-boundary and radial-measure statement freeze (2026-09-14)
 
 Base: verified C362 commit `07e41f1d1c57d9450893aa654b3400a42eeca147`.
