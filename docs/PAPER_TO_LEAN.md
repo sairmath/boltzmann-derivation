@@ -19462,6 +19462,169 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 385: exact traversal and trajectory source map (2026-09-15)
+
+Based on verified C384 `f7c8afd`.
+
+Locked source: arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+C845/C847 map equations (1.2)--(1.3), Definition 3.7 and the actual
+collision construction in Proposition 7.5, printed pages 4, 27 and 66--67.
+C846/C849/C850 map Definition 3.1(2)/(5c), Definitions 3.7--3.8,
+Definition 7.3 and Remark 7.4(1), printed pages 25--28 and 64--67.
+C848 maps the literal trajectory/history boundary in Definitions 3.7--3.8
+and 3.15--3.17, printed pages 27--30. Complete relevant locked contact,
+line/lifespan and associated-measure context was reread; the auxiliary
+total-order sector and whole strict partial-order domain are not conflated.
+
+C845 embeds the actual two-particle collision at two specified labels of
+an arbitrary N-particle configuration. Every bystander follows its own
+initial free-flight phase. All-time coordinate readers and the complete
+initial configuration are exact, including the incoming event at zero.
+Positive diameter and strict radius contact derive the actual ordered
+CollisionAtPair: exactly those two velocities jump, and the original
+normal and joint outgoing law are retained. C847 derives all five global
+admissibility fields and the exact singleton velocity-discontinuity set.
+No nonoverlap or exclusion of incidental geometric contacts is imposed.
+
+C846 constructs a literal real-time path by structural recursion along
+the ORIGINAL LineTraversal, retaining each serial edge, atom and parent
+bond. The incoming value is chosen at the event. Strict parent-time order
+gives the actual head outgoing germ; complete regular C-data and original
+serial-edge uniqueness derive each position join and global position
+continuity along the path. No supplied phase or join equality is used.
+
+C849 proves velocity left continuity and the original particlewise
+free-flight property on the literal nonnegative restriction of this path.
+The finite traversal atom list supplies the exact real event-time set;
+its injective-coercion preimage is finite. Negative times are not clamped
+to zero. These two facts need no contact or order hypothesis and do not
+assert that all recorded events are realized. Their Fin 1 packaging is
+explicitly the displayed path, not a replacement for the full molecule.
+
+C850 chooses a complete nodup traversal from the EXISTING line-path
+certificate, retaining exact owned-edge coverage. Its starting atom is
+proved unique; independence of the whole chosen traversal is not claimed.
+All lines, including singleton empty lines, assemble via the genuine
+normalized label equivalence into an actual RawTrajectory d M.lineCount.
+The zero-time configuration is exactly the existing normalized bottom
+configuration under nonnegative atom times, derived in the whole strict
+real domain when the lowest layer is positive. At each line's ACTUAL
+input start time the original lifespan bound and strict layer inequality
+derive the positive-clock free transport of that bottom phase. This is
+not a replacement for the separately printed minus-shift input function.
+
+C848 identifies the COMPLETE closed-horizon collision-occurrence carrier
+of the literal free history continuation with the original strict-past
+occurrence carrier. Both maps preserve exact event times. Terminal zero
+is included, with both carriers empty. No finite-event assertion,
+maximal-piece equivalence, history oracle or layer reindexing is used.
+
+Remaining frontier: the general all-line path is now constructed with
+exact initial readers, but its complete global admissibility, actual
+collision law, maximal-piece/event bijections and prescribed-dynamics
+realization still require proof. No generic reduction's external-label
+alignment has thereby been inferred. Same-component time ties and general
+O grazing remain open; C384 only excludes cross-component differences.
+C382's actual singular strict/closed endpoint equality remains valid.
+The complete regular-extension event is not yet the physical indicator.
+The all-extensions terminal-history detector, literal zero-layer band,
+arbitrary fixed ends and independent printed-minus/proof-plus input issue
+are not repaired by this construction. No Proposition 7.5, Proposition
+7.2, Theorem 1 or whole-paper closure is claimed.
+
+- `Boltzmann/Molecule/Definition73PairCollisionTrajectory.lean`: 191 lines / 9,692 bytes;
+  SHA256 `320a35fc4dc9fffe61230729a9e14d9abb549f1021bde09e102a2b6f522c6855`.
+  - `Boltzmann.Molecule.definition73PairCollisionTrajectory`.
+  - `Boltzmann.Molecule.definition73PairCollisionTrajectory_first`.
+  - `Boltzmann.Molecule.definition73PairCollisionTrajectory_second`.
+  - `Boltzmann.Molecule.definition73PairCollisionTrajectory_of_ne`.
+  - `Boltzmann.Molecule.definition73PairCollisionTrajectory_zero`.
+  - `Boltzmann.Molecule.continuous_trajectoryPosition_definition73PairCollisionTrajectory`.
+  - `Boltzmann.Molecule.collisionAtPair_definition73PairCollisionTrajectory`.
+- `Boltzmann/Molecule/Definition73LineTraversalPhasePath.lean`: 256 lines / 13,182 bytes;
+  SHA256 `beb278f556dfca7ebbb26059d29ed171ea62bc679bf3966d6062c9cff11f08a7`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.headUpperEdge`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.headUpperEdge_serial`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_of_le`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_right_germ`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_tendsto_right`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.continuous_position_definition73PhasePath_of_regular`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_nonnegative_of_le`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_nonnegative_tendsto_right`.
+- `Boltzmann/Molecule/Definition73PairCollisionAdmissibility.lean`: 177 lines / 9,341 bytes;
+  SHA256 `cb7ca28c74154f35d97a53a7478172028bc6f0b181e420955cd1d692c4f67652`.
+  - `Boltzmann.Molecule.piecewiseAffineParticle_definition73PairCollisionTrajectory`.
+  - `Boltzmann.Molecule.velocityLeftContinuousAt_definition73PairCollisionTrajectory`.
+  - `Boltzmann.Molecule.velocityContinuousAt_definition73PairCollisionTrajectory_of_ne`.
+  - `Boltzmann.Molecule.velocityDiscontinuityTimes_definition73PairCollisionTrajectory`.
+  - `Boltzmann.Molecule.admissibleTrajectory_definition73PairCollisionTrajectory`.
+- `Boltzmann/Molecule/HistoryFreeContinuationOccurrences.lean`: 79 lines / 3,233 bytes;
+  SHA256 `e22676fadd893c8c7fe1c82226ebac5bf401426dbec05068e7596b64cd22be51`.
+  - `Boltzmann.HardSphere.historyFreeContinuationCollisionOccurrenceEquiv`.
+  - `Boltzmann.HardSphere.historyFreeContinuationCollisionOccurrenceEquiv_time`.
+  - `Boltzmann.HardSphere.historyFreeContinuationCollisionOccurrenceEquiv_symm_time`.
+- `Boltzmann/Molecule/Definition73LineTraversalRegularity.lean`: 173 lines / 8,573 bytes;
+  SHA256 `5eaa7b959a6fdacea456e61c4e7bc9bd4b39c2ed8e5fb3cfca0ae5aea37d5791`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.velocityLeftContinuousAt_definition73PhasePath_nonnegative`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.piecewiseAffineParticle_definition73PhasePath_nonnegative`.
+- `Boltzmann/Molecule/Definition73AssembledLineTrajectory.lean`: 188 lines / 10,385 bytes;
+  SHA256 `0dc3d93d61a30f92f2a73ddb47dc62033e7fdfd05253ca9b7f19593f66e3285b`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73CertifiedLineTraversal`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73CertifiedLineTraversal_start_eq`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73LinePhasePath`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_line`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73LinePhasePath_of_empty`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_zero`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_zero_of_realDomain`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_inputStart_of_realDomain`.
+
+Six modules contain 1,064 lines / 54,406 bytes: thirty-five public
+declarations (seven definitions, twenty-eight theorems) and six private
+theorems. All six ignored prototypes passed strict Lean with trust zero,
+warnings as errors and autoImplicit false. Explicit all-time coordinate
+readers replace broad unfolding in the selected-particle proofs; exact
+pointwise branch congruence closes continuous path gluing, and explicit
+filter monotonicity retains the same right/left neighborhoods. No
+mathematical premise or conclusion changed, no resource limit increased
+and no linter was disabled. Production, umbrella and stable-stage full
+verification evidence is recorded before committing.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the existing ten-minute heartbeat
+remains active. No push, worker merge or usage reset is part of this node.
+
+C385 preflight and independent saved-blob receipt:
+- Base commit: `f7c8afd8d86511eff951dadfe224122df2709d0a`.
+- Reviewed staged tree: `feed0cc945ecd84d0259166209128bad47f43cf3`.
+- All six production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and seven empty logs.
+- The stable-stage full preflight passed all ten checks: 10,359 build jobs,
+  1,703 modules, 1,704 trust-audited Lean files, 3,469 internal import edges,
+  13,013 public axiom-audit declarations and 15,166 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c385.ujrxJi/verify-preflight.log`;
+  652 lines / 57,831 bytes; SHA256
+  `958bec5e2f4040d8d1842a08e44d1a2bcee4114b6636187ebf184c78c331f880`.
+- Independent immutable saved-blob QA passed the exact thirteen-path scope,
+  six source hashes, 1,064-line / 54,406-byte census, thirty-five public
+  names and six private theorems, exact registration in both complete
+  duplicate-free registries, source fidelity and historical preservation.
+- Actual selected-pair admissibility, line traversal regularity, full line
+  assembly and exact positive-clock initial readers, and complete history
+  occurrence carriers were checked without a physical-indicator claim.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
 ## CYCLE 384: component clocks and strict-past history source map (2026-09-15)
 
 Based on verified C383 `d063b7c`.

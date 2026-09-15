@@ -37122,6 +37122,110 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 385: actual all-line paths and selected-pair admissibility (2026-09-15)
+
+Based on verified C384 `f7c8afd`.
+
+C845 embeds the actual two-particle collision at two specified labels of
+an arbitrary N-particle configuration. Every bystander follows its own
+initial free-flight phase. All-time coordinate readers and the complete
+initial configuration are exact, including the incoming event at zero.
+Positive diameter and strict radius contact derive the actual ordered
+CollisionAtPair: exactly those two velocities jump, and the original
+normal and joint outgoing law are retained. C847 derives all five global
+admissibility fields and the exact singleton velocity-discontinuity set.
+No nonoverlap or exclusion of incidental geometric contacts is imposed.
+
+C846 constructs a literal real-time path by structural recursion along
+the ORIGINAL LineTraversal, retaining each serial edge, atom and parent
+bond. The incoming value is chosen at the event. Strict parent-time order
+gives the actual head outgoing germ; complete regular C-data and original
+serial-edge uniqueness derive each position join and global position
+continuity along the path. No supplied phase or join equality is used.
+
+C849 proves velocity left continuity and the original particlewise
+free-flight property on the literal nonnegative restriction of this path.
+The finite traversal atom list supplies the exact real event-time set;
+its injective-coercion preimage is finite. Negative times are not clamped
+to zero. These two facts need no contact or order hypothesis and do not
+assert that all recorded events are realized. Their Fin 1 packaging is
+explicitly the displayed path, not a replacement for the full molecule.
+
+C850 chooses a complete nodup traversal from the EXISTING line-path
+certificate, retaining exact owned-edge coverage. Its starting atom is
+proved unique; independence of the whole chosen traversal is not claimed.
+All lines, including singleton empty lines, assemble via the genuine
+normalized label equivalence into an actual RawTrajectory d M.lineCount.
+The zero-time configuration is exactly the existing normalized bottom
+configuration under nonnegative atom times, derived in the whole strict
+real domain when the lowest layer is positive. At each line's ACTUAL
+input start time the original lifespan bound and strict layer inequality
+derive the positive-clock free transport of that bottom phase. This is
+not a replacement for the separately printed minus-shift input function.
+
+C848 identifies the COMPLETE closed-horizon collision-occurrence carrier
+of the literal free history continuation with the original strict-past
+occurrence carrier. Both maps preserve exact event times. Terminal zero
+is included, with both carriers empty. No finite-event assertion,
+maximal-piece equivalence, history oracle or layer reindexing is used.
+
+Remaining frontier: the general all-line path is now constructed with
+exact initial readers, but its complete global admissibility, actual
+collision law, maximal-piece/event bijections and prescribed-dynamics
+realization still require proof. No generic reduction's external-label
+alignment has thereby been inferred. Same-component time ties and general
+O grazing remain open; C384 only excludes cross-component differences.
+C382's actual singular strict/closed endpoint equality remains valid.
+The complete regular-extension event is not yet the physical indicator.
+The all-extensions terminal-history detector, literal zero-layer band,
+arbitrary fixed ends and independent printed-minus/proof-plus input issue
+are not repaired by this construction. No Proposition 7.5, Proposition
+7.2, Theorem 1 or whole-paper closure is claimed.
+
+Six modules contain 1,064 lines / 54,406 bytes: thirty-five public
+declarations (seven definitions, twenty-eight theorems) and six private
+theorems. All six ignored prototypes passed strict Lean with trust zero,
+warnings as errors and autoImplicit false. Explicit all-time coordinate
+readers replace broad unfolding in the selected-particle proofs; exact
+pointwise branch congruence closes continuous path gluing, and explicit
+filter monotonicity retains the same right/left neighborhoods. No
+mathematical premise or conclusion changed, no resource limit increased
+and no linter was disabled. Production, umbrella and stable-stage full
+verification evidence is recorded before committing.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the existing ten-minute heartbeat
+remains active. No push, worker merge or usage reset is part of this node.
+
+C385 preflight and independent saved-blob receipt:
+- Base commit: `f7c8afd8d86511eff951dadfe224122df2709d0a`.
+- Reviewed staged tree: `feed0cc945ecd84d0259166209128bad47f43cf3`.
+- All six production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and seven empty logs.
+- The stable-stage full preflight passed all ten checks: 10,359 build jobs,
+  1,703 modules, 1,704 trust-audited Lean files, 3,469 internal import edges,
+  13,013 public axiom-audit declarations and 15,166 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c385.ujrxJi/verify-preflight.log`;
+  652 lines / 57,831 bytes; SHA256
+  `958bec5e2f4040d8d1842a08e44d1a2bcee4114b6636187ebf184c78c331f880`.
+- Independent immutable saved-blob QA passed the exact thirteen-path scope,
+  six source hashes, 1,064-line / 54,406-byte census, thirty-five public
+  names and six private theorems, exact registration in both complete
+  duplicate-free registries, source fidelity and historical preservation.
+- Actual selected-pair admissibility, line traversal regularity, full line
+  assembly and exact positive-clock initial readers, and complete history
+  occurrence carriers were checked without a physical-indicator claim.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
 ## CYCLE 384: actual cross-component nullity and admissible history continuation (2026-09-15)
 
 Based on verified C383 `d063b7c`.
