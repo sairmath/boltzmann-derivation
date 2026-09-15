@@ -7,32 +7,36 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C397 milestone, based on verified C396 `e960ddc`, completes
-WHOLE actual assembled-trajectory equality for every certified AllODeletion.
-Presentation independence and genuine target-port readers derive retained
-regularity. Every intermediate family is constructed from actual valence
-and serial partners. The recursively transported phase/time state retains
-strict parent order, and the EXISTING all-O normalized labels compose
-exactly with the explicit finite particle-count casts.
-Canonical existence on FULL well-formed sources now gives an actual terminal
-C-molecule with a regular ordered state and exactly the source trajectory.
-Any two actual terminal choices agree on original physical particle indices.
-Fullness is used only for that existence consumer, not for transport of an
-actual deletion or as a repair of unsupported fixed-end sites.
-The entire original strict time domain is preserved through real retained
-clocks and actual AtomLayer casts. Time injectivity is a SEPARATE inherited
-property, never inferred from D. Empty lines and zero-step deletion remain.
-Next connect the actual C outgoing local-kernel surface calculation to
-ordinary phase-volume nonsingularity, then propagate to the actual pre-tie
-live-phase law. C396 supplies the O local result; this checkpoint supplies
-no C marginal or same-component singular tie-nullity claim.
-C395's original-bounds prefix reduction remains distinct from Footnote 6:
-no silent layer-k+1 to highest-k merge, and no zero-layer collision erasure.
-No prescribed-flow indicator, history oracle or governing certificate is
-identified. Physical grazing, arbitrary-reduction labels, fixed-end
-operators and printed-minus/proof-plus input remain open.
+The C398 milestone, based on verified C397 `643470f`, proves
+the actual local C outgoing-phase marginal is dominated by ordinary pair-
+phase volume, using the literal surface measure, fixed-normal collision
+involution and genuine reversed-flux zero/Dirac bound. C/O outgoing AC
+propagates from arbitrary AC input measures, without normalization or
+finiteness premises. This is LOCAL; actual history inputs are not yet AC.
+
+An actual earliest repeated atom time now has a literal strict-past
+selection with derived descendant closure and selected-only injectivity.
+Even NONINJECTIVE original clocks in whole D give this actual prefix a
+complete associated reduction on the FULL ORIGINAL layer horizon.
+No global time-injectivity premise, replacement tuple or chosen prefix
+alignment is introduced. A shortened Footnote 6 certificate does not follow.
+
+Next prove actual scheduled frontier edges are the latest writes on their
+original lines and equal the next atom's genuine bottom edges. Then prove
+the exact live-reader/kernel square and ALL-line reference-volume domination
+through the two-active-line/complement chart. Only reference volume factors;
+no actual-input independence or fixed-bottom AC is available. Adaptive
+first-tie stopped-prefix coverage and its actual simultaneous-contact null
+set still require proof. Ordinary time-null sets cannot be pulled back
+through singular contact fibers without these bridges.
+
+C397's whole actual all-O trajectory equality and full-source terminal
+C-assembly remain proved. No prescribed-flow indicator, history oracle or
+governing certificate is identified. Physical grazing, same-component
+time ties, arbitrary-reduction labels, fixed ends, shortened/zero layers
+and printed-minus/proof-plus input remain open.
 No Proposition 7.5, Proposition 7.2 or Theorem 1 closure is claimed.
-See C397 below for exact freezes and verification evidence. Keep both
+See C398 below for exact freezes and verification evidence. Keep both
 external workers and the unrelated work-split edit untouched. No push.
 ## Historical operational frontier: C371 (2026-09-14)
 
@@ -14501,6 +14505,147 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 398: local nonsingularity and noninjective-source prefix handoff (2026-09-15)
+
+Based on verified C397 `643470f`, this milestone closes the actual
+local C outgoing-phase domination and constructs genuine strict-past
+reductions despite NONINJECTIVE original atom times.
+
+- C944 applies the proved flux-weighted coarea identity at relative velocity
+  -u and negates ordinary real time. Each original incoming radial-time
+  fiber is genuinely zero or Dirac, yielding the reversed surface bound.
+- C946 proves the actual C serial output and negative-part flux identities
+  in fixed-radius surface coordinates. The unit normal follows from the
+  literal radius equation. Both positions use the correct zero-time shift.
+- C950 changes velocities by the FIXED-normal collision involution only
+  AFTER the surface point is fixed, then translates the second position.
+  This gives equality of actual nonnegative slice integrals, including
+  infinite tests and the original, unnormalized surface measure.
+- C949 combines the existing first-position surface formula, justified
+  Tonelli exchanges, C950 and C944. The actual C kernel, integrated in
+  ordinary incoming pair-phase volume and projected to outgoing phases,
+  is DOMINATED BY that same ordinary volume. Absolute continuity follows.
+  Positive dimension and radius are explicit; no input-dependent-normal
+  measure preservation, input AC, finite integral or Markov premise enters.
+- C954 propagates incoming pair-phase AC through the literal C/O kernel bind
+  and phase projection. Input measures need not be finite or s-finite.
+  C retains positive dimension/radius; O allows every dimension/real radius.
+- C951 selects an actual earliest repeated time from the finite original atom
+  carrier and proves injectivity strictly before it. Restriction to the
+  genuine prefix clock needs ONLY injectivity on selected original atoms.
+- C952 constructs the complete original-bounds associated reduction with
+  that retained-only injectivity premise. All original lines and links,
+  literal layers, inverse clock and full original horizon are retained.
+- C953 starts with actually NONINJECTIVE source times in whole D. It derives
+  the strict-past selection, descendant closure and selected/target clock
+  injectivity, then constructs its genuine original-bounds reduction under
+  the existing dimension, lowest-layer, diameter and regularity hypotheses.
+
+These are two exact dependencies, not a proof of singular time-tie nullity.
+The actual pre-tie ALL-line phase law is not yet controlled. Pair-marginal
+AC alone does not imply joint AC with untouched lines or stored times.
+The next bridge must prove that the actual historical frontier is the
+latest written phase on EACH original line and equals the next atom's
+actual inputs. Only the REFERENCE volume may be factored into the two
+active lines and their complement; the actual history law is not assumed
+independent. Fixed-bottom fibers start as Dirac measures, not ordinary
+volume. Stopped prefixes and future-completed measures remain distinct.
+
+No first-tie nonnegative history terminal or adaptive stopped-kernel
+identity is supplied here. Prefix reductions keep their FULL ORIGINAL
+horizon and do not solve Footnote 6's shortened-layer/zero-layer problem.
+C397's actual all-O trajectory bridge remains available, but no prescribed
+flow indicator or governing oracle is identified. Physical grazing,
+same-component ties, arbitrary-reduction labels, fixed ends and the
+plus-(3.13)/minus-(7.8) input bridge remain separate obligations.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or completion percentage.
+
+Locked source: arXiv:2408.07818v3, equation (1.14), Definitions 3.5,
+3.7--3.8, 3.22 and 7.3, equations (7.3)--(7.5) and (7.15), with
+Remarks 3.24 and 7.4, printed pages 6, 27--28, 32--33 and 64--66.
+The complete relevant Definition 7.3/Remark 7.4 and Proposition 7.5
+local-calculation context was reread; a total event-time order is NOT
+silently added to D. Original serial branch order, surface scaling,
+negative-part flux and all-real contact fibers are preserved.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All eight frozen scratch modules passed strict trust-zero Lean with
+warnings as errors, autoImplicit false and default resources, with
+independent complete-source/API QA. Mechanical repairs corrected the
+withDensity namespace, the zero ENNReal bound and a typed measurable
+translation test; no premise, normalization or conclusion was changed.
+Production changes only literal scratch import names (+48 bytes).
+Root alone compiles, registers, stages and commits. Production/umbrella
+strict checks and stable-stage full verification gates are required.
+
+The unrelated 41-line work-split edit remains unstaged and byte-identical.
+External workers are untouched. At this staging snapshot Section 11 is
+`22956ba469a04d673c1bb3cc04bf525007d0c396` with its own untracked
+ToyGoodnessTopVelocity and ToyGoodnessCollision files; Claude remains
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with its existing edits.
+Neither branch is merged; no push or usage reset occurs here.
+
+Production freeze: 929 lines / 47,615 bytes; fourteen public declarations
+(one definition and thirteen theorems), four private helpers, no generated
+declarations or new trust devices.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/Molecule/Definition73ReversedFluxSurfaceBound.lean` | 80 | 3962 | `db65dd4f37f0c39e4ed929b7b4d2718236614f70d342493299b147c0295d9ffd` |
+| `Boltzmann/Molecule/Definition73CollisionSurfaceOutputReversal.lean` | 117 | 5368 | `fbee4fcc7e6221de69a3f350d4d5d2eeb9d62a230a2e1b5e1a3b6d155c44f763` |
+| `Boltzmann/Molecule/Definition73CollisionSurfaceSliceIntegral.lean` | 108 | 5195 | `6e07b78e66749535ea45723283c2fca128896c80682a0ba5f81845967152bd93` |
+| `Boltzmann/Molecule/Definition73CollisionOutgoingNonsingularity.lean` | 247 | 12971 | `346f0e447d8cc19c0b3aaa2f8db7234bd6d6a774aca92fb6129abba03a7f9b28` |
+| `Boltzmann/Molecule/Definition73RegularContactOutgoingAbsoluteContinuity.lean` | 84 | 4391 | `c9ea55b12eb7fffb7fce5b6fc8fe4154928758da6c0d9a497c9a26a42655a288` |
+| `Boltzmann/Molecule/Definition73FirstTieStrictPast.lean` | 79 | 3502 | `0905fe0cc6ec4503501fa734b2d0415d92bb3d5783b13df4aae7297d9b3b22a3` |
+| `Boltzmann/Molecule/AllLineAtomPrefixRestrictedInjectivityReduction.lean` | 93 | 5527 | `3e2c095bf02eb6cad67f74546d691cc857fd7cf3264b5346d610871339e2f891` |
+| `Boltzmann/Molecule/Definition73FirstTiePrefix.lean` | 121 | 6699 | `c59cb6a411d85de649e6db9764006f0c4d92a624858d3c01bf650187646f5096` |
+
+Exact public names, each registered ONCE in both registries:
+
+- `Boltzmann.Molecule.lintegral_definition73ReversedFluxSurface_le`
+- `Boltzmann.Molecule.definition73SerialOutput_collision_surface_reversal`
+- `Boltzmann.Molecule.definition73IncomingFlux_collision_surface_reversal`
+- `Boltzmann.Molecule.lintegral_definition73CollisionSurfaceSlice_reversal`
+- `Boltzmann.Molecule.lintegral_definition73CollisionRegularContactKernel_outgoing_le`
+- `Boltzmann.Molecule.definition73CollisionRegularContactKernel_outgoing_le_volume`
+- `Boltzmann.Molecule.definition73CollisionRegularContactKernel_outgoing_absolutelyContinuous_volume`
+- `Boltzmann.Molecule.definition73CollisionRegularContactKernel_outgoing_absolutelyContinuous_of_input`
+- `Boltzmann.Molecule.definition73OverlapRegularContactKernel_outgoing_absolutelyContinuous_of_input`
+- `Boltzmann.Molecule.exists_definition73FirstRepeatedAtomTime`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRealAssociatedState_time_injective_of_injOn`
+- `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixOriginalBoundsAssociatedReduction_of_injOn`
+- `Boltzmann.Molecule.MoleculeData.exists_definition73FirstTiePrefix`
+- `Boltzmann.Molecule.MoleculeData.exists_definition73FirstTiePrefixOriginalBoundsAssociatedReduction`
+
+C398 preflight and independent saved-blob receipt:
+- Base commit: `643470fc526e02af4d31c432579eae76209ccbc2`.
+- Reviewed staged tree: `a554583bb7067bca887fd78dd43765a6dc0c7fc4`.
+- All eight production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and nine empty logs.
+- The stable-stage full preflight passed all ten checks: 10,463 build jobs,
+  1,807 modules, 1,808 trust-audited Lean files, 3,725 internal import edges,
+  13,274 public axiom-audit declarations and 15,427 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c398.gcmPOi/verify-preflight.log`;
+  654 lines / 58,058 bytes; SHA256
+  `e8ee23bd0e4a5beb3ff0ec0bac204250dfbb0b09b699755cb8c821e03f0ebbb7`.
+- Independent immutable saved-blob QA passed the exact fifteen-path scope,
+  eight source hashes, 929-line / 47,615-byte census, fourteen public names
+  (one definition and thirteen theorems), four excluded private helpers,
+  duplicate-free registration and byte-preserved document histories.
+- Local C outgoing domination and conditional C/O input-AC propagation are
+  separate from any actual history law. The first-tie prefix is derived
+  from noninjective source times but keeps the full ORIGINAL horizon.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  External workers are untouched; Section 11 advanced independently from the
+  staging snapshot to `eb2641a23594adb3e56e13cc39e9408b6cd1c696` (clean).
+  No branch merge, push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. Final
+  stable-stage verification and immutable receipt-delta QA precede commit.
 
 ## CYCLE 397: genuine terminal C-assembly and time-domain handoff (2026-09-15)
 
