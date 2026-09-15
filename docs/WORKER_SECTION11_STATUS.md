@@ -24,10 +24,14 @@ original paired count is strictly below the original v-star count.
 This is a checked countermodel to that finite structural implication. It is
 not a proof of general Proposition 10.4, a claim that unsplit Q is all-good,
 or a claim of a physically realized nonzero Delta/operator contribution.
-The original no-loss statement is therefore not marked complete. A derivation
-would need an additional source premise excluding the candidate, or a change
-to the printed interval/count statement. Waiting for unrelated chapters does
-not establish the missing upper-atom implication under these same premises.
+The original no-loss statement is therefore not marked complete. The fresh
+source review below corrects the scope of the earlier assessment: the paper
+also relies on actual dynamical correspondence, which the finite certificate
+and selected Q support do not establish. It remains unresolved whether the
+full physical/source-contribution domain supplies the needed implication.
+No correction to the printed statement is asserted to be necessary on that
+unresolved domain. Alexander regularity and BFK collision upper bounds alone
+do not give the missing upper-atom implication.
 
 Production changes are confined to new `Boltzmann/Molecule/Cutting/Toy*.lean`.
 Integration changes are limited to `Boltzmann.lean`, `blueprint/lean_decls`,
@@ -245,10 +249,11 @@ within the existing input interface; it is not a PDE approximation theorem,
 a positive-measure branch, or a nonzero Delta/operator certificate.
 
 The source explicitly permits a finite indicator split and a selected
-subcase. Its displayed structural implication has no additional trajectory
-existence or positive molecular-integral premise. Conversely, Q-support
-goodness does not imply any Delta collision support. A physically realized
-nonzero operator is a separate, stronger assertion and is not claimed.
+subcase. Although the displayed finite conditions do not separately state
+trajectory existence or positive molecular contribution, the paper uses
+actual dynamical correspondence elsewhere in their context. Q-support
+goodness does not imply any Delta collision support. The present certificate
+does not settle the version restricted to physically contributing terms.
 
 ### Independent source reviews
 
@@ -267,6 +272,72 @@ Reports and earlier historical checkpoint details are preserved in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-029`
 and the immutable earlier checkpoint directories. They are mathematical
 review artifacts, not production Lean declarations.
+
+### Fresh BFK, Alexander, and physical-domain review (2026-09-15)
+
+The user requested a renewed reading of the original external results and
+the complete source domain of Proposition 11.24. Three independent read-only
+reviews revisited the locked paper and the primary external sources. They
+did not treat the preceding reviews as authoritative. Checkpoint 029 and
+all production sources remain unchanged.
+
+Alexander and BFK are legitimate explicit external inputs in the existing
+[assumption ledger](ASSUMPTIONS.md), rather than new project axioms. The
+existing types in [OriginalFlow](../Boltzmann/HardSphere/OriginalFlow.lean)
+and [Proposition45](../Boltzmann/HardSphere/Proposition45.lean) retain the
+regularity, realization, exceptional-set and collision-bound premises. None
+of these signatures supplies upper-atom incidence for selected crossing lines.
+
+- The [Alexander scan](https://escholarship.org/content/qt77b0c501/qt77b0c501.pdf),
+  finite-system Theorems II.B.1--II.B.2, printed pp. 18--20, proves
+  almost-everywhere existence, uniqueness and measure-preserving motion in
+  its stated bounded-domain and collision-quotient setting. Proposition
+  II.B.1, p. 22, preserves a given finite collision history near regular
+  initial data. These results do not impose a collision in every later
+  layer. The paper's strengthened packaged input and modified-dynamics
+  transfer must retain their own exact stated scope.
+- The [BFK author manuscript](https://web.ma.utexas.edu/mp_arc-bin/mpa?yn=97-152),
+  Section 2, Theorem 3, gives a global collision upper bound. The equal-mass,
+  equal-radius specialization is the numerical bound used by the paper.
+  Its explicit applications are Section 15.1 and Appendix A. In Proposition
+  15.2, printed p. 179, the paper expressly allows the preceding or next
+  collision on a particle line to be absent. No mandatory upper-layer
+  collision follows from this bound.
+
+The missing domain distinction is substantive. On printed pp. 4--5 the paper
+restricts attention to regular actual dynamics outside an exceptional null
+set. Definitions 3.7--3.8 relate actual admissible trajectories to molecules.
+The proof of Proposition 10.4(2), pp. 96--97, uses that physical relation;
+Proposition 15.2 uses it again. Definition 3.22 filters prescribed dynamics
+by the indicator that its actual trajectory reduces to the given molecule.
+Neither finite ExactF membership nor nonempty literal Q support establishes
+that indicator or the compatible collision constraints. The Gaussian input
+also does not prove the paper's full approximation recurrence.
+
+Thus the existing finite countermodel must not be described as a counterexample
+on the complete physical/source-contribution domain. That domain has neither
+been proved to exclude the candidate nor realized by the candidate. The final
+paragraph of the source proof on p. 123 still needs a justified passage from
+the counted connection to actual entering and exiting upper--lower bonds.
+
+A regular two-particle trajectory can collide strictly inside the lower
+layer once and then separate throughout the upper layer. This is compatible
+with Alexander regularity and the BFK upper bound, and shows why those facts
+alone do not force upper incidence. It is not a complete counterexample to
+11.24: the isolated pair lacks the required small-root/high-recollision
+regime. A proof or counterexample on the full source domain would additionally
+need the genuine trajectory reduction and joint source support of the large
+core, with all-goodness, the original maxima, and every quantitative condition
+on the same data. No such bridge was established by this reread.
+
+Fresh reports, source provenance, hashes and documentation-check logs are
+preserved separately in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/source-reread-030`.
+This is a source review and documentation correction, not a new production
+proof or a new full-verification run. The verified code checkpoint below is
+unchanged. Future work must test the actual physical/support bridge rather
+than assume that either the finite obstruction or the external theorems
+already resolve it.
 
 ## Verification and commit records
 
@@ -3804,4 +3875,3 @@ Boltzmann.Molecule.RawIncidence.toyUpStep_sigma
 Boltzmann.Molecule.RawIncidence.ToyUpRun.sigma_conservation
 Boltzmann.Molecule.RawIncidence.toyUp_complete_sigma_identity
 ```
-
