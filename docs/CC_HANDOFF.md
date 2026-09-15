@@ -7,18 +7,18 @@ audit trail.
 
 ## Current operational frontier (2026-09-14)
 
-C359 is the current verified production milestone, based on C358
-`8390419`. Generic original-source C/O time transport is now exposed.
-The smallest-O branch has exact non-bottom edge and phase decomposition,
-product-volume preservation and ordinary Tonelli. The outgoing boundary
-chart reads original upper phases at both target replacements and agrees
-with the integration tail on every non-bottom target edge.
+C360 is the current verified production milestone, based on C359
+`e12df21`. Generic original-source C/O phase transport now accompanies the
+time API. For smallest-O removal, retained port presentations, phase/time
+readers, strict regular-contact fibers and closed local windows correspond
+exactly; the raw atom kernels commute with the measurable state projection.
 
-Next audit/promote the C702 retained-reader prototype below, lift the phase
-API to the generic C/O input, combine time and phase, and transport singular kernels through the
-updated boundary and prove the physical indicator recursion. Strict/closed
-endpoint control, equations (7.13)/(7.15), Proposition 7.5 and Theorem 1 remain
-open. Four modules and 81 declarations are listed in the C359 entries below.
+Next combine the generic phase/time charts and transport full state updates
+and kernel composition through the new boundary. Retained local-kernel
+transport still needs its original-source C/O lift. Global singular-kernel
+factorization, strict/closed endpoint control and physical indicator
+recursion remain open, as do (7.13)/(7.15), Proposition 7.5 and Theorem 1.
+Four modules and 56 declarations are listed in the C360 entries below.
 Keep external cutting work independent and preserve the unrelated
 `docs/PARALLEL_WORK_SPLIT.md` edit unstaged. No push.
 
@@ -14367,6 +14367,67 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 360: retained-kernel and generic-phase handoff (2026-09-14)
+
+Base: C359 commit `e12df2108fd6befa55ea9bef30585436df2cfd79`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Proposition 7.5,
+proof part 3, printed pages 64--67, especially (7.13)--(7.14). The complete
+local context was reread and printed page 66 visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C702 is now production `Definition75SmallestOAtomRetainedPhaseReaders`;
+do not repeat that prototype. C704 is `Definition75RetainedAtomPresentation`,
+with `ODeletion.pullbackDefinition73AtomBranchPresentation` and four
+literal coordinate laws. C706 is
+`Definition75SmallestOAtomRetainedKernelTransport`; use its
+`phaseTimeRegularContactFiber_eq_pullback`,
+`rawAtomPhaseTimeKernel_comap_retainedAssociatedVariablesTransport`
+and `phaseTimeRegularContactFiber_restrict_closedWindow_eq_pullback`.
+
+C705 is `Definition75SmallestAtomPhaseBridge`. Its generic original-source
+phase API now matches the generic time API from C359. Do not repeat the
+O-only-to-generic phase lift. Both inverse charts reconstruct literal
+original variables and retain their own measure-preservation theorems.
+
+Next combine generic time and phase charts with the head-dependent target
+domain; transport the full state update and scheduled kernel composition
+through the exact boundary map. Lift retained local-kernel transport to the
+original C/O input without changing its removed kind. The physical event
+and indicator recursion remain separate substantive obligations.
+
+Four modules, 789 lines / 38,513 bytes, and 56 names are frozen in the
+C360 statement ledger. Root owns shared builds, registries, ledgers and Git.
+
+The local kernel results require the existing smallest-O input; they do
+not silently cover removal from an original C-source. The phase integration
+bridge covers either original C/O kind, with an O-deletion certificate only
+on the explicitly retagged source. Retained local fibers are the existing
+strict regular-contact kernels, not an asserted complete distribution Delta.
+No new assumptions or scalar normalization factors are introduced.
+
+Full state-update transport and global singular-kernel factorization remain
+open, as do strict/closed endpoint control and the physical indicator
+recursion. No complete (7.13)--(7.16), Proposition 7.5 or Theorem 1 is claimed.
+Preserve external cutting/Fable ownership and the unrelated unstaged
+`docs/PARALLEL_WORK_SPLIT.md` edit. Local checkpoint only; no push.
+
+C360 verification receipt: all four production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. Staged ten-gate verification passed: 10,215 build jobs, 1,559
+production modules, 1,560 trust-scanned Lean files, 3,197 internal edges,
+12,375 public axiom-audited declarations and 14,528 blueprint names.
+The permitted axiom surface is only `propext`, `Classical.choice` and
+`Quot.sound`. English checks passed for nineteen documents and link checks
+for 380 files with eleven local links. The standard script skipped the
+absent Examples target. Independent staged QA passed all eleven paths,
+exact 56-name registration, frozen source hashes/counts and scope.
+
+The 650-line, 57,689-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`05abe3076836a88f8a9d6662ad269f6fa0a45d9bb4221f2d6245b718a5ecff6b`.
+After saving this receipt, rerun the same gates on the final staged index
+before committing. Production source hashes remain unchanged.
 
 ## CYCLE 359: outgoing phase and integration-coordinate handoff (2026-09-14)
 

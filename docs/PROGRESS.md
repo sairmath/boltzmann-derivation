@@ -37122,6 +37122,70 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 360: retained local kernels and original-source phase transport (2026-09-14)
+
+Base: C359 commit `e12df2108fd6befa55ea9bef30585436df2cfd79`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Proposition 7.5,
+proof part 3, printed pages 64--67, especially (7.13)--(7.14). The complete
+local context was reread and printed page 66 visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Four modules close the next exact dependencies. The retained-port module
+uses free-end arity one to exclude both lower representatives; remote ports
+on removed upper bonds are deliberately retained. The presentation module
+pulls back all four literal ports, their bottom/top membership, distinctness,
+serial owner lines and exhaustive coverage through any certified O-deletion.
+
+The retained-kernel module combines that exact presentation with outgoing
+phase readers and retained real times. It proves incoming/output coordinate
+equalities, retained kind and closed-window equalities, equality of the
+regular-contact measures, and a raw atom-kernel comap equality through the
+explicit measurable state projection. That projection is not claimed
+volume-preserving. Restricting the local fibers to the same closed output
+window commutes exactly; no endpoint deletion is used.
+
+The generic phase bridge supplies original-source C/O non-bottom phase
+coordinates, explicit retag carrier/volume identities, actual upper-edge
+incidence, retained-edge map identities, forward/inverse coordinate laws,
+product-volume preservation and ordinary nonnegative Tonelli. This resolves
+the C359 O-only phase-interface frontier without equating C and O kernels.
+
+Exactly 56 public declarations (8 + 11 + 12 + 25), with one private helper
+excluded, are registered once in each ledger. Independent semantic review
+passed each module. Production source hashes and quantifiers are frozen in
+the C360 statement freeze. Strict production and staged-gate evidence will
+be recorded in the verification receipt.
+
+The local kernel results require the existing smallest-O input; they do
+not silently cover removal from an original C-source. The phase integration
+bridge covers either original C/O kind, with an O-deletion certificate only
+on the explicitly retagged source. Retained local fibers are the existing
+strict regular-contact kernels, not an asserted complete distribution Delta.
+No new assumptions or scalar normalization factors are introduced.
+
+Full state-update transport and global singular-kernel factorization remain
+open, as do strict/closed endpoint control and the physical indicator
+recursion. No complete (7.13)--(7.16), Proposition 7.5 or Theorem 1 is claimed.
+Preserve external cutting/Fable ownership and the unrelated unstaged
+`docs/PARALLEL_WORK_SPLIT.md` edit. Local checkpoint only; no push.
+
+C360 verification receipt: all four production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. Staged ten-gate verification passed: 10,215 build jobs, 1,559
+production modules, 1,560 trust-scanned Lean files, 3,197 internal edges,
+12,375 public axiom-audited declarations and 14,528 blueprint names.
+The permitted axiom surface is only `propext`, `Classical.choice` and
+`Quot.sound`. English checks passed for nineteen documents and link checks
+for 380 files with eleven local links. The standard script skipped the
+absent Examples target. Independent staged QA passed all eleven paths,
+exact 56-name registration, frozen source hashes/counts and scope.
+
+The 650-line, 57,689-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`05abe3076836a88f8a9d6662ad269f6fa0a45d9bb4221f2d6245b718a5ecff6b`.
+After saving this receipt, rerun the same gates on the final staged index
+before committing. Production source hashes remain unchanged.
+
 ## CYCLE 359: exact outgoing phase and integration-variable decomposition (2026-09-14)
 
 Base: C358 commit `8390419350a31785d272582a6f22d8398b4ff889`.
