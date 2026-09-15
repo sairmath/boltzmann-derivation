@@ -37122,6 +37122,139 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 397: complete all-O deletion state and actual trajectory transport (2026-09-15)
+
+Based on verified C396 `e960ddc`, this milestone completes the
+ACTUAL trajectory bridge for every finite certified AllODeletion.
+
+- C941 proves equality of the literal regular-contact STATE SET for any two
+  genuine presentations. The only alternatives are direct or simultaneous
+  branch swap; the original relative vectors, incoming condition, radius
+  and C/O serial output transform exactly, not by an aggregate measure law.
+- C942 derives complete retained regularity under the actual one-step phase
+  and inverse-atom clock transport, for ANY target presentation family.
+  Every target port phase is read through actual portEdge_map and C936.
+- C943 constructs a genuine presentation family from existing bottom valence
+  and serial partners, then recursively transports the actual all-edge/real-
+  time state through AllODeletion. Intermediate regularity and strict parent
+  order are DERIVED; no target-family existence or alignment is assumed.
+- C945 proves that the EXISTING all-O normalized labels and explicit finite
+  particle-count casts compose with the actual one-step maps. Induction
+  then proves WHOLE assembled trajectory equality, including the zero-step
+  C-molecule case and lines that become empty.
+- C947 uses already PROVED canonical deletion existence for full well-formed
+  sources to obtain a genuine C-molecule result with a regular, ordered state
+  and the exact original physical trajectory. Any two actual terminal
+  choices agree on original particle indices by comparison with source.
+  No target-isomorphism covariance or selected trajectory is supplied.
+- C948 preserves the WHOLE strict real domain through actual atom-layer
+  casts and reflected parent paths, for one step and the entire chain.
+  Original time injectivity is inherited separately with its own hypothesis;
+  it is never inferred from D. No original clock or layer is truncated.
+
+The iterated trajectory theorem assumes an ACTUAL certified deletion,
+complete original regularity and strict original parent order. It requires
+no fullness, positive diameter, dimension bound, time injectivity,
+nonnegative atom clocks, target regularity or target matching. Fullness is
+used ONLY for the separate EXISTENCE consumer because the currently literal
+splice relation does not cover fixed ends; it is not added to a paper
+statement to bypass that obstruction. The whole-D theorem needs only source
+D and the actual deletion; the injectivity theorem needs source injectivity.
+
+This still does not identify a prescribed governing rule or physical flow.
+C395's complete original-bounds prefix reductions keep their original horizon;
+they do not repair Footnote 6's shortened-layer or zero-layer obstruction.
+The actual C outgoing nonsingularity and actual pre-tie live-phase marginal
+remain outside this checkpoint. C396 proves only the O outgoing result.
+Physical grazing and same-component singular time ties remain open; no
+ambient-null pullback through Dirac fibers is allowed. Arbitrary-reduction
+labels, fixed-end operators and the different plus-(3.13)/minus-(7.8) input
+bridge remain independent obligations. No Proposition 7.5, Proposition 7.2,
+Theorem 1 or paper-completion percentage is claimed.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1(1a),(2),(5a),
+3.7--3.12 and 3.17, Definition 7.3(2)--(3), equations (7.3)--(7.5)
+and Remark 7.4, printed pages 25--31 and 64--65. D3.10 preserves particle
+lines/ov-segments and D3.17 uses actual all-O deletion; the original ordered
+serial partners, full atom clocks, literal layer values and normalized
+particle identities are preserved. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All six final scratch files passed strict trust-zero Lean with warnings as
+errors, autoImplicit false and default resources. Mechanical repairs supplied
+explicit swap arguments/local presentation, matched BOTH genuine source and
+target indices in state recursion, removed redundant indexed generalization,
+and made equivalence extensionality and finite-cast rewrite arguments explicit.
+No premise or conclusion changed; independent final-source/API QA passed.
+Only literal ScratchC<number> import normalization changes production bytes.
+Root retains sole compilation, production, registration, document and Git
+ownership; production/umbrella checks and stable-stage full gates are required.
+
+The unrelated 41-line work-split edit stays unstaged and byte-identical.
+Both external workers are untouched by this milestone. Section 11 independently
+advanced to `e4b3d77fdbc64a73379004ad4d0368bbc909e7c1` (clean);
+Claude remains at `a2156fd7fe09b1cc2ffdc30193df6517016813db` with
+its existing edits. Neither branch is merged here. No push or usage reset.
+
+Production freeze: 618 lines / 30,459 bytes; fifteen public declarations
+(two definitions and thirteen theorems), no private/generated declarations.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/Molecule/Definition73RegularPresentationInvariance.lean` | 79 | 3815 | `b1a2fc64317c223977c6f6f93d903b32e04a40434d769def8600f4245a819b39` |
+| `Boltzmann/Molecule/Definition73ODeletionRetainedRegularity.lean` | 89 | 4586 | `fd5e126f1f75e8e05040706b1cf0cdb9247a0f8d5e7cd6641409ca9193d613eb` |
+| `Boltzmann/Molecule/Definition73AllODeletionStateTransport.lean` | 119 | 5932 | `6bc0380e2169e77949d3dc73a8fa8cff4c91f1b719033e3fa8dfd7db67008954` |
+| `Boltzmann/Molecule/Definition73AllODeletionAssembledTrajectory.lean` | 109 | 5269 | `5f67b141925079696ae9fdb1d1d7719f96464d97089de4a56c3fb0731db5a04a` |
+| `Boltzmann/Molecule/Definition73FullMoleculeCAssembly.lean` | 109 | 5777 | `817ea3a1dfe96aa03c8a45d345db76a9fb554f8c0cda843b68bd9a6bbfae065c` |
+| `Boltzmann/Molecule/Definition73ODeletionTimeDomain.lean` | 113 | 5080 | `6cca411536e63566f2babf3aabf6ce7b3e5134c469677cba8d01d3bbf12f7f35` |
+
+Exact public names, each registered ONCE in both registries:
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.definition73RegularContactStateSet_eq_of_presentation`
+- `Boltzmann.Molecule.ODeletion.all_mem_regularContactStateSet_upperRepresentativePhaseTransport`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AtomBranchPresentationFamily`
+- `Boltzmann.Molecule.AllODeletion.definition73RealAssociatedStateTransport`
+- `Boltzmann.Molecule.AllODeletion.strictParentOrder_definition73RealAssociatedStateTransport`
+- `Boltzmann.Molecule.AllODeletion.all_mem_regularContactStateSet_definition73RealAssociatedStateTransport`
+- `Boltzmann.Molecule.AllODeletion.transportNormalizedLineLabeling_step`
+- `Boltzmann.Molecule.AllODeletion.finCongr_lineCount_eq_step`
+- `Boltzmann.Molecule.AllODeletion.definition73AssembledTrajectory_eq`
+- `Boltzmann.Molecule.exists_allODeletedCMolecule_regular_assembledTrajectory`
+- `Boltzmann.Molecule.allODeletedCMolecule_assembledTrajectory_choice_independent`
+- `Boltzmann.Molecule.ODeletion.definition73RealAtomTimesTransport_mem_realAssociatedTimeDomain`
+- `Boltzmann.Molecule.ODeletion.injective_definition73RealAtomTimesTransport`
+- `Boltzmann.Molecule.AllODeletion.definition73RealAssociatedStateTransport_mem_realAssociatedTimeDomain`
+- `Boltzmann.Molecule.AllODeletion.injective_definition73RealAssociatedStateTransport_times`
+
+C397 preflight and independent saved-blob receipt:
+- Base commit: `e960ddc0617a3a1ed30daa46998b715e6e114753`.
+- Reviewed staged tree: `387d376f0bdd91bb854c4a2a99bae8b0f36818d6`.
+- All six production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and seven empty logs.
+- The stable-stage full preflight passed all ten checks: 10,455 build jobs,
+  1,799 modules, 1,800 trust-audited Lean files, 3,710 internal import edges,
+  13,260 public axiom-audit declarations and 15,413 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c397.TtVGod/verify-preflight.log`;
+  652 lines / 57,852 bytes; SHA256
+  `f0b40abcfdefb0918e5d5190c4b69e0769d6b97e1812dec07dd31921157f3e60`.
+- Independent immutable saved-blob QA passed the exact thirteen-path scope,
+  six source hashes, 618-line / 30,459-byte census, fifteen public names
+  (two definitions and thirteen theorems), no private/generated declarations,
+  duplicate-free registration and byte-preserved document histories.
+- All-O actual state/trajectory transport and full-source C-terminal existence
+  are proved separately. Whole D is preserved; injectivity is not inferred
+  from D. No prescribed-flow, grazing or same-component tie-nullity claim.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  External workers are untouched. Section 11 advanced independently from the
+  staging snapshot to `22956ba469a04d673c1bb3cc04bf525007d0c396`, with
+  untracked ToyGoodnessTopVelocity.lean; no merge, push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
 ## CYCLE 396: actual one-step O-deletion trajectory equality and O outgoing nonsingularity (2026-09-15)
 
 Based on verified C395 `cd9e359`, this milestone proves that an ACTUAL
