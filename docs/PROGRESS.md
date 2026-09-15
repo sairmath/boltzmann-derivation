@@ -37122,6 +37122,147 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 416: normalized assembly replacement and genuine component class products (2026-09-15)
+
+Based on verified C415 `ba1aa47`, this milestone closes the
+representative-replacement seam in the weighted outer reindexing. The
+existing section's class weight is identified with the actual normalized
+alternative assembly, and its factors become the EXISTING class weights
+of the original chosen components. Pointwise physical compatibility and
+integrability remain explicit; no full equation (5.61) is asserted.
+
+- C1071 publicly derives full forward-class-choice recovery for ANY
+  existing realization, including dependent singles at their literal roots.
+  Two realizations of the SAME rhs then give the same original marked
+  class: an actual marked isomorphism is constructed, and BOTH original-link
+  coverage premises are discharged by the actual assembly theorem. This
+  holds at every layer for assembled images, not for arbitrary first-layer
+  inputs. In particular the normalized replacement has exactly the class
+  of the existing section.
+- C1072 derives ambient normalization for ANY realization of the actual
+  canonical RHS. Actual nonroot labels/cardinality and exact root labels
+  supply the proof. Its generic normalized class-to-raw lemma uses the
+  correct inverse normalization isomorphism and source integrability.
+  The final existing-section/normalized-assembly average equality DISCHARGES
+  that normalization premise with the actual construction and C1071.
+- C1073 identifies the class weight of each ORIGINAL chosen component with
+  the direct average of its genuinely normalized same-RHS replacement.
+  The isomorphism runs from the normalization of the original to the
+  constructed normalized component, retaining the original quotient class,
+  marking and literal root carrier. Both normalization conditions are proved;
+  uniform integrability at the original component supplies exactly the
+  normalized source. No old raw average is assumed invariant.
+- C1074 uses pointwise Penrose compatibility for THAT normalized actual
+  assembly, not for an unrelated old representative. Its product factors
+  are converted by C1073 into existing original-component class averages.
+  One ambient root configuration supplies every component coordinate,
+  including the empty retained slot and the displayed discarded roots.
+  At ell != 1, C413's genuine original quotient equivalence reindexes the
+  outer class tsum into the tsum of these component-class-weight products.
+
+The tsum identity is totalized, not a convergence statement. The actual
+independent-choice carrier has not yet been separated into nested retained
+and single series. Such regrouping needs the correct explicit carrier
+equivalence and analytic summability. Every-permutation Penrose compatibility,
+equation (5.15), coherent cumulants and ambient/component normalized-orbit
+integrability remain explicit. Finite averages, isomorphisms or equality at
+the identity permutation do not supply any of those physical laws.
+
+C415's concrete noninjectivity theorem for the current unrestricted
+first-layer decoder remains intact. The correct first-layer source/carrier
+bridge must distinguish the paper's component convention, physical zero-link
+carrier and H0 incident-line marking. C1071 does not contradict that theorem:
+it compares only actual assembled images, whose full link coverage is proved.
+The valid ell != 1 correspondence and covered-input reassembly are preserved.
+
+Locked source: arXiv:2408.07818v3, Remark 5.13, printed p. 48;
+Definition 5.14 and complete Proposition 5.16, pp. 49--54, especially
+(5.58)--(5.69), the class-varying Fun warning after (5.61), and the fixed
+label-set convention. Complete relevant source and direct APIs were read.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All four original scratch modules passed first strict compilation with
+trust zero, warnings as errors, autoImplicit false and default resources.
+Independent complete-source/direct-API QA passed. No proof repair, new
+resource allowance or linter suppression was needed. Three production
+import substitutions add 27 bytes. Nine public theorems, no definitions
+and no private helpers, are registered exactly once in both registries.
+
+Next construct the exact independent-choice Sigma/Pi representation and
+connect its component-class projections before any separated-series
+identity. In parallel, inspect the actual physical factorization route for
+the remaining pointwise Penrose law; a renamed compatibility premise is
+not a solution. Full (5.61), quantitative (5.46), physical (5.59) and
+operator/L1 realization still separate this work from Proposition 5.16.
+
+Prescribed history/Footnote-6, signs, fixed-end parameters and the missing
+bad-initial-set null-image control remain. All-dimensional pointwise Gaussian
+solutions do not remove the original Bol-seminorm/Step-3 d <= 4 lattice-ball
+constraint. No changed seminorm, uncontrolled B0 dependence, Proposition
+7.5, Proposition 7.2 or Theorem 1 closure.
+
+Both external workers and the protected 41-line work-split edit are
+untouched; that edit remains unstaged and byte-identical. The latest C415
+verification snapshot saw Section 11 clean at
+`636b04d4d1ef43d6659a68a7f1f9ae127d58cb09`, and Claude unchanged at
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with four existing statuses.
+Further independent worker progress is outside this checkpoint. No push
+or usage reset.
+
+Production freeze: 488 lines / 27,287 bytes; nine public theorems,
+zero public definitions and zero private helpers.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514RealizationIndependentAssemblyClass.lean` | 110 | 6138 | `d145e79853c705668281dbb93194e79ab2baa2c45f1f5c7fdfff7e6a1c3e58e0` |
+| `Boltzmann/HardSphere/Definition514NormalizedAssemblyOrbitAverage.lean` | 146 | 8143 | `345e83b57381493ac020f6d391dd99fc1b1402ffca3f9dca0566025def9836f3` |
+| `Boltzmann/HardSphere/Definition514NormalizedComponentClassAverage.lean` | 69 | 3496 | `9b33f6d53cca88ff589690f8018e6947353511dee592f98ac9fa97497c420693` |
+| `Boltzmann/HardSphere/Definition514NormalizedOuterClassProduct.lean` | 163 | 9510 | `8caa1045ec061115e8b50c425e6947b26718fa75e0ce6c86112c4ec7941faa49` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514Equation561ActualAssembly_forwardClassChoice_eq`
+- `Boltzmann.HardSphere.definition514Equation561ActualAssembly_markedClass_eq`
+- `Boltzmann.HardSphere.definition514Equation561NormalizedAssembly_markedClass_eq_section`
+- `Boltzmann.HardSphere.definition514Equation561CanonicalRHSAssembly_ambient_isNormalized`
+- `Boltzmann.HardSphere.definition514MarkedEquation542ClassOrbitAverage_eq_of_isNormalized`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceSection_classOrbitAverage_normalizedAssembly`
+- `Boltzmann.HardSphere.definition514Equation561NormalizedComponent_classOrbitAverage`
+- `Boltzmann.HardSphere.definition514Equation561Section_classOrbitAverage_eq_prod_componentClassAverages`
+- `Boltzmann.HardSphere.definition514Equation561ClassOrbitAverage_tsum_eq_prod_componentClassAverages_of_layer_ne_one`
+
+C416 preflight and independent saved-blob receipt:
+
+- Base commit: `ba1aa4769bfdabdf50b579182ddb7c7ae5e64f80`.
+- Reviewed staged tree: `a296ccce65c684d32a58f73370cd1d5ee57e2d89`.
+- All four production modules and the umbrella passed strict Lean:
+  trust zero, warnings as errors, autoImplicit false, default resources;
+  all five strict logs are empty.
+- Stable-stage preflight passed all ten checks: 10,583 build jobs,
+  1,927 modules, 1,928 trust-audited Lean files, 3,999 internal import edges,
+  13,582 public axiom-audit declarations and 15,735 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c416.oOTSXP/verify-preflight.log`;
+  650 lines / 57,717 bytes; SHA256
+  `dbdc39d660d76ac22c8259fb5540b984d70f31eae615889eaf477ce2eb1a200c`.
+- Independent immutable saved-blob QA verified eleven paths, four source
+  hashes, 488 lines / 27,287 bytes, and nine public theorems with no
+  definitions or private helpers. Both registries are exact and duplicate
+  free; three import substitutions recover reviewed scratch, adding
+  27 bytes. The four sections are identical and historical documents recover
+  except the current operational frontier.
+- The normalized replacement is the SAME assembled marked class. Under
+  the explicit pointwise compatibility for that normalized actual assembly,
+  its class weight is the product of original component class weights;
+  the ell != 1 outer identity remains a totalized tsum, not convergence.
+  No ordered-allocation or physical-operator law is inferred.
+- The protected 41-line work-split edit remains unstaged and byte-identical.
+  Both external workers are untouched. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-only delta QA precede local commit.
+
 ## CYCLE 415: weighted outer reindexing, normalized components and the first-layer decoder boundary (2026-09-15)
 
 Based on verified C414 `2c98121`, this milestone connects the genuine
