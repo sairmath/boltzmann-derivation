@@ -37122,6 +37122,149 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 393: actual all-line raw prefixes and complete line-path certificates (2026-09-15)
+
+Based on verified C392 `1fcbb29`.
+
+C905 proves that the literal selected-atom filter of ANY actual traversal
+is an initial block under original descendant closure. An omitted first
+atom cannot have a retained later ancestor. The full source line-path
+certificate then gives, on every intersecting original line, a genuine
+nodup prefix FROM ITS ORIGINAL BOTTOM with exactly the selected atoms and
+exactly the incident retained original edges. No target realization,
+layer order, total schedule or path alignment is an input.
+
+C906 constructs the actual raw prefix on ALL original line identities.
+Its atoms and ports are the literal retained original subtypes. Its edge
+carrier is every incident original edge PLUS one synthetic empty edge
+for EACH original line meeting no selected atom. Explicit finite naming
+equivalences preserve original atom kind, port attachment, local side and
+line owner. The proved unique induced form keeps internal bonds, makes
+crossing bonds free ends and preserves incident inherited end statuses.
+Incidence and seriality are both preserved and reflected. The complete
+owner fiber of a nonintersecting line is exactly its synthetic edge.
+Only the raw original link count is retained, not link endpoint data.
+
+C907 constructs exact equivalences of target retained-edge port fibers
+with filtered original edge-port fibers and of target atom-side fibers
+with COMPLETE original atom-side fibers. Crossing bonds retain a nonempty
+proper subset of exactly two ports, hence exactly one. Internal, inherited
+and synthetic branches give the remaining edge arities; all five actual
+arity clauses follow. No target certificate or count is assumed.
+
+C908 constructs an actual nonempty original prefix together with exact
+atom/edge-list readers and phase-path equality before every omitted
+event. Weak omitted-event inequalities preserve its incoming value.
+If retained events are STRICTLY before a terminal time and omitted ones
+are at or after it, this prefix is exactly the entire closed original
+history followed by free transport of its actual terminal phase.
+The equality holds on the full real clock, with no contact, atom-kind,
+nodup, nonnegative-time, or global-order hypothesis. Empty retained
+prefixes remain a separate singleton-edge case, not a forged traversal.
+
+C909 constructs actual target traversals of original walks with selected
+atoms. Total naming defaults come from the actual selected start atom
+and retained incoming edge, and exact readers prove that no recorded
+value uses a default. Original same-side atom uniqueness shows that an
+original parent bond with selected endpoints has ALL ports selected;
+the derived induced form remains a bond. Actual serial/parent transport
+and injectivity on the recorded carriers give exact mapped lists and
+both nodup implications. No local-map compatibility premise is supplied.
+
+C910 decodes every actual target bond as an ORIGINAL INTERNAL bond and
+reflects target Parent steps to the actual inverse-named original atoms.
+The genuine nonempty transitive path maps to an original parent path,
+so a target cycle contradicts original parent acyclicity. Reflection
+does not need descendant closure or target well-formedness.
+C911 constructs the COMPLETE original side-port equivalence on each
+internal bond. The actual decoded target bond therefore has one bottom
+port AND one top port, separately inherited from original orientation.
+This is not an inference of orientation from total two-port arity.
+
+C912 proves actual retained AtomOnLine membership equivalent to the
+original incidence, then transports C905's source prefix using C909.
+Both the target EDGE ownership fiber and ATOM-on-line fiber are complete.
+Every original line has either its exact single synthetic empty edge or
+this genuine nodup traversal, including an empty selected atom set.
+C913 uses reflected parent acyclicity and the COMPLETE atom fiber to
+exclude bonds at the two boundaries; empty arity excludes empty boundary
+edges. The actual boundaries are therefore nonempty bottom/top ends.
+The generic exact traversal alternatives then construct unique ends and
+EVERY field of the original LinePathWellFormed certificate.
+
+The actual descendant-closed all-line RAW prefix and its ENTIRE particle-
+line path certificate are now constructed, without an assumed target
+realization or an occurring-only line carrier. Its original line count
+is unchanged, even when no event on a line is retained. This is not yet
+a full MoleculeData: target layer bounds, lifespans and initial-link
+endpoints are not assigned by these modules. Inherited incident end
+flags are preserved; omitted original fixed ends are not claimed to
+survive as fixed synthetic ends.
+C908 gives an exact original-path free-continuation equality, not yet a
+target-assembly or history-reduction equivalence. Next transport the actual
+branch presentations and regular edge phases/times, then prove the actual
+prefix assembly and its reduction. The source's literal zero-layer band
+and Footnote 6 still need separate justification, not clamping, a new
+compatible-view assumption or an arbitrary relabeling of source layers.
+C392's PHYSICAL nongrazing, no-tie reduction-existence event is not the
+paper's prescribed-flow indicator. Grazing nullity, same-component
+singular tie-nullity, arbitrary-reduction labels, fixed-end operator
+issues and the printed-minus/proof-plus weight discrepancy remain open.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or whole-paper closure is
+claimed.
+
+Nine modules contain 1,458 lines / 77,891 bytes: forty-one public
+declarations (one abbreviation, eleven definitions and twenty-nine
+theorems), two private theorems and no generated public constructors.
+All nine ignored prototypes passed strict Lean at trust zero, warnings
+as errors, autoImplicit false and default resources. C906 needed a direct
+Connections import, terminal reflexivity and impossible sum-equality
+elimination. C907's private arity helper uses a closed lambda to avoid
+dependent proof capture and an explicit nonempty-arity reduction.
+C908 corrected a bound-variable name; C911 uses the explicit inverse-
+naming equality chain rather than simplification across the encoded raw
+edge type. All public statements are unchanged by these repairs.
+Production promotion normalizes imports only. No resource limit was
+increased or linter disabled. Separate production/umbrella compilation,
+stable-stage full gates and immutable independent QA precede checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees remain untouched. The existing ten-minute heartbeat
+is retained; no push, worker merge or usage reset is part of this node.
+
+
+
+C393 preflight and independent saved-blob receipt:
+- Base commit: `1fcbb29308275ebb7cd1767007f3a7da71d651b0`.
+- Reviewed staged tree: `3b9db233bd1bf756ba4d294bec7fff46e6b1dd62`.
+- All nine production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and ten empty logs.
+- The stable-stage full preflight passed all ten checks: 10,422 build jobs,
+  1,766 modules, 1,767 trust-audited Lean files, 3,626 internal import edges,
+  13,175 public axiom-audit declarations and 15,328 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c393.xAOI91/verify-preflight.log`;
+  655 lines / 58,059 bytes; SHA256
+  `13cd20f67ca5732984e559eb292d2c31d27dbba4377a0af3aa79d2bea101d9e0`.
+- Independent immutable saved-blob QA passed the exact sixteen-path scope,
+  nine source hashes, 1,458-line / 77,891-byte census, forty-one public names
+  (one abbreviation, eleven definitions and twenty-nine theorems), two
+  private theorems, duplicate-free registration and historical preservation.
+- The actual full raw line-path certificate retains EVERY original line.
+  The source-prefix free-continuation equality does not identify a target
+  assembly. No full MoleculeData, layer/link completion, history oracle,
+  prescribed indicator or singular exceptional-set removal is claimed.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
+
 ## CYCLE 392: actual motion laws, strict-past gate and nongrazing C/O event (2026-09-15)
 
 Based on verified C391 `9511cc4`.

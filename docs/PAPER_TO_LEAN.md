@@ -19462,6 +19462,162 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 393: exact all-line prefix and free-continuation source map (2026-09-15)
+
+Based on verified C392 `1fcbb29`.
+
+Locked source: arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+C905--C907 and C909--C913 map original atoms, ports, bond/end forms,
+particle-line paths, side-specific valence and parent acyclicity in
+Definitions 3.1--3.6, printed pages 25--27, and the exact induced atom-
+submolecule incidence of Definition 8.1(3), pages 67--68. The complete
+relevant locked source context was reread. Definition 8.1 alone does not
+choose empty-line allocation: retaining ALL original particles is an
+explicit construction for the trajectory-prefix application, not a claim
+that an arbitrary atom subset uniquely determines those lines.
+C908 maps the incoming-valued free paths in Definitions 3.7--3.8 and the
+closed-history dynamics of Definitions 3.15--3.17, pages 27--30, together
+with original virtual phases in Remark 7.4(1), pages 64--67. It respects
+strictly past events and the literal terminal incoming value.
+Footnote 6, printed page 30, has NOT been replaced by a floor/ceiling or
+clamped layer convention. No layer completion, initial-link assignment,
+history-oracle equivalence or prescribed-flow conclusion is hidden in
+the raw carrier/path construction. Original weights remain unchanged.
+
+The actual descendant-closed all-line RAW prefix and its ENTIRE particle-
+line path certificate are now constructed, without an assumed target
+realization or an occurring-only line carrier. Its original line count
+is unchanged, even when no event on a line is retained. This is not yet
+a full MoleculeData: target layer bounds, lifespans and initial-link
+endpoints are not assigned by these modules. Inherited incident end
+flags are preserved; omitted original fixed ends are not claimed to
+survive as fixed synthetic ends.
+C908 gives an exact original-path free-continuation equality, not yet a
+target-assembly or history-reduction equivalence. Next transport the actual
+branch presentations and regular edge phases/times, then prove the actual
+prefix assembly and its reduction. The source's literal zero-layer band
+and Footnote 6 still need separate justification, not clamping, a new
+compatible-view assumption or an arbitrary relabeling of source layers.
+C392's PHYSICAL nongrazing, no-tie reduction-existence event is not the
+paper's prescribed-flow indicator. Grazing nullity, same-component
+singular tie-nullity, arbitrary-reduction labels, fixed-end operator
+issues and the printed-minus/proof-plus weight discrepancy remain open.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or whole-paper closure is
+claimed.
+
+- `Boltzmann/Molecule/DescendantClosedLineTraversalPrefix.lean`: 169 lines / 8,338 bytes;
+  SHA256 `6361c214d6ba71cd67f0520c42ecc3abf6407cb8308f6e956223efbaa4a95645`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.atoms_filter_isPrefix_of_descendantClosed`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.exists_descendantClosed_linePrefix`.
+- `Boltzmann/Molecule/AllLineAtomPrefixRawIncidence.lean`: 252 lines / 13,690 bytes;
+  SHA256 `27d1fdd935f3fbaff658d8901e735df512ed4c758941d81e8b6e8c45bc9d7566`.
+  - `Boltzmann.Molecule.MoleculeData.AllLineAtomPrefixEdge`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixEdgeLine`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixEdgeForm`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixEdgeForm_retained`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixAtomEquivIdentity`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixPortEquivIdentity`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixEdgeEquivIdentity`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_atomKind_naming`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_edgeForm_naming`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_portEdge_naming`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_portAtom_naming`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_portSide_naming`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_lineOfEdge_naming`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_edgeAtAtomOnSide_iff`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_serialAt_iff`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_nonintersectingLine_fiber`.
+- `Boltzmann/Molecule/AllLineAtomPrefixValence.lean`: 234 lines / 12,451 bytes;
+  SHA256 `342f6f6d9f50a71a50c90eb5fcd77f2f9f004dd7d36a30d92b962ece91ae5d42`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawEdgePortFiberEquiv`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawAtomSidePortFiberEquiv`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_portsOfEdge_card_naming`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_arityWellFormed`.
+- `Boltzmann/Molecule/Definition73LineTraversalPrefixReaders.lean`: 131 lines / 6,705 bytes;
+  SHA256 `23ae7545def4f69abd308707f87b3ac6ce1f7ca96e5ba5f28855cb4f0a804f87`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.exists_prefix_with_definition73PhasePath_reader_of_atoms_eq_append`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.exists_prefix_with_definition73PhasePath_freeContinuation_of_atoms_eq_append`.
+- `Boltzmann/Molecule/AllLineAtomPrefixTraversal.lean`: 228 lines / 12,932 bytes;
+  SHA256 `fd0750618f88a295391c80b473eeee2c2816a8261a3cd6806fda6772ad8da0eb`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixTraversalAtomMap`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixTraversalEdgeMap`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixTraversalAtomMap_of_mem`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixTraversalEdgeMap_of_meets`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_parentVia_of_original`.
+  - `Boltzmann.Molecule.MoleculeData.exists_allLineAtomPrefixTraversal`.
+- `Boltzmann/Molecule/AllLineAtomPrefixParentAcyclic.lean`: 100 lines / 5,238 bytes;
+  SHA256 `2d2be50def30511465c23244418b4af5a9ae3fc56dae2696e3039d7ee92145c3`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_bond_decode`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_parent_decode`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_parentAcyclic`.
+- `Boltzmann/Molecule/AllLineAtomPrefixBondOrientation.lean`: 112 lines / 5,773 bytes;
+  SHA256 `6373be649bcd9aac271c7c167097d8201e3173ad2793761ab86c26c6d77d4c14`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixInternalBondSidePortEquiv`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_portsOfEdgeOnSide_card_of_bond`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_bondOrientationWellFormed`.
+- `Boltzmann/Molecule/AllLineAtomPrefixTraversalCoverage.lean`: 173 lines / 9,598 bytes;
+  SHA256 `aedf928c7b5b1c92eb5fc8e53baa66c3a4a1cd213ebef369a168e4caa71589b2`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_atomOnLine_naming_iff`.
+  - `Boltzmann.Molecule.MoleculeData.exists_allLineAtomPrefixRawTraversal_covering_fibers`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_traversalCoverage`.
+- `Boltzmann/Molecule/AllLineAtomPrefixLinePath.lean`: 59 lines / 3,166 bytes;
+  SHA256 `1300d4fafe97c4322fcfb6ac7d116c66062b1e6fe66d4083486c488bbd59be9e`.
+  - `Boltzmann.Molecule.MoleculeData.allLineAtomPrefixRawIncidence_linePathWellFormed`.
+
+Nine modules contain 1,458 lines / 77,891 bytes: forty-one public
+declarations (one abbreviation, eleven definitions and twenty-nine
+theorems), two private theorems and no generated public constructors.
+All nine ignored prototypes passed strict Lean at trust zero, warnings
+as errors, autoImplicit false and default resources. C906 needed a direct
+Connections import, terminal reflexivity and impossible sum-equality
+elimination. C907's private arity helper uses a closed lambda to avoid
+dependent proof capture and an explicit nonempty-arity reduction.
+C908 corrected a bound-variable name; C911 uses the explicit inverse-
+naming equality chain rather than simplification across the encoded raw
+edge type. All public statements are unchanged by these repairs.
+Production promotion normalizes imports only. No resource limit was
+increased or linter disabled. Separate production/umbrella compilation,
+stable-stage full gates and immutable independent QA precede checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees remain untouched. The existing ten-minute heartbeat
+is retained; no push, worker merge or usage reset is part of this node.
+
+
+
+C393 preflight and independent saved-blob receipt:
+- Base commit: `1fcbb29308275ebb7cd1767007f3a7da71d651b0`.
+- Reviewed staged tree: `3b9db233bd1bf756ba4d294bec7fff46e6b1dd62`.
+- All nine production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and ten empty logs.
+- The stable-stage full preflight passed all ten checks: 10,422 build jobs,
+  1,766 modules, 1,767 trust-audited Lean files, 3,626 internal import edges,
+  13,175 public axiom-audit declarations and 15,328 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c393.xAOI91/verify-preflight.log`;
+  655 lines / 58,059 bytes; SHA256
+  `13cd20f67ca5732984e559eb292d2c31d27dbba4377a0af3aa79d2bea101d9e0`.
+- Independent immutable saved-blob QA passed the exact sixteen-path scope,
+  nine source hashes, 1,458-line / 77,891-byte census, forty-one public names
+  (one abbreviation, eleven definitions and twenty-nine theorems), two
+  private theorems, duplicate-free registration and historical preservation.
+- The actual full raw line-path certificate retains EVERY original line.
+  The source-prefix free-continuation equality does not identify a target
+  assembly. No full MoleculeData, layer/link completion, history oracle,
+  prescribed indicator or singular exceptional-set removal is claimed.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
+
 ## CYCLE 392: actual motion and nongrazing-event source map (2026-09-15)
 
 Based on verified C391 `9511cc4`.
