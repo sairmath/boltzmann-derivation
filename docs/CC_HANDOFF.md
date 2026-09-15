@@ -7,37 +7,34 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C395 milestone, based on verified C394 `fcb9e7a`, constructs
-COMPLETE original-bounds MoleculeData for every descendant-closed actual
-all-line prefix, including all six WellFormed fields and all original
-unordered links. The genuine retained-edge incidence equivalence supplies
-every AtomSubmoleculeRealization field. All original particles, layers,
-lifespans, root sentinel and synthetic empty lines are retained.
-The actual restricted state commutes with inverse clock change and stays
-in the WHOLE original-bounds D. This constructs the complete general
-AssociatedTopologicalReduction of the actual prefix assembly. Applied to
-actual completedBefore atoms, it is a genuine associated reduction of
-the closed-history incoming free continuation on the ORIGINAL horizon.
-The actual chosen bottom phases and normalized bottom configuration are
-identical to the original ones. The complete equation-(3.9) relation and
-admissible factor value function are preserved. Equation-(3.13) input and,
-SEPARATELY, literal equation-(7.8) bottom weight are preserved with their
-own signs and separate density magnitudes. Fullness/C-kind are derived.
-This does not identify the DIFFERENT plus and minus inputs or whole
-integrals. No singular exceptional set or time-domain indicator is erased.
-The shortened Footnote 6 layer convention remains distinct: physical
-atomLayer_map forbids silently merging a retained layer k+1 atom into
-a highest-layer-k candidate, and the zero-layer branch additionally needs
-no collisions. Original-bounds completion is NOT a repair of that issue.
-Next pursue exact actual-trajectory transport under genuine O-deletion
-while preserving this precise shortened-prefix obstruction. No history
-oracle, prescribed-flow indicator or governing certificate is identified.
-Physical grazing and same-component singular tie-nullity, arbitrary
-reduction labels, fixed-end operators and the printed-minus/proof-plus
-input bridge remain independent obligations. No Proposition 7.5,
-Proposition 7.2 or Theorem 1 closure is claimed. Exact freezes and
-verification evidence are in C395 below. Preserve external workers and
-the unrelated work-split edit. No push.
+The C396 milestone, based on verified C395 `cd9e359`, proves WHOLE
+assembled trajectory equality under a genuine one-step O-deletion.
+Every original edge phase descends through the actual upper-representative
+map; retained real atom clocks and original incidence cells map exactly.
+Target strict Parent order is derived from original nonempty parent paths.
+Actual normalized particle labels are transported through lineEquiv and
+the derived finite-count equality, not supplied as matching data.
+The theorem preserves every empty line and requires only original complete
+regularity and strict Parent order: no target regularity/alignment/order,
+time injectivity, nonnegative clocks, positive diameter or fullness.
+The actual O phase-time regular kernel's outgoing-phase marginal is also
+proved dominated by ANY input measure, hence nonsingular for ordinary
+pair-phase volume. This is a singular-kernel proof, not ambient null pullback.
+Next iterate genuine deletion using presentation independence and retained
+regularity; separately prove the C outgoing-phase nonsingularity and its
+propagation to the actual pre-tie live-phase marginal. Same-component
+singular tie-nullity is not supplied by independent component translations.
+C395 still provides COMPLETE original-bounds prefixes and reductions,
+actual bottoms/links, and separate exact (3.13)/(7.8) weight preservation.
+That original horizon is NOT the shortened Footnote 6 convention: literal
+atomLayer_map still obstructs silently merging a retained k+1 layer into
+a highest-k candidate, and the zero-layer branch needs no collisions.
+No history oracle, prescribed-flow indicator or governing certificate is
+identified. Physical grazing, arbitrary-reduction label alignment,
+fixed-end operators and printed-minus/proof-plus input remain open.
+No Proposition 7.5, Proposition 7.2 or Theorem 1 closure is claimed.
+See C396 below for exact freezes and verification evidence. Preserve both
+external workers and the unrelated work-split edit. No push.
 ## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
@@ -14505,6 +14502,158 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 396: actual deletion trajectory and outgoing-kernel handoff (2026-09-15)
+
+Based on verified C395 `cd9e359`, this milestone proves that an ACTUAL
+one-step O-deletion preserves the entire assembled physical trajectory.
+
+- C935 erases an equal-phase initial branch from the entire REAL traversal
+  path. The nonterminal case needs only the weak child/parent time bound;
+  the terminal case is exactly the incoming free transport. Genuine O-case
+  phase equalities are derived from complete regularity, not alignment.
+- C936 descends the existing upper-representative transport at EVERY source
+  edge image. The only exceptional representatives are the two actual
+  lower O-strand edges, whose phases equal their upper partners. The actual
+  bottom-end equivalence inherits the exact phase reader.
+- C937 defines the literal inverse-retained-atom clock and proves actual
+  source edge-cell inclusion in its mapped target cell. Retained top-side
+  incidences on a splice must come from the lower edge; retained bottom-side
+  incidences from the upper edge. Original parent order supplies the extra
+  inequalities. Strict lower and weak upper boundaries remain incoming.
+- C939 reflects each actual target Parent step to a nonempty original
+  parent path (one step or two through the deleted O atom), deriving strict
+  target order at those literal inverse atom names.
+- C940 constructs the actual transported phase/time state and normalized
+  labels using the genuine line equivalence and derived line-count equality.
+  The actual source edge partition, mapped cell, two genuine assembled edge
+  readers and C936 phase equality prove WHOLE nonnegative-time trajectory
+  equality after the explicit finite particle-count cast. Empty target
+  lines are included, also when the last O on a line has been deleted.
+- Independently, C938 proves that the actual O regular-contact phase--time
+  kernel's phase marginal is bounded by the Dirac mass at its original
+  input. Integration against ANY input measure is dominated by that same
+  measure. Ordinary pair-phase volume therefore gives an absolutely
+  continuous outgoing marginal, without assuming the desired nullity.
+
+The one-step trajectory theorem requires complete original regularity and
+strict original Parent time order. It does NOT require target regularity,
+target phase/label alignment, target time order, time injectivity,
+nonnegative atom times, positive diameter, a dimension bound or fullness.
+All original real clocks and empty particle lines remain literal.
+The O measure theorem allows every dimension, real diameter, arbitrary
+input measure and zero fiber. It uses the actual measurable kernel's
+Measure.bind composition, with no s-finite or Markov fallback. Its singular
+time fiber is never replaced by ordinary time volume.
+
+This does not yet iterate the trajectory equality over AllODeletion.
+Target regularity/presentation invariance and exact iterated state transport
+are the next dependency, not hypotheses inserted into a claimed iteration.
+The analogous C outgoing nonsingularity and propagation to the actual
+pre-tie live-phase marginal are OPEN. A minimal-time tie prefix may have
+injective RESTRICTED times despite noninjective original times; the convenient
+C395 constructor requires original injectivity and cannot be applied blindly.
+Two tied pairs can lie in one prior component, so complete-component clock
+translation does not solve that case. No ambient-null pullback through
+Dirac measures, physical grazing nullity or prescribed-flow identification
+is claimed.
+
+C395 original-bounds prefix completion remains exact but is NOT the shortened
+Footnote 6 candidate: the layer-k+1/layer-k and zero-layer obstructions remain.
+The separate plus-(3.13) and literal minus-(7.8) weight preservations do not
+identify those different inputs. Arbitrary-reduction labels, fixed-end
+operators and the physical-indicator bridge remain open. No Proposition 7.5,
+Proposition 7.2, Theorem 1 or global paper-completion percentage is claimed.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1(2), 3.5, 3.7--3.11,
+3.17, Definition 7.3(2)--(3), equations (7.3)--(7.5), Remark 7.4 and
+Definition 8.1(1), printed pages 26--31, 64--65 and 67--68.
+D3.10 preserves particle lines and ov-segments through the actual surgery;
+(7.4) gives unchanged ordered O phases. The temporal incidence cells preserve
+D3.7's incoming convention. The original source and target molecule carriers,
+actual deletion maps and explicit normalized-label bridge are retained.
+PDF SHA256: `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All six frozen scratch modules passed strict Lean at trust zero, warnings
+as errors and autoImplicit false, using default resources and empty logs.
+C937's first check exposed one missing direct import for the proved bond-form
+reader; adding that import left its proof unchanged. C938's last corollary
+hit default elaboration heartbeats; explicit dimension and volume arguments
+resolved it without increasing limits. C939's indexed induction was repaired
+by proving the same source path-order statement at variable endpoints before
+specializing to inverse atom names. No statement or premise was weakened.
+Independent full-source/direct-API QA reviewed all final bodies and repairs.
+Production differs from scratch ONLY by literal ScratchC<number> import
+normalization (only C940 needs it here). Production/umbrella strict checks,
+exact public registration and full stable-stage gates precede checkpointing.
+
+Ownership: root alone compiles, writes production/registries/documents and
+commits. The unrelated 41-line `docs/PARALLEL_WORK_SPLIT.md` edit remains
+unstaged and byte-identical. Claude/Cutting and Fable scopes and both external
+worktrees are untouched. No push, usage reset or new heartbeat is performed.
+
+Production freeze (702 lines / 33,513 bytes; nineteen public declarations:
+three definitions and sixteen theorems; two private helper theorems):
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/Molecule/Definition73OverlapBranchErasure.lean` | 110 | 5279 | `9a343ff9dc0521aae082d6540c05c6e9b8d7a2e08da32d17cfa18f03799d1462` |
+| `Boltzmann/Molecule/Definition73ODeletionPhaseDescent.lean` | 84 | 3949 | `394479e2ff96a0f7fcb2249fd4e5c7b71b76062934c6527199f02aca42bdc562` |
+| `Boltzmann/Molecule/Definition73ODeletionTimeCells.lean` | 161 | 7450 | `40c867ad129b213a5e323a919d7ec97c6a12ea46dc76933aa3b3af3142fcf6b3` |
+| `Boltzmann/Molecule/Definition73OverlapOutgoingNonsingularity.lean` | 103 | 4795 | `882f022af4096c6bbeb13bb93a828bf76308fe0506ca6b1e53862456c5d66115` |
+| `Boltzmann/Molecule/Definition73ODeletionParentOrder.lean` | 125 | 6082 | `f8659062be579044b0da9e4cdc0a524dd3fe49a2c1fa4c3625237d171b9be204` |
+| `Boltzmann/Molecule/Definition73ODeletionAssembledTrajectory.lean` | 119 | 5958 | `9d2e750817d024a92b5a939cd9fa60e60cb124b4b0d57978e14774229e9dd3ab` |
+
+Exact public names, each registered ONCE in both registries:
+
+- `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_step_eq_of_phase_eq`
+- `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_finish_eq_of_phase_eq`
+- `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_step_eq_of_regular_overlap`
+- `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_finish_eq_of_regular_overlap`
+- `Boltzmann.Molecule.ODeletion.upperRepresentativePhaseTransport_apply_edgeMap_of_regular`
+- `Boltzmann.Molecule.ODeletion.upperRepresentativePhaseTransport_bottomEndEquiv_of_regular`
+- `Boltzmann.Molecule.ODeletion.definition73RealAtomTimesTransport`
+- `Boltzmann.Molecule.ODeletion.definition73RealAtomTimesTransport_atomEquiv`
+- `Boltzmann.Molecule.ODeletion.definition73EdgeTimeCell_subset_edgeMap`
+- `Boltzmann.Molecule.definition73OverlapRegularContactKernel_map_phase_le_dirac`
+- `Boltzmann.Molecule.definition73OverlapRegularContactKernel_outgoing_le`
+- `Boltzmann.Molecule.definition73OverlapRegularContactKernel_outgoing_absolutelyContinuous_volume`
+- `Boltzmann.Molecule.ODeletion.parent_transGen_source`
+- `Boltzmann.Molecule.ODeletion.strictParentOrder_atomEquiv_symm`
+- `Boltzmann.Molecule.ODeletion.lineCount_eq`
+- `Boltzmann.Molecule.ODeletion.definition73TransportNormalizedLineLabeling`
+- `Boltzmann.Molecule.ODeletion.definition73TransportNormalizedLineLabeling_apply`
+- `Boltzmann.Molecule.ODeletion.definition73RealAssociatedStateTransport`
+- `Boltzmann.Molecule.ODeletion.definition73AssembledTrajectory_eq`
+
+C396 preflight and independent saved-blob receipt:
+- Base commit: `cd9e35952601f8268b46b9d36a2a56d46fdbf4ed`.
+- Reviewed staged tree: `64e25e3ce97fb7e80edb61d92f3f2472d4df5493`.
+- All six production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and seven empty logs.
+- The stable-stage full preflight passed all ten checks: 10,449 build jobs,
+  1,793 modules, 1,794 trust-audited Lean files, 3,697 internal import edges,
+  13,245 public axiom-audit declarations and 15,398 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c396.XWShyw/verify-preflight.log`;
+  652 lines / 57,834 bytes; SHA256
+  `adf79093811506dc868e32c5a2f4460fe3d1793ca55a0025ecceadabab45c1d5`.
+- Independent immutable saved-blob QA passed the exact thirteen-path scope,
+  six source hashes, 702-line / 33,513-byte census, nineteen public names
+  (three definitions and sixteen theorems), two private helpers,
+  duplicate-free registration and byte-preserved document histories.
+- The WHOLE actual one-step O-deletion trajectory equality derives target
+  phases, clocks, labels and order, including empty lines. The actual O
+  outgoing phase marginal is dominated by arbitrary input measure. Neither
+  iterated deletion nor C nonsingularity or same-component tie-nullity is claimed.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
 
 ## CYCLE 395: complete actual prefix-reduction and input-weight handoff (2026-09-15)
 
