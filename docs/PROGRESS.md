@@ -1,5 +1,22 @@
 # Progress log
 
+## 2026-09-15: actual E chronology and local volume continuation
+
+Checkpoint `33b746575563edd93a698ede29363e7f937a9d80` is pushed with
+exact remote confirmation and both identities
+`sairmath <math@sair.foundation>`. Three further modules pass strict
+actual-path compilation: E zero-collision open chronology and recognition,
+its actual restricted volume law, and the overlap-permitting one-collision
+open chronology. All 13 new public declarations are registered exactly
+once in the 226-module/1,334-declaration inventory. All five final strict
+checks, all three individual real builds and the unchanged full ten-check
+gate passed. The gate exited zero in 276.062 seconds, with 10,271 build jobs,
+10,559 axiom-audited declarations and 12,712 blueprint declarations.
+Immutable chronology evidence is linked from the source/handoff record.
+One-collision actual-flow recognition, finite-word
+measurable partition and the global signed integral theorem remain open.
+No protected parallel file or supplied TeX byte is changed.
+
 ## 2026-09-15: full supplied-TeX scope resumed, not yet complete
 
 The user rejected treating checkpoint `2ba3c40`'s ordinary external-flow
