@@ -37122,6 +37122,119 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 368: actual original-head conditional-tail recursion (2026-09-14)
+
+Base: verified C367 commit `0f9b01153d613c1e21bd4ad0b9df4bb85610f1bb`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Proposition 7.5,
+printed pages 64--67, particularly the smallest-atom construction and (7.14).
+The complete context was reread during this continuous run and page 66
+rendered and visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+The actual source input retains well-formedness, fullness and its exact
+zero-index atom in the supplied child-before-parent schedule. Deletion is
+structural O-surgery on the kind-retagged source, but every source kernel,
+phase, port, atom time and boundary reader below uses the ORIGINAL C/O
+source. No removed C-kernel is identified with a retagged O-kernel.
+
+`Definition75HeadTargetBottomBoundary` constructs the exact target bottom
+configuration from all original bottom phases and the ordered head upper
+pair. The actual deletion bottom equivalence identifies both replacements,
+including empty ones; every other bottom value is unchanged. The genuine
+upper-representative and retained-state transport have exactly this reader.
+
+`Definition75RetainedConditionalKernel` projects the actual inherited
+retained composition to original head and target integration coordinates.
+Its measure is the head Dirac times the actual target conditional fiber at
+the derived boundary. The measurable observable identity retains all mass;
+actual target seed independence and s-finiteness discharge the premises.
+
+`Definition75SourceHeadScheduleSplit` proves the complete original atom
+list is the current head followed by actual retained atoms in inherited
+order. The arbitrary-reader corollary preserves literal order/multiplicity.
+
+`Definition75HeadPresentation` constructs the four original-source ports
+from the actual site's serial strands. Edge exhaustivity and same-side
+port uniqueness prove a complete presentation; its four edge formulas and
+state-update law give exactly the head time and ordered outgoing pair.
+
+`Definition75AssembledPresentationFamily` fills the actual source atom
+family with this head and pulled target presentations. Exact dependent
+carrier transport proves the retained equality, without assuming alignment.
+
+`Definition75HeadConditionalRecursion` proves the actual complete original
+source kernel acts by head then inherited tail. Its joint nonnegative
+integral is the original head local-output integral followed by the target
+conditional integral at the derived output-dependent boundary. Pointwise
+bottom preservation and actual measurable/s-finite kernels justify the fold.
+
+Six modules contain 857 lines / 42,610 bytes and 25 public declarations:
+four definitions and 21 theorems (10 + 2 + 2 + 6 + 3 + 2 public names).
+Exclude C744's two private serial lemmas and port chooser, and C746's private
+forward-cons and bottom-update lemmas. All six prototypes passed strict
+default-resource compilation and independent semantic/API review. C741
+needed targeted conditional simplification, C742 an explicitly typed joint
+reader, C743 redundant solved goals removed, and C745 an explicit HEq cast
+bridge. No statement, assumption or compiler resource limit was weakened.
+
+The full source family is explicitly assembled from the site-aligned
+original head and the exact original-source pullbacks of target presentations.
+Equality with an independently selected source presentation family is not
+assumed or proved. The literal source schedule equals head followed by the
+pulled inherited target list, not merely an equal-cardinality enumeration.
+
+All bottom ends, including empty ends and empty splice replacements, remain
+literal boundary coordinates. The target boundary changes only the two
+replacement values to the actual ordered head outputs. Complete target seed
+independence is proved by the previously verified actual conditional kernel,
+not introduced as an extra hypothesis. S-finiteness is derived from the
+actual finite composition; zero/infinite masses and ENNReal integrals remain
+allowed. No unit-mass, finite-mass or Markov premise is introduced.
+
+The new recursion is for all real atom times and the exact joint reader
+(head time, ordered head upper phases, target nonbottom phases/all times).
+It does not yet supply the complete source conditional-carrier equivalence,
+a closed/strict restricted recursion, physical-indicator identity, global
+Delta/(7.6), schedule/presentation independence or singular exceptional-set
+control. Proposition 7.5, Proposition 7.2 and Theorem 1 remain unclaimed.
+The next independent routes are the literal strict head/tail time-domain
+iff (target lower endpoint equal to head time) and the explicit measurable
+joint-carrier equivalence using Fin 2 arrows versus ordered phase pairs.
+
+C747--C750 are ignored independent continuations, excluded from this
+six-module freeze, public census and production verification. C747--C749
+prototypes passed strict compilation: exact strict head/tail domain, complete
+conditional carrier and actual source conditional-kernel recursion. C750's
+literal strict-restricted recursion draft remains unverified. Do not use
+ambient Lebesgue endpoint nullity to erase mass of a singular kernel.
+Preserve Claude's reserved cutting worktree, Fable's work, the active
+external Section-11 worker and the unrelated 41-line work-split insertion
+unstaged. Root owns production, compilers, registries, verification and Git.
+Local checkpoints only; no push, usage reset or new automation.
+
+C368 verification receipt: all six production modules and the generated
+umbrella passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all seven strict logs are empty. The complete staged
+ten-gate preflight passed with 10,255 build jobs, 1,599 modules, 1,600
+trust-scanned Lean files and 3,273 internal import edges. The public audit
+passed for 12,580 declarations with only Classical.choice, Quot.sound and
+propext; the blueprint check passed for 14,733 names. English checks passed
+for nineteen documents and links for 380 files with eleven local links.
+The absent Examples target was explicitly skipped, not claimed compiled.
+
+Independent saved-blob QA passed all thirteen intended paths, 25 exact
+registrations, six frozen source hashes, five private exclusions, and the
+import-only C742/C746 promotion deltas; the other four promotions are
+byte-identical. No code or mathematical scope correction was needed.
+
+The 652-line, 57,844-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`2c9d56ab1e06183a1e096ffc166e9c597acfd7e53e20ffc797a99ce05e57b550`.
+After saving this receipt, repeat all gates and independent saved-blob
+review on the stable final staged index before the local checkpoint.
+All six frozen source hashes remain unchanged. External work and the
+unrelated work-split insertion are excluded from the staged checkpoint.
+
 ## CYCLE 367: exact dynamic restrictions and conditional time bridges (2026-09-14)
 
 Base: verified C366 commit `68e55d530cde994b85389d44621c04aad9c08360`.
