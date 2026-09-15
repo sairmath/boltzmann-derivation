@@ -275,9 +275,26 @@ successful trust-zero, warnings-as-errors, autoImplicit-false compilation
 records. The strict manifest SHA256 is
 `4c54db7e2b76456d083b9a25f8041a2d5b8d5381a419186ea917408503275c6b`. The current strict manifest retains
 unchanged verified source/log pairs and adds the new strict executions.
-Final full verification is pending at this source-integration snapshot;
-its exact result and SHA256 will be recorded in the following status-only
-commit. No all-pass result is asserted before the command completes.
+All ten stages of `bash scripts/verify.sh` passed at
+`af56d64c2346ba389366714ff6ffda9b37489003`. The build completed 10,451 jobs;
+the umbrella covered 1,795 modules, the trust audit 1,796 Lean files,
+the layer audit 3,670 internal edges, and the axiom audit 13,794 declarations.
+Only the permitted standard axioms `Classical.choice`, `Quot.sound`, and
+`propext` were used. Documentation checks passed for 20 files and 260 links;
+the blueprint audit verified 15,947 declarations. The optional Examples
+source is absent and its verification stage explicitly reports that skip.
+Full verification log SHA256:
+`717e70d35e0821e92789054fb53f253a6c6a5016f081362738aa4fe4471b3aa9`.
+
+The first full attempt passed the build but rejected the Gaussian witness's
+import of a higher-layer Estimates module. The repair uses the existing
+Mathlib Gaussian theorem directly and preserves all four public statements.
+Its new strict compilation and layer audit passed before the complete
+verification rerun. The failed attempt, its SHA256, original strict record,
+and the repair review are retained in the artifact directory. This final
+checkpoint changes only the status document after the successful full run;
+documentation links, English text, inventories and source hashes are checked
+again without repeating unchanged production compilation.
 
 The frozen checkpoint 028 passed all ten stages at
 `ff98487871e0f26b6e7c2272d11b3a8e85497b08`, full-log SHA256
@@ -296,6 +313,8 @@ The latest production phases are:
 | `15db658` | Attach strict original schedules and all-good selected support to the literal input |
 | `fe7d8e5` | Combine original finite source premises and literal Q goodness with the selected count deficit |
 | `81fe2be` | Witness nonempty original literal Q branches with a positive finite-mass density |
+| `5f61ec9` | Register all source declarations and document the exact finite implication obstruction |
+| `af56d64` | Repair the Gaussian witness import layer; full verification passes on this commit |
 
 ## Source and explicit public declaration inventory
 
