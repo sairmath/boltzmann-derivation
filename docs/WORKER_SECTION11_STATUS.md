@@ -169,16 +169,56 @@ condition is installed as an unqualified theorem in this branch.
 
 ## Verification and commit records
 
-Final verification records and the staged commit list are appended during
-integration. Every production module must pass
+`bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
+`7ab6a389c9e1a64f07cb57de330ce22dd8cd5abe`:
+
+- Full build: 10,315 jobs completed successfully.
+- Umbrella: 1,659 modules; import DAG: 3,370 internal edges.
+- Trust scan: 1,660 Lean files passed.
+- Axiom audit: 13,120 declarations passed; only `Classical.choice`,
+  `Quot.sound`, and `propext` were used.
+- Documentation: 20 files and 124 local links passed.
+- Blueprint registry: 15,273 declarations passed.
+- Explicit examples compilation and generated/dependency-file cleanliness passed.
+
+All 113 final production source hashes match successful executions of
 `lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
-The project axiom audit permits only the standard Lean axioms
-`Classical.choice`, `Quot.sound`, and `propext`; no project axiom or incomplete
-proof is permitted.
+`production-strict-manifest.json` lists every source hash, exact flags, and
+its successful compilation log. The first sequential strict pass was
+interrupted after 75 successful files when a concurrent Lake dependency
+rebuild temporarily removed an imported object. The affected file and all
+remaining files were checked successfully after that build finished; both
+original and retry logs are retained.
 
-### Production commit sequence
+The final status-only edit records these results after the full script. Its
+English/documentation links, registry consistency, source-hash coverage,
+allowed file scope, and working-tree state are checked separately. Production
+sources and registry contents retain the hashes verified by the full script.
 
-These local production stages precede final registry integration and the verification record.
+Local artifacts are in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification`.
+`commits.txt` contains the full final commit sequence, `sources.txt` the
+source list and hashes, and `public-declarations.txt` the 1,068 public names.
+`SHA256SUMS.txt` includes every delivered log and inventory.
+
+| Verification artifact | SHA256 |
+| --- | --- |
+| `full-verify.log` | `1b9feba29c8b6bcdb79aa39090b2a1350aceb6839df12848aa8ac91171f46dd6` |
+| `production-strict-manifest.json` | `a1927360a6c5006ec11941a18b66872b67cad2422a2f40039214f0d4eca7182a` |
+| `stable-production-strict.log` | `71e6850671573267d3b2fe313301fc804f01eb9fafdae842aa8f6080195f6914` |
+| `stable-production-strict-remainder.log` | `12e4ef59b86dfef7d8d18dadfd21887ba28540fd58ff2e0bee25352e359032fa` |
+| `chain-structure-strict.log` | `e7b64a357f7263595314e086d44bbd96519ffa8c3cc26e14d4ddc0aac8d46f0c` |
+| `section11-chain-numerics-validation.log` | `2bdb581d8650bd7d0f909906f229c04d6d33958232440919625867853da2a05a` |
+| `ToyRefinementPiece.strict.log` | `7b17ea41d2bf534507ce58afba1ae78c88d7fed006ad3291f156c26f37b1b138` |
+| `ToyRefinementNested.strict.log` | `e4f7095ff8f7c086ecbc40bafffb25ad76c7cffaa49f41e177d7a6d6c2ae520a` |
+| `ToyRefinementEntries.strict.log` | `f6a9eb89f0f4eeea6f3e623f84114cc638b29454e9c4f9d35fca97dfeae21729` |
+| `ToyRefinementCounts.strict.log` | `ec8b5800d942a084c4e46cf48f05b50dbeb191475390067ebff61ad40a6899e9` |
+| `section11-refinement-degree-verify.log` | `4f00f5287ce029cb661d494600c002bc3069b915e537b79ef6288ec8237538ee` |
+| `section11-source-audit.md` | `26dee208cfdc2af70eade27aea75824670f1f111760478ec01bec0858b953c95` |
+
+### Commit sequence through verified integration
+
+The final status-only commit is additionally recorded in the delivered `commits.txt`.
 
 | Commit | Change |
 | --- | --- |
@@ -199,6 +239,7 @@ These local production stages precede final registry integration and the verific
 | `3b16844` | Complete Model II with ordered actual phases and exact original-atom partition |
 | `fa56a3a` | Verify actual layer counts and expose the precise paired-bond route obstruction |
 | `db0dda6` | Prove nested free-macro refinement semantics and exact output count transport |
+| `7ab6a38` | Register toy modules and public declarations with independent Section 11 status |
 
 ## Source and explicit public declaration inventory
 
