@@ -19462,6 +19462,70 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 362: actual state-kernel composition source map (2026-09-14)
+
+Base: verified C361 commit `9a54c400637c8e14ffd75bb46c2812103defbfee`.
+Locked source: arXiv:2408.07818v3, Definition 7.3, Remark 7.4(3) and
+Proposition 7.5, printed pages 64--67, especially the retained-variable
+induction before (7.14). The complete context was reread and printed
+page 66 visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper dependency | Production module | Exact proved bridge |
+| --- | --- | --- |
+| Retained associated variables for either original C/O removal | `Definition75SmallestAtomStateUpdateBridge` | Original shared-edge/time writes and actual updated-state kernel commute with deletion. |
+| Successive local factors in the chosen atom order | `Definition73ForwardKernelTransport` | Aligned finite forward compositions transport under a measurable state projection, without a normalization premise. |
+| Fixed parameters versus all-edge associated state | `Definition73RawAtomStateKernel` | Actual local fixed-compatible state kernel forgets to raw state kernel when top edges are integrated; fullness is a corollary. |
+| Retained transitions before (7.14) | `Definition75RetainedRawKernelComposition` | Concrete retained atom lists, measure/integral transport and exact inherited positive-index schedule bridge. |
+| Existing Definition-7.3 scheduled implementation | `Definition73ScheduledFixedRawBridge` | Literal atom-list equality and fixed-to-raw prefix/full kernel identities. |
+
+Exactly 28 public declarations are registered once in both ledgers.
+These entries are source-linked dependencies, not completed numbered results.
+There is no new scalar coefficient, averaging convention or representation
+identification without a proved bridge.
+
+These are exact local and finite raw state-kernel identities, not the
+global associated Delta distribution or the paper's I_M integral. The
+production global Definition-7.3 Delta product and (7.6) operator are still
+unconstructed; the existing associated-integral API belongs to Definition
+3.23, not (7.6). Initial unprocessed phase/time seed independence is also
+unproved. These are construction obligations, not merely missing aliases.
+The removed head transition is excluded from retained-source composition.
+Atom-order enumeration does not itself restrict generated event times.
+No Markov normalization, schedule independence, removed C/O kernel
+identity, strict/closed endpoint deletion, physical indicator recursion,
+complete (7.13)--(7.16), Proposition 7.5 or Theorem 1 is claimed.
+
+Next prove invariance of the removed head time and its two upper phase
+parameters under retained updates, then connect head-dependent time
+restrictions and the actual global associated integration. Kernel-level
+boundary preservation gives support or almost-everywhere statements, not
+a unit Dirac without a separate mass-one proof. Physical event/indicator
+recursion and singular endpoint control remain separate obligations.
+
+Preserve Claude's reserved cutting worktree, Fable ownership and the
+unrelated 41-line insertion in `docs/PARALLEL_WORK_SPLIT.md` unstaged.
+All new prototypes use ignored scratch; root owns production integration,
+registries, builds and Git. Local checkpoint only; no push.
+
+C362 verification receipt: all five production modules and the generated
+umbrella passed explicit trust-zero compilation with warnings as errors
+and automatic implicits disabled; all six strict logs are empty. The staged
+ten-gate preflight passed with 10,223 build jobs, 1,567 production modules,
+1,568 trust-scanned Lean files and 3,213 internal import edges. The public
+axiom audit passed for 12,451 declarations, using only `Classical.choice`,
+`Quot.sound` and `propext`; the blueprint check passed for 14,604 names.
+English checks passed for nineteen documents and documentation-link checks
+for 380 files with eleven local links. The absent Examples target was
+explicitly skipped. Independent exact-index QA passed all twelve intended
+paths, the 28-name census, source hashes, promotion diffs and scope.
+
+The 651-line, 57,763-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`fecdad2ea09d97cbf0ea7b173f3632ab841351291d2b0fa3cf05792bf6fd1088`.
+After saving this receipt, rerun every gate on the final staged index
+before committing. The five production source hashes remain unchanged.
+
 ## CYCLE 361: joint induction variables and state-kernel source map (2026-09-14)
 
 Base: verified C360 commit `a2c0cd3c212e000a7416f22f26c040bcc317caf9`.
