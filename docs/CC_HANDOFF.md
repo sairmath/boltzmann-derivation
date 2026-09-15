@@ -7,25 +7,25 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C385 milestone, based on verified C384 `f7c8afd`, constructs the actual
-all-line trajectory from complete original traversals, including empty
-lines, with exact normalized-label, zero-time and actual input-start
-readers. Individual traversals have proved free-flight pieces and left
-velocity continuity; regular C-data derive continuous position joins.
-A specified-pair collision among arbitrary N particles is genuinely
-globally admissible without imposing nonoverlap or incidental-contact
-exclusions. Free-history continuation now has an exact complete closed
-occurrence-carrier equivalence with the original strict-past occurrences.
-Next derive all global assembled-trajectory fields, actual collision law,
-maximal pieces/event bijections and the source-exact prescription bridge.
-The construction does not supply generic reduction-label alignment.
-C384's actual cross-component time-nullity and admissible history
+The C386 milestone, based on verified C385 `67f122c`, proves actual
+assembled-trajectory event readers, global finite discontinuity support,
+the genuine ordered collision law, and ALL FIVE admissibility fields for
+complete regular C-data with strict parent order and EXPLICIT time-map
+injectivity. The exact discontinuity set keeps original real atom times;
+negative times are not clamped and no global nonnegativity premise is added.
+All empty lines and atoms are retained. No alignment, jump, collision or
+event-finiteness conclusion is supplied as a hypothesis.
+Next connect the exact auxiliary chronological sector, then actual
+maximal-piece/event bijections, topological reduction and prescription.
+Whole-domain same-component tie nullity and general O realization remain
+open; the time-injectivity premise is not derived from partial parent order.
+C385's exact initial readers, C384's actual cross-component nullity/history
 continuation, C383's inhabited one-C reduction, and C382's actual singular
-strict/closed endpoint equality remain valid. Same-component ties, general
-O grazing, the literal zero-layer band, arbitrary fixed ends and the
+strict/closed endpoint equality remain valid. Generic external-label
+alignment, the literal zero-layer band, arbitrary fixed ends and the
 printed-minus/proof-plus input issue remain open. Complete regular
 extension is not yet the physical indicator. Exact freezes and staged
-verification evidence are in the C385 section below.
+verification evidence are in the C386 section below.
 No Proposition 7.5 is closed. Preserve external workers and the unrelated
 work-split edit. No push.
 
@@ -14496,6 +14496,106 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 386: assembled collision-law and admissibility handoff (2026-09-15)
+
+Based on verified C385 `67f122c`.
+
+C851 extends the original traversal readers from the head to EVERY
+recorded atom: the literal incoming phase and outgoing right germ follow
+from actual transitions and strict parent-time inequalities. Original
+serial incidence and same-line uniqueness identify an arbitrary serial
+pair with its recorded transition. The nonnegative-axis limit includes zero.
+
+C852 derives the actual assembled trajectory's particlewise free-flight,
+left velocity continuity and, for complete regular C-data with strict parent
+order, continuous positions. C853 proves that every global velocity
+discontinuity belongs to the exact nonnegative-coercion preimage of the
+original finite atom-time range. Thus the GLOBAL discontinuity set is finite
+and discrete. Negative times are not clamped to zero. This inclusion allows
+arbitrary repeated or unordered real times and does not realize all events.
+
+C854 derives chosen-walk membership and nonempty-line status from genuine
+serial incidence and exact complete edge coverage. Consequently the actual
+assembled normalized particle, not a supplied aligned path, has the exact
+incoming value and outgoing right limit at every nonnegative atom time.
+Ordered presentation-pair readers and distinct physical particle labels are
+derived from the original ports and line-path certificate.
+
+C855 proves a genuine CollisionAtPair at a regular C-atom of the actual
+assembly. Positive diameter and the original strict contact give a unit
+nonzero normal and negative collision coefficient. Right-limit uniqueness
+forces both genuine velocity jumps, including at zero, and the original
+ordered collision map gives the outgoing law. For every other particle,
+an equal-time listed atom would, by time injectivity and actual bottom-port
+exhaustivity, force one of the excluded two labels; its velocity is therefore
+continuous. Only the target atom needs to be C and regular in this theorem.
+
+C856 combines these proofs into ALL FIVE original AdmissibleTrajectory
+fields for complete regular C-data with strict parent order and an
+EXPLICITLY INJECTIVE real atom-time map. The global discontinuity set is
+exactly the nonnegative-coercion preimage of the original atom-time range.
+No global nonnegative-times hypothesis is supplied: each queried jump or
+range witness supplies its own nonnegative atom time. Empty lines and
+empty atom carriers remain present. No jump, collision, alignment or
+event-finiteness conclusion is used as a hypothesis.
+
+Injectivity is a visible temporary separation premise, NOT a consequence
+of the whole partial-order domain (7.5). The auxiliary chronological-sector
+specialization still needs its exact source adapter; same-component tie
+nullity remains open. The general C-only assembled path is now proved
+admissible under this premise, but actual maximal-piece/event bijections,
+topological reduction and the prescribed governing rule are not proved here.
+General O atoms, external-label alignment for arbitrary reductions and the
+physical-indicator/complete-regular-extension equivalence remain open.
+C382 endpoint replacement and C384 cross-component nullity are retained;
+neither settles the remaining same-component ties. The literal zero-layer
+band, arbitrary fixed ends and printed-minus/proof-plus input issue are
+unchanged. No Proposition 7.5, Proposition 7.2, Theorem 1 or paper closure
+is claimed.
+
+Six modules contain 899 lines / 46,315 bytes: eighteen public theorems
+and four private theorems, with no new definitions or generated public
+constructors. All six ignored prototypes passed strict Lean with trust
+zero, warnings as errors and autoImplicit false. Explicit literal particle
+and clock readers, typed line nonemptiness and exact filter monotonicity
+resolve elaboration without changing a mathematical premise or conclusion.
+No resource limit increased and no linter was disabled. Production,
+umbrella and stable-stage full verification evidence is recorded before
+the local checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the existing ten-minute heartbeat
+remains active. No push, worker merge or usage reset is part of this node.
+
+C386 preflight and independent saved-blob receipt:
+- Base commit: `67f122ccb0df8e11f0ce6fbc9e9fc7d375742978`.
+- Reviewed staged tree: `4bf5add4551b15831a0d1e70f8bbe1d20c870d3c`.
+- All six production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and seven empty logs.
+- The stable-stage full preflight passed all ten checks: 10,365 build jobs,
+  1,709 modules, 1,710 trust-audited Lean files, 3,480 internal import edges,
+  13,031 public axiom-audit declarations and 15,184 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c386.cG7Sew/verify-preflight.log`;
+  652 lines / 57,860 bytes; SHA256
+  `2e510c43d5f6f2e956de9b86f9cbe9e63a8a1cb24c96daa7b5a1b9ec40ed1ff1`.
+- Independent immutable saved-blob QA passed the exact thirteen-path scope,
+  six source hashes, 899-line / 46,315-byte census, eighteen public
+  theorems and four private theorems, exact registration in both complete
+  duplicate-free registries, source fidelity and historical preservation.
+- The actual all-line collision law, both derived jumps and bystander
+  continuity, exact global discontinuity set, and all five admissibility
+  fields retain explicit time injectivity, not a whole-domain inference.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
 
 ## CYCLE 385: line-assembled trajectory handoff (2026-09-15)
 

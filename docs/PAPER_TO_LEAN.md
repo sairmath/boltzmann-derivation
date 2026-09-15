@@ -19462,6 +19462,149 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 386: actual assembled collisions and admissibility source map (2026-09-15)
+
+Based on verified C385 `67f122c`.
+
+Locked source: arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+C851/C854 map Definition 3.1(2), Definitions 3.7--3.8, Definition 7.3,
+Remark 7.4(1) and (7.15), printed pages 26--28 and 64--67.
+C852/C853/C856 map the exact Definition 3.7 trajectory fields, Definition
+3.8 and Remark 7.4(1), pages 27--28 and 64--67. C855 additionally retains
+the ordered elastic law (1.2)--(1.3), page 4. Complete relevant locked
+contact, incidence, admissibility and Proposition 7.5 context was reread.
+The explicit injectivity premise is not attributed to the whole domain;
+the source's auxiliary total ordering and original partial ordering remain
+different objects.
+
+C851 extends the original traversal readers from the head to EVERY
+recorded atom: the literal incoming phase and outgoing right germ follow
+from actual transitions and strict parent-time inequalities. Original
+serial incidence and same-line uniqueness identify an arbitrary serial
+pair with its recorded transition. The nonnegative-axis limit includes zero.
+
+C852 derives the actual assembled trajectory's particlewise free-flight,
+left velocity continuity and, for complete regular C-data with strict parent
+order, continuous positions. C853 proves that every global velocity
+discontinuity belongs to the exact nonnegative-coercion preimage of the
+original finite atom-time range. Thus the GLOBAL discontinuity set is finite
+and discrete. Negative times are not clamped to zero. This inclusion allows
+arbitrary repeated or unordered real times and does not realize all events.
+
+C854 derives chosen-walk membership and nonempty-line status from genuine
+serial incidence and exact complete edge coverage. Consequently the actual
+assembled normalized particle, not a supplied aligned path, has the exact
+incoming value and outgoing right limit at every nonnegative atom time.
+Ordered presentation-pair readers and distinct physical particle labels are
+derived from the original ports and line-path certificate.
+
+C855 proves a genuine CollisionAtPair at a regular C-atom of the actual
+assembly. Positive diameter and the original strict contact give a unit
+nonzero normal and negative collision coefficient. Right-limit uniqueness
+forces both genuine velocity jumps, including at zero, and the original
+ordered collision map gives the outgoing law. For every other particle,
+an equal-time listed atom would, by time injectivity and actual bottom-port
+exhaustivity, force one of the excluded two labels; its velocity is therefore
+continuous. Only the target atom needs to be C and regular in this theorem.
+
+C856 combines these proofs into ALL FIVE original AdmissibleTrajectory
+fields for complete regular C-data with strict parent order and an
+EXPLICITLY INJECTIVE real atom-time map. The global discontinuity set is
+exactly the nonnegative-coercion preimage of the original atom-time range.
+No global nonnegative-times hypothesis is supplied: each queried jump or
+range witness supplies its own nonnegative atom time. Empty lines and
+empty atom carriers remain present. No jump, collision, alignment or
+event-finiteness conclusion is used as a hypothesis.
+
+Injectivity is a visible temporary separation premise, NOT a consequence
+of the whole partial-order domain (7.5). The auxiliary chronological-sector
+specialization still needs its exact source adapter; same-component tie
+nullity remains open. The general C-only assembled path is now proved
+admissible under this premise, but actual maximal-piece/event bijections,
+topological reduction and the prescribed governing rule are not proved here.
+General O atoms, external-label alignment for arbitrary reductions and the
+physical-indicator/complete-regular-extension equivalence remain open.
+C382 endpoint replacement and C384 cross-component nullity are retained;
+neither settles the remaining same-component ties. The literal zero-layer
+band, arbitrary fixed ends and printed-minus/proof-plus input issue are
+unchanged. No Proposition 7.5, Proposition 7.2, Theorem 1 or paper closure
+is claimed.
+
+- `Boltzmann/Molecule/Definition73LineTraversalEventReaders.lean`: 159 lines / 8,272 bytes;
+  SHA256 `32e9d6bf49754483db9678d60c5f07c1f632a64117ebfa91ac01331b2451f492`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_recorded_transition`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_serial_event`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_serial_event_nonnegative`.
+- `Boltzmann/Molecule/Definition73AssembledTrajectoryRegularity.lean`: 108 lines / 5,484 bytes;
+  SHA256 `b62a8d07cc82516a20ae76adc01857d6209fa69eb4e52ce4e31822cf07502737`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.piecewiseAffineParticle_definition73AssembledTrajectory`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.velocityLeftContinuousAt_definition73AssembledTrajectory`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.continuous_position_definition73AssembledTrajectory_of_regular`.
+- `Boltzmann/Molecule/Definition73AssembledDiscontinuityTimes.lean`: 147 lines / 7,251 bytes;
+  SHA256 `ae8fae498705b2c7087a5fe494d753aa6da7dc1e7bda56cb40cd709d33d9bd87`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.continuousAt_velocity_definition73PhasePath_of_notMem`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.velocityContinuousAt_definition73PhasePath_nonnegative_of_notMem`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.velocityDiscontinuityTimes_definition73AssembledTrajectory_subset`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.velocityDiscontinuityTimes_definition73AssembledTrajectory_finite`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.velocityDiscontinuityTimes_definition73AssembledTrajectory_isDiscrete`.
+- `Boltzmann/Molecule/Definition73AssembledTrajectoryEventReaders.lean`: 152 lines / 8,200 bytes;
+  SHA256 `753c1b02f746a58b8511d1de50b2da9e0a2f384180f6010bf6a8cc47ca129b2a`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_serial_event`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_presentation_event`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_presentation_labels_ne`.
+- `Boltzmann/Molecule/Definition73AssembledCollision.lean`: 219 lines / 11,524 bytes;
+  SHA256 `539348e8a3f0ec2d8b19932bad5aabe95b80dcdf9500ca1995c53349921be8dc`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.velocityContinuousAt_definition73AssembledTrajectory_of_ne_presentation_of_injectiveTimes`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.collisionAtPair_definition73AssembledTrajectory_of_injectiveTimes`.
+- `Boltzmann/Molecule/Definition73AssembledAdmissibility.lean`: 114 lines / 5,584 bytes;
+  SHA256 `a874bb2907dc826850d1f36f80bb61c2186cc1b7f18ab836c3a6a89fd2e749cb`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.velocityDiscontinuityTimes_definition73AssembledTrajectory_eq_of_injectiveTimes`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.admissibleTrajectory_definition73AssembledTrajectory_of_injectiveTimes`.
+
+Six modules contain 899 lines / 46,315 bytes: eighteen public theorems
+and four private theorems, with no new definitions or generated public
+constructors. All six ignored prototypes passed strict Lean with trust
+zero, warnings as errors and autoImplicit false. Explicit literal particle
+and clock readers, typed line nonemptiness and exact filter monotonicity
+resolve elaboration without changing a mathematical premise or conclusion.
+No resource limit increased and no linter was disabled. Production,
+umbrella and stable-stage full verification evidence is recorded before
+the local checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the existing ten-minute heartbeat
+remains active. No push, worker merge or usage reset is part of this node.
+
+C386 preflight and independent saved-blob receipt:
+- Base commit: `67f122ccb0df8e11f0ce6fbc9e9fc7d375742978`.
+- Reviewed staged tree: `4bf5add4551b15831a0d1e70f8bbe1d20c870d3c`.
+- All six production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and seven empty logs.
+- The stable-stage full preflight passed all ten checks: 10,365 build jobs,
+  1,709 modules, 1,710 trust-audited Lean files, 3,480 internal import edges,
+  13,031 public axiom-audit declarations and 15,184 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c386.cG7Sew/verify-preflight.log`;
+  652 lines / 57,860 bytes; SHA256
+  `2e510c43d5f6f2e956de9b86f9cbe9e63a8a1cb24c96daa7b5a1b9ec40ed1ff1`.
+- Independent immutable saved-blob QA passed the exact thirteen-path scope,
+  six source hashes, 899-line / 46,315-byte census, eighteen public
+  theorems and four private theorems, exact registration in both complete
+  duplicate-free registries, source fidelity and historical preservation.
+- The actual all-line collision law, both derived jumps and bystander
+  continuity, exact global discontinuity set, and all five admissibility
+  fields retain explicit time injectivity, not a whole-domain inference.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
 ## CYCLE 385: exact traversal and trajectory source map (2026-09-15)
 
 Based on verified C384 `f7c8afd`.
