@@ -227,7 +227,7 @@ theorem toyReverse_bondSimpleGraph (M : RawIncidence) (S : Finset M.Atom) :
 theorem toyReverse_initialThreeAtoms (M : RawIncidence) (hC : M.IsCMolecule) :
     M.toyReverse.toyInitialThreeAtoms = M.toyInitialThreeAtoms := by
   ext a
-  simp only [toyInitialThreeAtoms, Finset.mem_filter, toyReverse_degreeIn M hC]
+  simp only [toyInitialThreeAtoms, mem_toyDegreeThreeAtoms, toyReverse_degreeIn M hC]
 
 theorem toyReverse_noCBottomFixedEndIn (M : RawIncidence) (hC : M.IsCMolecule)
     (S X : Finset M.Atom) :

@@ -1,5 +1,6 @@
 import Boltzmann.Molecule.Cutting.ToyUpSigma
 import Boltzmann.Molecule.Cutting.ToyBasic
+import Boltzmann.Molecule.Cutting.ToyComponents
 
 /-!
 # The initial potential and the criterion in Proposition 11.12(3)
@@ -119,8 +120,8 @@ theorem toy_initial_handshake (M : RawIncidence)
   omega
 
 /-- The original atoms of degree three, before any cut. -/
-noncomputable def toyInitialThreeAtoms (M : RawIncidence) : Finset M.Atom :=
-  Finset.univ.filter fun a => M.degreeIn Finset.univ a = 3
+noncomputable abbrev toyInitialThreeAtoms (M : RawIncidence) : Finset M.Atom :=
+  M.toyDegreeThreeAtoms Finset.univ
 
 /-- With no degree-two atom and no top fixed end, every initial atom has
 degree three or four. -/
@@ -158,7 +159,7 @@ theorem toySigma_initial (M : RawIncidence)
     smul_eq_mul] at hsum
   have hthree : ∑ a : M.Atom, (if M.degreeIn Finset.univ a = 3 then 1 else 0) =
       M.toyInitialThreeAtoms.card := by
-    simp [toyInitialThreeAtoms]
+    simp [toyInitialThreeAtoms, toyDegreeThreeAtoms]
   rw [hthree] at hsum
   have hhand := M.toy_initial_handshake hpath hC
   unfold toySigma
