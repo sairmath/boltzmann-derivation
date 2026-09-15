@@ -7,21 +7,22 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C382 milestone, based on verified C381 `b849ef9`, constructs actual
-fixed-bottom and newly full single-C reductions of the explicit admissible
-one-collision trajectory, preserving exact maximal-piece and event carriers
-and both endpoint germs. Generic free-end retagging derives complete raw,
-layer and initial-link well-formedness without altering the old molecule;
-it does NOT identify old/new integrated-star carriers or operators.
-Actual time-event masses now transfer bottom endpoint nullity to the
-original singular regular associated measure. Its whole strict-D
-restriction equals closed layer bands with the SAME strict parent order.
-The original-Q REGULAR integral formula remains C380; the complete regular
-event is not yet the physical indicator. Next derive actual phase/label
-readers and general prescribed-dynamics bridges. Unrelated atom-time ties,
-general O grazing, arbitrary fixed ends and the separate printed-minus/
-proof-plus input issue remain open. Exact freezes and verification evidence
-are in the C382 section below.
+The C383 milestone, based on verified C382 `27f4a54`, proves literal
+piece, edge and normalized bottom readers for the constructed full single-C
+reduction, including the exact absolute-clock shear. Explicit head-on data
+inhabit this reduction in every paper dimension with positive diameter;
+contact and reduction certificates are derived, not supplied.
+Two actual admissible extensions of the same closed history disagree on
+the global terminal collision. This disproves that particular history
+detector, NOT prescribed dynamics or the paper. Next establish interior
+event locality and a source-exact prescription bridge, including the
+actual piece carrier and the separate zero-layer band convention.
+C382's actual singular-measure endpoint restriction equality remains
+proved. Cross-component tie nullity is the next independent measure route;
+same-component ties, general O grazing, general label readers, arbitrary
+fixed ends and the printed-minus/proof-plus input issue remain open.
+The complete regular-extension event is not yet the physical indicator.
+Exact freezes and verification evidence are in the C383 section below.
 No Proposition 7.5 is closed. Preserve external workers and the unrelated
 work-split edit. No push.
 
@@ -14492,6 +14493,96 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 383: inhabited reduction and history-interface handoff (2026-09-15)
+
+Based on verified C382 `27f4a54`.
+
+C833 derives the virtual phase of each actual maximal one-collision piece
+from its literal trajectory values and free-transport injectivity. C834
+then reads every original edge of the constructed fixed-bottom and full
+reductions: quotient by two selects the particle and parity selects the
+incoming or ordered C-output phase. Absolute coordinates retain the exact
+inverse clock shear by (layer - 1) * tau.
+
+C835 proves that the actual full molecule's bottom ends have indices zero
+and two. Its literal normalized line labeling therefore identifies the
+local reduction bottom with the inverse EXISTING bottom/particle chart of
+the ordered incoming configuration. The absolute bottom is exactly that
+tuple under the existing bottom clock map. No phase, label or clock
+alignment premise is supplied; this closes the reader for this example.
+
+C836 constructs two globally admissible trajectories agreeing on the
+ENTIRE closed prefix: the actual collision splice and uninterrupted free
+transport of its inputs. They disagree on the global terminal collision.
+Consequently no predicate of the existing AdmissibleHistory can recover
+that collision predicate across ALL admissible extensions. Strict contact
+and radius premises remain explicit. This is an interface obstruction,
+not a contradiction in the paper or a nonexistence claim for prescribed
+dynamics, a prospective gate, or trajectories of one fixed dynamics.
+
+C837 gives explicit head-on inputs in every d >= 2. A coordinate unit axis
+yields relative position epsilon times the axis, relative velocity minus
+the axis, strict radial scalar -epsilon and exact positive radius. Hence
+the actual full reduction is inhabited without supplied contact or
+certificate assumptions, for all positive diameters and layer widths,
+positive layers and event times in the closed local horizon, including
+zero and the horizon. These inputs also inhabit C836's contact premises.
+
+Remaining frontier: general physical-indicator/complete-regular-extension
+equivalence is NOT proved. The generic label and bottom-reader problem,
+multi-event trajectory construction, actual history-local reduction and
+prescribed gate remain open. Global terminal events cannot simply be read
+from a closed incoming-value history. A strict-prefix route must also
+handle the actual maximal-piece carrier and the separate literal zero-layer
+band/empty-view convention below tau; no layer index is silently changed.
+
+C382's actual singular-measure strict/closed endpoint equality remains
+valid. It does not remove unrelated event-time ties or general O grazing.
+Arbitrary fixed ends and the separate printed-minus/proof-plus input issue
+remain open. No Proposition 7.5, Proposition 7.2, Theorem 1 or paper closure
+is claimed.
+
+Five modules contain 566 lines / 28,057 bytes: twelve public declarations
+(three definitions, nine theorems) and five private helpers (one definition,
+four theorems). All five ignored prototypes passed separate strict Lean
+compilation with trust zero, warnings as errors and autoImplicit false.
+Finite end predicates, literal line owners and Fin zero were made explicit;
+an unused inner-product simp argument was removed. No premise or conclusion
+changed, no resource limit increased and no linter disabled. Production,
+umbrella and staged full-gate evidence is recorded before committing.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the existing ten-minute heartbeat
+remains active. No push, worker merge or usage reset is part of this node.
+
+C383 preflight and independent saved-blob receipt:
+- Base commit: `27f4a54065b7e857a9f286df36371b20110eaa8f`.
+- Reviewed staged tree: `5297cd90a6e4c17a5eb3f7f7ad08e5c742d26a9c`.
+- All five production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and six empty logs.
+- The stable-stage full preflight passed all ten checks: 10,346 build jobs,
+  1,690 modules, 1,691 trust-audited Lean files, 3,442 internal import edges,
+  12,949 public axiom-audit declarations and 15,102 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c383.7sDLrP/verify-preflight.log`;
+  651 lines / 57,769 bytes; SHA256
+  `e880144a4168803db38f9576608e841118f7cd7fec0e53bf308d0444384af4e1`.
+- Independent immutable saved-blob QA passed the exact twelve-path scope,
+  five source hashes, 566-line / 28,057-byte census, twelve public names and
+  five private helpers, exact registration in both complete duplicate-free
+  registries, source fidelity and preserved historical documentation.
+- The explicit bottom readers, conditional terminal-history obstruction and
+  genuinely inhabited head-on contact were checked. No prescribed dynamics
+  or physical-indicator equivalence is claimed.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
 
 ## CYCLE 382: full one-collision reduction and actual-measure handoff (2026-09-15)
 

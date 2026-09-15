@@ -23221,6 +23221,129 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 383: one-collision and history-boundary statement freeze (2026-09-15)
+
+Based on verified C382 `27f4a54`.
+
+Locked source: arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+C833--C835 map Definitions 3.6--3.8, equation (3.10), Remark 3.24,
+Definition 7.3 and the exact virtual-phase formula (7.15), printed pages
+27--28, 33 and 64--67. C836 maps the incoming-value/outgoing-germ boundary
+of Definition 3.7 against Definitions 3.15--3.17 and Footnote 6, printed
+pages 27 and 29--30. C837 instantiates Definitions 3.7--3.8 and 3.12,
+printed pages 27--29. The full relevant history/prescription context was
+reread; no future-dependent gate is substituted for the printed history.
+
+C833 derives the virtual phase of each actual maximal one-collision piece
+from its literal trajectory values and free-transport injectivity. C834
+then reads every original edge of the constructed fixed-bottom and full
+reductions: quotient by two selects the particle and parity selects the
+incoming or ordered C-output phase. Absolute coordinates retain the exact
+inverse clock shear by (layer - 1) * tau.
+
+C835 proves that the actual full molecule's bottom ends have indices zero
+and two. Its literal normalized line labeling therefore identifies the
+local reduction bottom with the inverse EXISTING bottom/particle chart of
+the ordered incoming configuration. The absolute bottom is exactly that
+tuple under the existing bottom clock map. No phase, label or clock
+alignment premise is supplied; this closes the reader for this example.
+
+C836 constructs two globally admissible trajectories agreeing on the
+ENTIRE closed prefix: the actual collision splice and uninterrupted free
+transport of its inputs. They disagree on the global terminal collision.
+Consequently no predicate of the existing AdmissibleHistory can recover
+that collision predicate across ALL admissible extensions. Strict contact
+and radius premises remain explicit. This is an interface obstruction,
+not a contradiction in the paper or a nonexistence claim for prescribed
+dynamics, a prospective gate, or trajectories of one fixed dynamics.
+
+C837 gives explicit head-on inputs in every d >= 2. A coordinate unit axis
+yields relative position epsilon times the axis, relative velocity minus
+the axis, strict radial scalar -epsilon and exact positive radius. Hence
+the actual full reduction is inhabited without supplied contact or
+certificate assumptions, for all positive diameters and layer widths,
+positive layers and event times in the closed local horizon, including
+zero and the horizon. These inputs also inhabit C836's contact premises.
+
+Remaining frontier: general physical-indicator/complete-regular-extension
+equivalence is NOT proved. The generic label and bottom-reader problem,
+multi-event trajectory construction, actual history-local reduction and
+prescribed gate remain open. Global terminal events cannot simply be read
+from a closed incoming-value history. A strict-prefix route must also
+handle the actual maximal-piece carrier and the separate literal zero-layer
+band/empty-view convention below tau; no layer index is silently changed.
+
+C382's actual singular-measure strict/closed endpoint equality remains
+valid. It does not remove unrelated event-time ties or general O grazing.
+Arbitrary fixed ends and the separate printed-minus/proof-plus input issue
+remain open. No Proposition 7.5, Proposition 7.2, Theorem 1 or paper closure
+is claimed.
+
+- `Boltzmann/Molecule/Definition73OneCollisionVirtualPhases.lean`: 81 lines / 3,849 bytes;
+  SHA256 `57c22c91d85b5d1d064a6ff0c1ba41238ce3aa66b86338bb159366c638809ec5`.
+  - `Boltzmann.Molecule.definition73OneCollisionMaximalPiece_virtualPhase`.
+- `Boltzmann/Molecule/Definition73OneCollisionReductionPhases.lean`: 121 lines / 6,403 bytes;
+  SHA256 `21bdd859de887ef33f88c12918f545e5f7a04e41047179bc3c30e12c0e9f0e90`.
+  - `Boltzmann.Molecule.definition73OneCollisionFixedBottomReduction_localClockEdgePhase`.
+  - `Boltzmann.Molecule.definition73OneCollisionFullReduction_localClockEdgePhase`.
+  - `Boltzmann.Molecule.definition73OneCollisionFullReduction_absoluteClockEdgePhase`.
+- `Boltzmann/Molecule/Definition73OneCollisionBottomPhases.lean`: 130 lines / 6,461 bytes;
+  SHA256 `10b730261a9c3658ca786447c6a41593176c3e3dd0996b963933579713a0f4b3`.
+  - `Boltzmann.Molecule.definition73OneCollisionNormalizedLineLabeling`.
+  - `Boltzmann.Molecule.definition73OneCollisionFullReduction_localBottomPhases`.
+  - `Boltzmann.Molecule.definition73OneCollisionFullReduction_absoluteBottomPhases`.
+- `Boltzmann/Molecule/Definition73TerminalCollisionHistoryObstruction.lean`: 133 lines / 6,320 bytes;
+  SHA256 `7c728ff45eb559b772c7277987c07e1f06a08e9de6295045a5c1ed1b10faa863`.
+  - `Boltzmann.Molecule.definition73OneCollisionTrajectory_closedPrefixCollisionObstruction`.
+  - `Boltzmann.Molecule.not_definition73TerminalCollisionAdmissibleHistoryDetector`.
+- `Boltzmann/Molecule/Definition73HeadOnCollisionExample.lean`: 101 lines / 5,024 bytes;
+  SHA256 `4e5c37d70c95ea106559d3d8623a7bea33355792b1901f7ff54df7d2776bcf8c`.
+  - `Boltzmann.Molecule.definition73HeadOnIncoming`.
+  - `Boltzmann.Molecule.definition73HeadOnIncoming_contact`.
+  - `Boltzmann.Molecule.definition73HeadOnCollisionFullReduction`.
+
+Five modules contain 566 lines / 28,057 bytes: twelve public declarations
+(three definitions, nine theorems) and five private helpers (one definition,
+four theorems). All five ignored prototypes passed separate strict Lean
+compilation with trust zero, warnings as errors and autoImplicit false.
+Finite end predicates, literal line owners and Fin zero were made explicit;
+an unused inner-product simp argument was removed. No premise or conclusion
+changed, no resource limit increased and no linter disabled. Production,
+umbrella and staged full-gate evidence is recorded before committing.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the existing ten-minute heartbeat
+remains active. No push, worker merge or usage reset is part of this node.
+
+C383 preflight and independent saved-blob receipt:
+- Base commit: `27f4a54065b7e857a9f286df36371b20110eaa8f`.
+- Reviewed staged tree: `5297cd90a6e4c17a5eb3f7f7ad08e5c742d26a9c`.
+- All five production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and six empty logs.
+- The stable-stage full preflight passed all ten checks: 10,346 build jobs,
+  1,690 modules, 1,691 trust-audited Lean files, 3,442 internal import edges,
+  12,949 public axiom-audit declarations and 15,102 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c383.7sDLrP/verify-preflight.log`;
+  651 lines / 57,769 bytes; SHA256
+  `e880144a4168803db38f9576608e841118f7cd7fec0e53bf308d0444384af4e1`.
+- Independent immutable saved-blob QA passed the exact twelve-path scope,
+  five source hashes, 566-line / 28,057-byte census, twelve public names and
+  five private helpers, exact registration in both complete duplicate-free
+  registries, source fidelity and preserved historical documentation.
+- The explicit bottom readers, conditional terminal-history obstruction and
+  genuinely inhabited head-on contact were checked. No prescribed dynamics
+  or physical-indicator equivalence is claimed.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
 ## CYCLE 382: full one-collision and endpoint measure statement freeze (2026-09-15)
 
 Locked source: arXiv:2408.07818v3, Definitions 3.1--3.2 and 3.7--3.12,
