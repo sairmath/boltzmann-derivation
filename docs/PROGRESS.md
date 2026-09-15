@@ -37122,6 +37122,161 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 414: actual initial-link recovery and covered marked reassembly (2026-09-15)
+
+Based on verified C413 `5032dd3`, this milestone proves original
+initial-link coverage for the ACTUAL finite assembly at every allowed
+layer, including layer one. It then proves that the existing actual
+section recovers every original marked representative satisfying its own
+explicit canonical-part link-coverage condition. No altered link carrier
+or new image subtype is introduced.
+
+- C1057 proves the dependent sum of actual allocated Link carriers is
+  equivalent to the complete actual assembled Link carrier. Its forward
+  map is the recorded linkEmbedding. Singleton/cons cases use literal
+  coproduct injections and their separation, retaining empty link fibers.
+- C1058 derives the full unordered link-line pair law for the ACTUAL
+  nonempty nodup finite fold. Both recorded maps follow the same head/tail
+  constructors. Genuine binary endpoint and edge-owner laws, not an
+  arbitrary assembly-state coherence premise, give the result.
+- C1059 proves inverse-restriction transport of both unordered link-line
+  endpoints and composes it with a genuine local MoleculeDataIso. The
+  same restriction's endpoint and bottom-end-of-line fields supply every
+  commuting law. No original-all-link coverage is assumed.
+- C1060 identifies each actual canonical residual/single selection with
+  its allocated component's complete original line-owner image. The single
+  case obtains a genuine root preimage; the residual may be empty.
+- C1061 compares the physical recovery and recorded embedding by their
+  FULL unordered line pairs. Original endpoint injectivity and the actual
+  bottom-end/line-pair equivalence identify the literal links themselves.
+  The genuine restriction then proves both endpoints lie in the allocated
+  owner image. No identity is inferred from a count.
+- C1062 uses every actual link's C1057 preimage, the actual discarded-root
+  equivalence, C1060's selection and C1061's internality to prove complete
+  canonical-part link coverage of the constructed exact assembly and of
+  the SAME existing reconstruction ambient. This includes layer one,
+  diagonal links, shared endpoints and empty component fibers.
+- C1064 derives a marked isomorphism from the existing actual reassembly
+  to an original marked representative with explicit original-link
+  coverage. The reconstructed side's coverage is now PROVED, not supplied.
+  The resulting existing-section/decoder left-inverse identity holds on
+  those original inputs at any layer, without an ell != 1 restriction.
+
+C413's exact unweighted class equivalence at ell != 1 remains proved on
+the original carriers. At ell = 1, arbitrary original marked inputs still
+do not come with the source coverage law. The current component carriers
+ignore stored initial links; retained-to-retained links nevertheless stay
+in the residual. These implementation theorems do not settle the paper's
+connected-component convention or silently import the separate physical
+zero-link or incident-marking conventions. No new inhabited counterexample,
+unrestricted first-layer injectivity or source impossibility is claimed.
+
+Next connect the actual normalized ambient to the genuine quotient
+orbit-average summand. Its normalization must be derived from the actual
+canonical nonroot allocation. Pointwise Penrose compatibility must remain
+pointwise at every permutation. The chosen retained representative is not
+yet proved normalized; its raw component orbit average must not silently
+be substituted for the normalized retained-class weight.
+
+Locked source: arXiv:2408.07818v3, Definition 3.1(2)--(3), p. 26;
+Definition 3.3, pp. 26--27; Definition 5.14 and complete Proposition 5.16,
+pp. 49--54, especially the component correspondence preceding (5.58) and
+the class-varying Fun warning after (5.61). Complete source contexts and
+the actual carrier contracts were reread.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All seven final scratch modules passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and default resources. Independent complete
+source/direct-API QA passed. C1058 only replaces a singleton simp with the
+typed map-id equality and two calc chains with the SAME explicit Eq.trans
+steps; exact comparison against the preserved original confirms unchanged
+statements and proof route. C1061 only opens Classical for the existing
+finite component selections; removing that line recovers the reviewed
+original. The other five modules needed no repair. Six production import
+substitutions add 52 bytes. No resource increase, linter suppression, trust
+device or changed public premise.
+
+Proposition 5.16 still needs unrestricted first-layer correspondence and
+label-average reindexing for class-varying Fun, pointwise Penrose product
+(5.59), quantitative (5.46) enumeration and physical operator/L1 realization.
+Forward final-null avoidance supplies no bad-initial-set null-image theorem.
+Prescribed-history/Footnote-6, signs and fixed-end parameters remain.
+Pointwise Gaussian caps give all-dimensional classical solutions; original
+Bol-seminorm conversion and Step-3 remainder upgrade still need lattice-ball
+coverage (d <= 4). No changed seminorm, uncontrolled B0 dependence,
+Proposition 7.5, Proposition 7.2 or Theorem 1 closure.
+
+Both external workers are preserved without modification or merge. Their
+C413 verification snapshot was Section 11 at
+`9626834ab2a8d2f92b19db28eac04a18a87247a0`, clean, and Claude at
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with four existing statuses.
+Later independent worker progress is outside this checkpoint. The unrelated
+41-line work-split edit remains unstaged and byte-identical. Root owns
+compilation, registries and Git. No push or usage reset.
+
+Production freeze: 869 lines / 46,201 bytes; thirteen public declarations
+(two definitions and eleven theorems), three private theorems and no private
+definitions.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514FiniteAssemblyLinkFamilyEquiv.lean` | 201 | 10378 | `9b98e55a57ae2b8be6ddd481c626c3779ca9cabaebac3b6091362012009a43e6` |
+| `Boltzmann/HardSphere/Definition514FiniteAssemblyLinkLines.lean` | 207 | 11945 | `16a4a637a158f8bb4abe0a4dc30c142f3f374dc67ffeefcd119fb263d8d9f357` |
+| `Boltzmann/Molecule/ComponentRestrictionLinkLines.lean` | 100 | 5007 | `6b5adbef351aa4584d8e3e61ddc0292527e93188b9a596a0bf1c908aba139220` |
+| `Boltzmann/HardSphere/Definition514AssembledComponentSelections.lean` | 86 | 4098 | `8a00bca28b899f2e4480bccefbc87dd1ca336d7270510c69907c91fad1ccf129` |
+| `Boltzmann/HardSphere/Definition514AssembledLinkRecovery.lean` | 109 | 6263 | `e4c083b65eb7429dcaa3f4b58338e06e7d38d03cf6d7ac8b255b7796883e7280` |
+| `Boltzmann/HardSphere/Definition514AssembledInitialLinkCoverage.lean` | 86 | 4214 | `64d4136864f183cb23d2362c0ef1ba8c97148958a19f6005f8ddf8e5e792ddb4` |
+| `Boltzmann/HardSphere/Definition514CoveredMarkedReassembly.lean` | 80 | 4296 | `91ef2173fc97fadec5a9d951b481bb1c4f8beb305673f1f0547fa82b99389b1e` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssemblyLinkFamilyEquiv`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssemblyLinkFamilyEquiv_apply`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssembly_linkLines_map`
+- `Boltzmann.HardSphere.definition514Equation561AssembledComponentLinkEmbedding_linkLines`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.linkLines_decode`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.linkLines_decode_comp_dataIso`
+- `Boltzmann.HardSphere.definition514Equation561Assembled_canonicalComponentSet_eq_componentImage`
+- `Boltzmann.HardSphere.definition514Equation561AssembledComponentPhysicalIso_link_source`
+- `Boltzmann.HardSphere.definition514Equation561AssembledComponentLinkEmbedding_internal`
+- `Boltzmann.HardSphere.definition514Equation561Assembled_links_internal_canonicalParts`
+- `Boltzmann.HardSphere.definition514Equation561ActualPermutationRobustReconstruction_links_internal`
+- `Boltzmann.HardSphere.definition514ActualReassembledMarkedIsoOfInternalLinkCoverage`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceSection_leftInverse_of_internalLinkCoverage`
+
+C414 preflight and independent saved-blob receipt:
+
+- Base commit: `5032dd395f1c6a0ddcc5055a9be7b71a5f7d2af2`.
+- Reviewed staged tree: `7d81cace03b425b992cc6067c2ed7b828f7df406`.
+- All seven production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and eight empty logs.
+- The stable-stage preflight passed all ten checks: 10,572 build jobs,
+  1,916 modules, 1,917 trust-audited Lean files, 3,970 internal import edges,
+  13,554 public axiom-audit declarations and 15,707 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c414.nsmNmd/verify-preflight.log`;
+  653 lines / 57,946 bytes; SHA256
+  `9d3c561618affdd70fab0ab11544f63af57f5d5196a81ab1ccdd71d3aa78e093`.
+- Independent immutable saved-blob QA passed the exact fourteen-path
+  scope, seven source hashes, 869-line / 46,201-byte census and thirteen
+  public declarations (two definitions and eleven theorems). Three private
+  theorems are excluded from both exact duplicate-free public registries.
+  Six import substitutions recover the audited scratch, adding 52 bytes.
+  Historical documents recover except the current frontier.
+- The actual finite assembly now has complete canonical-part initial-link
+  coverage at every layer. Its existing section recovers original marked
+  classes with explicit original-link coverage. Arbitrary first-layer
+  coverage, class-varying weighted (5.61), pointwise physical factorization
+  and numbered-result closure remain.
+- The unrelated 41-line work-split edit is unstaged and byte-identical.
+  Workers are untouched. Section 11 independently advanced after the C413
+  snapshot; that progress is not part of this checkpoint. No push or reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-delta QA precede local commit.
+
 ## CYCLE 413: exact unweighted outer correspondence away from layer one (2026-09-15)
 
 Based on verified C412 `fe4453d`, this milestone closes the exact
