@@ -7,37 +7,39 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C398 milestone, based on verified C397 `643470f`, proves
-the actual local C outgoing-phase marginal is dominated by ordinary pair-
-phase volume, using the literal surface measure, fixed-normal collision
-involution and genuine reversed-flux zero/Dirac bound. C/O outgoing AC
-propagates from arbitrary AC input measures, without normalization or
-finiteness premises. This is LOCAL; actual history inputs are not yet AC.
+The C399 milestone, based on verified C398 `a772637`, identifies
+the ACTUAL growing-history one-step live marginal with the actual original-
+line two-coordinate regular-contact update. The next incoming edges are
+proved to be the latest original-line frontier edges by complete traversal;
+actual history phase readers and arbitrary-output append then prove the
+kernel map/comap square. No input matching or distribution invariant is
+assumed. All original lines, empty lines and stored history times remain.
 
-An actual earliest repeated atom time now has a literal strict-past
-selection with derived descendant closure and selected-only injectivity.
-Even NONINJECTIVE original clocks in whole D give this actual prefix a
-complete associated reduction on the FULL ORIGINAL layer horizon.
-No global time-injectivity premise, replacement tuple or chosen prefix
-alignment is introduced. A shortened Footnote 6 certificate does not follow.
+The exact two-line/complement measurable chart preserves reference volume.
+The actual local C/O update preserves domination by ALL-line reference volume
+for any input below it; the arbitrary input need not factor. Next apply this
+to induction over the EXISTING stopped growing-prefix kernel and its actual
+ordinary all-bottom seed. Fixed-bottom Dirac fibers are not AC, and a future
+complete fold is not simply equal to an earlier stopped projection.
 
-Next prove actual scheduled frontier edges are the latest writes on their
-original lines and equal the next atom's genuine bottom edges. Then prove
-the exact live-reader/kernel square and ALL-line reference-volume domination
-through the two-active-line/complement chart. Only reference volume factors;
-no actual-input independence or fixed-bottom AC is available. Adaptive
-first-tie stopped-prefix coverage and its actual simultaneous-contact null
-set still require proof. Ordinary time-null sets cannot be pulled back
-through singular contact fibers without these bridges.
+Distinct tied atoms now have FOUR distinct original incoming lines under
+strict Parent order. Actual local time marginals are nonsingular after
+ordinary pair-input integration, and the PRODUCT of two local laws has zero
+equal-time mass. The actual weakly chronological schedule retains original
+times and ties via a proof-local lexicographic ordering. A first-tie local
+terminal is genuinely positive, and its actual prefix is its closed history
+with terminal free continuation on the FULL ORIGINAL associated horizon.
 
-C397's whole actual all-O trajectory equality and full-source terminal
-C-assembly remain proved. No prescribed-flow indicator, history oracle or
-governing certificate is identified. Physical grazing, same-component
-time ties, arbitrary-reduction labels, fixed ends, shortened/zero layers
-and printed-minus/proof-plus input remain open.
+Still required: adaptive first-tie finite-prefix coverage, its four-line
+reference chart and actual restriction/measure transport. Neither actual
+history independence nor AC with recorded past times follows from the local
+results. No ambient-null pullback through singular fibers is permitted.
+C397's all-O trajectory equality remains proved. Physical grazing, same-
+component ties, prescribed flow, history/governing oracles, arbitrary labels,
+fixed ends, shortened/zero layers and printed-minus/proof-plus input remain.
 No Proposition 7.5, Proposition 7.2 or Theorem 1 closure is claimed.
-See C398 below for exact freezes and verification evidence. Keep both
-external workers and the unrelated work-split edit untouched. No push.
+See C399 for exact freezes and verification evidence. Keep external workers
+and the unrelated work-split edit untouched. No push.
 ## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
@@ -14505,6 +14507,190 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 399: genuine frontier, all-line update and tie-structure handoff (2026-09-15)
+
+Based on verified C398 `a772637`, this milestone identifies the
+ACTUAL next-input and growing-history live-kernel square, and supplies
+the exact reference-volume and finite tie-structure dependencies.
+
+- C955 defines the frontier by bounded recursion on the existing schedule:
+  actual original bottom edges initially, then the two literal outgoing
+  edge writes. Seriality preserves each original owner; empty lines remain.
+- C956 derives that the next scheduled atom's EVERY actual bottom port is
+  its owner's current frontier edge. The proof cuts a genuine complete line
+  traversal and uses actual parent indices, coverage and serial uniqueness.
+  No latest-writer or input-edge alignment is assumed.
+- C957 gives the exact ordered two-line/complement measurable equivalence,
+  inverse readers, ordinary reference-volume identity and literal update
+  law. The complement may be empty; every original line remains represented.
+- C958 constructs the literal product-coordinate update and proves its exact
+  reference-product image. Outgoing-pair domination controls the joint update
+  for ANY input below that reference product, not necessarily a product.
+  Actual kernel/reference s-finiteness is explicit; input s-finiteness is not.
+- C959 derives the positive local first-tie terminal strictly inside the
+  original horizon, without clamping. The actual strict-past assembly equals
+  the source closed history followed by terminal free continuation. Its
+  associated reduction still has the FULL ORIGINAL horizon, even with
+  noninjective source times; no shortened Footnote 6 certificate follows.
+- C960 proves actual local C/O time-marginal AC by the original first-position
+  coarea formula and Tonelli. The PRODUCT of two ordinary-input local laws
+  gives zero equal-time mass. No actual history independence is asserted.
+- C961 conjugates C958 by the genuine C957 chart. Its fiber is the ACTUAL
+  regular-contact kernel mapped by two literal original-line phase writes.
+  The arbitrary-input bind/chart square and all-line reference domination
+  are proved. Only the reference factors; no input normalization is used.
+- C962 proves that distinct equal-time atoms have disjoint actual incoming
+  line pairs and exactly four incoming lines, assuming only strict Parent
+  time order. An auxiliary clock subtraction is used solely for the edge-
+  cell uniqueness argument, never to replace a variable in a measure.
+- C963 reads current zero-time phases from the actual growing history by
+  Fin.init/last recursion. All bottom phases and all stored times stay in
+  its domain. Its equality to the actual inverse-history frontier reader
+  and actual causal incoming pair are proved for arbitrary histories.
+  Future zero values occur only in a private extension witness, not in the
+  public reader or kernel. No contact or phase-alignment premise is needed.
+- C964 proves the actual growing step, mapped by the next live reader, equals
+  C961's actual two-line update comapped by the current live reader. Both
+  owner distinctness and arbitrary-output append compatibility are DERIVED.
+  Actual zero fibers and original output masses are retained.
+- C965 constructs a genuine weakly chronological atom linearization from
+  strict actual Parent time order. The unchanged real time and nominal atom
+  index form an injective lexicographic key, with a proof-local lifted order.
+  Ties and the empty carrier remain; no time perturbation or global instance.
+
+These exact one-step and structural results do not yet prove the actual
+stopped-prefix live marginal is dominated by all-line volume. That requires
+induction over the EXISTING growing-prefix kernel, its true all-bottom seed
+and C964's square, and is the immediate next consumer. Ordinary bottom volume
+must be integrated first; no fixed-bottom Dirac fiber is claimed AC.
+
+First-tie finite-prefix coverage, the four-line reference chart and the
+transport of actual chronological restrictions remain separate. In particular
+a product local-law null set cannot be pulled back through an arbitrary
+singular history measure. Nor may a complete future fold be projected to a
+stopped prefix as an equality when future zero fibers can remove mass.
+Joint AC with recorded past times, physical grazing and same-component
+singular tie-nullity are not claimed. C397's all-O actual trajectory result
+remains proved. The prescribed-flow indicator, history oracle, governing
+certificate, arbitrary-reduction labels, fixed ends, shortened/zero layers
+and plus-(3.13)/minus-(7.8) input bridge remain open.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or completion percentage.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1(2), 3.5, 3.7--3.8,
+3.22 and 7.3, equations (7.3)--(7.5) and (7.15), with Remarks 3.24
+and 7.4, printed pages 26--28, 32--33 and 64--66. All original carriers,
+ordered serial partners, real times, unnormalized surface and phase volumes
+remain literal. The auxiliary ordering does not strengthen the source D.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All eleven final scratch files passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and DEFAULT resources. Independent full-source
+and direct-API QA passed. Mechanical repairs exposed lambda/section and
+local-presentation expressions, removed unused simp arguments, corrected
+the D3.1(2) page reference, and pinned the actual dimension and ordinary
+pair-volume argument instead of increasing the elaboration heartbeat limit.
+No mathematical premise, normalization, carrier or conclusion changed.
+Production changes only literal scratch imports (+48 bytes); root owns
+all compilation, registration, staging, verification and local commits.
+
+The unrelated 41-line work-split edit stays unstaged and byte-identical.
+Both external workers remain untouched. This staging snapshot observes
+Section 11 at `86682632636bc910072e56026f2e19baf50a9078`, with its
+own untracked ToyPath files; Claude remains
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with its existing edits.
+Neither branch is merged here; no push or usage reset occurs.
+
+Production freeze: 1,729 lines / 90,061 bytes; forty-one public declarations
+(five definitions and thirty-six theorems), thirteen private helpers
+(two definitions and eleven theorems), no added trust devices.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/Molecule/Definition73ScheduledFrontierEdges.lean` | 143 | 6784 | `3a1febac411886a2188dd80e36d45919f435048a4ec8e2def9b49e172a37c169` |
+| `Boltzmann/Molecule/Definition73ScheduledFrontierInput.lean` | 257 | 13534 | `747e4316d96b70a928798f1a6d7d7934c7fa8d4e9be1f241a6bc43ae9b598cd2` |
+| `Boltzmann/Molecule/Definition73TwoLinePhaseCoordinates.lean` | 145 | 7363 | `8fc2652a3c672d00aa9d479fda0f159c51ab467ac79c5d8d4895d6d9fd860a13` |
+| `Boltzmann/Molecule/Definition73ProductUpdateDomination.lean` | 119 | 5308 | `b81a9c7179a5319f3e32ea244b2d3c6382d734b2475f263a592d77dac28e03d0` |
+| `Boltzmann/Molecule/Definition73FirstTiePrefixHistory.lean` | 127 | 7437 | `4f55f1a53163323566ede4d1f4f9b2e4065e07df61d980aae86f68a70c488737` |
+| `Boltzmann/Molecule/Definition73LocalContactTimeNullity.lean` | 172 | 8825 | `c9da1b11ca138bf88c4fd6b1d1470f0ef74ed8a58b73031603730ef1ca0e98eb` |
+| `Boltzmann/Molecule/Definition73TwoLineRegularUpdate.lean` | 191 | 10527 | `fbcf2615c49206dfbc824d41cd5ae8f0003a1255d0f24130989775c1078686d8` |
+| `Boltzmann/Molecule/Definition73TiedAtomIncomingLines.lean` | 141 | 7516 | `71c51f0823280586bd0b1d3eccbb67c4f86ae38c17857017c15e1a26fcf3ea77` |
+| `Boltzmann/Molecule/Definition73GrowingLivePhaseReader.lean` | 241 | 12906 | `93a9e5d9f8a7a38e075ea8e7a1fadd7b7491c9477e5eca84f8934480e280918a` |
+| `Boltzmann/Molecule/Definition73GrowingLiveKernelSquare.lean` | 108 | 5917 | `1609ec582dbb79fba655c72fccf9ad39588453fce7d6acf6ad2ddfaa9ec2bda8` |
+| `Boltzmann/Molecule/Definition73WeakChronologicalLinearization.lean` | 85 | 3944 | `a2421add011255564701e229aa04c9b70ef5c25fe8c063cd578c9f58d9e2d692` |
+
+Exact public names, each registered ONCE in both registries:
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledFrontierEdges`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledFrontierEdges_zero`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledFrontierEdges_succ`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.lineOfEdge_definition73ScheduledFrontierEdges`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledFrontierEdges_of_emptyLine`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledFrontierEdges_bottomPort`
+- `Boltzmann.Molecule.definition73TwoLinePhaseMeasurableEquiv`
+- `Boltzmann.Molecule.definition73TwoLinePhaseMeasurableEquiv_apply`
+- `Boltzmann.Molecule.definition73TwoLinePhaseMeasurableEquiv_symm_apply`
+- `Boltzmann.Molecule.measurePreserving_definition73TwoLinePhaseMeasurableEquiv`
+- `Boltzmann.Molecule.definition73TwoLinePhaseMeasurableEquiv_update`
+- `Boltzmann.Molecule.definition73ProductUpdateKernel`
+- `Boltzmann.Molecule.definition73ProductUpdateKernel_apply`
+- `Boltzmann.Molecule.isSFiniteKernel_definition73ProductUpdateKernel`
+- `Boltzmann.Molecule.definition73ProductUpdateKernel_comp_prod`
+- `Boltzmann.Molecule.definition73ProductUpdateKernel_comp_prod_le`
+- `Boltzmann.Molecule.definition73ProductUpdateKernel_comp_le_of_le_prod`
+- `Boltzmann.Molecule.MoleculeData.exists_definition73FirstTiePrefixHistory`
+- `Boltzmann.Molecule.MoleculeData.exists_definition73FirstTieHistoryOriginalBoundsAssociatedReduction`
+- `Boltzmann.Molecule.lintegral_definition73RegularContactKernel_position_time_null`
+- `Boltzmann.Molecule.lintegral_definition73RegularContactKernel_time_null`
+- `Boltzmann.Molecule.definition73PhaseTimeRegularContactKernel_time_absolutelyContinuous_volume`
+- `Boltzmann.Molecule.definition73PhaseTimeRegularContactKernel_prod_time_diagonal_null`
+- `Boltzmann.Molecule.definition73TwoLineRegularUpdateKernel`
+- `Boltzmann.Molecule.definition73TwoLineRegularUpdateKernel_apply`
+- `Boltzmann.Molecule.isSFiniteKernel_definition73TwoLineRegularUpdateKernel`
+- `Boltzmann.Molecule.definition73TwoLineRegularUpdateKernel_comp_map`
+- `Boltzmann.Molecule.definition73TwoLineRegularUpdateKernel_comp_le_volume`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73LineOfEdge_ne_of_tied_bottomIncidences`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73TiedAtomIncomingLines_disjoint`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73TiedAtomIncomingLines_card_eq_four`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73GrowingLivePhaseReader`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.measurable_definition73GrowingLivePhaseReader`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73GrowingLivePhaseReader_zero`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73GrowingLivePhaseReader_append`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73GrowingLivePhaseReader_prefixProjection`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73CausalHistoryIncomingPhasePair_eq_growingLive`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73GrowingHistoryLocalKernel_eq_live`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73GrowingHistoryStepKernel_map_live`
+- `Boltzmann.Molecule.RawIncidence.exists_definition73WeakChronologicalLinearization`
+- `Boltzmann.Molecule.RawIncidence.exists_definition73WeakChronologicalLinearization_of_mem_realAssociatedTimeDomain`
+
+C399 preflight and independent saved-blob receipt:
+- Base commit: `a77263729982853b6ee1c09ca372e75da0aa1dcb`.
+- Reviewed staged tree: `cb732ec77cd8e6000314fbdac6a3042dc58a0ad1`.
+- All eleven production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and twelve empty logs.
+- The stable-stage full preflight passed all ten checks: 10,474 build jobs,
+  1,818 modules, 1,819 trust-audited Lean files, 3,747 internal import edges,
+  13,315 public axiom-audit declarations and 15,468 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c399.MYAiFt/verify-preflight.log`;
+  657 lines / 58,261 bytes; SHA256
+  `0f75a7ef22481e0004e530ca9c573e2913a1a53c749c46a00308390e606f13b6`.
+- Independent immutable saved-blob QA passed the exact eighteen-path scope,
+  eleven source hashes, 1,729-line / 90,061-byte census, forty-one public
+  names (five definitions and thirty-six theorems), thirteen private helpers
+  (two definitions and eleven theorems), duplicate-free exact registration
+  and byte-preserved document histories except the current handoff frontier.
+- The ACTUAL growing/live one-step kernel square is proved, not supplied.
+  Reference-volume factorization, PRODUCT-local tie nullity and finite
+  equal-time structure remain distinct from actual stopped-prefix nullity.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  External workers remain untouched, including their own ongoing ToyPath
+  edits. No branch merge, push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. Final
+  stable-stage verification and immutable receipt-delta QA precede commit.
 
 ## CYCLE 398: local nonsingularity and noninjective-source prefix handoff (2026-09-15)
 
