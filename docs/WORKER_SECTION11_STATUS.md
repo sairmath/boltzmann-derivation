@@ -34,15 +34,19 @@ Broad reviews of unrelated upstream constructors have stopped. Independent
 work instead examined the exact input-splitting quantifiers, whether good
 pieces inspect isolated atoms, and collision feasibility of the chain.
 
-This continuation adds three production files with nine public declarations:
-isolated-coordinate support transfer, an open neighborhood with uniform
-goodness on all original cuts, and an actual open-cell/complement splitting
-of the same supplied literal equation-(7.8) input. A further quantitative
-continuation adds one module and four public names. The production inventory
-is now 192 modules and 1,386 explicit public declarations. The generic
-support results and the actual chain specialization have passed strict
-compilation. They do not prove the missing upper-atom incidence or close
-the original no-loss Proposition 11.24.
+This direct continuation adds isolation, open-cell support splitting, a
+quantitative scaling exclusion, and two further production modules linking
+actual outgoing velocity pairs to literal all-33 goodness. The inventory is
+now 194 production modules and 1,393 explicit public declarations. All
+production sources have successful strict compilation records. Original
+upper-atom incidence and the no-loss Proposition 11.24 remain open.
+
+Independent exact algebra now supplies two promising families: a varying-time
+six-contact family with uniformly positive diverging collision impulses,
+and an arbitrarily large even-particle two-layer path collision word. These
+are ordinary mathematical diagnostics, not additional Lean declarations or
+certificates for the complete source assumptions. The next direct work is
+the actual finite path carrier and its original structural interfaces.
 
 ## Source coverage
 
@@ -766,58 +770,89 @@ are supplied; it is not an unconditional theorem about that external JSON.
 It excludes a fixed-time pure-epsilon-scaling approach, not all regular
 states or the missing upper-atom incidence in Proposition 11.24.
 
+### Actual outgoing pairs and collision strength: compiled
+
+`ToyGoodnessTopVelocity` retains the highest atom's two original top-port
+memberships while proving their distinct edge identities and actual end
+forms in the existing cut piece. Every B-good witness is chosen before
+quantifying over the support. The all-good criterion consequently needs
+only distinct atom-time gaps and the two outgoing velocities at each atom;
+it does not require unrelated original edge velocities to be separated.
+The A case reuses the original fixed-port/time result. Strict inequalities
+at a supplied reader extend to an open all-good neighborhood using exactly
+those original time and top-port pairs.
+
+`ToyGoodnessCollision` reuses the original hard-sphere coefficient reversal
+at a unit normal and Cauchy--Schwarz. It proves that the negative incoming
+coefficient is bounded above by the distance of the actual C serial
+output velocities. The existing branch presentation's exhaustive top-port
+list transfers the inequality to each distinct ordered pair, including the
+swapped case. The support theorem uses one chosen presentation family and
+the same reader, event time, incoming phases, actual contact normal and
+serial equation at every atom. The unit-normal condition and the quantitative
+coefficient lower bound remain explicit; regularity alone does not imply
+the lower bound. This proves a local semantic bridge, not state existence
+or nonzero physical support.
+
+### Direct construction routes under independent review
+
+The fixed-time scaling exclusion above is specific to that fixed family.
+A new exact rational interpolation changes all six n=3 event times while
+preserving a uniform positive time gap. A strictly decreasing common
+quartic denominator has an interior zero; exact coefficient bounds show
+all six incoming impulse magnitudes remain positive and diverge on approach
+from below. After epsilon is fixed, choosing the interpolation parameter
+sufficiently close to that zero gives all six outgoing gaps larger than
+epsilon^upsilon. An independent reconstruction verifies each contact and
+serial update from the original initial phases. This changes the order of
+choices explicitly: for each sufficiently small epsilon it chooses a new
+time parameter and state. It does not supply a fixed state for every epsilon,
+an arbitrary-large-n star, or a complete collision-distribution support.
+
+A separate analytic construction works for every even N>=6. Affine ghost
+lines obtained from a rotated regular polygon have four ordered groups of
+crossings on the time interval [0,2*tau]. Their adjacent physical-rank
+interfaces alternate odd, even, odd, even. An explicit positive quadratic
+perturbation of initial positions splits all ties, retains both strict
+layer windows, and excludes additional pair crossings. Sorting the ghost
+positions and adding rank*epsilon gives actual nonoverlapping head-on
+hard rods with strict incoming contacts and the original elastic velocity
+exchange. Both the distinct event-time gaps and outgoing velocity gaps
+are positive independently of epsilon. Each proposed layer's atom graph
+is a path, and each rank particle supplies one boundary-crossing bond.
+
+These reports are exact handwritten/algebraic work outside the Lean kernel.
+The polygon family has a different incidence carrier from the existing
+star chain. Its root-label, ExactF, NoTwoOvSegments, selection, size and
+original port/edge proofs must be constructed independently; no theorem is
+transferred by a count equality. Native disjoint-union and line-traversal
+interfaces are being checked before constructing that carrier. An independent
+source audit found no applicable connectedness premise before Definition
+11.23. Later Section 12 component deletion does not alter the originally
+selected layer choices in the literal Section 11 statement.
+
 ## Verification and commit records
 
-This is a verified direct continuation checkpoint. The original no-loss
-Proposition 11.24 remains open. The user-requested fifteen-minute heartbeat
-remains active and direct mathematical work continues. Existing generic
-upstream interfaces and previously verified finite certificates are not
-being reaudited or recompiled without a new relevant change.
+This source-integration checkpoint is undergoing the full ten-stage script.
+The previous successful full run was at
+`e4b3d77fdbc64a73379004ad4d0368bbc909e7c1`, with log SHA256
+`0711feba9116a2fd500d080107c4cea0f1f50e5b1da4b0c8543356f0545a456c`.
+The current original no-loss Proposition 11.24 remains open. The requested
+fifteen-minute heartbeat remains active and direct work continues locally.
 
-`bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
-`e4b3d77fdbc64a73379004ad4d0368bbc909e7c1`. Its successful log includes:
-
-- Build completed successfully (10394 jobs).
-- Umbrella import check passed (1738 modules).
-- Trust audit passed (1739 Lean files).
-- Import-layer check passed (1738 modules, 3527 internal edges).
-- Axiom audit passed (13438 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
-- English-documentation check passed (20 files).
-- Documentation-link check passed (20 files, 203 local links).
-- Blueprint declaration check passed (15591 declarations).
-
-All 192 production sources match successful executions of
+All 194 production sources match successful executions of
 `lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
-The consolidated manifest rechecks 191 unchanged source/log records and
-records the newly completed strict compile of ToyGoodnessScaling, with
-empty warning/error output and explicit olean generation. The immediately
-preceding support checkpoint contains the three other new modules from
-this direct continuation. No production source changed during its strict
-check; all source and object writers were frozen before the full build.
+The new consolidated manifest rechecks 192 unchanged source/log records
+and archives the two new strict executions with empty warning/error output.
+No production source or object writer is active during the full build.
+The umbrella and both public declaration registries include all 1,393 names.
 
-The optional Examples target is absent, as reported by the existing script;
-separate per-production strict records cover every Toy module. The public
-audit permits only Classical.choice, Quot.sound and propext, with no project
-axiom. The later status-only commit preserves the production, umbrella and
-registry content verified by the full script. Documentation, imports,
-source/log hashes, public inventory, allowed scope and cleanliness are
-checked again after recording the status.
-
-Latest artifacts are in
-`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-024`.
-They contain the complete commit sequence, 192 source hashes, all 1,386
-explicit public names, the consolidated strict manifest and verification
-logs. The four-module direct investigation's source/support and rational
-collision diagnostics are in heartbeat-023; the scaling theorem and its
-independent review are in heartbeat-024. Earlier manifest-referenced logs
-remain in their original verification directories. Ordinary-arithmetic
-physical diagnostics are never counted as production Lean declarations.
-
-| Artifact | SHA256 |
-| --- | --- |
-| `full-verify.log` | `0711feba9116a2fd500d080107c4cea0f1f50e5b1da4b0c8543356f0545a456c` |
-| `production-strict-manifest.json` | `60f24843bef4865fe5f761e30c464bbbea2115bea08eea26eeebd5aaa98763d9` |
-| `production-strict-run.log` | `dada1148bea98f65a28ab2047a8144d9e2c8a3118507703094ba1f4df76b7f64` |
+Current artifacts are in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-025`.
+They include the strict compilation records, independent reviews, and
+new analytic reports. Earlier referenced logs remain in their original
+immutable verification directories. The complete commit sequence and
+source/public inventories will be frozen after successful verification.
 
 ### Commit sequence through source integration
 
@@ -899,10 +934,13 @@ The artifact `commits.txt` also includes the later status-only commit.
 | `5327fca` | Record verified open-support progress and exact remaining source boundary |
 | `e1b5e4c` | Prove the quantitative obstruction to scaled 33B goodness |
 | `e4b3d77` | Register the exact 33B scaling exclusion and its source scope |
+| `22956ba` | Record the verified quantitative scaling exclusion checkpoint |
+| `a1b711d` | Prove toy goodness from actual outgoing velocity pairs |
+| `ebf60a1` | Derive outgoing goodness gaps from actual collision coefficients |
 
 ## Source and explicit public declaration inventory
 
-The 192 production modules below declare 1386 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 194 production modules below declare 1393 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyBasic.lean
 
@@ -1393,6 +1431,16 @@ Boltzmann.Molecule.RawIncidence.toyModelIIOutputGoodThirtyThree_shape
 Boltzmann.Molecule.RawIncidence.toyModelIIOutputGoodThirtyThree_upper_le
 ```
 
+### ToyGoodnessCollision.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyGoodnessCollision.lean) | SHA256: `4157caa4d5069fcbb3770707084df6d78d98271c112d77ea1d35fde792d75ed5`
+
+```text
+Boltzmann.Molecule.toy_definition73SerialOutput_velocity_distance_ge_neg_coefficient
+Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.toy_top_velocity_distance_ge_neg_coefficient
+Boltzmann.Molecule.RawIncidence.toy_allThirtyThreeGood_of_collision_coefficient
+```
+
 ### ToyGoodnessCounts.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyGoodnessCounts.lean) | SHA256: `c5ca4bff6ef732acde2614264eea91d12bb1c81dc52ecab4309c18b1aca6c250`
@@ -1511,6 +1559,17 @@ Boltzmann.Molecule.RawIncidence.toy_reader_singleton_support_nonempty_iff
 Boltzmann.Molecule.RawIncidence.toy_reader_singleton_cell_measurable
 Boltzmann.Molecule.RawIncidence.toy_reader_singleton_branches_measurable
 Boltzmann.Molecule.RawIncidence.toy_reader_singleton_branch_good
+```
+
+### ToyGoodnessTopVelocity.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyGoodnessTopVelocity.lean) | SHA256: `00877450923204d2c784e5caee93979e4b8fec02fb181132c46a5d603887852d`
+
+```text
+Boltzmann.Molecule.RawIncidence.toy_piece_has_distinct_top_end_edges
+Boltzmann.Molecule.RawIncidence.toy_goodThirtyThreeB_of_top_velocity_separation
+Boltzmann.Molecule.RawIncidence.toy_allThirtyThreeGood_of_top_velocity_separation
+Boltzmann.Molecule.RawIncidence.toy_exists_open_good_neighborhood_of_top_velocity
 ```
 
 ### ToyGreedy.lean
