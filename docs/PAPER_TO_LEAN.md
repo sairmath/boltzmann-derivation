@@ -19462,6 +19462,149 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 401: whole-D regular-measure nullity and complete AE construction (2026-09-15)
+
+Based on verified C400 `b369767`, this milestone proves WHOLE-D
+time-tie nullity for the ACTUAL regular joint measure, transports it to
+the original full real associated carrier, and derives almost-everywhere
+complete associated reductions for the explicit constructed trajectory.
+
+- C976 reads the two newly appended COMPLETE phase/time outputs. At any
+  fixed earlier history with disjoint actual incoming owner pairs, the
+  genuine two-step output law is the product of the two original local
+  fibers at BEFORE-first live phases. This is derived from actual append
+  and causal-input identities, not from independence of the history input.
+  Actual local s-finiteness precedes Tonelli; zero fibers remain zero.
+- C977 reconstructs the original full joint law through the actual terminal
+  history chart. Reading an earlier prefix is proved to be literal
+  truncation; C971's EVERY-bottom inequality then integrates over ALL
+  original bottom volume. The full joint prefix IMAGE is dominated by
+  the same-count stopped law. No fullness or positivity premise is needed
+  here, and future lost mass is never restored.
+- C978 factors the actual two-succ recursion and its complete-output map,
+  derives four-line injectivity from the actual owner disjointness, and
+  applies C974 using C966's DERIVED live-volume bound. Thus the actual
+  stopped law has zero last-two-time diagonal mass. No input distribution
+  invariant, product input, contact or injectivity premise is supplied.
+- C979 discharges every actual adjacent-event nullity premise in C975.
+  Disjoint owners use C977/C978 and literal original time readers.
+  Non-disjoint owners force an EMPTY event by whole-D strict Parent order
+  and C962; nonadjacent index pairs also give empty events. Existing
+  actual joint schedule-independence and the finite schedule cover prove
+  noninjective original atom times null inside the WHOLE real domain for
+  any fixed reference schedule. No universal chronological schedule is used.
+  Two implementation-only bottom Fintype enumerations are compared by
+  uniqueness of Fintype and congruence of the literal Pi volume. Their
+  measure equality is proved explicitly, with no scalar or normalization.
+- C980 uses the actual full-real/all-edge measurable chart and its unchanged
+  entire time tuple to transfer that nullity to the original full regular
+  associated measure. Time injectivity is DERIVED almost everywhere on
+  whole-D restriction, and excluding tied times leaves that measure exactly
+  unchanged. Fullness is explicit for this original-star carrier chart;
+  no positive-lowest-layer or positive-orthant replacement is introduced.
+- C981 combines actual all-atom regular-contact support, derived whole-D
+  time injectivity and measurable domain restriction. Almost every original
+  all-edge state in the actual restricted joint measure has the COMPLETE
+  existing thirteen-field AssociatedTopologicalReduction of its explicit
+  inverse-clock assembled trajectory. The state, labels, carriers, clock
+  direction and original associated horizon are unchanged. Source
+  well-formedness, dimension at least two and positive lowest layer remain.
+  Neither regularity nor injectivity nor an AE premise is assumed.
+  Nonempty certificates almost everywhere do not assert positive measure,
+  support inhabitation or a measurable selection of reductions.
+
+The previous same-component time-tie obstruction is therefore resolved for
+these ACTUAL REGULAR measures on the whole source domain. This does NOT
+identify the regular measure with arbitrary physical/grazing data or with
+an unspecified product of distributions. No ambient-null pullback occurred.
+The next physical step is to exclude first grazing data under ordinary
+bottom volume and identify the constructed trajectory with prescribed
+dynamics. A regular-prefix Dirac bridge and genuine incoming-grazing
+volume-nullity are independent next dependencies, not assumptions inserted
+into this checkpoint. Footnote 6's shortened/zero-layer and terminal-germ
+issues, prescribed history/governing oracles, arbitrary-reduction labels,
+fixed ends and plus-(3.13)/minus-(7.8) input remain open.
+No Proposition 7.5, Proposition 7.2 or Theorem 1 closure is claimed.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1, 3.7--3.8, 3.22
+and 7.3, Remarks 3.24 and 7.4, equation (7.5) and the finite construction
+of Proposition 7.5, printed pages 26--28, 32--33 and 64--67. The complete
+locked Definition 7.3/Remark 7.4/Proposition 7.5 context was reread.
+All original carriers, ordered branches, real times and unnormalized
+reference measures are retained. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All six final scratch files passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and DEFAULT resources. Independent complete-
+source/direct-API and repair-recovery QA passed. Mechanical repairs expose
+literal cast/beta readers, specify the already intended dimension and
+disambiguate logical simplification; C979 additionally proves the explicit
+finite-enumeration volume bridge described above. Production only
+normalizes scratch imports (+56 bytes), with no new trust devices.
+Root owns compilation, registration, staging, verification and local commits.
+
+The unrelated 41-line work-split edit stays unstaged and byte-identical.
+This staging snapshot observes the independent Section 11 worker at
+`d0520e9c86a9ffc839da49e31dc93440ed959f00` with a clean checkout;
+Claude remains `a2156fd7fe09b1cc2ffdc30193df6517016813db` with its
+existing four statuses. Neither worker is altered or merged here; their
+later independent progress is outside this checkpoint. No push or usage reset.
+
+Production freeze: 837 lines / 46,141 bytes; twelve public declarations
+(one definition and eleven theorems), two private theorems.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/Molecule/Definition73DisjointTwoStepOutputLaw.lean` | 186 | 10723 | `10052c45191e73ae6a1f18305d3df372b3c6d600cbb434ff98adefefa6988618` |
+| `Boltzmann/Molecule/Definition73ScheduledJointPrefixDomination.lean` | 114 | 5918 | `a94ad91a09f7f4a911922eb508d331efe5f6a246e8cb455bf4c063a6482784fb` |
+| `Boltzmann/Molecule/Definition73DisjointStoppedTieNullity.lean` | 176 | 10134 | `cf790e85108f1c1ab1a016bc9edf1f04bebcd9b34b575ad74e6fccc4388930ea` |
+| `Boltzmann/Molecule/Definition73ScheduledWholeDomainTieNullity.lean` | 157 | 8822 | `bac7c7630667d6a53d69be8d3b25ba2c217a49208dfc80e8584c9d9813726230` |
+| `Boltzmann/Molecule/Definition73FullRegularWholeDomainTieNullity.lean` | 120 | 5999 | `9194519fd752b1cd4524cd69d78b22dca54a0bc6522f7a2289fad6d4cb316251` |
+| `Boltzmann/Molecule/Definition73AlmostEverywhereAssembledReduction.lean` | 84 | 4545 | `d22bba2cf463c34f4416e7c8af982dab6ac89da975037fb14c11bceb1ec6bb64` |
+
+Exact public names, each registered ONCE in both registries:
+
+- `Boltzmann.Molecule.definition73GrowingHistoryLastTwoOutputs`
+- `Boltzmann.Molecule.measurable_definition73GrowingHistoryLastTwoOutputs`
+- `Boltzmann.Molecule.definition73GrowingHistoryLastTwoOutputs_append_append`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73GrowingHistoryStepKernel_twoOutputs_of_disjoint`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledRegularJointMeasure_map_prefix_le`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73GrowingHistoryPrefixKernel_lastTwo_time_diagonal_null_of_disjoint`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledRegularJointMeasure_scheduledAdjacentTie_null`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledRegularJointMeasure_wholeDomain_tie_null`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedMeasure_wholeDomain_tie_null`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_injective_definition73FullRegularAssociatedMeasure_restrict_wholeDomain`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedMeasure_restrict_wholeDomain_eq_restrict_injective`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.ae_definition73ScheduledRegularJointMeasure_assembledGeneralAssociatedReduction`
+
+C401 preflight and independent saved-blob receipt:
+- Base commit: `b369767ab86a1d00d8ffccf595572be24ac8ea2f`.
+- Reviewed staged tree: `c3f319591c0cb82ae13cc9388287994cee05546c`.
+- All six production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and seven empty logs.
+- The stable-stage full preflight passed all ten checks: 10,490 build jobs,
+  1,834 modules, 1,835 trust-audited Lean files, 3,782 internal import edges,
+  13,363 public axiom-audit declarations and 15,516 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c401.VuIRVz/verify-preflight.log`;
+  652 lines / 57,883 bytes; SHA256
+  `ce9a48321e648f971d378642835fd7e9b69701fefede4dde9c214e85f2f65f3c`.
+- Independent immutable saved-blob QA passed the exact thirteen-path scope,
+  six source hashes, 837-line / 46,141-byte census, twelve public names
+  (one definition and eleven theorems), two private theorems,
+  duplicate-free exact registration and byte-preserved document histories
+  except the current handoff frontier.
+- WHOLE-D time-tie nullity is proved for the actual REGULAR joint measure
+  and its exact original full associated carrier. Actual contact support
+  and that derived time injectivity construct complete reductions AE;
+  neither positive mass nor prescribed physical dynamics is inferred.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both independent external workers remain untouched. No push or usage reset.
+- The identical receipt is added to all four milestone documents. Final
+  stable-stage verification and immutable receipt-delta QA precede commit.
+
 ## CYCLE 400: exact stopped-kernel and local four-line nullity bridges (2026-09-15)
 
 Based on verified C399 `1dab850`, this milestone derives the actual
