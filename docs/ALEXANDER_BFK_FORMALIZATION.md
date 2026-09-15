@@ -942,3 +942,105 @@ exceptional-set meagreness, true reverse-prefix splicing, residuality of
 the unchanged invariant quotient image, and simultaneous matching cells
 remain unverified until individually compiled and integrated in a later
 checkpoint. No result of those drafts is counted here.
+
+## Residual-domain and simultaneous-matching continuation after `e8b1d80`
+
+The quotient and constructed-window checkpoint was committed and pushed as
+`e8b1d8026b13ba6c125222b4ad248f8d727bc953`; the GitHub branch was checked
+against that exact SHA. Author and committer are both
+`sairmath <math@sair.foundation>`. All 15 new modules now pass strict
+actual-path compilation with trust zero, warnings as errors and
+`autoImplicit=false`, on unchanged final source bytes. Their 103 explicit
+public declarations are registered exactly once in each registry. The
+task inventory now has 141 modules and 957 declarations. The umbrella and
+complete axiom-audit file also passed the same strict checks, for 17
+actual-path checks in the [retained evidence](ALEXANDER_BFK_RESIDUAL_STRICT.json).
+Its SHA-256 is
+`7a526768c26070597f92437251768e549f35c77911afa4f4c3a149b4fd340ae1`.
+All 15 individual real Lake builds also passed on unchanged source bytes.
+The unchanged full gate passed all ten checks with exit code zero in
+224.472 seconds. Complete-source closure is not claimed.
+
+The proved residual chain keeps the exact existing bad set. Its base
+sets use the actual existential real-time grazing and multiple-contact
+carriers, not a discriminant envelope or a rational replacement for time.
+Closed relations project to sigma-compact sets. Local pullbacks retain
+the actual open primitive domains and each intermediate word state.
+Sigma-compactness plus the already proved nullity gives meagreness.
+Relative meagreness uses full nonoverlap support, rather than blindly
+restricting an ambient category assertion to a subtype.
+
+The two-sided witness removes that bad set and its preimage under literal
+velocity reversal. Both forward originals are constructed from these
+exclusions. A genuine finite reversed prefix uses the reversal of the
+actual outgoing phase; a source-derived free germ joins it to the given
+future. This proves actual preimages with original futures,
+without assuming regularity of those preimages, and hence inclusion in
+the unchanged integer-past core. Singleton free fibers transfer an explicit
+open dense presentation to the full ordinary quotient. Upward residuality
+targets the existing invariant quotient image, retaining its incoming
+collision points. Density in that full quotient is proved independently
+from the same actual free witness, not inferred from residuality without
+a Baire hypothesis. No quotient Baire or incoming-slice homeomorphism
+premise is introduced. These physical existence steps retain `2 <= d`
+and positive diameter; the purely topological kernels state their weaker
+hypotheses.
+
+The simultaneous-matching branch uses actual injectively labeled disjoint
+edges and one common physical real clock. Individual smaller roots may
+coincide. Pair-local jump and reflection lemmas avoid the old stronger
+one-collision chronology condition that excluded other pairs' contacts.
+Exact max-onset position formulas give joint position continuity, not
+continuity of jumping velocities. The proved open geometric matching domain
+keeps positive diameter and horizon, each genuine pair-root domain and
+strict separation of every other unordered pair on the entire compact
+window. Its nonoverlap and contact carrier are geometric conclusions,
+not a supplied original-realization certificate.
+
+The new finite-window open domain is the exact union of nonempty
+zero/one-collision word domains at one prescribed nonnegative duration.
+Membership constructs true local original paths around the whole closed
+window without a realization premise. For each fixed horizon it is
+conull and relatively dense in nonoverlap; the AE quantifier does not
+range simultaneously over uncountably many horizons. This particular
+domain still excludes initial contact and simultaneous multi-edge blocks,
+as recorded by an explicit initial-contact exclusion theorem.
+
+Matching-cell realization through all local original laws, ordinary-
+boundary coverage, initial-data/joint quotient-flow continuity, open chart
+images and the smooth atlas remain independent source obligations. The
+new local nongrazing kernel asserts nonzero coefficients, not an unproved
+strict incoming sign. Temporary drafts for local right gaps and affine
+germs, matching ordinary lifts, closed sectors, finite boundary reflections
+and matching local realization are not part of this checkpoint and are
+not counted as proved. The autonomous task and ten-minute heartbeat remain
+active, with all protected work and both supplied LaTeX sources unchanged.
+
+### Final residual and matching-geometry checkpoint verification
+
+The unchanged `./scripts/verify.sh` completed successfully with 10,186
+build jobs. The umbrella and layer checks covered 1,530 modules and 3,177
+internal edges; the trust scan covered 1,531 Lean files. The axiom audit
+checked 10,182 declarations and used only `Classical.choice`, `Quot.sound`
+and `propext`. The blueprint check resolved 12,335 declarations. English,
+documentation-link and generated/dependency cleanliness checks passed.
+The script's optional examples target was absent and explicitly skipped,
+as recorded by the unmodified script, not replaced by a claimed compilation.
+
+The [verbatim full-gate log](ALEXANDER_BFK_RESIDUAL_VERIFY.log) has SHA-256
+`b3a4918029bb48bf094d854d513351e73ecc7edff76aa9efcd3281b8e7413431`.
+It is byte-identical to the retained raw run. Together with the 17
+[strict actual-path checks](ALEXANDER_BFK_RESIDUAL_STRICT.json) and all 15
+individual real Lake builds, this verifies the exact contracts above.
+The [declaration inventory](ALEXANDER_BFK_DECLARATIONS.md) records every
+source hash and explicit public declaration; the complete deliverable
+manifest is regenerated after finalizing these evidence records.
+
+The next source-reviewed temporary batch constructs matching local laws
+and free endcaps, actual ordinary lifts and closed-sector quotient gluing,
+joint matching-window quotient evaluation, local incoming signs and both
+directions of actual local uniqueness. Its ordinary-point coverage uses
+the genuine active-edge enumeration and common physical root. None of
+those uncompiled temporary drafts is counted as a result of this checkpoint.
+Ordinary chart openness, inverses, smooth compatibility and continuity of
+the existing full invariant flow remain separate source obligations.

@@ -1,5 +1,34 @@
 # Progress log
 
+## 2026-09-15: residual-domain and simultaneous-matching continuation
+
+The verified quotient/window checkpoint is pushed as
+`e8b1d8026b13ba6c125222b4ad248f8d727bc953`. The next 15 source modules
+all pass actual-path trust-zero, warnings-as-errors, autoImplicit-false
+compilation. Their 103 new explicit public declarations are registered
+exactly once, bringing the task inventory to 141 modules and 957
+declarations. All 15 independent real Lake builds passed. The unchanged
+full gate passed all ten checks with exit code zero in 224.472 seconds:
+10,186 build jobs, 10,182 axiom-audited declarations and 12,335 blueprint
+declarations. The retained evidence contains 17 strict actual-path checks
+and the byte-identical full-gate log. Complete-source closure is not claimed.
+
+The residual chain preserves the existing dynamical exceptional set,
+integer-past core and full ordinary quotient. It constructs genuine pasts
+by splicing the outgoing-corrected reverse prefix to an actual future,
+and transfers explicitly saturated open dense witnesses to the quotient.
+The unchanged invariant quotient image is proved residual and dense in
+the full ordinary quotient, without a quotient Baire premise. The genuine
+nonempty finite-word union is open, fixed-horizon conull and relatively
+dense, while explicitly excluding its initial-contact boundary.
+The independent matching construction permits coincident pair roots on
+one real clock and retains all other-pair separation tests over the full
+compact horizon. The exact contracts, source scope and remaining local
+realization, ordinary-boundary and smooth-atlas obligations are tracked
+in the [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+Protected parallel work and both supplied LaTeX files remain unchanged.
+Author and committer remain `sairmath <math@sair.foundation>`.
+
 ## 2026-09-15: ordinary quotient orbits and constructed finite-window paths
 
 The continuation from `dbdbc91` derives matching directly from literal
