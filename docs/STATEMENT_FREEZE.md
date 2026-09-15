@@ -23221,6 +23221,104 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 366: seed-independent conditional-kernel statement freeze (2026-09-14)
+
+Base: verified C365 commit `ff30c14423ab1c8227d9b8bfc69be8e7056daf57`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Remark 7.4,
+equations (7.3)--(7.6), printed pages 64--65, and Proposition 7.5's
+descendant-first conditional construction (7.10)--(7.16), pages 65--67.
+Complete printed pages 64--67 were reread; page 66 was rendered and
+visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All paths below are relative to `Boltzmann/Molecule/`.
+
+| Source | Lines | Bytes | Public declarations | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `Definition73ScheduledPrefixAgreement.lean` | 248 | 12224 | 7 | `90f7bc4e9690f60343b29bff7f7f68f38042fdc65476dd60c33b362e59e96af4` |
+| `Definition73ScheduledSeedIndependence.lean` | 153 | 7783 | 2 | `77d817b2a7bdf24965192d0c459828ad780f56a465f0cfa5442a3e89dbfb44cc` |
+| `Definition73FixedStateSeedIndependence.lean` | 123 | 6099 | 3 | `2388c46ca1b3b4c4a97ae1ab9c091d94c8fac7403472ad3dd77bb5338efec6e4` |
+| `Definition73RawBottomBoundaryKernel.lean` | 207 | 10818 | 11 | `64aedd8cc7f1bf3f55892d0188a6e310922ec900df1ab66d506bda340009cb92` |
+| `Definition75ConditionalKernelCarrier.lean` | 184 | 9656 | 12 | `acdd4f577fc45a48db9f2b07c1645b601e906843076bd4dc581a8a433b918d91` |
+
+Total: 915 lines / 46,580 bytes and 35 public declarations, comprising
+seven definitions and 28 theorems. Exclude only the private
+`forwardKernelComposition_cons` helper in C733. The comparison predicate
+is an explicit definition, not an assumed causal law or structure package.
+Production promotion changes only scratch imports in C733--C736.
+
+The bottom agreement quantifier ranges over the full actual BottomEnd
+subtype. Prefix count ranges over natural numbers; the suffix theorem
+requires count <= atomCount. The full-schedule conclusion needs only
+LinePathWellFormed, the existing schedule/presentation family, real epsilon
+and bottom agreement. It is equality of actual final-state measures.
+
+The fixed-state embedding retains every phase and atom time. The general
+fixed-state conclusion requires every actual top edge to be integrated;
+fullness supplies exactly that premise. The raw boundary kernel uses a
+measurable zero seed, with independence proved for every other seed.
+
+The conditional carrier is exactly Definition75IntegrationPhaseTimeConfiguration:
+actual nonbottom-edge phases times the original real time function on atoms.
+Its chart splits by IsBottomEnd and reassociates products; the reconstruction
+pushforward relies on proved bottom support and preserves actual total mass.
+
+These results retain one actual child-before-parent schedule and one
+ordered presentation family. They do not identify different choices.
+Every bottom end, including empty-line ends, remains a boundary parameter.
+The raw results permit all natural dimensions and real epsilon values and
+all real atom times; no chronological or layer restriction is implicit.
+
+The fixed-state theorem retains the same supplied zFixed and requires the
+existing per-atom integrated-top condition, or its proved IsFull corollary.
+IsFull means fixedEndEdges is empty; general compatible-output restrictions
+cannot be erased. No mass-one or Markov premise is introduced.
+
+The former raw full-schedule seed-independence obstruction is resolved.
+The conditional kernel has the exact nonbottom-phase/all-real-time output
+carrier and a proved full-measure reconstruction. This is not ordinary
+phase-time volume, not the complete E_* integration in (7.6), and not yet an
+identified global product of the paper's Delta factors. For full molecules,
+(7.6) additionally integrates the bottom block and retains its exact epsilon
+normalization. General fixed-end distributional assembly, chronological
+restrictions, singular exceptional-set control and physical-indicator
+recursion remain open. No Proposition 7.5, Proposition 7.2 or Theorem 1
+conclusion is claimed.
+
+C737 is assigned separately in ignored scratch for the exact dynamic-window
+composition/restriction identity, using the existing prefix update iff law.
+It is unverified and excluded from this five-module freeze and result count.
+Closed and strict domains must remain distinct; ambient Lebesgue endpoint
+nullity does not justify deleting atoms of a singular kernel.
+
+Preserve Claude's reserved cutting worktree, Fable's work and the unrelated
+41-line work-split insertion unstaged. Root owns production, registries,
+verification and Git. Local checkpoint only; no push or usage reset.
+
+C366 verification receipt: all five production modules and the generated
+umbrella passed explicit --trust=0 compilation with warnings as errors
+and autoImplicit false; all six strict logs are empty. The staged ten-gate
+preflight passed with 10,245 build jobs, 1,589 modules, 1,590 trust-scanned
+Lean files and 3,254 internal import edges. The public audit passed for
+12,544 declarations, using only Classical.choice, Quot.sound and propext;
+the blueprint check passed for 14,697 names. English checks passed for
+nineteen documents and links for 380 files with eleven local links.
+The absent Examples target was explicitly skipped, not claimed compiled.
+Independent initial saved-blob QA passed all twelve intended paths,
+35 exact registrations, five source hashes, promotion deltas and scope.
+
+The 651-line, 57,760-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`97fed972b1456caf164068c2e51ae37fe069a0f0c27602b4eaf6c0075bb8a1dc`.
+After saving this receipt, rerun all gates on the stable final staged index
+before committing. All five frozen production source hashes remain unchanged.
+
+C737's complete ignored dynamic-restriction draft has independent semantic
+review but no strict compilation yet. C738 is a separate ignored continuation
+for exact conditional-kernel time restriction and reconstruction, including
+the existing strict layered chronological domain. Neither continuation is
+part of this production freeze, verification result or 35-name census.
+
 ## CYCLE 365: fixed-radius and local-kernel statement freeze (2026-09-14)
 
 Base: verified C364 commit `c9707a2dba32ffd8e502bb7e7e529d261cb94a64`.
