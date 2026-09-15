@@ -23221,6 +23221,71 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 359: outgoing and integration-coordinate statement freeze (2026-09-14)
+
+Base: C358 commit `8390419350a31785d272582a6f22d8398b4ff889`.
+Locked source: Definition 7.3 and Proposition 7.5 proof parts 2--3,
+printed pages 64--67, especially (7.13)--(7.14). The complete context was
+reread and printed page 66 was visually checked. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All source paths below are relative to `Boltzmann/Molecule/`.
+
+| Source | Lines | Bytes | Public declarations | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `Definition75SmallestAtomTimeBridge.lean` | 212 | 10428 | 16 | `1b10e0ac9b3d6e60abdbb7e363e8a45bbc5913937803fc937159faccf9db8e02` |
+| `Definition75SmallestOAtomIntegrationEdges.lean` | 356 | 15595 | 32 | `605c6f226fd5bdc85a310e21b8cadeb8edb4e67dbec2d66ab8694b4bff356e4b` |
+| `Definition75UpperRepresentativePhaseTransport.lean` | 214 | 10069 | 22 | `3ba5a6fe8b64d5e78844f3913cbfd1cbd133a3a88ef8fd876adb12d597a9b45c` |
+| `Definition75SmallestOAtomPhaseReindex.lean` | 195 | 10318 | 11 | `b6cf1fa6bfd465f40057077dd27e17c877fb1eccae71db9d02a4842eb77b8c5d` |
+
+Exactly 81 written public declarations are frozen, with no generated
+structure members. Exclude private `not_isBottomEnd_of_top_incidence`.
+
+Generic time results retain the exact C358 input (well-formed, full,
+child-before-parent schedule, literal zero index), original removed kind,
+and retagged-source deletion certificate. Phase integration uses C357's
+smallest-O input and actual canonical target. The E_* minus bottom-end
+comparison explicitly requires fullness of source and target; this does not
+add fullness to any general paper statement. Upper-representative
+transport separately requires only an actual certified O-deletion.
+
+All coordinate changes use actual carrier equivalences, not cardinalities.
+Time measure is finite-product real Lebesgue volume. Phase measure is the
+product of the existing PhasePoint Lebesgue volumes. Measurable equivalences
+preserve those measures without any scalar. The source-all-phase projection
+is only measurable. Both Tonelli results require a measurable nonnegative
+integrand and preserve the same integrand through the inverse chart.
+Sigma-finiteness is proved from the actual finite product, not assumed.
+The empty-tail and empty-replacement boundary cases remain included.
+
+Independent review passed all four interfaces; subsequent elaboration
+repairs changed no public statement or mathematical assumption.
+
+These results do not transport singular atom kernels, justify strict/closed
+endpoint replacement, or prove the physical indicator recursion. The
+phase-integration split remains O-input-specific; the generic C/O time API
+does not silently supply its phase analogue. No complete (7.13)--(7.16),
+Proposition 7.5 or Theorem 1 is claimed. Preserve external cutting/Fable
+ownership and the unrelated unstaged `docs/PARALLEL_WORK_SPLIT.md` edit.
+Local checkpoint only; no push.
+
+C359 verification receipt: all four production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. Staged ten-gate verification passed: 10,211 build jobs, 1,555
+production modules, 1,556 trust-scanned Lean files, 3,187 internal edges,
+12,319 public axiom-audited declarations and 14,472 blueprint names.
+The axiom surface uses only `propext`, `Classical.choice` and `Quot.sound`.
+English checks passed for nineteen documents and link checks for 380 files
+with eleven local links. The standard script skipped the absent Examples
+target. Independent staged QA passed all eleven intended paths, exact
+81-name registration, every frozen hash/count and scope calibration.
+
+The 648-line, 57,497-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`dfe2f29b2fe3b9eb1236d7add5d689b3a9d0afe938de6e7b79f59bbae0decda1`.
+After saving this receipt, rerun the same gates on the final staged index
+before committing. Production source hashes remain unchanged.
+
 ## CYCLE 358: smallest-atom structural and closed-time statement freeze (2026-09-14)
 
 Base: verified worker merge `0bff1e4`, including C357. Locked source:

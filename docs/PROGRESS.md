@@ -37122,6 +37122,72 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 359: exact outgoing phase and integration-variable decomposition (2026-09-14)
+
+Base: C358 commit `8390419350a31785d272582a6f22d8398b4ff889`.
+Locked source: Definition 7.3 and Proposition 7.5 proof parts 2--3,
+printed pages 64--67, especially (7.13)--(7.14). The complete context was
+reread and printed page 66 was visually checked. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition75SmallestAtomTimeBridge` promotes sixteen independently
+reviewed original-source C/O time results. Explicit retag equalities retain
+the schedule chart, volume and closed domain. The inverse chart reconstructs
+every original atom time; its original-integrand Tonelli formula requires
+measurability but no integrability hypothesis.
+
+`Definition75SmallestOAtomIntegrationEdges` proves the exact equivalence
+from source non-bottom edges to two ordered upper edges plus the actual
+target non-bottom edges. Both replacement edges are certified bottom ends,
+including the empty-end case. Retained bottom-end status is preserved and
+reflected using the real edge and bottom-end equivalences. The paper's
+(7.13) carrier is not the full E_* carrier of (7.6); the explicit fullness
+bridge removes bottom-end parameters from E_* before identifying them.
+
+`Definition75UpperRepresentativePhaseTransport` works for any certified
+O-deletion. Excluding exactly the two lower source edges gives a bijection
+with all target edges, through the actual edgeMap. The corresponding
+representative phase chart preserves product volume. The full-source phase
+projection is only claimed measurable, not volume preserving. Both target
+replacements read the original UPPER phases, as required by (7.14).
+
+`Definition75SmallestOAtomPhaseReindex` lifts the actual non-bottom edge
+equivalence to phase coordinates, proves forward/inverse formulas, exact
+product-volume preservation, and ordinary nonnegative Tonelli with the two
+outgoing phases first. Its target non-bottom tuple agrees pointwise with
+the separately constructed upper-representative phase transport.
+
+These four sources total 977 lines and 46,410 bytes, with exactly
+81 public names (16 + 32 + 22 + 11). There are no generated structure fields;
+the one private C696 helper is excluded. Independent semantic reviews pass;
+the four source hashes are frozen below. All prototypes strictly compile.
+Production rechecks and staged-gate evidence follow in the receipt.
+
+These results do not transport singular atom kernels, justify strict/closed
+endpoint replacement, or prove the physical indicator recursion. The
+phase-integration split remains O-input-specific; the generic C/O time API
+does not silently supply its phase analogue. No complete (7.13)--(7.16),
+Proposition 7.5 or Theorem 1 is claimed. Preserve external cutting/Fable
+ownership and the unrelated unstaged `docs/PARALLEL_WORK_SPLIT.md` edit.
+Local checkpoint only; no push.
+
+C359 verification receipt: all four production modules passed strict
+trust-zero compilation with warnings as errors and automatic implicits
+disabled. Staged ten-gate verification passed: 10,211 build jobs, 1,555
+production modules, 1,556 trust-scanned Lean files, 3,187 internal edges,
+12,319 public axiom-audited declarations and 14,472 blueprint names.
+The axiom surface uses only `propext`, `Classical.choice` and `Quot.sound`.
+English checks passed for nineteen documents and link checks for 380 files
+with eleven local links. The standard script skipped the absent Examples
+target. Independent staged QA passed all eleven intended paths, exact
+81-name registration, every frozen hash/count and scope calibration.
+
+The 648-line, 57,497-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`dfe2f29b2fe3b9eb1236d7add5d689b3a9d0afe938de6e7b79f59bbae0decda1`.
+After saving this receipt, rerun the same gates on the final staged index
+before committing. Production source hashes remain unchanged.
+
 ## CYCLE 358: smallest-atom structural and closed-time induction bridges (2026-09-14)
 
 Base: verified worker merge `0bff1e4`, including C357. Locked source:
