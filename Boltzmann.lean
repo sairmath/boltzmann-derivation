@@ -1345,13 +1345,17 @@ import Boltzmann.Molecule.Cutting.ToyLayerChainCoverage
 import Boltzmann.Molecule.Cutting.ToyLayerChainExactF
 import Boltzmann.Molecule.Cutting.ToyLayerChainFixedScales
 import Boltzmann.Molecule.Cutting.ToyLayerChainFixture
+import Boltzmann.Molecule.Cutting.ToyLayerChainGoodScales
+import Boltzmann.Molecule.Cutting.ToyLayerChainGoodness
 import Boltzmann.Molecule.Cutting.ToyLayerChainGraph
 import Boltzmann.Molecule.Cutting.ToyLayerChainNumerics
 import Boltzmann.Molecule.Cutting.ToyLayerChainRecollision
 import Boltzmann.Molecule.Cutting.ToyLayerChainRootWitness
 import Boltzmann.Molecule.Cutting.ToyLayerChainRoots
 import Boltzmann.Molecule.Cutting.ToyLayerChainSelectedScales
+import Boltzmann.Molecule.Cutting.ToyLayerChainSize
 import Boltzmann.Molecule.Cutting.ToyLayerChainTimes
+import Boltzmann.Molecule.Cutting.ToyLayerChainTopCycle
 import Boltzmann.Molecule.Cutting.ToyLayerConnections
 import Boltzmann.Molecule.Cutting.ToyLayerCountedComponents
 import Boltzmann.Molecule.Cutting.ToyLayerCrossingLoss
