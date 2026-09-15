@@ -14473,6 +14473,122 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 374: history-coordinate and local-factor handoff (2026-09-15)
+
+Base: verified C373 commit `4fbfaaff6043f6525243555a46ca727ae306adfa`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 (7.3)--(7.6) and
+the conditional construction in Proposition 7.5 (7.10)--(7.16),
+printed pages 64--67. The complete relevant pages were reread and
+printed page 66 was visually rechecked during this resumed run.
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition73RegularExtensionIntegral` proves the exact integral of an
+arbitrary measurable nonnegative bottom weight over any measurable complete-
+state event. The actual regular joint measure gives precisely ordinary
+bottom volume restricted to the literal existential regular-extension set.
+The corresponding restricted-measure bottom pushforward is proved too.
+Both use the actual zero/Dirac fibers, not an assumed unit mass, and allow
+infinite weights and integrals.
+
+`Definition73AtomOutputHistoryCoordinates` constructs an explicit measurable
+equivalence from ALL edge phases and ALL real atom times to ALL bottom phases
+and one ordered output-phase-pair/time record per actual atom. Its forward
+map is the literal bottom restriction and actual output readers. Its inverse
+uses the proved bottom-or-unique-top-slot edge address. Both inverse laws
+hold everywhere, with no contact or support assumption.
+
+`Definition73RawLocalFactorIntegral` rewrites the actual atom-state integral
+as the existing radial-time integral followed by the original incoming-flux
+and vector-factor integral, with the actual shared-edge/time write. The exact
+successor formula integrates these factors against the actual prefix measure;
+incoming phases come from that same intermediate state.
+
+`Definition73AtomOutputHistoryVolume` proves exact ambient volume preservation
+for slot-pair packing and the complete history chart. Finite reindexing,
+sum splitting, pair packing, product reassociation and time interleaving each
+preserve their literal measures, with scalar one. Explicit `Measure.pi`
+expressions are the original function-space volume by `volume_pi`.
+All required sigma-finiteness facts are derived, not assumed.
+
+`Definition73AtomOutputHistoryUpdate` proves that an actual atom's shared-
+edge/time update becomes exactly one `Function.update` on its output-history
+entry; all bottom phases and every other atom's entry are unchanged. The
+inverse chart gives the exact converse square.
+
+`Definition73AtomOutputHistoryKernel` independently constructs a history
+kernel: read the actual raw local-output kernel at the reconstructed state,
+then perform the literal single-entry history write. The proved update square
+identifies this kernel with the chart image of the actual raw-state kernel.
+Every finite list is transported with its original order and multiplicity,
+including empty and repeated lists. S-finiteness is derived from the actual
+local kernel. The desired intertwining identity is proved, not a new premise.
+
+Six modules contain 811 lines / 40,470 bytes and eighteen public
+declarations: two definitions and sixteen theorems, plus three private
+helpers. All six prototypes passed strict default-resource compilation.
+Repairs only exposed exact projections, used the existing inequality API,
+renamed Lean's reserved `prefix` binder, and supplied explicit product
+measures and their derived sigma-finiteness. The bottom-weight proof uses
+the correct bottom-volume instance and direct map-integral composition.
+No resource limits were raised; no theorem premise or conclusion was weakened.
+Promotions change only scratch imports into their exact production imports.
+
+These are exact representation and regular-construction results. All
+original C/O kinds, ordered serial branches, shared edge identities, empty
+bottom ends, all real atom times, all real diameters and all natural
+dimensions are retained. The chart needs the existing line-path certificate
+and presentation family but no schedule. The weighted joint formula uses
+the actual valid schedule. No Markov normalization or positive-mass assertion
+is introduced; zero fibers remain zero.
+
+Ambient volume preservation does NOT replace a singular contact kernel by
+Lebesgue volume. The atom kernels are not independently sampled: each reads
+the actual shared incoming edges. No cancellation against an infinite
+integral, extra flux, surface-area factor or diameter power is inserted.
+The regular extension condition is not the paper's physical indicator.
+Strict versus closed layer endpoints, physical O grazing, ties and other
+exceptional sets remain separate. No Proposition 7.5, Proposition 7.2 or
+Theorem 1 is claimed closed.
+
+The next frontier is the actual dependent history assembly: identify the
+full scheduled bottom-volume construction with the iterated history kernels,
+then reduce each incoming reader to bottom data and strictly earlier output
+phases. Global Delta/product identification, full E_* integration with
+arbitrary fixed-end parameters, physical realization/head deletion and
+physical-indicator recursion remain open. The printed (7.8) input-sign issue
+and other major theorem dependencies are unchanged.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion stays unstaged; both external
+worker worktrees remain untouched. The existing ten-minute heartbeat remains
+active. There is no push, usage reset or external-worker merge in this cycle.
+
+C374 verification receipt: all six production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all seven strict logs are empty. The complete stable-
+index preflight passed all ten gates: 10,287 build jobs; 1,631 modules;
+1,632 trust-scanned Lean files; 3,331 internal edges; 12,692 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+14,845 blueprint declarations; nineteen English documents; 381 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent saved-blob QA passed the exact thirteen-path initial tree,
+all eighteen public registrations, six frozen hashes, three excluded private
+helpers, and all import-only scratch-to-production comparisons. The final
+volume instance and update-proof repairs were audited in those saved sources.
+The unrelated work-split insertion remains the sole unstaged tracked change.
+
+The preflight log has 652 lines / 57,851 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`9d20240a27ce4593253cc4c7c23324650e4cec9324820d0eca3dde5476342722`.
+After this receipt, repeat all gates and independent saved-blob QA on the
+stable final staged index before committing locally. C779's actual joint
+history assembly is compiled and independently audited ignored scratch;
+C780--C783 causal-reader, conditional-event and growing-history work remains
+outside this freeze and verification claim.
+
 ## CYCLE 373: regular construction choice-independence handoff (2026-09-14)
 
 Base: verified C372 commit `d1b807176a3ffa699b2bfee127b0f1b1e814b80b`.
