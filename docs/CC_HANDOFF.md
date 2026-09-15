@@ -7,30 +7,29 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C389 milestone, based on verified C388 `72372b7`, constructs the
-ENTIRE actual C-only associated topological reduction from a complete
-regular state in original D with EXPLICIT injective times. Original-edge
-time cells give exact coverage and uniqueness; all four temporal cases
-give genuine global pieces, and their actual map is bijective onto every
-global maximal piece. The original C-only segment/edge equivalence gives
-the actual segment chart. Every reduction field, including side-germ
-incidence and local clock/layer bounds, is derived.
-The constructed reduction reads back EXACTLY the original complete edge
-phase and real atom-time functions. No representation alignment is supplied.
-Actual C-only reductions themselves have injective atom times by the
-collision-event bijection. The actual reduction-EXISTENCE bottom event
-equals regular extension on any time subset of D WITH its no-tie restriction;
-its measurability and the corresponding residual-Dirac indicator mass are
-proved. Existence is not the prescribed-trajectory physical indicator.
-Next extend actual O-event continuity, C/O admissibility and maximal
-ov-segment pieces; individual O-edges must not be treated as distinct
-maximal pieces. Same-component singular tie-nullity and prescribed governing
-dynamics remain open. Existing singular endpoint/cross-component results
-remain valid. Do not remove no-tie restrictions using ambient nullity.
-Generic external-label alignment, the literal zero-layer band, arbitrary
-fixed-end operator issues and printed-minus/proof-plus input discrepancy
-remain separate. No Proposition 7.5, Proposition 7.2 or Theorem 1 closure.
-Exact freezes and verification evidence are in the C389 section below.
+The C390 milestone, based on verified C389 `76484cb`, proves actual
+regular O-event velocity continuity and physical overlap, general C/O
+position continuity, and all five global admissibility fields. The exact
+jump set contains only original C-atom times. The actual local C/O event
+record has a collision bijection and an overlap embedding with exact time
+and layer readers; overlap surjectivity is not asserted.
+Original maximal ov-segments now have literal union time cells with exact
+linewise coverage and uniqueness, proved order connectedness through the
+existing oriented-segment equivalence, and one actual free-flight phase.
+Closed-horizon time bounds give nonemptiness and closure intersection,
+including zero and terminal outgoing cells. These construct ACTUAL linear
+pieces with derived original particle, whole carrier and virtual phase.
+Generic endpoint-jump maximality lemmas and original C-boundary theorems
+are proved; the general segment maximality/equivalence and side-germ
+incidence remain the immediate next assembly obligations.
+C389's complete C-only associated reduction, coordinate round trip and
+explicit no-tie reduction-EXISTENCE mass identity remain verified.
+Existence is not the prescribed-dynamics physical indicator. General
+grazing O regularity, same-component singular tie-nullity and governing
+dynamics remain open. Preserve the literal source weights and the distinct
+zero-layer, arbitrary-label, fixed-end and printed-sign issues.
+No Proposition 7.5, Proposition 7.2 or Theorem 1 closure is claimed.
+Exact freezes and verification evidence are in the C390 section below.
 Preserve external workers and the unrelated work-split edit. No push.
 
 ## Historical operational frontier: C371 (2026-09-14)
@@ -14500,6 +14499,144 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 390: C/O event and original segment-piece handoff (2026-09-15)
+
+Based on verified C389 `76484cb`.
+
+C877 proves velocity continuity at every particle at a regular original
+O-event of the actual assembly, with injective atom times and strict Parent
+order. The original O equations identify incoming and outgoing ordered
+phase pairs. Actual event/right-limit readers and the proved left continuity
+give genuine continuity, including time zero; bystanders use the original
+line traversal. Other atoms may be C or O and have arbitrary real times.
+
+C878 constructs the actual physical overlap of the original ordered
+bottom-port pair with the canonical normal when epsilon is positive.
+Original contact radius and incoming sign supply the geometry; C877 supplies
+the actual continuous velocities. No collision of any pair can occur at
+that regular O-event. This does not exclude incidental overlaps of other
+pairs, and does not promote grazing physical overlaps to regular states.
+
+C879 proves position continuity of every actual original line path and
+assembled particle for complete regular C/O data. Actual serial incidences
+and port exhaustivity identify the joins; C and O use their respective
+original equations. No all-C, time-injectivity or nonnegative-time premise
+is needed for these continuity theorems.
+
+C880 derives all five global admissibility fields of the actual assembly.
+Its jump-time set is EXACTLY the nonnegative preimage of the original
+COLLISION-atom time range, not all atom times. The existing finite
+molecular carrier gives discreteness; regular O-events cannot jump.
+Positive diameter, complete regularity, strict Parent order and injectivity
+remain explicit. Negative original times are omitted, never clamped.
+
+C881 constructs the complete actual local C/O atom-event correspondence
+after the exact inverse clock shift. Original C-atoms are bijective with
+actual closed-window collision occurrences; original O-atoms embed into
+actual time-and-unordered-pair overlap occurrences. Time and layer readers
+are exact and derived from the original whole domain D. There is no
+surjectivity assertion for overlaps or exclusion of incidental contacts.
+
+C882 proves phase equality across every original O-serial step and then
+through every original maximal ov-segment. C883 defines the literal union
+of its original edge-time cells and proves the unique such segment at every
+nonnegative query of each original line. This partition alone does not
+imply nonemptiness of every cell for arbitrary real event times.
+C884 reads the actual original edge phase throughout its entire edge cell.
+C885 consequently proves the actual single free-flight law on the entire
+original segment union, with any genuine member edge as representative.
+
+C886 transports the represented segment through the existing EXACT
+maximal-oriented-segment equivalence and its finset readback. Induction
+on the actual O-serial edge chain characterizes the union by its first
+top-incidence strict lower bounds and last bottom-incidence weak upper
+bounds. True Parent bonds propagate these inequalities. Order connectedness
+is therefore proved, not supplied as a representation assumption.
+C887 derives nonemptiness and closure meeting the closed horizon for
+every original edge and segment cell when all original times lie there.
+The terminal cell contains the entire strict future of the horizon;
+horizon zero and a terminal event exactly at the horizon remain valid.
+
+C888 isolates genuine global maximality lemmas for Iic, Ioi and Ioc pieces
+from actual endpoint jumps and, at an excluded lower endpoint, actual left
+continuity. C889 independently proves that any existing outer boundary
+atom of an original maximal oriented ov-segment is C: otherwise an actual
+O-serial extension contradicts maximality and line acyclicity. Boundary
+existence, kinds, phases and time inequalities are not postulated.
+These are ingredients, not yet the general segment maximality theorem.
+
+C891 combines C885--C887 into an ACTUAL TrajectoryLinearPiece on each
+original maximal-segment union. All five fields are derived. The exact
+particle, full untruncated carrier and virtual phase of any supplied genuine
+member edge are proved, cancelling free transport at an actual cell point.
+No phase alignment, piece existence, C-only, positive-diameter or injective-
+time premise is needed beyond the constructor's stated regularity, Parent
+order and closed time bounds.
+
+The complete C-only associated reduction, coordinate round trip and
+explicit no-tie reduction-EXISTENCE mass identity remain verified in C389.
+The present milestone extends actual admissibility and the event record
+to regular C/O data and constructs genuine linear segment pieces.
+It does NOT yet construct their general maximality, bijection with all
+maximal pieces, or the complete C/O associated reduction. Those are the
+immediate next dependencies, together with exact side-germ incidence.
+Original regular O-data retain strict incoming sign; arbitrary grazing
+physical overlaps have not been shown regular or negligible.
+Same-component singular tie-nullity remains open. No ambient time-null
+argument removes the explicit no-tie restriction from a Dirac measure.
+Existence of some actual reduction is not the prescribed-dynamics physical
+indicator. Governing rules, external-label alignment for arbitrary
+reductions, the literal zero-layer band, fixed-end operator issues and
+the printed-minus/proof-plus input discrepancy remain separate.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or whole-paper closure is
+claimed.
+
+Fourteen modules contain 1,746 lines / 86,419 bytes: twenty-eight public
+declarations (three definitions and twenty-five theorems), eight private
+theorems and no generated public constructors. All fourteen ignored
+prototypes passed strict Lean at trust zero, warnings as errors,
+autoImplicit false and default resources. C880 needed two explicit
+CollisionAtom range-lambda equality normalizations; no mathematical
+premise or conclusion changed. No resource limit was increased or linter
+disabled. Production imports alone are normalized on promotion.
+Production/umbrella and stable-stage full verification evidence are
+recorded before checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees remain untouched. The existing ten-minute heartbeat
+is retained; no push, worker merge or usage reset is part of this node.
+
+
+C390 preflight and independent saved-blob receipt:
+- Base commit: `76484cbf65e8b3e7b092d86de8666768a41360bf`.
+- Reviewed staged tree: `23f7cd7b7030eb0bfcb937fe00a78863876adc0d`.
+- All fourteen production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and fifteen empty logs.
+- The stable-stage full preflight passed all ten checks: 10,399 build jobs,
+  1,743 modules, 1,744 trust-audited Lean files, 3,564 internal import edges,
+  13,104 public axiom-audit declarations and 15,257 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c390.Mb1GnB/verify-preflight.log`;
+  660 lines / 58,541 bytes; SHA256
+  `603cc08da88b4cc2cb9cc935d12f1357acfdb00f5091b6d8ece05d9650c4f8f8`.
+- Independent immutable saved-blob QA passed the exact twenty-one-path
+  scope, fourteen source hashes, 1,746-line / 86,419-byte census, twenty-eight
+  public names (three definitions and twenty-five theorems), eight private
+  theorems, exact duplicate-free registration and historical preservation.
+- Actual C/O admissibility, event correspondence and original segment
+  linear pieces were checked. General maximality and a full C/O reduction
+  are not claimed by this freeze; grazing overlaps and no-tie restrictions
+  are not silently changed, and existence is not the physical indicator.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
 
 ## CYCLE 389: complete C-only reduction and exact existence-event handoff (2026-09-15)
 

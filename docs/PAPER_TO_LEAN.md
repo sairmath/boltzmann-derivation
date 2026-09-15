@@ -19462,6 +19462,215 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 390: C/O actual trajectory and segment-cell source map (2026-09-15)
+
+Based on verified C389 `76484cb`.
+
+Locked source: arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+C877--C880 map actual admissibility, collisions and overlaps in Definition
+3.7 to the original C/O contact equations (7.4), printed pages 27--28 and
+64--65. C881 additionally maps the exact local clock and event correspondence
+of Definition 3.22 and Remark 3.24, pages 32--33, with original domain (7.5).
+C882--C889 and C891 map original line and maximal ov-segment incidence in
+Definition 3.1, global linear pieces in Definitions 3.7--3.8, and virtual
+phases in Remark 7.4(1), pages 25--28 and 64--65. The complete relevant
+locked source context was reread. The ordered-list representation uses its
+existing explicit equivalence to original maximal edge classes. Incoming
+endpoints remain weak, outgoing endpoints strict, all real atom times are
+retained, and global pieces are not truncated to the closed local horizon.
+
+C877 proves velocity continuity at every particle at a regular original
+O-event of the actual assembly, with injective atom times and strict Parent
+order. The original O equations identify incoming and outgoing ordered
+phase pairs. Actual event/right-limit readers and the proved left continuity
+give genuine continuity, including time zero; bystanders use the original
+line traversal. Other atoms may be C or O and have arbitrary real times.
+
+C878 constructs the actual physical overlap of the original ordered
+bottom-port pair with the canonical normal when epsilon is positive.
+Original contact radius and incoming sign supply the geometry; C877 supplies
+the actual continuous velocities. No collision of any pair can occur at
+that regular O-event. This does not exclude incidental overlaps of other
+pairs, and does not promote grazing physical overlaps to regular states.
+
+C879 proves position continuity of every actual original line path and
+assembled particle for complete regular C/O data. Actual serial incidences
+and port exhaustivity identify the joins; C and O use their respective
+original equations. No all-C, time-injectivity or nonnegative-time premise
+is needed for these continuity theorems.
+
+C880 derives all five global admissibility fields of the actual assembly.
+Its jump-time set is EXACTLY the nonnegative preimage of the original
+COLLISION-atom time range, not all atom times. The existing finite
+molecular carrier gives discreteness; regular O-events cannot jump.
+Positive diameter, complete regularity, strict Parent order and injectivity
+remain explicit. Negative original times are omitted, never clamped.
+
+C881 constructs the complete actual local C/O atom-event correspondence
+after the exact inverse clock shift. Original C-atoms are bijective with
+actual closed-window collision occurrences; original O-atoms embed into
+actual time-and-unordered-pair overlap occurrences. Time and layer readers
+are exact and derived from the original whole domain D. There is no
+surjectivity assertion for overlaps or exclusion of incidental contacts.
+
+C882 proves phase equality across every original O-serial step and then
+through every original maximal ov-segment. C883 defines the literal union
+of its original edge-time cells and proves the unique such segment at every
+nonnegative query of each original line. This partition alone does not
+imply nonemptiness of every cell for arbitrary real event times.
+C884 reads the actual original edge phase throughout its entire edge cell.
+C885 consequently proves the actual single free-flight law on the entire
+original segment union, with any genuine member edge as representative.
+
+C886 transports the represented segment through the existing EXACT
+maximal-oriented-segment equivalence and its finset readback. Induction
+on the actual O-serial edge chain characterizes the union by its first
+top-incidence strict lower bounds and last bottom-incidence weak upper
+bounds. True Parent bonds propagate these inequalities. Order connectedness
+is therefore proved, not supplied as a representation assumption.
+C887 derives nonemptiness and closure meeting the closed horizon for
+every original edge and segment cell when all original times lie there.
+The terminal cell contains the entire strict future of the horizon;
+horizon zero and a terminal event exactly at the horizon remain valid.
+
+C888 isolates genuine global maximality lemmas for Iic, Ioi and Ioc pieces
+from actual endpoint jumps and, at an excluded lower endpoint, actual left
+continuity. C889 independently proves that any existing outer boundary
+atom of an original maximal oriented ov-segment is C: otherwise an actual
+O-serial extension contradicts maximality and line acyclicity. Boundary
+existence, kinds, phases and time inequalities are not postulated.
+These are ingredients, not yet the general segment maximality theorem.
+
+C891 combines C885--C887 into an ACTUAL TrajectoryLinearPiece on each
+original maximal-segment union. All five fields are derived. The exact
+particle, full untruncated carrier and virtual phase of any supplied genuine
+member edge are proved, cancelling free transport at an actual cell point.
+No phase alignment, piece existence, C-only, positive-diameter or injective-
+time premise is needed beyond the constructor's stated regularity, Parent
+order and closed time bounds.
+
+The complete C-only associated reduction, coordinate round trip and
+explicit no-tie reduction-EXISTENCE mass identity remain verified in C389.
+The present milestone extends actual admissibility and the event record
+to regular C/O data and constructs genuine linear segment pieces.
+It does NOT yet construct their general maximality, bijection with all
+maximal pieces, or the complete C/O associated reduction. Those are the
+immediate next dependencies, together with exact side-germ incidence.
+Original regular O-data retain strict incoming sign; arbitrary grazing
+physical overlaps have not been shown regular or negligible.
+Same-component singular tie-nullity remains open. No ambient time-null
+argument removes the explicit no-tie restriction from a Dirac measure.
+Existence of some actual reduction is not the prescribed-dynamics physical
+indicator. Governing rules, external-label alignment for arbitrary
+reductions, the literal zero-layer band, fixed-end operator issues and
+the printed-minus/proof-plus input discrepancy remain separate.
+No Proposition 7.5, Proposition 7.2, Theorem 1 or whole-paper closure is
+claimed.
+
+- `Boltzmann/Molecule/Definition73AssembledOverlapContinuity.lean`: 89 lines / 4,518 bytes;
+  SHA256 `ab57e7891c02968a5d39f105cfa9aa6cbb2e8d57f89fe3dbde85f4a5953aef6d`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.velocityContinuousAt_definition73AssembledTrajectory_of_regularO_of_injectiveTimes`.
+- `Boltzmann/Molecule/Definition73AssembledOverlap.lean`: 124 lines / 6,519 bytes;
+  SHA256 `71364890deb98f70de5dcc74211958cee9bd40377b2bbbc6d4036c182f6dd660`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.overlapAtPair_definition73AssembledTrajectory_of_injectiveTimes`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.not_collisionAt_definition73AssembledTrajectory_of_regularO_of_injectiveTimes`.
+- `Boltzmann/Molecule/Definition73AssembledGeneralPositionContinuity.lean`: 200 lines / 9,804 bytes;
+  SHA256 `40549f50f3e5274fe6b3ad1dc0d04c849883316ca853049fdff6b73d820d3545`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.continuous_position_definition73PhasePath_of_allRegular`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.continuous_position_definition73AssembledTrajectory_of_allRegular`.
+- `Boltzmann/Molecule/Definition73AssembledGeneralAdmissibility.lean`: 136 lines / 6,761 bytes;
+  SHA256 `214ff6e86d345f117f668ab6e626650c79242946774ef767df22b83779622b97`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.velocityDiscontinuityTimes_definition73AssembledTrajectory_eq_collisionAtomTimes`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.admissibleTrajectory_definition73AssembledTrajectory_of_allRegular`.
+- `Boltzmann/Molecule/Definition73AssembledGeneralAssociatedEvents.lean`: 179 lines / 9,220 bytes;
+  SHA256 `a63e8a1d345b34071ec6f852d601158f537f911f0b1bdebb72acec23d9a332a0`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledGeneralAssociatedAtomEvents`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledGeneralAssociatedAtomEvents_eventTime`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledGeneralAssociatedAtomEvents_layer_time`.
+- `Boltzmann/Molecule/Definition73RegularOvSegmentPhases.lean`: 102 lines / 4,871 bytes;
+  SHA256 `396831fea123e1413c49412f60ca0de046a450d133395aa512d8cfe5628823ec`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73EdgePhase_eq_of_regular_oSerialNext`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73EdgePhase_eq_of_regular_sameMaximalOvSegment`.
+- `Boltzmann/Molecule/Definition73OvSegmentTimeCells.lean`: 75 lines / 3,242 bytes;
+  SHA256 `e88e3c22994d8849129e508ad12971db03fddf057ffad71057cb1bcd398e401a`.
+  - `Boltzmann.Molecule.definition73OvSegmentTimeCell`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.existsUnique_segment_mem_definition73OvSegmentTimeCell`.
+- `Boltzmann/Molecule/Definition73AssembledEdgeCellReader.lean`: 136 lines / 6,525 bytes;
+  SHA256 `200ddd1fc8181a8bbfad7cbc6dab4901c6bb275ca41a7e4fc78ec7fe7d574d92`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_of_mem_edgeTimeCell`.
+- `Boltzmann/Molecule/Definition73AssembledOvSegmentFreeFlight.lean`: 85 lines / 4,404 bytes;
+  SHA256 `2423453a4b93e2f5ad8cbc08a53a1d5ebe6aaedb59c8dc32c80d082b6536d48a`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_of_mem_ovSegmentTimeCell`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.particleFreeFlightOn_definition73OvSegmentTimeCell`.
+- `Boltzmann/Molecule/Definition73OvSegmentTimeCellConnected.lean`: 178 lines / 9,742 bytes;
+  SHA256 `da9435035d5def8ad2f7c88cdda770f72dac5a86c444bb611b98dce0f34e209e`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.mem_definition73OvSegmentTimeCell_iff_outerIncidences`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.ordConnected_definition73OvSegmentTimeCell`.
+- `Boltzmann/Molecule/Definition73TimeCellHorizon.lean`: 107 lines / 5,042 bytes;
+  SHA256 `cb0908ae86056c1b72e4ec9b97dde1156224afc4256994aa48f666d193a21a0c`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.nonempty_and_closureMeetsHorizon_definition73EdgeTimeCell`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.nonempty_and_closureMeetsHorizon_definition73OvSegmentTimeCell`.
+- `Boltzmann/Molecule/TrajectoryPieceIntervalMaximality.lean`: 170 lines / 7,363 bytes;
+  SHA256 `ea4f65c87a5a81ce4934e1adee8679795db68e10fb860580351edb7f2a8ef022`.
+  - `Boltzmann.Molecule.TrajectoryLinearPiece.isMaximal_of_times_eq_Iic`.
+  - `Boltzmann.Molecule.TrajectoryLinearPiece.isMaximal_of_times_eq_Ioi`.
+  - `Boltzmann.Molecule.TrajectoryLinearPiece.isMaximal_of_times_eq_Ioc`.
+- `Boltzmann/Molecule/MaximalOvSegmentCollisionBoundaries.lean`: 71 lines / 3,498 bytes;
+  SHA256 `27d5920a0a66baa9d399391f6b67907af9917b94f431d1c73f953294a1a3e725`.
+  - `Boltzmann.Molecule.RawIncidence.OvSegment.IsMaximal.atomKind_eq_C_of_top_incidence_firstEdge`.
+  - `Boltzmann.Molecule.RawIncidence.OvSegment.IsMaximal.atomKind_eq_C_of_bottom_incidence_lastEdge`.
+- `Boltzmann/Molecule/Definition73AssembledOvSegmentLinearPiece.lean`: 94 lines / 4,910 bytes;
+  SHA256 `f258bf56c634adf8a867eb9d146be6c2f4e0141d5a5ae67d6ba765d1256219c5`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledOvSegmentLinearPiece`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledOvSegmentLinearPiece_spec`.
+
+Fourteen modules contain 1,746 lines / 86,419 bytes: twenty-eight public
+declarations (three definitions and twenty-five theorems), eight private
+theorems and no generated public constructors. All fourteen ignored
+prototypes passed strict Lean at trust zero, warnings as errors,
+autoImplicit false and default resources. C880 needed two explicit
+CollisionAtom range-lambda equality normalizations; no mathematical
+premise or conclusion changed. No resource limit was increased or linter
+disabled. Production imports alone are normalized on promotion.
+Production/umbrella and stable-stage full verification evidence are
+recorded before checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees remain untouched. The existing ten-minute heartbeat
+is retained; no push, worker merge or usage reset is part of this node.
+
+
+C390 preflight and independent saved-blob receipt:
+- Base commit: `76484cbf65e8b3e7b092d86de8666768a41360bf`.
+- Reviewed staged tree: `23f7cd7b7030eb0bfcb937fe00a78863876adc0d`.
+- All fourteen production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and fifteen empty logs.
+- The stable-stage full preflight passed all ten checks: 10,399 build jobs,
+  1,743 modules, 1,744 trust-audited Lean files, 3,564 internal import edges,
+  13,104 public axiom-audit declarations and 15,257 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c390.Mb1GnB/verify-preflight.log`;
+  660 lines / 58,541 bytes; SHA256
+  `603cc08da88b4cc2cb9cc935d12f1357acfdb00f5091b6d8ece05d9650c4f8f8`.
+- Independent immutable saved-blob QA passed the exact twenty-one-path
+  scope, fourteen source hashes, 1,746-line / 86,419-byte census, twenty-eight
+  public names (three definitions and twenty-five theorems), eight private
+  theorems, exact duplicate-free registration and historical preservation.
+- Actual C/O admissibility, event correspondence and original segment
+  linear pieces were checked. General maximality and a full C/O reduction
+  are not claimed by this freeze; grazing overlaps and no-tie restrictions
+  are not silently changed, and existence is not the physical indicator.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
 ## CYCLE 389: actual reduction and no-tie existence source map (2026-09-15)
 
 Based on verified C388 `72372b7`.
