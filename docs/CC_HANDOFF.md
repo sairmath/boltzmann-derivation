@@ -7,20 +7,20 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-C408, based on verified C407 `364a0c4`, proves the actual canonical
-componentBlock_eq for every part. Original discarded-root equivalence and
-label reader are already constructed using the proved structural closure.
-Every retained/single line fiber is now identified exactly; canonical
-retained line names preserve source identity, labels and original marking.
+C409, based on verified C408 `f7e6ff2`, constructs the complete actual
+finite-assembly permutation-robust decoder and reconstruction certificate.
+Every allocated part is recovered by the canonical restriction to its
+literal line-owner image, through the actual nonempty nodup recursion.
+All five carriers, layers, unordered initial-link endpoints and physical
+labels are transported. The retained marked and normalized-single
+isomorphisms are now supplied, not hypotheses. The existing structural
+closure, discarded-root equivalence, label reader and allocation-block
+recovery complete the original decoder interface.
 
-Genuine nested canonical restriction flattening now transports all five
-carriers, primitive incidence, exact layers/root sentinel and unordered
-initial-link endpoints, and preserves every physical label. Actual binary
-summand physical recovery is also available without added F premises.
-These generic bridges are not yet actual finite-fold recovery.
-Next build the no-loss whole-restriction base and recursive subselection
-transport, then fill retained marked and normalized-single isomorphisms.
-Use the permutation-robust decoder, not arbitrary display-order equality.
+Next establish the exact outer quotient correspondence using this actual
+reconstruction: representative independence, the correct order-independent
+carrier and injectivity still need separate proofs. Display orders are
+compared by permutation, not arbitrary literal equality.
 
 Proposition 5.16 remains open: pointwise Penrose product (5.59), outer
 quotient correspondence, quantitative (5.46) count and physical operator/L1
@@ -14502,6 +14502,150 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 409: constructed actual permutation-robust component reconstruction (2026-09-15)
+
+Based on verified C408 `f7e6ff2`, this milestone CONSTRUCTS every field
+of the actual finite assembly's permutation-robust component decoder.
+Neither structural membership nor a recovery certificate is added as a
+hypothesis. This closes this particular inverse-component construction,
+not the outer quotient correspondence or Proposition 5.16.
+
+- C1035 proves complete-component line-owner surjectivity and genuine
+  physical recovery by restriction to ALL components. The base realization
+  includes every atom, edge, port, line and initial link, both link ends,
+  original layers and all physical labels, including empty molecules.
+- C1036 transports an arbitrary selected subset of either summand through
+  the literal disjoint union. Actual component-map identities are proved
+  using canonical naming, then whole-summand physical recovery, naturality
+  and nested restriction flattening supply the complete isomorphisms.
+- C1037 follows the actual nonempty nodup list constructor. Its selected
+  components are literally the owner image of ALL original lines in the
+  chosen allocated part. Singleton, head and tail selectors are proved;
+  the recursive isomorphism preserves every carrier and physical label.
+  The final decoded-line identity is read from this constructed full
+  isomorphism, not used as a surrogate for molecule recovery.
+- C1038 identifies the actual residual selection and recovers the original
+  retained marked object. Allocation changes only nonroot labels; the
+  original root labels and previous-label marking are transported linewise.
+- C1039 proves the single-component selector is exactly the root's owner
+  singleton, with a genuine source-root preimage. Physical recovery before
+  normalization yields the full data isomorphism afterwards. Each normalized
+  root has label 1, as required by the original root-label isomorphism;
+  no preservation of allocated nonroot labels after normalization is claimed.
+- C1040 fills the EXISTING five-field permutation-robust decoder with the
+  actual retained and single isomorphisms, discarded-root equivalence,
+  literal label reader and exact allocation-block recovery. The actual
+  structural certificate is already proved. The existing full reconstruction
+  constructor now takes only the original independent-RHS realization.
+
+Arbitrary displayed order, repeated empty allocation blocks, empty retained
+objects and atom-free lines remain included. Only permutation recovery of
+display lists is asserted, never unjustified literal order equality.
+Next use this actual reconstruction in the outer quotient correspondence;
+representative independence, injectivity and the precise paper-level
+carrier still require separate proofs. Existing generic class/block readers
+are now consumable with a constructed certificate.
+
+Proposition 5.16 remains open: pointwise Penrose product (5.59), outer
+quotient equivalence, quantitative logarithmic enumeration for (5.46), and
+physical operator/L1 realization are separate. C405 forward final-null
+avoidance is not a null-image theorem for bad initial data and does not
+identify the prescribed-history convention. The literal Footnote-6 issue
+strictly before the first endpoint, input signs and arbitrary fixed-end
+parameters remain. All-dimensional classical solutions from pointwise
+Gaussian caps are already proved; original Bol-seminorm conversion and
+Step-3 remainder upgrade still require lattice-ball coverage (d <= 4).
+No changed seminorm, uncontrolled B0 dependence, inhabited paper
+counterexample, Proposition 7.5, Proposition 7.2 or Theorem 1 closure.
+
+Locked source: arXiv:2408.07818v3, Definition 5.14, Remark 5.15 and complete
+Proposition 5.16, printed pp. 49--54, especially the component decomposition
+and inverse assembly (5.58)--(5.64). Definitions 3.11/3.13 and Remark 3.14,
+p. 29, supply structural context; all-component recovery and recursive
+canonical naming are implementation equivalence bridges, not additional
+printed propositions. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All six final scratch modules passed strict trust-zero Lean, warnings
+as errors, autoImplicit false and default resources. C1035 selects the
+ordinary classical finite instance; C1036 uses explicit naming cancellation;
+C1037 composes the actual membership iff; C1038 opens the existing marked
+namespace and parenthesizes the same isomorphism composition; C1039 gives
+the literal universal-membership proof. These are elaboration-only repairs,
+not statement changes. Production normalizes eight scratch imports,
+adding 64 bytes. No resource increase, linter suppression or trust device.
+
+This staging snapshot observes Section 11 at
+`9626834ab2a8d2f92b19db28eac04a18a87247a0`, clean; Claude remains
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with its same four existing
+statuses. Neither worker is altered or merged; later progress is outside
+this checkpoint. The unrelated 41-line work-split edit stays unstaged and
+byte-identical. Root owns compilation, registries and Git. No push or reset.
+
+Production freeze: 956 lines / 51,059 bytes; seventeen public declarations
+(twelve definitions and five theorems), four private theorems and two
+private definitions.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/Molecule/CanonicalComponentRestrictionAllRecovery.lean` | 120 | 4991 | `bf334c4127b4043fce6432a63f967a479a43664457f22415ec41467526c85112` |
+| `Boltzmann/Molecule/DisjointUnionRestrictedPhysicalRecovery.lean` | 263 | 14473 | `690b2d67bcbad84b0a1c0be3c759e0299b5d3b827021102f3246328b802bc2aa` |
+| `Boltzmann/HardSphere/Definition514FiniteAssemblyComponentPhysicalRecovery.lean` | 281 | 16508 | `3b5c9f0ffdf3d962b1e208541fcb1f1d6fc0de26599d68d23bc86b91cafba749` |
+| `Boltzmann/HardSphere/Definition514AssembledRetainedMarkedRecovery.lean` | 105 | 5175 | `2ee7cbecca6374894dfa948d4820919afaa39c381ec6cd094658bc44291379dd` |
+| `Boltzmann/HardSphere/Definition514AssembledNormalizedSingleRecovery.lean` | 127 | 6810 | `71451be5bb83a30b4c20c0eea270ef242ea145ec899f95f0c9c6c21853adf27c` |
+| `Boltzmann/HardSphere/Definition514ActualPermutationRobustReconstruction.lean` | 60 | 3102 | `363b94cf17170204f9b69ef32248252462e135c4adcff0bf51d9485ce26303d7` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.Molecule.RawIncidence.moleculeComponentOfLine_surjective`
+- `Boltzmann.Molecule.LabeledMolecule.canonicalComponentRestrictionAllPhysicalIso`
+- `Boltzmann.Molecule.LabeledMolecule.canonicalComponentRestrictionAllPhysicalIso_line_source`
+- `Boltzmann.Molecule.LabeledMolecule.disjointUnionLeftRestrictedPhysicalIso`
+- `Boltzmann.Molecule.LabeledMolecule.disjointUnionRightRestrictedPhysicalIso`
+- `Boltzmann.Molecule.LabeledMolecule.disjointUnionLeftRestrictedPhysicalIso_line_source`
+- `Boltzmann.Molecule.LabeledMolecule.disjointUnionRightRestrictedPhysicalIso_line_source`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssemblyComponentSet`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssemblyComponentPhysicalIso`
+- `Boltzmann.HardSphere.definition514Equation561AssembledComponentPhysicalIso`
+- `Boltzmann.HardSphere.definition514Equation561AssembledComponentPhysicalIso_line_source`
+- `Boltzmann.HardSphere.definition514Equation561AssembledRetainedPhysicalIso`
+- `Boltzmann.HardSphere.definition514Equation561AssembledRetainedMarkedIso`
+- `Boltzmann.HardSphere.definition514Equation561AssembledSingleComponentPhysicalIso`
+- `Boltzmann.HardSphere.definition514Equation561AssembledNormalizedSingleComponentIso`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssembly_permutationRobustDecoderClosure`
+- `Boltzmann.HardSphere.definition514Equation561ActualPermutationRobustReconstruction`
+
+C409 preflight and independent saved-blob receipt:
+
+- Base commit: `f7e6ff2e6ad0bf72c70a40b541b8deaa0bbb9341`.
+- Reviewed staged tree: `fa5388fc09ccf8759cad2e7289edbbacf2a7c641`.
+- All six production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and seven empty logs.
+- The stable-stage preflight passed all ten checks: 10,549 build jobs,
+  1,893 modules, 1,894 trust-audited Lean files, 3,926 internal import edges,
+  13,488 public axiom-audit declarations and 15,641 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c409.N2PGkW/verify-preflight.log`;
+  652 lines / 57,906 bytes; SHA256
+  `97d762d73b306cd934c7535df99acfffb84caa830375b5cf566426965614818d`.
+- Independent immutable saved-blob QA passed the exact thirteen-path scope,
+  six source hashes, 956-line / 51,059-byte census and seventeen public
+  declarations (twelve definitions and five theorems). Four private theorems
+  and two private definitions are excluded from both public registries.
+  All eight import-only substitutions recover the audited scratch sources,
+  adding 64 bytes. Historical documents recover except the current frontier.
+- Actual complete finite-fold physical recovery supplies both retained
+  marked and normalized-single isomorphisms. The original permutation-robust
+  decoder and reconstruction now have constructed fields on the actual
+  assembly; no structural or decoder hypothesis remains. Outer quotient
+  bijection, physical factorization and numbered-result closure are not claimed.
+- The unrelated 41-line work-split edit is unstaged and byte-identical.
+  Both external workers are untouched. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-delta QA precede local commit.
 
 ## CYCLE 408: actual allocation recovery and five-carrier flattening (2026-09-15)
 
