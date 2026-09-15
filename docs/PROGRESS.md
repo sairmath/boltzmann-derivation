@@ -37122,6 +37122,144 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 377: actual local Jacobian and differentiable history coordinates (2026-09-15)
+
+Base: verified C376 commit `f13f313c1f4b9be4a713683e2452f79d741bc62e`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 (7.3)--(7.6)
+and Proposition 7.5's local coordinate integrations, printed pages 64--67.
+The complete relevant context was reread in the resumed run and independently
+audited, including the exact printed C position shear and negative-part flux.
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition73PrintedPhaseShear` constructs the literal real continuous
+linear C position shear, its ordered phase-pair product, and the O identity.
+A proved product-basis block calculation gives determinant one, including
+zero-dimensional carriers. The actual printed vector residual equals that
+linear block plus its own value at zero output: original incoming phases,
+diameter, normal and opposite velocity signs remain in the exact translation.
+
+`Definition73PrintedLocalDifferentiability` proves joint differentiability
+of the literal vector residual in incoming phases, output phases and time.
+On the actual strict incoming branch it derives nonzero separation and
+the full-output radius derivative, the genuine scalar radial derivative
+times the time projection. No derivative, contact equation, positive diameter
+or positive dimension is supplied as a premise.
+
+`Definition73HistoryLinearCoordinates` upgrades the EXACT existing
+all-edge/time measurable chart to a continuous real-linear equivalence.
+Its underlying equivalence is literally unchanged; the inverse still selects
+the actual bottom or atom-output slot at every shared edge. Each actual
+incoming pair is an explicit continuous linear reader composed with that
+inverse chart. Its derivative is proved to be that very reader, everywhere.
+
+`Definition73PrintedLocalJacobian` proves the SIGNED determinant of the
+actual phase-pair-before-time residual/radius map equals the genuine negative
+separation derivative on the strict branch. The phase partial is derived
+from the exact affine identity; the time-to-vector partial stays unevaluated
+as the actual derivative. The lower-left block is zero. The absolute
+determinant equals the existing radial flux, in both real and ENNReal forms,
+with no reciprocal or lost phase factor.
+
+`Definition73PrintedHistoryDifferentiability` proves continuity of the
+actual full shared-history residual map, openness of its all-atom strict
+stratum and differentiability there. The chain rule uses JOINTLY varying
+incoming phases from the actual inverse-chart reader; they are not frozen.
+The strict sign derives the nonzero separation required by the norm.
+Finite-coordinate instances are derived locally, never added as hypotheses.
+
+`Definition73PrintedLocalChangeVariables` transports genuine outgoing-
+phase/time volume weighted by that actual radial flux to genuine volume
+on the local residual image. It applies on ANY measurable subset of the
+strict incoming stratum, not merely a product event or a contact fiber.
+The companion nonnegative integral formula even retains arbitrary tests,
+as permitted by the exact pinned Jacobian theorem.
+
+`Definition73FixedBottomPrintedCoordinates` is the literal section of the
+global map at GIVEN bottom phases, followed by its atom-residual projection.
+Its stratum is the exact section preimage. Measurability, strict injectivity,
+measurable embedding and the exact existing regular-contact fiber equivalence
+are derived. No bottom value is chosen, integrated or replaced by a seed.
+
+`Definition73PrintedHistoryCoordinateSlices` proves that replacing a
+later-or-current full output leaves the actual current incoming pair unchanged.
+The required prefix equality is derived from strict earlier indices in the
+real schedule. The current-coordinate slice is then the exact fixed-incoming
+local map, while a strictly later slice is constant. These are identities
+for ALL replacement phase pairs and times, with no replacement-strictness
+assumption.
+
+Eight modules contain 1,088 lines / 55,998 bytes and thirty-four public
+declarations: six definitions and twenty-eight theorems. Four helper
+theorems and one derived volume-Haar instance remain private. All eight
+prototypes passed strict default-resource compilation and independent
+semantic/API review. The linear-history promotion is byte-identical;
+the other seven normalize imports only.
+
+Engineering repairs remove an unused simplifier argument, provide the actual
+real inner-product differentiability rule to automation, repair one field-
+notation line break, infer a composition before uniqueness and specify its
+real scalar field, expose product equality and the exact schedule reader
+rewrite, and derive Haar/s-finiteness on the unchanged nested product volumes.
+The pair-Haar proof uses Mathlib's explicit product constructor to avoid its
+documented nested-volume inference obstruction. No statement is weakened,
+measure changed, resource limit raised or linter disabled.
+
+All natural dimensions, real diameters and times, actual original C/O kinds,
+ordered ports, shared edges, bottom ends and atom identities are retained,
+including empty carriers. Paths, presentations and legitimate schedules
+appear only where needed. No arbitrary derivative, block equality, input
+agreement, Markov property or regularity certificate is assumed.
+
+The proved Jacobian and change-of-variables statements are LOCAL, with
+incoming phases fixed as parameters. Their ambient measure is outgoing-
+phase-pair/time volume, not the singular actual regular joint law and not
+incoming-position volume under a singular preceding prefix. Radial flux is
+not identified with the epsilon-normal printed flux away from contact.
+
+Global differentiability and exact coordinate slices are now available,
+but the actual global determinant product and simultaneous residual-Dirac
+pullback comparison remain separate. The generic linear-algebra block
+hypotheses must still be discharged by actual derivative identities; no
+conditional package is recorded as a proof of the global Jacobian.
+
+Physical prescribed dynamics and its converse, grazing/endpoint/tie nullity,
+head deletion, arbitrary fixed-end E_* disintegration, the external epsilon
+prefactor and printed (7.8) input-sign boundary remain open interfaces.
+No Proposition 7.5, Proposition 7.2 or Theorem 1 is claimed closed.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion and external worker worktrees
+are untouched. The existing ten-minute heartbeat remains active.
+No push, usage reset or external-worker merge is part of this checkpoint.
+
+
+C377 verification receipt: all eight production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all nine strict logs are empty. The stable-index
+preflight passed all ten gates: 10,306 build jobs; 1,650 modules;
+1,651 trust-scanned Lean files; 3,362 internal edges; 12,793 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+14,946 blueprint declarations; nineteen English documents; 381 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent immutable saved-blob QA passed the exact fifteen paths, all
+thirty-four new names exactly once in both complete duplicate-free registries,
+eight frozen hashes, five excluded private declarations, and every byte-exact
+or import-only prototype comparison. All final proof and instance repairs
+preserve actual functions, carriers and measures. The unrelated work-split
+insertion remains the sole unstaged tracked change.
+
+The preflight log has 654 lines / 58,028 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`7fa58d7406abb44f85a8986a1469fb74fe5818b1870c2b8dbd772716f80893ef`.
+After this receipt, rerun all gates and independent saved-blob QA on the
+stable final staged index before committing locally. C798 actual derivative
+blocks passed strict compilation in ignored scratch; C799--C801 block
+determinant, global Jacobian and global change-of-variables work remains
+outside this checkpoint's freeze and verification claim.
+
 ## CYCLE 376: actual printed residual coordinates and growing integrals (2026-09-15)
 
 Base: verified C375 commit `51fd600d7a98a55c8d333ae2146e05b1811b449e`.
