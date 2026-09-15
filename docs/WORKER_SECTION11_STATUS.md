@@ -34,25 +34,27 @@ Broad reviews of unrelated upstream constructors have stopped. Independent
 work instead examined the exact input-splitting quantifiers, whether good
 pieces inspect isolated atoms, and collision feasibility of the chain.
 
-The current direct continuation constructs the actual native two-layer
-path candidate, its original exact F membership, all-C/full structure,
-pointwise layer forests, and original crossing counts. The inventory now
-has 223 production modules and 1,670 explicit public names. Every production
+The actual native two-layer path candidate now has a derived original
+NoTwoOvSegments proof, in addition to exact F membership, full C-incidence,
+pointwise layer forests, and the original crossing counts. The inventory
+has 235 production modules and 1,701 explicit public names. Every production
 source has a successful strict compilation record.
 
-On that same finite candidate the original bottom v-star count is `2*m+4`,
-while the original paired cross-bond count is at most `2*m+2`. The two lost
-lines are the actual upper empty continuations. This is a proved finite
-incidence deficit, not a physical-support realization or a refutation of
-the complete physical statement. Original maximal layer selection and
-NoTwoOvSegments on this particular candidate still require proofs. The
-original no-loss Proposition 11.24 and generic Proposition 10.4 remain open.
+The actual successive maximum choices and original logarithmic size bounds
+now hold on one unchanged candidate and one epsilon, chosen in the displayed
+order. The original selected v-star count is `2*m+4`, while the original
+paired cross-bond count is at most `2*m+2`. The two lost lines are the actual
+upper empty continuations. The result retains the displayed C and C-prime
+threshold hypotheses; it does not assert the separate informal hierarchy
+for every later C-prime or cap height.
 
-Next direct work proves actual bond uniqueness using the original source
-end atoms, specializes the original selections and parameter bounds, and
-continues the concrete physical-reader route. The independently reviewed
-polygon trajectory remains an ordinary mathematical construction pending
-its Lean carrier and dynamics bridge.
+This is a proved finite incidence deficit, not a physical-support realization
+or a refutation of the complete physical statement. The remaining direct
+construction concerns the original closed-prefix root/cycle alternative and
+the coherent physical reader and its support. Local affine crossing and
+rank-offset non-overlap are now Lean-proved; the complete polygon trajectory
+and its attachment to this native candidate remain to be formalized.
+Original no-loss Proposition 11.24 and generic Proposition 10.4 remain open.
 
 ## Source coverage
 
@@ -964,31 +966,78 @@ NoTwoOvSegments, original selected-scale size conditions, and physical
 reader/Q-support realization are the next obligations. Generic Proposition
 10.4 and complete physical Proposition 11.24 are not claimed closed.
 
+### Actual NoTwo, original selected scales, and local physical geometry: compiled
+
+Twelve further modules establish the following statements on the original
+carriers. They introduce no new graph, segment, layer, collision, or
+non-overlap predicate.
+
+- `ToyForestEndpoints` derives actual unordered edge endpoint injectivity
+  from the existing ranked forest certificate. Its swapped-endpoint case
+  contradicts the two strict rank inequalities.
+- `ToyLayerEndpoints` compares same-layer bonds in their actual induced
+  forests. Distinct-layer bonds use actual ordered ParentVia uniqueness;
+  original non-strict layer monotonicity excludes a swapped pair.
+- `ToyNoTwoEndpoints` derives the existing NoTwoOvSegments predicate for
+  C-incidence from actual endpoint injectivity. Original segment membership,
+  opposite port sides and ParentVia identify the two original bonds.
+- `ToyPathLocalEnds` identifies matched source lines using their actual
+  lower top and upper bottom end atoms. Upper empty summands are excluded
+  by their actual empty atom carriers. The core end-pair theorem retains
+  `1 <= m`, and original labels identify the same core rank on both sides.
+- `ToyPathCompressionEndpoints` decodes the native selected compression
+  ports, original lower/upper lines and labels, and candidate child/parent
+  tagged atoms. The two actual indices are forced to be 1 and 2.
+- `ToyPathCandidateCrossBondUnique` separates original surviving-source
+  bonds from compression slots. Different endpoint layers exclude the former;
+  the matched end-pair result and native slot uniqueness identify the latter.
+- `ToyPathCandidateNoTwo` composes these pointwise results with the candidate
+  layer forests and C/path structure. No NoTwo or endpoint certificate is
+  assumed for this candidate. Generic Proposition 10.4 remains open.
+- `ToyPathCandidateSelection` computes original rho as `2*m+7` and both
+  actual threshold sets. Under `2 <= C`, `3*C^2 < 2*m+7`, and `1 <= C-prime`,
+  the original previous/lower choices are 1 and the upper choice is 2.
+- `ToyPathCandidateFixedScales` uses the original cap recurrences and
+  integer-log parameter constructor. For a previously fixed m and later
+  fixed dimension, cap height, time width, Gamma, and Cstar, one arbitrarily
+  small epsilon supplies both Lambda caps, the stronger original outer
+  label bound `2*m+4 <= A 2`, exact F, and both original size bounds.
+- `ToyPathCandidateScales` first chooses `m >= 2` from C and then quantifies
+  the later scales. One unchanged parameter/candidate witness has the proved
+  NoTwo, original selections, zero exceptional components and actual
+  `paired.card + 2 <= v-star`, with strict failure of the exact no-loss bound.
+  The separate comparison `K*(C-prime)^ell <= C` is not asserted for every
+  later C-prime; the displayed family may be specialized to compatible
+  constants. No physical support is inferred.
+- `ToyCollisionRodSwap` proves the original C serial update and strict
+  incoming regular-contact kernel at an actual affine ghost crossing.
+  The normal is minus the unit direction, the coefficient is `w-v`, and
+  outgoing virtual positions retain each physical rank's diameter offset.
+  It concerns the existing local time/phase Dirac fiber, not global Delta.
+- `ToyRodNonoverlap` proves the original configuration Nonoverlap predicate
+  for monotone scalar positions with rank offsets. At positive diameter,
+  contact holds exactly for adjacent ranks with equal scalar positions.
+  It does not assume or supply a global collision word or a molecule reader.
+
 ## Verification and commit records
 
-All 223 production sources have successful strict trust-zero,
-warnings-as-errors, autoImplicit-false records. Checkpoint 027 consolidates
-208 unchanged source/log records and fifteen new strict executions.
+All 235 production sources have successful strict trust-zero,
+warnings-as-errors, autoImplicit-false records. Checkpoint 028 consolidates
+223 unchanged source/log records and twelve new strict executions. Source
+and object writers are frozen for complete verification.
 
-All ten stages of `bash scripts/verify.sh` passed at
-`d0520e9c86a9ffc839da49e31dc93440ed959f00`. The build completed 10,425 jobs;
-the import audit covered 1,769 modules, the trust audit 1,770 Lean files,
-the layer audit 3,605 internal edges, the axiom audit 13,722 declarations,
-and the blueprint audit 15,875 declarations. Documentation checks passed
-for 20 files and 234 local links. Full verification log SHA256:
+The preceding complete ten-stage verification passed at
+`d0520e9c86a9ffc839da49e31dc93440ed959f00`; its log SHA256 is
 `cafd1d0efd59eae4d05f05d420693c22a57c346b59fe472aef635c5a6280d28f`.
+The new integration is ready for `bash scripts/verify.sh`; its exact result
+and log hash will be recorded in a subsequent status-only commit.
 Strict source/log manifest SHA256:
-`be0c73b03261712b19dbe4e1e6303daa51a93a7b2ba8dc418344347d2a1d048c`.
-The subsequent checkpoint commit changes only this status document.
+`afd31974d64ea979f5351e13264f421e6228430ef1fc173dc04b260f4671d618`.
 
 The original no-loss Proposition 11.24 and generic Proposition 10.4 remain
-open; the requested fifteen-minute heartbeat remains active, and all work
-continues locally without a push or merge.
-
-Current artifacts are in
-`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-027`.
-They retain original strict records, all source and public-name inventories,
-independent reviews, commit sequence, and the complete verification output.
+open; the requested fifteen-minute heartbeat remains active. Work continues
+locally without a push or merge. Current artifacts are in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-028`.
 Earlier checkpoints remain immutable; ordinary mathematical reports are
 not counted as production Lean declarations.
 
@@ -1088,10 +1137,15 @@ The artifact `commits.txt` also includes subsequent integration/status commits.
 | `1262a22` | Prove the exact paired-bond deficit on the same native candidate |
 | `4b4c078` | Identify original path end atoms and prove their line uniqueness |
 | `d0520e9` | Register the actual path candidate and its exact finite counting boundary |
+| `6aec5f5` | Record verified native path candidate and exact original counting deficit |
+| `646778b` | Derive original NoTwo from actual layered bond endpoint uniqueness |
+| `0438320` | Prove NoTwoOvSegments on the actual native two-layer path candidate |
+| `d4f2643` | Keep actual path selections and logarithmic sizes on one fixed-scale witness |
+| `abb2a87` | Prove original local collision and nonoverlap laws for physical rank offsets |
 
 ## Source and explicit public declaration inventory
 
-The 223 production modules below declare 1670 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 235 production modules below declare 1701 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyBasic.lean
 
@@ -1181,6 +1235,15 @@ Boltzmann.Molecule.toy_definition73PhaseTimeRegularContactKernel_momentum_violat
 Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.toy_phaseTimeRegularContactFiber_support_momentum
 Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.toy_ne_serialOutput_of_momentum_ne
 Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.toy_notMem_phaseTimeRegularContactFiber_support_of_momentum_ne
+```
+
+### ToyCollisionRodSwap.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCollisionRodSwap.lean) | SHA256: `9eec4d0410802187caca6f3768003734dd9b69e19c3297805ddd43179b33de9f`
+
+```text
+Boltzmann.Molecule.toy_definition73_rod_crossing_serial
+Boltzmann.Molecule.toy_definition73_rod_crossing_regular_kernel
 ```
 
 ### ToyComponentCarriers.lean
@@ -1441,6 +1504,14 @@ Boltzmann.Molecule.RawIncidence.toy_untouched_component_subset_complement
 Boltzmann.Molecule.RawIncidence.toyComplementComponentMap_injOn_untouched
 Boltzmann.Molecule.RawIncidence.toyComplementComponentMap_surjective_untouched
 Boltzmann.Molecule.RawIncidence.toy_forest_component_difference
+```
+
+### ToyForestEndpoints.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyForestEndpoints.lean) | SHA256: `0f08c263cdeca1cd9e8f802123e08d6b2b8053846d0cd295e6eae1ec75d6b159`
+
+```text
+Boltzmann.Combinatorics.FiniteUndirectedMultigraph.toy_endpoints_injective_of_isForest
 ```
 
 ### ToyFreePiece.lean
@@ -2168,6 +2239,14 @@ Boltzmann.Molecule.LayerData.toyConnectedCrossings_pruning_embedding
 Boltzmann.Molecule.LayerData.toyConnectedCrossings_card_le_pruned_add_twice_missing
 ```
 
+### ToyLayerEndpoints.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerEndpoints.lean) | SHA256: `dcf9178be4d2d73a4584ebbcb7c632c0060cc813512f232374bbaeac96572b20`
+
+```text
+Boltzmann.Molecule.LayerData.toy_endpoints_injective_of_layer_forests
+```
+
 ### ToyLayerEntryBoundary.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLayerEntryBoundary.lean) | SHA256: `8987751982f23e9aaaef36da14c78f64adb7e1939407ad1ebe3e913219003aa5`
@@ -2835,6 +2914,14 @@ Boltzmann.Molecule.RawIncidence.ToyUpRun.to_twoConnUpper
 Boltzmann.Molecule.RawIncidence.toyTwoConn_exists_complete_run
 ```
 
+### ToyNoTwoEndpoints.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyNoTwoEndpoints.lean) | SHA256: `84d0d7f52d176765f91f6cf169c34a228de74593565b7f2a4cf2aed4ad168771`
+
+```text
+Boltzmann.Molecule.RawIncidence.toy_noTwoOvSegments_of_endpoints_injective
+```
+
 ### ToyPathCandidate.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathCandidate.lean) | SHA256: `01dd858eb674222e2460c999c2b72085313308a59bb804c1402fed5c40765060`
@@ -2845,6 +2932,16 @@ Boltzmann.Molecule.ToyPathSequence.firstPiece_bottom_forest
 Boltzmann.Molecule.ToyPathSequence.candidate_exactF
 Boltzmann.Molecule.ToyPathSequence.candidate_rootLabelSet
 Boltzmann.Molecule.ToyPathSequence.sourceRootFiber
+```
+
+### ToyPathCandidateCrossBondUnique.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateCrossBondUnique.lean) | SHA256: `73cf3dfb3211c1370d35661cf13f665f1ec9c38be94844a47a27e8415ee63fc7`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_cross_parentVia_compression
+Boltzmann.Molecule.ToyPathSequence.candidate_compression_eq_of_end_atoms
+Boltzmann.Molecule.ToyPathSequence.candidate_cross_parentVia_unique
 ```
 
 ### ToyPathCandidateCrossings.lean
@@ -2876,6 +2973,16 @@ Boltzmann.Molecule.ToyPathSequence.candidate_rootLabelSet_card
 Boltzmann.Molecule.ToyPathSequence.candidate_layer_forest
 ```
 
+### ToyPathCandidateFixedScales.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateFixedScales.lean) | SHA256: `083bef34b01e73fc716e88957e7615a553fadd3f43735ffd357e65c4d68a0e43`
+
+```text
+Boltzmann.Molecule.Proposition325Parameters.toy_terminal_le_layer_caps
+Boltzmann.Molecule.ToyPathSequence.candidate_atom_particle_count_sum
+Boltzmann.Molecule.ToyPathSequence.candidate_fixedScales_arbitrarily_small_with_size
+```
+
 ### ToyPathCandidateForest.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateForest.lean) | SHA256: `ac4d0e5581b14ff8b2fd99bcc49a0ac9b346b20944e6a7ebabfd54c0b7fd5024`
@@ -2897,6 +3004,14 @@ Boltzmann.Molecule.ToyPathSequence.candidateEmptyLines_ne
 Boltzmann.Molecule.ToyPathSequence.candidateEmptyLines_no_upper_atom
 ```
 
+### ToyPathCandidateNoTwo.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateNoTwo.lean) | SHA256: `74695a0ec8c20cdeccedbb5cee8a1901ca23f2f7be16b46fead3b2f2a602ae59`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_noTwoOvSegments
+```
+
 ### ToyPathCandidatePairCount.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathCandidatePairCount.lean) | SHA256: `31c79af931e506fa466d5656d9b2285f3434f05ec16a77b21ad568b143c0ca6b`
@@ -2904,6 +3019,33 @@ Boltzmann.Molecule.ToyPathSequence.candidateEmptyLines_no_upper_atom
 ```text
 Boltzmann.Molecule.ToyPathSequence.candidate_pairedCrossBonds_add_two_le
 Boltzmann.Molecule.ToyPathSequence.candidate_original_no_loss_bound_fails
+```
+
+### ToyPathCandidateScales.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateScales.lean) | SHA256: `94b97b24e1bf7eda2875f4246525b75445118de5748fc4e59b0c018cfaf79320`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_middle_empty
+Boltzmann.Molecule.ToyPathSequence.candidate_no_exceptional
+Boltzmann.Molecule.ToyPathSequence.candidate_selected_fixedScales_arbitrarily_small_with_size
+```
+
+### ToyPathCandidateSelection.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateSelection.lean) | SHA256: `39387e0797c2d36336da52df83f6a9841c04205781d2ae47691e2275d0002082`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_initialLinkLabelSet_empty
+Boltzmann.Molecule.ToyPathSequence.candidate_rho_eq
+Boltzmann.Molecule.ToyPathSequence.candidate_upper_candidates
+Boltzmann.Molecule.ToyPathSequence.candidate_upper_candidates_nonempty
+Boltzmann.Molecule.ToyPathSequence.candidate_choose_previous
+Boltzmann.Molecule.ToyPathSequence.candidate_top_threshold
+Boltzmann.Molecule.ToyPathSequence.candidate_choose_upper
+Boltzmann.Molecule.ToyPathSequence.candidate_lower_candidates
+Boltzmann.Molecule.ToyPathSequence.candidate_lower_candidates_nonempty
+Boltzmann.Molecule.ToyPathSequence.candidate_choose_lower
 ```
 
 ### ToyPathCandidateStructure.lean
@@ -2917,6 +3059,15 @@ Boltzmann.HardSphere.toy_equation588Candidate_atomCount
 Boltzmann.HardSphere.toy_equation588Candidate_portCount
 Boltzmann.HardSphere.toy_equation588Candidate_linkCount
 Boltzmann.HardSphere.toy_equation588Candidate_lineCount_of_nonterminal_roots
+```
+
+### ToyPathCompressionEndpoints.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCompressionEndpoints.lean) | SHA256: `553d5231d38adab163c792d00ceff9613074250e816934289f6fb9f89d77b37d`
+
+```text
+Boltzmann.HardSphere.toy_compression_selected_endpoints
+Boltzmann.Molecule.ToyPathSequence.candidate_compression_endpoints
 ```
 
 ### ToyPathCore.lean
@@ -3218,6 +3369,14 @@ Boltzmann.Molecule.ToyPathCore.reroot_no_initial_link
 Boltzmann.Molecule.ToyPathCore.reroot_initialLinkLabelSet_empty
 Boltzmann.Molecule.ToyPathCore.reroot_atom_on_left
 Boltzmann.Molecule.ToyPathCore.reroot_atom_on_right
+```
+
+### ToyPathLocalEnds.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathLocalEnds.lean) | SHA256: `618124c3499d079ecad50d67f45571c0106f4d96ad126d090f867b3e10b217c4`
+
+```text
+Boltzmann.Molecule.ToyPathLocal.matched_end_pair_unique
 ```
 
 ### ToyPathLocalIncidence.lean
@@ -3603,6 +3762,16 @@ Boltzmann.Molecule.RawIncidence.toy_exists_boundary_within
 Boltzmann.Molecule.RawIncidence.toy_relative_two_marked_descendants
 Boltzmann.Molecule.RawIncidence.toy_relative_two_marked_small_descendants
 Boltzmann.Molecule.RawIncidence.toy_lemma1116_relative
+```
+
+### ToyRodNonoverlap.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyRodNonoverlap.lean) | SHA256: `fb3bd6b44ca56921342c84ae80cd5b95a144ed6b674db62fef94d0806dc273e4`
+
+```text
+Boltzmann.Molecule.toy_rank_offset_distance
+Boltzmann.Molecule.toy_rank_offset_nonoverlap
+Boltzmann.Molecule.toy_rank_offset_contact_iff
 ```
 
 ### ToySelectedState.lean
