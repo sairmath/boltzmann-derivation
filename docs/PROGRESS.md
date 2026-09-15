@@ -37122,6 +37122,157 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 411: exact raw carrier families and marked initial-link coverage (2026-09-15)
+
+Based on verified C410 `be036b4`, this milestone constructs exact
+source and assembled carrier equivalences needed for component reassembly.
+C410's genuine outer decoder right inverse and surjectivity remain proved;
+injectivity is not inferred from those results or from carrier counts.
+
+- C1044 and C1047 prove that the ACTUAL nonempty nodup finite assembly's
+  recorded edge and port embeddings are dependent-sum bijections. The
+  singleton and cons constructors, exact binary carrier cases and injection
+  separation supply both directions. The original component and carrier
+  identity are recovered, including empty fibers. No arbitrary-state
+  coherence or aggregate-count surrogate is used.
+- C1045 constructs the original molecule's complete edge and port families
+  from the unique canonical component owner. The actual restriction
+  inverse namings are the literal forward maps. Edge forms, including end
+  status, and top/bottom port sides are preserved.
+- C1046 identifies the canonical component link family with PRECISELY the
+  original links internal to some residual/single slot. An actual member
+  of the unordered endpoint pair proves unique ownership. Diagonal links,
+  shared endpoints and empty-line ends remain. Cross-slot links stay
+  outside this subtype; their absence is neither assumed nor concluded.
+- C1048 proves full original-link coverage when EVERY original line incident
+  to an initial link has its literal physical label in the previous marking.
+  Each endpoint's complete component then belongs to the canonical residual.
+  The actual internal-link equivalence promotes to the whole original
+  carrier with the same decoded link identity. This marking hypothesis
+  remains explicit in all three declarations; it is not a new conclusion
+  about arbitrary Section-5 marked molecules.
+- C1049 proves the remaining original raw incidence readers: port-to-atom,
+  port-to-edge and edge-to-line commute with the actual same-slot family
+  maps. Source line start indices and the complete finish-layer exactCode
+  are preserved, including the root sentinel. Existing atom kind/layer
+  readers are reused, not replaced.
+
+The next exact step is to glue complete component data isomorphisms into
+an ambient raw-incidence isomorphism under explicit coverage of every
+original initial link. The full molecule-data upgrade must also preserve
+all layer data and the BOTH unordered initial-link endpoints. No such
+whole-ambient isomorphism or decoder injectivity is asserted by these files.
+
+The initial-link proof contract remains the C410 boundary. Original complete
+components ignore initial links; arbitrary exact-F/previous-marking data
+do not supply a same-slot law for every link at ell = 1. Links between two
+retained components are kept in the residual and cause no loss. C1048 is
+the source-motivated incident-marking specialization, not a silent repair
+of the unrestricted carrier. No newly verified counterexample or source
+impossibility theorem is claimed.
+
+Locked source: arXiv:2408.07818v3, Definition 3.1, pp. 25--26; Definition
+5.14 and complete Proposition 5.16, pp. 49--54, especially the component
+correspondence before (5.58) and its use in (5.61). The explicit initial
+marking specialization is motivated by the construction around
+(5.87)--(5.88), pp. 57--58, where H0 is the set of initial-link incident
+lines. Carrier equivalences and their readers are implementation bridges.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All six final scratch modules passed strict trust-zero Lean, warnings
+as errors, autoImplicit false and default resources; full independent
+source/direct-API QA passed. C1044/C1047 add two definitional rfl closures
+and expose the same beta-reduced dependent-sum equality. C1045 only types
+that same projection equality before rewriting. Exact proof-only reversals
+recover all reviewed originals. C1046/C1048/C1049 needed no repair.
+Production normalizes two scratch imports, adding 18 bytes. No resource
+increase, linter suppression, trust device or changed public premise.
+
+Proposition 5.16 still needs outer injectivity/correspondence, label-average
+reindexing for class-varying Fun, pointwise Penrose product (5.59),
+quantitative (5.46) enumeration and physical operator/L1 realization.
+C405 forward final-null avoidance supplies no bad-initial-set null-image
+theorem. Prescribed-history/Footnote-6, input signs and fixed-end parameters
+remain. Pointwise Gaussian caps give all-dimensional classical solutions;
+original Bol-seminorm conversion and Step-3 remainder upgrade still need
+lattice-ball coverage (d <= 4). No altered seminorm or uncontrolled B0
+dependence; no Proposition 7.5, Proposition 7.2 or Theorem 1 closure.
+
+This staging snapshot preserves Section 11 at
+`9626834ab2a8d2f92b19db28eac04a18a87247a0`, clean, and Claude at
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with its four existing statuses.
+Neither worker is altered or merged; later progress is outside this
+checkpoint. The unrelated 41-line work-split edit remains unstaged and
+byte-identical. Root owns compilation, registries and Git. No push or reset.
+
+Production freeze: 893 lines / 43,936 bytes; twenty public declarations
+(six definitions and fourteen theorems), three private theorems and three
+private definitions.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514FiniteAssemblyEdgeFamilyEquiv.lean` | 199 | 10315 | `0262543ffba7ca68ba3424f4b7bc48e80d33d7c3b7d545b73fe0e9404ae784d4` |
+| `Boltzmann/HardSphere/Definition514ComponentEdgePortFamilies.lean` | 148 | 6931 | `ce8e5ac7dc05116e0faba490966d120e8f67b43ce5522954c22a91159eaa8e77` |
+| `Boltzmann/HardSphere/Definition514ComponentInternalLinkFamily.lean` | 112 | 5218 | `9ae40e0ea9cae2488816a93cc233fc59c54c14a1815fdeac7359365136df20f2` |
+| `Boltzmann/HardSphere/Definition514FiniteAssemblyPortFamilyEquiv.lean` | 199 | 10314 | `8ef43faee55eb327abacac4a5ba5defbb64b20aebf7d0be77bf26a569622990f` |
+| `Boltzmann/HardSphere/Definition514MarkedInitialLinkCoverage.lean` | 91 | 4131 | `c55291e9efb60cd261c99032abd1985114493552368123f2be0bfe1b8e0db37d` |
+| `Boltzmann/HardSphere/Definition514ComponentRawIncidenceReaders.lean` | 144 | 7027 | `1b5661bb5c27e8304ef2a896c7e0f8355d72e0f11c4767bd21a35afc126f0b9d` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssemblyEdgeFamilyEquiv`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssemblyEdgeFamilyEquiv_apply`
+- `Boltzmann.HardSphere.definition514ComponentEdgeFamilyEquiv`
+- `Boltzmann.HardSphere.definition514ComponentEdgeFamilyEquiv_apply`
+- `Boltzmann.HardSphere.definition514ComponentPortFamilyEquiv`
+- `Boltzmann.HardSphere.definition514ComponentPortFamilyEquiv_apply`
+- `Boltzmann.HardSphere.definition514ComponentEdgeFamilyEquiv_edgeForm`
+- `Boltzmann.HardSphere.definition514ComponentPortFamilyEquiv_portSide`
+- `Boltzmann.HardSphere.definition514ComponentInternalLinkFamilyEquiv`
+- `Boltzmann.HardSphere.definition514ComponentInternalLinkFamilyEquiv_apply`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssemblyPortFamilyEquiv`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssemblyPortFamilyEquiv_apply`
+- `Boltzmann.HardSphere.definition514InitialLink_internal_canonicalResidual_of_incidentLabels_marked`
+- `Boltzmann.HardSphere.definition514ComponentLinkFamilyEquivOfIncidentLabelsMarked`
+- `Boltzmann.HardSphere.definition514ComponentLinkFamilyEquivOfIncidentLabelsMarked_apply`
+- `Boltzmann.HardSphere.definition514ComponentPortFamilyEquiv_portAtom`
+- `Boltzmann.HardSphere.definition514ComponentPortFamilyEquiv_portEdge`
+- `Boltzmann.HardSphere.definition514ComponentEdgeFamilyEquiv_lineOfEdge`
+- `Boltzmann.HardSphere.definition514ComponentLinesEquiv_startLayer`
+- `Boltzmann.HardSphere.definition514ComponentLinesEquiv_finishLayer`
+
+C411 preflight and independent saved-blob receipt:
+
+- Base commit: `be036b41e627fa2208bb4ad62dcc7714436f0719`.
+- Reviewed staged tree: `9e82d58180c50e0074779b6cf106a7b1e36b4135`.
+- All six production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and seven empty logs.
+- The stable-stage preflight passed all ten checks: 10,558 build jobs,
+  1,902 modules, 1,903 trust-audited Lean files, 3,938 internal import edges,
+  13,518 public axiom-audit declarations and 15,671 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c411.3ANiFP/verify-preflight.log`;
+  652 lines / 57,875 bytes; SHA256
+  `746dd9164b50c5cd514d89b7a7603aefbb0922b6d496554987c114d13465bb70`.
+- Independent immutable saved-blob QA passed the exact thirteen-path
+  scope, six source hashes, 893-line / 43,936-byte census and twenty
+  public declarations (six definitions and fourteen theorems). Three
+  private definitions and three private theorems are excluded from both
+  exact duplicate-free public registries. Two import substitutions
+  recover the audited scratch, adding 18 bytes. Historical documents
+  recover except the current frontier.
+- Original link families cover exactly the internally retained subtype.
+  Whole-link coverage requires the explicit incident-label marking
+  premise. Full ambient data isomorphism, unconditional decoder
+  injectivity and numbered-result closure are not claimed.
+- The unrelated 41-line work-split edit is unstaged and byte-identical.
+  Both external workers are untouched. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-delta QA precede local commit.
+
 ## CYCLE 410: actual outer quotient decoder and constructed right inverse (2026-09-15)
 
 Based on verified C409 `8d93bee`, this milestone proves SURJECTIVITY
