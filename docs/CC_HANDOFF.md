@@ -7,18 +7,18 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-The C378 integration milestone, based on verified C377 `b53f064`, proves
-the actual fixed-bottom global Jacobian and independently constructs the
-simultaneous strict residual-Dirac pullback. Its exact measure comparison
-with the sequential raw boundary and original conditional integral holds
-at every given bottom tuple, including the absent-extension case. The
-conditional coordinate chart preserves the original volume by a direct
-proof. Exact freezes and checkpoint verification evidence are in the C378
-section below. Next transport the entire pullback to literal radius-minus-
-epsilon residuals, then the original strict time restriction. Physical
-realization/converse, grazing/endpoints, arbitrary fixed ends and global
-Delta/(7.6) remain separate; no Proposition 7.5 is closed. Preserve the
-external workers and unrelated work-split edit. No push.
+The C379 integration milestone, based on verified C378 `8f1bb9b`, gives
+the entire literal radius-minus-epsilon pullback, exact transport of the
+whole source time domain, and an independent measurable residual kernel
+with its dependent all-bottom joint assembly. Actual reductions satisfy
+all original C/O residual equations; actual C-molecules yield regular
+Dirac fibers using derived physical C strictness. Exact freezes and
+checkpoint verification evidence are in the C379 section below. Next
+bridge the full molecule's ORIGINAL star-edge/real-time carrier and epsilon
+prefactor to a clearly regular-only associated integral. General O grazing,
+physical converse, strict endpoints, arbitrary fixed ends and the input-sign
+issue remain open; no Proposition 7.5 is closed. Preserve the external
+workers and unrelated work-split edit. No push.
 
 ## Historical operational frontier: C371 (2026-09-14)
 
@@ -14487,6 +14487,108 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 379: literal residual and actual-reduction handoff (2026-09-15)
+
+Base: verified C378 commit `8f1bb9bc46f3a53e6c3246b97aa2ddd4f9e8cbcf`.
+Locked source: arXiv:2408.07818v3, Definitions 3.7--3.8 and 3.12,
+printed pages 27--29, and Definition 7.3 / Proposition 7.5,
+printed pages 64--67. The complete relevant trajectory definitions and
+the associated-operator/induction context were reread in this run.
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+The entire independent residual pullback, not only its target Dirac,
+now has an explicit radius-minus-epsilon representation. A measurable
+translation preserves every vector coordinate and the original strict
+subtype. Exact comap composition and the inverse target prove the
+zero-target pullback identity with the SAME inverse Jacobian and printed
+flux. Subtracting the fixed target leaves the actual derivative unchanged
+at EVERY base point, and the actual strict Jacobian product follows.
+
+The actual conditional/residual comparison transports any measurable set
+of ALL real atom times, then specializes to the WHOLE original real
+associated domain: strict layer intervals and parent inequalities. It does
+not replace that partial-order domain by a total-order sector or insert an
+auxiliary lower time. A separate lemma explicitly uses positive lowest
+layer to obtain strict positive times. Restriction may remove mass;
+coordinate transport preserves precisely the restricted mass.
+
+The independent residual measures now form a genuine measurable kernel
+whose actual toFun is the independent measure, not the sequential kernel.
+Every-bottom measurability and s-finiteness are derived from the proved
+fiber bridge. Ordinary volume of ALL actual bottom phases is composed with
+that kernel, retaining the bottom/history dependence. Its inverse-history
+map is exactly the existing all-edge scheduled regular joint measure.
+
+An actual associated reduction satisfies every local and simultaneous
+vector/radius residual equation, for original C and O atoms. This does not
+make grazing O-events strict. Real C-event strictness is derived from the
+existing LOCALLY admissible physical collision bridge and transported by
+the simultaneous clock/virtual-phase shift. For the existing IsCMolecule
+predicate, the actual canonical state is consequently all-atom regular,
+and its independent residual measure at the actual bottom is Dirac at the
+actual output/time history. This requires the given actual reduction,
+not a new event-existence or normalization assumption.
+
+The coordinate, derivative, time-transport and measure-assembly results
+retain every real diameter, natural dimension, shared edge, actual atom,
+bottom end (including empty ends), and real atom time. The generic clock
+identity has no diameter parameter. The PHYSICAL results retain their
+given reduction's own d >= 2, positive diameter, positive width, positive
+lowest layer and local admissibility; none is silently discarded.
+
+The physical regularity/Dirac conclusions are C-MOLECULE ONLY. General
+O-event strictness/grazing nullity and physical converse remain open.
+Even C-only actual trajectories currently have CLOSED layer bands; strict
+source D membership, endpoint/tie exclusion and physical-indicator recursion
+do not follow from this checkpoint. Arbitrary fixed-end E_* disintegration,
+full source operator/input identification, external epsilon prefactor and
+the separate printed (7.8) input-sign issue remain open. No Proposition 7.5,
+Proposition 7.2 or Theorem 1 is claimed closed.
+
+Four modules contain 694 lines / 38,437 bytes and twenty-four public
+declarations: four definitions and twenty theorems, with no private
+declarations. All four promotions normalize imports only. Prototypes
+passed strict default-resource compilation and complete-source independent
+semantic review. The joint Tonelli rewrite required explicit actual
+measure, kernel and test-function arguments; no mathematical premise or
+normalization changed. The physical docstring explicitly distinguishes
+the given actual reduction from any additional event-existence premise.
+No resource limit was raised, linter disabled or statement weakened.
+Strict production/umbrella and stable-stage full-gate evidence must be
+recorded below before the local checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion and both external worktrees
+remain untouched. The existing ten-minute heartbeat remains active.
+No push, usage reset or external-worker merge is part of this checkpoint.
+
+C379 verification receipt: all four production modules and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all five strict logs are empty. The stable-index
+preflight passed all ten gates: 10,321 build jobs; 1,665 modules;
+1,666 trust-scanned Lean files; 3,391 internal edges; 12,855 axiom-audited
+declarations using only Classical.choice, Quot.sound and propext;
+15,008 blueprint declarations; nineteen English documents; 381 link-checked
+files and eleven local links. The absent Examples target was explicitly
+skipped.
+
+Independent immutable saved-blob QA passed initial tree
+`fe012792c0a1f9fa9fbf449576b0f97b2e657156`: exactly eleven paths,
+all twenty-four new names once in both complete duplicate-free registries,
+four frozen hashes, no private declarations, and all import-only prototype
+comparisons. Original functions, carriers and measures are preserved;
+physical regularity and Dirac conclusions remain C-only. The unrelated
+work-split insertion remains the sole unstaged tracked change.
+
+The preflight log has 650 lines / 57,686 bytes and ends with
+`All local verification checks passed.`; SHA256:
+`61a69dfda385a762eb64053dfdc18a6d641f81b8919f027736a385150e1a63ba`.
+After this receipt, rerun all gates and independent saved-blob QA on the
+stable final staged index before committing locally. C813--C814 original
+full-real-carrier drafts are ignored and uncompiled, outside this
+checkpoint's freeze and verification claim.
 
 ## CYCLE 378: residual-Dirac and exact conditional-integral handoff (2026-09-15)
 
