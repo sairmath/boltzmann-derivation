@@ -37122,6 +37122,124 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 369: exact strict-time source conditional recursion (2026-09-14)
+
+Base: verified C368 commit `88920cc6789f0a290e790868331b5a831137918c`.
+Locked source: arXiv:2408.07818v3, Definition 7.3 and Proposition 7.5,
+printed pages 64--67, especially strict domains (7.5)/(7.12) and conditional
+head/retained integration (7.13)--(7.14). Complete context was reread in this
+continuous run, with page 66 rendered and visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+The source input retains well-formedness, fullness and its actual zero-index
+atom in the exact child-before-parent schedule. The original source C/O kind
+is kept in all head and retained kernels; the retagged deletion is used only
+for the previously proved structural coordinate bridges.
+
+`Definition75StrictHeadTailTimeDomain` proves exact original-source strict
+layered chronology iff the head is in its strict window and the target is
+in its strict layered domain starting at the head time. Actual retained
+order and layer transport prove both directions, including empty target;
+the inverse chart proves measurability without an endpoint-null argument.
+
+`Definition75ConditionalHeadTailCarrier` composes the existing full
+conditional phase/time chart with the explicit Fin 2-to-pair equivalence.
+Its actual-state evaluation is the joint reader used by C368. The inverse
+recovers every source conditional coordinate and, with bottom glue, the
+complete original state including empty ends.
+
+`Definition75ConditionalKernelHeadRecursion` displays the actual original
+head's incoming pair as the two literal supplied bottom values. It lifts
+C368's joint integral to arbitrary measurable nonnegative observables on the
+entire actual source conditional fiber, through the explicit inverse chart.
+The target boundary is the exact original bottom datum with the two head
+output phases installed, and the outer kernel retains the original C/O kind.
+
+`Definition75StrictConditionalHeadRecursion` proves the inverse conditional
+chart has exactly the original head/target time coordinates. Applying the
+actual conditional recursion to the literal source-domain indicator gives
+the strict head-window outer integral and strict target-domain inner
+integral, with target tMin equal to the sampled head time. All indicator
+cases are proved pointwise, including an identically zero failed-head case.
+
+Four modules contain 648 lines / 33,491 bytes and thirteen public declarations:
+two definitions and eleven theorems (4 + 5 + 2 + 2 names). Exclude four private
+helpers in C747 and the private time-pair reader in C750. All four prototypes
+passed strict default-resource compilation and independent semantic/API
+review. C747 required an isolated head-index equality and explicit preimage
+membership; C748 required unfolding the two exact readers in its slot laws.
+C749/C750 passed on their first strict attempts. No statement, assumption or
+compiler resource limit was weakened. C749/C750 promotion changes only
+scratch imports; C747/C748 are byte-identical to their verified prototypes.
+
+The strict source domain retains every original layer band, external tMin
+bound and chronological inequality. The target uses its actual inherited
+atom carrier, schedule and transported layers, with lower endpoint exactly
+the sampled head time. Singleton source/empty target preserves the head's
+strict external lower bound. No extra layer-compatibility premise is added;
+no closed measure is substituted for a strict measure through nullity.
+
+The conditional chart is an explicit measurable equivalence of the entire
+source nonbottom-phase/all-real-time carrier. The Fin 2 conversion reads
+zero then one in the certified site order. Its inverse reconstructs every
+source variable; adding all original bottom phases reconstructs the full
+state, including empty ends. The measurable bottom seed is the existing
+seed-independent kernel extension, not a restriction on admissible inputs.
+
+The source presentation family is the actual constructed head plus pulled
+target family, not an independently chosen family assumed equal. All natural
+dimensions, real epsilon values, arbitrary measurable nonnegative extended
+observables and zero/infinite masses remain allowed. Time restriction may
+remove mass. Failed head windows give an identically zero tail integrand;
+no finite-mass, unit-mass, Markov or normalization premise is introduced.
+
+These results now give an actual strict-time conditional-kernel recursion
+for all source conditional observables, resolving the carrier and literal
+time-domain gaps of C368. They do not prove the genuine physical-indicator
+recursion, evaluate the complete physical head step, identify the global
+Delta product or complete E_* integral/(7.6) normalization, establish
+schedule/presentation independence, or control singular exceptional sets.
+No numbered Proposition 7.5, Proposition 7.2 or Theorem 1 is claimed closed.
+Next inspect the exact prescribed-dynamics and physical-indicator predicates
+and their head-removal obligations; distinguish proved structural transport
+from an actual physical trajectory factorization.
+
+Preserve Claude's reserved cutting worktree, Fable's work, the active
+external Section-11 worker and the unrelated 41-line work-split insertion
+unstaged. Root owns all production edits, compilers, registries, verification
+and Git. Local checkpoints only; no push, reset or new automation.
+
+C369 verification receipt: all four production modules and the generated
+umbrella passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all five strict logs are empty. The complete staged
+ten-gate preflight passed with 10,259 build jobs, 1,603 modules, 1,604
+trust-scanned Lean files and 3,280 internal import edges. The public audit
+passed for 12,593 declarations using only Classical.choice, Quot.sound and
+propext; blueprint checks passed for 14,746 names. English checks passed for
+nineteen documents and links for 380 files with eleven local links. The
+absent Examples target was explicitly skipped, not claimed compiled.
+
+Independent saved-blob QA passed all eleven intended paths, thirteen exact
+registrations, four frozen source hashes and five private exclusions.
+C747/C748 promotion is byte-identical; C749/C750 normalize only their two
+scratch imports. No code or mathematical scope correction was needed.
+
+The 650-line, 57,678-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`16edad760a66ae56132465f6a1cfd7d84fb2922cfb04f471c8ca56f5af584cea`.
+After this receipt, rerun all gates and independent saved-blob review on the
+stable final staged index before the local checkpoint. All four frozen
+source hashes remain unchanged.
+
+The subsequent physical audit identifies no constructed actual scheduled
+indicator 1_(M,order,tMin). The existing moleculeReductionIndicator uses
+physical reduction certificates, while the governing interface still has an
+unresolved history-reduction oracle. C751/C752 are separate ignored work on
+canonical virtual phases and actual incoming trajectory-piece germs; neither
+is part of this freeze, public census or verification claim. In particular,
+this conditional-kernel recursion is not promoted to a physical (7.13) or
+(7.16) identity by renaming a structural indicator.
+
 ## CYCLE 368: actual original-head conditional-tail recursion (2026-09-14)
 
 Base: verified C367 commit `0f9b01153d613c1e21bd4ad0b9df4bb85610f1bb`.
