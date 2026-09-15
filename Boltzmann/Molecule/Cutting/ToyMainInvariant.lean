@@ -181,4 +181,20 @@ theorem ToyMainRun.atom_accounting {M : RawIncidence} {kind : ToyMainKind}
       simp only [List.map_cons, List.sum_cons]
       omega
 
+
+/-- Every recorded entry retains its actual outgoing legal transition. -/
+theorem ToyMainRun.entry_step {M : RawIncidence} {kind : ToyMainKind}
+    {U D X : Finset M.Atom} {st fin : ToyMainState M}
+    {steps : List (ToyMainState M × ToyMainAction M)}
+    (run : M.ToyMainRun kind U D X st steps fin) :
+    ∀ entry ∈ steps, ∃ next, M.ToyMainStep kind U D X entry.1 entry.2 next := by
+  induction run with
+  | nil => simp
+  | cons hstep _ ih =>
+      intro entry hentry
+      rcases List.mem_cons.mp hentry with heq | htail
+      · subst entry
+        exact ⟨_, hstep⟩
+      · exact ih entry htail
+
 end Boltzmann.Molecule.RawIncidence

@@ -39,11 +39,12 @@ theorem toy_child_live_bottom_port (M : RawIncidence)
 
 /-- The number of surviving children plus the two non-fixed top ports is
 bounded by the actual degree in the cut state. -/
-theorem toy_child_card_add_two_le_degree (M : RawIncidence)
+theorem toy_child_card_add_two_le_degree_at (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
     (hC : M.IsCMolecule) (htop : M.AtomsHaveTwoTopPorts)
-    {S : Finset M.Atom} (hNoTop : M.NoCTopFixedEndIn S S)
-    {n : M.Atom} (hn : n ∈ S) :
+    {S : Finset M.Atom} {n : M.Atom} (hn : n ∈ S)
+    (hNoTop : ∀ p : M.Port, M.portAtom p = n → M.portSide p = .top →
+      M.portForm S p ≠ .nonemptyEnd .fixed) :
     (S.filter fun c => M.Parent n c).card + 2 ≤ M.degreeIn S n := by
   classical
   let children := S.filter fun c => M.Parent n c
@@ -81,11 +82,22 @@ theorem toy_child_card_add_two_le_degree (M : RawIncidence)
     intro p hp
     have hp' := (M.mem_topPortsAt n p).mp hp
     exact (M.mem_nonFixedPortsIn S n p).mpr
-      ⟨hp'.1, hNoTop p (hp'.1 ▸ hn) (hC _) hp'.2⟩
+      ⟨hp'.1, hNoTop p hp'.1 hp'.2⟩
   have hcount := Finset.card_sdiff_add_card_eq_card htopSubset
   rw [M.card_topPortsAt htop n] at hcount
   change children.card + 2 ≤ (M.nonFixedPortsIn S n).card
   omega
+
+/-- The existing global no-top-fixed-end interface follows from the local
+port statement at the selected atom. -/
+theorem toy_child_card_add_two_le_degree (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hC : M.IsCMolecule) (htop : M.AtomsHaveTwoTopPorts)
+    {S : Finset M.Atom} (hNoTop : M.NoCTopFixedEndIn S S)
+    {n : M.Atom} (hn : n ∈ S) :
+    (S.filter fun c => M.Parent n c).card + 2 ≤ M.degreeIn S n := by
+  exact M.toy_child_card_add_two_le_degree_at hpath hacyclic hC htop hn
+    (fun p hpatom hside => hNoTop p (hpatom ▸ hn) (hC _) hside)
 
 /-- The exact local bound in the first case of Lemma 11.16: a marked
 degree-three atom has at most one child, and a degree-four atom at most two. -/
