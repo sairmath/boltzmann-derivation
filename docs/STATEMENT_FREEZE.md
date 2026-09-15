@@ -23221,6 +23221,184 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 415: weighted outer reindexing, normalized components and the first-layer decoder boundary (2026-09-15)
+
+Based on verified C414 `2c98121`, this milestone connects the genuine
+marked quotient average to actual assembly averages and products at
+ell != 1, constructs normalized representatives of the SAME independent
+RHS, and proves a concrete first-layer boundary of the CURRENT unrestricted
+marked decoder. Neither side is replaced by an assumed image carrier.
+
+- C1065 proves normalization of the actual existing section ambient from
+  its recovered nonroot labels, the C1041 canonical interval, actual
+  cardinality and literal root/nonroot partition. Its existing class
+  average equals the direct average of this SAME ambient. The normalization
+  is derived, not assumed; integrability is exactly the existing uniform
+  normalized-source premise, with the normalization isomorphism reversed.
+- C1066 constructs component root coordinates from one ambient root
+  configuration. Retained coordinates use the same physical labels; the
+  normalized single root is evaluated at the original displayed discarded
+  root. The actual retained-root equality and subset supply every carrier.
+- C1067 combines this coordinate family and C1065 with C413's genuine
+  original-carrier equivalence at ell != 1. The original ClassOrbitAverage
+  tsum equals the sum of direct actual-ambient averages. Under the
+  explicitly retained pointwise Penrose compatibility for EVERY permutation
+  and independent choice, it equals the tsum of actual component-average
+  products. These are totalized-tsum identities, NOT convergence theorems.
+  Neither summability nor a separated product of retained/single series
+  follows. No raw class-varying weight is illegally descended.
+- C1069 constructs a normalized replacement for any realization of the
+  SAME rhs. Both retained and single components are normalized; previous
+  marking and root descent are transported on the same intrinsic lines.
+  Genuine marked isomorphisms preserve the quotient choices. Every original
+  molecule datum and literal allocation block is unchanged, and actual
+  nonroot-line equivalences construct the new label-to-block maps. The
+  original arbitrary raw averages are NOT asserted normalization-invariant.
+- C1063 constructs an actual unrestricted marked exact-F witness at
+  ell = 1, Lambda = 2, Gamma = 1, root set {1, 2}, empty marking. It has
+  zero atoms/ports, two empty root lines and one initial link joining them.
+  All original well-formedness, exact-F bounds and forest fields are proved.
+  Its atom-incidence components are singletons, its residual is empty, and
+  the link is internal to NO actual canonical slot.
+- C1068 proves precise canonical-slot internality covariance and complete
+  Link-coverage invariance under the EXISTING marked isomorphism. The
+  actual residual/single selections, full unordered endpoints, and actual
+  Link and Option-root bijections are used; all-label preservation and
+  global link coverage are not assumed.
+- C1070 combines the actual witness, this invariance and C414's proved
+  coverage of the actual section. The witness class differs from its
+  Section-after-Decoder image, but their decoder images are equal by the
+  existing right-inverse law. Thus the current unrestricted decoder is
+  genuinely NOT injective at the stated first-layer parameters. No new
+  molecule is assumed and no conditional obstruction is mistaken for one
+  with an inhabited witness.
+
+The first-layer result is about the current implementation, whose complete
+components ignore stored initial links. It is NOT a counterexample to the
+paper. Definition 3.11's component convention, the separate physical
+zero-link carrier and the physical H0 requirement to include initial-link
+lines still need the appropriate explicit source/model bridge. Do not try
+to extend the existing unrestricted decoder equivalence to all first-layer
+inputs: the concrete theorem rules that out. The ell != 1 equivalence and
+covered-input reassembly remain valid.
+
+Next use the genuine normalized SAME-rhs replacement as an actual assembly
+representative and prove its quotient-class equality to the existing
+section. Then join normalized component class weights, the actual coordinate
+restriction and pointwise compatibility for THAT assembly. Neither chosen
+retained nor chosen single representatives were already guaranteed complete
+label normalization. The new construction solves that representation task,
+not invariance of old raw weights or the remaining physical product law.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1(3), 3.3 and 3.11,
+pp. 26--27 and 29; Definition 5.14 and complete Proposition 5.16,
+pp. 49--54; Remark 5.13, p. 48; especially (5.58)--(5.69) and the explicit
+class-varying Fun warning after (5.61). Relevant complete contexts and the
+actual implementation contracts were reread. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All seven final scratch modules passed strict trust-zero compilation,
+warnings as errors, autoImplicit false and default resources. Independent
+complete-source/direct-API QA passed. C1063 required only typed Fin carriers,
+typed singleton Iff.trans chains, the final reflexivity, an explicit Fin-1
+subsingleton, clearing an unused equality before relation induction, and
+current Finset.notMem_empty names. C1069 required only the existing nested
+namespace open, the same Finset spelling, and a typed Iff.trans chain for
+the SAME previous-line membership proof. Exact reverse comparisons recover
+both preserved originals. The other five modules compiled unchanged.
+Four production import substitutions add 36 bytes. No resource increase,
+linter suppression, trust device or changed public premise.
+
+Proposition 5.16 still needs the correct first-layer source/carrier bridge,
+full class-varying label-average factorization, pointwise Penrose (5.59),
+quantitative (5.46) enumeration and physical operator/L1 realization.
+Forward final-null avoidance is not a bad-initial-set null-image theorem.
+Prescribed history/Footnote-6, signs and fixed-end parameters remain.
+All-dimensional pointwise Gaussian solutions do not remove the d <= 4
+lattice-ball requirement of the original Bol-seminorm/Step-3 remainder
+upgrade. No changed seminorm or uncontrolled B0 dependence; no Proposition
+7.5, Proposition 7.2 or Theorem 1 closure.
+
+Both external workers are untouched. The latest C414 verification snapshot
+saw Section 11 independently at `5db99d12c325a837cd05d431e3cdbd894044949c`
+with one untracked ToyPathInitialInput.lean; Claude remained at
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with four existing statuses.
+Further independent progress is outside this checkpoint. The unrelated
+41-line work-split edit remains unstaged and byte-identical. No push or
+usage reset.
+
+Production freeze: 1,056 lines / 51,119 bytes; nineteen public declarations
+(four definitions and fifteen theorems), nine private definitions and
+fifteen private theorems.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514CrossSlotInitialLinkWitness.lean` | 316 | 13213 | `188a36f19df4e5b1ffb161040a3c30eaa86a23300a35e482103becd9fe5db49f` |
+| `Boltzmann/HardSphere/Definition514SectionAmbientNormalization.lean` | 120 | 6343 | `0a385de7441e764b5c78d015c43ce6f1abe3fc1d7d5988d6fad3cd46ad86794d` |
+| `Boltzmann/HardSphere/Definition514RealizedComponentRootRestriction.lean` | 60 | 2912 | `c4cafe9214b006472212c125f605fefe0f6b1dd1e118de5eefcd93d8a5709fa8` |
+| `Boltzmann/HardSphere/Definition514LaterLayerWeightedOuterReindexing.lean` | 153 | 8480 | `e66e91f59553c46c8ae7332bab644925fa4a5a0be1bc3b495b3e04c15b47859f` |
+| `Boltzmann/HardSphere/Definition514MarkedInitialLinkCoverageInvariance.lean` | 120 | 6175 | `75076684adc8c4c6794353f3e3c6f6662534e16b64fa74744c78c2102c1dbfc8` |
+| `Boltzmann/HardSphere/Definition514NormalizedIndependentRHSRealization.lean` | 187 | 9242 | `5c082461ff0d872605baf9ec4159cbb575096475186f0dafdf865ba54048ef19` |
+| `Boltzmann/HardSphere/Definition514FirstLayerDecoderNoninjectivity.lean` | 100 | 4754 | `0c38f5852cdff97ab8641f31d7ed52efff93efb0917c39095ff2e7a7f4e2bb1f` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514CrossSlotInitialLinkMarkedWitness`
+- `Boltzmann.HardSphere.definition514CrossSlotInitialLinkMarkedWitness_has_uncovered_link`
+- `Boltzmann.HardSphere.definition514Equation561ClassChoiceReconstruction_ambient_isNormalized`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceSection_classOrbitAverage`
+- `Boltzmann.HardSphere.definition514Equation561RealizedComponentRootRestriction`
+- `Boltzmann.HardSphere.definition514Equation561RealizedComponentRootRestriction_none`
+- `Boltzmann.HardSphere.definition514Equation561RealizedComponentRootRestriction_some`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceSection_classOrbitAverage_eq_prod`
+- `Boltzmann.HardSphere.definition514Equation561ClassOrbitAverage_tsum_eq_actualAmbient_of_layer_ne_one`
+- `Boltzmann.HardSphere.definition514Equation561ClassOrbitAverage_tsum_eq_prod_of_layer_ne_one`
+- `Boltzmann.HardSphere.Definition514MarkedExactFAtRootIso.initialLinkInternal_canonicalPart_iff`
+- `Boltzmann.HardSphere.Definition514MarkedExactFAtRootIso.linksInternal_canonicalParts_iff`
+- `Boltzmann.HardSphere.definition514Equation561NormalizedIndependentRHSRealization`
+- `Boltzmann.HardSphere.definition514Equation561NormalizedIndependentRHSRealization_componentIso`
+- `Boltzmann.HardSphere.definition514Equation561NormalizedIndependentRHSRealization_isNormalized`
+- `Boltzmann.HardSphere.definition514Equation561NormalizedIndependentRHSRealization_component_data`
+- `Boltzmann.HardSphere.definition514Equation561NormalizedIndependentRHSRealization_componentBlocks`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceSection_decode_crossSlot_ne`
+- `Boltzmann.HardSphere.definition514Equation561MarkedClassChoiceDecoder_not_injective_firstLayer`
+
+C415 preflight and independent saved-blob receipt:
+
+- Base commit: `2c98121ac0a203812a2de377fd4ce0b86a3c832c`.
+- Reviewed initial staged tree: `8f940f6c9bcca8337f874578360844d102ef72e9`.
+- All seven production modules and the final umbrella passed strict Lean:
+  trust zero, warnings as errors, autoImplicit false, default resources;
+  the eight final strict logs are empty.
+- Stable-stage preflight passed all ten checks: 10,579 build jobs,
+  1,923 modules, 1,924 trust-audited Lean files, 3,988 internal import edges,
+  13,573 public axiom-audit declarations and 15,726 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c415.YftCcM/verify-preflight.log`;
+  653 lines / 58,007 bytes; SHA256
+  `05a01c6f73cd8ad4f7c03e69571106d130c1a4d9d2a0900db118f86b86794f4f`.
+- Independent initial immutable QA verified fourteen paths, all seven
+  hashes, the 1,056-line / 51,119-byte production census, nineteen public
+  declarations (four definitions and fifteen theorems), and exact
+  duplicate-free registration. Nine private definitions and fifteen private
+  theorems are excluded. Four import substitutions recover the reviewed
+  scratch, adding 36 bytes. Historical documents recover except the frontier.
+- Initial QA identified one citation correction: Definition 3.11 is on
+  printed page 29, not 31. All four identical milestone bodies now correct
+  that reference. Final saved-blob QA must check this exact four-line
+  correction AS WELL AS these identical receipt insertions.
+- Actual normalized SAME-rhs replacement and the conditional totalized
+  weighted identities are proved. Current unrestricted first-layer decoder
+  noninjectivity is genuinely witnessed, not a claim against the paper.
+  Full source/carrier alignment, physical laws and numbered closure remain.
+- The protected 41-line work-split edit is unstaged and byte-identical;
+  workers are untouched. Section 11 independently advanced to a clean
+  `636b04d4d1ef43d6659a68a7f1f9ae127d58cb09` after the earlier snapshot.
+  No push or usage reset.
+- Final stable-stage verification and immutable correction/receipt QA
+  precede the local checkpoint.
+
 ## CYCLE 414: actual initial-link recovery and covered marked reassembly (2026-09-15)
 
 Based on verified C413 `5032dd3`, this milestone proves original
