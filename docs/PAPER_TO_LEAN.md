@@ -19462,6 +19462,160 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 387: actual event and maximal-piece source map (2026-09-15)
+
+Based on verified C386 `b6ef8e1`.
+
+Locked source: arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+C857 maps Definition 3.7 and the auxiliary ordering and lower-bound clauses
+around (7.11)--(7.13), printed pages 27 and 65--66. C858/C859 map Definition
+3.8(1)--(3), original serial ownership and actual (7.15) collisions, pages
+26--28 and 64--67. C860/C862/C863 map original line/empty-end definitions,
+Definitions 3.7--3.8 and Remark 7.4(1), pages 25--28 and 64--67.
+C861 additionally maps Definition 3.22, Remark 3.24 and the original virtual
+phase convention, pages 32--33 and 64--67. Complete relevant locked
+admissibility, reduction, associated-transport and Proposition 7.5 context
+was reread. All source clock signs, carriers and endpoint distinctions are
+retained; the independent printed input discrepancy is not repaired here.
+
+C857 specializes the actual assembled C-trajectory admissibility to the
+EXISTING auxiliary chronological sector. The sector's real ordering
+derives time injectivity and strict parent order, and its separate lower
+bound gives every actual collision time strictly greater than tMin,
+including singleton schedules. No layer condition is added to this sector.
+
+C858 constructs an actual equivalence between closed-window collision
+occurrences and original atoms with real times in [0, horizon]. Existence
+comes from the exact actual discontinuity set and global collision law;
+time injectivity proves uniqueness and the inverse identities. The
+inverse event keeps the original time literally. Zero and the horizon
+endpoint are included; negative times are excluded, never clamped.
+
+C859 proves that physical participation at an assembled regular C-event
+is exactly one of its two original normalized bottom-port labels, and
+equivalently ownership of an original incident edge on EITHER specified
+side. Actual collision discontinuities, port exhaustivity and serial
+ownership prove both directions. Only the selected atom is C and regular;
+no phase, label or incidence alignment is supplied.
+
+C860 constructs the genuine GLOBAL maximal initial piece of a nonempty
+line with carrier Iic(firstEventTime), actual label and original bottom-edge
+virtual phase. The chosen first atom is identified by actual incidence.
+A larger order-connected free-flight carrier would make velocity continuous
+near the actual first jump, a contradiction even at zero. The piece meets
+EVERY horizon at zero, so the event may lie beyond the horizon. Uniqueness
+is for the specified initial carrier, not all pieces of a colliding line.
+
+C861 proves exact inverse-clock covariance on actual traversals and chosen
+line paths, including empty lines: phases move by freeTransport(+origin),
+times decrease by origin, and query becomes query+origin. These two results
+hold for arbitrary real queries and origins without contact or time-order
+premises. The actual full-configuration statement uses a nonnegative origin
+only so the translated query stays in the original nonnegative time carrier.
+
+C862 constructs a genuine suffix together with its exact dropped edge
+list and a uniform path reader for queries strictly after EVERY removed
+event. The suffix is chosen before the phase/time/query quantifiers.
+The original top edge generates the actual path after all recorded events.
+No time order, nodup, contact or nonnegative-time premise is needed.
+
+C863 constructs the actual empty-line maximal piece on the whole
+nonnegative axis, not a horizon-truncated interval. Its original label and
+virtual phase are exact. Every other maximal piece of that same particle
+shares a point with this universal carrier and is therefore equal to it.
+This retains empty lines, zero atoms and horizon zero without a collision
+or admissibility premise.
+
+These results do not identify the complete maximal-piece carrier of a
+general nonempty line: bond intervals, terminal pieces, their side germs
+and the final source-edge/segment equivalence remain to be constructed.
+The collision equivalence currently retains the exact window-atom subtype;
+original layered-domain bounds must discharge it on the local clock.
+Whole D still does not imply time injectivity. Same-component singular
+tie-nullity remains open; C384's cross-component result does not settle it.
+Clock covariance is NOT invariance of D or the original bottom weight.
+No nonnegative-axis translation equivalence, prescribed governing rule,
+external-label alignment for arbitrary reductions, or physical-indicator
+identification is concluded. General O realization, arbitrary fixed ends,
+the literal zero-layer band and printed-minus/proof-plus input issue remain
+open. Existing singular endpoint replacement and complete regular-extension
+identities are retained. No Proposition 7.5, Proposition 7.2, Theorem 1 or
+whole-paper closure is claimed.
+
+- `Boltzmann/Molecule/Definition75ChronologicalAssembledAdmissibility.lean`: 97 lines / 4,798 bytes;
+  SHA256 `64777066b0996d16d71460e5d92c9c775a576e4d7101d16f9903c823caf53c13`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.admissibleTrajectory_definition73AssembledTrajectory_of_chronologicalSector`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.collisionAt_definition73AssembledTrajectory_time_gt_of_chronologicalSector`.
+- `Boltzmann/Molecule/Definition73AssembledCollisionOccurrences.lean`: 118 lines / 5,681 bytes;
+  SHA256 `6907905f9c3735bdf0e42d98ba7c87559de4707b7a2aa8d6c7d5ca2d34135261`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledCollisionOccurrenceEquiv`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledCollisionOccurrenceEquiv_symm_time`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledCollisionOccurrenceEquiv_time`.
+- `Boltzmann/Molecule/Definition73AssembledCollisionIncidence.lean`: 128 lines / 6,033 bytes;
+  SHA256 `3b2df79042e30b567ae1d698287d18b5db443fb07428ad28f42f9aad240a1166`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.particleParticipates_definition73AssembledTrajectory_iff_labels`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.particleParticipates_definition73AssembledTrajectory_iff_incidence`.
+- `Boltzmann/Molecule/Definition73AssembledInitialPiece.lean`: 143 lines / 7,013 bytes;
+  SHA256 `1c5a683b30b01ac3f99dc28c2bd7725175ff8bf950fecd0c6cf0467864ca2e99`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.existsUnique_definition73AssembledInitialPiece`.
+- `Boltzmann/Molecule/Definition73AssembledClockCovariance.lean`: 124 lines / 6,207 bytes;
+  SHA256 `e3dc80a01d1ef5f02eefa9cf9736db2f8aef78c5a53861278bf3e9679ac69ce7`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_clockOrigin_symm`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73LinePhasePath_clockOrigin_symm`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_clockOrigin_symm`.
+- `Boltzmann/Molecule/Definition73LineTraversalSuffixReaders.lean`: 96 lines / 4,644 bytes;
+  SHA256 `346e9e706dd30cf9304f0e433dcf9d30adef484e8ae05450348956bbb3003151`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.exists_suffix_with_definition73PhasePath_reader_of_atoms_eq_append`.
+  - `Boltzmann.Molecule.RawIncidence.LineTraversal.definition73PhasePath_of_gt_all_atoms`.
+- `Boltzmann/Molecule/Definition73AssembledEmptyLinePiece.lean`: 89 lines / 4,237 bytes;
+  SHA256 `099f6da69cc3359b7662ea7ee79e96733202d868d0c1112feb285009a52ff702`.
+  - `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.exists_unique_maximalPiece_definition73AssembledTrajectory_of_empty`.
+
+Seven modules contain 795 lines / 38,613 bytes: fourteen public
+declarations (one equivalence definition and thirteen theorems), with no
+private declarations or generated public constructors. All seven ignored
+prototypes passed strict Lean with trust zero, warnings as errors and
+autoImplicit false. Repairs only normalize a literal real-time equality,
+make the original zero-time set membership explicit, name actual induction
+indices, and include the intended proof-only C855 premises. No mathematical
+premise or conclusion changes; no resource increase or linter disabling.
+Production, umbrella and stable-stage full verification evidence is
+recorded before the local checkpoint.
+
+Root retains sole production/compiler/registry/docs/Git ownership.
+The unrelated 41-line work-split insertion remains unstaged and unchanged.
+Both external worktrees are untouched; the existing ten-minute heartbeat
+remains active. No push, worker merge or usage reset is part of this node.
+
+C387 preflight and independent saved-blob receipt:
+- Base commit: `b6ef8e1b1e7cc16c4b32fabc08a3ba49dfca180e`.
+- Reviewed staged tree: `566377cd53cd0de942463c70cb128a52dadb560a`.
+- All seven production modules and the umbrella passed separate strict Lean
+  compilation: trust zero, warnings as errors, autoImplicit false, default
+  resources and eight empty logs.
+- The stable-stage full preflight passed all ten checks: 10,372 build jobs,
+  1,716 modules, 1,717 trust-audited Lean files, 3,496 internal import edges,
+  13,045 public axiom-audit declarations and 15,198 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c387.R3v0dT/verify-preflight.log`;
+  653 lines / 57,955 bytes; SHA256
+  `6a2a16f4c31f23fbbe5342695c77527b8b3ac9217ce72e3b4c4e93731a1713b2`.
+- Independent immutable saved-blob QA passed the exact fourteen-path scope,
+  seven source hashes, 795-line / 38,613-byte census, fourteen public names
+  (one definition and thirteen theorems), no private declarations, exact
+  duplicate-free registration, source fidelity and historical preservation.
+- Actual event equivalence, either-side incidence, global initial and
+  empty-line maximal pieces, suffix readers and inverse-clock covariance
+  were checked without claiming the complete reduction or indicator.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both external worktrees are untouched; no push or usage reset occurred.
+- The identical receipt is added to all four milestone documents. A final
+  stable-stage full verification and immutable receipt-delta QA are required
+  before the local checkpoint.
+
+
 ## CYCLE 386: actual assembled collisions and admissibility source map (2026-09-15)
 
 Based on verified C385 `67f122c`.
