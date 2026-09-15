@@ -451,8 +451,16 @@ records are retained. The complete current strict manifest SHA256 is
 Both public registries and the umbrella import cover the new batch.
 Independent reviews check the original-label sorting, incoming convention,
 sublevel-set transport, actual trajectory/contact/free-flight predicates,
-and polygon hypotheses. Full-verification results for this batch will be
-recorded in the final status-only update.
+and polygon hypotheses. All ten stages of `bash scripts/verify.sh` passed
+at `42ed339d31b9c5425f23f5b32816690eef2c93ae`: 10,463 build jobs,
+1,807 umbrella modules, 1,808 audited Lean files, 3,691 internal import edges,
+13,838 axiom-audited declarations, 15,991 blueprint declarations, and 20
+documentation files with 275 local links. Only `Classical.choice`,
+`Quot.sound`, and `propext` were used. The absent optional Examples target
+was explicitly skipped. Full-verification log SHA256:
+`5aca1ff56319503bcf43203af58880f9fe2096a08c1c02a8b267cc1f9ba74685`.
+The final status-only update is followed by source/strict-record, registry,
+documentation, branch-scope and clean-tree checks in `FINAL_POSTCHECK.txt`.
 
 Checkpoint 031 contains 251 Toy production sources and 1,749 explicit public
 declarations. All source hashes and strict trust-zero, warnings-as-errors,
