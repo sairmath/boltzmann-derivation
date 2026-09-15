@@ -1,3 +1,4 @@
+import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.Cutting.ToyLayerBonds
 import Boltzmann.Molecule.LinePathFromTraversalAlternatives
 
@@ -11,8 +12,7 @@ are counted by `v*_1`, because they meet at the lower atom, while the upper
 atom carrier and its cross-bond carrier are empty.
 
 The fixture checks ordinary incidence, four ports, full C-molecule structure,
-`NoTwoOvSegments`, layer well-formedness, forests, and zero exceptions. It
-It does not carry phase-space labels, the Definition-3.20 membership predicate,
+`NoTwoOvSegments`, layer well-formedness, forests, and zero exceptions. It does not carry phase-space labels, the Definition-3.20 membership predicate,
 or an initial cumulant set `H0`. It also
 DOES NOT satisfy the large crossing/small top-root numerical separation of
 Definition 11.23, and is not asserted to be a counterexample to the complete
@@ -268,6 +268,93 @@ theorem toy_layer_route_interface_obstruction :
     toyLowerOnly_crossingCount _, toyLowerOnly_crossingCount _,
     fun layer => toyLowerOnly_forest _, toyLowerOnly_no_exceptional,
     toyLowerOnly_count_eq_two, toyLowerOnly_no_cross⟩
+
+private abbrev toyLowerOnlyData : MoleculeData where
+  incidence := toyLowerOnlyRaw
+  layers := toyLowerOnlyLayers
+  links := ⟨fun link => Fin.elim0 link.val⟩
+
+private theorem toyLowerOnlyData_wellFormed : toyLowerOnlyData.WellFormed :=
+  ⟨toyLowerOnly_linePath, toyLowerOnly_twoTop, toyLowerOnly_twoBottom,
+    toyLowerOnly_parentAcyclic, toyLowerOnly_layer_wellFormed,
+    ⟨fun first => Fin.elim0 first.val, fun link => Fin.elim0 link.val,
+      fun link => Fin.elim0 link.val⟩⟩
+
+private theorem toyLowerOnlyData_clauseB (layer : AtomLayer toyLowerOnlyBounds) :
+    toyLowerOnlyData.Definition320ClauseBAt toyLowerOnlyData_wellFormed layer := by
+  constructor
+  · intro line _
+    right
+    exact (toyLowerOnly_crossings layer).symm ▸ Finset.mem_univ line
+  · intro component
+    let atom := Quotient.out component
+    have hatom : atom.1 = (⟨0⟩ : toyLowerOnlyRaw.Atom) := by
+      apply Identity.equivFin.injective
+      apply Fin.ext
+      have hbound := atom.1.val.isLt
+      change atom.1.val.val = 0
+      change atom.1.val.val < 1 at hbound
+      omega
+    exact ⟨⟨0⟩, (toyLowerOnly_crossings layer).symm ▸ Finset.mem_univ _,
+      atom.1, ⟨atom.2, Quotient.out_eq component⟩, hatom.symm ▸ toyLowerOnly_atom_on_line ⟨0⟩⟩
+
+private theorem toyLowerOnlyData_clauseD (layer : AtomLayer toyLowerOnlyBounds) :
+    toyLowerOnlyData.Definition320ClauseDAt toyLowerOnlyData_wellFormed layer := by
+  unfold MoleculeData.Definition320ClauseDAt
+  split_ifs with hbottom
+  · intro line _
+    left
+    let other : toyLowerOnlyRaw.Line :=
+      ⟨⟨1 - line.val.val, by change 1 - line.val.val < 2; have hline : line.val.val < 2 := line.val.isLt; omega⟩⟩
+    have hne : other ≠ line := by
+      intro heq
+      have hval := congrArg (fun l : toyLowerOnlyRaw.Line => l.val.val) heq
+      have hline : line.val.val < 2 := line.val.isLt
+      dsimp [other] at hval
+      omega
+    have hatom : (⟨0⟩ : toyLowerOnlyRaw.Atom) ∈ toyLowerOnlyLayers.atomsAt toyLowerOnlyBounds.bottom := by
+      simp [LayerData.atomsAt, toyLowerOnlyLayers, RawIncidence.atomFinset]
+    exact ⟨other, (toyLowerOnly_crossings _).symm ▸ Finset.mem_univ _, hne,
+      ⟨0⟩, ⟨0⟩, hatom, hatom, toyLowerOnly_atom_on_line line,
+      toyLowerOnly_atom_on_line other, Relation.EqvGen.refl _⟩
+  · refine ⟨toyLowerOnlyBounds.bottom, ?_, ?_⟩
+    · have hlo := layer.lower_le
+      have hhi := layer.le_upper
+      have hne : layer.1 ≠ 1 := by
+        intro heq
+        apply hbottom
+        exact Subtype.ext heq
+      change 1 ≤ layer.1 at hlo
+      change layer.1 ≤ 2 at hhi
+      change 1 + 1 = layer.1
+      omega
+    · intro line _
+      exact Or.inr (Or.inr ((toyLowerOnly_crossings _).symm ▸ Finset.mem_univ _))
+
+/-- Strengthened local interface diagnostic: even the exact original
+Definition 3.20(1b) and (1d) root clauses permit counted lines with no upper
+atom. This remains an interface obstruction: it does not assert the numerical
+selection inequalities, all of F-membership, or phase-space goodness. -/
+theorem toy_layer_route_rooted_interface_obstruction :
+    ∃ (data : MoleculeData) (hdata : data.WellFormed)
+      (orientation : data.incidence.BondOrientationWellFormed),
+      data.incidence.IsFull ∧ data.incidence.IsCMolecule ∧ data.incidence.NoTwoOvSegments ∧
+      data.incidence.linkCount = 0 ∧
+      (∀ layer, data.Definition320ClauseBAt hdata layer) ∧
+      (∀ layer, data.Definition320ClauseDAt hdata layer) ∧
+      data.layers.toyCrossingCount data.layers.bounds.top = 2 ∧
+      data.layers.toyExceptionalComponents orientation
+        (data.layers.toyMiddleAtoms data.layers.bounds.bottom data.layers.bounds.top)
+        (data.layers.linesCrossingAt data.layers.bounds.bottom) = ∅ ∧
+      data.layers.toyConnectionCount orientation data.layers.bounds.bottom
+        data.layers.bounds.top data.layers.bounds.bottom = 2 ∧
+      data.incidence.toyCrossBonds orientation
+        (data.layers.toyUpperAtoms data.layers.bounds.bottom data.layers.bounds.top)
+        (data.layers.atomsAt data.layers.bounds.bottom) = ∅ :=
+  ⟨toyLowerOnlyData, toyLowerOnlyData_wellFormed, toyLowerOnly_orientation,
+    toyLowerOnly_full, toyLowerOnly_C, toyLowerOnly_noTwo, rfl,
+    toyLowerOnlyData_clauseB, toyLowerOnlyData_clauseD, toyLowerOnly_crossingCount _,
+    toyLowerOnly_no_exceptional, toyLowerOnly_count_eq_two, toyLowerOnly_no_cross⟩
 
 end
 end Boltzmann.Molecule
