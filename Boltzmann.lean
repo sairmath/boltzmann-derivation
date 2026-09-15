@@ -765,6 +765,7 @@ import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
 import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
 import Boltzmann.HardSphere.FixedIncomingSecondOutgoingNullPullback
 import Boltzmann.HardSphere.FreeFlight
+import Boltzmann.HardSphere.FreeFlightVirtualPhase
 import Boltzmann.HardSphere.InteractionIndicators
 import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
@@ -1265,7 +1266,9 @@ import Boltzmann.Molecule.AssociatedIntegralFromGoverningCompatibility
 import Boltzmann.Molecule.AssociatedIntegralNaturality
 import Boltzmann.Molecule.AssociatedOperatorNaturality
 import Boltzmann.Molecule.AssociatedReductionAdjacency
+import Boltzmann.Molecule.AssociatedReductionClockOrigin
 import Boltzmann.Molecule.AssociatedReductionIsoTransport
+import Boltzmann.Molecule.AssociatedReductionVirtualPhases
 import Boltzmann.Molecule.AssociatedSupportNaturality
 import Boltzmann.Molecule.AssociatedTopologicalReduction
 import Boltzmann.Molecule.AssociatedTransport
@@ -1574,8 +1577,10 @@ import Boltzmann.Molecule.RootDescentLabels
 import Boltzmann.Molecule.Submolecule
 import Boltzmann.Molecule.TopologicalReduction
 import Boltzmann.Molecule.TrajectoryPieceEmbedding
+import Boltzmann.Molecule.TrajectoryPieceOutgoingVirtualPhase
 import Boltzmann.Molecule.TrajectoryPieceTransport
 import Boltzmann.Molecule.TrajectoryPieceUniqueness
+import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
 import Boltzmann.Spikes.CollisionKernel
 import Boltzmann.Spikes.FlowTotalization
 import Boltzmann.Spikes.GrandCanonical

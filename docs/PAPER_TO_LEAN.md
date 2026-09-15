@@ -19462,6 +19462,78 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 370: actual trajectory-phase source map (2026-09-14)
+
+Base: verified C369 commit `f79e7f3b8509961a1448a7e2e0a057a087c3437d`.
+Locked source: arXiv:2408.07818v3, equation (1.3), Definitions 3.7--3.8,
+equation (3.10), Remark 3.24, Definition 7.3 and Proposition 7.5,
+especially the actual incoming/outgoing phases in (7.15)--(7.16). Relevant
+complete printed-page context was reread in this continuous run; pages
+27--28 and 66 were rendered and visually checked. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Source dependency | Production module | Exact contribution |
+| --- | --- | --- |
+| (1.3), Definitions 3.7--3.8 | `HardSphere/FreeFlightVirtualPhase` | Exact free-flight/orbit equivalence, recovered virtual phase and nonempty-carrier uniqueness. |
+| Incoming phase in (7.15) | `Molecule/TrajectoryPieceVirtualPhaseContact` | Actual piece phase and bottom-germ formula, actual C/O bridge constructors. |
+| Definition 3.8 associated variables | `Molecule/AssociatedReductionVirtualPhases` | Canonical actual local-clock edge phases, O-serial invariance and all bottom-incidence readings. |
+| Outgoing phase in (1.2)/(7.15) | `Molecule/TrajectoryPieceOutgoingVirtualPhase` | Genuine top-germ phase limits and exact four-piece C serial output. |
+| (3.10), Remark 3.24, absolute layer bands | `Molecule/AssociatedReductionClockOrigin` | Explicit simultaneous phase/time origin transport, actual readings, closed bands and parent order. |
+
+Five modules contain 710 lines / 34,743 bytes and 28 explicit public
+declarations (six definitions and 22 theorems). The one private incoming
+continuity helper is excluded from the public ledgers. Root strictly
+compiled the five prototypes at default resources. C751 needed explicit
+velocity/free-transport unfolding; C752 needed explicit interval typing;
+C755 needed the correctly oriented addition-monotonicity proof. These were
+elaboration-only repairs, with no weakened statement or extra hypothesis.
+Production changes only scratch imports, except C751 which is byte-identical.
+Independent semantic reviews passed every module.
+
+These are pointwise representation bridges for ACTUAL supplied trajectory
+and reduction certificates, not existence of such certificates or measurable
+selection over trajectory space. Four-piece C laws still state their physical
+particle identities explicitly. A complete original molecule C-site consumer,
+prescribed-dynamics uniqueness/head-deletion equivalence, actual scheduled
+physical-indicator recursion, singular exceptional-set control, complete
+global Delta/E_* integral and (7.6) normalization remain open. The clock
+adapter neither resolves the independent printed (7.8) minus-sign issue nor
+identifies Q readings or removes InputSignIsolation premises. Closed layer
+bands do not become strict bands. No Proposition 7.5, Proposition 7.2 or
+Theorem 1 is claimed closed.
+
+Next construct the ordered actual collision pair from the reduction's two
+bottom incidences, prove strictness using only local left continuity, and
+consume the exact incoming/outgoing phase laws without extra alignment or
+global-admissibility premises. C756/C757 are separate ignored work toward
+that frontier and are excluded from this production census and freeze.
+Preserve the external cutting/Section-11 worktrees and the unrelated
+41-line work-split insertion unstaged. Root owns production integration,
+compilers and Git; no push, reset or new automation.
+
+C370 verification receipt: all five production files and the umbrella
+passed explicit --trust=0 compilation with warnings as errors and
+autoImplicit false; all six logs are empty. The staged ten-gate preflight
+passed: 10,264 build jobs; 1,608 modules; 1,609 trust-scanned Lean files;
+3,290 internal import edges; 12,621 axiom-audited declarations (only
+Classical.choice, Quot.sound and propext); 14,774 blueprint names;
+nineteen English documents; 380 link-checked files and eleven local links.
+The absent Examples target was explicitly skipped, not claimed compiled.
+
+Independent saved-blob QA passed the exact twelve-path staged tree, all
+28 public registrations, five frozen hashes and the sole private exclusion.
+C751 is byte-identical to its verified prototype; each other module changes
+only its one scratch import. No mathematical scope correction was needed.
+The unrelated work-split insertion remains the sole unstaged tracked change.
+
+Preflight log: 651 lines / 57,741 bytes, ending with
+`All local verification checks passed.`; SHA256:
+`25ac0f66a0f4b6e2dba46cdb64547970e638dce07755ceeb7582afd3ed133002`.
+After this receipt, rerun all gates and independent saved-blob review on the
+stable final staged index before the local checkpoint. The next actual
+C-site/pair and clock-covariance work, C756--C760, remains in ignored scratch
+and is excluded from this freeze and production verification claim.
+
 ## CYCLE 369: strict-time conditional-recursion source map (2026-09-14)
 
 Base: verified C368 commit `88920cc6789f0a290e790868331b5a831137918c`.
