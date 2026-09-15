@@ -32,15 +32,18 @@ The user resumed this task. The local thread heartbeat
 `section-11-toy-algorithms` is ACTIVE with a fifteen-minute interval.
 All work remains local to the milestone branch.
 
-The preceding verified continuation `15f792ce1bbcd445161fc01fd99f1970bbeb85ad`
-registered 181 production modules and 1,338 explicit public names. It
-attached the actual literal-Q selected branch to the same fixed-scale
-witness and exposed the literal good-33 count for every complete Model II
-execution. This continuation proves the exact local collision limitations
-of the explicit chain reader, using original atom ports and the existing
-C/O serial output rules. Three new production modules supply 24 additional
-explicit public declarations. The original no-loss Proposition 11.24
-conclusion remains separate.
+The preceding verified continuation `8502dbf43b45d4d73e70c927b9d043f00cc1aaf8`
+registered 184 production modules and 1,362 explicit public declarations.
+It proved the actual C/O local momentum rules and the precise local
+collision exclusion of the explicit chain reader. An independent source
+fidelity audit then identified a remaining Model II terminal-state coverage
+issue: the earlier universal wrapper required the upper trace to finish
+in the canonical selection state, whereas the last atom can already be
+cut in an active sweep or cleanup state. This continuation closes that
+empty-terminal trace scope while preserving the original supplied list.
+Two new production modules prove the normalization and the broader output
+and literal-goodness conclusions, with seven new public declarations.
+The original no-loss Proposition 11.24 conclusion remains separate.
 
 ## Source coverage
 
@@ -61,7 +64,7 @@ pointwise, not inferred from an aggregate identity.
 | Definition 11.13; Proposition 11.14 | `ToyPlus*`: fixed-X selection priorities, actual complete runs, elementary output, `count4 <= comp(X)`, and `count33 >= (|X|-1)/5 - comp(X)`. Positive `rho` is explicit where needed. |
 | Definition 11.15; Lemma 11.16 | `ToyModels`, `ToyComponents`, `ToyChildBound`, `ToyRelativeSelection`: Model II and an actual connected no-bottom selection with exactly two marked atoms, including the relative version on a current component. |
 | Definition 11.17 | `ToyThreeComp*`: fixed selected-region sweep, degree-two cleanup, actual whole one-mark component removal, and finite repeated selection on the current surviving forest. |
-| Proposition 11.19 | `ToyModelIIComplete`: an actual lower free-piece DOWN run followed by actual upper 3COMPUP; elementary nonempty outputs; exactly one `{4}`; at least `comp(X)/10` outputs of type `{33}`; every original atom occurs in exactly one output. `ToyModelIIAll.toy_proposition1119_all` proves the same literal conclusions for every supplied complete legal lower/upper execution; existence remains separately proved. |
+| Proposition 11.19 | `ToyModelIIComplete`: an actual lower free-piece DOWN run followed by actual upper 3COMPUP; elementary nonempty outputs; exactly one `{4}`; at least `comp(X)/10` outputs of type `{33}`; every original atom occurs in exactly one output. `ToyModelIIEmptyTerminal.toy_proposition1119_of_remaining_empty` proves the same literal conclusions for every supplied lower/upper execution with empty surviving carriers, in any reachable terminal phase; existence remains separately proved. |
 | Definitions 11.20--11.21; Proposition 11.22 | `ToyModels`, `ToyTwoConn*`: lower ancestor-focused DOWN with mandatory cross-pair priority, then upper UP. Every complete actual run is elementary, has exactly one `{4}` for positive `rho`, and has at least `twoConnections/2 >= c*|X|/2` outputs of type `{33}`. |
 | Definition 11.23 | `ToyLayerSelection`, `ToyLayerConnections`, `ToyLayerSource`, `ToyLayerBottom*`, `ToyLayerSelectionComplete*`, `ToyLayerFSource`: literal interval carriers and crossing lines, canonical empty H0, existing Definition 7.1 rho, pointwise bottom connectivity, and both actual successive maximum choices from existing exact F clauses and displayed source simplifications. Constants and layer-bound dependence remain explicit. |
 | Proposition 11.24 | `LabeledMolecule.toy_proposition1124_of_exactF_with_upper_incidence` in `ToyLayerProposition` combines actual source choices, both forests, free ends, direction, carrier partition, exceptional and component bounds, and the exact paired-bond lower bound. `ToyLayerEntry*` constructs the routes from actual connections/cycles. The additional premise is upper-atom incidence for each original counted line; its derivation from the full physical source remains unproved. |
@@ -76,7 +79,7 @@ pointwise, not inferred from an aggregate identity.
 | (11.5) | `ToyModelIPlus`: `comp(X) <= delta * |X|` with the ratio parameter supplied explicitly. |
 | (11.6)--(11.7) | `ToyPlusGain`, `ToyPlusFour`, `ToyPlusPotential`: the exact component error and stronger `count4 + splitCount <= comp(X)` bound, using actual cut markers. |
 | (11.8) | `ToyModelII`: the original `X`, its cardinality lower bound, and the explicit component-ratio inequality. |
-| (11.9) | `toy_proposition1119` and `toy_proposition1119_all`: exact `1/10` gain on the concatenated lower/upper chronological output list. `toy_equation1109_good_all` gives the literal good counter for every supplied complete execution. |
+| (11.9) | `toy_proposition1119_of_remaining_empty`: exact `1/10` gain on the original concatenated lower/upper chronological output list for every empty-survivor execution. `toy_equation1109_good_of_remaining_empty` gives the literal good counter on those same supplied traces, in any reachable terminal phase. |
 | (11.10) | `toyComponentPotential` in `ToyComponents`: the displayed `1/5` and `1/10` component potential on each actual surviving carrier. |
 | (11.11) | `ToyThreeCompLoopGain`, `ToyThreeCompPotentialForestGain`: the drop through an actual complete loop is paid for by that loop's actual `{33}` outputs. |
 | (11.12) | `ToyThreeCompEquation`: the exact maximum, including `max(1,(lambda-6)/2)`, from conservation of original atoms in the actual cuts. |
@@ -166,13 +169,15 @@ proves every original line has an atom and the actual empty-end set is empty
 under canonical H0 emptiness. An atom somewhere is distinct from the selected
 upper-atom premise below.
 
-### Model II complete-run quantifier closed
+### Model II complete-run quantifier and empty terminal states
 
 `toy_proposition1119` constructs a complete legal execution.
-`ToyModelIIAll.toy_proposition1119_all` now proves the exact source output
+`ToyModelIIAll.toy_proposition1119_all` proves the exact source output
 shapes, Four count one, ThirtyThree lower bound `comp(X)/10`, and each
-original atom once for every supplied complete legal lower/upper execution.
-No output, counting, or final-shape certificate is assumed.
+original atom once for every supplied lower execution with empty survivors
+and every supplied upper execution ending at `toyThreeCompInitial empty`.
+No output, counting, or final-shape certificate is assumed. The explicit
+canonical upper endpoint of that earlier theorem is part of its signature.
 
 `ToyModelIIAllDown` proves the actual lower free-piece DOWN guarantees.
 `ToyThreeCompAllSweep`, `ToyThreeCompAllCleanup`, and `ToyThreeCompAllOne`
@@ -203,6 +208,61 @@ original lower-before-upper typed list, elementary outputs, unique Four,
 and every original atom once are retained. This applies to a certified
 selected Q branch as to any supplied goodness support, with no new
 assumption about the complement or collision distribution.
+
+The independent source audit identified the need to include an upper
+trace that stops immediately after its last nonempty cut, before the
+administrative stage has reset. Such a trace may end in either sweep stage
+or in cleanup with an empty remaining carrier. The earlier canonical-end
+signature alone does not quantify over those representations. This is a
+terminal-state coverage issue, separate from the already proved gains.
+
+`ToyThreeCompRun.append_empty_terminal` in `ToyThreeCompTerminal` proves that
+every such actual trace extends to the canonical empty endpoint by at most
+two existing empty-cut transitions. Focus inclusion is propagated along
+the original run. Reachable selection states are canonical because the
+only transition entering that stage is `finishCleanup`; both sweep stages
+use `finishSweep` followed by `finishCleanup`, and cleanup needs just its
+last step. The proof assumes no graph invariant, output shape or counting
+estimate. The original states and cuts remain an unchanged prefix.
+The generic empty-suffix counter theorem requires a pointwise proof that
+the counted predicate is false on an empty cut before deducing count equality.
+
+`ToyModelIIEmptyTerminal` exposes the resulting broader public scope.
+`ToyThreeCompRun.complete_spec_of_remaining_empty` applies the established
+canonical-end theorem to that exact extension and removes the empty suffix
+from its Four and ThirtyThree counters. Elementarity restricts to the
+original prefix entries. `toyModelIIOutputs_each_atom_once_of_remaining_empty`
+uses the existing pointwise atom-accounting identity on the original run,
+so no aggregate count supplies atom membership. The final
+`toy_proposition1119_of_remaining_empty` proves elementary nonempty outputs,
+exactly one Four, the original `comp(X)/10` gain and each original atom once
+for arbitrary supplied lower and upper traces with empty surviving carriers.
+The conclusion is the original typed list `lower.map inl ++ upper.map inr`,
+not the extended list used internally in the proof.
+
+`toy_equation1109_good_of_remaining_empty` proves the same statement with
+the literal good counter on that same original list. It reuses the actual
+lower zero-33 theorem and pointwise legality-to-goodness on the supplied
+upper trace. The existing NoTwoOvSegments and source goodness hypotheses,
+all original phase carriers and constants, and support-wide witness order
+are retained. Thus the terminal-state limitation identified by the source
+audit is closed without requiring callers to execute administrative steps.
+
+### Source fidelity audit
+
+Independent reviews compare Definitions 11.1--11.23, the requested lemmas
+and propositions, and equations (11.2)--(11.20) against the locked printed
+pages. They check the original operation priorities, chronological output
+carriers, fixed support-wide witnesses, explicit constants and quantifiers.
+The Model I/UP/I-plus review found no additional semantic mismatch. The
+Model II/III review identified the empty upper terminal coverage above;
+the original typed lower-before-upper order and numerical gains are
+unchanged. The layer-selection review confirmed the exact interval
+endpoints and successive maxima, and retained the separately documented
+Proposition 11.24 upper-incidence obstacle. The reports are included with
+this continuation's external verification artifacts. A missing convenience
+corollary of an already available pointwise port law is not recorded as a
+new structural assumption or a new mathematical obstruction.
 
 ### Complete temporal components: root bound proved
 
@@ -551,122 +611,22 @@ necessarily exclude the diagnostic.
 
 ## Verification and commit records
 
-This is a verified continuation checkpoint. The unconditional source
-Proposition 11.24 remains open for the precise reason above; the local
-15-minute heartbeat remains active to continue the outstanding proof work.
+The two new production modules passed individual strict compilation with
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`. Their source and
+successful log hashes have been checked. Unified strict checks and the
+complete verification script are pending this integration checkpoint.
+All workers have stopped production edits and Lean object writes.
 
-`bash scripts/verify.sh` passed all ten stages with exit code 0 at commit
-`80b61104cd3643c1ed98cf4be53db3eaed2a50cf`. Its successful log includes:
-
-- Build completed successfully (10386 jobs).
-- Umbrella import check passed (1730 modules).
-- Trust audit passed (1731 Lean files).
-- Import-layer check passed (1730 modules, 3512 internal edges).
-- Axiom audit passed (13414 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
-- English-documentation check passed (20 files).
-- Documentation-link check passed (20 files, 195 local links).
-- Blueprint declaration check passed (15567 declarations).
-
-All 184 production sources match successful executions of
-`lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
-The consolidated manifest rechecks the source and log hashes of all 181
-unchanged modules from the preceding checkpoint, then records a fresh
-strict compile of every new continuation module. No production source
-changed during its strict check. The full build ran after strict checks,
-with all workers frozen and no concurrent Lean object writes.
-
-The optional Examples target is absent, as reported by the existing script;
-the separate per-production-file strict checks cover every Toy module.
-The public audit admits only Classical.choice, Quot.sound and propext.
-No project axiom is introduced. This status-only commit preserves the
-production, umbrella and registry content that the full script verified;
-documentation, imports, source/log hashes, registry inventory, allowed
-scope and a clean working tree are checked after recording it.
-
-Current local artifacts are in
-`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-007`.
-They contain the complete commit sequence, all 184 source hashes,
-all 1362 explicit public declarations, the strict manifest and
-verification logs. Earlier manifest-referenced logs remain in their
-original verification directories. Source review reports are snapshots;
-their stated historical limitations are superseded only by the specific
-new theorems recorded in this status.
-
-| Artifact | SHA256 |
-| --- | --- |
-| `full-verify.log` | `32c7f8a470039e0f34e1a57d4dba21ab7d4ffd19cd88ed273afbcfba64cfc657` |
-| `production-strict-manifest.json` | `15280fd833c38c537da19c868ca995cc6219d1bad106429abe2dfbcba422c1c9` |
-| `production-strict-run.log` | `666baf5de1c8ad4f5bac953f46cb4d7c1efc54b1ab69633425ab518361f03ed1` |
-
-### Commit sequence through source integration
-
-The artifact `commits.txt` also records the later status-only checkpoint commit.
-
-| Commit | Change |
-| --- | --- |
-| `88782f1` | Add toy model incidence carriers, UP runs, and no-bottom selection |
-| `df77e6f` | Add connected-cut boundary proof and exact toy main operation order |
-| `4ddfcbd` | Construct layer selection, component counting maps, and two-connection runs |
-| `172dee4` | Prove toy UP sigma conservation and complete thirty-three criterion |
-| `1fe1c34` | Prove greedy restoration, localized three-component sweeps, and DOWN transport |
-| `4d249dd` | Derive exact forest potential changes, closure runs, and layer path bounds |
-| `312b495` | Complete Proposition 11.7 with actual runs, elementary outputs, and exact counting |
-| `d61c9e5` | Complete Model III with actual two-child counting and unique degree-four output |
-| `daa9cfc` | Prove equation 11.12 by conservation of actual original-atom cuts |
-| `3645e61` | Complete Model I plus with exact component error and finite actual runs |
-| `7488b39` | Prove retained-component potential bounds and relative two-mark selection |
-| `fe0d43a` | Derive layer root paths from exact source clauses and document remaining interfaces |
-| `33f9280` | Prove whole-component cleanup and exact forest loop potential estimates |
-| `c1926c9` | Construct free-piece DOWN and complete upper forest iteration for Model II |
-| `3b16844` | Complete Model II with ordered actual phases and exact original-atom partition |
-| `fa56a3a` | Verify actual layer counts and expose the precise paired-bond route obstruction |
-| `db0dda6` | Prove nested free-macro refinement semantics and exact output count transport |
-| `7ab6a38` | Register toy modules and public declarations with independent Section 11 status |
-| `8cb66ba` | Record full verification hashes and exact remaining Section 11 source interfaces |
-| `327ff11` | Derive toy upper layer selection from the canonical source rho |
-| `39c32da` | Attach literal support goodness to the actual toy output counters |
-| `f15749b` | Derive bottom crossing connectivity from the original layer clauses |
-| `9e8ff05` | Close source layer maxima and selected forest component bounds |
-| `768eef2` | Attach exact F carriers and actual nested good-output semantics |
-| `9ae1713` | Construct actual cycle and connection routes for the conditional source paired-bond bound |
-| `43b135b` | Verify exact finite F membership and quantified upper-incidence obstruction |
-| `25dec8c` | Register complete toy source bridges and document the exact remaining incidence premise |
-| `28a58b3` | Record final strict and full verification with precise Section 11 source limits |
-| `234de35` | Prove fixed-scale exact F diagnostics and original-reader goodness criterion |
-| `f8e84eb` | Construct strict chain times and pointwise missing upper-atom witnesses |
-| `78cd0be` | Combine actual selected-scale diagnostics and derive physical trajectory readers |
-| `26887bb` | Register Section 11 continuation and precise source support frontier |
-| `9f4a774` | Record verified Section 11 continuation and exact remaining source obligation |
-| `ff943ec` | Save strict-checked Section 11 universal-run and temporal-carrier pause checkpoint |
-| `d2b4193` | Prove actual round gain and complete counts for every legal 3COMPUP run |
-| `971981d` | Prove Proposition 11.19 for every supplied complete Model II execution |
-| `090769e` | Attach complete interval component bounds to the actual source layer choices |
-| `73da1a8` | Register universal Model II and temporal component source results |
-| `f51d295` | Record universal Model II verification and the exact remaining layer incidence obstacle |
-| `82c6f8e` | Construct original component witnesses and paired entries for retained crossing lines |
-| `1a689a9` | Prove pointwise incidence loss without replacing the original selected crossing count |
-| `358746c` | Register original-line loss accounting and precise remaining source obligations |
-| `0c51c6a` | Record verified counted-line loss maps and the unchanged exact source obligation |
-| `0a11e41` | Prove the original atom and particle logarithmic bounds with fixed scale quantifiers |
-| `dd3e95e` | Construct the actual top-prefix cycle and every finite chain root alternative |
-| `2928bb0` | Certify nonempty all-33 reader goodness with the exact original chain times |
-| `bb2da0a` | Keep exact selected scales, logarithmic sizes, and nonempty reader goodness on one epsilon |
-| `e94afe2` | Register finite chain size, root alternatives, and simultaneous reader goodness |
-| `64bfa2b` | Record verified finite size, root-cycle, and goodness scope checks |
-| `b335dc6` | Prove actual-coordinate Q splitting and selected support goodness |
-| `9cac65e` | Evaluate the original chain Q input and characterize its selected branch support |
-| `b87d82e` | Expose the literal good-33 gain for every complete Model II execution |
-| `fe26d25` | Preserve the exact selected-scale witness on every given literal Q branch |
-| `cda061c` | Register actual Q branch support and all-run literal good counts |
-| `15f792c` | Record verified actual Q splitting and its precise nonvanishing condition |
-| `0969cb5` | Prove exact momentum defect on every actual lower-chain branch presentation |
-| `010a5f5` | Prove momentum concentration for the original C and O local kernels |
-| `9480f79` | Exclude the explicit chain reader from its actual local collision fibers |
-| `80b6110` | Register actual local collision limits and preserve the open source incidence obligation |
+The preceding complete verification passed at source commit
+`80b61104cd3643c1ed98cf4be53db3eaed2a50cf`; its status-only checkpoint is
+`8502dbf43b45d4d73e70c927b9d043f00cc1aaf8`. The preceding full-log SHA256 is
+`32c7f8a470039e0f34e1a57d4dba21ab7d4ffd19cd88ed273afbcfba64cfc657`.
+That historical result does not certify the two new modules. The current
+continuation's full verification will be recorded separately after it runs.
 
 ## Source and explicit public declaration inventory
 
-The 184 production modules below declare 1362 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 186 production modules below declare 1369 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyBasic.lean
 
@@ -2243,6 +2203,17 @@ Boltzmann.Molecule.RawIncidence.toyModelII_lower_outputs_all
 Boltzmann.Molecule.RawIncidence.toy_proposition1119
 ```
 
+### ToyModelIIEmptyTerminal.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyModelIIEmptyTerminal.lean) | SHA256: `a78504a495ef8cc422fe5a62f2f68ea7197255d505736577e0a6168699ea2bff`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.complete_spec_of_remaining_empty
+Boltzmann.Molecule.RawIncidence.toyModelIIOutputs_each_atom_once_of_remaining_empty
+Boltzmann.Molecule.RawIncidence.toy_proposition1119_of_remaining_empty
+Boltzmann.Molecule.RawIncidence.toy_equation1109_good_of_remaining_empty
+```
+
 ### ToyModelIILower.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyModelIILower.lean) | SHA256: `a074d35e057a7762a362a5d941c8c2ac8710db978b07d853cf15d818671fb1a1`
@@ -2986,6 +2957,16 @@ Boltzmann.Molecule.RawIncidence.toyThreeClosure_outside_degree_ge_three
 Boltzmann.Molecule.RawIncidence.toyThreeComp_upStep_cut_subset_closure
 Boltzmann.Molecule.RawIncidence.toy_old_three_adjacent_cut_le_two
 Boltzmann.Molecule.RawIncidence.toyThreeClosure_removed_after_region_and_twos
+```
+
+### ToyThreeCompTerminal.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyThreeCompTerminal.lean) | SHA256: `f34206e54bab824921ffc71ba5838914a3aadada1b6ccb6caf5eef9f9651ef83`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.focus_subset
+Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.append_empty_terminal
+Boltzmann.Molecule.RawIncidence.toyThreeComp_count_append_empty
 ```
 
 ### ToyThreeCompTrace.lean

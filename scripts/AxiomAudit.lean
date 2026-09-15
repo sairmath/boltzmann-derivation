@@ -13275,6 +13275,10 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelII_lower_output_atom_count
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelII_lower_outputs_all
 #print axioms Boltzmann.Molecule.RawIncidence.toy_proposition1119
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.complete_spec_of_remaining_empty
+#print axioms Boltzmann.Molecule.RawIncidence.toyModelIIOutputs_each_atom_once_of_remaining_empty
+#print axioms Boltzmann.Molecule.RawIncidence.toy_proposition1119_of_remaining_empty
+#print axioms Boltzmann.Molecule.RawIncidence.toy_equation1109_good_of_remaining_empty
 #print axioms Boltzmann.Molecule.RawIncidence.toyUpCutAtomCount_singleton
 #print axioms Boltzmann.Molecule.RawIncidence.ToyUpRun.each_atom_once
 #print axioms Boltzmann.Molecule.RawIncidence.toyFreePiece_down_exists
@@ -13642,6 +13646,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toyThreeComp_upStep_cut_subset_closure
 #print axioms Boltzmann.Molecule.RawIncidence.toy_old_three_adjacent_cut_le_two
 #print axioms Boltzmann.Molecule.RawIncidence.toyThreeClosure_removed_after_region_and_twos
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.focus_subset
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.append_empty_terminal
+#print axioms Boltzmann.Molecule.RawIncidence.toyThreeComp_count_append_empty
 #print axioms Boltzmann.Molecule.RawIncidence.ToyUpRun.append
 #print axioms Boltzmann.Molecule.RawIncidence.ToyUpRun.retarget_empty_focus
 #print axioms Boltzmann.Molecule.RawIncidence.toyThreeComp_exact_closure_trace_exists
