@@ -40,13 +40,16 @@ theorem exists_initial_regularCheckpoint (hε : 0 < ε) (default : Fin N)
     exists_regular_initialSeed hε default Pro Z regular
   have htime : Real.toNNReal (a : ℝ) = ⟨(a : ℝ), ha.le⟩ :=
     Subtype.ext (Real.coe_toNNReal _ ha.le)
-  refine ⟨p, hinitial, a, ha, hsample, ?_, ?_, ?_⟩
+  refine ⟨p, hinitial, a, ha, hsample, ?_, ?_, ?_, ?_⟩
   · simpa only [htime] using endpoint
   · rw [htime]
     exact correct
   · rw [htime]
     intro t ht i j _ ω contact
     exact False.elim (noContact t ht i j (contactAtNormal_dist hε.le contact))
+  · rw [htime]
+    intro t ht i j _ _ _ _ contact _
+    exact False.elim (noContact t ht i j contact)
 
 /-- The exact phase initial condition is preserved through any finite
 chain of actual physical collision extensions. -/
@@ -116,12 +119,13 @@ open scoped NNReal
 proved-null rational-word exceptional set, for every governing property.
 The resulting path has no grazing contacts, even at disabled overlaps.
 The empty particle system is constructed separately and asks for no label. -/
-theorem exists_modifiedDynamicsCertificate_of_notMem_dynamicalExceptionalSet
+theorem exists_modifiedDynamicsCertificate_contactRegular_of_notMem_dynamicalExceptionalSet
     {d N : ℕ} {ε : ℝ} (hd : 2 ≤ d) (hε : 0 < ε)
     (Pro : ModifiedGoverningProperty d N ε) (Z : Boltzmann.Configuration d N)
     (regular : Z ∉ alexanderDynamicalExceptionalSet d N ε) :
     ∃ certificate : ModifiedDynamicsCertificate ε Pro Z,
       (∀ t : ℝ≥0, HasNoGrazingContact ε (certificate.trajectory t)) ∧
+      (∀ t : ℝ≥0, HasUniqueContactPair ε (certificate.trajectory t)) ∧
       SatisfiesBFKCollisionBound ε certificate.trajectory := by
   cases N with
   | zero =>
@@ -132,7 +136,9 @@ theorem exists_modifiedDynamicsCertificate_of_notMem_dynamicalExceptionalSet
         · rintro ⟨i, _, _, _⟩
           exact Fin.elim0 i
         · exact fun h => False.elim h
-      refine ⟨c, ?_, c.admissible, ?_, ?_⟩
+      refine ⟨c, ?_, ?_, c.admissible, ?_, ?_⟩
+      · intro t i
+        exact Fin.elim0 i
       · intro t i
         exact Fin.elim0 i
       · rw [htimes]
@@ -144,9 +150,43 @@ theorem exists_modifiedDynamicsCertificate_of_notMem_dynamicalExceptionalSet
         ⟨0, Nat.zero_lt_succ n⟩ Pro Z regular
       obtain ⟨q, hzero, hq, gate⟩ := exists_terminal_regularPhysicalTrajectory hε Pro p checkpoint
       refine ⟨q.modifiedDynamicsCertificateOfGlobalGate hd hε Pro Z (hzero.trans initial) gate,
-        fun t => HasRegularCheckpoint.noGrazingContact hε hq t, ?_⟩
+        fun t => HasRegularCheckpoint.noGrazingContact hε hq t,
+        fun t => HasRegularCheckpoint.uniqueContactPair hε hq t, ?_⟩
       exact satisfiesBFKCollisionBound_of_freeFlight_regular hε q.rawTrajectory_freeFlight
         q.rawTrajectory_regularTrajectoryOn
+
+/-- The original nongrazing existence interface follows by forgetting
+only the additional proved geometric contact-uniqueness conclusion. -/
+theorem exists_modifiedDynamicsCertificate_of_notMem_dynamicalExceptionalSet
+    {d N : ℕ} {ε : ℝ} (hd : 2 ≤ d) (hε : 0 < ε)
+    (Pro : ModifiedGoverningProperty d N ε) (Z : Boltzmann.Configuration d N)
+    (regular : Z ∉ alexanderDynamicalExceptionalSet d N ε) :
+    ∃ certificate : ModifiedDynamicsCertificate ε Pro Z,
+      (∀ t : ℝ≥0, HasNoGrazingContact ε (certificate.trajectory t)) ∧
+      SatisfiesBFKCollisionBound ε certificate.trajectory := by
+  obtain ⟨certificate, nongrazing, _, bound⟩ :=
+    exists_modifiedDynamicsCertificate_contactRegular_of_notMem_dynamicalExceptionalSet
+      hd hε Pro Z regular
+  exact ⟨certificate, nongrazing, bound⟩
+
+/-- One explicit conull set produces a global actual trajectory with
+unique geometric contact pairs, nongrazing contacts, and the BFK bound for
+every governing property, without a contact-regularity source premise. -/
+theorem ae_exists_modifiedDynamicsCertificate_contactRegular
+    {d N : ℕ} {ε : ℝ} (hd : 2 ≤ d) (hε : 0 < ε)
+    (Pro : ModifiedGoverningProperty d N ε) :
+    ∀ᵐ Z : Boltzmann.Configuration d N ∂volume,
+      ∃ certificate : ModifiedDynamicsCertificate ε Pro Z,
+        (∀ t : ℝ≥0, HasNoGrazingContact ε (certificate.trajectory t)) ∧
+        (∀ t : ℝ≥0, HasUniqueContactPair ε (certificate.trajectory t)) ∧
+        SatisfiesBFKCollisionBound ε certificate.trajectory := by
+  have he : ∀ᵐ Z : Boltzmann.Configuration d N ∂volume,
+      Z ∉ alexanderDynamicalExceptionalSet d N ε := by
+    rw [ae_iff]
+    simpa using volume_alexanderDynamicalExceptionalSet hε
+  exact he.mono (fun Z hZ =>
+    exists_modifiedDynamicsCertificate_contactRegular_of_notMem_dynamicalExceptionalSet
+      hd hε Pro Z hZ)
 
 /-- Almost every initial phase point has an actual global modified
 trajectory with no grazing contacts, with a single exceptional set that

@@ -9,6 +9,11 @@ formalization scope are recorded in
 [the Alexander/BFK source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
 The arXiv v3 PDF hash below was rechecked for this work.
 
+The 2026-09-15 continuation rechecked the same three source hashes and
+reread the original/extended-flow conventions and Appendix A. Page 35 was
+also rendered for visual verification of Remark 4.2 and Proposition 4.5.
+No source text or paper version was changed.
+
 | Field | Value |
 |---|---|
 | Title | Long time derivation of the Boltzmann equation from hard sphere dynamics |

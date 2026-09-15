@@ -240,6 +240,92 @@ event times, supplied branch cover, or governing-rule measurability premise
 is used. No global measurable-map claim for arbitrary governing rules is
 inferred from null-set pullback alone.
 
+## Continuation: separation, original trajectories, and E-flow restart
+
+The continuation starts from the verified and pushed checkpoint
+`32336f6a86081ea1e060c7a6ec2e807b591b4be8` on the same isolated branch.
+The supplied LaTeX files and locked v3 PDF retain their source hashes.
+The source review rereads Definition 1.1 and Proposition 1.2 (pages 3--4),
+Definition 4.1, Remark 4.2 and Proposition 4.5 (page 35, also visually
+checked), the complete relevant Appendix A proof (pages 186--188), and the
+complete supplied `Alexander.tex`. No parallel main-line work is imported.
+
+`AlexanderContactRegularity` strengthens the actual construction invariant
+with unique geometric contact pairs, not merely unique velocity jumps.
+The contact-free seed proves the new prefix field. Actual closed-prefix
+equality, affine restart bad-set exclusion, and the postcollision gap
+preserve it through each append. The entire real-time final tail is
+covered by the multiple-contact exceptional-set exclusion. The stronger
+global existence theorem returns this invariant alongside nongrazing and
+the BFK bound; the old existence signatures remain compatible wrappers.
+
+`AlexanderExtendedSeparation` proves Remark 4.2 for every E-certificate
+whose initial state lies outside the explicit constructed exceptional set.
+An actual collision uses its real outgoing affine germ and reflection
+sign reversal. At a noncollision contact the constant-true E-gate forces
+strict outward normal velocity. Geometric pair uniqueness covers both
+orientations and prevents a different simultaneous contact from being
+silently ignored. `AlexanderSeparationContinuation` propagates the local
+boundary inequality by continuous induction. Thus once an actual pair
+has distance at least the positive diameter, it stays separated at every
+later time; initial nonoverlap implies global nonoverlap. Separation is a
+conclusion, not a new certificate field.
+
+`AlexanderOriginalTrajectory` uses that nonoverlap result to prove the
+literal Definition 1.1 contact trigger. At time zero the explicit good set
+excludes contact. At positive time a noncollision contact would be a
+differentiable local minimum of squared pair distance, contradicting the
+constructed nongrazing condition. Actual event-pair uniqueness and the
+positive-diameter normal equation identify the exact ordered collision.
+The resulting original trajectories retain incoming values, the pointwise
+free-flight equation, no simultaneous original collisions, and the BFK
+bound on the actual original collision carrier. This is not yet an
+original measurable flow or uniqueness against every possible original
+trajectory.
+
+`AlexanderExtendedTimeShift` constructs an actual E-certificate restarted
+at any nonnegative time, including an incoming collision state. Left
+continuity proves that an event's velocity discontinuity is not lost when
+it becomes the new time-zero endpoint. The pointwise within-derivative law
+and genuine free-flight pieces are transported explicitly. There is no
+same-rule time-shift claim for arbitrary history-dependent governing gates.
+
+`AlexanderExtendedSemigroup` distinguishes two regular representatives.
+For the original explicit exceptional-set construction, the E-flow law
+holds almost everywhere for each fixed restart time, simultaneously for
+all later observation times. Its exceptional set removes initial contacts
+and must not be asserted invariant at collision times. Separately, the
+constant-true E-gate proves nongrazing for every existing E-certificate;
+existence therefore implies uniqueness. The exact well-defined-state set
+is forward invariant by actual restart certificates. Its selected flow,
+extended stationarily on its null complement, satisfies the raw semigroup
+law for every state and every two nonnegative times. No physical
+certificate is supplied on that complement. Measurability, invertibility,
+volume preservation, and the operator law do not follow merely from this
+raw semigroup theorem. The paper explicitly does not assert a semigroup
+law for general T-dynamics.
+
+`AlexanderRegularFibers` proves that every concrete rational branch word
+is injective on its exact chronological domain and that each fiber of the
+original computational modified-flow representative is countable. Its
+physical representation supplies the countable cover; the exceptional
+stationary fallback contributes at most the target point. This holds for
+each exact governing rule without assuming that its state-dependent
+choice is measurable. It does not assert global E-map injectivity,
+measurable branch partition, or integral preservation. In particular,
+fiber countability is not transferred to a different representative merely
+from almost-everywhere equality.
+
+`AlexanderRegularTransfer` defines the exact nonnegative fiber-summing
+operator for a regular realization's explicit raw flow, without the
+impossible old total-certified interface. A genuine equivalence sends each
+preimage of a composition to its actual intermediate state and its
+preimage under the first map. ENNReal sigma summation then proves the
+nonnegative operator semigroup for the invariant E-representative,
+retaining every distinct preimage. This proves neither signed summability
+nor the integral identity, and makes no operator-equality claim between
+representatives based solely on almost-everywhere equality of their maps.
+
 ## Remaining integration obligations
 
 This record distinguishes proved finite-path geometry from existence of
@@ -251,9 +337,10 @@ separate proofs or exact integration:
   the fiber-summing transfer-operator integral identity. The actual
   countable representation, fixed-time nullity, single-collision Jacobian,
   local volume preservation, inverse and null-set transport are proved.
-- Ordinary-flow and modified-flow consumers, including the separate
-  Definition 1.1 collision convention, the source flow/semigroup and
-  transfer-operator statements, and the collision-quotient smooth atlas.
+- The full original measurable flow, arbitrary-original-trajectory
+  uniqueness, the transfer-operator statements, and the collision-quotient
+  smooth atlas. The actual Definition 1.1 trajectory bridge and the raw
+  E-semigroup are now separate proved steps, not these stronger claims.
 - Migration away from the impossible total-certified E-realization
   interface wherever a nonvacuous almost-everywhere result is required.
 
@@ -280,6 +367,37 @@ Neither complete Proposition 1.2 nor complete Proposition 4.5 is frozen by
 this record. No Section 12, Proposition 7.2, or parallel-work ownership file
 is part of this change.
 
+### Next exact proof obligations
+
+The next measurable-partition step is recognition of actual E-events, not
+an arbitrary selection from the rational-word cover. `oneCollisionDomain`
+checks only the chosen pair; by itself it permits words that skip an
+earlier enabled collision of another pair. Source uniqueness does not turn
+this larger relation into the E-flow graph. A finite Borel test should
+characterize a strictly incoming affine contact by positive relative speed
+squared, positive discriminant, and equality with `oneCollisionTime`, then
+compare these roots over the finite canonical unordered-pair carrier.
+Compose genuinely recognized steps, prove actual prefix realization, and
+disjointify the resulting Borel observation branches. At a collision
+observation time, only events strictly before that time may be reflected.
+
+There is a separate summability interface boundary. A countable measurable
+injective volume-preserving branch partition and an integrable signed input
+imply almost-everywhere fiber summability, not summability at every target.
+The old `ModifiedFlowFiberSummable` and associated L1 witnesses demand the
+latter. As a dependency counterexample (not an E-dynamics counterexample),
+fractional-part transport on the real line has translation branches
+`[n,n+1)`, while the integrable function equal to one on the integers and
+zero elsewhere has a divergent fiber series at zero. Closing that interface
+therefore requires actual finite E fibers, or an explicit source-justified
+AE-operator migration; countability alone is insufficient. A concrete
+finite-fiber route is unique backward reconstruction from an endpoint and
+a collision-label word whose length is bounded by the proved BFK theorem.
+The newly added exact-well-defined representative does not yet have an
+all-state BFK theorem on its additional certified states, so this bound
+must not be transferred from the computational representative by AE
+equality alone.
+
 ## Verification and handoff
 
 ### Exact assumption boundary
@@ -291,6 +409,12 @@ is part of this change.
 | Constructed global modified trajectory | `2 <= d`, `0 < epsilon`, the exact `ModifiedGoverningProperty`, and an initial point outside `alexanderDynamicalExceptionalSet`. The null set is constructed and independent of the governing property; existence, global nongrazing and the BFK bound are conclusions. |
 | AE modified well-definedness and fixed-time nullity | `2 <= d`, positive diameter, the exact supplied governing property, and a fixed nonnegative observation time for the nullity result. There is no existence, uniqueness, collision-count, branch-cover or measurability premise. |
 | Actual one-collision volume preservation | Positive diameter, distinct ordered labels, the explicit branch and its exact open source domain; the codomain measure is restricted to the proved inverse domain. The branch differentiates its own contact time and normal. |
+| One-way E separation | An actual `ExtendedDynamicsCertificate`, an initial point outside the explicit dynamical exceptional set, a distinct pair, and ordered nonnegative times. Separation at the first time implies separation at the second. Initial nonoverlap is required only for the nonoverlap corollary. |
+| AE original trajectory existence | Only `2 <= d` and positive diameter; initial states are measured by volume restricted to the literal `nonoverlapSet`. An actual `OriginalHardSphereTrajectory`, no simultaneous collisions, and the original BFK bound are conclusions, not inputs. |
+| Exact E time shift | An actual E-certificate and a nonnegative restart time. Incoming collision values, ordered normals, particle discontinuities, and pointwise derivatives are retained, including at the new zero endpoint. |
+| E raw semigroup | `2 <= d` and positive diameter. The exact well-defined domain is forward invariant; the complement is null and receives only a raw stationary fallback, not a physical certificate. The computational representative instead has the precise quantifiers `forall s, almost every Z, forall t`. |
+| Countable computational-flow fibers | `2 <= d`, positive diameter, the exact governing property, a fixed nonnegative time, and a target configuration. Actual finite rational representation and branch injectivity prove countability, without a supplied branch-cover premise. This is not a claim about every fiber of the different exact-well-defined representative. |
+| Nonnegative fiber operator semigroup | `2 <= d`, positive diameter, nonnegative times, and an arbitrary ENNReal-valued input. The exact-well-defined E representative's actual fibers are used; no finiteness, signed summability, measurability, or integral premise is needed for this algebraic counterpart. |
 
 All spatial carriers are Euclidean. No torus conclusion, complete
 Alexander-thesis formalization, collision-quotient smooth atlas, or full
@@ -298,7 +422,9 @@ Proposition 1.2/4.5 conclusion is implied by the local-volume theorem.
 The [declaration inventory](ALEXANDER_BFK_DECLARATIONS.md) records each
 source hash and links every explicit public signature.
 
-All 51 task-owned Lean modules passed per-file compilation with
+### Verified starting checkpoint `32336f6`
+
+At that checkpoint, all 51 task-owned Lean modules passed per-file compilation with
 `lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
 They also passed individual Lake builds in import order; the recorded
 module hashes were rechecked against all final source files without any
@@ -332,3 +458,52 @@ Author and committer identities are both
 `sairmath <math@sair.foundation>`. This is a verified partial source-input
 milestone, not a claim that both supplied proof texts, full Proposition
 1.2, or full Proposition 4.5 have been discharged.
+
+### Verified continuation after `32336f6`
+
+This continuation adds eight modules, strengthens two existing construction
+modules, and registers 51 new public declarations. The complete task-owned
+inventory now contains 59 modules and 478 explicit public declarations;
+each declaration occurs exactly once in each registry. Every touched
+HardSphere source and the umbrella passed individual compilation with
+`lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
+The unchanged downstream well-definedness and fixed-time-nullity modules
+were also strictly recompiled. The full gate strictly compiled the tracked
+axiom audit with the same options. Commands, source hashes and exit codes
+are preserved in the [strict verification evidence](ALEXANDER_BFK_CONTINUATION_STRICT.json).
+
+The unchanged `./scripts/verify.sh` passed with exit code zero in
+394.510 seconds:
+
+| Gate | Result |
+|---|---|
+| Full build | Passed, 10,104 build jobs |
+| Generated umbrella | Passed, 1,448 modules |
+| Incomplete-proof and trust scan | Passed, 1,449 Lean files |
+| Import layers and acyclicity | Passed, 1,448 modules and 3,017 internal edges |
+| Trust-zero public axiom audit | Passed, 9,703 declarations; only `Classical.choice`, `Quot.sound`, `propext` |
+| English documentation | Passed, 21 files |
+| Documentation links | Passed, 498 local links before the evidence-only additions |
+| Blueprint declarations | Passed, 11,856 declarations |
+| Explicit examples | No `Boltzmann/Examples.lean` exists; the unchanged script's skip applies |
+| Generated/dependency cleanliness | Passed |
+
+The [complete continuation log](ALEXANDER_BFK_CONTINUATION_VERIFY.log) has
+SHA-256 `db302d054d5bf2e1b5383a063ef08d8e3fb8549bb1e199e0913efa74f3e3d2a1`.
+Only evidence and handoff documentation are added after the successful gate;
+English, local links, registry uniqueness and all manifest hashes are
+checked again before commit. No Lean source changes after this gate.
+The declaration inventory and file manifest refer to this continuation,
+while the earlier full verification log remains historical evidence for
+`32336f6`. Author and committer remain
+`sairmath <math@sair.foundation>`.
+
+The next autonomous step is the closed-E-gate local-finiteness bridge and
+actual backward collision reconstruction, followed by finite-fiber and
+measurable-branch integration. Reflected collision words must use `[0,T)`:
+an incoming collision at zero has already changed positive-time endpoints,
+whereas the observation-time collision has not changed its incoming value.
+Original-trajectory uniqueness must compare with an arbitrary literal
+original trajectory, not assume that candidate is a modified certificate.
+The remaining source obligations above stay open; this verified checkpoint
+does not pause or complete the continuing source-input task.
