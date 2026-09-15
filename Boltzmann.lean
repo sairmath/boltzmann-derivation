@@ -1497,6 +1497,7 @@ import Boltzmann.Molecule.Parent
 import Boltzmann.Molecule.ParticleLine
 import Boltzmann.Molecule.PhysicalLabelIsomorphism
 import Boltzmann.Molecule.PrescribedReductionIsoTransport
+import Boltzmann.Molecule.Proposition104NoTwoOvSegments
 import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
 import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
 import Boltzmann.Molecule.Proposition325GlobalFClassEnumerationObstruction
