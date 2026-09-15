@@ -1,5 +1,48 @@
 # Alexander and BFK source formalization
 
+## Current external-theorem scope (2026-09-15)
+
+The user explicitly narrowed the autonomous objective to proving the
+external Alexander/BFK results directly, using the original publications
+and the two supplied proof texts. Deng--Hani--Ma is background for the
+existing trajectory vocabulary, not an additional completion criterion.
+Its internal C-reduction, molecule, cluster/recollision, and downstream
+proposition obligations are outside this task. Earlier checkpoint records
+below retain their historical scope; this section supersedes that scope.
+
+The relevant specialization is finitely many equal-mass, equal-diameter
+spheres in Euclidean space. This is neither the full infinite-system
+Alexander thesis nor all unequal-mass, unequal-radius or curved-space BFK
+results. The full real-time and measure-preserving-flow conclusions are
+not silently replaced by forward trajectory existence.
+
+### Primary publication review
+
+[Alexander's institutional thesis PDF](https://escholarship.org/content/qt77b0c501/qt77b0c501.pdf)
+was read in its finite-system context, printed pages 13--29. Theorems
+II.B.1--2 occur on pages 18--20. The source uses an admissible bounded
+reflecting region in three dimensions and identifies incoming/outgoing
+collision states. It proves unique all-real-time motion on a residual,
+conull invariant set, with a measure-preserving group. Separated
+simultaneous collisions are permitted. The global excluded set is not
+asserted closed. These are source distinctions, not new assumptions in the
+Euclidean specialization. The archived cover labels the 1975 item an
+M.S. thesis; the separate 1976 doctoral catalog entry is not silently
+identified with that file.
+
+The [BFK Annals publisher record](https://annals.math.princeton.edu/articles/12947)
+confirms volume 147(3), pages 695--708, DOI 10.2307/120962. The original
+Annals PDF was not retrievable for page-level review in this run. A primary
+restatement by the same three authors was independently read and visually
+checked in [ESI preprint 491](https://www.esi.ac.at/preprints/esi491.pdf),
+printed page 4, Theorem 2. It states the collision bound over the whole real
+line, with mass and radius ratios; equal masses and radii give precisely
+the numerical expression used here. Page 2 specifies the nonsimultaneous
+billiard setting; page 8 discusses transparent walls. This corroboration
+is not mislabeled as inspection of the Annals theorem page. The downloaded
+ESI PDF has SHA-256
+`9d9b84f302a8fa067f2204f8b99ad0edb83fad675c108cb457ec87e8121fbd92`.
+
 ## Source lock and scope
 
 This work starts from `origin/main` at
@@ -93,6 +136,11 @@ The source-facing BFK capstones are:
   an actual Definition 1.1 trajectory, `0 < epsilon`,
   `NoSimultaneousCollisions`, and finiteness of the original collision set
   on every finite horizon. The incoming sign is proved, not an input.
+- `OriginalHardSphereTrajectory.originalGlobalCollisionBound_bFK_of_noSimultaneous`:
+  the strengthened standalone original-trajectory result. Only an actual
+  original trajectory, positive diameter and no simultaneous collision
+  pairs are inputs. The former finite-horizon premise is now derived by
+  `BFKOriginalLocalFiniteness`, not restated as an admissibility certificate.
 
 All names in this record are relative to `Boltzmann.HardSphere` unless
 already fully qualified. Finite-horizon regularity is not conflated with
@@ -326,42 +374,32 @@ retaining every distinct preimage. This proves neither signed summability
 nor the integral identity, and makes no operator-equality claim between
 representatives based solely on almost-everywhere equality of their maps.
 
-## Remaining integration obligations
+## Remaining external-theorem obligations
 
 This record distinguishes proved finite-path geometry from existence of
 flows. The full external inputs are not declared discharged merely because
 their helper statements are now present. In particular, the following need
-separate proofs or exact integration:
+separate proofs in the narrowed external scope:
 
 - A measurable partition into actual injective global-flow branches and
   the fiber-summing transfer-operator integral identity. The actual
   countable representation, fixed-time nullity, single-collision Jacobian,
   local volume preservation, inverse and null-set transport are proved.
-- The full original measurable flow, arbitrary-original-trajectory
-  uniqueness, the transfer-operator statements, and the collision-quotient
-  smooth atlas. The actual Definition 1.1 trajectory bridge and the raw
-  E-semigroup are now separate proved steps, not these stronger claims.
-- Migration away from the impossible total-certified E-realization
-  interface wherever a nonvacuous almost-everywhere result is required.
+- The full original measurable, invertible, measure-preserving flow on
+  its genuine invariant conull domain, with the correct all-real-time
+  convention. Forward path existence and uniqueness alone do not supply
+  these conclusions. Any collision quotient must be genuine; smoothness
+  is not asserted for the discontinuous incoming ambient representative.
+- The BFK whole-real-time collision carrier and its exact restriction
+  equivalences. Uniform bounds on actual suffixes give one global bound;
+  adding two half-line bounds would not give the printed constant.
 
-The exact remaining original-flow target is
-`OriginalHardSphereRegularityInput.certificate`, whose
-`OriginalHardSphereFlowCertificate` must supply a closed null exceptional
-set in the nonoverlap carrier, a measurable equivalence on its regular
-subtype at every time, the semigroup and measure-preservation laws, actual
-Definition 1.1 trajectories, their uniqueness, and the collision bound.
-The new modified-trajectory certificate is not identified with that
-stronger flow certificate.
-
-For Definition 4.3, the existing context explicitly contains a
-`SemanticallyUnresolvedUniqueCMoleculePrefixReductionOracle`.
-`Definition43ReductionRelationSemanticallySound` remains a separate
-obligation: uniqueness for the oracle's supplied relation does not prove
-that it is the paper's actual C-reduction. The new existence theorem works
-for the exact gate supplied by this context and does not discharge that
-independent molecule-semantic obligation. The source cluster-size and
-recollision conclusions, as well as a measurable global branch partition
-for the transfer operator, must not be inferred from existence alone.
+The old Deng-facing `OriginalHardSphereRegularityInput.certificate` asks
+for a stronger closed-null-set interface. It is not the definition of
+completion for the external theorem. Likewise, the existing unresolved
+C-reduction oracle and its semantic soundness, cluster-size and recollision
+conclusions are independent internal obligations outside this task. No
+internal statement is inferred from the standalone external development.
 
 Neither complete Proposition 1.2 nor complete Proposition 4.5 is frozen by
 this record. No Section 12, Proposition 7.2, or parallel-work ownership file
@@ -393,12 +431,75 @@ therefore requires actual finite E fibers, or an explicit source-justified
 AE-operator migration; countability alone is insufficient. A concrete
 finite-fiber route is unique backward reconstruction from an endpoint and
 a collision-label word whose length is bounded by the proved BFK theorem.
-The newly added exact-well-defined representative does not yet have an
-all-state BFK theorem on its additional certified states, so this bound
-must not be transferred from the computational representative by AE
-equality alone.
+The all-certificate E bound is now obtained from the closed non-strict
+enabled locus and actual source discreteness, not by transferring an
+almost-everywhere bound between representatives. The remaining finite-word
+decoder must still read the actual trajectory with its actual clock.
 
 ## Verification and handoff
+
+### Standalone continuation from `46e63f3`
+
+`AlexanderOriginalLocalGap` derives a right contact-free interval at every
+time from the nonzero normal scalar and its actual reflected right limit.
+`BFKOriginalLocalFiniteness` uses incoming left continuity to exclude left
+accumulation as well. The geometric contact set is closed, so both gaps
+and compactness prove finite collision sets on every bounded horizon.
+These results apply to arbitrary literal original trajectories and do not
+assume no-simultaneity; that condition is used only in the serial-event BFK
+bridge. Incoming states at zero and at observation endpoints are retained.
+
+`AlexanderOriginalLocalUniqueness` compares two arbitrary source paths at
+a common phase state. For each particle a contact determines the exact
+outgoing velocity, while absence of contacts makes velocity continuous.
+There is no contact-pair uniqueness premise. `AlexanderOriginalUniqueness`
+closes agreed prefixes with incoming left limits and extends their
+supremum. `AlexanderOriginalWellPosedness` combines this with the proved
+generic construction: almost every nonoverlapping state has exactly one
+original trajectory, and the generic collision conclusions apply to every
+original path from that state, with quantifiers `almost every Z, every gamma`.
+
+`AlexanderExtendedLocalFiniteness` proves the actual E-enabled locus is
+closed, using its non-strict incoming scalar condition. The phase path is
+continuous at noncollisions, so each E-certificate's collision set is
+closed. Source discreteness and compactness yield the BFK and printed
+extended bounds for every actual E-certificate, with no exceptional-set
+exclusion, no-simultaneity or local-finiteness premise.
+
+`AlexanderBackwardCollision` recovers an actual last collision from its
+pair and incoming observation state across a genuine event-free open gap.
+It preserves a collision at zero and a collision at the observation
+endpoint; reversing pair labels gives the opposite normal and the same
+reconstructed phase. This is not a theorem that the whole E-flow can be
+time-reversed, nor a completed finite-fiber decoder.
+
+`BFKRealCollisionSet` proves a uniform bound on actual final sections
+implies global finiteness with the same bound. The physical real-time
+restriction bridge must supply those section estimates; this abstract
+set lemma alone is not the whole-real-time BFK theorem.
+
+`BFKRealTimeOriginalTrajectory` now states the physical laws directly on
+an actual real-time path, not as a premise that every suffix is certified.
+It proves the suffix certificate, including the discontinuity and incoming
+value at its new zero. `BFKRealTimeCollisionBound` identifies actual
+oriented pair events and the full event carrier under time translation,
+then supplies the uniform final-section estimates. The global theorem
+uses one `bFKCollisionBound N` on the whole real line, retaining positive
+diameter and the explicit absence of simultaneous unordered pairs. It
+does not construct the supplied real-time trajectory. The literal
+contact/discontinuity convention excludes zero-deflection grazing contacts;
+no alternative singular-impact convention is claimed here.
+
+`AlexanderOriginalTimeShift` transports arbitrary original trajectories
+directly, with exact pair, particle and global event correspondences.
+`AlexanderOriginalSemigroup` chooses an actual original path on its exact
+existence domain and uses an explicitly uncertified stationary fallback
+elsewhere. The source uniqueness theorem makes that choice independent
+of the witness; restart proves domain invariance and the forward
+semigroup. Its almost-everywhere physical statement uses volume restricted
+to the nonoverlap set, not all ambient configurations. No measurability,
+inverse, negative-time flow or volume preservation is inferred from the
+semigroup alone.
 
 ### Exact assumption boundary
 
@@ -411,6 +512,13 @@ equality alone.
 | Actual one-collision volume preservation | Positive diameter, distinct ordered labels, the explicit branch and its exact open source domain; the codomain measure is restricted to the proved inverse domain. The branch differentiates its own contact time and normal. |
 | One-way E separation | An actual `ExtendedDynamicsCertificate`, an initial point outside the explicit dynamical exceptional set, a distinct pair, and ordered nonnegative times. Separation at the first time implies separation at the second. Initial nonoverlap is required only for the nonoverlap corollary. |
 | AE original trajectory existence | Only `2 <= d` and positive diameter; initial states are measured by volume restricted to the literal `nonoverlapSet`. An actual `OriginalHardSphereTrajectory`, no simultaneous collisions, and the original BFK bound are conclusions, not inputs. |
+| Original local finiteness and uniqueness | Actual literal original trajectory laws and positive diameter only; local left gaps additionally require a positive time. Uniqueness compares two paths with the same initial phase. No no-simultaneity, geometric pair uniqueness, nongrazing, admissibility, or finite-horizon premise is added. |
+| Original standalone BFK bound | An actual original trajectory, positive diameter and actual absence of simultaneous distinct unordered pairs. Every finite horizon is proved finite first; the conclusion concerns the genuine forward collision carrier. |
+| Whole-real-time original BFK bound | A path on the actual real axis satisfying the displayed primitive physical laws, positive diameter, and actual unordered-pair no-simultaneity. The collision set is proved finite with the same `bFKCollisionBound N`; no suffix certificate or local-finiteness premise is supplied. |
+| AE original unique existence | `2 <= d`, positive diameter and volume restricted to the literal nonoverlap set. The unique-existence quantifier ranges over every original trajectory, without additional candidate properties. |
+| All-certificate E collision bound | An actual E-certificate, retaining its dimension and positive-diameter fields. Closedness and finite horizons are proved without any initial exceptional-set exclusion. |
+| Original raw forward semigroup | Positive diameter and nonnegative times; the exact original existence domain is forward invariant. Outside it the selected raw path is stationary and uncertified. Almost-everywhere existence additionally retains `2 <= d` and the literal nonoverlap restricted measure. |
+| One actual backward collision | Positive diameter, actual admissibility, exact free flight, an actual collision at `a` and a collision-free open interval `(a,T)`. The observation is incoming at `T`; `a = 0` is permitted, and neither global reversed dynamics nor nonoverlap is assumed. |
 | Exact E time shift | An actual E-certificate and a nonnegative restart time. Incoming collision values, ordered normals, particle discontinuities, and pointwise derivatives are retained, including at the new zero endpoint. |
 | E raw semigroup | `2 <= d` and positive diameter. The exact well-defined domain is forward invariant; the complement is null and receives only a raw stationary fallback, not a physical certificate. The computational representative instead has the precise quantifiers `forall s, almost every Z, forall t`. |
 | Countable computational-flow fibers | `2 <= d`, positive diameter, the exact governing property, a fixed nonnegative time, and a target configuration. Actual finite rational representation and branch injectivity prove countability, without a supplied branch-cover premise. This is not a claim about every fiber of the different exact-well-defined representative. |
@@ -507,3 +615,81 @@ Original-trajectory uniqueness must compare with an arbitrary literal
 original trajectory, not assume that candidate is a modified certificate.
 The remaining source obligations above stay open; this verified checkpoint
 does not pause or complete the continuing source-input task.
+
+### Verified standalone continuation after `46e63f3`
+
+All twelve new source modules, the generated umbrella and the complete
+public axiom audit passed individual compilation with
+`lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false`.
+The [fourteen strict checks](ALEXANDER_BFK_STANDALONE_STRICT.json) retain
+the commands, exit codes and final source hashes; every source hash was
+rechecked against the final working tree. The 57 new public declarations
+occur exactly once in each registry. The full external-input inventory is
+now 71 modules and 535 explicit public declarations.
+
+The unchanged `./scripts/verify.sh` passed with exit code zero in
+196.559 seconds:
+
+| Gate | Result |
+|---|---|
+| Full build | Passed, 10,116 build jobs |
+| Generated umbrella | Passed, 1,460 modules |
+| Incomplete-proof and trust scan | Passed, 1,461 Lean files |
+| Import layers and acyclicity | Passed, 1,460 modules and 3,039 internal edges |
+| Trust-zero public axiom audit | Passed, 9,760 declarations; only `Classical.choice`, `Quot.sound`, `propext` |
+| English documentation | Passed, 21 files |
+| Documentation links | Passed, 559 local links before evidence-only additions |
+| Blueprint declarations | Passed, 11,913 declarations |
+| Explicit examples | No `Boltzmann/Examples.lean`; the unchanged script's skip applies |
+| Generated/dependency cleanliness | Passed |
+
+The [verbatim standalone gate log](ALEXANDER_BFK_STANDALONE_VERIFY.log)
+has SHA-256
+`5cffb291519921fa7d71dc4972386aa0dc1ecc2815fa8f5482c9fbab22bd93b3`;
+the strict evidence has SHA-256
+`7206fd56ae80ef2c9bc01fdbb1784543f8bddc758a761eda1cb91ea6c80ea5e6`.
+The [manifest](ALEXANDER_BFK_SHA256.txt) covers all branch-changed files
+except itself. Only evidence and English handoff documentation are added
+after this gate; no Lean source changes before this checkpoint commit.
+Documentation links, registry uniqueness and manifest hashes are checked
+again before commit. Author and committer remain
+`sairmath <math@sair.foundation>`.
+
+### Current autonomous handoff: external Alexander flow
+
+This handoff supersedes the preceding checkpoint's next-step paragraph.
+Original-source local finiteness and uniqueness, AE unique existence,
+exact restart, the raw forward semigroup, all-certificate E local
+finiteness, and the one-constant real-time original BFK bound are now
+proved. The work remains active: these statements do not imply full
+Alexander flow closure.
+
+The next actual dependencies are backward uniqueness and injectivity on
+the exact original existence domain; fixed-time original null pullbacks;
+and complete finite-horizon collision chronology/local charts. Prepared
+source drafts are not counted as checked declarations until compiled and
+registered. Finite-prefix comparison must use the actual collision carrier
+and incoming endpoint values, not certify a freely continued candidate
+that may develop an illegal later contact.
+
+For the original-flow volume law, the ambient-Haar null-measurable
+change-of-variables theorem can work directly on a conull fixed-time
+regular source. It requires the actual flow's within-derivatives with unit
+absolute determinant, actual injectivity and a separately proved conull
+image. A countable cover by smooth branch graphs alone proves none of
+these missing physical statements. The source carrier at a fixed
+observation time is not claimed invariant. Even AE measurability and a
+pushforward equality do not prove Borel measurability of an arbitrary
+null-modified total representative.
+
+Backward existence requires an endpoint-correct reversal and finite-prefix
+gluing proof. A forward-existing state may have a grazing singularity only
+in its past, so surjectivity on the entire forward-existence domain must
+not be asserted. Reversing a contact state's incoming velocity produces
+the wrong endpoint convention: reversal must use its genuine outgoing
+right-limit phase before negating velocities. Actual double-sided
+regularity, invariant-domain construction and the collision-glued group
+remain distinct obligations. The signed E-fiber integral also remains
+separate if that supplied extended-dynamics variant is retained. None of
+Deng's internal molecule or proposition work is a completion criterion
+for this external-only task.

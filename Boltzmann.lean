@@ -312,6 +312,7 @@ import Boltzmann.Estimates.WeightedSpatialEssentialCollision
 import Boltzmann.Estimates.WeightedSpatialEssentialPreliminary
 import Boltzmann.ForMathlib.UniformIntervalPropagation
 import Boltzmann.HardSphere.AdmissibleHistoryReindex
+import Boltzmann.HardSphere.AlexanderBackwardCollision
 import Boltzmann.HardSphere.AlexanderBlockDeterminant
 import Boltzmann.HardSphere.AlexanderCollisionTimeDifferential
 import Boltzmann.HardSphere.AlexanderConcreteRegularSet
@@ -319,6 +320,7 @@ import Boltzmann.HardSphere.AlexanderContactRegularity
 import Boltzmann.HardSphere.AlexanderEnabledExtension
 import Boltzmann.HardSphere.AlexanderEnabledFirstEvent
 import Boltzmann.HardSphere.AlexanderExceptionalSet
+import Boltzmann.HardSphere.AlexanderExtendedLocalFiniteness
 import Boltzmann.HardSphere.AlexanderExtendedSemigroup
 import Boltzmann.HardSphere.AlexanderExtendedSeparation
 import Boltzmann.HardSphere.AlexanderExtendedTimeShift
@@ -341,7 +343,13 @@ import Boltzmann.HardSphere.AlexanderOneCollisionJacobian
 import Boltzmann.HardSphere.AlexanderOneCollisionNullPullback
 import Boltzmann.HardSphere.AlexanderOneCollisionRealization
 import Boltzmann.HardSphere.AlexanderOneCollisionVolume
+import Boltzmann.HardSphere.AlexanderOriginalLocalGap
+import Boltzmann.HardSphere.AlexanderOriginalLocalUniqueness
+import Boltzmann.HardSphere.AlexanderOriginalSemigroup
+import Boltzmann.HardSphere.AlexanderOriginalTimeShift
 import Boltzmann.HardSphere.AlexanderOriginalTrajectory
+import Boltzmann.HardSphere.AlexanderOriginalUniqueness
+import Boltzmann.HardSphere.AlexanderOriginalWellPosedness
 import Boltzmann.HardSphere.AlexanderPhysicalBranch
 import Boltzmann.HardSphere.AlexanderPostcollisionGap
 import Boltzmann.HardSphere.AlexanderRegularAppend
@@ -363,12 +371,16 @@ import Boltzmann.HardSphere.BFKFiniteCollisionBound
 import Boltzmann.HardSphere.BFKFiniteTrajectory
 import Boltzmann.HardSphere.BFKHardSphereReflection
 import Boltzmann.HardSphere.BFKNondegeneracy
+import Boltzmann.HardSphere.BFKOriginalLocalFiniteness
 import Boltzmann.HardSphere.BFKOriginalTrajectory
 import Boltzmann.HardSphere.BFKPathShortcuts
 import Boltzmann.HardSphere.BFKPhysicalTrajectoryExtension
 import Boltzmann.HardSphere.BFKPhysicalTrajectoryTermination
 import Boltzmann.HardSphere.BFKRawCollisionBound
 import Boltzmann.HardSphere.BFKRawTrajectoryExtraction
+import Boltzmann.HardSphere.BFKRealCollisionSet
+import Boltzmann.HardSphere.BFKRealTimeCollisionBound
+import Boltzmann.HardSphere.BFKRealTimeOriginalTrajectory
 import Boltzmann.HardSphere.BFKReflectionLength
 import Boltzmann.HardSphere.BFKTrajectoryNormalization
 import Boltzmann.HardSphere.BFKTriangleExcess

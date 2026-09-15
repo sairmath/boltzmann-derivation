@@ -1,5 +1,36 @@
 # Statement review and freeze ledger
 
+## 2026-09-15: external original-trajectory and real-time BFK scope
+
+The [standalone source record](ALEXANDER_BFK_FORMALIZATION.md) supersedes
+earlier downstream-integration completion criteria for this task. Neither
+Deng's internal molecule semantics nor its stronger closed-exceptional-set
+flow interface is treated as the definition of the external theorem.
+
+The strengthened forward original BFK statement retains only actual
+original physical laws, positive diameter and actual unordered-pair
+no-simultaneity. Local finiteness is now proved from geometric closedness,
+left continuity and reflected right limits. The corresponding real-time
+statement uses explicit physical laws on `Gamma : Real -> Configuration`,
+not assumed suffix certificates, and preserves the same numerical bound
+on the entire real collision set. The strict-jump original convention and
+the exclusion of simultaneous unordered pairs remain explicit.
+
+Arbitrary-original uniqueness and almost-everywhere unique existence are
+separate reviewed results; no candidate certificate or geometric-pair
+uniqueness premise is inserted. Actual restart retains incoming collisions
+at the new zero. The exact-existence-domain original representative has a
+forward semigroup, with an uncertified stationary fallback off its domain.
+The all-E-certificate BFK result derives finite horizons from the closed
+non-strict gate. All 12 new source modules passed strict per-file checks;
+the source record contains the complete verification evidence.
+
+Full Alexander closure is not frozen: actual local flow charts, backward
+injectivity and existence, measure transport, and the invariant two-sided
+collision-glued flow remain to be proved. No quotient smoothness or
+measure preservation is inferred from an algebraic semigroup. Protected
+parallel work and full Deng propositions remain untouched and unfrozen.
+
 ## 2026-09-15: Alexander separation and E-restart continuation
 
 The [Alexander/BFK source record](ALEXANDER_BFK_FORMALIZATION.md) records
