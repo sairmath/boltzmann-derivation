@@ -23221,6 +23221,102 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 362: finite state-kernel transport statement freeze (2026-09-14)
+
+Base: verified C361 commit `9a54c400637c8e14ffd75bb46c2812103defbfee`.
+Locked source: arXiv:2408.07818v3, Definition 7.3, Remark 7.4(3) and
+Proposition 7.5, printed pages 64--67, especially the retained-variable
+induction before (7.14). The complete context was reread and printed
+page 66 visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All source paths below are relative to `Boltzmann/Molecule/`.
+
+| Source | Lines | Bytes | Public declarations | SHA256 |
+| --- | ---: | ---: | ---: | --- |
+| `Definition75SmallestAtomStateUpdateBridge.lean` | 161 | 8310 | 5 | `f6a00d9f749eecd469b2a15194f29c699c99bf72f753fc8d09e2495d2918e67f` |
+| `Definition73ForwardKernelTransport.lean` | 156 | 8288 | 5 | `f3dbab85f78e09b6df12f6a827cd81fd0e7cfc5fa565cd1cadecfc3be32e3ce5` |
+| `Definition73RawAtomStateKernel.lean` | 147 | 7713 | 6 | `dd8fed63b568e7f95c8762f25c35d9d33b2056f729daab1bd2df6cfcd8d50639` |
+| `Definition75RetainedRawKernelComposition.lean` | 139 | 7206 | 5 | `99fcad97e71ffbba68f2ad862a9d94b5acc69b8e5bdcff75128670b63e79992b` |
+| `Definition73ScheduledFixedRawBridge.lean` | 187 | 10103 | 7 | `fb7481fcf75a77ca38291934bdba30cf895693954c46b9722b0fc184fb6fc6c4` |
+
+Total: 790 lines / 41,620 bytes and exactly 28 public names. There are
+no generated structure fields. Exclude private `kernelComposition_comap`.
+
+The generic state-update and retained-composition modules require the
+existing original-source C/O smallest-atom input (well-formed/full source,
+actual child-before-parent schedule, literal zero index). The deletion
+certificate remains on the retagged O source only. Target atoms use their
+exact retained original preimages and kinds; the removed kernel is never
+compared. Dimension, diameter, initial state, target presentation family
+and literal target atom list remain explicit. No independently selected
+source presentation family is silently identified with its pullback.
+
+The abstract finite theorem is on two arbitrary measurable state types,
+a measurable projection, and positionwise `List.Forall₂` identities.
+The common-index specialization retains multiplicity and list order.
+Empty lists transport identity kernels on different state carriers.
+No s-finiteness, Markov, bijection or probability normalization premise is
+added. The concrete retained application proves every step identity.
+
+The raw atom-state definition is exactly the existing raw regular-contact
+output followed by actual outgoing-edge and atom-time writes. Its generic
+state-update bridge is explicit, and its s-finiteness is proved. The
+fixed-to-raw bridge uses `LinePathWellFormed`, the actual fixed boundary
+configuration, and integrated written top edges. It uses equality of
+the whole output measures, never a termwise inference from total masses.
+Fullness discharges the integrated-top condition without changing the
+fixed initial-state subtype. Finite fixed-state prefixes require that
+condition only at visited atoms.
+
+Measurable final-state nonnegative observables have exact integral
+transport with coefficient one; no finiteness assumption on the integral
+is introduced. Literal inherited `List.ofFn` atoms are identified with
+positive original source indices. Existing fixed-state prefix/full lists
+are bridged by exact list equalities, not by their cardinalities.
+
+These are exact local and finite raw state-kernel identities, not the
+global associated Delta distribution or the paper's I_M integral. The
+production global Definition-7.3 Delta product and (7.6) operator are still
+unconstructed; the existing associated-integral API belongs to Definition
+3.23, not (7.6). Initial unprocessed phase/time seed independence is also
+unproved. These are construction obligations, not merely missing aliases.
+The removed head transition is excluded from retained-source composition.
+Atom-order enumeration does not itself restrict generated event times.
+No Markov normalization, schedule independence, removed C/O kernel
+identity, strict/closed endpoint deletion, physical indicator recursion,
+complete (7.13)--(7.16), Proposition 7.5 or Theorem 1 is claimed.
+
+Next prove invariance of the removed head time and its two upper phase
+parameters under retained updates, then connect head-dependent time
+restrictions and the actual global associated integration. Kernel-level
+boundary preservation gives support or almost-everywhere statements, not
+a unit Dirac without a separate mass-one proof. Physical event/indicator
+recursion and singular endpoint control remain separate obligations.
+
+Preserve Claude's reserved cutting worktree, Fable ownership and the
+unrelated 41-line insertion in `docs/PARALLEL_WORK_SPLIT.md` unstaged.
+All new prototypes use ignored scratch; root owns production integration,
+registries, builds and Git. Local checkpoint only; no push.
+
+C362 verification receipt: all five production modules and the generated
+umbrella passed explicit trust-zero compilation with warnings as errors
+and automatic implicits disabled; all six strict logs are empty. The staged
+ten-gate preflight passed with 10,223 build jobs, 1,567 production modules,
+1,568 trust-scanned Lean files and 3,213 internal import edges. The public
+axiom audit passed for 12,451 declarations, using only `Classical.choice`,
+`Quot.sound` and `propext`; the blueprint check passed for 14,604 names.
+English checks passed for nineteen documents and documentation-link checks
+for 380 files with eleven local links. The absent Examples target was
+explicitly skipped. Independent exact-index QA passed all twelve intended
+paths, the 28-name census, source hashes, promotion diffs and scope.
+
+The 651-line, 57,763-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`fecdad2ea09d97cbf0ea7b173f3632ab841351291d2b0fa3cf05792bf6fd1088`.
+After saving this receipt, rerun every gate on the final staged index
+before committing. The five production source hashes remain unchanged.
+
 ## CYCLE 361: joint-domain and state-kernel statement freeze (2026-09-14)
 
 Base: verified C360 commit `a2c0cd3c212e000a7416f22f26c040bcc317caf9`.

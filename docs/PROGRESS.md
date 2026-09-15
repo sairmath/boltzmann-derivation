@@ -37122,6 +37122,92 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 362: actual finite retained and fixed-to-raw state kernels (2026-09-14)
+
+Base: verified C361 commit `9a54c400637c8e14ffd75bb46c2812103defbfee`.
+Locked source: arXiv:2408.07818v3, Definition 7.3, Remark 7.4(3) and
+Proposition 7.5, printed pages 64--67, especially the retained-variable
+induction before (7.14). The complete context was reread and printed
+page 66 visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition75SmallestAtomStateUpdateBridge` lifts the outgoing phase,
+retained atom-time and whole state-update laws to the original C/O source.
+The raw updated-state kernel commutes with the explicit retained projection
+by actual original-kind fiber equality, not by equating removed C/O kernels.
+
+`Definition73ForwardKernelTransport` proves exact transport through the
+existing forward fold for aligned literal lists, and for maps of one actual
+index list. It preserves order, multiplicity and the empty identity across
+different state carriers. The transport algebra needs only measurability,
+not s-finiteness, injectivity or a mass-preservation premise.
+
+`Definition73RawAtomStateKernel` names the actual raw output followed by
+shared-edge/time mutation, with explicit generic-kernel equality, fiber and
+proved s-finiteness. Its substantive fixed-state bridge combines the whole
+compatible-output measure equality with the pointwise forgetting square.
+Both written top edges must be integrated; fullness supplies that premise.
+
+`Definition75RetainedRawKernelComposition` applies finite transport to
+actual retained regular-contact kernels, discharging every one-step law.
+One target presentation family determines exact original-source pullbacks.
+It proves the final-state measure and nonnegative-integral identities, plus
+the inherited schedule specialization with an explicit positive-source-index
+list bridge. There is no independently chosen source presentation family.
+
+`Definition73ScheduledFixedRawBridge` connects the existing fixed-state
+kernel list, all valid prefixes and the complete scheduled kernel to raw
+composition over the exact same atom list. Fixed initial boundary data stays
+present through the explicit forgetting map; local compatibility is not
+silently removed. Prefix assumptions concern only visited atoms.
+
+Five modules register exactly 28 public names (5 + 5 + 6 + 5 + 7).
+The private composition-comap helper is excluded. Independent semantic
+review passed all five prototypes; strict production and staged gate
+evidence is recorded in the verification receipt below.
+
+These are exact local and finite raw state-kernel identities, not the
+global associated Delta distribution or the paper's I_M integral. The
+production global Definition-7.3 Delta product and (7.6) operator are still
+unconstructed; the existing associated-integral API belongs to Definition
+3.23, not (7.6). Initial unprocessed phase/time seed independence is also
+unproved. These are construction obligations, not merely missing aliases.
+The removed head transition is excluded from retained-source composition.
+Atom-order enumeration does not itself restrict generated event times.
+No Markov normalization, schedule independence, removed C/O kernel
+identity, strict/closed endpoint deletion, physical indicator recursion,
+complete (7.13)--(7.16), Proposition 7.5 or Theorem 1 is claimed.
+
+Next prove invariance of the removed head time and its two upper phase
+parameters under retained updates, then connect head-dependent time
+restrictions and the actual global associated integration. Kernel-level
+boundary preservation gives support or almost-everywhere statements, not
+a unit Dirac without a separate mass-one proof. Physical event/indicator
+recursion and singular endpoint control remain separate obligations.
+
+Preserve Claude's reserved cutting worktree, Fable ownership and the
+unrelated 41-line insertion in `docs/PARALLEL_WORK_SPLIT.md` unstaged.
+All new prototypes use ignored scratch; root owns production integration,
+registries, builds and Git. Local checkpoint only; no push.
+
+C362 verification receipt: all five production modules and the generated
+umbrella passed explicit trust-zero compilation with warnings as errors
+and automatic implicits disabled; all six strict logs are empty. The staged
+ten-gate preflight passed with 10,223 build jobs, 1,567 production modules,
+1,568 trust-scanned Lean files and 3,213 internal import edges. The public
+axiom audit passed for 12,451 declarations, using only `Classical.choice`,
+`Quot.sound` and `propext`; the blueprint check passed for 14,604 names.
+English checks passed for nineteen documents and documentation-link checks
+for 380 files with eleven local links. The absent Examples target was
+explicitly skipped. Independent exact-index QA passed all twelve intended
+paths, the 28-name census, source hashes, promotion diffs and scope.
+
+The 651-line, 57,763-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`fecdad2ea09d97cbf0ea7b173f3632ab841351291d2b0fa3cf05792bf6fd1088`.
+After saving this receipt, rerun every gate on the final staged index
+before committing. The five production source hashes remain unchanged.
+
 ## CYCLE 361: joint induction variables and retained state-update kernels (2026-09-14)
 
 Base: verified C360 commit `a2c0cd3c212e000a7416f22f26c040bcc317caf9`.

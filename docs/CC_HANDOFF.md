@@ -7,17 +7,18 @@ audit trail.
 
 ## Current operational frontier (2026-09-14)
 
-C361 is the current verified production milestone, based on C360
-`a2c0cd3`. The original-source C/O joint phase/time chart and its exact
-head-dependent closed-domain Tonelli are proved. Retained local kernels
-now refer to the original C/O source. For smallest-O removal, pointwise
-all-edge state updates and raw updated-state kernels commute with deletion.
+C362 is the current verified production milestone, based on verified C361
+`9a54c40`. Original C/O retained state updates and actual raw finite
+compositions commute with deletion. The existing fixed-compatible state
+kernel, every valid scheduled prefix and the full schedule forget exactly
+to raw composition when written top edges are integrated; fullness suffices.
+Literal atom-list bridges preserve inherited positive source-index order.
 
-Next lift the state-update laws to original C/O removal and connect fixed-
-state and scheduled-kernel composition to the global associated distribution.
-Singular-kernel factorization, strict/closed endpoint control and physical
-indicator recursion remain open, as do (7.13)/(7.15), Proposition 7.5 and
-Theorem 1. Three modules and 48 names are listed in the C361 entries below.
+Next prove retained-update invariance of the removed head boundary, then
+connect head-dependent time restrictions and actual global associated
+integration. Singular-kernel factorization, strict/closed endpoint control
+and physical indicator recursion remain open, as do (7.13)/(7.15),
+Proposition 7.5 and Theorem 1. Five modules and 28 names are frozen in C362.
 Keep external cutting work independent and preserve the unrelated
 `docs/PARALLEL_WORK_SPLIT.md` edit unstaged. No push.
 
@@ -14366,6 +14367,108 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 362: finite retained and fixed-state kernel handoff (2026-09-14)
+
+Base: verified C361 commit `9a54c400637c8e14ffd75bb46c2812103defbfee`.
+Locked source: arXiv:2408.07818v3, Definition 7.3, Remark 7.4(3) and
+Proposition 7.5, printed pages 64--67, especially the retained-variable
+induction before (7.14). The complete context was reread and printed
+page 66 visually inspected. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C710 is `Definition75SmallestAtomStateUpdateBridge`; original C/O retained
+updates and raw updated-state kernels now use the same projection as C708.
+Do not repeat the smallest-O-to-original-source lift.
+
+C711 is `Definition73ForwardKernelTransport`. Use
+`definition73ForwardKernelComposition_map_eq_comap` for one literal index
+list, or its `_of_forall₂` version for aligned lists. The hypotheses are
+per-step equalities, not a cardinality match; the execution order is unchanged.
+
+C712 is `Definition73RawAtomStateKernel`. Its
+`definition73CompatibleAtomStateUpdateKernel_map_forget_eq_raw_of_topEdgesIntegrated`
+proves the genuine fixed-to-raw state bridge. Use the `_of_full` corollary
+only with actual fullness. The raw wrapper has an explicit generic-kernel
+equality and proved s-finiteness.
+
+C713 is `Definition75RetainedRawKernelComposition`; use
+`retainedRawAtomKernelComposition_map` and
+`retainedInheritedScheduleRawKernelComposition_map`. These discharge the
+abstract step premises using actual retained kernels. The source family is
+the exact pullback of one target family. C714 is
+`Definition73ScheduledFixedRawBridge`, connecting existing fixed-state
+prefix/full schedules to literal raw atom lists without changing carriers.
+
+Independent analytic frontier: prove fixed-positive-radius incoming
+disintegration for the actual `definition73RadialTimeMeasure` and
+`definition73RadialContactMeasure`. For measurable nonnegative F,
+positive dimension and radius, integrate F(x,t) first against radial time
+at fixed x and then incoming-position volume; identify it with ordinary
+time followed by contact-surface integration of F(r - t * u,t) on the
+strict incoming half-sphere. Treat zero relative velocity explicitly.
+The contact measure already contains the radius-to-(d-1) factor and
+unnormalized sphere area. Do not infer a fixed-radius identity from the
+existing radius-integrated coarea identity. Global construction on actual
+non-bottom phases and atom times, conditional on bottom phases, still
+needs this joint local measure bridge and seed-independence proofs.
+
+Ignored `ScratchC715Definition75HeadBoundaryInvariance.lean` is a next-cycle
+draft only: six declarations for bottom-end, removed-time and ordered head
+upper-phase preservation. It has not been compiled and is not part of the
+C362 production freeze or completed-results count. Strictly verify and
+review it before reuse; do not repeat its draft from scratch.
+
+Next-boundary API coordinates: `Definition73EdgeOutputDecomposition`
+excludes top output edges from bottom ends; `Definition73SharedBondStateUpdate`
+preserves coordinates outside outgoing support and times at other atoms.
+The two target replacement edges are bottom ends by
+`Definition75SmallestOAtomRemovalBoundary`. Combine their upper-representative
+readers with C710's update square; the retained atom subtype excludes the
+head time directly. Do not treat non-normalized kernel invariance as a unit
+Dirac law.
+
+These are exact local and finite raw state-kernel identities, not the
+global associated Delta distribution or the paper's I_M integral. The
+production global Definition-7.3 Delta product and (7.6) operator are still
+unconstructed; the existing associated-integral API belongs to Definition
+3.23, not (7.6). Initial unprocessed phase/time seed independence is also
+unproved. These are construction obligations, not merely missing aliases.
+The removed head transition is excluded from retained-source composition.
+Atom-order enumeration does not itself restrict generated event times.
+No Markov normalization, schedule independence, removed C/O kernel
+identity, strict/closed endpoint deletion, physical indicator recursion,
+complete (7.13)--(7.16), Proposition 7.5 or Theorem 1 is claimed.
+
+Next prove invariance of the removed head time and its two upper phase
+parameters under retained updates, then connect head-dependent time
+restrictions and the actual global associated integration. Kernel-level
+boundary preservation gives support or almost-everywhere statements, not
+a unit Dirac without a separate mass-one proof. Physical event/indicator
+recursion and singular endpoint control remain separate obligations.
+
+Preserve Claude's reserved cutting worktree, Fable ownership and the
+unrelated 41-line insertion in `docs/PARALLEL_WORK_SPLIT.md` unstaged.
+All new prototypes use ignored scratch; root owns production integration,
+registries, builds and Git. Local checkpoint only; no push.
+
+C362 verification receipt: all five production modules and the generated
+umbrella passed explicit trust-zero compilation with warnings as errors
+and automatic implicits disabled; all six strict logs are empty. The staged
+ten-gate preflight passed with 10,223 build jobs, 1,567 production modules,
+1,568 trust-scanned Lean files and 3,213 internal import edges. The public
+axiom audit passed for 12,451 declarations, using only `Classical.choice`,
+`Quot.sound` and `propext`; the blueprint check passed for 14,604 names.
+English checks passed for nineteen documents and documentation-link checks
+for 380 files with eleven local links. The absent Examples target was
+explicitly skipped. Independent exact-index QA passed all twelve intended
+paths, the 28-name census, source hashes, promotion diffs and scope.
+
+The 651-line, 57,763-byte preflight log ends with
+`All local verification checks passed.`; SHA256:
+`fecdad2ea09d97cbf0ea7b173f3632ab841351291d2b0fa3cf05792bf6fd1088`.
+After saving this receipt, rerun every gate on the final staged index
+before committing. The five production source hashes remain unchanged.
 
 ## CYCLE 361: joint-domain and retained-state-kernel handoff (2026-09-14)
 
