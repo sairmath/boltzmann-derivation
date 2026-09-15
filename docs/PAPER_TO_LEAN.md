@@ -19462,6 +19462,140 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 406: actual reverse-assembly structural membership for (5.61) (2026-09-15)
+
+Based on verified C405 `9035c38`, this milestone DISCHARGES the existing
+four-field structural closure for the actual independent-RHS finite
+assembly in the reverse direction of equations (5.61)--(5.64).
+It constructs `Definition514Equation561FiniteAssemblyStructuralClosure`
+for every existing realization, with NO additional structural premise,
+and proves actual exact-F membership at the original literal root set Q.
+
+- C1017 proves genuine binary union preserves the exact deleted-cluster
+  forest. Actual O-atom, deleted-cluster and complete-component coproduct
+  equivalences give additive cardinalities. The actual auxiliary graph's
+  components are equivalent to original complete molecule components.
+  Its INTEGER circuit rank is additive; the existing rank-zero theorem
+  gives the literal forest predicate. Loops, parallel O-atoms, isolated
+  empty clusters and empty summands remain in the carriers.
+- C1018 proves complete-component root coverage using the actual component
+  coproduct and injected line readers, including the exact right-sentinel
+  bounds cast. Constructed canonical restriction recovery isomorphisms
+  preserve original physical labels and the entire deleted-cluster fiber
+  of each component, hence its strict cluster cap. No aggregate total
+  substitutes for a per-component bound.
+- C1019 selects each union cluster through the actual complete-component
+  partition. The inverse canonical restriction and actual recovery data
+  isomorphism identify the SAME source cluster for both its particle-line
+  count and literal post-deletion bond circuit rank. The original Lambda
+  and Gamma bounds follow. No target bound or recovery isomorphism is
+  assumed by the public binary theorem.
+- C1020 inducts on the ACTUAL nonempty nodup displayed-list construction,
+  generalizing both proof arguments. The singleton uses its already exact
+  allocated component; cons combines C1017--C1019 on the actual union.
+  This is NOT asserted for an arbitrary assembly record, which contains
+  no structural fields. Empty Q and empty retained molecules are included:
+  the display still contains the retained slot. Arbitrary display order
+  is preserved. Existing unconditional layer/root-carrier facts then give
+  exact-F membership at Q.
+
+The historical assessment that Proposition 5.16 was never begun is obsolete:
+regular/error particle bounds, finite class results, exact multinomial/orbit
+cancellation and conditional (5.65)--(5.69) reordering already exist.
+This removes a genuine structural premise but does NOT close Proposition 5.16.
+Next recover actual canonical retained/single components and discarded-root
+labels, using the permutation-robust decoder. Arbitrary display order does
+not supply the legacy literal component-order equality. The pointwise
+Penrose product (5.59), outer quotient equivalence, quantitative logarithmic
+enumeration for (5.46), and physical operator/L1 realization remain separate.
+
+The independent dimension audit corrects another stale overstatement:
+all-dimensional local classical Gaussian solutions already exist from
+POINTWISE density and derivative caps, with time chosen before initial data.
+Original Bol-seminorm conversion and the current Step-3 remainder upgrade
+still require literal lattice-ball coverage, available only for d <= 4.
+Refined lattice translations add uncontrolled data; they cannot silently
+replace the paper's seminorm or original B0 dependence. No paper
+counterexample or original-input all-dimensional closure is claimed.
+
+The prescribed-history/completed-before bridge still faces the literal
+Footnote-6 variable-terminal convention strictly before the first endpoint.
+C405 forward null avoidance does not supply this bridge or null images
+of bad initial sets. Input signs, arbitrary fixed-end parameters and
+pointwise input-fiber-sum comparisons remain open. No Proposition 7.5,
+Proposition 7.2 or Theorem 1 closure is claimed.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.11, 3.13 and Remark 3.14,
+Definition 5.7(3), Definition 5.14 and COMPLETE Proposition 5.16 context,
+printed pp. 29, 41 and 49--54, including (5.40)--(5.69). The dimension
+audit separately checked pp. 6, 61--62 and 188--189. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All four final scratch modules passed strict trust-zero Lean, warnings
+as errors, autoImplicit false and DEFAULT resources. Independent complete-
+source/direct-API QA passed. C1017 supplies the original graph enumeration
+and the proved Fintype.card/Nat.card bridge for the SAME carriers, keeping
+integer subtraction. C1018 supplies actual line-end proofs to two rewrites.
+C1019 types the actual line-fiber equivalence before taking its cardinality.
+These are proof elaboration repairs, not new assumptions or predicates.
+Production normalizes only C1020's three scratch imports (+27 bytes).
+No trust device, resource increase or linter suppression. Root owns
+production, compilation, registration and Git.
+
+This staging snapshot observes Section 11 at
+`9626834ab2a8d2f92b19db28eac04a18a87247a0`, clean; Claude remains
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with its four existing
+statuses. Neither worker is altered or merged. Later independent progress
+is outside this checkpoint. The unrelated 41-line work-split edit remains
+unstaged and byte-identical. No push or usage reset.
+
+Production freeze: 589 lines / 29,864 bytes; six public theorems,
+five private theorems and one private Prop definition; no public definitions.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514DisjointUnionExactForest.lean` | 144 | 6927 | `a882e344cbbb299a7d5655932e9cf9299cc5aebf1f94f8ceee190f2e88a011b2` |
+| `Boltzmann/HardSphere/Definition514DisjointUnionExactBounds.lean` | 190 | 9976 | `616c1147f89a300db0e8df26471885c232ff45c33b049d181ebf56b5792d776f` |
+| `Boltzmann/HardSphere/Definition514DisjointUnionExactClusterBounds.lean` | 129 | 6527 | `7b6baf93aa08a52f8b02623fc11398838fc88a22b11df782ac199e17c1769748` |
+| `Boltzmann/HardSphere/Definition514FiniteAssemblyStructuralClosure.lean` | 126 | 6434 | `58a3751d1d5367df3c112e28c0ec95023ccf9a0c9d42945311ad369ccd454ed2` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition57ExactClusterGraphIsForest_disjointUnion`
+- `Boltzmann.HardSphere.definition514LabeledDisjointUnion_everyExactComponentContainsRoot`
+- `Boltzmann.HardSphere.definition514LabeledDisjointUnion_exactComponentClusterNumber_lt`
+- `Boltzmann.HardSphere.definition57ExactEveryClusterWithinBounds_disjointUnion`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssembly_structuralClosure`
+- `Boltzmann.HardSphere.definition514Equation561Assembled_exact`
+
+C406 preflight and independent saved-blob receipt:
+- Base commit: `9035c38436235cece9234bb3149b824c81121c26`.
+- Reviewed staged tree: `93e9f5f0530b89ff7816f8dd0bb027738c4c511e`.
+- All four production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and five empty logs.
+- The stable-stage preflight passed all ten checks: 10,529 build jobs,
+  1,873 modules, 1,874 trust-audited Lean files, 3,879 internal import edges,
+  13,438 public axiom-audit declarations and 15,591 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c406.OeQCbx/verify-preflight.log`;
+  650 lines / 57,698 bytes; SHA256
+  `ef32ec28af8b5dd358b5248114dadb0fb4f75c1fd8ede8d9247adc73f0529675`.
+- Independent immutable saved-blob QA passed the exact eleven-path scope,
+  four source hashes, 589-line / 29,864-byte census, six public theorems,
+  five private theorems and one private Prop definition; no public defs.
+  Exact duplicate-free registration excludes private declarations.
+  Historical document bytes are preserved except the current frontier.
+  Only three C1020 scratch imports are normalized, adding 27 bytes.
+- All four actual structural fields are derived by genuine list recursion,
+  qualifying the original assembled molecule as exact F at literal Q.
+  No canonical decoder, operator factorization or numbered result is closed.
+- The unrelated 41-line work-split edit is unstaged and byte-identical.
+  Both external workers are untouched. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-delta QA precede local commit.
+
 ## CYCLE 405: actual terminal and physical null-set bridges (2026-09-15)
 
 Based on verified C404 `47731ab`, this milestone identifies genuine
