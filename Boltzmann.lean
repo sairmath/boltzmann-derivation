@@ -1360,6 +1360,8 @@ import Boltzmann.Molecule.Cutting.ToyLayerChainRootWitness
 import Boltzmann.Molecule.Cutting.ToyLayerChainRoots
 import Boltzmann.Molecule.Cutting.ToyLayerChainSelectedScales
 import Boltzmann.Molecule.Cutting.ToyLayerChainSize
+import Boltzmann.Molecule.Cutting.ToyLayerChainSourceBoundary
+import Boltzmann.Molecule.Cutting.ToyLayerChainSourceClauses
 import Boltzmann.Molecule.Cutting.ToyLayerChainSourceScales
 import Boltzmann.Molecule.Cutting.ToyLayerChainTimes
 import Boltzmann.Molecule.Cutting.ToyLayerChainTopCycle
