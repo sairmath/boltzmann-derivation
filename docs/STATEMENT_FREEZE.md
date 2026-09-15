@@ -23221,6 +23221,187 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 403: induced-label, initial-phase and physical-genericity freeze (2026-09-15)
+
+Based on verified C402 `bed2550`, this milestone derives actual
+normalized particle labels and initial-bottom coordinates, then transfers
+genericity to ordinary PHYSICAL initial-configuration volume. No bottom
+alignment or measurable choice of an actual reduction is supplied.
+
+- C992 combines genuine endpoint avoidance, actual closed layer bands and
+  the original strict Parent order for both C/O kinds. At a FIXED positive
+  layer width, almost every original bottom forces WHOLE real-domain
+  membership and injective times for EVERY matching actual reduction.
+  The bottom-volume enumeration bridge is explicit; the width remains
+  before AE, because its endpoints determine the exceptional set.
+- C993 uses the already derived uniform actual regularity and the genuine
+  regular fixed-point laws. Any two actual reductions over a good common
+  bottom have identical ENTIRE original edge phases and atom times.
+  Both the actual raw bottom kernel and the independent residual fiber
+  are Dirac at each such reduction's complete original coordinates.
+  All particle counts, trajectories and horizons follow the same AE
+  quantifier. This does not identify differently labeled physical paths.
+- C994 constructs, for EVERY raw particle and horizon, its genuine unique
+  GLOBAL maximal piece containing zero. Its literal carrier consists of
+  times whose entire prefix equals free transport of the actual initial
+  phase. Any same-particle extension contains zero and has that same
+  virtual phase, so order connectedness proves global maximality.
+  The singleton-zero and zero-horizon cases are retained. No admissibility,
+  maximal-piece existence, positive interval or coverage premise is used.
+- C995 defines the physical owner of each original line through its actual
+  bottom segment and proves the owner of EVERY original edge is this
+  same line owner. Surjectivity follows from C994 and the actual segment/
+  piece equivalence. ONLY at physical particle count equal to the original
+  line count does finite cardinal equality give injectivity and a genuine
+  line-particle equivalence. It is induced by the reduction, not equated
+  with an independently chosen normalized labeling.
+- C996 proves a piece containing zero cannot approach an actual collision
+  from its outgoing side, even at time zero. A later carrier member and
+  order connectedness make the actual velocity locally constant at the
+  event, contradicting the actual collision discontinuity. No maximality,
+  admissibility, event-time positivity or assumed velocity jump is added.
+- C997 proves each ACTUAL normalized bottom piece contains zero. Along a
+  complete original line traversal, C-serial pieces are strictly ordered
+  and O-serial pieces coincide. C994's zero-piece inverse class lies on
+  the same original line by C995 injectivity; a nonempty bottom piece
+  strictly preceding zero is impossible. The empty-line singleton remains.
+  Its local virtual phase is therefore gamma(0) at its ACTUAL owner.
+  Absolute phases are exactly freeTransport(-realClockOrigin) of those
+  same phases, with the full original origin and no layer renumbering.
+- C998 compares the existing normalized bottom chart for ANY external
+  labeling with the actual initial configuration. The permutation is
+  exactly labels.symm.trans r.lineParticleEquiv: external index to original
+  line to physical particle. The absolute bottom is the existing inverse
+  normalized chart followed by the existing negative-origin clock map.
+  No external-label equality or missing phase alignment is postulated.
+- C999 proves the genuine normalized chart and its clocked inverse preserve
+  ordinary phase volume. The clock proof uses the SAME default bottom Pi
+  enumeration directly, with no replacement of a singular measure.
+  There are finitely many normalized labelings, so ONE AE physical-initial
+  set satisfies an arbitrary supplied bottom AE predicate for ALL labels.
+  Neither a Borel predicate nor state-dependent label measurability is
+  assumed, and every bottom coordinate, including empty ends, remains.
+- C1000 applies that uniform transfer BEFORE choosing any actual reduction.
+  At almost every physical initial configuration, ALL actual reductions
+  of ALL normalized-count trajectories starting there have regular
+  original absolute-clock coordinates, WHOLE real-domain times and
+  injective atom times. The actual line-particle labeling is selected only
+  after the finite-label AE conjunction; C998 cancels its permutation and
+  derives the exact bottom match. The physical scalar at every selected
+  original O-event is consequently nonzero. Data, dimension, positive
+  diameter and positive layer width are fixed before AE. No boundary
+  alignment, chosen reduction map or uncountable AE intersection is used.
+
+The arbitrary-reduction label/initial-bottom seam is now resolved for the
+EXACT normalized particle count through an actual induced equivalence and
+the full clock transport. It is not resolved by declaring external labels
+identical. Genericity now concerns ordinary physical initial volume, not
+only a singular regular measure or a pre-aligned molecular bottom tuple.
+No reduction existence, positive mass or support inhabitation is inferred.
+
+Recovery of a whole actual physical trajectory on its original horizon
+from the canonical coordinates, constructed-versus-prescribed dynamics,
+Footnote 6's shortened/zero layers and terminal germs, and the history/
+governing oracle identification remain separate. Arbitrary fixed-end
+parameters and the literal plus-(3.13)/minus-(7.8) input bridge remain open.
+Actual reduction EXISTENCE is still not the prescribed physical indicator.
+No unrestricted physical Delta, Proposition 7.5, Proposition 7.2 or
+Theorem 1 closure is claimed.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1, 3.3, 3.6--3.8,
+3.22 and 7.3, Remarks 3.24, 7.4 and 7.6, and Proposition 7.5,
+printed pages 26--28, 32--33 and 64--67. Complete relevant source context
+and actual carrier, phase, germ, clock and reference-measure contracts
+were reread. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All nine final scratch files passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and DEFAULT resources. Independent complete-
+source/direct-API QA passed. C999's only scratch repair keeps the field
+projection on the same line; exact reversal recovers the original frozen
+bytes. Production only normalizes six scratch imports (+48 bytes).
+No public statement, normalization, carrier or quantifier dependency is
+changed; no trust device, resource increase or linter suppression is added.
+Root owns compilation, production, registries, staging and local commits.
+
+The unrelated 41-line work-split edit stays unstaged and byte-identical.
+This staging snapshot observes the independent Section 11 worker at
+`5f61ec9be1f280dadf3075e114b9b06e6c67f321` with a clean checkout;
+Claude remains `a2156fd7fe09b1cc2ffdc30193df6517016813db` with its
+existing four statuses. Neither worker is altered or merged here; their
+later independent progress is outside this checkpoint. No push or usage reset.
+
+Production freeze: 947 lines / 48,435 bytes; twenty-three public declarations
+(two definitions and twenty-one theorems), one private theorem and no
+private definitions.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/Molecule/Definition73AlmostEverywhereActualReductionTimeDomain.lean` | 104 | 5514 | `9987172aba27416d57e3c6981d82220b6a7e22660ad843480690d2ac3d9e483d` |
+| `Boltzmann/Molecule/Definition73ActualReductionCoordinateUniqueness.lean` | 107 | 6051 | `8006df1d83b2de4c9114b9ddddf9bb578e1ae295f308fd9ca3af492ce5aabde2` |
+| `Boltzmann/Molecule/TrajectoryInitialMaximalPiece.lean` | 94 | 4415 | `a0eca98cd78cd1ca08b8093693d1a92523996550b98a96dd4d283daa07bc82b2` |
+| `Boltzmann/Molecule/AssociatedReductionLineParticleEquiv.lean` | 108 | 5077 | `afc2a1acec06a765f54e47033879cac5af104be849c61ff16aa935ee7be14cae` |
+| `Boltzmann/Molecule/TrajectoryInitialPieceNoOutgoingCollision.lean` | 62 | 2978 | `05f126493f9f6b2026c381ae0315519882104eb3b05f5b178cf38151b56c100f` |
+| `Boltzmann/Molecule/AssociatedReductionInitialBottomPhases.lean` | 167 | 8584 | `828cf1af77cdfdf8d520c03f8578fe56b163fb5985460c3dc06bbe961c928b7e` |
+| `Boltzmann/Molecule/AssociatedReductionNormalizedInitialCoordinates.lean` | 93 | 4741 | `c5278d04dacfb3ab6f9efd73b7279b3e86b6fff07a1984be7e4eb5b01bbafd71` |
+| `Boltzmann/Molecule/Definition73PhysicalInitialBottomCoordinates.lean` | 92 | 4523 | `573e5a2f9e764f1873e4fdcdf012c105b545eb98ff376668a7ff110104a3ae0d` |
+| `Boltzmann/Molecule/Definition73PhysicalInitialActualReductionGenericity.lean` | 120 | 6552 | `a4b3be224a7de20882f4620bd8f8a1a51e41db39bed38252548e8ac4d208ea62` |
+
+Exact public names, each registered ONCE in both registries:
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73BottomEndPhase_actualReduction_mem_realAssociatedTimeDomain_and_injective`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73BottomEndPhase_actualReduction_coordinates_unique`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73RawBottomBoundaryKernel_eq_dirac_of_actualReduction`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73FixedBottomResidualDiracMeasure_eq_dirac_of_actualReduction`
+- `Boltzmann.Molecule.existsUnique_maximalTrajectoryLinearPiece_at_zero`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.lineParticle`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.segmentPiece_particle_eq_lineParticle`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.lineParticle_surjective`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.lineParticle_injective`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.lineParticleEquiv`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.lineParticleEquiv_apply`
+- `Boltzmann.Molecule.TrajectoryLinearPiece.not_touchesCollisionOnSide_top_of_zero_mem`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.zero_mem_bottomPiece`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.localClockEdgePhase_bottomEndOf_eq_initial`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClockEdgePhase_bottomEndOf_eq_initial`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.normalizedLocalBottom_eq_initial_relabel`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.normalizedAbsoluteBottom_eq_initial_relabel`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteBottom_eq_clocked_inverse_normalizedInitial`
+- `Boltzmann.Molecule.measurePreserving_definition73BottomEndToNormalizedConfigurationMeasurableEquiv`
+- `Boltzmann.Molecule.measurePreserving_definition73PhysicalInitialBottom`
+- `Boltzmann.Molecule.ae_definition73PhysicalInitial_allNormalizedBottom_coordinates`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73PhysicalInitial_actualReduction_regularContact_domain_injective`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.ae_definition73PhysicalInitial_actualReduction_overlap_nongrazing`
+
+
+C403 preflight and independent saved-blob receipt:
+- Base commit: `bed25502eac26283877b9f0934fbe258b0eb0913`.
+- Reviewed staged tree: `a09d281e6dfc5754af33f60a323aff688c780ea0`.
+- All nine production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and ten empty logs.
+- The stable-stage full preflight passed all ten checks: 10,509 build jobs,
+  1,853 modules, 1,854 trust-audited Lean files, 3,827 internal import edges,
+  13,405 public axiom-audit declarations and 15,558 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c403.06ZjzC/verify-preflight.log`;
+  655 lines / 58,172 bytes; SHA256
+  `a9016adf611d2d9d698fb852599e44d88d4b4df26b3956382a8090220ee64eaa`.
+- Independent immutable saved-blob QA passed the exact sixteen-path
+  scope, nine source hashes, 947-line / 48,435-byte census, twenty-three
+  public declarations and one private theorem, duplicate-free exact
+  registration and byte-preserved document histories except the current
+  handoff frontier. Six import normalizations add exactly 48 bytes.
+- Actual induced particle labels, original bottom-piece zero membership
+  and exact initial coordinates are proved at the normalized count.
+  Genuine ordinary physical-initial AE precedes ALL actual reductions;
+  neither actual existence nor prescribed-flow uniqueness is inferred.
+- The unrelated 41-line work-split edit remains unstaged and byte-identical.
+  Both independent external workers remain untouched. No push or usage reset.
+- The identical receipt is added to all four milestone documents. Final
+  stable-stage verification and immutable receipt-delta QA precede commit.
+
 ## CYCLE 402: uniform actual-reduction and existence-integral freeze (2026-09-15)
 
 Based on verified C401 `a2ff6b8`, this milestone removes the explicit
