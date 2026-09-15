@@ -387,10 +387,33 @@ missing upper incidence or completes Proposition 11.24.
 
 The new artifact directory is
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-031`.
-Its full verification and final state are pending until recorded below.
+Both new files passed strict compilation and independent source review;
+the full project verification passed as recorded below.
 Checkpoint 029 and source-reread-030 remain immutable.
 
 ## Verification and commit records
+
+Checkpoint 031 contains 251 Toy production sources and 1,749 explicit public
+declarations. All source hashes and strict trust-zero, warnings-as-errors,
+autoImplicit-false records were checked against the current sources. The
+strict manifest SHA256 is
+`64c7f137f8d633e297eaa7c50779bfb0f26b9eda99b3e0a1ef536f3439106df4`.
+All ten stages of `bash scripts/verify.sh` passed at
+`85563ba68e72324ffc8d19dcf0ded0bb45bdbf57`. The full build completed 10,453
+jobs; the umbrella covered 1,797 modules, the trust audit 1,798 Lean files,
+the layer audit 3,678 internal edges, and the axiom audit 13,801 declarations.
+Only `Classical.choice`, `Quot.sound`, and `propext` were used. Documentation
+checks passed for 20 files and 265 local links; the blueprint audit verified
+15,954 declarations. The optional Examples file is absent and its stage
+explicitly reports that skip. Full verification log SHA256:
+`f4672ff613ade97224071400c112904f7749e6e8ecb06b9c1e0f43a4beac38ea`.
+
+The final status update changes only this document after the successful
+run. Documentation, source/inventory hashes, both public registries, branch
+scope and clean-tree checks are then recorded in `FINAL_POSTCHECK.txt`.
+The two independent production reviews retain their exact source hashes.
+The physical-path experiments and analytic reports remain explicitly outside
+the Lean proof inventory.
 
 At checkpoint 029, all 249 production sources, with 1,742 explicit public declarations, had
 successful trust-zero, warnings-as-errors, autoImplicit-false compilation
@@ -427,7 +450,7 @@ The complete local commit sequence is exported to `commits.txt` alongside
 full verification log, final state and `SHA256SUMS`. Both public declaration
 registries and the generated umbrella are synchronized from the source.
 
-The latest production phases are:
+The latest local phases are:
 
 | Commit | Change |
 | --- | --- |
@@ -437,6 +460,10 @@ The latest production phases are:
 | `81fe2be` | Witness nonempty original literal Q branches with a positive finite-mass density |
 | `5f61ec9` | Register all source declarations and document the exact finite implication obstruction |
 | `af56d64` | Repair the Gaussian witness import layer; full verification passes on this commit |
+| `9eaf715` | Correct the physical-domain scope after reading the original BFK and Alexander results |
+| `5db99d1` | Prove the actual outgoing trajectory-reader equality with the original C serial output |
+| `48b2fa8` | Prove original bottom times are zero and use the genuine source initial density in literal Q |
+| `85563ba` | Register the two new modules and seven declarations; complete full verification passes |
 
 ## Source and explicit public declaration inventory
 
