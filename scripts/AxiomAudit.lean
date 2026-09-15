@@ -12752,6 +12752,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.entry_subset_current
 #print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.good_count_eq
 #print axioms Boltzmann.Molecule.RawIncidence.toy_equation1109_good_exists
+#print axioms Boltzmann.Molecule.RawIncidence.toy_equation1109_good_all
 #print axioms Boltzmann.Molecule.RawIncidence.toyRefinementLayerReaders
 #print axioms Boltzmann.Molecule.RawIncidence.toyRefinementPiece_nested_goodThirtyThreeA
 #print axioms Boltzmann.Molecule.RawIncidence.toyRefinementPiece_nested_goodThirtyThreeB
@@ -12768,6 +12769,17 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toy_goodThirtyThreeA_of_time_separation
 #print axioms Boltzmann.Molecule.RawIncidence.toy_goodThirtyThreeB_of_separation
 #print axioms Boltzmann.Molecule.RawIncidence.toy_allThirtyThreeGood_of_separation
+#print axioms Boltzmann.Molecule.RawIncidence.toyFullRealAssociatedReaderEquiv
+#print axioms Boltzmann.Molecule.RawIncidence.toyFullRealAssociatedReaderEquiv_phase
+#print axioms Boltzmann.Molecule.RawIncidence.toyFullRealAssociatedReaderEquiv_time
+#print axioms Boltzmann.Molecule.RawIncidence.toyFullRealAssociatedReaderEquiv_symm_phase
+#print axioms Boltzmann.Molecule.RawIncidence.toyFullRealAssociatedReaderEquiv_symm_time
+#print axioms Boltzmann.Molecule.RawIncidence.toy_reader_singleton_indicator_add_compl
+#print axioms Boltzmann.Molecule.RawIncidence.toy_reader_singleton_support_image_subset
+#print axioms Boltzmann.Molecule.RawIncidence.toy_reader_singleton_support_nonempty_iff
+#print axioms Boltzmann.Molecule.RawIncidence.toy_reader_singleton_cell_measurable
+#print axioms Boltzmann.Molecule.RawIncidence.toy_reader_singleton_branches_measurable
+#print axioms Boltzmann.Molecule.RawIncidence.toy_reader_singleton_branch_good
 #print axioms Boltzmann.Molecule.RawIncidence.ToyGreedyPair
 #print axioms Boltzmann.Molecule.RawIncidence.ToyGreedyTriple
 #print axioms Boltzmann.Molecule.RawIncidence.ToyGreedyAction
@@ -12883,6 +12895,11 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.crossSide_injective
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.cross_eq
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.cross_card
+#print axioms Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_literalInput_eq_prod
+#print axioms Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_literalInput_ne_zero_iff
+#print axioms Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_realLiteralInput_eq_prod
+#print axioms Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_literalBranch_support_nonempty_iff
+#print axioms Boltzmann.Molecule.ToyLayerChainFixture.chainGoodnessReader_literalBranch_good
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.labeled
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.no_initial_link
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.initial_link_label_set
@@ -12935,6 +12952,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.selected_fixedScales_arbitrarily_small
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.atom_particle_count_sum
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.selected_fixedScales_arbitrarily_small_with_size
+#print axioms Boltzmann.Molecule.ToyLayerChainFixture.selected_fixedScales_arbitrarily_small_with_size_and_source_goodness
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.chainTimes
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.chainTimes_lower
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.chainTimes_upper
