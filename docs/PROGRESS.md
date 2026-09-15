@@ -1,5 +1,25 @@
 # Progress log
 
+## 2026-09-15: local original laws and ordinary matching-window continuation
+
+The residual checkpoint is verified and pushed as
+`162b67557735d33cb532052139b73292ad00af34`, with author and committer
+`sairmath <math@sair.foundation>`. All sixteen new modules pass actual-path
+strict compilation on unchanged source bytes. They cover local
+one-sided germs and two-sided comparison, genuine matching realization,
+closed-sector quotient continuity and actual ordinary-point window
+coverage. Their 78 explicit public declarations are registered exactly
+once; the inventory has 157 modules and 1,035 declarations. The umbrella
+and complete audit also passed strict compilation, giving 18 retained
+checks. All 16 individual real builds passed. The unchanged full gate
+passed all ten checks with exit code zero in 234.055 seconds: 10,202 build
+jobs, 10,260 axiom-audited declarations and 12,413 blueprint declarations.
+Retained strict checks, byte-identical real-build results and the verbatim
+full-gate log are linked in the source record. Open chart images,
+boundary-safe inverses, smooth compatibility and existing-flow continuity
+remain distinct source obligations. Exact status is retained in the
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+
 ## 2026-09-15: residual-domain and simultaneous-matching continuation
 
 The verified quotient/window checkpoint is pushed as

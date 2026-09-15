@@ -1,5 +1,25 @@
 # Statement review and freeze ledger
 
+## 2026-09-15: exact local matching-window contracts
+
+The continuation after verified and pushed `162b675` has passed strict
+actual-path checks for all sixteen new modules, the umbrella and complete
+audit. All sixteen individual real builds and the unchanged ten-check
+full verification gate passed. Local contact-free intervals,
+affine germs, incoming signs and matching are derived from the literal
+local original laws with positive
+diameter where needed. Both directions of comparison retain actual
+incoming endpoints and source-interior observation intervals, without a
+global extension, no-simultaneity or finite-event premise.
+
+Matching construction retains the literal compact geometric domain,
+actual finite injective endpoint carrier, oriented normals and common
+real clock. Candidate quotient continuity is only on that constructed
+window family. Ordinary-point coverage is not chart openness or a
+homeomorphism; a future inverse must include zero backward collision time.
+The [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) distinguishes
+all pending validation and full-source topological obligations.
+
 ## 2026-09-15: exact residual and simultaneous-matching contracts
 
 The continuation after verified and pushed `e8b1d80` keeps the actual

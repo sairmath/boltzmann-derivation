@@ -1044,3 +1044,90 @@ the genuine active-edge enumeration and common physical root. None of
 those uncompiled temporary drafts is counted as a result of this checkpoint.
 Ordinary chart openness, inverses, smooth compatibility and continuity of
 the existing full invariant flow remain separate source obligations.
+
+## Local original laws and ordinary matching windows after `162b675`
+
+The residual and matching-geometry checkpoint was committed and pushed as
+`162b67557735d33cb532052139b73292ad00af34`. The remote branch was checked
+against that exact SHA; author and committer are both
+`sairmath <math@sair.foundation>`. Its complete strict, real-build and
+full-gate evidence is retained above.
+
+All sixteen new modules have passed actual-path compilation with trust
+zero, warnings as errors and `autoImplicit=false`, on unchanged final
+source bytes. Their 78 explicit public declarations are registered exactly
+once in both registries. The task inventory now has 157 modules and 1,035
+declarations. The umbrella and complete axiom-audit file passed the same
+strict checks, for 18 retained actual-path checks. All sixteen individual
+real Lake builds passed on unchanged source bytes. The unchanged full
+gate passed all ten checks with exit code zero in 234.055 seconds; this
+aggregate evidence is separate from the individual source checks.
+
+The local-original branch derives both one-sided contact-free and affine
+germs from the primitive real-time laws. Incoming coefficients and active
+matching are conclusions, not replacement premises. Forward uniqueness
+uses genuine incoming left limits at a bounded prefix supremum; backward
+uniqueness first reconstructs incoming phases by the actual pair reflection
+involution from a common right germ, then uses a bounded suffix infimum.
+All comparison intervals lie strictly inside the actual source intervals.
+
+The matching branch constructs the same explicit candidate's full local
+original laws and genuine free endcaps. It then compares that candidate
+with any actual local original on the closed horizon, before taking its
+ordinary quotient projection. Finite closed side sectors and actual
+boundary reflection chains prove joint continuity of this constructed
+matching-window quotient evaluation, not an assumed continuous global flow.
+
+Ordinary-point coverage uses only the actual active-edge matching, genuine
+incoming normalization and a common positive backwards free offset. The
+physical pair roots and oriented normals are retained exactly, and the
+full incoming phase is kept at their common root. Finite strict separation
+of all nonselected pairs supplies the compact window. Empty matchings and
+tied label-disjoint contacts remain included. These proved results do
+not assert an open chart image, a homeomorphism, smooth compatibility or
+joint continuity of the existing full invariant flow. The next inverse
+kernel must explicitly include zero backward collision time; the old
+positive-root inverse domains do not cover that boundary.
+
+### Final local matching-window checkpoint verification
+
+The unchanged `./scripts/verify.sh` completed with 10,202 successful build
+jobs. The umbrella and layer checks covered 1,546 modules and 3,206
+internal edges; the trust audit covered 1,547 Lean files. The complete
+axiom audit checked 10,260 declarations, using only `Classical.choice`,
+`Quot.sound` and `propext`. The blueprint check resolved 12,413 declarations.
+English, documentation-link and generated/dependency cleanliness checks
+passed. The optional examples target was absent and explicitly skipped
+by the unchanged script; no examples compilation is claimed.
+
+The [18 strict actual-path checks](ALEXANDER_BFK_MATCHING_STRICT.json)
+have SHA-256
+`5232314f0d3c143d51e9ba6169b640a2cb154c6aeb6c27af860693ce2958d759`.
+The [16 individual real-build checks](ALEXANDER_BFK_MATCHING_BUILDS.json)
+have SHA-256
+`495d7e150481fdde770d241c39fee3ba1933762a41910b9d255860a38ebc3401`.
+The [verbatim full-gate log](ALEXANDER_BFK_MATCHING_VERIFY.log) has SHA-256
+`4d7bed2995676e134cb6cc0cfd97055f4dccd626b6a3fdc3ccb1fef4bad1ca53`.
+Both retained build results and the full-gate log are byte-identical to
+their raw run records. Every source hash, public declaration and exact
+signature link is in the [inventory](ALEXANDER_BFK_DECLARATIONS.md).
+The complete deliverable manifest is refreshed after finalizing these
+records. Author and committer remain `sairmath <math@sair.foundation>`.
+
+The local finite-dimensional kernels do not add a dimension restriction;
+positive diameter and all actual source-interval, closed-horizon and
+matching-domain hypotheses are explicit where required. The existing
+Euclidean AE existence and measure-flow conclusions still retain
+`2 <= d` and positive diameter. Both supplied LaTeX files, the verification
+script and protected parallel work are unchanged. No project axiom or
+incomplete-proof device was introduced.
+
+The next source-reviewed temporary batch treats raw boundary algebra,
+zero-root-safe actual backward anchors, genuine saturation and two-sided
+reconstruction, fixed-center open embeddings and actual topological chart
+coverage. Subsequent temporary drafts target exact finite contact sets,
+bounded reflection normalization, quotient separation/countability,
+actual smooth chart transitions and the existing invariant quotient
+action's joint continuity. None of these uncompiled temporary drafts is
+counted as proved in this checkpoint. Complete finite-Euclidean source
+closure is not yet asserted; autonomous continuation remains active.
