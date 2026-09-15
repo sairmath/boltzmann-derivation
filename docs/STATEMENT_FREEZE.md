@@ -23221,6 +23221,154 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 407: actual assembled root-decoder freeze (2026-09-15)
+
+Based on verified C406 `6b7490f`, this milestone constructs the ACTUAL
+discarded-root equivalence of the independent-RHS finite assembly in
+(5.61)--(5.64). It uses the proved structural closure, not a new closure
+premise, and reads the original physical label literally.
+
+- C1021 proves exact single-root transport for a complete component-fiber
+  embedding. Every root, owner, fiber and marking premise is constructed
+  in its actual binary-union applications. Only the opposite marking's
+  subset of the opposite literal label carrier is required there.
+- C1022 proves same-part ownership reflection and distinct-part component
+  separation by the actual nonempty nodup list recursion. No arbitrary
+  assembly-state record is asserted to preserve incidence or ownership.
+- C1023 proves actual embedded root status and joint surjectivity of ALL
+  line embeddings. Coverage follows from the literal folded label set,
+  actual embedding label readers and label injectivity, not a count.
+- C1024 transports the original retained root-descent qualification on
+  the SAME original lines and proves each allocated single root is truly
+  single relative to empty marking. Original singleton root labels and
+  injectivity establish uniqueness, without substituting root counts.
+- C1025 converts actual retained all-atom/equality sharing to exact
+  complete-component ownership using the certified single-layer bridge.
+  Both original root-descent alternatives exclude a discarded retained
+  root. Equality remains explicit for marked atom-free roots.
+- C1026 constructs the entire selected component fiber from C1022/C1023,
+  then proves the original single-root predicate is preserved and
+  reflected by every actual assembled component embedding. Marking is
+  the allocated previous set on the retained slot and empty on single
+  slots. Opposite-slot exclusion uses actual disjoint physical labels.
+- C1027 proves that an assembled line is a single root exactly when its
+  literal label belongs to Q minus the original retained root-label set.
+  Actual root-label coverage and label injectivity then construct the
+  discarded-root equivalence and its exact label reader. No cardinality
+  surrogate, target classifier, alignment or additional closure is assumed.
+
+Empty retained molecules, empty discarded-root sets, atom-free lines and
+arbitrary displayed component order remain included. These results fill
+the actual root-equivalence and label-reader obligations of the decoder
+when its structural input is the already proved closure. They do NOT
+construct the complete decoder: actual retained marked isomorphism,
+single-component all-carrier recovery and allocation-block recovery remain.
+Next identify the actual residual selector on every line and construct
+genuine canonical restriction recovery. Use the permutation-robust route;
+arbitrary display order does not imply the old literal order equality.
+
+Proposition 5.16 remains open: the pointwise Penrose product (5.59), outer
+quotient equivalence, quantitative logarithmic enumeration for (5.46),
+and physical operator/L1 realization are separate. Existing Section-5
+bounds and conditional reordering are not erased by this narrower frontier.
+C405 forward physical-final null avoidance remains valid, but supplies
+neither null images of bad initial sets nor the prescribed-history bridge.
+The literal Footnote-6 variable-terminal issue strictly before the first
+endpoint, input signs and arbitrary fixed-end parameters remain separate.
+All-dimensional classical solutions from pointwise Gaussian caps are
+already proved; original Bol-seminorm conversion and Step-3 remainder
+upgrade still require lattice-ball coverage (d <= 4). No changed seminorm,
+uncontrolled B0 dependence, inhabited paper counterexample, Proposition 7.5,
+Proposition 7.2 or Theorem 1 closure is claimed.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.11 and 3.13, Remark 3.14,
+Definition 5.7(3), Definition 5.14, Remark 5.15 and complete Proposition 5.16
+context, printed pp. 29, 41 and 49--54, including (5.40)--(5.69).
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All seven final scratch modules passed strict trust-zero Lean, warnings
+as errors, autoImplicit false and default resources. Independent complete-
+source/direct-API QA passed. Root repairs only compute actual recorded
+injections, explicitly compose owner/marking identities, replace an
+inaccessible private fold lemma by a local induction, and preserve the
+dependent line type while reducing the marking match. No new assumption,
+resource increase, linter suppression or trust device. Production changes
+only six scratch imports, adding 54 bytes. Root owns compilation and Git.
+
+This staging snapshot observes Section 11 at
+`9626834ab2a8d2f92b19db28eac04a18a87247a0`, clean, and Claude at
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with the same four existing
+statuses. Neither external worker is changed or merged; later independent
+progress is outside this checkpoint. The unrelated 41-line work-split
+edit remains unstaged and byte-identical. No push or usage reset.
+
+Production freeze: 1,147 lines / 58,179 bytes; sixteen public declarations
+(one equivalence definition and fifteen theorems), two private theorems
+and one private Prop definition.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514DisjointUnionSingleRoot.lean` | 283 | 14317 | `0ffb6319f0de48d64b35c9d60839b572979fa2b129304fcd1a1fd030e7159eec` |
+| `Boltzmann/HardSphere/Definition514FiniteAssemblyComponentOwnership.lean` | 232 | 12501 | `6fd9e683e5253d4e3daf905bdb9c9d37ae12a1161e0d358a6ed267367900d416` |
+| `Boltzmann/HardSphere/Definition514FiniteAssemblyLineCoverage.lean` | 194 | 9885 | `40d9260b90926ab117737c32833bcaf90b6374e04b98e6618ba7c328a2300bac` |
+| `Boltzmann/HardSphere/Definition514AllocatedComponentQualification.lean` | 87 | 4261 | `8b115aa9312e839f51c2a65da675d173fb85d7fa7e5ea9b3b998fcd35f29257b` |
+| `Boltzmann/HardSphere/Definition514AllocatedRetainedResidual.lean` | 78 | 3808 | `710be37ae6088a2a1c3fd49fe975a59b603775fdccba3c879a49abd85decc478` |
+| `Boltzmann/HardSphere/Definition514AssembledSingleRootTransport.lean` | 116 | 5454 | `4e9d7bd85ca5b663edc446e71d722954a37b5f0915bc6a1ca7a5165f4dc3b6a8` |
+| `Boltzmann/HardSphere/Definition514AssembledDiscardedRootEquiv.lean` | 157 | 7953 | `ece1cce4e65ac92556a6b281467389eba5d2ebfab7ef70b4857a175875b8352f` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514SingleRootPredicate_iff_of_componentFiberEmbedding`
+- `Boltzmann.HardSphere.definition514LabeledDisjointUnion_singleRoot_inl_iff`
+- `Boltzmann.HardSphere.definition514LabeledDisjointUnion_singleRoot_inr_iff`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssembly_componentOwner_eq_iff`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssembly_componentOwner_ne`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssembly_lineEmbedding_isRootLine_iff`
+- `Boltzmann.HardSphere.definition514Equation561FiniteAssembly_lineEmbedding_jointly_surjective`
+- `Boltzmann.HardSphere.definition514Equation561AssembledComponentLineEmbedding_isRootLine_iff`
+- `Boltzmann.HardSphere.definition514Equation561AssembledComponentLineEmbedding_jointly_surjective`
+- `Boltzmann.HardSphere.definition514Equation561AllocatedRetained_rootDescends`
+- `Boltzmann.HardSphere.definition514Equation561AllocatedSingle_singleRoot_of_isRootLine`
+- `Boltzmann.HardSphere.definition514Equation561AllocatedRetained_root_mem_canonicalResidual`
+- `Boltzmann.HardSphere.definition514Equation561AssembledComponentLineEmbedding_singleRoot_iff`
+- `Boltzmann.HardSphere.definition514Equation561Assembled_singleRoot_iff_label_mem`
+- `Boltzmann.HardSphere.definition514Equation561AssembledDiscardedRootEquiv`
+- `Boltzmann.HardSphere.definition514Equation561AssembledDiscardedRootEquiv_apply_val`
+
+
+C407 preflight and independent saved-blob receipt:
+
+- Base commit: `6b7490f8f2c2823d37aa0152af2e320da89ec827`.
+- Reviewed staged tree: `5d0da058fcad590bea945afa1fe94424f5e34563`.
+- All seven production modules and the umbrella passed separate strict
+  Lean compilation: trust zero, warnings as errors, autoImplicit false,
+  default resources and eight empty logs.
+- The stable-stage preflight passed all ten checks: 10,536 build jobs,
+  1,880 modules, 1,881 trust-audited Lean files, 3,891 internal import edges,
+  13,454 public axiom-audit declarations and 15,607 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c407.qv8fJN/verify-preflight.log`;
+  653 lines / 57,974 bytes; SHA256
+  `21e3d21c04307199a59fac3d0cbace6a9d807aed1bcb004f4572084fe63819a6`.
+- Independent immutable saved-blob QA passed the exact fourteen-path scope,
+  seven source hashes, 1,147-line / 58,179-byte census, sixteen public
+  declarations (one definition and fifteen theorems), two private theorems
+  and one private Prop definition. Exact duplicate-free registration
+  excludes private declarations. Historical document bytes are preserved
+  except the current frontier. Only six scratch imports are normalized,
+  adding 54 bytes.
+- Actual single roots are recovered by their literal discarded labels,
+  using the already proved structural closure and actual component fibers.
+  No complete canonical decoder, operator factorization or numbered result
+  is claimed closed.
+- The unrelated 41-line work-split edit is unstaged and byte-identical.
+  Both external workers are untouched. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-delta QA precede local commit.
+
+
 ## CYCLE 406: unconditional exact-F assembly freeze (2026-09-15)
 
 Based on verified C405 `9035c38`, this milestone DISCHARGES the existing
