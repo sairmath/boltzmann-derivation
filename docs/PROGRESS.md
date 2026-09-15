@@ -1,5 +1,34 @@
 # Progress log
 
+## 2026-09-15: Alexander/BFK continuation from `32336f6`
+
+The autonomous continuation preserves the isolated branch and verbatim
+locked sources. It adds actual geometric contact-pair uniqueness to the
+proved finite-history construction, derives E-dynamics one-way separation
+and nonoverlap, and bridges to actual Definition 1.1 trajectories. Exact
+time translation retains incoming collisions at the new zero endpoint.
+The E-flow admits both a fixed-restart-time almost-everywhere semigroup
+law for the computational representative and an all-state raw semigroup
+on the exact well-defined domain with stationary null fallback. Actual
+computational-flow fibers are countable by physical branch representation.
+The exact nonnegative fiber-summing operator also has the E-semigroup law
+by a genuine intermediate-state fiber equivalence. Signed summability and
+the integral identity remain separate obligations.
+
+The [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) retains
+the precise distinction between these results and the remaining original
+measurable flow, transfer-integral, and molecule-semantic obligations.
+Full source-input closure is not claimed. All commits remain attributed to
+`sairmath <math@sair.foundation>`; protected parallel work is untouched.
+
+The continuation registers 51 new declarations (59 task-owned modules,
+478 explicit public declarations in total). All ten touched HardSphere
+sources and the umbrella passed strict per-file compilation; the complete
+unchanged verification gate passed in 394.510 seconds, including 10,104
+build jobs, 9,703 axiom-audited declarations and 11,856 blueprint entries.
+The source record links the exact command/hash evidence and full log.
+The ten-minute autonomous continuation remains active toward genuine closure.
+
 ## 2026-09-14: supplied Alexander/BFK proofs
 
 Work is isolated on `milestone/formalize-alexander-bfk-inputs` from the

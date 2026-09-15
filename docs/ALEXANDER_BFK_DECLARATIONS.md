@@ -16,16 +16,20 @@ lines. Source scope and remaining integration obligations are recorded in
 | `AlexanderBlockDeterminant.lean` | `061cb9028ebae4de089a30e8a5940635261d77a5760e17c647eff62dc4946fe7` |
 | `AlexanderCollisionTimeDifferential.lean` | `0eda972f01c6891c1f0e54bf17a15b137fe89037c674821dd5b360ed368adf12` |
 | `AlexanderConcreteRegularSet.lean` | `19200a41aa9e41551cb6e3e3783b4fd942d37ba8b40d67ef2e19b3bc931437cb` |
+| `AlexanderContactRegularity.lean` | `ac6a53a2bd210e452ba2b41f1a0e62934820d102ebe3e16f9921051e15e6be3c` |
 | `AlexanderEnabledExtension.lean` | `96116bc795e348af6878254a755c6c5d482c9915d1ba4ca6995513f88823dc0f` |
 | `AlexanderEnabledFirstEvent.lean` | `2fb6a2aabe70b2c5bd49e2f204a9c320bca4929d28c8811133d0d8289024cfa8` |
 | `AlexanderExceptionalSet.lean` | `7344dfb7265fbbfe43fee16ec61a6b0f27628d4da23468fb4693e7211d95a568` |
+| `AlexanderExtendedSemigroup.lean` | `5e8407557d9c5687bf0b3552c11218b2d05174fd73b18e3c2523d5798e595c75` |
+| `AlexanderExtendedSeparation.lean` | `f1b83f18b61aed84f43ef74e12661911c5d4c5181fd6426c4097d2d6488034a6` |
+| `AlexanderExtendedTimeShift.lean` | `62b27ead07b6fae9ef044508438cf6e41bdabcfba8c1eee2b203f22b73acffcf` |
 | `AlexanderFiniteRationalRepresentation.lean` | `466c5d4d1950dd24c93fc0979fa32fc9d6103df441bb8cba9ece9ae4a967b0c7` |
 | `AlexanderFiniteTrajectory.lean` | `d32b693c9edec6cd92263110b159f7397754d362bd0ed6e3c8a86ce51b97bc82` |
 | `AlexanderFiniteTrajectoryPointwise.lean` | `67ef3075342fe81b872bf9c9b4642269563c6c8e313037d579380f0b09f6f79b` |
 | `AlexanderFiniteTrajectoryPrefix.lean` | `bd7588526df0327f0578936c26d6dceb6ae80301c294d67810eb2416a79d482b` |
 | `AlexanderFirstEvent.lean` | `4cc7cf010eacc78514aacbe6a51af2d3575cd5c7b364c5ff535ccc3131b1cbea` |
 | `AlexanderFixedTimeNullity.lean` | `97a68c9693ab78a413524a9c3e8ccb3a430d4fa7e048bfb4f34bd9317310dd6f` |
-| `AlexanderGlobalConstruction.lean` | `d5a58a851a297a444cf3a7e7b3a67abbfb35a67fde1400086b3aaea580a9cf67` |
+| `AlexanderGlobalConstruction.lean` | `255c6fad3dd97e8a174828b9ee6df32564e1298c86c15ce0f21ed562e456af98` |
 | `AlexanderGrazingBadSet.lean` | `310eb3acbdb0f3cf82a697310570dfdb7de3834a61ab4455b11e4faba4492b66` |
 | `AlexanderInitialSeed.lean` | `26242d1359cdbd26069fff4744ca612c27bfae59571a6010359dc76d216c6ed1` |
 | `AlexanderLinearBadSet.lean` | `3fb0fb0d72d6e3c0bfe2ad7d92f3f9c599da05da4adf82866d292d01d07a75e2` |
@@ -38,11 +42,15 @@ lines. Source scope and remaining integration obligations are recorded in
 | `AlexanderOneCollisionNullPullback.lean` | `81595a1e23f40324829f610d3c6c7148ff282d7156de6a91f00172812858fd9f` |
 | `AlexanderOneCollisionRealization.lean` | `3c6da8b9b020c925b72cd128d6b47e924643834c333ecd98467214fcd75225f2` |
 | `AlexanderOneCollisionVolume.lean` | `59fb549d11021ac7df00582d969fc938865688ef54d0725824bfcd7bae582f31` |
+| `AlexanderOriginalTrajectory.lean` | `da65a5697e693fb43b6190a37b1685a1fbb11c1a852e6c02958b8df1f1eae9f1` |
 | `AlexanderPhysicalBranch.lean` | `16090caa7120b816f3d69c0116873e2f4afe96adad3fa2cc05eac91bfb8ce64a` |
 | `AlexanderPostcollisionGap.lean` | `7bce2025677c79e4620caf842b7ff24699435818dc1e427596579d7a2fb04374` |
-| `AlexanderRegularAppend.lean` | `cccee0841bd7c821563005b457869acb4da27cb115a543e4ed640116602dace4` |
+| `AlexanderRegularAppend.lean` | `6cca0e2bece373d03f7f0897d415c3f217590683cebea64ef58646ed7dbbe8c6` |
+| `AlexanderRegularFibers.lean` | `835c1961a1e1a57b17c1b0bdb8059a19ed0ef1fbe74757741e425ad573c83fd9` |
 | `AlexanderRegularRealization.lean` | `e57772e876c00c49a245ad1e0bb45f01fdf1f6d6aa006f72ea4a727a32be1008` |
+| `AlexanderRegularTransfer.lean` | `8b654be124bf5d4b85f0bc25ed8d5ccd02962783d3f8301de2de3cf283edc382` |
 | `AlexanderSaltationDeterminant.lean` | `083a29ebddedf00b7997a71598b927706ada726282fe57ac573593099233ca08` |
+| `AlexanderSeparationContinuation.lean` | `11ab9af2372f177861d84008214534afb3b4eacb07f96cbf4595810c38587821` |
 | `AlexanderWellDefinedness.lean` | `9e523b276b08fb77b677a7d6814630230fdeffa5e651facd365a6086a166c676` |
 | `BFKCollisionBlocks.lean` | `d347198ce392c175726bfba929790180e3d152d2cb8163108992f4266292b3c1` |
 | `BFKCollisionBound.lean` | `9091448c65de63c52f3244fd7f8eee405585cd6df476a03ebbdecf200fb9124e` |
@@ -86,6 +94,14 @@ lines. Source scope and remaining integration obligations are recorded in
 - `Boltzmann.HardSphere.notMem_linearExceptionalSet_of_dynamical` — [source](../Boltzmann/HardSphere/AlexanderConcreteRegularSet.lean#L73)
 - `Boltzmann.HardSphere.alexanderConcreteBranch_notMem_dynamicalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderConcreteRegularSet.lean#L83)
 - `Boltzmann.HardSphere.configurationFreeTransport_notMem_dynamicalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderConcreteRegularSet.lean#L94)
+
+### AlexanderContactRegularity.lean
+
+- `Boltzmann.HardSphere.HasUniqueContactPair` — [source](../Boltzmann/HardSphere/AlexanderContactRegularity.lean#L23)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.UniqueContactPairThrough` — [source](../Boltzmann/HardSphere/AlexanderContactRegularity.lean#L36)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.uniqueContactPair_on_tail` — [source](../Boltzmann/HardSphere/AlexanderContactRegularity.lean#L41)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.UniqueContactPairThrough.extend_contactFree` — [source](../Boltzmann/HardSphere/AlexanderContactRegularity.lean#L53)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_uniqueContactPairThrough` — [source](../Boltzmann/HardSphere/AlexanderContactRegularity.lean#L66)
 
 ### AlexanderEnabledExtension.lean
 
@@ -152,6 +168,40 @@ lines. Source scope and remaining integration obligations are recorded in
 - `Boltzmann.HardSphere.volume_modifiedCollisionAtFixedTime_of_countable_localBranchCover` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L437)
 - `Boltzmann.HardSphere.not_nonempty_extendedDynamicsCertificate_of_equalVelocity_contact` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L464)
 - `Boltzmann.HardSphere.not_nonempty_extendedDynamicsRealization_of_two_le` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L487)
+
+### AlexanderExtendedSemigroup.lean
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.hasNoGrazingContact` — [source](../Boltzmann/HardSphere/AlexanderExtendedSemigroup.lean#L35)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.wellDefinedAt` — [source](../Boltzmann/HardSphere/AlexanderExtendedSemigroup.lean#L54)
+- `Boltzmann.HardSphere.alexanderExtendedInvariantRegularRealization` — [source](../Boltzmann/HardSphere/AlexanderExtendedSemigroup.lean#L63)
+- `Boltzmann.HardSphere.alexanderExtendedInvariantFlowMap_zero` — [source](../Boltzmann/HardSphere/AlexanderExtendedSemigroup.lean#L71)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.extendedFlowMap_add_of_regular` — [source](../Boltzmann/HardSphere/AlexanderExtendedSemigroup.lean#L79)
+- `Boltzmann.HardSphere.ae_alexanderExtendedFlowMap_add` — [source](../Boltzmann/HardSphere/AlexanderExtendedSemigroup.lean#L104)
+- `Boltzmann.HardSphere.alexanderExtendedInvariantRegularRealization_restart_regular` — [source](../Boltzmann/HardSphere/AlexanderExtendedSemigroup.lean#L121)
+- `Boltzmann.HardSphere.alexanderExtendedInvariantFlowMap_add` — [source](../Boltzmann/HardSphere/AlexanderExtendedSemigroup.lean#L142)
+- `Boltzmann.HardSphere.alexanderExtendedInvariantFlowMap_ae_eq` — [source](../Boltzmann/HardSphere/AlexanderExtendedSemigroup.lean#L160)
+
+### AlexanderExtendedSeparation.lean
+
+- `Boltzmann.HardSphere.contact_separation_along_freeTransport` — [source](../Boltzmann/HardSphere/AlexanderExtendedSeparation.lean#L29)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_separated_right_interval_of_collision` — [source](../Boltzmann/HardSphere/AlexanderExtendedSeparation.lean#L55)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_separated_right_interval_of_no_collision` — [source](../Boltzmann/HardSphere/AlexanderExtendedSeparation.lean#L87)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_separated_right_interval_of_contactRegular` — [source](../Boltzmann/HardSphere/AlexanderExtendedSeparation.lean#L113)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separationPreserved_of_contactRegular` — [source](../Boltzmann/HardSphere/AlexanderExtendedSeparation.lean#L135)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.contactRegular_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderExtendedSeparation.lean#L152)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separationPreserved_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderExtendedSeparation.lean#L169)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.nonoverlap_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderExtendedSeparation.lean#L180)
+
+### AlexanderExtendedTimeShift.lean
+
+- `Boltzmann.HardSphere.rawTrajectoryTimeShift` — [source](../Boltzmann/HardSphere/AlexanderExtendedTimeShift.lean#L23)
+- `Boltzmann.HardSphere.velocityContinuousAt_timeShift_iff` — [source](../Boltzmann/HardSphere/AlexanderExtendedTimeShift.lean#L50)
+- `Boltzmann.HardSphere.CollisionAtPair.timeShift` — [source](../Boltzmann/HardSphere/AlexanderExtendedTimeShift.lean#L68)
+- `Boltzmann.HardSphere.ParticleFreeFlightOn.timeShift` — [source](../Boltzmann/HardSphere/AlexanderExtendedTimeShift.lean#L88)
+- `Boltzmann.HardSphere.AdmissibleTrajectory.timeShift` — [source](../Boltzmann/HardSphere/AlexanderExtendedTimeShift.lean#L105)
+- `Boltzmann.HardSphere.OriginalFreeFlightAt.timeShift` — [source](../Boltzmann/HardSphere/AlexanderExtendedTimeShift.lean#L157)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.timeShift` — [source](../Boltzmann/HardSphere/AlexanderExtendedTimeShift.lean#L179)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.timeShift_trajectory` — [source](../Boltzmann/HardSphere/AlexanderExtendedTimeShift.lean#L207)
 
 ### AlexanderFiniteRationalRepresentation.lean
 
@@ -223,11 +273,13 @@ lines. Source scope and remaining integration obligations are recorded in
 ### AlexanderGlobalConstruction.lean
 
 - `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_initial_regularCheckpoint` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L34)
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.collisionExtensionReach_rawTrajectory_zero` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L53)
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_terminal_regularPhysicalTrajectory` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L64)
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.modifiedDynamicsCertificateOfGlobalGate` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L85)
-- `Boltzmann.HardSphere.exists_modifiedDynamicsCertificate_of_notMem_dynamicalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L119)
-- `Boltzmann.HardSphere.ae_exists_modifiedDynamicsCertificate_nongrazing` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L154)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.collisionExtensionReach_rawTrajectory_zero` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L56)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.exists_terminal_regularPhysicalTrajectory` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L67)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.modifiedDynamicsCertificateOfGlobalGate` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L88)
+- `Boltzmann.HardSphere.exists_modifiedDynamicsCertificate_contactRegular_of_notMem_dynamicalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L122)
+- `Boltzmann.HardSphere.exists_modifiedDynamicsCertificate_of_notMem_dynamicalExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L160)
+- `Boltzmann.HardSphere.ae_exists_modifiedDynamicsCertificate_contactRegular` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L175)
+- `Boltzmann.HardSphere.ae_exists_modifiedDynamicsCertificate_nongrazing` — [source](../Boltzmann/HardSphere/AlexanderGlobalConstruction.lean#L194)
 
 ### AlexanderGrazingBadSet.lean
 
@@ -365,6 +417,15 @@ lines. Source scope and remaining integration obligations are recorded in
 - `Boltzmann.HardSphere.alexanderConcreteBranchInverseDomain` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionVolume.lean#L56)
 - `Boltzmann.HardSphere.measurePreserving_alexanderConcreteBranch` — [source](../Boltzmann/HardSphere/AlexanderOneCollisionVolume.lean#L64)
 
+### AlexanderOriginalTrajectory.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.collisionAt_of_nonoverlap_of_nongrazing_contact` — [source](../Boltzmann/HardSphere/AlexanderOriginalTrajectory.lean#L34)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.collisionAtPair_of_contact_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderOriginalTrajectory.lean#L78)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.originalHardSphereTrajectory_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderOriginalTrajectory.lean#L114)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.noSimultaneousCollisions_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderOriginalTrajectory.lean#L150)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.originalGlobalCollisionBound_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderOriginalTrajectory.lean#L164)
+- `Boltzmann.HardSphere.originalHardSphereTrajectory_exists_ae` — [source](../Boltzmann/HardSphere/AlexanderOriginalTrajectory.lean#L183)
+
 ### AlexanderPhysicalBranch.lean
 
 - `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.finalFlightState` — [source](../Boltzmann/HardSphere/AlexanderPhysicalBranch.lean#L26)
@@ -380,15 +441,23 @@ lines. Source scope and remaining integration obligations are recorded in
 
 ### AlexanderRegularAppend.lean
 
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.HasRegularCheckpoint` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L32)
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.samplingKnot_after_last` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L41)
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.HasRegularCheckpoint.noGrazingContact` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L48)
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.GoverningCorrectThrough.extend_contactFree` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L70)
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.NongrazingThrough.extend_contactFree` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L86)
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.GoverningCorrectThrough.global_of_noEnabled_after` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L101)
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_finalFlightState_zero` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L139)
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_rawTrajectory_after_event` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L167)
-- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.HasRegularCheckpoint.globalGate_or_extension` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L183)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.HasRegularCheckpoint` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L33)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.samplingKnot_after_last` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L43)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.HasRegularCheckpoint.noGrazingContact` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L50)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.HasRegularCheckpoint.uniqueContactPair` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L74)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.GoverningCorrectThrough.extend_contactFree` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L91)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.NongrazingThrough.extend_contactFree` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L107)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.GoverningCorrectThrough.global_of_noEnabled_after` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L122)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_finalFlightState_zero` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L160)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_rawTrajectory_after_event` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L188)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.HasRegularCheckpoint.globalGate_or_extension` — [source](../Boltzmann/HardSphere/AlexanderRegularAppend.lean#L204)
+
+### AlexanderRegularFibers.lean
+
+- `Boltzmann.HardSphere.configurationFreeTransport_injective` — [source](../Boltzmann/HardSphere/AlexanderRegularFibers.lean#L28)
+- `Boltzmann.HardSphere.alexanderRationalWordMap_injOn` — [source](../Boltzmann/HardSphere/AlexanderRegularFibers.lean#L46)
+- `Boltzmann.HardSphere.alexanderConcreteWord_injOn` — [source](../Boltzmann/HardSphere/AlexanderRegularFibers.lean#L59)
+- `Boltzmann.HardSphere.countable_fiber_alexanderModifiedFlow` — [source](../Boltzmann/HardSphere/AlexanderRegularFibers.lean#L75)
 
 ### AlexanderRegularRealization.lean
 
@@ -409,11 +478,25 @@ lines. Source scope and remaining integration obligations are recorded in
 - `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.volume_collisionAtFixedTime_of_localBranchCover` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L161)
 - `Boltzmann.HardSphere.nonempty_modifiedDynamicsRegularRealization_iff` — [source](../Boltzmann/HardSphere/AlexanderRegularRealization.lean#L184)
 
+### AlexanderRegularTransfer.lean
+
+- `Boltzmann.HardSphere.phaseFiberSumENNReal` — [source](../Boltzmann/HardSphere/AlexanderRegularTransfer.lean#L31)
+- `Boltzmann.HardSphere.phaseFiberCompositionEquiv` — [source](../Boltzmann/HardSphere/AlexanderRegularTransfer.lean#L36)
+- `Boltzmann.HardSphere.phaseFiberSumENNReal_comp` — [source](../Boltzmann/HardSphere/AlexanderRegularTransfer.lean#L50)
+- `Boltzmann.HardSphere.phaseFiberSumENNReal_id` — [source](../Boltzmann/HardSphere/AlexanderRegularTransfer.lean#L63)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.flowOperatorENNReal` — [source](../Boltzmann/HardSphere/AlexanderRegularTransfer.lean#L72)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.flowOperatorENNReal_zero` — [source](../Boltzmann/HardSphere/AlexanderRegularTransfer.lean#L81)
+- `Boltzmann.HardSphere.alexanderExtendedInvariantFlowOperatorENNReal_add` — [source](../Boltzmann/HardSphere/AlexanderRegularTransfer.lean#L95)
+
 ### AlexanderSaltationDeterminant.lean
 
 - `Boltzmann.HardSphere.det_id_add_smulRight` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L28)
 - `Boltzmann.HardSphere.det_add_smulRight_image` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L45)
 - `Boltzmann.HardSphere.det_collisionTimeCorrection` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L56)
+
+### AlexanderSeparationContinuation.lean
+
+- `Boltzmann.HardSphere.separation_of_continuous_of_contact_right_interval` — [source](../Boltzmann/HardSphere/AlexanderSeparationContinuation.lean#L27)
 
 ### AlexanderWellDefinedness.lean
 

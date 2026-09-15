@@ -1,4 +1,5 @@
 import Boltzmann.HardSphere.AlexanderEnabledExtension
+import Boltzmann.HardSphere.AlexanderContactRegularity
 import Boltzmann.HardSphere.AlexanderPhysicalBranch
 import Boltzmann.HardSphere.AlexanderConcreteRegularSet
 import Boltzmann.HardSphere.AlexanderPostcollisionGap
@@ -34,7 +35,8 @@ def HasRegularCheckpoint (p : PhysicalFiniteTrajectory N d ε)
   ∃ a : ℚ, 0 < (a : ℝ) ∧ p.knotTime (p.collisionCount + 1) = (a : ℝ) ∧
     p.rawTrajectory (Real.toNNReal (a : ℝ)) ∉ alexanderDynamicalExceptionalSet d N ε ∧
     p.GoverningCorrectThrough Pro (Real.toNNReal (a : ℝ)) ∧
-    p.NongrazingThrough (Real.toNNReal (a : ℝ))
+    p.NongrazingThrough (Real.toNNReal (a : ℝ)) ∧
+    p.UniqueContactPairThrough (Real.toNNReal (a : ℝ))
 
 /-- Positivity of the actual last flight places its exact sampling knot
 strictly after the final collision vertex. -/
@@ -49,7 +51,7 @@ theorem HasRegularCheckpoint.noGrazingContact
     {p : PhysicalFiniteTrajectory N d ε} {Pro : ModifiedGoverningProperty d N ε}
     (hε : 0 < ε) (checkpoint : p.HasRegularCheckpoint Pro) (t : ℝ≥0) :
     HasNoGrazingContact ε (p.rawTrajectory t) := by
-  obtain ⟨a, ha, hsample, regular, _, nongrazing⟩ := checkpoint
+  obtain ⟨a, ha, hsample, regular, _, nongrazing, _⟩ := checkpoint
   let A : ℝ≥0 := Real.toNNReal (a : ℝ)
   have hA : (A : ℝ) = (a : ℝ) := Real.coe_toNNReal _ ha.le
   have hlast : p.knotTime p.collisionCount < (A : ℝ) := by
@@ -64,6 +66,25 @@ theorem HasRegularCheckpoint.noGrazingContact
         (fun h => notMem_linearExceptionalSet_of_dynamical regular (Or.inr h)) contact.1 hω
   exact fun hz => hnonzero
     ((contactNormalVelocityScalar_eq_zero_iff_collisionCoefficient_eq_zero hε _ _ _ _ hω).mp hz)
+
+/-- The constructed checkpoint excludes two genuinely distinct geometric
+contact pairs at every time, including disabled and outgoing contacts.
+The prefix is proved during construction and the infinite tail is covered
+by the actual real-time multiple-contact exceptional set. -/
+theorem HasRegularCheckpoint.uniqueContactPair
+    {p : PhysicalFiniteTrajectory N d ε} {Pro : ModifiedGoverningProperty d N ε}
+    (hε : 0 < ε) (checkpoint : p.HasRegularCheckpoint Pro) (t : ℝ≥0) :
+    HasUniqueContactPair ε (p.rawTrajectory t) := by
+  obtain ⟨a, ha, hsample, regular, _, _, uniquePair⟩ := checkpoint
+  let A : ℝ≥0 := Real.toNNReal (a : ℝ)
+  have hA : (A : ℝ) = (a : ℝ) := Real.coe_toNNReal _ ha.le
+  have hlast : p.knotTime p.collisionCount < (A : ℝ) := by
+    rw [hA, ← hsample]
+    exact p.samplingKnot_after_last
+  by_cases ht : t ≤ A
+  · exact uniquePair t ht
+  · exact p.uniqueContactPair_on_tail hε hlast (le_of_not_ge ht)
+      (fun h => notMem_linearExceptionalSet_of_dynamical regular (Or.inl (Or.inr h)))
 
 /-- Extending a proved governing prefix through a contact-free interval
 preserves its exact collision iff for every governing property. -/
@@ -188,7 +209,7 @@ theorem HasRegularCheckpoint.globalGate_or_extension
         ModifiedCollisionEnabledAt Pro p.rawTrajectory p.rawTrajectory_admissible t pair) ∨
       ∃ r : PhysicalFiniteTrajectory N d ε,
         IsCollisionExtension p r ∧ r.HasRegularCheckpoint Pro := by
-  obtain ⟨a, ha, hsample, regular, correct, nongrazing⟩ := checkpoint
+  obtain ⟨a, ha, hsample, regular, correct, nongrazing, uniqueThrough⟩ := checkpoint
   let A : ℝ≥0 := Real.toNNReal (a : ℝ)
   have hA : (A : ℝ) = (a : ℝ) := Real.coe_toNNReal _ ha.le
   have hlast : p.knotTime p.collisionCount < (A : ℝ) := by
@@ -256,6 +277,11 @@ theorem HasRegularCheckpoint.globalGate_or_extension
         hcontact incoming δ hδ hε A hlast nongrazing linearGood
       change r.NongrazingThrough (r.eventTime (Fin.last p.collisionCount)) at h
       rwa [hτ] at h
+    have uniqueEvent : r.UniqueContactPairThrough t := by
+      have h := p.appendCollision_uniqueContactPairThrough L hL i j (ne_of_lt hij) ω pre.1.2
+        hcontact incoming δ hδ hε A hlast uniqueThrough linearGood
+      change r.UniqueContactPairThrough (r.eventTime (Fin.last p.collisionCount)) at h
+      rwa [hτ] at h
     have noContact : ∀ s : ℝ≥0, t < s → s ≤ B → ∀ k l : Fin N,
         dist (r.rawTrajectory s k).1 (r.rawTrajectory s l).1 ≠ ε := by
       intro s hts hsB k l
@@ -276,6 +302,7 @@ theorem HasRegularCheckpoint.globalGate_or_extension
         k l
     have newCorrect := GoverningCorrectThrough.extend_contactFree hε correctEvent noContact
     have newNongrazing := NongrazingThrough.extend_contactFree hε nongrazingEvent noContact
+    have newUnique := UniqueContactPairThrough.extend_contactFree uniqueEvent noContact
     have haL : (a : ℝ) - p.knotTime p.collisionCount < L := by
       dsimp [L]
       exact sub_lt_sub_right (by rw [← hA]; exact_mod_cast hat) _
@@ -302,6 +329,6 @@ theorem HasRegularCheckpoint.globalGate_or_extension
       rwa [branch.2] at h
     exact Or.inr ⟨r, ⟨L, hL, i, j, ne_of_lt hij, ω, pre.1.2,
       hcontact, incoming, δ, hδ, rfl⟩,
-      b, hb, hnewSample, newRegular, newCorrect, newNongrazing⟩
+      b, hb, hnewSample, newRegular, newCorrect, newNongrazing, newUnique⟩
 
 end Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory

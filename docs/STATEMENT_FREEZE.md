@@ -1,5 +1,26 @@
 # Statement review and freeze ledger
 
+## 2026-09-15: Alexander separation and E-restart continuation
+
+The [Alexander/BFK source record](ALEXANDER_BFK_FORMALIZATION.md) records
+the continuation from `32336f6`: actual geometric contact uniqueness,
+Remark 4.2 separation, the literal Definition 1.1 trajectory bridge,
+incoming-endpoint E-certificate restart, and E-semigroup representatives.
+All auxiliary geometry is derived for the constructed good initial set;
+no source separation or no-simultaneity premise is inserted. The exact
+well-defined E-domain includes incoming collision states and is forward
+invariant; its raw stationary null fallback is explicitly uncertified.
+
+The raw E-semigroup is not a measurable-equivalence or volume-preservation
+theorem. Countable fibers of the original computational representative do
+not constitute the measurable injective-branch partition required for the
+fiber-summing integral formula. Complete Proposition 1.2 and Proposition
+4.5 remain unfrozen pending original-flow and transfer/semantic obligations.
+The exact nonnegative fiber-summing counterpart of the E-operator semigroup
+is proved by a genuine sigma-fiber equivalence. It does not discharge the
+existing signed-real operator specification or any integral identity.
+No T-semigroup statement is asserted, in accordance with the source.
+
 ## 2026-09-14: Alexander/BFK finite-path and exceptional-set review
 
 The supplied proof texts are reviewed against the locked-paper collision
