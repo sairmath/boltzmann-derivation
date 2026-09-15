@@ -12763,6 +12763,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelIIOutputGoodThirtyThree
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelIIOutputGoodThirtyThree_shape
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelIIOutputGoodThirtyThree_upper_le
+#print axioms Boltzmann.Molecule.toy_definition73SerialOutput_velocity_distance_ge_neg_coefficient
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.toy_top_velocity_distance_ge_neg_coefficient
+#print axioms Boltzmann.Molecule.RawIncidence.toy_allThirtyThreeGood_of_collision_coefficient
 #print axioms Boltzmann.Molecule.RawIncidence.ToyMainRun.refinement_subset_current
 #print axioms Boltzmann.Molecule.RawIncidence.ToyMainRun.good_count_eq
 #print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.entry_subset_current
@@ -12813,6 +12816,10 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toy_reader_singleton_cell_measurable
 #print axioms Boltzmann.Molecule.RawIncidence.toy_reader_singleton_branches_measurable
 #print axioms Boltzmann.Molecule.RawIncidence.toy_reader_singleton_branch_good
+#print axioms Boltzmann.Molecule.RawIncidence.toy_piece_has_distinct_top_end_edges
+#print axioms Boltzmann.Molecule.RawIncidence.toy_goodThirtyThreeB_of_top_velocity_separation
+#print axioms Boltzmann.Molecule.RawIncidence.toy_allThirtyThreeGood_of_top_velocity_separation
+#print axioms Boltzmann.Molecule.RawIncidence.toy_exists_open_good_neighborhood_of_top_velocity
 #print axioms Boltzmann.Molecule.RawIncidence.ToyGreedyPair
 #print axioms Boltzmann.Molecule.RawIncidence.ToyGreedyTriple
 #print axioms Boltzmann.Molecule.RawIncidence.ToyGreedyAction

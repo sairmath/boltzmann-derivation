@@ -1329,6 +1329,7 @@ import Boltzmann.Molecule.Cutting.ToyFreePieceStructure
 import Boltzmann.Molecule.Cutting.ToyFreePieceTraversal
 import Boltzmann.Molecule.Cutting.ToyGoodness
 import Boltzmann.Molecule.Cutting.ToyGoodnessCarriers
+import Boltzmann.Molecule.Cutting.ToyGoodnessCollision
 import Boltzmann.Molecule.Cutting.ToyGoodnessCounts
 import Boltzmann.Molecule.Cutting.ToyGoodnessIsolated
 import Boltzmann.Molecule.Cutting.ToyGoodnessModelII
@@ -1339,6 +1340,7 @@ import Boltzmann.Molecule.Cutting.ToyGoodnessRefinementCounts
 import Boltzmann.Molecule.Cutting.ToyGoodnessScaling
 import Boltzmann.Molecule.Cutting.ToyGoodnessSeparation
 import Boltzmann.Molecule.Cutting.ToyGoodnessSplitting
+import Boltzmann.Molecule.Cutting.ToyGoodnessTopVelocity
 import Boltzmann.Molecule.Cutting.ToyGreedy
 import Boltzmann.Molecule.Cutting.ToyLayerBonds
 import Boltzmann.Molecule.Cutting.ToyLayerBottomCycle
