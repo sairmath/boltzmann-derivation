@@ -19627,6 +19627,254 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 433: projected certified multiplier and actual paper-time pullbacks (2026-09-15)
+
+Based on verified C432 `85b242c4a6ba631bd3a117b2e848c2e4fc40b2f8`.
+Two DISTINCT exact results now hold: the entire existing certified
+multiplier splits using projected full-trajectory order support; and
+the literal paper-order factor of a GIVEN physical time realization
+splits over its constructed actual component pullbacks. These are not
+identified with one another or with independent component dynamics.
+
+Source: locked arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 3.10--3.12 (printed pp. 28--29) fix segment incidence and
+deletion carriers. The root reread the COMPLETE Definition 5.1,
+Remark 5.2, Definition 5.3/Remark 5.4, Lemma 5.6 and proof (pp. 37--40),
+Definition 5.7/(5.10)/(5.14) (p. 41), and Lemma 5.9/(5.16) (p. 42).
+The actual component arguments at p. 45 and Definition 5.14/(5.59)
+at pp. 49, 52 remain authoritative. Remark 5.2 explicitly distinguishes
+subset dynamics from projections; Lemma 5.6 requires the actual
+no-cross-collision and almost-everywhere restriction argument. The
+formal results below do not erase those conditions or close a numbered
+analytic theorem.
+
+C1155, `Boltzmann/HardSphere/Definition514LiteralOverlapOrderSplit.lean`:
+The literal overlap-order event splits over the actual residual/single-root
+parts for ANY given ambient time function. The exact layer-O-atom family
+comes from the real raw-O-atom equivalence; a shared maximal segment forces
+one actual slot. Full segment incidence and Precedes are preserved BOTH
+ways, retaining the existential segment witness and original direction.
+The real indicator is the finite product, including empty residuals.
+Two public definitions, six public theorems; one private theorem.
+215 lines / 11,445 bytes; SHA256
+`573cdbf0e653eccf56028161e23d919a47af6c574eb347e474d977e0178fdcee`.
+
+C1156, `Boltzmann/HardSphere/Definition57CertifiedOverlapSupport.lean`:
+The original certified schedule's event-pair field is DERIVED from the
+full reduction, canonical line-label agreement, both genuine bottom-port
+incidences and their distinct particle lines. Thus the existing certified
+event is equivalent to nonempty labeled associated reduction support on
+the SAME full-set truncated trajectory and time horizon. No trajectory
+or event definition is replaced. One public definition, three theorems.
+125 lines / 6,485 bytes; SHA256
+`e60c5d3428f5e15f14c2bbec34b210e31d2ccf249c84689294b33873fdf76e4d`.
+
+C1157, `Boltzmann/HardSphere/SameLabelPairTimedInteractionExistence.lean`:
+Interaction and actual pre-collision at a GIVEN numeric time transport
+together through same-label full isomorphisms or slot reversal. The SAME
+genuine context carries both predicates. Both directions construct it;
+closed time window and both exact edge-piece carriers are retained.
+The time is not reselected or assumed first/unique. Two public theorems.
+131 lines / 6,625 bytes; SHA256
+`37bc5db364b7d95587ba236fa0a87aed3c1b6c163c84a93e8b3aaf347405710e`.
+
+C1158, `Boltzmann/HardSphere/Definition529ActualComponentJoinedPairTimedEvent.lean`:
+Timed existence of the EXISTING joined-pair interaction witness is
+equivalent to one complete context carrying both predicates. The actual
+component/full pair presentation dichotomy and stored raw-edge equations
+transport this event in both directions at the UNCHANGED time. Neither
+endpoint order nor context existence is assumed.
+Two public theorems; one private dependent-endpoint helper.
+222 lines / 13,124 bytes; SHA256
+`4e2b62bd9cc60a2ee183a39ebf50e0e155f37cfdb1a50e3b7d30c985764d9573`.
+
+C1159, `Boltzmann/HardSphere/Definition529CertifiedOrderProjectedSupport.lean`:
+Admissibility of the actual subset trajectory is derived from its true
+modified-dynamics certificate and exact finite-label coordinate chart.
+C1156 and the existing GENERAL exact-F labeled-support split therefore
+identify the retained certified order event with all component supports
+of literal PROJECTIONS of that SAME full-retained-set trajectory. The
+ambient-admissibility conjunct is discharged, not dropped. This gives
+the scalar product and the original Unit-factor reader. These are NOT
+independently evolved component trajectories.
+One public definition, four public theorems.
+145 lines / 7,727 bytes; SHA256
+`e6e9a9740e447f790a39f4c2b9104271e9d7121581e3bdf3ff3ffa5355588198`.
+
+C1160, `Boltzmann/HardSphere/Definition529ActualComponentPaperIndexing.lean`:
+The retained exact-F predicate already supplies the literal multigraph
+forest; actual component restriction preserves it. Original and actual
+component paper O-atom indexing are therefore proved without a new
+forest/indexing premise. The local joined-pair embedding commutes with
+the ORIGINAL individual-O-atom index via the FULL unordered edge pair.
+The raw-family source reader is the actual atom decoder.
+Five public theorems; the two Prop-valued indexing declarations are
+theorems, not data definitions.
+128 lines / 6,255 bytes; SHA256
+`4a383decda954ccf082b39ca863ac50e2cd4847eb49ea03e83ac35b002a214dd`.
+
+C1161, `Boltzmann/HardSphere/Definition529ActualComponentPaperTimePullback.lean`:
+A GIVEN original paper overlap-time realization pulls back to genuine
+actual component realizations. The complete index square and C1158
+construct local witnesses at exactly the supplied original times.
+Classical choice selects only contexts/witnesses at those fixed times;
+the time function is a literal pullback with exact atom/family readers.
+This is not unconditional existence or time-choice independence.
+One public definition, two public theorems; one private theorem.
+143 lines / 7,466 bytes; SHA256
+`b48ff3e273b40639e26fea06c9ec2390c47544adcc7884fd46c5fb8cfdf04948`.
+
+C1162, `Boltzmann/HardSphere/Definition529ProjectedOrderMultiplierProduct.lean`:
+The ENTIRE original certified truncated multiplier equals a product
+whose factors contain actual component cluster indicators, actual
+joined-pair indicators and the PROJECTED full-trajectory order support.
+The three independently proved factor products combine by finite
+product multiplication. The concrete projected-order multiplier is NOT
+asserted equal to a local certified multiplier or to depend only on local
+initial coordinates. One public definition and one public theorem.
+84 lines / 4,151 bytes; SHA256
+`f342e302d4731d916861f756b89ef859a75137c22c64eac8e050b0756971fb96`.
+
+C1163, `Boltzmann/HardSphere/Definition529PaperOrderPullbackProduct.lean`:
+The actual given-time pullbacks from C1161 have the SAME time functions
+used by C1155; this function equality is proved, not supplied. The
+original literal PAPER-order event is therefore equivalent to the
+conjunction of these actual pulled-back paper-order events, and its
+indicator is their finite product. Local times are not independently
+chosen. No selector independence or certified/paper identification.
+Two public theorems; one private time-family helper.
+104 lines / 4,822 bytes; SHA256
+`df856002ecb2c429240cb112831935f9006ddd878cb86176d88b26ac41e55210`.
+
+Exact production inventory: nine modules, 1,297 lines / 68,100 bytes;
+33 public declarations (six definitions, 27 theorems), exactly once
+in both registries. Four private theorems; no private definitions.
+Final scratch promotion changes imports only: 0, 0, 0, +9, +9, 0,
++18, +9 and +18 bytes in C1155--C1163 order.
+
+All final scratch versions pass trust-zero Lean, warnings as errors,
+autoImplicit false and DEFAULT resources. C1155's first run and a
+reflexivity-only repair failed only at the last indicator equality:
+classical and finite universal Decidable instances were not definitionally
+equal. Case analysis resolves this without changing its proposition.
+Final C1155 and FIRST C1156/C1157/C1158 passed together in root-reaped
+sequence 19967, all logs empty. The failed earlier sequences 16243 and
+94186 stopped at C1155 and did NOT run C1157. C1155's final original
+delta is one production import (+7 bytes) and one proof line (+20 bytes).
+
+C1159 had that same one-line indicator proof supplied before its first
+strict run. Its first run then exposed an uninferred epsilon in a local
+support-splitting theorem application. One explicit SAME-epsilon argument
+fixed it; repaired 66052 was root-reaped exit zero. Delta from saved
+original: +2 lines / +47 bytes. C1160 first failed defProp warnings:
+its two indexing packages are propositions. ONLY their two keywords
+changed from def to theorem (+8 bytes), without disabling the linter.
+Repaired C1160 and FIRST C1161 passed in root-reaped sequence 62490.
+C1162 FIRST strict run 23600 was root-reaped exit zero.
+C1163 first needed Classical finite-instance scope and explicit exposure
+of the definitionally identical retained one-layer wrapper. Its +1-line /
++120-byte proof/scope repair passed root-reaped 69905. All final logs
+are empty; no theorem statement, physical clock or premise was weakened.
+Full independent source/API and exact repair reviews passed all nine.
+
+Originals and early diagnostics are saved under
+`/tmp/boltzmann-c432.BTazrV`; C1162/C1163 originals and diagnostics,
+production and full-project logs are under `/tmp/boltzmann-c433.X4ZJLC`.
+Strict production and complete verification receipts follow.
+No incomplete proof, project axiom or hidden replacement premise was added.
+
+The next source-semantic gaps are explicit. The projected certified
+supports are not the actual independently evolved subset supports.
+General prescribed no-cross/projected certificates use a different
+governing property and cannot silently be reused for the actual
+truncation rule. Actual isolation, prefix-rule restriction and selected
+solution uniqueness must be proved where needed. Paper-time pullbacks
+preserve GIVEN times but do not prove their selection independence.
+First-precollision uniqueness is not uniqueness of arbitrary selected
+contacts; same-trajectory strictness/grazing and null-set issues remain.
+No full-set/pair-composed time identification is asserted.
+
+C1091/C1096/C1099 composition remains C-only; C1108 constructs only a
+NEW associated boundary. Physical (5.14)/(5.59), every-permutation
+compatibility, single-root covariance, full (5.61), quantitative
+(5.46), operator/L1 and Proposition 5.16 remain open. Keep first-layer
+decoder, Footnote-6, fixed-end/sign, bad-initial null-image and original
+Bol-seminorm/Step-3 d <= 4 distinctions. No Proposition 7.5, 7.2 or
+Theorem 1 closure. Both workers and the unrelated work-split edit
+remain untouched. No push/reset or heartbeat change.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.definition514ExactFAtRootOneLayerMolecule`
+- `Boltzmann.HardSphere.definition514ComponentLayerOverlapAtomFamilyEquiv`
+- `Boltzmann.HardSphere.definition514ComponentLayerOverlapAtomFamilyEquiv_apply_val`
+- `Boltzmann.HardSphere.definition514ComponentLayerOverlapAtomPart_eq_of_share`
+- `Boltzmann.HardSphere.definition514ComponentLayerOverlapAtoms_share_iff`
+- `Boltzmann.HardSphere.definition514ComponentLayerOverlapAtoms_precedes_iff`
+- `Boltzmann.HardSphere.definition514LiteralOverlapOrderEvent_iff_componentEvents`
+- `Boltzmann.HardSphere.definition514LiteralOverlapOrderIndicator_eq_prod_componentIndicators`
+- `Boltzmann.HardSphere.definition57ExactOverlapPair_eq_of_matchesCanonicalLabels`
+- `Boltzmann.HardSphere.definition57ExactCertifiedOverlapScheduleOfLabeledReduction`
+- `Boltzmann.HardSphere.definition57ExactCertifiedOverlapOrderEvent_iff_nonemptyLabeledReduction`
+- `Boltzmann.HardSphere.definition57ExactCertifiedOverlapOrderEvent_iff_labeledAssociatedSupport`
+- `Boltzmann.HardSphere.definition53_exists_timedEdgeInteraction_isoMap_iff_sameLabels`
+- `Boltzmann.HardSphere.definition53_exists_timedEdgeInteraction_swap_iff_sameLabels`
+- `Boltzmann.HardSphere.definition57ExactJoinedPairInteractionPrecollision_iff_exists_context`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentJoinedPair_interactionPrecollision_iff`
+- `Boltzmann.HardSphere.definition57ExactMoleculePartialTrajectory_admissibleOn`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedCertifiedOrderProjectedComponentSupport`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedCertifiedOrderEvent_iff_projectedComponentSupports`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedCertifiedOrderIndicator_eq_prod_projectedComponentSupports`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedTruncatedUnitFactor_eq_prod_projectedComponentSupports`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedPaperOAtomIndexing`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponent_clusterGraphIsForest`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentPaperOAtomIndexing`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentPaperOAtomIndexing_sourceAtom_eq`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentPaperOAtomIndexing_joinedPair_source`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentPaperOverlapTimeRealization`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentPaperOverlapTimeRealization_overlapTime`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentPaperOverlapTimeRealization_overlapTime_family`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentProjectedOrderMultiplier`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedTruncatedIndicator_eq_prod_actualComponentProjectedOrderMultipliers`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedPaperOverlapOrderEvent_iff_actualComponentPullbacks`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedPaperOverlapOrderIndicator_eq_prod_actualComponentPullbacks`
+
+
+C433 staged preflight and independent immutable-blob receipt:
+
+Base `85b242c4a6ba631bd3a117b2e848c2e4fc40b2f8`; initial staged
+tree `18b3b3db471079f00ebec90437590949935ac6f0`.
+Strict production sequence 6613 was root-reaped exit zero, with all
+nine module logs and the umbrella log empty. Complete ten-gate
+preflight 28984 was root-reaped exit zero and ends with
+`All local verification checks passed.`. Its log is 655 lines /
+58,168 bytes, SHA256
+`bc377ff80f04269e21682983ef9c233b5199ee7ebbfc62749948f5b4f8f273a8`.
+Metrics: 10,669 build jobs; 2,013 umbrella modules; 2,014 trust-scanned
+Lean files; 4,175 internal import edges; 14,041 axiom-audited and
+16,194 blueprint declarations. Only Classical.choice, Quot.sound and
+propext are used. English checks pass for 19 documents; links pass
+for 381 files and 11 local links. Gate 9 explicitly skips Examples.
+
+Independent immutable-source/API review passed every one of the sixteen
+paths, nine hashes, 1,297 lines / 68,100 bytes, and all 33 exact public
+registrations. The private census is four theorems and no definitions.
+Final scratch-to-production deltas are import-only as listed above.
+Four identical initial C433 sections are 214 lines / 14,039 bytes,
+SHA256 `e9a7b76e4449eb8dce687a1a9543a2cdbf680025847700ada91f1ef30b25dfc1`.
+Removing them recovers all prior history byte-for-byte outside only
+the authorized current CC frontier replacement. Repair provenance,
+actual carriers, context choices and fixed numeric times passed.
+The projected certified and given-time paper products remain DISTINCT.
+
+The unrelated work-split +41 edit remains byte-identical and unstaged.
+Fresh read-only workers: Claude a2156fd7, same four changed/untracked
+paths; Section 11 clean at 57d18027116c3d4e4bd26f30857f48b2ecad1e49.
+Neither worker was modified. This receipt is appended identically in
+all four documents. Final receipt-inclusive gates and a fresh
+post-REAP immutable ACK precede the guarded local checkpoint. No push.
+
 ## CYCLE 432: complete actual joined-pair factor product (2026-09-15)
 
 Based on verified C431 `373a4636bd28ff5049141888ca705c9a52d14cb1`.
