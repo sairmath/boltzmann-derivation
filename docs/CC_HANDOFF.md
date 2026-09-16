@@ -7,58 +7,51 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
-C467, based on verified C466 `6278072`, proves actual
-finite local-candidate uniqueness. The target need not be a
-global certificate of the original Pro: it is an actual regular
-trajectory with the same initial data and the ORIGINAL collision
-iff/free-flight law only STRICTLY BEFORE the query. A constructed
-cutoff certificate and existing same-rule finite uniqueness prove
-equality of the ORIGINAL closed prefixes, including query zero
-and an original terminal collision.
+C468, based on verified C467 `7bbbdaf`, proves an exact
+governing-source IFF for the literal complete regular C/O assembly.
+Actual collisions are exactly the original C-atom times and physical
+bottom-line pairs. Candidate global admissibility, finite collision
+history and original pointwise motion are DERIVED from its regular
+geometry, strict parent order and injective atom times.
 
-The local pointwise equation genuinely integrates on each open
-free cell. Actual finite collision history supplies a last cell;
-incoming continuity gives the cutoff derivative. These discharge
-the auxiliary cutoff certificate rather than assuming it. Global
-admissibility STILL remains explicit in RegularTrajectoryOn;
-a local AdmissibleTrajectoryOn extension theorem is not proved.
+For an actual certificate with the same initial state and finite
+query history, equality of the ORIGINAL closed prefixes is equivalent
+to the original Pro/non-strict-precontact test selecting this exact
+catalogue at ALL times strictly before the query and ALL particle
+pairs. O-atoms remain in the state; omitted, disabled and grazing
+contacts remain tested. No candidate Pro-certificate is assumed.
+Zero query and original terminal collisions are allowed; terminal
+outgoing germs and arbitrary extensions' closed graphs are NOT equated.
 
-Different globally certified rules also give the same closed
-prefix when they agree only strictly before the query on ALL
-admissible histories/pairs. Agreement at/after the query is not
-required. Only the explicit AUXILIARY cutoff rules are equated.
+Next use this concrete carrier/source bridge for actual event words
+and examine the original selected history oracle. The source tests
+are not yet proved measurable or identified with completedBefore
+gates. No assumed oracle alignment may replace that missing bridge.
+Full finite-word source partition, selected event-code and raw T-map
+measurability remain open. Local AdmissibleTrajectoryOn extension
+and construction of a regular geometric state from every source
+are not proved by this packet.
 
-Next instantiate these results with a concrete assembled/finite-
-word candidate and prove its actual local governing laws. Existing
-completedBefore molecule gates are not automatically the original
-selected T oracle. No oracle-alignment premise may replace that
-bridge. No full finite-word source converse, selected event-code
-or raw T-map measurability is yet proved.
+C466's one-event bound covers EVERY actual component but retains
+both actual reductions, labels, incoming pre-gate and prior bounds.
+Full Proposition 4.5(5), reduction existence and chronological
+induction remain open. Existing terminal-extension and graph-only
+post-event size obstructions do not refute the paper; no original
+size/history convention has been changed.
 
-C466's one-event bounds cover EVERY actual molecule component,
-but retain BOTH actual reductions, physical agreements, genuine
-incoming pre-gate and prior bounds. Full Proposition 4.5(5),
-reduction existence and chronological induction remain open.
-C464's post-event particleLineCount graph-only obstruction and
-printed atom-count plus-one issue are not physical counterexamples
-or paper refutations. Neither size/history convention is changed.
-
-C457 integral/absolute-convergence/L1 results retain actual
-AE-measurability; finite uniqueness is not existence or uniqueness
-against infinite histories. Fixed-query AE is not event-time AE;
-countability is not summability. Guarded E remains.
-
-No numbered main result is closed. Actual-molecule construction,
+C457 retains actual AE-measurability. Finite uniqueness is not
+existence or infinite-history uniqueness. Fixed-query AE is not
+event-time AE; countability is not summability. Guarded E remains.
+No numbered main result is newly closed. Actual-molecule construction,
 prescribed support measurability, legacy RAW/operator migration,
-distinct PAPER multiplier, physical (5.14)/(5.59), truncation
-isolation, prefix-rule restriction, Footnote-6 history,
-every-permutation compatibility, single-root covariance, full
-(5.61), quantitative (5.46), Proposition 5.16, first-layer,
-C-only/new-boundary, fixed-end/sign and original Bol-seminorm/
-Step-3 d <= 4 remain. Alexander/BFK remain explicit inputs, never
-axioms; ordinary BFK does not supply modified subcollection
-bounds. Protect external E/O work, all external worktrees and
-the unrelated work-split edit. No merge/push.
+distinct PAPER multiplier, physical (5.14)/(5.59), truncation isolation,
+prefix-rule restriction, Footnote-6 history, every-permutation
+compatibility, single-root covariance, full (5.61), quantitative
+(5.46), Proposition 5.16, first-layer, C-only/new-boundary, fixed-end/sign
+and original Bol-seminorm/Step-3 d <= 4 remain. Alexander/BFK remain
+explicit inputs, never axioms; ordinary BFK is not a modified
+subcollection bound. Protect external E/O work, all external
+worktrees and the unrelated work-split edit. No merge/push.
 ## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
@@ -14691,6 +14684,155 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 468: concrete regular C/O collision catalogue and governing-source criterion (2026-09-16)
+
+Based on verified C467 `7bbbdaf828544ed6476ef6fd3f0a2c48b082bcf7`.
+The existing complete regular C/O assembly now has an exact actual
+physical collision catalogue. Its agreement with an actual finite-history
+governing certificate is characterized by ORIGINAL strict-past source
+tests, with candidate admissibility, regularity and motion DERIVED.
+
+Source map and exact implementation bridges:
+
+- C1370, `Boltzmann/Molecule/Definition73AssembledRegularCollisionTimes.lean`:
+  actual global collision times equal the nonnegative preimage of the
+  original real C-atom time range. No O-event is counted. Actual finite
+  jumps already give global collision finiteness without regularity;
+  under the original regular geometry, the collision count is bounded
+  by the actual C-atom cardinality and every closed horizon is regular.
+  The inverse-clock readers change BOTH phases and times, for arbitrary
+  real origin. Negative event times are excluded, never clamped.
+- C1371, `Boltzmann/Molecule/Definition73AssembledPhysicalCollisionCatalogue.lean`:
+  exact direct-or-simultaneously-swapped branch presentations give the
+  SAME unordered physical particle pair. Actual pair collisions occur
+  precisely at C-atoms with the SAME literal real time and normalized
+  bottom-line labels. The forward direction extracts an actual jump,
+  realizes that C-event, and uses exactly-two-particle rigidity; no
+  incidence, particle or phase alignment is assumed.
+- C1372, `Boltzmann/Molecule/Definition73AssembledFiniteCandidateSourceCriterion.lean`:
+  instantiate C1369 with this literal assembled candidate. The original
+  all-C/O regular-contact equations, strict parent order, injective
+  atom times and positive diameter derive its admissibility, finite
+  history and pointwise motion. For an actual source certificate with
+  the SAME initial state and finite query history, CLOSED-prefix
+  agreement is equivalent to the original non-strict precontact and
+  Pro=true test selecting exactly the C-atom catalogue at EVERY time
+  STRICTLY BEFORE the query and for EVERY distinct physical pair.
+  Disabled, omitted and grazing precontacts remain in the test.
+  Forward uses strict collision locality and actual history equality;
+  reverse derives the local governing laws and finite uniqueness.
+
+Locked source: arXiv:2408.07818v3, equation (1.3), Definitions
+3.7--3.8 and 3.15--3.17, Footnote 6, Definition 7.3, Remark 7.4(1),
+Proposition 7.5 and Appendix A; printed pages 4, 27--30, 64--67,
+186--188. These are exact implementation bridges, not a proof of
+Proposition 7.5 or an implicit repair of the printed history convention.
+
+Exact inventory: **9 public THM, 0 DEF**, plus **1 private THM**
+deriving the inverse-clock geometric hypotheses. Both registries
+contain each public name exactly once.
+Production freeze: **434 lines / 23,320 bytes**, three modules.
+Promotion changes ONLY C1372's two imports, +38 bytes; the other
+two files are byte-identical to their final scratch sources.
+
+| Module | Lines | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| C1370 Definition73AssembledRegularCollisionTimes | 189 | 10370 | `16a01ceb6fee4f2e990d54595c6239787f4321818eb7aa7bd88ee603b5e18314` |
+| C1371 Definition73AssembledPhysicalCollisionCatalogue | 110 | 5350 | `abc4cd1d542e76fc2ea306f9d9f1cddf08dbd079bf5494cd21ffd009f04acbf2` |
+| C1372 Definition73AssembledFiniteCandidateSourceCriterion | 135 | 7600 | `f38fa0a9937363739cd86b249dfee6bd5a298edb6aff833f2a1387e6fef9bbf0` |
+
+Public declarations, in registry order:
+
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.collisionTimes_definition73AssembledTrajectory_eq_collisionAtomTimes`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.collisionTimes_definition73AssembledTrajectory_finite`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.collisionTimes_definition73AssembledTrajectory_ncard_le`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.regularTrajectoryOn_definition73AssembledTrajectory_of_allRegular`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.collisionTimes_definition73AssembledTrajectory_clockOrigin_symm`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.regularTrajectoryOn_definition73AssembledTrajectory_clockOrigin_symm`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.physicalParticlePair_eq`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.particlePairCollisionAt_definition73AssembledTrajectory_iff_exists_collisionAtom`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.prefixEquivalent_definition73AssembledTrajectory_iff_governingCollisionCatalogue`
+
+Verification and provenance:
+
+- ROOT 44384 was ACTUALLY REAPED with exit 0: all three final
+  scratch files strictly compiled, three EMPTY logs, no repair.
+- ROOT 61462 was ACTUALLY REAPED with exit 0: the ENTIRE prior
+  umbrella plus all three scratch files compiled, EMPTY log.
+- ROOT 99036 was ACTUALLY REAPED with exit 0: all three production
+  files and the generated umbrella strictly compiled, four EMPTY
+  logs. Strict calls use trust zero, warnings as errors and
+  autoImplicit false.
+- Independent FULL source/API review and byte-exact import-only
+  promotion QA passed. Staged gates and immutable packet review
+  follow; this initial record does not preclaim their outcomes.
+
+Frontier and nonclaims:
+
+The concrete source IFF is proved; its original Pro tests have NOT
+been eliminated or shown measurable. The selected T oracle is not
+identified with a completedBefore gate. No complete finite-word
+partition, selected event-code or raw T-map measurability is proved.
+The source regularity and exact initial-state equality remain inputs.
+Candidate regularity and motion are now derived from its geometric
+state, but those state hypotheses are not automatically paper-domain
+conditions. No extension from local AdmissibleTrajectoryOn is proved.
+
+Query zero and actual terminal collisions are allowed. Agreement of
+incoming CLOSED prefixes does NOT identify terminal outgoing germs or
+closed event graphs of arbitrary admissible extensions. Original
+history/size conventions are unchanged. C466's actual all-component
+bound remains conditional one-event preservation, not Proposition
+4.5(5), reduction existence or a chronological induction. C457 retains
+actual AE-measurability; finite uniqueness is not existence or infinite-
+history uniqueness. Fixed-query AE is not event-time AE; countability
+is not summability. Guarded E remains.
+
+No numbered main result is newly closed. Actual-molecule construction,
+prescribed support measurability, legacy RAW/operator migration,
+distinct PAPER multiplier, physical (5.14)/(5.59), truncation isolation,
+prefix-rule restriction, Footnote-6 history, every-permutation
+compatibility, single-root covariance, full (5.61), quantitative
+(5.46), Proposition 5.16, first-layer, C-only/new-boundary, fixed-end/sign
+and original Bol-seminorm/Step-3 d <= 4 remain. Alexander/BFK stay
+explicit inputs, never axioms; ordinary BFK does not supply modified
+subcollection bounds. External worktrees and the unrelated work-split
+edit are untouched. No merge/push.
+
+
+### C468 staged verification receipt
+
+Initial immutable tree:
+`9f0deb5ddcdc3d8fde10b4744671ac297bb3526c`.
+ROOT 46164 was ACTUALLY REAPED with exit 0; staged preflight
+passed ALL TEN gates. The log has 649 lines / 57,616 bytes,
+SHA-256
+`ba5798bdc3359a5b96503a67890863050a0822afc924315dd616a7be02bbd4b9`.
+It ends exactly with `All local verification checks passed.`
+
+Gate evidence: 10,877 build jobs; 2,221 umbrella/import modules;
+2,222 Lean files in the trust audit; 4,629 internal import edges;
+14,876 axiom-audited declarations using only Classical.choice,
+Quot.sound and propext; 17,029 blueprint names; 19 English
+documentation files; 381 documentation files and 11 local links.
+The absent optional Examples target was explicitly SKIPPED,
+not compiled. Generated/dependency cleanliness passed.
+
+Independent initial immutable QA ACK verified all TEN saved
+blobs, source freezes, import-only promotion, all nine exact
+public names once in BOTH registries, and three umbrella imports.
+The four identical initial sections including their separator
+have 115 lines / 7,180 bytes, SHA-256
+`815f47e512bc032f21c99776935ea439869cdf8977150effe7e0782d849d3c2d`.
+Restoring only the authorized CC current frontier and removing
+these sections recovers every prior historical byte. All three
+external worker HEAD/status sets and the sole unrelated +41/0
+work-split edit remain unchanged.
+
+Only this receipt is appended to the four sections before final
+restaging and a second full gate run. This receipt does not
+preclaim that final run or its independent post-reap guard.
 
 ## CYCLE 467: finite local-candidate uniqueness without an original governing future (2026-09-16)
 
