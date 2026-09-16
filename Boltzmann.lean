@@ -7,6 +7,7 @@ import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
 import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
 import Boltzmann.Combinatorics.FiniteMultigraphIso
+import Boltzmann.Combinatorics.MultigraphIsoComponentEdges
 import Boltzmann.Combinatorics.PenroseExpansion
 import Boltzmann.Combinatorics.PlaneTreeCounting
 import Boltzmann.Combinatorics.RootedTruncatedPenrose
@@ -332,6 +333,7 @@ import Boltzmann.HardSphere.BareExtendedFiniteHistoryWordRigidity
 import Boltzmann.HardSphere.BareExtendedOutgoingPrecollisionExclusion
 import Boltzmann.HardSphere.BareModifiedFiniteHistoryCollisionWord
 import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
+import Boltzmann.HardSphere.ClosedHistoryCollisionEventGraph
 import Boltzmann.HardSphere.ClusterBondGraphComparison
 import Boltzmann.HardSphere.ClusterExpansion
 import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentBridge
@@ -992,9 +994,11 @@ import Boltzmann.HardSphere.LayerCutTaggedAtomPorts
 import Boltzmann.HardSphere.LayerCutTaggedOccurrences
 import Boltzmann.HardSphere.Lemma56PaperStrengthFactorization
 import Boltzmann.HardSphere.MassConservation
+import Boltzmann.HardSphere.ModifiedAEBackwardNullPreservation
 import Boltzmann.HardSphere.ModifiedAEConditionalRawTransferIntegral
 import Boltzmann.HardSphere.ModifiedAEConditionalWordPartition
 import Boltzmann.HardSphere.ModifiedAECountableRawFiber
+import Boltzmann.HardSphere.ModifiedAEFixedQueryContactExclusion
 import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
 import Boltzmann.HardSphere.ModifiedDynamics
 import Boltzmann.HardSphere.ModifiedDynamicsAERealization
@@ -1022,6 +1026,8 @@ import Boltzmann.HardSphere.PenroseClasses
 import Boltzmann.HardSphere.PenroseMolecules
 import Boltzmann.HardSphere.PenroseOperatorBridge
 import Boltzmann.HardSphere.PenroseOperatorRegrouping
+import Boltzmann.HardSphere.PositivePrefixCollisionGraphHistoryInvariant
+import Boltzmann.HardSphere.PrescribedCollisionEventGraph
 import Boltzmann.HardSphere.Proposition45
 import Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput
 import Boltzmann.HardSphere.Proposition512Equation48PositiveSignedCompatibilityProvenance
@@ -1566,6 +1572,7 @@ import Boltzmann.Molecule.CanonicalRestrictionFlatteningEdgeReader
 import Boltzmann.Molecule.ChronologicalStrictPastPrefix
 import Boltzmann.Molecule.Classification
 import Boltzmann.Molecule.Clusters
+import Boltzmann.Molecule.CollisionEventClusterRank
 import Boltzmann.Molecule.ComponentRestriction
 import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
