@@ -1261,7 +1261,58 @@ coefficient-one Proposition 11.24 and general Proposition 10.4 remain unclosed.
 Evidence is retained in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-046`.
 
+### Actual ordered detached-component removal (checkpoint 047)
+
+`ToyRefinementAppend` proves that recording concatenated original cut lists
+starts the second block at the exact survivor state of the first block.
+`ToySelectedComponentUnion` identifies accumulated original component atom
+sets by membership of each atom's actual component class. No cardinality
+supplies a carrier equivalence or replaces the prescribed list order.
+
+`ToyLayerComponentOrderedWitnesses` transports a supplied native elementary
+witness to the same original ordered refinement and proves pointwise original
+atom counts from that actual complete run. The witness helper displays its
+native elementarity input; the following existence theorem derives it from
+the source hypotheses rather than taking the desired conclusion as an input.
+
+`ToyLayerComponentsConcatenated` chooses a dependent family of actual complete
+native DOWN executions and concatenates their original atom-image cuts in any
+supplied nonrepeating list of original layer components. The existing original
+refinement recorder has elementary nonempty outputs, exactly one Four per
+listed component, exactly one cut occurrence for each selected original atom
+and zero for every other original atom. Its final survivor carrier is exactly
+the complement of the original selected component union. The induction carries
+forward earlier components' actual deletions, using their proved separation
+to preserve current forms, including fixed ends. Focus and anchor bookkeeping
+are not identified with whole-molecule DOWN priorities.
+
+`ToyLayerDetachedOrdered` returns this same run family and chronological record
+for any supplied nonrepeating list of lower components detached from the
+original upper slab. Its actual ordered Four count is bounded by the original
+upper crossing count, using the existing component-to-root injection and the
+list's Nodup property. At the exact terminal lower carrier it retains the
+original directed cross bonds, each original upper-atom fiber, X, two-connections,
+and connectivity between surviving lower endpoints. All carriers and the
+original bond orientation remain explicit. Source C, fullness, NoTwo, Clause B,
+layer order and component detachment are stated precisely where used.
+
+This closes the previously separate multiple-component chronology and charged
+ordered-removal interfaces on the original full component base. It does not
+assert that a component after adjacent preprocessing is an initially full
+component, or that preserving existing cross bonds creates a missing upper
+atom. Literal coefficient-one Proposition 11.24 and generic Proposition 10.4
+remain unclosed. Evidence is retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-047`.
+
 ## Verification and commit records
+
+Checkpoint 047 adds five production modules and eight explicit public names,
+for 383 Toy modules and 2,101 public declarations. Every new file passed
+trust-zero, warnings-as-errors, autoImplicit-false compilation. All preceding
+378 source hashes and strict records are unchanged. Both public registries
+and the umbrella include the new modules. Strict manifest SHA256:
+`9713d6022413da361735d156f014074851e2d5e7d30926cf7026f38d8b72d34a`.
+Full repository verification for this checkpoint is pending below.
 
 Checkpoint 046 adds seven production modules and eleven explicit public names,
 for 378 Toy modules and 2,093 public declarations. Every new file passed
@@ -1605,7 +1656,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 378 production modules below declare 2093 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 383 production modules below declare 2101 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -2808,6 +2859,15 @@ Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_ordered_counts
 Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_ordered_exists
 ```
 
+### ToyLayerComponentOrderedWitnesses.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentOrderedWitnesses.lean) | SHA256: `2cdf09bbfd87722e5ee65f1a82054f912e90d3df9046d2c04fac9ac367d4ad54`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_ordered_elementary
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_ordered_atom_count
+```
+
 ### ToyLayerComponentOriginalDown.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentOriginalDown.lean) | SHA256: `fec2df43fc1d7c8f675fa174eb77e758c2e6d8435da819e818cf665d70a4e900`
@@ -2891,6 +2951,14 @@ Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_entry_forms
 Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_entry_shapes
 ```
 
+### ToyLayerComponentsConcatenated.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentsConcatenated.lean) | SHA256: `01e515689e0abed90c535430cd50c77c6c8715c8fa95f71ebf1ba679f6193bfb`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponents_ordered_exists
+```
+
 ### ToyLayerConnections.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLayerConnections.lean) | SHA256: `950ffb3b8486b90bb91baf574b5c050a275ed95d7f1b54af07494a61411cd37a`
@@ -2967,6 +3035,14 @@ Boltzmann.Molecule.MoleculeData.toy_detached_lower_components_card_le_crossingCo
 
 ```text
 Boltzmann.Molecule.MoleculeData.toy_detached_lower_components_down_family
+```
+
+### ToyLayerDetachedOrdered.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerDetachedOrdered.lean) | SHA256: `8371f8037e1a1e1e80e009970ac9d19930a0397f3a8da450c672c162c75e51b3`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_detached_lower_components_ordered_exists
 ```
 
 ### ToyLayerEndpoints.lean
@@ -5015,6 +5091,14 @@ Boltzmann.Molecule.AssociatedTopologicalReduction.toy_top_reader_velocity_ne
 Boltzmann.Molecule.toy_reduction_top_velocity_gap_of_finite_range
 ```
 
+### ToyRefinementAppend.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyRefinementAppend.lean) | SHA256: `dcacbc0ad1e6f5f08e4b9675497a8abefb4f436f4360e2ed54d80ebea0e37640`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyRefinementEntries_append
+```
+
 ### ToyRefinementCounts.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyRefinementCounts.lean) | SHA256: `41c6eb7b66f148af4df7266a032d58996f6aa35d8ef9b0d8021ed6173a75b259`
@@ -5228,6 +5312,16 @@ Boltzmann.Molecule.RawIncidence.toyScheduledGoodnessReader_open_good
 ```text
 Boltzmann.Molecule.MoleculeData.toy_scheduledReader_realLiteralInput_eq_prod
 Boltzmann.Molecule.MoleculeData.toy_scheduledReader_literalBranch
+```
+
+### ToySelectedComponentUnion.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySelectedComponentUnion.lean) | SHA256: `f1a38d236d29bbcbb9baadc00616c8ea0038286805837dff4f3c5c6c82ab8c88`
+
+```text
+Boltzmann.Molecule.RawIncidence.toySelectedComponentAtoms_empty
+Boltzmann.Molecule.RawIncidence.toySelectedComponentAtoms_union
+Boltzmann.Molecule.RawIncidence.toySelectedComponentAtoms_insert
 ```
 
 ### ToySelectedState.lean
