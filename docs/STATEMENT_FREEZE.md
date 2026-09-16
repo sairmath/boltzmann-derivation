@@ -23386,6 +23386,125 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 483: actual profile flights and differentiated Euclidean collision walls (2026-09-16)
+
+Base: `90ff7234a6577f56dd5f172c8692d4df9532e9b5`, after the independently
+verified merges of worker commits `71321e63` and `92a1afd8`. This checkpoint
+proves the actual initial, consecutive and post-collision flight pieces,
+the derivative of the original pair constraint, and its eventwise
+identification with the genuine full Euclidean reflection. It does not
+assert a subcollection BFK bound.
+
+Source: equations (1.2)--(1.3), Definition 3.7, Definition 4.1,
+Remark 4.2 and the COMPLETE Appendix A proof of Proposition 4.5,
+especially item (6), printed pages 3--4, 27, 35 and 186--188.
+The complete Appendix A context was reread and pages 187--188 inspected
+visually. Locked PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1460 derives full physical free transport between consecutive ORIGINAL
+closed-horizon profile events from the genuine first event's outgoing
+update. It retains every spectator, and uses (firstEvent, secondEvent]:
+the second endpoint is its incoming value. The two-time identity permits
+either order for two times inside that same interval. Its exact Euclidean
+coordinate reader proves affine position and constant velocity.
+
+C1461 differentiates the original squared separation of two original
+coordinate projections on the FULL PiLp 2 configuration space. At radius
+contact the derivative is exactly `2 * epsilon` times the functional of
+the same full pair normal used in the actual collision update. The
+normal's squared norm is TWO; positive radius and distinct labels give
+a strictly positive derivative along it. The derivative is constructed
+from the literal function, not supplied as a gradient premise. No
+sup-norm isometry or changed particle carrier is used.
+
+C1462 combines discreteness AT AN ACTUAL EVENT with the proved right
+profile neighborhood. It derives a strictly later closed terminal time
+in the same profile, with no subsequent collision before that terminal
+time. The full original outgoing configuration gives actual free flight
+on this right extension. No finite future collision count or absence
+of accumulation at an arbitrary non-event time is assumed.
+
+C1463 proves absence of ANY collision from the profile's attained first
+time to its first original indexed event, and actual full free transport
+through the first event's incoming value. If the profile begins at that
+collision, the closed interval is a singleton and the identity does not
+replace its incoming value by its outgoing limit or delete the event.
+
+C1464 derives the original physical pair, unit normal, profile membership,
+literal wall contact, actual wall derivative, squared normal norm two,
+STRICTLY incoming normal coefficient and genuine full outgoing specular
+limit from the SAME actual indexed collision. Zero-time, horizon-time
+and transition-cut events are all retained. No two-sided fixed-profile
+germ or separately supplied reflection record is assumed.
+
+Frozen inventory: FIVE modules, 646 lines / 34152 bytes; 18 public
+declarations (2 DEF and 16 THM), no private declarations. Four promotions
+are byte-identical to final scratch; C1464 only retargets its C1461 import
+to production (+9 bytes).
+
+| Module in Boltzmann/HardSphere | Lines / bytes | SHA-256 |
+| --- | --- | --- |
+| ProfileCollisionPhasePropagation.lean | 149 / 7742 | d276256de57267ddb2b6f8d5f9c4ffd7edc004df6b72b818a3740e40ba3c6e05 |
+| EuclideanPairWallDerivative.lean | 168 / 8840 | 5ba2df374c3791cadbbb2d74d68c6b64b899c4d2e2e7efec7217bb3ada7119fe |
+| ProfilePostCollisionExtension.lean | 106 / 5390 | 5fcb98e3e6d97d58123db18e11dbc31234553a4985b0b100e70021aee5805389 |
+| ProfileInitialCollisionFlight.lean | 120 / 6543 | 83825d30365a7cfc5077e0923de71b9e9fbe559dc61b1f4657b323198908cb82 |
+| ProfileCollisionWallReflection.lean | 103 / 5637 | 883fce4e11c9c91ec6a4465f3f3fb273d1c43a2d4b1752ad9b84725e883c4a78 |
+
+Exact public declarations, registered once in source order in both
+`blueprint/lean_decls` and `scripts/AxiomAudit.lean`:
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.eq_freeTransport_of_profile_adjacent`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.eq_freeTransport_between_profile_adjacent`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.euclidean_flight_between_profile_adjacent`
+- `Boltzmann.HardSphere.euclideanPairDifference`
+- `Boltzmann.HardSphere.euclideanPairDifference_apply`
+- `Boltzmann.HardSphere.euclideanPairSquaredSeparation`
+- `Boltzmann.HardSphere.euclideanPairSquaredSeparation_apply`
+- `Boltzmann.HardSphere.hasFDerivAt_euclideanPairSquaredSeparation`
+- `Boltzmann.HardSphere.fderiv_euclideanPairSquaredSeparation_apply`
+- `Boltzmann.HardSphere.hasFDerivAt_euclideanPairSquaredSeparation_of_contact`
+- `Boltzmann.HardSphere.euclideanPairSquaredSeparation_eq_radius_sq_of_contact`
+- `Boltzmann.HardSphere.fderiv_euclideanPairSquaredSeparation_apply_of_contact`
+- `Boltzmann.HardSphere.fderiv_euclideanPairSquaredSeparation_pairNormal_positive`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_postCollision_sameProfile_noCollision`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_postCollision_sameProfile_fullFlight`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.no_collisionAt_before_first_profile_event`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.eq_freeTransport_before_first_profile_event`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_euclidean_wall_reflection_at_profile_event`
+
+Verification: the three flight prototypes passed prior root strict runs.
+C1461's final ROOT10277 was ACTUALLY reaped exit 0 with an empty log.
+The repair explicitly normalizes existing PiLp normed instances,
+natural/real two-scalar expressions and continuous scalar multiplication
+through the existing coordinate equivalence. It changes no public
+statement, premise, metric or topology, and raises no resource limit.
+C1464 and the complete production umbrella plus ALL FIVE final scratch
+modules passed ROOT88595, ACTUALLY reaped exit 0 with empty logs.
+Independent full-source and final repair-delta QA passed.
+Fresh production strict-build and stable-index ten-gate results are
+required before committing; their actual receipts are recorded in the
+commit message without changing these verified document bytes afterward.
+
+Next dependency: assemble these actual pieces into finite fixed-subcollection
+Euclidean motion data with the EXACT original closed-fiber event count,
+including an initial reflection and a closed query event. The arbitrary
+subcollection BFK theorem with this endpoint convention remains separate:
+ordinary O-dynamics BFK does not cover overlapping unselected pairs.
+A newly selected noncolliding pair can obstruct a two-sided table germ at
+the profile's first time. Do not assume such a germ, discard that event,
+or use the field already asserting the final E count to prove it.
+
+The merged worker now proves actual E count/event AE measurability at
+EACH FIXED query, including query zero; this is no longer an open E
+event-coding dependency. Joint query measurability, arbitrary history-oracle
+alignment, raw T AE-measurability, full physical-indicator recursion and
+Proposition 7.5's integral identity are not supplied by that merge.
+No complete numbered paper theorem or Theorem 1 is claimed. Other
+Section-5, high-dimensional Step-3 and Section-11 coefficient-one
+obligations remain. All external worktrees and the protected unstaged
+work-split edit are preserved. No push.
+
 ## CYCLE 482: exact profile intervals and full Euclidean collision geometry (2026-09-16)
 
 Based on verified C481 `ea9bd856d42d53951bd72c086b45b3a2fa1da154`.

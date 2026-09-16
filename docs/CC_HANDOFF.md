@@ -7,6 +7,40 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C483 starts from verified worker-merge HEAD `90ff723`. Five modules
+derive actual initial/inter-event/post-event full flights, differentiate
+the original squared pair-constraint wall in full PiLp 2 coordinates,
+and identify each original closed-fiber event with that same wall's
+normal and actual full outgoing Euclidean specular reflection.
+All spectator coordinates, zero events, profile-cut events and closed
+horizon events remain. The first-time singleton case is only the
+incoming identity, never a deletion or outgoing-value substitution.
+Independent source QA and scratch union strict compilation passed.
+Production verification receipts and exact source freezes are recorded
+with the C483 checkpoint. No subcollection BFK bound is yet proved.
+
+The two authorized worker deliveries are now merged. Legacy AE E
+separation/nonoverlap no longer needs extra contact regularity. Actual
+strict-past and closed E collision counts, and the whole actual sorted
+event sequence, are AE measurable at EACH FIXED observation time,
+including zero. Per-event real time and original physical unordered
+pair correspondence is proved, not inferred from word length.
+Joint observation-time measurability is not claimed.
+
+Next assemble actual finite fixed-subcollection Euclidean motion data
+from the five C483 modules and C482's exact sorted event fiber, retaining
+its counted initial reflection and its closed query event. Ordinary
+BFK still does not cover overlapping unselected pairs or automatically
+provide that endpoint contract. Never assume a two-sided fixed-profile
+germ or use the final-E-bound input circularly. Raw T measurability,
+arbitrary selected history-oracle alignment, full physical-indicator
+recursion and Proposition 7.5's integral equality remain distinct.
+The remaining Section-5, high-dimensional Step-3 and Section-11
+coefficient-one obligations below remain. Preserve protected edits and
+external workers; do not merge their newer work, delete branches or push.
+
+## Historical operational frontier: C482 (2026-09-16)
+
 C482, based on verified C481 `ea9bd85`, identifies the EXACT actual
 profile intervals and proves the full N-particle Euclidean reflection
 bridge. Every actual profile is constant on a genuine right neighborhood,
