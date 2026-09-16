@@ -1385,9 +1385,16 @@ import Boltzmann.Molecule.Cutting.ToyLayerComponentCarriers
 import Boltzmann.Molecule.Cutting.ToyLayerComponentClosure
 import Boltzmann.Molecule.Cutting.ToyLayerComponentConnected
 import Boltzmann.Molecule.Cutting.ToyLayerComponentCurrentForms
+import Boltzmann.Molecule.Cutting.ToyLayerComponentDegrees
 import Boltzmann.Molecule.Cutting.ToyLayerComponentDown
 import Boltzmann.Molecule.Cutting.ToyLayerComponentForms
+import Boltzmann.Molecule.Cutting.ToyLayerComponentOriginalDown
+import Boltzmann.Molecule.Cutting.ToyLayerComponentPairShapes
 import Boltzmann.Molecule.Cutting.ToyLayerComponentPortIncidence
+import Boltzmann.Molecule.Cutting.ToyLayerComponentSees
+import Boltzmann.Molecule.Cutting.ToyLayerComponentSmallShapes
+import Boltzmann.Molecule.Cutting.ToyLayerComponentTraceForms
+import Boltzmann.Molecule.Cutting.ToyLayerComponentTraceShapes
 import Boltzmann.Molecule.Cutting.ToyLayerConnections
 import Boltzmann.Molecule.Cutting.ToyLayerCountedComponents
 import Boltzmann.Molecule.Cutting.ToyLayerCrossingLoss
