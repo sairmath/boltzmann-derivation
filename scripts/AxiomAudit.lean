@@ -13048,6 +13048,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_port_form
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_ordered_counts
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_ordered_exists
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_ordered_elementary
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_ordered_atom_count
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_original_counts
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_original_exists
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_bond
@@ -13068,6 +13070,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_two
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_entry_forms
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_entry_shapes
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponents_ordered_exists
 #print axioms Boltzmann.Molecule.LayerData.toyConnectionAtoms
 #print axioms Boltzmann.Molecule.LayerData.mem_toyConnectionAtoms
 #print axioms Boltzmann.Molecule.LayerData.toyConnectionAtoms_successor_eq_middle
@@ -13097,6 +13100,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerCut_isFull
 #print axioms Boltzmann.Molecule.MoleculeData.toy_detached_lower_components_card_le_crossingCount
 #print axioms Boltzmann.Molecule.MoleculeData.toy_detached_lower_components_down_family
+#print axioms Boltzmann.Molecule.MoleculeData.toy_detached_lower_components_ordered_exists
 #print axioms Boltzmann.Molecule.LayerData.toy_endpoints_injective_of_layer_forests
 #print axioms Boltzmann.Molecule.LayerData.toyConnectionAtoms_eq_middle_union_lower
 #print axioms Boltzmann.Molecule.LayerData.toy_direct_top_lower_bond_of_no_middle_atoms
@@ -13981,6 +13985,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.toyEdgePhase_velocity_mem_of_range
 #print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.toy_top_reader_velocity_ne
 #print axioms Boltzmann.Molecule.toy_reduction_top_velocity_gap_of_finite_range
+#print axioms Boltzmann.Molecule.RawIncidence.toyRefinementEntries_append
 #print axioms Boltzmann.Molecule.RawIncidence.ToyMainAction.nestedEntries
 #print axioms Boltzmann.Molecule.RawIncidence.ToyMainAction.nestedEntries_eq_map
 #print axioms Boltzmann.Molecule.RawIncidence.toyRefinementAtoms_foldl
@@ -14084,6 +14089,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toyScheduledGoodnessReader_open_good
 #print axioms Boltzmann.Molecule.MoleculeData.toy_scheduledReader_realLiteralInput_eq_prod
 #print axioms Boltzmann.Molecule.MoleculeData.toy_scheduledReader_literalBranch
+#print axioms Boltzmann.Molecule.RawIncidence.toySelectedComponentAtoms_empty
+#print axioms Boltzmann.Molecule.RawIncidence.toySelectedComponentAtoms_union
+#print axioms Boltzmann.Molecule.RawIncidence.toySelectedComponentAtoms_insert
 #print axioms Boltzmann.Molecule.RawIncidence.toyBondComponentAtoms_eq_selected
 #print axioms Boltzmann.Molecule.RawIncidence.toy_selected_port_not_fixed
 #print axioms Boltzmann.Molecule.RawIncidence.toy_selected_portForm
