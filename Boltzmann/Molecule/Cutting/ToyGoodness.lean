@@ -3,7 +3,7 @@ import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
 import Boltzmann.Molecule.InitialLinkFactor
 
 /-!
-# The literal goodness assumption used by the toy algorithms
+# The uniform goodness assumption used by the toy algorithms
 
 Section 11.1 assumes that every `{33}` output is good. This file spells out
 that assumption using Definition 9.4(3b,c), printed page 83, on the original
@@ -64,9 +64,11 @@ def ToyGoodThirtyThree (M : RawIncidence) (layers : LayerData M)
   M.ToyGoodThirtyThreeA layers d epsilon support S A ∨
     M.ToyGoodThirtyThreeB d epsilon support S A
 
-/-- The exact simplifying assumption about `{33}` in Section 11.1.
-It remains an explicit support-level source assumption, for actual free cuts
-of subsets of the current state, rather than a premise about output counts. -/
+/-- A uniform support-level form of the `{33}` simplification in Section 11.1,
+quantified over state-relative free pieces. `ToyGoodnessReachability` relates
+it to the existing raw piece predicates along disjoint cut records; this
+definition alone does not certify a complete labeled operation sequence or
+equivalence with goodness for only one particular algorithm's outputs. -/
 def ToyAllThirtyThreeGood (M : RawIncidence) (layers : LayerData M)
     (d : ℕ) (epsilon : ℝ)
     (support : Set (Definition73AllEdgeRealAssociatedVariables d M)) : Prop :=
