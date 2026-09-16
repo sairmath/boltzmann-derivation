@@ -725,7 +725,18 @@ Checkpoint 037 adds 12 production modules and 42 explicit public names, for
 passed trust-zero, warnings-as-errors, autoImplicit-false compilation. The
 preceding 301 source hashes and strict logs remain unchanged. Strict manifest
 SHA256: `187fdde0dae6afa1b94c760c4d196c4e58f078de21a577747c819514002e4ea0`.
-The full project verification is pending at this staged source checkpoint.
+All ten stages of `bash scripts/verify.sh` passed at
+`11fd3ff90945f46fa5efd078339e7eb908b5d8d7`: 10,515 build jobs,
+1,859 umbrella modules, 1,860 audited Lean files, 3,796 internal import edges,
+14,005 axiom-audited declarations, 16,158 blueprint declarations, and 20
+documentation files with 327 local links. Only `Classical.choice`,
+`Quot.sound`, and `propext` were used; the absent optional Examples target
+was explicitly skipped. Full-verification log SHA256:
+`754df6cf489421cc26634023507ea1200515ebd129918a00aae68acc2f837911`.
+Three source reviews cover actual carrier maps, interval seeds, one-sided
+endpoints, physical event times and quantifier order. The final status-only
+update is followed by the exact source, registry, branch-scope and clean-tree
+checks in `FINAL_POSTCHECK.txt`.
 
 Checkpoint 036 adds 11 production modules and 42 explicit public names, for
 301 Toy modules and 1,911 public declarations. Every new production path
