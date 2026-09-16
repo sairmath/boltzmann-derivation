@@ -917,6 +917,8 @@ import Boltzmann.HardSphere.ExtendedReductionFrontierRightGerm
 import Boltzmann.HardSphere.ExtendedReductionOpenGapCollisionWord
 import Boltzmann.HardSphere.ExtendedReductionOpenGapExclusion
 import Boltzmann.HardSphere.ExtendedReductionOpenGapGate
+import Boltzmann.HardSphere.ExtendedReductionSuccessorContactExclusion
+import Boltzmann.HardSphere.ExtendedReductionSuccessorPositionReader
 import Boltzmann.HardSphere.FixedBoundsLayerDataFinite
 import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
 import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
@@ -1283,6 +1285,7 @@ import Boltzmann.HardSphere.Trajectory
 import Boltzmann.HardSphere.TruncatedCorrelation
 import Boltzmann.HardSphere.TruncatedDomain
 import Boltzmann.HardSphere.TruncatedDynamics
+import Boltzmann.HardSphere.UniformInitialCollisionExclusion
 import Boltzmann.HardSphere.UnitNormalCoordinateNullPullback
 import Boltzmann.Kinetic.BolNorm
 import Boltzmann.Kinetic.CollisionDensityDifference
@@ -1429,6 +1432,7 @@ import Boltzmann.Molecule.ActualCollisionContactSelector
 import Boltzmann.Molecule.ActualCollisionForwardNullImage
 import Boltzmann.Molecule.ActualCollisionOpenGapGate
 import Boltzmann.Molecule.ActualCollisionOrientationInvariance
+import Boltzmann.Molecule.ActualCollisionOutgoingContactExclusion
 import Boltzmann.Molecule.ActualCollisionRestrictedVolume
 import Boltzmann.Molecule.ActualCollisionWordBranch
 import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
@@ -1438,6 +1442,7 @@ import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
 import Boltzmann.Molecule.ActualCollisionWordReachability
 import Boltzmann.Molecule.ActualCollisionWordTransferIntegral
 import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
+import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
 import Boltzmann.Molecule.ActualSelectedTimeSpectatorNullity
 import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
@@ -1894,7 +1899,9 @@ import Boltzmann.Molecule.ExactClusterIsomorphism
 import Boltzmann.Molecule.ExactDefinition320
 import Boltzmann.Molecule.ExactDefinition320SizeBound
 import Boltzmann.Molecule.ExactDefinition320TError
+import Boltzmann.Molecule.ExtendedReductionFirstEventMatchingAE
 import Boltzmann.Molecule.ExtendedReductionUniformEventThirdContactExclusion
+import Boltzmann.Molecule.ExtendedReductionUniformSuccessorContactExclusion
 import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
 import Boltzmann.Molecule.FiniteEnumerationOfFinite
 import Boltzmann.Molecule.FixedEndMarkEndpoints
