@@ -1468,7 +1468,12 @@ hashes and strict log records are unchanged and were checked. The updated
 manifest contains 387 modules; both public registries contain all 2,108
 explicit Toy declarations. Strict manifest SHA256:
 `1f4c338c01b476c2e0309955955f97e61914b01e71c98b7bfe7c550818c47906`.
-The full verification result is recorded after the integration commit.
+All ten stages of `bash scripts/verify.sh` passed at
+`33a35d60af75e4019df899434bc22a4a9f0115c7` in 90.4259 seconds.
+The full-verification log SHA256 is
+`bfdcec1ad3a60c11c99016f039ad5dc968db62287c0398f3f68eda4afb2ac980`.
+Evidence is retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/checkpoint-050`.
 Proposition 11.24 remains incomplete under the original paper hypotheses.
 
 Checkpoint 049 adds two production modules and five explicit public names,
@@ -1858,6 +1863,8 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 | Commit | Change |
 | --- | --- |
+| `6c475e6` | Prove equivalence with the literal bond-subset conclusion of Proposition 11.24 |
+| `33a35d6` | Register the theorem and distinguish the original target from auxiliary sufficient conditions; full verification passes |
 | `ed964a4` | Construct a good open reader neighborhood and a measurable branch of the original literal Q |
 | `69e8e0b` | Preserve original fixed goodness witnesses on reader support closures |
 | `a43bf0e` | Integrate both modules and five public declarations; complete verification passes |
