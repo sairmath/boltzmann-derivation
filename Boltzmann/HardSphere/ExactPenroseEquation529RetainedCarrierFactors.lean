@@ -18,17 +18,16 @@ Consequently its normalized value is independent of the zero complementary
 configuration used to define a section of the ambient restriction map.
 
 The `AL'(F)` family uses the literal subtype
-`Definition510AllowedPrimeIndex`.  Its ambient product is already the
-multiplier in equation (5.29).  The current retained boundary, however,
-chooses a Definition-5.3 interaction context separately at every ambient
-configuration.  It does not imply that these choices are local in the
-retained coordinates.  The governing gate itself now reads only the
-canonical composed window trajectory, so the residual context freedom is
-the choice of reduction witnesses, which select the edge time windows of
-the pre-collision clause; the `AL'(F)` factors below are exact relative to
-that witness choice.  Faithful normalization of the individual `AL'(F)`
-factors is therefore made relative to the exact factorwise locality
-predicate stated below.
+`Definition510AllowedPrimeIndex`. Its ambient product is already the
+multiplier in equation (5.29). The interface below keeps factorwise
+retained-coordinate locality explicit. The downstream module
+`Definition529AllowedPrimePairSupportLocality` proves that interface for
+every supplied retained boundary: equal initial coordinates on the two
+cluster supports give equal partial and composed trajectories, and proved
+reduction-witness independence compares the selected interaction contexts.
+No locality of the context-selection function itself is required. The
+explicit interface is retained here for dependency layering and existing
+consumers; its inhabitance is no longer an unresolved hypothesis.
 
 Everything here is pointwise in one supplied retained boundary.  No global
 family over all one-layer molecules, no cross-molecule index equivalence,
@@ -313,11 +312,12 @@ theorem retainedAllowedPrimeAmbientFactor_product_eq
   exact
     (realization.allowedPrimeNoninteractionMultiplier_eq_product z0).symm
 
-/-- The exact remaining locality boundary for the `AL'(F)` factor family.
+/-- Factorwise retained-coordinate locality for the `AL'(F)` factor family.
 
-It is factorwise and does not assume covariance or equality of the assembled
-multiplier.  The current support-dependent `interactionContext` field does
-not imply this proposition. -/
+This interface does not assume covariance or equality of the assembled
+multiplier. The downstream `Definition529AllowedPrimePairSupportLocality`
+module proves it for every supplied retained boundary using exact pair
+trajectory locality and reduction-witness independence. -/
 def Definition510Equation529AllowedPrimeFactorLocality
     (realization : Definition510Equation529RetainedBoundary (d := d)
       base s_le_N Lambda two_le_Lambda Gamma F epsilon tau) : Prop :=
