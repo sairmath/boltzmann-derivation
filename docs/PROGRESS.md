@@ -1,5 +1,34 @@
 # Progress log
 
+## 2026-09-16: joint physical event order and exact particle participation
+
+Starting from pushed checkpoint `a87339c`, actual latest-event insertion
+and literal fresh-atom insertion give a jointly constructed retained-atom
+to incoming-collision equivalence. The SAME map preserves unordered physical
+pairs, actual oriented collision laws and strict parent-time order. Older
+events retain their real times; descendant closure and explicit source
+parent acyclicity handle the fresh-event cases. Fixed target atom naming
+then supplies genuine event times on the constructed incidence. Proved
+source-derived well-formedness gives exact two-way particle participation:
+every actual collision of a named particle before the observation has one
+unique target atom on that same line at the same real time. Time zero is
+included when appropriate, and the observation event remains excluded.
+Maximal free-flight pieces, both temporal-side germs, observation-compatible
+layers and equality with the printed governing rule remain OPEN; no full
+supplied-TeX closure is claimed. Exact assumptions and verification evidence
+are maintained in the source/handoff record.
+All five new modules, the umbrella and the axiom audit pass actual-path
+trust-zero, warnings-as-errors, autoImplicit-false compilation on unchanged
+source bytes (seven checks). All five individual real builds pass.
+The 16 new public declarations are
+registered exactly once in the 318-module, 1,818-declaration task inventory.
+The unchanged full ten-check verification gate exits zero in 216.406 seconds:
+10,363 build jobs, 1,708 trust-audited files, 11,043 axiom-audited declarations
+and 13,196 blueprint declarations, using only the three permitted standard
+axioms. The absent optional Examples target is explicitly skipped. Immutable
+verification evidence is retained in the source/handoff record. This remains
+a genuine incoming-event checkpoint, not full supplied-TeX closure.
+
 ## 2026-09-16: actual prefix paths and explicit induced-molecule realization
 
 Starting from pushed checkpoint `e6f89c2`, actual source-prefix restriction

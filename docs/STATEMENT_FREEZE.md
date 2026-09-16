@@ -10,6 +10,21 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The continuation after `a87339c` constructs ONE actual retained-atom/event
+equivalence jointly along the physical collision word and the source parse.
+The SAME map preserves unordered pairs, actual oriented collision witnesses
+and strict parent-time order, with source `ParentAcyclic` explicit. Fixed
+target atom naming retains that chronology. Under genuine source
+`WellFormed`, literal target line incidence is equivalent to participation
+of the same physical label in the assigned collision, and every earlier
+particle collision has one unique such atom. These events are strictly
+before the incoming observation, with actual time-zero collisions retained.
+This event correspondence is NOT a closed-terminal topological reduction.
+No maximal-piece, temporal-side or observation-layer law is frozen as proved,
+and no semantic-soundness field is added to the existing reduction oracle.
+The dimension and diameter parameters are unchanged; this structural
+transport does not relax downstream Euclidean `d >= 2`, `epsilon > 0` laws.
+
 The continuation after `e6f89c2` derives complete nonempty raw line paths
 from actual source initial traversals and exact retained port/atom fibers.
 Target boundary ends use explicit source `ParentAcyclic`; target acyclicity

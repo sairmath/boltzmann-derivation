@@ -85,6 +85,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderHistoryCollisionWord.lean` | `08d9379ad8f684277cb0c5db419aa3c6ea38fdec6cf608401768ae4b356b9907` |
 | `AlexanderIncomingCollisionBounds.lean` | `dcae3d90ebc14195605e40be289c2e444a77ad8da9671aa9ccdf7c0186ec0869` |
 | `AlexanderIncomingCollisionGraph.lean` | `f9fe47c448a557161fc8dd5eb463134ec41401d6daf379ac2b9241c695b18b0f` |
+| `AlexanderIncomingEventInsertion.lean` | `4306ecb995f4431dfcaf4873bb1e3446920efdaddca5a0ab0417ebf764ee2eb2` |
 | `AlexanderIncomingReductionEvents.lean` | `e547c83e5e5a0b1715f4498089271ac220a9e37b906a4b60aef957d78dd88fea` |
 | `AlexanderInitialSeed.lean` | `26242d1359cdbd26069fff4744ca612c27bfae59571a6010359dc76d216c6ed1` |
 | `AlexanderIntegerPastCore.lean` | `67d6308839ebbf72792388a9a3157eb8ce1830ebbcd233ab4bf97a62bb768e7c` |
@@ -223,14 +224,18 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderPhysicalBranch.lean` | `16090caa7120b816f3d69c0116873e2f4afe96adad3fa2cc05eac91bfb8ce64a` |
 | `AlexanderPostcollisionGap.lean` | `7bce2025677c79e4620caf842b7ff24699435818dc1e427596579d7a2fb04374` |
 | `AlexanderPrefixZeroLayerObstruction.lean` | `1cb7447f3eb01e06dc0925f3502a79850513774833a27ceac6b3575d93cbedc2` |
+| `AlexanderPrescribedAtomInsertion.lean` | `4dc3d0ef253872e349aa5333caa0de19f6281ed30b52ed6833cdf790284f1277` |
 | `AlexanderPrescribedAtomUniqueness.lean` | `49f127c8c4e098606ae554467c2746a591913563c75385fd00799b72f504d300` |
 | `AlexanderPrescribedEnabledCollision.lean` | `59dd952404bd41e81199fadcefcecb4ab08840718753ab2657579947141966f5` |
 | `AlexanderPrescribedFreshCollisionApplication.lean` | `46d901e1a7347c24219012c6d2389b9d124513de9ac8d1ca4738b687dbf574c0` |
 | `AlexanderPrescribedFreshCollisionCount.lean` | `680fa12468ca72c90c171670a4018cce3b46c7f5590ed802d893ec8048e9445c` |
 | `AlexanderPrescribedHistoryGate.lean` | `ca5e3542f0f431bc10e6a7dcb5af3f17d280e6d08d6c2d9131e1cb0683375a17` |
+| `AlexanderPrescribedOrderedEvents.lean` | `4f1706456b89774fd381b7f2330dfac3d50efd3bde14c4611edb3bdc0c7e733a` |
 | `AlexanderPrescribedPrefixCoverageObstruction.lean` | `0d5aaceb1a174b450cd66a2540b29b6f67e96cc0f87d822abb0d035eb05b2dbf` |
 | `AlexanderPrescribedPrefixCutBonds.lean` | `9335d3b5ed16df5aeaf5c09752fb87a3777d94819c426423eb6bb4444d003a67` |
 | `AlexanderPrescribedPrefixEdgeArity.lean` | `32b52e8afe9c45ad9ce1313870895cf75b50dc551e53baec0ee12ba5b2ba2664` |
+| `AlexanderPrescribedPrefixEventIncidence.lean` | `37908d4ca8f1e1e82ce03fd210b74e119517a545d9f7735a5554763618d6b96a` |
+| `AlexanderPrescribedPrefixEvents.lean` | `14e52f280bc28e08f31b828ce356ce9ff55c700881fa9d92d17e829997559c27` |
 | `AlexanderPrescribedPrefixIncidence.lean` | `6691689d09bf797c49b2f0e883d6697a59ebac6d148e609a64b05724566c695f` |
 | `AlexanderPrescribedPrefixIncidenceLaws.lean` | `d4f92378bcbd8e76792c735c61b11324675c62cee3847c9f25bdbb21702ee9de` |
 | `AlexanderPrescribedPrefixInitialLinks.lean` | `5ea0c9ecd86e56ed7aadfb9f88eef1919d6fb5a7402306ad2573fd617f4775ca` |
@@ -1000,6 +1005,12 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ActualBackwardCollisionWord.incomingCollisionGraphIso_vertex` — [source](../Boltzmann/HardSphere/AlexanderIncomingCollisionGraph.lean#L86)
 - `Boltzmann.HardSphere.ActualBackwardCollisionWord.incomingCollisionGraphIso_event` — [source](../Boltzmann/HardSphere/AlexanderIncomingCollisionGraph.lean#L93)
 - `Boltzmann.HardSphere.ActualBackwardCollisionWord.card_incomingCollisionTime` — [source](../Boltzmann/HardSphere/AlexanderIncomingCollisionGraph.lean#L103)
+
+## AlexanderIncomingEventInsertion.lean
+
+- `Boltzmann.HardSphere.incomingEventInsertEquiv` — [source](../Boltzmann/HardSphere/AlexanderIncomingEventInsertion.lean#L25)
+- `Boltzmann.HardSphere.incomingEventInsertEquiv_none` — [source](../Boltzmann/HardSphere/AlexanderIncomingEventInsertion.lean#L56)
+- `Boltzmann.HardSphere.incomingEventInsertEquiv_some` — [source](../Boltzmann/HardSphere/AlexanderIncomingEventInsertion.lean#L62)
 
 ## AlexanderIncomingReductionEvents.lean
 
@@ -2142,6 +2153,12 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.not_semanticallySound_twoParticle_prefixOracle` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L145)
 - `Boltzmann.HardSphere.not_nonempty_semanticallyCertified_twoParticle_truncationContext` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L156)
 
+## AlexanderPrescribedAtomInsertion.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.insertAtomEquiv` — [source](../Boltzmann/HardSphere/AlexanderPrescribedAtomInsertion.lean#L22)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.insertAtomEquiv_none` — [source](../Boltzmann/HardSphere/AlexanderPrescribedAtomInsertion.lean#L53)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.insertAtomEquiv_some` — [source](../Boltzmann/HardSphere/AlexanderPrescribedAtomInsertion.lean#L58)
+
 ## AlexanderPrescribedAtomUniqueness.lean
 
 - `Boltzmann.Molecule.RawIncidence.alexander_eq_or_precedes_of_atoms_on_line` — [source](../Boltzmann/HardSphere/AlexanderPrescribedAtomUniqueness.lean#L40)
@@ -2176,6 +2193,10 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribedFiniteSubset_collisionCount_le` — [source](../Boltzmann/HardSphere/AlexanderPrescribedHistoryGate.lean#L81)
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribedCollisionCount_le_without_exceptionalPremise` — [source](../Boltzmann/HardSphere/AlexanderPrescribedHistoryGate.lean#L128)
 
+## AlexanderPrescribedOrderedEvents.lean
+
+- `Boltzmann.HardSphere.AlexanderPrescribedWordParse.exists_orderedEventEquiv` — [source](../Boltzmann/HardSphere/AlexanderPrescribedOrderedEvents.lean#L37)
+
 ## AlexanderPrescribedPrefixCoverageObstruction.lean
 
 - `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_view_eq_empty_of_lt_tau` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L32)
@@ -2205,6 +2226,21 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.AlexanderPrescribedPrefix.emptyEndsHaveNoPorts` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L163)
 - `Boltzmann.Molecule.AlexanderPrescribedPrefix.nonemptyEndsHaveOnePort` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L212)
 - `Boltzmann.Molecule.AlexanderPrescribedPrefix.arityWellFormed` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L232)
+
+## AlexanderPrescribedPrefixEventIncidence.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.atomOnLine_iff_event_participation` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEventIncidence.lean#L37)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.exists_unique_atom_at_particle_collision` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEventIncidence.lean#L93)
+
+## AlexanderPrescribedPrefixEvents.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.eventEquiv` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEvents.lean#L40)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.eventTime` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEvents.lean#L48)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.eventTime_lt` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEvents.lean#L54)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.eventTime_collision` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEvents.lean#L61)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.eventTime_injective` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEvents.lean#L68)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.eventTime_parent_order` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEvents.lean#L77)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.eventTime_physical_pair` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEvents.lean#L88)
 
 ## AlexanderPrescribedPrefixIncidence.lean
 
