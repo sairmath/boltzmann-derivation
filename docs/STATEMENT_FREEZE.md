@@ -23386,6 +23386,199 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 435: independent-prefix null avoidance and conditional total paper products (2026-09-15)
+
+Based on verified C434 `16fe12abd6973d79d962513c85e24c1803c8f0fb`.
+Two independent actual growing-prefix kernels now have a DERIVED joint
+live-volume bound. Its null-avoidance theorem fixes the joint bottom
+exceptional set BEFORE quantifying over both compatible states.
+Every original edge has a combinatorially chosen frontier count, and
+the original physical subset chart retains BOTH blocks and their
+complement. These ingredients do not yet constitute a physical
+Definition-5.3 almost-everywhere nondegeneracy theorem.
+
+Separately, the existing TOTAL PAPER multiplier splits over actual
+components on the explicit original-reference nonzero-velocity locus.
+Its local time-choice independence is derived from the original
+condition, not supplied as an extra component condition.
+
+Source: locked arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The complete Definition 5.1/Remark 5.2/Definition 5.3/Remark 5.4,
+Definition 5.7 and component product context remain authoritative.
+For the measure route the root reread COMPLETE Definition 7.3 and
+Remark 7.4 (printed pp. 64--65): all original edge virtual phases,
+their original bottom coordinates and actual times must be preserved.
+The original line traversal and schedule use Definitions 3.1 and 3.5.
+The local (7.15) regular kernels retain their proved masses, which
+need not be one; no probability normalization is inserted.
+The positive-dimension/diameter hypotheses of their volume bound
+remain explicit. These are not full Proposition 7.5 results.
+
+C1169, `Boltzmann/HardSphere/Definition529TotalPaperProductNonzeroRelativeVelocity.lean`:
+ONE original reference paper realization, dimension at least two,
+positive diameter and its explicit unequal actual edge velocities at
+every original O-atom force every component time selection to equal
+the genuine reference pullback. An arbitrary component contact moves
+through the actual joined-pair embedding at the SAME time; the full
+individual-O-atom index square identifies its original pair. C1166
+moves the resulting witness into the original reference context,
+where C1167 proves time equality. No local velocity inequality,
+virtual-phase naturality or additional context premise is inserted.
+Derived component choice independence and C1164 then give the product
+of the existing TOTAL PAPER indicators on both sides, retaining the
+same original dynamics, initial configuration and empty residual.
+This remains conditional and is not certified-order identification
+or independent local-configuration dependence.
+Five public theorems; 229 lines / 13,193 bytes; SHA256
+`83b1667ba8238014e7ea34377f1afba43f19be9ebfebaf1864a4468a9a298675`.
+
+C1170, `Boltzmann/Molecule/IndependentGrowingPrefixLiveDomination.lean`:
+The exact parallel kernel integrates against the product of the two
+ORIGINAL all-bottom volumes as the product of the individual laws.
+The measurable pair of actual live readers therefore gives the product
+of live marginals, bounded using both PROVED individual prefix bounds.
+Both original molecule carriers, schedules and stopping counts are
+independent; all empty-line coordinates remain. No joint domination
+or normalization is assumed. This is a finite-kernel theorem, not a
+claim about an independently selected physical trajectory.
+One public theorem, one private product-integration theorem.
+124 lines / 6,317 bytes; SHA256
+`3f447904e0751d654731c68b11b15da665741bfae3797478b46f6d68764ddbb4`.
+
+C1171, `Boltzmann/Molecule/IndependentGrowingPrefixNullAvoidance.lean`:
+A measurable null set for the original product ALL-line volume has
+zero actual joint-prefix fiber mass at almost every pair of original
+bottoms. That ONE AE quantifier comes BEFORE both complete-state
+quantifiers. Each state matches its own literal bottom and is regular
+only on its own visited atoms. Its actual prefix kernel is individually
+proved Dirac, so the parallel kernel is Dirac at the pair of the SAME
+state prefixes. A state in the null set would give fiber mass one.
+No joint Dirac premise, state selection, existential-projection
+measurability or uncountable AE intersection is used. Counts are fixed
+before AE; no uniform-over-all-counts assertion is made here.
+One public theorem; 141 lines / 8,526 bytes; SHA256
+`36a78055185c3797aeb1175320aa53dc25fdc234ba5de0a86e20926bad69a8cf`.
+
+C1172, `Boltzmann/Molecule/Definition73EveryEdgeGrowingFrontier.lean`:
+Every original edge is either its actual top end, including a singleton
+empty line, or an actual BOTTOM port. The full original traversal proves
+this dichotomy, not just an unoriented incidence. The real schedule
+therefore reads that edge as its own line's frontier at a bounded count.
+The count is chosen BEFORE quantifying over any phase/time state; the
+existing growing-live reader then returns the literal edge phase for
+EVERY state. No regularity, contact or real-time order is assumed.
+Three public theorems and one private traversal theorem.
+120 lines / 5,624 bytes; SHA256
+`d4407aaa2a194ec340886c86678f27c2410fd88998d70e4854cd47742d85591c`.
+
+C1173, `Boltzmann/HardSphere/Definition51DisjointPairConfigurationMeasure.lean`:
+The ORIGINAL one-based configuration splits into two actual disjoint
+subset configurations and the EXISTING complement of their union.
+The chart is the proved union/complement chart followed by the inverse
+literal finite-union chart. Three actual restriction readers and their
+three inverse readers are proved. Full phase volume becomes exactly
+the product of BOTH subset volumes AND the entire complement volume.
+No labels are replaced by cardinality representatives, complement is
+not discarded, and no scalar or additional measure hypothesis occurs.
+The theorem permits empty blocks and arbitrary dimension. No flow or
+AE contact claim is made.
+One public definition and eight public theorems.
+187 lines / 9,637 bytes; SHA256
+`6f709886ef79a1e6c741d1a292f4c7a64118b9937addb4d68681a8b03e5ebdc6`.
+
+Exact production inventory: five modules, 801 lines / 43,297 bytes;
+19 public declarations (one definition, 18 theorems), exactly once
+in both registries; two private theorems and no private definitions.
+Scratch-to-production changes ONLY imports: +36, 0, +7, 0, 0 bytes.
+
+EVERY scratch module passed its FIRST strict run at default resources:
+C1169 and C1170 in root-reaped sequence 65286, C1171 and C1172 in
+root-reaped sequence 28451, and C1173 in root-reaped sequence 14234.
+Every module log is empty. Trust zero, warnings as errors and
+autoImplicit false were used throughout. Full independent source/API
+QA passed all five, including exact measure carriers, count/state
+quantifier order, clock neutrality and conditional hypotheses.
+Scratch originals are preserved in `/tmp/boltzmann-c435.GLz1xs`;
+the first-run logs remain in `/tmp/boltzmann-c434.bxRki0`.
+Strict production/umbrella and complete project receipts follow.
+No incomplete proof, project axiom or assumed joint bound was added.
+
+The next route must DERIVE the equal-velocity null cylinder in the
+joint live carrier, then use the exact edge readers and genuine
+physical-initial-to-bottom charts. The current joint AE theorem alone
+is not physical contact nullity and does not permit dropping the
+complement measure or taking null preimages through arbitrary flows.
+The actual C-reduction regular-contact theorem is available; its
+bottom/clock alignment must still be used explicitly in this route.
+
+The TOTAL PAPER result is still conditional. Certified/PAPER order,
+projected-full versus independent-component dynamics, actual truncation
+isolation/prefix-rule/selected-uniqueness, and Footnote-6 history remain
+separate. Physical (5.14)/(5.59), every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), operator/L1
+and Proposition 5.16 are open. C1091/C1096/C1099 remain C-only;
+C1108 changes only a NEW associated boundary. Preserve first-layer
+decoder, fixed-end/sign, bad-initial null-IMAGE and original
+Bol-seminorm/Step-3 d <= 4 distinctions. No numbered main-result closure.
+Workers and the unrelated work-split edit stay untouched. No push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentPaperOverlapTime_eq_of_originalNonzeroRelativeVelocity`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentPaperOverlapTime_function_eq_of_originalNonzeroRelativeVelocity`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentPaperOverlapOrderChoiceIndependence_of_originalNonzeroRelativeVelocity`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentTotalPaperIndicatorProduct_eq_pullback_of_originalNonzeroRelativeVelocity`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedTotalPaperIndicatorProduct_eq_prod_actualComponents_of_nonzeroRelativeVelocity`
+- `Boltzmann.Molecule.definition73IndependentGrowingPrefixes_live_le_volume`
+- `Boltzmann.Molecule.ae_definition73IndependentGrowingLiveReaders_notMem_of_volume_null`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.edge_eq_topEnd_or_bottomPort`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledFrontierEdges_exists_originalEdge`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73GrowingLivePhaseReader_exists_originalEdge`
+- `Boltzmann.HardSphere.definition51DisjointPairConfigurationMeasurableEquiv`
+- `Boltzmann.HardSphere.definition51DisjointPairConfigurationMeasurableEquiv_apply`
+- `Boltzmann.HardSphere.definition51DisjointPairConfigurationMeasurableEquiv_first`
+- `Boltzmann.HardSphere.definition51DisjointPairConfigurationMeasurableEquiv_second`
+- `Boltzmann.HardSphere.definition51DisjointPairConfigurationMeasurableEquiv_complement`
+- `Boltzmann.HardSphere.definition51DisjointPairConfigurationMeasurableEquiv_symm_first`
+- `Boltzmann.HardSphere.definition51DisjointPairConfigurationMeasurableEquiv_symm_second`
+- `Boltzmann.HardSphere.definition51DisjointPairConfigurationMeasurableEquiv_symm_complement`
+- `Boltzmann.HardSphere.measurePreserving_definition51DisjointPairConfigurationMeasurableEquiv`
+
+C435 staged preflight and independent immutable-blob receipt:
+
+Base `16fe12abd6973d79d962513c85e24c1803c8f0fb`; initial staged
+tree `eba9e5f1176c1d7adbc5ad2f6680c2ed7864a56d`.
+Strict production sequence 46544 was root-reaped exit zero, with all
+five module logs and the umbrella log empty. Complete ten-gate
+preflight 97123 was root-reaped exit zero and ends with
+`All local verification checks passed.`. Its log is 651 lines /
+57,795 bytes, SHA256
+`5b522fa3a3b2c5840ccbf0932dfb0f0e0a6f17d5e8f296bbbf922278f0f340f6`.
+Metrics: 10,679 build jobs; 2,023 umbrella modules; 2,024 trust-scanned
+Lean files; 4,196 internal import edges; 14,082 axiom-audited and
+16,235 blueprint declarations. Only Classical.choice, Quot.sound and
+propext are used. English checks pass for 19 documents; links pass
+for 381 files and 11 local links. Gate 9 explicitly skips Examples.
+
+Independent immutable-source/API review passed every one of the twelve
+paths, five hashes, 801 lines / 43,297 bytes, and all 19 exact public
+registrations: one definition and eighteen theorems. There are two
+private theorems. Scratch-to-production changes are import-only.
+Four identical initial C435 sections are 159 lines / 10,308 bytes,
+SHA256 `f5dc886cfe0be5acee37242380cf9893dfa5f2b8b1622687dc0c82d6034dbf8f`.
+Removing them recovers all prior history byte-for-byte outside only
+the authorized current CC frontier replacement. Quantifier order,
+original carriers, product domination, unnormalized complements and
+all conditional paper hypotheses were independently checked.
+
+The unrelated work-split +41 edit remains byte-identical and unstaged.
+Fresh read-only workers: Claude a2156fd7, same four changed/untracked
+paths; Section 11 clean at 2a39d37baae648be6fde7be444afeef83f4cb151.
+Neither worker was modified. This receipt is appended identically in
+all four documents. Final receipt-inclusive gates and a fresh
+post-REAP immutable ACK precede the guarded local checkpoint. No push.
+
 ## CYCLE 434: actual contact-time rigidity and conditional paper-choice independence (2026-09-15)
 
 Based on verified C433 `a7f8fd1994c315ae1ee8cafeb6d54d89c0f0be4e`.
