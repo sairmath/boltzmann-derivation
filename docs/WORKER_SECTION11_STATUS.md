@@ -544,7 +544,62 @@ incidence. All artifacts for this batch are in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-034`;
 earlier verified checkpoints remain immutable.
 
+### Actual perturbed polygon admissibility and native collisions (checkpoint 035)
+
+The concrete perturbed polygon path now satisfies the original localized
+hard-sphere admissibility predicate. No scalar event simplicity premise
+remains in this polygon specialization.
+
+- `ToyPolygonPerturbationWindow` excludes the original pair times at all
+  three boundaries, zero, tau and twice tau, and derives one positive closed
+  perturbation interval preserving every original distinct pair's whole
+  window membership and its membership in either strict physical layer.
+- `ToyPolygonWindowPairs` identifies every original pair in the actual open
+  or closed window with a unique native group/atom index, retaining the two
+  possible original endpoint orientations and the exact parity condition.
+- `ToyPolygonPerturbationSimplicity` separates all different native indices
+  under one sufficiently small positive perturbation. Across groups it
+  preserves the actual strict group-time comparisons; within groups it uses
+  the proved signed velocity-sum order.
+- `ToyPolygonPerturbedEvents` combines full original-pair window stability
+  and native coverage to prove that two actual original pair crossings at
+  the same time in the window are the same unordered original pair.
+- `ToyPolygonAdmissible` instantiates the existing original
+  `AdmissibleTrajectoryOn` for the concrete sorted polygon trajectory on the
+  NNReal preimage of the entire closed two-layer window. The positive
+  perturbation bound is chosen after m and tau and before dimension, unit
+  direction or positive sphere diameter. Admissibility, velocity injectivity
+  and event simplicity are proved rather than assumed.
+- `ToyPolygonCollisionRanks` proves the original `CollisionAtPair` at each
+  native atom's exact `castSucc` and `succ` physical ranks, with oriented
+  normal minus the unit direction. It evaluates the original event law at
+  a nonnegative time whose real value is that pair's actual perturbed time.
+  One positive perturbation interval works for all native indices, before
+  dimension and sphere diameter are supplied.
+
+This realizes the core polygon path as a localized admissible trajectory.
+The full candidate also includes an isolated lower pair. Appending it needs
+both transverse spatial separation and disjoint collision times, since four
+simultaneous velocity jumps would violate the original exactly-two rule.
+The full native molecule's event/segment/port correspondence, prescribed
+indicator/full support and nonzero source contribution remain unproved.
+Proposition 11.24 is still not marked complete; no general Proposition 10.4
+or unconditional upper-incidence conclusion is asserted.
+
+Artifacts are in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-035`.
+All earlier verified checkpoint artifacts remain immutable.
+
 ## Verification and commit records
+
+Checkpoint 035 adds six production modules and eight explicit public names,
+for 290 Toy modules and 1,869 public declarations. All six production paths
+passed trust-zero, warnings-as-errors, autoImplicit-false compilation. All
+preceding 284 source hashes and their strict logs remain unchanged. Both
+registries and the umbrella import include every new public declaration.
+The complete strict manifest SHA256 is
+`813ec1e093480d3778fa8ce017c12d5168518dc6c746256ff30bf765d829ffa6`.
+The full project verification is pending at this staged source checkpoint.
 
 Checkpoint 034 adds 14 production files and 44 explicit public names, for
 284 Toy modules and 1,861 public declarations. All 14 files passed the
@@ -677,7 +732,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 284 production modules below declare 1861 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 290 production modules below declare 1869 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -3270,6 +3325,22 @@ Boltzmann.Molecule.RawIncidence.ToyModelIPlus.cross_nonempty
 Boltzmann.Molecule.RawIncidence.toyModelIPlus_exists_complete_run
 ```
 
+### ToyPolygonAdmissible.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPolygonAdmissible.lean) | SHA256: `3ed1e6c2e30a85132c4ae741241abdf8786a5643f507a52a6996244db3456e1d`
+
+```text
+Boltzmann.Molecule.toy_polygon_sorted_admissible_on
+```
+
+### ToyPolygonCollisionRanks.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPolygonCollisionRanks.lean) | SHA256: `2710e1fecffa06e5c82d0dff01119e95f1b654a0e39ccd71157ca58cf67c6cb7`
+
+```text
+Boltzmann.Molecule.toy_polygon_quadratic_collision_at_native_ranks
+```
+
 ### ToyPolygonCrossing.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPolygonCrossing.lean) | SHA256: `3cb287532bf9c09f2e82c2c027a23ee44f9075dbd46054da14bb320e9f901288`
@@ -3404,6 +3475,31 @@ Boltzmann.Molecule.toyGhostLabelPermutation_polygon_pairs_eventually
 Boltzmann.Molecule.toyGhostLabelPermutation_polygon_pairs_small
 ```
 
+### ToyPolygonPerturbationSimplicity.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPolygonPerturbationSimplicity.lean) | SHA256: `0211818dcbeacdb588a46d0a84196034d448cfa9aee8bbbfa29f38e62be76dd7`
+
+```text
+Boltzmann.Molecule.toyPolygonPair_quadratic_native_times_distinct
+```
+
+### ToyPolygonPerturbationWindow.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPolygonPerturbationWindow.lean) | SHA256: `351fe4b9b92414e517a7412fa74498249be6428034c71074c282e46f359570ed`
+
+```text
+Boltzmann.Molecule.toy_polygon_crossingTime_ne_boundaries
+Boltzmann.Molecule.toy_polygon_quadratic_window_stability
+```
+
+### ToyPolygonPerturbedEvents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPolygonPerturbedEvents.lean) | SHA256: `aac589ec2a625ea1ca075c37f410783ae26dbe120d69056c6c9cd3231e0e09f9`
+
+```text
+Boltzmann.Molecule.toy_polygon_quadratic_pair_events_simple
+```
+
 ### ToyPolygonRankEnumeration.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPolygonRankEnumeration.lean) | SHA256: `be901544de9f459dff1dff98293c95aac01736ff9428dfc678ecd98e16bfb7e4`
@@ -3455,6 +3551,15 @@ Boltzmann.Molecule.toy_polygon_mean_tan_eq_principal
 Boltzmann.Molecule.toy_polygon_crossingTime_eq_principal
 Boltzmann.Molecule.toy_polygon_crossingTime_mem_Icc_iff
 Boltzmann.Molecule.toy_polygon_crossingTime_mem_Ioo_iff
+```
+
+### ToyPolygonWindowPairs.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPolygonWindowPairs.lean) | SHA256: `79c19e35947d00dd2bd2339ac5ab69de3a57f1444975ee602b052e28454220ac`
+
+```text
+Boltzmann.Molecule.toyPolygonPair_window_iff_existsUnique
+Boltzmann.Molecule.toyPolygonPair_open_window_iff_existsUnique
 ```
 
 ### ToyProper.lean
