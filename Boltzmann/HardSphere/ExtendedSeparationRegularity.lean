@@ -1,5 +1,6 @@
 import Boltzmann.HardSphere.ExtendedSeparationFinite
 import Boltzmann.HardSphere.Proposition45
+import Boltzmann.HardSphere.ExtendedPairSeparationAE
 
 /-!
 # Remark 4.2 on the regular extended trajectories
@@ -13,16 +14,17 @@ The finite-interval argument is proved from the actual E certificate in
 `ExtendedSeparationInterval` and `ExtendedSeparationFinite`. This module
 passes to all horizons and then to one common full-measure initial set.
 
-The external inputs are explicit. The existing Alexander input supplies
-bounded-horizon finiteness on the same selected trajectories. Its geometric
-singularity-avoidance companion below supplies absence of shared-particle
-multiple contacts on the same exceptional-set complement. Alexander's
-ordinary-flow singular set includes these contacts (Theorem II.B.1 and
-II.B.2); the use for E-dynamics is the extension of that regularity argument
-invoked in the paper's Appendix A. It is not claimed to follow from the
-existing finite-count field alone, nor to be the verbatim scope of the
-three-dimensional ordinary-flow theorem. No separation or E/T flow conclusion
-is included among these external premises.
+The total-input AE interface now uses the proved arbitrary-start separation
+theorem from `ExtendedPairSeparationAE`, through the original input's
+one-way restriction to guarded AE certificates. No supplementary contact
+regularity premise is required. The same original selected trajectory is
+used throughout. Pointwise conclusions without a contact supplement use an
+explicit enlarged null set; no claim is made that the original exceptional
+set already contains the additional internally proved null exceptional set.
+
+The earlier finite-horizon and original-set pointwise lemmas with matching
+contact hypotheses remain as sufficient conditional results for compatibility.
+Their hypotheses are not used by the strengthened AE conclusions below.
 -/
 
 namespace Boltzmann.HardSphere
@@ -84,11 +86,10 @@ variable {d N : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
     {extended : ExtendedDynamicsRealization d N epsilon}
     {truncated : Definition43TruncatedDynamicsRealization reading context}
 
-/-- The geometric part of the E-version of Alexander singularity avoidance,
-on the very same exceptional set and selected E trajectories as the existing
-regularity input. It excludes shared-particle triple contacts, independently
-of any radial sign. This is an explicit external premise, not a theorem
-deduced from finite collision counts and not a separation assumption. -/
+/-- A legacy sufficient condition for pointwise separation off the original
+exceptional set. It excludes shared-particle triple contacts, independently
+of any radial sign. The AE conclusions below no longer require this
+supplement: their geometric nullity is proved in `ExtendedPairSeparationAE`. -/
 def ExtendedContactRegularity
     (input : Proposition45AlexanderRegularityInput reading context extended truncated) : Prop :=
   ∀ z0, z0 ∉ input.exceptional → ∀ t : ℝ≥0,
@@ -108,11 +109,11 @@ theorem extended_separationPreserved_off_exceptional
 /-- One null exceptional set is removed before quantifying over all pairs
 and all real times. No uncountable union of fixed-time exceptions is taken. -/
 theorem extended_separationPreserved_ae
-    (input : Proposition45AlexanderRegularityInput reading context extended truncated)
-    (contacts : input.ExtendedContactRegularity) :
+    (input : Proposition45AlexanderRegularityInput reading context extended truncated) :
     ∀ᵐ z0, ExtendedSeparationPreserved (extended.certificate z0) := by
-  filter_upwards [measure_eq_zero_iff_ae_notMem.mp input.exceptional_null] with z0 hz0
-  exact input.extended_separationPreserved_off_exceptional contacts z0 hz0
+  filter_upwards [input.toAERegularityInput.ae_allExtendedCertificates_separationPreserved]
+    with z0 preserved
+  exact preserved (extended.certificate z0)
 
 /-- The original non-strict domain is preserved by every trajectory in the
 same regular initial set, including all later collision-time values. -/
@@ -129,24 +130,92 @@ theorem extended_nonoverlap_off_exceptional
 /-- AE-selected preservation of `D_N`, with the initial membership premise
 and all later times inside a single initial-state AE quantifier. -/
 theorem extended_nonoverlap_ae
-    (input : Proposition45AlexanderRegularityInput reading context extended truncated)
-    (contacts : input.ExtendedContactRegularity) :
+    (input : Proposition45AlexanderRegularityInput reading context extended truncated) :
     ∀ᵐ z0, Boltzmann.Nonoverlap epsilon z0 → ∀ t : ℝ≥0,
       Boltzmann.Nonoverlap epsilon ((extended.certificate z0).trajectory t) := by
-  filter_upwards [measure_eq_zero_iff_ae_notMem.mp input.exceptional_null] with z0 hz0
-  exact input.extended_nonoverlap_off_exceptional contacts z0 hz0
+  filter_upwards [input.extended_separationPreserved_ae] with z0 preserved
+  intro initial t i j hij
+  apply preserved i j hij 0 t bot_le
+  simpa only [(extended.certificate z0).initial] using initial i j hij
 
 /-- Both assertions of Remark 4.2 hold together outside the same one null
 set. This asserts nothing about selected certificates on that exceptional set. -/
 theorem extended_separation_and_nonoverlap_ae
-    (input : Proposition45AlexanderRegularityInput reading context extended truncated)
-    (contacts : input.ExtendedContactRegularity) :
+    (input : Proposition45AlexanderRegularityInput reading context extended truncated) :
     ∀ᵐ z0, ExtendedSeparationPreserved (extended.certificate z0) ∧
       (Boltzmann.Nonoverlap epsilon z0 → ∀ t : ℝ≥0,
         Boltzmann.Nonoverlap epsilon ((extended.certificate z0).trajectory t)) := by
-  filter_upwards [measure_eq_zero_iff_ae_notMem.mp input.exceptional_null] with z0 hz0
-  exact ⟨input.extended_separationPreserved_off_exceptional contacts z0 hz0,
-    input.extended_nonoverlap_off_exceptional contacts z0 hz0⟩
+  filter_upwards [input.extended_separationPreserved_ae] with z0 preserved
+  refine ⟨preserved, ?_⟩
+  intro initial t i j hij
+  apply preserved i j hij 0 t bot_le
+  simpa only [(extended.certificate z0).initial] using initial i j hij
+
+/-- The original exceptional set together with the internally proved null
+set where arbitrary-start separation fails for some genuine E certificate.
+This explicit enlargement supports pointwise conclusions without a contact
+supplement. Its nullity is a theorem, not an additional input. -/
+def extendedSeparationExceptionalSet
+    (input : Proposition45AlexanderRegularityInput reading context extended truncated) :
+    Set (Boltzmann.Configuration d N) :=
+  input.exceptional ∪ {z0 | ¬ ∀ certificate : ExtendedDynamicsCertificate epsilon z0,
+    ExtendedSeparationPreserved certificate}
+
+/-- The new pointwise regular domain is contained in the original one. -/
+theorem exceptional_subset_extendedSeparationExceptionalSet
+    (input : Proposition45AlexanderRegularityInput reading context extended truncated) :
+    input.exceptional ⊆ input.extendedSeparationExceptionalSet :=
+  Set.subset_union_left
+
+/-- The explicit enlargement remains a single initial-state null set,
+using the proved all-certificate AE theorem and the original Alexander input. -/
+theorem extendedSeparationExceptionalSet_null
+    (input : Proposition45AlexanderRegularityInput reading context extended truncated) :
+    volume input.extendedSeparationExceptionalSet = 0 := by
+  apply measure_eq_zero_iff_ae_notMem.mpr
+  filter_upwards [measure_eq_zero_iff_ae_notMem.mp input.exceptional_null,
+    input.toAERegularityInput.ae_allExtendedCertificates_separationPreserved]
+    with z0 outside preserved
+  rintro (exceptional | failure)
+  · exact outside exceptional
+  · exact failure preserved
+
+/-- Every genuine E certificate preserves separation off the explicit
+enlarged exceptional set; this does not assert the conclusion on the old
+set's complement alone. -/
+theorem allExtendedCertificates_separationPreserved_off_extendedSeparationExceptionalSet
+    (input : Proposition45AlexanderRegularityInput reading context extended truncated)
+    (z0 : Boltzmann.Configuration d N)
+    (outside : z0 ∉ input.extendedSeparationExceptionalSet)
+    (certificate : ExtendedDynamicsCertificate epsilon z0) :
+    ExtendedSeparationPreserved certificate := by
+  have preserved : ∀ candidate : ExtendedDynamicsCertificate epsilon z0,
+      ExtendedSeparationPreserved candidate :=
+    Classical.not_not.mp (fun failure => outside (Or.inr failure))
+  exact preserved certificate
+
+/-- The same originally selected trajectory preserves non-strict separation
+outside the explicitly enlarged null set, without supplementary geometry. -/
+theorem extended_separationPreserved_off_extendedSeparationExceptionalSet
+    (input : Proposition45AlexanderRegularityInput reading context extended truncated)
+    (z0 : Boltzmann.Configuration d N)
+    (outside : z0 ∉ input.extendedSeparationExceptionalSet) :
+    ExtendedSeparationPreserved (extended.certificate z0) :=
+  input.allExtendedCertificates_separationPreserved_off_extendedSeparationExceptionalSet
+    z0 outside (extended.certificate z0)
+
+/-- The original selected trajectory preserves the closed `D_N` off the
+same enlarged null set, for every later time including collision endpoints. -/
+theorem extended_nonoverlap_off_extendedSeparationExceptionalSet
+    (input : Proposition45AlexanderRegularityInput reading context extended truncated)
+    (z0 : Boltzmann.Configuration d N)
+    (outside : z0 ∉ input.extendedSeparationExceptionalSet)
+    (initial : Boltzmann.Nonoverlap epsilon z0) (t : ℝ≥0) :
+    Boltzmann.Nonoverlap epsilon ((extended.certificate z0).trajectory t) := by
+  intro i j hij
+  apply input.extended_separationPreserved_off_extendedSeparationExceptionalSet
+    z0 outside i j hij 0 t bot_le
+  simpa only [(extended.certificate z0).initial] using initial i j hij
 
 end Proposition45AlexanderRegularityInput
 

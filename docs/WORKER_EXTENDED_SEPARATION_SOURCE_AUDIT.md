@@ -66,66 +66,62 @@ separation persistence nor the desired domain invariant. Its statement makes
 sense for overlapping initial configurations and does not replace them by
 points of `D_N`.
 
-## Explicit external regularity boundary for E-dynamics
+## Closed external regularity boundary after mainline C482
 
-The positive finite-horizon proof uses two independent regularity facts:
+The existing Alexander input remains explicit. No extra E contact-matching
+field is required by the completed AE theorem. Mainline proves a weaker
+geometric fact internally: at an actual collision, no third particle is in
+radius contact with either participant, uniformly over finite genuine
+E histories outside one initial null set.
 
-1. The actual collision-time set on the closed horizon is finite.
-2. The actual active contacts form a matching at the relevant times.
+The deterministic theorem
+`ExtendedDynamicsCertificate.separated_on_finite_horizon_of_noThirdContact`
+uses actual collision finiteness and that actual-event geometry. The
+AE theorem `ae_allExtendedCertificates_separationPreserved` supplies the
+geometry from `BareExtendedEventThirdContactExclusion.lean` and transfers
+finite collision counts from the Alexander-selected trajectory to every
+E certificate using the existing same-rule uniqueness field. It does not
+require matching of all contacts. The ordinary Alexander thesis geometry
+described above provides source context, not an additional premise in the
+completed interface.
 
-The existing `Proposition45AlexanderRegularityInput` provides the first fact
-on every bounded horizon, off one common exceptional null set for its SAME
-selected E-realization. It also provides well-definedness and uniqueness.
-It does not contain the second fact, and finite collision counts do not
-imply the second fact.
+The old total input's `toAERegularityInput` conversion selects exactly the
+same E certificate. The three adapted AE separation/non-overlap theorems
+therefore use only that existing input. The original input contains E/T
+well-definedness, finite collision counts, and fixed-time nullity; unused
+T fields remain visible in its type. No BFK or desired E/T conclusion is
+introduced as a new premise.
 
-The supplemental input is therefore explicitly the **E-dynamics extension
-of Alexander's singular-contact avoidance**, corresponding to the proof
-method invoked by Appendix A, p. 187. It requires, for the same chosen E
-certificates and the same common exceptional set, matching active contacts
-at every nonnegative time. The thesis supplies the ordinary-dynamics source
-geometry; extending that avoidance result to overlapping E-dynamics in all
-`d >= 2` remains an external mathematical premise. The paper does not print
-this matching formulation verbatim. The worker does not claim to derive it
-from the existing finite-count interface or to formalize the transfer of
-Alexander's argument.
+Legacy finite and pointwise lemmas requiring `ActiveContactsFormMatching`
+or `ExtendedContactRegularity` remain sufficient conditional results.
+They are not used by the strengthened AE interfaces, and their additional
+hypotheses are no longer residual obligations of this task.
 
-The original regularity package and this supplemental premise must be
-supplied jointly with a common null set. This is not a theorem that any
-previously chosen exceptional set already contains all singular-reaching
-initial states. The extension premise must remain visible in every AE
-separation and AE domain-preservation result.
+## Internal proof content and exceptional-set quantifiers
 
-No supplemental premise says that a pair stays separated, gives a barrier
-inequality, assumes a per-interval distance conclusion, or assumes an E/T
-transport, semigroup, comparison, or cluster theorem. Those conclusions
-cannot be hidden inside the external regularity boundary.
+The actual elastic law gives outgoing separation of a colliding pair.
+For a touching noncolliding pair, actual-event third-contact exclusion
+rules out a jump caused by another collision involving either participant.
+Their continuous velocities and the original E gate then force the
+outgoing radial sign. For a proposed crossing from distance greater than
+the diameter, position continuity produces a contact inside a collision-free
+interval, where the same E gate excludes the crossing. Finite concatenation
+retains the non-strict inequality, both endpoints, time zero, and incoming
+event values.
 
-## Internal proof content and quantifier order
+One initial AE quantifier precedes every certificate, particle pair, and
+starting/query time. The non-overlap corollary starts at time zero on that
+same certificate. Fixed-time nullity is not unioned over uncountably many
+times, and no new trajectory is selected.
 
-On a finite regular horizon, actual collision-free motion is affine by the
-certificate's derived free-flight theorem. Position continuity supplies
-closed endpoints, while actual outgoing limits determine the slope after a
-collision. For the colliding pair, equation (1.2) reverses the incoming
-radial sign. The matching condition ensures that another contacting pair
-cannot share a participant of that collision. This is the geometric reason
-that the endpoint step can be proved using the actual equations.
+For a pointwise adapter, let Z be the original exceptional set and let F
+be the set of initial states where some genuine E certificate fails
+separation. Mainline proves F null. The adapter defines Z' = Z union F and
+proves Z' null, then states pointwise separation and original closed D_N
+preservation on its complement. It does not assert that the original Z
+already contained F. This explicit enlargement is the only change to the
+pointwise regular domain.
 
-The finite argument must keep time zero, equality at the diameter, and both
-closed endpoints. The non-strict pre-collisional gate is unchanged. Actual
-grazing collisions are excluded internally by the combination of the
-elastic identity update, one-sided continuity, and the required velocity
-discontinuity; the definition is not changed to a strict gate.
-
-After applying the finite theorem on every bounded horizon, the common null
-set is removed once. The resulting AE quantifier precedes all original
-particle labels and all starting and query times. Fixed-time collision
-nullity is never unioned over an uncountable time set. The corollary for
-`D_N` applies separation to every distinct pair starting at time zero of the
-SAME certificate. No trajectory is reselected and no incoming event value
-is replaced by an outgoing representative.
-
-The optional E/O comparison is a separate task. It requires constructing
-every field of `OriginalHardSphereTrajectory`, including
-`contact_is_collision`, before using original trajectory uniqueness.
-Separation and non-overlap alone do not supply that field.
+No new project axioms or core definitions are added. Subsequent collision
+event measurability and already completed E/O comparison are separate
+from this Remark 4.2 closure.
