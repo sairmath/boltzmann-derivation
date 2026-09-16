@@ -912,6 +912,10 @@ import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
 import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
 import Boltzmann.HardSphere.ExtendedAECommonMeasurableGoodDomain
 import Boltzmann.HardSphere.ExtendedAEFiniteHistoryCoverage
+import Boltzmann.HardSphere.ExtendedAEIntegrableBranchSeries
+import Boltzmann.HardSphere.ExtendedAEPriorityBranchPartition
+import Boltzmann.HardSphere.ExtendedAERawFiberEquivalence
+import Boltzmann.HardSphere.ExtendedAERawFiberTransferIntegral
 import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
 import Boltzmann.HardSphere.ExtendedDynamics
 import Boltzmann.HardSphere.ExtendedFiniteHistoryAlexanderCoverage
@@ -1930,6 +1934,7 @@ import Boltzmann.Molecule.ExtendedReductionWholeWordRigidityAE
 import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
 import Boltzmann.Molecule.FiniteEnumerationOfFinite
 import Boltzmann.Molecule.FixedEndMarkEndpoints
+import Boltzmann.Molecule.GoodDomainBranchFiberEquivalence
 import Boltzmann.Molecule.Governing
 import Boltzmann.Molecule.GoverningGateNaturality
 import Boltzmann.Molecule.GoverningSoundness
@@ -1947,6 +1952,7 @@ import Boltzmann.Molecule.InitialLinkFactor
 import Boltzmann.Molecule.InitialLinkFactorBounds
 import Boltzmann.Molecule.InitialLinkFactorNaturality
 import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
+import Boltzmann.Molecule.IntegrableBranchSeries
 import Boltzmann.Molecule.Isomorphism
 import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
 import Boltzmann.Molecule.Labeling
@@ -2061,6 +2067,7 @@ import Boltzmann.Molecule.OSurgery
 import Boltzmann.Molecule.OneCollisionReductionFixedBottom
 import Boltzmann.Molecule.OvSegment
 import Boltzmann.Molecule.Parent
+import Boltzmann.Molecule.PartialEquivSourceFiberTransfer
 import Boltzmann.Molecule.ParticleLine
 import Boltzmann.Molecule.PhysicalChronologicalCollisionWordBranch
 import Boltzmann.Molecule.PhysicalCollisionWordBranch
@@ -2069,8 +2076,11 @@ import Boltzmann.Molecule.PhysicalInitialClockContactExclusion
 import Boltzmann.Molecule.PhysicalLabelIsomorphism
 import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
 import Boltzmann.Molecule.PhysicalOpenGapCountableWordChoice
+import Boltzmann.Molecule.PhysicalOpenGapPriorityBranches
 import Boltzmann.Molecule.PhysicalOpenGapWordChoice
+import Boltzmann.Molecule.PhysicalOpenGapWordMeasurableRestriction
 import Boltzmann.Molecule.PhysicalOpenGapWordNullImage
+import Boltzmann.Molecule.PhysicalPriorityBranchTransferIntegral
 import Boltzmann.Molecule.PrescribedReductionIsoTransport
 import Boltzmann.Molecule.Proposition104NoTwoOvSegments
 import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
@@ -2090,6 +2100,7 @@ import Boltzmann.Molecule.Remark513OrbitTransport
 import Boltzmann.Molecule.RootDescent
 import Boltzmann.Molecule.RootDescentLabels
 import Boltzmann.Molecule.ScheduledFrontierIndexCut
+import Boltzmann.Molecule.SigmaBranchFiberSummability
 import Boltzmann.Molecule.StrictPrefixCollisionLocality
 import Boltzmann.Molecule.Submolecule
 import Boltzmann.Molecule.TopologicalReduction
