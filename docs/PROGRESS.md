@@ -37287,6 +37287,187 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 482: exact profile intervals and full Euclidean collision geometry (2026-09-16)
+
+Based on verified C481 `ea9bd856d42d53951bd72c086b45b3a2fa1da154`.
+This checkpoint closes the exact time-cell geometry, identifies the
+complete final ray, proves the actual full N-particle Euclidean
+reflection formula and right limit, and derives genuine collision-free
+gaps in the ORIGINAL profile collision enumeration. BFK remains open.
+
+Source mapping: original equations (1.2)--(1.3) and the collision formula
+in (1.14), Definitions 3.7 and 4.1, Remark 4.2 and the COMPLETE
+Appendix A proof of Proposition 4.5, especially item (6), printed
+pages 3--6, 27, 35 and 186--188. Complete relevant context and actual
+upstream APIs were reread. Locked PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1455 proves a genuine common right neighborhood of the SAME actual
+profile at EVERY nonnegative time. Selected pairs stay separated;
+unselected pairs are strictly inside the radius, so position continuity
+keeps each inside locally. Finiteness of the ORIGINAL unordered pair
+carrier gives one common neighborhood. This is not an AE-intersection
+argument. Zero, cuts and empty profiles remain. The actual cell always
+has a strictly later member and has no greatest element. If bounded
+above, its supremum is excluded; no nonemptiness is assumed for this
+exclusion because a hypothetical membership supplies it.
+
+C1456 combines that result with the already derived attained least
+time and order connectedness. Every realized bounded fiber equals
+EXACTLY Ico(firstProfileTime, sSup(actual cell)); an unbounded fiber
+equals EXACTLY Ici(firstProfileTime). The unbounded case never treats
+the default unbounded NNReal supremum as a physical endpoint.
+Neither a cell shape nor endpoint closure is an input.
+
+C1457 gives an explicit continuous linear coordinate equivalence from
+original particle-vector functions to PiLp 2 with the Euclidean kinetic
+metric. The original sup-norm space is NOT claimed isometric to it.
+Forward and inverse readers retain every particle, and full position
+and velocity charts use these literal coordinates.
+
+The actual pair normal has blocks +normal, -normal and spectator zeros.
+Its inner product with full velocity is the ORIGINAL relative normal
+velocity coefficient; for distinct labels and a physical unit normal,
+its squared norm is TWO, not one. The EXISTING full configuration
+collision update is exactly V - (2*inner(V,n)/norm(n)^2)*n.
+Positions and all spectator velocities are preserved. Composing
+actual admissibility's full outgoing configuration limit with chart
+continuity proves that this reflected full Euclidean velocity is the
+genuine outgoing right limit. The incoming path value is not replaced,
+including at zero. No billiard record or supplied reflection law is used.
+
+C1458 defines the literal maximum of positive pair-transition times,
+with zero when there are no cuts. No cut occurs in (last,time], so the
+actual profile is constant for the ENTIRE future. If last is positive,
+an actual pair attains it and belongs to the final profile, proving
+that profile's derived first time is exactly last; the zero case is
+handled by the nonnegative clock. The WHOLE final cell is Ici(last).
+Never-separated pairs need not enter it, the final profile need not
+be nonempty, and this maximum is not claimed a last collision time.
+
+C1459 sorts the ORIGINAL closed-horizon profile fiber by its exact
+cardinality. Its event reader and range preserve the actual collision
+predicate, closed horizon and literal profile. Any actual collision
+between two fiber events belongs to the same fiber, by actual cell
+order connectedness; its horizon bound comes from the later event.
+Consecutive sorted indices therefore contain no intervening actual
+collision of ANY pair, not merely no listed or selected collision.
+Zero, horizon and cut events remain as endpoints. No extra-event,
+nonempty-profile, orientation or collision-free-gap premise is supplied.
+
+Frozen inventory: FIVE modules, 676 lines / 34079 bytes; 34 public
+declarations, exactly 6 DEF and 28 THM, no private declarations.
+C1456 ONLY retargets its C1455 scratch import (+9 bytes);
+the other FOUR promotions are byte-identical to final scratch.
+
+- C1455: `Boltzmann/HardSphere/SeparatedProfileRightNeighborhood.lean`; 125 lines / 6321 bytes;
+  SHA-256 `b8a122a13470b611cb8f890b7e89b75dafdd01df2d630f09b433093fb9eea5fd`; 5 public.
+- C1456: `Boltzmann/HardSphere/ExactSeparatedProfileIntervals.lean`; 79 lines / 3614 bytes;
+  SHA-256 `a8d39cc3092dddc071cf194898a80190780ceebbb4613a5a98293cfb0ba2d5bc`; 2 public.
+- C1457: `Boltzmann/HardSphere/EuclideanConfigurationCollisionReflection.lean`; 205 lines / 10534 bytes;
+  SHA-256 `beb4b84edef169d6b20d995586a191672e3ccc14be765c0e097213f2dd96b118`; 16 public.
+- C1458: `Boltzmann/HardSphere/FinalSeparatedProfileRay.lean`; 123 lines / 5771 bytes;
+  SHA-256 `44ee84da1ced3994ed2225c1e448007f39a136d13299abe3296b47f0141500fc`; 5 public.
+- C1459: `Boltzmann/HardSphere/ProfileCollisionConsecutiveGaps.lean`; 144 lines / 7839 bytes;
+  SHA-256 `bda721c6f82f56c6e70002f93451e5d58d366fc73b67dced8cf6f39d814178cf`; 6 public.
+
+Exact public names, registered once in source order in both registries:
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfile_eventuallyEq_right`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_Ico_separatedPairProfile_eq`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_gt_separatedPairProfile_eq`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfileTimeCell_not_isGreatest`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfileTimeCell_csSup_not_mem`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfileTimeCell_eq_Ico_of_bddAbove`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfileTimeCell_eq_Ici_of_not_bddAbove`
+- `Boltzmann.HardSphere.particleVectorL2Equiv`
+- `Boltzmann.HardSphere.particleVectorL2Equiv_apply`
+- `Boltzmann.HardSphere.particleVectorL2Equiv_symm_apply`
+- `Boltzmann.HardSphere.configurationEuclideanVelocity`
+- `Boltzmann.HardSphere.configurationEuclideanPosition`
+- `Boltzmann.HardSphere.configurationEuclideanVelocity_apply`
+- `Boltzmann.HardSphere.configurationEuclideanPosition_apply`
+- `Boltzmann.HardSphere.configurationPairNormal`
+- `Boltzmann.HardSphere.configurationPairNormal_apply`
+- `Boltzmann.HardSphere.inner_configurationPairNormal`
+- `Boltzmann.HardSphere.norm_sq_configurationPairNormal`
+- `Boltzmann.HardSphere.configurationEuclideanVelocity_collisionUpdate_sub`
+- `Boltzmann.HardSphere.configurationEuclideanVelocity_collisionUpdate_specular`
+- `Boltzmann.HardSphere.configurationEuclideanPosition_collisionUpdate`
+- `Boltzmann.HardSphere.continuous_configurationEuclideanVelocity`
+- `Boltzmann.HardSphere.AdmissibleTrajectory.tendsto_configurationEuclideanVelocity_specular_of_collisionAtPair`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.lastPairTransitionTime`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.le_lastPairTransitionTime`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfile_eq_last_of_le`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedProfileFirstTime_lastProfile`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.finalSeparatedPairProfileTimeCell_eq_Ici`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.collisionTimeProfileFiberTime`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.collisionTimeProfileFiberTime_spec`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_collisionTimeProfileFiberTime_iff`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.strictMono_collisionTimeProfileFiberTime`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.mem_collisionTimeProfileFiber_of_collision_between`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.collisionFreeInterval_profile_adjacent`
+
+Strict verification and ownership:
+
+C1455 ROOT46093, C1456 ROOT76713 and C1459 ROOT60595 were
+ACTUALLY reaped exit 0 with empty logs and no proof repair.
+C1458 ROOT4369 exposed only Finset function inference and dependent
+rewriting. Explicit id, a maximum change/rw and a calc preserving the
+SAME final-profile expression repaired exactly three proof sites.
+Final ROOT51868 was ACTUALLY reaped exit 0, log empty.
+Reversing those sites restores 115 lines / 5428 bytes, SHA-256
+`2d86868c366a2e21da2ee06272094c22bbf09b5b382038c27fcdf01f66947c4a`.
+
+C1457 ROOT22680 exposed a default-heartbeat elaboration timeout in
+a manually expanded PiLp.single sum and scalar simp issues; ROOT9415
+left only scalar arithmetic. The final repair uses the existing finite
+sum simplifier, norm_num with inner_add_left, and removes two unused
+simp arguments. NO resource limits or trust options were raised.
+Final ROOT67188 was ACTUALLY reaped exit 0, log empty.
+Exactly four proof-site reversals recover 214 lines / 11055 bytes,
+SHA-256 `66cc7d23d2bd576b48f0e45aa1265a6052d063367edded84d2470459dbeef149`.
+All public statements, carriers and assumptions are unchanged.
+Independent full-source and exact repair-delta QA passed.
+
+The COMPLETE preceding production umbrella plus ALL FIVE final
+scratch modules passed ROOT32036, ACTUALLY reaped exit 0, log empty.
+Production ROOT98033 was ACTUALLY reaped exit 0, completing 11356
+jobs. All five production oleans were absent before the unchanged-
+project external strict build. Each actual command for all FIVE modules
+and umbrella had trust=0, warningAsError=true and autoImplicit=false;
+all six were freshly built. The strict log has 14799 lines / 5532580
+bytes, SHA-256
+`69dc41c6e98c9bf3a767d9dc657646019998473a9e1f9c2d133ebfc2c34f3b0e`.
+Read-only audits verify freezes, import-only promotion and all 34 dual
+registrations. Final repository gates are required before checkpointing;
+their actual receipt is recorded in the commit message without later
+mutation of the verified document bytes.
+
+Next: actual full phase propagation and the genuine pair-wall normal
+derivative, then finite fixed-subcollection Euclidean reflection data.
+The first incoming boundary reflection and the closed query event
+must be counted. The actual left germ of a new profile can violate a
+NEWLY selected constraint of a disjoint separating pair, even when
+the colliding pair itself separated earlier. Thus neither a two-sided
+table germ nor omission of an initial reflection is justified.
+Ordinary BFK does not automatically give the arbitrary-subcollection,
+counted-initial-reflection endpoint contract. That geometric theorem
+remains separate; the existing field assuming the FINAL E bound must
+not discharge it circularly. No G0 or complete numbered main result
+is claimed. C481's actual per-profile bounds remain explicit conditions.
+
+Arbitrary selected-oracle identification, the CURRENT zero-layer
+first-band obstruction, raw T AE-measurability, measurable event coding,
+physical indicators, full head/tail recursion and Proposition 7.5's
+integral equality remain. Theorem 1 is not closed. C470 lattice/Step 3
+beyond dimensions 2,3,4, physical (5.14)/(5.59), truncation isolation,
+full history permutation/covariance, full (5.61), quantitative (5.46),
+Proposition 5.16, fixed-end/sign and Section-11 P11.24 coefficient one
+remain. Alexander/BFK are explicit inputs, never axioms.
+No extra worker merge, branch deletion or push. Protected work-split
+changes and external worktrees remain untouched.
+
 ## CYCLE 481: actual fixed-profile cells, incoming boundaries and exact collision partition (2026-09-16)
 
 Based on verified C480 `0246b7ae289afc0c10a7e907d984c82b8b03b0f7`.
