@@ -37287,6 +37287,161 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 421: actual raw transport and proved allowed-prime locality (2026-09-15)
+
+Based on verified C420 `883af4e`, this milestone proves actual RAW
+ambient transport equals its genuine ordered component composition, and
+DISCHARGES the existing allowed-prime factor-locality predicate for every
+supplied retained boundary. The latter is not a new named hypothesis:
+it follows from actual trajectory locality and proved witness independence.
+
+- C1097 evaluates each original component transportOperator directly as
+  its raw fiber sum at the proved one-layer duration. The complete
+  ordered-kernel theorem applies with weight 1, using finite raw fibers
+  derived from the existing realization fields. The output is one genuine
+  dependent Pi sum with the literal paper-order replacement fold, on both
+  one-based and original normalized configurations. No sign or reduction
+  indicator is removed from a signed identity; this is a direct raw proof.
+- C1099 derives arbitrary-input ambient raw summability from constant-1
+  summability, then joins the actual ambient fiber equivalence, C1097 and
+  the existing full configuration reconstruction. The SAME context-derived
+  family from C1091 supplies every component operator. Typed full-reader
+  congruence retains the exact dependent fibers. The resulting equality
+  holds for arbitrary input, with no new factorization or convergence
+  assumption. Original semantic restriction closure, universal local
+  well-definedness and strong ambient raw summability remain explicit.
+- C1098 first proves equality of edge-interaction events at arbitrary
+  selected fixed contexts when both initial configurations agree on the
+  two cluster supports. Their actual partial and composed trajectories
+  agree. A dependent package transports the full reductions, particle-line
+  match, no-unexpected-precollision clauses, composed admissibility,
+  edge-piece windows, actual pair and governing-history event. The already
+  proved reduction-witness independence then compares the transported
+  target context with the independently selected actual target context.
+  No naturality of the context-selection function is assumed.
+- Each actual allowed-prime factor therefore depends only on the union of
+  its two original reconstructed cluster particle sets. Both cluster-event
+  truth values are preserved by those same restrictions. If either event
+  fails, the original neutral noninteraction value 1 remains. Proved
+  cluster-support containment enlarges this to retained ambient locality.
+  The final theorem concludes the EXISTING
+  Definition510Equation529AllowedPrimeFactorLocality predicate for every
+  supplied boundary, with no additional locality or physics premise.
+
+Two obsolete comments in ExactPenroseEquation529RetainedCarrierFactors
+are corrected to acknowledge the new theorem and its exact route. The
+explicit predicate remains for dependency layering and existing callers.
+No import, declaration, statement, proof or mathematical token in that
+existing module is changed; no import cycle is introduced.
+
+Locked source: arXiv:2408.07818v3, Definition 5.3(3), Definition 5.7 and
+equation (5.10), printed pp. 38--42; Proposition 5.10's complete Penrose
+construction, especially (5.22), (5.29) and the disconnected-component
+argument on p. 45; Definition 5.14 and Proposition 5.16, pp. 49--54.
+The full relevant context and actual trajectory, interaction and factor
+APIs were read. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All three final scratch modules passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and default resources, with empty final logs.
+Independent full source/API QA passed. C1097 replaces the obsolete scratch
+kernel import with its byte-identical production module and simplifies
+the goal before applying the same raw formula, preserving its statement.
+Those changes reverse exactly to its saved original. C1098 and C1099
+compiled unchanged. Production changes only C1099's one import, +9 bytes.
+
+The boundary itself is still supplied, not constructed from a physical
+split. Actual selected-forest/component restriction, deleted-cluster and
+joined-pair docking, and identification of component AL-prime index fibers
+remain. The associated field of a retained (5.29) boundary still needs
+alignment with the actual context-derived flow used by the new raw theorem.
+Factorwise pair-support locality is not the whole component product law.
+
+There is also a separate exact source gap: the current truncated product
+has ONE Unit-indexed certified overlap-order factor requiring a full
+associated reduction of the full-set truncated partial trajectory. The
+literal paper order refers to pair-composed deleted-cluster trajectories.
+The existing order-factor identification Claim contains choice independence
+and a support-relative equivalence between these different objects, and
+is not proved here. C420's prescribed associated indicator product does
+not identify this different truncated trajectory family or split its
+single certified factor into component factors.
+
+Next partition the ORIGINAL factor carriers by actual component ownership,
+then prove exact same-forest restriction/docking and the certified/paper
+order bridges. No arbitrary local forest or constant representative weight
+may replace those objects. Physical (5.14)/(5.59), every-permutation
+compatibility, single-root covariance beyond fixed-root (5.15), full (5.61),
+quantitative (5.46), operator/L1 and Proposition 5.16 remain open.
+Preserve first-layer decoder/source-convention distinctions and valid
+later-layer/covered results. Prescribed history/Footnote-6, fixed-end/sign
+and bad-initial null-image gaps remain. Original Bol-seminorm/Step-3 still
+requires d <= 4 coverage despite all-dimensional pointwise Gaussian bounds.
+No Proposition 7.5, Proposition 7.2 or Theorem 1 closure is asserted.
+Workers and the protected work-split edit are untouched; no push or reset.
+
+New production freeze: 712 lines / 39,676 bytes; eight public theorems,
+three private theorems, no definitions or private carrier abbreviations.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514OrderedRawComponentTransport.lean` | 189 | 10663 | `cef1c6b304262325165fe00c92c2a7fc99c164fbcef056b94f744a6c26dc08c4` |
+| `Boltzmann/HardSphere/Definition529AllowedPrimePairSupportLocality.lean` | 378 | 21174 | `ecb159b9778345fc4628eba21798bc5eaa304ac531ed501ca057712f0d1f4c76` |
+| `Boltzmann/HardSphere/Definition514ActualRawOperatorComposition.lean` | 145 | 7839 | `f7b34c3b1bd573da763f4c517cf895fd55a95a459739744cc461b76c6ff16236` |
+
+Comment-only touched module:
+`Boltzmann/HardSphere/ExactPenroseEquation529RetainedCarrierFactors.lean`,
+418 lines / 20,326 bytes; SHA256
+`8654b312f399e86dbae3392942dc9855be9ef42653e4c10547e2be6e944ec599`.
+Its pre-refresh SHA256 is
+`a01ce4bf92a0e5198d62a48e6b4e27d209acf368ff84e1a2fb85ea61b28eef5c`.
+
+Exact new public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514PaperRawComponentLifts_arbitraryInput`
+- `Boltzmann.HardSphere.definition514PaperNormalizedRawComponentLifts_arbitraryInput`
+- `Boltzmann.HardSphere.definition57FixedInteractionContext_edgeInteraction_iff_of_pairRestrictions_eq`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedAllowedPrimeAmbientFactor_dependsOnly_pairSupport`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedAllowedPrimeAmbientFactor_dependsOnly_ambient`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeFactorLocality_proved`
+- `Boltzmann.HardSphere.definition514RawFlowFiberSummable_of_constantSummable`
+- `Boltzmann.HardSphere.definition514ActualRawTransport_eq_orderedComponentLifts`
+
+C421 preflight and independent saved-blob receipt:
+
+- Base commit: `883af4efe3704242aca689ea9bef45158772b3f3`.
+- Reviewed staged tree: `b7cec1c17b8bfe8c975f34417c5d55f988d353a9`.
+- All three new modules, the comment-only touched module and the umbrella
+  passed strict trust-zero Lean, warnings as errors, autoImplicit false
+  and default resources; all five logs are empty and the process was reaped.
+- Stable-stage preflight passed all ten checks: 10,607 build jobs,
+  1,951 modules, 1,952 trust-audited Lean files, 4,052 internal import edges,
+  13,654 public axiom-audit declarations and 15,807 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight process was reaped with exit zero. Its log is
+  `/tmp/boltzmann-c421.CN3qqM/verify-preflight.log`;
+  838 lines / 78,932 bytes; SHA256
+  `cfb0cc1dbc77d6c6db13dcb70f343dd3471c2cba01db7052d060257742f7fb9f`.
+- Independent immutable saved-blob QA verified eleven paths, three new
+  source hashes, 712 lines / 39,676 bytes, eight public theorems and three
+  private theorems. Both registries are exact and duplicate free.
+  C1099's sole production import substitution recovers reviewed scratch,
+  adding nine bytes. The existing module has identical noncomment tokens.
+  The four sections are identical; historical documents recover exactly
+  except the authorized current operational frontier.
+- Actual raw ambient transport now equals its full ordered component
+  composition under unchanged restriction, well-definedness and strong
+  summability hypotheses. The actual original allowed-prime factor-locality
+  predicate is proved for every supplied boundary without a locality premise.
+  No boundary existence, full truncated multiplier factorization, certified
+  versus paper order identification, or full Penrose identity is inferred.
+- The protected 41-line work-split edit remains unstaged and byte-identical.
+  Both external workers remain untouched; their independent progress is
+  not included in this checkpoint. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-only delta QA precede local commit.
+
 ## CYCLE 420: actual ambient associated transport as ordered component operators (2026-09-15)
 
 C420 preflight and independent saved-blob receipt:
