@@ -1445,6 +1445,7 @@ import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteFinal
 import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteLower
 import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteStructure
 import Boltzmann.Molecule.Cutting.ToyLayerSource
+import Boltzmann.Molecule.Cutting.ToyLayerSourcePredicates
 import Boltzmann.Molecule.Cutting.ToyLayerTemporalComponents
 import Boltzmann.Molecule.Cutting.ToyLineCycle
 import Boltzmann.Molecule.Cutting.ToyLineCycleOwner
