@@ -39,12 +39,15 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderExtendedFiniteFibers.lean` | `b0d6bc032f735a8bba8a6eba25be556e3b7b9bec28a7736db2cc4be8300be73b` |
 | `AlexanderExtendedIncomingRecognition.lean` | `80e12963c219fcfc4d71daf3f3d69afb4181a884827ba763caa6e5d3003ca06c` |
 | `AlexanderExtendedLocalFiniteness.lean` | `5fb060f88e8e660aa53ed50b99e277cceb2fb7eb6793a914e93c77ec13b5315f` |
+| `AlexanderExtendedMeasuredPartition.lean` | `5dd40d29a456c541659d52f167ceaa215e7b5c559cdbc92324eb07272412f73b` |
 | `AlexanderExtendedNullImages.lean` | `1c31670b7f574e56e75ba279830889a778aa445f9f005e7c2c3ab60984bce68b` |
 | `AlexanderExtendedOneChronology.lean` | `9e1ad2da929a5eb592a1d254c994ef61ce0d5b2be387f3d6ba48eef0a85f22dd` |
 | `AlexanderExtendedOneVolume.lean` | `a129e5699334706aa94d200a29ca5b813429025ad2208acde49d60771c012424` |
+| `AlexanderExtendedOriginalSignedAgreement.lean` | `e8cb802e34b01e475d91e43bd803bb6758e75539affb820c8655a955c8b9bb70` |
 | `AlexanderExtendedOutgoingRecognition.lean` | `a49dee137247d6c89c0e67285ae54b27d1dff4671d05cd744733433790bbdb10` |
 | `AlexanderExtendedSemigroup.lean` | `5e8407557d9c5687bf0b3552c11218b2d05174fd73b18e3c2523d5798e595c75` |
 | `AlexanderExtendedSeparation.lean` | `f1b83f18b61aed84f43ef74e12661911c5d4c5181fd6426c4097d2d6488034a6` |
+| `AlexanderExtendedSignedIntegral.lean` | `eeaa7963ff36f6f8f8656570c3549f4daee7a255b88aa001e60bda1a2b10ebbc` |
 | `AlexanderExtendedTimeShift.lean` | `62b27ead07b6fae9ef044508438cf6e41bdabcfba8c1eee2b203f22b73acffcf` |
 | `AlexanderExtendedZeroChronology.lean` | `7ee7ff612f052c27ca47f0a72358a15fa34880f5a7b74ffbd5698b05d9d63129` |
 | `AlexanderExtendedZeroVolume.lean` | `2018c7f1861057439428f053c5859b3631f76081664ec9d297bf8d9fb10b099e` |
@@ -182,6 +185,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderOriginalOutgoingGluing.lean` | `b0782edf6f6e8039d4bd9f1503866023982c4c18c07437871f3d723d8a75ad3c` |
 | `AlexanderOriginalOutgoingRegularity.lean` | `45f86e28c5e50550846aa7b8c209ecbbf53d6cdba45b430e843134b59eeecbf2` |
 | `AlexanderOriginalRealTimeFlow.lean` | `3a0238b5d08be429075310e2675b1ec504aef6c648926c4280a6def46c35fe0d` |
+| `AlexanderOriginalRealTimeNullImages.lean` | `1172b756c1817178c590bba125e9898d55da400b855fca8e3ab553960da827f8` |
 | `AlexanderOriginalRealTimeVolume.lean` | `03845168b5dc7f799c9ae4c344b1e0f73e98db29fdd7856981b6511aa7965657` |
 | `AlexanderOriginalReverseCandidate.lean` | `183176501bbd00b07609d1018ef442ffddea9f793663e34cdecfb800d7af02aa` |
 | `AlexanderOriginalReverseComparison.lean` | `d512166d4db4ba716d725b344326748ab4b6cfe64317e1d449d1795c2629b7ec` |
@@ -220,6 +224,11 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderRegularTransfer.lean` | `8b654be124bf5d4b85f0bc25ed8d5ccd02962783d3f8301de2de3cf283edc382` |
 | `AlexanderSaltationDeterminant.lean` | `083a29ebddedf00b7997a71598b927706ada726282fe57ac573593099233ca08` |
 | `AlexanderSeparationContinuation.lean` | `11ab9af2372f177861d84008214534afb3b4eacb07f96cbf4595810c38587821` |
+| `AlexanderSignedFiberPartition.lean` | `b026ed740541ce165f45b4b3d63dc15b899b6d55208425cc2856eb85f608a14a` |
+| `AlexanderSignedLocalChangeOfVariables.lean` | `1f7dc528b22f3f0d7d832f3c1739f468c4d9380f80d4c47028c4c4cefe9ea2f6` |
+| `AlexanderSignedPartitionIntegration.lean` | `77c283d5d73b4eb65b4eb2da3aa5e33f454013d5c99666300101bea412d2cd39` |
+| `AlexanderSignedRepresentativeCongruence.lean` | `d307ec61d0e4c93f90c049a948643db185abeeea3f39efd8e83d46d276984b1d` |
+| `AlexanderSignedSeriesIntegrability.lean` | `c7dcefafdcd21ed8e7404debe3f8ee83f92c3c3f7a181c507ecf651e157ff43c` |
 | `AlexanderSignedTransfer.lean` | `6cc07884d2612ca9991805f4fc62d0a762959dc9c56f21636f6bd6d5d1bc3d67` |
 | `AlexanderSmoothPartialTransition.lean` | `bb8a62ace35b479c6e5e2501e9753485e66880040685681e43bb19e26b766bec` |
 | `AlexanderTwoSidedRegularSet.lean` | `7eb81908f455c6ba1fe828ac1010f47906bff43d03226c4e90a936a2d41cef0f` |
@@ -250,6 +259,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `BFKReflectionLength.lean` | `c57e593db8cce8c4f15e6424b8cabeddb00062539f0574c1b2362eeec47fb63b` |
 | `BFKTrajectoryNormalization.lean` | `c02d25c93bd75f99593668fca3772c05201d26ba3be5dc554ec0f071d4ee47de` |
 | `BFKTriangleExcess.lean` | `ef9c642d7bd6d4c6d789c9aea617c9e7ca4dc44608477dd46a13e233e64de7a3` |
+| `BFKZeroDeflectionTagCounterexample.lean` | `ff2b921261d8b86b335cde350c08a009a70d441d05e30803dd9565571a04c70f` |
 
 ## AlexanderActiveContactEnumeration.lean
 
@@ -499,6 +509,10 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ExtendedDynamicsCertificate.satisfiesBFKCollisionBound` — [source](../Boltzmann/HardSphere/AlexanderExtendedLocalFiniteness.lean#L139)
 - `Boltzmann.HardSphere.ExtendedDynamicsCertificate.satisfiesExtendedCollisionBound` — [source](../Boltzmann/HardSphere/AlexanderExtendedLocalFiniteness.lean#L148)
 
+## AlexanderExtendedMeasuredPartition.lean
+
+- `Boltzmann.HardSphere.exists_measurable_partition_alexanderExtendedInvariantFlow` — [source](../Boltzmann/HardSphere/AlexanderExtendedMeasuredPartition.lean#L27)
+
 ## AlexanderExtendedNullImages.lean
 
 - `Boltzmann.HardSphere.volume_forwardRawWord_image_inter_of_null` — [source](../Boltzmann/HardSphere/AlexanderExtendedNullImages.lean#L31)
@@ -518,6 +532,12 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.alexanderExtendedInvariantFlowMap_eq_oneCollisionBranch_of_domain` — [source](../Boltzmann/HardSphere/AlexanderExtendedOneVolume.lean#L30)
 - `Boltzmann.HardSphere.ae_alexanderExtendedInvariantFlowMap_eq_oneCollisionBranch_on_domain` — [source](../Boltzmann/HardSphere/AlexanderExtendedOneVolume.lean#L45)
 - `Boltzmann.HardSphere.aemeasurable_map_alexanderExtendedInvariantFlowMap_oneCollisionDomain` — [source](../Boltzmann/HardSphere/AlexanderExtendedOneVolume.lean#L64)
+
+## AlexanderExtendedOriginalSignedAgreement.lean
+
+- `Boltzmann.HardSphere.alexanderOriginalAmbientFlowOperatorReal` — [source](../Boltzmann/HardSphere/AlexanderExtendedOriginalSignedAgreement.lean#L31)
+- `Boltzmann.HardSphere.phaseFiberSumReal_alexanderOriginalRealTimeFlow` — [source](../Boltzmann/HardSphere/AlexanderExtendedOriginalSignedAgreement.lean#L39)
+- `Boltzmann.HardSphere.alexanderExtendedOriginalFlowOperatorReal_ae_eq` — [source](../Boltzmann/HardSphere/AlexanderExtendedOriginalSignedAgreement.lean#L65)
 
 ## AlexanderExtendedOutgoingRecognition.lean
 
@@ -549,6 +569,10 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.contactRegular_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderExtendedSeparation.lean#L152)
 - `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separationPreserved_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderExtendedSeparation.lean#L169)
 - `Boltzmann.HardSphere.ExtendedDynamicsCertificate.nonoverlap_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderExtendedSeparation.lean#L180)
+
+## AlexanderExtendedSignedIntegral.lean
+
+- `Boltzmann.HardSphere.integrable_integral_alexanderExtendedInvariantFlowOperatorReal` — [source](../Boltzmann/HardSphere/AlexanderExtendedSignedIntegral.lean#L33)
 
 ## AlexanderExtendedTimeShift.lean
 
@@ -1731,6 +1755,12 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.alexanderOriginalRealTimeTrajectory_spec` — [source](../Boltzmann/HardSphere/AlexanderOriginalRealTimeFlow.lean#L108)
 - `Boltzmann.HardSphere.realTimeOriginalHardSphereTrajectory_existsUnique_ae` — [source](../Boltzmann/HardSphere/AlexanderOriginalRealTimeFlow.lean#L120)
 
+## AlexanderOriginalRealTimeNullImages.lean
+
+- `Boltzmann.HardSphere.alexanderOriginalRealTimeFlow_inverse` — [source](../Boltzmann/HardSphere/AlexanderOriginalRealTimeNullImages.lean#L24)
+- `Boltzmann.HardSphere.alexanderOriginalRealTimeFlow_mapsTo_nonoverlap` — [source](../Boltzmann/HardSphere/AlexanderOriginalRealTimeNullImages.lean#L31)
+- `Boltzmann.HardSphere.volume_image_alexanderOriginalRealTimeFlow_of_null` — [source](../Boltzmann/HardSphere/AlexanderOriginalRealTimeNullImages.lean#L46)
+
 ## AlexanderOriginalRealTimeVolume.lean
 
 - `Boltzmann.HardSphere.alexanderOriginalRealTimeFlow` — [source](../Boltzmann/HardSphere/AlexanderOriginalRealTimeVolume.lean#L32)
@@ -2039,6 +2069,35 @@ lines. External source scope and remaining proof obligations are recorded in
 
 - `Boltzmann.HardSphere.separation_of_continuous_of_contact_right_interval` — [source](../Boltzmann/HardSphere/AlexanderSeparationContinuation.lean#L27)
 
+## AlexanderSignedFiberPartition.lean
+
+- `Boltzmann.HardSphere.localPhaseFiberUnionEquiv` — [source](../Boltzmann/HardSphere/AlexanderSignedFiberPartition.lean#L22)
+- `Boltzmann.HardSphere.localPhaseFiberSumReal_iUnion` — [source](../Boltzmann/HardSphere/AlexanderSignedFiberPartition.lean#L44)
+- `Boltzmann.HardSphere.localPhaseFiberSumReal_eq_full_of_notMem_image_compl` — [source](../Boltzmann/HardSphere/AlexanderSignedFiberPartition.lean#L66)
+
+## AlexanderSignedLocalChangeOfVariables.lean
+
+- `Boltzmann.HardSphere.localPhaseFiberSumReal` — [source](../Boltzmann/HardSphere/AlexanderSignedLocalChangeOfVariables.lean#L22)
+- `Boltzmann.HardSphere.localPhaseFiberSumReal_apply_of_injOn` — [source](../Boltzmann/HardSphere/AlexanderSignedLocalChangeOfVariables.lean#L27)
+- `Boltzmann.HardSphere.localPhaseFiberSumReal_eq_zero_of_notMem_image` — [source](../Boltzmann/HardSphere/AlexanderSignedLocalChangeOfVariables.lean#L37)
+- `Boltzmann.HardSphere.localPhaseFiberSumReal_indicator_image` — [source](../Boltzmann/HardSphere/AlexanderSignedLocalChangeOfVariables.lean#L45)
+- `Boltzmann.HardSphere.integrable_integral_localPhaseFiberSumReal_of_unitJacobian` — [source](../Boltzmann/HardSphere/AlexanderSignedLocalChangeOfVariables.lean#L56)
+- `Boltzmann.HardSphere.norm_localPhaseFiberSumReal_of_injOn` — [source](../Boltzmann/HardSphere/AlexanderSignedLocalChangeOfVariables.lean#L88)
+
+## AlexanderSignedPartitionIntegration.lean
+
+- `Boltzmann.HardSphere.summable_localPhaseFiberSumReal_of_disjoint` — [source](../Boltzmann/HardSphere/AlexanderSignedPartitionIntegration.lean#L29)
+- `Boltzmann.HardSphere.integrable_integral_phaseFiberSumReal_of_countable_partition` — [source](../Boltzmann/HardSphere/AlexanderSignedPartitionIntegration.lean#L46)
+
+## AlexanderSignedRepresentativeCongruence.lean
+
+- `Boltzmann.HardSphere.localPhaseFiberSumReal_eq_full_of_supported` — [source](../Boltzmann/HardSphere/AlexanderSignedRepresentativeCongruence.lean#L25)
+- `Boltzmann.HardSphere.localPhaseFiberSumReal_ae_eq_of_maps_ae_eq` — [source](../Boltzmann/HardSphere/AlexanderSignedRepresentativeCongruence.lean#L44)
+
+## AlexanderSignedSeriesIntegrability.lean
+
+- `Boltzmann.HardSphere.integrable_real_tsum_of_summable_integral_norm` — [source](../Boltzmann/HardSphere/AlexanderSignedSeriesIntegrability.lean#L25)
+
 ## AlexanderSignedTransfer.lean
 
 - `Boltzmann.HardSphere.phaseFiberSumReal` — [source](../Boltzmann/HardSphere/AlexanderSignedTransfer.lean#L30)
@@ -2346,3 +2405,7 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.BFK.triangleExcess_nonneg` — [source](../Boltzmann/HardSphere/BFKTriangleExcess.lean#L25)
 - `Boltzmann.HardSphere.BFK.norm_increment_mul_le` — [source](../Boltzmann/HardSphere/BFKTriangleExcess.lean#L29)
 - `Boltzmann.HardSphere.BFK.triangleExcess_le_mul_of_dist_le_infDist` — [source](../Boltzmann/HardSphere/BFKTriangleExcess.lean#L54)
+
+## BFKZeroDeflectionTagCounterexample.lean
+
+- `Boltzmann.HardSphere.BFK.exists_arbitrarily_many_zeroDeflection_contact_tags` — [source](../Boltzmann/HardSphere/BFKZeroDeflectionTagCounterexample.lean#L32)

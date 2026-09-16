@@ -10,6 +10,19 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The continuation after `9b1dff8` freezes the SAME invariant E all-preimage
+operator on full ambient volume. Its disjoint measurable branch partition
+and actual Jacobians are constructed, not assumed. Signed integrability
+is proved from summable branch norm integrals before exchanging sum and
+integral. The E/O comparison retains supported input and non-strict
+nonoverlap; raw-map AE equality is combined with BOTH null-image theorems.
+The zero-deflection BFK countermodel has arbitrarily many optional contact
+tags but no velocity change at any tag. It does not relabel tags as actual
+events or refute the genuine-reflection bound. All twelve strict checks,
+ten individual builds and the unchanged full ten-check gate pass, with
+immutable evidence in the source/handoff record. Truncated semantics and its
+integral law are not consequences of the completed E statements.
+
 The continuation after `29590af` freezes actual E zero/one recognition,
 recursive finite-word domains and their exact geometric image measures.
 The fixed-horizon cover keeps free endpoints and geometric pair uniqueness

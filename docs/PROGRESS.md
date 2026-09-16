@@ -1,5 +1,26 @@
 # Progress log
 
+## 2026-09-15: actual signed E integral continuation
+
+Checkpoint `9b1dff876af82b021f8f5b5b0d0eaabd2bf2081c` is pushed with
+exact remote confirmation and both identities `sairmath <math@sair.foundation>`.
+The actual E measurable partition, signed fiber decomposition, summable
+norm-integral argument and global signed integral theorem pass strict
+compilation. Ten new modules with 23 public declarations also include
+the E/O signed restricted-support comparison and a BFK zero-deflection
+tag countermodel. All ten strict source checks and exact-once registration
+pass in the 246-module, 1,411-declaration inventory. All twelve strict
+actual-path checks, all ten individual builds and the unchanged ten-check
+full gate passed. The gate exited zero in 334.158 seconds, with 10,291 build
+jobs, 10,636 axiom-audited declarations and 12,789 blueprint declarations.
+Immutable evidence is retained in the source/handoff record. The BFK source
+aggregation distinguishes the proved corrected collision theorem from
+the formally refuted boundary clause and zero-deflection counting ambiguity.
+The final E integral statement introduces no replacement
+physical or analytic premise. The full supplied-TeX task remains OPEN,
+especially source-exact truncated/prescribed history and cluster semantics
+and the truncated integral analogue.
+
 ## 2026-09-15: verified actual E finite branches and global regularity
 
 The verified chronology checkpoint `29590af2cd24af877291459b8cef9c97a1409c2c`
