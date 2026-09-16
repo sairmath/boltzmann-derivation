@@ -662,7 +662,16 @@ complete strict manifest SHA256 is
 `bd3cebc13ba2632b9e92087e1decd6e213ec2ce9439c83c782a1158abec7a3b1`.
 Independent reviews cover global maximal carriers, native particle events,
 translation, concatenation, event separation and actual spatial separation.
-The full project verification is pending at this staged source checkpoint.
+All ten stages of `bash scripts/verify.sh` passed at
+`c917ee575b24cf0ff45cae6d7bbc7690d6e16b6c`: 10,503 build jobs,
+1,847 umbrella modules, 1,848 audited Lean files, 3,771 internal import edges,
+13,963 axiom-audited declarations, 16,116 blueprint declarations, and 20
+documentation files with 315 local links. Only `Classical.choice`,
+`Quot.sound`, and `propext` were used; the absent optional Examples target
+was explicitly skipped. Full-verification log SHA256:
+`e5c96a599d6514e2c880d42e8a82f679de654ec53d9e4016747a9d4512dacc51`.
+The final status-only update is followed by source, registry, branch-scope
+and clean-tree checks in `FINAL_POSTCHECK.txt`.
 
 Checkpoint 035 adds six production modules and eight explicit public names,
 for 290 Toy modules and 1,869 public declarations. All six production paths
