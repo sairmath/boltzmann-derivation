@@ -12784,6 +12784,10 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelIIOutputGoodThirtyThree
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelIIOutputGoodThirtyThree_shape
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelIIOutputGoodThirtyThree_upper_le
+#print axioms Boltzmann.Molecule.RawIncidence.ToyGoodThirtyThreeA.closure
+#print axioms Boltzmann.Molecule.RawIncidence.ToyGoodThirtyThreeB.closure
+#print axioms Boltzmann.Molecule.RawIncidence.ToyGoodThirtyThree.closure
+#print axioms Boltzmann.Molecule.RawIncidence.ToyAllThirtyThreeGood.closure
 #print axioms Boltzmann.Molecule.toy_definition73SerialOutput_velocity_distance_ge_neg_coefficient
 #print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.toy_top_velocity_distance_ge_neg_coefficient
 #print axioms Boltzmann.Molecule.RawIncidence.toy_allThirtyThreeGood_of_collision_coefficient
@@ -13495,6 +13499,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.ToyPathSequence.candidateEmptyLines_ne
 #print axioms Boltzmann.Molecule.ToyPathSequence.candidateEmptyLines_no_upper_atom
 #print axioms Boltzmann.Molecule.ToyPathSequence.candidate_noTwoOvSegments
+#print axioms Boltzmann.Molecule.ToyPathSequence.candidate_actual_reader_open_input_family
 #print axioms Boltzmann.Molecule.ToyPathSequence.candidate_pairedCrossBonds_add_two_le
 #print axioms Boltzmann.Molecule.ToyPathSequence.candidate_original_no_loss_bound_fails
 #print axioms Boltzmann.Molecule.ToyPathSequence.candidate_parent_event_stage_lt

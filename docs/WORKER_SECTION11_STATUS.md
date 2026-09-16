@@ -27,6 +27,9 @@ original carriers and selected maxima; it does not replace the missing
 unit-coefficient conclusion. Checkpoint 048 places the complete cross-bond
 deficit directly at the actual successive maxima, with the same source
 parameters and unchanged quantifier order.
+Checkpoint 049 constructs a measurable branch of the same literal Q from
+an open good neighborhood of the actual reader, retaining goodness on the
+entire selected support rather than selecting only the reader singleton.
 
 This is a checked countermodel to that finite structural implication.
 Checkpoint 038 constructed a complete actual associated topological reduction
@@ -39,7 +42,7 @@ transport preserves the complete reader pointwise.
 
 For any supplied genuine source initial-value identity and strictly positive
 initial density, the same original literal Q is positive at this actual
-reader. Its measurable singleton/complement split has a nonempty selected
+reader. A measurable neighborhood/complement split has a nonempty selected
 support that is all-good throughout. The source density assumptions are
 explicit; this is not a claim to construct all Section 4--5 dependencies.
 
@@ -1376,7 +1379,66 @@ the precise retrieval limitation. A genuinely new applicable premise or a
 revised text must be checked before it can affect the remaining proof.
 The bounded primary-source report is included in the checkpoint 048 evidence.
 
+### Actual open good source-input branch (checkpoint 049)
+
+`ToyPathCandidateOpenInput.candidate_actual_reader_open_input_family`
+composes the actual-reader goodness construction with the original literal
+source Q. Fixed m and tau precede eta; a chosen positive perturbation u
+precedes gap; all later source parameters and epsilon follow those choices.
+The supplied actual associated reduction uses exactly that source epsilon
+and tau, its original event-index clock, and the strict original time domain.
+The theorem constructs the good open reader neighborhood U; it does not
+assume U or its goodness as new premises.
+
+Given the genuine source initial-value identity and strictly positive initial
+density, Q is positive at the actual reader. The original reader chart pulls
+U back to a measurable cell. Its indicator branch and complementary branch
+are measurable and sum pointwise to the same Q. The actual reader belongs to
+the entire selected support, which satisfies the original support-wide good
+conditions with fixed witnesses. Openness is stated for U in reader space;
+the original cell is stated to be measurable. The complement and unsplit Q
+are not asserted good. This theorem accepts a supplied actual reduction;
+its construction remains in the previously proved reduction family. No
+positive collision measure, nonzero integral or prescribed-flow identity is
+claimed.
+
+Fresh independent reviews checked Definitions 3.1--3.20, the 9.7-to-6.2
+application, the entry to Sections 10--11, the authors' complete toy-algorithm
+notes and the relevant strategy notes. The source does not first delete
+all tree components. Its factorization rule allows a single upper root
+containing a lower input particle. A boundary line crossing is not an upper
+atom or a two-atom bond. The later 12.12/12.15 argument explicitly selects
+upper-atom lines and excludes bad partners with a loss; its different
+carrier and coefficient cannot replace the unchanged 11.24 assertion.
+
+`ToyGoodnessClosure` extends each original A/B goodness condition and the
+all-cuts condition from a reader set to its topological closure. The proof
+retains the same atom/end witnesses and the same A alternative before
+extending the non-strict inequalities through closed superlevel sets of
+continuous coordinate distances and absolute time differences. It makes no
+positivity assumption on epsilon and no new topological assumption on a
+reader chart. Applied to the selected reader-image support, it also gives
+goodness on that set's closure. It does not identify the image of an
+arbitrary chart-preimage closure with that closure.
+
+These checks did not find a semantic error excluding the native candidate.
+The original unit-coefficient obstruction remains; neither generic 10.4 nor
+literal 11.24 is marked complete. Evidence is retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-049`.
+
 ## Verification and commit records
+
+Checkpoint 049 adds two production modules and five explicit public names,
+for 386 Toy modules and 2,107 public declarations. Both new files passed
+trust-zero, warnings-as-errors, autoImplicit-false compilation with zero
+diagnostics. All preceding 384 source hashes and strict records are unchanged.
+Both public registries and the umbrella include the new modules. Strict
+manifest SHA256:
+`ffdca3e2f3f10151a431cf7fff1cee78ac65b7e6176d852bad517650430e74e6`.
+Complete verification for this checkpoint is pending at this integration
+commit; its exact source commit, result and log hash will be recorded after
+the run. The final status-only update will be followed by source/log, scope,
+registry and clean-tree checks. Literal coefficient-one 11.24 remains unclosed.
 
 Checkpoint 048 adds one production module and one explicit public name,
 for 384 Toy modules and 2,102 public declarations. The new file passed
@@ -1761,7 +1823,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 384 production modules below declare 2102 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 386 production modules below declare 2107 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -2334,6 +2396,17 @@ Boltzmann.Molecule.RawIncidence.toyFreeAssociatedReader_time
 Boltzmann.Molecule.RawIncidence.toyModelIIOutputGoodThirtyThree
 Boltzmann.Molecule.RawIncidence.toyModelIIOutputGoodThirtyThree_shape
 Boltzmann.Molecule.RawIncidence.toyModelIIOutputGoodThirtyThree_upper_le
+```
+
+### ToyGoodnessClosure.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyGoodnessClosure.lean) | SHA256: `933ec3a5175e8cf0db167142c803559d0b9c8a4f55f90fb7db3445d473d48e69`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyGoodThirtyThreeA.closure
+Boltzmann.Molecule.RawIncidence.ToyGoodThirtyThreeB.closure
+Boltzmann.Molecule.RawIncidence.ToyGoodThirtyThree.closure
+Boltzmann.Molecule.RawIncidence.ToyAllThirtyThreeGood.closure
 ```
 
 ### ToyGoodnessCollision.lean
@@ -4074,6 +4147,14 @@ Boltzmann.Molecule.ToyPathSequence.candidateEmptyLines_no_upper_atom
 
 ```text
 Boltzmann.Molecule.ToyPathSequence.candidate_noTwoOvSegments
+```
+
+### ToyPathCandidateOpenInput.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateOpenInput.lean) | SHA256: `bc909f7b8277436e8a4478aae2dd8b2d1353fa3ad6b5fc36587b002af9927f6d`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_actual_reader_open_input_family
 ```
 
 ### ToyPathCandidatePairCount.lean
