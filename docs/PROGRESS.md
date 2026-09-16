@@ -1,5 +1,40 @@
 # Progress log
 
+## 2026-09-16: source component recollision and prescribed event carriers
+
+The physical-line checkpoint is pushed as
+`e4c77edb8eb466d09b425f98c94ee9a3b9466290`. The continuation constructs
+the actual raw bond/line component equivalence, retaining isolated empty
+lines, and derives exact circuit-rank equality. Canonical complete-component
+restriction preserves literal oriented bond graphs. For actual C-molecules,
+singleton restriction gives component recollision equal to atoms minus
+particle lines plus one; exact source cluster fibers transport this to
+Definition 5.7's bond-based quantity. Prescribed reduction events separately
+embed into the literal retained ambient atoms, yielding finite closed and
+strict collision bounds, and equality for a C-only realized target.
+The actual physical graph isomorphism then identifies source cluster
+particle/collision counts and C-only bond recollision with incoming physical
+Euler excess, retaining global admissibility and terminal collision freedom.
+For the concrete physical particle-count rule the resulting source cluster
+particle cap and nonnegative bond recollision cap follow, conditional on
+that genuine C-molecule reduction and collision-free horizon.
+The final capstone removes the collision-free horizon restriction: proved
+global finiteness constructs a later strict observation with exactly the
+original CLOSED events. A time-identity equivalence and genuine graph
+isomorphism preserve the terminal event and transport the physical invariant
+back to the original source cluster. No event-gap premise remains.
+No cardinality-created identity, new oracle or assumed physical count is
+used. Arbitrary prescribed-history realization and the source gate/endpoint
+comparison remain open. Exact hypotheses and validation are retained in
+the source/handoff record; full supplied-TeX completion is not claimed.
+All eleven modules and both aggregate Lean files pass actual-path strict
+checks on unchanged bytes. The 77 declarations are registered exactly once;
+all eleven individual real builds pass. Full unchanged verification exits
+zero in 213.788 seconds: 10,335 build jobs, 1,680 trust-audited files,
+10,910 axiom-audited declarations and 13,063 blueprint declarations.
+Only the three permitted standard axioms occur. Immutable evidence and
+source hashes are retained in the source/handoff and declaration records.
+
 ## 2026-09-16: physical line-particle bijection and collision endpoints
 
 The verified incoming-graph checkpoint is pushed as

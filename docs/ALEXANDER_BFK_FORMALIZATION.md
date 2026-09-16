@@ -10,6 +10,133 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Literal source recollision excess after `e4c77ed`
+
+The physical-line checkpoint is committed and pushed as
+`e4c77edb8eb466d09b425f98c94ee9a3b9466290`. This continuation translates
+the source's bond-based recollision quantity, keeping its actual carriers.
+
+`AlexanderRawBondLineRank` proves that atoms on a certified particle line
+are connected by their actual parent bonds. Line-graph connectivity then
+reflects atom/bond connectivity. The existing source map is a genuine
+equivalence from raw bond components PLUS isolated atomless lines to raw
+line-graph components. The per-line path count consequently yields exact
+global bond/line circuit-rank equality. The hypotheses are precisely
+`LinePathWellFormed` and the two top/bottom port laws; O-atoms are allowed
+in this RAW identity. No component map is inferred from cardinalities.
+
+`AlexanderSourceComponentCarriers` identifies collision-only line-graph
+components with the actual deleted-cluster quotient. The induced line and
+C-atom fiber maps preserve literal identities. `AlexanderCMoleculeCollisionGraph`
+then identifies complete components when the molecule is actually C-only.
+`AlexanderComponentRestrictionBondGraph` maps the bonds induced on selected
+complete components to the canonical restriction's literal raw bonds;
+its graph isomorphism preserves both temporal sides and parallel bonds.
+`AlexanderCMoleculeComponentRecollision` uses the existing CONSTRUCTED
+canonical singleton restriction. Its component equivalence precedes the
+count of one component; atom and line counts follow their carrier
+equivalences. It proves the integer formula
+`component recollision = component atoms - component particle lines + 1`.
+An atom-free component retains its one empty particle line and has rank zero.
+
+`AlexanderExactClusterExcess` transports that formula through the existing
+exact bond-graph comparison to Definition 5.7's public exact-cluster
+recollision number. Actual C-atom and line fibers identify the corresponding
+collision-graph component, so its circuit rank is equal to the source bond
+rank. This requires `LabeledMolecule` well-formedness and actual `IsCMolecule`;
+it is not asserted for a general O-deleted skeleton without its further bridge.
+
+`AlexanderExactClusterPhysicalBridge` identifies the source's exact line
+and C-atom finsets with the literal collision-graph fibers, then uses the
+previous physical graph isomorphism. For every C-only source cluster its
+bond recollision number is the actual physical incoming Euler excess;
+its particle count and collision count also agree on genuine carriers.
+Every cluster obtains a literal line anchor, including an isolated particle.
+The physical bridge retains global `AdmissibleTrajectory`, the genuine
+`TopologicalReduction` and explicit terminal collision freedom when the
+closed event carrier is compared to the strict incoming graph. It does
+not assert that this terminal premise holds at a collision observation.
+
+`AlexanderExactClusterTruncatedBounds` applies the existing physical
+invariant for the concrete particle-count history rule. Every exact
+C-cluster of a genuine reduction at a collision-free horizon has particle
+number at most `Lambda` and source bond recollision number in `[0, Gamma]`.
+The only threshold restriction is `1 <= Lambda`; the physical certificate
+retains dimension at least two, positive diameter and Euclidean laws.
+The two derived finite enumerations enumerate the SAME actual time subtype;
+their equality is proof-independent, not an added finiteness assumption.
+This is a conditional source-cluster numerical theorem, not a construction
+of arbitrary source histories or identification of the two gate variants.
+
+The final capstone `truncatedExactCluster_closed_bounds` REMOVES terminal
+collision freedom. `AlexanderClosedIncomingEventEquiv` constructs a later
+observation `S > H` from the already proved finite actual collision set:
+take the least collision after `H`, or any later time if there is none.
+Thus actual events at or before `H` are exactly those strictly before `S`.
+An event AT `H` is retained; an event AT `S` is excluded. The equivalence
+fixes every actual time and oriented physical witness, on the SAME raw
+trajectory. `AlexanderClosedReductionGraphIso` assembles it with the proved
+line bijection and unordered endpoint law. The reduction remains at `H`;
+no extension of its molecular carrier to `S` is claimed. Literal component
+fiber maps give counts and excess at the chosen physical observation `S`.
+The physical certificate supplies global finiteness and its invariant at
+`S`, so neither an event-gap oracle, a finite-carrier premise nor a
+collision-free endpoint remains in the final source-cluster bound.
+
+`AlexanderPrescribedReductionCollisionCount` separately proves the exact
+carrier-count step of the preliminary lemma. An actual prescribed
+topological reduction plus a genuine `AtomSubmoleculeRealization` gives an
+event-time-preserving injection of CLOSED collision occurrences into the
+literal retained ambient atoms. Finiteness follows from the existing event
+equivalence. Hence the count is at most the retained count and then at most
+the ambient atom number. For a C-only target the map is an equivalence and
+the first count is equal. STRICT incoming events have a separate embedding
+and count bound, with no terminal-collision-free premise. These theorems do
+not construct the supplied certificates from arbitrary prescribed histories.
+
+The remaining prescribed-history obligation is unchanged: earlier events
+must be realized by the completed atom subset at the last collision, with
+the fresh enabled atom accounting for the last event, even if the subsequent
+view is `outsideAmbient`. No total first-band oracle is assumed. The source
+history construction, strict-prefix realization and printed atom-count
+versus particle-count gate issue are not closed by these count lemmas.
+The complete supplied-TeX objective remains OPEN.
+
+The next bounded prescribed step is a genuine fresh-event append injection:
+from a realized predecessor at `R`, an actual collision-free open interval
+`(R,T)`, and the selected completed set at `T`, map earlier events into the
+retained atoms and the actual collision at `T` to the fresh enabled atom.
+Freshness separates the images, giving the closed count at most
+`completed.card + 1`, then at most the ambient atom number. This local
+statement still requires construction of the incoming-prefix realization;
+it must not be advertised as the final arbitrary-history count theorem.
+The exact current-interface obstruction is visible in existing lemmas:
+`prescribedLayerIndex_eq_zero_of_lt_tau` and `view_eq_empty_of_zeroLayer`
+force the selected completed set to be empty in the first band. If an
+earlier actual collision exists, its carrier cannot embed in that empty
+set. The expanded gate provides pointwise freshness, not a transition law
+connecting completed views across events. The correct missing construction
+must be addressed directly, not inserted as a total semantic-oracle field.
+
+All eleven new modules and both aggregate Lean files pass
+actual-path trust-zero, warnings-as-errors, autoImplicit-false compilation
+on matching unchanged bytes. Their 77 public declarations are registered
+exactly once in the 290-module, 1,685-declaration task inventory.
+The [thirteen strict checks](ALEXANDER_BFK_SOURCE_CLUSTERS_STRICT.json)
+and [eleven individual real builds](ALEXANDER_BFK_SOURCE_CLUSTERS_BUILDS.json)
+retain source and compiler-output hashes. The unchanged full ten-check
+gate exits zero in 213.788 seconds: 10,335 build jobs, 1,679 modules,
+1,680 trust-audited Lean files, 3,478 internal import edges, 10,910
+axiom-audited declarations and 13,063 blueprint declarations. Only
+`Classical.choice`, `Quot.sound` and `propext` occur. The absent optional
+examples target is explicitly skipped. The [verbatim verification output](ALEXANDER_BFK_SOURCE_CLUSTERS_VERIFY.log)
+and [runner result](ALEXANDER_BFK_SOURCE_CLUSTERS_VERIFY.json) are immutable
+evidence. Final documentation-only evidence links are checked again after
+capture. Both supplied TeX files, the verification script and protected
+parallel modules remain unchanged. Commit identity is `sairmath` with
+`math@sair.foundation`; the SSH account is independently confirmed as
+`sairmath`. The full supplied-TeX objective remains OPEN.
+
 ### Physical line bijection after `33ac16b`
 
 The actual incoming-graph checkpoint is committed and pushed as
