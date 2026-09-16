@@ -7,46 +7,39 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
-C441, based on verified C440 `ed19d91`, upgrades genuine finite-contact
-nullity to exact restricted-volume preservation for every fixed actual
-collision word. A measurable time selector is DERIVED from the existing
-strict incoming-radius graph and equals every actual contact witness.
-The collision map retains the original state-dependent time and normal.
+C442, based on verified C441 `2c8d83b`, bounds the actual collision word
+of every reduction prefix by its processed original atom count. The
+fixed physical-query version retains the actual incoming convention,
+closed endpoints, original line labels and BOTH real-clock charts.
 
-The actual contact kernel gives outgoing domination. Collision followed
-by velocity reversal is an involution ON the incoming domain; pushing
-the same measure inequality twice gives equality, without subtracting
-infinite measures. The collision target remains the reversal PREIMAGE
-of that domain, not an assumed invariant domain.
+Finitely many actual label bijections and bounded words recover finitely
+many physical initial configurations for each fixed query/output.
+This is a finite predecessor SET, not a finite certificate collection
+or unrestricted raw-flow fiber. The exact bare/labeled associated
+indicator therefore yields finite support and summability for EVERY
+real input. AE congruence for both existing signed and unsigned operators
+now supplies those summability proofs automatically, with one output-AE
+quantifier before all densities. No indicator is removed.
 
-Exact original two-line/complement charts lift this identity to ALL lines.
-The actual branch has inverse reversal--collision--reversal. Finite words
-compose on their exact nested source/target sets; both maps and domains
-are measurable, and restricted volume is preserved. A bidirectional
-theorem identifies source-admissible words with the ORIGINAL finite
-collision relation, including zero steps. No word-existence premise.
+Next derive the exact restricted branch-fiber transfer formula and its
+integral identity from C441's genuine restricted-volume preserving word.
+Measurable chronological branch gates, actual selected-flow coverage,
+source-prescription compatibility and support measurability remain open;
+finite endpoint candidates alone do not establish these properties.
+The legacy universal RAW summability field and distinct raw PAPER
+operator are unchanged. No full L1 estimate or numbered result closure.
 
-Next derive a bounded word length from an ACTUAL reduction's atom count.
-Finite original labels and bounded words may then yield finite exact
-supported fibers and automatic associated-series summability. This is
-not yet proved. Chronological branch gates, measurable selected-flow
-coverage, source-prescription compatibility and the full integral law
-remain separate. C440's exact supported AE congruence does not remove
-the molecule indicator or transfer to the distinct raw PAPER operator.
-
-The new external worker owns actual E-separation persistence and its
-non-overlap corollaries under explicit Alexander regularity, on a separate
-C439-based worktree. BFK/Alexander may be explicit source-exact parameters,
-never project axioms or assumed E/T conclusions. Existing cutting workers
-remain separate. Root continues the collision/operator route.
+The independent E-separation worker owns the actual separation barrier
+and non-overlap corollaries, with only source-exact BFK/Alexander inputs.
+Existing cutting workers remain separate. Root continues collision and
+operator proofs; all three external worktrees are protected.
 
 Physical (5.14)/(5.59), actual truncation isolation, prefix-rule restriction,
 selected uniqueness, Footnote-6 history, every-permutation compatibility,
 single-root covariance, full (5.61), quantitative (5.46), operator/L1 and
 Proposition 5.16 remain open. Preserve C-only/new-boundary scopes,
 first-layer decoder, fixed-end/sign and original Bol-seminorm/Step-3
-d <= 4 gaps. No numbered main-result closure. Preserve the unrelated
-work-split edit. No push.
+d <= 4 gaps. Preserve the unrelated work-split edit. No push.
 ## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
@@ -14679,6 +14672,163 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 442: bounded actual collision words and automatic supported summability (2026-09-16)
+
+Based on verified C441 `2c8d83bbbc4b2ebc05f8ce1b3476f9f585496cc0`.
+Actual reductions now give collision words bounded by the ORIGINAL atom
+count, including at a fixed physical query. Finitely many actual line
+labelings and bounded words give a FINITE set of possible physical
+predecessors. Consequently the existing exact associated-molecule
+indicator makes every real input's supported transport series summable.
+The two public AE congruence theorems now use DERIVED summability.
+No unrestricted raw-flow summability, measurable selected-flow partition
+or L1 integral law follows from this result.
+
+Production source map and exact scope:
+
+- C1210, `Boltzmann/Molecule/AssociatedReductionBoundedCollisionWord.lean`:
+  direct induction on the actual scheduled prefix appends its current
+  ordered DISTINCT original line pair for C and skips the actual O
+  identity, including grazing. Word length is at most the processed atom
+  count; membership in the exact word source and the SAME actual frontier
+  output are proved together. The terminal reader gives the bottom/top
+  version, retaining all original lines, including atom-free lines.
+  This bound is not inferred from arbitrary finite reachability.
+- C1211, `Boltzmann/Molecule/AssociatedReductionPhysicalQueryCollisionWord.lean`:
+  the actual strict-past chronological prefix and exact edge time cells
+  identify a bounded word at EVERY FIXED query in the original closed
+  window. The actual reduction's own labeling and original real-clock
+  origin transport both endpoints. At equal event times the existing
+  incoming convention is preserved. No strict-domain or regularity
+  premise is added; no all-time union of exceptional sets is taken.
+- C1212, `Boltzmann/Molecule/AssociatedReductionFinitePredecessors.lean`:
+  for fixed original normalized molecule, layer width, query and physical
+  output, every actual initial configuration belongs to a finite union
+  over original line/particle bijections and words of bounded length.
+  Each candidate is recovered by the exact word inverse and the SAME
+  initial/query charts. Their inverse identities are used only on the
+  proved actual source. Nonpositive diameter admits no reduction, by
+  its own positive-diameter field. There is no positive-dimension premise.
+  Certificate collections and molecule isomorphism fibers are not
+  asserted finite; no trajectory selection is assumed measurable.
+- C1213, `Boltzmann/HardSphere/ExactAssociatedTransportAutomaticSummability.lean`:
+  bare and labeled exact predicates supply actual reduction certificates
+  for the SAME prescribed trajectory. A nonzero original indicator
+  summand implies that predicate; its actual initial/output configuration
+  lies in C1212's finite predecessor set. Subtype-value injectivity gives
+  finite support on the original flow-preimage carrier, hence summability
+  for EVERY real-valued input. No input integrability is needed.
+  The private soundness helper is instantiated by the actual bare
+  certificate or the labeled certificate's reduction field.
+- C1214, `Boltzmann/HardSphere/ExactAssociatedTransportAutomaticAECongruence.lean`:
+  for positive dimension and diameter, AE-equal input multipliers give
+  ONE output-AE statement before EVERY density, simultaneously for the
+  unsigned and signed existing exact supported operators. Both product
+  summability arguments are supplied by C1213, not independent hypotheses.
+  The supplied flow, duration, sign and molecule indicator are unchanged.
+
+Source fidelity and boundaries:
+
+Locked arXiv:2408.07818v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 3.7--3.8 and 3.22, Remark 3.24 and Appendix A
+(printed pp. 27--28, 32--33 and 186--188) motivate the finite collision
+branch representation and supported transport. Definitions 5.3/5.7
+retain their original molecule indicator and associated operator.
+This cycle proves the stated finite-predecessor and supported-series
+facts; it does not identify every selected trajectory with a reduction
+or close Proposition 4.5, Proposition 5.16, or a numbered main result.
+
+Five modules contain 607 lines / 32,023 bytes and exactly eight public
+theorems, with no public definitions. Two private theorems occur:
+C1210's word append identity and C1213's supported-series soundness helper.
+Promotion changes only scratch imports, by +7/+7/+7/+7/+9 bytes.
+Both registries contain every exact public name once; the umbrella
+imports all five modules.
+
+Frozen production SHA256 values:
+
+- `Boltzmann/Molecule/AssociatedReductionBoundedCollisionWord.lean`: `46949eb883612be7a390f44ef734e7bc913810b444b851a5e240dbdacab6f013`
+- `Boltzmann/Molecule/AssociatedReductionPhysicalQueryCollisionWord.lean`: `0dc3c43c6dbecd4b5bf94617e76104810ed946228486c46e4dfd4948ba284f40`
+- `Boltzmann/Molecule/AssociatedReductionFinitePredecessors.lean`: `4795c5f4695234ba04487f1bd42a26fd45a1e5a4ee34e6bcf5a3e20430de4ec9`
+- `Boltzmann/HardSphere/ExactAssociatedTransportAutomaticSummability.lean`: `e04d3c2d44803040d0123f457086cd966194ac3db091c2d447a46561b9c1973b`
+- `Boltzmann/HardSphere/ExactAssociatedTransportAutomaticAECongruence.lean`: `e07626cd8a4be456b007154329ee2c6653cabfe062c59b042fab01476d56aad9`
+
+Verification and current frontier:
+
+Scratch sequence 77748 was root-reaped exit zero with all five logs EMPTY,
+using trust zero, warnings as errors, autoImplicit false and default
+resources. Every final scratch received independent FULL source/API QA.
+C1214 received a pre-compilation proof-only clarification: its two
+supported-product summability arguments are named explicitly, rather
+than left as metavariables. The exact +8-line/526-byte change was checked
+independently and changed no statement, hypothesis or representation.
+Strict production/umbrella checks, staged preflight, receipt-inclusive
+gates and a fresh immutable ACK remain mandatory before checkpoint.
+
+The next independent collision/operator step is an exact inverse-branch
+fiber sum and restricted-volume integral formula. That local result must
+not be confused with measurable chronological gates, source-prescription
+compatibility or coverage of a supplied selected physical flow. Arbitrary
+history-dependent governing predicates do not become measurable merely
+because every certified endpoint admits a bounded collision word.
+
+The legacy Definition57AssociatedTransportRealization still carries
+UNRESTRICTED raw summability, which this supported theorem does not fill.
+The independent-deleted-cluster PAPER multiplier is not replaced by the
+associated-molecule indicator. No support measurability, integrability
+of transported functions, raw PAPER AE law or L1 estimate is claimed.
+
+The separate E-separation worker and both cutting worktrees remain
+protected. BFK/Alexander may be explicit source-exact parameters, never
+project axioms or assumed E/T conclusions. Physical (5.14)/(5.59),
+actual truncation isolation, prefix-rule restriction, selected uniqueness,
+Footnote-6 history, every-permutation compatibility, single-root covariance,
+full (5.61), quantitative (5.46), operator/L1 and Proposition 5.16 remain
+open. Preserve first-layer, C-only/new-boundary, fixed-end/sign and
+original Bol-seminorm/Step-3 d <= 4 distinctions. The unrelated work-split
+edit stays unstaged. No push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_frontier_boundedCollisionWord`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_bottom_to_top_boundedCollisionWord`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_physicalQuery_boundedCollisionWord`
+- `Boltzmann.Molecule.finite_associatedReduction_physicalQuery_predecessors`
+- `Boltzmann.Molecule.associatedTransportSummable_of_associatedReductionCertificate`
+- `Boltzmann.Molecule.associatedTransportSummable_of_labeledAssociatedReductionCertificate`
+- `Boltzmann.Molecule.exactAssociatedTransportOperators_mul_ae_eq_forall`
+- `Boltzmann.Molecule.labeledExactAssociatedTransportOperators_mul_ae_eq_forall`
+
+C442 immutable staged verification receipt:
+
+- Verified base: `2c8d83bbbc4b2ebc05f8ce1b3476f9f585496cc0`.
+- Initial staged tree: `06a4c48c5f9b4ca2ba323011b37233fdd746c0e7`.
+- Exact staged scope: 12 files; five production modules, umbrella, two
+  registries and four English ledgers. Protected work-split edit excluded.
+- Strict production sequence 6289 checked all five modules and umbrella,
+  root-reaped exit zero with six EMPTY logs and default resources.
+- Preflight session 50842 was root-reaped exit zero, ending
+  `All local verification checks passed.`
+- Log: 651 lines / 57,800 bytes, SHA256
+  `abc33266d93a41a399afbe3186800c2a1b0df073a856b494799cfec91debe3ae`.
+- Build: 10,720 jobs. Umbrella: 2,064 modules. Trust: 2,065 Lean files.
+  Import graph: 4,283 edges. Axiom audit: 14,239 declarations, using only
+  Classical.choice, Quot.sound and propext. Blueprint: 16,392 declarations.
+- English check: 19 files. Documentation links: 381 files / 11 local links.
+  The missing optional Examples target was explicitly SKIPPED, not compiled.
+- Independent FULL immutable source/API/documentation QA ACK passed,
+  including exact census, registry and import-only promotion checks.
+- Initial four sections: identical 128 lines / 8,147 bytes, SHA256
+  `ec7f715542dc00d9f7ca2e60e3dc4f25d8ef17529be9f2e3e36e11acb900e2de`.
+- All historical sections are recoverable except the authorized headed CC
+  frontier. Protected work-split diff stays sole unstaged +41/-0, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+- All three external worktrees were inspected read-only. No external
+  commit is included in this checkpoint.
+- Receipt-inclusive verification, immutable receipt QA and a fresh
+  post-REAP ACK are required before local checkpoint. No push.
 
 ## CYCLE 441: actual restricted-volume collision branches and exact finite words (2026-09-16)
 
