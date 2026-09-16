@@ -11,6 +11,7 @@ import Boltzmann.Combinatorics.FiniteMultigraphIso
 import Boltzmann.Combinatorics.MultigraphIsoComponentEdges
 import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
 import Boltzmann.Combinatorics.MultigraphIsoInsertEdge
+import Boltzmann.Combinatorics.MultigraphSameComponentInsertion
 import Boltzmann.Combinatorics.PenroseExpansion
 import Boltzmann.Combinatorics.PlaneTreeCounting
 import Boltzmann.Combinatorics.RootedTruncatedPenrose
@@ -341,6 +342,7 @@ import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
 import Boltzmann.HardSphere.CanonicalStrictCollisionLinePair
 import Boltzmann.HardSphere.CertifiedClosedHistoryCollisionGraph
 import Boltzmann.HardSphere.CertifiedFiniteHistoryUniqueness
+import Boltzmann.HardSphere.CertifiedFreeContinuationSourceCriterion
 import Boltzmann.HardSphere.CertifiedHistoryCollisionFreePropagation
 import Boltzmann.HardSphere.ClosedHistoryCollisionEventGraph
 import Boltzmann.HardSphere.ClosedStrictCollisionEventGraph
@@ -365,6 +367,7 @@ import Boltzmann.HardSphere.Definition43CanonicalWordGate
 import Boltzmann.HardSphere.Definition43CertifiedHistoryGate
 import Boltzmann.HardSphere.Definition43ClusterGateIsomorphism
 import Boltzmann.HardSphere.Definition43EmptyEventGate
+import Boltzmann.HardSphere.Definition43FreeContinuationWordGate
 import Boltzmann.HardSphere.Definition43GraphIsoGate
 import Boltzmann.HardSphere.Definition43HistoryGateAE
 import Boltzmann.HardSphere.Definition43HistoryWitnessGateInvariant
@@ -973,6 +976,7 @@ import Boltzmann.HardSphere.FixedIncomingSecondOutgoingNullPullback
 import Boltzmann.HardSphere.FixedPairTimedInitialConfigurationTransport
 import Boltzmann.HardSphere.FreeFlight
 import Boltzmann.HardSphere.FreeFlightVirtualPhase
+import Boltzmann.HardSphere.HistoryFreeContinuationCollisionGraph
 import Boltzmann.HardSphere.InteractionIndicators
 import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
