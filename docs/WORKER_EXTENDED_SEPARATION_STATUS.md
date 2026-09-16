@@ -1,129 +1,144 @@
-# Extended separation worker status
+# Remark 4.2: regular E-dynamics separation and non-overlap
 
-## Outcome and scope
+## Scope and current result
 
 Worktree: `boltzmann-worker-extended-separation`.
 Branch: `worker/extended-separation-eo`.
-Base: `220ecc990bd5514155b63e835ba1158b2b93026d` (C439).
+Original base: `220ecc990bd5514155b63e835ba1158b2b93026d` (C439).
 
-The mandatory universal finite-horizon statement is false for the existing
-certificate. Finiteness of actual collision times does not exclude a collision
-coinciding with another pair's outward contact. The worker follows the
-handoff's representation-obstruction return contract, rather than changing
-the core definitions, weakening the non-strict inequality, or assuming the
-desired result. The requested AE theorem and the AE non-overlap corollary
-remain open. A singular counterexample does not refute either AE assertion.
+The current deliverable proves the positive assertions of Remark 4.2 on the
+paper's regular domain, retaining its convention on printed p. 5 that one
+exceptional null set is removed for modified dynamics. The proof keeps the
+original Euclidean distance, the non-strict inequality, the original `D_N`,
+and the actual incoming collision-time values. Core definitions are unchanged.
 
-## Concrete obstruction
+The finite-horizon theorem follows from the real E certificate, finite actual
+collision times, and the geometric exclusion of shared-particle multiple
+contacts. The all-time theorem then chooses the query time as its finite
+horizon. The AE theorem uses the same selected E certificates and the same
+one exceptional set before quantifying over every pair and every time.
 
-Diameter is one, dimension is two, and there are three original particle
-labels. Along a fixed unit axis, positions at time zero are `(0,1,2)` and
-the incoming velocities are `(1,0,1/2)`. Only pair `(0,1)` is pre-collisional.
-That pair collides at zero, and the outgoing velocities are `(0,1,1/2)`.
-For positive times the positions are `(0,1+t,2+t/2)`.
+The external regularity boundary is explicit: the existing Alexander package
+supplies finite collision counts, and `ExtendedContactRegularity` supplies
+the E-version of Alexander singular-contact avoidance on the same regular
+set. The transfer of that latter geometric regularity to E-dynamics remains
+an external premise; it is not presented as a consequence of collision
+finiteness or as a verbatim arbitrary-dimensional E theorem in Alexander's
+ordinary-flow thesis. No separation, domain invariant, or E/T flow conclusion
+is assumed. See the premise audit below.
 
-The initial state belongs to the original non-strict `D_N`. At time one,
-pair `(1,2)` has distance `1/2`. There is exactly one collision, at zero;
-all bounded closed horizons have finite collision sets. The contact of pair
-`(1,2)` at zero has positive incoming radial coefficient, so the exact E-gate
-does not enable it. The collision of the other pair reverses its subsequent
-radial motion. At time four it leaves the overlapping region without an
-incoming collision. All path values at the event are the original incoming
-values, and the elastic update is only the outgoing right limit.
+The earlier counterexample-focused modules and their declaration registrations
+have been removed from the current deliverable. The current source contains
+only the positive separation proof and its necessary supporting lemmas.
 
-The source audit also gives a positive-time variant, starting from an
-overlapping configuration. That variant is explanatory mathematics, not an
-additional Lean counterexample.
+## Proof content
 
-## Checked certificate and refutation declarations
+1. The collision law reverses the incoming radial sign. Projection on the
+   exact unit normal proves non-strict separation during outgoing free flight.
+2. Actual position continuity extends the derived free-flight formula to
+   closed endpoints. Actual right limits identify its slope without replacing
+   the incoming path value at an event.
+3. If a pair is already at contact at the left endpoint, either it collides
+   and the previous argument applies, or matching contacts imply both velocity
+   paths are continuous there. In the latter case the actual E gate forces
+   the outgoing sign. If the initial distance is strictly larger, continuity
+   produces an interior contact before any proposed overlap, and the same
+   gate/free-flight argument rules that out. The final result remains `>=`.
+4. A finite-set induction concatenates these proved closed interval steps
+   across the actual collision set. Equal starting and ending times and
+   collision-time endpoints are retained.
+5. Applying the finite theorem on every bounded horizon gives
+   `ExtendedSeparationPreserved`. Applying it from actual time zero to every
+   pair gives the original non-strict `D_N` invariant.
+6. One application of the supplied exceptional-set nullity establishes the
+   AE conclusions. No uncountable union of fixed-time collision exceptions is
+   used, and no new trajectory is selected.
 
-All names below are in `Boltzmann.HardSphere`.
-`ExtendedSeparationCounterexample.lean` contains:
+There is no dimension upper bound, no positive lower bound on particle count,
+and no change to the source's non-strict pre-collisional gate. The existing
+certificate supplies dimension at least two and positive diameter. Empty and
+singleton particle carriers are included by the original label quantifiers.
 
-- `extendedSeparationCounterexampleInitial`
-- `extendedSeparationCounterexampleTrajectory`
-- `extendedSeparationCounterexample_admissible`
-- `extendedSeparationCounterexample_collision`
-- `extendedSeparationCounterexample_collisionTimes`
-- `extendedSeparationCounterexample_precollisional_iff`
-- `extendedSeparationCounterexample_initial_nonoverlap`
-- `extendedSeparationCounterexample_distance_one`
-- `extendedSeparationCounterexample_finiteCollisions`
-- `extendedSeparationCounterexampleCertificate`
-- `extendedSeparationCounterexample_not_preserved`
-- `extendedSeparationCounterexample_not_nonoverlap_one`
+## Public declarations
 
-`ExtendedSeparationObstruction.lean` contains:
+All declarations below are in `Boltzmann.HardSphere`; each is registered once
+in `scripts/AxiomAudit.lean` and `blueprint/lean_decls`.
 
-- `exists_regular_extendedCertificate_not_preserved`: packages the actual
-  certificate, membership of the initial state in `D_N`, regularity on
-  every bounded closed horizon, failure of separation, and failure of
-  non-overlap at time one.
-- `not_extendedSeparation_from_finite_horizon`: formally negates the exact
-  proposed finite-horizon implication, using the original Euclidean distance
-  and non-strict inequalities, already for diameter one and dimension two.
+`ExtendedSeparationFreeFlight.lean`:
 
-`ExtendedSeparationFreeFlightGerm.lean` contains
-`originalFreeFlightAt_of_eventuallyEq_freeTransport`. It derives the actual
-pointwise equation (1.3) from a relative affine neighborhood, including the
-query itself. This proves the counterexample's non-colliding particles obey
-the certificate's derivative field, including the bystander at time zero.
+- `PostcollisionalAtNormal.freeTransport_separated`
+- `CollisionAtPair.outgoing_freeTransport_separated`
+- `ParticleFreeFlightOn.position_eq_from_outgoing`
+- `ExtendedDynamicsCertificate.separated_after_pairCollision`
 
-## Safe independent prerequisites
+`ExtendedSeparationInterval.lean`:
 
-The following declarations are in `Boltzmann.HardSphere` in
-`Boltzmann/HardSphere/ExtendedSeparationFreeFlight.lean`:
+- `ExtendedDynamicsCertificate.separated_on_collisionFreeInterval`
 
-- `PostcollisionalAtNormal.freeTransport_separated`: projection onto the
-  exact unit normal proves the non-strict distance bound for every
-  nonnegative elapsed time.
-- `CollisionAtPair.outgoing_freeTransport_separated`: the actual elastic
-  law derives the required outgoing radial sign.
-- `ParticleFreeFlightOn.position_eq_from_outgoing`: position continuity
-  extends the free-flight equation to both endpoints and the true right
-  limit identifies its velocity; the incoming boundary value is retained.
-- `ExtendedDynamicsCertificate.separated_after_pairCollision`: the actual
-  colliding pair remains separated on the following closed interval whose
-  interior has no collision. The free-flight equation is derived from the
-  original certificate. There is no assumption of a barrier inequality or
-  per-interval separation conclusion.
+`ExtendedSeparationFinite.lean`:
 
-These results apply in every dimension and to every finite carrier admitted
-by the unchanged certificate; they impose no dimension upper bound. They do
-not propagate the bound for other pairs in contact at the left endpoint.
+- `propagate_on_interval_of_finite_breaks`
+- `ExtendedDynamicsCertificate.separated_on_finite_horizon`
+
+`ExtendedSeparationRegularity.lean`:
+
+- `ExtendedDynamicsCertificate.nonoverlap_on_finite_horizon`
+- `ExtendedDynamicsCertificate.separationPreserved_of_regular`
+- `ExtendedDynamicsCertificate.nonoverlap_of_regular`
+- `Proposition45AlexanderRegularityInput.ExtendedContactRegularity`
+- `Proposition45AlexanderRegularityInput.extended_separationPreserved_off_exceptional`
+- `Proposition45AlexanderRegularityInput.extended_separationPreserved_ae`
+- `Proposition45AlexanderRegularityInput.extended_nonoverlap_off_exceptional`
+- `Proposition45AlexanderRegularityInput.extended_nonoverlap_ae`
+- `Proposition45AlexanderRegularityInput.extended_separation_and_nonoverlap_ae`
+
+The finite order lemma has an arbitrary propagation predicate, but that
+premise is discharged by the actual E interval theorem in every dynamical
+application. It is not accepted as a new external hypothesis package.
 
 ## Remaining-premise audit
 
-No BFK theorem, Alexander theorem, E/T conclusion, project axiom, or
-separation hypothesis is used to construct the counterexample or prove the
-local lemmas. Standard Lean logical axioms are audited separately.
+The direct finite theorem requires:
 
-The existing `Proposition45AlexanderRegularityInput` provides one null set
-for every bounded horizon of the same selected trajectories. Its finiteness
-fields do not supply the missing uniform exclusion of the collision/contact
-degeneracy above. Its fixed-time nullity fields cannot be unioned over all
-real times. No conclusion for every initial state is inferred from an AE
-input, and no total-realization inconsistency is used to prove a dynamics
-claim.
+- the unchanged actual `ExtendedDynamicsCertificate`;
+- finiteness of `collisionTimesUpTo` on the relevant closed horizon;
+- `ActiveContactsFormMatching` along that horizon, an existing position-only
+  predicate excluding shared-particle multiple contacts.
 
-A sufficient geometric repair would exclude a third-particle contact
-involving either participant of every actual collision. An AE route must
-independently justify such regularity for the same trajectories outside one
-null set, or prove a suitable weaker geometric condition. This condition is
-reported as an unresolved source/interface obligation, not added as a field
-that assumes separation. The unchanged universal finite-count-only statement
-cannot be recovered by an AE input.
+The direct all-time theorem requires those two regularity properties on all
+bounded horizons/times. The non-overlap corollary additionally assumes the
+actual initial configuration belongs to the original non-strict `D_N`.
 
-The optional E/O bridge is not claimed: the original
-`OriginalHardSphereTrajectory.contact_is_collision` field requires more
-than non-overlap, including at an initially separating contact.
+The AE theorems take the existing `Proposition45AlexanderRegularityInput`
+for the supplied E/T realizations and its explicit supplemental
+`ExtendedContactRegularity` premise. Of the existing input, the separation
+proof uses only `exceptional_null` and
+`extended_finiteCollisions_off_exceptional`. The supplement says that every
+state of the SAME E certificate off the SAME exceptional set has matching
+active contacts. The E/T realization data and unused T fields remain visible
+because they belong to the existing interface; no T conclusion is used.
+
+This geometric supplement is the E-dynamics extension of Alexander's
+singularity avoidance invoked by the paper's Appendix A argument. The
+existing finite-count record alone is not claimed sufficient. The
+supplement contains no distance persistence, barrier inequality, per-interval
+conclusion, E/O agreement, transport equality, or semigroup assertion. Its
+regularity extension is left external, with its source scope documented in
+[the source audit](WORKER_EXTENDED_SEPARATION_SOURCE_AUDIT.md).
+
+No BFK input is needed. There are no new project axioms and no result about
+all initial states is inferred from an AE input. The optional E/O comparison,
+transport identities, and global E collision bound are not part of this
+checkpoint.
 
 ## Source map and frozen inputs
 
-See [the complete source and representation audit](WORKER_EXTENDED_SEPARATION_SOURCE_AUDIT.md)
-for Definitions 1.1 (pp. 3-4), 3.7 (p. 27), 3.15 (pp. 29-30), 4.1 and
-Remark 4.2/Proposition 4.5 (p. 35), the exception convention (p. 5), and
-the complete Proposition 4.5 proof (pp. 186-188).
+The locked source is arXiv:2408.07818v3. Relevant printed pages are:
+Definitions 1.1 and equations (1.1)-(1.3), pp. 3-4; exception convention,
+p. 5; Definition 3.7, p. 27; Definition 3.15, pp. 29-30; Definition 4.1,
+Remark 4.2 and Proposition 4.5, p. 35; complete Proposition 4.5 proof,
+pp. 186-188. The source audit records Alexander's precise source scope and
+singular-set geometry separately.
 
 Locked PDF SHA256:
 `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
@@ -141,42 +156,36 @@ Unchanged core source SHA256 values:
 
 ## Verification
 
-All four new Lean modules have completed strict compilation with exit code
-`0`, using `lake env lean --trust=0 -DwarningAsError=true
--DautoImplicit=false` and default compiler resources. Every process was
-reaped to completion. No resource limits were raised.
-
-The two registries contain each of the 19 new public declarations exactly
-once. The four new module imports were generated with
-`python3 scripts/generate_imports.py`; generated files were staged before
-starting `scripts/verify.sh`.
+Each current positive Lean module has completed strict compilation with
+`lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false` at
+default resources, with reaped exit code `0`. No resource limits were raised.
 
 Final verification completed on 2026-09-16:
 
-- Strict compilation of each of the four new modules: exit `0`.
-- Strict compilation of the generated `Boltzmann.lean`, with the same
-  `--trust=0`, warning-as-error and explicit-implicit settings: exit `0`.
-- `scripts/AxiomAudit.lean` was strictly compiled by `check_axioms.py`:
-  exit `0`; all 14,189 audited declarations use only `Classical.choice`,
-  `Quot.sound`, and `propext`.
-- `bash scripts/verify.sh`: process reaped with exit `0`; all ten stages
-  passed. The examples stage explicitly skipped the absent
-  `Boltzmann/Examples.lean` target, as specified by the existing script.
-- The full build succeeded. Generated imports cover 2,051 modules; the trust
-  audit checked 2,052 Lean files; the blueprint check resolved 16,342
-  declarations. Layer, English-documentation, link, and generated/dependency
-  cleanliness checks all passed.
+- Every current positive module completed the strict command above: exit `0`.
+- The regenerated `Boltzmann.lean` completed the same strict compilation:
+  exit `0`.
+- `scripts/AxiomAudit.lean` completed strict compilation through
+  `check_axioms.py`: exit `0`. The 14,186 audited declarations use only
+  `Classical.choice`, `Quot.sound`, and `propext`.
+- `bash scripts/verify.sh` completed and was reaped with exit `0`. All ten
+  stages passed; the existing examples stage explicitly skipped its absent
+  `Boltzmann/Examples.lean` target.
+- The full build succeeded. The generated umbrella covers 2,051 modules;
+  the trust audit checked 2,052 Lean files; the blueprint checker resolved
+  16,339 declarations. Layer, documentation language, documentation links,
+  generated-file and dependency-file checks all passed.
+- An independent declaration inventory checked that all 16 public worker
+  declarations occur exactly once in each registry: exit `0`.
 - `git diff --cached --check`: exit `0`.
 
-Local verification logs are in ignored
-`tmp/extended-separation/verify.log`,
-`tmp/extended-separation/strict-umbrella.log`, and
-`tmp/extended-separation/free-flight-build.log`. The umbrella strict log is
-empty because that successful command emitted no diagnostics. Exit codes
-above come from completed processes, not from partial log tails.
+Generated files were staged before running the verification script. Final
+logs are in ignored `tmp/extended-separation/verify-positive.log` and
+`tmp/extended-separation/strict-positive-umbrella.log`. The latter is empty
+because the successful strict command emitted no diagnostics. All recorded
+exit codes are from completed processes, not partial log tails.
 
-Only the four owned `ExtendedSeparation` modules, this status document, the
-source audit, append-only declaration registration and the generated umbrella
-are included. Core definitions, main, other workers, and shared ledgers are
-unchanged. This is an obstruction/prerequisite checkpoint, not a claim that
-the original mandatory separation and AE objectives have been proved.
+The source audit and a separate review checked the actual E collision gate,
+the finite concatenation, closed endpoints, the single exceptional set, and
+the absence of any assumed separation conclusion. No core definition, other
+worker's source, main branch, or shared ledger was modified.
