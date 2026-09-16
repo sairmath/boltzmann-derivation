@@ -19627,6 +19627,150 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 450: exact word relabeling and a jointly measurable actual-query extension (2026-09-16)
+
+Based on verified C449 `2ca1a15a1a3cd9464acfb83c751d4ff59c2093a0`.
+There is now ONE jointly measurable map of real query time and full
+physical initial configuration that agrees with EVERY supplied actual
+E-reduction of the fixed original molecule and layer width, on ONE
+initial full-volume set before all actual certificates and closed-window
+queries. This is an extension on represented inputs, NOT a proof of
+global E-flow existence or of actual reduction-support measurability.
+
+Production source map and exact implementation bridges:
+
+- C1259, `Boltzmann/Molecule/ActualOpenGapWordRelabeling.lean`:
+  full-line phases precompose a genuine line permutation's inverse;
+  each ORDERED distinct pair and its literal list are transported by
+  explicit equivalences. Distinctness, orientation and word length are
+  preserved. The actual selector sees the identical phase pair, and the
+  two literal coordinate updates commute with this reindexing, including
+  all complementary coordinates. Both the all-pair open gap and the full
+  recursive word gate, including its terminal gap, are equivalent.
+  For physical labelings the permutation is oldLabel.trans newLabel.symm.
+  Initial and final OWN clock charts cancel it. Thus physical source
+  membership is equivalent and totalized physical output is identical at
+  the SAME clocks and physical input. Off-domain equality is solely an
+  implementation identity, not a physical collision interpretation.
+- C1261, `Boltzmann/Molecule/PhysicalOpenGapWordChoice.lean`:
+  the finite list contains exactly the original ordered-distinct-line
+  words of bounded length; its membership iff is proved. The physical
+  word map is measurable jointly in BOTH clocks and every coordinate.
+  A finite list-priority choice picks the first genuinely source-admitted
+  word and falls back to identity only outside the source union. The
+  resulting map is jointly measurable, and on that union its output
+  equals an actually admitted member of the SAME list. Original source
+  sets may overlap; no original-word disjointness or uniqueness is used.
+- C1262, `Boltzmann/Molecule/ExtendedReductionMeasurableQueryExtension.lean`:
+  transport ANY candidate-label word into the actual reduction's own
+  labels, apply C449's uniform rigidity, and transport back. All candidate
+  labels follow the SAME AE quantifier, with no label-indexed null union.
+  In the opposite direction, actual bounded-word coverage supplies a word
+  in any fixed-label finite list. ANY admitted selected word therefore
+  equals the actual query. Fix canonical original labels, the original
+  atom bound and origin=((ellLo:Real)-1)*tau BEFORE AE. Composing the
+  jointly measurable choice with (origin, realQuery+origin, initial)
+  gives the announced universal actual-query extension. No measurable
+  choice of trajectories, reductions or event times is hypothesized.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.7--3.8, 3.22 and 4.1,
+Remarks 3.24 and 4.2, and complete Appendix A, printed pages 27--28,
+32--35 and 186--188. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Three production modules: 587 lines / 33,338 bytes; 23 public declarations
+(5 definitions, 18 theorems), no private declarations or project axioms.
+All scratch modules passed default-resource strict trust-zero/
+warnings-as-errors/autoImplicit-false compilation, root-reaped sessions
+59443 (successful first C1259 child), 45825 (successful repaired C1261
+child), and 71226 (repaired C1262). C1261's sole proof repair unfolds the
+exact inverse clock with its existing symm_apply theorem, rather than
+treating double negation as definitional. C1262 only adds an underscore
+to a retained universally quantified unused reduction binder. Failed
+parent batches are not counted as whole-batch PASS. Independent FULL
+semantic/API QA and exact repair-delta checks passed. Promotion changes
+only C1262's two imports; all other bytes are preserved.
+
+Production freeze hashes (SHA256):
+
+- C1259: `7fc9128959be82fa596cc2a271721948bc169036b20e4867b74e5cb658d638a6`.
+- C1261: `7975625a92d6e02d646721fdffec53a94d58c43f5f41b4894992d2a70e166662`.
+- C1262: `9614e4e94a09d2b86c58eb32fc85bcbd6eae57f58d44ad0fdb9dd2fb248cf6c9`.
+
+The extension does not identify the finite measurable source over-cover
+with actual support. Existing null-measurable physical labeled reduction
+EXISTENCE concerns general C/O trajectories, not E-certified trajectories
+or prescribed selected-flow support; it cannot silently fill this gap.
+Next resolve an exact finite E-history/actual-carrier bridge or the
+governing-law gap in actual support, not a replacement hypothesis package.
+Arbitrary selected-history reduction existence, converse E-realization,
+grazing, global selected-flow coverage/integral laws, full L1, legacy RAW
+summability and the distinct PAPER multiplier remain open. No numbered
+main result is closed. Physical (5.14)/(5.59), truncation isolation,
+prefix-rule restriction, global selected uniqueness, Footnote-6 history,
+every-permutation compatibility, single-root covariance, full (5.61),
+quantitative (5.46), operator/L1 and Proposition 5.16 remain open.
+Preserve first-layer, C-only/new-boundary, fixed-end/sign and original
+Bol-seminorm/Step-3 d <= 4 distinctions. BFK/Alexander remain source-exact
+explicit inputs, never project axioms. External worker worktrees and the
+unrelated +41 work-split edit remain untouched. No worker merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.definition73LinePhaseRelabelMeasurableEquiv`
+- `Boltzmann.Molecule.definition73LinePhaseRelabelMeasurableEquiv_apply`
+- `Boltzmann.Molecule.definition73LinePhaseRelabelMeasurableEquiv_apply_perm`
+- `Boltzmann.Molecule.definition73OrderedLinePairRelabelEquiv`
+- `Boltzmann.Molecule.definition73CollisionWordRelabelEquiv`
+- `Boltzmann.Molecule.definition73CollisionWordRelabelEquiv_length`
+- `Boltzmann.Molecule.definition73ActualTwoLineCollisionMap_relabel`
+- `Boltzmann.Molecule.definition73ActualCollisionOpenGapGate_relabel_iff`
+- `Boltzmann.Molecule.definition73ActualCollisionWordBranch_relabel`
+- `Boltzmann.Molecule.definition73ActualCollisionWordOpenGapGate_relabel_iff`
+- `Boltzmann.Molecule.definition73PhysicalLineClockMeasurableEquiv_relabel`
+- `Boltzmann.Molecule.definition73PhysicalLineClockMeasurableEquiv_symm_relabel`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapCollisionWordBranch_source_relabel_iff`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapCollisionWordBranch_apply_relabel`
+- `Boltzmann.Molecule.definition73BoundedCollisionWords`
+- `Boltzmann.Molecule.mem_definition73BoundedCollisionWords_iff`
+- `Boltzmann.Molecule.measurable_definition73PhysicalOpenGapCollisionWordBranch_joint`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapWordChoice`
+- `Boltzmann.Molecule.measurable_definition73PhysicalOpenGapWordChoice_joint`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapWordChoice_eq_admitted`
+- `Boltzmann.Molecule.ae_extendedReduction_allLabels_physicalOpenGapBranch_eq_query`
+- `Boltzmann.Molecule.ae_extendedReduction_finiteOpenGapWordChoice_eq_query`
+- `Boltzmann.Molecule.exists_measurable_extendedReduction_query_extension`
+
+C450 preflight verification receipt (before final staged rerun):
+
+- Base HEAD: `2ca1a15a1a3cd9464acfb83c751d4ff59c2093a0`.
+- Initial staged tree: `8aba29ade0ee0e176290299162447287ed9fed11`;
+  exactly ten staged paths, with all three production freeze hashes above.
+- ROOT REAP 54972 returned exit 0: all three production strict logs and the
+  umbrella strict log are empty under trust zero, warnings as errors and
+  autoImplicit false, with default resource settings.
+- ROOT REAP 4794 returned exit 0: all ten project gates passed, ending
+  `All local verification checks passed.` Preflight log:
+  `/tmp/boltzmann-c450.992HdH/preflight.log`, 649 lines / 57,578 bytes,
+  SHA256 `856f5b349d400513793c03565efdedb596935f9bf03463cf62157c8cb1c466b2`.
+- Build: 10,767 jobs; generated umbrella: 2,111 modules; trust audit:
+  2,112 Lean files; import DAG: 4,380 internal edges; axiom audit:
+  14,399 declarations, only Classical.choice, Quot.sound and propext;
+  blueprint: 16,552 declarations; English: 19 files; links: 381 files /
+  11 local links. The explicit examples target remains absent and skipped.
+- Independent immutable initial QA passed: exact promotions, 23 names
+  registered once in both registries, generated imports, all four full
+  identical 114-line / 7,297-byte sections (SHA256
+  `793f357d006b0b6d1bde313076b5d1f94a64250e43260013122c1b6dc2f8a62e`),
+  and the complete CC frontier's actual-support extension/nonclaim scope.
+- The protected sole unstaged +41-line work-split edit remains unstaged,
+  SHA256 `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  All three external worker HEAD/branch/status guards were freshly checked
+  and match their preexisting baselines exactly.
+- This receipt records preflight, not the later final rerun. Before commit,
+  rerun every gate on the final staged tree, ROOT REAP its actual exit,
+  obtain a fresh independent acknowledgment, and recheck all commit guards.
+
 ## CYCLE 449: almost-everywhere whole-word length and physical-output rigidity (2026-09-16)
 
 Based on verified C448 `1e9efffc5b86302e25f1537e9271ea468b2a3636`.
