@@ -19627,6 +19627,209 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 440: physical-query null images and exact supported transport AE congruence (2026-09-16)
+
+Based on verified C439 `220ecc990bd5514155b63e835ba1158b2b93026d`.
+The genuine finite-contact forward-null theorem now applies to PHYSICAL
+queries of actual normalized reductions, including both closed-window
+endpoints and event times. Arbitrary physical initial outer-null sets
+have outer-null relational query images over ALL such reductions at a
+fixed query. This yields forward nullity on the exact reduction support
+of the SAME selected flow and AE congruence for its existing supported
+associated operators, WITHOUT an assumed L1 integral law.
+
+Production source map and exact scope:
+
+- C1198, `Boltzmann/Molecule/ScheduledFrontierIndexCut.lean`:
+  every original frontier edge at count has all top-incident atom indices
+  below count and bottom-incident indices at least count. The proof uses
+  the literal double update, current original ports and their exact
+  owners, not a replacement traversal. Under the exact strict-past cut,
+  this edge lies in its ORIGINAL time cell: top time < query and query
+  <= bottom time. This keeps the incoming value when query equals an event.
+- C1199, `Boltzmann/Molecule/ChronologicalStrictPastPrefix.lean`:
+  every monotone finite real sequence has a bounded prefix characterized
+  EXACTLY by time < query, including the empty sequence and tied times.
+  The actual source wrapper constructs a weak chronological original
+  schedule from strict child-before-parent time order, then applies that
+  exact cut. Neither a schedule nor time injectivity is assumed.
+- C1200, `Boltzmann/Molecule/AssociatedReductionPhysicalQueryReachability.lean`:
+  for ANY actual normalized reduction, derive its original local time
+  order, construct the schedule/cut, and use the literal edge-cell reader
+  of its assembled trajectory. The actual phase/clock bridge identifies
+  the prefix with inverse free transport of the genuine physical query.
+  C439 then supplies finite C-contact reachability from its absolute
+  virtual bottom. O identities, including grazing, are retained. The
+  query-null corollary takes all trajectories/reductions at a fixed query;
+  it adds no genericity, strict-domain or finite-word premise.
+- C1201, `Boltzmann/Molecule/AssociatedReductionPhysicalNullImage.lean`:
+  the genuine label/free-flight measurable equivalence and its inverse
+  preserve FULL unnormalized Pi volume, with every original line present.
+  The physical initial value is proved equal to the actual absolute
+  bottom under that reduction's OWN labeling. For each of the finitely
+  many actual label bijections, transport an arbitrary joint physical
+  null set to line phases, apply finite-contact nullity and pull back by
+  the SAME label and fixed query clock. Their finite union covers every
+  actual normalized reduction; no measurable reduction selector, product
+  factorization of the null set, or union over all real queries is used.
+- C1202, `Boltzmann/HardSphere/ActualReductionSupportedFlowNullImage.lean`:
+  restrict the SAME supplied modified dynamics to inputs whose OWN
+  certificate trajectory admits the actual reduction. Its initial field
+  identifies the physical starting point, and C1201 gives the actual flow
+  image's nullity. Wrappers use the literal existing bare and labeled
+  reduction predicates. The latter only forgets stored label agreement;
+  no converse or equivalence of these predicates is asserted.
+- C1203, `Boltzmann/HardSphere/ExactAssociatedTransportAECongruence.lean`:
+  the one null image of the fixed input disagreement set is chosen before
+  ALL densities and both individual supported-series proofs. At every
+  genuine flow preimage either the actual reduction forces multiplier
+  equality, or the ORIGINAL molecule indicator is zero. This establishes
+  literal termwise equality and then tsum congruence; signed equality
+  follows with the unchanged overlap-atom sign. Both public statements
+  fix existing bare/labeled certificate predicates. The private helper's
+  soundness implication is discharged from those exact predicates, not
+  left as a new public hypothesis. No integrability, L1 law, universal
+  raw summability, arbitrary-predicate promotion or indicator removal.
+
+Source and representation fidelity:
+
+Locked arXiv:2408.07818v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 3.7--3.8, 3.15 and 3.22, (3.8)/(3.10), and Remark 3.24
+supply actual reduction, incoming event convention, associated duration,
+support and sign (printed pp. 27--33). Proposition 4.5(4), p. 35, and its
+complete Appendix A proof, pp. 186--188, motivate genuine finite-contact
+branches and volume analysis. This cycle proves exact supported null-image
+consequences, not full selected-flow coverage or the Appendix A integral
+formula. Definition 5.7 and (5.25)--(5.31), pp. 41--45, distinguish the
+raw PAPER operator: its different physical multiplier support still needs
+an actual source-flow compatibility bridge.
+
+The chronological implementation has a proved iff to the exact strict
+source time predicate, and frontier edges retain original incidences.
+The physical chart has explicit forward/inverse readers and BOTH volume
+identities. The SAME actual labeling is used at initial and query time.
+The normalized carrier has exactly the original line count. Queries
+remain fixed before each volume assertion. Ties, empty atom schedules,
+atom-free lines and terminal incoming values are not discarded.
+
+Six modules contain 832 lines / 42,813 bytes and exactly 18 public
+declarations: one definition and seventeen theorems. C1203 has one private
+theorem; the other modules have no private declarations. Promotion changes
+only scratch imports, with byte deltas 0/0/+14/+7/+7/+9. Both registries
+contain each exact public name once; the umbrella imports all six modules.
+
+Frozen production SHA256 values:
+
+- `Boltzmann/Molecule/ScheduledFrontierIndexCut.lean`: `3a6dececf2d670d73f3bbff860307094ad20b52a2bc4a3f9d2e893285f541151`
+- `Boltzmann/Molecule/ChronologicalStrictPastPrefix.lean`: `3fb02480d995ff6a9c8955ff5dcf157d910f5355762e787ae8dc3b1f891b943d`
+- `Boltzmann/Molecule/AssociatedReductionPhysicalQueryReachability.lean`: `c775cdc528d3857133da1b127a686c068dbadaccf06b388a8ad93f87d3ed5da8`
+- `Boltzmann/Molecule/AssociatedReductionPhysicalNullImage.lean`: `593434903ff0b65ff7a3a77a469b5c3a2ac605035c8d7c0905317f6efe217763`
+- `Boltzmann/HardSphere/ActualReductionSupportedFlowNullImage.lean`: `f019c9f8fe48ad6b3b3c1f007dc3948dd5c1264275dd85c6de987a0eb98ef788`
+- `Boltzmann/HardSphere/ExactAssociatedTransportAECongruence.lean`: `e26cf8497afc50a8cb16afee58b14e91ba57da37402b640df0285476fab95d51`
+
+Strict verification and conservative repair record:
+
+All checks use trust zero, warnings as errors, autoImplicit false and
+default resources. Sequence 78259 was root-reaped exit zero with EMPTY
+C1198/C1199/C1200 logs. C1201 sequence 98596 was root-reaped exit one
+only at the phase measurable-equivalence measure-preserving coercion.
+A typed local fact and explicit change expose the SAME existing free
+transport measure identity, adding three lines / 197 bytes; neither map,
+statement nor premise changes. Repaired sequence 63584 was root-reaped
+exit zero with EMPTY log. C1202 sequence 44479 and C1203 sequence 68885
+were each root-reaped exit zero with EMPTY logs. The C1201 original and
+every final scratch file are saved. Independent FULL source/API QA passed
+all six modules, including the exact C1201 repair. C1203's final zero-
+support simplification changes no statement or support.
+
+Production sequence 35335 checked C1198--C1201, sequence 27039 checked
+C1202, and sequence 16653 checked C1203 plus the umbrella. All were
+root-reaped exit zero; all seven production/umbrella logs are EMPTY.
+Staged preflight, receipt-inclusive verification and fresh immutable ACK
+are required before checkpoint.
+
+Remaining frontier:
+
+C440 closes the physical chart/query and exact supported-operator AE
+attachment that was open at C439. It does not prove every actual selected
+trajectory admits a finite reduction. An arbitrary
+TopologicallyReducesToM is still only a trajectory predicate; the new
+public theorems deliberately use the existing concrete predicates.
+The distinct raw PAPER operator does not contain the molecule indicator,
+and its multiplier support has not yet been proved to produce the needed
+actual reduction of the independently selected prescribed trajectory.
+
+Next expose the existing genuine contact graph's measurable time selector
+with a reader for EVERY actual witness. Actual velocity reversal should
+give an involution on that strict-contact domain; the current kernel
+domination can then yield an exact restricted-volume identity without
+subtracting infinite measures. Finite-word branch partitions, measurable
+selected-flow coverage, source-prescription compatibility and the complete
+integral law remain separate obligations. C438's unrestricted flow/AE
+consequences remain conditional on their explicitly stated L1 law.
+
+Physical (5.14)/(5.59), actual truncation isolation, prefix-rule restriction,
+selected uniqueness, Footnote-6 history, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), operator/L1 and
+Proposition 5.16 remain open. Preserve C-only/new-boundary scopes,
+first-layer decoder, fixed-end/sign and original Bol-seminorm/Step-3
+d <= 4 distinctions. No numbered main-result closure. Workers and the
+unrelated work-split edit remain untouched. No push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledFrontierEdges_incidence_index_bounds`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73ScheduledFrontierEdges_mem_edgeTimeCell`
+- `Boltzmann.Molecule.RawIncidence.exists_definition73MonotoneRealStrictPastCut`
+- `Boltzmann.Molecule.RawIncidence.exists_definition73ChronologicalStrictPastPrefix`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_physicalQuery_finiteCollisionReachability`
+- `Boltzmann.Molecule.volume_associatedReduction_absoluteQuery_image_eq_zero`
+- `Boltzmann.Molecule.definition73PhysicalLineClockMeasurableEquiv`
+- `Boltzmann.Molecule.definition73PhysicalLineClockMeasurableEquiv_apply`
+- `Boltzmann.Molecule.definition73PhysicalLineClockMeasurableEquiv_symm_apply`
+- `Boltzmann.Molecule.measurePreserving_definition73PhysicalLineClockMeasurableEquiv`
+- `Boltzmann.Molecule.measurePreserving_definition73PhysicalLineClockMeasurableEquiv_symm`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteBottom_eq_physicalLineClock`
+- `Boltzmann.Molecule.volume_associatedReduction_physicalQuery_image_eq_zero`
+- `Boltzmann.HardSphere.modifiedFlowMap_image_inter_actualAssociatedReductionSupport_volume_eq_zero`
+- `Boltzmann.HardSphere.modifiedFlowMap_image_inter_associatedReductionPredicate_volume_eq_zero`
+- `Boltzmann.HardSphere.modifiedFlowMap_image_inter_labeledAssociatedReductionPredicate_volume_eq_zero`
+- `Boltzmann.Molecule.associatedTransportOperators_mul_ae_eq_forall_of_associatedReductionCertificate`
+- `Boltzmann.Molecule.associatedTransportOperators_mul_ae_eq_forall_of_labeledAssociatedReductionCertificate`
+
+
+C440 immutable staged verification receipt:
+
+- Verified base: `220ecc990bd5514155b63e835ba1158b2b93026d`.
+- Initial staged tree: `89d44ccc319d865d7aa9c1c67676efdb088ab900`.
+- Exact staged scope: 13 files; six production modules, umbrella, two
+  registries and four English ledgers. Protected work-split edit excluded.
+- Strict production/umbrella sessions 35335, 27039 and 16653 were
+  root-reaped exit zero. All seven logs are EMPTY; default resources.
+- Preflight session 9002 was root-reaped exit zero, ending
+  `All local verification checks passed.`
+- Preflight log: 652 lines / 57,840 bytes, SHA256
+  `ff217cbf670b3c28a6454a5c9d0c378e5ee3f01bb701fb718c33aea559cfc027`.
+- Build: 10,709 jobs. Umbrella: 2,053 modules. Trust: 2,054 Lean files.
+  Import graph: 4,265 edges. Axiom audit: 14,188 declarations, using only
+  Classical.choice, Quot.sound and propext. Blueprint: 16,341 declarations.
+- English check: 19 files. Documentation links: 381 files / 11 local links.
+  The missing optional Examples target was explicitly SKIPPED, not compiled.
+- Independent initial immutable source/API/repair QA ACK passed, including
+  exact public census, both append-only registries and scratch promotion.
+- Initial four cycle sections: identical 172 lines / 11,278 bytes, SHA256
+  `253f43f87e30c6f5679388823f483bce60c1aa993e9cd3a9efa9f837f3e7e9e9`.
+- Every historical section is recoverable unchanged except the authorized
+  dated/headed CC operational frontier. Protected work-split diff remains
+  sole unstaged +41/-0, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+- Existing external worktrees remain read-only. The newly user-requested
+  E-separation worker has its own clean worktree/branch at C439; allocation
+  changes no main production source or shared definition.
+- Receipt-inclusive verification, immutable receipt QA and a fresh
+  post-REAP ACK are required before local checkpoint. No push.
+
 ## CYCLE 439: genuine collision forward-null images and actual C/O reduction reachability (2026-09-15)
 
 Based on verified C438 `2d837b87e585b1c6c172e516dff82ff884d0beff`.
