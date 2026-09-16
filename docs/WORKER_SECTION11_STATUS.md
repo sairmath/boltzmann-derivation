@@ -1447,6 +1447,49 @@ literal 11.24 is marked complete. Evidence is retained in
 
 ## Verification and commit records
 
+Checkpoint 054 checks the proposed missing source-component restriction.
+In the proof of Proposition 5.16 (printed pages 51--53), a component is
+factored out only when it has exactly one current root and contains no
+particle in the previous root set. Multiple-root components remain even
+when acyclic; a continuing root already in the previous set also remains.
+Equation (5.88) and its explanation (pages 57--58) identify this retained
+domain with Definition 3.20, including the existing root-descent clause.
+The single-root family T and the connected truncation-error family are
+different domains and cannot supply an extra condition on regular F.
+The existing `LayerCutRootDescent` equivalences already express this
+descent on the actual temporal-cut carriers. No new premise for the
+original unit-coefficient count was obtained from this construction.
+
+The cut-order audit also preserves the original carriers. Definition
+11.23(2) fixes the crossing count before step (3) ignores outside layers.
+Remark 11.25(1)'s later free cut retains internal original bonds and turns
+external bonds into free ends; it neither creates an upper atom nor
+removes a counted line from the previously defined v-star. The temporal
+empty-line branch likewise has no atomic port. Thus these conventions
+cannot supply the missing entry bond or justify changing the count.
+
+The remaining target is still
+`toyConnectionCount orientation previous upper lower <=
+  (toyPairedCrossBonds orientation lower upper).card`
+at the actual successive maxima. Printed page 123's final paragraph must
+produce actual entry and exit bonds, including in its distinct-root case.
+A forest excludes a cycle inside the lower layer, but does not alone
+force a path between different root lines to leave that layer. Neither
+the source filter nor the small upper-root count changes this distinction.
+This audit does not certify every physical source hypothesis for a finite
+candidate and does not declare the paper's full proposition false.
+
+This checkpoint changes only this status document and adds no Lean
+declaration. All 389 production-source hashes and their successful strict
+compilation-log hashes match checkpoint 053; the umbrella and both public
+registries are unchanged. Documentation and whitespace checks pass.
+No new full verification run is claimed: the latest remains the ten-stage
+PASS at `16984519c45406f7cb5527720f56e66a95de43c8`, with log SHA256
+`f8e9cc7e7e0255939f719bd15000ac4fb4d3e56de7e504389353386542e2524b`.
+The source reviews, exact attempted implication and verification record
+are retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/checkpoint-054`.
+
 Checkpoint 053 proves the cut-record goodness calibration identified in
 052. The single public theorem
 `RawIncidence.toy_allThirtyThreeGood_iff_refinementEntries` in
