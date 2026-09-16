@@ -10,13 +10,85 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Verified actual E branch continuation after `29590af`
+
+The previous chronology checkpoint is committed and pushed as
+`29590af2cd24af877291459b8cef9c97a1409c2c`, with its exact remote SHA
+confirmed and both identities `sairmath <math@sair.foundation>`.
+The next continuation contains ten new modules and 54 explicit public
+declarations, including both constructors of `ExtendedChronologyBlock`.
+All ten modules pass strict actual-path checks on their current source
+bytes. Exact-once registration and inventory checks pass: 236 task modules
+and 1,388 explicit public declarations. All twelve strict actual-path
+checks, all ten individual real builds and the unchanged full ten-check
+gate passed. The gate exited zero in 416.880 seconds: 10,281 build jobs,
+1,625 modules, 1,626 trust-audited Lean files, 3,377 internal import edges,
+10,613 axiom-audited declarations using only the three permitted standard
+axioms, and 12,766 blueprint declarations. The absent optional examples
+target was explicitly skipped. The verbatim
+[verification log](ALEXANDER_BFK_FULL_TEX_E_REGULARITY_VERIFY.log) and
+[runner result](ALEXANDER_BFK_FULL_TEX_E_REGULARITY_VERIFY.json) have hashes
+`03dd4bc47273ec1d3f0d69613c079840cd705241781ee675a7e3152b3688fdfc`
+and `8e557ea7bb5b58dcaa5bd70fbdbbb1e3b2e75e4f12c820b7ffd963afdaba8cfb`.
+The [strict checks](ALEXANDER_BFK_FULL_TEX_E_REGULARITY_STRICT.json) and
+[individual builds](ALEXANDER_BFK_FULL_TEX_E_REGULARITY_BUILDS.json) have hashes
+`12c5878da5efdaaed741fdfced7af6e77cfcc18de813f62e5a45e3a40e0f5a8b`
+and `d96faa6697b26e33f294775ba08c686cba0cb6d18f3c2fb07cb0d3f107277d0a`.
+All checks match unchanged final source bytes. This is an incremental
+delivery with both identities `sairmath <math@sair.foundation>`, not full
+supplied-TeX closure.
+
+The actual one-collision incoming and outgoing phases are recognized from
+the E certificate. Its physical finite collision carrier rules out any
+extra event, and positive diameter fixes the actual oriented normal.
+The complete one-collision window therefore has a local image-volume law
+for the SAME invariant E raw representative. Finite chronological words
+test each next domain at the actual previous endpoint. Genuine E time
+translation proves their physical recognition, and the actual derivative,
+chain rule and injectivity give the geometric word-image measure.
+
+The reverse direction derives zero/one chronology membership from actual
+windows. The finite-cover theorem explicitly retains free observation
+endpoints and actual geometric unordered-pair uniqueness. Strong induction
+uses the strict decrease of the true event carrier after passing its first
+collision. The subsequent conull argument discharges those conditions
+using the proved physical construction and fixed-time collision nullity.
+Second countability yields a countable OPEN cover, not an unjustified
+disjoint open partition. The proved global regularity is AE measurability
+of the invariant raw E map; disjoint measurable refinement and signed
+integration remain separate obligations.
+
+The raw forward-word continuation uses fixed ZERO-observation branches to
+record virtual affine origins. It permits actual time-zero collisions and
+applies to every E certificate, including inputs removed by the larger
+computational exceptional set. Its countable smooth image cover is used
+to prove null images for the invariant representative itself and its
+signed input-AE congruence. It does not infer these fiber-sensitive facts
+merely from AE equality with the computational modified representative.
+No contact-uniqueness, chronology cover, finite-word or measurable-selection
+premise is inserted into the final global conclusions.
+
+Physical conclusions retain finite labeled Euclidean configurations,
+`2 <= d`, positive diameter and nonnegative fixed observation times.
+Canonical pair words keep unordered pairs and actual oriented normals;
+incoming observations exclude a collision AT the horizon but include a
+zero-time collision whenever it is strictly before the horizon. Pure
+analytic and finite-word lemmas keep their weaker exact Lean signatures.
+The remaining full-source obligations include signed integrability and
+the all-preimage integral identity, source-exact truncated/prescribed
+history and cluster semantics, the E/O signed restricted-carrier identity,
+and the BFK source convention audit. The formal counterexample to the
+printed boundary-strictness clause remains an explicit source defect,
+not a claimed proof of that false clause. Protected parallel work and both
+locked TeX files are unchanged. The ten-minute heartbeat remains active.
+
 ### Verified E chronology continuation after `33b7465`
 
 The actual-fiber checkpoint was committed and pushed as
 `33b746575563edd93a698ede29363e7f937a9d80`, with its exact remote SHA
 confirmed. Both identities are `sairmath <math@sair.foundation>`.
 The next three modules have 13 explicit public declarations, all passing
-strict actual-path compilation. Registration is exact once; the current
+strict actual-path compilation. Registration is exact once; that checkpoint's
 task inventory contains 226 modules and 1,334 public declarations.
 All five strict actual-path checks, all three individual real builds and
 the unchanged full ten-check gate passed. The gate exited zero in 276.062

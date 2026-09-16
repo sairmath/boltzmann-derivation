@@ -10,7 +10,21 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
-The next E chronology continuation freezes the CLOSED non-strict enabled
+The continuation after `29590af` freezes actual E zero/one recognition,
+recursive finite-word domains and their exact geometric image measures.
+The fixed-horizon cover keeps free endpoints and geometric pair uniqueness
+as explicit helper conditions, then discharges them almost everywhere by
+construction and fixed-time event nullity. A countable open cover is not
+called a disjoint open partition. Global AE measurability, null images and
+signed input-representative congruence concern the SAME invariant raw E
+flow. Raw zero-observation word maps allow actual zero-time collisions;
+all-certificate smooth representation, not AE equality of raw maps, is the
+null-image proof route. Signed integrability and the integral identity are
+not inferred from these regularity statements. All twelve strict checks,
+ten individual builds and the unchanged full ten-check gate pass; exact
+source hashes and immutable evidence are in the source/handoff record.
+
+The verified `29590af` E chronology checkpoint freezes the CLOSED non-strict enabled
 contact locus, genuine compact flight windows and both orientations of the
 selected pair. It does not replace allowed overlaps or outgoing transparent
 contacts by ordinary nonoverlap. Zero-collision recognition is proved from

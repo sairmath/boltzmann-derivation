@@ -31,9 +31,18 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderEnabledFirstEvent.lean` | `2fb6a2aabe70b2c5bd49e2f204a9c320bca4929d28c8811133d0d8289024cfa8` |
 | `AlexanderExceptionalMeagreness.lean` | `2adab95022054db88fd370e923613ed6bfc5b7bae62684be58853c86279052ab` |
 | `AlexanderExceptionalSet.lean` | `7344dfb7265fbbfe43fee16ec61a6b0f27628d4da23468fb4693e7211d95a568` |
+| `AlexanderExtendedChronologyCover.lean` | `5acbea86a22201b73dec3cfc01e7dd11de97482eedc859892b52d611e1fe3899` |
+| `AlexanderExtendedChronologyMeasurability.lean` | `d236a0f001a6aeff826353cb6707833dfaf2a9b3290f24f991ba29d6eabfa7ca` |
+| `AlexanderExtendedChronologyRecognition.lean` | `469aae015537fa5e8be0da1ab5695a3d1dc430fe501436c55d2dc0ee0a903eb9` |
+| `AlexanderExtendedChronologyWord.lean` | `181967b1a289b813ac25e3d923e9a8e20786c5f634f1bff5888acc450f221f3d` |
+| `AlexanderExtendedChronologyWordVolume.lean` | `f51bde504ef132ba768d20b6f66986095141deb4b1da6d446a3d6203359cfeb2` |
 | `AlexanderExtendedFiniteFibers.lean` | `b0d6bc032f735a8bba8a6eba25be556e3b7b9bec28a7736db2cc4be8300be73b` |
+| `AlexanderExtendedIncomingRecognition.lean` | `80e12963c219fcfc4d71daf3f3d69afb4181a884827ba763caa6e5d3003ca06c` |
 | `AlexanderExtendedLocalFiniteness.lean` | `5fb060f88e8e660aa53ed50b99e277cceb2fb7eb6793a914e93c77ec13b5315f` |
+| `AlexanderExtendedNullImages.lean` | `1c31670b7f574e56e75ba279830889a778aa445f9f005e7c2c3ab60984bce68b` |
 | `AlexanderExtendedOneChronology.lean` | `9e1ad2da929a5eb592a1d254c994ef61ce0d5b2be387f3d6ba48eef0a85f22dd` |
+| `AlexanderExtendedOneVolume.lean` | `a129e5699334706aa94d200a29ca5b813429025ad2208acde49d60771c012424` |
+| `AlexanderExtendedOutgoingRecognition.lean` | `a49dee137247d6c89c0e67285ae54b27d1dff4671d05cd744733433790bbdb10` |
 | `AlexanderExtendedSemigroup.lean` | `5e8407557d9c5687bf0b3552c11218b2d05174fd73b18e3c2523d5798e595c75` |
 | `AlexanderExtendedSeparation.lean` | `f1b83f18b61aed84f43ef74e12661911c5d4c5181fd6426c4097d2d6488034a6` |
 | `AlexanderExtendedTimeShift.lean` | `62b27ead07b6fae9ef044508438cf6e41bdabcfba8c1eee2b203f22b73acffcf` |
@@ -56,6 +65,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderFiniteWindowShiftRegularity.lean` | `af35328d3f66b2cd739d19c088239d8dca70558279810aeb767c33478fd985a6` |
 | `AlexanderFirstEvent.lean` | `4cc7cf010eacc78514aacbe6a51af2d3575cd5c7b364c5ff535ccc3131b1cbea` |
 | `AlexanderFixedTimeNullity.lean` | `97a68c9693ab78a413524a9c3e8ccb3a430d4fa7e048bfb4f34bd9317310dd6f` |
+| `AlexanderForwardRawWord.lean` | `2c8099bdb93dd91d013afa997f749bea717df3f6799786fa28f1a689ddcca093` |
 | `AlexanderFreeQuotientTopology.lean` | `405667d82855599096f1e1a126068f8d059b8e604bd5fea05e3e6c9a00f1bcf1` |
 | `AlexanderGlobalConstruction.lean` | `255c6fad3dd97e8a174828b9ee6df32564e1298c86c15ce0f21ed562e456af98` |
 | `AlexanderGrazingBadSet.lean` | `310eb3acbdb0f3cf82a697310570dfdb7de3834a61ab4455b11e4faba4492b66` |
@@ -413,6 +423,55 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.not_nonempty_extendedDynamicsCertificate_of_equalVelocity_contact` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L464)
 - `Boltzmann.HardSphere.not_nonempty_extendedDynamicsRealization_of_two_le` — [source](../Boltzmann/HardSphere/AlexanderExceptionalSet.lean#L487)
 
+## AlexanderExtendedChronologyCover.lean
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.collisionAt_timeShift_iff` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyCover.lean#L28)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.collisionCount_timeShift_lt` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyCover.lean#L40)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_chronologyWord_of_free_endpoints` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyCover.lean#L66)
+
+## AlexanderExtendedChronologyMeasurability.lean
+
+- `Boltzmann.HardSphere.extendedChronologyWindowDomain` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyMeasurability.lean#L32)
+- `Boltzmann.HardSphere.isOpen_extendedChronologyWindowDomain` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyMeasurability.lean#L39)
+- `Boltzmann.HardSphere.ae_mem_extendedChronologyWindowDomain` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyMeasurability.lean#L46)
+- `Boltzmann.HardSphere.exists_countable_extendedChronologyWord_cover` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyMeasurability.lean#L78)
+- `Boltzmann.HardSphere.aemeasurable_alexanderExtendedInvariantFlowMap` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyMeasurability.lean#L96)
+
+## AlexanderExtendedChronologyRecognition.lean
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.mem_freeFlightDomain_of_noCollision` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyRecognition.lean#L26)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.mem_oneCollisionChronology_of_unique_event` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyRecognition.lean#L67)
+
+## AlexanderExtendedChronologyWord.lean
+
+- `Boltzmann.HardSphere.ExtendedChronologyBlock` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L25)
+- `Boltzmann.HardSphere.ExtendedChronologyBlock.freeFlight` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L26)
+- `Boltzmann.HardSphere.ExtendedChronologyBlock.oneCollision` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L27)
+- `Boltzmann.HardSphere.ExtendedChronologyBlock.duration` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L30)
+- `Boltzmann.HardSphere.ExtendedChronologyBlock.domain` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L36)
+- `Boltzmann.HardSphere.ExtendedChronologyBlock.endpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L43)
+- `Boltzmann.HardSphere.ExtendedChronologyBlock.isOpen_domain` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L49)
+- `Boltzmann.HardSphere.ExtendedChronologyBlock.continuousOn_endpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L57)
+- `Boltzmann.HardSphere.ExtendedChronologyBlock.differentiableAt_endpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L68)
+- `Boltzmann.HardSphere.ExtendedChronologyBlock.abs_det_fderiv_endpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L80)
+- `Boltzmann.HardSphere.ExtendedChronologyBlock.injOn_endpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L99)
+- `Boltzmann.HardSphere.ExtendedChronologyBlock.endpoint_eq_trajectory` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L111)
+- `Boltzmann.HardSphere.extendedChronologyWordDuration` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L121)
+- `Boltzmann.HardSphere.extendedChronologyWordEndpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L126)
+- `Boltzmann.HardSphere.extendedChronologyWordDomain` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L134)
+- `Boltzmann.HardSphere.isOpen_extendedChronologyWordDomain` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L140)
+- `Boltzmann.HardSphere.continuousOn_extendedChronologyWordEndpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L151)
+- `Boltzmann.HardSphere.extendedChronologyWordEndpoint_eq_trajectory` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWord.lean#L164)
+
+## AlexanderExtendedChronologyWordVolume.lean
+
+- `Boltzmann.HardSphere.differentiableAt_extendedChronologyWordEndpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWordVolume.lean#L29)
+- `Boltzmann.HardSphere.abs_det_fderiv_extendedChronologyWordEndpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWordVolume.lean#L40)
+- `Boltzmann.HardSphere.injOn_extendedChronologyWordEndpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWordVolume.lean#L65)
+- `Boltzmann.HardSphere.aemeasurable_map_extendedChronologyWordEndpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWordVolume.lean#L77)
+- `Boltzmann.HardSphere.ae_alexanderExtendedInvariantFlowMap_eq_chronologyWord_on_domain` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWordVolume.lean#L94)
+- `Boltzmann.HardSphere.aemeasurable_map_alexanderExtendedInvariantFlowMap_chronologyWordDomain` — [source](../Boltzmann/HardSphere/AlexanderExtendedChronologyWordVolume.lean#L114)
+
 ## AlexanderExtendedFiniteFibers.lean
 
 - `Boltzmann.HardSphere.alexanderBackwardCandidates` — [source](../Boltzmann/HardSphere/AlexanderExtendedFiniteFibers.lean#L33)
@@ -420,6 +479,13 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ExtendedDynamicsCertificate.initial_mem_backwardCandidates` — [source](../Boltzmann/HardSphere/AlexanderExtendedFiniteFibers.lean#L47)
 - `Boltzmann.HardSphere.finite_initialStates_extended_endpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedFiniteFibers.lean#L59)
 - `Boltzmann.HardSphere.finite_fiber_alexanderExtendedInvariantFlow` — [source](../Boltzmann/HardSphere/AlexanderExtendedFiniteFibers.lean#L71)
+
+## AlexanderExtendedIncomingRecognition.lean
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.eq_freeTransport_of_noEnabled_before` — [source](../Boltzmann/HardSphere/AlexanderExtendedIncomingRecognition.lean#L27)
+- `Boltzmann.HardSphere.extendedOneCollisionChronologyDomain_noEnabled_before` — [source](../Boltzmann/HardSphere/AlexanderExtendedIncomingRecognition.lean#L59)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.oneCollisionChronology_incoming` — [source](../Boltzmann/HardSphere/AlexanderExtendedIncomingRecognition.lean#L83)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.oneCollisionChronology_collision` — [source](../Boltzmann/HardSphere/AlexanderExtendedIncomingRecognition.lean#L96)
 
 ## AlexanderExtendedLocalFiniteness.lean
 
@@ -433,6 +499,12 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ExtendedDynamicsCertificate.satisfiesBFKCollisionBound` — [source](../Boltzmann/HardSphere/AlexanderExtendedLocalFiniteness.lean#L139)
 - `Boltzmann.HardSphere.ExtendedDynamicsCertificate.satisfiesExtendedCollisionBound` — [source](../Boltzmann/HardSphere/AlexanderExtendedLocalFiniteness.lean#L148)
 
+## AlexanderExtendedNullImages.lean
+
+- `Boltzmann.HardSphere.volume_forwardRawWord_image_inter_of_null` — [source](../Boltzmann/HardSphere/AlexanderExtendedNullImages.lean#L31)
+- `Boltzmann.HardSphere.volume_image_alexanderExtendedInvariantFlow_of_null` — [source](../Boltzmann/HardSphere/AlexanderExtendedNullImages.lean#L44)
+- `Boltzmann.HardSphere.alexanderExtendedInvariantFlowOperatorReal_ae_congr` — [source](../Boltzmann/HardSphere/AlexanderExtendedNullImages.lean#L82)
+
 ## AlexanderExtendedOneChronology.lean
 
 - `Boltzmann.HardSphere.extendedOtherEnabledContactLocus` — [source](../Boltzmann/HardSphere/AlexanderExtendedOneChronology.lean#L30)
@@ -440,6 +512,20 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.extendedOneCollisionChronologyDomain` — [source](../Boltzmann/HardSphere/AlexanderExtendedOneChronology.lean#L54)
 - `Boltzmann.HardSphere.isOpen_extendedOneCollisionChronologyDomain` — [source](../Boltzmann/HardSphere/AlexanderExtendedOneChronology.lean#L64)
 - `Boltzmann.HardSphere.extendedOneCollisionChronologyDomain_selectedPrecollisional` — [source](../Boltzmann/HardSphere/AlexanderExtendedOneChronology.lean#L91)
+
+## AlexanderExtendedOneVolume.lean
+
+- `Boltzmann.HardSphere.alexanderExtendedInvariantFlowMap_eq_oneCollisionBranch_of_domain` — [source](../Boltzmann/HardSphere/AlexanderExtendedOneVolume.lean#L30)
+- `Boltzmann.HardSphere.ae_alexanderExtendedInvariantFlowMap_eq_oneCollisionBranch_on_domain` — [source](../Boltzmann/HardSphere/AlexanderExtendedOneVolume.lean#L45)
+- `Boltzmann.HardSphere.aemeasurable_map_alexanderExtendedInvariantFlowMap_oneCollisionDomain` — [source](../Boltzmann/HardSphere/AlexanderExtendedOneVolume.lean#L64)
+
+## AlexanderExtendedOutgoingRecognition.lean
+
+- `Boltzmann.HardSphere.forwardFreeTransport_eq_collisionUpdate_of_gap` — [source](../Boltzmann/HardSphere/AlexanderExtendedOutgoingRecognition.lean#L27)
+- `Boltzmann.HardSphere.extendedOneCollisionChronologyDomain_noEnabled_after` — [source](../Boltzmann/HardSphere/AlexanderExtendedOutgoingRecognition.lean#L53)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.oneCollisionChronology_noCollision_after` — [source](../Boltzmann/HardSphere/AlexanderExtendedOutgoingRecognition.lean#L84)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.oneCollisionChronology_outgoing` — [source](../Boltzmann/HardSphere/AlexanderExtendedOutgoingRecognition.lean#L120)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.oneCollisionChronology_endpoint` — [source](../Boltzmann/HardSphere/AlexanderExtendedOutgoingRecognition.lean#L143)
 
 ## AlexanderExtendedSemigroup.lean
 
@@ -651,6 +737,14 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_physicalRealization_of_notMem_exceptional` — [source](../Boltzmann/HardSphere/AlexanderFixedTimeNullity.lean#L32)
 - `Boltzmann.HardSphere.volume_preimage_alexanderModifiedFlow_of_null` — [source](../Boltzmann/HardSphere/AlexanderFixedTimeNullity.lean#L51)
 - `Boltzmann.HardSphere.volume_alexanderModifiedCollisionAtFixedTime` — [source](../Boltzmann/HardSphere/AlexanderFixedTimeNullity.lean#L103)
+
+## AlexanderForwardRawWord.lean
+
+- `Boltzmann.HardSphere.alexanderForwardRawWordOrigin` — [source](../Boltzmann/HardSphere/AlexanderForwardRawWord.lean#L34)
+- `Boltzmann.HardSphere.alexanderForwardRawWordDomain` — [source](../Boltzmann/HardSphere/AlexanderForwardRawWord.lean#L42)
+- `Boltzmann.HardSphere.differentiableOn_alexanderForwardRawWordOrigin` — [source](../Boltzmann/HardSphere/AlexanderForwardRawWord.lean#L50)
+- `Boltzmann.HardSphere.ActualBackwardCollisionWord.forward_origin` — [source](../Boltzmann/HardSphere/AlexanderForwardRawWord.lean#L63)
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_forwardRawWord` — [source](../Boltzmann/HardSphere/AlexanderForwardRawWord.lean#L108)
 
 ## AlexanderFreeQuotientTopology.lean
 
