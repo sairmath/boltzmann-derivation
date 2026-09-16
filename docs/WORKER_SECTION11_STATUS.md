@@ -37,12 +37,17 @@ an open good neighborhood of the actual reader, retaining goodness on the
 entire selected support rather than selecting only the reader singleton.
 
 This is a checked countermodel to that finite structural implication only.
-All-goodness of the entire unsplit original Q has not been established for
-the candidate. Definition 9.4 uses selected-subcase goodness, whereas the
-Section 11 entry does not explicitly reset the input to a selected branch.
-If the original hypothesis is read as all-goodness on the entire unsplit Q,
-that stronger hypothesis remains unverified. The candidate therefore does
-not justify an unqualified claim that the full paper proposition is false.
+The candidate does not justify an unqualified claim that the full paper
+proposition is false. Definition 9.4 uses goodness on the current input's
+support, after any selected splitting subcases. The Section 11 entry says
+no splitting is needed in its simplified algorithm; it does not separately
+identify that support with the pointwise unmodified literal equation-(7.8)
+function. All-goodness of that entire unsplit function is unproved here,
+but is not established as an additional original delivery requirement.
+Conversely, the selected-branch certificate alone does not establish every
+part of the complete original source correspondence. Checkpoint 052 retires
+the experimental whole-literal-Q target as an uncertified translation;
+it does not replace the original statement by a weaker target.
 Checkpoint 038 constructed a complete actual associated topological reduction
 of the same candidate. Checkpoint 039 now combines that actual reduction,
 its strict original event-time domain, all-33 goodness of its own original
@@ -1441,6 +1446,53 @@ literal 11.24 is marked complete. Evidence is retained in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-049`.
 
 ## Verification and commit records
+
+Checkpoint 052 corrects the outstanding-target audit without adding a
+production lemma. Three independent source reviews compared Definition 8.9
+(printed page 70), Definition 9.4 (pages 83--84), Section 11.1 (page 99),
+all nine Proposition 10.4 clauses, and the last paragraph of Proposition
+11.24 (page 123) with the current interfaces.
+
+The whole-literal-Q expression checked in checkpoint 051 is not a certified
+translation of the complete paper hypotheses. Its `fA` input requires only
+phase measurability, whereas the paper's particular approximation has an
+initial-value identity and recurrence (3.16). Its Definition 3.20 caps are
+also independent of the supplied epsilon and tau. In addition, Remark 7.6
+allows a Borel representative that removes simultaneous collision times;
+pointwise support of the unmodified literal formula is not definitionally
+that representative's support. No proof shows that repairing these source
+interfaces supplies the missing numerical bound. The experiment is retired
+as a claimed source-exact target, not promoted to a production assumption.
+The existing `ToyAllThirtyThreeGood` quantifier over all structural free
+cuts is a uniform sufficient input to the output-count theorems. This
+review does not prove its exact equivalence with the paper's operational
+phrase "all {33} molecules"; its documentation alone is not such a proof.
+
+The direct counting attempt keeps the original goal
+`toyConnectionCount previous upper lower <= toyPairedCrossBonds.card`.
+After the source-predicate correspondence, one can inspect each actual
+lower component by its incident original cross bonds. If there are at
+least two, each such bond has a partner in that component; components with
+zero or one provide none. This attempts aggregate counting and does not
+require a separate assigned entry for every counted particle line. The
+attempt did not derive enough total bonds from the original hypotheses.
+Zero exceptional middle components force a connection to use the lower
+layer; they do not say that its starting atom lies outside that layer.
+The lower forest excludes an internal cycle, but a connection to another
+crossing line can already end at a lower atom. The existing exact root
+alternative retains continued upper crossing as a possibility. Its bound
+by the small upper crossing count is not a proof that this count is zero.
+
+No new numerical theorem, countermodel extension, support restriction, or
+upper-coverage premise is introduced. Proposition 11.24's original second
+bullet remains open. The evidence and route disposition are retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/checkpoint-052`.
+Only this status document changes in the worktree. The 388 production
+module hashes, 2,109 public names, and checkpoint 051 strict-compilation
+records remain unchanged. Documentation checks and the source/log manifest
+checks pass; the unchanged full build is not rerun. The latest full
+verification remains checkpoint 051 with log SHA256
+`37369875201d0bea4dc48edd376a44bf2dc87b74450c4f7ec125ff0729b691b0`.
 
 Checkpoint 051 connects Definition 11.23's counted carrier directly to the
 existing Definition 3.19 predicates. The single public theorem
