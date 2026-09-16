@@ -37287,6 +37287,194 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 437: actual PAPER multiplier locality and physical coordinate products (2026-09-15)
+
+Based on verified C436 `82983668efa3e860b359af30e86d810522e69fb3`.
+The existing total PAPER multiplier now has exact source-AE physical
+coordinate locality: almost every ORIGINAL full source can be compared
+with EVERY target having the same original ambient particle restriction.
+The target need not be generic. The derived component-coordinate product
+uses the actual physical subsets and arbitrary frozen complements, all
+chosen AFTER the same original physical AE quantifier.
+
+Production source map and exact scope:
+
+- C1183, `Boltzmann/HardSphere/FixedPairTimedInitialConfigurationTransport.lean`:
+  equality on the two actual molecule particle subsets implies equality
+  of their actual partial trajectories and the complete pair-composed
+  trajectory. A full dependent package transports both associated
+  reductions, particle-line agreement, Footnote-7 prohibition, composed
+  admissibility, the original interaction and pre-collision at the SAME
+  given time. The original maximal-piece carriers, closed layer window
+  and complete governing history remain intact. Both directions construct
+  actual contexts. The exact joined-pair wrapper derives the two subset
+  restrictions from existing ambient support inclusions.
+- C1184, `Boltzmann/HardSphere/PaperOverlapTimeInitialConfigurationTransport.lean`:
+  an actual supplied paper realization transports across equal ambient
+  physical restrictions. Only witness contexts are chosen; the entire
+  original O-atom time function is retained definitionally. The literal
+  order predicate agrees, and proved cluster/pair locality gives equality
+  of the complete realization-relative PAPER products. No independent
+  time selection, extra oracle restriction or old certified-order bridge
+  is used.
+- C1185, `Boltzmann/HardSphere/TotalPaperIndicatorInitialConfigurationLocalityAE.lean`:
+  choice independence is needed ONLY at the source. On target support,
+  its opaque selected realization is transported BACK to the source at
+  the same times; source independence then compares total products.
+  Off target support, forward transport proves source nonexistence, so
+  both original totalizations vanish. C436 gives the source property AE
+  before EVERY target. No choice-covariance assumption or target AE
+  premise is inserted, and no singular-section null preimage is used.
+- C1186, `Boltzmann/HardSphere/TotalPaperIndicatorParticleCoordinates.lean`:
+  the existing physical merge with any frozen complement defines an
+  actual original-particle-coordinate function. Its restriction lift is
+  pointwise local just by congruence of the input. The original total
+  PAPER multiplier equals these lifts on one full-source AE set BEFORE
+  ALL complements. The zero-complement representative is a specialization;
+  all-complement agreement is asserted only at restrictions of those
+  same AE full sources, not at every arbitrary local configuration.
+- C1187, `Boltzmann/HardSphere/Definition529PaperParticleCoordinateProductAE.lean`:
+  only the COUNTABLE type Finset Nat of root-splitting parameters and
+  the finite actual Option-root component carrier are intersected.
+  Arbitrary complements remain inside each already proved AE result.
+  C436's total PAPER factorization then gives the product of genuine
+  actual-component particle-coordinate functions at the actual physical
+  restrictions, simultaneously for every splitting and complement family.
+
+Representation and source fidelity:
+
+The coordinate function uses the existing split/merge equivalence on
+literal one-based selected/complement labels; its bridge to the original
+multiplier is the proved AE equality, not an identification by definition.
+The actual component support is the existing carrier boundary's ambient
+particle set, with its previously proved equality to the real component
+particle subset. Neither cardinality relabeling nor a normalized/discarded
+complement replaces the physical carrier.
+
+Locked arXiv:2408.07818v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 5.1--5.3, Remark 5.4, Definition 5.7 and equation (5.10)
+(printed pp. 37--41) use actual subset trajectories and pair-composed
+overlap histories. The transport here changes only coordinates outside
+the SAME physical subsets, retaining the SAME truncated rule and history;
+it does not restrict a governing rule to a different particle subset.
+The complete Definitions 3.15--3.17, Remark 3.16 and Footnote 6 (p. 30),
+Definition 3.22 (pp. 32--33), and equations (5.25)--(5.31) with their
+surrounding argument (pp. 44--45) distinguish prescribed transport from
+full-set truncated transport. The literal paper (5.10) is the independent
+cluster/pair/order product. Do not force it through the distinct old
+certified full-trajectory order predicate.
+
+Five production modules contain 783 lines / 41,918 bytes, with
+15 exact public declarations: two definitions and thirteen theorems.
+There is one private helper theorem. Final scratch-to-production
+changes are import-only, with byte deltas 0/+9/+9/+9/+9 in
+C1183--C1187 order. Every public name is registered once in both
+registries, and the generated umbrella imports all five modules.
+
+Frozen production SHA256 values:
+
+- `Boltzmann/HardSphere/FixedPairTimedInitialConfigurationTransport.lean`: `fc77fb0431fcbeebb4332d7b77d98f70b4a98204f41e410e98c3a5f5e7ee9656`
+- `Boltzmann/HardSphere/PaperOverlapTimeInitialConfigurationTransport.lean`: `ad7e9c9691b18fab3612afce8ff58cd355e921b839b97570a18e748973168855`
+- `Boltzmann/HardSphere/TotalPaperIndicatorInitialConfigurationLocalityAE.lean`: `0d8502feaa82f7c3b80592a253ed18591bf9590b79273235479eb2e4303f5300`
+- `Boltzmann/HardSphere/TotalPaperIndicatorParticleCoordinates.lean`: `e9164ba7b30df5d601579552df41881d0b40d1c7439845d8f9aecd1aaaee4bc1`
+- `Boltzmann/HardSphere/Definition529PaperParticleCoordinateProductAE.lean`: `34913b855828696038c1eb04abd276701c36754f654153709c6372d498323b13`
+
+Verification and conservative repair record:
+
+All scratch checks use trust zero, warnings as errors, autoImplicit false
+and default resources. Root-reaped sequence 36545 stopped with exit one
+at C1185: C1183 and C1184 had already passed with EMPTY logs. The only
+C1185 goal was the definitional identity of `targetTimes := choice htarget`.
+Adding that local name to the final simp list changes no public statement
+or mathematical premise. The saved original is 93 lines / 4,943 bytes,
+SHA256 `7cfec2fc652f60caa0f793244b400474fd0b35472909df68b4c6803605d1796a`;
+the exact +13-byte proof repair is independently reversible.
+Sequence 91453 was root-reaped exit zero with EMPTY C1185/C1186/C1187 logs.
+Independent FULL source/API QA passed all five final sources, including
+complete dependent packages, actual trajectory/history transport,
+source-only genericity and countable versus uncountable quantifiers.
+Strict production sequence 8856 was root-reaped exit zero with EMPTY
+logs for all five production modules and the umbrella. Complete staged
+preflight, receipt-inclusive gates and fresh immutable QA precede checkpoint.
+
+Remaining frontier:
+
+Actual total PAPER multipliers now admit actual particle-coordinate
+product representatives AE. This is not a proof that an arbitrary raw
+pointwise flow-fiber operator respects AE input equality. Measurability,
+integrability, source-flow compatibility and forward null-image control
+must be established or retained explicitly before an operator/L1 passage.
+The legacy associated boundary still carries IsPrescribed, selected
+flow/reduction data and universal raw fiber summability; none is solved
+by a multiplier identity. Preserve the old certified operator separately
+when introducing an explicitly PAPER-named equation-(5.29) construction.
+The separate full-set certified trajectory is not silently identified with
+independently evolved deleted clusters.
+
+Actual truncation isolation, prefix-rule restriction, selected uniqueness
+and Footnote-6 history remain separate. Physical (5.14)/(5.59),
+every-permutation compatibility, single-root covariance, full (5.61),
+quantitative (5.46), operator/L1 and Proposition 5.16 remain open.
+C1091/C1096/C1099 remain C-only; C1108 changes only a NEW associated
+boundary. Preserve first-layer decoder, fixed-end/sign, bad-initial
+null-IMAGE and original Bol-seminorm/Step-3 d <= 4 distinctions.
+No numbered main-result closure. Workers and the unrelated work-split
+edit remain untouched. No push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.definition53_exists_timedEdgeInteraction_iff_of_pairRestrictions_eq`
+- `Boltzmann.HardSphere.definition57ExactJoinedPairInteractionPrecollision_iff_of_restrict_eq`
+- `Boltzmann.HardSphere.Definition57ExactPaperOverlapTimeRealization.transportInitialRestriction`
+- `Boltzmann.HardSphere.Definition57ExactPaperOverlapTimeRealization.transportInitialRestriction_overlapTime`
+- `Boltzmann.HardSphere.Definition57ExactPaperOverlapTimeRealization.transportInitialRestriction_order_iff`
+- `Boltzmann.HardSphere.Definition57ExactPaperOverlapTimeRealization.transportInitialRestriction_paperIndicatorProduct`
+- `Boltzmann.HardSphere.definition57ExactTotalPaperIndicatorProduct_eq_of_initialRestriction_of_choiceIndependence`
+- `Boltzmann.HardSphere.ae_definition57ExactTotalPaperIndicatorProduct_eq_of_initialRestriction`
+- `Boltzmann.HardSphere.definition57ExactTotalPaperIndicatorOnParticleCoordinates`
+- `Boltzmann.HardSphere.definition57ExactTotalPaperIndicatorOnParticleCoordinates_lift_dependsOnly`
+- `Boltzmann.HardSphere.ae_definition57ExactTotalPaperIndicatorProduct_eq_particleCoordinates`
+- `Boltzmann.HardSphere.ae_definition57ExactTotalPaperIndicatorProduct_eq_zeroComplementCoordinates`
+- `Boltzmann.HardSphere.ae_definition57ExactTotalPaperIndicatorOnParticleCoordinates_eq_all_complements`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.ae_retainedActualComponentTotalPaperIndicatorProduct_eq_particleCoordinates`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.ae_retainedTotalPaperIndicatorProduct_eq_prod_actualParticleCoordinates`
+
+C437 staged preflight and independent immutable-blob receipt:
+
+Base `82983668efa3e860b359af30e86d810522e69fb3`; initial staged
+tree `65fc4851571367598b5376aeabdf853c23391918`.
+Strict production sequence 8856 was root-reaped exit zero, with all
+five module logs and the umbrella log empty. Complete ten-gate
+preflight 82966 was root-reaped exit zero and ends with
+`All local verification checks passed.`. Its log is 651 lines /
+57,816 bytes, SHA256
+`61c172515f24a63d8525fda7ab34eacd5a693f7d8af5b4d21ac0f1c84decae22`.
+Metrics: 10,693 build jobs; 2,037 umbrella modules; 2,038 trust-scanned
+Lean files; 4,232 internal import edges; 14,124 axiom-audited and
+16,277 blueprint declarations. Only Classical.choice, Quot.sound and
+propext are used. English checks pass for 19 documents; links pass
+for 381 files and 11 local links. Gate 9 explicitly skips Examples.
+
+Independent immutable-source/API review passed every one of the twelve
+paths, five hashes, 783 lines / 41,918 bytes, and all 15 exact public
+registrations: two definitions and thirteen theorems. The one private
+helper is absent from both public registries. Import-only promotion and
+the original proof-repair recovery were independently checked.
+Four identical initial C437 sections are 153 lines / 10,167 bytes,
+SHA256 `f1b5490de960fbe5601ed12ddb08b0ff44ea82387d4736b66d2dbb2fcd4d1ee0`.
+Removing them recovers all prior history byte-for-byte outside only
+the authorized current CC frontier replacement. Full trajectory/history
+transport, source-only AE locality, actual merge coordinates and
+countable splitting versus arbitrary complement quantifiers were checked.
+
+The unrelated work-split +41 edit remains byte-identical and unstaged.
+Read-only workers: Claude a2156fd7, unchanged four paths; Section 11
+freshly clean at 9a11b00e769dea6861a289d7f66fc5f1651db6ab.
+Neither worker was modified. This receipt is appended identically in
+all four documents. Final receipt-inclusive gates and a fresh
+post-REAP immutable ACK precede the guarded local checkpoint. No push.
+
 ## CYCLE 436: physical-initial AE paper-time uniqueness and total component products (2026-09-15)
 
 Based on verified C435 `5599aa2af60e1e6cf5f3e31999dffcc9e306c72e`.
