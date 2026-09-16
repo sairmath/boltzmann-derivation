@@ -23386,6 +23386,185 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 452: a proved total-realization obstruction and the AE replacement route (2026-09-16)
+
+Based on verified C451 `e1feb9dfd8805877b2ea0d2519a944c27630c241`.
+The legacy total E-realization type is now PROVED uninhabited at d=2,
+N=2, epsilon=1. The literal initial state consists of two stationary
+particles at unit separation. The unchanged non-strict E gate forces an
+actual collision at zero; actual velocity discontinuity forces strictly
+negative collision coefficient, contradicting zero relative velocity.
+This refutes the implementation's universal certification requirement,
+NOT the paper's almost-everywhere existence or uniqueness statement.
+
+A NEW guarded AE interface now demands certificates only outside a
+single null exceptional initial set. The genuine finite-word coverage
+route is migrated to this interface, with exact selected raw-map output
+and actual strict-past count. The old types remain unchanged and are NOT
+declared equivalent. Do not use legacy conditional coverage as evidence
+that its total realization parameters can be supplied.
+
+Production source map and exact implementation bridges:
+
+- C1270, `Boltzmann/HardSphere/BareExtendedOutgoingPrecollisionExclusion.lean`:
+  at an actual E-collision, explicit exclusion of third-particle radius
+  contact implies the existing full physical outgoing update has NO
+  non-strict pre-collisional distinct pair, for ANY normal. Actual strict
+  incoming coefficient and reflection give a positive active scalar;
+  reversed orientation preserves it. Shared pairs use unchanged positions.
+  Disjoint pairs are unchanged in full phase and would trigger an
+  incompatible actual E-collision at the same time.
+- C1271, `Boltzmann/Molecule/BareExtendedUniformOutgoingPrecollisionExclusion.lean`:
+  C1269 supplies BOTH third-contact exclusions through the canonical
+  labeling. ONE initial AE set precedes all supplied certificates,
+  finite-event witnesses, actual and candidate pairs and all normals.
+  There is no associated reduction, selected trajectory or separation
+  premise; the raw incidence supplies only the finite line carrier.
+- C1272, `Boltzmann/HardSphere/ExtendedTotalRealizationObstruction.lean`:
+  prove generic no-certificate statements for incompatible initial
+  pre-collision pairs and for an equal-velocity initial pre-collision.
+  The explicit two-dimensional, two-particle, unit-diameter stationary
+  contact gives a concrete no-certificate theorem and hence the total
+  realization obstruction. The returned actual normal need not be
+  identified: zero relative velocity kills its coefficient for any normal.
+- C1273, `Boltzmann/HardSphere/ModifiedDynamicsAERealization.lean`:
+  certificates are selected only on the complement of an outer-null
+  initial set. Nonemptiness of this new type is proved EQUIVALENT to AE
+  certificate existence; source AE well-definedness constructs such a
+  selection by choice. A total RAW map may use arbitrary fallback values
+  on bad inputs, never bad-input certificates. All fallback choices agree
+  on ONE initial full-volume set before ALL query times. Identity fallback
+  preserves the raw initial value; source AE uniqueness identifies the
+  selected map with every actual supplied certificate, uniformly in time.
+- C1274, `Boltzmann/HardSphere/Proposition45AlexanderAERegularityInput.lean`:
+  the new E/T input retains the common exceptional set, original
+  well-definedness targets, selected bounded-horizon finiteness and
+  separately quantified fixed-time collision nullity. Its certificate
+  fields are guarded by the SAME good-domain proof. It yields the original
+  Proposition45Part1Claim conditional on this external input. Restricting
+  the old input gives a one-way conversion; guarded fixed-time collision
+  sets are subsets of their old selected sets. No converse is claimed.
+- C1275, `Boltzmann/HardSphere/ExtendedAEFiniteHistoryCoverage.lean`:
+  both new E/T realization projections preserve the input's EXACT common
+  exceptional set, selected certificates and explicit truncation reading.
+  Off that set, the totalized raw E-trajectory equals its selected actual
+  trajectory at ALL times. C1267 then supplies genuine open-gap physical
+  words at every query and every labeling after ONE initial AE quantifier.
+  Word length is the literal strict-past collision ncard of the raw map,
+  and branch output equals the selected raw query. No total certificate,
+  new regularity field, molecule reduction or BFK bound is used.
+
+Locked source: arXiv:2408.07818v3, equation (1.2), Definitions 3.7,
+3.15, 4.1 and 4.3, Remark 3.16, Proposition 4.5(1) and the complete
+proof of Proposition 4.5 in Appendix A, printed pages 27, 29--30,
+35--36 and 186--188. Remark 3.16, the printed Proposition 4.5 and its
+complete Appendix A proof were reread for the interface audit.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Six production modules: 709 lines / 36,266 bytes; 24 public declarations
+(2 structures, 8 definitions, 14 theorems), no private declarations or
+project axioms. All scratch modules passed default-resource strict
+trust-zero/warnings-as-errors/autoImplicit-false compilation. ROOT REAP
+88440 exit 1 included successful EMPTY first-pass C1270/C1271 children,
+then failed C1272's concrete initial-value simp; later children did not
+run. The sole C1272 repair removes an inapplicable if_pos simplifier and
+lets simp reduce the same literal zero-label configuration. Statements
+and witness data are unchanged. ROOT REAP 9335 exit 0 covers repaired
+C1272 and first-pass C1273/C1274/C1275, all EMPTY logs. FULL independent
+semantic/API QA and exact repair-reversal hash checks passed. Promotion
+changes only scratch import paths; all other bytes are exact.
+
+Production freeze hashes (SHA256):
+
+- C1270: `279fc2a667d9f4ee830bba4f44d7024b455ffdccf96f3016a1109b56170322df`.
+- C1271: `a90b646070b35dc88d000186e39bbe2e6a995e0893d301ff84ecfdbcdf7f56fa`.
+- C1272: `1b105e11616a3a9f600e745333a683e6cb3454facc9afc00ac3798d82706fbd1`.
+- C1273: `861296b385dd05bc79060348b3889777017d4802082cad8e4155273565b83c7c`.
+- C1274: `a13245d69aa1ce8f52bc487eb0dedbe9e54c6934a0c569734fc43b45fdb7d471`.
+- C1275: `fc22985dba3910d8832142522b5998281a81e3366239041fc57e9a44b4ef89e4`.
+
+Next prove bare finite-history full-word length/output rigidity using
+the now-derived outgoing exclusion, then jointly measurable selected-query
+extensions and genuine branch transport laws ON THE GOOD DOMAIN.
+C1268's earlier legacy-input coverage remains a correct conditional
+theorem but cannot supply the impossible total realization at the concrete
+parameters above. New AE coverage fixes that premise scope; it does not
+prove Alexander's theorem from nothing or inhabit the external packet.
+
+No numbered main result is closed. Raw fallback equivalence is not a
+measurability, forward-null-image, semigroup or fiber-integral theorem.
+Do not drop the good-domain guard in fiber transport without its own
+AE/null-image proof. Converse E-realization, branch partition, selected
+flow measure/integral laws, actual-molecule construction and prescribed
+reduction-support measurability remain open. Full L1, legacy RAW
+summability and the distinct PAPER multiplier remain open. Physical
+(5.14)/(5.59), truncation isolation, prefix-rule restriction, global
+selected uniqueness, Footnote-6 history, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), operator/L1
+and Proposition 5.16 remain open. Preserve first-layer, C-only/new-boundary,
+fixed-end/sign and original Bol-seminorm/Step-3 d <= 4 distinctions.
+BFK/Alexander remain source-exact explicit inputs, never project axioms.
+External worker worktrees and the protected +41 work-split edit are
+unchanged; no external worker merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.configurationCollisionUpdate_not_precollisional_of_noThirdContact`
+- `Boltzmann.Molecule.ae_bareExtended_allFiniteEvents_outgoing_not_precollisional`
+- `Boltzmann.HardSphere.not_nonempty_extendedDynamicsCertificate_of_incompatible_initial_precollisions`
+- `Boltzmann.HardSphere.not_nonempty_extendedDynamicsCertificate_of_equalVelocity_initial_precollision`
+- `Boltzmann.HardSphere.extendedTotalRealizationGrazingInitial`
+- `Boltzmann.HardSphere.not_nonempty_extendedDynamicsCertificate_grazingInitial`
+- `Boltzmann.HardSphere.not_nonempty_extendedDynamicsRealization_twoParticles_unitDiameter`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.existsAE`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ofExistsAE`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.nonempty_iff_existsAE`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ofWellDefinedAE`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.flowMapWithFallback`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.flowMapWithFallback_apply_of_not_mem`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allTimes_allFallbacks_eq`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.flowMap`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.flowMap_zero`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allCertificates_allTimes_eq_of_wellDefinedAE`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.part1`
+- `Boltzmann.HardSphere.Proposition45AlexanderRegularityInput.toAERegularityInput`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.extendedAERealization`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.truncatedAERealization`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extended_allQueries_physicalOpenGapCollisionBranch`
+
+C452 preflight verification receipt (before final staged rerun):
+
+- Base HEAD: `e1feb9dfd8805877b2ea0d2519a944c27630c241`.
+- Initial staged tree: `212161a969681f9faed68cdb919c19ecf2c8cb36`;
+  exactly thirteen staged paths with all six production hashes above.
+- ROOT REAP 72874 returned exit 0: all six production strict logs and
+  the umbrella strict log are empty under trust zero, warnings as errors
+  and autoImplicit false, with default resource settings.
+- ROOT REAP 12381 returned exit 0: all ten project gates passed, ending
+  `All local verification checks passed.` Preflight log:
+  `/tmp/boltzmann-c452.FqHQmf/preflight.log`, 652 lines / 57,864 bytes,
+  SHA256 `c7efb5f7c8e5999c980c8830f1e3c3ea9fa2eb54f4fbf102febe5e964b719a53`.
+- Build: 10,780 jobs; umbrella: 2,124 modules; trust audit: 2,125 Lean
+  files; import DAG: 4,412 edges; axiom audit: 14,444 declarations,
+  only Classical.choice, Quot.sound and propext; blueprint: 16,597
+  declarations; English: 19 files; links: 381 files / 11 local links.
+  The explicit examples target remains absent and skipped.
+- Independent immutable FULL initial QA passed: exact imports-only
+  promotions, all 24 public names once in both registries, generated
+  imports, and four identical complete 149-line / 9,814-byte sections,
+  SHA256 `75d13c230375cf1512587c6b0ac2fcc53e3f92546c8ed73bbbb6f55a54691320`.
+  The full CC frontier distinguishes the proved implementation obstruction
+  from the paper AE claim and the new conditional good-domain route.
+- The sole unstaged protected +41 work-split edit is unchanged, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  All three external worker HEAD/branch/status guards match baseline.
+- This is preflight evidence only. Before committing, rerun all gates on
+  the final staged tree, ROOT REAP its actual exit, obtain fresh independent
+  acknowledgment, and recheck all commit guards. No external push.
+
 ## CYCLE 451: bare finite E-history words and uniform actual-event exclusion (2026-09-16)
 
 Based on verified C450 `8bcd110113cb76c4afaad5db485e39607769f836`.
