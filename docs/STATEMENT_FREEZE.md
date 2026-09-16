@@ -10,6 +10,20 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The 2026-09-16 continuation explicitly implements the particle-count
+reading used in Proposition 4.5(5), not an asserted equality with the
+printed atom-count variant. A literal finite collision word determines a
+particle/collision multigraph; event positions have a proved physical
+collision-time equivalence. Integral circuit rank is computed and its
+updates are proved. The concrete history Boolean is independent of the
+future extension by a theorem. No cluster cap, oracle soundness, or
+finite-word existence is added as a physical certificate field. The
+singleton size condition `1 <= Lambda` is explicit. Strict-prefix counting
+excludes a terminal outgoing germ but retains time-zero events. The
+first-band counterexample remains unchanged. Source C-molecule
+identification and global truncated integration are not inferred from
+the collision-graph induction or local open-domain Jacobian theorem.
+
 The first-band audit after `f0ab76f` keeps the existing prefix oracle and
 zero-layer semantic witness UNCHANGED. Its exact countermodel target is the
 current interface, not nonexistence of hard-sphere trajectories. Equal

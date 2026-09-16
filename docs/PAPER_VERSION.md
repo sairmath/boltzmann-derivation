@@ -20,6 +20,14 @@ rendered pages 30 and 35. Its counterexample concerns the existing prefix
 oracle's zero-layer extrapolation, not a changed paper version or a claim
 that physical truncated dynamics do not exist.
 
+The 2026-09-16 history translation reread both supplied TeX texts and the
+complete locked definitions on printed pages 27-30 and 35, with page 35
+visually inspected again. All three locked source hashes are unchanged.
+The particle-count convention in the concrete gate is explicitly the
+carrier in Proposition 4.5(5); equivalence to the separate printed
+atom-count reading is not asserted. Existing time-layer definitions are
+preserved rather than silently rewritten.
+
 | Field | Value |
 |---|---|
 | Title | Long time derivation of the Boltzmann equation from hard sphere dynamics |
