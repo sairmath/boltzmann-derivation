@@ -10,6 +10,19 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The first-band audit after `f0ab76f` keeps the existing prefix oracle and
+zero-layer semantic witness UNCHANGED. Its exact countermodel target is the
+current interface, not nonexistence of hard-sphere trajectories. Equal
+closed histories have equal germs at strictly interior times, so the
+obstruction cannot be dismissed as terminal outgoing-value ambiguity.
+The two-particle unit-diameter example collides at time one, before the
+terminal time two and `tau = 3`, and retains `2 <= d`. No source repair or
+atom-count/particle-line substitution is made; validation and the remaining
+semantic choice are tracked in the source/handoff record.
+All three actual-path strict checks, the individual real build and the
+unchanged full ten-check gate pass. The source contract, not an additional
+assumed semantic theorem, is now the precise truncated-closure obstruction.
+
 The continuation after `9b1dff8` freezes the SAME invariant E all-preimage
 operator on full ambient volume. Its disjoint measurable branch partition
 and actual Jacobians are constructed, not assumed. Signed integrability

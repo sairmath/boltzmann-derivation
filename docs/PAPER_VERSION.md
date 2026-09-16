@@ -14,6 +14,12 @@ reread the original/extended-flow conventions and Appendix A. Page 35 was
 also rendered for visual verification of Remark 4.2 and Proposition 4.5.
 No source text or paper version was changed.
 
+The first-band history audit after `f0ab76f` again checked the PDF and both
+TeX hashes, reread printed pages 27-30 and 35, and visually inspected
+rendered pages 30 and 35. Its counterexample concerns the existing prefix
+oracle's zero-layer extrapolation, not a changed paper version or a claim
+that physical truncated dynamics do not exist.
+
 | Field | Value |
 |---|---|
 | Title | Long time derivation of the Boltzmann equation from hard sphere dynamics |

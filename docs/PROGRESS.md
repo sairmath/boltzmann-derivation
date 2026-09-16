@@ -1,5 +1,23 @@
 # Progress log
 
+## 2026-09-15: verified first-band history-reduction obstruction
+
+The signed E checkpoint `f0ab76fe83007e4e2792493245fe76fef59ee878` is
+pushed with exact remote confirmation and both identities
+`sairmath <math@sair.foundation>`. A nine-declaration task-owned module
+now proves the precise inconsistency between the current first-band
+zero-layer selection and a genuine two-particle interior collision.
+Actual-path strict compilation, individual real build and exact-once
+registration pass in the 247-module, 1,420-declaration inventory. All three
+strict checks and the unchanged full ten-check gate also passed. The gate
+exited zero in 202.088 seconds, with 10,292 build jobs, 10,645 axiom-audited
+declarations and 12,798 blueprint declarations. Immutable evidence and the
+exact source hash are retained in the source/handoff record. The physical witness uses
+diameter one, collision time one, terminal time two and `tau = 3` in every
+dimension at least two; the existing certified context is the target of
+the contradiction, not physical dynamics. No protected interface is edited
+or silently repaired. Full supplied-TeX closure remains OPEN.
+
 ## 2026-09-15: actual signed E integral continuation
 
 Checkpoint `9b1dff876af82b021f8f5b5b0d0eaabd2bf2081c` is pushed with

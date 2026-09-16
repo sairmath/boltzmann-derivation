@@ -503,6 +503,7 @@ import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
 import Boltzmann.HardSphere.AlexanderOriginalZeroRecognition
 import Boltzmann.HardSphere.AlexanderPhysicalBranch
 import Boltzmann.HardSphere.AlexanderPostcollisionGap
+import Boltzmann.HardSphere.AlexanderPrefixZeroLayerObstruction
 import Boltzmann.HardSphere.AlexanderQuotientBorelFlow
 import Boltzmann.HardSphere.AlexanderQuotientConull
 import Boltzmann.HardSphere.AlexanderQuotientCountability

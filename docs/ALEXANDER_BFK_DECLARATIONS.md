@@ -205,6 +205,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderOriginalZeroRecognition.lean` | `fded402fb05ff5ea44b7647904ba603ad8ab3147e102abe30d8247d963a242a5` |
 | `AlexanderPhysicalBranch.lean` | `16090caa7120b816f3d69c0116873e2f4afe96adad3fa2cc05eac91bfb8ce64a` |
 | `AlexanderPostcollisionGap.lean` | `7bce2025677c79e4620caf842b7ff24699435818dc1e427596579d7a2fb04374` |
+| `AlexanderPrefixZeroLayerObstruction.lean` | `1cb7447f3eb01e06dc0925f3502a79850513774833a27ceac6b3575d93cbedc2` |
 | `AlexanderQuotientBorelFlow.lean` | `ad3926f6649fdff78787fffd283db3474e332e3d8f1738c26ba5c02e995c9dbf` |
 | `AlexanderQuotientConull.lean` | `a2b14cd5c1cb2ad7f3ebff87475ea47a5263830e07c38f005275625feebebf88` |
 | `AlexanderQuotientCountability.lean` | `a8adac02202f13ff4e92398b31297868b5fd3127564838be6eb1caac6cf77994` |
@@ -1910,6 +1911,18 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.exists_linearContactFree_right_gap` — [source](../Boltzmann/HardSphere/AlexanderPostcollisionGap.lean#L53)
 - `Boltzmann.HardSphere.exists_postCollision_contactFree_right_gap` — [source](../Boltzmann/HardSphere/AlexanderPostcollisionGap.lean#L90)
 - `Boltzmann.HardSphere.exists_rational_postCollision_checkpoint` — [source](../Boltzmann/HardSphere/AlexanderPostcollisionGap.lean#L125)
+
+## AlexanderPrefixZeroLayerObstruction.lean
+
+- `Boltzmann.HardSphere.prescribedLayerIndex_eq_zero_of_lt_tau` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L29)
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.eventuallyEq_of_lt` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L41)
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.velocityContinuousAt_iff_of_lt` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L49)
+- `Boltzmann.HardSphere.not_zeroLayer_historyReductionWitness_of_interior_collision` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L61)
+- `Boltzmann.HardSphere.not_semanticallySound_prefixOracle_of_firstBand_collision` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L82)
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.unitDiameterPhysical` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L101)
+- `Boltzmann.HardSphere.exists_twoParticle_admissible_collision_at_one` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L122)
+- `Boltzmann.HardSphere.not_semanticallySound_twoParticle_prefixOracle` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L145)
+- `Boltzmann.HardSphere.not_nonempty_semanticallyCertified_twoParticle_truncationContext` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L156)
 
 ## AlexanderQuotientBorelFlow.lean
 
