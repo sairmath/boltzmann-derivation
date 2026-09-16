@@ -1,5 +1,35 @@
 # Progress log
 
+## 2026-09-16: construct actual raw prescribed-prefix carriers
+
+Pushed checkpoint `1a05737a1444ee6d1c15618705efb7ba695c034e`
+provides exact event parsing and descendant-closed retained atoms. The
+continuation constructs their literal raw incidence: retained incident
+edges plus one separate empty edge for each particle with no retained atom,
+all original particle identities, and exactly the retained atom ports.
+Port and side fiber equivalences prove atom valences and edge arities.
+A crossing bond is proved to retain precisely its child-side top port,
+so its new free end has the correct orientation. The constructed bonds
+retain one port on each side. Every particle has an edge; each vacant
+particle has exactly its own bottom/top empty edge. This is an explicit
+all-particle raw completion, not an assumed source-prefix certificate.
+Every target parent step reflects through its literal source bond and
+oriented ports; a target cycle would give a source cycle. Thus source
+parent acyclicity is explicitly transported, not assumed for the prefix.
+Nonempty line traversal exhaustion, layer/link completion and genuine
+incoming physical realization remain OPEN. Exact hypotheses, source scope
+and validation are maintained in the source/handoff record.
+All six new modules, the umbrella and the axiom audit pass actual-path
+trust-zero, warnings-as-errors, autoImplicit-false checks on unchanged
+source bytes. All six individual real builds pass. The 51 public declarations are
+registered exactly once in the 304-module, 1,769-declaration task inventory.
+The unchanged full ten-check verification gate exits zero in 242.236
+seconds: 10,349 build jobs, 1,694 trust-audited files, 10,994 axiom-audited
+declarations and 13,147 blueprint declarations. Only the three permitted
+standard axioms occur. Immutable evidence and exact source hashes are
+retained in the source/handoff and declaration records. This is a verified
+raw prefix checkpoint, not full supplied-TeX closure.
+
 ## 2026-09-16: fresh prescribed collisions and deterministic physical-word parsing
 
 Starting from pushed checkpoint `5be0fb1`, the existing prescribed gate

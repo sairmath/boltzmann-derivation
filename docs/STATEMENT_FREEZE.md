@@ -10,6 +10,23 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The continuation after `1a05737` constructs an ALL-particle raw prefix
+incidence on actual retained carriers and explicit vacant-particle empty
+edges. General Definition 8.1(3) does not itself fix that empty allocation;
+the choice is visible here. Port-fiber equivalences precede every arity
+count. Descendant closure and ambient bond orientation prove the retained
+side of each cut bond is TOP, not a reversed or unspecified boundary side.
+No parent-acyclicity or layer-order assumption is needed for that cut lemma.
+Raw atom/edge arities, bond orientation, complete particle-edge coverage
+and exact vacant-line fibers are proved for the constructed data. Actual
+parent steps reflect to their literal oriented source bonds, so ambient
+`ParentAcyclic` proves target acyclicity even for an arbitrary atom subset;
+that source hypothesis remains explicit and is not supplied by counts.
+These conclusions
+do NOT amount to a fully well-formed layered molecule or physical reduction:
+nonempty path exhaustion, layer/lifespan and link endpoints, and genuine
+trajectory-piece realization remain separate construction obligations.
+
 The prescribed-history continuation after `5be0fb1` distinguishes three
 statements. The EXISTING oracle-based rule supplies pointwise fresh enabled
 atoms; its genuine-prefix append theorem still requires an actual predecessor

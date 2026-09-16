@@ -229,7 +229,13 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderPrescribedFreshCollisionCount.lean` | `680fa12468ca72c90c171670a4018cce3b46c7f5590ed802d893ec8048e9445c` |
 | `AlexanderPrescribedHistoryGate.lean` | `ca5e3542f0f431bc10e6a7dcb5af3f17d280e6d08d6c2d9131e1cb0683375a17` |
 | `AlexanderPrescribedPrefixCoverageObstruction.lean` | `0d5aaceb1a174b450cd66a2540b29b6f67e96cc0f87d822abb0d035eb05b2dbf` |
+| `AlexanderPrescribedPrefixCutBonds.lean` | `9335d3b5ed16df5aeaf5c09752fb87a3777d94819c426423eb6bb4444d003a67` |
+| `AlexanderPrescribedPrefixEdgeArity.lean` | `32b52e8afe9c45ad9ce1313870895cf75b50dc551e53baec0ee12ba5b2ba2664` |
+| `AlexanderPrescribedPrefixIncidence.lean` | `6691689d09bf797c49b2f0e883d6697a59ebac6d148e609a64b05724566c695f` |
+| `AlexanderPrescribedPrefixIncidenceLaws.lean` | `d4f92378bcbd8e76792c735c61b11324675c62cee3847c9f25bdbb21702ee9de` |
+| `AlexanderPrescribedPrefixLineCarriers.lean` | `f41de39b57cbd987ba9d02123025745862fd66784471d0d6896b1432346d5ff1` |
 | `AlexanderPrescribedPrefixOrder.lean` | `de7b34050ee9a1419a8aa1bd10ceebbc43e4ec85c3b92cd979d0e32b2118695b` |
+| `AlexanderPrescribedPrefixParentOrder.lean` | `53894e705dde649d81ec6b0aefe82509d96cd111e9dda057fdb3b9d6f025fc04` |
 | `AlexanderPrescribedReductionCollisionCount.lean` | `7cb680c19ed2163269c2e7fb6475d6125ff7b208cfe54744030ca060666189bd` |
 | `AlexanderPrescribedWordParse.lean` | `f75cf0c9844372d3868827a94a140fc1740588b36781f12ef94927fc47bfcd08` |
 | `AlexanderQuotientBorelFlow.lean` | `ad3926f6649fdff78787fffd283db3474e332e3d8f1738c26ba5c02e995c9dbf` |
@@ -2170,11 +2176,80 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_no_incomingCollisionEmbedding_before_tau` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L80)
 - `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_no_realized_prefix_covering_collision_before_tau` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L95)
 
+## AlexanderPrescribedPrefixCutBonds.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.bondPort_eq_portOnSide` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCutBonds.lean#L30)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.child_mem_of_parent_mem` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCutBonds.lean#L43)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.crossingBond_child_mem_parent_not_mem` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCutBonds.lean#L52)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.crossingBond_retainedPort_eq_top` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCutBonds.lean#L84)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.crossingBond_retainedPorts_eq_singleton` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCutBonds.lean#L102)
+
+## AlexanderPrescribedPrefixEdgeArity.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgePortEquiv` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L28)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.card_portsOfEdge_retained` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L53)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgeSidePortEquiv` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L61)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.card_portsOfEdgeOnSide_retained` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L92)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.portsOfEdge_vacant_eq_empty` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L99)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.bondsHaveTwoPorts` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L124)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.bondOrientationWellFormed` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L156)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.emptyEndsHaveNoPorts` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L163)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.nonemptyEndsHaveOnePort` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L212)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.arityWellFormed` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixEdgeArity.lean#L232)
+
+## AlexanderPrescribedPrefixIncidence.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.VacantLine` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L35)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.Edge` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L41)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.atomNaming` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L45)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgeNaming` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L50)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.portNaming` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L55)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.retainedEdgeForm` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L61)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.retainedEdgeForm_spec` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L66)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.incidence` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L73)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.atomKind_naming` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L94)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgeForm_retained` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L100)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgeForm_vacant` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L106)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.portEdge_naming` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L111)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.portAtom_naming` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L117)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.portSide_naming` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L123)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.lineOfEdge_retained` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L129)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.lineOfEdge_vacant` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L135)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.portEdge_ne_vacant` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidence.lean#L141)
+
+## AlexanderPrescribedPrefixIncidenceLaws.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.portEdge_eq_retained_iff` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidenceLaws.lean#L26)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.portAtom_eq_naming_iff` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidenceLaws.lean#L34)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgeAtAtomOnSide_retained_iff` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidenceLaws.lean#L43)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.not_edgeAtAtomOnSide_vacant` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidenceLaws.lean#L70)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.serialAt_retained_iff` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidenceLaws.lean#L81)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.mem_portsAtAtomOnSide_naming_iff` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidenceLaws.lean#L98)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.atomSidePortEquiv` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidenceLaws.lean#L110)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.card_portsAtAtomOnSide` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidenceLaws.lean#L132)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.atomsHaveTwoTopPorts` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidenceLaws.lean#L138)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.atomsHaveTwoBottomPorts` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixIncidenceLaws.lean#L147)
+
+## AlexanderPrescribedPrefixLineCarriers.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.lineOfEdge_portEdge_naming` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixLineCarriers.lean#L26)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.atomOnLine_naming_iff` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixLineCarriers.lean#L35)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.not_atomOnLine_vacant` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixLineCarriers.lean#L54)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgesOfLine_vacant_eq_singleton` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixLineCarriers.lean#L63)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.lineOfEdge_surjective` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixLineCarriers.lean#L85)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.vacant_isBottomEnd_and_isTopEnd` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixLineCarriers.lean#L98)
+
 ## AlexanderPrescribedPrefixOrder.lean
 
 - `Boltzmann.HardSphere.AlexanderPrescribedWordParse.atomKind_eq_C_of_mem` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixOrder.lean#L24)
 - `Boltzmann.HardSphere.AlexanderPrescribedWordParse.descendant_mem` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixOrder.lean#L43)
 - `Boltzmann.HardSphere.AlexanderPrescribedWordParse.traversal_initialSegment` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixOrder.lean#L66)
+
+## AlexanderPrescribedPrefixParentOrder.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.parentVia_reflects` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixParentOrder.lean#L35)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.parent_reflects` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixParentOrder.lean#L45)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.parentAcyclic` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixParentOrder.lean#L64)
 
 ## AlexanderPrescribedReductionCollisionCount.lean
 

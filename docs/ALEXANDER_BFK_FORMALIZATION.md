@@ -10,6 +10,132 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Constructed all-particle raw prefix after `1a05737`
+
+The event-parsing checkpoint is committed and pushed as
+`1a05737a1444ee6d1c15618705efb7ba695c034e`. The next continuation
+constructs the actual prefix incidence carriers instead of adding a
+well-formed-prefix or realization field to a physical certificate.
+
+`AlexanderPrescribedPrefixIncidence` retains the literal source atoms,
+ports based at them, and edges meeting them. Its edge carrier is the disjoint
+sum of those retained incident edges and ONE new empty edge for each source
+particle line having no retained atom. This includes both globally atomless
+particles and particles whose source atoms are all later. Every ambient
+particle line identity is kept. Finite naming transports these already
+defined carriers to a concrete `RawIncidence`; it does not identify objects
+from cardinalities. Existing uniqueness of the Definition 8.1(3) induced
+edge form selects the exact retained form. Parallel edges remain distinct.
+
+This is an explicit ALL-particle completion for a full-particle prefix,
+not a claim that the general atom-submolecule definition prescribes its
+empty-line allocation. The raw initial-link identity count is retained,
+but no initial-link endpoint, layer or trajectory completion is asserted.
+For an arbitrary atom subset, the resulting line fibers need not be paths;
+the descendant-closed parsed case is the intended subsequent path theorem.
+
+`AlexanderPrescribedPrefixIncidenceLaws` proves exact port/atom/edge
+transport, preservation and reflection of side incidence and seriality,
+and genuine atom-side port-fiber equivalences. Both two-port atom valences
+follow from these equivalences. No source or target port is erased merely
+because it is on a boundary.
+
+`AlexanderPrescribedPrefixCutBonds` uses the already proved descendant
+closure of a complete parse. A retained parent forces its actual bonded
+child to be retained. A crossing bond therefore has a retained child and
+an omitted parent, and its retained port fiber is literally the singleton
+of the original TOP port. The ambient bond-orientation law is explicit;
+neither parent acyclicity nor numerical layer order is needed for this cut
+classification. In particular the new free end has the correct temporal side.
+
+`AlexanderPrescribedPrefixEdgeArity` constructs actual retained-edge and
+side-specific port-fiber equivalences. Internal bonds retain both source
+ports and exactly one on each side. Inherited nonempty ends retain their
+unique original port; cut bonds retain exactly the proved top port. Vacant
+edges have empty port fibers. All five raw arity laws and bond orientation
+are conclusions about the constructed incidence, not certificate premises.
+The combined arity theorem consumes a genuine ambient `WellFormed` and
+the actual recursive parse; its individual lemmas retain weaker hypotheses.
+
+`AlexanderPrescribedPrefixLineCarriers` proves literal atom/line incidence
+in both directions. Every ambient particle still owns an edge. A vacant
+particle owns exactly its one synthetic empty edge, which is both bottom
+and top; no retained incident edge or another particle's empty edge can
+belong to that fiber. Thus isolated and not-yet-colliding particles are
+accounted for by explicit identities, not a particle-count shortcut.
+
+`AlexanderPrescribedPrefixParentOrder` reflects every target parent step
+to the SAME retained source bond and the SAME bottom-parent/top-child
+ports. The genuine atom naming equivalence then maps every target parent
+cycle to a source cycle. Ambient `ParentAcyclic` therefore proves target
+`ParentAcyclic`; it is not assumed for the new prefix, inferred from atom
+counts, or replaced by numerical layer order. This reflection works for
+any retained atom subset and does not require a parse.
+
+The next exact construction obligation is the NONEMPTY line path: restrict
+an actual source child-to-parent traversal to its proved retained initial
+segment, identify its final retained edge and correct top boundary, and
+prove that the traversal exhausts the constructed edge fiber. Layer bounds,
+lifespans, initial-link endpoints and the actual incoming physical maximal
+pieces must then be supplied and verified, not assumed. This continuation
+does not yet create a fully well-formed `MoleculeData`, an
+`AtomSubmoleculeRealization` or a `PrescribedTopologicalReduction`.
+The source-enabled-event implication and full supplied-TeX closure remain
+OPEN; unconditional equality with the unlayered parse rule is not claimed.
+
+The next path proof can consume existing
+`LineTraversal.exists_prefix_of_atoms_eq_append` for the genuine source
+initial traversal and its exact aligned edge slice, and
+`LineTraversal.mem_edges_iff_exists_atom_port` for complete retained-edge
+coverage. The proved parsed initial-segment property must first identify
+the literal retained atom filter with that prefix. Mapping the resulting
+serial transitions through the present port equivalences preserves the
+actual bonds; the cut-bond theorem fixes the final top-side free end.
+These APIs are engineering dependencies, not an assumed target traversal.
+
+Exact assumption boundary of these six modules:
+
+- Carrier construction, literal port/side/line maps and vacant-line fibers
+  take only `MoleculeData` and the literal retained atom subset.
+- Atom valences consume the corresponding ambient atom-side valence law.
+  Internal bond arity and orientation consume the corresponding ambient
+  bond laws; no target well-formedness field is supplied.
+- The cut classification and target nonempty-end arity additionally use
+  the actual recursive word parse and ambient bond orientation. Inherited
+  ends use the ambient nonempty-end arity; empty ends use its empty-end law.
+- Parent acyclicity consumes ambient `ParentAcyclic`, via actual reflected
+  parent steps. It does not consume a numerical layer order or a parse.
+
+These are raw incidence theorems, not Euclidean trajectory theorems. They
+do not discharge or remove the dimension, positive diameter, actual physical
+laws, strict incoming horizon, time-zero event or unordered-pair obligations
+of the eventual physical bridge. Their declaration signatures and SHA-256
+hashes are listed in the exact source inventory.
+
+All six new modules, the umbrella and the updated axiom audit pass
+actual-path trust-zero, warnings-as-errors, autoImplicit-false checks on
+matching unchanged source bytes. The immutable
+[eight-check strict evidence](ALEXANDER_BFK_PREFIX_INCIDENCE_STRICT.json)
+retains the exact commands and source/output hashes.
+All six individual real module builds pass on unchanged source bytes;
+their immutable [build evidence](ALEXANDER_BFK_PREFIX_INCIDENCE_BUILDS.json)
+retains the exact commands and source/output hashes. The 51 public
+declarations are registered exactly once in the 304-module,
+1,769-declaration task inventory.
+
+The unchanged full ten-check verification gate exits zero in 242.236
+seconds: 10,349 build jobs, 1,693 modules, 1,694 trust-audited Lean files,
+3,502 internal import edges, 10,994 axiom-audited declarations and 13,147
+blueprint declarations. Only `Classical.choice`, `Quot.sound` and `propext`
+occur. The absent optional examples target is explicitly skipped.
+The immutable [verbatim output](ALEXANDER_BFK_PREFIX_INCIDENCE_VERIFY.log)
+and [runner result](ALEXANDER_BFK_PREFIX_INCIDENCE_VERIFY.json) retain the
+full evidence. Final documentation-only evidence links are checked again
+after capture. The supplied TeX files, verification script and protected
+parallel modules remain unchanged. Author and committer are
+`sairmath <math@sair.foundation>`; the authenticated SSH account is again
+independently verified as `sairmath`. Full supplied-TeX closure remains OPEN.
+
 ### Fresh prescribed events and exact history parsing after `5be0fb1`
 
 The preceding source-cluster checkpoint is committed and pushed as

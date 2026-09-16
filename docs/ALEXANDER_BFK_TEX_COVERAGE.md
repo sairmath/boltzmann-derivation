@@ -34,6 +34,20 @@ on exceptional singular initial states are not a completion route.
 
 ## Active implementation sequence
 
+After pushed checkpoint `1a05737`, actual raw prefix carriers are now
+constructed from the parsed atom subset, with all particle identities and
+explicit vacant-line empty edges. Literal port-fiber equivalences preserve
+seriality and both temporal sides and yield raw arities. A crossing bond
+keeps exactly its original child-side top port; internal bonds retain one
+port on each side. Every particle owns an edge, and vacant particles have
+exact singleton edge fibers. Literal bond/port reflection maps target
+parent cycles to source cycles, proving target acyclicity from the explicit
+ambient acyclicity law without numerical layer assumptions. This is not
+yet a layered well-formed molecule
+or physical reduction. The next step is nonempty traversal restriction and
+exhaustion, followed by layer/link and actual maximal-piece realization.
+No replacement prefix-soundness field has been added.
+
 The continuation after `5be0fb1` closes the local fresh-event append step
 and derives enabled-atom uniqueness from the actual particle-line order.
 It constructs a complete recursive word parse, proves its resulting atom
