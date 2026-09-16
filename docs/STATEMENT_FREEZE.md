@@ -10,6 +10,25 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The prescribed-history continuation after `5be0fb1` distinguishes three
+statements. The EXISTING oracle-based rule supplies pointwise fresh enabled
+atoms; its genuine-prefix append theorem still requires an actual predecessor
+reduction and realization. A recursive parse of the complete actual incoming
+word constructs literal event/atom equivalences, not cardinality-based
+identifications. The new oracle-free parse rule has a proved global finite
+collision carrier and ambient-atom bound for every physical certificate.
+The implication from the printed source-enabled events to that complete
+parse is NOT frozen as proved. This is the direction needed for the source
+count bound; the unlayered parse does not assert layer/link completion or
+unconditional equality with the layered rule. Line-path order suffices for enabled-atom and parse
+uniqueness; parent acyclicity is not an extra hypothesis there. Physical
+certificates retain dimension, positive diameter and actual Euclidean laws.
+Time-zero, strict incoming and closed terminal carriers remain separate.
+The first-band obstruction concerns the CURRENT zero-layer interface; it
+does not refute the paper merely by interpreting "layers" as "completed
+layers". Neither a semantic-oracle field nor singular-state total certified
+existence is added to discharge the remaining source comparison.
+
 The source-rank continuation after `e4c77ed` proves component and fiber
 equivalences before taking any counts. The raw bond/line graph identity
 allows O-atoms and explicitly retains isolated atomless lines. The complete

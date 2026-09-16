@@ -25,7 +25,7 @@ on exceptional singular initial states are not a completion route.
 | BFK Lemma 2: length comparison and strictness | Nonstrict comparison and strict interior versions are proved. The printed boundary strictness clause is formally refuted by `BFK.exists_twoParticle_boundary_strictness_counterexample`: a genuine two-particle radial reflection at `g` has equality. Its actual physical path, update, positive flights and velocity change pass strict compilation. The locked source is unchanged; the literal false clause is not marked proved. |
 | BFK Lemma 3: triangle excess | `BFK.triangleExcess_le_mul_of_dist_le_infDist` proves the closed-segment comparison with factor `(1 + C)^2`, including degenerate and endpoint cases. It does not use the sketch's unjustified identification of supporting-line projection distance with segment distance. |
 | BFK final block induction | Actual unordered collision words, complete blocks, suffix terms and numerical recurrence are proved. The source sketch's missing base/suffix terms are not copied as false formulas. |
-| Alexander preliminary collision-count lemma | Ordinary, E and generic modified BFK bounds exist. The concrete particle-count history rule has the sharper global `N - 1 + Gamma * N` bound for every actual certificate, without an exceptional-set premise. Global finiteness follows a genuine event-word injection before `ncard` is taken. Source C-molecule bond recollision agrees with physical excess through genuine reduction carriers; a constructed later incoming observation retains the original closed endpoint. A genuine prescribed reduction plus literal atom realization yields finite closed/strict collision count at most retained atoms, hence ambient atoms. Constructing these prescribed certificates from arbitrary histories, with freshness for the final event, remains. No bound or oracle soundness is a replacement premise. |
+| Alexander preliminary collision-count lemma | Ordinary, E and generic modified BFK bounds exist. The concrete particle-count history rule has the sharper global `N - 1 + Gamma * N` bound for every actual certificate, without an exceptional-set premise. Source C-molecule bond recollision agrees with physical excess on genuine reduction carriers. The EXISTING prescribed rule now supplies a fresh final atom; a genuine predecessor reduction and literal atom realization yield its closed-event append injection and ambient-atom cap. Complete collision words have a deterministic source-atom parse and pair-preserving event/atom equivalence. The constructed oracle-free parse rule has a proved global finite collision carrier and ambient-atom bound for every actual certificate, BEFORE `ncard` is used. Identification with the printed layered C-reduction rule remains OPEN; no count bound or oracle soundness is a replacement premise. |
 | Alexander (1): all listed dynamics exist AE | `modifiedDynamicsWellDefinedAE_of_dimension_diameter` gives physical construction and arbitrary-certificate uniqueness. `alexanderTruncatedHistoryDynamicsWellDefinedAE` instantiates it with a concrete history-local rule whose finite word is independent of future extension. This bypasses the incompatible old first-band oracle without assuming it. Source C-molecule identification is still separate; the existing oracle counterexample is not a claim that physical dynamics fail to exist. |
 | Alexander (2): E/O coincidence and operator identity | Actual E separation and ordinary realization are proved. `alexanderExtendedOriginalFlowOperatorReal_ae_eq` strictly proves the same-invariant-E signed fiber operator equals the actual backward original group pullback, zero-extended from the literal non-strict nonoverlap carrier, in ambient volume for every supported real input. No integrability premise is needed. Null images of BOTH actual maps justify the comparison. |
 | Alexander (3): E flow and signed operator semigroup | Actual reverse-word decoding, construction from the exact collision carrier, finite fibers, and the signed all-preimage semigroup have passed strict compilation. The same invariant E representative is used throughout. No summability premise is inserted. No semigroup is asserted for history-dependent truncated dynamics. |
@@ -33,6 +33,29 @@ on exceptional singular initial states are not a completion route.
 | Alexander (5): truncated cluster/recollision bounds | Exact physical collision-graph components satisfy both bounds by actual one-event induction. Literal source component and cluster equivalences prove C-molecule bond recollision equals collisions minus particle lines plus one, including isolated particles. `truncatedExactCluster_closed_bounds` transfers the particle cap and nonnegative source bond recollision cap for the concrete physical rule under a genuine C-molecule reduction and `1 <= Lambda`, WITHOUT terminal collision freedom. Proved global finiteness constructs a later strict observation retaining exactly the original closed events. Source history realization and the gate comparison remain. Particle count is explicit; no equality with the literal printed atom-count variant is asserted. |
 
 ## Active implementation sequence
+
+The continuation after `5be0fb1` closes the local fresh-event append step
+and derives enabled-atom uniqueness from the actual particle-line order.
+It constructs a complete recursive word parse, proves its resulting atom
+subset unique on certified lines, and maps literal event positions to atoms
+with unordered physical pairs preserved. Its concrete incoming-history rule
+has a global finite collision bound for every physical certificate, without
+an exceptional-set or initial finite-carrier premise. This rule is NOT yet
+derived from the printed layered C-reduction semantics or the existing
+zero-layer oracle. The exact next obligation is the actual incoming induced
+atom/port/edge and maximal-piece construction, with empty lines retained,
+and the source-enabled-event implication to this complete parse. That
+direction suffices for the source count; a reverse comparison would also
+require actual layer/link completion, not an unconditional identification
+of an unlayered rule with a layered one. A proved first-band empty-carrier
+obstruction prevents silently assuming the missing semantic-oracle field.
+The paper's footnote 6 says "layers", not "completed layers"; any repair of
+the current first-band interface must be recorded explicitly. Full supplied
+TeX closure remains OPEN. The paragraphs below record earlier checkpoints.
+The retained atoms are proved C-only and descendant-closed, so they occupy
+an initial segment of every genuine source line traversal. This removes
+atom-order holes from the next carrier construction without assuming a
+new prefix-validity field.
 
 The continuation after `e4c77ed` translates the source bond-based recollision
 quantity. Actual parent traversal proves raw bond/line component equivalence

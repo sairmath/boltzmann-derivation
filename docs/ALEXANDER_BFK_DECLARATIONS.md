@@ -223,7 +223,15 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderPhysicalBranch.lean` | `16090caa7120b816f3d69c0116873e2f4afe96adad3fa2cc05eac91bfb8ce64a` |
 | `AlexanderPostcollisionGap.lean` | `7bce2025677c79e4620caf842b7ff24699435818dc1e427596579d7a2fb04374` |
 | `AlexanderPrefixZeroLayerObstruction.lean` | `1cb7447f3eb01e06dc0925f3502a79850513774833a27ceac6b3575d93cbedc2` |
+| `AlexanderPrescribedAtomUniqueness.lean` | `49f127c8c4e098606ae554467c2746a591913563c75385fd00799b72f504d300` |
+| `AlexanderPrescribedEnabledCollision.lean` | `59dd952404bd41e81199fadcefcecb4ab08840718753ab2657579947141966f5` |
+| `AlexanderPrescribedFreshCollisionApplication.lean` | `46d901e1a7347c24219012c6d2389b9d124513de9ac8d1ca4738b687dbf574c0` |
+| `AlexanderPrescribedFreshCollisionCount.lean` | `680fa12468ca72c90c171670a4018cce3b46c7f5590ed802d893ec8048e9445c` |
+| `AlexanderPrescribedHistoryGate.lean` | `ca5e3542f0f431bc10e6a7dcb5af3f17d280e6d08d6c2d9131e1cb0683375a17` |
+| `AlexanderPrescribedPrefixCoverageObstruction.lean` | `0d5aaceb1a174b450cd66a2540b29b6f67e96cc0f87d822abb0d035eb05b2dbf` |
+| `AlexanderPrescribedPrefixOrder.lean` | `de7b34050ee9a1419a8aa1bd10ceebbc43e4ec85c3b92cd979d0e32b2118695b` |
 | `AlexanderPrescribedReductionCollisionCount.lean` | `7cb680c19ed2163269c2e7fb6475d6125ff7b208cfe54744030ca060666189bd` |
+| `AlexanderPrescribedWordParse.lean` | `f75cf0c9844372d3868827a94a140fc1740588b36781f12ef94927fc47bfcd08` |
 | `AlexanderQuotientBorelFlow.lean` | `ad3926f6649fdff78787fffd283db3474e332e3d8f1738c26ba5c02e995c9dbf` |
 | `AlexanderQuotientConull.lean` | `a2b14cd5c1cb2ad7f3ebff87475ea47a5263830e07c38f005275625feebebf88` |
 | `AlexanderQuotientCountability.lean` | `a8adac02202f13ff4e92398b31297868b5fd3127564838be6eb1caac6cf77994` |
@@ -2119,6 +2127,55 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.not_semanticallySound_twoParticle_prefixOracle` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L145)
 - `Boltzmann.HardSphere.not_nonempty_semanticallyCertified_twoParticle_truncationContext` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L156)
 
+## AlexanderPrescribedAtomUniqueness.lean
+
+- `Boltzmann.Molecule.RawIncidence.alexander_eq_or_precedes_of_atoms_on_line` — [source](../Boltzmann/HardSphere/AlexanderPrescribedAtomUniqueness.lean#L40)
+- `Boltzmann.Molecule.IsEnabledNextCollisionAtom.eq_of_common_line` — [source](../Boltzmann/HardSphere/AlexanderPrescribedAtomUniqueness.lean#L67)
+- `Boltzmann.Molecule.IsEnabledNextCollisionAtom.eq_of_same_particlePair` — [source](../Boltzmann/HardSphere/AlexanderPrescribedAtomUniqueness.lean#L86)
+
+## AlexanderPrescribedEnabledCollision.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.prescribedCollision_exists_freshAtom` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEnabledCollision.lean#L29)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.prescribedCollision_exists_freshAtom_of_selected` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEnabledCollision.lean#L49)
+
+## AlexanderPrescribedFreshCollisionApplication.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.prescribedFreshCollision_exists_embedding` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFreshCollisionApplication.lean#L33)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.prescribedFreshCollisionCount_le_atomNumber` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFreshCollisionApplication.lean#L66)
+
+## AlexanderPrescribedFreshCollisionCount.lean
+
+- `Boltzmann.HardSphere.CollisionFreeInterval.alexander_closedIncoming_exactLaw` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFreshCollisionCount.lean#L37)
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.freshIncomingRetainedAtomEmbedding` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFreshCollisionCount.lean#L60)
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.freshIncomingRetainedAtomEmbedding_time` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFreshCollisionCount.lean#L69)
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.freshClosedCollisionRetainedAtomEmbedding` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFreshCollisionCount.lean#L87)
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.freshClosedCollisionRetainedAtomEmbedding_terminal` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFreshCollisionCount.lean#L129)
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.freshClosedCollisionRetainedAtomEmbedding_earlier` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFreshCollisionCount.lean#L142)
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.freshClosedCollisionCount_bounds` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFreshCollisionCount.lean#L166)
+
+## AlexanderPrescribedHistoryGate.lean
+
+- `Boltzmann.HardSphere.AlexanderPrescribedHistoryGate` — [source](../Boltzmann/HardSphere/AlexanderPrescribedHistoryGate.lean#L38)
+- `Boltzmann.HardSphere.alexanderPrescribedHistoryGoverningProperty` — [source](../Boltzmann/HardSphere/AlexanderPrescribedHistoryGate.lean#L49)
+- `Boltzmann.HardSphere.alexanderPrescribedHistoryGoverningProperty_eq_true_iff` — [source](../Boltzmann/HardSphere/AlexanderPrescribedHistoryGate.lean#L56)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribedFiniteSubset_collisionCount_le` — [source](../Boltzmann/HardSphere/AlexanderPrescribedHistoryGate.lean#L81)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribedCollisionCount_le_without_exceptionalPremise` — [source](../Boltzmann/HardSphere/AlexanderPrescribedHistoryGate.lean#L128)
+
+## AlexanderPrescribedPrefixCoverageObstruction.lean
+
+- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_view_eq_empty_of_lt_tau` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L32)
+- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_completed_eq_empty_of_lt_tau` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L42)
+- `Boltzmann.Molecule.alexander_no_incomingCollisionEmbedding_of_completed_empty` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L54)
+- `Boltzmann.Molecule.alexander_no_realized_prescribedReduction_of_completed_empty` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L66)
+- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_no_incomingCollisionEmbedding_before_tau` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L80)
+- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_no_realized_prefix_covering_collision_before_tau` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L95)
+
+## AlexanderPrescribedPrefixOrder.lean
+
+- `Boltzmann.HardSphere.AlexanderPrescribedWordParse.atomKind_eq_C_of_mem` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixOrder.lean#L24)
+- `Boltzmann.HardSphere.AlexanderPrescribedWordParse.descendant_mem` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixOrder.lean#L43)
+- `Boltzmann.HardSphere.AlexanderPrescribedWordParse.traversal_initialSegment` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixOrder.lean#L66)
+
 ## AlexanderPrescribedReductionCollisionCount.lean
 
 - `Boltzmann.Molecule.PrescribedTopologicalReduction.closedCollisionRetainedAtomEmbedding` — [source](../Boltzmann/HardSphere/AlexanderPrescribedReductionCollisionCount.lean#L43)
@@ -2130,6 +2187,14 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.PrescribedTopologicalReduction.closedCollisionCount_eq_completed` — [source](../Boltzmann/HardSphere/AlexanderPrescribedReductionCollisionCount.lean#L130)
 - `Boltzmann.Molecule.PrescribedTopologicalReduction.incomingCollisionRetainedAtomEmbedding` — [source](../Boltzmann/HardSphere/AlexanderPrescribedReductionCollisionCount.lean#L146)
 - `Boltzmann.Molecule.PrescribedTopologicalReduction.incomingCollisionCount_bounds` — [source](../Boltzmann/HardSphere/AlexanderPrescribedReductionCollisionCount.lean#L158)
+
+## AlexanderPrescribedWordParse.lean
+
+- `Boltzmann.HardSphere.AlexanderPrescribedWordParse` — [source](../Boltzmann/HardSphere/AlexanderPrescribedWordParse.lean#L33)
+- `Boltzmann.HardSphere.AlexanderPrescribedWordParse.unique` — [source](../Boltzmann/HardSphere/AlexanderPrescribedWordParse.lean#L47)
+- `Boltzmann.HardSphere.AlexanderPrescribedWordParse.exists_atomEquiv` — [source](../Boltzmann/HardSphere/AlexanderPrescribedWordParse.lean#L66)
+- `Boltzmann.HardSphere.AlexanderPrescribedWordParse.length_eq_card` — [source](../Boltzmann/HardSphere/AlexanderPrescribedWordParse.lean#L124)
+- `Boltzmann.HardSphere.AlexanderPrescribedWordParse.length_le_atomNumber` — [source](../Boltzmann/HardSphere/AlexanderPrescribedWordParse.lean#L138)
 
 ## AlexanderQuotientBorelFlow.lean
 
