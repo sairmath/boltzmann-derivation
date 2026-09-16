@@ -812,8 +812,19 @@ preceding 313 source hashes and strict logs are retained unchanged. Both
 explicit declaration registries and the generated umbrella are updated.
 Strict manifest SHA256:
 `9012106258a5c920f6f993131e8bc9802f801041af34fa190668945835bc1e74`.
-Full-project verification is run on the following frozen source commit; its
-result is recorded by the final status-only update.
+All ten stages of `bash scripts/verify.sh` passed at
+`2ab0bea0d9c305df8b7c9b27a2ac722ac5d79bed`: 10,537 build jobs,
+1,881 umbrella modules, 1,882 audited Lean files, 3,852 internal import edges,
+14,074 axiom-audited declarations, 16,227 blueprint declarations, and 20
+documentation files with 349 local links. The permitted axioms used are only
+`Classical.choice`, `Quot.sound`, and `propext`; the absent optional Examples
+target was explicitly skipped. Full-verification log SHA256:
+`f23e102dd285868d235de617a58a38eaf2c34e24331956737d3bd639934445aa`.
+Independent reviews cover the actual global pieces, original line/port
+carriers, native clocks, complete reduction, original trajectory-carrier
+transport and exact remaining source domain. The final status-only update
+is followed by the source/log hash, registry, branch-scope and clean-tree
+checks in `FINAL_POSTCHECK.txt`.
 
 
 Checkpoint 037 adds 12 production modules and 42 explicit public names, for
