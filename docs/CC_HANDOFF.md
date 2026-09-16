@@ -7,54 +7,50 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
-C474, based on verified worker-merge main `0d86cb2`, constructs the
-COMPLETE original closed associated reduction of an actual finite
-regular modified-dynamics history's incoming historyFreeContinuation.
+C475, based on verified C474 `d65bd91`, connects actual finite histories
+to the ORIGINAL C-molecule candidate carrier, the literal completed-atom
+collision gate and genuine prescribed history witnesses at exact
+positive grid endpoints. The actual original data, clocks, particles,
+global maximal pieces and both incidence sides are retained.
 
-The actual collision word now has every edge/port phase, the original
-regular-contact state, original layer/lifespan data and all well-formedness
-clauses. Full particle-specific gap readings identify its assembled
-trajectory with that continuation at ALL times and original particles.
-The closed query restriction is exactly the original incoming history.
-Query collisions are excluded; zero events remain for query>0; query=0
-is empty. Unrestricted future gamma is NOT claimed equal.
+The candidate is constructed, not assumed. Under the genuine guarded
+Alexander input, the SAME common initial good set works for ALL queries
+and ALL E/T certificates of the same rule; competing regularity follows
+from actual trajectory uniqueness. Arbitrary raw fallback choices are
+irrelevant there. No measurability or whole-data uniqueness is inferred.
 
-All thirteen associated-reduction fields are derived, including the
-same actual event correspondence and full global maximal-piece carriers.
-The ambient closed horizon is ell*tau >= query. There is NO no-grid
-premise for this result. A separate exact criterion identifies the
-original STRICT time-domain obligation: avoidance of all finite grid
-points. This is not an AE boundary-nullity result.
+The original NONSTRICT precontact condition plus the literal
+completedBefore gate is equivalent to an actual continuation collision.
+Strictly BEFORE the query this gate agrees with original Pro ON contacts.
+At query=ell*tau with ell>=1, an actual positive semantic witness and
+its physical-label agreement are now constructed; the existing cluster
+gate is read on the SAME physical ordered-word graph, with both size
+readings and integer Gamma-1 unchanged. This is NOT a nongrid witness
+or an identification of the arbitrary selected history oracle.
 
-Both user-delivered worker histories are integrated: conditional
-E separation at `1e2d96a`, Section-11 toy at `0d86cb2`.
-C1416 moves separation to the genuine guarded AE input with one null
-set before all times/particles, but ExtendedContactRegularity remains
-an extra matching hypothesis, not an Alexander consequence.
-Proposition 11.24's original coefficient-one conclusion remains open;
-the toy loss estimate is not its replacement. Generic P10.4 remains
-an explicit upstream premise. No worker branch or automation was deleted.
+Separately, for EACH FIXED positive layer width, the input's genuine
+fixed-time collision-null fields exclude the COUNTABLE natural grid.
+One enlarged initial full-volume set then gives original STRICT D for
+BOTH E/T canonical histories at ALL queries and legal ambient windows.
+Width precedes AE. This does not exclude collisions at all real times
+or all widths, and is not inferred from finite regularity alone.
 
-Next: connect this actual finite-history construction to downstream
-source-valid reduction and guarded-flow obligations, deriving concrete
-missing hypotheses rather than restating conditional wrappers.
-Prescribed-band/Footnote-6 semantics, initial-link generality, complete
-Pro/contact tests, prescribed indicators, measurable event codes and
-raw T-map AE-measurability remain open. Do not duplicate already proved
-forward assembly or replace the original source horizon.
+Next: discharge actual prescribed-indicator and source-valid history
+obligations, not another assumed alignment wrapper. CURRENT first-band/
+Footnote-6 semantics remain obstructed; C1426's contactwise equality
+does not identify the oracle. Source-measurable event coding, T-map
+AE-measurability and the full physical indicator/head-tail recursion
+remain open. Proposition 7.5 and Theorem 1 are not closed.
 
-C472's physical strong L1 continuity and bounded-test Duhamel do not
-supply epsilon-small remainders. C469's first-band semantic-interface
-and terminal-germ obstructions are unrepaired. C470's lattice blind
-spot remains; original Step 3 beyond dimensions 2,3,4 is still open.
-Finite uniqueness is not existence; fixed-query AE is not event-time AE;
-countability is not summability. Physical (5.14)/(5.59), truncation
-isolation, prefix-rule restriction, every-permutation compatibility,
-single-root covariance, full (5.61), quantitative (5.46), Proposition
-5.16, first-layer, C-only/new-boundary and fixed-end/sign remain.
-Alexander/BFK are explicit inputs, never axioms; ordinary BFK is not
-a modified-subcollection bound. No numbered main result is newly closed.
-Protect external workers and the unrelated work-split edit. No push.
+C470's original lattice blind spot/Step 3 beyond d=4 remains; physical
+L1 continuity alone is not an epsilon-small remainder estimate.
+Physical (5.14)/(5.59), truncation isolation, prefix/permutation/covariance,
+full (5.61), quantitative (5.46), Proposition 5.16 and fixed-end/sign
+remain. The integrated Section-11 worker retains original coefficient-one
+P11.24 as open; conditional E separation still needs
+ExtendedContactRegularity. Alexander/BFK remain explicit inputs,
+never axioms; ordinary BFK is not a modified-subcollection bound.
+External workers and the unrelated work-split edit are protected. No push.
 ## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
@@ -14687,6 +14683,187 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 475: actual C-candidates, collision gates and fixed-grid AE domain (2026-09-16)
+
+Based on verified C474 `d65bd914aef1780c40c46a3c7728e597c2ef8f66`.
+The previous actual finite-history associated reduction now inhabits
+the ORIGINAL C-molecule candidate carrier. It also gives an exact
+physical collision gate and a genuine prescribed history witness at
+positive grid endpoints. Separately, the genuine Alexander input's
+fixed-time nullity removes the strict-domain grid obstruction almost
+everywhere at each FIXED layer width.
+
+Source mapping: Definitions 3.7--3.9, 3.15--3.17 with the complete
+Footnote 6, Definitions 3.22--3.23 and Remark 3.24, Definition 4.3 and
+Proposition 4.5 with its complete Appendix A proof, Definition 7.3,
+Remarks 7.4 and 7.6, and the complete Proposition 7.5 proof.
+The complete relevant locked text, printed pages 27--30, 32--35,
+64--67 and 186--188, was reread; the source convention is unchanged.
+PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1424 gives an exact AssociatedTopologicalReduction-to-TopologicalReduction
+bridge at lowest layer one. Equality casts preserve the original global
+maximal pieces, collision/overlap carriers, both side incidences, actual
+clocks and physical owners. The constructed CMoleculeReductionCandidate
+contains the SAME actual chronological-word molecule, all original
+particles, exact event count, full root lines and zero links. Its
+existence is no longer supplied as a premise for this trajectory class.
+Dimension and diameter positivity come from the actual certificate.
+This is NOT the uniqueness half of Remark 3.9 or general admissibility-only
+existence; the trajectory remains the incoming historyFreeContinuation.
+
+C1425 constructs those candidates on the SAME original common good set
+of the guarded input, before ALL queries and legal ambient windows.
+For a generic guarded realization, actual all-horizon finite histories
+remain explicit; ALL raw fallback choices agree on that good domain.
+The genuine Alexander input supplies that finite-history law, and its
+actual same-rule trajectory uniqueness transfers regularity to EVERY
+E-certificate and EVERY T-certificate for the SAME reading/context.
+Both clauses share one initial AE quantifier. No fixed-time-null field,
+uncountable null union, noGrid or raw-flow measurability is used here.
+
+C1426 proves the literal completedBefore gate of the SAME constructed
+closed reduction: at EVERY nonnegative time the actual continuation has
+a collision exactly when the original NONSTRICT pre-collisional condition
+holds and the gate is enabled. Readiness derives both original bottom-edge
+cells; actual strict incoming contact then forces the queried clock to
+equal that real atom clock. At times STRICTLY BEFORE the history query,
+the original governing Boolean agrees with that gate ON pre-collisional
+pairs. No equality on noncontact pairs or at an original terminal event
+is inferred. Zero/grid events before query remain; strict D is not needed.
+
+C1427 handles the EXACT positive grid equality query = ell*tau, ell>=1.
+Only then are the supplied ambient and original prescribed horizons
+identified. The same reduction constructs a positive semantic view,
+PrescribedTopologicalReduction and Definition43HistoryReductionWitness
+for the original CLOSED history, using its incoming continuation as
+the explicit admissible extension. Physical labels are derived from
+the reduction's genuine segment equivalence, and their agreement is
+proved using actual first-edge membership, not assumed. The existing
+ordered Definition-4.3 gate is then read on the SAME original physical
+ordered-word graph, retaining both atom/particle size readings and the
+literal INTEGER Gamma-1. An original query collision is allowed.
+There is no nongrid witness or identification of an arbitrary oracle.
+
+C1428 uses the genuine input's two fixedTimeCollision_null fields on
+the COUNTABLE natural grid k*width, including zero. Width is fixed
+BEFORE the AE quantifier. One initial full-volume set, shared by E and T,
+then works for ALL queries and ALL legal closed ambient layer counts.
+Actual regularity is constructed and the literal original time tuple
+belongs to Definition 7.3's original STRICT domain. This domain result
+legitimately enlarges the original exceptional set by countably many
+grid-collision sets; it does NOT claim to keep the original set unchanged.
+It is not collision exclusion for all real times, all widths, or selected
+event times, and not measurability or inhabitance of the Alexander input.
+
+Frozen production inventory: five modules, 1010 lines / 55326 bytes;
+19 public declarations = five DEF + fourteen THM; twelve private
+declarations = one DEF + eleven THM. Promotion changes only C1425's
+import of C1424, adding nine bytes; every declaration is unchanged.
+
+- C1424: `Boltzmann/HardSphere/CanonicalCollisionWordCMoleculeCandidate.lean`; 210 lines / 10598 bytes;
+  SHA-256 `748be3bd143e967588a747c4d3e767020fd38975d4dc3578c6f9c37460fa37ed`; 7 public.
+- C1425: `Boltzmann/HardSphere/ModifiedAECanonicalReductionCoverage.lean`; 147 lines / 8059 bytes;
+  SHA-256 `1e62df7f8d3da47fb35c823bb5565f0463e7ddd5d43c99921da0ce45fd319b90`; 2 public.
+- C1426: `Boltzmann/HardSphere/CanonicalCollisionWordCollisionGate.lean`; 292 lines / 16675 bytes;
+  SHA-256 `871898501a0fa24b4b6b92a5b0228b8f0c2f86b5c16d2d8fcfba5f5bfd52536d`; 2 public.
+- C1427: `Boltzmann/HardSphere/CanonicalCollisionWordGridHistoryWitness.lean`; 245 lines / 13812 bytes;
+  SHA-256 `c3665106d28070cb95df4fd5b2bf1b7927f85035c9337ee26b4d81f464cbebd6`; 6 public.
+- C1428: `Boltzmann/HardSphere/CanonicalCollisionWordFixedGridAE.lean`; 116 lines / 6182 bytes;
+  SHA-256 `fcc9bffb371564ae0a607eb334be2345cc5f4e09645ee22ef34dd2612153d804`; 2 public.
+
+Exact public names, registered once in source order in both registries:
+
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.toTopologicalReduction`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.toTopologicalReduction_eventTime`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordCMoleculeCandidate`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordCMoleculeCandidate_data`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordCMoleculeCandidate_counts`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordCMoleculeCandidate_isFull`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordCMoleculeCandidate_eventTime`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allQueries_allFallbacks_canonicalCMoleculeCandidate`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allCertificates_allQueries_canonicalCMoleculeCandidates`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.particlePairCollisionAt_historyFreeContinuation_iff_completedBeforeGate`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.governingProperty_iff_strictPastCollisionWord_completedBeforeGate`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordGridView`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordGridReduction`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordGridReduction_eventTime`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordGridReduction_particleLabels`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordGridHistoryWitness`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.definition43OrderedClusterGate_strictPastCollisionWordGridView_iff`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allNatGrid_noCollision`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allQueries_canonicalWord_mem_realAssociatedTimeDomain`
+
+Strict verification and repair provenance:
+
+All checks use trust zero, warnings as errors and autoImplicit false.
+ROOT75679 was ACTUALLY reaped with exit 0 for C1424, C1425 and repaired
+C1426, with all three logs empty. ROOT81893 was ACTUALLY reaped with
+exit 0 for repaired C1427 and C1428, both logs empty. C1428 had also
+passed its first independent root check, ROOT61666. The full preceding
+production umbrella plus ALL five final scratch modules passed together:
+ROOT7635 ACTUALLY reaped exit 0, integration.log empty. Independent
+full-source semantic/API review covered all five final files and repairs.
+
+C1426's first ROOT11670 failed only at three dependent equality
+simplifications; replacing those simpa steps with rewriting the proved
+assembly equality followed by the SAME exact API proof solved them.
+Reversing those three changes restores the original 289 lines / 16671
+bytes, SHA-256
+`20b124d81e319818a445c63be46bfd72b531f3cb04fa98b9db1e50fad4bb262d`.
+C1427's first ROOT67178 failed at final-layer if normalization,
+implicit NNReal nonnegativity and a dependent projection rewrite.
+Three proof-only normalizations solved these; reversing them restores
+244 lines / 13699 bytes, SHA-256
+`d725614d85171b529dabb6c9c173e66510466f2c07d91c09192125ab7750058d`.
+Its scheduled later C1428 output compilation had NOT RUN in that failed
+batch; it passed in ROOT81893. No statement, telescope, carrier,
+hypothesis, trust mechanism or resource option changed.
+
+The production build uses the same unchanged-project external strict
+Lake configuration; all five new production olean files were absent.
+Complete strict-build and final repository-gate evidence must be based
+on actual parent completion, not merely empty logs. The final full-gate
+receipt is recorded in the local checkpoint commit message without
+editing already-verified document bytes afterward.
+
+Frontier: the exact positive-grid witness is useful but does not repair
+the CURRENT first-band/Footnote-6 semantic-interface obstruction or
+identify the arbitrary selected history oracle. C1426's contactwise
+gate equality is not that oracle identification. Physical prescribed
+indicators, full head/tail indicator recursion, source-measurable event
+coding and raw T-map AE-measurability remain open, as do Proposition
+7.5's original integral equality and Theorem 1. No numbered main result
+is claimed closed.
+
+C470's original lattice blind spot and Step-3 dimensions beyond 2,3,4
+remain. The separate physical (5.14)/(5.59), truncation isolation,
+prefix/permutation/covariance, full (5.61), quantitative (5.46),
+Proposition 5.16 and fixed-end/sign frontiers are unchanged.
+Worker Proposition 11.24's coefficient-one bound and the E-separation
+ExtendedContactRegularity premise remain open. Alexander/BFK are explicit
+inputs, never axioms. No extra worker delivery is merged or pushed;
+the unrelated work-split edit and all worker ownership are preserved.
+
+
+C475 strict production receipt:
+
+ROOT31209 was ACTUALLY reaped with exit 0. All FIVE new modules and
+the regenerated umbrella were freshly built, with every actual compiler
+command checked for trust=0, warningAsError=true and autoImplicit=false.
+The build completed 11325 jobs. Its full log has 14737 lines / 5475194
+bytes, SHA-256
+`a8e85318d78879e4738a0f8978f853b843ee8a1ad16c7c8fd5fe2c436ec32381`.
+The read-only audit independently verified all source freezes, exact
+import-only promotion and all nineteen dual public registrations.
+Independent promotion QA also checked global FQN uniqueness and exact
+preservation of the preceding registry/umbrella bytes.
+The complete final repository gates are required before committing;
+their actual result and log hash will be recorded in the commit message.
+No further document receipt mutation is needed after those gates.
+
 
 ## CYCLE 474: actual finite-history closed associated reduction (2026-09-16)
 
