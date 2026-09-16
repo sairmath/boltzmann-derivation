@@ -1447,6 +1447,28 @@ literal 11.24 is marked complete. Evidence is retained in
 
 ## Verification and commit records
 
+Checkpoint 056 inspects new upstream C474--C479 APIs at the fixed local
+main snapshot `bd136f094e2883e8ac6eb798fabc5dfafaf780c9`. The canonical
+closed and positive-band reductions construct genuine reductions of
+their actual collision-word molecules. Their physical line labels are
+also constructed, not obtained from a bare cardinality equality.
+
+These APIs do not directly identify the original F molecule used in
+11.24. `physicalCollisionWordPrescribedLayerData` assigns every line the
+lifespan `[1,ell+1]`; its public lifespan theorem preserves that assignment.
+Consequently all crossing counts in that canonical family are equal,
+whereas the selected source must have the strict upper crossing drop in
+(11.18). Equality of physical particle labels does not establish equality
+of these original layer/finish data. The new AE separation and supported
+transfer statements likewise do not conclude the original paired count.
+No canonical replacement, extra source condition, or new reconstruction
+task is introduced here. No proof of the original lower bound was obtained.
+
+Only this status document changes; no upstream code is imported or edited.
+Documentation checks pass, with the production tree and full-verification
+result unchanged from 053. The pinned API reviews and verification record
+are in `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/checkpoint-056`.
+
 Checkpoint 055 checks whether the first-entry argument was mistranslated
 as undirected connectivity. Section 1.3.5 (printed page 11) expressly uses
 the underlying undirected graph for circuit rank. Definition 3.19 (page
