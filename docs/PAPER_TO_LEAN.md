@@ -19627,6 +19627,170 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 480: actual pair transitions, exact profile count and chronological word prefixes (2026-09-16)
+
+Based on verified C479 `bd136f094e2883e8ac6eb798fabc5dfafaf780c9`.
+This checkpoint derives the actual finite pair-transition carrier and
+the exact number of nonempty realized separated-pair profiles, then
+discharges separation persistence on ONE genuine initial AE domain.
+It also proves literal chronological word-prefix compatibility across
+ordered horizons. It does NOT assert the subcollection BFK bound.
+
+Source mapping: the printed page-5 exception convention, Definition
+3.7, Definition 4.1, Remark 4.2 and the COMPLETE Proposition 4.5 proof
+in Appendix A, especially item (6), printed pages 27, 35 and 186--188.
+The complete relevant source and actual upstream APIs were reread.
+Locked PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1447 defines the original unordered distinct physical-pair distance
+and the infimum of actual separation times. Its interpretation as a
+first time requires an ACTUAL nonempty separation set. Continuity
+makes that first time attained; proved-input separation persistence
+gives the exact strict-overlap and nonstrict-separation sides.
+Initially separated pairs have first time zero, whereas never-separated
+pairs produce no transition. Every positive first time is a genuine
+radius contact of an initially overlapping pair.
+
+The positive cut carrier is the image of actual unordered DISTINCT
+pairs, not an ordered-pair or collision count. Its cardinal is at most
+the initially overlapping pair count and at most N.choose 2.
+Actual overlap sets agree across every cut-free (start,time], including
+both outer regions and allowing the start itself to be a cut.
+No collision-finiteness assumption or BFK conclusion is introduced.
+
+C1448 derives the earlier strict collision-time carrier as a filter
+of the later carrier along the SAME actual trajectory. Actual earlier
+event ranks give SAME-index agreement, hence literal time-list and
+ordered-pair-list prefixes. Ordered witnesses agree because their
+underlying actual CollisionAt proposition is identical at that time
+and proof arguments are irrelevant. Equality is NOT inferred from
+an unordered-pair identity. Equal or zero horizons, zero events,
+repeated particle pairs and the strict query cutoff are retained.
+
+C1449 defines A(t) as the ACTUAL unordered pairs at distance >= epsilon.
+Separation persistence makes A monotone. On this actual time chain,
+equal cardinalities force equality of the WHOLE pair sets by inclusion.
+The finite carrier of realized NONEMPTY profiles therefore injects
+by cardinality into 1,...,N.choose 2. This is a proved count, not a
+supplied profile-bound premise or an inference of termwise equality
+from an aggregate identity.
+
+Every actual collision contributes its own contact pair to A(t) at
+the SAME incoming time, including time zero and transition cuts of
+other pairs. An empty profile contains no collision. This resolves
+the counting off-by-one: Q cut points alone do NOT imply Q cells.
+Neither outer region nor any cut-time collision is discarded.
+The result bounds profiles only, not collisions within a profile.
+
+C1450 uses C479's genuine Alexander AE theorem to discharge persistence.
+ONE initial AE set gives ONE actual finite positive cut set before
+ALL raw fallback choices, pairs and intervals. Every cut has an actual
+initially overlapping ordered-pair contact witness. A second theorem
+puts ALL E certificates, ALL times and ALL actual collisions after
+ONE initial AE quantifier, with the exact nonempty-profile count and
+the empty-profile no-collision conclusion. No new contact regularity,
+initial D_N, finite-history, measurable-fallback or BFK premise occurs.
+
+Frozen inventory: FOUR modules, 813 lines / 41920 bytes; 37 public
+declarations, exactly 5 DEF and 32 THM. Private helpers are TWO THM
+and TWO named canonical Fintype instances (definition category).
+C1447/C1448 are byte-identical to final scratch; C1449 retargets one
+import (+9 bytes), C1450 two imports (+18 bytes), and nothing else.
+
+- C1447: `Boltzmann/HardSphere/ExtendedPairTransitionTimes.lean`; 328 lines / 17094 bytes;
+  SHA-256 `a37f115c94b0c1eaa36470dea7b72f602248145f4f9883edda3754751d48ab3d`; 19 public.
+- C1448: `Boltzmann/HardSphere/CanonicalCollisionWordHorizonPrefix.lean`; 170 lines / 8522 bytes;
+  SHA-256 `76ebfa268e318557fd60e5ef9ff13a811bfa2f58323d95f7db2fcc68426cd16d`; 7 public.
+- C1449: `Boltzmann/HardSphere/ExtendedSeparatedPairProfiles.lean`; 173 lines / 8712 bytes;
+  SHA-256 `cd809e68c31c8f63e02470753a456c91f86900bc5388012f90d3c4636844ea77`; 9 public.
+- C1450: `Boltzmann/HardSphere/ExtendedPairPartitionAE.lean`; 142 lines / 7592 bytes;
+  SHA-256 `044bd86b43c55fa9b2ec6294f7ce6d12a30c4b6a5bc2a8956880f01c49f2ec98`; 2 public.
+
+Exact public names, registered once in source order in both registries:
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.unorderedPairDistance`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.unorderedPairDistance_distinctParticlePair`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.continuous_unorderedPairDistance`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.unorderedPairDistance_separation`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.unorderedPairOverlap_downward`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.pairFirstSeparationTime`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.pairFirstSeparationTime_isLeast`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.unorderedPairSeparated_iff_first_le`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.unorderedPairOverlap_iff_lt_first`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.pairFirstSeparationTime_eq_zero_iff`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.unorderedPairDistance_first_eq`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.unorderedPairOverlap_classification`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.positivePairTransitionTimes`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.mem_positivePairTransitionTimes`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.card_positivePairTransitionTimes_le_initiallyOverlapping`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.card_positivePairTransitionTimes_le`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.positivePairTransitionTimes_spec`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.unorderedPairOverlap_iff_of_noTransition`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.overlappingPairs_eq_of_noTransition`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionTimeFinset_eq_filter_of_le`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionCount_le_of_le`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionTime_castLE`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOrderedPair_castLE`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionTimes_eq_take_of_le`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOrderedPairs_eq_take_of_le`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOrderedPairs_isPrefix_of_le`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfile`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.mem_separatedPairProfile`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfile_mono`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfile_eq_of_card_eq`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.realizedNonemptySeparatedPairProfiles`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.mem_realizedNonemptySeparatedPairProfiles`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.card_realizedNonemptySeparatedPairProfiles_le`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfile_nonempty_of_collisionAtPair`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfile_mem_realizedNonempty_of_collisionAtPair`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allFallbacks_exists_finitePairTransitionPartition`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allExtendedCertificates_finiteCollisionBearingProfiles`
+
+Strict verification and ownership:
+
+C1447's first strict run exposed only unused symmetry binder names
+and Function.uncurry normalization; C1448's first run exposed only
+Fin.castLE reduction and dependent index rewriting. The exact
+proof-only repairs preserve all public statements and were reviewed
+independently. Ordered final ROOT39376 was ACTUALLY reaped exit 0;
+both module logs are empty. C1449 ROOT86203 was ACTUALLY reaped
+exit 0 with an empty log and no repair. C1450's first theorem passed
+ROOT36428 unchanged. Its appended AE profile theorem needed only
+the unnecessarySimpa linter repair from simpa-using to simp-at;
+final ROOT41552 was ACTUALLY reaped exit 0, log empty.
+The COMPLETE preceding production umbrella plus ALL FOUR final
+scratch modules passed ROOT5184, ACTUALLY reaped exit 0, log empty.
+Independent full-source and exact repair-delta QA passed.
+
+Production ROOT57537 was ACTUALLY reaped exit 0, completing 11347
+jobs. All four production oleans were absent before the external
+strict Lake build; the project configuration was unchanged.
+All FOUR new modules and umbrella were freshly built with trust=0,
+warningAsError=true and autoImplicit=false in each actual command.
+The strict log has 14781 lines / 5515791 bytes, SHA-256
+`366b16e7f6c54b6c5e5560b83d6b7724bc94fc7418330cc3bc3d00634e362f56`.
+The read-only audit checks exact import-only promotion, all freezes
+and all 37 dual registrations. Final repository gates are required
+before checkpointing; their actual receipt belongs in the commit
+message without mutating the verified document bytes afterward.
+
+Next: actual fixed-profile subcollection dynamics and the incoming
+boundary-reflection bridge. The ordinary BFK field does not imply
+a selected-constraint billiard theorem when other pairs overlap.
+The existing field assuming the FINAL E bound must not be used
+circularly. No G0 bound or complete numbered main result is claimed.
+Arbitrary selected history-oracle identification, the CURRENT
+zero-layer first-band obstruction, raw T AE-measurability, measurable
+event coding, physical indicators, full head/tail recursion and
+Proposition 7.5's integral equality remain. Theorem 1 is not closed.
+C470 lattice/Step-3 dimensions beyond 2,3,4, physical (5.14)/(5.59),
+truncation isolation, full history permutation/covariance, full (5.61),
+quantitative (5.46), Proposition 5.16, fixed-end/sign and Section-11
+P11.24 coefficient one remain. Alexander/BFK are explicit inputs,
+never axioms. No extra worker merge, branch deletion or push.
+Protected work-split changes and external worktrees remain untouched.
+
 ## CYCLE 479: arbitrary-start E separation, supported L1 isometry and literal physical labels (2026-09-16)
 
 Based on verified C478 `bcb5718f1f21f801638f7d4bc5291d81ba4b78c9`.
