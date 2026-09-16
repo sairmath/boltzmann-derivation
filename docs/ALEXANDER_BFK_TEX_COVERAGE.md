@@ -29,7 +29,7 @@ on exceptional singular initial states are not a completion route.
 | Alexander (1): all listed dynamics exist AE | `modifiedDynamicsWellDefinedAE_of_dimension_diameter` gives actual construction and arbitrary-certificate uniqueness. `proposition45Part1Claim_of_context` still takes the existing context; complete the source-level concrete prescribed/truncated realization and semantics audit. |
 | Alexander (2): E/O coincidence and operator identity | Actual E separation and ordinary realization are proved. Complete the same-representative signed fiber operator identity, retaining the initial nonoverlap restriction and its measure convention. |
 | Alexander (3): E flow and signed operator semigroup | Actual reverse-word decoding, construction from the exact collision carrier, finite fibers, and the signed all-preimage semigroup have passed strict compilation. The same invariant E representative is used throughout. No summability premise is inserted. No semigroup is asserted for history-dependent truncated dynamics. |
-| Alexander (4): E/truncated transfer integral preservation | Finite fibers, signed summability, computational-modified null images and input-AE congruence are verified. The E zero-collision open domain, actual recognition and restricted measure law, plus its one-collision open domain, now pass strict compilation. One-collision physical recognition, finite-word measurable selection, signed integrability and the exact all-preimage integral identity remain. Invariant E and computational modified raw representatives are not identified merely by AE equality. |
+| Alexander (4): E/truncated transfer integral preservation | Actual E zero/one and finite-word recognition, exact local image-volume laws, a countable conull open chronology cover and global AE measurability now pass strict compilation. All-certificate raw forward words, including time-zero collisions, prove null images and signed input-AE congruence for the SAME invariant E representative. Signed integrability, disjoint measurable refinement, the exact all-preimage integral identity and the truncated analogue remain. Invariant E and computational modified fibers are not identified merely by AE equality. |
 | Alexander (5): truncated cluster/recollision bounds | Existing `Definition43` interfaces expose unresolved history-local C-reduction semantics and atom-count/particle-line notation. Construct the genuine dependency or prove an exact obstruction; never accept the bound itself or arbitrary oracle soundness as a new premise. |
 
 ## Active implementation sequence
@@ -41,11 +41,14 @@ on exceptional singular initial states are not a completion route.
 2. Use the proved BFK bound to obtain finitely many possible words and
    hence finite actual E fibers, including incoming/time-zero collisions.
    This step and the actual signed E semigroup have passed strict compilation.
-3. Generic modified finite fibers, actual null images and signed input-AE
-   congruence have passed strict compilation. Construct measurable physical
-   E/truncated branches and prove
-   the integral statement for their SAME maps. Countable smooth covers
-   alone do not prove measurable selection for an arbitrary governing rule.
+3. E physical finite-word domains now have actual recognition, local
+   image-volume laws and a proved countable conull open cover. Global E
+   AE measurability and SAME-representative null images and signed input-AE
+   congruence pass strict compilation. Next construct the disjoint
+   measurable refinement and prove signed integrability and the integral
+   statement for that SAME map, then the source-exact truncated analogue.
+   Countable smooth covers alone do not prove measurable selection for
+   an arbitrary governing rule.
 4. Complete the source-exact truncated/prescribed semantic invariants and
    the BFK auxiliary/source audit. Counterexamples must be distinguished
    from proved corrected statements and unfinished main conclusions.

@@ -1,5 +1,23 @@
 # Progress log
 
+## 2026-09-15: verified actual E finite branches and global regularity
+
+The verified chronology checkpoint `29590af2cd24af877291459b8cef9c97a1409c2c`
+is pushed with exact remote confirmation and both identities
+`sairmath <math@sair.foundation>`. Ten further modules target actual
+one-collision and finite-word recognition, genuine restricted image-volume
+laws, a countable conull physical chronology cover, global E AE
+measurability, all-certificate raw forward words and SAME-representative
+null images. All ten modules pass strict actual-path checks, and all 54
+new public declarations are registered exactly once in the 236-module,
+1,388-declaration inventory. All twelve strict checks, all ten individual
+builds and the unchanged full ten-check gate pass. The gate exited zero in
+416.880 seconds, with 10,281 build jobs, 10,613 axiom-audited declarations
+and 12,766 blueprint declarations. Immutable evidence is retained in the
+source/handoff record. The full
+supplied-TeX task remains OPEN; signed integration and truncated semantics
+are not inferred from these completed E regularity statements.
+
 ## 2026-09-15: actual E chronology and local volume continuation
 
 Checkpoint `33b746575563edd93a698ede29363e7f937a9d80` is pushed with
