@@ -37287,6 +37287,245 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 461: exact terminal decomposition and the realized canonical chronological collision word (2026-09-16)
+
+Based on verified C460 `3e4f13e3fb7ca0c680b8988f3d95f2c8f0a2a330`.
+The literal strictly-past event graph is now connected to a
+CANONICAL actual collision word. The word is defined from the
+increasing actual event enumeration and the SAME actual ordered
+particle witnesses, pulled through the SAME line labeling. Its
+genuine branch source, full physical query output and EXISTING
+chronological gate are proved for THIS word. This is stronger than
+an existential word with matching length/source/output: every
+letter now has an actual event identity, and its physical pair
+list is proved EQUAL to the original chronological event list.
+
+The closed graph is compared with the exact strict subtype in
+TWO distinct cases: no terminal event, or one ACTUAL terminal
+event inserted as a new Option edge. The comparison fixes all
+physical particles and retains repeated collision-pair identities.
+This treats endpoint bookkeeping deterministically; no fixed-query
+AE statement is evaluated at an input-dependent collision time.
+
+Source map and exact implementation bridges:
+
+- C1335, `Boltzmann/HardSphere/StrictHistoryCollisionEventGraph.lean`:
+  use the EXISTING subtype of closed occurrences with time strictly
+  before the terminal endpoint. Endpoints are the original event's
+  intrinsic physical pair. Existing strict collision locality and
+  actual pair rigidity prove the endpoint square for the SAME
+  literal-time occurrence equivalence. Vertices are physical Fin N
+  and fixed; explicit finite instances stay on actual carriers.
+  No terminal exclusion, admissibility or dimension assumption
+  is needed. At terminal zero the strict carrier is empty.
+- C1336, `Boltzmann/HardSphere/ClosedStrictCollisionEventGraph.lean`:
+  without terminal collision, closed events equal the strict
+  carrier via retaining/forgetting only its strictness proof.
+  With a genuine terminal collision, every original strict event
+  maps to some of itself and the unique literal terminal event maps
+  to none. The original actual-pair witness derives the endpoints
+  of that inserted edge. Both graph isomorphisms fix physical
+  vertices, including terminal zero. No arbitrary endpoint matching,
+  event count, positive-time premise or AE input is used.
+- C1337, `Boltzmann/HardSphere/RegularStrictCollisionEventEnumeration.lean`:
+  the actual sorted time embedding gives a literal Fin/event
+  equivalence with exact forward/inverse time readers. It supplies
+  the strict-event Fintype rather than an assumed event count.
+  Actual collision witnesses specify ordered physical pairs.
+  List.ofFn retains every event index, including repeated pairs;
+  the list-position graph is isomorphic to the actual strict graph.
+  This representation alone is not a word-realization theorem.
+- C1338, `Boltzmann/HardSphere/CanonicalStrictCollisionLinePair.lean`:
+  pull that SAME chosen physical pair through the original labeling.
+  Both physical-label readers and unordered endpoint equality are
+  proved. Given the actual certificate's incoming affine reader,
+  genuine physical contact derives the source, EXACT selected time
+  and full physical outgoing limit for THIS fixed pair. It does not
+  choose another pair or replace the incoming value by its right limit.
+- C1339, `Boltzmann/HardSphere/CanonicalModifiedCollisionWord.lean`:
+  define the literal List.ofFn of those SAME line pairs and prove
+  length/get readers. The suffix induction executes the next actual
+  event on the actual updated full tuple. It proves branch source,
+  full final output and the ORIGINAL recursive chronological gate.
+  Each selected time is rewritten to the next sorted event;
+  the previous actual time supplies the weak lower bound and
+  the query supplies the strict upper bound. Query zero, an empty
+  positive-query history, a zero-time first event and a positive
+  first event are handled separately. The last Ioc reader preserves
+  the incoming query value even when an actual query collision occurs.
+  No E-only rule excluding ignored contacts is used.
+- C1340, `Boltzmann/HardSphere/CanonicalPhysicalCollisionWord.lean`:
+  conjugate THIS realized word by the SAME labeling and clocks
+  zero/query, preserving its source, full physical output and
+  chronological admission. Its physical-letter List.map is proved
+  literally equal to C1337's actual event list. The actual strict
+  graph is therefore the graph of this SAME realized word.
+  A separate dependent-cast argument proves that transporting
+  the graph through list equality still fixes every physical vertex.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.7--3.8,
+3.15--3.17 including Footnote 6, Definition 4.3 and the complete
+Proposition-4.5 proof in Appendix A, printed pages 27--30, 35,
+186--188. The complete relevant passages and actual sorted-event,
+strict-locality and free-flight interfaces were reread.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Six production modules: 1,173 lines / 59,511 bytes; 49 public
+declarations (33 theorems, 16 definitions), six private helpers
+(five theorems, one definition), no project axioms. Full independent
+semantic/API review and whole-corpus declaration-collision checks
+passed. Promotion changes ONLY imports: 0, +9, +9, +9, +9, +9 bytes.
+
+Strict compilation uses trust zero, warnings as errors and
+autoImplicit false, with default resources. C1335 was EMPTY in
+ROOT REAP 82786 exit 1 before C1336's none-case simp failed.
+C1336's sole repair changed dif_neg to dite_false; final C1336,
+C1337 and C1338 were all EMPTY in ROOT REAP 91881 exit 1 before
+C1339's CollisionAt namespace and ofFn_zero arity errors.
+C1339 was strengthened to DERIVE chronological admission, retaining
+the actual selector and recursive time bounds; no premise was added.
+Its final zero_le_coe arity repair passed EMPTY at ROOT REAP 51906
+exit 0. C1340's explicit list-equality rw/exact passed EMPTY at
+ROOT REAP 60678 exit 0. Its new fixed-vertex reader then needed
+only the explicit existing equality argument to a local cast lemma.
+Final C1340 and strict ENTIRE-umbrella/six-scratch integration
+passed EMPTY at ROOT REAP 40971 exit 0.
+All six production modules and the generated umbrella then passed
+strict compilation EMPTY at ROOT REAP 66922 exit 0.
+
+Production freeze hashes (SHA256):
+
+- C1335: `c314bd507b99d0a17f4d3f6a927b4768bcf104adcc4c149a01908f780beb4688`.
+- C1336: `89961f6e558b9d9ef1a7455997c33cc83870edac3165136de75daa885062fb1c`.
+- C1337: `5dabd05f9a202d9852422abd26cc627d0a7dd4d96925b72abac92cb63f0a7c2b`.
+- C1338: `7f177e679cd20404b94952a1028e2a6a539bf3dd38a15cb81be5b3e93ff73cae`.
+- C1339: `b58fc3b9c6d4e679c14139fba8e1e436ec91b8e8e4932fac0c477ecf0ab84f7f`.
+- C1340: `226587eb37f8e2bd6341dc1ea2f1f2524fa3add96a52e426ceacbe5252f39331`.
+
+The endpoint scope remains explicit. D3.15 decides using the known
+incoming-valued closed prefix; Footnote 6 still prints closed layer
+windows. The arbitrary-admissible-extension terminal obstruction
+already proved in Definition73TerminalCollisionHistoryObstruction
+is not repaired by C461. Existing D4.3 semantic witnesses carry an
+arbitrary admissible extension, not a SAME-Pro dynamics certificate.
+Thus the actual terminal-edge decomposition does NOT authorize
+silently deleting that edge from the governing gate.
+
+Next connect C460's ORIGINAL gate to the finite graph of this SAME
+realized word, retaining the explicit no-terminal/terminal-edge
+alternatives. A separate SAME-Pro certified-history route can use
+the actual collision-iff-enabled law to compare terminal pairs
+without noTerminal; this is distinct from arbitrary-extension
+locality and must be proved before use. Neither route constructs
+the ordinary D4.3 oracle or proves its semantic soundness.
+
+No selected event-code measurability, governing-dependent source
+converse, raw T-map AE-measurability or flow partition is proved.
+The canonical chronological word is a genuine overcover, not a
+governing-rule classification. C457's actual T integral/absolute
+convergence/L1 results remain conditional on actual AE-measurability.
+Fixed-query AE exclusion is not an all-times or variable-event
+exclusion. C456 countability is not finite-fiber summability.
+C454--C455 E results remain independent under guarded inputs.
+
+No numbered main result is closed. Alexander/BFK remain explicit
+source premises; ordinary BFK is not the modified subcollection
+bound. Preserve independent E/O separation work. Actual-molecule
+construction, prescribed support measurability, legacy RAW/operator
+migration, the distinct PAPER multiplier, physical (5.14)/(5.59),
+truncation isolation, prefix-rule restriction, Footnote-6 history,
+every-permutation compatibility, single-root covariance, full
+(5.61), quantitative (5.46), Proposition 5.16, first-layer,
+C-only/new-boundary, fixed-end/sign and original Bol-seminorm/
+Step-3 d <= 4 remain separate. Guarded AE certificates replace
+the impossible legacy total realization. The protected work-split
++41 and all external worktrees remain untouched. No merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.strictCollisionEventGraph`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictCollisionOccurrenceEquiv_particlePair`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictCollisionEventGraphIso`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictCollisionEventGraphIso_vertexEquiv`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictCollisionEventGraphIso_edgeEquiv`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictCollisionEventGraphIso_edge_time`
+- `Boltzmann.Molecule.closedCollisionOccurrenceEquivStrict_of_not_terminalCollision`
+- `Boltzmann.Molecule.closedCollisionOccurrenceEquivStrict_of_not_terminalCollision_apply_val`
+- `Boltzmann.Molecule.closedCollisionOccurrenceEquivStrict_of_not_terminalCollision_symm_apply`
+- `Boltzmann.Molecule.closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision`
+- `Boltzmann.Molecule.closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision_apply_of_lt`
+- `Boltzmann.Molecule.closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision_apply_of_eq`
+- `Boltzmann.Molecule.closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision_symm_none`
+- `Boltzmann.Molecule.closedCollisionOccurrenceEquivOptionStrict_of_terminalCollision_symm_some`
+- `Boltzmann.Molecule.closedCollisionEventGraphIsoStrict_of_not_terminalCollision`
+- `Boltzmann.Molecule.closedCollisionEventGraphIsoStrict_of_not_terminalCollision_vertexEquiv`
+- `Boltzmann.Molecule.closedCollisionEventGraphIsoStrict_of_not_terminalCollision_edgeEquiv`
+- `Boltzmann.Molecule.closedCollisionEventGraphIsoInsertStrict_of_terminalCollision`
+- `Boltzmann.Molecule.closedCollisionEventGraphIsoInsertStrict_of_terminalCollision_vertexEquiv`
+- `Boltzmann.Molecule.closedCollisionEventGraphIsoInsertStrict_of_terminalCollision_edgeEquiv`
+- `Boltzmann.Molecule.orderedPhysicalCollisionWordGraph`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOccurrenceEquiv`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOccurrenceEquiv_time`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOccurrenceEquiv_symm_time`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOccurrenceFintype`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOrderedPair`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOrderedPair_collision`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOrderedPair_particlePair`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOrderedPairs`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOrderedPairs_length`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionOrderedPairs_get`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionEventGraphIso`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionEventGraphIso_vertexEquiv`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionEventGraphIso_edgeEquiv`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionLinePair`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionLinePair_first_label`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionLinePair_second_label`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionLinePair_particlePair`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionLinePair_collision`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.actualCanonicalEvent_fullUpdate`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCanonicalCollisionLineWord`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCanonicalCollisionLineWord_length`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCanonicalCollisionLineWord_get`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.physicalQuery_canonicalCollisionWord_of_regularTrajectoryOn`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.physicalQuery_canonicalPhysicalCollisionWord_of_regularTrajectoryOn`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCanonicalCollisionPhysicalWord`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCanonicalCollisionPhysicalWord_eq_orderedPairs`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCanonicalCollisionPhysicalWordGraphIso`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCanonicalCollisionPhysicalWordGraphIso_vertexEquiv`
+
+Verification receipt for this exact C461 initial packet:
+
+- Base HEAD: `3e4f13e3fb7ca0c680b8988f3d95f2c8f0a2a330`.
+- Initial staged tree:
+  `1aad3b9d58177c5e8437b0cd1fc96fc458127bd5`.
+- Six production modules and the generated umbrella passed strict
+  trust-zero, warnings-as-errors, autoImplicit-false compilation at
+  ROOT REAP 66922 exit 0; all seven logs are empty.
+- The entire previous umbrella and all six final scratches also
+  passed strict integration at ROOT REAP 40971 exit 0, empty log.
+- Staged preflight ROOT REAP 26053 returned actual exit 0.
+  Its log has 652 lines / 57,841 bytes, SHA256
+  `c14c5e178cedcc8285a9a1da25618207789b2d6aa874d204e74a43d66e937e30`.
+  All ten gates passed: 10,845 build jobs; 2,189 modules;
+  2,190 Lean files; 4,548 internal edges; 14,756 axiom-audited
+  declarations; 16,909 blueprint declarations; 19 English documents;
+  381 documentation files and 11 local links. Optional examples
+  are absent and explicitly skipped, not reported as compiled.
+- Independent FULL immutable initial-packet QA and actual reaped-log
+  review passed: exact 13 paths, six sources, 49 names once in both
+  registries, import-only promotion, exact source repairs, all
+  historical bytes and the authorized current-frontier replacement.
+  Four identical initial bodies including separator: 207 lines /
+  13,511 bytes, SHA256
+  `f3e9087d5cc4c999f0da87cb736a7620ab79cc2a0ff61f6fb6b1b9b74e37f4fb`.
+- The protected work-split remains the sole unstaged +41/0 edit,
+  SHA256 `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`;
+  all three external worktree HEAD/status baselines are unchanged.
+- This receipt changes ONLY the four identical documentation bodies.
+  Final staged ten-gate verification and independent receipt-delta
+  review are required before a freshly guarded local commit. No push.
+
 ## CYCLE 460: actual event-graph gate and uniform same-history reduction-witness invariance (2026-09-16)
 
 Based on verified C459 `6dbb9ee1f8c8101d2d917061e8645edfb56bb0e9`.
