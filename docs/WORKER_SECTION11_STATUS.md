@@ -1,20 +1,99 @@
 # Section 11 worker status
 
+## Current work: actual C-cut semantics (checkpoint 057 in progress)
+
+The current priority is the user-requested Definition 8.3 operation semantics.
+Commit `5157f43` constructs complete cut incidence with actual serial-component
+lines, derives its line paths, builds endpoint layers, retains every original
+initial-link pair, and constructs standalone free/fixed component restrictions.
+All 19 production files in that commit passed `--trust=0`,
+`-DwarningAsError=true`, and `-DautoImplicit=false` on frozen sources.
+The strict manifest SHA256 is
+`a726b467b9cf6f62dc81cc49e011be29f31d37c43135bb3e6a5e63909ef53e88`.
+The full verification from checkpoint 053 does not cover this synchronized
+main or the new cut construction; checkpoint 057 integration and full
+verification are still pending.
+
+Residual-only two-cut construction and its original atom/port/edge/layer
+maps are now proved, including exact whole-output elementary, four and
+thirty-three shape equivalences and same-original-support goodness equivalences. The first free output, including its empty ends,
+is retained separately; the second cut acts on the first fixed output.
+A second cut of the entire first output is a different operation and is
+not substituted for this composition. The complete executor's construction
+does not by itself establish the existing Model I shape or goodness counts;
+those require the individual output correspondences and the literal macro
+operation order. `ToyCutMacro` now constructs the macro-first operation: it
+cuts the macro free, performs internal cuts only in that free molecule,
+and keeps the final internal fixed piece without an extra cut. Its outer
+fixed remainder is saved separately. Generic and macro executors currently
+prove actual well-formedness and their stated operation order; complete
+Model I output and shape-filter count transport is not yet established.
+The obsolete flattened Model I executor wrapper was removed before commit.
+
+For general inputs, full-cut data retain every original initial link; a
+standalone output retains the native restriction of internal links only.
+No equality with the union of internal-link carriers is asserted. The
+Section 11 initial-empty-link-label hypothesis implies `linkCount = 0`,
+but its specialization through an entire Model I history still needs to
+be connected. Original empty ends are retained on the first free side;
+actual fixed outputs have no empty ends.
+
+The residual-only stage is committed as `d1868f8`: 20 additional production
+files passed the same strict flags. Its strict manifest SHA256 is
+`91164c92ef2d62858eef37628c03b86d84f4bb2d09e39987160a857b5f9c1135`.
+The next frozen batch also constructs actual macro-first replay of an
+existing `ToyMainRun`, with output well-formedness and an explicit final
+original-state incidence map. A complete original run therefore has an
+actual final remainder with zero atoms; this alone is not a claim of zero
+empty edges or links. Separate actual cut/executor theorems preserve
+absence of empty edges and initial links from the source assumptions.
+The six binary macro shape equivalences cover both the actual inner free
+piece and the actual inner fixed remainder, without an extra final cut.
+The remaining Model I task is to transfer these facts at every original
+legal run position, compose the same-support goodness readers, and identify
+the actual shape/component filter counts with the original counts.
+
+The macro/state batch is committed as `adbfeb4f6bc3c61f29c3fa255907407c0b3cc18d`. All 47 new production
+files, declaring 290 explicit public names, passed the strict flags.
+Macro/state strict manifest SHA256:
+`6183d35ce28b1a35de1aac29cdafacb471ce5974817d6043d4267c758357fbab`.
+Both public registries retain the synchronized main contents as an exact
+prefix and append the 290 new names; the generated umbrella has
+2748 imports. The complete Toy inventory is 436 modules / 2400 explicit
+public declarations. Full checkpoint 057 verification is pending below.
+
+The other two open items remain separate: general Proposition 10.4 and its
+explicit `NoTwoOvSegments` premise, and Proposition 11.24's original
+coefficient-one lower bound. For 11.24, the outstanding source-proof step is
+the existence of a genuine entrance/exit path using two distinct original
+upper/lower bonds. A crossing lifespan or a root free end is not by itself
+such a bond. Existing injection/counting after such a path is supplied does
+not establish its existence. The complete upstream hypotheses must account
+for straight-through root ends; no upper-incidence assumption or loss term
+is added to the original target. This records an uncompleted argument, not
+a proof that the full paper proposition is false.
+
 ## Scope and result
 
 Worktree: `/Users/alan/Documents/lean/Boltzmann/boltzmann-section11-toy`.
 Branch: `milestone/section11-toy-algorithms`.
 Base: `0bff1e4743fd2863175ad69bbc8b97fe1dc40a3d`.
-All work and commits are local. No push or merge has been performed.
+All work and commits are local. No push or merge into main has been performed.
+The user-authorized synchronization merged verified main
+`2511e59d7c4d0dabbf0b4bfc1e015ef85a3c968e` in commit
+`82463e21a8919bb581b0e2bb3297d821867f1b8a`, preserving
+`a2abdf6237b33634e8c61a97741d9d1fb3cf8839` and all its ancestors.
 
 The locked source is arXiv:2408.07818v3, printed pages 99--123. The complete
 section, its preceding cutting context, Proposition 10.4, and existing
 `Boltzmann/Molecule/Cutting/` foundations were read before implementation.
 PDF SHA256: `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
 
-The requested toy algorithms, their original chronological operation orders,
-and equations (11.2)--(11.20) are proved under the explicitly displayed
-structural hypotheses. The original coefficient-one conclusion of Proposition
+The existing raw-record toy algorithms and equations (11.2)--(11.20)
+have proofs under the explicitly displayed structural hypotheses. This
+historical raw-record coverage is not a claim of complete actual
+Definition 8.3/9.4 execution semantics; the current work section above
+records that separate bridge and its remaining Model I obligations. The original coefficient-one conclusion of Proposition
 11.24 is not yet proved under the original paper hypotheses. The current
 proof requires an additional upper-atom coverage premise. This is a sufficient
 condition used by this implementation, not an equivalent formulation of the
@@ -2085,7 +2164,7 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 ## Source and explicit public declaration inventory
 
-The 389 production modules below declare 2110 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 436 production modules below declare 2400 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -2376,6 +2455,625 @@ Boltzmann.Molecule.RawIncidence.ToyProper.nearProper_refl
 Boltzmann.Molecule.RawIncidence.ToyProper.erase_external_without_neighbor
 Boltzmann.Molecule.RawIncidence.toy_lower_degree_cross_pair
 Boltzmann.Molecule.RawIncidence.ToyProper.cut_cross_pair
+```
+
+### ToyCutEmptyOutputs.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutEmptyOutputs.lean) | SHA256: `0d93d55be74406b8a972a6cd809ad743b3a4d97879e95e35472d90add27db4b5`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutRaw_empty_iff
+Boltzmann.Molecule.RawIncidence.toyCutOutput_fixed_emptyEndEdges
+Boltzmann.Molecule.RawIncidence.toyCutFreeEmptyEquiv
+Boltzmann.Molecule.RawIncidence.toyCutFreeEmptyEquiv_original
+```
+
+### ToyCutExecution.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutExecution.lean) | SHA256: `71b3ca111052455d7925f1647199c0836480d05295bbd4e0b148fb0dfa5a06fc`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutExecution
+Boltzmann.Molecule.MoleculeData.toyCutExecution_wellFormed
+Boltzmann.Molecule.MoleculeData.toyCutExecution_length
+Boltzmann.Molecule.MoleculeData.toyCutExecution_two
+```
+
+### ToyCutExecutionEmptyLinks.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutExecutionEmptyLinks.lean) | SHA256: `cda89e85877b0a2c06b550849676c642d591fa8c7b5d431b1d2fd0264556db8c`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutExecution_emptyEndEdges
+Boltzmann.Molecule.MoleculeData.toyCutExecution_linkCount
+```
+
+### ToyCutIncidence.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutIncidence.lean) | SHA256: `19b69f75ba993a9473e9f6b386e60192f7589d0be32328f2913bc85cef1d734e`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutIncidence
+Boltzmann.Molecule.RawIncidence.toyCutIncidence_linePathWellFormed
+Boltzmann.Molecule.RawIncidence.toyCutIncidence_parentAcyclic
+Boltzmann.Molecule.RawIncidence.toyCutIncidence_twice_linePathWellFormed
+```
+
+### ToyCutIncidenceMap.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutIncidenceMap.lean) | SHA256: `c96c7f40328a44d270aa5a277fb637fd059166fbfd2dc824337e6637faeb8dc1`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyCutIncidenceMap
+Boltzmann.Molecule.RawIncidence.ToyCutIncidenceMap.trans
+Boltzmann.Molecule.RawIncidence.ToyCutIncidenceMap.isCMolecule
+Boltzmann.Molecule.RawIncidence.ToyCutIncidenceMap.refinement
+Boltzmann.Molecule.MoleculeData.toyCutFixedStateMap
+```
+
+### ToyCutInitialState.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutInitialState.lean) | SHA256: `1d5d39b70d772ede7947884066327981c1cd23a5b3d7c21c51661854758f27f7`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutInitialStateMap
+Boltzmann.Molecule.RawIncidence.toyCutInitialStateMap_atom
+Boltzmann.Molecule.RawIncidence.toyCutInitialStateMap_port
+```
+
+### ToyCutLayerActual.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutLayerActual.lean) | SHA256: `744ec76b2988c669a76ba68ff58d6cb5703c9b5882273797decc45b1ea0ab9ae`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutBottomLayer
+Boltzmann.Molecule.MoleculeData.toyCutTopLayer
+Boltzmann.Molecule.MoleculeData.toyCutLayers
+Boltzmann.Molecule.MoleculeData.toyCutLayers_atomLayer
+Boltzmann.Molecule.MoleculeData.toyCutLayers_wellFormed
+Boltzmann.Molecule.MoleculeData.toyCutLayers_start_retained
+Boltzmann.Molecule.MoleculeData.toyCutLayers_finish_retained
+```
+
+### ToyCutLayerData.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutLayerData.lean) | SHA256: `884164392564e867ad48082ef86cef9eef960aa37c226abac493b877f80dbed3`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutEndpointLayers
+Boltzmann.Molecule.RawIncidence.toyCutEndpointLayers_startLayerOfBottomEnd
+Boltzmann.Molecule.RawIncidence.toyCutEndpointLayers_finishLayerOfTopEnd
+Boltzmann.Molecule.RawIncidence.toyCutEndpointLayers_wellFormed
+```
+
+### ToyCutLineCarrier.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutLineCarrier.lean) | SHA256: `b8d7ca117958e1c0e5e3a9c49fc5fce0fce160cac0b197560013f4836142c810`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutLineSetoid
+Boltzmann.Molecule.RawIncidence.ToyCutLine
+Boltzmann.Molecule.RawIncidence.toyCutLineOwner
+Boltzmann.Molecule.RawIncidence.toyCutLineOwner_eq_iff
+Boltzmann.Molecule.RawIncidence.toyCutLineOldLine
+Boltzmann.Molecule.RawIncidence.toyCutLineOldLine_owner
+Boltzmann.Molecule.RawIncidence.toyCutLineOwner_eq_of_serialAt
+Boltzmann.Molecule.RawIncidence.toyCutLineOwner_surjective
+Boltzmann.Molecule.RawIncidence.toyCutLineEquivIdentity
+Boltzmann.Molecule.RawIncidence.toyCutReline
+Boltzmann.Molecule.RawIncidence.toyCutRelineOldLine
+Boltzmann.Molecule.RawIncidence.toyCutRelineOldLine_lineOfEdge
+Boltzmann.Molecule.RawIncidence.toyCutReline_serialAt
+Boltzmann.Molecule.RawIncidence.toyCutLineOwner_eq_empty_iff
+Boltzmann.Molecule.RawIncidence.toyCutReline_edgesOfLine_empty
+```
+
+### ToyCutLinePath.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutLinePath.lean) | SHA256: `052b9cee91417595903a683637fbd003565f219f33a19f4672eec6b8c7661f41`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutReline_linePathWellFormed
+```
+
+### ToyCutLinkActual.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutLinkActual.lean) | SHA256: `b5159081645603b222f11411c0e3ff6df2a92995ba04aaa329b77ea0f4ef443a`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutLinks
+Boltzmann.Molecule.MoleculeData.toyCutLinks_linkEnds
+Boltzmann.Molecule.MoleculeData.toyCutLinks_wellFormed
+```
+
+### ToyCutLinkData.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutLinkData.lean) | SHA256: `804ec9f2f93eeff32a264564805ffa856e7f84df2d63b83ed5749d367e8c7f10`
+
+```text
+Boltzmann.Molecule.InitialLinkData.toyCutTransport
+Boltzmann.Molecule.InitialLinkData.toyCutTransport_linkEnds
+Boltzmann.Molecule.InitialLinkData.toyCutTransport_wellFormed
+```
+
+### ToyCutLinkEnds.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutLinkEnds.lean) | SHA256: `d50842bfea442279cf0c1ea5f83022cf564a785e3078f0e1c49e68900704d471`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutRetainedEnd
+Boltzmann.Molecule.RawIncidence.toyCutRetainedEnd_original
+Boltzmann.Molecule.RawIncidence.toyCutRetainedEnd_form
+Boltzmann.Molecule.RawIncidence.toyCutRetainedEnd_ports
+Boltzmann.Molecule.RawIncidence.toyCutBottomEndEmbedding
+Boltzmann.Molecule.RawIncidence.toyCutBottomEndEmbedding_original
+Boltzmann.Molecule.RawIncidence.toyCutTopEndEmbedding
+Boltzmann.Molecule.RawIncidence.toyCutTopEndEmbedding_original
+```
+
+### ToyCutLinkPartition.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutLinkPartition.lean) | SHA256: `c7acee50a713ee642f118cab4e7b0bd7cf3d0716dc45c05b0cfcd0570def5aeb`
+
+```text
+Boltzmann.Molecule.LabeledMolecule.toy_linkCount_zero_of_empty_initialLinkLabelSet
+```
+
+### ToyCutMacro.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutMacro.lean) | SHA256: `2dcab5d079793af9a9a45151105eb448a539495b6a8a62144d0fcfac3c85f2e7`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutFreeSelection
+Boltzmann.Molecule.MoleculeData.mem_toyCutFreeSelection
+Boltzmann.Molecule.MoleculeData.toyCutMacroExecution
+Boltzmann.Molecule.MoleculeData.toyCutMacroExecution_wellFormed
+Boltzmann.Molecule.MoleculeData.toyCutMacroExecution_nil
+Boltzmann.Molecule.MoleculeData.toyCutMacroExecution_singleton
+Boltzmann.Molecule.MoleculeData.toyCutMacroExecution_length
+Boltzmann.Molecule.MoleculeData.toyMainActionCutExecution
+Boltzmann.Molecule.MoleculeData.toyMainActionCutExecution_wellFormed
+```
+
+### ToyCutMacroShapes.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutMacroShapes.lean) | SHA256: `ecc2399ddc07214f55752e82b79369d039d380201336df63f3b6747b60ac62dd`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutMacro_free_elementary
+Boltzmann.Molecule.MoleculeData.toyCutMacro_free_four
+Boltzmann.Molecule.MoleculeData.toyCutMacro_free_thirtyThree
+Boltzmann.Molecule.MoleculeData.toyCutMacro_fixed_elementary
+Boltzmann.Molecule.MoleculeData.toyCutMacro_fixed_four
+Boltzmann.Molecule.MoleculeData.toyCutMacro_fixed_thirtyThree
+```
+
+### ToyCutMainExecution.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutMainExecution.lean) | SHA256: `b639bb5a331bbf4a0ca6eadc64e607947c2c7cf258ee2d585117e2dfbbe6e475`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyCutMainResult
+Boltzmann.Molecule.RawIncidence.toyCutMainActions
+Boltzmann.Molecule.RawIncidence.toyCutMainResult_atomCount
+Boltzmann.Molecule.RawIncidence.toyCutMainResult_atomCount_zero
+Boltzmann.Molecule.RawIncidence.ToyMainRun.toyCut_remaining_fold
+Boltzmann.Molecule.RawIncidence.toyCutMainRun
+Boltzmann.Molecule.MoleculeData.toyCutInitialMainRun
+```
+
+### ToyCutMolecule.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutMolecule.lean) | SHA256: `8951c0e382a97952eb84123afa5a64e54d8befcb7aa7ed8b27a64719f0c74019`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutData
+Boltzmann.Molecule.MoleculeData.toyCutData_wellFormed
+Boltzmann.Molecule.MoleculeData.toyCutData_isCMolecule
+Boltzmann.Molecule.MoleculeData.toyCutTwiceData
+Boltzmann.Molecule.MoleculeData.toyCutTwiceData_wellFormed
+Boltzmann.Molecule.MoleculeData.toyCutTwiceData_atomLayer
+Boltzmann.Molecule.MoleculeData.toyCutTwiceData_linkEnds
+```
+
+### ToyCutOperation.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOperation.lean) | SHA256: `e78a4ab79749c93604ecb068799f55e6645bdb0d4223b582cb8c058cb880e700`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutOutput
+Boltzmann.Molecule.MoleculeData.toyCutOutput_wellFormed
+Boltzmann.Molecule.MoleculeData.toyCutOutputAtoms
+Boltzmann.Molecule.MoleculeData.toyCutOutput_isCMolecule
+Boltzmann.Molecule.MoleculeData.toyCutRemainingSelection
+Boltzmann.Molecule.MoleculeData.mem_toyCutRemainingSelection
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutput
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_wellFormed
+Boltzmann.Molecule.MoleculeData.toyCutTwoOutputs
+Boltzmann.Molecule.MoleculeData.toyCutTwoOutputs_wellFormed
+Boltzmann.Molecule.MoleculeData.toyCutTwoOutputs_first
+```
+
+### ToyCutOperationCarriers.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOperationCarriers.lean) | SHA256: `17c09f8570dff22aca5d0db9dc5e3f7a994f34bf38598a7bfa8e5f22a6238ec1`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutOutput_atomLayer
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutputAtoms
+Boltzmann.Molecule.MoleculeData.toyCutSecondFreeAtoms
+Boltzmann.Molecule.MoleculeData.toyCutSecondFreeAtoms_of_disjoint
+Boltzmann.Molecule.MoleculeData.toyCutSecondFixedAtoms
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_atomLayer
+Boltzmann.Molecule.MoleculeData.toyCutSecondFree_atomCount
+```
+
+### ToyCutOperationEmptyLinks.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOperationEmptyLinks.lean) | SHA256: `d35b158e838746d245eee8101df20d4f32e58fdaf0573bde0d34c64b35717493`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutOutput_emptyEndEdges
+Boltzmann.Molecule.MoleculeData.toyCutOutput_linkCount
+```
+
+### ToyCutOperationFour.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOperationFour.lean) | SHA256: `47ed24fa84dc300a82f69b43e75e0542bd87fd99dec70fb57d388d1e5bc2161b`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutOutput_free_four
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_free_four
+```
+
+### ToyCutOperationGoodness.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOperationGoodness.lean) | SHA256: `c7359950ff1b611b72027e7615c628c028bc29eea58f8ce7e1c339039ab10660`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutOutput_free_goodThirtyThree
+```
+
+### ToyCutOperationPorts.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOperationPorts.lean) | SHA256: `c74c12ed59f848c4f7f94470da274bfddec08a1354e2233931cbfb8135aa9eba`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutOutputPorts
+Boltzmann.Molecule.MoleculeData.toyCutOutputEdgeOriginal
+Boltzmann.Molecule.MoleculeData.toyCutOutput_port_incidence
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutputPorts
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutputEdgeOriginal
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_port_incidence
+```
+
+### ToyCutOperationReader.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOperationReader.lean) | SHA256: `91f31a5d86fb58b3bee47ea61440ba0dfcb4c97438a53bacbc78558c5b8e030f`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutOutputReader
+Boltzmann.Molecule.MoleculeData.toyCutOutputReader_port
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutputReader
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutputReader_original
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutputReader_port
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutputReader_image
+```
+
+### ToyCutOperationSecondGoodness.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOperationSecondGoodness.lean) | SHA256: `daa46d48eb77a5a8ecd3aceeb6d26b37b66ca1429beb33b16627b80400f0b00a`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_free_goodThirtyThree
+```
+
+### ToyCutOperationSecondShapes.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOperationSecondShapes.lean) | SHA256: `006c9ffa3d5460070c51c54a1755a7520ae23a2b3592daf63b49d5ab17fae169`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutRemainingSelection_fixed_map
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_free_elementary
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_free_thirtyThree
+```
+
+### ToyCutOperationShapes.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOperationShapes.lean) | SHA256: `2848b4d184c3a5f9f59a1ed3abae41c7799b439603d63418c02fcc2f3e045083`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutOutput_free_elementary
+Boltzmann.Molecule.MoleculeData.toyCutOutput_free_thirtyThree
+```
+
+### ToyCutOutputComponents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOutputComponents.lean) | SHA256: `699f5c92a904dd0c03b50356f490e1b02950f7cf41a4d9fcda343f6f06c6131c`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutOutputComponents
+Boltzmann.Molecule.RawIncidence.toyCutOutput_side_eq_of_sameComponent
+Boltzmann.Molecule.RawIncidence.toyCutOutput_component_mem_iff
+Boltzmann.Molecule.RawIncidence.toyCutOutput_port_component_mem_iff
+Boltzmann.Molecule.RawIncidence.toyCutOutput_atom_component_mem_iff
+```
+
+### ToyCutOutputData.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOutputData.lean) | SHA256: `90bc55e27a8d4d5a479975355a717e53c9ab2d853c1609da9d45c55e9f3a44fd`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutOutputData
+Boltzmann.Molecule.RawIncidence.toyCutOutputData_wellFormed
+Boltzmann.Molecule.RawIncidence.toyCutOutputRealization
+Boltzmann.Molecule.RawIncidence.toyCutOutputAtomEquiv
+Boltzmann.Molecule.RawIncidence.toyCutOutputPortEquiv
+Boltzmann.Molecule.RawIncidence.toyCutOutputEdgeEquiv
+Boltzmann.Molecule.RawIncidence.toyCutOutput_atomKind
+Boltzmann.Molecule.RawIncidence.toyCutOutput_edgeForm
+Boltzmann.Molecule.RawIncidence.toyCutOutput_port_incidence
+```
+
+### ToyCutOutputFixed.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOutputFixed.lean) | SHA256: `fa95f11d27d7a445eb35c7cb80be77985c2f7e7b58a492730c1f247023ffb883`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixedAtomEquiv
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixedPortEquiv
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixedEdgeEmbedding
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixed_atom_decode
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixed_port_decode
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixed_edge_decode
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixed_preserves
+```
+
+### ToyCutOutputFixedTransport.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOutputFixedTransport.lean) | SHA256: `75cd10c775c2fa9e46dd97009f0d8f76dd9cfee507fbdfd18165101aa1dcc3fa`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixed_isCMolecule
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixed_piecePortForm
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixed_elementary
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixed_thirtyThree
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixed_next_piecePortForm
+Boltzmann.Molecule.RawIncidence.toyCutOutputFixed_next_cut_portForm
+```
+
+### ToyCutOutputFreeCarriers.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOutputFreeCarriers.lean) | SHA256: `dc6afa4c47e3ac0518c7c92f588a8ddb7a43ba78a900a27b3207b9e0fb34444e`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutOutputFreeAtomEquiv
+Boltzmann.Molecule.RawIncidence.toyCutOutputFreePortEquiv
+Boltzmann.Molecule.RawIncidence.toyCutOutputFreeAtomEquiv_decode
+Boltzmann.Molecule.RawIncidence.toyCutOutputFreePortEquiv_decode
+Boltzmann.Molecule.RawIncidence.toyCutOutputFreeEdgeEmbedding
+Boltzmann.Molecule.RawIncidence.toyCutOutputFreeEdgeEmbedding_decode
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_portAtom
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_portSide
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_portEdge
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_edgeForm
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_isCMolecule
+```
+
+### ToyCutOutputFreeTransport.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOutputFreeTransport.lean) | SHA256: `29cad7f58e5926654664492982631fb94512aec37ee07d92e1c13d2859c15f3a`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_piecePortForm
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_pieceDegree
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_elementary
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_thirtyThree
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_atomLayer
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_goodThirtyThree
+Boltzmann.Molecule.RawIncidence.toyCutOutputFree_allThirtyThreeGood
+```
+
+### ToyCutRaw.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutRaw.lean) | SHA256: `a269141e2e808f9597c0413457784da4aab64f2ece0940b91309285106d4aae4`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutPortSide
+Boltzmann.Molecule.RawIncidence.toyCutPortSide_eq_true
+Boltzmann.Molecule.RawIncidence.toyCutPortSide_eq_false
+Boltzmann.Molecule.RawIncidence.toyCutEdgeCopies
+Boltzmann.Molecule.RawIncidence.mem_toyCutEdgeCopies
+Boltzmann.Molecule.RawIncidence.toyCutEdgeNaming
+Boltzmann.Molecule.RawIncidence.toyCutPortCopy
+Boltzmann.Molecule.RawIncidence.ToyCutCrosses
+Boltzmann.Molecule.RawIncidence.toyCutRaw
+Boltzmann.Molecule.RawIncidence.toyCutEdgeEquiv
+Boltzmann.Molecule.RawIncidence.toyCutRaw_atomKind
+Boltzmann.Molecule.RawIncidence.toyCutRaw_portAtom
+Boltzmann.Molecule.RawIncidence.toyCutRaw_portSide
+Boltzmann.Molecule.RawIncidence.toyCutRaw_portEdge_decode
+Boltzmann.Molecule.RawIncidence.toyCutRaw_portEdge_original
+Boltzmann.Molecule.RawIncidence.toyCutRaw_lineOfEdge
+Boltzmann.Molecule.RawIncidence.toyCutRaw_edgeForm
+Boltzmann.Molecule.RawIncidence.toyCutRaw_portEdge_eq_iff
+Boltzmann.Molecule.RawIncidence.toyCutRaw_portEdge_eq_iff_decode
+Boltzmann.Molecule.RawIncidence.toyCutRaw_isCMolecule
+Boltzmann.Molecule.RawIncidence.toyCutRaw_atomsHaveTwoTopPorts
+Boltzmann.Molecule.RawIncidence.toyCutRaw_atomsHaveTwoBottomPorts
+```
+
+### ToyCutRawArity.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutRawArity.lean) | SHA256: `7011e49629b9e3f0c55bd851652f92d04b0fc1954e543bb0aa799f17b39bd34b`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutPortSide_eq_of_not_crosses
+Boltzmann.Molecule.RawIncidence.toyCutCrosses_form_bond
+Boltzmann.Molecule.RawIncidence.toyCutCrosses_ports_eq_pair
+Boltzmann.Molecule.RawIncidence.toyCutRaw_portsOfEdge_of_not_crosses
+Boltzmann.Molecule.RawIncidence.toyCutRaw_portsOfEdge_of_crosses
+Boltzmann.Molecule.RawIncidence.toyCutRaw_bond_iff
+Boltzmann.Molecule.RawIncidence.toyCutRaw_bondOrientation
+Boltzmann.Molecule.RawIncidence.toyCutRaw_nonemptyEndArity
+Boltzmann.Molecule.RawIncidence.toyCutRaw_emptyEndArity
+```
+
+### ToyCutRawForms.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutRawForms.lean) | SHA256: `8941902f25c55afad58b215a6d6f5bde708409b93d3818df3e1cd4a0a6b29de1`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutCrosses_iff_not_intact_of_mem
+Boltzmann.Molecule.RawIncidence.toyCutCrosses_compl
+Boltzmann.Molecule.RawIncidence.toyCutRaw_free_portForm
+Boltzmann.Molecule.RawIncidence.toyCutRaw_fixed_portForm
+Boltzmann.Molecule.RawIncidence.toyCutRaw_cut_separates
+```
+
+### ToyCutRawSerial.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutRawSerial.lean) | SHA256: `2f13b0520f0a13090008e4fab2bb02dee937a06864e4294a34ea37571af5b045`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutRaw_edgeAtAtomOnSide_original
+Boltzmann.Molecule.RawIncidence.toyCutRaw_copySide_of_incidence
+Boltzmann.Molecule.RawIncidence.toyCutRaw_edge_eq_of_at_atom
+Boltzmann.Molecule.RawIncidence.toyCutRaw_serialAt_original
+Boltzmann.Molecule.RawIncidence.toyCutRaw_bottomSerial
+Boltzmann.Molecule.RawIncidence.toyCutRaw_topSerial
+Boltzmann.Molecule.RawIncidence.toyCutRaw_serialUnique
+Boltzmann.Molecule.RawIncidence.toyCutRaw_parentVia_original
+Boltzmann.Molecule.RawIncidence.toyCutRaw_parent_original
+Boltzmann.Molecule.RawIncidence.toyCutRaw_parentAcyclic
+```
+
+### ToyCutReaderReline.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutReaderReline.lean) | SHA256: `ff22ebc02b784da4e037155e87fc52bbdaf8ab4efc7b79d60c1bedc911e87285`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyRelineAssociatedReader
+Boltzmann.Molecule.RawIncidence.toyRelineAssociatedReader_port
+Boltzmann.Molecule.RawIncidence.toyRelineAssociatedReader_time
+Boltzmann.Molecule.RawIncidence.toyReline_goodThirtyThreeA
+Boltzmann.Molecule.RawIncidence.toyReline_goodThirtyThreeB
+Boltzmann.Molecule.RawIncidence.toyReline_goodThirtyThree
+Boltzmann.Molecule.RawIncidence.toyReline_allThirtyThreeGood
+```
+
+### ToyCutRefinementResidual.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutRefinementResidual.lean) | SHA256: `623ce896ba657bfd56d4484cc8c603653b2cc7068a5ac0081f7aed348116ce80`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyRefinementResidualAtomEquiv
+Boltzmann.Molecule.RawIncidence.toyRefinementResidualPortEquiv
+Boltzmann.Molecule.RawIncidence.toyRefinementResidualEdgeEmbedding
+Boltzmann.Molecule.RawIncidence.toyRefinementResidual_atom_decode
+Boltzmann.Molecule.RawIncidence.toyRefinementResidual_port_decode
+Boltzmann.Molecule.RawIncidence.toyRefinementResidual_edge_decode
+Boltzmann.Molecule.RawIncidence.toyRefinementResidual_preserves
+Boltzmann.Molecule.RawIncidence.toyRefinementResidualEdgeEquiv
+Boltzmann.Molecule.RawIncidence.toyRefinementResidualEdgeEquiv_apply
+Boltzmann.Molecule.RawIncidence.toyRefinementResidual_symm_preserves
+```
+
+### ToyCutReline.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutReline.lean) | SHA256: `f17e68a1125c10ac5e4d93ce9763cf54d62ec0691d5770e9399f16becd4fc95f`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyReline_mem_segmentAtoms
+Boltzmann.Molecule.RawIncidence.toyReline_segmentIntact
+Boltzmann.Molecule.RawIncidence.toyReline_edgeAtAtomOnSide
+Boltzmann.Molecule.RawIncidence.toyReline_seesAtom
+Boltzmann.Molecule.RawIncidence.toyReline_portForm
+Boltzmann.Molecule.RawIncidence.toyReline_piecePortForm
+Boltzmann.Molecule.RawIncidence.toyReline_fixedPiecePortsAt
+Boltzmann.Molecule.RawIncidence.toyReline_pieceDegree
+Boltzmann.Molecule.RawIncidence.toyReline_degreeIn
+```
+
+### ToyCutRelineFunctor.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutRelineFunctor.lean) | SHA256: `babc3f7ce5785382bb8acfd1088af7ac4b01c2de451a7239661c18cdc2491b82`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyRelineRefinementAtomEquiv
+Boltzmann.Molecule.RawIncidence.toyRelineRefinementPortEquiv
+Boltzmann.Molecule.RawIncidence.toyRelineRefinementEdgeEmbedding
+Boltzmann.Molecule.RawIncidence.toyRelineRefinement_atom_decode
+Boltzmann.Molecule.RawIncidence.toyRelineRefinement_port_decode
+Boltzmann.Molecule.RawIncidence.toyRelineRefinement_edge_decode
+Boltzmann.Molecule.RawIncidence.toyRelineRefinement_preserves
+```
+
+### ToyCutRelineShapes.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutRelineShapes.lean) | SHA256: `15425b0d5f2e86f13ff98d7b80810e3f0cb254fe974a4c43d0cb8d9d28ef9327`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyReline_map_eq_singleton
+Boltzmann.Molecule.RawIncidence.toyReline_map_eq_pair
+Boltzmann.Molecule.RawIncidence.toyReline_pieceIsTwoAt
+Boltzmann.Molecule.RawIncidence.toyReline_pieceBondBetween
+Boltzmann.Molecule.RawIncidence.toyReline_pieceIsTwo
+Boltzmann.Molecule.RawIncidence.toyReline_pieceIsThree
+Boltzmann.Molecule.RawIncidence.toyReline_pieceIsFour
+Boltzmann.Molecule.RawIncidence.toyReline_pieceIsThirtyThree
+Boltzmann.Molecule.RawIncidence.toyReline_pieceIsThirtyThreeA
+Boltzmann.Molecule.RawIncidence.toyReline_pieceIsThirtyThreeB
+Boltzmann.Molecule.RawIncidence.toyReline_pieceIsFortyFour
+Boltzmann.Molecule.RawIncidence.toyReline_pieceIsElementary
+```
+
+### ToyCutSequenceTwo.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutSequenceTwo.lean) | SHA256: `b1e25350e716d4d94e5192f6bd9549a6cebb385127a3438baa1f9ffef94a2cb5`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutIncidence_twice_portEdge_eq_iff
+Boltzmann.Molecule.RawIncidence.toyCutIncidence_twice_portEdge_original
+Boltzmann.Molecule.RawIncidence.toyCutIncidence_twice_previous_portForm
+Boltzmann.Molecule.RawIncidence.toyCutIncidence_twice_next_portForm
+Boltzmann.Molecule.RawIncidence.toyCutIncidence_twice_residual_portForm
+```
+
+### ToyCutStateFreeMap.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutStateFreeMap.lean) | SHA256: `3f235b37642897042c25409281ebbccc22407198c1d8547f55a2be685dabf5c6`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutStateFreeMap
+Boltzmann.Molecule.RawIncidence.toyCutStateFreeMap_atom_decode
+```
+
+### ToyCutStateTransition.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutStateTransition.lean) | SHA256: `c766bee038b51376fd813c8f17d5dd843df42149d2de4edd36dcfc0670e2cc8d`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutStateSelection
+Boltzmann.Molecule.RawIncidence.mem_toyCutStateSelection
+Boltzmann.Molecule.RawIncidence.toyCutStateSelection_compl
+Boltzmann.Molecule.RawIncidence.toyCutStateSelection_original
+Boltzmann.Molecule.RawIncidence.toyCutStateTransition
+Boltzmann.Molecule.RawIncidence.toyCutStateTransition_atom_decode
+```
+
+### ToyCutVariables.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutVariables.lean) | SHA256: `61e32aff997533ecdb4240c5cfc6ff62452bde57d8e975138439258512744ac6`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCutAssociatedVariables
+Boltzmann.Molecule.RawIncidence.toyCutAssociatedVariables_port
+Boltzmann.Molecule.RawIncidence.toyCutAssociatedVariables_time
+Boltzmann.Molecule.RawIncidence.toyCutAssociatedVariables_copies
+Boltzmann.Molecule.RawIncidence.toyCutAssociatedSupport
+Boltzmann.Molecule.RawIncidence.toyCutAssociatedVariables_twice_port
+Boltzmann.Molecule.RawIncidence.toyCutAssociatedSupport_twice
 ```
 
 ### ToyDetachedCrossData.lean
