@@ -7,34 +7,34 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-C429, based on verified C428 `10dfb87`, proves a full isomorphism
-between every actual local component-cluster reconstruction and the
-corresponding arbitrary original cluster reconstruction. Both stored
-deletion chains are retained. The actual terminal singleton equality
-is proved, and the isomorphism's line map equals the existing original
-physical particle correspondence, including atom-free lines.
+C430, based on verified C429 `3e757d5`, identifies the COMPLETE original
+cluster-indicator product in (5.10) with the product over all actual
+residual/single-root reconstructed clusters. The carrier equivalence is
+the exact dependent union of the original component-cluster decoders,
+using proved unique/exhaustive ownership. Corresponding factor equality
+uses the SAME supplied truncated dynamics and ambient configuration.
 
-Under the SAME supplied truncated dynamics and initial configuration,
-the two complete Definition-5.3 cluster events are equivalent and their
-indicators equal. This includes reduction, line matching and absence
-of unexpected precollisions on the full closed interval. No independent
-local prescribed-flow compatibility is assumed or inferred.
+The SAME nested-restriction flattening and actual original-cluster
+comparison now have raw-edge decoder laws. Their source-ancestry
+corollaries require the stated genuine local forward-image identity,
+not an inverse deletion edge map. Next discharge that identity for the
+actual reconstruction certificates, keeping BOTH stored deletion chains,
+and identify multiplicity-free joined-pair factors. Line identity alone
+still does not identify raw edges.
 
-The SAME chosen local/global deletion comparison now has exact raw-edge
-ancestry, using already proved C-skeleton/edge-position normal-form
-naturality. Next carry it through the existing restriction flattening
-and reconstruction maps, then identify actual joined pair interactions.
-Line identity alone is not an edge identity principle.
+C429's full actual reconstruction isomorphism and complete cluster-event
+equivalence remain proved. These results do not yet split joined pair
+interactions, the individual-O-atom order factor or an entire operator.
+The certified Unit order factor still needs literal paper-time
+identification.
 
-General-source no-cross and projected certificates are proved, but their
-local governing rule reads GLOBAL history. Independent oracle agreement,
-complement independence and general prescribed-flow conjugacy remain
-open. C1091/C1096/C1099 composition stays C-only; C1108 changes associated
+General no-cross/projected certificates are proved, but projected local
+rules read GLOBAL history. Independent oracle agreement, complement
+independence and general prescribed-flow conjugacy remain open.
+C1091/C1096/C1099 composition stays C-only; C1108 changes associated
 realization only in a NEW boundary. Original AL-prime locality/owner
-products and physical charts are proved. The certified Unit order factor
-still needs literal paper-time identification, not an assumed local
-factorization. Grazing exclusion requires the SAME trajectory and the
-original non-strict incoming convention.
+products and physical charts are proved. Grazing exclusion requires the
+SAME trajectory and the original non-strict incoming convention.
 
 Physical (5.14)/(5.59), every-permutation compatibility, single-root
 covariance, full (5.61), quantitative (5.46), operator/L1 and Proposition
@@ -14675,6 +14675,162 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 430: exact cluster-factor product and raw-edge decoder ancestry (2026-09-15)
+
+Based on verified C429 `3e757d50744ec528c24333bd3cab1bf5129741d1`.
+The original cluster factor in (5.10) is now exactly the product over all
+ACTUAL residual/single-root reconstructed clusters, under one unchanged
+truncated dynamics and ambient datum. The same nested-restriction and
+original-cluster isomorphisms also have literal raw-edge readers.
+No inverse of the generally noninjective deletion edge map is invented.
+
+Source: locked arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 3.10--3.12 (printed pp. 28--29), Definition 5.3 with Footnote 7
+(p. 38), Definition 5.7/(5.10)/(5.14) (p. 41), the component argument
+following (5.31) (p. 45), Definition 5.14/Remark 5.15 (p. 49) and
+Proposition 5.16/(5.58)--(5.61) (p. 52) motivate the exact bridges.
+The complete relevant context was reread. This closes only the cluster
+product and the stated carrier readers, not the complete multiplier.
+
+C1136, `Boltzmann/Molecule/CanonicalRestrictionFlatteningEdgeReader.lean`:
+the SAME existing full restriction-flattening isomorphism decodes every
+raw edge to the actual double original decoder. Its bottom-end reader
+then follows from the genuine end-to-edge laws as an equality of actual
+ends, not merely their lines. Arbitrary whole-component selections,
+including empty sets and atom-free lines, require no new premise.
+The proof invokes no private implementation declaration by name.
+89 lines / 4,445 bytes; SHA256
+`5465197a9787f8b3c5643bf6a3c59a26508c1bcad63fc8f2d06c96569a871415`.
+Two public theorems; one private end-reader theorem is excluded.
+
+C1137, `Boltzmann/HardSphere/AllODeletionRestrictedTerminalComponentEdgeReader.lean`:
+the SAME C1130 physical isomorphism reads an inner terminal edge through
+the actual local decoder, the SAME independent-deletion comparison and
+the original outer terminal decoder. Its ancestry corollary assumes only
+the displayed equality with the genuine forward deletion image of a
+specified local source edge. It then derives the actual global deletion
+image of the decoded source edge using C1133. It does not assume the
+global conclusion, edge-map injectivity or independent coherence.
+139 lines / 7,472 bytes; SHA256
+`510683011c72a7cd855f1677fe8005e2adbd2738ae9cda778f182b768c010b96`.
+Two public theorems; one private restriction-reader theorem is excluded.
+
+C1138, `Boltzmann/HardSphere/Definition529ActualComponentClusterProduct.lean`:
+the dependent union of ACTUAL component-cluster carriers is equivalent
+to the original retained cluster carrier. Injectivity first uses unique
+original complete-component ownership, then the actual within-slot
+cluster equivalence. Surjectivity uses the exhaustive actual component
+partition and the same equivalence's inverse. The residual remains the
+entire selected union. No cardinality-only replacement, nonempty
+hypothesis or loss of atom-free clusters is used.
+Finite-product reindexing retains every original factor. Independently
+proved C1135 factorwise indicator equality then identifies the product
+with the ACTUAL locally reconstructed cluster indicators, under the
+SAME supplied truncated dynamics and SAME initial configuration.
+133 lines / 6,575 bytes; SHA256
+`d18239fcd963de562baf26b6e9a995f73336489abcfafdb142ca37fe2d95380f`.
+Four public declarations: one definition and three theorems.
+
+C1139, `Boltzmann/HardSphere/AllODeletionRestrictedClusterEdgeAncestry.lean`:
+C1132's original-cluster singleton retargeting leaves its literal ambient
+raw-edge decoder unchanged. A generic equality-elimination proof uses
+exactly the existing retarget construction, not a replacement isomorphism.
+The actual set equality is DERIVED, not a new public premise.
+This yields the unconditional terminal-edge reader of the SAME cluster
+isomorphism and its specified-forward-ancestor corollary. Both original
+deletion chains, component finsets and cluster maps remain fixed.
+123 lines / 6,346 bytes; SHA256
+`648a861bbe4957fcab445d84259a7e54f5b29d5b8a8e96ca07bc3c2206e649c1`.
+Two public theorems; one private equality-retarget reader is excluded.
+
+Exact production inventory: four modules, 484 lines / 24,838 bytes;
+ten public declarations (one definition and nine theorems), each
+registered once in both registries. Three private theorems are excluded.
+C1136/C1138 are byte-identical promotions; C1137/C1139 change imports
+only (+7 and +21 bytes respectively).
+
+All four original scratch drafts passed their FIRST strict compilation,
+with trust zero, warnings as errors, autoImplicit false and default
+resources. C1136 was root-reaped exit zero in sequence 7012; C1137 and
+C1138 together in sequence 92190; C1139 in sequence 15572. All four logs
+are empty; no proof repair was required. The first three logs remain
+in `/tmp/boltzmann-c429.MVhYHm`; C1139's log and all four saved original
+drafts are in `/tmp/boltzmann-c430.CEIqDa`.
+Root read all four modules and independent complete source/API review
+passed all four, including actual decoder implementations and
+ownership uniqueness/exhaustivity. Production and whole-project receipts
+are recorded below. No incomplete proof, project axiom or resource
+override was added.
+
+Next use these raw-edge readers and BOTH actual reconstruction
+canonicalizations to prove the actual local/global reconstructed-edge
+ancestry, then identify the multiplicity-free joined-pair factors.
+The cluster product alone does not identify joined interactions or the
+individual-O-atom order event. It uses one supplied truncated dynamics,
+not a derived independently prescribed component flow.
+
+General projected local rules still read GLOBAL history. Independent
+oracle agreement, complement independence and general prescribed-flow
+conjugacy remain open. C1091/C1096/C1099 composition stays C-only.
+C1108 replaces associated realization in a NEW boundary only.
+The certified Unit order factor still needs literal paper-time
+identification and cannot be split without proof. Physical (5.14)/(5.59),
+every-permutation compatibility, single-root covariance, full (5.61),
+quantitative (5.46), operator/L1 and Proposition 5.16 remain open.
+Keep same-trajectory grazing, first-layer decoder/source, Footnote-6,
+fixed-end/sign and bad-initial null-image distinctions. Original
+Bol-seminorm/Step-3 still needs d <= 4 coverage. No Proposition 7.5,
+7.2 or Theorem 1 closure. External workers and the protected work-split
+edit remain untouched. No push/reset or heartbeat change.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.ComponentRestrictionConstruction.canonicalComponentRestrictionFlatteningDataIso_edge_source`
+- `Boltzmann.Molecule.ComponentRestrictionConstruction.canonicalComponentRestrictionFlatteningDataIso_bottomEnd_source`
+- `Boltzmann.Molecule.AllODeletion.restrictedTerminalComponentPhysicalIso_edge_target`
+- `Boltzmann.Molecule.AllODeletion.restrictedTerminalComponentPhysicalIso_edge_source_of_ancestry`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentClusterFamilyEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentClusterFamilyEquiv_apply`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentClusterFamily_product`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentClusterIndicator_product`
+- `Boltzmann.Molecule.AllODeletion.restrictedClusterPhysicalIso_edge_target`
+- `Boltzmann.Molecule.AllODeletion.restrictedClusterPhysicalIso_edge_source_of_ancestry`
+
+
+C430 staged preflight and independent immutable-blob receipt:
+
+Base `3e757d50744ec528c24333bd3cab1bf5129741d1`; initial staged
+tree `4020b11576c6388001346b1c8d659e1719649a3b`.
+Strict production sequence 62518 (four modules plus umbrella) was
+root-reaped exit zero with five empty logs. Root then reaped complete
+ten-gate preflight sequence 5910 with exit zero. Its log ends with
+`All local verification checks passed.`: 650 lines / 57,705 bytes,
+SHA256
+`4870940a927bb0c4901d64f84864910b33976b45da94a9cd3610fe784fd80bfe`.
+Metrics: 10,645 build jobs, 1,989 umbrella modules, 1,990 trust-scanned
+Lean files, 4,125 internal import edges, 13,951 axiom-audited and 16,104
+blueprint declarations. Only Classical.choice, Quot.sound and propext
+are used. English checks cover 19 documents; links cover 381 files and
+11 local links. Gate 9 explicitly skips the absent Examples target.
+
+Independent immutable-source/API review passed the exact eleven paths,
+four source hashes, 484 lines / 24,838 bytes and ten public declarations.
+Import-only promotion differences match saved originals. The four
+initial identical C430 sections are 123 lines / 7,627 bytes, SHA256
+`0c3e5903e58fa77264ed701c5f7827b1bce621bd5b1a761dc0516e10d518d25a`.
+The authorized current-frontier replacement and exact preservation of
+all other historical text were checked separately.
+
+The protected work-split +41 edit is unchanged and unstaged. Fresh
+read-only worker snapshots remain Claude a2156fd7 (the same four
+changed/untracked paths) and clean Section 11 at
+1700f720dd222c87e03e959ad60ba7d44b790361. Neither worker was changed.
+This receipt is added identically to the four documents. Final
+receipt-inclusive gates and a fresh post-REAP immutable ACK are required
+before the guarded local checkpoint. No push.
+
 
 ## CYCLE 429: actual cluster reconstruction and same-flow event identification (2026-09-15)
 
