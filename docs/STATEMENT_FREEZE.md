@@ -23386,6 +23386,208 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 429: actual cluster reconstruction and same-flow event identification (2026-09-15)
+
+Based on verified C428 `10dfb8759e782f8f245d0f0b33f87f7a92b1a09e`.
+The actual local cluster reconstruction is now fully isomorphic to its
+corresponding original global cluster reconstruction, with the SAME
+previously proved physical line correspondence. Under the SAME supplied
+truncated dynamics and initial configuration, their complete Definition-5.3
+events are equivalent. No local prescribed-flow or interaction/order
+factorization is inferred from this result.
+
+Source: locked arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The relevant complete context is Definitions 3.10--3.12 (printed
+pp. 28--29), Definition 5.3 and its event convention (p. 38),
+Definition 5.7 and (5.10)/(5.14) (p. 41), Definition 5.14/Remark 5.15
+(p. 49), and Proposition 5.16/(5.58)--(5.61) (p. 52).
+These are structural and same-flow bridges, not closure of a numbered
+analytic result.
+
+C1130, `Boltzmann/HardSphere/AllODeletionRestrictedTerminalComponentPhysicalIso.lean`:
+restricts the ACTUAL physical comparison of an independently supplied
+local complete deletion to ANY inner component finset and flattens the
+nested global restriction. Its target is the literal mapped-and-decoded
+component finset. The full physical isomorphism has exact global-terminal
+and original-source line readers, including empty unions and atom-free
+lines. No original-cluster identification is assumed.
+132 lines / 6,826 bytes; SHA256
+`0788854ac2efdcb4ed371132b2fb62dd1b5454369376c13ca885682bd9e82924`.
+Five public declarations: two definitions and three theorems.
+
+C1131, `Boltzmann/Molecule/ComponentRestrictionComponentLineReader.lean`:
+proves the actual component-owner decoder for ANY supplied genuine
+component restriction, and its forward selected-subtype version.
+No C-only, nonempty or atom-incidence premise is needed.
+73 lines / 3,181 bytes; SHA256
+`c5761ea65d31081a1dad792a03a444a80b205549f9e04a22ad433212152ebc34`.
+Two public theorems.
+
+C1132, `Boltzmann/HardSphere/AllODeletionRestrictedClusterIdentification.lean`:
+first proves every actual deleted cluster has an actual particle line.
+The independently deleted local cluster maps to EXACTLY the original
+corresponding global terminal cluster, by the actual owner readers and
+the existing line square. Thus the nested terminal component finset is
+proved equal to the required singleton, not replaced by an equinumerous
+carrier or introduced as a hypothesis. The full physical cluster
+isomorphism and its literal original-source line reader follow.
+197 lines / 10,942 bytes; SHA256
+`0a66787d74a28584901f242512d394626e0aa54a5e7db811b7624339b165f400`.
+Six public declarations: two definitions and four theorems.
+
+C1133, `Boltzmann/HardSphere/AllODeletionRestrictedEdgeNaturality.lean`:
+the SAME existing source-isomorphism transport, constructed local chain
+and independently chosen normal-form comparison preserve literal
+original raw-edge ancestry. The independent comparison uses the ALREADY
+PROVED public normal-form edge law, whose justification is exact
+C-skeleton transport and certified edge positions, not line ownership
+alone. No replacement choice or extra coherence premise is introduced.
+The actual deletion edge map remains generally noninjective; no inverse
+or termwise conclusion is inferred from an aggregate identity.
+159 lines / 8,501 bytes; SHA256
+`9c38d7c477e55a9192a12c58a1fbafa8f18d9362a4322ef0945eb07eb296e705`.
+Three public theorems.
+
+C1134, `Boltzmann/HardSphere/Definition529ActualComponentReconstructionIso.lean`:
+composes each actual local reconstruction's canonical isomorphism,
+C1132's actual terminal cluster comparison, and the inverse original
+reconstruction canonical isomorphism. BOTH per-cluster stored deletion
+chains are respected, rather than silently replaced by a family default.
+The resulting full molecule-data isomorphism has an exact original-source
+line reader. Its line map EQUALS the already constructed actual physical
+line equivalence, and preserves every original particle label.
+203 lines / 11,602 bytes; SHA256
+`0ec016f44985dbd696b1b7ba06ba22aac38d23cb3f311899fd6e61ea8aeeb773`.
+Four public declarations: one definition and three theorems.
+Two private abbreviations, one private definition and one private theorem
+are excluded from the public registries.
+
+C1135, `Boltzmann/HardSphere/Definition529ActualComponentClusterEvent.lean`:
+for the SAME supplied truncated dynamics and SAME initial configuration,
+the actual local and original cluster partial trajectories are conjugate.
+The complete Definition-5.3 event, including associated reduction, line
+matching and no unexpected precollision throughout the entire closed
+time interval, is equivalent in both directions. The scalar indicator
+equality follows. No ambient permutation covariance or independent
+local-flow compatibility is assumed. This does not yet identify joined
+pair interaction factors, certified order factors or a complete operator.
+129 lines / 6,660 bytes; SHA256
+`df77b826d982931d67b80d68f7480b15adeca45b612ea67b1ad9de4f7d76dfec`.
+Three public theorems.
+
+Exact production inventory: six modules, 893 lines / 47,712 bytes;
+23 public declarations, comprising five definitions and eighteen theorems.
+The two private abbreviations, one private definition and one private
+theorem above are excluded. All 23 names are registered exactly once
+in both public registries.
+
+Verification provenance: final scratch versions passed strict trust-zero
+Lean, warnings as errors, autoImplicit false and default resources.
+C1130 and C1131 passed before their shared command failed at C1132.
+C1132 then passed before a later shared command failed at C1133.
+Those are successful child invocations, NOT successful parent sequences.
+C1134 passed its independent root-reaped exit-zero invocation.
+The repaired final C1133 and C1135 passed together in root-reaped
+exit-zero sequence 58170. All six final scratch logs are empty.
+The six production modules and umbrella subsequently passed the strict
+production sequence 78653, root-reaped exit zero, with seven empty logs.
+Original drafts and complete diagnostic logs are retained in
+`/tmp/boltzmann-c429.MVhYHm`.
+
+C1132's proof repairs give literal singleton finsets explicit input and
+output types and use explicitly typed component maps/readers in the
+dependent calculation. Its final public line reader was added and
+independently checked. C1133 packages the SAME dependent chain witness
+in a typed reader before case reduction; statements and actual maps are
+unchanged. C1135 replaces the final indicator simplification with
+propositional extensionality and congruence. All final repairs and six
+complete modules received independent review. Remaining promotion changes
+are import substitutions only. No incomplete proof, project axiom,
+resource override or replacement mathematical premise was introduced.
+
+Next carry actual raw-edge ancestry through the SAME nested-restriction
+flattening and arbitrary reconstruction isomorphisms, then connect actual
+joined pair interactions. Do not infer edge identity from line identity.
+The newly proved cluster event bridge uses one supplied global truncated
+dynamics; general projected local rules still read GLOBAL history.
+Independent local oracle agreement, complement independence and general
+prescribed-flow conjugacy remain open. C1091/C1096/C1099 composition stays
+C-only; C1108 changes associated realization in a NEW boundary only.
+The certified Unit order factor still needs literal paper-time
+identification and cannot simply be split into local factors.
+
+Physical (5.14)/(5.59), every-permutation compatibility, single-root
+covariance, full (5.61), quantitative (5.46), operator/L1 and Proposition
+5.16 remain open. Preserve same-trajectory grazing, first-layer decoder,
+Footnote-6 selection, fixed-end/sign and bad-initial null-image gaps.
+Original Bol-seminorm/Step-3 still needs d <= 4 coverage.
+No Proposition 7.5, 7.2 or Theorem 1 closure. External workers and the
+protected work-split edit remain untouched. No push or usage reset;
+the existing heartbeat is unchanged.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.AllODeletion.restrictedTerminalComponentSet`
+- `Boltzmann.Molecule.AllODeletion.restrictedTerminalComponentSet_eq`
+- `Boltzmann.Molecule.AllODeletion.restrictedTerminalComponentPhysicalIso`
+- `Boltzmann.Molecule.AllODeletion.restrictedTerminalComponentPhysicalIso_line_target`
+- `Boltzmann.Molecule.AllODeletion.restrictedTerminalComponentPhysicalIso_line_source`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.moleculeComponentEquivSelectedSource_moleculeComponentOfLine`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.moleculeComponentEquivSelectedSource_lineEquiv`
+- `Boltzmann.Molecule.LabeledMolecule.exists_line_deletedClusterOfLine`
+- `Boltzmann.Molecule.AllODeletion.terminalComponentEquiv`
+- `Boltzmann.Molecule.AllODeletion.terminalComponentEquiv_deletedClusterOfLine`
+- `Boltzmann.Molecule.AllODeletion.restrictedTerminalComponentSet_singleton_deletedCluster`
+- `Boltzmann.Molecule.AllODeletion.restrictedClusterPhysicalIso`
+- `Boltzmann.Molecule.AllODeletion.restrictedClusterPhysicalIso_line_source`
+- `Boltzmann.Molecule.AllODeletion.transportSourceIso_edgeMap`
+- `Boltzmann.Molecule.AllODeletion.componentRestrictionChain_edge_source`
+- `Boltzmann.Molecule.AllODeletion.restrictedNormalFormComparison_source_edge`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentReconstructionDataIso`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentReconstructionDataIso_sourceLine`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentReconstructionDataIso_line_eq`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentReconstructionDataIso_particleLabel`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentCluster_partialTrajectory_conjugate`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentCluster_truncatedMoleculeEvent_iff`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentCluster_truncatedMoleculeIndicator_eq`
+
+
+C429 staged preflight and independent immutable-blob receipt:
+
+Base `10dfb8759e782f8f245d0f0b33f87f7a92b1a09e`; initial staged
+tree `4e96552cc2e1b191139eaafbc5325d06a29cb35e`.
+Root reaped preflight sequence 32693 with exit zero. The complete
+ten-gate log ends with `All local verification checks passed.`:
+652 lines / 57,893 bytes, SHA256
+`f398615b9484e416d6773b24ffdb97f8106bfbc01ca3ffeba96aec7c43323503`.
+It reports 10,641 build jobs; 1,985 umbrella modules; 1,986 trust-scanned
+Lean files; 4,116 internal import edges; 13,941 axiom-audited and 16,094
+blueprint declarations. Only Classical.choice, Quot.sound and propext
+are used. English checks pass for 19 documents; links pass for 381 files
+and 11 local links. Gate 9 explicitly skips the absent Examples target;
+it is not represented as an executed examples compilation.
+
+Independent immutable-source/API review passed all six hashes,
+893 lines / 47,712 bytes and exactly 23 public registrations. The initial
+identical four-document sections are 167 lines / 10,343 bytes, SHA256
+`76347c9f834c59eac17436e7df2a741b0ad719f5aa87ef4e1e4b3fe0aac460c6`.
+The review checked complete repair diffs, actual dependent carriers and
+the already proved edge-position normal-form law, and reread the relevant
+locked-paper context. Seven strict production logs and all six final
+successful scratch-child logs are empty; failed parent sequences remain
+explicitly distinguished.
+
+The staged scope is exactly the six modules, umbrella, two registries
+and four documents. The protected work-split +41 edit is unchanged and
+unstaged. Read-only worker snapshots: Claude remains at a2156fd7 with
+its four pre-existing changed/untracked paths; Section 11 is clean at
+1700f720dd222c87e03e959ad60ba7d44b790361. Neither worker was modified.
+This receipt is appended identically to all four documents. Final
+receipt-inclusive gates and fresh post-REAP immutable ACK precede the
+local checkpoint. No push.
+
+
 ## CYCLE 428: actual complete-deletion localization and physical terminal comparison (2026-09-15)
 
 Based on verified C427 `c178258b9729051c130dbe15c3019bb5e810372f`.
