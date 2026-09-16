@@ -37287,6 +37287,238 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 471: actual closed C/O event bridges and all-dimensional characteristic L1 control (2026-09-16)
+
+Based on verified C470 `eb5a7173bc981aaa04682de2eb79b7f23f648206`.
+The original regular C/O assembly now has exact CLOSED C-event
+and selected O-event bridges, compatible with its actual STRICT
+chronological readers. Independently, actual interval-classical
+solutions have all-dimensional whole-phase L1 control along their
+literal characteristics, with the exact elapsed-time coefficient.
+
+Source map and explicit representation bridges:
+
+- C1385, `Boltzmann/Molecule/Definition73AssembledClosedCollisionOccurrences.lean`:
+  the EXISTING actual CollisionOccurrenceOn carrier is equivalent
+  to original C-atoms with real time in [0,query]. Surjectivity
+  uses the proved physical collision catalogue, injectivity the
+  original complete atom-time map. Both time and intrinsic Sym2
+  physical pair readers are proved in both directions.
+- C1386, `Boltzmann/Molecule/Definition73AssembledClosedOverlapOccurrences.lean`:
+  original O-atoms in [0,query] embed into the EXISTING actual
+  time-AND-specified-pair overlap carrier. Genuine regular O
+  geometry and velocity continuity construct the event, not an
+  assumed overlap. Exact time/pair readers are literal. There is
+  NO surjectivity claim for incidental overlaps or other pairs.
+- C1387, `Boltzmann/Estimates/ActualSolutionFreeTransportL1.lean`:
+  actual AE Duhamel, measure preservation of the s-t shear,
+  jointly measurable Tonelli and the actual collision-mass bound
+  yield integral |f(t)-f0(freeTransport(-t))| <= ofReal(t)*C.
+  Here C = 4 * collisionSphereMeasure(d,univ) * ofReal(A) *
+  gaussianFirstMoment(b,d). The required evolved unit mass is
+  DERIVED from initial unit mass and the original essential
+  Maxwellian bound. The actual real difference is integrable.
+- C1388, `Boltzmann/Molecule/Definition73AssembledClosedCollisionGraph.lean`:
+  the literal original CLOSED-window C-atom physical graph
+  retains ALL normalized particles, including isolated lines.
+  Actual event finiteness comes through C1385. Its graph
+  isomorphism uses that SAME event equivalence, fixed vertices
+  and actual endpoint identity, not equal-cardinality matching.
+- C1389, `Boltzmann/Molecule/StrictPrefixOverlapLocality.lean`:
+  equal CLOSED histories give actual overlap locality only at
+  STRICTLY earlier times. The original non-strict pre-collision
+  law, including grazing, and continuity of both specified
+  velocities are preserved. The actual strict overlap carriers
+  are equivalent with SAME time AND specified Sym2 pair, in
+  both directions. No regularity, finite-overlap, Pro, positive
+  diameter or unique-pair hypothesis is introduced.
+- C1390, `Boltzmann/Estimates/ActualSolutionCharacteristicL1.lean`:
+  two actual time-zero Duhamel identities on the SAME
+  characteristic give the signed integral from s to t, for
+  either time order. The starting identity AND genuine time
+  integrability are pulled back through the actual s-t shear;
+  the common initial term cancels. For s <= t, Tonelli and
+  derived unit mass give exact L1 <= ofReal(t-s)*C, and genuine
+  integrability. No restarted-solution or local-Duhamel input,
+  extra space-time integrability, or t+s weakening is used.
+  The AE identity is for each fixed pair s,t, NOT one common
+  exceptional set over all real times.
+- C1391, `Boltzmann/Molecule/Definition73AssembledCollisionWindowCoherence.lean`:
+  actual closed/strict readers select the SAME original C-atom
+  on their common strict domain, by literal time readers and
+  original time injectivity. The inverse square commutes after
+  forgetting only the strict-window proof. The SAME actual
+  sorted index recovers that same atom through the closed
+  reader and existing chronological equivalence. The full
+  closed and strict carriers are NOT identified.
+
+Locked source: arXiv:2408.07818v3, Definition 1.4 and Theorem 1,
+Definitions 3.7--3.9 and 3.15--3.17 including Footnote 6,
+Definition 7.3 and Remark 7.4(1), and Proposition A.1 with its
+complete proof, especially (A.6); printed pages 6--7, 27--30,
+64--67 and 188--189. Existing full-sphere measure, positive-part
+collision kernel, physical phase volume and original b=2*beta
+specialization are unchanged.
+
+All assembly bridges keep both atom kinds and arbitrary query.
+Negative atom times are filtered, not clamped. Closed C/O
+events at zero and query are retained, including query zero.
+Strict-overlap locality and chronological coherence do not
+assert terminal outgoing-germ agreement. No layer domain,
+governing oracle or trajectory alignment is supplied.
+
+The analytic estimates require the existing finite interval-
+classical solution, b>0, its actual interval essential bound
+and initial unit mass. They require NO lattice covering,
+dimension restriction, initial gradient bound or evolved-mass
+premise. They are O(t) and O(t-s) results, not epsilon-small
+molecule-remainder estimates or solution-class equivalences.
+
+Exact inventory: **32 public = 6 DEF + 26 THM**, no private
+declarations. Both registries contain every public name once.
+Production freeze: **1,045 lines / 53,347 bytes**, seven modules.
+Only C1388 and C1391 imports change on promotion (+19 bytes each);
+the other five final scratch files are unchanged.
+
+| Module | Lines | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| C1385 Definition73AssembledClosedCollisionOccurrences | 153 | 8321 | `b71ed3362b17e4c511d0d98a8f6b3546725ffdf7ec7aef24427fd96dfba14243` |
+| C1386 Definition73AssembledClosedOverlapOccurrences | 110 | 5462 | `1a6c36726ebaa3315cb2e9120f970bc7f17bbf3620201f65dbc1479183bbb207` |
+| C1387 ActualSolutionFreeTransportL1 | 169 | 8436 | `5900207f6805df5efd829820194bfa943db01fd0f009e3e8871a87b793acf929` |
+| C1388 Definition73AssembledClosedCollisionGraph | 160 | 8341 | `ba47bb140e9fb23efdbd21df8ee9a5f2278407021fe6f573d7e5047a2898d14c` |
+| C1389 StrictPrefixOverlapLocality | 134 | 6576 | `fb4bb21403ab922e022a08c4471ffa37bb5db44da0b2383f3e624ec008f1cf30` |
+| C1390 ActualSolutionCharacteristicL1 | 223 | 11148 | `e12690c4932a9fc5667e9841a363ac7cbfd74caf91601aadddd17d45d050c5c3` |
+| C1391 Definition73AssembledCollisionWindowCoherence | 96 | 5063 | `dea7e9ece88412dd58ed6b1db264c0e854e00e5123ee208d012baad1897aee65` |
+
+Public declarations, in registry order:
+
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionOccurrenceEquiv`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionOccurrenceEquiv_symm_time`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionOccurrenceEquiv_time`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionOccurrenceEquiv_symm_particlePair`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionOccurrenceEquiv_particlePair`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedOverlapOccurrenceEmbedding`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedOverlapOccurrenceEmbedding_time`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedOverlapOccurrenceEmbedding_time_coe`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedOverlapOccurrenceEmbedding_pair`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.lintegral_abs_sub_freeTransport_le_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.integrable_sub_freeTransport_of_essSup_of_unitMass`
+- `Boltzmann.Molecule.RawIncidence.definition73ClosedCollisionAtomPhysicalGraph`
+- `Boltzmann.Molecule.RawIncidence.definition73ClosedCollisionAtomPhysicalGraph_endpoints`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionOccurrenceFintype`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionEventGraphIso`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionEventGraphIso_vertexEquiv`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionEventGraphIso_edgeEquiv`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionEventGraphIso_edge_time`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionEventGraphIso_edge_particlePair`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.overlapAtPair_iff_of_lt`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.overlapAtUnorderedPair_iff_of_lt`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictOverlapOccurrenceEquiv`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictOverlapOccurrenceEquiv_time`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictOverlapOccurrenceEquiv_pair`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictOverlapOccurrenceEquiv_symm_time`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictOverlapOccurrenceEquiv_symm_pair`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.ae_characteristicDuhamel_of_essSup`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.lintegral_abs_sub_characteristic_le_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.integrable_sub_characteristic_of_essSup_of_unitMass`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionOccurrenceEquiv_eq_strict`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionOccurrenceEquiv_symm_eq_strict`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledClosedCollisionOccurrenceEquiv_eq_chronological`
+
+Verification:
+
+- ROOT 49652 was ACTUALLY REAPED with exit 0: C1385, C1386
+  and C1388 strictly compiled in sequence, three EMPTY logs.
+- ROOT 67994 was ACTUALLY REAPED with exit 0: unchanged
+  C1387 strictly compiled, EMPTY log.
+- ROOT 22601 was ACTUALLY REAPED with exit 0: final C1389
+  and unchanged C1391 strictly compiled, two EMPTY logs.
+- ROOT 98082 was ACTUALLY REAPED with exit 0: unchanged
+  C1390 strictly compiled, EMPTY log.
+- ROOT 87452 was ACTUALLY REAPED with exit 0: the ENTIRE
+  C470 umbrella plus ALL SEVEN scratch files compiled, EMPTY log.
+- ROOT 95076 was ACTUALLY REAPED with exit 0: all seven
+  production modules plus generated umbrella strictly compiled,
+  eight EMPTY logs. Calls use trust zero, warnings as errors
+  and autoImplicit false.
+- Independent FULL source/API reviews passed for all seven,
+  including the closed/strict coherence, specified overlap pair,
+  derived evolved mass, exact characteristic shifts and fixed-
+  times AE quantifier order. Staged verification follows;
+  no later gate or immutable-guard outcome is preclaimed.
+
+Frontier and nonclaims:
+
+The actual-source molecule construction/identification, full
+prescribed indicator and finite-word partition, measurable
+selected event-code and raw T-map measurability remain open.
+C468's candidate criterion still tests ALL original non-strict
+contacts and Pro values at ALL strict-past times/pairs; those
+tests are not proved measurable. Selected O-events are not all
+incidental overlaps, and overlap finiteness is not asserted.
+
+C469's CURRENT first-band semantic-interface obstruction and
+the independent terminal-germ issue remain unrepaired. No
+source convention is changed or refuted oracle alignment used.
+C470's explicit original Bol positive-mass blind spot remains:
+no generic original-seminorm bound can discard uncovered mass.
+The new all-dimensional characteristic estimates do NOT close
+that epsilon-small remainder gap or original Step 3 beyond
+dimensions 2,3,4. No enlarged norm is treated as equivalent.
+
+No numbered main result is newly closed. C466 retains actual
+one-event prerequisites and C457 actual AE-measurability.
+Finite uniqueness is not existence/infinite-history uniqueness;
+fixed-query AE is not event-time AE; countability is not
+summability. Guarded E, legacy RAW/operator migration, distinct
+PAPER multiplier, physical (5.14)/(5.59), truncation isolation,
+prefix-rule restriction, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46),
+Proposition 5.16, first-layer, C-only/new-boundary and fixed-end/
+sign remain. Alexander/BFK are explicit inputs, never axioms;
+ordinary BFK is not a modified subcollection bound. Protected
+external work and the unrelated work-split edit remain untouched.
+No merge/push.
+
+
+
+### C471 staged verification receipt
+
+Initial immutable tree:
+`e571c7acb431325221ccfbdfa2999765728b475e`.
+ROOT 34453 was ACTUALLY REAPED with exit 0: ALL TEN staged
+preflight gates passed. Log: 653 lines / 57,949 bytes, SHA-256
+`e4a6187a567c58fec77db9a91e3cc525a0663502b5fdb54329b0512bee38434b`,
+ending exactly `All local verification checks passed.`
+
+Evidence: 10,896 build jobs; 2,240 umbrella/import modules;
+2,241 Lean files; 4,659 internal import edges; 14,971 audited
+public declarations using only Classical.choice, Quot.sound and
+propext; 17,124 blueprint names; 19 English-documentation files;
+381 documentation files and 11 local links. Optional Examples
+was explicitly SKIPPED because absent, not compiled.
+Generated/dependency cleanliness passed.
+
+Independent initial immutable QA ACK checked all FOURTEEN saved
+blobs, seven source freezes, all 32 public names exactly once
+in both registries, all seven imports and import-only promotion.
+All prior document history is recovered byte-for-byte after
+removing the new sections and restoring ONLY the authorized CC
+current frontier. The four initial sections are identical:
+194 lines / 12,502 bytes, SHA-256
+`3c0531285c7f50c614f3ed011955c49ac774c9600d2efa1e87ca4d6bf7917bc0`.
+
+The sole unrelated work-split edit remains protected and unstaged.
+Claude and Section-11 worker snapshots remain unchanged; the
+external E/O worker remains CLEAN at
+`18a7f5a8fb1acb6fc35e688c6315590aaadc4f22`.
+No external work was edited, merged or pushed.
+
+Only this receipt is appended to the four sections before
+restaging and a second full verification. No final-run outcome
+or post-reap immutable guard is preclaimed here.
+
+
 ## CYCLE 470: actual chronological words and the original Bol norm's positive-mass blind spot (2026-09-16)
 
 Based on verified C469 `6be551f6e48e6c500f964c6a81fd4914c9021760`.
