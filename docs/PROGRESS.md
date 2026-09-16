@@ -1,5 +1,27 @@
 # Progress log
 
+## 2026-09-16: concrete truncated history translation
+
+After `bb20d41`, implementation proceeds without waiting for a source-choice
+answer. Seven task-owned modules construct literal collision-word multigraphs,
+prove exact component updates and the truncation induction, transport actual
+events through equal history germs, and define an unordered-pair history
+gate without the incompatible zero-layer oracle. The physical construction
+supplies almost-everywhere existence and the actual global
+`N - 1 + Gamma * N` collision bound for this rule. History-sensitive open
+one-collision domains retain different pre-event and post-event enabled sets.
+An observation-window lemma keeps the entire earlier word and proves that
+the rule is unchanged along a flight without assuming a semigroup.
+The source/handoff record distinguishes these conclusions from the remaining
+C-molecule comparison and global truncated integral theorem. Validation is
+recorded there; full supplied-TeX closure remains OPEN. Protected parallel
+modules and supplied TeX files remain unchanged. All nine strict checks,
+all seven individual real builds, exact-once declaration registration and
+the unchanged full ten-check gate pass. The full gate exits zero in
+289.091 seconds with 10,299 build jobs and 10,698 axiom-audited declarations
+using only the three permitted standard axioms. Immutable evidence and
+all source hashes are retained in the source/handoff record and inventory.
+
 ## 2026-09-15: verified first-band history-reduction obstruction
 
 The signed E checkpoint `f0ab76fe83007e4e2792493245fe76fef59ee878` is

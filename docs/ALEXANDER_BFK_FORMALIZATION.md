@@ -10,6 +10,84 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Autonomous translation continuation after `bb20d41`
+
+Implementation no longer waits for the user to repair the old history
+oracle. The new concrete rule uses the particle-count carrier in Proposition
+4.5(5), explicitly rather than asserting equality with the different printed
+atom-count gate. The old interface and counterexample remain unchanged as
+an audit trail. No proof from that uninhabited context is used.
+
+Seven new task-owned modules implement the following chain:
+
+1. `AlexanderTruncatedComponentUpdate` computes component particle and
+   collision carriers. The excess equals the actual component circuit rank.
+   Inserting an event either adds one cycle inside a component or joins two
+   disjoint components and adds their sizes and ranks. Untouched components
+   retain their carriers. Parallel collisions remain distinct identities.
+2. `AlexanderTruncatedCollisionWord` constructs the graph from literal
+   reverse-chronological event positions. The two gate branches preserve
+   component bounds by induction and imply `N - 1 + Gamma * N` collisions.
+   `1 <= Lambda` is explicit for the singleton base case; `Gamma - 1` is
+   integer subtraction, not truncated natural subtraction.
+3. `AlexanderHistoryCollisionWord` transports oriented collisions through
+   equal germs, proves chronological-word uniqueness, and constructs an
+   event-by-event equivalence to actual collision times with the same
+   unordered physical pair. It does not infer equivalence from cardinality.
+4. `AlexanderTruncatedHistoryGate` defines a total unordered-pair Boolean on
+   actual admissible histories. Its finite word is independent of future
+   extension. On a realized word the gate equals the computed inequalities.
+   Every actual word of a certificate for this rule passes the induction;
+   the invariant is not a new certificate field or an oracle premise.
+5. `AlexanderTruncatedPhysicalBounds` applies the existing physical
+   existence/uniqueness construction to this rule. The actual global
+   collision set is proved finite before its `ncard` is bounded. The
+   almost-everywhere bound concerns the same raw representative, retaining
+   the stationary exceptional fallback, `2 <= d`, positive diameter and
+   `1 <= Lambda`, without a nonoverlap or reduction-oracle assumption.
+6. `AlexanderTruncatedChronologyDomain` supplies open local sources for the
+   integral argument. The incoming flight uses the preceding word and the
+   outgoing flight the word with the event inserted. Disabled contacts are
+   transparent, contact sign is non-strict, and other-pair tests exclude
+   both orientations of the selected pair. The elastic branch has its
+   actual injectivity, derivative and unit absolute Jacobian on that source.
+   This is not yet recognition of the complete history-dependent flow.
+7. `AlexanderTruncatedHistoryWindow` advances an actual incoming observation
+   through an event-free half-open interval without erasing the past word.
+   The computed truncation rule is constant on that flight. This is the
+   locality needed for recognition, not a restart or a truncated semigroup.
+
+Strict incoming history counts events before the terminal observation and
+retains an event at zero when the observation is positive. A terminal
+outgoing germ is not read from a closed incoming history. These physical
+components need no artificial collision-free first time band.
+
+Remaining work is implementation, not a request for a user choice:
+recognize and cover the actual history-dependent flow by these domains,
+derive its measurable partition and signed integral theorem, and identify
+the computed components and ranks with source C-molecule carriers. The
+prescribed-dynamics source constraints also remain in the full coverage
+ledger. An arbitrary smooth cover is not called measurable word selection.
+All seven new source files, the umbrella and the updated axiom audit pass
+actual-path strict compilation with trust zero, warnings as errors and
+automatic implicit variables disabled. All seven individual real builds
+pass on unchanged matching source bytes. Registration is exact once for
+53 new declarations in the 254-module, 1,473-declaration task inventory.
+The unchanged full ten-check gate exited zero in 289.091 seconds: 10,299
+build jobs, 1,643 modules, 1,644 trust-audited Lean files, 3,408 internal
+import edges, 10,698 axiom-audited declarations and 12,851 blueprint
+declarations. Only `Classical.choice`, `Quot.sound` and `propext` occur.
+The absent optional examples target was explicitly skipped.
+
+Immutable evidence is retained in the [nine strict checks](ALEXANDER_BFK_TRUNCATED_HISTORY_STRICT.json),
+[seven individual builds](ALEXANDER_BFK_TRUNCATED_HISTORY_BUILDS.json),
+[verbatim verification output](ALEXANDER_BFK_TRUNCATED_HISTORY_VERIFY.log)
+and [runner result](ALEXANDER_BFK_TRUNCATED_HISTORY_VERIFY.json).
+Every source hash and explicit declaration is listed in the inventory;
+the complete deliverable manifest includes these evidence files. Both
+commit identities are `sairmath <math@sair.foundation>`. This is a verified
+translation checkpoint, not full supplied-TeX closure.
+
 ### Verified first-band semantic obstruction after `f0ab76f`
 
 The signed E checkpoint is committed and pushed as
@@ -79,9 +157,9 @@ discrepancy also remains. Neither an arbitrary soundness assumption nor
 proof from an uninhabited context resolves these obligations. The new
 module supplies a concrete obstruction and reusable premise-free history
 locality lemmas; it does not silently choose a replacement truncation rule.
-The next source-contract decision must separate completed-layer counting
+The source-contract repair must separate completed-layer counting
 from an active first interval containing actual collisions, and explicitly
-settle which size carrier the truncation threshold measures. Until that
+state which size carrier the truncation threshold measures. Until that
 contract is reconciled, neither the truncated integral law nor the claimed
 cluster theorem is presented as closed. The heartbeat remains active;
 unchanged obstruction status does not justify routine notifications.
