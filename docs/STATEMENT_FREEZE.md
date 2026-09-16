@@ -23386,6 +23386,258 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 432: complete actual joined-pair factor product (2026-09-15)
+
+Based on verified C431 `373a4636bd28ff5049141888ca705c9a52d14cb1`.
+The joined-pair interaction factor of certified (5.10) now decomposes
+over the ACTUAL Definition-5.14 components, without extra context,
+presentation-alignment, rule-equivariance or local-flow assumptions.
+The whole cluster factor was already proved. This does NOT yet close
+the certified individual-O-atom order factor or physical (5.14)/(5.59).
+
+Source: locked arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 3.10--3.12 (printed pp. 28--29), Definition 5.3/Footnote 7
+(p. 38), the complete Definition 5.7/(5.10)/(5.14) (p. 41), its
+component proof after (5.31) (p. 45), Definition 5.14 (p. 49) and
+(5.58)--(5.60) (p. 52) fix the carrier, dynamics and scope. The root
+reread the full Definition 5.7 and the actual component arguments
+while reviewing this wave; all relevant source context was retained.
+No numbered analytic result is claimed closed.
+
+C1146, `Boltzmann/HardSphere/ComponentRestrictionJoinedPairEmbedding.lean`:
+The two actual bottom ports of each local O-atom decode to an exhaustive
+original bottom-port pair. Both original cluster owners AND maximal
+segments are preserved, including the total same-cluster loop case.
+Distinct joined-pair indices therefore embed into the original
+multiplicity-free pair carrier. O-atom witnesses add no multiplicity.
+Two public definitions, four public theorems; one private definition
+and one private theorem.
+183 lines / 8,958 bytes; SHA256
+`f4a98f853101c80b28b21208f885b2472886142b269937a7e523e0896b76342d`.
+
+C1147, `Boltzmann/HardSphere/ComponentRestrictionJoinedPairFiber.lean`:
+The target fiber is defined independently: EVERY endpoint cluster of
+the original pair has its actual complete-component owner selected.
+An original joining O-atom is retained because its actual first bottom
+edge is selected; the actual inverse O-atom map supplies a local pair.
+The complete edge-pair identity and distinctness reflection prove
+surjectivity. The equivalence has the SAME actual embedding as its
+forward map, not an arbitrary enumeration or a range-defined fiber.
+Two public definitions, five public theorems; one private theorem.
+184 lines / 9,800 bytes; SHA256
+`91b0c6d8f7081fc9509962299d3546ef1dc5fb91dad99abde73e7ddf78d96298`.
+
+C1148, `Boltzmann/HardSphere/ComponentRestrictionJoinedPairPresentation.lean`:
+Independently supplied boundary presentations of the actual embedded
+pair are either aligned or reversed. Equality is of the FULL sigma
+cluster-owned edge, not merely the owner pair. The conclusion follows
+from the original unordered pair and both genuine presentation fields;
+no presentation alignment or ambient-isomorphism premise is imposed.
+One public theorem.
+65 lines / 3,143 bytes; SHA256
+`a28bc169c02eed5b18c3d66745639405ad03f250ba045d033a8b2aac5a3ec95b`.
+
+C1149, `Boltzmann/Molecule/ComponentRestrictionPrecedes.lean`:
+For ANY actual complete-component restriction, parent bonds and
+strict Precedes are preserved and reflected by the literal atom map.
+Retention of intermediate source-path atoms is proved from the actual
+parent edge. Precedes lower upper remains a nonempty parent path
+upper-to-lower. No path-containment, C-only or time premise is added.
+Five public theorems; one private path-mapping theorem.
+144 lines / 6,570 bytes; SHA256
+`b42d3e9db2adeb8f163f3853ad42d1a2142c75824a8964873311c28cb4bdb858`.
+
+C1150, `Boltzmann/HardSphere/SameLabelPairInteractionExistence.lean`:
+The existential full interaction context is transported in BOTH
+directions by actual same-physical-label isomorphisms and by slot swap.
+Inverse labels derive from the true inverse line map. Both reductions,
+disjointness and composed admissibility are actually constructed and
+preserved, not postulated as missing-context existence. Dynamics and
+the original initial state are unchanged; no covariance premise.
+Two public theorems.
+114 lines / 5,513 bytes; SHA256
+`97363279deec280ffa743dd6ebde519fef59b180580c87d63760e3c1f5889ddd`.
+
+C1151, `Boltzmann/HardSphere/Definition529ActualComponentEndpointPresentation.lean`:
+Full original/local sigma-owned-edge equality plus both stored
+reconstruction equations forces equality of the actual raw edges under
+the SAME C1134 reconstruction isomorphism. A heterogeneous reader
+retains arbitrary dependent original slots; its second theorem exposes
+exactly the cast induced by that full equality. The proof eliminates
+the equality before applying C1145, never inferring edges from lines.
+Two public theorems.
+105 lines / 5,035 bytes; SHA256
+`6ccf0e5f20eb9e25ac029bbae7a22fd9aeac93243df799a2014752ce4aa38337`.
+
+C1152, `Boltzmann/HardSphere/Definition529ActualComponentJoinedPairEvent.lean`:
+The existing Nonempty joined-pair interaction witness is first
+identified with existence of its complete fixed interaction context.
+The aligned and swapped cases use C1148, C1151 and C1150 to prove the
+ACTUAL original/local joined-pair event equivalence with independently
+chosen presentations. Both contexts are constructed where required.
+Scalar-factor equality then follows pointwise by propositional
+extensionality, before any finite-product reindexing.
+Three public theorems; one private dependent-endpoint helper.
+212 lines / 12,093 bytes; SHA256
+`72f35fbf8f98938b68c12dbc63bbcbce125aa6b42c2aa04578f7cccec7ceb0d1`.
+
+C1153, `Boltzmann/HardSphere/Definition529ActualComponentJoinedPairPartition.lean`:
+Every endpoint of the complete O-atom edge pair has the atom's actual
+complete-component owner, by its genuine two bottom-port incidences.
+An original joined pair consequently belongs to exactly one actual
+residual/single-root slot. The dependent union of local joined-pair
+carriers is equivalent to the entire ORIGINAL carrier, with the SAME
+C1146 forward embeddings. C1147 gives exact fiber surjectivity; actual
+slot uniqueness and pair injectivity give injectivity. Arbitrary real
+factors reindex by this equivalence. Empty carriers are included.
+One public definition and five public theorems.
+221 lines / 11,849 bytes; SHA256
+`a63db00859f6604c71823a1320edabba7d0d18cac48e6a8f19463085b657c69d`.
+
+C1154, `Boltzmann/HardSphere/Definition529ActualComponentJoinedPairProduct.lean`:
+The COMPLETE original joined-pair interaction product is the product
+over ACTUAL residual and single-root component indicators. First
+C1153 reindexes the genuine multiplicity-free carrier, then C1152
+identifies every factor separately. Both sides use the SAME supplied
+truncated dynamics and original full initial configuration. No
+termwise fact is inferred from a product equality.
+One public theorem.
+72 lines / 3,178 bytes; SHA256
+`f0a51ebd029af71a949167c3cc2f5ec26411a5f3858223e138e0630452db4000`.
+
+Exact production inventory: nine modules, 1,300 lines / 66,139 bytes;
+33 public declarations (five definitions and 28 theorems), registered
+exactly once in both registries. Private helpers comprise one definition
+and four theorems. Final scratch promotion changes imports only:
+0, +9, +9, 0, 0, 0, +27, +9 and +18 bytes in C1146--C1154 order.
+
+All final scratch versions pass strict trust-zero Lean with warnings
+as errors, autoImplicit false and DEFAULT resource limits. C1146,
+C1147, C1148 and C1150 passed first strict runs, root-reaped 10003,
+97043, 30888 and 99523 respectively, with empty logs.
+C1151 first hit default-limit implicit-carrier inference; six exact
+source/target annotation lines (+314 bytes) resolve the same carriers.
+Its repaired strict run 23348 was root-reaped exit zero.
+C1152 first needed the NNReal scope and encountered a semireducible
+wrapper rewrite; two typed Iff.trans bridges replace that single
+simplification. The +7-line / +404-byte repair leaves every statement
+unchanged and strict run 14108 was root-reaped exit zero.
+C1153 hit the default inference limit in its dependent family map.
+A first three-line annotation repair was insufficient; the final
+seven exact source/target blocks (+21 lines / +1,167 bytes) disambiguate
+the SAME actual maps. Strict run 94858 was root-reaped exit zero.
+No limit was raised.
+
+C1154 was the successful FIRST child of sequence 25263, whose PARENT
+exited one at the subsequent C1149 compilation. It is not reported
+as an exit-zero parent. C1149 had two strict options and its missing
+anonymous-section end inserted before the first strict run. Its
+decoded TransGen path then needed the original Function.onFun and
+Precedes definitions unfolded; repaired run 14420 was root-reaped
+exit zero. The final delta from its saved original is +5 lines /
++106 bytes; every theorem statement and path proof is unchanged.
+All final successful scratch logs are empty.
+Complete independent source/API reviews passed all nine modules,
+including exact annotation/bridge/scope repair reviews.
+Saved originals and diagnostic logs remain in
+`/tmp/boltzmann-c431.9cxUg5`; production/full-project logs are in
+`/tmp/boltzmann-c432.BTazrV`. No incomplete proof or project axiom
+was introduced. Strict production and full-project receipts follow.
+
+Next prove the literal SAME-CLOCK overlap-order event split using
+C1149 and the existing exact O-atom/segment families. This logical
+split is NOT identification of the certified Unit order factor:
+its full-set associated reduction and the paper's pair-composed
+overlap times still need a genuine physical bridge. The complete
+multiplier cannot be obtained by silently replacing this factor.
+
+General no-cross/projected certificates remain proved, but their
+local rules read GLOBAL history. Independent local oracle agreement,
+complement independence and general prescribed-flow conjugacy remain
+open. C1091/C1096/C1099 composition stays C-only; C1108 changes
+associated realization only in a NEW boundary. Original AL-prime
+locality/owner products and physical charts remain available.
+Physical (5.14)/(5.59), every-permutation compatibility, single-root
+covariance, full (5.61), quantitative (5.46), operator/L1 and
+Proposition 5.16 remain open. Preserve same-trajectory grazing,
+first-layer decoder, Footnote-6, fixed-end/sign and bad-initial
+null-image distinctions. Original Bol-seminorm/Step-3 still needs
+d <= 4 coverage. No Proposition 7.5, 7.2 or Theorem 1 closure.
+External workers and the protected work-split edit are untouched.
+No push/reset or heartbeat change.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.definition57ExactLayerOAtomSelectedSource`
+- `Boltzmann.HardSphere.definition57ExactLayerOAtomSelectedSource_val`
+- `Boltzmann.HardSphere.definition57ExactOAtomClusterEdgePair_selectedSource`
+- `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairProperty_selectedSource`
+- `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairEmbeddingSelectedSource`
+- `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairEmbeddingSelectedSource_val`
+- `Boltzmann.HardSphere.Definition57ExactJoinedClusterEdgePairInComponents`
+- `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairEmbeddingSelectedSource_inComponents`
+- `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairEmbeddingSelectedSource_exists_preimage`
+- `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairEmbeddingSelectedSource_mem_range_iff`
+- `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairEquivSelectedSource`
+- `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairEquivSelectedSource_apply`
+- `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairEquivSelectedSource_val`
+- `Boltzmann.HardSphere.definition57ExactJoinedPairPresentation_selectedSource_aligned_or_swapped`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.parent_iff`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.atom_mem_iff_of_parent`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.atom_mem_iff_of_precedes`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.precedes_iff`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.precedes_iff_source`
+- `Boltzmann.HardSphere.definition53_exists_edgeInteraction_isoMap_iff_sameLabels`
+- `Boltzmann.HardSphere.definition53_exists_edgeInteraction_swap_iff_sameLabels`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentEndpointPresentation_rawEdge_heq`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentEndpointPresentation_rawEdge_cast`
+- `Boltzmann.HardSphere.definition57ExactJoinedPairInteractionEvent_iff_exists_context`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentJoinedPair_interactionEvent_iff`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentJoinedPair_interactionIndicator_eq`
+- `Boltzmann.HardSphere.definition57ExactOAtomClusterEdgePair_endpoint_component`
+- `Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePair_endpoint_components_eq`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentJoinedPair_part_existsUnique`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentJoinedPairFamilyEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentJoinedPairFamilyEquiv_apply`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentJoinedPairFamily_product`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentJoinedPairIndicator_product`
+
+
+C432 staged preflight and independent immutable-blob receipt:
+
+Base `373a4636bd28ff5049141888ca705c9a52d14cb1`; initial staged
+tree `f4162d7982f7752670f2dd3414a2f83b381da522`.
+Strict production sequence 23008 was root-reaped exit zero, with all
+nine module logs and the umbrella log empty. Complete ten-gate
+preflight 88660 was root-reaped exit zero and ends with
+`All local verification checks passed.`. Its log is 655 lines /
+58,151 bytes, SHA256
+`dedd252f3f7edf59c745a744e4f4d5b78d5401ab9151bb8e2ceac1e5b42e94e0`.
+Metrics: 10,660 build jobs; 2,004 umbrella modules; 2,005 trust-scanned
+Lean files; 4,153 internal import edges; 14,008 axiom-audited and
+16,161 blueprint declarations. Only Classical.choice, Quot.sound and
+propext are used. English checks pass for 19 documents; links pass
+for 381 files and 11 local links. Gate 9 explicitly skips Examples.
+
+Independent immutable-source/API review passed every one of the sixteen
+paths, nine hashes, 1,300 lines / 66,139 bytes, and all 33 exact public
+registrations. Private census is one definition and four theorems.
+The final scratch-to-production deltas are import-only as listed above.
+Four identical initial C432 sections are 218 lines / 13,492 bytes,
+SHA256 `72df46b493490956d45b58aafce405db55a53f6cd1a5a75fa5e9cf3b3a603ab5`.
+Removing them recovers all prior history byte-for-byte outside only
+the authorized current CC frontier replacement. Repair provenance,
+actual multiplicities, contexts, clocks and residual premises passed.
+
+The unrelated work-split +41 edit remains byte-identical and unstaged.
+Fresh read-only workers: Claude a2156fd7, same four changed/untracked
+paths; Section 11 clean at 57d18027116c3d4e4bd26f30857f48b2ecad1e49.
+Neither worker was modified. This receipt is appended identically in
+all four documents. Final receipt-inclusive gates and a fresh
+post-REAP immutable ACK precede the guarded local checkpoint. No push.
+
+
 ## CYCLE 431: actual edge presentations and same-label pair interaction (2026-09-15)
 
 Based on verified C430 `4172babf49e5f06c5dd57b4fb520c609aa1835e1`.
