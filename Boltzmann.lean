@@ -1322,6 +1322,7 @@ import Boltzmann.Molecule.Cutting.ToyCrossBounds
 import Boltzmann.Molecule.Cutting.ToyCrossCapacity
 import Boltzmann.Molecule.Cutting.ToyCrossCount
 import Boltzmann.Molecule.Cutting.ToyCrossEffects
+import Boltzmann.Molecule.Cutting.ToyDetachedCrossData
 import Boltzmann.Molecule.Cutting.ToyDown
 import Boltzmann.Molecule.Cutting.ToyDownIncidence
 import Boltzmann.Molecule.Cutting.ToyDownTransport
@@ -1379,9 +1380,16 @@ import Boltzmann.Molecule.Cutting.ToyLayerChainSourceClauses
 import Boltzmann.Molecule.Cutting.ToyLayerChainSourceScales
 import Boltzmann.Molecule.Cutting.ToyLayerChainTimes
 import Boltzmann.Molecule.Cutting.ToyLayerChainTopCycle
+import Boltzmann.Molecule.Cutting.ToyLayerComponentClosure
+import Boltzmann.Molecule.Cutting.ToyLayerComponentConnected
+import Boltzmann.Molecule.Cutting.ToyLayerComponentDown
 import Boltzmann.Molecule.Cutting.ToyLayerConnections
 import Boltzmann.Molecule.Cutting.ToyLayerCountedComponents
 import Boltzmann.Molecule.Cutting.ToyLayerCrossingLoss
+import Boltzmann.Molecule.Cutting.ToyLayerCutNoTwo
+import Boltzmann.Molecule.Cutting.ToyLayerCutStructure
+import Boltzmann.Molecule.Cutting.ToyLayerDetachedCount
+import Boltzmann.Molecule.Cutting.ToyLayerDetachedDown
 import Boltzmann.Molecule.Cutting.ToyLayerEndpoints
 import Boltzmann.Molecule.Cutting.ToyLayerEntryBoundary
 import Boltzmann.Molecule.Cutting.ToyLayerEntryComplete
