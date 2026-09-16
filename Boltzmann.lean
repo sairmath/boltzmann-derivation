@@ -330,6 +330,7 @@ import Boltzmann.HardSphere.BareExtendedCertificateRestart
 import Boltzmann.HardSphere.BareExtendedFiniteHistoryCollisionWord
 import Boltzmann.HardSphere.BareExtendedFiniteHistoryWordRigidity
 import Boltzmann.HardSphere.BareExtendedOutgoingPrecollisionExclusion
+import Boltzmann.HardSphere.BareModifiedFiniteHistoryCollisionWord
 import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
 import Boltzmann.HardSphere.ClusterBondGraphComparison
 import Boltzmann.HardSphere.ClusterExpansion
@@ -990,6 +991,8 @@ import Boltzmann.HardSphere.LayerCutTaggedAtomPorts
 import Boltzmann.HardSphere.LayerCutTaggedOccurrences
 import Boltzmann.HardSphere.Lemma56PaperStrengthFactorization
 import Boltzmann.HardSphere.MassConservation
+import Boltzmann.HardSphere.ModifiedAECountableRawFiber
+import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
 import Boltzmann.HardSphere.ModifiedDynamics
 import Boltzmann.HardSphere.ModifiedDynamicsAERealization
 import Boltzmann.HardSphere.ModifiedDynamicsCertificateTransport
@@ -1550,6 +1553,7 @@ import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
 import Boltzmann.Molecule.BareExtendedFiniteHistoryWordRigidityAE
 import Boltzmann.Molecule.BareExtendedMeasurableQueryExtension
 import Boltzmann.Molecule.BareExtendedUniformOutgoingPrecollisionExclusion
+import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
 import Boltzmann.Molecule.CMoleculeCSkeleton
 import Boltzmann.Molecule.CMoleculeReduction
 import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
@@ -2080,6 +2084,7 @@ import Boltzmann.Molecule.ParticleLine
 import Boltzmann.Molecule.PhysicalChronologicalCollisionWordBranch
 import Boltzmann.Molecule.PhysicalCollisionWordBranch
 import Boltzmann.Molecule.PhysicalCollisionWordInverseIntegral
+import Boltzmann.Molecule.PhysicalCollisionWordNullImage
 import Boltzmann.Molecule.PhysicalInitialClockContactExclusion
 import Boltzmann.Molecule.PhysicalLabelIsomorphism
 import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch

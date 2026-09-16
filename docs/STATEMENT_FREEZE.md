@@ -23386,6 +23386,164 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 456: arbitrary modified finite histories, actual T null images and every-output fiber countability (2026-09-16)
+
+Based on verified C455 `688403b9f2e7866681b83687f3bd59199113b920`.
+Actual finite histories for ANY governing property now give genuine
+unrestricted collision words with exactly the strict-past collision count
+and the original physical query output. This includes T histories with
+ignored contacts; it does not reuse the E-only all-pair open-gap gate.
+
+Source map and exact implementation bridges:
+
+- C1303, `Boltzmann/HardSphere/BareModifiedFiniteHistoryCollisionWord.lean`:
+  process the exact sorted actual collision times. The generic certified
+  pointwise free-flight equation derives the full incoming state between
+  events; each actual event derives its genuine two-line branch source
+  and full outgoing right limit. Finite suffix induction composes these
+  actual branches. Zero query, empty history and a collision at zero are
+  handled explicitly. A query-time collision is excluded, retaining the
+  incoming query value. All complementary coordinates and original
+  labels remain unchanged. No supplied affine-reader, word, reduction,
+  Alexander input, governing measurability or quantitative bound occurs.
+- C1304, `Boltzmann/Molecule/PhysicalCollisionWordNullImage.lean`:
+  the SAME unrestricted physical word sends arbitrary outer-null inputs,
+  intersected with its genuine source, to outer-null outputs. This is
+  derived from its actual inverse restricted-volume law and the exact
+  source-image/inverse-preimage identity. No exceptional-set measurability
+  or off-source inverse identity is needed; both clocks remain explicit.
+- C1305, `Boltzmann/Molecule/BareModifiedFiniteHistoryNullImage.lean`:
+  cover the relational query image over ALL supplied finite certificates
+  of the SAME arbitrary rule by countably many source-restricted physical
+  word images. The zero initial chart and query inverse chart cancel
+  exactly. For a guarded selected realization, good states have actual
+  finite certificates; bad identity-fallback states stay in the original
+  null input set itself. The actual T corollary discharges finite history
+  with the original guarded Alexander field, retaining the same
+  Definition-4.3 context and size reading. The query is fixed; there is
+  no common output-null set over uncountably many queries.
+- C1306, `Boltzmann/HardSphere/ModifiedAEPhysicalCollisionWordCoverage.lean`:
+  derive the exact physical-source/output bridge for each finite actual
+  certificate. For a guarded selection with finite histories, ONE initial
+  AE set precedes ALL queries and ALL original labelings. Its word length
+  equals the strict-past collision ncard of the SAME raw trajectory.
+  Both actual E and T selections instantiate this generic result.
+- C1307, `Boltzmann/HardSphere/ModifiedAECountableRawFiber.lean`:
+  every finite-certificate input reaching a fixed output lies in the
+  countable range word -> genuine partial inverse word(output).
+  The inverse is used ONLY on a proved source point. The FULL selected
+  identity-fallback fiber is a SUBSET of that actual relational fiber
+  union the singleton output. Consequently EVERY output has a countable
+  raw E/T fiber, not merely output-AE. No finite-cardinality, uniform
+  collision bound, convergence or measurable-selection claim follows.
+
+Locked source: arXiv:2408.07818v3, Definition 3.7, Definition 3.15,
+Remark 3.16, equation (3.4), Definition 4.3 and the complete proof of
+Proposition 4.5 in Appendix A, printed pages 27, 29--30, 35 and 186--188.
+The governing definition, its remarks and the complete relevant Appendix
+argument were reread. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Five production modules: 790 lines / 40,671 bytes; thirteen public
+theorems, four private actual-history induction helpers, no definitions
+or project axioms. All scratch modules passed FIRST strict compilation
+with trust zero, warnings as errors, autoImplicit false and default
+resources: ROOT REAP 84516 exit 0 for C1303--C1305, ROOT REAP 3974
+exit 0 for C1306, ROOT REAP 52573 exit 0 for C1307; all logs EMPTY.
+FULL independent semantic/source/API QA passed every module. Promotion
+changes ONLY scratch import paths: byte deltas 0, 0, +16, +9, +9.
+
+Production freeze hashes (SHA256):
+
+- C1303: `34398afbe076a680e64ceb858ef46af2ac73b6e6f1d8f68f9705191d1cfb293b`.
+- C1304: `30f760449fd8a194dfe6cb6c762a8d634bac6a4b9e1f6f8c20aeab475775ef57`.
+- C1305: `819b00e73748e7c041473d0f9dc2b7e21830547184d9ad782e2f4ec76fcc12a4`.
+- C1306: `6c1c5e29cc09c1da94e23007fde5e77e5a4837f16c3555d579bd381e22e33ac5`.
+- C1307: `af259585e03c0b001459cda6fcba474b3f70b8655752fd515434488e17b06eb7`.
+
+The exact remaining T analytic obstruction is not hidden in a new branch
+packet. `SemanticallyUnresolvedUniqueCMoleculePrefixReductionOracle`
+provides only a selected view, an arbitrary accepted relation and internal
+uniqueness. Semantic soundness is a SEPARATE unproved predicate; ordinary
+`Definition43TruncationContext` does not supply it or measurability.
+Alexander finite-history/uniqueness fields do not turn that arbitrary
+rule into a measurable selection. Actual history reconstruction,
+governing-dependent ignored-contact classification and T flow
+measurability remain open. Countability and null images alone do not
+prove a measurable partition, true integrability or (4.4).
+
+Next derive exact Definition-4.3 cluster-gate invariance under genuine
+physically labeled prefix-view isomorphism, and conservatively isolate
+the analytic dependency: a measurable actual raw map plus PROVED finite
+word coverage can construct agreeing priority restrictions. Such a
+conditional theorem must retain measurability as an explicit unresolved
+premise for T; it is not a proof of that premise or an assumed integral
+law. E's stronger proved measurability/partition/integral/semigroup
+results remain available independently.
+
+No numbered main result is closed. Alexander/BFK remain explicit inputs,
+not axioms; ordinary BFK is not a modified/subcollection collision bound.
+Keep the external E/O separation assignment independent. Actual-molecule
+construction, prescribed support measurability, legacy RAW/operator
+migration and the distinct PAPER multiplier remain open. Preserve
+physical (5.14)/(5.59), truncation isolation, prefix-rule restriction,
+Footnote-6 history, every-permutation compatibility, single-root covariance,
+full (5.61), quantitative (5.46), Proposition 5.16, first-layer,
+C-only/new-boundary, fixed-end/sign and original Bol-seminorm/Step-3
+d <= 4 distinctions. Legacy total-realization packages remain impossible
+at d=2,N=2,epsilon=1; no bad-state certificate is introduced.
+Protected work-split +41 and all external worktrees are untouched.
+No worker merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.physicalQuery_unrestrictedCollisionWord_of_regularTrajectoryOn`
+- `Boltzmann.Molecule.volume_definition73PhysicalCollisionWordBranch_image_inter_source_eq_zero`
+- `Boltzmann.Molecule.volume_bareModified_finiteHistory_physicalQuery_image_eq_zero`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.volume_flowMap_image_eq_zero_of_finiteCollisions`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.volume_truncatedAEFlowMap_image_eq_zero`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.physicalQuery_unrestrictedPhysicalCollisionWord_of_regularTrajectoryOn`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allQueries_physicalCollisionWord_of_finiteCollisions`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_truncated_allQueries_physicalCollisionWord`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extended_allQueries_physicalCollisionWord`
+- `Boltzmann.Molecule.countable_bareModified_finiteHistory_physicalQuery_fiber`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.countable_rawFiber_of_finiteCollisions`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.countable_truncatedAE_rawFiber`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.countable_extendedAE_rawFiber`
+
+C456 preflight verification receipt (before final staged rerun):
+
+- Base HEAD: `688403b9f2e7866681b83687f3bd59199113b920`.
+- Initial staged tree: `69c89da875a5d071ea332cb9e83340d33338f3c5`;
+  exactly twelve staged paths with all five production hashes above.
+- ROOT REAP 6115 returned exit 0: all five production strict logs and
+  the umbrella strict log are empty under trust zero, warnings as errors
+  and autoImplicit false, with default resource settings.
+- ROOT REAP 51478 returned exit 0: all ten project gates passed, ending
+  `All local verification checks passed.` Preflight log:
+  `/tmp/boltzmann-c456.BE6UBb/preflight.log`, 651 lines / 57,757 bytes,
+  SHA256 `239b3237c3f4f41fbf6ca6f0f2af4949d2e3dd8af3c994bb31c55410d1be6d00`.
+- Build: 10,812 jobs; umbrella: 2,156 modules; trust audit: 2,157 Lean
+  files; import DAG: 4,473 edges; axiom audit: 14,564 declarations,
+  only Classical.choice, Quot.sound and propext; blueprint: 16,717
+  declarations; English: 19 files; links: 381 files / 11 local links.
+  The explicit examples target remains absent and skipped.
+- Independent immutable FULL initial QA passed: all source bodies and
+  exact imports-only promotions, thirteen public names once in both
+  registries, generated imports, four identical complete 124-line /
+  8,198-byte bodies (SHA256
+  `50c80628f6eb469a9878537bdffeca7e66bf67eb9ef43d8dc2b87b2769c6076c`)
+  and the full headed CC frontier. The review checked arbitrary rules
+  without E-only gates, actual incoming-query conventions, arbitrary
+  outer-null images, every-output countability without convergence, and
+  the unresolved D4.3 semantic/measurability boundary.
+- The sole unstaged protected +41 work-split edit is unchanged, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  All three external worker HEAD/branch/status guards match baseline.
+- This is preflight evidence only. Before commit, rerun all gates on the
+  final staged tree, ROOT REAP its actual exit, obtain fresh independent
+  acknowledgment and recheck all commit guards. No external push.
+
 ## CYCLE 455: actual E-flow and raw-transfer semigroups, nonsingularity and duality (2026-09-16)
 
 Based on verified C454 `b814117b9d1158c16ce763f0e97050b2260ab99e`.
