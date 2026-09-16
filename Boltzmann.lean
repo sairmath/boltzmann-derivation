@@ -542,6 +542,7 @@ import Boltzmann.HardSphere.Definition529PaperMultiplierPullbackProduct
 import Boltzmann.HardSphere.Definition529PaperOrderPullbackProduct
 import Boltzmann.HardSphere.Definition529PaperParticleCoordinateProductAE
 import Boltzmann.HardSphere.Definition529PaperTimeSupportPartition
+import Boltzmann.HardSphere.Definition529PaperTransportMajorants
 import Boltzmann.HardSphere.Definition529PhysicalComponentChart
 import Boltzmann.HardSphere.Definition529ProjectedOrderMultiplierProduct
 import Boltzmann.HardSphere.Definition529TotalPaperOperator
@@ -1406,6 +1407,8 @@ import Boltzmann.Main.TimeJointSpatialRepresentative
 import Boltzmann.Main.UniformClassicalRestart
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
+import Boltzmann.Molecule.ActualCollisionForwardNullImage
+import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.AllLineAtomPrefixAssembledMotion
 import Boltzmann.Molecule.AllLineAtomPrefixBondOrientation
 import Boltzmann.Molecule.AllLineAtomPrefixBottomInput
@@ -1450,6 +1453,7 @@ import Boltzmann.Molecule.AssociatedReductionCollisionPair
 import Boltzmann.Molecule.AssociatedReductionCollisionTimeInjectivity
 import Boltzmann.Molecule.AssociatedReductionCompletedBefore
 import Boltzmann.Molecule.AssociatedReductionContactConstraints
+import Boltzmann.Molecule.AssociatedReductionFiniteCollisionReachability
 import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
 import Boltzmann.Molecule.AssociatedReductionIsoTransport
 import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
@@ -1848,6 +1852,7 @@ import Boltzmann.Molecule.ExactClusterIsomorphism
 import Boltzmann.Molecule.ExactDefinition320
 import Boltzmann.Molecule.ExactDefinition320SizeBound
 import Boltzmann.Molecule.ExactDefinition320TError
+import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
 import Boltzmann.Molecule.FiniteEnumerationOfFinite
 import Boltzmann.Molecule.FixedEndMarkEndpoints
 import Boltzmann.Molecule.Governing

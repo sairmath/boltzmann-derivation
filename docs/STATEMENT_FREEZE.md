@@ -23386,6 +23386,214 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 439: genuine collision forward-null images and actual C/O reduction reachability (2026-09-15)
+
+Based on verified C438 `2d837b87e585b1c6c172e516dff82ff884d0beff`.
+Genuine state-dependent strict C-contact now sends arbitrary outer-null
+input sets to outer-null output sets, WITHOUT assuming a full flow's
+integral law. This extends to the entire original line configuration,
+then every finite collision sequence. Every ACTUAL general C/O associated
+reduction is proved to connect its original absolute virtual bottom and
+top tuples by such a sequence; O updates are identities and need no
+non-grazing assumption. Thus arbitrary null bottom tuples have a null
+relational image over ALL actual reductions. Separately, C438's PAPER
+input bounds now pass pointwise through the unchanged raw transport.
+
+Production source map and exact scope:
+
+- C1193, `Boltzmann/Molecule/ActualCollisionForwardNullImage.lean`:
+  reversing both velocities preserves ordinary pair-phase volume. At the
+  reversal of the actual outgoing virtual pair, time -t is strictly
+  incoming, has the SAME actual radius and normal, and the SAME C serial
+  update returns the reversed original input. The existing genuine
+  contact-kernel outgoing integral bound applied to a measurable null
+  envelope controls that reverse event. One AE zero-mass set excludes
+  ALL real contact times at once. No frozen-normal scattering shortcut,
+  measurable time selector or countable union over real times is used.
+- C1194, `Boltzmann/HardSphere/Definition529PaperTransportMajorants.lean`:
+  the original all-input rawSummable field supplies both actual fiber
+  series for the existing scalar absolute-majorant theorem. Every input
+  uses the unchanged normalized chart and physical merge with the OUTPUT's
+  frozen complement. This proves positivity and the PAPER operator bound
+  by raw transport of |f|. Tight/coarse differences from the SAME signed
+  raw transport with PAPER alone are bounded using the ORIGINAL AL-prime
+  interaction sum. No reduction indicator or AE substitution is inserted.
+  These are boundary-relative pointwise estimates, not L1 closure.
+- C1195, `Boltzmann/Molecule/ActualTwoLineCollisionForwardNullImage.lean`:
+  conjugating pair reversal by the existing exact two-line chart reverses
+  only those two velocities and retains the ENTIRE original complement.
+  Its all-line volume formula is proved. The genuine original two-line
+  kernel at the reversed actual output is Dirac at the reversed full
+  original input. Its existing full-volume domination handles an arbitrary
+  JOINT outer-null set directly, with no factorization or invalid promotion
+  of fiberwise AE statements to joint nullity.
+- C1196, `Boltzmann/Molecule/FiniteCollisionReachabilityNullImage.lean`:
+  the step relation contains the actual ordered distinct original lines,
+  real time, strict incoming condition, exact radius and literal double
+  update by the SAME serial output. A finite original-pair union gives
+  one-step nullity. The proved bidirectional bridge between ReflTransGen
+  and ordinary natural-number image iterates includes zero steps. A
+  countable union over finite lengths gives nullity of full finite
+  reachability, with every real time already handled inside each step.
+  Infinite collision accumulation is not part of this relation.
+- C1197, `Boltzmann/Molecule/AssociatedReductionFiniteCollisionReachability.lean`:
+  for ANY actual child-before-parent schedule and branch presentations,
+  every real reduction frontier is reached from its absolute bottom
+  tuple. Genuine C strictness, radius and serial output come from that
+  SAME reduction. Exact current frontier readers derive the actual input
+  pair and distinct original owners. O updates are identities even at
+  grazing overlaps. The terminal theorem constructs schedule/presentations
+  from actual well-formedness and uses the genuine original top-end
+  reader. The null-image corollary uses one finite-reachability envelope
+  for ALL trajectories/reductions, not a selector or an uncountable AE
+  intersection. No full regularity or finite-word premise is supplied.
+
+Representation and source fidelity:
+
+The pair and all-line reversals have explicit proved volume identities and
+involutions. The all-line reversal uses the existing actual pair/complement
+measurable equivalence, including empty complements and atom-free lines.
+The finite-word implementation is bridged in BOTH directions to the exact
+reflexive-transitive contact relation. Actual reduction attachment is a
+pointwise theorem retaining all original phase readers and port order;
+it is not a replacement collision model.
+
+Locked arXiv:2408.07818v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 3.7--3.8 and Remark 3.24(1), printed pp. 27--28 and 33,
+give actual reduction and supported collision composition. The actual
+contact geometry is (1.2)/(1.14) and (7.3), with the existing local
+contact-kernel volume calculation. Proposition 4.5(4), p. 35, and its
+complete Appendix A proof, pp. 186--188, use countable injective
+volume-preserving collision branches. This cycle proves genuine
+forward-null consequences for finite contacts and actual recorded
+reductions, not that entire branch construction or its integral formula.
+Definition 5.7 and (5.25)--(5.31), pp. 41--45, retain the PAPER multiplier,
+raw transport and original AL-prime order in the separate estimate route.
+
+Five modules contain 982 lines / 52,675 bytes and exactly 26 public
+declarations: four definitions and twenty-two theorems. C1193 has three
+private algebra theorems; the other modules have no private declarations.
+Promotion changes only scratch imports, with byte deltas 0/0/+7/+7/+7.
+Both registries contain each exact public name once; the umbrella imports
+all five modules.
+
+Frozen production SHA256 values:
+
+- `Boltzmann/Molecule/ActualCollisionForwardNullImage.lean`: `badbbc1a46567d8cff40d9725dcf86d64706c88355dd20d395e76f996dd124fe`
+- `Boltzmann/HardSphere/Definition529PaperTransportMajorants.lean`: `bc238c14cc362da18971c4f60c2e3e56667e25a42b313c33c0e67361031202fe`
+- `Boltzmann/Molecule/ActualTwoLineCollisionForwardNullImage.lean`: `3af49b3782b0abfd6e77729cdcccc14eb489468e9b7fe335bf1c09a68ad6d7b5`
+- `Boltzmann/Molecule/FiniteCollisionReachabilityNullImage.lean`: `b782558394d117ba04ae0321bedf210c306f67d6feee53b0bd7e3195f52e4e8e`
+- `Boltzmann/Molecule/AssociatedReductionFiniteCollisionReachability.lean`: `cfdf11522531d07d8359460c2ef04371e12d83841352a2ce85ae5ce073b56f16`
+
+Strict verification and conservative repair record:
+
+All checks use trust zero, warnings as errors, autoImplicit false and
+default resources. C1193 first sequence 15048 was root-reaped exit one:
+two product-map elaboration mismatches and an unterminated let initializer
+before the negative-time proposition; C1194 did NOT run. The repaired
+C1193 uses the SAME derived product measure identity with explicit
+measurable pointwise congruence, and an explicit let separator. Its final
+233 lines / 11,889 bytes differ from the saved 231 / 11,815 original only
+by these expression repairs. Sequence 48588 was root-reaped exit zero
+with EMPTY repaired-C1193 and C1194 logs.
+C1195 sequence 11627 failed only at the analogous final chart-map
+elaboration. Explicit congruence adds two lines / 89 bytes without changing
+its statement; sequence 67489 was root-reaped exit zero with EMPTY log.
+C1196 sequence 87555 was root-reaped exit zero with EMPTY log.
+C1197 sequence 22272 failed for the unopened NNReal notation scope.
+Adding that scope (+1 line / 19 bytes) exposed two exact phase-reader
+wrapper unfoldings in sequence 78375. Adding only those named definitions
+to the existing simp lists (+5 lines / 340 bytes) changes no statement,
+port order or premise. Final sequence 92942 was root-reaped exit zero
+with EMPTY log. Saved originals make every repair reversible.
+Independent FULL source/API and exact-repair QA passed all five final
+modules. Strict production/umbrella, staged preflight, receipt-inclusive
+gates and fresh immutable ACK are required before checkpoint.
+
+Remaining frontier:
+
+The actual-reduction theorem concerns ABSOLUTE VIRTUAL top phases.
+At a physical query exactly equal to a collision time, the source's
+LEFT-continuous trajectory retains its incoming value, not that outgoing
+top phase. An initial-AE terminal exclusion cannot dispose of an arbitrary
+null input image without circular reasoning. Next construct the exact
+strict-past chronological frontier and read its original edge time cell;
+the actual C/O prefix reachability theorem is already available for it.
+Equal unrelated times and a terminal event must remain exact.
+
+A complete selected flow still needs actual finite-reduction coverage,
+the correct physical initial/final chart bridge, source-prescription
+compatibility and the integral/branch analysis. C438's existing-L1-law
+consequences remain conditional. The supplied PAPER boundary still
+carries IsPrescribed, flow/reduction data and universal raw summability.
+Physical (5.14)/(5.59), actual truncation isolation, prefix-rule restriction,
+selected uniqueness, Footnote-6 history, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), operator/L1 and
+Proposition 5.16 remain open. Preserve the C-only and new-boundary scopes
+of earlier results, first-layer decoder, fixed-end/sign, bad-initial
+null-IMAGE and original Bol-seminorm/Step-3 d <= 4 distinctions.
+No numbered main-result closure. Workers and the unrelated work-split
+edit remain untouched. No push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.definition73PhasePairTimeReversal`
+- `Boltzmann.Molecule.definition73PhasePairTimeReversal_involutive`
+- `Boltzmann.Molecule.measurePreserving_definition73PhasePairTimeReversal`
+- `Boltzmann.Molecule.definition73SerialOutput_collision_timeReversal`
+- `Boltzmann.Molecule.volume_definition73ActualCollision_forwardImage_eq_zero`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.transportOnPhase_abs_le_of_pointwise`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.transportOnPhase_nonnegative`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.paperArtificialPenroseOperator_abs_le_transport_abs`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.paperArtificialPenroseOperator_sub_signedPaperTransport_abs_le`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.paperArtificialPenroseOperator_sub_signedPaperTransport_abs_le_sum`
+- `Boltzmann.Molecule.definition73TwoLinePhaseTimeReversal`
+- `Boltzmann.Molecule.definition73TwoLinePhaseTimeReversal_chart`
+- `Boltzmann.Molecule.definition73TwoLinePhaseTimeReversal_involutive`
+- `Boltzmann.Molecule.measurePreserving_definition73TwoLinePhaseTimeReversal`
+- `Boltzmann.Molecule.definition73TwoLinePhaseTimeReversal_pair`
+- `Boltzmann.Molecule.definition73TwoLineRegularUpdateKernel_timeReversal_eq_dirac`
+- `Boltzmann.Molecule.volume_definition73ActualTwoLineCollision_forwardImage_eq_zero`
+- `Boltzmann.Molecule.Definition73ActualCollisionStep`
+- `Boltzmann.Molecule.definition73ActualCollisionImage`
+- `Boltzmann.Molecule.volume_definition73ActualCollisionImage_eq_zero`
+- `Boltzmann.Molecule.definition73ActualCollision_reflTransGen_iff_iterate`
+- `Boltzmann.Molecule.volume_definition73ActualCollisionImage_iterate_eq_zero`
+- `Boltzmann.Molecule.volume_definition73ActualCollision_reflTransGen_image_eq_zero`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_frontier_finiteCollisionReachability`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.absoluteClock_bottom_to_top_finiteCollisionReachability`
+- `Boltzmann.Molecule.volume_associatedReduction_absoluteTop_image_eq_zero`
+
+C439 verification receipt:
+
+- Strict production sequences 66039 and 86044 were root-reaped exit zero;
+  all five production logs and the umbrella log are EMPTY. Trust zero,
+  warnings as errors, autoImplicit false and default resources were kept.
+- Full staged preflight sequence 75974 was root-reaped exit zero and ends
+  with "All local verification checks passed." Its immutable log has
+  651 lines / 57,773 bytes, SHA256
+  `1041050f657ee320130617b6149a68c43d4dbc700a03a7d83467135a7de5bfb7`.
+- Gates: 10,703 build jobs; 2,047 imported modules; 2,048 Lean files;
+  4,251 internal import edges; 14,170 axiom-audited declarations using
+  only Classical.choice, Quot.sound and propext; 16,323 blueprint
+  declarations; 19 English documents; 381 link-checked files / 11 local
+  links. The absent explicit Examples target was reported as SKIPPED.
+- Initial immutable staged tree:
+  `6184d692ce832ccd4dbd9b7ad6d5a024073880d4`.
+  Independent FULL immutable QA ACK verified the exact twelve paths,
+  five source freezes and import-only promotions, twenty-six public names,
+  exact proof repairs, all history recovery and all four equal sections.
+  The initial bodies are 179 lines / 11,778 bytes, SHA256
+  `3761250272c588290fddb6a8dd19ac7d3e20619b93128df2e8314560a85df925`.
+- The sole unrelated unstaged work-split diff remains +41 lines with
+  SHA256 `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  External workers were inspected read-only and left untouched.
+  Their ongoing branch advancement is not part of this checkpoint.
+- This identical receipt is added to all four C439 sections. The final
+  receipt-inclusive staged gates and fresh post-REAP immutable ACK
+  are required before the guarded local commit. No push.
+
 ## CYCLE 438: literal PAPER input bounds and conditional actual transport AE congruence (2026-09-15)
 
 Based on verified C437 `1df23ad93932075ce2d0894cbb0c1aaebb50d366`.
