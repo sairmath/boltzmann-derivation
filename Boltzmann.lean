@@ -729,6 +729,8 @@ import Boltzmann.HardSphere.Equation589PieceBirthDecomposition
 import Boltzmann.HardSphere.ExactAssociatedTransportAECongruence
 import Boltzmann.HardSphere.ExactAssociatedTransportAutomaticAECongruence
 import Boltzmann.HardSphere.ExactAssociatedTransportAutomaticSummability
+import Boltzmann.HardSphere.ExactAssociatedTransportEnvelopeIntegral
+import Boltzmann.HardSphere.ExactAssociatedTransportFiniteEnvelope
 import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
 import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
 import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
@@ -1416,6 +1418,7 @@ import Boltzmann.Molecule.ActualCollisionContactSelector
 import Boltzmann.Molecule.ActualCollisionForwardNullImage
 import Boltzmann.Molecule.ActualCollisionRestrictedVolume
 import Boltzmann.Molecule.ActualCollisionWordBranch
+import Boltzmann.Molecule.ActualCollisionWordChronologicalGate
 import Boltzmann.Molecule.ActualCollisionWordFiberTransfer
 import Boltzmann.Molecule.ActualCollisionWordInverseVolume
 import Boltzmann.Molecule.ActualCollisionWordReachability
@@ -1461,6 +1464,7 @@ import Boltzmann.Molecule.AssociatedIntegralNaturality
 import Boltzmann.Molecule.AssociatedOperatorNaturality
 import Boltzmann.Molecule.AssociatedReductionAdjacency
 import Boltzmann.Molecule.AssociatedReductionBoundedCollisionWord
+import Boltzmann.Molecule.AssociatedReductionChronologicalCollisionWord
 import Boltzmann.Molecule.AssociatedReductionClockOrigin
 import Boltzmann.Molecule.AssociatedReductionCollisionContact
 import Boltzmann.Molecule.AssociatedReductionCollisionPair
@@ -2006,7 +2010,9 @@ import Boltzmann.Molecule.OneCollisionReductionFixedBottom
 import Boltzmann.Molecule.OvSegment
 import Boltzmann.Molecule.Parent
 import Boltzmann.Molecule.ParticleLine
+import Boltzmann.Molecule.PhysicalChronologicalCollisionWordBranch
 import Boltzmann.Molecule.PhysicalCollisionWordBranch
+import Boltzmann.Molecule.PhysicalCollisionWordInverseIntegral
 import Boltzmann.Molecule.PhysicalLabelIsomorphism
 import Boltzmann.Molecule.PrescribedReductionIsoTransport
 import Boltzmann.Molecule.Proposition104NoTwoOvSegments
