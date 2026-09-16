@@ -349,6 +349,7 @@ import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
 import Boltzmann.HardSphere.ComponentRestrictionJoinedPairFiber
 import Boltzmann.HardSphere.ComponentRestrictionJoinedPairPresentation
 import Boltzmann.HardSphere.Contact
+import Boltzmann.HardSphere.Definition43ClusterGateIsomorphism
 import Boltzmann.HardSphere.Definition511FRootFiber
 import Boltzmann.HardSphere.Definition514ActualAssociatedOperatorComposition
 import Boltzmann.HardSphere.Definition514ActualComponentTransportRealization
@@ -991,6 +992,8 @@ import Boltzmann.HardSphere.LayerCutTaggedAtomPorts
 import Boltzmann.HardSphere.LayerCutTaggedOccurrences
 import Boltzmann.HardSphere.Lemma56PaperStrengthFactorization
 import Boltzmann.HardSphere.MassConservation
+import Boltzmann.HardSphere.ModifiedAEConditionalRawTransferIntegral
+import Boltzmann.HardSphere.ModifiedAEConditionalWordPartition
 import Boltzmann.HardSphere.ModifiedAECountableRawFiber
 import Boltzmann.HardSphere.ModifiedAEPhysicalCollisionWordCoverage
 import Boltzmann.HardSphere.ModifiedDynamics
@@ -2039,6 +2042,10 @@ import Boltzmann.Molecule.LineTraversalSpliceNodup
 import Boltzmann.Molecule.LineTraversalTransport
 import Boltzmann.Molecule.LocalAdmissibleCollisionContact
 import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
+import Boltzmann.Molecule.MeasurableAgreeingPriorityPartition
+import Boltzmann.Molecule.MeasurablePartialEquivBranchSeries
+import Boltzmann.Molecule.MeasurablePartialEquivRestriction
+import Boltzmann.Molecule.MeasurablePartialEquivSourceTransfer
 import Boltzmann.Molecule.NonrootLabelPermutations
 import Boltzmann.Molecule.OCreationDeletedClusterGraph
 import Boltzmann.Molecule.OCreationDeletedClusters
@@ -2105,6 +2112,7 @@ import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 import Boltzmann.Molecule.Proposition325RetainedDensityTensorBridge
 import Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerationBoundary
 import Boltzmann.Molecule.RawComposedFiberEquivalence
+import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
 import Boltzmann.Molecule.Recollision
 import Boltzmann.Molecule.RecollisionMultigraph
 import Boltzmann.Molecule.Remark513Normalization

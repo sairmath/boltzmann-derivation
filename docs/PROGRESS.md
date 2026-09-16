@@ -37287,6 +37287,216 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 457: invariant truncation gates and conditional actual T raw integral preservation (2026-09-16)
+
+Based on verified C456 `026b907145f25b3d7ccb67da4905adbd1e758315`.
+Two separate dependencies are closed. The literal Definition-4.3 cluster
+gate is invariant under genuine physically labeled prefix-view isomorphism.
+Separately, for actual T trajectories with the guarded Alexander finite-
+history input, AE-measurability of the ACTUAL raw query map now suffices
+to derive its raw-fiber absolute convergence, true signed/absolute-density
+integrability, both exact integral formulas and signed L1 contraction.
+That AE-measurability premise is still UNPROVED and remains explicit in
+every T consumer's name and statement. This is not full Proposition 4.5.
+
+Source map and exact implementation bridges:
+
+- C1308, `Boltzmann/HardSphere/Definition43ClusterGateIsomorphism.lean`:
+  construct the actual complete-component quotient equivalence and the
+  original atom/line subtype equivalences. Component ownership fixes the
+  SAME physical Fin N label. The component atom set is the literal image,
+  enabling the existing induced-bond recollision theorem to preserve
+  loops, parallel bonds and the integer recollision count. Transport both
+  separately defined size readings and both branches of (4.2), including
+  integer Gamma - 1. The zero-layer case retains isolated particles.
+  An oracle-accepted candidate consequently gives the same finite gate
+  as that SAME oracle's selected view. Acceptance is not inferred from
+  admissibility, and semantic soundness/measurability is not concluded.
+- C1309, `Boltzmann/Molecule/MeasurablePartialEquivRestriction.lean`:
+  for arbitrary source/target spaces and measures, derive measurability
+  and BOTH restricted measure laws of the actual extra-source restriction.
+  Its source is old source intersect gate; target is old target intersect
+  inverse-preimage gate. The forward law follows by restricting the
+  original law; the inverse uses the partial inverse only source-AE.
+- C1310, `Boltzmann/Molecule/MeasurableAgreeingPriorityPartition.lean`:
+  start with an explicit AEMeasurable selected map, genuine countable
+  agreeing branch coverage and the actual forward restricted-volume
+  laws. A measurable diagonal is required explicitly. Remove ONE
+  measurable hull of allowed-domain failure, disagreement with the
+  measurable representative and branch-coverage failure. On its complement,
+  disjointize measurable original-source/equal-output tests. The pieces
+  are literal restrictions of the original branches, cover EXACTLY this
+  full-measure good domain, retain the allowed domain, and agree with
+  the ACTUAL selected map. Both measure laws are derived. Targets need
+  not be disjoint; source coverage alone does not prove measurability.
+- C1311, `Boltzmann/HardSphere/ModifiedAEConditionalWordPartition.lean`:
+  actual finite modified certificates prove source/output coverage by
+  original physical collision words. Their genuine geometric volume
+  laws supply C1310's branch hypotheses. At each FIXED query and labeling,
+  explicit raw-map AEMeasurability therefore produces the exact measurable
+  partition. T's finite-history premise is discharged by the SAME
+  guarded Alexander field, while T-map AEMeasurability remains explicit.
+  No E-only contact gate, assumed branch classification or integral
+  identity is introduced.
+- C1312, `Boltzmann/Molecule/MeasurablePartialEquivSourceTransfer.lean`:
+  derive exact inverse integrability and integral identities for arbitrary
+  measures and genuine partial-equivalence domains. Literal original-input
+  source fibers have the proved singleton/empty inverse-indicator reader.
+  True integrability is proved separately from the nonintegrable Bochner
+  zero case. Absolute value commutes only with a SINGLE subsingleton
+  branch fiber; its genuine L1 identity requires source integrability.
+- C1313, `Boltzmann/Molecule/MeasurablePartialEquivBranchSeries.lean`:
+  disjoint measurable SOURCES with full initial measure and the actual
+  single-branch laws derive summable branch norm integrals. Tonelli then
+  gives output-AE absolute convergence, true signed-series integrability
+  and its integral. A separate application to the branch norms proves
+  integrability and the exact integral of their sum. Overlapping targets
+  are allowed; the norm of an aggregate signed sum is not substituted.
+- C1314, `Boltzmann/Molecule/RawFiberPartitionTransferIntegral.lean`:
+  keep the SAME good domain and branches throughout. Outside the null
+  actual image of its discarded complement, exact raw -> good -> sigma
+  equivalences preserve each original input. C1313 and the SINGLE-fiber
+  norm reader derive full RAW absolute summability before regrouping.
+  Both actual integrability conclusions and signed/absolute-density
+  integral identities follow by correctly oriented AE equality.
+- C1315, `Boltzmann/HardSphere/ModifiedAEConditionalRawTransferIntegral.lean`:
+  the actual finite-history selection plus raw-map AEMeasurability
+  CONSTRUCTS C1311's physical partition. C1305 DERIVES nullity of the
+  image of THIS discarded complement. C1314 then proves the literal
+  full raw transfer laws, with no partition or integral law assumed.
+  Its actual absolutely summable raw fibers give signed L1 contraction.
+  The T adapters retain the original certificate, exceptional set,
+  Definition-4.3 context and size reading. Only finite history is
+  discharged by Alexander; T-map AEMeasurability is not.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.6, 3.13, 3.15 and 4.3,
+Remark 3.16, equations (3.4), (4.2), (4.4), and the complete proof of
+Proposition 4.5 in Appendix A, printed pages 27--30, 35 and 186--188.
+The complete relevant definition/remark and Appendix passages were read.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Eight production modules: 1,197 lines / 62,428 bytes; 32 public
+declarations (29 theorems, three definitions), one private incidence
+helper, no project axioms. All final scratches passed trust-zero,
+warnings-as-errors, autoImplicit-false compilation with default resources.
+C1308 required retaining its actual iso section parameter and explicit
+propositional congruence instead of an instances-transparency-sensitive
+simp; reducing the unordered-pair subtype projection fixed its induction
+motive. ROOT REAP 27445 exit 1 contains successful EMPTY C1308 before
+C1309's no-op change-tactic warning. Removing only that no-op gives
+successful EMPTY C1309 and first-pass C1310 in ROOT REAP 41920 exit 1,
+before C1311's uninferred dimension. Its explicit (d := d) proof reader
+passed at ROOT REAP 99934 exit 0 together with first-pass C1312--C1314,
+all EMPTY. C1315 passed FIRST at ROOT REAP 25641 exit 0, EMPTY.
+FULL independent semantic/API QA and exact repair-delta reviews passed.
+Promotion changes ONLY imports, with byte deltas 0, 0, +7, +7, 0,
++7, +7 and +16; all statements and actual carriers remain unchanged.
+
+Production freeze hashes (SHA256):
+
+- C1308: `ea0fe8aad50caef676439fbd7b211f36773273d8dd0893dc312fee25d74b8c21`.
+- C1309: `b1481b5cd0db9b061fa78c1d6f6ae18dbaad9fcb2a7992f960b19da5180b480d`.
+- C1310: `d594111c971be33e61388de8d2b77c8e89b6bf00de2d98956e856e7ac9577d58`.
+- C1311: `1f479b0c81ba8c5f17271b3f7bf911911e71d3b0569e682de9f9af9eb9a8b9b0`.
+- C1312: `30f2564481e90ce90b39ffd3ae7dd51eb7d6bba731ab2f8d8eb1b232b2e7be61`.
+- C1313: `354d26c9ecf24e87776a36008e86dfaa13ae194658d69c6407a80eaddfe31aec`.
+- C1314: `9fd5997ddf3764078496bf13dfbcad65c7392d589d6373b387ed1dde91ba4a1d`.
+- C1315: `2d289a508d1f7b6dbb0d7e7a3d4ba0c5f0b8fa8b1cd1c75fa04fb927230e86ad`.
+
+The analytic reduction must not be reported as solved T dynamics.
+The ordinary D4.3 oracle/context still supplies neither semantic
+soundness nor measurability of its selected history-local reduction.
+Genuine labeled-isomorphism invariance removes a representation issue,
+not actual-history reconstruction or measurability. The next concrete
+route audits the connection between actual collision events/physical
+labels and existing line-collision component and recollision graphs,
+retaining the strict-past/closed-terminal distinction. Full C-reduction
+uniqueness has separate initial-link and closed-layer-boundary obstacles;
+do not hide them behind a weaker unannounced equivalence.
+
+No numbered main result is closed. E's C454--C455 raw integral/semigroup
+results remain independently proved under the guarded Alexander input.
+Alexander/BFK are explicit inputs, never axioms; ordinary BFK does not
+supply the modified subcollection bound. Keep external E/O separation
+work independent. Actual-molecule construction, prescribed support
+measurability, legacy RAW/operator migration, the distinct PAPER
+multiplier, physical (5.14)/(5.59), truncation isolation, prefix-rule
+restriction, Footnote-6 history, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), Proposition
+5.16, first-layer, C-only/new-boundary, fixed-end/sign and original
+Bol-seminorm/Step-3 d <= 4 remain distinct. Legacy total realization
+is still impossible at d=2,N=2,epsilon=1; no bad-state certificate is used.
+Protected work-split +41 and external worktrees are untouched.
+No worker merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.RawIncidenceIso.moleculeComponentAtoms_image`
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixViewIso.componentEquiv`
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixViewIso.componentOfLine_map`
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixViewIso.componentOfParticle_map`
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixViewIso.componentAtomEquiv`
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixViewIso.componentLineEquiv`
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixViewIso.componentAtomNumber_map`
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixViewIso.componentParticleLineNumber_map`
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixViewIso.componentRecollisionNumber_map`
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixViewIso.clusterSize_map`
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixViewIso.orderedClusterGate_iff`
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_iff_of_prefixViewEquivalent`
+- `Boltzmann.HardSphere.definition43ClusterGate_iff_of_prefixViewEquivalent`
+- `Boltzmann.HardSphere.SemanticallyUnresolvedUniqueCMoleculePrefixReductionOracle.clusterGate_iff_selected`
+- `Boltzmann.HardSphere.definition43GoverningProperty_eq_true_iff_of_reduces`
+- `Boltzmann.Molecule.measurableData_restr`
+- `Boltzmann.Molecule.measurePreserving_restr_both`
+- `Boltzmann.Molecule.exists_measurable_agreeing_priorityBranchPartition_of_aemeasurable`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.exists_measurable_wordPartition_of_aemeasurable_of_finiteCollisions`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.exists_truncatedAE_measurable_wordPartition_of_aemeasurable`
+- `Boltzmann.Molecule.integrableOn_partialEquiv_symm_iff_of_measurePreserving`
+- `Boltzmann.Molecule.integral_partialEquiv_symm_of_measurePreserving`
+- `Boltzmann.Molecule.integrable_tsum_partialEquivSourceFiber_iff_of_measurePreserving`
+- `Boltzmann.Molecule.integral_tsum_partialEquivSourceFiber_of_measurePreserving`
+- `Boltzmann.Molecule.abs_tsum_partialEquivSourceFiber`
+- `Boltzmann.Molecule.integrable_and_integral_abs_tsum_partialEquivSourceFiber_of_measurePreserving`
+- `Boltzmann.Molecule.branchSeries_integrable_and_integral_of_disjoint_full_sources`
+- `Boltzmann.Molecule.rawFiber_transfer_integrable_and_integral_of_full_branchPartition`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.rawFiber_transfer_integrable_and_integral_of_aemeasurable_of_finiteCollisions`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.integral_abs_rawFiber_transfer_le_of_aemeasurable_of_finiteCollisions`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.truncatedAE_rawFiber_transfer_integrable_and_integral_of_aemeasurable`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.integral_abs_truncatedAE_rawFiber_transfer_le_of_aemeasurable`
+
+C457 preflight verification receipt (before final staged rerun):
+
+- Base HEAD: `026b907145f25b3d7ccb67da4905adbd1e758315`.
+- Initial staged tree: `0482230fafdd9cd32fbb8d15aafde7700cc17f4b`;
+  exactly fifteen staged paths with all eight production hashes above.
+- ROOT REAP 78844 returned exit 0: all eight production strict logs and
+  the umbrella strict log are empty under trust zero, warnings as errors
+  and autoImplicit false, with default resource settings.
+- ROOT REAP 19719 returned exit 0: all ten project gates passed, ending
+  `All local verification checks passed.` Preflight log:
+  `/tmp/boltzmann-c457.TCBIMQ/preflight.log`, 654 lines / 58,025 bytes,
+  SHA256 `bc763bbb02ad758a83b8652cd292a1bb2ec5424d053991ef025827d30fa8ae1f`.
+- Build: 10,820 jobs; umbrella: 2,164 modules; trust audit: 2,165 Lean
+  files; import DAG: 4,489 edges; axiom audit: 14,596 declarations,
+  only Classical.choice, Quot.sound and propext; blueprint: 16,749
+  declarations; English: 19 files; links: 381 files / 11 local links.
+  The explicit examples target remains absent and skipped.
+- Independent immutable FULL initial QA passed: all source bodies and
+  exact imports-only promotions, 32 public names once in both registries,
+  generated imports, four identical complete 177-line / 12,241-byte bodies
+  (SHA256 `6548fd07ccd00ee75bb3e3977edb2f542a1a0252b36f80e48d91a73eb043056e`)
+  and the full headed CC frontier. The review checked exact component
+  and physical-label transport, same-domain raw/sigma reindexing, genuine
+  convergence before integration, conditional T-map AE-measurability,
+  and the still-distinct initial-link/closed-endpoint reconstruction debts.
+- The sole unstaged protected +41 work-split edit is unchanged, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  All three external worker HEAD/branch/status guards match baseline.
+- This is preflight evidence only. Before commit, rerun all gates on the
+  final staged tree, ROOT REAP its actual exit, obtain fresh independent
+  acknowledgment and recheck all commit guards. No external push.
+
 ## CYCLE 456: arbitrary modified finite histories, actual T null images and every-output fiber countability (2026-09-16)
 
 Based on verified C455 `688403b9f2e7866681b83687f3bd59199113b920`.
