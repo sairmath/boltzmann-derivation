@@ -1471,7 +1471,17 @@ hashes and strict records are unchanged and checked. The updated manifest
 contains 388 modules and both registries contain 2,109 explicit Toy names.
 Strict manifest SHA256:
 `34cd54fc79f6db7acdb73287d9575b55dd8812ce8bf8eddbaa65b0ba68a51021`.
-The full verification result is recorded after the integration commit.
+All ten stages of `bash scripts/verify.sh` passed at
+`c5c790d7461c8a34fb2dbe126547162af844c30e` in 107.2750 seconds.
+Full-verification log SHA256:
+`37369875201d0bea4dc48edd376a44bf2dc87b74450c4f7ec125ff0729b691b0`.
+Evidence is retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/checkpoint-051`.
+An independent whole-input target expression also passed strict `#check`
+elaboration outside production. It uses the entire specified Q support and
+omits coverage; this checks only the type. Its abstract density and scale
+inputs still need their complete paper-source correspondence, and no proof
+of that target is claimed.
 Proposition 11.24 remains incomplete under the original paper hypotheses.
 
 Checkpoint 050 makes the original Proposition 11.24 conclusion explicit.
@@ -1895,6 +1905,8 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 | Commit | Change |
 | --- | --- |
+| `cb3f388` | Prove the original Definition 3.19 characterization of counted crossing lines |
+| `c5c790d` | Register the pointwise source-predicate theorem; full verification passes |
 | `6c475e6` | Prove equivalence with the literal bond-subset conclusion of Proposition 11.24 |
 | `33a35d6` | Register the theorem and distinguish the original target from auxiliary sufficient conditions; full verification passes |
 | `ed964a4` | Construct a good open reader neighborhood and a measurable branch of the original literal Q |
