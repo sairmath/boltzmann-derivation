@@ -1,5 +1,37 @@
 # Progress log
 
+## 2026-09-16: actual incoming maximal flights on all prescribed-prefix lines
+
+Starting from pushed checkpoint `84b39fc`, complete chronological line walks
+now yield actual particle-local collision-free gaps, including the initial
+and final intervals and vacant particles. The existing physical derivative
+law integrates these gaps. Position continuity and LEFT velocity continuity
+retain the real incoming endpoint; initial velocity continuity is derived
+when applicable. Actual subpiece gluing and global maximality construct the
+unique maximal containing flight, with top at the earlier event and bottom
+at the later event. A genuine participating collision separates its two
+sides. The initial singleton and observation-at-collision cases are retained.
+For the concrete oracle-free history rule, the genuine certificate itself
+now supplies a complete actual word and source parse at every observation;
+the combined theorem assumes no word, parse, schedule or piece oracle.
+Source well-formedness, Euclidean dimension and positive diameter remain
+explicit in the genuine inputs. This is not yet the edge/ov-segment to
+maximal-piece equivalence: literal edge association, exhaustive carriers,
+closure-only terminal germs, observation layers and equality with the printed
+governing rule remain OPEN. Exact hypotheses and source scope are recorded
+in the source/handoff record. Full supplied-TeX closure is not claimed.
+
+All eight new modules, the umbrella and the axiom audit pass unchanged-byte
+actual-path trust-zero, warnings-as-errors, autoImplicit-false compilation
+(ten checks); all eight individual real builds pass. The 26 new public
+declarations are registered exactly once in the 326-module,
+1,844-declaration task inventory. The unchanged full ten-check verification
+gate exits zero in 259.953 seconds: 10,371 build jobs, 1,716 trust-audited
+files, 11,069 axiom-audited declarations and 13,222 blueprint declarations.
+Only the three permitted standard axioms occur. The absent optional
+Examples target is explicitly skipped. Immutable evidence is linked in the
+source/handoff record, with exact source hashes in the declaration inventory.
+
 ## 2026-09-16: joint physical event order and exact particle participation
 
 Starting from pushed checkpoint `a87339c`, actual latest-event insertion

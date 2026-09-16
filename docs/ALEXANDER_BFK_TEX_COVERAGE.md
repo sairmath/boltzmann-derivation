@@ -34,6 +34,28 @@ on exceptional singular initial states are not a completion route.
 
 ## Active implementation sequence
 
+After pushed checkpoint `84b39fc`, exhaustive actual particle-line schedules
+give genuine consecutive, initial and final event gaps. The physical
+certificate's existing free-flight law, position continuity and incoming
+velocity continuity construct the unique GLOBAL maximal containing pieces,
+with the correct temporal sides. Initial singleton flights and observations
+at collisions are included; other-particle collisions and noncollisional
+overlaps are not excluded. Actual shared-time gluing proves maximal
+containment and uniqueness, and true collision discontinuity separates the
+two sides. For the concrete prescribed-history rule, word and complete
+parse existence are derived at every observation. Thus the combined
+all-particle walk/flight theorem has no assumed word, parse, schedule or
+piece correspondence. Literal edge/ov-segment association, injectivity and
+exhaustion, the closure-only terminal-germ distinction, observation-compatible
+layers and equality with the printed governing rule are the remaining
+bridge obligations. This is progress on the source preliminary count's
+realization step, not full supplied-TeX closure or a source-rule substitution.
+The eight-module, 26-declaration continuation passes all ten actual-path
+strict checks, all eight individual real builds and the unchanged full
+verification gate (259.953 seconds). Exact hypotheses, source hashes and
+immutable evidence are recorded in the source/handoff and declaration
+records; no open source-semantic obligation is marked closed by these checks.
+
 After pushed checkpoint `a87339c`, joint induction on actual physical
 collisions and fresh parsed atoms gives one genuine event equivalence
 preserving both unordered particle pairs and strict parent-time order.
