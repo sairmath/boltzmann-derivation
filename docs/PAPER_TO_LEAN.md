@@ -19627,6 +19627,169 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 481: actual fixed-profile cells, incoming boundaries and exact collision partition (2026-09-16)
+
+Based on verified C480 `0246b7ae289afc0c10a7e907d984c82b8b03b0f7`.
+This checkpoint derives the actual fixed-profile local motion rules,
+the precise earlier separation of a colliding pair, the attained lower
+endpoint of every realized profile cell, and the exact partition of
+ORIGINAL closed-horizon collisions. No subcollection BFK bound is proved.
+
+Source mapping: Definitions 3.7 and 4.1, Remark 4.2, the original
+equations (1.2)--(1.3), and the COMPLETE Proposition 4.5 proof in
+Appendix A, especially item (6), printed pages 3--4, 27, 35 and
+186--188. Complete relevant source and actual upstream APIs were
+reread. Locked PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1451 defines each time cell as the LITERAL fiber of the actual
+separated unordered-pair profile, without deleting any endpoint.
+Separation persistence proves order connectedness by a monotone
+sandwich. ALL selected pairs satisfy distance >= epsilon and EVERY
+unselected pair satisfies distance < epsilon at each cell member.
+Every original nonstrict precollision necessarily belongs to the
+selected profile by radius contact. The original E collision iff and
+pointwise free-flight equation thus use exactly those selected pairs.
+The collision predicate retains its incoming phase, actual velocity
+jumps and full scattering right limit.
+
+Every actual incoming event has a UNIQUE realized nonempty profile
+owner, including time zero and cuts of other pairs. This does not
+assume the cut is collision-free, construct a separate global billiard
+trajectory, or claim a fixed profile outside its actual time fiber.
+
+C1452 uses the ACTUAL finite strict-past enumeration to obtain a
+nonempty collision-free interval immediately before a positive
+collision. Actual position continuity and ORIGINAL left velocity
+continuity identify its endpoint with the incoming affine phase.
+The genuinely discontinuous collision has a strictly negative incoming
+coefficient. A negative backward duration gives a positive radial
+increment, and unit-normal Cauchy--Schwarz proves distance > epsilon
+at a genuine earlier time.
+
+The SAME colliding unordered pair's attained first separation is
+therefore STRICTLY before its positive collision. No persistence
+premise is needed for this local conclusion; original finite regular
+horizon, time-bound and positivity premises remain explicit.
+At a zero-time collision its own first separation is zero, without an
+asserted negative earlier time. This DOES NOT forbid another, possibly
+disjoint pair from first separating at the tested collision time.
+
+C1453 filters the ORIGINAL closed-horizon collisionTimeFinset by
+literal profile equality. Distinct profile fibers are disjoint, and
+their union over the SAME realized nonempty profile carrier is EXACTLY
+the original event finset. The original collisionCount equals the sum
+of these actual fiber cardinalities. These equalities do NOT require
+separation persistence, a supplied assignment or an assumed partition.
+Events at zero, the query endpoint and transition cuts are all retained.
+
+A final explicitly CONDITIONAL estimate uses persistence only for
+the already proved number of profiles. Given B >= 0 and a bound by
+the SAME real B on EACH ACTUAL profile fiber, the actual closed-horizon
+collision count is at most choose(N,2)*B. The per-profile bounds remain
+displayed hypotheses; they are not obtained from ordinary BFK or from
+finiteness. Real-valued B preserves the printed normalization without
+rounding, an extra cell, or the unrelated molecule-bound multiplier.
+
+C1454 defines the canonical first profile time as the finite maximum
+of its selected pairs' literal first-separation times. Every physical
+interpretation requires a genuine member of the SAME profile cell.
+That member supplies actual eventual separation for every selected
+pair, so an empty-set infimum is never used as a physical cut.
+The maximum is below every member without persistence. Persistence
+then proves that the maximum itself belongs to the SAME cell:
+selected pairs have already separated; no unselected pair can have
+separated there and become overlapping again by the member time.
+
+Thus each realized cell has an ATTAINED least time. A realized empty
+profile begins at zero. Every positive least time is attained by a
+selected pair and belongs to the actual positive transition carrier.
+No unrealized-cell endpoint, upper-endpoint closure, interval extension
+or subcollection billiard estimate is assumed.
+
+Frozen inventory: FOUR modules, 609 lines / 32121 bytes; 20 public
+declarations, exactly 3 DEF and 17 THM, with TWO private THM.
+The first three promotions are byte-identical to final scratch.
+C1454 ONLY retargets its C1451 import (+9 bytes).
+
+- C1451: `Boltzmann/HardSphere/FixedSeparatedPairProfileCells.lean`; 166 lines / 8519 bytes;
+  SHA-256 `aae3fab311e163fc52860f0597d5c7c63ba2a674fb3290b291bb87a7a13b1f9a`; 6 public.
+- C1452: `Boltzmann/HardSphere/CollisionPairBeforeTransition.lean`; 176 lines / 9843 bytes;
+  SHA-256 `83cd717e7baf29ccf480b19cb168617e5b079b701a389d43dce728eef37505fe`; 3 public.
+- C1453: `Boltzmann/HardSphere/ActualCollisionProfilePartition.lean`; 153 lines / 7920 bytes;
+  SHA-256 `02c4e830c9b90208aa08014274ac8f1d907c84a70a76d3d8e59c72dda3f7e548`; 6 public.
+- C1454: `Boltzmann/HardSphere/SeparatedProfileFirstTime.lean`; 114 lines / 5839 bytes;
+  SHA-256 `38b77f0848c4b8b3f86f6c55aace060702eb5c5edc2b5ca45cdbbf16006fdcbe`; 5 public.
+
+Exact public names, registered once in source order in both registries:
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfileTimeCell`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfileTimeCell_ordConnected`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedPairProfileTimeCell_geometry`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.pairCollision_iff_selectedProfile_precollisional`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.freeFlightAt_of_profile_no_precollisionalPartner`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.collisionAtPair_unique_profile`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_strictlySeparated_before_collisionAtPair`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.pairFirstSeparationTime_lt_of_collisionAtPair`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.pairFirstSeparationTime_eq_zero_of_collisionAtPair_zero`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.collisionTimeProfileFiber`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.mem_collisionTimeProfileFiber`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.collisionTimeProfileFiber_disjoint`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.biUnion_collisionTimeProfileFiber`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.collisionCount_eq_sum_profileFiber_card`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.collisionCount_le_of_actual_profile_fiber_bounds`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedProfileFirstTime`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedProfileFirstTime_le_of_mem`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedProfileFirstTime_mem`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedProfileFirstTime_isLeast`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separatedProfileFirstTime_mem_positiveTransitions`
+
+Strict verification and ownership:
+
+There were NO proof repairs. Initial C1451 ROOT94606, C1452 ROOT33510
+and C1454 ROOT92213 were each ACTUALLY reaped exit 0, logs empty.
+After C480 committed, C1451 and C1453 changed only their OLD scratch
+C1449 import to the verified production module (+9 bytes each).
+This avoids importing duplicate scratch/production declarations.
+Reversing that import exactly restores their independently reviewed
+SHA-256 `a40e4535fe54a399975689e0891af19b9ce4bd43ed23f0341015d0db8885c5b5`
+and `5162e2ceb64227ac7c9504acc05621e1d096288eb2b42f611ff007facc5074b7`.
+Ordered final ROOT59265 compiled C1451, C1453 and C1454 and was
+ACTUALLY reaped exit 0, all three logs empty.
+The COMPLETE preceding production umbrella plus ALL FOUR final
+scratch modules passed ROOT2935, ACTUALLY reaped exit 0, log empty.
+Independent complete mathematical, source/API and import-delta reviews
+passed with no new scientific premise or endpoint loss.
+
+Production ROOT44127 was ACTUALLY reaped exit 0, completing 11351
+jobs. All four new production oleans were absent before the unchanged-
+project external strict Lake build. Each actual command for the FOUR
+new modules and umbrella used trust=0, warningAsError=true and
+autoImplicit=false, and all five were freshly built.
+The strict log has 14789 lines / 5523380 bytes, SHA-256
+`ac57f0c9d90bc8f2d480cd8af95950e37d4685a9d655a3d246ff7534a5479c0e`.
+The read-only audit checks freezes, exact import-only promotions and
+all 20 dual registrations. Final repository gates are required before
+checkpointing; the commit message records their actual receipt without
+changing the verified document bytes afterward.
+
+Next: actual right-endpoint cell geometry and the fixed-subcollection
+billiard bridge with incoming boundary reflections. The existing
+ordinary BFK field cannot bound a selected-constraint system whose
+unselected pairs may overlap. The field ALREADY assuming the final
+E bound must not be used circularly. No G0 bound or complete numbered
+main result is newly claimed.
+Arbitrary selected-oracle identification, the CURRENT zero-layer
+first-band obstruction, raw T AE-measurability, measurable event
+coding, physical indicators, full head/tail recursion and Proposition
+7.5's integral equality remain. Theorem 1 is not closed.
+C470 lattice/Step 3 beyond dimensions 2,3,4, physical (5.14)/(5.59),
+truncation isolation, full history permutation/covariance, full (5.61),
+quantitative (5.46), Proposition 5.16, fixed-end/sign and Section-11
+P11.24 coefficient one remain. Alexander/BFK are explicit inputs,
+never axioms. No extra worker merge, branch deletion or push.
+Protected work-split changes and external worktrees remain untouched.
+
 ## CYCLE 480: actual pair transitions, exact profile count and chronological word prefixes (2026-09-16)
 
 Based on verified C479 `bd136f094e2883e8ac6eb798fabc5dfafaf780c9`.
