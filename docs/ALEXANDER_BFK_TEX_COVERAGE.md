@@ -34,6 +34,28 @@ on exceptional singular initial states are not a completion route.
 
 ## Active implementation sequence
 
+The incoming-graph continuation after `bcafbd6` replaces event-position
+graphs by the actual strict collision-time carrier using a genuine graph
+isomorphism. Literal cluster particle and event equivalences precede all
+count and Euler-excess consequences. On every actual truncated certificate,
+finiteness and a physical word are proved, so the actual incoming graph
+obeys both cluster bounds and the exact governing/collision iff without
+new oracle fields. The reduction's actual C-atoms with event time less
+than the observation are now genuinely equivalent to the strict time
+carrier, with both event-time laws proved. Using all C-atoms instead
+requires explicit terminal collision freedom. This is a real-carrier
+strengthening of the preliminary lemma and (5), not yet their layered
+C-molecule graph/rank identification. A choice-independent line-particle
+map is constructed, and actual global maximal-piece existence at zero
+proves its surjectivity without an extra certificate field. Injectivity,
+endpoint commutation, exact per-component bond-rank equality and
+prescribed-history constraints remain.
+The six-module carrier continuation passes all eight actual-path strict
+checks and the unchanged full ten-check verification gate (282.166 seconds).
+Its 40 public declarations, exact hypotheses, source hashes and immutable
+verification evidence are retained in the source/handoff and inventory
+records. This is not full supplied-TeX closure.
+
 1. Decode an actual reverse chronological collision word using genuine
    event-free gaps and the physical endpoint clock. Derive the word from
    the exact finite collision carrier; do not assume a decoder certificate.

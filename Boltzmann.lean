@@ -319,6 +319,7 @@ import Boltzmann.HardSphere.AlexanderBackwardCollision
 import Boltzmann.HardSphere.AlexanderBackwardWord
 import Boltzmann.HardSphere.AlexanderBackwardWordExistence
 import Boltzmann.HardSphere.AlexanderBlockDeterminant
+import Boltzmann.HardSphere.AlexanderClusterGraphTransport
 import Boltzmann.HardSphere.AlexanderCollisionQuotientClosedMap
 import Boltzmann.HardSphere.AlexanderCollisionQuotientTopology
 import Boltzmann.HardSphere.AlexanderCollisionTimeDifferential
@@ -371,6 +372,9 @@ import Boltzmann.HardSphere.AlexanderFreeQuotientTopology
 import Boltzmann.HardSphere.AlexanderGlobalConstruction
 import Boltzmann.HardSphere.AlexanderGrazingBadSet
 import Boltzmann.HardSphere.AlexanderHistoryCollisionWord
+import Boltzmann.HardSphere.AlexanderIncomingCollisionBounds
+import Boltzmann.HardSphere.AlexanderIncomingCollisionGraph
+import Boltzmann.HardSphere.AlexanderIncomingReductionEvents
 import Boltzmann.HardSphere.AlexanderInitialSeed
 import Boltzmann.HardSphere.AlexanderIntegerPastCore
 import Boltzmann.HardSphere.AlexanderInvariantQuotientFlow
@@ -518,6 +522,8 @@ import Boltzmann.HardSphere.AlexanderRealTimeLocalRealization
 import Boltzmann.HardSphere.AlexanderRealTimeNonsimultaneity
 import Boltzmann.HardSphere.AlexanderRealTimeOriginalUniqueness
 import Boltzmann.HardSphere.AlexanderRealTimeQuotientContinuity
+import Boltzmann.HardSphere.AlexanderReductionLineParticles
+import Boltzmann.HardSphere.AlexanderReductionLineSurjectivity
 import Boltzmann.HardSphere.AlexanderRegularAppend
 import Boltzmann.HardSphere.AlexanderRegularFibers
 import Boltzmann.HardSphere.AlexanderRegularRealization

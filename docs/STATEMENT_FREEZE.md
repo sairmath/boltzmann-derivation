@@ -10,6 +10,26 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The actual incoming-graph continuation after `bcafbd6` fixes vertices to
+physical labels and edges to genuine collision times STRICTLY before the
+observation. Event zero is retained when the observation is positive.
+Actual oriented witnesses determine the same unordered endpoints by
+physical pair uniqueness. A proved event equivalence, not equal counts,
+constructs the graph isomorphism. Literal particle/event cluster
+equivalences justify the transported Euler excess and both gate branches.
+For a truncated certificate, incoming finiteness is derived and only
+`1 <= Lambda` is an additional hypothesis; dimension, positive diameter
+and the physical laws remain in the existing certificate. No regular
+initial state or nonoverlap is added. The CLOSED reduction's C-atoms are
+restricted by their actual event times to obtain a proved strict-carrier
+equivalence; an unfiltered equivalence keeps an explicit collision-free
+terminal premise. The line-particle and source bond-rank comparisons
+are not inferred from counts. Actual ownership descends through the kernel
+of `lineOfEdge`, and a constructed global maximal piece at zero for every
+particle proves surjectivity. Injectivity and the source bond-rank
+comparison remain proof obligations. The printed atom-count gate is not
+relabeled as the particle-count rule.
+
 The history-dependent analytic continuation after `a91eb39` fixes the SAME
 `alexanderTruncatedHistoryRegularRealization` throughout local recognition,
 the global measurable partition, finite fibers, null images and the signed
