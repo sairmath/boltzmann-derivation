@@ -13031,9 +13031,17 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.main_root_top_cycle_component
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.main_root_top_cycle
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.root_prefix_alternative
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_original_atom_count
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_freeAtomEquiv
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_freeAtomEquiv_val
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePortEquiv
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePortEquiv_val
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_linePath
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_connected
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_piecePortForm
 #print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_exists
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_port_form
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_port_incidence
 #print axioms Boltzmann.Molecule.LayerData.toyConnectionAtoms
 #print axioms Boltzmann.Molecule.LayerData.mem_toyConnectionAtoms
 #print axioms Boltzmann.Molecule.LayerData.toyConnectionAtoms_successor_eq_middle

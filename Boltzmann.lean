@@ -1380,9 +1380,14 @@ import Boltzmann.Molecule.Cutting.ToyLayerChainSourceClauses
 import Boltzmann.Molecule.Cutting.ToyLayerChainSourceScales
 import Boltzmann.Molecule.Cutting.ToyLayerChainTimes
 import Boltzmann.Molecule.Cutting.ToyLayerChainTopCycle
+import Boltzmann.Molecule.Cutting.ToyLayerComponentAtomAccounting
+import Boltzmann.Molecule.Cutting.ToyLayerComponentCarriers
 import Boltzmann.Molecule.Cutting.ToyLayerComponentClosure
 import Boltzmann.Molecule.Cutting.ToyLayerComponentConnected
+import Boltzmann.Molecule.Cutting.ToyLayerComponentCurrentForms
 import Boltzmann.Molecule.Cutting.ToyLayerComponentDown
+import Boltzmann.Molecule.Cutting.ToyLayerComponentForms
+import Boltzmann.Molecule.Cutting.ToyLayerComponentPortIncidence
 import Boltzmann.Molecule.Cutting.ToyLayerConnections
 import Boltzmann.Molecule.Cutting.ToyLayerCountedComponents
 import Boltzmann.Molecule.Cutting.ToyLayerCrossingLoss
