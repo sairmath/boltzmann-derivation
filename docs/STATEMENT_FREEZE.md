@@ -23386,6 +23386,220 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 446: actual E open-gap words, right limits and event determinism (2026-09-16)
+
+Based on verified C445 `0dc84bcfe4205562e7504944353cc24c01794ccf`.
+An EXISTING actual E-reduction now supplies an atom-count bounded word
+whose every pre-contact OPEN gap and terminal OPEN gap excludes genuine
+strict incoming contact. This stronger gate is jointly measurable, and
+restricting the SAME ordinary word preserves its exact restricted volume.
+Actual post-event frontiers are genuine right limits, not incoming event
+values. Pair/normal rigidity and orientation invariance give one-event
+update determinism. These are not yet a disjoint selected-flow partition.
+
+Production source map and exact scope:
+
+- C1230, `Boltzmann/HardSphere/ExtendedReductionFrontierRightGerm.lean`:
+  arbitrary-N actual C top phases give the genuine outgoing pair limit.
+  For normalized E-reductions, weak chronology and actual time injectivity
+  derive the strict incoming cut. The successor's two active coordinates
+  use that pair limit; all bystanders use global position continuity and
+  exactly-two velocity discontinuities. The full original-line tuple
+  converges to the literal successor frontier in its OWN physical labels.
+  Terminal-window events are valid without a later in-window query.
+- C1231, `Boltzmann/HardSphere/ExtendedReductionContactNormalRigidity.lean`:
+  actual bottom-incidence readers identify the original canonical normal
+  with a genuine physical incoming normal, including arbitrary physical N.
+  C445 pair rigidity and the SAME reduction's positive diameter force any
+  supplied normal to be canonical in the original order, or its NEGATIVE
+  in the swapped order. The normalized wrapper derives actual labels;
+  no normal, label, clock or phase alignment is supplied.
+- C1232, `Boltzmann/Molecule/ActualCollisionOpenGapGate.lean`:
+  on every distinct ORIGINAL line pair, test the genuine contact selector
+  only on its literal strict-contact existence domain. Its time must not
+  lie strictly between the two real endpoints. Exact equivalence with
+  exclusion at ALL real times is proved using selector equality/specification.
+  Joint endpoint/full-tuple measurability follows from finitely many
+  original pairs, not an uncountable intersection. Fixed sections follow.
+  No positive-diameter premise is needed; off-domain zero is ignored.
+- C1233, `Boltzmann/HardSphere/ExtendedReductionOpenGapGate.lean`:
+  original clocked-window bounds and non-strict preceding/following
+  neighbor bounds imply the new gap condition for an ACTUAL E-frontier.
+  A putative selected contact time gives a genuine NNReal query by
+  subtracting the SAME origin. Its window, strict neighbors and exact
+  clock identity are derived before applying C445. Empty/reversed gaps,
+  absent neighbors and zero/full/empty prefixes retain their exact meaning.
+- C1234, `Boltzmann/Molecule/ActualCollisionOrientationInvariance.lean`:
+  swapping original phases preserves the actual strict-contact domain.
+  ON that domain the genuine selected time is unchanged, actual pair
+  output slots swap, and the literal full-line double update is identical
+  in either order. Every complement coordinate is kept. This is neither
+  time reversal nor a claim about arbitrary off-domain selector values.
+- C1235, `Boltzmann/Molecule/ActualCollisionWordOpenGapGate.lean`:
+  a NEW recursive gate retains the old genuine source, weak lower/strict
+  upper time bounds and literal update, while adding each preceding gap.
+  The empty word checks the terminal gap instead of True. It implies the
+  UNCHANGED older chronological gate. Joint measurability includes both
+  genuinely state-dependent gap endpoints and every phase coordinate.
+  Restricting the SAME partial equivalence gives source exactly the gate,
+  target the old target intersected with its SAME inverse preimage, both
+  measurable maps/domains and the exact restricted-volume law. Only the
+  source-side inverse identity is used, not global total-map injectivity.
+- C1236, `Boltzmann/HardSphere/ExtendedReductionOpenGapCollisionWord.lean`:
+  actual E supplies C-only atoms. Suffix induction fixes each genuine
+  selector to its actual event and applies C1233 to both every cons gap
+  and the terminal nil gap. Public chronology, strict-past cutoff and
+  neighboring bounds are constructed, not hypotheses. Every closed-window
+  query obtains a word of length at most the ORIGINAL atom count, admitted
+  by the new gate, with the exact initial/query physical chart identity.
+  Only certificate, SAME actual reduction, query and window are inputs.
+  At-query events remain incoming and excluded from the visited word.
+- C1237, `Boltzmann/HardSphere/ExtendedReductionEventUpdateRigidity.lean`:
+  at the actual incoming frontier of an E-event, ANY distinct-line branch
+  on its genuine contact domain whose selected time is that SAME event
+  gives the literal successor frontier. The time equality is an explicit
+  comparison of actual clocks; pair, normal and output agreement are NOT
+  premises. Physical frontier reading and E rigidity derive the pair up
+  to swap, and C1234 removes the swap in the actual all-line update.
+  This is local one-event determinism, not global trajectory uniqueness.
+
+Locked source and precise remaining boundary:
+
+arXiv:2408.07818v3 SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Equation (1.14), Definitions 3.7--3.8, 3.15, 4.1 and 7.3, Remark 4.2,
+and the complete Appendix A proof retain original events, labels,
+contact normal, clocks and incoming values. Appendix A pp. 186--188 was
+reread in full relevant context. Strict OPEN gaps do not exclude grazing
+or all simultaneous/endpoint contacts. Their measurable gate is necessary
+for existing actual E-reductions, not a proved governing converse,
+disjoint partition or full selected-flow cover. Local right limits and
+event determinism must not be inflated to those global conclusions.
+
+Eight modules contain 1,431 lines / 80,858 bytes and twenty-six public
+declarations: three definitions and twenty-three theorems. C1236 alone
+has one private suffix theorem. Promotion changes imports only, by
++16/+9/0/+7/0/+7/+16/+7 bytes. Both registries list every exact public
+name once and the generated umbrella imports all eight modules.
+
+Frozen production SHA256 values:
+
+- `Boltzmann/HardSphere/ExtendedReductionFrontierRightGerm.lean`: `0909eca3777708fcf0c42a7adfcee89d1f21f7c5744720342c9e80caa12791ee`
+- `Boltzmann/HardSphere/ExtendedReductionContactNormalRigidity.lean`: `78cc42a5b11215ff2b905045395792db6a6c94a7bc7c8a0df79f94ff380a2944`
+- `Boltzmann/Molecule/ActualCollisionOpenGapGate.lean`: `0ee8df6bde99a3fea958d30009f050a15b922aa4640fddb636cf7e053ca2b1d4`
+- `Boltzmann/HardSphere/ExtendedReductionOpenGapGate.lean`: `31e3e1d4c5db29a99b19850af6fc4aa25c690f4a3c81d32b663dd6cefc85d937`
+- `Boltzmann/Molecule/ActualCollisionOrientationInvariance.lean`: `a6844a3207b04e58eec1edc08b8f0c6347b98408e8679b3581886aea85048f6a`
+- `Boltzmann/Molecule/ActualCollisionWordOpenGapGate.lean`: `e7efe290f1303c1ad605cb26196bd6bc433340014b410aff4d9950dde3df609a`
+- `Boltzmann/HardSphere/ExtendedReductionOpenGapCollisionWord.lean`: `cd28f7dd180ff41d536615569889ae582a3bb720f88f1e43977e3d999415661a`
+- `Boltzmann/HardSphere/ExtendedReductionEventUpdateRigidity.lean`: `c71d142153854901d15d7d3da5eb9fa0ece66370b75832b6941b172487208405`
+
+Strict verification and exact elaboration repairs:
+
+All checks use trust zero, warnings as errors, autoImplicit false and
+default resources. C1231 sequence 71761 was root-reaped exit zero, EMPTY.
+Sequence 68083 was root-reaped exit one at C1230's Fin/local-time
+definitional comparison; C1234 did NOT run. Two explicit change lines
+repair it (+138 bytes), without changing its statement.
+Sequence 78910 was root-reaped exit one: repaired C1230 and C1234 succeeded
+with EMPTY logs; C1232 exceeded default elaboration resources and C1233
+did NOT run. Explicit selector arguments fixed its contact equivalence;
+sequences 19658 and 70076 were root-reaped exit one only at the fixed
+measurable section. Their later C1233 (and 70076 C1237) commands did NOT run.
+The final C1232 proof names the SAME typed target and pulled-back set,
+preserving all quantifiers and resources (+8 lines / 485 bytes overall).
+Sequence 47950 was root-reaped exit one: final C1232 succeeded EMPTY, then
+C1233 failed solely on an extra argument to NNReal zero_le. A prior
+pre-compilation explicit selector argument and removal of that extra
+argument total +1 line / 39 bytes against its saved original.
+Sequence 25514 was root-reaped exit zero with EMPTY final C1233/C1235 logs.
+Separate C1237 sequence 17869 and C1236 sequence 49871 were root-reaped
+exit zero with EMPTY logs. Every source and exact repair received
+independent FULL semantic/API QA against saved originals.
+Strict production/umbrella, staged preflight, receipt-inclusive gates
+and a fresh immutable ACK remain mandatory before checkpoint.
+
+Next frontier and protected independent work:
+
+Transport the new gated branches to the SAME physical charts. Then
+derive a genuine selected-flow characterization, with endpoint and
+grazing obligations explicit; necessary open-gap constraints alone do
+not close it. Actual support measurability, disjointness and global L1
+remain open. The finite integrable envelope still overcounts and does not
+prove measurability of a dominated operator or a sharp constant-one law.
+Legacy universal RAW summability and the distinct independent-cluster
+PAPER multiplier remain unchanged. No numbered main result is closed.
+The external E-separation worker and both cutting worktrees remain
+protected. BFK/Alexander remain source-exact explicit parameters only.
+Physical (5.14)/(5.59), truncation isolation, prefix-rule restriction,
+selected uniqueness, Footnote-6 history, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), operator/L1 and
+Proposition 5.16 remain open. Preserve first-layer, C-only/new-boundary,
+fixed-end/sign and original Bol-seminorm/Step-3 d <= 4 distinctions.
+The unrelated work-split edit remains unstaged. No push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.hasOutgoingPhasePairAt_absoluteClock_topPair`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.associatedReduction_scheduledPostFrontier_rightGerm`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.precollisionalAtNormal_incomingPieceParticles_canonicalNormal`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.associatedReduction_precollisional_pair_normal_eq_or_swap`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.associatedReduction_precollisional_labels_normal_eq_or_swap`
+- `Boltzmann.Molecule.definition73ActualCollisionOpenGapGate`
+- `Boltzmann.Molecule.definition73ActualCollisionOpenGapGate_iff_no_strictContact`
+- `Boltzmann.Molecule.measurableSet_definition73ActualCollisionOpenGapGate_joint`
+- `Boltzmann.Molecule.measurableSet_definition73ActualCollisionOpenGapGate`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.associatedReduction_actualCollisionOpenGapGate`
+- `Boltzmann.Molecule.definition73StrictIncomingContactDomain_swap_iff`
+- `Boltzmann.Molecule.definition73ActualCollisionContactTime_swap_of_mem`
+- `Boltzmann.Molecule.definition73ActualCollisionMap_swap_of_mem`
+- `Boltzmann.Molecule.definition73ActualTwoLineCollisionMap_swap_of_mem`
+- `Boltzmann.Molecule.definition73ActualCollisionWordOpenGapGate`
+- `Boltzmann.Molecule.definition73ActualCollisionWordOpenGapGate_implies_chronological`
+- `Boltzmann.Molecule.measurableSet_definition73ActualCollisionWordOpenGapGate_joint`
+- `Boltzmann.Molecule.measurableSet_definition73ActualCollisionWordOpenGapGate`
+- `Boltzmann.Molecule.definition73ActualCollisionWordOpenGapGate_subset_source`
+- `Boltzmann.Molecule.definition73ActualCollisionWordOpenGapBranch`
+- `Boltzmann.Molecule.definition73ActualCollisionWordOpenGapBranch_source`
+- `Boltzmann.Molecule.definition73ActualCollisionWordOpenGapBranch_target`
+- `Boltzmann.Molecule.definition73ActualCollisionWordOpenGapBranch_measurableData`
+- `Boltzmann.Molecule.measurePreserving_definition73ActualCollisionWordOpenGapBranch_restrict`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.associatedReduction_physicalQuery_boundedOpenGapCollisionWord`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.associatedReduction_actualCollisionMap_eq_scheduledPostFrontier`
+
+C446 immutable staged verification receipt:
+
+- Verified base: `0dc84bcfe4205562e7504944353cc24c01794ccf`.
+- Initial staged tree: `d35afb5bdc09cd28437cd221d48c64e92be9a1ed`.
+- Exact staged scope: fifteen files; eight production modules, umbrella,
+  two registries and four English ledgers. Protected work-split excluded.
+- Strict production sequence 79208 checked all eight modules and umbrella,
+  root-reaped exit zero with nine EMPTY logs and default resources.
+- Preflight session 98688 was root-reaped exit zero, ending
+  `All local verification checks passed.`
+- Log: 654 lines / 58,009 bytes, SHA256
+  `267c72e194317c14b9cd685c2df53990f59de82437a38e2e0b796629bd81cf16`.
+- Build: 10,743 jobs. Umbrella: 2,087 modules. Trust: 2,088 Lean files.
+  Import graph: 4,329 edges. Axiom audit: 14,335 declarations, using only
+  Classical.choice, Quot.sound and propext. Blueprint: 16,488 declarations.
+- English check: nineteen files. Documentation links: 381 files / eleven
+  local links. Missing optional Examples target explicitly SKIPPED.
+- Independent FULL semantic/API/repair QA and immutable staged QA passed;
+  exact census, registries, freeze hashes and import-only promotion checked.
+- Initial four sections: identical 180 lines / 12,437 bytes, SHA256
+  `21403702c196b40f7d9672907537f7810f70d0f331168548a2a3e4f109f74220`.
+- Historical sections recover except the authorized headed CC frontier.
+  Protected work-split remains sole unstaged +41/-0, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+- The E-separation worker branch `d60989c7` was inspected read-only.
+  Its status/source audit and obstruction module report a singular
+  counterexample to universal finite-collision-only separation, NOT to
+  an AE theorem. Root has not independently recompiled or merged that
+  external delivery. No result here uses that universal statement.
+  Uniform exclusion of collision/third-contact degeneracy remains open;
+  existing Alexander fields must not be silently strengthened to supply it.
+- Receipt-inclusive gates, immutable receipt QA and a fresh post-REAP ACK
+  remain mandatory before local checkpoint. No push.
+
 ## CYCLE 445: actual E-event completeness and open-gap contact exclusion (2026-09-16)
 
 Based on verified C444 `2c88d5e888fb12dbae6036456aea88e1c784e5ad`.
