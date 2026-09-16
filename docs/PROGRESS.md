@@ -37287,6 +37287,246 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 459: exact component recollision, original count carriers and canonical restriction bridges (2026-09-16)
+
+Based on verified C458 `60be790e87899982f74909f20b05a1a81f467c75`.
+The LOCAL recollision bridge is now proved, not inferred from C458's
+global rank identity. For EVERY complete component of a well-formed
+molecule, its original integer-valued recollision number equals the
+circuit rank of its corresponding all-atom line-graph component.
+For a C-molecule, the SAME original particle line's collision-only
+graph component has that rank. Canonical component restriction
+DISCHARGES restriction existence; no new realization premise remains
+in the source-facing conclusions.
+
+The original component atom and particle-line subtype carriers are
+also explicitly equivalent to the graph's actual component edge and
+vertex carriers, with literal original-ID readers. Both cardinalities
+are derived separately and are not identified with each other.
+This closes the representation/count/rho bridge needed to read
+Definition 4.3 through actual event graphs, not the full governing
+rule, reduction construction, oracle soundness or T-measurability.
+
+Source map and exact implementation bridges:
+
+- C1323, `Boltzmann/Combinatorics/MultigraphIsoComponentSubgraphs.lean`:
+  restrict the original graph vertex equivalence to the existing
+  equality-based ComponentVertex carrier and retain C1322's SAME
+  restricted edge equivalence. The component-subgraph endpoint square
+  is proved only at genuine edge endpoints; arbitrary off-component
+  values of the total retractions do not enter. An actual component
+  isomorphism therefore preserves its circuit rank. This is not
+  an aggregate-rank-to-component argument.
+- C1324, `Boltzmann/Molecule/ComponentRestrictionBondGraph.lean`:
+  for a supplied genuine complete-component restriction, decode
+  actual target bonds through the SAME original edge equivalence.
+  Both original endpoints lie in the selected atom set by actual
+  incidences; the inverse retained edge follows from component
+  incidence closure. The original parent/child sides commute by
+  actual ParentVia transport and bond-side uniqueness, not new
+  endpoint alignment. This gives a graph isomorphism onto the
+  original induced bond graph. Singleton selection identifies
+  its rank with the existing complete-component recollision number.
+- C1325, `Boltzmann/Molecule/ComponentRestrictionLineGraph.lean`:
+  prove all-atom line-graph connectedness iff equality of the
+  original complete molecule owners, including atomless lines.
+  The restriction's actual port/edge/atom/line equations derive
+  AtomOnLine transport and the unordered endpoint decoder square.
+  No alignment of chosen ordered bottom-port presentations is used.
+  For singleton selection, inverse line/atom decoding gives exact
+  ComponentVertex/ComponentEdge equivalences and the actual graph
+  isomorphism onto the original component subgraph. No C-only,
+  nonempty, desired-connectivity or endpoint hypothesis is added.
+- C1326, `Boltzmann/Molecule/CMoleculeCollisionLineGraph.lean`:
+  REUSE the existing global cAtomEquivAtom from AllODeletionNormalForm,
+  whose forward map is the original atom value. Fix every original
+  line to obtain an actual collision-only/all-atom graph isomorphism,
+  preserving literal atom edge identities. The separate global
+  bond/collision rank result follows from C458's proved global
+  count equivalence. Local recollision is addressed only below.
+- C1327, `Boltzmann/Molecule/ComponentRecollisionLineGraphRank.lean`:
+  for EACH actual singleton restriction, compose C1324's induced
+  bond graph identification, C1320's global rank equality applied
+  ONLY to this restricted target, and C1325's original component
+  line-graph identification. Then construct the existing canonical
+  restriction to remove the realization premise entirely. The
+  original particle-line owner is preserved. For C-molecules use
+  C1326's graph isomorphism restricted to THAT component by C1323.
+  This proves original integer component rho = collision-component
+  rank, including an isolated one-line/zero-atom component.
+- C1328, `Boltzmann/Molecule/CompleteComponentLineGraphCarriers.lean`:
+  prove exact singleton selected-atom finset equality, with no
+  well-formedness needed for that set identity. For a well-formed
+  source, the original component line subtype is the actual
+  graph-component vertex subtype by the proved owner iff.
+  For atoms, canonical naming followed by the SAME actual
+  restriction's inverse decoder gives the actual graph-component
+  edge subtype; both forward/inverse original-ID readers are proved.
+  Only THEN apply card_congr to obtain the two separate original
+  atom/particle-line counts, with no cardinality or existence premise.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1, 3.6, 3.11--3.13,
+Remark 3.14 and Definition 4.3, printed pages 25--29 and 35.
+The relevant full definition passages were read. Definition 3.6
+supplies counting conventions, NOT a separate connectivity definition;
+C1325's source note correctly points to the molecule structure of
+Definition 3.1 and the component usage in Definition 4.3.
+The actual closed-event/history interfaces retain C458's incoming-value
+and fixed-query conventions; no source quantifier is changed.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Six production modules: 1,051 lines / 52,159 bytes; 46 public
+declarations (35 theorems, 11 definitions), eight private helpers
+(seven theorems, one definition), no project axioms. Final scratches
+passed strict trust-zero, warnings-as-errors, autoImplicit-false
+compilation with default resources. FULL independent semantic/API
+QA, exact repair reversals and global declaration collision checks
+passed; a strict import of the ENTIRE existing umbrella together
+with all six final scratch modules also passed.
+
+C1323's endpoint composition proof needed only Function.comp_apply
+reduction; the final revision also removed one trailing blank line.
+It succeeded EMPTY in ROOT REAP 76504 exit 1, before C1324's inverse
+decoder coercion error. C1324's added decodedBond reduction passed
+EMPTY at ROOT REAP 59981 exit 0. C1325's two inverse projection
+proofs and field-notation repairs passed EMPTY at ROOT REAP 98339
+exit 0; its source-mapping wording was corrected as recorded above.
+Independent integration QA found C1326 had duplicated an EXISTING
+global definition despite passing narrow imports. The duplicate
+was REMOVED, the existing module imported, and the existing exact
+definition reused; one trailing blank line was also removed.
+No duplicate declaration is promoted or registered.
+C1327's final typed component-index equality avoids an instances-
+transparency-sensitive simp without changing its theorem.
+Final C1326 and C1327 passed EMPTY at ROOT REAP 1851 exit 0.
+C1328's removed two-line no-op change tactic passed at ROOT REAP
+34412 exit 0 together with the ENTIRE umbrella/six-scratch
+integration check, both EMPTY. Promotion changes ONLY imports:
+byte deltas 0, 0, 0, 0, +33 and +7.
+
+Production freeze hashes (SHA256):
+
+- C1323: `0fdbdd865f9e9101fb3bf2991fab800f7d4c2d886b14986143d8cc04aa1ee330`.
+- C1324: `caceb151c69c2e5b2d728c19fd5142d3a5115add38e0ff356d49d6b0a0c0cca4`.
+- C1325: `95ad6a5fe175d16a65617fb52b51fd5aae7b2ec0c5719979fe01bba5302be5ee`.
+- C1326: `8edf9488d73feb65d66020a815d2a2fe94162e1d5e1f58a56a4211c9aee779ed`.
+- C1327: `48b91820c68aa4eb4687bff00d1222498f5467098ecb62d5b3910755d4506717`.
+- C1328: `03581aaa5607655e2d922b4a96b329159751a0c2f8a6fe70fa6691084c397efa`.
+
+Next consume these exact readers in the ACTUAL prescribed closed
+physical event graph: original component atom count = its literal
+event-edge count, particle-line count = its physical vertex count,
+and rho = that component's integer circuit rank. Preserve both
+Definition-4.3 size readings and the original two threshold branches,
+including integer Gamma - 1. A graph formula must be proved
+equivalent to the existing gate, never silently replace it.
+Positive/positive actual-history gate comparison may use C458's
+two endpoint exclusions. Zero/positive comparison additionally needs
+an explicit empty-event component calculation, not a nonexistent
+zero/positive molecule-data isomorphism or inferred layer uniqueness.
+
+No numbered main result is closed. C457's T integral/absolute
+convergence/L1 statements still require unresolved actual raw-map
+AE-measurability. The ordinary D4.3 oracle still supplies neither
+semantic soundness nor measurability. C458 gives fixed-query AE
+endpoint exclusion, NOT all-times contact exclusion or governing
+invariance at arbitrary collision times. C456 countability is not
+finiteness/summability. C454--C455 E results remain independent.
+
+Alexander/BFK remain explicit source inputs, never axioms; ordinary
+BFK is not the modified subcollection bound. Preserve external E/O
+separation work. Actual-molecule construction, prescribed support
+measurability, legacy RAW/operator migration, the distinct PAPER
+multiplier, physical (5.14)/(5.59), truncation isolation, prefix-rule
+restriction, Footnote-6 history, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), Proposition
+5.16, first-layer, C-only/new-boundary, fixed-end/sign and original
+Bol-seminorm/Step-3 d <= 4 remain separate. Legacy total realization
+is impossible at d=2,N=2,epsilon=1; only guarded AE certificates
+are used. Protected work-split +41 and all external worktrees
+remain untouched. No worker merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.componentSubgraphVertexEquiv`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.componentSubgraphVertexEquiv_apply_val`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.componentSubgraphVertexEquiv_symm_apply_val`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.componentSubgraphIso`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.componentSubgraphIso_vertexEquiv`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.componentSubgraphIso_edgeEquiv`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.componentSubgraph_circuitRank_eq`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.bondEquivSelectedSource`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.bondEquivSelectedSource_val`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.parentAtom_selectedSource`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.childAtom_selectedSource`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.atomBondMultigraphIsoSelectedSource`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.atomBondMultigraphIsoSelectedSource_vertexEquiv`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.atomBondMultigraphIsoSelectedSource_edgeEquiv`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.atomBondMultigraph_circuitRank_eq_selectedSourceRecollisionNumber`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.atomBondMultigraph_circuitRank_eq_moleculeComponentRecollisionNumber`
+- `Boltzmann.Molecule.RawIncidence.mem_lineEndpoints_iff_atomOnLine`
+- `Boltzmann.Molecule.RawIncidence.sameComponent_lineCollision_iff_moleculeComponentOfLine_eq`
+- `Boltzmann.Molecule.RawIncidence.lineCollisionComponentOfMoleculeComponent`
+- `Boltzmann.Molecule.RawIncidence.componentOf_eq_lineCollisionComponent_iff`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.atomOnLine_iff`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.lineEndpoints_selectedSource`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.lineEquivComponentVertex`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.atomEquivComponentEdge`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.lineCollisionGraphIsoComponent`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.lineCollisionGraphIsoComponent_vertex_val`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.lineCollisionGraphIsoComponent_edge_val`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.lineCollisionGraph_circuitRank_eq_component`
+- `Boltzmann.Molecule.RawIncidence.IsCMolecule.cAtomEquivAtom_apply`
+- `Boltzmann.Molecule.RawIncidence.IsCMolecule.cCollisionLineGraphIsoLineCollisionGraph`
+- `Boltzmann.Molecule.RawIncidence.IsCMolecule.cCollisionLineGraphIsoLineCollisionGraph_vertex`
+- `Boltzmann.Molecule.RawIncidence.IsCMolecule.cCollisionLineGraphIsoLineCollisionGraph_edge`
+- `Boltzmann.Molecule.RawIncidence.IsCMolecule.circuitRank_atomBond_eq_cCollisionLine`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.moleculeComponentRecollisionNumber_eq_lineCollisionComponent_circuitRank`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculeComponentRecollisionNumber_eq_lineCollisionComponent_circuitRank`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculeComponentRecollisionNumber_componentOfLine_eq_lineGraphRank`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculeComponentRecollisionNumber_componentOfLine_eq_cCollisionGraphRank`
+- `Boltzmann.Molecule.MoleculeData.atomsInMoleculeComponents_singleton`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculeComponentLineEquivLineGraphVertex`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculeComponentLineEquivLineGraphVertex_apply_val`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculeComponentLineEquivLineGraphVertex_symm_apply_val`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculeComponentAtomEquivLineGraphEdge`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculeComponentAtomEquivLineGraphEdge_apply_val`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculeComponentAtomEquivLineGraphEdge_symm_apply_val`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculeComponentParticleLineNumber_eq_lineGraphComponentVertex_card`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculeComponentAtomNumber_eq_lineGraphComponentEdge_card`
+
+Verification receipt for this exact C459 initial packet:
+
+- Base HEAD: `60be790e87899982f74909f20b05a1a81f467c75`.
+- Initial staged tree:
+  `52450c2e4af82fdb1228c281a808eb1cd35f1396`.
+- Six production modules and the generated umbrella passed strict
+  trust-zero, warnings-as-errors, autoImplicit-false compilation at
+  ROOT REAP 22995 exit 0; all seven logs are empty.
+- The entire existing umbrella and all six final scratches also
+  passed strict integration at ROOT REAP 34412 exit 0, empty log.
+- Staged preflight ROOT REAP 32570 returned actual exit 0.
+  Its log has 652 lines / 57,817 bytes, SHA256
+  `961c57c38bc8dde1c25c92a4a48701161e92d427d5edce7d6648cef564efa1c7`.
+  All ten gates passed: 10,833 build jobs; 2,177 modules;
+  2,178 Lean files; 4,520 internal edges; 14,687 axiom-audited
+  declarations; 16,840 blueprint declarations; 19 English documents;
+  381 documentation files and 11 local links. Optional examples
+  are absent and explicitly skipped, not reported as compiled.
+- Independent FULL immutable initial-packet QA and actual reaped-log
+  review passed: exact 13 paths, all source/import deltas, 46 names
+  once in both registries, four identical English bodies, original
+  source IDs, exact historical reversal and global declaration reuse.
+  Initial body SHA256:
+  `cf2eb27173084ba9a2d393dcc85d251f3d943687ec345022a333e3d634bda6b5`.
+- The protected work-split remains the sole unstaged +41/0 edit,
+  SHA256 `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`;
+  all three external worktree HEAD/status baselines are unchanged.
+- This receipt changes ONLY the four identical documentation bodies.
+  Final staged ten-gate verification and independent receipt-delta
+  review are required before a freshly guarded local commit. No push.
+
 ## CYCLE 458: actual closed event graphs, backward-null histories and exact global line/bond rank (2026-09-16)
 
 Based on verified C457 `5a10485c094070da6f9ebc6a75db1a321c1eb244`.

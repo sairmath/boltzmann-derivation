@@ -8,6 +8,7 @@ import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
 import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
 import Boltzmann.Combinatorics.FiniteMultigraphIso
 import Boltzmann.Combinatorics.MultigraphIsoComponentEdges
+import Boltzmann.Combinatorics.MultigraphIsoComponentSubgraphs
 import Boltzmann.Combinatorics.PenroseExpansion
 import Boltzmann.Combinatorics.PlaneTreeCounting
 import Boltzmann.Combinatorics.RootedTruncatedPenrose
@@ -1564,6 +1565,7 @@ import Boltzmann.Molecule.BareExtendedMeasurableQueryExtension
 import Boltzmann.Molecule.BareExtendedUniformOutgoingPrecollisionExclusion
 import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
 import Boltzmann.Molecule.CMoleculeCSkeleton
+import Boltzmann.Molecule.CMoleculeCollisionLineGraph
 import Boltzmann.Molecule.CMoleculeReduction
 import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
 import Boltzmann.Molecule.CanonicalComponentRestrictionFlattening
@@ -1573,11 +1575,15 @@ import Boltzmann.Molecule.ChronologicalStrictPastPrefix
 import Boltzmann.Molecule.Classification
 import Boltzmann.Molecule.Clusters
 import Boltzmann.Molecule.CollisionEventClusterRank
+import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
+import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
 import Boltzmann.Molecule.ComponentRestriction
+import Boltzmann.Molecule.ComponentRestrictionBondGraph
 import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 import Boltzmann.Molecule.ComponentRestrictionComponentLineReader
 import Boltzmann.Molecule.ComponentRestrictionConstruction
 import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
+import Boltzmann.Molecule.ComponentRestrictionLineGraph
 import Boltzmann.Molecule.ComponentRestrictionLinePathWellFormed
 import Boltzmann.Molecule.ComponentRestrictionLinkLines
 import Boltzmann.Molecule.ComponentRestrictionNaturality
