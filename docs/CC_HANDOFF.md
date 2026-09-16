@@ -7,46 +7,50 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-C421, based on verified C420 `883af4e`, closes two genuine (5.29)
-dependencies. Actual ambient RAW transport equals the full paper-order
-composition of lifts of its actual restriction-selected component raw
-transports, on arbitrary input and original configurations. This directly
-expands raw transportOperator, not a signed identity with factors removed.
-Original closure, local well-definedness and strong constant-1 raw
-summability remain explicit. All carriers and ordered replacements agree
-through proved equivalences.
+C422, based on verified C421 `a105cf1`, proves exact factorization of
+the COMPLETE original AL-prime multiplier by actual canonical component
+owners. Both original cluster supports lie in the same actual slot.
+Original indices and selected-forest ancestry are preserved. Every owner
+product has proved locality; exact physical restriction/merge and explicit
+line/configuration equivalences connect it to the existing normalized
+component readers, for arbitrary local charts and all original inputs.
+The original physical [N] carrier is never replaced by a mere cardinality.
+The existing bounded presentation now consumes proved locality directly.
 
-The existing AL-prime factor-locality predicate is now PROVED for EVERY
-supplied retained boundary without an extra locality assumption.
-Equal initial coordinates on the two cluster supports give identical
-partial and composed trajectories; transporting the full interaction
-package and using proved witness independence compares the boundary's
-arbitrarily selected contexts. Neutral off-cluster-support factors remain 1.
-This proves locality on the actual pair support and hence retained support;
-it does not construct the boundary or identify new component boundaries.
+The source p. 45 argument groups the ORIGINAL AL-prime indices, as now
+proved. Identifying those fibers with unrelated local forests is not
+needed for this step. Next construct actual component equation-(5.10)
+boundaries and prove their reconstructed-cluster/physical-support and
+interaction correspondence; the complete truncated indicator remains.
 
-Next partition the original deleted-cluster/joined-pair/AL-prime carriers
-by actual canonical component ownership, then identify those fibers with
-restrictions of the SAME selected forest and docking data. Do not replace
-them with unrelated locally chosen forests. The actual (5.29) associated
-field still needs alignment with the context-derived flow family.
+IMPORTANT scope correction: CMoleculePrescriptionContext includes
+IsCMolecule. Earlier C419--C421 context-derived flow results, notably
+C1091/C1096/C1099, are conditional C-only results; they do NOT yet cover
+retained molecules containing O-atoms. The general ordered kernels remain
+valid with their supplied realizations. Extend actual flow identification
+using GeneralMoleculePrescriptionContext's all-O deletion, target context
+and transported labels, and prove component compatibility. A general
+package alone cannot close this bridge. The C422 ownership/chart theorems
+have no C-context hypothesis and retain general exact-F scope.
 
-The complete truncated multiplier has one certified Unit order factor
-requiring a full associated reduction of the full-set truncated trajectory.
-The paper's literal order uses pair-composed deleted-cluster trajectories.
-The support-relative order-factor identification and choice independence
-remain unproved; C420's prescribed associated factorization does not
-identify these different trajectory families or split this Unit factor.
+The original retained (5.29) boundary is still supplied; its arbitrary
+associated field is not automatically the context-derived flow. Its
+complete truncated product has one certified Unit order factor. Literal
+paper times use pair-composed trajectories, not the full-set or union
+partial trajectory of other certificates. Non-strict incoming contacts
+allow the grazing degeneracy in the current uniqueness route; do not
+strengthen the source inequality or borrow strictness from another
+trajectory. The actual regular-locus/order identification remains open.
 
-Physical (5.14)/(5.59), every-permutation Penrose compatibility, single-root
-renaming beyond fixed-root (5.15), full (5.61), quantitative (5.46),
+Physical (5.14)/(5.59), every-permutation compatibility, single-root
+covariance beyond fixed-root (5.15), full (5.61), quantitative (5.46),
 operator/L1 and Proposition 5.16 remain open. Preserve first-layer decoder
 noninjectivity/source conventions and valid later-layer/covered results.
 Prescribed history/Footnote-6, fixed-end/sign and bad-initial null-image
-gaps remain. Original Bol-seminorm/Step-3 still requires d <= 4 coverage;
-all-dimensional pointwise Gaussian solutions do not change that norm.
-No Proposition 7.5, 7.2 or Theorem 1 closure. Preserve workers and the
-unrelated work-split edit. No push.
+gaps remain. Original Bol-seminorm/Step-3 still needs d <= 4 coverage;
+all-dimensional pointwise bounds do not change that norm. No Proposition
+7.5, 7.2 or Theorem 1 closure. Preserve workers and the unrelated work-split
+edit. No push.
 ## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
@@ -14679,6 +14683,194 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 422: original allowed-prime owner products on exact physical components (2026-09-15)
+
+Based on verified C421 `a105cf1`, this milestone partitions the COMPLETE
+original allowed-prime multiplier by actual Definition-5.14 owners and
+connects its local functions to the existing normalized component readers
+through explicit original-physical-coordinate equivalences. It also fills
+the existing bounded retained presentation with the proved locality theorem.
+
+- C1100 exposes the SAME retained exact F-molecule at its literal root set
+  [s]. An original AL-prime index is assigned the slot of its actual first
+  deleted segment. The pair's stored complete-component equality proves
+  that both reconstructed cluster owners, and hence both entire physical
+  cluster supports, lie in that same slot. The proof uses real cluster
+  line equivalences, inherited labels and actual component restriction.
+  The physical supports remain subsets of the ORIGINAL [N].
+- Each original factor inherits proved locality on its actual component
+  support. A genuine sigma-fiber equivalence partitions the ORIGINAL
+  AL-prime index carrier; its decoder is literally the original index,
+  retaining selected-forest membership and source-edge ancestry.
+- C1103 reindexes the complete original product through that equivalence,
+  at one unchanged ambient configuration. Owner-product locality is proved
+  factor by factor using each index's actual owner equality. Exact
+  restriction/merge maps define local partial multipliers; all arbitrary
+  complementary configurations give the same value, and restriction
+  recovers the original owner product. Empty fibers retain product one.
+- C1104 constructs each actual raw component line carrier's equivalence
+  with its inherited physical label subset, then the explicit local
+  configuration equivalence. The existing normalized component reader
+  after retainedPhaseEquiv agrees coordinate by coordinate with genuine
+  physical restriction. The ambient chart is exactly Identity.equivFin,
+  as already used by retainedPhaseEquiv; local normalized charts remain
+  arbitrary. Thus the complete original multiplier is a product of
+  normalized local functions evaluated at the existing actual readers.
+  This is a proved representation bridge, not a cardinality substitution.
+- C1102 fills the existing bounded presentation's locality obligation
+  with C421's proof. It is equal to the old presentation for any proof of
+  that Prop interface and preserves arbitrary-input evaluation on EVERY
+  frozen complementary fiber. All original certified multipliers,
+  associated transport and physical charts are unchanged.
+
+Source-route clarification: the disconnected-union argument on printed
+p. 45 groups the ORIGINAL AL-prime factors by their endpoints' component,
+using (5.22). C1100/C1103 implement that exact step. Identifying these owner
+fibers with AL-prime of independently selected local forests is NOT needed
+for this step and is not a new mandatory frontier. Exact component
+reconstruction, interaction and truncated-indicator compatibility still
+need their own proofs; grouping factors alone does not establish them.
+
+IMPORTANT SCOPE CORRECTION for the earlier context-derived flow line:
+CMoleculePrescriptionContext explicitly contains data.IsCMolecule.
+Consequently the C419--C421 actual-flow packages and composition theorems,
+including C1091/C1096/C1099, are valid CONDITIONAL C-molecule results, not
+a flow factorization for retained molecules containing O-atoms. The
+generic ordered fiber kernels retain their stated generality, but their
+application to an O-containing source requires the actual general
+Definition-3.17 all-O-deletion context and component-flow compatibility.
+GeneralMoleculePrescriptionContext carries the actual deletion, its target
+C-context and transported labeling; merely packaging it does not prove
+that compatibility. The present owner, locality and coordinate results
+have NO C-context hypothesis and keep their general exact-F scope.
+No existing theorem is weakened or changed by this explicit calibration.
+
+A separate order audit remains unresolved. Definition 3.7's pre-collision
+inequality is non-strict. Available affine-contact geometry can force zero
+relative velocity at two incoming contacts, not a contradiction by itself.
+Strict collision facts for a union partial trajectory cannot be borrowed
+for the different pair-composed trajectory used by literal paper overlap
+times. Actual pair-composed regular-locus/exceptional-set reasoning is
+still required. This is not a proved counterexample to the full source
+package, and the source inequality is not silently strengthened.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.7 and 3.17; Definitions
+5.3/5.7 and equation (5.10), printed pp. 38--42; the complete regular
+Penrose construction (5.22), (5.29) and the disconnected-component
+argument on p. 45; Definition 5.14 and Proposition 5.16, pp. 49--54.
+Relevant full source contexts and direct APIs were read. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All four final scratch modules passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and default resources, with empty final logs.
+Independent full source/API QA passed. C1100 adds only two typed changes
+to expose the unchanged retained wrapper before existing rewrites.
+C1103 adds only the missing Molecule namespace opening. C1104 annotates
+the exact physical-subset domain of a projection used for injectivity.
+All repairs reverse to saved originals; no statement or hypothesis changes.
+C1102 compiles unchanged. Production changes only two scratch imports.
+
+Next construct actual component equation-(5.10) carrier boundaries and
+prove their reconstructed-cluster/physical-support correspondence; connect
+the general all-O-deletion prescribed flow to actual component dynamics.
+The supplied original retained boundary and its freely selected associated
+field are not thereby constructed or identified. Its complete truncated
+multiplier still has one certified Unit order factor, whose relation to
+literal pair-composed paper times and component factors remains unproved.
+Physical (5.14)/(5.59), every-permutation compatibility, single-root
+covariance beyond fixed-root (5.15), full (5.61), quantitative (5.46),
+operator/L1 and Proposition 5.16 remain open. Preserve first-layer decoder
+noninjectivity/source conventions and valid later-layer/covered results.
+Prescribed history/Footnote-6, fixed-end/sign and bad-initial null-image
+gaps remain. The original Bol-seminorm/Step-3 still needs d <= 4 coverage;
+all-dimensional pointwise bounds do not replace that norm. No Proposition
+7.5, Proposition 7.2 or Theorem 1 closure. Workers and the protected
+work-split edit are untouched; no push or usage reset.
+
+New production freeze: 756 lines / 37,373 bytes; 32 public declarations
+(ten definitions and 22 theorems), plus one private theorem. Two production
+import substitutions add 18 bytes and recover final reviewed scratch exactly.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition529AllowedPrimeComponentOwnership.lean` | 282 | 14154 | `45f1839f89af13deaaa8d93a7f4cb4b36e90b62411a6398429f95184f63aae1f` |
+| `Boltzmann/HardSphere/Definition529CanonicalLocalPresentation.lean` | 76 | 3663 | `0fd9f5fb797154db16ecdda2bd0cef4a39f688b704a0a81aaa2f8185f6162b2c` |
+| `Boltzmann/HardSphere/Definition529AllowedPrimeOwnerProduct.lean` | 156 | 7363 | `288bb3298aaf27c0f3383f1692265339d11d4bd855bd96cccebf3bd12ece6105` |
+| `Boltzmann/HardSphere/Definition529PhysicalComponentChart.lean` | 242 | 12193 | `8b88e5905127ebc346bf8b80eb65c55950f5b835f44efadd7d9cea724096eb7b` |
+
+Exact new public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedExactFAtRoot`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedExactFAtRoot_molecule`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeComponentPart`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrime_clusterOwners_mem_component`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeComponentPart_eq_iff`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrime_secondSegmentPart_eq`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedComponentParticleSubset`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.clusterParticleSet_subset_retainedComponent`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrime_pairSupport_subset_retainedComponent`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedAllowedPrimeAmbientFactor_dependsOnly_component`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeComponentFiberEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeComponentFiberEquiv_apply`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.toBoundedCarrierExactPresentationAtProvedLocality`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.toBoundedCarrierExactPresentationAtProvedLocality_eq`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.toBoundedCarrierExactPresentationAtProvedLocality_eq_ambient_frozenComplement`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeOwnerMultiplier`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeOwnerMultiplier_dependsOnly_component`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeNoninteractionMultiplier_eq_ownerProduct`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeOwnerPartialMultiplier`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeOwnerMultiplier_merge_eq_partial`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeOwnerPartialMultiplier_restrict`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeNoninteractionMultiplier_eq_partialOwnerProduct`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedComponentLineEquivSubset`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedComponentLineEquivSubset_apply_val`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedComponentConfigurationEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedComponentConfigurationEquiv_apply_line`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedComponentConfigurationEquiv_symm_restrict_apply`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedPhaseEquiv_restrict_apply_line`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.componentConfigurationAt_retainedPhaseEquiv_restrict`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeOwnerNormalizedMultiplier`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeOwnerNormalizedMultiplier_componentConfigurationAt`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeNoninteractionMultiplier_eq_normalizedOwnerProduct`
+
+C422 corrected-tree preflight and independent saved-blob receipt:
+
+- Base commit: `a105cf163d380bbf5e3d2b35669dbcb31071c980`.
+- Reviewed corrected staged tree: `a14aaa6bbddda8a51c286cfd2b8e229dcfb530dd`.
+- All four production modules and the umbrella passed strict trust-zero
+  Lean, warnings as errors, autoImplicit false and default resources.
+  All five logs are empty; the strict process was reaped with exit zero.
+- Independent review caught a missing current-frontier heading. Restoring
+  precisely that heading and one blank line changed only CC_HANDOFF.
+  The initial old-tree gate run is NOT used as this corrected-tree receipt.
+- Fresh corrected-tree preflight was reaped with exit zero and passed all
+  ten checks: 10,611 build jobs, 1,955 modules, 1,956 trust-audited Lean files,
+  4,060 internal import edges, 13,686 public axiom-audit declarations and
+  15,839 blueprint declarations. English checks passed for 19 documents;
+  link checks covered 381 files and 11 local links. Examples was absent
+  and explicitly skipped, not claimed as a compiled example target.
+- Corrected preflight log:
+  `/tmp/boltzmann-c422.59Q9h5/verify-preflight-corrected.log`;
+  645 lines / 57,287 bytes; SHA256
+  `4ab8723c28dc23ec7e75cb4dd74b11f0ede83032ae824665c279ea3097fda3d9`.
+- Independent immutable QA verified all eleven paths, four source hashes,
+  756 lines / 37,373 bytes, 32 public declarations (10 definitions,
+  22 theorems) and one private theorem. Both registries are exact and
+  duplicate free. Two import substitutions recover reviewed scratch,
+  adding 18 bytes. All proof repairs reverse exactly to saved originals.
+  The four sections are identical and historical documents recover
+  outside the authorized current operational frontier.
+- The complete ORIGINAL AL-prime product now splits by actual component
+  owners and exact physical/normalized coordinate readers, with no new
+  locality premise. Earlier C-context flow results are explicitly scoped
+  to C-only sources; the general O-deletion flow bridge remains open.
+  No full truncated-indicator, paper-order or Penrose identity is inferred.
+- The protected 41-line work-split edit is unstaged and byte-identical.
+  Both external workers remain untouched; their independent progress is
+  excluded from this checkpoint. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-only delta QA precede local commit.
 
 ## CYCLE 421: actual raw transport and proved allowed-prime locality (2026-09-15)
 
