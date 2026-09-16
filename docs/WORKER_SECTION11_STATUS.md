@@ -1447,6 +1447,41 @@ literal 11.24 is marked complete. Evidence is retained in
 
 ## Verification and commit records
 
+Checkpoint 053 proves the cut-record goodness calibration identified in
+052. The single public theorem
+`RawIncidence.toy_allThirtyThreeGood_iff_refinementEntries` in
+`ToyGoodnessReachability` equates the existing uniform state/piece goodness
+predicate with goodness of every thirty-three raw output of every disjoint
+chronological cut list starting with all original atoms remaining.
+
+The reverse implication realizes any `A` contained in `S` by first cutting
+the complement of `S`, then `A`. The exact second recorded survivor set is
+`S`. The forward implication reuses the existing position invariant to
+prove that each cut is contained in its actual survivors. Both directions
+evaluate shape and goodness on the existing refinement raw carrier, using
+the original atom/port/edge maps and the image of the same support. The
+existing nested shape and goodness theorems preserve inherited fixed ends
+and the fixed support-wide witnesses of (9.47)--(9.48).
+
+This closes the recorder-level quantifier correspondence. It does not
+construct complete labeled/path-well-formed cut molecules for arbitrary
+raw outputs, identify every record with a particular UP/DOWN run, or prove
+that all other outputs can be completed to elementary molecules. Therefore
+it is not asserted to be an equivalence with the entire operational scope
+of Definition 9.4. The `ToyGoodness` definition comment now states this
+scope rather than claiming exactness without a bridge. Neither support
+restrictions nor upper-coverage assumptions are added, and Proposition
+11.24's original numerical second bullet remains unproved.
+
+Both the new module and the comment-adjusted `ToyGoodness` passed trust-zero,
+warnings-as-errors, autoImplicit-false compilation with no diagnostics.
+The 387 other production sources and their strict logs are unchanged and
+hash-checked. Both registries contain 2,110 explicit Toy names in 389
+modules. Strict manifest SHA256:
+`acd7ef99423d7ad28b61e2ab72628bdcc627303b8ff0ee389b2534a83cf9ec89`.
+Full verification for this checkpoint is pending. Evidence is retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/checkpoint-053`.
+
 Checkpoint 052 corrects the outstanding-target audit without adding a
 production lemma. Three independent source reviews compared Definition 8.9
 (printed page 70), Definition 9.4 (pages 83--84), Section 11.1 (page 99),
@@ -1967,7 +2002,7 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 ## Source and explicit public declaration inventory
 
-The 388 production modules below declare 2109 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 389 production modules below declare 2110 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -2512,7 +2547,7 @@ Boltzmann.Molecule.RawIncidence.toyFreePiece_traversal
 
 ### ToyGoodness.lean
 
-[Source](../Boltzmann/Molecule/Cutting/ToyGoodness.lean) | SHA256: `46b1bdfa0e93090587a37ebed969f9f1db89ff97ba6681940bb9de2d786a9ece`
+[Source](../Boltzmann/Molecule/Cutting/ToyGoodness.lean) | SHA256: `30cf0a2cd672c33feab7d9a559f90af3874aea191bd0f3fef43105b380aefa41`
 
 ```text
 Boltzmann.Molecule.RawIncidence.ToyGoodThirtyThreeA
@@ -2615,6 +2650,14 @@ Boltzmann.Molecule.RawIncidence.toy_equation1109_good_all
 ```text
 Boltzmann.Molecule.RawIncidence.toy_exists_open_good_neighborhood
 Boltzmann.Molecule.RawIncidence.toy_open_good_neighborhood_splitting
+```
+
+### ToyGoodnessReachability.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyGoodnessReachability.lean) | SHA256: `a45d9ee6154dee73ba46f97b73dc2d4f9ddf43bb4b443a633d9c555a3de36414`
+
+```text
+Boltzmann.Molecule.RawIncidence.toy_allThirtyThreeGood_iff_refinementEntries
 ```
 
 ### ToyGoodnessRefinement.lean

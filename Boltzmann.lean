@@ -1345,6 +1345,7 @@ import Boltzmann.Molecule.Cutting.ToyGoodnessIsolated
 import Boltzmann.Molecule.Cutting.ToyGoodnessModelII
 import Boltzmann.Molecule.Cutting.ToyGoodnessModelIIAll
 import Boltzmann.Molecule.Cutting.ToyGoodnessNeighborhood
+import Boltzmann.Molecule.Cutting.ToyGoodnessReachability
 import Boltzmann.Molecule.Cutting.ToyGoodnessRefinement
 import Boltzmann.Molecule.Cutting.ToyGoodnessRefinementCounts
 import Boltzmann.Molecule.Cutting.ToyGoodnessScaling
