@@ -23386,6 +23386,153 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 477: actual E/O trajectories, restricted volume and supported raw-fiber transport (2026-09-16)
+
+Based on verified C476 `fa1220407f9762b5a471128843fe1d73ca111ea0`.
+The strict-initial actual-contact invariant now proves the ORIGINAL
+hard-sphere trajectory law, and actual original uniqueness gives E/O
+agreement. Its measure and supported-density consequences are derived
+on the genuine guarded AE domains, not assumed as comparison fields.
+
+Source mapping: Definition 1.1, equation (1.5), Proposition 1.2 and the
+page-5 exception convention; Definition 3.15, equation (3.4), Remark
+4.2, Proposition 4.5(2) and its COMPLETE Appendix A proof, printed pages
+3--5, 29--30, 35 and 186--188. The complete relevant locked context and
+actual ordinary/guarded flow, fiber and measure interfaces were reread.
+PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1434 proves ALL SEVEN fields of OriginalHardSphereTrajectory for the
+SAME actual E certificate from strict initial separation and finite
+actual collisions on every bounded horizon. The previous conjunction
+supplies both non-overlap and actual collisions at ALL contacts.
+Positive-diameter normal uniqueness identifies the REQUIRED oriented
+normal, rather than replacing it by an existential one. The exact
+two-discontinuity law gives particle-event iff velocity discontinuity;
+the existing pointwise within-derivative free-flight law supplies (1.3),
+not only an interval-affine surrogate. Zero time and incoming/outgoing
+conventions are unchanged. The supplied original flow certificate's
+actual trajectory_unique field then gives equality of WHOLE paths on
+its literal original regular subtype. No matching or extra singularity
+condition is added, and no original flow input is constructed internally.
+
+C1435 removes BOTH actual exceptional sets and the initial contact
+boundary before ALL E-certificates. Original NONSTRICT D_N remains
+the initial premise; strict separation is derived only on this common
+full-volume set. Same-rule modified uniqueness transfers selected finite
+histories to arbitrary competing E certificates. Actual original
+uniqueness then proves whole-path equality on the literal subtype
+D_N minus the original flow's OWN exceptional set. A second theorem
+is uniform over ALL raw fallback choices and ALL query times AFTER
+the same initial AE quantifier. Bad-state fallback values remain free.
+
+C1436 constructs a genuinely measurable extension of the ORIGINAL
+regular-subtype flow by identity outside that subtype. Subtype inclusion
+pushes its exact comap measure to volume restricted to original closed
+D_N; the original measure-preserving equivalence therefore preserves
+this restricted volume. C1435 identifies EVERY raw E fallback with that
+representative almost everywhere for the restricted measure. Consequently
+raw E is AEMeasurable there and its exact Measure.map is that SAME
+restricted volume. No measurable fallback or E-measurability premise is
+inserted. Everywhere raw Measurable/MeasurePreserving and arbitrary
+fallback forward-null-image laws are NOT inferred.
+
+C1437 handles the literal equation-(3.4) raw fiber for IDENTITY fallback.
+At EACH FIXED query, ONE ambient output AE set works for ALL real
+functions supported in original D_N, WITHOUT measurability or
+integrability requirements on the function. Both actual signed and
+absolute fiber series are summable, and the signed sum equals the
+EXISTING proposition45OriginalAmbientFlowOperator, the zero-extended
+ordinary inverse pullback.
+
+The proof uses TWO independently derived exclusions. The actual E
+forward-null-image theorem removes the image of the null initial
+disagreement set; actual ordinary inverse measure preservation removes
+outputs whose ORIGINAL inverse lies in that bad set. Thus that inverse
+really is an E preimage. Every other preimage in D_N equals it by
+original injectivity, and every preimage outside D_N has zero supported
+weight. A singleton NONZERO SUPPORT argument proves actual convergence,
+not a claim that the whole E fiber is a singleton. Outside D_N all
+weights and the ordinary representative vanish. The original subtype
+measure transports the on-domain conclusion to the full ambient measure.
+The existing M-indexed E null-image theorem is instantiated with the
+explicit EMPTY physical word having lineCount=N, including N=0; no new
+incidence or positive-particle premise is introduced.
+
+This proves the guarded AE trajectory and supported raw-operator
+comparison content, not the older total-realization Proposition45Part2Spec.
+That legacy package demands pointwise comparison on its fixed regular
+domain and all-output fiber summability. Neither is inferred from AE
+laws. The output exceptional set may depend on the fixed query, but not
+on the supported input function. Arbitrary fallback fiber equality is
+not asserted: a bad-state fallback can send a null input set to a large
+output image even though its input-AE pushforward law is unchanged.
+
+Frozen inventory: four modules, 518 lines / 26847 bytes; SIX public
+THM, zero public DEF and zero private declarations. Promotion ONLY
+retargets one scratch import in each file, adding nine bytes per file.
+C1434's import targets the already committed C476 production module.
+
+- C1434: `Boltzmann/HardSphere/ExtendedOriginalTrajectory.lean`; 105 lines / 5281 bytes;
+  SHA-256 `33264f630db61330b53d6ea5578a400989b31b20a2a57b3cea5914e5ccb6491f`; 2 public.
+- C1435: `Boltzmann/HardSphere/ExtendedOriginalAgreementAE.lean`; 104 lines / 5388 bytes;
+  SHA-256 `365544eeb7334ac3ceabcd89a4855e85f35b904f9e39e0d1eb4f1fc729b03877`; 2 public.
+- C1436: `Boltzmann/HardSphere/ExtendedOriginalDomainVolumePreservation.lean`; 105 lines / 5305 bytes;
+  SHA-256 `8aee5773769fbc62f3f9d06f1675e2c4923c9a638d7f1ba33146fda6f1a25b3b`; 1 public.
+- C1437: `Boltzmann/HardSphere/ExtendedOriginalSupportedFiberTransport.lean`; 204 lines / 10873 bytes;
+  SHA-256 `dc2cd6aefe2912db906849d49221de40fa5f7a3fed91a75ffcfcb17a7c35fe5f`; 1 public.
+
+Exact public names, registered once in source order in both registries:
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.originalHardSphereTrajectory_of_strict_initial`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.trajectory_eq_original_of_strict_initial`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allExtendedCertificates_eq_originalTrajectory`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allFallbacks_extendedAEFlowMap_eq_originalFlow`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.aemeasurable_and_map_extendedAEFlowMapWithFallback_restrict_nonoverlap`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extendedAE_rawFiber_supported_transport_eq_original`
+
+Strict verification and ownership:
+
+C1434 ROOT25133 was ACTUALLY reaped exit 0; C1435/C1436 ROOT29308
+was ACTUALLY reaped exit 0, both logs empty. C1437's first ROOT64080
+failed only on inference of a nested Subtype.val projection. The typed
+original-regular-subtype projection followed by the SAME fiber
+Subtype.ext repaired it. Reversing only that block restores the full
+reviewed original 201 lines / 10689 bytes, SHA-256
+`beb41cab56892885363346fc2cfe0fd113c444549466b774f2ecda61e98f29b2`.
+Final ROOT31645 was ACTUALLY reaped exit 0, log empty. The complete
+preceding production umbrella plus ALL FOUR final scratch modules passed
+in ROOT58188, ACTUALLY reaped exit 0, log empty. Independent full-source
+semantic/API/source-context and exact repair review passed.
+
+Production ROOT77089 was ACTUALLY reaped exit 0. All four new production
+olean files were absent before the unchanged-project external strict
+Lake build. All FOUR modules and umbrella were freshly built, and all
+five actual compiler commands have trust=0, warningAsError=true and
+autoImplicit=false. The build completed 11334 jobs. The strict log has
+14755 lines / 5492089 bytes, SHA-256
+`0189bb77cc48365aa29b79bb87e33a04e59d2bbf51148a351b276bd3f09c802a`.
+The read-only audit verifies all freezes, exact import-only promotion
+and all six dual registrations. Final repository gates are required
+before checkpointing; their actual result and log hash will be recorded
+in the commit message without editing verified document bytes afterward.
+
+Next: construct actual positive-band prescribed reductions and history
+witnesses at NON-grid times with the literal Footnote-6 final window.
+The CURRENT first-band obstruction, arbitrary selected history oracle,
+raw T AE-measurability, physical prescribed indicators, full head/tail
+recursion and Proposition 7.5's integral equality remain. Theorem 1 is
+not closed. The arbitrary-start E pair barrier, modified-subcollection
+BFK bound, C470 lattice/Step-3 dimensions beyond 2,3,4, physical
+(5.14)/(5.59), truncation isolation, prefix/permutation/covariance,
+full (5.61), quantitative (5.46), Proposition 5.16 and fixed-end/sign
+remain. Section-11 P11.24 coefficient one remains open. No complete
+numbered main proposition is newly claimed.
+Alexander/BFK remain explicit inputs, never axioms. No external worker
+merge, branch deletion or push occurs. The unrelated work-split edit
+and all external worktree ownership remain protected.
+
+
 ## CYCLE 476: original-trajectory reductions and E-domain preservation without matching input (2026-09-16)
 
 Based on verified C475 `450459d39ebb468ebc27185c50d4bdb25f70a132`.
