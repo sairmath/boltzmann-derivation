@@ -37287,6 +37287,161 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 479: arbitrary-start E separation, supported L1 isometry and literal physical labels (2026-09-16)
+
+Based on verified C478 `bcb5718f1f21f801638f7d4bc5291d81ba4b78c9`.
+The original arbitrary-start, NONSTRICT E separation assertion now
+follows on ONE initial AE domain from the genuine existing Alexander
+input WITHOUT ExtendedContactRegularity. Supported actual raw E
+transfer is L1-isometric, and the constructed canonical reductions'
+induced labels equal the literal physical line naming.
+
+Source mapping: the page-5 exception convention; Definition 1.1(4),
+equation (1.5), Definitions 3.1 and 3.6--3.8, Definitions 3.15--3.17
+with COMPLETE Footnote 6, equation (3.4), Definitions 4.1/4.3, Remark
+4.2, Proposition 4.5(2),(4) and its complete Appendix A proof,
+printed pages 3--5, 25--30, 35 and 186--188. Complete relevant context
+and actual upstream APIs were reread. PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1443 proves pointwise absolute-value commutation for the existing
+original ambient operator, including its off-regular zero extension.
+C1437's ONE fixed-query output AE set then works for ALL supported
+real densities and their absolute values. Both literal raw series
+converge and abs(signed sum) equals the absolute-density sum.
+The already proved actual raw-transfer integral theorem gives signed
+integrability and the exact L1 integral identity for supported integrable
+densities. Absence of cancellation is proved, not inferred termwise
+from an aggregate integral. The generic particle count is retained via
+the explicit empty physical word; dimension and diameter positivity
+come from the supplied original flow certificate.
+IDENTITY fallback remains essential for this raw-fiber result; neither
+unsupported signed densities nor arbitrary fallback fibers are covered.
+
+C1444 exposes the actual canonical reduction's particle reader for
+EVERY member edge of EVERY original maximal segment. A proved generic
+dependent equality-elimination lemma transports that reader through
+both the actual assembly identity and the prescribed horizon equality.
+The base case is the existing assembled global-piece specification,
+not a duplicate reduction or assumed alignment. Genuine bottom-end
+ownership gives equality of both induced line equivalences and the
+positive view's labels with the literal physical naming inverse.
+Isolated lines and empty words remain; the positive-band auxiliary
+width is derived internally. These are statements about the actual
+constructed reductions, not arbitrary reduction-label identification,
+whole-molecule uniqueness or oracle agreement.
+
+C1445 replaces the worker interval proof's GLOBAL all-contact matching
+supplement by the strictly weaker exclusion of a third contact at an
+ACTUAL collision. If a touching pair does not collide, a jump of either
+particle would give an actual collision: its other participant is
+either the tested partner, contradicting the no-pair-collision branch,
+or a forbidden third contact. Thus both velocities are continuous.
+The actual E iff rule gives the correct outgoing radial sign.
+The original strict-to-contact argument, genuine outgoing free flight
+and actual pair-collision separation handle the whole closed interval.
+The worker's finite-break propagation then gives NONSTRICT separation
+from ANY starting time through all actual finite collision times.
+No condition on unrelated spectator contacts is imposed, no initial
+D_N premise is needed, and incoming endpoint conventions are unchanged.
+
+C1446 discharges precisely that weaker geometric input using the ALREADY
+PROVED initial physical-word nullity theorem
+ae_bareExtended_allFiniteEvents_noThirdContact. That theorem is uniform
+over all actual finite E histories, times and physical labels; it does
+not follow merely from pair rigidity or collision finiteness.
+The original Alexander exceptional set is removed together with this
+word-generic null set. Genuine same-rule uniqueness transfers selected
+finite histories to EVERY competing E certificate. ONE initial AE set
+therefore precedes all certificates, all particle pairs and ALL starting
+and ending times. Only the tested pair's separation at its chosen start
+is required; all other particles may initially overlap.
+
+The SAME set works before ALL raw fallback choices. Actual raw-map pair
+separation and original closed D_N invariance are proved together;
+the latter is the literal start-zero specialization. No new external
+Alexander field, original-flow input, initial strict-separation assumption,
+fixed-time exceptional-set union or BFK hypothesis occurs.
+This closes the guarded AE arbitrary-start separation boundary left by
+the worker and C476; it does NOT prove the stronger global all-contact
+matching supplement itself or every-initial-state separation.
+All original worker modules and their honest conditional results remain.
+
+Frozen inventory: FOUR modules, 727 lines / 39018 bytes; 13 public
+THM and three private THM, zero DEF. The first three promotions are
+byte-identical to their final scratch sources. C1446 ONLY retargets
+one import, adding nine bytes.
+
+- C1443: `Boltzmann/HardSphere/ExtendedOriginalSupportedL1Isometry.lean`; 145 lines / 7256 bytes;
+  SHA-256 `609d7d370a0a421e11bce8c96df068c178ec0cb066807c423e44bd854f97aaba`; 3 public.
+- C1444: `Boltzmann/HardSphere/CanonicalPositiveBandLiteralLabels.lean`; 210 lines / 12045 bytes;
+  SHA-256 `ccbb5468f9e634c984ab9db38aa989ceaaf74f0ecce0597eaba2fc8023a7cf5c`; 5 public.
+- C1445: `Boltzmann/HardSphere/ExtendedPairSeparationNoThirdContact.lean`; 235 lines / 12613 bytes;
+  SHA-256 `e9fe626ac971ea5ffabde8ecd51b946dcf01590e467e2c3efa9d6d6ca1fdeddd`; 3 public.
+- C1446: `Boltzmann/HardSphere/ExtendedPairSeparationAE.lean`; 137 lines / 7104 bytes;
+  SHA-256 `ea0ba2f4a8e0b963c27077e89917bf26985ee55924fb85c82bbc6a87240be6e0`; 2 public.
+
+Exact public names, registered once in source order in both registries:
+
+- `Boltzmann.HardSphere.proposition45OriginalAmbientFlowOperator_abs`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extendedAE_rawFiber_abs_tsum_eq_tsum_abs_of_supported`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.integrable_and_integral_abs_extendedAE_rawFiber_of_supported`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordClosedReduction_segmentPiece_particle`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordClosedReduction_lineParticleEquiv`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordPositiveBandReduction_segmentPiece_particle`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordPositiveBandReduction_lineParticleEquiv`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordPositiveBandView_particleLabelEquiv`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.velocityContinuousAt_of_contact_of_no_pairCollision_of_noThirdContact`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separated_on_collisionFreeInterval_of_noThirdContact`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.separated_on_finite_horizon_of_noThirdContact`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allExtendedCertificates_separationPreserved`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allFallbacks_extendedAEFlowMap_separation_and_nonoverlap`
+
+Strict verification and ownership:
+
+C1443 first ROOT21210 failed only to rewrite under an unreduced lambda.
+Adding the single line change |f initial| = 0 fixed it; final ROOT22210
+was ACTUALLY reaped exit 0, log empty. Removing that line restores
+the independently reviewed 144 lines / 7229 bytes with SHA-256
+`2d138104fd6cdd2bb52a49eac373d70b6b1789f5fc9a84b73a380ee95a5df75a`.
+C1444 ROOT86561 was ACTUALLY reaped exit 0, log empty, without repair.
+Ordered ROOT36515 compiled unchanged C1445 with an empty log, then
+failed on C1446's two position-versus-first-projection simp goals.
+Adding [position] to those TWO simp calls changes only 22 bytes.
+Reversing them restores C1446's reviewed SHA-256
+`b34c7df012360335a221aef6c33de57f85ae93b528b9e904cc99b82979e49dc4`.
+Final C1446 ROOT79597 was ACTUALLY reaped exit 0, log empty.
+The complete preceding production umbrella and ALL FOUR final scratch
+modules passed in ROOT95624, ACTUALLY reaped exit 0, log empty.
+Independent full-source and exact repair reviews passed.
+
+Production ROOT18165 was ACTUALLY reaped exit 0, completing 11343
+jobs. All four new production oleans were absent before the unchanged-
+project external strict Lake build. All FOUR modules and umbrella
+were freshly built with trust=0, warningAsError=true and autoImplicit=false
+in each actual command. The strict log has
+14773 lines / 5508730 bytes, SHA-256
+`073f0d32ae16146f74d0a7b114dd89a5fa8a7d4f2c1b7f0fd01c4cfcbb45126f`.
+The read-only audit verifies freezes, exact import-only promotion and
+all 13 dual registrations. Final repository gates are required before
+checkpointing; their actual receipt is recorded in the commit message,
+without changing verified document bytes afterward.
+
+Next: exact first-separation/pair-transition carriers for Appendix A,
+and chronological word compatibility across actual query horizons.
+The modified-subcollection BFK bound remains separate. Arbitrary selected
+history-oracle identification, the CURRENT zero-layer first-band
+obstruction, raw T AE-measurability, source-measurable event coding,
+physical prescribed indicators, full head/tail recursion and Proposition
+7.5's integral equality remain. Theorem 1 is not closed.
+C470 lattice/Step-3 dimensions beyond 2,3,4, physical (5.14)/(5.59),
+truncation isolation, prefix/permutation/covariance, full (5.61),
+quantitative (5.46), Proposition 5.16, fixed-end/sign and Section-11
+P11.24 coefficient one remain. No complete numbered main proposition
+is newly claimed. Alexander/BFK are explicit inputs, never axioms.
+No extra worker merge, branch deletion or push. Protected work-split
+changes and independent external worktrees remain untouched.
+
 ## CYCLE 478: canonical prescribed reductions and history witnesses on every positive band (2026-09-16)
 
 Based on verified C477 `90e74f6fcd4bfb9c609cd2316d7a2b4f85083a13`.
