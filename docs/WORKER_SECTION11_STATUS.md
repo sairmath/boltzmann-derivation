@@ -890,6 +890,53 @@ obstruction remain precise source issues, not a wait for another worker.
 Evidence is retained under
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-039`.
 
+### Comparison with the referenced precise selection (checkpoint 040)
+
+This checkpoint is a source review only. The 347 production modules and all
+2,040 registered declarations remain unchanged from checkpoint 039. No
+Section 12 implementation or another worker's files were edited.
+
+Definition 11.23 explicitly refers to Definition 12.12 for the precise
+selection. Rereading that reference and Proposition 12.15 gives a concrete
+explanation of the upper-incidence issue:
+
+- Printed page 143, Definition 12.12(2)--(3), first counts the lines lacking
+  an atom in the selected upper thin layers, then defines S using lines that
+  actually contain an atom in the chosen upper thin layer. The later v-star
+  count has domain S; its partner may still lie in the larger crossing set.
+  This is a different carrier from Definition 11.23's unrestricted crossing
+  count, not an additional theorem giving upper incidence to every original
+  crossing line.
+- Printed page 148, the proof of Proposition 12.15(3c), explicitly introduces
+  S1 for lines without the required upper atom, S2 for newly connected lines,
+  and S3 to remove cases whose only possible partner is in S1. Its estimate
+  `|S3| >= |S2| - |S1|` charges an actual lost partner. This matches the kind
+  of loss already accounted for by the original-line injection in
+  `ToyLayerCrossingLoss`; no formal identification with Section 12 carriers
+  is asserted here.
+- Printed page 149 then uses both the upper incidence of the selected line
+  and the exclusion of its partner from S1 to justify the entry and exit
+  bonds. These are the exact two endpoint facts missing from the unrestricted
+  toy count's final paragraph.
+- The stated bound in Proposition 12.15(3c), printed page 147, is at least
+  `rho-triple-prime / 4` UD connections, with a further degree-three
+  alternative after cutting. It is not the unchanged original v-star
+  no-loss count in Proposition 11.24.
+
+Thus the directly referenced precise algorithm explicitly handles the
+missing upper atoms and partner losses. It does not supply an unconditional
+upper-incidence lemma for the original toy counted carrier. Importing its S
+or its reduced count into Definition 11.23 would change the carrier and
+constants that this task requires us to preserve. This comparison does not
+claim a flaw in the full Section 12 algorithm or turn an implementation
+absence elsewhere into the obstacle for the original toy assertion.
+
+The independent source comparison is retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-040`.
+The source/log manifest from checkpoint 039 remains the complete production
+verification evidence; this documentation-only change receives documentation,
+link, unchanged-source-hash and scope checks without another full build.
+
 ## Verification and commit records
 
 Checkpoint 039 adds 12 production modules and 18 explicit public names, for
