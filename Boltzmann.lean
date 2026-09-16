@@ -311,6 +311,7 @@ import Boltzmann.Estimates.WeightedSpatialDuhamelSummation
 import Boltzmann.Estimates.WeightedSpatialEssentialCollision
 import Boltzmann.Estimates.WeightedSpatialEssentialPreliminary
 import Boltzmann.ForMathlib.UniformIntervalPropagation
+import Boltzmann.HardSphere.ActualReductionSupportedFlowNullImage
 import Boltzmann.HardSphere.AdmissibleHistoryReindex
 import Boltzmann.HardSphere.AllODeletionComponentRestrictionChain
 import Boltzmann.HardSphere.AllODeletionEndLinkTransport
@@ -725,6 +726,7 @@ import Boltzmann.HardSphere.Equation588PiecewiseTaggedCarriers
 import Boltzmann.HardSphere.Equation588SourceEndConsumption
 import Boltzmann.HardSphere.Equation588TaggedLinePushout
 import Boltzmann.HardSphere.Equation589PieceBirthDecomposition
+import Boltzmann.HardSphere.ExactAssociatedTransportAECongruence
 import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
 import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
 import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
@@ -1459,6 +1461,8 @@ import Boltzmann.Molecule.AssociatedReductionIsoTransport
 import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 import Boltzmann.Molecule.AssociatedReductionNormalizedInitialCoordinates
 import Boltzmann.Molecule.AssociatedReductionOverlapPair
+import Boltzmann.Molecule.AssociatedReductionPhysicalNullImage
+import Boltzmann.Molecule.AssociatedReductionPhysicalQueryReachability
 import Boltzmann.Molecule.AssociatedReductionPieceTimeCell
 import Boltzmann.Molecule.AssociatedReductionRegularityNongrazing
 import Boltzmann.Molecule.AssociatedReductionResidualContact
@@ -1476,6 +1480,7 @@ import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
 import Boltzmann.Molecule.CanonicalComponentRestrictionFlattening
 import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
 import Boltzmann.Molecule.CanonicalRestrictionFlatteningEdgeReader
+import Boltzmann.Molecule.ChronologicalStrictPastPrefix
 import Boltzmann.Molecule.Classification
 import Boltzmann.Molecule.Clusters
 import Boltzmann.Molecule.ComponentRestriction
@@ -2006,6 +2011,7 @@ import Boltzmann.Molecule.Remark513OrbitAverage
 import Boltzmann.Molecule.Remark513OrbitTransport
 import Boltzmann.Molecule.RootDescent
 import Boltzmann.Molecule.RootDescentLabels
+import Boltzmann.Molecule.ScheduledFrontierIndexCut
 import Boltzmann.Molecule.StrictPrefixCollisionLocality
 import Boltzmann.Molecule.Submolecule
 import Boltzmann.Molecule.TopologicalReduction
