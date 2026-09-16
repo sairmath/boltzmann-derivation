@@ -10,6 +10,99 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Actual history-dependent signed integral after `a91eb39`
+
+The unconditional collision-bound checkpoint is committed and pushed as
+`a91eb396b1fbe5ad0986e7c47ef57a7ddb9375e9`, with exact remote confirmation
+and both identities `sairmath <math@sair.foundation>`.
+
+Ten new modules translate the analytic argument of `Alexander.tex` (4)
+for the concrete particle-count history rule. They keep the SAME actual
+`alexanderTruncatedHistoryRegularRealization`, including its stationary
+exceptional fallback. Earlier collision history is never erased at a
+nonzero starting clock, and no truncated semigroup is assumed.
+
+The implementation chain is as follows:
+
+1. `AlexanderRelativeFreeFlight` derives endpoint free shear on an
+   arbitrary absolute-time window and the exact one-event branch formula
+   from actual admissibility, free flight, the oriented event and gaps.
+2. `AlexanderTruncatedChronologyRecognition` identifies the exact Boolean
+   rule with the computed enabled-contact locus on an actual earlier word.
+   Actual zero/one-event windows satisfy the geometric source tests, with
+   old and updated words on the two sides of a collision.
+3. `AlexanderTruncatedWindowRecognition` and `AlexanderTruncatedOneRecognition`
+   prove the converse: membership of a source forces the actual event,
+   endpoint and updated history. A least actual event contradicts the
+   corresponding geometric exclusion. The uniform finite collision carrier
+   is a proved theorem, not an additional premise. Other pairs are excluded
+   in both orientations; disabled contacts and overlaps stay permitted.
+4. `AlexanderTruncatedChronologyWord` composes phase maps while updating
+   the complete earlier word. It advances the absolute clock inside the
+   SAME certificate. `AlexanderTruncatedChronologyDifferential` derives
+   injectivity, differentiation and unit absolute Jacobian for this map.
+5. `AlexanderTruncatedChronologyCover` constructs finite words from actual
+   free-endpoint trajectories with unique geometric contact pairs. Event
+   cardinality is used only to terminate induction, not to identify events.
+   `AlexanderTruncatedChronologyMeasurability` discharges those helper
+   restrictions almost everywhere, proves a countable conull open cover,
+   and obtains global AE measurability of the same raw representative.
+6. `AlexanderTruncatedMeasuredPartition` takes a disjoint measurable
+   refinement and removes a measurable null hull of the actual exceptional
+   set. Pointwise physical branch equality, the derivative and Jacobian
+   then hold on each source. The sets are not falsely claimed to remain
+   open or to have disjoint images.
+7. `AlexanderTruncatedSignedIntegral` consumes this proved partition and
+   the existing same-representative finite-fiber and null-image theorems.
+   Signed norm-integral summability is established by the integration
+   kernel before exchanging sum and integral; multiplicity is retained.
+
+The final theorem's only explicit hypotheses are `2 <= d`, `0 < epsilon`,
+`1 <= Lambda`, a fixed nonnegative time, and integrability of the real input
+function on full Euclidean configuration volume. `N` and `Gamma` are
+arbitrary natural numbers. There is no nonoverlap, physical-certificate,
+finite-fiber, local-volume, branch-selection or summability premise in the
+capstone. Helper event uniqueness and free endpoints are discharged by
+construction and fixed-time nullity, not silently removed.
+
+The source C-molecule identification and prescribed-history constraints
+remain OPEN. The theorem is for the explicitly constructed particle-count
+gate and does not assert equality with the different printed atom-count
+variant. Full supplied-TeX closure is therefore not claimed. The next
+translation step is the actual particle/component and event/recollision
+correspondence, followed by the prescribed-history count and constraints;
+no user input is requested and the existing full-objective heartbeat stays
+active. All ten new modules, the umbrella and the updated axiom audit pass
+actual-path compilation with trust zero, warnings as errors and automatic
+implicit variables disabled on matching source bytes. The 47 new public
+declarations are registered exactly once in the 265-module, 1,523-declaration
+task inventory. The [twelve strict checks](ALEXANDER_BFK_TRUNCATED_SIGNED_STRICT.json)
+are retained as immutable evidence. All [ten individual real builds](ALEXANDER_BFK_TRUNCATED_SIGNED_BUILDS.json)
+also pass on unchanged matching source bytes. The unchanged full ten-check
+gate exits zero in 634.362 seconds: 10,310 build jobs, 1,654 modules, 1,655
+trust-audited Lean files, 3,428 internal import edges, 10,748 axiom-audited
+declarations and 12,901 blueprint declarations. Only `Classical.choice`,
+`Quot.sound` and `propext` occur. The absent optional examples target is
+explicitly skipped. The [verbatim verification output](ALEXANDER_BFK_TRUNCATED_SIGNED_VERIFY.log)
+and [runner result](ALEXANDER_BFK_TRUNCATED_SIGNED_VERIFY.json) are retained.
+Original TeX files, the verification script and protected parallel modules
+remain unchanged. Current source hashes and all public declarations are
+listed in the inventory and included in the deliverable manifest.
+
+The next bounded carrier step is to give the actual finite collision-time
+graph vertices `Fin N` and edge identities the strict incoming collision
+times. Use `ActualBackwardCollisionWord.exists_eventEquiv` and genuine pair
+uniqueness to build a `FiniteUndirectedMultigraphIso`, not an isomorphism
+inferred from equal counts. Its existing `componentEquiv`,
+`componentVertexEquiv` and `circuitRank_eq` transport literal carriers and
+invariants. Then compare with the existing `cCollisionLineGraph` using
+`TopologicalReduction.segmentPieceEquiv`, collision/event correspondence,
+oriented incidence and line ownership. Closed reduction endpoints versus
+strict incoming words must be matched explicitly. The existing
+`LineCollisionGraph` and topological-reduction APIs can be consumed read-only;
+no protected parallel module, extra bijection field or assumed rank equality
+is an implementation shortcut.
+
 ### Unconditional collision-carrier strengthening after `9309d55`
 
 The seven-module history checkpoint is committed and pushed as

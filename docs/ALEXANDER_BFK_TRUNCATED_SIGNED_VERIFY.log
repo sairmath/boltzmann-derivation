@@ -1,0 +1,654 @@
+[1/10] Full build
+ℹ [8862/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonStepFourRate
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepFourRate.lean:155:0: 'Boltzmann.Estimates.stepFourNonemptySubsetSum_le_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8863/10310] Replayed Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
+info: Boltzmann/Estimates/PageSixtyTwoFinalRateAbsorption.lean:133:0: 'Boltzmann.Estimates.exists_pos_finset_sum_ofReal_rpow_le_ofReal_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoFinalRateAbsorption.lean:134:0: 'Boltzmann.Estimates.exists_pos_finalLayerAllocatedPowers_le_paperTheta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8867/10310] Replayed Boltzmann.Estimates.PageSixtyTwoStepFourRate
+info: Boltzmann/Estimates/PageSixtyTwoStepFourRate.lean:114:0: 'Boltzmann.Estimates.stepFourNonemptySubsetSum_le_paperTheta_of_terminalAbsorption' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8873/10310] Replayed Boltzmann.Molecule.Proposition325ParameterConstruction
+info: Boltzmann/Molecule/Proposition325ParameterConstruction.lean:156:0: 'Boltzmann.Molecule.Proposition325Parameters.ofFixedScales' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Molecule/Proposition325ParameterConstruction.lean:157:0: 'Boltzmann.Molecule.Proposition325Parameters.ofPositiveTimeFixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Molecule/Proposition325ParameterConstruction.lean:158:0: 'Boltzmann.Molecule.Proposition325Dependencies.toInitialLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9126/10310] Replayed Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
+info: Boltzmann/Main/InitialMaxwellianSpatialDensityBoundary.lean:55:0: 'Boltzmann.Main.aeSpatialDensityBound_initial_of_paperSolution_maxwellianEssSupBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9176/10310] Replayed Boltzmann.Estimates.FinalTimeCommonContextBridge
+info: Boltzmann/Estimates/FinalTimeCommonContextBridge.lean:41:0: 'Boltzmann.Estimates.MainEstimateCommonContext.selectedTime_eq_of_tau_eq_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9196/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
+info: Boltzmann/Estimates/PageSixtyTwoCommonRemainderL1Boundary.lean:193:0: 'Boltzmann.Estimates.commonProposition61L1RemainderBoundAt_of_dimension_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9200/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
+info: Boltzmann/Estimates/PageSixtyTwoCommonFinalRateClosure.lean:160:0: 'Boltzmann.Estimates.CommonFinalLayerExplicitBudgetClosureAtRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonFinalRateClosure.lean:161:0: 'Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonFinalRateClosure.lean:162:0: 'Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9201/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean:139:0: 'Boltzmann.Estimates.commonStepTwoLayerSummand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean:140:0: 'Boltzmann.Estimates.commonStepTwoLayerBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean:141:0: 'Boltzmann.Estimates.CommonStepTwoClosureAtRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean:142:0: 'Boltzmann.Estimates.CommonStepTwoPointwiseThresholdAtRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean:143:0: 'Boltzmann.Estimates.commonStepTwoClosureAtRate_of_pointwiseThreshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean:144:0: 'Boltzmann.Estimates.commonStepTwoLayerBudget_le_epsilonPower_of_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean:145:0: 'Boltzmann.Estimates.RepresentationNeutralMainEstimates.layerErrorNorm_le_epsilonPower_of_commonStepTwoClosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9202/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
+info: Boltzmann/Estimates/PageSixtyTwoCommonTerminalRate.lean:136:0: 'Boltzmann.Estimates.commonFinalOneParticleGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonTerminalRate.lean:137:0: 'Boltzmann.Estimates.commonFinalMassBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonTerminalRate.lean:138:0: 'Boltzmann.Estimates.commonFinalStepThreeBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonTerminalRate.lean:139:0: 'Boltzmann.Estimates.commonFinalStepFiveBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonTerminalRate.lean:140:0: 'Boltzmann.Estimates.commonFinalStepThreeBudget_mono_to_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonTerminalRate.lean:141:0: 'Boltzmann.Estimates.commonFinalStepFiveBudget_mono_to_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonTerminalRate.lean:142:0: 'Boltzmann.Estimates.commonFinalStepThreeBudget_le_epsilonPower_of_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonTerminalRate.lean:143:0: 'Boltzmann.Estimates.commonFinalStepFiveBudget_le_epsilonPower_of_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9203/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
+info: Boltzmann/Estimates/PageSixtyTwoCommonFinalRateAllocation.lean:178:0: 'Boltzmann.Estimates.commonFinalLayerStepOneBudget_le_paperTheta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonFinalRateAllocation.lean:179:0: 'Boltzmann.Estimates.commonFinalLayerStepFourBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonFinalRateAllocation.lean:180:0: 'Boltzmann.Estimates.commonFinalLayerExplicitBudget_eq_rateComponents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonFinalRateAllocation.lean:181:0: 'Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonFinalRateAllocation.lean:182:0: 'Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation.to_explicitBudgetClosureAtPaperTheta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9204/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonFinalRateConstructors
+info: Boltzmann/Estimates/PageSixtyTwoCommonFinalRateConstructors.lean:169:0: 'Boltzmann.Estimates.commonFinalLayerStepFourBudget_le_epsilonPower_of_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonFinalRateConstructors.lean:170:0: 'Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation.of_scalarBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9205/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepFiveLogRate.lean:238:0: 'Boltzmann.Estimates.exists_pos_ennreal_const_mul_absLog_rpow_mul_rpow_le_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepFiveLogRate.lean:239:0: 'Boltzmann.Estimates.commonFinalStepFiveBudget_terminal_le_of_logPowerScalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepFiveLogRate.lean:240:0: 'Boltzmann.Estimates.exists_pos_commonFinalStepFiveBudget_terminal_le_epsilonPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9206/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonStepFourLogRate
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepFourLogRate.lean:259:0: 'Boltzmann.Estimates.exists_pos_logCap_twoGapBinomial_le_epsilonPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepFourLogRate.lean:260:0: 'Boltzmann.Estimates.commonFinalLayerStepFourTerminalBinomial_le_of_logCapScalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepFourLogRate.lean:261:0: 'Boltzmann.Estimates.exists_pos_commonFinalLayerStepFourTerminalBinomial_le_epsilonPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9207/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonStepThreeLogRate
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepThreeLogRate.lean:243:0: 'Boltzmann.Estimates.exists_pos_terminalTensorLogCap_le_epsilonPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepThreeLogRate.lean:244:0: 'Boltzmann.Estimates.commonFinalStepThreeBudget_terminal_le_of_logCapScalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepThreeLogRate.lean:245:0: 'Boltzmann.Estimates.exists_pos_commonFinalStepThreeBudget_terminal_le_epsilonPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9208/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonStepTwoLogRate
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepTwoLogRate.lean:144:0: 'Boltzmann.Estimates.commonStepTwoPointwiseThresholdAtRate_of_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepTwoLogRate.lean:145:0: 'Boltzmann.Estimates.commonStepTwoClosureAtRate_of_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9209/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean:538:0: 'Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_boundedWidth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean:539:0: 'Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_fixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9210/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCombinedCommonRateThreshold
+info: Boltzmann/Estimates/PageSixtyTwoCombinedCommonRateThreshold.lean:165:0: 'Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_boundedWidth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCombinedCommonRateThreshold.lean:166:0: 'Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_fixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9211/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonPaperRateThreshold
+info: Boltzmann/Estimates/PageSixtyTwoCommonPaperRateThreshold.lean:168:0: 'Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_boundedWidth_paperRates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonPaperRateThreshold.lean:169:0: 'Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_fixedScales_paperRates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9212/10310] Replayed Boltzmann.Estimates.PageSixtyTwoCommonPaperRateConsumer
+info: Boltzmann/Estimates/PageSixtyTwoCommonPaperRateConsumer.lean:344:0: 'Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_boundedWidth_of_remainderL1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonPaperRateConsumer.lean:345:0: 'Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_fixedScales_of_remainderL1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonPaperRateConsumer.lean:346:0: 'Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_boundedWidth_of_remainderL1_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoCommonPaperRateConsumer.lean:347:0: 'Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_fixedScales_of_remainderL1_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9213/10310] Replayed Boltzmann.Estimates.PageSixtyTwoStepTwoRateLegacyCommonBridge
+info: Boltzmann/Estimates/PageSixtyTwoStepTwoRateLegacyCommonBridge.lean:97:0: 'Boltzmann.Estimates.commonStepTwoLayerSummand_legacy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoStepTwoRateLegacyCommonBridge.lean:98:0: 'Boltzmann.Estimates.commonStepTwoLayerBudget_legacy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoStepTwoRateLegacyCommonBridge.lean:99:0: 'Boltzmann.Estimates.stepTwoClosureAtRate_legacy_iff_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoStepTwoRateLegacyCommonBridge.lean:100:0: 'Boltzmann.Estimates.stepTwoPointwiseThresholdAtRate_legacy_iff_common' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9215/10310] Replayed Boltzmann.Estimates.PageSixtyTwoStepThreeLogRate
+info: Boltzmann/Estimates/PageSixtyTwoStepThreeLogRate.lean:134:0: 'Boltzmann.Estimates.finalStepThreeBudget_terminal_le_of_logCapScalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoStepThreeLogRate.lean:135:0: 'Boltzmann.Estimates.exists_pos_finalStepThreeBudget_terminal_le_epsilonPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9216/10310] Replayed Boltzmann.Estimates.PageSixtyTwoStepFourLogRate
+info: Boltzmann/Estimates/PageSixtyTwoStepFourLogRate.lean:148:0: 'Boltzmann.Estimates.finalLayerStepFourTerminalBinomial_le_of_logCapScalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoStepFourLogRate.lean:149:0: 'Boltzmann.Estimates.exists_pos_finalLayerStepFourTerminalBinomial_le_epsilonPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9217/10310] Replayed Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
+info: Boltzmann/Estimates/PageSixtyTwoStepFiveLogRate.lean:158:0: 'Boltzmann.Estimates.finalStepFiveBudget_terminal_le_of_logPowerScalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoStepFiveLogRate.lean:159:0: 'Boltzmann.Estimates.exists_pos_finalStepFiveBudget_terminal_le_epsilonPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9225/10310] Replayed Boltzmann.Estimates.PageSixtyTwoFinalRateAllocationLegacyCommonBridge
+info: Boltzmann/Estimates/PageSixtyTwoFinalRateAllocationLegacyCommonBridge.lean:86:0: 'Boltzmann.Estimates.commonFinalLayerStepFourBudget_legacy_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoFinalRateAllocationLegacyCommonBridge.lean:87:0: 'Boltzmann.Estimates.FinalLayerPaperRateAllocation.toCommon' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9228/10310] Replayed Boltzmann.Estimates.PageSixtyTwoTerminalRateLegacyCommonBridge
+info: Boltzmann/Estimates/PageSixtyTwoTerminalRateLegacyCommonBridge.lean:92:0: 'Boltzmann.Estimates.commonFinalOneParticleGap_legacy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoTerminalRateLegacyCommonBridge.lean:93:0: 'Boltzmann.Estimates.commonFinalMassBound_legacy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoTerminalRateLegacyCommonBridge.lean:94:0: 'Boltzmann.Estimates.commonFinalStepThreeBudget_legacy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PageSixtyTwoTerminalRateLegacyCommonBridge.lean:95:0: 'Boltzmann.Estimates.commonFinalStepFiveBudget_legacy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9254/10310] Replayed Boltzmann.Estimates.PositiveTimeCommonContextFamily
+info: Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean:419:0: 'Boltzmann.Estimates.CommonPositiveTimeContextFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean:420:0: 'Boltzmann.Estimates.CommonPositiveTimeAnalyticInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean:421:0: 'Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean:422:0: 'Boltzmann.Estimates.CommonPositiveTimeCoreAnalyticInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean:423:0: 'Boltzmann.Estimates.CommonPositiveTimeAnalyticInputs.toCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean:424:0: 'Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_coreAnalyticInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9255/10310] Replayed Boltzmann.Estimates.PositiveTimeCommonContextFamilyConstruction
+info: Boltzmann/Estimates/PositiveTimeCommonContextFamilyConstruction.lean:98:0: 'Boltzmann.Estimates.CommonPositiveTimeContextFamily.ofFixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9265/10310] Replayed Boltzmann.Estimates.Proposition518Equation579FixedNAmbientMeasurability
+info: Boltzmann/Estimates/Proposition518Equation579FixedNAmbientMeasurability.lean:273:0: 'Boltzmann.Estimates.measurable_equation579FixedNTailCoverageIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579FixedNAmbientMeasurability.lean:274:0: 'Boltzmann.Estimates.measurable_equation579FixedNRealCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579FixedNAmbientMeasurability.lean:275:0: 'Boltzmann.Estimates.measurable_tsum_equation579FixedNRealCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9270/10310] Replayed Boltzmann.Estimates.Proposition518Equation579H0FactorThroughObstruction
+info: Boltzmann/Estimates/Proposition518Equation579H0FactorThroughObstruction.lean:127:0: 'Boltzmann.Estimates.equation579TensorRealFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0FactorThroughObstruction.lean:128:0: 'Boltzmann.Estimates.equation579AmbientCoverageResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0FactorThroughObstruction.lean:129:0: 'Boltzmann.Estimates.equation579AmbientSeriesSum_eq_tensorFactor_mul_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0FactorThroughObstruction.lean:130:0: 'Boltzmann.Estimates.not_factorsThrough_equation579AmbientSeriesSum_of_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9271/10310] Replayed Boltzmann.Estimates.Proposition518Equation579H0FilteredAmbientIntegralTsum
+info: Boltzmann/Estimates/Proposition518Equation579H0FilteredAmbientIntegralTsum.lean:728:0: 'Boltzmann.Estimates.integrable_equation579H0FilteredFixedNRealCoefficientSum_of_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0FilteredAmbientIntegralTsum.lean:729:0: 'Boltzmann.Estimates.integrable_equation579H0FilteredAmbientSeriesSum_of_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0FilteredAmbientIntegralTsum.lean:730:0: 'Boltzmann.Estimates.integrable_equation579H0FilteredAmbientSeriesPrintedSum_of_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0FilteredAmbientIntegralTsum.lean:731:0: 'Boltzmann.Estimates.hasSum_integral_equation579H0FilteredFixedNRealCoefficientSum_eq_ambientSeriesSum_of_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0FilteredAmbientIntegralTsum.lean:732:0: 'Boltzmann.Estimates.hasSum_integral_equation579H0FilteredFixedNRealCoefficientSum_eq_printed_of_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9272/10310] Replayed Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean:294:0: 'Boltzmann.Estimates.equation579H1_subset_H0_of_h0Candidate_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean:295:0: 'Boltzmann.Estimates.equation579H0RestrictedExternalIndicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean:296:0: 'Boltzmann.Estimates.equation579PaperOutsideH0CrossIndicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean:297:0: 'Boltzmann.Estimates.equation579PaperExternalIndicator_eq_h0Restricted_mul_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean:298:0: 'Boltzmann.Estimates.equation579PaperExternalIndicator_le_h0Restricted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean:299:0: 'Boltzmann.Estimates.grandCanonicalWeightedEquation579H0RestrictedCoverageSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean:300:0: 'Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean:301:0: 'Boltzmann.Estimates.equation579H0RestrictedAmbientSeriesCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean:302:0: 'Boltzmann.Estimates.equation579H0RestrictedAmbientSeriesCoefficient_factorsThrough' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9274/10310] Replayed Boltzmann.Estimates.Proposition518Equation579H0RestrictedSelectedMajorant
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedSelectedMajorant.lean:327:0: 'Boltzmann.Estimates.equation579AmbientSeriesRealCoefficient_eq_h0Local_mul_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedSelectedMajorant.lean:328:0: 'Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedSelectedMajorant.lean:329:0: 'Boltzmann.Estimates.equation579H0RestrictedSelectedMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedSelectedMajorant.lean:330:0: 'Boltzmann.Estimates.equation579H0RestrictedSelectedMajorant_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedSelectedMajorant.lean:331:0: 'Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_le_selectedMajorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9275/10310] Replayed Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedWeightedMajorant.lean:222:0: 'Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedWeightedMajorant.lean:223:0: 'Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedWeightedMajorant.lean:224:0: 'Boltzmann.Estimates.equation579H0RestrictedSelectedMajorant_ae_le_weightedSelectedMajorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedWeightedMajorant.lean:225:0: 'Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_ae_le_weightedSelectedMajorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9279/10310] Replayed Boltzmann.Estimates.Proposition518Equation579MoleculeWeightedSelectedFactor
+info: Boltzmann/Estimates/Proposition518Equation579MoleculeWeightedSelectedFactor.lean:207:0: 'Boltzmann.Estimates.Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge.rpow_mul_weightedSelectedFactor_le_initialLinkFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579MoleculeWeightedSelectedFactor.lean:209:0: 'Boltzmann.Estimates.rpow_mul_weightedSelectedFactor_le_initialLinkFactor_of_endpointForest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9280/10310] Replayed Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedMoleculeAggregate.lean:277:0: 'Boltzmann.Estimates.Equation579RetainedMoleculeTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedMoleculeAggregate.lean:279:0: 'Boltzmann.Estimates.equation579H0RetainedMoleculeBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedMoleculeAggregate.lean:281:0: 'Boltzmann.Estimates.equation579H0RetainedMoleculeInitialLinkFactorSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedMoleculeAggregate.lean:283:0: 'Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant_le_retainedMoleculeInitialLinkFactorSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedMoleculeAggregate.lean:285:0: 'Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_ae_le_retainedMoleculeInitialLinkFactorSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9281/10310] Replayed Boltzmann.Estimates.Proposition518Equation579H0RestrictedTensorMoleculeAggregate
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedTensorMoleculeAggregate.lean:322:0: 'Boltzmann.Estimates.equation579H0LocalTensorRealFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedTensorMoleculeAggregate.lean:323:0: 'Boltzmann.Estimates.equation579H0TensorMoleculeInitialLinkFactorSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedTensorMoleculeAggregate.lean:324:0: 'Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient_le_tensor_mul_rpow_of_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedTensorMoleculeAggregate.lean:326:0: 'Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant_le_tensor_mul_retainedMoleculeSum_of_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0RestrictedTensorMoleculeAggregate.lean:328:0: 'Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_ae_le_tensor_mul_retainedMoleculeSum_of_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9284/10310] Replayed Boltzmann.Estimates.Proposition518Equation579SelectedForestLocalMass
+info: Boltzmann/Estimates/Proposition518Equation579SelectedForestLocalMass.lean:921:0: 'Boltzmann.Estimates.equation579RankedForestCloseIntegrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579SelectedForestLocalMass.lean:922:0: 'Boltzmann.Estimates.lintegral_rankedForestCloseIntegrand_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579SelectedForestLocalMass.lean:923:0: 'Boltzmann.Estimates.equation579SelectedRankedForestCertificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579SelectedForestLocalMass.lean:924:0: 'Boltzmann.Estimates.lintegral_equation579H0SelectedCloseProduct_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9285/10310] Replayed Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean:555:0: 'Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient_eq_fAZeroTensor_mul_coverageToReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean:557:0: '_private.Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption.0.Boltzmann.Estimates.lintegral_equation579H0LocalAmbientSeriesRealCoefficient_mul_selectedClose_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean:559:0: 'Boltzmann.Estimates.lintegral_ofReal_equation579H0LocalAmbientSeriesRealCoefficient_mul_selectedClose_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean:561:0: 'Boltzmann.Estimates.equation579H0SelectedPreAbsorptionIntegralSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean:562:0: 'Boltzmann.Estimates.equation579H0SelectedPreAbsorptionMixedPowerSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean:563:0: 'Boltzmann.Estimates.equation579H0SelectedPreAbsorptionIntegralSum_le_mixedPowerSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean:565:0: 'Boltzmann.Estimates.lintegral_equation579H0FAZeroTensor_mul_coverage_mul_selectedClose_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9287/10310] Replayed Boltzmann.Estimates.Proposition518Equation579H0SelectedForestMixedPowerCompression
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean:578:0: 'Boltzmann.Estimates.equation579_sum_certifiedOutput_rpow_selected_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean:579:0: 'Boltzmann.Estimates.equation579_possibleEdges_card_le_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean:580:0: 'Boltzmann.Estimates.equation579_particleSupport_card_le_two_mul_selected_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean:581:0: 'Boltzmann.Estimates.equation579_H0_card_eq_H1_card_add_particleSupport_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean:582:0: 'Boltzmann.Estimates.equation579_H0_card_le_H1_card_add_two_mul_selected_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean:583:0: 'Boltzmann.Estimates.equation579_selected_nonempty_of_retained_of_H1_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean:584:0: 'Boltzmann.Estimates.equation579_sum_retained_empty_H1_rpow_selected_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean:585:0: 'Boltzmann.Estimates.equation579_sum_H1_retained_mixed_rpow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9288/10310] Replayed Boltzmann.Estimates.Proposition518Equation579WeightedOuterLogSqAbsorption
+info: Boltzmann/Estimates/Proposition518Equation579WeightedOuterLogSqAbsorption.lean:243:0: 'Boltzmann.Estimates.exists_pos_logCap_mixedWeightedOuter_le_epsilonPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9289/10310] Replayed Boltzmann.Estimates.Proposition518Equation579H0SelectedForestMixedPowerRate
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerRate.lean:212:0: 'Boltzmann.Estimates.equation579H0SelectedPreAbsorptionMixedPowerSum_le_weightedOuter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerRate.lean:213:0: 'Boltzmann.Estimates.exists_pos_equation579H0SelectedPreAbsorptionMixedPowerSum_le_epsilonPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10092/10310] Replayed Boltzmann.Main.CommonClosedTimeContextFamily
+info: Boltzmann/Main/CommonClosedTimeContextFamily.lean:235:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonClosedTimeContextFamily.lean:236:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_coreAnalyticInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonClosedTimeContextFamily.lean:237:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_initial_eq_of_coreAnalyticInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10093/10310] Replayed Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
+info: Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean:362:0: 'Boltzmann.Main.truncatedCorrelation_zero_eq_proposition325LayerZeroCumulantExpansion_of_initialTotalErrorZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean:363:0: 'Boltzmann.Main.truncatedCorrelation_zero_eq_proposition325LayerZeroCumulantExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean:364:0: 'Boltzmann.Main.ofReal_proposition325LayerZeroCumulantExpansion_symm_ae_eq_initialSeries_of_initialTotalErrorZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean:365:0: 'Boltzmann.Main.ofReal_proposition325LayerZeroCumulantExpansion_symm_ae_eq_initialSeries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean:366:0: 'Boltzmann.Main.initialSeriesZeroTimeCorrelationBound_iff_proposition325LayerZeroCumulantExpansionBound_of_initialTotalErrorZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean:367:0: 'Boltzmann.Main.initialSeriesZeroTimeCorrelationBound_iff_proposition325LayerZeroCumulantExpansionBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean:368:0: 'Boltzmann.Main.zeroTimeCorrelationBound_iff_proposition325LayerZeroCumulantExpansionBound_of_representationNeutralConsumerView' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10094/10310] Replayed Boltzmann.Main.CommonClosedTimeTerminalAggregateBoundary
+info: Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean:264:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean:265:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_coreAnalyticInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean:266:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_initial_eq_of_coreAnalyticInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10116/10310] Replayed Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer.lean:385:0: 'Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer.lean:387:0: 'Boltzmann.Main.equation579H0FAZeroCumulantMoleculeMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer.lean:388:0: 'Boltzmann.Main.proposition518LayerZeroNonemptyCumulantMajorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer.lean:389:0: 'Boltzmann.Main.exists_pos_abs_cumulant_ae_le_H0FAZeroTensorMoleculeMajorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer.lean:391:0: 'Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_majorantIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer.lean:392:0: 'Boltzmann.Main.correlationErrorL1_zero_le_H0MajorantIntegral_add_excludedOverlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10118/10310] Replayed Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate.lean:216:0: 'Boltzmann.Main.exists_pos_lintegral_productDensity_compl_nonoverlapSet_le_rpow_of_aeSpatialDensityBound_of_cast_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate.lean:217:0: 'Boltzmann.Main.exists_pos_lintegral_initialProduct_compl_nonoverlapSet_le_rpow_of_paperSolution_maxwellianEssSupBound_of_cast_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate.lean:218:0: 'Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_allH0FAZeroCumulantMoleculeMajorantIntegral_add_rpow_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10120/10310] Replayed Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge
+info: Boltzmann/Main/Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge.lean:122:0: 'Boltzmann.Main.proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt_iff_concreteSignedAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge.lean:124:0: 'Boltzmann.Main.proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt_of_concreteSigned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge.lean:126:0: 'Boltzmann.Main.all_nonempty_H0TensorAmbientSeriesCumulantRepresentations_of_concreteSigned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10122/10310] Replayed Boltzmann.Main.Proposition518Equation579H0SelectedForestPreAbsorptionThreshold
+info: Boltzmann/Main/Proposition518Equation579H0SelectedForestPreAbsorptionThreshold.lean:148:0: 'Boltzmann.Main.exists_pos_lintegral_equation579H0FAZeroTensor_mul_coverage_mul_selectedClose_le_fixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0SelectedForestPreAbsorptionThreshold.lean:150:0: 'Boltzmann.Main.exists_pos_equation579H0SelectedPreAbsorptionIntegralSum_le_mixedPowerSum_fixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10125/10310] Replayed Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
+info: Boltzmann/Main/Proposition518RepresentationNeutralRawAggregateBoundary.lean:429:0: 'Boltzmann.Main.layerZeroCumulantExpansionBoundaryIntegral_le_gap_add_excludedOverlap_of_initialApproximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518RepresentationNeutralRawAggregateBoundary.lean:430:0: 'Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_initialApproximation_of_rawAggregate_of_aeSpatialDensityBound_fixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518RepresentationNeutralRawAggregateBoundary.lean:431:0: 'Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_representationNeutralConsumerView_of_rawAggregate_of_aeSpatialDensityBound_fixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518RepresentationNeutralRawAggregateBoundary.lean:432:0: 'Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_commonContext_of_rawAggregate_of_aeSpatialDensityBound_fixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10126/10310] Replayed Boltzmann.Main.CommonClosedTimeTerminalRawAggregateBoundary
+info: Boltzmann/Main/CommonClosedTimeTerminalRawAggregateBoundary.lean:446:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalRawAggregate_of_initialAESpatialDensityBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonClosedTimeTerminalRawAggregateBoundary.lean:447:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonClosedTimeTerminalRawAggregateBoundary.lean:448:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonClosedTimeTerminalRawAggregateBoundary.lean:449:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalRawAggregate_of_initialAESpatialDensityBound_of_coreAnalyticInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonClosedTimeTerminalRawAggregateBoundary.lean:450:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound_of_coreAnalyticInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonClosedTimeTerminalRawAggregateBoundary.lean:451:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10132/10310] Replayed Boltzmann.Main.CommonPositiveTimeGlobalMaxwellianAnalyticReduction
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:561:0: 'Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:562:0: 'Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeAnalyticInputs_of_maxwellianEssSupBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:563:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_analyticInputsWithoutMaxwellian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:564:0: 'Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:565:0: 'Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:566:0: 'Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:567:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:568:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:569:0: 'Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:570:0: 'Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder.toCommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian_of_dimension_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:571:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean:572:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10144/10310] Replayed Boltzmann.Main.PositiveTimeLegacyCommonBridge
+info: Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean:445:0: 'Boltzmann.Main.PositiveTimeContextFamily.toCommon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean:446:0: 'Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean:447:0: 'Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean:448:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_legacyContextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean:449:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_legacyContextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean:450:0: 'Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean:451:0: 'Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder.toCommon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean:452:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_legacyContextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean:453:0: 'Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_legacyContextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10154/10310] Replayed Boltzmann.Main.Proposition518Equation579FullTensorAmbientSeriesCumulantBoundary
+info: Boltzmann/Main/Proposition518Equation579FullTensorAmbientSeriesCumulantBoundary.lean:229:0: 'Boltzmann.Main.Proposition518Equation579FullTensorAmbientSeriesCumulantRepresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579FullTensorAmbientSeriesCumulantBoundary.lean:230:0: 'Boltzmann.Main.proposition518LayerZeroFullTensorAmbientSeriesExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579FullTensorAmbientSeriesCumulantBoundary.lean:231:0: 'Boltzmann.Main.proposition518LayerZeroFullTensorAmbientSeriesExpansion_ae_eq_cumulantExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579FullTensorAmbientSeriesCumulantBoundary.lean:232:0: 'Boltzmann.Main.hasSum_integral_fixedNFullTensorCoefficient_eq_cumulant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579FullTensorAmbientSeriesCumulantBoundary.lean:233:0: 'Boltzmann.Main.Proposition518LayerZeroFullTensorAmbientSeriesExpansionBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579FullTensorAmbientSeriesCumulantBoundary.lean:234:0: 'Boltzmann.Main.initialSeriesZeroTimeCorrelationBound_iff_fullTensorAmbientSeriesExpansionBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10157/10310] Replayed Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMajorantIntegral
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMajorantIntegral.lean:399:0: 'Boltzmann.Main.equation579AllNonemptyH0RetainedBranchCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMajorantIntegral.lean:400:0: 'Boltzmann.Main.proposition518LayerZeroAllH0FAZeroCumulantMajorant_le_fullTensor_mul_retainedBranchCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMajorantIntegral.lean:402:0: 'Boltzmann.Main.lintegral_proposition518LayerZeroAllH0FAZeroCumulantMajorant_le_ofReal_retainedBranchCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMajorantIntegral.lean:404:0: 'Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_allH0FAZeroRetainedBranchCount_add_rpow_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10158/10310] Replayed Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantConcreteSignedTerminal
+info: Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantConcreteSignedTerminal.lean:126:0: 'Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_allH0FAZeroRetainedBranchCount_add_rpow_of_concreteSigned_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10159/10310] Replayed Boltzmann.Main.Proposition518Equation579H0SelectedForestRateThreshold
+info: Boltzmann/Main/Proposition518Equation579H0SelectedForestRateThreshold.lean:92:0: 'Boltzmann.Main.exists_pos_equation579H0SelectedPreAbsorptionIntegralSum_le_epsilonPower_fixedScales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [10163/10310] Replayed Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
+info: Boltzmann/Main/Proposition518RepresentationNeutralZeroTimeBridge.lean:160:0: 'Boltzmann.Main.correlationErrorL1_zero_le_layerZeroCumulantExpansionGapL1_add_excludedOverlap_of_initialClauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Boltzmann/Main/Proposition518RepresentationNeutralZeroTimeBridge.lean:161:0: 'Boltzmann.Main.correlationErrorL1_zero_le_layerZeroCumulantExpansionGapL1_add_excludedOverlap_of_representationNeutralConsumerView' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [10301/10310] Built Boltzmann.HardSphere.AlexanderTruncatedWindowRecognition (61s)
+✔ [10302/10310] Built Boltzmann.HardSphere.AlexanderTruncatedOneRecognition (57s)
+✔ [10303/10310] Built Boltzmann.HardSphere.AlexanderTruncatedChronologyWord (57s)
+✔ [10304/10310] Built Boltzmann.HardSphere.AlexanderTruncatedChronologyDifferential (70s)
+✔ [10305/10310] Built Boltzmann.HardSphere.AlexanderTruncatedChronologyCover (70s)
+✔ [10306/10310] Built Boltzmann.HardSphere.AlexanderTruncatedChronologyMeasurability (59s)
+✔ [10307/10310] Built Boltzmann.HardSphere.AlexanderTruncatedMeasuredPartition (68s)
+✔ [10308/10310] Built Boltzmann.HardSphere.AlexanderTruncatedSignedIntegral (57s)
+✔ [10309/10310] Built Boltzmann (63s)
+Build completed successfully (10310 jobs).
+[2/10] Generated umbrella imports
+Umbrella import check passed (1654 modules).
+[3/10] Incomplete-proof and trust audit
+Trust audit passed (1655 Lean files).
+[4/10] Import DAG and layer boundaries
+Import-layer check passed (1654 modules, 3428 internal edges).
+[5/10] Public theorem axiom audit
+Axiom audit passed (10748 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).
+[6/10] English-only project documentation
+English-documentation check passed (22 files).
+[7/10] Documentation links and declaration deep links
+Documentation-link check passed (22 files, 1639 local links).
+[8/10] Blueprint declaration existence
+Blueprint declaration check passed (12901 declarations).
+[9/10] Explicit trust-device compilation
+No Boltzmann/Examples.lean yet; skipping the explicit examples target.
+[10/10] Generated and dependency-file cleanliness
+All local verification checks passed.

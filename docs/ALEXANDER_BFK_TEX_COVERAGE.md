@@ -29,7 +29,7 @@ on exceptional singular initial states are not a completion route.
 | Alexander (1): all listed dynamics exist AE | `modifiedDynamicsWellDefinedAE_of_dimension_diameter` gives physical construction and arbitrary-certificate uniqueness. `alexanderTruncatedHistoryDynamicsWellDefinedAE` instantiates it with a concrete history-local rule whose finite word is independent of future extension. This bypasses the incompatible old first-band oracle without assuming it. Source C-molecule identification is still separate; the existing oracle counterexample is not a claim that physical dynamics fail to exist. |
 | Alexander (2): E/O coincidence and operator identity | Actual E separation and ordinary realization are proved. `alexanderExtendedOriginalFlowOperatorReal_ae_eq` strictly proves the same-invariant-E signed fiber operator equals the actual backward original group pullback, zero-extended from the literal non-strict nonoverlap carrier, in ambient volume for every supported real input. No integrability premise is needed. Null images of BOTH actual maps justify the comparison. |
 | Alexander (3): E flow and signed operator semigroup | Actual reverse-word decoding, construction from the exact collision carrier, finite fibers, and the signed all-preimage semigroup have passed strict compilation. The same invariant E representative is used throughout. No summability premise is inserted. No semigroup is asserted for history-dependent truncated dynamics. |
-| Alexander (4): E/truncated transfer integral preservation | `integrable_integral_alexanderExtendedInvariantFlowOperatorReal` strictly proves signed integrability and the exact all-preimage integral identity for the SAME invariant E representative on full ambient volume. Its disjoint measurable refinement, actual Jacobians, finite fibers and null images are derived, not assumed. The source-exact truncated analogue remains. Invariant E and computational modified fibers are not identified merely by AE equality. |
+| Alexander (4): E/truncated transfer integral preservation | `integrable_integral_alexanderExtendedInvariantFlowOperatorReal` proves the exact signed E identity. `integrable_integral_alexanderTruncatedHistoryFlowOperatorReal` now passes strict compilation for the SAME concrete particle-count truncated representative on full ambient volume. Its actual history-sensitive recognition, countable conull coverage, disjoint measurable refinement and genuine Jacobians are proved; same-representative finite fibers and null images are consumed, not assumed. The explicit hypotheses are dimension at least two, positive diameter, `1 <= Lambda`, nonnegative time and integrability. Identifying this rule with the source C-molecule semantics remains separate. No fibers are identified merely by raw-map AE equality. |
 | Alexander (5): truncated cluster/recollision bounds | Exact collision-graph components now satisfy both bounds by actual one-event induction. For every realized word of the concrete history rule, the invariant is a theorem, and event positions have a physical collision-time equivalence preserving pairs. The comparison to layered source C-molecule components and their bond-based recollision count remains. Particle count is explicit; no equality with the literal printed atom-count variant is asserted. |
 
 ## Active implementation sequence
@@ -46,15 +46,20 @@ on exceptional singular initial states are not a completion route.
    AE measurability, SAME-representative null images, signed input-AE
    congruence, disjoint measurable refinement, signed integrability and
    the exact integral theorem now pass strict compilation. The supported
-   signed E/O identity also passes. Next is the source-exact truncated analogue.
+   signed E/O identity also passes. The concrete history-dependent truncated
+   analogue now passes strict compilation as well; its source C-molecule
+   identification remains separate.
    Countable smooth covers alone do not prove measurable selection for
    an arbitrary governing rule.
 4. Complete the source-exact truncated/prescribed semantic invariants.
    A concrete physical-history rule, its exact word independence, component
    induction and sharper actual collision count are now implemented. Open
    local chronology domains retain different enabled-pair sets before and
-   after the event. Next prove physical recognition, the countable cover
-   and signed integration, as well as the source C-molecule comparison.
+   after the event. Both directions of physical recognition, exact evolving
+   histories at absolute clocks, the finite physical chronology cover,
+   countable conull refinement, global AE measurability and signed integration
+   now pass strict compilation. Next is the source C-molecule carrier/rank
+   comparison and the prescribed-history count and constraints.
    The BFK source aggregation below distinguishes the proved corrected
    count theorem from source defects. Counterexamples must be distinguished
    from proved corrected statements and unfinished main conclusions.
@@ -66,6 +71,14 @@ hashes are inventoried; immutable validation evidence is retained in the
 source/handoff record. Future drafts are not verified theorems until
 their own checks pass. The ten-minute heartbeat is active for this FULL
 objective and must not stop at this incremental checkpoint.
+
+The ten-module concrete truncated analytic checkpoint likewise passes
+twelve actual-path strict checks, ten individual real builds, exact-once
+registration for 47 new public declarations and the unchanged full
+ten-check verification gate. The latter exits zero in 634.362 seconds;
+immutable evidence and all source hashes are retained in the source/handoff
+record. This closes the analytic argument for the specified concrete rule,
+not the remaining source carrier identification or prescribed constraints.
 
 The subsequent first-band obstruction has nine public declarations and
 passes all three actual-path strict checks, its individual real build and
