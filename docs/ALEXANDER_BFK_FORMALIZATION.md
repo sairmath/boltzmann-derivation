@@ -10,6 +10,99 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Actual incoming collision graph after `bcafbd6`
+
+The history-dependent signed integral checkpoint is committed and pushed as
+`bcafbd6d99e0555f1014aa26c1f59a68c3fe0bb5`, with both identities
+`sairmath <math@sair.foundation>`. The next translation step uses actual
+particle and event carriers for the preliminary lemma and part (5) of
+`Alexander.tex`:
+
+1. `AlexanderClusterGraphTransport` restricts a genuine multigraph
+   isomorphism to the literal particles and collision identities of a
+   component. It proves both carrier equivalences first, and only then
+   transports cardinalities, integral Euler excess, both gate branches
+   and the cluster invariant. Repeated collisions are not collapsed.
+2. `AlexanderIncomingCollisionGraph` takes vertices `Fin N` and edges
+   `{t : NNReal // CollisionAt epsilon trajectory t and t < T}`. Its
+   endpoints are the actual unordered colliding pair. The physical
+   `eq_or_swap` theorem proves independence of the chosen oriented
+   witness. The existing actual-word event equivalence constructs a
+   `FiniteUndirectedMultigraphIso` which fixes EVERY particle label and
+   preserves actual event pairs and oriented collision witnesses.
+3. `AlexanderIncomingCollisionBounds` derives finiteness from the actual
+   certificate's proved unconditional collision bound. It transports the
+   invariant to the real incoming graph, proves the particle cap and
+   nonnegative collision-minus-particle-plus-one bound on each component,
+   and proves the global `N - 1 + Gamma * N` count. The governing Boolean
+   and the next genuine physical collision are characterized by the two
+   numerical branches on this strictly earlier graph.
+4. `AlexanderIncomingReductionEvents` restricts the existing topological
+   reduction's atom/event equivalence to precisely those C-atoms whose
+   actual event time is less than `T`, for `T` within the reduction horizon.
+   It proves forward and inverse event-time preservation. At the horizon,
+   an unfiltered equivalence is also proved with the explicit hypothesis
+   that the terminal time is collision-free. No finite-carrier premise is
+   needed for these source event equivalences.
+5. `AlexanderReductionLineParticles` reads an edge's physical particle
+   from its genuinely corresponding maximal piece and proves constancy
+   on the kernel of `lineOfEdge`. Quotient descent, arbitrary-edge
+   evaluation and uniqueness make the resulting `lineParticle` independent
+   of representative choices. Its exact range is the particles of the
+   represented maximal pieces; no bijection field is assumed.
+6. `AlexanderReductionLineSurjectivity` constructs, for ANY raw trajectory
+   and particle, the actual global maximal free-flight piece containing
+   time zero. It is the order-connected component of zero in the exact
+   affine-agreement locus. Any larger piece contains zero and therefore
+   has the same velocity and position intercept. Its closure meets every
+   nonnegative horizon. For an arbitrary raw trajectory this piece may
+   be a singleton, as permitted by the existing exact piece definition;
+   no positive-duration condition is claimed without physical hypotheses.
+   The genuine segment/piece correspondence then
+   proves that `lineParticle` covers every particle. The resulting count
+   inequality is a consequence of that surjection, not a proposed bijection.
+
+The generic graph lemmas require an actual word and finite edge carrier
+only where their signatures say so. The certificate capstones supply
+both by theorem: their only additional explicit hypothesis is
+`1 <= Lambda`. The existing physical certificate retains `2 <= d`,
+positive diameter, Euclidean admissibility, free flight and the exact
+governing collision iff. No nonoverlap, regular-initial-state, externally
+supplied word, cluster bound or graph isomorphism is an extra premise.
+They do not assert existence of certificates at singular initial states.
+
+The time convention includes collisions at zero when `T > 0` and excludes
+collisions at `T`. This differs from the CLOSED event carrier of
+`TopologicalReduction`; the new restricted equivalence makes that
+difference explicit and does not assume terminal freedom in the strict
+theorem. The line-to-particle map and its surjectivity are now constructed;
+injectivity still requires a proof that successive pieces of the same
+physical particle lie on the same represented line. Endpoint commutation and
+per-component bond-rank equality. The existing inequality from line-graph
+rank to C-skeleton bond rank is in the wrong direction for transferring
+an upper bound and is not used as an equality. Existing C-only skeleton
+equivalences and exact line path counts can be consumed read-only.
+
+This completes neither the source C-molecule comparison nor the prescribed
+history constraints. The computed particle-count rule is still not
+identified with the different printed atom-count gate. The full supplied
+TeX objective remains OPEN; no source alteration or user choice is needed
+to continue the remaining carrier proofs. All six new modules, the umbrella
+and the updated axiom audit pass actual-path trust-zero, warnings-as-errors,
+autoImplicit-false compilation on unchanged source bytes. Their 40 public
+declarations are registered exactly once in the 271-module, 1,563-declaration
+task inventory. The [eight strict checks](ALEXANDER_BFK_INCOMING_GRAPH_STRICT.json)
+are retained as immutable evidence. The unchanged full ten-check gate exits
+zero in 282.166 seconds: 10,316 build jobs, 1,660 modules, 1,661 trust-audited
+Lean files, 3,439 internal import edges, 10,788 axiom-audited declarations
+and 12,941 blueprint declarations. Only `Classical.choice`, `Quot.sound`
+and `propext` occur. The absent optional examples target is explicitly
+skipped. The [verbatim verification output](ALEXANDER_BFK_INCOMING_GRAPH_VERIFY.log)
+and [runner result](ALEXANDER_BFK_INCOMING_GRAPH_VERIFY.json) are retained.
+All [six individual real builds](ALEXANDER_BFK_INCOMING_GRAPH_BUILDS.json)
+also pass with matching unchanged source hashes. The original TeX files,
+verification script and protected parallel modules remain unchanged.
+
 ### Actual history-dependent signed integral after `a91eb39`
 
 The unconditional collision-bound checkpoint is committed and pushed as

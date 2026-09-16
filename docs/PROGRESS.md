@@ -1,5 +1,33 @@
 # Progress log
 
+## 2026-09-16: actual incoming particle and collision-time graph
+
+The pushed checkpoint `bcafbd6d99e0555f1014aa26c1f59a68c3fe0bb5`
+already contains the history-dependent signed integral theorem. Six
+new modules now transport literal cluster carriers along a genuine graph
+isomorphism, construct the graph of physical particles and strict incoming
+collision times, and derive its cluster/count bounds and the exact
+governing/collision iff. Finiteness and an actual word come from the proved
+physical rule, not additional inputs to the certificate capstone.
+Unordered pair witnesses, repeated collision identities and time-zero
+events are preserved. Restricting the actual C-atom/event correspondence
+now gives the source edge-carrier equivalence, preserving event times in
+both directions; the unfiltered version explicitly requires terminal
+collision freedom. Actual line ownership descends independently of the
+representative, and constructed global maximal-piece existence at zero
+proves that every particle is covered. Injectivity and source bond-rank
+equality are not assumed. The remaining source comparison
+and prescribed-history constraints remain OPEN. Validation evidence and
+exact hypotheses are maintained in the source/handoff record.
+All eight actual-path strict checks pass on matching source bytes, and
+the 40 new public declarations are registered exactly once. The unchanged
+full ten-check gate exits zero in 282.166 seconds: 10,316 build jobs,
+1,661 trust-audited Lean files, 10,788 axiom-audited declarations and 12,941
+blueprint declarations. Only the three permitted standard axioms occur.
+Immutable evidence and all source hashes accompany this checkpoint;
+all six individual real builds pass on matching unchanged bytes. The full
+supplied-TeX objective remains open.
+
 ## 2026-09-16: actual history-dependent signed integral translation
 
 Checkpoint `a91eb396b1fbe5ad0986e7c47ef57a7ddb9375e9` is pushed and
