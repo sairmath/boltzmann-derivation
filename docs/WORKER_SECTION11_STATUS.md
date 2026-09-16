@@ -1167,7 +1167,60 @@ unclosed. Independent source/inverse/fixed-state reviews and strict logs are
 retained in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-044`.
 
+### Original shapes and actual DOWN output counts (checkpoint 045)
+
+`ToyLayerComponentTraceForms` applies the exact current-form identity to every
+entry of a supplied actual DOWN execution. Its removed and cut sets are the
+images of that entry's original remaining and cut carriers under the same
+atom equivalence. Cut containment follows from the actual execution invariant;
+the result also applies to finite prefixes and empty administrative steps.
+
+`ToyLayerComponentDegrees` identifies every filtered port fiber for every
+property of the current piece form. Current degree follows separately at each
+atom from this actual image equality and the actual port injection. Fixed-port
+fibers and their top/bottom side conditions are preserved in both directions.
+`ToyLayerComponentSees` transports each outward incidence through the actual
+opposite-side port and its inverse, preserving the two directions separately.
+Source C-incidence collapses the original O-serial chain; no unproved complete
+raw-incidence isomorphism is introduced.
+
+`ToyLayerComponentSmallShapes` transports literal singleton and distinct-pair
+witnesses through the original atom inverse and proves the exact Two, Three,
+and Four predicates. Two retains its fixed-port side condition.
+`ToyLayerComponentPairShapes` preserves both actual bond-port witnesses,
+their current forms and both SeesAtom relations, then proves ThirtyThree,
+FortyFour and the existing five-way Elementary predicate. Degrees are
+transported for each of the two atoms separately. None of these equivalences
+assumes fullness, NoTwo, foresthood or the shape to be proved.
+
+`ToyLayerComponentTraceShapes` identifies Elementary, Four and ThirtyThree
+at each recorded entry of the same actual execution. `ToyLayerComponentOriginalDown`
+then proves equality of the actual native and original ambient Four/ThirtyThree
+counters by that pointwise equivalence on the same chronological list. It also
+constructs a genuine complete component DOWN execution with original elementary
+outputs, exactly one original Four, and the already proved pointwise original
+atom coverage. Its existence theorem uses the original source fullness and
+explicit NoTwo premises; no output or count certificate is supplied as an input.
+
+All ambient forms and shapes here are evaluated at `univ minus B`, where B
+consists of the actual atoms previously removed inside this same original
+component C. Earlier cuts outside C, concatenation of different components,
+and the fixed ends created by Section 12.14(ii) remain separate obligations.
+The latter may not be reset to a full initial component. The literal
+coefficient-one Proposition 11.24 and general Proposition 10.4 remain unclosed.
+Frozen independent reviews, source records and verification logs are retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-045`.
+
 ## Verification and commit records
+
+Checkpoint 045 adds seven production modules and nineteen explicit public names,
+for 371 Toy modules and 2,082 public declarations. Every new file passed
+trust-zero, warnings-as-errors, autoImplicit-false compilation. All preceding
+364 source hashes and strict records are unchanged. Both public registries
+and the umbrella include the new modules. Strict manifest SHA256:
+`6c876ba7c84b0a6cb790caaf92f2be1fbd5ff2fcfad766ec9f9c33ccd6199f13`.
+The integrated source is ready for complete `scripts/verify.sh` validation;
+the result and log hash will be recorded after that run.
 
 Checkpoint 044 adds five production modules and eight explicit public names,
 for 364 Toy modules and 2,063 public declarations. Every new file passed
@@ -1474,7 +1527,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 364 production modules below declare 2063 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 371 production modules below declare 2082 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -2633,6 +2686,17 @@ Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_connected
 Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_piecePortForm
 ```
 
+### ToyLayerComponentDegrees.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentDegrees.lean) | SHA256: `486b0bf9cf7c9ca9dc1799c0a1c3d40e69d9332ccda3a5f4ad12293bb380a1cd`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_piecePorts_image
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_pieceDegree
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_fixedPorts_image
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_fixedSide
+```
+
 ### ToyLayerComponentDown.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentDown.lean) | SHA256: `e96425e547e7dd3376217296fcffc01669fdb37179a9e5a70ac38ad530abf720`
@@ -2649,12 +2713,69 @@ Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_exists
 Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_port_form
 ```
 
+### ToyLayerComponentOriginalDown.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentOriginalDown.lean) | SHA256: `fec2df43fc1d7c8f675fa174eb77e758c2e6d8435da819e818cf665d70a4e900`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_original_counts
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_original_exists
+```
+
+### ToyLayerComponentPairShapes.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentPairShapes.lean) | SHA256: `781d00a040fc19190e95f770e17be63d6361683c43a5096f27055025694d86f1`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_bond
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_thirtyThree
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_fortyFour
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_elementary
+```
+
 ### ToyLayerComponentPortIncidence.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentPortIncidence.lean) | SHA256: `5fd3726fa497dc5ca4580573386f70bf6103a8278f1835c4a2dd61ac7a5f7991`
 
 ```text
 Boltzmann.Molecule.MoleculeData.toy_layerComponent_port_incidence
+```
+
+### ToyLayerComponentSees.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentSees.lean) | SHA256: `6b392601658f07924ed027da7b04a98b96b360a26124846a5ac21596a547cd70`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_seesAtom
+```
+
+### ToyLayerComponentSmallShapes.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentSmallShapes.lean) | SHA256: `d01d385a00961d5f4699f9afdb23729334b69440a4215f1487fff598aec4e8ab`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_pull_eq_iff
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_pair_witness_iff
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_twoAt
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_three
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_four
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_two
+```
+
+### ToyLayerComponentTraceForms.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentTraceForms.lean) | SHA256: `962d405d3a4780c5bf1aa9569bf94e4999d31d93136bc9387c55c2373ec1208d`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_entry_forms
+```
+
+### ToyLayerComponentTraceShapes.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentTraceShapes.lean) | SHA256: `37fdd564bdfe2ef3e8444e05b03c6b39a9a53438c9471a8d089f486c1997a05d`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_entry_shapes
 ```
 
 ### ToyLayerConnections.lean
