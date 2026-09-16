@@ -23,8 +23,11 @@ open Boltzmann.HardSphere
 
 noncomputable section
 
-local instance {bounds : LayerBounds} : LinearOrder (AtomLayer bounds) :=
+private abbrev selectedCrossDeficitLayerOrder {bounds : LayerBounds} :
+    LinearOrder (AtomLayer bounds) :=
   inferInstanceAs (LinearOrder {layer : ℕ // layer ∈ Finset.Icc bounds.ellLo bounds.ellHi})
+
+attribute [local instance] selectedCrossDeficitLayerOrder
 
 variable (parameters : Proposition325Parameters) (hL : 2 ≤ parameters.L)
 variable (m : ℕ) (hcap₁ : 2 * m + 4 ≤ parameters.Lambda 1)

@@ -1366,7 +1366,12 @@ for 384 Toy modules and 2,102 public declarations. The new file passed
 trust-zero, warnings-as-errors, autoImplicit-false compilation. All preceding
 383 source hashes and strict records are unchanged. Both public registries
 and the umbrella include the new module. Strict manifest SHA256:
-`9d86988555c0f03fe0de27d7e5e25a6ee956a8da5ea2983d030f759a47104e35`.
+`2f9cd3f485c8268953a5178d0fdb796355919be3d90d50c501ac1bda61bd4988`.
+The first full-build attempt found a generated auxiliary-name collision
+between the new anonymous local layer-order instance and an existing module.
+The production file now uses a uniquely named private reducible alias of the
+same existing order. Its theorem and proof are unchanged. The corrected
+source passed strict compilation; failed-attempt logs are retained separately.
 Full repository verification for this checkpoint is pending below.
 
 Checkpoint 047 adds five production modules and eight explicit public names,
@@ -4680,7 +4685,7 @@ Boltzmann.Molecule.ToyPathCore.reroot_descends_all_labels
 
 ### ToyPathSelectedCrossDeficit.lean
 
-[Source](../Boltzmann/Molecule/Cutting/ToyPathSelectedCrossDeficit.lean) | SHA256: `f76d47e26bc6b6e5387cc05765b4dc70ff8190823d4cd647b93caefe16935898`
+[Source](../Boltzmann/Molecule/Cutting/ToyPathSelectedCrossDeficit.lean) | SHA256: `eda011dc7369a7c596e7255f44e5ae4522d0e305972719586ba5269c0d73000c`
 
 ```text
 Boltzmann.Molecule.ToyPathSequence.candidate_selected_totalCrossBonds_add_two_le
