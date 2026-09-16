@@ -13759,6 +13759,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toyMain_modelIPlus_exists_complete_run
 #print axioms Boltzmann.Molecule.RawIncidence.ToyModelIPlus.cross_nonempty
 #print axioms Boltzmann.Molecule.RawIncidence.toyModelIPlus_exists_complete_run
+#print axioms Boltzmann.Molecule.toy_polygon_sorted_admissible_on
+#print axioms Boltzmann.Molecule.toy_polygon_quadratic_collision_at_native_ranks
 #print axioms Boltzmann.Molecule.toy_polygon_trig_crossing_identity
 #print axioms Boltzmann.Molecule.toy_polygon_ghost_crossing
 #print axioms Boltzmann.Molecule.toy_polygon_ghost_crossing_iff
@@ -13802,6 +13804,10 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.toyPolygonPair_crossing_height_bounds
 #print axioms Boltzmann.Molecule.toyGhostLabelPermutation_polygon_pairs_eventually
 #print axioms Boltzmann.Molecule.toyGhostLabelPermutation_polygon_pairs_small
+#print axioms Boltzmann.Molecule.toyPolygonPair_quadratic_native_times_distinct
+#print axioms Boltzmann.Molecule.toy_polygon_crossingTime_ne_boundaries
+#print axioms Boltzmann.Molecule.toy_polygon_quadratic_window_stability
+#print axioms Boltzmann.Molecule.toy_polygon_quadratic_pair_events_simple
 #print axioms Boltzmann.Molecule.toyPolygonRankEnumeration
 #print axioms Boltzmann.Molecule.toyPolygonRankEnumeration_apply
 #print axioms Boltzmann.Molecule.toyPolygonRankEnumeration_pair
@@ -13820,6 +13826,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.toy_polygon_crossingTime_eq_principal
 #print axioms Boltzmann.Molecule.toy_polygon_crossingTime_mem_Icc_iff
 #print axioms Boltzmann.Molecule.toy_polygon_crossingTime_mem_Ioo_iff
+#print axioms Boltzmann.Molecule.toyPolygonPair_window_iff_existsUnique
+#print axioms Boltzmann.Molecule.toyPolygonPair_open_window_iff_existsUnique
 #print axioms Boltzmann.Molecule.RawIncidence.ToyNearProper
 #print axioms Boltzmann.Molecule.RawIncidence.ToyNearProper.degree_three_or_four
 #print axioms Boltzmann.Molecule.RawIncidence.ToyNearProper.pair_has_changed

@@ -1487,6 +1487,8 @@ import Boltzmann.Molecule.Cutting.ToyPlusLower
 import Boltzmann.Molecule.Cutting.ToyPlusMono
 import Boltzmann.Molecule.Cutting.ToyPlusPotential
 import Boltzmann.Molecule.Cutting.ToyPlusTermination
+import Boltzmann.Molecule.Cutting.ToyPolygonAdmissible
+import Boltzmann.Molecule.Cutting.ToyPolygonCollisionRanks
 import Boltzmann.Molecule.Cutting.ToyPolygonCrossing
 import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
 import Boltzmann.Molecule.Cutting.ToyPolygonFixedLabels
@@ -1500,11 +1502,15 @@ import Boltzmann.Molecule.Cutting.ToyPolygonPairHeight
 import Boltzmann.Molecule.Cutting.ToyPolygonPairIsolated
 import Boltzmann.Molecule.Cutting.ToyPolygonPairOrder
 import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationRanks
+import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationSimplicity
+import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationWindow
+import Boltzmann.Molecule.Cutting.ToyPolygonPerturbedEvents
 import Boltzmann.Molecule.Cutting.ToyPolygonRankEnumeration
 import Boltzmann.Molecule.Cutting.ToyPolygonSortedRanks
 import Boltzmann.Molecule.Cutting.ToyPolygonTimes
 import Boltzmann.Molecule.Cutting.ToyPolygonVelocity
 import Boltzmann.Molecule.Cutting.ToyPolygonWindow
+import Boltzmann.Molecule.Cutting.ToyPolygonWindowPairs
 import Boltzmann.Molecule.Cutting.ToyProper
 import Boltzmann.Molecule.Cutting.ToyRefinementCounts
 import Boltzmann.Molecule.Cutting.ToyRefinementDegree
