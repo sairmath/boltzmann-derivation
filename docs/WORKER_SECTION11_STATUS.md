@@ -1435,10 +1435,15 @@ diagnostics. All preceding 384 source hashes and strict records are unchanged.
 Both public registries and the umbrella include the new modules. Strict
 manifest SHA256:
 `ffdca3e2f3f10151a431cf7fff1cee78ac65b7e6176d852bad517650430e74e6`.
-Complete verification for this checkpoint is pending at this integration
-commit; its exact source commit, result and log hash will be recorded after
-the run. The final status-only update will be followed by source/log, scope,
-registry and clean-tree checks. Literal coefficient-one 11.24 remains unclosed.
+All ten stages of `bash scripts/verify.sh` passed at
+`a43bf0e8ac7556ab6573524ff71bf12b208e1a39` in 101.0849 seconds.
+The log records the complete build, generated imports, trust and layer audits,
+public axiom audit, documentation checks and both registry checks. Only
+`Classical.choice`, `Quot.sound`, and `propext` were used; the absent optional
+Examples target was explicitly skipped. Full-verification log SHA256:
+`171ba697a37f2da4aa0b95ad74e546e1547ee2b96faf59713adb7b7854a44f0d`.
+The final status-only update is followed by source/log, scope, registry and
+clean-tree checks. Literal coefficient-one 11.24 remains unclosed.
 
 Checkpoint 048 adds one production module and one explicit public name,
 for 384 Toy modules and 2,102 public declarations. The new file passed
@@ -1806,20 +1811,13 @@ The complete local commit sequence is exported to `commits.txt` alongside
 full verification log, final state and `SHA256SUMS`. Both public declaration
 registries and the generated umbrella are synchronized from the source.
 
-The latest local phases are:
+The latest local phases are below; `commits.txt` contains the full sequence.
 
 | Commit | Change |
 | --- | --- |
-| `4a1f6d2` | Construct native compression bonds and close every original path root alternative |
-| `15db658` | Attach strict original schedules and all-good selected support to the literal input |
-| `fe7d8e5` | Combine original finite source premises and literal Q goodness with the selected count deficit |
-| `81fe2be` | Witness nonempty original literal Q branches with a positive finite-mass density |
-| `5f61ec9` | Register all source declarations and document the exact finite implication obstruction |
-| `af56d64` | Repair the Gaussian witness import layer; full verification passes on this commit |
-| `9eaf715` | Correct the physical-domain scope after reading the original BFK and Alexander results |
-| `5db99d1` | Prove the actual outgoing trajectory-reader equality with the original C serial output |
-| `48b2fa8` | Prove original bottom times are zero and use the genuine source initial density in literal Q |
-| `85563ba` | Register the two new modules and seven declarations; complete full verification passes |
+| `ed964a4` | Construct a good open reader neighborhood and a measurable branch of the original literal Q |
+| `69e8e0b` | Preserve original fixed goodness witnesses on reader support closures |
+| `a43bf0e` | Integrate both modules and five public declarations; complete verification passes |
 
 ## Source and explicit public declaration inventory
 
