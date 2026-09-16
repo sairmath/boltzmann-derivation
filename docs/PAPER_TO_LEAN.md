@@ -19627,6 +19627,155 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 420: actual ambient associated transport as ordered component operators (2026-09-15)
+
+C420 preflight and independent saved-blob receipt:
+
+- Base commit: `6f07b41b502ff7100f221eee03d85b2fe13a29a8`.
+- Reviewed staged tree: `c20fcfc548c6124de421a4869c82a3261822bac3`.
+- All four production modules and the umbrella passed strict trust-zero
+  Lean, warnings as errors, autoImplicit false and default resources;
+  all five logs are empty and the process was reaped successfully.
+- Stable-stage preflight passed all ten checks: 10,604 build jobs,
+  1,948 modules, 1,949 trust-audited Lean files, 4,045 internal import edges,
+  13,646 public axiom-audit declarations and 15,799 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c420.ccEvPP/verify-preflight.log`;
+  650 lines / 57,731 bytes; SHA256
+  `98c62f464d3e9a789e3774fd76dea7ddfc5b2249679e94aa456b1d9f85df4419`.
+- Independent immutable saved-blob QA verified eleven paths, four source
+  hashes, 881 lines / 47,030 bytes, ten public theorems and no public
+  definitions; four private definitions, one private abbreviation and
+  six private theorems. Both registries are exact and duplicate free.
+  Three import substitutions recover reviewed scratch, adding 27 bytes.
+  The four sections are identical and historical documents recover
+  except the current operational frontier.
+- The ACTUAL signed ambient associated operator now equals the complete
+  ordered component composition on arbitrary inputs, under unchanged
+  restriction, uniqueness and strong raw-summability hypotheses.
+  The complete Penrose multipliers, their source identification and
+  every-permutation compatibility have not been inferred.
+- The protected 41-line work-split edit remains unstaged and byte-identical.
+  Both external workers are untouched. Section 11 independently advanced
+  to clean `81a7a5afea21308c3dc2b61f3bb78f3199b49896`; Claude remains
+  at `a2156fd7` with its four existing statuses. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-only delta QA precede local commit.
+
+Based on verified C419 `6f07b41`, this milestone proves the actual signed
+ambient labeled-associated transport equals the full paper-order composition
+of lifts of its actual restriction-selected component transports, on every
+original normalized configuration and arbitrary ambient input. It adds no
+operator-factorization or input-separability premise. The stated semantic
+restriction closure, local uniqueness and strong ambient raw-summability
+hypotheses remain; the physical Penrose operator is not identified here.
+
+- C1092 proves complete finite ordered kernel composition with explicit
+  evaluation and cross-coordinate admissibility laws, then DERIVES those
+  laws for the existing associated component transports. Private exact
+  dependent list-fiber equivalences and finite Fubini give one sum over
+  the genuine full Pi family of raw local fibers. Each local overlap sign
+  and exact reduction indicator remains in the ordered scalar product.
+  The arbitrary ambient input is evaluated after the literal replacement
+  fold. The same identity holds on the original zero-based carrier through
+  its existing chart. The complete kernel lemma is exported for reuse
+  by raw-transport applications, with its proof and hypotheses unchanged.
+- C1094 derives ambient arbitrary-input associated summability from the
+  ambient constant-1 raw-summability hypothesis. The original exact flow-
+  fiber equivalence carries its finite fiber to the actual dependent
+  component fiber, so the signed component summand is also summable.
+  The existing actual labeled-indicator theorem and overlap-sign product
+  give an exact single-Pi-sum formula for the genuine ambient associated
+  transport. Every local flow is the SAME context-derived family selected
+  at the original base. No independent local realization or new indicator
+  factorization assumption is supplied.
+- C1095 proves that a reader after any replacement list returns the given
+  block if visited, and its original block otherwise. All visits use the
+  same supplied block, so this coordinate fact does not need nodup.
+  Visiting every actual component reconstructs the EXISTING dependent
+  family configuration equivalence, independently of the original point.
+  The literal paper list supplies coverage and retains the residual slot
+  even if empty; no physical operator or input tensor is assumed.
+- C1096 joins these facts. The exact one-layer bounds prove ambient
+  associated duration equals the positive layer width. The original
+  family reader and normalized component reader agree through the actual
+  coordinate chart. Complete nodup paper enumeration converts only the
+  scalar list product to the finite product; it does not commute operators.
+  C1095 identifies the ordered replacement fold with genuine reconstruction.
+  Typed congruence transports the entire dependent-fiber expression along
+  the proved duration and reader equalities. The resulting operator
+  identity is for the ACTUAL ambient and ACTUAL selected local flows,
+  preserving the original sign and labeled associated-reduction predicate.
+
+The labeled associated certificate is not silently replaced by bare
+topological reduction. Constant-input raw summability forces finite raw
+fibers and remains stronger than paper-facing indicator-support injectivity.
+No claim that arbitrary linear component operators commute is used. This
+closes the conditional associated-transport composition, NOT the Penrose
+equation-(5.14)/(5.59) law or the complete equation-(5.29) presentation.
+
+Locked source: arXiv:2408.07818v3, Definition 3.22 and its associated
+transport; Definition 5.7(2c), printed pp. 41--42; Definition 5.14 and
+complete Proposition 5.16, pp. 49--54, particularly the operator
+composition (5.59) and its role in (5.58)--(5.60). The relevant complete
+source context and direct carrier, transport and indicator APIs were read.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All four final scratch modules passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and default resources, with empty final logs.
+Independent complete source/API QA passed. C1092 exposes the unchanged
+modified-flow sum before scalar distribution, and uses a typed complete
+reader-family equality instead of a fragile dependent simplification.
+Its committed C1085 import replaces the obsolete scratch import to avoid
+duplicate declarations; its generic complete-kernel export changes no
+statement or proof. C1094 exposes the original ambient fiber carrier for
+finite-instance synthesis. All exact repairs reverse to preserved originals.
+C1095 compiled unchanged; C1096 compiled unchanged after C1092's dependency
+repair. Production changes only three import paths, adding 27 bytes.
+
+Next connect raw transport to the actual (5.29) presentation, and prove
+locality/factorization of its COMPLETE truncated-indicator and AL-prime
+multipliers on the actual selected forest and component carriers.
+Every-permutation Penrose compatibility and single-root renaming after
+(5.69) remain. Fixed-root equation (5.15) alone does not allow renaming
+the sole root. Preserve the first-layer decoder/source-convention gap
+and valid later-layer, covered-input and assembled-image results.
+
+Full (5.61), physical (5.59), quantitative (5.46), operator/L1 realization
+and Proposition 5.16 remain open. Prescribed history/Footnote-6, signs,
+fixed-end parameters and bad-initial-set null-image control remain.
+Original Bol-seminorm/Step-3 still requires d <= 4 lattice-ball coverage,
+despite all-dimensional pointwise Gaussian solutions. No changed seminorm,
+uncontrolled B0, Proposition 7.5, Proposition 7.2 or Theorem 1 closure.
+Both external workers and the protected work-split edit are untouched.
+No push or usage reset; the existing ten-minute heartbeat is unchanged.
+
+Production freeze: 881 lines / 47,030 bytes; ten public theorems, no public
+definitions, four private definitions, one private carrier abbreviation
+and six private theorems.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514OrderedComponentTransportComposition.lean` | 394 | 20631 | `313285e5c3f0a67178a025dd94596e3540348ef58bb0f7ede479df4645d71282` |
+| `Boltzmann/HardSphere/Definition514ArbitraryInputAssociatedFiberProduct.lean` | 224 | 12148 | `0264d7a685a54f603fed286b3b63e2687cd1fa59f085c1c5f4900faa07bcca43` |
+| `Boltzmann/HardSphere/Definition514CompleteComponentReplacement.lean` | 104 | 5377 | `bb6b94749abafecf7d3c566d84c828617dc56372397c53b7b5efa2afa257bd0a` |
+| `Boltzmann/HardSphere/Definition514ActualAssociatedOperatorComposition.lean` | 159 | 8874 | `abbe167c816b2e86e00c2228524a596098c7edef72777dd4790f16999e2685a0` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514FiniteOrderedCompleteKernel`
+- `Boltzmann.HardSphere.definition514PaperSignedComponentLifts_arbitraryInput`
+- `Boltzmann.HardSphere.definition514PaperNormalizedSignedComponentLifts_arbitraryInput`
+- `Boltzmann.HardSphere.definition514LabeledAssociatedAmbientTransportSummable_of_ambientConstantSummable`
+- `Boltzmann.HardSphere.definition514ArbitraryInputAssociatedComponentFiberSummable`
+- `Boltzmann.HardSphere.definition514LabeledAssociatedTransport_eq_arbitraryInputComponentFiberTsum`
+- `Boltzmann.HardSphere.definition514ReadComponentConfiguration_foldl_replace`
+- `Boltzmann.HardSphere.definition514CompleteComponentReplacement_eq_familyReconstruction`
+- `Boltzmann.HardSphere.definition514PaperComponentReplacement_eq_familyReconstruction`
+- `Boltzmann.HardSphere.definition514ActualLabeledAssociatedTransport_eq_orderedComponentLifts`
+
 ## CYCLE 419: finite original marked classes and actual component transports (2026-09-15)
 
 C419 preflight and independent saved-blob receipt:
