@@ -37287,6 +37287,246 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 455: actual E-flow and raw-transfer semigroups, nonsingularity and duality (2026-09-16)
+
+Based on verified C454 `b814117b9d1158c16ce763f0e97050b2260ab99e`.
+The actual selected E-flow now has its AE semigroup law under the
+corrected guarded Alexander input: for EACH fixed restart time, ONE
+initial AE set works for ALL continuation times. A literal restarted
+certificate is constructed from the original trajectory and identified
+with the selected continuation using uniqueness at the reached state.
+
+The literal raw preimage transfer consequently has its AE semigroup
+law on every integrable original density. The proof does not treat an
+input-AE map equality as an everywhere fiber identity. BOTH forward
+null-image laws give exact output-AE fiber equivalences, including
+actual summability equivalence; the genuine composition-fiber sigma
+equivalence then justifies iterated sums by FULL absolute convergence.
+The nested transfer is independently proved integrable.
+
+Production source map and exact implementation bridges:
+
+- C1294, `Boltzmann/HardSphere/ExtendedAEBackwardNullPreservation.lean`:
+  the constructed source partition and each forward restricted-volume
+  law pull arbitrary OUTER-null output sets back to null inputs. The
+  discarded initial complement is already null. Derive absolute
+  continuity of the raw-map pushforward and its AE-filter mapping law.
+  The raw map is only AEMeasurable: this is NOT a Mathlib
+  QuasiMeasurePreserving record, which requires everywhere measurability.
+  At each fixed query its reached state is outside the ORIGINAL
+  Alexander exceptional set almost everywhere.
+- C1295, `Boltzmann/HardSphere/BareExtendedCertificateRestart.lean`:
+  define the literal path gamma(time + start), preserving every label.
+  Derive the true within-derivative equation (1.3) on Ici 0 by the real
+  translation chain rule and exact Real.toNNReal argument equality.
+  Translate affine position intercepts while retaining the SAME velocity.
+  Pull discrete break sets back by the injective continuous time map.
+  Positive-time discontinuity reflection uses truncated subtraction only
+  as a LOCAL inverse; there is no global NNReal translation equivalence.
+  Translate the exact ordered collision and actual outgoing right limit.
+  Admissibility at the new zero endpoint follows under an explicit
+  no-collision-at-start premise, without finite-history assumptions.
+- C1296, `Boltzmann/HardSphere/ExtendedCertificateRestart.lean`:
+  construct an ACTUAL ExtendedDynamicsCertificate at gamma(start).
+  Its constant-true E trigger and pointwise free-flight equation are
+  derived from the old certificate. A source collision at relative zero
+  contradicts the explicit no-collision premise; positive collisions
+  use C1295. The stored trajectory is literally gamma(time + start),
+  proved by a definitional reader. No restart/semigroup packet is assumed.
+- C1297, `Boltzmann/HardSphere/ExtendedAERawFiberDensityCongruence.lean`:
+  exclude the actual forward image of the original density-disagreement
+  set. ONE output AE set then gives termwise equality at EVERY actual
+  raw preimage, before ALL original-input multipliers. This proves exact
+  weighted-sum congruence, not arbitrary multiplier convergence.
+  Integrable inputs separately give both absolutely summable series
+  before proving additive transfer. The zero-query fiber is the exact
+  original singleton, including on identity-fallback bad states.
+- C1298, `Boltzmann/HardSphere/ExtendedAESelectionIndependence.lean`:
+  source uniqueness identifies any two guarded selections on ONE initial
+  AE set before ALL queries. Abstract maps agreeing input-AE have exact
+  raw-fiber equivalences only after excluding BOTH forward disagreement
+  images. Both readers preserve the original input. Sum equality and
+  Summable iff are separately derived from that equivalence, never from
+  each other. For two corrected Alexander inputs, even with distinct
+  unused truncation contexts/readings, both null-image laws are proved,
+  yielding selection-independent E raw sums before ALL real densities.
+- C1299, `Boltzmann/HardSphere/ExtendedAERawFiberTestDuality.lean`:
+  on the literal raw fiber, a test at the actual query state is exactly
+  its value at the fiber output. This pointwise scalar-series identity
+  and C1293 yield true integrability and exact test-function duality for
+  an integrable pulled-back weighted input. For a measurable AE-bounded
+  test and an integrable original density, C1294 pulls the bound back,
+  and AEMeasurable composition plus bounded multiplication DERIVES
+  weighted-input integrability. No global raw-map measurability or
+  everywhere test bound is assumed.
+- C1300, `Boltzmann/HardSphere/ExtendedAEFlowSemigroup.lean`:
+  intersect original-good states, the guarded FIXED-start collision-null
+  exclusion, and reached-good states from C1294. C1296 supplies the
+  actual restart; uniqueness at that SAME reached state identifies full
+  trajectories before introducing the continuation time. Thus the
+  initial AE quantifier precedes ALL continuation times, but not all
+  restart times. The fixed-pair AE corollary retains that distinction.
+- C1301, `Boltzmann/Molecule/RawComposedFiberEquivalence.lean`:
+  the literal fiber of second(first(initial)) is equivalent to the sigma
+  of the two successive literal fibers. The intermediate value is
+  EXACTLY first(initial), and both directions retain initial itself.
+  Exact density reindexing preserves actual summability. FULL absolute
+  summability additionally derives ALL inner absolute summability and
+  summability of the nonnegative inner totals; signed and absolute
+  iterated formulas then follow. No countability or inner-convergence
+  premise is hidden, and no aggregate signed cancellation is used.
+- C1302, `Boltzmann/HardSphere/ExtendedAERawTransferSemigroup.lean`:
+  derive the composed map's forward-null law by the two actual maps'
+  laws, then use C1298 with C1300. Transfer C1293's direct-fiber absolute
+  summability to the composed fiber by Summable iff, not tsum equality.
+  C1301 now gives the exact two-stage original-carrier sum almost
+  everywhere. Applying C1293 first to the original integrable density,
+  then to its genuinely integrable intermediate transfer, proves true
+  integrability of the nested transfer.
+
+Locked source: arXiv:2408.07818v3, equation (1.3), Definition 3.7,
+Remark 3.16, equation (3.4), Definition 4.1 and the complete proof of
+Proposition 4.5 in Appendix A, printed pages 27, 30, 35 and 186--188.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Nine production modules: 1,208 lines / 62,666 bytes; 42 public
+declarations (39 theorems, three definitions), one private continuity
+helper, no project axioms. All final scratch modules passed strict
+trust-zero/warnings-as-errors/autoImplicit-false compilation with default
+resources. Repairs were explicit namespaces/scopes, additive-series
+parentheses, finite-function/typed-sigma inference and exact real/NNReal
+argument or continuous-composition readers; no premise was weakened.
+ROOT REAP 68202 exit 1 contains successful EMPTY repaired C1294 before
+C1297's first failure; ROOT REAP 62851 exit 1 contains successful EMPTY
+repaired C1297 before C1298's scope failure. ROOT REAP 83318 exit 1
+contains successful EMPTY C1298 before C1299's AE-filter inference
+failure; ROOT REAP 44485 exit 1 contains successful EMPTY repaired
+C1299 before C1295's elaboration failures. ROOT REAP 44693 exit 0
+verifies repaired C1295 and first-pass C1296/C1300, all EMPTY.
+C1298 was then strengthened with public exact fiber equivalence and
+actual Summable iff; ROOT REAP 50457 exit 0 is EMPTY. C1301's typed
+sigma-density repair passed with first-pass C1302 at ROOT REAP 1110
+exit 0, both EMPTY. After source-doc anchors only were added to C1295/
+C1296, ROOT REAP 77269 exit 0 is EMPTY for both. FULL independent
+semantic/API QA and exact last-delta reviews passed. Promotion changes
+only scratch imports.
+
+Production freeze hashes (SHA256):
+
+- C1294: `9d25cbba89efca314d30653de4269ce6ba25efb0d36f6e39e24eafd1b1b3b1a1`.
+- C1295: `33cad42b764eebdb508b7c76bb12ead5e94cb4fc12ce78529010d69e80e6f21c`.
+- C1296: `3740c037f43374f8c5c0a3a9445f0758cd124ec0302b08d0542f036fcb2fd1f0`.
+- C1297: `8569f1e2514bb00768e0c3be6126fb054879669cf18a82b89e1046c8d8e34887`.
+- C1298: `359cf6200564f8379df1320cf4d756b63d3e5f044b478fa5929ffad163236740`.
+- C1299: `5f324cf4581f87640919e061c7392071e0ad2d40a96e07944e5727175f365cb0`.
+- C1300: `dc61ec1c478d556e382d03051ed027d9b773d02383d3cefd7bd45bd17064f00a`.
+- C1301: `bbd1bb164515ed7d63aeef7e3f482d18af970a3578fb4515f620eac4a60bc814`.
+- C1302: `88d32861a5644d671c083247094bfe8f64a59ec041b2089fafff131f86395b9f`.
+
+These close the conditional E raw-flow/transfer semigroup and integral
+steps on integrable real densities, not all of numbered Proposition 4.5.
+No everywhere semigroup, all-output summability, uniform all-restart
+exceptional set, finite fiber bound, or arbitrary-fallback invariance is
+claimed. E/O agreement and physical separation remain distinct from this
+restart argument and from a finite-count-only counterexample route.
+
+Next audit generic finite modified-history coverage for the T-flow's
+forward-null images, without using the E-only all-pair open-gap gate.
+A T partition and its integral law still need their exact governing-
+dependent ignored-contact conditions. Preserve explicit carrier/AE
+bridges when connecting the corrected raw transfer to downstream
+operators; legacy total-realization packages remain uninhabitable at
+d=2,N=2,epsilon=1, and are not used as realizable inputs.
+
+Alexander/BFK remain explicit source inputs, not axioms or proofs from
+nothing. No numbered main result is closed. Actual-molecule construction,
+prescribed support measurability, legacy RAW/operator migration and the
+distinct PAPER multiplier remain open. Preserve physical (5.14)/(5.59),
+truncation isolation, prefix-rule restriction, Footnote-6 history,
+every-permutation compatibility, single-root covariance, full (5.61),
+quantitative (5.46), Proposition 5.16, first-layer, C-only/new-boundary,
+fixed-end/sign and original Bol-seminorm/Step-3 d <= 4 distinctions.
+External worktrees and the protected +41 work-split edit are untouched;
+no worker merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.volume_extendedAEFlowMap_preimage_eq_zero`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.absolutelyContinuous_map_extendedAEFlowMap`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.tendsto_ae_extendedAEFlowMap`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extendedAEFlowMap_not_mem_exceptional`
+- `Boltzmann.HardSphere.rawTrajectoryTimeShift`
+- `Boltzmann.HardSphere.rawTrajectoryTimeShift_apply`
+- `Boltzmann.HardSphere.rawTrajectoryTimeShift_zero`
+- `Boltzmann.HardSphere.OriginalFreeFlightAt.timeShift`
+- `Boltzmann.HardSphere.ParticleFreeFlightOn.timeShift`
+- `Boltzmann.HardSphere.PiecewiseAffineParticle.timeShift`
+- `Boltzmann.HardSphere.velocityDiscontinuousAt_timeShift_iff_of_pos`
+- `Boltzmann.HardSphere.CollisionAtPair.timeShift_of_pos`
+- `Boltzmann.HardSphere.AdmissibleTrajectory.timeShift_of_not_collisionAt`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.restart_of_not_collisionAt`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.restart_of_not_collisionAt_trajectory_apply`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extendedAE_rawFiber_density_congr`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extendedAE_rawFiber_weighted_sum_congr`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extendedAE_rawFiber_transfer_add`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.extendedAE_rawFiber_transfer_zero`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allTimes_eq_of_wellDefinedAE`
+- `Boltzmann.Molecule.ae_rawFiber_equiv_of_nullImages`
+- `Boltzmann.Molecule.ae_rawFiber_sum_congr_of_nullImages`
+- `Boltzmann.Molecule.ae_rawFiber_summable_congr_of_nullImages`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extendedAE_rawFiber_sum_selection_independent`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.rawFiber_transfer_mul_pullback`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.extendedAE_rawFiber_test_duality_of_integrable_pullback`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.extendedAE_rawFiber_test_duality_of_ae_bounded`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allContinuationTimes_extendedAEFlowMap_add`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extendedAEFlowMap_add`
+- `Boltzmann.Molecule.rawComposedFiberEquivSigma`
+- `Boltzmann.Molecule.rawComposedFiberEquivSigma_apply_middle`
+- `Boltzmann.Molecule.rawComposedFiberEquivSigma_apply_val`
+- `Boltzmann.Molecule.rawComposedFiberEquivSigma_symm_apply_val`
+- `Boltzmann.Molecule.rawComposedFiberEquivSigma_apply_value`
+- `Boltzmann.Molecule.summable_rawComposedFiber_iff_sigma`
+- `Boltzmann.Molecule.summable_abs_rawComposedFiber_iff_sigma`
+- `Boltzmann.Molecule.summable_abs_rawComposedFiber_iff_iterated`
+- `Boltzmann.Molecule.tsum_rawComposedFiber_eq_sigma`
+- `Boltzmann.Molecule.tsum_rawComposedFiber_eq_iterated_of_summable_abs`
+- `Boltzmann.Molecule.tsum_abs_rawComposedFiber_eq_iterated_of_summable_abs`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extendedAE_rawFiber_transfer_semigroup`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.integrable_extendedAE_rawFiber_transfer_composition`
+
+C455 preflight verification receipt (before final staged rerun):
+
+- Base HEAD: `b814117b9d1158c16ce763f0e97050b2260ab99e`.
+- Initial staged tree: `91fc7a66f2b0d886754059a408c7333a36758c35`;
+  exactly sixteen staged paths with all nine production hashes above.
+- ROOT REAP 30911 returned exit 0: all nine production strict logs and
+  the umbrella strict log are empty under trust zero, warnings as errors
+  and autoImplicit false, with default resource settings.
+- ROOT REAP 14921 returned exit 0: all ten project gates passed, ending
+  `All local verification checks passed.` Preflight log:
+  `/tmp/boltzmann-c455.yRyvk8/preflight.log`, 655 lines / 58,068 bytes,
+  SHA256 `2a5bf6e7254ed9a0f8484c8ebe3de2c58578483fa2d53524de8e6b1beb832be2`.
+- Build: 10,807 jobs; umbrella: 2,151 modules; trust audit: 2,152 Lean
+  files; import DAG: 4,460 edges; axiom audit: 14,551 declarations,
+  only Classical.choice, Quot.sound and propext; blueprint: 16,704
+  declarations; English: 19 files; links: 381 files / 11 local links.
+  The explicit examples target remains absent and skipped.
+- Independent immutable FULL initial QA passed: all source bodies and
+  exact imports-only promotions, 42 public names once in both registries,
+  generated imports, four identical complete 207-line / 13,702-byte bodies
+  (SHA256 `2119c71c8f89a32cd121e963aa436143cf7643d27f5d094de88a76971427ef19`)
+  and the full headed CC frontier. The review checked actual restarted
+  certificates, fixed-start quantifiers, exact raw fibers, Summable iff
+  independently of sum equality, genuine weighted integrability and
+  AEMeasurability rather than a measurable-map QMP record.
+- The sole unstaged protected +41 work-split edit is unchanged, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  All three external worker HEAD/branch/status guards match baseline.
+- This is preflight evidence only. Before commit, rerun all gates on the
+  final staged tree, ROOT REAP its actual exit, obtain fresh independent
+  acknowledgment and recheck all commit guards. No external push.
+
 ## CYCLE 454: exact raw E-fiber integral preservation and L1 contraction (2026-09-16)
 
 Based on verified C453 `49f7661c4db4d394e3952f43584f86a7716bfd70`.
