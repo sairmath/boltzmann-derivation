@@ -1416,7 +1416,10 @@ import Boltzmann.Molecule.ActualCollisionContactSelector
 import Boltzmann.Molecule.ActualCollisionForwardNullImage
 import Boltzmann.Molecule.ActualCollisionRestrictedVolume
 import Boltzmann.Molecule.ActualCollisionWordBranch
+import Boltzmann.Molecule.ActualCollisionWordFiberTransfer
+import Boltzmann.Molecule.ActualCollisionWordInverseVolume
 import Boltzmann.Molecule.ActualCollisionWordReachability
+import Boltzmann.Molecule.ActualCollisionWordTransferIntegral
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
 import Boltzmann.Molecule.AllLineAtomPrefixAssembledMotion
@@ -2003,6 +2006,7 @@ import Boltzmann.Molecule.OneCollisionReductionFixedBottom
 import Boltzmann.Molecule.OvSegment
 import Boltzmann.Molecule.Parent
 import Boltzmann.Molecule.ParticleLine
+import Boltzmann.Molecule.PhysicalCollisionWordBranch
 import Boltzmann.Molecule.PhysicalLabelIsomorphism
 import Boltzmann.Molecule.PrescribedReductionIsoTransport
 import Boltzmann.Molecule.Proposition104NoTwoOvSegments
