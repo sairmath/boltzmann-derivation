@@ -10,6 +10,26 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The continuation after `84b39fc` constructs actual particle-local collision
+gaps on complete literal prefix walks, then their unique GLOBAL maximal
+containing flights. It uses the existing certificate's proved free-flight
+law, position continuity and LEFT velocity continuity, not an assumed new
+trajectory realization. The intervals are `(a,b]` after an event and `[0,b]`
+initially; incoming values at collisions, both temporal approaches and the
+zero-time singleton remain explicit. Other-particle collisions and
+noncollisional overlaps are allowed. An actual participating collision
+cannot be approached by the same piece from both sides. For the concrete
+oracle-free prescribed history rule, word and parse existence are now
+derived for every actual observation, so the combined walk/flight theorem
+requires only that genuine physical certificate and source `WellFormed`.
+The certificate retains `d >= 2` and `epsilon > 0` in Euclidean space.
+This is NOT frozen as an edge/ov-segment equivalence or as the existing
+closed-terminal reduction: closure-only outgoing terminal pieces still
+require an explicit carrier treatment. No terminal-collision-free hypothesis,
+semantic-soundness field or count-based identification is inserted to bridge
+that gap. Observation layers and the printed governing comparison remain
+separate; full supplied-TeX closure remains OPEN.
+
 The continuation after `a87339c` constructs ONE actual retained-atom/event
 equivalence jointly along the physical collision word and the source parse.
 The SAME map preserves unordered pairs, actual oriented collision witnesses

@@ -10,6 +10,98 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Actual incoming maximal flights after `84b39fc`
+
+The chronological event checkpoint is committed and pushed as
+`84b39fc701eedeb20f0af737e1b70acbf9055782`. This continuation constructs
+the actual per-particle free-flight intervals needed to realize the
+prescribed prefixes in the preliminary lemma of `latex/Alexander.tex`
+(lines 117-119). It does not substitute the concrete parse rule for the
+printed layered prescribed rule.
+
+`AlexanderPrescribedPrefixEventSchedule` constructs exhaustive genuine
+target line walks ordered by the SAME already proved physical event map.
+Their literal atom fibers are exactly all collisions of the named physical
+particle strictly before the observation. `AlexanderPrescribedPrefixEventGaps`
+then proves absence of a collision of that particle between consecutive
+atoms, before its first atom (including time zero), and after its last atom
+strictly before the observation. Vacant lines have no earlier particle
+collision. Collisions of other particles and noncollisional overlaps remain
+allowed; no global collision-free interval is assumed.
+
+`AlexanderIncomingParticleFlight` closes actual open free flight by position
+continuity and LEFT velocity continuity. The right collision contributes its
+real incoming phase, and the left endpoint contributes its actual outgoing
+velocity. If the selected particle does not collide at the left endpoint,
+the existing admissibility law proves its velocity continuous there, even
+if other particles collide. The same flight then includes both endpoints.
+
+`AlexanderIncomingMaximalFlight` glues an actual subpiece and a genuine
+global maximal piece sharing an actual time. Their union is a real affine
+piece, so global maximality proves containment. Existing pointwise maximal
+piece existence and shared-time uniqueness give a unique maximal containing
+piece for an actual `(a,b]` or `[a,b]` flight; the latter includes a singleton.
+The temporal sides are proved: top at `a`, bottom at `b`. A separate lemma
+proves that one real piece cannot approach the SAME participating collision
+from both sides, including the zero-time incoming convention. These are
+carrier and physical discontinuity arguments, not cardinality matching.
+
+`AlexanderInitialMaximalFlight` proves the initial closed-history case.
+When `b > 0`, absence of earlier particle collisions includes zero and
+supplies initial velocity continuity. When `b = 0`, the unique piece
+containing the actual initial phase gives the source's bottom approach;
+neither a positive-duration assumption nor collision freedom at zero is
+inserted. `AlexanderPrescribedPrefixMaximalFlights` applies these lemmas to
+the genuine certificate's ALREADY DERIVED `freeFlightTrajectory`, constructing
+the unique maximal containing flights for every consecutive gap, first atom,
+last atom and vacant particle. The observation itself may be a collision.
+
+`AlexanderPrescribedHistoryPrefix` proves that every actual finite word of
+the concrete oracle-free prescribed history rule has a complete source
+parse. The latest actual collision was enabled by that rule; its older
+parse is identified with the actual tail by physical word uniqueness. The
+previously proved global finite collision carrier then constructs both
+the actual word and its parse at EVERY observation. Neither is an extra
+premise. `AlexanderPrescribedPhysicalPrefix` combines this construction with
+the walks and maximal flights: its capstone assumes only the existing
+physical certificate for that concrete rule, genuine source `WellFormed`
+and the arbitrary nonnegative observation time. Actual `d >= 2`, `epsilon > 0`,
+Euclidean positions, unordered particle identities and oriented collision
+laws remain in the certificate; no replacement soundness field is added.
+
+The conclusion supplies unique GLOBAL CONTAINING pieces, not a full
+edge/ov-segment equivalence. The next obligation is to associate the actual
+named edges with their initial/interior/final flight slots and prove
+injectivity and exhaustion using real endpoint incidence. At a collision
+exactly at the observation, the existing CLOSED-horizon carrier also sees
+the outgoing germ via closure, whereas this prefix uses the incoming phase.
+That carrier distinction must be resolved explicitly, not hidden by counts
+or a new terminal-collision-free premise. Observation-compatible layers and
+the source governing comparison remain OPEN. The first-band interface
+obstruction and printed atom-count versus physical particle-count distinction
+are unchanged. Full supplied-TeX closure is not claimed; the heartbeat remains
+active. The paragraphs below retain earlier checkpoint history.
+
+All eight new modules, the umbrella and the axiom audit pass actual-path
+`--trust=0 -DwarningAsError=true -DautoImplicit=false` compilation on unchanged
+source bytes (ten checks), with immutable
+[strict compilation evidence](ALEXANDER_BFK_PREFIX_FLIGHTS_STRICT.json).
+All eight individual real builds pass on unchanged source bytes. The 26
+new public declarations are registered exactly once in the 326-module,
+1,844-declaration task inventory. The unchanged full ten-check gate exits
+zero in 259.953 seconds: 10,371 build jobs, 1,715 imported modules, 1,716
+trust-audited files, 3,542 internal import edges, 11,069 axiom-audited
+declarations and 13,222 blueprint declarations. Only `Classical.choice`,
+`Quot.sound` and `propext` occur. The unchanged script explicitly skips its
+absent optional `Boltzmann/Examples.lean` target. Immutable evidence is
+retained as [individual builds](ALEXANDER_BFK_PREFIX_FLIGHTS_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_PREFIX_FLIGHTS_VERIFY.json) and
+[verbatim full-gate output](ALEXANDER_BFK_PREFIX_FLIGHTS_VERIFY.log).
+The declaration inventory records every public declaration, source link
+and source SHA-256. The locked TeX, verification script and protected
+parallel-work files remain unchanged. This is a verified actual-flight
+checkpoint, not full supplied-TeX closure.
+
 ### Joint physical event order after `a87339c`
 
 The actual-path and explicit ambient-layer realization checkpoint is
