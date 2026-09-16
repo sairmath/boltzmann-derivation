@@ -7,50 +7,48 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-C423, based on verified C422 `ad9ef5d`, constructs actual component
-equation-(5.10) boundaries from the existing ambient all-O deletion and
-proved component-deletion existence, with literal inherited [N] supports
-and labels. Actual deleted-cluster and reconstructed-line equivalences
-prove corresponding physical particle sets equal. These are genuine
-maps through both reconstruction certificates, not cardinality arguments.
+C424, based on verified C423 `04db30c`, proves that actual
+general-prescribed dynamics, including O-containing ORIGINAL sources,
+cannot collide across different original Definition-5.14 slots.
+Actual atom/line transport through the supplied deletion and source owner
+uniqueness prove this without a C-only source context or oracle agreement
+premise. The actual line cover discharges collision containment.
 
-General-context associated realization now uses the actual all-O deletion
-and target C-context while retaining the ORIGINAL source carrier and
-associated reduction; the source may contain O-atoms. A NEW retained
-boundary changes only associated and evaluates its full operator through
-this supplied actual raw flow with the original sign, both multipliers
-and frozen complement. It is not equal to the old arbitrary associated
-field by assertion, and neither dynamics/oracle existence nor prescribed/
-truncated-rule coherence is proved.
+Every original component projection now carries a genuine modified
+dynamics certificate: admissibility, initial data, collision iff and
+the literal original free-flight law are proved. Its governing rule
+reads the supplied certified GLOBAL history and ignores local history.
+It is NOT an independently prescribed component flow. Local oracle
+agreement, deletion/restriction compatibility, complement independence
+and general flow conjugacy remain open. Earlier C1091/C1096/C1099
+component-flow composition remains C-only.
 
-Actual O-deletion now preserves and reflects retained-atom/particle-line
-incidence, including C-atoms and complete deletion chains. Next derive
-general-prescription no-cross-component collisions on the ORIGINAL slots
-and actual projected certificates. Earlier C1091/C1096/C1099 component-flow
-composition remains C-only; a general package alone does not extend it.
-A projected certificate reading GLOBAL history is not independently
-prescribed local dynamics. Oracle agreement and deletion/component
-compatibility must still be established.
+C423's general associated package keeps the original source and changes
+only associated in a NEW boundary. It is not identified with an old
+arbitrary associated field. Neither context/oracle/dynamics existence
+nor prescribed/truncated-rule coherence is established.
 
-For reconstructed clusters, derive arbitrary-reconstruction to OWN
-canonical-target full isomorphism from the complete stored field laws.
-Do not use rfl for the overridable transportedCluster default. The further
-local-vs-global comparison needs a full line-coherent all-O-deletion/
-component-restriction theorem preserving internal links and endpoint data.
-The proved physical-support equality alone is insufficient for cluster
-indicators or interactions; preserve exact source-edge/docking ancestry.
+Next compare arbitrary reconstructed clusters with their OWN canonical
+targets by full molecule-data isomorphisms, preserving overridable
+transportedCluster, all five carriers, layers, ends, links and source-edge
+ancestry. The separate local-vs-global comparison needs an actual
+line-coherent deletion/component-restriction square. Construct the exact
+terminal component set and literal line/end/link readers, then localize
+one-step surgery and induct. Retain links internal to the ENTIRE selected
+union, including links between distinct terminal components. Do not
+replace this with singleton assembly or normal form across different
+sources. Physical-support equality alone does not transport indicators.
 
-The original complete AL-prime owner product and coordinate bridge remain
-proved generally. The complete truncated product's one certified Unit
-order factor is not identified with literal pair-composed paper times or
-split into local factors. Non-strict incoming contacts and the actual
-regular-locus/grazing exclusion must be handled without borrowing strictness
-from a different trajectory.
+The original complete AL-prime owner product and physical coordinate
+bridge remain proved generally. The full truncated multiplier's one
+certified Unit order factor is not identified with literal pair-composed
+paper times or split into local factors. Non-strict incoming contacts
+and regular-locus/grazing exclusions need the SAME actual trajectory.
 
 Physical (5.14)/(5.59), every-permutation compatibility, single-root
 covariance beyond fixed-root (5.15), full (5.61), quantitative (5.46),
-operator/L1 and Proposition 5.16 remain open. Preserve first-layer decoder
-noninjectivity/source conventions and valid later-layer/covered results.
+operator/L1 and Proposition 5.16 remain open. Preserve first-layer
+decoder noninjectivity/source conventions and later-layer/covered results.
 Prescribed history/Footnote-6, fixed-end/sign and bad-initial null-image
 gaps remain. Original Bol-seminorm/Step-3 still needs d <= 4 coverage;
 all-dimensional pointwise bounds do not change that norm. No Proposition
@@ -14688,6 +14686,158 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 424: general prescribed no-cross collisions and actual projected certificates (2026-09-15)
+
+This milestone is based on verified C423 `04db30c`. It removes the
+source-C-only restriction from the actual no-cross-collision and projected
+certificate route. It does NOT extend the earlier component-flow
+composition theorem to general molecules by assertion.
+
+Source: locked arXiv 2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 3.15 and the complete Definition 3.17 / Footnote 6 context on
+printed p. 30 specify the actual modified governing rule and the deletion
+route for O-containing sources. Definition 5.14 / Remark 5.15 on printed
+p. 49 and the Proposition 5.16 component argument around (5.58)-(5.59) on
+printed p. 52 supply the ORIGINAL residual/single-root slots. These are
+source-faithful supporting lemmas, not closure of (5.59) or Proposition 5.16.
+
+New production modules:
+
+- `Boltzmann/HardSphere/Definition514GeneralPrescriptionNoCrossComponentCollisions.lean`:
+  227 lines / 11,423 bytes; SHA256
+  `d7c333b47dab73b159bedef94247d4a7fb77e0b12cfb904c095fb69e851b42bd`.
+  Four public theorems and one private theorem. Actual all-O-deletion
+  C-atom/line incidence reflects to a common ORIGINAL source C-atom.
+  Exact atom-range and component-owner uniqueness exclude such an atom
+  between different original slots. The complete general governing rule
+  is therefore false on those pairs for every admissible history and
+  every actual oracle view. Particle-count transport is eliminated by
+  equality induction and labels use the actual deletion line equivalence.
+  Both unordered and existential ordered collision exclusions follow
+  from the supplied genuine general-prescribed certificate. No source
+  C-molecule context, terminal-C decomposition, or oracle agreement
+  assumption is inserted.
+- `Boltzmann/HardSphere/Definition514GenericProjectedDynamicsCertificate.lean`:
+  366 lines / 19,555 bytes; SHA256
+  `8108478deb349c0681c6fe657e5d82bdfbfaea68734eccd869d75a04daec3747`.
+  Three public definitions, six public theorems and one private theorem.
+  For an arbitrary ambient governing rule, the explicit internal
+  collision law states that both actual endpoints lie in one original
+  slot. Under that law, actual component projections inherit all
+  admissibility fields and the literal original free-flight clause.
+  Pair-collision equivalence uses the ambient exactly-two-discontinuities
+  law; it does not identify a separately chosen collision normal.
+  The projected governing property reads the SUPPLIED CERTIFIED GLOBAL
+  HISTORY and deliberately ignores its local-history argument.
+  The genuine projected certificate preserves dimension, positive
+  diameter, initial data, complete collision iff, and free flight.
+- `Boltzmann/HardSphere/Definition514GeneralPrescriptionProjectedCertificate.lean`:
+  102 lines / 4,919 bytes; SHA256
+  `4e29e66cf4a9cfb36420a7282fb7ad46168ec05975060e066a137f5ca2fbf8f6`.
+  One public definition and two public theorems. The actual component
+  line cover and the PROVED general no-cross theorem supply the internal
+  collision law. Thus containment is discharged, not carried as a new
+  hypothesis for general prescribed contexts. The resulting certificate
+  has literally the original projected trajectory, including empty
+  residual slots and their actual normalized charts.
+
+The three modules total 695 lines / 35,897 bytes. There are exactly
+16 public declarations (4 definitions / 12 theorems) and two private
+theorems. The complete public registration list is:
+
+```text
+Boltzmann.HardSphere.definition514AllODeletion_no_commonCAtom_between_components
+Boltzmann.HardSphere.definition514GeneralMoleculePrescribedProperty_false_between_components
+Boltzmann.HardSphere.definition514GeneralPrescription_noCrossComponentParticlePairCollision
+Boltzmann.HardSphere.definition514GeneralPrescription_noCrossComponentCollisionAtPair
+Boltzmann.HardSphere.Definition514InternalCollisionLaw
+Boltzmann.HardSphere.definition514GenericProjectedComponentTrajectory_admissible
+Boltzmann.HardSphere.definition514GenericProjectedComponentParticleCollisionAt_iff
+Boltzmann.HardSphere.definition514GenericProjectedComponentOriginalFreeFlightTrajectory
+Boltzmann.HardSphere.definition514GenericProjectedComponentExistsCollisionAtPair_iff
+Boltzmann.HardSphere.definition514GenericProjectedComponentParticlePairCollisionAt_iff
+Boltzmann.HardSphere.definition514GenericProjectedGoverningProperty
+Boltzmann.HardSphere.definition514GenericProjectedPairCollision_iff_enabled
+Boltzmann.HardSphere.definition514GenericProjectedDynamicsCertificate
+Boltzmann.HardSphere.definition514GeneralPrescription_internalCollisionLaw
+Boltzmann.HardSphere.definition514GeneralPrescriptionProjectedDynamicsCertificate
+Boltzmann.HardSphere.definition514GeneralPrescriptionProjectedDynamicsCertificate_trajectory
+```
+
+Both registries append each public name exactly once and exclude private
+helpers. All three original scratch sources passed full independent
+semantic/API QA; the generic and general projected certificates received
+a second full independent review. Root reaped the first scratch sequence
+with exit zero; all three strict logs were empty. The only original-source
+changes are the C1110 dependency import to committed production (+7 bytes)
+and two C1112 imports at production promotion (+18 bytes); proofs and
+statements are unchanged. All three production modules and the umbrella
+also passed strict trust-zero Lean, warnings as errors, autoImplicit false,
+and default resources; root reaped exit zero and all four logs were empty.
+
+This is a real GENERAL-source projected-certificate result, but it is not
+an independently prescribed component flow. No dynamics/oracle existence,
+local/global deletion compatibility, local-oracle history agreement,
+complement independence, uniqueness transfer or general flow conjugacy
+has been proved here. Earlier C1091/C1096/C1099 composition remains C-only.
+No full truncated-indicator product or literal pair-composed time-order
+identification is inferred from this certificate.
+
+Next: compare arbitrary cluster reconstructions with their OWN canonical
+targets using complete stored field laws; construct the actual selected
+terminal component set and line/end/link readers of the deletion square.
+A full deletion/restriction theorem still requires surgery localization.
+Keep all initial links internal to the selected UNION, including links
+between distinct terminal components; singleton assembly can lose them.
+Normal form applies only to chains from the same or genuinely isomorphic
+sources, not a whole source and its component restriction.
+
+Physical (5.14)/(5.59), full (5.61), single-root covariance beyond fixed-root
+(5.15), every-permutation compatibility, quantitative (5.46), operator/L1
+bounds and Proposition 5.16 remain open. Preserve first-layer
+noninjectivity and valid later-layer/covered results. Prescribed history /
+Footnote-6, grazing and literal paper order, fixed-end/sign and bad-initial
+null-image obligations remain. The original Bol-seminorm/Step-3 still
+needs d <= 4 coverage; pointwise all-dimensional bounds do not change it.
+No Proposition 7.5, 7.2 or Theorem 1 closure. External workers and the
+protected unrelated work-split edit remain untouched. No push.
+
+C424 preflight and independent saved-blob receipt:
+
+- Base commit: `04db30c6ff855b67e787a9f79ae61728e9126a87`.
+- Reviewed staged tree: `fe2e6b3c2e19c12e70f511d4e441a99d756a361e`.
+- All three scratch and production modules and the production umbrella
+  passed strict trust-zero Lean, warnings as errors, autoImplicit false
+  and default resources. Both sequences were reaped with exit zero;
+  all seven strict logs are empty.
+- Preflight was reaped with exit zero and passed all ten checks:
+  10,618 build jobs, 1,962 modules, 1,963 trust-audited Lean files,
+  4,074 internal import edges, 13,730 public axiom-audit declarations and
+  15,883 blueprint declarations. English checks passed for 19 documents;
+  link checks covered 381 files and 11 local links. Examples was absent
+  and explicitly skipped, not claimed as a compiled example target.
+- Preflight log: `/tmp/boltzmann-c424.SZ4JNB/verify-preflight.log`;
+  649 lines / 57,650 bytes; SHA256
+  `6132f530f47c8f3fab5d318e8f94ac2b6c92279d05df81612d9a87e6f758024c`.
+- Independent immutable QA verified all ten paths, three source hashes,
+  695 lines / 35,897 bytes, 16 public declarations (4 definitions,
+  12 theorems) and two private theorems. Both registries are exact and
+  duplicate free. Original scratch is recovered by reversing precisely
+  three dependency imports (+25 bytes total); no proof was repaired.
+  Four sections are identical and historical documents recover outside
+  the authorized current operational frontier.
+- General sources now have proved no-cross-component collisions and
+  actual projected certificates; collision containment is discharged.
+  The local rule still reads the certified GLOBAL history. No independent
+  local prescribed flow, oracle agreement, deletion/restriction square,
+  general flow conjugacy or physical Penrose identity is inferred.
+- The protected 41-line work-split edit is unstaged and byte-identical.
+  External workers remain untouched; their independent progress is
+  excluded from this checkpoint. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-only delta QA precede local commit.
 
 ## CYCLE 423: actual component carriers and general all-O prescription foundations (2026-09-15)
 
