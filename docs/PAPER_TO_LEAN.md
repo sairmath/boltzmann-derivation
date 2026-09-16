@@ -19627,6 +19627,225 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 469: literal strict C-event graphs and an inhabited first-band interface obstruction (2026-09-16)
+
+Based on verified C468 `0152fc14be78e387506c98deaf92dff25a50445f`.
+The concrete C/O assembly now has an actual strict collision-event
+equivalence and physical graph isomorphism to its ORIGINAL C-atoms.
+Its source criterion also transports through the actual inverse clock.
+
+A separate source audit identifies an INHABITED obstruction in the
+CURRENT Footnote-6 semantic interfaces: for every paper dimension,
+positive diameter and positive time step, an explicit two-particle
+history with a collision at tau/4, viewed at tau/2, rules out semantic
+soundness of EVERY supplied current two-particle reduction oracle.
+Moreover, NO current zero OR positive semantic view can represent
+such a history. This is an implementation-interface obstruction, NOT
+a refutation of the paper. No convention or core definition is changed.
+
+Source map and exact bridges:
+
+- C1373, `Boltzmann/Molecule/Definition73AssembledClockOriginSourceCriterion.lean`:
+  derive regular contact, strict parent order and injective times
+  under the simultaneous inverse all-edge clock change. The actual
+  source test has original C-time minus the arbitrary REAL origin,
+  unchanged physical labels, and Pro evaluated on the SAME shifted
+  candidate's LOCAL history. No governing time-translation covariance
+  or transformed-state hypothesis is added. Actual shifted initial
+  equality and source query regularity remain explicit.
+- C1374, `Boltzmann/Molecule/Definition73AssembledStrictCollisionOccurrences.lean`:
+  construct a genuine equivalence from the EXISTING strict subtype
+  of closed collision occurrences to original C-atoms with literal
+  0 <= time < query. The actual atom-to-event map is bijective by
+  original time injectivity and C1371's physical catalogue. Both
+  directions preserve literal time and intrinsic unordered physical
+  pair; no count-only or arbitrary pair matching is substituted.
+- C1375, `Boltzmann/HardSphere/HistoryOracleFirstLayerObstruction.lean`:
+  the current closed band and selected_zeroLayer_iff force the
+  selected view to zeroLayer when terminal < tau. A genuine earlier
+  collision transfers to ANY admissible extension of the same closed
+  history, contradicting the current zero-layer CLOSED noCollision.
+  Supplied strict-past collision therefore contradicts the current
+  oracle's semantic-soundness proposition, not the oracle type itself.
+- C1376, `Boltzmann/HardSphere/ConcreteHistoryOracleFirstBandObstruction.lean`:
+  remove that collision-existence premise using the EXISTING explicit
+  head-on phases and actual incoming/C-output splice. Its contact,
+  actual collision and global admissibility are derived for every
+  d >= 2, epsilon > 0 and tau > 0, with tau/4 < tau/2 < tau.
+  Thus current two-particle semantic oracle soundness is impossible.
+  No reduction, geometric contact or jump is assumed. No all-N or
+  almost-everywhere nonexistence claim is made.
+- C1377, `Boltzmann/Molecule/Definition73AssembledStrictCollisionGraph.lean`:
+  the target finite graph has ALL original physical Fin labels as
+  vertices, including isolated lines, and ORIGINAL filtered C-atoms
+  as edges. Actual strict-event finiteness follows from C1374.
+  The graph isomorphism fixes vertices and uses EXACTLY that event
+  equivalence, with explicit endpoint, time and particle-pair readers.
+  Distinct events with repeated particle pairs are never identified.
+- C1378, `Boltzmann/HardSphere/HistoryReductionFirstBandObstruction.lean`:
+  every current POSITIVE prescribed reduction already forces
+  tau <= terminal from firstLayer = 1, nonempty layer bounds and
+  the terminal-band LOWER inequality. Hence removing only the
+  oracle's zero-index/zero-view equivalence cannot repair the
+  interface: for a colliding first-band history EVERY current
+  semantic view is impossible, independently of any oracle.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.7--3.8,
+3.15--3.17, Remark 3.16, Footnote 6, Definitions 3.22 and 4.3,
+Remark 3.24, Definition 7.3, Remark 7.4(1) and Proposition 7.5;
+printed pages 27--33, 35 and 64--67. The complete D3.15--3.17
+paragraphs and Footnote 6 were reread. Footnote 6's printed
+closed layer-count band is retained; the repository's zero-layer
+empty-event representation is NOT asserted to be specified there.
+
+Exact inventory: **22 public = 4 DEF + 18 THM**, **0 private**.
+All 22 names are registered exactly once in BOTH registries.
+Production freeze: **694 lines / 35,958 bytes**, six modules.
+Final scratch promotion changes ONLY imports: C1376 +9,
+C1377 +19, C1378 +9 bytes; C1373--C1375 are unchanged.
+
+| Module | Lines | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| C1373 Definition73AssembledClockOriginSourceCriterion | 99 | 5223 | `3b02fcf95ed0950878a691dd0ef68f1630060280c9a49c9be98ec0fe07186640` |
+| C1374 Definition73AssembledStrictCollisionOccurrences | 164 | 8800 | `36d3c0c51b28e517b0857b8d6661ec0d353754a9ade1aeb43f3515a247071945` |
+| C1375 HistoryOracleFirstLayerObstruction | 101 | 5421 | `68f1a77e635545945ebfcdb9cfe4e267366cb8fe7eb122918e6789409ac2882f` |
+| C1376 ConcreteHistoryOracleFirstBandObstruction | 71 | 3299 | `a493f64f62b4948028ffc28d8a38eb97b9edac6538643162dd299617dd9b35ad` |
+| C1377 Definition73AssembledStrictCollisionGraph | 170 | 9058 | `354c8c91f4ca63d8afd31c460becc04e59f1dec5b765bb65cb549d063a12e097` |
+| C1378 HistoryReductionFirstBandObstruction | 89 | 4157 | `e57d537aa1df0576be16fddc2b67100758172e324e127a9b297341899465df3f` |
+
+Public declarations, in registry order:
+
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.prefixEquivalent_definition73AssembledTrajectory_clockOrigin_symm_iff_governingCollisionCatalogue`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledStrictCollisionOccurrenceEquiv`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledStrictCollisionOccurrenceEquiv_symm_time`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledStrictCollisionOccurrenceEquiv_time`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledStrictCollisionOccurrenceEquiv_symm_particlePair`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledStrictCollisionOccurrenceEquiv_particlePair`
+- `Boltzmann.HardSphere.SemanticallyUnresolvedUniqueCMoleculePrefixReductionOracle.selected_eq_zeroLayer_of_lt_tau`
+- `Boltzmann.HardSphere.not_nonempty_definition43ZeroLayerHistoryWitness_of_strictPastCollision`
+- `Boltzmann.HardSphere.not_definition43ReductionRelationSemanticallySound_of_firstBandCollision`
+- `Boltzmann.HardSphere.exists_admissible_firstBandCollision`
+- `Boltzmann.HardSphere.not_definition43ReductionRelationSemanticallySound_twoParticles`
+- `Boltzmann.Molecule.RawIncidence.definition73StrictCollisionAtomPhysicalGraph`
+- `Boltzmann.Molecule.RawIncidence.definition73StrictCollisionAtomPhysicalGraph_endpoints`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledStrictCollisionOccurrenceFintype`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledStrictCollisionEventGraphIso`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledStrictCollisionEventGraphIso_vertexEquiv`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledStrictCollisionEventGraphIso_edgeEquiv`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledStrictCollisionEventGraphIso_edge_time`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledStrictCollisionEventGraphIso_edge_particlePair`
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.tau_le_terminal`
+- `Boltzmann.HardSphere.not_nonempty_prescribedTopologicalReduction_of_lt_tau`
+- `Boltzmann.HardSphere.not_nonempty_definition43HistoryReductionWitness_of_firstBandCollision`
+
+Verification and precise repair provenance:
+
+- Before compilation, C1373's prior-cycle scratch import was retargeted
+  to verified C1372 production: original 99/5204 SHA
+  `d81754f8f7c4b2878f0fb109fedf2d60f31420ac674437061a57f45317f49dfd`
+  became 99/5223. Reverse substitution recovers the original exactly.
+- ROOT 49468 was ACTUALLY REAPED with exit 1: C1373 and C1374
+  PASSED with EMPTY logs; C1375 failed because the proof-local name
+  prefix is reserved syntax; C1376 was NOT RUN in that chain.
+  Only two local identifier occurrences were renamed historyAgreement.
+  Original C1375 101/5401 SHA
+  `b91b5105031d024cb0a8dfe9129ca2cc8204b6c340858a65fe95dde08c449fb7`
+  is exactly recovered by reversing those two renames.
+- ROOT 91879 was ACTUALLY REAPED with exit 0: repaired C1375 and
+  unchanged C1376 strictly compiled, both logs EMPTY.
+- ROOT 26292 was ACTUALLY REAPED with exit 1: C1377 explicitly used
+  Fintype.ofFinite where its target graph used Subtype.fintype.
+  Only that target instance argument was replaced by inferInstance,
+  selecting the SAME carrier instance already used by the graph.
+  Original 170/9044 SHA
+  `34ae146fea7ca7e05f769a8af599a276c3c82e9c24f4f8e9d0f564602f7f01db`
+  is recovered exactly by reversing that one substitution.
+- ROOT 88775 was ACTUALLY REAPED with exit 0: repaired C1377
+  strictly compiled, EMPTY log. ROOT 79434 was ACTUALLY REAPED
+  with exit 0: unchanged C1378 strictly compiled, EMPTY log.
+- ROOT 67073 was ACTUALLY REAPED with exit 0: the ENTIRE prior
+  umbrella plus ALL SIX final scratch files compiled, EMPTY log.
+- ROOT 78990 was ACTUALLY REAPED with exit 0: all six production
+  files and generated umbrella strictly compiled, seven EMPTY logs.
+  Strict calls use trust zero, warnings as errors and autoImplicit false.
+- Independent FULL source/API, actual carrier and source-convention
+  reviews passed, including exact reversal of both elaboration repairs.
+  Staged gates and immutable packet QA follow; this initial record
+  does not preclaim their outcomes.
+
+Frontier and nonclaims:
+
+Do NOT pursue construction of the current semantic oracle as if only
+an omitted theorem were missing: its two-particle soundness target is
+now refuted by a constructed actual history. Even a different selected
+view cannot repair the all-view first-band obstruction. An unlayered
+strict event graph can retain the actual history while layer-count
+metadata stays separate, but that is NOT a proved paper-equivalent
+replacement or a conversion to the old prescribed reduction.
+A source-exact partial-first-layer convention and complete piece,
+incidence, label, event and time-window bridges remain open.
+
+The distinct terminal-germ issue also remains. Strict event graphs
+do NOT replace the original closed graph without its explicit bridge.
+C468/C1373 source tests retain ALL non-strict precontacts at ALL
+strict-past times/pairs; their measurability and the original selected
+T compatibility are unproved. Candidate C/O regular geometry, parent
+order and injective times stay explicit. Source certificate, finite
+query history and exact initial-state equality stay explicit.
+The new graph/clock results do not depend on the refuted semantic
+oracle proposition. No Proposition 4.5 or 7.5 is newly closed.
+
+C466's conditional one-event bounds and C457's actual AE-measurability
+premise remain. Finite uniqueness is not existence or infinite-history
+uniqueness; fixed-query AE is not event-time AE; countability is not
+summability. Guarded E remains. Actual-molecule construction, prescribed
+support measurability, legacy RAW/operator migration, distinct PAPER
+multiplier, physical (5.14)/(5.59), truncation isolation, prefix-rule
+restriction, every-permutation compatibility, single-root covariance,
+full (5.61), quantitative (5.46), Proposition 5.16, first-layer,
+C-only/new-boundary, fixed-end/sign and original Bol-seminorm/Step-3
+d <= 4 remain. Alexander/BFK are explicit inputs, never axioms;
+ordinary BFK is not a modified subcollection bound. All external
+worktrees and the unrelated work-split edit are untouched. No merge/push.
+
+
+### C469 staged verification receipt
+
+Initial immutable tree:
+`56a39455e0717db9031e720417e97cebc726722b`.
+ROOT 64296 was ACTUALLY REAPED with exit 0: ALL TEN staged
+preflight gates passed. Log: 652 lines / 57,888 bytes, SHA-256
+`693fa2c3e5070baa47e6607989879c8f1f21b41e6d017273b6894e959041a2dc`,
+ending exactly `All local verification checks passed.`
+
+Evidence: 10,883 build jobs; 2,227 umbrella/import modules;
+2,228 Lean files; 4,640 internal import edges; 14,898 audited
+public declarations using only Classical.choice, Quot.sound and
+propext; 17,051 blueprint names; 19 English-documentation files;
+381 documentation files and 11 local links. Optional Examples
+was explicitly SKIPPED because absent, not compiled.
+Generated/dependency cleanliness passed.
+
+Independent initial immutable QA ACK checked all THIRTEEN saved
+blobs, six source freezes, all 22 exact public names in both
+registries, all six imports, import-only promotion, and exact
+reversal of the precompile retarget and both elaboration repairs.
+The four initial sections including separator are identical:
+181 lines / 11,951 bytes, SHA-256
+`c6ea508f2498be600066b51d7229094d9bfc7ac5c7524297f14a062dacd3dfd9`.
+Historical recovery changes only the authorized CC current
+frontier. Protected work-split and all three worker states match.
+
+The locked PDF hash was freshly rechecked as
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Full rendered page 30 confirms Footnote 6's literal band/layer
+wording; page 6 confirms equation (1.15). No extraction repair or
+new source convention was inferred from this visual review.
+
+Only this receipt is appended to the four sections before
+restaging and a second full verification. No final-run outcome
+or post-reap immutable guard is preclaimed here.
+
 ## CYCLE 468: concrete regular C/O collision catalogue and governing-source criterion (2026-09-16)
 
 Based on verified C467 `7bbbdaf828544ed6476ef6fd3f0a2c48b082bcf7`.
