@@ -10,6 +10,93 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Joint physical event order after `a87339c`
+
+The actual-path and explicit ambient-layer realization checkpoint is
+committed and pushed as `a87339c737f62ada6772b4d2ae1717df93c22329`.
+The next continuation constructs the missing chronological event map for
+the SAME literal all-particle prefix incidence.
+
+`AlexanderIncomingEventInsertion` constructs an equivalence from the older
+strict collision-time carrier plus the actual last collision onto the full
+strict incoming carrier. Every older real time is unchanged. Surjectivity
+uses the actual event-free open interval, not a collision-count equality.
+`AlexanderPrescribedAtomInsertion` separately names the genuine fresh atom
+and embeds every older source atom without changing its identity.
+
+`AlexanderPrescribedOrderedEvents` jointly follows the actual backward-word
+constructors and the source parse insertions. It constructs ONE equivalence
+from retained atoms to actual incoming collision times, with both the
+unordered physical pair and strict parent-time order. An older child has
+time strictly less than the inserted last event. An older parent of the
+fresh atom would force that fresh atom into the old descendant-closed set,
+contradicting freshness. Explicit source `ParentAcyclic` rules out a fresh
+self-parent. No separately chosen count or pair equivalence is asserted
+to preserve chronology. The actual oriented normal and full collision law
+are retained in the pair statement.
+
+`AlexanderPrescribedPrefixEvents` transports that single proved equivalence
+through the already fixed literal atom naming. Its actual event-time map
+is injective, strictly below the observation, satisfies the collision law,
+and strictly increases along every genuine target parent bond. Both target
+line incidences preserve the same unordered physical pair.
+`AlexanderPrescribedPrefixEventIncidence` uses the already proved full
+prefix well-formedness and genuine two-line atom fiber to prove BOTH
+directions of particle participation. Every actual collision of a named
+particle before the observation has exactly one target atom on that same
+particle line at precisely the same time. Swapping the physical pair also
+swaps its normal through the actual collision law; no orientation is lost.
+
+The chronological construction requires an actual collision word, its
+complete literal source parse and source parent acyclicity. It does not
+require source line paths, layer order or an assumed reduction certificate.
+The exact line/participation theorem additionally consumes genuine source
+`WellFormed`, whose derived target line-path and atom-port laws supply the
+complete two-line fiber. This structural result holds for the unchanged
+dimension and diameter parameters of its actual physical collision
+witnesses. It does not replace the explicit `d >= 2` and `epsilon > 0`
+requirements of downstream Euclidean physical certificates.
+
+The event carrier remains STRICT at the incoming observation; time-zero
+collisions are retained whenever that observation is positive. In particular
+this is not the existing CLOSED-terminal `PrescribedTopologicalReduction`.
+No overlap event is discarded from an arbitrary reduction: this construction
+is specifically the C-only parsed prefix, and maximal linear pieces must
+still pass through noncollisional overlaps. No maximal-piece or temporal-side
+incidence law is supplied as a premise or claimed as a consequence yet.
+
+Next, combine the exact per-particle collision fiber with the genuine
+source line traversal and strict event order to show that consecutive
+retained line atoms enclose no intervening collision of that particle.
+Use the actual hard-sphere trajectory laws to construct and exhaust its
+global maximal free-flight pieces, with both sides and time-zero/terminal
+germs explicit. At a collision exactly at the observation, the existing
+global CLOSED-window piece carrier also sees the outgoing terminal germ;
+it must not silently be identified with a strict incoming-prefix carrier.
+Observation-compatible layer bounds and the source governing
+comparison remain separate: the first-band oracle obstruction and printed
+atom-count versus physical particle-count distinction are unchanged.
+Full supplied-TeX closure remains OPEN; the heartbeat continues.
+
+All five new modules, the umbrella and the axiom audit pass actual-path
+`--trust=0 -DwarningAsError=true -DautoImplicit=false` compilation on unchanged
+source bytes (seven checks), with immutable
+[strict compilation evidence](ALEXANDER_BFK_PREFIX_EVENTS_STRICT.json).
+All five individual real builds pass on unchanged source bytes. The 16
+new public declarations are registered exactly once in the 318-module,
+1,818-declaration task inventory. The unchanged full ten-check gate exits
+zero in 216.406 seconds: 10,363 build jobs, 1,707 imported modules, 1,708
+trust-audited files, 3,531 internal import edges, 11,043 axiom-audited
+declarations and 13,196 blueprint declarations. Only `Classical.choice`,
+`Quot.sound` and `propext` occur. The unchanged script explicitly skips its
+absent optional `Boltzmann/Examples.lean` target. Immutable evidence is
+retained as [individual builds](ALEXANDER_BFK_PREFIX_EVENTS_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_PREFIX_EVENTS_VERIFY.json) and
+[verbatim full-gate output](ALEXANDER_BFK_PREFIX_EVENTS_VERIFY.log).
+The declaration inventory records every public declaration, source link
+and source SHA-256. The locked TeX, verification script and protected
+parallel-work files remain unchanged.
+
 ### Actual prefix paths and ambient-layer realization after `e6f89c2`
 
 The raw incidence checkpoint is committed and pushed as

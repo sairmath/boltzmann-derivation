@@ -34,6 +34,18 @@ on exceptional singular initial states are not a completion route.
 
 ## Active implementation sequence
 
+After pushed checkpoint `a87339c`, joint induction on actual physical
+collisions and fresh parsed atoms gives one genuine event equivalence
+preserving both unordered particle pairs and strict parent-time order.
+Transport through fixed literal atom naming gives actual incoming event
+times on the prefix. Source-derived well-formedness proves exact two-way
+particle participation and the unique atom representing every earlier
+collision of a named particle. Actual time-zero events are retained;
+the observation event is excluded. The next obligations are consecutive
+per-particle event gaps, genuine maximal free-flight pieces with both
+temporal sides, observation-compatible layers and the source governing
+comparison. No closed-terminal reduction or full TeX closure is claimed.
+
 After pushed checkpoint `e6f89c2`, the actual prefix line paths are
 constructed: source initial-block restriction, exact retained port coverage,
 side-preserving constructor transport, full target fiber exhaustion and
