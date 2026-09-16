@@ -7,49 +7,50 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
-C457, based on verified C456 `026b907`, proves Definition-4.3 gate
-invariance under genuine physically labeled prefix-view isomorphism.
-Actual components, atom/line carriers and integer recollision counts
-are transported; both size readings remain distinct. An accepted view
-gives the SAME oracle's selected finite gate, not semantic soundness
-or measurability of that oracle.
+C458, based on verified C457 `5a10485`, proves actual finite-history
+backward-null preservation WITHOUT selected-map measurability.
+At each FIXED query one initial AE set excludes physical contact
+for all pairs and terminal collision for ALL extensions of the
+SAME closed actual history. T uses only the existing guarded
+Alexander finite-history input; no new fixed-time-null premise.
 
-For actual T selected finite histories, the raw map's AE-measurability
-now SUFFICES to derive a genuine physical branch partition, raw-fiber
-absolute convergence almost everywhere, true signed/absolute-density
-integrability, both exact integrals and signed L1 contraction.
-The partition and discarded-set null image are constructed/proved,
-not assumed. The SAME good domain and original-input fiber readers
-are retained before every series regrouping. Targets may overlap.
+Actual positive prescribed reductions now give carrier-exact
+collision event graphs on original Fin N particles and literal
+CLOSED-window events. Same closed histories, with both endpoint
+collisions excluded, have exact time/particle-preserving graph
+isomorphisms. The uniform AE result discharges both exclusions
+for all supplied positive reductions. No reduction is constructed.
 
-T-map AE-measurability is still an explicit UNPROVED premise in each
-T consumer's name and statement. The ordinary D4.3 oracle has neither
-semantic soundness nor measurability in its supplied fields.
-Isomorphism invariance does not fill this gap. Next audit actual
-collision-event/physical-label reconstruction through existing
-line-collision component and recollision graphs, preserving strict-past
-versus closed-terminal conventions and initial-link/layer ambiguities.
+A genuine bond-component plus atomless-line equivalence closes
+the formerly assumed GLOBAL line/bond component count and rank
+equality. The next step is the separate LOCAL restriction bridge:
+actual restricted bond graph -> existing induced bond graph
+defining complete-component rho; actual restricted line graph ->
+original collision component subgraph. Do not infer termwise rho
+from the global identity. Generic exact component-edge equivalence
+is now available for actual per-component event counts.
 
-C456 proves actual finite-word coverage and fixed-query null forward
-images for arbitrary modified rules, plus countability of EVERY raw
-E/T output fiber. Countability does not imply finiteness or summability.
-C454--C455 separately prove E's actual raw integral, L1 contraction,
-fixed-start AE flow/transfer semigroups, density congruence,
-selection independence and test duality. No all-output convergence
-or all-restart-times common AE set is asserted.
+C457's T raw integral, absolute convergence and L1 conclusions
+remain conditional on unresolved actual T-map AE-measurability.
+The ordinary D4.3 oracle supplies neither semantic soundness nor
+measurability. Graph invariance does not itself prove the full
+governing gate invariant or identify graph rank with bond rho.
+C456's EVERY-output countability is not finiteness/summability.
+C454--C455 E integral, L1, fixed-start AE semigroup, selection and
+duality results remain independently proved under guarded inputs.
 
-No numbered main result is closed. Protect independent external E/O
-separation work. Actual-molecule construction, prescribed support
-measurability, legacy RAW/operator migration, the distinct PAPER
-multiplier, physical (5.14)/(5.59), truncation isolation, prefix-rule
-restriction, Footnote-6 history, every-permutation compatibility,
-single-root covariance, full (5.61), quantitative (5.46), Proposition
-5.16, first-layer, C-only/new-boundary, fixed-end/sign and original
-Bol-seminorm/Step-3 d <= 4 remain distinct. Legacy total E-realization
-is impossible at d=2,N=2,epsilon=1; use guarded AE certificates only.
-Alexander/BFK remain explicit source inputs, and ordinary BFK is not
-the modified subcollection bound. Protect the unrelated work-split
-edit and all external worktrees. No worker merge or push.
+No numbered main result is closed. Protect independent external
+E/O separation work. Actual-molecule construction, prescribed
+support measurability, legacy RAW/operator migration, the distinct
+PAPER multiplier, physical (5.14)/(5.59), truncation isolation,
+prefix-rule restriction, Footnote-6 history, every-permutation
+compatibility, single-root covariance, full (5.61), quantitative
+(5.46), Proposition 5.16, first-layer, C-only/new-boundary,
+fixed-end/sign and original Bol-seminorm/Step-3 d <= 4 remain.
+Legacy total realization is impossible at d=2,N=2,epsilon=1; use
+guarded AE certificates. Alexander/BFK are explicit source inputs;
+ordinary BFK is not the modified subcollection bound. Protect the
+unrelated work-split edit and all external worktrees. No merge/push.
 ## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
@@ -14682,6 +14683,234 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 458: actual closed event graphs, backward-null histories and exact global line/bond rank (2026-09-16)
+
+Based on verified C457 `5a10485c094070da6f9ebc6a75db1a321c1eb244`.
+Actual finite modified histories now pull arbitrary outer-null output
+sets back to null initial sets WITHOUT a selected-map measurability
+premise. At each fixed query this excludes physical contact, hence
+terminal collisions for ALL extensions of the SAME closed actual
+history, on ONE initial AE set. Positive prescribed reductions of
+such histories have genuinely isomorphic collision line graphs.
+
+Separately, an actual component equivalence proves the formerly
+supplied GLOBAL bond/line component-count equality, retaining each
+atomless line. Global bond and all-atom line-graph circuit ranks
+therefore agree without the former count hypothesis. This is NOT
+yet the per-complete-component bond-rho/event-graph bridge, and
+does not prove Definition-4.3 oracle soundness or T-measurability.
+
+Source map and exact implementation bridges:
+
+- C1316, `Boltzmann/HardSphere/PrescribedCollisionEventGraph.lean`:
+  construct the collision multigraph on the original physical Fin N
+  vertices and literal CLOSED-window CollisionOccurrenceOn edge carrier.
+  Actual ordered-pair collision rigidity makes the unordered endpoints
+  independent of witness choice. Parallel event identities remain.
+  A positive C-view's stored event bijection DERIVES the event Fintype.
+  Actual two-bottom-port incidence and stored particle-label agreement
+  DERIVE the endpoint square, including isolated physical vertices.
+  The graph isomorphism retains the SAME line labels, event equivalence
+  and event times. No event-count surrogate or endpoint hypothesis.
+- C1317, `Boltzmann/HardSphere/ModifiedAEBackwardNullPreservation.lean`:
+  each genuine unrestricted physical word pulls arbitrary outer-null
+  outputs back to null inputs ON ITS SOURCE by its actual forward
+  restricted-volume law. Countably many words cover actual finite
+  selected certificates; identity fallback contributes only the
+  original null set. This proves raw-map backward-null preservation
+  and AE-filter Tendsto without measurability, disjoint sources or BFK.
+  T adapters discharge finite histories with the original guarded
+  Alexander field. No measurable QuasiMeasurePreserving record is claimed.
+- C1318, `Boltzmann/HardSphere/ModifiedAEFixedQueryContactExclusion.lean`:
+  pull genuine physical contact-boundary exclusion through C1317.
+  At each FIXED query, ONE initial AE set excludes contact on ALL
+  particle pairs, hence collision for EVERY raw trajectory sharing
+  the actual query state and every extension of the SAME closed
+  actual history. No admissibility or outgoing-germ agreement is
+  required when contact is absent. Query is not moved inside AE.
+  T requires no unresolved measurability or extra fixed-time-null field.
+- C1319, `Boltzmann/HardSphere/ClosedHistoryCollisionEventGraph.lean`:
+  actual strict-past ordered-pair locality extends to the CLOSED
+  history under TWO explicit terminal-collision exclusions. The
+  terminal case uses these premises, not history equality alone.
+  The resulting event equivalence preserves literal times and physical
+  pairs; the graph isomorphism fixes Fin N vertices. Both event
+  Fintypes are explicit carrier instances, not a finite-count surrogate.
+- C1320, `Boltzmann/Molecule/CollisionEventClusterRank.lean`:
+  actual exhaustive line traversals connect their atoms through genuine
+  parent bonds. The resulting bond-component-or-atomless-line tag is
+  constant along actual line adjacency and therefore components.
+  It is a literal left inverse of the SAME previously proved
+  surjective component source. Hence bond components plus ORIGINAL
+  atomless lines are equivalent to line-graph components. The exact
+  empty-end correction closes the existing GLOBAL circuit-rank
+  comparison without assuming component counts or restricting to C-only.
+  An empty atom graph has no fabricated bond component. Local component
+  rho must still be obtained through actual restriction/graph bridges.
+- C1321, `Boltzmann/HardSphere/PositivePrefixCollisionGraphHistoryInvariant.lean`:
+  compose first prescribed reduction -> actual first event graph ->
+  closed-history event equivalence -> inverse second prescribed
+  reduction. This preserves SAME physical particles and literal
+  stored event times. Collision connectedness and GLOBAL collision
+  graph rank are invariant, not Definition-3.13 bond rho.
+  At each fixed query, C1318 discharges BOTH endpoint exclusions
+  simultaneously for ALL extensions and ALL supplied actual positive
+  reductions/label agreements on ONE initial AE set. No uncountable
+  intersection, reduction construction or oracle acceptance is inferred.
+- C1322, `Boltzmann/Combinatorics/MultigraphIsoComponentEdges.lean`:
+  restrict a genuine multigraph isomorphism to its original component
+  edge subtypes. Membership keeps the universal ALL-endpoints
+  condition. Actual forward/inverse edge readers preserve loops and
+  parallel identities; counts follow from the actual equivalence.
+  Chosen-endpoint component naturality follows from universal
+  membership, not an assumption that choices commute. This is generic
+  component-edge transport, not a molecule-component identification.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1, 3.6--3.8, 3.13,
+3.15 and 3.17, Remarks 3.9, 3.14 and 3.16, Footnote 6, Definition 4.3,
+and the complete Proposition-4.5 proof in Appendix A, printed pages
+25--30, 35 and 186--188. The complete relevant source passages were
+read, retaining incoming-valued paths, closed terminal events and
+the separate strict-past word convention.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Seven production modules: 1,273 lines / 65,074 bytes; 45 public
+declarations (36 theorems, nine definitions), eight private helpers
+(seven theorems, one definition), no project axioms. All final
+scratches passed trust-zero, warnings-as-errors, autoImplicit-false
+compilation with default resources. FULL independent semantic/API
+QA and exact repair-delta reversals passed.
+
+C1317's proof-only preimage/fallback coercion repair succeeded EMPTY
+as a child of ROOT REAP 10569 exit 1, before C1318's local reserved
+keyword error. Renaming that local binder gives successful EMPTY
+C1318 in ROOT REAP 27696 exit 1, before C1316's Fintype elaboration
+errors. C1316 installs only its SAME derived event Fintype locally,
+with no additional premise; it and first-pass C1319 passed EMPTY
+at ROOT REAP 4832 exit 0. C1321's field-notation linebreak repairs
+succeeded EMPTY in ROOT REAP 30877 exit 1, before C1320's obsolete
+empty-Finset lemma spelling. Its failed intermediate simpa was
+replaced with the exact current lemma, not a disabled linter.
+Final C1320 and first-pass C1322 passed EMPTY at ROOT REAP 22284
+exit 0. Promotion changes ONLY imports with byte deltas
+0, 0, +9, +9, 0, +18 and 0; carriers and statements are unchanged.
+
+Production freeze hashes (SHA256):
+
+- C1316: `b1b7d85bfa9dd0ec4947526a9a59782af1c99156adb2d9bbe2cd1256504ff50d`.
+- C1317: `4a855ca4cf4a10dde58e70e42e05a88ce36244b40ef19a2bfa2439694bb3801e`.
+- C1318: `285d58f512c70a71870ff3d92e6e0ced56d801b25c999706610cc0b8f2d679f6`.
+- C1319: `c66b24eb593f66cc03aac16cb16a4aa3cf571028f4ca0321c2998f2a51b2c9e5`.
+- C1320: `7a86a13915f9b958d0fcf4bcbff4c646b47c1ccb511bf9caa153ea35da0779f3`.
+- C1321: `a8609a7232acb56b7e8601066704b6a2f54f5524ca3d0e8dce3add3a9a45373e`.
+- C1322: `3895c2cd71abd30ce62ffd873946c25cd0207e15da25ffb10b6b51b9e093eeca`.
+
+The next exact dependency is local, not a consequence of the
+GLOBAL rank identity: compare an actual complete-component
+restriction's bond graph with the existing induced bond graph
+defining its recollision number, and its line graph with the
+original component subgraph. C1322 supplies literal event-count
+transport; neither aggregate identities nor equal cardinalities
+may replace these representation bridges.
+
+C457's conditional T integral and L1 laws still require actual
+T-map AE-measurability. Ordinary D4.3 context/oracle still supplies
+neither semantic soundness nor that measurability. C458 does not
+construct positive/zero-layer reductions, resolve full molecule
+uniqueness or layer/initial-link ambiguities, or prove finite fibers
+from C456's countability. C454--C455 E integral/semigroup results
+remain independent. No numbered main result is closed.
+
+Alexander/BFK remain explicit source inputs, never axioms; ordinary
+BFK is not the modified subcollection bound. Preserve external E/O
+separation work. Actual-molecule construction, prescribed support
+measurability, legacy RAW/operator migration, the distinct PAPER
+multiplier, physical (5.14)/(5.59), truncation isolation, prefix-rule
+restriction, Footnote-6 history, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), Proposition
+5.16, first-layer, C-only/new-boundary, fixed-end/sign and original
+Bol-seminorm/Step-3 d <= 4 remain separate. Legacy total realization
+is impossible at d=2,N=2,epsilon=1; only guarded AE certificates
+are used. Protected work-split +41 and external worktrees are
+untouched. No worker merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.CollisionOccurrenceOn.particlePair`
+- `Boltzmann.Molecule.CollisionOccurrenceOn.particlePair_eq_of_collisionAtPair`
+- `Boltzmann.Molecule.CollisionOccurrenceOn.particlePair_not_isDiag`
+- `Boltzmann.Molecule.closedCollisionEventGraph`
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.collisionEventFintype`
+- `Boltzmann.HardSphere.prescribedCollisionEvent_particlePair_eq_lineEndpoints`
+- `Boltzmann.HardSphere.prescribedCollisionEventGraphIso`
+- `Boltzmann.HardSphere.prescribedCollisionEventGraphIso_vertexEquiv`
+- `Boltzmann.HardSphere.prescribedCollisionEventGraphIso_edgeEquiv`
+- `Boltzmann.HardSphere.prescribedCollisionEventGraphIso_edge_time`
+- `Boltzmann.Molecule.volume_definition73PhysicalCollisionWordBranch_source_inter_preimage_eq_zero`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.volume_flowMap_preimage_eq_zero_of_finiteCollisions`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.tendsto_ae_flowMap_of_finiteCollisions`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.volume_truncatedAEFlowMap_preimage_eq_zero`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.tendsto_ae_truncatedAEFlowMap`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_flowMap_allPairs_noContact_of_finiteCollisions`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allTrajectories_noCollisionAt_query_of_finiteCollisions`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allClosedHistoryExtensions_noTerminalCollision_of_finiteCollisions`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_truncatedAEFlowMap_allPairs_noContact`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_truncated_allClosedHistoryExtensions_noTerminalCollision`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.collisionAtPair_iff_of_le_of_not_terminalCollision`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.closedCollisionOccurrenceEquiv_of_not_terminalCollision`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.closedCollisionOccurrenceEquiv_of_not_terminalCollision_time`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.closedCollisionOccurrenceEquiv_of_not_terminalCollision_particlePair`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.closedCollisionEventGraphIso_of_not_terminalCollision`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.closedCollisionEventGraphIso_of_not_terminalCollision_vertexEquiv`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.closedCollisionEventGraphIso_of_not_terminalCollision_edgeEquiv`
+- `Boltzmann.Molecule.RawIncidence.atomBond_componentOf_eq_of_atomsOnLine`
+- `Boltzmann.Molecule.RawIncidence.lineCollisionComponentEquivBondOrAtomless`
+- `Boltzmann.Molecule.RawIncidence.lineCollisionComponentEquivBondOrAtomless_inl`
+- `Boltzmann.Molecule.RawIncidence.lineCollisionComponentEquivBondOrAtomless_inr`
+- `Boltzmann.Molecule.RawIncidence.card_lineCollisionComponent_eq_bondComponent_add_empty`
+- `Boltzmann.Molecule.RawIncidence.circuitRank_atomBond_eq_lineCollision_of_linePath`
+- `Boltzmann.HardSphere.positivePrefixCollisionGraphIso_of_sameHistory`
+- `Boltzmann.HardSphere.positivePrefixCollisionGraphIso_of_sameHistory_vertex`
+- `Boltzmann.HardSphere.positivePrefixCollisionGraphIso_of_sameHistory_eventTime`
+- `Boltzmann.HardSphere.positivePrefixCollisionGraphs_sameComponent_iff_of_sameHistory`
+- `Boltzmann.HardSphere.positivePrefixCollisionGraphs_circuitRank_eq_of_sameHistory`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allClosedHistoryPositiveReductions_sameComponent_iff_of_finiteCollisions`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.edgeInComponent_map_iff`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.componentEdgeEquiv`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.componentEdgeEquiv_apply_val`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.componentEdgeEquiv_symm_apply_val`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.componentEdge_card_eq`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.edgeComponent_map`
+
+Verification receipt for this exact C458 initial packet:
+
+- Base HEAD: `5a10485c094070da6f9ebc6a75db1a321c1eb244`.
+- Initial staged tree:
+  `01e4cd27609af7e45344b39d106a480a708b0614`.
+- Seven production modules and the generated umbrella passed strict
+  trust-zero, warnings-as-errors, autoImplicit-false compilation at
+  ROOT REAP 27503 exit 0; all eight logs are empty.
+- Staged preflight ROOT REAP 48180 returned actual exit 0.
+  Its log has 653 lines / 57,926 bytes, SHA256
+  `cc8216e27543ab739b3adc6a3f40aafc38ed8af7934146f6c373f5681ca437e4`.
+  All ten local gates passed: 10,827 build jobs; 2,171 modules;
+  2,172 Lean files; 4,504 internal edges; 14,641 axiom-audited
+  declarations; 16,794 blueprint declarations; 19 English documents;
+  381 documentation files and 11 local links. The optional examples
+  target is absent and explicitly skipped, not reported as compiled.
+- Independent FULL immutable initial-packet QA passed: exact 14 paths,
+  source/import-only promotion, all 45 names once in both registries,
+  hashes, four identical English bodies and exact historical reversal.
+  Initial body SHA256:
+  `98ec8c08d90cbeff13ddeaa94e9b0ef9f9c0b1cc36e32a6b9624a2b0c287b26d`.
+- The protected work-split remains the sole unstaged +41/0 edit,
+  SHA256 `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`;
+  all three external worktree HEAD/status baselines remain unchanged.
+- This receipt changes ONLY the four identical documentation bodies.
+  A final staged ten-gate rerun and independent receipt-delta review
+  are required before a freshly guarded local commit. No push.
 
 ## CYCLE 457: invariant truncation gates and conditional actual T raw integral preservation (2026-09-16)
 
