@@ -37287,6 +37287,160 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 418: actual marked inputs, ordered labels and independent class weights (2026-09-15)
+
+C418 preflight and independent saved-blob receipt:
+
+- Base commit: `123c071f5b2676c398ef465b46f0a94f00df3daa`.
+- Reviewed staged tree: `d35cc5ed74de8c519875c76ec195968b312eeff1`.
+- All six production modules and the umbrella passed a fresh strict rerun:
+  trust zero, warnings as errors, autoImplicit false, default resources;
+  all seven rerun logs are empty. The prior session's unavailable completion
+  was not used as verification evidence.
+- Stable-stage preflight passed all ten checks: 10,593 build jobs,
+  1,937 modules, 1,938 trust-audited Lean files, 4,017 internal import edges,
+  13,614 public axiom-audit declarations and 15,767 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c418.RA2GfM/verify-preflight.log`;
+  652 lines / 57,885 bytes; SHA256
+  `f1da3258cf272dbb821b2233cbd0a44259e58dc63a3449f9fb12ba9c27bc98d8`.
+- Independent immutable saved-blob QA verified thirteen paths, six source
+  hashes, 780 lines / 41,255 bytes, thirteen public declarations
+  (two definitions and eleven theorems), six private theorems and no
+  private definitions. Both registries are exact and duplicate free.
+  Five import substitutions recover reviewed scratch, adding 45 bytes.
+  The four sections are identical and historical documents recover
+  except the current operational frontier.
+- The actual marked input and original component class factors now have
+  exact carrier bridges. The physical Penrose product law, single-root
+  covariance, every-permutation compatibility and class-series separation
+  have not been inferred from them.
+- The protected 41-line work-split edit remains unstaged and byte-identical.
+  Both external workers are untouched. Section 11 remains at `1a485e46`
+  with three newly observed untracked toy-model modules; Claude remains
+  at `a2156fd7` with its four existing statuses. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-only delta QA precede local commit.
+
+
+Based on verified C417 `123c071`, this milestone closes actual label-order,
+configuration-carrier and component-class-weight interfaces in the
+(5.59)--(5.69) route. It does not supply the physical Penrose product law.
+
+- C1079 derives every strict label comparison for the canonical independent
+  RHS with C1076's increasing realization. Normalized source nonroots lie
+  above their component roots; allocated target nonroots lie above all
+  ambient roots. The four root/nonroot cases prove preservation AND
+  reflection for retained and single components. The retained map is the
+  EXISTING fixed-root equation-(5.15) relabeling with identity full data.
+  A single root changes from 1 to its displayed root, so this is not a
+  fixed-root single relabeling or a root-renaming operator law.
+- C1081 conjugates the unchanged ordered composition of actual one-based
+  component lifts to the ORIGINAL zero-based Configuration. The actual
+  readers and product inputs agree through the existing coordinate
+  equivalence. Hence the same separable-input theorem holds on the exact
+  Penrose carrier, with no new carrier or input-equality premise.
+- C1080 maps the ORIGINAL Definition-5.11 single-root quotient into the
+  original fixed-Icc-1-1 marked quotient by adding only the empty marking.
+  The genuine original molecule isomorphism descends to the marked
+  relation. Every actual realization's single class is exactly this map
+  of its stored single class, with no normalization or reselection.
+- C1082 reads the actual retained class in the existing root-H fiber using
+  ONLY its stored literal root-set equality. Its explicit Eq.mp changes
+  the dependent quotient type, not the molecule, labels or marking.
+- C1083 proves that the actual finite product of component CLASS averages
+  is the stored retained fixed-root-fiber weight times the product of
+  original single-class weights. Retained roots are restricted from the
+  ambient configuration; each single is evaluated at its displayed root.
+  The same per-component normalized-integrability proofs are used, with
+  the retained proof transported along the same root equality. No
+  all-root integrability, raw-weight invariance or summability is assumed.
+- C1084 proves that the actual marked equation-(5.42) input equals the
+  existing component product on EVERY original configuration. The actual
+  root/nonroot equivalences reconstruct every point, so the earlier
+  assembled-input identity is not restricted to an assumed image.
+  Applying C1081 gives the action of the genuine lifted local operators
+  on this actual marked input. The full retained joint cumulant and the
+  separately explicit E_empty = 1 convention remain intact.
+
+The operator proofs commute no arbitrary operators and retain the empty
+residual slot. All root, nonroot, line and class carriers use existing
+coordinate maps, not cardinality identifications. Finite scalar factors may
+commute in R; neither a signed-fiber interchange nor a physical operator
+identity follows. The exact physical equation-(5.14)/(5.59) law, semantic
+oracle restriction closure, local well-definedness and signed-fiber
+summability remain. Every-permutation compatibility in the normalized
+class-average theorem has NOT been discharged.
+
+Next compose the new exact component-weight reader with the conditional
+outer theorem, and separate the genuine independent-choice Sigma/Pi sum
+only with appropriate finiteness or summability. The actual marked fixed-H
+class's finiteness needs its own proof; unmarked Icc-root finiteness cannot
+silently replace it. Single-root operator covariance after (5.69) remains.
+The current unrestricted first-layer decoder is still concretely
+noninjective. Preserve its source/physical convention distinction and the
+valid ell != 1, covered-input and assembled-image correspondences.
+
+Locked source: arXiv:2408.07818v3, Definition 5.7(2c), printed pp. 41--42;
+Definition 5.11 and Remark 5.13, p. 48; Definition 5.14 and complete
+Proposition 5.16, pp. 49--54, especially (5.42) and (5.58)--(5.69).
+The relevant full context and direct carrier/operator APIs were read.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All six final scratch modules passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and default resources, with empty final logs.
+Independent complete source/direct-API QA passed. C1079's engineering
+repairs use typed root-membership equality transports, explicit reduction
+of id in two upper bounds, and let-zeta reduction before line introductions.
+C1081 explicitly fuses nested List.map; C1082 opens the existing AnyRoot
+namespace. Preserved originals reverse exactly. C1080, C1083 and C1084
+compiled unchanged. Production changes only five import paths, adding
+45 bytes; no statement, linter, resource or trust changes.
+
+Full (5.61), physical (5.59), quantitative (5.46), operator/L1 realization
+and Proposition 5.16 remain open. Prescribed history/Footnote-6, signs,
+fixed-end parameters and bad-initial-set null-image control remain.
+Original Bol-seminorm/Step-3 still requires d <= 4 lattice-ball coverage,
+despite all-dimensional pointwise Gaussian solutions. No changed seminorm,
+uncontrolled B0, Proposition 7.5, Proposition 7.2 or Theorem 1 closure.
+
+Both external workers and the protected 41-line work-split edit are
+untouched. At C417's final QA, Section 11 independently advanced to clean
+`1a485e465dc93374d9e54b57c271e8bb7a58f012`; Claude remained
+`a2156fd7fe09b1cc2ffdc30193df6517016813db` with four existing statuses.
+Further worker progress is outside this checkpoint. No push or usage reset.
+
+Production freeze: 780 lines / 41,255 bytes; thirteen public declarations
+(two definitions and eleven theorems), six private theorems, no private
+definitions.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514CanonicalAllocationLabelOrder.lean` | 232 | 13084 | `35226d8ff62df6ef45eb20f5006acf65226397286d609dab94c540f9b3029695` |
+| `Boltzmann/HardSphere/Definition514SingleClassMarkedEmbedding.lean` | 83 | 3646 | `9a73159c1144ed34311fc0cf8b7aac7f88e1b3e4a2b4e1a5fe23422da5a9c9c2` |
+| `Boltzmann/HardSphere/Definition514NormalizedSeparableOperatorProduct.lean` | 135 | 7240 | `0acd74ba27d57bae0ef2a7d576d147c70f29a73f2a9a5520a4250c542989af88` |
+| `Boltzmann/HardSphere/Definition514RealizedRetainedClassFiber.lean` | 73 | 3341 | `6d250e708a574c3d974c289f8925489233557e48373ecb61bd0019da04995a5b` |
+| `Boltzmann/HardSphere/Definition514IndependentComponentClassProduct.lean` | 142 | 7608 | `89c9f6beafa2bbed6a64b9b653a697cd65e7d8cac9f3a2259ac8c50db9e10d0b` |
+| `Boltzmann/HardSphere/Definition514MarkedInputOperatorProduct.lean` | 115 | 6336 | `b93395ddce7ff3826f65239bb6688b459dabd2dfd50950ae0e034924a12861ff` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514Equation561CanonicalRetainedAllocatedLabel_lt_iff`
+- `Boltzmann.HardSphere.definition514Equation561CanonicalSingleAllocatedLabel_lt_iff`
+- `Boltzmann.HardSphere.definition514Equation561CanonicalRetainedOrderPreservingRelabeling`
+- `Boltzmann.HardSphere.definition514SingleClassMarkedEmbedding`
+- `Boltzmann.HardSphere.definition514SingleClassMarkedEmbedding_mk`
+- `Boltzmann.HardSphere.definition514Equation561RealizedSingleComponent_markedClass`
+- `Boltzmann.HardSphere.definition514ReadComponentConfiguration_eq_normalized`
+- `Boltzmann.HardSphere.definition514ComposeNormalizedComponentLifts_separableInput`
+- `Boltzmann.HardSphere.definition514PaperComposeNormalizedComponentLifts_separableInput`
+- `Boltzmann.HardSphere.definition514Equation561RealizedRetainedComponent_markedClass`
+- `Boltzmann.HardSphere.definition514Equation561IndependentComponentClassProduct`
+- `Boltzmann.HardSphere.definition514CanonicalMarkedEquation542Input_eq_componentProduct`
+- `Boltzmann.HardSphere.definition514CanonicalMarkedComposeLifts_equation542Input`
+
 ## CYCLE 416: normalized assembly replacement and genuine component class products (2026-09-15)
 
 Based on verified C415 `ba1aa47`, this milestone closes the
