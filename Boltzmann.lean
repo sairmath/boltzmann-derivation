@@ -1441,6 +1441,7 @@ import Boltzmann.Molecule.Cutting.ToyModels
 import Boltzmann.Molecule.Cutting.ToyNoTwoEndpoints
 import Boltzmann.Molecule.Cutting.ToyPathCandidate
 import Boltzmann.Molecule.Cutting.ToyPathCandidateAtomEvents
+import Boltzmann.Molecule.Cutting.ToyPathCandidateCarrierReaders
 import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossBondUnique
 import Boltzmann.Molecule.Cutting.ToyPathCandidateCrossings
 import Boltzmann.Molecule.Cutting.ToyPathCandidateDynamicIncidence
@@ -1451,6 +1452,7 @@ import Boltzmann.Molecule.Cutting.ToyPathCandidateEventTimes
 import Boltzmann.Molecule.Cutting.ToyPathCandidateFacts
 import Boltzmann.Molecule.Cutting.ToyPathCandidateFixedScales
 import Boltzmann.Molecule.Cutting.ToyPathCandidateForest
+import Boltzmann.Molecule.Cutting.ToyPathCandidateLabeledReduction
 import Boltzmann.Molecule.Cutting.ToyPathCandidateMissing
 import Boltzmann.Molecule.Cutting.ToyPathCandidateNoTwo
 import Boltzmann.Molecule.Cutting.ToyPathCandidatePairCount
@@ -1458,11 +1460,17 @@ import Boltzmann.Molecule.Cutting.ToyPathCandidateParentStage
 import Boltzmann.Molecule.Cutting.ToyPathCandidateParticleLabels
 import Boltzmann.Molecule.Cutting.ToyPathCandidatePhysicalReduction
 import Boltzmann.Molecule.Cutting.ToyPathCandidatePortParticles
+import Boltzmann.Molecule.Cutting.ToyPathCandidateReaderGoodness
+import Boltzmann.Molecule.Cutting.ToyPathCandidateReaderInput
 import Boltzmann.Molecule.Cutting.ToyPathCandidateRealized
 import Boltzmann.Molecule.Cutting.ToyPathCandidateScales
 import Boltzmann.Molecule.Cutting.ToyPathCandidateSelection
+import Boltzmann.Molecule.Cutting.ToyPathCandidateSourceRealization
 import Boltzmann.Molecule.Cutting.ToyPathCandidateStructure
 import Boltzmann.Molecule.Cutting.ToyPathCandidateTrajectoryCarrier
+import Boltzmann.Molecule.Cutting.ToyPathCandidateUniformEventDomain
+import Boltzmann.Molecule.Cutting.ToyPathCandidateUniformEvents
+import Boltzmann.Molecule.Cutting.ToyPathCandidateUniformReduction
 import Boltzmann.Molecule.Cutting.ToyPathCompressionEndpoints
 import Boltzmann.Molecule.Cutting.ToyPathCompressionExists
 import Boltzmann.Molecule.Cutting.ToyPathConstantRegime
@@ -1534,6 +1542,8 @@ import Boltzmann.Molecule.Cutting.ToyPolygonVelocity
 import Boltzmann.Molecule.Cutting.ToyPolygonWindow
 import Boltzmann.Molecule.Cutting.ToyPolygonWindowPairs
 import Boltzmann.Molecule.Cutting.ToyProper
+import Boltzmann.Molecule.Cutting.ToyReaderInput
+import Boltzmann.Molecule.Cutting.ToyReductionReaderVelocityGap
 import Boltzmann.Molecule.Cutting.ToyRefinementCounts
 import Boltzmann.Molecule.Cutting.ToyRefinementDegree
 import Boltzmann.Molecule.Cutting.ToyRefinementEntries
@@ -1551,7 +1561,9 @@ import Boltzmann.Molecule.Cutting.ToySelectedState
 import Boltzmann.Molecule.Cutting.ToySeparatedPolygonOccurrences
 import Boltzmann.Molecule.Cutting.ToySeparatedPolygonParticipation
 import Boltzmann.Molecule.Cutting.ToySeparatedPolygonRegularity
+import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTimeGap
 import Boltzmann.Molecule.Cutting.ToySeparatedPolygonTrajectory
+import Boltzmann.Molecule.Cutting.ToySeparatedPolygonVelocityRange
 import Boltzmann.Molecule.Cutting.ToySeparatedPolygonWindowCoverage
 import Boltzmann.Molecule.Cutting.ToySortedCollision
 import Boltzmann.Molecule.Cutting.ToySortedContact

@@ -21,22 +21,36 @@ all original root alternatives, the quantitative constant regime, and a
 selected branch of the original literal Q with all-33 goodness, while its
 original paired count is strictly below the original v-star count.
 
-This is a checked countermodel to that finite structural implication, and
-checkpoint 038 now constructs a complete actual associated topological
-reduction of the same candidate. Its original atoms, global maximal pieces,
-ports, event clocks and particle labels are realized by the complete separated
-trajectory. The result is also transported to the exact original line-count
-carrier required by the associated-reduction predicate.
+This is a checked countermodel to that finite structural implication.
+Checkpoint 038 constructed a complete actual associated topological reduction
+of the same candidate. Checkpoint 039 now combines that actual reduction,
+its strict original event-time domain, all-33 goodness of its own original
+reader, the original source scales, and the unchanged finite paired deficit
+in one theorem. Physical diameter and width are exactly the same epsilon and
+tau fields used by the source parameter record. The original particle-carrier
+transport preserves the complete reader pointwise.
 
-Proposition 11.24 is not marked complete. The remaining direct source bridge
-is all-33 goodness and a genuine branch of the original literal Q for that
-same actual trajectory reader and the same parameter epsilon. The preceding
-scheduled-reader branch does not supply that physical-reader statement.
-The paper does not state positive measure or nonzero integrals as additional
-11.24 hypotheses; those stronger contribution claims are kept separate.
-No general Proposition 10.4 or unconditional missing upper-atom implication
-is asserted. Alexander regularity and BFK collision upper bounds alone do
-not give that implication.
+For any supplied genuine source initial-value identity and strictly positive
+initial density, the same original literal Q is positive at this actual
+reader. Its measurable singleton/complement split has a nonempty selected
+support that is all-good throughout. The source density assumptions are
+explicit; this is not a claim to construct all Section 4--5 dependencies.
+
+Proposition 11.24 is not marked complete. Its exact no-loss paired-bond
+conclusion is still contradicted by the checked count on this same formalized
+source/trajectory family. The precise issue is upper-atom incidence for
+counted crossing lines and their partners: a line may continue as an upper
+root without meeting any atom in the selected upper slab. An actual
+trajectory, strict source time domain and all-good original-Q reader do not
+remove that possibility. The general proved estimate retains the explicit
+error `v-star <= paired + 2 * upperCrossingCount`; it is not substituted for
+the paper's literal no-loss assertion.
+
+The paper does not state positive measure, nonzero integrals or equality to
+an independently prescribed flow as extra 11.24 hypotheses. Those stronger
+contribution claims remain separate and are not asserted. No general
+Proposition 10.4 or unconditional missing upper-atom implication is asserted.
+Alexander regularity and BFK collision upper bounds alone do not give it.
 
 Production changes are confined to new `Boltzmann/Molecule/Cutting/Toy*.lean`.
 Integration changes are limited to `Boltzmann.lean`, `blueprint/lean_decls`,
@@ -803,7 +817,91 @@ in force. Generic Proposition 10.4 and its `NoTwoOvSegments` input remain
 conditional. Evidence and independent source reviews for this checkpoint
 are under `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-038`.
 
+### Same-parameter actual reader and literal Q (checkpoint 039)
+
+`ToyPathSequence.candidate_selected_fixedScales_actual_source_realization`
+in `ToyPathCandidateSourceRealization`
+retains the entire earlier fixed-scale source-boundary conclusion at dimension
+three and adds an actual reduction of the same candidate. Its original
+paired deficit is unchanged. The new witness does not depend on a proposed
+upper-atom hypothesis or on a supplied final reduction.
+
+- `ToySeparatedPolygonVelocityRange` puts every actual particle velocity in
+  one finite set depending only on polygon size and time width. Repeated
+  velocities in unrelated particles or blocks are allowed.
+- `ToyReductionReaderVelocityGap` derives distinct outgoing readers at every
+  original C event from its actual collision law. The finite actual range
+  then gives a positive common velocity gap, chosen before any diameter or
+  candidate parameter record.
+- `ToySeparatedPolygonTimeGap` proves injectivity and a positive finite gap
+  of the actual native clock. Its event injection is obtained from the actual
+  collision correspondence at diameter one-half; the resulting native clock
+  and its gap do not depend on the later diameter.
+- `ToyPathCandidateUniformEvents` and `ToyPathCandidateUniformEventDomain`
+  choose their perturbation bounds before all candidate scale records.
+  Original event identities, strict layer windows, parent order, and full
+  per-line jump classification are retained. This is a new uniform proof
+  from parameter-free geometry, not an exchange of existential quantifiers.
+- `ToyPathCandidateUniformReduction` combines those same actual events with
+  actual admissibility, global-piece coverage and trajectory regularity.
+  It produces the complete original reduction, strict source time domain,
+  original owner labels and global non-overlap uniformly before later scales.
+- `ToyPathCandidateReaderGoodness` fixes a positive perturbation, then a
+  positive gap, and only afterward accepts source parameters and epsilon.
+  The actual original edge/atom reader has both singleton goodness and an
+  open neighborhood on which all original {33} tests hold.
+- `ToyReaderInput` evaluates the original real literal Q at arbitrary original
+  phase readers in the strict original time domain. Empty original links
+  give the original bottom-density product with every printed shift intact.
+  Genuine initial-value identity and positive initial density yield a
+  pointwise positive value at the actual reader.
+- `ToyPathCandidateReaderInput` constructs a measurable singleton/complement
+  split of that same original Q. Its selected support is nonempty and
+  all-good throughout. It proves neither a positive-measure contribution nor
+  an integral identity for a singular collision measure.
+- `ToyPathCandidateSourceRealization` fixes C and the polygon size before
+  later scale choices. It first chooses the actual perturbation and gap,
+  then shrinks the requested epsilon bound using the original exponent.
+  The unchanged source family chooses one parameter record. Its proved width
+  equality identifies the physical width with that same record's tau; its
+  actual epsilon is used in the reduction, time domain, reader goodness,
+  literal Q, both actual maxima, and every original count.
+- `ToyPathCandidateCarrierReaders` proves equality of the complete actual
+  reader after transport to the original line-count particle carrier.
+  Affine uniqueness uses actual position and velocity on unchanged global
+  piece time sets and the existing original particle-label equivalence.
+
+- `ToyPathCandidateLabeledReduction` derives the original normalized-label
+  agreement from the proved native edge-owner formula. The exact original
+  line-count trajectory therefore has a labeled associated-reduction
+  certificate; label agreement is proved rather than added as a premise.
+  This still concerns the constructed trajectory, not a separately
+  prescribed flow trajectory.
+
+The superseded parameter-dependent scratch `ToyPathCandidateStrictEventDomain`
+and unsuccessful literal parameter-identity probe are not production files.
+The uniform theorem supplies the stronger bound in the required order.
+Independent reviews check actual carriers, all quantifier dependencies and
+the printed Proposition 11.24 source scope. The original general
+`NoTwoOvSegments` assumption remains explicit; the concrete candidate has
+its own proved instance. The numerical deficit and the root-without-upper-atom
+obstruction remain precise source issues, not a wait for another worker.
+
+Evidence is retained under
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-039`.
+
 ## Verification and commit records
+
+Checkpoint 039 adds 12 production modules and 18 explicit public names, for
+347 Toy modules and 2,040 public declarations. Every new file has passed
+trust-zero, warnings-as-errors, autoImplicit-false compilation. The preceding
+335 source hashes and strict records are unchanged. Both explicit registries
+and the 1,893-import umbrella are updated. Strict manifest SHA256:
+`80cf803c15e5e7adb2131dd6d1b3cc3c6568ccbe098eeaa0829ebd42eab32b40`.
+The complete scripts/verify.sh run for this frozen source batch is pending;
+checkpoint 038 below remains the preceding fully verified checkpoint until
+the new run completes. Independent same-witness, source-scope and original
+particle-carrier reviews are retained with this batch.
 
 Checkpoint 038 adds 22 production modules and 69 explicit public names, for
 335 Toy modules and 2,022 public declarations. Each new production file is
@@ -1015,7 +1113,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 335 production modules below declare 2022 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 347 production modules below declare 2040 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -2926,6 +3024,14 @@ Boltzmann.Molecule.ToyPathSequence.sourceRootFiber
 Boltzmann.Molecule.ToyPathSequence.candidate_associated_atom_events
 ```
 
+### ToyPathCandidateCarrierReaders.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateCarrierReaders.lean) | SHA256: `97f5d00b25f9575dc0deb2a378e6a2c092b703cd24f540a5c76e2775691173c7`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidateAssociatedReductionOnLineCount_reader
+```
+
 ### ToyPathCandidateCrossBondUnique.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateCrossBondUnique.lean) | SHA256: `73cf3dfb3211c1370d35661cf13f665f1ec9c38be94844a47a27e8415ee63fc7`
@@ -3033,6 +3139,15 @@ Boltzmann.HardSphere.toy_equation588Candidate_layer_forest_atPiece
 Boltzmann.HardSphere.toy_equation588Candidate_layer_forest
 ```
 
+### ToyPathCandidateLabeledReduction.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateLabeledReduction.lean) | SHA256: `51007e0fe6086d36901c0964ea2df53605ae1b342fbf0829f1b276aa466e5502`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidateAssociatedReductionOnLineCount_matchesLabels
+Boltzmann.Molecule.ToyPathSequence.candidate_reducesByLabeledAssociatedTopologicalReductionCertificate
+```
+
 ### ToyPathCandidateMissing.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateMissing.lean) | SHA256: `27b25b0e0e4b42ee073ab9d4a40e6111a384038da66d3e4d5c6cbb2be1e923ef`
@@ -3102,6 +3217,22 @@ Boltzmann.Molecule.ToyPathSequence.candidatePortEvent_upper_core
 Boltzmann.Molecule.ToyPathSequence.candidatePortEvent_isolated
 ```
 
+### ToyPathCandidateReaderGoodness.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateReaderGoodness.lean) | SHA256: `3b4870c6df1e4bc6a68c047fdab295d9c46b95c3919a3f4c9c0477cbce35a3cb`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_actual_reader_goodness_family
+```
+
+### ToyPathCandidateReaderInput.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateReaderInput.lean) | SHA256: `27b456c919906a1d6131655710c38edc5123707acd564011a07942ae939f7ae5`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_actualReader_literalBranch
+```
+
 ### ToyPathCandidateRealized.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateRealized.lean) | SHA256: `ba546d6c05862657e8bf17b30454dcfb6e7af378331854c7a4266a4e19f07e9e`
@@ -3137,6 +3268,14 @@ Boltzmann.Molecule.ToyPathSequence.candidate_lower_candidates_nonempty
 Boltzmann.Molecule.ToyPathSequence.candidate_choose_lower
 ```
 
+### ToyPathCandidateSourceRealization.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateSourceRealization.lean) | SHA256: `efdd74f0a9dede4ba8aeadd17b9a4438ecd2a7577b7df7e997934bb36947f12e`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_selected_fixedScales_actual_source_realization
+```
+
 ### ToyPathCandidateStructure.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateStructure.lean) | SHA256: `a065b7e808ab5418ae7cc0445895b7330cb5677ef407780815797dc08e665db2`
@@ -3163,6 +3302,30 @@ Boltzmann.Molecule.ToyPathSequence.candidateTrajectoryOnLineCount_nonoverlap_iff
 Boltzmann.Molecule.ToyPathSequence.candidateAssociatedReductionOnLineCount
 Boltzmann.Molecule.ToyPathSequence.candidateAssociatedReductionOnLineCount_preserves
 Boltzmann.Molecule.ToyPathSequence.candidate_reducesByAssociatedTopologicalReductionCertificate
+```
+
+### ToyPathCandidateUniformEventDomain.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateUniformEventDomain.lean) | SHA256: `1c2325f4f6a46c6dbccba6796c88e02dfd8842427ba7a3168a8a50bbbef40263`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_native_event_times_uniform_domain
+```
+
+### ToyPathCandidateUniformEvents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateUniformEvents.lean) | SHA256: `10da1f5bcb7f26bdda0e4eed92b0821303e956da07803d3f13d9e72d288ed643`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_associated_atom_events_uniform_parameters
+```
+
+### ToyPathCandidateUniformReduction.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateUniformReduction.lean) | SHA256: `bd69f03092762a3f4e004e8288de1d3577e7e289be719e4f691a7cbda9ed8748`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_associated_topological_reduction_uniform_parameters
 ```
 
 ### ToyPathCompressionEndpoints.lean
@@ -4096,6 +4259,25 @@ Boltzmann.Molecule.RawIncidence.ToyProper.cut_connected
 Boltzmann.Molecule.RawIncidence.ToyProper.erase_three
 ```
 
+### ToyReaderInput.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyReaderInput.lean) | SHA256: `90c89e3bb34523ac88e9cb4f2135e40de5df137153cfd805df6369007d25c752`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_realLiteralInput_eq_prod_of_time_domain
+Boltzmann.Molecule.ToyPathSequence.candidate_realLiteralInput_pos_of_time_domain
+```
+
+### ToyReductionReaderVelocityGap.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyReductionReaderVelocityGap.lean) | SHA256: `9cdee77a9f94a5048eaa78040c7a3e14f4cb1d353f1045d285d95d094f3561a8`
+
+```text
+Boltzmann.Molecule.AssociatedTopologicalReduction.toyEdgePhase_velocity_mem_of_range
+Boltzmann.Molecule.AssociatedTopologicalReduction.toy_top_reader_velocity_ne
+Boltzmann.Molecule.toy_reduction_top_velocity_gap_of_finite_range
+```
+
 ### ToyRefinementCounts.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyRefinementCounts.lean) | SHA256: `41c6eb7b66f148af4df7266a032d58996f6aa35d8ef9b0d8021ed6173a75b259`
@@ -4325,6 +4507,15 @@ Boltzmann.Molecule.toySeparatedPolygonTrajectory_position_velocity_regular
 Boltzmann.Molecule.toySeparatedPolygonTrajectory_freeFlightOn_of_particle_continuous
 ```
 
+### ToySeparatedPolygonTimeGap.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySeparatedPolygonTimeGap.lean) | SHA256: `e5874fec76ddfa4be9f4881937aeb40d65c664645e1739252ae24ff1c77ab1d1`
+
+```text
+Boltzmann.Molecule.toySeparatedPolygonTrajectory_native_time_injective
+Boltzmann.Molecule.toySeparatedPolygonTrajectory_native_time_gap
+```
+
 ### ToySeparatedPolygonTrajectory.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToySeparatedPolygonTrajectory.lean) | SHA256: `9ae2967f25a6cf444335dbcefce7937371cf7fc3cda01817742ca127840d18f0`
@@ -4332,6 +4523,15 @@ Boltzmann.Molecule.toySeparatedPolygonTrajectory_freeFlightOn_of_particle_contin
 ```text
 Boltzmann.Molecule.toySeparatedPolygonTrajectory
 Boltzmann.Molecule.toySeparatedPolygonTrajectory_admissible_nonoverlap
+```
+
+### ToySeparatedPolygonVelocityRange.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySeparatedPolygonVelocityRange.lean) | SHA256: `57b65bdce765d228a6a67e66633737a04a8bc55b299821c73294c30968cd3d76`
+
+```text
+Boltzmann.Molecule.toySeparatedPolygonVelocitySet
+Boltzmann.Molecule.toySeparatedPolygonTrajectory_velocity_range
 ```
 
 ### ToySeparatedPolygonWindowCoverage.lean
