@@ -23386,6 +23386,182 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 443: exact single-branch transfer integrals and physical collision charts (2026-09-16)
+
+Based on verified C442 `fa6f13198e5535671db133adc7b8a3f70b632f4b`.
+The actual source-restricted preimage sum for a fixed collision word now
+has an exact inverse-indicator formula and a proved integral law.
+Integrability is characterized separately; integrable source inputs give
+a genuine single-branch L1 equality. Actual physical initial/query charts
+also produce a restricted-volume preserving physical branch that covers
+each certified reduction endpoint with an atom-count bounded word.
+These are branch statements, NOT a partition of a selected physical flow.
+
+Production source map and exact scope:
+
+- C1215, `Boltzmann/Molecule/ActualCollisionWordInverseVolume.lean`:
+  push the already proved restricted forward measure equality through
+  the SAME measurable partial inverse. The left-inverse identity is used
+  only almost everywhere on its measurable original source. This gives
+  inverse restricted-volume preservation, a measurable nonnegative test
+  formula, a two-direction real integrability equivalence without a new
+  measurability premise, and the real Bochner change of variables.
+  For nonintegrable inputs the latter explicitly uses the standard
+  zero convention; it does not assert those inputs are integrable.
+- C1216, `Boltzmann/Molecule/ActualCollisionWordFiberTransfer.lean`:
+  the exact fiber contains original full-line configurations satisfying
+  BOTH actual source membership and literal word-output equality.
+  Source-restricted injectivity makes this fiber subsingleton and finite.
+  Nonemptiness is equivalent to the actual target condition; all real
+  fiber series are summable. The actual sum is exactly the target
+  indicator of input composed with the SAME partial inverse.
+  No global injectivity of the off-source totalization is assumed.
+- C1217, `Boltzmann/Molecule/PhysicalCollisionWordBranch.lean`:
+  an explicit partial equivalence conjugates the word by the SAME original
+  labeling and TWO separate initial/query real-clock charts. Its domains
+  are exactly the corresponding preimages; both maps and domains are
+  measurable. Restricting both genuine chart volume identities composes
+  with the word volume identity, preserving ordinary physical volume.
+  Every actual normalized reduction endpoint has a source-admissible such
+  branch of length at most the original atom count. This is one-way
+  coverage of certified endpoints, not a claim that every word follows
+  the selected governing rule or has chronological collision times.
+- C1218, `Boltzmann/Molecule/ActualCollisionWordTransferIntegral.lean`:
+  the original source-restricted fiber sum is measurable for measurable
+  inputs and integrable iff the input is integrable on the genuine source.
+  Its real integral is the source integral, with the nonintegrable
+  convention explicitly distinguished. Absolute value commutes with
+  THIS fiber sum because this branch fiber is empty or a singleton.
+  With source integrability, transfer integrability and equality of the
+  absolute integrals are proved together. No such absolute-value equality
+  is inferred for a multi-branch aggregate sum.
+
+Source fidelity and boundaries:
+
+Locked arXiv:2408.07818v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 3.7--3.8/3.22, Remark 3.24 and Definition 7.3 preserve the
+actual contact geometry, original carriers, labels and clocks.
+The complete Appendix A proof, printed pp. 186--188, passes in
+(A.1)--(A.2) from a source-restricted fiber sum to the inverse on a branch
+and then changes variables. C443 proves that SINGLE-BRANCH step for
+genuine finite-word branches, not the countable disjoint chronological
+partition, its selected-flow coverage, or the resulting global equality.
+
+Four modules contain 549 lines / 29,365 bytes and exactly 21 public
+declarations: two definitions and nineteen theorems. There are no private
+declarations. Promotion changes only C1218's two scratch imports (+14
+bytes); the other three files are byte-identical to final scratch.
+Both registries contain each exact public name once, and the umbrella
+imports every module.
+
+Frozen production SHA256 values:
+
+- `Boltzmann/Molecule/ActualCollisionWordInverseVolume.lean`: `bc74befda8dcfb8ad430ae3ad57f1163bbca3cc0fe0a08cbbe5d79ac2d23f1ba`
+- `Boltzmann/Molecule/ActualCollisionWordFiberTransfer.lean`: `69e87ca65c75a110f61a53966094502def6c606aa86c55bd8bb804d73bde8640`
+- `Boltzmann/Molecule/PhysicalCollisionWordBranch.lean`: `c923f51ecb7ec78ac7610d654bc77bbf3f0841cf4a5c641b5b2893b130a0caaf`
+- `Boltzmann/Molecule/ActualCollisionWordTransferIntegral.lean`: `10662c797f0926f097b74be44f6ef775d5a2f56bc527704f70f2ba8f6cebc0fd`
+
+Strict verification and conservative repair record:
+
+All strict checks use trust zero, warnings as errors, autoImplicit false
+and default resources. Sequence 61721 was root-reaped exit one only
+at C1217's outgoing-chart preimage elaboration; its C1215 and C1216
+children succeeded with EMPTY logs. Sequences 49618 and 54638 were
+root-reaped exit one at the SAME proof site; later C1218 did NOT run.
+The final repair proves the literal inverse-preimage identity by set
+extensionality, explicitly types the SAME restricted measure and rewrites.
+This adds seven lines / 340 bytes to the original C1217 proof, without
+changing any map, domain, statement or hypothesis.
+
+Sequence 47418 was root-reaped exit one: repaired C1217 succeeded with
+EMPTY log, then C1218's absolute-value helper could not infer the second
+test function in a rewrite. Explicitly applying the SAME fiber formula
+to f and abs-composed-with-f adds two lines / 129 bytes and no premise.
+Repaired C1218 sequence 88374 was root-reaped exit zero with EMPTY log.
+Every final source and both exact repair deltas passed independent FULL
+semantic/API QA. Originals and intermediate repairs remain saved.
+Strict production/umbrella checks, staged preflight, receipt-inclusive
+gates and a fresh immutable ACK remain mandatory before checkpoint.
+
+Next frontier:
+
+Actual chronological gates must use the genuine contact selector on the
+CURRENT phase tuple, with joint endpoint/phase measurability before a
+recursive contact-dependent lower bound is substituted. Their derivation
+and restriction are the next milestone, not a conclusion of this cycle.
+A separate finite physical-branch envelope may overcount bounded words
+and actual labelings to control the exact associated operator pointwise.
+It must not be described as a disjoint partition or exact aggregate sum.
+
+Arbitrary history-dependent governing predicates do not become measurable
+from a bounded-word representation. Selected-flow coverage, source-rule
+compatibility and support measurability remain open. The legacy universal
+RAW summability field and distinct independent-cluster PAPER operator
+are unchanged. No global L1 transport law or numbered main-result closure.
+
+The E-separation worker and both cutting worktrees remain protected.
+BFK/Alexander may be exact explicit inputs, never new project axioms.
+Physical (5.14)/(5.59), actual truncation isolation, prefix-rule restriction,
+selected uniqueness, Footnote-6 history, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), operator/L1 and
+Proposition 5.16 remain open. Preserve first-layer, C-only/new-boundary,
+fixed-end/sign and original Bol-seminorm/Step-3 d <= 4 distinctions.
+The unrelated work-split edit stays unstaged. No push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.measurePreserving_definition73ActualCollisionWordBranch_symm_restrict`
+- `Boltzmann.Molecule.lintegral_definition73ActualCollisionWordBranch_symm`
+- `Boltzmann.Molecule.integrableOn_definition73ActualCollisionWordBranch_symm_iff`
+- `Boltzmann.Molecule.integral_definition73ActualCollisionWordBranch_symm`
+- `Boltzmann.Molecule.Definition73ActualCollisionWordFiber`
+- `Boltzmann.Molecule.subsingleton_definition73ActualCollisionWordFiber`
+- `Boltzmann.Molecule.finite_definition73ActualCollisionWordFiber`
+- `Boltzmann.Molecule.definition73ActualCollisionWordFiber_nonempty_iff`
+- `Boltzmann.Molecule.summable_definition73ActualCollisionWordFiber`
+- `Boltzmann.Molecule.tsum_definition73ActualCollisionWordFiber_eq_inverseIndicator`
+- `Boltzmann.Molecule.definition73PhysicalCollisionWordBranch`
+- `Boltzmann.Molecule.definition73PhysicalCollisionWordBranch_source`
+- `Boltzmann.Molecule.definition73PhysicalCollisionWordBranch_target`
+- `Boltzmann.Molecule.definition73PhysicalCollisionWordBranch_measurableData`
+- `Boltzmann.Molecule.measurePreserving_definition73PhysicalCollisionWordBranch_restrict`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.physicalQuery_boundedCollisionBranch`
+- `Boltzmann.Molecule.measurable_tsum_definition73ActualCollisionWordFiber`
+- `Boltzmann.Molecule.integrable_tsum_definition73ActualCollisionWordFiber_iff`
+- `Boltzmann.Molecule.integral_tsum_definition73ActualCollisionWordFiber`
+- `Boltzmann.Molecule.abs_tsum_definition73ActualCollisionWordFiber`
+- `Boltzmann.Molecule.integrable_and_integral_abs_tsum_definition73ActualCollisionWordFiber`
+
+C443 immutable staged verification receipt:
+
+- Verified base: `fa6f13198e5535671db133adc7b8a3f70b632f4b`.
+- Initial staged tree: `58aa58d2af99c0417ccfc2d526a4b5a893ec07ca`.
+- Exact staged scope: 11 files; four production modules, umbrella, two
+  registries and four English ledgers. Protected work-split edit excluded.
+- Strict production sequence 62806 checked all four modules and umbrella,
+  root-reaped exit zero with five EMPTY logs and default resources.
+- Preflight session 43878 was root-reaped exit zero, ending
+  `All local verification checks passed.`
+- Log: 650 lines / 57,662 bytes, SHA256
+  `24a10415b344815a1e9634303c7a28181ced08fba75497e1fb44bc977d738af7`.
+- Build: 10,724 jobs. Umbrella: 2,068 modules. Trust: 2,069 Lean files.
+  Import graph: 4,288 edges. Axiom audit: 14,260 declarations, using only
+  Classical.choice, Quot.sound and propext. Blueprint: 16,413 declarations.
+- English check: 19 files. Documentation links: 381 files / 11 local links.
+  The missing optional Examples target was explicitly SKIPPED, not compiled.
+- Independent FULL immutable source/API/repair/documentation QA ACK passed,
+  including exact census, registry and import-only promotion checks.
+- Initial four sections: identical 147 lines / 9,170 bytes, SHA256
+  `4eb195119e717065eadf97b5f343483aa221e3791339a2d2795a915dc5d8a4ca`.
+- All historical sections are recoverable except the authorized headed CC
+  frontier. Protected work-split diff stays sole unstaged +41/-0, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+- All three external worktrees were inspected read-only. No external
+  commit is included in this checkpoint.
+- Receipt-inclusive verification, immutable receipt QA and a fresh
+  post-REAP ACK are required before local checkpoint. No push.
+
 ## CYCLE 442: bounded actual collision words and automatic supported summability (2026-09-16)
 
 Based on verified C441 `2c8d83bbbc4b2ebc05f8ce1b3476f9f585496cc0`.
