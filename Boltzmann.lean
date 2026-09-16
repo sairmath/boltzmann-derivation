@@ -1305,6 +1305,7 @@ import Boltzmann.Molecule.Cutting.SegmentLinear
 import Boltzmann.Molecule.Cutting.SegmentOrder
 import Boltzmann.Molecule.Cutting.ToyAffineCrossing
 import Boltzmann.Molecule.Cutting.ToyAffinePerturbation
+import Boltzmann.Molecule.Cutting.ToyAffinePerturbationOrder
 import Boltzmann.Molecule.Cutting.ToyBasic
 import Boltzmann.Molecule.Cutting.ToyBoundaryCount
 import Boltzmann.Molecule.Cutting.ToyChainCollisionLimits
@@ -1488,7 +1489,19 @@ import Boltzmann.Molecule.Cutting.ToyPlusPotential
 import Boltzmann.Molecule.Cutting.ToyPlusTermination
 import Boltzmann.Molecule.Cutting.ToyPolygonCrossing
 import Boltzmann.Molecule.Cutting.ToyPolygonEventPairs
+import Boltzmann.Molecule.Cutting.ToyPolygonFixedLabels
+import Boltzmann.Molecule.Cutting.ToyPolygonGroupDisjoint
+import Boltzmann.Molecule.Cutting.ToyPolygonGroupTimes
+import Boltzmann.Molecule.Cutting.ToyPolygonGroupVelocity
 import Boltzmann.Molecule.Cutting.ToyPolygonHeight
+import Boltzmann.Molecule.Cutting.ToyPolygonPairCoverage
+import Boltzmann.Molecule.Cutting.ToyPolygonPairGroup
+import Boltzmann.Molecule.Cutting.ToyPolygonPairHeight
+import Boltzmann.Molecule.Cutting.ToyPolygonPairIsolated
+import Boltzmann.Molecule.Cutting.ToyPolygonPairOrder
+import Boltzmann.Molecule.Cutting.ToyPolygonPerturbationRanks
+import Boltzmann.Molecule.Cutting.ToyPolygonRankEnumeration
+import Boltzmann.Molecule.Cutting.ToyPolygonSortedRanks
 import Boltzmann.Molecule.Cutting.ToyPolygonTimes
 import Boltzmann.Molecule.Cutting.ToyPolygonVelocity
 import Boltzmann.Molecule.Cutting.ToyPolygonWindow
@@ -1515,6 +1528,7 @@ import Boltzmann.Molecule.Cutting.ToySortedEventSwap
 import Boltzmann.Molecule.Cutting.ToySortedFreeFlight
 import Boltzmann.Molecule.Cutting.ToySortedGhost
 import Boltzmann.Molecule.Cutting.ToySortedLeftContinuity
+import Boltzmann.Molecule.Cutting.ToySortedPerturbationRanks
 import Boltzmann.Molecule.Cutting.ToySortedRightLimit
 import Boltzmann.Molecule.Cutting.ToySortedRods
 import Boltzmann.Molecule.Cutting.ToySortedVelocityCriterion
