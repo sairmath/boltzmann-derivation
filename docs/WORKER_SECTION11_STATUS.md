@@ -1447,6 +1447,20 @@ literal 11.24 is marked complete. Evidence is retained in
 
 ## Verification and commit records
 
+Checkpoint 055 checks whether the first-entry argument was mistranslated
+as undirected connectivity. Section 1.3.5 (printed page 11) expressly uses
+the underlying undirected graph for circuit rank. Definition 3.19 (page
+31) uses membership in the same component; particle-line serial paths
+and parent/child paths are separate notions in Definitions 3.1 and 3.5.
+The last paragraph of Proposition 11.24 (page 123) adds no directed or
+serial path premise. `Recollision`, `Connections` and the existing
+`mem_toyConnectedCrossings_iff_definition319` retain these distinctions.
+Thus no omitted direction restriction was found and no new numerical
+lower bound is proved. Only this status document changes; documentation
+checks pass and the verified production tree remains unchanged from 053.
+The bounded source report and check results are retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/checkpoint-055`.
+
 Checkpoint 054 checks the proposed missing source-component restriction.
 In the proof of Proposition 5.16 (printed pages 51--53), a component is
 factored out only when it has exactly one current root and contains no
