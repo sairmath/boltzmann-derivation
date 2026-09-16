@@ -24,6 +24,15 @@ first-band counterexample remains unchanged. Source C-molecule
 identification and global truncated integration are not inferred from
 the collision-graph induction or local open-domain Jacobian theorem.
 
+The subsequent unconditional-count theorem keeps an actual physical
+certificate and `1 <= Lambda` but removes the regular-initial-state
+assumption. It proves global finiteness by bounding every finite subset
+of the real collision carrier, not by exploiting the value of `ncard` on
+an infinite set. The proof constructs injections through the physical
+event equivalence and does not assume a BFK cap or a new invariant field.
+Existence at singular initial states and the unresolved source C-molecule
+identification are not consequences claimed by this strengthening.
+
 The first-band audit after `f0ab76f` keeps the existing prefix oracle and
 zero-layer semantic witness UNCHANGED. Its exact countermodel target is the
 current interface, not nonexistence of hard-sphere trajectories. Equal

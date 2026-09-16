@@ -1,5 +1,24 @@
 # Progress log
 
+## 2026-09-16: remove the exceptional-set premise from truncated counting
+
+Checkpoint `9309d554c61604f4e174600e3aa6c0df6101fc1e` is verified,
+pushed and remotely confirmed with both identities
+`sairmath <math@sair.foundation>`. The next module proves the actual global
+collision carrier finite and bounded for every certificate of the concrete
+history rule, not only certificates at regular initial states. It bounds
+finite subsets through a genuine physical event-word injection and rules
+out an infinite set before taking its `ncard`. Actual words with the proved
+component bounds are then obtained at every incoming observation. Existence
+at singular initial states is not asserted. Full closure remains OPEN;
+validation is retained in the source/handoff record.
+All three actual-path strict checks and the individual real build pass.
+The unchanged full ten-check gate exits zero in 219.608 seconds, with
+10,300 build jobs and 10,701 audited declarations using only the three
+permitted standard axioms. The 255-module, 1,476-declaration inventory
+registers the three new declarations exactly once. Immutable current-byte
+evidence and source hashes accompany this checkpoint.
+
 ## 2026-09-16: concrete truncated history translation
 
 After `bb20d41`, implementation proceeds without waiting for a source-choice
