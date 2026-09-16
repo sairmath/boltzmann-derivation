@@ -34,6 +34,29 @@ on exceptional singular initial states are not a completion route.
 
 ## Active implementation sequence
 
+The continuation after `33ac16b` closes the physical line-particle
+identification for globally admissible trajectories. Unique actual maximal
+pieces cover every observation; incoming left continuity supplies event
+membership; genuine collision-side uniqueness and serial traversal glue
+owners across events. A finite closed-cover connectedness argument proves
+injectivity, with no line-bijection or gluing oracle. Physical unordered
+endpoint commutation is proved independently. Combining these maps with
+the genuine event equivalence gives the source line/collision graph versus
+physical collision-time graph comparison, including literal per-cluster
+carrier equivalences and Euler excess. Using all C-atoms with a strict
+incoming graph keeps the explicit terminal-collision-free hypothesis.
+
+This is not yet the source BOND-based recollision comparison. That equality,
+the prescribed-history constraints and the printed atom-count versus
+particle-count distinction remain separate obligations. The line theorem
+uses the existing global physical admissibility certificate, not merely
+local closed-window admissibility. A kernel-checked local position-jump
+example records the terminal-germ distinction without claiming a full
+topological-reduction countermodel. The current exact hypotheses and
+validation are retained in the source/handoff record.
+
+The following paragraph records the preceding checkpoint:
+
 The incoming-graph continuation after `bcafbd6` replaces event-position
 graphs by the actual strict collision-time carrier using a genuine graph
 isomorphism. Literal cluster particle and event equivalences precede all

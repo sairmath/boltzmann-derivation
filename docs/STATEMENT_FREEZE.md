@@ -10,6 +10,20 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The physical-line continuation after `33ac16b` retains the genuine global
+`AdmissibleTrajectory` from actual physical certificates. This is stronger
+than the reduction's local closed-window regularity and is necessary to
+control terminal position germs. A concrete locally admissible position
+jump records the lower-level obstruction without claiming a complete Lean
+reduction countermodel. The actual bijection proof discharges every local
+closure-gluing premise using continuity, exact collisions, same-side piece
+uniqueness and serial paths; it does not assume line injectivity. The
+incoming value at zero, both temporal sides, unordered collision pairs,
+overlap allowances and terminal outgoing pieces remain literal. All-atom
+comparison with a STRICT incoming graph separately keeps terminal collision
+freedom. Source component bond ranks and prescribed constraints are still
+separate proof obligations.
+
 The actual incoming-graph continuation after `bcafbd6` fixes vertices to
 physical labels and edges to genuine collision times STRICTLY before the
 observation. Event zero is retained when the observation is positive.
