@@ -37287,6 +37287,330 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 473: construct exact collision-word incidence, paths and actual-event geometry (2026-09-16)
+
+Based on verified C472 `5ca388f9246dce53a4e90c63cae9a16ab46f4a71`.
+This is the missing CONVERSE raw-combinatorial construction, not
+another fixed-molecule forward assembly. A literal physical collision
+word now produces an actual full C-only RawIncidence, with all arity
+clauses, genuine particle-line paths and parent acyclicity DERIVED.
+Actual finite strict history supplies the word, original event/time/pair
+equivalence and its genuine line/collision graph correspondence.
+Separate actual incoming/outgoing phase transitions retain every
+physical coordinate through global events and untouched-line runs.
+
+Source map and exact representation bridges:
+
+- C1398, `Boltzmann/Molecule/PhysicalCollisionWordIncidence.lean`:
+  atoms are original list indices, lines are ALL original Fin N
+  particles, ports are event/Bool-slot/original-Side tuples, and
+  edges are dependent pairs (particle, gap in Fin(touchCount+1)).
+  Explicit equivalences name these as the original nominal carriers.
+  Incoming ports use literal earlier-touch rank, outgoing ports
+  rank+1. Forms distinguish isolated empty ends, free boundary
+  ends and interior bonds. C-onlyness/fullness and the EXACT
+  singleton empty-line ownership fiber are proved.
+- C1399, `Boltzmann/HardSphere/CanonicalCollisionEventPhaseTransitions.lean`:
+  incoming phase is the literal inverse-clock actual event state.
+  The SAME actual pair branch derives source membership, selector
+  time and full outgoing right limit. Actual collision-free gaps
+  propagate it through the next INCOMING event or query endpoint.
+  Adjacent outgoing equals next incoming as a FULL configuration.
+  First incoming equals actual initial, treating time zero directly.
+- C1400, `Boltzmann/Molecule/FiniteTouchRank.lean`:
+  literal earlier-member count equals the actual orderEmbOfFin
+  index, with both exact decoders. Order/equality/consecutive-rank
+  equivalences retain actual membership; no off-carrier rank
+  injectivity or dense-order assumption is introduced.
+- C1401, `Boltzmann/HardSphere/CanonicalCollisionLinePhasePersistence.lean`:
+  the actual nested update leaves every nonparticipating line
+  unchanged. Genuine adjacent-event equality gives phase persistence
+  across precisely [first,last) when those events do not touch
+  that line. Before its first OWN event, its phase is actual initial,
+  even if other particles have already collided.
+- C1402, `Boltzmann/Molecule/PhysicalCollisionWordAtomPresentation.lean`:
+  construct the SAME-event four-port presentation directly, BEFORE
+  any path certificate. Literal side fibers contain exactly the
+  two original slots, with SAME-slot seriality and distinct physical
+  owners. Both atom-side port arities and actual incident-edge
+  image cardinalities are two, not merely a duplicated incidence.
+- C1403, `Boltzmann/Molecule/PhysicalCollisionWordEdgePorts.lean`:
+  gap k has a unique bottom port exactly when k<touchCount and
+  a unique top port exactly when 0<k. Exact rank decoding proves
+  existence; same-rank original event and distinct slot prove
+  uniqueness. Actual disjoint side fibers derive bond orientation,
+  two-port bonds, one-port nonempty ends and port-free empty ends.
+- C1404, `Boltzmann/HardSphere/PhysicalCollisionWordActualEvents.lean`:
+  instantiate the constructor with the actual sorted physical word.
+  Explicit line naming recovers original physical labels. C-atoms
+  correspond to ORIGINAL strict occurrences by SAME atom index,
+  proved list-length cast and actual event enumeration. Exact clock
+  and intrinsic Sym2 bottom-owner pair readers are proved; clocks
+  are injective. No counts-only event pairing is chosen.
+- C1405, `Boltzmann/Molecule/PhysicalCollisionWordGraph.lean`:
+  exhaust the intrinsic chosen bottom pair by the actual four-port
+  presentation. It is the displayed pair or its simultaneous swap,
+  giving exact endpoints. Actual lineCollisionGraph is isomorphic
+  to the literal word graph by inverse line and atom naming.
+- C1406, `Boltzmann/Molecule/PhysicalCollisionWordLinePath.lean`:
+  construct actual LineTraversal via finish/step along sorted own
+  touches and original shared parent bonds. Its EXACT lists are all
+  gap edges and sorted original atoms. Injectivity proves both
+  nodup clauses; dependent carrier decoding proves full ownership
+  coverage. Actual boundary forms/ports give ends; the existing
+  traversal-alternatives theorem DERIVES unique ends and the full
+  original LinePathWellFormed. Isolated particles use their actual
+  singleton empty edge. No path/end certificate is assumed.
+- C1407, `Boltzmann/Molecule/PhysicalCollisionWordParentOrder.lean`:
+  ANY ParentVia witness decodes parent-bottom and child-top ports
+  on the SAME gap, yielding common owner and rank(child)+1=
+  rank(parent). Actual member-rank order gives childIndex<parentIndex,
+  then every nonempty parent chain decreases the index. Original
+  ParentAcyclic follows, without a traversal/order premise.
+- C1408, `Boltzmann/HardSphere/PhysicalCollisionWordActualStructure.lean`:
+  assemble all five proved raw arity clauses. Actual parent time
+  strictly increases from child to parent by the SAME sorted index.
+  Compose actual-occurrence/word and word/incidence graph maps;
+  every physical vertex and event time retains its exact identity,
+  and its edge map is the SAME actual occurrence-to-C-atom inverse.
+
+Locked source: arXiv:2408.07818v3, complete Definitions 3.1--3.9,
+3.15--3.17 with Footnote 6, Definition 4.3, Definition 7.3,
+Remark 7.4(1), and the complete Proposition 4.5 proof in Appendix A;
+printed pages 25--30, 35, 64--67 and 186--188. Literal particle,
+port, edge, event, side, parent-direction and inverse-clock
+conventions remain unchanged.
+
+Raw construction uses ONLY a finite list of distinct ordered physical
+pairs, including the empty list. Actual-event bridges use the supplied
+RegularTrajectoryOn on the original closed query horizon; its word is
+STRICTLY before query because query values are incoming. Every original
+particle, including isolated ones, is retained; repeated pairs remain
+different event IDs and parallel bonds are not collapsed. A zero-time
+collision is retained when query>0; query=0 has empty strict word.
+No terminal noncollision, diameter/dimension or governing-rule hypothesis
+is added to those purely combinatorial/event correspondences.
+
+The phase results retain the actual modified certificate and its actual
+finite regular horizon, but no extra affine reader, outgoing state,
+initial-collision exclusion or phase-alignment premise. They do not
+identify an outgoing right limit with an incoming collision value.
+For a future whole-trajectory converse, the intended extension is the
+actual incoming historyFreeContinuation, NOT unrestricted future gamma.
+
+Exact inventory: **105 public = 22 DEF + 2 ABBREV + 81 THM**.
+The two public carrier abbreviations are registered as definition-kind
+declarations; all 105 names occur exactly once in BOTH registries.
+There are **9 private declarations = 1 DEF + 8 THM**, not public names.
+Production freeze: **2,048 lines / 107,217 bytes**, eleven modules.
+Final scratch: 2,048 lines / 107,129 bytes. Promotion changes ONLY
+imports, +88 bytes total; no proof, statement or definition changes.
+
+| Module | Lines | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| C1398 PhysicalCollisionWordIncidence | 283 | 14379 | `52e0c978804767a364f70588009b32fa5f3b3569d3af47a4e98b7c0d07e627f7` |
+| C1399 CanonicalCollisionEventPhaseTransitions | 198 | 10631 | `4f3439ab35585d268cb7b2bc9233bc8350cb6888622887e4780c2ee8c1434e4c` |
+| C1400 FiniteTouchRank | 173 | 8574 | `d89098b6ad07ec0298e789c043f1cb5b7fdebd6e0a70034938ac5ef313a39194` |
+| C1401 CanonicalCollisionLinePhasePersistence | 108 | 5407 | `203c2222190e5138e21a049811264d82561d5ee8df515d2264ac402973b04f79` |
+| C1402 PhysicalCollisionWordAtomPresentation | 199 | 10938 | `b00bed15f2b8643a7d25902146c443f2104a4ff1aa57dc45910d5ba9817d6f8f` |
+| C1403 PhysicalCollisionWordEdgePorts | 310 | 15332 | `10c686711af02a744c454817cb33274c47032eebc540ca32862c10a4f620211f` |
+| C1404 PhysicalCollisionWordActualEvents | 131 | 6834 | `a0e36105463e65cf6472bb609cd970193b0b6fdf551a92b67f74a13779775ad2` |
+| C1405 PhysicalCollisionWordGraph | 109 | 5471 | `8d1744de7a6c351a277973db5793909935be3003d1e79c5a8d3d8e8d5ce91629` |
+| C1406 PhysicalCollisionWordLinePath | 286 | 16111 | `f3656704ffa0ba01696bd5905a8cb70f1cc7002d6630d9b0d3e060a3486807b7` |
+| C1407 PhysicalCollisionWordParentOrder | 146 | 8335 | `84b2841372d73fe7dd5dc3ca83fae4562e8f4e2704085716734e78d0d6bdcae1` |
+| C1408 PhysicalCollisionWordActualStructure | 105 | 5205 | `bdf3c5490694df7c6c3f250ec96ae93ef92618b098ebc1d72fe17824fd49db94` |
+
+Public declarations, in registry order:
+
+- `Boltzmann.Molecule.physicalCollisionWordParticipant`
+- `Boltzmann.Molecule.physicalCollisionWordParticipant_distinct`
+- `Boltzmann.Molecule.physicalCollisionWordTouches`
+- `Boltzmann.Molecule.physicalCollisionWordTouchCount`
+- `Boltzmann.Molecule.physicalCollisionWordRank`
+- `Boltzmann.Molecule.physicalCollisionWordRank_lt_touchCount`
+- `Boltzmann.Molecule.PhysicalCollisionWordEdge`
+- `Boltzmann.Molecule.PhysicalCollisionWordPort`
+- `Boltzmann.Molecule.physicalCollisionWordAtomEquivIdentity`
+- `Boltzmann.Molecule.physicalCollisionWordLineEquivIdentity`
+- `Boltzmann.Molecule.physicalCollisionWordEdgeEquivIdentity`
+- `Boltzmann.Molecule.physicalCollisionWordPortEquivIdentity`
+- `Boltzmann.Molecule.physicalCollisionWordPortEdge`
+- `Boltzmann.Molecule.physicalCollisionWordEdgeForm`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_counts`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_isCMolecule`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_isFull`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_edgeForm_naming`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_portEdge_naming`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_portAtom_naming`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_portSide_naming`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_lineOfEdge_naming`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_port_owner`
+- `Boltzmann.Molecule.physicalCollisionWordPortEdge_bottom_rank`
+- `Boltzmann.Molecule.physicalCollisionWordPortEdge_top_rank`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_port_mem_atSide_iff`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_emptyEdge_form`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_isolatedLine_fiber`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastIncomingLinePhases`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastOutgoingLinePhases`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastIncomingLinePhases_reader`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastLinePhases_actualUpdate`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastOutgoingLinePhases_adjacent_reader`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastOutgoingLinePhases_eq_nextIncoming`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastOutgoingLinePhases_terminal_reader`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastOutgoingLinePhases_eq_queryChart`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastIncomingLinePhases_first_eq_initial`
+- `Boltzmann.Molecule.finiteTouchRank_lt_card`
+- `Boltzmann.Molecule.finiteTouchRank_orderEmbOfFin`
+- `Boltzmann.Molecule.orderEmbOfFin_finiteTouchRank`
+- `Boltzmann.Molecule.finiteTouchRank_lt_iff`
+- `Boltzmann.Molecule.finiteTouchRank_eq_iff`
+- `Boltzmann.Molecule.existsUnique_finiteTouchRank`
+- `Boltzmann.Molecule.finiteTouchRank_succ_iff`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastOutgoingLinePhases_apply_of_not_participating`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastIncomingLinePhases_eq_of_no_participation_between`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastIncomingLinePhases_eq_initial_of_no_prior_participation`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_portsAtAtomOnSide_eq_pair`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_port_owners_distinct`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_portEdges_distinct`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_ports_distinct`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_serialPair`
+- `Boltzmann.Molecule.physicalCollisionWordAtomBranchPresentation`
+- `Boltzmann.Molecule.physicalCollisionWordAtomBranchPresentation_ports`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_portsAtAtomOnSide_card`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_atomsHaveTwoTopPorts`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_atomsHaveTwoBottomPorts`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_sideEdges_eq_pair`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_sideEdges_card`
+- `Boltzmann.Molecule.physicalCollisionWordPortEdge_eq_iff`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_port_mem_gapOnSide_iff`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_existsUnique_portOnSide_iff`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_portsOfEdgeOnSide_card`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_portsOfEdge_card`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_portsOfEdge_eq_empty_of_noTouches`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_bondOrientationWellFormed`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_nonemptyEndsHaveOnePort`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_emptyEndsHaveNoPorts`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_bondsHaveTwoPorts`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordLineLabeling`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAtomTime`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAtomOccurrenceEquiv`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordLineLabeling_naming`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAtomTime_injective`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAtomTime_spec`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAtomOccurrenceEquiv_time`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAtomOccurrenceEquiv_symm_time`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAtomOccurrenceEquiv_particlePair`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_lineEndpoints`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_graphIso`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_graphIso_vertex_naming`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_graphIso_edge_naming`
+- `Boltzmann.Molecule.physicalCollisionWordGapEdge`
+- `Boltzmann.Molecule.physicalCollisionWordTouchEvent`
+- `Boltzmann.Molecule.physicalCollisionWordTouchAtom`
+- `Boltzmann.Molecule.physicalCollisionWordTouchEvent_mem`
+- `Boltzmann.Molecule.physicalCollisionWordTouchEvent_strictMono`
+- `Boltzmann.Molecule.physicalCollisionWordGapEdge_injective`
+- `Boltzmann.Molecule.physicalCollisionWordTouchAtom_injective`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_serialAt_touch`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_parentVia_nextTouch`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_exists_lineTraversal`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_linePathWellFormed`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_parentVia_gapReader`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_eventIndex_lt_of_parentVia`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_eventIndex_lt_of_parent`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_eventIndex_lt_of_transGen_parent`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_parentAcyclic`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_arityWellFormed`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAtomTime_lt_of_parent`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordIncidenceGraphIso`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordIncidenceGraphIso_vertex`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordIncidenceGraphIso_edge`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordIncidenceGraphIso_edge_time`
+
+Verification and repair provenance:
+
+Every scratch and production check used trust zero, warnings as errors
+and autoImplicit false. Independent full-source semantic review covered
+all eleven final files, every repair, exact public/private census,
+global-name uniqueness, dual registries and import-only promotion.
+Root production parent 42005 was ACTUALLY reaped with exit 0; all eleven
+production logs and the umbrella log exist and are empty. Before promotion,
+root parent 59813 was ACTUALLY reaped with exit 0 on the ENTIRE C472
+umbrella plus ALL eleven final scratch modules, with an empty log.
+
+Original scratch failures were proof/elaboration normalization only:
+C1398 dependent-Sigma/member readers (60720); C1399 collision predicate
+namespace (78098); C1400 dependent decoder equality and redundant tactic
+(90972); C1402 named-carrier finite-set readers (11943); C1403 finite-set,
+dependent-index and if-normalization (77996, 12165, 49727, 39844);
+C1406 Fin successor, singleton lists and decoded owner (98137);
+C1408 explicit original graph/Fintype parameters (35655).
+No statement, carrier or hypothesis was weakened. Repaired successes
+were ACTUALLY reaped: 47879, 78337, 36017, 77996 (C1402 only),
+79697 (C1403/C1405/C1407), 7328 (C1406), and 98137 (C1408 only).
+Unchanged C1401 and C1404 passed at 7337 and 41656. In failed sequential
+parents, later missing logs were NOT RUN, never counted as successes.
+The later all-file integration and production parents supersede those
+partial runs, not their historical failure records.
+
+Frontier: the full raw combinatorial converse is now constructed, but
+actual edge phases at EVERY incident port, complete regular geometric
+state, original layer/lifespan data and the full associated-reduction
+certificate are not yet promoted. Incoming historyFreeContinuation
+must be distinguished from unrestricted future gamma. Strict query
+events remain excluded; closed terminal reconstruction needs its exact
+bridge. Initial links, original maximal-piece identification, complete
+Pro/contact catalogue and prescribed indicators are still separate work.
+No numbered paper result or Theorem 1 is newly closed.
+
+C469's current first-band semantic-interface obstruction and C470's
+original Bol lattice blind spot remain unrepaired. Strong L1 continuity
+does not supply epsilon-small molecule remainders. C457 still requires
+actual raw-map AE-measurability; ordinary BFK is not a modified
+subcollection bound. Alexander/BFK are explicit inputs, never axioms.
+No worker branch or unrelated work-split edit is merged or staged here.
+Full repository gate receipts follow only after actual root reaping.
+
+C473 immutable preflight receipt:
+
+- ROOT59480 was ACTUALLY reaped with exit 0. Its complete log is
+  `/tmp/boltzmann-c473.GX2ahm/preflight.log`, 657 lines / 58231 bytes,
+  SHA-256 `692d8efbdb60917924d2630d1aff1d3d7d2fbce6f25cb436c771e2b157d09b1b`.
+  The final line is "All local verification checks passed."
+- All ten gates passed: full build 10913 jobs; umbrella 2257 modules;
+  trust audit 2258 Lean files; import DAG 2257 modules / 4686 edges;
+  axiom audit 15098 declarations, using only Classical.choice,
+  Quot.sound and propext; English check 19 files; document links
+  381 files / 11 local links; blueprint 17251 declarations;
+  explicit Examples target ABSENT/SKIPPED, not compiled; generated
+  and dependency-file cleanliness passed.
+- Initial staged tree was `c5f8f9bc72c19c6448dc5c5283aa69d06cab938b`,
+  based on `5ca388f9246dce53a4e90c63cae9a16ab46f4a71`.
+  Independent FULL immutable QA confirmed all eighteen exact paths,
+  eleven source freezes, import-only promotion, 105 exact dual
+  registrations and the full semantic/provenance/frontier claims.
+- The four initial FULL extracted sections, including separators,
+  were identical: 287 lines / 19230 bytes, SHA-256
+  `7ae72e6fa14f0c284f8c19d42750a89540c9ec3acde21739c64639fa4d4030b2`.
+  Removing only those sections and restoring only the CC frontier
+  recovers the preceding historical document bytes exactly.
+- This receipt is the ONLY post-preflight packet change, identically
+  in the same four documents. Sources, registry and umbrella bytes
+  remain frozen. The final complete gates must be reaped before
+  any checkpoint; this receipt does not pre-claim their result.
+- The unrelated work-split edit remains unstaged, +41/-0, SHA-256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  External E/O worker remains clean at `18a7f5a8`; Claude remains
+  at `a2156fd7` with its three modified files and one untracked file.
+  Section11 independently advanced to `957c6713bb0583a5194fa5c5c410b81632f1d8ab`
+  and is clean. Those worker changes are not this root packet.
+  No push, worker merge, assumption weakening or numbered-result
+  completion is claimed.
+
+
+
+
 ## CYCLE 472: genuine physical L1 continuity, local mass and actual source O-event rejection (2026-09-16)
 
 Based on verified C471 `727490de37f8b970b7d3a39bfb9d0c4c6848872e`.
