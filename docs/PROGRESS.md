@@ -1,5 +1,29 @@
 # Progress log
 
+## 2026-09-16: actual history-dependent signed integral translation
+
+Checkpoint `a91eb396b1fbe5ad0986e7c47ef57a7ddb9375e9` is pushed and
+remotely confirmed with author and committer `sairmath <math@sair.foundation>`.
+The continuation implements arbitrary-clock zero/one-window recognition in
+both directions, actual finite history-sensitive chronologies, their chain
+rule and injectivity, a physical countable conull cover, its disjoint
+measurable refinement and the signed all-preimage integral theorem for the
+SAME concrete truncated raw representative. No truncated semigroup, erased
+past, assumed cover or supplied finite-fiber law is used. Source C-molecule
+comparison and prescribed constraints remain OPEN; validation of the new
+modules is tracked in the source/handoff record.
+All ten modules, the umbrella and the updated axiom audit pass actual-path
+strict compilation on matching source bytes. The 47 new public declarations
+are registered exactly once in the 265-module, 1,523-declaration task
+inventory. The twelve-check evidence is retained in the source/handoff
+record. All ten individual real builds pass. The unchanged full ten-check
+gate exits zero in 634.362 seconds, with 10,310 build jobs, 1,655 trust-audited
+Lean files, 10,748 axiom-audited declarations and 12,901 blueprint
+declarations. Only the three permitted standard axioms occur. Immutable
+verification output and the runner result are retained alongside exact
+source hashes. This is a verified analytic checkpoint, not full supplied-TeX
+closure; the full-objective heartbeat remains active.
+
 ## 2026-09-16: remove the exceptional-set premise from truncated counting
 
 Checkpoint `9309d554c61604f4e174600e3aa6c0df6101fc1e` is verified,

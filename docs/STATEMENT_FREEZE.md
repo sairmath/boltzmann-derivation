@@ -10,6 +10,20 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The history-dependent analytic continuation after `a91eb39` fixes the SAME
+`alexanderTruncatedHistoryRegularRealization` throughout local recognition,
+the global measurable partition, finite fibers, null images and the signed
+integral. Absolute starting clocks and the complete earlier collision word
+are retained at every recursive block. No truncated restart or semigroup is
+used. Both directions of zero/one-event recognition are proved from actual
+physical laws and the computed rule. Countable open coverage is refined to
+disjoint MEASURABLE sources, not a purported disjoint open partition; their
+images may overlap and signed multiplicity is kept. The capstone has only
+`2 <= d`, positive diameter, `1 <= Lambda`, nonnegative time and an integrable
+real input as explicit hypotheses. The source C-molecule identification and
+prescribed constraints are separate unfinished obligations; the computed
+particle gate is not silently equated with the printed atom-count gate.
+
 The 2026-09-16 continuation explicitly implements the particle-count
 reading used in Proposition 4.5(5), not an asserted equality with the
 printed atom-count variant. A literal finite collision word determines a
