@@ -1,5 +1,38 @@
 # Progress log
 
+## 2026-09-16: fresh prescribed collisions and deterministic physical-word parsing
+
+Starting from pushed checkpoint `5be0fb1`, the existing prescribed gate
+now yields its literal fresh enabled atom at every actual collision. A
+genuine represented predecessor and open event-free gap give a time-faithful
+closed-event injection after inserting that atom. The atom bound follows;
+arbitrary predecessor realization is not assumed as a new oracle field.
+Actual line traversal order proves uniqueness of the enabled atom on an
+unordered physical pair. Recursive complete-word parsing is therefore
+deterministic on certified lines, and a genuine pair-preserving event/atom
+equivalence precedes its count. A concrete incoming-history parse rule has
+a global finite collision carrier and ambient-atom bound for every actual
+physical certificate, with no finite-carrier or exceptional-set premise.
+Deriving that complete parse at every event enabled by the printed layered
+reduction rule is still OPEN; unconditional rule equality is not claimed.
+An explicit first-band carrier obstruction prevents silently
+adding semantic soundness to the current zero-layer interface. No full
+supplied-TeX closure is claimed. Exact assumptions, source distinctions,
+and final validation are retained in the source/handoff record.
+The parsed subset is also proved C-only and descendant-closed; its actual
+traversal positions form an initial segment on every particle line. These
+source-prefix properties are conclusions, not new certificate premises.
+All eight modules, the umbrella and the axiom audit pass current-byte
+actual-path strict compilation; all eight individual real builds pass.
+The 33 public declarations are registered exactly
+once in the 298-module, 1,718-declaration task inventory. The unchanged full
+verification gate exits zero in 314.540 seconds: 10,343 build jobs,
+1,688 trust-audited files, 10,943 axiom-audited declarations and 13,096
+blueprint declarations, with only the three permitted standard axioms.
+Immutable verification output and source hashes are retained in the
+source/handoff record and declaration inventory. This is a verified
+prescribed-prefix checkpoint, not full supplied-TeX closure.
+
 ## 2026-09-16: source component recollision and prescribed event carriers
 
 The physical-line checkpoint is pushed as

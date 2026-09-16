@@ -1,0 +1,106 @@
+[
+  {
+    "module": "AlexanderPrescribedAtomUniqueness",
+    "sha256": "49f127c8c4e098606ae554467c2746a591913563c75385fd00799b72f504d300",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPrescribedAtomUniqueness"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "f57e9ec4eddcba50cc4e2e9d636bd8655c3227956547b60b6badfadb8abc0343"
+  },
+  {
+    "module": "AlexanderPrescribedEnabledCollision",
+    "sha256": "59dd952404bd41e81199fadcefcecb4ab08840718753ab2657579947141966f5",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPrescribedEnabledCollision"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "72b64c861266783e370ebe29774c7ee0fbb40a29465fe67856949a7c5d9a2e5f"
+  },
+  {
+    "module": "AlexanderPrescribedFreshCollisionApplication",
+    "sha256": "46d901e1a7347c24219012c6d2389b9d124513de9ac8d1ca4738b687dbf574c0",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPrescribedFreshCollisionApplication"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "c7e5169925f486ebb5a666689c23c5cc8e22d2f62695c1e40e8950d40004461b"
+  },
+  {
+    "module": "AlexanderPrescribedFreshCollisionCount",
+    "sha256": "680fa12468ca72c90c171670a4018cce3b46c7f5590ed802d893ec8048e9445c",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPrescribedFreshCollisionCount"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "06cc858443514579c6dc0c48c757b5c5110894113f2d61339186136b59894a80"
+  },
+  {
+    "module": "AlexanderPrescribedHistoryGate",
+    "sha256": "ca5e3542f0f431bc10e6a7dcb5af3f17d280e6d08d6c2d9131e1cb0683375a17",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPrescribedHistoryGate"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "f4b18a9163d68dcef100589f1eb8c81d086b04cf4a09424382de9d74b4e3e6c5"
+  },
+  {
+    "module": "AlexanderPrescribedPrefixCoverageObstruction",
+    "sha256": "0d5aaceb1a174b450cd66a2540b29b6f67e96cc0f87d822abb0d035eb05b2dbf",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPrescribedPrefixCoverageObstruction"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "8168d1e8b5bda5b6fbef15f1f10783be448a6998a4b75c8f96ee236635f9b2cc"
+  },
+  {
+    "module": "AlexanderPrescribedPrefixOrder",
+    "sha256": "de7b34050ee9a1419a8aa1bd10ceebbc43e4ec85c3b92cd979d0e32b2118695b",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPrescribedPrefixOrder"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "0856e4faba13340df2c370e5a0bd8b2f10f1ddd6a09b7e39d297205cf2aa1545"
+  },
+  {
+    "module": "AlexanderPrescribedWordParse",
+    "sha256": "f75cf0c9844372d3868827a94a140fc1740588b36781f12ef94927fc47bfcd08",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPrescribedWordParse"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "27be7470763ada4a8cc32967fdf638e3080e9017c89780bc7e7275f3b4dc2b53"
+  }
+]

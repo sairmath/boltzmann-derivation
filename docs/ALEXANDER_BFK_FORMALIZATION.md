@@ -10,6 +10,123 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Fresh prescribed events and exact history parsing after `5be0fb1`
+
+The preceding source-cluster checkpoint is committed and pushed as
+`5be0fb1f6d4fcbf84c4c4f39015af4e64824a394`. This continuation addresses
+the prescribed branch of the preliminary collision lemma in
+`latex/Alexander.tex`, line 119. It does not change either locked TeX file.
+
+`AlexanderPrescribedEnabledCollision` expands the EXISTING governing iff
+at a genuine physical collision. It obtains the literal selected completed
+subset and a fresh C-atom whose proper descendants are completed and whose
+incident normalized lines are the actual unordered particle pair. If the
+selected subset was specified, constructor injectivity identifies that
+same subset; no count or semantic-oracle hypothesis identifies it.
+
+`AlexanderPrescribedFreshCollisionCount` constructs the actual append map.
+A genuine prescribed reduction at `R` and an `AtomSubmoleculeRealization`
+identify its closed collision events with retained atoms. The open physical
+gap `(R,T)` identifies those events with the strict incoming events at `T`.
+The possible event AT `T` maps to one fresh inserted atom; freshness proves
+injectivity against all earlier events. The old event representatives and
+their times are preserved, including an event at `R` or time zero. Finiteness
+and the bound `closed count <= completed.card + 1 <= ambient atom number`
+are consequences. `AlexanderPrescribedFreshCollisionApplication` combines
+this map with the actual existing gate. Its predecessor realization, open
+gap and literal equality to the selected view remain explicit. This is one
+proved append step, not an assumption that every selected history admits it.
+
+`AlexanderPrescribedAtomUniqueness` compares atoms in an actual certified
+line traversal by child-to-parent transitive closure. Two different enabled
+atoms on the same line cannot both be fresh: one is a proper descendant of
+the other and therefore already completed. A genuine normalized labeling
+pulls either orientation of the same physical pair back to a common line.
+This uniqueness uses only `LinePathWellFormed`; an additional parent
+acyclicity or layer-order premise is unnecessary for this particular proof.
+
+`AlexanderPrescribedWordParse` recursively parses the complete finite
+collision word, older tail first, starting from the empty atom subset.
+Each insertion tests the actual source C-kind, freshness, proper descendants
+and unordered pair. Under the line-path law the literal resulting atom
+subset is unique. Independently of that uniqueness hypothesis, a constructed
+equivalence identifies every event POSITION with its retained atom and
+preserves the two incident physical labels. Parallel events are not merged.
+Only after constructing this map is word length identified with the retained
+cardinality and bounded by the ambient atom number.
+
+`AlexanderPrescribedPrefixOrder` derives the source prefix structure from
+that same recursive parse: all retained atoms are C-atoms, all actual
+descendants of any retained atom are retained, and the retained positions
+in every genuine child-to-parent line traversal form an initial segment.
+There are no holes in a line's retained atoms. These are proved consequences
+of the next-atom test, not additional well-formed-prefix fields. The actual
+induced edge, port, empty-line and layer construction still has to follow.
+
+`AlexanderPrescribedHistoryGate` uses the previously proved actual incoming
+history-word realization and uniqueness to define a total oracle-free parse
+rule. At every physical collision of a certificate for THIS rule, the gate
+provides the completely parsed older word and the next fresh atom. An actual
+right event-free neighborhood appends that collision. Every finite subset
+of collision times injects into its actual event positions, so no finite
+subset can exceed the ambient atom count. Global collision finiteness is
+proved BEFORE taking `ncard`. The capstone retains an actual Euclidean
+`ModifiedDynamicsCertificate`, including `2 <= d`, positive diameter and
+the physical laws, but no exceptional-set, BFK-bound, finite-history or
+topological-reduction-soundness premise. It does not assert certificate
+existence at every singular initial state.
+
+The constructed parse rule is NOT declared equal to the existing
+`moleculePrescribedGoverningProperty`. Deriving the complete parse at every
+source-enabled physical event remains an exact proof obligation, not a
+replacement premise or a completed source theorem. The open task is to
+construct the actual incoming induced atom/port/edge prefix and maximal
+trajectory pieces, including empty lines, and prove this source-to-parse
+implication. That direction suffices for the source collision-count bound.
+The unlayered parse has no `tau` parameter; a reverse comparison would also
+require the actual layer, link and empty-line completion conditions and is
+NOT asserted as an unconditional equality of the two governing rules.
+Likewise the printed atom-count/particle-count truncation distinction stays
+open. These results do not establish full supplied-TeX closure.
+
+`AlexanderPrescribedPrefixCoverageObstruction` records why simply adding a
+soundness field to the CURRENT oracle cannot supply that construction.
+Its index and `zeroLayer_empty` fields force an empty completed subset for
+`T < tau`. If an actual earlier collision exists, its nonempty event carrier
+cannot embed into that subset; no genuine reduction covering it can have
+an atom realization there. This is a conditional dependency obstruction,
+not construction of a total oracle or a full physical countermodel.
+The locked paper's footnote 6 says that the prefix has `ell` layers in
+the stated band; it does NOT say "ell completed layers". The current
+zero-layer/no-collision interface is an additional formalization choice.
+A first-partial-band repair must be justified explicitly; globally replacing
+the index by a ceiling would disagree with the printed positive bands.
+The incoming event carrier is strict at the observation, unlike the current
+closed-horizon event certificate. None of these distinctions is suppressed.
+
+All eight new modules, the umbrella and the updated axiom audit pass
+actual-path trust-zero, warnings-as-errors, autoImplicit-false checks on
+matching unchanged source bytes. The immutable
+[ten-check strict evidence](ALEXANDER_BFK_PRESCRIBED_PREFIX_STRICT.json)
+retains the exact commands and source/output hashes. Their 33
+public declarations are registered exactly once in the 298-module,
+1,718-declaration task inventory. All eight individual real builds pass;
+their immutable [build evidence](ALEXANDER_BFK_PRESCRIBED_PREFIX_BUILDS.json)
+retains exact source and compiler-output hashes.
+
+The unchanged full ten-check verification gate exits zero in 314.540
+seconds: 10,343 build jobs, 1,687 modules, 1,688 trust-audited Lean files,
+3,495 internal import edges, 10,943 axiom-audited declarations and 13,096
+blueprint declarations. Only `Classical.choice`, `Quot.sound` and `propext`
+occur. The absent optional examples target is explicitly skipped.
+The immutable [verbatim verification output](ALEXANDER_BFK_PRESCRIBED_PREFIX_VERIFY.log)
+and [runner result](ALEXANDER_BFK_PRESCRIBED_PREFIX_VERIFY.json) retain the
+full evidence. Final documentation-only evidence links are checked again
+after capture. Both supplied TeX files, the verification script and the
+protected parallel modules remain unchanged. Author and committer are
+`sairmath <math@sair.foundation>`; the authenticated SSH account is also
+independently verified as `sairmath`. Full supplied-TeX closure remains OPEN.
+
 ### Literal source recollision excess after `e4c77ed`
 
 The physical-line checkpoint is committed and pushed as
