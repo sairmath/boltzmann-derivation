@@ -440,7 +440,70 @@ The new artifacts are in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-032`.
 Checkpoints 029, source-reread-030 and 031 remain immutable.
 
+### Original collisions and complete polygon window classification (checkpoint 033)
+
+The concrete sorted path now has its original right limits and collision law
+at simple scalar events. The new proofs retain the original particle labels,
+NNReal time axis, incoming value and actual oriented physical normal.
+
+- `ToySortedRightLimit` derives right-side permutation stability by reversing
+  time and velocity and excluding the finite set of other pair times. It
+  proves the original outgoing velocity and joint phase limits, including
+  time zero; the positions in the limit are the actual event positions.
+- `ToySortedDiscontinuities` proves full local permutation constancy outside
+  the complete original crossing set. Every original velocity is continuous
+  there, so the actual discontinuity-time set is finite.
+- `ToySortedVelocityCriterion` characterizes continuity and discontinuity
+  pointwise by equality or inequality of the original labels selected by
+  incoming and outgoing permutations. Nonzero direction and injective
+  original velocities are explicit; the right filter is nontrivial at zero.
+- `ToySortedEventSwap` proves that a sole equal-position pair occupies adjacent
+  actual ranks, then proves the outgoing permutation is precisely the original
+  label transposition. Adjacency and the swap are conclusions, not premises.
+- `ToySortedCollision` proves the original `ExactlyDiscontinuousPairAt` and
+  `CollisionAtPair`, with normal minus the unit direction and the original
+  elastic `phaseCollisionMap` as joint right limit. It proves the original
+  `AdmissibleTrajectoryOn` on any supplied time set where each scalar event
+  has exactly one unordered original pair. This scalar simplicity condition
+  is explicitly retained and is not a collision or admissibility assumption.
+- `ToyPolygonWindow` gives an explicit principal angle from the actual pair's
+  residue modulo N. For the original even polygon, the complete original-pair
+  classification in both `[0,2*tau]` and `(0,2*tau)` is exactly the four
+  residues N-1, 0, 1, 2. No event at either window endpoint is overlooked.
+- `ToyPolygonEventPairs` defines the two original labels directly from the
+  native group/interface indices and proves the nontruncated subtraction,
+  exact modular sum, distinctness under the actual parity condition, and
+  explicit recovery of the original interface index. Full unordered-pair
+  coverage, velocity orientation and physical rank are not asserted yet.
+- `ToyPolygonHeight` evaluates the original affine coordinate at its actual
+  pair time and relates the original velocity sum to that same height with
+  the exact signed coefficient. `ToyAffinePerturbation` bounds the original
+  pair-time displacement and proves the exact third-label comparison formula
+  for the quadratic perturbation, retaining all original labels.
+
+The generic trajectory collision law is therefore no longer missing. To use
+it for the full candidate, the polygon perturbation must still be proved to
+have simple events in the actual window, the prescribed E/O/E/O order and
+literal rank/atom/segment identities. The original associated reduction,
+prescribed indicator/full support and any nonzero source contribution remain
+unproved. The source no-loss conclusion in Proposition 11.24 remains open;
+none of these results closes generic Proposition 10.4 or supplies an assumed
+upper incidence. Alexander and BFK retain their earlier explicit input scope.
+
+Artifacts for this new batch are in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-033`.
+Earlier checkpoints, including 032, remain immutable.
+
 ## Verification and commit records
+
+Checkpoint 033 contains 270 Toy production sources and 1,817 explicit public
+declarations, including 31 new names in nine new files. All new files passed
+trust-zero, warnings-as-errors, autoImplicit-false compilation. The preceding
+261 source hashes are unchanged. The complete strict manifest SHA256 is
+`8fa37353263ec1260ccdde7038f30202b6a9bb24a13e544dc5606234f4ab087f`.
+The original-label, physical collision, time-zero, window and signed-height
+arguments have independent source reviews. Full-verification results will
+be recorded in the final status-only update.
 
 Checkpoint 032 contains 261 Toy production sources and 1,786 explicit public
 declarations, including 37 new names in ten new files. Every new file passed
@@ -536,7 +599,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 261 production modules below declare 1786 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 270 production modules below declare 1817 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -551,6 +614,15 @@ Boltzmann.Molecule.toyAffineCrossingTime_existsUnique
 Boltzmann.Molecule.mem_toyAffineCrossingTimes_iff
 Boltzmann.Molecule.toyAffine_coordinates_injective_of_not_mem
 Boltzmann.Molecule.toyAffineCrossingTime_quadratic_shift
+```
+
+### ToyAffinePerturbation.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyAffinePerturbation.lean) | SHA256: `7145607b3e2f2057fc6ce3c94d9eef622ea3a5331c79bf305e882026e32ef9b4`
+
+```text
+Boltzmann.Molecule.toyAffineCrossingTime_quadratic_shift_abs_le
+Boltzmann.Molecule.toyAffineCrossingTime_quadratic_third_difference
 ```
 
 ### ToyBasic.lean
@@ -3121,6 +3193,28 @@ Boltzmann.Molecule.toy_polygon_ghost_crossing
 Boltzmann.Molecule.toy_polygon_ghost_crossing_iff
 ```
 
+### ToyPolygonEventPairs.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPolygonEventPairs.lean) | SHA256: `c4a4768d537d6b333b2bbb53fd0353c57c4836ce0ac6f8a4804c7e3890a1a457`
+
+```text
+Boltzmann.Molecule.toyPolygonPairFirst
+Boltzmann.Molecule.toyPolygonPairSecond
+Boltzmann.Molecule.toyPolygonPairFirst_add_half
+Boltzmann.Molecule.toyPolygonPair_sum_mod
+Boltzmann.Molecule.toyPolygonPair_ne
+Boltzmann.Molecule.toyPolygonPair_recover_atom
+```
+
+### ToyPolygonHeight.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPolygonHeight.lean) | SHA256: `80cdf6127d4137ed25da336756795fb02da5e327c8f22fb52bcdc40d850003f4`
+
+```text
+Boltzmann.Molecule.toy_polygon_crossing_height
+Boltzmann.Molecule.toy_polygon_velocity_sum_eq_height
+```
+
 ### ToyPolygonTimes.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPolygonTimes.lean) | SHA256: `c1bf38ce0166a5bece9b90fcf54fefae97d9f78af4d9a95551b128b7f9753aaf`
@@ -3138,6 +3232,19 @@ Boltzmann.Molecule.toy_polygon_crossing_iff
 ```text
 Boltzmann.Molecule.toy_polygon_sine_injective
 Boltzmann.Molecule.toy_polygon_velocity_injective
+```
+
+### ToyPolygonWindow.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPolygonWindow.lean) | SHA256: `241cf8c5c1ef4d566abb11763619c7488d04646dfce9cc758416d993a62f37da`
+
+```text
+Boltzmann.Molecule.toyPolygonPrincipalAngle
+Boltzmann.Molecule.toyPolygonPrincipalAngle_mem_Ioo
+Boltzmann.Molecule.toy_polygon_mean_tan_eq_principal
+Boltzmann.Molecule.toy_polygon_crossingTime_eq_principal
+Boltzmann.Molecule.toy_polygon_crossingTime_mem_Icc_iff
+Boltzmann.Molecule.toy_polygon_crossingTime_mem_Ioo_iff
 ```
 
 ### ToyProper.lean
@@ -3372,6 +3479,16 @@ Boltzmann.Molecule.RawIncidence.toy_selected_noTop
 Boltzmann.Molecule.RawIncidence.toy_selected_noBottom
 ```
 
+### ToySortedCollision.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySortedCollision.lean) | SHA256: `d35a99308c80225283449bd02ccb08b027c49f5289f66a9cfbe56bb01a1e34e4`
+
+```text
+Boltzmann.Molecule.toySortedRodTrajectory_exactlyDiscontinuousPairAt
+Boltzmann.Molecule.toySortedRodTrajectory_collisionAtPair_of_simple
+Boltzmann.Molecule.toySortedRodTrajectory_admissibleOn_of_simple
+```
+
 ### ToySortedContact.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToySortedContact.lean) | SHA256: `4b40f319e3d316a86c76e909992439f935c69c782103af7d86d5bccd95371242`
@@ -3389,6 +3506,26 @@ Boltzmann.Molecule.toySortedRodTrajectory_no_contact_outside_crossings
 Boltzmann.Molecule.toy_sorted_coordinates_le
 Boltzmann.Molecule.toy_sorted_coordinates_abs_sub_le
 Boltzmann.Molecule.toy_sorted_coordinates_continuous
+```
+
+### ToySortedDiscontinuities.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySortedDiscontinuities.lean) | SHA256: `409a17b0ebb2eea1a8ed2f8737454dd47e4d54652e8cf748f96a77bf499a5219`
+
+```text
+Boltzmann.Molecule.toyGhostLabelPermutation_eventually_eq_of_not_crossing
+Boltzmann.Molecule.toySortedRodTrajectory_velocity_continuous_of_not_crossing
+Boltzmann.Molecule.toySortedRodTrajectory_discontinuityTimes_subset
+Boltzmann.Molecule.toySortedRodTrajectory_discontinuityTimes_finite
+```
+
+### ToySortedEventSwap.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySortedEventSwap.lean) | SHA256: `a73fb8656530ba4107a685dc3b9294fe3a09a2b140204dcd33d3da96d52b8cdd`
+
+```text
+Boltzmann.Molecule.toyGhostLabelPermutation_event_pair_adjacent
+Boltzmann.Molecule.toyGhostLabelPermutation_event_swap
 ```
 
 ### ToySortedFreeFlight.lean
@@ -3424,6 +3561,17 @@ Boltzmann.Molecule.toyGhostLabelPermutation_eventually_eq_left
 Boltzmann.Molecule.toySortedRodTrajectory_velocity_leftContinuous
 ```
 
+### ToySortedRightLimit.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySortedRightLimit.lean) | SHA256: `c83ae78787a3172c57fd1c64b5f1c1cfe184ca7b91fc11c5298ce64531419701`
+
+```text
+Boltzmann.Molecule.toyGhostLabelPermutation_reverse_eq_of_not_mem
+Boltzmann.Molecule.toyGhostLabelPermutation_eventually_eq_right
+Boltzmann.Molecule.toySortedRodTrajectory_hasOutgoingVelocityAt
+Boltzmann.Molecule.toySortedRodTrajectory_hasOutgoingPhasePairAt
+```
+
 ### ToySortedRods.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToySortedRods.lean) | SHA256: `0b481347e81e4224374d7972a1bbb44b7c1c5518c099cefc1c1d9b7d8770cc94`
@@ -3433,6 +3581,15 @@ Boltzmann.Molecule.toySortedRodTrajectory
 Boltzmann.Molecule.toySortedRodTrajectory_nonoverlap
 Boltzmann.Molecule.toySortedRodTrajectory_position_continuous
 Boltzmann.Molecule.toySortedRodTrajectory_contact_iff
+```
+
+### ToySortedVelocityCriterion.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySortedVelocityCriterion.lean) | SHA256: `6f44a342d3cf1161af6e9ed94641b757b4692db000485440ec355d776768dde7`
+
+```text
+Boltzmann.Molecule.toySortedRodTrajectory_velocity_continuous_iff
+Boltzmann.Molecule.toySortedRodTrajectory_velocity_discontinuous_iff
 ```
 
 ### ToyThreeClosure.lean
