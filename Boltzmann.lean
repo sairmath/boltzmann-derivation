@@ -1428,6 +1428,7 @@ import Boltzmann.Molecule.Cutting.ToyLayerIncidence
 import Boltzmann.Molecule.Cutting.ToyLayerIntegerScales
 import Boltzmann.Molecule.Cutting.ToyLayerPairedLoss
 import Boltzmann.Molecule.Cutting.ToyLayerPairedSubcarrier
+import Boltzmann.Molecule.Cutting.ToyLayerPaperStatement
 import Boltzmann.Molecule.Cutting.ToyLayerPaths
 import Boltzmann.Molecule.Cutting.ToyLayerProposition
 import Boltzmann.Molecule.Cutting.ToyLayerPropositionTemporal
