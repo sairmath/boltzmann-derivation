@@ -19627,6 +19627,243 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 454: exact raw E-fiber integral preservation and L1 contraction (2026-09-16)
+
+Based on verified C453 `49f7661c4db4d394e3952f43584f86a7716bfd70`.
+Under the corrected guarded Alexander input, the literal FULL raw
+E-query preimage sum of every integrable real original density is now
+absolutely summable at almost every output, integrable, and has the
+original signed integral. The sum of the absolute density over that
+same raw fiber is also integrable and has the original absolute integral.
+The signed transfer is consequently L1-contractive, not asserted
+L1-isometric when different branches merge.
+
+These analytic laws are DERIVED, not added as hypotheses. One constructed
+measurable full-volume initial domain supplies both the actual physical
+priority partition and its exact agreement with the selected query.
+The same domain is retained through the analytic bounds and raw-fiber
+reindexing. The raw map uses its specific identity fallback; its already
+proved fixed-query forward-null law removes exceptional input fibers.
+No independently chosen existential domains are identified.
+
+Production source map and exact implementation bridges:
+
+- C1284, `Boltzmann/Molecule/PhysicalOpenGapWordMeasurableRestriction.lean`:
+  restrict each genuine physical open-gap word to an arbitrary measurable
+  additional source gate. Derive the literal source intersection and
+  target inverse-preimage intersection, all measurability, and BOTH
+  restricted-volume laws. No desired inverse or integral law is assumed.
+- C1283, `Boltzmann/Molecule/PhysicalOpenGapPriorityBranches.lean`:
+  enumerate ALL original ordered-pair words by a natural-number surjection,
+  then restrict each to the common good domain and the disjointed original
+  source family. Derive exact sources, source disjointness, coverage from
+  actual admitted-word coverage, measurability and both volume laws.
+  Repeated word codes and opposite pair orientations are not quotiented.
+  Original word sources and restricted targets are not claimed disjoint.
+- C1285, `Boltzmann/HardSphere/ExtendedAEPriorityBranchPartition.lean`:
+  construct ONE measurable full-volume domain before ALL queries and
+  labels from C1282. Every actual priority branch agrees pointwise with
+  the selected raw E-query there. The partition and both volume laws
+  are conclusions, not a new assumed partition package.
+- C1286, `Boltzmann/Molecule/GoodDomainBranchFiberEquivalence.lean`:
+  literal good-domain selected fibers are equivalent to the sigma of
+  genuine source-restricted partial-equivalence fibers. Both directions
+  retain the SAME original initial point and arbitrary density value.
+  Source injectivity makes each branch fiber a subsingleton; countable
+  indices give a countable combined fiber, not finite or summable.
+- C1287, `Boltzmann/HardSphere/ExtendedAERawFiberEquivalence.lean`:
+  outside the actual forward image of the discarded input complement,
+  raw and good fibers are equivalent without changing any input.
+  The actual identity-fallback null-image law proves this at almost every
+  output for each FIXED query. The constructed physical partition gives
+  exact raw-to-sigma equivalences and AE raw-fiber countability. The output
+  AE quantifier may precede all labels, but does not precede all times.
+- C1290, `Boltzmann/Molecule/PartialEquivSourceFiberTransfer.lean`:
+  the genuine SINGLE branch fiber is finite and every real density is
+  summable there. Its exact sum is the target indicator of evaluation
+  at the same partial inverse. No off-source global injectivity is used.
+- C1288, `Boltzmann/Molecule/PhysicalPriorityBranchTransferIntegral.lean`:
+  both proved branch volume laws give inverse integrability iff source
+  integrability, exact nonnegative/real inverse formulas, and exact
+  literal single-fiber integral formulas. Absolute value commutes with
+  this one subsingleton-fiber sum; it is not moved through a multi-branch
+  signed aggregate. Genuine source integrability yields the single-branch
+  L1 identity. Unconditional Bochner formulas explicitly retain the
+  nonintegrable-zero convention without asserting integrability.
+- C1289, `Boltzmann/Molecule/IntegrableBranchSeries.lean`:
+  summable integrals of norms of integrable terms give a finite Tonelli
+  total, hence AE absolute convergence. Finite partial-sum limits prove
+  measurability, and the finite nonnegative majorant proves true
+  integrability of the actual series. Exact integral interchange follows.
+  Countability alone and Bochner's zero convention are not substitutes.
+- C1291, `Boltzmann/HardSphere/ExtendedAEIntegrableBranchSeries.lean`:
+  derive those analytic hypotheses from the ACTUAL source-disjoint
+  partition and C1288, starting only with original-density integrability.
+  Source coverage has full measure, so the signed branch-series integral
+  equals the original signed integral. The SUM of branch norms has the
+  original norm integral. The SAME existential good domain retains its
+  coverage and actual-query agreement for the raw-fiber consumer.
+- C1292, `Boltzmann/Molecule/SigmaBranchFiberSummability.lean`:
+  nonnegative sigma summability derives full absolute convergence from
+  the cross-branch absolute sums and separately finite inner fibers.
+  Signed convergence and exact iterated sums then follow. Genuine
+  equivalences with explicit original-point readers transfer these facts
+  to raw or good fibers, without changing the original density.
+- C1293, `Boltzmann/HardSphere/ExtendedAERawFiberTransferIntegral.lean`:
+  use ONE C1291 good domain, C1287's any-full-domain raw equivalence and
+  C1286's same-domain sigma equivalence. Derive raw-fiber absolute
+  summability, exact signed/absolute-density regrouping, both integrability
+  statements and both integral identities. The signed L1 inequality uses
+  the triangle inequality on the now absolutely summable RAW fiber.
+  No termwise conclusion is inferred from an aggregate signed identity.
+
+Locked source: arXiv:2408.07818v3, equation (3.4), Remark 3.16,
+Definition 4.1 and the complete Proposition 4.5 proof in Appendix A,
+especially (A.1)--(A.2), printed pages 30, 35 and 186--188.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Eleven production modules: 1,525 lines / 82,497 bytes; 54 public
+declarations (47 theorems, seven definitions), no private helpers or
+project axioms. All scratch modules passed default-resource strict
+trust-zero/warnings-as-errors/autoImplicit-false compilation.
+ROOT REAP 82415 exit 0 covers first-pass C1284/C1283/C1285; ROOT REAP
+31026 exit 0 covers first-pass C1286/C1290, all EMPTY. C1287's initial
+AE-filter inference failure was repaired with the exact null-set-to-AE
+API; ROOT REAP 5522 exit 0 is EMPTY. C1289 needed an explicit extensional
+reader for a finite sum of functions; ROOT REAP 44006 exit 0 covers
+repaired C1289 and first-pass C1288/C1291, all EMPTY. C1291 was then
+STRENGTHENED to retain its same-domain coverage and query agreement;
+ROOT REAP 48423 exit 0 is EMPTY. ROOT REAP 79203 exit 1 contains the
+successful EMPTY first-pass C1292 followed by C1293's AE-symmetry name
+resolution failure. Explicit Filter.EventuallyEq.symm repairs only those
+two proof steps; ROOT REAP 8127 exit 0 is EMPTY. FULL independent
+semantic/API QA and exact proof-repair delta checks passed. Promotion
+changes only scratch import paths.
+
+Production freeze hashes (SHA256):
+
+- C1284: `5a4cd5437070f7ea77b1aaeac49cad7d6396321c1ec1a673c6b8e3a0d2768173`.
+- C1283: `9ab8628d15a55591389007bc518c88baf54fef9c0d250a00212172cdace647fd`.
+- C1285: `e6bad59fe9a2b3d8cec69f0e13d7a4eb118603f60ae528dd35d22d6e704308a2`.
+- C1286: `720e298f28ec386c7914173d89a4f9a96cb50891f0b655d9e1f2219da9ab8d64`.
+- C1287: `4111b289c0d56af87bac275bf24270db6494bc0dc4327cc8821771578bbfe45d`.
+- C1290: `cc2503bba97146ffa71f647b49e6707cc1e0d2f52f02bb552e9689ed3c2b19d7`.
+- C1288: `27c2944543e4a16b9151652a2198c1a1a5329498648a3668eada312132b961e8`.
+- C1289: `e5a538f15f4f06c9e3df82f587de1bb8ac897fa8ff1481631a5af618a4188d34`.
+- C1291: `b5a17c036e54a540093dc15b61f5696c12d8771b6bf27b1712f72f737652b7ab`.
+- C1292: `686d11918010e94b85d4e0f2d118dd29df09b57f25182a1c8ff82fa0918de743`.
+- C1293: `3a72d870040fa69837b2a66df541028f076488c5aee9603fba9abf6191dfaea9`.
+
+Next derive backward-null nonsingularity from this same genuine branch
+partition and develop certificate-shift/uniqueness semigroup bridges,
+without relying on legacy total realizations. Connect the corrected raw
+transfer to downstream operators only by explicit carrier and AE bridges.
+The present laws are for every integrable real input and each fixed query;
+they assert neither all-output summability nor a finite fiber bound.
+
+The legacy total E-realization remains proved impossible at d=2,N=2,
+epsilon=1; the corrected guarded AE input is a conditional SOURCE input,
+not an axiom or an existence proof from nothing. No numbered main result
+is closed. T-flow requires its own governing-dependent ignored-contact
+gate, not the all-pair E gate. Semigroup, actual-molecule construction,
+prescribed support measurability, legacy RAW/operator migration and the
+distinct PAPER multiplier remain open. Preserve physical (5.14)/(5.59),
+truncation isolation, prefix-rule restriction, Footnote-6 history,
+every-permutation compatibility, single-root covariance, full (5.61),
+quantitative (5.46), Proposition 5.16, first-layer, C-only/new-boundary,
+fixed-end/sign and original Bol-seminorm/Step-3 d <= 4 distinctions.
+External worktrees and the protected +41 work-split edit are untouched.
+No worker merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.definition73PhysicalOpenGapCollisionWordRestrict`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapCollisionWordRestrict_source`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapCollisionWordRestrict_target`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapCollisionWordRestrict_measurableData`
+- `Boltzmann.Molecule.measurePreserving_definition73PhysicalOpenGapCollisionWordRestrict`
+- `Boltzmann.Molecule.measurePreserving_definition73PhysicalOpenGapCollisionWordRestrict_symm`
+- `Boltzmann.Molecule.definition73CollisionWordNatEnumeration`
+- `Boltzmann.Molecule.definition73CollisionWordNatEnumeration_surjective`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapPriorityBranch`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapPriorityBranch_source`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapPriorityBranch_measurableData`
+- `Boltzmann.Molecule.measurePreserving_definition73PhysicalOpenGapPriorityBranch_both`
+- `Boltzmann.Molecule.pairwise_disjoint_definition73PhysicalOpenGapPriorityBranch_source`
+- `Boltzmann.Molecule.iUnion_definition73PhysicalOpenGapPriorityBranch_source`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.exists_extendedAE_measurable_priorityBranchPartition`
+- `Boltzmann.Molecule.SelectedMapGoodFiber`
+- `Boltzmann.Molecule.PartialEquivSourceFiber`
+- `Boltzmann.Molecule.subsingleton_partialEquivSourceFiber`
+- `Boltzmann.Molecule.selectedMapGoodFiberEquivSigma`
+- `Boltzmann.Molecule.selectedMapGoodFiberEquivSigma_symm_apply_val`
+- `Boltzmann.Molecule.selectedMapGoodFiberEquivSigma_apply_val`
+- `Boltzmann.Molecule.selectedMapGoodFiberEquivSigma_apply_value`
+- `Boltzmann.Molecule.countable_sigmaPartialEquivSourceFiber`
+- `Boltzmann.Molecule.countable_selectedMapGoodFiber`
+- `Boltzmann.Molecule.selectedMapRawFiberEquivGoodFiber`
+- `Boltzmann.Molecule.selectedMapRawFiberEquivGoodFiber_apply_val`
+- `Boltzmann.Molecule.selectedMapRawFiberEquivGoodFiber_symm_apply_val`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extendedAE_rawFiber_equiv_goodFiber`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.exists_extendedAE_rawFiber_equiv_priorityBranchFibers`
+- `Boltzmann.Molecule.finite_partialEquivSourceFiber`
+- `Boltzmann.Molecule.partialEquivSourceFiber_nonempty_iff`
+- `Boltzmann.Molecule.partialEquivSourceFiber_val_eq_symm`
+- `Boltzmann.Molecule.summable_partialEquivSourceFiber`
+- `Boltzmann.Molecule.tsum_partialEquivSourceFiber_eq_inverseIndicator`
+- `Boltzmann.Molecule.lintegral_definition73PhysicalOpenGapPriorityBranch_symm`
+- `Boltzmann.Molecule.integrableOn_definition73PhysicalOpenGapPriorityBranch_symm_iff`
+- `Boltzmann.Molecule.integral_definition73PhysicalOpenGapPriorityBranch_symm`
+- `Boltzmann.Molecule.integrable_definition73PhysicalOpenGapPriorityBranch_inverseIndicator_iff`
+- `Boltzmann.Molecule.integral_definition73PhysicalOpenGapPriorityBranch_inverseIndicator`
+- `Boltzmann.Molecule.measurable_tsum_definition73PhysicalOpenGapPriorityBranch_sourceFiber`
+- `Boltzmann.Molecule.integrable_tsum_definition73PhysicalOpenGapPriorityBranch_sourceFiber_iff`
+- `Boltzmann.Molecule.integral_tsum_definition73PhysicalOpenGapPriorityBranch_sourceFiber`
+- `Boltzmann.Molecule.abs_tsum_definition73PhysicalOpenGapPriorityBranch_sourceFiber`
+- `Boltzmann.Molecule.integrable_and_integral_abs_tsum_definition73PhysicalOpenGapPriorityBranch_sourceFiber`
+- `Boltzmann.Molecule.ae_summable_norm_and_integrable_tsum_of_integral_norm`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.exists_extendedAE_integrable_priorityBranchSeries`
+- `Boltzmann.Molecule.summable_abs_sigmaPartialEquivSourceFiber`
+- `Boltzmann.Molecule.summable_sigmaPartialEquivSourceFiber`
+- `Boltzmann.Molecule.tsum_sigmaPartialEquivSourceFiber_eq_iterated`
+- `Boltzmann.Molecule.summable_abs_of_equivSigmaPartialEquivSourceFiber`
+- `Boltzmann.Molecule.summable_of_equivSigmaPartialEquivSourceFiber`
+- `Boltzmann.Molecule.tsum_of_equivSigmaPartialEquivSourceFiber_eq_iterated`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.extendedAE_rawFiber_transfer_integrable_and_integral`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.integral_abs_extendedAE_rawFiber_transfer_le`
+
+C454 preflight verification receipt (before final staged rerun):
+
+- Base HEAD: `49f7661c4db4d394e3952f43584f86a7716bfd70`.
+- Initial staged tree: `e9d863da08df77d87576c0ecb86d15ba257301d5`;
+  exactly eighteen staged paths with all eleven production hashes above.
+- ROOT REAP 79641 returned exit 0: all eleven production strict logs and
+  the umbrella strict log are empty under trust zero, warnings as errors
+  and autoImplicit false, with default resource settings.
+- ROOT REAP 40568 returned exit 0: all ten project gates passed, ending
+  `All local verification checks passed.` Preflight log:
+  `/tmp/boltzmann-c454.Wu089J/preflight.log`, 657 lines / 58,245 bytes,
+  SHA256 `c186a3bbfd8685ddbdc9521ad73da7628c03fae6e7c572b2e18f60975db1cdde`.
+- Build: 10,798 jobs; umbrella: 2,142 modules; trust audit: 2,143 Lean
+  files; import DAG: 4,444 edges; axiom audit: 14,509 declarations,
+  only Classical.choice, Quot.sound and propext; blueprint: 16,662
+  declarations; English: 19 files; links: 381 files / 11 local links.
+  The explicit examples target remains absent and skipped.
+- Independent immutable FULL initial QA passed: all source bodies and
+  exact imports-only promotions, 54 public names once in both registries,
+  generated imports, four identical complete 205-line / 13,835-byte bodies
+  (SHA256 `8fbf37a43afd77f262ab5e905d934f6d87ed43d8cdcf317f67066d391cbaf965`)
+  and the full headed CC frontier. The review checked the SAME good-domain
+  witness, literal raw carriers, absolute convergence before regrouping,
+  both integrability statements and contraction rather than isometry.
+- The sole unstaged protected +41 work-split edit is unchanged, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  All three external worker HEAD/branch/status guards match baseline.
+- This is preflight evidence only. Before commit, rerun all gates on the
+  final staged tree, ROOT REAP its actual exit, obtain fresh independent
+  acknowledgment and recheck all commit guards. No external push.
+
 ## CYCLE 453: bare-history rigidity, measurable AE queries and fixed-query null images (2026-09-16)
 
 Based on verified C452 `565b87c4f9c50ef1a376f9a85d6e163cdc22f564`.
