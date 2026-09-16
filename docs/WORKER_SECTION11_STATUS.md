@@ -20,6 +20,8 @@ native candidate below satisfies them, including its actual NoTwo property,
 all original root alternatives, the quantitative constant regime, and a
 selected branch of the original literal Q with all-33 goodness, while its
 original paired count is strictly below the original v-star count.
+Checkpoint 041 strengthens this to the complete original cross-bond carrier:
+its cardinality plus two is at most v-star, so every subset is too small.
 
 This is a checked countermodel to that finite structural implication.
 Checkpoint 038 constructed a complete actual associated topological reduction
@@ -937,7 +939,70 @@ The source/log manifest from checkpoint 039 remains the complete production
 verification evidence; this documentation-only change receives documentation,
 link, unchanged-source-hash and scope checks without another full build.
 
+### Total cross-bond obstruction and direct source audit (checkpoint 041)
+
+`ToyPathCandidateTotalCrossDeficit` strengthens the finite diagnostic to
+**all** original cross bonds, before any pairing filter or chosen entry map:
+
+- `candidate_totalCrossBonds_add_two_le_connectionCount` proves that their
+  cardinality plus two is at most the unchanged original v-star count.
+- `candidate_crossBond_subset_card_lt_connectionCount` proves that every
+  subset of that full original bond carrier has cardinality strictly below
+  the same v-star count, regardless of how its bonds or partners are chosen.
+
+Both results quantify over the original source parameters, native cap
+proofs and actual bond orientation. They therefore apply to the very same
+candidate in checkpoint 039; the already proved selection equalities
+identify its actual successive maxima with bottom and top. No physical
+parameter, counted carrier, or constant changes. The proof reuses the
+existing injective map from an adjacent cross bond to its original particle
+line and the two explicitly constructed distinct lines without upper atoms.
+It does not obtain an equivalence from cardinalities or assume a missing
+incidence/count conclusion.
+
+The independent source audit checks all nine Proposition 10.4 clauses and
+the two Section 11.1 simplifications against the candidate. Definition
+3.19 (printed p. 31) defines connected lines by intersection with one atom
+component; two distinct lines through the same lower atom qualify.
+Definition 3.20(1b), p. 31, permits an occurring line simply to be a root in
+that layer, and (1d), pp. 31--32, permits a root to belong to the previous
+root set. These are explicit source alternatives allowing the upper empty
+continuations. Proposition 11.24 and Remark 11.25 do not require the lower
+forest to be a single connected tree. Original bond identities retain
+parallel edges, and layer monotonicity rules out missing reverse-oriented
+cross bonds. Thus neither choosing different bonds nor strengthening the
+pairing search repairs the original integer deficit.
+
+A fresh primary-reference audit read Alexander's original thesis and the
+BFK author manuscript. Alexander's finite-system results concern existence,
+uniqueness and measure preservation; his proof on printed p. 20 explicitly
+allows collision-free continuation, and Proposition II.B.1 on p. 22 gives
+local stability of a finite distinct-collision history. BFK Section 2,
+Theorem 3 in the author manuscript supplies a collision upper bound.
+Neither result forces a selected crossing line to collide in an upper
+layer. The report distinguishes their actual displayed conclusions from
+the main paper's packaged external inputs and retains the original source
+and global-flow scope. No nonzero prescribed-flow contribution, positive
+collision-integral measure, or whole-paper counterexample is asserted.
+
+The two proof names, the complete nine-clause/source audit, the bond-carrier
+semantics audit, the primary-reference URLs and provenance, and the strict
+compile logs are retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-041`.
+Proposition 11.24 remains incomplete in its literal no-loss form. Its proved
+conditional theorem still displays upper incidence explicitly. General
+Proposition 10.4 remains unclosed; this obstacle is not a request to assume
+its conclusion or wait for another worker to prove the special candidate's
+already proved structural properties.
+
 ## Verification and commit records
+
+Checkpoint 041 adds one production module and two explicit public names,
+for 348 Toy modules and 2,042 public declarations. The new production file
+passes trust-zero, warnings-as-errors, autoImplicit-false compilation.
+All 347 preceding source hashes and strict records are retained unchanged.
+Both public registries and the umbrella include the new module.
+Full verification of this substantive batch is recorded below when complete.
 
 Checkpoint 039 adds 12 production modules and 18 explicit public names, for
 347 Toy modules and 2,040 public declarations. Every new file has passed
@@ -1169,7 +1234,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 347 production modules below declare 2040 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 348 production modules below declare 2042 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -3343,6 +3408,15 @@ Boltzmann.HardSphere.toy_equation588Candidate_atomCount
 Boltzmann.HardSphere.toy_equation588Candidate_portCount
 Boltzmann.HardSphere.toy_equation588Candidate_linkCount
 Boltzmann.HardSphere.toy_equation588Candidate_lineCount_of_nonterminal_roots
+```
+
+### ToyPathCandidateTotalCrossDeficit.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateTotalCrossDeficit.lean) | SHA256: `d169a029f80b52236c69aafcb49bbbc7c456966516beade8993835d0472616ab`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_totalCrossBonds_add_two_le_connectionCount
+Boltzmann.Molecule.ToyPathSequence.candidate_crossBond_subset_card_lt_connectionCount
 ```
 
 ### ToyPathCandidateTrajectoryCarrier.lean

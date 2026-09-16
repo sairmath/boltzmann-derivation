@@ -1467,6 +1467,7 @@ import Boltzmann.Molecule.Cutting.ToyPathCandidateScales
 import Boltzmann.Molecule.Cutting.ToyPathCandidateSelection
 import Boltzmann.Molecule.Cutting.ToyPathCandidateSourceRealization
 import Boltzmann.Molecule.Cutting.ToyPathCandidateStructure
+import Boltzmann.Molecule.Cutting.ToyPathCandidateTotalCrossDeficit
 import Boltzmann.Molecule.Cutting.ToyPathCandidateTrajectoryCarrier
 import Boltzmann.Molecule.Cutting.ToyPathCandidateUniformEventDomain
 import Boltzmann.Molecule.Cutting.ToyPathCandidateUniformEvents
