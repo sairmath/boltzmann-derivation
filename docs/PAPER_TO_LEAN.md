@@ -19627,6 +19627,173 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 453: bare-history rigidity, measurable AE queries and fixed-query null images (2026-09-16)
+
+Based on verified C452 `565b87c4f9c50ef1a376f9a85d6e163cdc22f564`.
+On ONE initial full-volume set, EVERY admitted genuine collision word
+for EVERY supplied finite E-history has the exact actual strict-past
+length and full physical query output. A countable measurable choice,
+without any uniform length bound, therefore gives ONE jointly measurable
+real-query/full-input extension. Under the corrected Alexander AE input,
+the selected raw E-map agrees with that extension for all queries after
+one initial AE quantifier and is AEMeasurable at each fixed query.
+
+Independently, genuine branches send source-null sets to null sets.
+Countable pointwise finite-history coverage yields null relational query
+images over ALL actual certificates, then null images for the specific
+identity-fallback selected AE map. These are FIXED-query output-null
+statements, not a common output-null set over all times.
+
+Production source map and exact implementation bridges:
+
+- C1276, `Boltzmann/HardSphere/BareExtendedFiniteHistoryWordRigidity.lean`:
+  induct on the exact sorted actual strict-past event carrier. Literal
+  free flight supplies full incoming readers and preceding open gaps;
+  generic head-time matching determines the candidate time. The E gate
+  makes the candidate pair an actual collision, whose own complete
+  outgoing right limit advances induction without pair/output alignment
+  assumptions. Uniqueness of genuine right limits identifies physical
+  outgoing states. Terminal gaps force nil. The pointwise theorem retains
+  explicit initial-contact and actual outgoing-precollision exclusions;
+  query zero, empty histories and incoming query-event values are kept.
+- C1277, `Boltzmann/Molecule/BareExtendedFiniteHistoryWordRigidityAE.lean`:
+  initial radius-nullity and C1271 discharge BOTH boundary conditions on
+  ONE initial AE set, before certificates, finite horizons, labels and
+  arbitrary words. Event-horizon finiteness is regular.mono of the SAME
+  actual horizon. No reduction, word bound or Alexander input is needed.
+- C1278, `Boltzmann/Molecule/PhysicalOpenGapCountableWordChoice.lean`:
+  all original ordered-pair words form a countable family. Select the
+  least bound admitting a word, then the existing exact finite priority
+  choice. A separately measurable uncovered-input predicate makes zero
+  available outside the union. Measurable Nat.find proves joint
+  measurability in BOTH clocks and ALL physical coordinates. On the
+  source union the output comes from a genuinely admitted original word.
+  Sources may overlap; no code uniqueness or BFK bound is assumed.
+- C1279, `Boltzmann/Molecule/BareExtendedMeasurableQueryExtension.lean`:
+  actual finite-history coverage supplies a word; C1278 selects a possibly
+  different admitted word; C1277 identifies its full output. Exact initial
+  and query clock charts cancel. The resulting joint extension agrees
+  with EVERY actual finite E-history after ONE initial AE quantifier.
+  The corrected Alexander input supplies the selected good-domain finite
+  histories, giving uniform all-query AE agreement and fixed-query
+  AEMeasurability. Arbitrary bad-state values are not declared measurable.
+- C1280, `Boltzmann/Molecule/PhysicalOpenGapWordNullImage.lean`:
+  derive inverse restricted-volume preservation from the existing physical
+  branch's forward identity and source-only left inverse. The exact
+  source-image equals target-intersect-inverse-preimage identity then
+  sends any OUTER-null input set, intersected with the genuine source,
+  to an outer-null image. No exceptional-set measurability or L1 premise.
+- C1281, `Boltzmann/Molecule/BareExtendedFiniteHistoryNullImage.lean`:
+  at each FIXED query, the relational image of an arbitrary null initial
+  set over ALL actual finite E-certificates is contained in a countable
+  union of those genuine source-null word images. This uses pointwise
+  C1267 coverage, not a measurable certificate choice or genericity.
+  For the corrected AE input, good inputs use these actual histories;
+  bad inputs under its SPECIFIC identity fallback stay in the null input
+  set. Hence that raw selected map preserves forward outer-null images.
+  No such assertion is made for arbitrary fallback functions.
+- C1282, `Boltzmann/HardSphere/ExtendedAECommonMeasurableGoodDomain.lean`:
+  the complement of a measurable hull of the SINGLE initial null failure
+  set is a measurable full-volume set inside the original certificate-good
+  domain. On this SAME set, pointwise coverage and all-admitted-word
+  equality with the selected query hold for ALL queries and ALL labels.
+  There is no uncountable null union. Its discarded null input complement
+  may be removed from fixed-query fibers using C1281, not by assumption.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.7 and 4.1,
+Remark 3.16 and the complete proof of Proposition 4.5 in Appendix A,
+especially (A.1)--(A.2), printed pages 27, 30, 35 and 186--188.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Seven production modules: 993 lines / 53,653 bytes; 11 public theorems,
+five private proof helpers, no new definitions or project axioms.
+All scratch modules passed default-resource strict trust-zero/
+warnings-as-errors/autoImplicit-false compilation. ROOT REAP 22033 exit 0
+covers first-pass C1276--C1279, all EMPTY. ROOT REAP 77934 exit 1 contains
+successful EMPTY first-pass C1280/C1281 children, followed by C1282's
+rewrite failure: the raw flowMap abbreviation needed explicit unfolding.
+Its only repair unfolds that definition before the unchanged good-domain
+reader; statements are unchanged. ROOT REAP 48093 exit 0 verifies repaired
+C1282 with an EMPTY log. FULL independent semantic/API QA and the exact
+repair-delta check passed. Promotion changes only scratch import paths.
+
+Production freeze hashes (SHA256):
+
+- C1276: `a892694d75980a3ebf49ed9cbc32a8cf63b834781521c928f33cf90dfc8eef95`.
+- C1277: `ba24af801e8dee0cbb612b49e1d0662d77d81362e1388376f6fc7999a4d45079`.
+- C1278: `075b8f42dd0b5587d87ae85a5746db51920f937719f799ca495c5872791def48`.
+- C1279: `ac5ce0f03467068b5aaa814f4469f52fb68ba033220534df3765f8354f8a5d1b`.
+- C1280: `9d81dc093c7e9150ba4e9566bd0c1b2641aaf2ee382d9fa4d78600bd135d87ce`.
+- C1281: `0bc584bbbdc671b8813adae9884ac8b5a1103e29689998886ad98802a0f7b0f3`.
+- C1282: `990eb17c37d994352426c09ccba7988bf258a60b7d889aa5cb7ee218a8e176af`.
+
+Next construct measurable priority-disjoint branch restrictions on the
+proved common good domain, then an explicit good-domain fiber equivalence
+and nonnegative/real integral identities. Countable fibers do not imply
+arbitrary-real summability; the real L1 step needs an integrable absolute
+majorant or Tonelli. Original word sources are NOT claimed disjoint, and
+opposite pair orientations are retained. Forward null images are not
+backward QMP, semigroup laws or a global volume-preserving flow.
+
+The legacy total E-realization remains proved impossible at d=2,N=2,
+epsilon=1; use the corrected guarded AE input. Alexander/BFK remain
+explicit source inputs, never new axioms or existence proofs from nothing.
+No numbered main result is closed. Branch converse, transport integral
+laws, actual-molecule construction, prescribed reduction-support
+measurability, full L1, legacy RAW summability and the distinct PAPER
+multiplier remain open. Physical (5.14)/(5.59), truncation isolation,
+prefix-rule restriction, Footnote-6 history, every-permutation
+compatibility, single-root covariance, full (5.61), quantitative (5.46),
+operator/L1 and Proposition 5.16 remain open. Preserve first-layer,
+C-only/new-boundary, fixed-end/sign and original Bol-seminorm/Step-3
+d <= 4 distinctions. External worktrees and the protected +41 work-split
+edit are untouched; no external worker merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.openGapWord_length_and_output_of_boundaryExclusion`
+- `Boltzmann.Molecule.ae_bareExtended_allFiniteQueries_openGapWord_length_and_output`
+- `Boltzmann.Molecule.exists_measurable_definition73PhysicalOpenGap_allWord_choice`
+- `Boltzmann.Molecule.exists_measurable_bareExtended_query_extension`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.exists_measurable_extendedAE_query_extension`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.aemeasurable_extendedAEFlowMap`
+- `Boltzmann.Molecule.measurePreserving_definition73PhysicalOpenGapCollisionWordBranch_symm_restrict`
+- `Boltzmann.Molecule.volume_definition73PhysicalOpenGapCollisionWordBranch_image_inter_source_eq_zero`
+- `Boltzmann.Molecule.volume_bareExtended_finiteHistory_physicalQuery_image_eq_zero`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.volume_extendedAEFlowMap_image_eq_zero`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.exists_measurable_extendedAE_commonGoodDomain`
+
+C453 preflight verification receipt (before final staged rerun):
+
+- Base HEAD: `565b87c4f9c50ef1a376f9a85d6e163cdc22f564`.
+- Initial staged tree: `3ec9ff6158eb12b402f16fa3629be429c62cb5c7`;
+  exactly fourteen staged paths with all seven production hashes above.
+- ROOT REAP 37284 returned exit 0: all seven production strict logs and
+  the umbrella strict log are empty under trust zero, warnings as errors
+  and autoImplicit false, with default resource settings.
+- ROOT REAP 91553 returned exit 0: all ten project gates passed, ending
+  `All local verification checks passed.` Preflight log:
+  `/tmp/boltzmann-c453.ic0vgG/preflight.log`, 653 lines / 57,934 bytes,
+  SHA256 `62af6090136b193794d005157a40816479cebbaf3d19849499394084a102432b`.
+- Build: 10,787 jobs; umbrella: 2,131 modules; trust audit: 2,132 Lean
+  files; import DAG: 4,427 edges; axiom audit: 14,455 declarations,
+  only Classical.choice, Quot.sound and propext; blueprint: 16,608
+  declarations; English: 19 files; links: 381 files / 11 local links.
+  The explicit examples target remains absent and skipped.
+- Independent immutable FULL initial QA passed: all source bodies and
+  exact imports-only promotions, 11 public names once in both registries,
+  generated imports, four identical complete 137-line / 8,990-byte sections
+  (SHA256 `4d820670a68afbb26bd79ece8793de1eeaad814d6f65e4663134904b23aab7cd`)
+  and the full headed CC frontier. The review retained all initial/output
+  AE quantifier, extension/raw-map, null-image/QMP and summability boundaries.
+- The sole unstaged protected +41 work-split edit is unchanged, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  All three external worker HEAD/branch/status guards match baseline.
+- This is preflight evidence only. Before commit, rerun all gates on the
+  final staged tree, ROOT REAP its actual exit, obtain fresh independent
+  acknowledgment and recheck all commit guards. No external push.
+
 ## CYCLE 452: a proved total-realization obstruction and the AE replacement route (2026-09-16)
 
 Based on verified C451 `e1feb9dfd8805877b2ea0d2519a944c27630c241`.
