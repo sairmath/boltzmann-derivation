@@ -7,40 +7,35 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
-C448, based on verified C447 `0fb99e5`, excludes strict incoming radius
-contact at EVERY actual successor's own lower event clock, on ANY
-distinct original pair, on ONE physical initial AE set chosen before all
-actual reductions and event choices. The physical third-contact premise
-is discharged by C447. Active pairs use genuine outgoing sign; shared
-pairs use unchanged physical positions; disjoint pairs use unchanged
-whole phases and actual E pair rigidity.
+C449, based on verified C448 `1e9efff`, completes finite whole-word
+rigidity for EVERY supplied actual E-reduction. On ONE ordinary physical
+initial AE set, every admitted word has the exact strict-past event count
+and the SAME actual physical query output. All certificates, reductions,
+queries, schedules and words follow the AE quantifier. Initial and
+successor boundary exclusions are derived, not new hypotheses.
 
-Initial contact-boundary nullity separately excludes collisions at zero
-for ALL raw trajectories starting at the same generic initial state.
-Thus first-event matching no longer carries an added noCollision0
-hypothesis: it holds on one actual initial AE set. No strengthened
-Alexander premise, trajectory selection or history independence is used.
+The physical branch corollary starts from its literal source membership,
+constructs chronology and cutoff from the actual reduction, and bounds
+word length by the ORIGINAL atom count. Incoming event-time queries and
+zero/empty-prefix cases remain. Ordered-pair codes are not unique.
 
-Next use the generic exact head-time lemma, the proved successor boundary
-exclusion and actual gaps to match successive events. Prove the terminal
-empty-word case and assemble recursive finite-word output rigidity.
-No disjointness of ordered codes or whole-history theorem is claimed yet.
+Next prove the explicit all-line relabeling bridge, and use finite actual
+branches to construct a measurable extension on actual reduction support.
+Do not assert original-word disjointness or make support measurability
+follow from a measurable over-cover. Arbitrary selected-history reduction
+existence, converse E-realization, grazing, exact support measurability,
+global selected-flow coverage/integral law and L1 remain open.
 
-All statements concern EXISTING actual finite reductions of fixed original
-data and width. Arbitrary selected-history reduction existence, converse
-realization, grazing, support measurability, global selected-flow coverage/
-disjointness and L1 remain open. No numbered main result is closed.
-Legacy RAW summability and the distinct PAPER multiplier are unchanged.
-
-Protect all external worker worktrees and the unrelated work-split edit.
-The external finite-count-only separation counterexample has not been
-independently recompiled or merged. BFK/Alexander stay explicit and
-source-exact, never project axioms. Physical (5.14)/(5.59), truncation
+No numbered main result is closed. Legacy RAW summability and the distinct
+PAPER multiplier remain unfilled. Physical (5.14)/(5.59), truncation
 isolation, prefix-rule restriction, selected uniqueness, Footnote-6 history,
 every-permutation compatibility, single-root covariance, full (5.61),
-quantitative (5.46), operator/L1 and Proposition 5.16 remain open.
-Preserve first-layer, C-only/new-boundary, fixed-end/sign and original
-Bol-seminorm/Step-3 d <= 4 distinctions. No push.
+quantitative (5.46), operator/L1 and Proposition 5.16 remain open. Preserve
+first-layer, C-only/new-boundary, fixed-end/sign and original
+Bol-seminorm/Step-3 d <= 4 distinctions. BFK/Alexander remain explicit
+source-exact inputs, never axioms. Protect all external worker worktrees
+and the unrelated work-split edit; the external separation counterexample
+has not been independently recompiled or merged. No push.
 ## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
@@ -14673,6 +14668,136 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 449: almost-everywhere whole-word length and physical-output rigidity (2026-09-16)
+
+Based on verified C448 `1e9efffc5b86302e25f1537e9271ea468b2a3636`.
+For EVERY supplied actual finite E-reduction, ONE physical initial
+full-volume set now makes EVERY gate-admitted collision word have exactly
+the strict-past event count and the actual complete physical query output.
+The AE quantifier precedes all certificates, reductions, schedules, real
+queries, cuts and words. All three boundary exclusions are derived.
+This is finite actual-reduction rigidity, not arbitrary-history existence.
+
+Production source map and scope:
+
+- C1253, `Boltzmann/HardSphere/ExtendedReductionNextEventMatching.lean`:
+  actual adjacent-event gaps and genuine incoming contact force the next
+  head time. Actual E pair rigidity gives the full original successor
+  update, retaining all complementary lines. The current successor's
+  lower-clock strict-contact exclusion is still an explicit premise here.
+- C1254, `Boltzmann/Molecule/ExtendedReductionNextEventMatchingAE.lean`:
+  C448 supplies that exclusion on ONE initial AE set before every actual
+  certificate/reduction/event/query/word. No genericity premise remains.
+- C1255, `Boltzmann/Molecule/ActualOpenGapTerminalWord.lean`:
+  a whole open gap plus explicit lower-clock exclusion forces an admitted
+  word to be empty. A putative head is strictly above the lower endpoint
+  and strictly below the upper endpoint, contradicting that SAME gap.
+- C1256, `Boltzmann/Molecule/PhysicalInitialClockContactExclusion.lean`:
+  evaluating the OWN inverse-clock chart at that clock gives the literal
+  physical initial pair distance. Existing physical contact nullity then
+  excludes radius contact for all original labels and ALL real clocks
+  after one AE quantifier. There is no uncountable time-indexed null union.
+- C1257, `Boltzmann/HardSphere/ExtendedReductionWholeWordRigidity.lean`:
+  a private induction on remaining events matches each actual successor,
+  preserves its exact full state, and terminates with C1255. Initial
+  matching starts the induction; zero-count/empty-carrier cases use the
+  original bottom reader. It proves word.length = strict-past count and
+  full word output = original scheduled frontier, with the three stated
+  pointwise boundary exclusions explicit. A query equal to the next event
+  excludes that event and retains the incoming convention.
+- C1258, `Boltzmann/Molecule/ExtendedReductionWholeWordRigidityAE.lean`:
+  intersect C1249, C1250 and C1256 initial AE properties ONCE. They discharge
+  no collision at zero, initial lower contact and every successor lower
+  contact. The actual query reader converts the exact frontier to the OWN
+  physical query chart. The physical gated-branch corollary constructs
+  chronology, presentations and cutoff from the SAME reduction, derives
+  word.length <= ORIGINAL atomCount, and cancels the genuine query chart.
+  Its premise is precisely membership in the existing branch source.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.7--3.8, 4.1 and 7.3,
+Remarks 4.2 and 7.4, and complete Appendix A, printed pages 27--28, 35,
+64--65 and 186--188. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Six production modules: 851 lines / 45,641 bytes, eight public theorems,
+one private induction theorem (C1257), no definitions or project axioms.
+All scratch files passed default-resource strict trust-zero/
+warnings-as-errors/autoImplicit-false compilation, root-reaped sessions
+22451 (successful C1253--C1255 children), 57381 (repaired C1256),
+75907 (successful repaired C1257 child) and 74992 (repaired C1258).
+Initial failed sessions and children are NOT counted as whole-batch PASS.
+C1256 only needed a let-goal reduction. C1257 needed two let introductions
+and simpa-to-simp linter cleanup. C1258 needed an underscore on a retained
+universally quantified unused binder. No mathematical statement was
+weakened. Independent FULL semantic/API QA passed. Promotion changes only
+imports and removes one trailing blank line from C1254 and C1255.
+
+Production freeze hashes (SHA256):
+
+- C1253: `a0592fc533461ffe2803fba6b365e710a93c07817273ae11272c70bac2fa3037`.
+- C1254: `00e42c8450f78425866ecbc8edb8c44129c2e4a3a2590bddbca6456d2f3d1600`.
+- C1255: `d779b02cefe07a5f5b5dae8c056d199fca3371d74c83fc4a9ea3759a602b60cf`.
+- C1256: `035d0d4427b739dadf75fe3c10b81b5d7f798dd1fdfd388755452ba21740304f`.
+- C1257: `90da97c131450aed00a055372e1f7eb981bcd8ad1383063bdd2c9cad13f5c149`.
+- C1258: `4a0ccbc29de6ecb6e07249e2dc24baf1684463d4350fa48b80412cf3881338b9`.
+
+Next derive an explicit all-line relabeling equivalence for actual words
+and gates, then construct a measurable finite-branch extension on actual
+reduction support. Distinct ordered codes still overlap, including
+opposite pair orientations; no disjoint original-word partition follows.
+The results do not construct reductions for arbitrary selected histories,
+prove the converse gate-to-realization, make actual support measurable,
+or prove a global selected-flow integral law. No numbered main result is
+closed. Legacy RAW summability and the distinct PAPER multiplier remain
+open, as do physical (5.14)/(5.59), truncation isolation, prefix-rule
+restriction, selected uniqueness, Footnote-6 history, every-permutation
+compatibility, single-root covariance, full (5.61), quantitative (5.46),
+operator/L1 and Proposition 5.16. Preserve all first-layer, C-only/
+new-boundary, fixed-end/sign and original Bol-seminorm/Step-3 d <= 4
+distinctions. BFK/Alexander remain source-exact explicit parameters.
+External worktrees and the unrelated +41 work-split edit are untouched.
+No external worker merge, new heartbeat or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.associatedReduction_openGapWord_next_event_of_noLowerContact`
+- `Boltzmann.Molecule.ae_extendedReduction_openGapWord_next_event`
+- `Boltzmann.Molecule.definition73ActualCollisionWordOpenGapGate_eq_nil_of_no_contact`
+- `Boltzmann.Molecule.definition73PhysicalLineClock_contactRadius_eq_physicalDistance`
+- `Boltzmann.Molecule.ae_definition73PhysicalLineClock_allLabels_allClocks_noContact`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.associatedReduction_openGapWord_length_and_output_of_boundaryExclusion`
+- `Boltzmann.Molecule.ae_extendedReduction_openGapWord_length_and_physicalQuery`
+- `Boltzmann.Molecule.ae_extendedReduction_physicalOpenGapBranch_eq_query_and_length_le`
+
+C449 preflight verification receipt (before final staged rerun):
+
+- Base HEAD: `1e9efffc5b86302e25f1537e9271ea468b2a3636`.
+- Initial staged tree: `b443def811139986796679de0be6c2128b0da8ca`;
+  exactly thirteen staged paths, with all six production freeze hashes above.
+- ROOT REAP 58680 returned exit 0: all six production strict logs and the
+  umbrella strict log are empty under trust zero, warnings as errors and
+  autoImplicit false, with default resource settings.
+- ROOT REAP 38797 returned exit 0: all ten project gates passed, ending
+  `All local verification checks passed.` Preflight log:
+  `/tmp/boltzmann-c449.RJ5FOr/preflight.log`, 652 lines / 57,832 bytes,
+  SHA256 `c6a665e70b36f35b125c4e3ba0a3dd77362b164e7858baa331cde8a426132da9`.
+- Build: 10,764 jobs; generated umbrella: 2,108 modules; trust audit:
+  2,109 Lean files; import DAG: 4,375 internal edges; axiom audit:
+  14,376 declarations, only Classical.choice, Quot.sound and propext;
+  blueprint: 16,529 declarations; English: 19 files; links: 381 files /
+  11 local links. The explicit examples target remains absent and skipped.
+- Independent immutable initial QA passed: exact promotions, eight
+  declaration names registered once in both registries, generated imports,
+  all four identical 101-line / 6,511-byte sections (SHA256
+  `a469f7069025df2c7e8773c17e6aabe7d21a316c2beb47e7b46918bbd759e64d`),
+  the complete CC frontier, quantified actual-reduction scope and nonclaims.
+- The protected sole unstaged +41-line work-split edit remains unstaged,
+  SHA256 `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  External worker HEAD/status guards are unchanged.
+- This receipt records preflight, not the later final rerun. Before commit,
+  rerun every gate on the final staged tree, ROOT REAP its actual exit,
+  obtain a fresh independent acknowledgment, and recheck all commit guards.
 
 ## CYCLE 448: uniform successor-endpoint exclusion and first-event matching (2026-09-16)
 
