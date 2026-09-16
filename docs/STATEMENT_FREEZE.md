@@ -10,6 +10,35 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The source-rank continuation after `e4c77ed` proves component and fiber
+equivalences before taking any counts. The raw bond/line graph identity
+allows O-atoms and explicitly retains isolated atomless lines. The complete
+component and Definition 5.7 recollision-excess identities require actual
+`IsCMolecule` and the existing molecule well-formedness certificate; they
+are not silently extended to general O-deleted skeleton ranks. Canonical
+singleton restriction is constructed by existing theorems, not supplied as
+a new premise. Bond endpoints preserve their two temporal sides and all
+recollision subtraction is integral. The prescribed collision-count lemma
+requires a genuine prescribed reduction and literal atom-submolecule
+realization; neither is asserted to exist for arbitrary selected histories.
+Closed and strict collision carriers are distinguished, and the strict
+count bound does not require a collision-free terminal time.
+The separate exact-cluster/physical incoming graph bridge DOES retain
+global physical admissibility and terminal collision freedom; its source
+bond-rank equality is C-only. Neither source gate equality nor history
+certificate existence follows merely from this exact carrier bridge.
+The numerical truncation capstone uses the existing concrete physical rule,
+`1 <= Lambda`, and the same genuine C-reduction/terminal assumptions; its
+two finite time enumerations are of one literal carrier. The source bounds
+are conclusions, never replacement premises.
+The final closed-horizon capstone supersedes the terminal restriction:
+proved global collision finiteness constructs `S > H` with closed events
+at `H` exactly strict incoming events at `S`. Its time-identity event map
+retains collisions at `H`, excludes a possible next collision at `S`, and
+uses the SAME trajectory. No molecular reduction extension to `S` is
+asserted. The final bound has neither terminal freedom nor an assumed gap
+law; genuine C-reduction existence and source gate identity remain separate.
+
 The physical-line continuation after `33ac16b` retains the genuine global
 `AdmissibleTrajectory` from actual physical certificates. This is stronger
 than the reduction's local closed-window regularity and is necessary to
