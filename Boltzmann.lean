@@ -349,6 +349,8 @@ import Boltzmann.HardSphere.BareExtendedFiniteHistoryWordRigidity
 import Boltzmann.HardSphere.BareExtendedOutgoingPrecollisionExclusion
 import Boltzmann.HardSphere.BareModifiedFiniteHistoryCollisionWord
 import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
+import Boltzmann.HardSphere.CanonicalCollisionEventPhaseTransitions
+import Boltzmann.HardSphere.CanonicalCollisionLinePhasePersistence
 import Boltzmann.HardSphere.CanonicalModifiedCollisionWord
 import Boltzmann.HardSphere.CanonicalPhysicalCollisionWord
 import Boltzmann.HardSphere.CanonicalStrictCollisionLinePair
@@ -1081,6 +1083,8 @@ import Boltzmann.HardSphere.PenroseClasses
 import Boltzmann.HardSphere.PenroseMolecules
 import Boltzmann.HardSphere.PenroseOperatorBridge
 import Boltzmann.HardSphere.PenroseOperatorRegrouping
+import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
+import Boltzmann.HardSphere.PhysicalCollisionWordActualStructure
 import Boltzmann.HardSphere.PositivePrefixCollisionGraphHistoryInvariant
 import Boltzmann.HardSphere.PrescribedCollisionEventGraph
 import Boltzmann.HardSphere.Proposition45
@@ -2029,6 +2033,7 @@ import Boltzmann.Molecule.ExtendedReductionUniformSuccessorContactExclusion
 import Boltzmann.Molecule.ExtendedReductionWholeWordRigidityAE
 import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
 import Boltzmann.Molecule.FiniteEnumerationOfFinite
+import Boltzmann.Molecule.FiniteTouchRank
 import Boltzmann.Molecule.FixedEndMarkEndpoints
 import Boltzmann.Molecule.GoodDomainBranchFiberEquivalence
 import Boltzmann.Molecule.Governing
@@ -2170,9 +2175,15 @@ import Boltzmann.Molecule.Parent
 import Boltzmann.Molecule.PartialEquivSourceFiberTransfer
 import Boltzmann.Molecule.ParticleLine
 import Boltzmann.Molecule.PhysicalChronologicalCollisionWordBranch
+import Boltzmann.Molecule.PhysicalCollisionWordAtomPresentation
 import Boltzmann.Molecule.PhysicalCollisionWordBranch
+import Boltzmann.Molecule.PhysicalCollisionWordEdgePorts
+import Boltzmann.Molecule.PhysicalCollisionWordGraph
+import Boltzmann.Molecule.PhysicalCollisionWordIncidence
 import Boltzmann.Molecule.PhysicalCollisionWordInverseIntegral
+import Boltzmann.Molecule.PhysicalCollisionWordLinePath
 import Boltzmann.Molecule.PhysicalCollisionWordNullImage
+import Boltzmann.Molecule.PhysicalCollisionWordParentOrder
 import Boltzmann.Molecule.PhysicalInitialClockContactExclusion
 import Boltzmann.Molecule.PhysicalLabelIsomorphism
 import Boltzmann.Molecule.PhysicalOpenGapCollisionWordBranch
