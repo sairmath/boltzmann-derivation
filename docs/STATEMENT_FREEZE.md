@@ -23386,6 +23386,261 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 472: genuine physical L1 continuity, local mass and actual source O-event rejection (2026-09-16)
+
+Based on verified C471 `727490de37f8b970b7d3a39bfb9d0c4c6848872e`.
+The literal characteristic trace is Lipschitz in the actual L1
+space, and the literal PHYSICAL density is strongly L1-continuous
+on its closed solution-time interval. Exact lower/ordinary integral
+limits and local mass continuity follow. Actual bounded-test
+Duhamel is integrated with mixed integrability DERIVED, not added.
+Independently, genuine source overlaps force the original Pro=false,
+and the full governing-catalogue test transports original strict
+O-events into actual source overlaps with this rejection.
+
+Source map and exact implementation bridges:
+
+- C1392, `Boltzmann/Estimates/ActualCharacteristicL1Continuity.lean`:
+  derive integrability of the literal f(t,freeTransport(t,z)).
+  Pull C1390's actual two-time bound back by volume-preserving
+  free transport and handle both time orders, obtaining the
+  exact C*|t-s| bound. Construct its standard Integrable.toL1
+  class, prove the per-time AE reader, then use exact toL1
+  extended distance and finite C.toNNReal conversion to prove
+  LipschitzWith and Continuous on the CLOSED time subtype.
+- C1393, `Boltzmann/Molecule/Definition73AssembledSourceOverlapRejection.lean`:
+  an actual overlap in a supplied modified certificate implies
+  Pro=false on its SAME distinct pair; Pro=true would produce
+  a same-pair collision, contradicting velocity continuity.
+  Both ordered and specified unordered readers retain the
+  original non-strict precontact, including grazing. For the
+  complete regular C/O assembly, the EXACT C1372 all-contact
+  catalogue test derives the source prefix, then the existing
+  O-embedding and strict overlap locality yield an embedding of
+  original O-atoms in [0,query) into actual SOURCE overlaps.
+  Literal time, specified pair and original source-history
+  false gate are proved. No prefix alignment is supplied.
+- C1394, `Boltzmann/Estimates/ActualPhysicalL1Continuity.lean`:
+  construct the standard L1 class of the literal real f(t,z).
+  Its per-time AE reader and equality to the characteristic
+  class composed with the actual inverse free-transport shear
+  are proved. Joint continuity of finite-Lp composition with
+  continuous measure-preserving maps yields physical L1
+  continuity. Actual Euclidean phase volume satisfies the
+  required Borel/regularity/local-finiteness hypotheses; the
+  time-dependent inverse shear is jointly continuous.
+  Physical Lipschitzness is NOT inferred from trace Lipschitzness.
+- C1395, `Boltzmann/Estimates/ActualPhysicalL1Limits.lean`:
+  physical L1 continuity and the exact toL1 distance reader
+  give the literal lower integral of |f(t)-f(s)| tending to zero.
+  Genuine integrability of every absolute difference is first
+  derived from both actual slices; the exact ordinary integral
+  equals the lower integral's toReal. Continuity of toReal at
+  finite zero yields the actual real absolute-integral limit.
+- C1396, `Boltzmann/Estimates/ActualLocalMassContinuity.lean`:
+  the actual restricted mass is <= derived total mass = 1.
+  Genuine restricted integrability, literal nonnegativity and
+  pointwise finiteness prove ofReal(real set integral) equals
+  the ORIGINAL ENNReal local mass. The continuous set-integral
+  functional on L1 gives real local-mass continuity; the proved
+  exact bridge and continuous ofReal give ENNReal continuity.
+  These APIs use literal volume.restrict B for ANY fixed set B,
+  hence every measurable set, without a finite-volume premise.
+- C1397, `Boltzmann/Estimates/ActualBoundedTestDuhamel.lean`:
+  derive the original mixed Duhamel integrability by discharging
+  scalar time-mass finiteness from the proved unit-mass route.
+  A bounded measurable real test multiplies it on the ORIGINAL
+  terminal phase coordinate. The tested actual f(t)-f0(-t)
+  difference is genuinely integrable. The actual AE formula
+  plus justified Fubini gives its ordinary phase integral =
+  the time integral of the tested actual collision term along
+  the SAME backward characteristics. No weak-equation, restart
+  or extra mixed-integrability premise is introduced.
+
+Locked source: arXiv:2408.07818v3, Definition 1.4 and Theorem 1,
+Definitions 3.7--3.9 and 3.15--3.17, Remark 3.16 and Footnote 6,
+Definition 7.3 and Remark 7.4(1), Proposition A.1 with its complete
+proof, especially (A.6); printed pages 6--7, 27--30, 64--67 and
+188--189. The original collision coefficient, positive-part kernel,
+full-sphere normalization, phase volume, finite real representative
+and literal b=2*beta specialization are unchanged.
+
+All analytic conclusions retain the existing finite interval-
+classical solution, positive b, its actual interval essential
+Maxwellian bound and initial unit mass. Evolved mass, slice and
+mixed integrability are derived. No lattice-cover, dimension,
+spatial-gradient or restart premise is used. Fixed-time AE
+readers are NOT one common null set over uncountably many times.
+Closed endpoints use the original time-subtype topology.
+
+The O-event theorem retains sourceRegular, actual initial equality
+and the FULL original catalogue test at ALL strict-past times and
+pairs, with Pro on the actual admissible candidate history. That
+test is not proved globally, measurable or oracle-compatible.
+There is no converse from false gate plus precontact to overlap:
+an unrelated collision can make a shared particle discontinuous.
+Original negative times are filtered, zero is retained when query
+is positive, and terminal events are not transported.
+
+Exact inventory: **22 public = 2 DEF + 20 THM**, no private
+declarations; each name occurs exactly once in both registries.
+Production freeze: **838 lines / 41,471 bytes**, six modules.
+C1394, C1395 and C1396 change ONLY imports on promotion
+(+8 bytes each); the other three final scratch files are unchanged.
+
+| Module | Lines | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| C1392 ActualCharacteristicL1Continuity | 181 | 9163 | `9fa8e0887ab3fe4dac60c67fafb64f7aaca8ce47fcbe0dcf205aa3a4f077c56b` |
+| C1393 Definition73AssembledSourceOverlapRejection | 175 | 8839 | `b698f094b6847ed608e1cd7cd6a077f7f4c37b26b040f64f6e64ced727e0062a` |
+| C1394 ActualPhysicalL1Continuity | 127 | 5982 | `415b87e002e14b3fd1dd73137419910818f844de5ee6fa6d2d4bc07024a80093` |
+| C1395 ActualPhysicalL1Limits | 108 | 5267 | `d6c9bf8acb6d6003a4fd0ebbc77493ba6fb242630a5e4db242b82dc5491f42be` |
+| C1396 ActualLocalMassContinuity | 130 | 6199 | `29a1fc15eb92f240bee4585b58b52222e0619650b92a792d6127db8226538ca2` |
+| C1397 ActualBoundedTestDuhamel | 117 | 6021 | `91b5f8f6a0923067b15974880338a0e8190a52282558384902f876eaae09e15a` |
+
+Public declarations, in registry order:
+
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.integrable_characteristic_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.lintegral_abs_characteristic_sub_le_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.characteristicL1`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.characteristicL1_ae_eq`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.lipschitzWith_characteristicL1`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.continuous_characteristicL1`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.governingProperty_eq_false_of_overlapAtPair`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.governingProperty_eq_false_of_overlapAtUnorderedPair`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73SourceStrictOverlapEmbedding_and_rejection_of_governingCollisionCatalogue`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.densityL1`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.densityL1_ae_eq`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.densityL1_eq_comp_characteristicL1`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.continuous_densityL1`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.tendsto_lintegral_abs_sub_density_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.tendsto_integral_abs_sub_density_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.setLIntegral_le_one_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.ofReal_setIntegral_toReal_eq_setLIntegral_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.continuous_setIntegral_toReal_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.continuous_setLIntegral_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.integrable_testedDuhamel_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.integrable_tested_sub_freeTransport_of_essSup_of_unitMass`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.integral_testedDuhamel_of_essSup_of_unitMass`
+
+Verification and exact repair provenance:
+
+- Before compilation, C1392's ONLY first import was retargeted
+  from scratch C1390 to its verified production module, avoiding
+  duplicate declarations with the full C471 umbrella. Original
+  181/9108 SHA
+  `a21c1d00c34fc60292edc1f2c22dbabd431b7de7893ce226c16757c36df287a9`
+  becomes 181/9116 SHA
+  `fb7a9c1b1abb226d20d784254f809891b224dd65d634a2bbe9ca7f47102b4944`.
+- ROOT 46024 was ACTUALLY REAPED with exit 1: C1392 failed
+  function-subtraction normalization and greedy generic edist
+  simplification. C1393/C1394 were NOT RUN. Only Pi.sub_apply
+  and Function.comp_apply were added to the norm simplification,
+  and the SAME exact toL1 distance/finite coefficient readers
+  are now rewritten BEFORE generic edist simplification.
+  Reversing these proof changes recovers the 181/9116 hash above.
+- ROOT 67931 was ACTUALLY REAPED with exit 1: repaired C1392
+  PASSED with EMPTY log, then C1393 failed its final dependent
+  Pro/history time simplification. C1394 was NOT RUN.
+  Only that final proof became congrArg on the WHOLE function
+  time -> Pro time (source.history time) pair, followed by the
+  correctly directed equality composition. Reversal recovers
+  original174/8741 SHA
+  `400683c98b316c0917dc24941a4db9587ee9835c0b389202f3b2c3be53663c44`.
+- ROOT 79165 was ACTUALLY REAPED with exit 0: repaired C1393
+  and unchanged C1394 strictly compiled, both logs EMPTY.
+- ROOT 16920 was ACTUALLY REAPED with exit 1: C1395 failed
+  analogous generic-edist and pointwise norm-sub simplifications.
+  Only the density/actual-distance expansion was separated from
+  generic edist simplification and Pi.sub_apply was added.
+  Reversal recovers original107/5188 SHA
+  `2deca85355283ec7909ecd86f589e9fd06ab9e23a6a920a5d9e8db23dac414c5`.
+- ROOT 98277 was ACTUALLY REAPED with exit 0: repaired C1395,
+  unchanged C1396 and C1397 strictly compiled, three EMPTY logs.
+- ROOT 24689 was ACTUALLY REAPED with exit 0: ENTIRE C471
+  umbrella plus ALL SIX final scratch files compiled, EMPTY log.
+- ROOT 77870 was ACTUALLY REAPED with exit 0: all six production
+  modules plus generated umbrella strictly compiled, seven
+  EMPTY logs. Strict calls use trust zero, warnings as errors
+  and autoImplicit false.
+- FULL independent source/API and exact reverse-hash repair
+  reviews passed. Statements, definitions and parameter scopes
+  were not changed by these elaboration repairs. Staged gates
+  and immutable QA follow; no later outcome is preclaimed.
+
+Frontier and nonclaims:
+
+These results supply actual strong L1, local-mass and bounded-test
+consequences of the current finite-classical solution interface.
+They do not replace pointwise spatial continuity/differentiability
+needed by restart arguments, prove a broader source solution-class
+equivalence, or yield epsilon-small molecule-remainder estimates.
+No existing physical L1-continuity premise was found to discharge;
+this is new proved analytic structure, not a claimed closure of
+an unrelated assumed interface.
+
+C469's CURRENT first-band semantic-interface and terminal-germ
+obstructions remain unrepaired. C470's original Bol positive-mass
+blind spot remains; no generic bound discards uncovered mass.
+Original Step 3 beyond dimensions 2,3,4 remains open. No source
+norm is changed or auxiliary norm silently treated as equivalent.
+
+Source-molecule construction/identification, full prescribed
+indicators, finite-word source partition, measurable event-code
+and raw T-map measurability remain open. C1393 does not close
+the ALL-contact catalogue tests or their measurability. No
+overlap-surjectivity/finiteness or false-gate converse is claimed.
+
+No numbered main result is newly closed. C466 retains actual
+one-event premises; C457 retains actual AE-measurability. Finite
+uniqueness is not existence/infinite-history uniqueness; fixed-
+query AE is not event-time AE; countability is not summability.
+Guarded E, legacy RAW/operator migration, distinct PAPER
+multiplier, physical (5.14)/(5.59), truncation isolation, prefix-
+rule restriction, every-permutation compatibility, single-root
+covariance, full (5.61), quantitative (5.46), Proposition 5.16,
+first-layer, C-only/new-boundary and fixed-end/sign remain.
+Alexander/BFK remain explicit inputs, never axioms; ordinary BFK
+is not a modified subcollection bound. Protected external work
+and the unrelated work-split edit remain untouched. No merge/push.
+
+### C472 staged verification receipt
+
+Initial immutable tree:
+`3f71d77a2605081b202f2cfec3f3b46970f75932`.
+ROOT 86909 was ACTUALLY REAPED with exit 0: ALL TEN staged
+preflight gates passed. Log: 652 lines / 57,804 bytes, SHA-256
+`690726187b1015600b2d1e4df9e928486901d1ec54cba1c786cfdf362f6f7663`,
+ending exactly `All local verification checks passed.`
+
+Evidence: 10,902 build jobs; 2,246 umbrella/import modules;
+2,247 Lean files; 4,667 internal import edges; 14,993 audited
+public declarations using only Classical.choice, Quot.sound and
+propext; 17,146 blueprint names; 19 English-documentation files;
+381 documentation files and 11 local links. Optional Examples
+was explicitly SKIPPED because absent, not compiled.
+Generated/dependency cleanliness passed.
+
+Independent initial immutable QA ACK checked all THIRTEEN saved
+blobs, six source freezes, all 22 public names exactly once
+in both registries, all six imports and import-only promotion.
+All prior document history is recovered byte-for-byte after
+removing the new sections and restoring ONLY the authorized CC
+current frontier. The four initial sections are identical:
+218 lines / 13,438 bytes, SHA-256
+`b274f1a67ad672b38a63636fd7a3d5d5bdd33203e17a7bf2257bff2b01c45ba0`.
+
+The sole unrelated work-split edit remains protected and unstaged.
+Claude's snapshot is unchanged. The Section-11 worker independently
+advanced to CLEAN `c1d993f4c16d5d842a9ad8761d9c471565c0cb9a`;
+the external E/O worker remains CLEAN at
+`18a7f5a8fb1acb6fc35e688c6315590aaadc4f22`.
+No external work was edited, merged or pushed.
+
+Only this receipt is appended to the four sections before
+restaging and a second full verification. No final-run outcome
+or post-reap immutable guard is preclaimed here.
+
+
 ## CYCLE 471: actual closed C/O event bridges and all-dimensional characteristic L1 control (2026-09-16)
 
 Based on verified C470 `eb5a7173bc981aaa04682de2eb79b7f23f648206`.
