@@ -1,154 +1,131 @@
-# Remark 4.2 source and representation audit
+# Remark 4.2: positive proof source and regularity audit
 
-This audit concerns the locked source and the existing certificate interfaces.
-It does not supply an additional dynamics assumption or change a core definition.
+## Locked source
 
-## Source freeze and complete context read
+The paper is arXiv:2408.07818v3, read from
+`/Users/alan/Documents/lean/Boltzmann/paper/2408.07818v3.pdf`.
+Its SHA256 is
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+All paper page references below are printed page numbers.
 
-- Source: `/Users/alan/Documents/lean/Boltzmann/paper/2408.07818v3.pdf`.
-- SHA256: `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
-- The audit read Definition 1.1, Definition 3.7, Definition 3.15 and Remark 3.16,
-  Definition 4.1, Remark 4.2, Proposition 4.5, and the complete Appendix A proof
-  of Proposition 4.5. Page references below are the printed page numbers.
-- Definition 1.1, pp. 3–4: `D_N` uses `|x_i-x_j| >= epsilon`; positions are
-  continuous; the velocity at a collision is the incoming, left-continuous
-  value; equation (1.2) specifies the outgoing right limit. The printed original
-  contact trigger does not include an incoming radial-sign test.
-- Proposition 1.2, p. 4, and the convention on p. 5: exceptional configurations
-  are discarded. The paper subsequently suppresses exceptional-set distinctions
-  for original and modified dynamics. This convention is not an everywhere
-  existence theorem for the literal Lean certificate.
-- Definition 3.7, p. 27: collisions have exactly two velocity discontinuities;
-  the pre-collisional contact condition uses radial coefficient `<= 0`.
-  Overlapping configurations are allowed. A pair reaching contact from inside
-  with strictly positive incoming radial coefficient does not collide.
-- Definition 3.15, pp. 29–30: the gate uses the incoming trajectory on the
-  closed prefix `[0,t]`; enabled pairs collide by equation (1.2). Particles with
-  no enabled partner satisfy equation (1.3). The event convention is inherited
-  from Definition 3.7.
-- Definition 4.1 and Remark 4.2, p. 35: the E-gate is constantly true. The
-  asserted persistence is literally non-strict `>= epsilon`, including equality
-  at the starting time. The remark also asserts preservation of `D_N` and E/O
-  agreement.
-- Proposition 4.5, p. 35: well-definedness is explicitly up to a null set.
-  Its other conclusions include E/O agreement, transport statements, and a
-  global collision bound; none of those conclusions may be assumed to prove
-  Remark 4.2.
-- Appendix A, pp. 186–188: the proof begins on p. 186. On p. 187, item (1)
-  lists simultaneous collisions, finite-time collision accumulation, and
-  collisions at each fixed time as null phenomena. It attributes this to the
-  same proof as Alexander [1]. The proof of items (2)–(3) repeats separation
-  persistence without a further argument, then uses *strictly* separated
-  initial data to infer E/O agreement. This does not provide an independent
-  bridge for every boundary point of the non-strict `D_N`.
-- The collision-count argument on pp. 187–188 already uses separation
-  persistence to divide the trajectory into intervals with a fixed set of
-  overlapping pairs. Using that E-bound to prove persistence would therefore
-  be circular unless an independent theorem supplied the E-bound. The argument
-  also invokes the extension of BFK to subcollections of contact constraints;
-  ordinary hard-ball BFK alone is not that extension.
+The complete relevant context was read: Definitions 1.1, 3.7, 3.15 and
+Remark 3.16; Definition 4.1, Remark 4.2 and Proposition 4.5; and the complete
+Proposition 4.5 proof in Appendix A, pp. 186–188.
 
-The references identify Alexander [1] as *The infinite hard sphere system*,
-Berkeley Ph.D. thesis (1975), and BFK [15] as *Uniform Estimates on the Number
-of Collisions in Semi-Dispersing Billiards*, Annals of Mathematics 147 (1998),
-695–708. This audit did not inspect those two independent works, so it does not
-attribute any additional exceptional-set theorem to them.
+## Exact paper map
 
-## Exact collision/contact obstruction
+| Source | Content retained by the positive proof |
+| --- | --- |
+| Definition 1.1, pp. 3–4, equations (1.1)–(1.3) | Dimension `d >= 2`, positive diameter, the original Euclidean distance, and the closed domain `D_N` defined by all distinct-pair distances being at least the diameter. Positions are continuous. Collision-time velocities are incoming and left continuous; the elastic update specifies the outgoing right limit. |
+| Proposition 1.2, p. 4, and the convention on p. 5 | Regular dynamics are considered outside exceptional null sets. The paper subsequently suppresses these distinctions for modified dynamics too. The Lean statements must retain the exceptional-set quantifiers. |
+| Definition 3.7, p. 27 | Admissible trajectories may have overlapping pairs. The pre-collisional sign is non-strict. An actual collision has exactly two discontinuous velocities and satisfies the elastic law. |
+| Definition 3.15, pp. 29–30, and Remark 3.16, p. 30 | The rule sees the closed incoming history `[0,t]`. Enabled pairs collide; a particle without an enabled partner satisfies the actual free-flight differential equation. Modified dynamics are declared well-defined up to null sets. |
+| Definition 4.1 and Remark 4.2, p. 35 | The E-governing property is constantly true. The desired conclusion is the non-strict assertion: after a pair attains distance at least the diameter, its distance remains at least the diameter. This implies preservation of the original `D_N`. |
+| Proposition 4.5(1), p. 35; Appendix A, p. 187, item (1) and its proof | E/T regularity excludes simultaneous collisions and finite-time collision accumulation almost everywhere. Collision-at-a-fixed-time nullity has a separate fixed-time quantifier. The proof invokes the same proof as Alexander [1]. |
+| Appendix A, p. 187, proof of items (2)–(3) | The separation assertion is used to derive domain preservation and E/O agreement. Its proof must come from the actual E equations and regularity; it is not an external input. |
+| Appendix A, pp. 187–188, proof of item (6) | The E global collision-bound argument already uses separation to partition the motion according to the overlapping pairs. That argument is not used as a premise of the local separation proof. BFK is unnecessary here. |
 
-Finitely many collision times do not exclude a collision coinciding with an
-outward contact of a different pair sharing a particle. Only the colliding
-pair receives the elastic radial-sign reversal. The other contacting pair
-can acquire an inward relative velocity immediately after that collision.
+The paper's later use of strictly separated initial data in the Appendix
+argument does not change the present target: the starting distance and the
+preserved domain use the original non-strict inequality throughout.
 
-For example, in a fixed unit direction in dimension two, take diameter one and
-three particles with positions `(0,1,2)` and incoming velocities `(1,0,1/2)`
-at time zero. Only pair `(0,1)` is pre-collisional. Its elastic update gives
-outgoing velocities `(0,1,1/2)`. For positive time use positions
-`(0,1+t,2+t/2)`. Pair `(1,2)` starts at distance one, but its distance is
-`1-t/2 < 1` for `0 < t < 2`. The only collision is at zero. At time four,
-pair `(1,2)` exits contact with positive radial coefficient, so it has no
-additional collision. Positions remain continuous; the collision-time
-velocity remains the incoming value; exactly particles zero and one have a
-velocity jump. In particular, the initial configuration belongs to the
-original non-strict `D_N`.
+## Alexander primary source and the contact geometry
 
-The phenomenon is not intrinsically a time-zero issue. Fix `0 < a < 2`.
-For `0 <= t <= a`, use positions `(t-a,1,2+(t-a)/2)` and incoming velocities
-`(1,0,1/2)`. For `t > a`, use positions `(0,1+(t-a),2+(t-a)/2)` and outgoing
-velocities `(0,1,1/2)`. The sole collision is at `a`. Pair `(1,2)` approaches
-contact from inside, attains distance one at `a`, then returns inside.
-This version violates the proposed all-starting-times non-strict persistence
-with a positive starting time. Its initial configuration is overlapping, as
-allowed for E-dynamics.
+Primary scan: [Roger Keith Alexander, *The Infinite Hard-Sphere System*,
+LBL-4801](https://escholarship.org/content/qt77b0c501/qt77b0c501.pdf),
+[UC/LBNL record](https://escholarship.org/uc/item/77b0c501).
+The scan was inspected through the web PDF tool. A direct local download
+returned an empty response; no local PDF SHA256 is claimed.
 
-These are two contacts at the event, but only one actual collision. Thus the
-source's exclusion of simultaneous **collisions** does not by itself exclude
-this configuration. The example concerns the universal direct certificate
-theorem. It does not refute an almost-everywhere theorem: these degenerate
-initial data may belong to a null exceptional set.
+The finite-system chapter treats a bounded three-dimensional region with
+reflecting walls (p. 13). Its bad set `D` includes shared-particle double
+contacts and grazing contacts, with additional wall strata (pp. 16–17).
+The triple-contact equations involve positions, without a radial-sign test.
+Theorem II.B.1(b), pp. 18–19, excludes `D` on each finite horizon;
+Theorem II.B.2, pp. 19–20, gives one full-measure all-time regular domain.
+Proposition II.B.2, pp. 27–28, treats initial states reaching `D`;
+Proposition II.B.3, pp. 28–29, treats global continuation and accumulation.
+Printed pp. 16, 19, 27, and 29 are PDF pages 23, 26, 34, and 36 respectively.
+These statements are not verbatim theorems for overlapping E-dynamics in
+arbitrary dimension.
 
-## Existing Alexander interface and the remaining AE obligation
+In the current repository, `CollisionQuotient.lean` formalizes the wall-free
+geometry by the following existing definitions:
 
-`Proposition45AlexanderRegularityInput` has one null set `exceptional` with:
+- `ActiveContact epsilon z i j` means distinct labels and distance exactly
+  `epsilon`.
+- `HasTripleContact epsilon z` means that one label has two distinct active
+  contact partners.
+- `ActiveContactsFormMatching epsilon z` means that every label has at most
+  one active contact partner; disjoint simultaneous contacts are allowed.
+- `activeContactsFormMatching_iff_not_hasTripleContact` proves the exact
+  equivalence between matching and absence of that triple-contact geometry.
 
-- E- and T-well-definedness off that set;
-- finite actual collision times on every closed bounded horizon for the same
-  selected E- and T-certificates, off the same set;
-- separately, nullity of the collision-at-`t` initial set for each fixed `t`.
+This is a condition on the actual positions at one time. It assumes neither
+separation persistence nor the desired domain invariant. Its statement makes
+sense for overlapping initial configurations and does not replace them by
+points of `D_N`.
 
-It has no field excluding a collision coincident with an outward contact of a
-different pair, and no field excluding all multiple contacts. Uniqueness of a
-certificate is not such a geometric exclusion. The fixed-time nullity fields
-cannot be unioned over all real times. Their quantifier order is different
-from a single exceptional set controlling the entire trajectory.
+## Explicit external regularity boundary for E-dynamics
 
-A sufficient geometric condition for the usual finite-interval proof would
-be: whenever `(i,j)` collides, neither `i` nor `j` is at distance `epsilon`
-from any third particle at that time. This is a contact-degeneracy condition,
-not a separation or barrier hypothesis. It prevents a collision from changing
-the radial velocity of a different pair exactly at that pair's contact. It
-includes time zero and all later collision times. A still weaker condition
-could allow harmless simultaneous contacts, but proving its sufficiency
-would need a separate argument.
+The positive finite-horizon proof uses two independent regularity facts:
 
-To use this route for the requested AE conclusion, a source-justified theorem
-must establish that the same selected trajectories satisfy that geometric
-condition outside one null set, uniformly in all times. The existing
-Alexander package does not state that theorem. A finite/countable union with
-its existing exceptional set would then give a common null set; claiming the
-condition off its particular unchanged `exceptional` set would require the
-corresponding inclusion as well. This audit does not insert either claim as
-an assumption disguised as a proved separation theorem.
+1. The actual collision-time set on the closed horizon is finite.
+2. The actual active contacts form a matching at the relevant times.
 
-## Grazing, realization, and optional E/O comparison
+The existing `Proposition45AlexanderRegularityInput` provides the first fact
+on every bounded horizon, off one common exceptional null set for its SAME
+selected E-realization. It also provides well-definedness and uniqueness.
+It does not contain the second fact, and finite collision counts do not
+imply the second fact.
 
-`ModifiedDynamicsCertificate.enabled_collisionCoefficient_lt_zero` already
-proves that enabled collisions of an actual certificate are strict, despite
-the correctly non-strict source gate. A zero-coefficient elastic update is
-the identity, and the prescribed left and right limits would contradict the
-required velocity discontinuity. The proof must retain this distinction;
-changing the definition's `<=` to `<` is not an allowed repair.
+The supplemental input is therefore explicitly the **E-dynamics extension
+of Alexander's singular-contact avoidance**, corresponding to the proof
+method invoked by Appendix A, p. 187. It requires, for the same chosen E
+certificates and the same common exceptional set, matching active contacts
+at every nonnegative time. The thesis supplies the ordinary-dynamics source
+geometry; extending that avoidance result to overlapping E-dynamics in all
+`d >= 2` remains an external mathematical premise. The paper does not print
+this matching formulation verbatim. The worker does not claim to derive it
+from the existing finite-count interface or to formalize the transfer of
+Alexander's argument.
 
-Consequently a total `ExtendedDynamicsRealization`, which provides a literal
-certificate for every ambient initial configuration, is stronger than the
-paper's AE realization and encounters grazing configurations for which no
-such certificate exists. Any conditional result using a supplied total
-realization must leave that premise visible. Deriving the requested result
-by exploiting inconsistency of that premise would not prove the dynamics
-assertion from real trajectories.
+The original regularity package and this supplemental premise must be
+supplied jointly with a common null set. This is not a theorem that any
+previously chosen exceptional set already contains all singular-reaching
+initial states. The extension premise must remain visible in every AE
+separation and AE domain-preservation result.
 
-`OriginalHardSphereTrajectory.contact_is_collision` is an independent exact
-obstruction to the optional E/O conversion. It requires an original collision
-at every contact, without a radial-sign restriction. Already two particles
-at distance `epsilon` at time zero with strictly separating velocities admit
-the collision-free affine E-trajectory and remain nonoverlapping. Their
-velocity paths are continuous, so that same trajectory cannot satisfy the
-original contact-is-collision field. Non-overlap alone cannot construct an
-`OriginalHardSphereTrajectory`. A correct AE comparison needs an explicitly
-justified regular initial domain and every original-certificate field before
-invoking trajectory uniqueness.
+No supplemental premise says that a pair stays separated, gives a barrier
+inequality, assumes a per-interval distance conclusion, or assumes an E/T
+transport, semigroup, comparison, or cluster theorem. Those conclusions
+cannot be hidden inside the external regularity boundary.
 
-No BFK input is needed for a local free-flight/contact proof. No E/T
-conclusion, separation predicate, outgoing boundary replacement, or additional
-axiom has been accepted as an external premise in this audit.
+## Internal proof content and quantifier order
+
+On a finite regular horizon, actual collision-free motion is affine by the
+certificate's derived free-flight theorem. Position continuity supplies
+closed endpoints, while actual outgoing limits determine the slope after a
+collision. For the colliding pair, equation (1.2) reverses the incoming
+radial sign. The matching condition ensures that another contacting pair
+cannot share a participant of that collision. This is the geometric reason
+that the endpoint step can be proved using the actual equations.
+
+The finite argument must keep time zero, equality at the diameter, and both
+closed endpoints. The non-strict pre-collisional gate is unchanged. Actual
+grazing collisions are excluded internally by the combination of the
+elastic identity update, one-sided continuity, and the required velocity
+discontinuity; the definition is not changed to a strict gate.
+
+After applying the finite theorem on every bounded horizon, the common null
+set is removed once. The resulting AE quantifier precedes all original
+particle labels and all starting and query times. Fixed-time collision
+nullity is never unioned over an uncountable time set. The corollary for
+`D_N` applies separation to every distinct pair starting at time zero of the
+SAME certificate. No trajectory is reselected and no incoming event value
+is replaced by an outgoing representative.
+
+The optional E/O comparison is a separate task. It requires constructing
+every field of `OriginalHardSphereTrajectory`, including
+`contact_is_collision`, before using original trajectory uniqueness.
+Separation and non-overlap alone do not supply that field.
