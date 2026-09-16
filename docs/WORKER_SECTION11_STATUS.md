@@ -1175,8 +1175,18 @@ trust-zero, warnings-as-errors, autoImplicit-false compilation. All preceding
 359 source hashes and strict records are unchanged. Both public registries
 and the umbrella include the new modules. Strict manifest SHA256:
 `99044d00bef3781e302f6450a572ac6834c6b8aec5631aaed18ccdda218cbec9`.
-The integrated source is ready for complete `scripts/verify.sh` validation;
-the result and log hash will be recorded after that run.
+All ten stages of `bash scripts/verify.sh` passed at
+`dcdfae8b84e937b529eaa81c654b5b1fe1db000c` in 137.5070 seconds:
+10,566 build jobs, 1,910 umbrella modules, 1,911 audited Lean files,
+3,922 internal import edges, 14,115 axiom-audited declarations,
+16,268 blueprint declarations, and 20 documentation files with 378 local
+links. Only `Classical.choice`, `Quot.sound`, and `propext` were used;
+the absent optional Examples target was explicitly skipped.
+Full-verification log SHA256:
+`9e549feb219e61075d7e3dbcbae729735b9711e1780e277a0442065ad549b1b3`.
+The final status-only update is followed by source/log, scope, registry and
+clean-tree checks. Actual trace-entry and elementary-shape transport continue
+separately.
 
 Checkpoint 043 adds eight production modules and nine explicit public names,
 for 359 Toy modules and 2,055 public declarations. Every new file passed
