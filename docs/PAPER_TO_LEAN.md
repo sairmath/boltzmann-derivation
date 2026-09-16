@@ -19627,6 +19627,167 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 478: canonical prescribed reductions and history witnesses on every positive band (2026-09-16)
+
+Based on verified C477 `90e74f6fcd4bfb9c609cd2316d7a2b4f85083a13`.
+The actual strict-past collision word now gives a FULL prescribed
+reduction and an EXISTING semantic history witness throughout each
+positive printed terminal band, not only at exact grid queries.
+No reduction, particle alignment, or fixed-time collision exclusion
+is supplied as a new premise.
+
+Source mapping: Definitions 3.1 and 3.6--3.8, Definitions 3.15--3.17
+including COMPLETE Footnote 6, Remark 3.16, Definition 4.3, Proposition
+4.5(1) and its complete Appendix A proof, printed pages 25--30, 35
+and 186--188. The full relevant locked context and actual APIs were
+reread. PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1438 constructs literal clipped physical layers on the SAME raw word:
+min ell (max 1 (ceil (time/tau))). Original event and particle carriers,
+isolated lines, all C atoms, free ends and zero initial links remain.
+The data contain no query or event-bound proof. Genuine chronological
+clocks prove every core well-formedness field. Earlier layers retain
+[(k-1)*tau,k*tau]; the last retains [(ell-1)*tau,query], exactly as
+Footnote 6. Zero times and closed grid ties are not removed. Positive
+ell is explicit; this does NOT repair the zero-layer first band.
+
+C1439 applies those layers to the actual ordered strict-past word.
+The previous complete associated reduction is used internally at
+query/ell, whose actual horizon is proved equal to query. A private
+field-by-field relayer preserves the SAME global maximal-piece carrier,
+event equivalence and clocks, both collision/overlap incidences,
+parent order and particle ownership. The result has all FOURTEEN
+existing prescribed-reduction fields, the ORIGINAL physical tau and
+the proved exact final window. The auxiliary width is implementation
+only, neither a source convention nor an extra hypothesis.
+The reduced trajectory remains the literal incoming-history free
+continuation; an original collision AT query is permitted.
+
+C1440 derives physical line labels from a supplied actual prescribed
+reduction. Its genuine same-line field fixes every edge's owner.
+Surjectivity uses each particle's GLOBAL maximal piece through zero
+at the SAME terminal, its segment preimage and a real member edge.
+Exact normalized line count then proves injectivity. No bottom-piece
+alignment, external labeling, changed horizon or positive terminal
+premise is smuggled in; isolated lines remain.
+
+C1441 constructs the actual positive view with this derived labeling.
+The represented first edge and genuine maximal-segment uniqueness
+prove the original particle-label agreement. The incoming continuation
+is globally admissible and reproduces the ENTIRE original closed
+history, yielding an EXISTING Definition43HistoryReductionWitness.
+Its original ordered cluster gate equals the gate on the SAME physical
+chronological word, retaining BOTH size readings and integer Gamma-1.
+This is construction of a witness, not identification of an arbitrary
+selected history oracle or whole-molecule uniqueness.
+
+C1442 removes ONLY the genuine Alexander input's original common
+exceptional set. One initial AE quantifier precedes BOTH E and T,
+ALL same-rule certificates and ALL queries. For each certificate/query,
+one DERIVED regularity witness precedes ALL positive layer counts,
+physical widths and literal band proofs, and yields the actual canonical
+history witness. Genuine same-rule uniqueness transfers the selected
+finite collision sets. No time-indexed AE intersection or fixed-time
+null field is used. The T context/reading is unchanged; choosing a
+display width does not assert equality of different governing rules.
+At query zero regularity still holds, but positive-band conclusions
+are vacuous, not a first-band repair.
+
+Frozen inventory: FIVE modules, 790 lines / 41470 bytes;
+34 public declarations (10 DEF, 24 THM) and five private declarations
+(2 DEF, 3 THM). Promotion changes ONLY imports: byte deltas
+0, +7, 0, +16 and +9 for C1438--C1442 respectively.
+
+- C1438: `Boltzmann/Molecule/PhysicalCollisionWordPrescribedLayers.lean`; 210 lines / 11432 bytes;
+  SHA-256 `65d7c16b70d9b6f9ff1bfd2f55f164a9193722281f50a846a184db68917fa6ef`; 16 public.
+- C1439: `Boltzmann/HardSphere/CanonicalPositiveBandPrescribedReduction.lean`; 226 lines / 11515 bytes;
+  SHA-256 `8c0e9e5b13dbc8c0712faacb081322419634a189463b2dcc90ab61b398ade94a`; 7 public.
+- C1440: `Boltzmann/Molecule/PrescribedReductionLineParticleEquiv.lean`; 107 lines / 5078 bytes;
+  SHA-256 `0181a081a1901253eba80577bae37bbedbde976abe14bd0f79390def0066118c`; 6 public.
+- C1441: `Boltzmann/HardSphere/CanonicalPositiveBandHistoryWitness.lean`; 131 lines / 7465 bytes;
+  SHA-256 `4863dae35e00e76e2e635e46d537e417991ce91561a1db955b5f23e8561ad390`; 4 public.
+- C1442: `Boltzmann/HardSphere/CanonicalPositiveBandHistoryWitnessAE.lean`; 116 lines / 5980 bytes;
+  SHA-256 `3a261a2bfdbfad55ade398e44f9621b7f9b850a5d00b324ea28a10bc7ea2b300`; 1 public.
+
+Exact public names, registered once in source order in both registries:
+
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedLayer`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedLayer_mono`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedLayer_bounds`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedLayer_eq_closedLayer`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedLayerData`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedLayerData_wellFormed`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedMoleculeData`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedMoleculeData_wellFormed`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedMoleculeData_full_C`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedMoleculeData_counts`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedMoleculeData_lifespan`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedMoleculeData_atomLayer`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedMoleculeData_terminal_in_band`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedMoleculeData_layer_time`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedMoleculeLineLabeling`
+- `Boltzmann.Molecule.physicalCollisionWordPrescribedMoleculeLineLabeling_naming`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordPrescribedMoleculeData`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordPrescribedMoleculeData_wellFormed`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordPrescribedMoleculeData_layer_time`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordPrescribedMoleculeData_terminal_in_band`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordPositiveBandReduction`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordPositiveBandReduction_eventTime`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordPositiveBandReduction_collision_time`
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.lineParticle`
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.segmentPiece_particle_eq_lineParticle`
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.lineParticle_surjective`
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.lineParticle_injective`
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.lineParticleEquiv`
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.lineParticleEquiv_apply`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordPositiveBandView`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordPositiveBandReduction_particleLabels`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordPositiveBandHistoryWitness`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.definition43OrderedClusterGate_strictPastCollisionWordPositiveBandView_iff`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allCertificates_allQueries_positiveBandHistoryWitnesses`
+
+Strict verification and ownership:
+
+All C1438--C1441 scratch modules passed in ordered ROOT73018,
+ACTUALLY reaped exit 0; all four logs empty. C1442 ROOT89607 was
+ACTUALLY reaped exit 0, log empty. The first integration ROOT40808
+failed only because its new scratch olean was emitted outside Lean's
+module search path, not because of a proof error. Unchanged C1442
+was strictly emitted to the actual search path, then the complete
+preceding production umbrella and ALL FIVE scratch modules passed
+in ordered ROOT3574, ACTUALLY reaped exit 0; both logs empty.
+No Lean source repair was needed. Full independent semantic/API/source
+reviews and exact declaration/promotion audits passed.
+
+Production ROOT18947 was ACTUALLY reaped exit 0, completing 11339
+jobs. All five new production oleans were absent before the unchanged-
+project external strict Lake build. All FIVE modules and the umbrella
+were freshly built; each actual command has trust=0,
+warningAsError=true and autoImplicit=false. The strict log has
+14765 lines / 5501349 bytes, SHA-256
+`4b04d29a1478aba8696f188c023b1e64b25f85b261612355a35fdea96b6c8c81`.
+The read-only audit checks every source freeze, exact import-only
+promotion and all 34 dual registrations. Final repository gates are
+required before checkpointing; their actual receipt belongs in the
+commit message, without editing verified document bytes afterward.
+
+Next: supported actual E raw-transfer L1 isometry and the remaining
+physical history/label bridges. Arbitrary selected-oracle identification,
+the CURRENT zero-layer first-band obstruction, raw T AE-measurability,
+source-measurable event coding, physical prescribed indicators, full
+head/tail recursion and Proposition 7.5's integral equality remain.
+Theorem 1 and complete numbered main propositions are NOT claimed closed.
+The arbitrary-start E pair barrier, modified-subcollection BFK bound,
+C470 lattice/Step-3 dimensions beyond 2,3,4, physical (5.14)/(5.59),
+truncation isolation, prefix/permutation/covariance, full (5.61),
+quantitative (5.46), Proposition 5.16, fixed-end/sign and Section-11
+P11.24 coefficient one remain. Alexander/BFK are explicit inputs,
+never axioms. No extra worker merge, branch deletion or push.
+The unrelated work-split edit and external worktrees remain protected.
+The Toy worker independently advanced to clean 29644ec0 during this
+checkpoint; that new work is not included in this checkpoint.
+
 ## CYCLE 477: actual E/O trajectories, restricted volume and supported raw-fiber transport (2026-09-16)
 
 Based on verified C476 `fa1220407f9762b5a471128843fe1d73ca111ea0`.
