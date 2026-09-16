@@ -23386,6 +23386,239 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 427: exact restricted carriers, outside surgery isomorphism and chain transport (2026-09-15)
+
+Based on verified C426 `315dda35e3e5d0ad60ec02f5ed4b3430cf72683a`.
+This milestone closes the outside-site full-data comparison and constructs
+the exact supporting carriers and chain source-isomorphism transport. It
+does not yet construct the inside-site deletion or complete localization
+chain, and does not infer a prescribed-flow identity.
+
+Source: locked arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 3.10--3.12 (printed pp. 28--29) require the actual two ordered
+strands, their four incident edges, surviving lines and maximal ov-segments.
+Definition 5.7 and (5.10)/(5.14) (p. 41), Definition 5.14 and Remark 5.15
+(p. 49), and the original-component split feeding (5.59) motivate the exact
+whole-union restrictions. These are implementation bridges, not claims
+that the numbered analytic conclusions are proved. The complete relevant
+deletion/cluster and original-slot source context was reread.
+
+C1119, `Boltzmann/Molecule/ODeletionSelectedAtomPortLineCarriers.lean`:
+actual retained-atom, retained-port and particle-line membership is
+preserved AND reflected by the given surgery. Ports on remote ends of
+spliced bonds are retained. Actual selected carrier equivalences and their
+literal inverse readers follow, including atom-free lines. Only the
+outside-site full atom/port equivalences require the explicit outside
+predicate. No C-only or nonempty-carrier hypothesis is added.
+308 lines / 14,123 bytes; SHA256
+`d9ec213f6ead20fb49ab1aaccb9e292ed9997096ee80b810e1e17e183e08fdaa`.
+20 public declarations: five definitions and fifteen theorems.
+
+C1120, `Boltzmann/Molecule/ODeletionSiteComponentRestriction.lean`:
+the GIVEN O-site is transported through an actual component restriction
+containing its atom. Both ordered strands, exhaustive incidence fibers,
+all six four-edge inequalities and distinct lines are preserved. Literal
+atom/four-edge inverse readers recover the original site, and the image
+of the complete local removed-edge finset is the original removed set.
+The canonical version uses only actual well-formedness and site selection.
+This constructs the site, not a deletion or splice-admissibility premise.
+260 lines / 13,270 bytes; SHA256
+`8709ae03437f1e71fa9538ae125d5ff3d878dd56609bb0f150ce2756ba950dc2`.
+Nine public declarations: three definitions and six theorems.
+
+C1121, `Boltzmann/Molecule/ODeletionOutsideComponentRestrictionIso.lean`:
+the unconditional selected bottom/top/link carrier laws retain BOTH
+endpoints over the entire selected union, including links between its
+distinct components. Under the actual outside-site predicate, all five
+carrier equivalences form a full raw-incidence and molecule-data
+isomorphism between the literal canonical restrictions. All raw maps,
+bounds, atom/start layers, exact finish-layer constructor and complete
+unordered link endpoints commute. Actual edge and line inverse readers
+are proved. No inside-site or full-chain result is inferred.
+333 lines / 17,906 bytes; SHA256
+`586d08455c3e1a3183df4aec28ed69a3635c382fa309c83d8c09354a7b815610`.
+Thirteen public declarations: five definitions and eight theorems;
+two private restriction abbreviations are excluded from registration.
+
+C1122, `Boltzmann/Molecule/AllODeletionSourceIsoTransport.lean`:
+an exact source isomorphism and a SUPPLIED complete deletion construct an
+actual complete chain from the original source, a full terminal
+isomorphism and forward/inverse literal line squares. The zero-step case
+keeps the original source and the supplied terminal isomorphism. A
+nonempty chain precomposes only its first deletion and keeps its original
+tail and target. Isomorphic data are never equated. The public constructor
+uses public one-step transport, not a private confluence helper.
+179 lines / 7,926 bytes; SHA256
+`ad6380eeaa3cc353df4b9ca2e3d07aa5fc3ab877c2b7c4c6e5c7718c7df2f2e7`.
+Ten authored declarations: one structure, one definition, eight theorems.
+Its constructor and all four field projections are explicitly registered,
+giving fifteen exact public names for this module.
+
+C1123, `Boltzmann/HardSphere/AllODeletionIteratedComponentSelection.lean`:
+the actual selected target component finset is iterated along the supplied
+chain. The actual composite edge map is surjective, and original edge
+selection is preserved and reflected. On an original Definition-5.14 slot,
+that iterated finset EQUALS the terminal inverse-cluster selection.
+The equality is proved on actual edge representatives and preimages, not
+inferred from counts. This module lives in HardSphere because its actual
+chain-edge and Definition-5.14 dependencies already live there.
+102 lines / 4,455 bytes; SHA256
+`13b46b7ddc98bbb6b3d8ba744ac01505a6cf2cb944cf3d5feee403958599939c`.
+Four public declarations: one definition and three theorems.
+
+Exact inventory: 1,182 lines / 57,680 bytes; 56 authored public declarations
+(fifteen definitions, forty theorems and one structure), plus that
+structure's constructor and four projections: 61 registered public names.
+No project axioms, incomplete proofs, resource overrides or unsafe
+execution devices are introduced. All statements preserve the actual
+carrier maps and explicit selection predicates.
+
+Scratch provenance: C1119/C1120 succeeded before the initial C1121
+compilation failed on three selected-carrier scalar layer expressions.
+The failure was elaboration, not a missing mathematical hypothesis.
+Three explicit existing carrier-reader rewrites repair atom/start/finish
+proofs. Two earlier tactic sequencing changes replace `<;>` with `;`
+without changing statements. Repaired C1121, C1122 and C1123 then passed
+together in a root-reaped exit-zero sequence with all three logs empty.
+C1119 imports its committed dependency (+7 bytes), C1123 imports its two
+committed dependencies (+16 bytes), and production C1121 replaces its
+remaining scratch dependency (+7 bytes). C1120/C1122 are unchanged.
+Saved originals and compiler logs are in
+`/tmp/boltzmann-c427.WLA6R8`. Full independent semantic/API and exact
+proof-repair QA accompanies production promotion; strict production and
+stable-stage verification evidence is recorded by the receipt below.
+
+Remaining route: restrict the actual surgery when the site IS selected,
+then induct on the given complete chain using the inside/outside
+dichotomy and the proved source-iso transport. Compare the actual terminal
+restriction with independently chosen local deletion through proved
+normal form, retaining literal line/source-edge readers and all internal
+links. The current original/global line and end squares alone do not
+justify full-data or physical factorization.
+
+General-source no-cross and projected certificates remain proved, but the
+projected local rule still reads GLOBAL history. Local oracle agreement,
+complement independence and general flow conjugacy remain open.
+C1091/C1096/C1099 context-derived composition remains C-only; C1108 changes
+associated realization only in a NEW boundary. The certified Unit order
+factor is not identified with literal paper pair-composed times or split
+into component factors. Keep the SAME-trajectory grazing obligation and
+the paper's non-strict incoming convention.
+
+Physical (5.14)/(5.59), every-permutation compatibility, single-root
+covariance beyond fixed-root (5.15), full (5.61), quantitative (5.46),
+operator/L1 estimates and Proposition 5.16 remain open. Preserve first-layer
+decoder/source distinctions, Footnote-6 selection, fixed-end/sign and
+bad-initial null-image gaps. The original Bol-seminorm/Step-3 still needs
+d <= 4 coverage. No Proposition 7.5, 7.2 or Theorem 1 closure.
+The protected work-split edit and external workers remain untouched.
+No push or usage reset; the existing heartbeat is unchanged.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.ODeletion.atomIn_selectedTargetComponents_iff`
+- `Boltzmann.Molecule.ODeletion.portIn_selectedTargetComponents_iff`
+- `Boltzmann.Molecule.ODeletion.lineIn_selectedTargetComponents_iff`
+- `Boltzmann.Molecule.ODeletion.selectedRetainedAtomEquiv`
+- `Boltzmann.Molecule.ODeletion.selectedRetainedAtomEquiv_coe`
+- `Boltzmann.Molecule.ODeletion.selectedRetainedAtomEquiv_symm_coe`
+- `Boltzmann.Molecule.ODeletion.selectedRetainedPortEquiv`
+- `Boltzmann.Molecule.ODeletion.selectedRetainedPortEquiv_coe`
+- `Boltzmann.Molecule.ODeletion.selectedRetainedPortEquiv_symm_coe`
+- `Boltzmann.Molecule.ODeletion.selectedLineEquiv`
+- `Boltzmann.Molecule.ODeletion.selectedLineEquiv_coe`
+- `Boltzmann.Molecule.ODeletion.selectedLineEquiv_symm_coe`
+- `Boltzmann.Molecule.ODeletion.selectedAtom_ne_site_of_site_not_selected`
+- `Boltzmann.Molecule.ODeletion.selectedPort_not_at_site_of_site_not_selected`
+- `Boltzmann.Molecule.ODeletion.selectedAtomEquivOfSiteNotSelected`
+- `Boltzmann.Molecule.ODeletion.selectedAtomEquivOfSiteNotSelected_apply_coe`
+- `Boltzmann.Molecule.ODeletion.selectedAtomEquivOfSiteNotSelected_symm_coe`
+- `Boltzmann.Molecule.ODeletion.selectedPortEquivOfSiteNotSelected`
+- `Boltzmann.Molecule.ODeletion.selectedPortEquivOfSiteNotSelected_apply_coe`
+- `Boltzmann.Molecule.ODeletion.selectedPortEquivOfSiteNotSelected_symm_coe`
+- `Boltzmann.Molecule.OStrandAt.mapOfComponentRestriction`
+- `Boltzmann.Molecule.ODeletionSite.mapOfComponentRestriction`
+- `Boltzmann.Molecule.ODeletionSite.mapOfComponentRestriction_atom_source`
+- `Boltzmann.Molecule.ODeletionSite.mapOfComponentRestriction_first_lower_source`
+- `Boltzmann.Molecule.ODeletionSite.mapOfComponentRestriction_first_upper_source`
+- `Boltzmann.Molecule.ODeletionSite.mapOfComponentRestriction_second_lower_source`
+- `Boltzmann.Molecule.ODeletionSite.mapOfComponentRestriction_second_upper_source`
+- `Boltzmann.Molecule.ODeletionSite.mapOfComponentRestriction_removedEdges_source`
+- `Boltzmann.Molecule.ODeletionSite.canonicalComponentRestriction`
+- `Boltzmann.Molecule.ODeletion.bottomEndIn_selectedTargetComponents_iff`
+- `Boltzmann.Molecule.ODeletion.topEndIn_selectedTargetComponents_iff`
+- `Boltzmann.Molecule.ODeletion.initialLinkIn_selectedTargetComponents_iff`
+- `Boltzmann.Molecule.ODeletion.selectedBottomEndEquiv`
+- `Boltzmann.Molecule.ODeletion.selectedTopEndEquiv`
+- `Boltzmann.Molecule.ODeletion.selectedLinkEquiv`
+- `Boltzmann.Molecule.ODeletion.selectedLinkEquiv_linkEnds`
+- `Boltzmann.Molecule.ODeletion.componentRestrictionIncidenceIsoOfSiteNotSelected`
+- `Boltzmann.Molecule.ODeletion.componentRestrictionIncidenceIsoOfSiteNotSelected_bottomEnd`
+- `Boltzmann.Molecule.ODeletion.componentRestrictionIncidenceIsoOfSiteNotSelected_topEnd`
+- `Boltzmann.Molecule.ODeletion.componentRestrictionDataIsoOfSiteNotSelected`
+- `Boltzmann.Molecule.ODeletion.componentRestrictionDataIsoOfSiteNotSelected_edge_source`
+- `Boltzmann.Molecule.ODeletion.componentRestrictionDataIsoOfSiteNotSelected_line_source`
+- `Boltzmann.Molecule.AllODeletion.SourceIsoTransportWitness`
+- `Boltzmann.Molecule.AllODeletion.SourceIsoTransportWitness.mk`
+- `Boltzmann.Molecule.AllODeletion.SourceIsoTransportWitness.transportedTarget`
+- `Boltzmann.Molecule.AllODeletion.SourceIsoTransportWitness.transported`
+- `Boltzmann.Molecule.AllODeletion.SourceIsoTransportWitness.targetIso`
+- `Boltzmann.Molecule.AllODeletion.SourceIsoTransportWitness.lineEquiv_map`
+- `Boltzmann.Molecule.AllODeletion.transportSourceIso`
+- `Boltzmann.Molecule.AllODeletion.transportSourceIso_lineEquiv_map`
+- `Boltzmann.Molecule.AllODeletion.SourceIsoTransportWitness.lineEquiv_symm_map`
+- `Boltzmann.Molecule.AllODeletion.transportSourceIso_done_target`
+- `Boltzmann.Molecule.AllODeletion.transportSourceIso_done_transported`
+- `Boltzmann.Molecule.AllODeletion.transportSourceIso_done_targetIso`
+- `Boltzmann.Molecule.AllODeletion.transportSourceIso_step_target`
+- `Boltzmann.Molecule.AllODeletion.transportSourceIso_step_transported`
+- `Boltzmann.Molecule.AllODeletion.transportSourceIso_step_targetIso`
+- `Boltzmann.Molecule.AllODeletion.selectedComponentSet`
+- `Boltzmann.Molecule.AllODeletion.edgeMap_surjective`
+- `Boltzmann.Molecule.AllODeletion.selectedComponentSet_edge_mem_iff`
+- `Boltzmann.HardSphere.definition514AllODeletion_selectedComponentSet_eq`
+
+C427 staged preflight and independent immutable-blob receipt:
+
+- Base commit: `315dda35e3e5d0ad60ec02f5ed4b3430cf72683a`.
+- Reviewed staged tree: `6cec4a30d412bf1e37a3ab8686bc81cd9051f8ae`.
+- All five production modules and the umbrella passed strict trust-zero
+  Lean, warnings as errors, autoImplicit false and default resources.
+  The production sequence was root-reaped with exit zero and all six logs
+  empty. Successful scratch children are distinguished from the initial
+  failed sequence: C1119/C1120 succeeded before C1121 failed, then repaired
+  C1121/C1122/C1123 passed in a separately reaped exit-zero sequence.
+- Staged preflight was root-reaped with exit zero and passed all ten checks:
+  10,629 build jobs, 1,973 modules, 1,974 trust-audited Lean files, 4,092
+  internal import edges, 13,852 public axiom-audit declarations and 16,005
+  blueprint declarations. English checks covered 19 documents; link checks
+  covered 381 files and 11 local links. Examples was absent and explicitly
+  skipped, not claimed as a compiled example target.
+- Preflight log: `/tmp/boltzmann-c427.WLA6R8/verify-preflight.log`;
+  651 lines / 57,761 bytes; SHA256
+  `bd69b6300e18522d97fe306904394733482d5d0409207f291e67a1d993e90106`.
+- Independent saved-blob QA verified all twelve paths, five module hashes
+  and 1,182 lines / 57,680 bytes. The 56 authored public declarations
+  (15 definitions, 40 theorems and one structure), its constructor and
+  four projections give exactly 61 FQNs in both registries, once each.
+  Two private abbreviations are excluded. Exact import and proof-only
+  repairs recover saved originals; no statement or premise changed.
+- All four initial sections are identical: 193 lines / 12,214 bytes,
+  SHA256 `9a4030d46f353050905c75dce6522360b3259124c53a0e0420dff66355b9da2f`.
+  Historical content recovers outside the authorized current CC frontier,
+  and its operational heading is preserved.
+- The outside-site full isomorphism and exact iterated component selection
+  are proved; an inside-site deletion, full localized chain and prescribed
+  flow comparison are NOT claimed by this checkpoint.
+- The protected 41-line work-split edit remains byte-identical and unstaged.
+  External workers were read only and are excluded; section11 advanced
+  independently to clean `397377585953b9c51069c910768cd4230073fe57`.
+  Claude remained at `a2156fd7fe09b1cc2ffdc30193df6517016813db`
+  with its own uncommitted work. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-only delta QA precede local commit.
+
 ## CYCLE 426: exact end-link squares and one-step selected edge carriers (2026-09-15)
 
 This milestone is based on verified C425 `efbe2d9`. Complete O-deletion
