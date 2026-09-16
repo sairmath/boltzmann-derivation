@@ -7,40 +7,39 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
-C446, based on verified C445 `0dc84bc`, proves actual E coverage by bounded
-collision words with EVERY preceding and terminal OPEN gap checked for
-genuine strict incoming contact. The new gate is jointly measurable and
-its restriction of the SAME ordinary word preserves exact restricted
-volume. The public actual-E witness derives chronology, cutoffs and
-neighbor bounds; no gap-validity or phase-alignment premise is added.
+C447, based on verified C446 `b8b79dd`, proves a SINGLE ordinary physical
+initial full-volume set excluding third-particle contacts with either
+colliding participant at EVERY event of ALL actual normalized E-reductions
+of fixed original data and width. Actual chronology and all label/clock/
+frontier-to-physical alignments are derived. The AE quantifier precedes
+all reductions, presentations and real event times.
 
-Actual successor frontiers are proved outgoing RIGHT LIMITS, including
-terminal-window events via global bystander continuity. Incoming event
-values are unchanged. Actual pair rigidity now fixes oriented normals;
-source-restricted orientation invariance makes any genuine same-time
-candidate pair update equal the actual successor. This is ONE-EVENT
-determinism, not a selected-flow uniqueness or partition theorem.
+The route uses the genuine pair-selected contact time, full spectator
+Fubini geometry, exact three-line/complement charts, restricted-volume
+preservation through ALL countably many admissible finite words, and
+finite actual physical label charts. It assumes no history independence,
+measurable trajectory/reduction choice, or strengthened Alexander field.
 
-Next physicalize these gated branches in the SAME initial/query charts.
-Then close the precise endpoint/grazing and converse-realization gaps
-needed for a genuine selected-flow characterization. Strict OPEN gaps
-alone do not rule out all boundary/simultaneous contacts. Do not infer a
-disjoint partition, complete governing rule or flow existence from them.
+Physical open-gap branches now have exact measurable domains and volume
+laws. First-event matching is proved with an EXPLICIT no-collision-at-zero
+premise. Neither result asserts a disjoint ordered-word partition.
 
-Actual support measurability, selected-flow coverage/disjointness, full
-L1, legacy RAW summability and the distinct PAPER multiplier remain open.
-The finite integrable envelope overcounts and does not establish
-measurability of its dominated operator or the sharp law.
-No numbered main result is closed.
+Next prove outgoing-position/sign readers and absence of an immediate
+extra strict contact at successor lower endpoints, then recursive event
+matching. Reduction existence for arbitrary selected histories, complete
+grazing/endpoint regularity, actual support measurability, flow coverage/
+disjointness and global L1 remain open. No numbered main result is closed.
+The distinct PAPER multiplier and legacy RAW summability remain untouched.
 
-The independent E-separation and cutting workers remain protected.
-BFK/Alexander stay explicit source-exact parameters, never project axioms.
-Physical (5.14)/(5.59), actual truncation isolation, prefix-rule restriction,
+The external finite-count-only E-separation counterexample was inspected
+read-only, not independently recompiled or merged. It does not refute the
+paper's AE claim. All external worktrees and the unrelated work-split edit
+remain protected. BFK/Alexander are explicit source-exact parameters only.
+Physical (5.14)/(5.59), truncation isolation, prefix-rule restriction,
 selected uniqueness, Footnote-6 history, every-permutation compatibility,
 single-root covariance, full (5.61), quantitative (5.46), operator/L1 and
 Proposition 5.16 remain open. Preserve first-layer, C-only/new-boundary,
-fixed-end/sign and original Bol-seminorm/Step-3 d <= 4 distinctions.
-Preserve the unrelated work-split edit. No push.
+fixed-end/sign and original Bol-seminorm/Step-3 d <= 4 distinctions. No push.
 ## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
@@ -14673,6 +14672,187 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 447: uniform third-contact exclusion for actual E-reductions (2026-09-16)
+
+Based on verified C446 `b8b79dd3622cdce2450af896793514a7921b5d50`.
+ONE ordinary physical initial full-volume set now excludes contacts of a
+third original particle with either colliding participant at EVERY event
+of EVERY actual normalized E-reduction of fixed original data and width.
+The AE quantifier precedes all certificates, presentations and actual real
+event times. This is not existence of a reduction for every selected
+E-history, nor global separation or a selected-flow uniqueness theorem.
+
+Production source map and exact scope:
+
+- C1238, `Boltzmann/Molecule/PhysicalOpenGapCollisionWordBranch.lean`:
+  restrict the SAME physical word by the genuine open-gap gate in its OWN
+  initial chart. Exact source/target, BOTH-clock/full-coordinate joint
+  source measurability, restricted volume preservation and actual bounded
+  E-coverage are proved. Ordered words need not be disjoint.
+- C1239, `Boltzmann/HardSphere/ExtendedReductionFirstEventMatching.lean`:
+  on the actual initial chart, any admitted word has its first contact at
+  the actual first event and the SAME successor tuple, provided the first
+  actual event strictly precedes the closed-window query and there is NO
+  actual collision at zero. That initial exclusion remains explicit.
+  Candidate positivity, time equality and update alignment are derived.
+- C1240, `Boltzmann/Molecule/ActualSelectedTimeSpectatorNullity.lean`:
+  the genuine active-pair selector varies measurably with the first two
+  phases; at that selected time a third phase meeting either participant
+  is null in the full three-phase ordinary product volume. The spectator
+  fiber is an exact inverse free-transport sphere times ALL velocities.
+  Positive radius suffices, even in dimension zero. No history measure is
+  assumed independent, and no union over arbitrary times is used.
+- C1241, `Boltzmann/Molecule/ActualSelectedTimeThirdLineNullity.lean`:
+  lift that null set by the injective ORIGINAL three-line selection.
+  The exact Fin3 regrouping and full selected-line chart preserve volume
+  with scalar one and retain the entire literal complement. The null
+  cylinder pulls back to the stated original bad set, with an explicit
+  representation equality. One AE set handles all distinct triples.
+- C1242, `Boltzmann/Molecule/ActualCollisionWordUniformThirdLineNullity.lean`:
+  any reference AE property holds after ALL admissible finite words on
+  ONE initial full-volume set. Words are COUNTABLE, not finite.
+  Restrict the property to each literal target, pull it through the
+  SAME restricted-volume map, and retain its exact source guard.
+  Specialization excludes selected-time third contacts after every word.
+- C1243, `Boltzmann/Molecule/AssociatedReductionUniformFrontierThirdLineNullity.lean`:
+  finite actual label bijections and the genuine clock chart yield one
+  PHYSICAL initial AE set. Actual bottom-phase equality and the derived
+  bounded prefix word then control every frontier of every actual C/O
+  reduction. Data and width precede AE; every trajectory, reduction,
+  schedule, presentation and prefix follows it. No witness is assumed
+  measurable and every complementary/atom-free original line is retained.
+- C1244, `Boltzmann/HardSphere/ExtendedReductionEventThirdLineExclusion.lean`:
+  actual E injectivity upgrades weak chronology to a strict incoming cut.
+  The genuine bottom-pair selector equals the actual event clock, so the
+  exact physical reader turns a stated frontier exclusion into literal
+  physical noncontact at that SAME event. This conditional lemma does
+  not itself infer genericity from finite collision counts.
+- C1245, `Boltzmann/Molecule/ExtendedReductionUniformEventThirdContactExclusion.lean`:
+  combine the uniform frontier theorem and physical reader. Construct
+  chronology from actual parent times; use the SAME original arbitrary
+  atom and dependent ports. Derive pair distinctness and initial alignment.
+  No chronology, pair/time/phase matching, or genericity field is added.
+
+Source and verification discipline:
+
+Locked source: arXiv:2408.07818v3, Definitions 3.7--3.8 and 4.1,
+Remark 3.24, Remark 4.2 and the complete Appendix A proof, printed pages
+27--28, 33, 35 and 186--188. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The right-limit/incoming-value distinction and original label, clock,
+carrier, scalar-one volume and AE dependency order are unchanged.
+
+Eight production modules: 1,152 lines / 61,162 bytes, 23 public
+declarations (3 definitions and 20 theorems), 2 private theorems and
+2 private instances. Each private instance is literally Mathlib's
+`Measure.prod.measureSpace`, definitionally the SAME ordinary nested
+product volume, not a new measure or normalization.
+
+All eight scratch files passed strict default-resource trust-zero,
+warnings-as-errors, autoImplicit-false compilation after root REAP.
+Independent FULL semantic/API and exact repair QA passed. Honest failures:
+C1239 required explicit clock coercions instead of swapped add-side
+inference; C1240 required its existing measure import, qualified sphere
+API, Bool simplification and literal canonical nested product instance;
+C1241 required the opposite canonical nesting and correct let indentation;
+C1242 required COUNTABLE `ae_all_iff` rather than finite
+`Filter.eventually_all`; C1245 replaced an invalid rewrite through
+dependent port types by first choosing the SAME atom's actual index using
+surjectivity. No theorem statement was weakened or resources increased.
+The diagnostic failure before C1239 did not run that following command.
+C1244 promotion additionally removes one trailing blank line; all other
+production differences from reviewed scratch are imports only.
+
+Production freeze hashes (SHA256):
+
+- C1238: `92c72d0e475a074312baaeeb4810fc478d87c77d315848f6f1046d7611d72fb3`.
+- C1239: `61a30b8dabbb72257a05694c4c769c4a50734a5e3f243c655244e8cab63077c1`.
+- C1240: `81b45f6ba0666a501a6aa8a3759251afceed8271424cfe4f91b2839772dcb261`.
+- C1241: `4f3104d70bcf6613d2a4d88b080a2ca914a14f51baeab2d03f5e033488df5728`.
+- C1242: `d3488bb1764c8152215313fe253f31cd45eec8cb9d3b52245454a3dd24752f36`.
+- C1243: `a075cbcb6b7fe0c56ef563f5ac9c7b7a3ca0fcbb1ef104fc635c664b0a47f774`.
+- C1244: `9b721502bcae26c57e40b4f596417ce94bf27df058e891482f92ff4bbcc1c2c0`.
+- C1245: `f8c5d9c7ad4102854270cf98218bd30acdc3d5fb1247df9d15e50d6a2bc5340c`.
+
+Next frontier and protected independent work:
+
+Derive exact outgoing-position and outgoing-sign readers, then rule out
+an immediate extra strict contact at an actual successor's lower endpoint.
+Only then use the genuine open gaps for recursive event matching. The
+new AE result addresses shared-particle contact degeneracy of represented
+histories, not arbitrary history existence or complete grazing exclusion.
+Actual support measurability, selected-flow coverage/disjointness, global
+L1, legacy universal RAW summability and the distinct independent-cluster
+PAPER multiplier remain open. No numbered main result is closed.
+The external E-separation branch reports a singular finite-count-only
+counterexample; root has not independently recompiled or merged it.
+Its AE interpretation must not be replaced by the refuted universal one.
+Both cutting worktrees and the E-separation worker remain protected.
+BFK/Alexander remain source-exact explicit parameters, never project axioms.
+Physical (5.14)/(5.59), truncation isolation, prefix-rule restriction,
+selected uniqueness, Footnote-6 history, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), operator/L1 and
+Proposition 5.16 remain open. Preserve first-layer, C-only/new-boundary,
+fixed-end/sign and original Bol-seminorm/Step-3 d <= 4 distinctions.
+The unrelated work-split edit remains unstaged. No push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.definition73PhysicalOpenGapCollisionWordBranch`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapCollisionWordBranch_source`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapCollisionWordBranch_target`
+- `Boltzmann.Molecule.measurableSet_definition73PhysicalOpenGapCollisionWordBranch_source_joint`
+- `Boltzmann.Molecule.definition73PhysicalOpenGapCollisionWordBranch_measurableData`
+- `Boltzmann.Molecule.measurePreserving_definition73PhysicalOpenGapCollisionWordBranch_restrict`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.associatedReduction_physicalQuery_boundedOpenGapCollisionBranch`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.associatedReduction_openGapWord_first_event`
+- `Boltzmann.Molecule.definition73SelectedTimeSpectatorContactSet`
+- `Boltzmann.Molecule.measurableSet_definition73SelectedTimeSpectatorContactSet`
+- `Boltzmann.Molecule.definition73SelectedTimeSpectatorContactSet_volume_zero`
+- `Boltzmann.Molecule.ae_definition73SelectedTime_noSpectatorContact`
+- `Boltzmann.Molecule.definition73SelectedTimeThirdLineContactSet`
+- `Boltzmann.Molecule.definition73SelectedTimeThirdLineContactSet_eq_preimage`
+- `Boltzmann.Molecule.measurableSet_definition73SelectedTimeThirdLineContactSet`
+- `Boltzmann.Molecule.definition73SelectedTimeThirdLineContactSet_volume_zero`
+- `Boltzmann.Molecule.ae_definition73SelectedTime_noThirdLineContact`
+- `Boltzmann.Molecule.ae_definition73ActualCollisionWordBranch_all_preserve`
+- `Boltzmann.Molecule.ae_definition73ActualCollisionWordBranch_noThirdLineContact`
+- `Boltzmann.Molecule.ae_definition73PhysicalLineClock_allLabels_words_noThirdLineContact`
+- `Boltzmann.Molecule.ae_associatedReduction_allFrontiers_noThirdLineContact`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.associatedReduction_noThirdContact_at_event_of_frontier`
+- `Boltzmann.Molecule.ae_extendedReduction_allEvents_noThirdContact`
+
+C447 immutable staged verification receipt:
+
+- Verified base: `b8b79dd3622cdce2450af896793514a7921b5d50`.
+- Initial staged tree: `0ca8300afa992a9dd8c86fe049a18019a5446baf`.
+- Exact staged scope: fifteen files; eight production modules, umbrella,
+  two registries and four English ledgers. Protected work-split excluded.
+- Strict production session 69464 was root-reaped exit zero, checking
+  all eight modules and umbrella with nine EMPTY default-resource logs.
+- Preflight session 26044 was root-reaped exit zero, ending
+  `All local verification checks passed.`
+- Preflight log: 654 lines / 58,059 bytes, SHA256
+  `fb1864302a090b516a93767cf8bb3fbe5378288ebf2943c66d546c0d51b61b48`.
+- Build: 10,751 jobs. Umbrella: 2,095 modules. Trust: 2,096 Lean files.
+  Import graph: 4,348 edges. Axiom audit: 14,358 declarations, using only
+  Classical.choice, Quot.sound and propext. Blueprint: 16,511 declarations.
+- English check: nineteen files. Documentation links: 381 files / eleven
+  local links. Missing optional Examples target explicitly SKIPPED.
+- Independent FULL semantic/API/repair QA and immutable initial staged QA
+  passed, including exact public/private census, both registries, frozen
+  source hashes and every scratch-to-production textual difference.
+- Initial four sections: identical 151 lines / 9,820 bytes, SHA256
+  `132d6e150a383898e160508a9318529ca0651d7420a91c27b9d0e8dfda3ff3f5`.
+  Their removal recovers HEAD history except the authorized CC frontier.
+- Protected work-split is sole unstaged +41/-0, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  External worker worktrees are unchanged and have not been merged.
+- Receipt-inclusive gates, independent receipt QA and a fresh post-REAP
+  ACK are mandatory before the local checkpoint. No push.
+
+
 
 ## CYCLE 446: actual E open-gap words, right limits and event determinism (2026-09-16)
 
