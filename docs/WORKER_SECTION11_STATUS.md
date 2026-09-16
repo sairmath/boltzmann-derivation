@@ -1442,6 +1442,38 @@ literal 11.24 is marked complete. Evidence is retained in
 
 ## Verification and commit records
 
+Checkpoint 051 connects Definition 11.23's counted carrier directly to the
+existing Definition 3.19 predicates. The single public theorem
+`LayerData.mem_toyConnectedCrossings_iff_definition319` in
+`ToyLayerSourcePredicates` proves, in both directions, that a counted line
+belongs to the original crossing set and either connects through the same
+atom set to a different crossing line or connects to a cycle there. It
+retains the original outer crossing-membership test; distinct lines may
+meet the same atom. No new connection or cycle definition is introduced.
+
+The missing reverse cycle direction is a private proof using identity-
+preserving injections of the original component atoms and bonds into the
+actual component subgraph. Existing forest reflection and the original
+recollision/circuit-rank identity transfer positivity. The forward direction
+reuses `toy_lineConnectedToCycleWithin_of_component_pos`. No equivalence is
+chosen from cardinalities, and no pointwise component claim is inferred
+from a sum identity.
+
+This closes a definition-correspondence check, not the numerical lower bound
+in Proposition 11.24. The original-hypothesis review also distinguishes the
+all-good source assumption from the extra coverage condition in the current
+conditional count theorem; omitting unused assumptions in proved structural
+lemmas does not establish the missing original count theorem.
+
+The new production module passed trust-zero, warnings-as-errors,
+autoImplicit-false compilation with no diagnostics. All 387 preceding source
+hashes and strict records are unchanged and checked. The updated manifest
+contains 388 modules and both registries contain 2,109 explicit Toy names.
+Strict manifest SHA256:
+`34cd54fc79f6db7acdb73287d9575b55dd8812ce8bf8eddbaa65b0ba68a51021`.
+The full verification result is recorded after the integration commit.
+Proposition 11.24 remains incomplete under the original paper hypotheses.
+
 Checkpoint 050 makes the original Proposition 11.24 conclusion explicit.
 `LayerData.toy_pairedCrossBonds_card_iff_exists_subset` in
 `ToyLayerPaperStatement` proves that the existing paired-bond cardinality
@@ -1871,7 +1903,7 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 ## Source and explicit public declaration inventory
 
-The 387 production modules below declare 2108 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 388 production modules below declare 2109 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -3646,6 +3678,14 @@ Boltzmann.Molecule.LabeledMolecule.toy_layerRecollisionNumber_zero
 Boltzmann.Molecule.LabeledMolecule.toy_definition71Rho_eq_sum_crossings
 Boltzmann.Molecule.LabeledMolecule.toy_crossingCount_le_definition71Rho
 Boltzmann.Molecule.LabeledMolecule.toy_crossing_maximum
+```
+
+### ToyLayerSourcePredicates.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerSourcePredicates.lean) | SHA256: `25af49b6112fd8f380e30fb6603cd57091a8d075cca5191fdd655e6a2b8def63`
+
+```text
+Boltzmann.Molecule.LayerData.mem_toyConnectedCrossings_iff_definition319
 ```
 
 ### ToyLayerTemporalComponents.lean
