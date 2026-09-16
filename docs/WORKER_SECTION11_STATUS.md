@@ -14,12 +14,17 @@ PDF SHA256: `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
 
 The requested toy algorithms, their original chronological operation orders,
 and equations (11.2)--(11.20) are proved under the explicitly displayed
-structural hypotheses. The remaining exact no-loss assertion in Proposition
-11.24 cannot be derived from the displayed finite source assumptions: the
-native candidate below satisfies them, including its actual NoTwo property,
-all original root alternatives, the quantitative constant regime, and a
-selected branch of the original literal Q with all-33 goodness, while its
-original paired count is strictly below the original v-star count.
+structural hypotheses. The original coefficient-one conclusion of Proposition
+11.24 is not yet proved under the original paper hypotheses. The current
+proof requires an additional upper-atom coverage premise. This is a sufficient
+condition used by this implementation, not an equivalent formulation of the
+paper's conclusion or an additional delivery requirement.
+
+The native candidate below disproves the corresponding implication from the
+displayed finite structural assumptions alone. It satisfies its actual NoTwo
+property, original root alternatives and quantitative constant regime; a
+selected branch of the original literal Q has all-33 goodness. Its original
+paired count is strictly below the original v-star count.
 Checkpoint 041 strengthens this to the complete original cross-bond carrier:
 its cardinality plus two is at most v-star, so every subset is too small.
 Checkpoint 042 proves positive quantitative boundary bounds on the unchanged
@@ -31,7 +36,13 @@ Checkpoint 049 constructs a measurable branch of the same literal Q from
 an open good neighborhood of the actual reader, retaining goodness on the
 entire selected support rather than selecting only the reader singleton.
 
-This is a checked countermodel to that finite structural implication.
+This is a checked countermodel to that finite structural implication only.
+All-goodness of the entire unsplit original Q has not been established for
+the candidate. Definition 9.4 uses selected-subcase goodness, whereas the
+Section 11 entry does not explicitly reset the input to a selected branch.
+If the original hypothesis is read as all-goodness on the entire unsplit Q,
+that stronger hypothesis remains unverified. The candidate therefore does
+not justify an unqualified claim that the full paper proposition is false.
 Checkpoint 038 constructed a complete actual associated topological reduction
 of the same candidate. Checkpoint 039 now combines that actual reduction,
 its strict original event-time domain, all-33 goodness of its own original
@@ -46,15 +57,18 @@ reader. A measurable neighborhood/complement split has a nonempty selected
 support that is all-good throughout. The source density assumptions are
 explicit; this is not a claim to construct all Section 4--5 dependencies.
 
-Proposition 11.24 is not marked complete. Its exact no-loss paired-bond
-conclusion is still contradicted by the checked count on this same formalized
-source/trajectory family. The precise issue is upper-atom incidence for
-counted crossing lines and their partners: a line may continue as an upper
-root without meeting any atom in the selected upper slab. An actual
-trajectory, strict source time domain and all-good original-Q reader do not
-remove that possibility. The general proved estimate retains the explicit
-error `v-star <= paired + 2 * upperCrossingCount`; it is not substituted for
-the paper's literal no-loss assertion.
+Proposition 11.24 is not marked complete. Its delivery target is the literal
+existence of at least rho-double-prime original cross bonds, each with a
+distinct partner connected through the lower atom set. It does not require
+an entry map assigned to each original counted particle line, a disjoint
+matching, or a set of exactly rho-double-prime bonds. The current auxiliary
+route construction requires upper-atom incidence; failure to derive that
+auxiliary premise does not by itself refute the original conclusion.
+The general proved estimate retains the explicit error
+`v-star <= paired + 2 * upperCrossingCount`; it is not substituted for the
+paper's literal coefficient-one assertion. The outstanding task is a proof
+of that original assertion from the original hypotheses, rather than a
+proof of every sufficient condition introduced by this implementation.
 
 The paper does not state positive measure, nonzero integrals or equality to
 an independently prescribed flow as extra 11.24 hypotheses. Those stronger
@@ -1428,6 +1442,35 @@ literal 11.24 is marked complete. Evidence is retained in
 
 ## Verification and commit records
 
+Checkpoint 050 makes the original Proposition 11.24 conclusion explicit.
+`LayerData.toy_pairedCrossBonds_card_iff_exists_subset` in
+`ToyLayerPaperStatement` proves that the existing paired-bond cardinality
+bound is equivalent to the
+existence of an original cross-bond subset of at least the requested size,
+where every bond has a distinct partner in that same subset connected
+through the lower atom set. The forward implication chooses all paired
+bonds and proves partner closure by symmetry; the reverse implication proves
+subset membership before comparing cardinalities. No per-line assignment,
+upper-atom coverage, disjoint matching or exact-size requirement is added.
+This equivalence calibrates the delivery target; it does not prove the
+outstanding cardinality lower bound.
+
+The source recheck confirms the atom/bond/end distinctions in Definition
+3.1 and the atom-subset convention in Definition 8.1. The explicit line-set
+selection and losses in 12.12--12.15 cannot replace 11.23's original rho''
+and the coefficient-one assertion. The scope summary above now distinguishes
+the original target from sufficient conditions used by this implementation,
+and records the remaining support-quantifier limitation of the candidate.
+
+The new production module passed trust-zero, warnings-as-errors,
+autoImplicit-false compilation with no diagnostics. All 386 previous source
+hashes and strict log records are unchanged and were checked. The updated
+manifest contains 387 modules; both public registries contain all 2,108
+explicit Toy declarations. Strict manifest SHA256:
+`1f4c338c01b476c2e0309955955f97e61914b01e71c98b7bfe7c550818c47906`.
+The full verification result is recorded after the integration commit.
+Proposition 11.24 remains incomplete under the original paper hypotheses.
+
 Checkpoint 049 adds two production modules and five explicit public names,
 for 386 Toy modules and 2,107 public declarations. Both new files passed
 trust-zero, warnings-as-errors, autoImplicit-false compilation with zero
@@ -1821,7 +1864,7 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 ## Source and explicit public declaration inventory
 
-The 386 production modules below declare 2107 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 387 production modules below declare 2108 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -3405,6 +3448,14 @@ Boltzmann.Molecule.LayerData.toyPairedSubcarrierEntry_origin
 Boltzmann.Molecule.LayerData.toyPairedSubcarrierEmbedding
 Boltzmann.Molecule.LayerData.toyPairedSubcarrierEmbedding_origin
 Boltzmann.Molecule.LayerData.toyConnectedCrossings_card_le_paired_of_upper_subcarrier
+```
+
+### ToyLayerPaperStatement.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerPaperStatement.lean) | SHA256: `30e3f980a2c6819f6d4c3ae85789bba2cc53c6e8484f7ebbe3245d3af44c18a0`
+
+```text
+Boltzmann.Molecule.LayerData.toy_pairedCrossBonds_card_iff_exists_subset
 ```
 
 ### ToyLayerPaths.lean
