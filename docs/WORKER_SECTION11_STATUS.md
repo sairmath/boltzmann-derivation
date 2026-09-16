@@ -1479,7 +1479,11 @@ The 387 other production sources and their strict logs are unchanged and
 hash-checked. Both registries contain 2,110 explicit Toy names in 389
 modules. Strict manifest SHA256:
 `acd7ef99423d7ad28b61e2ab72628bdcc627303b8ff0ee389b2534a83cf9ec89`.
-Full verification for this checkpoint is pending. Evidence is retained in
+All ten stages of `bash scripts/verify.sh` passed at
+`16984519c45406f7cb5527720f56e66a95de43c8` in 652.096 seconds.
+Full-verification log SHA256:
+`f8e9cc7e7e0255939f719bd15000ac4fb4d3e56de7e504389353386542e2524b`.
+Evidence is retained in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/checkpoint-053`.
 
 Checkpoint 052 corrects the outstanding-target audit without adding a
