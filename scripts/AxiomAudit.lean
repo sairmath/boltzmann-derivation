@@ -12614,6 +12614,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.ToyProper.erase_external_without_neighbor
 #print axioms Boltzmann.Molecule.RawIncidence.toy_lower_degree_cross_pair
 #print axioms Boltzmann.Molecule.RawIncidence.ToyProper.cut_cross_pair
+#print axioms Boltzmann.Molecule.RawIncidence.toy_detached_removal_preserves_cross_data
 #print axioms Boltzmann.Molecule.RawIncidence.ToyDownStep
 #print axioms Boltzmann.Molecule.RawIncidence.ToyDownRun
 #print axioms Boltzmann.Molecule.RawIncidence.toyDown_mem_focus
@@ -13030,6 +13031,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.main_root_top_cycle_component
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.main_root_top_cycle
 #print axioms Boltzmann.Molecule.ToyLayerChainFixture.root_prefix_alternative
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_linePath
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_connected
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_exists
 #print axioms Boltzmann.Molecule.LayerData.toyConnectionAtoms
 #print axioms Boltzmann.Molecule.LayerData.mem_toyConnectionAtoms
 #print axioms Boltzmann.Molecule.LayerData.toyConnectionAtoms_successor_eq_middle
@@ -13054,6 +13058,11 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.LayerData.toyConnection_linesConnected_iff_component_eq
 #print axioms Boltzmann.Molecule.LayerData.toyConnectedCrossings_pruning_embedding
 #print axioms Boltzmann.Molecule.LayerData.toyConnectedCrossings_card_le_pruned_add_twice_missing
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerCut_noTwoOvSegments
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerCut_isCMolecule
+#print axioms Boltzmann.Molecule.MoleculeData.toy_layerCut_isFull
+#print axioms Boltzmann.Molecule.MoleculeData.toy_detached_lower_components_card_le_crossingCount
+#print axioms Boltzmann.Molecule.MoleculeData.toy_detached_lower_components_down_family
 #print axioms Boltzmann.Molecule.LayerData.toy_endpoints_injective_of_layer_forests
 #print axioms Boltzmann.Molecule.LayerData.toyConnectionAtoms_eq_middle_union_lower
 #print axioms Boltzmann.Molecule.LayerData.toy_direct_top_lower_bond_of_no_middle_atoms

@@ -1049,7 +1049,86 @@ Work continues on actual native layer-cut components and chronological
 cutting interfaces; arbitrary disconnected free pieces are not assumed to
 have the lower-closed line-path certificate.
 
+### Native layer components and charged DOWN runs (checkpoint 043)
+
+The native `layerCutMoleculeData` constructor provides the existing complete
+ordinary one-layer well-formedness certificate, including induced empty
+lines. `ToyLayerCutStructure` proves that actual atom naming preserves C
+and that source fullness survives all three original induced edge-form
+cases. An inherited fixed end is excluded only by the original `hfull`.
+No new raw molecule or carrier concept is defined.
+
+`ToyLayerCutNoTwo` transports the explicitly supplied original NoTwo
+property. A port at each target segment endpoint forces the target edge to
+be a retained original edge, excluding the synthetic empty branch. The four
+original endpoint memberships are proved separately through the actual
+port and atom naming maps before invoking `h104`. This is a transport of
+that premise, not a proof of general Proposition 10.4.
+
+For any original `LayerComponent`, `ToyLayerComponentClosure` proves that
+its actual inverse-atom-naming pullback is globally lower-closed inside the
+native one-layer cut. The existing free-piece theorem then supplies the
+complete oriented line-path certificate. `ToyLayerComponentConnected`
+proves nonemptiness from an actual component representative and transports
+original component paths to prove actual free-piece ov-connectivity. The
+original whole molecule need not have a globally lower-closed layer slice.
+Neither result assumes fullness, NoTwo, a forest or the desired path or
+connectivity certificate.
+
+`ToyLayerComponentDown.toy_layerComponent_down_exists` constructs an actual
+complete DOWN trace on this initially free temporal component. Every
+nonempty recorded output is elementary, and the actual unreversed
+`PieceIsFour` predicate holds at exactly one recorded pre-cut state. All
+required path, arity, acyclicity, fullness, connectivity and NoTwo facts are
+derived from the displayed original inputs and the preceding transports.
+There is no forest assumption in this one-Four result.
+
+`ToyLayerDetachedCount` bounds any finite family of original lower-layer
+components having no bond to the selected upper slab by the original
+`toyCrossingCount upper`. Each component is closed inside the actual closed
+slab. The existing source Clause B root-path theorem supplies a crossing
+line meeting that same component, and original same-line paths prove that
+the resulting actual map is injective. The statement also permits
+`lower = upper`; it does not require an upper atom on the chosen crossing
+line. No full, C, NoTwo or forest assumption is used for this count.
+
+`ToyLayerDetachedDown` chooses a dependent family of the proved actual
+component DOWN executions. Each execution first has its own exact Four=1
+identity; finite summation then gives total Four count equal to the supplied
+component cardinality, hence at most the unchanged original upper crossing
+count. The empty component family is included. This is a family of actual
+initial-component executions, not yet one whole-molecule chronological run.
+
+`ToyDetachedCrossData` proves that deleting these existing detached lower
+components leaves every original cross bond and every individual upper
+cross-bond fiber unchanged. Therefore the existing X and two-connection
+carriers are exactly unchanged. Original bond paths between surviving lower
+endpoints restrict to the closed complement, and paths in the complement
+are original paths, so lower-endpoint connectivity is equivalent in both
+directions. No count equality is used to infer any of these identities.
+
+The results concern initially free native temporal components. They do not
+reset fixed ends created by earlier asymmetric cuts, identify the raw free
+piece with a complete labeled MoleculeData carrying all original links, or
+assert the full chronological preprocessing of Definition 12.14. A separate
+pointwise original-port transport is still required before concatenating
+these component executions into that whole-molecule operation. The literal
+coefficient-one assertion of Proposition 11.24 remains separate and unclosed.
+
+Independent actual-carrier and count-injection reviews, production compiler
+records and frozen proof sources are retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-043`.
+
 ## Verification and commit records
+
+Checkpoint 043 adds eight production modules and nine explicit public names,
+for 359 Toy modules and 2,055 public declarations. Every new file passed
+trust-zero, warnings-as-errors, autoImplicit-false compilation. All preceding
+351 source hashes and strict records are unchanged. Both public registries
+and the umbrella include the new modules. Strict manifest SHA256:
+`b80956cd4a2c86a89448716371da285ea80aa161e4c32959507c70dddb085b87`.
+The integrated source is ready for complete `scripts/verify.sh` validation;
+the result and log hash will be recorded after that run.
 
 Checkpoint 042 adds three production modules and four explicit public names,
 for 351 Toy modules and 2,046 public declarations. Every new file passed
@@ -1319,7 +1398,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 351 production modules below declare 2046 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 359 production modules below declare 2055 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -1610,6 +1689,14 @@ Boltzmann.Molecule.RawIncidence.ToyProper.nearProper_refl
 Boltzmann.Molecule.RawIncidence.ToyProper.erase_external_without_neighbor
 Boltzmann.Molecule.RawIncidence.toy_lower_degree_cross_pair
 Boltzmann.Molecule.RawIncidence.ToyProper.cut_cross_pair
+```
+
+### ToyDetachedCrossData.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyDetachedCrossData.lean) | SHA256: `13487461a1cd1d1f4291348edc0651547573203f911f62596c3206b70392f57c`
+
+```text
+Boltzmann.Molecule.RawIncidence.toy_detached_removal_preserves_cross_data
 ```
 
 ### ToyDown.lean
@@ -2427,6 +2514,30 @@ Boltzmann.Molecule.ToyLayerChainFixture.main_root_top_cycle
 Boltzmann.Molecule.ToyLayerChainFixture.root_prefix_alternative
 ```
 
+### ToyLayerComponentClosure.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentClosure.lean) | SHA256: `63edc0e8a9eebd55a1ca6506abd11962cd527c6837f2bc091e667d10026fa84b`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_linePath
+```
+
+### ToyLayerComponentConnected.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentConnected.lean) | SHA256: `317a69d1ea1141ed238f16a5a440f8c152aa7f425d16a8c83d371468aef3c408`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_connected
+```
+
+### ToyLayerComponentDown.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentDown.lean) | SHA256: `e96425e547e7dd3376217296fcffc01669fdb37179a9e5a70ac38ad530abf720`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_exists
+```
+
 ### ToyLayerConnections.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLayerConnections.lean) | SHA256: `950ffb3b8486b90bb91baf574b5c050a275ed95d7f1b54af07494a61411cd37a`
@@ -2470,6 +2581,39 @@ Boltzmann.Molecule.LayerData.toyConnection_linesConnected_iff_component_eq
 ```text
 Boltzmann.Molecule.LayerData.toyConnectedCrossings_pruning_embedding
 Boltzmann.Molecule.LayerData.toyConnectedCrossings_card_le_pruned_add_twice_missing
+```
+
+### ToyLayerCutNoTwo.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerCutNoTwo.lean) | SHA256: `fb756fa2a3d77973ac2a08c630669144ca596ee415e78c42305204f4b82d8e9a`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerCut_noTwoOvSegments
+```
+
+### ToyLayerCutStructure.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerCutStructure.lean) | SHA256: `05fcf70d287da5e52447b26a6868318f5cf4cbeb00865e248aa29b7ddc2ab174`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerCut_isCMolecule
+Boltzmann.Molecule.MoleculeData.toy_layerCut_isFull
+```
+
+### ToyLayerDetachedCount.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerDetachedCount.lean) | SHA256: `9bbf6bf7b2d28f0ea7a19ae9c8352de2a7bfc299ddb4ce5305bf215bc0697b52`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_detached_lower_components_card_le_crossingCount
+```
+
+### ToyLayerDetachedDown.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerDetachedDown.lean) | SHA256: `95b48174d000aec38560b3e64e30bf98a7b6434cf936cc42f25518dfb49f1cc2`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_detached_lower_components_down_family
 ```
 
 ### ToyLayerEndpoints.lean
