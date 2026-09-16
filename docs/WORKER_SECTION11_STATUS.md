@@ -24,7 +24,9 @@ Checkpoint 041 strengthens this to the complete original cross-bond carrier:
 its cardinality plus two is at most v-star, so every subset is too small.
 Checkpoint 042 proves positive quantitative boundary bounds on the unchanged
 original carriers and selected maxima; it does not replace the missing
-unit-coefficient conclusion.
+unit-coefficient conclusion. Checkpoint 048 places the complete cross-bond
+deficit directly at the actual successive maxima, with the same source
+parameters and unchanged quantifier order.
 
 This is a checked countermodel to that finite structural implication.
 Checkpoint 038 constructed a complete actual associated topological reduction
@@ -1304,7 +1306,68 @@ atom. Literal coefficient-one Proposition 11.24 and generic Proposition 10.4
 remain unclosed. Evidence is retained in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-047`.
 
+### The original total cross deficit at the actual maxima (checkpoint 048)
+
+`ToyPathSelectedCrossDeficit.candidate_selected_totalCrossBonds_add_two_le`
+places the already proved complete cross-bond deficit directly on the literal
+successive choices of Definition 11.23. It keeps the same native candidate,
+parameter record, caps, bond orientation, C, C-prime, and size inequality.
+The first maximum and upper successor are the original functions; the lower
+maximum uses those exact earlier choices and the original v-star function.
+For every original lower-candidate nonemptiness proof, the conclusion is
+
+```text
+all original cross bonds at the selected lower/upper layers + 2
+  <= original v-star(previous, upper, lower).
+```
+
+The proof only rewrites the three existing choice equalities and applies
+the existing complete cross-bond deficit. The lower nonemptiness is proved
+independently by the computed singleton candidate set; it is not an upper
+atom or desired count assumption. In particular, the same hLower already
+returned by `candidate_selected_fixedScales_actual_source_realization` can
+be supplied directly. Its quantifier order, same source epsilon/tau, actual
+reduction, actual reader and explicitly conditional original-Q branch claims
+remain unchanged. No new physical contribution or whole-paper counterexample
+claim is made. The strict deficit concerns every original cross bond, before
+any choice of pairs or an entry map.
+
+Two independent source audits re-read the original definitions, Proposition
+10.4, printed pages 99--123, and the precise later selection/preprocessing
+context. No new applicable source condition excluding upper-empty root
+continuations was found. The original MU/MD carriers are correctly selected;
+the local MD/MU wording mismatch in the component-count paragraph does not
+reverse Definition 11.23. The previously read primary Alexander and BFK
+results give regularity and collision upper bounds, not compulsory upper
+incidence.
+
+The audits also settle the scope of the adjacent-preprocessing limitation:
+Section 12.14(ii) and the corresponding relative DOWN base are later,
+independent application obligations, not hypotheses or unfinished dependencies
+of literal 11.24. Its original proof explicitly uses an uncut slab. Checkpoint
+047 handles initially full components and prior remote deletions, not an
+adjacent-preprocessed base. Later component deletion or reassignment changes
+the original carrier and cannot prove the unchanged no-loss inequality.
+These later operations are not added as extra completion obligations for the
+user's locked printed pages 99--123.
+
+Thus the exact missing upper-incidence assertion remains explicit, and the
+opposite strict count on the current formalized finite source family now
+uses the actual successive maxima directly. Further derivation of the original
+coefficient-one inequality cannot use these same finite premises alone.
+General Proposition 10.4 remains unclosed; this is not an unproved NoTwo fact
+for the candidate, whose own NoTwo property is already proved. Evidence is in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-048`.
+
 ## Verification and commit records
+
+Checkpoint 048 adds one production module and one explicit public name,
+for 384 Toy modules and 2,102 public declarations. The new file passed
+trust-zero, warnings-as-errors, autoImplicit-false compilation. All preceding
+383 source hashes and strict records are unchanged. Both public registries
+and the umbrella include the new module. Strict manifest SHA256:
+`9d86988555c0f03fe0de27d7e5e25a6ee956a8da5ea2983d030f759a47104e35`.
+Full repository verification for this checkpoint is pending below.
 
 Checkpoint 047 adds five production modules and eight explicit public names,
 for 383 Toy modules and 2,101 public declarations. Every new file passed
@@ -1666,7 +1729,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 383 production modules below declare 2101 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 384 production modules below declare 2102 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -4613,6 +4676,14 @@ Boltzmann.Molecule.ToyPathSequence.candidate_label_one_line_cycle
 ```text
 Boltzmann.Molecule.ToyPathCore.reroot_allroot_descends_empty
 Boltzmann.Molecule.ToyPathCore.reroot_descends_all_labels
+```
+
+### ToyPathSelectedCrossDeficit.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathSelectedCrossDeficit.lean) | SHA256: `f76d47e26bc6b6e5387cc05765b4dc70ff8190823d4cd647b93caefe16935898`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_selected_totalCrossBonds_add_two_le
 ```
 
 ### ToyPathSequence.lean

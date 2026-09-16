@@ -1532,6 +1532,7 @@ import Boltzmann.Molecule.Cutting.ToyPathRootAlternatives
 import Boltzmann.Molecule.Cutting.ToyPathRootAlternativesEndpoints
 import Boltzmann.Molecule.Cutting.ToyPathRootCycle
 import Boltzmann.Molecule.Cutting.ToyPathRootDescent
+import Boltzmann.Molecule.Cutting.ToyPathSelectedCrossDeficit
 import Boltzmann.Molecule.Cutting.ToyPathSequence
 import Boltzmann.Molecule.Cutting.ToyPathSourceBoundary
 import Boltzmann.Molecule.Cutting.ToyPathSourceClauses
