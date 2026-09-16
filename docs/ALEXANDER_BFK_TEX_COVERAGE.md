@@ -19,17 +19,17 @@ on exceptional singular initial states are not a completion route.
 
 | Supplied statement | Current evidence and exact remaining work |
 |---|---|
-| BFK Theorem 1: optional hard-sphere reflections | `PhysicalFiniteTrajectory.collisionCount_le_bFKCollisionBound` proves the physical finite-path bound without nonoverlap; `not_nonempty_infiniteCollisionSequence` excludes infinite indexed events. Complete the explicit source carrier/convention audit, particularly zero-deflection contacts. |
-| BFK Theorem 2: cylinder billiards | Physical configuration reflections, cylinder support and finite path extraction are proved. Record an explicit source-level aggregation and exact finite/infinite path interpretation. |
-| BFK Lemma 1: common-cylinder nondegeneracy | Connected-component contraction and concrete uniform constants are in `BFKNondegeneracy`. Add exact coverage links in the final source audit. |
+| BFK Theorem 1: optional hard-sphere reflections | `PhysicalFiniteTrajectory.collisionCount_le_bFKCollisionBound` proves the physical finite-path bound without nonoverlap; `not_nonempty_infiniteCollisionSequence` excludes infinite indexed events. `BFK.exists_arbitrarily_many_zeroDeflection_contact_tags` now strictly proves that the literal non-strict algebraic contact/update rule alone allows arbitrarily many gratuitous tags with no velocity change. Genuine reflections, not these tags, are counted. The source aggregation below records the exact convention. |
+| BFK Theorem 2: cylinder billiards | Physical configuration reflections, cylinder support, actual finite path extraction, the finite bound and exclusion of infinite indexed reflections are proved. The source aggregation below separates finite paths, infinite sequences and arbitrary raw trajectories. |
+| BFK Lemma 1: common-cylinder nondegeneracy | Connected-component contraction proves `BFK.cylinder_nondegeneracy` with concrete positive constant `(2 * (N + 1)^2)^(-1)`, including empty obstacle graphs. See the source aggregation below. |
 | BFK Lemma 2: length comparison and strictness | Nonstrict comparison and strict interior versions are proved. The printed boundary strictness clause is formally refuted by `BFK.exists_twoParticle_boundary_strictness_counterexample`: a genuine two-particle radial reflection at `g` has equality. Its actual physical path, update, positive flights and velocity change pass strict compilation. The locked source is unchanged; the literal false clause is not marked proved. |
-| BFK Lemma 3: triangle excess | Closed-segment excess estimates with explicit constants are proved, including degenerate/endpoint cases. Confirm the exact correspondence, rather than inheriting the sketch's projection notation silently. |
+| BFK Lemma 3: triangle excess | `BFK.triangleExcess_le_mul_of_dist_le_infDist` proves the closed-segment comparison with factor `(1 + C)^2`, including degenerate and endpoint cases. It does not use the sketch's unjustified identification of supporting-line projection distance with segment distance. |
 | BFK final block induction | Actual unordered collision words, complete blocks, suffix terms and numerical recurrence are proved. The source sketch's missing base/suffix terms are not copied as false formulas. |
 | Alexander preliminary collision-count lemma | Ordinary, E and generic constructed modified bounds exist. Source-exact prescribed and truncated counts still need their actual history/cluster constraints, not an unresolved oracle premise. |
 | Alexander (1): all listed dynamics exist AE | `modifiedDynamicsWellDefinedAE_of_dimension_diameter` gives actual construction and arbitrary-certificate uniqueness. `proposition45Part1Claim_of_context` still takes the existing context; complete the source-level concrete prescribed/truncated realization and semantics audit. |
-| Alexander (2): E/O coincidence and operator identity | Actual E separation and ordinary realization are proved. Complete the same-representative signed fiber operator identity, retaining the initial nonoverlap restriction and its measure convention. |
+| Alexander (2): E/O coincidence and operator identity | Actual E separation and ordinary realization are proved. `alexanderExtendedOriginalFlowOperatorReal_ae_eq` strictly proves the same-invariant-E signed fiber operator equals the actual backward original group pullback, zero-extended from the literal non-strict nonoverlap carrier, in ambient volume for every supported real input. No integrability premise is needed. Null images of BOTH actual maps justify the comparison. |
 | Alexander (3): E flow and signed operator semigroup | Actual reverse-word decoding, construction from the exact collision carrier, finite fibers, and the signed all-preimage semigroup have passed strict compilation. The same invariant E representative is used throughout. No summability premise is inserted. No semigroup is asserted for history-dependent truncated dynamics. |
-| Alexander (4): E/truncated transfer integral preservation | Actual E zero/one and finite-word recognition, exact local image-volume laws, a countable conull open chronology cover and global AE measurability now pass strict compilation. All-certificate raw forward words, including time-zero collisions, prove null images and signed input-AE congruence for the SAME invariant E representative. Signed integrability, disjoint measurable refinement, the exact all-preimage integral identity and the truncated analogue remain. Invariant E and computational modified fibers are not identified merely by AE equality. |
+| Alexander (4): E/truncated transfer integral preservation | `integrable_integral_alexanderExtendedInvariantFlowOperatorReal` strictly proves signed integrability and the exact all-preimage integral identity for the SAME invariant E representative on full ambient volume. Its disjoint measurable refinement, actual Jacobians, finite fibers and null images are derived, not assumed. The source-exact truncated analogue remains. Invariant E and computational modified fibers are not identified merely by AE equality. |
 | Alexander (5): truncated cluster/recollision bounds | Existing `Definition43` interfaces expose unresolved history-local C-reduction semantics and atom-count/particle-line notation. Construct the genuine dependency or prove an exact obstruction; never accept the bound itself or arbitrary oracle soundness as a new premise. |
 
 ## Active implementation sequence
@@ -41,22 +41,69 @@ on exceptional singular initial states are not a completion route.
 2. Use the proved BFK bound to obtain finitely many possible words and
    hence finite actual E fibers, including incoming/time-zero collisions.
    This step and the actual signed E semigroup have passed strict compilation.
-3. E physical finite-word domains now have actual recognition, local
+3. E physical finite-word domains have actual recognition, local
    image-volume laws and a proved countable conull open cover. Global E
-   AE measurability and SAME-representative null images and signed input-AE
-   congruence pass strict compilation. Next construct the disjoint
-   measurable refinement and prove signed integrability and the integral
-   statement for that SAME map, then the source-exact truncated analogue.
+   AE measurability, SAME-representative null images, signed input-AE
+   congruence, disjoint measurable refinement, signed integrability and
+   the exact integral theorem now pass strict compilation. The supported
+   signed E/O identity also passes. Next is the source-exact truncated analogue.
    Countable smooth covers alone do not prove measurable selection for
    an arbitrary governing rule.
-4. Complete the source-exact truncated/prescribed semantic invariants and
-   the BFK auxiliary/source audit. Counterexamples must be distinguished
+4. Complete the source-exact truncated/prescribed semantic invariants.
+   The BFK source aggregation below distinguishes the proved corrected
+   count theorem from source defects. Counterexamples must be distinguished
    from proved corrected statements and unfinished main conclusions.
 
-The seven-module actual-fiber checkpoint passes nine actual-path strict
-checks, seven individual real builds, exact-once registration and all ten
-unchanged full-verification gates. Its 37 new public declarations and all
-source hashes are inventoried; immutable validation evidence is retained
-in the source/handoff record. Future drafts are not verified theorems until
+The ten-module signed E checkpoint passes twelve actual-path strict checks,
+ten individual real builds, exact-once registration and all ten unchanged
+full-verification gates. Its 23 new public declarations and all source
+hashes are inventoried; immutable validation evidence is retained in the
+source/handoff record. Future drafts are not verified theorems until
 their own checks pass. The ten-minute heartbeat is active for this FULL
 objective and must not stop at this incremental checkpoint.
+
+## BFK source aggregation and counting convention
+
+Theorem 1's literal pair update is exactly the specular reflection of the
+Euclidean configuration velocity in the actual cylinder normal, by
+[`configurationCollision_eq_reflection`](../Boltzmann/HardSphere/BFKHardSphereReflection.lean#L130).
+The cylinder is `norm (x i - x j) <= 1`; its actual unit outward normal
+has entries `omega / sqrt 2` and `-omega / sqrt 2`. The proved support
+inequality includes boundary points. Reversing the unordered pair and the
+normal preserves the update. Thus the finite physical trajectory carrier
+used for the count is the same sphere/cylinder reflection geometry, not an
+abstract word equipped with a bound. Positive flight durations order the
+events, and actual velocity changes exclude identity tags. The count
+theorem even permits another unselected cylinder at a reflection point;
+the source's no-multiple-boundary restriction is not needed in that
+stronger finite-path estimate.
+
+For finite paths, the capstone is
+[`PhysicalFiniteTrajectory.collisionCount_le_bFKCollisionBound`](../Boltzmann/HardSphere/BFKCollisionBound.lean#L42).
+It assumes positive diameter and the actual physical laws, not nonoverlap,
+unit speed, a finite-word decoding assumption or a bound. For infinitely
+many chronologically indexed reflections,
+[`not_nonempty_infiniteCollisionSequence`](../Boltzmann/HardSphere/BFKCollisionBound.lean#L95)
+extracts every finite prefix and contradicts the uniform bound. It includes
+positive flights accumulating in finite time. These statements do not
+identify an arbitrary raw path with such data by definition: the raw
+trajectory extraction and finite-horizon/global carrier theorems listed in
+the [source architecture record](ALEXANDER_BFK_FORMALIZATION.md) retain
+their own exact free-flight and regularity hypotheses. In particular,
+discreteness alone is never called local finiteness.
+
+The auxiliary results used by the finite count are
+[`cylinder_nondegeneracy`](../Boltzmann/HardSphere/BFKNondegeneracy.lean#L196),
+[`triangleExcess_le_mul_of_dist_le_infDist`](../Boltzmann/HardSphere/BFKTriangleExcess.lean#L54),
+the nonstrict and strict-interior path-length comparisons in
+[the reflection module](../Boltzmann/HardSphere/BFKReflectionLength.lean),
+and the actual encounter-pair/recurrence proof in
+[the finite collision bound](../Boltzmann/HardSphere/BFKFiniteCollisionBound.lean).
+The recurrence retains its successor and suffix terms. These corrected
+lemmas prove the collision capstone without the source's false universal
+boundary strictness clause. The two-particle radial counterexample and
+the zero-deflection tag countermodel are separate source audit results;
+neither is relabeled a proof of a false source statement. Therefore the
+corrected BFK collision theorem and this convention audit are complete,
+while literal proof of EVERY sentence of the unchanged BFK.tex is
+impossible and is not claimed.

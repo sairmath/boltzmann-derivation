@@ -10,6 +10,81 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Verified signed E integration continuation after `9b1dff8`
+
+The actual E regularity checkpoint is committed and pushed as
+`9b1dff876af82b021f8f5b5b0d0eaabd2bf2081c`, with exact remote confirmation
+and both identities `sairmath <math@sair.foundation>`.
+The continuation contains ten new modules and 23 explicit public
+declarations. All ten pass strict actual-path compilation on their current
+source bytes, including the physical E signed integral, actual E/O signed
+comparison and zero-deflection source countermodel. Registration is exact
+once in the 246-module, 1,411-declaration task inventory. All twelve strict
+actual-path checks, all ten individual real builds and the unchanged full
+ten-check gate passed. The gate exited zero in 334.158 seconds: 10,291 build
+jobs, 1,635 modules, 1,636 trust-audited Lean files, 3,392 internal import
+edges, 10,636 axiom-audited declarations using only the three permitted
+standard axioms, and 12,789 blueprint declarations. The absent optional
+examples target was explicitly skipped. The immutable
+[strict checks](ALEXANDER_BFK_FULL_TEX_SIGNED_STRICT.json) and
+[individual builds](ALEXANDER_BFK_FULL_TEX_SIGNED_BUILDS.json) have hashes
+`750ed186051507ea4bdcdc842e72de69ade1dd968c6b3cdae230507148a32369`
+and `b5077a14be3735007c6545cf3488383f491afc518175876b8edb110887084d95`.
+The verbatim [verification log](ALEXANDER_BFK_FULL_TEX_SIGNED_VERIFY.log)
+and [runner result](ALEXANDER_BFK_FULL_TEX_SIGNED_VERIFY.json) have hashes
+`645a34ed326e13ecb54ce68d721777592f2fb6ccfc31202e90ff6cdd29a2a8df`
+and `359197524f797d810aeb53821ed2dca0e4f0509db9ecf0bb57f558a3786e00c3`.
+Every retained check matches unchanged final source bytes. This is a scoped
+incremental delivery as author and committer
+`sairmath <math@sair.foundation>`, not full supplied-TeX closure.
+
+The conull open chronology cover is refined into genuinely disjoint
+MEASURABLE source sets, with a measurable null hull of the actual E
+exceptional set removed. On each source the SAME invariant raw E map
+agrees pointwise with its geometric word. Its actual derivative,
+injectivity and unit absolute Jacobian therefore hold on that source.
+Different source branches may have overlapping images; all multiplicities
+are retained by an explicit equivalence of the actual sigma fiber carrier.
+BFK-derived finite fibers give signed pointwise summability. Local change
+of variables computes each norm integral, and summability of these norm
+integrals proves global integrability before the signed integral identity.
+Actual null-image preservation removes the omitted null source. The final
+physical theorem takes only finite labeled Euclidean configuration space,
+`2 <= d`, positive diameter, a nonnegative fixed time and an integrable
+real input. It does not accept a partition, Jacobian, summability, finite
+fiber or measure-preservation premise. Initial overlaps remain allowed.
+
+The E/O continuation keeps the literal NON-STRICT nonoverlap source and
+the input's vanishing outside that source. The ordinary operator is the
+actual backward real-time group map on this carrier, zero-extended to
+ambient space. Exact original group inversion and restricted-volume
+preservation prove ambient null images for its SAME raw representative;
+the stationary complement is handled separately and is never certified.
+The fiber comparison requires null images for BOTH maps, not only their
+AE agreement. Equality is in ambient volume, with no integrability
+restriction on the supported real input; actual E fibers are finite.
+
+The BFK source-convention countermodel uses two touching particles
+translating with the same nonzero velocity. For every finite tag count it
+gives strictly ordered positive contact times satisfying the printed
+non-strict incoming sign and exact update formula. Every update is the
+identity, so these are NOT velocity-change events. This distinguishes an
+unbounded count of gratuitous zero-deflection tags from the proved BFK
+bound on actual reflections. The earlier boundary-strictness counterexample
+and strict-interior correction remain unchanged.
+
+The full supplied-TeX objective is still OPEN. The main remaining work is
+source-exact truncated/prescribed history and cluster semantics, the
+truncated signed integral analogue, and its source-level semantic audit.
+The BFK source aggregation is now recorded in the coverage ledger.
+The existing arbitrary C-reduction oracle and the printed
+atom-count/particle-line discrepancy are not resolved by the new analytic
+kernel. Nor are the old total-realization specifications inhabited on
+singular states: the conclusions use actual regular-domain representatives.
+All ten new source files are task-owned; protected parallel paths, both
+locked TeX files and `scripts/verify.sh` are unchanged. The heartbeat stays
+active for the full objective.
+
 ### Verified actual E branch continuation after `29590af`
 
 The previous chronology checkpoint is committed and pushed as
