@@ -239,6 +239,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderTruncatedHistoryGate.lean` | `f486aa613e7d8d3db8d8d59395cb0337c65ad65a44dd10a711f11fc2a9503bcf` |
 | `AlexanderTruncatedHistoryWindow.lean` | `df03ac9b45b2e186a494fff924af1f255571da057c17bdeea0667ae6a80505d2` |
 | `AlexanderTruncatedPhysicalBounds.lean` | `8a47c4c93e3e984cae7e0ded501a1805ff17f4c22f3572d01fd3bb409a79fa99` |
+| `AlexanderTruncatedUnconditionalBound.lean` | `e9d0471c78193c4403e99fc526b4c0d767ae4330381b91e8f1322472d38db635` |
 | `AlexanderTwoSidedRegularSet.lean` | `7eb81908f455c6ba1fe828ac1010f47906bff43d03226c4e90a936a2d41cef0f` |
 | `AlexanderVelocityReversalMeasure.lean` | `b4172ea916abbd41c20e7de55ac05e9db9c2440364d094c276eb626014cfc34b` |
 | `AlexanderWellDefinedness.lean` | `9e523b276b08fb77b677a7d6814630230fdeffa5e651facd365a6086a166c676` |
@@ -2209,6 +2210,12 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedWord_cluster_bounds` — [source](../Boltzmann/HardSphere/AlexanderTruncatedPhysicalBounds.lean#L47)
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedCollisionCount_le` — [source](../Boltzmann/HardSphere/AlexanderTruncatedPhysicalBounds.lean#L59)
 - `Boltzmann.HardSphere.ae_alexanderTruncatedHistory_collisionCount_le` — [source](../Boltzmann/HardSphere/AlexanderTruncatedPhysicalBounds.lean#L87)
+
+## AlexanderTruncatedUnconditionalBound.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedFiniteSubset_collisionCount_le` — [source](../Boltzmann/HardSphere/AlexanderTruncatedUnconditionalBound.lean#L31)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedCollisionCount_le_without_exceptionalPremise` — [source](../Boltzmann/HardSphere/AlexanderTruncatedUnconditionalBound.lean#L70)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_truncatedWord_with_cluster_bounds` — [source](../Boltzmann/HardSphere/AlexanderTruncatedUnconditionalBound.lean#L89)
 
 ## AlexanderTwoSidedRegularSet.lean
 

@@ -10,6 +10,62 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Unconditional collision-carrier strengthening after `9309d55`
+
+The seven-module history checkpoint is committed and pushed as
+`9309d554c61604f4e174600e3aa6c0df6101fc1e`, with exact remote confirmation
+and both identities `sairmath <math@sair.foundation>`.
+`AlexanderTruncatedUnconditionalBound` strengthens its collision conclusion:
+for EVERY actual certificate of the concrete history rule, global collision
+finiteness and the `N - 1 + Gamma * N` bound follow with only `1 <= Lambda`.
+No exceptional-set avoidance, BFK bound, or finite-carrier premise is used.
+This does not assert existence of certificates at singular initial states.
+
+The proof first bounds every finite subset of actual collision times. At
+its latest event the actual governing iff supplies the preceding finite
+history word. Discreteness at that actual event supplies a right gap, so
+the event is appended. The genuine event equivalence injects the original
+finite subset into this physical word. The already proved cluster
+induction bounds the word. An infinite collision set would contain a
+finite subset with one more element than the bound; only after ruling
+that out is `ncard` used. Every finite-time observation then obtains an
+actual word and its proved cluster bounds without a regular-initial-state
+premise. The actual physical and incoming-time conventions are unchanged.
+
+This strengthening does not close the remaining C-molecule comparison,
+prescribed source constraints or history-dependent global signed integral.
+Those remain active implementation work, without a request for user input.
+All three actual-path strict checks pass on matching source bytes with
+trust zero, warnings as errors and automatic implicit variables disabled.
+The individual real build passes. The unchanged full ten-check gate exits
+zero in 219.608 seconds: 10,300 build jobs, 1,644 modules, 1,645 trust-audited
+Lean files, 3,409 internal import edges, 10,701 axiom-audited declarations
+and 12,854 blueprint declarations. Only `Classical.choice`, `Quot.sound`
+and `propext` occur; the absent optional examples target is explicitly
+skipped. The task inventory contains 255 modules and 1,476 explicit public
+declarations, with each of the three new declarations registered once.
+Immutable evidence is retained in the [three strict checks](ALEXANDER_BFK_TRUNCATED_GLOBAL_STRICT.json),
+[individual build](ALEXANDER_BFK_TRUNCATED_GLOBAL_BUILDS.json),
+[verbatim verification output](ALEXANDER_BFK_TRUNCATED_GLOBAL_VERIFY.log)
+and [runner result](ALEXANDER_BFK_TRUNCATED_GLOBAL_VERIFY.json).
+
+The next bounded translation step is physical chronology recognition:
+use `alexanderTruncatedHistoryGoverningProperty_eq_true_iff` to identify
+the enabled-contact locus on an actual word, and
+`ActualBackwardCollisionWord.extendObservation` to keep that word along
+an event-free flight. For a window starting after time zero, retain the
+earlier word and the actual absolute clock; do not apply the E-certificate
+restart theorem to a history-dependent rule. Actual free-flight endpoint
+data in `BFKRawTrajectoryExtraction` and velocity continuity at a
+noncollision endpoint provide the relative free-shear formula. After
+zero/one-window recognition, build the countable chronological cover and
+measurable refinement for the SAME `alexanderTruncatedHistoryRegularRealization`.
+The existing modified-flow finite-fiber and null-image theorems and signed
+partition-integration kernel can then be consumed directly. C-molecule
+carrier/rank comparison and the prescribed-history constraints remain
+separate, explicit source obligations; no protected parallel module needs
+to be edited to proceed with recognition.
+
 ### Autonomous translation continuation after `bb20d41`
 
 Implementation no longer waits for the user to repair the old history
