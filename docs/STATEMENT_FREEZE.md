@@ -23386,6 +23386,206 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 466: all-component event preservation and certified incoming cutoff (2026-09-16)
+
+Based on verified C465 `c4580950b2d0de8a275a189e13d1378b908cc8bd`.
+The actual one-collision component bounds now cover EVERY original
+molecule component, including isolated empty lines. Separately,
+the literal incoming continuation is proved to satisfy the
+pointwise differential equation at its cutoff and is genuinely
+certified under an explicit AUXILIARY cutoff governing rule.
+
+Source map and exact implementation bridges:
+
+- C1360, `Boltzmann/Combinatorics/MultigraphUnaffectedComponentInsertion.lean`:
+  for an old component containing neither inserted endpoint,
+  the actual vertex equivalence is the identity; old edges retain
+  their identities under Some and the new None edge is proved
+  absent. Endpoint commutation gives a genuine local subgraph
+  isomorphism. Vertex/edge counts and local rank are unchanged,
+  including isolated components, loops and parallel edge IDs.
+- C1361, `Boltzmann/HardSphere/Definition43PreEventAllComponentBounds.lean`:
+  split each actual physical vertex by whether its new owner
+  is the affected owner. C1356 handles the affected case;
+  C1360 handles the complement after BOTH old-owner exclusions
+  are derived. Explicit prior bounds are retained on every old
+  particle-owned component. Rank works under both original
+  readings; vertex count uses particleLineCount only.
+- C1362, `Boltzmann/HardSphere/Definition43ActualAllComponentBounds.lean`:
+  every original prefix-view component contains an actual
+  physical owner, proved by original edge ownership and the
+  physical-label equivalence; the zero branch is the identity.
+  BOTH actual positive reductions, physical agreements and the
+  actual terminal pair feed C1358's fixed-vertex isomorphism.
+  Actual component vertex/rank maps then give size AND rank
+  bounds for EVERY original post-view component. This is a
+  conditional one-step result, not full chronological induction.
+- C1363, `Boltzmann/HardSphere/CertifiedFreeContinuationPointwiseFlight.lean`:
+  actual finite strict-past collisions provide a last free cell
+  for positive cutoff. The original differential law integrates
+  there, and position continuity plus velocity LEFT continuity
+  identify its incoming endpoint. The literal continuation is
+  ONE affine orbit across the cutoff. This gives its exact
+  real-time within-Ici-0 derivative at and after that cutoff.
+  Cutoff zero is direct. Original terminal collisions are allowed;
+  original outgoing values are not replaced by incoming ones.
+- C1364, `Boltzmann/HardSphere/CertifiedCutoffGoverningContinuation.lean`:
+  define the auxiliary rule to equal Pro STRICTLY before the
+  cutoff and false at/after it. Strict-past collision locality,
+  exact incoming history locality and derivative-germ transport
+  supply its certificate fields before the cutoff. The proved
+  collision exclusion and C1363's pointwise law supply them
+  thereafter. Dimension, diameter, initial configuration and
+  literal continuation are preserved. This is a NEW explicit
+  auxiliary rule, not future compatibility with the original Pro.
+
+Locked source: arXiv:2408.07818v3, equation (1.3), Definitions
+3.7--3.8 and 3.13, Definitions 3.15--3.17 with Remark 3.16 and
+Footnote 6, Definition 4.3/equation (4.2), Proposition 4.5(5),
+and Appendix A, printed pages 25--30, 35 and 186--188.
+Auxiliary graph/cutoff constructions are proved implementation
+tools; no paper definition is weakened or silently replaced.
+
+Exact inventory: **24 public = 5 DEF + 19 THM**.
+There are **3 private THM**: the local endpoint projection,
+actual last-cell affine reader, and derivative-germ transfer.
+All 24 public names are appended exactly once to BOTH registries.
+Production freeze: **860 lines / 45,641 bytes**, five modules.
+Promotion changes ONLY imports: C1361 +12 bytes, C1362 +9 bytes,
+C1364 +9 bytes; C1360 and final C1363 are byte-identical to scratch.
+
+| Module | Lines | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| C1360 MultigraphUnaffectedComponentInsertion | 228 | 11784 | `f8a868e1bde98249e6e6cb106efbfa66d7533b5314f41492614f5c244db683ee` |
+| C1361 Definition43PreEventAllComponentBounds | 136 | 6938 | `099f7da5fe5f945c67fd362593313b8e02288b177ed1dda9fc0888501641c746` |
+| C1362 Definition43ActualAllComponentBounds | 147 | 8094 | `6bcb1d2638def1b57daead6d257f8b84c383a3380a665ae461aa393a51d47434` |
+| C1363 CertifiedFreeContinuationPointwiseFlight | 184 | 9935 | `60b3e343e5ad2ca949fbda4b0de27e01c38dd8c0a4f4d5020dd314f6365df765` |
+| C1364 CertifiedCutoffGoverningContinuation | 165 | 8890 | `6d098f0b0e2329797aadf817174fbb72df9aa97db956633c377625280a0649b8` |
+
+Public declarations, in registry order:
+
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.componentOf_insertEdge_eq_iff_of_unaffected`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.edgeInComponent_insertEdge_some_iff_of_unaffected`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.not_edgeInComponent_insertEdge_none_of_unaffected`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.componentVertexEquivInsertEdgeOfUnaffected`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.componentVertexEquivInsertEdgeOfUnaffected_apply_val`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.componentVertexEquivInsertEdgeOfUnaffected_symm_apply_val`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.componentEdgeEquivInsertEdgeOfUnaffected`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.componentEdgeEquivInsertEdgeOfUnaffected_apply_val`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.componentEdgeEquivInsertEdgeOfUnaffected_symm_apply_val`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.componentSubgraphInsertEdgeIsoOfUnaffected`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.card_componentVertex_insertEdge_of_unaffected`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.card_componentEdge_insertEdge_of_unaffected`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.circuitRank_componentSubgraph_insertEdge_of_unaffected`
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_positive_preEvent_insertEdge_allRanks_le`
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_positive_preEvent_insertEdge_allVertexCards_le`
+- `Boltzmann.HardSphere.definition43ComponentOfParticle_surjective`
+- `Boltzmann.HardSphere.definition43Positive_actualTerminal_allComponentBounds_of_freeContinuationGate`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.freeFlightAt_historyFreeContinuation_of_ge`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.freeFlightAt_historyFreeContinuation_terminal`
+- `Boltzmann.HardSphere.cutoffGoverningProperty`
+- `Boltzmann.HardSphere.cutoffGoverningProperty_of_lt`
+- `Boltzmann.HardSphere.cutoffGoverningProperty_of_ge`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.historyFreeContinuationCutoff`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.historyFreeContinuationCutoff_trajectory`
+
+Verification and exact repair provenance:
+
+- ROOT 63106 was ACTUALLY REAPED with exit 0: C1360--C1362
+  strict scratch compiles all had EMPTY logs.
+- ROOT 70200 was ACTUALLY REAPED with exit 1 on C1363:
+  EqOn beta reduction, missing id_eq simplification, terminal
+  history reduction after the zero-case rewrite, and explicit
+  velocity-projection simplification were the four issues.
+  The proof-only repair changes 179 lines/9,754 bytes, SHA
+  `8c2248f8fcf477d4c75ccb36c3e3270f1b829e57359a9c7f73801bdb39ac324e`,
+  to 184 lines/9,935 bytes. Reversing those exact four edits
+  recovers the original hash; no statement, premise or import
+  changed. ROOT 82829 was ACTUALLY REAPED with exit 0 and
+  an EMPTY retry log.
+- ROOT 38785 was ACTUALLY REAPED with exit 0: C1364 strict
+  scratch compiled with an EMPTY log, without source repair.
+- ROOT 6513 was ACTUALLY REAPED with exit 0: the ENTIRE
+  existing umbrella plus all five scratch modules compiled
+  with an EMPTY log, checking global names and integration.
+- ROOT 1209 strictly compiled all five production modules and
+  the generated umbrella; it was ACTUALLY REAPED with exit 0,
+  six EMPTY logs. Individual compiles used trust zero,
+  warnings as errors and autoImplicit false.
+- Independent FULL source/API QA covered each source and C1363's
+  exact repair delta: literal carriers, all-component quantifiers,
+  genuine local maps, finite-event gap, incoming real-time
+  derivative, auxiliary rule and every certificate field.
+  Initial staged gates and immutable packet QA follow; their
+  as-yet-unrun outcomes are not asserted here.
+
+Frontier and nonclaims:
+
+The one-step component bounds retain the ORIGINAL supplied
+incoming-continuation pre-gate, BOTH actual reductions and all
+prior component bounds. Reduction existence, equality to the
+selected governing oracle and full chronological induction remain
+open. The actual original terminal edge is never discarded.
+C464's post-event particleLineCount graph-only obstruction and
+the printed atom-count insertion-plus-one issue are unchanged.
+Neither is asserted as a formalized physical counterexample or
+paper refutation, and neither reading is silently changed.
+
+The cutoff certificate obeys the explicit auxiliary rule, NOT
+the original Pro in its future. Next use it to remove unnecessary
+future governing agreement from finite-history uniqueness, and
+derive local pointwise integration for candidate histories.
+Global admissibility has not been replaced by the local
+AdmissibleTrajectoryOn predicate. No finite-word source converse,
+selected event-code, raw T-map measurability or new initial-data
+existence is proved. C457 retains actual AE-measurability;
+finite uniqueness is not infinite-history uniqueness; fixed-query
+AE is not event-time AE, and countability is not summability.
+
+No numbered main result is newly closed. Actual-molecule construction,
+prescribed support measurability, legacy RAW/operator migration,
+distinct PAPER multiplier, physical (5.14)/(5.59), truncation
+isolation, prefix-rule restriction, Footnote-6 history,
+every-permutation compatibility, single-root covariance, full
+(5.61), quantitative (5.46), Proposition 5.16, first-layer,
+C-only/new-boundary, fixed-end/sign and original Bol-seminorm/
+Step-3 d <= 4 remain. Alexander/BFK are explicit inputs, never
+axioms; ordinary BFK does not supply modified subcollection
+bounds. All external worktrees and the unrelated work-split edit
+are untouched. No merge/push.
+
+Post-preflight immutable receipt:
+
+The initial staged packet was `26da72ec3702509d95bd679d8cfd83b9047d72b1`
+on unchanged C465 `c4580950b2d0de8a275a189e13d1378b908cc8bd`.
+ROOT 11495 was ACTUALLY REAPED with exit 0 before this receipt.
+The ten-gate log is 651 lines / 57,778 bytes, SHA-256
+`2e3d3ae6d4631ce23692e04446ef8c63bfb2b098d3763daf7b055c0772410aca`.
+All checks passed: 10,869 build jobs; 2,213 modules; 2,214 Lean
+files; 4,609 internal import edges; 14,860 axiom-audited and
+17,013 blueprint declarations; 19 English documents; 381 linked
+documents with 11 local links. The absent Examples target was
+explicitly SKIPPED, not compiled.
+
+Independent immutable QA matched all 12 saved paths, five source
+freezes, exactly 24 additions to each registry and five umbrella
+imports. The four initial sections including separators were
+identical: 168 lines / 10,413 bytes, SHA-256
+`69d37c7cef9bec83764ea1c35af31d35dbd497eb4a841914e6cfaad4b57b0983`.
+Removing each section and restoring only the current CC frontier
+recovers all historical bytes. The protected work-split stays
+the sole unstaged edit (+41/-0), SHA-256
+`70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+All three external worktree baselines and status sets are unchanged.
+The bounds remain conditional one-step bounds; the cutoff certificate
+obeys the explicit auxiliary rule, not the original Pro in its future.
+
+This receipt changes ONLY the four identical C466 sections.
+No Lean, registry, freeze, current frontier or historical content
+changes. Final gates must run on the receipt tree, be ACTUALLY
+REAPED, and pass a fresh independent post-REAP guard before a
+local-only checkpoint. No final outcome is preclaimed.
+
 ## CYCLE 465: exact first-event criterion and actual terminal-component bounds (2026-09-16)
 
 Based on verified C464 `2f37d4dbbf969224daebe38d95a92d4a0bbecbf9`.
