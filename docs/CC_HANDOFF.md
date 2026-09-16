@@ -7,41 +7,46 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
-C440, based on verified C439 `220ecc9`, closes the physical-query
-attachment of finite-contact null images. An actual weak chronological
-schedule and STRICT-past cut read the original frontier's incoming edge
-time cell. The physical query may be zero, terminal, or exactly an event;
-unrelated ties remain allowed. No strict time-domain or regularity premise
-is added.
+C441, based on verified C440 `ed19d91`, upgrades genuine finite-contact
+nullity to exact restricted-volume preservation for every fixed actual
+collision word. A measurable time selector is DERIVED from the existing
+strict incoming-radius graph and equals every actual contact witness.
+The collision map retains the original state-dependent time and normal.
 
-Actual physical label/free-flight charts preserve the FULL ordinary
-phase volume. A finite union over actual line/particle bijections gives
-null physical-query images of arbitrary physical initial null sets,
-simultaneously over every actual normalized C/O reduction at that fixed
-query. The same selected modified flow inherits this result ON its
-literal actual reduction support.
+The actual contact kernel gives outgoing domination. Collision followed
+by velocity reversal is an involution ON the incoming domain; pushing
+the same measure inequality twice gives equality, without subtracting
+infinite measures. The collision target remains the reversal PREIMAGE
+of that domain, not an assumed invariant domain.
 
-The existing bare and labeled associated transport operators consequently
-preserve multiplier AE equality on ONE output AE set before ALL densities
-and both supported-series proofs. Unsigned and signed conclusions hold
-together, with the original indicator and overlap sign. No L1 law or
-universal raw summability is assumed. This does NOT remove the indicator
-or give AE substitution for the distinct raw PAPER operator.
+Exact original two-line/complement charts lift this identity to ALL lines.
+The actual branch has inverse reversal--collision--reversal. Finite words
+compose on their exact nested source/target sets; both maps and domains
+are measurable, and restricted volume is preserved. A bidirectional
+theorem identifies source-admissible words with the ORIGINAL finite
+collision relation, including zero steps. No word-existence premise.
 
-Next construct the measurable genuine contact-time selector already
-implicit in the source contact kernel, then derive exact restricted
-volume preservation via actual velocity-reversal involution and kernel
-domination. State-dependent times and normals must remain literal.
-Unrestricted selected-flow coverage, actual measurable branch partition,
-source-prescription compatibility and the integral law remain open.
+Next derive a bounded word length from an ACTUAL reduction's atom count.
+Finite original labels and bounded words may then yield finite exact
+supported fibers and automatic associated-series summability. This is
+not yet proved. Chronological branch gates, measurable selected-flow
+coverage, source-prescription compatibility and the full integral law
+remain separate. C440's exact supported AE congruence does not remove
+the molecule indicator or transfer to the distinct raw PAPER operator.
+
+The new external worker owns actual E-separation persistence and its
+non-overlap corollaries under explicit Alexander regularity, on a separate
+C439-based worktree. BFK/Alexander may be explicit source-exact parameters,
+never project axioms or assumed E/T conclusions. Existing cutting workers
+remain separate. Root continues the collision/operator route.
 
 Physical (5.14)/(5.59), actual truncation isolation, prefix-rule restriction,
 selected uniqueness, Footnote-6 history, every-permutation compatibility,
 single-root covariance, full (5.61), quantitative (5.46), operator/L1 and
 Proposition 5.16 remain open. Preserve C-only/new-boundary scopes,
 first-layer decoder, fixed-end/sign and original Bol-seminorm/Step-3
-d <= 4 gaps. No numbered main-result closure. Preserve workers and the
-unrelated work-split edit. No push.
+d <= 4 gaps. No numbered main-result closure. Preserve the unrelated
+work-split edit. No push.
 ## Historical operational frontier: C371 (2026-09-14)
 
 C371 is a verified production milestone based on verified C370 `a7d3593`.
@@ -14674,6 +14679,254 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 441: actual restricted-volume collision branches and exact finite words (2026-09-16)
+
+Based on verified C440 `ed19d91103240ece4d0f00bc740503807855c563`.
+Every fixed finite word of genuine state-dependent strict C-contacts now
+defines a measurable partial equivalence preserving ordinary ALL-line
+volume between its EXACT source and target. Its implementation is bridged
+in both directions to the original existential-time finite collision
+relation. No supplied word, fixed normal, independent time selector or
+full-flow integral law is used. This is more than forward-nullity, but
+still not a measurable chronological partition of a chosen physical flow.
+
+Production source map and exact scope:
+
+- C1204, `Boltzmann/Molecule/ActualCollisionContactSelector.lean`:
+  the literal domain consists of phase pairs admitting a strict incoming
+  radius-epsilon contact. It is proved measurable as the preimage of the
+  actual incoming-radius embedding's measurable range. Function.extend
+  exposes the time construction already present in the radial-time
+  kernel proof, with a reader equal to EVERY genuine contact witness.
+  Measurability is derived, not assumed. The map is the SAME original
+  SerialOutput C at that selected time. Its zero-time totalization off
+  the domain makes no physical assertion. Collision followed by velocity
+  reversal preserves the domain, negates the selected time and squares
+  to identity THERE. Actual collision injectivity follows. Collision
+  alone is not asserted involutive; reversal invariance of the domain
+  is not assumed.
+- C1205, `Boltzmann/Molecule/ActualCollisionRestrictedVolume.lean`:
+  the original regular kernel is exactly the selected collision graph on
+  that domain and zero off it. Its already proved outgoing-volume bound
+  yields domination of the collision pushforward of restricted volume.
+  Reversal preserves global pair volume, and the proved reversed map
+  stays in the source domain, sharpening this to T_*mu <= mu. Applying
+  T again and its actual domain involution gives the reverse inequality.
+  No finite-mass cancellation or subtraction of infinite measures occurs.
+  A final restricted reversal gives the exact collision target measure
+  volume restricted to R-preimage(D), not volume restricted to D.
+- C1206, `Boltzmann/Molecule/ActualTwoLineCollisionRestrictedVolume.lean`:
+  the map is the literal double Function.update of two ordered DISTINCT
+  original lines. Explicit chart and conjugation readers retain every
+  complementary coordinate. Joint measurability and source injectivity
+  are proved. Pair restricted-volume preservation, product with identity
+  on the FULL original complement, and both actual chart restrictions
+  give the exact all-line restricted-volume identity. Only REFERENCE
+  volume factors; no actual input measure or null set is made independent.
+  Empty complements and lines with no atoms remain present.
+- C1207, `Boltzmann/Molecule/ActualCollisionBranchPartialEquiv.lean`:
+  the actual all-line branch's source, target, forward map and inverse
+  are explicit. The inverse is reversal--collision--reversal, with both
+  inverse identities derived through the SAME pair/complement chart.
+  Forward/inverse measurability, both measurable domains and restricted
+  volume preservation follow. The exact original collision-step relation
+  is iff membership in one such branch followed by its literal update.
+  Selector identity handles any original real contact time in the forward
+  direction; selector specification gives the actual contact in reverse.
+- C1208, `Boltzmann/Molecule/ActualCollisionWordBranch.lean`:
+  words list actual ordered distinct original line pairs and execute
+  head first. The empty word is identity on the entire original carrier.
+  PartialEquiv.trans retains precisely the successive definedness domain
+  and the inverse-described target. The private measure-composition proof
+  restricts both maps to the SAME middle intersection. The second inverse
+  identity is used only on its actual source; no global injectivity of
+  a totalized map is inferred. Induction gives measurable forward/inverse
+  maps, measurable exact source/target and restricted-volume preservation.
+- C1209, `Boltzmann/Molecule/ActualCollisionWordReachability.lean`:
+  every source-admissible word gives an original ReflTransGen path, and
+  every such finite path gives a source-admissible actual word with the
+  SAME endpoint. List induction and head induction preserve the actual
+  first update and rest-source membership. Zero steps are exactly the
+  empty word. This is a proved representation equivalence, not a new
+  finite-word existence assumption, chronology premise or carrier change.
+
+Source fidelity and boundaries:
+
+Locked arXiv:2408.07818v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Equations (1.14)/(7.3), Definitions 3.7--3.8 and 7.3, and Remark 3.24
+supply the genuine contact map and supported collision composition
+(printed pp. 6, 27--28, 33 and 64). Proposition 4.5(4), p. 35, and the
+complete Appendix A proof, pp. 186--188, use injective volume-preserving
+collision branches. C441 proves those properties for each fixed finite
+actual word on its exact definedness domain. It does not yet identify
+the paper's disjoint chronological open branches or prove they cover
+the supplied selected flow almost everywhere.
+
+The pair selector uses the original affine relative position and velocity.
+The all-line chart is the existing genuine finite-product equivalence with
+normalization one. Its target retains the original reverse-pair contact
+domain. Word maps have explicit exact nested domains and proved equivalence
+to the original relation. All contact times range over the reals; they are
+not sorted or silently restricted to a physical window. Positive dimension
+and diameter are retained exactly where the kernel estimate uses them.
+
+Six modules contain 1,011 lines / 55,104 bytes and exactly 43 public
+declarations: eight definitions and thirty-five theorems. There are four
+private declarations: C1204's literal graph definition, two C1207 geometry
+helpers, and C1208's measure-composition theorem. Other modules have none.
+Promotion changes only scratch imports, with byte deltas 0/+7/+7/+7/+7/+7.
+Both registries contain every exact public name once; the umbrella imports
+all six modules.
+
+Frozen production SHA256 values:
+
+- `Boltzmann/Molecule/ActualCollisionContactSelector.lean`: `b28d4173ab902fdc68d2e5a38730a5a9103dbd339ccd145a37e96f582081e038`
+- `Boltzmann/Molecule/ActualCollisionRestrictedVolume.lean`: `7ebfe1cdcff79e7521f9bc1a84fa789f5071c6b1902010df5269b8d9cd7a33ba`
+- `Boltzmann/Molecule/ActualTwoLineCollisionRestrictedVolume.lean`: `6db07a31ca17f3f5d06c8b67e188daf5063cd609e44fd7f72a42025589001d5b`
+- `Boltzmann/Molecule/ActualCollisionBranchPartialEquiv.lean`: `faffcebf3bb39c7f1b8630d7ec9453d92a3c4888e46fb3f9829e7720d1bb74aa`
+- `Boltzmann/Molecule/ActualCollisionWordBranch.lean`: `5253cfce8e4f54a0325c62dbcc1b4cff64e93c3488cd73cffd8488463514c802`
+- `Boltzmann/Molecule/ActualCollisionWordReachability.lean`: `e5438ec7bd5508ba16db712f2b1751c04cdc35b054ed72187e1add6a5d503128`
+
+Strict verification and conservative repair record:
+
+All strict checks use trust zero, warnings as errors, autoImplicit false
+and default resources. C1204 sequence 52723 and C1205 sequence 79225 were
+root-reaped exit zero with EMPTY logs. C1206 sequence 2902 was root-reaped
+exit one only on two domain-wrapper elaborations, the expected type of a
+complement projection, and an unexpanded local domain name. Naming those
+existing definitions and the intermediate projection fact adds three
+lines / 188 bytes; its maps, statements and hypotheses are unchanged.
+Repaired sequence 12487 was root-reaped exit zero with EMPTY log.
+C1207 sequence 67988 was root-reaped exit one solely because the set in
+a private membership change was an unresolved placeholder; C1208 did NOT
+run. Naming the original strict-contact domain adds one line / 52 bytes
+without changing any statement. Final sequence 84558 was root-reaped exit
+zero with EMPTY repaired-C1207, C1208 and C1209 logs.
+Every final scratch and both pre-repair originals are saved. Independent
+FULL source/API QA passed all six modules; both exact repair deltas were
+independently checked. Production sequence 81550 checked all six modules
+and the umbrella and was root-reaped exit zero with all seven logs EMPTY.
+Staged preflight, receipt-inclusive gates and fresh immutable ACK are
+required before checkpoint.
+
+Remaining frontier and independent allocation:
+
+Bounded collision words for actual reductions are NEXT, not a current
+C441 conclusion. The intended bound is the actual number of processed
+original atoms, skipping O identities and appending one actual C step.
+Together with finite actual label bijections this may yield finite
+indicator-supported flow fibers; no finiteness or universal summability
+of an unrestricted raw flow fiber follows. C440's public AE congruence
+still requires the two individual supported-series proofs.
+
+Chronological word gates, actual selected-flow finite-word coverage,
+measurable branch partitions, support measurability, source-prescription
+compatibility and the full L1 integral formula remain separate.
+The source PAPER multiplier and raw transport are not replaced by the
+associated molecule indicator. No boundary-relative conditional theorem
+is counted as a closed numbered paper result.
+
+The user requested another independent worker and explicitly permitted
+BFK/Alexander assumptions. A clean isolated worktree was prepared at
+`/Users/alan/Documents/lean/Boltzmann/boltzmann-worker-extended-separation`,
+branch `worker/extended-separation-eo`, verified base C439 `220ecc9`.
+The parent-level `WORKER_EXTENDED_SEPARATION_HANDOFF.md` assigns the real
+Remark-4.2 separation barrier, its single-exceptional-set Alexander
+specialization and non-strict D_N invariance. Actual E/O comparison is
+optional only after its stronger contact-trigger field is justified.
+These external results may be explicit exact parameters, never project
+axioms or a renamed package of assumed E/T conclusions. The user starts
+that worker and returns its commits for root review; no completion is
+claimed. Its files and both existing cutting worktrees are protected.
+
+Physical (5.14)/(5.59), actual truncation isolation, prefix-rule restriction,
+selected uniqueness, Footnote-6 history, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), operator/L1 and
+Proposition 5.16 remain open. Preserve C-only/new-boundary scopes,
+first-layer decoder, fixed-end/sign and original Bol-seminorm/Step-3
+d <= 4 distinctions. The unrelated work-split edit stays unstaged. No push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.definition73StrictIncomingContactDomain`
+- `Boltzmann.Molecule.measurableSet_definition73StrictIncomingContactDomain`
+- `Boltzmann.Molecule.definition73ActualCollisionContactTime`
+- `Boltzmann.Molecule.measurable_definition73ActualCollisionContactTime`
+- `Boltzmann.Molecule.definition73ActualCollisionContactTime_eq_of_contact`
+- `Boltzmann.Molecule.definition73ActualCollisionContactTime_spec`
+- `Boltzmann.Molecule.definition73ActualCollisionMap`
+- `Boltzmann.Molecule.measurable_definition73ActualCollisionMap`
+- `Boltzmann.Molecule.definition73ActualCollisionMap_eq_serialOutput`
+- `Boltzmann.Molecule.definition73TimeReversedActualCollisionMap`
+- `Boltzmann.Molecule.measurable_definition73TimeReversedActualCollisionMap`
+- `Boltzmann.Molecule.definition73TimeReversedActualCollisionMap_spec`
+- `Boltzmann.Molecule.definition73ActualCollisionMap_injOn`
+- `Boltzmann.Molecule.lintegral_definition73RegularContactKernel_eq_actualCollisionIndicator`
+- `Boltzmann.Molecule.map_definition73ActualCollisionMap_restrict_le_volume`
+- `Boltzmann.Molecule.measurePreserving_definition73TimeReversedActualCollisionMap_restrict`
+- `Boltzmann.Molecule.measurePreserving_definition73ActualCollisionMap_restrict`
+- `Boltzmann.Molecule.definition73ActualTwoLineCollisionDomain`
+- `Boltzmann.Molecule.definition73ActualTwoLineCollisionMap`
+- `Boltzmann.Molecule.measurableSet_definition73ActualTwoLineCollisionDomain`
+- `Boltzmann.Molecule.definition73ActualTwoLineCollisionMap_chart`
+- `Boltzmann.Molecule.definition73ActualTwoLineCollisionMap_eq_chart`
+- `Boltzmann.Molecule.measurable_definition73ActualTwoLineCollisionMap`
+- `Boltzmann.Molecule.definition73ActualTwoLineCollisionMap_injOn`
+- `Boltzmann.Molecule.measurePreserving_definition73ActualTwoLineCollisionMap_restrict`
+- `Boltzmann.Molecule.definition73ActualCollisionBranch`
+- `Boltzmann.Molecule.definition73ActualCollisionBranch_source`
+- `Boltzmann.Molecule.definition73ActualCollisionBranch_target`
+- `Boltzmann.Molecule.definition73ActualCollisionBranch_apply`
+- `Boltzmann.Molecule.definition73ActualCollisionBranch_symm_apply`
+- `Boltzmann.Molecule.measurable_definition73ActualCollisionBranch`
+- `Boltzmann.Molecule.measurable_definition73ActualCollisionBranch_symm`
+- `Boltzmann.Molecule.measurableSet_definition73ActualCollisionBranch_source`
+- `Boltzmann.Molecule.measurableSet_definition73ActualCollisionBranch_target`
+- `Boltzmann.Molecule.measurePreserving_definition73ActualCollisionBranch_restrict`
+- `Boltzmann.Molecule.definition73ActualCollisionStep_iff_exists_branch`
+- `Boltzmann.Molecule.definition73ActualCollisionWordBranch`
+- `Boltzmann.Molecule.definition73ActualCollisionWordBranch_source_cons`
+- `Boltzmann.Molecule.definition73ActualCollisionWordBranch_apply_cons`
+- `Boltzmann.Molecule.definition73ActualCollisionWordBranch_measurableData`
+- `Boltzmann.Molecule.measurePreserving_definition73ActualCollisionWordBranch_restrict`
+- `Boltzmann.Molecule.definition73ActualCollisionWordBranch_reachable`
+- `Boltzmann.Molecule.definition73ActualCollision_reflTransGen_iff_exists_word`
+
+C441 immutable staged verification receipt:
+
+- Verified base: `ed19d91103240ece4d0f00bc740503807855c563`.
+- Corrected initial staged tree: `23d35886132b15b4a7b80e8def667e568d98fb19`.
+- Exact staged scope: 13 files; six production modules, umbrella, two
+  registries and four English ledgers. Protected work-split edit excluded.
+- Strict production sequence 81550 checked all six modules and umbrella,
+  root-reaped exit zero with seven EMPTY logs and default resources.
+- Initial preflight 35956 passed its original tree `9b28b1ca`; independent
+  QA caught an unsupported NEGATIVE documentation assertion about
+  domain reversal. It was corrected identically in four ledgers to say
+  reversal invariance is NOT ASSUMED. No source or theorem changed.
+  That old gate run is not used as evidence for the corrected tree.
+- Corrected preflight session 19528 was root-reaped exit zero, ending
+  `All local verification checks passed.`
+- Corrected log: 645 lines / 57,288 bytes, SHA256
+  `3de525f145c814aacd12cc9c59eba5456c61f88cd387f55a67c3a3721ca3417b`.
+- Build: 10,715 jobs. Umbrella: 2,059 modules. Trust: 2,060 Lean files.
+  Import graph: 4,274 edges. Axiom audit: 14,231 declarations, using only
+  Classical.choice, Quot.sound and propext. Blueprint: 16,384 declarations.
+- English check: 19 files. Documentation links: 381 files / 11 local links.
+  The missing optional Examples target was explicitly SKIPPED, not compiled.
+- Independent corrected immutable source/API/repair/documentation QA ACK
+  passed, including exact census, registry and import-only promotion checks.
+- Corrected four sections: identical 214 lines / 13,889 bytes, SHA256
+  `04bf8efaeba552cf69e677f52fad6e4d5f6ba2913a8d059d39ecb0831b6dffb0`.
+- All historical sections are recoverable except the authorized dated/headed
+  CC frontier. Protected work-split diff stays sole unstaged +41/-0, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+- All three external worktrees were inspected read-only. The new separation
+  worker has advanced independently; no external commit is included here.
+- Receipt-inclusive verification, immutable receipt QA and a fresh
+  post-REAP ACK are required before local checkpoint. No push.
 
 ## CYCLE 440: physical-query null images and exact supported transport AE congruence (2026-09-16)
 
