@@ -7,31 +7,29 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-C437, based on verified C436 `8298366`, proves exact SOURCE-AE
-coordinate locality of the existing total PAPER multiplier. Almost
-every original full source works for EVERY target sharing its actual
-ambient physical restriction; no target genericity is assumed.
+C438, based on verified C437 `1df23ad`, introduces a separate literal
+PAPER retained operator with the original raw transport, physical chart,
+sign and AL-prime multiplier. The old certified operator is unchanged.
+The total PAPER input is zero-one, and the exact original AL-prime
+interaction sum bounds its pretransport error.
 
-Same-time complete context transport retains both original partial
-trajectories, their full composed history, all witness fields and the
-unchanged overlap-time function. Transporting the target's choice BACK
-to the source uses only source choice independence. Actual split/merge
-coordinates then give particle-coordinate representatives on one AE
-set BEFORE all frozen complements. A countable Hprev/finite-component
-intersection yields the full actual-component coordinate product.
+The EXISTING same-realization L1 law now implies forward null images,
+actual fiber-sum AE congruence, and ONE output AE set before all densities.
+The actual retained chart preserves volume in both directions, so these
+conditional results hold on the original retained physical subset.
+No integral law for arbitrary prescribed dynamics, complete ambient
+frozen-complement lifting, or physical operator factorization is claimed.
 
-Next introduce an explicitly PAPER-named retained (5.29) construction
-with the unchanged prescribed raw transport, physical chart, sign and
-original AL' factors. Preserve the old certified operator separately;
-the paper defines (5.10) directly using independent cluster/pair/order
-factors, not full-set truncated associated support. AE multiplier
-equality alone does NOT give pointwise fiber-sum operator equality.
-Source-flow compatibility, universal raw summability, measurability/
-integrability and forward null-image control remain explicit.
+Next derive genuine actual single-contact forward null images through
+velocity time reversal and the existing contact kernel, then attach
+finite collision words. Fixed-normal measure preservation alone is not
+enough; discrete admissible collision times do not imply bounded-window
+finiteness. The source uses countable branchwise injective volume charts.
 
-Actual truncation isolation, prefix-rule restriction, selected solution
-uniqueness and Footnote-6 history remain unresolved. Physical (5.14)/(5.59),
-every-permutation compatibility, single-root covariance, full (5.61),
+Source-flow compatibility, strong universal raw summability, actual
+truncation isolation, prefix-rule restriction, selected uniqueness and
+Footnote-6 history remain separate. Physical (5.14)/(5.59), every-
+permutation compatibility, single-root covariance, full (5.61),
 quantitative (5.46), operator/L1 and Proposition 5.16 remain open.
 C1091/C1096/C1099 remain C-only; C1108 changes only a NEW associated
 boundary. Preserve first-layer decoder, fixed-end/sign, bad-initial
@@ -14670,6 +14668,192 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 438: literal PAPER input bounds and conditional actual transport AE congruence (2026-09-15)
+
+Based on verified C437 `1df23ad93932075ce2d0894cbb0c1aaebb50d366`.
+The retained boundary now has a DISTINCT explicitly PAPER-named operator
+using the existing total paper multiplier. Its original physical carrier,
+raw transport, sign and AL-prime multiplier are preserved. Pointwise input
+bounds are proved. Separately, the EXISTING same-flow L1 integral law
+implies forward null images and actual fiber-sum AE congruence. That law
+remains an explicit hypothesis, not a newly proved property of prescribed
+dynamics.
+
+Production source map and exact scope:
+
+- C1188, `Boltzmann/HardSphere/Definition529TotalPaperOperator.lean`:
+  the new paperTruncatedIndicator is the existing total PAPER product at
+  the retained forest's actual O-atom indexing. The separate operator
+  multiplies by original AL-prime and PAPER factors BEFORE the SAME raw
+  associated transport, then applies the original O-atom sign. The proved
+  forest O-atom equivalence gives selected-forest parity. Exact coordinate
+  expansion retains the actual physical merge with the OUTPUT's original
+  frozen complement. The old certified multiplier and operator are unchanged;
+  no equality between the old and new versions is asserted.
+- C1189, `Boltzmann/HardSphere/Definition529PaperInputMajorants.lean`:
+  the existing total PAPER multiplier takes only zero or one at EVERY input,
+  including unsupported inputs, with no AE or time-choice premise. The
+  original AL-prime multiplier is in [0,1], including empty/off-support
+  cases. The complete multiplied input is bounded by |f|. Removing only
+  AL-prime changes the input by at most PAPER * |f| times the sum of the
+  ORIGINAL AL-prime interaction indicators, or by the corresponding coarser
+  |f| majorant. All these inequalities are BEFORE transport.
+- C1190, `Boltzmann/HardSphere/ModifiedFlowForwardNullImage.lean`:
+  the existing ModifiedFlowPreservesL1Integral law implies that the SAME
+  actual flow sends any outer-volume-null set to a null image. Its null
+  indicator is AE zero and hence integrable without a measurable-set
+  assumption. The law makes its nonnegative raw transport integrable with
+  zero integral. Every point in the image has an actual fiber term equal
+  to one, contradicting AE zero of that transported indicator. No finite
+  fiber or measurable-flow premise is added.
+- C1191, `Boltzmann/HardSphere/ModifiedFlowFiberTransportAECongruence.lean`:
+  outside the forward image of the fixed input disagreement set, EVERY
+  actual fiber member has agreeing input values. Exact sum congruence
+  gives output AE equality for explicitly summable functions. The weighted
+  form fixes ONE output AE set BEFORE ALL densities and their summability
+  proofs. It is not an uncountable intersection or a consequence of ordinary
+  forward quasi-measure preservation. Both theorems explicitly retain the
+  existing integral law on this SAME realization.
+- C1192, `Boltzmann/HardSphere/RetainedTransportAECongruence.lean`:
+  both directions of the EXISTING physical-to-normalized retained chart
+  preserve product volume, proved using its literal physical line-label
+  equivalence followed by Identity.equivFin. No cardinality replacement
+  or new measure premise is used. The same stored raw dynamics, actual
+  associated duration and unchanged rawSummable field transfer C1191 to
+  the original retained physical subset. One selected-output AE set works
+  for all retained densities. No complete ambient frozen-complement lift
+  or null-set restriction to an arbitrary section is asserted.
+
+Representation and locked source:
+
+The actual finite-label chart has an explicit proved measure bridge in
+both directions. The PAPER definition retains the source's independently
+evolved cluster, pair-interaction and literal overlap-order factors; it
+does not substitute the separate old full-trajectory certified predicate.
+The original boundary still supplies IsPrescribed, selected certified
+dynamics, a reduction predicate and strong ALL-input raw summability.
+No particular source-selected all-O-deletion prescription or its
+compatibility with those supplied fields is constructed here.
+
+Locked arXiv:2408.07818v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 5.7 and (5.10), printed pp. 41--42, supply the literal PAPER
+multiplier; (5.25)--(5.31), pp. 44--45, supply the retained operator order.
+Definition 3.22 and Remark 3.24, pp. 32--33, specify prescribed transport
+and its supported collision composition. Proposition 4.5(4), p. 35, and
+its COMPLETE Appendix A proof, pp. 186--188, distinguish the actual
+integral law from its consequences: the paper uses countable fixed
+collision-word branches with injective volume-preserving charts.
+The full Remark 3.24, Proposition 4.5 and Appendix proof were reread.
+No branch decomposition or volume theorem is inferred merely from
+the stored name of a prescribed realization.
+
+Five production modules contain 687 lines / 32,997 bytes and exactly
+20 public declarations: two definitions and eighteen theorems; no private
+declarations. Final scratch-to-production changes are import-only, with
+byte deltas 0/+9/0/+9/+9 in C1188--C1192 order. Every public name is
+registered once in both registries. The umbrella imports all five modules.
+
+Frozen production SHA256 values:
+
+- `Boltzmann/HardSphere/Definition529TotalPaperOperator.lean`: `ffebb93318d988a8c7146511a1386d4595530242120e1015514f1d11c0938f0c`
+- `Boltzmann/HardSphere/Definition529PaperInputMajorants.lean`: `43f37ced32deddc510ef53190f7c2ad95c814e77c4697342cf7ad81df00c1ad9`
+- `Boltzmann/HardSphere/ModifiedFlowForwardNullImage.lean`: `00db66077db98acf37a987837db87b90eb063da011c66659c113811ae1329602`
+- `Boltzmann/HardSphere/ModifiedFlowFiberTransportAECongruence.lean`: `df52d81bd7aaa0d9cfd8092beb52ed65d124ee96dad1a07a9b0cd7c47e0d8460`
+- `Boltzmann/HardSphere/RetainedTransportAECongruence.lean`: `68e0a8d8df95f42915298e60d49891cf7d183733a10ba26039a47ff4912ba2e0`
+
+Verification and conservative repair record:
+
+All strict checks use trust zero, warnings as errors, autoImplicit false
+and default resources. Root-reaped sequence 15526 stopped at C1189 with
+exit one after C1188 had passed with an EMPTY log. C1189's only repair
+changes the off-support proof from Or.inl rfl to Or.inl trivial because
+the preceding simp reduced 0 = 0 to True (+4 bytes, no statement change).
+Root-reaped sequence 85359 passed repaired C1189 and C1190 with EMPTY
+logs, then failed at C1191 only because its proof-only section hypothesis
+was not included automatically. Adding explicit include preservesIntegral
+(+2 lines / 27 bytes) retains the intended existing-law premise in both
+declarations. Repaired C1191 sequence 27272 and C1192 sequence 17789 were
+root-reaped exit zero with EMPTY logs. Independent FULL source/API QA
+passed all five final modules and both exact proof-only repairs.
+Strict production/umbrella and complete staged verification gates,
+including receipt-inclusive immutable QA, are required before checkpoint.
+
+Remaining frontier:
+
+Input majorants do not themselves prove transported operator estimates.
+The conditional AE congruence does not establish the existing L1 law.
+Next pursue genuine state-dependent single-contact forward-null control
+by actual collision time reversal and the existing actual contact kernel;
+fixed-normal measure preservation alone is insufficient. Finite actual
+collision-word attachment, countable branch coverage, injectivity and
+volume formulas remain separate. Existing admissibility gives discrete
+collision times, not finite collisions on every bounded interval.
+Full ambient lifting also cannot turn arbitrary frozen sections into
+generic ones or infer joint AE from fiber statements without measurability.
+
+Source-flow compatibility, actual truncation isolation, prefix-rule
+restriction, selected uniqueness and Footnote-6 history remain open.
+Physical (5.14)/(5.59), every-permutation compatibility, single-root
+covariance, full (5.61), quantitative (5.46), operator/L1 and Proposition
+5.16 remain open. C1091/C1096/C1099 remain C-only; C1108 changes only
+a NEW associated boundary. Preserve first-layer decoder, fixed-end/sign,
+bad-initial null-IMAGE and original Bol-seminorm/Step-3 d <= 4 distinctions.
+No numbered main-result closure. Workers and the unrelated work-split
+edit remain untouched. No push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.paperTruncatedIndicator`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.paperArtificialPenroseOperator`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.paperArtificialPenroseOperator_eq_ordered_composition`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.paperArtificialPenroseOperator_apply`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.definition510Equation529PaperAtRetainedBoundary`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.definition510Equation529PaperAtRetainedBoundary_coordinate_expanded`
+- `Boltzmann.HardSphere.definition57ExactTotalPaperIndicatorProduct_eq_zero_or_one`
+- `Boltzmann.HardSphere.definition57ExactTotalPaperIndicatorProduct_nonneg`
+- `Boltzmann.HardSphere.definition57ExactTotalPaperIndicatorProduct_le_one`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeNoninteractionMultiplier_mem_Icc`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.paperTruncatedTimesAllowedPrimeInput_abs_le`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.paperTruncatedTimesAllowedPrimeInput_sub_paperInput_le`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.paperTruncatedTimesAllowedPrimeInput_sub_paperInput_le_sum`
+- `Boltzmann.HardSphere.modifiedFlowMap_image_volume_eq_zero_of_preservesL1Integral`
+- `Boltzmann.HardSphere.modifiedFlowOperator_ae_eq_of_preservesL1Integral`
+- `Boltzmann.HardSphere.modifiedFlowOperator_mul_ae_eq_forall_of_preservesL1Integral`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.measurePreserving_retainedPhaseEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.measurePreserving_retainedPhaseEquiv_symm`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.transportOnRetainedPhase_ae_eq_of_preservesL1Integral`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.transportOnRetainedPhase_mul_ae_eq_forall_of_preservesL1Integral`
+
+C438 verification receipt:
+
+- Strict production sequence 62559 was root-reaped exit zero; all five
+  production logs and the umbrella log are EMPTY. Trust zero, warnings
+  as errors, autoImplicit false and default resources were retained.
+- Full staged preflight sequence 7954 was root-reaped exit zero and ends
+  with "All local verification checks passed." Its immutable log has
+  651 lines / 57,749 bytes, SHA256
+  `2e5822d79e2ded466192e8ba1abfd80e341718e4a81fa597393e24f02ee51e26`.
+- Gates: 10,698 build jobs; 2,042 imported modules; 2,043 Lean files;
+  4,241 internal import edges; 14,144 axiom-audited declarations using
+  only Classical.choice, Quot.sound and propext; 16,297 blueprint
+  declarations; 19 English documents; 381 link-checked files / 11 local
+  links. The absent explicit Examples target was reported as SKIPPED.
+- Initial immutable staged tree:
+  `6e18493394ac09c3ebfae2c3e8f4ee05206de3ff`.
+  Independent FULL immutable QA ACK verified the exact twelve paths,
+  all source/import-only promotions, twenty public names, both repairs,
+  all freeze hashes and all four equal section bodies. The initial
+  bodies are 157 lines / 10,572 bytes, SHA256
+  `2f78d68742d08a2b69cc2ba73cab6189cd16869b5132b807318add5fb5f21b39`.
+- The sole unrelated unstaged work-split diff remains +41 lines with
+  SHA256 `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  External workers were inspected read-only and left untouched.
+  Their ongoing branch advancement is not part of this checkpoint.
+- This identical receipt is added to all four C438 sections. The final
+  receipt-inclusive staged gates and fresh post-REAP immutable ACK
+  are required before the guarded local commit. No push.
 
 ## CYCLE 437: actual PAPER multiplier locality and physical coordinate products (2026-09-15)
 
