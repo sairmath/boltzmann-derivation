@@ -19627,6 +19627,173 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 425: full canonical reconstruction isomorphisms and exact physical events (2026-09-15)
+
+This milestone is based on verified C424 `e2cbe11`. A supplied exact
+cluster reconstruction now has a PROVED full data isomorphism to the
+canonical cluster restriction of its OWN deletion target. With the existing
+explicit ambient label bounds and injectivity, its complete physical
+truncated event and scalar indicator agree with that canonical presentation.
+A separate actual line-carrier square relates ORIGINAL component slots to
+one restriction of the entire selected terminal component union.
+
+Source: locked arXiv 2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 3.10-3.11 on printed pp. 28-29 supply actual O-deletion and
+clusters. Definition 5.3(1), including Footnote 7, on printed p. 38 requires
+the full truncated molecule event, not only expected collisions.
+Definition 5.7(1), equation (5.10), on printed p. 41 uses those reconstructed
+cluster factors. Definition 5.14 and the Proposition 5.16 component argument
+around (5.59), printed pp. 49 and 52, supply the original slots. No numbered
+result or physical (5.59) is claimed closed.
+
+New production modules:
+
+- `Boltzmann/HardSphere/Equation510ArbitraryReconstructionCanonicalIso.lean`:
+  292 lines / 15,088 bytes; SHA256
+  `e31b807024955a381f4120901b78721149c5b85c163bd6151c433757dda3d3b2`.
+  One public definition, eight public theorems, one private definition
+  and one private theorem. The overridable transportedCluster field is
+  genuinely forced to equal the actual deletion image using a source
+  deleted-edge representative, stored source/target edge law and chain
+  naturality. Five carrier equivalences retain literal target identities.
+  All raw incidence, bounds, atom/start/finish layers, free/fixed/empty
+  ends and the entire initial-link endpoint law are proved. Source line,
+  physical-label reader and deleted-edge ancestry commute. No independent
+  deletion or source substitution is introduced.
+- `Boltzmann/HardSphere/Definition514AllODeletionComponentLineSquare.lean`:
+  170 lines / 9,076 bytes; SHA256
+  `09d157a16b0e03db937d460102e61759bb471bf3546826f97a0b3db53350953e`.
+  Three public definitions and six public theorems. The actual deletion
+  cluster equivalence followed by the terminal C-molecule's cluster/
+  component equivalence defines the exact terminal component selection
+  by inverse ORIGINAL slot ownership. Bottom-end transport proves exact
+  line-owner and retained-line membership iff. Actual restriction maps
+  yield a line equivalence with forward and inverse literal readers.
+  Empty residual slots and atom-free lines are included. This is ONE
+  restriction to the whole selected terminal union, not a disjoint
+  assembly of singleton restrictions that could omit internal links.
+- `Boltzmann/HardSphere/Equation510ArbitraryReconstructionCanonicalEvent.lean`:
+  140 lines / 6,667 bytes; SHA256
+  `52d8b84c89fdd12ba601fdf1a5796427c650bebad0fe09263625991340ee591a`.
+  Five public theorems. Explicit canonical-constructor label hypotheses
+  and the full isomorphism prove equality of actual physical labels and
+  particle sets, literal partial-trajectory conjugacy, complete truncated
+  event iff, and scalar indicator equality at EVERY original ambient
+  configuration. Both event directions preserve associated reduction,
+  particle-line matching and noUnexpectedPrecollisions. The SAME truncated
+  realization and physical subset are used; no ambient permutation
+  covariance premise is added.
+
+Total: 602 lines / 30,831 bytes, exactly 23 public declarations
+(4 definitions / 19 theorems), one private definition and one private
+theorem. The exact public registration list is:
+
+```text
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.transportedCluster_eq
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_targetLine
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_targetEdge
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_targetBottomEnd
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_targetTopEnd
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_sourceLine
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_physicalLabel
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_sourceDeletedEdge
+Boltzmann.HardSphere.definition514AllODeletionClusterComponentEquiv
+Boltzmann.HardSphere.definition514AllODeletionClusterComponentEquiv_clusterOfLine
+Boltzmann.HardSphere.definition514AllODeletionTargetComponentSet
+Boltzmann.HardSphere.definition514AllODeletionTargetComponentSet_mem_iff
+Boltzmann.HardSphere.definition514AllODeletion_lineOwner_mem_iff
+Boltzmann.HardSphere.definition514AllODeletion_line_mem_restriction_iff
+Boltzmann.HardSphere.definition514AllODeletionComponentLineEquiv
+Boltzmann.HardSphere.definition514AllODeletionComponentLineEquiv_target_source
+Boltzmann.HardSphere.definition514AllODeletionComponentLineEquiv_source_target
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_particleLabel
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_particleSet
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_partialTrajectory_conjugate
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_truncatedMoleculeEvent_iff
+Boltzmann.HardSphere.Definition57ExactClusterReconstruction.canonicalDataIso_truncatedMoleculeIndicator_eq
+```
+
+Both registries append each public name exactly once; private helpers are
+excluded. All scratch sources and proof repairs received full independent
+review. C1113 passed the first strict invocation without modification.
+C1114 needed only one final rfl for the definitional bottom-end owner
+identity (+1 line / 6 bytes). C1118 needed explicit first/second carriers
+in both event-map applications to avoid elaboration expansion; every
+statement and every other proof is unchanged (+8 lines / 358 bytes).
+The unsuccessful intermediate timeout run is not passing evidence.
+Final scratch logs are empty and the relevant strict processes were
+reaped with exit zero, with trust zero, warnings as errors, autoImplicit
+false and DEFAULT resources. Production changes only one dependency
+import (+9 bytes). Production modules and umbrella are separately verified
+before the stable staged checkpoint; receipt below records full gates.
+
+The canonical event equivalence is for a supplied reconstruction and the
+canonical restriction of that SAME deletion. It does not identify a
+component's independently selected deletion with a restriction of the
+global deletion, nor compare different source molecules. Equal physical
+supports alone remain insufficient for event or interaction transport.
+The canonical full isomorphism preserves source-edge ancestry, but no
+cross-source docking or whole (5.10) product factorization is inferred.
+
+Next localize the actual one-step surgery under complete-component
+restriction: selected-site branch gives a local O-deletion; outside-site
+branch gives a genuine restricted-data isomorphism. Preserve atom, port,
+edge, line, layer, end and BOTH-end initial-link data. Then induct and
+apply proved normal form only to chains from the same source. Actual
+chain end/link composites and exact selected edge maps are the next
+carrier milestones, not substitutes for that full theorem.
+
+C424's general projected certificates remain global-history dependent;
+local oracle agreement, independent prescribed local dynamics and general
+component-flow conjugacy are open. The full truncated multiplier's single
+certified order factor is not identified with literal pair-composed paper
+times; grazing exclusion requires the same actual trajectory. Physical
+(5.14)/(5.59), full (5.61), every-permutation compatibility, non-fixed-root
+covariance, quantitative (5.46), operator/L1 and Proposition 5.16 remain
+open. Preserve first-layer noninjectivity/source conventions, Footnote-6,
+fixed-end/sign and bad-initial null-image obligations. Original Bol-seminorm/
+Step-3 still requires d <= 4 coverage. No Proposition 7.5, 7.2 or Theorem 1
+closure. Preserve external workers and the protected work-split edit.
+No push or usage reset.
+
+C425 preflight and independent saved-blob receipt:
+
+- Base commit: `e2cbe11e97d0ac488e8d8bd621bab735f5493d3f`.
+- Reviewed staged tree: `5cd4463c2aecc1aa26eca2ae137e7d67c0e3d1a6`.
+- All three final scratch and production modules and the production
+  umbrella passed strict trust-zero Lean, warnings as errors,
+  autoImplicit false and DEFAULT resources. Root reaped the relevant
+  processes with exit zero; all seven final strict logs are empty.
+  Failed intermediate elaboration runs are not passing evidence.
+- Preflight was reaped with exit zero and passed all ten checks:
+  10,621 build jobs, 1,965 modules, 1,966 trust-audited Lean files,
+  4,079 internal import edges, 13,753 public axiom-audit declarations and
+  15,906 blueprint declarations. English checks passed for 19 documents;
+  link checks covered 381 files and 11 local links. Examples was absent
+  and explicitly skipped, not claimed as a compiled example target.
+- Preflight log: `/tmp/boltzmann-c425.vj68Ed/verify-preflight.log`;
+  649 lines / 57,626 bytes; SHA256
+  `85b73476dbaa47e0eec4b5e6eee5504b21b07f0932059da9e5fdafcc22bf15b4`.
+- Independent immutable QA verified all ten paths, three source hashes,
+  602 lines / 30,831 bytes, 23 public declarations (4 definitions,
+  19 theorems), one private definition and one private theorem. Both
+  registries are exact and duplicate free. Reviewed proof repairs and
+  the one production import substitution reverse to saved originals.
+  Four sections are identical; history recovers outside the authorized
+  current operational frontier, whose heading is preserved.
+- Full canonical data isomorphism and complete physical cluster-event
+  equivalence are proved for the SAME deletion. The original-slot line
+  square uses the ENTIRE selected terminal component union. No full
+  local/global surgery square, independent local flow or whole Penrose
+  multiplier factorization is inferred.
+- The protected 41-line work-split edit is unstaged and byte-identical.
+  External workers remain untouched and excluded from this checkpoint.
+  No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-only delta QA precede local commit.
+
 ## CYCLE 424: general prescribed no-cross collisions and actual projected certificates (2026-09-15)
 
 This milestone is based on verified C423 `04db30c`. It removes the
