@@ -1002,7 +1002,20 @@ for 348 Toy modules and 2,042 public declarations. The new production file
 passes trust-zero, warnings-as-errors, autoImplicit-false compilation.
 All 347 preceding source hashes and strict records are retained unchanged.
 Both public registries and the umbrella include the new module.
-Full verification of this substantive batch is recorded below when complete.
+Strict manifest SHA256:
+`e0e646edf8e9935eabd1a01f59f1327208aa468922b662756b43b33914f08baf`.
+All ten stages of `bash scripts/verify.sh` passed at
+`a15170897cfa1aae4525bfea5d76121d869042ff` in 92.2175 seconds:
+10,550 build jobs, 1,894 umbrella modules, 1,895 audited Lean files,
+3,884 internal import edges, 14,094 axiom-audited declarations,
+16,247 blueprint declarations, and 20 documentation files with 362 local
+links. Only `Classical.choice`, `Quot.sound`, and `propext` were used;
+the absent optional Examples target was explicitly skipped.
+Full-verification log SHA256:
+`13960322ba0434d29a6044484f7eae18bff4a196be3abb4f971189220a09e773`.
+The three independent source/carrier/reference audits and the complete
+source/log inventory are retained with this batch. The final status-only
+update is followed by source/log, scope, registry and clean-tree checks.
 
 Checkpoint 039 adds 12 production modules and 18 explicit public names, for
 347 Toy modules and 2,040 public declarations. Every new file has passed
