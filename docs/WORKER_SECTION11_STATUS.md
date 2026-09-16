@@ -500,10 +500,19 @@ Checkpoint 033 contains 270 Toy production sources and 1,817 explicit public
 declarations, including 31 new names in nine new files. All new files passed
 trust-zero, warnings-as-errors, autoImplicit-false compilation. The preceding
 261 source hashes are unchanged. The complete strict manifest SHA256 is
-`8fa37353263ec1260ccdde7038f30202b6a9bb24a13e544dc5606234f4ab087f`.
+`a6086725dd75d5cc92b5c4efcc151c233f1640c810688f14e4f1fbd90affb5b0`.
 The original-label, physical collision, time-zero, window and signed-height
-arguments have independent source reviews. Full-verification results will
-be recorded in the final status-only update.
+arguments have independent source reviews. All ten stages of
+`bash scripts/verify.sh` passed at
+`ce032d41804e69ccef9566887b75b7ba84d52825`: 10,472 build jobs,
+1,816 umbrella modules, 1,817 audited Lean files, 3,706 internal import edges,
+13,869 axiom-audited declarations, 16,022 blueprint declarations, and 20
+documentation files with 284 local links. The only axioms used were
+`Classical.choice`, `Quot.sound`, and `propext`; the absent optional Examples
+target was explicitly skipped. Full-verification log SHA256:
+`bfe3917fa3512277c2edc2a9997dd0b0fb31f88e8ffe990c9a2f26d187cf3d6e`.
+The final status-only update is followed by inventory, strict-record,
+registry, documentation, scope and clean-tree checks in `FINAL_POSTCHECK.txt`.
 
 Checkpoint 032 contains 261 Toy production sources and 1,786 explicit public
 declarations, including 37 new names in ten new files. Every new file passed
