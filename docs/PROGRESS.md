@@ -37287,6 +37287,227 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 431: actual edge presentations and same-label pair interaction (2026-09-15)
+
+Based on verified C430 `4172babf49e5f06c5dd57b4fb520c609aa1835e1`.
+The SAME actual local/global reconstruction comparison now preserves
+complete original deleted-edge presentations, not only particle lines.
+Corresponding separately specified reconstructed raw edges are therefore
+proved equal. Same-physical-label pair interaction, including slot swap,
+requires no full rule-equivariance or oracle-naturality hypothesis.
+These results still need the actual multiplicity-free joined-pair carrier
+identification before they give the joined-factor product.
+
+Source: locked arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 3.10--3.12 (printed pp. 28--29) retain actual surgery and
+deleted-edge ancestry. Definition 5.3/Footnote 7 (p. 38) fixes the
+composed partial dynamics, complete edge time carriers and truncation
+rule. Definition 5.7/(5.10)/(5.14) (p. 41), the component argument after
+(5.31) (p. 45), and Definition 5.14/(5.59) (pp. 49, 52) motivate these
+exact bridges. Full relevant source context and actual implementation
+dependencies were reviewed; no numbered analytic result is closed.
+
+C1140, `Boltzmann/HardSphere/SameLabelPairInteractionNaturality.lean`:
+a public rule-value lemma proves that an ARBITRARY unchanged governing
+rule receives equal arguments under equality transport of a literal
+physical subset, identity-on-label coordinates, the full history and
+the unordered particle pair. The existing full-isomorphism interaction
+context therefore has the same governing value, truncated overlap,
+noninteraction and interaction predicates on its actual image edges.
+No full rule equivariance, dynamics covariance or new oracle assumption
+is used. This is identity on the original physical labels, not general
+ambient permutation covariance.
+190 lines / 9,434 bytes; SHA256
+`02a413ea670a67461ea01bab73a0e2b9bc8b466fcf255e9c389de49118fc57e6`.
+Five public theorems; no private declarations.
+
+C1141, `Boltzmann/HardSphere/Definition529ActualComponentReconstructionEdgeAncestry.lean`:
+reads the SAME C1134 full composite on raw edges using BOTH stored
+reconstruction canonicalizations and C1139. A specified genuine local
+source ancestor gives its literal global forward-deletion image.
+For EVERY reconstructed edge, the stored deleted-edge equivalence
+provides a nonempty actual source maximal segment; its chosen member
+satisfies the needed forward ancestry by the stored source-to-target
+law. Thus the second theorem has no extra ancestry hypothesis.
+Both original per-cluster deletion chains remain fixed. No inverse
+raw-edge deletion map or replacement comparison is chosen.
+160 lines / 8,849 bytes; SHA256
+`1c409151a768dd401b4591b45bbe264da51f88829c429c94c2e0b5c498dec28a`.
+Two public theorems.
+
+C1142, `Boltzmann/HardSphere/Definition529ActualComponentClusterPairInteraction.lean`:
+instantiates C1140 using the ACTUAL reconstruction isomorphisms and
+their already proved literal support and label equalities. The original
+interaction context may be supplied independently: PROVED matching
+reduction-witness independence compares it with the transported context.
+Both genuine contexts, the truncated dynamics and the initial
+configuration stay fixed. Complete interaction and noninteraction
+are equivalent at the actual isomorphic IMAGE edges. No identification
+with separately indexed joined-pair presentations is assumed.
+128 lines / 7,016 bytes; SHA256
+`0ef62ccdbfc63aa416164e364489e6b8dfb0051d30d66806d9bd2d06ef4b9be0`.
+Two public theorems.
+
+C1143, `Boltzmann/HardSphere/ComponentRestrictionClusterDeletedEdges.lean`:
+for ANY supplied genuine whole-component restriction, the existential
+deleted-edge ownership predicate equals its actual cluster-owner
+equation. The existing exact selected-segment equivalence restricts to
+a fixed-cluster edge equivalence. Its sigma embedding preserves BOTH
+the original cluster and maximal segment, with literal forward/inverse,
+raw-edge and port readers. Empty selections and atom-free segments
+add no premises. The bottom-port reader in fact applies to any port.
+182 lines / 9,470 bytes; SHA256
+`0a913e6a2851a799139289b0bb0c961798a6c32632b171b24727d5433b363048`.
+Nine public declarations: two definitions and seven theorems.
+
+C1144, `Boltzmann/HardSphere/SameLabelPairSwapInteraction.lean`:
+reversing the two actual molecule slots leaves their literal physical
+union unchanged. The existing swap label, composed-history and unordered
+pair readers let C1140's public rule lemma apply to the SAME rule.
+Governing value, truncated overlap, noninteraction and interaction
+therefore have the exact swap symmetry without a full equivariance
+premise. The existing swap context is unchanged. Older consumers that
+request full rule equivariance are stronger interfaces, not evidence
+that this same-physical-label case requires that hypothesis.
+116 lines / 5,950 bytes; SHA256
+`1c0dbc3548452772f1d67e01194f05489802a6686f2cc9f3ead9dfaf3ed8be2d`.
+Four public theorems.
+
+C1145, `Boltzmann/HardSphere/Definition529ActualComponentReconstructionDeletedEdge.lean`:
+C1141's original raw-edge ancestry and C1143's actual selected segment
+map give equality of the complete stored cluster-owned deleted edges.
+The decoded local representative and the representative of the mapped
+original segment are genuine members of ONE original maximal segment.
+The already proved complete-deletion constancy on that segment gives
+the same original terminal edge; the actual source-deleted-edge
+equivalence reflects equality. Consequently two separately specified
+reconstructed raw edges with corresponding stored presentations are
+equal under the SAME actual reconstruction isomorphism, using the
+original target-edge equivalence's injectivity. No line-only argument,
+cardinality replacement or termwise inference from a product is used.
+139 lines / 7,467 bytes; SHA256
+`f55763729af1c1c37fedad1fe2517c367a6e519b749573ed75dc25b10b4cc8bf`.
+Two public theorems.
+
+Exact production inventory: six modules, 915 lines / 48,186 bytes;
+24 public declarations (two definitions and 22 theorems), all registered
+exactly once in both registries. There are no private declarations.
+Promotion from final scratch changes imports only where needed.
+
+All final scratch versions pass strict trust-zero Lean, warnings as
+errors, autoImplicit false and default resources. C1140's first failure
+was a function equality applied as a function; the proof-only repair
+uses pointwise congruence. The repaired private-helper version passed
+root-reaped sequence 86614. Its unchanged helper was then made public
+for genuine reuse by C1144, with a descriptive name and docstring.
+The final public-helper C1140 and rechecked C1142 passed as successful
+children of sequence 23349, whose PARENT failed later at C1143.
+They are NOT reported as an exit-zero parent sequence.
+
+C1141 and the first C1142 passed root-reaped sequence 87839.
+C1143's two proof repairs specify the actual selected-segment subtype
+roundtrip and unfold the retained-port edge wrapper; no statement changes.
+Repaired C1143 and the FIRST C1144 passed together in root-reaped
+sequence 43675. C1145 initially met a semireducible carrier rewrite
+failure; a first repair hit the default inference limit. The final
+proof applies the exact existing segment-member reader directly,
+using only definitional carrier equality, and passed root-reaped
+sequence 2012. No resource limit was raised. All six final successful
+scratch-child logs are empty.
+
+All six complete source/API reviews and final repair/public-exposure
+reviews passed independently. Original drafts are saved in
+`/tmp/boltzmann-c431.9cxUg5`; earlier diagnostic and successful scratch
+logs remain in `/tmp/boltzmann-c430.CEIqDa`, with C1145's repaired logs
+in the new directory. Production and full-project receipts follow below.
+No incomplete proof, project axiom or hidden replacement premise was added.
+
+Next construct the actual restriction map on O-atom FULL unordered
+cluster-edge pairs, then the genuine multiplicity-free joined-pair
+carrier and its original component-owner fibers. Endpoint-cluster
+equality alone forgets the edge identities and is insufficient.
+Apply C1145 to the actual two presentations, then C1142/C1144 to
+their complete factors. No pair-product equality is claimed yet.
+
+The certified individual-O-atom order factor still needs literal
+paper-time identification. The proved cluster product uses ONE supplied
+truncated dynamics, not independent local prescribed flows.
+General projected local rules still read GLOBAL history; independent
+oracle agreement, complement independence and general prescribed-flow
+conjugacy remain open. C1091/C1096/C1099 composition remains C-only;
+C1108 changes associated realization only in a NEW boundary.
+Physical (5.14)/(5.59), every-permutation compatibility, single-root
+covariance, full (5.61), quantitative (5.46), operator/L1 and Proposition
+5.16 remain open. Preserve same-trajectory grazing, first-layer decoder,
+Footnote-6, fixed-end/sign and bad-initial null-image distinctions.
+Original Bol-seminorm/Step-3 still needs d <= 4 coverage. No Proposition
+7.5, 7.2 or Theorem 1 closure. External workers and the protected
+work-split edit stay untouched. No push/reset or heartbeat change.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.definition51ModifiedEvolutionRule_value_eq_of_identitySubsetLabels`
+- `Boltzmann.HardSphere.definition53ComposedGoverningValue_isoMap_sameLabels`
+- `Boltzmann.HardSphere.definition53TruncatedOverlap_isoMap_iff_sameLabels`
+- `Boltzmann.HardSphere.definition53EdgeNoninteraction_isoMap_iff_sameLabels`
+- `Boltzmann.HardSphere.definition53EdgeInteraction_isoMap_iff_sameLabels`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentReconstructionDataIso_targetEdge_source_of_ancestry`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentReconstructionDataIso_targetEdge_source`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentClusterPair_edgeInteraction_iff`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentClusterPair_edgeNoninteraction_iff`
+- `Boltzmann.HardSphere.definition57ExactDeletedEdgeBelongsToCluster_iff_owner`
+- `Boltzmann.HardSphere.definition57ExactClusterDeletedEdgeEquivSelectedSource`
+- `Boltzmann.HardSphere.definition57ExactClusterDeletedEdgeEquivSelectedSource_val`
+- `Boltzmann.HardSphere.definition57ExactClusterDeletedEdgeEquivSelectedSource_symm_val`
+- `Boltzmann.HardSphere.definition57ExactClusterEdgeEmbeddingSelectedSource`
+- `Boltzmann.HardSphere.definition57ExactClusterEdgeEmbeddingSelectedSource_owner`
+- `Boltzmann.HardSphere.definition57ExactClusterEdgeEmbeddingSelectedSource_segment`
+- `Boltzmann.HardSphere.definition57ExactClusterEdgeEmbeddingSelectedSource_ofRawEdge`
+- `Boltzmann.HardSphere.definition57ExactClusterEdgeEmbeddingSelectedSource_ofBottomPort`
+- `Boltzmann.HardSphere.definition53ComposedGoverningValue_swap_sameLabels`
+- `Boltzmann.HardSphere.definition53TruncatedOverlap_swap_iff_sameLabels`
+- `Boltzmann.HardSphere.definition53EdgeNoninteraction_swap_iff_sameLabels`
+- `Boltzmann.HardSphere.definition53EdgeInteraction_swap_iff_sameLabels`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentReconstructionDataIso_deletedEdge_source`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentReconstructionDataIso_rawEdge_eq_of_deletedEdge`
+
+
+C431 staged preflight and independent immutable-blob receipt:
+
+Base `4172babf49e5f06c5dd57b4fb520c609aa1835e1`; initial staged
+tree `9b1f741e957701e640d53a4d26da11e68bd494f9`.
+Strict production sequence 51490 was root-reaped exit zero: all six
+modules and the umbrella have empty logs. Complete ten-gate preflight
+38547 was then root-reaped exit zero, ending with
+`All local verification checks passed.`. Its log is 652 lines /
+57,897 bytes, SHA256
+`05e17ee989429c8ee6b4e215376ebc2e2492101762e22b7d9e723a5b0a22d157`.
+Metrics: 10,651 build jobs; 1,995 umbrella modules; 1,996 trust-scanned
+Lean files; 4,138 internal import edges; 13,975 axiom-audited and 16,128
+blueprint declarations. Only Classical.choice, Quot.sound and propext
+are used. English checks pass for 19 documents; links pass for 381 files
+and 11 local links. Gate 9 explicitly skips the absent Examples target.
+
+Independent immutable-source/API review passed all thirteen paths,
+six hashes, 915 lines / 48,186 bytes and all 24 public declarations.
+The six final scratch-to-production deltas are import-only:
+0, 0, +9, 0, +9 and +31 bytes. Every saved original repair and helper
+exposure was checked separately. Four initial identical C431 sections
+are 186 lines / 11,629 bytes, SHA256
+`e5d37a54a017c7e09728177678872fbe1b552503e2fb1413fadc20c7abf9edae`.
+All earlier history is recovered exactly outside the authorized current
+frontier replacement.
+
+The protected work-split +41 edit is unchanged and unstaged. Fresh
+read-only worker observations: Claude remains a2156fd7 with its same
+four changed/untracked paths; Section 11 independently advanced and is
+clean at 57d18027116c3d4e4bd26f30857f48b2ecad1e49. Neither worker was
+modified by this cycle. This receipt is appended identically in all four
+documents; final receipt-inclusive gates and fresh post-REAP immutable
+ACK precede the guarded local checkpoint. No push.
+
+
 ## CYCLE 430: exact cluster-factor product and raw-edge decoder ancestry (2026-09-15)
 
 Based on verified C429 `3e757d50744ec528c24333bd3cab1bf5129741d1`.
