@@ -12591,6 +12591,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toyBrokenCrossBonds_eq_empty_of_upper_empty
 #print axioms Boltzmann.Molecule.RawIncidence.toyBrokenCrossBonds_empty_cut
 #print axioms Boltzmann.Molecule.RawIncidence.toy_upperSingle_cross_eq_zero_of_no_neighbor
+#print axioms Boltzmann.Molecule.RawIncidence.toy_cross_card_le_twice_X_card
+#print axioms Boltzmann.Molecule.LayerData.toyPairedCrossBonds_card_le_twice_X_card
 #print axioms Boltzmann.Molecule.RawIncidence.toyLiveCrossBonds
 #print axioms Boltzmann.Molecule.RawIncidence.mem_toyLiveCrossBonds
 #print axioms Boltzmann.Molecule.RawIncidence.toyBrokenCrossBonds
@@ -13134,7 +13136,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.LayerData.toyScheduledLayerTimes
 #print axioms Boltzmann.Molecule.LayerData.toyScheduledLayerTimes_mem_domain
 #print axioms Boltzmann.Molecule.LayerData.toyScheduledLayerTimes_separated
+#print axioms Boltzmann.Molecule.LabeledMolecule.toy_selected_boundary_of_exactF
 #print axioms Boltzmann.Molecule.LabeledMolecule.toy_selected_paired_loss_of_exactF
+#print axioms Boltzmann.Molecule.LabeledMolecule.toy_selected_paired_quantitative_of_exactF
 #print axioms Boltzmann.Molecule.LayerData.toyCrossingCount
 #print axioms Boltzmann.Molecule.LayerData.toyUpperAtoms
 #print axioms Boltzmann.Molecule.LayerData.toySelectedAtoms

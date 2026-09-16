@@ -22,6 +22,9 @@ selected branch of the original literal Q with all-33 goodness, while its
 original paired count is strictly below the original v-star count.
 Checkpoint 041 strengthens this to the complete original cross-bond carrier:
 its cardinality plus two is at most v-star, so every subset is too small.
+Checkpoint 042 proves positive quantitative boundary bounds on the unchanged
+original carriers and selected maxima; it does not replace the missing
+unit-coefficient conclusion.
 
 This is a checked countermodel to that finite structural implication.
 Checkpoint 038 constructed a complete actual associated topological reduction
@@ -995,7 +998,67 @@ Proposition 10.4 remains unclosed; this obstacle is not a request to assume
 its conclusion or wait for another worker to prove the special candidate's
 already proved structural properties.
 
+### Quantitative original boundary and cross-section use (checkpoint 042)
+
+The original source maxima, Definition 7.1 rho, v-star, paired bonds and
+upper set X are retained. From the already proved loss bound and the
+original selection separation, `ToyLayerSelectedQuantitative` proves
+`(C - 2*(C-prime)^ell) * v-star < C * paired`. Under the explicit regime
+`4*(C-prime)^ell <= C`, it proves `v-star < 2*paired`.
+
+`ToyCrossCapacity` injects every actual directed cross bond into its original
+bottom port at an X atom. The original two-bottom-port property gives
+`allCrossBonds.card <= 2*X.card`, and therefore the same bound for the
+paired subset. Parallel bond identities are retained by the port-edge
+recovery equation; no cardinality is used to manufacture a carrier map.
+
+`ToyLayerSelectedBoundary.toy_selected_boundary_of_exactF` combines these
+bounds with the exact source structure. For `K >= 1` and
+`(2*K+2)*(C-prime)^ell <= C`, it proves, on the original two selected layers:
+
+- `v-star < 2*paired` and `v-star < 4*X.card`.
+- `K*comp(U) < X.card`.
+- `definition71Rho < 4*(C*C-prime)^ell*X.card`.
+- The original upper/lower forests, free ends, direction, slab partition,
+  and disjointness.
+
+Exact F, empty H0, original fullness, per-layer forests, the original root
+threshold and zero exceptional components remain displayed assumptions.
+Upper-atom incidence is not assumed for these new quantitative results.
+The partition is the actual selected slab; it is not asserted to be the
+whole original molecule. A forest is not asserted to be a single tree.
+These stronger positive interfaces do not prove the coefficient-one
+assertion of Proposition 11.24.
+
+The new primary-source audit rereads Sections 12--13, the latest arXiv
+version, and the authors' public toy-model and Boltzmann notes. The latest
+paper is still v3 and is byte-identical to the locked PDF. No explicit
+erratum or upper-incidence lemma was found. The actual later chain uses
+Definition 12.12's new set S, Definition 12.14's charged cuts and Proposition
+12.15's changed count with its factor 1/4. It is not a reverse proof of the
+unchanged 11.24 assertion. The comparability convention after Definition
+11.1 concerns a model input rho, and does not redefine Definition 11.23's
+original count. Integer rounding cannot remove a positive relative loss.
+
+The three new files passed strict compilation and an independent proof
+review. Frozen source/reference audits, exact source hashes, compiler logs,
+and the boundary-carrier review are stored in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-042`.
+The 15-minute continuation heartbeat was restored at the user's request.
+Work continues on actual native layer-cut components and chronological
+cutting interfaces; arbitrary disconnected free pieces are not assumed to
+have the lower-closed line-path certificate.
+
 ## Verification and commit records
+
+Checkpoint 042 adds three production modules and four explicit public names,
+for 351 Toy modules and 2,046 public declarations. Every new file passed
+trust-zero, warnings-as-errors, autoImplicit-false compilation. All preceding
+348 source hashes and strict records are retained unchanged. Both public
+registries and the umbrella include the new modules. Strict manifest SHA256:
+`8bf4259a7ff7e560aa3b99595de409dd9a0b51b02a07e9688834e3fb4e3775a0`.
+The integrated source is ready for complete `scripts/verify.sh` validation;
+the result and log hash will be recorded after that run.
 
 Checkpoint 041 adds one production module and two explicit public names,
 for 348 Toy modules and 2,042 public declarations. The new production file
@@ -1247,7 +1310,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 348 production modules below declare 2042 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 351 production modules below declare 2046 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -1494,6 +1557,15 @@ Boltzmann.Molecule.RawIncidence.toyLiveCrossBonds_eq_empty_of_upper_empty
 Boltzmann.Molecule.RawIncidence.toyBrokenCrossBonds_eq_empty_of_upper_empty
 Boltzmann.Molecule.RawIncidence.toyBrokenCrossBonds_empty_cut
 Boltzmann.Molecule.RawIncidence.toy_upperSingle_cross_eq_zero_of_no_neighbor
+```
+
+### ToyCrossCapacity.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCrossCapacity.lean) | SHA256: `3fec78314acd1eb6c63db9a747c4de987258b98988430e2374a28370035c7b97`
+
+```text
+Boltzmann.Molecule.RawIncidence.toy_cross_card_le_twice_X_card
+Boltzmann.Molecule.LayerData.toyPairedCrossBonds_card_le_twice_X_card
 ```
 
 ### ToyCrossCount.lean
@@ -2641,12 +2713,28 @@ Boltzmann.Molecule.LayerData.toyScheduledLayerTimes_mem_domain
 Boltzmann.Molecule.LayerData.toyScheduledLayerTimes_separated
 ```
 
+### ToyLayerSelectedBoundary.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerSelectedBoundary.lean) | SHA256: `7bcff010c47efc98cf51117f46aa85c28985631c64f232f904218077b337de91`
+
+```text
+Boltzmann.Molecule.LabeledMolecule.toy_selected_boundary_of_exactF
+```
+
 ### ToyLayerSelectedLoss.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLayerSelectedLoss.lean) | SHA256: `5bbec219558f1a61932a1070787a29a6488a59e75bfe4af4cba623205c62d4c6`
 
 ```text
 Boltzmann.Molecule.LabeledMolecule.toy_selected_paired_loss_of_exactF
+```
+
+### ToyLayerSelectedQuantitative.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerSelectedQuantitative.lean) | SHA256: `8707a0ac653aa28a70f99845e17f2c9c5ff20bb4a6ecc903785525411d319081`
+
+```text
+Boltzmann.Molecule.LabeledMolecule.toy_selected_paired_quantitative_of_exactF
 ```
 
 ### ToyLayerSelection.lean
