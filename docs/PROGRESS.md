@@ -1,5 +1,36 @@
 # Progress log
 
+## 2026-09-16: actual prefix paths and explicit induced-molecule realization
+
+Starting from pushed checkpoint `e6f89c2`, actual source-prefix restriction
+and literal port coverage construct exhaustive named target traversals.
+Parent bonds and serial transitions preserve their real identities and
+sides. Exact atom coverage and explicit source parent acyclicity prove
+the boundary ends, completing the original `LinePathWellFormed` law.
+All particles, including vacant ones, remain represented. Original
+unordered initial links are transported through actual line/end bijections,
+retaining diagonal pairs and extensionality. One explicit completion keeps
+the ambient layer bounds, atom layers and particle lifespans; all original
+molecule well-formedness clauses and C-kind are proved. Actual incident-edge
+equivalence then constructs the existing `AtomSubmoleculeRealization`.
+This is NOT yet a physical observation-prefix reduction: event-time layers
+and maximal incoming trajectory-piece identification remain OPEN. Exact
+assumptions, completion choices and verification belong to the source/handoff
+record. Full supplied-TeX closure is not claimed.
+All nine new modules, the umbrella and the axiom audit pass unchanged-byte
+actual-path trust-zero, warnings-as-errors, autoImplicit-false compilation
+(11 checks). All nine individual real builds pass. The 33 new public
+declarations are registered exactly once in the 313-module, 1,802-declaration
+task inventory. The unchanged full verification gate exits zero in 235.743
+seconds: 10,358 build jobs, 1,703 trust-audited files, 11,027 axiom-audited
+declarations and 13,180 blueprint declarations. Only the three permitted
+standard axioms occur; the script explicitly skips its absent optional
+Examples target. Immutable evidence and exact source hashes are retained
+in the source/handoff record and declaration inventory. The next step is
+the genuine chronological incoming event/atom equivalence and maximal-piece
+bridge, not an assumption that the ambient-layer completion realizes a
+shorter observation. Full supplied-TeX closure remains OPEN.
+
 ## 2026-09-16: construct actual raw prescribed-prefix carriers
 
 Pushed checkpoint `1a05737a1444ee6d1c15618705efb7ba695c034e`

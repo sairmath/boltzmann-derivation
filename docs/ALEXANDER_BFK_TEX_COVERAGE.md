@@ -34,6 +34,18 @@ on exceptional singular initial states are not a completion route.
 
 ## Active implementation sequence
 
+After pushed checkpoint `e6f89c2`, the actual prefix line paths are
+constructed: source initial-block restriction, exact retained port coverage,
+side-preserving constructor transport, full target fiber exhaustion and
+source-derived parent acyclicity give the genuine unique boundary ends
+and original `LinePathWellFormed`. Unordered initial links retain their
+original particle endpoints. One explicit ambient-layer completion proves
+all molecule laws and C-kind and constructs the existing full
+`AtomSubmoleculeRealization`. Its UNCHANGED ambient bounds are not claimed
+to be those of a shorter physical observation. Actual event-time layers,
+incoming maximal trajectory pieces and the source-enabled-event implication
+remain OPEN. This does not supply semantic soundness to the old oracle.
+
 After pushed checkpoint `1a05737`, actual raw prefix carriers are now
 constructed from the parsed atom subset, with all particle identities and
 explicit vacant-line empty edges. Literal port-fiber equivalences preserve

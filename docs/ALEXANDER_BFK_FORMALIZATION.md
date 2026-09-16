@@ -10,6 +10,113 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Actual prefix paths and ambient-layer realization after `e6f89c2`
+
+The raw incidence checkpoint is committed and pushed as
+`e6f89c21bdb2e2fcfa31e08e7e27bd909b62e10d`. This continuation closes
+its nonempty particle-line path obligation and constructs one EXPLICIT
+well-formed ambient-layer completion and Definition 8.1 realization.
+It does not equate that completion with a shorter physical observation.
+
+`AlexanderPrescribedPrefixSourceTraversal` proves the literal retained
+atom filter is an initial block of each genuine source traversal. The
+existing constructor-level prefix restriction supplies the actual initial
+walk, its original bottom edge, its real final outgoing edge, and the exact
+aligned edge slice. Port witnesses prove both directions of its complete
+retained-edge fiber; the atom filter gives its complete retained-atom fiber.
+Original nodup passes to the actual lists. No target coverage is assumed.
+
+`AlexanderPrescribedPrefixParentTransport` exhausts all ports of an
+original parent bond using its explicit one-port-per-side law. If its two
+actual endpoint atoms are retained, that SAME bond is internal, and the
+existing induced-form relation forces its target form to remain bond.
+Named `ParentVia` is then proved equivalent to the original relation.
+Only source bond orientation is needed here, not global parent acyclicity.
+
+`AlexanderPrescribedPrefixNamingExtensions` supplies total maps with
+actual retained fallbacks. Every recorded atom and edge is first proved
+retained, so no outside fallback value occurs in a transported traversal.
+`AlexanderPrescribedPrefixTraversalTransport` discharges the actual local
+serial and parent obligations of constructor transport. Its target atom
+and edge lists are EXACTLY the named original lists, with injectivity on
+those literal carriers proving both nodup statements.
+
+`AlexanderPrescribedPrefixTraversalCoverage` proves that the constructed
+target walk exhausts the entire target ownership fiber and exactly the
+retained atoms on that same original particle. Decoding a synthetic vacant
+edge in a nonempty fiber contradicts the actual retained atom witness.
+`AlexanderPrescribedPrefixLinePath` uses complete atom coverage, explicit
+ambient `ParentAcyclic` transported to the target, and proved edge laws to
+exclude a bond or empty end at either nonempty traversal boundary. Both
+ends have their actual bottom/top sides. The empty alternative retains
+its literal singleton vacant edge. These alternatives construct the unique
+ends and the FULL original `LinePathWellFormed`; no target end/path law
+or target acyclicity is a premise.
+
+`AlexanderPrescribedPrefixInitialLinks` uses the two proved line/end
+bijections to transport the original unordered initial-link pairs through
+the SAME particle identities. Every original link identity is retained;
+diagonal pairs and vacant particles are included. Actual pair equivalences
+prove extensionality from original link extensionality, and literal
+line/link incidence is preserved and reflected.
+
+`AlexanderPrescribedPrefixMolecule` explicitly chooses unchanged AMBIENT
+layer bounds, original layers for retained atoms, and original lifespans
+for all particle lines. Parent reflection and atom/line reflection prove
+the two layer laws. Exact bottom-end ownership proves initial-link start
+layer compatibility. All six original molecule well-formedness clauses
+are therefore proved, and the complete parse proves every atom is C-kind.
+`AlexanderPrescribedPrefixRealization` constructs the actual retained-edge
+equivalence onto precisely the target edges with a real port, then fills
+the EXISTING `AtomSubmoleculeRealization` with the proved atom, edge, port,
+kind, side, ownership, seriality and well-formedness laws.
+
+Exact assumptions remain visible: source traversal coverage needs the
+actual parse and source `LinePathWellFormed`; raw traversal transport needs
+source bond orientation and literal retained source lists; target end and
+path construction also uses source `ParentAcyclic`. The final ambient-layer
+realization takes only the actual parse and genuine ambient `WellFormed`.
+No target molecule certificate or physical semantic oracle is an input.
+
+This ambient-layer completion is a deliberate valid Definition 8.1 choice,
+not a proof that its unchanged upper bound equals an incoming observation's
+layer count. The next physical construction must assign actual event times
+and observation-compatible layers and map the actual named edges/segments
+to genuine maximal incoming trajectory pieces. Time zero, unordered pairs,
+both sides, the strict incoming horizon, dimension and positive diameter
+remain explicit downstream obligations. The existing first-band oracle
+obstruction is not removed by this combinatorial realization, and no
+unconditional equality with the source layered governing rule is asserted.
+In particular, the existing word-position/retained-atom equivalence only
+asserts its unordered pair law. Parent/event-time order must NOT be inferred
+from that equivalence or from equal event counts. The next event bridge
+should jointly follow the actual reverse-chronological word constructors
+and fresh-atom parse insertions: older events keep their atoms and times,
+the new atom receives the actual final collision time, and proper-descendant
+closure plus explicit source acyclicity prove strict parent-time order.
+The subsequent maximal-piece correspondence must use this genuine event map.
+Full supplied-TeX closure remains OPEN; the heartbeat continues.
+
+Validation on unchanged source bytes: all nine new modules, the umbrella,
+and the axiom audit pass actual-path `--trust=0 -DwarningAsError=true
+-DautoImplicit=false` compilation (11 checks), and all nine individual real
+builds pass. The 33 public declarations are registered exactly once; the
+task inventory now contains 313 modules and 1,802 declarations. The unchanged
+full ten-check gate exits zero in 235.743 seconds: 10,358 build jobs,
+1,702 imported modules, 1,703 trust-audited files, 3,522 internal import
+edges, 11,027 axiom-audited declarations and 13,180 blueprint declarations.
+Only `Classical.choice`, `Quot.sound` and `propext` occur. The optional absent
+`Boltzmann/Examples.lean` target is explicitly skipped by the unchanged
+script, not claimed as checked. Immutable evidence is retained as
+[strict compilation](ALEXANDER_BFK_PREFIX_REALIZATION_STRICT.json),
+[individual builds](ALEXANDER_BFK_PREFIX_REALIZATION_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_PREFIX_REALIZATION_VERIFY.json) and
+[verbatim full-gate output](ALEXANDER_BFK_PREFIX_REALIZATION_VERIFY.log).
+Source hashes and every public declaration are recorded in the declaration
+inventory; the complete checkpoint manifest is refreshed after these records.
+The locked TeX, verification script and protected parallel-work files are
+unchanged. GitHub SSH authentication independently identifies `sairmath`.
+
 ### Constructed all-particle raw prefix after `1a05737`
 
 The event-parsing checkpoint is committed and pushed as

@@ -10,6 +10,19 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The continuation after `e6f89c2` derives complete nonempty raw line paths
+from actual source initial traversals and exact retained port/atom fibers.
+Target boundary ends use explicit source `ParentAcyclic`; target acyclicity
+and target path laws are proved, not assumed. Unordered original initial
+links transport through genuine line/end bijections. The constructed
+well-formed C-molecule and existing `AtomSubmoleculeRealization` use the
+explicit UNCHANGED ambient layer bounds and lifespans. This choice is valid
+for the Definition 8.1 completion but is not frozen as a physical incoming
+prefix at arbitrary time. Event-time layers, exact horizon and genuine
+maximal-piece correspondence remain separate construction obligations.
+Neither full TeX closure nor semantic soundness of the old oracle follows
+from this purely molecular realization.
+
 The continuation after `1a05737` constructs an ALL-particle raw prefix
 incidence on actual retained carriers and explicit vacant-particle empty
 edges. General Definition 8.1(3) does not itself fix that empty allocation;
