@@ -898,10 +898,19 @@ trust-zero, warnings-as-errors, autoImplicit-false compilation. The preceding
 335 source hashes and strict records are unchanged. Both explicit registries
 and the 1,893-import umbrella are updated. Strict manifest SHA256:
 `80cf803c15e5e7adb2131dd6d1b3cc3c6568ccbe098eeaa0829ebd42eab32b40`.
-The complete scripts/verify.sh run for this frozen source batch is pending;
-checkpoint 038 below remains the preceding fully verified checkpoint until
-the new run completes. Independent same-witness, source-scope and original
-particle-carrier reviews are retained with this batch.
+All ten stages of `bash scripts/verify.sh` passed at
+`ffeb8a7bf366ac6d4ad86468cbac8fd6544d79e6` in 141.4082 seconds:
+10,549 build jobs, 1,893 umbrella modules, 1,894 audited Lean files,
+3,883 internal import edges, 14,092 axiom-audited declarations,
+16,245 blueprint declarations, and 20 documentation files with 361 local
+links. Only `Classical.choice`, `Quot.sound`, and `propext` were used;
+the absent optional Examples target was explicitly skipped.
+Full-verification log SHA256:
+`4729100187c45459ae05945f241fc6b88037bdb8351d83299be02ef7d90353d4`.
+Independent same-witness, source-scope and original particle-carrier reviews
+are retained with this batch. The final status-only update is followed by
+the source/log hash, registry, branch-scope and clean-tree checks in
+`FINAL_POSTCHECK.txt`.
 
 Checkpoint 038 adds 22 production modules and 69 explicit public names, for
 335 Toy modules and 2,022 public declarations. Each new production file is
