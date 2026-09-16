@@ -23386,6 +23386,185 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 419: finite original marked classes and actual component transports (2026-09-15)
+
+C419 preflight and independent saved-blob receipt:
+
+- Base commit: `3d5c553420d9d9b54067ddaa1df95943b3f93fcb`.
+- Reviewed staged tree: `c92353d9e7d1d9e686b3e2a2dc42da2c9dd02362`.
+- All seven production modules and the umbrella passed strict trust-zero
+  Lean, warnings as errors, autoImplicit false and default resources;
+  all eight logs are empty and the process was reaped successfully.
+- Stable-stage preflight passed all ten checks: 10,600 build jobs,
+  1,944 modules, 1,945 trust-audited Lean files, 4,036 internal import edges,
+  13,636 public axiom-audit declarations and 15,789 blueprint declarations.
+- English checks passed for 19 documents; link checks covered 381 files
+  and 11 local links. The absent Examples target was explicitly skipped.
+- Preflight log: `/tmp/boltzmann-c419.UlKjBB/verify-preflight.log`;
+  653 lines / 57,989 bytes; SHA256
+  `06f76d5daf26589c984cf0570441f23cc6650a7d412edcb59af2702380c8a2e8`.
+- Independent immutable saved-blob QA verified fourteen paths, seven source
+  hashes, 1,192 lines / 62,749 bytes, 22 public declarations
+  (four definitions and eighteen theorems), three private definitions and
+  seven private theorems. Both registries are exact and duplicate free.
+  Four import substitutions recover reviewed scratch, adding 36 bytes.
+  The four sections are identical and historical documents recover
+  except the current operational frontier.
+- Original marked-class finiteness and the conditional later-layer
+  separated series are proved. Actual selected local transport packages
+  and two-component arbitrary-input Fubini are connected; full finite
+  physical operator composition, single-root covariance and the unchanged
+  every-permutation compatibility premise are NOT discharged here.
+- The protected 41-line work-split edit remains unstaged and byte-identical.
+  Both external workers are untouched. Section 11 independently advanced
+  to `57a407d9a5be307ceac6828bb21edacb2cdefe20` with thirteen untracked
+  toy files; Claude remains at `a2156fd7` with its four existing statuses.
+  No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-only delta QA precede local commit.
+
+Based on verified C418 `3d5c553`, this milestone proves finiteness of the
+ORIGINAL fixed-root marked classes and separates their conditional
+later-layer class sum. In parallel it connects actual component dynamics
+to the existing associated-transport interface and proves two-component
+arbitrary-input composition. It does not prove the physical Penrose law.
+
+- C1086 proves unmarked fixed-H finiteness by a single genuine label
+  permutation carrying H to Icc 1 H.card, quotient descent, and injectivity
+  back through that permutation. It then constructs a finite cover of the
+  ORIGINAL fixed-H marked quotient: an original unmarked class and a
+  finite subset of its chosen representative's actual line carrier.
+  Surjectivity transports the marked lines through a full molecule
+  isomorphism. Empty H is included. No new marked predicate, quotient
+  equivalence or extra hypothesis replaces the original one.
+- C1087 obtains finiteness of the original eligible retained-class fiber
+  through C1078, and of the original independent class choices through
+  C1075's exact Sigma/Pi equivalence. All real weights are therefore
+  summable. The actual choice series separates into a sum over H subset Q,
+  the original eligible retained-class sum and the product of original
+  Definition-5.11 single-class sums. Finite fibers justify the sum/product
+  exchanges; no extra convergence premise is added.
+- C1090 composes this separation with the genuine class-average product
+  reader and the existing conditional outer correspondence, for ell != 1.
+  Its conclusion includes summability of the ORIGINAL marked-class
+  series and the separated retained/single formula. Integrability is
+  required only for H subset Q and the single carrier Icc 1 1, not for
+  all finite root sets. The literal ambient root restrictions, original
+  existential eligibility and factorial-normalized orbit averages remain.
+  Its every-choice, EVERY-permutation physical compatibility assumption
+  for the actual normalized alternative assembly is unchanged.
+- C1089 packages the ACTUAL allocated retained molecule and ACTUAL
+  allocated previous-label set as an original marked component. Stored
+  root equality transports only the exact-predicate proof. C1079's real
+  canonical order-preserving relabeling then gives an existing marked
+  order isomorphism and equality of actual unchecked retained weights,
+  using equation (5.15), coherent cumulants and source integrability.
+  This is a retained fixed-root result, not single-root covariance.
+- C1085 packages each literal component as the existing one-layer
+  molecule and proves arbitrary-input composition for two distinct
+  signed associated component transports. The result is one actual
+  product-fiber sum, with both original reduction indicators, the
+  product of overlap signs and the same sequential replacements.
+  Finiteness follows from the existing universal raw-summability fields.
+  The zero-based Configuration version uses the existing coordinate
+  equivalence and exact component readers, not an assumed input split.
+- C1088 embeds each actual component raw flow fiber in an ambient fiber
+  through the existing product-flow conjugacy. Other component INPUTS
+  are taken from the existing base and flowed to their actual outputs;
+  arbitrary output-fiber nonemptiness or flow surjectivity is not assumed.
+  Ambient constant-1 summability forces finiteness, hence summability for
+  every local input. Semantic restriction closure and local uniqueness
+  remain explicit, and the base-selected realization family is unchanged.
+- C1091 constructs the EXISTING associated-transport realization from
+  that actual family, its literal Definition-3.17 prescription context,
+  original normalized labels and existing label-compatible reduction
+  certificate. The proved one-layer duration and C1088 fill rawSummable.
+  Exact flow, reduction and signed-operator readers are proved. No
+  independently selected local flows or new local analytic premise occur.
+
+The strong ambient/raw summability interface is not the weaker paper-facing
+injectivity on indicator support. The labeled associated reduction
+certificate is not silently equated with bare reduction. No arbitrary
+operators commute. Two-component arbitrary-input Fubini does not yet
+supply the full finite ordered physical transport identity.
+
+Locked source: arXiv:2408.07818v3, Definition 5.7(2c), printed pp. 41--42;
+Definition 5.11 and Remark 5.13, p. 48; Definition 5.14 and complete
+Proposition 5.16, pp. 49--54, especially (5.58)--(5.69). The full relevant
+context and direct carrier, quotient and transport APIs were read.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All seven final scratch modules passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and default resources, with empty final logs.
+Independent complete source/direct-API QA passed. C1085's final repairs use
+typed transitivity and congruence for the same signed operator and component
+readers. C1087 adds three explicit dependent argument types; C1088 supplies
+the dimension and explicitly includes the existing local-uniqueness
+hypothesis. C1090 simplifies the goal before applying the same typed
+component-product equality. Preserved originals reverse exactly. C1086,
+C1089 and C1091 compiled unchanged. Production changes only four scratch
+import paths, adding 36 bytes; no statement, trust or resource changes.
+
+Next prove full finite ordered arbitrary-input transport composition,
+identify the actual ambient transport by its fiber equivalence and literal
+indicator/sign factors, and establish the actual (5.29) multipliers and
+every-permutation Penrose compatibility. Single-root renaming after (5.69)
+still needs a genuine operator covariance bridge; fixed-root (5.15) is not
+that bridge. The unrestricted current first-layer decoder is concretely
+noninjective; preserve its source/physical convention distinction and the
+valid later-layer, covered-input and assembled-image results.
+
+Full (5.61), physical (5.59), quantitative (5.46), operator/L1 realization
+and Proposition 5.16 remain open. Prescribed history/Footnote-6, signs,
+fixed-end parameters and bad-initial-set null-image control remain.
+Original Bol-seminorm/Step-3 still requires d <= 4 lattice-ball coverage,
+despite all-dimensional pointwise Gaussian solutions. No changed seminorm,
+uncontrolled B0, Proposition 7.5, Proposition 7.2 or Theorem 1 closure.
+
+Both external workers and the protected 41-line work-split edit are
+untouched. Worker progress is outside this checkpoint. No push or usage
+reset; the existing ten-minute heartbeat is unchanged.
+
+Production freeze: 1,192 lines / 62,749 bytes; 22 public declarations
+(four definitions and eighteen theorems), three private definitions and
+seven private theorems.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition514ArbitraryInputTransportComposition.lean` | 280 | 15543 | `b4da719abe6c7e95c1eb4281c14c5a76cb776459cbce069f98f2d25dccb9b18d` |
+| `Boltzmann/HardSphere/Definition514MarkedClassFinite.lean` | 174 | 7920 | `0ee904eb1b081d0c29ce4cca2cf5c3c1f0d53a22fa78ed1cee63b2fad0ddcb12` |
+| `Boltzmann/HardSphere/Definition514IndependentClassChoiceFinite.lean` | 152 | 8220 | `9ec6c94c98e7e48de1d43b5a2afd230ee8581be955d38b7ed639b8915458c1d8` |
+| `Boltzmann/HardSphere/Definition514ComponentFiberFinite.lean` | 147 | 7034 | `2eae4508bcc69675754bfded21645ade00c78ea8dc4bd4e9812f552ba04b33ac` |
+| `Boltzmann/HardSphere/Definition514CanonicalAllocatedMarkedRelabeling.lean` | 132 | 7175 | `09d11d74b82e9e0fe5d8c2db389965ab019317b5c00adbf4850a07fdb45a8506` |
+| `Boltzmann/HardSphere/Definition514LaterLayerClassSumFactorization.lean` | 167 | 9401 | `466b8f70073088769b0e1d490605846a4898fe694f1b6c423f51350e1fa84a8f` |
+| `Boltzmann/HardSphere/Definition514ActualComponentTransportRealization.lean` | 140 | 7456 | `ea1347079ccaf1db501d9eb8d1b0cfecba62c9092ef5b79e4ac75b99cd86cb01` |
+
+Exact public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.definition514ActualComponentOneLayerMolecule`
+- `Boltzmann.HardSphere.definition514ActualComponentOneLayerMolecule_molecule`
+- `Boltzmann.HardSphere.definition514TwoSignedComponentLifts_arbitraryInput`
+- `Boltzmann.HardSphere.definition514TwoNormalizedSignedComponentLifts_arbitraryInput`
+- `Boltzmann.HardSphere.definition511FAtRoot_finite`
+- `Boltzmann.HardSphere.definition514MarkedExactFAtRootClass_finite`
+- `Boltzmann.HardSphere.definition514Equation561EligibleRetainedClass_finite`
+- `Boltzmann.HardSphere.definition514Equation561IndependentClassChoice_finite`
+- `Boltzmann.HardSphere.definition514Equation561IndependentClassChoice_summable`
+- `Boltzmann.HardSphere.definition514Equation561IndependentClassChoice_tsum_factorization`
+- `Boltzmann.HardSphere.definition514ComponentFlowFiber_finite_of_ambientConstantSummable`
+- `Boltzmann.HardSphere.definition514ComponentFlowFiberSummable_of_ambientConstantSummable`
+- `Boltzmann.HardSphere.definition514Equation561AllocatedRetainedMarkedComponent`
+- `Boltzmann.HardSphere.definition514Equation561AllocatedRetainedMarkedComponent_molecule`
+- `Boltzmann.HardSphere.definition514Equation561AllocatedRetainedMarkedComponent_previousLabels`
+- `Boltzmann.HardSphere.definition514Equation561CanonicalAllocatedRetainedMarkedOrderIso`
+- `Boltzmann.HardSphere.definition514Equation561CanonicalAllocatedRetainedUncheckedWeight_eq`
+- `Boltzmann.HardSphere.definition514Equation561ClassOrbitAverage_tsum_factorization_of_layer_ne_one`
+- `Boltzmann.HardSphere.definition514ActualComponentTransportRealization`
+- `Boltzmann.HardSphere.definition514ActualComponentTransportRealization_flow`
+- `Boltzmann.HardSphere.definition514ActualComponentTransportRealization_reducesToM`
+- `Boltzmann.HardSphere.definition514ActualComponentTransportRealization_signedOperator_apply`
+
 ## CYCLE 418: actual marked inputs, ordered labels and independent class weights (2026-09-15)
 
 C418 preflight and independent saved-blob receipt:
