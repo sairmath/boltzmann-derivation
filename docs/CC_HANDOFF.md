@@ -7,37 +7,33 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-C435, based on verified C434 `16fe12a`, proves joint live-volume
-domination for TWO genuine independent growing-prefix kernels, with
-both original bottom measures. Its null-avoidance theorem has ONE
-joint-bottom AE quantifier BEFORE both compatible-state quantifiers.
-Every original edge has a combinatorially selected bounded frontier
-count, independent of phase/time states. The physical disjoint-subset
-chart preserves both original blocks AND the complement volume.
+C436, based on verified C435 `5599aa2`, closes the explicit
+nonzero-relative-velocity and reference-existence premises in the
+PAPER-side total actual-component multiplier factorization, AE in
+the ORIGINAL physical initial volume. The same exceptional set works
+for ALL Hprev, actual reduction witnesses and paper-time selections.
 
-These are ingredients, not yet physical Definition-5.3 AE contact
-nullity. Next derive the equal-velocity null cylinder, combine exact
-edge readers, and connect actual C-reduction bottom phases to the
-genuine physical initial/clock charts. Do not discard complement or
-assume null preimages under selected partial flows.
+The route is exact: original all-line velocity diagonal nullity;
+edge-before-state growing-frontier readers; actual physical subset/
+bottom volume charts with the unnormalized complement; derived actual
+C-reduction bottom alignment and regularity; actual local-piece
+velocity inequality; same-time witness comparison and contact rigidity;
+finite ORIGINAL O-atom intersection; exact full joined-pair support
+partition; supported and zero-factor branches for the existing total
+PAPER products. No measurable selector or new dynamics premise occurs.
 
-Separately, the existing TOTAL PAPER multiplier now factors into the
-actual component TOTAL PAPER multipliers under ONLY the explicit
-ORIGINAL reference's nonzero relative velocities, dimension at least
-two and positive diameter. Local time-choice independence is derived;
-no local phase/velocity or time-matching assumption is added.
-This conditional result does not identify PAPER with CERTIFIED order.
-
-C433 projected certified support still differs from independently
-evolved component support. Actual truncation isolation, prefix-rule
-restriction, selected solution uniqueness and Footnote-6 history
-compatibility remain unresolved. Physical (5.14)/(5.59), every-permutation
-compatibility, single-root covariance, full (5.61), quantitative (5.46),
-operator/L1 and Proposition 5.16 remain open. C1091/C1096/C1099 are
-C-only; C1108 changes only a NEW associated boundary.
-Preserve first-layer decoder, fixed-end/sign, bad-initial null-image
-and original Bol-seminorm/Step-3 d <= 4 gaps. No numbered main-result
-closure. Preserve workers and the unrelated work-split edit unstaged.
+Next establish actual PAPER component configuration locality and follow
+the source-faithful physical operator route. The CERTIFIED full-reduction
+order predicate remains distinct from the pair-composed PAPER order;
+AE time uniqueness alone cannot identify different dynamics.
+Actual truncation isolation, prefix-rule restriction, selected solution
+uniqueness and Footnote-6 history remain unresolved. Physical (5.14)/(5.59),
+every-permutation compatibility, single-root covariance, full (5.61),
+quantitative (5.46), operator/L1 and Proposition 5.16 remain open.
+C1091/C1096/C1099 remain C-only; C1108 changes only a NEW associated
+boundary. Preserve first-layer decoder, fixed-end/sign, bad-initial
+null-image and original Bol-seminorm/Step-3 d <= 4 gaps. No numbered
+main-result closure. Preserve workers and unrelated work-split edit.
 No push.
 ## Historical operational frontier: C371 (2026-09-14)
 
@@ -14671,6 +14667,223 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 436: physical-initial AE paper-time uniqueness and total component products (2026-09-15)
+
+Based on verified C435 `5599aa2af60e1e6cf5f3e31999dffcc9e306c72e`.
+This cycle closes the explicit nonzero-relative-velocity and reference-
+existence premises in the PAPER-side actual-component total multiplier
+identity, almost everywhere in ORIGINAL physical initial volume.
+It does not close the CERTIFIED/PAPER order bridge or physical (5.59).
+
+The common exceptional set is obtained for the fixed retained molecule,
+actual reconstruction boundary and exact O-atom indexing. ALL actual
+reduction witnesses, all paper-time choices, and then EVERY root-splitting
+parameter are quantified after that set. There is no uncountable
+intersection over molecule presentations or measurable witness selector.
+
+Production source map and exact scope:
+
+- C1174, `Boltzmann/Molecule/IndependentRegularStateEdgeVelocities.lean`:
+  the equal-velocity diagonal is null for positive dimension, by singleton
+  sections. Actual all-line evaluation and phase velocity projection are
+  quasi-measure-preserving; no complementary volume is normalized.
+  C435's edge-before-state frontier counts and joint-prefix null avoidance
+  give one joint ALL-bottom AE set for all original edge pairs and BOTH
+  arbitrary compatible fully regular states.
+- C1175, `Boltzmann/HardSphere/Definition53PhysicalInitialBottomCoordinates.lean`:
+  the actual physical subset is reindexed by its genuine line labels and
+  line/bottom bijection, then transported by the literal negative origin.
+  The resulting measurable equivalence preserves the complete bottom
+  volume. Actual reduction particle-line agreement, the actual partial
+  initial condition and the existing bottom-piece theorem derive equality
+  of the ENTIRE actual absolute-clock bottom tuple with this chart.
+  The real origin is source layer metadata times the original width,
+  independent of the reduction witness. No alignment premise is added.
+- C1176, `Boltzmann/HardSphere/Definition53DisjointPhysicalInitialBottomAE.lean`:
+  composing the two actual bottom charts with the exact physical
+  A/B/complement chart gives a quasi-measure-preserving full-initial map.
+  The complement is projected only for null preservation, not a false
+  volume equality. Arbitrary joint-bottom AE predicates transfer without
+  assuming measurable predicates or selected reductions.
+- C1177, `Boltzmann/HardSphere/Definition53DisjointReductionEdgeVelocityAE.lean`:
+  for a fixed disjoint actual C-molecule pair, original physical AE
+  precedes BOTH arbitrary actual Definition-5.3 witnesses and all original
+  edges. Source well-formedness supplies schedules and presentations.
+  Actual C-reduction regularity is proved, not assumed; the derived bottom
+  laws discharge compatibility. Free transport preserves velocity of the
+  SAME maximal pieces, yielding actual LOCAL virtual-velocity inequality.
+- C1178, `Boltzmann/HardSphere/Definition53FixedInteractionContactTimeAE.lean`:
+  the existing fixed interaction wrapper covers arbitrary fixed molecules.
+  Non-disjoint sets admit no such context. On the joint AE set, all actual
+  contexts and all edge pairs have unequal represented-piece velocities.
+  Same-time witness comparison plus affine-contact rigidity prove time
+  uniqueness even for two different actual contexts. Both original piece
+  carriers and the closed layer window stay in the contact predicates.
+- C1179, `Boltzmann/HardSphere/PaperOverlapTimeChoiceAE.lean`:
+  a finite intersection over ORIGINAL O-atoms precedes every actual paper
+  realization. Each atom's two reconstructed molecules are fixed before
+  AE. All complete paper-time functions agree; the EXISTING literal paper
+  choice-independence predicate holds AE, and the EXISTING total PAPER
+  product equals its value at every realization supplied after AE.
+- C1180, `Boltzmann/HardSphere/Definition529ActualComponentPaperProductAE.lean`:
+  the original retained-reference velocity set does not depend on Hprev.
+  Thus ALL Hprev, parts and choices can follow the same AE quantifier.
+  Every local actual selector equals the genuine original pullback.
+  On original realization support, C435's exact total-paper component
+  product theorem now has no assumed velocity inequality.
+- C1181, `Boltzmann/HardSphere/Definition529PaperTimeSupportPartition.lean`:
+  actual full joined-pair sigma-carrier surjectivity and pointwise event
+  equivalence give original pair support iff support on EVERY actual
+  component. The existing realization-existence theorem then gives the
+  corresponding Nonempty equivalence. Unsupported original data yield a
+  genuinely unsupported component and a literal zero total-paper factor.
+  This proves the off-support total product identity without dimension,
+  diameter, time-choice or contact assumptions. No scalar product is used
+  to infer a termwise event.
+- C1182, `Boltzmann/HardSphere/Definition529TotalPaperProductAE.lean`:
+  supported and unsupported branches give the SAME existing total
+  original PAPER multiplier as the product of existing total ACTUAL
+  component PAPER multipliers, AE for EVERY Hprev. Only dimension at
+  least two and positive diameter remain beyond the original retained
+  boundary. No Nonempty, hvelocity, choice-independence, local time
+  compatibility or local phase-isomorphism premise remains.
+
+Source fidelity: locked arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 5.1--5.3 and Remark 5.4 (printed pp. 37--38) distinguish
+independent partial/composed trajectories from restrictions of the full
+trajectory. The complete Lemma 5.6 and Lemma 5.5 proofs (pp. 39--40)
+retain their separate truncation/continuation obligations. Definition 5.7,
+equation (5.10) and Remark 5.8 (pp. 41--42) use actual pair-composed
+overlap times. Definition 7.3, Remark 7.4 and local calculation (7.15)
+supply the previously proved growing-kernel setting. Proposition 10.4(2),
+its Euclidean argument and footnote 11 retain the dimension restriction.
+No printed strictness, clock sign, carrier or normalization was changed.
+
+Nine production modules contain 1,141 lines / 60,978 bytes, with
+27 exact public declarations: one definition and 26 theorems;
+there are no private declarations. Final scratch-to-production changes
+are import-only, with byte deltas +14/0/+9/+25/+9/+9/+9/0/+18
+in C1174--C1182 order. Public names are registered once each in
+both the axiom audit and blueprint; the generated umbrella is exact.
+
+Frozen production SHA256 values:
+
+- `Boltzmann/Molecule/IndependentRegularStateEdgeVelocities.lean`: `903d465154c80149de87c3788a1c36fadf59a34eb7e32ac7be89e37fa5ebc303`
+- `Boltzmann/HardSphere/Definition53PhysicalInitialBottomCoordinates.lean`: `ae666d97c3f9341d90c79a321a4db7b673b7c1a4472f9224c72d1d36bcb3162b`
+- `Boltzmann/HardSphere/Definition53DisjointPhysicalInitialBottomAE.lean`: `91e91e88b4330520df99bf8d42e9617cdea977810204c12e4305b3363729d3e6`
+- `Boltzmann/HardSphere/Definition53DisjointReductionEdgeVelocityAE.lean`: `a899421568ad678a19bc0d662a1b3a7f1d8003937b558de96dbde3e36c64fff8`
+- `Boltzmann/HardSphere/Definition53FixedInteractionContactTimeAE.lean`: `3ef07371ad92cb5055ed135b5f54932f4de4920012e17547728435687ff41831`
+- `Boltzmann/HardSphere/PaperOverlapTimeChoiceAE.lean`: `360f331d6548a48e39c62c45083943ed39483991c3502c15ffb6d121bb2d1903`
+- `Boltzmann/HardSphere/Definition529ActualComponentPaperProductAE.lean`: `7c2efc9f0a63be106bbf8315556cf507455ad267a0cbf142cbd89f61cd10d743`
+- `Boltzmann/HardSphere/Definition529PaperTimeSupportPartition.lean`: `b085c462a888e279d0565326c2fc67ceec8a702daa619bf7adf61de4405a8cd5`
+- `Boltzmann/HardSphere/Definition529TotalPaperProductAE.lean`: `f9e7bea0fe86f864dea95f6eb17876235a88f4098a515251e1c982d9e16c5fae`
+
+Verification and conservative repair record:
+
+All scratch passes use trust zero, warnings as errors, autoImplicit false
+and default resources. Initial C1174 failures concerned namespace lookup
+and measurability unfolding only: MeasureTheory.Measure defines QMP,
+while the product helper is in MeasureTheory.QuasiMeasurePreserving.
+Explicit helper qualification and unfolding velocity repair those proofs.
+C1174 and C1175 passed as empty-log children of root-reaped sequence
+88817, which stopped with exit one at C1176; later children did not run.
+C1176's product-map reduction was repaired by unfolding Prod.map and
+the already proved exact chart projections. Sequence 44556 was
+root-reaped exit zero with EMPTY C1176/C1177/C1178 logs.
+Sequence 35192 was root-reaped exit one: C1179 passed with an empty
+log; C1180 failed because intended section hypotheses were not included.
+Explicit `include hdimension hepsilon` retains both intended hypotheses.
+Sequence 79767 was root-reaped exit zero with EMPTY C1180/C1181 logs.
+C1182 sequence 93766 was root-reaped exit zero with an EMPTY log.
+Original pre-repair C1174/C1176 and C1180 hashes are recoverable exactly;
+C1180's pre-repair original is saved separately from its final scratch.
+Independent FULL semantic/API QA passed all nine final scratch sources,
+including quantifier order, exact actual APIs, support branches and repairs.
+Strict production sequence 71900 was root-reaped exit zero with EMPTY
+logs for all nine production modules and the umbrella. Complete staged
+preflight, receipt-inclusive gates and fresh immutable QA precede checkpoint.
+
+Remaining frontier, not hidden by this milestone:
+
+PAPER-side choice independence and total component factorization now hold
+AE, but CERTIFIED full-trajectory order is a distinct predicate. Definition
+5.7 does not simply identify independently evolved clusters with the full
+truncated reduction. Configuration locality, actual truncation isolation,
+prefix-rule restriction, selected uniqueness and Footnote-6 history remain
+separate. Physical (5.14)/(5.59), every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), operator/L1
+and Proposition 5.16 are open. C1091/C1096/C1099 remain C-only;
+C1108 changes only a NEW associated boundary. Preserve first-layer
+decoder, fixed-end/sign, bad-initial null-IMAGE and original
+Bol-seminorm/Step-3 d <= 4 distinctions. No numbered main-result closure.
+Workers and the unrelated work-split edit stay untouched. No push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.Molecule.volume_definition73IndependentLineVelocityDiagonal`
+- `Boltzmann.Molecule.ae_definition73IndependentRegularStates_edge_velocities_ne`
+- `Boltzmann.Molecule.ae_definition73IndependentRegularStates_all_edge_velocities_ne`
+- `Boltzmann.HardSphere.definition53PhysicalInitialBottomMeasurableEquiv`
+- `Boltzmann.HardSphere.definition53PhysicalInitialBottomMeasurableEquiv_bottomEndOf`
+- `Boltzmann.HardSphere.measurePreserving_definition53PhysicalInitialBottomMeasurableEquiv`
+- `Boltzmann.HardSphere.definition53MoleculePartialTrajectory_zero_line`
+- `Boltzmann.HardSphere.Definition53MoleculeReductionWitness.lineParticle_eq`
+- `Boltzmann.HardSphere.Definition53MoleculeReductionWitness.realClockOrigin_eq_source`
+- `Boltzmann.HardSphere.Definition53MoleculeReductionWitness.absoluteClockEdgePhase_bottomEndOf_eq_physicalInitialBottom`
+- `Boltzmann.HardSphere.Definition53MoleculeReductionWitness.absoluteClockBottomPhases_eq_physicalInitialBottom`
+- `Boltzmann.HardSphere.quasiMeasurePreserving_definition53DisjointPhysicalInitialBottom`
+- `Boltzmann.HardSphere.ae_definition53DisjointPhysicalInitialBottom_of_ae`
+- `Boltzmann.HardSphere.ae_definition53DisjointReductionWitnesses_all_edge_virtualVelocities_ne`
+- `Boltzmann.HardSphere.ae_definition57FixedInteractionContexts_all_edge_virtualVelocities_ne`
+- `Boltzmann.HardSphere.ae_definition57FixedInteractionContexts_edgePrecollision_time_unique`
+- `Boltzmann.HardSphere.ae_definition57ExactPaperOverlapTimeRealization_virtualVelocities_ne`
+- `Boltzmann.HardSphere.ae_definition57ExactPaperOverlapTime_function_eq`
+- `Boltzmann.HardSphere.ae_definition57ExactPaperOverlapOrderChoiceIndependence`
+- `Boltzmann.HardSphere.ae_definition57ExactTotalPaperIndicatorProduct_eq_atRealization`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.ae_retainedActualComponentPaperOverlapTime_function_eq_pullback`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.ae_retainedTotalPaperIndicatorProduct_eq_prod_actualComponents_of_nonempty`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedJoinedPairEvents_iff_all_actualComponents`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedPaperOverlapTimeRealization_nonempty_iff_all_actualComponents`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentTotalPaperIndicatorProduct_exists_eq_zero_of_not_nonempty`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedTotalPaperIndicatorProduct_eq_prod_actualComponents_of_not_nonempty`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.ae_retainedTotalPaperIndicatorProduct_eq_prod_actualComponents`
+
+C436 staged preflight and independent immutable-blob receipt:
+
+Base `5599aa2af60e1e6cf5f3e31999dffcc9e306c72e`; initial staged
+tree `a300e77e1aeb554264585ba32d581a0163eaa0b4`.
+Strict production sequence 71900 was root-reaped exit zero, with all
+nine module logs and the umbrella log empty. Complete ten-gate
+preflight 25609 was root-reaped exit zero and ends with
+`All local verification checks passed.`. Its log is 655 lines /
+58,137 bytes, SHA256
+`4d81608785f3ad139e155e63e6fa3d4793ddaa05a4d28cf077cf73d47af00741`.
+Metrics: 10,688 build jobs; 2,032 umbrella modules; 2,033 trust-scanned
+Lean files; 4,221 internal import edges; 14,109 axiom-audited and
+16,262 blueprint declarations. Only Classical.choice, Quot.sound and
+propext are used. English checks pass for 19 documents; links pass
+for 381 files and 11 local links. Gate 9 explicitly skips Examples.
+
+Independent immutable-source/API review passed every one of the sixteen
+paths, nine hashes, 1,141 lines / 60,978 bytes, and all 27 exact public
+registrations: one definition and twenty-six theorems. No private
+declarations occur. Scratch-to-production changes are import-only.
+Four identical initial C436 sections are 182 lines / 13,047 bytes,
+SHA256 `35b4b481deded40dccbd04ef424d3f716ec5fa6a07d659ce133446e6a38f90d8`.
+Removing them recovers all prior history byte-for-byte outside only
+the authorized current CC frontier replacement. Actual bottom/physical
+carriers, complete witness quantifiers, simultaneous Hprev scope,
+supported/off-support branches and all repairs were independently checked.
+
+The unrelated work-split +41 edit remains byte-identical and unstaged.
+Fresh read-only workers: Claude a2156fd7, same four changed/untracked
+paths; Section 11 fc85ce9e77eb991be590f42d832cce7f80c5559f with
+four modified files (umbrella, both registries and its status document).
+Neither worker was modified. This receipt is appended identically in
+all four documents. Final receipt-inclusive gates and a fresh
+post-REAP immutable ACK precede the guarded local checkpoint. No push.
 
 ## CYCLE 435: independent-prefix null avoidance and conditional total paper products (2026-09-15)
 
