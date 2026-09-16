@@ -330,6 +330,7 @@ import Boltzmann.Estimates.WeightedSpatialEssentialPreliminary
 import Boltzmann.ForMathlib.UniformIntervalPropagation
 import Boltzmann.HardSphere.ActualCollisionFreeIntervalGate
 import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
+import Boltzmann.HardSphere.ActualCollisionProfilePartition
 import Boltzmann.HardSphere.ActualReductionSupportedFlowNullImage
 import Boltzmann.HardSphere.AdmissibleHistoryReindex
 import Boltzmann.HardSphere.AllODeletionComponentRestrictionChain
@@ -398,6 +399,7 @@ import Boltzmann.HardSphere.CollisionBounds
 import Boltzmann.HardSphere.CollisionExchange
 import Boltzmann.HardSphere.CollisionMeasure
 import Boltzmann.HardSphere.CollisionNormalReversal
+import Boltzmann.HardSphere.CollisionPairBeforeTransition
 import Boltzmann.HardSphere.CollisionQuotient
 import Boltzmann.HardSphere.ComponentRestrictionClusterDeletedEdges
 import Boltzmann.HardSphere.ComponentRestrictionJoinedPairEmbedding
@@ -1038,6 +1040,7 @@ import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
 import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
 import Boltzmann.HardSphere.FixedIncomingSecondOutgoingNullPullback
 import Boltzmann.HardSphere.FixedPairTimedInitialConfigurationTransport
+import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
 import Boltzmann.HardSphere.FreeFlight
 import Boltzmann.HardSphere.FreeFlightVirtualPhase
 import Boltzmann.HardSphere.HistoryFreeContinuationAmbientOccurrences
@@ -1413,6 +1416,7 @@ import Boltzmann.HardSphere.SameLabelPairInteractionExistence
 import Boltzmann.HardSphere.SameLabelPairInteractionNaturality
 import Boltzmann.HardSphere.SameLabelPairSwapInteraction
 import Boltzmann.HardSphere.SameLabelPairTimedInteractionExistence
+import Boltzmann.HardSphere.SeparatedProfileFirstTime
 import Boltzmann.HardSphere.SingleCollisionFixedEnd
 import Boltzmann.HardSphere.SingleLayerRerooting
 import Boltzmann.HardSphere.SingleLayerRerootingRecovery
