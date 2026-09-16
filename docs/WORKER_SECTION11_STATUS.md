@@ -1119,7 +1119,64 @@ Independent actual-carrier and count-injection reviews, production compiler
 records and frozen proof sources are retained in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-043`.
 
+### Exact original component carriers and current port states (checkpoint 044)
+
+`ToyLayerComponentCarriers` constructs actual atom and port equivalences
+from the existing native layer names and free-piece maps. Explicit inverses
+return each same original atom or port, using its proved layer membership;
+no cardinality equality constructs an equivalence. The original component
+and raw incidence concepts are reused without a new carrier definition.
+
+`ToyLayerComponentForms` identifies every initial realized component port
+form with the original `piecePortForm univ C` on that same original port.
+The proof treats internal bonds, actual crossing bonds and inherited ends
+separately. Inherited fixed statuses are preserved, while only newly cut
+boundary ends become free. No fullness, NoTwo or forest input is required.
+
+`ToyLayerComponentPortIncidence` proves the actual port-to-atom commuting
+square and top/bottom side preservation. It preserves and reflects equality
+of two incident edges through the original free-piece edge injection, native
+edge naming injection, and retained `Sum.inl` branch. Parallel original
+edge identities are retained; induced empty edges are not reinterpreted as
+original port edges.
+
+`ToyLayerComponentCurrentForms` proves the corresponding current-state
+identity for every removed original set `B` inside `C` and next cut `T`
+inside `C` minus `B`. The realized remaining/cut carriers are literal
+pullbacks through the actual atom map. Its piece form equals the original
+`piecePortForm (univ minus B) T` on the same original port. The proof first
+establishes the exact original segment-intersection identity, then reuses
+`toyRefinementPiece_nested_form`; the comparison piece does not need an
+unproved global line-path certificate. Existing fixed ends are never reset.
+
+`ToyLayerComponentAtomAccounting` applies to every supplied complete actual
+component DOWN trace. For each original atom separately, the count of its
+occurrences in the actual projected cut list is one if it belongs to the
+original component and zero otherwise. Each cut's membership is identified
+through the actual inverse map before invoking existing singleton trace
+conservation. No per-atom conclusion is inferred from a total sum, and no C,
+fullness, NoTwo or forest premise is required for this accounting theorem.
+
+This checkpoint closes original identities and all current port forms inside
+the component, including arbitrary previously deleted atoms inside it. It
+does not yet assert a concatenated whole-molecule preprocessing trace or
+transport all elementary shape counters. Prior deletion of atoms outside
+the component needs its own preserved-state argument. The literal
+coefficient-one Proposition 11.24 and general Proposition 10.4 remain
+unclosed. Independent source/inverse/fixed-state reviews and strict logs are
+retained in
+`/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-044`.
+
 ## Verification and commit records
+
+Checkpoint 044 adds five production modules and eight explicit public names,
+for 364 Toy modules and 2,063 public declarations. Every new file passed
+trust-zero, warnings-as-errors, autoImplicit-false compilation. All preceding
+359 source hashes and strict records are unchanged. Both public registries
+and the umbrella include the new modules. Strict manifest SHA256:
+`99044d00bef3781e302f6450a572ac6834c6b8aec5631aaed18ccdda218cbec9`.
+The integrated source is ready for complete `scripts/verify.sh` validation;
+the result and log hash will be recorded after that run.
 
 Checkpoint 043 adds eight production modules and nine explicit public names,
 for 359 Toy modules and 2,055 public declarations. Every new file passed
@@ -1407,7 +1464,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 359 production modules below declare 2055 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 364 production modules below declare 2063 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -2523,6 +2580,25 @@ Boltzmann.Molecule.ToyLayerChainFixture.main_root_top_cycle
 Boltzmann.Molecule.ToyLayerChainFixture.root_prefix_alternative
 ```
 
+### ToyLayerComponentAtomAccounting.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentAtomAccounting.lean) | SHA256: `58f2cfd873e34bdffdb49e312bd66643127b4b09945de17e5cf82bc612106b71`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_original_atom_count
+```
+
+### ToyLayerComponentCarriers.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentCarriers.lean) | SHA256: `74751eb8bbb2f2e540c5125c4de06878ab334d24052896a8484ffb7fa17bb525`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_freeAtomEquiv
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_freeAtomEquiv_val
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePortEquiv
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePortEquiv_val
+```
+
 ### ToyLayerComponentClosure.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentClosure.lean) | SHA256: `63edc0e8a9eebd55a1ca6506abd11962cd527c6837f2bc091e667d10026fa84b`
@@ -2539,12 +2615,36 @@ Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_linePath
 Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_connected
 ```
 
+### ToyLayerComponentCurrentForms.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentCurrentForms.lean) | SHA256: `3a548a372f82b28ab92731987ed9c5654054ac8d9da4c82a52db6c6c92feda48`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_current_piecePortForm
+```
+
 ### ToyLayerComponentDown.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentDown.lean) | SHA256: `e96425e547e7dd3376217296fcffc01669fdb37179a9e5a70ac38ad530abf720`
 
 ```text
 Boltzmann.Molecule.MoleculeData.toy_layerComponent_down_exists
+```
+
+### ToyLayerComponentForms.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentForms.lean) | SHA256: `0d6979352ab45853c0e6e22c5327f56d58233dae5e63d0e8253dca3103c17610`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_freePiece_port_form
+```
+
+### ToyLayerComponentPortIncidence.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerComponentPortIncidence.lean) | SHA256: `5fd3726fa497dc5ca4580573386f70bf6103a8278f1835c4a2dd61ac7a5f7991`
+
+```text
+Boltzmann.Molecule.MoleculeData.toy_layerComponent_port_incidence
 ```
 
 ### ToyLayerConnections.lean
