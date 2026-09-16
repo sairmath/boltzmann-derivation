@@ -1319,6 +1319,7 @@ import Boltzmann.Molecule.Cutting.ToyComponentMerge
 import Boltzmann.Molecule.Cutting.ToyComponents
 import Boltzmann.Molecule.Cutting.ToyConfigurationSeparation
 import Boltzmann.Molecule.Cutting.ToyCrossBounds
+import Boltzmann.Molecule.Cutting.ToyCrossCapacity
 import Boltzmann.Molecule.Cutting.ToyCrossCount
 import Boltzmann.Molecule.Cutting.ToyCrossEffects
 import Boltzmann.Molecule.Cutting.ToyDown
@@ -1405,7 +1406,9 @@ import Boltzmann.Molecule.Cutting.ToyLayerPropositionTemporal
 import Boltzmann.Molecule.Cutting.ToyLayerRoots
 import Boltzmann.Molecule.Cutting.ToyLayerRouteObstruction
 import Boltzmann.Molecule.Cutting.ToyLayerScheduleTimes
+import Boltzmann.Molecule.Cutting.ToyLayerSelectedBoundary
 import Boltzmann.Molecule.Cutting.ToyLayerSelectedLoss
+import Boltzmann.Molecule.Cutting.ToyLayerSelectedQuantitative
 import Boltzmann.Molecule.Cutting.ToyLayerSelection
 import Boltzmann.Molecule.Cutting.ToyLayerSelectionComplete
 import Boltzmann.Molecule.Cutting.ToyLayerSelectionCompleteExceptional
