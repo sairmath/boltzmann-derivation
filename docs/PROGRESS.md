@@ -1,5 +1,29 @@
 # Progress log
 
+## 2026-09-16: physical line-particle bijection and collision endpoints
+
+The verified incoming-graph checkpoint is pushed as
+`33ac16b77a0b9b6904aab9da6da22929adee8025`. The continuation constructs
+actual maximal pieces at every observation, proves their incoming endpoint
+membership, identifies the physical unordered endpoints of each C-atom,
+and continues each particle through a genuine serial molecular traversal.
+Global physical admissibility then discharges local closure gluing; a
+finite closed-cover connectedness argument proves injectivity of the actual
+line-particle map. No cardinality shortcut, assumed gluing field or terminal
+germ deletion is used. A locally admissible but globally discontinuous
+one-particle path makes the exact regularity distinction explicit. Source
+bond-rank comparison and prescribed-history constraints remain open; source
+hypotheses and validation are tracked in the source/handoff record.
+All eight new modules and both aggregate Lean files pass the strict
+actual-path checks on unchanged bytes. Their 45 declarations are registered
+exactly once. The full ten-check gate passes in 254.985 seconds, with
+10,324 build jobs, 1,669 trust-audited files, 10,833 axiom-audited declarations
+and 12,986 blueprint declarations; only the three permitted standard axioms
+occur. The physical graph isomorphism and its literal component carriers
+are proved, while bond recollision identification and prescribed counting
+remain OPEN. Immutable validation evidence and hashes are retained in the
+source/handoff and inventory records.
+
 ## 2026-09-16: actual incoming particle and collision-time graph
 
 The pushed checkpoint `bcafbd6d99e0555f1014aa26c1f59a68c3fe0bb5`

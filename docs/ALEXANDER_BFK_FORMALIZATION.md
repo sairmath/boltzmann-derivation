@@ -10,6 +10,120 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Physical line bijection after `33ac16b`
+
+The actual incoming-graph checkpoint is committed and pushed as
+`33ac16b77a0b9b6904aab9da6da22929adee8025`. The next source translation
+proves the missing physical line identification, rather than adding it
+as a certificate field or inferring identities from equal cardinalities.
+
+`AlexanderMaximalPieceCoverage` constructs the unique genuine global
+maximal free-flight piece containing each particle at each observation
+inside the horizon. It pulls that piece back through `segmentPieceEquiv`.
+`AlexanderMaximalPieceClosure` proves closure membership at continuous
+phases and, separately, membership of incoming event values from position
+continuity and LEFT velocity continuity. Its closure classification retains
+literal membership, bottom approach and top approach; singleton pieces,
+time zero and terminal outgoing germs are not silently discarded.
+
+`AlexanderReductionCollisionEndpoints` proves that two distinct incident
+lines on either temporal side represent distinct physical particles. The
+two bottom-port labels are exactly the actual collision pair, in either
+orientation, and mapping source endpoints gives the genuine unordered
+physical endpoints. `AlexanderCollisionLineContinuation` follows the
+certified serial traversal through the same atom, in both directions,
+and reflects physical side incidence through the actual segment/piece
+equivalence. These statements do not assume global injectivity.
+
+`AlexanderLineCarrierConnectedness` supplies a deliberately conditional
+topological helper: the actual finite family of piece closures covers the
+connected closed horizon for each particle; if intersecting carriers have
+equal line owners, all their owners agree. `AlexanderReductionLineBijection`
+DISCHARGES that condition from existing global `AdmissibleTrajectory`.
+At a continuous particle phase, pieces with touching closures are equal.
+At a discontinuity, the exact collision law and event equivalence locate
+the actual C-atom; incoming membership, same-side uniqueness and serial
+continuation give the same line. The resulting `lineParticleEquiv` is
+pointwise the original physical ownership map. Surjectivity comes from
+actual maximal-piece existence, not an equal-cardinality argument.
+
+The global admissibility hypothesis is the existing physical hypothesis
+in a modified-dynamics certificate. It is NOT discharged by the reduction's
+weaker local closed-window admissibility alone. To make that distinction
+checkable, `AlexanderTerminalPieceObstruction` constructs a one-particle
+position jump just outside the closed unit window, with constant zero
+velocity. It is locally admissible and collision-free, but not globally
+admissible. Its distinct genuine maximal carriers `Iic 1` and `Ioi 1` have
+the same particle and both meet the horizon through closure. This is a
+proved LOWER-LEVEL obstruction, not a Lean-built full topological-reduction
+countermodel and not a counterexample to the globally physical theorem.
+
+All physical hypotheses remain explicit: a source `TopologicalReduction`
+(including dimension at least two, positive diameter and layer spacing,
+actual event/segment equivalences, incidence, order and well-formed paths)
+and global physical admissibility. No nonoverlap, regular initial state,
+terminal collision freedom or gluing oracle is needed for the bijection.
+The strict incoming graph comparison separately retains terminal collision
+freedom when ALL closed-horizon C-atoms are used. Per-component source bond
+recollision equality and prescribed-history constraints remain OPEN, as
+does the separate printed atom-count versus particle-count gate issue.
+Neither the complete supplied-TeX objective nor Alexander part (5) is
+claimed closed merely by this carrier bridge.
+
+`AlexanderReductionCollisionGraphIso` assembles the actual vertex and
+event equivalences with the proved unordered endpoint law. The finite
+incoming-event enumeration is derived from the C-atom equivalence, not
+assumed. Its vertex map is exactly `lineParticle`, and each atom goes to
+its literal physical event time. Restricting the graph isomorphism gives
+the genuine line/particle and atom/collision carriers in each component;
+counts, Euler excess and total line/collision circuit rank follow from
+these equivalences. The source bond graph is not substituted for this
+collision graph.
+
+The next source-combinatorial kernel is precise. Existing
+`definition57ExactClusterBondMultigraphIsoComponent` already identifies
+the literal exact-cluster bond graph with the corresponding complete
+C-molecule component. Existing line-graph/deleted-cluster connectedness
+lemmas give both directions on actual identities. They should first be
+assembled into a genuine component equivalence, preserving isolated empty
+particle lines, and then used with the per-line path count to prove the
+componentwise integer identity `bond rank = collisions - particle lines + 1`.
+The existing inequality `circuitRank_cCollision_le_cSkeletonBond` has the
+wrong direction for transferring the physical upper bound and is not a
+substitute for this equality. Prescribed dynamics separately needs an
+actual event-to-ambient-atom injection; freshness in an arbitrary selected
+oracle prefix is not that injection.
+
+For the prescribed count, a completed prefix alone is insufficient: an
+allowed final collision may be the first event after which the view becomes
+`outsideAmbient`. A source-faithful proof should inject strictly earlier
+events into the completed atoms at the last collision, then use the fresh
+enabled atom for that last event. The existing prescribed reduction uses
+a CLOSED event carrier, so the strict-prefix endpoint bridge must be proved
+separately. The first-band layer-index counterexample already excludes
+assuming a total `Definition317ReductionOracleExtensionInvariant` as a
+shortcut. None of these remaining statements is added as a premise of
+the completed physical line/collision graph isomorphism.
+
+All eight new modules, the umbrella and the updated axiom audit pass
+actual-path trust-zero, warnings-as-errors, autoImplicit-false compilation
+on unchanged source bytes. The 45 public declarations are registered
+exactly once in the 279-module, 1,608-declaration task inventory. The
+[ten strict checks](ALEXANDER_BFK_PHYSICAL_LINES_STRICT.json) retain their
+source and compiler-output hashes. The unchanged full ten-check gate
+exits zero in 254.985 seconds: 10,324 build jobs, 1,668 modules, 1,669
+trust-audited Lean files, 3,455 internal import edges, 10,833 axiom-audited
+declarations and 12,986 blueprint declarations. Only `Classical.choice`,
+`Quot.sound` and `propext` occur. The absent optional examples target is
+explicitly skipped. The [verbatim output](ALEXANDER_BFK_PHYSICAL_LINES_VERIFY.log)
+and [runner result](ALEXANDER_BFK_PHYSICAL_LINES_VERIFY.json) are immutable
+evidence. The original TeX files, verification script and protected parallel
+modules remain unchanged. This is a verified physical-carrier checkpoint,
+not completion of either remaining source-semantic obligation.
+All [eight individual real builds](ALEXANDER_BFK_PHYSICAL_LINES_BUILDS.json)
+also pass with matching unchanged source hashes. Final documentation-only
+evidence links are checked again after the verification output is captured.
+
 ### Actual incoming collision graph after `bcafbd6`
 
 The history-dependent signed integral checkpoint is committed and pushed as
@@ -78,7 +192,8 @@ difference explicit and does not assume terminal freedom in the strict
 theorem. The line-to-particle map and its surjectivity are now constructed;
 injectivity still requires a proof that successive pieces of the same
 physical particle lie on the same represented line. Endpoint commutation and
-per-component bond-rank equality. The existing inequality from line-graph
+per-component bond-rank equality also remained open at that checkpoint.
+The existing inequality from line-graph
 rank to C-skeleton bond rank is in the wrong direction for transferring
 an upper bound and is not used as an equality. Existing C-only skeleton
 equivalences and exact line path counts can be consumed read-only.
