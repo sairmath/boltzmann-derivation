@@ -19627,6 +19627,207 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 460: actual event-graph gate and uniform same-history reduction-witness invariance (2026-09-16)
+
+Based on verified C459 `6dbb9ee1f8c8101d2d917061e8645edfb56bb0e9`.
+The EXISTING Definition-4.3 ordered gate is now proved equivalent
+to its literal closed physical event-graph expression. Original atom
+count, particle-line count and integer recollision number are read
+SEPARATELY as component edge count, vertex count and circuit rank.
+Both original branches and integer Gamma - 1 remain unchanged;
+the same-component branch has no additional size bound.
+
+Two actual positive reductions of the SAME closed history give the
+same existing gate when BOTH terminal collisions are excluded.
+An actual empty event carrier also proves positive/zero agreement,
+without identifying molecule data or layer constructors. Consequently
+ALL existing semantic history-reduction witnesses of one supplied
+history, including mixed zero/positive cases, give the same gate
+under an explicit extension-wide terminal noncollision condition.
+
+At each FIXED query, C458's backward-null/contact result discharges
+that condition on ONE initial AE set. All supplied admissible histories
+equal to the selected raw prefix, all existing witness views, readings,
+thresholds and physical pairs are quantified AFTER this AE set.
+The original unordered DistinctParticlePair gate is included.
+No candidate, semantic oracle, full molecule iso or T-map
+AE-measurability is assumed to obtain this comparison.
+
+Source map and implementation equivalences:
+
+- C1329, `Boltzmann/HardSphere/Definition43PositiveCollisionGraphGate.lean`:
+  compose the existing C-only/all-atom line isomorphism with the
+  genuine prescribed physical event graph. Vertices are the SAME
+  physical particle labels and edges use the SAME stored actual
+  atom/event equivalence. C459's original owner, atom, line and
+  LOCAL rho readers give the two counts and rank of that particle's
+  actual event component. The final iff rewrites the ORIGINAL gate,
+  not a newly defined gate. The carrier is CLOSED and terminal
+  events are retained; this single-view theorem needs no endpoint
+  exclusion. Its Fintype instance comes from that SAME reduction.
+- C1330, `Boltzmann/Combinatorics/EmptyMultigraphComponents.lean`:
+  an empty ORIGINAL edge carrier makes connectivity actual vertex
+  equality. Every existing component has one original vertex, zero
+  original edges and integer rank zero. The component's own quotient
+  representative supplies its vertex; no global nonemptiness premise
+  or arbitrary replacement cardinality is introduced.
+- C1331, `Boltzmann/HardSphere/Definition43EmptyEventGate.lean`:
+  an actual positive reduction with no closed events has exactly
+  the existing zero-layer gate, under either size reading. A genuine
+  zero-layer reduction of another extension of the SAME history
+  transfers emptiness through the literal closed-event equivalence.
+  The positive extension's no-terminal condition remains explicit;
+  the zero extension's exclusion follows from its stored empty-event
+  certificate. No zero/positive molecule-data iso or layer uniqueness
+  is claimed.
+- C1332, `Boltzmann/HardSphere/Definition43PositiveHistoryGateInvariant.lean`:
+  compare genuine closed event graphs with BOTH terminal exclusions.
+  The component equivalence fixes each SAME physical particle.
+  Actual component vertex/edge equivalences and component-subgraph
+  isomorphisms preserve the two sizes and local rank separately;
+  no global-rank-to-component inference occurs. This proves the
+  original ordered gate iff and its fixed-query uniform AE form
+  for all actual positive extensions and their reductions.
+- C1333, `Boltzmann/HardSphere/Definition43HistoryWitnessGateInvariant.lean`:
+  eliminate the EXISTING semantic witness constructors in all four
+  zero/positive combinations. Literal witness history equalities
+  supply exactly the required trajectory-prefix equalities; the
+  universal no-terminal condition supplies each positive exclusion.
+  No hypothesis identifying constructors, layers or full molecule
+  representations is added.
+- C1334, `Boltzmann/HardSphere/Definition43HistoryGateAE.lean`:
+  C458 supplies extension-wide terminal exclusion at a FIXED query.
+  Compose each witness's literal prefix equality with the supplied
+  history/selected-prefix equality, then apply C1333 on one AE set.
+  Both ordered and original unordered gates are covered. The latter
+  is obtained from the SAME Sym2 representative, without a new
+  orientation premise or changed particle pair.
+
+Locked source: arXiv:2408.07818v3, Definitions 3.1, 3.6--3.8,
+3.12--3.13, 3.17 with Footnote 6, Definition 4.3 and the complete
+Proposition-4.5 proof in Appendix A, printed pages 25--30, 35 and
+186--188. Relevant full earlier definition passages were read;
+Definition 4.3 and the complete Appendix proof were reread for this
+milestone. The incoming-value and closed-terminal conventions are
+retained. PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Six production modules: 783 lines / 42,327 bytes; 20 public
+declarations (19 theorems, one definition), no private helpers
+and no project axioms. Strict scratch compilation uses trust zero,
+warnings as errors and autoImplicit false at default resources.
+ROOT REAP 30360 exit 1 contained EMPTY successful C1330 and
+C1329 children before C1331 failed. C1330's only numeric repair
+uses ordinary kernel decide for integer 0 - 1 + 1 = 0.
+C1329 and C1332 each needed ne_eq in their final simp list.
+C1331 needed explicit instantiation and let reduction of the graph
+iff, the correct zero_le arity, and rfl after reducing the empty
+graph; its final compile was EMPTY in ROOT REAP 45685 exit 1
+before C1332's final negation rewrite failed. C1332 and C1333
+passed EMPTY at ROOT REAP 73909 exit 0. C1334's reserved proof
+identifier matches was renamed historyMatches; final C1334 plus
+the ENTIRE previous umbrella/six-scratch integration passed EMPTY
+at ROOT REAP 45113 exit 0. No repaired public statement changed.
+Promotion changes ONLY imports: byte deltas 0, 0, +21, +9, +18, +9.
+Full independent source/API and repair-delta reviews passed.
+All six production modules and the regenerated umbrella also passed
+strict compilation EMPTY at ROOT REAP 97131 exit 0.
+
+Production freeze hashes (SHA256):
+
+- C1329: `b6bb8d70fefdb46d053af2394cde219155069bcaa7f04bdd3fbe1c3977462a09`.
+- C1330: `1513526f147d46407139ce0958e0d1e772e63aad4c5d52f52c29e2c16e099141`.
+- C1331: `c82750b05086c7abeff2bf799a9644685f9ec156d1908b8be6f6e4c1dcd4850b`.
+- C1332: `779f80b921d28850a0516601444eac38231b9ec1731f60ea086271f90afde0eb`.
+- C1333: `960f82a9737faafe2dabdf4286bb7ae3fc4054e22ff957cffb7be23586c53f01`.
+- C1334: `2191c906ef0bb6c2a222081c7b5c0c7b689e7da591222b8ccb8a624ce85e2c46`.
+
+Next build deterministic strict-past physical event graph locality,
+then prove the CLOSED carrier is the strict carrier plus its actual
+terminal event, if present. This treats a genuine collision-time
+decision without misusing fixed-query AE exclusion. Retain literal
+time/index/particle-pair correspondences when connecting actual
+chronological events with finite words. C1303's public length,
+source and final-output result alone does NOT give per-letter
+event identity; that bridge must be proved.
+
+C460 does NOT construct any history-reduction witness, prove ordinary
+D4.3 oracle soundness or measurability, or prove governing invariance
+at arbitrary collision times. Fixed query precedes AE throughout;
+no all-times contact-free set is asserted. C457's actual T integral,
+absolute convergence and L1 conclusions still require raw T-map
+AE-measurability. C456 countability is not finite-fiber summability.
+C454--C455 E results remain independent under their guarded inputs.
+
+No numbered main result is closed. Alexander/BFK remain explicit
+source premises, never axioms; ordinary BFK is not the modified
+subcollection bound. Preserve external E/O separation work.
+Actual-molecule construction, prescribed support measurability,
+legacy RAW/operator migration, the distinct PAPER multiplier,
+physical (5.14)/(5.59), truncation isolation, prefix-rule restriction,
+Footnote-6 history, every-permutation compatibility, single-root
+covariance, full (5.61), quantitative (5.46), Proposition 5.16,
+first-layer, C-only/new-boundary, fixed-end/sign and original
+Bol-seminorm/Step-3 d <= 4 remain separate. The impossible legacy
+total realization is not used; only guarded AE certificates are.
+The protected work-split +41 and all external worktrees remain
+untouched. No worker merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.definition43PositiveLineCollisionEventGraphIso`
+- `Boltzmann.HardSphere.definition43PositiveLineCollisionEventGraphIso_vertex`
+- `Boltzmann.HardSphere.definition43PositiveLineCollisionEventGraphIso_edge`
+- `Boltzmann.HardSphere.definition43Positive_componentOfParticle_eq_iff_eventGraph`
+- `Boltzmann.HardSphere.definition43Positive_componentAtomNumber_eq_eventGraphEdgeCard`
+- `Boltzmann.HardSphere.definition43Positive_componentParticleLineNumber_eq_eventGraphVertexCard`
+- `Boltzmann.HardSphere.definition43Positive_componentRecollisionNumber_eq_eventGraphRank`
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_positive_iff_eventGraph`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.sameComponent_iff_eq_of_isEmpty_edge`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.componentOf_eq_iff_eq_of_isEmpty_edge`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.card_componentVertex_of_isEmpty_edge`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.card_componentEdge_of_isEmpty_edge`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.circuitRank_componentSubgraph_of_isEmpty_edge`
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_positive_iff_zeroLayer_of_noCollisionOccurrence`
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_positive_iff_zeroLayer_of_zeroHistory`
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_positive_iff_of_sameHistory`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allClosedHistoryPositiveReductions_orderedClusterGate_iff_of_finiteCollisions`
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_iff_of_historyReductionWitnesses`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allHistoryReductionWitnesses_orderedClusterGate_iff_of_finiteCollisions`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allHistoryReductionWitnesses_clusterGate_iff_of_finiteCollisions`
+
+Verification receipt for this exact C460 initial packet:
+
+- Base HEAD: `6dbb9ee1f8c8101d2d917061e8645edfb56bb0e9`.
+- Initial staged tree:
+  `3df9d02bacebb1c1fd3a22ad6c84925024c3c2d7`.
+- Six production modules and the generated umbrella passed strict
+  trust-zero, warnings-as-errors, autoImplicit-false compilation at
+  ROOT REAP 97131 exit 0; all seven logs are empty.
+- The entire previous umbrella and all six final scratches also
+  passed strict integration at ROOT REAP 45113 exit 0, empty log.
+- Staged preflight ROOT REAP 39839 returned actual exit 0.
+  Its log has 652 lines / 57,841 bytes, SHA256
+  `1b0df6f1c40f415ccda8a979f727091935839c03920ca9d70d78c087c610268b`.
+  All ten gates passed: 10,839 build jobs; 2,183 modules;
+  2,184 Lean files; 4,534 internal edges; 14,707 axiom-audited
+  declarations; 16,860 blueprint declarations; 19 English documents;
+  381 documentation files and 11 local links. Optional examples
+  are absent and explicitly skipped, not reported as compiled.
+- Independent FULL immutable initial-packet QA and actual reaped-log
+  review passed: exact 13 paths, six sources, 20 names once in both
+  registries, import-only promotion, exact repair reversals, all
+  historical bytes and the authorized current-frontier replacement.
+  Four identical initial bodies including separator: 169 lines /
+  10,537 bytes, SHA256
+  `4aff4e68fbdb3b462ce1d2be0c65f3ba44840b9ea45770ecdb9991c5bff0e19c`.
+- The protected work-split remains the sole unstaged +41/0 edit,
+  SHA256 `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`;
+  all three external worktree HEAD/status baselines are unchanged.
+- This receipt changes ONLY the four identical documentation bodies.
+  Final staged ten-gate verification and independent receipt-delta
+  review are required before a freshly guarded local commit. No push.
+
 ## CYCLE 459: exact component recollision, original count carriers and canonical restriction bridges (2026-09-16)
 
 Based on verified C458 `60be790e87899982f74909f20b05a1a81f467c75`.

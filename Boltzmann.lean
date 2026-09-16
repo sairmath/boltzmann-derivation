@@ -1,6 +1,7 @@
 import Boltzmann.Basic.Definition16Sequences
 import Boltzmann.Basic.Measure
 import Boltzmann.Basic.PhaseSpace
+import Boltzmann.Combinatorics.EmptyMultigraphComponents
 import Boltzmann.Combinatorics.FiniteMultigraph
 import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
@@ -353,6 +354,11 @@ import Boltzmann.HardSphere.ComponentRestrictionJoinedPairFiber
 import Boltzmann.HardSphere.ComponentRestrictionJoinedPairPresentation
 import Boltzmann.HardSphere.Contact
 import Boltzmann.HardSphere.Definition43ClusterGateIsomorphism
+import Boltzmann.HardSphere.Definition43EmptyEventGate
+import Boltzmann.HardSphere.Definition43HistoryGateAE
+import Boltzmann.HardSphere.Definition43HistoryWitnessGateInvariant
+import Boltzmann.HardSphere.Definition43PositiveCollisionGraphGate
+import Boltzmann.HardSphere.Definition43PositiveHistoryGateInvariant
 import Boltzmann.HardSphere.Definition511FRootFiber
 import Boltzmann.HardSphere.Definition514ActualAssociatedOperatorComposition
 import Boltzmann.HardSphere.Definition514ActualComponentTransportRealization
