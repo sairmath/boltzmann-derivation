@@ -26,11 +26,11 @@ on exceptional singular initial states are not a completion route.
 | BFK Lemma 3: triangle excess | `BFK.triangleExcess_le_mul_of_dist_le_infDist` proves the closed-segment comparison with factor `(1 + C)^2`, including degenerate and endpoint cases. It does not use the sketch's unjustified identification of supporting-line projection distance with segment distance. |
 | BFK final block induction | Actual unordered collision words, complete blocks, suffix terms and numerical recurrence are proved. The source sketch's missing base/suffix terms are not copied as false formulas. |
 | Alexander preliminary collision-count lemma | Ordinary, E and generic constructed modified bounds exist. Source-exact prescribed and truncated counts still need their actual history/cluster constraints, not an unresolved oracle premise. |
-| Alexander (1): all listed dynamics exist AE | `modifiedDynamicsWellDefinedAE_of_dimension_diameter` gives actual construction and arbitrary-certificate uniqueness. `proposition45Part1Claim_of_context` still takes the existing context; complete the source-level concrete prescribed/truncated realization and semantics audit. |
+| Alexander (1): all listed dynamics exist AE | `modifiedDynamicsWellDefinedAE_of_dimension_diameter` gives actual construction and arbitrary-certificate uniqueness. The existing certified truncated context is now formally proved uninhabited for two unit-diameter particles, `tau = 3` and every cluster threshold, by `not_nonempty_semanticallyCertified_twoParticle_truncationContext`. Thus `proposition45Part1Claim_of_context` cannot close this source obligation merely by assuming that context. Reconcile the first-band history contract; do not confuse this interface obstruction with nonexistence of physical dynamics. |
 | Alexander (2): E/O coincidence and operator identity | Actual E separation and ordinary realization are proved. `alexanderExtendedOriginalFlowOperatorReal_ae_eq` strictly proves the same-invariant-E signed fiber operator equals the actual backward original group pullback, zero-extended from the literal non-strict nonoverlap carrier, in ambient volume for every supported real input. No integrability premise is needed. Null images of BOTH actual maps justify the comparison. |
 | Alexander (3): E flow and signed operator semigroup | Actual reverse-word decoding, construction from the exact collision carrier, finite fibers, and the signed all-preimage semigroup have passed strict compilation. The same invariant E representative is used throughout. No summability premise is inserted. No semigroup is asserted for history-dependent truncated dynamics. |
 | Alexander (4): E/truncated transfer integral preservation | `integrable_integral_alexanderExtendedInvariantFlowOperatorReal` strictly proves signed integrability and the exact all-preimage integral identity for the SAME invariant E representative on full ambient volume. Its disjoint measurable refinement, actual Jacobians, finite fibers and null images are derived, not assumed. The source-exact truncated analogue remains. Invariant E and computational modified fibers are not identified merely by AE equality. |
-| Alexander (5): truncated cluster/recollision bounds | Existing `Definition43` interfaces expose unresolved history-local C-reduction semantics and atom-count/particle-line notation. Construct the genuine dependency or prove an exact obstruction; never accept the bound itself or arbitrary oracle soundness as a new premise. |
+| Alexander (5): truncated cluster/recollision bounds | The exact first-band oracle obstruction is proved with a genuine two-particle interior collision, and the printed atom-count/particle-line discrepancy remains independent. The source-facing history/cluster contract must be reconciled before a concrete truncated conclusion is claimed. Never accept the bound itself or arbitrary oracle soundness as a new premise. |
 
 ## Active implementation sequence
 
@@ -61,6 +61,17 @@ hashes are inventoried; immutable validation evidence is retained in the
 source/handoff record. Future drafts are not verified theorems until
 their own checks pass. The ten-minute heartbeat is active for this FULL
 objective and must not stop at this incremental checkpoint.
+
+The subsequent first-band obstruction has nine public declarations and
+passes all three actual-path strict checks, its individual real build and
+the unchanged full ten-check gate. Immutable evidence is in the
+source/handoff record. In particular,
+[`not_nonempty_semanticallyCertified_twoParticle_truncationContext`](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L156)
+has no supplied oracle or trajectory premise: it constructs the genuine
+two-particle collision and refutes the current context for every threshold.
+This establishes an exact contract obstruction rather than merely naming
+a missing semantic theorem. The proof does not modify the first-band
+definition or decide the independent atom/particle counting discrepancy.
 
 ## BFK source aggregation and counting convention
 

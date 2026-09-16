@@ -10,6 +10,82 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Verified first-band semantic obstruction after `f0ab76f`
+
+The signed E checkpoint is committed and pushed as
+`f0ab76fe83007e4e2792493245fe76fef59ee878`, with exact remote confirmation
+and both identities `sairmath <math@sair.foundation>`. The next task-owned
+module, `AlexanderPrefixZeroLayerObstruction`, contains nine public
+declarations and passes actual-path strict compilation. Registration is
+exact once in the 247-module, 1,420-declaration inventory. Its individual
+real build, all three actual-path strict checks and the unchanged full
+ten-check gate passed. The gate exited zero in 202.088 seconds: 10,292
+build jobs, 1,636 modules, 1,637 trust-audited Lean files, 3,395 internal
+import edges, 10,645 axiom-audited declarations using only the three
+permitted standard axioms, and 12,798 blueprint declarations. The absent
+optional examples target was explicitly skipped. The immutable
+[strict checks](ALEXANDER_BFK_FIRST_BAND_STRICT.json) and
+[individual build](ALEXANDER_BFK_FIRST_BAND_BUILDS.json) have hashes
+`1937e39124549b8bb818d35ee9dbeeb8790e429f0d07184ee56658416e9cdab2`
+and `942597f9e0d1fba1d04ebd0373d4dbf936d72bb436351367f87931bf88a26275`.
+The verbatim [verification log](ALEXANDER_BFK_FIRST_BAND_VERIFY.log) and
+[runner result](ALEXANDER_BFK_FIRST_BAND_VERIFY.json) have hashes
+`07e19601e2e4b967d843e0bda795670d1dc01c33e15fdc7dde50ac9a79eab437`
+and `807381ba66aa8ea8dd5f403e455b627c5f5f9eb9fdd8567c1fe9b5e941682a89`.
+The unchanged new Lean source has SHA-256
+`1cb7447f3eb01e06dc0925f3502a79850513774833a27ceac6b3575d93cbedc2`.
+This is a verified obstruction delivery with both identities
+`sairmath <math@sair.foundation>`, not full supplied-TeX closure.
+
+The proved exact dependency obstruction is not an unspecified missing
+oracle field. The existing `PrescribedPrefixLayerIndex` forces index zero
+when the terminal time is strictly less than `tau`.
+`selected_zeroLayer_iff` then forces the selected zero-layer view, whose
+`Definition43HistoryReductionWitness.zeroLayer` requires a
+`ZeroLayerPrescribedTopologicalReduction.noCollision` certificate on the
+whole closed history. A genuine interior collision contradicts that
+certificate for EVERY admissible global extension of the same history:
+closed-prefix equality gives equality of full velocity germs at interior
+times. No claim about an outgoing germ at the terminal endpoint is needed.
+The contradiction uses band membership, zero-layer selection, acceptance
+of the selected view and semantic soundness with `noCollision`. It does
+not use `selected_unique`, a cardinality surrogate, or the maximal-piece
+equivalence field, so adding further fields cannot repair these already
+incompatible requirements.
+
+The explicit physical witness uses two unit-diameter particles in every
+dimension `2 <= d`, the actual radial reflection, a collision at time one,
+terminal time two and `tau = 3`. Positive flights, a nonzero velocity
+change and an incoming event value are supplied by the actual finite-path
+constructor and its proved global admissibility. The proved contradiction
+rules out the EXISTING semantically certified truncation context for every
+`Lambda` and `Gamma`; it does not rule out physical truncated dynamics.
+Pure band and interior-germ lemmas keep their weaker exact signatures.
+
+The locked PDF hash was rechecked and its complete relevant context was
+reread: printed pages 27-30 (Definitions 3.6-3.8, Remark 3.9, Definition
+3.17 and Footnote 6) and page 35 (Definition 4.3, Remark 4.4, Proposition
+4.5). Pages 30 and 35 were also rendered and visually inspected. The
+first-band zero-layer extrapolation in the existing interface is not
+established merely by the printed footnote. An impossibility theorem for
+that interface is not presented as a counterexample to the main physical
+existence theorem. Both locked TeX files and all existing dependency and
+protected parallel modules remain unchanged.
+
+The full task is OPEN. Before the source-exact truncated theorem can be
+closed, the first-band history contract must be reconciled with actual
+collisions. The separate printed atom-count versus particle-line-count
+discrepancy also remains. Neither an arbitrary soundness assumption nor
+proof from an uninhabited context resolves these obligations. The new
+module supplies a concrete obstruction and reusable premise-free history
+locality lemmas; it does not silently choose a replacement truncation rule.
+The next source-contract decision must separate completed-layer counting
+from an active first interval containing actual collisions, and explicitly
+settle which size carrier the truncation threshold measures. Until that
+contract is reconciled, neither the truncated integral law nor the claimed
+cluster theorem is presented as closed. The heartbeat remains active;
+unchanged obstruction status does not justify routine notifications.
+
 ### Verified signed E integration continuation after `9b1dff8`
 
 The actual E regularity checkpoint is committed and pushed as
