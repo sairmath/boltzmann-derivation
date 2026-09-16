@@ -21,17 +21,22 @@ all original root alternatives, the quantitative constant regime, and a
 selected branch of the original literal Q with all-33 goodness, while its
 original paired count is strictly below the original v-star count.
 
-This is a checked countermodel to that finite structural implication. It is
-not a proof of general Proposition 10.4, a claim that unsplit Q is all-good,
-or a claim of a physically realized nonzero Delta/operator contribution.
-The original no-loss statement is therefore not marked complete. The fresh
-source review below corrects the scope of the earlier assessment: the paper
-also relies on actual dynamical correspondence, which the finite certificate
-and selected Q support do not establish. It remains unresolved whether the
-full physical/source-contribution domain supplies the needed implication.
-No correction to the printed statement is asserted to be necessary on that
-unresolved domain. Alexander regularity and BFK collision upper bounds alone
-do not give the missing upper-atom implication.
+This is a checked countermodel to that finite structural implication, and
+checkpoint 038 now constructs a complete actual associated topological
+reduction of the same candidate. Its original atoms, global maximal pieces,
+ports, event clocks and particle labels are realized by the complete separated
+trajectory. The result is also transported to the exact original line-count
+carrier required by the associated-reduction predicate.
+
+Proposition 11.24 is not marked complete. The remaining direct source bridge
+is all-33 goodness and a genuine branch of the original literal Q for that
+same actual trajectory reader and the same parameter epsilon. The preceding
+scheduled-reader branch does not supply that physical-reader statement.
+The paper does not state positive measure or nonzero integrals as additional
+11.24 hypotheses; those stronger contribution claims are kept separate.
+No general Proposition 10.4 or unconditional missing upper-atom implication
+is asserted. Alexander regularity and BFK collision upper bounds alone do
+not give that implication.
 
 Production changes are confined to new `Boltzmann/Molecule/Cutting/Toy*.lean`.
 Integration changes are limited to `Boltzmann.lean`, `blueprint/lean_decls`,
@@ -718,7 +723,98 @@ Proposition 11.24 is still incomplete, and generic Proposition 10.4 remains
 conditional. Artifacts for this stage are in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-037`.
 
+### Complete actual native reduction (checkpoint 038)
+
+The candidate now has a complete original `AssociatedTopologicalReduction`,
+constructed from actual trajectory properties. This closes the former
+raw-edge/global-piece and oriented-port bridge for the concrete family.
+No final equivalence, piece count, collision incidence, or upper-atom
+existence is assumed by this concrete construction.
+
+- `ToyTrajectoryOrderedPieces` derives the actual ordered-gap/global-piece
+  equivalence. Injectivity uses an internal participating collision;
+  surjectivity uses a real point of each global piece in the closed window.
+  `ToySortedOrderedPieces` discharges the gap and regularity premises for
+  sorted trajectories from their exact own-particle event classification.
+- `ToyLineTraversalIndices`, `ToyLineTraversalEventCuts`, and
+  `ToySortedLineTraversalPieces` retain literal original list `get`/`idxOf`
+  maps, the original edge/atom length identity, actual event cuts and parent
+  order. The length identity only establishes bounds for the same index.
+- `ToyLineTraversalPieceIncidence` locates each actual port on the original
+  lower or upper traversal edge and proves the corresponding one-sided
+  collision contact. `ToyTrajectoryLineTraversalPieces` constructs the same
+  correspondence for an arbitrary actual trajectory satisfying the displayed
+  original regularity and per-particle event laws.
+- `ToyTrajectoryPieceFibers` preserves actual particle fibers, complete time
+  sets and oriented contacts under append and translation. Its whole-edge
+  assembly uses the existing native fiber equivalence, with pointwise
+  original owner labels, never a cardinality-selected correspondence.
+- `ToyPathCandidatePortParticles`, `ToyPathCandidateParentStage`, and
+  `ToyPathCandidateEventLayers` retain literal original ports, physical ranks,
+  parent stages and source layers. `ToySeparatedPolygonParticipation`
+  classifies actual participating ranks of the complete trajectory.
+- `ToyPathCandidateEventTimes` proves the original layer windows and parent
+  time order from the native clock formulas. `ToyPathCandidateAtomEvents`
+  constructs the original associated event record, including the actual
+  collision bijection and empty overlap embedding on the exact horizon.
+- `ToyPathCandidateEventIncidence` proves original `AtomOnLine` iff actual
+  physical participation. `ToyPathCandidateDynamicIncidence` proves that
+  every original line has an actual atom and a complete nonempty traversal,
+  and derives the complete window-wide original per-line jump classification
+  from the same actual collision bijection.
+- `ToySeparatedPolygonRegularity` proves continuous original position,
+  incoming velocity left continuity and own-continuity-to-free-flight for
+  every original particle of the complete trajectory. Unrelated collisions
+  are allowed. `ToySeparatedPolygonWindowCoverage` proves endpoint velocity
+  continuity and actual closed-window intersection for every original global
+  maximal piece; no global carrier is clipped to the represented horizon.
+- `ToyAssociatedReductionFromEvents` constructs all fields of the original
+  associated reduction from those actual inputs. `ToyPathCandidatePhysicalReduction`
+  discharges every one for the same original candidate and complete separated
+  trajectory. Its native clock formula is retained pointwise, as is each
+  member edge's original physical label. Global-in-time non-overlap is proved;
+  admissibility is asserted on the exact closed two-layer window.
+- `ToyPathCandidateTrajectoryCarrier` uses the original identity/label
+  equivalence and existing full reduction transport. `ToyPathCandidateRealized`
+  supplies the proved actual reduction to the original
+  `reducesByAssociatedTopologicalReductionCertificate` predicate on its
+  required original line-count trajectory carrier, with the same time width
+  and sphere diameter and with non-overlap at every original time.
+
+The perturbation bound precedes the diameter in each concrete existence
+result. Dimension is explicitly three. Physical time width and diameter are
+explicit inputs; they have not silently been identified with unrelated
+fields of the source parameter record. The next same-source-parameter
+specialization must choose dimension three and use the actual parameter
+width and epsilon. Every earlier source/count construction remains unchanged.
+
+A fresh independent source-domain review distinguishes the exact next task
+from stronger optional claims. Closed layer membership in a reduction alone
+does not give the strict time domain of equation (7.8). Actual distinct-atom
+time gaps, actual same-atom outgoing-velocity gaps, and the genuine selected
+Q branch must be proved on this same physical reader. Positive measure and
+nonzero integrals are not written prerequisites of Proposition 11.24 and
+are not added here. Identifying a designated prescribed flow or proving a
+nonzero full operator would be separate stronger results.
+
+The exact no-loss assertion of 11.24 remains unresolved on the complete
+same-reader source package; the checked finite paired-count deficit remains
+in force. Generic Proposition 10.4 and its `NoTwoOvSegments` input remain
+conditional. Evidence and independent source reviews for this checkpoint
+are under `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-038`.
+
 ## Verification and commit records
+
+Checkpoint 038 adds 22 production modules and 69 explicit public names, for
+335 Toy modules and 2,022 public declarations. Each new production file is
+compiled with trust zero, warnings as errors, and autoImplicit false. All
+preceding 313 source hashes and strict logs are retained unchanged. Both
+explicit declaration registries and the generated umbrella are updated.
+Strict manifest SHA256:
+`9012106258a5c920f6f993131e8bc9802f801041af34fa190668945835bc1e74`.
+Full-project verification is run on the following frozen source commit; its
+result is recorded by the final status-only update.
+
 
 Checkpoint 037 adds 12 production modules and 42 explicit public names, for
 313 Toy modules and 1,953 public declarations. All new production files
@@ -908,7 +1004,7 @@ The latest local phases are:
 
 ## Source and explicit public declaration inventory
 
-The 313 production modules below declare 1953 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 335 production modules below declare 2022 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -941,6 +1037,14 @@ Boltzmann.Molecule.toyAffineCrossingTime_quadratic_third_difference
 ```text
 Boltzmann.Molecule.toy_finite_continuous_strict_order_stability
 Boltzmann.Molecule.toyAffineCrossingTime_quadratic_order_stability
+```
+
+### ToyAssociatedReductionFromEvents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyAssociatedReductionFromEvents.lean) | SHA256: `dedf03e0a2ea02577fbca4920a22220fa7dfadeb88f531950cb08c0ed8ca1dd5`
+
+```text
+Boltzmann.Molecule.toy_associatedReduction_of_cMolecule_events
 ```
 
 ### ToyBasic.lean
@@ -2441,6 +2545,43 @@ Boltzmann.Molecule.LayerData.toy_lineConnectedToCycleWithin_of_erase_connected
 Boltzmann.Molecule.LayerData.toy_lineConnectedToCycleWithin_of_other_owner
 ```
 
+### ToyLineTraversalEventCuts.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLineTraversalEventCuts.lean) | SHA256: `783005f75ed487c6842546de81fed2cff954391c391810d8317953cd59a61347`
+
+```text
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyEventCuts
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyEventCuts_zero
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyEventCuts_last
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyEventCuts_atom
+Boltzmann.Molecule.RawIncidence.LineTraversal.toy_atomTime_strictMono
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyEventCuts_strictMono
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyEventCuts_gap
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyEventCuts_serialAt
+```
+
+### ToyLineTraversalIndices.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLineTraversalIndices.lean) | SHA256: `d7065257a60eb8825ff9498affcf4a89661ed3b25578d9d12f93ae84b16b8eac`
+
+```text
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyEdgeIndexEquiv
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyEdgeIndexEquiv_apply_val
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyAtomIndexEquiv
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyAtomIndexEquiv_apply_val
+Boltzmann.Molecule.RawIncidence.LineTraversal.toy_serialAt_get
+```
+
+### ToyLineTraversalPieceIncidence.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLineTraversalPieceIncidence.lean) | SHA256: `24f88515976de8e470cc8b5da70f3ed6a44d7e0cdf414b51ed77ac8770865302`
+
+```text
+Boltzmann.Molecule.RawIncidence.LineTraversal.toy_portEdge_at_atomIndex
+Boltzmann.Molecule.RawIncidence.LineTraversal.toy_piece_touchesCollisionOnSide
+Boltzmann.Molecule.RawIncidence.LineTraversal.toy_sorted_exists_edgePieceEquiv_with_incidence
+```
+
 ### ToyLowest.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyLowest.lean) | SHA256: `82103ff68a0cec388a8c5755606dea03672024724cc7225498b6bad66acdcb4d`
@@ -2766,6 +2907,14 @@ Boltzmann.Molecule.ToyPathSequence.candidate_rootLabelSet
 Boltzmann.Molecule.ToyPathSequence.sourceRootFiber
 ```
 
+### ToyPathCandidateAtomEvents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateAtomEvents.lean) | SHA256: `9d27e5d6de7895882a2841fcaad709e99377f9c962d556e907350efbb61a6294`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_associated_atom_events
+```
+
 ### ToyPathCandidateCrossBondUnique.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateCrossBondUnique.lean) | SHA256: `73cf3dfb3211c1370d35661cf13f665f1ec9c38be94844a47a27e8415ee63fc7`
@@ -2789,6 +2938,25 @@ Boltzmann.Molecule.ToyPathSequence.candidate_connectedCrossings_eq_bottom
 Boltzmann.Molecule.ToyPathSequence.candidate_connectionCount_bottom
 ```
 
+### ToyPathCandidateDynamicIncidence.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateDynamicIncidence.lean) | SHA256: `41e0f51ae1debf49f8a8243d907ca329b4df9dde35d20c31bc73d99856fcd646`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_line_has_atom
+Boltzmann.Molecule.ToyPathSequence.candidate_line_complete_traversal
+Boltzmann.Molecule.ToyPathSequence.candidate_associated_atom_events_dynamic_incidence
+```
+
+### ToyPathCandidateEventIncidence.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateEventIncidence.lean) | SHA256: `6a2ccb75c778859bc820f2c8e73913ec668f7f146f0e796f7ad83b0fe45d8ee3`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_atomOnLine_iff_event_ranks
+Boltzmann.Molecule.ToyPathSequence.candidate_atomOnLine_iff_participates
+```
+
 ### ToyPathCandidateEventIndices.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateEventIndices.lean) | SHA256: `9406379f83ebc4c05252bef36c938c2c8dbf406146e738ca45ea64bf7d9f54de`
@@ -2799,6 +2967,23 @@ Boltzmann.Molecule.ToyPathSequence.candidateCollisionAtomEquivEventIndex
 Boltzmann.Molecule.ToyPathSequence.candidateAtomEquivEventIndex_lower_core
 Boltzmann.Molecule.ToyPathSequence.candidateAtomEquivEventIndex_upper_core
 Boltzmann.Molecule.ToyPathSequence.candidateAtomEquivEventIndex_isolated
+```
+
+### ToyPathCandidateEventLayers.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateEventLayers.lean) | SHA256: `1f83cccd4fa6ef13fd07fbbf4b2d9fcba5571f694eddc57058e00dcf7c79e981`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidateAtomEquivEventIndex_layer
+Boltzmann.Molecule.ToyPathSequence.candidateCollisionAtomEquivEventIndex_layer
+```
+
+### ToyPathCandidateEventTimes.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateEventTimes.lean) | SHA256: `a5ee13379e2193b765c73fd62e1a883c60ce3a920dfb7f763935ba8da7780693`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_native_event_times_ordered
 ```
 
 ### ToyPathCandidateFacts.lean
@@ -2865,6 +3050,14 @@ Boltzmann.Molecule.ToyPathSequence.candidate_pairedCrossBonds_add_two_le
 Boltzmann.Molecule.ToyPathSequence.candidate_original_no_loss_bound_fails
 ```
 
+### ToyPathCandidateParentStage.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateParentStage.lean) | SHA256: `5b2f0d634ac69fc602b193f62273ac63363c365a28784d06dc92be272112c8a5`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_parent_event_stage_lt
+```
+
 ### ToyPathCandidateParticleLabels.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateParticleLabels.lean) | SHA256: `5824660d7b3d3c1652c8ed2aacafe9a6420b67ae714e4db7d1298f843efee89a`
@@ -2875,6 +3068,35 @@ Boltzmann.Molecule.ToyPathSequence.candidateLineEquivParticle_label
 Boltzmann.Molecule.ToyPathSequence.candidateLineEquivParticle_piece_label
 Boltzmann.Molecule.ToyPathSequence.candidateLineEquivParticle_port_label
 Boltzmann.Molecule.ToyPathSequence.candidateLineEquivParticle_coreCompressionBond
+```
+
+### ToyPathCandidatePhysicalReduction.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidatePhysicalReduction.lean) | SHA256: `cab51d4fdfbc9b7e43ffffcd3ec550a64809b87da1cc0b11d7174e00676306cb`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_associated_topological_reduction
+```
+
+### ToyPathCandidatePortParticles.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidatePortParticles.lean) | SHA256: `e35a5903117e248d64bdd255737b1f5f9559cc669590a4f8e9fc8f77ff936dd0`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidatePortParticle_lower_core
+Boltzmann.Molecule.ToyPathSequence.candidatePortParticle_upper_core
+Boltzmann.Molecule.ToyPathSequence.candidatePortParticle_isolated
+Boltzmann.Molecule.ToyPathSequence.candidatePortEvent_lower_core
+Boltzmann.Molecule.ToyPathSequence.candidatePortEvent_upper_core
+Boltzmann.Molecule.ToyPathSequence.candidatePortEvent_isolated
+```
+
+### ToyPathCandidateRealized.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateRealized.lean) | SHA256: `ba546d6c05862657e8bf17b30454dcfb6e7af378331854c7a4266a4e19f07e9e`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidate_actual_associated_reduction_on_original_carrier
 ```
 
 ### ToyPathCandidateScales.lean
@@ -2915,6 +3137,21 @@ Boltzmann.HardSphere.toy_equation588Candidate_atomCount
 Boltzmann.HardSphere.toy_equation588Candidate_portCount
 Boltzmann.HardSphere.toy_equation588Candidate_linkCount
 Boltzmann.HardSphere.toy_equation588Candidate_lineCount_of_nonterminal_roots
+```
+
+### ToyPathCandidateTrajectoryCarrier.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyPathCandidateTrajectoryCarrier.lean) | SHA256: `73333eefac5118b5eb63bb8ab6c3ecd76c289016dc14bb999421102d963e48cb`
+
+```text
+Boltzmann.Molecule.ToyPathSequence.candidateParticleEquiv
+Boltzmann.Molecule.ToyPathSequence.candidateTrajectoryOnLineCount
+Boltzmann.Molecule.ToyPathSequence.candidateTrajectoryOnLineCount_conjugate
+Boltzmann.Molecule.ToyPathSequence.candidateTrajectoryOnLineCount_line
+Boltzmann.Molecule.ToyPathSequence.candidateTrajectoryOnLineCount_nonoverlap_iff
+Boltzmann.Molecule.ToyPathSequence.candidateAssociatedReductionOnLineCount
+Boltzmann.Molecule.ToyPathSequence.candidateAssociatedReductionOnLineCount_preserves
+Boltzmann.Molecule.ToyPathSequence.candidate_reducesByAssociatedTopologicalReductionCertificate
 ```
 
 ### ToyPathCompressionEndpoints.lean
@@ -4059,6 +4296,24 @@ Boltzmann.Molecule.toySeparatedPolygonTrajectory_collision_occurrence_equiv
 Boltzmann.Molecule.ToyPathSequence.candidateCollisionAtomEquivOccurrences
 ```
 
+### ToySeparatedPolygonParticipation.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySeparatedPolygonParticipation.lean) | SHA256: `479896228c49e08c5bc165e784202dc56f76128eda607c73d3f389e5b99b6f80`
+
+```text
+Boltzmann.Molecule.toySeparatedPolygonTrajectory_collision_at_event_ranks
+Boltzmann.Molecule.toySeparatedPolygonTrajectory_participates_iff_event_ranks
+```
+
+### ToySeparatedPolygonRegularity.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySeparatedPolygonRegularity.lean) | SHA256: `b0946f9b19be50a93edafb020f6abd7ca6f5212768cca8eaf892822a241ad0d0`
+
+```text
+Boltzmann.Molecule.toySeparatedPolygonTrajectory_position_velocity_regular
+Boltzmann.Molecule.toySeparatedPolygonTrajectory_freeFlightOn_of_particle_continuous
+```
+
 ### ToySeparatedPolygonTrajectory.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToySeparatedPolygonTrajectory.lean) | SHA256: `9ae2967f25a6cf444335dbcefce7937371cf7fc3cda01817742ca127840d18f0`
@@ -4066,6 +4321,14 @@ Boltzmann.Molecule.ToyPathSequence.candidateCollisionAtomEquivOccurrences
 ```text
 Boltzmann.Molecule.toySeparatedPolygonTrajectory
 Boltzmann.Molecule.toySeparatedPolygonTrajectory_admissible_nonoverlap
+```
+
+### ToySeparatedPolygonWindowCoverage.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySeparatedPolygonWindowCoverage.lean) | SHA256: `d5a4a5c013aa9658d521672f8fb0e4d838a2c287af735e87f32e5d8f15303d6a`
+
+```text
+Boltzmann.Molecule.toySeparatedPolygonTrajectory_endpoint_continuous_and_piece_coverage
 ```
 
 ### ToySortedCollision.lean
@@ -4148,6 +4411,26 @@ Boltzmann.Molecule.toyGhostLabelPermutation_incoming_velocity
 Boltzmann.Molecule.toyGhostKey_eventually_lt_left
 Boltzmann.Molecule.toyGhostLabelPermutation_eventually_eq_left
 Boltzmann.Molecule.toySortedRodTrajectory_velocity_leftContinuous
+```
+
+### ToySortedLineTraversalPieces.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySortedLineTraversalPieces.lean) | SHA256: `ce66d58131e2b74864b87a40bb1af1610689a7e9fd407e3fd182e40e5c0ca029`
+
+```text
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyGapEdgeEquiv
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyGapEdgeEquiv_apply_val
+Boltzmann.Molecule.RawIncidence.LineTraversal.toyGapEdgeEquiv_symm_val
+Boltzmann.Molecule.RawIncidence.LineTraversal.toy_sorted_exists_edgePieceEquiv
+```
+
+### ToySortedOrderedPieces.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToySortedOrderedPieces.lean) | SHA256: `2fbb7a7093deefd21f314667aad5bdd114ab94d5d9a01eb52d7fc4cf28c7d798`
+
+```text
+Boltzmann.Molecule.AdmissibleTrajectoryOn.toy_participates_iff_discontinuous
+Boltzmann.Molecule.toySortedRodTrajectory_exists_maximalPieceEquiv_of_ordered_events
 ```
 
 ### ToySortedParticleFreeFlight.lean
@@ -4679,6 +4962,14 @@ Boltzmann.Molecule.toy_exists_unique_maximalTrajectoryLinearPiece_of_Ioo
 Boltzmann.Molecule.toy_maximalTrajectoryLinearPiece_ne_of_collision_approaches
 ```
 
+### ToyTrajectoryLineTraversalPieces.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyTrajectoryLineTraversalPieces.lean) | SHA256: `dee1d248a4cde8fc968ffbeaae7a1ffb214dcb2ca78643cbf8f85f059db877e6`
+
+```text
+Boltzmann.Molecule.RawIncidence.LineTraversal.toy_exists_edgePieceEquiv_of_trajectory
+```
+
 ### ToyTrajectoryMaximalPieces.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyTrajectoryMaximalPieces.lean) | SHA256: `fb908d9a00c3602d883a8470efd5cf3840f249038c274b6522811ec92903986b`
@@ -4686,6 +4977,15 @@ Boltzmann.Molecule.toy_maximalTrajectoryLinearPiece_ne_of_collision_approaches
 ```text
 Boltzmann.Molecule.toy_exists_unique_maximalTrajectoryLinearPiece_extension
 Boltzmann.Molecule.toy_exists_unique_maximalTrajectoryLinearPiece_at
+```
+
+### ToyTrajectoryOrderedPieces.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyTrajectoryOrderedPieces.lean) | SHA256: `2dad4dcd7db70beee8dedfb8931bfd362530e7138ae87a843551e639ed0f06bf`
+
+```text
+Boltzmann.Molecule.toy_exists_ordered_cut_interval
+Boltzmann.Molecule.toy_exists_maximalPieceEquiv_of_ordered_cuts
 ```
 
 ### ToyTrajectoryPieceEventGap.lean
@@ -4697,6 +4997,25 @@ Boltzmann.Molecule.toy_maximalTrajectoryLinearPiece_absorbs_freeFlight
 Boltzmann.Molecule.TrajectoryLinearPiece.toy_approaches_of_times_mem_nhds
 Boltzmann.Molecule.toy_exists_unique_maximalPiece_approaches_of_freeFlight_nhds
 Boltzmann.Molecule.toySortedRodTrajectory_maximalPiece_approaches_of_not_crossing
+```
+
+### ToyTrajectoryPieceFibers.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyTrajectoryPieceFibers.lean) | SHA256: `7019e4341dbc00c01be87551fb0d4faf50be88ea9dfa206dc0dce25a036417c4`
+
+```text
+Boltzmann.Molecule.toyAppendTrajectory_maximalPieceFiberEquiv_left
+Boltzmann.Molecule.toyAppendTrajectory_maximalPieceFiberEquiv_right
+Boltzmann.Molecule.toyTrajectoryTranslate_maximalPieceFiberEquiv
+Boltzmann.Molecule.toyAppendTrajectory_maximalPieceFiberEquiv_left_val
+Boltzmann.Molecule.toyAppendTrajectory_maximalPieceFiberEquiv_right_val
+Boltzmann.Molecule.toyTrajectoryTranslate_maximalPieceFiberEquiv_val
+Boltzmann.Molecule.toy_edgePieceEquiv_of_line_fibers
+Boltzmann.Molecule.toy_edgePieceEquiv_of_line_fibers_apply
+Boltzmann.Molecule.toy_edgePieceEquiv_of_line_fibers_particle
+Boltzmann.Molecule.toyAppendTrajectory_maximalPieceEquiv_inl_touchesCollisionOnSide
+Boltzmann.Molecule.toyAppendTrajectory_maximalPieceEquiv_inr_touchesCollisionOnSide
+Boltzmann.Molecule.toyTrajectoryTranslate_maximalPieceEquiv_touchesCollisionOnSide
 ```
 
 ### ToyTrajectoryPieceWindowCoverage.lean
