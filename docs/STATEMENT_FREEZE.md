@@ -23386,6 +23386,169 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 451: bare finite E-history words and uniform actual-event exclusion (2026-09-16)
+
+Based on verified C450 `8bcd110113cb76c4afaad5db485e39607769f836`.
+Every supplied E-certificate with an actual finite collision horizon now
+has a genuine collision word of EXACT strictly-past event count. Its
+literal open-gap gate and full physical query output are derived without
+an associated molecule reduction. Zero-time events are processed for
+positive queries; query-time events are not, preserving incoming values.
+
+Production source map and exact implementation bridges:
+
+- C1263, `Boltzmann/HardSphere/ExtendedCollisionFreeIntervalReader.lean`:
+  literal collision-free intervals and an explicit full outgoing right
+  limit determine full free transport on the half-open interval (a,b].
+  Position continuity and incoming velocity continuity include b.
+- C1264, `Boltzmann/HardSphere/ActualCollisionFullOutgoingState.lean`:
+  noncollision implies full phase continuity. At an actual collision,
+  the existing physical two-particle update is the FULL right limit:
+  the exactly-two-discontinuities clause handles every bystander.
+  A full incoming affine reader identifies the genuine selected contact
+  time and the exact all-line outgoing update; actual discontinuity
+  derives the strict sign. The reader is explicit only in this helper.
+- C1265, `Boltzmann/HardSphere/ActualCollisionFreeIntervalGate.lean`:
+  a physical affine reader and the E trigger turn actual collision-free
+  intervals into the genuine all-pair open-gap gate. C1263 derives the
+  reader from the full outgoing germ, including the incoming upper end.
+- C1266, `Boltzmann/HardSphere/RegularTrajectoryStrictPastCollisionEnumeration.lean`:
+  filter and sort the EXISTING actual closed-horizon collision finset.
+  Membership and range are iff statements on the identical strict-past
+  carrier; the count equals its literal set ncard. Initial, adjacent,
+  terminal and empty-history collision-free intervals follow exactly.
+  No interval with coincident endpoints is asserted.
+- C1267, `Boltzmann/HardSphere/BareExtendedFiniteHistoryCollisionWord.lean`:
+  induction through this exact sorted carrier constructs actual ordered
+  pairs, propagates the whole outgoing state and proves the full recursive
+  word gate, including its terminal gap. The whole output equals the
+  original physical query's inverse-clock chart. Initial continuity is
+  derived when there is no zero event; a zero event is handled directly.
+  The raw molecule supplies only the line carrier, not a reduction,
+  well-formedness, atom count, separation or a chosen-event hypothesis.
+- C1268, `Boltzmann/HardSphere/ExtendedFiniteHistoryAlexanderCoverage.lean`:
+  from the EXISTING Proposition45AlexanderRegularityInput, use only its
+  common null set and actual finite-horizon collision field. ONE initial
+  AE set precedes ALL queries and labelings; an admitted genuine physical
+  word has exact strict-past count and the supplied selected E-flow output.
+  This is conditional on that input and its supplied realizations. It
+  constructs no realization and proves no inhabitance of that interface.
+- C1269, `Boltzmann/Molecule/BareExtendedEventThirdContactExclusion.lean`:
+  transport the existing countable-word full-volume exclusion through
+  C1267's actual incoming query representation. The literal inverse-clock
+  reader and actual collision law identify the selected time. On ONE
+  initial AE set, before ALL supplied E-certificates, finite-event
+  witnesses and labelings, no third particle is at radius epsilon from
+  either actual active particle. No time-indexed null union or reduction
+  existence is used.
+
+Locked source: arXiv:2408.07818v3, equation (1.2), Definitions 3.7--3.8,
+3.15 and 4.1, and the complete proof of Proposition 4.5 in Appendix A,
+printed pages 27--30, 35 and 186--188. The latter proof was reread in full.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Seven production modules: 1,004 lines / 52,178 bytes; 21 public
+declarations (3 definitions, 18 theorems), four private proof helpers,
+no project axioms. All scratch files passed default-resource strict
+trust-zero/warnings-as-errors/autoImplicit-false compilation. ROOT REAP
+97978 exit 0 covers repaired C1264 and first-pass C1263/C1265; 65001 exit 0
+covers first-pass C1266; successful EMPTY C1267 child in root-reaped 26801
+passed its proof-only repair; 98950 exit 0 covers repaired C1268 and
+first-pass C1269. Failed parent batches are not reported as whole PASS.
+C1264 repairs give typed limits, explicit pair inference and reduced
+component equalities. C1267 repairs only exact API spelling, NNReal
+implicit arguments, negated-equality symmetry and zero-coercion simp.
+C1268 explicitly qualifies the same certificate method after a let.
+FULL independent semantic/API QA and exact repair-delta checks passed.
+Promotion changes only scratch import paths; all other bytes are exact.
+
+Production freeze hashes (SHA256):
+
+- C1263: `4d49a650cf14a81677df03fed21a5638fbc13dc66030f7212e67716aecd95110`.
+- C1264: `11d27a324ef18a98c626a93ad828dc55e18d9b296ffbebdd19c43149922e0b76`.
+- C1265: `86c38e79b555f05fa93d185baed07abfba6b8ee6515843c65fa58cfb8ed7e57a`.
+- C1266: `738997893b56164dbd4381b7ec54b0f214cd1699cc61c3b1edec116606deefb8`.
+- C1267: `5f480464a16f231e1a9138eeccdd2175bf1da45392d4467e9b94b5902f4280c6`.
+- C1268: `1f8824b6b6b45307c1601232217d6475f3a2e38e662be9319acd43bf4ab790b2`.
+- C1269: `713c1d2d2ee897fa2c4f782b45c8b9d22fafe9a8fdce79bac45bd872b46ca78c`.
+
+Next discharge the full non-strict outgoing-contact exclusion with
+C1269, then derive bare finite-history word rigidity and measurable
+selected-query consequences. C1268's legacy realization interface supplies
+a certificate at EVERY initial state, not only off a null set; its
+inhabitance at singular initial configurations is a separate interface
+audit, not established here. Do not equate conditional coverage with
+global existence or silently strengthen Alexander's source statement.
+
+No numbered main result is closed. Genuine branch coverage is not a
+converse E-realization, disjoint partition, selected-flow measurability
+or volume/integral theorem. Finite-history-to-actual-molecule existence,
+actual prescribed reduction-support measurability, full L1, legacy RAW
+summability and the distinct PAPER multiplier remain open. Physical
+(5.14)/(5.59), truncation isolation, prefix-rule restriction, global
+selected uniqueness, Footnote-6 history, every-permutation compatibility,
+single-root covariance, full (5.61), quantitative (5.46), operator/L1
+and Proposition 5.16 remain open. Preserve first-layer, C-only/new-boundary,
+fixed-end/sign and original Bol-seminorm/Step-3 d <= 4 distinctions.
+BFK/Alexander remain source-exact explicit inputs, never project axioms.
+External worktrees and the unrelated +41 work-split edit stay untouched.
+No external worker merge or push.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.eq_freeTransport_of_collisionFreeInterval_of_outgoing`
+- `Boltzmann.HardSphere.AdmissibleTrajectory.continuousAt_of_not_collisionAt`
+- `Boltzmann.HardSphere.AdmissibleTrajectory.tendsto_configurationCollisionUpdate_of_collisionAtPair`
+- `Boltzmann.Molecule.actualCollision_selectedTime_and_twoLineUpdate_rightGerm`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.actualOpenGapGate_of_collisionFreeInterval_reader`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.actualOpenGapGate_and_reader_of_outgoing`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionTimeFinset`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionCount`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionTime`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.mem_strictPastCollisionTimeFinset`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionCount_eq_ncard`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionTime_spec`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.exists_strictPastCollisionTime_iff`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictMono_strictPastCollisionTime`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.collisionFreeInterval_strictPast_adjacent`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.collisionFreeInterval_strictPast_initial`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.collisionFreeInterval_strictPast_terminal`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.collisionFreeInterval_strictPast_empty`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.physicalQuery_collisionWord_of_regularTrajectoryOn`
+- `Boltzmann.HardSphere.Proposition45AlexanderRegularityInput.ae_extended_allQueries_physicalOpenGapCollisionBranch`
+- `Boltzmann.Molecule.ae_bareExtended_allFiniteEvents_noThirdContact`
+
+C451 preflight verification receipt (before final staged rerun):
+
+- Base HEAD: `8bcd110113cb76c4afaad5db485e39607769f836`.
+- Initial staged tree: `c1a9cf809b7d9ee97f5eb1c8ea7759393da102c8`;
+  exactly fourteen staged paths with all seven production hashes above.
+- ROOT REAP 11614 returned exit 0: all seven production strict logs and
+  the umbrella strict log are empty under trust zero, warnings as errors
+  and autoImplicit false, with default resource settings.
+- ROOT REAP 9773 returned exit 0: all ten project gates passed, ending
+  `All local verification checks passed.` Preflight log:
+  `/tmp/boltzmann-c451.tKLSmt/preflight.log`, 653 lines / 57,949 bytes,
+  SHA256 `8e6fcdd734c3f98e4b8c2743d1cbb3c16e00932f72b7c637ef21d4e0f5044221`.
+- Build: 10,774 jobs; umbrella: 2,118 modules; trust audit: 2,119 Lean
+  files; import DAG: 4,401 edges; axiom audit: 14,420 declarations,
+  only Classical.choice, Quot.sound and propext; blueprint: 16,573
+  declarations; English: 19 files; links: 381 files / 11 local links.
+  The explicit examples target remains absent and skipped.
+- Independent immutable FULL initial QA passed: exact imports-only
+  promotions; all 21 public names registered once in both registries;
+  generated umbrella; four identical complete 133-line / 8,779-byte
+  sections, SHA256
+  `aed8cff6feb4948ac9a80e8928e6318b356971fcad2007d525e69fdd44c4abe4`;
+  and the full CC frontier, including the legacy total-interface caution.
+- The sole unstaged protected +41 work-split edit is unchanged, SHA256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  All three external worker HEAD/branch/status guards match baseline.
+- This receipt records preflight, not the final rerun. Before committing,
+  rerun all gates on the final staged tree, ROOT REAP its actual exit,
+  obtain fresh independent acknowledgment, and recheck every commit guard.
+
 ## CYCLE 450: exact word relabeling and a jointly measurable actual-query extension (2026-09-16)
 
 Based on verified C449 `2ca1a15a1a3cd9464acfb83c751d4ff59c2093a0`.
