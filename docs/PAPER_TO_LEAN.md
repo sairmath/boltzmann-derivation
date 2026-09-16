@@ -19627,6 +19627,94 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## Worker integration: Section 11 toy algorithms (2026-09-16)
+
+User-authorized FULL-history merge of
+`milestone/section11-toy-algorithms` at
+`957c6713bb0583a5194fa5c5c410b81632f1d8ab`, based on
+`0bff1e4743fd2863175ad69bbc8b97fe1dc40a3d`, into main after the
+conditional E-separation merge `1e2d96adb77285196d9e7a6d9ceb89b779806f0e`.
+The exact delivered revision is integrated, not a moving future worker HEAD.
+No worker branch, checkout or heartbeat is deleted; no remote push.
+
+The delivery contains 388 new Toy modules, 58804 source lines / 3019192
+bytes and 2109 explicitly declared public names. Root checked EVERY
+source byte against the delivered commit and worker freeze inventory,
+all 2109 names exactly once in each registry, all 388 recorded strict
+statuses/flags and the hashes of their 257 distinct historical logs.
+The recorded strict manifest SHA-256 is
+`34cd54fc79f6db7acdb73287d9575b55dd8812ce8bf8eddbaa65b0ba68a51021`;
+the worker's full verification log SHA-256 is
+`37369875201d0bea4dc48edd376a44bf2dc87b74450c4f7ec125ff0729b691b0`.
+These are verified HISTORICAL records, not a substitute for main integration.
+
+All delivered Toy source and status-document bytes are retained unchanged.
+Only shared registry append conflicts require reconciliation; both main's
+and the worker's exact entries are kept. The generated umbrella contains
+2649 modules: the preceding 2261 plus the 388 delivered modules.
+The complete worker source/declaration/hash map and detailed residual
+premises remain in `docs/WORKER_SECTION11_STATUS.md`.
+
+Scope: the actual toy operations, chronological runs, original output
+identities and equations (11.2)--(11.20) are proved under their displayed
+structural hypotheses. Generic Proposition 10.4/NoTwo remains upstream.
+The original coefficient-one Proposition 11.24 conclusion remains OPEN.
+The existing sufficient upper-atom-incidence theorem is conditional; the
+separate estimate `v-star <= paired + 2 * upperCrossingCount` is not its
+replacement. The source-literal bond-subset conclusion and Definition
+3.19 crossing-predicate equivalence are retained. No per-line injection,
+disjoint matching or exact-size requirement is substituted for the
+paper's actual bond-subset statement.
+
+The native candidate's finite structural deficit and selected-input
+goodness do not establish all-goodness of the entire unsplit original Q.
+Thus neither that construction nor this merge declares the full paper
+proposition false. Main's original exact-F carrier and source obligations
+remain unchanged.
+
+Root reviewed the integration scope, the literal conclusion/predicate
+bridges and the displayed conditional/loss-bound interfaces. This is not
+a claim to have freshly re-reviewed every line of all 388 worker proofs.
+A fresh strict dependency-aware root build uses an external temporary
+copy of the SAME Lake configuration with only weakLeanArgs adding
+trust zero, warnings as errors and autoImplicit false. No project config
+or dependency lock changes. The delivered ToyLayerChainFixture proof
+retains its explicit local maxHeartbeats 1200000; root does not increase
+it. This is NOT an all-default-resource claim. All 388 Toy olean files
+were absent in main before this build. ROOT24567 was actually reaped
+with exit 0. All 388 delivered modules AND the regenerated umbrella were
+freshly built; root checked every corresponding compiler command for all
+three strict flags. The complete build log has 14697 lines / 5439557 bytes,
+SHA-256 `5cbfdd313f5007072cd3a5f1ff191b85b48ea4549e692a254aa14eaeb4acee18`.
+A second frozen-source/declaration/evidence audit also exited 0, preserving
+all 388 source blobs and all 2109 registry entries exactly.
+ROOT27246 complete integration preflight was actually reaped with exit 0:
+all ten local gates passed. The log has 645 lines / 57297 bytes, SHA-256
+`37e2b58aae4c99a6fb1b2c51bd551a70fa7f3cf9c598e9d4fbc9312698bb2f11`.
+Metrics: 11305 build jobs; 2649 modules; 2650 trust-audited Lean files;
+5495 DAG edges; 17223 axiom declarations; 19376 blueprint declarations;
+22 English documents; 384 link-audited files / 403 local links. The absent
+Examples target was explicitly skipped, not compiled. Only this receipt
+is added after that preflight; final complete gates must be reaped again
+on the exact resulting tree before committing.
+
+The preceding E merge completed independently: ROOT6056 strict four-file
+and umbrella parent was actually reaped with exit 0, all five logs empty.
+ROOT90438 full gates was actually reaped with exit 0, all ten checks passed.
+Its log is 650 lines / 57647 bytes, SHA-256
+`e47e6a4e402386a4079afe150ca3ee25525cfe23bc6e28795eade60a8aeab63b`.
+Metrics: 10917 build jobs; 2261 modules; 2262 trust-audited Lean files;
+4694 DAG edges; 15114 axiom declarations; 17267 blueprint declarations;
+21 English documents; 383 link-audited files / 12 local links.
+The absent Examples target was explicitly skipped, not compiled.
+
+Root's next collision-word phase, regular-contact, layer and strict-domain
+drafts remain ignored scratch, NOT part of either worker merge. The
+unrelated work-split edit remains unstaged and unchanged. Source-boundary
+obstructions, measurable event-code/indicator obligations and Theorem 1
+are not closed by these integrations.
+
+
 ## Worker integration: conditional E separation (2026-09-16)
 
 User-authorized merge of the COMPLETE branch
