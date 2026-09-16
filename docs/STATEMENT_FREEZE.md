@@ -23386,6 +23386,182 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 423: actual component carriers and general all-O prescription foundations (2026-09-15)
+
+Based on verified C422 `ad9ef5d`, this milestone constructs actual
+component equation-(5.10) carrier boundaries, proves exact correspondence
+of their reconstructed cluster lines and physical particle supports, and
+provides source-carrier general-context associated realizations. Actual
+atom-line incidence through O-deletion is proved independently.
+
+- C1106 derives NoFixedEndIncidentToOAtom from the original retained
+  boundary's supplied complete deletion, then passes it to the genuine
+  complete-component restriction. The existing normalization theorem
+  proves nonempty complete component deletions; choice selects only from
+  this proved existence. The canonical equation-(5.10) constructor supplies
+  all cluster and joined-pair fields. Its ambient field is installed with
+  the already proved ORIGINAL-[N] component subset and line-label chart.
+  Empty residual components are included. No deletion or docking premise
+  is added, and no commuting law between separate deletions is asserted.
+- C1107 uses the actual restriction's deleted-cluster equivalence onto
+  original clusters whose owners belong to the selected slot. Its line
+  reader gives an exact cluster-line equivalence. Composing BOTH actual
+  reconstruction certificates around this map produces reconstructed-line
+  equivalence, with an exact original-source line square. Both stored
+  label laws prove equality of physical labels and then literal equality
+  of particle subsets on the SAME [N], even though the component deletion
+  was chosen independently. This is not merely an equal-cardinality claim.
+- C1108 uses GeneralMoleculePrescriptionContext, its actual complete
+  O-deletion, target C-context, transported normalized labeling and proved
+  count equality. The ORIGINAL source may contain O-atoms, and its labeled
+  associated reduction remains the reduction predicate. The supplied
+  general-context dynamics and explicit constant-1 summability construct
+  the existing associated interface, including derived universal raw
+  summability. Only the generic finite-fiber helper is used from C1099;
+  its C-only component-composition theorem is not applied.
+- A constructor makes an explicitly NEW retained boundary by updating
+  ONLY associated with this general-context package. Nine original physical
+  data fields remain equal. The exact transport and complete artificial
+  Penrose evaluation reduce to the supplied actual raw flow at tau,
+  retaining original truncated and AL-prime multipliers, selected-forest
+  sign, Identity.equivFin retained chart, and arbitrary frozen complement.
+  No equality with the old arbitrary associated operator is claimed.
+  General context/oracle, dynamics and strong summability are still supplied;
+  coherence with the separate truncated rule and deletion is not inferred.
+- C1109 proves preservation AND reflection of every retained atom's
+  particle-line incidence through an actual O-deletion. The proof uses
+  surviving ports, actual port/atom/edge maps and the line-owner law,
+  including rerouted remote ports. The C-atom specialization iterates along
+  the actual AllODeletion maps; an inverse-reader theorem pulls any terminal
+  C-atom and line back to the original source. There is no count-only
+  replacement or new atom-line transport premise.
+
+Locked source: arXiv:2408.07818v3, Definition 3.10, printed pp. 28--29;
+Definition 3.11, p. 29; Definition 3.17 INCLUDING its final all-O-deletion
+paragraph and Footnote 6, p. 30; Definition 3.22, pp. 32--33; Definitions
+5.3/5.7 and equation (5.10), pp. 38--42; (5.22)/(5.29) and the original
+factor grouping on p. 45; Definition 5.14 and Proposition 5.16, pp. 49--54.
+Relevant complete source contexts and direct implementation APIs were read.
+PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+All four final scratch modules passed strict trust-zero Lean, warnings as
+errors, autoImplicit false and default resources, with empty final logs.
+Full independent source/API QA passed. C1107 changes only one proof to a
+typed equality chain using the same label and source-line laws. C1108
+fills a summability metavariable with the same package's exact rawSummable
+proof. These repairs reverse to saved originals; statements, quantifiers,
+carriers and hypotheses do not change. C1106/C1109 compile unchanged.
+Production changes only two scratch imports, adding 18 bytes.
+
+C423 does NOT retroactively extend the earlier C-context flow composition
+to O-containing sources. Next use actual C-atom/line pullback to prove
+general-prescription no-cross-component collisions and then genuine
+projected certificates. Their trajectory-relative governing rule must not
+be confused with independently prescribed local dynamics: actual local
+oracle agreement and deletion/component compatibility remain necessary.
+
+Full reconstruction compatibility is also still missing. Arbitrary stored
+reconstructions have enough primitive fields to derive a full isomorphism
+to their OWN canonical deletion-target reconstruction; their overridable
+transportedCluster field must first be proved equal to the actual deletion
+image, not treated as a definitional default. Comparing local and global
+reconstructions additionally needs a proved line-coherent all-O-deletion/
+component-restriction bridge preserving atoms, ports, edges, endpoints,
+layers and INTERNAL initial links. C1107's line/support equality alone
+does not imply this full isomorphism or cluster-event equivalence. Do not
+assume whole-source disjoint-union reconstruction without crossing-link
+coverage. Mapped endpoint/source-edge ancestry must also be retained for
+interaction transfer.
+
+The complete truncated multiplier's certified Unit order factor, literal
+pair-composed paper-time identification and grazing/regular-locus issue
+remain open. Physical (5.14)/(5.59), every-permutation compatibility,
+single-root covariance beyond fixed-root (5.15), full (5.61), quantitative
+(5.46), operator/L1 and Proposition 5.16 are not closed. Preserve first-layer
+decoder/source conventions and valid later-layer/covered results.
+Prescribed history/Footnote-6, fixed-end/sign and bad-initial null-image
+gaps remain. The original Bol-seminorm/Step-3 still requires d <= 4 coverage;
+all-dimensional pointwise bounds do not change its norm. No Proposition
+7.5, Proposition 7.2 or Theorem 1 closure. Preserve external workers and
+the protected work-split edit. No push or usage reset.
+
+New production freeze: 801 lines / 39,836 bytes; 28 public declarations
+(eight definitions and 20 theorems), plus one private theorem.
+
+| Module | Lines | Bytes | SHA256 |
+| --- | ---: | ---: | --- |
+| `Boltzmann/HardSphere/Definition529ActualComponentCarrierBoundary.lean` | 174 | 8715 | `c56831f48ba70360aaa22b9b004ba32f712f55a022bbaefab952b0622ee4d54c` |
+| `Boltzmann/HardSphere/Definition529ActualComponentClusterTransport.lean` | 290 | 15158 | `61c5a259b023f4f3f3c33226df87164c273038078958539b212aef08a18a3265` |
+| `Boltzmann/HardSphere/Definition529GeneralContextAssociatedRealization.lean` | 225 | 11214 | `4b341aa3d0f9bb024d84006a1e8f54f2f7bf2385da8631064704e8e25bbe468f` |
+| `Boltzmann/Molecule/ODeletionAtomLineTransport.lean` | 112 | 4749 | `b84d5c32c4a0e1bd1e0ad18add05f527c91bdf8dd3f923f262cb94d216196b98` |
+
+Exact new public declarations (registered once in each registry):
+
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponent_noFixedEndIncidentToOAtom`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponent_allODeletedCMolecule_nonempty`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentAllODeletion`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentAmbientRealization`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentCarrierBoundary`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentCarrierBoundary_particleSet`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentCarrierBoundary_lineLabelEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentCarrierBoundary_restrict_apply_line`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentClusterEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentClusterEquiv_clusterOfLine`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentClusterLineEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentClusterLineEquiv_apply_val`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentReconstructedLineEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentReconstructedLineEquiv_source`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentReconstructedLineEquiv_particleLabel`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentCluster_particleSet_eq`
+- `Boltzmann.HardSphere.definition529GeneralContextAssociatedRealization`
+- `Boltzmann.HardSphere.definition529GeneralContextAssociatedRealization_dynamics`
+- `Boltzmann.HardSphere.definition529GeneralContextAssociatedRealization_reducesToM`
+- `Boltzmann.HardSphere.definition529GeneralContextAssociatedRealization_transportOperator_apply`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.withGeneralContextAssociated`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.withGeneralContextAssociated_physicalData`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.withGeneralContextAssociated_transportOnPhase_apply`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.withGeneralContextAssociated_artificialPenroseOperator_apply`
+- `Boltzmann.Molecule.ODeletion.atomOnLine_atomEquiv_iff`
+- `Boltzmann.Molecule.ODeletion.cAtomOnLine_map_iff`
+- `Boltzmann.Molecule.AllODeletion.cAtomOnLine_map_iff`
+- `Boltzmann.Molecule.AllODeletion.cAtomOnLine_pullback_iff`
+
+C423 preflight and independent saved-blob receipt:
+
+- Base commit: `ad9ef5da2b9f4ccd0235b2b1bb3318eeb2883051`.
+- Reviewed staged tree: `2614adb1395b6121c791c0eb66b541ad1d40c987`.
+- All four production modules and the umbrella passed strict trust-zero
+  Lean, warnings as errors, autoImplicit false and default resources.
+  All five logs are empty; the strict process was reaped with exit zero.
+- Preflight was reaped with exit zero and passed all ten checks:
+  10,615 build jobs, 1,959 modules, 1,960 trust-audited Lean files,
+  4,068 internal import edges, 13,714 public axiom-audit declarations and
+  15,867 blueprint declarations. English checks passed for 19 documents;
+  link checks covered 381 files and 11 local links. Examples was absent
+  and explicitly skipped, not claimed as a compiled example target.
+- Preflight log: `/tmp/boltzmann-c423.EsIID7/verify-preflight.log`;
+  650 lines / 57,699 bytes; SHA256
+  `7f66f51beeaa66935214cbed3dbebe150d3410a69ddd5cd8dbf62f51ca950f03`.
+- Independent immutable QA verified all eleven paths, four source hashes,
+  801 lines / 39,836 bytes, 28 public declarations (8 definitions,
+  20 theorems) and one private theorem. Both registries are exact and
+  duplicate free. Two import substitutions recover reviewed scratch,
+  adding 18 bytes. All proof repairs reverse exactly to saved originals.
+  The four sections are identical and historical documents recover
+  outside the authorized current operational frontier.
+- Actual component boundaries and physical cluster supports are proved
+  through actual deletion and reconstruction maps. The general-context
+  package retains the original source and changes only associated in a
+  NEW boundary. Earlier component-flow composition remains C-only.
+  No full cluster-data isomorphism, deletion/restriction square,
+  independent local prescribed flow or physical Penrose identity follows.
+- The protected 41-line work-split edit is unstaged and byte-identical.
+  Both external workers remain untouched; their independent progress is
+  excluded from this checkpoint. No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-only delta QA precede local commit.
+
 ## CYCLE 422: original allowed-prime owner products on exact physical components (2026-09-15)
 
 Based on verified C421 `a105cf1`, this milestone partitions the COMPLETE
