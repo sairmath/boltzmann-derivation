@@ -19627,6 +19627,248 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 470: actual chronological words and the original Bol norm's positive-mass blind spot (2026-09-16)
+
+Based on verified C469 `6be551f6e48e6c500f964c6a81fd4914c9021760`.
+Actual strict chronological indices now read ORIGINAL C-atoms, times
+and unordered physical pairs. Equal closed histories give equal literal
+strict time lists and physical unordered words, including repetitions.
+
+Independently, the ORIGINAL Euclidean-ball Bol seminorm controls the
+actual lattice-covered mass in every dimension, with a literal uncovered
+mass remainder. For d >= 5 an explicit measurable, nonnegative, genuinely
+integrable REAL function has positive ordinary integral but zero ORIGINAL
+bolNormReal for EVERY real beta. Thus the generic norm-domination route
+cannot remove that term. This does NOT refute Theorem 1 for its actual
+solution/remainder, and no source norm or assumption is changed.
+
+Source map and exact implementation bridges:
+
+- C1379, `Boltzmann/Molecule/Definition73AssembledChronologicalCollisionAtoms.lean`:
+  DERIVE candidate regularity from its original complete C/O geometry.
+  Compose the SAME actual sorted-event equivalence with C1374's
+  original filtered-C-atom equivalence. Prove literal forward/inverse
+  times, strict monotonicity and unordered physical pairs at the SAME
+  canonical ordered-list and line-word indices, using only the proved
+  length casts. No supplied regularity, certificate or orientation
+  matching; repeated physical pairs retain their distinct events.
+- C1380, `Boltzmann/Estimates/OriginalBolCoveredRegionL1.lean`:
+  the countable union of original closed unit lattice cells is measurable.
+  Sum the existing actual cell/Gaussian bound over this union; split
+  the FULL integral exactly into covered and uncovered mass. The
+  resulting all-dimensional inequality retains the SAME original
+  ball-volume/Gaussian/bolNorm constant PLUS the literal uncovered
+  integral. The signed corollary uses the original bolNormReal.
+  ENNReal statements require no beta positivity, input measurability,
+  integrability or finite-right-hand-side premise.
+- C1381, `Boltzmann/Estimates/OriginalBolUncoveredPositiveMass.lean`:
+  use the explicit half-coordinate lattice center, its open position
+  ball of radius 1/16 and the open velocity unit ball. For d >= 5,
+  an intersection with ANY original lattice cell would give squared
+  center distance below (17/16)^2, contradicting its actual lower
+  bound d/4. Both ordinary ball volumes are proved positive and finite.
+  The ENNReal indicator is measurable with exact positive finite
+  integral; every original local supremum and bolNorm are zero for
+  every real beta. This is an actual density, not assumed missing mass.
+- C1382, `Boltzmann/HardSphere/ClosedHistoryChronologicalWordAgreement.lean`:
+  actual CLOSED-prefix equality and BOTH actual regularity proofs
+  give identical STRICT collision-time finsets. Count equality follows;
+  uniqueness of the increasing enumeration gives the SAME time at
+  the corresponding Fin.cast index. Actual collision locality and
+  exactly-two-particle rigidity give the SAME Sym2 pair there.
+  The history hypothesis is explicitly retained in every telescope.
+- C1383, `Boltzmann/HardSphere/ClosedHistoryCanonicalPhysicalWord.lean`:
+  the same derived count cast yields literal equality of the entire
+  actual time lists and unordered physical-pair lists. The existing
+  canonical physical words are first rewritten by their PROVED
+  same-label ordered-pair-list reader. Only pair orientation is
+  forgotten; chronology and repeated event positions are preserved.
+- C1384, `Boltzmann/Estimates/OriginalBolRealUncoveredPositiveMass.lean`:
+  construct the REAL indicator of the SAME phase hole. Prove the
+  pointwise bridge ENNReal.ofReal(abs f) = the C1381 density, then
+  derive original bolNormReal = 0 for every real beta in d >= 5.
+  Prove genuine Bochner integrability and exact ordinary/absolute
+  integral = volume(hole).toReal > 0. No nonintegrable default-zero
+  integral or unproved Real/ENNReal representation bridge is used.
+
+Locked source: arXiv:2408.07818v3, equation (1.15), Theorem 1,
+Definitions 3.7--3.8 and 3.15--3.17, Footnote 6, Proposition 6.1
+and its Step-3 L1 conversion, Definition 7.3 and Remark 7.4(1),
+Appendix A equations (A.9)--(A.10); printed pages 6, 27--30,
+61--62, 64--67 and 188--189. The Euclidean closed radius-one
+integer-lattice interpretation is retained. A finer lattice, larger
+balls or cube norm is NOT asserted equivalent to the original.
+
+Exact inventory: **41 public = 5 DEF + 36 THM**,
+plus **1 private THM** for the explicit center-distance lower bound.
+Both registries contain each public name exactly once.
+Production freeze: **793 lines / 40,395 bytes**, six modules.
+Promotion changes ONLY C1383's import (+9 bytes) and C1384's
+import (+8 bytes); the other four final scratch files are unchanged.
+
+| Module | Lines | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| C1379 Definition73AssembledChronologicalCollisionAtoms | 179 | 11256 | `60462dc97f51dea5946572021a5fe50e3c9721bb3d5e2e6a597fd4c9d39ce9ed` |
+| C1380 OriginalBolCoveredRegionL1 | 109 | 5025 | `309a26e60b05b7729b1c3ec4726b693c87f5ab465d9601f615fa28c2387d3569` |
+| C1381 OriginalBolUncoveredPositiveMass | 170 | 8363 | `da9e48293d25cda4b888e36d5222ade33cb4e9f6ec45654d09a831118031be0d` |
+| C1382 ClosedHistoryChronologicalWordAgreement | 110 | 5069 | `7c0cc3f6c8b43735e906dadd7d5f34b243e04c0251ca74b564e5c09c5eea3b86` |
+| C1383 ClosedHistoryCanonicalPhysicalWord | 95 | 4192 | `46620989797f3f62720311f2edc4fd4871d254103d4483fd887a9b58afffa8ef` |
+| C1384 OriginalBolRealUncoveredPositiveMass | 130 | 6490 | `8f83c0b33f097c4090868e53ecd87ad3e8cf5d0a920412cb521c272e91ab278b` |
+
+Public declarations, in registry order:
+
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledChronologicalCollisionAtomEquiv`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledChronologicalCollisionAtomEquiv_time`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledChronologicalCollisionAtomEquiv_symm_time`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.strictMono_definition73AssembledChronologicalCollisionAtomTime`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledChronologicalCollisionAtomEquiv_orderedPair`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledChronologicalCollisionAtomEquiv_orderedPairs_get`
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledChronologicalCollisionAtomEquiv_canonicalLineWord_get`
+- `Boltzmann.Estimates.measurableSet_iUnion_latticeCell`
+- `Boltzmann.Estimates.lintegral_iUnion_latticeCell_le_bolNorm`
+- `Boltzmann.Estimates.lintegral_eq_latticeCells_add_uncovered`
+- `Boltzmann.Estimates.lintegral_le_bolNorm_add_uncovered`
+- `Boltzmann.Estimates.lintegral_ofReal_abs_le_bolNormReal_add_uncovered`
+- `Boltzmann.Estimates.originalBolHoleCenter`
+- `Boltzmann.Estimates.originalBolUncoveredPhaseSet`
+- `Boltzmann.Estimates.originalBolUncoveredDensity`
+- `Boltzmann.Estimates.originalBolUncoveredPhaseSet_disjoint_latticeCell`
+- `Boltzmann.Estimates.measurableSet_originalBolUncoveredPhaseSet`
+- `Boltzmann.Estimates.volume_originalBolUncoveredPhaseSet_pos_lt_top`
+- `Boltzmann.Estimates.measurable_originalBolUncoveredDensity`
+- `Boltzmann.Estimates.lintegral_originalBolUncoveredDensity`
+- `Boltzmann.Estimates.lintegral_originalBolUncoveredDensity_pos_lt_top`
+- `Boltzmann.Estimates.bolNorm_originalBolUncoveredDensity_eq_zero`
+- `Boltzmann.Estimates.exists_measurable_positive_finite_mass_zero_bolNorm`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictPastCollisionTimeFinset_eq`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictPastCollisionCount_eq`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictPastCollisionTime_eq`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictPastCollisionOrderedPair_sym2_eq`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictPastCollisionTimeList_eq`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictPastCollisionUnorderedWord_eq`
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.strictPastCanonicalCollisionPhysicalUnorderedWord_eq`
+- `Boltzmann.Estimates.originalBolUncoveredRealDensity`
+- `Boltzmann.Estimates.originalBolUncoveredRealDensity_nonneg`
+- `Boltzmann.Estimates.ofReal_abs_originalBolUncoveredRealDensity`
+- `Boltzmann.Estimates.measurable_originalBolUncoveredRealDensity`
+- `Boltzmann.Estimates.bolNormReal_originalBolUncoveredRealDensity_eq_zero`
+- `Boltzmann.Estimates.lintegral_abs_originalBolUncoveredRealDensity_pos_lt_top`
+- `Boltzmann.Estimates.integrable_originalBolUncoveredRealDensity`
+- `Boltzmann.Estimates.integral_originalBolUncoveredRealDensity`
+- `Boltzmann.Estimates.integral_abs_originalBolUncoveredRealDensity`
+- `Boltzmann.Estimates.integral_originalBolUncoveredRealDensity_pos`
+- `Boltzmann.Estimates.exists_integrable_positive_mass_zero_bolNormReal`
+
+Verification and exact repair provenance:
+
+- ROOT 54013 was ACTUALLY REAPED with exit 1: C1379 failed
+  to rewrite through an unapplied lambda in its StrictMono proof;
+  C1380 was NOT RUN. Only dsimp only was added after the two-index
+  introduction. Reversing that one line recovers original 178/11243,
+  SHA `ea4e49a67b5a6f7a248d7d6457af31213074426d10fc6569b57e0e6809a56625`.
+- ROOT 38450 was ACTUALLY REAPED with exit 1: repaired C1379 and
+  unchanged C1380 PASSED with EMPTY logs, then C1382 failed because
+  its proof-only section variable history was omitted from the first
+  declarations. The REQUIRED prefix hypothesis was retained by adding
+  include history and one blank line. This is a telescope correction,
+  not a proof of history-free equality. The uncompiled old draft was
+  never promoted. Reversing these two lines recovers original108/5052,
+  SHA `eb69da0231f6d1d69eddd317bfd7aa9f321e6256cbb4d6d6e41d22b95765d4a3`.
+- ROOT 29593 was ACTUALLY REAPED with exit 0: corrected C1382
+  strictly compiled, EMPTY log. ROOT 26232 was ACTUALLY REAPED
+  with exit 0: unchanged C1381 strictly compiled, EMPTY log.
+- ROOT 58706 was ACTUALLY REAPED with exit 1: C1383's cancelled
+  Fin casts left id index in two simplifications. Only id_eq was
+  added to both simp lists. Reversing those additions recovers
+  original95/4169 SHA
+  `931ffd8c1bb2cdd06bc7fcecab8f5824791b4c4a75270870a28be215b6f9e1c5`.
+  ROOT 80275 was ACTUALLY REAPED with exit 0, repaired log EMPTY.
+- ROOT 40817 was ACTUALLY REAPED with exit 0: unchanged C1384
+  strictly compiled, EMPTY log.
+- ROOT 47947 was ACTUALLY REAPED with exit 0: the ENTIRE prior
+  umbrella plus ALL SIX final scratch files compiled, EMPTY log.
+- ROOT 84917 was ACTUALLY REAPED with exit 0: all six production
+  files plus generated umbrella strictly compiled, seven EMPTY logs.
+  Strict calls use trust zero, warnings as errors and autoImplicit false.
+- Independent FULL source/API and representation reviews passed,
+  including exact repair reversals and the explicit history telescope.
+  Staged gates and immutable QA follow; no outcome is preclaimed.
+
+Frontier and nonclaims:
+
+C1380 isolates the REAL missing uncovered-mass estimate for the
+ORIGINAL all-dimensional Bol-to-L1 route. C1381/C1384 prove it cannot
+be discarded by a generic seminorm bound. They do NOT construct a
+smooth normalized Boltzmann solution or a remainder satisfying every
+Theorem-1 hypothesis, nor refute that theorem. Original Step-3 closure
+outside dimensions 2,3,4 remains open; the auxiliary all-dimensional
+norm does not supply an equivalence to the original norm.
+
+C469's inhabited first-band semantic-interface obstruction remains:
+the current two-particle oracle's semantic soundness is impossible
+under positive paper parameters; every current semantic view fails
+on the constructed colliding first-band history. No core convention
+is repaired. The independent terminal-germ obstruction also remains.
+
+Actual strict word agreement does not equate arbitrary ordered witness
+orientations, query-time events or outgoing germs. No measurable event
+selection, selected T/source partition or raw T-map measurability is
+proved. C468's source test still retains ALL original non-strict
+contacts/Pro values at ALL strict-past times/pairs. The fixed-molecule
+general C/O associated-reduction construction already exists for its
+regular whole-domain state; construction/identification from arbitrary
+selected dynamics and exact prescribed indicators remain open.
+
+No numbered main result is newly closed. C466 retains its actual
+one-event prerequisites; C457 retains actual AE-measurability. Finite
+uniqueness is not existence/infinite-history uniqueness; fixed-query AE
+is not event-time AE; countability is not summability. Guarded E,
+legacy RAW/operator migration, distinct PAPER multiplier, physical
+(5.14)/(5.59), truncation isolation, prefix-rule restriction,
+every-permutation compatibility, single-root covariance, full (5.61),
+quantitative (5.46), Proposition 5.16, first-layer, C-only/new-boundary
+and fixed-end/sign remain. Alexander/BFK remain explicit inputs, never
+axioms; ordinary BFK is not a modified subcollection bound. External
+worktrees and the unrelated work-split edit remain untouched. No merge/push.
+
+
+
+### C470 staged verification receipt
+
+Initial immutable tree:
+`32ba276c650f5169f9fc63b7b95cc66a1c1bbe62`.
+ROOT 77579 was ACTUALLY REAPED with exit 0: ALL TEN staged
+preflight gates passed. Log: 652 lines / 57,849 bytes, SHA-256
+`12fe1058e7a1418e736a0730a81a64cf4bdec6dd990958376638a859a439b993`,
+ending exactly `All local verification checks passed.`
+
+Evidence: 10,889 build jobs; 2,233 umbrella/import modules;
+2,234 Lean files; 4,648 internal import edges; 14,939 audited
+public declarations using only Classical.choice, Quot.sound and
+propext; 17,092 blueprint names; 19 English-documentation files;
+381 documentation files and 11 local links. Optional Examples
+was explicitly SKIPPED because absent, not compiled.
+Generated/dependency cleanliness passed.
+
+Independent initial immutable QA ACK checked all THIRTEEN saved
+blobs, six source freezes, all 41 exact public names in both
+registries, all six imports and import-only promotion. Exact
+reversal of all three elaboration repairs recovers their original
+hashes. The four initial sections including separators are identical:
+205 lines / 13,220 bytes, SHA-256
+`46c6ff47c3aa9991fd26986ec7425e100ff0f3a503ef90dc64c5e5d044221fb4`.
+Historical recovery changes only the authorized CC current
+frontier. The unrelated work-split and Claude/Section-11 worker
+states match their protected snapshots. The independently owned
+E/O worker advanced to CLEAN
+`18a7f5a8fb1acb6fc35e688c6315590aaadc4f22`;
+root did not edit, merge or push that work.
+
+Only this receipt is appended to the four sections before
+restaging and a second full verification. No final-run outcome
+or post-reap immutable guard is preclaimed here.
+
+
 ## CYCLE 469: literal strict C-event graphs and an inhabited first-band interface obstruction (2026-09-16)
 
 Based on verified C468 `0152fc14be78e387506c98deaf92dff25a50445f`.
