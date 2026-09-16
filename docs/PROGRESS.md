@@ -37287,6 +37287,303 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 474: actual finite-history closed associated reduction (2026-09-16)
+
+Based on verified main `0d86cb23cd94d629618b1af962b467353e92b36a`,
+after the complete conditional E-separation and Section-11 toy worker
+merges. This checkpoint constructs the original associated-reduction
+certificate from an ACTUAL finite regular modified-dynamics history.
+The result is for its incoming historyFreeContinuation, not unrestricted
+future gamma, and not the unresolved prescribed history-band oracle.
+
+Source mapping: locked arXiv:2408.07818v3, Definitions 3.1--3.9
+(especially the CLOSED windows and global maximal-piece equivalence in
+Definition 3.8), Definitions 3.15--3.17 and footnote 6, and Definition
+7.3 / Remark 7.4 / Proposition 7.5, printed pages 28, 30, 64--65.
+The complete relevant context was reread, including original atom,
+line, lifespan and link clauses; the four pages were visually checked.
+Locked PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 3.8 closed windows are NOT Definition 7.3's strict domain.
+
+C1409--C1410 derive EVERY actual edge/port phase and the complete original
+regular-contact geometric state. A line gap is anchored to the actual
+outgoing phase of that SAME line's previous OWN event, or its actual
+initial phase for gap zero. Other particles may collide in the gap.
+The source branch, selected clock, contact radius, strict incoming
+condition and ordered C output are derived, not alignment assumptions.
+
+C1411--C1414 construct the original layer/lifespan data and well-formed
+MoleculeData, with all particles rooted and no initial links. The chosen
+layer is max(1, ceiling(time/tau)); all original closed windows hold,
+including time zero and grid boundaries. A SEPARATE exact theorem says
+membership in the original STRICT time domain is equivalent to avoiding
+every original finite grid point. Its explicit no-grid condition is
+not removed by finite regularity or asserted AE. The ambient horizon
+is ell*tau >= query, not silently identified with query.
+
+C1415 and C1417--C1420 derive the actual particle-specific gap reading.
+Exact particle-event transport through the strict history cutoff,
+initial-particle continuity and the real outgoing germ yield free flight
+through each whole original edge cell, including an unbounded final cell.
+The assembled trajectory equals historyFreeContinuation at ALL times
+and ALL original particles. Its CLOSED query restriction equals the
+actual incoming history. Query events are excluded, zero events retained
+when query>0, and query=0 gives the empty word. No query noncollision or
+global collision-free gap is assumed.
+
+C1421--C1423 identify actual strict-prefix occurrences with closed
+occurrences of that same continuation on the literal ambient horizon.
+They construct the SAME original associated-event object and all thirteen
+fields of the full AssociatedTopologicalReduction certificate, including global
+maximal-piece equivalences with whole union carriers, particle/port side
+incidences and germs, local admissibility, parent order, and closed layer
+times. The public constructor needs the original modified certificate,
+finite regularity, positive ell and tau, and query <= ell*tau. It adds no
+reduction, phase alignment, no-grid, diameter or dimension premise.
+The original O-atom carrier is empty; this is not physical nonoverlap.
+
+C1416 independently adapts the merged separation proof to the GENUINE
+guarded Proposition45AlexanderAERegularityInput, not merely the legacy
+total realization interface. One initial null set precedes ALL particles,
+start times and query times, with original non-strict D_N preserved.
+ExtendedContactRegularity is STILL an explicit extra all-time contact
+matching hypothesis on the same chosen E trajectories; it is not derived
+from Alexander. Existence of that input, raw-map measurability and
+unconditional Remark 4.2 are not claimed.
+
+Frozen production inventory (2354 lines / 125515 bytes; 15 modules;
+75 public declarations = 16 DEF + 59 THM; six private declarations =
+one DEF + five THM). Import-only promotion preserves all statements,
+quantifiers and implementation carriers:
+
+- C1409: `Boltzmann/HardSphere/CanonicalCollisionWordEdgePhases.lean`; 297 lines / 19661 bytes;
+  SHA-256 `e31f6a44895530bce6fdf7831fe12b16dd90cb9c3b02d3124bc0b9a0222ceb51`; 9 public.
+- C1410: `Boltzmann/HardSphere/CanonicalCollisionWordRegularState.lean`; 182 lines / 10607 bytes;
+  SHA-256 `3d0efe9f60c86da8151625dd0f961940b0fa88403b2d341e0961c1d611a6328f`; 6 public.
+- C1411: `Boltzmann/Molecule/PhysicalCollisionWordLayers.lean`; 220 lines / 11549 bytes;
+  SHA-256 `ef8c212aff83bec51b9f39fc1508e82921912356e863820067d496655a8409c1`; 18 public.
+- C1412: `Boltzmann/Molecule/PhysicalCollisionWordStrictLayers.lean`; 110 lines / 5381 bytes;
+  SHA-256 `c9c9299190eaedf072207332181322499d4d0e4a27974cc2db4f030596b0f826`; 2 public.
+- C1413: `Boltzmann/Molecule/PhysicalCollisionWordGapTimeCells.lean`; 224 lines / 10729 bytes;
+  SHA-256 `7b7b4b0cd5d75d96d0c03d8b30874d94bd3a7874ba9cb014acbc361477a5edef`; 5 public.
+- C1414: `Boltzmann/HardSphere/CanonicalCollisionWordMoleculeData.lean`; 107 lines / 5525 bytes;
+  SHA-256 `bcffcac3be97d041be1e1be954aaf82ba16b2843d5547ce9ea5e31b46b645b68`; 6 public.
+- C1415: `Boltzmann/HardSphere/ParticleCollisionFreeIntervalReader.lean`; 94 lines / 4541 bytes;
+  SHA-256 `8f5b1b2d85812691289d7c172065a2f457b9776997439a175c3f4a2d7a95e180`; 1 public.
+- C1416: `Boltzmann/HardSphere/ExtendedAESeparation.lean`; 104 lines / 5276 bytes;
+  SHA-256 `ef86964c4a676fbac76f345ce01bb8e14c75c7c6c4cef62c4138d68c652eec62`; 4 public.
+- C1417: `Boltzmann/HardSphere/CanonicalCollisionWordParticleEvents.lean`; 122 lines / 5801 bytes;
+  SHA-256 `76e07cf3e255f3f5f616b46ec424765fd0c3643aa905bb66ab32efc9d671a288`; 3 public.
+- C1418: `Boltzmann/HardSphere/ParticleInitialFreeFlight.lean`; 85 lines / 3922 bytes;
+  SHA-256 `ae9a0ca6ea74b106703671241888abf487f7a6a6f5ca82460a084078ce4ab4aa`; 2 public.
+- C1419: `Boltzmann/HardSphere/CanonicalCollisionWordGapTrajectory.lean`; 196 lines / 10673 bytes;
+  SHA-256 `6627ca66b54bf9203ab918c0663355dc4736fbd0497d93da9f1cb08da5601fb1`; 1 public.
+- C1420: `Boltzmann/HardSphere/CanonicalCollisionWordAssembledIdentity.lean`; 101 lines / 5303 bytes;
+  SHA-256 `151dfa0864fa6a843c3688fdcd32569887e3c5b7d12f10d64b8d5eea9ad6d9b6`; 2 public.
+- C1421: `Boltzmann/HardSphere/HistoryFreeContinuationAmbientOccurrences.lean`; 124 lines / 5797 bytes;
+  SHA-256 `36ab4d9274087f0009b662ffb5676792defdd24c8a94292cdc696772e3ed5deb`; 6 public.
+- C1422: `Boltzmann/HardSphere/CanonicalCollisionWordAssociatedEvents.lean`; 151 lines / 7524 bytes;
+  SHA-256 `223ba4690a0052a801f513d3cb105fcd8b269c3e2070ec0b5ca6ef4278caf598`; 7 public.
+- C1423: `Boltzmann/HardSphere/CanonicalCollisionWordClosedReduction.lean`; 237 lines / 13226 bytes;
+  SHA-256 `2326cea3c6855d1043e3ba082630f7615143411c05efbccaf00e23c6fd060968`; 3 public.
+
+Exact public declaration inventory, in source order; each name is
+registered exactly once in BOTH blueprint/lean_decls and AxiomAudit:
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordGapPhase`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordEdgePhases`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordEdgePhases_naming`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordGapPhase_zero`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordGapPhase_top`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordEdgePhases_top_port`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWord_incoming_eq_outgoing_of_no_touch_between`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordGapPhase_bottom`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordEdgePhases_bottom_port`
+- `Boltzmann.Molecule.physicalCollisionWordAtomBranchPresentationFamily`
+- `Boltzmann.Molecule.physicalCollisionWordAtomBranchPresentationFamily_naming`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordAssociatedState`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordAssociatedState_time_naming`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordAssociatedState_mem_regularContactStateSet`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordAssociatedState_all_mem_regularContactStateSet`
+- `Boltzmann.Molecule.physicalCollisionWordClosedLayer`
+- `Boltzmann.Molecule.physicalCollisionWordClosedLayer_mono`
+- `Boltzmann.Molecule.physicalCollisionWordClosedLayer_bounds`
+- `Boltzmann.Molecule.physicalCollisionWordClosedLayer_window`
+- `Boltzmann.Molecule.physicalCollisionWordLayerBounds`
+- `Boltzmann.Molecule.physicalCollisionWordInitialLinks`
+- `Boltzmann.Molecule.physicalCollisionWordLayerData`
+- `Boltzmann.Molecule.physicalCollisionWordLayerData_wellFormed`
+- `Boltzmann.Molecule.physicalCollisionWordMoleculeData`
+- `Boltzmann.Molecule.physicalCollisionWordMoleculeData_wellFormed`
+- `Boltzmann.Molecule.physicalCollisionWordMoleculeData_full_C`
+- `Boltzmann.Molecule.physicalCollisionWordMoleculeData_counts`
+- `Boltzmann.Molecule.physicalCollisionWordMoleculeData_lifespan`
+- `Boltzmann.Molecule.physicalCollisionWordMoleculeData_horizon`
+- `Boltzmann.Molecule.physicalCollisionWordMoleculeData_atomLayer`
+- `Boltzmann.Molecule.physicalCollisionWordMoleculeData_layer_time`
+- `Boltzmann.Molecule.physicalCollisionWordMoleculeLineLabeling`
+- `Boltzmann.Molecule.physicalCollisionWordMoleculeLineLabeling_naming`
+- `Boltzmann.Molecule.physicalCollisionWordClosedLayer_strict_window_iff`
+- `Boltzmann.Molecule.physicalCollisionWordMoleculeData_mem_realAssociatedTimeDomain_iff`
+- `Boltzmann.Molecule.physicalCollisionWordRawIncidence_edgeAtAtomOnSide_gap_iff`
+- `Boltzmann.Molecule.mem_definition73PhysicalCollisionWordGapTimeCell_iff`
+- `Boltzmann.Molecule.mem_definition73PhysicalCollisionWordGapTimeCell_zero_iff`
+- `Boltzmann.Molecule.mem_definition73PhysicalCollisionWordGapTimeCell_last_iff`
+- `Boltzmann.Molecule.definition73PhysicalCollisionWordGapTimeCell_eq_univ_of_noTouches`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordMoleculeData`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordMoleculeData_wellFormed`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordMoleculeData_layer_time`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordMoleculeData_horizon`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordMoleculeData_realTime_injective`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordMoleculeData_mem_realAssociatedTimeDomain`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.particle_eq_freeTransport_of_collisionFreeInterval_of_outgoing`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ExtendedContactRegularity`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.extended_separationPreserved_off_exceptional`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.extended_nonoverlap_off_exceptional`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_extendedAEFlowMap_separation_and_nonoverlap`
+- `Boltzmann.HardSphere.particleCollisionAt_historyFreeContinuation_iff`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.mem_strictPastCollisionWordTouches_iff`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.particleCollisionAt_historyFreeContinuation_iff_wordTouch`
+- `Boltzmann.HardSphere.AdmissibleTrajectory.continuousAt_particle_of_not_particleCollisionAt`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.particle_eq_freeTransport_initial_of_no_prior_collision`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.historyFreeContinuation_eq_freeTransport_gapPhase`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordAssembledTrajectory_eq_historyFreeContinuation`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.restrictTrajectory_strictPastCollisionWordAssembledTrajectory`
+- `Boltzmann.HardSphere.historyFreeContinuationAmbientCollisionOccurrenceEquiv`
+- `Boltzmann.HardSphere.historyFreeContinuationAmbientCollisionOccurrenceEquiv_time`
+- `Boltzmann.HardSphere.historyFreeContinuationAmbientCollisionOccurrenceEquiv_symm_time`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAmbientContinuationOccurrenceEquiv`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAmbientContinuationOccurrenceEquiv_time`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAmbientContinuationOccurrenceEquiv_symm_time`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordMoleculeData_associatedTransportTime`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordMoleculeData_overlapAtom_isEmpty`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAssociatedEvents`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAssociatedEvents_eventTime`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAssociatedEvents_collision_time`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAssociatedEvents_collisionEquiv_symm_time`
+- `Boltzmann.HardSphere.RegularTrajectoryOn.strictPastCollisionWordAssociatedEvents_layer_time`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordClosedReduction`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordClosedReduction_events`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordClosedReduction_eventTime`
+
+Verification provenance:
+
+All fifteen final scratch modules passed strict compilation with trust
+zero, warnings as errors and autoImplicit false. The FULL preceding
+production umbrella plus ALL fifteen scratch modules passed together:
+ROOT40091 was ACTUALLY reaped with exit 0; integration.log is empty.
+Independent full-source semantic/API QA covered all fifteen modules,
+every final proof repair, and the exact public/private census.
+
+Proof-only repair deltas retained the complete original theorem statements:
+C1409 explicitly specializes the original incidence carrier to avoid a
+noninjective line-count inference timeout; dependent phase normalizations
+are definitional. A rejected local reducibility experiment was completely
+removed; no reducibility override is present. C1410 uses the same explicit
+carrier and identity naming normalization. C1412 normalizes a Nat-to-real
+subtraction; C1413 exposes the same dependent rank/owner and clock
+equalities; C1417 uses the same Fin.cast equality directly; C1419 exposes
+the same previous-own-touch bound and carrier. No trust device, new
+premise, increased resource option or statement weakening was introduced.
+
+Successful individual checks were actually reaped: C1409 ROOT79768,
+C1410 ROOT12300, C1411 in ROOT45242 before a later failure, C1412 in
+ROOT5985 before a later failure, C1413--C1416 in ROOT99556 before a
+later failure, C1417--C1418 in ROOT57315 before a later failure,
+C1419--C1422 ROOT84017, and C1423 ROOT27661. Empty child logs in a
+failed sequential parent are counted only for completed predecessors;
+missing later logs are NOT RUN. The full integration success supersedes
+these partial runs without rewriting their historical failures.
+
+Production uses the same external strict Lake configuration as the
+worker merge: only weakLeanArgs adds the three strict flags; no project
+configuration or dependency lock is edited. All fifteen new production
+olean files were absent before the fresh build. A build or empty log
+alone is not a receipt until its root parent has actually been reaped.
+Production and complete repository-gate receipts follow separately.
+
+Remaining frontier: actual finite-history reduction now exists, but
+Footnote 6's prescribed-band semantic interface and terminal-germ
+obstructions remain. Initial-link generality, ALL-contact Pro tests,
+prescribed indicators, measurable event codes and raw T-map
+AE-measurability remain separate. The new strict-domain equivalence is
+not an AE boundary-nullity theorem. Finite-code existence is not
+measurability, infinite-history existence, or Proposition 7.5.
+Theorem 1 and no numbered main result are declared newly closed.
+
+C470's lattice blind spot still obstructs generic Step 3 beyond d=4;
+L1 continuity alone gives no epsilon-small molecule remainder.
+Physical (5.14)/(5.59), truncation isolation, prefix-rule restriction,
+every-permutation compatibility, single-root covariance, full (5.61),
+quantitative (5.46), Proposition 5.16 and fixed-end/sign obligations
+remain. Worker Proposition 11.24's coefficient-one conclusion and the
+E worker's contact-matching input remain open. Alexander/BFK are explicit
+inputs, never axioms; ordinary BFK is not a modified-subcollection bound.
+The unrelated +41/-0 work-split edit remains unchanged and unstaged.
+External worker checkouts, branches and automations are preserved.
+No push or additional worker merge is part of this checkpoint.
+
+
+C474 strict production receipt:
+
+ROOT29267 was ACTUALLY reaped with exit 0. All fifteen new production
+modules AND the regenerated umbrella were freshly built, with each
+actual compiler command independently checked for all three strict flags.
+The complete build finished with 11320 jobs; its log has 14727 lines /
+5466082 bytes, SHA-256
+`62255633a886909e45ec03cc1244de9c6fff5e12b466e2966485229122464734`.
+The read-only production audit passed: exact import-only promotion,
+all fifteen source hashes, 2354 lines / 125515 bytes, and all 75 public
+names exactly once in both registries. Independent QA additionally
+checked global name uniqueness, complete preservation of the base
+registry/umbrella bytes and the untouched work-split edit.
+Complete repository-gate verification is still required before commit.
+
+
+C474 first full-gate attempt ROOT20817 was actually reaped with exit 1.
+Gates 1--7 passed; gate 8 correctly rejected the explanatory C474 header
+in blueprint/lean_decls because that file accepts declarations, not
+comments. Only that header line was removed. All 75 declaration entries
+and all proof source bytes remain unchanged. Gates 9--10 had NOT RUN.
+The failed log is 641 lines / 57124 bytes, SHA-256
+`fb16da60e4d6ab0a3f93a846b7c331385c320e327a35f6f0871f3536e550e37f`.
+A fresh complete gate run is required after this registry-only repair.
+
+
+C474 immutable preflight receipt:
+
+- ROOT88928 was ACTUALLY reaped with exit 0 after the registry-only
+  repair. All ten gates passed; the final line is "All local verification
+  checks passed." The complete preflight-repaired.log has 645 lines /
+  57292 bytes, SHA-256
+  `5b7f7dae912b3dbdd2d2c9c91825ac4948ae9ae746671b1cd8182175df84bcea`.
+- Metrics: 11320 build jobs; 2664 umbrella modules; 2665 trust-audited
+  Lean files; 5536 internal import edges; 17298 public axiom-audited
+  declarations, using only Classical.choice, Quot.sound and propext;
+  19451 blueprint declarations; 22 English documents; 384 link-audited
+  files / 403 local links. Examples is ABSENT/SKIPPED, not compiled.
+- Initial repaired tree `7727982217dcfef36a27d0ce33def911654b7223`
+  contains exactly the twenty-two intended paths. Independent immutable
+  QA checked every source/index/worktree blob, the complete public
+  inventory, strict fresh compiler commands, evidence hashes and scope.
+  The four identical extracted sections, including separators, contain
+  264 lines / 18438 bytes, SHA-256
+  `379577c88d3f39485fc4407ed4278533d81d5ff340f6e63747af926331b135c9`.
+  Removing only those sections and restoring only the CC frontier
+  recovers all four preceding historical document blobs byte-for-byte.
+- This identical receipt is the ONLY post-preflight packet change.
+  Sources, both registries and the umbrella remain frozen. Final full
+  gates must actually be reaped on the resulting tree before commit.
+- The unrelated work-split edit remains unchanged and unstaged,
+  +41/-0, SHA-256
+  `70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+  External workers may advance independently; only the exact delivered
+  revisions already recorded in the preceding merges are integrated.
+  New C1424-and-later drafts remain ignored scratch, not this checkpoint.
+  No push, branch deletion, extra assumption or main-result closure.
+
+
 ## Worker integration: Section 11 toy algorithms (2026-09-16)
 
 User-authorized FULL-history merge of
