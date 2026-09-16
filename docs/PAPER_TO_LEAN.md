@@ -19627,6 +19627,196 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 434: actual contact-time rigidity and conditional paper-choice independence (2026-09-15)
+
+Based on verified C433 `a7f8fd1994c315ae1ee8cafeb6d54d89c0f0be4e`.
+The actual pair-composed trajectory now has exact affine readers for its
+two selected edge pieces. Distinct pre-collision times force equal
+velocities; an EXPLICIT nonzero relative velocity gives uniqueness.
+The persistent-contact alternative is proved and retained. Consequently
+the existing paper time-choice independence predicate is derived on the
+explicit nondegenerate reference-piece locus, not on all configurations.
+
+Source: locked arXiv:2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The root reread the COMPLETE Definition 5.1, Remark 5.2, Definition 5.3,
+Remark 5.4, Lemma 5.5, Lemma 5.6 and proof (printed pp. 37--40),
+Definition 5.7/Remark 5.8 (p. 41), and Proposition 10.4 with its proof,
+footnote 11 and Remark 10.5 (pp. 96--98). The last source's geometric
+argument is Euclidean. The existing coefficient-level two-contact
+kernel supplies the non-strict equal-velocity residue; the molecule
+no-repeat statement is NOT inferred without its other hypotheses.
+The separate full-set/independent-partial/pair-composed trajectories
+and the paper's non-strict incoming sign remain unchanged.
+
+C1164, `Boltzmann/HardSphere/Definition529PaperMultiplierPullbackProduct.lean`:
+The COMPLETE EXISTING realization-relative three-factor PAPER product
+splits over actual components, using C1138/C1154/C1163. Every factor is
+the same existing API at its actual carrier and the actual C1161
+pullback of the GIVEN original times. No multiplier is redefined.
+Empty O-atom and residual carriers keep their existing conventions.
+The independent total-paper selector is not silently substituted.
+One public theorem; 77 lines / 3,672 bytes; SHA256
+`7abe9254ae87b15499a06af33e50440d3bd401745163cb4db3aeaf03912a45e1`.
+
+C1165, `Boltzmann/HardSphere/Definition53ComposedEdgeVirtualPhaseContact.lean`:
+Actual molecule coordinates read the corresponding partial flow through
+the genuine particle-label chart. Actual two-block composition reads the
+first/second flow using slots zero/one and their proved membership.
+The assigned edge piece then gives free transport of its OWN virtual
+phase at every time of its complete carrier. The exact pre-collision
+equivalence retains the closed layer window, BOTH original piece
+memberships and the unchanged non-strict physical contact.
+No union-partial/composed flow identity, independent affine model,
+dimension, positive-diameter, firstness or strictness premise is added.
+Seven public theorems; 223 lines / 11,237 bytes; SHA256
+`aa77688a33155251ad83ca8e52f1e56b0b7b06eccb9be567b365dddc38abe022`.
+
+C1166, `Boltzmann/HardSphere/EdgePrecollisionWitnessIndependence.lean`:
+The existing proved C-reduction comparison gives equality of both whole
+linear pieces for ANY two complete fixed contexts on the same molecules,
+dynamics and initial configuration. This yields the original SAME-time
+pre-collision equivalence, equality of the ENTIRE contact-time sets,
+transport of an ALREADY first contact, and the joint interaction/contact
+predicate. Existence or uniqueness of a first contact is not supplied.
+Different paper realizations at the same indexed O-atom are legitimate
+consumers; differing proof fields do not change the physical data.
+Six public theorems; 136 lines / 6,439 bytes; SHA256
+`9f7d3766b903e0ed57d886dead46285b71bcac779840475ec20a3e51f3d8ac49`.
+
+C1167, `Boltzmann/HardSphere/Definition53EdgeContactTimeRigidity.lean`:
+For dimension at least two and positive diameter, two distinct actual
+edge pre-collision times force equal velocities of the same two virtual
+phases. The proof orders the times, retains their possibly different
+oriented normals and uses only the non-strict sign at the later time.
+EXPLICIT unequal virtual velocities therefore give time uniqueness.
+In the equal-velocity branch, the exact contact predicate is equivalent
+to the original closed window AND both original piece memberships.
+No contact outside those carriers and no null-set exclusion is claimed.
+Three public theorems and one private affine persistence helper.
+136 lines / 6,771 bytes; SHA256
+`b22a0c5a4229a5b48bfb27fe2690813ba841a368acf2aef1708a342074cab4fe`.
+
+C1168, `Boltzmann/HardSphere/PaperOverlapTimeChoiceNonzeroRelativeVelocity.lean`:
+A GIVEN reference paper realization and EXPLICIT unequal velocities
+of its two actual edge pieces at EVERY original O-atom force every other
+genuine realization's time function to agree pointwise. C1166 first
+moves each requested contact to that SAME reference context; C1167
+then proves equality. This derives the EXISTING order-choice
+independence predicate, equality of existing realization-relative
+PAPER products, and evaluation of the EXISTING total PAPER product.
+All five conclusions retain dimension at least two, positive diameter
+and the quantified reference-piece nonzero-velocity premise. No such
+condition is assumed for an independently reselected requested witness.
+These are conditional theorems, not universal or almost-everywhere
+choice independence and not certified/PAPER product identification.
+Five public theorems; 130 lines / 6,763 bytes; SHA256
+`e5deaf03ee260b8a0cda039a535588b83c83a7928454484fb2848cf8a41da1dd`.
+
+Exact production inventory: five modules, 702 lines / 34,882 bytes;
+22 public theorems, zero public definitions, one private theorem.
+Every public name occurs exactly once in both registries.
+Final scratch promotion changes imports only: 0, 0, 0, +9 and +18 bytes.
+
+All five final scratch versions pass trust-zero Lean with warnings as
+errors, autoImplicit false and DEFAULT resources. C1164 and C1166
+FIRST runs passed in root-reaped sequence 14136, both logs empty.
+C1165 first run 71515 was root-reaped exit one: two dependent subset
+wrapper reductions and an existential distinctness simplification did
+not elaborate. The exact SAME subset flows are now exposed by typed
+changes; the coordinate equivalence application is reduced explicitly,
+and the final contact iff uses explicit existential congruence.
+This proof-only repair is +17 lines / +936 bytes, with every theorem
+statement unchanged and no resource/linter relaxation.
+Repaired C1165 and FIRST C1167 passed root-reaped 67252, both logs empty.
+C1168 FIRST run 58176 was root-reaped exit zero, its strict log empty.
+Full independent source/API and exact repair QA passed all five.
+
+Originals and C1165/C1167/C1168 diagnostics are preserved in
+`/tmp/boltzmann-c434.bxRki0`; the first C1164/C1166 logs remain under
+`/tmp/boltzmann-c433.X4ZJLC`. Strict production/umbrella and full-project
+receipts follow. No incomplete proof or project axiom was introduced.
+
+The next analytic obstruction is exclusion of persistent equal-velocity
+contacts for genuine independent partial trajectories at almost every
+initial configuration. Existing regular-prefix live-marginal domination
+and incoming-grazing nullity are candidates for an exact independent
+two-prefix product argument; that adapter is not a result of this cycle.
+Do not infer null preimages under arbitrary selected flows or identify
+the pair-composed trajectory with union-partial dynamics.
+
+Physical (5.14)/(5.59) and the certified/PAPER order bridge remain open.
+C433 projected certified support is not independent component dynamics.
+Actual truncation isolation, prefix-rule restriction, selected solution
+uniqueness and Footnote-6 history compatibility are separate obligations.
+C1091/C1096/C1099 composition remains C-only; C1108 changes only a NEW
+associated boundary. Every-permutation compatibility, single-root
+covariance, full (5.61), quantitative (5.46), operator/L1 and Proposition
+5.16 remain open. Preserve the first-layer decoder, fixed-end/sign,
+bad-initial null-IMAGE and original Bol-seminorm/Step-3 d <= 4 gaps.
+No Proposition 7.5, 7.2, 10.4 or Theorem 1 closure is claimed.
+Both workers and the unrelated work-split edit remain untouched.
+No push, reset or heartbeat change.
+
+Exact public-declaration registration (both registries, once each):
+
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedPaperIndicatorProductAtRealization_eq_prod_actualComponentPullbacks`
+- `Boltzmann.HardSphere.definition53MoleculePartialTrajectory_edgeParticle_eq_partialFlow`
+- `Boltzmann.HardSphere.definition53ComposedUnionTrajectory_firstEdgeParticle`
+- `Boltzmann.HardSphere.definition53ComposedUnionTrajectory_secondEdgeParticle`
+- `Boltzmann.HardSphere.Definition53InteractionContext.firstEdgeComposedPhase_eq_freeTransport_virtualPhase`
+- `Boltzmann.HardSphere.Definition53InteractionContext.secondEdgeComposedPhase_eq_freeTransport_virtualPhase`
+- `Boltzmann.HardSphere.definition53EdgePrecollisionAt_iff_freeTransport_virtualPhases`
+- `Boltzmann.HardSphere.definition53EdgePrecollisionAt_precollisional_virtualPhases`
+- `Boltzmann.HardSphere.definition57FixedInteractionContext_firstEdgePiece_eq`
+- `Boltzmann.HardSphere.definition57FixedInteractionContext_secondEdgePiece_eq`
+- `Boltzmann.HardSphere.definition57FixedInteractionContext_edgePrecollisionAt_iff`
+- `Boltzmann.HardSphere.definition57FixedInteractionContext_edgePrecollisionTimes_eq`
+- `Boltzmann.HardSphere.definition57FixedInteractionContext_firstEdgePrecollisionAt_iff`
+- `Boltzmann.HardSphere.definition57FixedInteractionContext_timedEdgeInteraction_iff`
+- `Boltzmann.HardSphere.definition53EdgePrecollisionAt_virtualVelocities_eq_of_time_ne`
+- `Boltzmann.HardSphere.definition53EdgePrecollisionAt_time_unique_of_virtualVelocities_ne`
+- `Boltzmann.HardSphere.definition53EdgePrecollisionAt_iff_carriers_of_two_distinct_contacts`
+- `Boltzmann.HardSphere.definition57ExactPaperOverlapTime_eq_of_nonzeroRelativeVelocity`
+- `Boltzmann.HardSphere.definition57ExactPaperOverlapTime_function_eq_of_nonzeroRelativeVelocity`
+- `Boltzmann.HardSphere.definition57ExactPaperOverlapOrderChoiceIndependence_of_nonzeroRelativeVelocity`
+- `Boltzmann.HardSphere.definition57ExactPaperIndicatorProductAtRealization_eq_of_nonzeroRelativeVelocity`
+- `Boltzmann.HardSphere.definition57ExactTotalPaperIndicatorProduct_eq_atRealization_of_nonzeroRelativeVelocity`
+
+C434 staged preflight and independent immutable-blob receipt:
+
+Base `a7f8fd1994c315ae1ee8cafeb6d54d89c0f0be4e`; initial staged
+tree `1890744b45db7da9896a0704ad41dfd704fdeaae`.
+Strict production sequence 65842 was root-reaped exit zero, with all
+five module logs and the umbrella log empty. Complete ten-gate
+preflight 87045 was root-reaped exit zero and ends with
+`All local verification checks passed.`. Its log is 651 lines /
+57,797 bytes, SHA256
+`53e9c8ad7c9468fcb1a858594bd9d56b90f26a0bc6279bc05600b2e75a09d2d2`.
+Metrics: 10,674 build jobs; 2,018 umbrella modules; 2,019 trust-scanned
+Lean files; 4,187 internal import edges; 14,063 axiom-audited and
+16,216 blueprint declarations. Only Classical.choice, Quot.sound and
+propext are used. English checks pass for 19 documents; links pass
+for 381 files and 11 local links. Gate 9 explicitly skips Examples.
+
+Independent immutable-source/API review passed every one of the twelve
+paths, five hashes, 702 lines / 34,882 bytes, and all 22 exact public
+theorem registrations. There is one private theorem and no definitions.
+Final scratch-to-production deltas are import-only as listed above.
+Four identical initial C434 sections are 156 lines / 10,173 bytes,
+SHA256 `234ecbb02f8ac59b1df072cb6ed6b0ce10f1f38f433771a3eb783cb9d886f9a2`.
+Removing them recovers all prior history byte-for-byte outside only
+the authorized current CC frontier replacement. Original C1165 is
+preserved exactly; the proof-only repair and all conditional hypotheses
+were independently checked. The persistent-contact branch is retained.
+
+The unrelated work-split +41 edit remains byte-identical and unstaged.
+Fresh read-only workers: Claude a2156fd7, same four changed/untracked
+paths; Section 11 clean at 57d18027116c3d4e4bd26f30857f48b2ecad1e49.
+Neither worker was modified. This receipt is appended identically in
+all four documents. Final receipt-inclusive gates and a fresh
+post-REAP immutable ACK precede the guarded local checkpoint. No push.
+
 ## CYCLE 433: projected certified multiplier and actual paper-time pullbacks (2026-09-15)
 
 Based on verified C432 `85b242c4a6ba631bd3a117b2e848c2e4fc40b2f8`.
