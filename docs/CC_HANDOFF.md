@@ -7,53 +7,54 @@ audit trail.
 
 ## Current operational frontier (2026-09-15)
 
-C425, based on verified C424 `e2cbe11`, constructs a full molecule-data
-isomorphism from ANY supplied exact cluster reconstruction to the canonical
-restriction of its OWN all-O-deletion target. The overridable target cluster
-is proved correct, not assumed definitionally. All five carriers, raw
-incidence, layers, ends, links and source line/edge ancestry are preserved.
-With the canonical constructor's explicit label bounds/injectivity,
-physical labels/sets, partial trajectories and the COMPLETE truncated
-cluster event/indicator agree. No ambient permutation covariance is needed.
+C426, based on verified C425 `efbe2d9`, transports actual bottom/top ends
+and initial links along the SAME all-O-deletion chain. The full unordered
+endpoint pair, actual edge/line readers and both-end membership are proved.
+The original Definition-5.14 component and ONE restriction to its selected
+terminal union now have exact end/link carrier squares. Links between
+distinct selected terminal components remain present.
 
-This settles same-deletion reconstruction presentation, NOT independent
-local-vs-global deletion compatibility. The actual original component line
-carrier now corresponds to ONE restriction to the exact selected terminal
-component union, with both literal reader directions and no nonemptiness
-premise. A full data/surgery square is still missing.
+For a single deletion and ANY original component union, target complete
+connectivity reflects to source connectivity; the converse is not asserted
+because deletion can split components. The finite image of actual selected
+edges defines the exact target selection and gives edge membership iff
+and selected-map surjectivity. All four removed edges have the actual
+deleted atom's selection status. An OUTSIDE-site deletion gives an exact
+selected-edge equivalence preserving every edge form. This is not yet a
+full restricted-data isomorphism or inside-site deletion.
 
-Next localize one-step O-deletion under complete-component restriction.
-When the site is selected, build the actual local deletion; when outside,
-build the actual restricted-data isomorphism. Preserve atoms, ports,
-edge splices, lines, layers, ends and initial links with BOTH endpoints
-inside the entire selected union. Singleton assembly can lose links
-between different selected terminal components. Induct and use proved
-normal form only on two chains with the same original restricted source.
-Actual chain end/link composites and selected edge/atom/port/line maps
-are intermediate exact carrier obligations, not a full theorem yet.
+Next fill selected atom/port/line maps (including remote ports), transfer
+the actual selected O-site and its four ordered edges, and assemble the
+outside full data isomorphism and inside actual deletion. Retain BOTH-end
+initial links over the entire selected union. Chain induction must use
+actual source-iso transport up to terminal iso, not identify isomorphic
+sources by equality. Prove iterated one-step selected component sets equal
+to the original-slot terminal inverse-cluster set. Only then compare with
+an independently chosen local deletion via the proved same-source normal
+form, preserving literal line and source-edge readers.
 
-C424 proves general-source no-cross collisions and genuine projected
-certificates with complete admissibility, collision iff and original
-free flight. Those local rules still read certified GLOBAL history.
-Local oracle agreement, complement independence and general prescribed
-flow conjugacy remain open; C1091/C1096/C1099 composition remains C-only.
-C423's general associated realization changes only associated in a NEW
-boundary; it is not identified with an arbitrary old associated field,
-and context/oracle/dynamics existence or rule coherence is not supplied.
+C425 supplies full same-deletion canonical reconstruction isomorphism and
+complete truncated-cluster event/indicator equivalence, not cross-source
+local/global compatibility. C424's general-source no-cross and projected
+certificates are proved, but their local governing rules still read GLOBAL
+history. Local oracle agreement, complement independence and general
+flow conjugacy remain open. C1091/C1096/C1099 composition remains C-only.
+C423's actual general associated realization changes associated in a NEW
+boundary, not an arbitrary old field; existence and rule coherence remain
+separate obligations.
 
-Original AL-prime owner product/locality and physical coordinate readers
-remain proved generally. The full multiplier's one certified Unit order
+Original AL-prime owner product/locality and physical charts remain proved
+generally. The complete truncated multiplier's one certified Unit order
 factor is not identified with literal pair-composed paper times or split
-into local factors. Non-strict incoming contacts and regular-locus/grazing
-exclusion must be treated on the SAME actual trajectory.
+into local factors. Regular-locus/grazing exclusion must use the SAME
+actual trajectory and retain the non-strict incoming convention.
 
 Physical (5.14)/(5.59), every-permutation compatibility, single-root
 covariance beyond fixed-root (5.15), full (5.61), quantitative (5.46),
 operator/L1 and Proposition 5.16 remain open. Preserve first-layer decoder
-noninjectivity/source conventions and valid later-layer/covered results.
-Prescribed history/Footnote-6, fixed-end/sign and bad-initial null-image
-gaps remain. Original Bol-seminorm/Step-3 still needs d <= 4 coverage;
-all-dimensional pointwise bounds do not change that norm. No Proposition
+noninjectivity/source conventions, Footnote-6, fixed-end/sign and
+bad-initial null-image gaps. Original Bol-seminorm/Step-3 still needs
+d <= 4 coverage; pointwise bounds do not change that norm. No Proposition
 7.5, 7.2 or Theorem 1 closure. Preserve workers and the unrelated work-split
 edit. No push.
 ## Historical operational frontier: C371 (2026-09-14)
@@ -14688,6 +14689,193 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 426: exact end-link squares and one-step selected edge carriers (2026-09-15)
+
+This milestone is based on verified C425 `efbe2d9`. Complete O-deletion
+now transports actual bottom/top ends and entire initial-link endpoint
+pairs through literal chain composites. The ORIGINAL Definition-5.14
+component and its one selected terminal restriction have exact end/link
+carrier squares. Separately, one-step surgery now has exact selected-edge
+transport, and a genuine selected-edge equivalence when its site is outside
+the original selected complete-component union.
+
+Source: locked arXiv 2408.07818v3, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definitions 3.10-3.11 on printed pp. 28-29 require the actual O-surgery and
+its cluster relation. Definition 5.14 / the original component argument
+around (5.59), printed pp. 49 and 52, determine the retained slots. These
+are exact supporting carrier theorems toward surgery localization, not a
+proof of whole (5.59), Proposition 5.16 or general flow independence.
+
+New production modules:
+
+- `Boltzmann/HardSphere/AllODeletionEndLinkTransport.lean`:
+  126 lines / 5,547 bytes; SHA256
+  `a81b760c556e3cbac68336a1ad27f399aa05ccaba335948987acdf82c1a013e1`.
+  Three public definitions and six public theorems. Bottom-end, top-end
+  and initial-link equivalences are literal composites of the supplied
+  chain's one-step fields. Their edge readers equal the existing actual
+  chain edge map, and line readers equal its actual line equivalence.
+  The complete unordered link-end pair and endpoint membership commute.
+  No alternate chain or cardinality bijection is chosen. The module is
+  in HardSphere because the existing chain edge-map API lives there;
+  its public namespace is Molecule.AllODeletion.
+- `Boltzmann/HardSphere/Definition514AllODeletionComponentEndLinkSquare.lean`:
+  273 lines / 14,764 bytes; SHA256
+  `8e261095adefb3100abef10eba7d835690f097bca49e659878247ef45fdd152d`.
+  Six public definitions and nine public theorems. Actual chain-edge
+  selection iff follows through the real owner line; it is NOT edge
+  injectivity. End and initial-link selection preserve BOTH endpoints.
+  Selected ambient carriers and actual restricted bottom/top/link
+  carriers correspond through the original restriction naming, actual
+  deletion maps and one terminal restriction. Their literal readers and
+  complete unordered link-end law are proved. Links joining DISTINCT
+  terminal components inside the selected UNION remain present.
+- `Boltzmann/Molecule/ODeletionSelectedComponentCarriers.lean`:
+  274 lines / 13,498 bytes; SHA256
+  `0791d0ac92e239c4a24327f2947b825a05f13ca07bcbc244169ef7be0995a5e2`.
+  Three public definitions, eleven public theorems and one private
+  theorem. For one actual deletion and ANY original component finset,
+  target complete connectivity reflects through actual edge preimages.
+  No converse or complete-component equivalence is claimed: deletion
+  can split a complete component. The exact target union is the finite
+  image of selected original edges. Edge selection is preserved and
+  reflected; the selected actual map is surjective. All FOUR removed
+  edges have the deleted atom's selection status. If the site is outside,
+  the actual selected edge map is bijective with literal forward/inverse
+  readers and exact free/fixed/empty/bond form preservation.
+
+Total: 673 lines / 33,809 bytes, exactly 38 public declarations
+(12 definitions / 26 theorems) and one private theorem. The exact public
+registration list is:
+
+```text
+Boltzmann.Molecule.AllODeletion.bottomEndEquiv
+Boltzmann.Molecule.AllODeletion.topEndEquiv
+Boltzmann.Molecule.AllODeletion.linkEquiv
+Boltzmann.Molecule.AllODeletion.bottomEndEquiv_edge
+Boltzmann.Molecule.AllODeletion.topEndEquiv_edge
+Boltzmann.Molecule.AllODeletion.bottomEndEquiv_lineOfEdge
+Boltzmann.Molecule.AllODeletion.topEndEquiv_lineOfEdge
+Boltzmann.Molecule.AllODeletion.linkEnds_map
+Boltzmann.Molecule.AllODeletion.bottomEndEquiv_mem_linkEnds_iff
+Boltzmann.HardSphere.definition514AllODeletion_edge_mem_restriction_iff
+Boltzmann.HardSphere.definition514AllODeletion_bottomEnd_mem_restriction_iff
+Boltzmann.HardSphere.definition514AllODeletion_topEnd_mem_restriction_iff
+Boltzmann.HardSphere.definition514AllODeletion_link_mem_restriction_iff
+Boltzmann.HardSphere.definition514AllODeletionSelectedBottomEndEquiv
+Boltzmann.HardSphere.definition514AllODeletionSelectedTopEndEquiv
+Boltzmann.HardSphere.definition514AllODeletionSelectedLinkEquiv
+Boltzmann.HardSphere.definition514AllODeletionSelectedLinkEquiv_linkEnds
+Boltzmann.HardSphere.definition514AllODeletionComponentBottomEndEquiv
+Boltzmann.HardSphere.definition514AllODeletionComponentTopEndEquiv
+Boltzmann.HardSphere.definition514AllODeletionComponentLinkEquiv
+Boltzmann.HardSphere.definition514AllODeletionComponentBottomEndEquiv_target_source
+Boltzmann.HardSphere.definition514AllODeletionComponentTopEndEquiv_target_source
+Boltzmann.HardSphere.definition514AllODeletionComponentLinkEquiv_target_source
+Boltzmann.HardSphere.definition514AllODeletionComponentLinkEquiv_linkEnds
+Boltzmann.Molecule.ODeletion.sameMoleculeComponent_of_target
+Boltzmann.Molecule.ODeletion.sameMoleculeComponent_of_edgeMap
+Boltzmann.Molecule.ODeletion.selectedTargetComponents
+Boltzmann.Molecule.ODeletion.edgeIn_selectedTargetComponents_iff
+Boltzmann.Molecule.ODeletion.selectedEdgeMap
+Boltzmann.Molecule.ODeletion.selectedEdgeMap_coe
+Boltzmann.Molecule.ODeletion.selectedEdgeMap_surjective
+Boltzmann.Molecule.ODeletion.removedEdge_selected_iff_site_selected
+Boltzmann.Molecule.ODeletion.selectedEdge_not_removed_of_site_not_selected
+Boltzmann.Molecule.ODeletion.selectedEdgeMap_injective_of_site_not_selected
+Boltzmann.Molecule.ODeletion.selectedEdgeEquivOfSiteNotSelected
+Boltzmann.Molecule.ODeletion.selectedEdgeEquivOfSiteNotSelected_apply_coe
+Boltzmann.Molecule.ODeletion.selectedEdgeEquivOfSiteNotSelected_symm_edgeMap
+Boltzmann.Molecule.ODeletion.selectedEdgeEquivOfSiteNotSelected_edgeForm
+```
+
+Each public name is appended once in both registries; the private adjacency
+helper is excluded. Full independent source/API review covers all three
+modules, and all root proof repairs have independent exact-delta approval.
+C1115 needed two final rfl steps for id application and composition versus
+lambda after the actual link rewrites (+2 lines / 20 bytes). C1116 needed
+three unnecessary sequence-focus operators changed to ordinary sequencing
+(-9 bytes); the actual proofs and all statements are unchanged. Its two
+dependency imports add 18 bytes from original scratch to production.
+C1117 passed unchanged. C1115 passed in the sequence that subsequently
+stopped at the C1116 linter; the repaired C1116/C1117 sequence was reaped
+with exit zero. All three final passing module logs are empty, with trust
+zero, warnings as errors, autoImplicit false and default resources.
+Failed initial/linter runs are not passing evidence. Production modules
+and umbrella passed together in a separately reaped exit-zero sequence;
+the receipt below records all project gates.
+
+This now proves the genuine chain end/link squares, including the exact
+initial links internal to the WHOLE target selection. It does not yet
+construct the deletion of the original restricted molecule or the full
+local/global target isomorphism. Selected edge equivalence is explicitly
+OUTSIDE-site only; inside-site raw edges are spliced and generally not
+injective. No equality of full molecule data is inferred from any subset
+of carrier equations.
+
+Next: actual selected atom/port/line equivalences, including remote ports
+on spliced bonds; transport of the supplied selected O-site into its actual
+restriction; complete outside-site restricted-data isomorphism; actual
+inside-site restricted deletion preserving the same two splice strands.
+For chain induction, outside steps require genuine source-isomorphism
+transport with a terminal comparison, not equality of isomorphic sources.
+The iterated one-step terminal component set must be proved equal to the
+original-slot inverse-cluster selection before rewriting its restriction.
+
+C425's full canonical presentation and event equivalence concern the SAME
+deletion; independent local/global deletion compatibility remains open.
+C424's general projected certificates remain GLOBAL-history dependent.
+Actual local oracle agreement and general prescribed flow conjugacy are
+not supplied. The original AL-prime locality/owner product remains proved,
+but the full truncated product's single order factor still needs actual
+pair-composed time identification and same-trajectory grazing control.
+Physical (5.14)/(5.59), full (5.61), permutation/root covariance,
+quantitative (5.46), operator/L1 and Proposition 5.16 remain open.
+Preserve first-layer noninjectivity, Footnote-6, fixed-end/sign and
+bad-initial null-image issues. Original Bol-seminorm/Step-3 still needs
+d <= 4 coverage. No Proposition 7.5, 7.2 or Theorem 1 closure. Preserve
+external workers and the protected work-split edit. No push or usage reset.
+
+C426 corrected-tree preflight and independent saved-blob receipt:
+
+- Base commit: `efbe2d9f6ab0581a7f5321f691f67f1dff814a2a`.
+- Reviewed corrected staged tree: `5b3f3b32bfa5bb1f0ab5df26c0b9da3ffe469eec`.
+- All three production modules and the umbrella passed strict trust-zero
+  Lean, warnings as errors, autoImplicit false and default resources.
+  The production sequence was reaped with exit zero; all four logs are
+  empty. All three final scratch module logs are empty: C1115 succeeded
+  before a later C1116 linter failure, while repaired C1116/C1117 passed
+  together in a separately reaped exit-zero sequence.
+- Independent QA corrected wording that conflated successful compiler
+  children with an enclosing sequence's exit status. The four identical
+  corrections changed only that paragraph (+8 lines / 464 bytes total).
+  The old-tree preflight is NOT used for this corrected-tree receipt.
+- Fresh corrected-tree preflight was reaped with exit zero and passed all
+  ten checks: 10,624 build jobs, 1,968 modules, 1,969 trust-audited Lean
+  files, 4,084 internal import edges, 13,791 public axiom-audit declarations
+  and 15,944 blueprint declarations. English checks passed for 19 documents;
+  link checks covered 381 files and 11 local links. Examples was absent
+  and explicitly skipped, not claimed as a compiled example target.
+- Corrected preflight log:
+  `/tmp/boltzmann-c426.to3aP6/verify-preflight-corrected.log`;
+  645 lines / 57,287 bytes; SHA256
+  `191b31f899380e33cbeddd752f9fb7be11609caa597355b4e10690045ba76b8c`.
+- Immutable QA verified all ten paths, three source hashes, 673 lines /
+  33,809 bytes, 38 public declarations (12 definitions / 26 theorems)
+  and one private theorem. Registries are exact and duplicate free.
+  Exact proof repairs and import substitutions recover saved originals.
+  Four sections are identical; history recovers outside the authorized
+  current operational frontier, whose heading is preserved.
+- Actual chain end/link squares retain the complete selected UNION.
+  One-step selected edges are equivalent only in the explicit outside-site
+  branch. No full restricted-data or inside-deletion theorem is inferred.
+- The protected 41-line work-split edit is unstaged and byte-identical.
+  External workers remain untouched and excluded from this checkpoint.
+  No push or usage reset.
+- This identical receipt enters all four documents. Final stable-stage
+  verification and immutable receipt-only delta QA precede local commit.
 
 ## CYCLE 425: full canonical reconstruction isomorphisms and exact physical events (2026-09-15)
 
