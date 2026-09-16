@@ -23386,6 +23386,202 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 463: proved finite-history uniqueness and selection-independent actual T raw sums (2026-09-16)
+
+Based on verified C462 `850578d1c2d949a92fd6b10f0872a115677875a4`.
+For two ACTUAL modified-dynamics certificates of the SAME governing
+property, equal initial configurations and finiteness of BOTH actual
+collision sets through a fixed query now imply equality of their
+ENTIRE closed histories through that query. This uniqueness is
+PROVED from the collision rule and free flight; it is not assumed
+as a well-definedness, event-alignment or outgoing-state hypothesis.
+
+The proof derives a common full outgoing state at every shared
+prefix, propagates equality over a genuine collision-free cell,
+then inducts over the sorted union of BOTH actual collision sets.
+Zero and the query are explicitly included. Collisions at either
+endpoint are permitted, with the incoming upper endpoint retained.
+
+This yields selection independence for guarded finite histories
+without using an assumed Alexander uniqueness field. BOTH actual
+null-image laws then transport the literal raw fibers and their
+original initial states. On one output AE set, ALL real densities
+have equal literal sums AND equivalent summability. The actual
+T consumer keeps the SAME reading, context and original oracle.
+
+Source map and exact bridges:
+
+- C1347, `Boltzmann/HardSphere/CertifiedHistoryCollisionFreePropagation.lean`:
+  start with two actual SAME-Pro certificates, a shared closed
+  prefix at a, and their actual collision-free intervals (a,b).
+  If an event occurs at a, the actual collision iff transfers the
+  same ordered pair; equal incoming positions and positive
+  diameter DERIVE normal equality. Both full outgoing limits are
+  their genuine collision updates. Otherwise the same rule
+  excludes events on both sides and admissibility DERIVES both
+  full continuities. The original free-flight reader propagates
+  the common right limit through (a,b], retaining incoming b.
+  There is no supplied normal, event or outgoing alignment.
+- C1348, `Boltzmann/HardSphere/CertifiedFiniteHistoryUniqueness.lean`:
+  sort the union of the two actual closed collision-time finsets
+  with 0 and query inserted. Strictness and complete coverage of
+  this actual finite set imply that adjacent cells contain no
+  collision of EITHER trajectory. Nat induction over the sorted
+  index applies C1347. Initial equality supplies the zero prefix.
+  No collision-time, pair, count or word alignment is assumed.
+  A zero horizon and collisions at zero/query remain allowed.
+- C1349, `Boltzmann/HardSphere/ModifiedAEFiniteHistoryUniqueness.lean`:
+  apply the proved uniqueness on the complement of BOTH actual
+  exceptional sets. At a fixed query, only finiteness through
+  that query is required. With all selected horizons finite,
+  ONE initial AE set precedes ALL queries and fallback choices.
+  No uncountable intersection or exchange of AE quantifiers is
+  used; no fallback is certified or given a null-image claim.
+- C1350, `Boltzmann/HardSphere/ModifiedAERawFiberSelectionIndependence.lean`:
+  combine the proved input-AE equality with BOTH previously
+  derived finite-word forward-null image laws. Outside the two
+  images of the disagreement set, an actual raw-fiber equivalence
+  and its inverse retain the SAME original initial values.
+  Equiv.tsum_eq gives literal sum equality; Equiv.summable_iff
+  SEPARATELY transports summability. No convergence is inferred
+  from a totalized sum equality. The concrete guarded Alexander
+  T consumer uses only its actual selected finite-history fields
+  and exceptional sets, not its supplied uniqueness fields.
+  Both inputs have the SAME context/reading/governing property.
+
+Locked source: arXiv:2408.07818v3, equation (1.3), Definition
+3.7, Definition 3.15 and Remark 3.16, equations (3.3)--(3.4),
+Definition 4.3, Proposition 4.5(1) and Appendix A including
+(A.1)--(A.2), printed pages 27, 29--30, 35--36 and 186--188.
+The complete relevant Definition-3.15/Remark-3.16/Definition-3.17
+context and Appendix proof were reread against the locked source.
+The source's exceptional-set assumption remains explicit.
+
+Exact inventory: **6 public THM, 0 DEF, 0 private declarations**.
+All six names are appended exactly once to BOTH public registries.
+Production freeze: **467 lines / 24,164 bytes**, four modules.
+Final scratch promotion changes only imports: C1347 is identical,
+and C1348/C1349/C1350 each add 9 bytes. Before integration C1347's
+prior-cycle scratch import was replaced by its already verified
+production import (+9 bytes); no mathematical content changed.
+
+| Module | Lines | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| C1347 CertifiedHistoryCollisionFreePropagation | 105 | 5504 | `ecc52c4bc259210faabd4c1ae356305b8aedb296e675295a0feea5c23e79fd7e` |
+| C1348 CertifiedFiniteHistoryUniqueness | 146 | 7029 | `76a3156b3da39eed1690247b6422c1899995eae03d3ee6718bbd67595dd3c25b` |
+| C1349 ModifiedAEFiniteHistoryUniqueness | 84 | 4762 | `1a2bb2a02cb28a76712a07353bd6ac1ba445d29e26422fb63882fd821a448852` |
+| C1350 ModifiedAERawFiberSelectionIndependence | 132 | 6869 | `c46ff62206516928bbb0e924dd0455833f42e5ffb97b2841f0aa195e55468218` |
+
+Public declarations, in registry order:
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.prefixEquivalent_of_collisionFreeIntervals`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.prefixEquivalent_of_finiteCollisions`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_eq_of_finiteCollisions`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_allQueries_allFallbacks_eq_of_finiteCollisions`
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.ae_rawFiber_transport_of_finiteCollisions`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_truncatedAE_rawFiber_sum_and_summability_selection_independent`
+
+Verification and repair provenance:
+
+- ROOT 54072 was ACTUALLY REAPED with exit 1: C1347 succeeded
+  with an EMPTY log; C1348 then encountered two collisions with
+  an existing certificate-namespace CollisionAt identifier.
+  Both intended predicates were explicitly qualified as
+  Boltzmann.HardSphere.CollisionAt. This was the only proof
+  repair; reversing it exactly recovers the reviewed draft.
+  Later chained targets had not run.
+- ROOT 92027 was ACTUALLY REAPED with exit 0: repaired C1348,
+  C1349 and C1350 all compiled with EMPTY logs.
+- ROOT 72814 was ACTUALLY REAPED with exit 0 after the prior-cycle
+  import retarget: all four final scratch modules and the ENTIRE
+  existing umbrella plus those four modules compiled, five EMPTY
+  logs. This checks global integration as well as narrow imports.
+- ROOT 60534 then strictly compiled all four production modules
+  and the generated umbrella, and was ACTUALLY REAPED with
+  exit 0, five EMPTY logs. All individual compiles used trust
+  zero, warnings as errors and autoImplicit false.
+- Independent FULL source/API QA verified the actual collision
+  law, derived outgoing states, finite union induction, AE order,
+  both null-image prerequisites, exact fiber maps, separate
+  summability transport, same T context and import-only promotion.
+  Staged preflight and immutable packet QA follow. This initial
+  record does not claim their as-yet-unrun results.
+
+Frontier and nonclaims:
+
+Uniqueness has been proved for two supplied certificates with
+finite ACTUAL histories. This does NOT establish existence or
+uniqueness among arbitrary potentially infinite-history
+certificates. No numbered Proposition 4.5 part is declared closed.
+The guarded inputs remain genuine external source hypotheses,
+and no certificate is constructed on an exceptional initial state.
+
+The next actual source-converse dependency is a free-continuation
+criterion: reject every governing-enabled candidate contact in
+the half-open future window and prove that the certified path
+equals its actual incoming free continuation through the query.
+The lower endpoint must be tested, the upper endpoint stays
+incoming, and nonstrict pre-collision/grazing must not be dropped.
+This is a next obligation, not part of the current verified packet.
+
+The actual selected T oracle's semantic/governing compatibility
+is still unresolved. Its arbitrary admissible extensions are not
+automatically certificates of the same rule. C462's deterministic
+terminal alternatives and the terminal-history obstruction stand.
+No selected event-code or T-map measurability, governing-source
+converse, candidate construction or full-molecule uniqueness is
+proved. C457's integral/absolute-convergence/L1 claims retain
+their actual T-map AE-measurability premise. Input-AE selection
+equality alone is NOT raw-fiber equality: BOTH derived forward
+null-image laws are essential in the new result.
+
+No numbered main result is newly closed. Actual-molecule construction,
+prescribed support measurability, legacy RAW/operator migration,
+distinct PAPER multiplier, physical (5.14)/(5.59), truncation
+isolation, prefix-rule restriction, Footnote-6 history,
+every-permutation compatibility, single-root covariance, full
+(5.61), quantitative (5.46), Proposition 5.16, first-layer,
+C-only/new-boundary, fixed-end/sign and original Bol-seminorm/
+Step-3 dimension d <= 4 remain. Alexander/BFK remain explicit
+source hypotheses, never project axioms; ordinary BFK does not
+give the modified subcollection bound. C456 countability is not
+summability. External E/O work, all other external worktrees and
+the unrelated work-split edit remain untouched. No merge/push.
+
+Post-preflight immutable receipt:
+
+The staged initial packet was `4f8848c6863d9f51c8018ff3c7e239ff82e7a49b`
+on unchanged C462 `850578d1c2d949a92fd6b10f0872a115677875a4`.
+ROOT 41646 was ACTUALLY REAPED with exit 0 before this receipt.
+Its preflight log has 650 lines / 57,680 bytes, SHA-256
+`715b913dbc66aaf6653c0bd2d824c2cc9d905e3515d098f6ddb0a260fce44656`.
+All ten checks passed: 10,855 build jobs; 2,199 modules; 2,200
+Lean files; 4,571 internal import edges; 14,790 axiom-audited
+and 16,943 blueprint declarations; 19 English documents; 381
+linked documents with 11 local links. The absent Examples target
+was explicitly SKIPPED, not compiled.
+
+Independent immutable QA matched all 11 saved paths, four source
+freezes, exactly six additions to each registry and four umbrella
+imports. The four initial sections including their separators
+were identical: 164 lines / 9,470 bytes, SHA-256
+`46c92c7c59f8cf978eec8df579526cfd8b11f414492b32d234312113adfd0fe6`.
+Removing each section and restoring only the authorized current
+CC frontier recovers all historical bytes. The protected work-split
+file remains the sole unstaged edit (+41/-0), SHA-256
+`70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`;
+all three external worktree baselines/statuses are unchanged.
+The locked PDF hash was freshly rechecked and still matches
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+This receipt changes ONLY the four identical C463 sections.
+No Lean source, registry, freeze, current frontier or historical
+record is changed. Final gates must be run on this receipt tree,
+ACTUALLY REAPED, and independently guarded again before a
+local-only checkpoint. No final-gate result is preclaimed here.
+
+---
+
 ## CYCLE 462: the original gate on the realized word and same-rule certified closed histories (2026-09-16)
 
 Based on verified C461 `69577fd39c4ac3ac670402b908bbbcfc6a6415c8`.
