@@ -7,34 +7,34 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
-C461, based on verified C460 `3e4f13e`, realizes the CANONICAL
-actual strict-past collision word. Every letter is the SAME actual
-sorted event pair pulled through the SAME labeling. Genuine source,
-full physical query output and the EXISTING chronological gate
-are proved for that fixed word. Its physical-label list is literally
-equal to the actual event list; its graph fixes physical vertices.
-This closes the missing event/word identity bridge, not by matching
-lengths or by assuming a realization.
+C462, based on verified C461 `69577fd`, reads the EXISTING
+Definition-4.3 positive gate on the SAME realized canonical
+collision word. Both original size readings and integer thresholds
+are retained. With an actual terminal collision the actual pair
+is inserted as a separate edge; without it the word graph suffices.
+No graph-alignment premise remains in these actual comparisons.
 
-Closed events are separately identified with strict events when
-no terminal collision occurs, or with Option strict events when
-the actual terminal edge is present. Actual endpoints and original
-event identities are retained, including time zero and repeated pairs.
-Do not silently replace closed events by the strict-past word.
+Two ACTUAL certificates of the SAME governing property with equal
+closed histories have the same closed collision events, including
+the terminal one. Actual times/pairs and physical graph vertices
+are retained. Their actual positive reductions therefore give
+the same ordered/unordered gate without endpoint exclusions,
+even with independent prescribed layer parameters.
 
-Next connect the ORIGINAL Definition-4.3 gate to this actual finite
-word graph, retaining explicit terminal alternatives. SAME-Pro
-certified histories may compare terminal events through the actual
-collision-iff-enabled law; arbitrary admissible extensions cannot.
-The existing terminal-history obstruction and the unresolved oracle
-semantic boundary remain. No original gate convention is changed.
+Next prove actual SAME-Pro finite-history uniqueness: derive the
+common outgoing state at a shared prefix, propagate across real
+collision-free cells, then induct over the finite union of actual
+event times. Do not assume ordered-event or outgoing alignment.
 
-No selected event-code or raw T-map measurability, governing-source
-converse, oracle soundness or candidate existence is proved.
-C457's T integral/absolute convergence/L1 results still require
-actual T-map AE-measurability. Fixed-query AE exclusion is not a
-variable-collision-time fact. C456 countability is not summability;
-C454--C455 E results remain independent under guarded inputs.
+The selected oracle still supplies arbitrary admissible extensions,
+not automatically SAME-Pro certificates. Its semantic/governing
+compatibility and the terminal-history obstruction remain.
+No oracle soundness, candidate existence, full-molecule uniqueness,
+selected event-code measurability, governing-source converse or
+raw T-map measurability is proved. C457's T integral/absolute
+convergence/L1 results still require actual AE-measurability.
+Fixed-query AE cannot be used at input-dependent event times.
+C456 countability is not summability; guarded E results remain.
 
 No numbered main result is closed. Protect external E/O work.
 Actual-molecule construction, prescribed support measurability,
@@ -14680,6 +14680,230 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
+
+## CYCLE 462: the original gate on the realized word and same-rule certified closed histories (2026-09-16)
+
+Based on verified C461 `69577fd39c4ac3ac670402b908bbbcfc6a6415c8`.
+The EXISTING positive Definition-4.3 ordered gate is now read on
+the SAME canonical physical collision word already realized in C461.
+The two actual terminal alternatives remain separate: without a
+terminal collision the closed graph is that word graph; with a
+genuine terminal collision it is that graph with the actual pair
+inserted as one new edge. No terminal event is erased and no
+fixed-query AE conclusion is applied at a variable collision time.
+
+A separate deterministic result compares two ACTUAL certificates
+of the SAME governing property on equal closed histories. Their
+own collision-iff-enabled laws determine the same terminal
+collision, so an exact closed-event graph comparison and the
+original ordered/unordered gate invariance need no terminal
+exclusion. This is not an assertion about arbitrary admissible
+extensions supplied by a history-reduction semantic witness.
+
+Source map and exact implementation bridges:
+
+- C1341, `Boltzmann/HardSphere/Definition43GraphIsoGate.lean`:
+  transport the original positive ordered gate through a supplied
+  genuine closed-event graph isomorphism that fixes physical
+  particles. The original reduction supplies its actual event
+  Fintype; the target Fintype is explicit. Component ownership,
+  edge count, vertex count and rank are each transported through
+  actual component equivalences, never inferred termwise from
+  an aggregate identity. This helper's representation premise
+  is CONSTRUCTED in C1342, C1345 and C1346.
+- C1342, `Boltzmann/HardSphere/Definition43CanonicalWordGate.lean`:
+  for the SAME certified trajectory, its actual positive
+  reduction and its regular actual history, compose the proved
+  closed-to-strict comparison with the proved SAME canonical
+  word graph comparison. No graph-alignment hypothesis remains.
+  The explicitly included no-terminal condition is retained.
+  The physical-word identity is C461's actual realized word,
+  not an arbitrary word selected only by its length.
+- C1343, `Boltzmann/HardSphere/CertifiedClosedHistoryCollisionGraph.lean`:
+  two actual SAME-Pro certificates may have different initial
+  parameters. Derive every shorter closed-prefix equality;
+  their genuine collision iff and the existing history-local
+  enabled predicate give equal unordered collisions, INCLUDING
+  the endpoint. Ordered witnesses retain the same particles
+  while normals remain existential. The literal-time event
+  equivalence preserves intrinsic pairs and fixes every Fin N
+  graph vertex. No finite count, terminal exclusion or outgoing
+  germ equality is assumed.
+- C1344, `Boltzmann/Combinatorics/MultigraphIsoInsertEdge.lean`:
+  extend an actual graph isomorphism through literal Option-edge
+  insertion. The new edge is none; old separate edges are some
+  of the SAME original edge map, including its inverse.
+  The fixed-vertex variant inserts the SAME displayed pair,
+  with no dependent cast or extra endpoint alignment. Loops and
+  parallel identities remain permitted at this generic level.
+- C1345, `Boltzmann/HardSphere/Definition43TerminalCanonicalWordGate.lean`:
+  compose the genuine closed-to-strict-plus-terminal comparison
+  with C1344 applied to the SAME realized canonical word graph.
+  The source's actual terminal pair supplies the inserted edge.
+  This event is retained in the closed graph but is NOT executed
+  by the strict word when reading the incoming query value.
+  The final gate theorem explicitly includes the actual collision
+  witness. No equality with the unaugmented word gate is claimed.
+- C1346, `Boltzmann/HardSphere/Definition43CertifiedHistoryGate.lean`:
+  use C1343's CONSTRUCTED fixed-vertex comparison in C1341,
+  then the second reduction's original gate reader. Both
+  certificates, history, actual reductions and physical-label
+  agreements are explicit prerequisites. Their prescribed layer
+  parameters may differ; the physical terminal and history agree.
+  Both the existing ordered and unordered gates are compared.
+
+Locked paper source: arXiv:2408.07818v3, Definitions 3.1,
+3.6--3.8, 3.12--3.17 with Remark 3.16 and Footnote 6,
+Definition 4.3/equation (4.2), and Appendix A, printed pages
+25--30, 35 and 186--188. The original atom-size reading becomes
+the component EDGE count, while particle-line size becomes its
+VERTEX count. Same-component rank keeps the integer threshold
+`(Gamma : Int) - 1` and no Lambda test; distinct components keep
+the original two size/rank sums. No paper gate is redefined.
+
+Exact public declaration inventory: **28 = 6 DEF + 22 THM**.
+There are no private declarations in these six modules. All 28
+names are appended exactly once to BOTH public registries.
+
+Production freeze: **730 lines / 37,367 bytes**, six modules.
+Only scratch import paths change on promotion: C1341/C1343/C1344
+are identical; C1342 adds 9 bytes, C1345 adds 21 bytes and C1346
+adds 18 bytes. Proofs, statements and explanatory scope are unchanged.
+
+| Module | Lines | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| C1341 Definition43GraphIsoGate | 120 | 5817 | `88168aec7ac703ef825e34b0913dee0279f1dd3b9a01c5c2ecf7e5fdf2a25007` |
+| C1342 Definition43CanonicalWordGate | 116 | 5975 | `349293fefd0e3d64bce8b390fb46c8c68f473e3e07ec35e8191d7307c686c490` |
+| C1343 CertifiedClosedHistoryCollisionGraph | 166 | 9316 | `db39e4038e8bbe9d3fad4ad15129bb0485655352e08b8f41657dca185c9b21c3` |
+| C1344 MultigraphIsoInsertEdge | 113 | 5235 | `e352d127b42c7a949e8f2f5cbe1c867027a407b1000baa3a334ebabc1cd90161` |
+| C1345 Definition43TerminalCanonicalWordGate | 122 | 6412 | `a6e3b3cea89ccca69f9929792caae53d25c165ab98b0a44e2283f5fde7446e15` |
+| C1346 Definition43CertifiedHistoryGate | 93 | 4612 | `44d58d2ac5fdcccb5aa395d93379c42d34c61a4ddec8246119b5d862e25646e7` |
+
+Public declarations, in registry order:
+
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_positive_iff_graph_of_eventGraphIso`
+- `Boltzmann.HardSphere.closedCollisionEventGraphIsoCanonicalWord_of_not_terminalCollision`
+- `Boltzmann.HardSphere.closedCollisionEventGraphIsoCanonicalWord_of_not_terminalCollision_vertexEquiv`
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_positive_iff_canonicalWordGraph_of_not_terminalCollision`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.pairCollision_iff_of_prefixEquivalent`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.exists_collisionAtPair_iff_of_prefixEquivalent`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.closedCollisionOccurrenceEquiv`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.closedCollisionOccurrenceEquiv_time`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.closedCollisionOccurrenceEquiv_symm_time`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.closedCollisionOccurrenceEquiv_particlePair`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.closedCollisionEventGraphIso`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.closedCollisionEventGraphIso_vertexEquiv`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.closedCollisionEventGraphIso_edgeEquiv`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.insertEdge`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.insertEdge_vertexEquiv`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.insertEdge_edgeEquiv`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.insertEdge_edgeEquiv_none`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.insertEdge_edgeEquiv_some`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.insertEdge_edgeEquiv_symm_none`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.insertEdge_edgeEquiv_symm_some`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.insertEdge_fixedVertices`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.insertEdge_fixedVertices_vertexEquiv`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.insertEdge_fixedVertices_edgeEquiv`
+- `Boltzmann.HardSphere.closedCollisionEventGraphIsoCanonicalWord_of_terminalCollision`
+- `Boltzmann.HardSphere.closedCollisionEventGraphIsoCanonicalWord_of_terminalCollision_vertexEquiv`
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_positive_iff_canonicalWordGraph_of_terminalCollision`
+- `Boltzmann.HardSphere.definition43OrderedClusterGate_positive_iff_of_certifiedSameHistory`
+- `Boltzmann.HardSphere.definition43ClusterGate_positive_iff_of_certifiedSameHistory`
+
+Verification and repair provenance:
+
+- ROOT 7396 was reaped with actual exit 1: C1341's final rfl
+  was unused after simp solved the goals; only that inert tactic
+  was removed. Later chained targets had not run.
+- ROOT 70397 was reaped with actual exit 1: final C1341 succeeded
+  with an EMPTY log, then C1342 exposed its proof-only section
+  binder omission. Its intended noTerminal condition was explicitly
+  included; C1345's corresponding actual collision witness was
+  likewise explicitly included. No mathematical premise changed.
+- ROOT 89801 was reaped with actual exit 1: final C1343 succeeded
+  with an EMPTY log, then C1346 exposed the same proof-only binder
+  omission. All intended certificates, history, actual reductions
+  and label agreements were explicitly included for BOTH theorems.
+- ROOT 11879 was reaped with actual exit 0: final C1342, C1344,
+  C1345 and C1346 all compiled with EMPTY logs.
+- ROOT 79519 was reaped with actual exit 0: the ENTIRE existing
+  umbrella plus all six scratch modules compiled with an EMPTY log.
+  This checks global name/import integration, not only narrow files.
+- The six production modules and generated umbrella were then
+  strictly compiled by ROOT 34111, reaped with actual exit 0,
+  with seven EMPTY logs. All individual checks used trust zero,
+  warnings as errors and autoImplicit false.
+- Independent full source/API QA checked final binder repairs,
+  literal carriers, terminal alternatives, componentwise bridges,
+  exact promotion deltas and all public declaration identities.
+  Local staged preflight and immutable-tree QA follow; this
+  initial record does not claim their as-yet-unrun results.
+
+Frontier and nonclaims:
+
+The event/word-to-original-gate representation gap is closed for
+actual supplied positive reductions. The next independent route
+is actual SAME-Pro finite-history uniqueness: derive the common
+outgoing state from equal incoming history and the true collision
+rule, propagate across genuine collision-free cells, then induct
+over the union of both finite actual event sets.
+
+The selected Definition-4.3 oracle still has an unresolved
+semantic/governing compatibility boundary. Its arbitrary admissible
+extensions are NOT automatically certificates of the same rule;
+the terminal-history obstruction remains. No candidate construction,
+full-molecule uniqueness, selected event-code measurability,
+governing-source converse or raw T-map measurability is proved.
+A source converse must also control omitted/disabled contacts,
+not merely actual chosen collisions or a chronological word.
+C457's T integral, absolute convergence and L1 results retain their
+actual T-map AE-measurability premise. C456 countability is not
+summability; guarded E results remain independent.
+
+No numbered main result is newly closed. Actual-molecule construction,
+prescribed support measurability, legacy RAW/operator migration,
+distinct PAPER multiplier, physical (5.14)/(5.59), truncation
+isolation, prefix-rule restriction, Footnote-6 history,
+every-permutation compatibility, single-root covariance, full
+(5.61), quantitative (5.46), Proposition 5.16, first-layer,
+C-only/new-boundary, fixed-end/sign and original Bol-seminorm/
+Step-3 dimension d <= 4 remain open. Alexander/BFK remain explicit
+source hypotheses, never project axioms; ordinary BFK does not
+supply the modified subcollection bound. The impossible legacy
+total realization is not revived. No external worktree, unrelated
+work-split edit, remote branch, merge or push is touched.
+
+Post-preflight immutable receipt:
+
+The staged initial packet was `ce9f596921830a9b344094f603e96162f5b8d1f0`
+on unchanged C461 `69577fd39c4ac3ac670402b908bbbcfc6a6415c8`.
+ROOT 45544 was ACTUALLY REAPED with exit 0 before recording this
+receipt. Its ten-gate preflight log has 652 lines / 57,831 bytes,
+SHA-256 `75e557c168fb6316bdb4882489e6e9573f80537a58666272ee7cd6548c5a2713`.
+All checks passed: 10,851 build jobs; 2,195 modules; 2,196 Lean
+files; 4,561 internal import edges; 14,784 axiom-audited and
+16,937 blueprint declarations; 19 English documents; 381 linked
+documents with 11 local links. The absent Examples target was
+explicitly SKIPPED, not compiled.
+
+Independent immutable QA matched all 13 saved paths and six source
+freezes, the exact 28 additions to each registry and six umbrella
+imports. The four initial sections were identical, including their
+separator: 194 lines / 11,990 bytes, SHA-256
+`93d6c9143e10b447ad5b693691b1cb4c0159460177e759a2ccfe78a04c3897b4`.
+Deleting each new section and restoring only the authorized current
+CC frontier recovers every historical byte. The unrelated work-split
+file remains the sole unstaged edit (+41/-0), SHA-256
+`70cb189f3580945414c8610708f89dafda7471b731998423048734b77451effe`.
+All three external worktree baselines and dirty-state sets matched.
+
+This receipt changes ONLY the four identical C462 documentation
+sections. It adds no Lean code, declaration registration, source
+freeze, frontier edit or historical rewrite. Final gates must now
+run on this receipt tree, be ACTUALLY REAPED, and pass a fresh
+independent post-REAP guard before a local-only checkpoint.
+
+---
 
 ## CYCLE 461: exact terminal decomposition and the realized canonical chronological collision word (2026-09-16)
 
