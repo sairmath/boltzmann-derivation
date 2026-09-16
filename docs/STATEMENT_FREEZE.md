@@ -23386,6 +23386,53 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## Worker integration: conditional E separation (2026-09-16)
+
+User-authorized merge of the COMPLETE branch
+`worker/extended-separation-eo` at
+`18a7f5a8fb1acb6fc35e688c6315590aaadc4f22`, based on
+`220ecc990bd5514155b63e835ba1158b2b93026d`, into verified main C473
+`57f25597836684335a91ef062da5af19643bdfda`. Both worker commits are
+retained; the final commit is not cherry-picked without its free-flight
+dependency. No worker checkout, branch or automation is deleted.
+
+Four new source modules, 560 lines / 28112 bytes, retain their EXACT
+delivered bytes and sixteen public declarations. Core definitions and
+the source's non-strict distance, original D_N and incoming collision
+values are unchanged. Import/registry conflicts are resolved by retaining
+every main entry plus the exact new worker entries; imports are regenerated.
+
+The actual finite-horizon theorem derives separation from the E
+certificate, finite actual collision times and matching active contacts.
+The all-time theorem uses those same regularity assumptions at every
+bounded horizon. The AE wrappers remove ONE supplied exceptional null
+set before quantifying over all pairs and all times. The additional
+`ExtendedContactRegularity` premise remains explicit: it is NOT derived
+from the existing Alexander finite-count input. Ordinary BFK is not used.
+
+The AE wrappers still use the legacy TOTAL `ExtendedDynamicsRealization`
+interface. Main already records its total-realization obstruction;
+therefore these wrappers are not a construction of a valid AE realization
+and do not repair that interface. Their actual-certificate finite/all-time
+lemmas remain reusable for the genuine AE-domain interface. This merge
+does not declare Remark 4.2 unconditionally complete, prove the geometric
+regularity transfer, or close E/O comparison.
+
+Source map, all sixteen exact declarations and worker verification evidence
+are retained in `docs/WORKER_EXTENDED_SEPARATION_STATUS.md` and
+`docs/WORKER_EXTENDED_SEPARATION_SOURCE_AUDIT.md`. Production SHA-256:
+
+- ExtendedSeparationFreeFlight: `a60edbf350ca1c9ccbb76edbd46fe3e107796db1663d907bb4620e0b7ef8bdeb`.
+- ExtendedSeparationInterval: `2cbec2d6aed297b84ec5154ebacf08f4cf26b757501a49872c26f4fb6dc3f3c5`.
+- ExtendedSeparationFinite: `51d3d860f749ee9387e423143e1b8ffd37fbe3deeddb1b46bc3ee1613cc64590`.
+- ExtendedSeparationRegularity: `49ad52c08bee40503c080a4b2aa06fca9b702dcbe8944822268c5ed40d5995aa`.
+
+Root independently read all four complete proofs and the premise/source
+audit. Root integration compilation and full gates are required before
+the merge commit; the worker's historical pass is not substituted for
+current main verification. No push or unrelated work-split staging.
+
+
 ## CYCLE 473: construct exact collision-word incidence, paths and actual-event geometry (2026-09-16)
 
 Based on verified C472 `5ca388f9246dce53a4e90c63cae9a16ab46f4a71`.
