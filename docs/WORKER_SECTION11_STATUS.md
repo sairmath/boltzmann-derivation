@@ -1359,6 +1359,23 @@ General Proposition 10.4 remains unclosed; this is not an unproved NoTwo fact
 for the candidate, whose own NoTwo property is already proved. Evidence is in
 `/Users/alan/Documents/lean/Boltzmann/section11-toy-verification/heartbeat-048`.
 
+### Public revision check (2026-09-16)
+
+The current [arXiv record](https://arxiv.org/abs/2408.07818) still lists v3,
+last revised 2025-07-18. A newly checked [official Annals article record](https://annals.math.princeton.edu/articles/22284)
+lists a later revision dated 2025-10-14 and acceptance dated 2025-10-31.
+This is evidence of a later journal revision, not evidence about its exact
+Section 11 text. The official article HTML and public metadata expose only
+the abstract, and its public attachment listing is empty. The checked author
+paper-page links still target the same arXiv record. No post-v3 main-paper
+body or explicit 11.24 correction was obtained from these sources.
+
+Consequently this checkpoint does not claim the journal revision preserves
+or corrects the disputed statement. It preserves the locked v3 and records
+the precise retrieval limitation. A genuinely new applicable premise or a
+revised text must be checked before it can affect the remaining proof.
+The bounded primary-source report is included in the checkpoint 048 evidence.
+
 ## Verification and commit records
 
 Checkpoint 048 adds one production module and one explicit public name,
@@ -1372,7 +1389,17 @@ between the new anonymous local layer-order instance and an existing module.
 The production file now uses a uniquely named private reducible alias of the
 same existing order. Its theorem and proof are unchanged. The corrected
 source passed strict compilation; failed-attempt logs are retained separately.
-Full repository verification for this checkpoint is pending below.
+All ten stages of `bash scripts/verify.sh` passed at
+`50a666bce4bcbf3bb0ee7e7e450ca3c96b8706b6` in 104.0117 seconds:
+10,586 build jobs, 1,930 umbrella modules, 1,931 audited Lean files,
+3,967 internal import edges, 14,154 axiom-audited declarations,
+16,307 blueprint declarations, and 20 documentation files with 398 local
+links. Only `Classical.choice`, `Quot.sound`, and `propext` were used;
+the absent optional Examples target was explicitly skipped.
+Full-verification log SHA256:
+`6dac33c24887c3e99f1949dcdb733e5d18306d879b8cb65385ee1abb4fd67f6f`.
+The final status-only update is followed by source/log, scope, registry and
+clean-tree checks. The original coefficient-one obstacle remains explicit.
 
 Checkpoint 047 adds five production modules and eight explicit public names,
 for 383 Toy modules and 2,101 public declarations. Every new file passed
