@@ -539,6 +539,7 @@ import Boltzmann.HardSphere.Definition529CertifiedOrderProjectedSupport
 import Boltzmann.HardSphere.Definition529GeneralContextAssociatedRealization
 import Boltzmann.HardSphere.Definition529PaperMultiplierPullbackProduct
 import Boltzmann.HardSphere.Definition529PaperOrderPullbackProduct
+import Boltzmann.HardSphere.Definition529PaperParticleCoordinateProductAE
 import Boltzmann.HardSphere.Definition529PaperTimeSupportPartition
 import Boltzmann.HardSphere.Definition529PhysicalComponentChart
 import Boltzmann.HardSphere.Definition529ProjectedOrderMultiplierProduct
@@ -900,6 +901,7 @@ import Boltzmann.HardSphere.FixedBoundsLayerDataFinite
 import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
 import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
 import Boltzmann.HardSphere.FixedIncomingSecondOutgoingNullPullback
+import Boltzmann.HardSphere.FixedPairTimedInitialConfigurationTransport
 import Boltzmann.HardSphere.FreeFlight
 import Boltzmann.HardSphere.FreeFlightVirtualPhase
 import Boltzmann.HardSphere.InteractionIndicators
@@ -950,6 +952,7 @@ import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
 import Boltzmann.HardSphere.OriginalFlow
 import Boltzmann.HardSphere.PaperOverlapTimeChoiceAE
 import Boltzmann.HardSphere.PaperOverlapTimeChoiceNonzeroRelativeVelocity
+import Boltzmann.HardSphere.PaperOverlapTimeInitialConfigurationTransport
 import Boltzmann.HardSphere.PartialDynamics
 import Boltzmann.HardSphere.PartialDynamicsDisjoint
 import Boltzmann.HardSphere.PartialDynamicsDisjointOperators
@@ -1251,6 +1254,8 @@ import Boltzmann.HardSphere.SingleLayerRerootingRecovery
 import Boltzmann.HardSphere.SingleLayerUnrootingRecovery
 import Boltzmann.HardSphere.SphereMeasure
 import Boltzmann.HardSphere.SphereReflection
+import Boltzmann.HardSphere.TotalPaperIndicatorInitialConfigurationLocalityAE
+import Boltzmann.HardSphere.TotalPaperIndicatorParticleCoordinates
 import Boltzmann.HardSphere.Trajectory
 import Boltzmann.HardSphere.TruncatedCorrelation
 import Boltzmann.HardSphere.TruncatedDomain
