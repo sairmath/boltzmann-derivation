@@ -17,6 +17,7 @@ import Boltzmann.Combinatorics.MultigraphSameComponentInsertion
 import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
 import Boltzmann.Combinatorics.PenroseExpansion
 import Boltzmann.Combinatorics.PlaneTreeCounting
+import Boltzmann.Combinatorics.RootedPenroseComponentAllowedEquiv
 import Boltzmann.Combinatorics.RootedPenroseComponentMetric
 import Boltzmann.Combinatorics.RootedPenroseInducedAllowed
 import Boltzmann.Combinatorics.RootedPenroseInducedCarrier
@@ -24,6 +25,7 @@ import Boltzmann.Combinatorics.RootedPenroseInducedForbidden
 import Boltzmann.Combinatorics.RootedPenroseInducedParents
 import Boltzmann.Combinatorics.RootedPenroseInducedProduct
 import Boltzmann.Combinatorics.RootedPenroseInducedSelection
+import Boltzmann.Combinatorics.RootedPenroseOwnerAllowedEquiv
 import Boltzmann.Combinatorics.RootedTruncatedPenrose
 import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
 import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge

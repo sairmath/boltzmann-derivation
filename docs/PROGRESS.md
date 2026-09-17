@@ -37287,6 +37287,122 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 488: recomputed local AL-prime sigma equivalences and owner products (2026-09-16)
+
+Base: `fe6996d21cc09fc97a0e0a16f6126cc63c3d0237` (verified C487).
+The user's subsequent explicit push request was fulfilled: remote main
+was confirmed at C487. This new checkpoint is local-only; that completed
+authorization does not authorize another push.
+
+Source: the COMPLETE Definition 5.7 and Proposition 5.10 proof, printed
+pages 41--47, including (5.14), (5.20)--(5.22), (5.27)--(5.31), all original
+Case-1 forbidden clauses and the component product on page 45.
+The complete context was reread and page 45 visually checked with the
+PDF skill. Locked PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1479 defines the actual AL-prime carrier RECOMPUTED on each original
+Cl_F component. It constructs a sigma-equivalence from all these local
+carriers to original AL-prime, with decoder literally the original edge.
+An actual endpoint of the same edge proves component uniqueness; the
+already proved (5.22), applied to an actual SelectionForest and genuine
+Case-1 smallness, proves coverage. No local range, component bijection or
+factorization premise is added. Rootless components remain in the index
+and their actual local AL-prime is proved empty. Arbitrary CommMonoid
+weights then give the exact product identity by transporting this
+equivalence, not by inferring termwise facts from an aggregate.
+
+C1480 extends this construction to an arbitrary owner of ORIGINAL Cl_F
+components. Each owner region is the full union of its assigned components,
+and F-connectivity closure follows from the original component map.
+Its potential-edge carrier includes ALL edges internal to that WHOLE
+region, even possible edges between different F-components sharing one
+owner. The original four-clause restriction theorem identifies its
+RECOMPUTED AL-prime; no renamed original owner fiber substitutes for it.
+The sigma-equivalence preserves original edge identities in both
+directions. Unused slots have empty actual local carriers. Part may be
+arbitrary for the equivalence; only the product theorem requires finite
+Part. No surjectivity, nonempty-slot, supplied closure or correspondence
+premise is present. Empty ambient carriers, disconnected owner regions,
+original root multiplicities, inherited orders and capacity are retained.
+
+The products use original-edge factors pulled back literally. These are
+generic finite combinatorial multiplier equalities, not physical local
+operator identities. For capacity at least two, the existing C486
+inducedSelectionForest and C487 selected-regime result already provide
+actual local range witnesses and regime normalization; this checkpoint
+does not add another hypothesis package for them.
+
+Frozen inventory: TWO modules, 454 lines / 23551 bytes; SIXTEEN public
+declarations (FIVE definitions, ELEVEN theorems), no private declarations.
+Both production files are byte-identical to their reviewed final scratch.
+
+| Module in Boltzmann/Combinatorics | Lines / bytes | SHA-256 |
+| --- | --- | --- |
+| RootedPenroseComponentAllowedEquiv.lean | 216 / 10989 | d79c0d920d5aba29d72adbc3b2ba20ff9021d44b3082ecb9f1618eb9bb79c285 |
+| RootedPenroseOwnerAllowedEquiv.lean | 238 / 12562 | 8a4ccd218f94e3b3a9fe5c078e383e53fb0bf9fd2eb840c9208f98ae35297dfe |
+
+Exact public declarations, registered once in source order in both
+`blueprint/lean_decls` and `scripts/AxiomAudit.lean`:
+
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.componentPenroseAllowedPrime`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_componentPenroseAllowedPrime_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.componentPenroseAllowedPrimeEquiv`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.componentPenroseAllowedPrimeEquiv_apply_val`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.componentPenroseAllowedPrime_eq_empty_of_no_root`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.prod_componentPenroseAllowedPrime`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ownedComponentRegion`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_ownedComponentRegion_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ownedComponentRegion_closed`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ownerPenroseAllowedPrime`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_ownerPenroseAllowedPrime_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ownerPenroseAllowedPrimeEquiv`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ownerPenroseAllowedPrimeEquiv_apply_val`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ownerPenroseAllowedPrimeEquiv_symm_apply_val`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ownerPenroseAllowedPrime_eq_empty_of_no_component`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.prod_ownerPenroseAllowedPrime`
+
+Verification: C1479 final ROOT41335, C1480 ROOT59567 and the complete
+old-umbrella/both-scratch union ROOT75749 were ACTUALLY reaped exit 0,
+with empty logs. The earlier C1479 elaboration errors were repaired by
+dependent equality elimination, explicit EqvGen transitivity, the current
+Finset empty-set lemma name and explicit inner subtype-product transport.
+The same technical repairs were applied to C1480 before its first run.
+All mathematical statements and carriers are unchanged. Independent
+complete-source/direct-dependency QA and exact final hash review passed.
+No resource increase, linter suppression or trust relaxation was used.
+Production strict, frozen-packet audit and the full stable-index gates
+must pass before commit; final actual receipts belong to that commit
+without changing these verified document bytes afterward.
+
+Next construct the actual Definition 5.14 owner of original graphAt-F
+components from the existing creation trace and retained-component
+equivalences. Prove BOTH endpoint-owner readers against the actual
+allowedPrimeComponentPart, rather than assuming alignment. The weaker
+retained boundary alone lacks this trace/cluster correspondence.
+Rootless F components may receive a neutral tag, but must not be
+identified as physical residual components. C1481 is separately owned
+ignored next-cycle work, not an integrated theorem in this checkpoint.
+
+The latest user allocation reserves actual collision incoming/outgoing
+full-state measurability for worker 2, and actual component-restriction
+SerialNext/EdgePrecedes/edgePosition plus physical canonical-pair/order
+transport for worker 3. The parent-level WORKER_C487_PARALLEL_HANDOFF.md
+records the full assignment. Their earlier dbbb5b0 and 050b05d deliveries
+are not merged or assumed here. Root owns generic AL-prime decomposition,
+the independent actual component-owner bridge and integration.
+Preserve Section 11/12, Claude Cutting, Fable and all external worktrees,
+including the protected 41-line work-split change.
+
+Physical possible-edge/root/order alignment still needs worker 3's
+adapter; local roots remain P intersect [s], not compressed initial
+labels. Full (5.14)/(5.59), P5.16, weighted (5.88), general Case-2 locality,
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1
+remain open. Initial AE multiplier equality is not automatically an
+original-output-fiber statement. The existing ten-minute heartbeat is
+unchanged. No push, reset or external worker merge in this checkpoint.
+
+
 ## CYCLE 487: exact local Case-1 forbidden and allowed-prime carriers (2026-09-16)
 
 Base: `0fa64ef241746ef0f27db79e8fddc71504bc3b07` (verified C486).
