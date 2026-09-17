@@ -34,6 +34,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderComponentRestrictionBondGraph.lean` | `52e689bb1f266573bc1728409bd70bc8c22f53489593a3e083fb3dcae83a6bcd` |
 | `AlexanderConcreteRegularSet.lean` | `19200a41aa9e41551cb6e3e3783b4fd942d37ba8b40d67ef2e19b3bc931437cb` |
 | `AlexanderContactRegularity.lean` | `ac6a53a2bd210e452ba2b41f1a0e62934820d102ebe3e16f9921051e15e6be3c` |
+| `AlexanderEdgeFlight.lean` | `88c852dc1f440900bb920b1cb43026a3ba8b96000768d276c71439eb04468d32` |
 | `AlexanderEnabledExtension.lean` | `96116bc795e348af6878254a755c6c5d482c9915d1ba4ca6995513f88823dc0f` |
 | `AlexanderEnabledFirstEvent.lean` | `2fb6a2aabe70b2c5bd49e2f204a9c320bca4929d28c8811133d0d8289024cfa8` |
 | `AlexanderExactClusterExcess.lean` | `8f79282a7123c61301167183734a0a87849c6a1ade43fb025de9022eb46cb377` |
@@ -83,6 +84,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderGlobalConstruction.lean` | `255c6fad3dd97e8a174828b9ee6df32564e1298c86c15ce0f21ed562e456af98` |
 | `AlexanderGrazingBadSet.lean` | `310eb3acbdb0f3cf82a697310570dfdb7de3834a61ab4455b11e4faba4492b66` |
 | `AlexanderHistoryCollisionWord.lean` | `08d9379ad8f684277cb0c5db419aa3c6ea38fdec6cf608401768ae4b356b9907` |
+| `AlexanderIncomingCollisionBarrier.lean` | `b7b836cf8e2f89c9517c70c041e47f87b2343f6750fc3e19b837d2ae4b29fb48` |
 | `AlexanderIncomingCollisionBounds.lean` | `dcae3d90ebc14195605e40be289c2e444a77ad8da9671aa9ccdf7c0186ec0869` |
 | `AlexanderIncomingCollisionGraph.lean` | `f9fe47c448a557161fc8dd5eb463134ec41401d6daf379ac2b9241c695b18b0f` |
 | `AlexanderIncomingEventInsertion.lean` | `4306ecb995f4431dfcaf4873bb1e3446920efdaddca5a0ab0417ebf764ee2eb2` |
@@ -229,6 +231,9 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderPrefixZeroLayerObstruction.lean` | `1cb7447f3eb01e06dc0925f3502a79850513774833a27ceac6b3575d93cbedc2` |
 | `AlexanderPrescribedAtomInsertion.lean` | `4dc3d0ef253872e349aa5333caa0de19f6281ed30b52ed6833cdf790284f1277` |
 | `AlexanderPrescribedAtomUniqueness.lean` | `49f127c8c4e098606ae554467c2746a591913563c75385fd00799b72f504d300` |
+| `AlexanderPrescribedEdgeFlightConstruction.lean` | `3c08c612f4b3b06abc91f83d5fc4de16db553cedacd2a9a780b711ba94fd75c2` |
+| `AlexanderPrescribedEdgePiece.lean` | `41e33be07ec9c14dab4fbb6c8db39b1ba203ba0bebfa7930b7e80b01379e7167` |
+| `AlexanderPrescribedEdgePieceInjective.lean` | `2da508ae11abf90383a569f07649e8e01fafcf6c7e17abfecb6a084a2a8dd4b1` |
 | `AlexanderPrescribedEnabledCollision.lean` | `59dd952404bd41e81199fadcefcecb4ab08840718753ab2657579947141966f5` |
 | `AlexanderPrescribedFreshCollisionApplication.lean` | `46d901e1a7347c24219012c6d2389b9d124513de9ac8d1ca4738b687dbf574c0` |
 | `AlexanderPrescribedFreshCollisionCount.lean` | `680fa12468ca72c90c171670a4018cce3b46c7f5590ed802d893ec8048e9445c` |
@@ -295,6 +300,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderSmoothPartialTransition.lean` | `bb8a62ace35b479c6e5e2501e9753485e66880040685681e43bb19e26b766bec` |
 | `AlexanderSourceComponentCarriers.lean` | `4d4caebe73f494dad898d844137fc4d1bde52183bb3c93a883cd846c7e945358` |
 | `AlexanderTerminalPieceObstruction.lean` | `bb789eaf50cb7c3a1881ebe50a566dab52723ddf3695608acd8101d9834f6b9a` |
+| `AlexanderTraversalEdgeSlots.lean` | `7cf62a7bea72ee4b4a249bb8c9b2f8be830317234529688acd6e6cc66a9971eb` |
 | `AlexanderTruncatedChronologyCover.lean` | `ccdda133cb40a50cc49017c2cf7c75660fb09bc0310dddf8cffe1c4fd236885c` |
 | `AlexanderTruncatedChronologyDifferential.lean` | `e98be7963425291c3792879f83753709adbe7b41ace53b88b6040ce6527f5d41` |
 | `AlexanderTruncatedChronologyDomain.lean` | `6a7fc09c7485252c95eabe70b5bf4bfba633f081491cc96f4cca6860bbf0acf3` |
@@ -506,6 +512,11 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.uniqueContactPair_on_tail` — [source](../Boltzmann/HardSphere/AlexanderContactRegularity.lean#L41)
 - `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.UniqueContactPairThrough.extend_contactFree` — [source](../Boltzmann/HardSphere/AlexanderContactRegularity.lean#L53)
 - `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_uniqueContactPairThrough` — [source](../Boltzmann/HardSphere/AlexanderContactRegularity.lean#L66)
+
+## AlexanderEdgeFlight.lean
+
+- `Boltzmann.Molecule.AlexanderEdgeFlight` — [source](../Boltzmann/HardSphere/AlexanderEdgeFlight.lean#L29)
+- `Boltzmann.Molecule.AlexanderEdgeFlight.unique` — [source](../Boltzmann/HardSphere/AlexanderEdgeFlight.lean#L39)
 
 ## AlexanderEnabledExtension.lean
 
@@ -992,6 +1003,11 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ActualBackwardCollisionWord.of_prefixEquivalent` — [source](../Boltzmann/HardSphere/AlexanderHistoryCollisionWord.lean#L57)
 - `Boltzmann.HardSphere.ActualBackwardCollisionWord.unique` — [source](../Boltzmann/HardSphere/AlexanderHistoryCollisionWord.lean#L82)
 - `Boltzmann.HardSphere.ActualBackwardCollisionWord.exists_eventEquiv` — [source](../Boltzmann/HardSphere/AlexanderHistoryCollisionWord.lean#L115)
+
+## AlexanderIncomingCollisionBarrier.lean
+
+- `Boltzmann.Molecule.TrajectoryLinearPiece.alexander_times_le_incoming_collision` — [source](../Boltzmann/HardSphere/AlexanderIncomingCollisionBarrier.lean#L25)
+- `Boltzmann.Molecule.TrajectoryLinearPiece.alexander_top_lt_incoming_collision` — [source](../Boltzmann/HardSphere/AlexanderIncomingCollisionBarrier.lean#L49)
 
 ## AlexanderIncomingCollisionBounds.lean
 
@@ -2193,6 +2209,28 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.IsEnabledNextCollisionAtom.eq_of_common_line` — [source](../Boltzmann/HardSphere/AlexanderPrescribedAtomUniqueness.lean#L67)
 - `Boltzmann.Molecule.IsEnabledNextCollisionAtom.eq_of_same_particlePair` — [source](../Boltzmann/HardSphere/AlexanderPrescribedAtomUniqueness.lean#L86)
 
+## AlexanderPrescribedEdgeFlightConstruction.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.exists_edgeFlight_of_walk` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgeFlightConstruction.lean#L53)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.existsUnique_edgeFlight` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgeFlightConstruction.lean#L119)
+
+## AlexanderPrescribedEdgePiece.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgePiece` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgePiece.lean#L45)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgePiece_realizes` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgePiece.lean#L49)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgePiece_particle` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgePiece.lean#L54)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgePiece_collision_side` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgePiece.lean#L60)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.zero_mem_edgePiece_of_emptyEnd` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgePiece.lean#L73)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgePiece_eq_of_realizes` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgePiece.lean#L79)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribed_exists_edgePieceMap` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgePiece.lean#L95)
+
+## AlexanderPrescribedEdgePieceInjective.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edge_eq_of_piece_eq_of_same_side` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgePieceInjective.lean#L47)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgePiece_incoming_ne_top` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgePieceInjective.lean#L79)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.edgePiece_injective` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgePieceInjective.lean#L96)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribed_exists_edgePieceEmbedding` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEdgePieceInjective.lean#L155)
+
 ## AlexanderPrescribedEnabledCollision.lean
 
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.prescribedCollision_exists_freshAtom` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEnabledCollision.lean#L29)
@@ -2724,6 +2762,14 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.alexanderTerminalOutgoingPiece_maximal` — [source](../Boltzmann/HardSphere/AlexanderTerminalPieceObstruction.lean#L135)
 - `Boltzmann.Molecule.alexanderTerminalPositionJump_not_admissible` — [source](../Boltzmann/HardSphere/AlexanderTerminalPieceObstruction.lean#L160)
 - `Boltzmann.Molecule.exists_terminalPiece_localAdmissibility_obstruction` — [source](../Boltzmann/HardSphere/AlexanderTerminalPieceObstruction.lean#L183)
+
+## AlexanderTraversalEdgeSlots.lean
+
+- `Boltzmann.Molecule.RawIncidence.alexander_nonemptyEnd_incidence_unique` — [source](../Boltzmann/HardSphere/AlexanderTraversalEdgeSlots.lean#L19)
+- `Boltzmann.Molecule.RawIncidence.alexander_bond_incidence_unique` — [source](../Boltzmann/HardSphere/AlexanderTraversalEdgeSlots.lean#L33)
+- `Boltzmann.Molecule.RawIncidence.alexander_exists_incidence_of_ne_emptyEnd` — [source](../Boltzmann/HardSphere/AlexanderTraversalEdgeSlots.lean#L50)
+- `Boltzmann.Molecule.RawIncidence.LineTraversal.alexander_atoms_eq_append_last` — [source](../Boltzmann/HardSphere/AlexanderTraversalEdgeSlots.lean#L70)
+- `Boltzmann.Molecule.RawIncidence.LineTraversal.alexander_edge_slot` — [source](../Boltzmann/HardSphere/AlexanderTraversalEdgeSlots.lean#L81)
 
 ## AlexanderTruncatedChronologyCover.lean
 
