@@ -7,6 +7,41 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C484 starts from verified C483 `92a56a3`, which was pushed to origin/main
+under the user's explicit authorization. Three modules now construct
+the literal selected-pair Euclidean table, an actual finite closed
+profile fragment with EXACT original event-set equality, and joint
+reflection plus initial/consecutive/final full-flight data on that SAME
+original index. All zero, profile-cut and original-query events remain.
+The terminal is derived past every counted event, not necessarily past
+the original query. Initial coincident endpoints retain only the incoming
+singleton identity. The table has the original unordered pairs and all
+particle coordinates; unselected pairs remain unconstrained by the table.
+
+Independent complete-source QA and all scratch/union strict compilations
+passed. Exact production hashes and verification requirements are recorded
+in the C484 ledgers; production strict and full-gate receipts belong to
+the checkpoint commit. No subcollection BFK bound is proved.
+
+Next connect this finite actual motion to the external subcollection
+billiard theorem, retaining its initial-boundary reflection convention.
+Do not invent a two-sided incoming fixed-profile germ: a newly separated
+noncolliding pair can obstruct it. Ordinary hard-sphere BFK and the input
+already asserting the final E bound do not discharge this obligation.
+
+Worker 2 was assigned joint time/initial-state AE measurability of actual
+E counts/events. Worker 3 was assigned physical-particle permutation
+covariance of actual E flow and original-fiber transport. Both start from
+C483 and are independent of this work and Section 11. Do not duplicate
+those assignments or assume their results. Raw T/history-oracle and full
+physical-indicator/integral bridges remain open, together with the other
+Section-5, high-dimensional Step-3 and Section-11 coefficient-one gaps.
+Preserve all external worktrees and the protected work-split edit.
+The existing ten-minute heartbeat remains active. This checkpoint is
+local-only; the earlier push authorization was fulfilled.
+
+## Historical operational frontier: C483 (2026-09-16)
+
 C483 starts from verified worker-merge HEAD `90ff723`. Five modules
 derive actual initial/inter-event/post-event full flights, differentiate
 the original squared pair-constraint wall in full PiLp 2 coordinates,
