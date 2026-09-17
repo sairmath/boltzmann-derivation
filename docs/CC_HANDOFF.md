@@ -7,6 +7,42 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C510 starts from verified C509 `3e95d09`. Six modules now compare the
+ACTUAL strict collision word with the supplied ORIGINAL C-target through
+literal atom, port, all-line and complete prefix-edge equivalences.
+Exact clocks and Footnote-6 MIN-clipped layers are retained. Actual
+per-line touch lists equal genuine original traversal atom lists; gap k
+maps to original traversal edge k, with synthetic empty edges ONLY for
+untouched lines. Local serial pairing is preserved/reflected and the
+SAME port and edge decoders commute with actual original incidence.
+
+These results explicitly assume original well-formedness/C-kind/lowest
+layer one, actual whole-domain regular state and injective clocks; they
+do not assume a source-word bijection or source fullness. No full RawIso,
+fixed/free edge-form equality or oracle acceptance is asserted.
+
+A seventh module derives ORIGINAL literal-input L1 from the ACTUAL
+component literal-input L1 premises and proves the EXISTING real regular
+functional bound for 0 < epsilon <= 1. Literal MINUS shifts, actual
+cross-part factors, independent schedules and exact prefactors remain.
+
+All final scratches and their current-main union passed strict trust-zero
+checks at default budgets and independent semantic/reversible-delta QA.
+Exact production/full-gate receipts follow actual completion in the ledgers.
+
+Next: derive induced edge forms from explicit original fullness, then
+construct the existing incidence-only AtomSubmoleculeRealization. Original
+initial links and lifespans are outside that certificate, not erased.
+The old stronger unclipped-layer certificate is not the Footnote-6 law.
+Complete paper Delta and arbitrary supplied-oracle acceptance remain
+independent analytic/semantic frontiers.
+
+Full (5.14)/(5.59), P5.16, Proposition 7.5 and Theorem 1 are NOT closed.
+Keep first-band and terminal obstructions, protected edits and external
+worktrees. Same active ten-minute heartbeat; local commits only, no push.
+
+## Previous operational frontier: C509 (2026-09-17)
+
 C509 starts from verified C508 `916bc5d`. Seven modules now connect the
 ACTUAL original literal equation-(7.8) input to actual regular component
 integration. Signed-real product integration derives original L1 from the
