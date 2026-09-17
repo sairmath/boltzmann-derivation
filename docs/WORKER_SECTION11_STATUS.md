@@ -48,6 +48,28 @@ or loss term has been inserted into the original target. General
 Proposition 10.4, including its general `NoTwoOvSegments` obligation,
 remains explicitly upstream.
 
+### Checkpoint 060 verification
+
+The new production file and its two public declarations passed strict
+compilation with `--trust=0`, `-DwarningAsError=true` and
+`-DautoImplicit=false`, with no diagnostics. Source SHA256:
+`cec2cec0bad738eefecaef7a98f49d27376729f29c29bfba758f974f874d6810`.
+The umbrella and both public declaration registries contain the additions;
+the previous registry contents remain exact prefixes. The full Toy inventory
+now contains 469 files and 2456 explicit public declarations.
+
+All ten stages of `scripts/verify.sh` passed on frozen integration commit
+`9501742b23f9425b2ba68b4dcfa6874ba11a97d3` in 105.190 seconds.
+Full verification log SHA256:
+`4a9c72bc064944eed517a3deb271fa888bf5c03b23fb3e78fad98f6067840e70`.
+The audit checked 17829 public declarations using only Classical.choice,
+Quot.sound and propext; 19982 blueprint declarations were checked.
+The local checkpoint-060 packet records all 80 strictly compiled production
+additions since synchronization, source and declaration inventories, the
+independent semantic review, and the original-source boundary audit.
+Only this verification record is added after the frozen production check.
+These verification results do not close the original Proposition 11.24.
+
 ## Previous checkpoint: actual Model I plus and UP replay (059 verified)
 
 The user-requested single-cut, residual-only two-cut, and Model I bridge was
