@@ -7,6 +7,38 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C500 starts from verified C499 `b759328`. Genuine full interaction
+contexts now live on the FIXED actual physical local-index pair. Intrinsic
+local noninteraction factors are defined directly by genuine context/edge
+interaction, and the COMPLETE original multiplier equals the product of
+these actual local multipliers. Empty fibers and neutral off-event values
+remain exact. The actual sparse local selection forest is proved regular
+at the unchanged capacity, with inherited external physical root labels.
+
+The ACTUAL projected trajectory's finite regularity is derived. Its full
+strict timed unordered collision-event list, mapped through literal labels,
+equals the original event list filtered to pairs internal to that component.
+This retains real times, repeated pairs and zero/query boundary behavior;
+it assumes no local regularity, word alignment or oracle compatibility.
+It does not yet supply a complete raw-incidence/port or reduction isomorphism.
+
+Four final scratches/current-main union passed strict checks; ten public
+declarations and exact hashes are registered. Independent semantic reviews
+and binder/notation delta QA passed. Production/full-gate receipts follow
+actual completion in the three ledgers. The original physical link and
+ambient molecule-prescribed certificate/finite regularity remain explicit.
+
+Next: literal owner-root equivalence/coverage and sparse retained-isF
+alignment; actual canonical collision-word edge/gap order correspondence.
+The old full-[N]/roots-[s] boundary cannot accept a sparse base by fiat.
+Even after all geometric fields, independent local prescription semantics,
+restriction closure, well-definedness and identification with the original
+associated transport remain open. Full (5.14)/(5.59), P5.16 and Theorem 1
+are NOT closed. Preserve the protected work-split edit and all worker
+worktrees. Same active ten-minute heartbeat; local commits, no new push.
+
+## Previous operational frontier: C499 (2026-09-17)
+
 C499 starts from verified C498 `495d478`. Actual sparse owner geometry
 now includes a literal sourceDeletedEdge lift, selected-O equivalence onto
 the ACTUAL independently computed physical local forest, its full unordered
