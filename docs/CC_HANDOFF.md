@@ -7,6 +7,35 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C505 starts from verified C504 `e398f5d`. Six modules prove the SAME
+actual-word restriction on clipped positive Footnote-6 bands, exact
+compatibility of EXISTING reduction piece/event maps, arbitrary-state
+regular-contact and separate printed/radial flux covariance, and full
+actual-state atom-product identities. Complete time cells, zero/grid ties,
+empty words and untouched lines remain included. The positive ell/band
+assumptions are explicit; no future trajectory identity is inferred.
+
+All six final scratches and the corrected current-main union passed strict
+checks with default budgets and independent full-source semantic QA.
+Exact production/full-gate receipts follow actual completion in the three
+ledgers. The union's stale scratch import was retargeted to the already
+verified production dependency, with every proof byte unchanged.
+
+Next: ORIGINAL mixed C/O component restrictions, exact factorization of
+the strict real time domain, and complete atom-factor products over the
+actual Definition-5.14 parts. Do not replace the original molecule by its
+C-only collision word or assume a partition/state/presentation alignment.
+
+Independent local target-C oracle acceptance of restricted global history,
+associated-flow existence and agreement with the original supplied package
+remain open. The all-O/component structural square is already constructed.
+Preserve positive-band, first-band and terminal boundaries. Full
+(5.14)/(5.59), P5.16 and Theorem 1 are not closed. Protected work-split
+edits and external worktrees remain untouched. Same active ten-minute
+heartbeat; local commits only, no new push.
+
+## Previous operational frontier: C504 (2026-09-17)
+
 C504 starts from verified C503 `201d6c6`. The independently constructed
 ambient and projected canonical collision WORDS now have a COMPLETE
 component restriction: all raw carriers, incidence, closed layers,
@@ -37,7 +66,7 @@ positive-band, first-band and terminal-germ boundaries explicit. Full
 and external worktrees. Same active ten-minute heartbeat; local commits,
 no new push.
 
-## Previous operational frontier: C503 (2026-09-17)
+## Historical operational frontier: C503 (2026-09-17)
 
 C503 starts from verified C502 `496990c`. The selected ambient
 collision-word edges are now PROVED to be a union of COMPLETE ambient
