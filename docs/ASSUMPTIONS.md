@@ -1,5 +1,39 @@
 # Assumption and external-input ledger
 
+## Section 15 worker boundary (baseline C524)
+
+The dedicated [Section 15 ledger](WORKER_SECTION15_STATUS.md) records the
+actual proof status and physical-source dependencies. Definition 15.3 and
+Proposition 15.4 use proved finite incidence/order arguments and explicit
+molecule structural certificates. The literal source activation uses two
+distinct target atoms. Its equality with the bond-preserving raw multigraph
+closure requires the explicit C/NoTwo endpoint bridge; full C alone is not
+claimed to imply distinct target endpoints.
+
+`Boltzmann.HardSphere.Section15.SubintervalSubsystemBFKInput` is an explicit
+pointwise subsystem/subinterval version of EXT-BFK-SUBCOLLECTION. Its scope
+is actual E-dynamics, literal injective particle restriction and an isolated
+order-connected time window. It is independent of the selected atom set and
+the desired `G(q)` conclusion. No inhabitant, logical axiom or hidden
+instance is introduced. It must not be inferred by specializing the
+baseline's almost-everywhere E collision bound to an arbitrary trajectory.
+
+Physical molecular realization, complete MAINTR assembly and counts,
+degeneracy goodness, general Section 13 reduction and the exact corrected
+truncation-root-fiber (3.20) bridge are internal obligations. They are not
+reclassified as acceptable external results merely because a conditional
+interface could carry them as fields.
+
+The actual full TRANSDN and TRANSUP counts, including fixed-end invariants,
+restricted sigma identity, unique four count and original pair lower bound,
+have been proved. SELECT2 rank/proper-forest conclusions now transport
+through the actual working macro to the whole-current core initial state.
+The literal componentwise SELECT2/cut-S/DOWN prefix is separately constructed
+on its actual saved states; it is not equated with an independently chosen
+global selection. Option 1 structural counts do not imply physical goodness.
+The existing `NoTwoOvSegments` structural exclusion is still explicit
+where required; it is not silently inferred from raw admissibility.
+
 Status: M0 proof-body citation audit completed for arXiv:2408.07818v3.
 This ledger records the trust boundary of the first conditional release. It
 must be revised if inspection of the original cited sources changes any source

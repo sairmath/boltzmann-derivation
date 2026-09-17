@@ -1,5 +1,38 @@
 # Paper-to-Lean crosswalk
 
+## Section 15 worker: actual transversal closure and error-cutting boundary
+
+Branch `worker/section15-error-cutting` starts at the exact C524 baseline
+`26157c0151c18248f21799b275543c1bc42d46e0`. The source-specific mapping,
+external-input audit, corrected-(3.20) carrier caveat and remaining proof
+obligations are maintained in
+[WORKER_SECTION15_STATUS.md](WORKER_SECTION15_STATUS.md).
+
+The actual Definition 15.3 sets and all four clauses of Proposition 15.4
+are proved on original atom and bond identities, with the literal two-target
+source closure identified using the explicit C/NoTwo endpoint bridge. See
+`Boltzmann.Molecule.RawIncidence.section15_source_proposition154` in
+`Boltzmann/Molecule/Section15SourceTransversalClosure.lean`.
+The bottom-boundary/participating-line count and original collision constants
+are source-faithful separate results. Collision-history estimates retain
+explicit pointwise subsystem BFK. The realized-molecule version has the
+original bottom-edge `G(q)` bound. Its upper-closure application derives
+both particle-line convexity and the exact original connecting-edge count,
+giving `card XPlus <= G(connPlus)` on the same realized trajectory.
+Full actual TRANSDN/TRANSUP counts under the explicit internal NoTwo
+prerequisite, actual working SELECT2 with its original size/proper-forest
+bounds, the derived MAINTR core initial state, and the literal componentwise
+SELECT2/cut-S/DOWN prefix are also available. MAINTR Option 1 now has actual
+elementary-output and B/44/four structural counts in both directions.
+The later ordered growth phase has exactly one actual 33A and no four,
+without assuming its distinguished partner is removed.
+The exact boundaries and remaining source assembly are in the worker ledger.
+No supplied goodness predicate closes a missing argument.
+No full Proposition 15.1 or Proposition 6.3 closure is claimed by this entry.
+
+Strict individual compilation and the full final receipt are recorded in
+the worker ledger; an in-progress build is not counted as a gate pass.
+
 ## C524: Integrate quantitative Section 11 and actual toy executions (2026-09-17)
 
 Main parent: verified C523 `4b18af12`.
