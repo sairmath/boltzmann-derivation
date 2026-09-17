@@ -43,6 +43,39 @@ truncated source correspondence still prevents full supplied-TeX completion.
 
 ## Active implementation sequence
 
+The latest checkpoint, following pushed `fcd4d52`, CONSTRUCTS the proposed
+three-particle discrepancy. In every `d >= 2`, a unit-diameter scheduled
+physical certificate has exactly one nonzero reflection on `{0,1}` at 1.
+Its actual incoming history at 2 constructs ONE genuine positive view and
+the unchanged full history witness. At `Lambda = 2`, for EVERY natural
+`Gamma`, the printed-atom source gate accepts `{0,2}` and the particle-line
+source gate rejects it on that SAME view. Literal word connectivity derives
+the component/event carriers and zero recollisions; counts, reduction and
+soundness are not premises. The fixed schedule ignores candidate histories
+and is not a claimed truncated-rule certificate.
+
+Thus general original-cap gate equivalence is refuted, not merely unproved.
+This is independent of the first-band example, and is NOT a nonexistence
+result for either dynamics or a cluster-bound counterexample for an actual
+printed-rule certificate. Exact ambient prescribed-rule identification and
+the first-band source-interface issue remain. The ordinary closed-null input
+and genuine positive particle-count consumer remain closed, but complete
+supplied-TeX and paper-consumer closure remains OPEN. The latest user request
+hands this branch to the main proof task and defers the next milestone to
+that task; see the [integration handoff](ALEXANDER_BFK_INTEGRATION_HANDOFF.md).
+
+Verification: the three modules and both integration targets pass five
+unchanged-byte actual-path trust-zero, warnings-as-errors, auto-implicit-
+disabled checks. Three real individual builds and exact-once registration
+of six public declarations pass. The unchanged complete gate exits zero in
+249.466 seconds, with 10,448 build jobs, 11,469 audited declarations and
+13,622 blueprint declarations. Only permitted foundational axioms occur;
+the absent optional examples target is explicitly skipped. The source record
+links exact signatures, hashes and immutable evidence. Main integration
+requires its own verification after conflict resolution.
+
+The checkpoint sequences below are historical.
+
 After pushed checkpoint `4bf0195`, `AlexanderSourceCountComparison` proves
 the actual complete-component identity `atoms + 1 = particles + recollisions`
 for both existing zero/positive views, including isolated lines. The proved

@@ -1,5 +1,42 @@
 # Progress log
 
+## 2026-09-17: physical count-gate counterexample and main-task handoff
+
+Starting from pushed `fcd4d521e4c7fa24d4348c172ad3bf3b1e662f2d`, three
+modules construct the formerly proposed three-particle physical example.
+In every `d >= 2`, a unit-diameter scheduled certificate has collision
+carrier exactly `{1}` and actual incoming singleton word `{0,1}` at 2.
+The scheduled rule ignores the candidate history; it is not asserted to be
+either truncated rule. The genuine finite-incoming construction supplies
+ONE positive view with the existing full reduction witness. At cap 2 and
+EVERY natural recollision threshold, the printed gate accepts `{0,2}` and
+the particle gate rejects it on that SAME view. Literal connectivity,
+actual event identities, maximal pieces and side laws are preserved.
+
+This refutes general original-cap gate equality, not existence of either
+dynamics or a printed-rule cluster bound. The earlier first-band issue and
+exact prescribed ambient rule identity remain. Ordinary closed-null
+regularity and the genuine positive particle-count consumer remain proved;
+full supplied-TeX and paper-consumer closure is not claimed.
+
+Per the latest user request, this checkpoint is prepared for push and
+integration by the main proof task. The
+[integration handoff](ALEXANDER_BFK_INTEGRATION_HANDOFF.md) records the
+substantial diverged dependency chain, consumer constructors and remaining
+source questions. No additional proof milestone is selected pending that
+task's next assignment. Locked sources and protected work are unchanged.
+
+Verification: five unchanged-byte actual-path strict checks (three modules,
+umbrella and complete audit), three real individual builds and exact-once
+registration of six declarations pass. The unchanged full gate exits zero
+in 249.466 seconds: 10,448 build jobs, 1,792 imports, 1,793 trust-scanned
+files, 3,699 internal edges, 11,469 audited declarations and 13,622 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur;
+the optional absent examples target is explicitly skipped. The inventory
+contains 403 task modules and 2,244 declarations. The source record links
+exact signatures, hashes and immutable evidence; main integration must be
+verified again after conflict resolution.
+
 ## 2026-09-17: exact source atom/particle threshold comparisons
 
 Starting from pushed `4bf01950e8cb03c5dcdda8c0e21648d1b04ebff7`, the new
