@@ -13,13 +13,98 @@ The full supplied-TeX objective is OPEN, and its heartbeat is active.
 The latest user instruction requires every Alexander input needed by the
 Boltzmann paper, including its actual consumer interfaces. The old narrowed
 scope's exclusion of `OriginalHardSphereRegularityInput` is superseded for
-this acceptance test. A fresh read of locked page 4 confirms Proposition
-1.2 explicitly requires a closed null exceptional set. The constructed
-ordinary all-real-time flow and genuine collision-quotient results remain
-valid; they do NOT by themselves inhabit the legacy closed-null-set input.
-That exact remaining consumer obligation is now explicit in the coverage
-ledger, alongside the prescribed/truncated source-semantic obligations.
-No closure claim or interface weakening follows from this audit.
+this acceptance test. Locked page 4 requires a closed null exceptional set.
+The continuation below constructs the unchanged ordinary consumer from a
+single explicit raw closed-null complement. The remaining prescribed/truncated
+source-semantic obligations still prevent full supplied-TeX completion.
+
+### Raw closed-null ordinary consumer after `bd48536`
+
+The open invariant nonsimultaneous quotient checkpoint is committed and pushed
+as `bd485360750f4976ce9e5cdf415fab58ab24c622`. The current continuation adds six
+modules and does not modify the existing `OriginalHardSphereRegularityInput`
+or any of its fields.
+
+`AlexanderIncomingScatteringTopology` proves that the strict incoming locus
+is open: for each of finitely many ordered pairs, active contact AND
+nonnegative normal relative velocity is closed. Its complement therefore
+remains open even at incoming contact states. Intersecting with the genuine
+quotient preimage of the constructed nonsimultaneous domain is open on the
+ordinary carrier, hence on the physical nonoverlap subtype. The complement's
+image under the CLOSED nonoverlap inclusion is closed in AMBIENT configuration
+space and contained in nonoverlap. The existing `originalRegularSet` is
+proved exactly equal to the literal image of the incoming ordinary carrier.
+
+`AlexanderIncomingScatteringRealization` uses constructed global originals
+and strict-incoming quotient injectivity to recover the ACTUAL raw initial
+phase. Every regular phase has a genuine whole-real nonsimultaneous original.
+Physical laws give the incoming sign at every real observation time. The
+actual quotient action preserves membership, so the SAME raw regular set is
+invariant under the unchanged original real-time representative. This is a
+pointwise physical identity, not an AE replacement.
+
+`AlexanderIncomingScatteringMeasure` combines actual AE original laws with
+the proved quotient coverage. The SAME incoming regular set is conull for
+nonoverlap-restricted volume. Explicit containment then proves AMBIENT volume
+of the already closed exceptional set is zero. The EXISTING regular-subtype
+measure pushes to precisely full nonoverlap-restricted volume.
+
+`AlexanderIncomingScatteringProjection` proves that the literal regular
+projection is continuous and injective, using actual incoming uniqueness.
+The raw regular subset is standard Borel by its proved measurable definition.
+The quotient has its previously derived T1, second-countable Borel structure.
+Lusin--Souslin gives a Borel embedding of this GENUINE physical projection;
+no continuous incoming section, changed topology or arbitrary selector is
+assumed. The raw and quotient actions commute pointwise through the embedding.
+
+`AlexanderIncomingScatteringFlow` restricts the unchanged raw real-time
+action to the SAME regular carrier, with negative-time inverse. Commutation
+through the Borel embedding proves genuine Borel measurability. The ambient
+AE-measurable volume identity then transfers by actual inclusion and injective
+measure maps to exact preservation of the existing raw regular measure.
+Exact zero and chronological real-time composition hold at every regular
+phase, including collisions.
+
+`AlexanderOriginalRegularityInput` identifies the nonnegative restriction
+with the genuine whole-real original, keeping incoming values at time zero.
+Existing original uniqueness and the proved physical nonsimultaneous BFK
+bound fill the remaining fields. It constructs
+`alexanderOriginalHardSphereFlowCertificate` for finite Euclidean `d, N`,
+`d >= 2`, `epsilon > 0`, and bound `bFKCollisionBound N`, even when `N = 0`.
+The resulting `alexanderOriginalHardSphereRegularityInput` inhabits the
+UNCHANGED paper-facing type, whose positive-particle contract and internal
+vacuum convention remain untouched. No extra physical, count, measurability,
+closedness, nullity, realization or volume premise is introduced.
+
+All six sources, the umbrella and complete axiom audit pass EIGHT unchanged-
+byte actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All six individual real Lake builds pass. The 37 new public declarations are
+registered exactly once in both registries; the task inventory contains 371
+modules and 2,088 declarations with exact signatures and SHA-256 hashes.
+The unchanged complete `./scripts/verify.sh` exits zero in 248.269 seconds:
+10,416 build jobs, 1,760 umbrella modules, 1,761 trust-scanned files, 3,638
+internal edges, 11,313 axiom declarations and 13,466 blueprint declarations.
+Only `propext`, `Classical.choice` and `Quot.sound` occur. The absent optional
+examples target is explicitly skipped, not reported as compiled. Immutable
+evidence is in the [eight strict checks](ALEXANDER_BFK_RAW_REGULARITY_STRICT.json),
+[six real builds](ALEXANDER_BFK_RAW_REGULARITY_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_RAW_REGULARITY_VERIFY.json) and
+[full-gate log](ALEXANDER_BFK_RAW_REGULARITY_VERIFY.log).
+The verbatim full-gate log SHA-256 is
+`2f22ea75994ff32f2db5c81e07470f5adcb341ad8610e0008141d49fa6095863`.
+These checks close the existing ordinary closed-null consumer, not the
+remaining prescribed/truncated source-semantic obligations.
+
+Current handoff: the ordinary closed-null consumer is constructed; do NOT
+infer full supplied-TeX closure. The exact prescribed/truncated source
+C-reduction construction for arbitrary incoming histories, first-band
+consistency, printed governing-rule identification and literal atom-versus-
+particle-line count semantics remain OPEN. Collision-quotient smoothness
+uses the existing separate quotient statements; no raw ambient smoothness
+is asserted. The formally refuted BFK boundary-strictness clause remains
+refuted, with the corrected sufficient comparisons retained. Protected
+parallel work and locked source files are unchanged. Automatic continuation
+remains active. The older checkpoint sections below are historical snapshots.
 
 ### Constructed open invariant nonsimultaneous quotient carrier after `de87b66`
 
