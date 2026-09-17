@@ -37466,6 +37466,152 @@ ledger sections; the protected work-split edit stayed excluded. These
 three receipt-only replacements are the sole post-freeze packet changes.
 Local checkpoint only; no push and no paper-level closure claim.
 
+## CYCLE 505: actual positive-band reduction squares and flux covariance (2026-09-17)
+
+Base: verified C504 `e398f5d0592b6bf631ebf58fe566085c8555a5f4`.
+Six modules extend the SAME actual projected-word maps to complete
+prescribed data, existing reduction pieces/events and actual state factors.
+
+Source: Definitions 3.1--3.8, pages 25--28; Definitions 3.15--3.17,
+including COMPLETE Footnote 6 and the final all-O paragraph, pages 29--30;
+Definition 5.14 / Remark 5.15, page 49; complete Definition 7.3 /
+Remark 7.4 and Proposition 7.5 statement context, pages 64--65.
+Root reread the complete relevant modified/prescribed-dynamics and
+associated-variable contexts. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+GeneralProjectedPrescribedWordRestriction proves the FULL restriction
+between the independently constructed actual prescribed collision words.
+The supplied positive band, ell >= 1 and width are preserved. Stored layers
+are EXACTLY min ell (max 1 (ceil (time / width))); the auxiliary ell+1
+closed word is used ONLY for raw incidence. Starts and root-sentinel
+finishes, all carriers and empty links remain exact. Inverse atom/edge
+readers are the SAME existing maps. Empty words, untouched lines, time
+zero and closed grid ties are included; query-time events remain excluded.
+
+CanonicalPositiveBandPieceDescriptors identifies each EXISTING positive-band
+reduction piece's complete segment time cell and member-edge virtual phase.
+The dependent casts of the actual assembled specification are eliminated
+by exact descriptor equalities, not by choosing new bijections.
+GeneralProjectedPositiveBandPieceSquare then proves equality between the
+EXISTING generic projected piece map applied to the actual local reduction
+piece and the EXISTING ambient reduction piece of the actual restricted
+segment. Exact particle and FULL time-cell equality determine the piece.
+Singleton C-word segments do not identify an original O-containing molecule
+with that word. History-free continuations project definitionally; no
+future trajectory identity or independent local oracle acceptance follows.
+
+GeneralProjectedPositiveBandEventSquare proves the corresponding equality
+of COMPLETE actual collision occurrences, using the EXISTING projection
+bijection and BOTH EXISTING positive-band collision bijections. It is not
+merely a newly supplied time map. The occurrence carrier is the exact time
+subtype with collision/window proofs; physical unordered-pair covariance
+was already proved separately. Arbitrary ordered participant witnesses
+may swap, and physical incidental overlaps are not declared absent.
+
+GeneralProjectedWordContactCovariance transports arbitrary all-edge/real-time
+states through the SAME inverse atom/edge maps. A genuine full four-port
+presentation is derived from the actual port equivalence; exhaustivity,
+sides, edge owners and both serial partners are proved. Independent source
+presentations agree directly or by simultaneous input/output branch swap.
+The exact regular-contact sets agree at ANY real test diameter. Printed
+incoming flux and radial time-to-radius factors are SEPARATELY equal on
+arbitrary states; they are not identified with each other off contact.
+
+GeneralProjectedWordActualState identifies the independently constructed
+actual associated state with that literal pullback, using the proved
+actual edge phases and event clocks. The full products over local atoms
+equal products over the EXACT selected ambient atom fiber, by the SAME
+atom equivalence and the already proved TERMWISE covariance. Empty
+products equal one. No termwise fact is inferred from an aggregate identity.
+
+Exact final production sources:
+
+- `Boltzmann/HardSphere/GeneralProjectedPrescribedWordRestriction.lean`: 151 lines / 8330 bytes.
+  SHA256 `e0a8fef5bf7e94702f6bd39c8e25ddc0b7bd61458e47df221ce5e01596a59d96`.
+- `Boltzmann/HardSphere/CanonicalPositiveBandPieceDescriptors.lean`: 204 lines / 11715 bytes.
+  SHA256 `c275b3c5dc1b58512cd350e6811847db02bc191449873afeb665fd4c2772568c`.
+- `Boltzmann/HardSphere/GeneralProjectedWordContactCovariance.lean`: 275 lines / 16704 bytes.
+  SHA256 `a38a418450dba2d1e45b9f7efd3396da50bb745b4ea935ec2b23efeec1e043fe`.
+- `Boltzmann/HardSphere/GeneralProjectedPositiveBandPieceSquare.lean`: 147 lines / 8349 bytes.
+  SHA256 `9dd9626c0ad835b79e4f4316b7661b4d78d544fcef6bc9629e42e4ac517b9b39`.
+- `Boltzmann/HardSphere/GeneralProjectedWordActualState.lean`: 137 lines / 7502 bytes.
+  SHA256 `09fb8cc276a42c07306d7cc07ae4720bc347e4c21edc8a98e28293bc1a5a7985`.
+- `Boltzmann/HardSphere/GeneralProjectedPositiveBandEventSquare.lean`: 111 lines / 6124 bytes.
+  SHA256 `0d19596dd1375950aa39d0733eb1510c1cebcbe1e4c5ef5cee790bf308e5252d`.
+
+Total: 1025 lines / 58724 bytes, 15 public declarations (3 definitions,
+12 theorems), and 12 private helpers (2 definitions, 10 theorems).
+The first three production files are BYTE-IDENTICAL to final scratches.
+The other three change ONLY imports from final scratches; their scratch
+SHA256 values, respectively, are:
+`2ee3799d2d17cad664506e2b966b97d038fe58c38634c36f8f2b52b1884922f1`,
+`848202ead6a748f9ed4ded54aba0d3c2a7ff8af9c88d20d943d3bbcf70ed83e2`,
+`ae607101ab2f40eaff9710895ce6b7a12c8f19ccbcce232315ec29628ba97dd4`.
+Exact public names appended once in source order to BOTH registries:
+
+- `Boltzmann.HardSphere.definition514GeneralProjectedPrescribedWordRestrictionDataIso`
+- `Boltzmann.HardSphere.definition514GeneralProjectedPrescribedWordRestriction`
+- `Boltzmann.HardSphere.definition514GeneralProjectedPrescribedWordRestriction_edge`
+- `Boltzmann.HardSphere.definition514GeneralProjectedPrescribedWordRestriction_atom`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordPositiveBandReduction_segmentPiece_times`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.strictPastCollisionWordPositiveBandReduction_segmentPiece_virtualPhase`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWordStatePullback`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWord_regularContactStateSet_pullback_iff`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWord_incomingFlux_pullback`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWord_radialFlux_pullback`
+- `Boltzmann.HardSphere.definition514GeneralProjectedPositiveBandReduction_piece`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWord_actualAssociatedState_eq_pullback`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWord_actualIncomingFlux_prod`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWord_actualRadialFlux_prod`
+- `Boltzmann.HardSphere.definition514GeneralProjectedPositiveBandReduction_collision`
+
+All six final scratch modules passed strict checks using trust zero,
+warnings as errors, autoImplicit false and DEFAULT resources. C1556's
+first two failures were notation/equality-composition elaboration only;
+third ROOT58954 passed. C1558's first failure was five redundant
+sequencing linter errors; replacing only those sequences passed ROOT9613.
+C1557 ROOT12037, C1560 ROOT75365, C1561 ROOT49838 and C1562 ROOT39494
+passed on their first runs. No failed trial is counted as passed.
+
+The first current-main union failed because C1556 still imported an OLD
+scratch dependency already promoted in C504, duplicating declarations.
+Retargeting ONLY that import to the exact production module resolved it.
+ROOT61743 rechecked C1556 and both dependent squares and passed the SECOND
+current-main union, actual exit zero. Its log SHA256 is
+`b7bdfa2aa0d5e38df91a3c950dc56e957670c9453c0640c11c05fb8382e8482a`.
+All 15 declarations use only permitted standard axioms. Independent
+full-source/direct-API semantic QA and reversible proof/import-delta QA
+passed; no statement, resource budget or trust device was relaxed.
+
+Next: lift exact arbitrary-state contact and factor covariance to ORIGINAL
+mixed C/O component restrictions, and factor the original strict time domain
+over the actual Definition-5.14 parts without a supplied partition premise.
+These word results do NOT establish independent local target-C oracle
+acceptance of the restricted global history, independent associated-flow
+existence or identification with the originally supplied realization.
+The complete structural all-O/component square already exists; oracle
+uniqueness does not imply acceptance. Preserve first-band and terminal
+obstructions. Full (5.14)/(5.59), general Case 2, P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1
+remain open. Protected edits and external worktrees stay untouched.
+Same active ten-minute heartbeat; local checkpoints only, no new push.
+
+C505 verification is complete. All six production modules and the
+umbrella passed strict compilation with trust zero, warnings as errors and
+autoImplicit false (ROOT35167, actual exit zero; seven empty logs).
+Stable-index full verification ROOT70327 actually exited zero on frozen
+tree `76edc7b8352205a6b8e43a35fd3fb20c7cc67ef0`: 11460 build jobs,
+2804 umbrella modules, 2805 trust-scanned files, 5837 internal import edges,
+18058 public axiom-audited declarations and 20211 blueprint declarations.
+English/link checks covered 26 English files, 389 documentation files and
+412 local links. The absent examples target was explicitly skipped, not
+counted as compiled. All ten verification stages passed. Full-gate log
+SHA256 `f26b82a36a51b40eee8244c1280f14fbeb554a11e76eecc8c1e72413daa235a1`.
+Post-build strict umbrella ROOT66310 also actually exited zero with an
+empty log. Only the three ledger receipts change after the frozen gate.
+Local checkpoint only; no new push or paper-level closure claim.
+
 ## CYCLE 504: full actual word restrictions and outgoing edge phases (2026-09-17)
 
 Base: verified C503 `201d6c6dd8f317a93b845eb22daa0a40cc47c1fd`.
