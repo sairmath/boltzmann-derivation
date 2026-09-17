@@ -7,6 +7,34 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C495 starts from verified C494 `baf9760`. Actual page-47 boundary and
+regime uniqueness now remove the independent-choice caveat: independently
+chosen source/target selectionForestRegime witnesses agree through the
+proved carrier transport without a choice-alignment assumption. The two
+proved Subsingleton instances assert uniqueness, NOT universal existence.
+
+The actual original and constructed inducedSelectionForest AL-prime sets
+also satisfy exact membership and finite-map locality under ORIGINAL
+forest-connectivity closure, original Case-1 smallness and 2 <= Lambda.
+This is a set-level result, not a termwise inference from a product.
+Seventeen declarations and exact source hashes are frozen in the three
+ledgers; strict union and independent semantic reviews passed, with final
+production/full-gate receipts recorded after actual completion.
+
+Next construct the physical local selected forest using the physical
+CarrierIso and the actual induced forest, then compose exact AL-prime
+locality. Ignored C1505 has a remaining large forest-equivalence elaboration
+timeout at default resources; selection equality checks. Resolve explicit
+type/instance normalization without changing statements or resource limits.
+No physical factor/operator result follows from carrier equality alone.
+
+General Case-2 deletion locality, local dynamical factors, (5.14)/(5.59),
+P5.16, weighted (5.88), BFK/initial reflection and Theorem 1 remain open.
+Preserve the protected work-split edit and external worker worktrees.
+Same active ten-minute heartbeat; no new push or duplicate automation.
+
+## Historical operational frontier: C494 (2026-09-16)
+
 C494 starts from verified C493 `a8bc4db`. Nine modules prove actual
 parent/discovery/rank/selection transport, exact powerset and SelectionForest
 equivalences, all six forbidden clauses and actual AL/AL-prime carrier
