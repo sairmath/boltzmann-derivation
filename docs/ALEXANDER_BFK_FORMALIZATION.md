@@ -18,6 +18,105 @@ The continuation below constructs the unchanged ordinary consumer from a
 single explicit raw closed-null complement. The remaining prescribed/truncated
 source-semantic obligations still prevent full supplied-TeX completion.
 
+### Source-free positive incoming reductions after `3421aef`
+
+The complete word-path checkpoint is committed and pushed as
+`3421aef14b9e5299fb1c244fdb964393d033b81f`. This continuation constructs
+the missing source molecule AND its full parse, allowing the established
+GENUINE physical piece equivalences to be reused, not assumed.
+
+`AlexanderWordObservationMolecule` chooses the proved actual atom/event
+equivalence once. Every clock, pair witness and layer uses that SAME map.
+Actual event times and the existing clamped grid assignment give the
+original positive `[1,ell]` range with the ORIGINAL `tau`. All original
+particles persist from layer one through the root sentinel. The full
+existing `MoleculeData.WellFormed` is constructed: literal line paths,
+both atom valences, acyclicity, layer compatibility and the explicitly EMPTY
+link carrier. The prescribed closed layer windows and terminal band are
+unchanged. No ambient molecule or its well-formedness is an input.
+
+`AlexanderWordSelfParse` gives both original physical participants actual
+ports at their word atom. Proper descendants have strictly earlier ranks.
+Induction over chronological positions proves freshness, descendant
+completion and the actual unordered pair test in the EXISTING
+`AlexanderPrescribedWordParse`. The reversed enumeration is the original
+word, and completion is ALL literal source atoms. Neither a supplied parse
+nor its cardinality consequence substitutes for this construction.
+
+`AlexanderFiniteIncomingReduction` takes ANY actual modified certificate
+with finite STRICT incoming events before `T`. The proved stopped free
+continuation preserves the ENTIRE original `[0,T]` history and has exactly
+that incoming carrier globally. Its actual word at `T+1` constructs its
+own layered source and self-parse. The established physical prefix APIs
+then construct genuine global maximal-piece equivalence, side incidence,
+parent-time order and original particle-label agreement. These fill the
+UNCHANGED `PrescribedTopologicalReduction` and
+`Definition43HistoryReductionWitness.positiveLayers` interfaces. No ambient
+source, source well-formedness, parse, physical map, reduction or label-
+agreement premise remains at this boundary.
+
+The generic capstone retains the actual certificate, finite STRICT incoming
+carrier, `ell >= 1`, original `tau > 0` and literal CLOSED band
+`ell * tau <= T <= (ell + 1) * tau`. Original `d >= 2` and positive diameter
+are retained by the actual certificate and reduction. A terminal original
+reflection is excluded WITHOUT changing its incoming phase; zero-time
+events are retained. Neither a free terminal, a strict lower-band bound
+nor global original finiteness is assumed.
+
+For the concrete truncated rule, `truncatedHistory_exists_positiveHistoryWitness`
+DERIVES finiteness from the proved unconditional bound. Its only additional
+truncation input is the unchanged `1 <= Lambda`; no exceptional-set, source,
+parse, reduction, finite-count or oracle-soundness premise is introduced.
+`AlexanderPositiveHistoryAE` also derives finiteness for arbitrary governing
+certificates on the proved single regular domain. Its AE capstone constructs
+one ACTUAL certificate before quantifying over ALL positive-band observations
+and durations, retaining explicit `d >= 2` and positive diameter. The
+exceptional set is unchanged; no certified singular-state fallback is claimed.
+
+All FOUR new modules and both integration targets pass SIX unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All four real individual Lake builds pass. The 25 new public declarations
+are registered exactly once in both registries; the task inventory now has
+392 modules and 2,219 declarations. The unchanged full `./scripts/verify.sh`
+exits zero in 326.022 seconds: 10,437 build jobs, 1,781 umbrella modules,
+1,782 trust-scanned files, 3,677 internal edges, 11,444 axiom declarations
+and 13,597 blueprint declarations. Only `propext`, `Classical.choice` and
+`Quot.sound` occur. The absent optional examples target is explicitly skipped.
+Exact signatures and source SHA-256 hashes are in the declaration inventory.
+Immutable evidence is in the
+[six strict checks](ALEXANDER_BFK_SOURCE_FREE_INCOMING_STRICT.json),
+[four real builds](ALEXANDER_BFK_SOURCE_FREE_INCOMING_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_SOURCE_FREE_INCOMING_VERIFY.json) and
+[verbatim full-gate log](ALEXANDER_BFK_SOURCE_FREE_INCOMING_VERIFY.log).
+The full-gate log SHA-256 is
+`86f029fcc98abb78f4511cb4479bbc34fbaece66ae0942c45368368cc3f00394`.
+This verifies positive incoming-history existence, not the remaining source
+governing-rule identification or the refuted zero-layer oracle.
+
+Current handoff: positive incoming-history existence is now constructed,
+including genuine pieces and labels. Next connect the source PARTICLE-count
+gate on these prescribed reductions to the original incoming history at the
+SAME `T`, using actual component maps and proved predicate independence.
+Fixed-horizon comparison lemmas must not silently substitute a later
+observation of the ORIGINAL path: the stopped extension's closed events
+already equal the original strict incoming events. Do not demand uniqueness
+of arbitrary layer/link completions when gate independence suffices. The
+refuted first-band zero-layer interface, printed governing-rule identification
+and atom-count/particle-count discrepancy remain explicit. Ordinary closed-
+null regularity stays proved. Full supplied-TeX closure is not claimed;
+locked sources and protected parallel work are unchanged.
+
+The next comparison must retain the proved identity
+`collisionTimes epsilon stopped.trajectory =
+collisionTimes epsilon certificate.trajectory intersect Iio T`.
+The positive history witness alone only records equality of the restricted
+history; do not infer equality of outgoing terminal germs from that field.
+Any auxiliary fixed-grid reduction used to reuse graph-transport lemmas
+must be compared through the SAME incidence, physical labels and event
+carrier. Such an internal comparison must leave the final prescribed view,
+its original `tau`, layers and terminal `T` unchanged. Source component
+counts must follow from actual graph maps, not supply them as premises.
+
 ### Constructed word line paths and chronological events after `e40aaf8`
 
 The raw word-incidence checkpoint is committed and pushed as
@@ -84,7 +183,7 @@ The full-gate log SHA-256 is
 Verification covers the displayed path and exact incoming-event conclusions,
 not the remaining global maximal-piece realization.
 
-Current handoff: assign actual event layers for the ORIGINAL prescribed
+Historical checkpoint handoff: assign actual event layers for the ORIGINAL prescribed
 `tau` and closed terminal band and prove source compatibility. Choosing a
 new time scale or collapsing all events into one layer is not the required
 source interface. Then map EACH literal gap to the genuine global maximal
