@@ -7,6 +7,38 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C504 starts from verified C503 `201d6c6`. The independently constructed
+ambient and projected canonical collision WORDS now have a COMPLETE
+component restriction: all raw carriers, incidence, closed layers,
+lifespans, chosen ends and genuinely empty initial links. Literal inverse
+atom/edge readers identify the SAME earlier correspondence maps.
+The ambient WORD component carrier remains distinct from the original
+O-containing molecule and its independently constructed all-O target.
+
+Actual outgoing inverse-clock phases agree on EVERY embedded coordinate
+at corresponding events; every raw gap edge then has the same actual
+phase, including initial and untouched-line gaps. This uses actual right
+limits and previous OWN events, not ordered collision-slot alignment.
+Three modules / seven public declarations passed final strict scratches
+and current-main union. Exact production/full-gate receipts follow actual
+completion in the three ledgers. Default budgets and statements unchanged.
+
+Next: SAME full restriction for clipped positive Footnote-6 layers;
+exact compatibility of EXISTING canonical reductions' piece/event maps;
+arbitrary-state contact/printed-flux/radial-factor covariance. Separate
+the printed flux from the time-to-radius Jacobian off contact.
+
+Independent local target-C oracle acceptance of the restricted relative
+history, independent associated dynamics and identification with the supplied
+original realization remain open. Internal oracle uniqueness does not give
+acceptance; the all-O/component structural square already exists. Keep
+positive-band, first-band and terminal-germ boundaries explicit. Full
+(5.14)/(5.59), P5.16 and Theorem 1 remain open. Preserve protected edits
+and external worktrees. Same active ten-minute heartbeat; local commits,
+no new push.
+
+## Previous operational frontier: C503 (2026-09-17)
+
 C503 starts from verified C502 `496990c`. The selected ambient
 collision-word edges are now PROVED to be a union of COMPLETE ambient
 WORD components. The actual component finset, edge/line membership and
@@ -34,7 +66,7 @@ component structural square already exists. Full (5.14)/(5.59), P5.16
 and Theorem 1 are not closed. Preserve protected edits and worker worktrees.
 Same active ten-minute heartbeat; local commits only, no new push.
 
-## Previous operational frontier: C502 (2026-09-17)
+## Historical operational frontier: C502 (2026-09-17)
 
 C502 starts from verified C501 `9e3f8f3`. Full physical owner line
 coverage is now PROVED, not just root coverage: the literal existing line
