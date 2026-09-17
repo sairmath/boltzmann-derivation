@@ -5,7 +5,42 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier (2026-09-16)
+## Current operational frontier (2026-09-17)
+
+C497 starts from verified C496 `b70e381`. Actual owner-local potential
+pairs now recover BOTH original endpoints, base raw edges and reconstructed
+raw edges. Each original AL-prime noninteraction factor equals a GENUINE
+local interaction-existence complement, pointwise including neutral one
+off either complete cluster event. Both directions construct contexts;
+existing witness independence compares independently chosen certificates.
+
+The complete original multiplier is the owner-fiber product of these actual
+local dynamical factors. ORIGINAL AL-prime indices remain explicit; this
+does not construct an independently selected local equation-(5.29) boundary
+or prove an operator identity.
+
+Under the EXISTING explicit physical split/retained-boundary link, each
+actual retained slot now has an exact original base region:
+rootedComponentUnion INTERSECTED with ownedComponentRegion. This distinction
+excludes discarded rootless vertices also tagged none. Original-F closure,
+literal retained/base cluster readers and AL-prime owner iff internal
+endpoints are proved. A bare retained boundary does not supply the link;
+its inherited locality field is unused and its existence is not claimed.
+
+Next instantiate the C496 physical forest/AL-prime bridge on these exact
+regions and identify its actual physical index carrier with the original
+owner fibers. Ignored C1517 is the next draft, outside this checkpoint.
+Sparse original particle/root labels must not be compressed to full [N]/[s].
+Fifteen public declarations and exact hashes are frozen in the three ledgers;
+strict scratches/current-main union passed, final gate receipts follow.
+
+Local selected-O/forest ancestry, independent local boundary and associated
+transport, certified overlap-order splitting, (5.14)/(5.59), general Case 2,
+P5.16, weighted (5.88), BFK/initial reflection and Theorem 1 remain open.
+Preserve the protected work-split edit and external worker worktrees.
+Same active ten-minute heartbeat; local checkpoints only, no new push.
+
+## Historical operational frontier: C496 (2026-09-16)
 
 C496 starts from verified C495 `96543ee`. Four modules now compare
 actual physical selection/range carriers, independently chosen forbidden
