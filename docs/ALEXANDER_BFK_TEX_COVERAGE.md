@@ -34,6 +34,27 @@ on exceptional singular initial states are not a completion route.
 
 ## Active implementation sequence
 
+After pushed checkpoint `54eb40e`, the literal named edges are assigned to
+their actual initial/consecutive/final flight slots. Every atomic port is
+realized with its original temporal side and physical particle participation;
+vacant edges retain the actual time-zero phase. Intrinsic uniqueness makes
+the constructed map independent of traversal choices. Same-side actual
+event uniqueness and source line-port uniqueness, together with a genuine
+incoming collision barrier, prove INJECTIVITY. The concrete physical
+prescribed-history certificate supplies the word, parse and this embedding
+at every observation, without realization premises. This does not yet
+exhaust an exact incoming piece carrier or transport the result to the
+C-only maximal-ov-segment carrier. In particular, closure-only outgoing
+germs at a terminal collision are not silently put in bijection with the
+incoming prefix. Observation layers and printed governing-rule comparison
+remain open. No full supplied-TeX closure is claimed.
+
+The six-module, 22-declaration embedding checkpoint passes all eight
+actual-path strict checks, all six individual real builds, exact-once public
+registration, and the unchanged complete verification gate (263.792 seconds).
+The source/handoff record retains exact hypotheses, immutable evidence and
+source hashes; verification does not close the separate source-semantic gaps.
+
 After pushed checkpoint `84b39fc`, exhaustive actual particle-line schedules
 give genuine consecutive, initial and final event gaps. The physical
 certificate's existing free-flight law, position continuity and incoming

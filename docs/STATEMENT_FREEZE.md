@@ -10,6 +10,21 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The continuation after `54eb40e` constructs the literal named-edge to
+physical maximal-piece map and proves it injective. Every actual port keeps
+its temporal side and physical participating particle; empty edges retain
+the actual time-zero phase. The underlying word, parse and map are constructed
+from the concrete prescribed-history physical certificate and source
+`WellFormed`, not assumed as realization fields. Explicit source line paths
+and parent acyclicity derive the target incidence laws. Same-side event and
+port uniqueness identify edges; a genuine collision-discontinuity barrier
+excludes reversed opposite-boundary identifications, including at time zero.
+The result is frozen as an EMBEDDING only. No surjectivity onto the
+unfiltered closed-horizon global piece carrier, observation-layer completion,
+full topological reduction, or source governing-rule identification is
+claimed. All actual dimension, diameter, incoming-value and unordered-pair
+conventions are unchanged. Full supplied-TeX closure remains OPEN.
+
 The continuation after `84b39fc` constructs actual particle-local collision
 gaps on complete literal prefix walks, then their unique GLOBAL maximal
 containing flights. It uses the existing certificate's proved free-flight

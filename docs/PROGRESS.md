@@ -1,5 +1,35 @@
 # Progress log
 
+## 2026-09-16: actual named-edge embedding into maximal physical flights
+
+Starting from pushed checkpoint `54eb40e`, literal traversal constructors
+now assign every named prefix edge its initial, consecutive or final flight
+slot. One-port end and oriented bond arities check every actual temporal
+port. Vacant particles retain their literal empty edge and actual initial
+phase. Each edge's intrinsic physical realization exists uniquely, yielding
+a traversal-independent maximal-piece map and true collision participation.
+An incoming collision bounds every time of the same flight from above,
+including time-zero collisions. This physical discontinuity barrier and the
+actual event/port uniqueness laws prove the edge map injective, without
+cardinality matching. The concrete prescribed-history certificate supplies
+the actual word, parse and embedding at every observation; these are not
+new premises. Exhaustion of an exact incoming piece carrier, the C-only
+ov-segment transport, terminal-germ treatment, observation layers and the
+printed governing-rule comparison remain OPEN. The full supplied-TeX task
+is not closed by this embedding checkpoint.
+
+All six new modules, the umbrella and the axiom audit pass actual-path
+trust-zero, warnings-as-errors, autoImplicit-false compilation on unchanged
+bytes (eight checks). Six individual real builds pass. The 22 public
+declarations are registered exactly once in the 332-module, 1,866-declaration
+task inventory. The unchanged complete gate exits zero in 263.792 seconds
+with 10,377 build jobs, 1,722 trust-scanned files, 11,091 axiom-audited
+declarations and 13,244 blueprint declarations. Only the three permitted
+standard axioms occur; the absent optional examples target is explicitly
+skipped. Immutable evidence, exact hypotheses and source hashes are retained
+in the source/handoff and declaration records. Full supplied-TeX closure
+remains OPEN and the autonomous heartbeat remains active.
+
 ## 2026-09-16: actual incoming maximal flights on all prescribed-prefix lines
 
 Starting from pushed checkpoint `84b39fc`, complete chronological line walks

@@ -10,6 +10,104 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Named-edge physical embedding after `54eb40e`
+
+The previous actual-flight checkpoint is committed and pushed as
+`54eb40ef98d990a341e6bdbda7b4d745c9754282`. This continuation assigns the
+literal all-particle prefix edges to those physical flights and proves
+injectivity. It advances the realization obligation in the supplied
+Alexander preliminary collision-count lemma, not full supplied-TeX closure.
+
+`AlexanderTraversalEdgeSlots` classifies each actual traversal edge as its
+incoming end, its outgoing end, or the ORIGINAL oriented bond between two
+consecutive recorded atoms. Its endpoint lemmas use only one-port end arity
+and one-port-per-side bond orientation. `AlexanderEdgeFlight` defines the
+intrinsic realization property: the same labeled particle, the correct
+physical temporal approach at EVERY actual atomic port, and membership of
+the actual time-zero phase for an empty edge. The last anchor distinguishes
+an initial empty flight from a later flight of the same particle. Genuine
+same-side maximal-piece uniqueness proves uniqueness of this property;
+it is not an assumed field of a new physical certificate.
+
+`AlexanderPrescribedEdgeFlightConstruction` proves existence for every named
+edge. Initial, consecutive and final traversal slots use the previously
+constructed physical incoming flights. Every port is checked using the
+actual end/bond arities. Vacant particles retain their literal singleton
+empty edge and their actual initial phase. Source `LinePathWellFormed` and
+`ParentAcyclic`, explicitly obtained from source `WellFormed`, derive the
+target path and nonempty boundary forms. Neither a cardinality equality nor
+an anonymous assignment of flight indices substitutes for this construction.
+
+`AlexanderPrescribedEdgePiece` selects the PROVED unique realization. Its
+owner law, all-port side law, and actual particle participation at the same
+collision are proved. Participation consumes the existing event equivalence
+with unordered particle pairs and oriented physical collision witnesses.
+Any other construction satisfying the same intrinsic laws yields the same
+piece, independently of the traversal used to obtain it.
+
+`AlexanderIncomingCollisionBarrier` proves that an incoming participating
+collision bounds all times of the same physical flight from above. Otherwise
+order-connectedness would make its velocity constant on a neighborhood of
+the genuine discontinuity. The proof includes time zero. Consequently any
+top approach of that flight is strictly earlier than its incoming collision.
+`AlexanderPrescribedEdgePieceInjective` combines same-side collision-time
+uniqueness, the injective ACTUAL event map and the already integrated source
+line-port uniqueness to identify named edges. Opposite boundary edges are
+distinct because true event order contradicts the incoming collision
+barrier. Vacant lines use their literal singleton fibers. The reused cutting
+lemma belongs to the accepted Section 8.1 `SegmentLinear` module recorded
+in `CLAUDE_SECTION12_STATUS.md`; no rejected module or parallel-work edit
+is introduced.
+
+The final embedding capstone assumes only a genuine physical certificate
+for the concrete oracle-free prescribed history rule, source `WellFormed`
+and an arbitrary nonnegative observation. Its actual finite word, complete
+source parse and side-preserving edge embedding are all constructed. The
+certificate retains Euclidean `d >= 2`, `epsilon > 0`, the actual governing
+iff, physical collisions and pointwise free motion. Earlier time-zero events
+are retained; an event exactly at the observation is not a prefix atom.
+
+Next autonomous obligation: determine and exhaust the exact incoming
+physical piece carrier, then transport the edge result through the C-only
+maximal-ov-segment carrier. The existing CLOSED-horizon global carrier can
+also see a closure-only outgoing germ at a terminal collision. This result
+does not assert surjectivity onto that unfiltered carrier, a closed-terminal
+`TopologicalReduction`, observation-compatible layers, or equality of the
+concrete parse rule with the printed layered rule. The first-band interface
+obstruction and printed atom-count/physical particle-count distinction remain
+explicit. Full supplied-TeX closure remains OPEN; the heartbeat stays active.
+
+For a later CLOSED-window construction, the existing
+`alexander_exists_closedIncomingHorizon` already gives `S > T` with actual
+events strictly below `S` exactly those at or below `T`. It may choose the
+next collision itself as `S`; no collision-free endpoint is promised or
+needed by its event statement. Combining incoming-piece exhaustion at `S`
+with a genuine same-carrier horizon transport is a possible route to retain
+the outgoing pieces at collisions at `T`. That PIECE transport is still to
+be proved and must not be inferred merely from the existing event equivalence.
+
+Validation of this six-module, 22-declaration checkpoint is complete. All
+six actual module paths, the umbrella and the axiom audit pass unchanged-byte
+`--trust=0 -DwarningAsError=true -DautoImplicit=false` compilation (eight
+checks). All six individual real Lake builds pass on the same source bytes.
+Every explicit public declaration is registered exactly once; the task
+inventory now contains 332 modules and 1,866 declarations. Immutable evidence
+is retained as [strict checks](ALEXANDER_BFK_EDGE_EMBEDDING_STRICT.json),
+[individual builds](ALEXANDER_BFK_EDGE_EMBEDDING_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_EDGE_EMBEDDING_VERIFY.json), and
+[verbatim full-gate output](ALEXANDER_BFK_EDGE_EMBEDDING_VERIFY.log).
+The unchanged full ten-check gate exits zero in 263.792 seconds: 10,377 build
+jobs, 1,721 imported modules, 1,722 trust-audited files, 3,553 internal import
+edges, 11,091 axiom-audited declarations and 13,244 blueprint declarations.
+Only `Classical.choice`, `Quot.sound` and `propext` occur. The unchanged
+script explicitly skips its absent optional `Boltzmann/Examples.lean` target.
+All compiler evidence includes source SHA-256; the declaration inventory
+provides the exact signatures and current source hashes. Both locked TeX
+files, the verification script and protected parallel-work sources are
+unchanged. Only evidence and English validation records are finalized after
+this gate, followed by fresh documentation, registration and hash checks.
+This is a verified physical embedding checkpoint, not full supplied-TeX closure.
+
 ### Actual incoming maximal flights after `84b39fc`
 
 The chronological event checkpoint is committed and pushed as
