@@ -7,6 +7,40 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C516 starts from verified C515 `7f8bab2b`. The genuine ordinary-volume
+residual approximation now accepts EVERY continuous compact test, with
+no strict-support cutoff. ONE original bottom-AE set precedes all tests
+and all nonnegative compact unit-integral profiles. Positive dimension
+and epsilon remain; empty atom carriers and empty strict fibers remain.
+
+The actual printed flux vanishes outside the strict stratum, giving
+unrestricted ordinary transport. Actual inverse-test integrability is
+derived from a compact forward-image bound. Actual uniform grazing
+avoidance rules out zero residuals on the non-strict boundary of the
+stratum, for both C and O atoms. Compactness then proves continuity
+of the zero-extended inverse test AT ZERO, without assuming its global
+continuity. The limit is the INDEPENDENT existing residual-Dirac measure;
+the exact original product-volume normalization and single Phi remain.
+
+Next is joint bottom integration: derive uniform compact-bottom
+domination, genuine weighted L1, and joint measurability. Do not infer
+L1 from total-Bochner integral equality or compose merely AE-measurable
+profiles with a nonlinear map without a proved null-preimage argument.
+The compact-bottom bound and original weighted-L1 route are being
+prototyped independently in ignored scratch.
+
+The mixed local-clock history helper now elaborates but its public
+declaration finalization still reports internal exception #3 at default
+resources. It and the first-band CURRENT interface draft are unpromoted.
+No bottom-integrated limit, arbitrary fixed-end disintegration,
+noncompact/discontinuous tests, physical prescription recursion, full
+paper Delta, P7.5 or Theorem 1 is claimed closed. Earlier analytic and
+combinatorial frontiers remain open as recorded in the progress ledger.
+Protected edits and external worktrees are untouched.
+Same active ten-minute heartbeat; local commits only, no push.
+
+## Previous operational frontier: C515 (2026-09-17)
+
 C515 starts from verified C514 `cc9fb7b`. The actual literal residual
 now has a proved inverse on its entire strict incoming stratum. The
 off-contact printed-flux/radial-Jacobian ratio is derived, NOT replaced
