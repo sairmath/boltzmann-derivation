@@ -23737,6 +23737,178 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 512: actual prefix geometry and genuine prescribed reduction (2026-09-17)
+
+Base: verified C511 `5c6b4ab299e7320a6f61bc769b630e6645a2855e`.
+Six modules derive actual edge-cell geometry, whole history-continuation
+assembly equality, a COMPLETE prescribed reduction at the ORIGINAL layer
+width, and actual original-relative correspondence. A source-derived grid
+criterion removes the extra layer-alignment premise at grid horizons.
+
+Source: Definitions 3.7--3.8, Remark 3.9, COMPLETE Definition 3.17 /
+Footnote 6 / final all-O-deletion paragraph, Definition 7.3 /
+equations (7.3)--(7.5), and Definition 8.1(3), printed pages 27--30,
+64--65 and 68. Complete relevant contexts were read. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition73OriginalTargetPrefixWordCells compares BOTH side incidences
+using the SAME complete atom/port/edge decoders, then proves equality of
+ENTIRE actual edge-time cells. The actual word assembly equals the
+original closed history's incoming free continuation for ALL nonnegative
+times and ALL physical particles. Empty lines retain original bottom
+phases. This is NOT identity with the unrestricted original future.
+
+Definition73OriginalTargetPrefixWordReduction first uses the SAME actual
+word on an internal one-layer interval of width query. Whole strict D,
+regular contacts, injective clocks and the zero local origin are DERIVED.
+The existing genuine associated-reduction constructor supplies actual
+maximal pieces, complete collision-event bijections, side incidences,
+parent ordering and physical ownership. Exact event-time and whole
+piece-time-set/particle readers survive trajectory transport. No
+ModifiedDynamicsCertificate or desired geometric reduction is assumed.
+
+AssociatedPrescribedRelayer transports a complete associated reduction
+to explicitly supplied layers and links on the SAME raw incidence,
+preserving all physical data. Target well-formedness, positive width,
+printed band, exact horizon and ALL layer-time requirements stay explicit;
+the whole piece equivalence is the original one followed ONLY by the
+proved horizon cast. This is not equivalence of arbitrary link data.
+
+Definition73OriginalTargetPrefixPrescribedReduction discharges EVERY
+relayer premise for the actual strict collision word at the ORIGINAL tau.
+It constructs the EXISTING PrescribedTopologicalReduction and positive
+candidate. The actual same event clock is retained. Explicit inputs:
+dimension at least two, positive epsilon/tau, original well-formed
+C-molecule with lowest layer one, regular original state in WHOLE D,
+injective clocks, and the positive printed band. No source fullness,
+upper-layer-one restriction, separation, slot alignment, target reduction
+or history-oracle acceptance premise is introduced.
+
+Definition73OriginalTargetPrefixRelativeRealization proves the candidate's
+SAME all-particle line correspondence from actual piece ownership and the
+C-only singleton-segment first-edge theorem. Original fullness and the
+exact retained-original-layer bound then complete the UNCHANGED stronger
+Definition317PositiveCandidateSubmoleculeRealization. The SAME original
+atom-incidence realization, complete lines and incident-line square are
+stored. An original upper-layer bound is a sufficient specialization.
+
+Definition73OriginalTargetPrefixGridLayers derives that retained-layer
+bound directly from the original STRICT lower time window whenever
+query <= ell*tau. At query = ell*tau it constructs the actual stronger
+relative certificate with NO retained-layer alignment or original upper
+bound premise. Original fullness remains explicit. This covers the
+stated positive grid choice, not all adjacent closed-band choices.
+
+The legacy uncapped layer field remains an AUXILIARY restriction: for a
+partial final band, Footnote 6 permits min-clipping original layer ell+1
+into candidate layer ell. Neither failure of that fixed-decoder field
+nor absence of this sufficient grid condition proves outsideAmbient.
+An arbitrary supplied oracle's reduces relation remains independent.
+No public definition, source quantifier, carrier or normalization was
+weakened to obtain these results.
+
+Frozen production manifest:
+
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixWordCells.lean`: 257 lines / 14480 bytes.
+  SHA256 `fbe652b56793cf87a363530d4ae71fe1aaa43c37d268b49ae40310127088aab7`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixWordReduction.lean`: 219 lines / 12623 bytes.
+  SHA256 `896af221ea649301daecb54d7c7dae320b684ec6c749b438958d8fc66a683926`.
+- `Boltzmann/Molecule/AssociatedPrescribedRelayer.lean`: 107 lines / 4962 bytes.
+  SHA256 `3448ba846b23cc169097ba320a57114034338a12eafc15e46b981a8d667ea61d`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixPrescribedReduction.lean`: 121 lines / 6934 bytes.
+  SHA256 `75d12658b7cfe27e288bc5b0f3bc210ba3b577a14fc332dc46752600261a700d`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixRelativeRealization.lean`: 153 lines / 8599 bytes.
+  SHA256 `8b19f4072fa01498c5a2c3890ac4dc3ca667d1f65c145f5a53c5afb3f547617f`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixGridLayers.lean`: 95 lines / 4638 bytes.
+  SHA256 `be31277036ce794951d4c3ff069aa1a41d79675102e6ec76d16e575662868a76`.
+
+Total: 952 lines / 52236 bytes, 19 public declarations (8 definitions,
+11 theorems). Five private theorems are excluded from BOTH registries.
+WordCells and AssociatedPrescribedRelayer are byte-identical to final
+scratches. The other four change ONLY scratch imports to production.
+Their final scratch hashes, in packet order, are:
+`13ac1f4ef8bb327f1ddb102abd25aa8e132509b104d9cd3532a19f33767e8afc`,
+`50b53af88f02b66976731600c638f26c0c69150398a931250d0533a846da8adb`,
+`128a0965f4a7ea39218673e8a00d9d14302c875396b82bbb463fa47d80157b96`,
+`669943160fb030bab395e4caa7ea088358b70b17f46ad2e78ed74c8daca13dda`.
+Exact public names registered once in source order in BOTH registries:
+
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordState_parent_time`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordState_time_injective`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordState_edgeTimeCell`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordState_assembledTrajectory_eq_historyFreeContinuation`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordReduction_horizon`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordReduction`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordReduction_eventTime`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordReduction_segmentPieceEquiv_spec`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.toPrescribedWithLayers`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.toPrescribedWithLayers_eventTime`
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.toPrescribedWithLayers_segmentPieceEquiv`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPrescribedReduction`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPrescribedReduction_eventTime`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPrescribedCandidate`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPrescribedCandidate_lineRealization`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPrescribedCandidate_submoleculeRealization`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPrescribedCandidate_submoleculeRealization_of_upper_le`
+- `Boltzmann.Molecule.definition73RealAssociatedTimeDomain_retainedLayer_le_of_query_le_grid`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPrescribedCandidate_submoleculeRealization_at_grid`
+
+All final scratches passed strict trust-zero compilation, warnings as
+errors, autoImplicit false and DEFAULT resources. WordCells passed SECOND
+ROOT43310 after only explicit congrArg/equality chains for genuine opaque
+decoder coercions. WordReduction passed FOURTH ROOT60511 after explicit
+same notations/casts and equality-chain elaboration; its public statements
+and actual construction are unchanged. Relayer passed FIRST ROOT86144;
+PrescribedReduction passed FIRST ROOT6916 after a preflight correction
+of the horizon lemma's unused argument list.
+
+RelativeRealization passed SECOND ROOT47977, with the already proved
+horizon supplied explicitly and the same first-edge equality applied by
+typed congrArg rather than a dependent rewrite. GridLayers' generic lemma
+passed FIRST ROOT95898; its complete constructor passed THIRD ROOT44944
+after replacing an apply-placeholder goal-order mistake by an explicit
+gridBound and full application. Every listed success has actual exit
+zero and empty log. Independent full-source/direct-API semantic QA and
+exact reversible compiler-delta QA passed for every final module.
+
+Current C511 plus all six final scratches passed SECOND union ROOT49206,
+actual exit zero; all 19 declarations use only permitted standard axioms.
+The first union failed solely because a comment line was accidentally
+parsed as a declaration; removing that nonexistent audit command changed
+NO Lean declaration. Successful union-log SHA256:
+`ce30eb2a406fa7f170d9438e41be6063f492e87e09cb737d1b42e290806952c2`.
+
+Next: extend the genuine candidate through the SUPPLIED all-O deletion
+and the exact inverse local clock for original mixed C/O molecules, using
+actual target regularity/domain/labels rather than a geometric premise.
+Keep original-particle reindexing and literal retained C-atom clocks.
+Clarify the exact physical-time obstruction to the legacy uncapped field.
+
+No oracle acceptance, first-band zero-layer repair, full paper Delta,
+general fixed-end integral, physical prescription-indicator identity or
+P7.5 is proved here. Full (5.14)/(5.59), general Case 2, P5.16, weighted
+(5.88), arbitrary-subcollection BFK, counted initial reflection and
+Theorem 1 remain open. Protected edits and external worktrees are
+untouched. Same ten-minute heartbeat; local checkpoints only, no push.
+
+C512 verification completed on frozen 13-path index
+`692d845de7fe0fe32560e2a96d3cc4a7d1c12c7b`. Strict compilation of all
+six production modules and the umbrella passed ROOT19867, actual exit
+zero, with seven empty logs. Full `scripts/verify.sh` passed ROOT28625,
+actual exit zero: 11508 build jobs, 2852 modules, 2853 trust-scanned files,
+5954 internal import edges, 18183 axiom-audited declarations, 20336
+blueprint declarations, 26 English documents, and 389 documentation files /
+412 local links. The absent Examples target was explicitly skipped, not
+counted as compiled. Full-gate log SHA256:
+`bd8a1bfcb5d1e89f9233f1dd86bf66b85d8ca258227da269da86ee95053baa26`.
+Post-build strict umbrella ROOT24142 passed, actual exit zero, empty log.
+Independent frozen-index QA passed: six exact manifests, 19 public
+registrations, five private helpers excluded, exact documented promotion,
+three identical 157-line ledger insertions and unchanged prior history.
+Protected edits and ignored drafts are excluded. Only these three
+pending-receipt paragraphs are replaced after the gate.
+Local checkpoint only; no push.
+
 ## CYCLE 511: genuine original-prefix realization and exact local-clock bridge (2026-09-17)
 
 Base: verified C510 `2d14f6122dd7d3cd7eed6d16d3177aaa3878f4d6`.
