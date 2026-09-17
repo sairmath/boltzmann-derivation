@@ -21277,7 +21277,20 @@ premises remain in `docs/WORKER_SECTION11_STATUS.md`.
 Scope: the actual toy operations, chronological runs, original output
 identities and equations (11.2)--(11.20) are proved under their displayed
 structural hypotheses. Generic Proposition 10.4/NoTwo remains upstream.
-The original coefficient-one Proposition 11.24 conclusion remains OPEN.
+The coefficient-one assertion is refuted in the audited finite-incidence
+model by the path candidate; this is not an independently constructed full
+physical-source or nonzero-integral counterexample. The quantitative toy
+form `(C - 2 C'^ell) rho'' < C |P|`, together with the structural bullets,
+is proved in `Boltzmann/Molecule/Cutting/ToyLayerProposition1124Closure.lean`
+(`toy_proposition1124_of_exactF`) at the original successive maxima (11.20),
+under zero exceptional components and the other displayed hypotheses.
+It adds no upper-atom coverage premise; the half bound additionally requires
+`4 C'^ell <= C`. Definition 12.12 (2)-(3) and Proposition 12.15 (3c) use
+different counted carriers, regions and parameters. In particular, S_2 is
+already disjoint from S_1, and the S_3 pruning loses at most |S_1| in partners.
+The latter proposition gives `rho'''/4` and permits a degree-three alternative.
+This toy theorem proves neither the printed coefficient-one bound nor that
+complete Section 12 proposition.
 The existing sufficient upper-atom-incidence theorem is conditional; the
 separate estimate `v-star <= paired + 2 * upperCrossingCount` is not its
 replacement. The source-literal bond-subset conclusion and Definition
