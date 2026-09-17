@@ -7,6 +7,43 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C511 starts from verified C510 `2d14f61`. Seven modules now build the
+EXISTING original-ambient AtomSubmoleculeRealization with complete incident
+edge/port coverage and seriality reflection. Exact induced forms require
+explicit source fullness. The stronger auxiliary uncapped layer FIELD is
+characterized exactly by retained original layers <= prescribedEll;
+the literal Footnote-6 law stays MIN-clipped.
+
+A genuine same-incidence/local-link rebase plus the actual inverse
+phase/time clock equivalence removes the original-lowest-layer-one
+restriction on this incidence certificate. The WHOLE original/rebased
+time domains correspond iff. Original atoms, edges, ports and lines are
+unchanged, as are the complete initial links; no RawIncidenceIso or silent
+link deletion is asserted. Literal original time and locally clipped
+layer readers are proved, including the distinction between real lo-1
+and truncated natural subtraction when lo=0.
+
+Actual word phases now pull back the EXISTING original-prefix phases,
+retaining the original bottom phase on untouched lines. The SAME A/E/P
+maps derive exact time/port-phase readers and every genuine presentation's
+regular-contact equations, with no supplied slot/phase alignment.
+All final scratches/current-main union passed strict trust-zero checks
+and independent semantic/reversible-delta QA. Production/full-gate
+receipts follow actual completion in the ledgers.
+
+Next: exact owned-edge-time-cell transport and word-assembly equality
+with the existing prefix continuation; then a genuine prescribed-word
+reduction, without assuming the desired ModifiedDynamicsCertificate.
+Actual governing-oracle acceptance and complete paper Delta remain
+independent semantic/analytic gaps. The [1,1] positive-band route does
+not solve the earlier zero-layer interval.
+
+Full (5.14)/(5.59), P5.16, Proposition 7.5 and Theorem 1 are NOT closed.
+Keep protected edits and external worktrees. Same active ten-minute
+heartbeat; local commits only, no push.
+
+## Previous operational frontier: C510 (2026-09-17)
+
 C510 starts from verified C509 `3e95d09`. Six modules now compare the
 ACTUAL strict collision word with the supplied ORIGINAL C-target through
 literal atom, port, all-line and complete prefix-edge equivalences.
