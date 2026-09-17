@@ -1,0 +1,54 @@
+[
+  {
+    "module": "AlexanderScatteringQuotientFlow",
+    "sha256": "d86dc6973b3821d1f968adcd36934ad09c351b963812d6655174f1bd5dc5db59",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderScatteringQuotientFlow"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "38bea4e6e2b732a08819e08f3a444f839706d52bf7b285c5bd8c28bed918b971"
+  },
+  {
+    "module": "AlexanderScatteringQuotientInvariant",
+    "sha256": "9998ef2dd3ac185c6e0a53b60c3f891eb4fd401f18535df22c4852909fa00755",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderScatteringQuotientInvariant"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "e173c7934e716bc0411ad0b41a8587d6ec62419a9fb3e783515b3d5cff4dcc63"
+  },
+  {
+    "module": "AlexanderScatteringQuotientMeasure",
+    "sha256": "20a347d1c7ba80213687b4a5210d14b4b6ab2d8e64410a46d633b18cd626a002",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderScatteringQuotientMeasure"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "d5a20250ef9f9907ce09da43b704fd7e12c4a97f9e1754a000924a206add009c"
+  },
+  {
+    "module": "AlexanderScatteringTimeShift",
+    "sha256": "d9d73338f6b9a31de67124da8c6852daeaa10c260cdd3ea9ec11ddc6b25fa107",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderScatteringTimeShift"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "6c1fcf7af874f39b87aa8cea9e3b8048e6ffe146961bdd3cad6143e99b2b9257"
+  }
+]

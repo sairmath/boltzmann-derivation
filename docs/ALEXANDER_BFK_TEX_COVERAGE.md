@@ -28,7 +28,7 @@ narrower theorem or silently weakened.
 
 | Supplied statement | Current evidence and exact remaining work |
 |---|---|
-| Boltzmann Proposition 1.2 ordinary Alexander consumer | The finite Euclidean all-real-time AE unique, measure-preserving physical flow and genuine quotient/local-smooth statements are proved. Actual two-ended finite-window evaluations now define an OPEN quotient scattering domain with conull physical lift. Literal finite-history gluing constructs a whole-real original for every member, with exact incoming phases and ordered events. No inhabitant of `OriginalHardSphereRegularityInput` is constructed: invariance of the new smaller domain, an open globally nonsimultaneous subcarrier, incoming raw-phase topology and the single CLOSED null exceptional-set certificate remain obligations. Ordinary quotient membership can include disjoint simultaneous collisions. Locked paper page 4 explicitly prints closedness. Do not infer it from a conull invariant G-delta domain or AE measurability. |
+| Boltzmann Proposition 1.2 ordinary Alexander consumer | The finite Euclidean all-real-time AE unique, measure-preserving physical flow and genuine quotient/local-smooth statements are proved. Actual two-ended finite-window evaluations define an OPEN quotient scattering domain; literal finite-history gluing constructs a whole-real original for every member. The continuation after `7e664f2` supplies arbitrary-real-time invariance, canonical quotient conullness, the closed-null QUOTIENT complement and a physical measure-preserving group of homeomorphisms on that SAME domain. No inhabitant of `OriginalHardSphereRegularityInput` is constructed: an open globally nonsimultaneous subcarrier, incoming raw-phase topology and the single CLOSED null raw exceptional-set certificate remain obligations. Ordinary quotient membership can include disjoint simultaneous collisions. Locked paper page 4 explicitly prints closedness. Do not infer raw closedness from quotient closedness, a conull invariant G-delta domain or AE measurability. |
 | BFK Theorem 1: optional hard-sphere reflections | `PhysicalFiniteTrajectory.collisionCount_le_bFKCollisionBound` proves the physical finite-path bound without nonoverlap; `not_nonempty_infiniteCollisionSequence` excludes infinite indexed events. `BFK.exists_arbitrarily_many_zeroDeflection_contact_tags` now strictly proves that the literal non-strict algebraic contact/update rule alone allows arbitrarily many gratuitous tags with no velocity change. Genuine reflections, not these tags, are counted. The source aggregation below records the exact convention. |
 | BFK Theorem 2: cylinder billiards | Physical configuration reflections, cylinder support, actual finite path extraction, the finite bound and exclusion of infinite indexed reflections are proved. The source aggregation below separates finite paths, infinite sequences and arbitrary raw trajectories. |
 | BFK Lemma 1: common-cylinder nondegeneracy | Connected-component contraction proves `BFK.cylinder_nondegeneracy` with concrete positive constant `(2 * (N + 1)^2)^(-1)`, including empty obstacle graphs. See the source aggregation below. |
@@ -43,6 +43,28 @@ narrower theorem or silently weakened.
 | Alexander (5): truncated cluster/recollision bounds | Exact physical collision-graph components satisfy both bounds by actual one-event induction. Literal source component and cluster equivalences prove C-molecule bond recollision equals collisions minus particle lines plus one, including isolated particles. `truncatedExactCluster_closed_bounds` transfers the particle cap and nonnegative source bond recollision cap for the concrete physical rule under a genuine C-molecule reduction and `1 <= Lambda`, WITHOUT terminal collision freedom. Proved global finiteness constructs a later strict observation retaining exactly the original closed events. For genuine reductions, the existing source particle-count gate now equals the actual history gate, and any two reductions at the same closed horizon have identical gates. Arbitrary-history reduction existence and identification with the printed source semantics remain. Particle count is explicit; no equality with the literal printed atom-count variant is asserted. |
 
 ## Active implementation sequence
+
+After pushed checkpoint `7e664f2`, actual real-time translation and incoming
+uniqueness enlarge both geometric scattering cuts. Every real shift admits
+new positive integer cuts on the SAME physical trajectory. Actual quotient
+flow recognition gives invariance of the SAME open scattering domain, and
+the genuine inverse yields exact preimage/image identities. Physical lift
+conullness transfers through the measure-preserving ordinary inclusion and
+actual quotient pushforward. The unchanged open domain thus has closed null
+complement for the canonical uncompleted QUOTIENT measure and topology.
+Its actual action restricts to a group of homeomorphisms and measurable
+equivalences preserving the precise subtype volume. No global nonsimultaneity or
+incoming raw-phase closedness conclusion is inferred. The next obligations
+are the globally nonsimultaneous open subcarrier, its incoming topology and
+the raw consumer; source C-reduction and governing/count obligations remain.
+
+All four sources and both integration targets pass six unchanged-byte
+actual-path strict trust-zero, warnings-as-errors, autoImplicit-false checks,
+four individual real builds and exact-once registration of 23 declarations.
+The unchanged complete verification gate passes in 400.277 seconds. The
+source/handoff record links immutable evidence and the inventory records
+exact signatures and hashes. These checks do not close the raw incoming
+nonsimultaneous consumer or the remaining source-rule correspondence.
 
 After pushed checkpoint `e6a3575`, genuine free endcaps and actual local
 uniqueness construct the whole-real completion of a CLOSED finite original
