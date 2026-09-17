@@ -43,6 +43,34 @@ truncated source correspondence still prevents full supplied-TeX completion.
 
 ## Active implementation sequence
 
+After pushed checkpoint `7d3be9c`, the exact INCOMING event carrier at `T`
+is represented at a constructed EARLIER collision-free closed cut `U < T`,
+above any specified lower bound. This excludes a collision at `T`, unlike
+the previously proved later-cut construction. The event equivalence fixes
+times, physical pairs and normals. The same actual word proves equality of
+both concrete governing Booleans for all unordered queried pairs. Actual
+truncated and parsed-prescribed certificates supply finiteness without an
+exceptional-set or count premise. For `ell >= 1`, positive unchanged `tau`,
+the literal band and `ell * tau < T`, a genuine existing prescribed reduction
+is constructed at `U` in the SAME band, retaining the actual incoming word's
+source parse, atom realization and physical maximal pieces. The statements
+are `alexander_exists_incomingClosedCut_eventEquiv`,
+`truncated_exists_incomingGateClosedCut` and
+`parsedPrescribed_exists_incomingCutReduction`; the inventory gives exact
+names, signatures and hashes. All three modules, five unchanged-byte actual-
+path strict trust-zero/warnings-as-errors/autoImplicit-false checks, three
+individual real builds and exact-once registration of all 10 declarations
+PASS. The unchanged full gate exits zero in 248.280 seconds. The source/
+handoff record links immutable verification evidence.
+
+This does NOT yet inhabit a history-reduction witness at `T`: such a witness
+must agree with the entire history on `[0,T]`, not merely its event carrier.
+An incoming-only admissible continuation avoiding a terminal reflection
+remains a possible UNPROVED next construction. First-band and exact lower-
+boundary cases, arbitrary incoming source reductions, printed-rule identity
+and atom-count semantics remain open. The ordinary closed-null consumer is
+already constructed; earlier verified checkpoints follow for provenance.
+
 After pushed checkpoint `bd48536`, the ordinary raw closed-null consumer is
 constructed in six modules. Relative openness of the incoming preimage gives
 ambient closedness, and actual AE original coverage gives ambient nullity of

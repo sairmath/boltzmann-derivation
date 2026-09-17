@@ -1,5 +1,41 @@
 # Progress log
 
+## 2026-09-17: earlier closed cuts of actual incoming histories
+
+Starting from pushed `7d3be9cd8ddbf4b4f7773166ff844cbd44372a8e`, three modules
+construct an EARLIER collision-free closed cut representing precisely the
+actual strict incoming events at `T`. Any prescribed lower bound below `T`
+is retained. The genuine event equivalence fixes times and ordered collision
+witnesses; the same physical word proves equality of both concrete governing
+Booleans for every unordered queried pair. Actual truncated/prescribed
+certificates provide finite carriers without exceptional-set or count premises.
+
+For a positive given band, unchanged positive duration and observation
+strictly above its lower boundary, the cut stays in that SAME band. The
+actual original word and complete source parse construct the existing
+prescribed reduction at the earlier cut, with source atom realization,
+oriented incidence and genuine maximal-piece equivalence. A collision at
+the original observation is excluded rather than silently included.
+
+The three sources, umbrella and complete axiom audit pass five actual-path
+trust-zero, warnings-as-errors, autoImplicit-false checks on unchanged bytes.
+Three individual real builds pass. All 10 new declarations are registered
+exactly once; the inventory now has 374 modules and 2,098 declarations. The
+unchanged full gate exits zero in 248.280 seconds: 10,419 build jobs, 1,763
+umbrella modules, 1,764 trust-scanned files, 3,644 internal edges, 11,323 axiom
+declarations and 13,476 blueprint declarations. Only the three permitted
+standard axioms occur. The absent optional examples target is explicitly
+skipped. Exact signatures, hashes and immutable verification evidence are
+linked from the inventory and source/handoff record.
+
+This is NOT a semantic reduction of the entire `[0,T]` history: the constructed
+closed reduction has horizon `U < T`. An incoming-only admissible continuation
+at `T` remains a possible unproved next step. Arbitrary-history source
+reduction, first-band/lower-boundary consistency, printed governing-rule and
+atom-count correspondence remain open. The ordinary closed-null consumer
+remains proved. Locked sources and protected work are unchanged; automatic
+continuation remains active.
+
 ## 2026-09-17: constructed raw closed-null ordinary Alexander/BFK consumer
 
 Starting from pushed checkpoint `bd485360750f4976ce9e5cdf415fab58ab24c622`,
