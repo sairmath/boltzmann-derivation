@@ -1,5 +1,33 @@
 # Statement review and freeze ledger
 
+## 2026-09-17: exact earlier incoming cuts and same-band reductions
+
+After `7d3be9c`, a finite STRICT collision carrier before `T` constructs
+a collision-free `lower < U < T` with precisely the same closed events.
+The literal time/pair/normal-preserving equivalence, chronological word and
+both concrete unordered governing Booleans are retained. Truncated and
+parsed-prescribed physical certificates derive finiteness without an
+exceptional-set or count premise. A genuine existing prescribed reduction
+at `U` is constructed in the SAME positive band and unchanged duration when
+`ell * tau < T` and the literal upper band bound holds. Source `WellFormed`,
+physical dimension and positive diameter remain explicit through the input
+certificates. All three modules and both integration targets pass five
+unchanged-byte actual-path trust-zero, warnings-as-errors, autoImplicit-false
+checks. Three individual real builds and exact-once registration of all 10
+public declarations pass. The unchanged complete gate exits zero in 248.280
+seconds with only the three permitted standard axioms. Exact signatures,
+source hashes and immutable evidence are retained in the inventory and
+source/handoff record. Only the stated earlier-cut conclusions are frozen.
+
+The reduction's horizon is `U`, not `T`. A later cut retaining a closed
+terminal event is NOT mistaken for the pre-collision history. Neither full
+history equality nor a semantic-oracle witness at `T` follows from these
+event and gate identities. Incoming-only continuation at `T`, arbitrary
+incoming C-reduction, first-band/lower-boundary cases and printed source
+governing/count semantics remain OPEN. No source hypothesis or band index
+is silently changed. The ordinary closed-null consumer remains constructed;
+older statement-freeze entries below are historical snapshots.
+
 ## 2026-09-15: full supplied-TeX completion criterion
 
 The [full coverage ledger](ALEXANDER_BFK_TEX_COVERAGE.md) supersedes the

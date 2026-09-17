@@ -18,6 +18,96 @@ The continuation below constructs the unchanged ordinary consumer from a
 single explicit raw closed-null complement. The remaining prescribed/truncated
 source-semantic obligations still prevent full supplied-TeX completion.
 
+### Exact earlier cuts of incoming histories after `7d3be9c`
+
+The ordinary closed-null consumer checkpoint is committed and pushed as
+`7d3be9cd8ddbf4b4f7773166ff844cbd44372a8e`, with author and committer both
+`sairmath <math@sair.foundation>`. This continuation addresses the strict
+incoming-versus-closed-endpoint distinction before further source reduction.
+
+`AlexanderIncomingClosedCut` proves that a finite STRICT incoming collision
+carrier before `T` has a collision-free cut `U` with `lower < U < T` for ANY
+specified `lower < T`. Its closed events are exactly the actual events
+strictly before `T`. The constructed event equivalence fixes physical times,
+both ordered labels and oriented normals. A collision AT `T` is excluded;
+an event at zero is retained when `T > 0`. Only the strict carrier needs
+finiteness. The actual truncated and parsed-prescribed certificates supply
+that finiteness from their already proved unconditional bounds, with no
+exceptional-set or reduction-oracle premise. This is the EARLIER-cut direction,
+not the old later observation which deliberately retains a closed event.
+
+`AlexanderIncomingCutGate` transports the SAME literal collision word under
+equality of the actual strict event carriers. It neither infers word equality
+from cardinalities nor forgets the physical witnesses. At the constructed
+collision-free closed cut the incoming and closed carriers coincide. Both
+the concrete truncated and prescribed total Boolean gates therefore agree
+at `U` and `T` for EVERY unordered queried particle pair. The truncated
+capstone constructs the cut and all these identities for every actual
+certificate, with `1 <= Lambda` and the chosen strict lower bound explicit.
+
+`AlexanderPrescribedIncomingCutReduction` takes the lower bound to be the
+ORIGINAL `ell * tau`. For a positive band index, positive unchanged duration,
+the literal terminal band and strict `ell * tau < T`, the constructed cut
+stays in the SAME band. The actual word at `T`, complete source parse, original
+atom realization, genuine maximal-piece equivalence, oriented incidence and
+parent order construct the EXISTING `PrescribedTopologicalReduction` at `U`.
+No word, reduction, count, event-law or semantic-oracle certificate is an
+extra premise. Source `WellFormed` remains explicit, including line paths
+and parent acyclicity; the physical certificate retains `d >= 2`, positive
+diameter and actual free-flight laws. The concrete prescribed gate at this
+earlier closed reduction agrees with its actual incoming gate at `T`.
+
+All three new modules, the umbrella and complete axiom audit pass FIVE
+unchanged-byte actual-path checks with
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`. Three individual real
+Lake builds pass. All 10 new public declarations are registered exactly once
+in both registries; the inventory has 374 modules and 2,098 declarations.
+The unchanged complete `./scripts/verify.sh` exits zero in 248.280 seconds:
+10,419 build jobs, 1,763 umbrella modules, 1,764 trust-scanned files, 3,644
+internal edges, 11,323 axiom declarations and 13,476 blueprint declarations.
+Only `propext`, `Classical.choice` and `Quot.sound` occur. The absent optional
+examples target is explicitly skipped. Exact signatures and source SHA-256
+hashes are in the inventory. Immutable evidence is in the
+[five strict checks](ALEXANDER_BFK_INCOMING_CUT_STRICT.json),
+[three real builds](ALEXANDER_BFK_INCOMING_CUT_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_INCOMING_CUT_VERIFY.json) and
+[verbatim full-gate log](ALEXANDER_BFK_INCOMING_CUT_VERIFY.log).
+The full-gate log SHA-256 is
+`604f310f7ab589d0d54883977a9193a245cb4f458114c71563663e12d79cb9c6`.
+These checks certify the displayed earlier-cut event, gate and physical
+reduction statements, not the unresolved full incoming-history interface.
+
+Current handoff: the constructed reduction is at `U < T`, NOT a semantic
+reduction of the entire history on `[0,T]`. In particular it is not substituted
+for `Definition43HistoryReductionWitness` at `T`, whose extension must agree
+with the full supplied history. If the original trajectory collides at `T`,
+its own closed reduction at `T` necessarily contains that event, whereas the
+incoming word does not. An incoming-only admissible continuation agreeing
+on `[0,T]` but not performing that terminal reflection is a possible next
+construction; it has NOT been built or assumed here. Source C-reduction for
+arbitrary incoming histories, the first-band and exact layer-boundary cases,
+printed governing-rule correspondence, and atom-versus-particle-line count
+semantics remain OPEN. The zero-layer oracle is not repaired by silently
+reindexing the band or changing `tau`. Full supplied-TeX closure is not claimed;
+the ordinary closed-null consumer remains proved. Automatic continuation is
+active, locked sources and protected parallel work are unchanged.
+
+A concrete UNPROVED next route is now available. At the constructed free
+cut `U < T`, continue the actual phase by the literal free shear for all
+later times. The proved incoming-endpoint flight lemmas should identify this
+continuation with the original history THROUGH `T`, while its velocity is
+continuous at `T` even if the original path reflects immediately afterwards.
+To reuse the physical reduction constructor without a replacement certificate,
+construct every field of a modified certificate whose governing property is
+the original one strictly before `T` and false from `T` onwards. Local germ
+agreement before `T`, the genuine free tail, the finite incoming carrier and
+literal history equality are the necessary proof obligations. Such a
+certificate is NOT presently constructed. If proved, its unchanged incoming
+word can extend to `T + 1` with no new event and feed the existing closed
+reduction builder at `T` itself, including positive-band lower boundaries.
+This route still would not resolve the refuted zero-layer first-band oracle
+or arbitrary truncated source-molecule construction by itself.
+
 ### Raw closed-null ordinary consumer after `bd48536`
 
 The open invariant nonsimultaneous quotient checkpoint is committed and pushed
