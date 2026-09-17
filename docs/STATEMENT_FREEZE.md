@@ -23386,6 +23386,148 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 491: literal restriction edge order and all physical possible pairs (2026-09-16)
+
+Base: verified C490 `2e616b9d666e277be745b2ac334b0ddabbbfd138`.
+The user resumed autonomous work after the completed GitHub synchronization.
+This checkpoint removes the physical raw-edge/order and ALL possible-pair
+carrier gap, not the later external-root/selection or multiplier gap.
+
+Source: COMPLETE Definitions 3.1--3.11, printed pages 25--29, and COMPLETE
+Definition 5.7 / Proposition 5.10, pages 41--47. The first source fixes serial
+incidence, particle lines, complete components and empty one-edge lines.
+Proof part 1 fixes every cross-cluster possible raw-edge pair, not merely
+pairs already supporting O-atoms. Part 4, visually checked on page 46,
+orders by the original first label, second label, first edge position and
+second edge position, with descendant < ancestor. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+ComponentRestrictionEdgeOrder proves serial-step and strict transitive-order
+preservation/reflection through the ACTUAL retained-edge equivalence.
+Source retention is constant along a serial path, so every predecessor of
+a retained edge survives. An explicit predecessor-fiber equivalence then
+proves exact edge-position equality, including empty one-edge lines.
+No intermediate-edge coverage or order-preservation premise is assumed.
+
+ComponentRestrictionCanonicalPairs keeps a proper restriction's sparse
+ORIGINAL physical labels. Such a restriction is not falsely packaged as a
+full [N] base. The generalized labeled possible-overlap carrier has an
+explicit identity equivalence with the existing full-base carrier.
+Its all-pair equivalence has a literal inverse and identifies the local
+carrier with the independently specified original fiber where BOTH raw
+edges survive. Distinct complete-component ownership is preserved and
+reflected through the actual component equivalence. This is not an O-atom
+witnessed-pair subset, a range-defined fiber, or a cardinality surrogate.
+Complete components coincide with clusters here only on C-molecules;
+the general labeled helper does not assert this for arbitrary O-molecules.
+
+ComponentRestrictionPossibleOverlapOrder preserves all four key coordinates
+and strict comparisons through that SAME all-pair decoder. The full-base
+key and order bridges are literal identities. No competing global order
+instance is installed on the definitionally identical full-base carrier.
+The actual canonical restriction consumers discharge primitive label-map
+laws using inherited labels and construct their restriction realization;
+they require no new alignment, coverage or ordering assumption.
+
+Frozen production sources (C1485/C1486 byte-identical; C1487 changes ONLY its
+two scratch imports to the corresponding production imports):
+
+- `Boltzmann/Molecule/ComponentRestrictionEdgeOrder.lean`: 202 lines / 9622 bytes;
+  SHA256 `798987412c149ac4731f6a706802473901781dbc1e39bd67e2d2a1cb8762624d`;
+  six public theorems, one equivalence definition and one private theorem.
+- `Boltzmann/HardSphere/ComponentRestrictionCanonicalPairs.lean`: 201 lines /
+  10182 bytes; SHA256
+  `e5b30d5dccfb2878590e02cd30e402d9a1cc29a79edc44371de621f81526ed25`;
+  four public theorems, four definitions and one explicitly registered abbrev.
+- `Boltzmann/HardSphere/ComponentRestrictionPossibleOverlapOrder.lean`:
+  191 lines / 9882 bytes; SHA256
+  `4782b1ccf4935c9306b5e877b76cc46b69fd2824022d4d06f9e489557ec4f1f3`;
+  six public theorems and two definitions. Final C1487 scratch SHA256:
+  `4d5f0e99c85bd8f08b5065a1ec4dc464865bbd488e4e43168f6dd185d0e3f854`.
+
+Total: 594 production lines / 29686 bytes, 24 public declarations
+(16 theorems, seven definitions and one abbrev), one private helper.
+Exact public names, appended once in source order to both registries:
+
+- `Boltzmann.Molecule.ComponentRestrictionRealization.serialNext_iff`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.edge_mem_iff_of_edgePrecedes`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.edgePrecedes_iff`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.edgePrecedes_iff_source`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.edgePredecessorEquiv`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.edgePosition_map`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.edgePosition_eq_source`
+- `Boltzmann.HardSphere.Definition510LabeledPossibleOverlap`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapEquivFullBase`
+- `Boltzmann.HardSphere.componentRestriction_edgeLabel_source`
+- `Boltzmann.HardSphere.definition57CanonicalPairEquivSelectedSource`
+- `Boltzmann.HardSphere.definition57CanonicalPairEquivSelectedSource_val`
+- `Boltzmann.HardSphere.componentRestriction_edgeComponents_ne_iff`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapEquivSelectedSource`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapEquivSelectedSource_val`
+- `Boltzmann.HardSphere.definition510CanonicalRestrictionPossibleOverlapEquiv`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapOrderKey`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapOrderKey_fullBase`
+- `Boltzmann.HardSphere.Definition510LabeledPossibleOverlapPrecedes`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapPrecedes_fullBase_iff`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapOrderKey_eq_selectedSource`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapPrecedes_iff_selectedSource`
+- `Boltzmann.HardSphere.definition510CanonicalRestrictionPossibleOverlapOrderKey_eq`
+- `Boltzmann.HardSphere.definition510CanonicalRestrictionPossibleOverlapPrecedes_iff`
+
+Final scratch strict sessions ROOT32844, ROOT2480 and ROOT76720 actually
+reaped exit 0 with empty logs. The first C1486 attempts exposed an omitted
+proof-only section parameter and a nested-subtype elaboration issue; both
+were resolved without changing the statement. The first C1487 canonical
+consumer hit the default elaboration limit; explicit source/target/selection
+arguments removed the ambiguity with NO resource increase. The COMPLETE
+current-main plus all-three-scratch union ROOT7706 actually reaped exit 0,
+auditing every one of the 24 declarations. Its only axioms are propext,
+Classical.choice and Quot.sound. Independent full-source/direct-API reviews
+and final-delta QA passed. All strict runs use trust zero, warnings as
+errors, autoImplicit false and default resources.
+
+Next construct the exact external-root adapter: local physical root labels
+remain P intersect [s], not intrinsic root lines or a compressed [s_local].
+Then connect the physical local graph/order/root data to the already proved
+generic selected regimes and local AL-prime equivalences, before proving
+actual local-factor naturality. C1488 is an independent ignored next-cycle
+draft and is excluded from this production freeze.
+
+Selection-algorithm/root-priority transport, physical multiplier/operator
+factorization (5.14)/(5.59), P5.16, weighted (5.88), general Case-2 locality,
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1 remain
+open. Preserve all Section 11/12, Claude, Fable and external worker paths
+and the protected work-split change. The original ten-minute heartbeat is
+reactivated, without a duplicate. No new push, reset or branch deletion.
+
+### Completed production and stable-index verification
+
+All three production modules and the umbrella passed strict compilation
+inside ROOT52357. Its final audit command initially imported the OLD umbrella
+object because the plain umbrella check did not write an object; that command
+failed and is not counted as a passing receipt. The full build regenerated
+the umbrella, and the fresh tracked strict audit then passed in ROOT55410.
+Final after-build strict umbrella/object ROOT38237 actually reaped exit 0
+with an empty log. No source, statement or resource setting changed.
+
+ROOT55410 actually reaped exit 0 for ALL ten gates on unchanged staged tree
+`d69d5d6bb68bc2e6b0a551358d2beffa4b6079a4`: 11400 build jobs, 2744 modules,
+2745 trust-scanned files, 5710 internal import edges, 17753 public axiom-audited
+declarations and 19906 blueprint declarations. English checks cover 26 files;
+link checks cover 389 files and 412 local links. The absent Examples target
+was explicitly skipped, not claimed compiled. The log ends with
+All local verification checks passed.
+Full gate log SHA256:
+`dd1f146f9218e68108d8b2d7b1014a73e230446679e0c356f571551cab12bc76`.
+The 24-public complete-current-main union log SHA256:
+`1137c17df02f45dd625a26b0b13e146f50d8db16b298112d8c40d6810ae1d871`.
+
+Independent immutable-ten-blob packet QA passed: exact hashes, registration,
+import-only promotion, identical ledger sections and preserved history.
+Only these receipt suffixes and the current handoff receipt are updated after
+the gate freeze; final saved-blob delta QA is required before the local commit.
+The protected split remains the sole unstaged tracked change.
+
 ## CYCLE 490: total PAPER multipliers on actual local component volume (2026-09-16)
 
 Base: `56db1bd97e8d067aa890243cb6e379c2f59c6f8d`, the independently
