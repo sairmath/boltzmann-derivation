@@ -7,6 +7,36 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C506 starts from verified C505 `c436ae3`. Seven modules now cover
+ORIGINAL mixed C/O complete component restrictions: exact four-port
+presentation/state pullbacks, regular-contact and separate printed/radial
+flux covariance, strict time-domain equivalence over ALL actual parts,
+complete atom-factor products, and a measurable full-state coordinate
+equivalence. Actual edge/atom partitions are proved, not assumed.
+All strict endpoints and parent relations, empty parts and empty-line
+edges remain. Fixed-end phases stay in the all-edge reader carrier.
+
+All seven final scratches and first current-main union passed strict
+checks at default budgets, with independent full-source and reversible
+proof-delta QA. Exact production/full-gate receipts follow actual completion
+in the three ledgers. Dependent-index and coercion elaboration repairs did
+not change statements or relax verification.
+
+Next: actual fixed-bottom singular regular-kernel component product via
+the existing exact zero/Dirac formulas and a derived bottom-phase chart.
+Pointwise contact/domain equivalence does not imply measure equality.
+Include every bottom and empty end and preserve the actual zero mass.
+
+Independent local target-C oracle acceptance and identification of the
+original supplied associated flow remain open. Canonical-word reductions
+do not classify arbitrary oracle views. Even outsideAmbient restriction
+needs semantic care; structural sentinel preservation is not a proof.
+Full (5.14)/(5.59), P5.16 and Theorem 1 are not closed. Keep first-band
+and terminal obstructions, protected edits and external worktrees.
+Same active ten-minute heartbeat; local commits only, no new push.
+
+## Previous operational frontier: C505 (2026-09-17)
+
 C505 starts from verified C504 `e398f5d`. Six modules prove the SAME
 actual-word restriction on clipped positive Footnote-6 bands, exact
 compatibility of EXISTING reduction piece/event maps, arbitrary-state
@@ -34,7 +64,7 @@ Preserve positive-band, first-band and terminal boundaries. Full
 edits and external worktrees remain untouched. Same active ten-minute
 heartbeat; local commits only, no new push.
 
-## Previous operational frontier: C504 (2026-09-17)
+## Historical operational frontier: C504 (2026-09-17)
 
 C504 starts from verified C503 `201d6c6`. The independently constructed
 ambient and projected canonical collision WORDS now have a COMPLETE
