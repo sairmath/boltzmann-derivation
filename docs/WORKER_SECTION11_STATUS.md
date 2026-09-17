@@ -1,6 +1,6 @@
 # Section 11 worker status
 
-## Current status: outside Four bound pending full verification; original 11.24 open (checkpoint 065)
+## Current status: actual outside Four bound verified; original 11.24 open (checkpoint 065)
 
 ### Checkpoint 065: Four counts of the same global actual outside runs
 
@@ -57,15 +57,33 @@ of H. No original empty components are silently discarded; identifying
 all original M atom components with complete edge components would still
 require the original no-empty premise.
 
-### Checkpoint 065 validation status
+### Checkpoint 065 verification
 
-The final per-file strict compilation, independent reviews, declaration
-integration and frozen-commit full verification are being recorded in the
-external checkpoint-065 packet. Results below will be updated after the
-full check completes. General Proposition 10.4 and the original 11.24
-coefficient-one bound remain separate, unproved obligations. Model II/III
-actual complete-molecule semantics and the global labeled integral/initial-
-link packaging also remain unclaimed.
+All nine new production files passed `--trust=0`, `-DwarningAsError=true`
+and `-DautoImplicit=false`, with zero diagnostics. The 49 new explicit
+public names are in both registries; previous contents remain exact prefixes.
+The complete Toy inventory has 496 modules and 2545 public names. The
+cumulative strict record since the authorized synchronization covers 107
+files and 435 declarations; every source and zero-diagnostic log hash was
+rechecked. Two independent reviews passed the original component maps,
+full-component injection, complete-edge equivalence and actual Four bound.
+
+Full `scripts/verify.sh` passed all ten stages on frozen integration commit
+`dcb40e96f5bef76d51a9423e60fb7ac7f8eae612` in 145.958 seconds.
+Verification log SHA256:
+`a9863931af4181f49d01f19522d09c9dc2e4097299c56e850d22cc0db7c73171`.
+The audit checked 2809 Lean files, 2808 imports, 5882 internal dependency
+edges, 17918 axiom-audited declarations and 20071 blueprint declarations.
+Only Classical.choice, Quot.sound and propext occur in the audited axioms.
+The external checkpoint-065 packet records exact commands, source and
+public-declaration inventories, reviews and the frozen verification.
+This post-verification commit changes only this status document.
+
+General Proposition 10.4 and the original 11.24 coefficient-one lower
+bound remain separate, unproved obligations. The outside Four component
+bound is now proved. The next actual-operation bridge is Model III on its
+same supplied two-phase run; Model II and the global labeled integral /
+cross-output initial-link packaging remain unclaimed.
 
 
 ### Checkpoint 064: actual upper UP and saved lower DOWN with a common source
