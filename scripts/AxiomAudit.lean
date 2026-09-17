@@ -18407,3 +18407,6 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelII_exists_weighted
 #print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelIPlus_exists_weighted
 #print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelI_exists_weighted
+
+-- Section 11 Quantitative layer selection on the original counted carriers.
+#print axioms Boltzmann.Molecule.LabeledMolecule.toy_proposition1124_of_exactF

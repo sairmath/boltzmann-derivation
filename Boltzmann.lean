@@ -1984,6 +1984,7 @@ import Boltzmann.Molecule.Cutting.ToyLayerPairedSubcarrier
 import Boltzmann.Molecule.Cutting.ToyLayerPaperStatement
 import Boltzmann.Molecule.Cutting.ToyLayerPaths
 import Boltzmann.Molecule.Cutting.ToyLayerProposition
+import Boltzmann.Molecule.Cutting.ToyLayerProposition1124Closure
 import Boltzmann.Molecule.Cutting.ToyLayerPropositionTemporal
 import Boltzmann.Molecule.Cutting.ToyLayerRoots
 import Boltzmann.Molecule.Cutting.ToyLayerRouteObstruction
