@@ -23386,6 +23386,26 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## Worker integration: actual joint collision histories (2026-09-16)
+
+Confirmed delivery `dbbb5b0a99771574a5f92c8f589e69d937da527e` is integrated
+on verified C488 `8cb31c8`: six unchanged proof modules, 42 exact public
+declarations. Independent source review accepts the OLD joint event
+time/pair/count task relative to the existing Alexander input/context.
+Initial-AE all-query representative agreement, product-null endpoints and
+separate time-zero results retain their distinct quantifier orders.
+The incoming/outgoing full-state event-mark task is not delivered.
+
+Exact source hashes, declaration census and the unchanged input boundary
+are frozen in [the integration audit](WORKER_INTEGRATION_20260916.md).
+Strict trust-zero compilation and the full stable-index gates are required
+before commit; final actual receipts belong to the merge commit.
+The other confirmed old delivery `050b05d` follows separately. The user
+clarified that the two later proposed tasks were not received; do not mark
+them as worker completions or failures. Main's C1481--C1483 ignored
+prototypes and all protected external work remain outside this merge.
+No push or branch deletion.
+
 ## CYCLE 488: recomputed local AL-prime sigma equivalences and owner products (2026-09-16)
 
 Base: `fe6996d21cc09fc97a0e0a16f6126cc63c3d0237` (verified C487).
