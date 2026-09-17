@@ -1,5 +1,55 @@
 # Progress log
 
+## 2026-09-16: genuine closed maximal-piece and collision-event equivalences
+
+Starting from pushed checkpoint `3c12563`, incoming interval coverage and
+actual shared-time maximality first construct the literal edge/segment
+bijections. Same-piece horizon transport now extends them to the ORIGINAL
+closed-horizon maximal-piece carrier, including outgoing terminal germs.
+Actual free flight on `(T,S]` proves relevance at the old horizon; conversely
+closure relevance at `T < S` supplies an actual incoming time below `S`.
+The concrete prescribed rule's proved finite collision set supplies the
+later horizon and gap, not an extra certificate field. One capstone derives
+the actual word, source parse and both closed event and segment equivalences
+at every observation. Actual particles, global time sets, incoming values,
+zero-time anchors, unordered collision pairs and temporal sides are retained.
+The same capstone retains strict parent-event chronology and same-line
+physical-particle identity, derived through actual member-edge owners.
+No terminal collision-freedom, count matching or realization premise is used.
+This is an unlayered physical realization, not a complete topological
+reduction. Observation layers, initial-link/source comparison, printed
+governing-rule identity and atom-count versus particle-count semantics
+remain OPEN. Full supplied-TeX closure is not claimed; the heartbeat continues.
+
+All eight new modules, the umbrella and the complete axiom audit pass
+unchanged-byte strict trust-zero, warnings-as-errors, autoImplicit-false
+compilation (ten checks), and all eight individual real builds pass.
+The 40 new public declarations are registered exactly once in the
+340-module, 1,906-declaration task inventory. The unchanged full gate exits
+zero in 271.781 seconds: 10,385 build jobs, 1,730 trust-scanned files,
+11,131 axiom-audited declarations and 13,284 blueprint declarations.
+Only the three permitted standard axioms occur. The absent optional
+Examples target is explicitly skipped. Immutable evidence and exact source
+hashes are retained in the source/handoff and declaration records. The
+remaining observation-layer and source-rule obligations are unchanged.
+
+## 2026-09-16: genuine incoming maximal-segment and physical-piece equivalence
+
+Starting from pushed checkpoint `3c12563`, actual time-slot coverage now
+exhausts every observation of every original particle by its own named edge
+piece. Real initial, consecutive, final and vacant flight intervals identify
+their selected pieces by same-side or shared-time maximality. Conversely
+every named piece contains an actual time in `[0,T]`. Any global maximal
+physical piece with such a time therefore equals one constructed image.
+This proves a genuine bijection with the explicitly named incoming carrier,
+not the larger closure-only closed-horizon carrier. The proved C-only prefix
+property transports it to the literal maximal ov-segments, retaining every
+member edge's owner, temporal ports and actual collision participation.
+The concrete physical certificate supplies its word, parse and equivalence;
+none of them is a new premise. Closed-terminal piece transport, observation
+layers and printed governing-rule identification remain OPEN. Full supplied
+TeX closure is not claimed and the heartbeat remains active.
+
 ## 2026-09-16: actual named-edge embedding into maximal physical flights
 
 Starting from pushed checkpoint `54eb40e`, literal traversal constructors

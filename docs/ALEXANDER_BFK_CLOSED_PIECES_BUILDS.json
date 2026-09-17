@@ -1,0 +1,106 @@
+[
+  {
+    "module": "AlexanderIncomingClosedPieceEquiv",
+    "sha256": "31b59bcbfc02af08de727e9d6e4966980c5fdad7509ce140daede679ebdf744b",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderIncomingClosedPieceEquiv"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "2d045f14b214452d17be4d70db7aed514521e481b34ca3b83d2c8d65a1fe664b"
+  },
+  {
+    "module": "AlexanderIncomingEdgeEquiv",
+    "sha256": "07f62b986351a8038150f70292dbcc4a664105d8cca70be881037b6b7b2eed96",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderIncomingEdgeEquiv"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "199eb1f9f726b84f3e8b4d611f1f48bac7912fc9cc159d1dfa5b1311deef02c3"
+  },
+  {
+    "module": "AlexanderIncomingSegmentEquiv",
+    "sha256": "b1f4e9d9bb7e93c758b6815f8981a8dc8560ae6dc882b6fc424a2ccfb0946d21",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderIncomingSegmentEquiv"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "897debb56a191651353998e767c589857e7378e283f5a24d048b7a41e39e2f9a"
+  },
+  {
+    "module": "AlexanderIncomingTimeSlots",
+    "sha256": "2777aceabba5d804ef670567d6bad344e3786cb479a4f9976c3b37a283f6a363",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderIncomingTimeSlots"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "f64d5baa932b99d26f8c1458989f125e47f0b8ddf9c5860342c631f621c12d30"
+  },
+  {
+    "module": "AlexanderMaximalPieceHorizon",
+    "sha256": "6e3b3d3d0fd5666e13ce54d91f4d34ad7e02d2825417c73f051fac171a9bd970",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderMaximalPieceHorizon"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "497e35841faf840b3d2a3676cb9a5165cd0db7fd0e0b20f87909ca5dd9283792"
+  },
+  {
+    "module": "AlexanderPrescribedClosedPhysicalPrefix",
+    "sha256": "baa1835e8cb66137a8a125998bb26ac7a2b70826a09647def1fbad92e058891d",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPrescribedClosedPhysicalPrefix"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "0bc3c85b9e6143fab63f81b3daa6d74f028264340b694e271ce3e2de3ec9d064"
+  },
+  {
+    "module": "AlexanderPrescribedEdgeCoverage",
+    "sha256": "67146a21bfbc632641796d841c9a851d3aac0e0a105fd160abed0ea752894388",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPrescribedEdgeCoverage"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "cde797550a678f48b2ba604d109f8443a1489375a6c6e267e663a52ebf9f92a1"
+  },
+  {
+    "module": "AlexanderPrescribedEdgeIntervals",
+    "sha256": "de258185e33d460fb6eddcdfc859d591d241e2ae9f8f04a76d0cbb178ba08462",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPrescribedEdgeIntervals"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "ee0387109c0fa96ada3c372ea5beb4d5bd4616f3097deb77a664e58afd261c14"
+  }
+]
