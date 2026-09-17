@@ -18234,3 +18234,17 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.toyCutState_thirtyThree
 #print axioms Boltzmann.Molecule.MoleculeData.toy_wholeElementary_moleculeComponent_unique
 #print axioms Boltzmann.Molecule.MoleculeData.toy_wholeElementary_moleculeComponent_card
+
+-- Section 11 actual Model I plus outputs and literal UP replay.
+#print axioms Boltzmann.Molecule.RawIncidence.toyCutMainActions_remainder_empty_of_fold
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelIPlus_actual_outputs
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelIPlus_actual_components
+#print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelIPlus_exists_complete_actual
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelIPlus_actual_good_outputs
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutUp_actual_outputs
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutUp_actual_components
+#print axioms Boltzmann.Molecule.RawIncidence.toyCutOutput_count_eq_of_nonempty_entries
+#print axioms Boltzmann.Molecule.RawIncidence.UpStep.toyCut_exists_mainAction
+#print axioms Boltzmann.Molecule.RawIncidence.ToyUpRun.toyCut_exists_mainActions
+#print axioms Boltzmann.Molecule.RawIncidence.ToyUpRun.toyCut_outputs_goodThirtyThree
+#print axioms Boltzmann.Molecule.RawIncidence.ToyUpRun.toyCut_outputs_shapes

@@ -1740,6 +1740,7 @@ import Boltzmann.Molecule.Cutting.ToyCrossBounds
 import Boltzmann.Molecule.Cutting.ToyCrossCapacity
 import Boltzmann.Molecule.Cutting.ToyCrossCount
 import Boltzmann.Molecule.Cutting.ToyCrossEffects
+import Boltzmann.Molecule.Cutting.ToyCutActionsRemainder
 import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
 import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
 import Boltzmann.Molecule.Cutting.ToyCutExecution
@@ -1773,6 +1774,9 @@ import Boltzmann.Molecule.Cutting.ToyCutMainSource
 import Boltzmann.Molecule.Cutting.ToyCutModelIActual
 import Boltzmann.Molecule.Cutting.ToyCutModelIComplete
 import Boltzmann.Molecule.Cutting.ToyCutModelIGoodness
+import Boltzmann.Molecule.Cutting.ToyCutModelIPlusActual
+import Boltzmann.Molecule.Cutting.ToyCutModelIPlusComplete
+import Boltzmann.Molecule.Cutting.ToyCutModelIPlusGoodness
 import Boltzmann.Molecule.Cutting.ToyCutMolecule
 import Boltzmann.Molecule.Cutting.ToyCutOperation
 import Boltzmann.Molecule.Cutting.ToyCutOperationCarriers
@@ -1808,6 +1812,11 @@ import Boltzmann.Molecule.Cutting.ToyCutStatePortMaps
 import Boltzmann.Molecule.Cutting.ToyCutStateReaders
 import Boltzmann.Molecule.Cutting.ToyCutStateShapes
 import Boltzmann.Molecule.Cutting.ToyCutStateTransition
+import Boltzmann.Molecule.Cutting.ToyCutUpActual
+import Boltzmann.Molecule.Cutting.ToyCutUpCountTransfer
+import Boltzmann.Molecule.Cutting.ToyCutUpEncoding
+import Boltzmann.Molecule.Cutting.ToyCutUpGoodness
+import Boltzmann.Molecule.Cutting.ToyCutUpShapes
 import Boltzmann.Molecule.Cutting.ToyCutVariables
 import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
 import Boltzmann.Molecule.Cutting.ToyDetachedCrossData
