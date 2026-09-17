@@ -1,6 +1,6 @@
 # Section 11 worker status
 
-## Current status: Model III actual bridge pending full verification; original 11.24 open (checkpoint 066)
+## Current status: Model III actual bridge verified; original 11.24 open (checkpoint 066)
 
 ### Checkpoint 066: the same Model III run on actual complete molecules
 
@@ -46,19 +46,38 @@ remain explicit, as do the exact model assumptions, including NoTwo and
 positive rho. No extra upper-incidence premise is added.
 
 This closes the Model III actual-operation bridge under those displayed
-source assumptions, once the frozen verification below passes. It does not
+source assumptions, with the frozen verification below. It does not
 prove general Proposition 10.4, the original Proposition 11.24 coefficient-
 one cross-bond bound, Model II actual composition, a global labeled integral
 identity or cross-output initial-link reconstruction.
 
-### Checkpoint 066 validation status
+### Checkpoint 066 verification
 
-Final strict compilation, public-declaration integration, independent
-source/reader reviews and frozen-commit full verification are being recorded
-in the external checkpoint-066 packet. Results will be filled in after the
-full check completes. The next operation work is Model II: preserve its
-supplied 3COMPUP trace and connect the lower free D execution and upper
-saved fixed U execution through the same actual first cut.
+All six new production files passed `--trust=0`, `-DwarningAsError=true`
+and `-DautoImplicit=false`, with zero diagnostics. Their 11 new explicit
+public declarations are in both registries, whose previous contents remain
+exact prefixes. The complete Toy inventory has 502 modules and 2556 public
+names. The cumulative strict record since the authorized synchronization
+covers 113 files and 446 declarations; every source and strict-log hash was
+rechecked. Independent output and reader reviews passed on the final frozen
+source hashes, including the support-wide Definition 9.4 quantifiers.
+
+Full `scripts/verify.sh` passed all ten stages on frozen integration commit
+`fdfb809b597630a0ebc30165e017744974fd0d5a` in 144.885 seconds.
+Verification log SHA256:
+`9aed3ce6cbd4047f896eb53b297365c87804d8da7343ceb85fb49abb653cd658`.
+The audit checked 2815 Lean files, 2814 imports, 5906 internal dependency
+edges, 17929 axiom-audited declarations and 20082 blueprint declarations.
+Only Classical.choice, Quot.sound and propext occur in the audited axioms.
+The external checkpoint-066 packet records exact commands, source and
+public-declaration inventories, two independent reviews and full verification.
+This post-verification commit changes only this status document.
+
+The next operation work is Model II: preserve its supplied 3COMPUP trace
+and connect the lower free D execution and upper saved fixed U execution
+through the same actual first cut. General Proposition 10.4 and the original
+Proposition 11.24 coefficient-one bound remain separate unproved obligations.
+Global labeled integral and cross-output initial-link packaging are unclaimed.
 
 
 ## Verified checkpoint 065: actual outside Four bound; original 11.24 open
