@@ -19627,6 +19627,134 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 495: unique actual regimes and independent-choice AL-prime locality (2026-09-16)
+
+Base: verified C494 `baf9760295726fb4604b281c0285df626c411eb8`.
+Three modules eliminate the chosen-regime gap left explicitly in C494 and
+give exact Case-1 AL-prime locality at independently chosen original and
+local forest regimes. No algorithm-alignment or certificate-equality premise
+is added.
+
+Source: COMPLETE Definition 5.7 / Proposition 5.10, printed pages 41--47,
+especially the first oversized root, final discovered cluster/parent and
+all six page-47 forbidden clauses. Full-context and direct-API reads
+preserve original orders, rank Lambda - 2 and the original 2 <= Lambda.
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+RootedPenroseRegimeUnique proves actual Case-2 boundary field uniqueness:
+the first oversized root is unique; discoveryIndex injectivity on the
+actual non-root component fixes the last cluster; actual root distance
+fixes q0; least-parent uniqueness fixes o0. Remaining fields are proofs.
+Case 1 and Case 2 are disjoint by actual component size < Lambda versus
+= Lambda. Two proved Subsingleton instances express AT MOST ONE boundary
+or regime; they assert NO existence for an arbitrary forest. Actual
+IsForbidden and forbiddenSet are independent of the regime witness, and
+the existing selectionForestRegime agrees with any actual same-forest regime.
+
+RootedPenroseCarrierChosenRegime applies this uniqueness to independently
+computed source and target SelectionForest values. Their underlying forest
+indices agree through the exact C494 edge map. Thus independently chosen
+range witnesses need NOT be aligned: their actual regimes agree with the
+proved transported regime. The actual target forbidden set and AL-prime,
+including its independently computed discardedInternalEdges, then have
+exact membership and finite-set map identities.
+
+RootedPenroseInducedChosenRegime now proves locality for actual original
+and CONSTRUCTED inducedSelectionForest values, not supplied local range
+inhabitants. Under original F-connectivity closure of the retained region,
+original all-root Case-1 smallness and 2 <= Lambda, independently chosen
+regimes reduce by proved uniqueness to the genuine Case-1 regimes. The
+existing component-closed locality theorem gives exact local membership;
+forgetting ONLY endpoint-membership proofs maps the local actual AL-prime
+onto original actual AL-prime filtered to internal edges. This is a literal
+set identity and does not infer termwise facts from a product identity.
+
+Frozen sources: C1504 is byte-identical. C1506 and C1507 change ONLY the
+C1504 scratch import to its production path; statements and proofs match.
+
+- `Boltzmann/Combinatorics/RootedPenroseRegimeUnique.lean`: 161 lines / 7076 bytes.
+  Production SHA256 `9e1dafd0f31690ef7cb674f9de937a9d47c0a4c7b8c01c345aa831e6e712e930`.
+  Final scratch SHA256 `9e1dafd0f31690ef7cb674f9de937a9d47c0a4c7b8c01c345aa831e6e712e930`.
+- `Boltzmann/Combinatorics/RootedPenroseCarrierChosenRegime.lean`: 98 lines / 5191 bytes.
+  Production SHA256 `56f017caf728f1b45699ae675359b4c77bf39be410e19d2e95122a35d6501744`.
+  Final scratch SHA256 `be12674b4af6be849682ab5f58578a6704dee3178f2a24fec0d71f360425d759`.
+- `Boltzmann/Combinatorics/RootedPenroseInducedChosenRegime.lean`: 102 lines / 5292 bytes.
+  Production SHA256 `4f60cf6a3bf69c0fd4211e700a9b76e7ce3f1c15ffab0912f5ee1a1ae0845c04`.
+  Final scratch SHA256 `e2e341e742a909d26f27e87367e78d98f60a19c828dcde2cb81e7740eac09f71`.
+
+Total: 361 production lines / 17559 bytes; 17 source-level public
+declarations (15 theorems and two proved Subsingleton instances), no private
+helpers. Exact names appended once in source order to BOTH registries:
+
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ForbiddenCase2Data.r0_eq`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ForbiddenCase2Data.lastCluster_eq`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ForbiddenCase2Data.q0_eq`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ForbiddenCase2Data.o0_eq`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ForbiddenCase2Data.unique`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.ForbiddenCase2Data.instSubsingleton`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.forbiddenRegime_unique`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.instSubsingletonForbiddenRegime`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.isForbidden_regime_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.forbiddenSet_regime_eq`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.selectionForestRegime_eq`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.selectionForestRegime_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.forbiddenSet_selectionForestRegime_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_penroseAllowedPrime_selectionForestRegime_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.penroseAllowedPrime_selectionForestRegime_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_penroseAllowedPrime_inducedSelectionForest_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.penroseAllowedPrime_inducedSelectionForest_map`
+
+Final strict scratch runs ROOT72323 (C1504), ROOT53517 (C1506) and
+ROOT55035 (C1507) actually exited 0 with empty logs. C1507's first attempt
+hit only dependent chosen-regime rewrite matching; applying the more
+general proved forbiddenRegime_unique at the same actual regime avoided
+that elaboration boundary with no statement change. Complete current C494
+plus all three final scratches passed union ROOT31678 (actual exit code 0),
+printing all 17 declarations with only permitted standard axioms.
+Independent complete-source/direct-API and final-delta QA passed.
+Every strict check uses trust zero, warnings as errors, autoImplicit false
+and default resources.
+
+Next instantiate these exact results on independently reconstructed physical
+local molecules, then compose the actual physical forest equivalence with
+the genuine Case-1 induced forest above. The separate ignored C1505
+physical-selection draft is NOT included: its actual selection equality
+already checks, but constructing the large selected-forest equivalence
+hit default elaboration whnf limits. Explicit type/instance normalization
+is being tested without raising resources, weakening claims or altering
+the physical graph definitions. C1508 remains a later physical consumer.
+
+Full-carrier renaming is not deletion of an earlier oversized component.
+General Case-2 restriction locality, actual local dynamical factor equality,
+operators (5.14)/(5.59), P5.16, weighted (5.88), arbitrary-subcollection BFK,
+counted initial reflection and Theorem 1 remain open. Original physical
+realization/boundary inputs remain explicit. Preserve worker worktrees and
+the protected work-split edit. Same active ten-minute heartbeat; no push,
+reset, branch deletion or duplicate automation.
+
+All three production modules and the generated umbrella passed explicit
+strict compilation, writing fresh oleans (ROOT5034, actual exit code 0,
+empty log). Current-main/all-three union ROOT31678 actually exited 0 and
+audited every public declaration, including both proved instances, with
+only propext, Classical.choice and Quot.sound. Union log SHA256:
+`290ab83cf97e8b3505c0c7504eb05d1c245ef8f1e1e8589a98b1e500b73c0739`.
+
+Frozen stable-index tree
+`2eb85564d5499bf050dcfa65c668a68a1393816c` passed independent immutable
+packet QA and the complete ten-check verification (ROOT68381, actual exit
+code 0): 11419 build jobs, 2763 umbrella/import-layer modules, 2764 trust
+files, 5748 internal edges, 17905 axiom-audited declarations, 20058 blueprint
+declarations, 26 English documents and 389 linked files / 412 local links.
+The absent Examples target was explicitly skipped, not claimed compiled.
+Generated and dependency-file cleanliness passed. Full-gate log SHA256:
+`6400af6dab8ab89695ea0d452fd9caf12b532afbfc5171e829baa267158bf274`.
+
+Post-build umbrella strict ROOT17444 actually exited 0 with an empty log.
+Only these identical ledger receipts follow the frozen gate tree; no Lean,
+registry or generated-file change follows verification. Protected work-split
+content remains unchanged and unstaged. Checkpoint local only, no push.
+
 ## CYCLE 494: actual selection, six forbidden clauses and AL-prime under carrier renaming (2026-09-16)
 
 Base: verified C493 `a8bc4db95386e0c382813aa7c97f057e4d9f27e5`.
