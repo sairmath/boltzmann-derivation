@@ -1,0 +1,54 @@
+[
+  {
+    "module": "AlexanderScatteringCompletion",
+    "sha256": "aad6f5a0e7e036242a124f38ad3ee9bef683d4ebc16101bde5be231abe7a5cd8",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderScatteringCompletion"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "7380101c3b92948dc4f555ac3ee0f192524f9b8567965317889263b0b9d8c435"
+  },
+  {
+    "module": "AlexanderScatteringFreeEndcaps",
+    "sha256": "f5fad01ad05750156e0df703def4b8e124d4b9399e10a035af9adc4de168aec1",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderScatteringFreeEndcaps"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "4df87c45bacef4220a0c610cc2bc33b59e5c524e004daf538fd84bb628d3c653"
+  },
+  {
+    "module": "AlexanderScatteringQuotientDomain",
+    "sha256": "a34c0b92404779ed67219f209c30a9c60ce1cfdc91898cb1f66d38072a683447",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderScatteringQuotientDomain"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "719067b97a420539297d995fb9a0f587d1ed33ba162a163e0c49c1a56d002065"
+  },
+  {
+    "module": "AlexanderScatteringQuotientRealization",
+    "sha256": "682f86990d3c7570ce3c2f26480c4285b75a4dd35447d13c422e20fc898dd6c8",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderScatteringQuotientRealization"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "7ec76513acf5fea1a02a44f53b1cff3c0d1126a5d38df205347a5db5cd8297fe"
+  }
+]

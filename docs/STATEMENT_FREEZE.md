@@ -19,6 +19,29 @@ open. The old narrower scope exclusion no longer exempts this interface.
 Its exact source meaning must be addressed rather than silently dropping
 closedness or relabeling the weaker aggregate as that input.
 
+The continuation after pushed `e6a3575` constructs genuine free germs across
+both geometric tail origins and the actual whole-real completion of a closed
+finite original history. Overlap identities follow from local original
+uniqueness, before gluing. Exact ordered events retain physical labels,
+normals, times and incoming phases; actual finite-interior unordered pair
+uniqueness derives global nonsimultaneity of this completion. The geometric
+tail images are open in the unchanged quotient by free singleton fibers.
+PROVED continuous finite-window evaluations yield open two-ended neighborhoods,
+whose positive-integer union has exact local-original/tail membership and
+constructed global originals at every point. Its physical lift is conull
+and it is contained in the existing invariant carrier. It is not yet proved
+invariant itself, and ordinary membership still allows disjoint simultaneous
+matching collisions. No open globally nonsimultaneous incoming raw carrier,
+closed-null complement, consumer constructor or source-rule closure is inferred.
+
+The four-module, 26-declaration gluing/domain checkpoint passes six actual-path
+strict trust-zero, warnings-as-errors, autoImplicit-false checks with unchanged
+bytes, four real builds and the unchanged full verification gate (395.147
+seconds). All declarations are registered exactly once; only the three
+permitted standard axioms occur. Exact signatures, source hashes and immutable
+evidence remain in the inventory and source/handoff records. The remaining
+invariant nonsimultaneous closed-null consumer is not frozen as proved.
+
 The continuation after pushed `c29b1f8` proves conull coverage by the SAME
 nondegenerate past and future geometric tail cells. Actual velocity diagonals
 are null; actual real-time volume transport and a COUNTABLE intersection

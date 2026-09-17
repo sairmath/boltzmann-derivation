@@ -21,6 +21,98 @@ That exact remaining consumer obligation is now explicit in the coverage
 ledger, alongside the prescribed/truncated source-semantic obligations.
 No closure claim or interface weakening follows from this audit.
 
+### Constructed whole-real gluing on an open scattering domain after `e6a3575`
+
+The conull-tail checkpoint is committed and pushed as
+`e6a3575e94a4104b2a9e4bc5ba9e2aec59c2898b`, with author and committer both
+`sairmath <math@sair.foundation>`. This continuation connects those genuine
+tails to actual finite original histories and the existing quotient topology.
+
+`AlexanderScatteringFreeEndcaps` derives a two-sided strictly free germ from
+each geometric tail's actual endpoint separation. Combining that germ with
+the entire past or future half-line constructs original laws on arbitrarily
+long open intervals extending strictly across the join. The negative-time
+case uses only the un-reversed free shear and reversed geometric velocities;
+no incoming collision path is naively time-reversed.
+
+`AlexanderScatteringCompletion` defines ONE literal path that keeps the whole
+CLOSED finite history and appends its own endpoint free shears. Actual local
+original uniqueness proves the two overlap identities before gluing. The
+constructed open endcaps and primitive-law locality prove every whole-real
+original law for this same path. Its ordered collision witnesses correspond
+exactly to the history's witnesses STRICTLY between the two free joins,
+retaining the real time, both physical labels, the normal and incoming phase.
+Consequently unordered pair uniqueness in the actual finite interior derives
+global nonsimultaneity of the completion; no global certificate is an input.
+
+`AlexanderScatteringQuotientDomain` transports both tail cells through their
+genuine singleton free fibers. Both images are open in the unchanged ordinary
+collision quotient. The already proved CONTINUOUS actual finite-window
+evaluations at `-T` and `T` pull back these open cells on the exact open source
+subtype. Their image under the open subtype inclusion is therefore an actual
+open two-ended neighborhood. The domain is the union of these neighborhoods
+over strictly POSITIVE integer horizons. Raw AE-measurable flow maps are not
+used to infer open preimages, and initial collision classes are not excluded.
+
+`AlexanderScatteringQuotientRealization` proves that membership is EXACTLY
+existence of a literal local original witness with those actual endpoint
+tails. Incoming uniqueness identifies both endpoint evaluations, and free
+singleton fibers recover physical states rather than just classes or counts.
+The explicit completion constructs a whole-real original for EVERY member of
+the same open domain, retaining its actual incoming initial representative
+and the two tails. This gives inclusion in the existing exact invariant
+quotient carrier. The previous actual AE tail theorem proves conull coverage
+of the physical lift on nonoverlap-restricted phase volume.
+
+The original-law constructions work for all finite dimensions and label sets
+with positive diameter. The quotient evaluation and AE interface retain
+`d >= 2` and `epsilon > 0`. A strictly ordered pair of join times is required
+for the whole-real completion, and the open-domain construction explicitly
+uses positive integer horizons. Actual local source laws remain premises of
+the local-to-global gluing lemma but are CONSTRUCTED from membership in the
+open domain at the final realization interface.
+
+This closes the proposed two-ended local gluing and open quotient scattering
+domain steps. It does NOT fill `OriginalHardSphereRegularityInput`. Inclusion
+in the old invariant carrier is not invariance of the new smaller domain.
+Moreover the ordinary quotient domain may contain disjoint simultaneous
+matching collisions; the conditional nonsimultaneity transport lemma does
+not make all of its points nonsimultaneous. Proving the required invariant,
+open nonsimultaneous subcarrier and the exact incoming raw-phase topology,
+closed-null complement and measurable flow equivalences remains necessary.
+The source C-reduction, first-band and governing/count-reading obligations
+are still separate and OPEN. The full objective and heartbeat remain active.
+
+The next nonsimultaneous-carrier route remains explicitly UNPROVED: combine
+the existing open zero/one-collision word domains with the two geometric
+tail conditions, then use actual finite-time quotient evaluation to cover
+initial collision classes. The existing
+`RealTimeOriginalHardSphereTrajectory.exists_chronologyWord_on_Icc` supplies
+recognition of any genuinely nonsimultaneous compact real history with free
+cuts. The converse must still prove unordered nonsimultaneity of the actual
+word realizations, and shift invariance must follow from genuine extended
+paths with enlarged free cuts. Neither direction is accepted as an oracle,
+and a word-domain count alone is not an event correspondence.
+
+All four new sources, the umbrella and the complete axiom audit pass SIX
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`,
+with unchanged source bytes. Four individual real Lake builds pass. All 26
+new public declarations have exactly one entry in each registry; the task
+inventory now contains 356 modules and 1,998 declarations, with linked exact
+signatures and SHA-256 hashes. The unchanged full `./scripts/verify.sh` exits
+zero in 395.147 seconds: 10,401 build jobs, 1,745 umbrella modules, 1,746
+trust-scanned files, 3,608 internal edges, 11,223 axiom declarations and 13,376
+blueprint declarations. Only `propext`, `Classical.choice` and `Quot.sound`
+occur. The absent optional examples target is explicitly skipped. Locked
+TeX sources, the verification script and protected parallel work are unchanged.
+Immutable evidence is retained in the
+[six strict checks](ALEXANDER_BFK_SCATTERING_GLUING_STRICT.json),
+[four real builds](ALEXANDER_BFK_SCATTERING_GLUING_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_SCATTERING_GLUING_VERIFY.json) and
+[full-gate log](ALEXANDER_BFK_SCATTERING_GLUING_VERIFY.log).
+These checks certify the displayed whole-real gluing and open-domain
+realization, not the remaining invariant nonsimultaneous closed-null consumer.
+
 ### Conull actual past/future scattering coverage after `c29b1f8`
 
 The open-tail checkpoint is committed and pushed as

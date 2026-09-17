@@ -1,5 +1,43 @@
 # Progress log
 
+## 2026-09-16: actual whole-real gluing and open quotient scattering neighborhoods
+
+Pushed checkpoint `e6a3575e94a4104b2a9e4bc5ba9e2aec59c2898b` closes actual
+conull two-ended tail coverage. The next continuation constructs free germs
+across both endpoints from strict geometry, then proves every original law
+for one literal whole-real completion of the closed finite history. Actual
+local uniqueness proves the overlap identities before gluing. An exact
+ordered-event correspondence retains times, physical labels, normals and
+incoming phases; finite-interior unordered uniqueness derives global
+nonsimultaneity for that completion.
+
+The actual quotient images of the free past and future cells are open by
+their singleton fibers. Pullback through the proved continuous finite-window
+evaluations gives open two-ended neighborhoods in the full ordinary quotient.
+Their positive-integer union has an exact local-original/tail characterization.
+Every point has a constructed whole-real original with the same initial
+incoming representative, and the existing AE tail theorem proves conull
+coverage of the physical lift. Inclusion in the existing invariant quotient
+carrier follows from the constructed path, not an assumed global extension.
+
+The smaller open domain is not yet proved invariant, and may include disjoint
+simultaneous ordinary matching collisions. An open globally nonsimultaneous
+subcarrier, incoming raw-phase topology, closed-null exceptional set and the
+exact measurable consumer still require proof. Source C-reductions, the
+first-band contract and printed governing/count semantics remain separate.
+No full closure is claimed; automatic continuation remains active.
+
+The four sources, umbrella and complete axiom audit pass six unchanged-byte
+actual-path checks with trust zero, warnings as errors and autoImplicit false.
+All four individual real builds pass. The 26 new declarations are registered
+exactly once, bringing the task inventory to 356 modules and 1,998 declarations.
+The unchanged full gate passes in 395.147 seconds: 10,401 build jobs, 1,745
+umbrella modules, 1,746 trust-scanned files, 3,608 internal edges, 11,223 axiom
+declarations and 13,376 blueprint declarations. Only the three permitted
+standard axioms occur, and the absent optional examples target is explicitly
+skipped. Immutable evidence, exact signatures and source hashes are retained
+in the source/handoff record and inventory. Protected work is unchanged.
+
 ## 2026-09-16: conull genuine past/future scattering coverage
 
 Starting from pushed checkpoint `c29b1f8ebc3b4ea121db313a114ccce481cc2517`,
