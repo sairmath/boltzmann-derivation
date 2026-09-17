@@ -1,6 +1,6 @@
 # Section 11 worker status
 
-## Current status: Model II actual bridge pending full verification; original 11.24 open (checkpoint 067)
+## Current status: Model II actual bridge verified; original 11.24 open (checkpoint 067)
 
 ### Checkpoint 067: same initial cut, actual lower DOWN and saved upper 3COMPUP
 
@@ -49,16 +49,27 @@ fold supplies zero atoms, and the explicit input no-empty premise propagates
 separately. Original Model II hypotheses, including NoTwo, remain explicit.
 No upper-incidence premise or original 11.24 bound is introduced.
 
-### Checkpoint 067 validation status
+### Checkpoint 067 verification
 
-All twelve new files passed `--trust=0 -DwarningAsError=true
--DautoImplicit=false` with zero diagnostics. Their 22 new explicit public
-declarations are in both registries, whose previous contents remain exact
-prefixes. The full Toy inventory contains 514 modules and 2578 public names.
-The cumulative strict record since synchronization covers 125 files and 468
-public names; all recorded source and zero-diagnostic log hashes were checked.
-Two independent reviews passed on final source hashes. Full project
-verification is pending on the following frozen integration commit.
+All twelve new production files passed `--trust=0`, `-DwarningAsError=true`
+and `-DautoImplicit=false`, with zero diagnostics. Their 22 new explicit
+public declarations are in both registries, whose previous contents remain
+exact prefixes. The complete Toy inventory has 514 modules and 2578 public
+names. The cumulative strict record since synchronization covers 125 files
+and 468 declarations; every source and strict-log hash was rechecked.
+Two independent reviews passed on the final frozen source hashes, including
+same-run identity, actual line carriers and support-wide reader quantifiers.
+
+Full `scripts/verify.sh` passed all ten stages on frozen integration commit
+`f27f28fcd07d56d6931076f07dea9623493ccf20` in 251.292 seconds.
+Verification log SHA256:
+`a57c875476ffce42e4647c0f0300fc19190108d162b0c9833e151fcea4a88aa6`.
+The audit checked 2827 Lean files, 2826 imports, 5949 internal dependency
+edges, 17951 axiom-audited declarations and 20104 blueprint declarations.
+Only Classical.choice, Quot.sound and propext occur in the audited axioms.
+The checkpoint-067 packet records commands, full source and declaration
+inventories, independent reviews and verification. This verification-record
+commit changes only this status document.
 
 ### Remaining source obligations
 
