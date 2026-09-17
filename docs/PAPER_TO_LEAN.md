@@ -19627,6 +19627,145 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 486: genuine regular Penrose forests on complete-component restrictions (2026-09-16)
+
+Base: `5f0bffa07c61743ee978eb1bc326884355111032` (verified C485).
+This checkpoint removes the discrete restriction/selection-range dependency
+toward the actual local AL-prime carrier used by (5.14) and (5.59).
+It does NOT identify that local AL-prime carrier or prove the physical
+Penrose operator factorization.
+
+Source: the COMPLETE Definition 5.7 and Proposition 5.10 proof, printed
+pages 41--47, including (5.14), (5.20)--(5.22), (5.29)--(5.31),
+the original possible-edge/root ordering and all six forbidden clauses.
+The full relevant text was reread and printed pages 45--47 inspected
+visually. Locked PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1471 constructs genuine induced rooted data on a literal cluster region.
+The local possible-edge carrier contains ALL original edges with both
+endpoints retained, not just F. In a disconnected retained union, possible
+edges between its different F-components remain present for the later
+forbidden-clause analysis. Roots are the literal original subtype, with
+all roots in each retained cluster, and inherit their original order.
+Unordered endpoints, selected-edge membership and adjacency are proved
+exact. The simple-graph bridge is explicitly metric-facing; loops and
+parallel identities remain literal in the original/local edge carriers.
+
+C1472 proves equality of the COMPLETE walk-length ranges on any
+adjacency-closed induced vertex set. Actual walks map and lift with the
+same endpoints and lengths. This derives reachability and exact natural
+graph distance, including the disconnected-pair zero convention, without
+finite, connected, nonempty or forest hypotheses.
+
+C1473 constructs the region of any chosen union of complete ORIGINAL
+Cl_F components and proves its closure. Under that genuine closure, the
+actual restricted Penrose graph preserves connectivity and root distance,
+the full root-component finset under the original inclusion, its CLUSTER
+cardinality, the SAME capacity bound, and the original least root.
+Empty unions and multiple roots in one cluster are retained.
+
+C1474 proves parent-candidate, chosen-parent and discovery-order iff
+statements. Every original competing parent is an actual F-edge, so
+F-connectivity closure retains its predecessor and both endpoints.
+Thus least-edge comparison quantifies over ALL original competitors in
+the same inherited order; no supplied surjectivity or ordering premise
+replaces the proof.
+
+C1475 proves that in regular Case 1 the ACTUAL selection algorithm
+commutes with complete-component restriction of its INPUT F. Separately,
+the existing proved interval-fiber theorem and forbidden disjointness
+derive selection(F) = F for every actual range forest, using the existing
+2 <= Lambda boundary. Together these construct the restricted forest
+as an inhabitant of the LOCAL ACTUAL selection range: the restricted
+original F is its OWN producing input. Neither a chosen producing G nor
+a supplied local-forest/range certificate is used. The original edge
+set is recovered literally by the constructed inhabitant's value.
+
+Frozen inventory: FIVE modules, 676 lines / 33260 bytes; TWENTY-NINE
+public declarations (FOUR DEF, TWENTY-FIVE THM), plus TWO private helpers
+excluded from public registration. C1471/C1472 are byte-identical to
+scratch; C1473 retargets two imports (+24 bytes), C1474/C1475 one each
+(+12 bytes each). No proof or statement changes during promotion.
+
+| Module in Boltzmann/Combinatorics | Lines / bytes | SHA-256 |
+| --- | --- | --- |
+| RootedPenroseInducedCarrier.lean | 123 / 6171 | 3266a94f334558c54318e0cdb99c4a621ab34390ce87b2ca25f61d2a2bfef01a |
+| ClosedInducedDistance.lean | 95 / 4052 | b8e82a0c6938c8301577cb454cf4451475c02cee9a8b9faec8b3439a98e53eca |
+| RootedPenroseComponentMetric.lean | 151 / 7268 | 611a9e96c277381b1280228d957e6080128cfd200b299b8973974a104129fa8e |
+| RootedPenroseInducedParents.lean | 144 / 7189 | aac70e33feb07a9a22b2c338feb1fba8b0ea040bb313ed1b1973b13e9a8f3fc8 |
+| RootedPenroseInducedSelection.lean | 163 / 8580 | b02acc629f6adf39656bcaa23e0193e8186ea19a9fd342dd837b8c69c55fc057 |
+
+Exact public declarations, registered once in source order in both
+`blueprint/lean_decls` and `scripts/AxiomAudit.lean`:
+
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.inducedOn`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.inducedEdges`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.inducedOn_endpoints_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.inducedOn_rootCluster_val`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_inducedEdges_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.inducedOn_edgeJoins_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.inducedOn_graphAt_adjacent_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.inducedOn_graphAt_simpleGraph`
+- `Boltzmann.Combinatorics.walkLength_range_induce_eq_of_closed`
+- `Boltzmann.Combinatorics.reachable_induce_iff_of_closed`
+- `Boltzmann.Combinatorics.dist_induce_eq_of_closed`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.componentRegion`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_componentRegion_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.componentRegion_closed`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.sameComponentAt_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.rootDistance_inducedOn_eq`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.rootComponentVertices_inducedOn_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.card_rootComponentVertices_inducedOn`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.allRootComponentsSmall_inducedOn`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.isComponentLeader_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.isParentCandidate_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.isChosenParentEdge_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.discoveryPrecedes_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.selectedByRoot_iff_of_allRootComponentsSmall`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.selectedByRoot_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.selection_inducedOn_eq_of_allRootComponentsSmall`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.selection_selectionForest_eq`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.inducedSelectionForest`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.inducedSelectionForest_val`
+
+Verification: final scratch strict ROOT86478 (C1471), ROOT12639
+(C1472), ROOT90316 (C1473), ROOT55860 (C1474), and ROOT45303
+(C1475 then full old-umbrella/all-five-scratch union) were ACTUALLY
+reaped exit 0, with empty final logs. Earlier failed scratch runs
+reported unused section instances and a missing explicit include for
+the real closure hypothesis; these were repaired without disabling
+linters or changing resources. Independent complete-source/dependency
+QA and exact-delta ACKs passed. Fresh promoted-production strict,
+immutable-packet QA and stable-index scripts/verify.sh are required
+before commit; their actual final receipts belong to the commit message,
+without subsequently changing these verified document bytes. Trust zero,
+warnings as errors, autoImplicit false and default resources throughout.
+
+Next prove the ORIGINAL four Case-1 forbidden clauses under this
+restriction, then the actual discarded/AL-prime membership and carrier
+equivalences. C1476 is a separate ignored next-cycle prototype and is
+NOT included here. Arbitrary-region distance invariance and Case-2
+selection commutation are not claimed: deleted paths or an earlier
+oversized component can change the result.
+
+The physical local root set is P intersect [s], not a silently compressed
+[s_local]. Definition 5.7(2c) fixes roots and does not by itself justify
+that compression. The actual deleted-edge ancestry/possible-overlap
+order adapter and full raw-transport/indicator factorization still need
+proof. An original-input AE multiplier identity cannot be pushed through
+raw flow fibers without the separate null-set transport bridge.
+
+C485's speed result is retained; arbitrary-subcollection BFK and the
+counted initial reflection convention remain open. Worker 2 joint
+E measurability, worker 3 physical-particle covariance, Section 11/12
+and Fable counting remain independently owned and unassumed. Weighted
+(5.88), P5.16, high-dimensional Step 3, P11.24 coefficient one and
+Theorem 1 are not closed. Preserve the protected work-split edit and
+all external worktrees. Existing ten-minute heartbeat only; local
+checkpoint, no push.
+
+
 ## CYCLE 485: actual full Euclidean speed and regular profile fragments (2026-09-16)
 
 Base: `c9cf4d48f6f7f45917881bc2987fec505a2f008a` (verified C484).
