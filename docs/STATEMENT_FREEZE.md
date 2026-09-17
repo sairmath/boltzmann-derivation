@@ -10,6 +10,28 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The continuation after `7ca0ca5` constructs the EXISTING positive-band
+prescribed physical reduction and, at the same fixed grid horizon, the
+original `TopologicalReduction` and `CMoleculeReductionCandidate`. The raw
+prefix, closed event/piece maps and actual unordered source links remain
+unchanged. Atom layers are assigned by physical event times; all particle
+lifespans are explicitly completed from one through the root sentinel.
+This does NOT preserve ambient layers/lifespans or select the terminal band
+index by a ceiling. The positive given layer count, positive given duration
+and literal closed band remain explicit. Boundary events are included with
+one admissible incoming-layer choice, not excluded by a new hypothesis.
+The complete target well-formedness and original atom-core realization are
+proved, not assumed. No semantic-oracle, finite-count, layer-compatibility
+or replacement-reduction premise is introduced. The old zero-layer case,
+uniqueness of all completions and original governing-rule comparison remain
+OPEN; neither full supplied-TeX closure nor a Deng proposition is frozen.
+All four source modules and both integration targets pass six actual-path
+strict checks; four individual real builds and the unchanged full gate
+(275.670 seconds) pass. Exact-once registration, complete declaration
+signatures, source hashes and immutable evidence are retained in the
+source/handoff record. These checks validate the stated positive-band
+theorems without promoting any of the remaining correspondence obligations.
+
 The closed-piece continuation after `3c12563` is frozen as an exact
 unlayered closed physical realization. The SAME literal prefix has an
 atom/event equivalence onto actual collisions at or before `T` and a

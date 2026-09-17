@@ -149,6 +149,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderModifiedNullImages.lean` | `cad88765065fa22cfc3b730b1964304997847e2aad3de4025ba7f67dcc0126c8` |
 | `AlexanderModifiedUniqueness.lean` | `91e0abf0a1aae1c7e68dc0bf282a70203d49cabd44dcf25c9d2d42515a41b5ae` |
 | `AlexanderNonoverlapSupport.lean` | `1a288cff710205a2a51d8eccb772577b51cf261fa86508d54e1f932eddf63575` |
+| `AlexanderObservationLayers.lean` | `649318458c2af433f2cc6c805176f6be2724d22d50ba94ee8a7c304cdceea4c3` |
 | `AlexanderOneCollision.lean` | `443f868ee0e09325106a399b4eacd526491241fad942124d491e49edc5848759` |
 | `AlexanderOneCollisionBoundaryAlgebra.lean` | `95ff5780b2bd00aa7964db90685b7450bb50ba70271f1cb53c522ad64479cbaa` |
 | `AlexanderOneCollisionInverse.lean` | `2be6ac2c442ae0790f448e2a557a093a08a90d37cb7bfa1a2a7b99cd41d33651` |
@@ -243,10 +244,13 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderPrescribedEdgePiece.lean` | `41e33be07ec9c14dab4fbb6c8db39b1ba203ba0bebfa7930b7e80b01379e7167` |
 | `AlexanderPrescribedEdgePieceInjective.lean` | `2da508ae11abf90383a569f07649e8e01fafcf6c7e17abfecb6a084a2a8dd4b1` |
 | `AlexanderPrescribedEnabledCollision.lean` | `59dd952404bd41e81199fadcefcecb4ab08840718753ab2657579947141966f5` |
+| `AlexanderPrescribedFixedLayerReduction.lean` | `defc616d2a25db40f9ad1708b77b61099b875bd00462d41d16639d222d390aa1` |
 | `AlexanderPrescribedFreshCollisionApplication.lean` | `46d901e1a7347c24219012c6d2389b9d124513de9ac8d1ca4738b687dbf574c0` |
 | `AlexanderPrescribedFreshCollisionCount.lean` | `680fa12468ca72c90c171670a4018cce3b46c7f5590ed802d893ec8048e9445c` |
 | `AlexanderPrescribedHistoryGate.lean` | `ca5e3542f0f431bc10e6a7dcb5af3f17d280e6d08d6c2d9131e1cb0683375a17` |
 | `AlexanderPrescribedHistoryPrefix.lean` | `dc4bcce40a6aef7d93639b638449f52016f91474754a256a8ec923ab6cfcefff` |
+| `AlexanderPrescribedObservationMolecule.lean` | `298db133d896c39dab0373162ba6e50927d46cd474c136fe516076a02e24e2bf` |
+| `AlexanderPrescribedObservationReduction.lean` | `79b8a45a95006d7e576ecbcb2b3ad8117d57ca5355cf6c36d5bdbd914fb914f2` |
 | `AlexanderPrescribedOrderedEvents.lean` | `4f1706456b89774fd381b7f2330dfac3d50efd3bde14c4611edb3bdc0c7e733a` |
 | `AlexanderPrescribedPhysicalPrefix.lean` | `18cbedf5c24372638c7868b38aa975ed0f976c566ba2af6f31d01f1bd187d81d` |
 | `AlexanderPrescribedPrefixCoverageObstruction.lean` | `0d5aaceb1a174b450cd66a2540b29b6f67e96cc0f87d822abb0d035eb05b2dbf` |
@@ -1541,6 +1545,17 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.support_volume_restrict_nonoverlap` — [source](../Boltzmann/HardSphere/AlexanderNonoverlapSupport.lean#L67)
 - `Boltzmann.HardSphere.nonoverlap_subset_closure_of_ae` — [source](../Boltzmann/HardSphere/AlexanderNonoverlapSupport.lean#L93)
 
+## AlexanderObservationLayers.lean
+
+- `Boltzmann.Molecule.alexanderObservationBounds` — [source](../Boltzmann/HardSphere/AlexanderObservationLayers.lean#L24)
+- `Boltzmann.Molecule.alexanderObservationLayerIndex` — [source](../Boltzmann/HardSphere/AlexanderObservationLayers.lean#L29)
+- `Boltzmann.Molecule.alexanderObservationLayerIndex_mono` — [source](../Boltzmann/HardSphere/AlexanderObservationLayers.lean#L33)
+- `Boltzmann.Molecule.alexanderObservationLayerIndex_positive` — [source](../Boltzmann/HardSphere/AlexanderObservationLayers.lean#L41)
+- `Boltzmann.Molecule.alexanderObservationLayerIndex_le` — [source](../Boltzmann/HardSphere/AlexanderObservationLayers.lean#L46)
+- `Boltzmann.Molecule.alexanderObservationLayerIndex_lower` — [source](../Boltzmann/HardSphere/AlexanderObservationLayers.lean#L51)
+- `Boltzmann.Molecule.alexanderObservationLayerIndex_upper_of_lt` — [source](../Boltzmann/HardSphere/AlexanderObservationLayers.lean#L71)
+- `Boltzmann.Molecule.alexanderObservationLayer` — [source](../Boltzmann/HardSphere/AlexanderObservationLayers.lean#L88)
+
 ## AlexanderOneCollision.lean
 
 - `Boltzmann.HardSphere.affineCollisionDiscriminant` — [source](../Boltzmann/HardSphere/AlexanderOneCollision.lean#L32)
@@ -2308,6 +2323,12 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.prescribedCollision_exists_freshAtom` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEnabledCollision.lean#L29)
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.prescribedCollision_exists_freshAtom_of_selected` — [source](../Boltzmann/HardSphere/AlexanderPrescribedEnabledCollision.lean#L49)
 
+## AlexanderPrescribedFixedLayerReduction.lean
+
+- `Boltzmann.Molecule.alexander_prescribedWindow_at_gridHorizon` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFixedLayerReduction.lean#L28)
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.alexander_at_gridHorizon` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFixedLayerReduction.lean#L40)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribed_exists_fixedLayerCandidate` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFixedLayerReduction.lean#L75)
+
 ## AlexanderPrescribedFreshCollisionApplication.lean
 
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.prescribedFreshCollision_exists_embedding` — [source](../Boltzmann/HardSphere/AlexanderPrescribedFreshCollisionApplication.lean#L33)
@@ -2335,6 +2356,25 @@ lines. External source scope and remaining proof obligations are recorded in
 
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribed_exists_parse_of_actualWord` — [source](../Boltzmann/HardSphere/AlexanderPrescribedHistoryPrefix.lean#L29)
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribed_exists_actualPrefix` — [source](../Boltzmann/HardSphere/AlexanderPrescribedHistoryPrefix.lean#L54)
+
+## AlexanderPrescribedObservationMolecule.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationLayers` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationMolecule.lean#L44)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationLayersWellFormed` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationMolecule.lean#L52)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationMolecule` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationMolecule.lean#L62)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationMoleculeWellFormed` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationMolecule.lean#L69)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationMolecule_isCMolecule` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationMolecule.lean#L84)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationMolecule_initialLinkLines` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationMolecule.lean#L90)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationRealization` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationMolecule.lean#L98)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationMolecule_layer_time` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationMolecule.lean#L116)
+
+## AlexanderPrescribedObservationReduction.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationEvents` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationReduction.lean#L46)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationEvents_time` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationReduction.lean#L62)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationPrescribedReduction` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationReduction.lean#L68)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observationPrescribedReduction_segmentPiece` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationReduction.lean#L96)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribed_exists_observationReduction` — [source](../Boltzmann/HardSphere/AlexanderPrescribedObservationReduction.lean#L112)
 
 ## AlexanderPrescribedOrderedEvents.lean
 

@@ -1,5 +1,35 @@
 # Progress log
 
+## 2026-09-16: constructed positive-band and fixed-grid physical reductions
+
+Starting from pushed checkpoint `7ca0ca5`, actual event times now determine
+an explicit observation-layer completion of the SAME raw prefix and source
+unordered initial links. The given positive band count and duration are
+unchanged; a clamped ceiling assigns ATOM layers only, including internal
+grid-boundary events. Every full particle line explicitly spans layer one
+through the root sentinel. All original well-formedness and C-kind laws and
+the exact atom-core realization are proved. Combining these with the SAME
+closed event/piece maps constructs every field of the EXISTING positive-band
+`PrescribedTopologicalReduction`. At terminal `ell * tau`, literal window
+equality gives the original `TopologicalReduction` and a genuine fixed-layer
+`CMoleculeReductionCandidate`, with no reduction premise. Positive layer
+count, positive duration and the actual closed band remain explicit.
+The old first-band zero-layer contract, uniqueness of other permissible
+completions, original source-to-parse governing comparison and printed
+atom-count/particle-count distinction remain OPEN. Full supplied-TeX closure
+is not claimed, and the autonomous heartbeat remains active.
+
+All four new sources, the umbrella and the complete axiom audit pass six
+unchanged-byte strict trust-zero, warnings-as-errors, autoImplicit-false
+checks; all four individual real builds pass. The 24 new declarations are
+registered exactly once, with source hashes in the 344-module,
+1,930-declaration task inventory. The unchanged full gate exits zero in
+275.670 seconds (10,389 build jobs, 1,734 trust-scanned files, 11,155 axiom
+declarations and 13,308 blueprint declarations). Only the three permitted
+standard axioms occur. The optional absent examples target is explicitly
+skipped. Immutable evidence is linked from the source/handoff record.
+No source-semantic gap is discharged by compilation alone.
+
 ## 2026-09-16: genuine closed maximal-piece and collision-event equivalences
 
 Starting from pushed checkpoint `3c12563`, incoming interval coverage and

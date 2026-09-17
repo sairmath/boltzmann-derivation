@@ -10,6 +10,90 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Constructed observation-layer physical reductions after `7ca0ca5`
+
+The closed-piece checkpoint is committed and pushed as
+`7ca0ca5c77280460d50bb37087487653881c5d0e`. The current continuation
+constructs an actual OBSERVATION-layer completion of that same literal raw
+prefix, rather than treating the previous ambient-layer completion as a
+physical reduction. `AlexanderObservationLayers` assigns each actual event
+time `t` the layer `min ell (max 1 (ceil (t / tau)))`. Here `ell >= 1` is
+the GIVEN terminal-band layer count; the ceiling selects an ATOM layer and
+does NOT replace Footnote 6's band index. The original positive `tau`,
+closed terminal band and extended final-layer interval are unchanged.
+At an internal grid boundary this chooses one allowed incoming layer;
+it neither assumes boundary avoidance nor asserts unique layer recovery.
+
+`AlexanderPrescribedObservationMolecule` keeps all actual atom, edge, port,
+particle-line and initial-link identities. It assigns the proved physical
+event layers and explicitly gives every full particle line lifespan from
+layer one through the root sentinel. These are NEW completion choices,
+not a claim of equality with ambient layer assignments or lifespans.
+Physical parent-time order proves layer monotonicity. The same source
+unordered link pairs, including diagonal pairs and vacant particles, retain
+their exact owners and satisfy the actual start-layer laws. All original
+well-formedness clauses and C-kind are proved. The existing complete
+`AtomSubmoleculeRealization` is constructed for this SAME observation
+molecule, with the original retained atom/edge/port/serial maps.
+
+`AlexanderPrescribedObservationReduction` fills EVERY field of the EXISTING
+`PrescribedTopologicalReduction`. Its actual collision and maximal-piece
+equivalences are the previous closed maps, unchanged. Its O-atom carrier is
+proved empty; physical noncollisional overlaps are not forbidden. Both
+temporal sides, real collision participation, strict parent-event order,
+same-line physical ownership and actual layer windows are proved. The
+capstone `parsedPrescribed_exists_observationReduction` derives the later
+observation, word, parse, realization and full physical reduction from the
+concrete prescribed certificate and source `WellFormed`, retaining only
+the explicit positive layer count, positive duration and literal closed
+terminal band as domain hypotheses. No piece, layer, count or reduction
+certificate is supplied as a replacement premise.
+
+`AlexanderPrescribedFixedLayerReduction` proves that at the SAME terminal
+`ell * tau` the prescribed windows equal the ordinary closed layer windows.
+Reusing every physical field yields an actual original `TopologicalReduction`.
+The final `parsedPrescribed_exists_fixedLayerCandidate` constructs the EXISTING
+`CMoleculeReductionCandidate` with highest layer exactly `ell`, literal raw
+incidence equality and a complete atom-core realization. The input is the
+concrete actual prescribed dynamics, not an assumed reduction oracle.
+Dimension `d >= 2`, positive diameter, actual Euclidean trajectories and
+source `LinePathWellFormed`/`ParentAcyclic` remain in the genuine inputs.
+
+This discharges observation-layer existence for these POSITIVE bands and
+fixed-grid observations. It does NOT repair the old zero-layer first-band
+contract, show that all permitted layer/link/lifespan completions are
+isomorphic, or identify the printed governing property with the unlayered
+parse rule. The source-to-parse implication for the original rule and the
+literal atom-count/particle-count truncation distinction remain OPEN.
+Initial-link preservation for THIS completion is proved; uniqueness of a
+physical initial-link prescription is not inferred from Definition 3.8,
+whose fields do not determine those links. No full supplied-TeX closure or
+Deng internal proposition is claimed. Autonomous work continues on these
+remaining source-semantic obligations without inserting them as premises.
+
+Validation of this four-module, 24-declaration checkpoint is complete.
+All four source files, the umbrella and the complete axiom audit pass
+actual-path `--trust=0 -DwarningAsError=true -DautoImplicit=false`
+compilation on unchanged bytes: [six strict checks](ALEXANDER_BFK_OBSERVATION_REDUCTION_STRICT.json).
+All [four individual real builds](ALEXANDER_BFK_OBSERVATION_REDUCTION_BUILDS.json)
+pass. The 344-module, 1,930-declaration [task inventory](ALEXANDER_BFK_DECLARATIONS.md)
+retains exact statement signatures and source hashes; all new declarations
+are registered exactly once in both public registries.
+
+The unchanged complete `./scripts/verify.sh` exits zero in 275.670 seconds:
+[actual result](ALEXANDER_BFK_OBSERVATION_REDUCTION_VERIFY.json) and
+[verbatim output](ALEXANDER_BFK_OBSERVATION_REDUCTION_VERIFY.log).
+It reports 10,389 successful build jobs, 1,733 umbrella modules, 1,734
+trust-scanned files, 3,573 internal import edges, 11,155 axiom-audited
+declarations and 13,308 blueprint declarations. Only `Classical.choice`,
+`Quot.sound` and `propext` occur; the absent optional examples target is
+explicitly skipped. The full-gate log SHA-256 is
+`6ee2445d3dfc0454bca9e959bfeb5c48c445d56e6a6b27e319d83544000e341d`.
+Both locked TeX files, the verification script and protected parallel work
+are unchanged. Final documentation and the refreshed deliverable manifest
+are checked separately. This is positive-band physical reduction existence,
+not closure of the original governing-rule or complete supplied-TeX target.
+
 ### Genuine closed maximal-piece transport after `3c12563`
 
 The incoming equivalence described below is extended to the ORIGINAL
