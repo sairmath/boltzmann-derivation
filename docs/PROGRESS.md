@@ -37466,6 +37466,178 @@ ledger sections; the protected work-split edit stayed excluded. These
 three receipt-only replacements are the sole post-freeze packet changes.
 Local checkpoint only; no push and no paper-level closure claim.
 
+## CYCLE 507: actual singular regular component-measure products (2026-09-17)
+
+Base: verified C506 `8295dce0151b32902c1b244781e35f467e3fb25a`.
+Seven modules close actual regular-measure component products, both at a
+fixed complete bottom boundary and after integrating all bottom phases,
+with and without the EXACT original strict time-domain restriction.
+
+Source: Definitions 3.1--3.8, pages 25--28; Definition 5.14 and the
+complete-component decomposition of Proposition 5.16, pages 49--53;
+Definition 7.3 / Remark 7.4 and the COMPLETE Proposition 7.5 proof,
+pages 64--67. Root freshly reread all three proof parts, equations
+(7.9)--(7.16), and Remarks 7.6--7.7, in addition to the full associated
+definitions. The distinction between all bottom phases and fixed-end
+parameters in the paper's star-edge integral is retained. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition73RegularJointSigmaFinite DERIVES finite mass of every actual
+raw bottom fiber from its already proved zero/Dirac dichotomy. It also
+derives sigma-finiteness of the actual singular scheduled regular joint
+measure: its exact bottom pushforward is ordinary bottom volume restricted
+to the actual regular-extension event, and the measurable bottom reader
+pulls back finite spanning sets. This is not assumed normalization.
+
+Definition514AssociatedBottomCoordinates constructs the exact dependent
+sum of ALL actual component bottom ends and the ORIGINAL bottom-end
+carrier, using actual bottom-end restriction maps and unique complete
+component ownership. Its measurable phase chart has literal readers.
+The existing full state chart commutes with bottom restriction, and its
+inverse assembles a prescribed original bottom iff every component has
+the corresponding bottom. Empty ends, fixed ends and empty parts stay.
+
+Definition514AssociatedRawBottomFiberProduct proves that the exact state
+chart sends the ACTUAL original fixed-bottom regular raw measure to the
+product of the ACTUAL independently scheduled component measures. If every
+component admits a regular extension, the inverse charts assemble one
+original extension and the proved fixed-point laws give exact Dirac mass.
+If a component admits none, its fiber AND the original fiber are proved
+zero and the finite product has zero mass. Finiteness is derived before
+product-measure laws. Contact support alone never supplies unit mass.
+No strict time window or extra printed-flux factor is inserted here.
+
+Definition514AssociatedBottomVolume proves BOTH directions of the actual
+bottom chart preserve ordinary ALL-bottom phase Lebesgue volume, by exact
+index reordering and finite dependent currying. Its nonnegative integral
+formula admits arbitrary, possibly infinite functions. This changes
+BOTTOM coordinates only, not a singular state measure into Lebesgue volume.
+
+Definition514AssociatedRegularJointProduct integrates the ACTUAL fiber
+product against that bottom volume and proves the full singular regular
+joint-measure product. Equality on measurable rectangles uses derived
+joint sigma-finiteness, actual kernel masses, the exact bottom-volume
+chart and the existing finite dependent-product Tonelli theorem. No
+component measure, finite mass, compatibility, or normalization is supplied
+as a new hypothesis. Independent schedules and genuine presentations,
+all original C/O atoms and every empty/fixed bottom remain.
+
+Definition514AssociatedWindowedBottomFiberProduct and
+Definition514AssociatedWindowedJointProduct impose exactly (7.5)'s real
+time domain on those SAME measures. The existing complete component-domain
+iff identifies the original restriction with the whole local rectangle:
+both strict layer endpoints and every child-before-parent inequality
+remain. Measurable restriction commutes with the exact state chart and
+finite-product restriction, using DERIVED finite/sigma-finite instances.
+Any positive layer width and any real diameter are retained.
+
+Exact final production sources:
+
+- `Boltzmann/Molecule/Definition73RegularJointSigmaFinite.lean`: 80 lines / 3785 bytes.
+  SHA256 `0a1a587e5a28ae9660c7138e4f1a42b769f09ab2292e8dd627ad1fd22659f111`.
+- `Boltzmann/HardSphere/Definition514AssociatedBottomCoordinates.lean`: 160 lines / 8259 bytes.
+  SHA256 `a62b6051e05204e3e1f4470e5afe44a8a24a0f8802510c10daa3a3c9752ad0e1`.
+- `Boltzmann/HardSphere/Definition514AssociatedRawBottomFiberProduct.lean`: 166 lines / 9269 bytes.
+  SHA256 `a1711283cf4ee7cb86fdda6f62301add4284f8bffb3d064e73b6784affcbb308`.
+- `Boltzmann/HardSphere/Definition514AssociatedBottomVolume.lean`: 82 lines / 3982 bytes.
+  SHA256 `600172f8792eb6141f521238973f021aab64d1c12f02a174c0596e4aabe25087`.
+- `Boltzmann/HardSphere/Definition514AssociatedWindowedBottomFiberProduct.lean`: 110 lines / 6193 bytes.
+  SHA256 `e53acf73f532ae42a92dbc5e9d90e622b5aabd444eb8531c00d8372903079a95`.
+- `Boltzmann/HardSphere/Definition514AssociatedRegularJointProduct.lean`: 141 lines / 7690 bytes.
+  SHA256 `5452c500d50bf6739fb178c459940ffd5aa41892098665038c503a4786469e88`.
+- `Boltzmann/HardSphere/Definition514AssociatedWindowedJointProduct.lean`: 106 lines / 5905 bytes.
+  SHA256 `34afdb111e45a28a8f1ffab87c5a09c2b32b73ca8f2c17788003c2442d35660c`.
+
+Total: 845 lines / 45083 bytes, 15 public declarations (2 definitions,
+13 theorems), and ONE private theorem (the finite Dirac-product identity).
+SigmaFinite and BottomCoordinates are BYTE-IDENTICAL to final scratches;
+the remaining five change ONLY scratch imports to production. Their final
+scratch SHA256 values, in packet order, are:
+`f47885523ecfcb9f71ba9c76b162cad7ef822f6347dcbf4288fd63f48a921062`,
+`bd3d4f4f87684dadf0aa5701b51d8ea71a4c3e188037fec9c978b28e479a5f2c`,
+`d28f064e967a71704459a3cc73813a5bacbbfe18b0be05ec0c66f0fe48b663b5`,
+`fb07ef881674658c3e406776cd7c50ba3180b639329e8eba33794b282b87acaa`,
+`7ff0424385a3dc2f8ec2552befdd68e4184448c7307b1fd115d0380094844390`.
+Exact public names appended once in source order to BOTH registries:
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.isFiniteMeasure_definition73RawBottomBoundaryKernel`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.sigmaFinite_definition73ScheduledRegularJointMeasure`
+- `Boltzmann.HardSphere.definition514ComponentBottomEndFamilyEquiv`
+- `Boltzmann.HardSphere.definition514ComponentBottomEndFamilyEquiv_apply`
+- `Boltzmann.HardSphere.definition514AssociatedBottomMeasurableEquiv`
+- `Boltzmann.HardSphere.definition514AssociatedBottomMeasurableEquiv_apply`
+- `Boltzmann.HardSphere.definition514AssociatedStateMeasurableEquiv_bottom`
+- `Boltzmann.HardSphere.definition514AssociatedStateMeasurableEquiv_symm_bottom_iff`
+- `Boltzmann.HardSphere.definition514RawBottomBoundaryKernel_map_eq_components`
+- `Boltzmann.HardSphere.measurePreserving_definition514AssociatedBottomMeasurableEquiv`
+- `Boltzmann.HardSphere.measurePreserving_definition514AssociatedBottomMeasurableEquiv_symm`
+- `Boltzmann.HardSphere.lintegral_comp_definition514AssociatedBottomMeasurableEquiv`
+- `Boltzmann.HardSphere.definition514RawBottomBoundaryKernel_restrict_timeDomain_map_eq_components`
+- `Boltzmann.HardSphere.definition514ScheduledRegularJointMeasure_map_eq_components`
+- `Boltzmann.HardSphere.definition514ScheduledRegularJointMeasure_restrict_timeDomain_map_eq_components`
+
+All seven final scratches passed strict compilation with trust zero,
+warnings as errors, autoImplicit false and DEFAULT resources. Within
+ROOT42282, SigmaFinite, BottomCoordinates and RawBottomFiberProduct passed
+FIRST; BottomVolume then failed on volume/product-measure elaboration.
+Its SECOND ROOT27363 exposed a finite-enumeration instance mismatch.
+Explicit volume_pi and a lower-priority Fintype.ofFinite fallback allowed
+the existing canonical Sigma enumeration; THIRD within ROOT48991 passed.
+WindowedBottomFiberProduct passed FIRST in that same chain.
+
+RegularJointProduct's FIRST trial hit the default 200000 budget. Selecting
+canonical part enumeration avoided that timeout; its SECOND, THIRD and
+FOURTH trials exposed only exact finite-enumeration/volume-instance
+mismatches. Explicit equality bridges by Fintype subsingleton elimination,
+matching the existing bottom enumerations, and literal type annotations
+preserve the public statement BYTE-FOR-BYTE. FIFTH within ROOT51601 passed.
+WindowedJointProduct's FIRST then exposed only the same part-enumeration
+mismatch; the existing canonical enumeration passed SECOND ROOT87785.
+No budget was increased, no new measure instance installed, and no linter
+or trust check suppressed. Failed trials are never counted as passed.
+
+Independent full-source/direct-API and reversible proof/import-delta QA
+passed for every module. The finite-fiber helper was shared publicly to
+avoid duplicate proofs, with its full zero/Dirac argument preserved.
+The unused private generic C1581 prototype remains ignored and uncompiled;
+it is NOT promoted or counted. Current C506 plus all seven final scratches
+passed FIRST union ROOT25907, actual exit zero, with only permitted
+standard axioms for all 15 names. Union-log SHA256:
+`540e4218ca8b545df52539c1cf66ebe1fa238ac0280662e0300fe7a634435a71`.
+
+Next: preserve these exact measures when transporting to the original
+associated integration carrier and its actual observables. Fullness,
+fixed-end parameters, epsilon powers and singular-distribution
+identification must each be proved or explicitly retained, never inferred
+from the all-edge reader equivalence or from contact support.
+
+This is the ACTUAL REGULAR measure product, not the full paper Delta
+distribution or the physical-prescription indicator. No general fixed-end
+integral or Proposition 7.5 is claimed. Independent local target-C oracle
+acceptance and identification with the original supplied associated flow
+remain open; the completed word/component geometry does not supply them.
+Full (5.14)/(5.59), general Case 2, P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1
+remain open. Protected edits and external worktrees stay untouched.
+Same active ten-minute heartbeat; local checkpoints only, no new push.
+
+C507 verification completed on the frozen 14-path index
+`c28fd4db8f08ca0402837ea21bf2f01ccb9505e1`. Strict compilation of all
+seven production modules and the umbrella passed ROOT68742, actual exit
+zero, with eight empty logs. Full `scripts/verify.sh` passed ROOT11359,
+actual exit zero: 11474 build jobs, 2818 modules, 2819 trust-scanned files,
+5866 internal import edges, 18089 axiom-audited declarations, 20242
+blueprint declarations, 26 English documents, and 389 documentation files /
+412 local links. The absent Examples target was explicitly skipped, not
+counted as compiled. Full-gate log SHA256:
+`085d62d04d66d7ecbc519ba845a90f641a78be576c470f8f6477c88481ce3e1c`.
+Post-build strict umbrella ROOT39255 passed, actual exit zero, empty log.
+Independent frozen-index QA passed: exact seven-module manifests and
+registrations, import-only promotion deltas, three identical 158-line
+ledger sections, preserved historical text and excluded protected edits.
+Only these three pending-receipt paragraphs are replaced after the gate.
+Local checkpoint only; no push.
+
 ## CYCLE 506: original mixed-atom component domains, fluxes and coordinates (2026-09-17)
 
 Base: verified C505 `c436ae3bf164a064a0783fa1b6f746bbe43b9146`.

@@ -7,6 +7,34 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C507 starts from verified C506 `8295dce`. Seven modules prove ACTUAL
+singular regular component-measure products: fixed-bottom fibers and
+all-bottom integrated joints, each also with the EXACT strict time-domain
+restriction. Finiteness/sigma-finiteness, full bottom coordinates and their
+ordinary-volume preservation are DERIVED. Zero/Dirac formulas fix actual
+mass; contact support alone does not. All original C/O atoms, empty parts,
+empty/fixed bottom ends and independent schedules/presentations remain.
+
+All seven final scratches and first current-main union passed strict
+checks at default budgets plus independent semantic/delta QA. Enumeration
+bridges and local type annotations resolved implementation mismatches
+without changing statements or measures. Exact production/full-gate
+receipts follow actual completion in the three ledgers.
+
+Next: transport to original associated integration carriers and actual
+observables, proving required fullness/end-status and normalization
+bridges. All-edge reader charts do not by themselves establish star-edge
+integration with arbitrary fixed-end data. The complete paper Delta and
+physical-prescription indicator are still separate obligations.
+
+Independent local target-C oracle acceptance and agreement with the
+original supplied associated flow remain open. Full (5.14)/(5.59),
+P5.16, Proposition 7.5 and Theorem 1 are not closed. Keep first-band and
+terminal obstructions, protected edits and external worktrees.
+Same active ten-minute heartbeat; local commits only, no new push.
+
+## Previous operational frontier: C506 (2026-09-17)
+
 C506 starts from verified C505 `c436ae3`. Seven modules now cover
 ORIGINAL mixed C/O complete component restrictions: exact four-port
 presentation/state pullbacks, regular-contact and separate printed/radial
@@ -35,7 +63,7 @@ Full (5.14)/(5.59), P5.16 and Theorem 1 are not closed. Keep first-band
 and terminal obstructions, protected edits and external worktrees.
 Same active ten-minute heartbeat; local commits only, no new push.
 
-## Previous operational frontier: C505 (2026-09-17)
+## Historical operational frontier: C505 (2026-09-17)
 
 C505 starts from verified C504 `e398f5d`. Six modules prove the SAME
 actual-word restriction on clipped positive Footnote-6 bands, exact
