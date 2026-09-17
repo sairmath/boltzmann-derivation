@@ -1,5 +1,43 @@
 # Progress log
 
+## 2026-09-17: constructed raw closed-null ordinary Alexander/BFK consumer
+
+Starting from pushed checkpoint `bd485360750f4976ce9e5cdf415fab58ab24c622`,
+six modules construct the unchanged `OriginalHardSphereRegularityInput`.
+The incoming locus is open by finite closed contact/nonincoming tests.
+The ordinary preimage of the nonsimultaneous quotient carrier is therefore
+open relative to physical nonoverlap. Its relative complement has a closed
+AMBIENT image, with nonoverlap containment explicit. Actual AE originals and
+quotient coverage give nullity for AMBIENT volume of this same exception.
+
+Strict incoming uniqueness recovers the literal initial phase from the
+constructed global original. Every real observation stays in the SAME raw
+carrier. Its actual continuous quotient projection is injective; the
+standard-Borel/Lusin--Souslin argument proves a measurable embedding without
+asserting continuity of its incoming inverse. Exact raw/quotient commutation
+then proves Borel measurable raw flow equivalences with physical negative-time
+inverses. The actual inclusion and existing AE ambient volume law prove exact
+preservation of the existing regular-subtype measure. Whole-real restriction,
+arbitrary-original uniqueness, unordered nonsimultaneity and the physical BFK
+bound fill every field of the unmodified ordinary consumer.
+
+All six new modules, the umbrella and complete axiom audit pass eight actual-
+path trust-zero, warnings-as-errors, autoImplicit-false checks on unchanged
+bytes. Six individual real builds pass. All 37 new public declarations are
+registered exactly once; the inventory has 371 modules and 2,088 declarations.
+The unchanged full gate exits zero in 248.269 seconds, reporting 10,416 build
+jobs, 1,760 umbrella modules, 1,761 trust-scanned files, 3,638 internal edges,
+11,313 axiom declarations and 13,466 blueprint declarations. Only the three
+permitted standard axioms occur. The absent optional examples target is
+explicitly skipped. Exact signatures, hashes and immutable evidence are
+linked from the inventory and source/handoff record.
+
+This closes the existing ordinary closed-null consumer. No full supplied-TeX
+closure is claimed: arbitrary-history source C-reduction, first-band consistency, printed governing-rule
+identification and atom-versus-particle-line count semantics remain open.
+The false BFK boundary-strictness clause stays explicitly refuted. Automatic
+continuation remains active; locked sources and protected work are untouched.
+
 ## 2026-09-16: open invariant nonsimultaneous scattering carrier
 
 Starting from pushed checkpoint `de87b66c005d0f1a066a028d9156f2dcab71254c`,

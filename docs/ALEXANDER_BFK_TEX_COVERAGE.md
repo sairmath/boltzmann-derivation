@@ -16,19 +16,18 @@ values must survive every bridge. Impossible total-certified realizations
 on exceptional singular initial states are not a completion route.
 
 The user's latest acceptance criterion also requires ALL Alexander inputs
-actually consumed by the Boltzmann paper to be connected. Consequently the
-older external-only exclusion of `OriginalHardSphereRegularityInput` is no
-longer a completion exemption. The proved ordinary all-real-time flow and
-quotient theorems do not themselves inhabit that old closed-null-set input.
-The exact source Proposition 1.2 interface and its intended collision
-quotient interpretation must be resolved, not marked complete by the
-narrower theorem or silently weakened.
+actually consumed by the Boltzmann paper to be connected. The older external-
+only exclusion of `OriginalHardSphereRegularityInput` is not a completion
+exemption. The continuation after `bd48536` constructs that UNCHANGED ordinary
+input, with a single closed null raw exceptional set and the exact Borel
+measure-preserving flow on its literal complement. The remaining prescribed/
+truncated source correspondence still prevents full supplied-TeX completion.
 
 ## Statement-by-statement obligations
 
 | Supplied statement | Current evidence and exact remaining work |
 |---|---|
-| Boltzmann Proposition 1.2 ordinary Alexander consumer | The finite Euclidean all-real-time AE unique, measure-preserving physical flow and genuine quotient/local-smooth statements are proved. The existing open scattering domain carries a genuine measure-preserving real-time group. After `de87b66`, actual zero/one word events and two-ended completion construct an OPEN invariant nonsimultaneous subcarrier in the SAME quotient. Chronology recognition covers incoming collision observations, and AE physical laws imply canonical uncompleted quotient conullness. Its QUOTIENT complement is closed null. Every actual original through a member is globally nonsimultaneous by strict-incoming phase injectivity and uniqueness. No inhabitant of `OriginalHardSphereRegularityInput` is constructed: incoming raw-phase topology, the single CLOSED null raw exceptional set and the exact same-raw-carrier measurable flow certificate remain obligations. Locked paper page 4 explicitly prints closedness. Do not infer raw closedness or incoming-section continuity from quotient results. |
+| Boltzmann Proposition 1.2 ordinary Alexander consumer | After `bd48536`, `alexanderOriginalHardSphereRegularityInput` constructs the UNCHANGED existing input. The exception is explicitly contained in nonoverlap, closed in AMBIENT raw configuration space, and AMBIENT-volume null. The literal complement retains incoming collision states and is invariant under the actual real-time flow. Strict-incoming quotient injectivity plus Lusin--Souslin proves the genuine raw projection is a Borel embedding; pointwise raw/quotient commutation yields Borel measurable raw equivalences, with exact zero/composition/inverse and existing-subtype-volume preservation. Every regular phase follows a genuine original, unique among arbitrary originals, with global unordered nonsimultaneity and the proved BFK bound. The finite Euclidean `d >= 2`, positive diameter and consumer positive-particle/vacuum conventions are unchanged. All six modules, eight strict checks, six real builds, exact-once registration of 37 declarations and the unchanged complete gate PASS. This existing consumer is CLOSED. Existing genuine quotient/local-smooth statements remain separate; no raw section continuity or raw ambient smoothness is asserted. |
 | BFK Theorem 1: optional hard-sphere reflections | `PhysicalFiniteTrajectory.collisionCount_le_bFKCollisionBound` proves the physical finite-path bound without nonoverlap; `not_nonempty_infiniteCollisionSequence` excludes infinite indexed events. `BFK.exists_arbitrarily_many_zeroDeflection_contact_tags` now strictly proves that the literal non-strict algebraic contact/update rule alone allows arbitrarily many gratuitous tags with no velocity change. Genuine reflections, not these tags, are counted. The source aggregation below records the exact convention. |
 | BFK Theorem 2: cylinder billiards | Physical configuration reflections, cylinder support, actual finite path extraction, the finite bound and exclusion of infinite indexed reflections are proved. The source aggregation below separates finite paths, infinite sequences and arbitrary raw trajectories. |
 | BFK Lemma 1: common-cylinder nondegeneracy | Connected-component contraction proves `BFK.cylinder_nondegeneracy` with concrete positive constant `(2 * (N + 1)^2)^(-1)`, including empty obstacle graphs. See the source aggregation below. |
@@ -43,6 +42,26 @@ narrower theorem or silently weakened.
 | Alexander (5): truncated cluster/recollision bounds | Exact physical collision-graph components satisfy both bounds by actual one-event induction. Literal source component and cluster equivalences prove C-molecule bond recollision equals collisions minus particle lines plus one, including isolated particles. `truncatedExactCluster_closed_bounds` transfers the particle cap and nonnegative source bond recollision cap for the concrete physical rule under a genuine C-molecule reduction and `1 <= Lambda`, WITHOUT terminal collision freedom. Proved global finiteness constructs a later strict observation retaining exactly the original closed events. For genuine reductions, the existing source particle-count gate now equals the actual history gate, and any two reductions at the same closed horizon have identical gates. Arbitrary-history reduction existence and identification with the printed source semantics remain. Particle count is explicit; no equality with the literal printed atom-count variant is asserted. |
 
 ## Active implementation sequence
+
+After pushed checkpoint `bd48536`, the ordinary raw closed-null consumer is
+constructed in six modules. Relative openness of the incoming preimage gives
+ambient closedness, and actual AE original coverage gives ambient nullity of
+the SAME exception. Literal original construction and quotient uniqueness
+prove same-raw-carrier invariance. The genuine projection is a Borel embedding;
+pointwise commutation gives Borel raw measurable equivalences. Actual measure
+transport and the proved physical BFK theorem fill the existing consumer
+fields without adding premises or weakening its type. Eight unchanged-byte
+actual-path trust-zero, warnings-as-errors, autoImplicit-false checks, six
+individual real builds and the unchanged full gate all pass (248.269 seconds).
+Every one of the 37 new declarations is registered exactly once; exact
+signatures, hashes and immutable evidence are linked from the source/handoff
+record and inventory. The ordinary closed-null consumer obligation is CLOSED.
+
+The next substantive obligations are source C-reduction construction for
+arbitrary incoming histories, first-band consistency, printed governing-rule
+identification and atom-versus-particle-line count semantics. The whole
+supplied-TeX task remains OPEN, and the false BFK boundary strictness stays
+explicitly refuted. Earlier checkpoint snapshots follow for provenance.
 
 After pushed checkpoint `de87b66`, actual velocity discontinuities exclude
 all nonparticipants from the one-collision candidate. Local incoming

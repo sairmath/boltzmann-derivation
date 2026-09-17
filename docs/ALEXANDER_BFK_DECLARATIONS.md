@@ -96,6 +96,11 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderIncomingMaximalFlight.lean` | `58d98a466fd30765c3da5c335301d9188a88beafc318312d25f150e921db767c` |
 | `AlexanderIncomingParticleFlight.lean` | `f9eb54fd3361215251dfab0f15ca0f74bbd6bd71968f134ae7a0ae87e3c56230` |
 | `AlexanderIncomingReductionEvents.lean` | `e547c83e5e5a0b1715f4498089271ac220a9e37b906a4b60aef957d78dd88fea` |
+| `AlexanderIncomingScatteringFlow.lean` | `1cbcea838e1a2491ceee69e71ca2bf07308e6bc06c5e0efdcd78742fac37bd5f` |
+| `AlexanderIncomingScatteringMeasure.lean` | `1ed697b33f515d487cad75661f2758dd39eff312533aef1defc49a6312a2e5bb` |
+| `AlexanderIncomingScatteringProjection.lean` | `b3b2dac3d6d8af9c656182538f85f08ab41b2e87e7b60507858a5eb41e3ca634` |
+| `AlexanderIncomingScatteringRealization.lean` | `70e5609cbd38799d2185afb68ade5a3de7228cc5e74d56d86422c3d289a33e00` |
+| `AlexanderIncomingScatteringTopology.lean` | `ff1b40c887b177de94ad0f4323b2aeaddd3f2f64e153fa8a51385c779073a0dd` |
 | `AlexanderIncomingSegmentEquiv.lean` | `b1f4e9d9bb7e93c758b6815f8981a8dc8560ae6dc882b6fc424a2ccfb0946d21` |
 | `AlexanderIncomingTimeSlots.lean` | `2777aceabba5d804ef670567d6bad344e3786cb479a4f9976c3b37a283f6a363` |
 | `AlexanderInitialMaximalFlight.lean` | `e47cd7b9ffa097a5854e87d77b97e45e913afe4668f3f29fb63484604168cf6b` |
@@ -223,6 +228,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderOriginalRealTimeFlow.lean` | `3a0238b5d08be429075310e2675b1ec504aef6c648926c4280a6def46c35fe0d` |
 | `AlexanderOriginalRealTimeNullImages.lean` | `1172b756c1817178c590bba125e9898d55da400b855fca8e3ab553960da827f8` |
 | `AlexanderOriginalRealTimeVolume.lean` | `03845168b5dc7f799c9ae4c344b1e0f73e98db29fdd7856981b6511aa7965657` |
+| `AlexanderOriginalRegularityInput.lean` | `acfc5855427a3e84398484b4d3251d9c185777449f458af6fffc6482c83913ba` |
 | `AlexanderOriginalReverseCandidate.lean` | `183176501bbd00b07609d1018ef442ffddea9f793663e34cdecfb800d7af02aa` |
 | `AlexanderOriginalReverseComparison.lean` | `d512166d4db4ba716d725b344326748ab4b6cfe64317e1d449d1795c2629b7ec` |
 | `AlexanderOriginalReversePrefix.lean` | `68d8c01f8e1d21e0a5c7d96ed7631f216588bd8e2268ddeaeb7fcf0a8736fd55` |
@@ -1127,6 +1133,55 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.TopologicalReduction.alexanderIncomingCollisionTimeEquiv_symm_time` — [source](../Boltzmann/HardSphere/AlexanderIncomingReductionEvents.lean#L66)
 - `Boltzmann.Molecule.TopologicalReduction.alexanderAllCollisionAtomsIncomingEquiv` — [source](../Boltzmann/HardSphere/AlexanderIncomingReductionEvents.lean#L78)
 - `Boltzmann.Molecule.TopologicalReduction.alexanderAllCollisionAtomsIncomingEquiv_time` — [source](../Boltzmann/HardSphere/AlexanderIncomingReductionEvents.lean#L103)
+
+## AlexanderIncomingScatteringFlow.lean
+
+- `Boltzmann.HardSphere.alexanderIncomingScatteringRealTimeEquiv` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringFlow.lean#L25)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringRealTimeEquiv_apply` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringFlow.lean#L39)
+- `Boltzmann.HardSphere.measurable_alexanderIncomingScatteringRealTimeEquiv` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringFlow.lean#L47)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringRealTimeMeasurableEquiv` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringFlow.lean#L64)
+- `Boltzmann.HardSphere.measurePreserving_alexanderIncomingScatteringRealTimeEquiv` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringFlow.lean#L75)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringRealTimeMeasurableEquiv_zero` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringFlow.lean#L98)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringRealTimeMeasurableEquiv_add` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringFlow.lean#L106)
+
+## AlexanderIncomingScatteringMeasure.lean
+
+- `Boltzmann.HardSphere.ae_mem_incomingScatteringRegularSet` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringMeasure.lean#L23)
+- `Boltzmann.HardSphere.volume_alexanderIncomingScatteringExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringMeasure.lean#L39)
+- `Boltzmann.HardSphere.closed_null_incomingScatteringExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringMeasure.lean#L56)
+- `Boltzmann.HardSphere.map_incomingScatteringRegularMeasure_subtypeVal` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringMeasure.lean#L68)
+
+## AlexanderIncomingScatteringProjection.lean
+
+- `Boltzmann.HardSphere.alexanderIncomingScatteringRegularOrdinary` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringProjection.lean#L25)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringRegularOrdinary_mem` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringProjection.lean#L38)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringRegularProjection` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringProjection.lean#L52)
+- `Boltzmann.HardSphere.continuous_alexanderIncomingScatteringRegularProjection` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringProjection.lean#L60)
+- `Boltzmann.HardSphere.injective_alexanderIncomingScatteringRegularProjection` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringProjection.lean#L69)
+- `Boltzmann.HardSphere.measurableEmbedding_alexanderIncomingScatteringRegularProjection` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringProjection.lean#L82)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringRegularProjection_flow` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringProjection.lean#L102)
+
+## AlexanderIncomingScatteringRealization.lean
+
+- `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.allActiveContactsStrictIncoming` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringRealization.lean#L23)
+- `Boltzmann.HardSphere.exists_original_of_mem_incomingScatteringRegularSet` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringRealization.lean#L33)
+- `Boltzmann.HardSphere.incomingScatteringRegularSet_subset_originalInvariantCarrier` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringRealization.lean#L51)
+- `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.rawFlow_eq` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringRealization.lean#L64)
+- `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.mem_incomingScatteringRegularSet` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringRealization.lean#L79)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringRegularSet_mapsTo` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringRealization.lean#L96)
+
+## AlexanderIncomingScatteringTopology.lean
+
+- `Boltzmann.HardSphere.isOpen_setOf_allActiveContactsStrictIncoming` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringTopology.lean#L26)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringOrdinaryDomain` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringTopology.lean#L46)
+- `Boltzmann.HardSphere.isOpen_alexanderIncomingScatteringOrdinaryDomain` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringTopology.lean#L56)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringNonoverlapDomain` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringTopology.lean#L65)
+- `Boltzmann.HardSphere.isOpen_alexanderIncomingScatteringNonoverlapDomain` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringTopology.lean#L72)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringTopology.lean#L81)
+- `Boltzmann.HardSphere.alexanderIncomingScatteringExceptionalSet_subset_nonoverlap` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringTopology.lean#L88)
+- `Boltzmann.HardSphere.isClosed_alexanderIncomingScatteringExceptionalSet` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringTopology.lean#L98)
+- `Boltzmann.HardSphere.mem_originalRegularSet_incomingScattering_iff` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringTopology.lean#L106)
+- `Boltzmann.HardSphere.originalRegularSet_incomingScattering_eq_image` — [source](../Boltzmann/HardSphere/AlexanderIncomingScatteringTopology.lean#L128)
 
 ## AlexanderIncomingSegmentEquiv.lean
 
@@ -2187,6 +2242,12 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.alexanderOriginalRealTimeFlow_neg_coe_ae` — [source](../Boltzmann/HardSphere/AlexanderOriginalRealTimeVolume.lean#L88)
 - `Boltzmann.HardSphere.aemeasurable_map_alexanderOriginalRealTimeFlow` — [source](../Boltzmann/HardSphere/AlexanderOriginalRealTimeVolume.lean#L110)
 - `Boltzmann.HardSphere.alexanderOriginalRealTimeFlow_original_ae` — [source](../Boltzmann/HardSphere/AlexanderOriginalRealTimeVolume.lean#L134)
+
+## AlexanderOriginalRegularityInput.lean
+
+- `Boltzmann.HardSphere.alexanderIncomingScatteringFlow_trajectory_original_and_noSimultaneous` — [source](../Boltzmann/HardSphere/AlexanderOriginalRegularityInput.lean#L33)
+- `Boltzmann.HardSphere.alexanderOriginalHardSphereFlowCertificate` — [source](../Boltzmann/HardSphere/AlexanderOriginalRegularityInput.lean#L58)
+- `Boltzmann.HardSphere.alexanderOriginalHardSphereRegularityInput` — [source](../Boltzmann/HardSphere/AlexanderOriginalRegularityInput.lean#L87)
 
 ## AlexanderOriginalReverseCandidate.lean
 

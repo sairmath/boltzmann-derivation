@@ -12,12 +12,32 @@ a false printed statement was proved. The full task remains OPEN.
 
 The latest all-paper-needed acceptance criterion also includes the legacy
 ordinary Alexander consumer. Locked Proposition 1.2 on page 4 explicitly
-requires a CLOSED null exceptional set. The existing proved conull invariant
-flow and quotient results are not a constructor for
-`OriginalHardSphereRegularityInput`, whose closed-null-set field remains
-open. The old narrower scope exclusion no longer exempts this interface.
-Its exact source meaning must be addressed rather than silently dropping
-closedness or relabeling the weaker aggregate as that input.
+requires a CLOSED null exceptional set. The continuation after `bd48536`
+constructs the unchanged `OriginalHardSphereRegularityInput`: closedness
+is proved in AMBIENT raw configuration space, nullity is for AMBIENT volume,
+and the exceptional set is contained in actual nonoverlap. The literal raw
+complement retains incoming collisions and is invariant under all real times.
+The genuine raw projection is a Borel embedding by strict-incoming injectivity
+and Lusin--Souslin. This proves exact Borel raw flow equivalences, not only
+AE measurable representatives or a change of measurable structure. Actual
+inclusion transfers the volume law to the existing regular-subtype measure.
+Every regular phase has a unique genuine original, global unordered
+nonsimultaneity and the proved numerical BFK bound. The explicit hypotheses
+remain finite Euclidean labels, `d >= 2` and `epsilon > 0`; the final input's
+positive-particle contract and vacuum convention are unchanged. The six-module,
+37-declaration construction passes eight unchanged-byte actual-path strict
+trust-zero, warnings-as-errors, autoImplicit-false checks and six individual
+real builds. The unchanged complete gate exits zero in 248.269 seconds. Every
+public declaration is registered exactly once; only the three permitted
+standard axioms occur. Exact signatures, hashes and immutable evidence are
+retained in the inventory and source/handoff record. The UNCHANGED ordinary
+closed-null consumer is now frozen as constructed, not externally assumed.
+
+The source C-reduction/governing-rule/count correspondence and first-band
+obligations remain OPEN; this consumer construction is not full supplied-TeX
+closure. No raw incoming section is claimed continuous, no raw smoothness
+is inferred from quotient charts, and no false BFK boundary strictness is
+claimed proved. The older continuation entries below are historical snapshots.
 
 The continuation after pushed `de87b66` constructs an OPEN invariant conull
 nonsimultaneous carrier in the SAME full collision quotient. Actual unchanged
