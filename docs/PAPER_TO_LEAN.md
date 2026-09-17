@@ -19978,6 +19978,178 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 508: original full-carrier measure and lower-integral products (2026-09-17)
+
+Base: verified C507 `a354ec21385cf3138b6f0e0fcc002653bd3694ad`.
+Seven modules transport the actual regular component-measure identities
+to the ORIGINAL full real-star associated-variable carrier, retaining the
+literal time domain and the exact Definition-7.3 prefactor.
+
+Source: Definitions 3.1--3.2, printed pages 25--26; Definition 5.14 and
+the complete-component decomposition of Proposition 5.16, pages 49--53;
+Definition 7.3 / Remark 7.4 and the COMPLETE Proposition 7.5 proof,
+equations (7.7)--(7.16), pages 64--67, and Remarks 7.6--7.7.
+Root reread that complete Section-7.2 context during this cycle.
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+ORIGINAL fullness is EXPLICIT. Neither Definition-5.7 representative
+membership nor complete-component partitioning implies free nonempty
+ends. Proposition 7.5 itself requires fullness. Every component's fullness
+is instead DERIVED from original fullness and the literal primitive
+edge-form reader. No endpoint is retagged and no fixed end integrated away.
+
+Definition514FullAssociatedCoordinates constructs the measurable
+equivalence from original star phases / REAL atom clocks to the family
+of actual components' original star phases / REAL clocks. It composes the
+existing exact full star/all-edge charts and the actual component-state
+chart. Its commuting square, literal inverse-atom clock reader and
+literal inverse-edge star-phase reader are proved. Negative clocks,
+empty ends, atom-free parts and the empty residual are preserved.
+
+Definition73FullRegularAssociatedSigmaFinite derives sigma-finiteness
+of the ACTUAL original full regular measure from its proved measurable
+pushforward to the already sigma-finite scheduled regular joint measure.
+There is no replacement by ordinary all-state volume or new mass premise.
+
+Definition514FullRegularAssociatedMeasureProduct transports the ACTUAL
+original full regular measure to the product of the ACTUAL independently
+scheduled local full regular measures. The proof maps both sides through
+the product of the genuine full/all-edge charts, uses the exact C507
+singular joint product, then the injectivity of the measurable chart's
+measure map. Product mapping uses DERIVED target joint sigma-finiteness;
+no source-measure normalization or compatibility assumption is added.
+
+Definition514FullWindowedAssociatedMeasureProduct restricts that equality
+to precisely the original strict domain (7.5). The complete clock reader
+and the existing actual component-domain iff give the entire local
+rectangle, including BOTH strict layer endpoints and every parent
+inequality. Local full-measure sigma-finiteness is derived before
+product restriction. There is no total chronology sector or time clamp.
+
+Definition514FullAssociatedEpsilonProduct proves additivity of the
+LITERAL Definition-7.3 integer exponent over all actual Option-indexed
+parts. It derives particle-line counts from the genuine component-line
+Sigma equivalence and uses the full-molecule edge-minus-two-atoms identity
+on the original and proved-full local molecules. For positive epsilon,
+the real prefactors and their ofReal images factor exactly. This is NOT
+the Definition-3.23 nonroot exponent. Integer subtraction and the
+natural dimension-minus-one convention are unchanged.
+
+Definition514FullRegularAssociatedLIntegralProduct first proves raw
+lower-integral factorization for an EXPLICIT component-local product
+observable evaluated through the SAME chart, for arbitrary real epsilon.
+Local AE measurability and derived sigma-finiteness suffice; finite
+integrals are not assumed. For positive epsilon it then factors the
+EXISTING regular lower functional, with the exact literal epsilon factor
+on every term. No replacement operator is defined.
+
+Definition514FullWindowedAssociatedLIntegralProduct gives the exact raw
+strict-domain product formula. AE measurability is required ONLY under
+each actual local RESTRICTED measure, not globally. Infinite integrals
+and zero factors retain ENNReal conventions. No epsilon scalar is inserted
+into this separate raw formula. No arbitrary physical observable is
+assumed to split in either integral theorem.
+
+Exact final production sources:
+
+- `Boltzmann/HardSphere/Definition514FullAssociatedCoordinates.lean`: 113 lines / 6027 bytes.
+  SHA256 `18f0b1b9122fee4256516ff95437ffc5547a0b53a2261326b6fef600a2147d08`.
+- `Boltzmann/Molecule/Definition73FullRegularAssociatedSigmaFinite.lean`: 54 lines / 2283 bytes.
+  SHA256 `8200a655fad5d8caebbe893344998716e1efc06ab3090bf76c6a3e618ae78bcd`.
+- `Boltzmann/HardSphere/Definition514FullRegularAssociatedMeasureProduct.lean`: 131 lines / 7524 bytes.
+  SHA256 `c300de51cd8d777386c5d8006bce0388306890f1d37360a14d46e76981f8273c`.
+- `Boltzmann/HardSphere/Definition514FullWindowedAssociatedMeasureProduct.lean`: 124 lines / 7093 bytes.
+  SHA256 `743f8c6d6fa091eaf1b865eef00bd43efe0088a5a566e23e01819afdafe2eb48`.
+- `Boltzmann/HardSphere/Definition514FullAssociatedEpsilonProduct.lean`: 115 lines / 5667 bytes.
+  SHA256 `82e1e7b6c82dd90c474acad16eece1507b1986eeeb8965e8d2f70e2cd17a7385`.
+- `Boltzmann/HardSphere/Definition514FullRegularAssociatedLIntegralProduct.lean`: 129 lines / 7435 bytes.
+  SHA256 `430ac062f3f2a24e9a515a6c649b8c4dde1e0fa29cba0def794468f8b0b324bc`.
+- `Boltzmann/HardSphere/Definition514FullWindowedAssociatedLIntegralProduct.lean`: 109 lines / 6175 bytes.
+  SHA256 `aac1ba42765dbc6df7dbb42f97431e4b4dde251d71f08ec2fde4a4fb4c1bd866`.
+
+Total: 775 lines / 42204 bytes, 14 public declarations (1 definition,
+13 theorems), no private declarations. FullAssociatedCoordinates and
+FullRegularAssociatedSigmaFinite are BYTE-IDENTICAL to their final
+scratches; the remaining five change ONLY scratch imports to production.
+Their final scratch SHA256 values, in packet order, are:
+`0ef771027b7539235cd48aa0b3da08642de323ddb0a179679501f8d6a55b5fee`,
+`3d7eb5eb089879331d9a601849b057ae2f8976a2c81f62de9ccd6bacd433c9eb`,
+`9572e075de3ab2627b6b691ca80dab1a9b51f9b6a68ea122b409dcdb8578e473`,
+`7d98f13166dac78a9fba229cd213810a42b0853bdc72ec3c5b152d292a096a28`,
+`e18c97fa43f12233dd261a4f21366f214299fbf972140b1f7ca611df13e3dd03`.
+Exact public names appended once in source order to BOTH registries:
+
+- `Boltzmann.HardSphere.definition514ComponentPart_isFull`
+- `Boltzmann.HardSphere.definition514FullAssociatedMeasurableEquiv`
+- `Boltzmann.HardSphere.definition514FullAssociatedMeasurableEquiv_allEdge`
+- `Boltzmann.HardSphere.definition514FullAssociatedMeasurableEquiv_time`
+- `Boltzmann.HardSphere.definition514FullAssociatedMeasurableEquiv_starEdge`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.sigmaFinite_definition73FullRegularAssociatedMeasure`
+- `Boltzmann.HardSphere.definition514FullRegularAssociatedMeasure_map_eq_components`
+- `Boltzmann.HardSphere.definition514FullRegularAssociatedMeasure_restrict_timeDomain_map_eq_components`
+- `Boltzmann.HardSphere.definition514FullAssociatedEpsilonExponent_eq_sum`
+- `Boltzmann.HardSphere.definition514FullAssociatedEpsilonFactor_eq_prod`
+- `Boltzmann.HardSphere.definition514FullAssociatedEpsilonFactor_ofReal_eq_prod`
+- `Boltzmann.HardSphere.definition514FullRegularAssociatedMeasure_lintegral_prod`
+- `Boltzmann.HardSphere.definition514FullRegularAssociatedLIntegral_prod`
+- `Boltzmann.HardSphere.definition514FullRegularAssociatedMeasure_timeDomain_lintegral_prod`
+
+All final scratches passed strict compilation with trust zero, warnings
+as errors, autoImplicit false and DEFAULT resources. Coordinates and
+SigmaFinite passed FIRST within ROOT64181. FullMeasureProduct's FIRST
+then exposed a finite root-enumeration mismatch; its SECOND implicit
+instance rewrite did not locate the canonical enumeration. Its THIRD
+within ROOT77581 passed after an EXPLICIT same-root Fintype equality by
+Subsingleton elimination. Only that proof-local block changed; reversal
+recovers original SHA256
+`7e85522db255106c6824702f44e2f6e391568ab6713c125671644eb6b86c02fb`.
+The public theorem and all surrounding bytes are unchanged.
+WindowedMeasureProduct passed FIRST in that same chain.
+
+EpsilonProduct and the initial raw LowerIntegralProduct passed FIRST
+within ROOT10534. Adding its second, exact existing-functional theorem
+passed ROOT97158, actual exit zero. WindowedLowerIntegralProduct passed
+FIRST ROOT36293, actual exit zero. Independent full-source/direct-API
+semantic QA passed for ALL seven final files; the sole enumeration
+proof-block change passed byte-exact reversible QA. No resource, linter,
+trust, carrier, measure or statement relaxation was introduced.
+
+Current C507 plus all seven final scratches passed FIRST union ROOT83916,
+actual exit zero; all 14 declarations use only the permitted standard
+axioms. Union-log SHA256:
+`218f3ad6a86791c66bf0333b47c6f97e6776e3e63ad6e94c24ab959f7f1d51c3`.
+
+Next: signed real integration with original-measure integrability, and
+source-facing identification of actual observables. Existing AE actual
+reduction-existence results are NOT the independent local prescribed
+oracle-acceptance theorem. The latter cannot be inferred from an oracle's
+internal uniqueness or from the completed geometric component squares.
+
+No complete paper Delta distribution, general fixed-end integral,
+physical-prescription indicator identity or Proposition 7.5 is claimed.
+Full (5.14)/(5.59), general Case 2, P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1
+remain open. Protected edits and external worktrees stay untouched.
+Same active ten-minute heartbeat; local checkpoints only, no new push.
+
+C508 verification completed on the frozen 14-path index
+`4065de152ef13972f780beeab4e0be5e7d3aaae7`. Strict compilation of all
+seven production modules and the umbrella passed ROOT69159, actual exit
+zero, with eight empty logs. Full `scripts/verify.sh` passed ROOT7253,
+actual exit zero: 11481 build jobs, 2825 modules, 2826 trust-scanned files,
+5884 internal import edges, 18103 axiom-audited declarations, 20256
+blueprint declarations, 26 English documents, and 389 documentation files /
+412 local links. The absent Examples target was explicitly skipped, not
+counted as compiled. Full-gate log SHA256:
+`9f79c3095e810f1e0851c575df5af4f29dd8b36c4665005c3671434b64a68211`.
+Post-build strict umbrella ROOT4026 passed, actual exit zero, empty log.
+Independent frozen-index QA passed: exact seven-module manifests and
+registrations, import-only promotion deltas, three identical 158-line
+ledger sections, preserved historical text and excluded protected edits.
+Only these three pending-receipt paragraphs are replaced after the gate.
+Local checkpoint only; no push.
+
 ## CYCLE 506: original mixed-atom component domains, fluxes and coordinates (2026-09-17)
 
 Base: verified C505 `c436ae3bf164a064a0783fa1b6f746bbe43b9146`.

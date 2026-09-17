@@ -7,6 +7,37 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C508 starts from verified C507 `a354ec2`. Seven modules transport the
+ACTUAL regular singular component products to the ORIGINAL full real-star
+associated carrier, with exact strict time-domain restriction. Original
+fullness stays explicit; component fullness and measure sigma-finiteness
+are DERIVED. Literal star-edge and real-clock readers are preserved.
+
+The exact Definition-7.3 INTEGER epsilon exponent is additive over actual
+parts; positive-epsilon prefactors factor without substituting the
+Definition-3.23 nonroot exponent. For EXPLICIT component-local observables,
+the actual nonnegative integrals and the EXISTING regular lower functional
+factor; the strict-domain formula needs only local RESTRICTED AE
+measurability. Infinite values and zero fibers retain their actual meaning.
+
+All seven final scratches and first current-main union passed strict
+checks at default budgets plus independent semantic/delta QA. Only a
+proved same-carrier finite-enumeration equality was needed for one
+implementation mismatch. Exact production/full-gate receipts follow
+actual completion in the three ledgers.
+
+Next: signed real integrals with DERIVED original integrability, and the
+actual source-observable/indicator identification. AE actual-reduction
+existence is already available but does not prove that arbitrary supplied
+positive-band reduction oracles accept the constructed candidate.
+Complete paper Delta and general fixed-end integration remain separate.
+
+Full (5.14)/(5.59), P5.16, Proposition 7.5 and Theorem 1 are NOT closed.
+Keep first-band and terminal obstructions, protected edits and external
+worktrees. Same active ten-minute heartbeat; local commits only, no push.
+
+## Previous operational frontier: C507 (2026-09-17)
+
 C507 starts from verified C506 `8295dce`. Seven modules prove ACTUAL
 singular regular component-measure products: fixed-bottom fibers and
 all-bottom integrated joints, each also with the EXACT strict time-domain
