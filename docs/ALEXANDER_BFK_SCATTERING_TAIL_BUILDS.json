@@ -1,0 +1,28 @@
+[
+  {
+    "module": "AlexanderScatteringTailDomain",
+    "sha256": "83e51d1b5c5af1d8f78c54f17586345b184e23259712d659e4a818648dd01dde",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderScatteringTailDomain"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "40bfeb5be5a8e8f82493deb4bae911965b9b46218c8a7fa665c7c5ec7f411a5f"
+  },
+  {
+    "module": "AlexanderScatteringTailRealization",
+    "sha256": "2e515ae07778dfc3bb5900dc0efaea6bf8aa4cae7a82913edd88f451e33f9f90",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderScatteringTailRealization"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "61fe07f810c09ad4110ae090ae2edc4f855cc40d30e18b77b5d7d18c19810e69"
+  }
+]

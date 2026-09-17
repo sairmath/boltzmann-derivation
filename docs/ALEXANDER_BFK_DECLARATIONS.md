@@ -303,6 +303,8 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderRegularTransfer.lean` | `8b654be124bf5d4b85f0bc25ed8d5ccd02962783d3f8301de2de3cf283edc382` |
 | `AlexanderRelativeFreeFlight.lean` | `0b6b53db71df8534ef03efb5044cb1c1c014c02c2f76ab6f4d88a960bf0901a9` |
 | `AlexanderSaltationDeterminant.lean` | `083a29ebddedf00b7997a71598b927706ada726282fe57ac573593099233ca08` |
+| `AlexanderScatteringTailDomain.lean` | `83e51d1b5c5af1d8f78c54f17586345b184e23259712d659e4a818648dd01dde` |
+| `AlexanderScatteringTailRealization.lean` | `2e515ae07778dfc3bb5900dc0efaea6bf8aa4cae7a82913edd88f451e33f9f90` |
 | `AlexanderSeparationContinuation.lean` | `11ab9af2372f177861d84008214534afb3b4eacb07f96cbf4595810c38587821` |
 | `AlexanderSignedFiberPartition.lean` | `b026ed740541ce165f45b4b3d63dc15b899b6d55208425cc2856eb85f608a14a` |
 | `AlexanderSignedLocalChangeOfVariables.lean` | `1f7dc528b22f3f0d7d832f3c1739f468c4d9380f80d4c47028c4c4cefe9ea2f6` |
@@ -2813,6 +2815,23 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.det_id_add_smulRight` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L28)
 - `Boltzmann.HardSphere.det_add_smulRight_image` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L45)
 - `Boltzmann.HardSphere.det_collisionTimeCorrection` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L56)
+
+## AlexanderScatteringTailDomain.lean
+
+- `Boltzmann.HardSphere.alexander_quadratic_pos_on_nonneg_iff` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailDomain.lean#L30)
+- `Boltzmann.HardSphere.alexander_nondegenerate_freeTail_iff` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailDomain.lean#L57)
+- `Boltzmann.HardSphere.alexanderNondegenerateFreeTailDomain` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailDomain.lean#L90)
+- `Boltzmann.HardSphere.mem_alexanderNondegenerateFreeTailDomain_iff` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailDomain.lean#L99)
+- `Boltzmann.HardSphere.isOpen_alexanderNondegenerateFreeTailDomain` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailDomain.lean#L133)
+- `Boltzmann.HardSphere.alexanderNondegenerateFreeTailDomain_subset_zeroChronology` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailDomain.lean#L161)
+- `Boltzmann.HardSphere.OriginalHardSphereTrajectory.eq_freeTransport_of_nondegenerateFreeTail` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailDomain.lean#L170)
+- `Boltzmann.HardSphere.OriginalHardSphereTrajectory.noCollision_of_nondegenerateFreeTail` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailDomain.lean#L180)
+
+## AlexanderScatteringTailRealization.lean
+
+- `Boltzmann.HardSphere.alexanderNondegenerateFreeTailDomain_mapsTo` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailRealization.lean#L28)
+- `Boltzmann.HardSphere.original_configurationFreeTransport_of_nondegenerateFreeTail` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailRealization.lean#L41)
+- `Boltzmann.HardSphere.existsUnique_original_of_nondegenerateFreeTail` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailRealization.lean#L86)
 
 ## AlexanderSeparationContinuation.lean
 

@@ -21,6 +21,87 @@ That exact remaining consumer obligation is now explicit in the coverage
 ledger, alongside the prescribed/truncated source-semantic obligations.
 No closure claim or interface weakening follows from this audit.
 
+### Open whole-future scattering-tail cells after `d57c2a5`
+
+The source-component predicate bridge is committed and pushed as
+`d57c2a578a9ffc40352075ee0a3a46c03b6121dc`, with author and committer both
+`sairmath <math@sair.foundation>`. The next continuation addresses a genuine
+topological ingredient of the still-open CLOSED null exceptional-set
+consumer. Compact-time openness alone cannot control arbitrarily late
+contacts. `AlexanderScatteringTailDomain` instead treats the entire closed
+future half-line by an exact finite strict-inequality description.
+
+For relative position `q`, relative velocity `v` and nonnegative diameter,
+write `a = norm(v)^2`, `b = inner(q,v)` and `c = norm(q)^2 - epsilon^2`.
+With `a > 0`, positivity of `a*t^2 + 2*b*t + c` for ALL real `t >= 0`
+is equivalent to `c > 0` and `b > 0 OR b^2 < a*c`. The actual quadratic
+minimum proves necessity, including the zero radial coefficient; completing
+the square proves sufficiency for approaching pairs. Thus strict separation
+for all future times with NONZERO relative velocity is exactly an open
+finite-inequality condition. This is not a compact-time approximation or a
+claim of openness after silently admitting zero relative speeds.
+
+The configuration domain keeps the literal finite particle labels and every
+distinct pair. It is proved open by the actual continuous norm and inner
+product inequalities. Each of its states supplies every original compact
+zero-collision chronology cell. Consequently any actual original trajectory
+from it is the same physical free shear for its whole future and has no
+original collision, with time zero and all endpoint values retained.
+
+`AlexanderScatteringTailRealization` constructs EVERY field of the existing
+`OriginalHardSphereTrajectory` on that domain: initial value, nonoverlap,
+position continuity, incoming velocity convention, contact trigger,
+collision/discontinuity equivalence and the pointwise free-flight derivative.
+The derivative at zero is the original within-derivative on the nonnegative
+half-line, not an assumed two-sided extension. It obtains unique existence
+without an input trajectory certificate. Nonnegative free transport preserves
+this SAME domain and literal velocities. This is forward invariance of a
+free-tail cell, not full two-sided invariance of a regular flow carrier.
+
+All finite `d,N` are allowed for these geometric facts; openness requires
+`epsilon >= 0`, while the original-trajectory construction and comparison
+require `epsilon > 0`. Pairwise nonzero relative velocities and strict
+separation for ALL future times remain explicit domain conditions. No
+dimension restriction or source law is weakened at an external consumer.
+The tail cell itself is NOT claimed conull: initial configurations with
+future collisions need earlier collision charts. A conull family of genuine
+nondegenerate past/future tails, its endpoint-correct gluing through actual
+finite collision histories, and the required closed-null invariant
+exceptional set are still unproved. The source C-reduction/first-band and
+governing-rule/count-reading obligations also remain open. No new premise
+has been inserted into `OriginalHardSphereRegularityInput`.
+
+The next candidate route is explicitly UNPROVED: establish nullity of
+equal-velocity diagonals, pull it back at countably many integer times
+through the already proved actual real-time volume law, and combine that
+with `alexanderOriginalRealTimeFlow_collisionBound_bFK_ae` to construct
+nondegenerate tails beyond the last and before the first actual collision.
+This would still require genuine endpoint-correct local gluing and global
+invariance before defining any closed exceptional set. It is not an
+uncountable AE intersection or a new certificate field, and none of these
+remaining steps is counted as completed in this checkpoint.
+
+Both new source files, the umbrella and the complete axiom audit pass
+actual-path `--trust=0 -DwarningAsError=true -DautoImplicit=false`
+compilation on unchanged bytes: [four strict checks](ALEXANDER_BFK_SCATTERING_TAIL_STRICT.json).
+Both [individual real builds](ALEXANDER_BFK_SCATTERING_TAIL_BUILDS.json)
+pass on unchanged source bytes. All 11 new public declarations are
+registered exactly once in both registries; the complete
+[signature and source-hash inventory](ALEXANDER_BFK_DECLARATIONS.md)
+now contains 348 modules and 1,956 declarations.
+The unchanged complete `./scripts/verify.sh` exits zero in 805.622 seconds:
+[actual result](ALEXANDER_BFK_SCATTERING_TAIL_VERIFY.json) and
+[verbatim output](ALEXANDER_BFK_SCATTERING_TAIL_VERIFY.log).
+It reports 10,393 successful build jobs, 1,737 umbrella modules, 1,738
+trust-scanned files, 3,582 internal import edges, 11,181 axiom-audited
+declarations and 13,334 blueprint declarations. Only `Classical.choice`,
+`Quot.sound` and `propext` occur; the absent optional examples target is
+explicitly skipped. The full-gate log SHA-256 is
+`69cb9d734740bfb1d3b8d4842fac4504fdb6de7ca79aa5e1ba80a66621cea33d`.
+The locked TeX files, verification script and protected parallel work remain
+unchanged. This verifies the open tail cells and their actual original
+realization, not the still-open full closed-null-set consumer interface.
+
 ### Source component gates determined by physical reductions after `8666044`
 
 The positive-band observation completion is committed and pushed as

@@ -601,6 +601,8 @@ import Boltzmann.HardSphere.AlexanderRegularRealization
 import Boltzmann.HardSphere.AlexanderRegularTransfer
 import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
 import Boltzmann.HardSphere.AlexanderSaltationDeterminant
+import Boltzmann.HardSphere.AlexanderScatteringTailDomain
+import Boltzmann.HardSphere.AlexanderScatteringTailRealization
 import Boltzmann.HardSphere.AlexanderSeparationContinuation
 import Boltzmann.HardSphere.AlexanderSignedFiberPartition
 import Boltzmann.HardSphere.AlexanderSignedLocalChangeOfVariables
