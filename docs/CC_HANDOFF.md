@@ -7,6 +7,23 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+The user confirmed that dbbb5b0 and 050b05d are the latest OLD worker
+deliveries. The newer event incoming/outgoing and physical restriction
+edge/order/pair proposals were not received in the delivering conversation;
+they are future unassigned work here, not claimed worker completions.
+The first merge integrates dbbb5b0 unchanged: six modules and 42 public
+declarations for actual joint collision histories. Its original Alexander
+input/context remains explicit. The separate product-null endpoint and
+fixed-time-zero arguments must not be collapsed into an all-time no-collision
+claim. Source hashes and complete public registration are recorded in
+[the integration audit](WORKER_INTEGRATION_20260916.md).
+Fresh strict compilation and complete gates precede each merge commit.
+050b05d follows as a separate verified merge. C1481--C1483 remain ignored
+prototypes outside these merges. Preserve all external worktrees and the
+protected work-split edit. No push or branch deletion is authorized here.
+
+## Historical operational frontier: C488 (2026-09-16)
+
 C488 starts from verified C487 `fe6996d`, subsequently pushed on the
 user's explicit request. Two modules now construct exact sigma-equivalences
 from RECOMPUTED local AL-prime carriers to original AL-prime, first over
