@@ -44,6 +44,28 @@ narrower theorem or silently weakened.
 
 ## Active implementation sequence
 
+After pushed checkpoint `d57c2a5`, a whole-future nondegenerate free-tail
+domain is given an EXACT finite strict-inequality characterization and
+proved open. Both approaching and receding relative velocities, zero radial
+coefficient and time zero are retained; zero relative speed is explicitly
+excluded. The same physical free trajectory satisfies every existing
+original-law field and is unique among arbitrary original trajectories.
+Nonnegative free transport preserves this tail cell. This is a local
+ingredient for the closed-null consumer, NOT a conull global carrier or
+its closed exceptional set. Conull coverage by genuine past/future tails
+and endpoint-correct collision-chart gluing remain separate obligations.
+No source C-reduction, first-band or count-reading issue is repaired by
+this geometric result. Full paper-use closure remains OPEN.
+
+Both new source modules and both integration targets pass four unchanged-byte
+strict trust-zero, warnings-as-errors, autoImplicit-false checks. All 11 new
+declarations are registered exactly once, and both individual real builds
+pass. The unchanged complete gate exits zero in 805.622 seconds,
+including the full public axiom and blueprint audits. The source/handoff
+record links immutable evidence and the exact signature/hash inventory.
+These validations do not promote the remaining conull-coverage or global
+invariance obligations to proved statements.
+
 After pushed checkpoint `8666044`, literal complete-component line and atom
 fibers identify the EXISTING Definition 4.3 particle-count predicate with
 the graph predicate. Actual physical reductions then identify it with the

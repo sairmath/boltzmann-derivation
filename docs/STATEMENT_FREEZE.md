@@ -19,6 +19,26 @@ open. The old narrower scope exclusion no longer exempts this interface.
 Its exact source meaning must be addressed rather than silently dropping
 closedness or relabeling the weaker aggregate as that input.
 
+The scattering-tail continuation after pushed `d57c2a5` treats ALL future
+times, not a compact truncation. Its exact quadratic characterization proves
+an open configuration domain with explicit pairwise NONZERO relative speed
+and strict separation. Approaching and receding cases and the zero radial
+coefficient are included. The literal free path is constructed as an
+`OriginalHardSphereTrajectory`, including the original one-sided derivative
+at time zero, and is unique there without a realization premise. Only
+forward invariance of this free-tail cell is asserted. Neither its conullness
+nor an invariant full-flow carrier, closed exceptional set, or constructor
+of `OriginalHardSphereRegularityInput` is inferred. These global gluing and
+coverage obligations remain OPEN, as do the source history-rule interfaces.
+
+The two-module, 11-declaration scattering-tail checkpoint passes four actual-path
+strict trust-zero, warnings-as-errors, autoImplicit-false checks, both
+individual real builds, exact-once registration and the unchanged complete
+verification gate (805.622 seconds). Only the three permitted standard
+axioms occur. Exact signatures, source hashes and immutable verification
+evidence are retained in the declaration and source/handoff records.
+No closed-null exceptional-set constructor is frozen by this checkpoint.
+
 The continuation after pushed `8666044` compares the original
 `Definition43ClusterGate .particleLineCount` with the actual history gate,
 not just cluster cardinalities. Literal component fibers, genuine graph

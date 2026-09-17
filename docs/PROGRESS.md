@@ -1,5 +1,39 @@
 # Progress log
 
+## 2026-09-16: open infinite-future cells and constructed original free tails
+
+Starting from pushed checkpoint `d57c2a578a9ffc40352075ee0a3a46c03b6121dc`,
+the next continuation addresses the open infinite-time control needed by
+the unresolved closed-null Alexander consumer. A coercive quadratic is
+positive on the CLOSED nonnegative half-line exactly when its initial
+constant is positive and either its radial coefficient is positive or its
+discriminant is strictly negative. This yields an exact open domain of
+strictly separated free tails with explicit nonzero relative velocities.
+Every distinct physical pair, both radial signs and time zero are retained.
+All fields of the literal original trajectory are constructed for the same
+free shear, including the pointwise derivative at zero. Actual original
+trajectories from the cell coincide with it, giving unique existence without
+an input physical certificate. The cell is forward invariant under the
+same free transport, not asserted conull or invariant under a full group.
+
+This does not close `OriginalHardSphereRegularityInput`. Conull coverage
+by nondegenerate past/future tails, actual finite collision-chart gluing
+with correct incoming endpoints, and a single closed-null invariant
+exceptional set remain to be constructed. Arbitrary-history C-reductions,
+the first-band interface and the printed governing/count semantics remain
+separate open obligations. The full target and its heartbeat remain active.
+
+Both sources, the umbrella and the complete axiom audit pass four unchanged-byte
+strict trust-zero, warnings-as-errors, autoImplicit-false checks. The two
+individual real builds pass. All 11 new declarations are registered
+exactly once in the 348-module, 1,956-declaration task inventory, with exact
+signatures and source hashes. The unchanged full gate exits zero in 805.622
+seconds: 10,393 build jobs, 1,737 umbrella modules, 1,738 trust-scanned files,
+3,582 internal edges, 11,181 axiom declarations and 13,334 blueprint
+declarations. Only the three permitted standard axioms occur; the absent
+optional examples target is explicitly skipped. The source/handoff record
+links immutable evidence. The closed-null consumer remains open.
+
 ## 2026-09-16: carrier-exact source predicates and physical gate independence
 
 Pushed checkpoint `8666044001ab67c55228860a3580db09952b6c29` completes the
