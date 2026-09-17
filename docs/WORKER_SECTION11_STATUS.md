@@ -1,6 +1,6 @@
 # Section 11 worker status
 
-## Current status: weighted source executions pending verification; original 11.24 open (checkpoint 070)
+## Current status: weighted source executions verified; original 11.24 open (checkpoint 070)
 
 ### Checkpoint 070: complete actual weighted executions at physical source rho
 
@@ -44,22 +44,34 @@ III retains the original positive-rho input. Model II adds no unused positive-
 rho or no-empty hypothesis. These are explicit finite versions of the paper's
 stated comparisons, not numerical thresholds attributed to the paper.
 
-### Checkpoint 070 validation status
+### Checkpoint 070 verification
 
-All four new production files passed `--trust=0 -DwarningAsError=true
--DautoImplicit=false` with zero diagnostics. Four public declarations
-are appended to both registries, preserving previous contents as prefixes.
-The full Toy inventory contains 526 modules and 2595 public names. The
-cumulative strict record covers 137 files and 485 names; all source and
-zero-diagnostic log hashes were rechecked. Independent source reviews passed
-on the final hashes. Full project verification is pending on the frozen
-integration commit.
+All 4 new production files passed `--trust=0`, `-DwarningAsError=true`
+and `-DautoImplicit=false`, with zero diagnostics. Their 4 explicit public
+declarations are in both registries, whose previous contents remain exact
+prefixes. The complete Toy inventory has 526 modules and 2595 public names.
+The cumulative strict record since synchronization covers 137 files and
+485 declarations; every source and strict-log hash was rechecked.
+Two independent reviews passed on final hashes, checking physical source-rho
+indexing, the single complete witness, and preservation of every previous
+actual output, reader, count and terminal conclusion.
+
+Full `scripts/verify.sh` passed all ten stages on frozen integration commit
+`2a09db50ae0a47dc058d032e0e8e1fe2c966a8f8` in 118.689 seconds.
+Verification log SHA256:
+`fa74e6e1ddd18baa07fb0860f0559908d9c9c5c8d9ddc5a889d3ed48a7b52399`.
+The audit checked 2839 Lean files, 2838 imports, 5979 internal dependency
+edges, 17968 axiom-audited declarations and 20121 blueprint declarations.
+Only Classical.choice, Quot.sound and propext occur in the audited axioms.
+The checkpoint-070 packet records commands, full inventories, independent
+reviews and verification. This verification-record commit changes only the
+status document; production and registries match the frozen verified commit.
 
 ### Remaining original scope
 
 This completes the two-layer actual-operation and weighted existence chain
 under the displayed original structural/goodness inputs and explicit parameter
-regimes, once the frozen validation below passes. It does not establish that
+regimes, with the frozen verification recorded above. It does not establish that
 an arbitrary multilayer source belongs to one of these models or identifies
 an arbitrary pair of subsets with its physical layers. The source model
 hypothesis supplies its own original crossing-bond lower bound at physical rho.
