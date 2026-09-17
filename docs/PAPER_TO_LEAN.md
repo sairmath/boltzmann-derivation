@@ -19978,6 +19978,193 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 515: genuine compact-test residual-Dirac approximation (2026-09-17)
+
+Base: verified C514 `cc9fb7b946d11419fd67ad38ef21202fffe9bf82`.
+Eight modules prove a genuine ordinary-volume approximation to the
+INDEPENDENT actual residual-Dirac measure, for continuous compact tests
+whose entire topological support lies inside the ORIGINAL strict incoming
+stratum. This is an analytic limit, not a renamed measure or an assumed
+change-of-variables identity.
+
+Source: COMPLETE Definition 7.3, Remark 7.4, all THREE parts of the proof
+of Proposition 7.5, equations (7.3)--(7.16), and Remarks 7.6--7.7,
+printed pages 64--67. The complete context was reread. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition73LiteralResidualInverseCoordinates constructs the actual
+OpenPartialHomeomorph for the EXISTING simultaneous literal residual F
+on the EXACT strict stratum S. Each vector block is polynomial and the
+separation norm is smooth at strict points because the actual incoming
+inequality forces nonzero separation. The previously proved determinant
+is positive there; the inverse function theorem proves openness. Existing
+causal injectivity identifies the SAME inverse on the entire image F(S).
+Forward map, source and target are literal, not implementation surrogates.
+No solution, derivative, Jacobian, continuous choice, positive diameter,
+positive dimension or nonempty carrier is assumed.
+
+Definition73FixedBottomFluxRatio distinguishes the RADIAL Jacobian J
+from the PRINTED epsilon-normal flux Phi. Off contact, their real ratio
+is exactly the product of actual radii divided by epsilon, for epsilon>0.
+All phases are read from the SAME inverse shared-history chart. This
+proves continuity of (J^-1 * Phi).toReal on S; it does NOT identify J
+with Phi away from contact. Empty atom products remain one.
+
+Definition73LiteralResidualOrdinaryIntegral gives signed ordinary-volume
+change of variables on any measurable subset of S, with weight J.toReal.
+Both sides use the literal original atom-indexed product of local phase-
+pair/time volumes. It applies to arbitrary real tests with total Bochner
+semantics and makes no separate integrability claim. All real diameters
+and dimensions are retained; the printed flux is not substituted for J.
+
+Definition73LiteralResidualCompactTest defines the actual inverse test
+g(r) = (J^-1 * Phi).toReal(F^-1(r)) * q(F^-1(r)) on F(S), zero elsewhere.
+For continuous compact q with tsupport q contained in S and epsilon>0,
+g is continuous and compactly supported, with tsupport g contained in
+the literal image F(tsupport q). That image is compact and closed and
+lies inside the open target, which rigorously controls the zero extension
+at its boundary. No inverse properness or boundary continuity is assumed.
+
+Definition73ResidualDiracInverseValue identifies the existing measure
+as the unit Dirac at the SAME inverse of zero if zero lies in F(S), and
+as zero otherwise. Each radius target is recovered from the exact scalar
+translation. Existing on-contact cancellation uses separately derived
+contact equations, not an aggregate-to-termwise inference. The integral
+formula holds for arbitrary real tests, all real epsilon and empty atoms.
+
+Definition73LiteralResidualIntegralTransport proves exact ordinary
+integral transport of kernel(F(y))*Phi(y).toReal*q(y) to kernel(r)*g(r).
+The only test restriction is tsupport q contained in S. Neither q nor
+the kernel needs continuity, compactness, measurability or integrability
+for this total Bochner identity. The actual positive finite radial J
+cancels ONLY its own inverse; printed Phi occurs exactly once.
+
+Definition73CompactTestZeroValue identifies g(0) with the INDEPENDENT
+residual-Dirac integral, for arbitrary real q and epsilon. At an actual
+zero residual, EACH scalar coordinate first yields its radius=epsilon.
+Only then does the existing on-contact J=Phi theorem cancel the density.
+When zero is outside the strict image, both sides are zero.
+
+Definition73CompactResidualApproximation proves the actual limit.
+For epsilon>0 and continuous compact q with tsupport q contained in S,
+integrating scale^dim * profile(scale * F(y)) against the ORIGINAL volume,
+with printed Phi once and q, converges as scale tends to positive infinity
+to the existing residual-Dirac integral of q. The profile is nonnegative,
+compactly supported, and has integral ONE in that SAME original volume.
+The exponent is the real dimension of the ENTIRE original atom-output
+phase/time space. Compact profile gives the required decay; continuity
+and compact support of g DERIVE its integrability. The standard peak
+theorem and the proved exact ordinary transport then give the limit at
+the distinguished ZERO fiber, without selecting it from an AE statement.
+
+All original atom indices, ordered vector blocks, real clocks, incoming
+shared-edge readers, bottom phases and C/O kinds remain. Empty atom
+carriers and zero-dimensional output spaces are included. The empty
+strict image gives zero, with no supplied existence or nonemptiness
+premise. Neither volume nor flux normalization changes.
+
+Frozen production manifest:
+
+- `Boltzmann/Molecule/Definition73LiteralResidualInverseCoordinates.lean`: 221 lines / 12197 bytes.
+  SHA256 `b71b182d72bf489ae27045bf69e346c725261bec5bfb0390e4e29645f6ebee03`.
+- `Boltzmann/Molecule/Definition73FixedBottomFluxRatio.lean`: 160 lines / 8049 bytes.
+  SHA256 `85dcfd1c25178d6523022748cbc915ab8ba3b988b6b116e736bb68c83d0e571d`.
+- `Boltzmann/Molecule/Definition73LiteralResidualOrdinaryIntegral.lean`: 120 lines / 6224 bytes.
+  SHA256 `07f3bc99b4c3797cb117a3c00ce78cbf85a4dd937f48223fa9c541d0f2fd9002`.
+- `Boltzmann/Molecule/Definition73LiteralResidualCompactTest.lean`: 148 lines / 7642 bytes.
+  SHA256 `e6b2865fdb2d903f03b9c97fb7bbe3327c3a39aba3a83f389610de436f1d068d`.
+- `Boltzmann/Molecule/Definition73ResidualDiracInverseValue.lean`: 152 lines / 8421 bytes.
+  SHA256 `3dcf8f614e3e6eb0f4c49f55773af7e1f156701be5b51ff1b6f773f19056dc98`.
+- `Boltzmann/Molecule/Definition73LiteralResidualIntegralTransport.lean`: 143 lines / 7518 bytes.
+  SHA256 `389b91342a9052f537f6b5512f80ef32974d6c00205a33ca9c3f095a01b27046`.
+- `Boltzmann/Molecule/Definition73CompactTestZeroValue.lean`: 115 lines / 5933 bytes.
+  SHA256 `8eff0628c97895bc90623dbf336c25ca41b3dfbce165147d83bf769166f3a0e8`.
+- `Boltzmann/Molecule/Definition73CompactResidualApproximation.lean`: 117 lines / 6033 bytes.
+  SHA256 `9d786507d080a2645a6831cf614d4603c241998a023adcef420ece9c2c686770`.
+
+Total: 1176 lines / 62017 bytes; 13 public declarations (2 definitions,
+11 theorems) and 10 private theorems. Private declarations are excluded
+from BOTH registries. The first three modules are byte-identical to
+their final scratches; the other five change ONLY scratch imports to
+production. Their final scratch SHA256 values in packet order are:
+`963f25f08ecbc62f87fa5a524528f97b0d6602168becd632bd398c26b3d012b2`,
+`7db45edbe7dcce3e3ec04f359d5e6cd58a9bc4a489c2f7b3d2968646bb5dd550`,
+`c30af3ac32d1f739811c6b0abb5a3b677dcca7d6dd21699e0bafe5b9c9d07bed`,
+`9297ee9eef51776a49854a03fcbf0aa49692a7eb182817df0975e0f9ad4fe48f`,
+`6d4998af17fdec000bb81eb6294f4905c28644f829e2b1a46f4353c1dafc0df4`.
+Exact public names were checked against existing providers and are
+registered ONCE in source order in both registries:
+
+- `Boltzmann.Molecule.definition73FixedBottomLiteralPrintedResidualOpenPartialHomeomorph`
+- `Boltzmann.Molecule.definition73FixedBottomLiteralPrintedResidualOpenPartialHomeomorph_coordinates`
+- `Boltzmann.Molecule.continuousOn_definition73FixedBottomLiteralPrintedResidual_inverse`
+- `Boltzmann.Molecule.definition73FixedBottomFluxRatio_toReal_eq_prod_radius`
+- `Boltzmann.Molecule.continuousOn_definition73FixedBottomFluxRatio_toReal`
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.integral_definition73FixedBottomLiteralPrintedResidual_radialJacobian`
+- `Boltzmann.Molecule.definition73FixedBottomLiteralResidualCompactTest`
+- `Boltzmann.Molecule.definition73FixedBottomLiteralResidualCompactTest_continuous_hasCompactSupport`
+- `Boltzmann.Molecule.definition73FixedBottomResidualDiracMeasure_eq_if_literal_zero_mem_image`
+- `Boltzmann.Molecule.integral_definition73FixedBottomResidualDiracMeasure_eq_inverse_value`
+- `Boltzmann.Molecule.integral_definition73LiteralResidual_printedFlux_eq_compactTest`
+- `Boltzmann.Molecule.definition73FixedBottomLiteralResidualCompactTest_zero_eq_integral`
+- `Boltzmann.Molecule.tendsto_integral_definition73LiteralResidual_printedFlux_compact`
+
+All scratch compiles used trust zero, warnings as errors, autoImplicit
+false and DEFAULT resources. Inverse coordinates passed FIRST ROOT66793.
+Flux ratio passed THIRD ROOT47892 after fixing only the inner-zero lemma
+name and removing a redundant ring tactic (FIRST87250, SECOND18309 failed).
+Ordinary integral passed THIRD ROOT27784 after the correct existing
+determinant theorem spelling and congrArg on the SAME pointwise equality
+(FIRST12253, SECOND98002 failed). Compact test passed SECOND ROOT96394,
+adding only rfl for inverse coercion (FIRST50536 failed). Inverse Dirac
+passed FIRST ROOT93367. Integral transport passed SECOND ROOT70988 after
+only beta-exposing the original integrand goal (FIRST7644 failed).
+Zero value passed FIRST ROOT64007; approximation passed FIRST ROOT50360.
+Every successful strict session exited ZERO with an empty log.
+Independent full semantic QA and exact proof-delta reversal QA passed.
+All failed logs are preserved; no checks or resource limits were disabled.
+
+Current C514 plus all eight scratches passed FIRST union ROOT32176,
+actual exit ZERO. All 13 declarations use only standard permitted axioms.
+Union-log SHA256:
+`c124385bf50f4e9b767a0e71ed0df1013e47cd5c741f8072e8eb2599a092ee71`.
+
+Next: derive printed Phi=0 outside S, remove the TEST-SUPPORT restriction
+from ordinary transport, and prove actual inverse-test integrability for
+general continuous compact q. The subsequent limit requires genuine
+control near critical/grazing zero fibers, not merely ambient nullity or
+the fact that Phi vanishes on a critical locus. These new drafts are not
+included here. The separate mixed local-clock history draft hit default
+elaboration failure and is being isolated in ignored diagnostic scratch;
+it is NOT claimed verified or allowed to block this independent limit.
+The first-band current-interface draft is likewise outside this checkpoint.
+
+This does NOT remove the strict-support cutoff in the proved limit,
+complete the unrestricted paper Delta, identify physical prescription
+indicators, or close Proposition 7.5 / Theorem 1. Full (5.14)/(5.59),
+general Case 2, P5.16, weighted (5.88), arbitrary-subcollection BFK and
+counted initial reflection remain open. Protected edits and external
+worktrees are untouched. Same ten-minute heartbeat; local commits only.
+
+Final production verification passed at frozen index tree
+`d2beb7b34df83299d8319863e555047d441425db`. All eight production
+modules and the umbrella passed serial strict ROOT53748, actual exit
+ZERO with nine empty logs, trust zero, warnings as errors and
+autoImplicit false. Full verify FIRST ROOT67024 exited ZERO with
+"All local verification checks passed": 11528 build jobs, 2872 modules,
+2873 trust-audited Lean files, 5996 internal import edges, 18228 audited
+declarations, 20381 blueprint declarations, 26 English-documentation
+files and 389 documents / 412 local links. The absent Examples target
+was explicitly SKIPPED, not claimed compiled. Generated and dependency-
+lock checks were clean. Full verification log SHA256:
+`8ed605b067ed4b35da1eae28104770147d36faee0a2292a803eb5f87eda684af`.
+Post-build strict umbrella ROOT88429 exited ZERO with an empty log and
+the same strict options. Immutable packet QA passed on all 15 paths,
+hashes, exact registrations, preserved prior history and the untouched
+protected edit. Only these three receipt paragraphs changed after the
+frozen full gate; final documentation and whitespace checks precede the
+local checkpoint. No push.
+
 ## CYCLE 514: actual collision-history decoding and original coordinates (2026-09-17)
 
 Base: verified C513 `3516eb95e0271290574e26fb65c9b3f70daba92c`.
