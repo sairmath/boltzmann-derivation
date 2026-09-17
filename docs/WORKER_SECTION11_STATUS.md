@@ -1,6 +1,6 @@
 # Section 11 worker status
 
-## Current status: Model II/III source endpoints pending full verification; original 11.24 open (checkpoint 068)
+## Current status: Model II/III source endpoints verified; original 11.24 open (checkpoint 068)
 
 ### Checkpoint 068: exact-F and empty H0 on the same actual executions
 
@@ -27,16 +27,27 @@ it automatically with physical Definition 7.1 rho. There is no new upper-
 incidence assumption, new executor, inverse edge reader or cardinality-based
 map. General Proposition 10.4 and original Proposition 11.24 remain open.
 
-### Checkpoint 068 validation status
+### Checkpoint 068 verification
 
-Both new production files passed `--trust=0 -DwarningAsError=true
--DautoImplicit=false` with zero diagnostics. The two public declarations
-are appended to both registries, preserving previous contents as prefixes.
-The full Toy inventory contains 516 modules and 2580 public names. The
-cumulative strict record covers 127 files and 470 names; all source and
-zero-diagnostic log hashes were rechecked. Independent source reviews passed
-on the final hashes. Full project verification is pending on the frozen
-integration commit.
+Both new production files passed `--trust=0`, `-DwarningAsError=true`
+and `-DautoImplicit=false`, with zero diagnostics. Their two explicit public
+declarations are in both registries, whose previous contents remain exact
+prefixes. The complete Toy inventory has 516 modules and 2580 public names.
+The cumulative strict record since synchronization covers 127 files and
+470 declarations; every source and strict-log hash was rechecked. Independent
+source reviews passed on final hashes, including retention of the original
+trace witnesses, source support, model assumptions and exact-F lifespan scope.
+
+Full `scripts/verify.sh` passed all ten stages on frozen integration commit
+`270676ec6421a6a01d55444806165c317949caf7` in 116.793 seconds.
+Verification log SHA256:
+`ca0ac4c92e5d310560686ce65cd30712e80a0b3b7be479fdc5281a4ba3ac158c`.
+The audit checked 2829 Lean files, 2828 imports, 5953 internal dependency
+edges, 17953 axiom-audited declarations and 20106 blueprint declarations.
+Only Classical.choice, Quot.sound and propext occur in the audited axioms.
+The checkpoint-068 packet records all commands, full inventories, independent
+reviews and verification. This verification-record commit changes only this
+status document; production and registries match the frozen verified commit.
 
 ### Next operation work
 
