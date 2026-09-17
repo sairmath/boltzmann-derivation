@@ -1142,6 +1142,8 @@ import Boltzmann.HardSphere.PrescribedCollisionEventGraph
 import Boltzmann.HardSphere.ProfileCollisionConsecutiveGaps
 import Boltzmann.HardSphere.ProfileCollisionPhasePropagation
 import Boltzmann.HardSphere.ProfileCollisionWallReflection
+import Boltzmann.HardSphere.ProfileFiniteFlightFragment
+import Boltzmann.HardSphere.ProfileFiniteReflectionAssembly
 import Boltzmann.HardSphere.ProfileInitialCollisionFlight
 import Boltzmann.HardSphere.ProfilePostCollisionExtension
 import Boltzmann.HardSphere.Proposition45
@@ -1429,6 +1431,7 @@ import Boltzmann.HardSphere.SameLabelPairInteractionExistence
 import Boltzmann.HardSphere.SameLabelPairInteractionNaturality
 import Boltzmann.HardSphere.SameLabelPairSwapInteraction
 import Boltzmann.HardSphere.SameLabelPairTimedInteractionExistence
+import Boltzmann.HardSphere.SelectedPairEuclideanTable
 import Boltzmann.HardSphere.SeparatedProfileFirstTime
 import Boltzmann.HardSphere.SeparatedProfileRightNeighborhood
 import Boltzmann.HardSphere.SingleCollisionFixedEnd

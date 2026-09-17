@@ -37287,6 +37287,114 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 484: exact finite profile fragments and joint reflection assembly (2026-09-16)
+
+Base: `92a56a3215873bf434b3630916c9eaf89e0b5b5b` (verified C483).
+That checkpoint was pushed to origin/main under the user's explicit
+authorization and the remote SHA was checked. This new checkpoint is
+local-only. It constructs actual finite motion data, not a replacement
+collision-count premise.
+
+Source: equations (1.2)--(1.3), Definition 3.7, Definition 4.1,
+Remark 4.2 and the COMPLETE Appendix A proof of Proposition 4.5,
+especially item (6), printed pages 3--4, 27, 35 and 186--188.
+The complete relevant Appendix A context was reread and pages 187--188
+inspected visually. Locked PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1465 constructs the literal selected-pair table in the FULL PiLp 2
+Euclidean position space. Pair distances descend through the ORIGINAL
+unordered distinct-pair carrier without choosing orientations. The exact
+coordinate and squared-wall identities, continuity and table closedness
+are proved. For an actual E certificate, table membership is EXACTLY
+inclusion in its separated profile. Equality with a profile additionally
+requires the genuine strict overlap of every unselected pair. Thus the
+entire literal profile cell lies in this table, without silently imposing
+ordinary hard-sphere constraints on missing pairs. No convexity or
+sup-norm-isometry claim is made.
+
+C1466 starts with a nonempty ORIGINAL closed-horizon collision fiber.
+It derives a terminal strictly after its last event using actual-event
+isolation and the proved same-profile right neighborhood. Cell order
+connectedness joins that extension to the derived attained cell start.
+The actual collision set in this CLOSED interval is proved equal to the
+original fiber in BOTH directions. Every zero, cut and original-query
+event is retained. The terminal need not exceed the original horizon.
+Empty fibers need no fragment and contribute zero to the existing
+collision partition.
+
+C1467 jointly chooses physical pairs and normals on the SAME increasing
+original event index. It assembles literal contact walls, their actual
+derivatives, squared normal norm TWO, strict incoming coefficients and
+genuine full outgoing Euclidean reflections with three full physical
+flights: initial closed, consecutive right-closed, and final right-closed.
+Every flight after an event uses that SAME chosen collision's outgoing
+configuration. Initial coincident endpoints give only the incoming
+singleton identity. Exact event-set equality supplies the exact ncard
+and derives absence of later unlisted events; neither is a new premise.
+
+Frozen inventory: THREE modules, 467 lines / 25730 bytes; 14 public
+declarations (2 DEF and 12 THM), plus ONE private helper in C1465.
+C1465 and C1466 are byte-identical promotions. C1467 retargets only its
+C1466 import to production (+9 bytes).
+
+| Module in Boltzmann/HardSphere | Lines / bytes | SHA-256 |
+| --- | --- | --- |
+| SelectedPairEuclideanTable.lean | 194 / 9824 | a0fbc8a240d38e41bfecb22ab3520e049abb52576cbfa3de81183c8d27573410 |
+| ProfileFiniteFlightFragment.lean | 95 / 5024 | fe56aa4c2093cb3a2d4609b4d0d53813bf527fa30963c2f1dfee1a816107d450 |
+| ProfileFiniteReflectionAssembly.lean | 178 / 10882 | 7ea2011e7d81a3c6b3ec8a963ba9a788c26ba3fe4773206bb33cdefda214f784 |
+
+Exact public declarations, registered once in source order in both
+`blueprint/lean_decls` and `scripts/AxiomAudit.lean`; the private helper
+is excluded:
+
+- `Boltzmann.HardSphere.euclideanUnorderedPairDistance`
+- `Boltzmann.HardSphere.euclideanUnorderedPairDistance_distinctParticlePair`
+- `Boltzmann.HardSphere.euclideanUnorderedPairDistance_sq`
+- `Boltzmann.HardSphere.continuous_euclideanUnorderedPairDistance`
+- `Boltzmann.HardSphere.selectedPairEuclideanTable`
+- `Boltzmann.HardSphere.mem_selectedPairEuclideanTable`
+- `Boltzmann.HardSphere.mem_selectedPairEuclideanTable_iff_ordered`
+- `Boltzmann.HardSphere.isClosed_selectedPairEuclideanTable`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.euclideanUnorderedPairDistance_configuration`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.configurationEuclideanPosition_mem_table_iff`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.configurationEuclideanPosition_mem_table_of_profileCell`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.profileCell_iff_table_and_unselected_overlap`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_exact_closed_profile_fragment`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_exact_profile_reflection_assembly`
+
+Verification: independent full-source, mathematical and dependency QA
+passed for all three modules. Strict scratch ROOT5534 (C1466),
+ROOT42057 (C1465), ROOT49432 (C1467), and ROOT21838 (full production
+umbrella plus all three scratch modules) were ACTUALLY reaped exit 0
+with empty logs. All use trust zero, warnings as errors, autoImplicit
+false and default resources. Fresh production strict compilation and
+stable-index ten-gate verification are required before committing;
+their actual receipts are recorded in the commit message without
+changing these verified document bytes afterward.
+
+Next dependency: the finite-subcollection BFK input must apply to this
+actual Euclidean motion and count an initial-boundary reflection.
+Ordinary O-dynamics BFK does not cover overlapping unselected pairs.
+A newly separated, noncolliding pair can preclude a two-sided fixed-table
+incoming germ at the first profile time. No such germ is assumed, no
+boundary event is discarded, and the input already asserting the final
+E count is not used circularly. These constructions retain the explicit
+finite regular horizon and separation-preservation inputs. They do not
+prove the external collision bound or a complete numbered proposition.
+
+The user was given two independent assignments based on C483:
+worker 2 owns joint observation-time/initial-state AE measurability of
+actual E counts and events; worker 3 owns physical-particle permutation
+covariance of actual E flow and original-fiber transfer. Neither result
+is assumed here. Section 11 and all external worktrees remain reserved.
+Raw T measurability, arbitrary history-oracle alignment, full physical
+indicator recursion, Proposition 7.5's integral identity, remaining
+Section-5 bounds, high-dimensional Step-3 and Section-11 coefficient-one
+obligations remain. Theorem 1 is not closed. Preserve the unrelated
+unstaged work-split edit and the existing ten-minute heartbeat. No push.
+
+
 ## CYCLE 483: actual profile flights and differentiated Euclidean collision walls (2026-09-16)
 
 Base: `90ff7234a6577f56dd5f172c8692d4df9532e9b5`, after the independently
