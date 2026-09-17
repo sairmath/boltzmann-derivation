@@ -1,6 +1,56 @@
 # Section 11 worker status
 
-## Current status: original Proposition 11.24 is blocked (checkpoint 062)
+## Current status: actual DOWN implemented; original 11.24 remains blocked (checkpoint 063)
+
+### Checkpoint 063: complete DOWN on actual original-direction molecules
+
+The new [complete DOWN endpoint](../Boltzmann/Molecule/Cutting/ToyCutDownComplete.lean)
+constructs one terminating original DOWN run, encodes its actual atom witnesses,
+and executes that same action list on the original complete molecule. It
+reuses the existing cut executor and its serial-component line carriers.
+Direction reversal is used only for the DOWN selection rules; the actual
+ports, atom layers and associated-variable readers retain their original
+direction. Every empty control step is skipped, while each nonempty cut
+produces its corresponding actual free output and saves the fixed remainder.
+
+Shapes and Definition 9.4 goodness are compared at every nonempty original
+record before filtered counts are transferred. The actual Four and
+ThirtyThree counts equal the original DOWN record counts. Under the
+original uniform input goodness hypothesis, the actual good ThirtyThree
+count equals the same original ThirtyThree count. For a nonempty connected
+input and a complete run, the actual Four count is at most one, with equality
+exactly when the original input is full.
+
+With the explicit absence of input empty edges, every elementary output
+has exactly one complete edge component and no empty edges. The final
+actual remainder has no complete component: this uses both its proved zero
+atom count and the separately propagated absence of empty edges. No output
+well-formedness, shape, goodness or terminal certificate is assumed.
+NoTwo, no bottom fixed ends, input well-formedness and uniform source
+goodness remain explicit original obligations. General Proposition 10.4
+is not asserted.
+
+This closes the standalone DOWN actual-execution bridge used by the lower
+postprocessing mentioned in Remark 11.25(1), printed page 123. It does not
+yet compose the surrounding layer-window cut, upper UP execution and lower
+DOWN execution into one full layer-selection sequence. That composition,
+including the saved branches and common original support, is a concrete
+remaining operation-semantics obligation. The Model II and Model III
+complete-molecule bridges also remain separate obligations.
+
+The independent original-bound audit again found no mismatch in the native
+candidate, original rho, successive maxima or support-wide goodness witness
+order. The finite all-cross-bond deficit still concerns the same original
+v-star carrier. Main was inspected read-only through `96543ee`; its new
+Section 5 chosen-regime uniqueness and locality results supply no missing
+upper-atom incidence. The original Proposition 11.24 coefficient-one bound
+therefore remains blocked, unchanged by the DOWN execution results.
+
+The six new production files and nine explicit public declarations are
+listed in the inventory below. Their integration preserves both existing
+public registries. Independent semantic review passed. The full frozen
+integration verification is recorded in the following verification update;
+no previous verification log is claimed to cover these new files.
 
 ### Checkpoint 062: author notes, endpoint semantics and parameter audit
 
@@ -2388,7 +2438,7 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 ## Source and explicit public declaration inventory
 
-The 469 production modules below declare 2456 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 475 production modules below declare 2465 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -2687,6 +2737,57 @@ Boltzmann.Molecule.RawIncidence.ToyProper.cut_cross_pair
 
 ```text
 Boltzmann.Molecule.RawIncidence.toyCutMainActions_remainder_empty_of_fold
+```
+
+### ToyCutDownActual.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutDownActual.lean) | SHA256: `59796fcc01c50cbe7ead8d1993502303778693feb361f8dd3b9b6d210f1c0316`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutDown_actual_outputs
+Boltzmann.Molecule.MoleculeData.toyCutDown_actual_components
+Boltzmann.Molecule.MoleculeData.toyCutDown_actual_four_count
+```
+
+### ToyCutDownComplete.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutDownComplete.lean) | SHA256: `a2d13037fc5cefe64c17840e1c1b4653f5c423aefd76cd9a9985c460a0fee382`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutDown_exists_complete_actual
+```
+
+### ToyCutDownEncoding.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutDownEncoding.lean) | SHA256: `14d644438883158fa602189f17ee7fb5d7f0cea47323424d4c185257082104e5`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyDownStep.toyCut_exists_mainAction
+Boltzmann.Molecule.RawIncidence.ToyDownRun.toyCut_exists_mainActions
+```
+
+### ToyCutDownGoodOutputs.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutDownGoodOutputs.lean) | SHA256: `e88395962e5c7b8071989c56b938bde8aaa35c4de3bf23c1143711a1f06eebea`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutDown_actual_good_outputs
+```
+
+### ToyCutDownGoodness.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutDownGoodness.lean) | SHA256: `d19d386a52612fe58286ec8d8dcb7bc7fb82ad2bf16a02ff4672fcd5f17f55f6`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyDownRun.toyCut_outputs_goodThirtyThree
+```
+
+### ToyCutDownShapes.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutDownShapes.lean) | SHA256: `58c929b5ba5af1123db6c764c3b8deb375185402f8fcdcdd951cf1403317957e`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyDownRun.toyCut_outputs_shapes
 ```
 
 ### ToyCutEmptyOutputs.lean
