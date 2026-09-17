@@ -19,6 +19,30 @@ open. The old narrower scope exclusion no longer exempts this interface.
 Its exact source meaning must be addressed rather than silently dropping
 closedness or relabeling the weaker aggregate as that input.
 
+The continuation after pushed `de87b66` constructs an OPEN invariant conull
+nonsimultaneous carrier in the SAME full collision quotient. Actual unchanged
+velocities exclude nonparticipants from the literal one-collision candidate.
+Local incoming uniqueness and exact event translation prove unordered
+nonsimultaneity on every actual nonempty word's CLOSED sum-duration window,
+including zero-duration blocks. Positive-duration geometric word/tail cells
+construct whole-real nonsimultaneous originals. Their genuine real-time
+images are open, and their union is invariant. Actual chronology recognition
+covers the AE physical originals with both geometric integer tails, without
+excluding incoming collision observations. Strict-incoming quotient
+injectivity and global uniqueness cover every actual original at a member.
+Canonical uncompleted quotient volume gives the SAME complement closed null.
+Raw incoming topology, the exact raw closed-null consumer and source-rule
+obligations remain OPEN; no section continuity or raw closedness is inferred.
+
+The five-module, 30-declaration nonsimultaneous-carrier checkpoint passes
+seven unchanged-byte actual-path strict trust-zero, warnings-as-errors,
+autoImplicit-false checks, five individual real builds and the unchanged
+complete verification gate (476.622 seconds). Every public declaration is
+registered exactly once. Only the three permitted standard axioms occur.
+The inventory retains exact signatures and source hashes, and the source/
+handoff record links immutable evidence. The remaining raw closed-null
+consumer and source-rule correspondence are not frozen as proved.
+
 The continuation after pushed `7e664f2` proves arbitrary-real-time invariance
 of the SAME open scattering quotient domain. Actual incoming uniqueness and
 enlargement of both geometric free cuts supply new positive integer windows

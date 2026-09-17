@@ -21,6 +21,114 @@ That exact remaining consumer obligation is now explicit in the coverage
 ledger, alongside the prescribed/truncated source-semantic obligations.
 No closure claim or interface weakening follows from this audit.
 
+### Constructed open invariant nonsimultaneous quotient carrier after `de87b66`
+
+The same-domain scattering group checkpoint is committed and pushed as
+`de87b66c005d0f1a066a028d9156f2dcab71254c`, with author and committer both
+`sairmath <math@sair.foundation>`. This continuation implements the previously
+unproved chronology-word route to an open nonsimultaneous quotient carrier.
+
+`AlexanderChronologyBlockNonsimultaneity` proves that every genuine colliding
+pair in the literal one-collision candidate is its selected UNORDERED pair.
+Every other particle has its actual unchanged free-flight velocity, so the
+collision predicate's velocity-discontinuity field excludes participation.
+This premise-free fact does not declare arbitrary candidate parameters
+physically admissible. Actual geometric block membership constructs local
+original laws together with nonsimultaneity. Local incoming uniqueness and
+event-germ transport then prove the exact endpoint and nonsimultaneity for
+ANY original on the entire CLOSED block window.
+
+`AlexanderChronologyWordNonsimultaneity` inducts through the actual block
+endpoints. Each head endpoint equals the physical phase, so the recursive
+tail's geometric tests hold at the correctly shifted state. Actual ordered
+event translation preserves both labels, oriented normal, incoming value
+and physical time. This proves unordered nonsimultaneity on the CLOSED
+sum-duration interval, including free joins and zero-duration blocks.
+Nonemptiness is explicit: the unrestricted empty-word domain is not treated
+as a regular initial-state certificate. The aggregate existence theorem
+constructs the local original, endpoint phases, both free germs and its
+nonsimultaneity from geometric word membership alone.
+
+`AlexanderNonsimultaneousScatteringWord` intersects that literal word domain
+with the reversed-past tail and the future tail at its ACTUAL endpoint.
+Relative endpoint continuity proves the raw cell open. Its initial phase
+is free, so the genuine singleton-fiber quotient image is open in the full
+existing quotient. For POSITIVE sum duration, explicit two-ended completion
+constructs a whole-real original with global unordered nonsimultaneity.
+Enlargement of its actual cuts puts the same cell inside the previously
+proved scattering domain; no global extension or count premise is inserted.
+
+`AlexanderNonsimultaneousScatteringDomain` takes all actual real-time images
+of these positive-duration cells. The true inverse identity and continuity
+on the old scattering domain prove each image open in the full quotient.
+Every point of the union has a constructed global nonsimultaneous original.
+The exact group law proves invariance of this SAME carrier. Conversely,
+chronology recognition covers any actual nonsimultaneous original with the
+two integer tails. Only the distant cuts are free: the observed phase itself
+may be an incoming collision. Strict-incoming quotient injectivity first
+identifies literal initial phases, then global original uniqueness transfers
+nonsimultaneity to EVERY actual original through a member, not just the
+chosen word witness.
+
+`AlexanderNonsimultaneousScatteringMeasure` combines the proved actual AE
+original laws, whole-real nonsimultaneity and geometric tails with that
+constructive recognition theorem. Actual ordinary inclusion and quotient
+pushforward give conullness for the canonical UNCOMPLETED quotient volume.
+The complement of the same open invariant nonsimultaneous carrier is closed
+and null IN THE COLLISION QUOTIENT.
+
+The finite-word local statements retain arbitrary finite dimensions and
+label sets and positive diameter; nonempty words and actual closed windows
+remain explicit. Whole-real completion requires positive sum duration.
+Quotient openness and AE coverage retain `d >= 2` and `epsilon > 0`. No
+replacement realization, nonsimultaneity, word recognition, global extension
+or volume premise is introduced at the geometric/AE final interfaces.
+
+This closes the open invariant nonsimultaneous QUOTIENT-subcarrier step.
+The exact raw `OriginalHardSphereRegularityInput` remains OPEN: the incoming
+raw-phase lift must have the required relative openness and closed-null
+exceptional set, with the actual measurable flow equivalences on that SAME
+raw carrier. Continuity of a raw incoming section is not inferred from
+quotient openness. The next route is to prove relative openness of the
+strict-incoming ordinary locus inside the literal nonoverlap carrier, then
+use the continuous canonical projection and this constructed quotient
+carrier. Its raw flow must be identified with the actual physical group;
+these remaining claims are not frozen as proved here. The ordinary-locus
+openness is already available as `isOpen_setOf_alexanderOrdinaryCollisionState`
+and `isOpen_setOf_alexanderOrdinaryNonoverlap`. For strict incoming signs,
+`isClosed_setOf_activeContact` and `continuous_contactNormalVelocityScalar`
+provide the finite-label ingredients; no new geometric certificate is needed.
+The raw real-time representative currently has AE-measurability and its exact
+volume law. Obtaining the raw consumer's BOREL measurable equivalences on the
+new carrier still requires genuine measurability, not replacement by an
+arbitrary AE-equal map with possibly different exceptional fibers.
+One candidate is the exact raw image of strict-incoming ordinary members
+of this quotient carrier. Actual original laws supply strict incoming signs
+at all observations, and the quotient injection can identify its raw phases.
+Any measurable inverse must be proved Borel for that genuine projection;
+continuity of the inverse is neither needed nor claimed. These are next
+implementation steps, not extra hypotheses admitted into the consumer.
+Arbitrary-history source C-reduction, first-band consistency and printed governing/count
+semantics remain separate and OPEN. Automatic continuation remains active.
+
+All five sources, the umbrella and complete axiom audit pass SEVEN unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All five individual real Lake builds pass. The 30 new public declarations are
+registered exactly once in both registries; the task inventory contains 365
+modules and 2,051 declarations, with exact signatures and SHA-256 hashes.
+The unchanged complete `./scripts/verify.sh` exits zero in 476.622 seconds:
+10,410 build jobs, 1,754 umbrella modules, 1,755 trust-scanned files, 3,630
+internal edges, 11,276 axiom declarations and 13,429 blueprint declarations.
+Only `propext`, `Classical.choice` and `Quot.sound` occur. The absent optional
+examples target is explicitly skipped. Locked TeX sources, the verification
+script and protected parallel work are unchanged. Immutable evidence is in
+the [seven strict checks](ALEXANDER_BFK_NONSIMULTANEOUS_SCATTERING_STRICT.json),
+[five real builds](ALEXANDER_BFK_NONSIMULTANEOUS_SCATTERING_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_NONSIMULTANEOUS_SCATTERING_VERIFY.json) and
+[full-gate log](ALEXANDER_BFK_NONSIMULTANEOUS_SCATTERING_VERIFY.log).
+These validations close the displayed constructed nonsimultaneous quotient
+carrier step, not the remaining raw-phase consumer or source-rule obligations.
+
 ### Same-domain real-time invariance and quotient volume after `7e664f2`
 
 The whole-real gluing checkpoint is committed and pushed as

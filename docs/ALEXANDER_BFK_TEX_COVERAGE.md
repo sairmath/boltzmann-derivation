@@ -28,7 +28,7 @@ narrower theorem or silently weakened.
 
 | Supplied statement | Current evidence and exact remaining work |
 |---|---|
-| Boltzmann Proposition 1.2 ordinary Alexander consumer | The finite Euclidean all-real-time AE unique, measure-preserving physical flow and genuine quotient/local-smooth statements are proved. Actual two-ended finite-window evaluations define an OPEN quotient scattering domain; literal finite-history gluing constructs a whole-real original for every member. The continuation after `7e664f2` supplies arbitrary-real-time invariance, canonical quotient conullness, the closed-null QUOTIENT complement and a physical measure-preserving group of homeomorphisms on that SAME domain. No inhabitant of `OriginalHardSphereRegularityInput` is constructed: an open globally nonsimultaneous subcarrier, incoming raw-phase topology and the single CLOSED null raw exceptional-set certificate remain obligations. Ordinary quotient membership can include disjoint simultaneous collisions. Locked paper page 4 explicitly prints closedness. Do not infer raw closedness from quotient closedness, a conull invariant G-delta domain or AE measurability. |
+| Boltzmann Proposition 1.2 ordinary Alexander consumer | The finite Euclidean all-real-time AE unique, measure-preserving physical flow and genuine quotient/local-smooth statements are proved. The existing open scattering domain carries a genuine measure-preserving real-time group. After `de87b66`, actual zero/one word events and two-ended completion construct an OPEN invariant nonsimultaneous subcarrier in the SAME quotient. Chronology recognition covers incoming collision observations, and AE physical laws imply canonical uncompleted quotient conullness. Its QUOTIENT complement is closed null. Every actual original through a member is globally nonsimultaneous by strict-incoming phase injectivity and uniqueness. No inhabitant of `OriginalHardSphereRegularityInput` is constructed: incoming raw-phase topology, the single CLOSED null raw exceptional set and the exact same-raw-carrier measurable flow certificate remain obligations. Locked paper page 4 explicitly prints closedness. Do not infer raw closedness or incoming-section continuity from quotient results. |
 | BFK Theorem 1: optional hard-sphere reflections | `PhysicalFiniteTrajectory.collisionCount_le_bFKCollisionBound` proves the physical finite-path bound without nonoverlap; `not_nonempty_infiniteCollisionSequence` excludes infinite indexed events. `BFK.exists_arbitrarily_many_zeroDeflection_contact_tags` now strictly proves that the literal non-strict algebraic contact/update rule alone allows arbitrarily many gratuitous tags with no velocity change. Genuine reflections, not these tags, are counted. The source aggregation below records the exact convention. |
 | BFK Theorem 2: cylinder billiards | Physical configuration reflections, cylinder support, actual finite path extraction, the finite bound and exclusion of infinite indexed reflections are proved. The source aggregation below separates finite paths, infinite sequences and arbitrary raw trajectories. |
 | BFK Lemma 1: common-cylinder nondegeneracy | Connected-component contraction proves `BFK.cylinder_nondegeneracy` with concrete positive constant `(2 * (N + 1)^2)^(-1)`, including empty obstacle graphs. See the source aggregation below. |
@@ -43,6 +43,28 @@ narrower theorem or silently weakened.
 | Alexander (5): truncated cluster/recollision bounds | Exact physical collision-graph components satisfy both bounds by actual one-event induction. Literal source component and cluster equivalences prove C-molecule bond recollision equals collisions minus particle lines plus one, including isolated particles. `truncatedExactCluster_closed_bounds` transfers the particle cap and nonnegative source bond recollision cap for the concrete physical rule under a genuine C-molecule reduction and `1 <= Lambda`, WITHOUT terminal collision freedom. Proved global finiteness constructs a later strict observation retaining exactly the original closed events. For genuine reductions, the existing source particle-count gate now equals the actual history gate, and any two reductions at the same closed horizon have identical gates. Arbitrary-history reduction existence and identification with the printed source semantics remain. Particle count is explicit; no equality with the literal printed atom-count variant is asserted. |
 
 ## Active implementation sequence
+
+After pushed checkpoint `de87b66`, actual velocity discontinuities exclude
+all nonparticipants from the one-collision candidate. Local incoming
+uniqueness and exact event translation prove nonsimultaneity on every actual
+nonempty word's CLOSED sum-duration horizon. Positive-duration word/tail
+cells are open and construct whole-real nonsimultaneous originals. Their
+genuine real-time translates form an OPEN invariant carrier in the unchanged
+full quotient. Actual chronology recognition covers all nonsimultaneous
+originals with the two integer tails, including incoming observed collisions.
+Strict-incoming quotient injectivity and global uniqueness transfer this
+property to EVERY actual original through a member. Actual AE coverage and
+canonical measure transport give conullness and a closed null QUOTIENT
+complement. The raw incoming topology, closed-null consumer and source-rule
+obligations remain OPEN; no raw section continuity is assumed.
+
+The five new sources and both integration targets pass seven unchanged-byte
+actual-path strict trust-zero, warnings-as-errors, autoImplicit-false checks.
+Five individual real builds and exact-once registration of all 30 new public
+declarations pass. The unchanged complete gate exits zero in 476.622 seconds.
+Exact signatures/hashes are recorded in the inventory, with immutable evidence
+linked from the source/handoff record. These checks do not assert the remaining
+raw-phase closed-null consumer or source governing/count correspondence.
 
 After pushed checkpoint `7e664f2`, actual real-time translation and incoming
 uniqueness enlarge both geometric scattering cuts. Every real shift admits

@@ -24,6 +24,8 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderBlockDeterminant.lean` | `061cb9028ebae4de089a30e8a5940635261d77a5760e17c647eff62dc4946fe7` |
 | `AlexanderCMoleculeCollisionGraph.lean` | `fad884968fe1363186b35bb415636206f57ed4c59c47e40724f27a067de503b9` |
 | `AlexanderCMoleculeComponentRecollision.lean` | `049a71fc69fb493d7debd04071b1948b10fdf068fd510cef69d22965b265f201` |
+| `AlexanderChronologyBlockNonsimultaneity.lean` | `abbfea631d6911b92be359ac19c332901a3d9633cebea73c16cc8a22169609e6` |
+| `AlexanderChronologyWordNonsimultaneity.lean` | `9b940e5506510cf2270cb90b3d87212cee1e2ab00cec76be8260298653f82246` |
 | `AlexanderClosedIncomingEventEquiv.lean` | `c6b021958baf8b700a8805bc2f1f447ef59f2472eef8d994aed2a2a7b6821df7` |
 | `AlexanderClosedReductionGraphIso.lean` | `f09e8e293d2fbfb37fda45f88c1903f6e69f7daf6d0bc9efc0f3d667ec0bf0b7` |
 | `AlexanderClusterGraphTransport.lean` | `6c67f2cc3c0e73758a0abb807605ef19a465746064a835385596e8564bfd82e5` |
@@ -151,6 +153,9 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderModifiedNullImages.lean` | `cad88765065fa22cfc3b730b1964304997847e2aad3de4025ba7f67dcc0126c8` |
 | `AlexanderModifiedUniqueness.lean` | `91e0abf0a1aae1c7e68dc0bf282a70203d49cabd44dcf25c9d2d42515a41b5ae` |
 | `AlexanderNonoverlapSupport.lean` | `1a288cff710205a2a51d8eccb772577b51cf261fa86508d54e1f932eddf63575` |
+| `AlexanderNonsimultaneousScatteringDomain.lean` | `e41b4f2f74f292e46ee6b713eb242c78f25fce04a4aa01db078140a287feba32` |
+| `AlexanderNonsimultaneousScatteringMeasure.lean` | `3c7dc1b9f7a48a530b94d9dd6e50cc4a4f4290e4cbcaf36cc1b6af333beb831a` |
+| `AlexanderNonsimultaneousScatteringWord.lean` | `81d13c3221d73ad0524fc80add5cc7856f56b1dc291d38c8f70d285118cc07da` |
 | `AlexanderObservationLayers.lean` | `649318458c2af433f2cc6c805176f6be2724d22d50ba94ee8a7c304cdceea4c3` |
 | `AlexanderOneCollision.lean` | `443f868ee0e09325106a399b4eacd526491241fad942124d491e49edc5848759` |
 | `AlexanderOneCollisionBoundaryAlgebra.lean` | `95ff5780b2bd00aa7964db90685b7450bb50ba70271f1cb53c522ad64479cbaa` |
@@ -444,6 +449,18 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.MoleculeData.alexander_atomsInMoleculeComponents_singleton` — [source](../Boltzmann/HardSphere/AlexanderCMoleculeComponentRecollision.lean#L45)
 - `Boltzmann.Molecule.MoleculeData.alexander_linesInMoleculeComponents_singleton` — [source](../Boltzmann/HardSphere/AlexanderCMoleculeComponentRecollision.lean#L56)
 - `Boltzmann.Molecule.MoleculeData.alexander_moleculeComponentRecollisionNumber_eq_atom_sub_line_add_one` — [source](../Boltzmann/HardSphere/AlexanderCMoleculeComponentRecollision.lean#L68)
+
+## AlexanderChronologyBlockNonsimultaneity.lean
+
+- `Boltzmann.HardSphere.oneCollisionRealCandidate_colliding_pair` — [source](../Boltzmann/HardSphere/AlexanderChronologyBlockNonsimultaneity.lean#L30)
+- `Boltzmann.HardSphere.oneCollisionRealCandidate_noSimultaneousCollisions` — [source](../Boltzmann/HardSphere/AlexanderChronologyBlockNonsimultaneity.lean#L59)
+- `Boltzmann.HardSphere.OriginalChronologyBlock.exists_nonsimultaneous_localRealization` — [source](../Boltzmann/HardSphere/AlexanderChronologyBlockNonsimultaneity.lean#L71)
+- `Boltzmann.HardSphere.OriginalChronologyBlock.endpoint_and_noSimultaneous_on_window` — [source](../Boltzmann/HardSphere/AlexanderChronologyBlockNonsimultaneity.lean#L103)
+
+## AlexanderChronologyWordNonsimultaneity.lean
+
+- `Boltzmann.HardSphere.OriginalHardSphereTrajectoryOnOpenInterval.noSimultaneous_on_chronologyWord` — [source](../Boltzmann/HardSphere/AlexanderChronologyWordNonsimultaneity.lean#L33)
+- `Boltzmann.HardSphere.originalChronologyWord_nonsimultaneous_finiteWindowRealization` — [source](../Boltzmann/HardSphere/AlexanderChronologyWordNonsimultaneity.lean#L89)
 
 ## AlexanderClosedIncomingEventEquiv.lean
 
@@ -1573,6 +1590,39 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.closure_originalZeroCollisionChronologyDomain_zero` — [source](../Boltzmann/HardSphere/AlexanderNonoverlapSupport.lean#L35)
 - `Boltzmann.HardSphere.support_volume_restrict_nonoverlap` — [source](../Boltzmann/HardSphere/AlexanderNonoverlapSupport.lean#L67)
 - `Boltzmann.HardSphere.nonoverlap_subset_closure_of_ae` — [source](../Boltzmann/HardSphere/AlexanderNonoverlapSupport.lean#L93)
+
+## AlexanderNonsimultaneousScatteringDomain.lean
+
+- `Boltzmann.HardSphere.alexanderNonsimultaneousScatteringQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringDomain.lean#L32)
+- `Boltzmann.HardSphere.mem_alexanderNonsimultaneousScatteringQuotientDomain_iff` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringDomain.lean#L41)
+- `Boltzmann.HardSphere.isOpen_image_quotientFlow_of_subset_scatteringDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringDomain.lean#L54)
+- `Boltzmann.HardSphere.isOpen_alexanderNonsimultaneousScatteringQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringDomain.lean#L78)
+- `Boltzmann.HardSphere.nonsimultaneousScatteringQuotientDomain_subset_scatteringDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringDomain.lean#L93)
+- `Boltzmann.HardSphere.exists_nonsimultaneousOriginal_of_mem_nonsimultaneousScatteringDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringDomain.lean#L106)
+- `Boltzmann.HardSphere.alexanderNonsimultaneousScatteringQuotientDomain_mapsTo` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringDomain.lean#L129)
+- `Boltzmann.HardSphere.preimage_nonsimultaneousScatteringQuotientDomain_flow` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringDomain.lean#L142)
+- `Boltzmann.HardSphere.mem_nonsimultaneousScatteringDomain_of_realTimeOriginal` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringDomain.lean#L157)
+- `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.trajectory_eq_of_initial_class_eq` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringDomain.lean#L210)
+- `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.noSimultaneous_of_mem_nonsimultaneousScatteringDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringDomain.lean#L233)
+
+## AlexanderNonsimultaneousScatteringMeasure.lean
+
+- `Boltzmann.HardSphere.measurableSet_alexanderNonsimultaneousScatteringQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringMeasure.lean#L28)
+- `Boltzmann.HardSphere.nonsimultaneousScatteringDomain_lift_ae` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringMeasure.lean#L38)
+- `Boltzmann.HardSphere.ae_mem_nonsimultaneousScatteringDomain_ordinaryVolume` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringMeasure.lean#L57)
+- `Boltzmann.HardSphere.ae_mem_alexanderNonsimultaneousScatteringQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringMeasure.lean#L80)
+- `Boltzmann.HardSphere.closed_null_nonsimultaneousScatteringQuotientComplement` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringMeasure.lean#L93)
+
+## AlexanderNonsimultaneousScatteringWord.lean
+
+- `Boltzmann.HardSphere.alexanderNonsimultaneousScatteringWordDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L33)
+- `Boltzmann.HardSphere.isOpen_alexanderNonsimultaneousScatteringWordDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L42)
+- `Boltzmann.HardSphere.alexanderNonsimultaneousScatteringWordDomain_subset_strictSeparation` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L53)
+- `Boltzmann.HardSphere.exists_nonsimultaneous_original_of_scatteringWord` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L66)
+- `Boltzmann.HardSphere.alexanderNonsimultaneousScatteringWordQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L105)
+- `Boltzmann.HardSphere.isOpen_alexanderNonsimultaneousScatteringWordQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L112)
+- `Boltzmann.HardSphere.exists_nonsimultaneousOriginal_of_mem_scatteringWordQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L122)
+- `Boltzmann.HardSphere.scatteringWordQuotientDomain_subset_scatteringDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L141)
 
 ## AlexanderObservationLayers.lean
 
