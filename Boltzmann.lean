@@ -1833,6 +1833,12 @@ import Boltzmann.Molecule.Cutting.ToyCutStatePortMaps
 import Boltzmann.Molecule.Cutting.ToyCutStateReaders
 import Boltzmann.Molecule.Cutting.ToyCutStateShapes
 import Boltzmann.Molecule.Cutting.ToyCutStateTransition
+import Boltzmann.Molecule.Cutting.ToyCutTwoConnActual
+import Boltzmann.Molecule.Cutting.ToyCutTwoConnComplete
+import Boltzmann.Molecule.Cutting.ToyCutTwoConnEncoding
+import Boltzmann.Molecule.Cutting.ToyCutTwoConnGoodOutputs
+import Boltzmann.Molecule.Cutting.ToyCutTwoConnGoodness
+import Boltzmann.Molecule.Cutting.ToyCutTwoConnShapes
 import Boltzmann.Molecule.Cutting.ToyCutUniformGoodness
 import Boltzmann.Molecule.Cutting.ToyCutUpActual
 import Boltzmann.Molecule.Cutting.ToyCutUpComplete
