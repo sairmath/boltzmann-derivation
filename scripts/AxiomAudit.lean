@@ -18263,3 +18263,36 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.MoleculeData.toyCutDown_actual_good_outputs
 #print axioms Boltzmann.Molecule.RawIncidence.ToyDownRun.toyCut_outputs_goodThirtyThree
 #print axioms Boltzmann.Molecule.RawIncidence.ToyDownRun.toyCut_outputs_shapes
+
+-- Section 11 actual outside UP/DOWN composition and common-source readers.
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutUp_actual_good_outputs_source
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutDown_actual_good_outputs_source
+#print axioms Boltzmann.Molecule.LayerData.toySelectedAtoms_disjoint_above
+#print axioms Boltzmann.Molecule.LayerData.toySelectedAtoms_union_above_compl
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutLayerOutsideFixedAtoms
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutLayerOutsideFixedAtoms_decode
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutLayerOutside_free_atomLayer
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutLayerOutside_fixed_atomLayer
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutLayerOutside_free_noCTopFixedEnd
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutLayerOutside_fixed_noCBottomFixedEndIn
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutLayerOutside_actual_inputs
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutLayerOutside_exists_complete_actual
+#print axioms Boltzmann.Molecule.LayerData.toy_atomLayer_le_of_top_port_edge
+#print axioms Boltzmann.Molecule.LayerData.toy_atomLayer_le_of_bottom_port_edge
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutOutput_port_edgeForm
+#print axioms Boltzmann.Molecule.MoleculeData.toyCut_not_crosses_of_top_above
+#print axioms Boltzmann.Molecule.MoleculeData.toyCut_not_crosses_of_bottom_below
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutExecutionReaders_comp
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutMacroExecutionReaders_comp
+#print axioms Boltzmann.Molecule.RawIncidence.toyCutMainActionsReaders_comp
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutOutput_noTwoOvSegments
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_noTwoOvSegments
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_isCMolecule
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_emptyEndEdges
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_linkCount
+#print axioms Boltzmann.Molecule.RawIncidence.toyRefinementPiece_allThirtyThreeGood
+#print axioms Boltzmann.Molecule.RawIncidence.toyCutState_allThirtyThreeGood
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutOutput_allThirtyThreeGood
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_allThirtyThreeGood
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutUp_exists_complete_actual
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutUp_actual_good_outputs
