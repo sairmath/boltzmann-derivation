@@ -43,6 +43,31 @@ truncated source correspondence still prevents full supplied-TeX completion.
 
 ## Active implementation sequence
 
+After pushed checkpoint `4bf0195`, `AlexanderSourceCountComparison` proves
+the actual complete-component identity `atoms + 1 = particles + recollisions`
+for both existing zero/positive views, including isolated lines. The proved
+nonnegative bond rank yields the two explicitly shifted gate implications:
+printed at `(Lambda, Gamma)` implies particle at `(Lambda + 2, Gamma)`,
+and particle at `(Lambda, Gamma)` implies printed at
+`(Lambda + Gamma - 2, Gamma)`. Ordered and unordered carriers, source
+component identity and integer recollision thresholds are unchanged.
+The existing positive-view bounds imply `atoms + 1 <= Lambda + Gamma`
+for every component, with no additional counting assumption.
+
+These comparisons do NOT identify gates at the original cap or certify the
+same dynamics. The proposed three-particle physical discrepancy example is
+not yet constructed. The first-band counterexample and exact ambient
+prescribed-rule correspondence remain separate. Locked sources and protected
+work are unchanged; complete supplied-TeX closure is still OPEN.
+
+Verification: the module and both integration targets pass three unchanged-
+byte actual-path trust-zero, warnings-as-errors, auto-implicit-disabled
+checks. Its real individual build and exact-once registration of all eight
+public declarations pass. The unchanged full gate exits zero in 259.446
+seconds with 10,445 build jobs, 11,463 audited declarations and 13,616
+blueprint declarations. Only permitted foundational axioms occur. The source
+record links exact signatures, hashes and immutable verification evidence.
+
 After pushed checkpoint `0e46168`, the SAME genuine positive incoming view
 now satisfies the unchanged `Definition43PositiveViewParticleLineClusterBounds`
 consumer. Every complete source component has an actual edge/owned-line

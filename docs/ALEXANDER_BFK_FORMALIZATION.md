@@ -18,6 +18,88 @@ The continuation below constructs the unchanged ordinary consumer from a
 single explicit raw closed-null complement. The remaining prescribed/truncated
 source-semantic obligations still prevent full supplied-TeX completion.
 
+### Exact source count comparisons after `4bf0195`
+
+The same-view source-bound checkpoint is committed and pushed as
+`4bf01950e8cb03c5dcdda8c0e21648d1b04ebff7`. The continuation rechecked the
+unchanged locked PDF and both supplied TeX hashes, visually reread printed
+pages 27, 28 and 35, and read the surrounding definitions through page 36.
+Definition 3.6(2) distinguishes atoms from particle lines; the visible
+equation (4.2) and Proposition 4.5(5) cannot simply be declared identical.
+
+`AlexanderSourceCountComparison` proves, for EVERY existing zero/positive
+prefix view and actual complete component, the exact identity
+`atoms + 1 = particle lines + recollisions`. The positive case uses the
+proved literal bond circuit-rank identity; the zero case includes each
+isolated line. Consequently `particles <= atoms + 1`, and the existing
+particle/recollision bounds imply `atoms + 1 <= Lambda + Gamma` on every
+component of the SAME view. No carrier count or circuit rank is assumed.
+
+The two EXISTING gate definitions satisfy the following implications:
+
+- Printed atom gate at `(Lambda, Gamma)` implies particle gate at
+  `(Lambda + 2, Gamma)`.
+- Particle gate at `(Lambda, Gamma)` implies printed atom gate at
+  `(Lambda + Gamma - 2, Gamma)`.
+
+Both are proved for ordered labels and the genuine unordered distinct-pair
+carrier. Source component equality/distinctness and BOTH recollision tests
+are retained. In particular the same-component `Gamma - 1` remains integer
+subtraction, including `Gamma = 0`; natural subtraction only appears in the
+explicitly shifted SIZE cap of the reverse implication. There is no added
+threshold restriction. These are combinatorial theorems, so dimension and
+diameter are not hypotheses; they do not weaken any physical certificate.
+
+The new module and both integration targets pass THREE unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+Its real individual Lake build passes. All eight public declarations are
+registered exactly once in both registries; the task inventory now contains
+400 modules and 2,238 declarations. The unchanged full `./scripts/verify.sh`
+exits zero in 259.446 seconds: 10,445 build jobs, 1,789 umbrella modules,
+1,790 trust-scanned files, 3,693 internal edges, 11,463 axiom declarations
+and 13,616 blueprint declarations. Only `propext`, `Classical.choice` and
+`Quot.sound` occur. The absent optional examples target is explicitly skipped.
+Exact signatures and source SHA-256 hashes are in the declaration inventory.
+Immutable evidence is in the
+[three strict checks](ALEXANDER_BFK_SOURCE_COUNT_COMPARISON_STRICT.json),
+[real individual build](ALEXANDER_BFK_SOURCE_COUNT_COMPARISON_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_SOURCE_COUNT_COMPARISON_VERIFY.json) and
+[verbatim full-gate log](ALEXANDER_BFK_SOURCE_COUNT_COMPARISON_VERIFY.log).
+The full-gate log SHA-256 is
+`56d398f9c2b37e4dd255b1e585137f6419bc1e3aea9eff3ad1306ae5fbbfb832`.
+This verifies the exact source count comparisons, not original-cap gate
+equality, the proposed physical discrepancy example or full source closure.
+
+Current handoff: the shifted gate implications and source atom-bound
+consequence are proved. They are NOT equalities at the original threshold
+and do NOT identify the two governing Booleans or their dynamics. Do not
+retype a certificate for one rule as a certificate for the other: collision
+enabling is an iff, not a one-way implication. The still-unconstructed
+three-particle physical history suggested below remains the next concrete
+test of unequal gates at `Lambda = 2`; no physical counterexample is claimed
+by this comparison-only module. First-band and exact ambient prescribed-rule
+obligations remain unchanged. Ordinary closed-null regularity and the genuine
+positive particle-count consumer remain proved. Full supplied-TeX and paper-
+consumer closure is OPEN; protected parallel work and locked sources are
+unchanged.
+
+Unproved next implementation route: the existing
+`BFK.radialSingleReflectionTrajectory` permits three particles with labels
+0 and 1 colliding once and label 2 stationary. Its unit-diameter physical
+reconstruction already provides genuine admissibility, the exact singleton
+collision carrier and pointwise free flight. A time-only scheduled-pair
+governing Boolean can give a concrete modified certificate for this example;
+this is not a truncated-rule certificate. Apply the already proved finite-
+incoming source construction at terminal 2 and positive band `(ell,tau) =
+(1,1)`. Its ALL-threshold gate comparison would reduce the queried pair
+`{0,2}` to the actual one-edge word graph. The particle gate is true at cap
+4 and false at cap 2 when `Gamma = 0`; the newly proved reverse implication
+would then give the PRINTED gate at cap 2 on the SAME genuine view. This
+would test gate inequality within `Lambda >= 2`, with a whole-history
+witness, without assuming component counts or transporting a dynamics
+certificate across different rules. None of this proposed physical
+counterexample construction has yet passed Lean verification here.
+
 ### Source cluster bounds on the same incoming view after `0e46168`
 
 The incoming source-gate checkpoint is committed and pushed as
@@ -87,7 +169,7 @@ The full-gate log SHA-256 is
 This verifies the same-view positive particle-count consumer, not the
 remaining printed-count, first-band or ambient prescribed-rule clauses.
 
-Current handoff: the source positive-view particle-count bounds, genuine
+Historical checkpoint handoff: the source positive-view particle-count bounds, genuine
 history witness and gate comparison are now assembled on one incoming view.
 Do not repeat the old original-closed-horizon bridge as missing. Next resolve
 the remaining SOURCE discrepancies and ambient prescribed-rule identity.
@@ -102,7 +184,7 @@ future-extension uniqueness. Ordinary closed-null regularity
 stays proved. Complete supplied-TeX closure is OPEN; locked sources and
 protected parallel work are unchanged.
 
-An explicitly UNPROVED next route for the counting discrepancy is to use
+At that checkpoint an explicitly UNPROVED route for the counting discrepancy was to use
 the actual component identity `atoms = recollisions + particles - 1` and
 nonnegative recollision number to compare the printed atom gate with the
 particle gate at a shifted cap `Lambda + 2`. Keep the integer `Gamma - 1`
@@ -110,7 +192,9 @@ branch unchanged and prove each comparison, rather than asserting equality
 at the same cap. A genuine three-particle history with one collision and
 one isolated particle is a candidate for testing unequal decisions already
 at `Lambda = 2`, inside the source ambient-size regime. Neither this shifted
-bound nor that physical counterexample is included in the present checkpoint.
+bound nor that physical counterexample was included in that checkpoint.
+The continuation above proves the shifted implications, not yet the physical
+counterexample or a collision-word invariant for the printed rule.
 
 ### Source particle-count gates at the same incoming terminal after `0c0a78a`
 

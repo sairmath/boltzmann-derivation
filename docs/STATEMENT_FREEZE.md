@@ -1,5 +1,39 @@
 # Statement review and freeze ledger
 
+## 2026-09-17: exact atom/particle count comparisons, not gate equality
+
+After `4bf0195`, the actual source component identity
+`atoms + 1 = particles + recollisions` is proved for BOTH zero/positive
+views. The positive case uses literal bond circuit rank and real component
+carriers; an isolated line remains present in the zero case. Nonnegative
+rank yields `particles <= atoms + 1`; the original particle/recollision
+bounds yield `atoms + 1 <= Lambda + Gamma` on every component.
+
+The printed gate at `(Lambda, Gamma)` implies the particle gate at
+`(Lambda + 2, Gamma)`. Conversely, the particle gate implies the printed
+gate at `(Lambda + Gamma - 2, Gamma)`. Both directions are retained on
+ordered labels and actual unordered distinct pairs, without extra threshold
+restrictions. The SAME integer `Gamma - 1` recollision branch is unchanged;
+the reverse size cap alone uses natural subtraction. No physical dimension
+or diameter is needed for this combinatorial consequence, and none is
+removed from a physical theorem.
+
+Neither implication is equality at the original cap or equality of the
+governing dynamics. A certificate cannot be transported using only one-way
+enabling. The three-particle physical discrepancy example remains unproved.
+The first-band and ambient prescribed-rule obligations remain; no source
+convention, total semantic context or singular certificate is silently
+repaired. Locked PDF/TeX hashes are unchanged. Full closure remains OPEN.
+
+The new module and both integration targets pass three unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+Its real individual build and exact-once registration of all eight public
+declarations pass. The unchanged full gate exits zero in 259.446 seconds;
+its 11,463-declaration axiom audit uses only permitted foundational axioms,
+and all 13,616 blueprint declarations exist. Exact signatures, hashes and
+immutable evidence are linked in the source record. These checks do not
+discharge the remaining first-band, same-cap or ambient-rule obligations.
+
 ## 2026-09-17: exact positive-view source bounds on the same incoming history
 
 After `0e46168`, every complete source component is covered by an actual

@@ -1,5 +1,36 @@
 # Progress log
 
+## 2026-09-17: exact source atom/particle threshold comparisons
+
+Starting from pushed `4bf01950e8cb03c5dcdda8c0e21648d1b04ebff7`, the new
+source comparison module proves `atoms + 1 = particles + recollisions` on
+every actual component of both existing view branches. Nonnegative bond
+rank implies `particles <= atoms + 1`; the existing positive particle and
+recollision bounds give `atoms + 1 <= Lambda + Gamma` on the SAME view.
+
+The printed gate at cap `Lambda` implies the particle gate at `Lambda + 2`.
+The particle gate at cap `Lambda` implies the printed gate at
+`Lambda + Gamma - 2`. Both ordered and unordered versions preserve actual
+components and integer recollision tests. No additional threshold condition
+or counting certificate is assumed. This does not identify the original
+gates or transport an actual dynamics certificate through one-way enabling.
+
+The locked PDF and both TeX hashes were rechecked; pages 27, 28 and 35 were
+visually inspected with surrounding definitions read through page 36.
+The proposed three-particle physical gate discrepancy, first-band issue and
+exact ambient prescribed-rule identification remain. Protected work and
+locked source bytes are unchanged; full supplied-TeX closure is not claimed.
+
+Verification: three unchanged-byte actual-path strict checks (new module,
+umbrella and complete audit), its real individual build and exact-once
+registration of all eight declarations pass. The unchanged full gate exits
+zero in 259.446 seconds: 10,445 build jobs, 1,789 imports, 1,790 trust-scanned
+files, 3,693 internal edges, 11,463 audited declarations and 13,616 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur;
+the optional absent examples target is explicitly skipped. Exact signatures,
+SHA-256 hashes and immutable evidence are linked in the source record.
+Automatic continuation remains active; complete closure is not claimed.
+
 ## 2026-09-17: source cluster bounds on the same genuine incoming view
 
 Starting from pushed `0e46168b5a6a6fe1f95f363dc9fcbe1128308396`, four modules

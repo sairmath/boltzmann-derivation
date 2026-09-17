@@ -353,6 +353,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderSourceClusterInvariant.lean` | `b467a5e11c7a97b2aeaafdcc179b827f4c6dad7fd751f5570335788e310ea5dd` |
 | `AlexanderSourceComponentCarriers.lean` | `4d4caebe73f494dad898d844137fc4d1bde52183bb3c93a883cd846c7e945358` |
 | `AlexanderSourceComponentGate.lean` | `7ab36bf41eb00901c0ae29676ddda2345b8e32e7760109e0e441b149270e9d14` |
+| `AlexanderSourceCountComparison.lean` | `77a62ef1afa9b3ae38900396093113a6e184063636b48a0d1cbdc15b5e2830b5` |
 | `AlexanderTerminalPieceObstruction.lean` | `bb789eaf50cb7c3a1881ebe50a566dab52723ddf3695608acd8101d9834f6b9a` |
 | `AlexanderTraversalEdgeSlots.lean` | `7cf62a7bea72ee4b4a249bb8c9b2f8be830317234529688acd6e6cc66a9971eb` |
 | `AlexanderTruncatedChronologyCover.lean` | `ccdda133cb40a50cc49017c2cf7c75660fb09bc0310dddf8cffe1c4fd236885c` |
@@ -3242,6 +3243,17 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.MoleculeData.alexander_componentRecollision_eq_clusterExcess` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentGate.lean#L81)
 - `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixView.alexander_orderedGate_iff_lineGraph` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentGate.lean#L103)
 - `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixView.alexander_orderedGate_iff_cGraph` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentGate.lean#L125)
+
+## AlexanderSourceCountComparison.lean
+
+- `Boltzmann.HardSphere.Definition43CMoleculePrefixView.alexander_componentAtom_add_one_eq_particle_add_recollision` — [source](../Boltzmann/HardSphere/AlexanderSourceCountComparison.lean#L29)
+- `Boltzmann.HardSphere.Definition43CMoleculePrefixView.alexander_componentParticle_le_atom_add_one` — [source](../Boltzmann/HardSphere/AlexanderSourceCountComparison.lean#L48)
+- `Boltzmann.HardSphere.Definition43CMoleculePrefixView.alexander_componentAtom_add_one_le_of_bounds` — [source](../Boltzmann/HardSphere/AlexanderSourceCountComparison.lean#L57)
+- `Boltzmann.HardSphere.alexander_orderedPrintedGate_implies_particleGate_add_two` — [source](../Boltzmann/HardSphere/AlexanderSourceCountComparison.lean#L71)
+- `Boltzmann.HardSphere.alexander_printedGate_implies_particleGate_add_two` — [source](../Boltzmann/HardSphere/AlexanderSourceCountComparison.lean#L87)
+- `Boltzmann.HardSphere.alexander_orderedParticleGate_implies_printedGate_shifted` — [source](../Boltzmann/HardSphere/AlexanderSourceCountComparison.lean#L101)
+- `Boltzmann.HardSphere.alexander_particleGate_implies_printedGate_shifted` — [source](../Boltzmann/HardSphere/AlexanderSourceCountComparison.lean#L120)
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixView.alexander_atomBounds_of_particleBounds` — [source](../Boltzmann/HardSphere/AlexanderSourceCountComparison.lean#L132)
 
 ## AlexanderTerminalPieceObstruction.lean
 
