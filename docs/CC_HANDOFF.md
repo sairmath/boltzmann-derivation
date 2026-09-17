@@ -7,6 +7,38 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C496 starts from verified C495 `96543ee`. Four modules now compare
+actual physical selection/range carriers, independently chosen forbidden
+regimes and AL-prime sets, and CONSTRUCT the physical local selected forest
+from the original range forest. No local range or alignment premise is added.
+
+Under ORIGINAL forest-connectivity closure, original all-root Case-1
+smallness and 2 <= Lambda, the actual physical local AL-prime maps exactly
+to the original actual AL-prime filtered to internal edges. Both raw edges,
+original sparse external-root labels and capacity are retained. Empty and
+rootless retained regions are included; general Case-2 deletion is NOT proved.
+
+The physical finite-set elaboration obstacle is resolved with explicit
+input-subset coverage and proved actual forbidden/discarded-set maps, keeping
+the different existing decision implementations. Twenty public declarations
+and exact hashes are frozen in the three ledgers. Strict scratches, the
+current-main union/all-public axiom audit and independent source QA passed;
+production/full-gate receipts are recorded only after actual completion.
+
+Next connect literal AL-prime endpoints to independently reconstructed local
+interaction factors. Existing actual-component trajectory, complete cluster
+event and pair-interaction transport already exist; reuse those theorems.
+Do not mistake an owner-fiber reindexing for the local selected-forest
+boundary or infer factorwise equality from a product. Ignored C1510 is an
+interrupted optional experiment, not a production declaration.
+
+Local factor/boundary integration, general Case 2, (5.14)/(5.59), P5.16,
+weighted (5.88), BFK/initial reflection and Theorem 1 remain open. Preserve
+protected work-split edits and external worktrees. Same active ten-minute
+heartbeat; local checkpoint only, no new push or duplicate automation.
+
+## Historical operational frontier: C495 (2026-09-16)
+
 C495 starts from verified C494 `baf9760`. Actual page-47 boundary and
 regime uniqueness now remove the independent-choice caveat: independently
 chosen source/target selectionForestRegime witnesses agree through the

@@ -23386,6 +23386,150 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 496: actual physical local forests and exact original AL-prime carriers (2026-09-16)
+
+Base: verified C495 `96543ee029a09ec6cbc35535212efa0da0c3ae64`.
+Four modules connect independently constructed physical restricted molecules
+to the actual selected forests and AL-prime sets. The local range witness is
+CONSTRUCTED from the original forest, not supplied as an extra assumption.
+
+Source: COMPLETE Definition 5.7 / Proposition 5.10, printed pages 41--47,
+including original ordered possible pairs, sparse surviving external roots,
+actual forbidden regimes and discarded-internal edges. The locked PDF SHA256
+is `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+PhysicalRestrictionSelection proves exact actual selection transport, then
+range membership by explicitly decoding ALL source and target input subsets.
+This gives the actual physical SelectionForest equivalence, both value
+readers and exact pair membership. The two original raw edges remain in the
+decoder. Canonical wrappers construct the restriction and label law; they
+add no alignment, coverage, closure, smallness or regularity hypothesis.
+The arbitrary-input statements compare the SAME restricted problem in two
+presentations; they do not assert deletion locality for the original output.
+
+PhysicalRestrictionChosenAllowed compares the actual independently chosen
+physical and induced regimes by the proved uniqueness at the SAME mapped
+forest. Actual forbidden sets, AL-prime membership and the complete finite
+AL-prime set transport through the physical pair decoder. The canonical
+consumer retains the existing capacity requirement 2 <= Lambda. No
+independent choice-alignment or factorwise hypothesis is inserted.
+
+PhysicalRestrictionInducedForest maps ALL physical possible pairs onto ALL
+original internal possible pairs. Given an original actual selected forest,
+ORIGINAL forest-connectivity closure of the selected component set, ORIGINAL
+all-root Case-1 smallness and 2 <= Lambda, the inverse carrier map of the
+proved inducedSelectionForest is an actual physical local range member.
+Its inverse-value and map-back readers recover exactly the original internal
+forest, with unchanged capacity and original external-root labels.
+
+PhysicalRestrictionOriginalAllowed composes these results. The AL-prime of
+the CONSTRUCTED actual physical local forest, using its OWN chosen regime,
+maps through the literal pair decoder and endpoint-proof-forgetful embedding
+to exactly the original actual definition510PenroseAllowedPrime filtered to
+internal selected edges. Ambient and forest equalities are used explicitly;
+a private congruence theorem compares actual regime witnesses after these
+equalities, then existing component-closed Case-1 locality applies.
+Empty and rootless retained regions are included. No local range, algorithm
+alignment, termwise identity or dynamics premise is assumed.
+
+Frozen sources: C1505 is byte-identical; the other three files change ONLY
+scratch imports to the corresponding production paths. Statements and proof
+bodies are unchanged.
+
+- `Boltzmann/HardSphere/PhysicalRestrictionSelection.lean`: 303 lines / 17912 bytes.
+  Production SHA256 `fa50cd7e94bc73184191f0b289ec2b5bc87ba75ddaeda6569a98dbc5daf0e0c6`.
+  Final scratch SHA256 `fa50cd7e94bc73184191f0b289ec2b5bc87ba75ddaeda6569a98dbc5daf0e0c6`.
+- `Boltzmann/HardSphere/PhysicalRestrictionChosenAllowed.lean`: 277 lines / 16753 bytes.
+  Production SHA256 `aedc1578e39544ac8ea6a69f974914dc4258cbddaf731809c4ed976e07ae4048`.
+  Final scratch SHA256 `e579131c9e1bf6683dc90b1d16b08eb5909fe9ddc133888966c4c91cbe5ee05a`.
+- `Boltzmann/HardSphere/PhysicalRestrictionInducedForest.lean`: 138 lines / 7307 bytes.
+  Production SHA256 `8ca1fa5302c816103e5e352e544e4de38f5b94b4b2fa1ae95909db05d67bf498`.
+  Final scratch SHA256 `339460baa380818ab5e86c0e7d1b9539b7f79ae9a84063a4634c30e47ea69fc1`.
+- `Boltzmann/HardSphere/PhysicalRestrictionOriginalAllowed.lean`: 174 lines / 9953 bytes.
+  Production SHA256 `1e50a01450a8785c875debcda97b4d8f80eaa7ae2fa29b81502df08cef5d4dcb`.
+  Final scratch SHA256 `e119d3546530126494cf931d2750e4cb8359238d00895fc0efee6f3347a1b4ad`.
+
+Total: 892 production lines / 51925 bytes; 20 source-level public
+declarations (17 theorems and three definitions). Seventeen private helpers
+are excluded: sixteen local finite/decision-instance values and one private
+congruence theorem. No global physical ordering instances are introduced.
+Exact public names appended once in source order to BOTH registries:
+
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalSelection_eq_map`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalSelection_mem_iff`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalSelectionRange_mem_iff`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalSelectionForestEquiv`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalSelectionForestEquiv_val`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalSelectionForestEquiv_symm_val`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalSelectionForestEquiv_mem_iff`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalSelection_pair_reader`
+- `Boltzmann.HardSphere.definition510CanonicalRestrictionPhysicalSelection_eq_map`
+- `Boltzmann.HardSphere.definition510CanonicalRestrictionPhysicalSelectionForestEquiv`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalSelectionForestRegime_eq_map`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalChosenForbidden_eq_map`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalChosenAllowedPrime_mem_iff`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalChosenAllowedPrime_eq_map`
+- `Boltzmann.HardSphere.definition510CanonicalRestrictionPhysicalChosenAllowedPrime_eq_map`
+- `Boltzmann.HardSphere.definition510RestrictionPhysical_map_univ`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalInducedSelectionForest`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalInducedSelectionForest_val`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalInducedSelectionForest_map_val`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalInducedAllowedPrime_map`
+
+Final strict scratch processes ROOT72876 (C1505), ROOT9443 (C1508),
+ROOT27187 (C1509) and ROOT67124 (C1511) actually exited 0 with empty logs.
+The complete verified C495 plus these four scratches passed union ROOT43576
+(actual exit 0), printing all 20 public declarations with only permitted
+standard axioms. Union-log SHA256:
+`0d1061999f1ccade8f6a08c76deaa6e3fc34b325b67be83f93ec646218bcff97`.
+Independent complete-source, direct-API and final-proof-delta reviews passed.
+Every strict run uses trust zero, warnings as errors, autoImplicit false and
+DEFAULT resources, without linter suppression.
+
+The C1505 forest-equivalence elaboration obstacle is resolved by proving
+actual range membership directly for all input subsets and using that opaque
+lemma. C1508 exposed two genuine finite-set implementation instances
+(structural subtype equality versus order-derived equality); it keeps BOTH
+actual definitions and proves their membership comparison through actual
+forbidden/discarded set equalities and elementary finite-set membership.
+Earlier compound rewrite attempts failed; no failed or interrupted run is
+counted as verification. The optional C1510 decision-independence experiment
+was interrupted after sustained elaboration, is ignored and NOT promoted.
+No mathematical statement was weakened or extra resource limit installed.
+
+Next connect exact physical AL-prime index ancestry to genuine local
+interaction factors. Existing actual-component cluster trajectory/event
+and pair-interaction transport are already proved and will be reused rather
+than reimplemented. The owner-fiber and independently selected local-forest
+interfaces still require their literal endpoint and carrier bridge. Neither
+carrier equality nor an aggregate product proves individual factor equality.
+
+General Case-2 deletion locality, independently reconstructed local AL-prime
+boundary/factor integration, operators (5.14)/(5.59), P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1 remain
+open. Original realization and boundary inputs remain explicit. Preserve the
+external worker worktrees and protected work-split edit. Same active
+ten-minute heartbeat; no new push, reset, branch deletion or automation.
+
+Production and stable-index C496 verification is COMPLETE. Full gate
+ROOT18845 actually exited 0 at frozen tree
+`a8ce5cca7cdfa0cb9b644fb56f4d6f30b3a15454`: 11423 build jobs,
+2767 imported modules, 2768 trust-scanned files, 5756 internal import edges,
+17925 axiom-audited public declarations, 20078 blueprint declarations,
+26 English documents and 389 documentation files / 412 local links.
+The absent Examples target was explicitly skipped by the existing gate.
+Gate-log SHA256:
+`2958a7fbc73f50d91763b364dd778d41611199d51bc2c2af051df46ace1211a1`.
+
+Sequential AFTER-build strict compilation of ALL FOUR production modules
+and the generated umbrella, ROOT55657, actually exited 0 with an empty log.
+The earlier ROOT2493 sequence is NOT counted as a pass: its final umbrella
+read overlapped a Lake rebuild removing/replacing the selection object and
+exited 1 with a missing-object diagnostic. The successful complete sequential
+rerun follows the completed gate; no proof or resource limit was changed.
+Independent immutable-packet QA passed. Final receipt-only documentation
+checks and local commit follow; no new GitHub push is authorized.
+
 ## CYCLE 495: unique actual regimes and independent-choice AL-prime locality (2026-09-16)
 
 Base: verified C494 `baf9760295726fb4604b281c0285df626c411eb8`.
