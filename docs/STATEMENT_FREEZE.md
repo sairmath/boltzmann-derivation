@@ -23386,6 +23386,180 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 492: exact external roots and static physical induced graph (2026-09-16)
+
+Base: verified C491 `66e98095c93d50d63a071efedd99809de30c2344`.
+This checkpoint constructs the physical external-root, graph and explicit
+ordered-carrier adapters. It does not yet transport the selection algorithm
+between independently named carriers or identify physical multipliers.
+
+Source: COMPLETE Definition 5.7 and Proposition 5.10, printed pages 41--47,
+with the possible-edge set in part 1, original external roots [s], and
+physical pair/root priorities in part 4. The same source context was fully
+read; page 46 was visually checked, including the stopping rule. Locked PDF
+SHA256: `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+ComponentRestrictionExternalRoots defines actual local lines whose original
+physical label belongs to [s] and independently defines the original-root
+subtype whose base component was selected. Label-support equivalence is
+proved before constructing the explicit root equivalence. Its inverse is
+the genuine restriction line map; its forward value is the literal label.
+The exact decoded-line reader and selected-component SUBTYPE square retain
+the same maps and membership proofs. Numeric root comparisons are exact.
+The canonical consumer discharges the primitive label-map law without any
+root-status, alignment or coverage premise. Empty and rootless selections,
+s = 0 and several roots in one component are included. Intrinsic finish-layer
+roots and compressed labels [s_local] are not substituted.
+
+ComponentRestrictionPhysicalGraph independently defines the local graph
+from the two actual raw-edge owners and its root map from actual local root
+lines. Exact full-base graph and rooted-DATA bridges recover the existing
+definitions through the literal root-line/label equivalence. The all-pair
+fiber with BOTH edges surviving is proved equivalent to the independently
+defined generic internal-endpoint carrier. The original possible-pair
+identity is unchanged. The endpoint square holds in Sym2 of the actual
+selected-component subtype; the root square holds in that subtype itself.
+Together the actual maps give a genuine graph isomorphism for EVERY selected
+base-component region, without closure or smallness. The generalized helper
+reads complete components; its use as C-clusters is restricted to C-bases.
+
+PhysicalRestrictionOrders proves generalized four-key injectivity by
+recovering BOTH literal raw edges from label and same-line position
+injectivity. Explicit LinearOrder VALUES, not global instances, implement
+the paper's pair and root orders. The pair order agrees definitionally with
+the old full-base order; roots compare literal numeric labels, not finite
+line names. Exact pair and root OrderIso values use the existing carrier
+equivalences and proved coordinate laws. Downstream consumers must install
+these explicit physical orders in their scope.
+
+Frozen production sources (C1488 byte-identical; C1489/C1490 change ONLY
+their root-scratch import to the corresponding production import):
+
+- `Boltzmann/HardSphere/ComponentRestrictionExternalRoots.lean`: 228 lines /
+  11248 bytes; SHA256
+  `478df8475a9449ba27e88f2209730140b39cd12668d6687a11bc9881aea0d91c`;
+  eight public theorems, two definitions and two explicitly registered abbrevs.
+- `Boltzmann/HardSphere/ComponentRestrictionPhysicalGraph.lean`: 348 lines /
+  19692 bytes; SHA256
+  `875fe09ea4f0cad9dcca3ad244da04797c6f5b3999edf40322fb71bf56257ddb`;
+  nine public theorems and seven definitions, plus three PRIVATE finite
+  helpers installed only locally. Final scratch SHA256:
+  `fcbf598d97f99aa77b2c899dbb38504d7ed5ce7b84513e694ee9e9a149bb9cd6`.
+- `Boltzmann/HardSphere/PhysicalRestrictionOrders.lean`: 133 lines / 7177
+  bytes; SHA256
+  `1f155fe5594c32ce8d25619bb00a1518aa6350234336daa10d43228012f88dfa`;
+  four public theorems and four definitions. Final scratch SHA256:
+  `9729584dd9cbdaef9a6f8a02209268c8f85e917401a13dde8c012c9a7179072e`.
+
+Total: 709 production lines / 38117 bytes; 36 public declarations
+(21 theorems, 13 definitions, two abbrevs), three private finite helpers.
+Exact public names, appended once in source order to both registries:
+
+- `Boltzmann.HardSphere.Definition510ExternalRootLine`
+- `Boltzmann.HardSphere.Definition510SelectedExternalRoot`
+- `Boltzmann.HardSphere.definition510RestrictionLineLabel_source`
+- `Boltzmann.HardSphere.definition510RestrictionRootLabel_mem_iff`
+- `Boltzmann.HardSphere.definition510RestrictionExternalRootEquiv`
+- `Boltzmann.HardSphere.definition510RestrictionExternalRootEquiv_val`
+- `Boltzmann.HardSphere.definition510RestrictionExternalRootEquiv_sourceLine`
+- `Boltzmann.HardSphere.definition510RestrictionExternalRootEquiv_component`
+- `Boltzmann.HardSphere.definition510RestrictionExternalRootEquiv_lt_iff`
+- `Boltzmann.HardSphere.definition510RestrictionExternalRootEquiv_le_iff`
+- `Boltzmann.HardSphere.definition510CanonicalRestrictionExternalRootEquiv`
+- `Boltzmann.HardSphere.definition510CanonicalRestrictionExternalRootEquiv_val`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapGraph`
+- `Boltzmann.HardSphere.definition510LabeledRootedTruncatedPenroseData`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapGraph_fullBase`
+- `Boltzmann.HardSphere.definition510FullBaseExternalRootLineEquiv`
+- `Boltzmann.HardSphere.definition510FullBaseExternalRootLineEquiv_val`
+- `Boltzmann.HardSphere.definition510LabeledRootedTruncatedPenroseData_fullBase`
+- `Boltzmann.HardSphere.definition510PossibleOverlap_endpoints_selected_iff`
+- `Boltzmann.HardSphere.definition510PossibleOverlapSelectedEdgeEquivInduced`
+- `Boltzmann.HardSphere.definition510RestrictionPossibleOverlapEquivInduced`
+- `Boltzmann.HardSphere.definition510RestrictionPossibleOverlapEquivInduced_val`
+- `Boltzmann.HardSphere.definition510RestrictionPossibleOverlapEquivInduced_endpoints`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalGraphIso`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalRootSquare`
+- `Boltzmann.HardSphere.definition510RestrictionPossibleOverlapEquivInduced_precedes_iff`
+- `Boltzmann.HardSphere.definition510CanonicalRestrictionPhysicalGraphIso`
+- `Boltzmann.HardSphere.definition510CanonicalRestrictionPhysicalRootSquare`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapOrderKey_injective`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapLinearOrder`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapLinearOrder_lt_iff`
+- `Boltzmann.HardSphere.definition510LabeledPossibleOverlapLinearOrder_fullBase`
+- `Boltzmann.HardSphere.definition510RestrictionPossibleOverlapOrderIso`
+- `Boltzmann.HardSphere.definition510ExternalRootLineLinearOrder`
+- `Boltzmann.HardSphere.definition510ExternalRootLineLinearOrder_lt_iff`
+- `Boltzmann.HardSphere.definition510RestrictionExternalRootOrderIso`
+
+Final scratch strict sessions ROOT90899, ROOT88507 and ROOT97038 actually
+reaped exit 0 with empty logs. The C1488 complete-current-main union
+ROOT99002 also passed. COMPLETE C491 plus all-three-scratch union ROOT39714
+actually reaped exit 0 and audited ALL 36 public declarations, using only
+propext, Classical.choice and Quot.sound. Independent complete source/direct
+API reviews and final-delta reviews passed. Every strict run uses trust zero,
+warnings as errors, autoImplicit false and default resources.
+
+Earlier failed C1489 attempts exposed label-coercion elaboration, unused
+binders, class-definition reducibility and finite-instance inference at
+canonical dependent projections. Final consumers explicitly install the
+SAME actual finite component, pair and root carriers via Fintype.ofFinite;
+no carrier, measure, order, statement or premise is replaced. Reducibility
+attributes and explicit parameters remove elaboration ambiguity without
+resource increases. C1490 likewise makes its class-valued definitions
+explicitly reducible and keeps all order instances scoped.
+
+Next prove ordered carrier-renaming naturality for independently defined
+rooted data and instantiate it with these actual physical maps. Ignored
+C1491 already prototypes the primitive five-field carrier isomorphism,
+actual graphAt and exact rooted vertex-fiber transport; its first strict
+ROOT50353 passed. C1492/C1493 are separately owned next-cycle prototypes.
+They are all excluded from this production freeze.
+
+The existing generic induced-selection theorem needs closure under the
+INPUT graph plus Case-1 smallness; constructing a local SelectionForest
+uses closure under F, its actual range witness, smallness and 2 <= Lambda.
+The existing local Case-1 AL-prime membership theorem needs closure under F
+and smallness, not an extra selection alignment hypothesis. Neither those
+theorems nor this static adapter automatically identifies the algorithm on
+freshly named physical carriers. General Case-2 stopping locality is not
+claimed: removing an earlier oversized component may change the stop.
+
+Physical multiplier/operator (5.14)/(5.59), P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1 remain
+open; all previous physical realization/boundary inputs remain explicit.
+Preserve every external worker path and the protected work-split change.
+The same ten-minute heartbeat stays active; no new push, branch deletion,
+usage reset or duplicate automation.
+
+### Completed production and stable-index verification
+
+Production strict ROOT17401 actually reaped exit 0 for all three new
+modules and the umbrella, writing fresh objects. Final after-build strict
+umbrella/object ROOT70796 actually reaped exit 0 with an empty log.
+The tracked audit is strictly compiled by the full gate run. All strict
+checks retain trust zero, warnings as errors, autoImplicit false and
+default resources.
+
+ROOT36966 actually reaped exit 0 for ALL ten gates on unchanged staged tree
+`78c863b4704d5d587aca93c0eb5eedeeff64c0f0`: 11403 build jobs, 2747 modules,
+2748 trust-scanned files, 5718 internal import edges, 17789 public axiom-audited
+declarations and 19942 blueprint declarations. English checks cover 26 files;
+link checks cover 389 files and 412 local links. The absent Examples target
+was explicitly skipped, not claimed compiled. The full log ends with
+All local verification checks passed.
+Full gate log SHA256:
+`647f131fbd211bdc117ec472d562a0236b3cb40f9097a41baab9e163edeb40cb`.
+The 36-public complete-current-main union log SHA256:
+`6bcf3d3b6dfaad2a4137a6f3c57ef4ad7fbe36ac466dd47b4139b160321c88c4`.
+
+Independent immutable-ten-blob packet QA passed: exact sources and hashes,
+all 36 registrations, import-only promotion, identical ledger sections and
+preserved prior history. Only these receipt suffixes and the current handoff
+receipt change after the gate freeze; final saved-blob delta QA is required
+before the local commit. The protected split remains the sole unstaged
+tracked change. No next-cycle scratch is promoted by this checkpoint.
+
 ## CYCLE 491: literal restriction edge order and all physical possible pairs (2026-09-16)
 
 Base: verified C490 `2e616b9d666e277be745b2ac334b0ddabbbfd138`.

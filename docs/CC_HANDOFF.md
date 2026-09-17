@@ -7,6 +7,44 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C492 starts from verified C491 `66e9809`. Three modules now construct
+exact external roots, independently defined physical local graph/rooted
+data, actual induced-graph isomorphism and explicit physical ordered
+equivalences. Original root labels stay P intersect [s]; no intrinsic-root
+substitution or compressed [s_local] occurs. Both raw possible-pair edges
+and actual component ownership survive literally.
+
+Full-base carrier/key/graph/rooted-DATA bridges are explicit. The arbitrary
+selected-region static adapter needs no closure or smallness. Pair and root
+LinearOrder values are explicit, locally installed, not competing global
+instances. Thirty-six public declarations, including both root abbrevs, are
+registered exactly; private finite helpers are excluded. All final scratch,
+current-main union/all-public and independent source/API reviews passed.
+Production and stable-index gate receipts belong to the commit.
+
+Next prove ordered carrier-renaming naturality between independently defined
+rooted data and instantiate with these actual maps. C1491's ignored early
+spine proves actual graphAt and exact rooted vertex-fiber transport, with
+first strict success; C1492/C1493 are separately owned next-cycle drafts.
+None belongs to this production freeze. Existing induced-selection and
+AL-prime theorems still require their exact closure/smallness conditions;
+the new physical static isomorphism is not itself algorithm naturality.
+
+No physical multiplier/operator (5.14)/(5.59), P5.16, weighted (5.88),
+general Case 2, BFK/initial reflection or Theorem 1 is closed. All earlier
+physical realization and boundary inputs stay explicit. Preserve external
+worker worktrees and the protected work-split change. The same ten-minute
+heartbeat remains ACTIVE; no duplicate, new push, reset or branch deletion.
+
+C492 verification is COMPLETE: production strict ROOT17401, full stable-index
+ten-gate ROOT36966 and after-build strict umbrella ROOT70796 actually reaped
+exit 0. Counts are 2747 modules / 17789 audited declarations / 19942 blueprint
+names. Exact source hashes and receipts are in the three C492 ledgers.
+Independent immutable-packet QA passed; only receipt suffixes and this
+handoff receipt change after the freeze. No algorithm or paper closure claim.
+
+## Historical operational frontier: C491 (2026-09-16)
+
 C491 starts from verified C490 `2e616b9`. Three modules bridge the actual
 component restriction's raw edge serial order, exact predecessor fibers,
 edge positions, ALL possible cross-component pairs and the paper's four
