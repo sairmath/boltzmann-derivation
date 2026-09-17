@@ -19978,6 +19978,211 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 511: genuine original-prefix realization and exact local-clock bridge (2026-09-17)
+
+Base: verified C510 `2d14f6122dd7d3cd7eed6d16d3177aaa3878f4d6`.
+Seven modules construct the EXISTING atom-submolecule realization, identify
+the exact clipped/uncapped layer boundary, and remove the lowest-layer-one
+restriction through a genuine same-incidence rebase and inverse clock.
+The final module constructs actual word coordinates and derives their
+regular-contact equations without a supplied alignment premise.
+
+Source: Definition 3.1 and Definitions 3.2--3.3, 3.7--3.8, COMPLETE
+Definition 3.17 / Footnote 6 / final all-O-deletion paragraph, Definitions
+3.22--3.23 and Remark 3.24, Definition 7.3 / equations (7.3)--(7.5) /
+Remark 7.4(1), and Definition 8.1(3), printed pages 25--33, 64--65 and 68.
+Complete relevant source contexts were read. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition73OriginalTargetPrefixEdgeForms derives a COMPLETE edge-port
+fiber equivalence from the SAME actual port/edge square. Only then is
+fiber cardinality used with the existing full line-path classification.
+Original fullness is EXPLICIT; prefix fullness and its path certificate
+are derived. The compared form is the ACTUAL induced-prefix form, not the
+unchanged original form. Internal bonds, cut bonds, inherited free ends
+and synthetic empty edges receive exactly their existing induced forms.
+
+Definition73OriginalTargetPrefixSubmolecule constructs the EXISTING
+AtomSubmoleculeRealization, from the ORIGINAL ambient strict-past atom
+subset to the actual prescribed-word molecule. Incident-edge coverage is
+proved using actual ports in both directions; seriality is preserved and
+reflected using exact sides and the SAME complete line equivalence.
+Literal atom, edge and line readers expose those exact maps. Source
+fullness and a positive prescribed layer count stay explicit. No band
+premise is needed for this incidence certificate. Initial links, target
+empty-line allocation and all layer/lifespan comparison are outside its
+existing definition; they are not erased to claim a RawIncidenceIso.
+
+Definition73OriginalTargetPrefixLayerCriterion reads the SAME certificate
+atom in the literal MIN-clipped layer formula. The UNCHANGED stronger
+auxiliary certificate's uncapped layer FIELD holds IFF every retained
+original atom layer is at most the prescribed final layer. Original
+ellHi <= prescribedEll proves it, including original [1,1] with positive
+prescribedEll. This is not an iff for the entire stronger certificate.
+The printed positive band, original fullness and lowest layer ONE remain
+explicit. Empty retained sets are correctly vacuous.
+
+Definition73LocalClockMoleculeRebase keeps the ENTIRE original raw
+incidence and initial-link data literally unchanged, including all five
+identity carriers, port maps, owners, edge status and unordered link
+endpoints. Bounds become [1, hi-lo+1]; atom/start/physical-finish layers
+become k-lo+1; the root sentinel remains the root sentinel. The complete
+original well-formedness certificate implies rebased well-formedness.
+If any link exists, the existing original link axiom already forces lo=1;
+no new initial-link or atom-free-lifespan premise is introduced.
+Construction and well-formedness cover lo=0. Natural-offset restoration
+alone assumes lo>=1. This is not a bounds-preserving MoleculeDataIso.
+
+Definition73LocalClockRebaseDomain proves the WHOLE strict domain iff
+under the actual inverse all-edge clock equivalence: every phase becomes
+freeTransport(origin) of its original phase, and every time is t-origin,
+where origin = ((lo : REAL)-1)*tau. The actual rebased layer windows AND
+all parent inequalities correspond in both directions. There is no
+lowest-layer positivity or well-formedness premise. At lo=0 the real
+origin is negative; no natural-subtraction clamp is substituted. This is
+not invariance of the unchanged original D.
+
+Definition73LocalClockOriginalPrefixSubmolecule applies that exact domain
+bridge and derived inverse-clock regularity/injectivity to the rebased
+molecule, then restores the ORIGINAL ambient index through all THREE
+induced-form constructors. The resulting EXISTING incidence certificate
+uses the literal original atom cutoff t-origin < query. No lowest-layer-one
+premise remains. Its SAME selected atom reads original time = actual word
+time + origin, and positive-band layer = min prescribedEll
+(originalLayer-lo+1). Original fullness remains explicit. No negative
+query is silently coerced and no physical prescription is inferred.
+
+Definition73OriginalTargetPrefixWordState pulls the EXISTING all-line
+prefix phases through the SAME complete edge decoder, and times through
+the SAME chronological atom decoder. Retained edges read their literal
+original phase; untouched physical lines read their own ORIGINAL bottom
+phase through a synthetic empty edge, not a retained original edge.
+Exact port-edge phase and collision-clock readers hold. Every genuine
+word four-port presentation decodes to a genuine original presentation:
+complete port-surjectivity proves exhaustivity and the exact serial-pair
+iff proves pairing. Original presentation independence handles possible
+simultaneous slot swaps. Thus word regularity is DERIVED for any genuine
+presentation, without an ordered-slot, phase-alignment or target-regularity
+premise. This module retains original lowest layer ONE but needs neither
+original fullness nor a one-layer upper bound.
+
+Exact final production sources:
+
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixEdgeForms.lean`: 160 lines / 8775 bytes.
+  SHA256 `36db724318e2d2710d5af5d57fc89a553c2e858dac870ec65c7e7a0d239cb55e`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixSubmolecule.lean`: 262 lines / 14382 bytes.
+  SHA256 `a4975b760318f64443465534a829c4d553b8e9bcae4ed7a7192f0eb5c4e92edf`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixLayerCriterion.lean`: 104 lines / 5811 bytes.
+  SHA256 `35339b41c1cd3fc05e1132827361eb6c186feca188d0fb1740fd7034e84072cb`.
+- `Boltzmann/Molecule/Definition73LocalClockMoleculeRebase.lean`: 194 lines / 9550 bytes.
+  SHA256 `adcff91556f8add1f45281cb7c71d8da0d9ae81486d7544395eae64f8ea3f0d4`.
+- `Boltzmann/Molecule/Definition73LocalClockRebaseDomain.lean`: 82 lines / 3949 bytes.
+  SHA256 `2d661970c584b5e51e6128115c9c6428280f947b564568732f4de86928e0e264`.
+- `Boltzmann/Molecule/Definition73LocalClockOriginalPrefixSubmolecule.lean`: 173 lines / 9364 bytes.
+  SHA256 `d7f7ff5cec9d97d4e925ca166123e188f1289fb1b9a23137fdcfad62b579a4c4`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixWordState.lean`: 250 lines / 14747 bytes.
+  SHA256 `a1c43891e510db9ac2844e823b911718fda677565403561e5b98554a4ef45f88`.
+
+Total: 1225 lines / 66578 bytes, 29 public declarations (4 definitions,
+25 theorems). Fifteen private declarations (10 definitions, 5 theorems)
+are excluded from BOTH registries. EdgeForms, MoleculeRebase and WordState
+are byte-identical to final scratches. The other four change ONLY scratch
+imports to production; final scratch hashes in packet order are:
+`24b39a76447d5a5711ecfa24d20f98dfaf65afd86ee4b8eefbfa67a1603837ed`,
+`fde3117ea4c58dd0b4c2269512d1d46b7bdb972ed7d8788d9092e73fe26c469f`,
+`b69513e91e542466ed6d41a2a35ccce24ea7ccd58c9ff6fc923ad26af369ac0a`,
+`875505d884a4b816bd781f9fc38ff5738e446fcbcf0188a8bd16bbc34df6e519`.
+Exact public names registered once in source order in BOTH registries:
+
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixEdgeEquiv_edgeForm`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixEdgeEquiv_inducedEdgeForm`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixSubmoleculeRealization`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixSubmoleculeRealization_atom`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixSubmoleculeRealization_edge`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixSubmoleculeRealization_line`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixSubmoleculeRealization_clippedLayer`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixSubmoleculeRealization_uncappedLayers_iff`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixSubmoleculeRealization_uncappedLayers_of_upper_le`
+- `Boltzmann.Molecule.MoleculeData.definition73LocalClockRebase`
+- `Boltzmann.Molecule.MoleculeData.definition73LocalClockRebase_incidence_links`
+- `Boltzmann.Molecule.MoleculeData.definition73LocalClockRebase_bounds`
+- `Boltzmann.Molecule.MoleculeData.definition73LocalClockRebase_atomLayer`
+- `Boltzmann.Molecule.MoleculeData.definition73LocalClockRebase_startLayer`
+- `Boltzmann.Molecule.MoleculeData.definition73LocalClockRebase_finishLayer`
+- `Boltzmann.Molecule.MoleculeData.definition73LocalClockRebase_isRootLine_iff`
+- `Boltzmann.Molecule.MoleculeData.definition73LocalClockRebase_restore_layers`
+- `Boltzmann.Molecule.MoleculeData.definition73LocalClockRebase_wellFormed`
+- `Boltzmann.Molecule.definition73AllEdgeClockOrigin_symm_mem_localClockRebaseDomain_iff`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73LocalClockOriginalPrefixSubmoleculeRealization`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73LocalClockOriginalPrefixSubmoleculeRealization_time`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73LocalClockOriginalPrefixSubmoleculeRealization_clippedLayer`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordState`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordState_atomTime`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordState_collisionTime`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordState_retained`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordState_untouched`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordState_portEdge`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixWordState_regular`
+
+All final scratches passed trust-zero strict compilation, warnings as
+errors, autoImplicit false and DEFAULT resources. EdgeForms passed FIRST
+ROOT77880. Submolecule passed SECOND ROOT57361 after only adding rfl for
+the terminal subtype-value reader. LayerCriterion passed FIRST ROOT2759.
+MoleculeRebase passed SECOND ROOT17677 after replacing one dependent
+rewrite by omega using the SAME original link equalities. Domain passed
+FIRST ROOT80370. WordState passed FIRST ROOT63124.
+
+LocalClockOriginalPrefix passed THIRD ROOT63986. Preflight corrected the
+private subtraction-injectivity direction and explicit regular-trajectory
+notation. Compiler-only repairs generalized the SAME induced-form proof
+over its edge form before case elimination, expanded SAME projection
+notations without disabling quotation checks, included existing private
+regularity/injectivity parameters, and made the intermediate NNReal cast
+explicit. All public mathematical statements, actual maps and premises
+are unchanged. Exact reversal recovers original SHA256
+`bf072aef620158c60e4785fdbfc3c93726cf97ea98e38e34bf9a1a67a6cbea9f`.
+All listed successful sessions had actual exit zero and empty logs.
+Independent full-source/direct-API semantic QA and exact reversible
+compiler-delta QA passed for every final module.
+
+Current C510 plus all seven final scratches passed FIRST union ROOT3964,
+actual exit zero; all 29 public declarations use only permitted standard
+axioms. Union-log SHA256:
+`87cd3b79fbb6c14d99a1b4ab02ae9171028bb2ef040bbf82b28ffab11b59e4cf`.
+
+Next: prove actual word assembly equals the existing original-prefix
+assembly / history-free continuation through exact owned edge-time cells.
+Then transport the existing genuine associated reduction, with explicit
+dimension and printed-band requirements, into the actual prescribed word.
+This route must not assume a ModifiedDynamicsCertificate merely to get
+the desired trajectory. A genuine reduction still does not establish
+acceptance by an arbitrary supplied governing oracle.
+
+No governing-oracle acceptance, first-band zero-layer repair, complete
+paper Delta, general fixed-end integral, physical prescription-indicator
+identity or P7.5 is proved here. Full (5.14)/(5.59), general Case 2, P5.16,
+weighted (5.88), arbitrary-subcollection BFK, counted initial reflection
+and Theorem 1 remain open. Protected edits and external worktrees stay
+untouched. Same ten-minute heartbeat; local checkpoints only, no push.
+
+C511 verification completed on frozen 14-path index
+`c01d88f375c066889b32766beadf0fe3144b6c5e`. Strict compilation of all
+seven production modules and the umbrella passed ROOT21668, actual exit
+zero, with eight empty logs. Full `scripts/verify.sh` passed ROOT47475,
+actual exit zero: 11502 build jobs, 2846 modules, 2847 trust-scanned files,
+5936 internal import edges, 18164 axiom-audited declarations, 20317
+blueprint declarations, 26 English documents, and 389 documentation files /
+412 local links. The absent Examples target was explicitly skipped, not
+counted as compiled. Full-gate log SHA256:
+`26afc8e594161dfe925190e883796fae7dd48fd84223362635d59679fa576b96`.
+Post-build strict umbrella ROOT44174 passed, actual exit zero, empty log.
+Independent frozen-index QA passed: seven exact manifests, 29 public
+registrations, 15 private helpers excluded, exact documented promotion,
+three identical 190-line ledger insertions and unchanged prior history.
+Protected edits and ignored drafts are excluded. Only these three
+pending-receipt paragraphs are replaced after the gate.
+Local checkpoint only; no push.
+
 ## CYCLE 510: original-target prefix incidence and derived literal real L1 (2026-09-17)
 
 Base: verified C509 `3e95d09217801ef4bdf309b72dde164fb0cea750`.
