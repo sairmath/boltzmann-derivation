@@ -7,6 +7,42 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C519 promotes the genuine JOINT original-product compact residual limit.
+The actual strict residual preimage of a measurable residual null set is
+proved jointly null via its Jacobian and positive radial product. A single
+measurable envelope then gives joint AE measurability for the actual
+scaled-profile/printed-flux integrand, even for merely AE profiles.
+Genuine fiber L1 and compact-bottom norm domination imply joint L1;
+only then does Fubini turn C517's iterated limit into a product integral.
+
+The limit keeps positive dimension/epsilon, signed continuous compact
+tests and nonnegative compact unit-integral profiles. The target remains
+the original bottom integral of the independent residual-Dirac fibers.
+All original carriers and measures are unchanged; no Borel-profile,
+strict-support, joint-L1, Fubini or domination premise is supplied.
+C1651--C1654 passed scratch/production strict compilation and semantic QA.
+The full intended-index verification passed at ROOT61244, actual exit ZERO:
+11,546 build jobs, 2,890 modules and 18,263 public axiom declarations.
+Post-build strict umbrella ROOT93466 also exited ZERO. The complete source
+freeze, registration and gate-log hash are in the C519 ledger entries.
+
+Root next identifies this target with the merged worker's regular measure
+and transports the approximants to ORIGINAL full-real ordinary volume.
+C1658 is an ignored, separately delegated draft, not part of C519.
+The head-removal gate-naturality draft remains uncompiled/unpromoted.
+No whole-domain/physical-indicator, noncompact, arbitrary-fixed-end,
+actual prescribed-flow recursion, full Delta, P7.5 or Theorem 1 closure
+is claimed. Other earlier frontiers remain unchanged.
+
+External Section-10 structural work now owns P10.1 and the missing
+structural P10.4 adapters on worker/section10-structural from C518.
+The detailed handoff is in the shared parent directory. Physical
+P10.4(2), root's analytic work and other workers' cutting/counting
+ownership remain separate. Protected edits are unchanged.
+Same ten-minute heartbeat; local checkpoint only, no push.
+
+## Previous operational frontier: C518 (2026-09-17)
+
 C518 integrates worker/residual-dirac-compact-transfer at a247ac6a
 into verified C517 9aac95b4. All three worker modules and its report
 remain byte-identical; both registry-tail conflicts retain both sides.

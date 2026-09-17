@@ -23737,6 +23737,113 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 519: genuine joint ordinary-volume compact residual limit (2026-09-17)
+
+Base: verified C518 `60b214e02988b1d21598705948347951c3d7afb5`.
+Four modules close the genuine JOINT ordinary-product L1/Fubini prerequisite
+and transfer the already proved iterated compact-test limit to one integral
+under original bottom volume times original atom-output product volume.
+This is not a renamed iterated integral or an assumed Fubini identity.
+
+Source: COMPLETE Definition 7.3, Remark 7.4, all three parts of Proposition
+7.5, equations (7.3)--(7.16), and Remarks 7.6--7.7, printed pages 64--67,
+visually reinspected with the full surrounding text. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition73JointStrictResidualNullPreimage proves that every measurable
+null residual set has null JOINT preimage inside the actual strict stratum.
+At each bottom, the genuine absolute-determinant Jacobian formula and
+strict positivity of the actual radial product imply ordinary fiber
+nullity. Joint event measurability precedes the product-null theorem.
+All real epsilon and dimensions, including empty carriers, remain; there
+is no profile, contact-solution, new Jacobian or inverse-continuity premise.
+No nullity outside the strict stratum or for singular measures is inferred.
+
+Definition73JointOrdinaryIntegrandAEMeasurable takes an AE strongly
+measurable profile, chooses its Borel representative internally, and uses
+nonzero Haar scaling plus ONE measurable null envelope in residual space.
+The previous JOINT preimage theorem transports that envelope. Positive
+epsilon makes the ORIGINAL printed flux zero off the strict stratum;
+hence the actual original joint integrand is AE strongly measurable.
+The printed flux is not replaced by the radial Jacobian off contact.
+No pointwise Borel, sign, compact-profile or L1 premise is imposed here.
+
+Definition73JointOrdinaryIntegrandIntegrable derives actual joint L1.
+A unit Bochner integral gives profile L1. Genuine fiber L1 comes from the
+existing Jacobian integrability equivalence, not total-integral equality.
+For a signed compact test, the nonnegative profile/flux kernel makes the
+norm equal to the actual integrand with the absolute test. Its fiber
+integrals have a derived compact-bottom L1 majorant. Only then is the
+product integrability criterion applied. Scale and epsilon are positive;
+no positive-dimension, compact-profile or strict-support premise is needed.
+
+Definition73JointCompactResidualApproximation applies Fubini only at
+positive scales using that proved joint L1, then transfers the iterated
+limit. It retains positive dimension/epsilon and a nonnegative compact
+unit-integral profile, but no Borel-profile, domination, joint-L1 or Fubini
+hypothesis. The target is still the original bottom integral of the
+independently defined residual-Dirac fibers. Its identification with the
+worker's existing regular joint/full-real measures is a subsequent exact
+composition, not a definition of the target as the claimed limit.
+
+Frozen production sources (613 lines / 34,065 bytes):
+
+- Definition73JointStrictResidualNullPreimage.lean: 223 lines / 12,477 bytes;
+  SHA256 `48c96c5b3d3e184d09710c151b493e15e42aadc4aba7a1a8f9d0ad22d8430d4e`.
+- Definition73JointOrdinaryIntegrandAEMeasurable.lean: 134 lines / 7,383 bytes;
+  SHA256 `68b631f5770ebe8b782e4df7283cd260a79748a7bd3e255eacc43151739ea2c5`.
+- Definition73JointOrdinaryIntegrandIntegrable.lean: 161 lines / 9,230 bytes;
+  SHA256 `57067793b48a509ff8aeed1935648802d1cd3a4ea8b09ec49d9198e1b4e3c47b`.
+- Definition73JointCompactResidualApproximation.lean: 95 lines / 4,975 bytes;
+  SHA256 `1467cd17f9441fd17c536ca5e50fd229a4926c0478616aebe70230af18b475e5`.
+
+The four public declarations are registered once each in both registries,
+in the following source order; the one private helper is excluded:
+
+- `Boltzmann.Molecule.measure_jointStrictPreimage_definition73LiteralResidual_eq_zero`
+- `Boltzmann.Molecule.aestronglyMeasurable_definition73LiteralResidual_scaledPrintedFlux_joint`
+- `Boltzmann.Molecule.integrable_definition73LiteralResidual_scaledPrintedFlux_joint`
+- `Boltzmann.Molecule.tendsto_integral_definition73JointLiteralResidual_printedFlux_compact`
+
+The C518 historical draft status is superseded: scratch C1651 passed its
+eighth strict attempt (typed proof intermediates, unchanged statement),
+C1652 passed its first; C1653 passed its second after correcting a local
+type-annotation syntax, and C1654 passed its first. Actual exits were ZERO.
+All use trust zero, warnings as errors, autoImplicit false and DEFAULT
+resources. Promotion only retargets scratch imports to production.
+Independent semantic review of all four proofs passed.
+
+The original-full-real ordinary-volume approximation and existing regular
+associated functional are the next exact composition target. A separate
+ignored C1658 draft addresses this; it is not part of this freeze.
+Discontinuous whole-domain/physical tests, noncompact tests, arbitrary
+fixed-end disintegration and actual prescribed-flow recursion remain open.
+No full printed Delta, Proposition 7.5, weighted (5.88), P7.2, P3.25 or
+Theorem 1 is claimed. Previously recorded unrelated frontiers remain.
+
+The new external Section-10 structural assignment is isolated on
+`worker/section10-structural` from C518; its detailed parent-level handoff
+reserves P10.1 and structural P10.4 adapters, not physical P10.4(2).
+Claude/toy/Fable files and every external worktree remain protected.
+The pre-existing PARALLEL_WORK_SPLIT edit is unchanged and unstaged.
+Same ten-minute heartbeat; local checkpoint only, no push.
+
+FIRST production strict chain ROOT80780 completed with actual exit ZERO
+for all four modules and the full umbrella, five empty logs. Independent
+full semantic and exact promotion/inventory reviews passed. FIRST full
+verification ROOT61244 completed with actual exit ZERO and
+"All local verification checks passed" on frozen index tree
+`ecb5cdcc3ef18cd771e5d44a8edfc8d353aba5ef`: 11,546 build jobs,
+2,890 modules, 2,891 trust-audited files, 6,036 internal edges,
+18,263 public axiom declarations using only Classical.choice, Quot.sound
+and propext, 27 English-documentation files, 390 documentation files
+with 412 local links, and 20,416 blueprint declarations. The absent
+Examples target was explicitly SKIPPED. Full-gate log SHA256:
+`a71833719dc3df745576c992180ba59d5c147b55b2741e0da711c5283c84d431`.
+Post-build strict umbrella ROOT93466 also completed with actual exit ZERO
+and an empty log. Only this completed receipt/frontier wording was added
+after the frozen gate; production sources and registrations are unchanged.
+
 ## CYCLE 518: merge worker residual-Dirac compact transfer (2026-09-17)
 
 Main base: verified C517 `9aac95b4eb624983ee53fa513cbf334d07af7a56`.
