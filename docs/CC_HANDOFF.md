@@ -7,6 +7,40 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C485 starts from verified C484 `c9cf4d4`. Three modules derive the
+genuine full PiLp 2 speed invariant of an arbitrary actual modified
+certificate and apply it to the SAME exact profile-fragment terminal.
+Actual full collision updates preserve the norm, and strong induction
+on the literal strict-past event finset proves conservation through
+every supplied finite regular horizon. Query-time incoming values,
+zero-time collisions and every spectator are retained. Actual collisions
+derive positive initial speed; positivity is not an extra premise.
+
+For ANY terminal with C484's exact original profile-fiber event-set
+identity, the complete collision set up to that terminal is proved a
+subset of the original finite-horizon collision set. Hence terminal
+regularity is derived even when the two horizons are not ordered as
+expected. The same terminal then has common positive original-initial
+speed. These readers apply directly to C484's jointly chosen reflection
+fragment; no second fragment or unproved regularity witness is needed.
+
+Source freezes, public registration and verification requirements are
+in the C485 ledgers; final actual verification receipts belong to its
+commit. The arbitrary-subcollection BFK theorem and counted initial
+reflection convention remain OPEN. No two-sided incoming fixed-table
+germ, unit-speed time normalization or final E bound is claimed.
+Do not use the field already asserting that bound to prove it.
+
+Keep worker 2's joint E event/count measurability, worker 3's physical
+particle covariance/transfer, Section 11/12 and Fable's counting work
+independent. Do not assume their results. Raw T/history-oracle and full
+physical indicator/integral bridges, Section-5 weighted bounds,
+high-dimensional Step-3, Section-11 coefficient one and Theorem 1
+remain open. Preserve the protected work-split edit and all external
+worktrees. Existing ten-minute heartbeat only; no push.
+
+## Historical operational frontier: C484 (2026-09-16)
+
 C484 starts from verified C483 `92a56a3`, which was pushed to origin/main
 under the user's explicit authorization. Three modules now construct
 the literal selected-pair Euclidean table, an actual finite closed
