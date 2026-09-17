@@ -1,6 +1,6 @@
 # Section 11 worker status
 
-## Current status: outside execution composition pending full verification (checkpoint 064)
+## Current status: actual outside UP/DOWN composition verified; original 11.24 open (checkpoint 064)
 
 ### Checkpoint 064: actual upper UP and saved lower DOWN with a common source
 
@@ -42,11 +42,33 @@ prove that bound, general Proposition 10.4, or the original Proposition 11.24
 coefficient-one cross-bond lower bound. Model II/III actual complete-molecule
 semantics also remain separate unfinished obligations.
 
-### Checkpoint 064 validation status
+### Checkpoint 064 verification
 
-Per-file strict compilation, declaration integration and full frozen-commit
-verification are recorded in the external checkpoint-064 packet. The final
-verification result will be appended after the full check completes.
+All 12 new production files passed `--trust=0`, `-DwarningAsError=true` and
+`-DautoImplicit=false`, with zero diagnostics. All 31 new explicit public
+names are in both registries, whose old contents remain exact prefixes.
+The complete Toy inventory has 487 modules and 2496 public names. The
+cumulative strict record since the authorized synchronization now covers
+98 new files and 386 declarations; every recorded source and log hash was
+rechecked. The independent semantic review passed and confirmed the cited
+whole-upper cut in Definition 12.14 Option 1(i), printed page 145.
+
+Full `scripts/verify.sh` passed all ten stages on frozen integration commit
+`8c6c57e3a85915a11832501cf6562eb46f2840dd` in 178.884 seconds.
+Verification log SHA256:
+`88842774dee363583d6ef04df66be6e3b80f896c54ed1c2b365e59e5fe2de0e2`.
+The audit checked 2800 Lean files, 2799 imports, 5854 internal dependency
+edges, 17869 axiom-audited declarations and 20022 blueprint declarations.
+Only Classical.choice, Quot.sound and propext occur in the audited axioms.
+The checkpoint-064 packet records all commands, source/declaration lists,
+strict logs, independent source/semantic review and frozen verification.
+This post-verification commit changes only this status document.
+
+The new result does not package a global labeled integral identity or
+reconstruct cross-output initial-link data from standalone internal links.
+The original Proposition 11.24 coefficient-one lower bound remains open;
+NoTwo remains explicit, and the outside Four numerical bound is the next
+independent operation/counting obligation.
 
 
 ### Checkpoint 063: complete DOWN on actual original-direction molecules
