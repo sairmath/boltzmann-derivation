@@ -1,5 +1,41 @@
 # Progress log
 
+## 2026-09-17: positive-history reductions without an ambient source
+
+Starting from pushed `3421aef14b9e5299fb1c244fdb964393d033b81f`, four modules
+construct actual event layers, a complete well-formed source molecule and
+the full literal self-parse of its actual collision word. Freshness and
+proper-descendant completion follow from word positions; original pairs
+have actual incident ports. Source well-formedness and parse are no longer
+external inputs to positive incoming-history reduction.
+
+The proved incoming continuation preserves the ENTIRE original `[0,T]`
+history and has exactly its strict incoming events. Its constructed source
+and parse let the existing physical prefix APIs supply the genuine maximal-
+piece equivalence, side incidence and particle labels. The unchanged full
+positive history witness is inhabited, retaining original duration, closed
+band, dimension, diameter, zero events and incoming terminal convention.
+
+The generic theorem needs finite incoming collisions; concrete truncated
+certificates derive this from their unconditional bound. Arbitrary governing
+rules derive it on the proved single regular domain, giving an AE actual
+certificate with witnesses at ALL positive-band observations. Singular
+certified existence is not claimed. Next compare the source particle-count
+gate with the SAME incoming history using actual component maps and predicate
+independence. First-band and printed governing/count discrepancies remain
+explicit. Ordinary closed-null regularity stays proved. Protected work and
+locked sources are unchanged; full supplied-TeX closure is not claimed.
+
+Verification: six unchanged-byte actual-path strict checks (four modules,
+umbrella and complete audit), four real individual builds and exact-once
+registration of all 25 public declarations pass. The unchanged full gate
+passes in 326.022 seconds: 10,437 build jobs, 1,781 imports, 1,782 trust-scanned
+files, 3,677 internal edges, 11,444 audited declarations and 13,597 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur.
+The optional absent examples target is explicitly skipped. Exact hashes,
+signatures and immutable actual evidence are linked in the source record.
+Automatic continuation remains active; full supplied-TeX closure is OPEN.
+
 ## 2026-09-17: constructed complete word paths and ordered physical events
 
 Starting from pushed `e40aaf8b3c73584e9605398b4c1e1cd98c365481`, three modules

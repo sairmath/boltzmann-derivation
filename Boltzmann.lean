@@ -365,6 +365,7 @@ import Boltzmann.HardSphere.AlexanderExtendedZeroChronology
 import Boltzmann.HardSphere.AlexanderExtendedZeroVolume
 import Boltzmann.HardSphere.AlexanderFiniteChronologyRecognition
 import Boltzmann.HardSphere.AlexanderFiniteChronologyWord
+import Boltzmann.HardSphere.AlexanderFiniteIncomingReduction
 import Boltzmann.HardSphere.AlexanderFiniteLocalDiffeomorphism
 import Boltzmann.HardSphere.AlexanderFiniteRationalRepresentation
 import Boltzmann.HardSphere.AlexanderFiniteTrajectory
@@ -551,6 +552,7 @@ import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
 import Boltzmann.HardSphere.AlexanderOriginalZeroRecognition
 import Boltzmann.HardSphere.AlexanderPhysicalBranch
 import Boltzmann.HardSphere.AlexanderPhysicalReductionGate
+import Boltzmann.HardSphere.AlexanderPositiveHistoryAE
 import Boltzmann.HardSphere.AlexanderPostcollisionGap
 import Boltzmann.HardSphere.AlexanderPrefixZeroLayerObstruction
 import Boltzmann.HardSphere.AlexanderPrescribedAtomInsertion
@@ -673,7 +675,9 @@ import Boltzmann.HardSphere.AlexanderWordIncidence
 import Boltzmann.HardSphere.AlexanderWordLineCarriers
 import Boltzmann.HardSphere.AlexanderWordLineEnds
 import Boltzmann.HardSphere.AlexanderWordLineTraversal
+import Boltzmann.HardSphere.AlexanderWordObservationMolecule
 import Boltzmann.HardSphere.AlexanderWordParentOrder
+import Boltzmann.HardSphere.AlexanderWordSelfParse
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 import Boltzmann.HardSphere.BFKBoundaryStrictnessCounterexample
 import Boltzmann.HardSphere.BFKCollisionBlocks

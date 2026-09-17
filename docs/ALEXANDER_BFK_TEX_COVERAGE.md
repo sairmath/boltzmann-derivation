@@ -35,13 +35,47 @@ truncated source correspondence still prevents full supplied-TeX completion.
 | BFK Lemma 3: triangle excess | `BFK.triangleExcess_le_mul_of_dist_le_infDist` proves the closed-segment comparison with factor `(1 + C)^2`, including degenerate and endpoint cases. It does not use the sketch's unjustified identification of supporting-line projection distance with segment distance. |
 | BFK final block induction | Actual unordered collision words, complete blocks, suffix terms and numerical recurrence are proved. The source sketch's missing base/suffix terms are not copied as false formulas. |
 | Alexander preliminary collision-count lemma | Ordinary, E and generic modified BFK bounds exist. The concrete particle-count history rule has the sharper global `N - 1 + Gamma * N` bound for every actual certificate, without an exceptional-set premise. Source C-molecule bond recollision agrees with physical excess on genuine reduction carriers. The EXISTING prescribed rule now supplies a fresh final atom; a genuine predecessor reduction and literal atom realization yield its closed-event append injection and ambient-atom cap. Complete collision words have a deterministic source-atom parse and pair-preserving event/atom equivalence. The constructed oracle-free parse rule has a proved global finite collision carrier and ambient-atom bound for every actual certificate, BEFORE `ncard` is used. Identification with the printed layered C-reduction rule remains OPEN; no count bound or oracle soundness is a replacement premise. |
-| Alexander (1): all listed dynamics exist AE | `modifiedDynamicsWellDefinedAE_of_dimension_diameter` gives physical construction and arbitrary-certificate uniqueness. `alexanderTruncatedHistoryDynamicsWellDefinedAE` instantiates it with a concrete history-local rule whose finite word is independent of future extension. This bypasses the incompatible old first-band oracle without assuming it. Source C-molecule identification is still separate; the existing oracle counterexample is not a claim that physical dynamics fail to exist. |
+| Alexander (1): all listed dynamics exist AE | `modifiedDynamicsWellDefinedAE_of_dimension_diameter` gives physical construction and arbitrary-certificate uniqueness. `alexanderTruncatedHistoryDynamicsWellDefinedAE` instantiates it with a concrete history-local rule whose finite word is independent of future extension. `modifiedDynamics_positiveHistoryRealization_ae` constructs an actual certificate with genuine existing history-reduction witnesses at ALL positive-band observations, without an ambient source or parse premise. This does not validate the incompatible old first-band oracle. Identification with the printed governing rule remains separate; the existing oracle counterexample is not a claim that physical dynamics fail to exist. |
 | Alexander (2): E/O coincidence and operator identity | Actual E separation and ordinary realization are proved. `alexanderExtendedOriginalFlowOperatorReal_ae_eq` strictly proves the same-invariant-E signed fiber operator equals the actual backward original group pullback, zero-extended from the literal non-strict nonoverlap carrier, in ambient volume for every supported real input. No integrability premise is needed. Null images of BOTH actual maps justify the comparison. |
 | Alexander (3): E flow and signed operator semigroup | Actual reverse-word decoding, construction from the exact collision carrier, finite fibers, and the signed all-preimage semigroup have passed strict compilation. The same invariant E representative is used throughout. No summability premise is inserted. No semigroup is asserted for history-dependent truncated dynamics. |
 | Alexander (4): E/truncated transfer integral preservation | `integrable_integral_alexanderExtendedInvariantFlowOperatorReal` proves the exact signed E identity. `integrable_integral_alexanderTruncatedHistoryFlowOperatorReal` now passes strict compilation for the SAME concrete particle-count truncated representative on full ambient volume. Its actual history-sensitive recognition, countable conull coverage, disjoint measurable refinement and genuine Jacobians are proved; same-representative finite fibers and null images are consumed, not assumed. The explicit hypotheses are dimension at least two, positive diameter, `1 <= Lambda`, nonnegative time and integrability. Identifying this rule with the source C-molecule semantics remains separate. No fibers are identified merely by raw-map AE equality. |
-| Alexander (5): truncated cluster/recollision bounds | Exact physical collision-graph components satisfy both bounds by actual one-event induction. Literal source component and cluster equivalences prove C-molecule bond recollision equals collisions minus particle lines plus one, including isolated particles. `truncatedExactCluster_closed_bounds` transfers the particle cap and nonnegative source bond recollision cap for the concrete physical rule under a genuine C-molecule reduction and `1 <= Lambda`, WITHOUT terminal collision freedom. Proved global finiteness constructs a later strict observation retaining exactly the original closed events. For genuine reductions, the existing source particle-count gate now equals the actual history gate, and any two reductions at the same closed horizon have identical gates. Arbitrary-history reduction existence and identification with the printed source semantics remain. Particle count is explicit; no equality with the literal printed atom-count variant is asserted. |
+| Alexander (5): truncated cluster/recollision bounds | Exact physical collision-graph components satisfy both bounds by actual one-event induction. Literal source component and cluster equivalences prove C-molecule bond recollision equals collisions minus particle lines plus one, including isolated particles. `truncatedExactCluster_closed_bounds` transfers the particle cap and nonnegative source bond recollision cap for the concrete physical rule under a genuine C-molecule reduction and `1 <= Lambda`, WITHOUT terminal collision freedom. For fixed-horizon genuine reductions, the existing source particle-count gate equals the actual history gate, and any two reductions at the same closed horizon have identical gates. `truncatedHistory_exists_positiveHistoryWitness` now CONSTRUCTS the existing incoming positive-history witness without source, parse, finiteness or exceptional-set premises, using the exact stopped continuation. Transport of the particle-count gate through these prescribed incoming witnesses at the SAME original terminal, the first-band case and identification with the printed source semantics remain. Particle count is explicit; no equality with the literal printed atom-count variant is asserted. |
 
 ## Active implementation sequence
+
+After pushed checkpoint `3421aef`, positive incoming-history reduction
+existence is constructed WITHOUT an ambient molecule or parse. Actual word
+events construct a full `MoleculeData.WellFormed` with the original duration,
+positive layer count and physical labels. Each atom is fresh, all proper
+descendants are earlier, and both participants have actual ports; thus the
+word parses its OWN complete atom carrier. Established physical prefix APIs
+then give genuine maximal-piece maps, side incidence and label agreement.
+The unchanged complete positive history witness is filled, not replaced.
+
+For an arbitrary modified certificate, the only additional trajectory input
+is finite STRICT incoming collisions. The stopped continuation preserves
+the WHOLE `[0,T]` history while excluding a terminal outgoing reflection.
+For the concrete truncated rule its unconditional bound discharges finiteness
+without an exceptional-set premise. For arbitrary rules the proved single
+regular domain supplies BFK finiteness, yielding an AE actual certificate
+with witnesses at ALL positive-band observations. Original dimension,
+diameter, duration, closed band and event conventions remain explicit.
+
+Next identify the source particle-count gate with the SAME incoming history
+using actual component maps and predicate independence. The first-band
+zero-layer contradiction, printed governing-rule correspondence and literal
+atom-count discrepancy remain unresolved. Positive source existence does
+not validate the old all-history oracle or arbitrary completion uniqueness.
+The source/handoff record gives the exact current scope and next bridge.
+
+The four new modules and two integration targets pass six unchanged-byte
+actual-path trust-zero, warnings-as-errors, auto-implicit-disabled checks.
+All four real individual builds pass, and the 25 public declarations occur
+exactly once in both registries. The unchanged full gate passes in 326.022
+seconds, with 10,437 build jobs, 11,444 axiom declarations and 13,597 blueprint
+declarations. Only permitted foundational axioms occur. The source record
+links the exact signatures, source hashes and immutable strict/build/full
+evidence. Verification does not close the remaining printed-rule comparison.
 
 After pushed checkpoint `e40aaf8`, literal arbitrary-word incidence now has
 the COMPLETE existing `LinePathWellFormed` certificate. Actual exterior

@@ -1,5 +1,41 @@
 # Statement review and freeze ledger
 
+## 2026-09-17: constructed source-free positive incoming reductions
+
+After `3421aef`, actual word events construct a full layered
+`MoleculeData.WellFormed` with the ORIGINAL duration and positive layer count.
+All literal carriers, paths, valences, parent order and physical labels are
+retained; initial links are explicitly empty. Freshness, earlier proper
+descendants and actual participant ports prove the full word self-parse.
+No ambient source molecule, well-formedness or parse is assumed.
+
+For an actual modified certificate with finite STRICT incoming events, the
+proved stopped continuation and its constructed source/parse permit reuse
+of genuine maximal-piece equivalences, side incidence and label agreement.
+The unchanged positive reduction and history-witness interfaces are inhabited
+for the WHOLE incoming history at its original `T`. A terminal reflection
+is excluded without changing its incoming value; zero events remain. The
+original closed positive band, dimension, diameter and duration are retained.
+
+Concrete truncated certificates derive finiteness with only the unchanged
+`1 <= Lambda` condition. Arbitrary governing certificates derive it on the
+proved single regular domain, and the AE theorem constructs an actual
+certificate before all positive-band quantifiers. No certified realization
+at singular states is asserted. This closes positive-history existence,
+not first-band zero-layer soundness, printed source gate identification,
+the atom/particle count discrepancy or arbitrary completion uniqueness.
+Gate independence is the appropriate next bridge. Ordinary closed-null
+regularity stays proved; full supplied-TeX closure remains OPEN.
+
+All four new modules and both integration targets pass six actual-path
+checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false` and
+unchanged source hashes. Four real individual builds, exact-once registration
+of 25 declarations and the unchanged full gate (326.022 seconds) pass.
+The full axiom audit covers 11,444 declarations and uses only permitted
+foundational axioms; blueprint existence covers 13,597 declarations. The
+source record links exact signatures, hashes and immutable verification logs.
+No remaining governing, first-band or counting clause is marked discharged.
+
 ## 2026-09-17: complete word line paths and actual chronological events
 
 After `e40aaf8`, the literal arbitrary-word source has unique actual exterior

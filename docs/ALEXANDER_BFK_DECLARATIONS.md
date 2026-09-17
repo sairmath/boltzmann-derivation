@@ -67,6 +67,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderExtendedZeroVolume.lean` | `2018c7f1861057439428f053c5859b3631f76081664ec9d297bf8d9fb10b099e` |
 | `AlexanderFiniteChronologyRecognition.lean` | `f7158d2e625320eb9a1a3c1210bbb8e3dd3bfca21cb2e45fbaa39fe08fbb5b99` |
 | `AlexanderFiniteChronologyWord.lean` | `98e74d5851cf301a87540a0084f09be0d84e3a0e66c751b7c06bf4c30bc272e4` |
+| `AlexanderFiniteIncomingReduction.lean` | `28891b35aa019834ca8ed178cc088fa6d2af4be7e0309a63269b3e1deb168b73` |
 | `AlexanderFiniteLocalDiffeomorphism.lean` | `371cb541e345d73f98c4ea2d124b164e0e43056151fad0774a2a036247d24d1c` |
 | `AlexanderFiniteRationalRepresentation.lean` | `466c5d4d1950dd24c93fc0979fa32fc9d6103df441bb8cba9ece9ae4a967b0c7` |
 | `AlexanderFiniteTrajectory.lean` | `d32b693c9edec6cd92263110b159f7397754d362bd0ed6e3c8a86ce51b97bc82` |
@@ -253,6 +254,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderOriginalZeroRecognition.lean` | `fded402fb05ff5ea44b7647904ba603ad8ab3147e102abe30d8247d963a242a5` |
 | `AlexanderPhysicalBranch.lean` | `16090caa7120b816f3d69c0116873e2f4afe96adad3fa2cc05eac91bfb8ce64a` |
 | `AlexanderPhysicalReductionGate.lean` | `0c955d91ba2b0e2a462141a84235b580d08e34821a7cbe82f46ae182bdc3234a` |
+| `AlexanderPositiveHistoryAE.lean` | `9d8134383e0a9880d89c1aa1b260bec5f3d840449e819e562b451a6d603482e3` |
 | `AlexanderPostcollisionGap.lean` | `7bce2025677c79e4620caf842b7ff24699435818dc1e427596579d7a2fb04374` |
 | `AlexanderPrefixZeroLayerObstruction.lean` | `1cb7447f3eb01e06dc0925f3502a79850513774833a27ceac6b3575d93cbedc2` |
 | `AlexanderPrescribedAtomInsertion.lean` | `4dc3d0ef253872e349aa5333caa0de19f6281ed30b52ed6833cdf790284f1277` |
@@ -375,7 +377,9 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderWordLineCarriers.lean` | `0eef5433a2428bd2e2cb087e388459cd7074630da906298e23da0a4cf5d74948` |
 | `AlexanderWordLineEnds.lean` | `baaf7afaa741ec06a246fc0c6ce2e684e907ab55fb38cefafe9f7dfabffa3ab8` |
 | `AlexanderWordLineTraversal.lean` | `8528c672c3d0cb03033a2dcc58c2dc50044ab346d300d109e19eb37d2e6e95fe` |
+| `AlexanderWordObservationMolecule.lean` | `1e02e2465dd3364ede596752614d02223dc09644cbaf695ba55dc444762f8e81` |
 | `AlexanderWordParentOrder.lean` | `6860f695f8da84a9095368a339ab0284795dc8cb96e35aaee3ba64fabcf81f84` |
+| `AlexanderWordSelfParse.lean` | `de8cf99d209fa38d3c3a88482f7e2066a5d209257c789f255cc37dcfc0b1c1e1` |
 | `BFKBoundaryStrictnessCounterexample.lean` | `751d082457ce117e5250c6e3ddfaea0cf7ec59be77ddcbd17b3225ea46b04c3c` |
 | `BFKCollisionBlocks.lean` | `d347198ce392c175726bfba929790180e3d152d2cb8163108992f4266292b3c1` |
 | `BFKCollisionBound.lean` | `9091448c65de63c52f3244fd7f8eee405585cd6df476a03ebbdecf200fb9124e` |
@@ -889,6 +893,12 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.isOpen_originalChronologyWordDomain` — [source](../Boltzmann/HardSphere/AlexanderFiniteChronologyWord.lean#L141)
 - `Boltzmann.HardSphere.continuousOn_originalChronologyWordEndpoint` — [source](../Boltzmann/HardSphere/AlexanderFiniteChronologyWord.lean#L153)
 - `Boltzmann.HardSphere.originalChronologyWordEndpoint_eq_originalFlow` — [source](../Boltzmann/HardSphere/AlexanderFiniteChronologyWord.lean#L168)
+
+## AlexanderFiniteIncomingReduction.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.finiteIncoming_exists_incomingHistoryReduction` — [source](../Boltzmann/HardSphere/AlexanderFiniteIncomingReduction.lean#L40)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.finiteIncoming_exists_positiveHistoryWitness` — [source](../Boltzmann/HardSphere/AlexanderFiniteIncomingReduction.lean#L88)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedHistory_exists_positiveHistoryWitness` — [source](../Boltzmann/HardSphere/AlexanderFiniteIncomingReduction.lean#L106)
 
 ## AlexanderFiniteLocalDiffeomorphism.lean
 
@@ -2456,6 +2466,11 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.TopologicalReduction.alexander_exists_historyGate_comparison` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L190)
 - `Boltzmann.Molecule.TopologicalReduction.alexander_clusterGate_iff_of_same_horizon` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L207)
 
+## AlexanderPositiveHistoryAE.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.regular_exists_positiveHistoryWitness` — [source](../Boltzmann/HardSphere/AlexanderPositiveHistoryAE.lean#L32)
+- `Boltzmann.HardSphere.modifiedDynamics_positiveHistoryRealization_ae` — [source](../Boltzmann/HardSphere/AlexanderPositiveHistoryAE.lean#L51)
+
 ## AlexanderPostcollisionGap.lean
 
 - `Boltzmann.HardSphere.finite_affineContactTimes_of_velocity_ne_zero` — [source](../Boltzmann/HardSphere/AlexanderPostcollisionGap.lean#L27)
@@ -3491,11 +3506,37 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.AlexanderWordIncidence.formsOrientedLinePath` — [source](../Boltzmann/HardSphere/AlexanderWordLineTraversal.lean#L158)
 - `Boltzmann.HardSphere.AlexanderWordIncidence.linePathWellFormed` — [source](../Boltzmann/HardSphere/AlexanderWordLineTraversal.lean#L189)
 
+## AlexanderWordObservationMolecule.lean
+
+- `Boltzmann.HardSphere.AlexanderWordIncidence.eventEquiv` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L32)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.eventTime` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L36)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.eventTime_collision` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L39)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.eventTime_lt` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L43)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.eventTime_parent_order` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L47)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.eventTime_pair` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L53)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.lineLabels` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L60)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.initialLinks` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L64)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.observationLayers` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L71)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.observationLayersWellFormed` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L78)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.observationMolecule` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L87)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.observationMoleculeWellFormed` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L94)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.observationMolecule_isCMolecule` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L106)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.observationMolecule_terminal_band` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L110)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.observationMolecule_layer_time` — [source](../Boltzmann/HardSphere/AlexanderWordObservationMolecule.lean#L117)
+
 ## AlexanderWordParentOrder.lean
 
 - `Boltzmann.HardSphere.AlexanderWordIncidence.portAtom_lt_of_opposite_sides` — [source](../Boltzmann/HardSphere/AlexanderWordParentOrder.lean#L26)
 - `Boltzmann.HardSphere.AlexanderWordIncidence.parent_rank_lt` — [source](../Boltzmann/HardSphere/AlexanderWordParentOrder.lean#L47)
 - `Boltzmann.HardSphere.AlexanderWordIncidence.parentAcyclic` — [source](../Boltzmann/HardSphere/AlexanderWordParentOrder.lean#L65)
+
+## AlexanderWordSelfParse.lean
+
+- `Boltzmann.HardSphere.AlexanderWordIncidence.atomOnLine_of_mem_visits` — [source](../Boltzmann/HardSphere/AlexanderWordSelfParse.lean#L28)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.precedes_rank_lt` — [source](../Boltzmann/HardSphere/AlexanderWordSelfParse.lean#L37)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.ofFn_pairAt` — [source](../Boltzmann/HardSphere/AlexanderWordSelfParse.lean#L99)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.pair_intersects` — [source](../Boltzmann/HardSphere/AlexanderWordSelfParse.lean#L107)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.selfParse` — [source](../Boltzmann/HardSphere/AlexanderWordSelfParse.lean#L118)
 
 ## BFKBoundaryStrictnessCounterexample.lean
 
