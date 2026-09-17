@@ -37638,6 +37638,176 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 509: literal input factorization and actual regular integral bound (2026-09-17)
+
+Base: verified C508 `916bc5dac3fdca56082bbb9d8564fc46c98387b6`.
+Seven modules bridge the actual original literal equation-(7.8) input to
+the regular component-measure products, retaining every cross-part link.
+
+Source: equation (3.9), Definition 5.14 / Proposition 5.16, and the complete
+Definition 7.3, Remark 7.4, Proposition 7.5 proof (7.7)--(7.16), and
+Remarks 7.6--7.7; printed pages 33, 49--53 and 64--67.
+The complete relevant Section-7.2 context was reread. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition514FullRegularAssociatedIntegralProduct first derives ORIGINAL
+integrability and signed-real product integration from the actual local
+L1 premises, via the exact full-real measure-preserving chart and finite
+product integration. Its second theorem factors the EXISTING real regular
+functional, including the literal Definition-7.3 epsilon prefactors.
+The raw theorem allows arbitrary real epsilon; the scalar product uses
+positive epsilon. This concerns explicitly component-local observables,
+not a claim that arbitrary physical observables split.
+
+Definition514FullAssociatedBottomDensityProduct derives source/local
+positive lowest layers, then proves each actual local bottom end's source
+start layer and start time. All original bottom ends, including empty
+ends, are partitioned by the actual Sigma equivalence. The literal MINUS
+and separate PLUS bottom-density products are both proved. They are NOT
+identified with one another. Arbitrary normalized labels and all real
+clock inputs remain; source fullness stays explicit/local fullness derived.
+
+Definition514InitialLinkProductPartition partitions the COMPLETE original
+initial-link product into actual internal links, indexed by actual parts,
+and the explicit complementary cross-part subtype. The existing genuine
+internal-link equivalence covers only internal links. Cross-part links
+are not assigned to one endpoint's part or silently deleted.
+
+ComponentRestrictionInitialLinkFactor proves TERMWISE covariance of the
+actual link distance and actual single factor through the literal inverse
+link, bottom-end and physical-line readers. Source and target normalized
+labels are independent. The target uses the SOURCE boundary convention
+at that same decoded link, including distance exactly epsilon. No termwise
+fact is inferred from an aggregate product identity.
+
+Definition514AssociatedInitialLinkFactorProduct combines those literal
+termwise facts with the exact link partition. The actual source factor
+equals the product of actual local factors TIMES the actual cross-part
+factor. A separate theorem places the latter in (0,1] for 0 < epsilon <= 1.
+The printed far branch remains epsilon^upsilon, NOT zero or a Boolean,
+and the cross factor is NOT asserted equal to one.
+
+Definition514LiteralEquation78InputFactorization proves an identity for
+the EXISTING original full literal equation-(7.8) real-time zero extension.
+Its right side is the product of the EXISTING actual component inputs,
+through the SAME full-real chart, times that retained cross factor.
+The true source/local strict domains, every parent inequality, literal
+MINUS shifts, inherited boundaries and independent normalized labels are
+preserved. Outside the source domain an actual bad component gives a zero
+factor; negative real clocks and empty products are not omitted.
+
+Definition514LiteralRegularAssociatedIntegralBound bounds the EXISTING
+original regular lower functional at ofReal of its literal input by the
+product of the EXISTING local literal regular lower functionals for
+0 < epsilon <= 1. Actual local nonnegativity and measurability are DERIVED,
+not added hypotheses. The proof bounds the retained cross factor, then
+uses monotonicity and the proved genuine product functional. Literal
+epsilon normalizations and infinite lower integrals are retained; there
+is no toReal totalization, integrability or finite-mass premise.
+
+Exact final production sources:
+
+- `Boltzmann/HardSphere/Definition514FullRegularAssociatedIntegralProduct.lean`: 140 lines / 8005 bytes.
+  SHA256 `c0b0e25dcb2856ed3778f4c44bd3a457cdfa03d8e9130d076b1d43da4780852f`.
+- `Boltzmann/HardSphere/Definition514FullAssociatedBottomDensityProduct.lean`: 199 lines / 10544 bytes.
+  SHA256 `3ebea9472c22275e73e6593416cba096eb93b2504c9f1733d2406312bb490e03`.
+- `Boltzmann/HardSphere/Definition514InitialLinkProductPartition.lean`: 70 lines / 2989 bytes.
+  SHA256 `ed84f7220e25ae00075e1694abc7c8c498291d39a71ea266e92f21f78612b85f`.
+- `Boltzmann/Molecule/ComponentRestrictionInitialLinkFactor.lean`: 109 lines / 5479 bytes.
+  SHA256 `ccc98e87c791ff9ffdd13270a853d2e8065efe0eaed9efc166b2dabfa99b0a93`.
+- `Boltzmann/HardSphere/Definition514AssociatedInitialLinkFactorProduct.lean`: 117 lines / 5723 bytes.
+  SHA256 `bc06cdafd3f264fa5711ef7270fdefcdd2c689113395e1ddda379ffcc1dc9c75`.
+- `Boltzmann/HardSphere/Definition514LiteralEquation78InputFactorization.lean`: 206 lines / 11913 bytes.
+  SHA256 `4d29ed2628b104aad75f6d98910809d375bc5c2f7a33cebef4a8cde90bbbb481`.
+- `Boltzmann/HardSphere/Definition514LiteralRegularAssociatedIntegralBound.lean`: 188 lines / 10932 bytes.
+  SHA256 `b648c1e3c81416ce8df77747e6780a3c2f9e5ac1ccf5c80c5fcba81cb0bfc3ff`.
+
+Total: 1029 lines / 55585 bytes; 14 public THEOREMS, no public definitions.
+There are four PRIVATE theorems (two bottom-density helpers, one literal
+bottom-edge reader, one nonnegative-input helper), excluded from both
+registries. The first four modules are byte-identical to final scratches;
+the final three change ONLY scratch imports to production. Their final
+scratch hashes in packet order are:
+`cab1b64d92ea17d3f3a2b4dc648d6669c32d91ad104d3075eab011d713fd07ae`,
+`2dd4c2f41d4ea105de3467f318427fe064e730bb64d8b6bd1def50e28010a2f2`,
+`a2eabe841fc6c90f85fa54904198bf0daed7dc439d9099140c09667162d2d1a1`.
+Exact public names registered once in source order in BOTH registries:
+
+- `Boltzmann.HardSphere.definition514FullRegularAssociatedMeasure_integrable_and_integral_prod`
+- `Boltzmann.HardSphere.definition514FullRegularAssociatedIntegral_prod`
+- `Boltzmann.HardSphere.definition514AssociatedLowestLayersPositive`
+- `Boltzmann.HardSphere.definition514ComponentBottomEndSource_startLayer`
+- `Boltzmann.HardSphere.definition514ComponentBottomEndSource_startTime`
+- `Boltzmann.HardSphere.definition514FullAssociatedBottomDensity_minus_prod`
+- `Boltzmann.HardSphere.definition514FullAssociatedBottomDensity_plus_prod`
+- `Boltzmann.HardSphere.definition514InitialLink_prod_eq_internal_mul_cross`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.initialLinkDistance_normalizedBottom_pullback`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.initialLinkSingleFactor_normalizedBottom_pullback`
+- `Boltzmann.HardSphere.definition514InitialLinkFactor_eq_components_mul_cross`
+- `Boltzmann.HardSphere.definition514CrossPartInitialLinkFactor_mem_Ioc`
+- `Boltzmann.HardSphere.definition514LiteralEquation78Input_eq_components_mul_cross`
+- `Boltzmann.HardSphere.definition514FullRegularAssociatedLIntegral_literalEquation78_le_components`
+
+All final scratches passed trust-zero strict compilation with warnings as
+errors, autoImplicit false and DEFAULT resources. SignedReal passed FIRST
+ROOT74224 after only retargeting already promoted C508 imports; bottom
+density and the initial link identity passed FIRST within ROOT46053.
+Generic link partition passed FIRST ROOT56099; termwise link covariance
+passed FIRST ROOT47135. Adding the separate cross-factor bound passed
+ROOT26001, actual exit zero, empty log; reversing only that append and its
+documentation recovers initial SHA256
+`f653c760ae9132048cfff97be90384fa6b1e781d2ecdc62ec6192495dabf4a78`.
+
+Literal input factorization passed FIRST within ROOT4297, actual exit
+zero, empty log. Literal lower bound's FIRST ROOT63855 found a SAME-carrier
+finite-enumeration mismatch and a deprecated monotonicity alias. Its
+SECOND ROOT52958 passed, actual exit zero, empty log, after replacing
+only that alias and adding an explicit equality of the SAME root subtype's
+Fintype instances by Subsingleton elimination. Exact reversal recovers
+original SHA256
+`d91d298490bd807cafea0cd117bf40a45a25dce9da126ca59cb700ed84115c38`.
+All public statements remain unchanged. Full-source/direct-API semantic
+QA passed for all seven files; both proof/append deltas passed exact
+reversible independent QA. No resource or linter suppression was added.
+
+Current C508 plus all seven final scratches passed FIRST union ROOT45965,
+actual exit zero; all 14 public declarations use only permitted standard
+axioms. Union-log SHA256:
+`42d96c30785b47c47b751cfc0e153ff827d154092d7f60ec385d483c3d18f9fc`.
+
+This is a REGULAR-only input bound, NOT the complete paper Delta, general
+fixed-end integration, physical-prescription indicator identity or P7.5.
+Source fullness is explicit. The complete regular reduction-existence
+event is already available AE but is not arbitrary supplied-oracle
+acceptance. First-band and terminal issues, and the separate printed-minus
+versus proof-plus issue remain. Full (5.14)/(5.59), general Case 2, P5.16,
+weighted (5.88), arbitrary-subcollection BFK, counted initial reflection
+and Theorem 1 remain open.
+
+Next: genuine ORIGINAL-target strict-prefix atoms, clocks, clipped layers
+and ports, then the original-prefix edge/traversal bridge and source-facing
+prescribed reduction. No word-to-word equivalence is substituted for that
+missing original-target comparison. Protected edits and external worktrees
+stay untouched. Same ten-minute heartbeat; local checkpoints, no push.
+
+C509 verification completed on frozen 14-path index
+`8073a6dccef3ffb622835fa6ee983e869cdb8f61`. Strict compilation of all
+seven production modules and the umbrella passed ROOT48812, actual exit
+zero, with eight empty logs. Full `scripts/verify.sh` passed ROOT13328,
+actual exit zero: 11488 build jobs, 2832 modules, 2833 trust-scanned files,
+5904 internal import edges, 18117 axiom-audited declarations, 20270
+blueprint declarations, 26 English documents, and 389 documentation files /
+412 local links. The absent Examples target was explicitly skipped, not
+counted as compiled. Full-gate log SHA256:
+`c857e5b227b922296f20757833c23b0c624fbb8ede076da925314faa5dd19b18`.
+Post-build strict umbrella ROOT71032 passed, actual exit zero, empty log.
+Independent frozen-index QA passed: seven exact manifests, 14 public
+registrations, four private helpers excluded, import-only promotion,
+three identical 155-line ledger insertions and unchanged prior history.
+Protected edits and ignored drafts are excluded. Only these three
+pending-receipt paragraphs are replaced after the gate.
+Local checkpoint only; no push.
+
 ## CYCLE 508: original full-carrier measure and lower-integral products (2026-09-17)
 
 Base: verified C507 `a354ec21385cf3138b6f0e0fcc002653bd3694ad`.
