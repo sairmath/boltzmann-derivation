@@ -7,6 +7,20 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C523 prepares the actual canonical retained-assembly equality strictly
+after the head, preserving the original clock, physical labels and strict
+parent-time order. No target alignment or regularity is assumed. Its
+production and umbrella strict compilation and independent source review
+passed. Full intended-index gates ROOT41012 exited zero: 11552 build jobs,
+2896 modules and 18275 audited declarations; exact receipts are in the
+C523 ledgers. Collision-germ and retained-regularity
+drafts are not included. Physical prescription recursion and unrestricted
+Delta/P7.5/Theorem 1 remain open. The latest user authorized GitHub sync
+and review/integration of the external Section 11 delivery. C522 has been
+pushed; unrelated edits and external worker ownership remain protected.
+
+## Previous operational frontier: C522 (2026-09-17)
+
 C522 identifies the existing regular measure LOCALLY on the literal strict
 source domain D. Equality of restricted measures is equivalent to the SAME
 original-volume compact-test limits for tests supported INSIDE that domain.
