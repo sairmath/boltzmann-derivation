@@ -7,6 +7,44 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C488 starts from verified C487 `fe6996d`, subsequently pushed on the
+user's explicit request. Two modules now construct exact sigma-equivalences
+from RECOMPUTED local AL-prime carriers to original AL-prime, first over
+all original Cl_F components and then over arbitrary component owners.
+The decoder retains the original edge literally. Coverage uses actual
+SelectionForest and proved (5.22); uniqueness uses an actual endpoint.
+Rootless components and unused owner slots have proved empty local sets.
+
+Owner regions may be disconnected and include several original components.
+ALL possible internal edges, including cross-component edges inside one
+slot, are retained before computing local forbidden/AL-prime. Region
+closure is derived; no surjectivity, nonempty-slot or alignment assumption
+is added. The equivalence permits arbitrary Part; only its CommMonoid
+product consumer needs finite Part. Original roots, edge identities,
+orders and capacity are unchanged. Sixteen public declarations are frozen
+and registered; scratch and complete old-umbrella union strict checks and
+independent full-source QA passed. Final production/gate receipts belong
+to the commit.
+
+Next prove actual Definition 5.14 component-owner and BOTH endpoint-owner
+readers from the creation trace and retained-component equivalences.
+C1481 is ignored next-cycle work, excluded from this checkpoint.
+Do not replace missing trace data by a conclusion-shaped alignment premise
+on the weaker retained boundary. Rootless graph components are not actual
+physical residual components merely because they get a neutral tag.
+
+The user's latest allocation reserves event incoming/outgoing full-state
+measurability for worker 2, and physical component-restriction edge
+order/position plus canonical-pair transport for worker 3. Their previous
+dbbb5b0 and 050b05d deliveries remain unmerged and unassumed. Preserve
+Section 11/12, Claude Cutting, Fable, all external worktrees and the
+protected work-split edit. Generic products do not close physical
+(5.14)/(5.59), P5.16, weighted (5.88) or Theorem 1. The remaining BFK,
+initial-reflection and general Case-2 boundaries are unchanged.
+Same ten-minute heartbeat; C487 push fulfilled, no push of this checkpoint.
+
+## Historical operational frontier: C487 (2026-09-16)
+
 C487 starts from verified C486 `0fa64ef`, which was pushed to origin/main
 on the user's explicit request. Three modules now prove exact transport
 of all FOUR original Case-1 forbidden clauses, the discarded/allowed
