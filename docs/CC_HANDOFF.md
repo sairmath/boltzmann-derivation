@@ -7,6 +7,37 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C509 starts from verified C508 `916bc5d`. Seven modules now connect the
+ACTUAL original literal equation-(7.8) input to actual regular component
+integration. Signed-real product integration derives original L1 from the
+local L1 premises. Actual source/local bottom times and both separately
+named density-sign products retain all ends, including empty ends.
+
+The literal input identity retains ALL cross-part initial links. Genuine
+termwise link covariance preserves independent labels and the inherited
+source boundary choice. For 0 < epsilon <= 1 the cross factor is in (0,1],
+not asserted equal to one. The EXISTING regular lower functional at the
+EXISTING literal MINUS input is bounded by the product of the corresponding
+local functionals, with exact prefactors and derived nonnegativity and
+measurability. No finite-integral or observable-split premise is added.
+
+All final scratches and their current-main union passed strict trust-zero
+checks at default budgets plus independent semantic/delta QA. Exact
+production/full-gate receipts follow actual completion in the three ledgers.
+
+Next: ORIGINAL-target strict-prefix atom/clock/clipped-layer and port
+bridges, followed by actual traversal-gap/edge matching. Preserve Footnote
+6's final clipping; the old stronger unclipped-layer certificate is not
+the paper's definition. Word-to-word geometry does not prove original
+target identification or acceptance by arbitrary supplied positive-band
+oracles. Complete Delta and general fixed-end integration remain separate.
+
+Full (5.14)/(5.59), P5.16, Proposition 7.5 and Theorem 1 are NOT closed.
+Keep first-band and terminal obstructions, protected edits and external
+worktrees. Same active ten-minute heartbeat; local commits only, no push.
+
+## Previous operational frontier: C508 (2026-09-17)
+
 C508 starts from verified C507 `a354ec2`. Seven modules transport the
 ACTUAL regular singular component products to the ORIGINAL full real-star
 associated carrier, with exact strict time-domain restriction. Original
