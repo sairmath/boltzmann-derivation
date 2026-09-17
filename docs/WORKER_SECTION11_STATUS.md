@@ -74,12 +74,20 @@ Verification log SHA256:
 `2a7912845251e5fb592ef57476ac468a0ec33f37f14dbc60d8d3cde0cbc254ac`.
 
 Production commit: `23fd5ee3ec6857bff82464e7a6071ea739e1cd2b`.
-The current verification-record commit changes only this status document;
+The checkpoint-071 verification-record commit changed only this status document;
 production, umbrella, and both registries retain the frozen verified bytes.
-The pre-existing `docs/PAPER_TO_LEAN.md` working-tree edit is outside this
-checkpoint, remains byte-identical, and was not committed by this worker.
-This is therefore a verified production/integration checkpoint, not a claim
-that the entire shared working tree has no other worker edits.
+At that checkpoint's finalization, the pre-existing `docs/PAPER_TO_LEAN.md`
+working-tree edit was outside this checkpoint and was left unchanged.
+
+### Subsequent documentation synchronization
+
+External commit `dc2060397aa6ad1f0af78e7ba20b5fdbf65b7942` committed the corrected
+paper mapping with the same finite-incidence limitation, explicit half-bound
+threshold, one-sided S3 partner loss, and distinction from full Proposition
+12.15. Independent review of that documentation-only diff passed. It changed
+no production module, umbrella, or registry; these still match checkpoint 071.
+The previously pending mapping edit is now committed. This follow-up updates
+only the status record and receives documentation checks, not a new Lean build.
 
 The checkpoint sections below are historical frozen records. Their earlier
 "open" wording records the original coefficient-one target at that time; the
