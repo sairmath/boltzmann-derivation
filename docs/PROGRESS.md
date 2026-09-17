@@ -1,5 +1,41 @@
 # Progress log
 
+## 2026-09-17: source cluster bounds on the same genuine incoming view
+
+Starting from pushed `0e46168b5a6a6fe1f95f363dc9fcbe1128308396`, four modules
+fill the unchanged positive-view particle-line/recollision bound on the
+SAME constructed incoming history view. Every component has an actual edge
+and owned-line representative. Source fibers and bond recollision identities
+transport through genuine source/event and word/event graph maps; counts do
+not manufacture those maps or identify parallel events.
+
+The stopped word is transported to the SAME strict incoming terminal and
+the original truncated trajectory. Its invariant is therefore proved by
+the ORIGINAL collision law. No future-rule property of the stopped path is
+assumed. The capstone constructs one view with the existing full-history
+witness, source bounds and all queried source gates. Finiteness, source,
+parse, reduction and cluster bounds are derived, with no exceptional-set
+or free-terminal premise. Original duration, positive closed band, dimension,
+diameter and `1 <= Lambda` remain. The AE result constructs an actual
+certificate before every observation on the unchanged regular domain.
+
+Next resolve the source count-reading discrepancy, refuted first-band
+interface and exact ambient prescribed-rule identity. The all-history
+semantic context is not instantiated, and arbitrary extension uniqueness
+or singular certified existence is not claimed. Ordinary closed-null
+regularity remains proved; protected work and locked sources are unchanged.
+Full supplied-TeX closure is not claimed.
+
+Verification: six unchanged-byte actual-path strict checks (four modules,
+umbrella and complete audit), four real individual builds and exact-once
+registration of five declarations pass. The unchanged full gate exits zero
+in 320.936 seconds: 10,444 build jobs, 1,788 imports, 1,789 trust-scanned
+files, 3,692 internal edges, 11,455 audited declarations and 13,608 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur;
+the optional absent examples target is explicitly skipped. The source record
+links exact signatures, hashes and immutable evidence. Automatic continuation
+remains active for the still-open full supplied-TeX and paper-consumer scope.
+
 ## 2026-09-17: constructed source gates for the same incoming history
 
 Starting from pushed `0c0a78aca4ed4e5c29733770de844ac8f5c396cb`, three modules

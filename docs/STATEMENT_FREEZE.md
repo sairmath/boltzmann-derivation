@@ -1,5 +1,40 @@
 # Statement review and freeze ledger
 
+## 2026-09-17: exact positive-view source bounds on the same incoming history
+
+After `0e46168`, every complete source component is covered by an actual
+edge and its particle line. Literal source fibers and the proved BOND
+recollision identity equate the EXISTING positive-view cluster-bound
+consumer with the collision graph invariant. The genuine physical graph
+maps transport the actual word invariant to the SAME final source view.
+An internal grid reduction changes none of that view's layers or duration.
+
+The actual truncated capstone derives finiteness and transports its stopped
+word to the SAME strict incoming terminal and original trajectory. Thus its
+bound follows from the ORIGINAL collision law, not from a future-rule
+assumption on the stopped continuation. One constructed view carries the
+existing whole-history witness, source particle/recollision bounds and all
+queried gates. No source, parse, reduction, finite-count, exceptional-set,
+cluster-bound or semantic-soundness premise remains. The original dimension,
+diameter, positive duration, closed band and `1 <= Lambda` are retained;
+the original terminal may be a collision. The AE result constructs an actual
+certificate first on the unchanged regular domain.
+
+This closes the positive particle-count consumer on the constructed genuine
+view, not the printed atom-count alternative, first-band zero-layer contract
+or exact ambient prescribed-rule identity. The refuted all-history context
+is not instantiated. Arbitrary extension uniqueness and singular certified
+existence are not claimed. Ordinary closed-null regularity stays proved;
+complete supplied-TeX closure remains OPEN.
+
+All four modules and both integration targets pass six unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+Four real individual builds and exact-once registration of the five public
+declarations pass. The unchanged full gate exits zero in 320.936 seconds;
+its 11,455-declaration axiom audit uses only permitted foundational axioms,
+and all 13,608 blueprint declarations exist. Exact signatures, SHA-256
+hashes and immutable verification evidence are linked in the source record.
+
 ## 2026-09-17: source particle-count gate at the original incoming terminal
 
 After `0c0a78a`, the original prescribed observation view retains its
