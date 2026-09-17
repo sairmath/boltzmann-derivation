@@ -1,6 +1,6 @@
 # Section 11 worker status
 
-## Current work: complete actual Model I execution (checkpoint 058)
+## Current work: complete actual Model I execution (checkpoint 058 verified)
 
 The user-requested single-cut, residual-only two-cut, and Model I bridge is
 now proved on complete well-formed C-only molecules. The actual new line
@@ -56,8 +56,13 @@ Its 47-file strict manifest SHA256:
 All 23 checkpoint 058 production files passed `--trust=0`,
 `-DwarningAsError=true`, and `-DautoImplicit=false` on frozen sources.
 Strict manifest SHA256: `28a053482e98e0d248c0b31733b53d16b62f30e7edacd6f3d6ed246ba90cbeec`.
-Checkpoint 058 complete `scripts/verify.sh` is pending; its result must be
-recorded before this checkpoint is called fully verified.
+Checkpoint 058 full `scripts/verify.sh`: all ten stages passed on
+`ac762d339dcbf2fab8534c564c50ef378952ad72`.
+Full log SHA256: `4f5764289b0407d22c0de28796ad6fea03f11661075d60a4fe79d531c820f6ac`.
+Elapsed time: 276.417 seconds. The audit checked 17815
+public declarations and found only Classical.choice, Quot.sound and propext;
+the blueprint checked 19968 declarations. The umbrella contains 2771 imports.
+Only this verification record is updated after that frozen production check.
 
 The independent final Model I semantic review covers the frozen proof
 sources and the single-run existence aggregation. Its SHA256 is
