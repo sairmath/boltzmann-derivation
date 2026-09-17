@@ -1,6 +1,84 @@
 # Section 11 worker status
 
-## Current status: actual two-layer weighted estimates verified; original 11.24 open (checkpoint 069)
+## Current status: weighted source executions pending verification; original 11.24 open (checkpoint 070)
+
+### Checkpoint 070: complete actual weighted executions at physical source rho
+
+Each of the four two-layer models now has a labeled-source existence theorem
+whose model hypothesis is explicitly indexed by `source.definition71Rho`.
+There is no separate arbitrary rho that is silently identified with it.
+The original exact-F parameters and full lifespan condition, empty canonical
+H0, model structure and uniform source goodness remain explicit inputs.
+The source does not imply the model assumptions merely by being exact F.
+
+Each proof obtains its existing complete source endpoint exactly once.
+The same steps, terminal state, action encoding, ordered actual outputs,
+literal common-source readers and every previous output/terminal conclusion
+are retained. The matching weighted theorem is applied to these same runs.
+Model II keeps its original two branches from one D cut; Model III keeps
+the actual mixed pair. No fresh execution is chosen for the numerical gain.
+
+In each endpoint, every output is well formed and elementary with one native
+complete edge component, no empty edges and zero links. Every actual
+ThirtyThree is good on its literal reader image of the one original support.
+The original model-specific Four and good-output counts are retained, as
+are the empty complete terminal remainders, their zero component counts,
+and their no-empty/zero-link properties.
+
+The new conclusions give a positive coefficient c_out and both
+
+```text
+c_out * source.definition71Rho
+  <= (initialLinkUpsilon d / 2) * actual goodThirtyThree count
+       - d * actual Four count,
+c_out * source.definition71Rho
+  <= (initialLinkUpsilon d / 2) * actual ThirtyThree shape count
+       - d * actual Four count.
+```
+
+The sufficient parameter regimes and coefficients are exactly those verified
+in checkpoint 069: u/20 for I, u/40 for I plus, u*kappa/40 for II and
+u*kappa/16 for III. All finite losses remain in the separate finite theorems.
+For I plus, positive rho is derived from the explicit rho >= 4 condition;
+III retains the original positive-rho input. Model II adds no unused positive-
+rho or no-empty hypothesis. These are explicit finite versions of the paper's
+stated comparisons, not numerical thresholds attributed to the paper.
+
+### Checkpoint 070 validation status
+
+All four new production files passed `--trust=0 -DwarningAsError=true
+-DautoImplicit=false` with zero diagnostics. Four public declarations
+are appended to both registries, preserving previous contents as prefixes.
+The full Toy inventory contains 526 modules and 2595 public names. The
+cumulative strict record covers 137 files and 485 names; all source and
+zero-diagnostic log hashes were rechecked. Independent source reviews passed
+on the final hashes. Full project verification is pending on the frozen
+integration commit.
+
+### Remaining original scope
+
+This completes the two-layer actual-operation and weighted existence chain
+under the displayed original structural/goodness inputs and explicit parameter
+regimes, once the frozen validation below passes. It does not establish that
+an arbitrary multilayer source belongs to one of these models or identifies
+an arbitrary pair of subsets with its physical layers. The source model
+hypothesis supplies its own original crossing-bond lower bound at physical rho.
+
+Original Proposition 11.24 with coefficient one remains open: the original
+lifespan-counted lines have not been shown to supply the required real entry
+and exit bonds under the original hypotheses. Its target, carriers and
+constants remain unchanged. No upper-incidence premise or absorbed-loss
+substitute is introduced. General Proposition 10.4, particularly NoTwo,
+remains upstream. Full multilayer weighted (11.1) still depends on that
+original structural step; these conditional two-layer results do not close it.
+
+No general Section 8 integral identity or complete four-model classification
+is asserted. Further progress on the original bound requires a concrete new
+source condition, verifiable translation correction or relevant upstream
+result, not another reformulation of the established conditional count proof.
+
+
+## Verified checkpoint 069: actual two-layer weighted estimates; original 11.24 open
 
 ### Checkpoint 069: weighted (11.1) on the same supplied actual runs
 
@@ -2929,7 +3007,7 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 ## Source and explicit public declaration inventory
 
-The 522 production modules below declare 2591 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 526 production modules below declare 2595 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -3802,6 +3880,14 @@ Boltzmann.Molecule.MoleculeData.toyCutModelIII_actual_weighted_finite
 Boltzmann.Molecule.MoleculeData.toyCutModelIII_actual_weighted
 ```
 
+### ToyCutModelIIIWeightedSource.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutModelIIIWeightedSource.lean) | SHA256: `9b6f9345d24d669d8bcd66e3d431482f3db7c3bd249574332e8071b0eae6d98b`
+
+```text
+Boltzmann.Molecule.LabeledMolecule.toyCutModelIII_exists_weighted
+```
+
 ### ToyCutModelIIInitial.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyCutModelIIInitial.lean) | SHA256: `40b9f7d1be1c46e378f6e7e9a61faa9148fd0ef6b47ad92617ee7e6d5ebf965e`
@@ -3845,6 +3931,14 @@ Boltzmann.Molecule.MoleculeData.toyCutModelII_actual_weighted_finite
 Boltzmann.Molecule.MoleculeData.toyCutModelII_actual_weighted
 ```
 
+### ToyCutModelIIWeightedSource.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutModelIIWeightedSource.lean) | SHA256: `87f079cc3ae74cd50752c818b0bc0ddd1b1e7dd9655321aab0c2d50e332296c9`
+
+```text
+Boltzmann.Molecule.LabeledMolecule.toyCutModelII_exists_weighted
+```
+
 ### ToyCutModelIPlusActual.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyCutModelIPlusActual.lean) | SHA256: `be8e29dc45ccc3ff361b2745294e9c9474339b1bfb76c809e45c25dbb63c5672`
@@ -3879,6 +3973,14 @@ Boltzmann.Molecule.MoleculeData.toyCutModelIPlus_actual_weighted_finite
 Boltzmann.Molecule.MoleculeData.toyCutModelIPlus_actual_weighted
 ```
 
+### ToyCutModelIPlusWeightedSource.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutModelIPlusWeightedSource.lean) | SHA256: `17387ea5f9f2861fac37315232c28aafb47cc783c933b9fc8bf9eaf278917ca4`
+
+```text
+Boltzmann.Molecule.LabeledMolecule.toyCutModelIPlus_exists_weighted
+```
+
 ### ToyCutModelIWeighted.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyCutModelIWeighted.lean) | SHA256: `7ce9b4b51af2ae3306d84998dbf51f45ff5e9d1caa35b5b4ec2c2219219f4d24`
@@ -3886,6 +3988,14 @@ Boltzmann.Molecule.MoleculeData.toyCutModelIPlus_actual_weighted
 ```text
 Boltzmann.Molecule.MoleculeData.toyCutModelI_actual_weighted_finite
 Boltzmann.Molecule.MoleculeData.toyCutModelI_actual_weighted
+```
+
+### ToyCutModelIWeightedSource.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutModelIWeightedSource.lean) | SHA256: `ea998198d423b0efca9a3c89bbe875b7e17c932b4b8665c5cd54c452ac47d1d8`
+
+```text
+Boltzmann.Molecule.LabeledMolecule.toyCutModelI_exists_weighted
 ```
 
 ### ToyCutMolecule.lean

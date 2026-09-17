@@ -18401,3 +18401,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.MoleculeData.toyCutModelI_actual_weighted
 #print axioms Boltzmann.Molecule.toy_weighted_gain_of_threshold
 #print axioms Boltzmann.Molecule.toy_weighted_gain_of_small_component_ratio
+
+-- Section 11 Complete actual weighted model executions at the physical source rho.
+#print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelIII_exists_weighted
+#print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelII_exists_weighted
+#print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelIPlus_exists_weighted
+#print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelI_exists_weighted
