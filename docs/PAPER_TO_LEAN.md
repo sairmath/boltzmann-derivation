@@ -19978,6 +19978,212 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 513: genuine mixed-state candidates and eventwise causal decoding (2026-09-17)
+
+Base: verified C512 `41502e4ca9b35d589adccc4acfe4876a09bd759a`.
+Six modules extend the genuine prescribed candidate to a SUPPLIED all-O
+deletion of original mixed C/O data, with exact local clocks and original
+particle indices. Separately, original layer bounds receive an exact
+physical collision criterion, and the printed gate gives a deterministic
+original-atom decoder with full EVENTWISE correctness.
+
+Source: Definitions 3.1, 3.5, 3.7--3.11, COMPLETE Definition 3.17 /
+Footnote 6 / final all-O-deletion paragraph, Definitions 3.22--3.23 and
+Remark 3.24, Definition 7.3 / equations (7.3)--(7.5), and Definition
+8.1(3), printed pages 25--33, 64--65 and 68. Complete relevant contexts
+were read. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+AllODeletionLocalClockCoordinates privately derives equality of the whole
+layer bounds along the SUPPLIED deletion and publicly identifies its literal
+real local-clock origins for EVERY real width. The actual recursive state transport
+commutes with inverse clock change, on BOTH phase and time coordinates.
+Every target atom reads the SAME original C-atom through the existing
+inverse cAtomEquiv, with the literal real origin subtracted. Genuine upper
+edge representatives cover every target edge, including atom-free lines.
+No regularity, time-domain, positivity or alignment premise is needed for
+these coordinate identities; arbitrary real origins and zero steps remain.
+
+Definition73AllODeletionPrescribedCandidate derives target well-formedness
+and C-kind from the supplied deletion, constructs actual presentations,
+transports regularity and WHOLE D, and inherits clock injectivity. The
+SAME target is rebased to lowest layer one. The inverse clock uses the
+ORIGINAL SOURCE origin (real ellLo - 1)*tau, including negative origins.
+The C512 constructor then supplies an EXISTING complete positive candidate
+at the original tau/query. Every event's time is its SAME retained original
+C-atom time minus the source origin. No source C-kind, fullness, lowest
+layer one, target regularity, desired geometry or reduction is assumed.
+Existence of an all-O deletion for every unsupported source is NOT asserted.
+
+Definition73AllODeletionOriginalParticleCandidate applies the actual
+all-O assembly equality to the original inverse-clock state. Coordinate
+commutation supplies the exact target state. The whole assembly and
+incoming-history free continuation commute with the SAME finite particle
+count cast at every nonnegative time. Complete prescribed-reduction
+transport, using the IDENTITY molecule-data isomorphism and inverse
+particle cast, yields the SAME candidate on ORIGINAL particle indices.
+Entire candidate data and every event time are unchanged. Negative
+origins describe local-state coordinates, not a claimed translation of
+the nonnegative original time axis or identity of unrestricted futures.
+
+Definition73RetainedLayerTimeCriterion proves the exact original retained
+layer bound iff there is NO original atom time in (ell*tau, query), using
+both strict original layer windows. This holds for arbitrary real query,
+ell zero and empty carriers. On an actual regular C-only assembly, the
+existing exact event/atom equivalence and both time readers identify it
+with absence of genuine collisions in that open interval. Nonnegative
+time is DERIVED from interval membership, not clamped or assumed globally.
+This diagnoses the stronger auxiliary uncapped field; it does not prove
+outsideAmbient or exclude other incidence realizations.
+
+EnabledNextCollisionAtomUnique proves that a fixed unordered physical
+pair has at most one enabled original atom. Both pair presentations are
+decoded through original labels. Genuine exhaustive particle-line
+traversal compares distinct atoms by actual parent paths; the later atom's
+readiness contradicts the earlier atom's uncompleted status. The existing
+gate is therefore equivalent to UNIQUE enabled-atom existence. Completed
+is arbitrary: no descendant closure, C-only source, fullness, trajectory,
+chronology or history oracle is assumed.
+
+Definition317CausalAtomDecoder selects the existing gate witness, or none
+exactly when the gate fails. Its recursive decoder returns an ORIGINAL
+atom list while inserting each selected atom before reading the next
+intrinsic unordered pair. For well-formed data, success with a specified
+list is equivalent to a genuine trace checking enabledness AND physical
+pair incidence at EVERY step, with the SAME intermediate completed sets.
+This is neither a count equality nor a final-set surrogate. Empty input,
+failed gates and mismatched trace lengths keep their literal semantics.
+The actual collision-word consumer remains a separate proof obligation.
+
+The arbitrary supplied oracle's reduces relation is still unconstrained
+by these genuine candidates; internal uniqueness alone gives no acceptance.
+The existing completedBefore collision/gate equivalence was located and
+not duplicated. The finite decoder is a substantive history-local route,
+not a global oracle or outsideAmbient classifier. Partial final-band
+min-clipping and the zero-layer first band remain distinct obligations.
+
+Frozen production manifest:
+
+- `Boltzmann/Molecule/AllODeletionLocalClockCoordinates.lean`: 139 lines / 6742 bytes.
+  SHA256 `12b3af8ae56fa5472e6f3902b56244f76ace584b7cd33b5f9a3709dae67af5a3`.
+- `Boltzmann/Molecule/Definition73AllODeletionPrescribedCandidate.lean`: 238 lines / 14091 bytes.
+  SHA256 `664240ebfe4024c3bb03126f646b4e5e8e59539ab8aa58f61d2f90e5a0279a32`.
+- `Boltzmann/Molecule/Definition73RetainedLayerTimeCriterion.lean`: 149 lines / 7388 bytes.
+  SHA256 `c6401721a0bcdc62645a3ebc936e6f1778f1d17b60e4634f401adc7bfe412574`.
+- `Boltzmann/Molecule/Definition73AllODeletionOriginalParticleCandidate.lean`: 160 lines / 8633 bytes.
+  SHA256 `9f6d4593b07813eddc13dfbb762eaa2ec109da90a124efdd302390d01093c079`.
+- `Boltzmann/Molecule/EnabledNextCollisionAtomUnique.lean`: 125 lines / 6021 bytes.
+  SHA256 `e6ede7391654d84c1cc56149accb228401aec5edcf596128d5ca89d5e9786965`.
+- `Boltzmann/Molecule/Definition317CausalAtomDecoder.lean`: 179 lines / 8447 bytes.
+  SHA256 `f3debd875e954f7c2747808b3c6ee485a8e2a64cfc7d83bcc656bff2d6e4dc34`.
+
+Total: 990 lines / 51322 bytes, 20 public declarations (5 definitions,
+15 theorems). Eleven private declarations (2 definitions, 9 theorems) are
+excluded from BOTH registries. LocalClockCoordinates, RetainedLayerTimeCriterion
+and EnabledNextCollisionAtomUnique are byte-identical to final scratches.
+The other three change ONLY scratch imports to production; final scratch
+hashes in packet order are:
+`6c51cc101edd1ede369ba6e994d56889ef1bfbd481beb48f1330e9cb8e481c29`,
+`d12b9e664a7038b15adb5399df63fffe1e4d99f2c5ed63ed785753a5bbcb23f8`,
+`cb409ab1c2c774f891b22dd3d7fe5c9095d8bc226ab526873571f1be0210aa32`.
+Exact public names registered once in source order in BOTH registries:
+
+- `Boltzmann.Molecule.AllODeletion.definition73LocalClockOrigin_eq`
+- `Boltzmann.Molecule.AllODeletion.definition73RealAssociatedStateTransport_clockOrigin_symm`
+- `Boltzmann.Molecule.AllODeletion.definition73RealAssociatedStateTransport_clockOrigin_symm_atomTime`
+- `Boltzmann.Molecule.AllODeletion.definition73LocalClockPrescribedCandidate`
+- `Boltzmann.Molecule.AllODeletion.definition73LocalClockPrescribedCandidate_eventTime`
+- `Boltzmann.Molecule.definition73RetainedLayerBound_iff_noAtomTime`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73RetainedLayerBound_iff_noCollision`
+- `Boltzmann.Molecule.AllODeletion.definition73LocalClockAssembledTrajectory_eq`
+- `Boltzmann.Molecule.AllODeletion.definition73LocalClockHistoryFreeContinuation_eq`
+- `Boltzmann.Molecule.AllODeletion.definition73OriginalParticlePrescribedCandidate`
+- `Boltzmann.Molecule.AllODeletion.definition73OriginalParticlePrescribedCandidate_data`
+- `Boltzmann.Molecule.AllODeletion.definition73OriginalParticlePrescribedCandidate_eventTime`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.eq_of_enabledNextCollisionAtom_same_pair`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.moleculePrescribedGate_iff_existsUnique_enabledNextCollisionAtom`
+- `Boltzmann.Molecule.definition317NextCollisionAtom`
+- `Boltzmann.Molecule.Definition317EnabledAtomTrace`
+- `Boltzmann.Molecule.definition317DecodeCollisionPairs`
+- `Boltzmann.Molecule.definition317NextCollisionAtom_eq_none_iff`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition317NextCollisionAtom_eq_some_iff`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition317DecodeCollisionPairs_eq_some_iff`
+
+All final scratches passed strict trust-zero compilation, warnings as
+errors, autoImplicit false and DEFAULT resources. ClockCoordinates passed
+THIRD ROOT83132 after the scoped public-name repair below; SECOND ROOT75136
+had removed only an unnecessary generalizing argument.
+RetainedLayerTimeCriterion passed FIRST ROOT11700; OriginalParticleCandidate
+passed SECOND ROOT81711 after the dependency repair (FIRST ROOT31558 also
+passed); EnabledNextCollisionAtomUnique passed FIRST
+ROOT38695. CausalAtomDecoder passed SECOND ROOT95425 after adding only the
+missing end of its existing noncomputable section. Every listed successful
+session had actual exit zero and an empty log.
+
+Mixed-state PrescribedCandidate passed NINTH ROOT39790 after the one-line
+private origin-reader replacement (EIGHTH ROOT21571 also passed). Large dependent
+applications initially hit DEFAULT elaboration limits. Explicit existing
+carrier parameters and three PRIVATE generic helpers factor the SAME C512
+candidate, C1597 atom decoder and old event-time equality chain over
+abstract state variables. Public hypotheses, maps and physical conclusions
+are unchanged. A private inline-let layout error was corrected by spelling
+out the SAME regular-word carrier. No resource budget was raised and no
+linter/quotation/trust check was suppressed. Independent full-source and
+definitional-expansion QA passed; exact reversal recovers the original
+158-line draft SHA256:
+`312fdc8663df6bb1da7954fc8fb7b876eb63dae7f5558d25421a783ee16037bf`.
+Full semantic and exact reversible-delta QA passed for all final modules.
+
+The FIRST full gate ROOT79578 exited ONE at step 8: the initial low-level
+bounds_eq duplicated the existing higher-level public provider. Its failed
+verify.log is retained. The scoped repair keeps the SAME bounds induction
+PRIVATE and exposes only the new literal local-clock-origin equality.
+The candidate's private domain proof consumes that equality; its public
+statements are unchanged. The legacy public provider and old registry
+entries are untouched. Only the newly appended entry is replaced in each
+registry. Independent exact reverse-delta and global-provider QA passed.
+
+The initial C512/scratch union passed ROOT41696 before promotion. After
+the first full build, SECOND union ROOT67250 exited ONE because its old
+scratch imports collided with the now-promoted production imports. The
+THIRD union audits the actual production umbrella alone: ROOT71429 exited
+ZERO, and all 20 current public declarations use only permitted standard
+axioms. Its log SHA256 is:
+`725fc512d9227311de9eea3be7a3442f2a6e7cc623791d55e27ce44cb940a471`.
+The failed union log is retained. All six revised production modules and
+the umbrella passed strict ROOT15188, actual exit ZERO, seven empty logs.
+
+Next: prove readiness of EACH actual chronological original C-atom for
+the exact preceding list prefix, with its actual intrinsic unordered
+physical pair. Use this to derive actual collision-word decoding and
+strict-prefix coverage, then finite-history invariance; do not assume
+event matching or infer pointwise correspondence from aggregate identities.
+Those ignored drafts are not included in this checkpoint.
+
+No arbitrary oracle acceptance, zero-layer first-band repair, complete
+paper Delta, physical prescription-indicator identity or P7.5 is proved.
+Full (5.14)/(5.59), general Case 2, P5.16, weighted (5.88), arbitrary-
+subcollection BFK, counted initial reflection and Theorem 1 remain open.
+Protected edits and external worktrees are untouched. Same ten-minute
+heartbeat; local checkpoints only, no push.
+
+Final revised production verification passed at frozen index tree
+`17bef5dc131708f7ac446a4e3ebe6ff23306b276`. Full verify SECOND
+ROOT11716 exited ZERO with "All local verification checks passed":
+11514 build jobs, 2858 modules, 2859 trust-audited Lean files, 5971
+internal import edges, 18203 audited declarations, 20356 blueprint
+declarations, 26 English-documentation files and 389 documents / 412
+local links. The absent Examples target was explicitly SKIPPED, not
+claimed compiled. Generated and dependency-lock checks were clean.
+Full verification log SHA256:
+`ffc399dfd0f24ac14a86d997927a2be9466e0b2b969290846a6906f883006f97`.
+Post-build strict umbrella ROOT96617 exited ZERO with an empty log,
+trust zero, warnings as errors and autoImplicit false. Immutable packet
+QA passed on all 13 paths, exact registrations, source hashes, preserved
+prior history and the untouched protected edit. Only these three receipt
+paragraphs changed after the frozen full gate; final documentation and
+whitespace checks are run before the local checkpoint. No push.
+
 ## CYCLE 512: actual prefix geometry and genuine prescribed reduction (2026-09-17)
 
 Base: verified C511 `5c6b4ab299e7320a6f61bc769b630e6645a2855e`.

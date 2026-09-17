@@ -7,6 +7,41 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C513 starts from verified C512 `41502e4`. A SUPPLIED actual all-O
+deletion now gives a genuine complete positive prescribed candidate for
+the ORIGINAL mixed C/O local-clock assembly's incoming free continuation,
+on ORIGINAL particle indices. Target regularity, whole D and injectivity
+are derived, not assumed; source C-kind/fullness/lowest-layer-one and
+target geometry are unnecessary. Actual normalized labels, candidate
+data and every retained original C-atom clock remain exact. Arbitrary
+real source origins are local-state coordinates, not a nonnegative-axis
+translation or unrestricted-future identity.
+
+The stronger legacy retained-layer condition is exactly no actual
+collision in (ell*tau,query) on a regular original C-assembly. Its failure
+does not imply outsideAmbient. Partial-band min-clipping stays explicit.
+
+For arbitrary completed sets in well-formed data, the EXISTING gate now
+has at most one enabled atom for each unordered physical pair. The
+actual finite pair decoder returns original atoms and has a full
+EVENTWISE trace iff, with literal completed-set updates. This is not a
+count/final-set surrogate and does not assert actual-word acceptance yet.
+
+Next: derive each actual chronological atom's readiness and pair incidence
+for its exact earlier prefix; then actual-word decoding and strict-filter
+coverage, followed by finite-history invariance. These next ignored
+drafts are not counted as verified. An arbitrary supplied reduction
+oracle still requires a genuine semantic connection; internal uniqueness
+does not provide one. Zero-layer first band, full paper Delta, full
+(5.14)/(5.59), P5.16, P7.5 and Theorem 1 remain open.
+
+Verification receipts follow actual completion in the ledgers.
+Protected edits and external worktrees remain untouched.
+Same active ten-minute heartbeat; local commits only, no push.
+
+
+## Previous operational frontier: C512 (2026-09-17)
+
 C512 starts from verified C511 `5c6b4ab`. Six modules now derive the
 actual original-prefix word's ENTIRE edge-time cells and whole assembled
 incoming-history continuation, then construct the EXISTING genuine
