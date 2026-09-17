@@ -19806,6 +19806,137 @@ ledger sections; the protected work-split edit stayed excluded. These
 three receipt-only replacements are the sole post-freeze packet changes.
 Local checkpoint only; no push and no paper-level closure claim.
 
+## CYCLE 503: complete word components, actual ports and exact time cells (2026-09-17)
+
+Base: verified C502 `496990cd3a1602337e1c9569242393740aa7d5df`.
+Three modules close concrete raw-carrier and temporal correspondence
+obligations for actual projected collision words, not semantic restriction.
+
+Source: Definitions 3.1--3.8 and original side/particle-line conventions,
+pages 25--28; Definition 3.17's general all-O paragraph, pages 30--31;
+Definition 5.14 / Remark 5.15, page 49; complete Definition 7.3 /
+Remark 7.4 and the Proposition 7.5 statement context, pages 64--65.
+Root freshly reread the latter complete context and the exact existing
+edge-time-cell definitions, retaining the original endpoint convention.
+The earlier complete component/general-prescription source rereads apply.
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+GeneralProjectedWordComponentClosure constructs a finite set of COMPLETE
+AMBIENT WORD components as the image of every raw edge owned by a literal
+embedded component particle. It is NOT the original source molecule's
+component finset. The existing proved GENERAL internal-collision law and
+actual component-line Sigma injectivity identify the correct owner of
+each collision. The same-time physical pair law covers either participant;
+actual port ownership gives adjacency invariance, and full EqvGen induction
+gives complete component invariance. Exact edge, line and atom retention
+are then proved. The atom predicate equals the SAME actual component-time
+fiber used by the occurrence-based atom map. Isolated empty edges and
+atom-free lines remain genuine components; no containment premise is added.
+
+GeneralProjectedWordPorts constructs a bijection of ACTUAL raw ports onto
+ALL ambient raw ports at that exact selected atom fiber. The forward
+witness comes from the proved side-incidence square. Edge plus side
+determines a word port uniquely by the proved actual port-fiber bound.
+For EVERY selected ambient port, the atom inverse and unordered physical
+pair law place its owner in the exact edge-map range; inverting that SAME
+edge map and reflecting side incidence constructs a local port. Uniqueness
+then proves surjectivity. Every atom, edge, side and physical-owner reader
+commutes with the SAME prior maps. Arbitrary ordered witnesses may swap;
+there is no Boolean-slot matching or new port-alignment hypothesis.
+
+GeneralProjectedWordTimeCells proves equality of the COMPLETE
+incidence-defined time cells along the SAME actual edge map. The exact
+ranked touching-atom law and actual clock preservation identify each
+predecessor/follower time. The inequalities remain strictly after top
+events and at or before bottom events. No observation-query intersection
+or artificial end event is inserted: untouched lines have the full
+nonnegative cell, and the last gap has no upper bound. This does not assert
+free flight beyond the observed history, maximal-piece or phase equality,
+a reduction, or Proposition 7.5.
+
+All THREE final scratches are BYTE-IDENTICAL to production:
+
+- `Boltzmann/HardSphere/GeneralProjectedWordComponentClosure.lean`: 275 lines.
+  Production and final scratch SHA256 `4c86f095ad9a94110be49f63da6b3c67224f1fcc226e1b7eefef9d7abd66249b`.
+
+- `Boltzmann/HardSphere/GeneralProjectedWordPorts.lean`: 253 lines.
+  Production and final scratch SHA256 `824ca20a06396a16d9dc359fa32f8eb9e02cccb6b669558eaf949c552c76cb6c`.
+
+- `Boltzmann/HardSphere/GeneralProjectedWordTimeCells.lean`: 139 lines.
+  Production and final scratch SHA256 `bd514ec55e283115f4f7f8f4f2914ebcf5b0458912e4c1d92682aa9bc5c38c71`.
+
+Total: 667 lines / 36385 bytes, 12 public declarations (2 definitions,
+10 theorems). Nine private helpers (1 definition, 8 theorems) are excluded.
+Exact NEW names appended once in source order to BOTH registries:
+
+- `Boltzmann.HardSphere.definition514GeneralProjectedWordComponents`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWord_mem_range_iff_of_adjacent`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWord_mem_range_iff_of_sameComponent`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWord_componentOfEdge_mem_iff`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWord_componentOfLine_mem_iff`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWord_atom_retained_iff`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordPortEquiv`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordPortEquiv_atom`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordPortEquiv_edge`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordPortEquiv_side`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordPortEquiv_owner`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordEdgeEquiv_timeCell`
+
+C1546's first check failed on projection syntax inside a local notation.
+Explicit Equiv.symm and RawIncidence field application denote the SAME
+function; no quotation suppression or statement change was introduced.
+Its corrected check succeeded, and standalone confirmation ROOT61252
+actually exited 0 with an empty log. C1548 FIRST strict ROOT56069
+actually exited 0 unchanged, also with an empty log.
+
+C1549's first strict check reached the DEFAULT 200000-heartbeat budget.
+The budget was NOT raised. Its unchanged public theorem now applies a
+private finite-word time-cell lemma; the same predecessor/follower witness
+transport is factored out, and actual clock agreement is still DERIVED
+from the same atom/time laws. Reversing this factoring recovers the exact
+previous source. SECOND strict ROOT36035 actually exited 0 with an empty
+log. No failed attempt is counted as passed; no linter/resource override,
+new public premise or weakened endpoint statement was introduced.
+
+Current C502 plus all THREE final scratches passed strict union ROOT80099,
+actual exit 0, auditing all 12 public declarations with permitted standard
+axioms only. Union-log SHA256:
+`984329c0405baa32c67d9386adb3b5b8be180d5ca7cf80942a970f828c96f628`.
+Independent complete-source/direct-API semantic QA passed every module;
+notation and proof-factoring deltas were checked reversibly. Every strict
+check uses trust zero, warnings as errors, autoImplicit false and DEFAULT
+resources.
+
+Next: assemble the actual component restriction with literal layer,
+lifespan, end and initial-link transport, and prove actual edge-phase
+covariance. Raw atom/edge/port correspondence and whole-component closure
+do not by themselves supply those remaining fields. Keep the original
+O-containing source molecule distinct from both independently constructed
+C-only collision words and from a sparse BASE restriction.
+
+Independent local oracle acceptance of the restricted global target-C
+history, local associated dynamics and identification with the supplied
+original associated realization remain open. The general projected rule
+still reads GLOBAL history; structural all-O/component commutation already
+exists but does not imply independent semantic acceptance. Full
+(5.14)/(5.59), general Case 2, P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1
+remain open. Protected work-split edits and external worker worktrees
+remain untouched. Same active ten-minute heartbeat; local commits only.
+
+C503 verification is complete. All three production modules and the umbrella
+passed strict compilation with trust zero, warnings as errors and
+`autoImplicit false`. The complete ten-gate run exited zero with 11,451 build
+jobs, 2,795 umbrella modules, 2,796 trust-scanned files, 5,813 internal import
+edges, 18,036 public axiom-audited declarations and 20,189 blueprint
+declarations. English and documentation-link checks covered 26 English
+files, 389 documentation files and 412 local links. The absent examples
+target was explicitly skipped, not counted as compiled. The full-gate log
+SHA256 is `be51c96d43ac86d98239a2347e05ee85da7e24c518cc074778752094f29b5f93`.
+The standalone post-build strict umbrella check also exited zero with an
+empty log. No push is authorized in this cycle.
+
 ## CYCLE 502: full owner support and actual word atom-side incidence (2026-09-17)
 
 Base: verified C501 `9e3f8f32f685e42b44728667aaef0760ba76817b`.

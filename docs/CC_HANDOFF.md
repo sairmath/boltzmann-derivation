@@ -7,6 +7,35 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C503 starts from verified C502 `496990c`. The selected ambient
+collision-word edges are now PROVED to be a union of COMPLETE ambient
+WORD components. The actual component finset, edge/line membership and
+atom-time fiber are constructed, preserving isolated empty lines. This
+component carrier is distinct from the original source molecule's.
+
+An actual raw-port bijection covers ALL ports at the selected atom fiber.
+Its atom, edge, side and physical-owner readers commute with the SAME
+previously constructed maps, allowing arbitrary participant-slot swaps.
+The SAME edge map preserves complete incidence-defined time cells, with
+strict lower and inclusive upper endpoints, full empty-line cells and no
+artificial last-gap query cutoff. No outside-query free-flight claim.
+
+Three modules / 12 public declarations passed final strict scratch and
+current-main union checks plus independent semantic/delta QA. The time-cell
+proof was factored after a default-budget timeout; no budget or theorem
+was weakened. Exact production/full-gate receipts follow actual completion
+in the three ledgers. Next: full actual-word component restriction with
+layers, lifespans, ends and initial links; exact actual edge-phase covariance.
+
+Independent local target-C oracle acceptance, associated-flow existence
+and identification with the original supplied realization remain open.
+The general projection still uses the GLOBAL-history rule; the all-O/
+component structural square already exists. Full (5.14)/(5.59), P5.16
+and Theorem 1 are not closed. Preserve protected edits and worker worktrees.
+Same active ten-minute heartbeat; local commits only, no new push.
+
+## Previous operational frontier: C502 (2026-09-17)
+
 C502 starts from verified C501 `9e3f8f3`. Full physical owner line
 coverage is now PROVED, not just root coverage: the literal existing line
 embedding is surjective, both complete physical label sets agree, and the
@@ -36,7 +65,7 @@ P5.16 and Theorem 1 remain open. Preserve the protected work-split edit
 and external worktrees. Same active ten-minute heartbeat; local commits,
 no new push.
 
-## Previous operational frontier: C501 (2026-09-17)
+## Historical operational frontier: C501 (2026-09-17)
 
 C501 starts from verified C500 `2dcfb486`. Actual physical owner
 root lines now correspond exactly to surviving original external roots,
