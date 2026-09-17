@@ -37287,6 +37287,209 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 494: actual selection, six forbidden clauses and AL-prime under carrier renaming (2026-09-16)
+
+Base: verified C493 `a8bc4db95386e0c382813aa7c97f057e4d9f27e5`.
+Nine modules prove the actual algorithmic transport under the SAME primitive
+ordered CarrierIso. Source and target selections, ranges, forbidden sets
+and discarded regions remain independently defined; none is replaced by
+the image of the other and no algorithm-alignment conclusion is assumed.
+
+Source: COMPLETE Definition 5.7 / Proposition 5.10, printed pages 41--47,
+including both selection cases, all six forbidden clauses and equations
+(5.21)--(5.22), (5.27)--(5.29). Full-context reads and visual page checks
+retain original ordered edges, root labels, cutoff ranks and strict
+comparisons. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Parent candidates use the actual graph, exact distance layers and literal
+edge membership. Every target predecessor and least-parent competitor is
+decoded through the primitive equivalences. The discovery relation follows
+from distance and edge order; discoveryIndex equality follows an exact
+non-root predecessor-fiber cardinality equivalence. The existing truncated
+vertex sets, both SelectedByRoot branches and actual selected edge sets
+then commute, with every target root and cluster witness covered.
+
+The entire input powerset and output selectionRange are compared using
+an explicit inverse on ALL finite edge sets. Every target input is decoded
+to a genuine source input; proved selection transport identifies its output.
+The exact SelectionForest equivalence has forward and inverse raw-edge
+readers and the actual rootedPi square on its original powerset domain.
+There is no extra range-inhabitant, forest, capacity or closure assumption.
+
+Actual distance layers, all-root unions and before/through operated regions
+transport with ALL roots preserved, including repeated component owners.
+Clauses (1)--(4) preserve their actual endpoints, leader/layer conditions,
+nonmembership, every uniqueness competitor and every outside-root test.
+The complete ForbiddenCase2Data maps field by field: original stopping
+root, last cluster and last parent use their exact maps, while q0, capacity,
+rank cutoff and 2 <= Lambda remain unchanged. Clause (6) preserves its
+outside condition and all three alternatives. Clause (5) uses the actual
+mapped through-region. Both complete ForbiddenRegime constructors and all
+six IsForbidden clauses give the literal ambient-E forbiddenSet equality.
+
+The independently defined discarded complement and both endpoint witnesses
+give exact discardedInternalEdges transport. The EXISTING AL and AL-prime
+definitions then yield membership equivalences, finite-set map identities
+and a literal AL-prime edge-subtype equivalence with its exact value reader.
+These results concern the TRANSPORTED source regime, not equality with an
+independently chosen target selectionForestRegime witness. That remaining
+deterministic-boundary/choice bridge is explicitly outside this checkpoint.
+
+Frozen production modules: C1495 and C1497 are byte-identical promotions.
+The other seven modules change ONLY imports from the named ignored drafts
+to the corresponding production paths; theorem statements and bodies match.
+
+- `Boltzmann/Combinatorics/RootedPenroseCarrierParents.lean`: 131 lines / 7083 bytes; 4 public declarations.
+  Production SHA256 `8dfc3ea87818f1c700e5a4fa61c33cfee4e7ae3f7b7ac97b8a76ec97ef79600b`.
+  Final scratch C1495 SHA256 `8dfc3ea87818f1c700e5a4fa61c33cfee4e7ae3f7b7ac97b8a76ec97ef79600b`.
+- `Boltzmann/Combinatorics/RootedPenroseCarrierSelection.lean`: 151 lines / 7838 bytes; 6 public declarations.
+  Production SHA256 `338e1e89022e0c787b2b5c30a797e832ae21f72d08d12d99e9e1fe35ef0d5e9c`.
+  Final scratch C1496 SHA256 `3501095079eeec611d047f8449198fee1ddaa6d02496b4766dad96578faf42ce`.
+- `Boltzmann/Combinatorics/RootedPenroseCarrierRegions.lean`: 155 lines / 7367 bytes; 10 public declarations.
+  Production SHA256 `378f2763c811064aabf9d35b8634dbe2998a69b1730c1ad014406011a79ca930`.
+  Final scratch C1497 SHA256 `378f2763c811064aabf9d35b8634dbe2998a69b1730c1ad014406011a79ca930`.
+- `Boltzmann/Combinatorics/RootedPenroseCarrierForbiddenClauses.lean`: 171 lines / 10103 bytes; 4 public declarations.
+  Production SHA256 `04af36b60ac0f6097844150c45923c9b10f9a74674a28d405dfb6ef174877e42`.
+  Final scratch C1498 SHA256 `c5d5fea951db053174b59e563e08b1f6be46132d326aed2eae7b47ec5d809bf5`.
+- `Boltzmann/Combinatorics/RootedPenroseCarrierForest.lean`: 184 lines / 8868 bytes; 16 public declarations.
+  Production SHA256 `a360a4c8a3efcde8d8bb18beb0f23b7b83bc799bf349920e2022b70f370c0aaa`.
+  Final scratch C1499 SHA256 `b5f7eaa32ecc468395a34ef8a659f95c235c67f4532c8f266b056a328ce1ec7f`.
+- `Boltzmann/Combinatorics/RootedPenroseCarrierCase2.lean`: 103 lines / 5403 bytes; 5 public declarations.
+  Production SHA256 `d3370d63b813b5c43bd663dc2396b05f87004128987aa14990a9154d5c36228a`.
+  Final scratch C1500 SHA256 `d9345d3691f3387ab91bdb38e734f21327105eedd19b6cf79c4b9da759e5f915`.
+- `Boltzmann/Combinatorics/RootedPenroseCarrierForbidden.lean`: 96 lines / 4721 bytes; 5 public declarations.
+  Production SHA256 `bd12617f193919d3b177ec51bf6fbe112a9b435bf330d731a6a9dfa5fb38c970`.
+  Final scratch C1501 SHA256 `6a01d15e2d4c36fcc52b9356efb9789a8fef7191285abad8320564160cb25604`.
+- `Boltzmann/Combinatorics/RootedPenroseCarrierDiscarded.lean`: 99 lines / 4958 bytes; 6 public declarations.
+  Production SHA256 `f5475ae134c8e7dc8ead1507431c0aecefecb633fbb954e1af7dac3fa5d72f76`.
+  Final scratch C1502 SHA256 `6f0472696227fa4c030a90b61d29adb3d24464ab4ce46eb070022928018f4ed0`.
+- `Boltzmann/Combinatorics/RootedPenroseCarrierAllowed.lean`: 107 lines / 5718 bytes; 6 public declarations.
+  Production SHA256 `4388d5b2b109533ff9e384b1cad20214240b4cc4d682af3c4ed2b8a63fd26d2e`.
+  Final scratch C1503 SHA256 `f2f0b46f76cf91b9f9c5e6b8495f40d1b1471623d518dbd6742ecb44657aaecd`.
+
+Total: 1197 production lines / 62059 bytes; 62 source-level public
+declarations (six definitions, 56 theorems), one private region-membership
+helper. Exact names appended once in source order to BOTH registries:
+
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.isParentCandidate_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.parentCandidates_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.isChosenParentEdge_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.discoveryPrecedes_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.discoveryIndex_eq`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_truncatedRootComponentVertices_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.truncatedRootComponentVertices_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.selectedByRoot_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_selection_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.selection_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_rootLayerVertices_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.rootLayerVertices_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.edgeJoins_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.joinsLayerToCluster_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_rootedComponentUnion_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_componentsBefore_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_componentsThrough_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.rootedComponentUnion_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.componentsBefore_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.componentsThrough_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.forbiddenClause1Within_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.forbiddenClause2Within_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.forbiddenClause3Within_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.forbiddenClause4_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.edgeFinsetEquiv`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.edgeFinsetEquiv_apply`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.unmapEdges`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_unmapEdges_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.unmapEdges_mapEdges`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mapEdges_unmapEdges`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mapEdges_subset_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_powerset_mapEdges_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_selectionRange_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_selectionRange_iff_source`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.selectionRange_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.selectionForestEquiv`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.selectionForestEquiv_val`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.selectionForestEquiv_symm_val`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.selectionForestEquiv_mem_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.selectionForestEquiv_rootedPi_of_mem`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mapForbiddenCase2Data`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mapForbiddenCase2Data_r0`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mapForbiddenCase2Data_lastCluster`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mapForbiddenCase2Data_o0`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.forbiddenClause6_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.forbiddenClause5_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mapForbiddenRegime`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.isForbidden_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_forbiddenSet_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.forbiddenSet_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_discardedClusters_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.discardedClusters_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.edgeInternalTo_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.edgeInternalTo_discardedClusters_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_discardedInternalEdges_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.discardedInternalEdges_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_penroseAllowedSet_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.penroseAllowedSet_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_penroseAllowedPrime_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.penroseAllowedPrime_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.penroseAllowedPrimeEquiv`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.penroseAllowedPrimeEquiv_val`
+
+Final individual strict runs actually reaped exit code 0:
+C1495 ROOT79083; C1496 ROOT57526; C1497 ROOT6822; C1498 ROOT26042;
+C1499 ROOT59386; C1500 ROOT17592; C1501 ROOT70814; C1502 ROOT76836;
+C1503 ROOT66373. All final individual logs were empty. The C1496 first
+attempt needed explicit ne_eq in two simp-only calls; C1497 first needed
+the existing region definitions' DecidableEq binders; C1499 and C1502
+needed unused binders narrowed, not linter suppression. No statement,
+carrier, cutoff, premise or resource limit was weakened to compile.
+
+Current C493 plus ALL nine final scratches passed the strict union audit
+(ROOT29367, actual exit code 0), printing all 62 declarations with only
+propext, Classical.choice and Quot.sound. Independent full-source/direct-API
+and final-delta QA passed for every module. Every strict run uses trust
+zero, warnings as errors, autoImplicit false and default resources.
+
+Next eliminate independently chosen regime witnesses by proving actual
+boundary/regime uniqueness, then instantiate this spine at the C493
+physical CarrierIso, including actual local selected forests and AL-prime.
+This bijective renaming retains ALL roots; it is not deletion of an earlier
+oversized component and does not close general Case-2 restriction locality.
+The capacity-zero statements compare the existing predicates only and do
+not advertise the paper algorithm at zero.
+
+Physical local-factor naturality and operators (5.14)/(5.59), P5.16,
+weighted (5.88), arbitrary-subcollection BFK, counted initial reflection
+and Theorem 1 remain open. All original physical realization and boundary
+inputs remain explicit. Preserve external worker worktrees and the
+pre-existing protected work-split edit. Same active ten-minute heartbeat;
+no new push, reset, branch deletion or duplicate automation.
+
+Production strict compilation of all nine modules and the generated
+umbrella finished with actual exit code 0 (ROOT59627, empty log), writing
+fresh oleans with trust zero, warnings as errors and autoImplicit false.
+The all-nine/current-main union audit ROOT29367 actually exited 0 and
+printed all 62 declarations using only the permitted standard axioms.
+Its log SHA256 is
+`624899938058f3dae3a66d283fd8beab726f6c37beaafbed12a828473bcba15f`.
+
+Frozen stable-index tree
+`7214c92e3d1c93b1c6e501065fc1de3733701488` passed independent immutable
+packet QA and all ten verification gates (ROOT24454, actual exit code 0):
+11416 build jobs, 2760 umbrella/import-layer modules, 2761 trust-scanned
+files, 5741 internal edges, 17888 axiom-audited declarations, 20041 blueprint
+declarations, 26 English documents, and 389 linked files / 412 local links.
+The absent Examples target was explicitly skipped, not reported as compiled.
+Generated and dependency-file cleanliness passed. Full-gate log SHA256:
+`eb0b178154226761fa70fef82a4c69b867b2450d588dee8f4af605d0b15ea744`.
+
+The post-build generated umbrella passed the same explicit strict flags
+(ROOT62311, actual exit code 0, empty log). Only these identical receipt
+paragraphs were added to the three ledgers after the frozen gate tree;
+no Lean, registry or generated artifact changed after verification.
+The protected work-split edit remains byte-identical and unstaged.
+This is a local checkpoint only; no push or external-worker mutation.
+
 ## CYCLE 493: actual ordered carriers, root leaders and graph distances (2026-09-16)
 
 Base: verified C492 `28c760f034b28b60781a701b46ac4984d50a6f8d`.
