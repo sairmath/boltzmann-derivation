@@ -34,6 +34,25 @@ on exceptional singular initial states are not a completion route.
 
 ## Active implementation sequence
 
+After pushed checkpoint `7ca0ca5`, the SAME literal raw prefix and closed
+physical maps now admit a constructed observation-layer completion. Actual
+event times determine atom layers inside the GIVEN positive terminal-band
+layer count; this does not replace the band index by a ceiling. Every
+particle line explicitly spans the observation, and the same unordered
+source link endpoints are preserved. All target well-formedness, C-kind and
+the existing atom-core realization are proved. Every field of the EXISTING
+positive-band `PrescribedTopologicalReduction` is constructed; at the same
+fixed horizon `ell * tau`, it gives an original `TopologicalReduction` and
+`CMoleculeReductionCandidate`. No physical correspondence or layer law is
+assumed as a new certificate. The old first-band zero-layer contract and
+uniqueness of arbitrary completions are NOT repaired, and the printed
+governing-rule implication and atom-count/particle-count distinction remain
+OPEN. This is genuine positive-band reduction existence, not full TeX closure.
+The four-module, 24-declaration checkpoint passes six actual-path strict
+checks, four individual real builds, exact-once registration and the
+unchanged complete gate (275.670 seconds). Immutable evidence and the exact
+source-hash/signature inventory are linked from the source/handoff record.
+
 The current continuation after `3c12563` now also constructs a genuine
 closed-horizon physical prefix: its literal atoms correspond to ALL actual
 events at or before `T`, and its maximal segments correspond to ALL original
