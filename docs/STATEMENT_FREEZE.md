@@ -23386,6 +23386,84 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 490: total PAPER multipliers on actual local component volume (2026-09-16)
+
+Base: `56db1bd97e8d067aa890243cb6e379c2f59c6f8d`, the independently
+verified C489 checkpoint. The old worker deliveries dbbb5b0 and 050b05d
+are already merged; their later proposed tasks remain undelivered.
+
+Source: COMPLETE Definition 5.7 / Proposition 5.10, printed pages 41--47,
+especially the particle-coordinate scope of (5.10)--(5.14) and (5.29);
+Definition 5.14 / Remark 5.15 and COMPLETE Proposition 5.16, pages 49--54,
+especially the actual single/residual partition and (5.58)--(5.60).
+The full context was reread, with PDF-skill visual inspection of Figure 10
+and the formulas on page 52. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+The new generic theorem descends an arbitrary predicate of the ACTUAL
+selected configuration from restrictions of full-volume AE sources to
+the selected block's OWN volume. The proof uses the inverse of the genuine
+measure-preserving split, product-AE slicing, and nonzero complementary
+volume. The latter is proved from the finite product of nonzero phase
+volumes; an empty complementary label set contributes 1, not zero.
+No predicate-measurability, positive-cardinality, fixed-complement section,
+selector, or new measure-factorization hypothesis is supplied.
+
+The concrete theorem applies this to the existing total PAPER multiplier,
+not the certified replacement. For almost every local input, ALL pairs
+of complementary configurations give the same value. Both complements
+are quantified AFTER local AE; no uncountable interchange of AE quantifiers
+is used. The actual-component consumer keeps the exact retained-component
+particle subset and its physical volume, with Hprev and part specifying
+the dependent space BEFORE AE. The existing actual component carrier
+boundary and paper O-atom indexing are constructed dependencies.
+
+The arbitrary-block helper has no dimension/epsilon restriction. The two
+PAPER consumers retain their existing d >= 2 and epsilon > 0 assumptions,
+the same full Definition53TruncatedPartialDynamicsRealization and its
+per-subset certified truncation data. Their existence is not proved here.
+Exceptional local inputs are not made pointwise regular; measurability,
+PAPER/certified equality, flow-fiber transport and physical operator or
+integral factorization are NOT consequences of this checkpoint.
+
+Frozen production file: `Boltzmann/HardSphere/PaperComponentLocalAE.lean`,
+189 lines / 10022 bytes; THREE public theorems, no definitions or private
+declarations. It is byte-identical to the final C1484 scratch, SHA256
+`1b9865ef7a7d4ddbc153eb203ad8e8bea8f351416ea542353b79f129d2466c49`.
+
+Exact declarations, appended once in source order to both registries:
+
+- `Boltzmann.HardSphere.ae_definition51PartialConfiguration_of_full_restriction`
+- `Boltzmann.HardSphere.ae_definition57ExactTotalPaperIndicatorOnParticleCoordinates_local_eq_all_complements`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.ae_retainedActualComponentPaperCoordinates_local_eq_all_complements`
+
+Verification: final scratch ROOT59523 actually reaped exit 0 with an empty
+log before this cycle. Earlier failed attempts concerned the explicit
+nonzero-volume instance, Fubini namespace, and two equal Fintype instances
+on the SAME complementary carrier. The final congrArg/Subsingleton bridge
+equates their volume presentations without changing statements or measures.
+Fresh scratch/object and COMPLETE current-main union ROOT53948 actually
+reaped exit 0; the union also audits all three declarations, using only
+propext, Classical.choice and Quot.sound. Independent full-source/API and
+final-delta reviews passed. Production strict compilation covers the new
+module, umbrella and changed axiom-audit file at trust zero, warnings as
+errors, autoImplicit false and default resources. Final immutable-index QA,
+full stable-index gates, actual reaps and log hashes belong to the commit.
+
+Next bridge the actual physical component-restriction edge order/position
+and canonical pairs, then local multiplier naturality, rather than infer
+these from C489's generic recomputed AL-prime product or this AE descent.
+The event incoming/outgoing and restriction-adapter proposals were not
+delivered in either old worker task. Preserve Section 11/12, Claude Cutting,
+Fable, all external worktrees and the protected work-split edit.
+
+Full physical (5.14)/(5.59), P5.16, weighted (5.88), general Case-2 locality,
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1 stay
+open. Original roots remain P intersect [s], not compressed initial labels.
+The same ten-minute heartbeat is unchanged. The latest user request authorizes
+GitHub synchronization after this verified local checkpoint. No branch
+deletion, usage reset, new automation or external-worker integration.
+
 ## CYCLE 489: actual component owners and recomputed local AL-prime products (2026-09-16)
 
 Base: `bdd8c8fc3956edb4f71baaabe1bb9d54cdce7a62`, after the two independently

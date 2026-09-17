@@ -1140,6 +1140,7 @@ import Boltzmann.HardSphere.ODeletionExactClusterRecollision
 import Boltzmann.HardSphere.OrdinaryLocus
 import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
 import Boltzmann.HardSphere.OriginalFlow
+import Boltzmann.HardSphere.PaperComponentLocalAE
 import Boltzmann.HardSphere.PaperOverlapTimeChoiceAE
 import Boltzmann.HardSphere.PaperOverlapTimeChoiceNonzeroRelativeVelocity
 import Boltzmann.HardSphere.PaperOverlapTimeInitialConfigurationTransport

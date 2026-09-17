@@ -7,6 +7,36 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C490 starts from verified C489 `56db1bd`. The original total PAPER
+particle-coordinate multiplier now has complement independence for
+almost every input in its OWN actual local-subset volume. The same result
+holds for every actual Definition-5.14 single/residual component, with
+Hprev and part fixing the dependent carrier before local AE, and ALL
+complementary configurations quantified afterward.
+
+The generic descent is proved through the genuine measure-preserving
+split, product-AE slicing and explicitly nonzero complementary volume,
+including the empty complement. The two Fintype presentations of that
+same finite carrier are equated explicitly; there is no replacement
+carrier, normalization or singular fixed-section AE pullback.
+PaperComponentLocalAE.lean contains three public theorems, byte-identical
+to final C1484. Fresh current-main union strict/all-public checks and
+independent complete-source QA passed. Production and stable-index gate
+receipts belong to the commit.
+
+The full truncated-dynamics realization and its certified per-subset data
+remain existing inputs. This is not representative measurability,
+PAPER/certified identification, raw flow-fiber transport, or (5.14)/(5.59).
+Next remove the genuine physical component-restriction edge-order/pair
+and local-factor naturality dependencies. Those later worker proposals
+were never delivered; old dbbb5b0/050b05d tasks are already merged.
+P5.16, weighted (5.88), general Case 2, BFK/initial reflection and Theorem 1
+remain open. Preserve all worker paths and the protected split change.
+Same ten-minute heartbeat. The latest user request authorizes GitHub sync
+after this verified local checkpoint; no reset or new task.
+
+## Historical operational frontier: C489 (2026-09-16)
+
 C489 starts from verified bdd8c8f, after BOTH confirmed old worker
 deliveries were independently merged. Three modules now construct actual
 Definition-5.14 owners from the genuine creation trace and retained
