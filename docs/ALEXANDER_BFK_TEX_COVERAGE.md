@@ -15,10 +15,20 @@ work. Source hypotheses, true phase/event carriers and incoming observation
 values must survive every bridge. Impossible total-certified realizations
 on exceptional singular initial states are not a completion route.
 
+The user's latest acceptance criterion also requires ALL Alexander inputs
+actually consumed by the Boltzmann paper to be connected. Consequently the
+older external-only exclusion of `OriginalHardSphereRegularityInput` is no
+longer a completion exemption. The proved ordinary all-real-time flow and
+quotient theorems do not themselves inhabit that old closed-null-set input.
+The exact source Proposition 1.2 interface and its intended collision
+quotient interpretation must be resolved, not marked complete by the
+narrower theorem or silently weakened.
+
 ## Statement-by-statement obligations
 
 | Supplied statement | Current evidence and exact remaining work |
 |---|---|
+| Boltzmann Proposition 1.2 ordinary Alexander consumer | The finite Euclidean all-real-time AE unique, measure-preserving physical flow and genuine quotient/local-smooth statements are proved. No inhabitant of `OriginalHardSphereRegularityInput` is constructed: its single CLOSED null exceptional-set certificate remains a separate paper-consumer obligation. Locked paper page 4 was re-read and explicitly prints this closed-set condition. Do not infer it from a conull invariant G-delta domain or claim the entire old interface is discharged. |
 | BFK Theorem 1: optional hard-sphere reflections | `PhysicalFiniteTrajectory.collisionCount_le_bFKCollisionBound` proves the physical finite-path bound without nonoverlap; `not_nonempty_infiniteCollisionSequence` excludes infinite indexed events. `BFK.exists_arbitrarily_many_zeroDeflection_contact_tags` now strictly proves that the literal non-strict algebraic contact/update rule alone allows arbitrarily many gratuitous tags with no velocity change. Genuine reflections, not these tags, are counted. The source aggregation below records the exact convention. |
 | BFK Theorem 2: cylinder billiards | Physical configuration reflections, cylinder support, actual finite path extraction, the finite bound and exclusion of infinite indexed reflections are proved. The source aggregation below separates finite paths, infinite sequences and arbitrary raw trajectories. |
 | BFK Lemma 1: common-cylinder nondegeneracy | Connected-component contraction proves `BFK.cylinder_nondegeneracy` with concrete positive constant `(2 * (N + 1)^2)^(-1)`, including empty obstacle graphs. See the source aggregation below. |
@@ -30,9 +40,32 @@ on exceptional singular initial states are not a completion route.
 | Alexander (2): E/O coincidence and operator identity | Actual E separation and ordinary realization are proved. `alexanderExtendedOriginalFlowOperatorReal_ae_eq` strictly proves the same-invariant-E signed fiber operator equals the actual backward original group pullback, zero-extended from the literal non-strict nonoverlap carrier, in ambient volume for every supported real input. No integrability premise is needed. Null images of BOTH actual maps justify the comparison. |
 | Alexander (3): E flow and signed operator semigroup | Actual reverse-word decoding, construction from the exact collision carrier, finite fibers, and the signed all-preimage semigroup have passed strict compilation. The same invariant E representative is used throughout. No summability premise is inserted. No semigroup is asserted for history-dependent truncated dynamics. |
 | Alexander (4): E/truncated transfer integral preservation | `integrable_integral_alexanderExtendedInvariantFlowOperatorReal` proves the exact signed E identity. `integrable_integral_alexanderTruncatedHistoryFlowOperatorReal` now passes strict compilation for the SAME concrete particle-count truncated representative on full ambient volume. Its actual history-sensitive recognition, countable conull coverage, disjoint measurable refinement and genuine Jacobians are proved; same-representative finite fibers and null images are consumed, not assumed. The explicit hypotheses are dimension at least two, positive diameter, `1 <= Lambda`, nonnegative time and integrability. Identifying this rule with the source C-molecule semantics remains separate. No fibers are identified merely by raw-map AE equality. |
-| Alexander (5): truncated cluster/recollision bounds | Exact physical collision-graph components satisfy both bounds by actual one-event induction. Literal source component and cluster equivalences prove C-molecule bond recollision equals collisions minus particle lines plus one, including isolated particles. `truncatedExactCluster_closed_bounds` transfers the particle cap and nonnegative source bond recollision cap for the concrete physical rule under a genuine C-molecule reduction and `1 <= Lambda`, WITHOUT terminal collision freedom. Proved global finiteness constructs a later strict observation retaining exactly the original closed events. Source history realization and the gate comparison remain. Particle count is explicit; no equality with the literal printed atom-count variant is asserted. |
+| Alexander (5): truncated cluster/recollision bounds | Exact physical collision-graph components satisfy both bounds by actual one-event induction. Literal source component and cluster equivalences prove C-molecule bond recollision equals collisions minus particle lines plus one, including isolated particles. `truncatedExactCluster_closed_bounds` transfers the particle cap and nonnegative source bond recollision cap for the concrete physical rule under a genuine C-molecule reduction and `1 <= Lambda`, WITHOUT terminal collision freedom. Proved global finiteness constructs a later strict observation retaining exactly the original closed events. For genuine reductions, the existing source particle-count gate now equals the actual history gate, and any two reductions at the same closed horizon have identical gates. Arbitrary-history reduction existence and identification with the printed source semantics remain. Particle count is explicit; no equality with the literal printed atom-count variant is asserted. |
 
 ## Active implementation sequence
+
+After pushed checkpoint `8666044`, literal complete-component line and atom
+fibers identify the EXISTING Definition 4.3 particle-count predicate with
+the graph predicate. Actual physical reductions then identify it with the
+incoming history Boolean, using constructed words and physical labels.
+Admissible collision-set discreteness supplies the comparison observation
+at a terminal collision; otherwise no shift is needed. Thus two genuine
+C-reductions at the same closed horizon have identical unordered gates,
+without a global finite-count premise or an isomorphism of all possible
+completion data. This closes predicate independence, NOT arbitrary-history
+reduction existence, the first-band contract, source prescribed parsing or
+the printed atom-count/particle-count discrepancy. The full objective remains
+OPEN. Source pages 27--36 were re-read, with visual checks of pages 28, 30
+and 35; no source convention was silently repaired.
+
+The two new source modules and both integration targets pass four unchanged-byte
+strict trust-zero, warnings-as-errors, autoImplicit-false checks. The source
+modules pass individual real builds and exact-once registration of all 15
+declarations. The unchanged complete gate passes in
+261.353 seconds, including the public axiom and blueprint audits. Immutable
+results, verbatim output and the exact signature/hash inventory are linked
+from the source/handoff record. Verification does not remove the remaining
+source-realization or closed-null-set obligations.
 
 After pushed checkpoint `7ca0ca5`, the SAME literal raw prefix and closed
 physical maps now admit a constructed observation-layer completion. Actual

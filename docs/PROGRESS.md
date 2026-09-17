@@ -1,5 +1,43 @@
 # Progress log
 
+## 2026-09-16: carrier-exact source predicates and physical gate independence
+
+Pushed checkpoint `8666044001ab67c55228860a3580db09952b6c29` completes the
+positive-band reduction construction, with both Git identities sairmath.
+The next continuation identifies actual complete-component line/atom fibers
+with collision-graph vertex/edge fibers and derives the exact source bond
+recollision excess. Both particle-count branches of the existing Definition
+4.3 gate then agree with the actual history predicate under genuine physical
+reductions. The word and labels are constructed, not assumed. The final
+same-horizon predicate-independence theorem derives its comparison observation
+from the discrete right gap of a terminal collision; otherwise it keeps the
+same time. No global finiteness or completion-isomorphism premise is added.
+Terminal collisions, time zero, unordered pairs and integer Gamma minus one
+remain explicit. Source pages 27--36 were re-read and pages 28, 30 and 35
+visually checked. Arbitrary-history reduction existence, the old first-band
+contract, source prescribed parsing and the atom/particle notation mismatch
+remain OPEN. No full paper-use or supplied-TeX closure is claimed.
+
+The user's all-paper-needed criterion also reopens the legacy ordinary
+consumer obligation previously excluded by the narrower external-only
+scope. The existing all-real-time physical flow and quotient theorems remain
+proved, but no `OriginalHardSphereRegularityInput` constructor is present.
+Locked page 4 explicitly prints the closed-null exceptional-set condition;
+the coverage ledger now tracks it. No closedness or consumer closure is
+inferred merely from the conull invariant flow theorem.
+
+Both new sources, the umbrella and the complete axiom audit pass four
+unchanged-byte strict trust-zero, warnings-as-errors, autoImplicit-false
+checks. The two individual real builds pass, and all 15 new declarations
+are registered exactly once. The unchanged full gate exits zero in 261.353
+seconds: 10,391 build jobs, 1,735 umbrella modules, 1,736 trust-scanned
+files, 3,579 internal edges, 11,170 axiom declarations and 13,323 blueprint
+declarations. Only the three permitted standard axioms occur; the absent
+optional examples target is explicitly skipped. The 346-module,
+1,945-declaration task inventory retains exact signatures and source hashes.
+Immutable evidence is linked from the source/handoff record. Full paper-use
+closure remains open and the ten-minute autonomous heartbeat remains active.
+
 ## 2026-09-16: constructed positive-band and fixed-grid physical reductions
 
 Starting from pushed checkpoint `7ca0ca5`, actual event times now determine

@@ -10,6 +10,39 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The latest all-paper-needed acceptance criterion also includes the legacy
+ordinary Alexander consumer. Locked Proposition 1.2 on page 4 explicitly
+requires a CLOSED null exceptional set. The existing proved conull invariant
+flow and quotient results are not a constructor for
+`OriginalHardSphereRegularityInput`, whose closed-null-set field remains
+open. The old narrower scope exclusion no longer exempts this interface.
+Its exact source meaning must be addressed rather than silently dropping
+closedness or relabeling the weaker aggregate as that input.
+
+The continuation after pushed `8666044` compares the original
+`Definition43ClusterGate .particleLineCount` with the actual history gate,
+not just cluster cardinalities. Literal component fibers, genuine graph
+equivalences and the source bond-rank theorem preserve collision identities
+and unordered physical labels. The final same-CLOSED-horizon comparison
+derives its incoming observation from admissible collision-set discreteness
+at a terminal event; no global finiteness, event-gap or word premise remains.
+Any two genuine C-reductions therefore have the same predicate without a
+full layer/link/lifespan isomorphism. Reduction existence is still explicit
+and must separately be constructed where used. No printed atom-count gate
+is relabeled as the particle-count gate, and no first-band oracle or
+source-prescribed parse is declared sound. Full paper-use closure remains
+OPEN. The locked source was re-read on pages 27--36 and visually checked on
+pages 28, 30 and 35 for these exact distinctions.
+
+The two-module, 15-declaration gate bridge passes four actual-path strict
+trust-zero, warnings-as-errors, autoImplicit-false checks, two individual
+real builds, exact-once registration and the unchanged complete verification gate
+(261.353 seconds). Only the three permitted standard axioms occur. The
+source/handoff and declaration records retain immutable evidence, exact
+assumptions and source hashes. These checks freeze the conditional genuine
+reduction comparison, not the separately open reduction-existence or
+closed-null consumer statements.
+
 The continuation after `7ca0ca5` constructs the EXISTING positive-band
 prescribed physical reduction and, at the same fixed grid horizon, the
 original `TopologicalReduction` and `CMoleculeReductionCandidate`. The raw

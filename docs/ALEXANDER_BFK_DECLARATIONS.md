@@ -233,6 +233,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderOriginalZeroChronology.lean` | `e883f888798697d731c87d76a965b71e4c662215265e01b676c656b2dd2a0efe` |
 | `AlexanderOriginalZeroRecognition.lean` | `fded402fb05ff5ea44b7647904ba603ad8ab3147e102abe30d8247d963a242a5` |
 | `AlexanderPhysicalBranch.lean` | `16090caa7120b816f3d69c0116873e2f4afe96adad3fa2cc05eac91bfb8ce64a` |
+| `AlexanderPhysicalReductionGate.lean` | `0c955d91ba2b0e2a462141a84235b580d08e34821a7cbe82f46ae182bdc3234a` |
 | `AlexanderPostcollisionGap.lean` | `7bce2025677c79e4620caf842b7ff24699435818dc1e427596579d7a2fb04374` |
 | `AlexanderPrefixZeroLayerObstruction.lean` | `1cb7447f3eb01e06dc0925f3502a79850513774833a27ceac6b3575d93cbedc2` |
 | `AlexanderPrescribedAtomInsertion.lean` | `4dc3d0ef253872e349aa5333caa0de19f6281ed30b52ed6833cdf790284f1277` |
@@ -311,6 +312,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderSignedTransfer.lean` | `6cc07884d2612ca9991805f4fc62d0a762959dc9c56f21636f6bd6d5d1bc3d67` |
 | `AlexanderSmoothPartialTransition.lean` | `bb8a62ace35b479c6e5e2501e9753485e66880040685681e43bb19e26b766bec` |
 | `AlexanderSourceComponentCarriers.lean` | `4d4caebe73f494dad898d844137fc4d1bde52183bb3c93a883cd846c7e945358` |
+| `AlexanderSourceComponentGate.lean` | `7ab36bf41eb00901c0ae29676ddda2345b8e32e7760109e0e441b149270e9d14` |
 | `AlexanderTerminalPieceObstruction.lean` | `bb789eaf50cb7c3a1881ebe50a566dab52723ddf3695608acd8101d9834f6b9a` |
 | `AlexanderTraversalEdgeSlots.lean` | `7cf62a7bea72ee4b4a249bb8c9b2f8be830317234529688acd6e6cc66a9971eb` |
 | `AlexanderTruncatedChronologyCover.lean` | `ccdda133cb40a50cc49017c2cf7c75660fb09bc0310dddf8cffe1c4fd236885c` |
@@ -2241,6 +2243,19 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.rawTrajectory_eq_finalFlightState` — [source](../Boltzmann/HardSphere/AlexanderPhysicalBranch.lean#L33)
 - `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.appendCollision_realizes_oneCollisionBranch` — [source](../Boltzmann/HardSphere/AlexanderPhysicalBranch.lean#L43)
 
+## AlexanderPhysicalReductionGate.lean
+
+- `Boltzmann.HardSphere.AdmissibleTrajectory.alexander_exists_incomingEventHorizon` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L37)
+- `Boltzmann.Molecule.TopologicalReduction.alexanderPositivePrefixView` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L61)
+- `Boltzmann.Molecule.TopologicalReduction.alexanderPositivePrefixView_particle` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L71)
+- `Boltzmann.Molecule.TopologicalReduction.alexander_orderedGate_iff_closedIncomingGraph` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L80)
+- `Boltzmann.Molecule.TopologicalReduction.alexander_orderedGate_iff_history` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L110)
+- `Boltzmann.Molecule.TopologicalReduction.alexander_clusterGate_iff_history` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L134)
+- `Boltzmann.Molecule.TopologicalReduction.alexander_clusterGate_iff_history_at_terminal` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L153)
+- `Boltzmann.Molecule.TopologicalReduction.alexander_clusterGate_iff_of_same_physical_events` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L169)
+- `Boltzmann.Molecule.TopologicalReduction.alexander_exists_historyGate_comparison` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L190)
+- `Boltzmann.Molecule.TopologicalReduction.alexander_clusterGate_iff_of_same_horizon` — [source](../Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean#L207)
+
 ## AlexanderPostcollisionGap.lean
 
 - `Boltzmann.HardSphere.finite_affineContactTimes_of_velocity_ne_zero` — [source](../Boltzmann/HardSphere/AlexanderPostcollisionGap.lean#L27)
@@ -2862,6 +2877,14 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.RawIncidence.alexanderDeletedClusterCAtomEquivComponentEdge` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentCarriers.lean#L134)
 - `Boltzmann.Molecule.RawIncidence.alexanderDeletedClusterCAtomEquivComponentEdge_val` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentCarriers.lean#L143)
 - `Boltzmann.Molecule.RawIncidence.alexanderDeletedCluster_component_counts` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentCarriers.lean#L150)
+
+## AlexanderSourceComponentGate.lean
+
+- `Boltzmann.Molecule.RawIncidence.alexander_componentLines_eq_clusterParticles` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentGate.lean#L36)
+- `Boltzmann.Molecule.RawIncidence.alexander_componentAtoms_eq_clusterCollisions` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentGate.lean#L47)
+- `Boltzmann.Molecule.MoleculeData.alexander_componentRecollision_eq_clusterExcess` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentGate.lean#L81)
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixView.alexander_orderedGate_iff_lineGraph` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentGate.lean#L103)
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixView.alexander_orderedGate_iff_cGraph` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentGate.lean#L125)
 
 ## AlexanderTerminalPieceObstruction.lean
 
