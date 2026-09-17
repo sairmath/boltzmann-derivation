@@ -7,6 +7,37 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C512 starts from verified C511 `5c6b4ab`. Six modules now derive the
+actual original-prefix word's ENTIRE edge-time cells and whole assembled
+incoming-history continuation, then construct the EXISTING genuine
+PrescribedTopologicalReduction at the ORIGINAL tau and printed positive
+band. No ModifiedDynamicsCertificate, target geometry, source fullness
+or original upper-layer-one assumption is needed for that reduction.
+Original lowest layer one, regular WHOLE D, injective clocks, dimension
+at least two and positive epsilon/tau remain explicit.
+
+Actual piece ownership supplies the SAME original all-particle line map.
+Original fullness plus the exact retained-layer bound complete the
+UNCHANGED stronger relative certificate. At query = ell*tau the bound is
+derived from original strict D, without a supplied alignment or upper
+bound. Partial final bands legitimately use Footnote-6 min-clipping;
+failure of the legacy uncapped field is not outsideAmbient or a paper
+counterexample. No arbitrary oracle acceptance is inferred.
+
+Next: apply the supplied complete all-O deletion and exact local-clock
+rebase to genuine mixed C/O inputs, preserving original particles and
+actual retained C-atom clocks. Coordinate commutation and physical-time
+criteria are under independent draft/QA, not counted as complete.
+Full production/gate receipts are recorded in the ledgers after actual
+completion. Full paper Delta, zero-layer first band, oracle acceptance,
+full (5.14)/(5.59), P5.16, P7.5 and Theorem 1 remain open.
+
+Protected edits and external worktrees remain untouched.
+Same active ten-minute heartbeat; local commits only, no push.
+
+
+## Previous operational frontier: C511 (2026-09-17)
+
 C511 starts from verified C510 `2d14f61`. Seven modules now build the
 EXISTING original-ambient AtomSubmoleculeRealization with complete incident
 edge/port coverage and seriality reflection. Exact induced forms require
