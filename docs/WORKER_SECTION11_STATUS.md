@@ -1,6 +1,6 @@
 # Section 11 worker status
 
-## Current status: actual two-layer weighted estimates pending verification; original 11.24 open (checkpoint 069)
+## Current status: actual two-layer weighted estimates verified; original 11.24 open (checkpoint 069)
 
 ### Checkpoint 069: weighted (11.1) on the same supplied actual runs
 
@@ -52,16 +52,27 @@ same-run good and shape counters equal the same original counter. These
 arguments do not infer goodness from equality of total counts or construct
 any mapping from cardinality alone.
 
-### Checkpoint 069 validation status
+### Checkpoint 069 verification
 
-All six new production files passed `--trust=0 -DwarningAsError=true
--DautoImplicit=false` with zero diagnostics. The eleven public declarations
-are appended to both registries, preserving previous contents as prefixes.
-The full Toy inventory contains 522 modules and 2591 public names. The
-cumulative strict record covers 133 files and 481 names; all source and
-zero-diagnostic log hashes were rechecked. Independent reviews passed
-on the final hashes. Full project verification is pending on the frozen
-integration commit.
+All 6 new production files passed `--trust=0`, `-DwarningAsError=true`
+and `-DautoImplicit=false`, with zero diagnostics. Their 11 explicit public
+declarations are in both registries, whose previous contents remain exact
+prefixes. The complete Toy inventory has 522 modules and 2591 public names.
+The cumulative strict record since synchronization covers 133 files and
+481 declarations; every source and strict-log hash was rechecked.
+Two independent reviews passed on final hashes, checking all finite losses,
+ratio/capacity constants, same runs and source-reader count correspondence.
+
+Full `scripts/verify.sh` passed all ten stages on frozen integration commit
+`f1e691f0ed038fa9322aeeedeb2f2e60c49197a8` in 141.688 seconds.
+Verification log SHA256:
+`2b19c7ebebcfbdfad5db7224939b3dc8759aca6adab9290898e7b2d01864777c`.
+The audit checked 2835 Lean files, 2834 imports, 5971 internal dependency
+edges, 17964 axiom-audited declarations and 20117 blueprint declarations.
+Only Classical.choice, Quot.sound and propext occur in the audited axioms.
+The checkpoint-069 packet records commands, full inventories, independent
+reviews and verification. This verification-record commit changes only the
+status document; production and registries match the frozen verified commit.
 
 ### Scope and next source endpoint
 
