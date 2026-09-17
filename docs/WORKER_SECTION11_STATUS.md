@@ -63,7 +63,23 @@ public declarations. The new production inventory is one file and one public
 declaration. The review and strict evidence are recorded outside the worktree
 in `section11-toy-verification/checkpoint-071/`; the prior independent review
 is in `section11-toy-verification/review-fable-1124-20260917/`.
-Full frozen-integration verification is pending in this integration commit.
+Full `scripts/verify.sh` passed all ten stages on frozen integration commit
+`0df3d023bc8b5e98b6431439f596d9c82d414e06` in 106.448 seconds.
+The script's optional examples target was skipped because no Examples file
+exists. The new public declaration is included in the 17969-name axiom audit
+and the 20122-name blueprint audit. Only `Classical.choice`, `Quot.sound`,
+and `propext` occur in the audited axioms.
+
+Verification log SHA256:
+`2a7912845251e5fb592ef57476ac468a0ec33f37f14dbc60d8d3cde0cbc254ac`.
+
+Production commit: `23fd5ee3ec6857bff82464e7a6071ea739e1cd2b`.
+The current verification-record commit changes only this status document;
+production, umbrella, and both registries retain the frozen verified bytes.
+The pre-existing `docs/PAPER_TO_LEAN.md` working-tree edit is outside this
+checkpoint, remains byte-identical, and was not committed by this worker.
+This is therefore a verified production/integration checkpoint, not a claim
+that the entire shared working tree has no other worker edits.
 
 The checkpoint sections below are historical frozen records. Their earlier
 "open" wording records the original coefficient-one target at that time; the
@@ -9367,4 +9383,13 @@ Boltzmann.Molecule.MoleculeData.toyWholeAtomComponentEquiv
 Boltzmann.Molecule.MoleculeData.toyWholeAtomComponentEquiv_atom
 Boltzmann.Molecule.MoleculeData.toyWholeAtomComponentEquiv_symm_edge
 Boltzmann.Molecule.MoleculeData.toy_whole_bondComponentNumber_eq_moleculeComponent_card
+```
+
+
+### ToyLayerProposition1124Closure.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyLayerProposition1124Closure.lean) | SHA256: `422013da79a53b62eb929fa4f3739a0afa01b48067a3b62176cccb5c1c51d2d4`
+
+```text
+Boltzmann.Molecule.LabeledMolecule.toy_proposition1124_of_exactF
 ```
