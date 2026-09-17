@@ -313,6 +313,7 @@ import Boltzmann.Estimates.WeightedSpatialEssentialPreliminary
 import Boltzmann.ForMathlib.UniformIntervalPropagation
 import Boltzmann.HardSphere.AdmissibleHistoryReindex
 import Boltzmann.HardSphere.AlexanderActiveContactEnumeration
+import Boltzmann.HardSphere.AlexanderActualScatteringTails
 import Boltzmann.HardSphere.AlexanderBFKEuclideanFlow
 import Boltzmann.HardSphere.AlexanderBFKExternalEuclidean
 import Boltzmann.HardSphere.AlexanderBackwardCollision
@@ -396,6 +397,7 @@ import Boltzmann.HardSphere.AlexanderIncomingTimeSlots
 import Boltzmann.HardSphere.AlexanderInitialMaximalFlight
 import Boltzmann.HardSphere.AlexanderInitialSeed
 import Boltzmann.HardSphere.AlexanderIntegerPastCore
+import Boltzmann.HardSphere.AlexanderIntegerVelocitySeparation
 import Boltzmann.HardSphere.AlexanderInvariantQuotientFlow
 import Boltzmann.HardSphere.AlexanderInvariantQuotientGDelta
 import Boltzmann.HardSphere.AlexanderInvariantQuotientJointContinuity
@@ -601,6 +603,7 @@ import Boltzmann.HardSphere.AlexanderRegularRealization
 import Boltzmann.HardSphere.AlexanderRegularTransfer
 import Boltzmann.HardSphere.AlexanderRelativeFreeFlight
 import Boltzmann.HardSphere.AlexanderSaltationDeterminant
+import Boltzmann.HardSphere.AlexanderScatteringTailCoverage
 import Boltzmann.HardSphere.AlexanderScatteringTailDomain
 import Boltzmann.HardSphere.AlexanderScatteringTailRealization
 import Boltzmann.HardSphere.AlexanderSeparationContinuation
@@ -632,6 +635,7 @@ import Boltzmann.HardSphere.AlexanderTruncatedSignedIntegral
 import Boltzmann.HardSphere.AlexanderTruncatedUnconditionalBound
 import Boltzmann.HardSphere.AlexanderTruncatedWindowRecognition
 import Boltzmann.HardSphere.AlexanderTwoSidedRegularSet
+import Boltzmann.HardSphere.AlexanderVelocityDiagonal
 import Boltzmann.HardSphere.AlexanderVelocityReversalMeasure
 import Boltzmann.HardSphere.AlexanderWellDefinedness
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly

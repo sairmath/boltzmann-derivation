@@ -1,5 +1,43 @@
 # Progress log
 
+## 2026-09-16: conull genuine past/future scattering coverage
+
+Starting from pushed checkpoint `c29b1f8ebc3b4ea121db313a114ccce481cc2517`,
+the next continuation removes the proposed tail-coverage assumptions.
+Positive-dimensional velocity singletons, Fubini and actual coordinate
+splitting prove nullity of every distinct-pair equal-velocity diagonal.
+The proved real-time physical volume law gives separation at each integer
+time; a countable intersection and actual original uniqueness choose one
+conull source set before quantifying over all original real-time paths.
+
+The physical BFK theorem derives finite actual collision times, hence one
+positive integer `n` with every event strictly in `(-n,n)`. Actual original
+free-flight and contact laws identify the state at `n` with the future
+tail domain and the velocity reversal at `-n` with that SAME domain for
+the event-free past. Neither endpoint freedom nor velocity nondegeneracy
+nor a tail certificate is supplied at the final AE interface. Both the
+constructed flow and arbitrary original paths through the common AE set
+are covered. Nondegenerate past/future-tail coverage is thereby addressed.
+
+This does not supply `OriginalHardSphereRegularityInput`: genuine local
+collision-chart gluing and a global open invariant regular carrier with
+closed-null complement remain to be proved. Open preimages are not inferred
+from AE measurability. Source C-reduction, first-band and printed governing
+semantics remain separate obligations. Full closure and the heartbeat remain
+active; no completed source theorem is weakened or replaced by a new input.
+
+All four new sources, the umbrella and the complete axiom audit pass six
+unchanged-byte actual-path checks with trust zero, warnings as errors and
+autoImplicit false. The four individual real builds pass. Exact-once registry
+audits pass for all 16 new declarations; the task inventory now contains
+352 modules and 1,972 public declarations with source hashes and signatures.
+The unchanged full verification gate passes in 472.368 seconds: 10,397 build
+jobs, 1,741 umbrella modules, 1,742 trust-scanned files, 3,592 internal edges,
+11,197 axiom declarations and 13,350 blueprint declarations. Only the three
+permitted standard axioms occur; the absent optional examples target is
+explicitly skipped. Immutable evidence is linked in the source/handoff
+record. Locked sources and protected parallel work remain unchanged.
+
 ## 2026-09-16: open infinite-future cells and constructed original free tails
 
 Starting from pushed checkpoint `d57c2a578a9ffc40352075ee0a3a46c03b6121dc`,

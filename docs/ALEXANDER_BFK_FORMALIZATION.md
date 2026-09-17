@@ -21,6 +21,94 @@ That exact remaining consumer obligation is now explicit in the coverage
 ledger, alongside the prescribed/truncated source-semantic obligations.
 No closure claim or interface weakening follows from this audit.
 
+### Conull actual past/future scattering coverage after `c29b1f8`
+
+The open-tail checkpoint is committed and pushed as
+`c29b1f8ebc3b4ea121db313a114ccce481cc2517`, with author and committer both
+`sairmath <math@sair.foundation>`. The next continuation supplies the
+previously missing CONULL coverage by genuine nondegenerate tails, rather
+than assuming that almost every trajectory enters an open tail cell.
+
+`AlexanderVelocityDiagonal` proves nullity of a fixed velocity in full
+one-particle phase volume in positive dimension. Genuine Fubini and the
+volume-preserving particle-coordinate split give nullity of the equality
+diagonal of each distinct original pair. One full-measure configuration set
+therefore separates all actual particle velocities. No time parameter or
+physical trajectory certificate is hidden in this elementary nullity fact.
+
+`AlexanderIntegerVelocitySeparation` uses the PROVED actual real-time volume
+law on the literal nonoverlap-restricted measure. Pullback at each fixed
+time, followed by a COUNTABLE intersection over all integers, separates
+velocities simultaneously at positive, zero and negative integer times.
+It does not claim separation at every real time. Genuine original-path
+uniqueness transfers the same conclusion to every original real-time path
+through almost every physical initial state, with the AE set chosen first.
+The representative's stationary exceptional fallback is not certified.
+
+`AlexanderActualScatteringTails` integrates the actual original equations
+on closed event-free REAL intervals, retaining negative clocks and the
+zero-length case. Exact translated collision correspondences preserve
+physical labels, normals and incoming values. The original contact trigger
+turns nonoverlap into strict separation at a noncollision state. These
+facts identify an actual event-free future with the existing open tail
+domain. For the past, velocities are reversed ONLY on the event-free past
+half-line with a noncollisional origin; no naive reflection of collision
+endpoint values or global time-reversal certificate is assumed.
+
+`AlexanderScatteringTailCoverage` derives finite actual real collision times
+from the existing physical BFK theorem. Their two bounds give one positive
+integer `n` with EVERY actual collision strictly between `-n` and `n`,
+including the empty event case. The integer velocity theorem then proves
+that the actual state at `n`, and the velocity reversal of the actual state
+at `-n`, belong to the SAME geometric tail domain. Both event-free endpoints
+and both tails are DERIVED, not supplied as certificate fields. The final
+theorems give this for the actual constructed flow and for every literal
+original real-time trajectory through a common conull physical initial set.
+Only `d >= 2`, positive diameter and the finite Euclidean equal-sphere
+setting remain at the AE interface. Neither collision finiteness, pairwise
+velocity separation, tail membership nor a scattering realization is an
+additional hypothesis there.
+
+This closes the conull nondegenerate past/future-tail coverage obligation
+of the proposed route. It does NOT construct a closed-null exceptional set.
+Endpoint-correct gluing through actual finite collision charts and openness
+and invariance of a full regular carrier remain unproved. In particular,
+preimages of open tail cells under the raw AE-measurable flow are not simply
+declared open; the required genuine local continuity argument is still
+separate. `OriginalHardSphereRegularityInput` remains uninhabited by this
+continuation. Source C-reduction existence, the first-band contract and
+governing-rule/count-reading correspondence remain separate open obligations.
+
+The next concrete, still UNPROVED gluing route can use the existing
+`isOpen_alexanderFreeQuotientImage` for the free tail cells and
+`continuous_alexanderFiniteWindowEvaluation` on the literal open finite-window
+domain. Those are genuine quotient-topology APIs; they do not assert raw
+phase continuity at a collision. Membership in a two-ended tail neighborhood
+must still construct every whole-real original law, retain unordered
+nonsimultaneity, and be proved invariant before a regular carrier is accepted.
+The final passage back to incoming physical representatives must establish
+the precise relative openness and measurable equivalences required by the
+existing consumer. None of these steps is supplied as a new premise.
+
+Validation is complete for this four-module continuation: all four sources,
+the umbrella and the complete axiom audit pass SIX actual-path checks with
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`, with unchanged source
+hashes. All four individual real Lake builds pass. The 16 new declarations
+are registered exactly once in each registry; the task inventory contains
+352 modules and 1,972 declarations, with linked exact signatures and hashes.
+The unchanged full `./scripts/verify.sh` exits zero in 472.368 seconds:
+10,397 build jobs, 1,741 umbrella modules, 1,742 trust-scanned files, 3,592
+internal edges, 11,197 axiom declarations and 13,350 blueprint declarations.
+Only `propext`, `Classical.choice` and `Quot.sound` occur. The absent optional
+examples target is explicitly skipped. Both locked TeX files, the verification
+script and protected parallel-work files remain unchanged. Immutable evidence
+is retained in the [six strict checks](ALEXANDER_BFK_SCATTERING_COVERAGE_STRICT.json),
+[four real builds](ALEXANDER_BFK_SCATTERING_COVERAGE_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_SCATTERING_COVERAGE_VERIFY.json) and
+[full-gate log](ALEXANDER_BFK_SCATTERING_COVERAGE_VERIFY.log).
+These checks certify the stated tail coverage, not the remaining closed-null
+or source-rule obligations.
+
 ### Open whole-future scattering-tail cells after `d57c2a5`
 
 The source-component predicate bridge is committed and pushed as
