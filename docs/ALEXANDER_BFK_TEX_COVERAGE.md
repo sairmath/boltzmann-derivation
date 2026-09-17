@@ -43,6 +43,36 @@ truncated source correspondence still prevents full supplied-TeX completion.
 
 ## Active implementation sequence
 
+After pushed checkpoint `e40aaf8`, literal arbitrary-word incidence now has
+the COMPLETE existing `LinePathWellFormed` certificate. Actual exterior
+slots give unique line ends; descending successive visits constructs a
+full `LineTraversal` with nodup atom/edge lists and exact owned-edge coverage.
+Vacant particles keep their own singleton empty edge. No source molecule,
+well-formedness or path certificate is assumed.
+
+An actual exact backward word also gives a genuinely strictly time-ordered
+equivalence from literal chronological positions to all STRICT incoming
+collision events. Ordered physical pairs and oriented normals are retained.
+The lifted raw-atom equivalence proves the source parent-time order from the
+already derived rank law. No equality of cardinalities supplies these maps.
+Events at zero and incoming terminal exclusion retain their exact meaning.
+
+Remaining: actual source layers, genuine maximal-piece equivalence and its
+side incidences, then full arbitrary incoming-history reduction. The event
+equivalence alone is not a maximal-piece realization; existing incoming
+continuation must handle possible terminal collisions. The printed first-
+band and governing/count discrepancies are not silently repaired. Ordinary
+closed-null and actual-prescribed positive-history results stay proved.
+The source/handoff record gives precise signatures and the next assembly.
+
+This checkpoint adds three modules and 19 public declarations, each
+registered exactly once. Five actual-path trust-zero, warnings-as-errors,
+auto-implicit-disabled checks and three real individual builds pass. The
+unchanged full gate exits zero in 242.836 seconds, with 10,433 build jobs,
+11,419 axiom declarations and 13,572 blueprint declarations. Only the
+permitted foundational axioms occur. Exact hashes and immutable verification
+evidence are linked in the source record; all-history reduction remains OPEN.
+
 After pushed checkpoint `85b6f40`, the source-incidence construction now
 starts from an arbitrary finite collision word, with NO supplied molecule
 or prescribed parse. Literal reversed-list positions, all original physical
