@@ -1,0 +1,126 @@
+# Project status and integration boundary (2026-09-17)
+
+This is a dependency-based status snapshot, not a completion percentage.
+Line counts, declaration counts, page mentions and the number of commits
+do not measure closure of the paper.
+
+## Main checkpoints and this integration
+
+- Previously verified main C522: `96e8dc6adc91616e15953491e6139ae82410cbe2`,
+  pushed to origin/main during this integration.
+- Verified and pushed C523: `4b18af122aff786b8f486dcfd375d9bcdd36c908`,
+  proving actual post-head assembled-trajectory continuation on the original clock.
+- Compact-transfer worker `a247ac6a809f28590aaccf8c7e142156f3a66637` is
+  included through merge C518 `60b214e02988b1d21598705948347951c3d7afb5`.
+- The Section 11 delivery is integrated as its full dependency branch,
+  through `dc2060397aa6ad1f0af78e7ba20b5fdbf65b7942`. The new theorem was
+  already committed at `23fd5ee3ec6857bff82464e7a6071ea739e1cd2b`;
+  `0df3d023` registered it and `7b36b324` recorded verified evidence.
+  The final document-only commit corrects the scope of its paper mapping.
+- Relative to the common integration base `2511e59d`, that worker delivers
+  139 new Lean modules and 487 additional public declarations. The existing
+  ToyGoodness change is documentation-only. Both registries retain the
+  semantic union, and the umbrella is regenerated rather than hand-merged.
+- The Chinese review response outside the repository, ignored scratch,
+  local logs and the unrelated PARALLEL_WORK_SPLIT working-tree edit are not
+  included in the merge.
+
+## What the Section 11 result proves
+
+[The quantitative theorem](../Boltzmann/Molecule/Cutting/ToyLayerProposition1124Closure.lean)
+uses the original successive maxima of (11.20), exact-F membership,
+fullness, empty initial links, layer forests, the displayed numerical
+conditions and zero exceptional components. For ONE subset P of original
+cross bonds it proves the structural conclusions, genuine distinct partner
+witnesses within the same lower component, and
+
+```text
+(C - 2 * C'^ell) * rho'' < C * |P|,
+4 * C'^ell <= C -> rho'' < 2 * |P|.
+```
+
+It introduces no upper-atom coverage premise. It does not prove the printed
+coefficient-one lower bound. The path candidate refutes that assertion in
+the audited finite-incidence interface; it is not a counterexample
+discharging the complete printed source context. Its existing physical
+realization results should not be confused with a proof of every remaining
+unsplit-Q/prescribed-flow/nonzero-integral condition.
+
+Definition 12.12 changes the counted source set, and Proposition 12.15(3c)
+concerns the actual Option-1 output, different regions, rho-triple-prime
+divided by four, and a degree-three alternative. The toy theorem does not
+close that full proposition. The worker also supplies actual-cut and
+weighted-gain endpoints for the four special two-layer models, with their
+explicit model and goodness hypotheses. These are not a proof that every
+general multilayer input satisfies one of those endpoint hypotheses.
+
+## Current dependency frontier
+
+| Workstream | Established progress | Still required for the full derivation |
+|---|---|---|
+| Definition 7.3 / Proposition 7.5 | Regular residual-Dirac compact-test integrability and coordinate transfer; original-volume compact approximants; local finiteness, regularity, uniqueness and restriction to the literal strict time domain | Noncompact source-input integrability, the physical prescription/event identity, unrestricted Delta and arbitrary fixed-end interfaces |
+| Actual head removal | Literal strict time-prefix/gate transport and post-head assembled-trajectory equality on the original clock | Governing-flow continuation and the complete physical indicator recursion; ignored collision/regularity drafts are not delivered results |
+| Section 5 / Proposition 3.25 | Extensive actual carrier, measure, orbit, component and factorization bridges | Full remaining P5.16/weighted (5.88) identities and their exact class-sum/source integration |
+| Sections 8--9 | Genuine cut-state regularity, degree/fixed-end identities and source-support goodness preservation | Complete general elementary-piece integral/gain chain and Proposition 9.7 |
+| Section 10 | Long independent structural task already assigned | Actual initial-link normalization/counts and structural adapters; physical P10.4(2) stays a separate dependency |
+| Sections 11--13 | Reviewed toy actual-cut and quantitative selection results; separate Section-12 worker branch exists | Full general reduction, exceptional components, fixed ends and general cutting/quantitative-gain integration; worker branches are not automatically verified main results |
+| Proposition 7.2 | Corrected finite-root-fiber injections and finite size/rho sum bounds | Quantitative uniform counting and its faithful real-scale/small-epsilon bridge remain conditional |
+| Sections 14--15 | Substantial Boltzmann solution/norm groundwork and exact numerical collision-bound formulas | General tree-cancellation/comparison estimates and the P15.2 to P15.1 to P6.3 chain |
+| Main estimates and Theorem 1 | Concrete classical target, exact normalization/representative and integrability bridges, conditional reductions | General estimates 6.1--6.3 and the final correlation-error bound; the actual Theorem-1 conclusion is not constructed |
+
+The numerical-estimate records in
+[the representation-neutral interface](../Boltzmann/Estimates/Proposition325RepresentationNeutralMainEstimates.lean)
+still carry the principal bounds as fields. Partial cases and adapters must
+not be counted as the general bounds. The actual classical target remains
+[TheoremOneClassicalConclusionAtRate](../Boltzmann/Main/TheoremOneClassicalStatement.lean);
+the implication theorems there package a supplied proof rather than provide it.
+
+The local classical-solution constructor still has a `LatticeBallsCover d`
+hypothesis. The current literal cover satisfies
+`LatticeBallsCover d <-> d <= 4`; this route alone therefore does not cover
+the full paper range d >= 2. A source-faithful all-dimension route is still
+needed where that cover is used.
+
+## Existing ownership and GitHub handoff
+
+Repository: https://github.com/sairmath/boltzmann-derivation
+
+The existing Section-10 owner continues the
+[long-horizon structural assignment](WORKER_SECTION10_STRUCTURAL_HANDOFF.md).
+This publishes the already assigned work, not a second dispatch.
+General cutting/UD work and the toy work retain their existing owners.
+Claude's Section-12 tip `a2156fd7fe09b1cc2ffdc30193df6517016813db` is not
+an ancestor of the reviewed main baseline; this integration does not merge it.
+Codex retains the analytic/physical bridges and main integration.
+
+The remote branch `milestone/formalize-alexander-bfk-inputs` was observed at
+`eddcda42`. Its new work has not been reviewed or merged in this integration
+and is not counted as established main progress. No extra remote branch is
+silently merged merely because it exists.
+
+Future handoffs should cite the repository URL, a verified base commit,
+repository-relative owned paths, a concrete endpoint and verification gates.
+Do not send a remote worker only a local worktree path.
+
+## Integration verification
+
+Fresh merged-main verification ROOT28739 actually exited zero for the
+unmodified ten-stage script and subsequent strict compilation of the new
+quantitative theorem and regenerated umbrella. Both strict commands used
+`--trust=0 -DwarningAsError=true -DautoImplicit=false` and produced no output.
+The intended index was `dfc5bab44338cf6463ce7d075b81c80c61954361`;
+later receipt changes are documentation-only.
+
+The complete checks covered 11,691 build jobs, 3,035 modules, 3,036 Lean
+files, 6,418 internal edges, 18,762 axiom-audited declarations and 20,915
+blueprint declarations. Only propext, Classical.choice and Quot.sound occur.
+English documentation and link checks passed; the existing script explicitly
+skipped the absent Examples target. The gate-log SHA256 is
+`a51d31f2d4d4fb2ef8eea037890c2eb71a059d71c40804ff5e5b6635d55dd9c6`.
+
+An earlier memory-contended root build was deliberately interrupted, not
+counted as a gate pass. An independently audited matching Cutting-only
+worker cache was then reused without deletion or trace rewriting, followed
+by the fresh original checks above. Other workers were not interrupted.
+The detailed C524 ledger records that distinction; cache reuse itself is
+not proof-verification evidence.

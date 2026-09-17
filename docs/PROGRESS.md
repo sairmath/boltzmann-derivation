@@ -1,5 +1,90 @@
 # Progress log
 
+## C524: Integrate quantitative Section 11 and actual toy executions (2026-09-17)
+
+Main parent: verified C523 `4b18af12`.
+Worker tip: `dc2060397aa6ad1f0af78e7ba20b5fdbf65b7942`;
+common base: `2511e59d7c4d0dabbf0b4bfc1e015ef85a3c968e`.
+The final theorem was already committed in `23fd5ee3`, registered in
+`0df3d023` and verified in `7b36b324`. Only the shared crosswalk was
+still dirty; its scoped correction is the document-only `dc206039`.
+
+The full dependency branch adds 139 Lean modules and 487 public declarations.
+The existing ToyGoodness edit changes documentation only. All 140 incoming
+Lean blobs remain byte-identical; their sorted SHA256 manifest hashes to
+`129a3f0a4444bc5d6ba26dceaf6e760ea4b1a476b49fa668b637b9a861d931a5`.
+The new quantitative wrapper has SHA256
+`422013da79a53b62eb929fa4f3739a0afa01b48067a3b62176cccb5c1c51d2d4`.
+The two registry conflicts retain the exact unique union, including the
+earlier inserted refinement-entry theorem, not merely the appended tail.
+The umbrella was regenerated and contains 3035 modules. The worker's
+527-source manifest and prior strict/full-gate records were independently
+checked. One inherited trailing space in ToyCutModelIWeightedSource is
+preserved to keep all source blobs identical; it is not a verification
+failure or a semantic change.
+
+Locked source: Section 11, especially complete printed pages 99--100 and
+120--123, including Definition 11.23, (11.20), Proposition 11.24 and
+Figure 40. The Section-12 comparison was checked against complete printed
+pages 142--149, Definition 12.12, Option 1 and Proposition 12.15(3c).
+The PDF SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Boltzmann.Molecule.LabeledMolecule.toy_proposition1124_of_exactF`
+packages genuine structural conclusions and one original cross-bond subset
+with distinct partners. At the actual successive maxima it proves
+`(C - 2 C'^ell) rho'' < C |P|`; the half bound requires
+`4 C'^ell <= C`. Exact-F, fullness, empty initial links, layer forests,
+numerical conditions and zero exceptional components remain explicit.
+No upper-atom coverage premise is added.
+
+This is NOT the printed coefficient-one conclusion or the full P12.15(3c).
+The finite-incidence counterexample does not discharge the complete
+printed physical-source context. Section 12 changes source carriers,
+regions, counts and the degree-three alternative; S2 is already disjoint
+from S1 and S3 pruning loses at most |S1| in partners.
+The worker also supplies actual-cut and weighted-gain endpoints for the
+four special toy models, with their explicit model/goodness inputs.
+General multilayer reduction, P9.7, P7.5, weighted (5.88), estimates
+6.1--6.3 and Theorem 1 are not closed by this integration.
+
+The new PROJECT_STATUS_20260917 document records the dependency frontier.
+The existing Section-10 assignment is published as a GitHub-portable
+handoff, without a second dispatch or any ownership change. Unrelated
+PARALLEL_WORK_SPLIT changes, ignored drafts, local logs and the external
+Chinese review response remain excluded. The user explicitly authorized
+main synchronization.
+
+Merged-main verification completed on intended-index tree
+`dfc5bab44338cf6463ce7d075b81c80c61954361`. ROOT28739 exited ZERO
+for the unmodified full verification script, followed by the quantitative
+closure module and the regenerated umbrella, both compiled with
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+The ten stages passed: 11,691 build jobs, 3,035 imported modules, 3,036
+trust-scanned Lean files, 6,418 internal edges, 18,762 axiom-audited public
+declarations and 20,915 blueprint declarations. Only propext,
+Classical.choice and Quot.sound occur. The English check covered 29 files;
+the link check covered 398 files and 563 local links. The absent Examples
+target was explicitly skipped by the existing script. The complete gate
+log SHA256 is
+`a51d31f2d4d4fb2ef8eea037890c2eb71a059d71c40804ff5e5b6635d55dd9c6`.
+Both strict compilation logs are empty and their actual exits were ZERO.
+
+The first healthy but memory-contended build ROOT7040 was intentionally
+interrupted and reaped with exit 143, not counted as successful verification.
+Only its own process group was stopped; other workers were not interrupted.
+A read-only independent cache audit established exact equality of all 547
+Cutting sources and their 1,007-module local import closure, matching
+toolchain/configuration/package inputs and complete consistent artifacts.
+Only those Cutting build-cache subtrees were copied from the verified worker,
+without deletion or trace/hash rewriting. No source, external package,
+umbrella or non-Cutting artifact was copied. The fresh unmodified Lake
+build validated dependencies; the fresh full gates and trust-zero runs,
+not cache reuse itself, supply the merged-main verification evidence.
+Final receipt changes are documentation-only; sources and registries remain
+frozen to the verified index.
+
+
 ## C523: Actual post-head trajectory continuation (2026-09-17)
 
 Base: verified C522 `96e8dc6adc91616e15953491e6139ae82410cbe2`.
