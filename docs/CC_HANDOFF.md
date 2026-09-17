@@ -7,6 +7,43 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C491 starts from verified C490 `2e616b9`. Three modules bridge the actual
+component restriction's raw edge serial order, exact predecessor fibers,
+edge positions, ALL possible cross-component pairs and the paper's four
+physical order-key coordinates. Both raw endpoints are decoded literally.
+A proper restriction retains sparse original labels; explicit full-base
+identity bridges connect its generalized carrier/key to the existing API.
+
+The actual canonical consumers construct their restriction and inherited
+label map; no extra coverage, alignment or order-preservation premise is
+added. Twenty-four public declarations, including the carrier abbrev, are
+registered exactly. Independent source/API QA and final scratch/complete
+current-main union checks passed at default resources. Production and
+stable-index gate receipts belong to the commit.
+
+Next supply exact external-root transport: retained original labels
+P intersect [s], not intrinsic root lines or a new [s_local]. C1488 is
+an independent ignored draft, not part of this checkpoint. Then connect
+the physical graph/root/order adapter to existing local selected-regime
+and AL-prime results and prove actual local-factor naturality.
+
+No physical multiplier/operator (5.14)/(5.59), P5.16, weighted (5.88),
+general Case 2, BFK/initial reflection or Theorem 1 is closed. All earlier
+physical realization and boundary inputs stay explicit. Preserve external
+worker worktrees and the protected work-split change. The original
+ten-minute heartbeat is ACTIVE again on the user's resume request, without
+a duplicate. Prior GitHub synchronization is complete; this cycle is local
+only, with no new push, reset or branch deletion.
+
+C491 verification is COMPLETE: full stable-index ten-gate ROOT55410 and
+after-build strict umbrella ROOT38237 actually reaped exit 0. Counts are
+2744 modules / 17753 audited public declarations / 19906 blueprint names.
+Frozen source hashes and full receipts are in the three C491 ledgers.
+Independent immutable-packet QA passed; only this receipt and ledger
+receipt suffixes changed after the gate freeze. No broader closure claim.
+
+## Historical operational frontier: C490 (2026-09-16)
+
 C490 starts from verified C489 `56db1bd`. The original total PAPER
 particle-coordinate multiplier now has complement independence for
 almost every input in its OWN actual local-subset volume. The same result
