@@ -1,5 +1,39 @@
 # Progress log
 
+## 2026-09-17: source-incidence construction from arbitrary collision words
+
+Starting from pushed `85b6f401dd6230d357b2896c7b55a283044206de`, five modules
+construct literal raw molecule carriers from any finite collision word,
+without an ambient molecule, its well-formedness or a prescribed parse.
+Repeated event pairs remain distinct atoms. Every physical particle retains
+its own complete ordered gap carrier, including a separate empty edge on
+each vacant particle. Actual local visits and temporal sides determine ports.
+
+Exact atom-side fibers and adjacent-gap arithmetic prove every existing
+raw arity field and bond orientation. Opposite ports on the same gap give
+strict parent rank, hence derived acyclicity. Complete owned line fibers
+have explicit nodup edge and atom lists, actual serial steps and parent
+bonds between consecutive visits. These are identities and witnesses,
+not cardinality-based substitutes for physical realization.
+
+Full line-end/traversal certificates, layered well-formedness and the
+actual time/normal/maximal-piece bridge remain to be assembled. The current
+finite kernel does not claim a full arbitrary-history reduction or printed
+governing-rule equivalence. The first-band oracle and atom-count discrepancy
+remain explicit. Existing ordinary closed-null and actual-prescribed
+positive-history results remain proved; protected work and locked sources
+are unchanged. The source record gives the precise next construction.
+
+Verification: seven actual-path strict checks (five modules, umbrella,
+complete audit) and five real individual builds pass with unchanged source
+hashes. All 55 public declarations occur exactly once in both registries.
+The unchanged full gate passes in 264.525 seconds: 10,430 build jobs, 1,774
+imports, 1,775 trust-scanned files, 3,662 internal edges, 11,400 audited
+declarations and 13,553 blueprint declarations. Only `propext`,
+`Classical.choice` and `Quot.sound` occur. Optional absent examples are
+explicitly skipped. The source record links the actual strict/build/full
+evidence; full supplied-TeX completion remains OPEN.
+
 ## 2026-09-17: constructed whole-history incoming continuations
 
 Starting from pushed `5f4f66bd9b72c56cc4791f81943aa1b46967643c`, six modules

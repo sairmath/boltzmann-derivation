@@ -18,6 +18,87 @@ The continuation below constructs the unchanged ordinary consumer from a
 single explicit raw closed-null complement. The remaining prescribed/truncated
 source-semantic obligations still prevent full supplied-TeX completion.
 
+### Literal source-incidence kernel from arbitrary finite words after `85b6f40`
+
+The complete prescribed incoming-history witness checkpoint is committed
+and pushed as `85b6f401dd6230d357b2896c7b55a283044206de`. This continuation
+starts the missing source construction WITHOUT requiring an ambient molecule,
+its well-formedness or a prescribed source-atom parse.
+
+`AlexanderWordIncidence` constructs actual `RawIncidence` from ANY finite
+`List (AlexanderBackwardPair N)`. Atoms are the literal reversed-list
+positions, ordered early to late. Repeated unordered pairs are distinct
+positions. Each original physical label has its OWN line, including a
+vacant particle. Its actual participating positions are increasingly
+enumerated by a finite order isomorphism. Gap slots between successive
+visits and both exterior gaps form the edge carrier. Ports retain the
+particle, actual local visit and temporal side. Finite namings encode these
+literal carriers in the existing nominal identity types; no physical map
+or equality of segments is inferred from a cardinality calculation.
+
+`AlexanderWordAtomPorts` proves that the COMPLETE fiber on each atom side
+is exactly the two distinct participants' actual ports. It derives the
+source's two top and two bottom ports without assuming valence.
+`AlexanderWordEdgePorts` identifies internal slots as bonds, exterior
+nonempty slots as free ends, and each vacant line's unique slot as an empty
+end. Adjacent slot arithmetic proves one port on each bond side, exactly
+one at a nonempty end and none at an empty end, filling the EXISTING complete
+`ArityWellFormed` interface. Side and edge together determine a port.
+
+`AlexanderWordParentOrder` derives strict word-position order from the two
+opposite ports of the SAME actual gap on the SAME particle. Every source
+parent step has a strictly earlier child, so transitive parent cycles are
+impossible. `ParentAcyclic` is proved, not a premise inherited from another
+molecule. `AlexanderWordLineCarriers` enumerates each line's COMPLETE owned
+edge fiber without repetition and its actual visited atoms without
+repetition. It constructs the precise serial incidence at every visit and
+the oriented parent bond between adjacent visits. No connectedness or
+cardinality statement is substituted for those actual witnesses.
+
+The exact inputs of these combinatorial declarations are only finite `N`
+and the literal pair word, with each pair's two distinct ordered labels
+retained. Vacuum and one-particle words require no artificial nonemptiness
+premise. No dimension or diameter is needed for this purely finite kernel;
+the later PHYSICAL bridge must retain its actual `d >= 2`, positive diameter,
+events, times, normals and maximal-piece laws. The raw initial-link carrier
+is explicitly EMPTY: this does not claim that arbitrary source initial-link
+choices are uniquely determined by the trajectory.
+
+All five new modules, the umbrella and complete axiom audit pass SEVEN
+unchanged-byte actual-path checks with
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`. Five individual real
+Lake builds also pass. All 55 new public declarations are registered exactly
+once in both registries; the inventory now has 385 modules and 2,175
+declarations. The unchanged full `./scripts/verify.sh` exits zero in 264.525
+seconds: 10,430 build jobs, 1,774 umbrella modules, 1,775 trust-scanned files,
+3,662 internal edges, 11,400 axiom declarations and 13,553 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur.
+The absent optional examples target is explicitly skipped. Exact signatures
+and source SHA-256 hashes are in the declaration inventory. Immutable
+evidence is in the [seven strict checks](ALEXANDER_BFK_WORD_INCIDENCE_STRICT.json),
+[five real builds](ALEXANDER_BFK_WORD_INCIDENCE_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_WORD_INCIDENCE_VERIFY.json) and
+[verbatim full-gate log](ALEXANDER_BFK_WORD_INCIDENCE_VERIFY.log).
+The full-gate log SHA-256 is
+`52aec4dca9c5937e62d26f0431832a1c6824a86701f96ddf7e120ccc16978324`.
+These checks certify the finite word-incidence statements, not a completed
+physical realization or all-history semantic oracle.
+
+Current handoff: assemble `LineEndWellFormed` and the full `LineTraversal`
+from the proved exhaustive gap list, serial visits and adjacent parent
+bonds. Then derive `LinePathWellFormed`, assign actual event layers, and
+construct a carrier-exact map from reversed word POSITIONS to actual
+incoming events and maximal physical pieces. The raw incidence, arities and
+acyclicity proved here are NOT yet a layered `MoleculeData.WellFormed`, a
+genuine physical reduction, a prescribed parse, or the all-history semantic
+oracle. Once that bridge exists, reuse the proved incoming continuation to
+represent the complete original `[0,T]` history. The refuted zero-layer
+first-band oracle, printed governing-rule correspondence and the literal
+atom-count versus particle-count discrepancy remain OPEN. The ordinary
+closed-null consumer and actual-prescribed positive-history witness remain
+proved. Locked sources and protected parallel work are unchanged; full
+supplied-TeX closure is not claimed and automatic continuation stays active.
+
 ### Complete incoming history witnesses after `5f4f66b`
 
 The earlier-cut checkpoint is committed and pushed as
@@ -93,7 +174,7 @@ The full-gate log SHA-256 is
 These checks certify the displayed positive incoming-history existence
 statements, not the remaining full supplied-TeX obligations.
 
-Current handoff: next construct a source C-molecule directly from an arbitrary
+Historical checkpoint handoff: next construct a source C-molecule directly from an arbitrary
 actual finite incoming physical word, instead of requiring a source molecule
 and its prescribed parse. The literal incoming continuation and the positive
 history-witness packaging can now be reused. The existing zero-layer

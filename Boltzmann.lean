@@ -666,6 +666,11 @@ import Boltzmann.HardSphere.AlexanderTwoSidedRegularSet
 import Boltzmann.HardSphere.AlexanderVelocityDiagonal
 import Boltzmann.HardSphere.AlexanderVelocityReversalMeasure
 import Boltzmann.HardSphere.AlexanderWellDefinedness
+import Boltzmann.HardSphere.AlexanderWordAtomPorts
+import Boltzmann.HardSphere.AlexanderWordEdgePorts
+import Boltzmann.HardSphere.AlexanderWordIncidence
+import Boltzmann.HardSphere.AlexanderWordLineCarriers
+import Boltzmann.HardSphere.AlexanderWordParentOrder
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 import Boltzmann.HardSphere.BFKBoundaryStrictnessCounterexample
 import Boltzmann.HardSphere.BFKCollisionBlocks
