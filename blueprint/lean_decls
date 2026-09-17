@@ -19993,3 +19993,6 @@ Boltzmann.Molecule.RawIncidence.UpStep.toyCut_exists_mainAction
 Boltzmann.Molecule.RawIncidence.ToyUpRun.toyCut_exists_mainActions
 Boltzmann.Molecule.RawIncidence.ToyUpRun.toyCut_outputs_goodThirtyThree
 Boltzmann.Molecule.RawIncidence.ToyUpRun.toyCut_outputs_shapes
+
+Boltzmann.Molecule.RawIncidence.toyCut_binary_input_partition
+Boltzmann.Molecule.MoleculeData.toyCut_selected_input_goodness_iff_actual_two_cuts

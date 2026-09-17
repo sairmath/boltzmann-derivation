@@ -1,6 +1,54 @@
 # Section 11 worker status
 
-## Current work: actual Model I plus and UP replay (checkpoint 059 verified)
+## Current work: original Proposition 11.24 and legal input splitting
+
+The active long-running goal and the existing fifteen-minute automation now
+prioritize the original Proposition 11.24 coefficient-one bound. The target
+is the unchanged `toyConnectionCount <= toyPairedCrossBonds.card`, equivalently
+the original bond-subset statement in `ToyLayerPaperStatement.lean`. It is
+not a disjoint matching or a stronger prescribed assignment to each line.
+The goal remains open. Progress on other toy algorithms does not close it.
+
+Checkpoint 060 rechecks the original splitting scope. Definitions 8.8 and
+8.9 allow a finite indicator partition of the same Q, and Definition 9.4
+explicitly selects one sub-case. Thus the existing cell/complement split
+can be a legal operation prefix; its selected term is a legitimate selected
+current input. Requiring goodness of the whole unsplit Q, or a further
+permission for that particular split, would add a condition not printed
+there. Both branches remain in the decomposition. This does not discard
+the complementary branch or establish its goodness.
+
+The new
+[ToyCutSplittingGoodness.lean](../Boltzmann/Molecule/Cutting/ToyCutSplittingGoodness.lean)
+retains the exact partition of 1 and Q, measurability of both terms, and a
+disjoint exhaustive partition of the original reader support. It also
+connects the selected original input directly to the complete actual
+residual-only two-cut outputs, using the composed original reader and the
+existing goodness equivalence. No new line carrier or operation datatype
+is introduced. This prefix is not by itself a full elementary execution.
+
+The independent source audit found no omitted finite clause among the
+nine printed properties of Proposition 10.4 in the existing same-parameter
+candidate. In particular, size and goodness do not use different epsilons.
+The existing finite all-cross-bond deficit at the actual successive maxima
+therefore remains relevant. It is not described as a refutation of the
+complete paper: the original source-Q positivity statements retain their
+displayed source and initial-density conditions, and no nonzero associated
+integral or identification with an independently prescribed flow is claimed.
+These distinctions are not extra hypotheses of the printed combinatorial
+statement.
+
+The unresolved step is still printed page 123, the final paragraph of the
+proof: reaching another crossing line is treated as exiting the lower
+layer through a bond. Definitions 3.18--3.19 and Proposition 10.4(7) allow a
+root line to continue as a free end without an upper atom. The existing
+conditional entry-route theorem proves the counting step once genuine
+paths exist; it does not prove their existence. No upper-incidence premise
+or loss term has been inserted into the original target. General
+Proposition 10.4, including its general `NoTwoOvSegments` obligation,
+remains explicitly upstream.
+
+## Previous checkpoint: actual Model I plus and UP replay (059 verified)
 
 The user-requested single-cut, residual-only two-cut, and Model I bridge was
 verified in checkpoints 057--058. The actual line carrier consists of serial
@@ -2198,7 +2246,7 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 ## Source and explicit public declaration inventory
 
-The 468 production modules below declare 2454 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 469 production modules below declare 2456 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -3254,6 +3302,15 @@ Boltzmann.Molecule.RawIncidence.toyCutIncidence_twice_portEdge_original
 Boltzmann.Molecule.RawIncidence.toyCutIncidence_twice_previous_portForm
 Boltzmann.Molecule.RawIncidence.toyCutIncidence_twice_next_portForm
 Boltzmann.Molecule.RawIncidence.toyCutIncidence_twice_residual_portForm
+```
+
+### ToyCutSplittingGoodness.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutSplittingGoodness.lean) | SHA256: `cec2cec0bad738eefecaef7a98f49d27376729f29c29bfba758f974f874d6810`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyCut_binary_input_partition
+Boltzmann.Molecule.MoleculeData.toyCut_selected_input_goodness_iff_actual_two_cuts
 ```
 
 ### ToyCutStateFreeMap.lean
