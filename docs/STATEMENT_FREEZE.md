@@ -23386,6 +23386,153 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 497: genuine owner-local dynamical factors and exact retained regions (2026-09-17)
+
+Base: verified C496 `b70e381220456bcbad6d6db9e265e38fe09d74bb`.
+Three modules replace each original AL-prime factor by a genuine actual
+owner-component interaction expression, derive the complete finite product,
+and identify exact retained owner regions in the original base graph.
+
+Source: complete Definitions 5.1--5.3 and Remark 5.4, printed pages 37--38;
+complete Definition 5.7 / Proposition 5.10, pages 41--47, especially (5.29);
+complete Definition 5.14, Remark 5.15 and Proposition 5.16, pages 49--54.
+The complete latter context was reread, including the original quantifiers,
+(5.40)--(5.69), single/non-single partition and factorization (5.59).
+Printed page 52 / Figure 10 was visually checked. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition529ActualComponentAllowedPrimeFactor constructs, for EVERY original
+AL-prime index, an actual potential pair in its actual Definition-5.14 owner
+component. Both complete cluster-owned endpoints are recovered through the
+genuine component restriction. Local reconstructed raw edges come from the
+stored source-deleted-edge / target-edge equivalences, not line identities
+or cardinality choices. The two local clusters are proved distinct and in
+the same complete component. Public readers prove BOTH endpoint images,
+BOTH original canonically oriented base raw edges and BOTH separately stored
+reconstructed raw-edge images under the actual full reconstruction isos.
+
+The actual totalized original interaction is equivalent to existence of a
+GENUINE local fixed interaction context at these exact local edges, using the
+SAME supplied truncated dynamics and original ambient configuration. Such a
+context carries disjoint supports, BOTH full reduction witnesses (including
+absence of unexpected precollisions) and composed-trajectory admissibility.
+Existing full same-label context transport constructs contexts in both
+directions; reduction-witness independence compares independently supplied
+contexts with the boundary's chosen one. Therefore the actual original
+noninteraction factor equals one minus the local interaction-event indicator
+POINTWISE, including neutral one off either full cluster event. No context,
+event, factor-alignment, covariance or dynamical-existence premise is added.
+
+Definition529ActualComponentAllowedPrimeFactorProduct applies this proved
+factor identity to the existing exact owner partition of the ORIGINAL index
+carrier. Its complete multiplier is now a product of genuine actual local
+interaction complements, not merely renamed original factors. Every
+original AL-prime index and its owner-fiber witness are retained; empty
+fibers contribute one. No termwise equality is inferred from a product.
+This is NOT an independently selected local AL-prime boundary or (5.59).
+
+PhysicalRetainedOwnerRegion uses the EXISTING explicitly supplied
+Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink. A bare
+retained equation-(5.29) boundary does not provide its certified creation
+trace, retained restriction or literal retained-molecule equality. The link
+is NOT constructed here; its inherited factor-locality field is unused.
+The exact original base region is rootedComponentUnion INTERSECTED with
+ownedComponentRegion. Plain owner = none also tags discarded rootless
+components and therefore is NOT the physical residual region. This
+intersection excludes them while retaining the actual non-single region.
+
+The exact retained region is proved closed under ORIGINAL F connectivity.
+An explicit retained deleted-cluster reader uses the SAME retained
+restriction and creation trace to the original base C-component; its rooted
+membership and graph-owner square are proved. Finally, BOTH original
+endpoints of an actual AL-prime index lie in the region iff its stored
+Definition-5.14 owner is the specified slot. Equation (5.22) supplies
+rootedness of those endpoints; no deletion-commutation assumption or
+component-count identification is used.
+
+Frozen sources: C1513 and C1514 are byte-identical to production.
+C1516 changes ONLY its C1513 scratch import to the production path.
+
+- `Boltzmann/HardSphere/Definition529ActualComponentAllowedPrimeFactor.lean`: 344 lines / 19339 bytes.
+  Production SHA256 `f270effeaab965d91e39e08ed5ebf0f451773e0189a9a5bff765e6b8d0412b46`.
+  Final scratch SHA256 `f270effeaab965d91e39e08ed5ebf0f451773e0189a9a5bff765e6b8d0412b46`.
+- `Boltzmann/HardSphere/PhysicalRetainedOwnerRegion.lean`: 199 lines / 10553 bytes.
+  Production SHA256 `662f92428b0e56205915f7dbd34f086ddf5a5871a9dbc69ceefe9af70a67b187`.
+  Final scratch SHA256 `662f92428b0e56205915f7dbd34f086ddf5a5871a9dbc69ceefe9af70a67b187`.
+- `Boltzmann/HardSphere/Definition529ActualComponentAllowedPrimeFactorProduct.lean`: 82 lines / 3713 bytes.
+  Production SHA256 `47fd1c8d22d110212be1110d4413035292590a748d0a412fe83d9fd53b7f2fd6`.
+  Final scratch SHA256 `1090c5319f7b373751b8fd63f6725a54eb36f484a4a1386f42913aef4976bedf`.
+
+Total: 625 production lines / 33605 bytes; 15 public declarations
+(three definitions and twelve theorems), with seven private helpers
+(one definition and six theorems) excluded from the public registries.
+Exact public names appended once in source order to BOTH registries:
+
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentAllowedPrimePair`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentAllowedPrimePair_endpoints`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentAllowedPrimePair_sourceEdges`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentAllowedPrimePair_rawEdges`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentAllowedPrime_interaction_iff`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.retainedActualComponentAllowedPrime_noninteractionFactor_eq`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.retainedOwnerBaseRegion`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.mem_retainedOwnerBaseRegion_iff`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.retainedOwnerBaseRegion_closed`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.retainedClusterBaseReader`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.retainedClusterBaseReader_mem_rootedComponentUnion`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.graphComponentOwner_retainedClusterBaseReader`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.retainedClusterBaseReader_mem_region_iff`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.allowedPrime_internal_retainedOwnerBaseRegion_iff`
+- `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.allowedPrimeNoninteractionMultiplier_eq_actualComponentFactorProduct`
+
+Final C1513 strict ROOT67822 actually exited 0 with an empty log. Sequential
+C1514/C1516 strict ROOT98968 actually exited 0 with both logs empty.
+C1513's earlier failures were notation-projection parsing, extension-lemma
+inference and a semireducible component-alias rewrite. Parenthesized notation
+projections, separate ext goals and explicit composition of already proved
+component-map equalities resolve them without a statement or resource change.
+C1514's sole correction replaces two eliminated variable names by inferred
+arguments after endpoint case splitting. No failed run counts as success.
+Complete current C496 plus all three final scratches passed strict union
+ROOT84883 (actual exit 0), auditing all 15 public names with only permitted
+standard axioms. Union-log SHA256:
+`0cc9417856ecaa541a4aa843adb8ef36ce2004743b4cce9cd5b789df2a6946f9`.
+All strict checks use trust zero, warnings as errors, autoImplicit false and
+DEFAULT resources. Full-source/direct-API and final-delta reviews accompany
+the checkpoint; final immutable-packet receipts follow actual completion.
+
+Next instantiate C496's CONSTRUCTED physical local selected forest and
+actual local AL-prime at these exact retained owner regions, then connect
+its literal decoded index carrier to the original owner fibers above.
+An ignored C1517 draft is outside this freeze. The local factors just proved
+still use original AL-prime indexing, and the geometric link remains explicit.
+A sparse component is not a full [N] base with consecutive [s] roots.
+
+An independently constructed local AL-prime boundary, its selected-O/local
+forest and source-edge compatibility, associated local transport, certified
+overlap-order factorization and complete (5.14)/(5.59) remain separate.
+General Case-2 deletion locality, P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1 remain
+open. Preserve protected work-split edits and external worktrees. Same active
+ten-minute heartbeat; local-only work, no new push or duplicate automation.
+
+Production and stable-index C497 verification is COMPLETE. Strict
+production ALL THREE modules plus the umbrella, ROOT88933, actually exited
+0 with an empty log. Full gate ROOT14754 actually exited 0 at frozen tree
+`d44434f69dc173dc40f33bb99fd6c8c2d9962ad4`: 11426 build jobs,
+2770 imported modules, 2771 trust-scanned files, 5762 internal import edges,
+17940 axiom-audited public declarations, 20093 blueprint declarations,
+26 English documents and 389 documentation files / 412 local links.
+The absent Examples target was explicitly skipped by the existing gate.
+Gate-log SHA256:
+`2ec71b18a9d7158de40e1d4cb45f6d0c354a20561ad034803776d8622c05eee8`.
+
+AFTER-build strict umbrella ROOT50794 actually exited 0 with an empty log.
+Independent complete-source/direct-API, final proof-delta and immutable-packet
+reviews passed. Only three identical ledger receipt replacements follow the
+gate freeze; all production/registry/import and handoff blobs are unchanged.
+Final documentation checks and the local commit follow. Protected work-split
+edits and external worktrees are preserved; no new GitHub push is authorized.
+
 ## CYCLE 496: actual physical local forests and exact original AL-prime carriers (2026-09-16)
 
 Base: verified C495 `96543ee029a09ec6cbc35535212efa0da0c3ae64`.
