@@ -37287,6 +37287,174 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 498: actual physical local AL-prime indices, selected atoms and factors (2026-09-17)
+
+Base: verified C497 `56d85ffebf921c561a80438bb8ea94ce6235c228`.
+Five modules connect independently recomputed physical local AL-prime to
+the original owner fibers, identify actual retained O-atoms and source
+clusters, and reindex the genuine local dynamical factor product.
+
+Source context remains complete Definitions 5.1--5.3 / Remark 5.4,
+printed pages 37--38; complete Definition 5.7 / Proposition 5.10,
+pages 41--47, especially (5.22)/(5.29); complete Definition 5.14,
+Remark 5.15 and Proposition 5.16, pages 49--54, including (5.40)--(5.69).
+The complete relevant context and printed page 52 / Figure 10 were read
+in the preceding cycle of this continuous run. Locked PDF hash rechecked:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+PhysicalOwnerAllowedPrimeCarrier canonically restricts the ORIGINAL base
+C-molecule to the exact rooted-intersect-owner region. This is distinct
+from the actual retained O-joined component. Its physical local forest is
+CONSTRUCTED from the original selected forest by C496, using the already
+proved original-F closure, original Case-1 smallness and 2 <= Lambda.
+The actual local algorithm's own chosen forbidden regime defines AL-prime.
+Its literal all-pair embedding maps precisely onto the original AL-prime
+indices in the actual owner fiber. Both oriented raw edges survive; the
+local external roots remain the surviving original physical labels in [s].
+No local range, choice-alignment or forbidden-set hypothesis is introduced.
+
+SelectedOAtomOwnerRegion first proves the total generic O-atom-retention
+criterion using BOTH complete cluster-owned endpoints, without omitting
+same-cluster O-atoms or identifying parallel atoms. For original retained
+O-atoms, the full source-pair law and genuine selected-forest endpoint
+rootedness identify that condition with internal membership of the original
+selected edge in the exact owner region. It constructs an equivalence from
+actual restricted O-atoms to the independently specified ORIGINAL internal
+selected-edge fiber, with a complete original-overlap decoder and full
+unordered source raw-edge pair reader. This target is not defined as the
+range of the atom map. It is not yet the physical local selected-forest
+carrier; that next exact composition remains an ignored draft.
+
+PhysicalRetainedSourceEdgeReader identifies the BASE C-component of the
+boundary's SAME supplied sourceDeletedEdge with the literal inverse-trace
+reader of the retained deleted cluster. The full owned-segment witness,
+actual retained line/restriction square and exact creation-trace ancestry
+prove this equality, including atom-free lines. Its region-membership iff
+uses the exact rooted owner region. The on-line law determines this BASE
+component, NOT serial raw-edge identity with the creation trace.
+
+PhysicalOwnerAllowedPrimeIndexEquiv constructs a genuine equivalence
+between independently recomputed physical local AL-prime indices and the
+independently defined original owner fiber. Injectivity uses the full pair
+embedding; surjectivity covers EVERY original owner-fiber index using the
+proved finite-set equality. Forward and inverse readers preserve the same
+literal original possible overlap, hence both oriented raw edges. Choice
+introduces no new matching premise or omitted index.
+
+PhysicalOwnerAllowedPrimeFactorProduct consumes this equivalence and C497's
+proved GENUINE local interaction-complement factors. The COMPLETE original
+multiplier is now an outer product over actual Definition-5.14 owners and
+an inner product over each independently recomputed physical local AL-prime.
+The actual reconstructed owner pair, SAME supplied truncated dynamics and
+unchanged ambient initial datum remain explicit. Neutral one off either
+full cluster event and empty fibers are preserved. This is not merely a
+renaming of old factors, and no factorwise equality is inferred from an
+aggregate identity. The actual local pair is read via the proved original
+index equivalence; a new local boundary or associated transport is not
+silently inferred from it.
+
+All five modules retain the EXISTING explicit physical split/retained link.
+Its inherited locality field is unused. The link, original associated data,
+creation trace and retained equality are not constructed from a bare
+equation-(5.29) boundary. No full [N] or consecutive [s] carrier is substituted
+for a sparse physical restriction, and no general Case-2 deletion is proved.
+
+Frozen sources: C1517/C1518/C1519 are byte-identical to production.
+C1520/C1521 change ONLY their one scratch import to the production path.
+
+- `Boltzmann/HardSphere/PhysicalOwnerAllowedPrimeCarrier.lean`: 250 lines / 13270 bytes.
+  Production SHA256 `571f232375893a673939b5124b23898a17d94f18b3fb486df1304bc0765d10a1`.
+  Final scratch SHA256 `571f232375893a673939b5124b23898a17d94f18b3fb486df1304bc0765d10a1`.
+- `Boltzmann/HardSphere/SelectedOAtomOwnerRegion.lean`: 242 lines / 13763 bytes.
+  Production SHA256 `0380c6e682c47790751311bfde43d51f9271c2c393941ba159a8642197d4e3f2`.
+  Final scratch SHA256 `0380c6e682c47790751311bfde43d51f9271c2c393941ba159a8642197d4e3f2`.
+- `Boltzmann/HardSphere/PhysicalRetainedSourceEdgeReader.lean`: 128 lines / 6824 bytes.
+  Production SHA256 `97a338a17a2a1159380ad87b8b474ad9d704f5cdb0e85f82e43703e53c33aa82`.
+  Final scratch SHA256 `97a338a17a2a1159380ad87b8b474ad9d704f5cdb0e85f82e43703e53c33aa82`.
+- `Boltzmann/HardSphere/PhysicalOwnerAllowedPrimeIndexEquiv.lean`: 114 lines / 5744 bytes.
+  Production SHA256 `cc57839e8c8c6b519101cf67fa86239492c29d76c7ada46e567bd7695249200a`.
+  Final scratch SHA256 `6ef63fb07faf8432cd0c9eb8538238b8a45c914f5673b72932e82d3a63da34d6`.
+- `Boltzmann/HardSphere/PhysicalOwnerAllowedPrimeFactorProduct.lean`: 103 lines / 5414 bytes.
+  Production SHA256 `33166ae43605d4de2776e17cc3a89c530276816c3b20298bfad6a6e0a7ed2325`.
+  Final scratch SHA256 `f4865b567d563e28b4f53d02459452c92935c735771ce416125a310f1e7c26e8`.
+
+Total: 837 production lines / 45015 bytes; 19 public declarations
+(one abbrev, five definitions, thirteen theorems), with ten private helpers
+(six definitions, four theorems) excluded from the public registries.
+Exact public names appended once in source order to BOTH registries:
+
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerBaseMolecule`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerSelectionForest`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerAllowedPrime`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerPairEmbedding`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerPairEmbedding_raw_pair`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerAllowedPrime_map`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.mem_physicalOwnerAllowedPrime_iff`
+- `Boltzmann.HardSphere.definition57ExactOAtom_mem_components_iff_endpoints`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.selectedOAtom_mem_owner_iff_internal`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.retainedOwnerOAtomEquivSelectedInternal`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.retainedOwnerOAtomEquivSelectedInternal_apply`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.retainedOwnerOAtomEquivSelectedInternal_sourcePair`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.retainedClusterBaseReader_clusterOfLine`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.sourceDeletedEdge_baseCluster_eq_retainedClusterBaseReader`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.sourceDeletedEdge_baseCluster_mem_retainedOwnerBaseRegion_iff`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerAllowedPrimeIndexEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerAllowedPrimeIndexEquiv_pair`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerAllowedPrimeIndexEquiv_symm_pair`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.allowedPrimeNoninteractionMultiplier_eq_physicalOwnerFactorProduct`
+
+All FIVE final scratches were freshly emitted into the actual Lean import
+path, sequential strict ROOT64649, actual exit 0 with every per-file log
+empty. C1517's finite-instance inference was resolved with explicit SAME
+Fintype.ofFinite and Classical.decEq implementations, not new global
+instances, orders or premises. C1518 required its defining import, explicit
+source/target parameters and a literal map calculation; public statements
+were unchanged. C1519 required a projection-parsing repair and removal of
+redundant simp after subst. C1520's first run lacked its scratch import in
+the search path; the final fresh ordered emission resolves that setup
+failure. No failed run counts as success, and no resource override is used.
+
+Complete current C497 plus all five final scratches passed strict union
+ROOT23254, actual exit 0, with all 19 public declarations using only permitted
+standard axioms. Union-log SHA256:
+`3d17061fb17397c909006d97bccdc44215baaf0d49c44a0b10d19633416d54a3`.
+Full-source/direct-API independent reviews and exact final-delta reviews
+passed. Every strict check uses trust zero, warnings as errors,
+autoImplicit false and DEFAULT resources.
+
+Next lift the unchanged original sourceDeletedEdge into the sparse owner
+BASE using its proved region membership, and compose the selected-O
+equivalence with the ACTUAL physical local forest. Ignored C1522/C1523
+drafts are outside this checkpoint. Local interaction contexts on two
+cluster events can be derived from the original boundary and actual
+same-label isomorphisms. They must not be confused with associated transport.
+
+The local prescribed-flow restriction closure and local well-definedness
+remain genuine upstream obligations; the original arbitrary associated
+package supplies neither. Independent sparse local boundary, certified
+overlap-order splitting, full (5.14)/(5.59), general Case 2, P5.16, weighted
+(5.88), arbitrary-subcollection BFK, counted initial reflection and Theorem 1
+remain open. Preserve protected work-split edits and external worktrees.
+Same active ten-minute heartbeat; local checkpoints only, no new push.
+
+Production and stable-index C498 verification is COMPLETE. Strict
+production ALL FIVE modules plus the umbrella, ROOT24831, actually exited
+0 with no output. Full gate ROOT40846 actually exited 0 at frozen tree
+`7ad012a06e5cefe0d877f1a14a94edf3bac10eaf`: 11431 build jobs,
+2775 imported modules, 2776 trust-scanned files, 5771 internal import edges,
+17959 axiom-audited public declarations, 20112 blueprint declarations,
+26 English documents and 389 documentation files / 412 local links.
+The absent Examples target was explicitly skipped by the existing gate.
+Gate-log SHA256:
+`24780b3472500487c1987b4b18fb937d1b7df3bdff866c02f83360275e4adbbc`.
+
+AFTER-build strict umbrella ROOT8888 actually exited 0 with an empty log.
+Independent complete-source/direct-API, final proof-delta and immutable-packet
+reviews passed. Only three identical ledger receipt replacements follow the
+gate freeze; all production/registry/import and handoff blobs are unchanged.
+Final documentation checks and the local commit follow. Protected work-split
+edits and external worktrees are preserved; no new GitHub push is authorized.
+
 ## CYCLE 497: genuine owner-local dynamical factors and exact retained regions (2026-09-17)
 
 Base: verified C496 `b70e381220456bcbad6d6db9e265e38fe09d74bb`.
