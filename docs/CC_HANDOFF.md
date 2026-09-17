@@ -7,6 +7,36 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C493 starts from verified C492 `28c760f`. Four modules give the primitive
+ordered CarrierIso, its ACTUAL physical restriction constructor, exact
+graphAt and root-component fibers, leader/stopping-root predicates and
+actual graph distances. Generic data remain independently defined; only
+vertex/ordered-edge/ordered-root equivalences and their two primitive
+squares are fields. The physical canonical constructor PROVES those squares.
+
+Exact readers retain both raw edges, original root labels and actual
+component decoder. ALL target roots are covered by genuine surjectivity.
+Root sizes follow an exact vertex-fiber equivalence; distances follow exact
+walk-length ranges, including disconnected-zero behavior. No algorithm
+alignment, new reachability or distance assumption is introduced.
+Thirty-seven source-level public declarations and exact hashes are frozen.
+Final scratch/current-main union strict audits and independent complete
+source/API QA passed; production and full-gate receipts belong to the commit.
+
+Next transport parent candidates, least parents, discovery order/index,
+reached sets and selected edges, then the physical selected-regime/AL-prime
+adapter and local-factor naturality. C1495 is an ignored next-cycle draft.
+Carrier RENAMING keeps all roots; it is not deletion of an earlier oversized
+component and does not close general Case-2 restriction locality.
+
+No physical operator (5.14)/(5.59), P5.16, weighted (5.88), BFK/initial
+reflection or Theorem 1 is closed. All original physical realization and
+boundary inputs remain explicit. Preserve external worker paths and the
+protected work-split change. Same ACTIVE ten-minute heartbeat, no new
+push, reset, branch deletion or duplicate automation.
+
+## Historical operational frontier: C492 (2026-09-16)
+
 C492 starts from verified C491 `66e9809`. Three modules now construct
 exact external roots, independently defined physical local graph/rooted
 data, actual induced-graph isomorphism and explicit physical ordered

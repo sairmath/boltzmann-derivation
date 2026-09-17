@@ -37287,6 +37287,180 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 493: actual ordered carriers, root leaders and graph distances (2026-09-16)
+
+Base: verified C492 `28c760f034b28b60781a701b46ac4984d50a6f8d`.
+Four modules connect the actual physical restriction to a primitive ordered
+carrier isomorphism and derive the early algorithmic invariants. This is
+not yet parent-choice, discovery-index, selection or AL-prime naturality.
+
+Source: COMPLETE Definition 5.7 / Proposition 5.10, printed pages 41--47,
+especially Cl_G, external root priorities, distance layers, first oversized
+root and global stopping in proof part 4 on page 46. The full context was
+read, with visual inspection of pages 46--47. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+RootedPenroseCarrierIso compares independently supplied rooted data.
+Its EXACT five primitive fields are vertexEquiv, edgeOrderIso, rootOrderIso,
+endpoints_map and rootCluster_map. No connectivity, distance, algorithm,
+capacity or allowed-set conclusion is a field. It constructs the genuine
+isomorphism of the existing source graphAt G and target graphAt of the
+literal mapped edge set. Connectivity and actual root-component membership
+are proved in both directions. An explicit SAME-map vertex-fiber equivalence
+proves full finset-image equality and then component cardinality equality.
+Parallel edges, loops, empty carriers and noninjective root ownership remain.
+
+PhysicalRestrictionCarrierIso constructs those five fields using C492's
+actual component, ALL-pair and external-root maps. The selected-edge to
+induced-edge order bridge changes only membership proofs, never raw edges.
+Exact readers return the same component decoder, both original ordered raw
+edges and literal root label; forgetting order recovers the SAME previously
+constructed static graph isomorphism. The actual rooted-fiber and cardinality
+consumers then follow from the proved generic API. The canonical restriction
+constructor discharges all primitive squares and label maps: no alignment,
+closure, smallness or new order-preservation premise is supplied. Finite and
+physical order instances are explicit and locally scoped on the SAME carriers.
+
+RootedPenroseCarrierLeaders derives the existing component-leader,
+oversized-leader, no-earlier-oversized, active-full and first-oversized
+predicates. EVERY target earlier root is reached through rootOrderIso
+surjectivity; component sizes use the exact vertex-fiber result. The actual
+oversized-leader finset and all-small-root-components predicate also transport.
+Root ownership is not assumed injective, and no roots are silently discarded.
+The statements compare existing predicates at every natural capacity;
+they do not claim that capacity zero is the paper's source algorithm.
+
+RootedPenroseCarrierDistance derives an auxiliary simple-graph isomorphism
+from the actual multigraph equivalences, then proves equality of the actual
+walk-LENGTH RANGES by forward and inverse walk maps with exact endpoint
+copies. Equality of the existing natural distance follows via dist_eq_sInf,
+including its disconnected-zero convention. The root-distance theorem uses
+the SAME CarrierIso graphAt isomorphism and root-owner square, with no
+connectivity or distance assumption. Only the auxiliary metric graph forgets
+loops/multiplicity; original multigraph edge identities stay intact.
+
+Frozen production sources (C1491 byte-identical; other files change ONLY
+their C1491 scratch import to the corresponding production import):
+
+- `Boltzmann/Combinatorics/RootedPenroseCarrierIso.lean`: 196 lines / 8931
+  bytes, SHA256
+  `5057787fb419d440f8f5a65bfcaf666a34d5ce7b09d341b45de26f27eee0603c`;
+  one five-field structure, five definitions and nine theorems.
+- `Boltzmann/HardSphere/PhysicalRestrictionCarrierIso.lean`: 237 lines /
+  13592 bytes, SHA256
+  `69114ecb8832ed374e6152f89ad8c64b141cd4b6c468f590c2c21ba8b075eb8a`;
+  five public definitions and seven theorems, three private finite helpers.
+  Final scratch SHA256:
+  `3dd8581549eed4be2b123d4e0191cad4d7d0bf61d430f67a491acbf0378f1d09`.
+- `Boltzmann/Combinatorics/RootedPenroseCarrierLeaders.lean`: 138 lines /
+  6968 bytes, SHA256
+  `f5ffc0176685a2a2d1ba662e832440eded35c125cb27f9283b4dbb9d44305c4f`;
+  seven public theorems and one private quantified-order helper.
+  Final scratch SHA256:
+  `17a4a2225b3c2780cec88f69ef51460f79cb59c0e612bdfe6e043edcf3e2299d`.
+- `Boltzmann/Combinatorics/RootedPenroseCarrierDistance.lean`: 100 lines /
+  4277 bytes, SHA256
+  `0900e533d402cf7b447b46a4e5e2b9dfed4ae012961c813113fc82a75cfdafe8`;
+  one definition and two theorems. Final scratch SHA256:
+  `3ff846521262f78e6f69b5434945d3fb14f3a849001531ab238bbe50624d6809`.
+
+Total: 671 production lines / 33768 bytes; 37 source-level public
+declarations (one structure, 11 definitions, 25 theorems), four private
+helpers. Exact public names appended once in source order to both registries:
+
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.clusterGraphIso`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mapEdges`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_mapEdges_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_mapEdges_iff_source`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.edgeSetEquiv`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.edgeSetEquiv_val`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.graphAtIso`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.sameComponentAt_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.sameComponentAt_iff_source`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.mem_rootComponentVertices_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.rootComponentVertexEquiv`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.rootComponentVertexEquiv_val`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.rootComponentVertices_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.rootComponentVertices_card_eq`
+- `Boltzmann.HardSphere.definition510PossibleOverlapSelectedEdgeOrderIsoInduced`
+- `Boltzmann.HardSphere.definition510RestrictionPossibleOverlapOrderIsoInduced`
+- `Boltzmann.HardSphere.definition510RestrictionPossibleOverlapOrderIsoInduced_toEquiv`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalCarrierIso`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalCarrierIso_vertex`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalCarrierIso_edge_val`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalCarrierIso_root_val`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalCarrierIso_clusterGraphIso`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalRootComponentVertexEquiv`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalRootComponentVertexEquiv_val`
+- `Boltzmann.HardSphere.definition510RestrictionPhysicalRootComponent_card_eq`
+- `Boltzmann.HardSphere.definition510CanonicalRestrictionPhysicalCarrierIso`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.isComponentLeader_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.isOversizedLeader_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.noEarlierOversizedLeader_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.isActiveFullLeader_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.isFirstOversizedLeader_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.oversizedLeaders_eq_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.allRootComponentsSmall_iff`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.simpleGraphIso`
+- `Boltzmann.Combinatorics.FiniteUndirectedMultigraphIso.simpleGraph_dist_eq`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.CarrierIso.rootDistance_eq`
+
+Final scratch strict ROOT50353, ROOT58154, ROOT27119 and ROOT96389 actually
+reaped exit 0 with empty logs. Earlier C1492 class inference required the
+explicit ORIGINAL full-base physical order at the intermediate pair fiber.
+Earlier C1493 finite-set/coercion rewrites were replaced by actual root
+preimages and explicit Finset.mem_map witnesses in both directions.
+No statement, carrier, premise or resource setting was weakened or changed.
+COMPLETE current C492 plus all-four-scratch union ROOT91484 actually reaped
+exit 0 and audited all 37 declarations with only propext, Classical.choice
+and Quot.sound. Independent full-source/direct-API and final-delta reviews
+passed. Every strict run uses trust zero, warnings as errors, autoImplicit
+false and default resources.
+
+Next transport actual parent candidates, the least chosen parent, discovery
+order and index, reached sets and finally the existing selected edge set.
+Ignored C1495 is a separately owned next-cycle draft and is excluded here.
+Generic carrier RENAMING preserves all roots and differs fundamentally from
+discarding whole components. Thus first-stopping-root covariance here does
+not prove general Case-2 restriction locality; an earlier oversized component
+removed by restriction may change which original root stops the algorithm.
+
+Actual selected-regime/AL-prime correspondence on physical carriers, local
+factor naturality and physical operator identities (5.14)/(5.59) remain
+further obligations. P5.16, weighted (5.88), arbitrary-subcollection BFK,
+counted initial reflection and Theorem 1 remain open. All original physical
+realization and boundary inputs stay explicit. Preserve external worker
+worktrees, Fable/Claude sources and the protected work-split change.
+The same ten-minute heartbeat stays active. No new push, reset, branch
+deletion or duplicate automation.
+
+Production strict compilation finished with actual exit code 0 (ROOT74776)
+for all four modules and the generated umbrella, writing fresh oleans with
+trust zero, warnings as errors and autoImplicit false. The scratch union
+audit against current main finished with actual exit code 0 (ROOT91484),
+printing all thirty-seven public declarations with only the permitted
+standard axioms. Its log SHA-256 is
+`9b6c2b0b15422941c1feffea36da9a5b033fe63f59c6cb44738585d0c59381d7`.
+
+The exact stable-index tree
+`62d90a9a0d7b5bed367ff2d9eb8bd2c076a2481b` passed independent immutable
+packet QA and the complete verification gate (ROOT16917, actual exit code
+0): 11407 build jobs, 2751 umbrella/import-layer modules, 2752 trust-scanned
+Lean files, 5725 internal import edges, 17826 axiom-audited declarations,
+19979 blueprint declarations, 26 English documents and 389 linked files /
+412 local links. The absent Examples target was explicitly skipped; this
+is not reported as a compiled target. All other gates passed, including
+generated/dependency-file cleanliness. Full-gate log SHA-256:
+`4423d32631e112abc9a3a019b1c148f7d00af55b9a2c83fd5ccde4a046ce730b`.
+
+The post-build generated umbrella also passed the explicit strict command
+(ROOT40608, actual exit code 0, empty log). Only these receipt paragraphs
+are added after the frozen gate tree; no Lean, registry or generated-file
+change is made after the gate. The pre-existing work-split edit remains
+unstaged and byte-identical. This checkpoint is local only; no push,
+usage reset, external-worker mutation or duplicate automation occurred.
+
 ## CYCLE 492: exact external roots and static physical induced graph (2026-09-16)
 
 Base: verified C491 `66e98095c93d50d63a071efedd99809de30c2344`.
