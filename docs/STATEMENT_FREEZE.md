@@ -19,6 +19,29 @@ open. The old narrower scope exclusion no longer exempts this interface.
 Its exact source meaning must be addressed rather than silently dropping
 closedness or relabeling the weaker aggregate as that input.
 
+The continuation after pushed `c29b1f8` proves conull coverage by the SAME
+nondegenerate past and future geometric tail cells. Actual velocity diagonals
+are null; actual real-time volume transport and a COUNTABLE intersection
+give integer-time velocity separation. BFK derives a finite actual event
+carrier, and one positive integer bounds it strictly on both sides. Actual
+original differential and contact laws identify both tails, with reversal
+confined to the event-free past and its noncollisional origin. The final
+AE theorem quantifies over all original paths only AFTER choosing a common
+conull source set. It has no finite-count, velocity, tail or realization
+premise beyond the actual source laws and initial identity for a candidate
+path. The selected constructed flow has the same result. Global local-chart
+gluing, openness/invariance and a closed-null exceptional set remain OPEN;
+AE measurability is not silently upgraded to continuity or open preimages.
+
+This coverage checkpoint freezes four new modules and 16 exactly-once public
+declarations after six unchanged-byte actual-path strict trust-zero,
+warnings-as-errors, autoImplicit-false checks, four real builds and the
+unchanged full verification gate (472.368 seconds). Only the three permitted
+standard axioms occur. Exact source hashes, signatures and immutable evidence
+are retained in the inventory and source/handoff records. The frozen result
+is conull genuine tail coverage; no closed-null consumer or source-rule
+correspondence is marked complete by it.
+
 The scattering-tail continuation after pushed `d57c2a5` treats ALL future
 times, not a compact truncation. Its exact quadratic characterization proves
 an open configuration domain with explicit pairwise NONZERO relative speed

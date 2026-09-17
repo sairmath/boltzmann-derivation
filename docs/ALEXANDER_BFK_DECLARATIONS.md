@@ -15,6 +15,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | Module | SHA-256 |
 |---|---|
 | `AlexanderActiveContactEnumeration.lean` | `c19c647a48260ac7b681fa234cb3fa2ad495e0caed556905dc2b3419824fc852` |
+| `AlexanderActualScatteringTails.lean` | `2d7c3431536ba9e539553cd3654cb31cd7498e6e0a6952361154b068d792dc77` |
 | `AlexanderBFKEuclideanFlow.lean` | `112da7b4da7966845d9938299b928b6b960bc7f74a6ccd01cead7f35b4cb0589` |
 | `AlexanderBFKExternalEuclidean.lean` | `004cb36c3c01de3888861e77284c0efc6cbcf1144b18ccfc24d25389162f1361` |
 | `AlexanderBackwardCollision.lean` | `4d968b4afb5f7f7e0cde6378b057f8bdc7125657ec1b420d2142037f57923450` |
@@ -98,6 +99,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderInitialMaximalFlight.lean` | `e47cd7b9ffa097a5854e87d77b97e45e913afe4668f3f29fb63484604168cf6b` |
 | `AlexanderInitialSeed.lean` | `26242d1359cdbd26069fff4744ca612c27bfae59571a6010359dc76d216c6ed1` |
 | `AlexanderIntegerPastCore.lean` | `67d6308839ebbf72792388a9a3157eb8ce1830ebbcd233ab4bf97a62bb768e7c` |
+| `AlexanderIntegerVelocitySeparation.lean` | `8679dfaef8e5cf6a4dbd9d696b02a55c27fe470d1e882e5b38d42cae66dd3fef` |
 | `AlexanderInvariantQuotientFlow.lean` | `ee854a2b396ca42da8e1c0cfd8f730e6f4c91db3f70d78ceb0c39a863d8cbe9c` |
 | `AlexanderInvariantQuotientGDelta.lean` | `0fbcae26489accbf166cd1bf11170ba7f25342df9ed4612972fa68a7c3756fc0` |
 | `AlexanderInvariantQuotientJointContinuity.lean` | `81c3d94beb489e2129d76eada8bc91bd51aa9e2fc6a09dc5f3e4fa9c2390bd1c` |
@@ -303,6 +305,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderRegularTransfer.lean` | `8b654be124bf5d4b85f0bc25ed8d5ccd02962783d3f8301de2de3cf283edc382` |
 | `AlexanderRelativeFreeFlight.lean` | `0b6b53db71df8534ef03efb5044cb1c1c014c02c2f76ab6f4d88a960bf0901a9` |
 | `AlexanderSaltationDeterminant.lean` | `083a29ebddedf00b7997a71598b927706ada726282fe57ac573593099233ca08` |
+| `AlexanderScatteringTailCoverage.lean` | `a4120b1b5cd25b13e3ab05ae90823f86d128a7f06726f359aa032bcbf0fa2c2d` |
 | `AlexanderScatteringTailDomain.lean` | `83e51d1b5c5af1d8f78c54f17586345b184e23259712d659e4a818648dd01dde` |
 | `AlexanderScatteringTailRealization.lean` | `2e515ae07778dfc3bb5900dc0efaea6bf8aa4cae7a82913edd88f451e33f9f90` |
 | `AlexanderSeparationContinuation.lean` | `11ab9af2372f177861d84008214534afb3b4eacb07f96cbf4595810c38587821` |
@@ -334,6 +337,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderTruncatedUnconditionalBound.lean` | `e9d0471c78193c4403e99fc526b4c0d767ae4330381b91e8f1322472d38db635` |
 | `AlexanderTruncatedWindowRecognition.lean` | `43f7d2adbc554c500c2c5526541124c693407eb851d67fe5efc2af1ac3f9085a` |
 | `AlexanderTwoSidedRegularSet.lean` | `7eb81908f455c6ba1fe828ac1010f47906bff43d03226c4e90a936a2d41cef0f` |
+| `AlexanderVelocityDiagonal.lean` | `f781f536c335aa7cb004166ad1696b224878115e50f3080b75c5b1897b89a6d6` |
 | `AlexanderVelocityReversalMeasure.lean` | `b4172ea916abbd41c20e7de55ac05e9db9c2440364d094c276eb626014cfc34b` |
 | `AlexanderWellDefinedness.lean` | `9e523b276b08fb77b677a7d6814630230fdeffa5e651facd365a6086a166c676` |
 | `BFKBoundaryStrictnessCounterexample.lean` | `751d082457ce117e5250c6e3ddfaea0cf7ec59be77ddcbd17b3225ea46b04c3c` |
@@ -367,6 +371,13 @@ lines. External source scope and remaining proof obligations are recorded in
 
 - `Boltzmann.HardSphere.ActiveContactsFormMatching.exists_collisionLabelMatching` — [source](../Boltzmann/HardSphere/AlexanderActiveContactEnumeration.lean#L57)
 - `Boltzmann.HardSphere.AlexanderOrdinaryCollisionState.exists_collisionLabelMatching` — [source](../Boltzmann/HardSphere/AlexanderActiveContactEnumeration.lean#L99)
+
+## AlexanderActualScatteringTails.lean
+
+- `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.alexander_freeTransport_of_noCollision_Icc` — [source](../Boltzmann/HardSphere/AlexanderActualScatteringTails.lean#L34)
+- `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.alexander_strictSeparation_of_noCollision` — [source](../Boltzmann/HardSphere/AlexanderActualScatteringTails.lean#L65)
+- `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.alexander_mem_futureTail` — [source](../Boltzmann/HardSphere/AlexanderActualScatteringTails.lean#L79)
+- `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.alexander_mem_pastTail` — [source](../Boltzmann/HardSphere/AlexanderActualScatteringTails.lean#L99)
 
 ## AlexanderBFKEuclideanFlow.lean
 
@@ -1129,6 +1140,12 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.integerPastCoreEquiv_apply` — [source](../Boltzmann/HardSphere/AlexanderIntegerPastCore.lean#L133)
 - `Boltzmann.HardSphere.integerPastCoreEquiv_zero` — [source](../Boltzmann/HardSphere/AlexanderIntegerPastCore.lean#L143)
 - `Boltzmann.HardSphere.integerPastCoreEquiv_add` — [source](../Boltzmann/HardSphere/AlexanderIntegerPastCore.lean#L157)
+
+## AlexanderIntegerVelocitySeparation.lean
+
+- `Boltzmann.HardSphere.alexanderOriginalRealTimeFlow_distinctVelocities_ae` — [source](../Boltzmann/HardSphere/AlexanderIntegerVelocitySeparation.lean#L26)
+- `Boltzmann.HardSphere.alexanderOriginalRealTimeFlow_integer_distinctVelocities_ae` — [source](../Boltzmann/HardSphere/AlexanderIntegerVelocitySeparation.lean#L44)
+- `Boltzmann.HardSphere.realTimeOriginalHardSphereTrajectory_integer_distinctVelocities_ae` — [source](../Boltzmann/HardSphere/AlexanderIntegerVelocitySeparation.lean#L55)
 
 ## AlexanderInvariantQuotientFlow.lean
 
@@ -2816,6 +2833,13 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.det_add_smulRight_image` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L45)
 - `Boltzmann.HardSphere.det_collisionTimeCorrection` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L56)
 
+## AlexanderScatteringTailCoverage.lean
+
+- `Boltzmann.HardSphere.alexander_exists_integer_collisionWindow` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailCoverage.lean#L31)
+- `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.alexander_exists_integer_scatteringTails` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailCoverage.lean#L54)
+- `Boltzmann.HardSphere.realTimeOriginalHardSphereTrajectory_scatteringTails_ae` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailCoverage.lean#L79)
+- `Boltzmann.HardSphere.alexanderOriginalRealTimeFlow_scatteringTails_ae` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailCoverage.lean#L99)
+
 ## AlexanderScatteringTailDomain.lean
 
 - `Boltzmann.HardSphere.alexander_quadratic_pos_on_nonneg_iff` — [source](../Boltzmann/HardSphere/AlexanderScatteringTailDomain.lean#L30)
@@ -3079,6 +3103,14 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ae_mem_alexanderTwoSidedRegularSet` — [source](../Boltzmann/HardSphere/AlexanderTwoSidedRegularSet.lean#L133)
 - `Boltzmann.HardSphere.nonoverlap_subset_closure_alexanderTwoSidedRegularSet` — [source](../Boltzmann/HardSphere/AlexanderTwoSidedRegularSet.lean#L150)
 - `Boltzmann.HardSphere.alexanderTwoSidedRegularSet_strictlySeparated` — [source](../Boltzmann/HardSphere/AlexanderTwoSidedRegularSet.lean#L158)
+
+## AlexanderVelocityDiagonal.lean
+
+- `Boltzmann.HardSphere.AlexanderDistinctVelocities` — [source](../Boltzmann/HardSphere/AlexanderVelocityDiagonal.lean#L30)
+- `Boltzmann.HardSphere.volume_alexander_equalVelocity_phaseFiber` — [source](../Boltzmann/HardSphere/AlexanderVelocityDiagonal.lean#L35)
+- `Boltzmann.HardSphere.measure_alexander_equalVelocity_family` — [source](../Boltzmann/HardSphere/AlexanderVelocityDiagonal.lean#L48)
+- `Boltzmann.HardSphere.volume_alexander_configuration_pairEqualVelocity` — [source](../Boltzmann/HardSphere/AlexanderVelocityDiagonal.lean#L63)
+- `Boltzmann.HardSphere.alexander_distinctVelocities_ae` — [source](../Boltzmann/HardSphere/AlexanderVelocityDiagonal.lean#L85)
 
 ## AlexanderVelocityReversalMeasure.lean
 
