@@ -1,5 +1,36 @@
 # Statement review and freeze ledger
 
+## 2026-09-17: literal arbitrary-word incidence and derived arity/order
+
+After `85b6f40`, arbitrary finite pair words construct the existing
+`RawIncidence` without an ambient source molecule or prescribed parse.
+Atoms are distinct literal occurrences; lines are all original physical
+labels. Increasing actual visit positions determine all adjacent gap slots
+and visit-side ports. Exact fiber identities derive two ports on each atom
+side, one on each internal bond side, one at each nonempty end and none at
+each vacant particle's separate empty edge. The EXISTING `ArityWellFormed`
+and `ParentAcyclic` interfaces are proved, not assumed. Parent rank is
+derived from the same actual gap's opposite ports. Exhaustive nodup line
+carriers, actual serial visits and adjacent parent bonds are explicit.
+
+Only finite labels and the pair word are inputs. There is no extra
+nonempty-word, source well-formedness, acyclicity, physical realization or
+semantic-oracle premise. Initial links are explicitly unchosen/empty at
+this raw layer. No actual time, normal or maximal-piece correspondence is
+claimed from the finite namings. Full line endpoints/traversals, layered
+well-formedness and physical realization remain OPEN, together with the
+first-band and printed governing/count issues. The later physical bridge
+must preserve the original dimension and positive diameter conditions.
+
+The five-module, 55-declaration checkpoint passes seven unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`,
+five real individual builds and the unchanged full gate (264.525 seconds).
+All declarations are registered exactly once. The complete audit covers
+11,400 declarations and uses only the permitted foundational axioms;
+blueprint existence covers 13,553 declarations. Source hashes and actual
+verification evidence are linked in the source/handoff record. This freeze
+does not strengthen the finite conclusions to physical realization.
+
 ## 2026-09-17: whole incoming histories and positive semantic witnesses
 
 After `5f4f66b`, the literal earlier-cut free continuation preserves the

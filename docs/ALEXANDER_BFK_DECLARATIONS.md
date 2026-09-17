@@ -368,6 +368,11 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderVelocityDiagonal.lean` | `f781f536c335aa7cb004166ad1696b224878115e50f3080b75c5b1897b89a6d6` |
 | `AlexanderVelocityReversalMeasure.lean` | `b4172ea916abbd41c20e7de55ac05e9db9c2440364d094c276eb626014cfc34b` |
 | `AlexanderWellDefinedness.lean` | `9e523b276b08fb77b677a7d6814630230fdeffa5e651facd365a6086a166c676` |
+| `AlexanderWordAtomPorts.lean` | `6c6dbe325a713fe2e70d93c24343336d8edd151ffc289f885338c0894beee592` |
+| `AlexanderWordEdgePorts.lean` | `44cd1945336ba5a1c421f9999a7c4402e3a9183a8aaa4be355df8283fd9dc72a` |
+| `AlexanderWordIncidence.lean` | `eee35c8cbfb621937d20ddb45b5fb93435e53e8c95d8a0be5062d5a35b5cd502` |
+| `AlexanderWordLineCarriers.lean` | `0eef5433a2428bd2e2cb087e388459cd7074630da906298e23da0a4cf5d74948` |
+| `AlexanderWordParentOrder.lean` | `6860f695f8da84a9095368a339ab0284795dc8cb96e35aaee3ba64fabcf81f84` |
 | `BFKBoundaryStrictnessCounterexample.lean` | `751d082457ce117e5250c6e3ddfaea0cf7ec59be77ddcbd17b3225ea46b04c3c` |
 | `BFKCollisionBlocks.lean` | `d347198ce392c175726bfba929790180e3d152d2cb8163108992f4266292b3c1` |
 | `BFKCollisionBound.lean` | `9091448c65de63c52f3244fd7f8eee405585cd6df476a03ebbdecf200fb9124e` |
@@ -3390,6 +3395,76 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.extendedDynamicsWellDefinedAE_of_dimension_diameter` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L107)
 - `Boltzmann.HardSphere.definition43TruncatedDynamicsWellDefinedAE_of_context` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L116)
 - `Boltzmann.HardSphere.proposition45Part1Claim_of_context` — [source](../Boltzmann/HardSphere/AlexanderWellDefinedness.lean#L126)
+
+## AlexanderWordAtomPorts.lean
+
+- `Boltzmann.HardSphere.AlexanderWordIncidence.port_ext` — [source](../Boltzmann/HardSphere/AlexanderWordAtomPorts.lean#L26)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.eventPort` — [source](../Boltzmann/HardSphere/AlexanderWordAtomPorts.lean#L42)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.eventPort_atom` — [source](../Boltzmann/HardSphere/AlexanderWordAtomPorts.lean#L47)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.eventPort_side` — [source](../Boltzmann/HardSphere/AlexanderWordAtomPorts.lean#L52)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.eventPorts_ne` — [source](../Boltzmann/HardSphere/AlexanderWordAtomPorts.lean#L56)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.portsAtAtomOnSide_eq` — [source](../Boltzmann/HardSphere/AlexanderWordAtomPorts.lean#L63)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.atomSide_card` — [source](../Boltzmann/HardSphere/AlexanderWordAtomPorts.lean#L85)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.atomsHaveTwoTopPorts` — [source](../Boltzmann/HardSphere/AlexanderWordAtomPorts.lean#L97)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.atomsHaveTwoBottomPorts` — [source](../Boltzmann/HardSphere/AlexanderWordAtomPorts.lean#L101)
+
+## AlexanderWordEdgePorts.lean
+
+- `Boltzmann.HardSphere.AlexanderWordIncidence.edgeForm_bond_iff` — [source](../Boltzmann/HardSphere/AlexanderWordEdgePorts.lean#L24)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.edgeForm_empty_iff` — [source](../Boltzmann/HardSphere/AlexanderWordEdgePorts.lean#L43)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.edgeForm_nonempty_iff` — [source](../Boltzmann/HardSphere/AlexanderWordEdgePorts.lean#L50)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.port_ext_of_edge_side` — [source](../Boltzmann/HardSphere/AlexanderWordEdgePorts.lean#L58)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.portsOfEdgeOnSide_card_of_port` — [source](../Boltzmann/HardSphere/AlexanderWordEdgePorts.lean#L75)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.bondOrientation` — [source](../Boltzmann/HardSphere/AlexanderWordEdgePorts.lean#L86)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.bondsHaveTwoPorts` — [source](../Boltzmann/HardSphere/AlexanderWordEdgePorts.lean#L115)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.nonemptyEndsHaveOnePort` — [source](../Boltzmann/HardSphere/AlexanderWordEdgePorts.lean#L138)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.emptyEndsHaveNoPorts` — [source](../Boltzmann/HardSphere/AlexanderWordEdgePorts.lean#L174)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.arityWellFormed` — [source](../Boltzmann/HardSphere/AlexanderWordEdgePorts.lean#L192)
+
+## AlexanderWordIncidence.lean
+
+- `Boltzmann.HardSphere.AlexanderWordIncidence.pairAt` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L33)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.visits` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L37)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.mem_visits` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L41)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.visitOrder` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L47)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.visitAt` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L51)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.visitAt_mem` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L55)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.visitRank` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L59)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.visitAt_visitRank` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L63)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.visitAt_injective` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L69)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.visitAt_strictMono` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L74)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.Edge` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L79)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.Port` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L83)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.edgeNaming` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L86)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.portNaming` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L90)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.portEdge` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L94)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.portAtom` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L98)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.portSide` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L101)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.edgeForm` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L105)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.portAt` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L111)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.incidence` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L116)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.isCMolecule` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L130)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.edgeForm_named` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L133)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.portEdge_named` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L138)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.portAtom_named` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L143)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.portSide_named` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L148)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.lineOfEdge_named` — [source](../Boltzmann/HardSphere/AlexanderWordIncidence.lean#L153)
+
+## AlexanderWordLineCarriers.lean
+
+- `Boltzmann.HardSphere.AlexanderWordIncidence.lineEdges` — [source](../Boltzmann/HardSphere/AlexanderWordLineCarriers.lean#L27)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.lineAtoms` — [source](../Boltzmann/HardSphere/AlexanderWordLineCarriers.lean#L31)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.lineEdges_nodup` — [source](../Boltzmann/HardSphere/AlexanderWordLineCarriers.lean#L35)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.lineAtoms_nodup` — [source](../Boltzmann/HardSphere/AlexanderWordLineCarriers.lean#L42)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.lineEdges_toFinset` — [source](../Boltzmann/HardSphere/AlexanderWordLineCarriers.lean#L50)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.serialAt_visit` — [source](../Boltzmann/HardSphere/AlexanderWordLineCarriers.lean#L67)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.parentVia_adjacent_visits` — [source](../Boltzmann/HardSphere/AlexanderWordLineCarriers.lean#L80)
+
+## AlexanderWordParentOrder.lean
+
+- `Boltzmann.HardSphere.AlexanderWordIncidence.portAtom_lt_of_opposite_sides` — [source](../Boltzmann/HardSphere/AlexanderWordParentOrder.lean#L26)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.parent_rank_lt` — [source](../Boltzmann/HardSphere/AlexanderWordParentOrder.lean#L47)
+- `Boltzmann.HardSphere.AlexanderWordIncidence.parentAcyclic` — [source](../Boltzmann/HardSphere/AlexanderWordParentOrder.lean#L65)
 
 ## BFKBoundaryStrictnessCounterexample.lean
 

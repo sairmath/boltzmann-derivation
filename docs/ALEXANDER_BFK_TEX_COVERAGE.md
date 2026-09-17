@@ -43,6 +43,34 @@ truncated source correspondence still prevents full supplied-TeX completion.
 
 ## Active implementation sequence
 
+After pushed checkpoint `85b6f40`, the source-incidence construction now
+starts from an arbitrary finite collision word, with NO supplied molecule
+or prescribed parse. Literal reversed-list positions, all original physical
+labels, ordered visit gaps and visit-side ports construct the existing
+`RawIncidence`. Complete atom/edge arities and actual bond orientation are
+proved. The same-particle adjacent-gap law gives strict parent rank and
+`ParentAcyclic` without a source acyclicity premise. Exhaustive nodup line
+edge/atom lists, serial visits and adjacent parent bonds are constructed.
+Repeated pairs and vacant particles retain distinct identities. The raw
+initial-link carrier is explicitly empty, not uniquely prescribed by physics.
+
+The full endpoint and `LineTraversal` certificates, layered well-formedness
+and a genuine word-position/actual-event/maximal-piece map remain to be
+assembled. This finite kernel is NOT yet an all-history C-reduction or a
+source governing-rule identification. The zero-layer first-band obstruction
+and atom-count discrepancy remain explicit. The ordinary closed-null input
+and actual-prescribed positive-history witness remain proved. Older
+checkpoint paragraphs below are historical snapshots.
+
+This checkpoint has five new modules and 55 public declarations, each
+registered exactly once. Seven actual-path trust-zero, warnings-as-errors,
+auto-implicit-disabled checks and five real individual builds pass. The
+unchanged full verification gate exits zero in 264.525 seconds, with 10,430
+build jobs, 11,400 axiom declarations and 13,553 blueprint declarations.
+Only the permitted foundational axioms occur. The source record links the
+immutable logs, exact signatures and source hashes; verification does not
+discharge the remaining endpoint, traversal or physical-realization work.
+
 After pushed checkpoint `5f4f66b`, the full incoming-history obstruction is
 removed for actual parsed-prescribed trajectories in every positive band.
 An explicit free continuation preserves the WHOLE original `[0,T]` history,
