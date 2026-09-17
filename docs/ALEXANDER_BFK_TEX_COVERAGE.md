@@ -39,9 +39,40 @@ truncated source correspondence still prevents full supplied-TeX completion.
 | Alexander (2): E/O coincidence and operator identity | Actual E separation and ordinary realization are proved. `alexanderExtendedOriginalFlowOperatorReal_ae_eq` strictly proves the same-invariant-E signed fiber operator equals the actual backward original group pullback, zero-extended from the literal non-strict nonoverlap carrier, in ambient volume for every supported real input. No integrability premise is needed. Null images of BOTH actual maps justify the comparison. |
 | Alexander (3): E flow and signed operator semigroup | Actual reverse-word decoding, construction from the exact collision carrier, finite fibers, and the signed all-preimage semigroup have passed strict compilation. The same invariant E representative is used throughout. No summability premise is inserted. No semigroup is asserted for history-dependent truncated dynamics. |
 | Alexander (4): E/truncated transfer integral preservation | `integrable_integral_alexanderExtendedInvariantFlowOperatorReal` proves the exact signed E identity. `integrable_integral_alexanderTruncatedHistoryFlowOperatorReal` now passes strict compilation for the SAME concrete particle-count truncated representative on full ambient volume. Its actual history-sensitive recognition, countable conull coverage, disjoint measurable refinement and genuine Jacobians are proved; same-representative finite fibers and null images are consumed, not assumed. The explicit hypotheses are dimension at least two, positive diameter, `1 <= Lambda`, nonnegative time and integrability. Identifying this rule with the source C-molecule semantics remains separate. No fibers are identified merely by raw-map AE equality. |
-| Alexander (5): truncated cluster/recollision bounds | Exact physical collision-graph components satisfy both bounds by actual one-event induction. Literal source component and cluster equivalences prove C-molecule bond recollision equals collisions minus particle lines plus one, including isolated particles. `truncatedExactCluster_closed_bounds` transfers the particle cap and nonnegative source bond recollision cap for the concrete physical rule under a genuine C-molecule reduction and `1 <= Lambda`, WITHOUT terminal collision freedom. `truncatedHistory_exists_positiveHistoryGate` now CONSTRUCTS the existing incoming positive-history witness and identifies its source particle-count predicate with the actual history gate at the SAME original terminal, without source, parse, finiteness, exceptional-set or soundness premises. Original terminal collisions are allowed: the exact stopped continuation derives the auxiliary terminal freedom while preserving the entire history. Transferring the physical component bounds to these same incoming source carriers, the first-band case and the printed atom-count alternative remain open. Particle count is explicit; no equality with the literal printed atom-count variant is asserted. |
+| Alexander (5): truncated cluster/recollision bounds | Exact physical collision-graph components satisfy both bounds by actual one-event induction. Literal source component fibers and the BOND recollision identity transport them through genuine source/event and word/event graph maps. `truncatedHistory_exists_positiveHistoryBounds` now CONSTRUCTS ONE view with the unchanged full incoming-history witness, the unchanged `Definition43PositiveViewParticleLineClusterBounds` consumer and all queried source particle-count gates at the SAME original terminal. Original terminal collisions are allowed. Its only additional inputs are `1 <= Lambda`, positive duration and the original closed positive band; source, parse, reduction, finite-count, exceptional-set, cluster-bound and soundness premises are absent. The stopped word is transported to the ORIGINAL truncated certificate before its invariant is proved, so no future-rule property of the stopped path is assumed. `alexanderTruncated_positiveHistoryBounds_ae` constructs an actual certificate with these same-view conclusions at all positive observations on the unchanged conull domain. This positive particle-count consumer is CLOSED for the constructed genuine view. The printed atom-count alternative and first-band/all-history context discrepancy remain open; their literal equality or soundness is not asserted. |
 
 ## Active implementation sequence
+
+After pushed checkpoint `0e46168`, the SAME genuine positive incoming view
+now satisfies the unchanged `Definition43PositiveViewParticleLineClusterBounds`
+consumer. Every complete source component has an actual edge/owned-line
+representative. Literal source fibers and bond recollision transfer through
+the genuine source/event and word/event graph maps, preserving isolated
+particles and repeated collision identities.
+
+The stopped word is transported to the SAME strict incoming terminal, then
+to the ORIGINAL truncated trajectory by full-history equality. Consequently
+the original collision law proves its invariant; the stopped continuation
+is not assumed to obey the original future rule. The final actual-certificate
+theorem constructs ONE view with a genuine existing history witness, source
+particle/recollision bounds and all queried source gates. Only `1 <= Lambda`,
+the original positive duration and closed positive band are additional
+inputs; source, parse, reduction, finite count, exceptional-set and cluster
+bound premises are absent. The AE theorem constructs an actual certificate
+before all observations on the unchanged regular domain.
+
+Verification: four new modules, six unchanged-byte actual-path strict
+checks, four real individual builds and exact-once registration of five
+public declarations all pass. The unchanged full gate exits zero in
+320.936 seconds, with 10,444 build jobs, 11,455 audited declarations and
+13,608 blueprint declarations. Only permitted foundational axioms occur.
+The source record links exact signatures, hashes and immutable evidence.
+
+The remaining work concerns the literal atom-count versus particle-count
+source discrepancy, the refuted first-band interface and the exact ambient
+prescribed-rule identification. No all-history semantic truncation context
+or arbitrary extension uniqueness is inferred. Older checkpoint sequences
+below are historical; full supplied-TeX closure is not claimed.
 
 After pushed checkpoint `0c0a78a`, the SAME constructed positive view now
 has the original source particle-count predicate exactly equal to the

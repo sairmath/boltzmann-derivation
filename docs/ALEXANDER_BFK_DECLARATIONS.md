@@ -169,6 +169,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderNonsimultaneousScatteringDomain.lean` | `e41b4f2f74f292e46ee6b713eb242c78f25fce04a4aa01db078140a287feba32` |
 | `AlexanderNonsimultaneousScatteringMeasure.lean` | `3c7dc1b9f7a48a530b94d9dd6e50cc4a4f4290e4cbcaf36cc1b6af333beb831a` |
 | `AlexanderNonsimultaneousScatteringWord.lean` | `81d13c3221d73ad0524fc80add5cc7856f56b1dc291d38c8f70d285118cc07da` |
+| `AlexanderObservationClusterBounds.lean` | `4cf92f817b7aec29a63736d6896f8b2a12a00b8e62690931655206b4ff9c16cd` |
 | `AlexanderObservationGate.lean` | `729fa05b585d07da3fb45bd0853afb1627ce31d3c37049aa5123cef2203bb77e` |
 | `AlexanderObservationLayers.lean` | `649318458c2af433f2cc6c805176f6be2724d22d50ba94ee8a7c304cdceea4c3` |
 | `AlexanderOneCollision.lean` | `443f868ee0e09325106a399b4eacd526491241fad942124d491e49edc5848759` |
@@ -349,6 +350,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderSignedSeriesIntegrability.lean` | `c7dcefafdcd21ed8e7404debe3f8ee83f92c3c3f7a181c507ecf651e157ff43c` |
 | `AlexanderSignedTransfer.lean` | `6cc07884d2612ca9991805f4fc62d0a762959dc9c56f21636f6bd6d5d1bc3d67` |
 | `AlexanderSmoothPartialTransition.lean` | `bb8a62ace35b479c6e5e2501e9753485e66880040685681e43bb19e26b766bec` |
+| `AlexanderSourceClusterInvariant.lean` | `b467a5e11c7a97b2aeaafdcc179b827f4c6dad7fd751f5570335788e310ea5dd` |
 | `AlexanderSourceComponentCarriers.lean` | `4d4caebe73f494dad898d844137fc4d1bde52183bb3c93a883cd846c7e945358` |
 | `AlexanderSourceComponentGate.lean` | `7ab36bf41eb00901c0ae29676ddda2345b8e32e7760109e0e441b149270e9d14` |
 | `AlexanderTerminalPieceObstruction.lean` | `bb789eaf50cb7c3a1881ebe50a566dab52723ddf3695608acd8101d9834f6b9a` |
@@ -366,6 +368,8 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderTruncatedMeasuredPartition.lean` | `bb543f07f0925112e5d5098a2c072c3ca9f6bdb344b8e314dcaf085056fd57a4` |
 | `AlexanderTruncatedOneRecognition.lean` | `27432034bc6c3d5d53b911ee58d523f815cae091b2d749dc08d9339091d35b28` |
 | `AlexanderTruncatedPhysicalBounds.lean` | `8a47c4c93e3e984cae7e0ded501a1805ff17f4c22f3572d01fd3bb409a79fa99` |
+| `AlexanderTruncatedPositiveHistory.lean` | `370686c0b6e5b34e6cede8601fbd6fa20511397ce17b127e5a54a87212205925` |
+| `AlexanderTruncatedPositiveHistoryAE.lean` | `2b356a4ad62ccc1ee94e68cf5d2da53e3400c4bc77201595476d9089bd8cff95` |
 | `AlexanderTruncatedSignedIntegral.lean` | `9c460ae111ff447509ea1c64ef9d0d640aedcdb8854c028102b04487adbe9c51` |
 | `AlexanderTruncatedUnconditionalBound.lean` | `e9d0471c78193c4403e99fc526b4c0d767ae4330381b91e8f1322472d38db635` |
 | `AlexanderTruncatedWindowRecognition.lean` | `43f7d2adbc554c500c2c5526541124c693407eb851d67fe5efc2af1ac3f9085a` |
@@ -1758,6 +1762,10 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.isOpen_alexanderNonsimultaneousScatteringWordQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L112)
 - `Boltzmann.HardSphere.exists_nonsimultaneousOriginal_of_mem_scatteringWordQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L122)
 - `Boltzmann.HardSphere.scatteringWordQuotientDomain_subset_scatteringDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L141)
+
+## AlexanderObservationClusterBounds.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observation_clusterBounds_of_wordInvariant` — [source](../Boltzmann/HardSphere/AlexanderObservationClusterBounds.lean#L31)
 
 ## AlexanderObservationGate.lean
 
@@ -3209,6 +3217,11 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.AlexanderSmoothPartialTransition.trans` — [source](../Boltzmann/HardSphere/AlexanderSmoothPartialTransition.lean#L47)
 - `Boltzmann.HardSphere.alexanderSmoothPartialTransition_matchingLocalFlow` — [source](../Boltzmann/HardSphere/AlexanderSmoothPartialTransition.lean#L70)
 
+## AlexanderSourceClusterInvariant.lean
+
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixView.alexander_clusterBounds_iff_lineGraphInvariant` — [source](../Boltzmann/HardSphere/AlexanderSourceClusterInvariant.lean#L25)
+- `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixView.alexander_clusterBounds_iff_cGraphInvariant` — [source](../Boltzmann/HardSphere/AlexanderSourceClusterInvariant.lean#L60)
+
 ## AlexanderSourceComponentCarriers.lean
 
 - `Boltzmann.Molecule.RawIncidence.alexanderCComponentEquivDeletedCluster` — [source](../Boltzmann/HardSphere/AlexanderSourceComponentCarriers.lean#L31)
@@ -3377,6 +3390,14 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedWord_cluster_bounds` — [source](../Boltzmann/HardSphere/AlexanderTruncatedPhysicalBounds.lean#L47)
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedCollisionCount_le` — [source](../Boltzmann/HardSphere/AlexanderTruncatedPhysicalBounds.lean#L59)
 - `Boltzmann.HardSphere.ae_alexanderTruncatedHistory_collisionCount_le` — [source](../Boltzmann/HardSphere/AlexanderTruncatedPhysicalBounds.lean#L87)
+
+## AlexanderTruncatedPositiveHistory.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedHistory_exists_positiveHistoryBounds` — [source](../Boltzmann/HardSphere/AlexanderTruncatedPositiveHistory.lean#L37)
+
+## AlexanderTruncatedPositiveHistoryAE.lean
+
+- `Boltzmann.HardSphere.alexanderTruncated_positiveHistoryBounds_ae` — [source](../Boltzmann/HardSphere/AlexanderTruncatedPositiveHistoryAE.lean#L29)
 
 ## AlexanderTruncatedSignedIntegral.lean
 
