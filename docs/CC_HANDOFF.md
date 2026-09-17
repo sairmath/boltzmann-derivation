@@ -7,6 +7,44 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C514 starts from verified C513 `3516eb9`. The original regular C-state's
+ACTUAL intrinsic collision-pair word now decodes EVENT BY EVENT into its
+literal original atoms, starting with the empty completed set. Each
+step's readiness and pair incidence are proved from the exact earlier
+chronological prefix; no trace or atom matching is assumed.
+
+Equal CLOSED incoming histories on the SAME original molecule/labels,
+with independent regularity presentations, determine the whole original
+atom LIST, then the strict completed filter and existing gate. Actual
+sorted times identify each retained original REAL clock. The same
+arbitrary original presentation and actual trajectory readers identify
+both incoming virtual phases. Query-time events and future/outgoing
+germs are excluded, not silently identified. The history theorems retain
+C-kind, lowest layer one, WHOLE D, regularity and injective clocks;
+they need no fullness, dimension bound, positive query or oracle.
+
+Independent all-O coordinate laws give the exact image of ORIGINAL
+retained-C filters and unordered physical-pair incidence under the SAME
+deletion, labels and finite particle-count cast. They do not equate
+raw mixed-source readiness with the terminal C-target's readiness:
+the paper delegates mixed prescription to that target.
+
+Next: derive original mixed-state local-clock history invariance through
+the supplied deletion; construct the genuine empty-prefix zero-layer
+certificate and characterize the CURRENT first-band candidate interface.
+Those ignored drafts are not included or claimed verified. The latter
+criterion does not repair or interpret the printed first-band convention.
+The independent regular residual measure is not the unrestricted paper
+Delta; critical/grazing completion and physical indicator recursion remain.
+No arbitrary-oracle acceptance, P7.5, full (5.14)/(5.59), P5.16, weighted
+(5.88), arbitrary-subcollection BFK, counted initial reflection or Theorem 1
+is closed. Verification receipts follow actual completion in the ledgers.
+Protected edits and external worktrees remain untouched.
+Same active ten-minute heartbeat; local commits only, no push.
+
+
+## Previous operational frontier: C513 (2026-09-17)
+
 C513 starts from verified C512 `41502e4`. A SUPPLIED actual all-O
 deletion now gives a genuine complete positive prescribed candidate for
 the ORIGINAL mixed C/O local-clock assembly's incoming free continuation,

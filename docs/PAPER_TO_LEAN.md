@@ -19978,6 +19978,179 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 514: actual collision-history decoding and original coordinates (2026-09-17)
+
+Base: verified C513 `3516eb95e0271290574e26fb65c9b3f70daba92c`.
+Six modules prove actual EVENTWISE decoding into original atoms, then
+derive closed-history invariance of the completed set, existing gate,
+retained real clocks and ordered incoming virtual phases. Separate exact
+all-O coordinate laws preserve original retained C-atoms and physical pairs.
+
+Source: Definitions 3.1, 3.5, 3.7--3.11, COMPLETE Definition 3.17 /
+Footnote 6 / final all-O-deletion clause, Definition 3.22 / Remark 3.24,
+and Definition 7.3 / Remark 7.4(1), printed pages 25--33 and 64--67.
+Complete relevant contexts were read. These are implementation bridges
+for the unchanged physical definitions, not a new paper theorem.
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition317ActualChronologicalAtomReadiness proves EACH actual
+chronological original atom is enabled relative to exactly its earlier
+list prefix, and the SAME intrinsic occurrence pair meets it. Strict
+parent order gives every proper descendant a smaller original clock.
+The genuine event/atom equivalence locates its earlier actual index;
+strict monotonicity excludes the current atom from that prefix. Exact
+bottom-port readers give physical incidence, without a supplied matching
+or orientation. Only afterwards does the full list's finite set equal
+the original strict-time filter. This is not inferred backwards from
+equal counts or aggregate sets.
+
+Definition73ActualCollisionWordDecoder preserves the complete actual
+intrinsic unordered pair LIST, including repeated pairs and order. Its
+exact equality to the existing ordered-word list forgets ONLY each pair's
+orientation. A finite induction constructs the full enabled-atom trace
+with literal intermediate completed sets. The SAME C513 decoder, starting
+EMPTY, therefore returns the actual chronological ORIGINAL atom list.
+No successful trace or atom/pair alignment is a premise.
+
+Definition73ClosedHistoryAtomDecoding compares two states of the SAME
+original C-molecule and labels. Their branch-presentation families may
+differ. Existing strict event locality on equal CLOSED histories yields
+equal complete intrinsic pair lists; injectivity of the subtype-value
+list map loses no occurrence. Both feed the SAME deterministic decoder,
+and the two proved actual outputs give original-atom LIST equality.
+The strict atom filter and EXISTING gate for every physical pair follow
+only downstream. This is history invariance within this proved state
+class, not acceptance by an arbitrary reduction oracle.
+
+Definition73ClosedHistoryAtomClocks identifies the SAME original atom
+at each actual chronological index. The index cast uses only the
+history-derived equality of actual collision counts; full atom-list
+equality, not that count equality alone, identifies the atom. Sorted
+actual time equality and both original time readers then prove equality
+of EACH retained atom's literal real clock.
+
+Definition73ClosedHistoryIncomingPhases uses those proved same clocks
+and actual history configuration equality at that time. The genuine
+event reader applies to the SAME arbitrary original branch presentation
+on both states, even with independent regularity presentations.
+Invertibility of free transport identifies BOTH original incoming
+virtual phases. No orientation or phase alignment is assumed. Future
+edge phases, outgoing endpoint germs and whole original states are not
+identified.
+
+The history results retain original C-kind, well-formedness, normalized
+labels, lowest layer one, positive epsilon/tau, regular contact equations,
+WHOLE original D and injective real clocks. No fullness, dimension bound,
+positive query, prescribed band, terminal noncollision, future agreement,
+candidate, oracle or acceptance premise is added. Closed history is on
+[0,query], whereas decoded atoms are strictly before query. Empty carriers
+and query zero are included; query-time events are not silently retained.
+
+AllODeletionRetainedCAtomCoordinates independently proves that the actual
+inverse-clock target strict filter is EXACTLY the image of the original
+C-atom filter through the supplied cAtomEquiv and terminal C-kind-to-Atom
+equivalence. This holds for arbitrary real origins and original states,
+without analytic hypotheses. The unordered pair-incidence predicate
+commutes with the SAME deletion line map, normalized labels and finite
+particle-count cast, in BOTH directions. Deleted O-descendants and
+cross-strand paths do not justify identifying raw mixed-source readiness
+with terminal C-readiness. The paper delegates mixed dynamics to its
+C-target; no raw mixed-gate equivalence is claimed here.
+
+Frozen production manifest:
+
+- `Boltzmann/Molecule/Definition317ActualChronologicalAtomReadiness.lean`: 164 lines / 8366 bytes.
+  SHA256 `541391424a37731f83dd0e8328bc0025d7e87444acdf4b2d887cd802652408ef`.
+- `Boltzmann/Molecule/Definition73ActualCollisionWordDecoder.lean`: 158 lines / 7759 bytes.
+  SHA256 `045e0097d5949e81c990dfb79bba57c33c0719d8b269217b02e8d006bf887d27`.
+- `Boltzmann/Molecule/Definition73ClosedHistoryAtomDecoding.lean`: 157 lines / 9282 bytes.
+  SHA256 `9d9771be77c62a074c21e1aaec6b46926ae158c18390c2788ee8be6e047cd966`.
+- `Boltzmann/Molecule/Definition73ClosedHistoryAtomClocks.lean`: 129 lines / 7273 bytes.
+  SHA256 `2005ea5cfc43f4d193b437ce81e2652c1ddaeafe1f9f2c712adcf6d1ad3b77f9`.
+- `Boltzmann/Molecule/AllODeletionRetainedCAtomCoordinates.lean`: 112 lines / 5540 bytes.
+  SHA256 `a35a6c7fa05b5e3cf4bf23d4bff1d2f73085e3b8d9039fac4a6f6a4e33625dfa`.
+- `Boltzmann/Molecule/Definition73ClosedHistoryIncomingPhases.lean`: 96 lines / 5160 bytes.
+  SHA256 `752d48e7f3ab6265e2b19dc55a8e391e746ad18ac87b7bb4dd4a05f11f9609c9`.
+
+Total: 816 lines / 43380 bytes, 12 public THEOREMS and no public
+definitions. Four private theorems are excluded from BOTH registries.
+ActualChronologicalAtomReadiness and AllODeletionRetainedCAtomCoordinates
+are byte-identical to the final scratches. The other four change ONLY
+scratch imports to production; their final scratch hashes in packet order:
+`b95e988f07417612d272014dc9afaa6d7af63a170da8cec2280ea3d2dc7db822`,
+`bd5434b8620911fb01afdc464f1c1a115c1ee686c3313115437c77d1829dede3`,
+`541bc19ed3ae08f495a9ed524bae5013a18721cddec09f50e3b53e61de9a97b6`,
+`a9bd0c7ac3ced8a8fe0b29046d5f0277e3c8a2e6caf98efeaffa28615d7ff627`.
+All exact public names were checked against existing production providers
+and are registered once, in source order, in BOTH registries:
+
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssembledChronologicalCollisionAtom_enabled_at_prefix`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssembledChronologicalCollisionAtoms_toFinset`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73AssembledIntrinsicCollisionPairs_eq_orderedPairs`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73DecodeActualCollisionPairs_eq_chronologicalAtoms`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73DecodeActualCollisionPairs_toFinset`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73ChronologicalAtoms_eq_of_closedHistory`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73StrictAtomFilter_eq_of_closedHistory`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73MoleculePrescribedGate_iff_of_closedHistory`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73RetainedAtomTime_eq_of_closedHistory`
+- `Boltzmann.Molecule.AllODeletion.definition73LocalClockCompletedCAtoms_map`
+- `Boltzmann.Molecule.AllODeletion.normalizedParticlePairIntersectsAt_cAtomEquiv_iff`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73RetainedIncomingPhasePair_eq_of_closedHistory`
+
+Strict scratch compilation used trust zero, warnings as errors,
+autoImplicit false and DEFAULT resources throughout. Readiness passed
+THIRD ROOT1027 after only beta-reducing an existing inequality and spelling
+out the SAME two original bottom-port line witnesses. FIRST ROOT1862 had
+an opaque rewrite failure; SECOND ROOT55791 had unresolved line witnesses.
+ActualCollisionWordDecoder passed THIRD ROOT90300: an explicit Fin binder
+and named constructor/projection spelling preserve the SAME PairAt map.
+The first two trials ROOT71259 / ROOT93825 failed quotation prechecks;
+no quotation check was disabled. ClosedHistoryAtomDecoding passed SECOND
+ROOT70320 after the same notation spelling and composing the SAME actual
+decoder equalities explicitly instead of an opaque rewrite (FIRST ROOT90485).
+All failed logs are retained. Independent exact reversal recovered each
+original draft byte-for-byte; public statements and assumptions are unchanged.
+AtomClocks passed FIRST ROOT28571, retained-C coordinates FIRST ROOT39563,
+and incoming phases FIRST ROOT92270. Every successful strict session had
+actual exit ZERO and an empty log. Full independent semantic QA passed.
+
+Current C513 plus all six final scratches passed FIRST union ROOT18945,
+actual exit ZERO. All 12 public theorems use only permitted standard axioms.
+Union-log SHA256:
+`bf56254c7c45e554411fe514106524ecb4d50c5ce6614f79ee6e07ea4c72d50a`.
+All six production modules and the umbrella passed strict ROOT91879,
+actual exit ZERO, with seven empty logs and the same strict options.
+
+Next: transport the history result through the SUPPLIED all-O deletion
+back to ORIGINAL mixed-state C-atoms, and characterize the CURRENT
+zero-layer candidate interface using genuine empty-prefix geometry.
+Those ignored drafts are not included in this checkpoint. The first-band
+interface criterion is not a repair or interpretation of Footnote 6.
+
+No arbitrary oracle acceptance, full paper Delta, physical prescription-
+indicator equality, P7.5 or Theorem 1 is closed. Full (5.14)/(5.59), general
+Case 2, P5.16, weighted (5.88), arbitrary-subcollection BFK and counted
+initial reflection remain open. Protected edits and external worktrees
+are untouched. Same ten-minute heartbeat; local checkpoints only, no push.
+
+Final production verification passed at frozen index tree
+`cbb5a3ffe0d0880fe8a780a900d382a58cec6148`. Full verify FIRST
+ROOT10238 exited ZERO with "All local verification checks passed":
+11520 build jobs, 2864 modules, 2865 trust-audited Lean files, 5983
+internal import edges, 18215 audited declarations, 20368 blueprint
+declarations, 26 English-documentation files and 389 documents / 412
+local links. The absent Examples target was explicitly SKIPPED, not
+claimed compiled. Generated and dependency-lock checks were clean.
+Full verification log SHA256:
+`7886b30b6739dfbdee4d639dd0bd5410713fe42561327df04d8e01eeed67080c`.
+Post-build strict umbrella ROOT11001 exited ZERO with an empty log,
+trust zero, warnings as errors and autoImplicit false. Immutable packet
+QA passed on all 13 paths, exact registrations, source hashes, preserved
+prior history and the untouched protected edit. Only these three receipt
+paragraphs changed after the frozen full gate; final documentation and
+whitespace checks are run before the local checkpoint. No push.
+
 ## CYCLE 513: genuine mixed-state candidates and eventwise causal decoding (2026-09-17)
 
 Base: verified C512 `41502e4ca9b35d589adccc4acfe4876a09bd759a`.
