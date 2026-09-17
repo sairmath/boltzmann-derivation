@@ -23737,6 +23737,108 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 522: local source-domain characterization and actual time-prefix gates (2026-09-17)
+
+Base: verified C521 `112004dc7adbdbe4ee4ca37616391b6b4b52e4fb`.
+Two independently reviewed modules remove actual analytic and induction
+dependencies without modifying any core definition.
+
+Source: COMPLETE Definition 7.3, Remark 7.4, Proposition 7.5, its full proof,
+equations (7.3)--(7.16), and Remarks 7.6--7.7, printed pages 64--67.
+For prescribed gates also COMPLETE Definitions 3.15--3.17, Remark 3.16,
+Footnote 6 and Figure 8, printed pages 30--31. Complete source context and
+page images were inspected. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition73OpenDomainResidualCharacterization proves an IFF: a locally
+finite candidate agrees with the existing full regular associated measure
+AFTER restriction to U exactly when all continuous compact real tests
+supported inside U have the SAME actual original-volume residual limits.
+U is literally the time projection's inverse image of the existing strict
+D, retaining ALL strict layer bands and immediate-Parent inequalities.
+No total sector, closed Parent order or alternative time carrier replaces it.
+
+The private proof localizes the regular-measure comparison argument.
+Compact Urysohn bumps lie in V INTERSECT U; true compact finiteness makes
+the real-integral comparisons legitimate. Equality on compact subsets of U
+then yields equality of restricted measures by inner and outer regularity.
+The reverse direction uses literal vanishing of supported tests outside U,
+not a mollifier/indicator interchange. Candidate regularity is derived from
+local finiteness and the unchanged finite-dimensional topology.
+
+The public theorem retains the C520 profile and exact displayed approximant:
+positive dimension and epsilon, supplied nonnegative compact unit-integral
+profile, genuine source schedule/presentations/path/fullness, original
+Lebesgue volume, simultaneous residual, single printed flux and full
+scaling dimension. The measure is before the separate associated epsilon
+prefactor. Candidate mass outside U, INCLUDING boundary mass, is unrestricted.
+No new L1/Fubini, boundary-nullity, compatibility or physical hypothesis is
+added. Empty carriers and the possibly empty source domain remain allowed.
+
+Definition75HeadRemovalTimePrefixGate proves that the independently
+computed original strict real-time prefix is exactly the removed head
+plus the decoded target strict prefix through the actual retained-atom
+equivalence. Its ONLY new premise beyond the existing removal input is
+that the head time is STRICTLY before the absolute real cutoff. No D,
+injective-clock, chronological-sector, regular-state or supplied completed
+set is assumed. The C520 gate theorem now applies to these actual filters,
+using its SAME inherited labels and physical-particle finCongr pair.
+
+The head is not strictly completed at its own event time, so a non-strict
+head-cutoff inequality would not suffice. In assembled local-clock dynamics
+the absolute cutoff is origin PLUS query, not query alone unless the origin
+vanishes. This does not construct tail trajectory continuation, identify a
+history oracle, or equate a raw mixed gate with physical prescription:
+Definition 3.17 still passes to the all-O-deleted C-molecule.
+
+Frozen production sources (316 lines / 16,152 bytes):
+
+- Definition73OpenDomainResidualCharacterization.lean: 216 lines /
+  11,153 bytes; one public and two private theorems; SHA256
+  `4bb0857748049f50b0e6b67053796251c32136abb5df92da37e4828c0850cc37`.
+- Definition75HeadRemovalTimePrefixGate.lean: 100 lines / 4,999 bytes;
+  two public theorems, no private declarations; SHA256
+  `08fc51a3ad748e038084b115bcf2dde7e32467583f61252ba0896ee62558dd47`.
+
+Both are byte-identical to their reviewed scratch files, with production
+imports only. Three explicit public names occur exactly once in each
+registry; private helpers are excluded:
+
+- `Boltzmann.Molecule.definition73FullRegularAssociatedMeasure_restrict_realAssociated_eq_iff_compactResidualLimits`
+- `Boltzmann.Molecule.Definition75SmallestAtomRemovalInput.realTimePrefix_eq_insert_image_tail`
+- `Boltzmann.Molecule.Definition75SmallestAtomRemovalInput.moleculePrescribedGate_realTimePrefix_after_head_iff`
+
+Independent complete semantic/direct-API reviews passed. FIRST scratch
+strict ROOT65906 (C1660) and ROOT49044 (C1661) each exited ZERO with empty
+logs and no proof repair. All strict runs use trust zero, warnings as
+errors, autoImplicit false and DEFAULT resources.
+
+Next physical dependency: actual post-head trajectory covariance through
+the existing head/tail phase chart, not merely its event gate. The complete
+regular-extension event still has no proved AE identification with the
+physical equation-(7.10) indicator. Noncompact inputs and their genuine L1,
+arbitrary fixed-end disintegration, unrestricted Delta, P7.5, weighted
+(5.88) and Theorem 1 remain open. No source-boundary countermodel or
+boundary-nullity theorem is claimed. External Section-10, toy/Claude and
+Fable work and the protected split are unchanged; same heartbeat, no push.
+
+FIRST production-plus-umbrella strict ROOT70724 completed with actual
+exit ZERO and three empty logs. FIRST full verification ROOT84564 completed
+with actual exit ZERO and "All local verification checks passed" on frozen
+index tree `63a34724feb2f1882564246901d754fa128bc515`:
+11,551 build jobs, 2,895 modules, 2,896 trust-audited files,
+6,049 internal edges, 18,274 public axiom declarations using only
+Classical.choice, Quot.sound and propext, 27 English-documentation files,
+393 documentation files with 412 local links, and 20,427 blueprint
+declarations. The absent Examples target was explicitly SKIPPED.
+Full-gate log SHA256:
+`45b18d94e6e754bc8b9db4806ffba1adb42c2afcbac2dd8b9f9cf5e352323f57`.
+Post-build strict umbrella ROOT61540 also completed with actual exit ZERO
+and an empty log. Only completed receipt/frontier wording follows the
+frozen gate; production sources and registrations remain unchanged.
+The independent C1662 after-head trajectory draft stays ignored and is
+outside this checkpoint. No claim of its completion is included here.
+
 ## CYCLE 521: intrinsic Radon and compact-test uniqueness (2026-09-17)
 
 Base: verified C520 `1c0720eb52c1a0dd07dd4e5fb0d20e45f30e9008`.
