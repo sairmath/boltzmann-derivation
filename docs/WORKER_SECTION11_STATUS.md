@@ -1,13 +1,54 @@
 # Section 11 worker status
 
-## Current work: original Proposition 11.24 and legal input splitting
+## Current status: original Proposition 11.24 is blocked (checkpoint 061)
 
-The active long-running goal and the existing fifteen-minute automation now
-prioritize the original Proposition 11.24 coefficient-one bound. The target
+The long-running goal is blocked on the original Proposition 11.24
+coefficient-one bound. The existing fifteen-minute automation remains active
+to check for a concrete source clarification, translation correction or
+relevant new result; unchanged evidence does not trigger repeated audits or
+new conditional wrappers. The target
 is the unchanged `toyConnectionCount <= toyPairedCrossBonds.card`, equivalently
 the original bond-subset statement in `ToyLayerPaperStatement.lean`. It is
 not a disjoint matching or a stronger prescribed assignment to each line.
 The goal remains open. Progress on other toy algorithms does not close it.
+
+The blocking condition persisted through goal setup, checkpoint 060 and the
+current independent audit. Under the current audited finite interpretation,
+the existing theorem
+[candidate_selected_totalCrossBonds_add_two_le](../Boltzmann/Molecule/Cutting/ToyPathSelectedCrossDeficit.lean#L42)
+proves `cross.card + 2 <= rhoDoublePrime` at the actual successive maxima.
+Every proposed subset of these original cross bonds is therefore too small.
+Finding another entry assignment or partner selection cannot establish the
+unchanged target for this candidate.
+
+The two excluded lines have literal labels `2*m+3` and `2*m+4`. They both
+meet the same isolated C-atom in the lower layer; upstairs, each continues
+through an atom-free rooted line. They are not globally empty particle
+lines. Their lower connection uses the same atom, which is allowed by
+Definition 3.19. Exact F clause B allows a line itself to be a root; the
+lower clause D connects the two distinct roots through that atom, and the
+upper clause D allows each root to have already been a previous root.
+The existing upper-atom absence proof transports actual incidence through
+the native gluing maps and retains both distinct original line labels.
+
+The current audit of Definitions 3.1 and 3.12--3.20 found no additional
+nonzero-trajectory, nonzero-indicator or nonzero-integral membership
+condition. Definition 3.22 defines an indicator by prescribed dynamics;
+it does not require the support of every F-class indicator to be nonempty.
+An actual associated reduction and an independently prescribed flow remain
+different claims, but that distinction is not an extra printed premise of
+the finite Proposition 11.24 statement. A new concrete original condition
+excluding the candidate, or a verified correction of the translated
+semantics, is needed to advance the original proof. The blocker is not
+resolved by constructing arbitrary later functions in a source record.
+
+This records incompatibility of the target with the current audited finite
+interpretation, not a refutation of the paper's final estimate. No premise,
+coefficient or carrier is changed. Checkpoint 061 changes only this status
+document and external audit records; production remains exactly the
+checkpoint-060 version with its full passing verification.
+
+### Checkpoint 060: legal input splitting
 
 Checkpoint 060 rechecks the original splitting scope. Definitions 8.8 and
 8.9 allow a finite indicator partition of the same Q, and Definition 9.4
