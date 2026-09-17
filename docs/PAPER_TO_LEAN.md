@@ -1,5 +1,47 @@
 # Paper-to-Lean crosswalk
 
+## C523: Actual post-head trajectory continuation (2026-09-17)
+
+Base: verified C522 `96e8dc6adc91616e15953491e6139ae82410cbe2`.
+Locked source: arXiv:2408.07818v3, Definition 3.17 including Footnote 6,
+Definition 7.3, Remark 7.4 and Proposition 7.5 proof part 3, printed pages
+30 and 64--67. The original incoming value at an event and outgoing
+boundary in (7.16) remain distinct.
+
+Production module:
+`Boltzmann/Molecule/Definition75HeadRemovalTrajectoryContinuation.lean`.
+SHA256: `93ae26bfae98ad513add4bfa5f26c114df0a10af61a9da4b6c8d4ee110c63865`.
+145 lines, 7920 bytes, one public theorem:
+`Boltzmann.Molecule.Definition75SmallestAtomRemovalInput.definition73AssembledTrajectory_retained_eq_after_head`.
+It is registered exactly once in both public registries.
+
+The actual canonical retained assembly equals the original assembly
+strictly after the removed head, with the literal physical-particle count
+cast. The existing removal input, normalized labeling and strict parent-time
+order are retained. No target regularity, alignment, epsilon or dimension
+premise is added. The original clock is unchanged; the head instant is
+excluded. The proof selects an actual original edge-time cell, excludes
+both incoming head edges, and applies the genuine upper-representative
+phase map and target/source cell readers.
+
+This does not prove physical governing-oracle continuation, the mixed
+all-O-deleted prescription identity, collision germs, unrestricted Delta,
+Proposition 7.5 or Theorem 1. The C1663/C1664 drafts are outside this
+checkpoint. Independent source review and production strict compilation
+(ROOT50178) passed. Fresh production and umbrella strict compilation and
+the complete intended-index gates passed in ROOT41012, actual exit zero.
+The frozen index was `45a749536321bfc8db00230ba695fa9ff0ff9776`.
+The gate checked 11552 build jobs, 2896 modules, 2897 trust-scanned files,
+6051 internal edges, 18275 public axiom declarations, 20428 blueprint
+declarations, 27 English documents and 395 documents / 412 local links.
+The absent Examples target was explicitly skipped. The complete gate log
+ends with All local verification checks passed; SHA256:
+`b929f4ccf7a0856d45616a67d62c69914bf572feddc097a65c177c32bcef14d0`.
+Only verification receipts change after these gates; the source freeze and
+registries remain byte-identical. Independent eight-path packet QA passed.
+The unrelated PARALLEL_WORK_SPLIT edit is preserved and excluded.
+
+
 Status: active paper-to-Lean crosswalk; entries distinguish proved,
 conditional, and boundary-relative results.
 
