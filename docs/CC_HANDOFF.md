@@ -7,6 +7,41 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C520 proves the compact residual approximation in ORIGINAL full-real
+ordinary volume, with the actual measure-preserving charts, literal
+residual, single printed flux and unchanged associated epsilon factor.
+The target is the EXISTING independent full regular associated measure
+and functional. Signed continuous compact tests, positive dimension and
+epsilon, nonnegative compact unit-integral profiles and the source's
+full-molecule chart are retained. No Borel-profile/L1/Fubini premise is added.
+
+The actual smallest-atom removal now preserves and reflects retained
+strict order, transports proper descendants/completed sets and physical
+particle pairs, and intertwines the EXISTING next-collision gates.
+Only the removed atom is structurally retagged; retained kinds stay exact.
+This is not trajectory continuation or a replacement governing oracle.
+Mixed physical prescriptions still use the all-O-deleted C-molecule,
+not the raw mixed gate. Existing first-band/history obstructions remain.
+
+Root next addresses original discontinuous source inputs and actual
+prescribed-flow continuation. Inside-domain tie-nullity does not prove
+parent-boundary nullity or a mollifier/indicator interchange. Exact
+restriction of an identified regular measure is a distinct route.
+No noncompact/whole-physical-input, arbitrary-fixed-end, full Delta,
+P7.5, weighted (5.88) or Theorem 1 closure is claimed.
+
+Production strict ROOT3535/ROOT26155 and post-build umbrella ROOT28294
+all exited ZERO. Full intended-index gates ROOT87935 exited ZERO:
+11,548 build jobs, 2,892 modules and 18,267 public axiom declarations.
+The C520 ledgers record exact source freezes and the full-gate log hash.
+Independent semantic reviews passed; core definitions, original
+assumptions and normalizations remain unchanged. The ignored C1659
+Radon/compact-test characterization draft is outside this freeze.
+External Section-10, toy/Claude and Fable ownership is preserved.
+Same ten-minute heartbeat; local checkpoint only, no push.
+
+## Previous operational frontier: C519 (2026-09-17)
+
 C519 promotes the genuine JOINT original-product compact residual limit.
 The actual strict residual preimage of a measurable residual null set is
 proved jointly null via its Jacobian and positive radial product. A single
