@@ -28,7 +28,7 @@ narrower theorem or silently weakened.
 
 | Supplied statement | Current evidence and exact remaining work |
 |---|---|
-| Boltzmann Proposition 1.2 ordinary Alexander consumer | The finite Euclidean all-real-time AE unique, measure-preserving physical flow and genuine quotient/local-smooth statements are proved. Open nondegenerate free-tail cells now have a proved conull coverage theorem: almost every actual real-time trajectory has genuine past and future tails beyond all actual collisions. No inhabitant of `OriginalHardSphereRegularityInput` is constructed: endpoint-correct collision-chart gluing and the single CLOSED null exceptional-set certificate remain separate obligations. Locked paper page 4 explicitly prints this closed-set condition. Do not infer it from a conull invariant G-delta domain, or assume that an AE-measurable flow has open preimages. |
+| Boltzmann Proposition 1.2 ordinary Alexander consumer | The finite Euclidean all-real-time AE unique, measure-preserving physical flow and genuine quotient/local-smooth statements are proved. Actual two-ended finite-window evaluations now define an OPEN quotient scattering domain with conull physical lift. Literal finite-history gluing constructs a whole-real original for every member, with exact incoming phases and ordered events. No inhabitant of `OriginalHardSphereRegularityInput` is constructed: invariance of the new smaller domain, an open globally nonsimultaneous subcarrier, incoming raw-phase topology and the single CLOSED null exceptional-set certificate remain obligations. Ordinary quotient membership can include disjoint simultaneous collisions. Locked paper page 4 explicitly prints closedness. Do not infer it from a conull invariant G-delta domain or AE measurability. |
 | BFK Theorem 1: optional hard-sphere reflections | `PhysicalFiniteTrajectory.collisionCount_le_bFKCollisionBound` proves the physical finite-path bound without nonoverlap; `not_nonempty_infiniteCollisionSequence` excludes infinite indexed events. `BFK.exists_arbitrarily_many_zeroDeflection_contact_tags` now strictly proves that the literal non-strict algebraic contact/update rule alone allows arbitrarily many gratuitous tags with no velocity change. Genuine reflections, not these tags, are counted. The source aggregation below records the exact convention. |
 | BFK Theorem 2: cylinder billiards | Physical configuration reflections, cylinder support, actual finite path extraction, the finite bound and exclusion of infinite indexed reflections are proved. The source aggregation below separates finite paths, infinite sequences and arbitrary raw trajectories. |
 | BFK Lemma 1: common-cylinder nondegeneracy | Connected-component contraction proves `BFK.cylinder_nondegeneracy` with concrete positive constant `(2 * (N + 1)^2)^(-1)`, including empty obstacle graphs. See the source aggregation below. |
@@ -43,6 +43,29 @@ narrower theorem or silently weakened.
 | Alexander (5): truncated cluster/recollision bounds | Exact physical collision-graph components satisfy both bounds by actual one-event induction. Literal source component and cluster equivalences prove C-molecule bond recollision equals collisions minus particle lines plus one, including isolated particles. `truncatedExactCluster_closed_bounds` transfers the particle cap and nonnegative source bond recollision cap for the concrete physical rule under a genuine C-molecule reduction and `1 <= Lambda`, WITHOUT terminal collision freedom. Proved global finiteness constructs a later strict observation retaining exactly the original closed events. For genuine reductions, the existing source particle-count gate now equals the actual history gate, and any two reductions at the same closed horizon have identical gates. Arbitrary-history reduction existence and identification with the printed source semantics remain. Particle count is explicit; no equality with the literal printed atom-count variant is asserted. |
 
 ## Active implementation sequence
+
+After pushed checkpoint `e6a3575`, genuine free endcaps and actual local
+uniqueness construct the whole-real completion of a CLOSED finite original
+history with geometric past/future tails. Exact ordered-event correspondence
+preserves physical pairs, normals and incoming values, and transports finite
+interior unordered nonsimultaneity to the completion. The actual continuous
+finite-window evaluations define open two-ended quotient neighborhoods.
+Membership is equivalent to literal local original witnesses with the actual
+endpoint tails. Completion supplies a global original for every point of the
+same positive-integer-window union, and the previous AE theorem gives its
+conull physical lift. The new domain lies in the old invariant carrier; it
+is NOT yet proved invariant itself or globally nonsimultaneous. The raw
+incoming-carrier topology, closed-null certificate and source-rule obligations
+remain OPEN. No mere AE-measurable map is used to infer open preimages.
+
+The four source modules and both integration targets pass six unchanged-byte
+actual-path strict trust-zero, warnings-as-errors, autoImplicit-false checks.
+All four individual real builds pass; every one of the 26 new declarations
+is registered exactly once. The unchanged complete verification gate exits
+zero in 395.147 seconds, including all public axiom and blueprint checks.
+The source/handoff record links immutable evidence and the inventory retains
+exact signatures and hashes. No invariant nonsimultaneous closed-null
+consumer or printed source-rule correspondence is certified by these checks.
 
 After pushed checkpoint `c29b1f8`, actual equal-velocity diagonals are proved
 null in positive-dimensional phase volume. The actual real-time volume law

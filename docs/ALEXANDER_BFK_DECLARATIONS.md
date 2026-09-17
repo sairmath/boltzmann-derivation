@@ -305,6 +305,10 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderRegularTransfer.lean` | `8b654be124bf5d4b85f0bc25ed8d5ccd02962783d3f8301de2de3cf283edc382` |
 | `AlexanderRelativeFreeFlight.lean` | `0b6b53db71df8534ef03efb5044cb1c1c014c02c2f76ab6f4d88a960bf0901a9` |
 | `AlexanderSaltationDeterminant.lean` | `083a29ebddedf00b7997a71598b927706ada726282fe57ac573593099233ca08` |
+| `AlexanderScatteringCompletion.lean` | `aad6f5a0e7e036242a124f38ad3ee9bef683d4ebc16101bde5be231abe7a5cd8` |
+| `AlexanderScatteringFreeEndcaps.lean` | `f5fad01ad05750156e0df703def4b8e124d4b9399e10a035af9adc4de168aec1` |
+| `AlexanderScatteringQuotientDomain.lean` | `a34c0b92404779ed67219f209c30a9c60ce1cfdc91898cb1f66d38072a683447` |
+| `AlexanderScatteringQuotientRealization.lean` | `682f86990d3c7570ce3c2f26480c4285b75a4dd35447d13c422e20fc898dd6c8` |
 | `AlexanderScatteringTailCoverage.lean` | `a4120b1b5cd25b13e3ab05ae90823f86d128a7f06726f359aa032bcbf0fa2c2d` |
 | `AlexanderScatteringTailDomain.lean` | `83e51d1b5c5af1d8f78c54f17586345b184e23259712d659e4a818648dd01dde` |
 | `AlexanderScatteringTailRealization.lean` | `2e515ae07778dfc3bb5900dc0efaea6bf8aa4cae7a82913edd88f451e33f9f90` |
@@ -2832,6 +2836,44 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.det_id_add_smulRight` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L28)
 - `Boltzmann.HardSphere.det_add_smulRight_image` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L45)
 - `Boltzmann.HardSphere.det_collisionTimeCorrection` — [source](../Boltzmann/HardSphere/AlexanderSaltationDeterminant.lean#L56)
+
+## AlexanderScatteringCompletion.lean
+
+- `Boltzmann.HardSphere.alexanderScatteringCompletion` — [source](../Boltzmann/HardSphere/AlexanderScatteringCompletion.lean#L40)
+- `Boltzmann.HardSphere.alexanderScatteringCompletion_eqOn` — [source](../Boltzmann/HardSphere/AlexanderScatteringCompletion.lean#L49)
+- `Boltzmann.HardSphere.alexanderScatteringCompletion_past` — [source](../Boltzmann/HardSphere/AlexanderScatteringCompletion.lean#L65)
+- `Boltzmann.HardSphere.alexanderScatteringCompletion_future` — [source](../Boltzmann/HardSphere/AlexanderScatteringCompletion.lean#L75)
+- `Boltzmann.HardSphere.OriginalHardSphereTrajectoryOnOpenInterval.original_scatteringCompletion` — [source](../Boltzmann/HardSphere/AlexanderScatteringCompletion.lean#L88)
+- `Boltzmann.HardSphere.realTimeOriginalCollisionAtPair_scatteringCompletion_iff` — [source](../Boltzmann/HardSphere/AlexanderScatteringCompletion.lean#L132)
+- `Boltzmann.HardSphere.noSimultaneousCollisions_scatteringCompletion` — [source](../Boltzmann/HardSphere/AlexanderScatteringCompletion.lean#L169)
+
+## AlexanderScatteringFreeEndcaps.lean
+
+- `Boltzmann.HardSphere.originalOnOpenInterval_shiftedFree_of_realWindow` — [source](../Boltzmann/HardSphere/AlexanderScatteringFreeEndcaps.lean#L33)
+- `Boltzmann.HardSphere.alexander_strictFree_of_reversedTail` — [source](../Boltzmann/HardSphere/AlexanderScatteringFreeEndcaps.lean#L47)
+- `Boltzmann.HardSphere.alexander_futureTail_original_extensions` — [source](../Boltzmann/HardSphere/AlexanderScatteringFreeEndcaps.lean#L60)
+- `Boltzmann.HardSphere.alexander_pastTail_original_extensions` — [source](../Boltzmann/HardSphere/AlexanderScatteringFreeEndcaps.lean#L83)
+
+## AlexanderScatteringQuotientDomain.lean
+
+- `Boltzmann.HardSphere.alexanderFutureTailQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientDomain.lean#L33)
+- `Boltzmann.HardSphere.alexanderPastTailQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientDomain.lean#L39)
+- `Boltzmann.HardSphere.mem_alexanderFutureTailQuotientDomain_iff` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientDomain.lean#L56)
+- `Boltzmann.HardSphere.mem_alexanderPastTailQuotientDomain_iff` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientDomain.lean#L69)
+- `Boltzmann.HardSphere.isOpen_alexanderFutureTailQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientDomain.lean#L83)
+- `Boltzmann.HardSphere.isOpen_alexanderPastTailQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientDomain.lean#L91)
+- `Boltzmann.HardSphere.alexanderScatteringWindowDomain` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientDomain.lean#L101)
+- `Boltzmann.HardSphere.isOpen_alexanderScatteringWindowDomain` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientDomain.lean#L113)
+- `Boltzmann.HardSphere.alexanderScatteringQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientDomain.lean#L126)
+- `Boltzmann.HardSphere.isOpen_alexanderScatteringQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientDomain.lean#L133)
+
+## AlexanderScatteringQuotientRealization.lean
+
+- `Boltzmann.HardSphere.mem_alexanderScatteringWindowDomain_iff` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientRealization.lean#L64)
+- `Boltzmann.HardSphere.exists_realTimeOriginal_of_mem_scatteringQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientRealization.lean#L118)
+- `Boltzmann.HardSphere.alexanderScatteringQuotientDomain_subset_invariantCarrier` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientRealization.lean#L151)
+- `Boltzmann.HardSphere.mem_scatteringQuotientDomain_of_realTimeOriginal` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientRealization.lean#L171)
+- `Boltzmann.HardSphere.scatteringQuotientDomain_lift_ae` — [source](../Boltzmann/HardSphere/AlexanderScatteringQuotientRealization.lean#L191)
 
 ## AlexanderScatteringTailCoverage.lean
 
