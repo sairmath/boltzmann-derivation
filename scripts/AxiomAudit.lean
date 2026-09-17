@@ -18360,3 +18360,27 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.MoleculeData.toyCutTwoConn_actual_good_outputs
 #print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_outputs_goodThirtyThree
 #print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_outputs_shapes
+
+-- Section 11 Model II saved-branch actual outputs and original counts.
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutInitialFreeMap
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutInitialFreeMap_reader_port
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutInitialFreeMap_atomLayer
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutInitialFreeStateMap
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutInitialFreeStateMap_reader_port
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutInitialFreeStateMap_atomLayer
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutInitialStateSelection_eq
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelII_actual
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelII_exists_complete_actual
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelII_actual_good_outputs
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelIIUpperStateMap
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelIIUpperStateMap_reader_port
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelIIUpperStateMap_atomLayer
+#print axioms Boltzmann.Molecule.RawIncidence.toyCutModelII_lower_actual
+#print axioms Boltzmann.Molecule.RawIncidence.toyCutModelII_upper_actual
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompStep.toyCut_exists_mainAction
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.toyCut_exists_mainActions
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.toyCut_actions_legal
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.toyCut_exists_actual_replay
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.toyCut_actual_good_outputs
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.toyCut_outputs_goodThirtyThree
+#print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.toyCut_outputs_shapes
