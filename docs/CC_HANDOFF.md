@@ -7,6 +7,39 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C498 starts from verified C497 `56d85ff`. Actual physical local forests
+and their independently chosen AL-prime now map to the exact original owner
+fibers, with a genuine index equivalence and BOTH oriented raw edges intact.
+The complete multiplier is a product over these recomputed local indices
+of C497's genuine actual owner-component interaction complements. Dynamics,
+ambient input, event-off neutral one and empty fibers are unchanged.
+
+Actual restricted O-atoms are equivalent to the independently defined
+ORIGINAL internal selected-edge fiber, with full source-pair readers.
+The supplied sourceDeletedEdge's exact BASE C-cluster is the actual
+inverse-trace retained-cluster reader, including atom-free lines. This does
+not establish serial raw-edge identity with the creation trace.
+
+The existing full physical split/retained link remains explicit; its
+locality field is unused. Sparse inherited particle/root labels are not
+compressed. Nineteen public declarations and exact hashes are frozen in the
+three ledgers. Fresh strict scratches/current-main union and independent
+source QA passed; production/full-gate receipts follow actual completion.
+
+Next lift each literal original source edge into the sparse owner BASE,
+then identify actual restricted O-atoms with the ACTUAL physical local
+forest. Ignored C1522/C1523 are next drafts, outside this checkpoint.
+On-two-events local interaction contexts can be constructed by actual
+same-label transport; no associated-flow restriction result follows.
+
+Independent sparse local boundary, associated restriction closure/local
+well-definedness, certified overlap-order splitting, (5.14)/(5.59),
+general Case 2, P5.16, weighted (5.88), BFK/initial reflection and Theorem 1
+remain open. Preserve the protected work-split edit and external worktrees.
+Same active ten-minute heartbeat; local checkpoints only, no new push.
+
+## Historical operational frontier: C497 (2026-09-17)
+
 C497 starts from verified C496 `b70e381`. Actual owner-local potential
 pairs now recover BOTH original endpoints, base raw edges and reconstructed
 raw edges. Each original AL-prime noninteraction factor equals a GENUINE
