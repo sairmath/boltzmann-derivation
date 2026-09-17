@@ -7,6 +7,38 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C521 derives compact finiteness, local finiteness and regularity of the
+EXISTING original full regular associated measure from genuine compact-test
+integrability. These properties hold for all real epsilon, all dimensions
+and empty carriers; the original full-molecule chart assumptions remain.
+
+For positive dimension and epsilon, a supplied nonnegative compact
+unit-integral profile and the actual C520 ORIGINAL-volume approximants
+uniquely determine that measure among locally finite candidates. Candidate
+regularity is derived. No new measure, source-Delta definition, L1/Fubini
+premise, coordinate compatibility or boundary-nullity assumption is added.
+The residual, printed flux, volume and dimension factors remain literal.
+
+This is compact-test measure identification, NOT a discontinuous-indicator
+limit or the physical equation-(7.10) event identity. Inside-D tie-nullity
+does not remove Parent boundary faces. Next: audit the genuine open-domain
+restriction route and transport actual strict time prefixes through head
+removal, retaining the local/absolute clock distinction and mixed C-molecule
+semantics. C1661 is ignored delegated scratch outside this checkpoint.
+
+Scratch strict ROOT80704, production/umbrella ROOT46920 and post-build
+umbrella ROOT29955 exited ZERO. Full intended-index gates ROOT40107 also
+exited ZERO: 11,549 build jobs, 2,893 modules and 18,271 audited public
+declarations. The C521 ledger records the exact freeze and gate-log hash.
+Local open-domain characterization is separately drafted in ignored C1660;
+the real-time prefix draft C1661 likewise stays outside the C521 freeze.
+No full Delta, noncompact/physical-input, arbitrary-fixed-end, P7.5,
+weighted (5.88) or Theorem 1 closure is claimed. Other frontiers and external
+Section-10, toy/Claude and Fable ownership remain unchanged.
+Protected edits are unchanged. Same ten-minute heartbeat; local only, no push.
+
+## Previous operational frontier: C520 (2026-09-17)
+
 C520 proves the compact residual approximation in ORIGINAL full-real
 ordinary volume, with the actual measure-preserving charts, literal
 residual, single printed flux and unchanged associated epsilon factor.

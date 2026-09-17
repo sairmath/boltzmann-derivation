@@ -37638,6 +37638,101 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 521: intrinsic Radon and compact-test uniqueness (2026-09-17)
+
+Base: verified C520 `1c0720eb52c1a0dd07dd4e5fb0d20e45f30e9008`.
+This checkpoint proves local finiteness and regularity of the EXISTING
+full regular associated measure, then uniquely characterizes it by the
+actual original-volume residual/printed-flux compact-test limits.
+It introduces no replacement measure or new source-distribution definition.
+
+Source: COMPLETE Definition 7.3, Remark 7.4, Proposition 7.5 with its proof,
+equations (7.3)--(7.16), and Remarks 7.6--7.7, printed pages 64--67.
+The complete context and all four page images were inspected again.
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The new results are rigorous representation lemmas for the regular
+full-molecule chain, not claims that a whole numbered paper result is closed.
+
+The merged worker's actual continuous compact-test integrability gives
+finite mass on every compact: a continuous compact Urysohn bump equal
+to one there is genuinely integrable; restricting it and using the
+constant-integrability criterion proves compact finiteness. The unchanged
+finite-dimensional topology then yields local finiteness and regularity.
+These three conclusions retain EVERY natural dimension, real epsilon and
+empty carrier. Fullness, line-path well-formedness, the existing schedule
+and genuine branch presentations remain explicit for the original chart.
+Only derived local Borel/topological property instances are installed;
+no measure, topology, measurable-space or finite enumeration is replaced.
+
+The uniqueness theorem fixes a supplied nonnegative compact profile with
+ordinary product-volume integral ONE. Thus it does not rely on vacuous
+quantification over admissible profiles. For positive dimension and
+epsilon, C520 gives the actual original-volume approximant limit for every
+signed continuous compact test. If any locally finite candidate measure
+has these SAME displayed limits, uniqueness of real limits gives equality
+of all compact-test integrals. Candidate regularity is derived, and the
+regular-measure extensionality theorem proves equality with the existing
+full regular associated measure. No candidate-regularity, L1, Fubini,
+boundary-nullity or physical-trajectory hypothesis is added.
+
+The approximant keeps the literal simultaneous residual, one printed-flux
+factor, full residual dimension, exact ordinary full-real volume, actual
+coordinate charts and real atom times. This is the measure BEFORE the
+separate associated epsilon prefactor; C520's functional theorem retains
+that prefactor exactly. No scalar is silently inserted or omitted.
+
+Frozen production source:
+`Boltzmann/Molecule/Definition73FullRegularRadonCharacterization.lean`,
+182 lines / 9,516 bytes; SHA256
+`861523b73473746cb522978d0c91f7018184275f9e79861690f9f3e1cc7e82f7`.
+It is byte-identical to the reviewed scratch after a namespace-only repair.
+Four explicit public theorems, no private declarations, definitions or
+global instances; registered exactly once in each registry:
+
+- `Boltzmann.Molecule.isFiniteMeasureOnCompacts_definition73FullRegularAssociatedMeasure`
+- `Boltzmann.Molecule.isLocallyFiniteMeasure_definition73FullRegularAssociatedMeasure`
+- `Boltzmann.Molecule.regular_definition73FullRegularAssociatedMeasure`
+- `Boltzmann.Molecule.definition73FullRegularAssociatedMeasure_unique_of_compactResidualLimits`
+
+Independent source/direct-API review passed. FIRST scratch strict ROOT88285
+exited ONE because the TopologicalSpace namespace was not open for
+PseudoMetrizableSpace. Opening that namespace changes no statement or
+mathematical argument. SECOND scratch strict ROOT80704 exited ZERO with an
+empty log. All strict runs use trust zero, warnings as errors,
+autoImplicit false and DEFAULT resources.
+
+This does not prove convergence after multiplying approximants by the
+discontinuous source-domain indicator. Inside-domain tie-nullity does not
+establish nullity of strict Parent boundary faces. Restriction of the
+identified regular measure is a different operation. The actual equation
+(7.10) bridge from complete regular extensions to molecule-prescribed
+dynamics remains open, as do noncompact source inputs, arbitrary fixed-end
+disintegration, unrestricted Delta, Proposition 7.5, weighted (5.88) and
+Theorem 1. No historical obstruction is resolved by naming this measure.
+
+External workers retain Section-10 structural, toy/Claude and Fable scopes.
+The head/tail real-time prefix bridge is separately delegated in ignored
+C1661 scratch and is outside this freeze. Protected PARALLEL_WORK_SPLIT
+is unchanged. Same ten-minute heartbeat; local checkpoint only, no push.
+
+FIRST production-plus-umbrella strict ROOT46920 completed with actual
+exit ZERO and two empty logs. Independent frozen-packet review passed:
+eight intended paths, exact source hash, four exact registrations and
+2,893 unique imports. FIRST full verification ROOT40107 completed with
+actual exit ZERO and "All local verification checks passed" on frozen
+index tree `9f25a0a1784c1cbf52740626d6954f9d601db1c0`:
+11,549 build jobs, 2,893 modules, 2,894 trust-audited files,
+6,045 internal edges, 18,271 public axiom declarations using only
+Classical.choice, Quot.sound and propext, 27 English-documentation files,
+393 documentation files with 412 local links, and 20,424 blueprint
+declarations. The absent Examples target was explicitly SKIPPED.
+Full-gate log SHA256:
+`ab72dc7bfb87d21b7a3dc1904a3bcd527f0c4c44857c7a05aaa9c72b6dea4ba2`.
+Post-build strict umbrella ROOT29955 also completed with actual exit ZERO
+and an empty log. Only completed receipt/frontier wording follows the
+frozen gate; production sources and registrations remain unchanged.
+
 ## CYCLE 520: original full-real residual limit and actual head-removal gate (2026-09-17)
 
 Base: verified C519 `a234082dfc43f2d10fb27214aa59812dea5bbfe9`.
