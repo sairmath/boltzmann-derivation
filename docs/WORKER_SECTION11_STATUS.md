@@ -1,6 +1,6 @@
 # Section 11 worker status
 
-## Current status: actual DOWN implemented; original 11.24 remains blocked (checkpoint 063)
+## Current status: actual DOWN verified; original 11.24 remains blocked (checkpoint 063)
 
 ### Checkpoint 063: complete DOWN on actual original-direction molecules
 
@@ -46,11 +46,29 @@ Section 5 chosen-regime uniqueness and locality results supply no missing
 upper-atom incidence. The original Proposition 11.24 coefficient-one bound
 therefore remains blocked, unchanged by the DOWN execution results.
 
-The six new production files and nine explicit public declarations are
-listed in the inventory below. Their integration preserves both existing
-public registries. Independent semantic review passed. The full frozen
-integration verification is recorded in the following verification update;
-no previous verification log is claimed to cover these new files.
+### Checkpoint 063 verification
+
+All six new production files passed `--trust=0`,
+`-DwarningAsError=true` and `-DautoImplicit=false`, with zero diagnostics.
+Their nine explicit public declarations are present in both registries;
+the previous registry contents remain exact prefixes. The complete Toy
+inventory now contains 475 files and 2465 explicit public names. The
+cumulative strict record since the authorized main synchronization covers
+86 new production files and 355 declarations; all recorded source hashes
+were rechecked against the current files.
+
+Full `scripts/verify.sh` passed all ten stages on frozen integration commit
+`34ab5e8295fc0cd7b2732554a9c18cad9c8c25e0` in 114.660 seconds.
+Verification log SHA256:
+`bc726ac8bd027c29f20732099c28aac37abb81fe118c1b09db3563bc8cc9e776`.
+The audit checked 2788 Lean files, 2787 imports, 5826 internal dependency
+edges, 17838 axiom-audited declarations and 19991 blueprint declarations.
+Only Classical.choice, Quot.sound and propext occur in the audited axioms.
+Independent semantic review passed. The checkpoint-063 packet contains
+strict commands and logs, complete and incremental source/declaration
+inventories, the original-bound audit and the frozen verification record.
+This post-verification update changes only the status document; the original
+Proposition 11.24 lower bound remains unproved.
 
 ### Checkpoint 062: author notes, endpoint semantics and parameter audit
 
