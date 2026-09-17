@@ -18,6 +18,102 @@ The continuation below constructs the unchanged ordinary consumer from a
 single explicit raw closed-null complement. The remaining prescribed/truncated
 source-semantic obligations still prevent full supplied-TeX completion.
 
+### Complete incoming history witnesses after `5f4f66b`
+
+The earlier-cut checkpoint is committed and pushed as
+`5f4f66bd9b72c56cc4791f81943aa1b46967643c`. This continuation removes its
+specific full-history obstruction on ACTUAL parsed-prescribed positive-band
+histories. The unchanged `Definition43HistoryReductionWitness` is inhabited,
+not replaced by an event-set or cardinality proxy.
+
+`AlexanderIncomingFreeContinuation` defines a literal splice: preserve the
+original trajectory through a collision-free earlier cut `U`, and continue
+its actual phase by the Euclidean free shear. The genuine free-flight law
+and incoming endpoint continuity prove equality with the original on the
+ENTIRE closed interval `[0,T]`. A possible original collision AT `T` does
+not change that incoming value and is not performed by the extension.
+All ordered past labels and oriented normals are retained. The full new
+collision set is precisely the original STRICT carrier before `T`; an
+original event at zero is retained when `T > 0`.
+
+`AlexanderIncomingContinuationAdmissible` proves all Definition 3.7 fields.
+Its explicit finite break set is the strict incoming carrier with `U`
+inserted; no invalid closure property of arbitrary discrete sets is used.
+`AlexanderIncomingContinuationPointwise` differentiates the actual free
+shear and transports phase germs, including the within-`Ici 0` derivative
+at zero. `AlexanderIncomingContinuationCertificate` constructs EVERY field
+of an existing modified certificate. Its governing property is the original
+history-sensitive rule for `t < T` and false for `t >= T`. The extension is
+NOT claimed to obey the original future governing rule. Original `d >= 2`,
+positive diameter, labeled initial phase and all physical laws are retained.
+For an arbitrary actual modified certificate the construction requires only
+`T > 0` and finiteness of the strict incoming carrier; its earlier cut and
+free window are derived, not added as certificate hypotheses.
+
+`AlexanderPrescribedObservationView` retains the literal source line
+identities and original normalized physical-label equivalence. Actual
+member-edge realization proves the exact label-agreement field for the
+canonical oriented segment representative. No particle owner is recovered
+from counts. `AlexanderPrescribedIncomingHistoryReduction` derives incoming
+finiteness from the concrete prescribed rule, transfers the SAME actual
+word to the extension, and extends that word to `T+1` with no new event.
+The existing event, maximal-piece, incidence, parent-order and source atom
+realization constructions give a prescribed reduction at `T` ITSELF. Full
+history equality and genuine label agreement then fill the unchanged
+`Definition43HistoryReductionWitness.positiveLayers` constructor.
+
+The source-facing capstone is
+`ModifiedDynamicsCertificate.parsedPrescribed_exists_positiveHistoryWitness`.
+Its exact inputs are an ACTUAL certificate for the concrete parsed-prescribed
+rule, source `WellFormed`, `ell >= 1`, the unchanged `tau > 0`, and the literal
+closed band `ell * tau <= T <= (ell + 1) * tau`. `WellFormed` retains both
+line-path and parent-acyclic laws. No collision-free terminal, strict lower
+band bound, supplied word, parse, reduction, label-agreement, finite-count or
+semantic-oracle assumption is added. Positive-band lower boundaries and
+terminal collisions are covered. This is existence, not arbitrary-history
+or layer/link uniqueness, and not the printed governing-rule correspondence.
+
+All six new modules, the umbrella and complete axiom audit pass EIGHT
+unchanged-byte actual-path checks with
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`. Six individual real
+Lake builds also pass. All 22 new public declarations are registered exactly
+once in both registries; the inventory now has 380 modules and 2,120
+declarations. The unchanged full `./scripts/verify.sh` exits zero in 430.516
+seconds: 10,425 build jobs, 1,769 umbrella modules, 1,770 trust-scanned files,
+3,656 internal edges, 11,345 axiom declarations and 13,498 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur.
+The absent optional examples target is explicitly skipped. Exact signatures
+and source SHA-256 hashes are in the declaration inventory. Immutable
+evidence is in the [eight strict checks](ALEXANDER_BFK_INCOMING_CONTINUATION_STRICT.json),
+[six real builds](ALEXANDER_BFK_INCOMING_CONTINUATION_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_INCOMING_CONTINUATION_VERIFY.json) and
+[verbatim full-gate log](ALEXANDER_BFK_INCOMING_CONTINUATION_VERIFY.log).
+The full-gate log SHA-256 is
+`4cb64044a4a0b4be63c24317bd2b693927c458131f08bcdd0e77a68a189cba4c`.
+These checks certify the displayed positive incoming-history existence
+statements, not the remaining full supplied-TeX obligations.
+
+Current handoff: next construct a source C-molecule directly from an arbitrary
+actual finite incoming physical word, instead of requiring a source molecule
+and its prescribed parse. The literal incoming continuation and the positive
+history-witness packaging can now be reused. The existing zero-layer
+first-band semantic oracle remains refuted by an interior collision; this
+cannot be repaired by excluding only terminal events or silently reindexing
+the layer. Printed-rule identification and atom-versus-particle-line count
+semantics remain OPEN. The ordinary closed-null consumer stays constructed.
+Full supplied-TeX closure is NOT claimed. Locked sources and protected
+parallel work are unchanged; automatic continuation remains active.
+
+A concrete next construction, still UNPROVED here, can use the literal
+finite collision-word positions as atoms, the original `Fin N` as physical
+lines, and two temporal ports for each of the two distinct event participants.
+Adjacent visits along each labeled particle give its bonds and terminal
+ends; a particle with no visit needs its OWN empty edge. Prove the resulting
+line paths, two-port laws and parent acyclicity before adding actual event
+layers. Real times and ordered witnesses must determine the maximal-piece
+and event maps. Equality of carrier sizes is not a substitute for these maps,
+and initial-link choices and printed source semantics remain separate.
+
 ### Exact earlier cuts of incoming histories after `7d3be9c`
 
 The ordinary closed-null consumer checkpoint is committed and pushed as
@@ -77,7 +173,7 @@ The full-gate log SHA-256 is
 These checks certify the displayed earlier-cut event, gate and physical
 reduction statements, not the unresolved full incoming-history interface.
 
-Current handoff: the constructed reduction is at `U < T`, NOT a semantic
+Historical checkpoint handoff: the constructed reduction is at `U < T`, NOT a semantic
 reduction of the entire history on `[0,T]`. In particular it is not substituted
 for `Definition43HistoryReductionWitness` at `T`, whose extension must agree
 with the full supplied history. If the original trajectory collides at `T`,

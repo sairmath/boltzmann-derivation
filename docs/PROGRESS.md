@@ -1,5 +1,38 @@
 # Progress log
 
+## 2026-09-17: constructed whole-history incoming continuations
+
+Starting from pushed `5f4f66bd9b72c56cc4791f81943aa1b46967643c`, six modules
+construct a literal incoming-only free continuation and every field of its
+actual modified certificate. It preserves the full original closed history,
+including an incoming terminal collision value, but does not perform the
+terminal reflection. The strict incoming carrier, ordered witnesses and
+within-nonnegative-time motion equation are proved exactly. Future collision
+gates are explicitly disabled, not claimed equal to the original future rule.
+
+The concrete parsed-prescribed rule supplies finite carriers and the actual
+word/parse. Genuine physical piece correspondence and the original labeling
+construct the unchanged positive `Definition43HistoryReductionWitness` at
+the ORIGINAL terminal time. The source atom-submolecule realization remains
+available. All positive-band lower boundaries are included with the original
+duration; a free terminal or an earlier same-band cut is no longer required.
+
+Eight unchanged-byte actual-path trust-zero, warnings-as-errors,
+autoImplicit-false checks and six individual real builds pass. All 22 new
+declarations are registered exactly once; the inventory has 380 modules and
+2,120 declarations. The unchanged complete gate exits zero in 430.516
+seconds: 10,425 build jobs, 1,769 umbrella modules, 1,770 trust-scanned files,
+3,656 internal edges, 11,345 axiom declarations and 13,498 blueprint
+declarations. Only the three permitted standard axioms occur. The absent
+optional examples target is explicitly skipped. Immutable actual logs and
+source hashes are linked from the source/handoff record and inventory.
+
+The source record gives exact hypotheses, public signatures and remaining
+scope. Arbitrary incoming C-molecule construction, the refuted first-band
+zero-layer oracle, printed-rule correspondence and atom-count semantics
+remain OPEN. The ordinary closed-null consumer remains proved. Locked
+sources and protected parallel work are unchanged.
+
 ## 2026-09-17: earlier closed cuts of actual incoming histories
 
 Starting from pushed `7d3be9cd8ddbf4b4f7773166ff844cbd44372a8e`, three modules
