@@ -7,6 +7,43 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C517 starts from verified C516 `3cbd722d`. The genuine compact-test
+residual approximation now converges AFTER ordinary bottom integration,
+as displayed ITERATED integrals. Every domination and fiber-integral
+measurability hypothesis is derived. The final theorem retains positive
+dimension/epsilon and the same nonnegative compact unit-integral profile,
+without a Borel-profile premise or strict-support cutoff.
+
+The actual inverse test has a derived compact-bottom L1 bound uniform
+in residual coordinates. Genuine weighted ordinary fiber L1 follows from
+the actual Jacobian INTEGRABILITY EQUIVALENCE, not total-integral equality.
+Original fiber integrals are strongly measurable even for merely AE
+profiles: a Borel representative is compared in residual coordinates
+through exact transport at each bottom. The single uniform bottom-AE
+limit and actual compact sections then give dominated convergence.
+
+Root next proves genuine JOINT AE measurability via a measurable null
+envelope and strict-residual null-preimage control, then joint L1 and
+the left-hand Fubini step. Fiberwise AE equality alone is not joint AE
+equality. Printed Phi and radial J remain distinct off contact.
+
+The external worker owns compact-test L1/Fubini for the EXISTING
+residual-Dirac JOINT measure and its exact all-edge/full-real coordinate
+migration, on an independent branch from C516. The local C1655 draft
+is uncompiled reference material, not a verified result. Do not duplicate
+that task or edit the worker's files.
+
+The explicit-public mixed local-clock history trial now passes strict
+compilation without semantic changes; it and the first-band CURRENT
+interface draft remain unpromoted. No joint-product approximation,
+physical prescription recursion, arbitrary fixed ends, noncompact/
+discontinuous tests, full Delta, P7.5 or Theorem 1 is claimed closed.
+Earlier analytic/combinatorial frontiers remain open in the ledgers.
+Protected edits and external worktrees are untouched.
+Same ten-minute heartbeat; local checkpoints only, no push.
+
+## Previous operational frontier: C516 (2026-09-17)
+
 C516 starts from verified C515 `7f8bab2b`. The genuine ordinary-volume
 residual approximation now accepts EVERY continuous compact test, with
 no strict-support cutoff. ONE original bottom-AE set precedes all tests

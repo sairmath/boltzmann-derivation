@@ -23737,6 +23737,175 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 517: genuine compact residual limit after bottom integration (2026-09-17)
+
+Base: verified C516 `3cbd722dddeb05642419aa4bc0bacc2993afeca2`.
+Six modules prove the ordinary-bottom ITERATED integral limit for every
+continuous compact original joint test, with all needed domination and
+fiber-integral measurability DERIVED. Positive dimension and epsilon
+remain. The profile is nonnegative, compactly supported and has integral
+one in the SAME original atom-output product volume; no Borel-profile
+or integrability premise is added to the limiting theorem.
+
+Source: COMPLETE Definition 7.3, Remark 7.4, all THREE parts of the
+Proposition 7.5 proof, equations (7.3)--(7.16), and Remarks 7.6--7.7,
+printed pages 64--67. The complete context was reread. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition73LiteralResidualCompactBottomBound derives a SINGLE bound
+for all bottom configurations and residuals. The actual radius-product
+times the original joint test is globally continuous and compactly
+supported. The genuine inverse test equals this weighted function only
+on its actual residual image and is zero elsewhere. It also vanishes
+off the literal compact bottom projection of the original support.
+The resulting compact-bottom indicator is integrable under ORIGINAL
+bottom volume. No inverse properness, joint inverse measurability or
+global continuity of the zero-extended inverse test is assumed.
+
+Definition73LiteralResidualWeightedIntegrable proves genuine L1 of the
+EXACT original scaled-profile/printed-flux integrand at every bottom.
+A unit Bochner integral already gives profile L1; positive Haar scaling
+preserves it. Multiplication by the bounded AE-measurable inverse test
+gives residual-space L1. The actual Jacobian INTEGRABILITY EQUIVALENCE
+then transports this onto the strict stratum; the positive finite radial
+Jacobian cancels ONLY its own inverse. Printed flux is zero off that
+stratum. This is not a deduction of L1 from a total-integral identity.
+The profile may be signed and need not have compact support for this
+integrability theorem; no positive-dimension premise is used.
+
+Definition73JointCompactTestMeasurability proves that each fixed-bottom
+section of a continuous compact joint test is continuous and compact.
+It also proves measurability of the actual ORIGINAL integrand jointly
+in scale, bottom and outputs for an EXPLICITLY Borel measurable profile.
+This auxiliary premise is not imposed on the limiting theorem. All real
+scales and diameters are retained in that helper, with no inverse map.
+
+Definition73CompactBottomIntegralBound derives a common bottom-L1
+bound for the actual ordinary fiber integrals. The bound is chosen
+BEFORE every nonnegative unit-integral profile, every positive scale
+and every bottom. Exact unrestricted transport and actual Haar scaling
+give the integral estimate, including zero-dimensional atom-output
+spaces. Compact support of the profile is not needed for this bound.
+No joint-L1 or Fubini conclusion is inferred from the integral estimate.
+
+Definition73OrdinaryFiberIntegralMeasurable proves strong measurability
+of the ORIGINAL bottom-dependent fiber integral for an AE strongly
+measurable profile and measurable joint test. Its Borel representative
+is internal only. Nonzero Haar scaling transfers AE agreement in
+RESIDUAL coordinates; exact ordinary transport is applied separately to
+both profiles at EACH bottom. Integral congruence in residual coordinates
+therefore proves pointwise equality of the fiber integrals. Only the
+representative's actual joint integrand is used in the measurable-integral
+theorem. No nonlinear pullback of a merely AE identity is used.
+
+Definition73BottomIntegratedCompactResidualApproximation applies the
+countably-generated-filter dominated convergence theorem at real atTop.
+The previously proved SINGLE bottom-AE set applies to the varying compact
+sections of the joint test. Strong measurability of actual fiber integrals
+and the common integrable bound supply the other hypotheses at eventually
+positive scales. The conclusion is exactly the iterated ordinary
+bottom/output approximation converging to the ordinary bottom integral
+of the INDEPENDENT residual-Dirac fibers. The original atom-output
+dimension, both ordinary volumes, and printed flux ONCE remain literal.
+Empty bottom/atom carriers, empty strict fibers and signed tests remain.
+
+Frozen production manifest:
+
+- `Boltzmann/Molecule/Definition73LiteralResidualCompactBottomBound.lean`: 133 lines / 7047 bytes.
+  SHA256 `934f5edcc1742d4c51cef7eaad2f03dcca34cefb74d491e36e0aec969a31710c`.
+- `Boltzmann/Molecule/Definition73LiteralResidualWeightedIntegrable.lean`: 222 lines / 12474 bytes.
+  SHA256 `d7564664dbb81b974c9d8f114e2a25d2ea9f5c393b6b89c49602c0c5de2b3d0e`.
+- `Boltzmann/Molecule/Definition73JointCompactTestMeasurability.lean`: 111 lines / 5708 bytes.
+  SHA256 `837f9c9787d92ce1cb063c0bc851d48fd861aee41bdce7b7a512ec61136fd2f9`.
+- `Boltzmann/Molecule/Definition73CompactBottomIntegralBound.lean`: 105 lines / 5542 bytes.
+  SHA256 `95331d8d6b12a242dbf98a03944d569987c9de3006034d881cf3ab52fe96a7f1`.
+- `Boltzmann/Molecule/Definition73OrdinaryFiberIntegralMeasurable.lean`: 145 lines / 7890 bytes.
+  SHA256 `79d747cf52354274a406305f41279c483d0760d20ff36a47461ee3fb555315bf`.
+- `Boltzmann/Molecule/Definition73BottomIntegratedCompactResidualApproximation.lean`: 108 lines / 5745 bytes.
+  SHA256 `522929d196d8d41807508b6e2b533f0937fc84398172f0357debe23d291ce91c`.
+
+Total: 824 lines / 44406 bytes, seven public THEOREMS and one private
+theorem, with no new definitions. The first three files are byte-identical
+to their final scratches. The other three change ONLY scratch imports;
+their scratch hashes in order are
+`5c081bf07f28b56ca6defabb49dcfaf76c8dedb3e056f9c60182b660bb503f8c`,
+`cec8a5304432e7e66910a5910c476a427d6677b61bc89cdeebf558da0f2c9582`,
+`d9f372f8b3505503c9be2abcbea51dba8c6445bbb098488be4f112f34fe5e5c3`.
+Providers were checked globally. Both registries include each exact name
+ONCE, in source order, excluding the private helper:
+
+- `Boltzmann.Molecule.exists_integrable_compactBottomBound_definition73LiteralResidualCompactTest`
+- `Boltzmann.Molecule.integrable_definition73LiteralResidual_printedFlux_scaledProfile`
+- `Boltzmann.Molecule.continuous_hasCompactSupport_definition73JointCompactTest_section`
+- `Boltzmann.Molecule.measurable_definition73LiteralResidual_scaledPrintedFlux_joint`
+- `Boltzmann.Molecule.exists_integrable_compactBottomBound_definition73LiteralResidual_integral`
+- `Boltzmann.Molecule.stronglyMeasurable_integral_definition73LiteralResidual_scaledPrintedFlux`
+- `Boltzmann.Molecule.tendsto_integral_bottom_integral_definition73LiteralResidual_printedFlux_compact`
+
+All scratch passes used trust zero, warnings as errors, autoImplicit
+false and DEFAULT resources. C1645 passed FIRST ROOT48340. C1646 passed
+SECOND ROOT26840 after exposing only the existing local MeasurableAdd
+instance (FIRST3549 failed). C1647 passed FOURTH ROOT62249 after deriving
+only existing Borel/countability/scalar-action instances (FIRST44640,
+SECOND85311, THIRD99510 failed). C1648 passed FIRST ROOT28388. C1649
+passed SECOND ROOT22565 after qualifying the existing Measure namespace
+(FIRST77915 failed); its local additive instance was exposed before the
+first compile. C1646/C1649 then recompiled with empty logs in ROOT84787
+after prior-cycle scratch imports were retargeted to production; its
+subsequent C1650 FIRST compile failed on instance synthesis. C1650 passed
+THIRD ROOT9899 after deriving only four existing local Borel/countability
+instances (SECOND83681 also failed). No statement or measure changed.
+Independent full semantic QA and exact proof-delta reversals passed;
+all failed logs are preserved and no resource limit was raised.
+
+Current C516 plus all six scratches passed FIRST union ROOT37326,
+actual exit ZERO, with all seven declarations using only permitted
+standard axioms. Union-log SHA256:
+`afe16d7db994fa6e15ea21c1d54b80cfeafd19b0e1cb2cdfa702fb49d6380c41`.
+All six production modules and the umbrella passed serial strict
+ROOT30113, actual exit ZERO with seven empty logs and the same strict
+options. No original volume enumeration is globally overridden.
+
+Next: prove joint ordinary AE measurability via a measurable null
+envelope and the actual joint strict-residual null-preimage theorem;
+derive joint L1 from actual fiber L1 and the integral-of-norm bound.
+Only then may Fubini replace the displayed ITERATED approximant by
+one product-volume integral. These drafts are outside this checkpoint.
+The external worker owns residual-Dirac JOINT-MEASURE compact L1/Fubini
+and exact all-edge/full-real coordinate migration, starting at C516.
+Its existing C1655 reference draft is UNCOMPILED, not accepted work.
+Root must not duplicate or modify that reserved task.
+
+The separate mixed local-clock history route is no longer blocked at
+declaration generalization: explicit private AND public telescopes passed
+FIRST ROOT22786, default resources, empty log, with exact semantic QA.
+That standalone trial and the first-band CURRENT interface draft remain
+unpromoted and outside this analytic checkpoint.
+
+This does NOT establish joint-product Fubini, identify the full printed
+Delta, extend to discontinuous whole-domain/physical indicators or
+noncompact observables, or settle arbitrary fixed-end disintegration.
+P7.5, full (5.14)/(5.59), general Case 2, P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1
+remain open. Protected edits and external worktrees are untouched.
+Same existing ten-minute heartbeat; local checkpoints only, no push.
+
+FIRST full frozen-index verification ROOT45037 completed with actual
+exit ZERO and "All local verification checks passed" on index tree
+`5a36084ae758a4427d4ae7747270878c07c62c31`. It checked 11,539 build
+jobs, 2,883 modules, 2,884 trust-audited Lean files, 6,018 internal
+import edges, 18,242 public axiom declarations (only Classical.choice,
+Quot.sound and propext), 26 English-documentation files, 389
+documentation files with 412 local links, and 20,395 blueprint
+declarations. The absent Examples target was explicitly SKIPPED.
+Full-gate log SHA256:
+`b5a9c0c365a4fd82809242b60eefda419b6dc20c99d378bb7cc00eb2b378ac62`.
+Post-build strict umbrella ROOT80054 completed with actual exit ZERO
+and an empty log. Independent immutable-packet QA passed all 13
+intended files, their source/registry hashes, complete preserved
+history and protected-edit exclusion. Only this verification receipt
+was added after the frozen gate; no Lean or registry changed.
+
 ## CYCLE 516: bottom-AE compact residual limit without a strict-support cutoff (2026-09-17)
 
 Base: verified C515 `7f8bab2b79182fcbc11b015658db4bb62fe724d9`.
