@@ -7,6 +7,26 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C524 integrates the full Section-11 worker dependency branch through
+dc206039: 139 new modules, 487 additional public declarations and an
+unchanged-source quantitative toy layer-selection theorem. This is not
+the printed coefficient-one bound or the full Section-12 proposition.
+Exact numerical/model/goodness and zero-exceptional-component hypotheses
+are retained. Both registry unions and all incoming source hashes pass
+independent review. Fresh complete gates and both strict trust-zero
+compilations ROOT28739 exited ZERO: 11,691 build jobs, 3,035 modules,
+18,762 axiom-audited declarations and 20,915 blueprint declarations.
+The C524 ledgers record exact receipts and the audited local-cache reuse.
+
+See PROJECT_STATUS_20260917 for the current dependency-based overview.
+WORKER_SECTION10_STRUCTURAL_HANDOFF is the GitHub-portable copy of the
+existing assignment, not a new dispatch. Root next resumes the physical
+prescription recursion and source L1 frontier; ignored C1663/C1664 remain
+unverified and outside this integration. Protected edits and external
+worker ownership are unchanged. This user requested main GitHub sync.
+
+## Previous operational frontier: C523 (2026-09-17)
+
 C523 prepares the actual canonical retained-assembly equality strictly
 after the head, preserving the original clock, physical labels and strict
 parent-time order. No target alignment or regularity is assumed. Its
@@ -16,8 +36,8 @@ passed. Full intended-index gates ROOT41012 exited zero: 11552 build jobs,
 C523 ledgers. Collision-germ and retained-regularity
 drafts are not included. Physical prescription recursion and unrestricted
 Delta/P7.5/Theorem 1 remain open. The latest user authorized GitHub sync
-and review/integration of the external Section 11 delivery. C522 has been
-pushed; unrelated edits and external worker ownership remain protected.
+and review/integration of the external Section 11 delivery. C522 and C523
+have been pushed; unrelated edits and external worker ownership remain protected.
 
 ## Previous operational frontier: C522 (2026-09-17)
 
