@@ -18,7 +18,63 @@ The continuation below constructs the unchanged ordinary consumer from a
 single explicit raw closed-null complement. The remaining prescribed/truncated
 source-semantic obligations still prevent full supplied-TeX completion.
 
-### Exact source count comparisons after `4bf0195`
+### Physical source count-gate counterexample and integration handoff
+
+After pushed `fcd4d521e4c7fa24d4348c172ad3bf3b1e662f2d`, three modules
+construct the previously proposed physical discrepancy. For EVERY Euclidean
+dimension `d >= 2`, three unit-diameter particles have exactly one genuine
+nonzero reflection, on pair `{0,1}` at time 1. Particle 2 is retained, with
+transverse position `3 e_1`. The actual collision carrier is exactly `{1}`
+and the strict incoming word at time 2 is the literal single edge `{0,1}`.
+A fixed time-only schedule constructs an actual modified certificate; it
+ignores candidate histories and is NOT asserted to be a truncated rule.
+
+The existing finite-incoming API constructs ONE genuine positive source view
+and its unchanged full `Definition43HistoryReductionWitness`, with duration
+1, layer 1 and terminal 2. On that SAME view, for EVERY natural `Gamma`,
+the existing printed-atom gate at `Lambda = 2` accepts unordered pair
+`{0,2}`, while the existing particle-line gate rejects it. The word proof
+derives component carriers `{0,1}` and `{2}`, event carriers `{none}` and
+empty, and zero recollisions from literal graph connectivity. No source,
+parse, reduction, component count, oracle soundness or physical replacement
+certificate is assumed. Actual maximal pieces, side incidence and incoming
+semantics are retained through the constructed witness.
+
+This refutes GENERAL same-cap gate equivalence on genuine histories. It
+does NOT refute existence of either dynamics, prove a cluster-bound failure
+for an actual printed-rule certificate, or prove which view an arbitrary
+oracle selects. The collision is strictly inside the observation interval,
+so this is independent of the earlier first-band counterexample. The exact
+prescribed ambient governing-rule identity remains open. Ordinary closed-null
+regularity and the positive particle-count consumer remain proved; complete
+supplied-TeX and paper-consumer closure is NOT claimed.
+
+The six public declarations and their exact source SHA-256 hashes are in
+the [declaration inventory](ALEXANDER_BFK_DECLARATIONS.md). Main-thread
+integration instructions and the exact remaining source issues are in the
+[integration handoff](ALEXANDER_BFK_INTEGRATION_HANDOFF.md). The user's latest
+instruction is to push this checkpoint and hand it off, then await the main
+proof task's next assignment rather than select another proof milestone.
+
+Verification: all three modules and both integration targets pass FIVE
+unchanged-byte actual-path checks with `--trust=0 -DwarningAsError=true
+-DautoImplicit=false`. Three real individual Lake builds pass; all six public
+declarations are registered exactly once. The task inventory contains 403
+modules and 2,244 declarations. The unchanged full `./scripts/verify.sh`
+exits zero in 249.466 seconds: 10,448 build jobs, 1,792 umbrella modules,
+1,793 trust-scanned files, 3,699 internal edges, 11,469 axiom declarations
+and 13,622 blueprint declarations. Only `propext`, `Classical.choice` and
+`Quot.sound` occur. The absent optional examples target is explicitly skipped.
+Immutable evidence comprises the
+[five strict checks](ALEXANDER_BFK_SOURCE_COUNT_COUNTEREXAMPLE_STRICT.json),
+[three real builds](ALEXANDER_BFK_SOURCE_COUNT_COUNTEREXAMPLE_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_SOURCE_COUNT_COUNTEREXAMPLE_VERIFY.json) and
+[verbatim full-gate log](ALEXANDER_BFK_SOURCE_COUNT_COUNTEREXAMPLE_VERIFY.log).
+The full-gate log SHA-256 is
+`e2bace5be55a15f41891c64eaf5f93088110c19cdc19bb7d7b7eb4fd59477a50`.
+The complete gate certifies this worker tree, not an untested merge into main.
+
+### Historical checkpoint: exact source count comparisons after `4bf0195`
 
 The same-view source-bound checkpoint is committed and pushed as
 `4bf01950e8cb03c5dcdda8c0e21648d1b04ebff7`. The continuation rechecked the
@@ -70,7 +126,7 @@ The full-gate log SHA-256 is
 This verifies the exact source count comparisons, not original-cap gate
 equality, the proposed physical discrepancy example or full source closure.
 
-Current handoff: the shifted gate implications and source atom-bound
+Historical handoff at the comparison-only checkpoint: the shifted gate implications and source atom-bound
 consequence are proved. They are NOT equalities at the original threshold
 and do NOT identify the two governing Booleans or their dynamics. Do not
 retype a certificate for one rule as a certificate for the other: collision
@@ -83,7 +139,7 @@ positive particle-count consumer remain proved. Full supplied-TeX and paper-
 consumer closure is OPEN; protected parallel work and locked sources are
 unchanged.
 
-Unproved next implementation route: the existing
+Historical implementation route (now completed in the counterexample above): the existing
 `BFK.radialSingleReflectionTrajectory` permits three particles with labels
 0 and 1 colliding once and label 2 stationary. Its unit-diameter physical
 reconstruction already provides genuine admissibility, the exact singleton

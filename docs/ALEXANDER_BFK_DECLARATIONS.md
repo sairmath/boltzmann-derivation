@@ -342,6 +342,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderScatteringTailDomain.lean` | `83e51d1b5c5af1d8f78c54f17586345b184e23259712d659e4a818648dd01dde` |
 | `AlexanderScatteringTailRealization.lean` | `2e515ae07778dfc3bb5900dc0efaea6bf8aa4cae7a82913edd88f451e33f9f90` |
 | `AlexanderScatteringTimeShift.lean` | `d9d73338f6b9a31de67124da8c6852daeaa10c260cdd3ea9ec11ddc6b25fa107` |
+| `AlexanderScheduledFiniteTrajectory.lean` | `3a1fc77db2522186a2f858cb5483c856cc6793559d97f1941ace9262efd1b2ac` |
 | `AlexanderSeparationContinuation.lean` | `11ab9af2372f177861d84008214534afb3b4eacb07f96cbf4595810c38587821` |
 | `AlexanderSignedFiberPartition.lean` | `b026ed740541ce165f45b4b3d63dc15b899b6d55208425cc2856eb85f608a14a` |
 | `AlexanderSignedLocalChangeOfVariables.lean` | `1f7dc528b22f3f0d7d832f3c1739f468c4d9380f80d4c47028c4c4cefe9ea2f6` |
@@ -354,7 +355,9 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderSourceComponentCarriers.lean` | `4d4caebe73f494dad898d844137fc4d1bde52183bb3c93a883cd846c7e945358` |
 | `AlexanderSourceComponentGate.lean` | `7ab36bf41eb00901c0ae29676ddda2345b8e32e7760109e0e441b149270e9d14` |
 | `AlexanderSourceCountComparison.lean` | `77a62ef1afa9b3ae38900396093113a6e184063636b48a0d1cbdc15b5e2830b5` |
+| `AlexanderSourceCountCounterexample.lean` | `4ae66c45e8e7ec4b4203af576871e1ad325e739ec1f104149acd2145a65b0439` |
 | `AlexanderTerminalPieceObstruction.lean` | `bb789eaf50cb7c3a1881ebe50a566dab52723ddf3695608acd8101d9834f6b9a` |
+| `AlexanderThreeParticleCountWord.lean` | `9822a9f872c4ad2daf6aad09d23e53f19128fd001d3ecbbf7ecc1df0be578061` |
 | `AlexanderTraversalEdgeSlots.lean` | `7cf62a7bea72ee4b4a249bb8c9b2f8be830317234529688acd6e6cc66a9971eb` |
 | `AlexanderTruncatedChronologyCover.lean` | `ccdda133cb40a50cc49017c2cf7c75660fb09bc0310dddf8cffe1c4fd236885c` |
 | `AlexanderTruncatedChronologyDifferential.lean` | `e98be7963425291c3792879f83753709adbe7b41ace53b88b6040ce6527f5d41` |
@@ -3167,6 +3170,11 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.scatteringTails_extend` — [source](../Boltzmann/HardSphere/AlexanderScatteringTimeShift.lean#L72)
 - `Boltzmann.HardSphere.RealTimeOriginalHardSphereTrajectory.exists_integer_scatteringTails_at` — [source](../Boltzmann/HardSphere/AlexanderScatteringTimeShift.lean#L107)
 
+## AlexanderScheduledFiniteTrajectory.lean
+
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.scheduledGoverningProperty` — [source](../Boltzmann/HardSphere/AlexanderScheduledFiniteTrajectory.lean#L28)
+- `Boltzmann.HardSphere.BFK.PhysicalFiniteTrajectory.scheduledCertificate` — [source](../Boltzmann/HardSphere/AlexanderScheduledFiniteTrajectory.lean#L35)
+
 ## AlexanderSeparationContinuation.lean
 
 - `Boltzmann.HardSphere.separation_of_continuous_of_contact_right_interval` — [source](../Boltzmann/HardSphere/AlexanderSeparationContinuation.lean#L27)
@@ -3255,6 +3263,11 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.alexander_particleGate_implies_printedGate_shifted` — [source](../Boltzmann/HardSphere/AlexanderSourceCountComparison.lean#L120)
 - `Boltzmann.HardSphere.Definition43PositiveCMoleculePrefixView.alexander_atomBounds_of_particleBounds` — [source](../Boltzmann/HardSphere/AlexanderSourceCountComparison.lean#L132)
 
+## AlexanderSourceCountCounterexample.lean
+
+- `Boltzmann.HardSphere.exists_threeParticle_singleCollision_certificate` — [source](../Boltzmann/HardSphere/AlexanderSourceCountCounterexample.lean#L36)
+- `Boltzmann.HardSphere.exists_threeParticle_positiveHistory_countGate_discrepancy` — [source](../Boltzmann/HardSphere/AlexanderSourceCountCounterexample.lean#L94)
+
 ## AlexanderTerminalPieceObstruction.lean
 
 - `Boltzmann.Molecule.alexanderTerminalPositionJump` — [source](../Boltzmann/HardSphere/AlexanderTerminalPieceObstruction.lean#L30)
@@ -3266,6 +3279,11 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.alexanderTerminalOutgoingPiece_maximal` — [source](../Boltzmann/HardSphere/AlexanderTerminalPieceObstruction.lean#L135)
 - `Boltzmann.Molecule.alexanderTerminalPositionJump_not_admissible` — [source](../Boltzmann/HardSphere/AlexanderTerminalPieceObstruction.lean#L160)
 - `Boltzmann.Molecule.exists_terminalPiece_localAdmissibility_obstruction` — [source](../Boltzmann/HardSphere/AlexanderTerminalPieceObstruction.lean#L183)
+
+## AlexanderThreeParticleCountWord.lean
+
+- `Boltzmann.HardSphere.alexanderSingleCollisionThreeParticleWord` — [source](../Boltzmann/HardSphere/AlexanderThreeParticleCountWord.lean#L25)
+- `Boltzmann.HardSphere.alexanderSingleCollisionThreeParticleWord_gate_iff` — [source](../Boltzmann/HardSphere/AlexanderThreeParticleCountWord.lean#L56)
 
 ## AlexanderTraversalEdgeSlots.lean
 

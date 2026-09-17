@@ -1,5 +1,41 @@
 # Statement review and freeze ledger
 
+## 2026-09-17: genuine three-particle same-cap gate discrepancy
+
+After `fcd4d52`, the proposed discrepancy is proved by an actual physical
+construction, not count assumptions. For every Euclidean `d >= 2`, diameter
+1, one nonzero reflection of labels 0 and 1 occurs at time 1 and the full
+collision carrier is `{1}`. The third physical particle is retained. A
+time-only scheduled governing rule, ignoring candidate histories, gives an
+actual modified certificate. No truncated-rule certificate is claimed.
+
+The actual incoming word at terminal 2 is the singleton edge `{0,1}`.
+Literal connectivity gives two-particle/one-event and one-particle/no-event
+components, both with zero recollisions. The existing finite-incoming API
+constructs ONE positive view with the unchanged full history-reduction
+witness at duration 1 and layer 1. For EVERY natural `Gamma`, on that SAME
+view at `Lambda = 2`, the printed-atom gate accepts the actual unordered
+pair `{0,2}` and the particle-line gate rejects it. Actual maximal pieces,
+side incidence and incoming history are retained; source, parse, reduction,
+count and soundness assumptions are absent.
+
+General same-cap gate equivalence is therefore false. This does not refute
+existence of either dynamics or prove failure of Proposition 4.5 for an
+actual printed-rule certificate. No arbitrary oracle is identified with the
+constructed view. The earlier first-band obstruction and the exact ambient
+prescribed-rule identity are separate. The locked sources and protected
+parallel work are unchanged. Full closure remains OPEN. The user now asks
+for a pushed integration handoff before the main proof task assigns next work.
+
+All three new modules and both integration targets pass five unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+Their three real individual builds and exact-once registration of six public
+declarations pass. The unchanged full gate exits zero in 249.466 seconds;
+all 11,469 audited declarations use only permitted foundational axioms and
+all 13,622 blueprint declarations exist. The absent optional examples target
+is explicitly skipped. Exact signatures, source hashes and immutable logs
+are linked in the source record. A merge into main is not yet certified.
+
 ## 2026-09-17: exact atom/particle count comparisons, not gate equality
 
 After `4bf0195`, the actual source component identity
