@@ -1,6 +1,72 @@
 # Section 11 worker status
 
-## Current status: actual outside UP/DOWN composition verified; original 11.24 open (checkpoint 064)
+## Current status: outside Four bound pending full verification; original 11.24 open (checkpoint 065)
+
+### Checkpoint 065: Four counts of the same global actual outside runs
+
+The new global UP bound follows the supplied `UpTrace`; it does not choose
+separate runs for each connected component. Each actual Four cut consumes
+an untouched original full component. The proof first establishes, for
+every atom in that component, that it is still present and had original
+degree four. Only then does a finite budget of original component identities
+bound the count. Neither connectedness nor a terminal state is required.
+The DOWN result transports the same bound through the existing control
+reversal, with an explicit atom-preserving component quotient equivalence;
+physical output molecules and readers retain their original directions.
+
+The exact actual Four count identities from the supplied UP/DOWN runs
+transfer these bounds to the existing cut executor. NoTwo remains explicit
+at this actual shape-transfer boundary; the independent raw budget proof
+does not use or prove it.
+
+Actual cut-output graphs are identified by their real atom and port
+decoders. Shared edges and Parent are proved in both directions before the
+graph and component equivalences are constructed. For two disjoint cuts,
+the second free output's atom components correspond exactly to those of
+the original second selection. For a full fixed-output component, its
+literal decoded atom image is the entire original full component. The
+resulting map is proved injective only on the full subset; all fixed
+components are not asserted to inject, since cutting can split them.
+The corresponding full-component count bound composes through two cuts.
+
+Consequently `toyCutLayerOutside_actual_four_bound` applies to any supplied
+pair of global outside runs and their same action encodings, including
+those already constructed in checkpoint 064. If H is the original strict
+upper atom carrier, the actual ordered outside output list satisfies
+
+```text
+Four(high UP ++ saved-low DOWN)
+  <= #comp(H) + #(original full atom components)
+  <= #comp(H) + #comp(original M).
+```
+
+The saved free window is excluded from that elementary output list. The
+bound uses original component carriers and adds no upper-incidence or
+original 11.24 bond-count assumption. It is the component estimate called
+for by Remark 11.25(1), with the numerical source component bounds available
+separately; it does not prove the original coefficient-one bond lower bound.
+
+The new whole-component equivalence also identifies whole atom-bond
+components with complete edge components under an explicit no-empty-edge
+premise. Its forward map is the canonical atom owner, and its inverse
+uses a real port incident to each edge; both inverses are proved before any
+cardinality comparison. Applied to the actual second free output, the
+no-empty premise is derived from the first saved fixed remainder. This
+gives an explicit complete-component equivalence with original components
+of H. No original empty components are silently discarded; identifying
+all original M atom components with complete edge components would still
+require the original no-empty premise.
+
+### Checkpoint 065 validation status
+
+The final per-file strict compilation, independent reviews, declaration
+integration and frozen-commit full verification are being recorded in the
+external checkpoint-065 packet. Results below will be updated after the
+full check completes. General Proposition 10.4 and the original 11.24
+coefficient-one bound remain separate, unproved obligations. Model II/III
+actual complete-molecule semantics and the global labeled integral/initial-
+link packaging also remain unclaimed.
+
 
 ### Checkpoint 064: actual upper UP and saved lower DOWN with a common source
 
@@ -2525,7 +2591,7 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 ## Source and explicit public declaration inventory
 
-The 487 production modules below declare 2496 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 496 production modules below declare 2545 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -2939,6 +3005,34 @@ Boltzmann.Molecule.MoleculeData.toyCutMacroExecutionReaders
 Boltzmann.Molecule.MoleculeData.toyCutMacroExecutionReaders_forget
 ```
 
+### ToyCutFixedFullComponents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutFixedFullComponents.lean) | SHA256: `9f38090634227625340fa0347a9052419356fea352ebf32b8e8ce8449fe92c90`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutFixed_four_original_port
+Boltzmann.Molecule.MoleculeData.toyCutFixed_four_original
+Boltzmann.Molecule.MoleculeData.toyCutFixed_four_neighbor_not_mem
+Boltzmann.Molecule.MoleculeData.toyCutFixedComponentOriginal
+Boltzmann.Molecule.MoleculeData.toyCutFixedComponentOriginal_atom
+Boltzmann.Molecule.MoleculeData.toyCutFixed_full_component_closed
+Boltzmann.Molecule.MoleculeData.toyCutFixed_full_component_atoms
+Boltzmann.Molecule.MoleculeData.toyCutFixed_full_component_original_full
+Boltzmann.Molecule.MoleculeData.toyCutFixedComponentOriginal_injective_on_full
+Boltzmann.Molecule.MoleculeData.toyCutFixed_full_components_card_le
+Boltzmann.Molecule.MoleculeData.toyCutSecondFixed_full_components_card_le
+```
+
+### ToyCutFourComponents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutFourComponents.lean) | SHA256: `5f9e1bffeb23cfd9dd2527021d6ec8c9573f473e894ab1c5a3f672aa47417e90`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutUp_actual_four_le_full_components
+Boltzmann.Molecule.MoleculeData.toyCutUp_actual_four_le_components
+Boltzmann.Molecule.MoleculeData.toyCutDown_actual_four_le_full_components
+```
+
 ### ToyCutGoodOutputsSource.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyCutGoodOutputsSource.lean) | SHA256: `a0524b8c3d35762b574a3a1d879a201aae40977ac47fdac753cebc679e4c94a7`
@@ -3034,6 +3128,14 @@ Boltzmann.Molecule.MoleculeData.toyCutLayerOutside_fixed_atomLayer
 ```text
 Boltzmann.Molecule.MoleculeData.toyCutLayerOutside_free_noCTopFixedEnd
 Boltzmann.Molecule.MoleculeData.toyCutLayerOutside_fixed_noCBottomFixedEndIn
+```
+
+### ToyCutLayerOutsideFour.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutLayerOutsideFour.lean) | SHA256: `e5744ff81b0961a948100df1e1fe70ecff6e514093d3cffc664fce70bab83a19`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutLayerOutside_actual_four_bound
 ```
 
 ### ToyCutLayerOutsideInputs.lean
@@ -3546,6 +3648,28 @@ Boltzmann.Molecule.RawIncidence.toyCutOutputFree_goodThirtyThree
 Boltzmann.Molecule.RawIncidence.toyCutOutputFree_allThirtyThreeGood
 ```
 
+### ToyCutOutputGraph.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutOutputGraph.lean) | SHA256: `cc707ef59dea86434414421a988217eb7c7f8092835ba1fa11af0705c0e64ef3`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutOutput_portEdge_eq_iff
+Boltzmann.Molecule.MoleculeData.toyCutOutput_parent
+Boltzmann.Molecule.MoleculeData.toyCutOutput_graphAtoms
+Boltzmann.Molecule.MoleculeData.toyCutOutput_graphAtoms_decode
+Boltzmann.Molecule.MoleculeData.toyCutOutput_bondGraphIso
+Boltzmann.Molecule.MoleculeData.toyCutSecondOutput_parent
+Boltzmann.Molecule.MoleculeData.toyCutSecondFree_graphAtoms
+Boltzmann.Molecule.MoleculeData.toyCutSecondFree_graphAtoms_decode
+Boltzmann.Molecule.MoleculeData.toyCutSecondFree_bondGraphIso
+Boltzmann.Molecule.MoleculeData.toyCutOutput_bondComponentEquiv
+Boltzmann.Molecule.MoleculeData.toyCutOutput_bondComponentEquiv_atom
+Boltzmann.Molecule.MoleculeData.toyCutOutput_bondComponentNumber
+Boltzmann.Molecule.MoleculeData.toyCutSecondFree_bondComponentEquiv
+Boltzmann.Molecule.MoleculeData.toyCutSecondFree_bondComponentEquiv_atom
+Boltzmann.Molecule.MoleculeData.toyCutSecondFree_bondComponentNumber
+```
+
 ### ToyCutRaw.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyCutRaw.lean) | SHA256: `a269141e2e808f9597c0413457784da4aab64f2ece0940b91309285106d4aae4`
@@ -3698,6 +3822,16 @@ Boltzmann.Molecule.RawIncidence.toyReline_pieceIsThirtyThreeA
 Boltzmann.Molecule.RawIncidence.toyReline_pieceIsThirtyThreeB
 Boltzmann.Molecule.RawIncidence.toyReline_pieceIsFortyFour
 Boltzmann.Molecule.RawIncidence.toyReline_pieceIsElementary
+```
+
+### ToyCutSecondCompleteComponents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutSecondCompleteComponents.lean) | SHA256: `856b763579301543cae2616de21140cfb0b25d668c87e275f2bde770c6581e8f`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutSecondFree_moleculeComponentEquiv
+Boltzmann.Molecule.MoleculeData.toyCutSecondFree_moleculeComponentEquiv_atom
+Boltzmann.Molecule.MoleculeData.toyCutSecondFree_moleculeComponent_card
 ```
 
 ### ToyCutSecondConditions.lean
@@ -3915,6 +4049,15 @@ Boltzmann.Molecule.RawIncidence.toyDown_four_count
 Boltzmann.Molecule.RawIncidence.toyDown_countThirtyThree_zero_iff
 Boltzmann.Molecule.RawIncidence.toyDown_thirtyThree_pos_of_cycle_or_two_degreeThree
 Boltzmann.Molecule.RawIncidence.toyDown_tree_outputs_three_or_four
+```
+
+### ToyDownFourComponents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyDownFourComponents.lean) | SHA256: `ca5dfe3fd2aad68048b9f8d4dadda9c996f5abc0bd621af743a29ecd0b62d26b`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyDown_four_count_le_full_components
+Boltzmann.Molecule.RawIncidence.toyDown_four_count_le_components
 ```
 
 ### ToyDownIncidence.lean
@@ -7256,6 +7399,18 @@ Boltzmann.Molecule.RawIncidence.toy_piecePortForm_sdiff_of_remote
 Boltzmann.Molecule.RawIncidence.toy_pieceShapes_sdiff_of_remote
 ```
 
+### ToyReverseComponents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyReverseComponents.lean) | SHA256: `aa3c44930442d87aae013b8596d56c3a6f4e130920db911ab6d2be2b98dad71f`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyReverse_sameBondComponentWithin
+Boltzmann.Molecule.RawIncidence.toyReverse_bondComponentEquiv
+Boltzmann.Molecule.RawIncidence.toyReverse_bondComponentEquiv_atom
+Boltzmann.Molecule.RawIncidence.toyReverse_bondComponentAtoms
+Boltzmann.Molecule.RawIncidence.toyReverse_full_bondComponent_count
+```
+
 ### ToyRodNonoverlap.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyRodNonoverlap.lean) | SHA256: `fb3bd6b44ca56921342c84ae80cd5b95a144ed6b674db62fef94d0806dc273e4`
@@ -8410,6 +8565,18 @@ Boltzmann.Molecule.RawIncidence.toyUp_thirtyThree_pos_of_cycle_or_two_degreeThre
 Boltzmann.Molecule.RawIncidence.toyUp_tree_outputs_three_or_four
 ```
 
+### ToyUpFourComponents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyUpFourComponents.lean) | SHA256: `8ad5eaa9458936fdeca9aba0c767fa82477bd4527d67942cedddae2d6062e14e`
+
+```text
+Boltzmann.Molecule.RawIncidence.toyUpStep_allDegreeFour_of_pieceIsFour
+Boltzmann.Molecule.RawIncidence.toy_allDegreeFour_original_component
+Boltzmann.Molecule.RawIncidence.toyUpTrace_count_le_full_components
+Boltzmann.Molecule.RawIncidence.toyUp_four_count_le_full_components
+Boltzmann.Molecule.RawIncidence.toyUp_four_count_le_components
+```
+
 ### ToyUpSigma.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyUpSigma.lean) | SHA256: `c09640ad2ca54e543b3fa954cbd72a8cecaf9838e56d7adca677e58bbcf0e942`
@@ -8430,4 +8597,15 @@ Boltzmann.Molecule.RawIncidence.toySigma_sdiff_thirtyThreeA
 Boltzmann.Molecule.RawIncidence.toyUpStep_sigma
 Boltzmann.Molecule.RawIncidence.ToyUpRun.sigma_conservation
 Boltzmann.Molecule.RawIncidence.toyUp_complete_sigma_identity
+```
+
+### ToyWholeAtomComponents.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyWholeAtomComponents.lean) | SHA256: `a20d0af52c135fbb4f855afab2fc41f65742b77e9d05f1c1265d0f571505cbdb`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyWholeAtomComponentEquiv
+Boltzmann.Molecule.MoleculeData.toyWholeAtomComponentEquiv_atom
+Boltzmann.Molecule.MoleculeData.toyWholeAtomComponentEquiv_symm_edge
+Boltzmann.Molecule.MoleculeData.toy_whole_bondComponentNumber_eq_moleculeComponent_card
 ```
