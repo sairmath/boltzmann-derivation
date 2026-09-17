@@ -1741,6 +1741,12 @@ import Boltzmann.Molecule.Cutting.ToyCrossCapacity
 import Boltzmann.Molecule.Cutting.ToyCrossCount
 import Boltzmann.Molecule.Cutting.ToyCrossEffects
 import Boltzmann.Molecule.Cutting.ToyCutActionsRemainder
+import Boltzmann.Molecule.Cutting.ToyCutDownActual
+import Boltzmann.Molecule.Cutting.ToyCutDownComplete
+import Boltzmann.Molecule.Cutting.ToyCutDownEncoding
+import Boltzmann.Molecule.Cutting.ToyCutDownGoodOutputs
+import Boltzmann.Molecule.Cutting.ToyCutDownGoodness
+import Boltzmann.Molecule.Cutting.ToyCutDownShapes
 import Boltzmann.Molecule.Cutting.ToyCutEmptyOutputs
 import Boltzmann.Molecule.Cutting.ToyCutEmptyRemainder
 import Boltzmann.Molecule.Cutting.ToyCutExecution
