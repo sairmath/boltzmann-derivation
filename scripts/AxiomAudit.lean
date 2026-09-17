@@ -18388,3 +18388,16 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 -- Section 11 Model II and III exact source inputs for the same actual outputs.
 #print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelIII_exists_complete_actual
 #print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelII_exists_complete_actual
+
+-- Section 11 Actual weighted estimates for the four supplied two-layer model runs.
+#print axioms Boltzmann.Molecule.toyCutReadOutput_good_count_eq_shape_count
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelIII_actual_weighted_finite
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelIII_actual_weighted
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelII_actual_weighted_finite
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelII_actual_weighted
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelIPlus_actual_weighted_finite
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelIPlus_actual_weighted
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelI_actual_weighted_finite
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutModelI_actual_weighted
+#print axioms Boltzmann.Molecule.toy_weighted_gain_of_threshold
+#print axioms Boltzmann.Molecule.toy_weighted_gain_of_small_component_ratio

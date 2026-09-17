@@ -1,6 +1,86 @@
 # Section 11 worker status
 
-## Current status: Model II/III source endpoints verified; original 11.24 open (checkpoint 068)
+## Current status: actual two-layer weighted estimates pending verification; original 11.24 open (checkpoint 069)
+
+### Checkpoint 069: weighted (11.1) on the same supplied actual runs
+
+The four model-specific numerical bridges now consume the existing actual
+Four and good-ThirtyThree counts from the same supplied complete runs.
+They reuse `initialLinkUpsilon d` and its proved positivity. No executor,
+output carrier, reader, molecule predicate or upsilon constant is redefined.
+Model II retains the lower free-D DOWN run followed by the saved upper
+3COMPUP run; Model III retains its original mixed-pair algorithm. The shared
+source support and support-wide Definition 9.4 witnesses are unchanged.
+
+Write u = initialLinkUpsilon d, r = model rho, x = the original X cardinality,
+and E = (u/2) goodThirtyThree(actual readers) - d Four(actual outputs),
+with counts and rational ratios cast into the reals. Separate public finite
+bounds retain all the source's offsets:
+
+| Model | Finite lower bound for E |
+| --- | --- |
+| I | u r / 10 - u / 10 - d |
+| I plus | (u / 10 - (d + u / 2) delta) x - u / 10 |
+| II | u kappa r / 20 - d |
+| III | u kappa r / 8 - d |
+
+The original endpoint maps give rho <= X (and X = U for I) in the no-two-
+connection cases. Model III instead uses the existing two-bottom-port
+capacity rho <= 2 X; its factor two is retained in both coefficients.
+The model's fixed positive rational ratio kappa remains distinct from the
+final gain coefficient. Nonnegative delta alone does not give a positive
+Model I plus coefficient.
+
+The subsequent positive-gain results make the paper's stated large-rho and
+small-component-ratio comparisons explicit with the following sufficient
+choices. These thresholds are derived choices, not numerals printed in the
+paper. All original structural and uniform goodness premises remain explicit.
+
+| Model | Additional sufficient regime | Positive coefficient c_out |
+| --- | --- | --- |
+| I | r >= 2 + 20 d / u | u / 20 |
+| I plus | delta <= u / (20 (d + u / 2)), rho >= 4 | u / 40 |
+| II | r >= 40 d / (u kappa) | u kappa / 40 |
+| III | r >= 16 d / (u kappa), original rho > 0 | u kappa / 16 |
+
+Each positive-gain statement gives both c_out r <= E and the literal printed
+score with actual PieceIsThirtyThree outputs in place of the good filter.
+For I and I plus, the new generic count lemma first proves equality of the
+predicates on each decorated output from existing pointwise goodness, then
+uses the exact ordered reader-forget identity. For II and III, the existing
+same-run good and shape counters equal the same original counter. These
+arguments do not infer goodness from equality of total counts or construct
+any mapping from cardinality alone.
+
+### Checkpoint 069 validation status
+
+All six new production files passed `--trust=0 -DwarningAsError=true
+-DautoImplicit=false` with zero diagnostics. The eleven public declarations
+are appended to both registries, preserving previous contents as prefixes.
+The full Toy inventory contains 522 modules and 2591 public names. The
+cumulative strict record covers 133 files and 481 names; all source and
+zero-diagnostic log hashes were rechecked. Independent reviews passed
+on the final hashes. Full project verification is pending on the frozen
+integration commit.
+
+### Scope and next source endpoint
+
+These results apply to supplied two-layer runs and the model's explicitly
+chosen rho parameter. They neither identify that parameter automatically
+with Definition 7.1 rho nor choose a new source execution. Next, unpack each
+existing exact-F/H0 complete source endpoint once, instantiate the model at
+physical `source.definition71Rho` explicitly, and attach the matching weighted
+result to that same witness and its complete output properties.
+
+The unrestricted multilayer argument, including original Proposition 11.24
+with coefficient one, remains open. General Proposition 10.4 and NoTwo remain
+upstream. The finite thresholds here spell out the source's explicit two-
+layer asymptotic argument; they do not absorb a loss in, modify, or repair
+that separate structural theorem. No claim of a complete model classification
+or a general Section 8 integral identity is made.
+
+
+## Verified checkpoint 068: Model II/III source endpoints; original 11.24 open
 
 ### Checkpoint 068: exact-F and empty H0 on the same actual executions
 
@@ -2838,7 +2918,7 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 ## Source and explicit public declaration inventory
 
-The 516 production modules below declare 2580 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 522 production modules below declare 2591 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -3289,6 +3369,14 @@ Boltzmann.Molecule.MoleculeData.toyCutUp_actual_good_outputs_source
 Boltzmann.Molecule.MoleculeData.toyCutDown_actual_good_outputs_source
 ```
 
+### ToyCutGoodShapeCount.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutGoodShapeCount.lean) | SHA256: `0a2e775efb39def7ad67d90d597101f8f2a1cddc4d82aebcb1b47911c13e1bbb`
+
+```text
+Boltzmann.Molecule.toyCutReadOutput_good_count_eq_shape_count
+```
+
 ### ToyCutGoodnessRealization.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyCutGoodnessRealization.lean) | SHA256: `36bbe1fea4b4a85db4447a531de90d53023a1efbdf6729a6dd181ca29ec4c1ae`
@@ -3694,6 +3782,15 @@ Boltzmann.Molecule.MoleculeData.toyCutModelII_actual_good_outputs
 Boltzmann.Molecule.LabeledMolecule.toyCutModelIII_exists_complete_actual
 ```
 
+### ToyCutModelIIIWeighted.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutModelIIIWeighted.lean) | SHA256: `b7c71da617205abf77352f17a6646e45ca72150fae0bb3cf2dd976d77c254184`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutModelIII_actual_weighted_finite
+Boltzmann.Molecule.MoleculeData.toyCutModelIII_actual_weighted
+```
+
 ### ToyCutModelIIInitial.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyCutModelIIInitial.lean) | SHA256: `40b9f7d1be1c46e378f6e7e9a61faa9148fd0ef6b47ad92617ee7e6d5ebf965e`
@@ -3728,6 +3825,15 @@ Boltzmann.Molecule.LabeledMolecule.toyCutModelII_exists_complete_actual
 Boltzmann.Molecule.RawIncidence.toyCutModelII_upper_actual
 ```
 
+### ToyCutModelIIWeighted.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutModelIIWeighted.lean) | SHA256: `2ddf0e7f68f7088decfbd519b71e4716bc706bf44eb6e2a3527c32a56ea961f9`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutModelII_actual_weighted_finite
+Boltzmann.Molecule.MoleculeData.toyCutModelII_actual_weighted
+```
+
 ### ToyCutModelIPlusActual.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyCutModelIPlusActual.lean) | SHA256: `be8e29dc45ccc3ff361b2745294e9c9474339b1bfb76c809e45c25dbb63c5672`
@@ -3751,6 +3857,24 @@ Boltzmann.Molecule.LabeledMolecule.toyCutModelIPlus_exists_complete_actual
 
 ```text
 Boltzmann.Molecule.MoleculeData.toyCutModelIPlus_actual_good_outputs
+```
+
+### ToyCutModelIPlusWeighted.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutModelIPlusWeighted.lean) | SHA256: `16bce3840fec199bb06ceab0091ed2da63eaf89123cf15d0a0bd3838ed3aaa3b`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutModelIPlus_actual_weighted_finite
+Boltzmann.Molecule.MoleculeData.toyCutModelIPlus_actual_weighted
+```
+
+### ToyCutModelIWeighted.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutModelIWeighted.lean) | SHA256: `7ce9b4b51af2ae3306d84998dbf51f45ff5e9d1caa35b5b4ec2c2219219f4d24`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutModelI_actual_weighted_finite
+Boltzmann.Molecule.MoleculeData.toyCutModelI_actual_weighted
 ```
 
 ### ToyCutMolecule.lean
@@ -4435,6 +4559,15 @@ Boltzmann.Molecule.RawIncidence.toyCutAssociatedVariables_copies
 Boltzmann.Molecule.RawIncidence.toyCutAssociatedSupport
 Boltzmann.Molecule.RawIncidence.toyCutAssociatedVariables_twice_port
 Boltzmann.Molecule.RawIncidence.toyCutAssociatedSupport_twice
+```
+
+### ToyCutWeightedArithmetic.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutWeightedArithmetic.lean) | SHA256: `facd689efbe7a208a246851ec3082665367156f1cf49172f124efa96e6ae8e66`
+
+```text
+Boltzmann.Molecule.toy_weighted_gain_of_threshold
+Boltzmann.Molecule.toy_weighted_gain_of_small_component_ratio
 ```
 
 ### ToyCutWholeComponent.lean

@@ -1756,6 +1756,7 @@ import Boltzmann.Molecule.Cutting.ToyCutExecutionReaders
 import Boltzmann.Molecule.Cutting.ToyCutFixedFullComponents
 import Boltzmann.Molecule.Cutting.ToyCutFourComponents
 import Boltzmann.Molecule.Cutting.ToyCutGoodOutputsSource
+import Boltzmann.Molecule.Cutting.ToyCutGoodShapeCount
 import Boltzmann.Molecule.Cutting.ToyCutGoodnessRealization
 import Boltzmann.Molecule.Cutting.ToyCutIncidence
 import Boltzmann.Molecule.Cutting.ToyCutIncidenceMap
@@ -1796,13 +1797,17 @@ import Boltzmann.Molecule.Cutting.ToyCutModelIIActual
 import Boltzmann.Molecule.Cutting.ToyCutModelIIComplete
 import Boltzmann.Molecule.Cutting.ToyCutModelIIGoodOutputs
 import Boltzmann.Molecule.Cutting.ToyCutModelIIISource
+import Boltzmann.Molecule.Cutting.ToyCutModelIIIWeighted
 import Boltzmann.Molecule.Cutting.ToyCutModelIIInitial
 import Boltzmann.Molecule.Cutting.ToyCutModelIILower
 import Boltzmann.Molecule.Cutting.ToyCutModelIISource
 import Boltzmann.Molecule.Cutting.ToyCutModelIIUpper
+import Boltzmann.Molecule.Cutting.ToyCutModelIIWeighted
 import Boltzmann.Molecule.Cutting.ToyCutModelIPlusActual
 import Boltzmann.Molecule.Cutting.ToyCutModelIPlusComplete
 import Boltzmann.Molecule.Cutting.ToyCutModelIPlusGoodness
+import Boltzmann.Molecule.Cutting.ToyCutModelIPlusWeighted
+import Boltzmann.Molecule.Cutting.ToyCutModelIWeighted
 import Boltzmann.Molecule.Cutting.ToyCutMolecule
 import Boltzmann.Molecule.Cutting.ToyCutNoTwo
 import Boltzmann.Molecule.Cutting.ToyCutOperation
@@ -1862,6 +1867,7 @@ import Boltzmann.Molecule.Cutting.ToyCutUpGoodOutputs
 import Boltzmann.Molecule.Cutting.ToyCutUpGoodness
 import Boltzmann.Molecule.Cutting.ToyCutUpShapes
 import Boltzmann.Molecule.Cutting.ToyCutVariables
+import Boltzmann.Molecule.Cutting.ToyCutWeightedArithmetic
 import Boltzmann.Molecule.Cutting.ToyCutWholeComponent
 import Boltzmann.Molecule.Cutting.ToyDetachedCrossData
 import Boltzmann.Molecule.Cutting.ToyDown
