@@ -7,6 +7,39 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C518 integrates worker/residual-dirac-compact-transfer at a247ac6a
+into verified C517 9aac95b4. All three worker modules and its report
+remain byte-identical; both registry-tail conflicts retain both sides.
+The worker's assigned REGULAR compact-integral/coordinate-transfer
+scope is closed, subject to the merged verification receipt below.
+
+Continuous compact signed tests are genuinely L1 for the existing
+independent residual-Dirac joint measure. Its Bochner formula uses the
+original ordinary bottom volume and the actual zero-or-Dirac fibers.
+The finite-enumeration volume bridge is explicit. Actual history and
+full-real charts are proved homeomorphisms using their old underlying
+equivalences, so compact support and continuity migrate exactly.
+The existing all-edge and original full-real regular measures retain
+all real epsilon, dimensions, empty carriers and real times. Fullness
+is used only for the original full-real chart; the associated functional
+keeps its exact separate epsilon factor.
+
+Root next closes the ordinary LEFT-hand joint-product L1/Fubini
+bridge and then uses this worker's RIGHT-hand target-integral theorem.
+C1651 remains an unpromoted scratch with default-resource reduction
+timeouts; C1652--C1654 are unverified drafts. The independently reviewed
+head-removal gate-naturality draft is uncompiled and unpromoted.
+The old C1655 reference is superseded by the accepted worker sources.
+
+This does not close unrestricted Delta, discontinuous physical/whole-
+domain indicators, noncompact tests, arbitrary fixed ends, the actual
+prescribed-flow recursion, P7.5 or Theorem 1. Other analytic/combinatorial
+frontiers remain in the ledgers. Existing unrelated changes and external
+worktrees are protected. Same ten-minute heartbeat; local merge only,
+no push or branch deletion.
+
+## Previous operational frontier: C517 (2026-09-17)
+
 C517 starts from verified C516 `3cbd722d`. The genuine compact-test
 residual approximation now converges AFTER ordinary bottom integration,
 as displayed ITERATED integrals. Every domination and fiber-integral

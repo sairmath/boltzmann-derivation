@@ -23737,6 +23737,135 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 518: merge worker residual-Dirac compact transfer (2026-09-17)
+
+Main base: verified C517 `9aac95b4eb624983ee53fa513cbf334d07af7a56`.
+The user requested integration of the complete independent worker branch
+`worker/residual-dirac-compact-transfer`, commit
+`a247ac6a809f28590aaccf8c7e142156f3a66637`, whose exact base is C516
+`3cbd722dddeb05642419aa4bc0bacc2993afeca2`. This is a real two-parent
+merge, preserving the worker history and all C517 results, not a last-commit
+extraction. Only the two append-only registry tails conflicted; both sides
+were retained exactly once. No core definition or existing Lean theorem
+was edited. The three delivered modules and the worker's English report
+remain byte-identical to the reviewed worker commit.
+
+Source: COMPLETE Definition 7.3, Remark 7.4, every part of the Proposition
+7.5 proof, equations (7.3)--(7.16), and Remarks 7.6--7.7, printed pages
+64--67. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition73ResidualDiracJointCompactIntegral derives genuine signed
+compact-test L1 for the EXISTING independent residual-Dirac joint history
+measure, then its exact Bochner composition-product formula. The actual
+zero-or-Dirac fiber law is used; no solution or mass-one assumption is
+added. The integral of section norms is bounded by a constant times the
+indicator of the compact bottom projection of the original test's closed
+support. Its integrability is derived under the ORIGINAL bottom volume.
+The native-volume bridge explicitly transports equality of finite
+enumerations through MeasureSpace.pi and volume, rather than silently
+replacing the bottom measure.
+
+Definition73ResidualDiracCoordinateTopology proves continuity in BOTH
+directions of the EXISTING history and full-real measurable charts.
+The two new homeomorphisms have literally those old underlying equivalences.
+Thus inverse-chart pullback preserves continuity and compact support;
+measurability alone is not used to infer compact support.
+
+Definition73ResidualDiracCompactTransfer migrates genuine compact L1
+and the iterated formula first to the existing scheduled all-edge regular
+joint measure, then to the existing original full-real associated measure.
+The exact pullback is Q(C.symm(H.symm(bottom, outputs))). Every actual
+bottom phase and all real atom times remain. Bare-measure formulas have
+NO epsilon prefactor; the existing associated functional's separate
+literal definition73AssociatedEpsilonFactor is retained in its corollary.
+
+All real epsilon, every natural dimension, signed tests and empty carriers
+are included. The only analytic test premises are continuity and compact
+support. Fullness appears only where the original full-real/star-edge
+chart requires it. There is no Alexander input, target-L1 premise,
+measurable-selection premise, inverse-residual continuity hypothesis,
+uniform fiber mass or changed normalization.
+
+Frozen production sources (511 lines / 27,461 bytes in total):
+
+- Definition73ResidualDiracJointCompactIntegral.lean: 183 lines / 10,247
+  bytes; SHA256
+  `20226fa24e5ae3328eb18d25f1860bef00dc85c9032b81e4985bf9244d087d88`.
+- Definition73ResidualDiracCoordinateTopology.lean: 180 lines / 8,734
+  bytes; SHA256
+  `56998031903dbf253273df9d040b350e5813edfcfe4a7de7c7e751761ac01bb1`.
+- Definition73ResidualDiracCompactTransfer.lean: 148 lines / 8,480
+  bytes; SHA256
+  `0478a83fcf1ab82ffb352406e9dfb456549dc515a83f4db06f9519513154287a`.
+
+The delivery has 17 public declarations (15 theorems and two definitions)
+and one private theorem. Both public registries retain the exact source
+order below, with each new name once and the private helper excluded:
+
+- `Boltzmann.Molecule.integrable_definition73ResidualDiracJointHistoryMeasure_compact`
+- `Boltzmann.Molecule.integral_definition73ResidualDiracJointHistoryMeasure_compact`
+- `Boltzmann.Molecule.continuous_definition73AtomOutputHistoryMeasurableEquiv`
+- `Boltzmann.Molecule.continuous_definition73AtomOutputHistoryMeasurableEquiv_symm`
+- `Boltzmann.Molecule.definition73AtomOutputHistoryHomeomorph`
+- `Boltzmann.Molecule.continuous_definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv`
+- `Boltzmann.Molecule.continuous_definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv_symm`
+- `Boltzmann.Molecule.definition73FullRealAssociatedVariablesAllEdgeHomeomorph`
+- `Boltzmann.Molecule.continuous_definition73HistoryPullback`
+- `Boltzmann.Molecule.hasCompactSupport_definition73HistoryPullback`
+- `Boltzmann.Molecule.continuous_definition73FullRealHistoryPullback`
+- `Boltzmann.Molecule.hasCompactSupport_definition73FullRealHistoryPullback`
+- `Boltzmann.Molecule.integrable_definition73ScheduledRegularJointMeasure_compact`
+- `Boltzmann.Molecule.integral_definition73ScheduledRegularJointMeasure_compact`
+- `Boltzmann.Molecule.integrable_definition73FullRegularAssociatedMeasure_compact`
+- `Boltzmann.Molecule.integral_definition73FullRegularAssociatedMeasure_compact`
+- `Boltzmann.Molecule.definition73FullRegularAssociatedIntegral_eq_iterated_compact`
+
+The worker report is docs/WORKER_RESIDUAL_DIRAC_COMPACT_TRANSFER_STATUS.md,
+SHA256 `3f1c32d070da6d79e8beb26ad83d65669a80394987733aaa24104b8062fd9fb9`.
+Its complete gate log has SHA256
+`f0dd5d2f38df46b7bafac3a1aa2c912dec74f8bfeab9ef03214c7c504da856a2`.
+Those are WORKER evidence, not a substitute for merged-main verification.
+On main, all three production modules and the full umbrella passed FIRST
+serial strict ROOT72394, actual exit ZERO, four empty logs, with trust
+zero, warnings as errors, autoImplicit false and DEFAULT resources.
+The main agent fully read the sources and actual measure dependencies;
+independent semantic and inventory reviews are required before checkpoint.
+
+This closes the assigned REGULAR-measure compact-integral and coordinate-
+transfer task, not the unrestricted printed Delta or Proposition 7.5.
+Root's ordinary joint-product null-preimage/AE-measurability/L1/Fubini
+drafts remain OUTSIDE this merge: C1651 still hits default-resource
+definitional-reduction timeouts (seven attempts, including diagnostic
+runs), and C1652--C1654 have not passed strict compilation. No draft
+completion is claimed. The actual head-removal gate-naturality draft
+has passed semantic review but is also uncompiled and unpromoted.
+
+The next analytic step is the original ordinary-product Fubini bridge,
+followed by composition with the worker's independently proved target
+integral. Discontinuous whole-domain/physical indicators, noncompact
+tests, arbitrary fixed-end disintegration and prescribed-flow recursion
+remain open, as do full (5.14)/(5.59), general Case 2, P5.16, weighted
+(5.88), arbitrary-subcollection BFK, counted initial reflection and
+Theorem 1. The legacy oracle is not made semantically sound by this merge.
+Protected edits and all external worktrees are preserved. No push or
+branch deletion is requested or performed. The same heartbeat is retained.
+
+FIRST merged full verification ROOT29269 completed with actual exit ZERO
+and "All local verification checks passed" on frozen index tree
+`3722122c97ba79e898accdb87e4ff8a4fdf4637c`. It checked 11,542 build
+jobs, 2,886 modules, 2,887 trust-audited Lean files, 6,025 internal
+import edges, 18,259 public axiom declarations (only Classical.choice,
+Quot.sound and propext), 27 English-documentation files, 390
+documentation files with 412 local links, and 20,412 blueprint
+declarations. The absent Examples target was explicitly SKIPPED.
+Merged-gate log SHA256:
+`f1f322fe88227197370bc905e3fe11bd0703fca13b96e47ccd90956327f0e172`.
+Post-build strict umbrella ROOT13425 completed with actual exit ZERO
+and an empty log. Independent full semantic and worker-inventory QA
+passed. Only this completed verification receipt was added after the
+frozen gate; no production Lean source, public registration or worker report changed.
+
 ## CYCLE 517: genuine compact residual limit after bottom integration (2026-09-17)
 
 Base: verified C516 `3cbd722dddeb05642419aa4bc0bacc2993afeca2`.
