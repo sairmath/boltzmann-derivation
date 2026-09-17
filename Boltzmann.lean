@@ -1099,6 +1099,8 @@ import Boltzmann.HardSphere.FreeFlight
 import Boltzmann.HardSphere.FreeFlightVirtualPhase
 import Boltzmann.HardSphere.GeneralProjectedComponentWordEdges
 import Boltzmann.HardSphere.GeneralProjectedStrictTimedWord
+import Boltzmann.HardSphere.GeneralProjectedWordAtomIncidence
+import Boltzmann.HardSphere.GeneralProjectedWordSideIncidence
 import Boltzmann.HardSphere.HistoryFreeContinuationAmbientOccurrences
 import Boltzmann.HardSphere.HistoryFreeContinuationCollisionGraph
 import Boltzmann.HardSphere.HistoryOracleFirstLayerObstruction
@@ -1192,6 +1194,7 @@ import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeIndexEquiv
 import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimePair
 import Boltzmann.HardSphere.PhysicalOwnerForestRegularity
 import Boltzmann.HardSphere.PhysicalOwnerInteractionContext
+import Boltzmann.HardSphere.PhysicalOwnerLineCoverage
 import Boltzmann.HardSphere.PhysicalOwnerLineEmbedding
 import Boltzmann.HardSphere.PhysicalOwnerNoninteractionMultiplier
 import Boltzmann.HardSphere.PhysicalOwnerRootLabels
@@ -2559,6 +2562,7 @@ import Boltzmann.Molecule.ExtendedReductionUniformSuccessorContactExclusion
 import Boltzmann.Molecule.ExtendedReductionWholeWordRigidityAE
 import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
 import Boltzmann.Molecule.FiniteEnumerationOfFinite
+import Boltzmann.Molecule.FiniteTouchOrderNaturality
 import Boltzmann.Molecule.FiniteTouchRank
 import Boltzmann.Molecule.FixedEndMarkEndpoints
 import Boltzmann.Molecule.GoodDomainBranchFiberEquivalence

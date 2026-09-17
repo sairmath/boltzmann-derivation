@@ -19806,6 +19806,156 @@ ledger sections; the protected work-split edit stayed excluded. These
 three receipt-only replacements are the sole post-freeze packet changes.
 Local checkpoint only; no push and no paper-level closure claim.
 
+## CYCLE 502: full owner support and actual word atom-side incidence (2026-09-17)
+
+Base: verified C501 `9e3f8f32f685e42b44728667aaef0760ba76817b`.
+Four modules prove exact carrier and incidence obligations, not a full
+component-reduction theorem or a numbered paper conclusion.
+
+Source: Definitions 3.1--3.8, including particle-line paths and original
+bottom/top sides, pages 25--28; Definition 3.17 including its final general
+all-O-deletion paragraph, pages 30--31; Definition 3.22, page 32;
+Definition 5.7 / Proposition 5.10 including (5.22), (5.29), pages 41--47;
+Definition 5.14 / Remark 5.15, page 49. Complete source contexts were
+reread in the preceding cycles, including Footnote 6's visually checked
+strict-history endpoint issue. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+PhysicalOwnerLineCoverage proves the EXISTING literal physical-owner line
+embedding is surjective onto the ENTIRE sparse original-base restriction.
+Decode each base line, use its rooted owner-region membership, follow the
+inverse creation trace and actual retained-label theorem, and recover the
+same original line by injectivity of physical labels. Exact owner-region
+ancestry then places it in the actual requested retained component.
+No coverage, component-alignment or source-edge-inverse premise is added.
+The full line equivalence retains that existing forward embedding.
+Consequently the COMPLETE owner and base label sets agree, and membership
+in the independently constructed actual equation-(5.10) ambient particle
+subset is exactly membership in the sparse base's inherited labels.
+Nonroot lines, atom-free lines and empty residuals are included; discarded
+rootless components are not inadvertently restored.
+
+FiniteTouchOrderNaturality proves literal strict predecessor counts and
+sorted enumeration commute with an order isomorphism of finite touch sets.
+The rank proof bijects ALL earlier events, not only selected witnesses.
+The enumeration's cardinal equality is solely the proof used by Fin.cast;
+the order isomorphism already implies it. Empty carriers require no
+inhabitant, and no physical event alignment follows merely from a count.
+
+GeneralProjectedWordAtomIncidence reuses the EXISTING actual component
+collision-occurrence equivalence, restricted to the SAME strict query
+cutoff on both sides. Proved C-onlyness of each constructed strict word
+identifies ALL raw atoms with collision atoms; the general source molecule
+itself may contain O-atoms. The exact target fiber is the ambient word's
+atoms at component-internal actual collision times. Actual clocks and
+unordered physical pairs are preserved. Pair comparison uses two genuine
+collisions at the same time and eq_or_swap, not equality of independently
+chosen ordered witnesses. The complete atom map agrees with the SAME C501
+touch OrderIso by injectivity of actual event times.
+
+GeneralProjectedWordSideIncidence uses exact sorted-touch naturality to
+identify each k-th touching atom under that SAME atom map. It then proves
+BOTH directions of EdgeAtAtomOnSide for EVERY raw atom, EVERY actual gap
+edge and EITHER original side, using the SAME C501 edge map. Incoming rank
+and outgoing rank+1 remain distinct. Empty-touch lines correctly have no
+incidence witness. There is no atom/edge alignment or side-matching premise.
+This is not yet a bijection of ports or a full layered restriction.
+
+Final source freezes (first THREE are byte-identical promotions; the side
+module changes ONLY its two scratch imports to production imports):
+
+- `Boltzmann/Molecule/FiniteTouchOrderNaturality.lean`: 67 lines.
+  Production SHA256 `7eb65435004758ff0cef4a353affbbc89a8b056cbd7febb26b448b94584fe552`.
+  Final scratch SHA256 `7eb65435004758ff0cef4a353affbbc89a8b056cbd7febb26b448b94584fe552`.
+
+- `Boltzmann/HardSphere/PhysicalOwnerLineCoverage.lean`: 223 lines.
+  Production SHA256 `785933a6b6bda14e9225d2b720864d9d8e89ce8e5b8398b500323a55c215ca98`.
+  Final scratch SHA256 `785933a6b6bda14e9225d2b720864d9d8e89ce8e5b8398b500323a55c215ca98`.
+
+- `Boltzmann/HardSphere/GeneralProjectedWordAtomIncidence.lean`: 214 lines.
+  Production SHA256 `345e32ab0e79b266d51695393b0941f1f6b478c233e490cea07a04cda45a9da7`.
+  Final scratch SHA256 `345e32ab0e79b266d51695393b0941f1f6b478c233e490cea07a04cda45a9da7`.
+
+- `Boltzmann/HardSphere/GeneralProjectedWordSideIncidence.lean`: 136 lines.
+  Production SHA256 `c59791b100434db326975eb66aadd370b0e048523c4ff6be624b30c4304fac12`.
+  Final scratch SHA256 `15305ed380ffd8df9bbfffb5d0d267f6260e7c7848920ffb7a4fcb6103a6f13d`.
+
+Total: 640 lines / 34089 bytes, 14 public declarations (2 definitions,
+12 theorems). Six private helpers (2 definitions, 4 theorems) are excluded.
+Exact NEW names appended once in source order to BOTH registries:
+
+- `Boltzmann.Molecule.finiteTouchRank_orderIso`
+- `Boltzmann.Molecule.orderEmbOfFin_orderIso`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerLineEmbedding_surjective`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerLineEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerLineEquiv_apply`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerLineEquiv_symm_apply`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwner_labelSet`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.mem_physicalOwnerAmbientParticleSet_iff`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordAtomEquiv`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordAtomEquiv_time`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordAtomEquiv_particlePair`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordAtomEquiv_touch`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordAtomEquiv_touchAtom`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWord_edgeAtAtomOnSide_iff`
+
+C1544 FIRST strict ROOT47595 and C1545 FIRST strict ROOT93732 actually
+exited 0 with empty logs. C1542's first check failed only on a nested
+subtype inverse-proof projection; replacing that private final step by
+definitional reflexivity preserved every map and public statement. Its
+SECOND strict ROOT83087 exited 0. C1543's first check needed the SAME
+local gap incidence exposed explicitly; its second needed id reduced
+after a cancelling Fin.cast. The THIRD strict ROOT39239 exited 0 after
+those two proof-presentation changes. No suppression, new premise or
+resource override was introduced. No failed attempt is counted as passed.
+All four final strict logs are empty.
+
+Current C501 plus all FOUR final scratches passed strict union ROOT85278,
+actual exit 0, auditing all 14 public declarations with permitted standard
+axioms only. Union-log SHA256:
+`46a38dd14256985432a582ab0c6af42402b4f6787e50117a439bf4f8d6a3b5cc`.
+Independent full-source/direct-API semantic QA passed every module,
+including final reversible proof deltas. Strict checks use trust zero,
+warnings as errors, autoImplicit false and DEFAULT resources.
+
+Next: actual raw-port bijection and proof that the selected ambient WORD
+edges form a union of COMPLETE word components. This is a new actual-word
+component carrier, not the original source molecule's component carrier.
+Both are needed before a genuine ComponentRestriction realization; layers,
+initial links, reduction compatibility and independent local oracle
+acceptance are further obligations. Exact particle/atom/edge incidence
+does not itself identify the O-joined source owner with its BASE restriction.
+
+The original physical split/retained link, original general prescription
+certificate and finite regularity remain explicit. A sparse faithful
+analogue of the old full-[N]/roots-[s] equation-(5.29) boundary must keep
+the actual labels; its associated field remains unconstructed.
+Independent local associated dynamics, semantic restriction closure and
+identification with the supplied original associated realization remain
+open. Full (5.14)/(5.59), general Case 2, P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1
+remain open. Protected edits and external worker worktrees are preserved.
+Same active ten-minute heartbeat; local checkpoints only, no new push.
+
+C502 production strict checks of all FOUR new source modules and the
+umbrella ROOT94045 actually exited 0; all five logs are empty.
+Stable-index full verification ROOT40032 actually exited 0 on frozen tree
+`c11707c7fee2ea64f5e35cc847c7454fad7a03b5`: 11448 build jobs,
+2792 umbrella modules, 2793 trust-scanned files, 5809 internal import edges,
+18024 axiom-audited declarations, 20177 blueprint declarations, 26 English
+documents, and 389 documentation files / 412 local links. The absent
+Examples target was explicitly skipped, not counted as a compiled example.
+All ten verification stages completed. Full-gate log SHA256:
+`750f8366175dbd88076ac8878fe0d0506bd500481ba074f15a2f989c3ce8b385`.
+Final standalone post-build strict umbrella ROOT10324 actually exited 0
+with an empty log. Immutable packet QA passed all eleven staged paths,
+exact source hashes and promotion deltas, declaration counts, append-only
+registrations, generated imports and identical ledger sections. The
+protected work-split edit stayed excluded. These three receipt-only
+replacements are the sole post-freeze packet changes; next ignored drafts
+remain outside this freeze. Local checkpoint only, no push and no
+paper-level closure claim.
+
 ## CYCLE 501: general projected event edges and exact sparse owner roots (2026-09-17)
 
 Base: verified C500 `2dcfb486b9fd59fb557970237dd90893e415229b`.
