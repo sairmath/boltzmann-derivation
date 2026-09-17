@@ -1,6 +1,7 @@
 import Boltzmann.Basic.Definition16Sequences
 import Boltzmann.Basic.Measure
 import Boltzmann.Basic.PhaseSpace
+import Boltzmann.Combinatorics.ClosedInducedDistance
 import Boltzmann.Combinatorics.EmptyMultigraphComponents
 import Boltzmann.Combinatorics.FiniteMultigraph
 import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
@@ -16,6 +17,10 @@ import Boltzmann.Combinatorics.MultigraphSameComponentInsertion
 import Boltzmann.Combinatorics.MultigraphUnaffectedComponentInsertion
 import Boltzmann.Combinatorics.PenroseExpansion
 import Boltzmann.Combinatorics.PlaneTreeCounting
+import Boltzmann.Combinatorics.RootedPenroseComponentMetric
+import Boltzmann.Combinatorics.RootedPenroseInducedCarrier
+import Boltzmann.Combinatorics.RootedPenroseInducedParents
+import Boltzmann.Combinatorics.RootedPenroseInducedSelection
 import Boltzmann.Combinatorics.RootedTruncatedPenrose
 import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
 import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge

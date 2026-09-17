@@ -7,6 +7,39 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C486 starts from verified C485 `5f0bffa`. Five modules now construct
+literal induced Penrose carriers retaining ALL internal possible edges
+and ALL original roots, and prove exact graph, metric, component-size,
+leader, parent and discovery correspondence on complete Cl_F component
+unions. The original root/edge orders, cluster capacity, empty regions
+and disconnected unions are preserved.
+
+Most importantly, regular Case-1 selection COMMUTES with this restriction.
+The existing interval-fiber theorem derives selection(F) = F for actual
+range forests. The restricted original F itself is then a producing input
+for a constructed LOCAL SelectionForest; its validity is not assumed.
+C1471--C1475 strict and complete old-umbrella/scratch union runs passed,
+with independent full-source QA. Exact freezes and registration are in
+the C486 ledgers; final production/gate receipts belong to the commit.
+
+Next transport the four ORIGINAL Case-1 forbidden clauses, then discarded
+and AL-prime membership. C1476 is next-cycle ignored scratch, not an
+integrated result. Do not infer Case-2 locality: removing an earlier
+oversized component can change its global stop. The actual physical
+root subtype P intersect [s] must not be compressed to [s_local] using
+the non-root relabeling rule. Deleted-edge ancestry and inherited
+possible-overlap order still need their physical adapter.
+
+This is discrete selection dependency removal, NOT a closed (5.14),
+(5.59), P5.16 or weighted (5.88). Raw flow-fiber AE transport and full
+physical indicator/operator factorization remain open. C485 full-speed
+conservation remains proved; arbitrary-subcollection BFK and counted
+initial-boundary reflection remain open. Preserve worker 2/3, Section
+11/12, Fable, the protected work-split edit and external worktrees.
+Theorem 1 is not closed. Existing ten-minute heartbeat; no push.
+
+## Historical operational frontier: C485 (2026-09-16)
+
 C485 starts from verified C484 `c9cf4d4`. Three modules derive the
 genuine full PiLp 2 speed invariant of an arbitrary actual modified
 certificate and apply it to the SAME exact profile-fragment terminal.
