@@ -7,6 +7,43 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C515 starts from verified C514 `cc9fb7b`. The actual literal residual
+now has a proved inverse on its entire strict incoming stratum. The
+off-contact printed-flux/radial-Jacobian ratio is derived, NOT replaced
+by one. Original product-volume change of variables and the actual
+weighted inverse test give a GENUINE approximate-Dirac limit to the
+independently defined residual-Dirac measure.
+
+The limit uses continuous compact q with its ENTIRE topological support
+inside the strict stratum, positive epsilon, and a nonnegative compact
+profile of integral one in the SAME original product volume. Scaling
+uses the full original atom-output dimension. Empty atom carriers and
+zero-dimensional output spaces are retained. No contact solution, inverse
+continuity, Jacobian identity, measure identity or limit is assumed.
+
+Next: derive printed flux zero outside the strict stratum and extend
+ordinary transport to arbitrary q; derive integrability of the actual
+inverse test for continuous compact q without the support restriction.
+Removing that restriction in the LIMIT additionally needs genuine
+critical/grazing zero-fiber control on an actual bottom-AE set. Neither
+ambient nullity nor zero critical flux alone proves this. No circular
+use of Remark 7.6 or AE-residual selection at zero is permitted.
+
+The mixed local-clock history draft remains in ignored scratch after
+default elaboration failures; diagnostic isolation is in progress and
+does not block the independent analytic route. The first-band CURRENT
+interface draft is outside this checkpoint. Neither draft is promoted.
+
+No unrestricted paper Delta, arbitrary fixed-end disintegration, physical
+prescription-indicator recursion, P7.5, full (5.14)/(5.59), P5.16, weighted
+(5.88), arbitrary-subcollection BFK, counted initial reflection or Theorem 1
+is closed. Verification receipts follow actual completion in the ledgers.
+Protected edits and external worktrees remain untouched.
+Same active ten-minute heartbeat; local commits only, no push.
+
+
+## Previous operational frontier: C514 (2026-09-17)
+
 C514 starts from verified C513 `3516eb9`. The original regular C-state's
 ACTUAL intrinsic collision-pair word now decodes EVENT BY EVENT into its
 literal original atoms, starting with the empty completed set. Each
