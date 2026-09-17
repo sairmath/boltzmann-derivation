@@ -23565,6 +23565,129 @@ ledger sections; the protected work-split edit stayed excluded. These
 three receipt-only replacements are the sole post-freeze packet changes.
 Local checkpoint only; no push and no paper-level closure claim.
 
+## CYCLE 504: full actual word restrictions and outgoing edge phases (2026-09-17)
+
+Base: verified C503 `201d6c6dd8f317a93b845eb22daa0a40cc47c1fd`.
+Three modules assemble the COMPLETE actual collision-word restriction and
+identify the actual inverse-clock phases along its SAME edge map.
+
+Source: Definitions 3.1--3.8, printed pages 25--28; Definitions 3.15--3.17
+including the COMPLETE Footnote 6 and final all-O paragraph, pages 29--30;
+Definition 5.14 / Remark 5.15, page 49; Definition 7.3 / Remark 7.4,
+pages 64--65. Root freshly reread the complete modified/prescribed dynamics
+paragraphs and component-definition context, in addition to the prior full
+reduction and associated-variable context. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+ComponentRestrictionTargetIso postcomposes a complete restriction with an
+EXACT MoleculeDataIso. All five carrier equivalences, every incidence map,
+physical/root finish layers, both end equivalences and chosen-end readers,
+and full unordered initial-link pairs commute. The original source
+well-formedness and selected component carrier remain literally unchanged.
+The target well-formedness argument is explicit and is DERIVED in the
+actual consumer, not assumed as a new geometric correspondence.
+
+GeneralProjectedWordRestriction constructs a full MoleculeDataIso from the
+independently built LOCAL strict word to the canonical restriction of the
+AMBIENT strict word, then the actual ambient-to-local restriction itself.
+It uses the SAME proved atom, edge, port and physical-particle maps and the
+proved COMPLETE ambient-word component finset. All lines, including isolated
+ones, are retained exactly when their actual particle is in the original
+component embedding range. The initial-link carriers are genuinely empty
+in both canonical words. Actual atom clocks give equality of the chosen
+CLOSED layers; starts are layer one and finishes are the root sentinel.
+Both words use the same explicitly supplied wordEll, positive width and
+query bound, not silently the original prescribed molecule's ell/tau.
+Zero and interior grid events are included, while a query-time collision
+is absent from both strict words. The public inverse atom/edge readers
+identify the SAME old maps rather than new equal-cardinality choices.
+
+GeneralProjectedWordEdgePhases proves outgoing inverse-clock phase equality
+at corresponding actual atoms on EVERY embedded physical coordinate.
+Both full outgoing right limits are derived from the supplied certificates
+of the SAME trajectory coordinate at the SAME proved atom time. Uniqueness
+of the nontrivial right-filter limit and free-transport injectivity give
+equality without ordered collision-slot matching. Every actual raw edge
+then has the same phase through the SAME gap map: gap zero uses the literal
+projected initial configuration, and positive gaps use the previous OWN
+touching event. Empty histories and untouched lines remain included.
+No phase alignment, local-oracle agreement or terminal noncollision is added.
+
+Exact final production sources:
+
+- `Boltzmann/Molecule/ComponentRestrictionTargetIso.lean`: 90 lines / 4418 bytes.
+  SHA256 `8c1a63667df54757f25b1f858f631fbe513459d13eb05f870cc682fcdb998d49`.
+- `Boltzmann/HardSphere/GeneralProjectedWordEdgePhases.lean`: 165 lines / 9434 bytes.
+  SHA256 `7705d84be2bbb4e0b0d2e86d1f44beee0f60939098395b673a99bada0e17640c`.
+- `Boltzmann/HardSphere/GeneralProjectedWordRestriction.lean`: 292 lines / 16763 bytes.
+  SHA256 `52e2bab39b8a64db9f7bcc05f9a7ac14c625220f06ec0b2c10ffee20e0f9b465`.
+
+Total: 547 lines / 30615 bytes, seven public declarations (3 definitions,
+4 theorems). Eight private helpers (6 definitions, 2 theorems) are excluded.
+The first two files are BYTE-IDENTICAL to final scratches. Restriction only
+retargets its C1554 import; final scratch SHA256
+`c22d206e7cb71999f25257a0ff224f6bc719a9be6cefa564560fb00577970d22`.
+Exact new names appended once in source order to BOTH registries:
+
+- `Boltzmann.Molecule.ComponentRestrictionRealization.mapTargetIso`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWord_outgoingLinePhases_eq`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordEdgePhases_eq`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWordRestrictionDataIso`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWordRestriction`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWordRestriction_edge`
+- `Boltzmann.HardSphere.definition514GeneralProjectedWordRestriction_atom`
+
+C1554 FIRST strict ROOT58530 actually exited zero unchanged. C1552 FIRST
+failed on default-budget elaboration of a large concrete port proof and
+implicit naming rewrites. A private generic port/atom-retention equivalence
+and fully instantiated equality composition preserve every map and public
+statement. SECOND ROOT82684 actually exited zero with an empty log.
+No resource budget was increased.
+
+C1551's first FOUR attempts exposed only phase-naming and finite-cast
+elaboration failures. Explicit equality composition, Fin.cast_mk and
+separate simplification followed by exact close the SAME proof without
+changing either theorem statement. FIFTH ROOT16671 actually exited zero
+with an empty log. No failed trial is counted as passed; no resource,
+quotation or linter suppression was introduced.
+
+Current C503 plus all three final scratches passed strict union ROOT42900,
+actual exit zero. All seven declarations use only the permitted standard
+axioms; union-log SHA256
+`5054fbd019dd30eda6f9dd0f7ad131007fca51b024ec85d249ce0ee0120615ea`.
+Independent full-source/direct-API semantic QA covered all modules and
+the proof-only repairs. Strict checks use trust zero, warnings as errors,
+autoImplicit false and DEFAULT resources.
+
+Next: retain the SAME maps for the clipped positive Footnote-6 layers;
+prove the independently constructed positive-band reductions' actual
+piece/event square; transport arbitrary associated-state contact constraints
+and both printed flux/radial factors through simultaneous branch swaps.
+
+This is NOT identification of an original O-containing molecule with its
+C-only word, nor independent local prescribed-flow closure. The projected
+certificate still uses the GLOBAL-history rule. Independent local target-C
+oracle acceptance of the restricted relative history view, associated-flow
+existence and identification with the originally supplied realization remain
+open. The structural all-O/component square is already constructed; it does
+not prove that acceptance. Preserve the positive-band and original terminal
+obstructions. Full (5.14)/(5.59), general Case 2, P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1 remain
+open. Protected work-split edits and external worker worktrees remain
+untouched. Same active ten-minute heartbeat; local commits only, no new push.
+
+C504 verification is complete. All three production modules and the
+umbrella passed strict compilation with trust zero, warnings as errors and
+autoImplicit false. The complete ten-gate run exited zero with 11454 build
+jobs, 2798 umbrella modules, 2799 trust-scanned files, 5821 internal import
+edges, 18043 public axiom-audited declarations and 20196 blueprint
+declarations. English and documentation-link checks covered 26 English
+files, 389 documentation files and 412 local links. The absent examples
+target was explicitly skipped, not counted as compiled. Full-gate log
+SHA256: `19f067028607349783ebe7d8666c43d47eef20a3bf0302df7234c6f7dba443cf`.
+The standalone post-build strict umbrella check also actually exited zero
+with an empty log. No push is authorized in this cycle.
+
 ## CYCLE 503: complete word components, actual ports and exact time cells (2026-09-17)
 
 Base: verified C502 `496990cd3a1602337e1c9569242393740aa7d5df`.

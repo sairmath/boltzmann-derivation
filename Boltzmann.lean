@@ -1101,7 +1101,9 @@ import Boltzmann.HardSphere.GeneralProjectedComponentWordEdges
 import Boltzmann.HardSphere.GeneralProjectedStrictTimedWord
 import Boltzmann.HardSphere.GeneralProjectedWordAtomIncidence
 import Boltzmann.HardSphere.GeneralProjectedWordComponentClosure
+import Boltzmann.HardSphere.GeneralProjectedWordEdgePhases
 import Boltzmann.HardSphere.GeneralProjectedWordPorts
+import Boltzmann.HardSphere.GeneralProjectedWordRestriction
 import Boltzmann.HardSphere.GeneralProjectedWordSideIncidence
 import Boltzmann.HardSphere.GeneralProjectedWordTimeCells
 import Boltzmann.HardSphere.HistoryFreeContinuationAmbientOccurrences
@@ -1792,6 +1794,7 @@ import Boltzmann.Molecule.ComponentRestrictionLinePathWellFormed
 import Boltzmann.Molecule.ComponentRestrictionLinkLines
 import Boltzmann.Molecule.ComponentRestrictionNaturality
 import Boltzmann.Molecule.ComponentRestrictionPrecedes
+import Boltzmann.Molecule.ComponentRestrictionTargetIso
 import Boltzmann.Molecule.ComponentRestrictionWellFormed
 import Boltzmann.Molecule.Connections
 import Boltzmann.Molecule.Core
