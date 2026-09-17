@@ -18347,3 +18347,16 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.MoleculeData.toyWholeAtomComponentEquiv_atom
 #print axioms Boltzmann.Molecule.MoleculeData.toyWholeAtomComponentEquiv_symm_edge
 #print axioms Boltzmann.Molecule.MoleculeData.toy_whole_bondComponentNumber_eq_moleculeComponent_card
+
+-- Section 11 Model III same-run actual outputs and original counts.
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutTwoConn_actual_outputs
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutTwoConn_actual_components
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutTwoConn_actual_proposition1122
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutTwoConn_exists_complete_actual
+#print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnStep.toyCut_exists_mainAction
+#print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_exists_mainActions
+#print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_actions_legal
+#print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_exists_actual_replay
+#print axioms Boltzmann.Molecule.MoleculeData.toyCutTwoConn_actual_good_outputs
+#print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_outputs_goodThirtyThree
+#print axioms Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_outputs_shapes

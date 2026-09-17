@@ -1,6 +1,67 @@
 # Section 11 worker status
 
-## Current status: actual outside Four bound verified; original 11.24 open (checkpoint 065)
+## Current status: Model III actual bridge pending full verification; original 11.24 open (checkpoint 066)
+
+### Checkpoint 066: the same Model III run on actual complete molecules
+
+The original Definition 11.21 two-phase run now has a position-preserving
+encoding into existing cut actions. Its lower/upper pair retains the actual
+original atom witnesses and is cut whole. Empty degree-selection and phase-
+transition records stay in the encoding but produce no actual molecule.
+The proof does not identify the entire run with DOWN, UP or Model I.
+Each encoded action selects only the current surviving atoms, has a disjoint
+singleton refinement when nonempty, and performs no extra inner cut.
+
+The existing actual executor constructs the output well-formedness and its
+final original-atom correspondence, using the existing serial-component
+Line carriers. The original remaining-set fold gives the exact final atom
+count. Every nonempty original record corresponds in order to its actual
+complete output, with elementary, Four and ThirtyThree shape equivalences.
+These pointwise facts transfer the original counters before any numerical
+inequality is applied. `toyCutTwoConn_actual_proposition1122` therefore gives,
+for any supplied complete run and the same action encoding,
+
+```text
+Four(actual outputs) = 1,
+ThirtyThree(actual outputs) >= #twoConnections / 2,
+ThirtyThree(actual outputs) >= (c / 2) * #X.
+```
+
+The goodness bridge preserves original atom layers and port phase/time
+readers through every saved fixed remainder. Its Definition 9.4 witnesses
+and alternatives remain chosen before quantifying over the original support.
+Under the explicit uniform Section 11 goodness premise, each actual
+ThirtyThree output is good on its literal composed reader image; the actual
+good counter equals the original ThirtyThree counter of the same run.
+The argument covers every nonempty lower degree-two cleanup and final
+upper UP record, with no skipped output or separately chosen cleanup run.
+
+The complete endpoint chooses one terminating run and uses that same run
+for encoding, actual outputs, readers, shape counts and good-output bounds.
+Every emitted molecule is well formed, elementary, has one native complete
+edge component and has no empty edges. The terminal remainder has no complete
+component: zero atoms comes from the actual state map and same-run fold;
+no empty edges is propagated separately. Input no-empty and uniform goodness
+remain explicit, as do the exact model assumptions, including NoTwo and
+positive rho. No extra upper-incidence premise is added.
+
+This closes the Model III actual-operation bridge under those displayed
+source assumptions, once the frozen verification below passes. It does not
+prove general Proposition 10.4, the original Proposition 11.24 coefficient-
+one cross-bond bound, Model II actual composition, a global labeled integral
+identity or cross-output initial-link reconstruction.
+
+### Checkpoint 066 validation status
+
+Final strict compilation, public-declaration integration, independent
+source/reader reviews and frozen-commit full verification are being recorded
+in the external checkpoint-066 packet. Results will be filled in after the
+full check completes. The next operation work is Model II: preserve its
+supplied 3COMPUP trace and connect the lower free D execution and upper
+saved fixed U execution through the same actual first cut.
+
+
+## Verified checkpoint 065: actual outside Four bound; original 11.24 open
 
 ### Checkpoint 065: Four counts of the same global actual outside runs
 
@@ -2609,7 +2670,7 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 ## Source and explicit public declaration inventory
 
-The 496 production modules below declare 2545 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 502 production modules below declare 2556 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -3948,6 +4009,59 @@ Boltzmann.Molecule.RawIncidence.toyCutStateSelection_compl
 Boltzmann.Molecule.RawIncidence.toyCutStateSelection_original
 Boltzmann.Molecule.RawIncidence.toyCutStateTransition
 Boltzmann.Molecule.RawIncidence.toyCutStateTransition_atom_decode
+```
+
+### ToyCutTwoConnActual.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutTwoConnActual.lean) | SHA256: `3b2bba59bbfdb7211388d428b408a5f8731859b47dd607439a79d4b23da67337`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutTwoConn_actual_outputs
+Boltzmann.Molecule.MoleculeData.toyCutTwoConn_actual_components
+Boltzmann.Molecule.MoleculeData.toyCutTwoConn_actual_proposition1122
+```
+
+### ToyCutTwoConnComplete.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutTwoConnComplete.lean) | SHA256: `648531baa800be81eb4482a32055b32ce5fd043c4f380248564655bc89a34c32`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutTwoConn_exists_complete_actual
+```
+
+### ToyCutTwoConnEncoding.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutTwoConnEncoding.lean) | SHA256: `407762e9c4660e8d7dc1a6f852571fc8d9a50900f1649520b11f567f45e475b0`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyTwoConnStep.toyCut_exists_mainAction
+Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_exists_mainActions
+Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_actions_legal
+Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_exists_actual_replay
+```
+
+### ToyCutTwoConnGoodOutputs.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutTwoConnGoodOutputs.lean) | SHA256: `7793d08c8378bb52fe6c3f3ae4e3c31e7e2092f61ae1549dcbe42b43942b4b5d`
+
+```text
+Boltzmann.Molecule.MoleculeData.toyCutTwoConn_actual_good_outputs
+```
+
+### ToyCutTwoConnGoodness.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutTwoConnGoodness.lean) | SHA256: `953db36980b3c65cf73bcfdedb88e34fbf675ab9959414af725f9f496e23297d`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_outputs_goodThirtyThree
+```
+
+### ToyCutTwoConnShapes.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutTwoConnShapes.lean) | SHA256: `75ed8fd9263c6689ee9df607c1607739e93011a962883c6510f4a2ab0d4bfa97`
+
+```text
+Boltzmann.Molecule.RawIncidence.ToyTwoConnRun.toyCut_outputs_shapes
 ```
 
 ### ToyCutUniformGoodness.lean
