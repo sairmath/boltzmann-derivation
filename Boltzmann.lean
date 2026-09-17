@@ -1805,6 +1805,7 @@ import Boltzmann.Molecule.Cutting.ToyCutReline
 import Boltzmann.Molecule.Cutting.ToyCutRelineFunctor
 import Boltzmann.Molecule.Cutting.ToyCutRelineShapes
 import Boltzmann.Molecule.Cutting.ToyCutSequenceTwo
+import Boltzmann.Molecule.Cutting.ToyCutSplittingGoodness
 import Boltzmann.Molecule.Cutting.ToyCutStateFreeMap
 import Boltzmann.Molecule.Cutting.ToyCutStateGoodness
 import Boltzmann.Molecule.Cutting.ToyCutStateLayers

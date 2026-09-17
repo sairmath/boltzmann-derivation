@@ -18248,3 +18248,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.ToyUpRun.toyCut_exists_mainActions
 #print axioms Boltzmann.Molecule.RawIncidence.ToyUpRun.toyCut_outputs_goodThirtyThree
 #print axioms Boltzmann.Molecule.RawIncidence.ToyUpRun.toyCut_outputs_shapes
+
+-- Section 11 exact source splitting and actual two-cut goodness.
+#print axioms Boltzmann.Molecule.RawIncidence.toyCut_binary_input_partition
+#print axioms Boltzmann.Molecule.MoleculeData.toyCut_selected_input_goodness_iff_actual_two_cuts
