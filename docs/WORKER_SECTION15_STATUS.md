@@ -1,0 +1,290 @@
+# Section 15 error-cutting worker: proof and dependency ledger
+
+Repository: `sairmath/boltzmann-derivation`.
+Branch: `worker/section15-error-cutting`.
+Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
+
+Delivery status (2026-09-17): user-authorized checkpoint before the full
+repository gate has completed. The 105 new modules have passed individual
+strict compilation and the combined 913-declaration axiom audit. This
+checkpoint is not a fully verified release and not full Section 15 closure.
+
+This work does **not** claim that the full Section 15 chain is closed.
+The statements below distinguish proved source components, explicit external
+theory, and missing internal bridges. A declaration count is not a completion
+percentage. Existing Section 10--13 worker branches are not silently merged.
+
+## Locked source and representation
+
+The source is [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3),
+printed pages 177--187. Its PDF was downloaded and its SHA256 checked against
+[PAPER_VERSION.md](PAPER_VERSION.md):
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Pages 177, 180--181 and 184 were also rendered for visual checking of the
+definitions, orientation conventions, figures, exponents and constants.
+No source constant is replaced.
+
+All molecular sets use `RawIncidence.Atom`, and all counted bonds or boundary
+edges retain their original identities. Connectivity can forget orientation;
+bond counting never identifies parallel edges. The closure starts at the
+printed `X_0(A)`, and every later stage excludes the original base `A`.
+The plus closure uses children and the minus closure uses parents.
+The paper says two distinct target atoms, not merely two distinct bonds.
+`Section15ActivationEndpoints` therefore also defines literal source
+activation, source stages and their source union independently. It proves
+their equality with the bond-preserving construction under explicit C and
+NoTwo structural hypotheses. Outside that context, the two-bond construction
+is a raw multigraph extension, not silently the original source definition.
+
+## Source mapping: established components
+
+| Source | Modules | Exact scope |
+|---|---|---|
+| Definition 15.3, p.180 | `Section15Transversal`, `Section15ActivationEndpoints` | Actual transversal decomposition and constructed closures. Independent source activation requires two distinct adjacent target atoms; exact equality with every raw bond-preserving stage and its union is proved under explicit C and NoTwo. No placeholder closure is supplied by a client. |
+| Proposition 15.4(1), pp.180--181 | `Section15ComponentNormalization` | Constructs the normalized upper/lower decomposition by retaining precisely the upper components attached to `A`. Every new upper component contains an actual parent bond to `A`; its connecting path stays in the new upper set. |
+| Proposition 15.4(2), pp.180--181 | `Section15TransversalValence`, `Section15TransversalOriented` | Exact equality of every plus/minus stage with the original stage intersected with the corresponding side; equality of the unions. Exhaustion of the two original side ports is proved from valence. |
+| Proposition 15.4(3), p.181 | `Section15Transversal`, `Section15TransversalValence` | Connectedness, transversality, finite stabilization, saturation and the at-most-one-distinct-bond conclusion for atoms outside the enlarged set. |
+| Proposition 15.4(4), p.181 | `Section15TransversalRank`, `Section15TransversalExtension` | Exact original-bond singleton insertion, preservation of Definition 3.13's integer rank, lowest-parent/highest-child transversal extension, and existence of a legitimate rank-preserving superset reaching the full set or a nonempty `X_0`. |
+| All of Proposition 15.4, bond-preserving graph version | `Section15TransversalClosure` | `section15_proposition154` assembles all four clauses, using the same normalized witness throughout. Standard orientation, two-port valence, acyclic parent order and connectivity suffice for this raw graph extension. Identification with the literal source activation additionally uses the explicit C/NoTwo endpoint bridge. |
+| All of Proposition 15.4, literal source version | `Section15SourceTransversalClosure` | `section15_source_proposition154` proves all four clauses with independently defined source `X_0`, every source stage and the source union, using one normalized witness throughout. The returned extension has the literal source nonempty-`X_0` alternative. C and NoTwo are explicit structural prerequisites for the distinct-target endpoint correspondence. |
+| Ordered extensions in Proposition 15.1, p.186 | `Section15RankPreservingGrowth` | Records an actual fresh-atom list of one-bond additions reaching the Proposition 15.4(4) endpoint. Exact final carrier, no repeats and integer rank preservation are derived. This is graph growth, not yet an elementary cutting sequence. |
+| Initial tree in Proposition 15.1, p.185 | `Section15InitialTree` | Chooses a genuine lowest original atom, proves its singleton transversal and original rank zero, then constructs the first tree by recorded one-bond additions. The endpoint is full or has actual nonempty `X_0`; neither endpoint nor rank is supplied. |
+| Initial actual cuts in Proposition 15.1 case (1), pp.185--186 | `Cutting/Section15InitialCut`, `Cutting/Section15InitialCutActual`, `Cutting/Section15InitialCutChoice` | Constructs the lowest starting atom and recorded initial-tree order. Its singleton closure is empty under the explicit C/NoTwo hypotheses, so the later-growth argument applies to the tail after the literal first singleton four. In the active endpoint case, the actual chosen execution has exactly one `{33A}` and one `{4}`, and original survivors `univ \\ insert m A1`. The original initial incidence map is constructed. Full carrier and an actual next activation atom remain explicit; this is neither the general nonfull reduction nor the complete elementary/physical-good classification of every tail singleton. |
+| Proposition 15.2, first paragraph, p.179 | `Section15BoundaryLines` | The original bottom-boundary edge set maps onto exactly the original participating lines. Consequently `card B <= q` for the literal boundary-edge cardinality. |
+| Proposition 15.2, boundary partition and (15.6), p.179 | `HardSphere/Section15CollisionPartition` | Actual predecessor/successor boundary events, at most `2*card B` boundaries, at most `2q+1` chronological gaps, exact disjoint event fibers and active-particle/event correspondence. |
+| Proposition 15.2 and footnote 17, p.179 | `Section15CollisionBounds` | Monotonicity of the pre-existing exact BFK, extended and molecule bounds, and summation to the original `G(q)`. Arithmetic only; no physical collision theorem is inferred from the formula. |
+| Proposition 15.2, actual dynamics | `HardSphere/Section15ActualCollisionHistory`, `HardSphere/Section15SubsystemCollisionBound` | Closed actual collision occurrences, literal projected trajectories, real time windows and exact event-count correspondence. The history bound uses an explicit pointwise `SubintervalSubsystemBFKInput`; it is not a derivation of BFK from the existing AE field. |
+| Proposition 15.2, realized molecular version | `HardSphere/Section15MolecularCollisionBound` | `prescribed_atom_card_le_moleculeCollisionBound` proves the original `|A| <= G(q)` with `q` the actual molecular bottom-boundary cardinality. It uses existing positive C-molecule prefix/reduction/particle-label certificates and an E-certificate on the same trajectory; no event-alignment or participating-cardinality inequality is assumed. General source-support realization remains an internal dependency. |
+| Proposition 15.1 case (2), actual use of Proposition 15.2, p.186 | `Section15ClosureOrderConvex`, `Section15UpperClosureBoundary`, `HardSphere/Section15UpperClosureCollisionBound` | Constructs a transversal witness for the literal upper closure, derives its particle-line convexity, and proves exact equality between its original bottom boundary and original bonds connecting it to the base. Thus `prescribed_upperClosure_card_le_G_connections` derives the printed `card XPlus <= G(connPlus)` on the same realized trajectory. Neither convexity nor a boundary-cardinality inequality is supplied as a new premise. The explicit physical realization, pointwise subsystem BFK and source-closure endpoint qualifications remain unchanged. |
+| Definition 15.5(1)--(3), p.182 | `Cutting/Section15TransDn`, `Cutting/Section15TransPrefix`, `Cutting/Section15TransInvariant` | Actual TRANSDN central steps and direction-reversed TRANSUP prefix, fixed original partner sets, exact surviving-set fold and strict decrease. The original fixed-end invariant is proved initially and through every TRANSDN step; it derives degree bounds and constructs a complete central run cutting all of `A`. This does not yet prove the source count inequalities. |
+| Proposition 15.6, central shapes, p.182 | `Cutting/Section15TransInvariantShapes` | Every nonempty central output is an actual `{2}`, `{3}`, `{4}` or `{33A}` piece. Central `{33B}` and `{44}` counts vanish. The original `NoTwoOvSegments` input remains explicit. The full actual execution is assembled in the later Proposition-15.6 modules below. |
+| Definition 15.5, original actual execution, p.182 | `Cutting/Section15TransActual`, `Cutting/Section15ActualSweep`, `Cutting/Section15MacroSweeps`, `Cutting/Section15TransExecution` | Encodes the original central singletons/pairs, replays them on complete molecules, and executes the literal final upper-UP/lower-DOWN macro sequence. All output well-formedness and exact final empty atom carrier are constructed. Inner atomless residual molecules are explicitly retained; they are not confused with absence of empty edges or links. |
+| Definition 15.5, dual control, p.182 | `Cutting/Section15TransInvariantDual` | The original bond endpoint maps swap under reversal, and reversed `X_0^+` is exactly original `X_0^-`. This constructs a complete TRANSUP central run from the original hypotheses, not assumed degree bounds. |
+| Proposition 15.6, chronological charge, p.182 | `Cutting/Section15TransInvariantCharge` | Every original upper two-connection is charged to an actual `{2}`, `{4}` or `{33A}` central output. Two top ports limit each output to two charges. Hence the original `card X_0^+ <= 2*(count2+count4+count33A)` is proved, not assumed. |
+| Proposition 15.6, restricted sigma, p.182 | `Cutting/Section15TransSigmaState`, `Cutting/Section15TransSigmaCount` | Restores the uncut exterior for the source restriction to `A`, proves equality with the actual ambient degrees at live `A` atoms, then telescopes the exact restricted sigma identity. Central pairs cross to outside `A`, so their restricted contribution is zero. The result is `count2 - count4 = rho(A) - 1`, without conflating restricted and ambient pair counts. |
+| Proposition 15.6, central counts and terminal marks, p.182 | `Cutting/Section15TransInvariantFour`, `Cutting/Section15TransInvariantTerminal` | Proves exactly one central `{4}`, exactly `rho(A)` central `{2}`, and the original `card X_0^+/2 - rho(A) - 1` lower bound for central `{33A}`. Each terminal original side component has a genuine nonfull degree mark, measured on the correct current ambient carrier. The later actual-output modules transport these results to the full executor; `{33A}` is not identified with physical good. |
+| Definition 15.7, pp.182--183 | `Cutting/Section15Select2`, `Cutting/Section15Select2Complete`, `Cutting/Section15Select2Connected` | Original-bond paths, actual initial components, shortest clean merges and fresh excursions, disjoint connected families, seed preservation, constructed finite execution to the full no-short-connection/no-excursion stopping condition. Each step adds at most three original atoms. This is not the rank or properness conclusion of Proposition 15.8. |
+| Proposition 15.8, size bound, p.183 | `Cutting/Section15Select2RankEmbedding`, `Cutting/Section15Select2RankGrowth`, `Cutting/Section15Select2RankMonotone`, `Cutting/Section15Select2RankBound` | Original multigraph rank is monotone; each fresh excursion gains a real independent cycle. The actual family-count-minus-rank potential telescopes, proving the literal constructed output bound `card S <= 10*(card Y + card Z + rho(A))`. No cycle gain or final count is assumed. |
+| Proposition 15.8, proper forest, p.183 | `Cutting/Section15Select2ProperPaths`, `Cutting/Section15Select2ProperDegrees`, `Cutting/Section15Select2ProperForest` | Real short paths exclude multiple cut neighbors and the forbidden adjacent/distance-two degree-three patterns. Exact port losses give current degree three or four; the induced original multigraph is a forest. The combined theorem uses the source no-bottom/no-degree-two/forest-after-Y assumptions and explicit `NoTwoOvSegments`. It is stated on the standalone current carrier; the later actual macro and selected-state modules prove its whole-current transport. |
+| Definition 15.9, feedback seed, p.183 | `Section15FeedbackVertexForest`, `Section15FeedbackVertex` | Constructs the actual spanning forest, counts omitted original bonds by the existing integer rank, and chooses one actual endpoint per omitted bond. The constructed `Y_0` is contained in `A`, has at most `rho(A)` atoms and leaves an induced multigraph forest. |
+| Definition 15.9, Option 1, p.184 | `Cutting/Section15MacroSweeps` | Constructs MAINTRUP's actual central-UP/upper-UP/lower-DOWN macro sequence and MAINTRDN's literal dual. Each resumes on the saved outer fixed state with the proved original identity map. Both exhaust all original atoms. Proposition 15.10's shape, goodness and count claims do not follow from execution alone and are not asserted here. |
+| Proposition 15.10 Option 1, structural counts, pp.184--185 | `Cutting/Section15MaintrOptionOneSweep`, `Cutting/Section15MaintrOptionOne` | On the literal actual complete executor in each direction, proves elementary emitted outputs, no `{33B}` or `{44}`, and exactly one `{4}`. Normalization constructs the attached transversal side. Including the retained inner/final atomless residuals leaves these shape counts unchanged. The explicit NoTwo premise remains; neither physical goodness nor the printed Y1 gain is asserted. |
+| Definition 15.9(1) and Proposition 15.10 preprocessing, pp.184--185 | `Cutting/Section15MaintrPreprocess`, `Cutting/Section15MaintrPreprocessInvariant`, `Cutting/Section15MaintrPreprocessBoundary`, `Cutting/Section15MaintrPreprocessRank` | Cuts the actual original upper two-connections, constructs the degree-two cascade, and replays its literal singleton cuts. Exact survivors, no repeated atoms and terminal degree three/four are proved. Original ports yield both printed bounds: `card Z_0 <= rho(A)+2*card X_0^+` and `card Z <= 4*(card Z_0+card X_0^+)`. |
+| Definition 15.9(3)--(4), p.184 | `Cutting/Section15MaintrCore`, `Cutting/Section15MaintrCoreTerminal` | Literal lowest-upper selection, unsplit cross pair, existing greedy pair/triple repair, and final degree-three-only cleanup. Constructs a finite maximal actual trace with exact original carrier fold. A maximal trace is not claimed exhaustive: under the local degree-three/four condition it can stop at a proper all-degree-four base remainder. |
+| SELECT2 actual macro degree bridge | `Cutting/Section15Select2MacroDegree` | Uses the existing constructed actual free-output map to identify original atoms, literal seeds and cardinalities, and proves actual initial degree equals `pieceDegree S A`, not `degreeIn A`. Transports the no-bottom condition. The later MacroGraph/Map/Rank/Forest modules derive the induced original bond/rank/forest correspondence. |
+| Proposition 15.1, closure rank bound, p.186 | `Section15ClosureRankUpper` | Charges every newly induced original bond to an added endpoint's original port. Proves `rho(A union X(A)) <= rho(A) + 10*card X(A)` from valence and the proved closure connectivity, without a rank-increment hypothesis. |
+| Proposition 15.1, Figure 68, pp.185--186 | `Section15GrowthChain` | Constructs the complete finite chain of actual `A_j` and literal `X(A_j)` from the rank-zero initial tree to the full original atom set. Every one-bond addition is recorded; strict carrier growth, intermediate transversality/connectedness, exact rank equations and the sum of closure rank costs are proved. The stage count is not a cutting/splitting subcase count. |
+| Proposition 15.1, case (1), p.186 | `Section15GrowthActivation` | Every actual `m_j` in the next `X_0` has two distinct original activation bonds and an original endpoint in the newly added set `B_j`. That endpoint is located in the recorded one-bond addition list, with its true pre-insertion carrier and unique attaching bond. This is not yet the degree-three pair-cut or `{33A}` conclusion. |
+| Proposition 15.1, later ordered growth cuts in case (1), p.186 | `Cutting/Section15GrowthCutPhase`, `Cutting/Section15GrowthCutPhaseActual`, `Cutting/Section15GrowthCutPhaseDegree`, `Cutting/Section15GrowthCutPhasePair`, `Cutting/Section15GrowthCutPhaseShapes`, `Cutting/Section15GrowthCutPhaseCounts` | Replays the literal recorded insertion order, pairing with the distinguished activation atom exactly when it is live, adjacent and degree three. Saturation and original port losses force that atom to be removed in one actual `{33A}` pair. The actual complete outputs have exactly one `{33A}` and zero `{4}`, with exact original survivors `univ \\ insert m B`. No removal, pair-count or pair-degree conclusion is a premise. This full-working-carrier result is separate from the initial tree, remaining closure cleanup, physical goodness and final subcase count. |
+| Definition 15.9, nonempty upper application, pp.184--186 | `Cutting/Section15MaintrSeedHit` | A nonempty actual `X^+` implies a nonempty original `X_0^+`. After the constructed preprocessing, cutting any set containing the literal degree-three seed removes at least one original base atom. A neighbor is either already removed by preprocessing or proved degree three and hence in the seed. No full-remainder exclusion is postulated. |
+| Proposition 15.6, actual central counts, p.182 | `Cutting/Section15TransCentralActual`, `Cutting/Section15TransCentralCount` | Proves positionwise shape equivalence between the implementation's complete output molecules and the same original recorded nonempty cuts. Derives exactly one actual central `{4}`, the unchanged `{33A}` lower bound, and exclusion of `{33B}`/`{44}` on that actual output list. Empty control transitions emit nothing; atomless residuals are separate retained objects, not silently discarded. |
+| Proposition 15.6, full actual TRANSDN, p.182 | `Cutting/Section15TransFinalShapes`, `Cutting/Section15TransFinalNoTwo`, `Cutting/Section15TransFinalCarrier`, `Cutting/Section15TransFinalSweep`, `Cutting/Section15TransFinalTerminal`, `Cutting/Section15TransProposition156` | Constructs a normalized complete actual execution, transports NoTwo through its literal cuts, and proves no terminal `{4}`, `{33B}` or `{44}`. The complete emitted outputs have `{33B}={44}=0`, `{4}=1` and the original `card X_0^+/2-rho(A)-1` lower bound for `{33A}`. Including every retained atomless residual leaves those four shape counts unchanged. The result is explicitly named `_of_noTwo`; it does not derive the source structural input or assert physical goodness. |
+| Proposition 15.6, full actual TRANSUP, p.182 | `Cutting/Section15TransUpCounts`, `Cutting/Section15TransUpTerminal`, `Cutting/Section15TransUpProposition156` | Independently transports the reversed control to the actual original complete molecules, constructs the lower-normalized witness, and executes lower-DOWN then direct upper-UP. The actual emitted counts are `{33B}={44}=0`, `{4}=1` and at least `card X_0^-/2-rho(A)-1` instances of `{33A}`. The same retained-residual count lemma applies. The internal NoTwo qualification and separation from physical goodness are unchanged. |
+| Definitions 15.5 and 15.9 Option 1, actual residual accounting | `Cutting/Section15ResidualSweep`, `Cutting/Section15ResidualMacros`, `Cutting/Section15ResidualExecutions` | A genuine fixed cut has no empty ends independently of the original empty ends. Combining that fact with the actual exhausted atom carrier proves that every retained inner residual and the final residual of completed TRANSDN, TRANSUP and both Option-1 directions has an empty native `MoleculeComponent` type. The actual residual values are preserved. No source no-empty, full, NoTwo or goodness premise is needed beyond the stated actual complete execution and nonempty base. Earlier free-output empty ends remain a separate issue. |
+| Definition 15.9, central progress, p.184 | `Cutting/Section15MaintrCoreInvariant` | The actual four step kinds preserve an existential near-proper reference, deriving all intermediate and final degree-three/four bounds. Under explicit initial proper/forest/cross-neighbor conditions, the literal chosen run exhausts `A union X^+`. The preprocessing/seed-cut corollary derives the missing-original-base witness. Constructing those initial conditions from the complete componentwise source SELECT2 stage is still separate. |
+| Proposition 15.8, actual working macro | `Cutting/Section15Select2MacroGraph`, `Cutting/Section15Select2MacroMap`, `Cutting/Section15Select2MacroRank`, `Cutting/Section15Select2MacroForest`, `Cutting/Section15Select2MacroConclusion` | Constructs exact original-bond graph equivalences for all selected macro subsets, preserving rank and forests. Runs SELECT2 on the genuine free working molecule and decodes its original atom set, with the original constant-10 size bound, literal whole-current degree-three seed inclusion, macro properness and original complement forest. The working macro is not inserted as an extra physical cut in MAINTR. Current NoTwo remains an explicit structural input. |
+| Definition 15.7(2), exact distance interface | `Cutting/Section15Select2OvDistance` | On the complete all-C working molecule, proves that the existing Definition-8.4 ov-distance is at most `q` exactly when a literal original-bond path of length at most `q` exists. A shortest chosen path has exactly that ov-distance; the merge threshold is exactly four. No claim equates ambient distance in a larger molecule with distance inside an arbitrary proper atom subset. |
+| Definition 15.9, derived whole-current core state | `Cutting/Section15MaintrSelectedStateDegree`, `Cutting/Section15MaintrSelectedStateProper`, `Cutting/Section15MaintrSelectedStateForest`, `Cutting/Section15MaintrSelectedStateUpper`, `Cutting/Section15MaintrSelectedState`, `Cutting/Section15MaintrSelectedStateActual` | Actual preprocessing and the constructed whole-working-macro SELECT2 output derive outer-state properness, degree three/four, original forest and unique base-neighbor conditions. The final wrapper constructs its current state map and propagates original NoTwo; it assumes neither a core invariant nor a terminal degree premise. Connected base and nonempty upper closure imply exact central exhaustion. This is not yet the literal componentwise SELECT2/cut-S/DOWN interleaving or the complete Proposition-15.10 sequence/count. |
+| Definition 15.9 Option 2(2), literal componentwise execution, p.184 | `Cutting/Section15MaintrComponents`, `Cutting/Section15MaintrComponentCut`, `Cutting/Section15MaintrComponentExecution`, `Cutting/Section15MaintrComponentSpec`, `Cutting/Section15MaintrComponentNoTwo`, `Cutting/Section15MaintrComponentActual` | Freezes the genuine connected components of the live base, runs a new actual working-macro SELECT2 on each saved current outer state, cuts its decoded selection as free, and executes DOWN on that branch. Proves unprocessed components survive intact, exact final original carrier, actual output identities, inherited NoTwo, feedback-seed coverage and original complement forest. All inner residuals are retained. Supplied `extraMarks` is expressly not the physical Y1 set, and no global/componentwise choice equality is assumed. |
+| Definition 15.9 Option 2(2)--(4), componentwise core initialization | `Cutting/Section15MaintrComponentInvariant`, `Cutting/Section15MaintrComponentCore` | Derives whole-current properness and degree-three/four bounds through the actual ordered, nonadjacent component cuts. Constructs every core-preprocessed field for the actual selected union and proves the original degree-three seed is removed. The genuine chosen central run then exhausts `A union XPlus` under connected base, nonempty upper closure and the explicit full/NoTwo structural inputs. No invariant, central exhaustion or equality with a global SELECT2 choice is supplied. Full terminal sweeps and Proposition-15.10 quantitative/physical-goodness claims remain separate. |
+| Definition 15.9 Option 2, complete actual MAINTRUP in the nonempty-upper context | `Cutting/Section15MaintrUpExecution` | Replays the same chosen central run on the actual componentwise saved state, then performs the literal remaining-upper free-UP and direct saved-lower DOWN. Proves exact zero final atoms and retains every preprocessing, component, central and final-sweep output, with all inner residuals. Connected base, nonempty upper closure, full carrier and NoTwo are explicit. This closes execution in that application context, not general Option-2 MAINTRDN, physical Y1 selection, elementary native-component classification or Proposition-15.10 counts. |
+
+Module names without a directory prefix are under `Boltzmann/Molecule/`.
+The hard-sphere partition is under `Boltzmann/HardSphere/`. Public declarations
+are registered in `blueprint/lean_decls` and audited in `scripts/AxiomAudit.lean`
+when the final source batch is frozen.
+
+The actual final sweep order is significant. TRANSDN makes one nonempty
+free upper macro and then runs DOWN directly on the saved lower remainder;
+TRANSUP is the literal dual. MAINTR Option 1 makes two free macros and then
+sweeps the opposite saved remainder directly. Empty actual selections skip
+the macro cut. No extra free cut on the whole final remainder is inserted,
+and all inner atomless residuals and the actual final residual are retained.
+
+The structural output counts above are the stated shape predicates on the
+literal complete-output lists. In particular, `PieceIsElementary` records
+the atom/port shape; it is not a theorem that every native connected
+component, including empty ends carried by a free output, already has the
+source good/normal/bad classification. Initial empty ends may occur in the
+first free output. They are not erased by proving that a later fixed
+remainder is empty. Physical good/bad accounting must use the actual
+component carrier and the appropriate source hypotheses.
+An existing usable no-empty-end result is
+`LabeledMolecule.toy_emptyEndEdges_eq_empty_of_exactF` in
+`Cutting/ToyLayerFSource`: it uses `ExactIsFRepresentative` and an empty
+initial-link label set. `toyCutMainActions_emptyEndEdges` then propagates
+that conclusion to actual outputs. This is an exact regular-F result,
+not automatically a result for the corrected truncation-error carrier in
+(3.20); that source transfer must still be proved where needed.
+
+## External theory versus internal work
+
+The existing permitted external inputs remain BFK and Alexander, with any
+required subsystem version exposed as an ordinary argument. No project axiom
+or hidden instance may discharge them. A subsystem bound must quantify over
+actual physical dynamics and literal particle restrictions, independently of
+the selected atom set, `q`, the boundary partition, or the desired conclusion.
+
+The finite event partition itself is purely proved mathematics. Its physical
+specialization must use pointwise regularity/finite collision occurrences for
+the trajectory in question. An almost-everywhere Alexander assertion alone
+does not authorize specializing to an arbitrary prescribed trajectory.
+
+The following are internal obligations, not additional named external
+theorems that can be freely postulated:
+
+1. The physical source/support must supply the actual E-dynamics realization
+   of the relevant all-C molecule, with exhaustive event identity and original
+   particle labels. Transport of atom-set line convexity must use that actual
+   correspondence. Mere raw incidence well-formedness is insufficient.
+2. The original NoTwo structural prerequisite is not derived from bare
+   paper admissibility or treated as an additional allowed external theorem.
+   Both full actual TRANS directions and all four printed shape counts are
+   proved under that qualification. Reversing only the control relation was
+   not used as a substitute for proving actual original-output identity.
+3. The source's componentwise SELECT2/cut-S/DOWN prefix and its whole-current
+   core initialization are now constructed. The actual selected union,
+   not an independently chosen global output, derives properness, degree
+   bounds, the forest, original seed coverage and central exhaustion.
+   Complete actual MAINTRUP including its terminal sweeps is assembled
+   in the nonempty-upper application context. The general/dual Option-2
+   statement and quantitative/physical-goodness accounting remain internal.
+   The literal macro graph, rank, forest, degree-three seed and constant-10
+   bound are proved. Directly
+   using `degreeIn A` on the original ambient molecule would incorrectly
+   fix outgoing bonds; the correct current degree is `degreeIn S` at atoms
+   of the working support, proved equal to their free-piece degree.
+4. The general Section 13 MAINUD interfaces used by
+   Definition 15.9, including Definitions 13.10/13.12 and Propositions
+   13.4/13.11/13.13. They are not present as general source theorems on C524.
+   Restricted two-layer toy endpoints are not interchangeable with them.
+5. Source-faithful strong/weak degeneracy splitting and associated support
+   inequalities. `ToyAllThirtyThreeGood` cannot replace the proof that a
+   nongood `{33A}` refines into `{2}` and good `{3}`, nor the primitive-pair
+   good `{44}` case.
+6. Definition 15.9 Option 2's complete MAINTRUP/MAINTRDN executions, Proposition 15.10,
+   and Proposition 15.1's actual operation sequence, subcase count and
+   original good/bad inequality (15.1).
+7. Complete cutting-output accounting must include retained residuals and
+   empty edges/links. For completed TRANS and Option 1, the new residual
+   modules prove emptiness of the actual native component carriers, not
+   merely zero atoms. Empty ends emitted in an earlier actual free output
+   still require separate accounting, as do the remaining complete
+   Option-2 and Proposition-15.1 executions.
+8. Proposition 15.1's printed hypothesis is connected all-C, with its
+   size/rank bounds; it does not explicitly require fullness. Definitions
+   15.3 and 15.5 expressly use a full molecule. Applying the full-carrier
+   algorithms to the general Proposition-15.1 statement therefore requires
+   a proved reduction or treatment of the nonfull case. Adding fullness to
+   the final target would change its quantifiers and is not permitted.
+
+The physical `NoTwoOvSegments` input remains explicit where reused. The
+baseline's `Proposition104NoTwoOvSegments` proves obstruction consequences;
+it does not derive the needed exclusion from bare admissibility.
+The existing `ToyCutNoTwo` module preserves a supplied exclusion under
+each actual cut. Its propagation through both TRANS histories and MAINTR
+preprocessing is proved here. Propagation through the remaining complete
+MAINTR history is internal composition work, not another external input.
+
+## Unclosed quantitative targets, with the printed constants
+
+These are source targets, not newly assumed Lean fields or closed theorems.
+For Proposition 15.10 Option 1, the still-unproved physical-good count is
+`#good >= |Y_1|/10 - rho(A) - 1`, alongside its source shape counts.
+For Option 2 the target is `#44 = 0`, every `33B` physically good, and
+`#33A + #33B >= (connPlus - 10^5*(|Y_1| + rho(A) + |X_0^+|))/10`,
+with `#4 <= |Y_1| + rho(A) + |X_0^+|` (and the literal dual).
+In particular, `10^5` is not `105`, and shape A/B is not the good/bad label.
+
+Proposition 15.1 requires an actual cutting/splitting sequence with at most
+`C^|M| * |log epsilon|^Cstar` subcases, not a polynomial `C*|M|` bound.
+Each subcase must have the original good/normal/bad elementary classification
+and `(upsilon/2)*#good - d*#bad >= upsilon/2`.
+The original threshold recursion is
+`D = K_1 = (60*d)^(60*d)` and
+`K_(j+1) = (60*d * G((60*d*K_j)^(60*d)))^(60*d)`, with
+`Gamma > (60*d)^(60*d) * K_D`.
+The proved graph-growth chain alone establishes none of these operation,
+subcase, support or physical-goodness conclusions.
+
+## Exact (3.20) boundary for Proposition 6.3
+
+The acceptable existing starting point is
+`Proposition325ExactRootFiberEquation320` in
+[Proposition325ExactRootFiberFormula.lean](../Boltzmann/Molecule/Proposition325ExactRootFiberFormula.lean).
+It retains the same supplied Section 4--5 fields `data.truncationError`,
+`data.totalError` and `fA`, and the same integral realization, and sums over
+actual positive layers. These fields are not made physical merely by defining
+the equation predicate: identifying them with the physical errors and proving
+the corresponding realization remains an upstream obligation. Truncation
+queries have `1 <= s <= A_L` and the literal root set `[s]`, not a global
+enumeration and not the layer cap `A_ell`.
+
+There is an additional carrier issue even in that exact-root-indexed API:
+`Proposition325FTruncationErrorRootFiber` in
+[Proposition325ExactRootFiberEnumerationBoundary.lean](../Boltzmann/Molecule/Proposition325ExactRootFiberEnumerationBoundary.lean)
+still uses `IsFTruncationErrorRepresentative`. The corrected
+`ExactIsFTruncationErrorRepresentative` is in
+[ExactDefinition320.lean](../Boltzmann/Molecule/ExactDefinition320.lean).
+The baseline has a source-exact regular-F/(3.17) bridge, but no corresponding
+corrected truncation-fiber/(3.20) bridge was found. Exact root indexing alone
+does not discharge this separate carrier discrepancy.
+
+No Proposition 6.3 claim is made here. Its representation-neutral estimates
+still contain the principal numerical bounds as inputs. No arbitrary error
+function or legacy global enumeration is introduced by this worker.
+
+## Locked-source ambiguities retained for review
+
+- Page 186 invokes TRANSUP in the large-`X_0^+` case, whereas Definition 15.5
+  and Proposition 15.6 assign that set to TRANSDN. The formal orientation
+  conventions follow the actual definitions; the discrepancy is not hidden.
+- Page 185's all-C argument says that C-atoms are absent in the nonprimitive
+  pair paragraph. The apparent intended absence of O-atoms is not silently
+  used to justify an otherwise unproved step.
+- Page 180's informal strategy displays a rank-increment equality. The final
+  proof on page 186 uses the weaker `rho(A union X(A)) <= rho(A) + 10*|X(A)|`.
+  Neither follows merely from naming the closure.
+- Definition 15.7(3) must mean a genuine fresh excursion, not an existing
+  internal edge or a constant path. A no-op interpretation would not
+  terminate. The implemented excursion has nonempty interior outside the
+  current support and retains distinct bond identities, including in cycles.
+- Definition 13.12(8), invoked by Definition 15.9(4), only cuts degree-three
+  base atoms. It contains no degree-four fallback. Its original input
+  excludes a full lower component disconnected from the upper part. The
+  basic Section 15 core therefore exposes the all-degree-four terminal
+   case. The whole-working-SELECT2 core initialization excludes it using
+   actual preprocessing, seed preservation and the removed-base witness.
+   The literal componentwise source prefix now separately derives the same
+   required invariant and exhausts the central region, without equating
+   independently chosen selections. Complete MAINTR output accounting
+   still requires further assembly.
+  The local full-input obstruction is not advertised
+  as a counterexample to the complete preprocessed Section 15 context.
+
+## Verification receipt
+
+Individual strict compilations use
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+The frozen batch contains 105 new Section-15 modules and 913 registered
+declarations, including structure constructors and fields. At
+2026-09-17 22:11 UTC a fresh combined strict audit imported all 105 modules
+and checked all 913 declarations: 913 results, no missing declarations,
+and no forbidden dependencies. The only axioms used were `propext`,
+`Classical.choice` and `Quot.sound`. This is not a percentage of paper
+completion and is not a substitute for the whole-repository gate.
+
+The frozen 105 Lean sources contain 19238 lines, with no baseline Lean
+source modified. The SHA256 of their path-sorted `shasum -a 256` manifest is
+`b2549b3e59a28e95c23b2846ef5ca47c9c0b23f2927d1aab3d4894b39e803312`.
+
+Static trust, import-layer, English-documentation and documentation-link
+checks passed on the frozen batch: 3141 Lean files, 3140 umbrella modules,
+6633 internal import edges, and 30 documentation files with 569 local links.
+The canonical ten-stage `scripts/verify.sh` was resumed against this
+refreshed umbrella after an interrupted build. At the checkpoint it was
+still in stage 1 (10848/11796 build jobs at 23:43 UTC), without a reported
+compilation error. No full-gate pass is claimed. The user explicitly
+authorized pushing this audited checkpoint before that gate completes.
+The final full-gate receipt must be recorded only after the canonical
+command actually completes successfully.
