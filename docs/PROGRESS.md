@@ -37638,6 +37638,120 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 520: original full-real residual limit and actual head-removal gate (2026-09-17)
+
+Base: verified C519 `a234082dfc43f2d10fb27214aa59812dea5bbfe9`.
+Two independently reviewed modules remove separate actual dependencies of
+the Definition-7.3 / Proposition-7.5 chain: the regular compact-test
+approximation is now in ORIGINAL full-real ordinary volume, and the
+existing next-collision gate commutes with actual smallest-atom removal.
+
+Source: COMPLETE Definition 7.3, Remark 7.4, all parts of Proposition 7.5,
+equations (7.3)--(7.16) and Remarks 7.6--7.7, printed pages 64--67.
+The gate theorem additionally uses complete Definition 3.17, Footnote 6
+and Figure 8, printed pages 30--31. Formulae, footnotes and surrounding
+context were read; the locked PDF SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition73FullRealCompactResidualApproximation composes the actual
+full-real/star-edge and all-edge/history measure-preserving charts,
+with scalar ONE. The explicitly typed intermediate target is the native
+bottom volume times original atom-output product volume. No measure or
+finite-carrier instance is replaced. The inverse test pullback is proved
+continuous and compact using the merged worker's genuine homeomorphisms.
+C519's original joint-product limit and the worker's exact target integral
+then give convergence of the actual ORIGINAL full-real ordinary integral
+to the EXISTING independent full regular associated measure integral.
+
+The literal simultaneous residual, one printed-flux factor and full real
+output scaling dimension remain unchanged. The second theorem multiplies
+by precisely the existing definition73AssociatedEpsilonFactor and targets
+the existing fullRegularAssociatedIntegral, not a new definition of its
+limit. Positive dimension/epsilon, signed continuous compact tests and
+nonnegative compact unit-integral profiles remain explicit. No pointwise
+Borel profile, L1, Fubini, domination, inverse-continuity or coordinate
+compatibility premise is added. Fullness is used for the original
+star-edge chart; bottom ends, empty carriers and all real times remain.
+
+Definition75HeadRemovalGateNaturality uses the EXISTING canonical
+smallest-atom removal input. Only the removed atom is retagged to invoke
+certified O-surgery; retained kinds remain the original source kinds.
+Strict ancestor/descendant order is preserved AND reflected on retained
+atoms, since a retained-to-retained path cannot pass through the schedule's
+zero-index head. Proper descendants and every arbitrary target completed
+set then transport exactly, after inserting that head into the source
+completed set. The actual deletion line equivalence and its finite-count
+cast transport the physical unordered particle pair. These derived facts
+give an equivalence of the two EXISTING MoleculePrescribedGate predicates.
+
+This is structural gate naturality, not trajectory continuation or a new
+governing oracle. In the physical C-prescription it applies to the
+C-molecule. It does not replace the mixed molecule's prescribed gate by
+its raw gate: Definition 3.17 still uses its all-O-deleted C-molecule.
+The theorem neither repairs the recorded first-band/history conventions
+nor proves physical acceptance, indicator recursion, (7.13) or (7.16).
+Fullness here is the original field of the existing P7.5 removal input,
+not a newly inserted restriction to bypass arbitrary fixed ends.
+
+Frozen production sources (473 lines / 25,898 bytes):
+
+- Definition73FullRealCompactResidualApproximation.lean: 205 lines /
+  11,595 bytes, two public theorems and one private theorem; SHA256
+  `46cc8606a0bdc65dcefdabd9bd76b884c02ed23d1ff95632f24d3af4d6add299`.
+- Definition75HeadRemovalGateNaturality.lean: 268 lines / 14,303 bytes,
+  two public theorems and seven private theorems; SHA256
+  `f20849ab833e0786a815103c8520ae71d842e5168c957e811cc42f237e08c9f8`.
+
+Both files are byte-identical to their reviewed scratch sources and have
+production-only imports. All four explicit public declarations occur once
+in both registries, in this source order; private helpers are excluded:
+
+- `Boltzmann.Molecule.tendsto_integral_definition73FullRealLiteralResidual_printedFlux_compact`
+- `Boltzmann.Molecule.tendsto_definition73FullRegularAssociatedIntegral_literalResidual_compact`
+- `Boltzmann.Molecule.Definition75SmallestAtomRemovalInput.deletionTarget_precedes_retainedAtomEquiv_iff`
+- `Boltzmann.Molecule.Definition75SmallestAtomRemovalInput.moleculePrescribedGate_after_head_iff`
+
+C1658 scratch passed its SECOND strict attempt ROOT33706 in the preceding
+run. The first attempt failed only on an unnecessary finite-enumeration
+rewrite; the corrected helper directly checks the original native-volume
+type. C1656 scratch passed its SECOND strict attempt ROOT11430 in this
+run. Its proof-only corrections expose Nat index comparison and TransGen
+orientation, use explicit congruence for proper descendants, and type the
+same finite-count rename at the original source carrier. No theorem
+statement or assumption changed. Both actual exits were ZERO; all compiles
+use trust zero, warnings as errors, autoImplicit false and DEFAULT resources.
+
+Next dependencies remain discontinuous physical/source inputs and actual
+prescribed-flow continuation. An audit distinguishes ties INSIDE the
+strict source domain from parent-equality faces on its FRONTIER; existing
+inside-domain nullity alone does not justify passing the approximant limit
+through its indicator. No general boundary-nullity or countermodel theorem
+is claimed here. Restricting a genuinely identified measure/distribution
+is a separate possible route, not that unproved interchange.
+Noncompact tests, arbitrary fixed-end disintegration, full printed Delta,
+Proposition 7.5 and Theorem 1 remain open; other historical frontiers are
+unchanged. No whole paper result is claimed from these two bridges.
+
+All external worker worktrees and the pre-existing PARALLEL_WORK_SPLIT
+edit remain protected. The new Section-10 assignment is not duplicated.
+Same ten-minute heartbeat, local checkpoint only; no push or branch deletion.
+
+FIRST production strict runs ROOT3535 and ROOT26155 completed with actual
+exit ZERO: both production modules and the combined umbrella passed,
+four empty logs. Independent full semantic reviews passed. FIRST complete
+verification ROOT87935 completed with actual exit ZERO and
+"All local verification checks passed" on frozen index tree
+`d3256ac219f35ae31e0ef1df5bf568138572b68d`: 11,548 build jobs,
+2,892 modules, 2,893 trust-audited files, 6,044 internal edges,
+18,267 public axiom declarations using only Classical.choice, Quot.sound
+and propext, 27 English-documentation files, 391 documentation files with
+412 local links, and 20,420 blueprint declarations. The absent Examples
+target was explicitly SKIPPED. Full-gate log SHA256:
+`a1cdee7809e6a99062c89d49e31ca555b69e2cd28dd2b11016fb002f523de1e8`.
+Post-build strict umbrella ROOT28294 also completed with actual exit ZERO
+and an empty log. Only completed receipt/frontier wording was added after
+the frozen gate; production sources and registrations remain unchanged.
+
 ## CYCLE 519: genuine joint ordinary-volume compact residual limit (2026-09-17)
 
 Base: verified C518 `60b214e02988b1d21598705948347951c3d7afb5`.
