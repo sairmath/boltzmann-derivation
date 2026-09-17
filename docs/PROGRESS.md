@@ -1,5 +1,40 @@
 # Progress log
 
+## 2026-09-17: constructed source gates for the same incoming history
+
+Starting from pushed `0c0a78aca4ed4e5c29733770de844ac8f5c396cb`, three modules
+compare the source particle-count predicate of the ORIGINAL prescribed
+positive view with the physical gate at the SAME incoming terminal.
+An auxiliary grid reduction has the same actual incidence and pieces;
+member-edge realization identifies its physical line owners with the
+original labels. Genuine graph transport then gives predicate independence,
+without a molecule isomorphism or cardinality-based carrier identification.
+
+The source-free finite-history construction now returns BOTH a genuine
+existing positive history witness and all queried gate comparisons on one
+view. The incoming stopped continuation derives its free terminal while
+preserving the whole original history; the original path may collide at
+the terminal. Concrete truncated certificates supply finiteness internally.
+On the unchanged regular domain, arbitrary governing certificates do also;
+the AE capstone constructs an actual certificate before all positive-band
+observations. Source, parse, reduction or semantic soundness is not assumed.
+
+Next transport actual cluster/recollision bounds to these same incoming
+source carriers. The first-band zero-layer contract, printed atom-count
+variant and exact prescribed ambient-molecule gate identity remain open.
+Ordinary closed-null regularity remains proved. Locked sources and protected
+parallel work are untouched, and full supplied-TeX closure is not claimed.
+
+Verification: five unchanged-byte actual-path strict checks (three modules,
+umbrella and complete audit), three real individual builds and exact-once
+registration of six declarations pass. The unchanged full gate exits zero
+in 351.280 seconds: 10,440 build jobs, 1,784 imports, 1,785 trust-scanned files,
+3,684 internal edges, 11,450 audited declarations and 13,603 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur;
+the optional absent examples target is explicitly skipped. The source record
+links exact signatures, hashes and immutable evidence. Automatic continuation
+remains active for the still-open full supplied-TeX and paper-consumer scope.
+
 ## 2026-09-17: positive-history reductions without an ambient source
 
 Starting from pushed `3421aef14b9e5299fb1c244fdb964393d033b81f`, four modules

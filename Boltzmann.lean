@@ -398,6 +398,7 @@ import Boltzmann.HardSphere.AlexanderIncomingCutGate
 import Boltzmann.HardSphere.AlexanderIncomingEdgeEquiv
 import Boltzmann.HardSphere.AlexanderIncomingEventInsertion
 import Boltzmann.HardSphere.AlexanderIncomingFreeContinuation
+import Boltzmann.HardSphere.AlexanderIncomingHistoryGate
 import Boltzmann.HardSphere.AlexanderIncomingMaximalFlight
 import Boltzmann.HardSphere.AlexanderIncomingParticleFlight
 import Boltzmann.HardSphere.AlexanderIncomingReductionEvents
@@ -466,6 +467,7 @@ import Boltzmann.HardSphere.AlexanderNonoverlapSupport
 import Boltzmann.HardSphere.AlexanderNonsimultaneousScatteringDomain
 import Boltzmann.HardSphere.AlexanderNonsimultaneousScatteringMeasure
 import Boltzmann.HardSphere.AlexanderNonsimultaneousScatteringWord
+import Boltzmann.HardSphere.AlexanderObservationGate
 import Boltzmann.HardSphere.AlexanderObservationLayers
 import Boltzmann.HardSphere.AlexanderOneCollision
 import Boltzmann.HardSphere.AlexanderOneCollisionBoundaryAlgebra
@@ -553,6 +555,7 @@ import Boltzmann.HardSphere.AlexanderOriginalZeroRecognition
 import Boltzmann.HardSphere.AlexanderPhysicalBranch
 import Boltzmann.HardSphere.AlexanderPhysicalReductionGate
 import Boltzmann.HardSphere.AlexanderPositiveHistoryAE
+import Boltzmann.HardSphere.AlexanderPositiveHistoryGateAE
 import Boltzmann.HardSphere.AlexanderPostcollisionGap
 import Boltzmann.HardSphere.AlexanderPrefixZeroLayerObstruction
 import Boltzmann.HardSphere.AlexanderPrescribedAtomInsertion
