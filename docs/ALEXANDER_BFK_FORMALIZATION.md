@@ -21,6 +21,99 @@ That exact remaining consumer obligation is now explicit in the coverage
 ledger, alongside the prescribed/truncated source-semantic obligations.
 No closure claim or interface weakening follows from this audit.
 
+### Same-domain real-time invariance and quotient volume after `7e664f2`
+
+The whole-real gluing checkpoint is committed and pushed as
+`7e664f2855aa356eb1092b02db513e9df9e4623e`. This continuation targets the
+same open quotient scattering domain, not a replacement regularity premise.
+
+`AlexanderScatteringTimeShift` translates every literal whole-real original
+law through local interval realizations, preserving actual incoming values.
+Actual collision correspondences also transport unordered nonsimultaneity.
+Global incoming uniqueness identifies a given two-ended original with its
+explicit scattering completion. Thus either cut can be enlarged along the
+actual path. For ANY real shift, a new positive integer window captures both
+geometric tails. The reversed past condition is retained exactly; no incoming
+collision path is time-reversed and no integer-only invariance is substituted.
+
+`AlexanderScatteringQuotientInvariant` identifies the existing quotient action
+with every actual original through the displayed incoming representative.
+Applying the enlarged-cut theorem to that physical path proves invariance
+of the SAME open scattering domain for all real times. The genuine negative
+time inverse gives both exact preimage and image identities. No equality of
+carriers or trajectories is inferred from cardinality or almost-everywhere
+agreement.
+
+`AlexanderScatteringQuotientMeasure` transfers the physical lift's conullness
+through the actual measure-preserving ordinary inclusion. Its injectivity
+identifies the ordinary representative with the input, before pushing forward
+through the actual quotient map. This proves conullness for the canonical
+UNCOMPLETED quotient volume. The complement of the same open domain is
+therefore closed and null IN THE COLLISION QUOTIENT, not in raw phase space.
+
+`AlexanderScatteringQuotientFlow` restricts the actual group to this same
+domain, with negative real time as inverse and exact zero/additive laws.
+The proved invariant inclusion supplies continuity of both directions and
+hence a genuine homeomorphism and measurable equivalence. Volume preservation
+uses the exact invariant preimage identity, restriction of the already proved
+physical quotient volume law and injective subtype measure transport. Its
+measure is explicitly the pullback of canonical quotient volume by the subtype
+inclusion, not an unspecified invariant measure.
+
+The physical translation and uniqueness steps retain arbitrary finite
+dimensions and label sets, with positive diameter where uniqueness is used.
+The final scattering-domain, measure and group interfaces retain `d >= 2`
+and `epsilon > 0`; the geometric finite cuts are strictly ordered and integer
+horizons are positive. There is no new trajectory, extension, volume or
+nonsimultaneity assumption at those final interfaces.
+
+The raw `OriginalHardSphereRegularityInput` remains OPEN. The present domain
+can contain disjoint simultaneous matching collisions. Its closed-null
+QUOTIENT complement does not imply the required closed-null exceptional set
+in incoming raw phase space. The next substantive steps are an open globally
+nonsimultaneous subcarrier and its exact incoming topology and raw measurable
+flow certificate. The open zero/one chronology words and their constructed
+finite realizations provide a candidate route; their full unordered-event
+nonsimultaneity and the resulting carrier openness still require proof.
+One concrete next lemma is available from the literal one-collision
+candidate: every nonparticipant has an unchanged free-flight velocity,
+so any genuine colliding pair must be the selected unordered pair. This
+must be proved for the actual collision predicate, transported by local
+original uniqueness, and combined across the free joins of a finite word.
+The existing whole-real completion can then consume the finite-interior
+nonsimultaneity. These follow-on steps are not claimed in this checkpoint.
+For carrier openness, the proposed next argument is to intersect an actual
+word domain with the reversed-past tail cell and the word endpoint's preimage
+of the future tail cell. The first phase is free, so the existing free-fiber
+quotient image theorem applies. Recognition of a nonsimultaneous finite
+history should place its earlier cut in such a cell. The homeomorphisms
+proved here can transport that open neighborhood to its original observation,
+including an incoming collision observation. This route still needs the
+word's actual unordered-event proof and full membership/coverage argument;
+it is a plan, not an additional frozen theorem.
+Arbitrary-history source C-reduction, first-band consistency and printed
+governing/count semantics remain separate obligations. No full closure is
+claimed, and automatic continuation remains active.
+
+All four new sources, the umbrella and the complete axiom audit pass SIX
+unchanged-byte actual-path checks with `--trust=0 -DwarningAsError=true
+-DautoImplicit=false`. Four individual real Lake builds also pass. Every
+one of the 23 new public declarations is registered exactly once in both
+registries; the task inventory contains 360 modules and 2,021 declarations.
+The unchanged complete `./scripts/verify.sh` exits zero in 400.277 seconds:
+10,405 build jobs, 1,749 umbrella modules, 1,750 trust-scanned files, 3,618
+internal edges, 11,246 axiom declarations and 13,399 blueprint declarations.
+Only `propext`, `Classical.choice` and `Quot.sound` occur. The absent optional
+examples target is explicitly skipped. Locked TeX sources, the verification
+script and protected parallel work are unchanged. Immutable evidence is in
+the [six strict checks](ALEXANDER_BFK_SCATTERING_INVARIANCE_STRICT.json),
+[four real builds](ALEXANDER_BFK_SCATTERING_INVARIANCE_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_SCATTERING_INVARIANCE_VERIFY.json) and
+[full-gate log](ALEXANDER_BFK_SCATTERING_INVARIANCE_VERIFY.log). Exact signatures
+and source hashes remain in the declaration inventory. These validations
+certify the stated same-domain QUOTIENT results, not the remaining raw
+nonsimultaneous closed-null consumer or the open source-rule obligations.
+
 ### Constructed whole-real gluing on an open scattering domain after `e6a3575`
 
 The conull-tail checkpoint is committed and pushed as

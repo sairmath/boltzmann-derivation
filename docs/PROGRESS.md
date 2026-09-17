@@ -1,5 +1,40 @@
 # Progress log
 
+## 2026-09-16: same-domain real-time scattering invariance and quotient measure
+
+Starting from pushed checkpoint `7e664f2855aa356eb1092b02db513e9df9e4623e`,
+the current continuation proves invariance of the actual SAME open scattering quotient
+domain. Literal real-time original laws translate, and incoming uniqueness
+identifies each two-ended path with its constructed free-tail completion.
+Enlarging both cuts gives positive integer windows after arbitrary real shifts.
+Actual quotient-flow recognition then yields domain invariance and exact
+preimage/image identities, with negative time providing the inverse.
+
+The physical conull lift transfers through the genuine ordinary inclusion
+and actual quotient pushforward. Consequently the open scattering domain
+is conull for canonical uncompleted quotient volume and its QUOTIENT complement
+is closed null. The restricted physical action retains the exact real group
+laws, is a homeomorphism and measurable equivalence, and preserves the actual
+subtype volume by invariant restriction and injective measure transport.
+
+This is not the raw closed-null consumer. Disjoint simultaneous matching
+collisions can still occur in the current ordinary scattering domain. An open
+globally nonsimultaneous subcarrier and its incoming raw-phase topology remain
+substantive obligations, as do the source C-reduction and governing/count
+semantics. No full closure is claimed; automatic continuation remains active.
+
+The four sources, umbrella and complete axiom audit pass six unchanged-byte
+actual-path checks with trust zero, warnings as errors and autoImplicit false.
+All four individual real builds pass. The 23 new public declarations are
+registered exactly once; the task inventory now has 360 modules and 2,021
+declarations. The unchanged full verification gate passes in 400.277 seconds:
+10,405 build jobs, 1,749 umbrella modules, 1,750 trust-scanned files, 3,618
+internal edges, 11,246 axiom declarations and 13,399 blueprint declarations.
+Only the three permitted standard axioms occur. The absent optional examples
+target is explicitly skipped. Exact signatures, source hashes and immutable
+validation evidence are retained in the inventory and source/handoff records.
+The locked TeX, verification script and protected parallel work are unchanged.
+
 ## 2026-09-16: actual whole-real gluing and open quotient scattering neighborhoods
 
 Pushed checkpoint `e6a3575e94a4104b2a9e4bc5ba9e2aec59c2898b` closes actual

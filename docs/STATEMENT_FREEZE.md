@@ -19,6 +19,28 @@ open. The old narrower scope exclusion no longer exempts this interface.
 Its exact source meaning must be addressed rather than silently dropping
 closedness or relabeling the weaker aggregate as that input.
 
+The continuation after pushed `7e664f2` proves arbitrary-real-time invariance
+of the SAME open scattering quotient domain. Actual incoming uniqueness and
+enlargement of both geometric free cuts supply new positive integer windows
+after every real shift. Exact flow recognition uses actual physical paths;
+the inverse gives precise preimage/image equalities. Genuine ordinary-volume
+transport and quotient pushforward establish conullness for the canonical
+uncompleted quotient volume. Openness gives a closed null QUOTIENT complement.
+The physical restriction has the real group laws, homeomorphism, measurable
+equivalence and the same subtype-volume preservation, without assuming any
+new physical or measure certificate. These quotient conclusions are not a
+closed-null raw-phase consumer. Globally nonsimultaneous openness, incoming
+raw topology and the source-rule obligations remain OPEN.
+
+The four-module, 23-declaration checkpoint passes all six actual-path strict
+trust-zero, warnings-as-errors, autoImplicit-false checks with unchanged bytes,
+four individual real builds and the unchanged full verification gate (400.277
+seconds). Every public declaration is registered exactly once. Only the three
+permitted standard axioms occur. The inventory retains exact signatures and
+source hashes, and the source/handoff record links immutable validation
+evidence. This freeze does not assert the remaining raw consumer or source
+governing-rule closure.
+
 The continuation after pushed `e6a3575` constructs genuine free germs across
 both geometric tail origins and the actual whole-real completion of a closed
 finite original history. Overlap identities follow from local original
