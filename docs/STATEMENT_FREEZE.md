@@ -23737,6 +23737,155 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 516: bottom-AE compact residual limit without a strict-support cutoff (2026-09-17)
+
+Base: verified C515 `7f8bab2b79182fcbc11b015658db4bb62fe724d9`.
+Five modules remove the strict-support restriction from the genuine
+ordinary-volume residual approximation. ONE bottom-AE set precedes ALL
+continuous compact tests and ALL nonnegative compact unit-integral
+profiles. Positive dimension and epsilon remain explicit.
+
+Source: COMPLETE Definition 7.3, Remark 7.4, all THREE parts of the
+Proposition 7.5 proof, equations (7.3)--(7.16), and Remarks 7.6--7.7,
+printed pages 64--67. The complete context was reread. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Definition73UnrestrictedResidualIntegralTransport proves actual printed
+flux Phi=0 outside the strict incoming stratum S: a failing atom has
+nonnegative incoming coefficient, so its printed negative-part factor
+is zero. This gives exact ordinary transport of kernel(F(y))*Phi(y)*q(y)
+to kernel(r)*g(r), for arbitrary real q and kernel, with NO support,
+continuity, compactness, measurability or integrability premise. Both
+measures are the literal original atom-output product volume. The actual
+positive radial Jacobian cancels ONLY its own inverse on S, not Phi.
+This total-Bochner identity by itself makes no L1 assertion.
+
+Definition73LiteralResidualCompactTestIntegrable proves the actual
+literal F globally continuous and the actual zero-extended inverse test
+g integrable for EVERY continuous compact q. On S its weight equals the
+globally continuous product of actual radius/epsilon factors times q.
+A compact forward image bounds its support and a global compact-test
+bound controls its norm. Finite-on-compacts of the literal product
+measure is derived. No properness or GLOBAL continuity of g is assumed.
+
+Definition73AlmostEverywhereResidualClosure proves, on ONE original
+bottom-AE set, that every y in closure(S) with actual F(y)=0 belongs to
+S. The same set precedes ALL output states. The proof runs causal
+schedule induction for BOTH C and O atoms. Previously proved incoming
+discriminant-null avoidance rules out the FIRST grazing contact, after
+all earlier contacts have been proved regular. Zero relative velocity
+is included in that discriminant-null set. Closure gives each incoming
+coefficient <=0; actual residual zero gives EACH contact radius and
+serial output before the regular-or-grazing dichotomy is used.
+No whole-domain, clock-order, state-existence, solution-choice, or
+supplied generic-geometry assumption is added.
+
+Definition73AlmostEverywhereInverseTestContinuity derives continuity
+of g AT ZERO, on that same bottom-AE set, for all continuous compact q.
+Inside F(S), actual inverse continuity suffices. If zero lies outside
+F(S), compactness of F(tsupport(q) intersect closure(S)), together with
+the proved closure-zero regularity, gives a genuine zero neighborhood.
+This is not an inference from ambient nullity or from Phi=0 on a
+critical locus. Global continuity of g is neither needed nor asserted.
+
+Definition73AlmostEverywhereCompactResidualApproximation applies the
+standard peak theorem to the derived L1 test and its proved continuity
+at zero. Exact unrestricted ordinary transport then yields the actual
+limit with printed Phi ONCE, and the existing on-contact inverse-value
+theorem identifies the limit with the INDEPENDENT residual-Dirac
+integral. Scaling uses finrank of the ENTIRE original atom-output space;
+profile normalization uses the SAME literal product volume. The theorem
+keeps original bottom configurations, clocks, shared incoming readers,
+ordered atom outputs, and both C/O kinds. Empty atom carriers and empty
+strict fibers remain included. No profile measurability premise is added.
+
+Frozen production manifest:
+
+- `Boltzmann/Molecule/Definition73UnrestrictedResidualIntegralTransport.lean`: 191 lines / 10257 bytes.
+  SHA256 `dd58eacee9d6e84f61d0066e9e376417f316800aa2c82b137e8fe30d8c3ecc2c`.
+- `Boltzmann/Molecule/Definition73LiteralResidualCompactTestIntegrable.lean`: 198 lines / 10589 bytes.
+  SHA256 `182fa170d3bf2cfacb76f34ab473dc5dc2ade689131681edd9bd1fc713510eec`.
+- `Boltzmann/Molecule/Definition73AlmostEverywhereResidualClosure.lean`: 241 lines / 13335 bytes.
+  SHA256 `a64fca66ec6108699ac02cdc2363b6c91d4550cbdd3db0962b83756d6f3f860c`.
+- `Boltzmann/Molecule/Definition73AlmostEverywhereInverseTestContinuity.lean`: 121 lines / 6165 bytes.
+  SHA256 `953c2ecd0ca8b10ea2456530e5a9fc648a82147f5367c1d31bf43330b4dd587a`.
+- `Boltzmann/Molecule/Definition73AlmostEverywhereCompactResidualApproximation.lean`: 116 lines / 6227 bytes.
+  SHA256 `05e81c6d9df2c46c800a90a9904c956093bc2f59ae51c4d9077d934ecd449fff`.
+
+Total: 867 lines / 46573 bytes; seven public THEOREMS and five private
+theorems, with no new definitions. The first three production files are
+byte-identical to their final scratches. The final two replace ONLY
+scratch imports; their scratch hashes are respectively
+`3405bf67438b5a5c9d3d954a5099c90203d1de3e85bb1f5cc10b6741bbe06eff`
+and `2bb054111d73fbdc49939604d8d949a61ea131989a46ba48ccd232181d3bc1a7`.
+Exact public providers were checked globally before registration.
+Both registries contain each name once, in source order; helpers excluded:
+
+- `Boltzmann.Molecule.definition73FixedBottomPrintedFluxProduct_eq_zero_of_not_strict`
+- `Boltzmann.Molecule.integral_definition73LiteralResidual_printedFlux_eq_compactTest_unrestricted`
+- `Boltzmann.Molecule.continuous_definition73FixedBottomLiteralPrintedResidual`
+- `Boltzmann.Molecule.integrable_definition73FixedBottomLiteralResidualCompactTest`
+- `Boltzmann.Molecule.ae_definition73LiteralResidual_zero_closure_strict`
+- `Boltzmann.Molecule.ae_continuousAt_definition73LiteralResidualCompactTest_zero`
+- `Boltzmann.Molecule.ae_tendsto_integral_definition73LiteralResidual_printedFlux_compact`
+
+All scratch passes used trust zero, warnings as errors, autoImplicit
+false and DEFAULT resources. C1640 passed FIRST ROOT35154; C1641 passed
+SECOND ROOT33751 after only exposing support membership (FIRST11913
+failed); C1642 passed SECOND ROOT93216 after only exposing closure-set
+membership and typing the local time reader (FIRST69786 failed).
+C1643 passed FIRST ROOT3074. C1644 passed FOURTH ROOT34993 after removing
+ONLY the global scoped Fintype.ofFinite override, restoring the canonical
+original bottom-volume instance used by C1643. FIRST49569, SECOND9787
+and THIRD9639 exposed that enumeration-instance mismatch, not a different
+measure normalization. Every successful strict log is empty.
+Full independent semantic QA and exact final-delta reversal QA passed.
+Failed logs remain preserved; no checks or resource limits were disabled.
+
+Current C515 plus all five scratches passed FIRST union ROOT83261,
+actual exit ZERO. All seven declarations use only the standard permitted
+axioms. Union-log SHA256:
+`96970b0107c25f569d568efbbbafd9c89242c5bd6429a4e103cf4c9fabef681d`.
+
+Next: derive a common compact-bottom L1 majorant, original weighted
+integrability via the actual Jacobian iff, and joint measurability before
+DCT/Fubini and bottom integration. A profile known only by its integral
+must not be silently treated as Borel; a measurable representative or
+genuine null-preimage argument is required. The total-Bochner transport
+identity alone must not be used as an integrability proof.
+The separate mixed local-clock history draft remains unpromoted:
+the explicit helper telescope now elaborates, but FOURTH ROOT71567
+reports internal exception #3 at the PUBLIC declaration finalization.
+The first-band current-interface draft is also outside this packet.
+Neither blocks this independent analytic milestone.
+
+This closes the COMPACT-TEST STRICT-SUPPORT CUTOFF, not bottom-integrated
+convergence, noncompact or discontinuous tests, arbitrary fixed ends,
+physical prescription-indicator recursion, or the full printed Delta.
+P7.5, full (5.14)/(5.59), general Case 2, P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1
+remain open. Protected edits and external worktrees are untouched.
+Same active ten-minute heartbeat; local commits only, no push.
+
+Final production verification passed at frozen index tree
+`b602bd6e9cfdd751035fe11249e1f8d903236485`. All five production
+modules and the umbrella passed serial strict ROOT23366, actual exit
+ZERO with six empty logs, trust zero, warnings as errors and
+autoImplicit false. Full verify FIRST ROOT9215 exited ZERO with
+"All local verification checks passed": 11533 build jobs, 2877 modules,
+2878 trust-audited Lean files, 6006 internal import edges, 18235 audited
+declarations, 20388 blueprint declarations, 26 English-documentation
+files and 389 documents / 412 local links. The absent Examples target
+was explicitly SKIPPED, not claimed compiled. Generated and dependency-
+lock checks were clean. Full verification log SHA256:
+`2ea5556d2f1904388fd26aec2e836791c5b2c23dfdd12a2259b751a102d8e7bf`.
+Post-build strict umbrella ROOT65961 exited ZERO with an empty log and
+the same strict options. Immutable packet QA passed on all 12 paths,
+hashes, exact registrations, preserved prior history and the untouched
+protected edit. Only these three receipt paragraphs changed after the
+frozen full gate; final documentation and whitespace checks precede the
+local checkpoint. No push.
+
 ## CYCLE 515: genuine compact-test residual-Dirac approximation (2026-09-17)
 
 Base: verified C514 `cc9fb7b946d11419fd67ad38ef21202fffe9bf82`.
