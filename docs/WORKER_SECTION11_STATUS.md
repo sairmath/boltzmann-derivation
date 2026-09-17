@@ -1,6 +1,77 @@
 # Section 11 worker status
 
-## Current status: weighted source executions verified; original 11.24 open (checkpoint 070)
+## Current status: quantitative toy layer selection proved; literal coefficient-one count refuted in the audited incidence model
+
+### Checkpoint 071: quantitative Proposition 11.24 package
+
+The original coefficient-one finite-incidence assertion is contradicted by
+`candidate_selected_totalCrossBonds_add_two_le` on the same audited candidate,
+original parameters and actual successive layer choices. This status is not
+an independently constructed full physical-source or nonzero-integral
+counterexample. General Proposition 10.4 and the separate physical-source
+limitations remain unchanged.
+
+The new `ToyLayerProposition1124Closure.lean` theorem
+`toy_proposition1124_of_exactF` correctly combines the existing structural
+conclusions with the existing quantitative count, on the unchanged original
+Definition 11.23 carriers and the actual successive maxima of (11.20):
+
+```text
+(C - 2 * C'^ell) * rho'' < C * bonds.card,
+4 * C'^ell <= C -> rho'' < 2 * bonds.card.
+```
+
+One subset of original cross bonds supplies both inequalities and all its
+internal distinct-partner witnesses. The input assumptions are precisely the
+union of the existing structure and quantitative theorems, including zero
+exceptional components; no global upper-atom coverage premise is added.
+This packages previously proved results. It does not prove the printed
+coefficient-one lower bound, and the half-bound threshold is still explicit.
+
+The paper's full construction in Definition 12.12 and Proposition 12.15
+explicitly handles lines without upper atoms and states a constant-fraction
+conclusion. Its definitions must be kept precise: S consists of lines first
+meeting the selected upper thin layer within the current unrefined layer;
+v-star counts sources in S but permits partners in the larger crossing set.
+In the proof on printed page 148, S2 is already disjoint from S1; passing to
+S3 costs at most |S1| in partners. This is related to, but is not literally
+the same carrier/count as, the toy bound with two missing-line loss tags.
+Proposition 12.15 also concerns the output of Option 1, different upper/lower
+regions, rho-triple-prime, and a degree-three alternative. The new toy
+wrapper does not formalize that complete proposition or close the unrestricted
+multilayer argument.
+
+The final module documentation now distinguishes the exact Section 12
+carriers and the one-sided S3 pruning from the two-tag toy loss. It also
+states that the proportional bound is derived from the stronger additive
+estimate, rather than identifying those formulas. The theorem declaration
+and proof are byte-identical to the independently reviewed version.
+
+Independent strict compilation and fresh-source axiom inspection passed for
+final source SHA256
+`422013da79a53b62eb929fa4f3739a0afa01b48067a3b62176cccb5c1c51d2d4`.
+The only reported axioms are `propext`, `Classical.choice`, and `Quot.sound`.
+The umbrella imports the module, and both public registries append the one
+new declaration while retaining their exact previous prefixes:
+
+```text
+Boltzmann.Molecule.LabeledMolecule.toy_proposition1124_of_exactF
+```
+
+The complete Toy inventory now has 527 modules and 2596 explicitly registered
+public declarations. The new production inventory is one file and one public
+declaration. The review and strict evidence are recorded outside the worktree
+in `section11-toy-verification/checkpoint-071/`; the prior independent review
+is in `section11-toy-verification/review-fable-1124-20260917/`.
+Full frozen-integration verification is pending in this integration commit.
+
+The checkpoint sections below are historical frozen records. Their earlier
+"open" wording records the original coefficient-one target at that time; the
+current assessment is the qualified statement above, not an outstanding task
+to derive coefficient one from the same refuted incidence assumptions.
+
+## Verified checkpoint 070: complete weighted source executions
+
 
 ### Checkpoint 070: complete actual weighted executions at physical source rho
 
