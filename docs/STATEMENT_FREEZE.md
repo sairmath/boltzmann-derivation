@@ -23386,6 +23386,113 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 485: actual full Euclidean speed and regular profile fragments (2026-09-16)
+
+Base: `c9cf4d48f6f7f45917881bc2987fec505a2f008a` (verified C484).
+This checkpoint derives full-configuration Euclidean speed conservation
+from the actual collision and free-flight laws, then proves that it
+applies to the SAME exact profile-fragment terminal. No speed or
+terminal-regularity premise replaces either proof.
+
+Source: the COMPLETE equations (1.2)--(1.3) and incoming-value convention,
+Definitions 3.7 and 3.15, and the COMPLETE Appendix A proof of Proposition
+4.5, especially item (6), printed pages 4, 27, 29--30 and 186--188.
+The relevant text was reread and printed pages 4 and 187--188 inspected
+visually. Locked PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1468 proves that the ORIGINAL full configuration collision update
+preserves the norm of the full PiLp 2 velocity vector. It uses the
+proved genuine specular identity, the full pair normal's squared norm
+TWO and exact Hilbert-space algebra. Every spectator is retained; this
+is neither a two-particle proxy nor a sup-norm isometry. Actual
+admissible collisions have strictly positive incoming full speed,
+derived from the genuine jump's strictly negative incoming coefficient.
+No contact, separation, positive-speed or BFK premise is added to the
+algebraic norm-preservation theorem.
+
+C1469 strongly inducts on the cardinality of the LITERAL strict-past
+collision finset. The preceding history at the actual last event is a
+proved proper subset: that event witnesses strictness. Its incoming
+speed is inherited by induction; the actual full update and the genuine
+terminal free-flight interval transfer it to the query. Empty histories
+derive continuity at zero and the initial full flight. A query at zero
+uses the actual initial equality. A zero-time event is processed only
+for positive queries; a query-time event retains its incoming value.
+Thus ANY actual modified certificate, with its original arbitrary
+governing rule and a finite regular horizon, has exactly its initial
+full Euclidean speed at every time up to that horizon. An actual
+collision in that horizon implies positive initial speed. No supplied
+word, event correspondence, separation or global count is used.
+
+C1470 applies to ANY supplied terminal whose closed-fragment event set
+equals the ORIGINAL nonempty profile fiber. Every actual collision up
+to that terminal lies in the original horizon: before the attained
+profile start it is bounded by an original fiber event, while after
+the start the exact set identity puts it in that original fiber.
+Consequently the COMPLETE history up to the terminal is finite.
+Neither ordering of terminal and original horizon is assumed.
+This derives terminal regularity and common positive original-initial
+speed through that entire terminal horizon. The existential theorem
+retains the existing fragment's SAME terminal, cell, original closed
+event set and event clocks. The universal terminal readers also apply
+directly to the terminal already chosen by C484's joint reflection
+assembly, without selecting a different fragment.
+
+Frozen inventory: THREE modules, 377 lines / 19940 bytes; SEVEN public
+THM, no DEF, plus ONE private induction helper in C1469. C1468 is
+byte-identical to final scratch. C1469 and C1470 each retarget only
+one dependency import (+9 bytes each).
+
+| Module in Boltzmann/HardSphere | Lines / bytes | SHA-256 |
+| --- | --- | --- |
+| EuclideanCollisionSpeed.lean | 78 / 3618 | 317cfb0273533900350f11a44e59eb8502a0163ff13767d8b4949a1e33672038 |
+| ActualTrajectorySpeed.lean | 171 / 9150 | 1b7a03e0d926506d595393030a67d8e9f18ab525585c68c4e618ccd03036d0ae |
+| ProfileFragmentSpeed.lean | 128 / 7172 | 6d21119a657545b0e24154db5b8f56bf984096b3124d8183e90c067d4f89fde7 |
+
+Exact public declarations, registered once in source order in both
+`blueprint/lean_decls` and `scripts/AxiomAudit.lean`; the private
+induction helper is excluded:
+
+- `Boltzmann.HardSphere.norm_configurationEuclideanVelocity_collisionUpdate`
+- `Boltzmann.HardSphere.AdmissibleTrajectory.norm_configurationEuclideanVelocity_pos_of_collisionAtPair`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.norm_configurationEuclideanVelocity_eq_initial_of_regularTrajectoryOn`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.initialEuclideanSpeed_pos_of_collisionAtPair`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.regularTrajectoryOn_of_exact_profile_fragment`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.speed_of_exact_profile_fragment`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.exists_exact_closed_profile_fragment_with_speed`
+
+Verification: final C1468 and C1469 passed the serialized strict
+ROOT95219, ACTUALLY reaped exit 0 with empty logs. The only prior
+C1468 repair replaces an unnecessarySimpa by simp at the contradictory
+hypothesis; exact-delta QA verifies unchanged statements and all other
+proof bytes. C1470 passed strict ROOT66438, ACTUALLY reaped exit 0
+with an empty log. Independent complete-source/dependency QA is required
+for every promotion. Fresh complete-union and production strict checks
+and stable-index ten-gate verification are required before committing;
+the actual final receipts are recorded in the commit message without
+changing these verified document bytes afterward. All checks use trust
+zero, warnings as errors, autoImplicit false and default resources.
+
+The proved common positive speed belongs to nonempty collision fragments,
+not to every possible initial configuration. No time normalization,
+two-sided incoming fixed-table germ or BFK bound is claimed. Ordinary
+hard-sphere BFK still does not cover overlapping unselected pairs;
+the arbitrary-subcollection theorem and counted initial-boundary
+reflection convention remain separate obligations. The input already
+asserting the final E collision count is not used circularly.
+
+Worker 2's joint time/initial-state E count/event measurability, worker 3's
+physical-particle permutation covariance and original-fiber transport,
+Section 11/12 and Fable's counting work remain reserved and unassumed.
+Raw T measurability, arbitrary history-oracle alignment, full physical
+indicator recursion and Proposition 7.5's integral identity remain open.
+The remaining Section-5, high-dimensional Step-3 and Section-11
+coefficient-one obligations and Theorem 1 are not closed. Preserve
+all external worktrees and the protected unstaged work-split edit.
+Existing ten-minute heartbeat only; local checkpoint, no push.
+
+
 ## CYCLE 484: exact finite profile fragments and joint reflection assembly (2026-09-16)
 
 Base: `92a56a3215873bf434b3630916c9eaf89e0b5b5b` (verified C483).

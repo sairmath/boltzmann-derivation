@@ -332,6 +332,7 @@ import Boltzmann.HardSphere.ActualCollisionFreeIntervalGate
 import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
 import Boltzmann.HardSphere.ActualCollisionProfilePartition
 import Boltzmann.HardSphere.ActualReductionSupportedFlowNullImage
+import Boltzmann.HardSphere.ActualTrajectorySpeed
 import Boltzmann.HardSphere.AdmissibleHistoryReindex
 import Boltzmann.HardSphere.AllODeletionComponentRestrictionChain
 import Boltzmann.HardSphere.AllODeletionEndLinkTransport
@@ -806,6 +807,7 @@ import Boltzmann.HardSphere.Equation588PiecewiseTaggedCarriers
 import Boltzmann.HardSphere.Equation588SourceEndConsumption
 import Boltzmann.HardSphere.Equation588TaggedLinePushout
 import Boltzmann.HardSphere.Equation589PieceBirthDecomposition
+import Boltzmann.HardSphere.EuclideanCollisionSpeed
 import Boltzmann.HardSphere.EuclideanConfigurationCollisionReflection
 import Boltzmann.HardSphere.EuclideanPairWallDerivative
 import Boltzmann.HardSphere.ExactAssociatedTransportAECongruence
@@ -1144,6 +1146,7 @@ import Boltzmann.HardSphere.ProfileCollisionPhasePropagation
 import Boltzmann.HardSphere.ProfileCollisionWallReflection
 import Boltzmann.HardSphere.ProfileFiniteFlightFragment
 import Boltzmann.HardSphere.ProfileFiniteReflectionAssembly
+import Boltzmann.HardSphere.ProfileFragmentSpeed
 import Boltzmann.HardSphere.ProfileInitialCollisionFlight
 import Boltzmann.HardSphere.ProfilePostCollisionExtension
 import Boltzmann.HardSphere.Proposition45
