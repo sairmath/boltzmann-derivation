@@ -19806,6 +19806,159 @@ ledger sections; the protected work-split edit stayed excluded. These
 three receipt-only replacements are the sole post-freeze packet changes.
 Local checkpoint only; no push and no paper-level closure claim.
 
+## CYCLE 500: actual local factors and exact component collision words (2026-09-17)
+
+Base: verified C499 `b7593281842339f3c136bb52bf62f222b06aff9c`.
+Four modules close concrete interface fields and an exact finite-event
+restriction theorem; they do not close a numbered paper result.
+
+Source: Definitions 3.7--3.17, Remarks 3.9/3.14/3.16 and Footnote 6,
+pages 27--31; complete Definitions 5.1--5.3 / Remark 5.4, pages 37--38;
+complete Definition 5.7 / Proposition 5.10, pages 41--47, including (5.29);
+complete Definition 5.14 / Remark 5.15 / Proposition 5.16, pages 49--54.
+The complete preceding source rereads and page-52/Figure-10 visual check
+remain applicable. Printed page 30 was additionally rendered and visually
+checked against the locked PDF, confirming Footnote 6's actual variable
+final-window convention. No time-band convention was silently repaired.
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+PhysicalOwnerInteractionContext transports the COMPLETE genuine context
+constructor along C499's whole dependent owner-and-pair Sigma equality.
+For EVERY independently recomputed physical local AL-prime index, both
+full cluster events construct a context on the FIXED requested component
+and the SAME full reconstruction family. It retains both full reductions,
+absence of unexpected precollisions, disjoint supports and composed
+admissibility, with unchanged truncated dynamics and full ambient datum.
+Nonempty context is equivalent to BOTH events, not an extra hypothesis.
+No equality is inferred from potentially noninjective source-edge images.
+
+PhysicalOwnerNoninteractionMultiplier independently defines the actual
+fixed-part factor as one minus the indicator of genuine interaction-context
+existence with the displayed pair's edge interaction. It is NOT defined
+as the old ambient factor under a new name. Whole-pair equality and the
+proved genuine component factor theorem derive factorwise agreement;
+absence of either full cluster event gives exactly one. The COMPLETE
+original multiplier is the product of actual local multipliers over ALL
+owner parts and independently computed physical AL-prime carriers.
+Every empty fiber contributes one. No factorwise conclusion is inferred
+from an aggregate product identity, and no factor alignment is assumed.
+
+ProjectedComponentStrictTimedWord derives regularity of the ACTUAL
+canonical projected trajectory from its derived admissibility and ambient
+finite collision history. The full local list of existing actual
+strictPastCollisionEvent entries, mapped by the literal particle-pair
+embedding, equals the ambient list FILTERED to pairs whose BOTH physical
+endpoints lie in that embedding's range. Exact pair-collision equivalence
+proves membership in both directions, and strict actual chronological
+ordering proves full list equality. Times and repeated physical pairs
+remain; a zero-time collision is included when strictly before the query,
+and a query-time collision is excluded on BOTH sides without a terminal
+noncollision assumption. Empty histories/carriers are covered. Local
+regularity, event alignment and oracle agreement are derived or absent,
+not new premises. This is not yet a raw-molecule/port incidence isomorphism
+or semantic reduction restriction theorem.
+
+PhysicalOwnerForestRegularity proves the SAME original capacity bound for
+EVERY actual surviving external physical root in the already CONSTRUCTED
+local forest. Exact canonical restriction labels, actual CarrierIso,
+its forest-value reader and original-F connectivity closure identify each
+surviving rooted component with its complete original component. Original
+regularity then gives strict smallness. No new local forest, smallness,
+closure or selection-range assumption is supplied, and original physical
+roots are not replaced by intrinsic C-molecule roots or renumbered.
+
+The three physical-owner modules still require the existing full physical
+split/retained link; its locality field is unused. The event module
+requires the original molecule-prescribed certificate and finite ambient
+regularity. No original retained boundary, link or independent local
+prescribed dynamics is constructed. The sparse original-base restriction
+is distinct from the O-joined retained component.
+
+All four final scratches are BYTE-IDENTICAL to production:
+
+- `Boltzmann/HardSphere/PhysicalOwnerInteractionContext.lean`: 111 lines / 5950 bytes.
+  Production and final scratch SHA256 `c53f6443a170ed3b8a99f4e2416e49e845a9a4d83b5528a4ed4ec1cbc702a0e2`.
+
+- `Boltzmann/HardSphere/ProjectedComponentStrictTimedWord.lean`: 240 lines / 12384 bytes.
+  Production and final scratch SHA256 `e639fc50338f3a8917ebfbb8fb06031f4948981ee2dddbe360c1c749236dcee2`.
+
+- `Boltzmann/HardSphere/PhysicalOwnerNoninteractionMultiplier.lean`: 170 lines / 9151 bytes.
+  Production and final scratch SHA256 `9ae6b3ab40ebeb28cac1a1f4e055112c05ede61b5b55433db369db98d944bf7c`.
+
+- `Boltzmann/HardSphere/PhysicalOwnerForestRegularity.lean`: 95 lines / 5153 bytes.
+  Production and final scratch SHA256 `6fa93eb8002d936c4847c3f782cf4d176becff17008139ab92a6afcbb0147652`.
+
+Total: 616 lines / 32638 bytes; ten public declarations (three definitions
+and seven theorems). Four private theorems in the timed-word module are
+excluded from public registration. Exact public names appended once in
+source order to BOTH registries:
+
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerAllowedPrimeInteractionContext`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerAllowedPrimeInteractionContext_nonempty_iff`
+- `Boltzmann.HardSphere.definition514ProjectedComponent_regularTrajectoryOn`
+- `Boltzmann.HardSphere.definition514ProjectedComponent_strictTimedWord_eq_filter`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerNoninteractionFactor`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerNoninteractionFactor_eq_original`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerNoninteractionFactor_eq_one_of_not_events`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerNoninteractionMultiplier`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.allowedPrimeNoninteractionMultiplier_eq_physicalOwnerMultiplierProduct`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerSelectionForest_regular`
+
+C1530's ONLY changes from the independently reviewed draft were its two
+imports to verified C499 production. C1531 and C1533 passed their FIRST
+strict checks unchanged. C1532's first two checks failed on section-variable
+scope hidden inside local notations; no failed check is counted as success.
+The repair explicitly binds the SAME part/index and expands those notations
+to the SAME actual pair and reconstruction family. The dependent equality
+and product proof steps are unchanged. No extra premise, quotation/linter
+suppression, resource override or global instance was introduced.
+
+Final strict checks: C1530 ROOT32247 actual exit 0; C1531 ROOT12939 actual
+exit 0; C1532 final and C1533 first serialized ROOT4672 actual exit 0.
+All corresponding final logs are empty. Complete current C499 plus all
+four final scratches passed strict union ROOT25030, actual exit 0,
+auditing all ten public declarations with only permitted standard axioms.
+Union-log SHA256:
+`61493bf6930277635c5629bc0149be98e33029bff9a4546dd2366fe9251327d0`.
+Full-source/direct-API independent semantic reviews and final scope-delta
+review passed. Every strict check uses trust zero, warnings as errors,
+autoImplicit false and DEFAULT resources.
+
+Next: derive literal owner-root label coverage/equivalence, then the exact
+sparse retained-isF alignment; convert timed-event restriction into actual
+particle-line gap/edge and ordered-segment correspondences. Ignored next
+drafts are outside this freeze. A legacy full-[N], roots-[s] boundary cannot
+simply accept a sparse owner carrier; any replacement needs an explicit
+exact representation bridge, not a silent compressed relabeling.
+Even all geometric fields will not supply local associated transport:
+independently meaningful local prescription contexts, semantic restriction
+closure, well-definedness and the connection to the original associated
+realization remain unresolved.
+
+Certified overlap-order versus literal paper (5.10), complete (5.14)/(5.59),
+general Case 2, P5.16, weighted (5.88), arbitrary-subcollection BFK,
+counted initial reflection and Theorem 1 remain open. Preserve protected
+work-split edits and external worktrees. Same active ten-minute heartbeat;
+local checkpoints only, no new push or duplicate automation.
+
+C500 production strict compilation of all four modules and the umbrella
+ROOT19922 actually exited 0; all five logs are empty. Stable-index full
+verification ROOT67898 actually exited 0 on frozen tree
+`fa5f901c70c6f5af21b8ead273af5caaeeba6f72`: 11441 build jobs,
+2785 umbrella modules, 2786 trust-scanned files, 5794 internal import edges,
+17989 axiom-audited declarations, 20142 blueprint declarations, 26 English
+documents, and 389 documentation files / 412 local links. The absent
+Examples target was explicitly skipped; it is not counted as a compiled
+example. All ten verification stages completed successfully. Full-gate
+log SHA256 `b3fc26a7e16d85fe57a6d852f188e25b30f2e55c37bc41299fbce22603941235`.
+Post-build strict umbrella ROOT14622 actually exited 0 with an empty log.
+Immutable packet QA passed all eleven staged paths, source hashes,
+declaration counts, append-only registries, generated imports and identical
+ledger sections; the protected work-split edit stayed excluded. These
+three receipt-only replacements are the sole post-freeze packet changes.
+Local checkpoint only; no push and no paper-level closure claim.
+
 ## CYCLE 498: actual physical local AL-prime indices, selected atoms and factors (2026-09-17)
 
 Base: verified C497 `56d85ffebf921c561a80438bb8ea94ce6235c228`.
