@@ -7,6 +7,36 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C522 identifies the existing regular measure LOCALLY on the literal strict
+source domain D. Equality of restricted measures is equivalent to the SAME
+original-volume compact-test limits for tests supported INSIDE that domain.
+The proof genuinely localizes the compact-bump/regularity argument.
+Candidate local finiteness remains explicit and its regularity is derived;
+outside and boundary mass are unconstrained. All strict Parent and layer
+inequalities, residual/flux/volume/scaling data stay unchanged.
+
+Canonical smallest-atom removal now transports the actual strict real-time
+prefix, and therefore the existing gate evaluated on that prefix. Only
+strict head-before-absolute-cutoff is needed beyond the existing removal
+input; no completed-set compatibility or clock-order premise is supplied.
+For local assembled clocks the absolute cutoff is origin PLUS query.
+Mixed physical prescription still uses the all-O-deleted C-molecule.
+
+The two scratch modules passed FIRST strict runs ROOT65906/ROOT49044 and
+independent semantic reviews. Production/umbrella ROOT70724 and post-build
+umbrella ROOT61540 exited ZERO. Full intended-index gates ROOT84564 exited
+ZERO: 11,551 build jobs, 2,895 modules and 18,274 audited declarations.
+The C522 ledgers record the source freezes and complete gate-log hash.
+The separate C1662 after-head trajectory draft is ignored and outside this
+checkpoint. No discontinuous-indicator limit or boundary nullity is asserted.
+Next is actual post-head trajectory covariance and
+the physical regular-extension event identity, not another assumed gate.
+Noncompact/source L1, arbitrary fixed ends, unrestricted Delta, P7.5,
+weighted (5.88) and Theorem 1 remain open. External workers and protected
+edits are untouched; same ten-minute heartbeat, local checkpoints only.
+
+## Previous operational frontier: C521 (2026-09-17)
+
 C521 derives compact finiteness, local finiteness and regularity of the
 EXISTING original full regular associated measure from genuine compact-test
 integrability. These properties hold for all real epsilon, all dimensions
