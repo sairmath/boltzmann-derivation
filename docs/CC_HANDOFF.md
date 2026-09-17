@@ -7,6 +7,41 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C487 starts from verified C486 `0fa64ef`, which was pushed to origin/main
+on the user's explicit request. Three modules now prove exact transport
+of all FOUR original Case-1 forbidden clauses, the discarded/allowed
+carriers and RECOMPUTED local AL-prime. The carrier map keeps edge.val
+literally. Every original competing edge and root remains quantified;
+no local correspondence or range witness is assumed.
+
+The finite-product consumer uses C486's CONSTRUCTED local SelectionForest
+and its OWN selected forbidden regime. Genuine strict smallness proves
+that both original and local regimes are Case 1. All original retained
+roots, possible-edge identities, inherited orders and capacity remain.
+C1476--C1478 and their complete old-umbrella union passed strict checks
+with independent full-source QA. Exact hashes and public registration
+are frozen in the C487 ledgers; final production/gate receipts belong
+to the commit.
+
+Next build the exact sigma-equivalence over actual Cl_F components and
+the corresponding product of recomputed local AL-prime multipliers.
+C1479 is ignored, UNCOMPILED next-cycle work, excluded from this checkpoint.
+The physical cluster/ALL possible-edge/root/order adapter remains open:
+the local roots are P intersect [s], not compressed initial labels.
+Do not infer physical factor equality, (5.14), (5.59) or raw-fiber AE
+transport merely from the generic discrete carrier/product result.
+Case-2 locality, arbitrary-subcollection BFK, counted initial reflection,
+P5.16, weighted (5.88) and Theorem 1 remain open.
+
+Worker 2 now owns actual event incoming/outgoing phase measurability;
+its dbbb5b0 joint-history result is not merged here. Worker 3 owns actual
+E particle covariance and raw-fiber transport. Preserve Section 11/12,
+Fable and all external worktrees, plus the protected work-split edit.
+Same ten-minute heartbeat. C486's authorized push is fulfilled; no push
+of this checkpoint.
+
+## Historical operational frontier: C486 (2026-09-16)
+
 C486 starts from verified C485 `5f0bffa`. Five modules now construct
 literal induced Penrose carriers retaining ALL internal possible edges
 and ALL original roots, and prove exact graph, metric, component-size,

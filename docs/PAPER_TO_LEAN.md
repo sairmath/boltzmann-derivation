@@ -19627,6 +19627,128 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 487: exact local Case-1 forbidden and allowed-prime carriers (2026-09-16)
+
+Base: `0fa64ef241746ef0f27db79e8fddc71504bc3b07` (verified C486).
+C484--C486 were pushed to origin/main on the user's explicit request;
+that completed authorization does not authorize pushing this checkpoint.
+This cycle removes the genuine discrete local AL-prime identification
+dependency. It does not identify the independently reconstructed physical
+possible-edge carrier or prove complete Penrose operator factorization.
+
+Source: the COMPLETE Definition 5.7 and Proposition 5.10 proof, printed
+pages 41--47, including (5.14), (5.20)--(5.22), (5.27)--(5.31), the actual
+Case-1 algorithm and all six forbidden clauses. The complete text was
+reread and printed pages 45 and 47 visually checked using the PDF skill.
+Locked PDF SHA-256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1476 transports the ORIGINAL four Case-1 forbidden clauses on any region
+closed under F-connectivity. It derives root-component, distance-layer,
+rooted-union and layer-joining membership readers. Every clause compares
+the already existing original predicates, retaining all original roots
+and possible-edge identities and the inherited edge/root orders.
+Clause (3) quantifies over ALL original competing F-edges: their endpoints
+are proved internal before local uniqueness is used. Clause (4) tests ALL
+original roots: connectivity to a retained endpoint forces any supposedly
+omitted root to be retained. No root or competitor is silently discarded.
+
+C1477 proves literal local discarded-cluster, discarded-internal-edge,
+finite forbidden-set, AL and AL-prime membership iff statements. Its
+Finset.map theorem identifies the RECOMPUTED local AL-prime carrier with
+the original AL-prime edges whose endpoints are retained; the map is
+literally edge.val. This is stronger than merely grouping original edges.
+The theorem allows arbitrary finite E and F, a genuinely F-closed region
+and Case-1 smallness; no local range or desired correspondence is assumed.
+It preserves empty regions, disconnected retained unions and multiple
+original roots within one cluster. Cross-component possible edges are
+not prematurely removed from the possible-edge carrier.
+
+C1478 first proves that strict regular smallness forces ANY existing
+forbidden regime to be Case 1; an alleged Case-2 component of size Lambda
+would contradict its strict bound. The actual local AL-prime product then
+equals the original AL-prime product restricted to retained internal
+edges, for arbitrary CommMonoid-valued factors pulled back by edge.val.
+Finally it applies this equality to C486's CONSTRUCTED local SelectionForest
+and that forest's OWN selected forbidden regime. The same capacity and
+the original selected regime are retained. No supplied local-range proof,
+chosen producing graph, factorwise equality inferred from an aggregate,
+or physical-overlap identification replaces this argument.
+
+Frozen inventory: THREE modules, 595 lines / 32718 bytes; NINETEEN
+public THM, no public DEF, plus TWO private helpers excluded from both
+registries. C1476 is byte-identical to its strictly verified
+production-import scratch. C1477 and C1478 each retarget one import
+(+12 bytes); no proof or statement changes during promotion.
+
+| Module in Boltzmann/Combinatorics | Lines / bytes | SHA-256 |
+| --- | --- | --- |
+| RootedPenroseInducedForbidden.lean | 315 / 18100 | 6b63a00d8a1c7d80947f9d4a6ea66ab330732d2c17fba80e79b9eec24e163d51 |
+| RootedPenroseInducedAllowed.lean | 169 / 9089 | d84e81f2dc4ada00fc3b11a3e425aec781dc02f17c964d7309461e67ac0880e5 |
+| RootedPenroseInducedProduct.lean | 111 / 5529 | c2f05e6690408f4a0212fd68a3539b83e69b9ed31c454bf7db69a84337ef7150 |
+
+Exact public declarations, registered once in source order in both
+`blueprint/lean_decls` and `scripts/AxiomAudit.lean`:
+
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_rootComponentVertices_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_rootLayerVertices_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_rootedComponentUnion_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.joinsLayerToCluster_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.forbiddenClause1Within_rootedComponentUnion_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.forbiddenClause2Within_rootedComponentUnion_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.forbiddenClause3Within_rootedComponentUnion_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.forbiddenClause4_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.isForbidden_case1_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_discardedClusters_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.edgeInternalTo_discardedClusters_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_discardedInternalEdges_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_forbiddenSet_case1_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_penroseAllowedSet_case1_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.mem_penroseAllowedPrime_case1_inducedOn_iff`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.penroseAllowedPrime_case1_inducedOn_map`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.forbiddenRegime_eq_case1_of_allRootComponentsSmall`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.prod_penroseAllowedPrime_case1_inducedOn`
+- `Boltzmann.Combinatorics.RootedTruncatedPenroseData.prod_penroseAllowedPrime_inducedSelectionForest`
+
+Verification: C1476 ROOT86158 and C1477 ROOT62318 passed their first
+strict compilations, ACTUALLY reaped exit 0 with empty logs. C1478 final
+ROOT82505 and full old-umbrella/all-three-scratch union ROOT73076 also
+ACTUALLY reaped exit 0 with empty logs. Earlier C1478 elaboration failures
+were repaired by omitting only the genuinely unused instance, making
+the Finset.map computation explicit, and supplying the exact original
+and local regime arguments for rewriting. All mathematical premises and
+conclusions remain unchanged; no linter, trust or resource relaxation.
+Independent full-source/dependency QA and exact-delta checks passed.
+Promoted production strict, frozen-packet QA and stable-index verify.sh
+must pass before commit; their final actual receipts belong to the commit,
+without subsequently changing these verified document bytes. Trust zero,
+warnings as errors, autoImplicit false and default resources throughout.
+
+Next assemble the global AL-prime carrier as the sigma of RECOMPUTED
+local carriers on the actual Cl_F components, and derive its product law.
+C1479 is a separately owned ignored, UNCOMPILED next-cycle prototype;
+it is NOT integrated or claimed proved here. A rootless component must
+contribute its actual empty local carrier, not an assumed neutral factor.
+
+The physical adapter remains separate: the local particle carrier is the
+inherited subset P and its root set is P intersect [s], not compressed
+[card P] or [number of roots]. Prove the actual cluster, ALL possible-edge,
+root and inherited-order intertwining, including deleted-edge ancestry.
+Existing actual reconstruction and interaction naturality can be reused.
+No Case-2 locality, full (5.14)/(5.59), P5.16 or weighted (5.88) is closed.
+Original-input AE multiplier identities still require valid null-set
+transport before use in raw output fibers. The arbitrary-subcollection
+BFK and counted initial-reflection obligations remain separate.
+
+The latest user allocation reserves actual collision incoming/outgoing
+phase measurability for worker 2 (its dbbb5b0 joint-history delivery is
+not merged here), and actual E physical-particle covariance/raw-fiber
+transport for worker 3. Section 11/12 and Fable counting remain separately
+owned and unassumed. Theorem 1 is not closed. Preserve all external
+worktrees, Fable files and the protected work-split edit. Same existing
+ten-minute heartbeat; this checkpoint is local-only, with no push.
+
+
 ## CYCLE 486: genuine regular Penrose forests on complete-component restrictions (2026-09-16)
 
 Base: `5f0bffa07c61743ee978eb1bc326884355111032` (verified C485).
