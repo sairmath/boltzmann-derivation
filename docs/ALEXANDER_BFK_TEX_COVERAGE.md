@@ -34,6 +34,40 @@ on exceptional singular initial states are not a completion route.
 
 ## Active implementation sequence
 
+The current continuation after `3c12563` now also constructs a genuine
+closed-horizon physical prefix: its literal atoms correspond to ALL actual
+events at or before `T`, and its maximal segments correspond to ALL original
+global maximal pieces whose closures meet `[0,T]`. A later strict horizon
+is DERIVED from the proved finite actual collision set. Actual flight on
+the intervening gap and literal same-piece horizon transport retain outgoing
+terminal germs, initial incoming singletons, particle labels, global time
+sets and every temporal port. The final theorem assumes no later horizon,
+event gap, word, parse, coverage or realization certificate. Observation
+layers, initial-link/source comparison and printed governing-rule identity
+remain OPEN. This closes the unlayered terminal-piece obligation, not the
+complete supplied-TeX objective or a full `TopologicalReduction`.
+The eight-module, 40-declaration checkpoint passes all ten strict checks,
+eight individual real builds, exact-once public registration and the
+unchanged complete gate (271.781 seconds). The source/handoff record links
+the immutable evidence and exact statement/source-hash inventory.
+
+After pushed checkpoint `3c12563`, the actual interval slots prove pointwise
+coverage of every original particle through the incoming observation.
+Shared-time maximality gives surjectivity onto the precisely defined carrier
+of global maximal pieces having an ACTUAL time in `[0,T]`. Combined with the
+proved injection, this yields a genuine incoming edge equivalence. The
+prefix's proved C-only property and literal singleton-segment correspondence
+then give the incoming maximal-ov-segment equivalence, preserving actual edge
+identities, owners, temporal sides and collision participation. Word, parse,
+coverage and equivalence are constructed from the concrete physical
+certificate and source `WellFormed`, never added as replacement premises.
+This incoming-only intermediate result does not itself transport to the unfiltered CLOSED-horizon piece carrier:
+outgoing germs at a terminal collision require a genuine horizon transport.
+The later closed/strict EVENT equivalence alone does not give that transport;
+the current closed-piece continuation above now supplies the missing proof.
+Observation layers and printed governing-rule identification remain OPEN;
+the complete supplied-TeX objective is not closed by this incoming equivalence.
+
 After pushed checkpoint `54eb40e`, the literal named edges are assigned to
 their actual initial/consecutive/final flight slots. Every atomic port is
 realized with its original temporal side and physical particle participation;

@@ -10,6 +10,43 @@ boundary comparison point, require explicit counterexamples and precise
 corrected sufficient lemmas, not silent extra hypotheses or a claim that
 a false printed statement was proved. The full task remains OPEN.
 
+The closed-piece continuation after `3c12563` is frozen as an exact
+unlayered closed physical realization. The SAME literal prefix has an
+atom/event equivalence onto actual collisions at or before `T` and a
+maximal-segment equivalence onto the ORIGINAL unfiltered closed-horizon
+global maximal-piece carrier. Genuine same-piece horizon transport retains
+all actual particle labels and global time sets, including outgoing terminal
+germs. The later strict horizon and event gap are DERIVED from proved global
+finiteness of the concrete prescribed rule. Actual free flight on `(T,S]`
+and closure relevance, not cardinalities, prove the bijection. The capstone
+assumes neither endpoint freedom nor any word, parse, finite carrier, gap,
+coverage or realization field. Source `WellFormed`, Euclidean dimension,
+positive diameter and the existing genuine physical certificate remain.
+Strict parent-event chronology and same-line actual particle identity are
+also conclusions of the SAME capstone, not separately supplied assumptions.
+Observation-compatible layers and the printed governing comparison remain
+OPEN; no complete `TopologicalReduction` or full supplied-TeX closure is frozen.
+The exact eight-module statement surface passes ten strict actual-path
+checks, eight real builds, exact-once registration and the unchanged full
+verification gate (271.781 seconds). Its source hashes and immutable
+evidence are linked from the source/handoff record; these checks do not
+promote the remaining source-rule correspondence to a proved statement.
+
+The intermediate incoming continuation after `3c12563` constructs a genuine equivalence between
+the literal prefix maximal ov-segments and the EXACT incoming physical
+carrier: existing global maximal pieces with an ACTUAL time in `[0,T]`.
+Literal interval-slot coverage and shared-time maximality prove surjectivity;
+the already proved event/port argument supplies injectivity. The C-only
+prefix property and existing singleton-segment equivalence preserve actual
+edge identities, owners and every temporal port. No cardinality matching or
+new coverage premise is used. Word, parse and equivalence are constructed
+from the concrete physical certificate and source `WellFormed`. This is NOT
+frozen as a bijection onto the unfiltered CLOSED-horizon carrier, which may
+contain outgoing terminal germs having only closure contact with `[0,T]`.
+The horizon transport is supplied by the closed continuation above; the
+observation-layer/source-rule bridges remain OPEN. Incoming endpoint values, time zero, dimension, positive
+diameter, physical pairs, source line paths and parent acyclicity are retained.
+
 The continuation after `54eb40e` constructs the literal named-edge to
 physical maximal-piece map and proves it injective. Every actual port keeps
 its temporal side and physical participating particle; empty edges retain

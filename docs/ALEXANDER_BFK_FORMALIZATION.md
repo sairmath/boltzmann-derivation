@@ -10,6 +10,149 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+### Genuine closed maximal-piece transport after `3c12563`
+
+The incoming equivalence described below is extended to the ORIGINAL
+unfiltered closed-horizon maximal-piece carrier. `AlexanderMaximalPieceHorizon`
+changes only the relevance proof of a global physical piece. Its particle
+and actual time set stay literal. Maximality survives because any extension
+of that piece still meets the old horizon. This does not truncate, extend,
+or replace the actual trajectory.
+
+`AlexanderIncomingClosedPieceEquiv` treats an explicit intermediate gap
+`T < S` with no actual collision in `(T,S)`. Any incoming piece at `S`
+either already has an actual time at or before `T`, or meets the genuine
+same-particle flight on `(T,S]`. Shared-time maximality identifies that
+flight, whose closure contains `T`. Conversely, closure relevance at `T`
+gives an actual time strictly below `S`. These two arguments prove a genuine
+bijection, preserving global time sets, particle identities and both sides.
+They include time zero, collisions at `T`, and a possible next collision
+at `S`; neither endpoint is assumed collision-free.
+
+`AlexanderPrescribedClosedPhysicalPrefix` derives that gap and the later
+horizon from the concrete prescribed certificate's PROVED finite actual
+collision carrier. At `S`, the certificate constructs its word, literal
+source parse, atom/event equivalence and incoming segment/piece equivalence.
+Time-preserving event transport and literal same-piece horizon transport
+give `closedEventEquiv` and `closedSegmentPieceEquiv` for the SAME prefix
+and original closed observation `T`. Every member edge retains its owner,
+all temporal ports and its empty-edge time-zero anchor. The actual closed
+collision event and physical participating particle remain unchanged.
+Actual source parent bonds keep their strict physical event-time order,
+and same-line segments have equal actual particle labels by their literal
+edge-owner equations. Both laws are included in the final capstone.
+
+The capstone
+`ModifiedDynamicsCertificate.parsedPrescribed_exists_closedPhysicalPrefix`
+has only the actual concrete prescribed physical certificate, source
+`WellFormed`, and arbitrary observation `T` as explicit inputs. It derives
+the later horizon, gap law, word, parse and BOTH equivalences. No collision
+count, finite carrier, exceptional-set membership, event-gap certificate,
+piece-coverage oracle or assumed semantic soundness is an input. The existing
+certificate retains Euclidean `d >= 2`, positive diameter, actual unordered
+particle-pair collision laws, incoming values and pointwise free motion.
+Source `LinePathWellFormed` and `ParentAcyclic` remain explicit in
+`WellFormed`. Noncollisional overlaps are not excluded.
+
+This closes the terminal-germ and unlayered closed-piece correspondence
+obligation. It does NOT construct observation-compatible layers or identify
+the printed layered governing rule. Initial-link/source comparison, the
+first-band interface issue and literal atom-count versus particle-count
+distinction remain to be discharged where used. No complete Definition 3.8
+`TopologicalReduction`, full supplied-TeX closure, or Deng proposition is
+claimed. The next autonomous step is the observation-layer and governing
+comparison, using these actual carriers rather than an assumed reduction.
+
+Validation of this eight-module, 40-declaration checkpoint is complete.
+All eight sources, the regenerated umbrella and the complete axiom audit
+pass actual-path `--trust=0 -DwarningAsError=true -DautoImplicit=false`
+compilation on unchanged bytes: [ten strict checks](ALEXANDER_BFK_CLOSED_PIECES_STRICT.json).
+All [eight individual real builds](ALEXANDER_BFK_CLOSED_PIECES_BUILDS.json)
+pass. Exact-once public registration, declaration links and source hashes
+pass for the full 340-module, 1,906-declaration [task inventory](ALEXANDER_BFK_DECLARATIONS.md).
+
+The unchanged `./scripts/verify.sh` exits zero in 271.781 seconds. Its
+[actual result](ALEXANDER_BFK_CLOSED_PIECES_VERIFY.json) and
+[verbatim output](ALEXANDER_BFK_CLOSED_PIECES_VERIFY.log) retain 10,385
+successful build jobs, 1,729 umbrella modules, 1,730 trust-scanned files,
+3,567 internal import edges, 11,131 axiom-audited declarations and 13,284
+blueprint declarations. Only `Classical.choice`, `Quot.sound` and `propext`
+occur. The absent optional examples target is explicitly skipped.
+The full-gate log SHA-256 is
+`4c139c07aaf0f8b2010750871887cc5b128ca20f359ebfb0e9d16682604b07f0`.
+Both locked TeX files and the verification script remain unchanged.
+The [deliverable manifest](ALEXANDER_BFK_SHA256.txt) is refreshed after the
+final records; verification does not close the remaining source-rule gaps.
+
+### Intermediate incoming segment equivalence after `3c12563`
+
+The named-edge physical embedding is committed and pushed as
+`3c12563eb39ea0d7c9e140d2faed06278403679f`. This continuation proves actual
+pointwise coverage, surjectivity onto the EXACT incoming piece carrier and
+the genuine maximal-ov-segment equivalence. It advances the supplied
+Alexander preliminary lemma's realization step, not full TeX closure.
+
+`AlexanderIncomingTimeSlots` partitions an arbitrary observation among the
+initial, consecutive and final slots of a literal nonempty event list. Its
+consecutive constructor proof recovers the ORIGINAL oriented bond and its
+actual edge-list membership. The right endpoint belongs to the incoming
+slot; the left endpoint belongs to the preceding flight. The combinatorial
+coverage lemma needs no event-order hypothesis. The actual flight construction
+still consumes the previously proved physical chronology and exact particle
+event fibers.
+
+`AlexanderPrescribedEdgeIntervals` identifies each actual interval flight
+with the SAME previously selected named-edge piece, using genuine same-side
+maximal-piece uniqueness and the original labeled owner. Vacant particles
+use the actual time-zero value. All initial `[0,a]`, consecutive `(a,b]`,
+final `(a,T]` and vacant `[0,T]` interval inclusions are proved, including a
+zero-time first collision and an observation at a collision.
+
+`AlexanderPrescribedEdgeCoverage` proves that every actual time at or below
+the observation of every original particle belongs to its own named edge
+piece. Every named edge piece in turn contains an ACTUAL time in `[0,T]`:
+empty edges retain zero, and any real port approaches an event STRICTLY below
+`T`, hence has a point below `T`. A genuine maximal piece with such an actual
+time has the same labeled owner and shares that time with a constructed
+piece. Maximality gives equality. This is physical carrier exhaustion, not
+a cardinality argument or an assumed new coverage law.
+
+`AlexanderIncomingEdgeEquiv` defines `AlexanderIncomingMaximalPiece` as the
+subtype of EXISTING global maximal physical pieces whose actual time set,
+not merely its closure, meets `[0,T]`. It retains the incoming terminal
+value and zero-time singleton and explicitly excludes closure-only outgoing
+terminal germs. The already proved injection and the new actual shared-time
+surjection construct one genuine equivalence, whose forward map is exactly
+the existing edge map. Every original port side and particle owner survives.
+
+`AlexanderIncomingSegmentEquiv` uses the prefix's PROVED C-only property and
+the existing literal singleton-segment equivalence. Every actual raw edge
+contained in a represented maximal ov-segment produces precisely its same
+physical piece. Segment temporal incidences map to the same real collision
+and actual participating particle. Distinct edges are never collapsed by
+an equality of counts. The final capstone derives the word, parse and
+incoming segment equivalence from the concrete prescribed-history physical
+certificate, source `WellFormed` and an arbitrary observation. It adds no
+word, finite-carrier, coverage, realization or oracle-soundness premise.
+The original certificate retains Euclidean `d >= 2`, `epsilon > 0`, actual
+unordered collision pairs, incoming phase values and pointwise free motion.
+Source line paths and parent acyclicity remain explicit in `WellFormed`.
+Noncollisional overlaps and collisions of other particles are not excluded.
+
+The next obligation at this incoming-only intermediate stage was horizon transport from the later
+incoming window to the original CLOSED reduction carrier, retaining outgoing
+pieces at collisions at the original endpoint. The existing
+`alexander_exists_closedIncomingHorizon` gives `S > T` with the earlier
+closed events exactly the later strict events; it may choose a collision
+as `S`. This event equivalence is NOT a proof of piece-carrier equivalence.
+The new incoming exhaustion supplies the missing incoming side, but actual
+same-particle/time-set horizon transport must still be proved. Observation
+layers, the first-band interface issue, the printed governing comparison
+and the literal atom-count versus particle-count distinction remain OPEN.
+The closed-piece transport is now supplied by the continuation above.
+No closed-terminal `TopologicalReduction`, unconditional source-rule identity
+or full supplied-TeX closure is claimed. The heartbeat remains active.
+
 ### Named-edge physical embedding after `54eb40e`
 
 The previous actual-flight checkpoint is committed and pushed as
