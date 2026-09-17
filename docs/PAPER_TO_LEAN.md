@@ -19627,6 +19627,27 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## Worker integration: physical E relabel covariance and original fibers (2026-09-16)
+
+Confirmed delivery `050b05d3cfe6abb72399c74c41573d68e1ba399d` is integrated
+after the verified joint-history merge `d2de240672ad3ac6e5150a4324eb9a6a840229eb`.
+Six unchanged modules add 33 public declarations, giving 12 modules and
+75 public declarations across the two confirmed OLD deliveries.
+One initial AE set precedes all permutations/times/fallbacks for flow
+covariance. Raw-fiber equivalence is instead output-AE at EACH FIXED query,
+for the actual identity fallback, and uses BOTH forward-null-image laws.
+Summability is transported separately; no convergence of arbitrary sums
+or all-time common output set is claimed.
+
+Exact hashes, declaration inventory and source/input boundaries are frozen
+in [the integration audit](WORKER_INTEGRATION_20260916.md). The original
+Alexander input/context remains explicit, with no new desired-conclusion
+premise. Full-source QA passed; fresh strict and full-gate receipts belong
+to the second merge commit. The first merge's actual strict/gate exit codes
+were both zero. Neither later proposed worker task is claimed delivered.
+The main C1481--C1483 drafts remain ignored, not promoted or committed.
+No push, branch deletion, core-definition change or protected-edit change.
+
 ## Worker integration: actual joint collision histories (2026-09-16)
 
 Confirmed delivery `dbbb5b0a99771574a5f92c8f589e69d937da527e` is integrated

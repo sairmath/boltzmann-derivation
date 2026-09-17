@@ -119,3 +119,114 @@ Main's ignored C1481--C1483 prototypes are not included in either merge.
 Preserve the user-owned 41-line `docs/PARALLEL_WORK_SPLIT.md` change,
 all external worktrees and branches. No push, branch deletion, automation
 change or usage reset is part of this merge.
+
+## Physical E relabel covariance and raw fibers: 050b05d
+
+The user confirmed the exact second delivery
+`050b05d3cfe6abb72399c74c41573d68e1ba399d`,
+branch `worker/extended-physical-relabel-covariance`, with the SAME
+C483 base as above. It is integrated after the verified first merge
+`d2de240672ad3ac6e5150a4324eb9a6a840229eb`.
+All six added modules and the 199-line worker status document remain
+byte-identical to the worker commit; shared definitions are unchanged.
+Only the two append-only declaration registries required conflict resolution.
+
+Independent full-source/API review accepts this OLD task within its
+existing Alexander input/context. Genuine E certificates commute with
+the physical permutation, using the inverse permutation for the actual
+unordered pair. A finite union of relabeled original exceptional sets
+gives ONE initial null set before ALL permutations, times and fallback
+choices. The original exceptional set is not assumed permutation invariant.
+
+For each FIXED query, the actual identity-fallback E map and its conjugate
+both have proved forward-null-image laws. These give an equivalence of
+the COMPLETE original raw fibers, with literal relabeling of each original
+point. Transport covariance and an actual summability equivalence follow
+separately. AE symmetry of a density is lifted to fibers only after also
+removing the forward image of its initial disagreement set.
+
+No arbitrary-fallback raw-fiber covariance, common output exceptional
+set for all times, or summability of every real density is asserted.
+The existing unresolved T-context field is neither implemented nor
+certified by these E results. No additional relabel-covariance,
+measurable-selection, contact-regularity or transport premise is introduced.
+
+Locked source: Definitions 3.7, 3.15 and 4.1, equation (3.4),
+Proposition 4.5(1), and Appendix A, printed pages 27, 29--30, 35 and
+186--188. The PDF hash is the same locked hash above.
+See [the unchanged worker source/status map](WORKER_EXTENDED_PHYSICAL_RELABEL_STATUS.md).
+
+### Frozen relabel proof sources
+
+Six modules, 706 lines / 36118 bytes; 33 public declarations
+(4 definitions, 29 theorems), no private declarations.
+The combined two deliveries contain 12 proof modules, 1615 lines /
+81984 bytes and 75 public declarations, all registered exactly once.
+
+| Module in Boltzmann/HardSphere | Lines / bytes | SHA256 |
+| --- | --- | --- |
+| ExtendedPhysicalRelabelCertificate.lean | 190 / 10071 | 7f31f4fc90273a938d99d07ba3fc085dd2420b6f05ac49c8800ab55160579e55 |
+| ExtendedPhysicalRelabelDomain.lean | 94 / 4211 | 5c1df418f97e0eadd24ee2fe8ff3f7ad3b317071594054fec5c36c5f2d193849 |
+| ExtendedPhysicalRelabelFlow.lean | 98 / 5451 | 54408c30e924b946f2d875a80f4fe39969573db2970bbc0d29f227ccf66a3719 |
+| ExtendedPhysicalRelabelMeasure.lean | 90 / 4199 | 6c228a09e2830d9427bd96fffc45142721c9259118b200f77c0e95eddd5d0214 |
+| ExtendedPhysicalRelabelRawFiber.lean | 78 / 3589 | 107fb02364191cbca21dfc5dd3f1c91451a4a7918fd11bc1782d61721dcc6b56 |
+| ExtendedPhysicalRelabelTransfer.lean | 156 / 8597 | 0ed9e852a92f61745a6c5b9f19b224739dd06f311ee6111d4252d728331b158f |
+
+### Exact relabel public registration
+
+The following 33 declarations follow the first delivery's 42 declarations
+in both registries. All earlier main declarations remain unchanged.
+
+- `Boltzmann.HardSphere.physicalRelabelTrajectory`
+- `Boltzmann.HardSphere.physicalRelabelTrajectory_apply`
+- `Boltzmann.HardSphere.trajectoryConjugate_physicalRelabel`
+- `Boltzmann.HardSphere.precollisionalAt_physicalRelabel_iff`
+- `Boltzmann.HardSphere.collisionAtPair_physicalRelabel_iff`
+- `Boltzmann.HardSphere.collisionAt_physicalRelabel_iff`
+- `Boltzmann.HardSphere.particlePairPrecollisionalAt_physicalRelabel_iff`
+- `Boltzmann.HardSphere.particlePairCollisionAt_physicalRelabel_iff`
+- `Boltzmann.HardSphere.AdmissibleTrajectory.physicalRelabel`
+- `Boltzmann.HardSphere.modifiedFreeFlightAt_physicalRelabel_iff`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.physicalRelabel`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.physicalRelabel_trajectory`
+- `Boltzmann.HardSphere.ExtendedDynamicsCertificate.physicalRelabel_pairCollision_iff`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.physicalRelabelExceptional`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.physicalRelabelExceptional_null`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.not_mem_physicalRelabelExceptional_iff`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.exceptional_subset_physicalRelabelExceptional`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.not_mem_physicalRelabelExceptional_relabel`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.physicalRelabelExceptional_relabel_iff`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.allExtendedCertificates_physicalRelabel_of_not_mem`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.extendedAEFlowMapWithFallback_physicalRelabel_of_not_mem`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allPermutations_allFallbacks_allTimes_extendedAEFlowMap_physicalRelabel`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allPermutations_allTimes_extendedAEFlowMap_physicalRelabel`
+- `Boltzmann.Statistical.measurableEmbedding_relabelConfiguration`
+- `Boltzmann.Statistical.volume_relabelConfiguration_image`
+- `Boltzmann.Statistical.volume_relabelConfiguration_image_eq_zero`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.volume_extendedAEFlowMap_image_eq_zero_physicalLabels`
+- `Boltzmann.Molecule.conjugatedRawFiberEquiv`
+- `Boltzmann.Molecule.ae_rawFiber_equiv_of_ae_conjugacy`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allPermutations_extendedAE_rawFiber_equiv_physicalRelabel`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allPermutations_extendedAE_rawFiber_transfer_physicalRelabel`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allPermutations_extendedAE_rawFiber_summable_physicalRelabel`
+- `Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput.ae_allPermutations_extendedAE_rawFiber_transfer_of_ae_symmetric`
+
+### Final integration checkpoint
+
+The first merge's fresh strict process ROOT66575 and complete verify
+process ROOT32021 were actually reaped exit 0. Its verified tree was
+`c959edf3dd040b4881b6157cf4b5e805853f757f`.
+First strict log SHA256:
+`e16d2e3644278128f1a22377053043b2e0dbc3d1dd77c3235ad4571bcc99362e`.
+First complete gate log SHA256:
+`6de43f1436973638607069768923a6aedfb05330edbf94209c67731fee609c7f`.
+All ten stages passed, with the existing explicit absent-examples skip.
+
+The second merge independently reruns strict compilation for its six
+modules, the combined umbrella and the axiom-audit file, then all ten
+stable-index verification stages. Actual final receipts and hashes belong
+to the second merge commit. The combined source/index audit must identify
+both original deliveries exactly; no post-verification staged edits are
+permitted. This is integration of the two confirmed OLD completed tasks,
+not closure of the later event-phase/restriction-adapter proposals or of
+Proposition 4.5, P5.16 or Theorem 1 as a whole. No push or branch deletion.
