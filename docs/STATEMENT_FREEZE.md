@@ -1,5 +1,42 @@
 # Statement review and freeze ledger
 
+## 2026-09-17: source particle-count gate at the original incoming terminal
+
+After `0c0a78a`, the original prescribed observation view retains its
+duration, positive layers, incidence, events, physical labels and terminal.
+An internal one-layer grid reduction at that SAME terminal reuses the
+genuine physical graph isomorphism. Actual member-edge realization proves
+its line map is the original labeling, so the source component predicates
+are independent of this auxiliary layer completion. Cardinalities neither
+construct the map nor identify source molecules.
+
+The finite-incoming capstone constructs one genuine existing positive
+history witness and compares ALL queried source particle-count gates with
+the ORIGINAL incoming history. Source, parse and reduction are derived.
+The stopped continuation preserves the ENTIRE `[0,T]` history and excludes
+the terminal reflection, so its terminal freedom is proved rather than
+assumed for the original path. The generic theorem retains finite strict
+past collisions, the actual certificate, original positive duration and
+closed positive band. Concrete truncated certificates derive finiteness
+with `1 <= Lambda`; arbitrary certificates derive it on the unchanged
+regular domain. The AE theorem constructs the actual certificate first.
+
+This does not identify the printed atom-count variant, repair the zero-layer
+first-band interface or prove the exact ambient prescribed governing rule.
+The next component-bound transport must use the SAME incoming carriers.
+Arbitrary future-extension uniqueness is not implied by the restricted
+history witness. Ordinary closed-null regularity stays proved; complete
+supplied-TeX closure remains OPEN.
+
+The three new modules and both integration targets pass five unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+Three real individual builds and exact-once registration of all six public
+declarations pass. The unchanged full gate exits zero in 351.280 seconds;
+its 11,450-declaration axiom audit uses only permitted foundational axioms,
+and all 13,603 blueprint declarations exist. The source record links exact
+signatures, SHA-256 hashes and immutable verification evidence. No remaining
+first-band, printed-count or prescribed ambient-rule clause is discharged.
+
 ## 2026-09-17: constructed source-free positive incoming reductions
 
 After `3421aef`, actual word events construct a full layered

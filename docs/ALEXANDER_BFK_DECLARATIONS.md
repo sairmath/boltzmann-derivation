@@ -100,6 +100,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderIncomingEdgeEquiv.lean` | `07f62b986351a8038150f70292dbcc4a664105d8cca70be881037b6b7b2eed96` |
 | `AlexanderIncomingEventInsertion.lean` | `4306ecb995f4431dfcaf4873bb1e3446920efdaddca5a0ab0417ebf764ee2eb2` |
 | `AlexanderIncomingFreeContinuation.lean` | `44b49f15c63927eb82601135945843fa653c0bd3ba06aaddb9f45d6283bf7b03` |
+| `AlexanderIncomingHistoryGate.lean` | `976b9dc99db98889da34b0b18961c82bacccac6a7c0a7e97db97b55f9eaa4fd5` |
 | `AlexanderIncomingMaximalFlight.lean` | `58d98a466fd30765c3da5c335301d9188a88beafc318312d25f150e921db767c` |
 | `AlexanderIncomingParticleFlight.lean` | `f9eb54fd3361215251dfab0f15ca0f74bbd6bd71968f134ae7a0ae87e3c56230` |
 | `AlexanderIncomingReductionEvents.lean` | `e547c83e5e5a0b1715f4498089271ac220a9e37b906a4b60aef957d78dd88fea` |
@@ -168,6 +169,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderNonsimultaneousScatteringDomain.lean` | `e41b4f2f74f292e46ee6b713eb242c78f25fce04a4aa01db078140a287feba32` |
 | `AlexanderNonsimultaneousScatteringMeasure.lean` | `3c7dc1b9f7a48a530b94d9dd6e50cc4a4f4290e4cbcaf36cc1b6af333beb831a` |
 | `AlexanderNonsimultaneousScatteringWord.lean` | `81d13c3221d73ad0524fc80add5cc7856f56b1dc291d38c8f70d285118cc07da` |
+| `AlexanderObservationGate.lean` | `729fa05b585d07da3fb45bd0853afb1627ce31d3c37049aa5123cef2203bb77e` |
 | `AlexanderObservationLayers.lean` | `649318458c2af433f2cc6c805176f6be2724d22d50ba94ee8a7c304cdceea4c3` |
 | `AlexanderOneCollision.lean` | `443f868ee0e09325106a399b4eacd526491241fad942124d491e49edc5848759` |
 | `AlexanderOneCollisionBoundaryAlgebra.lean` | `95ff5780b2bd00aa7964db90685b7450bb50ba70271f1cb53c522ad64479cbaa` |
@@ -255,6 +257,7 @@ lines. External source scope and remaining proof obligations are recorded in
 | `AlexanderPhysicalBranch.lean` | `16090caa7120b816f3d69c0116873e2f4afe96adad3fa2cc05eac91bfb8ce64a` |
 | `AlexanderPhysicalReductionGate.lean` | `0c955d91ba2b0e2a462141a84235b580d08e34821a7cbe82f46ae182bdc3234a` |
 | `AlexanderPositiveHistoryAE.lean` | `9d8134383e0a9880d89c1aa1b260bec5f3d840449e819e562b451a6d603482e3` |
+| `AlexanderPositiveHistoryGateAE.lean` | `d0ed401ea6969503328a9372154e1d5714f49b1bd3cab5484153182997d7ed41` |
 | `AlexanderPostcollisionGap.lean` | `7bce2025677c79e4620caf842b7ff24699435818dc1e427596579d7a2fb04374` |
 | `AlexanderPrefixZeroLayerObstruction.lean` | `1cb7447f3eb01e06dc0925f3502a79850513774833a27ceac6b3575d93cbedc2` |
 | `AlexanderPrescribedAtomInsertion.lean` | `4dc3d0ef253872e349aa5333caa0de19f6281ed30b52ed6833cdf790284f1277` |
@@ -1182,6 +1185,11 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.alexanderIncomingFreeContinuation_collisionAtPair_iff` — [source](../Boltzmann/HardSphere/AlexanderIncomingFreeContinuation.lean#L94)
 - `Boltzmann.HardSphere.alexanderIncomingFreeContinuation_collisionTimes` — [source](../Boltzmann/HardSphere/AlexanderIncomingFreeContinuation.lean#L107)
 
+## AlexanderIncomingHistoryGate.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.finiteIncoming_exists_positiveHistoryGate` — [source](../Boltzmann/HardSphere/AlexanderIncomingHistoryGate.lean#L36)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedHistory_exists_positiveHistoryGate` — [source](../Boltzmann/HardSphere/AlexanderIncomingHistoryGate.lean#L96)
+
 ## AlexanderIncomingMaximalFlight.lean
 
 - `Boltzmann.Molecule.alexander_subpiece_subset_of_shared_time` — [source](../Boltzmann/HardSphere/AlexanderIncomingMaximalFlight.lean#L31)
@@ -1750,6 +1758,11 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.HardSphere.isOpen_alexanderNonsimultaneousScatteringWordQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L112)
 - `Boltzmann.HardSphere.exists_nonsimultaneousOriginal_of_mem_scatteringWordQuotientDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L122)
 - `Boltzmann.HardSphere.scatteringWordQuotientDomain_subset_scatteringDomain` — [source](../Boltzmann/HardSphere/AlexanderNonsimultaneousScatteringWord.lean#L141)
+
+## AlexanderObservationGate.lean
+
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observation_orderedGate_iff_history` — [source](../Boltzmann/HardSphere/AlexanderObservationGate.lean#L51)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observation_clusterGate_iff_history` — [source](../Boltzmann/HardSphere/AlexanderObservationGate.lean#L103)
 
 ## AlexanderObservationLayers.lean
 
@@ -2470,6 +2483,11 @@ lines. External source scope and remaining proof obligations are recorded in
 
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.regular_exists_positiveHistoryWitness` — [source](../Boltzmann/HardSphere/AlexanderPositiveHistoryAE.lean#L32)
 - `Boltzmann.HardSphere.modifiedDynamics_positiveHistoryRealization_ae` — [source](../Boltzmann/HardSphere/AlexanderPositiveHistoryAE.lean#L51)
+
+## AlexanderPositiveHistoryGateAE.lean
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.regular_exists_positiveHistoryGate` — [source](../Boltzmann/HardSphere/AlexanderPositiveHistoryGateAE.lean#L29)
+- `Boltzmann.HardSphere.modifiedDynamics_positiveHistoryGate_ae` — [source](../Boltzmann/HardSphere/AlexanderPositiveHistoryGateAE.lean#L49)
 
 ## AlexanderPostcollisionGap.lean
 

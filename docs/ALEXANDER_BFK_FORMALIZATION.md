@@ -18,6 +18,104 @@ The continuation below constructs the unchanged ordinary consumer from a
 single explicit raw closed-null complement. The remaining prescribed/truncated
 source-semantic obligations still prevent full supplied-TeX completion.
 
+### Source particle-count gates at the same incoming terminal after `0c0a78a`
+
+The source-free positive-history checkpoint is committed and pushed as
+`0c0a78aca4ed4e5c29733770de844ac8f5c396cb`. This continuation connects its
+constructed physical reduction to the EXISTING source particle-count gate
+on the SAME original incoming history, without an oracle-soundness input.
+
+`AlexanderObservationGate` keeps the original prescribed observation view,
+its `tau`, positive layer count and terminal. An INTERNAL one-layer grid
+reduction at that same terminal reuses the proved physical graph transport.
+It has exactly the same incidence, actual events, maximal pieces and labels.
+The member-edge realization proves that its physical line-owner map is the
+original normalized labeling. Consequently the source graph predicates
+agree for both views, even though their layer completions differ. This is
+predicate independence through genuine physical maps, not equality of
+molecules inferred from cardinalities. The final source view is NOT replaced
+by the auxiliary one-layer view or a different physical time scale.
+
+The generic ordered comparison retains the actual certificate, source
+well-formedness and parse, the exact closed-event law, a later word horizon,
+positive terminal and terminal collision freedom. It descends to the
+EXISTING unordered particle-pair carrier. These are assembly hypotheses,
+not new assumptions on the final constructed incoming-history theorem.
+
+`AlexanderIncomingHistoryGate` constructs the source, parse and genuine
+history witness from ANY actual certificate with finite STRICT incoming
+events. Its proved stopped continuation has no collision at `T`, while
+preserving the WHOLE original `[0,T]` history and exactly the strict past
+event carrier. Thus the auxiliary terminal-freedom condition is DERIVED;
+the original path may collide at `T`. Equality of complete histories then
+transports the governing Boolean back to the original certificate at the
+SAME `T`, not to a later observation of that original path.
+
+The result chooses ONE genuine positive view before ALL queried thresholds
+and unordered pairs. It gives both the unchanged
+`Definition43HistoryReductionWitness.positiveLayers` and pointwise
+equivalence of `Definition43ClusterGate .particleLineCount` with the actual
+history Boolean. Original positive layers, `tau > 0`, closed terminal band,
+dimension, diameter, event identities and incoming endpoint remain explicit.
+Concrete truncated certificates derive finiteness from the existing bound
+with only `1 <= Lambda`, without a source, parse, reduction, exceptional-set,
+finite-count or gate-soundness premise.
+
+`AlexanderPositiveHistoryGateAE` derives finiteness for arbitrary governing
+certificates on the SAME proved regular domain. Its AE theorem first
+constructs an ACTUAL certificate, then quantifies over every positive-band
+observation, with one genuine view realizing all queried gates. Explicit
+`d >= 2` and positive diameter are retained. No singular-state certified
+fallback, first-band reindexing or arbitrary extension uniqueness is claimed.
+
+All THREE new modules and both integration targets pass FIVE unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All three real individual Lake builds pass. The six new public declarations
+are registered exactly once in both registries; the task inventory now has
+395 modules and 2,225 declarations. The unchanged full `./scripts/verify.sh`
+exits zero in 351.280 seconds: 10,440 build jobs, 1,784 umbrella modules,
+1,785 trust-scanned files, 3,684 internal edges, 11,450 axiom declarations
+and 13,603 blueprint declarations. Only `propext`, `Classical.choice` and
+`Quot.sound` occur. The absent optional examples target is explicitly skipped.
+The declaration inventory records exact signatures and source SHA-256 hashes.
+Immutable evidence is in the
+[five strict checks](ALEXANDER_BFK_INCOMING_SOURCE_GATE_STRICT.json),
+[three real builds](ALEXANDER_BFK_INCOMING_SOURCE_GATE_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_INCOMING_SOURCE_GATE_VERIFY.json) and
+[verbatim full-gate log](ALEXANDER_BFK_INCOMING_SOURCE_GATE_VERIFY.log).
+The full-gate log SHA-256 is
+`faff35802bde05d5afe7d5f082b481b0ad209d2827e2425f7563573f49746235`.
+This verifies the constructed positive incoming predicate comparison, not
+the remaining component-bound transport or printed-rule discrepancies.
+
+Current handoff: the constructed positive source predicate is now compared
+at the original incoming terminal. Next transfer the already proved physical
+cluster-size and recollision bounds to these SAME constructed source
+component carriers, rather than citing an original CLOSED-horizon result.
+Retain the strict incoming event identities and actual component maps.
+The printed atom-count variant, first-band zero-layer contract and exact
+prescribed ambient-molecule governing identification remain separate open
+obligations. A generic history witness's restriction equality alone does
+not identify its outgoing terminal germ; no uniqueness of all such arbitrary
+extensions has been inferred. Ordinary closed-null regularity stays proved;
+full supplied-TeX closure remains OPEN. Locked sources and protected work
+are unchanged.
+
+For the next component-bound assembly, reuse
+`ActualBackwardCollisionWord.of_incomingEvent_iff` to move the stopped
+word to `T`, and `.of_prefixEquivalent` to the original history. The actual
+truncated certificate then supplies `truncatedWord_cluster_bounds`. Compose
+the existing closed incoming graph isomorphism with the actual word graph
+isomorphism, retaining the original physical labels. The source component
+fiber and recollision identities in `AlexanderSourceComponentGate` give the
+remaining transport route. This bound transport is a NEXT obligation, not
+a consequence already claimed merely from equality of governing predicates.
+The next source consumer is the unchanged
+`Definition43PositiveViewParticleLineClusterBounds Lambda Gamma view` for
+the SAME view as the constructed history witness and gate comparison.
+Do not replace that conclusion with bounds for a different auxiliary view,
+or instantiate the already-refuted all-history semantic truncation context.
+
 ### Source-free positive incoming reductions after `3421aef`
 
 The complete word-path checkpoint is committed and pushed as
@@ -93,7 +191,7 @@ The full-gate log SHA-256 is
 This verifies positive incoming-history existence, not the remaining source
 governing-rule identification or the refuted zero-layer oracle.
 
-Current handoff: positive incoming-history existence is now constructed,
+Historical checkpoint handoff: positive incoming-history existence is now constructed,
 including genuine pieces and labels. Next connect the source PARTICLE-count
 gate on these prescribed reductions to the original incoming history at the
 SAME `T`, using actual component maps and proved predicate independence.
