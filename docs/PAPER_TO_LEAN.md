@@ -19978,6 +19978,199 @@ ledger sections, preserved historical text and excluded protected edits.
 Only these three pending-receipt paragraphs are replaced after the gate.
 Local checkpoint only; no push.
 
+## CYCLE 510: original-target prefix incidence and derived literal real L1 (2026-09-17)
+
+Base: verified C509 `3e95d09217801ef4bdf309b72dde164fb0cea750`.
+Six topology modules compare the ACTUAL collision word with the supplied
+ORIGINAL C-target, not with another reconstructed word. A seventh module
+derives original literal-input L1 and the actual real regular integral bound.
+
+Source: Definitions 3.1--3.2, 3.5, 3.7--3.8, and the COMPLETE Definition
+3.17 / Footnote 6 / final all-O-deletion paragraph, printed pages 25--30;
+Definition 8.1(3), page 68. The separate analytic result uses Definition
+5.14 and Definition 7.3, equations (7.6)--(7.8), in the explicitly full
+Proposition-7.5 setting, pages 49 and 64--67.
+The complete relevant source contexts were read. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Topology premises are EXPLICIT: an original well-formed C-target, lowest
+layer ONE, genuine presentations and normalized labels, positive epsilon,
+an all-edge real state regular at EVERY atom, membership in the WHOLE
+strict real domain, injective clocks, and a nonnegative query. No source
+fullness, count matching, source-word isomorphism or oracle is assumed.
+An actual all-O-deleted target can instantiate these original-target APIs
+through the existing actual deletion transport; the target is not replaced.
+
+Definition73OriginalTargetPrefixAtomLayers constructs actual word atoms
+equivalent to ORIGINAL atoms with clock STRICTLY below the query. The
+existing chronological occurrence equivalence gives the map, retaining
+repeated physical pairs as different events. Its exact real-clock reader
+then proves the positive-band word layer is MIN of the prescribed final
+layer and the same original atom layer. The original Footnote-6 band stays
+explicit. No uncapped physical-layer identity or first-band repair follows.
+
+Definition73OriginalTargetPrefixPorts constructs the complete port
+equivalence to original raw ports at retained atoms. Genuine original
+four-port presentations give existence and uniqueness at the same decoded
+atom, exact incoming/outgoing side and normalized physical particle.
+Only the proved UNORDERED chronological pair equality is used: no ordered
+slot alignment is assumed. The separate ALL-line equivalence retains
+untouched physical particles. Literal atom, side and owner squares hold.
+
+Definition73OriginalTargetPrefixLineChronology proves both directions of
+touch membership on EVERY original line. Original whole-domain parent
+inequalities derive descendant closure of the strict cutoff. On a touched
+line the existing original traversal theorem supplies a genuine prefix
+from the ORIGINAL bottom end with exact retained atom and edge fibers.
+Its actual atom LIST equals the decoded touch LIST: strict original-clock
+orders and complete membership prove equality, then clock injectivity
+recovers the atoms. No list alignment or traversal is a supplied premise.
+
+Definition73OriginalTargetPrefixEdges maps actual word gap k to edge k
+in ONE such genuine original prefix, using nodup list indexing and a
+proved length cast. Its exact equivalence targets the sum of all retained
+original edges and one synthetic empty edge per untouched original line.
+The latter includes lines whose first original event is still in the
+future; their gap is NOT declared an original bottom edge. Physical owner,
+untouched-edge and ONE-prefix-for-ALL-gaps readers are proved.
+
+Definition73OriginalTargetPrefixSerialPairing proves preservation AND
+reflection of the literal atom-local port serial relation using the same
+atom, side and line maps. This is not inferred from unordered pair counts.
+
+Definition73OriginalTargetPrefixPortEdges proves the literal square for
+the SAME edge and port maps: decoding a word port edge gives exactly the
+original edge of that decoded port. The actual touch-rank inverse locates
+the same event; ONE prefix supplies both adjacent gaps. The generic
+indexed original traversal lemma and original same-atom/same-line serial
+uniqueness identify both edges. Touchedness and retained membership are
+derived from the actual port. No synthetic edge replaces an incident edge.
+
+Definition514LiteralRegularRealIntegralBound assumes L1 only for the
+EXISTING actual component literal MINUS inputs under the ACTUAL local full
+regular measures. For 0 < epsilon <= 1 it DERIVES original input L1 by
+actual measurable nonnegative domination by the integrable component
+product, retaining the genuine cross-part link factor. It then bounds
+the EXISTING real regular functional by the product of the EXISTING local
+functionals, with exact literal epsilon prefactors. Source fullness stays
+explicit; original integrability is a conclusion, not another premise.
+No nonintegrable Bochner totalization, toReal, positive-part substitution
+or changed normalization is used.
+
+Exact final production sources:
+
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixAtomLayers.lean`: 159 lines / 8437 bytes.
+  SHA256 `9f2e2f536b3ae1fd927669795ad3e04e1866904bb0247238b1596f4846911fe1`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixPorts.lean`: 355 lines / 20029 bytes.
+  SHA256 `727799005498c618c51871e83d3c7aee82c1df2f20e616369590491499513913`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixLineChronology.lean`: 288 lines / 15898 bytes.
+  SHA256 `6319da030708085d30d87b0f09cfd6d0ecdf990e22e2e9d3795ae44733fb9c2d`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixEdges.lean`: 318 lines / 18419 bytes.
+  SHA256 `6d3a88c7ff1465cbeb1235646aa92a24343faac74014b4817ba61b1bd87d5f38`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixSerialPairing.lean`: 91 lines / 4503 bytes.
+  SHA256 `4953b95da195013b4d32afd21440b33294306a18a604c5ee3ce558fe9b969ef2`.
+- `Boltzmann/Molecule/Definition73OriginalTargetPrefixPortEdges.lean`: 230 lines / 12721 bytes.
+  SHA256 `5c4ac9c97adfbc4ca733bca7abc6a0177a6812799e112765c9272e176a9efc23`.
+- `Boltzmann/HardSphere/Definition514LiteralRegularRealIntegralBound.lean`: 226 lines / 13164 bytes.
+  SHA256 `2c045441fb8926ed84db84b575aed5c8626ce058e8c519423fbd6940f0fcfe3b`.
+
+Total: 1667 lines / 93171 bytes, 18 public declarations (4 definitions,
+14 theorems). There are 26 private declarations (6 definitions and 20
+theorems), excluded from BOTH registries. AtomLayers and LiteralRealBound
+are byte-identical to final scratches; the five intervening topology
+modules change ONLY scratch imports to production. Those final scratch
+hashes, in packet order, are:
+`ab767904a1935c1051f2a7f3a07ea2aa0e18a55863ef0f36a9fc13efe5510f40`,
+`a6a2a480692a7766b6709f6cfabc91eac9e14ad8f23cec7e41996a3e4fa2c153`,
+`8a42394ba61828107e3d93ab426c8b72ba837083c88ccb00e1545cc92878a15d`,
+`370cc9a23e3cc8f30fc228f56dba1854e9e22379edec940ca5686d256908f732`,
+`643ab35ad85a2c2cd3b78e93366932e128834970eafe54151ce097feceb68549`.
+Exact public names registered once in source order in BOTH registries:
+
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixAtomEquiv`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixAtomEquiv_time`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixAtomEquiv_clippedLayer`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPortEquiv`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPortEquiv_atom`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPortEquiv_side`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPortEquiv_physicalOwner`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixLineEquiv`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPortEquiv_line`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixTouchAtoms_mem_iff`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.exists_definition73OriginalTargetPrefixLineChronology`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixEdgeEquiv`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixEdgeEquiv_physicalOwner`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixEdgeEquiv_untouched`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixEdgeEquiv_chronologicalGaps`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixPortEquiv_serialPair_iff`
+- `Boltzmann.Molecule.MoleculeData.WellFormed.definition73OriginalTargetPrefixEdgeEquiv_portEdge`
+- `Boltzmann.HardSphere.definition514FullRegularAssociatedIntegral_literalEquation78_integrable_and_le_components`
+
+All final scratches passed trust-zero strict compilation, warnings as
+errors, autoImplicit false and DEFAULT resources. AtomLayers passed FIRST
+within ROOT4297. Ports passed FOURTH ROOT58856 after only parenthesizing
+local word-length notation, making the genuine presentation explicit,
+and expanding the SAME atom/line decoder cancellations. LineChronology
+passed SECOND ROOT56154 after one definitional tuple-projection equality
+annotation before subst. Public statements remain unchanged.
+
+Edges passed FOURTH ROOT95653 after parser/proof-only repairs: a reserved
+local variable was renamed; Selected uses the identical Prod.snd projection
+without quotation suppression; retained-subtype injection was made explicit;
+whole-list label congruence avoids dependent-index rewriting; existing
+private C/lowest-layer parameters were explicitly included; the list-member
+lemma receives its actual arguments; and one private helper cancels the
+SAME actual edge-naming equivalence. No alternate edge map is introduced.
+The public equivalence definition and all four public signatures are
+literally unchanged. Exact original snapshot SHA256:
+`7fa79f8b94ec3854c8ae6ce34a306ebf2e4ad4e98db7cb80701f81566d487765`.
+
+SerialPairing passed FIRST ROOT19427. PortEdges passed SECOND ROOT91199
+after only replacing a notation's state.2 by the IDENTICAL Prod.snd; no
+quotation check was disabled. LiteralRealBound passed SECOND ROOT70157
+after specifying the already intended dimension on a proof-local actual
+measure. All listed final sessions had actual exit zero and empty logs.
+Full-source/direct-API semantic QA and exact reversible compiler-delta QA
+passed independently for every final module; no public mathematical
+statement, resource, trust option, measure or carrier was weakened.
+
+Current C509 plus all seven final scratches passed FIRST union ROOT29560,
+actual exit zero; all 18 public declarations use only permitted standard
+axioms. Union-log SHA256:
+`d53ccf59b3aff30fa80e6f1a1c3088441383016fa2cf7b407a86e5618851f494`.
+
+Next: exact induced edge forms under EXPLICIT original fullness, then
+construct the EXISTING AtomSubmoleculeRealization. Initial links, empty-line
+completion and lifespans are outside that incidence-only certificate, so
+they do not obstruct it; they MUST NOT be silently erased to claim a full
+RawIncidenceIso. The stronger old positive-candidate certificate's UNCLIPPED
+atom-layer field remains separate from the proved Footnote-6 clipped law.
+
+No governing-oracle acceptance, terminal-germ/first-band repair, complete
+paper Delta, general fixed-end integral, physical prescription-indicator
+identity or P7.5 is proved here. Full (5.14)/(5.59), general Case 2, P5.16,
+weighted (5.88), arbitrary-subcollection BFK, counted initial reflection
+and Theorem 1 remain open. Protected edits and external worktrees stay
+untouched. Same ten-minute heartbeat; local checkpoints only, no push.
+
+C510 verification completed on frozen 14-path index
+`5aa13965bc86065b9444331f09f82d12159aee18`. Strict compilation of all
+seven production modules and the umbrella passed ROOT41369, actual exit
+zero, with eight empty logs. Full `scripts/verify.sh` passed ROOT41539,
+actual exit zero: 11495 build jobs, 2839 modules, 2840 trust-scanned files,
+5921 internal import edges, 18135 axiom-audited declarations, 20288
+blueprint declarations, 26 English documents, and 389 documentation files /
+412 local links. The absent Examples target was explicitly skipped, not
+counted as compiled. Full-gate log SHA256:
+`cfd5547f68a985b49ec3a2e2a9d65406caf3069965027f8a1bc22a72e501b235`.
+Post-build strict umbrella ROOT25720 passed, actual exit zero, empty log.
+Independent frozen-index QA passed: seven exact manifests, 18 public
+registrations, 26 private helpers excluded, exact documented promotion,
+three identical 178-line ledger insertions and unchanged prior history.
+Protected edits and ignored drafts are excluded. Only these three
+pending-receipt paragraphs are replaced after the gate.
+Local checkpoint only; no push.
+
 ## CYCLE 509: literal input factorization and actual regular integral bound (2026-09-17)
 
 Base: verified C508 `916bc5dac3fdca56082bbb9d8564fc46c98387b6`.
