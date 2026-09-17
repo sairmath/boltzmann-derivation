@@ -7,6 +7,37 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C502 starts from verified C501 `9e3f8f3`. Full physical owner line
+coverage is now PROVED, not just root coverage: the literal existing line
+embedding is surjective, both complete physical label sets agree, and the
+actual equation-(5.10) ambient particle subset equals that sparse support.
+No source-edge inverse or independent local associated flow is supplied.
+
+The independently enumerated actual strict words now have an exact raw
+atom equivalence preserving time and unordered physical pair, compatible
+with the SAME prior touch OrderIso. Exact sorted-touch naturality gives
+the SAME edge/atom maps' bidirectional EdgeAtAtomOnSide square for every
+atom, edge and original bottom/top side. Arbitrary ordered-pair witnesses
+are allowed to swap. Empty histories and atom-free lines remain included.
+
+Four modules, 14 public declarations, strict final scratches/current-main
+union and independent semantic/delta QA passed. Exact production/full-gate
+receipts follow actual completion in the three ledgers. Next: full raw-port
+bijection and whole-component closure of the selected ambient WORD edge
+set, keeping its component carrier distinct from the original molecule's.
+Do not count these incidence results as a full layered restriction.
+
+The remaining semantic frontier is independent local target-C oracle
+acceptance of the restricted global history, not internal oracle uniqueness.
+GENERAL all-O syntax and the structural all-O/component square already
+exist. The projected rule still reads GLOBAL history. Local associated
+dynamics and agreement with the original package, full (5.14)/(5.59),
+P5.16 and Theorem 1 remain open. Preserve the protected work-split edit
+and external worktrees. Same active ten-minute heartbeat; local commits,
+no new push.
+
+## Previous operational frontier: C501 (2026-09-17)
+
 C501 starts from verified C500 `2dcfb486`. Actual physical owner
 root lines now correspond exactly to surviving original external roots,
 with both line/label readers, complete sparse root-label equality and
@@ -38,7 +69,7 @@ original associated realization, full (5.14)/(5.59), P5.16 and Theorem 1
 remain open. Preserve protected work-split edits and external worktrees.
 Same active ten-minute heartbeat; local commits only, no new push.
 
-## Previous operational frontier: C500 (2026-09-17)
+## Historical operational frontier: C500 (2026-09-17)
 
 C500 starts from verified C499 `b759328`. Genuine full interaction
 contexts now live on the FIXED actual physical local-index pair. Intrinsic
