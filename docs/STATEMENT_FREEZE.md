@@ -23565,6 +23565,164 @@ ledger sections; the protected work-split edit stayed excluded. These
 three receipt-only replacements are the sole post-freeze packet changes.
 Local checkpoint only; no push and no paper-level closure claim.
 
+## CYCLE 501: general projected event edges and exact sparse owner roots (2026-09-17)
+
+Base: verified C500 `2dcfb486b9fd59fb557970237dd90893e415229b`.
+Three new modules and one compatibility refactor advance exact structural
+interfaces. No numbered paper result or independent local flow is closed.
+
+Source: complete Definitions 3.1--3.8 / Remark 3.4, pages 25--28;
+Definitions 3.15--3.17, Footnote 6 and the FINAL all-O-deletion paragraph
+of Definition 3.17, pages 30--31; Definitions 3.22--3.23, pages 32--33;
+Definition 5.7 / Proposition 5.10 including (5.29), pages 41--47;
+Definition 5.14 / Remark 5.15 / Proposition 5.16, pages 49--54.
+Root reread these relevant contexts; the preceding page-30 Footnote-6 and
+page-52 Figure-10 visual checks remain applicable. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+PhysicalOwnerRootLabels proves intrinsic root status iff the SAME original
+numeric label belongs to [s]. Its full root equivalence uses the existing
+literal physical line embedding; surjectivity follows from original
+retained root coverage, injective original labels and the proved exact
+cluster/region reader. Both forward and inverse preserve physical lines
+and labels. The COMPLETE owner root-label set is precisely the sparse
+base label set intersected with [s]. Existing exact component regularity
+therefore holds at this PROVED external root set, with unchanged bounds.
+Both single-root and residual slots, including empty/atom-free lines, are
+covered. The existing full physical split/retained link remains explicit.
+
+GeneralProjectedStrictTimedWord factors the exact timed-list proof through
+the existing generic physical pair-collision law and independently supplied
+regularity of the ACTUAL projected trajectory. Its GENERAL-prescription
+consumer DERIVES that local regularity from the existing actual projected
+certificate and ambient finite history. Consequently the full local
+strict event list equals the internal-pair filter of the ambient list,
+with actual times, repeated unordered pairs and zero/query endpoints intact.
+The source may contain O-atoms; no source C-molecule, local regularity,
+collision-containment, alignment or oracle-agreement premise is added to
+the general consumer. The generic helper's two regularity inputs are
+explicit. The old C-only module keeps BOTH public signatures and its
+regularity proof unchanged, reusing this common list theorem. Four private
+helpers move to the general module; the two old names are NOT re-registered.
+
+GeneralProjectedComponentWordEdges identifies actual per-particle touch
+events by unchanged physical times as an order isomorphism. The required
+touch-count equality is a CONSEQUENCE, not a supplied alignment assumption.
+This constructs an equivalence from ALL actual named raw edges of the
+independently enumerated projected word onto EXACTLY the ambient raw edges
+owned by literal embedded particles. Full gap decoding, physical owner,
+natural-number rank, empty/free/interior form and bidirectional EdgePrecedes
+are proved. Both boundary gaps, untouched particles' single empty edges
+and the negative different-line order case are included. The derived
+GENERAL internal-collision law supplies particle locality. Arbitrary
+ordered-pair witnesses are not identified; atom/port incidence remains next.
+
+C1536 and C1537 are byte-identical promotions. C1539 and the C1538
+compatibility refactor change ONLY their scratch import to the verified
+general production module. Exact production freezes:
+
+- `Boltzmann/HardSphere/PhysicalOwnerRootLabels.lean`: 258 lines.
+  Production SHA256 `cc73e174e45440d8175342f8700f1b5d2b018fea5baafcfb713681fbfb03ca29`.
+  Final scratch SHA256 `cc73e174e45440d8175342f8700f1b5d2b018fea5baafcfb713681fbfb03ca29`.
+
+- `Boltzmann/HardSphere/GeneralProjectedStrictTimedWord.lean`: 271 lines.
+  Production SHA256 `34bc5ee8ff88e50cf465326cf9bbddf80926ed8a8588882dc87702616ef88b1f`.
+  Final scratch SHA256 `34bc5ee8ff88e50cf465326cf9bbddf80926ed8a8588882dc87702616ef88b1f`.
+
+- `Boltzmann/HardSphere/GeneralProjectedComponentWordEdges.lean`: 395 lines.
+  Production SHA256 `63ac6b76ce28ef9b44081c0c2c6b67009484ca967934d46c4f908bc675974245`.
+  Final scratch SHA256 `e13ed677d5eda502da56e80b3087c44a54d9fccd448d79a84d427473e48f2c74`.
+
+- `Boltzmann/HardSphere/ProjectedComponentStrictTimedWord.lean`: 103 lines.
+  Production SHA256 `c92f725b3cf2824828aaea169f498e6394b95318484aade8acdd6054aebd81fe`.
+  Final scratch SHA256 `e6c02d49b8fae6df7502771890a43ff2e607c1e26835bdeddce0365b9496f01a`.
+
+Total final touched source: 1027 lines / 54904 bytes. The new modules
+contain 924 lines / 49723 bytes and 21 public declarations (3 definitions,
+18 theorems). Existing C-only public signatures remain unchanged. The
+14 private helpers (4 definitions, 10 theorems) are excluded from public
+registration. The following NEW names are appended exactly once in source
+order to BOTH registries:
+
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwner_isRootLine_iff_label_mem`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerRootLineEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerRootLineEquiv_apply_line`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerRootLineEquiv_symm_apply_line`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerRootLineEquiv_label`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwnerRootLineEquiv_symm_label`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwner_rootLabelSet`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.physicalOwner_isFAtExternalRoots`
+- `Boltzmann.HardSphere.definition514ProjectedStrictTimedWord_eq_filter_of_regular`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponent_regularTrajectoryOn`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponent_strictTimedWord_eq_filter`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordTouchOrderIso`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordTouchOrderIso_time`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWord_touchCount`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordEdgeEquiv`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordEdgeEquiv_gap`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordEdgeEquiv_decode`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordEdgeEquiv_line`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordEdgeEquiv_rank`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordEdgeEquiv_form`
+- `Boltzmann.HardSphere.definition514GeneralProjectedComponentWordEdgeEquiv_precedes_iff`
+
+C1536's first check failed on elaboration of definitionally equal root/
+component carriers and final case indentation. Explicit carrier changes
+and proof layout repaired it without changing any public statement.
+Its second strict check ROOT43699 actually exited 0. C1537 and C1538
+passed FIRST ordered strict check ROOT4372; C1539 passed FIRST strict
+check ROOT84394; all corresponding logs are empty. Current C500 plus
+all THREE final new scratches passed strict union ROOT62662, actual exit 0,
+with only permitted standard axioms. Union log SHA256:
+`4b28931bd822480e0ed504db1d70a632726ef017f8ea64dcc64dcfcdf6321a76`.
+The refactor was separately checked to avoid duplicate old public names.
+Full-source/direct-API independent semantic QA and exact-signature/delta
+QA passed. Checks use trust zero, warnings as errors, autoImplicit false
+and DEFAULT resources. The C-only C1534 edge prototype remains ignored;
+only the stronger general-prescription version is promoted.
+
+Boundary: projected certificates still use a GLOBAL-history pullback rule,
+not an independently evaluated local prescription. Existing GENERAL
+all-O syntax, general associated-realization adapters and the COMPLETE
+all-O/component restriction chain square already exist; they are not
+missing work. The exact remaining semantic obligation is acceptance of
+the restricted global target-C history by an independently defined local
+target-C oracle, followed by agreement on that actual history. Internal
+oracle uniqueness does not imply acceptance. Do not form a fresh terminal-C
+Definition-5.14 decomposition: retain the ORIGINAL owner slot, including
+residual unions and components made unrooted by deletion.
+
+Next: actual event/atom and both-side port incidence correspondence;
+construct remaining sparse physical-owner boundary fields without
+identifying its BASE C-restriction with the O-joined retained component.
+The legacy full-[N]/roots-[s] boundary cannot silently accept sparse labels.
+Independent associated transport and its identification with the original
+realization, semantic restriction closure and well-definedness remain open.
+Certified overlap order, full (5.14)/(5.59), general Case 2, P5.16,
+weighted (5.88), arbitrary-subcollection BFK, counted initial reflection
+and Theorem 1 remain open. Preserve the protected work-split edit and all
+external worker worktrees. Same ten-minute heartbeat; local commits only.
+
+C501 production strict checks of all FOUR touched source modules, the
+umbrella and the 23-name audit ROOT39459 actually exited 0; the first five
+logs are empty. Production-audit log SHA256:
+`e44365a4a22b6ae33dc620c8f38a7103f4fbc255483e15361680dec51f8e2dcd`.
+Stable-index full verification ROOT77400 actually exited 0 on frozen tree
+`63a445d9f8f5cddda08c95464f58c8f140b40e57`: 11444 build jobs,
+2788 umbrella modules, 2789 trust-scanned files, 5801 internal import edges,
+18010 axiom-audited declarations, 20163 blueprint declarations, 26 English
+documents, and 389 documentation files / 412 local links. The absent
+Examples target was explicitly skipped, not counted as a compiled example.
+All ten verification stages completed. Full-gate log SHA256:
+`787beffc93d4e240a7a577ecc437fefd84912787f943981c00ade76eebd606bd`.
+Post-build strict umbrella ROOT93732 actually exited 0 with an empty log.
+Immutable packet QA passed all eleven staged paths, exact source hashes,
+declaration counts, unchanged old signatures, append-only registrations,
+generated imports and identical ledger sections; the protected work-split
+edit stayed excluded. These three receipt-only replacements are the sole
+post-freeze packet changes. Next ignored drafts remain outside this freeze.
+Local checkpoint only; no push and no paper-level closure claim.
+
 ## CYCLE 500: actual local factors and exact component collision words (2026-09-17)
 
 Base: verified C499 `b7593281842339f3c136bb52bf62f222b06aff9c`.

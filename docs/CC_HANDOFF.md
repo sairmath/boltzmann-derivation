@@ -7,6 +7,39 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C501 starts from verified C500 `2dcfb486`. Actual physical owner
+root lines now correspond exactly to surviving original external roots,
+with both line/label readers, complete sparse root-label equality and
+exact retained-isF regularity at that PROVED set. No compressed labels.
+
+The actual projected strict event list and particle touch/edge results
+now cover GENERAL prescriptions through all-O deletion. Local regularity
+and internal collision locality are derived. Actual touch times give a
+full order isomorphism; ALL raw segment edges correspond with exact gap,
+owner, rank, form and EdgePrecedes, including empty lines. Existing C-only
+public statements are unchanged and reuse the shared list proof.
+
+Three new modules supply 21 registered public declarations; one old module
+is conservatively refactored. Final scratches/current-main union and
+independent semantic/signature QA passed. Production/full-gate receipts
+follow actual completion in the three ledgers. This is not atom/port
+incidence closure, an independent local prescription or a paper theorem.
+
+Next: actual atom/event and both-side port incidence squares; remaining
+sparse local (5.29) boundary fields. GENERAL all-O context syntax and the
+complete all-O/component structural square ALREADY exist. The semantic
+gap is independent local target-C oracle ACCEPTANCE of the restricted
+global history, not internal uniqueness or a missing carrier count.
+Use ORIGINAL owner slots after deletion; do not recompute the terminal-C
+Definition-5.14 partition. The projected rule still reads GLOBAL history.
+
+Independent local associated dynamics and agreement with the supplied
+original associated realization, full (5.14)/(5.59), P5.16 and Theorem 1
+remain open. Preserve protected work-split edits and external worktrees.
+Same active ten-minute heartbeat; local commits only, no new push.
+
+## Previous operational frontier: C500 (2026-09-17)
+
 C500 starts from verified C499 `b759328`. Genuine full interaction
 contexts now live on the FIXED actual physical local-index pair. Intrinsic
 local noninteraction factors are defined directly by genuine context/edge
@@ -37,7 +70,7 @@ associated transport remain open. Full (5.14)/(5.59), P5.16 and Theorem 1
 are NOT closed. Preserve the protected work-split edit and all worker
 worktrees. Same active ten-minute heartbeat; local commits, no new push.
 
-## Previous operational frontier: C499 (2026-09-17)
+## Historical operational frontier: C499 (2026-09-17)
 
 C499 starts from verified C498 `495d478`. Actual sparse owner geometry
 now includes a literal sourceDeletedEdge lift, selected-O equivalence onto

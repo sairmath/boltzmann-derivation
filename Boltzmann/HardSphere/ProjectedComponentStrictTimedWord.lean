@@ -1,6 +1,4 @@
-import Boltzmann.HardSphere.Definition514ProjectedPairEquivalence
-import Boltzmann.HardSphere.ExtendedCollisionEventCorrespondence
-import Mathlib.Data.List.Sort
+import Boltzmann.HardSphere.GeneralProjectedStrictTimedWord
 
 /-!
 # Exact strict timed collision words of actual component projections
@@ -27,7 +25,8 @@ event is excluded from BOTH words without any terminal noncollision
 premise. Empty histories and empty component carriers are included. This
 proves finite-event provenance, not a molecule-data isomorphism, an
 independently evaluated reduction oracle, semantic restriction closure,
-or a prescribed-flow factorization.
+or a prescribed-flow factorization. The exact shared chronological-list
+proof now lives with the general-prescription extension.
 -/
 
 set_option autoImplicit false
@@ -39,58 +38,6 @@ open Boltzmann.Molecule Classical
 open scoped NNReal
 
 noncomputable section
-
-private theorem strictTimedWord_mem_iff
-    {d N : ℕ} {epsilon : ℝ} {trajectory : RawTrajectory d N}
-    {query : ℝ≥0} (regular : RegularTrajectoryOn epsilon trajectory query)
-    (time : ℝ≥0) (pair : DistinctParticlePair N) :
-    ((time : ℝ), pair) ∈ List.ofFn regular.strictPastCollisionEvent ↔
-      time < query ∧ ParticlePairCollisionAt epsilon trajectory time pair := by
-  constructor
-  · intro member
-    obtain ⟨index, equal⟩ := List.mem_ofFn.mp member
-    have timeEqReal : (regular.strictPastCollisionTime index : ℝ) = (time : ℝ) :=
-      congrArg Prod.fst equal
-    have timeEq : regular.strictPastCollisionTime index = time :=
-      NNReal.coe_injective timeEqReal
-    have pairEq : regular.strictPastCollisionPair index = pair :=
-      congrArg Prod.snd equal
-    refine ⟨?_, ?_⟩
-    · simpa only [timeEq] using (regular.strictPastCollisionTime_spec index).2
-    · have actual := regular.strictPastCollisionPair_spec index
-      rwa [timeEq, pairEq] at actual
-  · rintro ⟨before, collision⟩
-    have actual : CollisionAt epsilon trajectory time := by
-      obtain ⟨first, second, normal, _pairEq, collision⟩ := collision
-      exact ⟨first, second, normal, collision⟩
-    obtain ⟨index, timeEq⟩ := regular.exists_strictPastCollisionTime_iff.mpr
-      ⟨actual, before⟩
-    have pairEq : pair = regular.strictPastCollisionPair index := by
-      apply regular.strictPastCollisionPair_eq_of_collision index
-      rwa [timeEq]
-    apply List.mem_ofFn.mpr
-    exact ⟨index, Prod.ext
-      (congrArg (fun clock : ℝ≥0 => (clock : ℝ)) timeEq) pairEq.symm⟩
-
-private theorem strictTimedWord_pairwise
-    {d N : ℕ} {epsilon : ℝ} {trajectory : RawTrajectory d N}
-    {query : ℝ≥0} (regular : RegularTrajectoryOn epsilon trajectory query) :
-    (List.ofFn regular.strictPastCollisionEvent).Pairwise
-      (fun first second => first.1 < second.1) := by
-  apply List.pairwise_ofFn.mpr
-  intro first second ordered
-  exact NNReal.coe_lt_coe.mpr (regular.strictMono_strictPastCollisionTime ordered)
-
-private theorem timedLists_eq_of_mem_iff
-    {N : ℕ} {first second : List (ℝ × DistinctParticlePair N)}
-    (firstOrdered : first.Pairwise (fun a b => a.1 < b.1))
-    (secondOrdered : second.Pairwise (fun a b => a.1 < b.1))
-    (sameMembers : ∀ event, event ∈ first ↔ event ∈ second) : first = second := by
-  letI : Std.Irrefl (fun a b : ℝ × DistinctParticlePair N => a.1 < b.1) :=
-    ⟨fun _ => lt_irrefl _⟩
-  letI : Std.Antisymm (fun a b : ℝ × DistinctParticlePair N => a.1 < b.1) :=
-    ⟨fun _ _ forward backward => (lt_asymm forward backward).elim⟩
-  exact firstOrdered.eq_of_mem_iff secondOrdered sameMembers
 
 variable {parameters : Definition57Parameters} {ell : ℕ} {Q : Finset ℕ}
     (M : Definition57ExactFAtRoot parameters ell Q) (Hprev : Finset ℕ)
@@ -128,43 +75,6 @@ theorem definition514ProjectedComponent_regularTrajectoryOn
       localCollision.discontinuities.distinct).mp ⟨normal, localCollision⟩
   exact ⟨⟨_, _, ambientNormal, ambientCollision⟩, before⟩
 
-private theorem componentPair_internal_iff_exists
-    (pair : DistinctParticlePair M.1.data.incidence.lineCount) :
-    (∀ particle ∈ pair.1,
-      particle ∈ Set.range (definition514ComponentIndexEmbedding M Hprev
-        ambientLabels part componentLabels)) ↔
-      ∃ localPair : DistinctParticlePair
-          (definition514ComponentPart M Hprev part).data.incidence.lineCount,
-        definition514MapComponentPairToAmbient M Hprev ambientLabels part
-          componentLabels localPair = pair := by
-  constructor
-  · intro internal
-    rcases pair with ⟨pair, nonDiagonal⟩
-    induction pair using Sym2.inductionOn with
-    | _ first second =>
-      have different : first ≠ second := by simpa using nonDiagonal
-      obtain ⟨localFirst, firstEq⟩ := internal first (by simp)
-      obtain ⟨localSecond, secondEq⟩ := internal second (by simp)
-      have localDifferent : localFirst ≠ localSecond := by
-        intro equal
-        exact different (firstEq.symm.trans
-          ((congrArg (definition514ComponentIndexEmbedding M Hprev ambientLabels
-            part componentLabels) equal).trans secondEq))
-      refine ⟨distinctParticlePair localFirst localSecond localDifferent, ?_⟩
-      apply Subtype.ext
-      change Sym2.mk
-        (definition514ComponentIndexEmbedding M Hprev ambientLabels part
-          componentLabels localFirst)
-        (definition514ComponentIndexEmbedding M Hprev ambientLabels part
-          componentLabels localSecond) = Sym2.mk first second
-      rw [firstEq, secondEq]
-  · rintro ⟨localPair, rfl⟩ particle member
-    change particle ∈ Sym2.map
-      (definition514ComponentIndexEmbedding M Hprev ambientLabels part componentLabels)
-      localPair.1 at member
-    obtain ⟨localParticle, _belongs, equal⟩ := Sym2.mem_map.mp member
-    exact ⟨localParticle, equal⟩
-
 /-- Exact chronological LIST equality, retaining the actual event times,
 repeated unordered pairs and literal physical labels. The local history is
 independently enumerated from the actual projected trajectory; it is NOT
@@ -182,58 +92,11 @@ theorem definition514ProjectedComponent_strictTimedWord_eq_filter
       (List.ofFn regular.strictPastCollisionEvent).filter (fun event => decide
         (∀ particle ∈ event.2.1,
           particle ∈ Set.range (definition514ComponentIndexEmbedding M Hprev
-            ambientLabels part componentLabels))) := by
-  let projected := definition514ProjectedComponent_regularTrajectoryOn M Hprev
-    context ambientLabels z0 certificate part componentLabels regular
-  change (List.ofFn projected.strictPastCollisionEvent).map
-      (fun event => (event.1,
-        definition514MapComponentPairToAmbient M Hprev ambientLabels part
-          componentLabels event.2)) = _
-  apply timedLists_eq_of_mem_iff
-  · rw [List.pairwise_map]
-    exact strictTimedWord_pairwise projected
-  · exact (strictTimedWord_pairwise regular).sublist List.filter_sublist
-  · intro event
-    constructor
-    · intro member
-      obtain ⟨localEvent, localMember, rfl⟩ := List.mem_map.mp member
-      obtain ⟨index, rfl⟩ := List.mem_ofFn.mp localMember
-      apply List.mem_filter.mpr
-      constructor
-      · apply (strictTimedWord_mem_iff regular (projected.strictPastCollisionTime index)
-          (definition514MapComponentPairToAmbient M Hprev ambientLabels part
-            componentLabels (projected.strictPastCollisionPair index))).mpr
-        refine ⟨(projected.strictPastCollisionTime_spec index).2, ?_⟩
-        exact (definition514ProjectedComponentParticlePairCollisionAt_iff M Hprev context
-          ambientLabels z0 certificate part componentLabels
-          (projected.strictPastCollisionTime index)
-          (projected.strictPastCollisionPair index)).mp
-            (projected.strictPastCollisionPair_spec index)
-      · apply decide_eq_true
-        exact (componentPair_internal_iff_exists M Hprev ambientLabels part componentLabels
-          _).mpr ⟨projected.strictPastCollisionPair index, rfl⟩
-    · intro member
-      obtain ⟨ambientMember, internalDecided⟩ := List.mem_filter.mp member
-      obtain ⟨index, rfl⟩ := List.mem_ofFn.mp ambientMember
-      have internal := of_decide_eq_true internalDecided
-      obtain ⟨localPair, pairEq⟩ :=
-        (componentPair_internal_iff_exists M Hprev ambientLabels part componentLabels
-          (regular.strictPastCollisionPair index)).mp internal
-      have localCollision : ParticlePairCollisionAt epsilon
-          (definition514ProjectedComponentTrajectory M Hprev ambientLabels part
-            componentLabels certificate.trajectory)
-          (regular.strictPastCollisionTime index) localPair := by
-        apply (definition514ProjectedComponentParticlePairCollisionAt_iff M Hprev context
-          ambientLabels z0 certificate part componentLabels
-          (regular.strictPastCollisionTime index) localPair).mpr
-        rw [pairEq]
-        exact regular.strictPastCollisionPair_spec index
-      apply List.mem_map.mpr
-      refine ⟨((regular.strictPastCollisionTime index : ℝ), localPair), ?_, ?_⟩
-      · exact (strictTimedWord_mem_iff projected
-          (regular.strictPastCollisionTime index) localPair).mpr
-            ⟨(regular.strictPastCollisionTime_spec index).2, localCollision⟩
-      · exact Prod.ext rfl pairEq
+            ambientLabels part componentLabels))) :=
+  definition514ProjectedStrictTimedWord_eq_filter_of_regular M Hprev ambientLabels
+    certificate part componentLabels regular
+    (definition514ProjectedComponent_regularTrajectoryOn M Hprev context
+      ambientLabels z0 certificate part componentLabels regular)
 
 end
 
