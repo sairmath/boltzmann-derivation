@@ -7,6 +7,43 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C489 starts from verified bdd8c8f, after BOTH confirmed old worker
+deliveries were independently merged. Three modules now construct actual
+Definition-5.14 owners from the genuine creation trace and retained
+restriction, and identify BOTH original AL-prime endpoint owners.
+Physical-label injectivity derives the literal restriction/trace line map;
+no extra component-alignment premise is supplied.
+
+The RECOMPUTED generic local AL-prime carrier is now equivalent to the
+original actual owner fiber, retaining each original possible overlap.
+The actual original and constructed-local selected regimes normalize
+from Case-1 smallness. Per-owner and full products keep the SAME original
+ambient factors. Twenty-four public declarations and exact source hashes
+are frozen in the C489 ledgers; all scratch/complete-current-main union
+strict runs and full-source independent reviews passed. Final production,
+immutable-packet and full-gate receipts belong to the commit.
+
+The none-tagged region may include discarded rootless original components;
+their AL-prime vanishes, but the REGION is not the physical retained
+residual molecule. Full boundary/link/locality remain supplied.
+No physical pair/order adapter, factor naturality or operator factorization
+is claimed. All original retained root labels remain P intersect [s].
+
+Next prove local-volume AE complement independence for the existing total
+PAPER component-coordinate multiplier by measure-preserving splitting
+and product-AE slicing, never by a fixed-complement AE pullback.
+C1484 is separately owned ignored next-cycle work, excluded here.
+
+The user confirmed that the later event-phase and physical restriction
+adapter proposals were not delivered by workers 2/3. The old dbbb5b0 and
+050b05d tasks are merged; their existing Alexander input/context stays
+explicit. Preserve all external worktrees, Section 11/12, Fable and the
+protected work-split change. P5.16, weighted (5.88), the general Case-2,
+BFK/initial-reflection boundaries and Theorem 1 remain open.
+Same ten-minute heartbeat; no push, branch deletion, reset or new automation.
+
+## Historical integration frontier: confirmed worker deliveries (2026-09-16)
+
 The user confirmed that dbbb5b0 and 050b05d are the latest OLD worker
 deliveries. The newer event incoming/outgoing and physical restriction
 edge/order/pair proposals were not received in the delivering conversation;

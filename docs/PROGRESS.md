@@ -37287,6 +37287,134 @@ Exact public declarations (registered once in each registry):
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_symm_mk`
 - `Boltzmann.HardSphere.definition514AnyRootMarkedExactFClassFiberEquiv_eligible_iff`
 
+## CYCLE 489: actual component owners and recomputed local AL-prime products (2026-09-16)
+
+Base: `bdd8c8fc3956edb4f71baaabe1bb9d54cdce7a62`, after the two independently
+verified worker merges. C488's generic component/owner products are already
+proved; this checkpoint supplies their actual physical owner correspondence,
+not another copy of those generic results.
+
+Source: COMPLETE Definition 5.7 / Proposition 5.10, printed pages 41--47,
+especially (5.14), (5.22), (5.29) and the component product on page 45;
+Definition 5.14 / Remark 5.15 on page 49 and the COMPLETE Proposition 5.16
+context on pages 49--54, especially proof part 2 and Figure 10 on pages
+51--52, (5.58)--(5.61). The complete context was reread; PDF-skill visual
+inspection of page 52 keeps the single-root and residual partition separate
+from the earlier discarded component. Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+C1481 constructs the actual Definition-5.14 owner of an ORIGINAL graphAt-F
+component, through the genuine creation trace and actual retained
+complete-component restriction. Case-1 regularity derives the retained
+molecule's qualification. Exact component, deleted-cluster and particle-line
+readers retain the same decoded objects, including atom-free lines.
+The final canonical-source consumer uses the existing constructed split:
+no extra restriction-existence, initial-link or component-alignment premise.
+
+C1482 consumes the EXISTING full regular physical split/retained-boundary
+link. Its supplied retained-molecule equality identifies the dependent
+single-root carrier. Injectivity of the ORIGINAL physical labels forces
+the boundary line embedding to equal the actual restriction inverse followed
+by creation-trace ancestry. The existing source-edge-on-line property then
+proves actual graph ownership of every retained endpoint. BOTH original
+AL-prime endpoint readers recover the same stored actual owner. No raw
+serial-edge-position identity or arbitrary original-edge equality is inferred.
+
+C1483 proves that internal membership in a complete-component owner region
+is equivalent to that actual stored owner for each ORIGINAL AL-prime edge.
+It constructs an exact equivalence between the RECOMPUTED generic local
+AL-prime carrier and the original physical owner fiber, with literal
+PossibleOverlap identity in both directions. Original selected-regime
+normalization and the selected regime of the CONSTRUCTED local selection
+forest follow from genuine Case-1 smallness. The local carrier retains
+ALL internal potential edges, the same capacity and all retained original
+roots. Per-owner and complete finite products then transport the SAME
+original ambient factor along this explicit equivalence.
+
+Important distinction: the neutral none owner region may ALSO contain
+discarded rootless original F components. Their local AL-prime contribution
+vanishes, so the carrier/product theorem is valid, but this region is NOT
+identified with only the physical retained residual molecule. Empty owners,
+disconnected regions and atom-free lines add no nonemptiness or surjectivity
+hypothesis. The full boundary/link/locality remain supplied; these theorems
+do not construct their existence, prove physical factor naturality, or
+identify independently reconstructed physical pair/order data.
+
+Frozen inventory: THREE modules, 709 lines / 39268 bytes, TWENTY-FOUR
+public declarations (SIX definitions, EIGHTEEN theorems), TWO private
+theorems. C1481 is byte-identical to final scratch; C1482/C1483 differ only
+by their single import retargeting from the prior scratch to production.
+
+| Module in Boltzmann/HardSphere | Lines / bytes | SHA256 |
+| --- | --- | --- |
+| RootedPenroseActualComponentOwner.lean | 272 / 15230 | be3003e1482cf802c3cccd8ed6288400b5f934f8caac0d2ab494d8a32637fe7c |
+| RootedPenroseLinkedAllowedOwner.lean | 220 / 12272 | 9b735057c07b2444be6c2a83875915937bef0c3019211c5c742748f908497ec1 |
+| RootedPenroseLinkedOwnerProduct.lean | 217 / 11766 | d810cd75bd7b2249fc9138f43f7ee3bd8f0d89faac010d66637e8637a91a870f |
+
+Exact public declarations, registered once in source order in both
+`blueprint/lean_decls` and `scripts/AxiomAudit.lean`:
+
+- `Boltzmann.HardSphere.definition514ActualComponentOwner`
+- `Boltzmann.HardSphere.definition514ActualComponentOwner_eq_iff`
+- `Boltzmann.HardSphere.Definition510Equation525526PhysicalSplitBoundary.retainedOwnerMolecule`
+- `Boltzmann.HardSphere.Definition510Equation525526PhysicalSplitBoundary.actualGraphComponentOwner`
+- `Boltzmann.HardSphere.Definition510Equation525526PhysicalSplitBoundary.actualGraphComponentOwner_retainedComponent`
+- `Boltzmann.HardSphere.Definition510Equation525526PhysicalSplitBoundary.actualGraphComponentOwner_retainedComponent_eq_iff`
+- `Boltzmann.HardSphere.Definition510Equation525526PhysicalSplitBoundary.actualGraphComponentOwner_eq_none_of_not_retained`
+- `Boltzmann.HardSphere.Definition510Equation525526PhysicalSplitBoundary.actualGraphComponentOwner_retainedCluster_eq_iff`
+- `Boltzmann.HardSphere.Definition510Equation525526PhysicalSplitBoundary.actualGraphComponentOwner_retainedLine_eq_iff`
+- `Boltzmann.HardSphere.definition510CanonicalGraphComponentOwner`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.retainedOwnerMolecule_eq`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.lineEmbedding_eq_actualTrace`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.graphComponentOwner`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.graphComponentOwner_sourceDeletedEdge`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.graphComponentOwner_allowedPrime_first`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.graphComponentOwner_allowedPrime_second`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.allowedPrime_internal_ownedComponentRegion_iff`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.ownerPenroseAllowedPrime_eq_selectedRegime`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.mem_ownerPenroseAllowedPrime_iff_original`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.ownerAllowedPrimeIndexEquiv`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.ownerAllowedPrimeIndexEquiv_apply_val`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.ownerAllowedPrimeIndexEquiv_symm_apply_val`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.allowedPrimeOwnerMultiplier_eq_localOwnerProduct`
+- `Boltzmann.HardSphere.Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink.allowedPrimeNoninteractionMultiplier_eq_localOwnerProduct`
+
+Verification: final C1481 ROOT27531, C1482 ROOT44126, repaired C1483
+ROOT70849 and the complete CURRENT-main/three-scratch union ROOT28352
+were ACTUALLY reaped exit 0 with empty logs. Earlier C1481 errors concerned
+selector layout; earlier C1483 ROOT87840 exited 1 because numeric projections
+inside local notation failed quotation prechecking. Explicit Sigma
+projections and the normal Classical instance scope repaired C1483 without
+changing any theorem or proof body, and without disabling that check.
+Independent complete-source/API QA passed all three final files.
+Production strict compilation includes all three new modules, the umbrella
+and changed axiom-audit file, with trust zero, warnings as errors and
+autoImplicit false at default resources. The immutable-packet audit and
+full stable-index gates must pass before commit; final actual receipts and
+log hashes belong to the commit. No verified source/doc bytes change afterward.
+
+Next remove an independent measure-side dependency: descend the EXISTING
+total PAPER component-coordinate complement-independence theorem from
+ambient-source AE to the literal local-subset volume, using the genuine
+measure-preserving split, product-AE slicing and nonzero complementary
+volume. Do not pull an ambient AE statement through a fixed-complement
+section. C1484 is separately owned ignored next-cycle work, NOT integrated
+or claimed proved by this checkpoint.
+
+Physical component-restriction edge order/position and canonical-pair
+transport remain a separate proposed task; the user confirmed that neither
+it nor the proposed incoming/outgoing full-state event-mark task was part
+of either completed worker delivery. The old dbbb5b0 and 050b05d results
+are now merged, not pending. Preserve Section 11/12, Claude Cutting, Fable,
+all external worktrees and the protected 41-line work-split change.
+
+Full physical (5.14)/(5.59), P5.16, weighted (5.88), general Case-2 locality,
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1
+remain open. Local roots stay P intersect [s], not compressed initial labels.
+An initial AE multiplier equality is not automatically an original-output
+fiber identity. The existing ten-minute heartbeat is unchanged. No push,
+branch deletion, reset or external-worker integration in this checkpoint.
+
 ## Worker integration: physical E relabel covariance and original fibers (2026-09-16)
 
 Confirmed delivery `050b05d3cfe6abb72399c74c41573d68e1ba399d` is integrated
