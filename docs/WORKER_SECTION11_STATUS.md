@@ -1,6 +1,57 @@
 # Section 11 worker status
 
-## Current status: Model II actual bridge verified; original 11.24 open (checkpoint 067)
+## Current status: Model II/III source endpoints pending full verification; original 11.24 open (checkpoint 068)
+
+### Checkpoint 068: exact-F and empty H0 on the same actual executions
+
+The two new labeled-source theorems apply the already verified Model II and
+III complete actual endpoints. Each unpacks the previous endpoint once and
+retains exactly its runs, action encodings, outputs, readers and count bounds.
+The common original support and Definition 9.4 witness order are unchanged.
+Model II still executes lower DOWN followed by the saved upper 3COMPUP;
+Model III keeps its original two-connection algorithm.
+
+The source hypotheses are exact F, with its explicit original-line lifespan
+condition, and empty canonical H0. Existing source results derive no empty
+input edges and zero input links. No-empty supplies the previous complete
+endpoint's input premise. Actual link maps preserve zero links through the
+initial D cut and both Model II branches, or through the entire Model III
+execution. Every actual elementary output and each terminal remainder
+therefore has zero links, in addition to the previously established native
+complete-component and no-empty conclusions.
+
+The original model hypotheses, including NoTwo, and original uniform goodness
+remain explicit. Exact F does not manufacture them. The rho parameter is
+still the model's displayed parameter; these source wrappers do not identify
+it automatically with physical Definition 7.1 rho. There is no new upper-
+incidence assumption, new executor, inverse edge reader or cardinality-based
+map. General Proposition 10.4 and original Proposition 11.24 remain open.
+
+### Checkpoint 068 validation status
+
+Both new production files passed `--trust=0 -DwarningAsError=true
+-DautoImplicit=false` with zero diagnostics. The two public declarations
+are appended to both registries, preserving previous contents as prefixes.
+The full Toy inventory contains 516 modules and 2580 public names. The
+cumulative strict record covers 127 files and 470 names; all source and
+zero-diagnostic log hashes were rechecked. Independent source reviews passed
+on the final hashes. Full project verification is pending on the frozen
+integration commit.
+
+### Next operation work
+
+The next small numerical step is literal weighted (11.1) on the same actual
+output lists. Existing Four/good-ThirtyThree counts already provide all
+needed two-layer bounds. Use the existing `initialLinkUpsilon d`, retain
+finite offsets, and make the original large-rho and small-component-ratio
+regimes explicit. Bind model rho to Definition 7.1 rho explicitly when
+claiming that physical source parameter. The checkpoint packet contains a
+read-only source/API plan with sufficient finite thresholds; it is not yet
+a proof. The unrestricted multilayer step still needs the original 11.24
+coefficient-one lower bound, which these source wrappers do not address.
+
+
+## Verified checkpoint 067: Model II actual bridge; original 11.24 open
 
 ### Checkpoint 067: same initial cut, actual lower DOWN and saved upper 3COMPUP
 
@@ -2776,7 +2827,7 @@ The latest local phases are below; `commits.txt` contains the full sequence.
 
 ## Source and explicit public declaration inventory
 
-The 514 production modules below declare 2578 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
+The 516 production modules below declare 2580 explicit public Lean names. Each name is present in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. Private implementation helpers, generated recursors, and generated structure projections are not additional explicit source declarations.
 
 ### ToyAffineCrossing.lean
 
@@ -3624,6 +3675,14 @@ Boltzmann.Molecule.MoleculeData.toyCutModelII_exists_complete_actual
 Boltzmann.Molecule.MoleculeData.toyCutModelII_actual_good_outputs
 ```
 
+### ToyCutModelIIISource.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutModelIIISource.lean) | SHA256: `29bbb1969cdf0f198c1b9d379754558bec825f5d662e027a9895200c6d81da72`
+
+```text
+Boltzmann.Molecule.LabeledMolecule.toyCutModelIII_exists_complete_actual
+```
+
 ### ToyCutModelIIInitial.lean
 
 [Source](../Boltzmann/Molecule/Cutting/ToyCutModelIIInitial.lean) | SHA256: `40b9f7d1be1c46e378f6e7e9a61faa9148fd0ef6b47ad92617ee7e6d5ebf965e`
@@ -3640,6 +3699,14 @@ Boltzmann.Molecule.MoleculeData.toyCutModelIIUpperStateMap_atomLayer
 
 ```text
 Boltzmann.Molecule.RawIncidence.toyCutModelII_lower_actual
+```
+
+### ToyCutModelIISource.lean
+
+[Source](../Boltzmann/Molecule/Cutting/ToyCutModelIISource.lean) | SHA256: `8738f28e13142b81d27bfe75a44293d458b5723f1f17671c2aef65868caae7bd`
+
+```text
+Boltzmann.Molecule.LabeledMolecule.toyCutModelII_exists_complete_actual
 ```
 
 ### ToyCutModelIIUpper.lean
