@@ -1,6 +1,6 @@
 # Section 11 worker status
 
-## Current work: actual C-cut semantics (checkpoint 057 in progress)
+## Current work: actual C-cut semantics (checkpoint 057 verified)
 
 The current priority is the user-requested Definition 8.3 operation semantics.
 Commit `5157f43` constructs complete cut incidence with actual serial-component
@@ -11,8 +11,11 @@ All 19 production files in that commit passed `--trust=0`,
 The strict manifest SHA256 is
 `a726b467b9cf6f62dc81cc49e011be29f31d37c43135bb3e6a5e63909ef53e88`.
 The full verification from checkpoint 053 does not cover this synchronized
-main or the new cut construction; checkpoint 057 integration and full
-verification are still pending.
+main or the new cut construction. Checkpoint 057 now passed every stage of
+`bash scripts/verify.sh` on `c7509db8aec85dec95be3e6a3c6345a3faf58722`.
+Full log SHA256: `7858753974216f8c261d96035a0b802034d3109aca1c6e357a586331ebc10128`.
+Elapsed time: 3990.771 seconds. The audit checked 17773
+public declarations and found only the permitted standard Lean axioms.
 
 Residual-only two-cut construction and its original atom/port/edge/layer
 maps are now proved, including exact whole-output elementary, four and
@@ -60,7 +63,9 @@ Macro/state strict manifest SHA256:
 Both public registries retain the synchronized main contents as an exact
 prefix and append the 290 new names; the generated umbrella has
 2748 imports. The complete Toy inventory is 436 modules / 2400 explicit
-public declarations. Full checkpoint 057 verification is pending below.
+public declarations. Full checkpoint 057 verification passed all ten stages
+on the frozen integration commit identified above. The next Model I batch
+is strictly compiled in off-repository drafts and awaits production integration.
 
 The other two open items remain separate: general Proposition 10.4 and its
 explicit `NoTwoOvSegments` premise, and Proposition 11.24's original
