@@ -1,6 +1,6 @@
 # Section 11 worker status
 
-## Current work: actual Model I plus and UP replay (checkpoint 059)
+## Current work: actual Model I plus and UP replay (checkpoint 059 verified)
 
 The user-requested single-cut, residual-only two-cut, and Model I bridge was
 verified in checkpoints 057--058. The actual line carrier consists of serial
@@ -73,9 +73,13 @@ new production files and 344 explicit public declarations.
 
 The local `section11-toy-verification/checkpoint-059` packet contains exact
 source/declaration inventories, compilation records and semantic reviews.
-The full verification result will be recorded here after the frozen
-integration commit passes all ten stages. Previous verification logs do not
-cover these new source files.
+Checkpoint 059 full `scripts/verify.sh`: all ten stages passed on
+`3eeb192fd2690117da93695e64203b41ffcb3dd2`.
+Full log SHA256: `3c92cc25aceb43a2a9d1c7196485ef7ef1fea2c471a33b9db807308ca001f67b`.
+Elapsed time: 131.008 seconds. The axiom audit checked 17827
+public declarations and found only Classical.choice, Quot.sound and propext;
+the blueprint checked 19980 declarations. The umbrella contains 2780 imports.
+Only this verification record is changed after the frozen production check.
 
 ### Remaining scope and autonomous continuation
 
