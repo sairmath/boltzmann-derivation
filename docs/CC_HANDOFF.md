@@ -7,6 +7,34 @@ audit trail.
 
 ## Current operational frontier (2026-09-16)
 
+C494 starts from verified C493 `a8bc4db`. Nine modules prove actual
+parent/discovery/rank/selection transport, exact powerset and SelectionForest
+equivalences, all six forbidden clauses and actual AL/AL-prime carrier
+equalities under the SAME primitive CarrierIso. All target roots, vertices,
+edge competitors and range inputs are covered by genuine equivalences.
+The actual target algorithms and regions remain independently defined.
+
+The Case-2 boundary retains the exact mapped root, last cluster and parent,
+unchanged layer/rank/capacity and original 2 <= Lambda. All-root renaming is
+NOT component deletion; general Case-2 restriction locality remains open.
+Zero-capacity results compare existing definitions only.
+
+Sixty-two public declarations and exact source hashes are frozen in the
+three ledgers. Individual strict checks, the current-main union axiom
+audit and independent full-source QA passed; production/full-gate receipts
+are recorded in this checkpoint after actual completion.
+
+Next prove actual boundary/regime uniqueness to identify independently
+chosen selectionForestRegime witnesses, then instantiate at the physical
+CarrierIso. Current AL-prime transport uses the TRANSPORTED regime, not
+an unproved equality of chosen certificates. C1504 is an excluded next
+draft. Physical factors/operators, P5.16, weighted (5.88), BFK/initial
+reflection and Theorem 1 remain open; original physical inputs stay explicit.
+Keep the protected work-split edit and worker worktrees untouched.
+Same active ten-minute heartbeat, local checkpoint only, no new push.
+
+## Historical operational frontier: C493 (2026-09-16)
+
 C493 starts from verified C492 `28c760f`. Four modules give the primitive
 ordered CarrierIso, its ACTUAL physical restriction constructor, exact
 graphAt and root-component fibers, leader/stopping-root predicates and
