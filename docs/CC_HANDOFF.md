@@ -7,6 +7,39 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C499 starts from verified C498 `495d478`. Actual sparse owner geometry
+now includes a literal sourceDeletedEdge lift, selected-O equivalence onto
+the ACTUAL independently computed physical local forest, its full unordered
+source-pair law, fixed-part AL-prime potential pairs with BOTH source-edge
+equations, and an inherited-label line embedding with its exact on-line law.
+
+The full dependent owner-and-pair Sigma equality preserves the entire
+potential-pair record and canonical reconstruction family. It is NOT
+inferred from the possibly noninjective source map. Atom-free lines and
+the exact rooted residual region remain included without renumbering.
+
+For an ORIGINAL AL-prime index, both complete actual local cluster events
+now construct a FULL genuine context, with the same dynamics and ambient
+datum; existence iff both events is proved. Next transport that constructor
+to the FIXED physical local-index pair and use its intrinsic actual factor.
+Ignored C1530/C1532 drafts are outside this checkpoint.
+
+Twenty public declarations and exact hashes are frozen in the three ledgers.
+Six final strict scratches/current-main union and independent semantic QA
+passed; production/full-gate receipts follow actual completion. The supplied
+physical split link/original boundary remain explicit, locality unused;
+this is not a complete independently constructed local boundary.
+
+The independent next semantic route is exact strict TIMED unordered
+collision-word restriction to actual projected components, not merely
+length/output agreement or a graph-of-selected-view oracle. Associated
+restriction closure/local well-definedness, certified overlap order,
+(5.14)/(5.59), general Case 2, P5.16, weighted (5.88), BFK/initial reflection
+and Theorem 1 remain open. Preserve protected edits and external worktrees.
+Same active ten-minute heartbeat; local checkpoints only, no new push.
+
+## Historical operational frontier: C498 (2026-09-17)
+
 C498 starts from verified C497 `56d85ff`. Actual physical local forests
 and their independently chosen AL-prime now map to the exact original owner
 fibers, with a genuine index equivalence and BOTH oriented raw edges intact.
