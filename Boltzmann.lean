@@ -1748,6 +1748,7 @@ import Boltzmann.Molecule.AllLineAtomPrefixSubmoleculeRealization
 import Boltzmann.Molecule.AllLineAtomPrefixTraversal
 import Boltzmann.Molecule.AllLineAtomPrefixTraversalCoverage
 import Boltzmann.Molecule.AllLineAtomPrefixValence
+import Boltzmann.Molecule.AllODeletionLocalClockCoordinates
 import Boltzmann.Molecule.AllODeletionNormalForm
 import Boltzmann.Molecule.AllODeletionSourceIsoTransport
 import Boltzmann.Molecule.AllParticleLineLifespanCoverage
@@ -2241,6 +2242,7 @@ import Boltzmann.Molecule.Cutting.ToyUpCount
 import Boltzmann.Molecule.Cutting.ToyUpCriterion
 import Boltzmann.Molecule.Cutting.ToyUpSigma
 import Boltzmann.Molecule.Cutting.Up
+import Boltzmann.Molecule.Definition317CausalAtomDecoder
 import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.Definition320AtomFreeClusterPremiseFreeObstruction
 import Boltzmann.Molecule.Definition320AtomFreeFixedRootFiberObstruction
@@ -2259,6 +2261,8 @@ import Boltzmann.Molecule.Definition73ActualReductionTopNullAvoidance
 import Boltzmann.Molecule.Definition73ActualReductionTrajectoryUniqueness
 import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
 import Boltzmann.Molecule.Definition73AllODeletionAssembledTrajectory
+import Boltzmann.Molecule.Definition73AllODeletionOriginalParticleCandidate
+import Boltzmann.Molecule.Definition73AllODeletionPrescribedCandidate
 import Boltzmann.Molecule.Definition73AllODeletionStateTransport
 import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionRegularity
 import Boltzmann.Molecule.Definition73AlmostEverywhereActualReductionTimeDomain
@@ -2507,6 +2511,7 @@ import Boltzmann.Molecule.Definition73ResidualDiracJointAssembly
 import Boltzmann.Molecule.Definition73ResidualDiracRawBoundary
 import Boltzmann.Molecule.Definition73ResidualDiracTimeEventMass
 import Boltzmann.Molecule.Definition73ResidualDiracTimeRestriction
+import Boltzmann.Molecule.Definition73RetainedLayerTimeCriterion
 import Boltzmann.Molecule.Definition73ReversedFluxSurfaceBound
 import Boltzmann.Molecule.Definition73ScheduledContactSupport
 import Boltzmann.Molecule.Definition73ScheduledFixedRawBridge
@@ -2604,6 +2609,7 @@ import Boltzmann.Molecule.DisjointUnionRestrictedPhysicalRecovery
 import Boltzmann.Molecule.EdgeEquivOfPortKernel
 import Boltzmann.Molecule.EdgeOrder
 import Boltzmann.Molecule.EmptyLineMolecule
+import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
 import Boltzmann.Molecule.Equation588AdjacentEndNaturality
 import Boltzmann.Molecule.Equation588AdjacentInterface
 import Boltzmann.Molecule.Equation588AdjacentInterfaceNaturality
