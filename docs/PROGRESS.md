@@ -37466,6 +37466,171 @@ ledger sections; the protected work-split edit stayed excluded. These
 three receipt-only replacements are the sole post-freeze packet changes.
 Local checkpoint only; no push and no paper-level closure claim.
 
+## CYCLE 506: original mixed-atom component domains, fluxes and coordinates (2026-09-17)
+
+Base: verified C505 `c436ae3bf164a064a0783fa1b6f746bbe43b9146`.
+Seven modules move from the actual C-only word to the ORIGINAL molecule's
+mixed C/O component restrictions. No collision-word identification is used.
+
+Source: Definitions 3.1--3.8, pages 25--28; Definition 5.14 /
+Remark 5.15 and the component decomposition used in Proposition 5.16,
+pages 49--53; complete Definition 7.3 / Remark 7.4 and Proposition 7.5
+statement context, pages 64--65. Root freshly reread the latter complete
+definitions, all four associated-variable clauses and surrounding remarks,
+including the strict (7.5) endpoints and the fixed-end distinction in (7.6).
+Locked PDF SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+ComponentRestrictionBranchPresentation decodes ANY genuine target four-port
+presentation through the exact inverse port map. Full source-side fibers
+are exhaustive because every port at a retained atom is retained. Atom,
+edge, side and line maps preserve BOTH serial pairs. The arbitrary-state
+pullback uses the SAME literal inverse raw-edge and atom values. Both
+incoming and outgoing phase pairs commute with that derived presentation.
+
+ComponentRestrictionContactCovariance allows independent genuine source
+presentations, using direct agreement or a simultaneous two-branch swap.
+The original atom-kind map preserves C OR O serial output. Exact regular
+contact is equivalent at any real test diameter on arbitrary states.
+Printed incoming flux and genuine radial factors are SEPARATELY invariant;
+no off-contact identification of the two factors is asserted.
+
+ComponentRestrictionTimeDomain characterizes the exact target strict real
+domain by ALL retained original layer bounds and parent inequalities.
+Layer arithmetic is the real cast followed by subtraction of one, NOT
+truncated natural subtraction. Both endpoints are strict; children precede
+parents. The whole source domain restricts, with no false converse for
+omitted source components.
+
+Definition514AssociatedTimeDomainFactorization proves the ORIGINAL domain
+iff EVERY actual residual/single-root part's literal pullback lies in its
+domain. Actual owner coverage recovers each original atom. The proved
+parent-retention iff puts BOTH endpoints of every original parent bond
+in the same actual part, so no cross-part condition is silently dropped.
+No independent partition hypothesis or physical-dynamics premise is added.
+
+Definition514AssociatedFluxFactorization proves the complete original
+incoming-factor product and, separately, the radial-factor product equal
+the products over ALL actual parts. C/O atoms are partitioned exactly once
+by the existing actual atom Sigma equivalence. TERMWISE covariance is
+proved before prod_comp/prod_sigma reindexing; no termwise consequence is
+inferred from an aggregate identity. Empty atom products equal one.
+
+Definition514AssociatedRegularDomainFactorization proves the conjunction
+of ALL original strict regular-contact conditions iff the conjunction on
+all actual parts, using actual atom-Sigma surjectivity for the reverse.
+It then combines this with the exact strict time-domain iff. Independent
+genuine presentations, arbitrary states and real test diameters remain.
+This is a POINTWISE regular-locus result, not a claim that all actual
+physical trajectories are nongrazing or that contact support fixes mass.
+
+Definition514AssociatedStateCoordinates constructs a genuine measurable
+equivalence from original all-edge/real-time states to the family of states
+on all actual parts. Actual edge/atom Sigma equivalences, coordinate
+currying and product rearrangement are explicit. Its forward reader is
+the SAME literal inverse-edge/atom pullback. Empty-line edges, empty parts
+and fixed-end phases are retained. This is the ALL-EDGE reader carrier,
+not an unproved star-edge integration chart or measure-preserving claim.
+
+Exact final production sources:
+
+- `Boltzmann/Molecule/ComponentRestrictionBranchPresentation.lean`: 191 lines / 10651 bytes.
+  SHA256 `cf7a0ffd922e836723a8ac121164443283dc6bf99b4213bc316a1ef51231dffc`.
+- `Boltzmann/Molecule/ComponentRestrictionContactCovariance.lean`: 117 lines / 6327 bytes.
+  SHA256 `06b3cfd87816be223d9d7aa994d71cfcd4c1a44f390acd53806ff62263efa3b8`.
+- `Boltzmann/Molecule/ComponentRestrictionTimeDomain.lean`: 83 lines / 4303 bytes.
+  SHA256 `a20d175057bdf19d44f186a9fda8feb043d0b2c4ffe589635950d6e4ae6b419e`.
+- `Boltzmann/HardSphere/Definition514AssociatedTimeDomainFactorization.lean`: 75 lines / 3777 bytes.
+  SHA256 `a73fdf4d88de6888cf6b0d8fc0159ae116511c2c2d6133401c3afd7ff9c28c3c`.
+- `Boltzmann/HardSphere/Definition514AssociatedFluxFactorization.lean`: 138 lines / 7077 bytes.
+  SHA256 `f7d7b0213afd3134e2c1ad8a9fa6292bb4d93166c10d31580e8cb9355e811b9e`.
+- `Boltzmann/HardSphere/Definition514AssociatedRegularDomainFactorization.lean`: 94 lines / 4849 bytes.
+  SHA256 `ab054d3f1d6c5d27c97908ba421ba87cfb36fde4a604ba474bc0143f55ae415f`.
+- `Boltzmann/HardSphere/Definition514AssociatedStateCoordinates.lean`: 105 lines / 4953 bytes.
+  SHA256 `5eeef4a0665b66e432688c948e2d67ad91501c76473cc23e8b25b432c7fe48d0`.
+
+Total: 803 lines / 41937 bytes, 16 public declarations (3 definitions,
+13 theorems), and eight private helpers (1 definition, 7 theorems).
+BranchPresentation and TimeDomain are BYTE-IDENTICAL to final scratches;
+the other five change ONLY scratch imports to the exact production modules.
+Their final scratch SHA256 values, in packet order, are:
+`8d600ff92b443c691aaef9c81b6649b2aa376544041192c611f884b691bef76b`,
+`53f378499a16b8b3f38b07678f7ab09d70ec247ebcf0ec5352b9ba58e164c7ec`,
+`335c27884968cd0ca4a9895d07da95029be823defe15b50003ad019598c30517`,
+`778fba5a81042af5e5150be19cce3e0cbba8c4bc5c9812d5a4b79007d180e261`,
+`c6f6161a4b81792f4ba2d4be192719710baefc0fb67f132b2dc4e87ca5f2c96f`.
+Exact public names appended once in source order to BOTH registries:
+
+- `Boltzmann.Molecule.ComponentRestrictionRealization.sourceAtomBranchPresentation`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.pullbackAllEdgeRealAssociatedState`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.sourceAtomBranchPresentation_incomingPhasePair`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.sourceAtomBranchPresentation_outgoingPhasePair`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.definition73RegularContactStateSet_pullback_iff`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.definition73IncomingFlux_pullback`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.definition73RadialFlux_pullback`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.pullbackRealAtomTimes_mem_realAssociatedTimeDomain_iff`
+- `Boltzmann.Molecule.ComponentRestrictionRealization.pullbackRealAtomTimes_mem_realAssociatedTimeDomain`
+- `Boltzmann.HardSphere.definition514RealAssociatedTimeDomain_iff_componentDomains`
+- `Boltzmann.HardSphere.definition514AssociatedIncomingFlux_prod_eq_components`
+- `Boltzmann.HardSphere.definition514AssociatedRadialFlux_prod_eq_components`
+- `Boltzmann.HardSphere.definition514AllRegularContact_iff_componentContacts`
+- `Boltzmann.HardSphere.definition514RegularTimeDomain_iff_componentRegularDomains`
+- `Boltzmann.HardSphere.definition514AssociatedStateMeasurableEquiv`
+- `Boltzmann.HardSphere.definition514AssociatedStateMeasurableEquiv_apply`
+
+All seven final scratches passed strict compilation with trust zero,
+warnings as errors, autoImplicit false and DEFAULT resources. C1563,
+C1564, C1566 and C1567 passed first within ROOT3508; that chain then failed
+on C1568's dependent presentation naming. Composing the exact atom-decoder
+equality under the WHOLE factor fixed both proofs; its second run passed
+within ROOT16625. That chain then failed on C1571's analogous dependent
+contact-predicate rewrite. Explicit typed predicate transport preserved
+the theorem and passed its second run within ROOT29957. That chain then
+failed only on C1570's generic Equiv coercions hiding from fun_prop.
+Exposing the SAME two measurable functions by change passed second
+ROOT15111. Three redundant sequencing sites in C1564 were removed before
+its first strict check. No statement, budget, linter or trust device was
+relaxed. Every proof-only change received reversible independent QA.
+
+Current C505 plus all seven final scratches passed FIRST union ROOT66430,
+actual exit zero. All 16 declarations use only permitted standard axioms;
+union-log SHA256
+`5286644aa9ae5f4db9f2ddd955dd2f08703b97be123664d45246d8dcc670031d`.
+Root full-source reads and independent semantic/direct-API QA cover every
+module; no failed trial is recorded as passed.
+
+Next: prove the actual fixed-bottom regular kernel's component product,
+using the proved exact zero/Dirac fiber formulas, the full state chart and
+a derived bottom-end chart. A contact-locus equivalence alone does NOT
+identify singular measures or their mass. Preserve all bottom/empty ends,
+zero fibers, arbitrary real diameter and the actual schedules.
+
+Independent local target-C oracle acceptance still is not a theorem of the
+abstract relation's internal uniqueness. Root inspected GoverningSoundness
+and the explicit restriction-closure interface: neither classifies arbitrary
+supplied oracle views. The outsideAmbient sentinel's structural restriction
+is not a universal semantic outside-every-component result. Do not replace
+the original supplied flow by a newly built one without a same-gate bridge.
+Full (5.14)/(5.59), general Case 2, P5.16, weighted (5.88),
+arbitrary-subcollection BFK, counted initial reflection and Theorem 1
+remain open. Protected edits and external worktrees stay untouched.
+Same active ten-minute heartbeat; local checkpoints only, no new push.
+
+C506 verification is complete. All seven production modules and the
+umbrella passed strict compilation with trust zero, warnings as errors and
+autoImplicit false (ROOT11710, actual exit zero; eight empty logs).
+Stable-index full verification ROOT77067 actually exited zero on frozen
+tree `9fbc7c3e124205fbc74c395527b2cfb533acc85e`: 11467 build jobs,
+2811 umbrella modules, 2812 trust-scanned files, 5851 internal import edges,
+18074 public axiom-audited declarations and 20227 blueprint declarations.
+English/link checks covered 26 English files, 389 documentation files and
+412 local links. The absent examples target was explicitly skipped, not
+counted as compiled. All ten verification stages passed. Full-gate log
+SHA256 `cd6fdf339988b4ee69c8f2b95ceec1808459aaf8737b62db68a81750e08f26fd`.
+Post-build strict umbrella ROOT19738 also actually exited zero with an
+empty log. Only the three ledger receipts change after the frozen gate.
+Local checkpoint only; no new push or paper-level closure claim.
+
 ## CYCLE 505: actual positive-band reduction squares and flux covariance (2026-09-17)
 
 Base: verified C504 `e398f5d0592b6bf631ebf58fe566085c8555a5f4`.
