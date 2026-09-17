@@ -1,6 +1,66 @@
 # Section 11 worker status
 
-## Current status: original Proposition 11.24 is blocked (checkpoint 061)
+## Current status: original Proposition 11.24 is blocked (checkpoint 062)
+
+### Checkpoint 062: author notes, endpoint semantics and parameter audit
+
+This checkpoint records a further source audit requested by the user. It
+does not add a production theorem or close the original coefficient-one
+bound. The production and full verification remain those of checkpoint 060.
+
+The author's [publication page](https://sites.lsa.umich.edu/zhani/publications/)
+links two supplementary notes. In
+[Toy model algorithm](https://sites.lsa.umich.edu/zhani/wp-content/uploads/sites/1199/2025/04/Toy_model_algorithm.pdf),
+Section 1.5.2, printed pages 15-16, step (4) repeats the at-least-rho-double-prime
+bond claim after defining the two layer sets. It supplies no additional
+argument giving an upper atom to a counted root continuation. In
+[Notes on the strategy and proof](https://sites.lsa.umich.edu/zhani/wp-content/uploads/sites/1199/2025/04/Notes_Boltzmann.pdf),
+printed pages 12-13 describe joining matching root particles and their
+trajectories. These explanatory notes do not supply a separate theorem
+eliminating the atom-free endpoint case. Neither note replaces the locked
+v3 definitions or the original counting carrier.
+
+The endpoint audit also checked Definition 3.10(1), printed page 28 of v3.
+For deletion of an O-atom, its serial-edge rule explicitly yields a free end
+when a neighboring atom is absent. This is supporting evidence for the
+endpoint distinction, not a theorem about the layer gluing operation itself.
+The construction on printed page 60 explicitly allows rooted empty ends;
+that passage concerns truncation errors and is not used as a regular-F
+membership proof. The actual native gluing keeps a lower top free end when
+all later occurrences are empty, while preserving the full lifespan through
+those occurrences. It does not create a cross bond without two atom endpoints.
+
+An independent quantifier audit found no mismatch between
+[the same-parameter source realization](../Boltzmann/Molecule/Cutting/ToyPathCandidateSourceRealization.lean#L41)
+and [the all-cross-bond deficit](../Boltzmann/Molecule/Cutting/ToyPathSelectedCrossDeficit.lean#L42).
+The latter accepts every lower-selection witness, including the witness
+returned by the former. The actual highest layer is 2; for fixed positive K
+and C-prime at least 1, choosing C at least max(2, K times C-prime squared)
+before choosing the size m respects the constant order. The original rho is
+2m+7, the root set has size 3, and the selected original count is 2m+4.
+The epsilon, layer width and goodness reader refer to that same candidate.
+The genuine-Q positivity conclusion still has explicit source-initial-value
+and positive-density premises; this checkpoint does not claim an
+unconditional construction of all source dependencies.
+
+The related positive argument is Proposition 12.15(3c), printed pages
+148-149: after excluding the set S1 of lines without upper atoms and then
+excluding unsupported partners, the proof obtains actual entry and exit
+bonds. Proposition 12.13, printed page 144, bounds the remaining upper
+absence by 2R plus the upper root count. Setting R to zero does not set that
+root count to zero. The same original-carrier loss is already explicit in
+[ToyLayerSelectedLoss](../Boltzmann/Molecule/Cutting/ToyLayerSelectedLoss.lean#L29).
+Section 13 uses the filtered lower bound for a cutting gain; it does not
+provide the missing exact compensation for the original count.
+
+Thus neither the supplemental source nor these narrower translation audits
+has supplied a new derivation of the original bound. The next necessary
+advance is a concrete original premise excluding the counted root tails,
+a demonstrated error in their translation, or a proof giving enough
+additional distinct original bonds to compensate for them. No upper-atom
+premise or counting loss has been inserted into the original target.
+
+### Checkpoint 061: original obstruction and proof scope
 
 The long-running goal is blocked on the original Proposition 11.24
 coefficient-one bound. The existing fifteen-minute automation remains active
