@@ -18384,3 +18384,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.toyCut_actual_good_outputs
 #print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.toyCut_outputs_goodThirtyThree
 #print axioms Boltzmann.Molecule.RawIncidence.ToyThreeCompRun.toyCut_outputs_shapes
+
+-- Section 11 Model II and III exact source inputs for the same actual outputs.
+#print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelIII_exists_complete_actual
+#print axioms Boltzmann.Molecule.LabeledMolecule.toyCutModelII_exists_complete_actual
