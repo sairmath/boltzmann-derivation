@@ -1,5 +1,38 @@
 # Statement review and freeze ledger
 
+## 2026-09-17: whole incoming histories and positive semantic witnesses
+
+After `5f4f66b`, the literal earlier-cut free continuation preserves the
+entire `[0,T]` history, not merely event data. It excludes the original
+terminal reflection while preserving all earlier times, ordered pairs and
+normals. Its finite strict incoming break set, complete admissibility and
+pointwise motion law construct an actual modified certificate whose rule
+equals the original strictly before `T` and is false at and after `T`.
+No certificate or equation is postulated for the freely continued path.
+
+For an actual concrete parsed-prescribed certificate, source `WellFormed`,
+`ell >= 1`, original `tau > 0` and literal closed terminal band, the SAME
+word and genuine event/piece/owner maps construct the existing prescribed
+reduction at `T` itself. The original normalized labels satisfy the canonical
+oriented-segment agreement. Full history equality fills the UNCHANGED
+`Definition43HistoryReductionWitness.positiveLayers` interface. This includes
+positive-band lower boundaries and an original terminal collision without
+extra finite-count, terminal-free, parse, reduction or oracle premises.
+
+All six new sources, the umbrella and complete axiom audit pass eight
+unchanged-byte actual-path trust-zero, warnings-as-errors, autoImplicit-false
+checks. Six individual real builds and exact-once registration of all 22
+public declarations pass. The unchanged complete gate exits zero in 430.516
+seconds with only the three permitted standard axioms. Exact signatures,
+source hashes and immutable logs are in the inventory and source record.
+
+This freezes only the stated actual-prescribed positive-band existence
+claim. Arbitrary-history C-molecule construction, the refuted zero-layer
+first-band oracle, uniqueness of layer/link choices, printed governing-rule
+identity and atom-count interpretation remain separate OPEN obligations.
+Original dimension, positive diameter, line paths, parent acyclicity,
+particle identities and actual maximality are not weakened.
+
 ## 2026-09-17: exact earlier incoming cuts and same-band reductions
 
 After `7d3be9c`, a finite STRICT collision carrier before `T` constructs

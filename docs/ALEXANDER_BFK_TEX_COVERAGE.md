@@ -43,6 +43,33 @@ truncated source correspondence still prevents full supplied-TeX completion.
 
 ## Active implementation sequence
 
+After pushed checkpoint `5f4f66b`, the full incoming-history obstruction is
+removed for actual parsed-prescribed trajectories in every positive band.
+An explicit free continuation preserves the WHOLE original `[0,T]` history,
+including its incoming value at a possible terminal collision, and has
+exactly the strict past event carrier. All admissibility and pointwise
+motion fields of its modified certificate are constructed. Its rule is the
+original one strictly before `T` and false afterwards; satisfaction of the
+original future rule is not asserted. Source physical labels agree with
+the genuine maximal-piece equivalence, so the existing positive
+`Definition43HistoryReductionWitness` is inhabited at `T` itself. The exact
+capstone is `parsedPrescribed_exists_positiveHistoryWitness` and retains
+source `WellFormed`, an actual concrete prescribed certificate, `ell >= 1`,
+the original `tau > 0` and literal closed band. It needs neither a free
+terminal nor strict lower-band inequality. Finite carriers, actual word,
+source parse, reduction and label agreement are all derived.
+
+The six modules and both integration targets pass eight unchanged-byte
+actual-path trust-zero/warnings-as-errors/autoImplicit-false checks. Six
+individual real builds and exact-once registration of all 22 new declarations
+pass. The unchanged full gate exits zero in 430.516 seconds. The source/
+handoff record links the exact signatures, hashes and immutable evidence.
+
+Arbitrary incoming source-molecule construction, the refuted zero-layer
+first-band oracle, printed-rule identity and atom-count semantics remain
+OPEN. The ordinary closed-null consumer remains proved. Earlier checkpoint
+paragraphs below are historical, including their then-open endpoint gap.
+
 After pushed checkpoint `7d3be9c`, the exact INCOMING event carrier at `T`
 is represented at a constructed EARLIER collision-free closed cut `U < T`,
 above any specified lower bound. This excludes a collision at `T`, unlike
