@@ -60,6 +60,25 @@ a demonstrated error in their translation, or a proof giving enough
 additional distinct original bonds to compensate for them. No upper-atom
 premise or counting loss has been inserted into the original target.
 
+### Follow-up audit: component carriers in Proposition 10.4(7)
+
+The proposed reinterpretation of (7) using every complete line component
+and requiring an atom intersection has been rejected. Definition 3.1(1a),
+printed page 25, defines each layer as its atom set. The proof of (7),
+printed page 97, identifies it with Definition 3.20(1b). Proposition 12.3,
+proof part 1 on printed page 130, separately counts atom components and
+empty ends and proves `numberOfComponents + numberOfEmptyEnds <= |H|`.
+It explicitly applies (7) to empty lines through the root alternative.
+Thus (7) does not exclude atom-free root continuations.
+
+The code preserves this distinction: `LayerComponent` in Definition320 is
+an atom-component carrier, whereas `ExactLayerComponent` also has owners
+for empty occurring lines. Every complete owner contains a root line, but
+an empty owner need not contain an atom. Requiring an atom intersection
+for every complete owner would add an empty-line exclusion assumption,
+and cannot be used to close the original Proposition 11.24. No production
+interface has been strengthened on this basis.
+
 ### Checkpoint 061: original obstruction and proof scope
 
 The long-running goal is blocked on the original Proposition 11.24
