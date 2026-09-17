@@ -10,6 +10,89 @@ operators, integral preservation and cluster constraints. Historical
 narrow-scope closure below remains a verified partial result only.
 The full supplied-TeX objective is OPEN, and its heartbeat is active.
 
+The latest user instruction requires every Alexander input needed by the
+Boltzmann paper, including its actual consumer interfaces. The old narrowed
+scope's exclusion of `OriginalHardSphereRegularityInput` is superseded for
+this acceptance test. A fresh read of locked page 4 confirms Proposition
+1.2 explicitly requires a closed null exceptional set. The constructed
+ordinary all-real-time flow and genuine collision-quotient results remain
+valid; they do NOT by themselves inhabit the legacy closed-null-set input.
+That exact remaining consumer obligation is now explicit in the coverage
+ledger, alongside the prescribed/truncated source-semantic obligations.
+No closure claim or interface weakening follows from this audit.
+
+### Source component gates determined by physical reductions after `8666044`
+
+The positive-band observation completion is committed and pushed as
+`8666044001ab67c55228860a3580db09952b6c29`, with author and committer both
+`sairmath <math@sair.foundation>`. The next bridge compares the EXISTING
+Definition 4.3 particle-line-count predicate itself, rather than only its
+numerical invariant. The original locked PDF was re-read on pages 27--36;
+pages 28, 30 and 35 were also rendered and visually checked. Definition 3.6
+distinguishes atom and particle counts; equation (4.2) prints the former
+while Proposition 4.5(5) uses the latter. Footnote 6 retains its printed
+band index. No locked source or old interface is silently changed.
+
+`AlexanderSourceComponentGate` proves literal equality of a complete
+C-molecule component's line and atom fibers with the vertex and edge fibers
+of its collision graph. Isolated particles and parallel collision identities
+remain explicit. Combining these identities with the existing source BOND
+recollision theorem gives the actual integer graph excess. Both branches of
+`Definition43OrderedClusterGate .particleLineCount`, including integer
+`Gamma - 1`, now coincide with the graph predicate. Component equality is
+transported through a genuine quotient equivalence, not inferred from counts.
+
+`AlexanderPhysicalReductionGate` constructs the existing positive view with
+the PROVED physical particle bijection of a genuine `TopologicalReduction`.
+Actual event and particle graph equivalences transport its predicate to the
+incoming history Boolean. The finite word is derived from the source event
+equivalence, with no word, count or oracle-soundness input. The generic
+comparison explicitly retains the closed-to-incoming event law. At a
+collision-free terminal it compares the SAME terminal history.
+
+The final comparison removes that event-law premise: at an actual terminal
+collision, admissible collision-set discreteness supplies a positive right
+gap; otherwise the observation need not move. This constructs one incoming
+observation for all pairs and thresholds. Consequently ANY TWO genuine
+C-reductions of the same trajectory at the same CLOSED horizon have the
+same unordered component gate, including terminal collisions and time zero.
+Neither global collision finiteness nor full isomorphism of arbitrary
+layer/link/lifespan completions is assumed. This is precisely predicate
+independence, not a claimed proof of the stronger full uniqueness interface.
+
+The remaining inputs of the final predicate-independence theorem are the
+two EXISTING physical reductions, their C-only predicates, global actual
+admissibility and equality of their observation horizons. Dimension at least
+two, positive diameter and durations, side incidence, event order, source
+line paths and parent acyclicity remain in the reductions. The generic
+discrete-event helper needs only actual admissibility. The source count
+reading is explicit; no equality with the printed atom-count alternative is
+proved. This continuation does not construct arbitrary incoming-history
+C-reductions, resolve the old first-band contract, or derive the original
+prescribed-rule parse. These remaining paper-use obligations prevent full
+closure; the new comparison is not introduced as a replacement premise.
+
+Both new source files, the umbrella and the complete axiom audit pass
+actual-path `--trust=0 -DwarningAsError=true -DautoImplicit=false`
+compilation on unchanged bytes: [four strict checks](ALEXANDER_BFK_COMPONENT_GATE_STRICT.json).
+The unchanged complete `./scripts/verify.sh` exits zero in 261.353 seconds:
+[actual result](ALEXANDER_BFK_COMPONENT_GATE_VERIFY.json) and
+[verbatim output](ALEXANDER_BFK_COMPONENT_GATE_VERIFY.log).
+It reports 10,391 successful build jobs, 1,735 umbrella modules, 1,736
+trust-scanned files, 3,579 internal import edges, 11,170 axiom-audited
+declarations and 13,323 blueprint declarations. Only `Classical.choice`,
+`Quot.sound` and `propext` occur. The absent optional examples target is
+explicitly skipped. The full-gate log SHA-256 is
+`475aa29dcf0020d808d6cb5033ea82c1146d06a50a056b11d0552b9e80d0e3c7`.
+Both [individual real builds](ALEXANDER_BFK_COMPONENT_GATE_BUILDS.json)
+pass on unchanged source bytes. The [declaration inventory](ALEXANDER_BFK_DECLARATIONS.md)
+contains all 15 new public declarations, exact source signatures and hashes;
+the complete task inventory now has 346 modules and 1,945 declarations.
+Every new declaration is registered exactly once in both registries.
+The two locked TeX files, the verification script and protected parallel
+work remain unchanged. These checks validate the stated predicate bridge,
+not any of the explicitly open consumer and source-realization obligations.
+
 ### Constructed observation-layer physical reductions after `7ca0ca5`
 
 The closed-piece checkpoint is committed and pushed as

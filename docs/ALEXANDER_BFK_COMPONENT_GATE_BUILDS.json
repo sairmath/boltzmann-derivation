@@ -1,0 +1,28 @@
+[
+  {
+    "module": "AlexanderPhysicalReductionGate",
+    "sha256": "0c955d91ba2b0e2a462141a84235b580d08e34821a7cbe82f46ae182bdc3234a",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderPhysicalReductionGate"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "ebf9e2df005ce0dd446cba639415f24236e0102bbe05a07a0ae9c7ac855c10e5"
+  },
+  {
+    "module": "AlexanderSourceComponentGate",
+    "sha256": "7ab36bf41eb00901c0ae29676ddda2345b8e32e7760109e0e441b149270e9d14",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderSourceComponentGate"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "e08c2b2d6df87feb0bdb6ed147f0eed9327e75f4da4566b94351f2a856ba8caa"
+  }
+]

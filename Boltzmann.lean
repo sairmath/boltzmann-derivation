@@ -531,6 +531,7 @@ import Boltzmann.HardSphere.AlexanderOriginalZeroChart
 import Boltzmann.HardSphere.AlexanderOriginalZeroChronology
 import Boltzmann.HardSphere.AlexanderOriginalZeroRecognition
 import Boltzmann.HardSphere.AlexanderPhysicalBranch
+import Boltzmann.HardSphere.AlexanderPhysicalReductionGate
 import Boltzmann.HardSphere.AlexanderPostcollisionGap
 import Boltzmann.HardSphere.AlexanderPrefixZeroLayerObstruction
 import Boltzmann.HardSphere.AlexanderPrescribedAtomInsertion
@@ -609,6 +610,7 @@ import Boltzmann.HardSphere.AlexanderSignedSeriesIntegrability
 import Boltzmann.HardSphere.AlexanderSignedTransfer
 import Boltzmann.HardSphere.AlexanderSmoothPartialTransition
 import Boltzmann.HardSphere.AlexanderSourceComponentCarriers
+import Boltzmann.HardSphere.AlexanderSourceComponentGate
 import Boltzmann.HardSphere.AlexanderTerminalPieceObstruction
 import Boltzmann.HardSphere.AlexanderTraversalEdgeSlots
 import Boltzmann.HardSphere.AlexanderTruncatedChronologyCover
