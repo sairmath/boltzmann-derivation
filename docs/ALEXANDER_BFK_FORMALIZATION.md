@@ -18,6 +18,94 @@ The continuation below constructs the unchanged ordinary consumer from a
 single explicit raw closed-null complement. The remaining prescribed/truncated
 source-semantic obligations still prevent full supplied-TeX completion.
 
+### Constructed word line paths and chronological events after `e40aaf8`
+
+The raw word-incidence checkpoint is committed and pushed as
+`e40aaf8b3c73584e9605398b4c1e1cd98c365481`. This continuation constructs the
+previously missing COMPLETE line-path certificate and a genuinely ordered
+map from literal word positions to physical collision events.
+
+`AlexanderWordLineEnds` proves that the full bottom-end fiber is the initial
+gap and the full top-end fiber is the final gap of the SAME original
+particle. The actual port sides exclude the opposite boundary. A particle
+with no visit has its OWN empty edge as both ends. These singleton identities
+construct the existing `LineEndWellFormed` and identify its uniquely chosen
+endpoints with the actual exterior slots; no endpoint certificate is assumed.
+
+`AlexanderWordLineTraversal` constructs a tail traversal by descending the
+finite number of remaining visits. Each recursive step uses the SAME actual
+gap's serial ports and oriented parent bond. Explicit slot witnesses prove
+both complete edge membership and actual atom membership, and prove no edge
+or atom repeats. Starting at the first visit gives exactly the full owned
+edge fiber. The vacant-particle case is treated separately by its literal
+singleton empty edge. The unchanged `LinePathWellFormed` interface is now
+PROVED for ANY finite word, without a path, connectivity, acyclicity, source
+molecule, or nonempty-word premise. All original labels remain present.
+
+`AlexanderWordChronologicalEvents` constructs an equivalence between the
+literal REVERSED-word positions and ALL actual collision times STRICTLY
+before the incoming observation. The latest event is adjoined at the final
+position, rather than selected by comparing cardinalities. The map is
+strictly increasing in physical time, and each position preserves its
+original ordered particle pair and oriented normal. Lifting through the
+literal nominal atom identity gives `exists_parentOrderedIncidenceEvents`:
+the actual source parent bond has strictly earlier child event time.
+Repeated unordered pairs remain distinct occurrences. An event at zero is
+retained when before the observation; an event AT the observation is not.
+
+The finite line-path constructions take only `N` and the literal pair word.
+The event construction additionally takes the existing
+`ActualBackwardCollisionWord epsilon gamma T word`; it assumes neither a
+physical reduction nor its event/segment equivalences or parent-time field.
+It is an indexing theorem for that actual certificate, not an existence
+theorem for arbitrary raw trajectories. The trajectory, dimension, diameter,
+observation time and full collision law remain in its signature. No new
+dimension or diameter restriction is needed just to reindex its given
+events; the eventual physical reduction still must supply its original
+`d >= 2` and positive-diameter fields.
+
+All three new modules, the umbrella and complete axiom audit pass FIVE
+unchanged-byte actual-path checks with
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`. Three individual real
+Lake builds also pass. All 19 new public declarations are registered exactly
+once in both registries; the inventory now has 388 modules and 2,194
+declarations. The unchanged full `./scripts/verify.sh` exits zero in 242.836
+seconds: 10,433 build jobs, 1,777 umbrella modules, 1,778 trust-scanned files,
+3,666 internal edges, 11,419 axiom declarations and 13,572 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur.
+The absent optional examples target is explicitly skipped. Exact signatures
+and source SHA-256 hashes are in the declaration inventory. Immutable
+evidence is in the [five strict checks](ALEXANDER_BFK_WORD_PATHS_STRICT.json),
+[three real builds](ALEXANDER_BFK_WORD_PATHS_BUILDS.json),
+[full-gate result](ALEXANDER_BFK_WORD_PATHS_VERIFY.json) and
+[verbatim full-gate log](ALEXANDER_BFK_WORD_PATHS_VERIFY.log).
+The full-gate log SHA-256 is
+`9bacfc9075d0e5d944272af2aaa9841f96907d29cea7c7f02a4ea03d202f0364`.
+Verification covers the displayed path and exact incoming-event conclusions,
+not the remaining global maximal-piece realization.
+
+Current handoff: assign actual event layers for the ORIGINAL prescribed
+`tau` and closed terminal band and prove source compatibility. Choosing a
+new time scale or collapsing all events into one layer is not the required
+source interface. Then map EACH literal gap to the genuine global maximal
+free-flight piece of its original particle. Prove the complete piece
+equivalence and side-sensitive incidence; strict incoming event indexing is
+not already that piece map. Use the proved incoming free continuation to
+represent the full original `[0,T]` history without performing a terminal
+reflection, and do not identify this with the original closed event set.
+For that stopped continuation, the prospective literal gap carriers are
+`[0,t_first]`, `(t_previous,t_next]`, and `(t_last,infinity)`; a vacant
+particle uses all nonnegative times. A first event at zero leaves the
+NONEMPTY incoming singleton `{0}`, not an absent initial gap. Their actual
+free-flight laws, global maximality, exhaustive coverage and distinctness
+across genuine velocity jumps remain to be proved, not postulated.
+The raw link carrier stays explicitly empty; arbitrary initial-link choices
+are not claimed uniquely determined. The first-band oracle counterexample,
+printed governing-rule correspondence and atom-count/particle-count source
+discrepancy remain explicit. The ordinary closed-null consumer and actual-
+prescribed positive-history witness remain proved. Full supplied-TeX closure
+is not claimed; locked sources and protected parallel work remain unchanged.
+
 ### Literal source-incidence kernel from arbitrary finite words after `85b6f40`
 
 The complete prescribed incoming-history witness checkpoint is committed
@@ -84,7 +172,7 @@ The full-gate log SHA-256 is
 These checks certify the finite word-incidence statements, not a completed
 physical realization or all-history semantic oracle.
 
-Current handoff: assemble `LineEndWellFormed` and the full `LineTraversal`
+Historical checkpoint handoff: assemble `LineEndWellFormed` and the full `LineTraversal`
 from the proved exhaustive gap list, serial visits and adjacent parent
 bonds. Then derive `LinePathWellFormed`, assign actual event layers, and
 construct a carrier-exact map from reversed word POSITIONS to actual

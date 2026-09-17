@@ -1,5 +1,40 @@
 # Progress log
 
+## 2026-09-17: constructed complete word paths and ordered physical events
+
+Starting from pushed `e40aaf8b3c73584e9605398b4c1e1cd98c365481`, three modules
+close the finite word's full line-path obligation and construct its actual
+chronological event equivalence. Unique exterior gaps are derived from real
+port sides. Recursing through successive visits constructs `LineTraversal`,
+with explicit complete membership and nodup proofs. Vacant particles retain
+their own empty edge. The unchanged `LinePathWellFormed` is now proved from
+the finite word alone, not inherited from a source molecule.
+
+An actual exact backward word is reindexed chronologically by adjoining its
+latest event at the final position. Its equivalence covers all and only
+STRICT incoming events, preserves ordered labels and normals, and is
+strictly increasing in physical time. The lifted raw-atom equivalence proves
+parent-time order from actual parent bonds. Initial events and terminal
+exclusion are explicit, and no physical map is inferred from cardinalities.
+
+Next assemble actual event layers and the genuine same-particle maximal-piece
+equivalence with side incidence. Reuse the already proved incoming free
+continuation for the entire `[0,T]` history. These new path/event results do
+not yet supply full arbitrary-history reduction or printed governing-rule
+correspondence. First-band and atom-count discrepancies remain explicit;
+ordinary closed-null and actual-prescribed positive-history results stay
+proved. Locked sources and protected work are unchanged.
+
+Verification: five actual-path strict checks (three modules, umbrella,
+complete audit) and three real individual builds pass with unchanged source
+hashes. All 19 public declarations occur exactly once in both registries.
+The unchanged full gate passes in 242.836 seconds: 10,433 build jobs, 1,777
+imports, 1,778 trust-scanned files, 3,666 internal edges, 11,419 audited
+declarations and 13,572 blueprint declarations. Only `propext`,
+`Classical.choice` and `Quot.sound` occur. Optional absent examples are
+explicitly skipped. The source record links exact signatures, hashes and
+actual strict/build/full evidence. Automatic continuation remains active.
+
 ## 2026-09-17: source-incidence construction from arbitrary collision words
 
 Starting from pushed `85b6f401dd6230d357b2896c7b55a283044206de`, five modules

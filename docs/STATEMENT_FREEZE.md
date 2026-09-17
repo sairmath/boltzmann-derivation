@@ -1,5 +1,39 @@
 # Statement review and freeze ledger
 
+## 2026-09-17: complete word line paths and actual chronological events
+
+After `e40aaf8`, the literal arbitrary-word source has unique actual exterior
+endpoints and a constructed full `LineTraversal`. Explicit slot witnesses
+prove exact complete edge/atom membership and no repetitions. The empty-line
+case retains each original particle's own empty edge. The existing complete
+`LinePathWellFormed` is a conclusion, not an assumed certificate. The finite
+construction needs only the pair word and its original finite labels.
+
+For an existing `ActualBackwardCollisionWord`, literal reversed-list
+positions are equivalent to the exact STRICT incoming event carrier, in
+strict physical time order. Both ordered labels and the oriented normal
+are preserved, including events at zero. The lifted actual atom equivalence
+derives the parent-time field from real source parent bonds. No supplied
+event equivalence, source reduction, physical cardinality identification or
+additional trajectory hypothesis enters this indexing theorem.
+
+This does not yet construct actual source layers or the global maximal-piece
+equivalence, nor a full arbitrary-history C-reduction. The original terminal
+collision is still excluded by the STRICT carrier; the existing free
+continuation, not a later original observation, is the full incoming-history
+route. Downstream physical dimension and positive diameter obligations stay
+unchanged. Initial links remain explicitly unchosen/empty. Printed governing,
+first-band and atom-versus-particle-count discrepancies remain OPEN.
+
+The three-module, 19-declaration checkpoint passes five unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`,
+three real individual builds and the unchanged full gate (242.836 seconds).
+All declarations are registered exactly once. The complete audit covers
+11,419 declarations and uses only permitted foundational axioms; blueprint
+existence covers 13,572 declarations. Source hashes and immutable actual
+verification logs are linked in the source/handoff record. No unresolved
+physical realization or source-semantic clause is marked discharged.
+
 ## 2026-09-17: literal arbitrary-word incidence and derived arity/order
 
 After `85b6f40`, arbitrary finite pair words construct the existing
