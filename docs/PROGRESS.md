@@ -1,5 +1,42 @@
 # Progress log
 
+## 2026-09-16: open invariant nonsimultaneous scattering carrier
+
+Starting from pushed checkpoint `de87b66c005d0f1a066a028d9156f2dcab71254c`,
+the chronology-word route is implemented with actual event data. Constant
+nonparticipant velocities force every genuine event of the literal
+one-collision candidate to use its selected unordered pair. Local incoming
+uniqueness transports this to physical blocks, and induction through the
+actual endpoints proves nonsimultaneity on each nonempty word's CLOSED
+sum-duration window, including every free join and zero-duration block.
+
+The literal word domain with both geometric tails is open, with a genuine
+open singleton-fiber image in the full quotient. Positive-duration cells
+construct global nonsimultaneous originals by explicit completion. Their
+actual real-time translates are open, and the union is invariant. Actual
+chronology recognition covers every nonsimultaneous original with the two
+integer tails, including incoming initial collision observations. Strict
+incoming phase uniqueness transfers nonsimultaneity to all actual originals
+through each member. AE physical laws and genuine measure transport make the
+SAME open carrier conull and its QUOTIENT complement closed null.
+
+The raw incoming lift's topology, closed-null exceptional set and exact
+consumer are still OPEN. No raw section continuity is asserted. Source
+C-reduction, first-band consistency and governing/count semantics also remain
+open. This is a genuine nonsimultaneous-carrier step, not full task closure.
+
+All five sources, the umbrella and complete axiom audit pass seven actual-path
+checks with trust zero, warnings as errors and autoImplicit false, with unchanged
+source bytes. Five individual real builds pass. All 30 new public declarations
+are registered exactly once; the inventory now has 365 modules and 2,051
+declarations. The unchanged full gate passes in 476.622 seconds: 10,410 build
+jobs, 1,754 umbrella modules, 1,755 trust-scanned files, 3,630 internal edges,
+11,276 axiom declarations and 13,429 blueprint declarations. Only the three
+permitted standard axioms occur. The absent optional examples target is
+explicitly skipped. Exact signatures, hashes and immutable evidence are
+retained in the inventory and source/handoff record. Locked TeX, verification
+script and protected work are unchanged; automatic continuation remains active.
+
 ## 2026-09-16: same-domain real-time scattering invariance and quotient measure
 
 Starting from pushed checkpoint `7e664f2855aa356eb1092b02db513e9df9e4623e`,
