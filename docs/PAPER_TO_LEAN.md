@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C565: Definition7.3 original O law through actual Proposition8.14 branches (2026-09-18)
+
+The [proof record](OV_ACTUAL_MASKED_REGULAR_SOURCE_C565.md) connects the
+original local factors in printed64--67 to the actual internal bond-neighbor
+extraction of (8.5)--(8.6), printed72--75. Exact original branch/schedule
+equivalences derive per-atom masks; a genuine selected-copy/radial-time/
+once-flux/complement construction equals the original O kernel.
+The actual growing schedule then reconstructs the EXISTING regular joint
+source with the SAME joint test and all original phase/time coordinates.
+C kernels remain unchanged and each O radial/flux factor occurs once.
+The complete relevant printed context was reread. Class-wise dependent
+singular rearrangement and mixed original fixed-end gluing remain separate;
+this is not full P7.5/P8.14, unrestricted Delta or first-eight closure.
+
 ## C564: Proposition8.14 actual vector-chain integration and printed residual mask (2026-09-18)
 
 The [proof record](OV_ACTUAL_CUT_STAR_VECTOR_C564.md) maps (8.5) onto actual

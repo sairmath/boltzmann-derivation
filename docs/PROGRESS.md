@@ -1,5 +1,33 @@
 # Progress log
 
+## C565: Actual masked original regular source (2026-09-18)
+
+Five additive modules, 1104 lines, 69 public declarations and three private
+helpers. Actual internal bond neighbors are identified with their original
+O branches and actual schedule indices. Selected residual copies are
+extracted while retaining the original radial-time law, flux ONCE,
+other copy, full past/future history and SAME joint observable.
+The exact consumed branches are grouped by original atoms; an independently
+constructed masked O kernel and growing prefix reproduce the EXISTING
+regular joint source at original native bottom volume.
+See [scope and evidence](OV_ACTUAL_MASKED_REGULAR_SOURCE_C565.md).
+Production runner95275 ACTUALLY completed: build exit 0 in68.898s,
+then all seven actual-path strict checks exit 0 in140.402s (five sources,
+umbrella and audit), on tree
+`d3df77bf04a3ef778ce26b2c8d9a0f50b540bb82`.
+Strict results SHA256:
+`2581c9c64b5ee8b0e3cbcbe0a770cbc3f94f7f02ff77931374926df6ca24e28b`;
+environment SHA256:
+`a2f23911dcca3ddd809cbdf6bf9002096520a336f6ef7d8b8eb88e3b040ef62a`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Dependent class-wise singular-factor rearrangement, mixed original fixed
+ends, unrestricted Delta and physical acceptance remain. No P7.5/P8.14 or
+first-eight closure; Section 6 still depends on later estimates.
+C564 complete and pushed9df823fb; finalfull30491 and push17775 actual0.
+
 ## C564: Actual star-vector measure gluing and exact branch consumption (2026-09-18)
 
 Nine additive modules,2561lines,166public declarations and16private helpers.

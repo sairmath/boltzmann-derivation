@@ -1,5 +1,35 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C565 (2026-09-18)
+
+C564 COMPLETE and PUSHED9df823fbbf566ec71d18820617e39e436c45d0a6.
+Final unchangedfull30491 actual0 94.371s; FF/push/readback17775 actual0.
+C565 proves actual original-neighbor O-copy extraction in the full raw
+schedule and regular source, exact original branch grouping, independently
+constructed masked O laws and original growing-source reconstruction.
+One radial/flux factor per atom remains even when both branches are selected.
+All original labels, signed clocks, full future killing mass and SAME Q stay.
+Five modules1104lines69public/3private; all3768prior sources unchanged.
+See [scope and evidence](OV_ACTUAL_MASKED_REGULAR_SOURCE_C565.md).
+Production runner95275 ACTUALLY completed: build exit 0 in68.898s,
+then all seven actual-path strict checks exit 0 in140.402s (five sources,
+umbrella and audit), on tree
+`d3df77bf04a3ef778ce26b2c8d9a0f50b540bb82`.
+Strict results SHA256:
+`2581c9c64b5ee8b0e3cbcbe0a770cbc3f94f7f02ff77931374926df6ca24e28b`;
+environment SHA256:
+`a2f23911dcca3ddd809cbdf6bf9002096520a336f6ef7d8b8eb88e3b040ef62a`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Next: genuine dependent singular-factor gluing and exact mixed original
+fixed-bottom/top boundary distributions. Never infer a fixed-input fiber
+by conditioning an ambient null singleton, or replace the transported
+correlated bottom law by independent volume. The proposed fixed-top local
+contact-surface expansion retains bottom as a distribution coordinate.
+No P7.5/P8.14/first-eight closure; no new BFK or Sections12--15 work.
+
 ## Latest operational frontier: C564 (2026-09-18)
 
 C563 COMPLETE and PUSHED297d89a50947c025eb4dd644ebcab668f7d693c8.

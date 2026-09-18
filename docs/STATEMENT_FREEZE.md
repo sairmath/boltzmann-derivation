@@ -1,5 +1,33 @@
 # Statement review and freeze ledger
 
+## C565: Actual branch-grouped source and independent masked O law (2026-09-18)
+
+The [five-source manifest](OV_ACTUAL_MASKED_REGULAR_SOURCE_C565_SHA256.txt)
+freezes69public declarations and excludes3private helpers.
+Actual cut-derived masks preserve original ordered O branches and schedule
+indices. The independently constructed selected-copy/radial/remainder law
+equals the original O law with ONE flux, including empty/full masks and
+arbitrary epsilon/dimension. The actual growing recursion reproduces the
+same original regular source, retaining arbitrary measurable joint Q,
+all original clocks and labels and zero/infinite mass. No new contact,
+time-order, independence or source-equality premise is introduced.
+See [scope and evidence](OV_ACTUAL_MASKED_REGULAR_SOURCE_C565.md).
+Production runner95275 ACTUALLY completed: build exit 0 in68.898s,
+then all seven actual-path strict checks exit 0 in140.402s (five sources,
+umbrella and audit), on tree
+`d3df77bf04a3ef778ce26b2c8d9a0f50b540bb82`.
+Strict results SHA256:
+`2581c9c64b5ee8b0e3cbcbe0a770cbc3f94f7f02ff77931374926df6ca24e28b`;
+environment SHA256:
+`a2f23911dcca3ddd809cbdf6bf9002096520a336f6ef7d8b8eb88e3b040ef62a`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Global class-wise singular reordering, mixed original fixed ends,
+unrestricted Delta and physical acceptance are not asserted closed.
+C564 finalfull30491 and safe push/readback17775 actual0.
+
 ## C564: Actual star-vector joint law and branch-specific consumed factors (2026-09-18)
 
 The [nine-source manifest](OV_ACTUAL_CUT_STAR_VECTOR_C564_SHA256.txt)
