@@ -1,5 +1,28 @@
 # Progress log
 
+## C560: Constructed backward prefixes and original regular joint law (2026-09-18)
+
+Eight additive modules prove the actual full-prefix graph law at every
+bounded count, using an independently constructed backward kernel.
+All original bottoms, ordered past pairs, real times and spectator lines
+are retained. The original scheduled regular all-edge/time measure is
+reconstructed with its literal original top-end reader, not a surrogate
+or a live-marginal substitution. Actual kernel masses remain unchanged.
+78 public declarations, seven private helpers, 1821 lines.
+See [scope and evidence](OV_BACKWARD_PREFIX_JOINT_C560.md).
+Production build and all ten actual-path strict checks ACTUALLY passed:
+runner85206, build118.332s and strict-batch192.150s, tree
+`0fc23af49beb9f7bd1438cd274d32b644982f089`. Strict receipt SHA256
+`78aa4c67ba79b01b3e16d50534112baf9c73a728dfc397d52a2f05a85d88b045`;
+environment `9a0fef39eab40cbb884c145904a0b5ad027dc9b85246b6294de4f891530771e4`.
+Exact source, registry, standard-axiom, prior-source and environment QA passed.
+Final unchanged full gates remain required before checkpoint.
+The intermediate prefix/future factorization, ordered free/fixed cut law,
+mixed fixed parameters, unrestricted Delta and physical acceptance remain.
+No Proposition 7.5/8.14 or Sections 1--8 closure is claimed.
+C559 completed and pushed 1fa8b4df; final full 53878 and push/readback 13809
+actually exited 0. Protected main and external-worker ownership are unchanged.
+
 ## C559: Native anchor and retained fixed-parameter joint laws (2026-09-18)
 
 Three additive modules prove actual selected-top-anchor/partner-volume

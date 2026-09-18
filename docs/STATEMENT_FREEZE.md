@@ -1,5 +1,26 @@
 # Statement review and freeze ledger
 
+## C560: Full actual backward-prefix graph and original raw measure (2026-09-18)
+
+The [eight-source manifest](OV_BACKWARD_PREFIX_JOINT_C560_SHA256.txt)
+freezes 78 explicit public declarations and excludes seven private helpers.
+All original carriers, bottom coordinates, event output pairs, signed real
+times and actual zero/infinite kernel masses are retained. C uses the genuine
+positive-dimension/radius reversal; O keeps its own unchanged clock.
+The full prefix joint law is proved by finite induction from the actual
+bottom source, then mapped to original top-end phases plus full raw state.
+See [scope and evidence](OV_BACKWARD_PREFIX_JOINT_C560.md).
+Production build and all ten actual-path strict checks ACTUALLY passed:
+runner85206, build118.332s and strict-batch192.150s, tree
+`0fc23af49beb9f7bd1438cd274d32b644982f089`. Strict receipt SHA256
+`78aa4c67ba79b01b3e16d50534112baf9c73a728dfc397d52a2f05a85d88b045`;
+environment `9a0fef39eab40cbb884c145904a0b5ad027dc9b85246b6294de4f891530771e4`.
+Exact source, registry, standard-axiom, prior-source and environment QA passed.
+Final unchanged full gates remain required before checkpoint.
+This is the ALL-bottom-integrated REGULAR source, not pointwise arbitrary
+fixed-bottom conditioning, unrestricted Delta or the complete cut law.
+C559 final full 53878 and safe push/readback 13809 ACTUAL0; protected main unchanged.
+
 ## C559: Native anchor and complete retained-fixed coordinates (2026-09-18)
 
 The [three-source manifest](OV_RETAINED_FIXED_DISINTEGRATION_C559_SHA256.txt)

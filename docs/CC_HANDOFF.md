@@ -1,5 +1,32 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C560 (2026-09-18)
+
+C559 COMPLETE and PUSHED 1fa8b4df, tree ec14c9e9; final full 53878 ACTUAL0
+93.193s and safe main fast-forward/sairmath push/readback 13809 ACTUAL0.
+C560 proves the genuine constructed backward-prefix joint identity at
+every bounded count and transports it through BOTH inverse charts to the
+EXISTING original regular measure with the ORIGINAL topEndOf reader.
+No history, original bottom or past time is discarded. S-finiteness is
+derived throughout; only the deterministic zero-step base is Markov.
+Eight additive modules, 1821 lines, 78 public/seven private declarations;
+all 3728 previous production sources remain unchanged.
+See [scope and evidence](OV_BACKWARD_PREFIX_JOINT_C560.md).
+Production build and all ten actual-path strict checks ACTUALLY passed:
+runner85206, build118.332s and strict-batch192.150s, tree
+`0fc23af49beb9f7bd1438cd274d32b644982f089`. Strict receipt SHA256
+`78aa4c67ba79b01b3e16d50534112baf9c73a728dfc397d52a2f05a85d88b045`;
+environment `9a0fef39eab40cbb884c145904a0b5ad027dc9b85246b6294de4f891530771e4`.
+Exact source, registry, standard-axiom, prior-source and environment QA passed.
+Final unchanged full gates remain required before checkpoint.
+Next attach the actual changing-carrier future suffix to any intermediate
+prefix before ordered cut disintegration. Never replace singular prefixes
+by native volume or condition on fixed parameters from joint equality alone.
+General free/fixed gluing, unrestricted Delta and physical indicators remain.
+C559's endpoint-source correction stands: no requirement equates a scattered
+C top phase to an external bottom phase. This is not a paper refutation.
+No full P7.5/P8.14/Sections 1--8 closure. New BFK/12--15 remain externally owned.
+
 ## Latest operational frontier: C559 (2026-09-18)
 
 C558 COMPLETE and PUSHED6bc57bea, treef9198585; final full2961 ACTUAL0

@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C560: Definition 7.3 actual backward-history assembly (2026-09-18)
+
+The [proof record](OV_BACKWARD_PREFIX_JOINT_C560.md) derives exact all-line
+C reversal/O symmetry with the ENTIRE past history, constructs a finite
+backward-prefix kernel and proves its full joint reconstruction from the
+EXISTING original-bottom source. The two inverse charts give the existing
+regular all-edge/time measure together with the actual original top-end
+reader. This supplies the previously missing prefix joint-law bridge for
+the finite local construction around Proposition 7.5 and later cut assembly.
+The complete printed 64--67 context and earlier 25--27/68--74 endpoint
+audit are retained. General ordered cut/fixed parameters and unrestricted
+Delta are not supplied. No full Proposition 7.5 or 8.14 closure is asserted.
+
 ## C559: Definition7.3 fixed labels and (8.5)--(8.6) anchor disintegration (2026-09-18)
 
 The [proof record](OV_RETAINED_FIXED_DISINTEGRATION_C559.md) derives exact
