@@ -1,5 +1,15 @@
 # Paper-to-Lean crosswalk
 
+## C529: Definition 3.17 physical C carrier in the head-removal step (2026-09-17)
+
+The [three proved endpoints](ALL_O_ENABLING_C529.md) use genuine all-O deletion,
+not a raw mixed C/O gate. Actual target reductions derive from original
+regularity, strict D and separate injectivity. The original physical
+collision criterion and C528 head-removal germ prove exact equivalence of
+the two precontact-and-completedBefore conditions with their actual pair
+maps and original origin. This advances (7.14)--(7.16), not the remaining
+prescribed-history acceptance or full (7.10)/(7.13) identities.
+
 ## C528: Exact retained-state step toward (7.14)--(7.16) (2026-09-17)
 
 Definitions 3.7--3.8 and 3.15--3.17 (including Footnote 6), 3.22,

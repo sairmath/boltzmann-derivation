@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C529: Actual C-target enabling correspondence (2026-09-17)
+
+The [two-source manifest](ALL_O_ENABLING_C529_SHA256.txt) freezes three public
+declarations; the [proof record](ALL_O_ENABLING_C529.md) maps complete printed
+pages 27--30, 32--33 and 64--67. Original mixed states, true all-O C carriers,
+non-strict precontact, actual completedBefore, the strict after-head cutoff
+and original local clock are retained. Target data and both deletion
+existences are derived; no arbitrary oracle view or raw mixed gate replaces
+the physical carrier. Full Proposition 7.5 is not claimed.
+Fresh strict production session 14292 actually exited zero on index
+`3f5e99de46714ed698112a7751428e4b60a993e5`; source, command, compiler/environment
+and log hashes are in the proof record. Final full gates run separately
+on the final stable intended index.
+
 ## C528: Retained physical labels, original kinds and unchanged clocks (2026-09-17)
 
 The [four-source manifest](HEAD_REMOVAL_C528_SHA256.txt) freezes the nine

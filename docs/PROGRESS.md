@@ -1,5 +1,19 @@
 # Progress log
 
+## C529: Actual all-O collision enabling after head removal (2026-09-17)
+
+Two modules construct actual all-O target reductions from original data
+and connect their completedBefore gates to physical mixed-assembly
+collisions. The head-removal endpoint constructs both genuine C targets
+from existing fullness and proves the two precontact-and-gate conditions
+equivalent strictly after the original head, with exact particle casts.
+Three public declarations, six private helpers, no changed core definitions.
+See [proof scope and verification](ALL_O_ENABLING_C529.md).
+Fresh production build, both source checks, umbrella and global audit
+completed with actual session 14292 exit zero; final full gates precede
+the checkpoint. All existing 3583 theorem modules are unchanged.
+History-oracle acceptance and prescribed governing continuation remain open.
+
 ## C528: Exact head-removal assembly and clock transport (2026-09-17)
 
 Root resumes its protected proof queue after C527. Four production modules

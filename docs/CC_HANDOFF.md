@@ -5,7 +5,20 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C528 (2026-09-17)
+## Current operational frontier: C529 (2026-09-17)
+
+C528 is verified on local main at 8dcc8763. C529 connects physical collision
+enabling on the actual all-O C targets before and after canonical head
+removal; both target existences and reductions are constructed from the
+original input. See [the proof record](ALL_O_ENABLING_C529.md).
+Fresh production build and all four strict commands actually exited zero
+in session 14292. Final unchanged full gates precede the local checkpoint.
+The actual semantic history/oracle acceptance and governing continuation
+remain open; do not infer them from completedBefore gate equivalence.
+No full P7.5 claim, new BFK work, Section 15 takeover or push is authorized.
+The unrelated main PARALLEL_WORK_SPLIT edit remains protected.
+
+### Completed predecessor C528
 
 C528 resumes root's four protected head-removal drafts on verified C527.
 See [the proof record](HEAD_REMOVAL_C528.md) for the nine public results,
