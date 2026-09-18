@@ -4,7 +4,7 @@ Repository: `sairmath/boltzmann-derivation`.
 Branch: `worker/section15-error-cutting`.
 Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
 
-Delivery status (2026-09-17 local date): the ninth frozen checkpoint adds
+Delivery status (2026-09-18 local date): the ninth frozen checkpoint adds
 12 strictly compiled modules and 37 audited public declarations after
 the fully verified eighth checkpoint
 `2a4f0c1e46e6b747d05955992f2dbf7098b4432b` and its receipt commit
@@ -12,8 +12,8 @@ the fully verified eighth checkpoint
 declarations. The new complete finite cutting family applies to the
 original literal equation-(7.8) input and derives its support time order,
 measurability and original logarithmic-domain bound. The same prescribed
-reduction now derives NoTwo pointwise. The new full-repository gate is
-pending; the previous full-gate receipt does not certify this continuation.
+reduction now derives NoTwo pointwise. The complete full-repository gate
+passed for `551f0d15204f166a12ae4929a6913498f1384ed0`, which is pushed.
 Author, committer and SSH delivery remain `ianlovecode`. Fullness, native
 connectivity and the exact original truncation-source realization remain
 internal qualifications, so this is not full Section 15 closure.
@@ -513,8 +513,9 @@ BFK/Alexander inputs.
    actual preprocessing, seed preservation and the removed-base witness.
    The literal componentwise source prefix now separately derives the same
    required invariant and exhausts the central region, without equating
-   independently chosen selections. Complete MAINTR output accounting
-   still requires further assembly.
+   independently chosen selections. Complete qualified MAINTR native
+   output accounting was assembled in the eighth checkpoint, and the
+   ninth connects it to the actual finite original-input family.
   The local full-input obstruction is not advertised
   as a counterexample to the complete preprocessed Section 15 context.
 
@@ -530,8 +531,22 @@ aggregate is `tmp/Section15NinthCheckpointAudit37.lean`, with output in
 `tmp/section15-ninth-checkpoint-audit-37.log`. Its 37 results match the
 37 expected declarations and use only `propext`, `Classical.choice` and
 `Quot.sound`. No new axiom, sorry, unsafe or native-decide declaration is
-introduced. This receipt covers the strict new-surface audit, not the
-pending full-repository gate. No Lean source may change during that gate.
+introduced. After the final EOF-whitespace cleanup, the affected source
+and complete 37-declaration audit were recompiled successfully before
+commit. The source was frozen throughout the full gate.
+
+At 2026-09-18 07:00 UTC the canonical
+`LEAN_NUM_THREADS=3 bash scripts/verify.sh` completed successfully (exit 0).
+The log is `tmp/section15-ninth-full-verification.log`: 12077 build jobs,
+3421 umbrella modules, 3422 trust-audited files, 7246 internal import edges,
+20858 permitted-axiom checks and 23011 blueprint declarations. English
+checks passed for 30 project documents, and local-link checks passed for
+31 documents and 573 links. The absent examples target was skipped
+normally; generated/dependency-file cleanliness passed. This full receipt
+covers `551f0d15204f166a12ae4929a6913498f1384ed0`, whose author and
+committer are both `ianlovecode`, delivered to the existing worker branch
+using the same GitHub SSH account. Final receipt text is separately checked
+before its documentation commit; no later Lean source is certified here.
 
 ### Eighth checkpoint freeze
 
