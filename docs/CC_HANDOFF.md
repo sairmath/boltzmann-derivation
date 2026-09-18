@@ -1,5 +1,35 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C566 (2026-09-18)
+
+C565 COMPLETE and PUSHEDeda6217f35ee50b458e5841227ad04678b725a99.
+Final unchangedfull19945 actual0 99.072s; FF/push/readback40656 actual0.
+C566 constructs one-top-anchor contact surface measures and exact original
+reverse-kernel identities at EVERY supplied anchor, not ambient AE slices.
+Either original Fin2 slot preserves orientation/time/actual C update.
+The existing live-line kernel and actual backwardPrefixKernel successor
+consume this identity with complete top/past states and FULL prior history.
+Four modules1036lines68public/6private; all3773prior sources unchanged.
+See [scope and evidence](OV_FIXED_TOP_CONTACT_SURFACE_C566.md).
+Production runner46697 ACTUALLY completed: build exit 0 in70.855s,
+then all six actual-path strict checks exit 0 in126.940s (four sources,
+umbrella and audit), on tree
+`7d44bb24491cf39c688ca399ba4161838bed0bdc`.
+Strict results SHA256:
+`2ed589a7e805d3f2de144800f9c3662483d785bee599ebb396bc99e0e2f8fdf0`;
+environment SHA256:
+`c75c70bccb42191fa55dfb3e0430813e0bc5ad1bdbbbcb7a286ebaaca4d0455f`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Next derive actual terminal/global-end correspondence before calling local
+intermediate upper phases original fixed top ends. Bottoms remain genuine
+distribution coordinates, not supplied pointwise parameters. Class-wise
+dependent singular-factor gluing, general mixed original fixed ends,
+unrestricted Delta and physical acceptance remain; no P7.5/P8.14 closure.
+NEW BFK and Sections12--15 remain external.
+
 ## Latest operational frontier: C565 (2026-09-18)
 
 C564 COMPLETE and PUSHED9df823fbbf566ec71d18820617e39e436c45d0a6.

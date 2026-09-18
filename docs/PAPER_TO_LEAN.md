@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C566: Definition7.3 fixed-top C surface and actual history consumer (2026-09-18)
+
+The [proof record](OV_FIXED_TOP_CONTACT_SURFACE_C566.md) connects (7.3),
+(7.15), Remark7.7 and the fixed-end interpretation toward P8.14.
+A genuinely constructed opposite-flux contact-surface law equals the
+reverse C source at EACH supplied original local top anchor; either
+original slot has explicit signed orientation and serial-update proofs.
+The existing actual all-line kernel and scheduled backward-prefix successor
+consume this with SAME joint tests and COMPLETE prior histories.
+Complete printed64--67/72--75 source context is retained. At nonterminal
+indices, local upper phases are not global original fixed top ends.
+Terminal transport, mixed fixed-end and full singular cut-operator gluing
+remain separate; no full P7.5/P8.14/first-eight closure is claimed.
+
 ## C565: Definition7.3 original O law through actual Proposition8.14 branches (2026-09-18)
 
 The [proof record](OV_ACTUAL_MASKED_REGULAR_SOURCE_C565.md) connects the

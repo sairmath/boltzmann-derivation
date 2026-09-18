@@ -1,5 +1,33 @@
 # Statement review and freeze ledger
 
+## C566: Pointwise local top anchors, original slots and actual histories (2026-09-18)
+
+The [four-source manifest](OV_FIXED_TOP_CONTACT_SURFACE_C566_SHA256.txt)
+freezes68public declarations and excludes6private helpers.
+Independent native velocity/time/original-sphere measures retain ONE
+opposite-sign flux and the actual position shear. Exact comparisons need
+the existing positive dimension/radius only. Original branch swaps retain
+time, invert radius orientation explicitly, and preserve the true C update.
+Actual two-line chart and history recursion retain every original phase
+and earlier clock; SFinite is proved, never replaced by Markovness.
+See [scope and evidence](OV_FIXED_TOP_CONTACT_SURFACE_C566.md).
+Production runner46697 ACTUALLY completed: build exit 0 in70.855s,
+then all six actual-path strict checks exit 0 in126.940s (four sources,
+umbrella and audit), on tree
+`7d44bb24491cf39c688ca399ba4161838bed0bdc`.
+Strict results SHA256:
+`2ed589a7e805d3f2de144800f9c3662483d785bee599ebb396bc99e0e2f8fdf0`;
+environment SHA256:
+`c75c70bccb42191fa55dfb3e0430813e0bc5ad1bdbbbcb7a286ebaaca4d0455f`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+No ambient-AE singleton conditioning, independent bottom/spectator marginal,
+general fixed-bottom/top kernel or unrestricted Delta is asserted. Local
+nonterminal upper phases still require a global endpoint bridge.
+C565 finalfull19945 and safe push/readback40656 actual0.
+
 ## C565: Actual branch-grouped source and independent masked O law (2026-09-18)
 
 The [five-source manifest](OV_ACTUAL_MASKED_REGULAR_SOURCE_C565_SHA256.txt)

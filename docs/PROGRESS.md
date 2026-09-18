@@ -1,5 +1,33 @@
 # Progress log
 
+## C566: Genuine fixed-top surface law and actual full-history successor (2026-09-18)
+
+Four additive modules1036lines68public/6private. Every supplied local top
+anchor has an independently constructed contact-surface law equal to the
+actual reverse contact source. Either original slot is supported with
+explicit orientation and actual serial-update proofs. The original
+two-line chart lifts the law to complete line states with all spectators
+retained; the actual scheduled backward-prefix recursion retains the
+ENTIRE prior history, exact append and SAME joint Q.
+See [scope and evidence](OV_FIXED_TOP_CONTACT_SURFACE_C566.md).
+Production runner46697 ACTUALLY completed: build exit 0 in70.855s,
+then all six actual-path strict checks exit 0 in126.940s (four sources,
+umbrella and audit), on tree
+`7d44bb24491cf39c688ca399ba4161838bed0bdc`.
+Strict results SHA256:
+`2ed589a7e805d3f2de144800f9c3662483d785bee599ebb396bc99e0e2f8fdf0`;
+environment SHA256:
+`c75c70bccb42191fa55dfb3e0430813e0bc5ad1bdbbbcb7a286ebaaca4d0455f`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Nonterminal local upper phases are not yet global fixed top-end variables.
+Terminal/endpoint transport, mixed original fixed ends, class-wise singular
+composition, unrestricted Delta and physical acceptance remain.
+No P7.5/P8.14/first-eight closure; Section 6 still needs later estimates.
+C565 complete and pushededa6217f; finalfull19945 and push40656 actual0.
+
 ## C565: Actual masked original regular source (2026-09-18)
 
 Five additive modules, 1104 lines, 69 public declarations and three private
