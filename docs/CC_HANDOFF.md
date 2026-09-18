@@ -1,5 +1,38 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C570 (2026-09-18)
+
+C569 COMPLETE and PUSHED941c07fb0bff9f63bb4357b505a1411da17cfa62.
+Final unchangedfull46645 actual0/102.144s; safeFF/push/readback60265 actual0.
+C570 proves actual finite selected-O prefix reconstruction, not an assumed
+correspondence: independently reduced actual recursion, original native
+clock product at true history-dependent incoming pairs, and exact SAME-Q
+original clock restoration. The full existing regular source is connected
+through its original bottom volume and both existing inverse history charts.
+Eleven modules2004lines111public/5private;3792previous Lean sources unchanged.
+See [scope and evidence](OV_FINITE_ORIGINAL_CLOCK_BLOCK_C570.md).
+Production runner49065 ACTUALLY completed: build exit 0 in128.873s,
+then all thirteen actual-path strict checks exit 0 in224.989s (eleven sources,
+umbrella and audit), on tree
+`c67a7bad78d720627a68e0d9f9c2269c407cbefc`.
+Strict results SHA256:
+`849fffb82e43c1a3eb8426e8d318396af8fc35ea2def63fcedf5cb4cac2d86ad`;
+environment SHA256:
+`051b727ccaa78d42b12fdae00877c2238ac8889eb82af9f78d3370a6935e1674`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. All3792previous Lean blobs are byte-preserved. New declarations
+use only standard Lean axioms. Final unchanged full verification remains
+required before checkpoint; its completed receipt will be recorded in the
+commit message.
+
+Next remove the actual consumed serial phase-copy coordinates with an exact
+decoder/source bridge through intervening true C/unselected steps. Do not
+identify the correlated reduced law with native volume or discard an
+unconsumed branch. General classwise/mixed fixed-end singular composition,
+unrestricted Delta and physical acceptance remain. No P7.5/P8.14 closure.
+New BFK/Sections12--15 remain external.
+
+
 ## Latest operational frontier: C569 (2026-09-18)
 
 C568 COMPLETE and PUSHED943439301b3c24aed8fbeec07209bd069fc9fc71.

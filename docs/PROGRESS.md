@@ -1,5 +1,34 @@
 # Progress log
 
+## C570: Actual source reconstructed by a finite original clock block (2026-09-18)
+
+Eleven additive modules,2004lines111public/5private. Proved the genuine
+finite-prefix induction: EXISTING actual source = independently reduced
+recursion + literal history-dependent selected clock product + SAME full-Q
+restoration of original times. The actual consumed mask derives O-kind and
+counts original atoms once, including two consumed branches of one atom.
+The existing full regular joint source now has this exact original-bottom
+volume and two-inverse-chart integral representation.
+See [scope and evidence](OV_FINITE_ORIGINAL_CLOCK_BLOCK_C570.md).
+Production runner49065 ACTUALLY completed: build exit 0 in128.873s,
+then all thirteen actual-path strict checks exit 0 in224.989s (eleven sources,
+umbrella and audit), on tree
+`c67a7bad78d720627a68e0d9f9c2269c407cbefc`.
+Strict results SHA256:
+`849fffb82e43c1a3eb8426e8d318396af8fc35ea2def63fcedf5cb4cac2d86ad`;
+environment SHA256:
+`051b727ccaa78d42b12fdae00877c2238ac8889eb82af9f78d3370a6935e1674`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. All3792previous Lean blobs are byte-preserved. New declarations
+use only standard Lean axioms. Final unchanged full verification remains
+required before checkpoint; its completed receipt will be recorded in the
+commit message.
+
+Phase-copy constraints and correlated class anchors still require exact
+singular transport; no native-volume marginal or P8.14/first-eight closure.
+C569 complete/pushed941c07fb; finalfull46645 and safe push60265 actual0.
+
+
 ## C569: Actual O clock through the complete future (2026-09-18)
 
 Three additive modules,614lines28public/1private. True future kernels are

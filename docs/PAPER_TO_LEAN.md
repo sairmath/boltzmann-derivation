@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C570: Finite original O-clock source reconstruction
+
+Source: locked printed64--75, Definition7.3/(7.3)--(7.4), Proposition7.5
+and Proposition8.14/Remark8.15. See
+[verified scope and evidence](OV_FINITE_ORIGINAL_CLOCK_BLOCK_C570.md).
+The original prefix is proved equal to independently reduced history plus
+its literal finite original clock product under SAME complete tests.
+The actual consumed-mask regular-source consumer retains original bottom
+volume and existing full-state inverse charts. Every selected atom appears
+once. Correlated serial vector copies and classwise/mixed fixed-end singular
+gluing remain; this is NOT P7.5/P8.14 or first-eight-section closure.
+
+
 ## C569: Definition7.3 O time factor through actual future (2026-09-18)
 
 The [proof record](OV_ACTUAL_OVERLAP_CLOCK_DEFERRAL_C569.md) uses (7.4)'s unchanged O phases

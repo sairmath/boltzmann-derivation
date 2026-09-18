@@ -1,5 +1,35 @@
 # Statement review and freeze ledger
 
+## C570: Same original source, finite selected clocks and complete Q (2026-09-18)
+
+The [eleven-source manifest](OV_FINITE_ORIGINAL_CLOCK_BLOCK_C570_SHA256.txt)
+freezes111public declarations; five private helpers are excluded. Selected
+clock carriers are literal original Finset subtypes with proved reindex and
+insertion bridges. Actual factors retain zero mass. General selection uses
+explicit O-kind; actual consumed-mask O-kind is derived, once per atom.
+Original prefix/regular-source equalities are proved by actual induction,
+not assumed; same bottom volume, true historical inputs, ordered phases,
+signed times and complete Q through the existing inverse charts remain.
+See [scope and evidence](OV_FINITE_ORIGINAL_CLOCK_BLOCK_C570.md).
+Production runner49065 ACTUALLY completed: build exit 0 in128.873s,
+then all thirteen actual-path strict checks exit 0 in224.989s (eleven sources,
+umbrella and audit), on tree
+`c67a7bad78d720627a68e0d9f9c2269c407cbefc`.
+Strict results SHA256:
+`849fffb82e43c1a3eb8426e8d318396af8fc35ea2def63fcedf5cb4cac2d86ad`;
+environment SHA256:
+`051b727ccaa78d42b12fdae00877c2238ac8889eb82af9f78d3370a6935e1674`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. All3792previous Lean blobs are byte-preserved. New declarations
+use only standard Lean axioms. Final unchanged full verification remains
+required before checkpoint; its completed receipt will be recorded in the
+commit message.
+
+No independently native phase marginal, all-fixed/mixed-end disintegration,
+unrestricted Delta or full P8.14 is claimed. The reduced law still carries
+actual phase-copy correlations. C569 finalfull46645/safe push60265 actual0.
+
+
 ## C569: Actual O-clock deferral with all original history retained (2026-09-18)
 
 The [three-source manifest](OV_ACTUAL_OVERLAP_CLOCK_DEFERRAL_C569_SHA256.txt) freezes28public
