@@ -1,5 +1,26 @@
 # Statement review and freeze ledger
 
+## C555: Actual outputs and conditional phase transport (2026-09-18)
+
+The [eight-source manifest](OV_GENERAL_CUT_OUTPUTS_C555_SHA256.txt) freezes
+104 public declarations, excluding six private helpers.
+The [proof record](OV_GENERAL_CUT_OUTPUTS_C555.md) preserves all original
+atoms/ports, empty ends, actual component membership, parameter status,
+signed clocks and literal epsilon exponents. Actual output WF/regularity
+and exact carrier equivalences are derived before counting/volume steps.
+Port-phase equality is explicitly conditional on ORIGINAL affected bond
+diagonality; actual endpoint anchors are constructed, not assumed. Exact
+factor partition starts at the ACTUAL WHOLE cut, not original pre-cut data.
+All eight prototypes strictly passed and independent source reviews passed;
+all3697prior sources unchanged. Production build and all ten actual-path
+strict checks ACTUALLY passed, session85582 exit0:
+build105.165s/strict186.521s. All104new declarations use standard Lean axioms
+or none; source/umbrella logs are empty. Independent final production
+review and exact source/registry/private/receipt/compiler QA passed.
+Final unchanged full gates remain required before checkpoint.
+Original measure support/normalization, lowest-C printed source prescription,
+SAME-Q whole strict domain and ordered operators remain distinct obligations.
+
 ## C554: Actual general-cut data and variable carriers (2026-09-18)
 
 The [eight-source manifest](OV_GENERAL_CUT_DATA_C554_SHA256.txt) freezes

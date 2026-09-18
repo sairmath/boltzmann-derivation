@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C555: Definition 8.3 outputs and Proposition 8.14 carriers (2026-09-18)
+
+The [104 proved interfaces](OV_GENERAL_CUT_OUTPUTS_C555.md) construct
+actual complete-edge-component free/fixed outputs, including the empty-end
+convention, and derive their WF and Lemma8.5 regularity. True edge/atom/port
+and integrated/fixed carrier equivalences precede native volume and integer
+prefactor consequences. Actual endpoint-complete original-bond anchors are
+derived. Literal cut-port phases agree ON original affected-bond diagonals;
+this is not the full printed prescription at a lowest-C endpoint. Exact
+whole-cut/output presentations and residual/flux products implement the
+algebraic partition step of(8.4), without asserting a global-Q split.
+Complete68--74context and Figures12/13/16 reviewed. Original singular
+measure support/normalization, strict D, SAMEQ and full(8.2) remain separate.
+
 ## C554: Definition 8.3 actual core and Lemma 8.5 cut regularity (2026-09-18)
 
 The [117 proved interfaces](OV_GENERAL_CUT_DATA_C554.md) construct actual

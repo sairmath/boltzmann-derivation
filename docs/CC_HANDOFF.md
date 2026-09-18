@@ -1,5 +1,33 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C555 (2026-09-18)
+
+C554 COMPLETE and PUSHEDac702594, tree98aaa105. Final99612 actual0
+in96.739s; safe mainFF/sairmathpush/exactremote58650 actual0.
+C555 constructs both actual standalone outputs from COMPLETE edge-component
+allocation; all empty edges are free and original atoms/ports are exact.
+Core WF and output regularity are derived. Exact summed output star/fixed
+carriers and original atom identities supply native phase/time volume and
+integer prefactor normalization. Original-bond anchors exist by actual
+mixed selection; endpoint cases are explicit. The actual port-phase reader
+is unchanged ON original affected-bond diagonals, not unconditionally.
+Whole-cut-to-output exact ordered presentations preserve full residuals,
+incoming flux and arbitrary local profile products, not arbitrary global Q.
+Eight modules1690lines104public/sixprivate; all prototypes strictly passed.
+Independent mathematical/source reviews passed; all3697prior sources unchanged.
+Production build and all ten actual-path strict checks ACTUALLY passed,
+session85582 exit0: build105.165s/strict186.521s. Source/umbrella logs empty;
+all104new declarations use standard Lean axioms or none. Independent final
+source review and exact source/registry/private/receipt/compiler QA passed.
+Final unchanged full gates remain required before checkpoint.
+See [scope and evidence](OV_GENERAL_CUT_OUTPUTS_C555.md).
+Next derive the original bond diagonal from normalized actual vector-chain
+measures and connect full original scalar/contact factors. Finish endpoint
+source-prescription bridge, SAME global Q/whole strict D and free-outer/
+fixed-inner operators. Lowest-C incoming is NOT silently external bottom.
+Standalone links are internal; cross-side original links stay whole.
+No P8.14/Sections1--8 closure. External ownership/protected main edit stay.
+
 ## Latest operational frontier: C554 (2026-09-18)
 
 C553 COMPLETE and PUSHEDbe49d255, tree69938676. Final82159 actual0
