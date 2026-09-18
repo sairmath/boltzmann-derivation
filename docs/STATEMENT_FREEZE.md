@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C543: Literal local-factor product through actual cutting (2026-09-17)
+
+The [four-source manifest](CUT_LOCAL_FACTORS_C543_SHA256.txt) freezes20public
+declarations and excludes one private swap helper.
+The [proof record](CUT_LOCAL_FACTORS_C543.md) fixes original ordered ports,
+complete printed vector/scalar residuals,negative incoming flux once per
+atom,existing history-chart identities,actual atom partition and SAME Q.
+All four prototypes strictly passed;no earlier production source changed.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session67330 exit0:build73.685s,strict batch140.967s. Every check used
+trust=0,warningAsError=true and autoImplicit=false. Source/umbrella logs
+are empty;all20new public declarations use only the standard Lean axioms.
+Ordinary-profile and C-only cut scopes remain explicit.
+
 ## C542: Actual triangular fixed parameters and ordinary Fubini (2026-09-17)
 
 The [four-source manifest](CUT_ORDERED_INTEGRATION_C542_SHA256.txt) freezes

@@ -1,5 +1,15 @@
 # Paper-to-Lean crosswalk
 
+## C543: Exact local factors in the ordinary form of (8.3)--(8.4) (2026-09-17)
+
+The [20 interfaces](CUT_LOCAL_FACTORS_C543.md) preserve Definition7.3's
+printed residual/flux data through actual C-only cutting. Direct readers
+are exactly bridged to the existing history definitions. Genuine ordered
+output presentations and the actual atom SUM prove local-factor/product
+correspondence,then ordered ordinary integration with unchanged Q.
+Product-profile normalization/scaling and singular limiting composition
+remain separate;this is not full Proposition8.14 or general(8.5)--(8.6).
+
 ## C542: Dependent parameters and ordinary ordered form of (8.4) (2026-09-17)
 
 The [15 interfaces](CUT_ORDERED_INTEGRATION_C542.md) prove the actual

@@ -1,5 +1,21 @@
 # Progress log
 
+## C543: Actual local residual/flux factors and cut formula (2026-09-17)
+
+Four additive modules construct exact ordered target presentations,bridge
+direct all-edge residual/flux readers to EXISTING history functions,prove
+pointwise local-factor covariance and actual atom-partition product equality,
+then specialize ordered integration to those factors with the SAME Q.
+20public declarations,one private helper;all four prototypes strictly passed.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session67330 exit0:build73.685s,strict batch140.967s. Every check used
+trust=0,warningAsError=true and autoImplicit=false. Source/umbrella logs
+are empty;all20new public declarations use only the standard Lean axioms.
+See [source,scope and evidence](CUT_LOCAL_FACTORS_C543.md).
+C542 complete and PUSHED atef180d20,full16273 actual0 in111.065s.
+Product-profile normalization/scaling and the limiting operator bridge remain;
+an arbitrary global profile is not presumed to factor.
+
 ## C542: Actual dependent cut parameters and ordered integration (2026-09-17)
 
 Four additive modules prove within-side original-edge injectivity,construct

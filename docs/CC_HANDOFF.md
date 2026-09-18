@@ -1,5 +1,24 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C543 (2026-09-17)
+
+C542 COMPLETE and ACTUALLY PUSHED atef180d20,treee3ddfd98;
+finalfull16273 exit0 in111.065s,push+remote83382 exit0. Do not rerun it.
+C543 constructs genuine ordered output presentations,bridges to existing
+history residual/flux definitions,and proves each actual local factor
+matches its original atom. The actual atom SUM gives the product identity;
+C542 yields ordered ordinary integration with SAME Q/dependent parameters.
+20public declarations,one private helper;all four prototypes strictly passed.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session67330 exit0:build73.685s,strict batch140.967s. Every check used
+trust=0,warningAsError=true and autoImplicit=false. Source/umbrella logs
+are empty;all20new public declarations use only the standard Lean axioms.
+See [scope and receipts](CUT_LOCAL_FACTORS_C543.md).
+Next product-profile compactness/unit mass/scaling and exact compact limit.
+Do not assume an arbitrary global profile factors or infer singular
+operators from ordinary Fubini. All earlier ownership remains unchanged.
+Authorized verified milestone pushes via sairmath SSH continue.
+
 ## Latest operational frontier: C542 (2026-09-17)
 
 C541 COMPLETE and ACTUALLY PUSHED at34b0c69d,tree2f0c06e0;
