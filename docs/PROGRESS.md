@@ -1,5 +1,24 @@
 # Progress log
 
+## C547: Noncompact sharp-domain lower/liminf cut estimate (2026-09-18)
+
+Four additive modules REMOVE compact support from the nonnegative
+continuous original test. Actual-carrier compact exhaustion and monotone
+convergence retain infinite lower-integral values. Each cutoff test has
+derived regular-source L1 before real/lower conversion. C546 and pointwise
+domination give a common liminf bound, which transfers to the actual
+ordered cut formula with SAME Q, whole D and dependent fixed parameters.
+11 public declarations, one private helper; all four prototypes strictly
+passed. Production build and all six actual-path strict checks ACTUALLY
+passed, session82449 exit0: build84.919s and strict batch114.151s.
+Source/umbrella logs are empty; all eleven new declarations have only
+standard Lean axioms. Independent source review and root source/registry/
+receipt QA passed. Final unchanged full gates remain required.
+Complete paper pages 64--73 were reread and page 73 visually checked.
+See [exact scope and evidence](NONCOMPACT_SHARP_DOMAIN_C547.md).
+C546 COMPLETE and actually pushed at a88a53cd; final20481 actual0 in
+94.867s, push and remote8168 actual0. No repeated finished verification.
+
 ## C546: Original sharp-domain lower/liminf cut bound (2026-09-17)
 
 Three additive modules prove canonical lower-integral approximation from

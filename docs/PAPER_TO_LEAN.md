@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C547: Noncompact one-sided regular approximation of (8.3)--(8.4) (2026-09-18)
+
+The [11 proved interfaces](NONCOMPACT_SHARP_DOMAIN_C547.md) remove compact
+support from continuous nonnegative Q in the original sharp-domain
+lower/liminf estimate. The existing measure and real-time/star-edge
+carrier are unchanged; monotone convergence retains infinite values.
+The actual ordered cut formula still uses SAME Q, whole (7.5), and
+outer-dependent fixed parameters. Complete paper64--73 were reread;
+Remark 8.15 motivates approximation but does not license a limit exchange.
+General (8.5)--(8.6), fixed-end singular composition and discontinuous
+physical tests remain separate. No Proposition 7.5 or 8.14 closure.
+
 ## C546: Sharp-domain one-sided approximation of (8.3)--(8.4) (2026-09-17)
 
 The [six proved interfaces](SHARP_DOMAIN_LIMINF_C546.md) show that the

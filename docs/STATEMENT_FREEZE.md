@@ -1,5 +1,22 @@
 # Statement review and freeze ledger
 
+## C547: Noncompact nonnegative original-domain cut estimate (2026-09-18)
+
+The [four-source manifest](NONCOMPACT_SHARP_DOMAIN_C547_SHA256.txt) freezes
+11 public declarations and excludes one private chart helper.
+The [proof record](NONCOMPACT_SHARP_DOMAIN_C547.md) fixes the original
+star-phase/real-time carrier, actual regular measure, derived compact L1,
+infinite-value lower integrals, original domain and actual ordered cut.
+Compactness of Q is removed, not replaced by an L1 premise. Continuity,
+nonnegativity, full source and positive d/epsilon remain explicit.
+All four prototypes passed; all 3650 prior production sources unchanged.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session82449 exit0: build84.919s and strict batch114.151s. All eleven
+declarations use only standard Lean axioms. Source and umbrella logs are
+empty. Independent source review and root frozen-source, exact-registry,
+private-exclusion, command/log-hash and environment QA passed.
+Final unchanged full gates remain required.
+
 ## C546: Original sharp-domain one-sided cut bound (2026-09-17)
 
 The [three-source manifest](SHARP_DOMAIN_LIMINF_C546_SHA256.txt) freezes

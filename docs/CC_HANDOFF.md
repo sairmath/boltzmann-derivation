@@ -1,5 +1,28 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C547 (2026-09-18)
+
+C546 COMPLETE and PUSHED a88a53cd, tree765077a1. Full20481 actual0
+in94.867s; sairmath push and remote8168 actual0. Protected edits unchanged.
+C547 removes compact support from the one-sided sharp-domain canonical
+estimate for continuous nonnegative Q, with no L1 or finite-integral
+premise. Original-carrier exhaustion and lower-integral monotone
+convergence preserve infinity; compact L1 is proved before conversions.
+The actual ordered-cut consumer retains SAME Q, WHOLE D and genuine
+outer-dependent fixed phases. Four prototypes passed; 11 public
+declarations and one private helper. Production build and all six
+actual-path strict checks ACTUALLY passed, session82449 exit0:
+build84.919s and strict batch114.151s. Source/umbrella logs are empty;
+all eleven new declarations have only standard Lean axioms. Independent
+source review and root source/registry/receipt QA passed. Final unchanged
+full gates remain required.
+See [scope and receipts](NONCOMPACT_SHARP_DOMAIN_C547.md).
+Root reread complete paper64--73 and visually checked73. Next audit the
+actual O-segment (8.5)--(8.6) carrier/order/measure-normalization bridge;
+support equality alone is insufficient. Full source, positive d/epsilon,
+continuity/nonnegativity and unnormalized one-sided scope remain explicit.
+Keep all external ownership and protected main edits unchanged.
+
 ## Latest operational frontier: C546 (2026-09-17)
 
 C545 COMPLETE and PUSHED at eca7e3cb, tree000175ee. Final82231 actual0
