@@ -1,5 +1,28 @@
 # Progress log
 
+## C548: Normalized original-bond ov-chain/star measure identity (2026-09-18)
+
+Six additive modules prove literal residual-Dirac normalization, independent
+chain and selected-anchor recursions, and equality on the SAME original
+bond carrier through exact native-volume coordinate permutations.
+The stable selected-first list certifies both coordinate blocks. Actual
+parent-atom injectivity plus path counting isolates the singleton
+no-child-bond exception; no false total child-bond map is introduced.
+93 public declarations, six private helpers; all six prototypes strictly
+passed. Independent production source review passed.
+Production build and all eight actual-path strict checks ACTUALLY passed,
+session77268 exit0: build85.615s and strict batch153.039s. Every check used
+trust=0, warningAsError=true and autoImplicit=false. All source/umbrella
+logs are empty; all 93 new public declarations use only standard Lean axioms.
+Frozen sources, exact registrations, private exclusion, command/log hashes,
+environment receipts and preservation of prior-source bytes passed root QA.
+Final unchanged full gates remain required before checkpoint.
+See [exact scope and evidence](OV_CHAIN_MEASURE_C548.md).
+The actual output-anchor/edge assignment and full singular-operator
+reassembly remain; neither Proposition 8.14 nor Sections 1--8 is closed.
+C547 COMPLETE and pushed b8b9d3c8; final69167 actual0 in88.732s,
+push and exact remote85280 actual0. Do not repeat finished gates.
+
 ## C547: Noncompact sharp-domain lower/liminf cut estimate (2026-09-18)
 
 Four additive modules REMOVE compact support from the nonnegative

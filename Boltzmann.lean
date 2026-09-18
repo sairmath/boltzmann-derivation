@@ -2261,6 +2261,8 @@ import Boltzmann.Molecule.Cutting.FourCount
 import Boltzmann.Molecule.Cutting.Mono
 import Boltzmann.Molecule.Cutting.OvNotions
 import Boltzmann.Molecule.Cutting.OvOrder
+import Boltzmann.Molecule.Cutting.OvSegmentBondCoordinates
+import Boltzmann.Molecule.Cutting.OvSegmentParentEmbedding
 import Boltzmann.Molecule.Cutting.PieceShape
 import Boltzmann.Molecule.Cutting.Prop122
 import Boltzmann.Molecule.Cutting.Regular
@@ -3332,6 +3334,10 @@ import Boltzmann.Molecule.Definition812CutSharpDomainNoncompact
 import Boltzmann.Molecule.Definition812CutStarCarrier
 import Boltzmann.Molecule.Definition812CutStarCoordinates
 import Boltzmann.Molecule.Definition812CutWholeDomainIteratedLimit
+import Boltzmann.Molecule.Definition814DiracCopyChain
+import Boltzmann.Molecule.Definition814OriginalBondChainMeasure
+import Boltzmann.Molecule.Definition814SelectedAnchorMeasure
+import Boltzmann.Molecule.Definition814SelectedBondReindex
 import Boltzmann.Molecule.DeletedClusterGraph
 import Boltzmann.Molecule.DeletedClusterGraphComponents
 import Boltzmann.Molecule.DeletedClusterGraphIsomorphism

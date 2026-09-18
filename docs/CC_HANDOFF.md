@@ -1,5 +1,32 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C548 (2026-09-18)
+
+C547 COMPLETE and PUSHED b8b9d3c8, tree0dd5f27b. Final69167 actual0
+in88.732s; safe mainFF/sairmath push/exact remote85280 actual0.
+C548 proves the finite local ov-chain/selected-anchor measure identity by
+independent literal residual-Dirac recursions and exact SAME-original-bond
+coordinate transport. Stable selected-first enumeration, native phase
+volume, infinite lower integrals and degenerate finite cases are retained.
+Actual parent embedding and the exact path count derive the singleton
+child-bond exception. All six prototypes passed; independent production
+source review passed. 93 public declarations, six private helpers.
+Production build and all eight actual-path strict checks ACTUALLY passed,
+session77268 exit0: build85.615s and strict batch153.039s. Every check used
+trust=0, warningAsError=true and autoImplicit=false. All source/umbrella
+logs are empty; all 93 new public declarations use only standard Lean axioms.
+Frozen sources, exact registrations, private exclusion, command/log hashes,
+environment receipts and preservation of prior-source bytes passed root QA.
+Final unchanged full gates remain required before checkpoint.
+See [scope and receipts](OV_CHAIN_MEASURE_C548.md).
+Next locate the actual exceptional first atom and construct Definition
+8.12(3)'s actual output-copy assignments before full operator reassembly.
+Do not identify the exception with possibly empty lowestAtoms or infer
+a selected child bond from a selected atom. Keep original ends, SAME Q,
+radial factors, epsilon powers and the ordered free/fixed integration.
+This is not general Proposition 8.14, unrestricted Delta or theorem closure.
+All external ownership and protected main edits remain unchanged.
+
 ## Latest operational frontier: C547 (2026-09-18)
 
 C546 COMPLETE and PUSHED a88a53cd, tree765077a1. Full20481 actual0

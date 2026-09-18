@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C548: Local normalized equation (8.5)--(8.6) bond-measure identity (2026-09-18)
+
+The [93 proved interfaces](OV_CHAIN_MEASURE_C548.md) expand the local
+Dirac support observation into exact normalization of independently
+defined chain/star measures. An explicit stable selected-first permutation
+transports them to the same original high-to-low bond carrier, with
+native product-volume preservation and no Jacobian premise.
+Definition 3.1's actual parent reader is injective; its missing-child
+endpoint is a derived singleton under the original exact path hypotheses.
+Selected atoms, their possibly absent child bonds and Definition 8.12(3)
+output-copy assignments are NOT conflated. Complete relevant pages25--27
+and64--73 were read; no full operator or Proposition 8.14 closure is claimed.
+
 ## C547: Noncompact one-sided regular approximation of (8.3)--(8.4) (2026-09-18)
 
 The [11 proved interfaces](NONCOMPACT_SHARP_DOMAIN_C547.md) remove compact

@@ -1,5 +1,23 @@
 # Statement review and freeze ledger
 
+## C548: Exact original-bond Dirac chain/star measures (2026-09-18)
+
+The [six-source manifest](OV_CHAIN_MEASURE_C548_SHA256.txt) freezes
+93 public declarations and excludes six private helpers.
+The [proof record](OV_CHAIN_MEASURE_C548.md) fixes literal translated
+zero-Diracs, independent bind recursions, original one-root phase volume,
+native bond identities and ordered selected/complement coordinate blocks.
+The actual child-bond image exception is derived, not assumed away.
+All six prototypes strictly passed; all 3654 prior sources unchanged.
+Independent production source review passed.
+Production build and all eight actual-path strict checks ACTUALLY passed,
+session77268 exit0: build85.615s and strict batch153.039s. Every check used
+trust=0, warningAsError=true and autoImplicit=false. All source/umbrella
+logs are empty; all 93 new public declarations use only standard Lean axioms.
+Frozen sources, exact registrations, private exclusion, command/log hashes,
+environment receipts and preservation of prior-source bytes passed root QA.
+Final unchanged full gates remain required before checkpoint.
+
 ## C547: Noncompact nonnegative original-domain cut estimate (2026-09-18)
 
 The [four-source manifest](NONCOMPACT_SHARP_DOMAIN_C547_SHA256.txt) freezes
