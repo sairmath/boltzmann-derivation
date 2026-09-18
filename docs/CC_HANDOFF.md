@@ -1,5 +1,35 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C569 (2026-09-18)
+
+C568 COMPLETE and PUSHED943439301b3c24aed8fbeec07209bd069fc9fc71.
+Final unchangedfull99851 actual0 94.373s; safeFF/push/readback77039 actual0.
+C569 removes a real future-dependence obstruction: actual one-O time
+integration can move after its complete genuine suffix, keeping the same
+full-history Q and restoring the original signed clock. No atom kernels
+or phase dependencies are commuted incorrectly. Actual preceding source,
+zero fibers and future killing mass are retained.
+Three modules614lines28public/1private, all3789prior sources unchanged.
+See [scope and evidence](OV_ACTUAL_OVERLAP_CLOCK_DEFERRAL_C569.md).
+Production runner95472 ACTUALLY completed: build exit 0 in51.586s,
+then all five actual-path strict checks exit 0 in104.500s (three sources,
+umbrella and audit), on tree
+`c30bb4bd17d57d885a7e9fb61908e0c22edfcedb`.
+Strict results SHA256:
+`c9ea838b17bcf0b2fa161a9a7baf3bf9cb1c0f1fe471485e89192fdf94fc6afe`;
+environment SHA256:
+`34841e1e0dd7232bbba56468401f656c4cea97ff24738374496d8fecbb4ff962`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Next independently construct finite selected-O reduced recursion and exact
+conditional clock product, counting each ORIGINAL atom once. Source phase
+correlation remains; this is not a native-volume root marginal.
+Full classwise singular transport, mixed fixed-bottom/top, unrestricted
+Delta and physical acceptance remain; no P7.5/P8.14 closure.
+New BFK/Sections12--15 remain external.
+
 ## Latest operational frontier: C568 (2026-09-18)
 
 C567 COMPLETE and PUSHEDbbbe58cd9ec426ce72fa5e67f499624d7e842929.

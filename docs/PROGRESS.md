@@ -1,5 +1,31 @@
 # Progress log
 
+## C569: Actual O clock through the complete future (2026-09-18)
+
+Three additive modules,614lines28public/1private. True future kernels are
+covariant under replacing one stored past clock, keeping all phase pairs
+and future clocks. An independently built original radial-time/ONE-flux
+clock law exactly reconstructs the O source. Tonelli now defers one actual
+O clock through ANY genuine future, including C atoms/shared lines, with
+that clock restored in SAME full Q. The existing longer-prefix consumer
+holds at EVERY original bottom and retains its actual earlier law.
+See [scope and evidence](OV_ACTUAL_OVERLAP_CLOCK_DEFERRAL_C569.md).
+Production runner95472 ACTUALLY completed: build exit 0 in51.586s,
+then all five actual-path strict checks exit 0 in104.500s (three sources,
+umbrella and audit), on tree
+`c30bb4bd17d57d885a7e9fb61908e0c22edfcedb`.
+Strict results SHA256:
+`c9ea838b17bcf0b2fa161a9a7baf3bf9cb1c0f1fe471485e89192fdf94fc6afe`;
+environment SHA256:
+`34841e1e0dd7232bbba56468401f656c4cea97ff24738374496d8fecbb4ff962`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Finite selected-atom iteration and correlated classwise singular/fixed-end
+gluing remain; no P7.5/P8.14/first-eight closure.
+C568 complete/pushed94343930; finalfull99851 and push77039 actual0.
+
 ## C568: Original first-top anchored terminal surface (2026-09-18)
 
 Six additive modules,934lines29public/3private. Exact reverse-live owner

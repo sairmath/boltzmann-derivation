@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C569: Definition7.3 O time factor through actual future (2026-09-18)
+
+The [proof record](OV_ACTUAL_OVERLAP_CLOCK_DEFERRAL_C569.md) uses (7.4)'s unchanged O phases
+and the actual causal phase reader to defer one original O clock through
+the genuine later source. Original radial-time law and ONE flux are kept;
+the same full joint test receives the time restored at its original index.
+The exact longer-prefix theorem holds at EVERY original bottom input,
+including future C atoms and shared lines. Complete printed64--75 source
+context was reviewed. Finite classwise clock/copy regrouping and general
+fixed-end Proposition8.14 remain; no singular-source equality is inferred
+from vector-only normalization or support.
+
 ## C568: Definition7.3 original first-top surface branch (2026-09-18)
 
 The [proof record](OV_FIXED_FIRST_TOP_TERMINAL_SURFACE_C568.md) gives the opposite genuine

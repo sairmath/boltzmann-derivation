@@ -1,5 +1,32 @@
 # Statement review and freeze ledger
 
+## C569: Actual O-clock deferral with all original history retained (2026-09-18)
+
+The [three-source manifest](OV_ACTUAL_OVERLAP_CLOCK_DEFERRAL_C569_SHA256.txt) freezes28public
+declarations; one private helper is excluded. All radii/dimensions and
+zero-length suffixes remain. Explicit O-kind is the source premise;
+no contact, free-end, positive-radius, Markov or measure-equality premise.
+Actual past-clock covariance preserves phase pairs, all other clocks,
+bottoms and future mass. The independently constructed radial.withDensity
+clock contains ONE flux and its actual zero branch. Q restores the exact
+original stored clock, including any original time indicators.
+See [scope and evidence](OV_ACTUAL_OVERLAP_CLOCK_DEFERRAL_C569.md).
+Production runner95472 ACTUALLY completed: build exit 0 in51.586s,
+then all five actual-path strict checks exit 0 in104.500s (three sources,
+umbrella and audit), on tree
+`c30bb4bd17d57d885a7e9fb61908e0c22edfcedb`.
+Strict results SHA256:
+`c9ea838b17bcf0b2fa161a9a7baf3bf9cb1c0f1fe471485e89192fdf94fc6afe`;
+environment SHA256:
+`34841e1e0dd7232bbba56468401f656c4cea97ff24738374496d8fecbb4ff962`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+No actual source-clock invariance, independent star-root marginal, general
+mixed fixed-end law or full P8.14 is asserted.
+C568 finalfull99851/safe push77039 actual0.
+
 ## C568: Original first anchor, second native complement (2026-09-18)
 
 The [six-source manifest](OV_FIXED_FIRST_TOP_TERMINAL_SURFACE_C568_SHA256.txt)
