@@ -4,29 +4,31 @@ Repository: `sairmath/boltzmann-derivation`.
 Branch: `worker/section15-error-cutting`.
 Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
 
-Delivery status (2026-09-18 local date): the tenth continuation follows
-fully verified code commit `551f0d15204f166a12ae4929a6913498f1384ed0`
-and receipt `5cb63414a137cb6ccb3c1822f5f5b1bb9fac12f4`. It constructs
-the real first-bad prefix, transfers its bounds to the actual molecule,
-cuts actual single components using only the ambient E certificate, and
-constructs corrected exact-root truncation fibers and their class-integral
-sums. The frozen batch contains 26 new modules and 126 audited public
-declarations, bringing the worker inventory to 412 modules and 2222
-registered declarations. These counts are not a closure percentage.
-The individual checks and aggregate receipt are recorded below.
-Author, committer and SSH delivery remain `ianlovecode`.
-The complete tenth full-repository gate passed for code commit
-`d9228f6aa33465197f02579c1590647521c31935`, which is pushed.
+Delivery status (2026-09-18 local date): the eleventh continuation follows
+fully verified code commit `d9228f6aa33465197f02579c1590647521c31935`
+and receipt `d7cb34f8b152990151aa3d24b1f0af3cba7a94a3`. It constructs
+the original associated source's exact local layers, event partition and
+actual isolated subsystem paths. It also constructs a causal finite-history
+guard without the unsound global layered oracle, proves actual certified
+prefix caps and free-gap laws, and constructs measurable cap-qualified word
+branches. The same original E history now bounds each genuine after-event
+prefix component by the original G. The new batch contains 17 modules and
+142 public declarations, bringing the worker inventory to 429 modules and
+2364 registered declarations. These counts are not a closure percentage.
+The strict aggregate and whole-repository receipts are recorded below only
+when obtained. Author, committer and SSH delivery remain `ianlovecode`.
 
 There is now a PROVED internal obstruction, not just a missing bridge:
 the current `Definition48GrandCanonicalDynamics` type is uninhabited.
 Its mandatory globally certified two-particle history oracle contradicts
 the existing first-band head-on-collision counterexample. No contradiction
 is used to claim a physical inequality or Section 15 closure. The actual
-local history and canonical positive-grid constructions avoid this global
-oracle. Repairing the upstream semantic interface requires changing core
-definitions, which this worker has not done. Full Section 15 and the
-physical exact-root (3.20) application are NOT claimed closed.
+local history, canonical positive-grid and new unlayered causal constructions
+avoid this global oracle. No core definition has been changed. The new guard
+still needs its source-compatible physical realization and downstream
+consumer integration; it is not identified with the existing uninhabited
+global input. Full Section 15 and the physical exact-root (3.20) application
+are NOT claimed closed.
 
 The sixth continuation is now source-frozen: 58 new modules and 258 new
 registered public declarations, bringing the worker inventory to 318 modules
@@ -82,7 +84,7 @@ The source is [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3),
 printed pages 177--187. Its PDF was downloaded and its SHA256 checked against
 [PAPER_VERSION.md](PAPER_VERSION.md):
 `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
-Pages 59--61, 150, 177, 180--181 and 184--186 were also rendered for visual checking of the
+Pages 27--30, 59--61, 150, 177, 180--181 and 184--186 were also rendered for visual checking of the
 definitions, orientation conventions, figures, exponents and constants.
 No source constant is replaced.
 
@@ -99,6 +101,18 @@ NoTwo structural hypotheses. Outside that context, the two-bond construction
 is a raw multigraph extension, not silently the original source definition.
 
 ## Source mapping: established components
+
+### Eleventh continuation: original local sources and causal finite histories
+
+| Source | Modules | Exact scope |
+|---|---|---|
+| Definitions 3.5 and 3.22, local clocks | `Section15LocalLayerRenumbering`, `Section15AssociatedLocalSource` | Renumbers only an auxiliary layer presentation by `k - ellLo + 1`. Proves well-formedness, identical roots and per-layer atoms, and exact translated time windows and associated horizon. Constructs a positive local prescribed reduction and its actual particle-label agreement on the SAME trajectory and original raw incidence. No original `ellLo = 1` hypothesis, changed root carrier or new physical certificate is introduced. |
+| Proposition 15.2 and (15.6), actual interval geometry | `HardSphere/Section15AssociatedCollisionGeometry`, `Section15LocalSubsystemEvents`, `Section15AssociatedSubsystemPartition` | The original associated event map gives exact atom/event and particle-line correspondences. The real selected events partition into disjoint chronological gaps, at most `2q+1`, with actual active particles at most the ORIGINAL bottom-boundary count q. Entire real intervals are isolated; local admissibility of the actual projected trajectory is derived. The collision-time image equals the actual subsystem collision set, with original times, labels and cardinalities preserved. This geometry does NOT assert E dynamics, no ignored contacts or a numerical BFK bound for arbitrary associated trajectories. |
+| Definition 4.3, literal causal decision | `HardSphere/Section15UnlayeredGraphGate`, `Section15FiniteHistoryGate`, `Section15CausalHistoryGoverning` | Defines the literal two-case component rule on actual strictly-past collision graphs, with both source size readings explicit. Proves graph-isomorphism invariance and independence of the regular extension of the SAME closed history. Constructs a total Boolean governing property on the existing admissible-history carrier; no-regular-extension histories explicitly receive false. Every regular history computes its actual graph rule, and genuine positive local witnesses agree away from a terminal collision. The time-zero rule is proved for every admissible zero history. No all-history finiteness or globally sound layered oracle is assumed. |
+| Proposition 4.5(5), actual prefix caps | `HardSphere/Section15CausalCollisionCaps` | For a SUPPLIED certificate of the new causal rule and its finite regular horizon, derives each actual collision's pre-event rule from the certificate's collision iff. Proves that the pre-event word is exactly `take i`, then inductively proves all actual prefix component particle/rank caps for the explicit particle-line reading. Only `1 <= Lambda` is needed. No cap invariant is assumed. This neither constructs the certificate nor changes the printed atom-count reading into a particle-count assertion. |
+| Definition 4.3 and Appendix A, enabled physical contacts | `HardSphere/Section15CausalFreeGap`, `Section15CausalOpenGapGate`, `Section15CausalLineWordLabels`, `Section15CausalWordGate` | Proves actual strictly-past words and decisions constant on `(a,b]` of a free interval and excludes enabled strict contacts on `(a,b)`, deriving readers from actual outgoing limits. Exact label/word graph isomorphisms preserve every original event index and prefix. Recursive branches append the real next pair, test its preceding cap rule and exclude only ENABLED open-gap contacts. Joint measurability, exact source/target and restricted full-line volume are proved for these same maps. Actual complete-word coverage, endpoint rigidity, a physical flow partition and (3.20) are not yet claimed. |
+| (5.96)--(5.97), genuine first-bad E component | `HardSphere/Section15ActualComponentCollisionBound`, `Section15BadPrefixComponentCollisionBound` | Selects events in an actual physical component, proves exact edge multiplicity, participation and line convexity, and derives the original G bound from the SAME E certificate plus the independent subsystem BFK input. The actual after-event midpoint identifies the word with precisely `take (i+1)`. No grid reduction or E-certified free continuation is needed. This applies in particular to the already constructed first-bad prefix, not to every summand of the enlarged structural error sum. |
+| Definition 8.3 and Proposition 12.2, nonfull boundary audit | `Cutting/Section15LocalFreeFullness`, `Section15NonfullSweep` | A genuine free output is full exactly when its selected atoms have no original fixed ports. Cutting all atoms therefore does not repair nonfullness. Actual one-sided UP/DOWN sweeps of qualified nonfull inputs have zero Four count and E/noB/no44 outputs. Neither a universal no-Bad claim nor the missing positive Good count is inferred. |
 
 ### Tenth continuation: actual component sources and corrected root fibers
 
@@ -311,7 +325,30 @@ realized without an upstream semantic repair. This is not a permissible
 BFK/Alexander dependency and not evidence against the paper. The worker
 does not change the core band, zero-layer, oracle or error definitions.
 Local terminal-witness and canonical-original-grid endpoints avoid that
-global context and remain independently constructive.
+global context and remain independently constructive. The new causal guard
+also avoids it, since the exact rule reads the actual strict-past graph
+without a layer parameter. A history with no finite regular extension has
+an explicit false fallback, not a purported certified or AE-null value.
+Actual supplied causal certificates now have proved particle-line prefix
+caps and enabled-contact exclusion. Their physical existence, complete
+word coverage/rigidity and downstream error identification remain work.
+
+A renewed source audit isolates an additional scope issue. Definition 3.7
+permits ignored contacts, Definition 3.8 is exhaustive only for actual
+collisions, and Definitions 3.17/3.22 describe M-prescribed dynamics rather
+than E dynamics. The literal Q in (7.8) and listed collision factors in
+(7.3) do not exclude all unlisted contacts. Proposition 15.2's proof and
+footnote 17 instead invoke the E-dynamics bound in Appendix A. Thus an
+arbitrary prescribed reduction or nonzero Q cannot supply that E witness.
+ONE genuine E realization suffices to bound a FIXED molecule's structural
+closures; every point of its Q support need not be an E trajectory.
+The actual first-large component generated in (5.96) supplies such a
+witness. The spectator-root padding on pages 59--60 must NOT be declared
+one globally E-realized trajectory. Enlargement to all structural terms
+in (5.98)--(5.100) loses the per-index generating witness. Retaining and
+proving a refined majorant over the E-generated component subfamily of the
+SAME exact root fibers is an internal source-generation obligation, not a
+new permitted external theorem or a consequence of bare (3.20).
 
 The following are internal obligations, not additional named external
 theorems that can be freely postulated:
@@ -591,6 +628,22 @@ BFK/Alexander inputs.
   as a counterexample to the complete preprocessed Section 15 context.
 
 ## Verification receipt
+
+### Eleventh checkpoint freeze
+
+The frozen continuation has 17 new modules and 142 public declarations;
+it adds no structures, constructors, projections or instances outside this
+inventory. Each new source passed individual `LEAN_NUM_THREADS=1`
+compilation with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+The independent complete aggregate is
+`tmp/Section15EleventhCheckpointAudit.lean`, with inventory
+`tmp/Section15EleventhCheckpointInventory.json` and output
+`tmp/section15-eleventh-checkpoint-audit.log`. At 2026-09-18 14:48 UTC it
+passed with 142 expected and 142 actual results, no missing or extra result,
+and only `propext`, `Classical.choice` and `Quot.sound`. No axiom, sorry,
+unsafe or native-decide declaration is introduced. The new source graph
+is frozen for the canonical full-repository gate; a successful aggregate
+is not yet a receipt for that whole gate.
 
 ### Tenth checkpoint freeze
 
