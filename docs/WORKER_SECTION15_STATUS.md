@@ -642,8 +642,21 @@ The independent complete aggregate is
 passed with 142 expected and 142 actual results, no missing or extra result,
 and only `propext`, `Classical.choice` and `Quot.sound`. No axiom, sorry,
 unsafe or native-decide declaration is introduced. The new source graph
-is frozen for the canonical full-repository gate; a successful aggregate
-is not yet a receipt for that whole gate.
+was frozen throughout the canonical full-repository gate.
+
+At 2026-09-18 15:01 UTC the canonical
+`LEAN_NUM_THREADS=3 bash scripts/verify.sh` was confirmed complete with
+exit 0. The log is `tmp/section15-eleventh-full-verification.log`: 12120
+build jobs, 3464 umbrella modules, 3465 trust-audited files, 7345 internal
+import edges, 21126 permitted-axiom checks and 23279 blueprint declarations.
+English checks passed for 30 project documents; local links passed for
+31 documents and 576 links. The absent examples target was skipped normally,
+and generated/dependency cleanliness passed. The existing nonfatal
+`/usr/local/lib` linker-directory warning did not affect the declaration
+check. This receipt covers code commit
+`b8ea4b08521bcf03b1bcffeb77b0dc517e5385fd`, not later continuation.
+Its author and committer are both `ianlovecode`. Receipt documentation is
+separately checked before its commit and same-account GitHub SSH delivery.
 
 ### Tenth checkpoint freeze
 
