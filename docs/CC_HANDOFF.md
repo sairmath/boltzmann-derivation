@@ -1,5 +1,25 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C540 (2026-09-17)
+
+C539 is COMPLETE and ACTUALLY PUSHED atbb1049d1,tree841b330b,
+finalfull13376 exit0 in125.597s;push+remote90274 exit0. Do not rerun it.
+C540 constructs actual cut E-star equivalences and standalone output sum,
+dependent fixed-phase gluing,exact original atom partition/exponent sum,
+and full-real ordinary variable-volume partition with pointwise readers.
+Four prototypes passed;33public declarations,nine excluded private helpers.
+Fresh production build and six actual-path strict source/umbrella/audit
+checks ACTUALLY passed,session71128 exit0. Final unchanged full gates
+precede the checkpoint;no earlier source changed.
+See [exact source,scope and receipts](CUT_INTEGRATION_CARRIERS_C540.md).
+C-only paper interpretation is explicit. Do not infer singular contact
+composition or independent fixed parameters from ordinary volume.
+Next actual fixed-end/contact or ordered integral bridge;general O-segment
+Dirac reassignment and physical acceptance remain separate dependencies.
+Important verified milestone pushes via sairmath SSH are authorized;
+preserve dirty main PARALLEL_WORK_SPLIT and all external ownership.
+Earlier operational snapshots below are historical.
+
 This is the short operational handoff for CC (Claude Code).  It supersedes
 the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed

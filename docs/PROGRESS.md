@@ -1,5 +1,21 @@
 # Progress log
 
+## C540: Actual cut integration carriers and variable volumes (2026-09-17)
+
+Four additive modules derive actual whole-cut and standalone-output E-star
+equivalences,dependent fixed-phase gluing,original atom partitions,integer
+exponent sum,and ordinary full-real variable-volume product preservation.
+Four pointwise readers retain original phases and signed clocks;inherited
+fixed ends and empty carriers remain. 33public declarations,nine private
+helpers;all four prototypes and fresh production build plus six actual-path
+strict source/umbrella/audit checks ACTUALLY passed,session71128 exit0.
+Final unchanged full gates precede the checkpoint;see [source and scope](CUT_INTEGRATION_CARRIERS_C540.md).
+The paper interpretation is Definition8.3(1)/8.12(2),the C-only case.
+Ordinary product volume is NOT singular contact-operator composition.
+C539 is complete and PUSHED atbb1049d1,full13376 exit0 in125.597s.
+General O-segment assignment,actual fixed-end contact composition,physical
+acceptance,unrestricted Delta and numbered closure remain open.
+
 ## C539: Actual all-O observed literal-input domination (2026-09-17)
 
 Three modules construct the actual all-O original full-real map and its

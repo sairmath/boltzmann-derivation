@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C540: Actual cut E-star partition and ordinary-volume chart (2026-09-17)
+
+The [four-source manifest](CUT_INTEGRATION_CARRIERS_C540_SHA256.txt) freezes
+33 public declarations and excludes nine private helpers. The [proof record](CUT_INTEGRATION_CARRIERS_C540.md)
+fixes actual original-edge copies,dependent fixed readings,the two actual
+output carriers,original signed clocks,integer exponents and ordinary
+Lebesgue product normalization. Empty and inherited-fixed cases remain;
+no fullness is inserted. All prototypes and fresh production build plus
+six actual-path strict source/umbrella/audit checks ACTUALLY passed,
+session71128 exit0. Exact source/index/compiler/command/log receipts are
+in the proof record;final unchanged full gates precede the checkpoint.
+Definition8.3(1)/8.12(2) C-only interpretation is NOT the
+general O-segment surgery or a full Proposition8.14 assertion.
+
 ## C539: Actual all-O original-carrier observed inequalities (2026-09-17)
 
 The [three-source manifest](ALL_O_OBSERVED_INPUT_C539_SHA256.txt) freezes

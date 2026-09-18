@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C540: Exact carrier/prefactor step of Proposition8.14 (2026-09-17)
+
+The [33 interfaces](CUT_INTEGRATION_CARRIERS_C540.md) implement the actual
+Definition8.3(1)/8.12(2) E-star partition and dependent fixed assignment.
+Standalone output atom and integrated-edge SUM equivalences derive the
+printed exponent arithmetic. The genuine original full-real variable
+chart preserves ordinary product Lebesgue volume and each original phase
+and clock. This proves the carrier/normalization step of(8.3)--(8.4) for
+the existing C-only cutting construction;not singular Delta composition,
+general O-segment assignment(8.5)--(8.6),or full Proposition8.14.
+
 ## C539: Observed regular deletion stage toward Proposition8.13 (2026-09-17)
 
 The [eleven interfaces](ALL_O_OBSERVED_INPUT_C539.md) conjugate the actual
