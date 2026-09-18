@@ -1,5 +1,25 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C575 (2026-09-18)
+
+Three additive modules (569 lines, ten public and three private declarations)
+remove compactness from the terminal all-C cut's real-Q consumer, prove its
+exact literal-Q bottom-event L1 criterion, derive the genuine initial-source
+cut bound, and prove finite support splitting for the EXISTING regular
+functionals. [Scope and verification](TERMINAL_LITERAL_INPUT_INTEGRALS_C575.md)
+retains all source/cut hypotheses. Three current-hash scratch checks,
+production build and all five actual-path strict checks passed with actual
+exit zero; independent source and root receipt/axiom QA passed. Unchanged
+full gates still precede checkpoint. C574 is
+verified and actually on GitHub at de863be6af98a16777e0339f007a34896a8c364a.
+
+Do not restart completed head-recursion or native terminal-cut work. General
+cut composition/operation sequences, noninitial L1 and actual physical
+governing-event correspondence remain. The latter needs original Pro to
+agree with the actual all-O completed-before gate on precontacts, not an
+arbitrary oracle-acceptance wrapper. No P7.5/P8.14/8.18 or first-eight-section
+closure is claimed. New Alexander/BFK and Sections 12--15 remain external.
+
 ## Latest operational frontier: C574 (2026-09-18)
 
 Nine additive modules (1310 lines, 22 public and six private declarations)

@@ -1,5 +1,20 @@
 # Progress log
 
+## C575: Actual literal input and finite support splitting (2026-09-18)
+
+Three modules, 569 lines, ten public theorems and three private helpers.
+The actual terminal all-C cut now preserves L1 of any measurable original
+real Q in BOTH directions. The literal (7.8) input needs no compactness;
+its cut L1 is equivalent to the original ordinary-bottom event condition.
+Normalized initial data derive cut L1 and the normalized iterated upper
+bound. Separately, finite measurable support splitting proves the actual
+regular functional's (8.9) sum identity, including signed tests with
+branch L1 derived from original L1. [Exact scope and evidence](TERMINAL_LITERAL_INPUT_INTEGRALS_C575.md).
+All three scratch checks, production build (61.730s), five actual-path strict
+checks (112.091s), independent source QA and root receipt/axiom QA passed.
+Unchanged full gates are required before commit. No positive-time L1, physical-event or general-cut
+closure is inferred. C574 was verified and pushed as de863be6af98a16777e0339f007a34896a8c364a.
+
 ## C574: Actual terminal-cut star coordinates and real integrals (2026-09-18)
 
 Nine additive modules, 1310 lines, 22 public declarations and six private

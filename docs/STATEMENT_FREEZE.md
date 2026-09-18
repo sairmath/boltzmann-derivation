@@ -1,5 +1,18 @@
 # Statement review and freeze ledger
 
+## C575: Literal-Q L1 equivalence and actual regular splitting (2026-09-18)
+
+Manifest TERMINAL_LITERAL_INPUT_INTEGRALS_C575_SHA256.txt freezes three
+additive modules and ten public declarations; three private helpers are
+excluded. All 3859 prior source modules are unchanged. Original fullness,
+terminal singleton/all-C and positive dimension/radius remain in the cut
+consumers; initial-source bounds require genuine zero bottom times and
+0 < epsilon <= 1. Finite support splitting still requires original fullness,
+but not terminality, all-C or positive dimension/radius, and retains signed
+Q with DERIVED branch L1. [Scope and evidence](TERMINAL_LITERAL_INPUT_INTEGRALS_C575.md)
+records completed scratch checks, production build and all five actual-path
+strict checks; unchanged full verification remains required before commit.
+
 ## C574: Literal star/time normalization and original real integral (2026-09-18)
 
 The nine-source manifest TERMINAL_STAR_REAL_INTEGRALS_C574_SHA256.txt freezes

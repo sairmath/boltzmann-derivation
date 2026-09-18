@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C575: Literal (7.8), terminal (8.3)--(8.4), finite splitting (8.9)
+
+Locked printed pages 65--68 and 70--75. The actual measurable literal Q
+retains its density, initial links, minus shift, time indicator and epsilon
+factor. Its terminal native-cut L1 is equivalent to the existing original
+event-weight condition and is derived from genuine normalized initial data.
+The finite support-partition identity now holds for the existing regular
+lower/real functionals, not only toy input supports. [Source map and evidence](TERMINAL_LITERAL_INPUT_INTEGRALS_C575.md).
+No general-cut or complete operation-sequence result is asserted. Three
+scratch modules, production build and all five actual-path strict checks
+passed; unchanged full gates remain required before checkpoint.
+
 ## C574: Proposition 8.14 (8.3)--(8.4), terminal all-C source consumers
 
 Locked printed pages 64--75, with 72--74 reread. Literal star/time cut-chart
