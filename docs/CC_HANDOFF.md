@@ -5,7 +5,30 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C537 (2026-09-17)
+## Current operational frontier: C538 (2026-09-17)
+
+COMPLETE literal-Q inputs now have an actual singular-measure AE bridge,
+not just equal scalar integrals. The original whole-D restricted bottom
+marginal proves it. Generaliso pointwise constructed-factor transport and
+actual AE independent-factor transport support arbitrary phase/clock
+observations:product L1 iff,lower equality,and real equality with derived
+targetL1. Three additive modules,nine public theorems,two private helpers.
+All prototypes and fresh production build plus five actual-path strict
+source/umbrella/audit checks ACTUALLY passed,session53360 exit0. Final
+unchanged full gates precede the checkpoint. See [scope and evidence](OBSERVED_LITERAL_INPUT_C538.md).
+Next prove actual all-O observed domination through original full-real
+coordinates;never pretend an arbitrary deleted-clock observation descends.
+Physical acceptance,fixed-end cutting and unrestricted Delta remain open.
+All newAlexander/BFK/Section15/counting ownership remains external.
+
+C537 is COMPLETE and actually pushed to GitHub main34e4044a,
+treeefdd3ea8,full75323 exit0 in109.862s,logSHA256
+5e96cdbdea885d7bce2e820f688aa5483884a062a2a0e56b65a08d66e3f096bf.
+The human authorizes important verified milestone pushes via sairmath SSH
+then continued proof work. Do not push drafts,protected files or divergent
+history. Existing heartbeat remains active,no duplicate.
+
+### Completed predecessor C537
 
 Arbitrary admissible whole initial-link factors and INDEPENDENT normalized
 labels now have a proved actual bottom-chart AE comparison. Exact regular

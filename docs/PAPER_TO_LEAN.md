@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C538: Input-level and observed bridges for (7.5)--(7.8) (2026-09-17)
+
+The [nine new theorems](OBSERVED_LITERAL_INPUT_C538.md) upgrade ordinary
+bottom AE compatibility to COMPLETE original-Q AE compatibility under the
+actual singular regular measure,using its exact whole-D restricted marginal.
+A general molecule iso gives pointwise constructed-factor Q transport and
+actual source-AE arbitrary-factor transport. Genuine target observations
+on all phases/clocks pull back through that same chart;product L1 and
+lower/real equality preserve original normalization and infinite lower values.
+No equality of physical acceptance indicators,fixed-end cutting operator
+or unrestricted Delta is claimed,and no numbered result is declared closed.
+
 ## C537: Whole-factor and label choice for (3.9),(7.5)--(7.8) (2026-09-17)
 
 The [twenty new theorems](INITIAL_FACTOR_CHOICE_C537.md) prove uniqueness

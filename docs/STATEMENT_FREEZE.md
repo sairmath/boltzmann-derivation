@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C538: Actual singular-measure and observed-input correspondence (2026-09-17)
+
+The [three-source manifest](OBSERVED_LITERAL_INPUT_C538_SHA256.txt) freezes
+nine public theorems and excludes two private helpers. The [proof record](OBSERVED_LITERAL_INPUT_C538.md)
+fixes the genuine whole-D restricted bottom marginal,zero extension,
+full-real iso chart,independent labels/factors,actual observation pullback
+and original E-star factor. Real conclusions return derived target product
+L1 together with equality. No termwise inference from scalar identities
+or ambient-volume AE substitution is used. All prototypes and fresh
+production build plus three source checks,umbrella and global audit
+ACTUALLY strictly passed,session53360 exit0. Exact source/index/compiler/
+command/log receipts are in the proof record. Final unchanged full gates
+precede the checkpoint. All earlier sources unchanged.
+Regular-only scope and external ownership remain explicit.
+
 ## C537: Arbitrary whole-factor and actual-label invariance (2026-09-17)
 
 The [six-source manifest](INITIAL_FACTOR_CHOICE_C537_SHA256.txt) freezes

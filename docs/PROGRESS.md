@@ -1,5 +1,22 @@
 # Progress log
 
+## C538: Actual complete-Q AE and observed integral transport (2026-09-17)
+
+Three modules prove COMPLETE original-Q AE equality under the actual
+singular regular measure via its exact restricted bottom marginal.
+General iso transport is pointwise for the constructed factor and AE for
+independent labels/factors. Arbitrary observations of genuine phases/clocks
+give original product-L1 equivalence and lower/real integral equality.
+Nine public theorems,two excluded private helpers;all three prototypes
+ACTUALLY strictly passed. Fresh production build plus five actual-path
+source/umbrella/audit checks ACTUALLY passed,session53360 exit0. Final
+unchanged full gates precede the checkpoint.
+See [source,scope and evidence](OBSERVED_LITERAL_INPUT_C538.md).
+C537 is complete and pushed at34e4044a;full75323 exit0 in109.862s.
+No physical-indicator alignment,unrestricted Delta,fixed-end cutting or
+numbered closure is claimed. Next derive actual all-O observed domination,
+without claiming that arbitrary deleted-clock observables descend.
+
 ## C537: Independent literal factors and normalized labels (2026-09-17)
 
 Six modules prove AE uniqueness of arbitrary admissible WHOLE (3.9)
