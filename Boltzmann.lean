@@ -3,6 +3,7 @@ import Boltzmann.Basic.Measure
 import Boltzmann.Basic.PhaseSpace
 import Boltzmann.Combinatorics.EmptyMultigraphComponents
 import Boltzmann.Combinatorics.FiniteMultigraph
+import Boltzmann.Combinatorics.FiniteMultigraphComponentRankBound
 import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 import Boltzmann.Combinatorics.FiniteMultigraphForestEmbedding
 import Boltzmann.Combinatorics.FiniteMultigraphForestReflection
@@ -2628,6 +2629,7 @@ import Boltzmann.Molecule.ExactClusterIsomorphism
 import Boltzmann.Molecule.ExactDefinition320
 import Boltzmann.Molecule.ExactDefinition320SizeBound
 import Boltzmann.Molecule.ExactDefinition320TError
+import Boltzmann.Molecule.ExactDefinition320TruncationSizeBound
 import Boltzmann.Molecule.ExtendedReductionFirstEventMatchingAE
 import Boltzmann.Molecule.ExtendedReductionMeasurableQueryExtension
 import Boltzmann.Molecule.ExtendedReductionNextEventMatchingAE
@@ -2814,6 +2816,7 @@ import Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerationBoundary
 import Boltzmann.Molecule.RawComposedFiberEquivalence
 import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
 import Boltzmann.Molecule.Recollision
+import Boltzmann.Molecule.RecollisionComponentBound
 import Boltzmann.Molecule.RecollisionMultigraph
 import Boltzmann.Molecule.Remark513Normalization
 import Boltzmann.Molecule.Remark513NormalizedOrbit
