@@ -41569,6 +41569,61 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 314: truncation-error line bound and component recollision bounds (2026-09-18)
+
+Locked source: Definition 3.20(4) and equation (3.7), printed page 32;
+Definition 3.13 and Remark 3.14, printed page 28.
+
+Context.  Gate B1/B2 for the regular-`F` family is closed:
+`ExactIsFRepresentative.lineCount_le_exactFLineBound`,
+`.atomCount_le_exactFAtomBound` and
+`exactDefinition320FRootFiber_finite` bound the raw carriers of a corrected
+regular representative and prove every fixed-root fiber finite.  The three
+remaining families of `Proposition325ExactRootFiberClassEnumerations`
+(`fError`, `fTruncationError`, `tError`) had no carrier bound and no
+finiteness at all.  This cycle closes the line half for the truncation-error
+family and supplies the component form of Definition 3.13 that the
+corresponding atom half consumes.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Equation (3.7) per-layer line cap | `Definition320Parameters.truncationLayerLineBound`, `ExactIsFTruncationErrorRepresentative.card_linesOccurringAt_le` (`ExactDefinition320TruncationSizeBound.lean`) | Below the top layer the corrected clauses (1a)-(1b) give `A_k Lambda_k^2`; at the top layer equation (3.7) gives the literal `3 Lambda_ell`, with no cluster argument. |
+| **Gate B1 for `F^{trc.err}`** | `Definition320Parameters.exactFTruncationErrorLineBound`, `ExactIsFTruncationErrorRepresentative.lineCount_le_exactFTruncationErrorLineBound` | The COMPLETE raw carrier `lineCount` of a corrected truncation-error representative is bounded by the displayed parameters, using the named all-line lifespan boundary (Proposition 10.4(5), first sentence). |
+| Circuit rank of one component | `FiniteUndirectedMultigraph.circuitRank_componentSubgraph_le`, `.circuitRank_componentSubgraph_le_of_le` (`FiniteMultigraphComponentRankBound.lean`) | Complements the existing additivity lemma: a bound on the ambient circuit rank caps every component subgraph, since circuit rank is nonnegative. |
+| Definition 3.13 bounds descend to components | `RawIncidence.circuitRank_componentSubgraph_inducedBondMultigraph_le_recollisionNumber`, `.circuitRank_componentSubgraph_inducedBondMultigraph_le_of_recollisionNumber_le`, `.recollisionNumber_nonneg_of_componentSubgraph` (`RecollisionComponentBound.lean`) | Equation (3.7) caps `rho(M_ell)` on the COMPLETE top-layer atom set, whereas the collision bound of Proposition 7.2, proof part 1, consumes a cap on each cluster.  These lemmas are that conversion at the level of bond components. |
+
+Not proved here, and required before the truncation-error root fiber can be
+shown finite: the atom half of gate B2 for this family.  Its one missing step
+is the identification, for a layer all of whose atoms are C-atoms, of the
+exact layer cluster bond multigraph
+(`exactLayerClusterBondMultigraph`, whose edges are C-skeleton ov-segments)
+with the corresponding component subgraph of the induced bond multigraph on
+`atomsAt top` (whose edges are raw bonds).  With that identification, the
+chain closes as
+`exactLayerClusterRecollisionNumber <= rho(atomsAt top) <= 2 Gamma`, then
+`card_cAtom_le_of_componentSubgraph_circuitRank_le` bounds the top-layer
+atoms by `3 Lambda_ell (1 + 2 Gamma)`, and the regular-`F` encoding of
+`ExactDefinition320FRootFiberFinite.lean` applies verbatim.  Nothing here
+proves an atom, port, edge or link bound for the truncation-error family, any
+fiber finiteness, any enumeration, or any Proposition 3.25 statement.  The
+`TError` family is untouched.
+
+Recorded source observation for `FError`, not repaired here.  Definition
+3.20(2) reads "satisfy conditions (1a)-(1d), except that (1d) is assumed only
+for `ell' <= ell - 1`.  Moreover, for `ell' = ell`, instead of (1a) we assume
+that each component of `M_ell` contains `<= Lambda_ell` clusters and there
+exists a unique component that contains exactly `Lambda_ell` clusters."  Taken
+literally, the whole of (1a) is replaced at the top layer, so the per-cluster
+caps `|M_j|_p <= Lambda_ell` and `rho(M_j) <= Gamma`, and the root cap
+`|r(M_ell)| <= A_ell`, are all dropped there.  The committed
+`ExactDefinition320TopErrorClauseA` takes exactly that literal reading, and
+under it the top-layer clusters carry no size bound, so no carrier bound and
+no fiber finiteness can follow for `FError` as currently encoded.  The reading
+under which `FError` is bounded replaces only the component-cluster-count
+conjunct of (1a) and retains the per-cluster caps.  Which reading is intended
+is a source question, recorded here for review; nothing in this cycle changes
+the encoding.
+
 ## CYCLE 313: Proposition 12.3 and Definition 12.4 (2026-09-17)
 
 Locked source: printed pages 129-132 of the v3 paper (Proposition 12.3 with
