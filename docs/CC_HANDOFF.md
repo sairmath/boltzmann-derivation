@@ -1,5 +1,38 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C564 (2026-09-18)
+
+C563 COMPLETE and PUSHED297d89a50947c025eb4dd644ebcab668f7d693c8.
+Final unchangedfull14584 actual0 132.978s; FF/push/readback68028 actual0.
+C564 closes the actual vector-only free-star/fixed-star ordered integral:
+literal source subtypes, actual free anchors, independent selected chains,
+genuine translated copies and native untouched volumes. SAME joint Q and
+SAME original fixed parameters are retained. The whole fixed fiber is not
+assumed to have unit mass. Actual consumed printed coordinates are proved
+injective internal original O branches with the correct negative sign.
+Nine modules2561lines166public/16private; all3759prior sources unchanged.
+See [scope and evidence](OV_ACTUAL_CUT_STAR_VECTOR_C564.md).
+Production runner33054 ACTUALLY completed: build exit 0 in125.903s,
+then all eleven actual-path strict checks exit 0 in211.840s (nine sources,
+umbrella and audit), on tree
+`ebd2a8686b61b5077f6c907896b205abeea6a56a`.
+Strict results SHA256:
+`0502d74fa7fd9276c85159e62d14829342bcbbea7a4c8aa6e1643e5e7fa1f8b7`;
+environment SHA256:
+`7815b61be75ed6839fa48f50ad425b0d59b037b35dc58e41bf27220885307cfd`.
+Exact source/registry/environment and independent promotion QA passed.
+New declarations use only standard Lean axioms. Final unchanged full
+verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Next identify the actual remaining singular C/radial/unconsumed-O factors
+and full source measure under this vector disintegration, with exact
+clocks and fixed-end conditioning. Vector-only AE is not contact-measure
+AE. Do not reopen the proved singleton-lowest-C anchor/source readback:
+the printed selected edge lies INSIDE the segment, not across C scattering.
+Full singular source/operator gluing, unrestricted Delta and physical
+acceptance remain. No P7.5/P8.14/first-eight closure.
+NEW BFK and Sections12--15 remain external.
+
 ## Latest operational frontier: C563 (2026-09-18)
 
 C562 COMPLETE and PUSHED cbba89ecd6a57354a9eacf015f367598f5bea7ea.

@@ -1,5 +1,33 @@
 # Statement review and freeze ledger
 
+## C564: Actual star-vector joint law and branch-specific consumed factors (2026-09-18)
+
+The [nine-source manifest](OV_ACTUAL_CUT_STAR_VECTOR_C564_SHA256.txt)
+freezes166public declarations and excludes16private helpers.
+Actual original/free/fixed carriers and signed printed residuals are exact.
+There is one native phase-volume root per affected original class; only
+the genuine translated-copy kernels are Markov. Untouched volume and
+original fixed parameters remain, including empty and zero-dimensional
+cases. No test-factorization or finite-integral premise is introduced.
+Consumed coordinates are precisely internal O serial branches, not whole
+atoms. All other vector/radial profiles and original flux remain once.
+See [scope and evidence](OV_ACTUAL_CUT_STAR_VECTOR_C564.md).
+Production runner33054 ACTUALLY completed: build exit 0 in125.903s,
+then all eleven actual-path strict checks exit 0 in211.840s (nine sources,
+umbrella and audit), on tree
+`ebd2a8686b61b5077f6c907896b205abeea6a56a`.
+Strict results SHA256:
+`0502d74fa7fd9276c85159e62d14829342bcbbea7a4c8aa6e1643e5e7fa1f8b7`;
+environment SHA256:
+`7815b61be75ed6839fa48f50ad425b0d59b037b35dc58e41bf27220885307cfd`.
+Exact source/registry/environment and independent promotion QA passed.
+New declarations use only standard Lean axioms. Final unchanged full
+verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Full contact/radial/time source measure, mixed fixed-end disintegration,
+unrestricted Delta and physical acceptance are not asserted closed.
+C563 finalfull14584 and safe push/readback68028 actual0.
+
 ## C563: Literal fixed-top input and every-fiber original contact (2026-09-18)
 
 The [seven-source manifest](OV_RETAINED_FIXED_TOP_CONTACT_C563_SHA256.txt)

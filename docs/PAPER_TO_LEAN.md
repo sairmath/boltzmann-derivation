@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C564: Proposition8.14 actual vector-chain integration and printed residual mask (2026-09-18)
+
+The [proof record](OV_ACTUAL_CUT_STAR_VECTOR_C564.md) maps (8.5) onto actual
+Definition8.12 free/fixed star carriers and the original Definition7.3
+printed residuals. Actual internal original bond neighbors map injectively
+to original O-atom branch coordinates, with printed residual equal to the
+NEGATIVE chain increment. The finite mask keeps all other branches, C
+vector coordinates, radial profiles and flux once. Independently defined
+selected chains/copy fibers, finite class products and native untouched
+volume yield the SAME-Q ordered actual-star vector-only integral, retaining
+SAME original fixed inputs. Complete printed72--75 context was reread,
+together with complete64--67/71--74 and visual page73 inspection.
+Remaining singular contact/radial/time source identification and mixed
+fixed-end conditioning are separate; this is not full P7.5/P8.14 closure.
+
 ## C563: Definition7.3 fixed-top fibers and Proposition8.14 source consumer (2026-09-18)
 
 The [proof record](OV_RETAINED_FIXED_TOP_CONTACT_C563.md) constructs literal

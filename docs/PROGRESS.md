@@ -1,5 +1,34 @@
 # Progress log
 
+## C564: Actual star-vector measure gluing and exact branch consumption (2026-09-18)
+
+Nine additive modules,2561lines,166public declarations and16private helpers.
+Actual free/fixed star carriers, genuine selected-chain/copy measures,
+finite affected-class products and unchanged untouched native volumes now
+assemble into an ordered SAME-Q vector-only integral. Original fixed-end
+parameters and literal original edge identities remain unchanged.
+The exact consumed O-branch mask counts original internal neighbors once;
+C factors, radial profiles and unconsumed/inherited branches remain.
+See [scope and evidence](OV_ACTUAL_CUT_STAR_VECTOR_C564.md).
+Production runner33054 ACTUALLY completed: build exit 0 in125.903s,
+then all eleven actual-path strict checks exit 0 in211.840s (nine sources,
+umbrella and audit), on tree
+`ebd2a8686b61b5077f6c907896b205abeea6a56a`.
+Strict results SHA256:
+`0502d74fa7fd9276c85159e62d14829342bcbbea7a4c8aa6e1643e5e7fa1f8b7`;
+environment SHA256:
+`7815b61be75ed6839fa48f50ad425b0d59b037b35dc58e41bf27220885307cfd`.
+Exact source/registry/environment and independent promotion QA passed.
+New declarations use only standard Lean axioms. Final unchanged full
+verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Full singular/contact/time gluing, mixed original fixed-end conditioning
+and physical acceptance remain. The actual singleton-lowest-C anchor and
+source readback are already proved; an external-bottom phase equality is
+not the paper's requirement. No P7.5/P8.14/first-eight closure; Section6
+needs later estimates.
+C563 complete and pushed297d89a5; finalfull14584 and push68028 actual0.
+
 ## C563: Literal retained fixed-top fibers and original contact support (2026-09-18)
 
 Seven additive modules, 1294 lines, 46 public declarations, six private helpers.
