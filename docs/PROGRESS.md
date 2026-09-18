@@ -1,5 +1,19 @@
 # Progress log
 
+## C530: Exact ordinary-event criterion for original literal Q (2026-09-17)
+
+The actual restricted full regular measure now pushes forward to ordinary
+bottom volume on the exact complete regular-extension event. Original
+literal-Q integrability is proved equivalent to event-restricted bottom
+weight integrability; the existing real integral consumer derives its hQ
+from that equivalent condition. Three public theorems preserve arbitrary
+real epsilon, dimension, original minus shifts and unchanged prefactors.
+See [proof, source and verification](LITERAL_INTEGRABILITY_C530.md).
+Fresh production build and all three strict source/umbrella/audit checks
+completed with actual session 90524 exit zero. Final full gates precede
+the local checkpoint; no earlier source or protected-main edit is changed.
+The event integrability and physical-indicator identification remain open.
+
 ## C529: Actual all-O collision enabling after head removal (2026-09-17)
 
 Two modules construct actual all-O target reductions from original data

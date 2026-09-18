@@ -1,5 +1,18 @@
 # Statement review and freeze ledger
 
+## C530: Literal-Q integrability equivalence (2026-09-17)
+
+The [source manifest](LITERAL_INTEGRABILITY_C530_SHA256.txt) freezes one module
+and three public theorems; [the proof record](LITERAL_INTEGRABILITY_C530.md)
+maps complete printed pages 64--67. Both sides use the actual original
+full-real measure/reader and exact ordinary bottom-event carrier. Whole D,
+printed minus shifts, all bottom ends, real epsilon and the external
+epsilon prefactor remain unchanged. Neither positivity nor global phase
+L1 is added; event integrability itself and full Proposition 7.5 remain open.
+Fresh strict session 90524 actually exited zero on index
+`9fae03248a66a2101fd00dfb20488d0f7d24dbc0`; exact source/command/environment/log
+hashes are in the proof record. Final unchanged full gates run separately.
+
 ## C529: Actual C-target enabling correspondence (2026-09-17)
 
 The [two-source manifest](ALL_O_ENABLING_C529_SHA256.txt) freezes three public

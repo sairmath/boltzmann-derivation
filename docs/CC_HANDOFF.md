@@ -5,7 +5,21 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C529 (2026-09-17)
+## Current operational frontier: C530 (2026-09-17)
+
+C529 is verified on local main at 00726f6f. C530 proves the exact original
+literal-Q integrability equivalence on the ordinary bottom regular-extension
+event, plus its actual restricted pushforward and real integral consumer.
+See [the proof record](LITERAL_INTEGRABILITY_C530.md). No global phase L1,
+epsilon positivity or replacement event is introduced. Actual event
+estimates and physical-indicator/oracle identification remain open.
+Fresh production build and three strict commands actually exited zero in
+session 90524; final unchanged full gates precede the local checkpoint.
+Next consider the existing Section 5.14 component integrability consumer,
+with no new BFK work or Section 15 takeover. No push is authorized.
+Preserve the unrelated main PARALLEL_WORK_SPLIT edit.
+
+### Completed predecessor C529
 
 C528 is verified on local main at 8dcc8763. C529 connects physical collision
 enabling on the actual all-O C targets before and after canonical head

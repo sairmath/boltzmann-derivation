@@ -1,5 +1,14 @@
 # Paper-to-Lean crosswalk
 
+## C530: Exact integrability carrier for literal (7.8) (2026-09-17)
+
+The [three proved bridges](LITERAL_INTEGRABILITY_C530.md) transport the actual
+time-restricted full regular measure to original bottom volume, characterize
+original literal-Q L1 by the exact regular-extension event, and derive the
+existing real integral formula under that equivalent condition. This is
+an exact signed-integrand integrability conversion, not global phase L1,
+physical-indicator identification, unrestricted Delta or full (7.7).
+
 ## C529: Definition 3.17 physical C carrier in the head-removal step (2026-09-17)
 
 The [three proved endpoints](ALL_O_ENABLING_C529.md) use genuine all-O deletion,
