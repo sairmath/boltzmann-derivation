@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C580 (2026-09-18)
+
+Actual arbitrary finite cut-tree ordinary-profile induction preserves the
+whole original Q, fixed tuple and copied boundary dependence at every node.
+The tree kernel is independently built from its actual child kernels;
+the original-law equality is proved, not a constructor premise.
+[Scope and evidence](ACTUAL_PROFILE_CUT_TREE_C580.md).
+Production build and all seven actual-path strict checks passed, together
+with independent staged and root exact receipt/axiom QA. Unchanged full
+gates remain required before checkpoint. C579 is verified and
+pushed at a67b1671969b4ec1791c16e9b083310d36df9208.
+Continue the printed proof chain; common whole-expression regularization
+does not establish independently evaluated native mixed-fixed fibers.
+Physical correspondence and the positive-time estimates remain open.
+New BFK and Sections 12--15 remain externally owned.
+
 ## Latest operational frontier: C579 (2026-09-18)
 
 Arbitrary-selection all-C ORIGINAL profile integrals are connected to actual

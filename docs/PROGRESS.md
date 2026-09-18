@@ -1,5 +1,20 @@
 # Progress log
 
+## C580: Actual arbitrary finite cut-tree profile induction (2026-09-18)
+
+The independently recursive kernel uses actual free/fixed output molecules,
+literal atom profiles and copied boundaries from the SAME free output.
+Joint measurability and s-finiteness are derived. For all-C data, genuine
+tree induction gives the original profile law at every fixed tuple, with
+no output fullness or step-law premise. The common whole-tree normalized
+compact and original-domain limits are the associated analytic consumers.
+[Exact scope and verification](ACTUAL_PROFILE_CUT_TREE_C580.md).
+All five scratch checks, production build (91.456s), seven actual-path
+strict checks (141.754s) and independent/root source/receipt/axiom QA passed.
+Unchanged full gates remain required before checkpoint. Native mixed-fixed
+singular contraction, general C/O cutting and physical Q remain separate.
+C579 is complete and pushed as a67b1671969b4ec1791c16e9b083310d36df9208.
+
 ## C579: Actual arbitrary-selection all-C profile correspondence (2026-09-18)
 
 The original ordinary profile integral now equals the actual general-cut

@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C580: Remark 8.15 / Definition 8.16 / Proposition 8.18 profile induction
+
+Locked printed pages 72--75. The actual finite binary tree implements the
+printed free-before-fixed recursion, with literal general-cut child data,
+actual copied fixed coordinates and the original whole observable.
+Joint measurability and finite-profile s-finiteness justify composition;
+induction proves the original kernel equality. One common scale recovers
+the original full regular compact functional and exact ordered domain limit.
+[Five-module source map](ACTUAL_PROFILE_CUT_TREE_C580.md).
+Production build, all seven actual-path strict checks and independent/root
+source/registry/receipt QA passed; unchanged full gates remain required.
+The native independent
+singular contraction, general C/O sequence and physical Q are not claimed.
+
 ## C579: Definition 8.3 / Proposition 8.14 all-C profile Fubini
 
 Locked printed pages 68--75. Pointwise original all-C bond coherence and

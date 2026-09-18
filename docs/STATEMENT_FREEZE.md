@@ -1,5 +1,18 @@
 # Statement review and freeze ledger
 
+## C580: Actual finite-tree profile laws (2026-09-18)
+
+ACTUAL_PROFILE_CUT_TREE_C580_SHA256.txt freezes the five additive sources.
+The all-C profile induction permits nonfull data and arbitrary fixed-end
+orientations, dimensions and real epsilon. Its compact-limit consumer
+retains original fullness, lawful schedule and positive dimension/epsilon.
+The original whole strict time domain uses ordered scale-then-cutoff limits.
+No native mixed-fixed contraction or unrestricted Proposition 8.18 follows.
+[Exact scope and verification](ACTUAL_PROFILE_CUT_TREE_C580.md).
+All five scratch checks, production build, seven actual-path strict checks
+and independent/root source/registry/receipt/axiom QA passed. Unchanged full
+gates remain required before checkpoint.
+
 ## C579: Actual arbitrary-selected all-C output profiles (2026-09-18)
 
 ACTUAL_GENERAL_CUT_PROFILE_LIMIT_C579_SHA256.txt freezes three additive
