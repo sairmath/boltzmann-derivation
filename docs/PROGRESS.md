@@ -1,5 +1,35 @@
 # Progress log
 
+## C572: Actual terminal-cut backward correspondence (2026-09-18)
+
+Nineteen additive modules, 3734 lines, 156 public declarations and nine
+private helpers. Exact inherited carriers and actual schedule alignment
+identify the original strict-prefix backward law with the independently
+constructed FULL actual fixed-output law. The converse extension restores
+all omitted original bottom spectators using the SAME supplied original
+top; every ordered event pair and signed clock survives. Actual output
+complementary top volume splits with scalar one. Actual raw fixed-output
+charts commute pointwise, and free-output fixed-top inputs are inherited.
+See [scope and evidence](TERMINAL_CUT_BACKWARD_CORRESPONDENCE_C572.md).
+
+Production build and all 21 actual-path strict checks completed with exit
+zero on source tree `716cba0abb8ad5199c35161e8527f9ce89eae2bd`.
+Build: 200.591 seconds; strict batch: 398.480 seconds. All nineteen sources,
+the umbrella and the complete audit used trust zero, warnings as errors and
+autoImplicit false. The 156 new public declarations use only standard Lean
+axioms; nine private helpers are excluded from both registries. Independent
+source-preservation/promotion/registration review and root receipt QA passed.
+Strict-results SHA256:
+`e59d06a13c8698077c88f46e2f172f123768c0d9a1f59ca3ed889b793ed831c2`.
+Final unchanged full verification is required on the stable intended index
+before commit; its durable receipt will be
+`tmp/c572-terminal-cut-correspondence-full-final/completion.json`.
+Queued or running gates are not treated as completed.
+The full independently constructed native free-outer/fixed-inner singular
+cut law is still the next dependency. No arbitrary-cut P8.14, unrestricted
+Delta, P7.5, Section 6, first-eight-section or Theorem 1 closure is claimed.
+New Alexander/BFK and Sections 12--15 proof work remains externally owned.
+
 ## C571: Exact consumed-branch source compression (2026-09-18)
 
 Nine additive modules, 1453 lines, 68 public declarations and two private

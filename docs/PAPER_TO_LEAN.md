@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C572: Terminal all-C output law, full reconstruction and native tops
+
+Locked printed64--75, with72--76 reread: Definition7.3/(7.3)--(7.4),
+Definition8.12 and Proposition8.14/(8.2), especially the no-O paragraph.
+[Scope and evidence](TERMINAL_CUT_BACKWARD_CORRESPONDENCE_C572.md) records
+nineteen exact source modules. Original-rank output schedules, actual
+inherited end/line injections, independently recursive backward-law equality,
+full original spectator reconstruction, scalar-one native actual-output top
+volume, pointwise raw chart compatibility and original fixed-top readback
+are proved. No source/marginal/AE-support equality is taken as a premise.
+The joint independent native free/fixed singular composition remains open;
+these results do not close general Proposition8.14 or Sections1--8.
+
 ## C571: Actual consumed branches, source image and original bond recovery
 
 Locked printed64--75: Definition7.3/(7.3)--(7.4), Definition8.12,
