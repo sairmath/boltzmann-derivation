@@ -1,0 +1,173 @@
+[
+  {
+    "module": "BFKSubsystem",
+    "source": "Boltzmann/HardSphere/BFKSubsystem.lean",
+    "sha256": "58737ecca0dfcd0e8360c6db2be919fc9e634c7537d0bd3fff5a0fb1cb42ed0c",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-bfk-subsystem-window/.lake/build/lib/lean/Boltzmann/HardSphere/BFKSubsystem.olean",
+      "Boltzmann/HardSphere/BFKSubsystem.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "BFKSubsystemFlight",
+    "source": "Boltzmann/HardSphere/BFKSubsystemFlight.lean",
+    "sha256": "64d304c6b10e04c89f81172ed0efb880343ff0d716d9c991dd5b5be952405236",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-bfk-subsystem-window/.lake/build/lib/lean/Boltzmann/HardSphere/BFKSubsystemFlight.olean",
+      "Boltzmann/HardSphere/BFKSubsystemFlight.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "BFKSubsystemWindow",
+    "source": "Boltzmann/HardSphere/BFKSubsystemWindow.lean",
+    "sha256": "0891ec5db15a580d69ea26d970199f352ad3da198732ed2b1aae4814ec8d4db6",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-bfk-subsystem-window/.lake/build/lib/lean/Boltzmann/HardSphere/BFKSubsystemWindow.olean",
+      "Boltzmann/HardSphere/BFKSubsystemWindow.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "BFKSubsystemWindowEndpoints",
+    "source": "Boltzmann/HardSphere/BFKSubsystemWindowEndpoints.lean",
+    "sha256": "0a6ec498d215f356a9b6a37a192da0caf97038ec517f2b6b38d0a7a62aaa99cf",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-bfk-subsystem-window/.lake/build/lib/lean/Boltzmann/HardSphere/BFKSubsystemWindowEndpoints.olean",
+      "Boltzmann/HardSphere/BFKSubsystemWindowEndpoints.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "BFKSubsystemWindowExtraction",
+    "source": "Boltzmann/HardSphere/BFKSubsystemWindowExtraction.lean",
+    "sha256": "c742322db96bbc08e952e871691d0c9c75e3e46aa995cec418bdbb0fc9722127",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-bfk-subsystem-window/.lake/build/lib/lean/Boltzmann/HardSphere/BFKSubsystemWindowExtraction.olean",
+      "Boltzmann/HardSphere/BFKSubsystemWindowExtraction.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "BFKSubsystemWindowRealization",
+    "source": "Boltzmann/HardSphere/BFKSubsystemWindowRealization.lean",
+    "sha256": "338d76fb516c934e251d73de00966a7872f90603624c82c6f5c9a662ec29d12e",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-bfk-subsystem-window/.lake/build/lib/lean/Boltzmann/HardSphere/BFKSubsystemWindowRealization.olean",
+      "Boltzmann/HardSphere/BFKSubsystemWindowRealization.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "BFKSignedCollisionChain",
+    "source": "Boltzmann/HardSphere/BFKSignedCollisionChain.lean",
+    "sha256": "ae0809b87bd5d261dea67dcbbdbe7f12880c5f998bf499ac4387aecd3680ce81",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-bfk-subsystem-window/.lake/build/lib/lean/Boltzmann/HardSphere/BFKSignedCollisionChain.olean",
+      "Boltzmann/HardSphere/BFKSignedCollisionChain.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "Boltzmann",
+    "source": "Boltzmann.lean",
+    "sha256": "69d0fb7721b0438a099062d4e51d0225047cec9d9e30af973ad521910082c7ef",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-bfk-subsystem-window/.lake/build/lib/lean/Boltzmann.olean",
+      "Boltzmann.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AxiomAudit",
+    "source": "scripts/AxiomAudit.lean",
+    "sha256": "da542c12184ff06b17809d0400806339b9a7889d7190442e2c45629b8a0e2793",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/bfk-window-strict-9i9_liwt/AxiomAudit.olean",
+      "scripts/AxiomAudit.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "output_sha256": "dcf4cdf41fec74845b92ae342ba7394436057f554e818b57b8fbccb9b2c9d8e0"
+  }
+]

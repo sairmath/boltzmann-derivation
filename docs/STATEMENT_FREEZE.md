@@ -1,5 +1,45 @@
 # Statement review and freeze ledger
 
+## 2026-09-17: isolated subsystem collision bound in an exact time window
+
+The newly assigned independent branch `worker/bfk-subsystem-window` starts
+at `eddcda423dcf20cb64ecfce3e2589b9509786b7a`. Its frozen target is the actual
+BFK bound `bFKCollisionBound S.card` for internal events of an arbitrary
+particle subset S under explicit absence of cross-boundary collisions in
+the SAME chosen window. Closed, open and both half-open endpoint conventions,
+empty/singleton subsets, zero time and degenerate windows are retained.
+
+The original-trajectory consumer retains `d >= 2`, positive diameter, actual
+ordinary physical laws and unordered nonsimultaneity; bounded-horizon
+finiteness is derived. The regular-parent consumer explicitly retains parent
+admissibility/finiteness and exact particle-local free flight. Neither assumes
+a restricted certificate or count estimate. Real event equivalences retain
+absolute time, unordered PHYSICAL labels, normals, incoming phases and
+outgoing right limits. Artificial extension uses a signed REAL clock origin
+equal to the first event time minus one, including offset minus one when the
+first original event is at zero. A natural/nonnegative subtraction is not
+an acceptable replacement.
+
+The [source and handoff record](BFK_SUBSYSTEM_WINDOW.md) gives exact consumer
+hypotheses and the declaration map. Section 15 particle grouping, molecule
+counting, Proposition 15.2 closure and earlier Alexander source discrepancies
+are outside this milestone. Protected parallel files and locked sources are
+unchanged; no larger paper-closure claim is made.
+
+The unchanged full verification gate passes with exit zero in 164.476
+seconds, including 11,511 audited declarations with only permitted
+foundational axioms and 13,664 existing blueprint declarations. The exact
+output and result hashes are recorded in the subsystem source record.
+The optional absent examples target is explicitly skipped, not claimed run.
+
+Nine actual-path strict checks (all seven new modules, umbrella and complete
+audit), seven individual real builds and unique registration of 42 explicit
+public declarations pass on unchanged Lean bytes. Exact assumptions and
+current source/evidence hashes are recorded in the new subsystem inventory
+and independent delivery manifest. Final documentation-only record updates
+are followed by English/link and manifest checks. The signed clock, genuine
+event equivalence and subsystem bound are proved, not residual premises.
+
 ## 2026-09-17: genuine three-particle same-cap gate discrepancy
 
 After `fcd4d52`, the proposed discrepancy is proved by an actual physical

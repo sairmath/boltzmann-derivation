@@ -1,5 +1,45 @@
 # Progress log
 
+## 2026-09-17: isolated subsystem-window BFK milestone
+
+The user supplied a new bounded assignment after the Alexander/BFK handoff.
+Branch `worker/bfk-subsystem-window` is created at exactly delivered
+`eddcda423dcf20cb64ecfce3e2589b9509786b7a`, in a separate worktree. The
+ten-minute heartbeat is updated to this new exclusive scope, not the earlier
+wait-for-assignment instruction or the broader unfinished TeX objective.
+
+Seven new modules implement literal particle restriction, actual unordered
+time/pair event carriers, particle-local endpoint flights across complement
+collisions, physical finite-path extraction and its signed absolute clock,
+genuine event equivalence with incoming/outgoing state preservation, the BFK
+bound using the subset cardinality and all four endpoint conventions. The
+original consumer derives parent admissibility and bounded-horizon collision
+finiteness from actual physical laws; the regular-parent consumer preserves
+those explicit parent premises. Neither assumes a restricted certificate or
+the desired bound. Empty/singleton event types are genuinely empty, and
+zero-time collisions are retained with a negative artificial-clock offset.
+
+See the [source and handoff record](BFK_SUBSYSTEM_WINDOW.md) for exact
+hypotheses, source scope and integration instructions. No Section 15 particle
+grouping, molecule counting or Proposition 15.2 closure is claimed; prior
+source discrepancies and protected parallel work remain untouched.
+
+The unchanged complete verification gate exits zero in 164.476 seconds:
+10,455 build jobs, 1,799 imports, 1,800 trust-scanned Lean files, 3,709
+internal edges, 11,511 audited declarations and 13,664 blueprint declarations.
+Only the three permitted foundational axioms occur. Documentation checks
+pass; the absent optional examples target is explicitly skipped. The
+actual result and complete log are retained in the subsystem source record.
+
+All seven new modules, the umbrella and the full axiom audit also pass nine
+unchanged-byte actual-path strict checks with trust zero, warnings as errors
+and autoImplicit false. Seven individual real builds and exact-once
+registration of 42 public declarations pass. The new independent delivery
+manifest covers the 19-file delta, excluding its own hash. Only documentation
+records are updated after the full gate; English/link and hash checks are
+rerun on the final records. No restricted-certificate or clock-bridge
+obligation remains for the explicitly stated subsystem consumers.
+
 ## 2026-09-17: physical count-gate counterexample and main-task handoff
 
 Starting from pushed `fcd4d521e4c7fa24d4348c172ad3bf3b1e662f2d`, three
