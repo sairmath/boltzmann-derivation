@@ -74,6 +74,42 @@ no supplied good-forty-four conclusion occurs in the strong-pair test.
 The remaining cut sequence and native residual/empty-end classification
 remain internal proof obligations.
 
+The primitive branch now constructs the actual complete saved-state
+remainder sequence, with one native component in each later elementary
+output and no native component in the final residual. This does not erase
+original empty ends in the first free output. A separate native-component
+restriction proof retains all original atoms, ports and bond rank and
+separates precisely the empty-end edge carrier. Its fullness is equivalent
+to original fullness; it is not a repair for the missing physical-source
+fullness bridge and is not an associated-integral factorization theorem.
+
+The nonprimitive near-time branch now proves goodness of its literal
+nested-cut three output using its actual reader and a genuinely earlier
+output reader at the same source point. It also proves the actual saved
+fixed remainder is a two. Final construction of the chronological trace,
+positive earlier degrees and support-wide physical parent order remains
+internal work. The new MAINTRDN phase counts are for literal original-data
+outputs, not a physically reversed source; the complete dual physical
+goodness and pair lower bound are still separate obligations.
+
+The Option-1 printed weak gain now counts native sufficient-(9.46)
+weak-good indices of the actual central-UP output list, with a constructed
+common-source reader for every current and prior output. The forgetful
+identity is equality of that whole ordered list, not just cardinality.
+Full MAINTR reader decoration, the dual weak gain and the passage from
+these sufficient weak predicates to the complete native good/bad inventory
+are still internal obligations.
+
+The source audit of (5.96)--(5.100) distinguishes an actual generating
+history witness from the enlarged structural-molecule sum in (5.98).
+Exact-root (3.20) indexing does not supply a history witness for every
+summand, and the sum cannot be silently shrunk. Existing original canonical
+collision-word reductions and their AE grid theorem can be reused inside
+the physical integral argument, but they do not discharge this missing
+history-supported source inequality or justify AE specialization at an
+arbitrary trajectory. Empty spectator roots must also remain separate from
+the actual nonempty component's history embedding.
+
 Status: M0 proof-body citation audit completed for arXiv:2408.07818v3.
 This ledger records the trust boundary of the first conditional release. It
 must be revised if inspection of the original cited sources changes any source

@@ -4,10 +4,11 @@ Repository: `sairmath/boltzmann-derivation`.
 Branch: `worker/section15-error-cutting`.
 Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
 
-Delivery status (2026-09-17): user-authorized checkpoint before the full
-repository gate has completed. The 105 new modules have passed individual
-strict compilation and the combined 913-declaration axiom audit. This
-checkpoint is not a fully verified release and not full Section 15 closure.
+Delivery status (2026-09-17 local date): the fourth frozen checkpoint has
+passed the complete ten-stage repository verification. It contains 208
+Section-15 worker modules and 1389 registered worker declarations. This is
+a verified partial proof checkpoint, not full Section 15 closure. The older
+checkpoint receipts below retain their historical verification scope.
 
 Autonomous continuation: a second frozen checkpoint adds 49 Section-15
 modules. It constructs weak-degeneracy indicator cells, actual MAINTRUP
@@ -23,6 +24,16 @@ chronology and piece-degree transport, and the local nonprimitive
 near-time refinement. These are not full Proposition 15.1 closure.
 It also derives the original Option-1 gain on actual original cut records,
 and constructs the actual first good forty-four output of a strong pair.
+
+The following continuation transports the nonprimitive near-time refinement
+to its literal nested free cut and fixed remainder. It proves that their
+actual shapes are three and two, and that the three satisfies the native
+sufficient weak-good condition using the same original source point as a
+genuinely earlier output. The chronological trace, positive earlier piece
+degrees and support-wide parent-time order remain explicit until the final
+executor constructs them. The primitive branch now has an actual complete
+remainder cutting sequence. Neither local result is the full Proposition
+15.1 good/bad component count.
 
 This work does **not** claim that the full Section 15 chain is closed.
 The statements below distinguish proved source components, explicit external
@@ -57,6 +68,11 @@ is a raw multigraph extension, not silently the original source definition.
 
 | Source | Modules | Exact scope |
 |---|---|---|
+| Proposition 15.10(1), native central-UP weak gain | `Cutting/Section15OptionOneWeakGoodNative*`, `Section15OptionOneWeakGoodReadRun`, `Section15OptionOneWeakGoodMacro*`, `Section15OptionOneWeakGoodPullback`, `Section15OptionOneWeakGoodActual` | Constructs structural original-piece certificates from actual chronological UP actions, injects original good-record positions into actual reader-list positions, and proves the printed `card Y1/10-rho(A)-1` lower bound on sufficient weak-good indices of the same actual central-UP complete outputs. Both current and prior outputs read the same original point; forgetting readers gives exactly the chosen actual output list. This closes central-UP native transport, not the later whole-Option-1 reader decoration, the dual gain or all cases of physical GoodThree. |
+| Definition 9.4(3a), Lemma 12.6, Proposition 15.1 | `Cutting/Section15NonprimitiveMacroShapes`, `Section15NonprimitiveActualRefinement`, `Section15NonprimitiveActualReaders`, `Section15NonprimitiveNativeGoodness` | Transports the original near-time refinement through the actual pair-free cut and actual inner singleton-free cut. The actual second output is the saved fixed remainder, not a replacement free cut. Proves actual three/two shapes and the sufficient native weak-good time alternative with both readers evaluated at the same original point. Exact prior trace, positive piece degrees, reader identities and support parent order are explicit internal integration obligations. |
+| Proposition 15.1, strongly degenerate primitive branch, p.185 | `Cutting/Section15PrimitiveRemainder`, `Section15PrimitiveRemainderActual`, `Section15PrimitiveSequence` | Constructs the actual first good forty-four followed by a genuine saved-state UP remainder sequence. Each later output is elementary, is neither Four nor 33B nor 44, has no empty end, and has exactly one native component. The final residual has no native component. Fullness and other source qualifications remain explicit; the first free output's original empty ends are not silently discarded. |
+| Proposition 15.10, dual Option-2 phase counts | `Cutting/Section15MaintrDnComponentCounts*`, `Section15MaintrDnComponentShapes`, `Section15MaintrDnRefinements`, `Section15MaintrDnCoreShapes`, `Section15MaintrDnCoreCounts*`, `Section15MaintrDnCoreNoFortyFour`, `Section15MaintrDnStepShapes`, `Section15MaintrDnPreprocessCounts` | Actual original-data preprocessing has the lower-seed Four budget, actual componentwise free-UP has the marks-plus-rank Four budget, and actual central outputs are elementary with no Four or 44. Both outputs of each greedy triple retain exact original refinements; cross-pair outputs are A-shaped. Complete terminal accounting, native component counts, physical B-goodness and the dual pair lower bound are not asserted by these phase lemmas. |
+| Component-carrier boundary in Proposition 15.1 | `Section15NativeAtomComponent` | The actual component containing all atoms retains every original atom and port and the original bond rank. Its edges are exactly the complement of original empty ends; the complementary component carrier consists exactly of those empty ends and has no atoms. The canonical restriction has no empty ends, but is full if and only if the original input is full. Component separation therefore cannot manufacture missing source fullness or justify dropping initial-link factors. |
 | Proposition 10.4 input used throughout Section 15 / actual equation (3.8) support | `Section15PhysicalNoTwo`, `Section15PhysicalNoTwoAssociated` | Derives NoTwo from actual all-C topological or associated reductions, and from the existing associated indicator being nonzero, including arbitrary positive lowest layer. Uses genuine collision contact and parent-time order, not an AE conclusion or a replacement trajectory. Bare combinatorial admissibility is not asserted to furnish such a reduction. |
 | Definition 15.9 Option 2, original MAINTRDN dual, p.184 | `Cutting/Section15MaintrDn*` execution batch | Constructs lower-seed preprocessing, original componentwise SELECT2/free-UP, reversed control replayed on original data, free lower DOWN and direct saved-upper UP. Proves the actual central exhaustion, final zero atoms, fixed-state trace and source-prefix invariants; retains every output and inner residual. Full/NoTwo/connected-base/nonempty-lower hypotheses remain explicit. DN counts and physical goodness are not closed by this execution batch. |
 | Proposition 15.10(1), chronology and exceptional atoms | `Cutting/Section15OptionOneChronology*`, `Section15OptionOneWeakCounts*` first batch | Exact original decoded survivor states retain untouched exterior atoms. Actual cut records partition the original base, give unique cut ranks and genuine earlier prefixes, and preserve original piece degrees and three shapes through nested port forms. Actual Two plus A-pair count equals the original base rank; exceptional atoms are at most twice that rank plus one. This structural batch does not yet count actual complete-output good threes. |
@@ -291,6 +307,40 @@ No Proposition 6.3 claim is made here. Its representation-neutral estimates
 still contain the principal numerical bounds as inputs. No arbitrary error
 function or legacy global enumeration is introduced by this worker.
 
+The original-history audit found reusable, but insufficient, upstream
+machinery. `strictPastCollisionWordOriginalReduction` in
+[CanonicalCollisionWordOriginalReduction.lean](../Boltzmann/HardSphere/CanonicalCollisionWordOriginalReduction.lean)
+constructs the reduction of the original certified trajectory, with its
+clocks and particle owners. Its canonical incidence is full by
+`physicalCollisionWordRawIncidence_isFull` in
+[PhysicalCollisionWordIncidence.lean](../Boltzmann/Molecule/PhysicalCollisionWordIncidence.lean).
+The grid result in
+[CanonicalOriginalGridReductionAE.lean](../Boltzmann/HardSphere/CanonicalOriginalGridReductionAE.lean)
+remains an AE assertion inside an eventual integral argument, never a
+certificate for arbitrary initial data.
+
+Printed pages 59--61 are a separate material boundary: (5.96) first obtains
+an actually generated bad-component witness, whereas (5.98) enlarges the
+sum to all structural truncation molecules. Consequently the existing
+exact-root (3.20) does not furnish generating-history witnesses termwise.
+Its right-hand side cannot simply be restricted to generated or full
+molecules. A history-supported source inequality requires the actual
+(5.96)--(5.100) proof and exact-root transport, or an independently proved
+termwise realization result.
+
+The constructive upstream targets are: select the least bad event in the
+actual E prefix and derive its cap/rank bounds; identify its nonempty top
+component by an edge-form-, event-, clock- and particle-preserving map;
+adjoin exactly the missing root labels as empty spectator lines; and
+identify the supplied truncation-error field with the physical
+`definition48ErrorCorrelation` in
+[TruncatedCorrelation.lean](../Boltzmann/HardSphere/TruncatedCorrelation.lean).
+Spectator roots may collide elsewhere in the ambient history. Thus the
+safe physical target is the actual-history embedding of the nonempty
+component, not a false same-trajectory E certificate for the entire padded
+molecule. These are internal source obligations, not additional permitted
+BFK/Alexander inputs.
+
 ## Locked-source ambiguities retained for review
 
 - Page 186 says to cut the lowest remaining atom of the mixed closure
@@ -331,6 +381,30 @@ function or legacy global enumeration is introduced by this worker.
 ## Verification receipt
 
 ### Autonomous continuation after the pushed checkpoint
+
+After checkpoint `fa50422e138c97cc6f2b349db63346512cde5535`, a further
+27 modules and 98 public declarations were frozen, bringing the worker
+inventory to 208 modules and 1389 registered declarations. Every new file
+passed individual strict compilation. The combined audit is
+`tmp/Section15FourthCheckpointAudit98.lean`, with output in
+`tmp/section15-fourth-checkpoint-audit-98.log`. It passed with 98 expected
+results and 98 present, no missing or extra result, and only `propext`,
+`Classical.choice`, and `Quot.sound`.
+All agents paused Lean edits for this gate; its umbrella includes all 3243
+current modules, including the full frozen continuation rather than only
+an older checkpoint.
+
+At 2026-09-18 02:43 UTC, the canonical command
+`LEAN_NUM_THREADS=3 bash scripts/verify.sh` completed successfully (exit 0).
+The receipt is `tmp/section15-fourth-full-verification.log`: all 11899 build
+jobs passed; 3243 umbrella modules and 3244 trust-audited Lean files passed;
+the import DAG had 6851 internal edges; all 20151 tracked axiom checks used
+only the three permitted standard axioms; English and link checks passed
+for 30 documents and 573 local links; all 22304 blueprint declarations
+existed; the examples target was absent and skipped as specified by the
+canonical script; generated and dependency files were clean relative to
+the staged frozen source. This receipt covers that frozen source graph,
+not any continuation written after the gate.
 
 The resumed batch is not included in the frozen audit receipt below.
 Its first frozen sub-batch contains 23 new modules and 115 additional
