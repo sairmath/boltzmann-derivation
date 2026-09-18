@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C567: Definition7.3 terminal surface at original fixed top ends (2026-09-18)
+
+The [proof record](OV_RETAINED_FIXED_TOP_TERMINAL_SURFACE_C567.md) connects
+printed64--67 Definition7.3/(7.15) to the original fixed-end interpretation
+toward Proposition8.14, printed72--75. Actual last-atom frontier identities
+and terminal-history equivalence preserve original ends, outputs and clocks.
+An exact split of the EXISTING native top complement, with coefficient one,
+gives the EXISTING retained-fixed-top and original regular source formulas.
+The SAME joint observable keeps all supplied fixed parameters, whole top,
+and raw state; every surface parameter preserves the original fixed tuple.
+Explicit scope: last C atom and first original top complementary. Opposite
+free branch, all-fixed/mixed ends and general singular gluing are not closed.
+No unrestricted Delta, P7.5/P8.14 or first-eight closure is claimed.
+
 ## C566: Definition7.3 fixed-top C surface and actual history consumer (2026-09-18)
 
 The [proof record](OV_FIXED_TOP_CONTACT_SURFACE_C566.md) connects (7.3),

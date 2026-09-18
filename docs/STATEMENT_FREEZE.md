@@ -1,5 +1,35 @@
 # Statement review and freeze ledger
 
+## C567: Actual terminal raw source and original fixed tuple (2026-09-18)
+
+The [six-source manifest](OV_RETAINED_FIXED_TOP_TERMINAL_SURFACE_C567_SHA256.txt)
+freezes56public declarations and excludes9private helpers.
+Final scheduled C and actual FIRST original top complement membership
+are explicit premises of the source surface identity. Terminality proves
+original top-END identity, not membership in the fixed-end carrier.
+The native complement split is scalar one, with original line identities;
+all original fixed inputs remain external. SAME joint fixed/top/raw tests
+retain all clocks, history and the original radial law/flux exactly once.
+Coordinate/readback assertions allow arbitrary radius/dimension; exact
+surface comparisons retain the existing positive radius/dimension scope.
+See [scope and evidence](OV_RETAINED_FIXED_TOP_TERMINAL_SURFACE_C567.md).
+Production runner69014 ACTUALLY completed: build exit 0 in74.146s,
+then all eight actual-path strict checks exit 0 in159.475s (six sources,
+umbrella and audit), on tree
+`938368f08a3e660c4de81e925c3460d74ce8c474`.
+Strict results SHA256:
+`3f17014034176c2e158ce435109656e0ae9e5b1155dfd6063568d50357e9cb71`;
+environment SHA256:
+`12ac28df5f3629607c044dc67e02e5ff6b88594f4ed1b4bc48f631d65fa1775f`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+No independent spectator/bottom law, normalized fiber or ambient-AE
+conditioning is used. Opposite free branch, all-fixed/mixed ends and full
+singular cut-operator identity remain distinct.
+C566 finalfull17227 and safe push/readback82179 actual0.
+
 ## C566: Pointwise local top anchors, original slots and actual histories (2026-09-18)
 
 The [four-source manifest](OV_FIXED_TOP_CONTACT_SURFACE_C566_SHA256.txt)

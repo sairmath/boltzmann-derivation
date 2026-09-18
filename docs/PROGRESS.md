@@ -1,5 +1,32 @@
 # Progress log
 
+## C567: Actual original fixed-top terminal surface integral (2026-09-18)
+
+Six additive modules,1224lines56public/9private. Actual terminal outgoing
+ports are proved to be the original global top ends. The exact native
+original complement split and full line chart connect the genuine surface
+law to the EXISTING retainedFixedTopKernel at EVERY fixed tuple, then to
+the original regular joint source with SAME joint fixed/top/raw Q.
+All supplied fixed top coordinates are preserved at EVERY surface parameter
+under the actual preceding history fiber.
+See [scope and evidence](OV_RETAINED_FIXED_TOP_TERMINAL_SURFACE_C567.md).
+Production runner69014 ACTUALLY completed: build exit 0 in74.146s,
+then all eight actual-path strict checks exit 0 in159.475s (six sources,
+umbrella and audit), on tree
+`938368f08a3e660c4de81e925c3460d74ce8c474`.
+Strict results SHA256:
+`3f17014034176c2e158ce435109656e0ae9e5b1155dfd6063568d50357e9cb71`;
+environment SHA256:
+`12ac28df5f3629607c044dc67e02e5ff6b88594f4ed1b4bc48f631d65fa1775f`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Scope explicitly requires final C and first original top in its actual
+complement; all-fixed/mixed ends and general singular cut gluing remain.
+No full P7.5/P8.14/first-eight closure; Section 6 needs later estimates.
+C566 complete and pushed8d8ef5f2; finalfull17227/push82179 actual0.
+
 ## C566: Genuine fixed-top surface law and actual full-history successor (2026-09-18)
 
 Four additive modules1036lines68public/6private. Every supplied local top

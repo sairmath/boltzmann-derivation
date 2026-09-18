@@ -1,5 +1,36 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C567 (2026-09-18)
+
+C566 COMPLETE and PUSHED8d8ef5f2d9818616388f736f6d5d831e78a593d2.
+Final unchangedfull17227 actual0 98.536s; FF/push/readback82179 actual0.
+C567 proves actual terminal global-end/raw-history transport, native
+ORIGINAL complement volume splitting with coefficient one, and exact
+whole line reassembly preserving the SAME supplied fixed/remaining tuple.
+The existing retainedFixedTopKernel and original regular joint measure
+now have the actual terminal surface formula with FULL joint Q.
+Every parameter retains ALL supplied fixed top coordinates under its own
+actual preceding kernel, not an ambient AE restriction.
+Six modules1224lines56public/9private; all3777prior sources unchanged.
+See [scope and evidence](OV_RETAINED_FIXED_TOP_TERMINAL_SURFACE_C567.md).
+Production runner69014 ACTUALLY completed: build exit 0 in74.146s,
+then all eight actual-path strict checks exit 0 in159.475s (six sources,
+umbrella and audit), on tree
+`938368f08a3e660c4de81e925c3460d74ce8c474`.
+Strict results SHA256:
+`3f17014034176c2e158ce435109656e0ae9e5b1155dfd6063568d50357e9cb71`;
+environment SHA256:
+`12ac28df5f3629607c044dc67e02e5ff6b88594f4ed1b4bc48f631d65fa1775f`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Next cover the opposite complementary branch by actual owner-enumeration
+covariance; do not relabel physical lines or silently change presentations.
+All-fixed tops, mixed bottom/top and full class-wise singular rearrangement,
+unrestricted Delta and physical acceptance remain. No P7.5/P8.14 closure.
+NEW BFK and Sections12--15 remain external.
+
 ## Latest operational frontier: C566 (2026-09-18)
 
 C565 COMPLETE and PUSHEDeda6217f35ee50b458e5841227ad04678b725a99.
