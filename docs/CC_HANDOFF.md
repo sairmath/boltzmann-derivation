@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C581 (2026-09-18)
+
+The SAME actual cut tree now has an independently normalized-leaf evaluator.
+Each leaf uses its own literal factor; structural induction proves exact
+original normalization using actual dependent composition and exponent
+partition. Whole compact/original-domain limits retain prior source scope.
+[Source map and verification](NORMALIZED_ACTUAL_CUT_TREE_C581.md).
+Scratch checks, production build and all five actual-path strict checks
+passed, with independent intended-index and root receipt/axiom QA.
+The unchanged full gate remains required before checkpoint.
+C580 is verified and on GitHub at b572bc4539c589711ca75ecba26e6d2c2a7d7a7d.
+Next exact (8.7) representation must retain every final connected component,
+including isolated empty edges. Do not assume leaves are connected.
+Native singular contraction and physical Q remain open; all new BFK and
+Sections 12--15 remain externally owned.
+
 ## Latest operational frontier: C580 (2026-09-18)
 
 Actual arbitrary finite cut-tree ordinary-profile induction preserves the

@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C581: Exact actual leaf normalization (2026-09-18)
+
+NORMALIZED_ACTUAL_CUT_TREE_C581_SHA256.txt freezes three additive modules,
+12 public declarations and no private helpers. Structural normalization
+uses finite profiles and positive epsilon, without all-C or measurability.
+Original profile-law equality additionally uses all-C/measurable profiles.
+The compact consumers retain original fullness, schedule and positive
+dimension, with unchanged whole-domain limit order.
+[Scope and verification](NORMALIZED_ACTUAL_CUT_TREE_C581.md).
+All three scratch checks, production build, five actual-path strict checks,
+independent intended-index QA and root receipt/axiom QA passed. The unchanged
+full gate remains required before checkpoint.
+No final-connected-component identification or native singular closure.
+
 ## C580: Actual finite-tree profile laws (2026-09-18)
 
 ACTUAL_PROFILE_CUT_TREE_C580_SHA256.txt freezes the five additive sources.

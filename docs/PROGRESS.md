@@ -1,5 +1,19 @@
 # Progress log
 
+## C581: Independently normalized actual leaf operators (2026-09-18)
+
+Each leaf now carries its OWN printed epsilon factor inside the actual
+recursive composition. Constant-kernel weighting and the actual integer
+exponent partition prove the original factor, not an assumed root identity.
+The original normalized compact and exact ordered whole-domain limits
+are connected. [Scope and evidence](NORMALIZED_ACTUAL_CUT_TREE_C581.md).
+All three scratch checks, production build (66.195s), five actual-path
+strict checks (103.092s), independent index QA and root receipt/axiom QA
+passed. The unchanged full gate remains required before checkpoint.
+Leaf-to-final-component refinement (including isolated empty edges), native
+mixed-fixed contraction and physical Q remain separate.
+C580 is verified and pushed as b572bc4539c589711ca75ecba26e6d2c2a7d7a7d.
+
 ## C580: Actual arbitrary finite cut-tree profile induction (2026-09-18)
 
 The independently recursive kernel uses actual free/fixed output molecules,

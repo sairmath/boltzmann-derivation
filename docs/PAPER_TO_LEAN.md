@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C581: Proposition 8.14 prefactors / (8.7) normalized leaves
+
+Printed pages 72--74. Each actual leaf's integer epsilon exponent stays
+inside its own recursively assembled ordinary operator. A proved scalar
+composition law and exact actual-output exponent partition recover the
+original factor. Full-source whole compact and ordered-domain limits
+apply to this independently normalized evaluator.
+[Three-module map](NORMALIZED_ACTUAL_CUT_TREE_C581.md).
+Scratch checks, production build, five strict checks and independent/root
+QA passed; the unchanged full gate remains required. The leaf
+refinement into final connected components, including empty-edge components,
+and the native singular mixed-fixed composition remain separate.
+
 ## C580: Remark 8.15 / Definition 8.16 / Proposition 8.18 profile induction
 
 Locked printed pages 72--75. The actual finite binary tree implements the
