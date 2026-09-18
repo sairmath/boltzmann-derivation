@@ -4,11 +4,21 @@ Repository: `sairmath/boltzmann-derivation`.
 Branch: `worker/section15-error-cutting`.
 Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
 
-Delivery status (2026-09-17 local date): the fifth frozen checkpoint has
-passed the complete ten-stage repository verification. It contains 260
-Section-15 worker modules and 1672 registered worker declarations. This is
+Delivery status (2026-09-17 local date): the sixth frozen checkpoint has
+passed the complete ten-stage repository verification. It contains 318
+Section-15 worker modules and 1930 registered worker declarations. This is
 a verified partial proof checkpoint, not full Section 15 closure. The older
 checkpoint receipts below retain their historical verification scope.
+
+The sixth continuation is now source-frozen: 58 new modules and 258 new
+registered public declarations, bringing the worker inventory to 318 modules
+and 1930 declarations. All new files passed individual strict compilation.
+The complete 258-declaration aggregate audit passed with only the standard
+three permitted axioms. The full repository gate also passed, as recorded
+below. This continuation follows fully verified commit
+`23db164cd1caa79acd61a323d44e6dfd10724f1b`; delivery uses the same
+`ianlovecode` author, committer and SSH account. These counts are not a
+closure percentage.
 
 Autonomous continuation: a second frozen checkpoint adds 49 Section-15
 modules. It constructs weak-degeneracy indicator cells, actual MAINTRUP
@@ -68,6 +78,15 @@ is a raw multigraph extension, not silently the original source definition.
 
 | Source | Modules | Exact scope |
 |---|---|---|
+| Proposition 15.1 case (1), actual original records | `Cutting/Section15GrowthOriginalTraceCore`, `Section15GrowthOriginalTracePhases`, `Section15GrowthOriginalTraceSingleton`, `Section15GrowthOriginalTracePlan`, `Section15GrowthOriginalTraceCounts`, `Section15GrowthOriginalTraceExclusions` | Extracts the literal original before-state and selected atoms of the same actual growth execution, with original trace from the full carrier to the empty carrier. Derives elementary status, positive degrees, no B/44, exact Four multiplicity one and exact A multiplicity `1+activeCount`. A genuine long closure chain constructs the activation and plan giving at least original D A-records. No final trace or count is assumed. |
+| Lemma 12.6; Proposition 15.1 recursive repair and genuine native gain | `Cutting/Section15ARepairNative*`, `Section15ARepairShapeExclusions`, `Section15RepairedATrace*`, `Section15RepairedAGoodCount*`, `Section15RepairedANative*`, `Section15CombinedLongGrowthGain` | Replays the original records by real cuts, repairing each A with zero or one inner cut while continuing on its actual saved outer fixed remainder. Preserves universal prior-time witnesses and exact Four multiplicity. Nonempty blocks give strictly increasing first-leaf positions, injecting original A occurrences into distinct actual Good components. Original noB/no44 is proved to survive repair; every actual component is Good, Normal or independently Bad. The long-growth endpoint constructs the same actual tree and qualified inventory with Good at least D, Bad exactly one and the original upsilon/dimension weighted inequality. Full/NoTwo/native-connected/ordered-support qualifications remain explicit; no unrestricted Proposition 15.1 or exact-root bridge is claimed. |
+| Proposition 15.1 case (1), complete unrepaired native execution | `Cutting/Section15GrowthNativeCore`, `Section15GrowthNativePhases`, `Section15GrowthNativePlan`, `Section15GrowthNativeInventory`, `Section15GrowthNativePositions`, `Section15GrowthNativeCounts` | Constructs genuine native tree leaves with identical readers and original provenance for the existing complete growth execution. Each emitted elementary leaf has exactly one actual component; the retained final leaf truly has none. Actual A-shape multiplicity is `1+activeCount` and independent native Bad is one. The subsequent repaired endpoint, not this shape theorem, proves physical Good. |
+| Definition 15.9 Option 2, genuine native order and inventory | `Cutting/Section15MaintrOptionTwoNativeInventoryReaderIdentity`, `Section15MaintrOptionTwoNativeInventoryComponentTree`, `Section15MaintrOptionTwoNativeInventoryStageIdentity`, `Section15MaintrOptionTwoNativeInventoryJoin`, `Section15MaintrOptionTwoNativeInventoryUpTree`, `Section15MaintrOptionTwoNativeInventoryDnTree`, `Section15MaintrOptionTwoNativeInventoryAccounting`, `Section15MaintrOptionTwoNativeInventoryQualification`, `Section15MaintrOptionTwoNativeInventoryActual` | Constructs complete UP/DN cut trees with every inner residual in genuine free-before-fixed order. The emitted dependent data/reader pairs embed as ordered sublists; grouping residuals is a counting permutation only. Derives one actual component per emitted elementary leaf and no actual component on any inner/final residual. Normalization derives original transversal attachment. Fullness, NoTwo, native connectedness and connected nonempty base remain explicit. There is no Option-2 native A+B gain theorem or original Proposition 15.10 closure yet. |
+| Definition 8.16; Proposition 15.10(1) | `Cutting/Section15OptionOneNativeInventoryCore`, `Section15OptionOneNativeInventoryTree`, `Section15OptionOneNativeInventory`, `Section15OptionOneNativeInventoryContinuation`, `Section15OptionOneNativeInventoryCounts` | Constructs the actual interleaved free-before-fixed tree, retaining every internal sweep remainder and final fixed leaf. The old outputs-plus-residuals retention list is only a permutation, not the final-component order. Under explicit full/native-connected/NoTwo hypotheses, both directions have a qualified actual inventory, the original `card Y1/10-rho(A)-1` native Good lower bound, native Bad at most one, and the original scale-weighted gain on any subset of the same weak cell. |
+| Proposition 15.10(2), specific output readers | `Cutting/Section15MaintrOptionTwoNativeGoodness` | Both UP/DN B-output claims now hold at every literal decorated output index. Core location preserves the identical dependent `(data, reader)` pair; it does not choose another reader merely having equal molecule data. This closes the previously recorded B-reader identity gap, but not Option-2 native counts or A repair. |
+| Proposition 15.1, original final cases | `Cutting/Section15FinalGrowthCasesIndex`, `Section15FinalGrowthCasesCrossing`, `Section15FinalGrowthCasesSource`, `Section15FinalGrowthCasesCollision`, `Section15FinalGrowthCasesSelectionGrowth`, `Section15FinalGrowthCasesSelection`, `Section15FinalGrowthCasesSelectionActual` | Constructs the initial tree and original growth chain from the printed gamma/rank window. Either the actual long execution has at least D A-shapes, or an actual first crossing selects the original side and TRANS/MAINTR thresholds through the unchanged G and same actual E history. Weak marks restrict one full original profile. A-shape count is not Good count; fullness, same-E realization and final native classification are explicit internal dependencies. |
+| Definition 9.4 and primitive Proposition 15.1 branch | `Cutting/Section15WeakCountMonotonicity`, `Section15NativeCountTransport`, `Section15CombinedPrimitiveGain`, `Section15NativeSupportRestriction`, `Section15CombinedPrimitiveSupportGain` | Actual occurrence embeddings transfer weak counts to native component counts; support restriction increases Good count without incorrectly asserting Normal is monotone. One concrete primitive cutting sequence, reader list, tree and inventory works simultaneously on all subsets of its original combined cell, with unchanged bad count zero. |
+| Lemma 12.6 and nonprimitive Proposition 15.1 branch | `Cutting/Section15CurrentAGoodness`, `Section15NativePriorTimeCover`, `Section15NonprimitiveTimeCoverage`, `Section15CoveredPairRepair`, `Section15CombinedARepairBlock` | Transfers original good A to the actual free output. Constructs the real optional inner cut, yielding a good A or weak-good three followed by the real fixed two. The universal earlier-original-time invariant is initialized on the full state, derived from real traces, and preserved by both actual outcomes, including previously refined A-pairs. Physical parent-time order is required on the actual support subset, not on an unconstrained test cell. The later repaired-trace and long-growth modules above construct the complete recursive executor and its genuine native gain. |
 | Proposition 15.1, unified finite subcases | `Cutting/Section15WeakProfileRestriction`, `Section15CombinedProfiles`, `Section15CombinedPairCases`, `Section15CombinedNativeRepair` | One original weak profile restricts to every later base and decides every original bond-time test. Combined strong/weak profiles give at most `(2^82)^number_of_atoms` measurable cells and an exact indicator sum for the same Q. A negative primitive flag handles every actual A-piece by its genuine original bond identity: original good-A, or the actual near-time nested three/two repair. Prior trace, positive earlier degrees, current-state reader laws and support time order are still explicit internal integration obligations. This 12-module strong/combined family passed a 59-declaration strict axiom audit, not yet the next full gate. |
 | Definitions 8.16 and 9.4, Remark 9.5; Proposition 15.1 primitive branch | `Section15NativeConnectivity`, `Cutting/Section15NativeProvenance`, `Section15NativeClassification`, `Section15NativeExecutionProvenance`, `Section15NativeCutOrder`, `Section15NativeCounts`, `Section15PrimitiveNativeOutputs`, `Section15PrimitiveNativeInventory`, `Section15PrimitiveNativeCounts` | Original endpoint and initial-link provenance, complete all-C good/normal/bad alternatives, and a literal free-before-fixed binary native-cut tree. Counts accept only a type-enforced inventory of single native C components or component-empty leaves; arbitrary disconnected outputs cannot be silently classified as whole leaves. The qualified full/native-connected/NoTwo primitive theorem constructs actual cuts, retains the final residual, proves all actual components good or normal, good count at least one and bad count zero, and derives the original weighted inequality. Nine modules and 68 declarations passed strict compilation and their audit; the unrestricted Proposition 15.1 remains open. |
 | Proposition 15.10(2), complete original-data MAINTRDN accounting | `Cutting/Section15MaintrDnCountsTerminal`, `Section15MaintrDnCountsActual`, `Section15MaintrDnWeakGoodness*`, `Section15MaintrDnConnectionCounts*` | Completes the original lower-seed Four budget, no-44 and B-output core-location claims, sufficient B-goodness on the same original weak cell, and original lower-connection pair lower bound with constants 1/10 and 10^5. The existing whole-output B reader statement locates a matching core output by its data value; the new per-index full-reader bridge must still prove goodness for each identical data value's specific reader. These conditional qualified structural endpoints are not full Proposition 15.10 closure. |
@@ -217,9 +236,10 @@ theorems that can be freely postulated:
    through the constructed common-source readers on the original weak cell. The
    original pair lower bound is now also derived by reusing the existing
    local Section-11/13 event and potential proofs. Complete original-data
-   MAINTRDN execution is now also constructed in the nonempty-lower context;
-   its quantitative and physical-goodness assembly, the general Option-2
-   statement and native-component good/bad accounting remain internal.
+   MAINTRDN execution, its original structural count bounds and its
+   per-position B-goodness are also constructed in the nonempty-lower
+   context. The general Option-2 statement and repaired native A+B
+   good/bad accounting remain internal.
    The literal macro graph, rank, forest, degree-three seed and constant-10
    bound are proved. Directly
    using `degreeIn A` on the original ambient molecule would incorrectly
@@ -234,9 +254,10 @@ theorems that can be freely postulated:
    its own first-break and potential accounting, reusing the local proofs.
 5. Complete associated support/good-count accounting. The strong/weak
    finite splitting and original input reconstruction are now proved;
-   actual UP/DOWN Option-1 sufficient weak-good gains are also proved.
-   Full per-position B-goodness and final native component counts still
-   need to be composed with the new complete Option-2 reader inventories.
+   actual UP/DOWN Option-1 qualified native good/bad gains are also proved.
+   Full per-position B-goodness is established for both Option-2 directions;
+   its composition with actual A repairs and the final pair-count lower
+   bound still needs proof on one complete native inventory.
    `ToyAllThirtyThreeGood` cannot replace the proof that a
    nongood `{33A}` refines into `{2}` and good `{3}`, nor the primitive-pair
    good `{44}` case.
@@ -244,21 +265,25 @@ theorems that can be freely postulated:
    all-case sequence, subcase bound and original good/bad inequality.
    Qualified complete MAINTRUP/MAINTRDN executors and their shape budgets
    exist; the qualified primitive branch now has its actual sequence,
-   correct cut tree and original native good/bad inequality. Other final
-   branches still require global chronological repair and counting.
+   correct cut tree and original native good/bad inequality. The long-growth
+   branch now likewise constructs its real repaired tree, complete native
+   classification and original weighted gain. The TRANS and Option-2 final
+   branches still require global chronological repair and counting; the
+   all-case finite-subcase assembly is also not yet closed.
 7. Complete cutting-output accounting must include retained residuals and
    empty edges/links. For completed TRANS and Option 1, the new residual
    modules prove emptiness of the actual native component carriers, not
    merely zero atoms. Empty ends emitted in an earlier actual free output
-   still require separate accounting, as do the remaining complete
-   Option-2 and Proposition-15.1 executions.
+   still require separate accounting on any broader source carrier.
+   Qualified Option-2 inventories now retain every inner/final residual and
+   prove those component carriers empty as well.
    In particular, appending all saved sweep residuals after all emitted
    outputs preserves data but is not Definition 8.16 leaf order. Each
    free macro's residual belongs before subsequent fixed-branch leaves.
-   The primitive native theorem has an exact tree; general macro native
-   inventories must use the actual interleaved leaf order and prove that
-   inserted residuals have no native components. Components within one
-   leaf may not be arbitrarily ordered as earlier cut components.
+   The primitive, repaired-growth and Option-1/Option-2 native constructions
+   now use exact trees with the actual interleaved leaf order. Any remaining
+   macro integration must preserve that order. Components within one leaf
+   may not be arbitrarily ordered as earlier cut components.
 8. Proposition 15.1's printed hypothesis is connected all-C, with its
    size/rank bounds; it does not explicitly require fullness. Definitions
    15.3 and 15.5 expressly use a full molecule. Applying the full-carrier
@@ -272,18 +297,19 @@ it does not derive the needed exclusion from bare admissibility. The new
 `Section15PhysicalNoTwoAssociated` does derive the exclusion from an actual
 associated reduction, without adding it as an independent physical premise.
 The existing `ToyCutNoTwo` module preserves a supplied exclusion under
-each actual cut. Its propagation through both TRANS histories and MAINTR
-preprocessing is proved here. Propagation through the remaining complete
-MAINTR history is internal composition work, not another external input.
+each actual cut. Its propagation through both TRANS histories and complete
+qualified MAINTR native trees is proved here. Obtaining the initial physical
+reduction on the final source carrier is internal work, not another external
+input.
 
 ## Unclosed quantitative targets, with the printed constants
 
-These are source targets, not newly assumed Lean fields or closed theorems.
-For Proposition 15.10 Option 1, the still-unproved complete-output physical-good count is
-`#good >= |Y_1|/10 - rho(A) - 1`, alongside its source shape counts.
-The exact inequality has now been proved for weak-good original pieces in
-the actual chronological records. Its transfer to the heterogeneous actual
-complete outputs is not silently identified with that local count.
+These distinguish source targets from their qualified proved endpoints;
+none is introduced as a new assumed Lean field. For Proposition 15.10
+Option 1, `#good >= |Y_1|/10 - rho(A) - 1` and native Bad at most one
+are now proved on the actual complete qualified UP/DOWN inventories, not
+only on original weak-good records. Their full/native-connected/NoTwo
+application hypotheses still require the source-level integration.
 For Option 2 the target is `#44 = 0`, every `33B` physically good, and
 `#33A + #33B >= (connPlus - 10^5*(|Y_1| + rho(A) + |X_0^+|))/10`,
 with `#4 <= |Y_1| + rho(A) + |X_0^+|` (and the literal dual).
@@ -319,9 +345,13 @@ There is an additional carrier issue even in that exact-root-indexed API:
 still uses `IsFTruncationErrorRepresentative`. The corrected
 `ExactIsFTruncationErrorRepresentative` is in
 [ExactDefinition320.lean](../Boltzmann/Molecule/ExactDefinition320.lean).
-The baseline has a source-exact regular-F/(3.17) bridge, but no corresponding
-corrected truncation-fiber/(3.20) bridge was found. Exact root indexing alone
-does not discharge this separate carrier discrepancy.
+The baseline has corrected regular-F carriers and finite-enumeration
+machinery, not an unconditional legacy-to-corrected physical formula bridge.
+The regular-F `toSourceExactF` adapter still requires fiber equivalences;
+pointwise equality of the two predicates is explicitly false on strict
+multilayers. No corresponding corrected truncation-fiber/(3.20) bridge was
+found. Exact root indexing alone does not discharge this separate carrier
+discrepancy.
 
 No Proposition 6.3 claim is made here. Its representation-neutral estimates
 still contain the principal numerical bounds as inputs. No arbitrary error
@@ -399,6 +429,44 @@ BFK/Alexander inputs.
   as a counterexample to the complete preprocessed Section 15 context.
 
 ## Verification receipt
+
+### Sixth checkpoint freeze
+
+After `23db164cd1caa79acd61a323d44e6dfd10724f1b`, the frozen continuation
+contains 58 new modules and 258 registered public declarations, including
+all newly declared structure fields and constructors. All files passed
+individual `--trust=0 -DwarningAsError=true -DautoImplicit=false` compilation.
+The complete worker inventory is 318 modules and 1930 declarations. The
+aggregate audit is `tmp/Section15SixthCheckpointAudit258.lean`, with output
+in `tmp/section15-sixth-checkpoint-audit-258.log`. The strict aggregate audit
+passed: 258 expected and 258 actual results, no missing or extra result,
+and only `propext`, `Classical.choice`, and `Quot.sound`.
+
+At 2026-09-18 05:16 UTC the canonical
+`LEAN_NUM_THREADS=3 bash scripts/verify.sh` completed successfully (exit 0).
+The log is `tmp/section15-sixth-full-verification.log`: 12009 build jobs,
+3353 umbrella modules, 3354 trust-audited Lean files, 7078 internal import
+edges, 20692 permitted-axiom checks and 22845 blueprint declarations.
+English and local-link checks passed for 30 documents and 573 links.
+The absent examples target was skipped normally; generated/dependency
+cleanliness passed. No Lean source changed during the gate. Final receipt
+text is separately rechecked before commit. SSH authentication explicitly
+reported `Hi ianlovecode!` on the configured GitHub remote.
+
+The strengthened repaired-block constructor now carries a PROVED local
+noB/no44 preservation clause, established by actual free-cut shape transport
+or the concrete A/Three/Two repair alternatives. This is not an assumed
+all-output classification. All dependent repair, counting and classification
+modules were strictly recompiled after that strengthening.
+
+Sixth-continuation audit receipt (not a complete repository gate):
+`tmp/Section15SixthFrozenAudit95.lean` imports the first 23 frozen new
+modules and checks their 95 public declarations. Its output,
+`tmp/section15-sixth-frozen-audit-95.log`, has 95 expected and 95 actual
+results, no missing or extra results, and only `propext`,
+`Classical.choice`, and `Quot.sound`. All 23 passed individual strict
+compilation. These declarations have been added to the shared blueprint
+and axiom registries; later work is not covered by this receipt.
 
 ### Fifth checkpoint freeze
 
