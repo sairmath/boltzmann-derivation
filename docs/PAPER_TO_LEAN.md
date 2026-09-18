@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C559: Definition7.3 fixed labels and (8.5)--(8.6) anchor disintegration (2026-09-18)
+
+The [proof record](OV_RETAINED_FIXED_DISINTEGRATION_C559.md) derives exact
+selected-anchor/partner native Fubini and full joint measure equality,
+constructs actual fixed-bottom fibers and their same-source joint law,
+and transports compact real tests to original star/time plus ALL fixed
+coordinates without fullness. Original fixed top labels remain singular
+output coordinates; kernel mass is not normalized away. The compact L1
+theorem is for the actual regular joint measure. This advances the fixed-
+parameter/distribution convention of Definition7.3(4)/Remark7.4 and the
+local Proposition8.14 disintegration; it does not prove arbitrary fixed-top
+conditional densities, whole source/cut gluing or unrestrictedDelta.
+
 ## C558: Equations (7.3)--(7.4), Remark7.7 and top-pinned (8.5)--(8.6) (2026-09-18)
 
 The [proof record](OV_JOINT_CONTACT_REVERSAL_C558.md) strengthens the C

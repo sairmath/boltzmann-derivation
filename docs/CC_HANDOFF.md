@@ -1,5 +1,35 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C559 (2026-09-18)
+
+C558 COMPLETE and PUSHED6bc57bea, treef9198585; final full2961 ACTUAL0
+92.179s and safe mainFF/sairmathSSHpush/exactreadback64065 ACTUAL0.
+C559 proves selected-top-anchor native Fubini with all original bonds,
+true fixed-bottom partial kernels with per-parameter AE readback and full
+joint reconstruction, and nonfull star/time plus ALL fixed-label compact
+real L1/integral transport. Actual zero/infinite masses are retained.
+Three additive modules909lines53public/threeprivate; all final prototypes
+strictly passed and independent reviews passed. Prior3725sources unchanged.
+See [scope and evidence](OV_RETAINED_FIXED_DISINTEGRATION_C559.md).
+Production build and all five actual-path strict checks ACTUALLY passed:
+runner16673, build54.968s and strict-batch111.645s, tree
+`2d8f6b1db6a5175194c207efef03164496bdf8ba`. Strict receipt SHA256
+`da0f0321c6ba1d131c302b5c70ddeb65005eb79f46cfa7e4d51fa4ecaa34d9b1`;
+environment `35004016d3fad0082be67ca9b5b6f13413ecc6e7248d0fa140f99dcae148c112`.
+Exact source, registry, standard-axiom, prior-source and environment QA passed.
+Unchanged full verification5286 ACTUALLY passed in94.855s, log SHA256
+`14123de069f9b241328b704f782cf79007e156ac5225bd9a774f2f35116d7a9b`.
+The final endpoint-source clarification changes documentation only; the
+unchanged full gate is rerun on that final intended tree, with its receipt
+recorded in the checkpoint commit message.
+Next actual growing-prefix backward-kernel joint reconstruction, starting
+with the genuine two-line/spectator local reversal. Existing live marginal
+domination is not SAME-Q prefix equality. Never apply native-volume AE
+facts to the singular prefix or erase original fixed-bottom parameters.
+Full source/cut gluing, printed lowest-C convention, unrestrictedDelta,
+P8.14 and the first eight sections remain open. External BFK/12--15
+ownership and the protected main parallel-work edit remain unchanged.
+
 ## Latest operational frontier: C558 (2026-09-18)
 
 C557 COMPLETE and PUSHED99c2840b, treed20f9f60; full17185 actual0

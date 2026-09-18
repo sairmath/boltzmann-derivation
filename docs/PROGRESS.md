@@ -1,5 +1,32 @@
 # Progress log
 
+## C559: Native anchor and retained fixed-parameter joint laws (2026-09-18)
+
+Three additive modules prove actual selected-top-anchor/partner-volume
+disintegration with full SAME-Q measure equality, genuine fixed-bottom
+kernel construction/reconstruction, and nonfull original-coordinate compact
+real L1 transfer while retaining ALL original fixed labels.
+Actual kernel masses and zero fibers are preserved; no probability
+normalization, independent fixed-top volume or fullness is introduced.
+53public/threeprivate,909lines; all final scratch checks ACTUALLY passed.
+See [scope and evidence](OV_RETAINED_FIXED_DISINTEGRATION_C559.md).
+Production build and all five actual-path strict checks ACTUALLY passed:
+runner16673, build54.968s and strict-batch111.645s, tree
+`2d8f6b1db6a5175194c207efef03164496bdf8ba`. Strict receipt SHA256
+`da0f0321c6ba1d131c302b5c70ddeb65005eb79f46cfa7e4d51fa4ecaa34d9b1`;
+environment `35004016d3fad0082be67ca9b5b6f13413ecc6e7248d0fa140f99dcae148c112`.
+Exact source, registry, standard-axiom, prior-source and environment QA passed.
+Unchanged full verification5286 ACTUALLY passed in94.855s, log SHA256
+`14123de069f9b241328b704f782cf79007e156ac5225bd9a774f2f35116d7a9b`.
+The final endpoint-source clarification changes documentation only; the
+unchanged full gate is rerun on that final intended tree, with its receipt
+recorded in the checkpoint commit message.
+The singular growing-prefix law still needs exact joint backward-kernel
+reconstruction before local pair-volume reversal can be used globally.
+Source/cut gluing, unrestrictedDelta and P8.14 remain open.
+C558 complete/pushed6bc57bea; full2961 actual0 in92.179s and exact
+mainFF/sairmathpush/readback64065 actual0.
+
 ## C558: Exact joint C/O contact laws and top-pinned original bonds (2026-09-18)
 
 Four additive modules prove genuine C incoming-volume/outgoing-volume

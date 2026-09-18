@@ -1,5 +1,31 @@
 # Statement review and freeze ledger
 
+## C559: Native anchor and complete retained-fixed coordinates (2026-09-18)
+
+The [three-source manifest](OV_RETAINED_FIXED_DISINTEGRATION_C559_SHA256.txt)
+freezes53publicdeclarations and excludes three private instances.
+The [proof record](OV_RETAINED_FIXED_DISINTEGRATION_C559.md) retains native
+pair/bottom volume, original carriers and both actual top slots, SAME joint
+Q, signed clocks, every original bond/fixed label and actual kernel mass.
+No fullness, independent fixed-top volume or conditional-density premise
+is added. The nonfull compact real theorem uses a proved homeomorphism
+and the actual regular measure, not ambient volume. All prototypes ACTUALLY
+strict0; independent reviews passed; prior3725sources unchanged.
+Production build and all five actual-path strict checks ACTUALLY passed:
+runner16673, build54.968s and strict-batch111.645s, tree
+`2d8f6b1db6a5175194c207efef03164496bdf8ba`. Strict receipt SHA256
+`da0f0321c6ba1d131c302b5c70ddeb65005eb79f46cfa7e4d51fa4ecaa34d9b1`;
+environment `35004016d3fad0082be67ca9b5b6f13413ecc6e7248d0fa140f99dcae148c112`.
+Exact source, registry, standard-axiom, prior-source and environment QA passed.
+Unchanged full verification5286 ACTUALLY passed in94.855s, log SHA256
+`14123de069f9b241328b704f782cf79007e156ac5225bd9a774f2f35116d7a9b`.
+The final endpoint-source clarification changes documentation only; the
+unchanged full gate is rerun on that final intended tree, with its receipt
+recorded in the checkpoint commit message.
+The singular prefix's exact backward joint law and complete source/cut
+gluing remain; no unrestrictedDelta/P8.14/Sections1--8 closure.
+C558 actual finalfull2961 and push/readback64065 exit0 recorded in proof record.
+
 ## C558: Native C/O joint reversal and actual top-pinned fibers (2026-09-18)
 
 The [four-source manifest](OV_JOINT_CONTACT_REVERSAL_C558_SHA256.txt)
