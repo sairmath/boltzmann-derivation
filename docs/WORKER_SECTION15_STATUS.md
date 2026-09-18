@@ -4,19 +4,21 @@ Repository: `sairmath/boltzmann-derivation`.
 Branch: `worker/section15-error-cutting`.
 Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
 
-Delivery status (2026-09-18 local date): the eleventh continuation follows
-fully verified code commit `d9228f6aa33465197f02579c1590647521c31935`
-and receipt `d7cb34f8b152990151aa3d24b1f0af3cba7a94a3`. It constructs
-the original associated source's exact local layers, event partition and
-actual isolated subsystem paths. It also constructs a causal finite-history
-guard without the unsound global layered oracle, proves actual certified
-prefix caps and free-gap laws, and constructs measurable cap-qualified word
-branches. The same original E history now bounds each genuine after-event
-prefix component by the original G. The new batch contains 17 modules and
-142 public declarations, bringing the worker inventory to 429 modules and
-2364 registered declarations. These counts are not a closure percentage.
-The strict aggregate and whole-repository receipts are recorded below only
-when obtained. Author, committer and SSH delivery remain `ianlovecode`.
+Delivery status (2026-09-18 local date): the twelfth continuation follows
+fully verified and pushed code commit
+`b8ea4b08521bcf03b1bcffeb77b0dc517e5385fd` and receipt
+`8949ded0539b8bb389f387eb6820926e9ec4be3a`. It connects the SAME
+non-grid actual collision-word components to the original literal-Q
+cutting, constructs the actual first-bad prefix presentation, and pads
+that component with genuine root spectator lines. Local and absolute
+layer clocks are kept distinct. Actual causal words now have full source
+coverage and rigidity; the boundary exclusions are proved on ONE initial
+AE set using joint shared/disjoint contact nullity, not an E-only trigger
+for modified dynamics. The frozen batch has 32 modules and 159 public
+declarations, bringing the worker inventory to 461 modules and 2523
+registered declarations. Its strict aggregate passed; whole-repository
+receipts are recorded below only when obtained. Counts are not closure
+percentages. Author, committer and SSH delivery remain `ianlovecode`.
 
 There is now a PROVED internal obstruction, not just a missing bridge:
 the current `Definition48GrandCanonicalDynamics` type is uninhabited.
@@ -101,6 +103,33 @@ NoTwo structural hypotheses. Outside that context, the two-bond construction
 is a raw multigraph extension, not silently the original source definition.
 
 ## Source mapping: established components
+
+### Twelfth continuation: actual first-bad cutting and causal word rigidity
+
+| Source | Modules | Exact scope |
+|---|---|---|
+| Proposition 15.2 and Definitions 3.7--3.8, original non-grid histories | `HardSphere/Section15WordEventBridge`, `Section15WordCollisionBound` | The actual canonical word atoms biject to the SAME strict physical events, with original times and particle incidences. Selected line-convex atom sets retain the exact bottom-boundary q and original G bound from the SAME E history plus independent subsystem BFK. NoTwo is derived separately from the actual associated prescribed continuation, never by E-certifying that continuation. |
+| Proposition 15.1 and literal (7.8) | `Cutting/Section15WordNativeSource`, `Section15WordLiteralPartition` | Constructs the qualified native cutting and original good/bad count for an actual word component at an arbitrary non-grid regular query. Physical reduction, fullness, NoTwo, label agreement and literal-Q ordering/measurability are derived rather than supplied. The original large-Gamma and rank-window hypotheses remain explicit. |
+| (5.96)--(5.97), first bad original event | `Cutting/Section15FirstBadWordCuttingData`, `Section15FirstBadWordCutting` | Selects the actual first bad event and its collision-free after-event midpoint. Proves FULL molecule-data equality with the original `take (i+1)` component and exact prefix clocks. Both doubled size/rank bounds are proved. Particle-large and rank-large alternatives remain separate; literal-Q cutting is proved for the rank-large branch. |
+| (5.96), exact root padding | `Section15RootPaddingCore`, `Section15RootPadding`, `Section15RootPaddingWord` | Reroots the actual component by original particle labels and adds only the missing genuine empty-word root lines. Proves roots exactly `[s]`, labels exactly `[s] union p(M_i)`, no invented ambient labels when `s <= N`, and the original `3 Lambda` count. Original atom, port, edge and clock readers are explicitly retained. Ordinary non-root empty edges are not substituted for root spectators. |
+| Definitions 3.22 and 7.3, local versus absolute layer clocks | `Section15RootPaddingTime`, `Section15RootPaddingTimeWord`, `Section15RootPaddingTimeActual` | For a genuine local history with query at most tau and explicit pointwise no collision at zero, derives all strict word times in `(0,tau)`. The padded single-layer associated window remains `[0,tau]`; its literal (7.5) times are translated by `(ell-1) tau`. The original labels, root lifespans and atom correspondence are unchanged. A global `[0,ell tau]` bound is NOT mistaken for a local single-layer window. |
+| Definition 4.3 and Appendix A, exact canonical causal coverage | `HardSphere/Section15CausalLineGap`, `Section15CausalCanonicalWordPrefix`, `Section15CausalCanonicalWordGaps`, `Section15CausalCanonicalWord`, `Section15CausalPhysicalCoverage` | The actual pre-event word is exactly the original take-prefix, the next event is enabled, and every real gap satisfies the causal gate. Induction on the exact remaining suffix proves the SAME canonical word admitted; its actual incoming output reuses the existing physical-word theorem. Physical coverage has exact strict-event length, including time zero and incoming query-time collisions. For an explicit finite-history AE realization, ONE good initial set precedes every query, labeling and fallback; bad-state fallbacks are not certified. |
+| Appendix A, genuine measurable physical branches | `Section15CausalPhysicalWordBranch`, `Section15CausalWordHistoryCongruence`, `Section15CausalHeadTimeMatching` | Restricts unchanged physical word maps by exact causal sources, proves joint source measurability and forward restricted volume. An event-position-preserving graph isomorphism forgets only ordered-pair orientation, retaining parallel multiplicities and causal decisions. Actual head times match under explicit pointwise boundary exclusions. |
+| Appendix A, actual causal word rigidity | `HardSphere/Section15CausalWordRigidityHead`, `Section15CausalWordRigiditySuffix`, `Section15CausalWordRigidity` | Every admitted word is matched successively to actual events; its own outgoing update is retained and its past is rewritten only through proved unordered-event correspondence. Derives exact actual length and complete query output. Initial/no-outgoing boundary premises remain explicit at this pointwise stage, as in the existing E theorem. |
+| Definitions 3.7 and 3.15, AE boundary discharge without an E trigger | `Section15SelectedTimeDisjointContactNullity`, `Section15SelectedTimeOtherPairNullity`, `Section15ModifiedEventContactExclusion`, `HardSphere/Section15CausalOutgoingExclusion`, `Section15CausalWordRigidityAE` | Four DISTINCT original phases give joint disjoint-pair contact nullity by Fubini and a transported positive-radius sphere; shared contacts reuse three-line nullity. Exact source-restricted words transport the full-volume property. ONE initial AE set precedes all governing properties, supplied certificates, finite events and pairs. Reflection excludes the active outgoing pair, unchanged positions exclude all others, and the two pointwise rigidity boundary premises are discharged. No arbitrary trajectory is inferred to lie in this AE set. |
+| Appendix A, measurable actual causal flow | `HardSphere/Section15CausalAEWordChoice`, `Section15CausalAECommonDomain`, `Section15CausalAEMeasurable` | Constructs disjoint measurable priority sources of actual finite words and ONE measurable full-volume initial domain with coverage and all-word output rigidity before every query. A joint real-query measurable extension gives fixed-query and joint AE measurability of the existing raw flow for every exceptional-state fallback; the joint theorem takes an explicit arbitrary nonnegative-query measure. Original word sources need not be disjoint. This countable WORD enumeration is not a molecular/root-fiber enumeration or a replacement for (3.20). Supplied AE certificates and finite histories remain explicit inputs. |
+| Original (3.4) and (4.4), actual raw density fibers | `HardSphere/Section15CausalRawTransferIntegral` | Discharges the generic modified-density transfer theorem's map-measurability premise using the actual causal result. Proves AE absolute fiber summability, true integrability, exact signed and absolute-density integrals, and signed L1 contraction on the SAME original physical input/output fibers. It does not assume a branch partition or integral law, claim pointwise convergence at every output, inhabit the old impossible Definition-4.8 structure, or assert (3.20). |
+
+The physical exact-root (3.20) debt remains substantive. The padded top
+component may be disjoint from `[s]`, while the existing regular-sequence
+carrier requires a root in EVERY component, including its terminal piece.
+Increasing numerical caps cannot repair that mismatch: Definition 3.20(4)
+intentionally omits that regular-top condition. An exceptional-terminal
+structural gluing constructor and its actual indicator/physical-majorant
+proof are still required. The enlarged structural sum in (5.98)--(5.100)
+does not supply an E witness for each index; no such witness is assumed.
+Unrestricted nonfull Proposition 15.1 and the genuine error identity are
+not claimed by the qualified actual-component endpoint.
 
 ### Eleventh continuation: original local sources and causal finite histories
 
@@ -628,6 +657,27 @@ BFK/Alexander inputs.
   as a counterexample to the complete preprocessed Section 15 context.
 
 ## Verification receipt
+
+### Twelfth checkpoint freeze
+
+The new 32-module batch has 159 public declarations. All sources passed
+individual strict compilation with `--trust=0 -DwarningAsError=true
+-DautoImplicit=false`. No public structures, constructors, projections or
+instances require extra inventory entries. Two local private product
+measure instances and two private geometric lemmas in the disjoint-contact
+module are covered by the public theorem dependency audit.
+
+At 2026-09-18 15:26 UTC the complete independent strict aggregate
+`tmp/Section15TwelfthCheckpointAudit.lean` passed (exit 0), with inventory
+`tmp/Section15TwelfthCheckpointInventory.json` and output
+`tmp/section15-twelfth-checkpoint-audit.log`: 159 expected, 159 actual,
+no missing or extra results, and only `propext`, `Classical.choice` and
+`Quot.sound`. All new public declarations are registered in the blueprint
+and tracked axiom audit. Static checks pass for 3496 umbrella modules,
+3497 trust-audited files and 7416 internal import edges. English checks
+pass for 30 project documents and links for 31 documents with 576 links.
+The production Lean source graph is frozen for the canonical gate; no
+whole-repository success is claimed until the command completes.
 
 ### Eleventh checkpoint freeze
 
