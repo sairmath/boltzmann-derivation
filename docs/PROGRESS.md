@@ -1,5 +1,31 @@
 # Progress log
 
+## C556: Original support and actual anchored ordered integrals (2026-09-18)
+
+Eight additive modules construct the exact original vector-chain product,
+its unit root-volume normalization and derived simultaneous diagonality.
+Independently, actual regular-contact support supplies the SAME diagonal
+pointwise and under genuine raw/joint/full-real regular measures, without
+lifting vector-only null sets to singular constraints. Original-port phases
+then agree after the actual cut. Constructed new fixed parameters read only
+actual outer-free anchors; inherited fixed inputs and signed clocks remain.
+Exact whole/output volume and state readers precede SAME-Q free-outer/
+fixed-inner integration, specialized to the derived measurable anchor map.
+Original ordered presentations preserve complete residuals and flux factors
+on the derived diagonal. No C raw-bottom/top identification is inserted.
+See [scope and evidence](OV_GENERAL_CUT_INTEGRATION_C556.md).
+Production build and all ten actual-path strict checks ACTUALLY passed,
+session43375 exit0: build107.854s/strict195.576s. All source/umbrella
+logs are empty; all95new declarations use standard Lean axioms or none.
+Independent final promotion review and exact source/registry/private/
+receipt/compiler-environment QA passed. All3705prior sources unchanged.
+Final unchanged full gates remain required before checkpoint.
+Original/cut singular measure equality, arbitrary fixed-end disintegration,
+printed lowest-C endpoint convention and unrestricted Delta remain open.
+No Proposition 8.14, Sections 1--8 or Theorem 1 closure is claimed.
+C555 COMPLETE and PUSHED33332df8; final72417 actual0 in100.384s;
+safe mainFF/sairmathpush/exactremote34336 actual0. Do not repeat its gates.
+
 ## C555: Actual standalone general-cut outputs (2026-09-18)
 
 Eight modules construct the actual complete-component free/fixed outputs,

@@ -1,5 +1,28 @@
 # Statement review and freeze ledger
 
+## C556: Actual regular support and anchored integral order (2026-09-18)
+
+The [eight-source manifest](OV_GENERAL_CUT_INTEGRATION_C556_SHA256.txt)
+freezes all new explicit public declarations, including the named
+sigma-finite instance, while excluding private helpers. The
+[proof record](OV_GENERAL_CUT_INTEGRATION_C556.md) retains original bonds,
+untouched/empty edges, fixed parameters, signed clocks and unit root volume.
+Original regular-contact support gives exact port transport independently
+of vector-only AE arguments. Actual free-anchor dependence and its
+measurability are derived before ordered integration with SAME global Q.
+Original ordered C/O residuals and incoming flux are preserved on the
+actual bond diagonal. The generic parameter map is removed in the anchored
+consumer; no output-support, product-Q or contact certificate is inserted.
+Production build and all ten actual-path strict checks ACTUALLY passed,
+session43375 exit0: build107.854s/strict195.576s. All source/umbrella
+logs are empty; all95new declarations use standard Lean axioms or none.
+Independent final promotion review and exact source/registry/private/
+receipt/compiler-environment QA passed. All3705prior sources unchanged.
+Final unchanged full gates remain required before checkpoint.
+Regular support is not unrestricted Delta, full singular measure equality,
+arbitrary fixed-end disintegration or the printed lowest-C bottom rule.
+No completed-paper or Proposition 8.14 claim is made.
+
 ## C555: Actual outputs and conditional phase transport (2026-09-18)
 
 The [eight-source manifest](OV_GENERAL_CUT_OUTPUTS_C555_SHA256.txt) freezes

@@ -1,5 +1,33 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C556 (2026-09-18)
+
+C555 COMPLETE and PUSHED33332df8, tree7d188537. Final72417 actual0
+in100.384s; mainFF/sairmathpush/exactremote34336 actual0.
+C556 proves exact original vector-chain normalization and simultaneous
+bond-diagonal support. A separate pointwise original O-serial argument
+connects actual regular-contact constraints to that diagonal under the
+genuine raw/joint/full-real measures; no ambient-null transfer is used.
+Actual selected anchor ports prove free-output dependence of new fixed
+copies. The measurable parameter map is constructed, and the anchored
+SAME-Q ordered integral removes both supplied-map and measurability inputs.
+Whole strict-domain/link weights remain inside Q; no factorization asserted.
+Exact original-to-whole ordered local residual/flux factors retain real
+times, all branches and original atom/edge identities.
+See [scope and evidence](OV_GENERAL_CUT_INTEGRATION_C556.md).
+Production build and all ten actual-path strict checks ACTUALLY passed,
+session43375 exit0: build107.854s/strict195.576s. All source/umbrella
+logs are empty; all95new declarations use standard Lean axioms or none.
+Independent final promotion review and exact source/registry/private/
+receipt/compiler-environment QA passed. All3705prior sources unchanged.
+Final unchanged full gates remain required before checkpoint.
+Next connect the original and cut singular operators with their exact
+fixed-end disintegration and normalization. Actual REGULAR support is now
+available; it is not unrestricted Delta or source/cut measure equality.
+Singleton-lowest C uses an incoming/top anchor, not raw external bottom.
+The complete endpoint scattering/source-factor bridge remains explicit.
+No P8.14 or Sections 1--8 closure. External ownership/protected main edit stay.
+
 ## Latest operational frontier: C555 (2026-09-18)
 
 C554 COMPLETE and PUSHEDac702594, tree98aaa105. Final99612 actual0

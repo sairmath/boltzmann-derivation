@@ -1,5 +1,21 @@
 # Paper-to-Lean crosswalk
 
+## C556: Equations (8.3)--(8.6), actual chain support and ordered anchors (2026-09-18)
+
+The [proof record](OV_GENERAL_CUT_INTEGRATION_C556.md) transports the
+genuine normalized (8.5) residual chains to the original affected bond
+carriers and proves their simultaneous diagonal support. Independently,
+the original O-serial equations under actual regular-contact kernels,
+joint measures and the exact full-real chart supply the SAME support.
+Definition 8.12's constructed new fixed copies are proved to depend on
+actual outer-free coordinates. Exact whole/output state and volume readers
+supply the SAME-Q ordered profile version of (8.4), including its actual
+derived parameter map. Original four-port presentations, complete
+residuals and fluxes are preserved pointwise on the original diagonal.
+Complete printed 68--74 context reviewed. Full (8.3)=(8.4) singular measure
+identity, general fixed-end parameters, unrestricted Delta and the
+singleton-lowest-C printed bottom convention remain separate obligations.
+
 ## C555: Definition 8.3 outputs and Proposition 8.14 carriers (2026-09-18)
 
 The [104 proved interfaces](OV_GENERAL_CUT_OUTPUTS_C555.md) construct
