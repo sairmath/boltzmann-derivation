@@ -5,7 +5,31 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C538 (2026-09-17)
+## Current operational frontier: C539 (2026-09-17)
+
+Actual all-O original full-real transport now has unwindowed/whole-D
+measure domination and SOURCE-supported complete-Q AE domination for
+independent target labels/factors. Arbitrary measurable retained-variable
+observations have lower domination,signed target-to-source product-L1,
+and real inequality under target-AE nonnegativity. Three modules,eleven
+public declarations,four private helpers;all prototypes strictly passed.
+Fresh production build and five actual-path source/umbrella/audit strict
+checks ACTUALLY passed,session57177 exit0. Final unchanged full gates
+precede the checkpoint;see [scope and evidence](ALL_O_OBSERVED_INPUT_C539.md).
+An arbitrary deleted-clock observation is NOT asserted to descend.
+Next remove an actual operation-integral/physical-source dependency;
+do not repackage these already proved comparisons as another milestone.
+Physical acceptance,fixed-end cutting,unrestricted Delta and numbered
+closure remain open. All newAlexander/BFK/Section15/counting stays external.
+
+C538 is COMPLETE and actually on GitHub main601f2665,tree46ed0997,
+final42119 exit0 in126.398s,logSHA256
+f412dc05c495e803dec5c107f72183e511f79949c4c828a920e71f6a045e0997.
+Important VERIFIED milestone pushes via sairmath SSH are authorized,
+then continued proof work;no drafts,protected files or force-push.
+Existing ten-minute heartbeat remains active,no duplicate.
+
+### Completed predecessor C538
 
 COMPLETE literal-Q inputs now have an actual singular-measure AE bridge,
 not just equal scalar integrals. The original whole-D restricted bottom

@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C539: Actual all-O original-carrier observed inequalities (2026-09-17)
+
+The [three-source manifest](ALL_O_OBSERVED_INPUT_C539_SHA256.txt) freezes
+eleven public declarations and excludes four private helpers. The [proof record](ALL_O_OBSERVED_INPUT_C539.md)
+fixes actual recursive deletion,original full-real charts,whole D,derived
+source support,independent target labels/factors and explicit observation
+pullback. Target observed L1 derives source observed L1;real comparison
+uses target-AE nonnegativity and preserves the exact epsilon factor.
+All prototypes and fresh production build plus all five actual-path strict
+source/umbrella/audit checks ACTUALLY passed,session57177 exit0. Exact
+source/index/compiler/command/log receipts are in the proof record.
+Final unchanged full gates precede the checkpoint.
+No source-observable descent,fixed-end or physical-indicator identity is
+invented. Earlier sources and external-worker ownership are unchanged.
+
 ## C538: Actual singular-measure and observed-input correspondence (2026-09-17)
 
 The [three-source manifest](OBSERVED_LITERAL_INPUT_C538_SHA256.txt) freezes

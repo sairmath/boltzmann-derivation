@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C539: Observed regular deletion stage toward Proposition8.13 (2026-09-17)
+
+The [eleven interfaces](ALL_O_OBSERVED_INPUT_C539.md) conjugate the actual
+all-O map into original full-real coordinates and prove both measure and
+COMPLETE-input domination. Source regularity is derived from actual measure
+support;independent target labels/factors use proved target-AE compatibility.
+Actual retained-variable observations give lower-integral domination with infinite
+values,target-to-source signed product-L1,and real integral domination
+under target-AE nonnegativity. Whole D,minus shifts and epsilon factors
+remain exact. This is the regular all-bottom deletion stage,not fixed-end
+cutting,unrestricted Delta,physical acceptance or full Proposition8.13.
+
 ## C538: Input-level and observed bridges for (7.5)--(7.8) (2026-09-17)
 
 The [nine new theorems](OBSERVED_LITERAL_INPUT_C538.md) upgrade ordinary

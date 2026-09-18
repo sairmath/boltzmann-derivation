@@ -1,5 +1,22 @@
 # Progress log
 
+## C539: Actual all-O observed literal-input domination (2026-09-17)
+
+Three modules construct the actual all-O original full-real map and its
+unwindowed/whole-D measure domination. SOURCE regularity follows from
+actual support;complete-Q AE domination permits independent target labels
+and factors. Measurable lower observations allow infinite values;signed
+real target product-L1 derives source product-L1;target-AE nonnegativity
+gives the original real inequality with unchanged epsilon normalization.
+Eleven public declarations,four private helpers;all three prototypes
+ACTUALLY strictly passed. Fresh production build and all five actual-path
+strict source/umbrella/audit checks ACTUALLY passed,session57177 exit0.
+Final unchanged full gates precede the checkpoint.
+See [scope and evidence](ALL_O_OBSERVED_INPUT_C539.md).
+C538 is complete and pushed at601f2665,final42119 exit0 in126.398s.
+No arbitrary deleted-clock observation descends. Physical acceptance,
+fixed-end cutting,unrestricted Delta and numbered closure remain open.
+
 ## C538: Actual complete-Q AE and observed integral transport (2026-09-17)
 
 Three modules prove COMPLETE original-Q AE equality under the actual
