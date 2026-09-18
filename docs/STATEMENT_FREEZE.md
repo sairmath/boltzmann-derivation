@@ -1,5 +1,31 @@
 # Statement review and freeze ledger
 
+## C562: Actual component joint and genuine raw boundary laws (2026-09-18)
+
+The [six-source manifest](OV_GENERAL_CUT_COMPONENT_KERNELS_C562_SHA256.txt)
+freezes50public declarations and excludes15private helpers.
+Literal decoders preserve original phase and clock carriers. Full-word
+equality preserves ordering; actual full joint laws retain zero/infinite
+mass, singular fibers and the SAME observable. The outer source law is
+the EXACT correlated transported-bottom measure. Every component boundary
+is decoded from ONE supplied whole-cut boundary, including empty ends.
+See [scope and evidence](OV_GENERAL_CUT_COMPONENT_KERNELS_C562.md).
+Production runner67505 ACTUALLY completed: build exit 0 in119.880s,
+then all eight actual-path strict checks exit 0 in168.215s (six sources,
+umbrella and audit), on tree
+`239aced6f1654159ada51e6c74c01deb2797ac0f`.
+Strict results SHA256:
+`3623ab7bb70c85a376f7f4431550be334ebcadebb22c354d702470c34f7d4f21`;
+environment SHA256:
+`6dea9089c1bf583efc4f3a52a99856f38414ad75ffd0cc22f5845fc6f26aa8c1`.
+Exact source/registry/environment and independent promotion QA passed.
+New declarations use only standard Lean axioms. Final unchanged full
+verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Raw boundary kernels are not originally fixed-end-conditioned operators.
+No independent product bottom law, full P8.14 or first-eight closure follows.
+C561 final full34705 and push/readback26811 actual0; protected main unchanged.
+
 ## C561: Actual suffix, original frontier and free-anchor joint laws (2026-09-18)
 
 The [ten-source manifest](OV_INTERMEDIATE_SOURCE_ANCHORS_C561_SHA256.txt)

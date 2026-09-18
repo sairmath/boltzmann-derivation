@@ -1,5 +1,32 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C562 (2026-09-18)
+
+C561 COMPLETE and PUSHED 2abe81595d0991da071aa1978f894a9707878592.
+Final full34705 ACTUAL0 in95.832s; safe FF/sairmath push/readback26811 ACTUAL0.
+C562 constructs actual complete-component joint laws at the SAME whole-cut
+input, connects exact filtered schedules, and identifies genuine component
+bottom-boundary kernels. The original regular source uses its EXACT
+correlated transported-bottom law; no independent outer volume is assumed.
+Six modules1503lines50public/15private; prior3746sources unchanged.
+See [scope and evidence](OV_GENERAL_CUT_COMPONENT_KERNELS_C562.md).
+Production runner67505 ACTUALLY completed: build exit 0 in119.880s,
+then all eight actual-path strict checks exit 0 in168.215s (six sources,
+umbrella and audit), on tree
+`239aced6f1654159ada51e6c74c01deb2797ac0f`.
+Strict results SHA256:
+`3623ab7bb70c85a376f7f4431550be334ebcadebb22c354d702470c34f7d4f21`;
+environment SHA256:
+`6dea9089c1bf583efc4f3a52a99856f38414ad75ffd0cc22f5845fc6f26aa8c1`.
+Exact source/registry/environment and independent promotion QA passed.
+New declarations use only standard Lean axioms. Final unchanged full
+verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Next address original fixed-end/star-operator disintegration and gluing.
+Raw fixed-side kernels may update edges tagged fixed; do not treat that as
+conditioning. Cross-side initial links can remain in the SAME joint Q.
+No P7.5/P8.14/first-eight closure; new BFK and12--15 remain externally owned.
+
 ## Latest operational frontier: C561 (2026-09-18)
 
 C560 COMPLETE and PUSHED ab2b7f6a, tree eb7908bf. Final unchanged full36728

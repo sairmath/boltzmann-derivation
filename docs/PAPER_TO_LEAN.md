@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C562: Definition7.3 source and actual Definition8.12 component kernels (2026-09-18)
+
+The [proof record](OV_GENERAL_CUT_COMPONENT_KERNELS_C562.md) connects
+every-input intermediate-fiber readback, the real one-atom/finite-word joint
+law, exactly filtered lawful component schedules, and existing regular
+source transport to genuine component raw bottom-boundary fibers.
+The SAME joint Q and correlated outer transported-bottom law are retained.
+This advances P8.14(8.3)--(8.6) with complete printed64--67/71--74 reread;
+it does not prove the fixed-end/star-operator composition in (8.4).
+Raw fixed-side updates are not fixed-parameter conditioning. Original fixed
+end gluing, unrestricted Delta and physical acceptance remain open.
+No full Proposition7.5/8.14/Sections1--8 closure is claimed.
+
 ## C561: Definition7.3 source through actual intermediate and cut anchors (2026-09-18)
 
 The [proof record](OV_INTERMEDIATE_SOURCE_ANCHORS_C561.md) proves exact

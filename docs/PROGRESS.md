@@ -1,5 +1,31 @@
 # Progress log
 
+## C562: Actual cut component and bottom-boundary joint laws (2026-09-18)
+
+Six additive modules prove every-input intermediate-fiber readback, actual
+one-atom and finite-word joint component laws, exactly filtered lawful
+component schedules, and existing regular-source transport through the
+SAME correlated cut-bottom law to genuine component raw boundary kernels.
+All phases, atom clocks, original identities and zero/infinite masses remain.
+50 public declarations, 15 private helpers, 1503 lines.
+See [scope and evidence](OV_GENERAL_CUT_COMPONENT_KERNELS_C562.md).
+Production runner67505 ACTUALLY completed: build exit 0 in119.880s,
+then all eight actual-path strict checks exit 0 in168.215s (six sources,
+umbrella and audit), on tree
+`239aced6f1654159ada51e6c74c01deb2797ac0f`.
+Strict results SHA256:
+`3623ab7bb70c85a376f7f4431550be334ebcadebb22c354d702470c34f7d4f21`;
+environment SHA256:
+`6dea9089c1bf583efc4f3a52a99856f38414ad75ffd0cc22f5845fc6f26aa8c1`.
+Exact source/registry/environment and independent promotion QA passed.
+New declarations use only standard Lean axioms. Final unchanged full
+verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+These are RAW kernels, not fixed-end-conditioned/star-coordinate operators.
+Original fixed-end disintegration/gluing, unrestricted Delta and physical
+indicators remain open; no P7.5/P8.14/first-eight closure is claimed.
+C561 completed and pushed 2abe8159; final full34705 and push26811 actual0.
+
 ## C561: Actual intermediate source and cut free-anchor fibers (2026-09-18)
 
 Ten additive modules prove exact genuine suffix factorization and retention,
