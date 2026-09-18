@@ -1,5 +1,22 @@
 # Progress log
 
+## C542: Actual dependent cut parameters and ordered integration (2026-09-17)
+
+Four additive modules prove within-side original-edge injectivity,construct
+actual inherited/free-copy fixed-parameter decoders,and reconstruct both
+standalone states with the exact outer-dependent parameters. Ordinary
+nonnegative integration retains infinite values and the SAME original Q;
+the signed theorem derives paired L1 from original-source L1 before Fubini.
+15public declarations,one private abbreviation;all four prototypes passed.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session89469 exit0:build99.237s,strict batch176.687s. Every check used
+trust=0,warningAsError=true and autoImplicit=false. Source/umbrella logs
+are empty;all15new public declarations use only the standard Lean axioms.
+See [source,scope and evidence](CUT_ORDERED_INTEGRATION_C542.md).
+C541 complete and PUSHED at34b0c69d,full61227 actual0 in95.221s.
+Ordinary factor integration is not singular contact-operator composition
+or general O-segment surgery. Actual mollifier/product/limit bridges remain.
+
 ## C541: Actual cut contact correspondence (2026-09-17)
 
 Two additive modules construct genuine whole-cut atom presentations and

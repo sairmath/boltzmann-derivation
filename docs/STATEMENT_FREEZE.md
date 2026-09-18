@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C542: Actual triangular fixed parameters and ordinary Fubini (2026-09-17)
+
+The [four-source manifest](CUT_ORDERED_INTEGRATION_C542_SHA256.txt) freezes
+15public declarations and excludes one private abbreviation.
+The [proof record](CUT_ORDERED_INTEGRATION_C542.md) fixes actual edge
+decoders,outer-only parameter dependence,exact standalone states,SAME Q,
+ordinary volumes,infinite lower values and source-derived paired L1.
+All four prototypes strictly passed;no earlier production source changed.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session89469 exit0:build99.237s,strict batch176.687s. Every check used
+trust=0,warningAsError=true and autoImplicit=false. Source/umbrella logs
+are empty;all15new public declarations use only the standard Lean axioms.
+C-only paper interpretation and ordinary-function scope remain explicit.
+
 ## C541: Actual cut local equations and contact predicates (2026-09-17)
 
 The [two-source manifest](CUT_CONTACT_CORRESPONDENCE_C541_SHA256.txt) freezes

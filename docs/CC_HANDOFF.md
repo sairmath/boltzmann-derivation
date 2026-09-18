@@ -1,5 +1,25 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C542 (2026-09-17)
+
+C541 COMPLETE and ACTUALLY PUSHED at34b0c69d,tree2f0c06e0;
+finalfull61227 exit0 in95.221s,push+remote61950 exit0. Do not rerun it.
+C542 removes assumed fixed-parameter independence:actual edge carriers
+construct inherited/free-copy readers,with no INNER remainder variable.
+Exact triangular gluing gives real standalone states. Ordinary lower
+Tonelli includes infinity;real Fubini derives paired L1 from source L1.
+15public declarations,one private abbreviation;all four prototypes passed.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session89469 exit0:build99.237s,strict batch176.687s. Every check used
+trust=0,warningAsError=true and autoImplicit=false. Source/umbrella logs
+are empty;all15new public declarations use only the standard Lean axioms.
+See [scope and receipts](CUT_ORDERED_INTEGRATION_C542.md).
+Next prove actual printed local-factor/product and approximation bridges.
+Do not infer singular contact composition or a product global mollifier
+from these ordinary-function formulas. SAME original Q/whole D remain.
+Authorized verified milestone pushes via sairmath SSH continue.
+Protected main doc and all external worker ownership remain unchanged.
+
 ## Latest operational frontier: C541 (2026-09-17)
 
 C540 is COMPLETE and ACTUALLY PUSHED atff243390,tree1325ee80;

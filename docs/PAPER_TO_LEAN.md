@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C542: Dependent parameters and ordinary ordered form of (8.4) (2026-09-17)
+
+The [15 interfaces](CUT_ORDERED_INTEGRATION_C542.md) prove the actual
+Definition8.12(2) fixed assignment depends only on inherited parameters
+and outer free phases. Exact state reconstruction gives ordinary
+free-outer/fixed-inner integration with unchanged Q and original volume.
+The real theorem derives paired L1 before Fubini;the lower theorem allows
+infinite values. Attaching actual local residual profiles,their product,
+and the singular limit is still required for full Proposition8.14.
+This is not unrestricted Delta or general O-segment(8.5)--(8.6).
+
 ## C541: Local contact step of Proposition8.14 (2026-09-17)
 
 The [ten interfaces](CUT_CONTACT_CORRESPONDENCE_C541.md) implement the local
