@@ -1,5 +1,30 @@
 # Progress log
 
+## C558: Exact joint C/O contact laws and top-pinned original bonds (2026-09-18)
+
+Four additive modules prove genuine C incoming-volume/outgoing-volume
+joint-law reversal, retaining SAME Q(time,incoming,outgoing), both phases,
+position shear, literal signed time, exact flux/surface normalization and
+zero reverse-contact fibers. The reverse kernel is constructed from the
+existing regular C kernel; no marginal-domination step remains in this
+local bridge. O instead has the exact unchanged-clock/phase adjoint.
+The original pinned residual fiber is composed at the SAME top slot,
+with copy Markov proved before composition and contact zero fibers retained.
+Its SAME-Q and full joint measure identities keep every original bond.
+35public/sixprivate; all four final prototypes strictly passed and
+independent mathematical reviews passed. Prior3721sources unchanged.
+See [scope and evidence](OV_JOINT_CONTACT_REVERSAL_C558.md).
+Production build and all six actual-path strict checks ACTUALLY passed:
+runner72492, build70.458s and strict-batch125.811s, tree
+`c0adfadc6bc31b88a71797ce683c744cfc4a88d0`. Strict receipt SHA256
+`55198d5b8e84ad711f9161efb6924b436b84628b46e7ff190b660562e68eebdb`;
+environment `04934090c8999a91fef98f1e7de623b5051335ba2e10b476c8b4b59238458ce3`.
+Exact source, registry, standard-axiom, prior-source and environment QA passed.
+Final unchanged full gates remain required before this checkpoint is committed.
+Global mixed-fixed-end/ordered-cut assembly and unrestricted Delta remain
+open; no P8.14/first-eight/Theorem1 closure. C557 complete/pushed99c2840b,
+final17185 actual0 in94.426s; push/readback45671 actual0.
+
 ## C557: Original pinned fibers and native regular cut reconstruction (2026-09-18)
 
 Eight additive modules prove genuine two-sided original-bond disintegration

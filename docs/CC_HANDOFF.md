@@ -1,5 +1,34 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C558 (2026-09-18)
+
+C557 COMPLETE and PUSHED99c2840b, treed20f9f60; full17185 actual0
+in94.426s and mainFF/sairmathSSHpush/exactremote45671 actual0.
+C558 proves exact SAME-Q full C regular contact joint reversal by native
+volume/surface/radial changes of variables. Both velocities and time reverse,
+positions retain the correct shear; actual zero-contact density is preserved.
+The real reverse kernel is constructed, not postulated. O retains unchanged
+time/phases and gives its own exact adjoint. The genuine original residual
+fiber is pinned at the same actual TOP slot and composed with the reverse
+kernel after proving copy Markov. Full joint measures retain all original
+bond coordinates, both top phases, bottom pair and signed time.
+Fourmodules936lines35public/sixprivate; all final prototypes strictly passed;
+independent mathematical reviews passed, all3721prior sources unchanged.
+See [scope and evidence](OV_JOINT_CONTACT_REVERSAL_C558.md).
+Production build and all six actual-path strict checks ACTUALLY passed:
+runner72492, build70.458s and strict-batch125.811s, tree
+`c0adfadc6bc31b88a71797ce683c744cfc4a88d0`. Strict receipt SHA256
+`55198d5b8e84ad711f9161efb6924b436b84628b46e7ff190b660562e68eebdb`;
+environment `04934090c8999a91fef98f1e7de623b5051335ba2e10b476c8b4b59238458ce3`.
+Exact source, registry, standard-axiom, prior-source and environment QA passed.
+Final unchanged full gates remain required before this checkpoint is committed.
+Next native selected-top-slot/partner-volume disintegration and retained
+original-fixed-label distributional assembly. Regularity does not imply
+both C bottom edges are integrated. Preserve fixed labels as output/test
+coordinates; do not claim pointwise conditional densities or Schwartz
+distributions without their real hypotheses. No unrestrictedDelta, full
+P8.14 or first-eight closure. External ownership/protected main edit stay.
+
 ## Latest operational frontier: C557 (2026-09-18)
 
 C556 COMPLETE and PUSHED80cc9ea5, tree44a17ef5. Final35046 actual0

@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C558: Equations (7.3)--(7.4), Remark7.7 and top-pinned (8.5)--(8.6) (2026-09-18)
+
+The [proof record](OV_JOINT_CONTACT_REVERSAL_C558.md) strengthens the C
+outgoing-only surface bound to exact SAME-Q joint reversal, preserving the
+original incoming pair, both outgoing phases, signed time, position shear
+and actual reverse contact density. Native top volume and a constructed
+reverse kernel replace no source carrier or normalization. O has its
+distinct unchanged-clock adjoint. The existing original-bond pinned endpoint
+law is then identified with the true outgoing-conditioned copy-chain law,
+with full joint measure equality. Complete64--67context was reread and the
+actual64formulas inspected; prior68--74review supplies the cutting context.
+These are regular local laws. Mixed fixed ends, global shared-coordinate
+assembly, unrestrictedDelta and the complete Proposition8.14 remain open.
+
 ## C557: Equations (8.5)--(8.6), exact pivots and regular cut law (2026-09-18)
 
 The [proof record](OV_GENERAL_CUT_PINNED_FIBERS_C557.md) constructs genuine

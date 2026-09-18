@@ -1,5 +1,28 @@
 # Statement review and freeze ledger
 
+## C558: Native C/O joint reversal and actual top-pinned fibers (2026-09-18)
+
+The [four-source manifest](OV_JOINT_CONTACT_REVERSAL_C558_SHA256.txt)
+freezes35publicdeclarations and excludes six private helpers.
+The [proof record](OV_JOINT_CONTACT_REVERSAL_C558.md) preserves SAME joint Q,
+native ordered phase volume, contact surface/flux/epsilon normalization,
+position shear, both velocity branches, signed time and zero fibers.
+Only C uses simultaneous velocity/time reversal; O keeps its original clock.
+The genuine original residual copy kernel is proved Markov before compProd;
+contact is not normalized. Full joint law, not only support/marginals, is
+proved. All four final prototypes strictly passed and independent reviews
+passed; prior3721production sources are unchanged.
+Production build and all six actual-path strict checks ACTUALLY passed:
+runner72492, build70.458s and strict-batch125.811s, tree
+`c0adfadc6bc31b88a71797ce683c744cfc4a88d0`. Strict receipt SHA256
+`55198d5b8e84ad711f9161efb6924b436b84628b46e7ff190b660562e68eebdb`;
+environment `04934090c8999a91fef98f1e7de623b5051335ba2e10b476c8b4b59238458ce3`.
+Exact source, registry, standard-axiom, prior-source and environment QA passed.
+Final unchanged full gates remain required before this checkpoint is committed.
+Mixed original fixed inputs, global assembly, printed lowest-C convention
+and unrestrictedDelta remain; no P8.14/Sections1--8 closure.
+C557 actual finalfull17185 and push/readback45671 exit0 recorded in proof record.
+
 ## C557: Exact original pinned fibers and regular cut reconstruction (2026-09-18)
 
 The [eight-source manifest](OV_GENERAL_CUT_PINNED_FIBERS_C557_SHA256.txt)
