@@ -5,7 +5,22 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier (2026-09-17)
+## Current operational frontier: C526 (2026-09-17)
+
+The complete Section10 worker branch72454c46 is integrated with C525.
+All35incoming/all3439main Lean sources are unchanged. The exact204-name
+registration union and3474-module umbrella pass independent review.
+Session33156 reaped exit zero for build,35strictsources,umbrella,audit.
+See [the integration record](SECTION10_MAIN_INTEGRATION.md) for hashes
+and retained smallness/fullness/physical/execution/error-top boundaries.
+Final unchanged full gates precede the local two-parent checkpoint.
+
+Next: authorized conditional Section15 checkpoint9616ad9a as C527; repair
+its missing public registration and independently verify the combined tree.
+Do not mark Section15/P6.3 closed. Root's protected proof queue follows as
+C528. All new Alexander/BFK work stays externally owned. No push authorized.
+
+## Previous operational frontier: C525 (2026-09-17)
 
 C525 is the isolated full Alexander/BFK integration of worker `eddcda42`
 onto verified main `26157c01`. Its 45 worker-only commits add 403 proof
@@ -38733,3 +38748,53 @@ Full verification log SHA256:
 Independent staged-11-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## Section 10 structural worker — independent branch checkpoint (2026-09-17)
+
+This is the unmerged `worker/section10-structural` work on baseline
+`60b214e02988b1d21598705948347951c3d7afb5`. All production additions are
+under `Boltzmann/Molecule/Section10/`; existing core definitions, the
+physical worker, quantitative P7.2 files, and cutting implementations are
+unchanged. The locked source is Section 10, printed pages 95--99, together
+with Definitions 3.11/3.13/3.18--3.20 and Proposition 5.18/(5.72).
+
+The worker constructs the initial-link path-forest majorant on exact actual
+support, sums over the full position-independent degree-one-or-two family,
+and proves its explicit factorial/logarithmic bounds. Old and new link
+identities remain distinct; actual bottom endpoints, support, labels,
+component partition and products are transported by proved interfaces.
+The relaxed factor retains the original far value and all explicit
+boundary conventions. One small-epsilon threshold is uniform in all
+molecules/configurations obeying the fixed logarithmic support bound.
+
+Original-layer interval/component-union convexity and genuine connection
+composition support exact-F structural clauses (3)--(9): genuine cycles
+localize to an actual C-anchor's exact cluster and are serial at O; the
+closed-prefix root/cycle/initial-link alternative permits arbitrary support
+and includes regular top. Available Section 11 consumers discharge root
+coverage and same-line uniqueness. Section 12 full-molecule adapters
+remove bundled well-formedness/invariant premises while retaining actual
+execution data and the required physical no-two condition for piece shapes.
+
+Remaining boundaries are precise: the inherited all-line lifespan field;
+explicit small-epsilon/logarithmic quantitative inputs; physical clause (2)
+and P7.2; full-molecule/execution inputs in the Section 12 consumers; absent
+refined-layer interfaces. For exact error F, both the proved recollision
+cap and the root alternative are below top. The error-top recollision
+implication is unproved: Definition 3.20(2) replaces top clause A by cluster
+saturation, despite the unchanged-properties sentence on printed page 97.
+No membership predicate has been strengthened to conceal this discrepancy.
+
+See [WORKER_SECTION10_STRUCTURAL_STATUS.md](WORKER_SECTION10_STRUCTURAL_STATUS.md)
+for the exact milestone and verification status, and
+[SECTION10_STRUCTURAL_REVIEW.md](SECTION10_STRUCTURAL_REVIEW.md) for the
+field-by-field theorem/source/consumer dependency table. These branch notes
+do not supersede the main branch's unrelated integration frontier.
+
+All 35 new production modules and the total import entry passed strict
+compilation with trust zero, warnings as errors, autoImplicit false and
+default resources. Complete `scripts/verify.sh` passed all ten gates,
+including the 18,463-declaration global axiom audit. The separate audit of
+all 204 new public declarations also passed; only `propext`,
+`Classical.choice` and `Quot.sound` occur. Exact process exits, log hashes
+and scope are recorded in the worker status. No merge or push was performed.

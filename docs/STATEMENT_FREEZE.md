@@ -1,5 +1,18 @@
 # Statement review and freeze ledger
 
+## C526: Unchanged Section 10 source freeze (2026-09-17)
+
+Parents: main `f0e6181f`, worker `72454c46`; common base `60b214e0`.
+The35incoming/all3439main source identities were independently verified.
+Sorted incoming manifest SHA-256:
+`d6e3c627e221e9af2cafbe5939ce1bcb1e67ae924c5694eb158316e88b81994d`.
+All individual worker freeze hashes below remain valid. Two registries
+preserve the exact204-name addition, with no source or toolchain repair.
+Fresh38-command build/strict verification exited zero on tree
+`70e7ab14b4cef0835bbf0bb3214117bcda31185f`.
+[The integration record](SECTION10_MAIN_INTEGRATION.md) contains receipt
+hashes and the unchanged conditional mathematical boundary.
+
 ## C525: Alexander/BFK integration and exact time-shift compatibility (2026-09-17)
 
 Parents: verified main `26157c01` and worker `eddcda42`; common base
@@ -54089,3 +54102,59 @@ Full verification log SHA256:
 Independent staged-11-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## Section 10 structural worker source snapshot (2026-09-17)
+
+Independent branch `worker/section10-structural`, based on full commit
+`60b214e02988b1d21598705948347951c3d7afb5`. The following new source files
+have completed paper-to-Lean and independent Lean-to-paper reviews. Their
+strict compiler, public axiom and full verification receipts are recorded
+in [WORKER_SECTION10_STRUCTURAL_STATUS.md](WORKER_SECTION10_STRUCTURAL_STATUS.md).
+All listed source hashes match the strictly compiled and fully verified
+worker snapshot. The final public audit permits only the standard three
+foundational axioms recorded in the worker status.
+
+Scope: actual initial-link normalization and finite-sum majorization under
+explicit smallness; full candidate-family count; original physical-layer
+intervals; regular exact-F structural clauses (3)--(9); error conclusions
+with the stated below-top restrictions; actual existing Section 11/12
+consumer adapters. Source and remaining premise table:
+[SECTION10_STRUCTURAL_REVIEW.md](SECTION10_STRUCTURAL_REVIEW.md).
+
+| New source module | SHA-256 |
+|---|---|
+| [ConnectionComposition](../Boltzmann/Molecule/Section10/ConnectionComposition.lean) | `026ca045dad750c49b9ea9d3e2311d564640228808baeb91086f23be6efed6ce` |
+| [ExactConnectionAlternative](../Boltzmann/Molecule/Section10/ExactConnectionAlternative.lean) | `e18614e4de1ac3da328d98f9036ee4040ebafbe43c5f9eefd06fc2a84946f9c2` |
+| [ExactLayerCycleLocalization](../Boltzmann/Molecule/Section10/ExactLayerCycleLocalization.lean) | `7ea52682f8e64b5fb4f81df5e747323b11164c79a90c5cefec9c0f2c51260c5a` |
+| [ExactLayerCyclePaths](../Boltzmann/Molecule/Section10/ExactLayerCyclePaths.lean) | `c9c035d9db4ccba9d4d94f3ccdd00301e2305513b1127de0cc91f56cd9e141be` |
+| [ExactReplacementConnectionAlternative](../Boltzmann/Molecule/Section10/ExactReplacementConnectionAlternative.lean) | `1ed8653b3dc93787976f0d73aed69e7a6046511fddab856315b94ffb68ef0cd4` |
+| [ExactStructuralConsequences](../Boltzmann/Molecule/Section10/ExactStructuralConsequences.lean) | `53760dd0df2191ee38d9768a3b2b8ee49726a500b4ad10267e06af37607845dd` |
+| [InitialLinkBottomReaders](../Boltzmann/Molecule/Section10/InitialLinkBottomReaders.lean) | `bbdad5c8793c13d71e19a5ec664a0b1db01c0f2d367555bcfe5c863dd1d15793` |
+| [InitialLinkCloseComponent](../Boltzmann/Molecule/Section10/InitialLinkCloseComponent.lean) | `574c7d2eff411d7eaa51043f0f5aa7440c51d20077c9d8530ae98cb636364a6a` |
+| [InitialLinkComponentAssembly](../Boltzmann/Molecule/Section10/InitialLinkComponentAssembly.lean) | `28c67a933939c4fc5c6bb77b865e647c42a1bdb89148e47419456e9bd3746e9e` |
+| [InitialLinkComponentGraph](../Boltzmann/Molecule/Section10/InitialLinkComponentGraph.lean) | `39ec89674bef72b7c91f2fbe305d4bbc166645256a75b2f13ee35048a8233a66` |
+| [InitialLinkExactSize](../Boltzmann/Molecule/Section10/InitialLinkExactSize.lean) | `5753b53ef99a47bd5a0c9bec6675d345791bddd3193f3c687eef03433ef8e7ae` |
+| [InitialLinkFamilyLogBound](../Boltzmann/Molecule/Section10/InitialLinkFamilyLogBound.lean) | `f8b897307f8c0d5c1204e8cc489edee0852467079676662691fef5cd4ffe34c9` |
+| [InitialLinkForestDeletion](../Boltzmann/Molecule/Section10/InitialLinkForestDeletion.lean) | `a69509ebcdc64b0f7559b5c4d8a31371fbb397c7e306551d8bb73977b40886bb` |
+| [InitialLinkForestMajorant](../Boltzmann/Molecule/Section10/InitialLinkForestMajorant.lean) | `7269fd6db647986bae953ca2a3e6641613b16e10d819ff1320cd8581aaaf79af` |
+| [InitialLinkGroupedOrder](../Boltzmann/Molecule/Section10/InitialLinkGroupedOrder.lean) | `e93443908f688b59b77ccbd45de75524391eff266fb30bb7cda36d9537b51424` |
+| [InitialLinkOriginalSupport](../Boltzmann/Molecule/Section10/InitialLinkOriginalSupport.lean) | `1bd52ae6156d112d61230e8d00eb2f9b6f398a998dc0ebb31d06d25bcaa88935` |
+| [InitialLinkPath](../Boltzmann/Molecule/Section10/InitialLinkPath.lean) | `4ffe62b657f7550e8db56f7295b446c9978e9bb136c996861bc61ccfd273a0ae` |
+| [InitialLinkPathProduct](../Boltzmann/Molecule/Section10/InitialLinkPathProduct.lean) | `3f60c3da0bb7903f3b4889a63da3976e9a5793bd3ca40801a27126c9c27a2c58` |
+| [InitialLinkPhysicalFactor](../Boltzmann/Molecule/Section10/InitialLinkPhysicalFactor.lean) | `8204d8468a51687fb67b0d79b9bb98a531c54d672641edcb48695bbada3721b7` |
+| [InitialLinkProductAccounting](../Boltzmann/Molecule/Section10/InitialLinkProductAccounting.lean) | `816cbe37aa61c7200ce42b374b71d4c4e45ba6d7b60c386af06ca0fd1802b283` |
+| [InitialLinkRelaxedFactor](../Boltzmann/Molecule/Section10/InitialLinkRelaxedFactor.lean) | `ac8be0434cf25fd7a7f941a8421f29da4973024df9988595fdc012fa3a84a28a` |
+| [InitialLinkReplacementFamily](../Boltzmann/Molecule/Section10/InitialLinkReplacementFamily.lean) | `c3b386cd55f3c48d96441a660f9fe052912e3706380e20c345b714bf4831a563` |
+| [InitialLinkReplacementRelabel](../Boltzmann/Molecule/Section10/InitialLinkReplacementRelabel.lean) | `f3b881afd62fc4879fcc499f92981861516d7cf23d7954e58177f4fc0563ab7c` |
+| [InitialLinkReplacementSigma](../Boltzmann/Molecule/Section10/InitialLinkReplacementSigma.lean) | `3cd9aa9901bedd0cc07f97f4232fb4d7d19d2f9e9d7e0b0012a9bd639ded67e2` |
+| [InitialLinkSmallness](../Boltzmann/Molecule/Section10/InitialLinkSmallness.lean) | `39c48ffc47ad59994eaa8cd7c9be67eb74d84722fccda5fbb76106c3299d1e30` |
+| [InitialLinkTreeMajorant](../Boltzmann/Molecule/Section10/InitialLinkTreeMajorant.lean) | `0dd6277f21dc913e7ae79eade2ef39382745e5995cf9e0fe51dbc57e59a6f887` |
+| [IntervalCarriers](../Boltzmann/Molecule/Section10/IntervalCarriers.lean) | `dad9194224b54fd798656e5a13730cfcb066d50e63ab3997ca069fb2706d05bd` |
+| [IntervalComponentUnions](../Boltzmann/Molecule/Section10/IntervalComponentUnions.lean) | `402945520a41173eae69a8659a2977b7d9c8dbabb836e6ae9ca615e63dd11ac5` |
+| [Proposition101Molecule](../Boltzmann/Molecule/Section10/Proposition101Molecule.lean) | `67424ae899e61555ee8db485b00a4817247505f1f95b9856ec76f435fa8157f6` |
+| [Proposition101Uniform](../Boltzmann/Molecule/Section10/Proposition101Uniform.lean) | `436bde4590f71e17a54cb75e8db38adabb982f02379ee550169c3c74c88f9f5d` |
+| [RegularClosedPrefixCycle](../Boltzmann/Molecule/Section10/RegularClosedPrefixCycle.lean) | `c7feb4a389fcac759b221b4bc8cabeeb7b31990afeecdc97db50aabe2bbed5bc` |
+| [RegularClosedPrefixPaths](../Boltzmann/Molecule/Section10/RegularClosedPrefixPaths.lean) | `8095200303dca86dfc3db479f4acceecf1e35ae5004a7fad606fb595d06e8dc8` |
+| [Section11ClosedPrefixConsumers](../Boltzmann/Molecule/Section10/Section11ClosedPrefixConsumers.lean) | `14613d181a3c8b06c7d1b25a5823dc6a2797f3278d4f490d4f1a40ea11cf56ed` |
+| [Section11Consumers](../Boltzmann/Molecule/Section10/Section11Consumers.lean) | `562d7c0a8abbdd2174c6efbb09ba3964859db3a7f59e8c5193a37d0ae226cacd` |
+| [Section12Consumers](../Boltzmann/Molecule/Section10/Section12Consumers.lean) | `1b9ee82fd03f630dd85e563990d5d4c214488b54c2a9168191843006c4f47e26` |
