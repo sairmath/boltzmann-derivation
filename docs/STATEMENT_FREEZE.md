@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C534: Actual complete-deletion literal-Q normalization (2026-09-17)
+
+The [five-source manifest](ALL_O_LITERAL_NORMALIZATION_C534_SHA256.txt)
+freezes twenty-three public declarations and two excluded private helpers.
+The [proof record](ALL_O_LITERAL_NORMALIZATION_C534.md) fixes actual
+complete-deletion maps, both initial-link boundary branches, original
+start times and minus shifts, whole strict D, integer epsilon factor and
+L1-before-real-integral ordering. Target regularity/fullness and factor
+are constructed. Old carrier APIs are reused; no prior proof is changed.
+Prototypes and fresh production build/source/umbrella/audit checks ACTUALLY
+passed in session95239. The proof record gives frozen source, index,
+compiler-environment and command/log hashes. Final unchanged full gates
+precede the checkpoint.
+No unrestricted Delta, fixed-end or full Proposition 8.13 claim is made.
+
 ## C533: Actual literal-input O-deletion transport (2026-09-17)
 
 The [four-source manifest](LITERAL_O_DELETION_C533_SHA256.txt) freezes

@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C534: Definitions 3.11/8.10 actual literal-Q normalization (2026-09-17)
+
+The [twenty-three new interfaces](ALL_O_LITERAL_NORMALIZATION_C534.md)
+connect the genuine all-O trace to the existing literal (7.8) input and
+regular full-real integral. Original physical names, link contributions,
+start-layer shifts, whole D and epsilon factor are exact. Genuine source
+event inclusion derives L1 and lower/real comparison, without per-step
+observable or factor compatibility. Existing carrier maps are imported,
+not redeclared. This is the regular-only normalization step, not all
+cutting operations, unrestricted Delta or full Proposition 8.18.
+
 ## C533: Actual (3.9)/(7.8) weights in the regular P8.13 comparison (2026-09-17)
 
 The [sixteen proved interfaces](LITERAL_O_DELETION_C533.md) preserve the

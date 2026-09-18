@@ -5,7 +5,24 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C533 (2026-09-17)
+## Current operational frontier: C534 (2026-09-17)
+
+The genuine complete O-deletion now transports the actual literal (7.8)
+input: complete initial-link relation, original shifts and bottom weight,
+whole-D event-volume domination, source L1 from target L1 and lower/real
+integral comparison. Five existing carrier interfaces are reused; no prior
+production source changes. All prototypes and fresh production build,
+five actual source checks, umbrella and audit ACTUALLY passed in95239.
+Final unchanged full gates precede the checkpoint. See
+[scope and evidence](ALL_O_LITERAL_NORMALIZATION_C534.md).
+After checkpointing advance actual cutting/fixed-end or representation
+independence, or the physical prescription queue. External ownership and
+regular-only boundaries remain; no new push is authorized.
+
+C533 is verified on main8d6d6395, full94647 actual exit0 in211.391s;
+its commit body contains the final intended-tree receipt. Do not rerun it.
+
+### Completed predecessor C533
 
 The actual initial-link relation and original literal-(7.8) bottom weight
 now transport exactly under O-deletion, preserving both boundary choices,

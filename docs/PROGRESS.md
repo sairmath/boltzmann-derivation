@@ -1,5 +1,22 @@
 # Progress log
 
+## C534: Actual all-O literal-Q normalization (2026-09-17)
+
+Five modules derive actual terminal physical/bottom charts, the complete
+initial-link relation and original shifted weight, whole-D event-volume
+domination, target-to-source L1 and lower/real integral comparison through
+the genuine deletion trace. Intermediate regularity, endpoint identities,
+target factor and fullness are constructed, not alignment assumptions.
+Twenty-three public declarations and two private helpers; five existing
+carrier interfaces are reused without duplicate registration or old source
+changes. See [scope and verification](ALL_O_LITERAL_NORMALIZATION_C534.md).
+All prototypes and fresh production build plus all seven actual-path strict
+source/umbrella/audit checks ACTUALLY passed, session95239 exit zero.
+Final unchanged full gates precede the local checkpoint; regular-only
+all-bottom scope is retained.
+C533 is verified on local main at 8d6d6395, full session94647 exit0;
+C532 and C531 also complete. No push. Full Sections 1--8 are not closed.
+
 ## C533: Actual literal-Q regular deletion comparison (2026-09-17)
 
 Four new modules prove exact initial-link relation and literal bottom-weight
