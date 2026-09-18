@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C536: Actual normalization-choice invariance for (7.6)--(7.8) (2026-09-17)
+
+The [twenty new interfaces](TERMINAL_NORMALIZATION_CHOICE_C536.md) apply
+proved complete O-deletion confluence to construct the actual terminal
+isomorphism, coherent particle labels and bottom coordinates. Pointwise
+zero/Dirac fiber equality yields genuine regular measure transport; both
+complete real-time literal inputs correspond POINTWISE through the
+constructed terminal chart. Exact original epsilon factors and event-volume
+transport give terminal L1 and lower/real equality, including infinite lower
+values. No desired confluence, fiber-mass or factor-alignment hypothesis is
+supplied. This is regular-only deletion normalization, not unrestricted
+Delta, Proposition 8.14 fixed-end composition or full Proposition 7.5.
+
 ## C535: Exact representation bridge for (3.9) and (7.5)--(7.8) (2026-09-17)
 
 The [thirty-one interfaces](CARRIER_ISO_LITERAL_INTEGRAL_C535.md) construct

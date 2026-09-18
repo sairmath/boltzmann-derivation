@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C536: Constructed terminal measure and complete-input coherence (2026-09-17)
+
+The [six-source manifest](TERMINAL_NORMALIZATION_CHOICE_C536_SHA256.txt)
+freezes twenty public declarations and excludes one private helper.
+The [proof record](TERMINAL_NORMALIZATION_CHOICE_C536.md) fixes the actual
+complete deletion traces, PROVED confluence, physical line/end/label square,
+pointwise raw-fiber identity, original full-real charts, whole strict D,
+complete printed-minus Q and exact E-star factor. Both terminal factors
+come from the SAME original admissible value. Real integral equality uses
+one actual terminal L1 and derives the other. All prototypes and fresh
+actual-path production build, six source checks, umbrella and audit
+ACTUALLY passed in session48016. Exact index/compiler/command/log receipts
+are in the proof record. Final unchanged full gates precede the checkpoint.
+No unrestricted Delta, fixed-end cutting or physical acceptance is claimed.
+
 ## C535: Actual isomorphism and literal-integral equality (2026-09-17)
 
 The [six-source manifest](CARRIER_ISO_LITERAL_INTEGRAL_C535_SHA256.txt)

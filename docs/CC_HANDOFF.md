@@ -5,7 +5,26 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C535 (2026-09-17)
+## Current operational frontier: C536 (2026-09-17)
+
+Two actual complete deletion traces now have a CONSTRUCTED terminal iso
+from proved global confluence, with physical line/bottom/label coherence.
+New exact raw-fiber/joint/full-real measure transport and POINTWISE complete
+Q compatibility support terminal event/original L1 and lower/real integral
+choice independence. Six modules, twenty public declarations; all prototypes
+strictly passed. Fresh production build plus six actual source checks,
+umbrella and audit ACTUALLY passed in48016; final unchanged full gates
+precede the checkpoint. See [scope and evidence](TERMINAL_NORMALIZATION_CHOICE_C536.md).
+Next prove arbitrary admissible whole-factor AE independence on ORIGINAL
+configuration/bottom measures, then use the actual event bridge; do not
+transfer arbitrary ambient-volume AE facts to a singular measure.
+Keep regular-only boundaries, external ownership and no-new-push authority.
+
+C535 is complete on main a4db854f, tree5d28acdb, full14285 actual exit0,
+165.517s, logSHA256860935e38ddcc3f7a4cd9b582bcf314a908a450d1ea768663eb9b10ef387a9ad.
+Its final-index receipt is in the commit body. Do not rerun it.
+
+### Completed predecessor C535
 
 Exact carrier isomorphism now preserves complete regular contacts, whole D,
 actual initial-link values, original shifts and E-star normalization.

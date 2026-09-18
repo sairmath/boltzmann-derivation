@@ -1,5 +1,21 @@
 # Progress log
 
+## C536: Actual all-O terminal-choice independence (2026-09-17)
+
+Six modules construct the terminal iso from PROVED global confluence and
+derive original line/bottom/label coherence, same-input whole-weight
+identity, exact pointwise raw-fiber/joint/full-real measure transport and
+POINTWISE complete terminal-Q compatibility. Terminal event/original L1
+and lower/real integrals are independent of the actual deletion sequence.
+Twenty public declarations, one excluded private helper; no previous
+production source changed. See [scope and evidence](TERMINAL_NORMALIZATION_CHOICE_C536.md).
+All six prototypes and fresh production build plus eight actual-path strict
+source/umbrella/audit checks ACTUALLY passed, session48016 exit0. Final
+unchanged full gates precede the checkpoint. Regular-only and same-original-factor
+boundaries remain explicit; no full Sections 1--8 closure is claimed.
+C535 is complete on main a4db854f, full14285 actual exit0 in165.517s.
+No push. Next advance arbitrary admissible factor-choice AE independence.
+
 ## C535: Exact literal-integral carrier isomorphism (2026-09-17)
 
 Six modules construct original state/bottom/physical charts and genuine
