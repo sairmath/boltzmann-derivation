@@ -1,0 +1,325 @@
+[
+  {
+    "module": "AlexanderExceptionalMeagreness",
+    "sha256": "2adab95022054db88fd370e923613ed6bfc5b7bae62684be58853c86279052ab",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderExceptionalMeagreness.olean",
+      "Boltzmann/HardSphere/AlexanderExceptionalMeagreness.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderFiniteWindowOpenDomain",
+    "sha256": "4ccda586315817116136f399bcb56043bbf2a98a8ef86d428d1eb2f057292b4f",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderFiniteWindowOpenDomain.olean",
+      "Boltzmann/HardSphere/AlexanderFiniteWindowOpenDomain.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderFreeQuotientTopology",
+    "sha256": "405667d82855599096f1e1a126068f8d059b8e604bd5fea05e3e6c9a00f1bcf1",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderFreeQuotientTopology.olean",
+      "Boltzmann/HardSphere/AlexanderFreeQuotientTopology.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderInvariantQuotientResidual",
+    "sha256": "a0888e2d4f9baed408de9b822e4bae672d4df327e6146cafa986a87479456f36",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderInvariantQuotientResidual.olean",
+      "Boltzmann/HardSphere/AlexanderInvariantQuotientResidual.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderInvariantResidual",
+    "sha256": "62777e92a1ca7a4fa4c33db13cba22a3c62dde9880a0146ef6410c01497709dd",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderInvariantResidual.olean",
+      "Boltzmann/HardSphere/AlexanderInvariantResidual.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderLinearExceptionalTopology",
+    "sha256": "ffc21024d3a4e39040ed706c008d619c68859ee3979363a1406e0aa03b84d132",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderLinearExceptionalTopology.olean",
+      "Boltzmann/HardSphere/AlexanderLinearExceptionalTopology.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderLocalWordTopology",
+    "sha256": "69213986a7ebc2c31fce0e6555f4cdbe7bb328ba0e3e155eb7650334af5db03c",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderLocalWordTopology.olean",
+      "Boltzmann/HardSphere/AlexanderLocalWordTopology.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderMatchingCandidate",
+    "sha256": "3d252e65ea46b6894adace06469168b08a543d0d7c5264232803ed42fb6f77a9",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderMatchingCandidate.olean",
+      "Boltzmann/HardSphere/AlexanderMatchingCandidate.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderMatchingChronologyDomain",
+    "sha256": "c1460ab93c037041ae938306af953ab60036cca91499fe33914c141c3c28e4f2",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderMatchingChronologyDomain.olean",
+      "Boltzmann/HardSphere/AlexanderMatchingChronologyDomain.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderMatchingPositionContinuity",
+    "sha256": "88ab0ca191fbf4102c55779551451c10cd443a108dcbc3337bdf5b4a581dfdf3",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderMatchingPositionContinuity.olean",
+      "Boltzmann/HardSphere/AlexanderMatchingPositionContinuity.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderOneCollisionPairLocal",
+    "sha256": "030abbf19719e0530ed7991934bc0c910f8e71e3ee5b93c8e5de8ec4ad6f7d47",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderOneCollisionPairLocal.olean",
+      "Boltzmann/HardSphere/AlexanderOneCollisionPairLocal.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderOriginalLocalOrdinaryLocus",
+    "sha256": "77979fbfd0ae521bff4df806b0eb479e710ba2de22953f6d468a89d4db47368c",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderOriginalLocalOrdinaryLocus.olean",
+      "Boltzmann/HardSphere/AlexanderOriginalLocalOrdinaryLocus.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderOriginalReversePrefixFreeMotion",
+    "sha256": "d7dd36d15af1f8ebd9b3f025fadf2a6e754380203bcd7bcd52605dcccb687b90",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderOriginalReversePrefixFreeMotion.olean",
+      "Boltzmann/HardSphere/AlexanderOriginalReversePrefixFreeMotion.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderOriginalTwoSidedSplice",
+    "sha256": "5477ac1da9b9c5df48dec2acce2a30e946f7120ecc59ddb02537930f56033199",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderOriginalTwoSidedSplice.olean",
+      "Boltzmann/HardSphere/AlexanderOriginalTwoSidedSplice.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderTwoSidedRegularSet",
+    "sha256": "7eb81908f455c6ba1fe828ac1010f47906bff43d03226c4e90a936a2d41cef0f",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderTwoSidedRegularSet.olean",
+      "Boltzmann/HardSphere/AlexanderTwoSidedRegularSet.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AxiomAudit",
+    "sha256": "327d0669ea6ddc6505798f4695159b5daf95e426e6a069f5b9ce8b5b60c78c8f",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-frontier-exdppxwx/AxiomAudit.olean",
+      "scripts/AxiomAudit.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e56f6fbfb4961676e4c5d2f5c2d3515c20c644bd2c6cfd6c33db67153e2171d7"
+  },
+  {
+    "module": "Boltzmann",
+    "sha256": "a0eb37ebb5bd8198ab3ee0deea52d97453446c66719e928d02c8589620fa448b",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann.olean",
+      "Boltzmann.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

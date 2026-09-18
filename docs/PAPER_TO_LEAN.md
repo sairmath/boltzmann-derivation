@@ -1,5 +1,25 @@
 # Paper-to-Lean crosswalk
 
+## C525: Actual ordinary Alexander and BFK providers (2026-09-17)
+
+The whole `eddcda42` branch constructs the existing ordinary input in
+AlexanderOriginalRegularityInput and the genuine numerical physical bound
+in BFKCollisionBound. Extended pointwise collision bounds and concrete
+particle-count truncated signed-integral/positive-history consumers are
+also delivered. Read [the exact scope and integration record](ALEXANDER_BFK_MAIN_INTEGRATION.md)
+and [the supplied-source coverage](ALEXANDER_BFK_TEX_COVERAGE.md).
+
+Locked Definitions 3.7--3.17, Definition 4.3, P4.5 and Appendix A retain
+their exact roles. The original-cap atom/particle gates are not equivalent;
+the old zero-layer first-band context is refuted; literal ambient prescribed
+governing correspondence remains separate. No internal P15.2, P7.5 or
+Theorem-1 completion follows. The integration adds only an extensional
+bridge between the independently implemented add-left/add-right time shifts,
+after giving the worker helpers noncolliding names. Fresh merged-tree full
+verification and all404sources/umbrella/global-audit strict checks passed,
+separately from historical worker evidence. Recovery ROOT97435 exited zero;
+the integration record documents all407receipts and source/index identity.
+
 ## C524: Integrate quantitative Section 11 and actual toy executions (2026-09-17)
 
 Main parent: verified C523 `4b18af12`.

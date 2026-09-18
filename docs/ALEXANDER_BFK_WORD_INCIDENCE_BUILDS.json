@@ -1,0 +1,67 @@
+[
+  {
+    "module": "AlexanderWordAtomPorts",
+    "sha256": "6c6dbe325a713fe2e70d93c24343336d8edd151ffc289f885338c0894beee592",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderWordAtomPorts"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "ef53d861b309b23588c347260cc57b1c693b97a210705d05d55a00714d0c63a6"
+  },
+  {
+    "module": "AlexanderWordEdgePorts",
+    "sha256": "44cd1945336ba5a1c421f9999a7c4402e3a9183a8aaa4be355df8283fd9dc72a",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderWordEdgePorts"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "477f58de0a49c7794865611b55c091f559f382350266f4c4bbe11c93dc858509"
+  },
+  {
+    "module": "AlexanderWordIncidence",
+    "sha256": "eee35c8cbfb621937d20ddb45b5fb93435e53e8c95d8a0be5062d5a35b5cd502",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderWordIncidence"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "3ec512ed3005d8e46175d924aab90f5fe56ff496cb198b3f8e93575dc98b8ad2"
+  },
+  {
+    "module": "AlexanderWordLineCarriers",
+    "sha256": "0eef5433a2428bd2e2cb087e388459cd7074630da906298e23da0a4cf5d74948",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderWordLineCarriers"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "17dcedd11b1ab200db346c6acdcd4c93c9be5514f4e760bae352661353c239ef"
+  },
+  {
+    "module": "AlexanderWordParentOrder",
+    "sha256": "6860f695f8da84a9095368a339ab0284795dc8cb96e35aaee3ba64fabcf81f84",
+    "command": [
+      "lake",
+      "build",
+      "Boltzmann.HardSphere.AlexanderWordParentOrder"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "pass": true,
+    "compiler_output_sha256": "616b5d44d9b2bba14b93ab453aa44339af07b68a94652e797ad6540c2ce0cb81"
+  }
+]

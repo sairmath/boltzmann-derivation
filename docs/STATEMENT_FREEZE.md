@@ -1,5 +1,26 @@
 # Statement review and freeze ledger
 
+## C525: Alexander/BFK integration and exact time-shift compatibility (2026-09-17)
+
+Parents: verified main `26157c01` and worker `eddcda42`; common base
+`35e1d17d`. All 579 historical worker-manifest hashes match its exact
+Git tree. The 403-source pre-compatibility SHA-256 manifest is
+`08ba0a136293daa81fdb1d854f56c3b409509a3772397c4e2d06fe72c10e3dab`.
+All 3035 main Lean sources remain unchanged. Five incoming modules undergo
+identifier-only migration for the three conflicting shift helpers; one new
+bridge proves their exact all-time equality, including the incoming endpoint.
+No hypotheses, core definitions, literal gates or source texts are repaired
+by weakening. Historical worker evidence is retained as historical evidence.
+See [the integration record](ALEXANDER_BFK_MAIN_INTEGRATION.md) for the
+integration-specific source freeze and passing merged-tree verification:
+the unchanged full gates, all404sources, umbrella and global audit passed;
+recovery ROOT97435 actually exited zero. The frozen verification index is
+`0d9ee200ae120225deb085049327402b27a2c986`. Final documentation leaves all
+verified Lean and registration identities unchanged; a final unchanged
+full gate precedes the local checkpoint.
+Ordinary Alexander/BFK availability does not close the source first-band,
+prescribed-rule or original-cap gate discrepancy.
+
 ## C524: Integrate quantitative Section 11 and actual toy executions (2026-09-17)
 
 Main parent: verified C523 `4b18af12`.
@@ -126,6 +147,1067 @@ Only verification receipts change after these gates; the source freeze and
 registries remain byte-identical. Independent eight-path packet QA passed.
 The unrelated PARALLEL_WORK_SPLIT edit is preserved and excluded.
 
+
+## 2026-09-17: genuine three-particle same-cap gate discrepancy
+
+After `fcd4d52`, the proposed discrepancy is proved by an actual physical
+construction, not count assumptions. For every Euclidean `d >= 2`, diameter
+1, one nonzero reflection of labels 0 and 1 occurs at time 1 and the full
+collision carrier is `{1}`. The third physical particle is retained. A
+time-only scheduled governing rule, ignoring candidate histories, gives an
+actual modified certificate. No truncated-rule certificate is claimed.
+
+The actual incoming word at terminal 2 is the singleton edge `{0,1}`.
+Literal connectivity gives two-particle/one-event and one-particle/no-event
+components, both with zero recollisions. The existing finite-incoming API
+constructs ONE positive view with the unchanged full history-reduction
+witness at duration 1 and layer 1. For EVERY natural `Gamma`, on that SAME
+view at `Lambda = 2`, the printed-atom gate accepts the actual unordered
+pair `{0,2}` and the particle-line gate rejects it. Actual maximal pieces,
+side incidence and incoming history are retained; source, parse, reduction,
+count and soundness assumptions are absent.
+
+General same-cap gate equivalence is therefore false. This does not refute
+existence of either dynamics or prove failure of Proposition 4.5 for an
+actual printed-rule certificate. No arbitrary oracle is identified with the
+constructed view. The earlier first-band obstruction and the exact ambient
+prescribed-rule identity are separate. The locked sources and protected
+parallel work are unchanged. Full closure remains OPEN. The user now asks
+for a pushed integration handoff before the main proof task assigns next work.
+
+All three new modules and both integration targets pass five unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+Their three real individual builds and exact-once registration of six public
+declarations pass. The unchanged full gate exits zero in 249.466 seconds;
+all 11,469 audited declarations use only permitted foundational axioms and
+all 13,622 blueprint declarations exist. The absent optional examples target
+is explicitly skipped. Exact signatures, source hashes and immutable logs
+are linked in the source record. A merge into main is not yet certified.
+
+## 2026-09-17: exact atom/particle count comparisons, not gate equality
+
+After `4bf0195`, the actual source component identity
+`atoms + 1 = particles + recollisions` is proved for BOTH zero/positive
+views. The positive case uses literal bond circuit rank and real component
+carriers; an isolated line remains present in the zero case. Nonnegative
+rank yields `particles <= atoms + 1`; the original particle/recollision
+bounds yield `atoms + 1 <= Lambda + Gamma` on every component.
+
+The printed gate at `(Lambda, Gamma)` implies the particle gate at
+`(Lambda + 2, Gamma)`. Conversely, the particle gate implies the printed
+gate at `(Lambda + Gamma - 2, Gamma)`. Both directions are retained on
+ordered labels and actual unordered distinct pairs, without extra threshold
+restrictions. The SAME integer `Gamma - 1` recollision branch is unchanged;
+the reverse size cap alone uses natural subtraction. No physical dimension
+or diameter is needed for this combinatorial consequence, and none is
+removed from a physical theorem.
+
+Neither implication is equality at the original cap or equality of the
+governing dynamics. A certificate cannot be transported using only one-way
+enabling. The three-particle physical discrepancy example remains unproved.
+The first-band and ambient prescribed-rule obligations remain; no source
+convention, total semantic context or singular certificate is silently
+repaired. Locked PDF/TeX hashes are unchanged. Full closure remains OPEN.
+
+The new module and both integration targets pass three unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+Its real individual build and exact-once registration of all eight public
+declarations pass. The unchanged full gate exits zero in 259.446 seconds;
+its 11,463-declaration axiom audit uses only permitted foundational axioms,
+and all 13,616 blueprint declarations exist. Exact signatures, hashes and
+immutable evidence are linked in the source record. These checks do not
+discharge the remaining first-band, same-cap or ambient-rule obligations.
+
+## 2026-09-17: exact positive-view source bounds on the same incoming history
+
+After `0e46168`, every complete source component is covered by an actual
+edge and its particle line. Literal source fibers and the proved BOND
+recollision identity equate the EXISTING positive-view cluster-bound
+consumer with the collision graph invariant. The genuine physical graph
+maps transport the actual word invariant to the SAME final source view.
+An internal grid reduction changes none of that view's layers or duration.
+
+The actual truncated capstone derives finiteness and transports its stopped
+word to the SAME strict incoming terminal and original trajectory. Thus its
+bound follows from the ORIGINAL collision law, not from a future-rule
+assumption on the stopped continuation. One constructed view carries the
+existing whole-history witness, source particle/recollision bounds and all
+queried gates. No source, parse, reduction, finite-count, exceptional-set,
+cluster-bound or semantic-soundness premise remains. The original dimension,
+diameter, positive duration, closed band and `1 <= Lambda` are retained;
+the original terminal may be a collision. The AE result constructs an actual
+certificate first on the unchanged regular domain.
+
+This closes the positive particle-count consumer on the constructed genuine
+view, not the printed atom-count alternative, first-band zero-layer contract
+or exact ambient prescribed-rule identity. The refuted all-history context
+is not instantiated. Arbitrary extension uniqueness and singular certified
+existence are not claimed. Ordinary closed-null regularity stays proved;
+complete supplied-TeX closure remains OPEN.
+
+All four modules and both integration targets pass six unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+Four real individual builds and exact-once registration of the five public
+declarations pass. The unchanged full gate exits zero in 320.936 seconds;
+its 11,455-declaration axiom audit uses only permitted foundational axioms,
+and all 13,608 blueprint declarations exist. Exact signatures, SHA-256
+hashes and immutable verification evidence are linked in the source record.
+
+## 2026-09-17: source particle-count gate at the original incoming terminal
+
+After `0c0a78a`, the original prescribed observation view retains its
+duration, positive layers, incidence, events, physical labels and terminal.
+An internal one-layer grid reduction at that SAME terminal reuses the
+genuine physical graph isomorphism. Actual member-edge realization proves
+its line map is the original labeling, so the source component predicates
+are independent of this auxiliary layer completion. Cardinalities neither
+construct the map nor identify source molecules.
+
+The finite-incoming capstone constructs one genuine existing positive
+history witness and compares ALL queried source particle-count gates with
+the ORIGINAL incoming history. Source, parse and reduction are derived.
+The stopped continuation preserves the ENTIRE `[0,T]` history and excludes
+the terminal reflection, so its terminal freedom is proved rather than
+assumed for the original path. The generic theorem retains finite strict
+past collisions, the actual certificate, original positive duration and
+closed positive band. Concrete truncated certificates derive finiteness
+with `1 <= Lambda`; arbitrary certificates derive it on the unchanged
+regular domain. The AE theorem constructs the actual certificate first.
+
+This does not identify the printed atom-count variant, repair the zero-layer
+first-band interface or prove the exact ambient prescribed governing rule.
+The next component-bound transport must use the SAME incoming carriers.
+Arbitrary future-extension uniqueness is not implied by the restricted
+history witness. Ordinary closed-null regularity stays proved; complete
+supplied-TeX closure remains OPEN.
+
+The three new modules and both integration targets pass five unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+Three real individual builds and exact-once registration of all six public
+declarations pass. The unchanged full gate exits zero in 351.280 seconds;
+its 11,450-declaration axiom audit uses only permitted foundational axioms,
+and all 13,603 blueprint declarations exist. The source record links exact
+signatures, SHA-256 hashes and immutable verification evidence. No remaining
+first-band, printed-count or prescribed ambient-rule clause is discharged.
+
+## 2026-09-17: constructed source-free positive incoming reductions
+
+After `3421aef`, actual word events construct a full layered
+`MoleculeData.WellFormed` with the ORIGINAL duration and positive layer count.
+All literal carriers, paths, valences, parent order and physical labels are
+retained; initial links are explicitly empty. Freshness, earlier proper
+descendants and actual participant ports prove the full word self-parse.
+No ambient source molecule, well-formedness or parse is assumed.
+
+For an actual modified certificate with finite STRICT incoming events, the
+proved stopped continuation and its constructed source/parse permit reuse
+of genuine maximal-piece equivalences, side incidence and label agreement.
+The unchanged positive reduction and history-witness interfaces are inhabited
+for the WHOLE incoming history at its original `T`. A terminal reflection
+is excluded without changing its incoming value; zero events remain. The
+original closed positive band, dimension, diameter and duration are retained.
+
+Concrete truncated certificates derive finiteness with only the unchanged
+`1 <= Lambda` condition. Arbitrary governing certificates derive it on the
+proved single regular domain, and the AE theorem constructs an actual
+certificate before all positive-band quantifiers. No certified realization
+at singular states is asserted. This closes positive-history existence,
+not first-band zero-layer soundness, printed source gate identification,
+the atom/particle count discrepancy or arbitrary completion uniqueness.
+Gate independence is the appropriate next bridge. Ordinary closed-null
+regularity stays proved; full supplied-TeX closure remains OPEN.
+
+All four new modules and both integration targets pass six actual-path
+checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false` and
+unchanged source hashes. Four real individual builds, exact-once registration
+of 25 declarations and the unchanged full gate (326.022 seconds) pass.
+The full axiom audit covers 11,444 declarations and uses only permitted
+foundational axioms; blueprint existence covers 13,597 declarations. The
+source record links exact signatures, hashes and immutable verification logs.
+No remaining governing, first-band or counting clause is marked discharged.
+
+## 2026-09-17: complete word line paths and actual chronological events
+
+After `e40aaf8`, the literal arbitrary-word source has unique actual exterior
+endpoints and a constructed full `LineTraversal`. Explicit slot witnesses
+prove exact complete edge/atom membership and no repetitions. The empty-line
+case retains each original particle's own empty edge. The existing complete
+`LinePathWellFormed` is a conclusion, not an assumed certificate. The finite
+construction needs only the pair word and its original finite labels.
+
+For an existing `ActualBackwardCollisionWord`, literal reversed-list
+positions are equivalent to the exact STRICT incoming event carrier, in
+strict physical time order. Both ordered labels and the oriented normal
+are preserved, including events at zero. The lifted actual atom equivalence
+derives the parent-time field from real source parent bonds. No supplied
+event equivalence, source reduction, physical cardinality identification or
+additional trajectory hypothesis enters this indexing theorem.
+
+This does not yet construct actual source layers or the global maximal-piece
+equivalence, nor a full arbitrary-history C-reduction. The original terminal
+collision is still excluded by the STRICT carrier; the existing free
+continuation, not a later original observation, is the full incoming-history
+route. Downstream physical dimension and positive diameter obligations stay
+unchanged. Initial links remain explicitly unchosen/empty. Printed governing,
+first-band and atom-versus-particle-count discrepancies remain OPEN.
+
+The three-module, 19-declaration checkpoint passes five unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`,
+three real individual builds and the unchanged full gate (242.836 seconds).
+All declarations are registered exactly once. The complete audit covers
+11,419 declarations and uses only permitted foundational axioms; blueprint
+existence covers 13,572 declarations. Source hashes and immutable actual
+verification logs are linked in the source/handoff record. No unresolved
+physical realization or source-semantic clause is marked discharged.
+
+## 2026-09-17: literal arbitrary-word incidence and derived arity/order
+
+After `85b6f40`, arbitrary finite pair words construct the existing
+`RawIncidence` without an ambient source molecule or prescribed parse.
+Atoms are distinct literal occurrences; lines are all original physical
+labels. Increasing actual visit positions determine all adjacent gap slots
+and visit-side ports. Exact fiber identities derive two ports on each atom
+side, one on each internal bond side, one at each nonempty end and none at
+each vacant particle's separate empty edge. The EXISTING `ArityWellFormed`
+and `ParentAcyclic` interfaces are proved, not assumed. Parent rank is
+derived from the same actual gap's opposite ports. Exhaustive nodup line
+carriers, actual serial visits and adjacent parent bonds are explicit.
+
+Only finite labels and the pair word are inputs. There is no extra
+nonempty-word, source well-formedness, acyclicity, physical realization or
+semantic-oracle premise. Initial links are explicitly unchosen/empty at
+this raw layer. No actual time, normal or maximal-piece correspondence is
+claimed from the finite namings. Full line endpoints/traversals, layered
+well-formedness and physical realization remain OPEN, together with the
+first-band and printed governing/count issues. The later physical bridge
+must preserve the original dimension and positive diameter conditions.
+
+The five-module, 55-declaration checkpoint passes seven unchanged-byte
+actual-path checks with `--trust=0 -DwarningAsError=true -DautoImplicit=false`,
+five real individual builds and the unchanged full gate (264.525 seconds).
+All declarations are registered exactly once. The complete audit covers
+11,400 declarations and uses only the permitted foundational axioms;
+blueprint existence covers 13,553 declarations. Source hashes and actual
+verification evidence are linked in the source/handoff record. This freeze
+does not strengthen the finite conclusions to physical realization.
+
+## 2026-09-17: whole incoming histories and positive semantic witnesses
+
+After `5f4f66b`, the literal earlier-cut free continuation preserves the
+entire `[0,T]` history, not merely event data. It excludes the original
+terminal reflection while preserving all earlier times, ordered pairs and
+normals. Its finite strict incoming break set, complete admissibility and
+pointwise motion law construct an actual modified certificate whose rule
+equals the original strictly before `T` and is false at and after `T`.
+No certificate or equation is postulated for the freely continued path.
+
+For an actual concrete parsed-prescribed certificate, source `WellFormed`,
+`ell >= 1`, original `tau > 0` and literal closed terminal band, the SAME
+word and genuine event/piece/owner maps construct the existing prescribed
+reduction at `T` itself. The original normalized labels satisfy the canonical
+oriented-segment agreement. Full history equality fills the UNCHANGED
+`Definition43HistoryReductionWitness.positiveLayers` interface. This includes
+positive-band lower boundaries and an original terminal collision without
+extra finite-count, terminal-free, parse, reduction or oracle premises.
+
+All six new sources, the umbrella and complete axiom audit pass eight
+unchanged-byte actual-path trust-zero, warnings-as-errors, autoImplicit-false
+checks. Six individual real builds and exact-once registration of all 22
+public declarations pass. The unchanged complete gate exits zero in 430.516
+seconds with only the three permitted standard axioms. Exact signatures,
+source hashes and immutable logs are in the inventory and source record.
+
+This freezes only the stated actual-prescribed positive-band existence
+claim. Arbitrary-history C-molecule construction, the refuted zero-layer
+first-band oracle, uniqueness of layer/link choices, printed governing-rule
+identity and atom-count interpretation remain separate OPEN obligations.
+Original dimension, positive diameter, line paths, parent acyclicity,
+particle identities and actual maximality are not weakened.
+
+## 2026-09-17: exact earlier incoming cuts and same-band reductions
+
+After `7d3be9c`, a finite STRICT collision carrier before `T` constructs
+a collision-free `lower < U < T` with precisely the same closed events.
+The literal time/pair/normal-preserving equivalence, chronological word and
+both concrete unordered governing Booleans are retained. Truncated and
+parsed-prescribed physical certificates derive finiteness without an
+exceptional-set or count premise. A genuine existing prescribed reduction
+at `U` is constructed in the SAME positive band and unchanged duration when
+`ell * tau < T` and the literal upper band bound holds. Source `WellFormed`,
+physical dimension and positive diameter remain explicit through the input
+certificates. All three modules and both integration targets pass five
+unchanged-byte actual-path trust-zero, warnings-as-errors, autoImplicit-false
+checks. Three individual real builds and exact-once registration of all 10
+public declarations pass. The unchanged complete gate exits zero in 248.280
+seconds with only the three permitted standard axioms. Exact signatures,
+source hashes and immutable evidence are retained in the inventory and
+source/handoff record. Only the stated earlier-cut conclusions are frozen.
+
+The reduction's horizon is `U`, not `T`. A later cut retaining a closed
+terminal event is NOT mistaken for the pre-collision history. Neither full
+history equality nor a semantic-oracle witness at `T` follows from these
+event and gate identities. Incoming-only continuation at `T`, arbitrary
+incoming C-reduction, first-band/lower-boundary cases and printed source
+governing/count semantics remain OPEN. No source hypothesis or band index
+is silently changed. The ordinary closed-null consumer remains constructed;
+older statement-freeze entries below are historical snapshots.
+
+## 2026-09-15: full supplied-TeX completion criterion
+
+The [full coverage ledger](ALEXANDER_BFK_TEX_COVERAGE.md) supersedes the
+earlier narrower closure criterion. Every Alexander part (1)-(5), including
+actual E/truncated signed operators and cluster bounds, must be audited and
+closed. BFK source defects, including strict length comparison at a
+boundary comparison point, require explicit counterexamples and precise
+corrected sufficient lemmas, not silent extra hypotheses or a claim that
+a false printed statement was proved. The full task remains OPEN.
+
+The latest all-paper-needed acceptance criterion also includes the legacy
+ordinary Alexander consumer. Locked Proposition 1.2 on page 4 explicitly
+requires a CLOSED null exceptional set. The continuation after `bd48536`
+constructs the unchanged `OriginalHardSphereRegularityInput`: closedness
+is proved in AMBIENT raw configuration space, nullity is for AMBIENT volume,
+and the exceptional set is contained in actual nonoverlap. The literal raw
+complement retains incoming collisions and is invariant under all real times.
+The genuine raw projection is a Borel embedding by strict-incoming injectivity
+and Lusin--Souslin. This proves exact Borel raw flow equivalences, not only
+AE measurable representatives or a change of measurable structure. Actual
+inclusion transfers the volume law to the existing regular-subtype measure.
+Every regular phase has a unique genuine original, global unordered
+nonsimultaneity and the proved numerical BFK bound. The explicit hypotheses
+remain finite Euclidean labels, `d >= 2` and `epsilon > 0`; the final input's
+positive-particle contract and vacuum convention are unchanged. The six-module,
+37-declaration construction passes eight unchanged-byte actual-path strict
+trust-zero, warnings-as-errors, autoImplicit-false checks and six individual
+real builds. The unchanged complete gate exits zero in 248.269 seconds. Every
+public declaration is registered exactly once; only the three permitted
+standard axioms occur. Exact signatures, hashes and immutable evidence are
+retained in the inventory and source/handoff record. The UNCHANGED ordinary
+closed-null consumer is now frozen as constructed, not externally assumed.
+
+The source C-reduction/governing-rule/count correspondence and first-band
+obligations remain OPEN; this consumer construction is not full supplied-TeX
+closure. No raw incoming section is claimed continuous, no raw smoothness
+is inferred from quotient charts, and no false BFK boundary strictness is
+claimed proved. The older continuation entries below are historical snapshots.
+
+The continuation after pushed `de87b66` constructs an OPEN invariant conull
+nonsimultaneous carrier in the SAME full collision quotient. Actual unchanged
+velocities exclude nonparticipants from the literal one-collision candidate.
+Local incoming uniqueness and exact event translation prove unordered
+nonsimultaneity on every actual nonempty word's CLOSED sum-duration window,
+including zero-duration blocks. Positive-duration geometric word/tail cells
+construct whole-real nonsimultaneous originals. Their genuine real-time
+images are open, and their union is invariant. Actual chronology recognition
+covers the AE physical originals with both geometric integer tails, without
+excluding incoming collision observations. Strict-incoming quotient
+injectivity and global uniqueness cover every actual original at a member.
+Canonical uncompleted quotient volume gives the SAME complement closed null.
+Raw incoming topology, the exact raw closed-null consumer and source-rule
+obligations remain OPEN; no section continuity or raw closedness is inferred.
+
+The five-module, 30-declaration nonsimultaneous-carrier checkpoint passes
+seven unchanged-byte actual-path strict trust-zero, warnings-as-errors,
+autoImplicit-false checks, five individual real builds and the unchanged
+complete verification gate (476.622 seconds). Every public declaration is
+registered exactly once. Only the three permitted standard axioms occur.
+The inventory retains exact signatures and source hashes, and the source/
+handoff record links immutable evidence. The remaining raw closed-null
+consumer and source-rule correspondence are not frozen as proved.
+
+The continuation after pushed `7e664f2` proves arbitrary-real-time invariance
+of the SAME open scattering quotient domain. Actual incoming uniqueness and
+enlargement of both geometric free cuts supply new positive integer windows
+after every real shift. Exact flow recognition uses actual physical paths;
+the inverse gives precise preimage/image equalities. Genuine ordinary-volume
+transport and quotient pushforward establish conullness for the canonical
+uncompleted quotient volume. Openness gives a closed null QUOTIENT complement.
+The physical restriction has the real group laws, homeomorphism, measurable
+equivalence and the same subtype-volume preservation, without assuming any
+new physical or measure certificate. These quotient conclusions are not a
+closed-null raw-phase consumer. Globally nonsimultaneous openness, incoming
+raw topology and the source-rule obligations remain OPEN.
+
+The four-module, 23-declaration checkpoint passes all six actual-path strict
+trust-zero, warnings-as-errors, autoImplicit-false checks with unchanged bytes,
+four individual real builds and the unchanged full verification gate (400.277
+seconds). Every public declaration is registered exactly once. Only the three
+permitted standard axioms occur. The inventory retains exact signatures and
+source hashes, and the source/handoff record links immutable validation
+evidence. This freeze does not assert the remaining raw consumer or source
+governing-rule closure.
+
+The continuation after pushed `e6a3575` constructs genuine free germs across
+both geometric tail origins and the actual whole-real completion of a closed
+finite original history. Overlap identities follow from local original
+uniqueness, before gluing. Exact ordered events retain physical labels,
+normals, times and incoming phases; actual finite-interior unordered pair
+uniqueness derives global nonsimultaneity of this completion. The geometric
+tail images are open in the unchanged quotient by free singleton fibers.
+PROVED continuous finite-window evaluations yield open two-ended neighborhoods,
+whose positive-integer union has exact local-original/tail membership and
+constructed global originals at every point. Its physical lift is conull
+and it is contained in the existing invariant carrier. It is not yet proved
+invariant itself, and ordinary membership still allows disjoint simultaneous
+matching collisions. No open globally nonsimultaneous incoming raw carrier,
+closed-null complement, consumer constructor or source-rule closure is inferred.
+
+The four-module, 26-declaration gluing/domain checkpoint passes six actual-path
+strict trust-zero, warnings-as-errors, autoImplicit-false checks with unchanged
+bytes, four real builds and the unchanged full verification gate (395.147
+seconds). All declarations are registered exactly once; only the three
+permitted standard axioms occur. Exact signatures, source hashes and immutable
+evidence remain in the inventory and source/handoff records. The remaining
+invariant nonsimultaneous closed-null consumer is not frozen as proved.
+
+The continuation after pushed `c29b1f8` proves conull coverage by the SAME
+nondegenerate past and future geometric tail cells. Actual velocity diagonals
+are null; actual real-time volume transport and a COUNTABLE intersection
+give integer-time velocity separation. BFK derives a finite actual event
+carrier, and one positive integer bounds it strictly on both sides. Actual
+original differential and contact laws identify both tails, with reversal
+confined to the event-free past and its noncollisional origin. The final
+AE theorem quantifies over all original paths only AFTER choosing a common
+conull source set. It has no finite-count, velocity, tail or realization
+premise beyond the actual source laws and initial identity for a candidate
+path. The selected constructed flow has the same result. Global local-chart
+gluing, openness/invariance and a closed-null exceptional set remain OPEN;
+AE measurability is not silently upgraded to continuity or open preimages.
+
+This coverage checkpoint freezes four new modules and 16 exactly-once public
+declarations after six unchanged-byte actual-path strict trust-zero,
+warnings-as-errors, autoImplicit-false checks, four real builds and the
+unchanged full verification gate (472.368 seconds). Only the three permitted
+standard axioms occur. Exact source hashes, signatures and immutable evidence
+are retained in the inventory and source/handoff records. The frozen result
+is conull genuine tail coverage; no closed-null consumer or source-rule
+correspondence is marked complete by it.
+
+The scattering-tail continuation after pushed `d57c2a5` treats ALL future
+times, not a compact truncation. Its exact quadratic characterization proves
+an open configuration domain with explicit pairwise NONZERO relative speed
+and strict separation. Approaching and receding cases and the zero radial
+coefficient are included. The literal free path is constructed as an
+`OriginalHardSphereTrajectory`, including the original one-sided derivative
+at time zero, and is unique there without a realization premise. Only
+forward invariance of this free-tail cell is asserted. Neither its conullness
+nor an invariant full-flow carrier, closed exceptional set, or constructor
+of `OriginalHardSphereRegularityInput` is inferred. These global gluing and
+coverage obligations remain OPEN, as do the source history-rule interfaces.
+
+The two-module, 11-declaration scattering-tail checkpoint passes four actual-path
+strict trust-zero, warnings-as-errors, autoImplicit-false checks, both
+individual real builds, exact-once registration and the unchanged complete
+verification gate (805.622 seconds). Only the three permitted standard
+axioms occur. Exact signatures, source hashes and immutable verification
+evidence are retained in the declaration and source/handoff records.
+No closed-null exceptional-set constructor is frozen by this checkpoint.
+
+The continuation after pushed `8666044` compares the original
+`Definition43ClusterGate .particleLineCount` with the actual history gate,
+not just cluster cardinalities. Literal component fibers, genuine graph
+equivalences and the source bond-rank theorem preserve collision identities
+and unordered physical labels. The final same-CLOSED-horizon comparison
+derives its incoming observation from admissible collision-set discreteness
+at a terminal event; no global finiteness, event-gap or word premise remains.
+Any two genuine C-reductions therefore have the same predicate without a
+full layer/link/lifespan isomorphism. Reduction existence is still explicit
+and must separately be constructed where used. No printed atom-count gate
+is relabeled as the particle-count gate, and no first-band oracle or
+source-prescribed parse is declared sound. Full paper-use closure remains
+OPEN. The locked source was re-read on pages 27--36 and visually checked on
+pages 28, 30 and 35 for these exact distinctions.
+
+The two-module, 15-declaration gate bridge passes four actual-path strict
+trust-zero, warnings-as-errors, autoImplicit-false checks, two individual
+real builds, exact-once registration and the unchanged complete verification gate
+(261.353 seconds). Only the three permitted standard axioms occur. The
+source/handoff and declaration records retain immutable evidence, exact
+assumptions and source hashes. These checks freeze the conditional genuine
+reduction comparison, not the separately open reduction-existence or
+closed-null consumer statements.
+
+The continuation after `7ca0ca5` constructs the EXISTING positive-band
+prescribed physical reduction and, at the same fixed grid horizon, the
+original `TopologicalReduction` and `CMoleculeReductionCandidate`. The raw
+prefix, closed event/piece maps and actual unordered source links remain
+unchanged. Atom layers are assigned by physical event times; all particle
+lifespans are explicitly completed from one through the root sentinel.
+This does NOT preserve ambient layers/lifespans or select the terminal band
+index by a ceiling. The positive given layer count, positive given duration
+and literal closed band remain explicit. Boundary events are included with
+one admissible incoming-layer choice, not excluded by a new hypothesis.
+The complete target well-formedness and original atom-core realization are
+proved, not assumed. No semantic-oracle, finite-count, layer-compatibility
+or replacement-reduction premise is introduced. The old zero-layer case,
+uniqueness of all completions and original governing-rule comparison remain
+OPEN; neither full supplied-TeX closure nor a Deng proposition is frozen.
+All four source modules and both integration targets pass six actual-path
+strict checks; four individual real builds and the unchanged full gate
+(275.670 seconds) pass. Exact-once registration, complete declaration
+signatures, source hashes and immutable evidence are retained in the
+source/handoff record. These checks validate the stated positive-band
+theorems without promoting any of the remaining correspondence obligations.
+
+The closed-piece continuation after `3c12563` is frozen as an exact
+unlayered closed physical realization. The SAME literal prefix has an
+atom/event equivalence onto actual collisions at or before `T` and a
+maximal-segment equivalence onto the ORIGINAL unfiltered closed-horizon
+global maximal-piece carrier. Genuine same-piece horizon transport retains
+all actual particle labels and global time sets, including outgoing terminal
+germs. The later strict horizon and event gap are DERIVED from proved global
+finiteness of the concrete prescribed rule. Actual free flight on `(T,S]`
+and closure relevance, not cardinalities, prove the bijection. The capstone
+assumes neither endpoint freedom nor any word, parse, finite carrier, gap,
+coverage or realization field. Source `WellFormed`, Euclidean dimension,
+positive diameter and the existing genuine physical certificate remain.
+Strict parent-event chronology and same-line actual particle identity are
+also conclusions of the SAME capstone, not separately supplied assumptions.
+Observation-compatible layers and the printed governing comparison remain
+OPEN; no complete `TopologicalReduction` or full supplied-TeX closure is frozen.
+The exact eight-module statement surface passes ten strict actual-path
+checks, eight real builds, exact-once registration and the unchanged full
+verification gate (271.781 seconds). Its source hashes and immutable
+evidence are linked from the source/handoff record; these checks do not
+promote the remaining source-rule correspondence to a proved statement.
+
+The intermediate incoming continuation after `3c12563` constructs a genuine equivalence between
+the literal prefix maximal ov-segments and the EXACT incoming physical
+carrier: existing global maximal pieces with an ACTUAL time in `[0,T]`.
+Literal interval-slot coverage and shared-time maximality prove surjectivity;
+the already proved event/port argument supplies injectivity. The C-only
+prefix property and existing singleton-segment equivalence preserve actual
+edge identities, owners and every temporal port. No cardinality matching or
+new coverage premise is used. Word, parse and equivalence are constructed
+from the concrete physical certificate and source `WellFormed`. This is NOT
+frozen as a bijection onto the unfiltered CLOSED-horizon carrier, which may
+contain outgoing terminal germs having only closure contact with `[0,T]`.
+The horizon transport is supplied by the closed continuation above; the
+observation-layer/source-rule bridges remain OPEN. Incoming endpoint values, time zero, dimension, positive
+diameter, physical pairs, source line paths and parent acyclicity are retained.
+
+The continuation after `54eb40e` constructs the literal named-edge to
+physical maximal-piece map and proves it injective. Every actual port keeps
+its temporal side and physical participating particle; empty edges retain
+the actual time-zero phase. The underlying word, parse and map are constructed
+from the concrete prescribed-history physical certificate and source
+`WellFormed`, not assumed as realization fields. Explicit source line paths
+and parent acyclicity derive the target incidence laws. Same-side event and
+port uniqueness identify edges; a genuine collision-discontinuity barrier
+excludes reversed opposite-boundary identifications, including at time zero.
+The result is frozen as an EMBEDDING only. No surjectivity onto the
+unfiltered closed-horizon global piece carrier, observation-layer completion,
+full topological reduction, or source governing-rule identification is
+claimed. All actual dimension, diameter, incoming-value and unordered-pair
+conventions are unchanged. Full supplied-TeX closure remains OPEN.
+
+The continuation after `84b39fc` constructs actual particle-local collision
+gaps on complete literal prefix walks, then their unique GLOBAL maximal
+containing flights. It uses the existing certificate's proved free-flight
+law, position continuity and LEFT velocity continuity, not an assumed new
+trajectory realization. The intervals are `(a,b]` after an event and `[0,b]`
+initially; incoming values at collisions, both temporal approaches and the
+zero-time singleton remain explicit. Other-particle collisions and
+noncollisional overlaps are allowed. An actual participating collision
+cannot be approached by the same piece from both sides. For the concrete
+oracle-free prescribed history rule, word and parse existence are now
+derived for every actual observation, so the combined walk/flight theorem
+requires only that genuine physical certificate and source `WellFormed`.
+The certificate retains `d >= 2` and `epsilon > 0` in Euclidean space.
+This is NOT frozen as an edge/ov-segment equivalence or as the existing
+closed-terminal reduction: closure-only outgoing terminal pieces still
+require an explicit carrier treatment. No terminal-collision-free hypothesis,
+semantic-soundness field or count-based identification is inserted to bridge
+that gap. Observation layers and the printed governing comparison remain
+separate; full supplied-TeX closure remains OPEN.
+
+The continuation after `a87339c` constructs ONE actual retained-atom/event
+equivalence jointly along the physical collision word and the source parse.
+The SAME map preserves unordered pairs, actual oriented collision witnesses
+and strict parent-time order, with source `ParentAcyclic` explicit. Fixed
+target atom naming retains that chronology. Under genuine source
+`WellFormed`, literal target line incidence is equivalent to participation
+of the same physical label in the assigned collision, and every earlier
+particle collision has one unique such atom. These events are strictly
+before the incoming observation, with actual time-zero collisions retained.
+This event correspondence is NOT a closed-terminal topological reduction.
+No maximal-piece, temporal-side or observation-layer law is frozen as proved,
+and no semantic-soundness field is added to the existing reduction oracle.
+The dimension and diameter parameters are unchanged; this structural
+transport does not relax downstream Euclidean `d >= 2`, `epsilon > 0` laws.
+
+The continuation after `e6f89c2` derives complete nonempty raw line paths
+from actual source initial traversals and exact retained port/atom fibers.
+Target boundary ends use explicit source `ParentAcyclic`; target acyclicity
+and target path laws are proved, not assumed. Unordered original initial
+links transport through genuine line/end bijections. The constructed
+well-formed C-molecule and existing `AtomSubmoleculeRealization` use the
+explicit UNCHANGED ambient layer bounds and lifespans. This choice is valid
+for the Definition 8.1 completion but is not frozen as a physical incoming
+prefix at arbitrary time. Event-time layers, exact horizon and genuine
+maximal-piece correspondence remain separate construction obligations.
+Neither full TeX closure nor semantic soundness of the old oracle follows
+from this purely molecular realization.
+
+The continuation after `1a05737` constructs an ALL-particle raw prefix
+incidence on actual retained carriers and explicit vacant-particle empty
+edges. General Definition 8.1(3) does not itself fix that empty allocation;
+the choice is visible here. Port-fiber equivalences precede every arity
+count. Descendant closure and ambient bond orientation prove the retained
+side of each cut bond is TOP, not a reversed or unspecified boundary side.
+No parent-acyclicity or layer-order assumption is needed for that cut lemma.
+Raw atom/edge arities, bond orientation, complete particle-edge coverage
+and exact vacant-line fibers are proved for the constructed data. Actual
+parent steps reflect to their literal oriented source bonds, so ambient
+`ParentAcyclic` proves target acyclicity even for an arbitrary atom subset;
+that source hypothesis remains explicit and is not supplied by counts.
+These conclusions
+do NOT amount to a fully well-formed layered molecule or physical reduction:
+nonempty path exhaustion, layer/lifespan and link endpoints, and genuine
+trajectory-piece realization remain separate construction obligations.
+
+The prescribed-history continuation after `5be0fb1` distinguishes three
+statements. The EXISTING oracle-based rule supplies pointwise fresh enabled
+atoms; its genuine-prefix append theorem still requires an actual predecessor
+reduction and realization. A recursive parse of the complete actual incoming
+word constructs literal event/atom equivalences, not cardinality-based
+identifications. The new oracle-free parse rule has a proved global finite
+collision carrier and ambient-atom bound for every physical certificate.
+The implication from the printed source-enabled events to that complete
+parse is NOT frozen as proved. This is the direction needed for the source
+count bound; the unlayered parse does not assert layer/link completion or
+unconditional equality with the layered rule. Line-path order suffices for enabled-atom and parse
+uniqueness; parent acyclicity is not an extra hypothesis there. Physical
+certificates retain dimension, positive diameter and actual Euclidean laws.
+Time-zero, strict incoming and closed terminal carriers remain separate.
+The first-band obstruction concerns the CURRENT zero-layer interface; it
+does not refute the paper merely by interpreting "layers" as "completed
+layers". Neither a semantic-oracle field nor singular-state total certified
+existence is added to discharge the remaining source comparison.
+
+The source-rank continuation after `e4c77ed` proves component and fiber
+equivalences before taking any counts. The raw bond/line graph identity
+allows O-atoms and explicitly retains isolated atomless lines. The complete
+component and Definition 5.7 recollision-excess identities require actual
+`IsCMolecule` and the existing molecule well-formedness certificate; they
+are not silently extended to general O-deleted skeleton ranks. Canonical
+singleton restriction is constructed by existing theorems, not supplied as
+a new premise. Bond endpoints preserve their two temporal sides and all
+recollision subtraction is integral. The prescribed collision-count lemma
+requires a genuine prescribed reduction and literal atom-submolecule
+realization; neither is asserted to exist for arbitrary selected histories.
+Closed and strict collision carriers are distinguished, and the strict
+count bound does not require a collision-free terminal time.
+The separate exact-cluster/physical incoming graph bridge DOES retain
+global physical admissibility and terminal collision freedom; its source
+bond-rank equality is C-only. Neither source gate equality nor history
+certificate existence follows merely from this exact carrier bridge.
+The numerical truncation capstone uses the existing concrete physical rule,
+`1 <= Lambda`, and the same genuine C-reduction/terminal assumptions; its
+two finite time enumerations are of one literal carrier. The source bounds
+are conclusions, never replacement premises.
+The final closed-horizon capstone supersedes the terminal restriction:
+proved global collision finiteness constructs `S > H` with closed events
+at `H` exactly strict incoming events at `S`. Its time-identity event map
+retains collisions at `H`, excludes a possible next collision at `S`, and
+uses the SAME trajectory. No molecular reduction extension to `S` is
+asserted. The final bound has neither terminal freedom nor an assumed gap
+law; genuine C-reduction existence and source gate identity remain separate.
+
+The physical-line continuation after `33ac16b` retains the genuine global
+`AdmissibleTrajectory` from actual physical certificates. This is stronger
+than the reduction's local closed-window regularity and is necessary to
+control terminal position germs. A concrete locally admissible position
+jump records the lower-level obstruction without claiming a complete Lean
+reduction countermodel. The actual bijection proof discharges every local
+closure-gluing premise using continuity, exact collisions, same-side piece
+uniqueness and serial paths; it does not assume line injectivity. The
+incoming value at zero, both temporal sides, unordered collision pairs,
+overlap allowances and terminal outgoing pieces remain literal. All-atom
+comparison with a STRICT incoming graph separately keeps terminal collision
+freedom. Source component bond ranks and prescribed constraints are still
+separate proof obligations.
+
+The actual incoming-graph continuation after `bcafbd6` fixes vertices to
+physical labels and edges to genuine collision times STRICTLY before the
+observation. Event zero is retained when the observation is positive.
+Actual oriented witnesses determine the same unordered endpoints by
+physical pair uniqueness. A proved event equivalence, not equal counts,
+constructs the graph isomorphism. Literal particle/event cluster
+equivalences justify the transported Euler excess and both gate branches.
+For a truncated certificate, incoming finiteness is derived and only
+`1 <= Lambda` is an additional hypothesis; dimension, positive diameter
+and the physical laws remain in the existing certificate. No regular
+initial state or nonoverlap is added. The CLOSED reduction's C-atoms are
+restricted by their actual event times to obtain a proved strict-carrier
+equivalence; an unfiltered equivalence keeps an explicit collision-free
+terminal premise. The line-particle and source bond-rank comparisons
+are not inferred from counts. Actual ownership descends through the kernel
+of `lineOfEdge`, and a constructed global maximal piece at zero for every
+particle proves surjectivity. Injectivity and the source bond-rank
+comparison remain proof obligations. The printed atom-count gate is not
+relabeled as the particle-count rule.
+
+The history-dependent analytic continuation after `a91eb39` fixes the SAME
+`alexanderTruncatedHistoryRegularRealization` throughout local recognition,
+the global measurable partition, finite fibers, null images and the signed
+integral. Absolute starting clocks and the complete earlier collision word
+are retained at every recursive block. No truncated restart or semigroup is
+used. Both directions of zero/one-event recognition are proved from actual
+physical laws and the computed rule. Countable open coverage is refined to
+disjoint MEASURABLE sources, not a purported disjoint open partition; their
+images may overlap and signed multiplicity is kept. The capstone has only
+`2 <= d`, positive diameter, `1 <= Lambda`, nonnegative time and an integrable
+real input as explicit hypotheses. The source C-molecule identification and
+prescribed constraints are separate unfinished obligations; the computed
+particle gate is not silently equated with the printed atom-count gate.
+
+The 2026-09-16 continuation explicitly implements the particle-count
+reading used in Proposition 4.5(5), not an asserted equality with the
+printed atom-count variant. A literal finite collision word determines a
+particle/collision multigraph; event positions have a proved physical
+collision-time equivalence. Integral circuit rank is computed and its
+updates are proved. The concrete history Boolean is independent of the
+future extension by a theorem. No cluster cap, oracle soundness, or
+finite-word existence is added as a physical certificate field. The
+singleton size condition `1 <= Lambda` is explicit. Strict-prefix counting
+excludes a terminal outgoing germ but retains time-zero events. The
+first-band counterexample remains unchanged. Source C-molecule
+identification and global truncated integration are not inferred from
+the collision-graph induction or local open-domain Jacobian theorem.
+
+The subsequent unconditional-count theorem keeps an actual physical
+certificate and `1 <= Lambda` but removes the regular-initial-state
+assumption. It proves global finiteness by bounding every finite subset
+of the real collision carrier, not by exploiting the value of `ncard` on
+an infinite set. The proof constructs injections through the physical
+event equivalence and does not assume a BFK cap or a new invariant field.
+Existence at singular initial states and the unresolved source C-molecule
+identification are not consequences claimed by this strengthening.
+
+The first-band audit after `f0ab76f` keeps the existing prefix oracle and
+zero-layer semantic witness UNCHANGED. Its exact countermodel target is the
+current interface, not nonexistence of hard-sphere trajectories. Equal
+closed histories have equal germs at strictly interior times, so the
+obstruction cannot be dismissed as terminal outgoing-value ambiguity.
+The two-particle unit-diameter example collides at time one, before the
+terminal time two and `tau = 3`, and retains `2 <= d`. No source repair or
+atom-count/particle-line substitution is made; validation and the remaining
+semantic choice are tracked in the source/handoff record.
+All three actual-path strict checks, the individual real build and the
+unchanged full ten-check gate pass. The source contract, not an additional
+assumed semantic theorem, is now the precise truncated-closure obstruction.
+
+The continuation after `9b1dff8` freezes the SAME invariant E all-preimage
+operator on full ambient volume. Its disjoint measurable branch partition
+and actual Jacobians are constructed, not assumed. Signed integrability
+is proved from summable branch norm integrals before exchanging sum and
+integral. The E/O comparison retains supported input and non-strict
+nonoverlap; raw-map AE equality is combined with BOTH null-image theorems.
+The zero-deflection BFK countermodel has arbitrarily many optional contact
+tags but no velocity change at any tag. It does not relabel tags as actual
+events or refute the genuine-reflection bound. All twelve strict checks,
+ten individual builds and the unchanged full ten-check gate pass, with
+immutable evidence in the source/handoff record. Truncated semantics and its
+integral law are not consequences of the completed E statements.
+
+The continuation after `29590af` freezes actual E zero/one recognition,
+recursive finite-word domains and their exact geometric image measures.
+The fixed-horizon cover keeps free endpoints and geometric pair uniqueness
+as explicit helper conditions, then discharges them almost everywhere by
+construction and fixed-time event nullity. A countable open cover is not
+called a disjoint open partition. Global AE measurability, null images and
+signed input-representative congruence concern the SAME invariant raw E
+flow. Raw zero-observation word maps allow actual zero-time collisions;
+all-certificate smooth representation, not AE equality of raw maps, is the
+null-image proof route. Signed integrability and the integral identity are
+not inferred from these regularity statements. All twelve strict checks,
+ten individual builds and the unchanged full ten-check gate pass; exact
+source hashes and immutable evidence are in the source/handoff record.
+
+The verified `29590af` E chronology checkpoint freezes the CLOSED non-strict enabled
+contact locus, genuine compact flight windows and both orientations of the
+selected pair. It does not replace allowed overlaps or outgoing transparent
+contacts by ordinary nonoverlap. Zero-collision recognition is proved from
+the least actual event; its same-representative local measure law has the
+explicit full free-shear image as target. One-collision openness and the
+selected incoming root are not yet physical recognition or a global
+integral identity. Computational modified and invariant E representatives
+remain distinct until their exact required image/fiber bridge is proved.
+All 13 new declarations pass strict compilation; final validation is tracked
+in the source/handoff record.
+
+The resumed actual-fiber checkpoint keeps the incoming observation
+convention, exact collision times, canonical unordered pairs, both normal
+orientations and actual free-flight gaps. The BFK bound produces a finite
+decoder image containing every physical initial phase; no final inverse
+certificate or summability premise is accepted. Signed E composition uses
+the genuine intermediate-state equivalence of fibers of the SAME raw
+invariant flow. The history-dependent modified extension has finite fibers
+but no claimed semigroup. Its null-image theorem justifies input-AE
+congruence, not unproved measurable selection or integral preservation.
+All nine actual-path strict checks, seven individual real builds and the
+unchanged ten-check full gate pass. Exact source hashes, 37 new public
+declarations and immutable evidence are in the source/handoff record.
+
+## 2026-09-15: verified finite Euclidean external closure contracts
+
+After verified and pushed `af052f3`, the next root continuation keeps the
+actual matching chart source and target, literal real clock and incoming
+collision states. Local volume must derive both AE value agreement and
+the full source/preimage-target identity. Full-window openness must use
+literal originals on strictly larger intervals and genuine phase gluing;
+an open sufficient subdomain or a local small-clock statement is not a
+substitute. The 24-module continuation has 78 new public declarations.
+Actual finite
+continuation preserves both smooth directions and literal original
+witnesses; forward/inverse physical recognition proves the exact local
+volume law. The SAME invariant image equals the full integer-window
+intersection, so G-delta and Borel regularity are now derived. Borel
+measurability of the same total map does not certify its stationary
+complement as physical. The full-window shift is instead independently
+constructed from actual originals at every source point. Its exact source
+is the entire literal window domain; its target is the precise physical
+image. Both smooth directions and source-target quotient-volume
+preservation apply to this SAME map. The displayed domain witness is
+only for nonempty off-carrier extensions, with witness-independent source
+values, given-original recognition and horizon consistency proved. The
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) freezes the
+finite equal-sphere Euclidean scope and retains all 26 passed strict
+checks and the unchanged ten-check full gate, including the verbatim log
+and actual successful runner result. All 24 individual real builds and
+the 250-file manifest also pass. No mathematical or verification
+obstruction remains in these precise finite equal-sphere, wall-free
+Euclidean source interfaces. Broader thesis/billiard statements and Deng
+internal work are explicitly excluded. No physical source premise was
+added or weakened during final verification.
+
+## 2026-09-15: exact smooth and measured quotient contracts
+
+After verified and pushed `3eeff24`, all twenty-two new source modules
+pass strict actual-path checks on unchanged final bytes. Their 102 public
+declarations are registered exactly once. The umbrella and complete audit
+also pass strict checks, giving 24 retained checks. All 22 individual real
+builds and the unchanged ten-check full gate passed. The proved signatures
+retain genuine finite gluing steps, actual matching
+charts with both radius orders, the same invariant core, literal real
+clocks and original trajectories, and the canonical quotient measure.
+No incoming-section measurable equivalence or physical volume certificate
+is assumed. The actual finite-window existence carrier includes initial
+contacts; density, residuality and conullness do not substitute for its
+openness or actual local fixed-time flow regularity. Stationary complements
+are not certified as physical. Exact continuation and evidence are in the
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+
+## 2026-09-15: exact actual matching-chart contracts
+
+After verified and pushed `306ba98`, all thirteen promoted modules pass
+strict actual-path compilation. Their 69 explicit public declarations
+are registered exactly once. The umbrella and complete audit also pass
+strict checks, giving 15 retained checks. All thirteen individual real
+builds and the unchanged ten-check full verification gate pass. The
+proved ordinary backward carrier retains zero actual backward roots;
+outgoing zero-root reconstruction gives the reflected incoming phase and
+only then genuine quotient equality. Fixed-center injectivity is not
+injectivity on configurations times time. Open-image and atlas conclusions
+follow from actual saturation and both reconstruction directions,
+without caller-supplied inverse or homeomorphism premises. The explicit
+opt-in charted-space value uses the unchanged full quotient topology.
+It does not yet assert Hausdorffness, smooth compatibility or joint global
+flow continuity. Raw analytic kernels keep arbitrary fixed parameters;
+the physical reconstruction and chart statements retain positive diameter,
+positive half-horizon and literal finite matching-domain hypotheses.
+
+Finite-window open/dense/conull statements must use the full ordinary
+quotient, and local fixed-time flow regularity must concern the actual
+flow. A residual-carrier continuous action or ambient measure theorem
+does not silently supply either a larger physical domain or a quotient
+measure. Exact validation and remaining external scope are recorded in
+the [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+
+## 2026-09-15: exact local matching-window contracts
+
+The continuation after verified and pushed `162b675` has passed strict
+actual-path checks for all sixteen new modules, the umbrella and complete
+audit. All sixteen individual real builds and the unchanged ten-check
+full verification gate passed. Local contact-free intervals,
+affine germs, incoming signs and matching are derived from the literal
+local original laws with positive
+diameter where needed. Both directions of comparison retain actual
+incoming endpoints and source-interior observation intervals, without a
+global extension, no-simultaneity or finite-event premise.
+
+Matching construction retains the literal compact geometric domain,
+actual finite injective endpoint carrier, oriented normals and common
+real clock. Candidate quotient continuity is only on that constructed
+window family. Ordinary-point coverage is not chart openness or a
+homeomorphism; a future inverse must include zero backward collision time.
+The [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) distinguishes
+all pending validation and full-source topological obligations.
+
+## 2026-09-15: exact residual and simultaneous-matching contracts
+
+The continuation after verified and pushed `e8b1d80` keeps the actual
+dynamical exceptional carrier, real-time witnesses, state-dependent local
+word domains, existing integer-past core and full ordinary quotient image.
+It does not redefine those carriers as free or nonsimultaneous domains.
+All 15 new sources passed actual-path strict verification and independent
+real Lake builds. The unchanged full gate passed all ten checks; the
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) retains the
+exact checks, counts and evidence hashes. No complete-source closure is
+asserted here.
+
+Meagreness follows from actual sigma-compactness and nullity. Relative
+category uses the full support of restricted configuration volume. Actual
+preimages have literal original futures constructed by the true
+outgoing-corrected reverse-prefix splice; preimage regularity is not an
+assumption. The full-quotient residual result uses exact saturated
+open dense witnesses, not an incoming-subtype homeomorphism or quotient
+Baire assumption. Full-quotient density is proved separately from the
+same actual witness. Source existence retains `2 <= d` and positive diameter.
+
+Matching candidates use one common real clock and injectively labeled
+unordered disjoint edges with explicit orientations. Distinct roots may
+coincide. The exact pair-root domains and all other-pair strict separation
+tests remain explicit over the whole compact physical window. Position
+continuity does not assert velocity continuity, geometric nonoverlap does
+not assert all local original laws, and an open geometric domain is not
+yet an ordinary-boundary smooth atlas.
+
+## 2026-09-15: ordinary quotient and constructed finite-window contracts
+
+The continuation after `dbdbc91` freezes two distinct source contracts;
+its verification state is tracked in the
+[source and continuing handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+For arbitrary literal original trajectories and positive diameter,
+matching is derived from the binary jump laws, not imposed by global
+nonsimultaneity. Genuine reflection chains identify the actual full
+outgoing phase with the incoming phase in the existing ordinary quotient.
+The topology is the coinduced topology of that same canonical projection.
+Real-time orbit continuity retains all simultaneous label-disjoint contacts.
+The actual past-complete carrier is equivalent to its projection image,
+not to the entire quotient, and the transferred group uses this exact image.
+
+Finite-word recognition retains genuine original trajectories, positive
+diameter, contact-free cuts and unordered-pair uniqueness on the observed
+window. Construction is separate: actual geometric block/word membership
+produces literal local original laws on an open real interval around the
+entire closed horizon, with exact endpoint phases and true free endpoint
+germs. The word is explicitly nonempty; zero-duration free blocks retain
+their strict-separation domain. Neither global original existence nor a
+word-realization certificate is a premise of the aggregate construction.
+
+All clocks are physical real translations, with no time reversal hidden
+in gluing; an incoming join value and actual strict-right reflected limits
+are preserved. These finite-dimensional local kernels do not require
+`2 <= d`; that hypothesis remains on the Euclidean AE existence results.
+The restricted-volume support result includes the contact boundary and
+gives relative density from conullness only.
+
+Full Alexander topology is not frozen as complete. Initial-data continuity,
+ordinary-boundary and simultaneous-matching chart coverage, the quotient
+smooth atlas and residual global domain remain distinct obligations. A
+set equivalence is not an incoming-slice homeomorphism, continuous orbits
+are not a jointly continuous action, and a conull set is not automatically
+residual. No reflecting-wall, infinite-system or unequal-sphere theorem
+is added to the claim, and protected downstream work is untouched.
+
+## 2026-09-15: actual Euclidean real-time measure theorem
+
+The [source record](ALEXANDER_BFK_FORMALIZATION.md) freezes the exact
+measure-theoretic conclusion of `alexanderBFK_euclidean_realTimeFlow_exists`:
+finite labeled equal spheres in Euclidean space, `2 <= d`, positive
+diameter, a real-time group of actual phase maps, completed nonoverlap
+Lebesgue-volume preservation, and AE unique literal original trajectories
+with nonsimultaneity and one whole-real-line BFK bound as conclusions.
+Completed source and target measurable-space instances are explicit; a
+type alias alone is not used to infer the wrong Borel structure.
+
+The invariant carrier is the exact original forward-existence domain
+intersected with all its actual integer-time images. Its conullness,
+forward invariance and positive-time bijections are proved. Collision
+states retain incoming values. The total map is stationary outside this
+carrier, and its complement is never physically certified.
+
+Full Alexander II.B.1--2 is not frozen as complete: finite-window openness
+and density, the residual global domain, and collision-quotient manifold
+and flow topology remain separate source obligations even in the wall-free
+Euclidean version. The original bounded reflecting-domain theorem is not
+literally specialized by dropping its boundedness assumption. Wall and
+corner laws, infinite systems and non-equal masses/radii are not claimed.
+
+## 2026-09-15: external original-trajectory and real-time BFK scope
+
+The [standalone source record](ALEXANDER_BFK_FORMALIZATION.md) supersedes
+earlier downstream-integration completion criteria for this task. Neither
+Deng's internal molecule semantics nor its stronger closed-exceptional-set
+flow interface is treated as the definition of the external theorem.
+
+The strengthened forward original BFK statement retains only actual
+original physical laws, positive diameter and actual unordered-pair
+no-simultaneity. Local finiteness is now proved from geometric closedness,
+left continuity and reflected right limits. The corresponding real-time
+statement uses explicit physical laws on `Gamma : Real -> Configuration`,
+not assumed suffix certificates, and preserves the same numerical bound
+on the entire real collision set. The strict-jump original convention and
+the exclusion of simultaneous unordered pairs remain explicit.
+
+Arbitrary-original uniqueness and almost-everywhere unique existence are
+separate reviewed results; no candidate certificate or geometric-pair
+uniqueness premise is inserted. Actual restart retains incoming collisions
+at the new zero. The exact-existence-domain original representative has a
+forward semigroup, with an uncertified stationary fallback off its domain.
+The all-E-certificate BFK result derives finite horizons from the closed
+non-strict gate. All 12 new source modules passed strict per-file checks;
+the source record contains the complete verification evidence.
+
+Full Alexander closure is not frozen: actual local flow charts, backward
+injectivity and existence, measure transport, and the invariant two-sided
+collision-glued flow remain to be proved. No quotient smoothness or
+measure preservation is inferred from an algebraic semigroup. Protected
+parallel work and full Deng propositions remain untouched and unfrozen.
+
+## 2026-09-15: Alexander separation and E-restart continuation
+
+The [Alexander/BFK source record](ALEXANDER_BFK_FORMALIZATION.md) records
+the continuation from `32336f6`: actual geometric contact uniqueness,
+Remark 4.2 separation, the literal Definition 1.1 trajectory bridge,
+incoming-endpoint E-certificate restart, and E-semigroup representatives.
+All auxiliary geometry is derived for the constructed good initial set;
+no source separation or no-simultaneity premise is inserted. The exact
+well-defined E-domain includes incoming collision states and is forward
+invariant; its raw stationary null fallback is explicitly uncertified.
+
+The raw E-semigroup is not a measurable-equivalence or volume-preservation
+theorem. Countable fibers of the original computational representative do
+not constitute the measurable injective-branch partition required for the
+fiber-summing integral formula. Complete Proposition 1.2 and Proposition
+4.5 remain unfrozen pending original-flow and transfer/semantic obligations.
+The exact nonnegative fiber-summing counterpart of the E-operator semigroup
+is proved by a genuine sigma-fiber equivalence. It does not discharge the
+existing signed-real operator specification or any integral identity.
+No T-semigroup statement is asserted, in accordance with the source.
+
+## 2026-09-14: Alexander/BFK finite-path and exceptional-set review
+
+The supplied proof texts are reviewed against the locked-paper collision
+and flow conventions in
+[the Alexander/BFK record](ALEXANDER_BFK_FORMALIZATION.md). The BFK finite
+physical path statement retains arbitrary positive diameter, actual
+Euclidean velocities, positive flight durations, unordered distinct particle
+pairs, and nontrivial incoming-to-outgoing updates. Its bound is the existing
+exact `bFKCollisionBound`, not a newly assumed scalar estimate. The strict
+comparison point and the corrected finite-alphabet recurrence are derived.
+
+Alexander's regular-domain interface is separate from the impossible old
+total-certified E-realization type. The actual finite-history construction,
+the proved BFK termination and the independent arbitrary-certificate
+uniqueness proof now establish the exact Proposition 4.5(1) predicate.
+The genuine single-collision Jacobian and local volume transport are also
+proved. These results do not by themselves construct the complete original
+flow, its quotient atlas, or the global transfer operators. Full
+Propositions 1.2 and 4.5 remain unfrozen pending the obligations in the linked
+record. No unrelated milestone or parallel ownership boundary is changed.
 
 No paper-facing theorem is frozen in M0. A declaration becomes frozen only
 after both a paper-to-Lean and a Lean-to-paper review pass.

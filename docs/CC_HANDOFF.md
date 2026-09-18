@@ -7,6 +7,35 @@ audit trail.
 
 ## Current operational frontier (2026-09-17)
 
+C525 is the isolated full Alexander/BFK integration of worker `eddcda42`
+onto verified main `26157c01`. Its 45 worker-only commits add 403 proof
+modules. Three independent time-shift name collisions are repaired by
+worker-side identifier migration in five modules and a new exact path
+equality bridge; all main Lean sources remain unchanged. The umbrella has
+3439 imports. Fresh unchanged full verification and all404source strict
+checks, umbrella and global audit passed; recovery runner ROOT97435
+actually exited zero. See the integration record for interruption recovery,
+source/index identity and actual receipt hashes. Final documentation is
+gated again on the intended index before the local merge checkpoint.
+
+The ordinary existing Alexander input and genuine BFK count are proved
+constructors. Full source correspondence remains open: original-cap
+atom/particle gate equality and the old first-band interface have distinct
+physical counterexamples, and ambient prescribed-rule identity is not
+established. See ALEXANDER_BFK_MAIN_INTEGRATION and its scoped next worker
+handoff WORKER_BFK_SUBSYSTEM_WINDOW_HANDOFF. ALL new Alexander/BFK proof and
+interface work is now externally owned, including that subsystem task.
+
+Root head-removal drafts remain outside this integration, as does the
+protected PARALLEL_WORK_SPLIT edit. Other worker ownership is unchanged.
+This request authorizes local integration; no new GitHub push is implied.
+Next: Section10 `72454c46` as C526, then the now-authorized conditional
+Section15 `9616ad9a` as C527. Repair the latter's omitted public registration;
+run independent strict/full gates without claiming full Section15/P6.3.
+Root's protected proof queue resumes C528 or the next unused checkpoint.
+
+## Previous operational frontier: C524 (2026-09-17)
+
 C524 integrates the full Section-11 worker dependency branch through
 dc206039: 139 new modules, 487 additional public declarations and an
 unchanged-source quantitative toy layer-selection theorem. This is not

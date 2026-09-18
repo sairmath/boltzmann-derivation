@@ -1,5 +1,32 @@
 # Progress log
 
+## C525: Integrate the complete Alexander/BFK dependency branch (2026-09-17)
+
+The isolated integration combines verified main `26157c01` with all 45
+worker-only commits through `eddcda423dcf20cb64ecfce3e2589b9509786b7a`.
+It retains all existing main Lean sources and incoming proof history.
+Three independently defined time-shift names required explicit worker-side
+renaming in five modules and a whole-path equality bridge; neither clock
+convention nor physical conclusion was weakened. Both registry unions are
+exact-once and the umbrella is regenerated with 3439 imports.
+
+The ordinary Alexander consumer and genuine BFK bound are constructed.
+Original-cap atom/particle gate equality is refuted on an actual scheduled
+history; first-band and ambient prescribed-rule correspondence stay open.
+No full paper, supplied-source or Theorem-1 closure is asserted.
+The complete source hashes, scope review and fresh verification receipts
+belong to [the integration record](ALEXANDER_BFK_MAIN_INTEGRATION.md).
+Fresh unchanged full verification and all404source strict checks, umbrella
+and global audit passed. Recovery ROOT97435 exited zero after all407exact
+command receipts were validated; the original disappeared runner is NOT
+counted as a successful final exit. The integration record contains the
+full-gate hash, counts and frozen index. Final documentation preserves the
+verified source/registry tree and is gated again before checkpointing.
+The [physical subsystem/window task](WORKER_BFK_SUBSYSTEM_WINDOW_HANDOFF.md)
+and all new Alexander/BFK work are externally owned. Root next integrates
+Section10 C526 and conditional Section15 C527, then resumes its own C528
+proof queue. No full Section15 or P6.3 closure follows; no push authorized.
+
 ## C524: Integrate quantitative Section 11 and actual toy executions (2026-09-17)
 
 Main parent: verified C523 `4b18af12`.
@@ -126,6 +153,1368 @@ Only verification receipts change after these gates; the source freeze and
 registries remain byte-identical. Independent eight-path packet QA passed.
 The unrelated PARALLEL_WORK_SPLIT edit is preserved and excluded.
 
+
+## 2026-09-17: physical count-gate counterexample and main-task handoff
+
+Starting from pushed `fcd4d521e4c7fa24d4348c172ad3bf3b1e662f2d`, three
+modules construct the formerly proposed three-particle physical example.
+In every `d >= 2`, a unit-diameter scheduled certificate has collision
+carrier exactly `{1}` and actual incoming singleton word `{0,1}` at 2.
+The scheduled rule ignores the candidate history; it is not asserted to be
+either truncated rule. The genuine finite-incoming construction supplies
+ONE positive view with the existing full reduction witness. At cap 2 and
+EVERY natural recollision threshold, the printed gate accepts `{0,2}` and
+the particle gate rejects it on that SAME view. Literal connectivity,
+actual event identities, maximal pieces and side laws are preserved.
+
+This refutes general original-cap gate equality, not existence of either
+dynamics or a printed-rule cluster bound. The earlier first-band issue and
+exact prescribed ambient rule identity remain. Ordinary closed-null
+regularity and the genuine positive particle-count consumer remain proved;
+full supplied-TeX and paper-consumer closure is not claimed.
+
+Per the latest user request, this checkpoint is prepared for push and
+integration by the main proof task. The
+[integration handoff](ALEXANDER_BFK_INTEGRATION_HANDOFF.md) records the
+substantial diverged dependency chain, consumer constructors and remaining
+source questions. No additional proof milestone is selected pending that
+task's next assignment. Locked sources and protected work are unchanged.
+
+Verification: five unchanged-byte actual-path strict checks (three modules,
+umbrella and complete audit), three real individual builds and exact-once
+registration of six declarations pass. The unchanged full gate exits zero
+in 249.466 seconds: 10,448 build jobs, 1,792 imports, 1,793 trust-scanned
+files, 3,699 internal edges, 11,469 audited declarations and 13,622 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur;
+the optional absent examples target is explicitly skipped. The inventory
+contains 403 task modules and 2,244 declarations. The source record links
+exact signatures, hashes and immutable evidence; main integration must be
+verified again after conflict resolution.
+
+## 2026-09-17: exact source atom/particle threshold comparisons
+
+Starting from pushed `4bf01950e8cb03c5dcdda8c0e21648d1b04ebff7`, the new
+source comparison module proves `atoms + 1 = particles + recollisions` on
+every actual component of both existing view branches. Nonnegative bond
+rank implies `particles <= atoms + 1`; the existing positive particle and
+recollision bounds give `atoms + 1 <= Lambda + Gamma` on the SAME view.
+
+The printed gate at cap `Lambda` implies the particle gate at `Lambda + 2`.
+The particle gate at cap `Lambda` implies the printed gate at
+`Lambda + Gamma - 2`. Both ordered and unordered versions preserve actual
+components and integer recollision tests. No additional threshold condition
+or counting certificate is assumed. This does not identify the original
+gates or transport an actual dynamics certificate through one-way enabling.
+
+The locked PDF and both TeX hashes were rechecked; pages 27, 28 and 35 were
+visually inspected with surrounding definitions read through page 36.
+The proposed three-particle physical gate discrepancy, first-band issue and
+exact ambient prescribed-rule identification remain. Protected work and
+locked source bytes are unchanged; full supplied-TeX closure is not claimed.
+
+Verification: three unchanged-byte actual-path strict checks (new module,
+umbrella and complete audit), its real individual build and exact-once
+registration of all eight declarations pass. The unchanged full gate exits
+zero in 259.446 seconds: 10,445 build jobs, 1,789 imports, 1,790 trust-scanned
+files, 3,693 internal edges, 11,463 audited declarations and 13,616 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur;
+the optional absent examples target is explicitly skipped. Exact signatures,
+SHA-256 hashes and immutable evidence are linked in the source record.
+Automatic continuation remains active; complete closure is not claimed.
+
+## 2026-09-17: source cluster bounds on the same genuine incoming view
+
+Starting from pushed `0e46168b5a6a6fe1f95f363dc9fcbe1128308396`, four modules
+fill the unchanged positive-view particle-line/recollision bound on the
+SAME constructed incoming history view. Every component has an actual edge
+and owned-line representative. Source fibers and bond recollision identities
+transport through genuine source/event and word/event graph maps; counts do
+not manufacture those maps or identify parallel events.
+
+The stopped word is transported to the SAME strict incoming terminal and
+the original truncated trajectory. Its invariant is therefore proved by
+the ORIGINAL collision law. No future-rule property of the stopped path is
+assumed. The capstone constructs one view with the existing full-history
+witness, source bounds and all queried source gates. Finiteness, source,
+parse, reduction and cluster bounds are derived, with no exceptional-set
+or free-terminal premise. Original duration, positive closed band, dimension,
+diameter and `1 <= Lambda` remain. The AE result constructs an actual
+certificate before every observation on the unchanged regular domain.
+
+Next resolve the source count-reading discrepancy, refuted first-band
+interface and exact ambient prescribed-rule identity. The all-history
+semantic context is not instantiated, and arbitrary extension uniqueness
+or singular certified existence is not claimed. Ordinary closed-null
+regularity remains proved; protected work and locked sources are unchanged.
+Full supplied-TeX closure is not claimed.
+
+Verification: six unchanged-byte actual-path strict checks (four modules,
+umbrella and complete audit), four real individual builds and exact-once
+registration of five declarations pass. The unchanged full gate exits zero
+in 320.936 seconds: 10,444 build jobs, 1,788 imports, 1,789 trust-scanned
+files, 3,692 internal edges, 11,455 audited declarations and 13,608 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur;
+the optional absent examples target is explicitly skipped. The source record
+links exact signatures, hashes and immutable evidence. Automatic continuation
+remains active for the still-open full supplied-TeX and paper-consumer scope.
+
+## 2026-09-17: constructed source gates for the same incoming history
+
+Starting from pushed `0c0a78aca4ed4e5c29733770de844ac8f5c396cb`, three modules
+compare the source particle-count predicate of the ORIGINAL prescribed
+positive view with the physical gate at the SAME incoming terminal.
+An auxiliary grid reduction has the same actual incidence and pieces;
+member-edge realization identifies its physical line owners with the
+original labels. Genuine graph transport then gives predicate independence,
+without a molecule isomorphism or cardinality-based carrier identification.
+
+The source-free finite-history construction now returns BOTH a genuine
+existing positive history witness and all queried gate comparisons on one
+view. The incoming stopped continuation derives its free terminal while
+preserving the whole original history; the original path may collide at
+the terminal. Concrete truncated certificates supply finiteness internally.
+On the unchanged regular domain, arbitrary governing certificates do also;
+the AE capstone constructs an actual certificate before all positive-band
+observations. Source, parse, reduction or semantic soundness is not assumed.
+
+Next transport actual cluster/recollision bounds to these same incoming
+source carriers. The first-band zero-layer contract, printed atom-count
+variant and exact prescribed ambient-molecule gate identity remain open.
+Ordinary closed-null regularity remains proved. Locked sources and protected
+parallel work are untouched, and full supplied-TeX closure is not claimed.
+
+Verification: five unchanged-byte actual-path strict checks (three modules,
+umbrella and complete audit), three real individual builds and exact-once
+registration of six declarations pass. The unchanged full gate exits zero
+in 351.280 seconds: 10,440 build jobs, 1,784 imports, 1,785 trust-scanned files,
+3,684 internal edges, 11,450 audited declarations and 13,603 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur;
+the optional absent examples target is explicitly skipped. The source record
+links exact signatures, hashes and immutable evidence. Automatic continuation
+remains active for the still-open full supplied-TeX and paper-consumer scope.
+
+## 2026-09-17: positive-history reductions without an ambient source
+
+Starting from pushed `3421aef14b9e5299fb1c244fdb964393d033b81f`, four modules
+construct actual event layers, a complete well-formed source molecule and
+the full literal self-parse of its actual collision word. Freshness and
+proper-descendant completion follow from word positions; original pairs
+have actual incident ports. Source well-formedness and parse are no longer
+external inputs to positive incoming-history reduction.
+
+The proved incoming continuation preserves the ENTIRE original `[0,T]`
+history and has exactly its strict incoming events. Its constructed source
+and parse let the existing physical prefix APIs supply the genuine maximal-
+piece equivalence, side incidence and particle labels. The unchanged full
+positive history witness is inhabited, retaining original duration, closed
+band, dimension, diameter, zero events and incoming terminal convention.
+
+The generic theorem needs finite incoming collisions; concrete truncated
+certificates derive this from their unconditional bound. Arbitrary governing
+rules derive it on the proved single regular domain, giving an AE actual
+certificate with witnesses at ALL positive-band observations. Singular
+certified existence is not claimed. Next compare the source particle-count
+gate with the SAME incoming history using actual component maps and predicate
+independence. First-band and printed governing/count discrepancies remain
+explicit. Ordinary closed-null regularity stays proved. Protected work and
+locked sources are unchanged; full supplied-TeX closure is not claimed.
+
+Verification: six unchanged-byte actual-path strict checks (four modules,
+umbrella and complete audit), four real individual builds and exact-once
+registration of all 25 public declarations pass. The unchanged full gate
+passes in 326.022 seconds: 10,437 build jobs, 1,781 imports, 1,782 trust-scanned
+files, 3,677 internal edges, 11,444 audited declarations and 13,597 blueprint
+declarations. Only `propext`, `Classical.choice` and `Quot.sound` occur.
+The optional absent examples target is explicitly skipped. Exact hashes,
+signatures and immutable actual evidence are linked in the source record.
+Automatic continuation remains active; full supplied-TeX closure is OPEN.
+
+## 2026-09-17: constructed complete word paths and ordered physical events
+
+Starting from pushed `e40aaf8b3c73584e9605398b4c1e1cd98c365481`, three modules
+close the finite word's full line-path obligation and construct its actual
+chronological event equivalence. Unique exterior gaps are derived from real
+port sides. Recursing through successive visits constructs `LineTraversal`,
+with explicit complete membership and nodup proofs. Vacant particles retain
+their own empty edge. The unchanged `LinePathWellFormed` is now proved from
+the finite word alone, not inherited from a source molecule.
+
+An actual exact backward word is reindexed chronologically by adjoining its
+latest event at the final position. Its equivalence covers all and only
+STRICT incoming events, preserves ordered labels and normals, and is
+strictly increasing in physical time. The lifted raw-atom equivalence proves
+parent-time order from actual parent bonds. Initial events and terminal
+exclusion are explicit, and no physical map is inferred from cardinalities.
+
+Next assemble actual event layers and the genuine same-particle maximal-piece
+equivalence with side incidence. Reuse the already proved incoming free
+continuation for the entire `[0,T]` history. These new path/event results do
+not yet supply full arbitrary-history reduction or printed governing-rule
+correspondence. First-band and atom-count discrepancies remain explicit;
+ordinary closed-null and actual-prescribed positive-history results stay
+proved. Locked sources and protected work are unchanged.
+
+Verification: five actual-path strict checks (three modules, umbrella,
+complete audit) and three real individual builds pass with unchanged source
+hashes. All 19 public declarations occur exactly once in both registries.
+The unchanged full gate passes in 242.836 seconds: 10,433 build jobs, 1,777
+imports, 1,778 trust-scanned files, 3,666 internal edges, 11,419 audited
+declarations and 13,572 blueprint declarations. Only `propext`,
+`Classical.choice` and `Quot.sound` occur. Optional absent examples are
+explicitly skipped. The source record links exact signatures, hashes and
+actual strict/build/full evidence. Automatic continuation remains active.
+
+## 2026-09-17: source-incidence construction from arbitrary collision words
+
+Starting from pushed `85b6f401dd6230d357b2896c7b55a283044206de`, five modules
+construct literal raw molecule carriers from any finite collision word,
+without an ambient molecule, its well-formedness or a prescribed parse.
+Repeated event pairs remain distinct atoms. Every physical particle retains
+its own complete ordered gap carrier, including a separate empty edge on
+each vacant particle. Actual local visits and temporal sides determine ports.
+
+Exact atom-side fibers and adjacent-gap arithmetic prove every existing
+raw arity field and bond orientation. Opposite ports on the same gap give
+strict parent rank, hence derived acyclicity. Complete owned line fibers
+have explicit nodup edge and atom lists, actual serial steps and parent
+bonds between consecutive visits. These are identities and witnesses,
+not cardinality-based substitutes for physical realization.
+
+Full line-end/traversal certificates, layered well-formedness and the
+actual time/normal/maximal-piece bridge remain to be assembled. The current
+finite kernel does not claim a full arbitrary-history reduction or printed
+governing-rule equivalence. The first-band oracle and atom-count discrepancy
+remain explicit. Existing ordinary closed-null and actual-prescribed
+positive-history results remain proved; protected work and locked sources
+are unchanged. The source record gives the precise next construction.
+
+Verification: seven actual-path strict checks (five modules, umbrella,
+complete audit) and five real individual builds pass with unchanged source
+hashes. All 55 public declarations occur exactly once in both registries.
+The unchanged full gate passes in 264.525 seconds: 10,430 build jobs, 1,774
+imports, 1,775 trust-scanned files, 3,662 internal edges, 11,400 audited
+declarations and 13,553 blueprint declarations. Only `propext`,
+`Classical.choice` and `Quot.sound` occur. Optional absent examples are
+explicitly skipped. The source record links the actual strict/build/full
+evidence; full supplied-TeX completion remains OPEN.
+
+## 2026-09-17: constructed whole-history incoming continuations
+
+Starting from pushed `5f4f66bd9b72c56cc4791f81943aa1b46967643c`, six modules
+construct a literal incoming-only free continuation and every field of its
+actual modified certificate. It preserves the full original closed history,
+including an incoming terminal collision value, but does not perform the
+terminal reflection. The strict incoming carrier, ordered witnesses and
+within-nonnegative-time motion equation are proved exactly. Future collision
+gates are explicitly disabled, not claimed equal to the original future rule.
+
+The concrete parsed-prescribed rule supplies finite carriers and the actual
+word/parse. Genuine physical piece correspondence and the original labeling
+construct the unchanged positive `Definition43HistoryReductionWitness` at
+the ORIGINAL terminal time. The source atom-submolecule realization remains
+available. All positive-band lower boundaries are included with the original
+duration; a free terminal or an earlier same-band cut is no longer required.
+
+Eight unchanged-byte actual-path trust-zero, warnings-as-errors,
+autoImplicit-false checks and six individual real builds pass. All 22 new
+declarations are registered exactly once; the inventory has 380 modules and
+2,120 declarations. The unchanged complete gate exits zero in 430.516
+seconds: 10,425 build jobs, 1,769 umbrella modules, 1,770 trust-scanned files,
+3,656 internal edges, 11,345 axiom declarations and 13,498 blueprint
+declarations. Only the three permitted standard axioms occur. The absent
+optional examples target is explicitly skipped. Immutable actual logs and
+source hashes are linked from the source/handoff record and inventory.
+
+The source record gives exact hypotheses, public signatures and remaining
+scope. Arbitrary incoming C-molecule construction, the refuted first-band
+zero-layer oracle, printed-rule correspondence and atom-count semantics
+remain OPEN. The ordinary closed-null consumer remains proved. Locked
+sources and protected parallel work are unchanged.
+
+## 2026-09-17: earlier closed cuts of actual incoming histories
+
+Starting from pushed `7d3be9cd8ddbf4b4f7773166ff844cbd44372a8e`, three modules
+construct an EARLIER collision-free closed cut representing precisely the
+actual strict incoming events at `T`. Any prescribed lower bound below `T`
+is retained. The genuine event equivalence fixes times and ordered collision
+witnesses; the same physical word proves equality of both concrete governing
+Booleans for every unordered queried pair. Actual truncated/prescribed
+certificates provide finite carriers without exceptional-set or count premises.
+
+For a positive given band, unchanged positive duration and observation
+strictly above its lower boundary, the cut stays in that SAME band. The
+actual original word and complete source parse construct the existing
+prescribed reduction at the earlier cut, with source atom realization,
+oriented incidence and genuine maximal-piece equivalence. A collision at
+the original observation is excluded rather than silently included.
+
+The three sources, umbrella and complete axiom audit pass five actual-path
+trust-zero, warnings-as-errors, autoImplicit-false checks on unchanged bytes.
+Three individual real builds pass. All 10 new declarations are registered
+exactly once; the inventory now has 374 modules and 2,098 declarations. The
+unchanged full gate exits zero in 248.280 seconds: 10,419 build jobs, 1,763
+umbrella modules, 1,764 trust-scanned files, 3,644 internal edges, 11,323 axiom
+declarations and 13,476 blueprint declarations. Only the three permitted
+standard axioms occur. The absent optional examples target is explicitly
+skipped. Exact signatures, hashes and immutable verification evidence are
+linked from the inventory and source/handoff record.
+
+This is NOT a semantic reduction of the entire `[0,T]` history: the constructed
+closed reduction has horizon `U < T`. An incoming-only admissible continuation
+at `T` remains a possible unproved next step. Arbitrary-history source
+reduction, first-band/lower-boundary consistency, printed governing-rule and
+atom-count correspondence remain open. The ordinary closed-null consumer
+remains proved. Locked sources and protected work are unchanged; automatic
+continuation remains active.
+
+## 2026-09-17: constructed raw closed-null ordinary Alexander/BFK consumer
+
+Starting from pushed checkpoint `bd485360750f4976ce9e5cdf415fab58ab24c622`,
+six modules construct the unchanged `OriginalHardSphereRegularityInput`.
+The incoming locus is open by finite closed contact/nonincoming tests.
+The ordinary preimage of the nonsimultaneous quotient carrier is therefore
+open relative to physical nonoverlap. Its relative complement has a closed
+AMBIENT image, with nonoverlap containment explicit. Actual AE originals and
+quotient coverage give nullity for AMBIENT volume of this same exception.
+
+Strict incoming uniqueness recovers the literal initial phase from the
+constructed global original. Every real observation stays in the SAME raw
+carrier. Its actual continuous quotient projection is injective; the
+standard-Borel/Lusin--Souslin argument proves a measurable embedding without
+asserting continuity of its incoming inverse. Exact raw/quotient commutation
+then proves Borel measurable raw flow equivalences with physical negative-time
+inverses. The actual inclusion and existing AE ambient volume law prove exact
+preservation of the existing regular-subtype measure. Whole-real restriction,
+arbitrary-original uniqueness, unordered nonsimultaneity and the physical BFK
+bound fill every field of the unmodified ordinary consumer.
+
+All six new modules, the umbrella and complete axiom audit pass eight actual-
+path trust-zero, warnings-as-errors, autoImplicit-false checks on unchanged
+bytes. Six individual real builds pass. All 37 new public declarations are
+registered exactly once; the inventory has 371 modules and 2,088 declarations.
+The unchanged full gate exits zero in 248.269 seconds, reporting 10,416 build
+jobs, 1,760 umbrella modules, 1,761 trust-scanned files, 3,638 internal edges,
+11,313 axiom declarations and 13,466 blueprint declarations. Only the three
+permitted standard axioms occur. The absent optional examples target is
+explicitly skipped. Exact signatures, hashes and immutable evidence are
+linked from the inventory and source/handoff record.
+
+This closes the existing ordinary closed-null consumer. No full supplied-TeX
+closure is claimed: arbitrary-history source C-reduction, first-band consistency, printed governing-rule
+identification and atom-versus-particle-line count semantics remain open.
+The false BFK boundary-strictness clause stays explicitly refuted. Automatic
+continuation remains active; locked sources and protected work are untouched.
+
+## 2026-09-16: open invariant nonsimultaneous scattering carrier
+
+Starting from pushed checkpoint `de87b66c005d0f1a066a028d9156f2dcab71254c`,
+the chronology-word route is implemented with actual event data. Constant
+nonparticipant velocities force every genuine event of the literal
+one-collision candidate to use its selected unordered pair. Local incoming
+uniqueness transports this to physical blocks, and induction through the
+actual endpoints proves nonsimultaneity on each nonempty word's CLOSED
+sum-duration window, including every free join and zero-duration block.
+
+The literal word domain with both geometric tails is open, with a genuine
+open singleton-fiber image in the full quotient. Positive-duration cells
+construct global nonsimultaneous originals by explicit completion. Their
+actual real-time translates are open, and the union is invariant. Actual
+chronology recognition covers every nonsimultaneous original with the two
+integer tails, including incoming initial collision observations. Strict
+incoming phase uniqueness transfers nonsimultaneity to all actual originals
+through each member. AE physical laws and genuine measure transport make the
+SAME open carrier conull and its QUOTIENT complement closed null.
+
+The raw incoming lift's topology, closed-null exceptional set and exact
+consumer are still OPEN. No raw section continuity is asserted. Source
+C-reduction, first-band consistency and governing/count semantics also remain
+open. This is a genuine nonsimultaneous-carrier step, not full task closure.
+
+All five sources, the umbrella and complete axiom audit pass seven actual-path
+checks with trust zero, warnings as errors and autoImplicit false, with unchanged
+source bytes. Five individual real builds pass. All 30 new public declarations
+are registered exactly once; the inventory now has 365 modules and 2,051
+declarations. The unchanged full gate passes in 476.622 seconds: 10,410 build
+jobs, 1,754 umbrella modules, 1,755 trust-scanned files, 3,630 internal edges,
+11,276 axiom declarations and 13,429 blueprint declarations. Only the three
+permitted standard axioms occur. The absent optional examples target is
+explicitly skipped. Exact signatures, hashes and immutable evidence are
+retained in the inventory and source/handoff record. Locked TeX, verification
+script and protected work are unchanged; automatic continuation remains active.
+
+## 2026-09-16: same-domain real-time scattering invariance and quotient measure
+
+Starting from pushed checkpoint `7e664f2855aa356eb1092b02db513e9df9e4623e`,
+the current continuation proves invariance of the actual SAME open scattering quotient
+domain. Literal real-time original laws translate, and incoming uniqueness
+identifies each two-ended path with its constructed free-tail completion.
+Enlarging both cuts gives positive integer windows after arbitrary real shifts.
+Actual quotient-flow recognition then yields domain invariance and exact
+preimage/image identities, with negative time providing the inverse.
+
+The physical conull lift transfers through the genuine ordinary inclusion
+and actual quotient pushforward. Consequently the open scattering domain
+is conull for canonical uncompleted quotient volume and its QUOTIENT complement
+is closed null. The restricted physical action retains the exact real group
+laws, is a homeomorphism and measurable equivalence, and preserves the actual
+subtype volume by invariant restriction and injective measure transport.
+
+This is not the raw closed-null consumer. Disjoint simultaneous matching
+collisions can still occur in the current ordinary scattering domain. An open
+globally nonsimultaneous subcarrier and its incoming raw-phase topology remain
+substantive obligations, as do the source C-reduction and governing/count
+semantics. No full closure is claimed; automatic continuation remains active.
+
+The four sources, umbrella and complete axiom audit pass six unchanged-byte
+actual-path checks with trust zero, warnings as errors and autoImplicit false.
+All four individual real builds pass. The 23 new public declarations are
+registered exactly once; the task inventory now has 360 modules and 2,021
+declarations. The unchanged full verification gate passes in 400.277 seconds:
+10,405 build jobs, 1,749 umbrella modules, 1,750 trust-scanned files, 3,618
+internal edges, 11,246 axiom declarations and 13,399 blueprint declarations.
+Only the three permitted standard axioms occur. The absent optional examples
+target is explicitly skipped. Exact signatures, source hashes and immutable
+validation evidence are retained in the inventory and source/handoff records.
+The locked TeX, verification script and protected parallel work are unchanged.
+
+## 2026-09-16: actual whole-real gluing and open quotient scattering neighborhoods
+
+Pushed checkpoint `e6a3575e94a4104b2a9e4bc5ba9e2aec59c2898b` closes actual
+conull two-ended tail coverage. The next continuation constructs free germs
+across both endpoints from strict geometry, then proves every original law
+for one literal whole-real completion of the closed finite history. Actual
+local uniqueness proves the overlap identities before gluing. An exact
+ordered-event correspondence retains times, physical labels, normals and
+incoming phases; finite-interior unordered uniqueness derives global
+nonsimultaneity for that completion.
+
+The actual quotient images of the free past and future cells are open by
+their singleton fibers. Pullback through the proved continuous finite-window
+evaluations gives open two-ended neighborhoods in the full ordinary quotient.
+Their positive-integer union has an exact local-original/tail characterization.
+Every point has a constructed whole-real original with the same initial
+incoming representative, and the existing AE tail theorem proves conull
+coverage of the physical lift. Inclusion in the existing invariant quotient
+carrier follows from the constructed path, not an assumed global extension.
+
+The smaller open domain is not yet proved invariant, and may include disjoint
+simultaneous ordinary matching collisions. An open globally nonsimultaneous
+subcarrier, incoming raw-phase topology, closed-null exceptional set and the
+exact measurable consumer still require proof. Source C-reductions, the
+first-band contract and printed governing/count semantics remain separate.
+No full closure is claimed; automatic continuation remains active.
+
+The four sources, umbrella and complete axiom audit pass six unchanged-byte
+actual-path checks with trust zero, warnings as errors and autoImplicit false.
+All four individual real builds pass. The 26 new declarations are registered
+exactly once, bringing the task inventory to 356 modules and 1,998 declarations.
+The unchanged full gate passes in 395.147 seconds: 10,401 build jobs, 1,745
+umbrella modules, 1,746 trust-scanned files, 3,608 internal edges, 11,223 axiom
+declarations and 13,376 blueprint declarations. Only the three permitted
+standard axioms occur, and the absent optional examples target is explicitly
+skipped. Immutable evidence, exact signatures and source hashes are retained
+in the source/handoff record and inventory. Protected work is unchanged.
+
+## 2026-09-16: conull genuine past/future scattering coverage
+
+Starting from pushed checkpoint `c29b1f8ebc3b4ea121db313a114ccce481cc2517`,
+the next continuation removes the proposed tail-coverage assumptions.
+Positive-dimensional velocity singletons, Fubini and actual coordinate
+splitting prove nullity of every distinct-pair equal-velocity diagonal.
+The proved real-time physical volume law gives separation at each integer
+time; a countable intersection and actual original uniqueness choose one
+conull source set before quantifying over all original real-time paths.
+
+The physical BFK theorem derives finite actual collision times, hence one
+positive integer `n` with every event strictly in `(-n,n)`. Actual original
+free-flight and contact laws identify the state at `n` with the future
+tail domain and the velocity reversal at `-n` with that SAME domain for
+the event-free past. Neither endpoint freedom nor velocity nondegeneracy
+nor a tail certificate is supplied at the final AE interface. Both the
+constructed flow and arbitrary original paths through the common AE set
+are covered. Nondegenerate past/future-tail coverage is thereby addressed.
+
+This does not supply `OriginalHardSphereRegularityInput`: genuine local
+collision-chart gluing and a global open invariant regular carrier with
+closed-null complement remain to be proved. Open preimages are not inferred
+from AE measurability. Source C-reduction, first-band and printed governing
+semantics remain separate obligations. Full closure and the heartbeat remain
+active; no completed source theorem is weakened or replaced by a new input.
+
+All four new sources, the umbrella and the complete axiom audit pass six
+unchanged-byte actual-path checks with trust zero, warnings as errors and
+autoImplicit false. The four individual real builds pass. Exact-once registry
+audits pass for all 16 new declarations; the task inventory now contains
+352 modules and 1,972 public declarations with source hashes and signatures.
+The unchanged full verification gate passes in 472.368 seconds: 10,397 build
+jobs, 1,741 umbrella modules, 1,742 trust-scanned files, 3,592 internal edges,
+11,197 axiom declarations and 13,350 blueprint declarations. Only the three
+permitted standard axioms occur; the absent optional examples target is
+explicitly skipped. Immutable evidence is linked in the source/handoff
+record. Locked sources and protected parallel work remain unchanged.
+
+## 2026-09-16: open infinite-future cells and constructed original free tails
+
+Starting from pushed checkpoint `d57c2a578a9ffc40352075ee0a3a46c03b6121dc`,
+the next continuation addresses the open infinite-time control needed by
+the unresolved closed-null Alexander consumer. A coercive quadratic is
+positive on the CLOSED nonnegative half-line exactly when its initial
+constant is positive and either its radial coefficient is positive or its
+discriminant is strictly negative. This yields an exact open domain of
+strictly separated free tails with explicit nonzero relative velocities.
+Every distinct physical pair, both radial signs and time zero are retained.
+All fields of the literal original trajectory are constructed for the same
+free shear, including the pointwise derivative at zero. Actual original
+trajectories from the cell coincide with it, giving unique existence without
+an input physical certificate. The cell is forward invariant under the
+same free transport, not asserted conull or invariant under a full group.
+
+This does not close `OriginalHardSphereRegularityInput`. Conull coverage
+by nondegenerate past/future tails, actual finite collision-chart gluing
+with correct incoming endpoints, and a single closed-null invariant
+exceptional set remain to be constructed. Arbitrary-history C-reductions,
+the first-band interface and the printed governing/count semantics remain
+separate open obligations. The full target and its heartbeat remain active.
+
+Both sources, the umbrella and the complete axiom audit pass four unchanged-byte
+strict trust-zero, warnings-as-errors, autoImplicit-false checks. The two
+individual real builds pass. All 11 new declarations are registered
+exactly once in the 348-module, 1,956-declaration task inventory, with exact
+signatures and source hashes. The unchanged full gate exits zero in 805.622
+seconds: 10,393 build jobs, 1,737 umbrella modules, 1,738 trust-scanned files,
+3,582 internal edges, 11,181 axiom declarations and 13,334 blueprint
+declarations. Only the three permitted standard axioms occur; the absent
+optional examples target is explicitly skipped. The source/handoff record
+links immutable evidence. The closed-null consumer remains open.
+
+## 2026-09-16: carrier-exact source predicates and physical gate independence
+
+Pushed checkpoint `8666044001ab67c55228860a3580db09952b6c29` completes the
+positive-band reduction construction, with both Git identities sairmath.
+The next continuation identifies actual complete-component line/atom fibers
+with collision-graph vertex/edge fibers and derives the exact source bond
+recollision excess. Both particle-count branches of the existing Definition
+4.3 gate then agree with the actual history predicate under genuine physical
+reductions. The word and labels are constructed, not assumed. The final
+same-horizon predicate-independence theorem derives its comparison observation
+from the discrete right gap of a terminal collision; otherwise it keeps the
+same time. No global finiteness or completion-isomorphism premise is added.
+Terminal collisions, time zero, unordered pairs and integer Gamma minus one
+remain explicit. Source pages 27--36 were re-read and pages 28, 30 and 35
+visually checked. Arbitrary-history reduction existence, the old first-band
+contract, source prescribed parsing and the atom/particle notation mismatch
+remain OPEN. No full paper-use or supplied-TeX closure is claimed.
+
+The user's all-paper-needed criterion also reopens the legacy ordinary
+consumer obligation previously excluded by the narrower external-only
+scope. The existing all-real-time physical flow and quotient theorems remain
+proved, but no `OriginalHardSphereRegularityInput` constructor is present.
+Locked page 4 explicitly prints the closed-null exceptional-set condition;
+the coverage ledger now tracks it. No closedness or consumer closure is
+inferred merely from the conull invariant flow theorem.
+
+Both new sources, the umbrella and the complete axiom audit pass four
+unchanged-byte strict trust-zero, warnings-as-errors, autoImplicit-false
+checks. The two individual real builds pass, and all 15 new declarations
+are registered exactly once. The unchanged full gate exits zero in 261.353
+seconds: 10,391 build jobs, 1,735 umbrella modules, 1,736 trust-scanned
+files, 3,579 internal edges, 11,170 axiom declarations and 13,323 blueprint
+declarations. Only the three permitted standard axioms occur; the absent
+optional examples target is explicitly skipped. The 346-module,
+1,945-declaration task inventory retains exact signatures and source hashes.
+Immutable evidence is linked from the source/handoff record. Full paper-use
+closure remains open and the ten-minute autonomous heartbeat remains active.
+
+## 2026-09-16: constructed positive-band and fixed-grid physical reductions
+
+Starting from pushed checkpoint `7ca0ca5`, actual event times now determine
+an explicit observation-layer completion of the SAME raw prefix and source
+unordered initial links. The given positive band count and duration are
+unchanged; a clamped ceiling assigns ATOM layers only, including internal
+grid-boundary events. Every full particle line explicitly spans layer one
+through the root sentinel. All original well-formedness and C-kind laws and
+the exact atom-core realization are proved. Combining these with the SAME
+closed event/piece maps constructs every field of the EXISTING positive-band
+`PrescribedTopologicalReduction`. At terminal `ell * tau`, literal window
+equality gives the original `TopologicalReduction` and a genuine fixed-layer
+`CMoleculeReductionCandidate`, with no reduction premise. Positive layer
+count, positive duration and the actual closed band remain explicit.
+The old first-band zero-layer contract, uniqueness of other permissible
+completions, original source-to-parse governing comparison and printed
+atom-count/particle-count distinction remain OPEN. Full supplied-TeX closure
+is not claimed, and the autonomous heartbeat remains active.
+
+All four new sources, the umbrella and the complete axiom audit pass six
+unchanged-byte strict trust-zero, warnings-as-errors, autoImplicit-false
+checks; all four individual real builds pass. The 24 new declarations are
+registered exactly once, with source hashes in the 344-module,
+1,930-declaration task inventory. The unchanged full gate exits zero in
+275.670 seconds (10,389 build jobs, 1,734 trust-scanned files, 11,155 axiom
+declarations and 13,308 blueprint declarations). Only the three permitted
+standard axioms occur. The optional absent examples target is explicitly
+skipped. Immutable evidence is linked from the source/handoff record.
+No source-semantic gap is discharged by compilation alone.
+
+## 2026-09-16: genuine closed maximal-piece and collision-event equivalences
+
+Starting from pushed checkpoint `3c12563`, incoming interval coverage and
+actual shared-time maximality first construct the literal edge/segment
+bijections. Same-piece horizon transport now extends them to the ORIGINAL
+closed-horizon maximal-piece carrier, including outgoing terminal germs.
+Actual free flight on `(T,S]` proves relevance at the old horizon; conversely
+closure relevance at `T < S` supplies an actual incoming time below `S`.
+The concrete prescribed rule's proved finite collision set supplies the
+later horizon and gap, not an extra certificate field. One capstone derives
+the actual word, source parse and both closed event and segment equivalences
+at every observation. Actual particles, global time sets, incoming values,
+zero-time anchors, unordered collision pairs and temporal sides are retained.
+The same capstone retains strict parent-event chronology and same-line
+physical-particle identity, derived through actual member-edge owners.
+No terminal collision-freedom, count matching or realization premise is used.
+This is an unlayered physical realization, not a complete topological
+reduction. Observation layers, initial-link/source comparison, printed
+governing-rule identity and atom-count versus particle-count semantics
+remain OPEN. Full supplied-TeX closure is not claimed; the heartbeat continues.
+
+All eight new modules, the umbrella and the complete axiom audit pass
+unchanged-byte strict trust-zero, warnings-as-errors, autoImplicit-false
+compilation (ten checks), and all eight individual real builds pass.
+The 40 new public declarations are registered exactly once in the
+340-module, 1,906-declaration task inventory. The unchanged full gate exits
+zero in 271.781 seconds: 10,385 build jobs, 1,730 trust-scanned files,
+11,131 axiom-audited declarations and 13,284 blueprint declarations.
+Only the three permitted standard axioms occur. The absent optional
+Examples target is explicitly skipped. Immutable evidence and exact source
+hashes are retained in the source/handoff and declaration records. The
+remaining observation-layer and source-rule obligations are unchanged.
+
+## 2026-09-16: genuine incoming maximal-segment and physical-piece equivalence
+
+Starting from pushed checkpoint `3c12563`, actual time-slot coverage now
+exhausts every observation of every original particle by its own named edge
+piece. Real initial, consecutive, final and vacant flight intervals identify
+their selected pieces by same-side or shared-time maximality. Conversely
+every named piece contains an actual time in `[0,T]`. Any global maximal
+physical piece with such a time therefore equals one constructed image.
+This proves a genuine bijection with the explicitly named incoming carrier,
+not the larger closure-only closed-horizon carrier. The proved C-only prefix
+property transports it to the literal maximal ov-segments, retaining every
+member edge's owner, temporal ports and actual collision participation.
+The concrete physical certificate supplies its word, parse and equivalence;
+none of them is a new premise. Closed-terminal piece transport, observation
+layers and printed governing-rule identification remain OPEN. Full supplied
+TeX closure is not claimed and the heartbeat remains active.
+
+## 2026-09-16: actual named-edge embedding into maximal physical flights
+
+Starting from pushed checkpoint `54eb40e`, literal traversal constructors
+now assign every named prefix edge its initial, consecutive or final flight
+slot. One-port end and oriented bond arities check every actual temporal
+port. Vacant particles retain their literal empty edge and actual initial
+phase. Each edge's intrinsic physical realization exists uniquely, yielding
+a traversal-independent maximal-piece map and true collision participation.
+An incoming collision bounds every time of the same flight from above,
+including time-zero collisions. This physical discontinuity barrier and the
+actual event/port uniqueness laws prove the edge map injective, without
+cardinality matching. The concrete prescribed-history certificate supplies
+the actual word, parse and embedding at every observation; these are not
+new premises. Exhaustion of an exact incoming piece carrier, the C-only
+ov-segment transport, terminal-germ treatment, observation layers and the
+printed governing-rule comparison remain OPEN. The full supplied-TeX task
+is not closed by this embedding checkpoint.
+
+All six new modules, the umbrella and the axiom audit pass actual-path
+trust-zero, warnings-as-errors, autoImplicit-false compilation on unchanged
+bytes (eight checks). Six individual real builds pass. The 22 public
+declarations are registered exactly once in the 332-module, 1,866-declaration
+task inventory. The unchanged complete gate exits zero in 263.792 seconds
+with 10,377 build jobs, 1,722 trust-scanned files, 11,091 axiom-audited
+declarations and 13,244 blueprint declarations. Only the three permitted
+standard axioms occur; the absent optional examples target is explicitly
+skipped. Immutable evidence, exact hypotheses and source hashes are retained
+in the source/handoff and declaration records. Full supplied-TeX closure
+remains OPEN and the autonomous heartbeat remains active.
+
+## 2026-09-16: actual incoming maximal flights on all prescribed-prefix lines
+
+Starting from pushed checkpoint `84b39fc`, complete chronological line walks
+now yield actual particle-local collision-free gaps, including the initial
+and final intervals and vacant particles. The existing physical derivative
+law integrates these gaps. Position continuity and LEFT velocity continuity
+retain the real incoming endpoint; initial velocity continuity is derived
+when applicable. Actual subpiece gluing and global maximality construct the
+unique maximal containing flight, with top at the earlier event and bottom
+at the later event. A genuine participating collision separates its two
+sides. The initial singleton and observation-at-collision cases are retained.
+For the concrete oracle-free history rule, the genuine certificate itself
+now supplies a complete actual word and source parse at every observation;
+the combined theorem assumes no word, parse, schedule or piece oracle.
+Source well-formedness, Euclidean dimension and positive diameter remain
+explicit in the genuine inputs. This is not yet the edge/ov-segment to
+maximal-piece equivalence: literal edge association, exhaustive carriers,
+closure-only terminal germs, observation layers and equality with the printed
+governing rule remain OPEN. Exact hypotheses and source scope are recorded
+in the source/handoff record. Full supplied-TeX closure is not claimed.
+
+All eight new modules, the umbrella and the axiom audit pass unchanged-byte
+actual-path trust-zero, warnings-as-errors, autoImplicit-false compilation
+(ten checks); all eight individual real builds pass. The 26 new public
+declarations are registered exactly once in the 326-module,
+1,844-declaration task inventory. The unchanged full ten-check verification
+gate exits zero in 259.953 seconds: 10,371 build jobs, 1,716 trust-audited
+files, 11,069 axiom-audited declarations and 13,222 blueprint declarations.
+Only the three permitted standard axioms occur. The absent optional
+Examples target is explicitly skipped. Immutable evidence is linked in the
+source/handoff record, with exact source hashes in the declaration inventory.
+
+## 2026-09-16: joint physical event order and exact particle participation
+
+Starting from pushed checkpoint `a87339c`, actual latest-event insertion
+and literal fresh-atom insertion give a jointly constructed retained-atom
+to incoming-collision equivalence. The SAME map preserves unordered physical
+pairs, actual oriented collision laws and strict parent-time order. Older
+events retain their real times; descendant closure and explicit source
+parent acyclicity handle the fresh-event cases. Fixed target atom naming
+then supplies genuine event times on the constructed incidence. Proved
+source-derived well-formedness gives exact two-way particle participation:
+every actual collision of a named particle before the observation has one
+unique target atom on that same line at the same real time. Time zero is
+included when appropriate, and the observation event remains excluded.
+Maximal free-flight pieces, both temporal-side germs, observation-compatible
+layers and equality with the printed governing rule remain OPEN; no full
+supplied-TeX closure is claimed. Exact assumptions and verification evidence
+are maintained in the source/handoff record.
+All five new modules, the umbrella and the axiom audit pass actual-path
+trust-zero, warnings-as-errors, autoImplicit-false compilation on unchanged
+source bytes (seven checks). All five individual real builds pass.
+The 16 new public declarations are
+registered exactly once in the 318-module, 1,818-declaration task inventory.
+The unchanged full ten-check verification gate exits zero in 216.406 seconds:
+10,363 build jobs, 1,708 trust-audited files, 11,043 axiom-audited declarations
+and 13,196 blueprint declarations, using only the three permitted standard
+axioms. The absent optional Examples target is explicitly skipped. Immutable
+verification evidence is retained in the source/handoff record. This remains
+a genuine incoming-event checkpoint, not full supplied-TeX closure.
+
+## 2026-09-16: actual prefix paths and explicit induced-molecule realization
+
+Starting from pushed checkpoint `e6f89c2`, actual source-prefix restriction
+and literal port coverage construct exhaustive named target traversals.
+Parent bonds and serial transitions preserve their real identities and
+sides. Exact atom coverage and explicit source parent acyclicity prove
+the boundary ends, completing the original `LinePathWellFormed` law.
+All particles, including vacant ones, remain represented. Original
+unordered initial links are transported through actual line/end bijections,
+retaining diagonal pairs and extensionality. One explicit completion keeps
+the ambient layer bounds, atom layers and particle lifespans; all original
+molecule well-formedness clauses and C-kind are proved. Actual incident-edge
+equivalence then constructs the existing `AtomSubmoleculeRealization`.
+This is NOT yet a physical observation-prefix reduction: event-time layers
+and maximal incoming trajectory-piece identification remain OPEN. Exact
+assumptions, completion choices and verification belong to the source/handoff
+record. Full supplied-TeX closure is not claimed.
+All nine new modules, the umbrella and the axiom audit pass unchanged-byte
+actual-path trust-zero, warnings-as-errors, autoImplicit-false compilation
+(11 checks). All nine individual real builds pass. The 33 new public
+declarations are registered exactly once in the 313-module, 1,802-declaration
+task inventory. The unchanged full verification gate exits zero in 235.743
+seconds: 10,358 build jobs, 1,703 trust-audited files, 11,027 axiom-audited
+declarations and 13,180 blueprint declarations. Only the three permitted
+standard axioms occur; the script explicitly skips its absent optional
+Examples target. Immutable evidence and exact source hashes are retained
+in the source/handoff record and declaration inventory. The next step is
+the genuine chronological incoming event/atom equivalence and maximal-piece
+bridge, not an assumption that the ambient-layer completion realizes a
+shorter observation. Full supplied-TeX closure remains OPEN.
+
+## 2026-09-16: construct actual raw prescribed-prefix carriers
+
+Pushed checkpoint `1a05737a1444ee6d1c15618705efb7ba695c034e`
+provides exact event parsing and descendant-closed retained atoms. The
+continuation constructs their literal raw incidence: retained incident
+edges plus one separate empty edge for each particle with no retained atom,
+all original particle identities, and exactly the retained atom ports.
+Port and side fiber equivalences prove atom valences and edge arities.
+A crossing bond is proved to retain precisely its child-side top port,
+so its new free end has the correct orientation. The constructed bonds
+retain one port on each side. Every particle has an edge; each vacant
+particle has exactly its own bottom/top empty edge. This is an explicit
+all-particle raw completion, not an assumed source-prefix certificate.
+Every target parent step reflects through its literal source bond and
+oriented ports; a target cycle would give a source cycle. Thus source
+parent acyclicity is explicitly transported, not assumed for the prefix.
+Nonempty line traversal exhaustion, layer/link completion and genuine
+incoming physical realization remain OPEN. Exact hypotheses, source scope
+and validation are maintained in the source/handoff record.
+All six new modules, the umbrella and the axiom audit pass actual-path
+trust-zero, warnings-as-errors, autoImplicit-false checks on unchanged
+source bytes. All six individual real builds pass. The 51 public declarations are
+registered exactly once in the 304-module, 1,769-declaration task inventory.
+The unchanged full ten-check verification gate exits zero in 242.236
+seconds: 10,349 build jobs, 1,694 trust-audited files, 10,994 axiom-audited
+declarations and 13,147 blueprint declarations. Only the three permitted
+standard axioms occur. Immutable evidence and exact source hashes are
+retained in the source/handoff and declaration records. This is a verified
+raw prefix checkpoint, not full supplied-TeX closure.
+
+## 2026-09-16: fresh prescribed collisions and deterministic physical-word parsing
+
+Starting from pushed checkpoint `5be0fb1`, the existing prescribed gate
+now yields its literal fresh enabled atom at every actual collision. A
+genuine represented predecessor and open event-free gap give a time-faithful
+closed-event injection after inserting that atom. The atom bound follows;
+arbitrary predecessor realization is not assumed as a new oracle field.
+Actual line traversal order proves uniqueness of the enabled atom on an
+unordered physical pair. Recursive complete-word parsing is therefore
+deterministic on certified lines, and a genuine pair-preserving event/atom
+equivalence precedes its count. A concrete incoming-history parse rule has
+a global finite collision carrier and ambient-atom bound for every actual
+physical certificate, with no finite-carrier or exceptional-set premise.
+Deriving that complete parse at every event enabled by the printed layered
+reduction rule is still OPEN; unconditional rule equality is not claimed.
+An explicit first-band carrier obstruction prevents silently
+adding semantic soundness to the current zero-layer interface. No full
+supplied-TeX closure is claimed. Exact assumptions, source distinctions,
+and final validation are retained in the source/handoff record.
+The parsed subset is also proved C-only and descendant-closed; its actual
+traversal positions form an initial segment on every particle line. These
+source-prefix properties are conclusions, not new certificate premises.
+All eight modules, the umbrella and the axiom audit pass current-byte
+actual-path strict compilation; all eight individual real builds pass.
+The 33 public declarations are registered exactly
+once in the 298-module, 1,718-declaration task inventory. The unchanged full
+verification gate exits zero in 314.540 seconds: 10,343 build jobs,
+1,688 trust-audited files, 10,943 axiom-audited declarations and 13,096
+blueprint declarations, with only the three permitted standard axioms.
+Immutable verification output and source hashes are retained in the
+source/handoff record and declaration inventory. This is a verified
+prescribed-prefix checkpoint, not full supplied-TeX closure.
+
+## 2026-09-16: source component recollision and prescribed event carriers
+
+The physical-line checkpoint is pushed as
+`e4c77edb8eb466d09b425f98c94ee9a3b9466290`. The continuation constructs
+the actual raw bond/line component equivalence, retaining isolated empty
+lines, and derives exact circuit-rank equality. Canonical complete-component
+restriction preserves literal oriented bond graphs. For actual C-molecules,
+singleton restriction gives component recollision equal to atoms minus
+particle lines plus one; exact source cluster fibers transport this to
+Definition 5.7's bond-based quantity. Prescribed reduction events separately
+embed into the literal retained ambient atoms, yielding finite closed and
+strict collision bounds, and equality for a C-only realized target.
+The actual physical graph isomorphism then identifies source cluster
+particle/collision counts and C-only bond recollision with incoming physical
+Euler excess, retaining global admissibility and terminal collision freedom.
+For the concrete physical particle-count rule the resulting source cluster
+particle cap and nonnegative bond recollision cap follow, conditional on
+that genuine C-molecule reduction and collision-free horizon.
+The final capstone removes the collision-free horizon restriction: proved
+global finiteness constructs a later strict observation with exactly the
+original CLOSED events. A time-identity equivalence and genuine graph
+isomorphism preserve the terminal event and transport the physical invariant
+back to the original source cluster. No event-gap premise remains.
+No cardinality-created identity, new oracle or assumed physical count is
+used. Arbitrary prescribed-history realization and the source gate/endpoint
+comparison remain open. Exact hypotheses and validation are retained in
+the source/handoff record; full supplied-TeX completion is not claimed.
+All eleven modules and both aggregate Lean files pass actual-path strict
+checks on unchanged bytes. The 77 declarations are registered exactly once;
+all eleven individual real builds pass. Full unchanged verification exits
+zero in 213.788 seconds: 10,335 build jobs, 1,680 trust-audited files,
+10,910 axiom-audited declarations and 13,063 blueprint declarations.
+Only the three permitted standard axioms occur. Immutable evidence and
+source hashes are retained in the source/handoff and declaration records.
+
+## 2026-09-16: physical line-particle bijection and collision endpoints
+
+The verified incoming-graph checkpoint is pushed as
+`33ac16b77a0b9b6904aab9da6da22929adee8025`. The continuation constructs
+actual maximal pieces at every observation, proves their incoming endpoint
+membership, identifies the physical unordered endpoints of each C-atom,
+and continues each particle through a genuine serial molecular traversal.
+Global physical admissibility then discharges local closure gluing; a
+finite closed-cover connectedness argument proves injectivity of the actual
+line-particle map. No cardinality shortcut, assumed gluing field or terminal
+germ deletion is used. A locally admissible but globally discontinuous
+one-particle path makes the exact regularity distinction explicit. Source
+bond-rank comparison and prescribed-history constraints remain open; source
+hypotheses and validation are tracked in the source/handoff record.
+All eight new modules and both aggregate Lean files pass the strict
+actual-path checks on unchanged bytes. Their 45 declarations are registered
+exactly once. The full ten-check gate passes in 254.985 seconds, with
+10,324 build jobs, 1,669 trust-audited files, 10,833 axiom-audited declarations
+and 12,986 blueprint declarations; only the three permitted standard axioms
+occur. The physical graph isomorphism and its literal component carriers
+are proved, while bond recollision identification and prescribed counting
+remain OPEN. Immutable validation evidence and hashes are retained in the
+source/handoff and inventory records.
+
+## 2026-09-16: actual incoming particle and collision-time graph
+
+The pushed checkpoint `bcafbd6d99e0555f1014aa26c1f59a68c3fe0bb5`
+already contains the history-dependent signed integral theorem. Six
+new modules now transport literal cluster carriers along a genuine graph
+isomorphism, construct the graph of physical particles and strict incoming
+collision times, and derive its cluster/count bounds and the exact
+governing/collision iff. Finiteness and an actual word come from the proved
+physical rule, not additional inputs to the certificate capstone.
+Unordered pair witnesses, repeated collision identities and time-zero
+events are preserved. Restricting the actual C-atom/event correspondence
+now gives the source edge-carrier equivalence, preserving event times in
+both directions; the unfiltered version explicitly requires terminal
+collision freedom. Actual line ownership descends independently of the
+representative, and constructed global maximal-piece existence at zero
+proves that every particle is covered. Injectivity and source bond-rank
+equality are not assumed. The remaining source comparison
+and prescribed-history constraints remain OPEN. Validation evidence and
+exact hypotheses are maintained in the source/handoff record.
+All eight actual-path strict checks pass on matching source bytes, and
+the 40 new public declarations are registered exactly once. The unchanged
+full ten-check gate exits zero in 282.166 seconds: 10,316 build jobs,
+1,661 trust-audited Lean files, 10,788 axiom-audited declarations and 12,941
+blueprint declarations. Only the three permitted standard axioms occur.
+Immutable evidence and all source hashes accompany this checkpoint;
+all six individual real builds pass on matching unchanged bytes. The full
+supplied-TeX objective remains open.
+
+## 2026-09-16: actual history-dependent signed integral translation
+
+Checkpoint `a91eb396b1fbe5ad0986e7c47ef57a7ddb9375e9` is pushed and
+remotely confirmed with author and committer `sairmath <math@sair.foundation>`.
+The continuation implements arbitrary-clock zero/one-window recognition in
+both directions, actual finite history-sensitive chronologies, their chain
+rule and injectivity, a physical countable conull cover, its disjoint
+measurable refinement and the signed all-preimage integral theorem for the
+SAME concrete truncated raw representative. No truncated semigroup, erased
+past, assumed cover or supplied finite-fiber law is used. Source C-molecule
+comparison and prescribed constraints remain OPEN; validation of the new
+modules is tracked in the source/handoff record.
+All ten modules, the umbrella and the updated axiom audit pass actual-path
+strict compilation on matching source bytes. The 47 new public declarations
+are registered exactly once in the 265-module, 1,523-declaration task
+inventory. The twelve-check evidence is retained in the source/handoff
+record. All ten individual real builds pass. The unchanged full ten-check
+gate exits zero in 634.362 seconds, with 10,310 build jobs, 1,655 trust-audited
+Lean files, 10,748 axiom-audited declarations and 12,901 blueprint
+declarations. Only the three permitted standard axioms occur. Immutable
+verification output and the runner result are retained alongside exact
+source hashes. This is a verified analytic checkpoint, not full supplied-TeX
+closure; the full-objective heartbeat remains active.
+
+## 2026-09-16: remove the exceptional-set premise from truncated counting
+
+Checkpoint `9309d554c61604f4e174600e3aa6c0df6101fc1e` is verified,
+pushed and remotely confirmed with both identities
+`sairmath <math@sair.foundation>`. The next module proves the actual global
+collision carrier finite and bounded for every certificate of the concrete
+history rule, not only certificates at regular initial states. It bounds
+finite subsets through a genuine physical event-word injection and rules
+out an infinite set before taking its `ncard`. Actual words with the proved
+component bounds are then obtained at every incoming observation. Existence
+at singular initial states is not asserted. Full closure remains OPEN;
+validation is retained in the source/handoff record.
+All three actual-path strict checks and the individual real build pass.
+The unchanged full ten-check gate exits zero in 219.608 seconds, with
+10,300 build jobs and 10,701 audited declarations using only the three
+permitted standard axioms. The 255-module, 1,476-declaration inventory
+registers the three new declarations exactly once. Immutable current-byte
+evidence and source hashes accompany this checkpoint.
+
+## 2026-09-16: concrete truncated history translation
+
+After `bb20d41`, implementation proceeds without waiting for a source-choice
+answer. Seven task-owned modules construct literal collision-word multigraphs,
+prove exact component updates and the truncation induction, transport actual
+events through equal history germs, and define an unordered-pair history
+gate without the incompatible zero-layer oracle. The physical construction
+supplies almost-everywhere existence and the actual global
+`N - 1 + Gamma * N` collision bound for this rule. History-sensitive open
+one-collision domains retain different pre-event and post-event enabled sets.
+An observation-window lemma keeps the entire earlier word and proves that
+the rule is unchanged along a flight without assuming a semigroup.
+The source/handoff record distinguishes these conclusions from the remaining
+C-molecule comparison and global truncated integral theorem. Validation is
+recorded there; full supplied-TeX closure remains OPEN. Protected parallel
+modules and supplied TeX files remain unchanged. All nine strict checks,
+all seven individual real builds, exact-once declaration registration and
+the unchanged full ten-check gate pass. The full gate exits zero in
+289.091 seconds with 10,299 build jobs and 10,698 axiom-audited declarations
+using only the three permitted standard axioms. Immutable evidence and
+all source hashes are retained in the source/handoff record and inventory.
+
+## 2026-09-15: verified first-band history-reduction obstruction
+
+The signed E checkpoint `f0ab76fe83007e4e2792493245fe76fef59ee878` is
+pushed with exact remote confirmation and both identities
+`sairmath <math@sair.foundation>`. A nine-declaration task-owned module
+now proves the precise inconsistency between the current first-band
+zero-layer selection and a genuine two-particle interior collision.
+Actual-path strict compilation, individual real build and exact-once
+registration pass in the 247-module, 1,420-declaration inventory. All three
+strict checks and the unchanged full ten-check gate also passed. The gate
+exited zero in 202.088 seconds, with 10,292 build jobs, 10,645 axiom-audited
+declarations and 12,798 blueprint declarations. Immutable evidence and the
+exact source hash are retained in the source/handoff record. The physical witness uses
+diameter one, collision time one, terminal time two and `tau = 3` in every
+dimension at least two; the existing certified context is the target of
+the contradiction, not physical dynamics. No protected interface is edited
+or silently repaired. Full supplied-TeX closure remains OPEN.
+
+## 2026-09-15: actual signed E integral continuation
+
+Checkpoint `9b1dff876af82b021f8f5b5b0d0eaabd2bf2081c` is pushed with
+exact remote confirmation and both identities `sairmath <math@sair.foundation>`.
+The actual E measurable partition, signed fiber decomposition, summable
+norm-integral argument and global signed integral theorem pass strict
+compilation. Ten new modules with 23 public declarations also include
+the E/O signed restricted-support comparison and a BFK zero-deflection
+tag countermodel. All ten strict source checks and exact-once registration
+pass in the 246-module, 1,411-declaration inventory. All twelve strict
+actual-path checks, all ten individual builds and the unchanged ten-check
+full gate passed. The gate exited zero in 334.158 seconds, with 10,291 build
+jobs, 10,636 axiom-audited declarations and 12,789 blueprint declarations.
+Immutable evidence is retained in the source/handoff record. The BFK source
+aggregation distinguishes the proved corrected collision theorem from
+the formally refuted boundary clause and zero-deflection counting ambiguity.
+The final E integral statement introduces no replacement
+physical or analytic premise. The full supplied-TeX task remains OPEN,
+especially source-exact truncated/prescribed history and cluster semantics
+and the truncated integral analogue.
+
+## 2026-09-15: verified actual E finite branches and global regularity
+
+The verified chronology checkpoint `29590af2cd24af877291459b8cef9c97a1409c2c`
+is pushed with exact remote confirmation and both identities
+`sairmath <math@sair.foundation>`. Ten further modules target actual
+one-collision and finite-word recognition, genuine restricted image-volume
+laws, a countable conull physical chronology cover, global E AE
+measurability, all-certificate raw forward words and SAME-representative
+null images. All ten modules pass strict actual-path checks, and all 54
+new public declarations are registered exactly once in the 236-module,
+1,388-declaration inventory. All twelve strict checks, all ten individual
+builds and the unchanged full ten-check gate pass. The gate exited zero in
+416.880 seconds, with 10,281 build jobs, 10,613 axiom-audited declarations
+and 12,766 blueprint declarations. Immutable evidence is retained in the
+source/handoff record. The full
+supplied-TeX task remains OPEN; signed integration and truncated semantics
+are not inferred from these completed E regularity statements.
+
+## 2026-09-15: actual E chronology and local volume continuation
+
+Checkpoint `33b746575563edd93a698ede29363e7f937a9d80` is pushed with
+exact remote confirmation and both identities
+`sairmath <math@sair.foundation>`. Three further modules pass strict
+actual-path compilation: E zero-collision open chronology and recognition,
+its actual restricted volume law, and the overlap-permitting one-collision
+open chronology. All 13 new public declarations are registered exactly
+once in the 226-module/1,334-declaration inventory. All five final strict
+checks, all three individual real builds and the unchanged full ten-check
+gate passed. The gate exited zero in 276.062 seconds, with 10,271 build jobs,
+10,559 axiom-audited declarations and 12,712 blueprint declarations.
+Immutable chronology evidence is linked from the source/handoff record.
+One-collision actual-flow recognition, finite-word
+measurable partition and the global signed integral theorem remain open.
+No protected parallel file or supplied TeX byte is changed.
+
+## 2026-09-15: full supplied-TeX scope resumed, not yet complete
+
+The user rejected treating checkpoint `2ba3c40`'s ordinary external-flow
+scope as completion of both supplied files. The full task is OPEN.
+The [coverage ledger](ALEXANDER_BFK_TEX_COVERAGE.md) includes every main
+statement and the exact pending E/truncated transfer and semantic work.
+Seven new modules with 37 explicit public declarations pass strict
+actual-path compilation: actual backward-word decoding and enumeration,
+finite E and constructed modified fibers, signed E operator semigroup,
+modified null images and signed input-AE congruence, and the physical
+two-particle boundary strictness counterexample. Registration is exact
+once across the 223-module/1,321-declaration task inventory. The unchanged
+full gate passed all ten checks, exit zero, in 449.283 seconds: 10,268
+build jobs, 10,546 audited declarations and 12,699 blueprint declarations.
+All nine final strict checks, all seven individual real builds, exact-once
+registration and source/declaration inventory audits also pass. Immutable
+evidence and source hashes are retained in the source/handoff record. The
+checkpoint is delivered on the existing authorized branch as author and
+committer `sairmath <math@sair.foundation>`; it is not full supplied-TeX closure.
+The corrected ten-minute heartbeat is active. No protected parallel work
+or supplied LaTeX source has been changed.
+
+## 2026-09-15: verified finite Euclidean external-theorem closure
+
+Verified checkpoint `af052f3b5513bec422fa809e50d18a5e10588c3d` is pushed
+with exact remote confirmation and both identities
+`sairmath <math@sair.foundation>`. The continuation now contains 24 modules
+and 78 new public declarations; its final inventory has 216 modules and
+1,284 declarations. In addition to full-window openness, actual local
+physical diffeomorphisms and the exact G-delta/Borel global core, the
+whole finite-window domain has ONE physical shift with both smooth
+directions, actual source-target volume preservation, agreement with any
+original trajectory and horizon consistency. All 26 actual-path strict
+checks and the exact-once inventory audit pass. The unchanged full gate
+passed all ten checks with exit code zero in 597.176 seconds: 10,261 build
+jobs, 10,509 axiom-audited declarations and 12,662 blueprint declarations.
+Retained strict checks, the verbatim full log and the byte-identical runner
+result are linked in the source record. All 24 individual real builds
+passed and their byte-identical results are retained. All 250 deliverable
+hashes pass. No mathematical or verification obstruction remains in the
+displayed finite equal-sphere, wall-free Euclidean external scope; the
+source record explicitly excludes broader source theorems and Deng work.
+The containing commit is delivered on the existing authorized milestone
+branch as author and committer `sairmath <math@sair.foundation>`, followed
+by exact remote-SHA confirmation. The
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) retains the
+exact source scope, physical hypotheses and delivery-validation boundary.
+
+## 2026-09-15: actual smooth and measured quotient continuation
+
+The fully verified chart checkpoint is pushed as
+`3eeff24f195a5c66144c8ff4c0189e94d4eab642`, with exact remote confirmation
+and both identities `sairmath <math@sair.foundation>`. All twenty-two
+source-reviewed modules pass strict actual-path checks on unchanged final
+bytes. Their 102 public declarations are registered exactly once; the
+inventory contains 192 modules and 1,206 declarations. The umbrella and
+complete audit also pass strict checks, giving 24 retained checks.
+All 22 individual real builds and the unchanged ten-check full gate passed.
+The full gate exited zero in 208.019 seconds, with 10,237 build jobs,
+10,431 axiom-audited declarations and 12,584 blueprint declarations.
+Retained strict records, byte-identical build results and the verbatim
+full-gate log are linked in the source record.
+Actual smooth charts, separation, unchanged-core joint continuity and
+genuine quotient-measure transport remain distinct
+from the still-required full finite-window openness and local physical
+flow theorem. The [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md)
+retains the exact boundary, carrier and validation distinctions.
+
+## 2026-09-15: actual matching-chart continuation
+
+The verified local-window checkpoint is pushed as
+`306ba9842426b1cf1cd6e1299dd1ae29c33959e1`, with author and committer
+`sairmath <math@sair.foundation>`. All thirteen new modules pass strict
+actual-path compilation on unchanged source bytes. Their 69 public
+declarations are registered exactly once, giving 170 task-owned modules
+and 1,104 declarations. Actual zero-root-safe inverses, genuine saturated
+open images and the full ordinary quotient's actual topological chart
+coverage are proved. The umbrella and complete audit also pass strict
+checks, giving 15 retained actual-path checks. All 13 individual real
+builds and the unchanged ten-check full gate passed. The full gate exited
+zero in 227.676 seconds, with 10,215 build jobs, 10,329 axiom-audited
+declarations and 12,482 blueprint declarations. Retained strict records,
+byte-identical build results and the verbatim full-gate log are linked in
+the source record. Later smooth, separation and measured-flow drafts are
+not counted as complete external source closure.
+The
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) distinguishes
+them from later temporary topology/flow drafts and the precise remaining
+full-quotient finite-window and local fixed-time flow obligations.
+
+## 2026-09-15: local original laws and ordinary matching-window continuation
+
+The residual checkpoint is verified and pushed as
+`162b67557735d33cb532052139b73292ad00af34`, with author and committer
+`sairmath <math@sair.foundation>`. All sixteen new modules pass actual-path
+strict compilation on unchanged source bytes. They cover local
+one-sided germs and two-sided comparison, genuine matching realization,
+closed-sector quotient continuity and actual ordinary-point window
+coverage. Their 78 explicit public declarations are registered exactly
+once; the inventory has 157 modules and 1,035 declarations. The umbrella
+and complete audit also passed strict compilation, giving 18 retained
+checks. All 16 individual real builds passed. The unchanged full gate
+passed all ten checks with exit code zero in 234.055 seconds: 10,202 build
+jobs, 10,260 axiom-audited declarations and 12,413 blueprint declarations.
+Retained strict checks, byte-identical real-build results and the verbatim
+full-gate log are linked in the source record. Open chart images,
+boundary-safe inverses, smooth compatibility and existing-flow continuity
+remain distinct source obligations. Exact status is retained in the
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+
+## 2026-09-15: residual-domain and simultaneous-matching continuation
+
+The verified quotient/window checkpoint is pushed as
+`e8b1d8026b13ba6c125222b4ad248f8d727bc953`. The next 15 source modules
+all pass actual-path trust-zero, warnings-as-errors, autoImplicit-false
+compilation. Their 103 new explicit public declarations are registered
+exactly once, bringing the task inventory to 141 modules and 957
+declarations. All 15 independent real Lake builds passed. The unchanged
+full gate passed all ten checks with exit code zero in 224.472 seconds:
+10,186 build jobs, 10,182 axiom-audited declarations and 12,335 blueprint
+declarations. The retained evidence contains 17 strict actual-path checks
+and the byte-identical full-gate log. Complete-source closure is not claimed.
+
+The residual chain preserves the existing dynamical exceptional set,
+integer-past core and full ordinary quotient. It constructs genuine pasts
+by splicing the outgoing-corrected reverse prefix to an actual future,
+and transfers explicitly saturated open dense witnesses to the quotient.
+The unchanged invariant quotient image is proved residual and dense in
+the full ordinary quotient, without a quotient Baire premise. The genuine
+nonempty finite-word union is open, fixed-horizon conull and relatively
+dense, while explicitly excluding its initial-contact boundary.
+The independent matching construction permits coincident pair roots on
+one real clock and retains all other-pair separation tests over the full
+compact horizon. The exact contracts, source scope and remaining local
+realization, ordinary-boundary and smooth-atlas obligations are tracked
+in the [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+Protected parallel work and both supplied LaTeX files remain unchanged.
+Author and committer remain `sairmath <math@sair.foundation>`.
+
+## 2026-09-15: ordinary quotient orbits and constructed finite-window paths
+
+The continuation from `dbdbc91` derives matching directly from literal
+original hard-sphere laws and proves the unique incoming representative
+of the genuine ordinary collision quotient. Its topology is induced by
+the canonical projection. Actual incoming and full outgoing phases have
+the same projection; every original real-time trajectory is continuous
+there, including disjoint simultaneous collisions. The actual invariant
+carrier is equivalent to its quotient image, with the conjugated real-time
+group and continuous physical orbits. Initial-data continuity and an
+equivalence with the whole quotient are not asserted.
+
+Separately, geometric nonempty zero/one-collision words construct literal
+local original paths around the entire closed finite window, including
+zero-duration free blocks, with exact endpoints and two-sided free germs.
+Actual trajectory recognition retains free cuts and unordered-pair
+uniqueness. The local clock-translation and germ-gluing proofs do not
+assume global existence. A support theorem includes the actual nonoverlap
+boundary, without confusing relative density with residuality.
+
+All 18 sources passed actual-path trust-zero, warnings-as-errors,
+autoImplicit-false compilation. The 133 new explicit declarations are
+registered exactly once, including the named instance and explicit
+constructors; the task inventory has 126 modules and 854 declarations.
+Full-gate evidence and exact remaining ordinary-boundary, simultaneous-
+matching chart, residual-domain and smooth-atlas obligations are tracked
+in the [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+The unchanged full gate passed in 338.468 seconds: 10,171 build jobs,
+10,079 axiom-audited declarations and 12,232 blueprint declarations.
+All 18 individual Lake builds also passed; the retained strict evidence
+contains 20 actual-path checks, including the umbrella and complete audit.
+Complete source closure is not claimed; autonomous continuation remains
+active. Author and committer remain `sairmath <math@sair.foundation>`.
+
+## 2026-09-15: actual all-real-time Euclidean Alexander/BFK measure theorem
+
+The continuation from `29e95aa` proves the actual all-real-time original
+flow on one conull invariant carrier, not only a forward semigroup or a
+conditional physical certificate. The new aggregation is
+`alexanderBFK_euclidean_realTimeFlow_exists` in
+[AlexanderBFKEuclideanFlow.lean](../Boltzmann/HardSphere/AlexanderBFKEuclideanFlow.lean).
+Its only physical hypotheses are `2 <= d` and positive diameter. It gives
+the real-time group law, preservation of completed nonoverlap Lebesgue
+volume by the same actual function, and AE unique literal original
+trajectories with AE nonsimultaneity and one BFK bound on the entire real
+collision-time carrier. No reverse existence, derivative, local finiteness
+or measure-preservation premise is inserted.
+
+There are 37 new modules and 186 new explicit public declarations, bringing
+the external-input inventory to 108 modules and 721 declarations. Every
+new source passed actual-path compilation with trust zero, warnings as
+errors and autoImplicit false. The registries contain every new public
+declaration exactly once. The final full-gate evidence is recorded in
+[the source and continuing handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+The unchanged full verification passed in 231.229 seconds: 10,153 build
+jobs, 9,946 axiom-audited declarations and 12,099 blueprint declarations.
+The retained strict evidence covers 39 actual-path checks, including the
+umbrella and axiom audit; the verbatim full-gate log is retained separately.
+
+This closes the displayed Euclidean measure-theoretic conclusion, not all
+of Alexander II.B.1--2. The remaining same-system source obligations are
+finite-window open dense full-measure good domains, a residual global good
+domain, and the collision-glued topology/smooth atlas with its flow
+correspondence. The complete-task heartbeat remains active. No Deng
+internal molecule, terminal-coherence or proposition work is added to the
+completion criteria, and no reflecting-wall, unequal-mass or infinite-
+system conclusion is claimed. Author and committer remain
+`sairmath <math@sair.foundation>`.
+
+## 2026-09-15: standalone external trajectory strengthening from `46e63f3`
+
+The user narrowed completion to the external Alexander/BFK results;
+Deng--Hani--Ma internal molecule, C-reduction and downstream proposition
+obligations are not part of this task. The original publications were
+rechecked with their precise finite-system, time-axis and measure-domain
+distinctions recorded in the
+[source and handoff record](ALEXANDER_BFK_FORMALIZATION.md).
+
+The continuation proves arbitrary-original local finiteness and uniqueness
+from the actual physical laws, without candidate admissibility, nongrazing,
+contact-pair uniqueness or finite-horizon premises. Combining construction
+and uniqueness gives almost-everywhere unique existence among all original
+paths. The nonsimultaneous BFK theorem no longer assumes finite horizons.
+A new real-time primitive trajectory and exact event restriction bridge
+give one BFK bound on the whole real collision carrier, without doubling
+the constant. Actual original restart and its exact-existence-domain raw
+forward semigroup are proved. Every existing E-certificate also has a BFK
+bound, without an initial exceptional-set exclusion. An actual last-event
+backward decoder retains both time-zero and incoming observation endpoints.
+
+The 12 new modules add 57 explicit public declarations, for 71 inventoried
+Alexander/BFK modules and 535 explicit declarations. All 12 sources passed
+individual trust-zero, warnings-as-errors, autoImplicit-false compilation.
+The umbrella and complete axiom-audit file also passed the same strict
+per-file compilation (14 touched Lean files). The unchanged full gate
+passed in 196.559 seconds: 10,116 build jobs, 1,460 umbrella modules,
+9,760 axiom-audited declarations and 11,913 blueprint entries. Exact
+commands and final source hashes are in the
+[strict evidence](ALEXANDER_BFK_STANDALONE_STRICT.json), and the
+[full gate log](ALEXANDER_BFK_STANDALONE_VERIFY.log) is preserved verbatim.
+No measurable, invertible, measure-preserving all-real-time Alexander flow
+is claimed yet. The next work is backward original-flow injectivity,
+fixed-time original null pullbacks, and actual finite-horizon branch
+chronology/local charts. This remains an active autonomous proof task;
+verified commits use `sairmath <math@sair.foundation>`.
+
+## 2026-09-15: Alexander/BFK continuation from `32336f6`
+
+The autonomous continuation preserves the isolated branch and verbatim
+locked sources. It adds actual geometric contact-pair uniqueness to the
+proved finite-history construction, derives E-dynamics one-way separation
+and nonoverlap, and bridges to actual Definition 1.1 trajectories. Exact
+time translation retains incoming collisions at the new zero endpoint.
+The E-flow admits both a fixed-restart-time almost-everywhere semigroup
+law for the computational representative and an all-state raw semigroup
+on the exact well-defined domain with stationary null fallback. Actual
+computational-flow fibers are countable by physical branch representation.
+The exact nonnegative fiber-summing operator also has the E-semigroup law
+by a genuine intermediate-state fiber equivalence. Signed summability and
+the integral identity remain separate obligations.
+
+The [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md) retains
+the precise distinction between these results and the remaining original
+measurable flow, transfer-integral, and molecule-semantic obligations.
+Full source-input closure is not claimed. All commits remain attributed to
+`sairmath <math@sair.foundation>`; protected parallel work is untouched.
+
+The continuation registers 51 new declarations (59 task-owned modules,
+478 explicit public declarations in total). All ten touched HardSphere
+sources and the umbrella passed strict per-file compilation; the complete
+unchanged verification gate passed in 394.510 seconds, including 10,104
+build jobs, 9,703 axiom-audited declarations and 11,856 blueprint entries.
+The source record links the exact command/hash evidence and full log.
+The ten-minute autonomous continuation remains active toward genuine closure.
+
+## 2026-09-14: supplied Alexander/BFK proofs
+
+Work is isolated on `milestone/formalize-alexander-bfk-inputs` from the
+verified `origin/main` checkpoint `35e1d17`. The supplied LaTeX sources were
+preserved verbatim and the locked v3 PDF hash was checked again. The new
+development proves the BFK finite-path geometry, complete-block counting,
+finite-alphabet induction, exact numerical comparison, and physical
+normalization without a collision-count assumption. It also proves
+Alexander's actual simultaneous-contact and grazing nullity, genuine
+varying-time/normal one-collision volume preservation, and global modified
+trajectory construction and uniqueness. The exact Proposition 4.5(1)
+predicate follows with no replacement existence premise. The old
+total-certified E-realization obstruction is separately proved by a
+stationary-contact contradiction; the constructive result uses the correct
+regular-domain interface. The actual finite rational branch representation
+also proves fixed-time collision nullity, with no supplied cover premise.
+
+The living [source and handoff record](ALEXANDER_BFK_FORMALIZATION.md)
+distinguishes these proved results from the outstanding actual-flow,
+measure-transport, and downstream-interface obligations. All 51 new modules
+passed per-file strict compilation and individual builds. All 427 public
+declarations were registered exactly once; the complete `scripts/verify.sh`
+passed (10,096 build jobs, 9,652 axiom-audited declarations and 11,805 checked
+blueprint declarations). Source hashes and the complete gate log accompany
+the record. Author and committer identity is `sairmath <math@sair.foundation>`.
 
 ## 2026-08-06 - M0 started
 

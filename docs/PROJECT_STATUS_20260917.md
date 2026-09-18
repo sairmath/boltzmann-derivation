@@ -6,6 +6,11 @@ do not measure closure of the paper.
 
 ## Main checkpoints and this integration
 
+- C525 integrates the full Alexander/BFK branch through `eddcda42` on verified
+  C524 `26157c01`. Fresh full gates and all404sources/umbrella/audit strict
+  checks passed, with recovery ROOT97435 reaped exit zero. See
+  [the integration record](ALEXANDER_BFK_MAIN_INTEGRATION.md) for exact scope,
+  time-shift compatibility and the remaining source-interface obstructions.
 - Previously verified main C522: `96e8dc6adc91616e15953491e6139ae82410cbe2`,
   pushed to origin/main during this integration.
 - Verified and pushed C523: `4b18af122aff786b8f486dcfd375d9bcdd36c908`,
@@ -58,11 +63,12 @@ general multilayer input satisfies one of those endpoint hypotheses.
 
 | Workstream | Established progress | Still required for the full derivation |
 |---|---|---|
+| Alexander/BFK | Actual ordinary regularity constructor, genuine physical reflection bound, pointwise E bounds and concrete particle-count history consumers; C525 merged-tree strict/full checks passed | First-band source contract, ambient prescribed governing-rule identification and atom/particle interpretation; all new proofs/interfaces, including subsystem/window restriction, are externally owned |
 | Definition 7.3 / Proposition 7.5 | Regular residual-Dirac compact-test integrability and coordinate transfer; original-volume compact approximants; local finiteness, regularity, uniqueness and restriction to the literal strict time domain | Noncompact source-input integrability, the physical prescription/event identity, unrestricted Delta and arbitrary fixed-end interfaces |
 | Actual head removal | Literal strict time-prefix/gate transport and post-head assembled-trajectory equality on the original clock | Governing-flow continuation and the complete physical indicator recursion; ignored collision/regularity drafts are not delivered results |
 | Section 5 / Proposition 3.25 | Extensive actual carrier, measure, orbit, component and factorization bridges | Full remaining P5.16/weighted (5.88) identities and their exact class-sum/source integration |
 | Sections 8--9 | Genuine cut-state regularity, degree/fixed-end identities and source-support goodness preservation | Complete general elementary-piece integral/gain chain and Proposition 9.7 |
-| Section 10 | Long independent structural task already assigned | Actual initial-link normalization/counts and structural adapters; physical P10.4(2) stays a separate dependency |
+| Section 10 | Delivered35modules/204declarations at72454c46, independently source-reviewed; C526 integration queued | Combined-tree strict/full gates; source smallness/fullness/execution inputs and error-top recollision gap remain; not full P10.4/P7.2 |
 | Sections 11--13 | Reviewed toy actual-cut and quantitative selection results; separate Section-12 worker branch exists | Full general reduction, exceptional components, fixed ends and general cutting/quantitative-gain integration; worker branches are not automatically verified main results |
 | Proposition 7.2 | Corrected finite-root-fiber injections and finite size/rho sum bounds | Quantitative uniform counting and its faithful real-scale/small-epsilon bridge remain conditional |
 | Sections 14--15 | Substantial Boltzmann solution/norm groundwork and exact numerical collision-bound formulas | General tree-cancellation/comparison estimates and the P15.2 to P15.1 to P6.3 chain |
@@ -85,18 +91,21 @@ needed where that cover is used.
 
 Repository: https://github.com/sairmath/boltzmann-derivation
 
-The existing Section-10 owner continues the
-[long-horizon structural assignment](WORKER_SECTION10_STRUCTURAL_HANDOFF.md).
-This publishes the already assigned work, not a second dispatch.
+The existing Section-10 owner delivered the
+[long-horizon structural assignment](WORKER_SECTION10_STRUCTURAL_HANDOFF.md)
+at `72454c46`, now queued for C526. The user also authorized integrating the
+conditional Section15 checkpoint `9616ad9a` after it, as C527. That checkpoint
+needs one missing public registration and fresh integrated strict/full gates;
+its completed work does not mean all Section15 or P6.3 is closed.
 General cutting/UD work and the toy work retain their existing owners.
 Claude's Section-12 tip `a2156fd7fe09b1cc2ffdc30193df6517016813db` is not
 an ancestor of the reviewed main baseline; this integration does not merge it.
 Codex retains the analytic/physical bridges and main integration.
 
-The remote branch `milestone/formalize-alexander-bfk-inputs` was observed at
-`eddcda42`. Its new work has not been reviewed or merged in this integration
-and is not counted as established main progress. No extra remote branch is
-silently merged merely because it exists.
+The exact Alexander/BFK branch `eddcda42` has been reviewed and its complete
+combined-tree verification passed in C525. All NEW Alexander/BFK proof and
+interface work belongs to another worker; root only integrates delivered
+results. No extra remote branch is silently merged merely because it exists.
 
 Future handoffs should cite the repository URL, a verified base commit,
 repository-relative owned paths, a concrete endpoint and verification gates.

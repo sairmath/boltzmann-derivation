@@ -1,0 +1,78 @@
+[
+  {
+    "module": "AlexanderPhysicalReductionGate",
+    "sha256": "0c955d91ba2b0e2a462141a84235b580d08e34821a7cbe82f46ae182bdc3234a",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderPhysicalReductionGate.olean",
+      "Boltzmann/HardSphere/AlexanderPhysicalReductionGate.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AlexanderSourceComponentGate",
+    "sha256": "7ab36bf41eb00901c0ae29676ddda2345b8e32e7760109e0e441b149270e9d14",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann/HardSphere/AlexanderSourceComponentGate.olean",
+      "Boltzmann/HardSphere/AlexanderSourceComponentGate.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "module": "AxiomAudit",
+    "sha256": "80f6471676b721caca711db31a3a396b7d9f885dfe3113535c6143dd6998d821",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-frontier-qr7p3g2f/AxiomAudit.olean",
+      "scripts/AxiomAudit.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "22a95064f3cde0d7510fa3fbcc93fca794215bfb61696a6d370bfe2b53942eec"
+  },
+  {
+    "module": "Boltzmann",
+    "sha256": "102f13f4a9a6e6ebabe366a4f298f3882ea892d25fe90a393c7c58f5574fca1a",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "--trust=0",
+      "-DwarningAsError=true",
+      "-DautoImplicit=false",
+      "-o",
+      "/private/tmp/boltzmann-alexander-bfk/.lake/build/lib/lean/Boltzmann.olean",
+      "Boltzmann.lean"
+    ],
+    "exit_code": 0,
+    "unchanged": true,
+    "status": "pass",
+    "compiler_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]
