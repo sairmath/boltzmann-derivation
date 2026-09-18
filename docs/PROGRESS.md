@@ -1,5 +1,22 @@
 # Progress log
 
+## C574: Actual terminal-cut star coordinates and real integrals (2026-09-18)
+
+Nine additive modules, 1310 lines, 22 public declarations and six private
+helpers connect C573's independent native cut measure to the SAME original
+star/time observable, exact epsilon factors and the existing full-real
+regular integral. Compact continuous real tests have DERIVED cut-space L1,
+inner AE L1 and a signed free-outer/fixed-inner formula. Only the ORIGINAL
+source is required full by full-source consumers; output fullness is not
+assumed. See [exact scope and evidence](TERMINAL_STAR_REAL_INTEGRALS_C574.md).
+All nine scratch sources strictly passed. Production build (108.954s) and
+all eleven actual-path strict checks (210.551s) completed with exit zero;
+independent source QA and root receipt/standard-axiom QA passed. Final
+unchanged full gates remain required before commit. This is a terminal singleton
+all-C result, not general P8.14, unrestricted Delta or Sections 1--8 closure.
+Next use the existing P7.5 full-source head recursion for the actual physical
+event identification, without a speculative mirrored nonfull construction.
+
 ## C573: Independent native terminal-cut measure composition (2026-09-18)
 
 Nineteen additive modules, 3290 lines, 71 explicit public declarations and

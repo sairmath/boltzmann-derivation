@@ -1,5 +1,24 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C574 (2026-09-18)
+
+Nine additive modules (1310 lines, 22 public and six private declarations)
+now connect the terminal singleton all-C native cut law to literal star/time
+coordinates, exact normalization and the ORIGINAL full-real regular source.
+The existing nonnegative and real associated integral consumers are proved;
+the real compact-test formula derives L1, not assumes it. Fullness is only
+on the original molecule. [Scope and verification](TERMINAL_STAR_REAL_INTEGRALS_C574.md)
+records residual restrictions. Nine scratch checks, production build and
+all eleven actual-path strict checks passed with actual exit zero; source
+and receipt QA passed. Unchanged full gates must pass before checkpoint. Do not claim general
+P8.14, unrestricted Delta, P7.5 or first-eight-section closure.
+
+Paper-directed next frontier: the prescribed physical-event identification
+in (7.16)--(7.13). Existing strict full-source first-head conditional
+recursion and independent residual fibers already cover that induction's
+measure step. P7.5 itself assumes fullness; no mirrored nonfull bottom
+pipeline is required. New Alexander/BFK and Sections 12--15 remain external.
+
 ## Latest operational frontier: C573 (2026-09-18)
 
 Nineteen additive modules, 3290 lines, 71 explicit public declarations and

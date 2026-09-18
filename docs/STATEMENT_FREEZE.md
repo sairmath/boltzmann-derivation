@@ -1,5 +1,18 @@
 # Statement review and freeze ledger
 
+## C574: Literal star/time normalization and original real integral (2026-09-18)
+
+The nine-source manifest TERMINAL_STAR_REAL_INTEGRALS_C574_SHA256.txt freezes
+the terminal singleton all-C specialization, its original fixed-top and
+positivity hypotheses, and its SAME original observable. Full-source
+consumers require original fullness only. Compact-test cut-space and fiber
+integrability are proved, not extra inputs. Six private helpers are excluded
+from both registries; all 22 public declarations occur once. Prior definitions
+and all 3850 production sources are unchanged. [Scope and evidence](TERMINAL_STAR_REAL_INTEGRALS_C574.md)
+records completed scratch, production build and all eleven actual-path
+strict checks with standard-axiom audit; final unchanged full gates remain
+required. General-cut and physical-source dependencies remain explicit.
+
 ## C573: Original source equals independent native cut composition (2026-09-18)
 
 Nineteen additive modules, 3290 lines, 71 explicit public declarations and

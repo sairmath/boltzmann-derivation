@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C574: Proposition 8.14 (8.3)--(8.4), terminal all-C source consumers
+
+Locked printed pages 64--75, with 72--74 reread. Literal star/time cut-chart
+commutation, unchanged epsilon normalization, and free-outer/fixed-inner
+integration connect C573's independent native measures to the existing
+full-real regular associated integrals. Real compact-test L1 and signed
+integration are derived. [Nine-source mapping and exact hypotheses](TERMINAL_STAR_REAL_INTEGRALS_C574.md)
+records the terminal singleton/all-C scope; unrestricted Delta and general
+P8.14 are not established. All nine scratch and eleven production-path strict
+checks passed, as did production build and independent QA; unchanged full
+gates remain required before commit.
+
 ## C573: Definition 8.12 / Proposition 8.14 bounded native composition
 
 Nineteen additive modules, 3290 lines, 71 explicit public declarations and
