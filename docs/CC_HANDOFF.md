@@ -1,5 +1,33 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C554 (2026-09-18)
+
+C553 COMPLETE and PUSHEDbe49d255, tree69938676. Final82159 actual0
+in97.165s; safe mainFF/sairmathpush/exactremote30661 actual0.
+C554 constructs actual inherited-end maps, endpoint layers, all original
+initial links and all implemented core WF fields, plus actual regularity
+from original regularity. Empty ends/root sentinels remain exact; new ends
+use incident physical layers. Actual E-star/fixed carriers have explicit
+original-identity inverses; ordinary native phase/full-real volume, unchanged
+signed clocks and integer epsilon normalization are proved. Bond selection
+homogeneity is derived from actual selected endpoints and original mixed
+class contradiction, not an output separation premise.
+Eight modules1805lines117public/eightprivate; all prototypes strictly passed.
+Independent mathematical reviews passed, all3689prior sources unchanged.
+Production build and all ten actual-path strict checks ACTUALLY passed,
+session95234 exit0: build71.98s/strict183.561s. Source/umbrella logs empty;
+all117new declarations use standard Lean axioms or none. Independent final
+production review and exact source/registry/private/receipt/compiler QA
+passed. Final unchanged full gates remain required before checkpoint.
+See [scope and evidence](OV_GENERAL_CUT_DATA_C554.md).
+Next allocate COMPLETE free/fixed edge components, with all empty ends on
+the free side and original links handled without invented separation.
+Then actual fixed-phase prescription and original full factor/strict-D/
+SAME-Q operator bridges. Singleton-lowest selection needs explicit endpoint
+completion; lowest C external bottom phases are not incoming phases.
+Existing ordinary native-volume equivalence is not singular Delta transport.
+No P8.14/Sections1--8 closure. External ownership/protected main edit stay.
+
 ## Latest operational frontier: C553 (2026-09-18)
 
 C552 COMPLETE and PUSHED2e662b77, tree dcc00fbc. Final68777 actual0

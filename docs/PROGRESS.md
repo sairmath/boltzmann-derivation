@@ -1,5 +1,29 @@
 # Progress log
 
+## C554: Actual general-cut core, regularity and volume (2026-09-18)
+
+Eight additive modules construct complete implemented core well-formedness
+for the actual general cut from original source well-formedness: inherited
+empty ends/root layers and every original initial-link pair are retained.
+Actual target regularity is derived from source regularity, including the
+inherited bottom-free/top-fixed O endpoint. Exact integrated and fixed-edge
+carrier equivalences retain original identities; native full-real volume,
+signed atom clocks and epsilon normalization are preserved. Actual bonds
+do not cross the selected atom boundary; genuine atom-bond components are
+homogeneous. No output certificate or separation hypothesis is supplied.
+117 public declarations, eight private helpers; all eight prototypes passed
+strict compilation and independent reviews. All3689prior sources unchanged.
+Production build and all ten actual-path strict checks ACTUALLY passed,
+session95234 exit0: build71.98s/strict183.561s. Independent final production
+review and exact source/registry/private/receipt/compiler QA passed.
+All117new declarations use standard Lean axioms or none. Source/umbrella
+logs are empty. Final unchanged full gates remain required before checkpoint.
+See [scope and evidence](OV_GENERAL_CUT_DATA_C554.md).
+Complete free/fixed edge-component allocation, prescribed phase anchors,
+whole strict-domain and singular-factor/operator correspondence remain.
+C553 COMPLETE and PUSHEDbe49d255; final82159 actual0 in97.165s,
+safe mainFF/push/exactremote30661 actual0. Do not repeat completed gates.
+
 ## C553: Constructed general-cut paths and acyclicity (2026-09-18)
 
 Ten additive modules construct actual global cut incidence over disjoint

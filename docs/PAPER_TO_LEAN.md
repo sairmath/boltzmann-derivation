@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C554: Definition 8.3 actual core and Lemma 8.5 cut regularity (2026-09-18)
+
+The [117 proved interfaces](OV_GENERAL_CUT_DATA_C554.md) construct actual
+general-cut core data, including inherited/empty endpoint maps, exact source
+layers/root sentinels, all initial-link pairs and derived core WF. Actual
+regularity follows from source regularity using the real inherited or bond
+serial partner, including the reversed lowest-O endpoint pair. No legacy
+abstract port-form identification or target regularity premise is used.
+Definition7.3 integrated/fixed carriers are explicitly classified on this
+actual output; native full-real volume and epsilon factor are exact.
+Actual bond-component selection homogeneity supplies the next allocation
+dependency. Complete25--27/64--74 context and Figures12/13/16 were reviewed.
+Full free/fixed component realization, fixed prescriptions, singular factors,
+whole strict D and ordered Proposition8.14 operators remain separate.
+
 ## C553: Definition 8.3 actual global incidence and paths (2026-09-18)
 
 The [108 proved interfaces](OV_GENERAL_CUT_PATHS_C553.md) assemble the

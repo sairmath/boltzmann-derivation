@@ -1,5 +1,25 @@
 # Statement review and freeze ledger
 
+## C554: Actual general-cut data and variable carriers (2026-09-18)
+
+The [eight-source manifest](OV_GENERAL_CUT_DATA_C554_SHA256.txt) freezes
+117 public declarations, excluding eight private helpers.
+The [proof record](OV_GENERAL_CUT_DATA_C554.md) preserves original inherited
+and empty ends, root sentinels, source atom layers and every original link.
+Actual output core WF and regularity are constructed from source inputs;
+no output certificate is postulated. Exact E-star/fixed carriers precede
+cardinality consequences, native volume and integer epsilon normalization.
+Actual bond-component selection homogeneity is proved.
+All eight prototypes strictly passed and independent mathematical reviews
+passed; all3689prior sources unchanged. Production build and all ten
+actual-path strict checks ACTUALLY passed, session95234 exit0:
+build71.98s/strict183.561s. All117new declarations use standard Lean axioms
+or none; source/umbrella logs are empty. Independent final production
+review and exact source/registry/private/receipt/compiler QA passed.
+Final unchanged full gates remain required before checkpoint.
+Complete edge-component outputs, endpoint-exact prescriptions and original
+singular factors/strict domain/ordered operator correspondence remain.
+
 ## C553: Actual global cut incidence and connected paths (2026-09-18)
 
 The [ten-source manifest](OV_GENERAL_CUT_PATHS_C553_SHA256.txt) freezes
