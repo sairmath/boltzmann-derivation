@@ -1,5 +1,20 @@
 # Progress log
 
+## C532: Actual O-deletion regular integral domination (2026-09-17)
+
+Three new modules prove actual raw-fiber and joint-measure domination
+under one O-deletion, its exact original full-real associated integral/L1
+consumers, and iteration along the genuine all-O deletion trace. Target
+regularity, target fullness, intermediate choices and strict time-domain
+membership are derived. The original integer epsilon factor is unchanged.
+Twenty public declarations; no previous source is modified. See
+[proof and precise scope](O_DELETION_REGULAR_DOMINATION_C532.md).
+All prototypes and fresh production build/source/umbrella/audit checks
+ACTUALLY passed, session 18733 exit zero. Final unchanged full gates
+precede the local checkpoint; verification receipts are in the proof record.
+The regular-only and target-observable-pullback boundaries remain explicit;
+unrestricted Delta, literal-Q transport and full P8.13 are not claimed.
+
 ## C531: Actual component events and first-layer source L1 (2026-09-17)
 
 Three new modules prove exact actual component-event correspondence,

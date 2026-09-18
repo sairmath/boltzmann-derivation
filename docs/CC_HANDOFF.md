@@ -5,7 +5,22 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C531 (2026-09-17)
+## Current operational frontier: C532 (2026-09-17)
+
+Actual one-step regular fiber/joint domination, original full-real integral
+and L1 consumers, and actual all-O sequence domination are proved in three
+strictly checked prototypes. Twenty declarations preserve actual carriers,
+the whole strict D and the exact epsilon factor. See
+[scope and verification](O_DELETION_REGULAR_DOMINATION_C532.md).
+Fresh production build, all source strict checks, umbrella and audit
+ACTUALLY passed in session 18733. Final unchanged full gates precede
+the checkpoint. Next derive
+literal initial-link/shifted-density weight transport or resume independent
+physical prescription work. No unrestricted P8.13 or arbitrary source-Q
+descent is asserted. Continuous Section 1--8 work remains authorized; no
+new push is authorized and external proof ownership is unchanged.
+
+### Completed predecessor C531
 
 The user asks to advance the remaining Section 1--8 closure chain. C531
 adds exact actual Definition-5.14 bottom-event correspondence, its restricted

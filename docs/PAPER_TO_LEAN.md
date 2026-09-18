@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C532: Proposition 8.13 regular measure comparison (2026-09-17)
+
+The [twenty proved interfaces](O_DELETION_REGULAR_DOMINATION_C532.md) derive
+actual one-O raw/joint pushforward domination, whole strict-D restriction,
+and original full-real regular lower/real integral comparisons with the
+unchanged epsilon factor. Target L1 yields source L1. The existing actual
+all-O sequence now gives iterated joint domination with constructed
+intermediate choices, covering the deletion stage of Definition 8.10.
+These are regular-only all-bottom measures and exact target-observable
+pullbacks, not unrestricted P8.13, fixed-end disintegration or cutting P8.14.
+
 ## C531: Actual component events and normalized initial (7.8) (2026-09-17)
 
 Definition 5.14's actual component partition and whole (7.5) regular

@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C532: Actual regular O-deletion domination (2026-09-17)
+
+The [three-source manifest](O_DELETION_REGULAR_DOMINATION_C532_SHA256.txt)
+freezes twenty public declarations. The [proof record](O_DELETION_REGULAR_DOMINATION_C532.md)
+specifies raw/joint/full-real carriers, actual state transport, both whole
+strict domains and exact integer epsilon normalization. Core domination
+needs no fullness or positivity; full-real consumers retain source fullness
+and derive target fullness. Signed L1 is derived from target L1, and the
+real inequality uses its explicit positive-epsilon/nonnegative conditions.
+No arbitrary source-Q descent, unrestricted Delta or full P8.13 is asserted.
+All three prototypes and fresh actual-path production/source/umbrella/audit
+checks passed, actual session 18733 exit zero on strict index
+`5869d8e167221ae63aa51dad4e29073a3178d7fa`. Exact receipts are in the proof
+record. Final unchanged full gates precede the local checkpoint.
+
 ## C531: Exact component-event volume and normalized initial layer (2026-09-17)
 
 The [three-source manifest](REGULAR_BOTTOM_EVENTS_C531_SHA256.txt) freezes
