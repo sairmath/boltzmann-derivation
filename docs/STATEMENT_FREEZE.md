@@ -54214,3 +54214,43 @@ consumer adapters. Source and remaining premise table:
 | [Section11ClosedPrefixConsumers](../Boltzmann/Molecule/Section10/Section11ClosedPrefixConsumers.lean) | `14613d181a3c8b06c7d1b25a5823dc6a2797f3278d4f490d4f1a40ea11cf56ed` |
 | [Section11Consumers](../Boltzmann/Molecule/Section10/Section11Consumers.lean) | `562d7c0a8abbdd2174c6efbb09ba3964859db3a7f59e8c5193a37d0ae226cacd` |
 | [Section12Consumers](../Boltzmann/Molecule/Section10/Section12Consumers.lean) | `1b9ee82fd03f630dd85e563990d5d4c214488b54c2a9168191843006c4f47e26` |
+
+
+## Section 10 continuation source snapshot after C530
+
+Continuation baseline: `db0725dfe65dac60fd4118f74b170005b3e2e0ab`.
+The exact scope, original-source mapping and final verification receipts
+are in [SECTION10_CONTINUATION.md](SECTION10_CONTINUATION.md).
+The frozen sources below have each passed strict compilation at trust
+zero, warnings as errors and autoImplicit false, with no proof-resource
+overrides. Complete verification is a separate receipt in that document.
+No previous production source, core definition, Lake configuration or
+dependency manifest is changed.
+
+| New production source | SHA-256 |
+|---|---|
+| [Section10NaturalCapInitialLinks](../Boltzmann/Estimates/Section10NaturalCapInitialLinks.lean) | `f1a0f7268c04634de79fc98dfce5779d5e24fee194767cd84ae405221b143c73` |
+| [Section10NaturalCapSize](../Boltzmann/Estimates/Section10NaturalCapSize.lean) | `b8d80e08ffe160e298fce0be0ec0c966d025328e58b94252484d53c81df785ed` |
+| [Section10RealScaleInitialLinks](../Boltzmann/Estimates/Section10RealScaleInitialLinks.lean) | `549901c40644848a0c77c7afd0a74f22ed5bcee682726c236aca95b9bdf4bfaa` |
+| [Section10RealScaleSize](../Boltzmann/Estimates/Section10RealScaleSize.lean) | `0e2afe65b3c000b86cbd819a7c4ca04fe821449266ce22c7d1097c1892ea8f82` |
+| [ErrorTopSourceBounds](../Boltzmann/Molecule/Section10/ErrorTopSourceBounds.lean) | `4b3798b91f952d44437ca9e7209229b01c9058dfa694ad140ab4c125b3928c02` |
+| [ErrorTopSourceRetained](../Boltzmann/Molecule/Section10/ErrorTopSourceRetained.lean) | `8c20bc9776dba46ae6c8018c1b628bd327514b6fab5fd9183962a2c9b33355ac` |
+| [ExactCycleMaximalSegments](../Boltzmann/Molecule/Section10/ExactCycleMaximalSegments.lean) | `a5ac3a62d8d201c895dde752d1efb958f8baf7551b3227b56fe5f69285ac8550` |
+| [ExactCycleSegmentCarriers](../Boltzmann/Molecule/Section10/ExactCycleSegmentCarriers.lean) | `0e8e2050143e63e983c3a20846be09c933861f0764b84bd42788aa88e53e7a0d` |
+| [ExactCycleSkeletonBlocks](../Boltzmann/Molecule/Section10/ExactCycleSkeletonBlocks.lean) | `ef6ad995f2c8ff4b4a30962488708a583471961e046d6fad40cf974ba518bd25` |
+| [FixedCutFullComponents](../Boltzmann/Molecule/Section10/FixedCutFullComponents.lean) | `0cdcf3c1a55d6d809a1bd7e89403eaa4e2faeb4bac55e8c56b9f182bca2b87c4` |
+| [FixedCutOvPropagation](../Boltzmann/Molecule/Section10/FixedCutOvPropagation.lean) | `2b1c4fc824c8617a5632535605ce4c4eed8729a0ec3f9884857cbe32a0f52fc3` |
+| [FixedCutToyAdapter](../Boltzmann/Molecule/Section10/FixedCutToyAdapter.lean) | `55e84d7bf5522de2ae7118705243ea7cddf706e2ad81b7b7a447dc9996c5f712` |
+| [InitialLinkRho](../Boltzmann/Molecule/Section10/InitialLinkRho.lean) | `bb1812e772f8fde7d1dc40776684b8b49451c9f6d7fe3696f85f97e96b297f7d` |
+| [PhysicalNoTwoAE](../Boltzmann/Molecule/Section10/PhysicalNoTwoAE.lean) | `35290a17ab06ffee364f02d9286c71f9799791d877e6c0ac23d573811810ef9e` |
+| [PhysicalNoTwoGeometry](../Boltzmann/Molecule/Section10/PhysicalNoTwoGeometry.lean) | `59d5da21f8772d01532cc3b2f2c2db98453cc5520910d43d791ee3f7f37ab496` |
+| [PhysicalNoTwoHistory](../Boltzmann/Molecule/Section10/PhysicalNoTwoHistory.lean) | `8ea9b86830dd40b07d36c750fe3f9f244a175b82f6f9866410f961da5e59c5d6` |
+| [PhysicalNoTwoIncidence](../Boltzmann/Molecule/Section10/PhysicalNoTwoIncidence.lean) | `b6267260784e96d4021c4143d10804d2be13dafe971bd9be619729081f42eda6` |
+| [PhysicalNoTwoMeasure](../Boltzmann/Molecule/Section10/PhysicalNoTwoMeasure.lean) | `240d9f38c032b97d6f3bab13a4d786959d2811342f835ef6292a4c920401f58f` |
+| [PhysicalNoTwoRegular](../Boltzmann/Molecule/Section10/PhysicalNoTwoRegular.lean) | `f49eba921e648cac17c315fb05f5f0b38bb915270675157bd3c22d06aca6c4d1` |
+| [RealScaleBounds](../Boltzmann/Molecule/Section10/RealScaleBounds.lean) | `8acfdd61ba3d727e38c5ba31b061dc51ce7e3b3b88a2e0ddf6074b1d44570368` |
+| [RealScaleSource](../Boltzmann/Molecule/Section10/RealScaleSource.lean) | `58e44315cd66eaf997ece24b189978e2142328a2a92bd2287fd60d8bd5ee3693` |
+| [RemainingCarriers](../Boltzmann/Molecule/Section10/RemainingCarriers.lean) | `f1acb0d70015677a6a4f620573fa06ca8bb09ebb7d5e3e59fbcececf7def690f` |
+| [Section12MeasureConsumers](../Boltzmann/Molecule/Section10/Section12MeasureConsumers.lean) | `5de0dab256418cc92aa16821642642b2f0b02fe3b81a375028d526cc672c37ec` |
+| [Section12PhysicalConsumers](../Boltzmann/Molecule/Section10/Section12PhysicalConsumers.lean) | `9a9b9a4c405a4039473a77ea2ff0a096d1e96ea9c796320c51efcd9365a99e6f` |
+| [SegmentEventTimes](../Boltzmann/Molecule/Section10/SegmentEventTimes.lean) | `65d7c758b3abbe83b1a3c8d9888b9e2d06bbea911fcbae6b11f09ede16b65452` |

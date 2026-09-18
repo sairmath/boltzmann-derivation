@@ -385,3 +385,24 @@ The source DAG is acyclic only if the following distinctions are preserved:
 6. Definitions of good, normal, bad, degeneracy, and operation syntax must be
    in low-level syntax modules. Their analytic estimates must not be imported
    by the pure cutting implementation.
+
+
+## Section 10 continuation source map (2026-09-17)
+
+The precise scope and declaration inventory are in
+[SECTION10_CONTINUATION.md](SECTION10_CONTINUATION.md).
+
+| Source statement | New constructive interface | Boundary |
+|---|---|---|
+| Equation (1.32), p14; P7.2 size argument, p63; P10.4(1), p96 | Literal real scales, ceiling-after-evaluation inclusion, original atom/line/total size and actual rho bounds | Regular source clauses; fixed dimension/layers and explicit Gamma-smallness; no total enumeration |
+| P10.1 and R10.2, pp95--96 | Uniform original-factor finite-sum majorant and candidate count from derived H0/rho bounds | Threshold before all molecules and positions; original boundary conventions |
+| P10.4(2) and footnote 11, pp96--97 | Actual regular-reduction NoTwo; uniform bottom-AE version; actual regular-measure zero contribution for violations | Euclidean physical realization or actual integral relevance, not arbitrary bare membership |
+| P10.4(3), pp96--97 | Exact disjoint maximal-segment partition of the literal cycle, existing layer C-skeleton bonds, original C-endpoints in one actual anchor cluster | Common exact forest clause; regular and error, including error top |
+| D5.7(3b), p41; D5.11, p48; error reconstruction after (5.95), p59; P10.4(4), pp96--97 | Complete exact-cluster transport and actual retained Case 2 top bounds | General multi-layer source-to-cut construction remains open |
+| P12.2(1), pp127--128 | Existing reachable-UP piece shapes, with NoTwo derived physically or a zero-contribution alternative | Fullness and actual execution inputs remain |
+| R10.6, pp98--99; D8.3 and R8.6, pp68--70 | General O-aware fixed-port propagation, literal surviving-bond reader, full-component equality and new-component fixed-port witness; actual C-output adapter | General O standalone assembly remains a Section 8 dependency; original empty ends go to free output |
+| R10.7, p99 | Reachable remaining-set inclusion, permanent exclusion, disjoint valid-run cuts, original-identity final atom equivalence for actual recursive executor | Existing UpInvariant for disjoint cuts; actual execution supplied; no cross-side degree equality |
+
+The final [sentence-level checklist](SECTION10_SOURCE_CHECKLIST.md) also
+records the reused exact occurrence/root interfaces and the external
+Definition 12.8 thin-layer boundary.
