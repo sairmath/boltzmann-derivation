@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C535: Actual isomorphism and literal-integral equality (2026-09-17)
+
+The [six-source manifest](CARRIER_ISO_LITERAL_INTEGRAL_C535_SHA256.txt)
+freezes thirty-one public declarations and excludes two private helpers.
+The [proof record](CARRIER_ISO_LITERAL_INTEGRAL_C535.md) fixes all-edge
+states, actual end/line/physical maps, whole D, both link boundary values,
+printed minus shifts and the original E-star integer exponent.
+Target factor and fullness are constructed; source L1 supplies target L1
+before real integration. Prototypes and fresh actual-path production build,
+six source checks, umbrella and audit ACTUALLY passed, session52571 exit0.
+The proof record freezes the strict index, compiler environment and exact
+command/log receipts. Final unchanged full gates precede the checkpoint.
+This is regular-only all-bottom representation independence, not
+unrestricted Delta, fixed-end correspondence or full Proposition 7.5.
+
 ## C534: Actual complete-deletion literal-Q normalization (2026-09-17)
 
 The [five-source manifest](ALL_O_LITERAL_NORMALIZATION_C534_SHA256.txt)

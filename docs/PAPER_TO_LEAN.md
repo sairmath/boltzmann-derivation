@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C535: Exact representation bridge for (3.9) and (7.5)--(7.8) (2026-09-17)
+
+The [thirty-one interfaces](CARRIER_ISO_LITERAL_INTEGRAL_C535.md) construct
+the genuine incidence/molecule isomorphism charts, preserve complete regular
+equations and the whole original D, and prove exact event-volume transport.
+Original normalized physical names, actual link factors and minus-shifted
+weights give L1 equivalence and lower/real literal-integral equality.
+The E-star exponent bridge retains arbitrary fixed ends and needs no
+fullness. Full-real consumers keep the original source fullness.
+This is the regular-only original-carrier bridge, not physical acceptance,
+unrestricted Delta, arbitrary fixed-end operators or a numbered closure.
+
 ## C534: Definitions 3.11/8.10 actual literal-Q normalization (2026-09-17)
 
 The [twenty-three new interfaces](ALL_O_LITERAL_NORMALIZATION_C534.md)

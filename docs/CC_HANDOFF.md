@@ -5,7 +5,26 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C534 (2026-09-17)
+## Current operational frontier: C535 (2026-09-17)
+
+Exact carrier isomorphism now preserves complete regular contacts, whole D,
+actual initial-link values, original shifts and E-star normalization.
+Actual event-volume equality yields original literal-Q L1 equivalence and
+lower/real associated-integral equality. Six additive modules and thirty-one
+public declarations; all prototypes and fresh production build plus six
+actual sources, umbrella and audit strictly passed, session52571 exit0.
+Final unchanged full gates precede the checkpoint. See
+[proof record and scope](CARRIER_ISO_LITERAL_INTEGRAL_C535.md).
+Next construct actual all-O terminal-choice coherence from the already
+proved global confluence; do not assume endpoint/factor alignment.
+Retain regular-only boundaries and external ownership; no push authorized.
+
+C534 is complete on main ac9d33f5 with final full29613 actual exit0,
+198.737 seconds and log SHA256
+e4728adf4b3e4ca91453d1e2d1195fc19be12552e9e471d22836a5b2a9ed44b2.
+Its exact final-tree receipt is in the commit body. Do not rerun it.
+
+### Completed predecessor C534
 
 The genuine complete O-deletion now transports the actual literal (7.8)
 input: complete initial-link relation, original shifts and bottom weight,

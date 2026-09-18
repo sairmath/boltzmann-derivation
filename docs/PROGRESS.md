@@ -1,5 +1,22 @@
 # Progress log
 
+## C535: Exact literal-integral carrier isomorphism (2026-09-17)
+
+Six modules construct original state/bottom/physical charts and genuine
+target link factors. Complete regular contacts and whole strict D give
+exact event-volume equality. Original shifts, boundary choices and E-star
+normalization yield literal-Q L1 equivalence and lower/real integral
+equality. Thirty-one public declarations, two excluded private helpers;
+no earlier production source changes. See [scope and verification](CARRIER_ISO_LITERAL_INTEGRAL_C535.md).
+All six prototypes and fresh production build plus eight actual-path
+source/umbrella/audit strict checks ACTUALLY passed, session52571 exit0.
+Final unchanged full gates precede the checkpoint; precise source,
+compiler, registry and command/log receipts are in the proof record.
+C534 is complete on local main ac9d33f5, final full29613 exit0 in198.737s;
+its commit contains the full final-index receipt. Do not rerun it.
+Next remove actual all-O terminal-choice dependence. Regular-only scope,
+external ownership and no-new-push boundary remain. Sections 1--8 are open.
+
 ## C534: Actual all-O literal-Q normalization (2026-09-17)
 
 Five modules derive actual terminal physical/bottom charts, the complete
