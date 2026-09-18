@@ -1,5 +1,43 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C571 (2026-09-18)
+
+Nine additive modules, 1453 lines, 68 public declarations and two private
+helpers. The literal complementary phase/time carrier and its independent
+causal source are constructed before the decoder comparison. Its exact
+pushforward is the existing reduced prefix, and the converse projection
+is proved. The same original regular joint and every raw bottom fiber are
+represented with the original clock block, original bottom volume, and
+both existing inverse charts. Original consumed bond equations also hold
+pointwise for every compressed input and any restored signed clocks.
+See [scope and evidence](OV_CONSUMED_BRANCH_COMPRESSION_C571.md).
+
+Production build and all eleven actual-path strict checks completed with exit
+zero on intended source tree `e14bd52983b18865240596e9c822b927c06d6981`.
+The build took 58.882 seconds and the serial strict batch 200.758 seconds.
+All nine new sources, the umbrella, and the complete audit were checked with
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+The 68 new public declarations use only standard Lean axioms; the two private
+helpers are excluded from both registries. Independent exact-promotion,
+registry, source-preservation and scope review passed, as did root receipt QA.
+The strict-results SHA256 is
+`6df360e29b783c168889aed87ab32b7e70878110d2c6cb732a1c009be1e19451`.
+Final unchanged full verification is run on the stable intended index before
+commit; its durable receipt is
+`tmp/c571-consumed-branch-compression-full-final/completion.json`.
+A running or queued gate is not treated as completion or synchronization.
+
+The remaining source is contact-dependent and correlated. Native cut-star
+marginal equality, classwise singular composition and general mixed fixed
+ends remain; the pointwise diagonal alone does not identify a cut measure.
+No unrestricted Delta, P7.5, P8.14 or first-eight-section closure is claimed.
+All new BFK and Sections 12--15 work remains externally owned.
+
+C570 complete/pushed39c0f2ee; full87216 and safe push/readback74565 actually0.
+Main's protected parallel edit remains untouched. Future cut-source work
+must retain true C/unselected-O laws and once-per-original-atom clock flux.
+
+
 ## Latest operational frontier: C570 (2026-09-18)
 
 C569 COMPLETE and PUSHED941c07fb0bff9f63bb4357b505a1411da17cfa62.

@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C571: Actual consumed branches, source image and original bond recovery
+
+Locked printed64--75: Definition7.3/(7.3)--(7.4), Definition8.12,
+Proposition8.14/(8.5)--(8.6), Remark8.15. The full context was reread.
+[Proof scope and evidence](OV_CONSUMED_BRANCH_COMPRESSION_C571.md):
+independent literal-complement source, exact decoder image, original regular
+joint and raw-fiber SAME-Q clock-block identities, and pointwise original
+consumed bond equations after both existing inverse charts.
+No native cut-root marginal or independent cut-measure comparison is
+inferred from support or vector-only normalization. Full P8.14 remains open.
+
+
 ## C570: Finite original O-clock source reconstruction
 
 Source: locked printed64--75, Definition7.3/(7.3)--(7.4), Proposition7.5
