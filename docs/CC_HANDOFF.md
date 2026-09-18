@@ -1,5 +1,34 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C568 (2026-09-18)
+
+C567 COMPLETE and PUSHEDbbbe58cd9ec426ce72fa5e67f499624d7e842929.
+Final unchangedfull86520 actual0 99.794s; FF/push/readback21702 actual0.
+C568 closes the opposite actual terminal complementary branch, preserving
+the ORIGINAL ordered output pair and full prior history. Six modules934lines,
+29public/3private; all3783previous sources unchanged.
+See [scope and evidence](OV_FIXED_FIRST_TOP_TERMINAL_SURFACE_C568.md).
+Production runner17218 ACTUALLY completed: build exit 0 in102.151s,
+then all eight actual-path strict checks exit 0 in153.283s (six sources,
+umbrella and audit), on tree
+`2f178c2446eaf536cfdc727a65d5ffee2066b7b2`.
+Strict results SHA256:
+`d5bc64a0bd5e187df881e5993afee63e93b21dec19388acde897452e2feb585c`;
+environment SHA256:
+`e21c42957c83534fe5bd0a9d70435eecf1b783bd6ff1563e13ae1eadfc793ead`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+
+Next genuine dependency: independently construct the class-wise correlated
+singular law and prove equality with the existing schedule-grouped source,
+including all dependent C/radial/unconsumed-O arguments and ONCE flux.
+Do not infer original top complement membership from fresh output free ends.
+Vector-only measure gluing and actual source support are insufficient.
+Mixed fixed-bottom/top, unrestricted Delta and physical acceptance remain.
+No P7.5/P8.14 closure; new BFK and Sections12--15 stay external.
+
 ## Latest operational frontier: C567 (2026-09-18)
 
 C566 COMPLETE and PUSHED8d8ef5f2d9818616388f736f6d5d831e78a593d2.

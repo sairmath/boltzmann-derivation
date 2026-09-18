@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C568: Definition7.3 original first-top surface branch (2026-09-18)
+
+The [proof record](OV_FIXED_FIRST_TOP_TERMINAL_SURFACE_C568.md) gives the opposite genuine
+terminal complement branch of the actual Definition7.3/(7.15) source.
+Original first top is anchored and second original complementary phase is
+integrated; the original actual presentation and ordered atom output are
+unchanged. SAME complete fixed/top/raw tests and all preceding histories
+are retained; every actual prior fiber preserves the supplied fixed tuple.
+Complete printed64--67/68--75 context was reviewed.
+Definition8.3/8.12 fresh output free ends do not imply original global-top
+complement membership. Full correlated singular class rearrangement and
+general mixed fixed ends (Remark8.15) remain; no P7.5/P8.14 closure.
+
 ## C567: Definition7.3 terminal surface at original fixed top ends (2026-09-18)
 
 The [proof record](OV_RETAINED_FIXED_TOP_TERMINAL_SURFACE_C567.md) connects

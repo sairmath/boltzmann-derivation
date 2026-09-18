@@ -1,5 +1,33 @@
 # Progress log
 
+## C568: Original first-top anchored terminal surface (2026-09-18)
+
+Six additive modules,934lines29public/3private. Exact reverse-live owner
+enumeration covariance preserves the original presentation and stored pair.
+The existing terminal chart transports the full real backward source.
+The genuine original SECOND complementary top is integrated while FIRST
+is anchored; retainedFixedTopKernel and original joint source use SAME
+joint fixed/top/raw Q. Each actual preceding fiber preserves ALL original
+fixed top phases. See [scope and evidence](OV_FIXED_FIRST_TOP_TERMINAL_SURFACE_C568.md).
+Production runner17218 ACTUALLY completed: build exit 0 in102.151s,
+then all eight actual-path strict checks exit 0 in153.283s (six sources,
+umbrella and audit), on tree
+`2f178c2446eaf536cfdc727a65d5ffee2066b7b2`.
+Strict results SHA256:
+`d5bc64a0bd5e187df881e5993afee63e93b21dec19388acde897452e2feb585c`;
+environment SHA256:
+`e21c42957c83534fe5bd0a9d70435eecf1b783bd6ff1563e13ae1eadfc793ead`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+
+Arbitrary cuts supply NEW free output ends, not original complementary tops.
+Next: complete correlated singular schedule-to-class transport, not further
+slot wrappers. All-fixed/mixed ends, unrestricted Delta and physical
+acceptance remain. No P7.5/P8.14/first-eight closure.
+C567 complete/pushedbbbe58cd; finalfull86520 and push21702 actual0.
+
 ## C567: Actual original fixed-top terminal surface integral (2026-09-18)
 
 Six additive modules,1224lines56public/9private. Actual terminal outgoing

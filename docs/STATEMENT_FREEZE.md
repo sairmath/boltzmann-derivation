@@ -1,5 +1,34 @@
 # Statement review and freeze ledger
 
+## C568: Original first anchor, second native complement (2026-09-18)
+
+The [six-source manifest](OV_FIXED_FIRST_TOP_TERMINAL_SURFACE_C568_SHA256.txt)
+freezes29public declarations; three private helpers are excluded.
+The terminal C and actual SECOND original global top complement premises
+remain explicit. A reversed owner enumeration does not change the actual
+atom presentation, stored original pair, physical labels or signed time.
+SAME joint tests retain full history and all fixed inputs; native split
+coefficient is one, original radial law and flux appear once.
+All coordinate/readback results retain arbitrary radius/dimension;
+surface comparison keeps positive radius/dimension.
+See [scope and evidence](OV_FIXED_FIRST_TOP_TERMINAL_SURFACE_C568.md).
+Production runner17218 ACTUALLY completed: build exit 0 in102.151s,
+then all eight actual-path strict checks exit 0 in153.283s (six sources,
+umbrella and audit), on tree
+`2f178c2446eaf536cfdc727a65d5ffee2066b7b2`.
+Strict results SHA256:
+`d5bc64a0bd5e187df881e5993afee63e93b21dec19388acde897452e2feb585c`;
+environment SHA256:
+`e21c42957c83534fe5bd0a9d70435eecf1b783bd6ff1563e13ae1eadfc793ead`.
+Exact source/registry/environment and independent promotion/documentation
+QA passed. New declarations use only standard Lean axioms. Final unchanged
+full verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+
+No independent singular marginal, original-free-end inference, ambient-AE
+restriction, general mixed fixed-end law or full P8.14 is asserted.
+C567 finalfull86520/push21702 actual0.
+
 ## C567: Actual terminal raw source and original fixed tuple (2026-09-18)
 
 The [six-source manifest](OV_RETAINED_FIXED_TOP_TERMINAL_SURFACE_C567_SHA256.txt)
