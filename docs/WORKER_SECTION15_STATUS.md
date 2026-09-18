@@ -4,14 +4,19 @@ Repository: `sairmath/boltzmann-derivation`.
 Branch: `worker/section15-error-cutting`.
 Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
 
-Delivery status (2026-09-17 local date): the eighth frozen checkpoint adds
-50 strictly compiled modules and 112 audited public declarations after
-`111e12508ef3f686c43ed56cff61d96f9d833ed5`. The worker inventory is now
-374 modules and 2059 registered declarations. Its complete new-surface
-audit and full-repository verification passed. The checkpoint was pushed
-as `2a4f0c1e46e6b747d05955992f2dbf7098b4432b` using `ianlovecode` for
-author, committer and SSH delivery. This is not full Section 15 closure.
-Older receipts retain their own historical verification scope.
+Delivery status (2026-09-17 local date): the ninth frozen checkpoint adds
+12 strictly compiled modules and 37 audited public declarations after
+the fully verified eighth checkpoint
+`2a4f0c1e46e6b747d05955992f2dbf7098b4432b` and its receipt commit
+`ddd7de8e`. The worker inventory is now 386 modules and 2096 registered
+declarations. The new complete finite cutting family applies to the
+original literal equation-(7.8) input and derives its support time order,
+measurability and original logarithmic-domain bound. The same prescribed
+reduction now derives NoTwo pointwise. The new full-repository gate is
+pending; the previous full-gate receipt does not certify this continuation.
+Author, committer and SSH delivery remain `ianlovecode`. Fullness, native
+connectivity and the exact original truncation-source realization remain
+internal qualifications, so this is not full Section 15 closure.
 
 The sixth continuation is now source-frozen: 58 new modules and 258 new
 registered public declarations, bringing the worker inventory to 318 modules
@@ -84,6 +89,22 @@ NoTwo structural hypotheses. Outside that context, the two-bond construction
 is a raw multigraph extension, not silently the original source definition.
 
 ## Source mapping: established components
+
+### Ninth continuation: all-case source construction and exact finite splitting
+
+The new all-case endpoints construct their final cases, rather than taking
+an algorithm alternative or native gain as an input. The original source
+qualifications below are not renamed as Proposition 15.1 itself.
+
+| Source | Modules | Exact scope |
+|---|---|---|
+| Proposition 15.1, common actual conclusion | `Cutting/Section15NativeCellGain` | Names the actual tree/inventory/reader/classification/weighted-gain conclusion and derives it for the existing primitive source construction. The name is a conclusion, not an external input. Every retained output has no empty ends. |
+| Proposition 15.1, six selected side/threshold branches | `Cutting/Section15FinalNativeSelection` | An actual entry of the original closure-growth chain supplies its connected nonempty transversal and exact original scale. Dispatches both sides to the corresponding TRANS, MAINTR Option 1 or selectively repaired Option 2 construction on the same original combined support. The upper activation uses TRANSDN as fixed by Definition 15.5. |
+| Proposition 15.1, same-E long/crossing alternatives | `Cutting/Section15FinalNativeSource` | Constructs all branches from the actual original source growth. The long case retains the genuine `D <= steps.length` witness; crossing uses the same original physical trajectory, particle labels and event realization in Proposition 15.2. The gamma wrapper derives the growth chain, atom-bond connectivity and nonemptiness from native connectivity and the original gamma/rank window. No final case, tree, classification or count is supplied. |
+| Definitions 8.8--8.9; Proposition 15.1, exact finite subcases | `Cutting/Section15FinalCellPartition`, `Section15FinalCellPartitionInput`, `Section15FinalCellPartitionBudget`, `Section15FinalCellPartitionDisjoint` | Literal indicator pieces sum exactly to the unchanged original Q. Their supports are exact intersections with the original combined cells; the integrated-carrier full reader preserves that identity and parent-time order. Cells and supports are pairwise disjoint, supports cover the original support, and the constant-one instance gives a partition of unity. The finite family has the original exponential/logarithmic form with base `2^82` and the unchanged real `Cstar`; the original parameter record supplies the logarithmic-domain bound. |
+| Proposition 10.4(2); Proposition 15.1, prescribed source qualification | `Section15PhysicalNoTwoPrescribed`, `Cutting/Section15FinalNativeSourcePhysical` | The same prescribed terminal trajectory and actual original event incidences prove NoTwo pointwise through the two-contact/strict incoming-jump contradiction. The source wrapper derives NoTwo and the canonical orientation; neither is a new assumption. Fullness and native connectivity are not inferred from an arbitrary prefix view. |
+| Proposition 15.1, complete qualified finite family | `Cutting/Section15FinalNativePartition` | Constructs simultaneously one genuine cutting tree and its identical qualified native inventory for every literal integrated-Q subcase. Proves exact input reconstruction, partition unity, disjoint supports, exact support union, measurability, the printed subcase-budget form, complete native Good/Normal/Bad classification and the original weighted count inequality. NoTwo and orientation are derived. Fullness, physical same-E realization, native connectivity, time order for arbitrary Q and the original large-gamma window remain explicit. The named finite-family predicate is solely this expanded conclusion, never an assumed input. |
+| Equations (7.5)--(7.8); Proposition 15.1, original input client | `Cutting/Section15FinalInputTimeOrder`, `Section15FinalLiteralInputPartition` | The original strict time-domain support survives its exact real-time zero extension pointwise. The literal printed-minus equation-(7.8) client constructs the complete finite family, deriving support order and measurability from that actual input, first-layer positivity from the prescribed reduction, and the logarithmic-domain condition from the original parameter record. It retains every original density and initial-link factor. It does not replace the physical truncation error or assert the exact-root (3.20) bridge. |
 
 ### Eighth continuation: actual native gain in both directions
 
@@ -308,8 +329,11 @@ theorems that can be freely postulated:
    branch now likewise constructs its real repaired tree, complete native
    classification and original weighted gain. Both TRANS and both Option-2
    branches now also construct actual chronological repair, classification
-   and original native gain. The all-case finite-subcase assembly and its
-   exact physical source application are not yet closed.
+   and original native gain. The ninth continuation constructs the
+   all-case finite-subcase assembly on the same original integrated Q
+   under the explicit physical/source qualifications. Deriving these
+   qualifications for every required original source term, and closing
+   the unrestricted printed proposition, remain internal work.
 7. Complete cutting-output accounting must include retained residuals and
    empty edges/links. For completed TRANS and Option 1, the new residual
    modules prove emptiness of the actual native component carriers, not
@@ -351,6 +375,15 @@ qualified MAINTR native trees is proved here. Obtaining the initial physical
 reduction on the final source carrier is internal work, not another external
 input.
 
+The ninth continuation additionally proves NoTwo directly for the prescribed
+reduction used by the same-E final source wrapper. Thus NoTwo is no longer
+an independent premise on that qualified path. Likewise the concrete
+literal equation-(7.8) client now derives support time order directly from
+the original strict-domain indicator; it remains a premise only for the
+generic arbitrary-Q client. Neither fact supplies the missing original
+truncation-history-to-top-component realization, its shifted physical
+clock, spectator-root deletion identity, or exact-root-fiber transport.
+
 ## Unclosed quantitative targets, with the printed constants
 
 These distinguish source targets from their qualified proved endpoints;
@@ -376,8 +409,12 @@ The original threshold recursion is
 `D = K_1 = (60*d)^(60*d)` and
 `K_(j+1) = (60*d * G((60*d*K_j)^(60*d)))^(60*d)`, with
 `Gamma > (60*d)^(60*d) * K_D`.
-The proved graph-growth chain alone establishes none of these operation,
-subcase, support or physical-goodness conclusions.
+The graph-growth chain alone establishes none of these operation,
+subcase, support or physical-goodness conclusions. The ninth continuation
+composes it with actual same-E collision bounds and the proved native
+executors to construct the complete qualified finite family; it does not
+derive its source-realization or fullness qualifications from the printed
+unrestricted structural hypotheses.
 
 ## Exact (3.20) boundary for Proposition 6.3
 
@@ -482,6 +519,19 @@ BFK/Alexander inputs.
   as a counterexample to the complete preprocessed Section 15 context.
 
 ## Verification receipt
+
+### Ninth checkpoint freeze
+
+The frozen continuation has 12 new modules and 37 new public declarations;
+there are no new structures, constructors or fields outside that inventory.
+Each source passed individual `LEAN_NUM_THREADS=1` compilation with
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`. The complete
+aggregate is `tmp/Section15NinthCheckpointAudit37.lean`, with output in
+`tmp/section15-ninth-checkpoint-audit-37.log`. Its 37 results match the
+37 expected declarations and use only `propext`, `Classical.choice` and
+`Quot.sound`. No new axiom, sorry, unsafe or native-decide declaration is
+introduced. This receipt covers the strict new-surface audit, not the
+pending full-repository gate. No Lean source may change during that gate.
 
 ### Eighth checkpoint freeze
 

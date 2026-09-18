@@ -1879,6 +1879,10 @@ import Boltzmann.Molecule.Cutting.Section15CoveredPairRepair
 import Boltzmann.Molecule.Cutting.Section15CurrentAGoodness
 import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmetic
 import Boltzmann.Molecule.Cutting.Section15FinalCaseArithmeticConstants
+import Boltzmann.Molecule.Cutting.Section15FinalCellPartition
+import Boltzmann.Molecule.Cutting.Section15FinalCellPartitionBudget
+import Boltzmann.Molecule.Cutting.Section15FinalCellPartitionDisjoint
+import Boltzmann.Molecule.Cutting.Section15FinalCellPartitionInput
 import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesCollision
 import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesCrossing
 import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesIndex
@@ -1886,6 +1890,12 @@ import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelection
 import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelectionActual
 import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSelectionGrowth
 import Boltzmann.Molecule.Cutting.Section15FinalGrowthCasesSource
+import Boltzmann.Molecule.Cutting.Section15FinalInputTimeOrder
+import Boltzmann.Molecule.Cutting.Section15FinalLiteralInputPartition
+import Boltzmann.Molecule.Cutting.Section15FinalNativePartition
+import Boltzmann.Molecule.Cutting.Section15FinalNativeSelection
+import Boltzmann.Molecule.Cutting.Section15FinalNativeSource
+import Boltzmann.Molecule.Cutting.Section15FinalNativeSourcePhysical
 import Boltzmann.Molecule.Cutting.Section15FinalScaleCases
 import Boltzmann.Molecule.Cutting.Section15FinalScaleFormula
 import Boltzmann.Molecule.Cutting.Section15FinalScaleGrowth
@@ -2053,6 +2063,7 @@ import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessLocalization
 import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
 import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessRun
 import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessSource
+import Boltzmann.Molecule.Cutting.Section15NativeCellGain
 import Boltzmann.Molecule.Cutting.Section15NativeClassification
 import Boltzmann.Molecule.Cutting.Section15NativeCountTransport
 import Boltzmann.Molecule.Cutting.Section15NativeCounts
@@ -3357,6 +3368,7 @@ import Boltzmann.Molecule.Section15NativeAtomComponent
 import Boltzmann.Molecule.Section15NativeConnectivity
 import Boltzmann.Molecule.Section15PhysicalNoTwo
 import Boltzmann.Molecule.Section15PhysicalNoTwoAssociated
+import Boltzmann.Molecule.Section15PhysicalNoTwoPrescribed
 import Boltzmann.Molecule.Section15RankPreservingGrowth
 import Boltzmann.Molecule.Section15SourceTransversalClosure
 import Boltzmann.Molecule.Section15Transversal
