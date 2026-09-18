@@ -4,11 +4,14 @@ Repository: `sairmath/boltzmann-derivation`.
 Branch: `worker/section15-error-cutting`.
 Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
 
-Delivery status (2026-09-17 local date): the seventh frozen checkpoint has
-passed the complete ten-stage repository verification. It contains 324
-Section-15 worker modules and 1947 registered worker declarations. This is
-a verified partial proof checkpoint, not full Section 15 closure. The older
-checkpoint receipts below retain their historical verification scope.
+Delivery status (2026-09-17 local date): the eighth frozen checkpoint adds
+50 strictly compiled modules and 112 audited public declarations after
+`111e12508ef3f686c43ed56cff61d96f9d833ed5`. The worker inventory is now
+374 modules and 2059 registered declarations. Its complete new-surface
+audit passed; the new full-repository verification is pending. Per the
+user's instruction, this is a progress checkpoint for `ianlovecode` SSH
+delivery, not full Section 15 closure. Older receipts retain their own
+historical verification scope and do not certify this new source graph.
 
 The sixth continuation is now source-frozen: 58 new modules and 258 new
 registered public declarations, bringing the worker inventory to 318 modules
@@ -81,6 +84,29 @@ NoTwo structural hypotheses. Outside that context, the two-bond construction
 is a raw multigraph extension, not silently the original source definition.
 
 ## Source mapping: established components
+
+### Eighth continuation: actual native gain in both directions
+
+All modules below are under `Boltzmann/Molecule/Cutting/`. These new
+endpoints supersede the previously open TRANS/Option-2 integration work;
+the older component rows below describe what those earlier modules alone
+establish, not a renewed claim that the new integration is missing.
+
+| Source | Modules | Exact scope |
+|---|---|---|
+| Definition 15.5; Proposition 15.6; Lemma 12.6 | `Section15TransDnNative*`, `Section15TransUpNative*` | Constructs each original central run and original cut-record extraction, repairs its actual A pieces, and grafts the actual unchanged terminal tree at the identical complete molecule/reader endpoint. On the same qualified inventory, genuine Good is at least the original activation cardinality divided by two minus rank minus one; Bad is exactly one. Full classification and the original weighted margin are proved. Full/native-connected/NoTwo and actual ordered common-cell support remain explicit. |
+| Definition 15.9 Option 2; Definition 9.4 | `Section15MaintrTimeCoverageCore`, `Section15MaintrTimeCoverageMacro`, `Section15MaintrTimeCoveragePrefix` | Derives original atom-time witnesses from genuine tree leaves, unchanged core macro outputs and the actual preprocessing/SELECT2 prefixes in both directions. Each witness is a real nonfixed port and its reader identity holds for all original variables, not just an inhabited support. No coverage hypothesis is substituted for prefix execution. |
+| Proposition 15.10(2), local actual execution | `Section15MaintrSelectiveCountActual`, `Section15MaintrSelectiveCountDn`, `Section15MaintrSelectiveStep`, `Section15MaintrSelectiveA`, `Section15MaintrSelectiveBlockConstruction`, `Section15MaintrSelectiveDnStep`, `Section15MaintrSelectiveDnBlockConstruction` | Actual unchanged macro outputs are nonempty, have at most two leaves and exactly one 33 per pair/greedy action. Only genuine upper pairs are selectively repaired; all other original refinements and readers are unchanged. The original combined profile and physical support are never reversed for DN. |
+| Lemma 12.6; Proposition 15.10(2), recursive cutting | `Section15MaintrSelectiveBlocks`, `Section15MaintrSelectiveTrace`, `Section15MaintrSelectiveDnTrace`, `Section15MaintrSelectiveEndpoint`, `Section15MaintrSelectiveDnEndpoint`, `Section15MaintrSelectiveTailReader`, `Section15MaintrSelectiveDnTailReader`, `Section15MaintrSelectiveUpTree`, `Section15MaintrSelectiveDnTree` | Constructs chronological actual blocks and complete native trees from the same chosen original core, real prefix and unchanged terminal. Derives all intermediate invariants and exact saved dependent reader identity. Every core output is elementary, no Four or FortyFour is created, and every remaining 33 is good. |
+| Proposition 15.10(2), distinct native Good occurrences | `Section15MaintrSelectiveNativeCount*` | Constructs the position injection from original pair/greedy occurrences through a local block index to a literal full-inventory component position. Weak-good-three witnesses use the exact earlier native prefix. Equal output values remain distinct occurrences; separate A/B lower bounds are not incorrectly added. These generic counting lemmas are conditional plumbing, instantiated by the real source tree endpoints. |
+| Proposition 15.10(2), complete original bounds and margin | `Section15MaintrSelectiveSpine*`, `Section15MaintrSelectiveDnSpine*`, `Section15MaintrSelectiveClassification`, `Section15MaintrSelectiveConnections`, `Section15MaintrSelectiveDnConnections`, `Section15MaintrSelectiveUpInventory`, `Section15MaintrSelectiveDnInventory`, `Section15MaintrSelectiveUpGain`, `Section15MaintrSelectiveDnGain` | Constructs the same actual qualified inventory with full Good/Normal/Bad classification. The unchanged prefix/terminal spine retains the original Four budget. Genuine Good satisfies the original connection lower bound with constants 1/10 and 10^5; independent Bad satisfies the original seed/marks/rank upper bound. Normalized attachment and the exact T/D/u thresholds give the original weighted inequality in both directions. These full-qualified endpoints do not close the printed unrestricted Proposition 15.1. |
+| Proposition 15.10(1); Proposition 15.1 Option-1 branch | `Section15OptionOneNativeClassification`, `Section15OptionOneNativeSource` | Both directions now have a single source constructor returning the actual normalized tree, identical inventory/readers, no-empty invariants, complete per-component classification, original weak-mark Good lower bound, Bad at most one and the original scale margin. |
+
+Definition 15.5 fixes TRANSDN as the `XPlusZero` algorithm and TRANSUP as
+its `XMinusZero` dual. The final page-186 bullet uses the opposite name
+for the upper-activation case. This naming inconsistency does not license
+changing carriers: the upper-activation client uses the proved TRANSDN
+endpoint and the lower-activation client uses TRANSUP.
 
 ### Continued actual execution and support proofs
 
@@ -249,8 +275,9 @@ theorems that can be freely postulated:
    local Section-11/13 event and potential proofs. Complete original-data
    MAINTRDN execution, its original structural count bounds and its
    per-position B-goodness are also constructed in the nonempty-lower
-   context. The general Option-2 statement and repaired native A+B
-   good/bad accounting remain internal.
+   context. Repaired native A+B good/bad accounting is now proved on the
+   same complete actual qualified inventory in both directions. The
+   general printed source statement still needs the application bridge.
    The literal macro graph, rank, forest, degree-three seed and constant-10
    bound are proved. Directly
    using `degreeIn A` on the original ambient molecule would incorrectly
@@ -266,9 +293,10 @@ theorems that can be freely postulated:
 5. Complete associated support/good-count accounting. The strong/weak
    finite splitting and original input reconstruction are now proved;
    actual UP/DOWN Option-1 qualified native good/bad gains are also proved.
-   Full per-position B-goodness is established for both Option-2 directions;
-   its composition with actual A repairs and the final pair-count lower
-   bound still needs proof on one complete native inventory.
+   Full per-position B-goodness, actual selective A repairs and the final
+   pair-count lower bound now compose on one complete native inventory in
+   each Option-2 direction. Their true original source support still has
+   to supply the explicit structural and physical qualifications.
    `ToyAllThirtyThreeGood` cannot replace the proof that a
    nongood `{33A}` refines into `{2}` and good `{3}`, nor the primitive-pair
    good `{44}` case.
@@ -278,9 +306,10 @@ theorems that can be freely postulated:
    exist; the qualified primitive branch now has its actual sequence,
    correct cut tree and original native good/bad inequality. The long-growth
    branch now likewise constructs its real repaired tree, complete native
-   classification and original weighted gain. The TRANS and Option-2 final
-   branches still require global chronological repair and counting; the
-   all-case finite-subcase assembly is also not yet closed.
+   classification and original weighted gain. Both TRANS and both Option-2
+   branches now also construct actual chronological repair, classification
+   and original native gain. The all-case finite-subcase assembly and its
+   exact physical source application are not yet closed.
 7. Complete cutting-output accounting must include retained residuals and
    empty edges/links. For completed TRANS and Option 1, the new residual
    modules prove emptiness of the actual native component carriers, not
@@ -334,6 +363,10 @@ For Option 2 the target is `#44 = 0`, every `33B` physically good, and
 `#33A + #33B >= (connPlus - 10^5*(|Y_1| + rho(A) + |X_0^+|))/10`,
 with `#4 <= |Y_1| + rho(A) + |X_0^+|` (and the literal dual).
 In particular, `10^5` is not `105`, and shape A/B is not the good/bad label.
+The eighth checkpoint proves the qualified repaired version on one actual
+inventory: its genuine native Good count satisfies that same original
+connection lower bound and its native Bad count satisfies the same upper
+budget. The exact weighted inequality is also proved for both directions.
 
 Proposition 15.1 requires an actual cutting/splitting sequence with at most
 `C^|M| * |log epsilon|^Cstar` subcases, not a polynomial `C*|M|` bound.
@@ -449,6 +482,27 @@ BFK/Alexander inputs.
   as a counterexample to the complete preprocessed Section 15 context.
 
 ## Verification receipt
+
+### Eighth checkpoint freeze
+
+After `111e12508ef3f686c43ed56cff61d96f9d833ed5`, all 50 new modules passed
+individual `LEAN_NUM_THREADS=1` Lean compilation with `--trust=0`,
+`warningAsError=true` and `autoImplicit=false`. There are 112 new public
+declarations, including the selective-block inductive type and both actual
+constructors. Their complete audit
+`tmp/Section15EighthCheckpointAudit112.lean` passed with 112 expected and
+112 actual results, no missing/extra/forbidden result, and only `propext`,
+`Classical.choice`, and `Quot.sound`. Its log is
+`tmp/section15-eighth-checkpoint-audit-112.log`. No axiom, sorry, unsafe or
+native-decide declaration was added. The source graph was frozen before
+aggregate verification. The standalone trust check passed on 3410 Lean
+files; the import-layer check passed on 3409 modules and 7219 edges.
+
+The full ten-stage repository verification for this new checkpoint is
+pending; the older full-gate receipts do not cover these 50 modules. The
+user explicitly authorized publishing strict-audited progress checkpoints
+before a new full-gate receipt. Git author/committer and SSH delivery remain
+`ianlovecode`. Declaration and module counts are not a closure percentage.
 
 ### Seventh checkpoint freeze
 
