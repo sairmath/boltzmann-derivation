@@ -1,5 +1,25 @@
 # Progress log
 
+## C551: Original ordered endpoints and inherited-end factors (2026-09-18)
+
+Six additive modules prove incidence-derived joint bond/atom lists,
+actual indexed endpoints, and exact nearest-selected coordinate/volume
+transport from ORIGINAL source bonds to an independently defined ordered
+output block. No count-to-adjacency inference is used. The original
+inherited O-end serial branch, regular-free status and BOTH vector factors
+are retained, including exact arbitrary-Q local vector integration.
+62 public declarations, twelve private helpers; all six prototypes strictly
+passed and independent mathematical reviews passed. The standalone full
+output carrier, inherited-end assembly and fixed assignments remain.
+See [scope and evidence](OV_ORIGINAL_ORDER_C551.md).
+Production build and all eight actual-path strict checks ACTUALLY passed,
+session23244 exit0: build84.476s and strict batch152.984s. Source/umbrella
+logs are empty; all 62 new declarations use only standard Lean axioms.
+Independent final production source review and root exact source/registry/
+private-exclusion/receipt/environment QA passed. Final full gates remain.
+C550 COMPLETE and pushed262e1f67; final64419 actual0 in92.681s,
+safe mainFF/push/exact remote87065 actual0. Do not repeat completed gates.
+
 ## C550: Actual incoming-bond and local singleton-first port (2026-09-18)
 
 Three additive modules construct the first atom's unique INCOMING original

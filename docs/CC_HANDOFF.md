@@ -1,5 +1,30 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C551 (2026-09-18)
+
+C550 COMPLETE and PUSHED262e1f67, tree51fe3f98. Final64419 actual0
+in92.681s; safe mainFF/sairmath push/exact remote87065 actual0.
+C551 proves actual ordered atom/bond coordinates and JOINT incidence
+identities, indexed parent/child endpoints, actual selection/nearest owner
+and native phase-volume transport to the independent output model.
+Inherited bottom-end O-kind, actual serial pair, regular-free status and
+both original vector factors are proved with local arbitrary-Q evaluation.
+All six prototypes passed; independent mathematical reviews passed.
+62 public declarations, twelve private helpers; prior3666sources unchanged.
+Production build and all eight actual-path strict checks ACTUALLY passed,
+session23244 exit0: build84.476s and strict batch152.984s. Source/umbrella
+logs are empty; all 62 new declarations use only standard Lean axioms.
+Independent final production source review and root exact source/registry/
+private-exclusion/receipt/environment QA passed. Final full gates remain.
+See [scope and receipts](OV_ORIGINAL_ORDER_C551.md).
+Next connect selected-down model edges to actual selected child bonds,
+assemble actual output incidence including inherited ends, and prove the
+prescribed fixed assignment/local factor correspondence. Do not confuse
+source-to-model equivalence with a complete standalone output realization.
+O endpoints retain their own delta; C endpoints retain actual scattering,
+not fictitious equality to an external bottom phase. Full Proposition8.14
+and Sections1--8 remain open. All external ownership and protected edits stay.
+
 ## Latest operational frontier: C550 (2026-09-18)
 
 C549 COMPLETE and PUSHED8c35f34e, tree820be941. Final56491 actual0

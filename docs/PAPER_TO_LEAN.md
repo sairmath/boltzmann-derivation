@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C551: Definition 8.12 nearest endpoints on original source carriers (2026-09-18)
+
+The [62 proved interfaces](OV_ORIGINAL_ORDER_C551.md) derive joint original
+bond/atom orders from incidences, then prove the actual indexed endpoints
+and nearest-selected source-to-ordered-output MODEL correspondence.
+The original phase-volume chart is measure preserving. The inherited
+endpoint's OWN (7.4) O-vector factor and other branch are retained in exact
+local integral evaluation. Complete relevant25--27/64--73 context and
+Figure16/(8.5)--(8.6) were inspected. Full output incidence, inherited-end
+assembly, prescribed fixed variables and complete operators remain;
+neither Proposition8.14 nor unrestricted Delta is claimed closed.
+
 ## C550: Definition 8.3 endpoint branch on original carriers (2026-09-18)
 
 The [14 proved interfaces](OV_INCOMING_ANCHOR_C550.md) expand the actual
