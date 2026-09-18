@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C578 (2026-09-18)
+
+Actual complete O-deletion followed by actual terminal peeling now supplies
+the original mixed literal regular integral bound AND genuine atom exhaustion.
+The structural recursion stores exact data/schedule/WF and shares C577's
+unfolded transition; it is not a shadow numerical counter. Empty edges and
+the final residual integral remain. [Scope](DELETION_TERMINAL_EXHAUSTION_C578.md).
+Both exact scratch checks, production build and all four actual-path strict
+checks passed. Independent staged and root receipt/axiom QA passed;
+unchanged full gates remain required before checkpoint.
+C577 is verified and on GitHub at 46ced518c17d8224dbed2e67493160050b006d05.
+Next genuine dependency is general selected-set native source composition,
+including mixed fixed ends; do not duplicate completed terminal wrappers.
+Physical Pro/all-O agreement and positive-time estimates also remain.
+New BFK and Sections 12--15 are externally owned.
+
 ## Latest operational frontier: C577 (2026-09-18)
 
 The direct Proposition-8.18 induction is proved for successive actual

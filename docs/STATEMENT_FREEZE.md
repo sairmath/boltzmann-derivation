@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C578: Genuine complete deletion and exhausted actual remainder (2026-09-18)
+
+DELETION_TERMINAL_EXHAUSTION_C578_SHA256.txt freezes two modules and eight
+public names; one private helper is excluded. Actual remainder count needs
+neither all-C nor fixed-top orientation. Its analytic transition retains
+C577's all-C/top-only restrictions. The original mixed-source consumer uses
+original fullness and positive dimension/epsilon, but assumes no L1 or
+deletion certificate: complete deletion exists by proved construction.
+Exhaustion is atom exhaustion, not an empty edge carrier or zero integral.
+[Exact scope and gates](DELETION_TERMINAL_EXHAUSTION_C578.md) records completed
+production build, all four actual-path strict checks and source/receipt QA.
+Unchanged full verification remains required before commit.
+General Proposition 8.18 and unrestricted Delta remain open.
+
 ## C577: Genuine recursive native terminal-cut composition (2026-09-18)
 
 The manifest TERMINAL_PEELING_INDUCTION_C577_SHA256.txt freezes two modules,

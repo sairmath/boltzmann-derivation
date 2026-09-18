@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C578: Definition 8.10 and the concrete deletion-before-cutting route
+
+Locked printed pages 70--75. Complete canonical O-deletion is followed by
+the actual Remark-8.17 terminal-peeling order; the original literal (7.8)
+regular lower integral is bounded by that composition. Exact original
+target atom count supplies finite fuel and proves actual atom exhaustion.
+An unfolded joint transition ties the structural and integral recursions.
+[Two-module map and verification](DELETION_TERMINAL_EXHAUSTION_C578.md).
+Production build, four actual-path strict checks and independent/root QA
+passed; unchanged full gates remain required before checkpoint.
+This is not an arbitrary operation sequence or full Proposition 8.18.
+
 ## C577: Remark 8.17 / Proposition 8.18 native remainder induction
 
 Locked printed pages 70--75. Actual recursive terminal-free cutting and

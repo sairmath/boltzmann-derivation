@@ -1,5 +1,19 @@
 # Progress log
 
+## C578: Actual complete deletion and terminal atom exhaustion (2026-09-18)
+
+The actual recursive remainder now has exact atom count n minus fuel and
+shares C577's literal child data/WF/schedule. A genuine complete O-deletion
+is constructed from original full data; its target is actually exhausted
+while bounding the original mixed literal regular integral, with no added
+L1, source-identity or target-fullness premise. Empty edges are retained.
+[Exact source scope and evidence](DELETION_TERMINAL_EXHAUSTION_C578.md).
+Both scratch checks, production build (52.842s), all four actual-path strict
+checks (87.693s), independent staged QA and root receipt/axiom QA passed.
+Unchanged full gates precede checkpoint. General cuts and unrestricted/
+physical inputs remain.
+C577 is verified and pushed as 46ced518c17d8224dbed2e67493160050b006d05.
+
 ## C577: Actual nonfull-remainder integral induction (2026-09-18)
 
 An independently constructed recursive terminal-cut operator now preserves
