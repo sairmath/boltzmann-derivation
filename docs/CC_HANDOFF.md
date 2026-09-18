@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C579 (2026-09-18)
+
+Arbitrary-selection all-C ORIGINAL profile integrals are connected to actual
+generalCutOutputData, not toy outputs. Source L1 supplies paired L1; compact
+whole-expression convergence and the original strict-domain iterated limit
+retain the SAME Q, clocks, fixed tuple and epsilon factors.
+[Scope and verification](ACTUAL_GENERAL_CUT_PROFILE_LIMIT_C579.md).
+Three scratch sources, production build and all five actual-path strict
+checks passed with actual exit zero; independent staged and root exact
+receipt/axiom QA passed. Unchanged full gates remain required.
+C578 is verified and on GitHub at d70120060386a60d66d94ff28fe6c6214b63cb16.
+Do not identify whole-profile limits with native singular fiber composition.
+The next paper-directed dependency must preserve the actual dependent
+boundary law. Physical Pro/all-O correspondence and positive-time estimates
+also remain. New BFK and Sections 12--15 are externally owned.
+
 ## Latest operational frontier: C578 (2026-09-18)
 
 Actual complete O-deletion followed by actual terminal peeling now supplies

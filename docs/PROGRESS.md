@@ -1,5 +1,18 @@
 # Progress log
 
+## C579: Actual arbitrary-selection all-C profile correspondence (2026-09-18)
+
+The original ordinary profile integral now equals the actual general-cut
+free-outer/fixed-inner expression, with arbitrary selected atoms and fixed
+orientations. Original L1 derives paired L1. Existing original convergence
+gives actual-output compact-test limits and then the exact whole-clock-domain
+ordered scale/cutoff limit. [Scope and evidence](ACTUAL_GENERAL_CUT_PROFILE_LIMIT_C579.md).
+Three scratch checks, production build (66.732s), all five actual-path strict
+checks (103.318s), independent staged QA and root receipt/axiom QA passed.
+Unchanged full gates precede checkpoint. Native singular mixed-fixed
+composition remains distinct.
+C578 is verified and pushed as d70120060386a60d66d94ff28fe6c6214b63cb16.
+
 ## C578: Actual complete deletion and terminal atom exhaustion (2026-09-18)
 
 The actual recursive remainder now has exact atom count n minus fuel and

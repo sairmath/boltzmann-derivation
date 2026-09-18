@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C579: Actual arbitrary-selected all-C output profiles (2026-09-18)
+
+ACTUAL_GENERAL_CUT_PROFILE_LIMIT_C579_SHA256.txt freezes three additive
+sources and five public declarations; three private helpers are excluded.
+The ordinary identities allow arbitrary original fixed orientation, epsilon,
+dimension and nonfull data. Compact convergence requires ORIGINAL fullness,
+lawful schedule and positive dimension/epsilon; outputs need not be full.
+The whole time-domain theorem asserts scale-then-cutoff convergence, not a
+single-scale sharp-domain or native output-fiber limit.
+[Exact scope and gates](ACTUAL_GENERAL_CUT_PROFILE_LIMIT_C579.md).
+All three scratch checks, production build and all five actual-path strict
+checks passed; independent source/registry and root receipt/axiom QA passed.
+Unchanged full gates remain required before checkpoint.
+
 ## C578: Genuine complete deletion and exhausted actual remainder (2026-09-18)
 
 DELETION_TERMINAL_EXHAUSTION_C578_SHA256.txt freezes two modules and eight

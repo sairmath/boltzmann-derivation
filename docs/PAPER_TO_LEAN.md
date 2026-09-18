@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C579: Definition 8.3 / Proposition 8.14 all-C profile Fubini
+
+Locked printed pages 68--75. Pointwise original all-C bond coherence and
+actual output coordinate equivalences prove the SAME profile/flux/Q identity
+under actual free-outer/fixed-inner ordinary integration. Original compact
+source convergence yields the actual whole-expression regularized limit;
+existing inner cutoffs preserve every original strict time inequality.
+[Three-source map and evidence](ACTUAL_GENERAL_CUT_PROFILE_LIMIT_C579.md).
+Three scratch checks, production build, all five actual-path strict checks
+and independent/root QA passed. Unchanged full gates precede checkpoint.
+Remark 8.15's native distributional composition is not inferred from whole
+regularization. No full Proposition 8.14 or first-eight-section closure.
+
 ## C578: Definition 8.10 and the concrete deletion-before-cutting route
 
 Locked printed pages 70--75. Complete canonical O-deletion is followed by
