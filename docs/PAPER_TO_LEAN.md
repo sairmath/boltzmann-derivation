@@ -1,5 +1,15 @@
 # Paper-to-Lean crosswalk
 
+## C584: Qualified Section 12 groundwork from the Section 11 worker
+
+Preserve the incoming CYCLE 312/313 mapping below for Definitions 9.4 and
+12.4, identity (12.1), Propositions 12.2/12.3, Lemma 12.6 and Choices 1/3
+of Proposition 12.5. [The integration review](SECTION11_DELIVERY_C584.md)
+records the unchanged 26-source freeze and exact remaining premises:
+constant 16 rather than printed 4, full-only cyclic construction, original
+parent-bond/deletion-free lemma, and one-component choices. None is a claim
+of general Section 12--13 or first-eight-section closure.
+
 ## C583: Section 10 continuation on current main
 
 Locked pp14,31--32,63,95--99: literal real scales and regular size/support
@@ -48422,6 +48432,63 @@ modules, 1,496 trust-scanned Lean files, 3,095 internal import edges, 10,886
 axiom-audited declarations and 13,039 blueprint declarations. The 648-line
 verification log has SHA256
 `6cce6cb0b1821a3396459b8bec4b683893fd7958bc192c090d70a980038b8fab`.
+
+## CYCLE 312: Section 12 foundations, equation (12.1), Proposition 12.2(3)-(4), Definitions 8.9-8.11, 8.16 and 9.4 (2026-09-17)
+
+Locked source: printed pages 68-73 (Definitions 8.3, 8.9, 8.10, 8.11, 8.12,
+8.16), 83-84 (Definition 9.4) and 127-129 (Definition 12.1, Proposition 12.2,
+equation (12.1)) of the v3 paper.  All modules live in
+`Boltzmann/Molecule/Cutting/`, namespace `Boltzmann.Molecule.RawIncidence`, and
+compile strictly with only `propext`, `Classical.choice` and `Quot.sound`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Potential `sigma = #bo/fr - 3|M|` with O-atoms, page 128 | `livePortsIn`, `bondPortsIn`, `sigmaTwo`, `sigmaTwo_erase`, `card_destroyedBondPorts` (`UpSigma.lean`) | Twice the potential, read off the port decoration; the single-atom cut law uses Proposition 10.4(2) and the path count of `SegmentCount`. |
+| Stepwise increments and equation (12.1) | `upStep_sigmaTwo`, `ToyUpRun.sigmaTwo_conservation`, `toyUp_complete_sigmaTwo_identity`, `toyUp_complete_equation_12_1` | `#{4} - (#{2} + #{33}) = |M| - |M3| - #bond` along any complete execution of UP when every atom has degree 3 or 4. |
+| Proposition 12.2(3) | `noDegreeTwo_step`, `ToyUpRun.countTwo_eq_zero_of_countThirtyThree_eq_zero`, `prop122_three_thirtyThree`, `prop122_three_tree` (`Prop122Three.lean`) | "Cycle" is Definition 3.13's recollision number of the whole molecule; "connected" is ov-connectivity, shown to give one bond component. Counts are stated on `{33}` pieces, all of which are `{33A}` by Proposition 12.2(1). |
+| Proposition 12.2(2) on a disconnected molecule | `toyUp_count_four_le_ovComponentCount` (`UpComponents.lean`) | `#{4} <= #comp` for a complete execution of UP. |
+| Components under repeated cutting, Definition 8.3 and Remark 8.6 | `CutComponent`, `CutComponent.portForm`, `piece`, `remainder`, `remainderOf_portForm`, `piece_remainderOf_portForm`, `remainder_remainderOf` (`CutComponent.lean`) | A component is its atom set plus the segments broken on its side; `portForm` and `piecePortForm` are the two whole-molecule special cases. |
+| Definitions 8.9, 8.10, 8.16 (cutting and splitting part) | `CutMolecule.cutAt`, `OperationTree`, `Branch`, `Branch.run`, `Branch.Legal`, `subCases`, `SplitWellFormed` (`OperationSequence.lean`) | Cut/split trees on the molecule after all deletions; `≺cut` is the list order, piece before remainder, in place. Deletions (Definition 8.1) and Definition 8.12 are not formalized here. |
+| Definition 8.11 on components | `CutComponent.IsTwo`, `IsThree`, `IsFour`, `IsThirtyThree`, `IsThirtyThreeA`, `IsThirtyThreeB`, `IsFortyFour`, `IsElementary`, `piece_remainderOf_isElementary_iff` | Shapes coincide with the existing `PieceIs*` predicates on pieces of the whole-molecule remainder. |
+| Executions of UP as cutting sequences, Remarks 8.17 and 10.7 | `OperationTree.ofCuts`, `branchOfCuts`, `upRunPieces`, `ToyUpRun.run_ofCuts`, `ToyUpRun.legal_ofCuts` | The forced branch of an execution's cutting sequence produces exactly the pieces in cutting order. |
+| Definition 9.4 | `GoodnessContext`, `IsGoodThree`, `IsGoodThirtyThreeA`, `IsGoodThirtyThreeB`, `IsGoodFortyFour`, `IsGoodFour`, `IsGood`, `IsNormal`, `IsBad`, `IsGoodEmptyEnd`, `goodCount`, `badCount` (`Definition94.lean`) | Variables are read on original edge identities (Definition 8.12 with `z_e` constant along ov-segments). "Extra restriction includes" is read as holding throughout the sub-case support. Clause (3a)(iii) is read with `e` in place of `e'`. |
+| Toy goodness as an instance of Definition 9.4 | `toyGoodThirtyThreeA_isGoodThirtyThreeA`, `toyGoodThirtyThreeB_isGoodThirtyThreeB` (`Definition94Toy.lean`) | Section 11's `{33}` goodness predicates imply clauses (3b)/(3c). |
+| Proposition 12.2(4) | `exists_fixingData`, `exists_first_thirtyThree`, `prop122_four_split` (`Prop122Four.lean`), `prop122_four`, `prop122FourTree` (`Prop122FourTree.lean`) | On a full connected molecule without degree-2 atoms containing a cycle, a complete execution of UP with the dichotomy split of page 128 gives an operation tree with two sub-cases, each branch legal, ending in the execution's pieces with `#good >= 1`, for every base support constant along ov-segments. The printed "at most one deg 3 atom" is not needed. |
+
+Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
+entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
+8.1(1) with its replacement bond (decision D1 of the work plan).
+
+## CYCLE 313: Proposition 12.3 and Definition 12.4 (2026-09-17)
+
+Locked source: printed pages 129-132 of the v3 paper (Proposition 12.3 with
+its proof, Parts 1-3, equations (12.2)-(12.6); Definition 12.4).  All
+modules live in `Boltzmann/Molecule/Cutting/`, namespaces
+`Boltzmann.Molecule.RawIncidence` and `Boltzmann.Molecule.MoleculeData`, and
+compile strictly with only `propext`, `Classical.choice` and `Quot.sound`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Part 1, the (PL) argument and `nu >= 0` | `LineMeetsUnivComponent`, `exists_isRootLine_of_lineCrossesAt`, `exists_isRootLine_meets`, `isRootLine_of_atomsOnLine_eq_empty`, `bondComponentNumber_univ_add_emptyEndCount_le_rootLineNumber` (`Prop123Components.lean`) | Every bond component of the whole molecule meets a root particle line by iterating Definition 3.20(1b) upward; every empty end is a root particle line; `#comp + #ee <= |H|`. |
+| Equation (12.1), Proposition 12.2(3),(4) relative to a component | `sigmaTwo_inter_conservation`, `toyUp_complete_equation_12_1_in`, `countFourIn_le_one`, `one_le_countFourIn` (`UpSigmaComponent.lean`); `exists_thirtyThreeIn_of_cyclic`, `exists_fixingDataIn`, `prop122_four_split_in` (`Prop122Component.lean`) | The potential identity and the `{33}`/good-piece existence restricted to a segment-closed set, so that each cyclic component of a full molecule yields a good piece inside it. |
+| "First cut the components with cycles" | `exists_componentRun`, `exists_orderedRun` (`ComponentRun.lean`); `CyclicFirstRun`, `exists_cyclicFirstRun` (`Prop123Run.lean`) | A legal execution of UP processing the components one at a time in a prescribed order; the cyclic components are cut before any acyclic atom. |
+| Part 3, forest phase | `piece_single_of_acyclic_component`, `ToyUpRun.exists_first_touch`, `isFreePort_of_intact_singleton` (`Prop123Forest.lean`); `BrokenNoLater`, `brokenNoLater_or`, `brokenNoLater_of_absent`, `exists_good_of_link` (`Prop123Links.lean`) | Inside an acyclic component every piece is a single `{3}` or `{4}`; the first atom cut on the segment of an initial link whose partner segment is broken no later is good by Definition 9.4(3a)(iii)/(iv) or (3e)(i)/(ii), read modulo maximal ov-segments. |
+| Part 2, equations (12.3) and (12.4) | `xCount`, `yCount`, `zCount`, `Prop104NineTop`, `AtMostTwoLinksPerEnd`, `LinksLoopless`, `rootLineNumber_le`, `xCount_add_two_mul_le` (`Prop123Count.lean`) | `|H| <= X + Y + 2Z + 4 #ee` from Proposition 10.4(9) at the top layer, and `X + 2 #comp + 2 #ee <= 2|H|`, both as pure counting statements on root lines and bond components. |
+| Equation (12.5) | `yCount_le_card_cyclicGoodIndices`, `zCount_le_card_acyclicGoodIndices`, `goodEmptyEndCount_eq` (`Prop123Run.lean`) | `#good >= Y + Z/8 + #ee`.  The links give `Z/8` instead of the printed `Z/2`: an atom lies on at most four maximal ov-segments and each bottom end is in at most two links. |
+| Proposition 12.3, combinatorial content | `splitTree`, `splitTree_subCases`, `splitTree_branch`, `proposition_12_3` (`Prop123Tree.lean`) | An operation tree with `2^Y` sub-cases; along every branch the cutting sequence is legal, `#{4} + #ee <= |H|` and `|H| <= 16 (#good + #good empty ends + nu)`.  The printed constant `4` of (12.6) becomes `16`; (12.2) follows with `upsilon/32` in place of `upsilon/8`.  Propositions 10.4(2),(8),(9) and Definition 3.20(1b)-(1c) are named hypotheses; the molecule is full and nonempty; the base restriction is constant along ov-segments. |
+| Definition 12.4 | `pairPiece`, `StronglyDegeneratePair`, `PrimitivePair`, `CutComponent.RegularAfterFixing`, `isGoodFortyFour_pairPiece_of_stronglyDegeneratePair` (`StrongDegeneracy.lean`) | Clause (ii) is read as "the `{44}` piece becomes `{33A}` after fixing `e, e'`" (the notion of Definition 9.4(3d)) together with Definition 8.2 regularity of that `{33A}` molecule (at an O-atom the fixed end is serial with a free end, the clause page 134 invokes); a strongly degenerate pair cut as free is a good `{44}` molecule, the first step of Choice 1 of Proposition 12.5. |
+| Invariants of cutting sequences (Definition 8.3, Remark 8.6(1), Definition 8.16) | `CutMolecule.DeadWitnessed`, `CutMolecule.Sound`, `Sound.cutAt`, `sound_whole`, `OperationTree.Branch.sound_run` (`CutSequenceInvariants.lean`) | Along any legal branch from the whole molecule every component has atoms, distinct components have disjoint atoms, and a segment broken on a component's side has an atom in an earlier component. |
+| Lemma 12.6 | `TimeMonotone`, `CChainFrom`, `CycleEndsAreCAtoms`, `eq_or_precedes_of_seesAtom_bottom/top`, `lemma_12_6_of_witness`, `lemma_12_6` (`Lemma126.lean`); `timeCases`, `lemma126Tree`, `lemma_12_6_tree` (`Lemma126Tree.lean`) | For cutting sequences without deletions (decision D1): a `{33A}` component `{n, n'}` with bond from `n` to `n'` and `{n, n'}` not primitive is, after the split `|t_n - t_n'| >= eps^upsilon` / `< eps^upsilon`, good (Definition 9.4(3b)) or cut at `m0` into a good `{3}` (Definition 9.4(3a)(i)) and a `{2}`. Named hypotheses: the time of a parent is at least the time of its child on the support (`TimeMonotone`), and the instance of Proposition 10.4(3) that the two ends of a bond closed into a single-layer cycle by a chain of C-atoms are C-atoms (`CycleEndsAreCAtoms`). |
+| Proposition 12.5, Choice 1, one component | `branchOfCuts_cons_run`, `branchOfCuts_cons_legal`, `pairState`, `pairState_monoProperty`, `DescendantOvParentChain`, `untouchedComponents_pairState_eq_empty`, `prop125_choice1` (`Prop125Choice1.lean`) | On one component `Q'` taken as the whole full ov-connected molecule: cut the strongly degenerate primitive pair as free (a good `{44}`), resume UP in phase (3) with `S_n`; (MONO) holds by primitivity and the instance of Proposition 10.4(3) that a descending path from `n` to a C-atom ov-parent of `n'` refines to a chain of C-atoms; the sequence is legal, all pieces are elementary, `#good >= 1`, `#{4} = 0`. |
+| Proposition 12.5, Choice 3, one component | `eq_or_serialPortsAt_of_sameMaximalOvSegment`, `exists_fixed_on_broken_segment`, `isFreePort_singleton_of_ne_fixed`, `isGoodThree_of_pair`, `CutAsThree`, `card_not_cutAsThree_le`, `prop125_choice3` (`Prop125Choice3.lean`) | On one component with pairwise disjoint strongly degenerate pairs, the complete execution of UP is legal, ends in elementary molecules, and satisfies `#pairs <= #good + 2(#{2} + #{33} + #{4})`, `#{4} <= 1` and equation (12.8) `#{4} - (#{2} + #{33}) = |Q'| - #bond`. The later atom of a pair cut as `{3}` is good by Definition 9.4(3a)(iii) through the first atom cut on the segment of `e_j` (variable `x_{e_j}` by Definition 8.12). The printed `X + Gamma Y` is `1 + rho(Q')` here; equation (12.9) (clusters) is not formalized. |
+
+Not mapped: Proposition 12.5, Choice 2 (needs the algorithm DOWN in
+general form and the cluster ordering of a layer component with Proposition
+10.4(3)); the assembly of the choices over all components of `Q` and the
+cuts of `M_{>l'}` and `M_{<l'} cup (M_{l'} setminus Q)` (the algorithm UP is
+formalized on the remainder of the whole molecule only, not on a free
+piece, so a component `Q'` cut as free is treated as its own molecule);
+equation (12.9); Reduction 1; deletions of O-atoms (decision D1).
 
 ## CYCLE 311: maximal ov-segment bond-count source map (2026-09-14)
 

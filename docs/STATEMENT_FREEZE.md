@@ -1,5 +1,17 @@
 # Statement review and freeze ledger
 
+## C584: Exact Section 11 worker continuation sources (2026-09-18)
+
+[SECTION11_DELIVERY_C584_SHA256.txt](SECTION11_DELIVERY_C584_SHA256.txt)
+freezes all 26 incoming modules, unchanged from 2cb9c359. All prior main
+sources remain unchanged. The 519 new public declarations are registered
+once in each registry. Original parent-bond, fullness, physical/structural
+inputs and weaker constants are retained, not silently discharged.
+Build and all 28 actual-path strict checks exited zero. Two omitted public
+simp entries were repaired with no proof changes; the final unchanged full
+gate rechecks the corrected complete audit.
+[Scope and current-main verification](SECTION11_DELIVERY_C584.md).
+
 ## C583: Section 10 continuation, unchanged worker sources (2026-09-18)
 
 [SECTION10_CONTINUATION_C583_SHA256.txt](SECTION10_CONTINUATION_C583_SHA256.txt)

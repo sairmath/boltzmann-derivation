@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## C584: Requested Section 11 worker continuation integration (2026-09-18)
+
+The six new commits through 2cb9c359 are normalized onto their mapped old
+anchor, preserving all 26 incoming modules and 519 public declarations.
+Independent inventory found two omitted simp registrations, repaired without
+proof changes. Build and all 28 actual-path strict checks exited zero;
+the corrected complete audit is rechecked by the final unchanged full gate.
+The contribution is qualified Section 12 groundwork, not general algorithm
+closure; constant 16, full-only cyclic construction, deletion-free original-
+parent Lemma 12.6, and one-component Choices 1/3 remain explicit.
+[Scope, freeze and gates](SECTION11_DELIVERY_C584.md).
+The final gate receipt belongs to the merge message. The user requests
+ordered integration and remote-branch cleanup, not resumed theorem work;
+the proof queue and heartbeat stay paused and Sections 3--5 are external.
+
 ## C583: Section 10 continuation integration; proof queue paused (2026-09-18)
 
 The user requested review and merge of worker commit 2384d339429a07a12d0406ac3921d3246133f14d.

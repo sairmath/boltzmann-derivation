@@ -1,5 +1,17 @@
 # Progress log
 
+## C584: Section 11 worker continuation (2026-09-18)
+
+Prepared exact integration of 26 unchanged modules / 519 public declarations
+from 2cb9c359, without duplicate legacy ancestry. This adds qualified UP,
+component/tree, potential, and Section 12 counting/choice results; it does
+not close the printed constant-4 Proposition 12.3 or the general algorithm.
+[Detailed limitations and verification](SECTION11_DELIVERY_C584.md).
+Build (247.910s) and all 28 actual-path strict checks (421.045s) exited zero.
+Two omitted public simp registrations were repaired without proof edits;
+the final unchanged full gate checks the corrected complete audit, with its
+receipt recorded in the merge message. Root theorem development remains paused.
+
 ## C583: Reviewed Section 10 continuation integration (2026-09-18)
 
 Worker 2384d339 contributes 25 additive modules and 129 public declarations.
