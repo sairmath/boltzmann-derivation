@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C577 (2026-09-18)
+
+The direct Proposition-8.18 induction is proved for successive actual
+terminal singleton all-C cuts using the existing NONFULL retained-top law.
+Actual copied boundaries, full Q and epsilon factors survive every step.
+The original full source, its support partition and initial literal total
+bound are connected. [Scope and verification](TERMINAL_PEELING_INDUCTION_C577.md).
+Both scratch sources, production build and all four actual-path strict
+checks passed with actual exit zero; independent staged QA also passed.
+Unchanged full gates remain required. C576 is verified and on GitHub at
+a2685100143ac0cceced54c5318f0bb4578f0e3d.
+No arbitrary-fuel exhaustion or general selected-set cut is claimed.
+Mixed-fixed-end source composition, physical Pro/all-O agreement and
+positive-time estimates remain. New Alexander/BFK and Sections 12--15 remain external.
+
 ## Latest operational frontier: C576 (2026-09-18)
 
 Definition 8.9's finite support splitting is composed with the actual

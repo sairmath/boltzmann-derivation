@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C577: Genuine recursive native terminal-cut composition (2026-09-18)
+
+The manifest TERMINAL_PEELING_INDUCTION_C577_SHA256.txt freezes two modules,
+five public declarations and one excluded private helper. The independently
+constructed recursion uses actual output data/laws, not a source-image
+definition or assumed step identity. Its proof needs all-C, top-only fixed
+ends and positive epsilon; original fullness and positive dimension enter
+only the full-source consumers. Initial literal bounds retain actual zero
+bottom times and normalized initial data with epsilon <= 1.
+[Exact scope and verification](TERMINAL_PEELING_INDUCTION_C577.md) records
+completed production build, four actual-path strict checks and independent
+staged QA; unchanged full verification remains required before commit.
+Every-fuel equality is not an exhaustion or arbitrary-cut theorem.
+
 ## C576: Actual native cut of the SAME support partition (2026-09-18)
 
 Two sources and three public declarations are frozen by

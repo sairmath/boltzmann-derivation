@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C577: Remark 8.17 / Proposition 8.18 native remainder induction
+
+Locked printed pages 70--75. Actual recursive terminal-free cutting and
+continuation on its NONFULL fixed remainder preserve the original normalized
+retained-top integral, the SAME observable and dependent boundary at every
+fuel. The existing full-source support sum and initial literal bound follow.
+[Two-module source map and evidence](TERMINAL_PEELING_INDUCTION_C577.md).
+Production build, all four actual-path strict checks and independent staged
+QA passed; unchanged full verification remains required before checkpoint.
+No general selected-set, mixed-fixed-end or arbitrary-fuel exhaustion
+assertion is inferred from this restricted induction.
+
 ## C576: Definition 8.9 and the splitting step in (8.9)
 
 Locked printed pages 70--75: the actual regular support-partition identity

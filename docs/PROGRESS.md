@@ -1,5 +1,19 @@
 # Progress log
 
+## C577: Actual nonfull-remainder integral induction (2026-09-18)
+
+An independently constructed recursive terminal-cut operator now preserves
+the original normalized retained-top integral at every fuel and fixed tuple.
+Each actual free law is outer; its actual dependent fixed remainder is
+processed recursively, without output fullness. The existing full source,
+finite support sum and genuine initial literal total bound are connected.
+[Exact scope and evidence](TERMINAL_PEELING_INDUCTION_C577.md).
+Both scratch checks, production build (53.148s), all four actual-path strict
+checks (87.536s) and independent source/registry QA passed. Unchanged full
+verification precedes checkpoint.
+This is not arbitrary-cut or exhaustion closure. C576 was verified and
+pushed as a2685100143ac0cceced54c5318f0bb4578f0e3d.
+
 ## C576: Actual split-then-cut subcase integrals (2026-09-18)
 
 Two additive modules prove the existing original regular integral equals
