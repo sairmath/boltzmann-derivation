@@ -1,5 +1,18 @@
 # Statement review and freeze ledger
 
+## C576: Actual native cut of the SAME support partition (2026-09-18)
+
+Two sources and three public declarations are frozen by
+TERMINAL_SPLIT_CUT_INTEGRALS_C576_SHA256.txt. Two private helpers are excluded.
+Original fullness, terminal singleton/all-C and positive dimension/radius
+remain; outputs need not be full. Arbitrary signed-Q branch L1 is derived
+from original L1, and genuine initial literal-Q L1 is derived rather than
+assumed. Initial bounds keep zero bottom times and 0 < epsilon <= 1.
+[Scope and verification](TERMINAL_SPLIT_CUT_INTEGRALS_C576.md) records completed
+scratch, production build, all four actual-path strict checks and source/
+receipt QA; unchanged full verification remains required before commit.
+No general operation sequence, arbitrary cut or physical event is asserted.
+
 ## C575: Literal-Q L1 equivalence and actual regular splitting (2026-09-18)
 
 Manifest TERMINAL_LITERAL_INPUT_INTEGRALS_C575_SHA256.txt freezes three

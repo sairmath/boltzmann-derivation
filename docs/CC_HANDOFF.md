@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C576 (2026-09-18)
+
+Definition 8.9's finite support splitting is composed with the actual
+terminal singleton all-C native cut. The SAME original test, free-outer/
+fixed-inner laws and exact epsilon factors survive in every subcase.
+Normalized initial literal Q derives every native branch L1 and the TOTAL
+upper bound. [Scope and evidence](TERMINAL_SPLIT_CUT_INTEGRALS_C576.md).
+Two scratch sources, production build and all four actual-path strict
+checks passed with actual exit zero. Independent source and root receipt/
+axiom QA passed; unchanged full gates remain required before checkpoint.
+C575 was verified, safely fast-forwarded and pushed as e8a59aa2.
+Do not replay old gates. General mixed-fixed-end cut composition and
+physical Pro/all-O gate agreement remain, not a first-eight-section closure.
+New Alexander/BFK and Sections 12--15 work remains externally owned.
+
 ## Latest operational frontier: C575 (2026-09-18)
 
 Three additive modules (569 lines, ten public and three private declarations)

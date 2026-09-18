@@ -1,5 +1,17 @@
 # Progress log
 
+## C576: Actual split-then-cut subcase integrals (2026-09-18)
+
+Two additive modules prove the existing original regular integral equals
+the sum of genuine native terminal-cut integrals for the SAME indicator
+branches. Real branch L1 is derived. For actual normalized initial literal
+Q, all branch L1 and the total normalized bound follow without an L1 premise.
+[Exact source scope and evidence](TERMINAL_SPLIT_CUT_INTEGRALS_C576.md).
+Both scratch checks, production build (58.227s), all four actual-path strict
+checks (91.491s), independent source QA and root receipt/axiom QA passed.
+Unchanged full gates precede checkpoint. General-cut and physical-event dependencies remain separate.
+C575 is verified and pushed as e8a59aa2b239d2a9ed3e83869fcc0d169a0d9041.
+
 ## C575: Actual literal input and finite support splitting (2026-09-18)
 
 Three modules, 569 lines, ten public theorems and three private helpers.

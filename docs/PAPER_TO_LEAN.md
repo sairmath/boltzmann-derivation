@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C576: Definition 8.9 and the splitting step in (8.9)
+
+Locked printed pages 70--75: the actual regular support-partition identity
+and terminal singleton all-C (8.3)--(8.4) formula compose into actual
+free-outer/fixed-inner subcase integrals. Initial literal (7.8) data prove
+branch integrability and their TOTAL normalized bound.
+[Two-module source map and evidence](TERMINAL_SPLIT_CUT_INTEGRALS_C576.md)
+records completed scratch, production build, four actual-path strict checks
+and source/receipt QA; unchanged full gates remain required before checkpoint.
+The general operation-sequence induction still needs general cut identities;
+this bounded composition is not full Proposition 8.18.
+
 ## C575: Literal (7.8), terminal (8.3)--(8.4), finite splitting (8.9)
 
 Locked printed pages 65--68 and 70--75. The actual measurable literal Q
