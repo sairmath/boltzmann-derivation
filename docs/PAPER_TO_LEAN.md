@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C545: Constructed profile and whole-D approximation of (8.4) (2026-09-17)
+
+The [16 proved interfaces](CANONICAL_CUT_DOMAIN_C545.md) construct actual
+native-volume-normalized local residual profiles, preserve the two
+Definition 7.3 output epsilon factors, and approximate the ORIGINAL
+strict real domain (7.5) continuously from inside. The actual cut formula
+has a proved TWO-stage limit to the regular functional of 1_D Q.
+This retains full-source compact-base-test scope and does NOT commute
+limits, prove sharp-D single-scale convergence, identify arbitrary
+fixed-end singular operators or close unrestricted Proposition 8.14.
+
 ## C544: Constructed regular approximation of (8.3)--(8.4) (2026-09-17)
 
 The [12 proved interfaces](CUT_COMPACT_LIMIT_C544.md) connect the actual

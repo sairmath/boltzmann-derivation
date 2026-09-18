@@ -1,5 +1,26 @@
 # Progress log
 
+## C545: Canonical profiles and whole-domain two-stage cut limit (2026-09-17)
+
+Four additive modules construct an actual normalized local bump, remove
+all profile-existence premises, retain both outputs' original epsilon
+factors and prove exact continuous inner approximation of the ORIGINAL D.
+Derived regular-source L1 and dominated convergence give its indicator
+integral. The actual cut formula reaches that value in an explicitly
+ordered TWO-stage limit; no exchange or sharp-D single-scale claim.
+16 public declarations and one private helper; all four prototypes passed
+first strict checks.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session1664 exit0: build104.848s, strict batch145.543s. All commands used
+trust=0, warningAsError=true and autoImplicit=false. Source and umbrella
+logs are empty; all 16 new public declarations use only standard Lean axioms.
+Namespace, source hashes, exact registrations, private exclusion, actual
+commands/log hashes and preservation of prior sources passed root QA.
+Final unchanged full gates remain required before checkpoint.
+See [scope and evidence](CANONICAL_CUT_DOMAIN_C545.md).
+C544 complete and actually pushed at f3c8c8d6; final35416 actual0 in
+127.298s, push and remote66408 actual0. Do not repeat completed gates.
+
 ## C544: Constructed profiles and compact ordered cut limit (2026-09-17)
 
 Four additive modules prove the actual product profile's compactness,

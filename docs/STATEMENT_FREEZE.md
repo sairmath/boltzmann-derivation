@@ -1,5 +1,23 @@
 # Statement review and freeze ledger
 
+## C545: Canonical normalized and strict-domain cut limits (2026-09-17)
+
+The [four-source manifest](CANONICAL_CUT_DOMAIN_C545_SHA256.txt) freezes
+16 public declarations and excludes one private bump helper.
+The [proof record](CANONICAL_CUT_DOMAIN_C545.md) fixes native local volume,
+actual normalized profiles, full residual dimension, both output epsilon
+factors, ORIGINAL strict D and SAME Q with dependent fixed parameters.
+Pointwise boundary behavior is proved, not replaced by nullity.
+The final result has TWO ordered limits; no interchange is inferred.
+All four prototypes strictly passed; all 3643 preceding sources unchanged.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session1664 exit0: build104.848s, strict batch145.543s. All commands used
+trust=0, warningAsError=true and autoImplicit=false. Source and umbrella
+logs are empty; all 16 new public declarations use only standard Lean axioms.
+Namespace, source hashes, exact registrations, private exclusion, actual
+commands/log hashes and preservation of prior sources passed root QA.
+Final unchanged full gates remain required before checkpoint.
+
 ## C544: Actual profiles and compact ordered limit (2026-09-17)
 
 The [four-source manifest](CUT_COMPACT_LIMIT_C544_SHA256.txt) freezes

@@ -1,5 +1,29 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C545 (2026-09-17)
+
+C544 is COMPLETE and ACTUALLY PUSHED at f3c8c8d6, tree4d8eec9f.
+Final35416 actual0 in127.298s; push and remote66408 actual0.
+C545 removes the profile-existence premise using native-volume-normalized
+compact bumps and retains both outputs' exact integer epsilon factors.
+Original open D has continuous inner cutoffs, pointwise including boundary;
+derived source L1 gives exact indicator convergence in the regular measure.
+A constructed sequence of intermediate limits proves the actual SAME-Q
+ordered cut formula in TWO stages, not a limit exchange or sharp-D
+single-scale theorem. All four prototypes passed first strict checks.
+16 public declarations and one private helper.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session1664 exit0: build104.848s, strict batch145.543s. All commands used
+trust=0, warningAsError=true and autoImplicit=false. Source and umbrella
+logs are empty; all 16 new public declarations use only standard Lean axioms.
+Namespace, source hashes, exact registrations, private exclusion, actual
+commands/log hashes and preservation of prior sources passed root QA.
+Final unchanged full gates remain required before checkpoint.
+See [exact scope and receipts](CANONICAL_CUT_DOMAIN_C545.md).
+General fixed-end singular composition, physical acceptance, noncompact
+literal tests and unrestricted P8.14 remain open. Preserve external
+ownership, protected main edits and authorized verified-push discipline.
+
 ## Latest operational frontier: C544 (2026-09-17)
 
 C543 is COMPLETE and ACTUALLY PUSHED at df00b55f, tree f427a23b.
