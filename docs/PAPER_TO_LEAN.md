@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C583: Section 10 continuation on current main
+
+Locked pp14,31--32,63,95--99: literal real scales and regular size/support
+bounds, physical regular-reduction NoTwo and actual-measure zero consumers,
+exact cycle-segment coverage, source error-top transport, and Remarks
+10.6--10.7 at existing cut-state/execution interfaces. The full worker
+[source checklist](SECTION10_SOURCE_CHECKLIST.md) and
+[main integration review](SECTION10_CONTINUATION_MAIN_INTEGRATION.md)
+retain the missing multilayer error provenance, general O-cut realization,
+actual thin layers and later counting/analytic dependencies. All 25 source
+modules remain byte-identical. Current-main build, all 27 strict checks,
+source/staged review and receipt/axiom QA passed. The final unchanged
+full-gate evidence is recorded in the merge commit message.
+
 ## C581: Proposition 8.14 prefactors / (8.7) normalized leaves
 
 Printed pages 72--74. Each actual leaf's integer epsilon exponent stays

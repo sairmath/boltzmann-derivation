@@ -1,5 +1,11 @@
 # Section 10 structural input worker
 
+The original checkpoint below is historical. The subsequent quantitative,
+physical, literal-cycle, error-source and cutting-convention work is recorded
+in [SECTION10_CONTINUATION.md](SECTION10_CONTINUATION.md). The final
+[Section 10 source checklist](SECTION10_SOURCE_CHECKLIST.md) covers every
+statement and separates the remaining dependencies on other chapters.
+
 Worktree: `boltzmann-worker-section10-structural`.
 Branch: `worker/section10-structural`.
 Baseline: `60b214e02988b1d21598705948347951c3d7afb5`.

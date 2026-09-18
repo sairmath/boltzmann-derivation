@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## C583: Section 10 continuation integration; proof queue paused (2026-09-18)
+
+The user requested review and merge of worker commit 2384d339429a07a12d0406ac3921d3246133f14d.
+Its old C530 parent was mapped through the completed identity migration;
+only the byte-identical new delivery was normalized and integrated. All
+25 modules and 129 new public declarations are preserved, with explicit
+error-source, O-cut and later-section boundaries. Two independent source
+reviews and independent staged QA passed. Current-main build and all 27
+actual-path strict checks exited zero; exact receipt/129-name axiom QA
+passed. The final unchanged full-gate receipt is recorded in the merge
+commit message to preserve the tested tree.
+[Integration evidence and scope](SECTION10_CONTINUATION_MAIN_INTEGRATION.md).
+Theorem development and the existing heartbeat remain paused. Preserve
+the ignored C582 drafts and protected main work-split edit.
+
 ## Latest operational frontier: C581 (2026-09-18)
 
 The SAME actual cut tree now has an independently normalized-leaf evaluator.
@@ -40105,3 +40120,52 @@ including the 18,463-declaration global axiom audit. The separate audit of
 all 204 new public declarations also passed; only `propext`,
 `Classical.choice` and `Quot.sound` occur. Exact process exits, log hashes
 and scope are recorded in the worker status. No merge or push was performed.
+
+
+## Section 10 continuation after C530 (2026-09-17)
+
+The independent `worker/section10-structural` continuation is based on
+`db0725dfe65dac60fd4118f74b170005b3e2e0ab`, which already includes the earlier
+structural delivery. See [SECTION10_CONTINUATION.md](SECTION10_CONTINUATION.md)
+for the exact theorem inventory, source mapping, receipts and remaining gaps.
+
+The continuation proves regular-F logarithmic atom/line/rho bounds and
+uses them to remove the assumed support bound in uniform Proposition 10.1.
+The literal real recurrence is evaluated before auxiliary ceilings; only
+a proved one-way inclusion is used. Full Proposition 7.2 enumeration is
+neither needed nor claimed. A fixed Cstar must dominate the explicit exponent.
+
+Proposition 10.4(2) now follows for actual regular reductions. Existing
+ordinary-bottom AE regularity makes the exceptional set uniform in all
+trajectories and horizons. A violating molecule has zero actual singular
+regular measure on each measurable subdomain of the whole time domain.
+The real Section 12 consumer has a proved zero-contribution-or-piece-shape
+alternative and no independent NoTwoOvSegments assumption.
+
+The former cycle-coverage gap is also closed: the actual maximal segment
+blocks form an exact disjoint partition of the original cycle edges, are
+packaged as existing layer C-skeleton bonds, and have their original C
+endpoints in one actual cycle-anchor cluster. The common forest clause
+supplies the result for both regular and error families, including top.
+
+Definition 5.7 source bounds transfer to every original exact top cluster,
+and the actual retained Case 2 output satisfies them. The multi-layer
+error-source/top-cut correspondence is still an explicit construction gap;
+arbitrary bare error membership is not claimed to supply top caps or
+unrestricted error size bounds. Core definitions and other workers' source
+files are unchanged. This note does not mark all of Section 10 closed.
+
+Final Section 10 source reread also closes Remarks 10.6--10.7 at the existing
+cut-state and execution interfaces. New modules prove whole-ov-segment
+fixed-port propagation, exact original full-component correspondence and
+new-component fixed-port witnesses, actual C-output transport, persistent
+removal and the original-identity final atom carrier. Empty ends are assigned
+to free output exactly as Definition 8.3 requires. General O standalone
+assembly remains external; the ordinary executor is not called an O-aware
+physical realization. The full sentence checklist is in
+[SECTION10_SOURCE_CHECKLIST.md](SECTION10_SOURCE_CHECKLIST.md).
+
+All 25 new modules, the 129-public strict audit, the complete ten-gate
+verification and the strict total import entry passed on the frozen source
+snapshot. Detailed process receipts and source hashes are in the continuation
+report. Only the standard three axioms occur. No merge or push was performed.
