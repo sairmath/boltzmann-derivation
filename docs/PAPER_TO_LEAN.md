@@ -47,6 +47,22 @@ The exact boundaries and remaining source assembly are in the worker ledger.
 No supplied goodness predicate closes a missing argument.
 No full Proposition 15.1 or Proposition 6.3 closure is claimed by this entry.
 
+The following continuation additionally constructs complete actual MAINTRDN
+execution on original data, proves NoTwo from actual all-C reductions and
+exact nonzero associated-indicator support, and transports Option-1
+chronology and piece degrees to original atoms. The nonprimitive A-pair
+argument now derives an actually removed intermediate atom and its physical
+time order, then proves the local near-time good-three/two refinement from
+the genuine prior state/cut trace. Two measurable time branches partition
+the same input Q exactly; the far branch has actual good-33A witnesses.
+The original-record Option-1 weak gain is also proved with the printed
+constant, and a strongly degenerate pair's first actual free output is
+proved good forty-four from its literal source tests and fullness.
+These are explicitly bounded results:
+E-realization, complete-output good-three transport, strong-pair reduction,
+final source subcase/good-bad counting and the corrected exact (3.20)
+bridge are not supplied by these structural and local support theorems.
+
 Strict individual compilation and the full final receipt are recorded in
 the worker ledger; an in-progress build is not counted as a gate pass.
 

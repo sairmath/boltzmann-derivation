@@ -33,6 +33,13 @@ on its actual saved states; it is not equated with an independently chosen
 global selection. Option 1 structural counts do not imply physical goodness.
 The existing `NoTwoOvSegments` structural exclusion is still explicit
 where required; it is not silently inferred from raw admissibility.
+It is now proved pointwise for actual all-C topological and associated
+reductions, and for nonzero actual associated-indicator support. In
+particular this argument retains the exact collision events at positive
+lowest layers. It does not infer E-dynamics from all-C incidence: the
+associated overlap map is only injective and need not exhaust physical
+overlaps. The same-trajectory E realization required by the original G
+application remains internal work, not another external counting input.
 
 The resumed weak-degeneracy construction adds no external premise. Its
 finite profiles inspect the original edge velocities and original atom
@@ -51,6 +58,21 @@ The original MAINTRUP pair lower bound is separately derived from literal
 original cross-bond first breaks, core event shapes and a telescoping lower
 potential. It does not use the requested bound or a general Proposition
 13.13 conclusion as an assumption.
+The complete MAINTRDN dual is now executed on original data, using actual
+SELECT2/free-UP component branches and original saved-state readers.
+Only control is reversed; no map into a reversed output carrier is
+substituted for original output identity. Its counts and B-goodness remain
+separate from this execution theorem. The new nonprimitive near-time
+refinement derives its removed intermediate atom and chronological prior
+record; its support order and positive prior degrees remain explicit
+internal interfaces until transported through the actual complete executor.
+The Option-1 original chronological records now satisfy the printed weak
+good-three gain with its original constants. This is not yet its native
+complete-output count. The strong primitive branch now constructs its
+actual first good forty-four from the original source end/phase tests;
+no supplied good-forty-four conclusion occurs in the strong-pair test.
+The remaining cut sequence and native residual/empty-end classification
+remain internal proof obligations.
 
 Status: M0 proof-body citation audit completed for arXiv:2408.07818v3.
 This ledger records the trust boundary of the first conditional release. It

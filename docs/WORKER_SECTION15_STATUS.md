@@ -16,6 +16,14 @@ and a complete qualified growth
 execution with exact shape counts. This is still a checkpoint, not full
 Section 15 closure; its separate audit receipt appears below.
 
+The next frozen batch adds 27 modules and 144 registered declarations.
+It proves pointwise physical NoTwo, the complete original-data MAINTRDN
+execution in its qualified application context, original Option-1
+chronology and piece-degree transport, and the local nonprimitive
+near-time refinement. These are not full Proposition 15.1 closure.
+It also derives the original Option-1 gain on actual original cut records,
+and constructs the actual first good forty-four output of a strong pair.
+
 This work does **not** claim that the full Section 15 chain is closed.
 The statements below distinguish proved source components, explicit external
 theory, and missing internal bridges. A declaration count is not a completion
@@ -49,6 +57,12 @@ is a raw multigraph extension, not silently the original source definition.
 
 | Source | Modules | Exact scope |
 |---|---|---|
+| Proposition 10.4 input used throughout Section 15 / actual equation (3.8) support | `Section15PhysicalNoTwo`, `Section15PhysicalNoTwoAssociated` | Derives NoTwo from actual all-C topological or associated reductions, and from the existing associated indicator being nonzero, including arbitrary positive lowest layer. Uses genuine collision contact and parent-time order, not an AE conclusion or a replacement trajectory. Bare combinatorial admissibility is not asserted to furnish such a reduction. |
+| Definition 15.9 Option 2, original MAINTRDN dual, p.184 | `Cutting/Section15MaintrDn*` execution batch | Constructs lower-seed preprocessing, original componentwise SELECT2/free-UP, reversed control replayed on original data, free lower DOWN and direct saved-upper UP. Proves the actual central exhaustion, final zero atoms, fixed-state trace and source-prefix invariants; retains every output and inner residual. Full/NoTwo/connected-base/nonempty-lower hypotheses remain explicit. DN counts and physical goodness are not closed by this execution batch. |
+| Proposition 15.10(1), chronology and exceptional atoms | `Cutting/Section15OptionOneChronology*`, `Section15OptionOneWeakCounts*` first batch | Exact original decoded survivor states retain untouched exterior atoms. Actual cut records partition the original base, give unique cut ranks and genuine earlier prefixes, and preserve original piece degrees and three shapes through nested port forms. Actual Two plus A-pair count equals the original base rank; exceptional atoms are at most twice that rank plus one. This structural batch does not yet count actual complete-output good threes. |
+| Proposition 15.10(1), original-record weak gain, p.184 | `Cutting/Section15OptionOneWeakGoodTarget`, `Section15OptionOneWeakGoodCounts` | Charged nonexceptional original targets give uniform weak-good threes at distinct actual chronological cut positions. Derives `card Y1 <= 5*good + 10*rho(A)+5` and hence the printed real lower bound `card Y1/10-rho(A)-1 <= good`. The prior records are the actual prefix, and empty cells do not require a nonempty-support assumption. Native complete-output common-source transport remains separate. |
+| Definitions 12.4 and 9.4(3d), Proposition 15.1 first branch | `Cutting/Section15StrongDegeneracy`, `Section15PrimitiveFirstCut` | Uses actual first-free-output end identities, literal same-carrier free-to-fixed conversion, and both original-coordinate phase inequalities. Derives actual forty-four shape from fullness, then actual good forty-four on the same source-reader image. Primitive excludes the precise alternative original parent chain and gives its descendant-parent obstruction. Remaining-output no-Four and complete native good/bad accounting are not assumed or closed here. |
+| Lemma 12.6 / Proposition 15.1, pp.135,185 | `Cutting/Section15NonprimitivePairObstruction`, `Section15NonprimitiveChain`, `Section15NonprimitiveRefinement` | A current A-pair with an alternative original parent chain has a removed strict intermediate atom. The same physical reduction places its event time between the pair's times. A genuine preceding state/cut trace and positive earlier piece degrees supply an earlier nonfixed port; support-wide parent order and the near-time inequality give a local good-three/two refinement with fixed witnesses. Actual complete-output readers and native good/bad counts remain separate. |
 | Definition 12.16 / Definition 15.9 preamble, pp.150, 183--184 | `Cutting/Section15WeakDegeneracy`, `Section15WeakSplitting`, `Section15WeakMarksExact` | Original-edge velocity and internal-original-bond time tests; at most `(2^18)^|A|` profiles; measurable exact indicator partition of the same original input Q; derived Y1 and pointwise/uniform source-test characterizations. |
 | Definition 9.4(3c) / Proposition 15.10(2) | `Cutting/Section15WeakGoodness`, `Section15MaintrWeakGoodness*` | Derives B-goodness on actual complete MAINTRUP outputs, using each output's reader constructed through the same preprocessing, componentwise selection and core replay. The input support is the actual original weak cell. No supplied output-goodness or source-reader identity premise remains at the source wrapper. Full/NoTwo/connectedness/nonempty-upper/normalization qualifications remain explicit. |
 | Proposition 15.10(2), p.185 | `Cutting/Section15MaintrComponentCounts*`, `Section15MaintrCoreShapes*`, `Section15MaintrUpCounts*` | The actual selected union satisfies the printed constant-200 bound. Literal complete MAINTRUP outputs are elementary atom shapes, have zero 44 count, and Four count at most `|XPlusZero| + |extraMarks| + rho(A)`. Actual B outputs occur only in the core. Retained atomless residuals leave these shape counts unchanged; native empty-edge components remain a separate issue. |
@@ -158,8 +172,11 @@ theorems that can be freely postulated:
    of the relevant all-C molecule, with exhaustive event identity and original
    particle labels. Transport of atom-set line convexity must use that actual
    correspondence. Mere raw incidence well-formedness is insufficient.
-2. The original NoTwo structural prerequisite is not derived from bare
-   paper admissibility or treated as an additional allowed external theorem.
+2. NoTwo is now derived from an actual all-C topological or associated
+   reduction, including exact nonzero associated-indicator support. It is
+   not derived from bare paper admissibility or treated as an allowed
+   external theorem. The required actual reduction must still be obtained
+   on any final source carrier where this result is used.
    Both full actual TRANS directions and all four printed shape counts are
    proved under that qualification. Reversing only the control relation was
    not used as a substitute for proving actual original-output identity.
@@ -173,8 +190,10 @@ theorems that can be freely postulated:
    upper bound and zero 44 count. Actual full MAINTRUP B-goodness is proved
    through the constructed common-source readers on the original weak cell. The
    original pair lower bound is now also derived by reusing the existing
-   local Section-11/13 event and potential proofs. The general/dual
-   Option-2 statement and native-component good/bad accounting remain internal.
+   local Section-11/13 event and potential proofs. Complete original-data
+   MAINTRDN execution is now also constructed in the nonempty-lower context;
+   its quantitative and physical-goodness assembly, the general Option-2
+   statement and native-component good/bad accounting remain internal.
    The literal macro graph, rank, forest, degree-three seed and constant-10
    bound are proved. Directly
    using `degreeIn A` on the original ambient molecule would incorrectly
@@ -211,9 +230,11 @@ theorems that can be freely postulated:
    a proved reduction or treatment of the nonfull case. Adding fullness to
    the final target would change its quantifiers and is not permitted.
 
-The physical `NoTwoOvSegments` input remains explicit where reused. The
+The physical `NoTwoOvSegments` input remains explicit at generic graph APIs. The
 baseline's `Proposition104NoTwoOvSegments` proves obstruction consequences;
-it does not derive the needed exclusion from bare admissibility.
+it does not derive the needed exclusion from bare admissibility. The new
+`Section15PhysicalNoTwoAssociated` does derive the exclusion from an actual
+associated reduction, without adding it as an independent physical premise.
 The existing `ToyCutNoTwo` module preserves a supplied exclusion under
 each actual cut. Its propagation through both TRANS histories and MAINTR
 preprocessing is proved here. Propagation through the remaining complete
@@ -222,8 +243,11 @@ MAINTR history is internal composition work, not another external input.
 ## Unclosed quantitative targets, with the printed constants
 
 These are source targets, not newly assumed Lean fields or closed theorems.
-For Proposition 15.10 Option 1, the still-unproved physical-good count is
+For Proposition 15.10 Option 1, the still-unproved complete-output physical-good count is
 `#good >= |Y_1|/10 - rho(A) - 1`, alongside its source shape counts.
+The exact inequality has now been proved for weak-good original pieces in
+the actual chronological records. Its transfer to the heterogeneous actual
+complete outputs is not silently identified with that local count.
 For Option 2 the target is `#44 = 0`, every `33B` physically good, and
 `#33A + #33B >= (connPlus - 10^5*(|Y_1| + rho(A) + |X_0^+|))/10`,
 with `#4 <= |Y_1| + rho(A) + |X_0^+|` (and the literal dual).
@@ -324,11 +348,25 @@ individual strict compilation. This audit does not cover later uncommitted
 continuation files. The checkpoint umbrella contains precisely the frozen
 tracked modules, not those unfinished continuation files.
 
-The resumed canonical full verification is still in its initial cold build
-(11652/11796 jobs in the last recorded progress sample) and has not reached
-a successful ten-stage completion. The new checkpoint therefore retains
+The resumed canonical full verification finished stage 1 successfully
+(11796 build jobs). It stopped at stage 2 because later untracked
+continuation sources were intentionally not yet in the frozen umbrella.
+Thus no successful ten-stage completion has been obtained. The checkpoint retains
 the user's explicit permission to publish audited partial work, and is not
 presented as a whole-repository verified release.
+
+The next 27-module batch passed individual strict compilation, including
+fresh root checks after the MAINTRDN final-state type alignment fixes.
+Its expanded 144-declaration combined strict audit passed: 144 expected
+results, 144 present, no missing or extra result and no forbidden axiom.
+Only `propext`, `Classical.choice`, and `Quot.sound` occur. It is recorded as
+`tmp/Section15ThirdCheckpointAudit144.lean` with output in
+`tmp/section15-third-checkpoint-audit-144.log`; the 117-declaration earlier
+sub-batch audit also passed. Later continuation files
+are not included in that frozen source set. A successful build of an
+earlier source graph is not a verification receipt for these new files.
+This checkpoint therefore contains 181 Section-15 worker modules and 1291
+registered worker declarations in total, not a completion percentage.
 New `Section15WeakDegeneracy` and `Section15WeakSplitting` modules have
 passed individual strict compilation. They construct at most
 `(2^18)^|A|` Boolean profiles of original same-atom distinct-edge velocity
