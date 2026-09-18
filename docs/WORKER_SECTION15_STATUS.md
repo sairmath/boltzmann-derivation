@@ -4,6 +4,16 @@ Repository: `sairmath/boltzmann-derivation`.
 Branch: `worker/section15-error-cutting`.
 Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
 
+Current continuation (not yet a new full-gate receipt): the latest fully
+verified and pushed source checkpoint is `a7fec1c599bccfd363d7d0dbca039d95ecfaf6c6`,
+with verification receipt `aee3f4a72c37e47d130b43b0b4a57b1fde8f0e22`.
+Subsequent work proves actual E-word identity, a measurable physical bad
+domain and the genuine E/T bad-mass estimate, and constructs actual ordered
+sector densities without the impossible legacy global context. The
+exceptional-terminal structural engine is being generalized with an explicit
+backward-compatibility gate. Its incomplete working-tree state is NOT covered
+by the twelfth receipt. No full Section-15 or physical (3.20) closure is claimed.
+
 Delivery status (2026-09-18 local date): the twelfth continuation follows
 fully verified and pushed code commit
 `b8ea4b08521bcf03b1bcffeb77b0dc517e5385fd` and receipt
@@ -103,6 +113,52 @@ NoTwo structural hypotheses. Outside that context, the two-bond construction
 is a raw multigraph extension, not silently the original source definition.
 
 ## Source mapping: established components
+
+### Thirteenth continuation in progress: genuine physical error and exceptional splice
+
+| Source | Modules | Exact scope |
+|---|---|---|
+| Proposition 4.5(1), finite AE selection | `HardSphere/Section15FiniteAESelection` | Selects a certificate TOGETHER with its own all-horizon finiteness witness from the explicit ordinary AE existence input. No finiteness is transferred to an arbitrary independently chosen certificate. No existence axiom is added. |
+| Definitions 3.7 and 4.1, SAME original E history | `Section15CanonicalExtendedWord`, `Section15ExtendedWordHeadIdentity`, `Section15ExtendedWordSuffixIdentity`, `Section15ExtendedWordIdentity`, `Molecule/Section15ExtendedWordIdentityAE` | Proves genuine all-pair canonical E coverage and identifies every admitted word positionwise with the original unordered physical events. Original event order and parallel multiplicity are retained. Boundary exclusions are discharged on ONE initial AE set before all certificates, finite horizons, labelings and words; equal length/output is never substituted for event identity. |
+| Definition 4.3 and Proposition 4.7, actual cap-good agreement | `Section15ComponentCapsConverse`, `Section15ComponentCapsTransport`, `Section15CausalCapGoodAdmission`, `Section15CausalCapGoodAgreement`, `Section15PhysicalSectorAgreement`, `Molecule/Section15ExtendedCausalWordAdmission` | Derives original prefix caps and every event gate, transports caps by genuine event-preserving graph isomorphisms, and proves actual E/T equality on cap-good histories. First-bad agreement stops at the event's INCOMING value, not an after-event midpoint. Sector clients use the unchanged Configuration d N, including N = 0. |
+| Definitions 4.6 and 4.8, literal physical bad domain | `Section15PhysicalBadWordSource`, `Section15PhysicalBadWordIdentity` | Defines the countable union of actual original E branch sources with a bad word and proves joint query/input measurability. Canonical badness gives membership pointwise. Conversely, the SAME uniform initial AE set identifies membership exactly with the actual physical component-cap violation, independently of original line-label orientation. This is a countable word union, not a global molecular enumeration. |
+| (3.4), (4.12), first analytic step of (5.98) | `Section15CausalDensityAlgebra`, `Section15CausalFiberRestriction`, `Section15PhysicalBadWordError` | Retains both genuine physical preimage subtypes and the same density. Actual off-bad map equality and both forward null-image laws yield the signed bad-density restriction identity and L1 bound by twice the actual bad-input mass. Measurability and off-domain agreement are proved, not supplied as final-result premises. The separate molecular majorant remains open. |
+| (4.13)--(4.14), actual finite ordered density products | `Section15SectorTransport`, `Section15LayeredSectorDensity` | Reuses Definition48IntegrableSectorDensity and the original parameter, positive-layer and ordered-product carriers. The new finite AE layer package contains only actual E/causal certificate selections and their own finite histories. Integral preservation and L1 contraction are proved. Each actual layer error is E applied to the previous product minus the current causal product, with zero signed integral and its proved bad-mass bound. No arbitrary error field or legacy global dynamics inhabitant is supplied. |
+| (4.16), actual final-time density difference | `Section15AccumulatedSectorError`, `Section15ExtendedSectorAlgebra`, `Section15SectorTelescoping`, `Section15ExtendedFiniteSemigroup`, `Section15ExtendedSectorSemigroup`, `Section15SectorFinalTime` | Constructs the literal accumulated sum and proves its AE telescope. The actual E semigroup is DERIVED from finite certificate restart, fixed-query contact exclusion and finite-history uniqueness, then transferred through original physical fiber sums. Thus E(tau)^L equals actual E(L tau) AE, and the actual final-time density difference is bounded by twice the sum of the genuine layer bad masses. No semigroup premise, pointwise density equality, legacy global oracle, grandcanonical sum or molecular majorant is asserted. |
+| (4.17)--(4.18), actual finite correlation tails | `Section15FiniteCorrelation` | Fubini derives integrable marginals on the original configuration append map. Finite tail integration preserves exactly epsilon^(s*(d-1)) and 1/n!, identifies the actual final E-tail minus ordered causal-tail difference AE, and bounds its L1 norm by twice the correspondingly weighted genuine layer bad masses. The distinct finite grandcanonical sector sum uses 1/N! outside the sector density. Infinite convergence and the molecular majorant are not assumed or claimed by this finite endpoint. |
+| (4.18), genuine summable signed-error tail series | `Section15SummableCorrelation` | Given explicit factorial-weighted summability of the actual layer bad masses, derives summability of the actual error-tail L1 norms, AE absolute convergence, integrability, the unchanged coefficient-2 bound, and L1 convergence of the same finite partials. The assumption is numerical summability, not convergence or a bound of the desired error. Separate E and causal infinite correlation series are not inferred to converge merely because their signed difference does. |
+| (5.96), actual including-event rooted witness | `Molecule/Section15RootPaddingRank`, `HardSphere/Section15FirstBadRootPaddingData`, `Section15FirstBadRootPaddingWitness` | Proves an actual atom/bond graph isomorphism under addition of any number of missing root spectators, hence exact rank preservation. The first-bad E event yields the same nonempty component, genuine after-event midpoint, both original violation alternatives, exact roots [s], original label union inside [N], the 3 Lambda bound and the original absolute (7.5) clocks. The explicit s <= N hypothesis is not inferred from s <= Lambda. No padded E trajectory or reduction indicator is asserted. |
+| Definition 3.20(4), complete actual exceptional top clause | `Molecule/Section15RootPaddingTopClause`, `Section15WordComponentTopClause`, `HardSphere/Section15FirstBadTruncationTopClause` | Derives unchanged atom-component count, original C atoms and the assertion that every induced empty line is a root. Native connectedness and a retained actual event supply these premises for the SAME word component. A genuine first-bad E history therefore constructs the full original top clause in exact root fiber [s], with unchanged 3 Lambda and 2 Gamma constants and both badness alternatives. This is not yet the lower-layer splice or the complete multi-layer truncation representative. |
+| (5.96), actual associated source rather than a padded E fiction | `Molecule/Section15RootPaddingRegularState`, `Section15RootPaddingPhysicalReader`, `HardSphere/Section15RootPaddingActualState`, `Section15RootPaddingActualReduction`, `Section15RootPaddingActualInitial`, `Molecule/Section15RootPaddingFull` | Constructs all original and spectator edge phases, regular contacts and injective event clocks from the SAME physical history. Simultaneous phase/clock translation gives the actual thirteen-field associated reduction. The assembled initial configuration is exactly the original configuration restricted by the retained particle embedding, including freely moving missing-root spectators. Fullness follows from the original word's literal full edge forms and actual component restriction. The trajectory is not claimed to be the unrestricted E flow of the padded particles. The computed prescribed rule is certified below; identification with the original selected-flow/indicator interface remains separate. |
+| Definition 3.17, computed original event matching | `Molecule/Section15PrescribedWordMatcher`, `Section15PrescribedWordActual`, `Section15PrescribedWordCatalogue` | Defines deterministic consumption of the actual unordered physical pair word using the original next-atom gate and its proved uniqueness. On the SAME regular assembly it consumes exactly the atoms with original time below the query, hence exactly the actual reduction's completedBefore set. This derives the original collision/precontact/next-atom criterion without an acceptance or oracle-alignment premise. The total history law is constructed in the next row; the selected flow and physical indicator remain separate. The legacy first-band zeroLayer_empty rule is not used. |
+| Definitions 3.15--3.17, actual global prescribed certificate | `HardSphere/Section15PrescribedWordHistory`, `Molecule/Section15PrescribedHistoryGoverning`, `Section15PrescribedHistoryActual`, `Section15PrescribedAssembledCertificate` | Closed-history equality determines the SAME chronological unordered word, independently of finite regular extension. This gives a total governing Boolean, with no universal history-finiteness assertion. The genuine original assembly satisfies its collision iff and pointwise free flight globally; all-horizon regularity and global finite collision set are proved from the finite atom carrier. Same-rule finite certificates with the same initial state agree on closed prefixes. No old zero-layer oracle, arbitrary-certificate finiteness, AE-to-arbitrary-state specialization, selected-flow identity or physical indicator is asserted. |
+| Definitions 3.8 and 3.22, exact selected associated reduction | `HardSphere/Section15FiniteAECanonicalSelection`, `Molecule/Section15PrescribedSelectedAssembly` | Exposes the canonical selector's exact finite-existence failure set. The concrete assembled initial state is pointwise good by its OWN global finite certificate; no AE statement is specialized to it. Jointly selected finiteness and finite-history uniqueness prove whole-trajectory equality, every-fallback raw output equality, and the EXISTING original associated-reduction predicate. Ordinary AE finite existence for this computed rule is explicit. New-rule flow measurability and the legacy total-realization/oracle indicator interface remain separate; no bad-state certificate is fabricated. |
+| (5.88), exceptional structural input and original labels | `Section15ExceptionalSequence`, `Section15ExceptionalSequenceSource`, `Section15ExceptionalSequencePushout`, `Section15ExceptionalLabelContinuity`, `Section15TerminalAnchoredLabels` | The structural input does not impose regularity on the exceptional terminal. A precise future-label/root condition implies the real adjacent-interface kernel, but is not asserted for arbitrary source pieces. Independently, an unconditional injective labeling of the SAME pushout preserves EVERY original terminal label and assigns fresh names only to owners not meeting the terminal. It never identifies unrelated equal old names or changes the first-bad terminal's physical participants. The following row supplies structural boundary transport; integral transport remains separate. |
+| (5.88), constructed boundary reindexing and exact inherited kernel | `Section15TerminalAnchoredBoundary`, `Section15TerminalAnchoredSequence`, `Section15TerminalAnchoredKernel` | Constructs the complete new root family including index zero. Every previous selected LINE set and every current/previous root cardinality stays unchanged; adjacent boundary sets agree, original lower regularity/descent transports, and the terminal set is H. The new matching selects exactly the original participant, so the generated pushouts are explicitly equivalent. The existing structural engine's full inherited-label kernel is PROVED for this constructed sequence, with no kernel/continuity premise. This is structural reindexing, not yet a bijection of physical summation indices or an integral identity. |
+| (5.88), actual well-formed labeled splice and exact roots | `Section15TerminalAnchoredCandidate`, `Section15TerminalAnchoredRoots` | Labels the existing structural candidate's actual raw line carrier by the injective terminal-anchored pushout map. Every terminal physical particle name is preserved and each source-piece line has its proved new name. The actual terminal-root equivalence proves the candidate root-label set is EXACTLY H, not only equicardinal. The molecule data and complete well-formedness come from the single generalized structural engine. This is not yet the complete multi-layer corrected representative or its physical integral identity. |
+| Definition 3.20(4), complete genuine first-layer representative | `Section15FirstLayerTruncation` | At ell = 1, proves complete lifespan coverage and the real empty initial-link graph forest; strictly lower clauses have no indices. The SAME actual first-bad root-padded component therefore satisfies the full corrected truncation representative predicate. Its class is constructed in the exact literal root fiber H without an enumeration or changed representative. This closes the first-layer representative construction, not multi-layer splicing or the physical equation-(3.20) inequality. |
+| Proposition 15.1 primitive branch, a genuine local nonfull extension | `Molecule/Cutting/Section15NonfullStrongPair` | The original strong-pair endpoint condition implies that each fixed port in its converted 33A is newly fixed. Hence the actual original first free pair is full and is a good44 with the SAME reader image, even when the ambient molecule is nonfull. The remaining nonfull remainder's endpoint-local MONO conditions are separate; unrestricted Proposition 15.1 is not claimed. |
+| Proposition 15.1 primitive continuation with weaker ORIGINAL endpoint conditions | `Molecule/Cutting/Section15NonfullPrimitiveRemainder`, `Section15NonfullPrimitiveNative` | Replaces ambient fullness by original no-bottom-fixed ports on surviving descendants and original no-top-fixed ports on their complement. From those precise source conditions it derives actual saved-remainder MONO and constructs the literal remainder sweep with unchanged reader, elementary later outputs, no Four/33B/44, one native component per later output, and the retained native-empty residual. Original native connectedness yields the SAME qualified native inventory and reader: every component is Good or Normal, Good >= 1, Bad = 0, and the original weighted gain follows. Arbitrary nonfullness does not imply the retained endpoint conditions; unrestricted Proposition 15.1 remains open. |
+
+The page-57 convention immediately before (5.88) treats the single-layer
+classes as unlabeled. Consequently arbitrary auxiliary lower representatives
+need not satisfy original-label non-reappearance. The terminal-anchored
+construction addresses the structural label obstruction without assuming
+the desired final kernel, while preserving the actual exceptional terminal.
+It does not by itself justify relabeling summation indices or changing
+integration variables in the physical majorant. Those identities must still
+be proved on the original exact root fiber.
+
+The thirteenth production inventory is now frozen at 62 new modules with
+336 public declarations, plus 806 new structural-engine declarations in
+44 reused baseline modules. Every new module has an individual strict
+check. The complete 1142-new-declaration aggregate audit passed with exactly
+the standard three axioms; registration additionally backfills 68 existing
+public constructors, projections and instances from the old compatibility
+API. Those 68 are not new mathematical results. The 44-module strict
+structural-engine rerun and 14 unchanged downstream consumers passed;
+the remaining consumers are being checked by the canonical repository gate. No
+earlier full-gate receipt is reused for these sources.
 
 ### Twelfth continuation: actual first-bad cutting and causal word rigidity
 
@@ -603,11 +659,15 @@ The least bad original event, its actual doubled cap/rank window and
 the unchanged word/component count transport are now constructed. A real
 post-event noncollision query includes exactly that prefix. Complete
 ambient component restrictions preserve actual edges, events, clocks and
-particles, and their cutting needs only the ambient E certificate. What
-is still missing is the nongrid/top-layer source identification with the
-original shifted clock, adjoining exactly the missing root labels as
-empty spectator lines, and identifying the supplied error contribution
-with a realizable physical
+particles, and their cutting needs only the ambient E certificate. The
+twelfth and current thirteenth continuations now construct the actual
+nongrid padded source, original shifted clock, exact missing spectator
+roots and all thirteen associated-reduction fields. The computed prescribed
+history rule also has a genuine global certificate on that SAME assembly.
+Its selected-flow/indicator compatibility and the full multi-layer physical
+majorant still require proof. Genuine finite-sector final-time errors are
+constructed independently, but they are not silently identified with the
+legacy
 `definition48ErrorCorrelation` in
 [TruncatedCorrelation.lean](../Boltzmann/HardSphere/TruncatedCorrelation.lean).
 Its CURRENT global input is provably uninhabited as recorded above;
@@ -657,6 +717,36 @@ BFK/Alexander inputs.
   as a counterexample to the complete preprocessed Section 15 context.
 
 ## Verification receipt
+
+### Thirteenth checkpoint source freeze, full gate pending
+
+This continuation has 62 new Section-15 modules and 336 new public
+declarations. The single existing equation-(5.88) structural engine is
+generalized in 44 baseline modules, adding 806 public structural APIs while
+retaining the old regular-sequence names and computational compatibility
+wrappers. No second independent mathematical gluing proof engine is added.
+The new worker-module inventory is 523; the worker's genuinely new
+registered declaration inventory is 3665. Counts are not closure percentages.
+
+All 62 new modules passed individual strict `--trust=0`,
+`-DwarningAsError=true`, `-DautoImplicit=false` compilation. The aggregate
+`tmp/Section15ThirteenthFrozenAudit.lean` passed on 2026-09-18 at 20:32 UTC;
+`tmp/section15-thirteenth-frozen-audit.log` contains exactly 1142 expected and
+1142 returned results, no missing or extra declaration, no diagnostic, and
+only `propext`, `Classical.choice` and `Quot.sound`.
+
+The declaration registry and tracked full audit add those 1142 entries and
+backfill 68 already existing public compatibility constructors, projections
+and instances, for 1210 additional registry/audit entries. The umbrella has
+3558 imports. The import-layer check passed with 7548 internal edges, and
+the English-documentation and local-link checks passed. The final normalized
+44-module source passed strict compilation. Complete compatibility audits
+returned 1538 core, 77 geometric and 40 structural-sequence declarations,
+all with only the standard three axioms. Fourteen unchanged downstream
+consumers passed strict compilation, including the repaired computational
+normal-form boundary. Remaining consumer regression is delegated to the
+canonical full build, not claimed to have passed. The full gate and delivery SHA will be recorded
+after they actually complete; this is not yet a full verification receipt.
 
 ### Twelfth checkpoint freeze
 

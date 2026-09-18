@@ -18,6 +18,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -27,7 +28,7 @@ theorem Equation588CandidateRawTraversalSegment.rawWalk_edge_owner
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {piece : PositiveCumulantLayerIndex ell.1}
     {incoming top : (sequence.pieces piece).1.data.incidence.Edge}
     {atom : (sequence.pieces piece).1.data.incidence.Atom}
@@ -48,7 +49,7 @@ theorem Equation588CandidateRawTraversalSegment.rawWalk_edge_mem_ownerFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {owner : Equation588PushoutLine sequence}
     (occurrence : Equation588PushoutLineOccurrence sequence owner)
     {atom : (sequence.pieces occurrence.1.1).1.data.incidence.Atom}
@@ -79,5 +80,155 @@ theorem Equation588CandidateRawTraversalSegment.rawWalk_edge_mem_ownerFiber
     _ = owner := occurrence.2
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+theorem Equation588CandidateRawTraversalSegment.rawWalk_edge_mem_ownerFiber :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {owner :
+      @Equation588PushoutLine parameters ell H
+        sequence}
+    (occurrence :
+      @Equation588PushoutLineOccurrence parameters ell H
+        sequence owner)
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence
+                (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence
+                (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))
+        (Sigma.snd.{0, 0}
+          (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+            sequence owner occurrence))
+        atom
+        (Sigma.snd.{0, 0}
+          (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+            sequence owner occurrence))}
+    (segment :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence
+        (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+        (Sigma.snd.{0, 0}
+          (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+            sequence owner occurrence))
+        (Sigma.snd.{0, 0}
+          (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+            sequence owner occurrence))
+        atom walk)
+    (rawEdge :
+      RawIncidence.Edge
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)),
+    Membership.mem.{0, 0}
+        (RawIncidence.LineTraversal.edges
+          (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+            sequence
+            (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner occurrence))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner occurrence))
+            atom walk segment))
+        rawEdge →
+      Membership.mem.{0, 0}
+        (RawIncidence.edgesOfLine
+          (@equation588CandidateRawIncidence parameters ell H
+            sequence)
+          (DFunLike.coe.{1, 1, 1}
+            (@equation588PushoutLineEquivIdentity parameters ell H
+              sequence)
+            owner))
+        rawEdge :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.rawWalk_edge_mem_ownerFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.rawWalk_edge_owner :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (segment :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk)
+    (rawEdge :
+      RawIncidence.Edge
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)),
+    Membership.mem.{0, 0}
+        (RawIncidence.LineTraversal.edges
+          (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+            sequence piece incoming top
+            atom walk segment))
+        rawEdge →
+      Eq.{1}
+        (RawIncidence.lineOfEdge
+          (@equation588CandidateRawIncidence parameters ell H
+            sequence)
+          rawEdge)
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588PushoutLineEquivIdentity parameters ell H
+            sequence)
+          (@equation588PushoutLineMk parameters ell H
+            sequence
+            (Sigma.mk.{0, 0} piece
+              (RawIncidence.lineOfEdge
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence piece))))
+                incoming)))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.rawWalk_edge_owner parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

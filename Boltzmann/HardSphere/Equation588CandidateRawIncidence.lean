@@ -18,6 +18,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -30,7 +31,7 @@ abbrev Equation588LocalEdgePortFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588TaggedEdge sequence) :=
   {port : (sequence.pieces edge.1).1.data.incidence.Port //
     (sequence.pieces edge.1).1.data.incidence.portEdge port = edge.2}
@@ -41,7 +42,7 @@ def equation588LocalEdgePortFiberEquivTagged
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588TaggedEdge sequence) :
     Equation588LocalEdgePortFiber edge ≃
       Equation588TaggedEdgePortFiber edge := by
@@ -71,7 +72,7 @@ def equation588TaggedAtomKind
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (atom : Equation588TaggedAtom sequence) : AtomKind :=
   (sequence.pieces atom.1).1.data.incidence.atomKind atom.2
 
@@ -82,7 +83,7 @@ def equation588CandidateRawIncidence
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     RawIncidence where
   atomCount := Fintype.card (Equation588TaggedAtom sequence)
   edgeCount := Fintype.card (Equation588GlobalEdgeSlot sequence)
@@ -109,7 +110,7 @@ def equation588CandidateRawIncidence
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (atom : Equation588TaggedAtom sequence) :
     (equation588CandidateRawIncidence sequence).atomKind
         (equation588TaggedAtomEquivIdentity sequence atom) =
@@ -120,7 +121,7 @@ def equation588CandidateRawIncidence
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (edge : Equation588GlobalEdgeSlot sequence) :
     (equation588CandidateRawIncidence sequence).edgeForm
         (equation588GlobalEdgeSlotEquivIdentity sequence edge) =
@@ -131,7 +132,7 @@ def equation588CandidateRawIncidence
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (port : Equation588TaggedPort sequence) :
     (equation588CandidateRawIncidence sequence).portEdge
         (equation588TaggedPortEquivIdentity sequence port) =
@@ -143,7 +144,7 @@ def equation588CandidateRawIncidence
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (port : Equation588TaggedPort sequence) :
     (equation588CandidateRawIncidence sequence).portAtom
         (equation588TaggedPortEquivIdentity sequence port) =
@@ -155,7 +156,7 @@ def equation588CandidateRawIncidence
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (port : Equation588TaggedPort sequence) :
     (equation588CandidateRawIncidence sequence).portSide
         (equation588TaggedPortEquivIdentity sequence port) =
@@ -166,7 +167,7 @@ def equation588CandidateRawIncidence
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (edge : Equation588GlobalEdgeSlot sequence) :
     (equation588CandidateRawIncidence sequence).lineOfEdge
         (equation588GlobalEdgeSlotEquivIdentity sequence edge) =
@@ -182,7 +183,7 @@ abbrev Equation588CandidateRawEdgePortFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (slot : Equation588GlobalEdgeSlot sequence) :=
   {port : (equation588CandidateRawIncidence sequence).Port //
     port ∈ (equation588CandidateRawIncidence sequence).portsOfEdge
@@ -194,7 +195,7 @@ def equation588GlobalEdgeSlotPortFiberEquivCandidateRaw
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (slot : Equation588GlobalEdgeSlot sequence) :
     Equation588GlobalEdgeSlotPortFiber slot ≃
       Equation588CandidateRawEdgePortFiber slot where
@@ -221,7 +222,7 @@ theorem equation588CandidateRaw_portsOfEdge_card
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (slot : Equation588GlobalEdgeSlot sequence) :
     ((equation588CandidateRawIncidence sequence).portsOfEdge
       (equation588GlobalEdgeSlotEquivIdentity sequence slot)).card =
@@ -238,7 +239,7 @@ def equation588SurvivingLocalEdgePortFiberEquivCandidateRaw
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588SurvivingTaggedEdge sequence) :
     Equation588LocalEdgePortFiber edge.1 ≃
       Equation588CandidateRawEdgePortFiber (Sum.inl edge) :=
@@ -251,7 +252,7 @@ abbrev Equation588LocalEdgePortSideFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588TaggedEdge sequence) (side : Side) :=
   {port : Equation588LocalEdgePortFiber edge //
     (sequence.pieces edge.1).1.data.incidence.portSide port.1 = side}
@@ -261,7 +262,7 @@ abbrev Equation588CandidateRawEdgePortSideFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (slot : Equation588GlobalEdgeSlot sequence) (side : Side) :=
   {port : Equation588CandidateRawEdgePortFiber slot //
     (equation588CandidateRawIncidence sequence).portSide port.1 = side}
@@ -272,7 +273,7 @@ def equation588SurvivingLocalEdgePortSideFiberEquivCandidateRaw
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588SurvivingTaggedEdge sequence) (side : Side) :
     Equation588LocalEdgePortSideFiber edge.1 side ≃
       Equation588CandidateRawEdgePortSideFiber (Sum.inl edge) side :=
@@ -293,7 +294,7 @@ def equation588LocalPortsOfEdgeOnSideEquivFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588TaggedEdge sequence) (side : Side) :
     {port // port ∈
       (sequence.pieces edge.1).1.data.incidence.portsOfEdgeOnSide
@@ -316,7 +317,7 @@ def equation588CandidateRawPortsOfEdgeOnSideEquivFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (slot : Equation588GlobalEdgeSlot sequence) (side : Side) :
     {port // port ∈ (equation588CandidateRawIncidence sequence).portsOfEdgeOnSide
       (equation588GlobalEdgeSlotEquivIdentity sequence slot) side} ≃
@@ -347,7 +348,7 @@ def equation588SourcePortsOfEdgeOnSideEquivCandidateRaw
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588SurvivingTaggedEdge sequence) (side : Side) :
     {port // port ∈
       (sequence.pieces edge.1.1).1.data.incidence.portsOfEdgeOnSide
@@ -368,7 +369,7 @@ theorem equation588CandidateRaw_source_portsOfEdgeOnSide_card
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588SurvivingTaggedEdge sequence) (side : Side) :
     ((equation588CandidateRawIncidence sequence).portsOfEdgeOnSide
       (equation588GlobalEdgeSlotEquivIdentity sequence (Sum.inl edge))
@@ -386,7 +387,7 @@ abbrev Equation588GlobalEdgeSlotPortSideFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (slot : Equation588GlobalEdgeSlot sequence) (side : Side) :=
   {port : Equation588GlobalEdgeSlotPortFiber slot //
     equation588TaggedPortSide sequence port.1 = side}
@@ -396,7 +397,7 @@ def equation588GlobalEdgeSlotPortSideFiberEquivCandidateRaw
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (slot : Equation588GlobalEdgeSlot sequence) (side : Side) :
     Equation588GlobalEdgeSlotPortSideFiber slot side ≃
       Equation588CandidateRawEdgePortSideFiber slot side :=
@@ -421,7 +422,7 @@ def equation588CompressionBondRoleSideFiberEquivCandidateRaw
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (bond : Equation588GlobalCompressionBond sequence) (side : Side) :
     Equation588CompressionBondRoleSideFiber side ≃
       Equation588CandidateRawEdgePortSideFiber
@@ -446,7 +447,7 @@ theorem equation588CandidateRaw_compression_portsOfEdgeOnSide_card
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (bond : Equation588GlobalCompressionBond sequence) (side : Side) :
     ((equation588CandidateRawIncidence sequence).portsOfEdgeOnSide
       (equation588GlobalEdgeSlotEquivIdentity sequence
@@ -468,7 +469,7 @@ theorem equation588CandidateRaw_bond_portsOfEdgeOnSide_card
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (edge : (equation588CandidateRawIncidence sequence).Edge)
     (bond : (equation588CandidateRawIncidence sequence).edgeForm edge =
       .bond)
@@ -505,7 +506,7 @@ theorem equation588CandidateRawIncidence_bondOrientationWellFormed
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     (equation588CandidateRawIncidence sequence).BondOrientationWellFormed where
   bottomPort_card edge bond :=
     equation588CandidateRaw_bond_portsOfEdgeOnSide_card
@@ -522,7 +523,7 @@ def equation588LocalPortsOfEdgeEquivFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588TaggedEdge sequence) :
     {port // port ∈
       (sequence.pieces edge.1).1.data.incidence.portsOfEdge edge.2} ≃
@@ -542,7 +543,7 @@ def equation588SourcePortsOfEdgeEquivCandidateRaw
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588SurvivingTaggedEdge sequence) :
     {port // port ∈
       (sequence.pieces edge.1.1).1.data.incidence.portsOfEdge edge.1.2} ≃
@@ -556,7 +557,7 @@ theorem equation588CandidateRaw_source_portsOfEdge_card
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588SurvivingTaggedEdge sequence) :
     ((equation588CandidateRawIncidence sequence).portsOfEdge
       (equation588GlobalEdgeSlotEquivIdentity sequence
@@ -572,7 +573,7 @@ theorem equation588CandidateRaw_allEmpty_portsOfEdge_card
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (line : Equation588AllEmptyPushoutLine sequence) :
     ((equation588CandidateRawIncidence sequence).portsOfEdge
       (equation588GlobalEdgeSlotEquivIdentity sequence
@@ -586,7 +587,7 @@ theorem equation588CandidateRawIncidence_nonemptyEndsHaveOnePort
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     (equation588CandidateRawIncidence sequence).NonemptyEndsHaveOnePort := by
   intro edge status nonempty
   let slot := (equation588GlobalEdgeSlotEquivIdentity sequence).symm edge
@@ -610,7 +611,7 @@ theorem equation588CandidateRawIncidence_emptyEndsHaveNoPorts
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     (equation588CandidateRawIncidence sequence).EmptyEndsHaveNoPorts := by
   intro edge emptyEnd
   let slot := (equation588GlobalEdgeSlotEquivIdentity sequence).symm edge
@@ -637,7 +638,7 @@ abbrev Equation588TaggedAtomPortSideFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (atom : Equation588TaggedAtom sequence) (side : Side) :=
   {port : Equation588TaggedPort sequence //
     equation588TaggedPortAtom sequence port = atom ∧
@@ -649,7 +650,7 @@ def equation588LocalAtomPortSideFiberEquivTagged
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (atom : Equation588TaggedAtom sequence) (side : Side) :
     {port // port ∈
       (sequence.pieces atom.1).1.data.incidence.portsAtAtomOnSide
@@ -686,7 +687,7 @@ abbrev Equation588CandidateRawAtomPortSideFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (atom : Equation588TaggedAtom sequence) (side : Side) :=
   {port : (equation588CandidateRawIncidence sequence).Port //
     port ∈ (equation588CandidateRawIncidence sequence).portsAtAtomOnSide
@@ -698,7 +699,7 @@ def equation588TaggedAtomPortSideFiberEquivCandidateRaw
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (atom : Equation588TaggedAtom sequence) (side : Side) :
     Equation588TaggedAtomPortSideFiber atom side ≃
       Equation588CandidateRawAtomPortSideFiber atom side where
@@ -733,7 +734,7 @@ def equation588LocalAtomPortSideFiberEquivCandidateRaw
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (atom : Equation588TaggedAtom sequence) (side : Side) :
     {port // port ∈
       (sequence.pieces atom.1).1.data.incidence.portsAtAtomOnSide
@@ -748,7 +749,7 @@ theorem equation588CandidateRaw_portsAtAtomOnSide_card
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (atom : Equation588TaggedAtom sequence) (side : Side) :
     ((equation588CandidateRawIncidence sequence).portsAtAtomOnSide
       (equation588TaggedAtomEquivIdentity sequence atom) side).card =
@@ -763,7 +764,7 @@ theorem equation588CandidateRawIncidence_atomsHaveTwoTopPorts
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     (equation588CandidateRawIncidence sequence).AtomsHaveTwoTopPorts := by
   intro rawAtom
   let atom := (equation588TaggedAtomEquivIdentity sequence).symm rawAtom
@@ -779,7 +780,7 @@ theorem equation588CandidateRawIncidence_atomsHaveTwoBottomPorts
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     (equation588CandidateRawIncidence sequence).AtomsHaveTwoBottomPorts := by
   intro rawAtom
   let atom := (equation588TaggedAtomEquivIdentity sequence).symm rawAtom
@@ -799,7 +800,7 @@ theorem equation588CandidateRawIncidence_arityWellFormed
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     (equation588CandidateRawIncidence sequence).ArityWellFormed :=
   ⟨(equation588CandidateRawIncidence_bondOrientationWellFormed sequence)
       |>.bondsHaveTwoPorts,
@@ -809,5 +810,1014 @@ theorem equation588CandidateRawIncidence_arityWellFormed
     equation588CandidateRawIncidence_atomsHaveTwoBottomPorts sequence⟩
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+noncomputable abbrev Equation588CandidateRawAtomPortSideFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588TaggedAtom parameters ell H
+              sequence →
+            Side → Type :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawAtomPortSideFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588CandidateRawEdgePortFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588GlobalEdgeSlot parameters ell H
+              sequence →
+            Type :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawEdgePortFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588CandidateRawEdgePortSideFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588GlobalEdgeSlot parameters ell H
+              sequence →
+            Side → Type :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawEdgePortSideFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588CandidateRawIncidence :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_allEmpty_portsOfEdge_card :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (line :
+      @Equation588AllEmptyPushoutLine parameters ell H
+        sequence),
+    Eq.{1}
+      (Finset.card.{0}
+        (RawIncidence.portsOfEdge
+          (@equation588CandidateRawIncidence parameters ell H
+            sequence)
+          (DFunLike.coe.{1, 1, 1}
+            (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+              sequence)
+            (Sum.inr.{0, 0} (Sum.inr.{0, 0} line)))))
+      (OfNat.ofNat.{0} 0) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRaw_allEmpty_portsOfEdge_card parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_bond_portsOfEdgeOnSide_card :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (edge :
+      RawIncidence.Edge
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)),
+    Eq.{1}
+        (RawIncidence.edgeForm
+          (@equation588CandidateRawIncidence parameters ell H
+            sequence)
+          edge)
+        EdgeForm.bond →
+      ∀ (side : Side),
+        Eq.{1}
+          (Finset.card.{0}
+            (RawIncidence.portsOfEdgeOnSide
+              (@equation588CandidateRawIncidence parameters ell H
+                sequence)
+              edge side))
+          (OfNat.ofNat.{0} 1) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRaw_bond_portsOfEdgeOnSide_card parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_compression_portsOfEdgeOnSide_card :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (bond :
+      @Equation588GlobalCompressionBond parameters ell H
+        sequence)
+    (side : Side),
+    Eq.{1}
+      (Finset.card.{0}
+        (RawIncidence.portsOfEdgeOnSide
+          (@equation588CandidateRawIncidence parameters ell H
+            sequence)
+          (DFunLike.coe.{1, 1, 1}
+            (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+              sequence)
+            (Sum.inr.{0, 0} (Sum.inl.{0, 0} bond)))
+          side))
+      (OfNat.ofNat.{0} 1) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRaw_compression_portsOfEdgeOnSide_card parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_portsAtAtomOnSide_card :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (atom :
+      @Equation588TaggedAtom parameters ell H
+        sequence)
+    (side : Side),
+    Eq.{1}
+      (Finset.card.{0}
+        (RawIncidence.portsAtAtomOnSide
+          (@equation588CandidateRawIncidence parameters ell H
+            sequence)
+          (DFunLike.coe.{1, 1, 1}
+            (@equation588TaggedAtomEquivIdentity parameters ell H
+              sequence)
+            atom)
+          side))
+      (Finset.card.{0}
+        (RawIncidence.portsAtAtomOnSide
+          (MoleculeData.incidence
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence
+                  (Sigma.fst.{0, 0} atom)))))
+          (Sigma.snd.{0, 0} atom) side)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRaw_portsAtAtomOnSide_card parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_portsOfEdge_card :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (slot :
+      @Equation588GlobalEdgeSlot parameters ell H
+        sequence),
+    Eq.{1}
+      (Finset.card.{0}
+        (RawIncidence.portsOfEdge
+          (@equation588CandidateRawIncidence parameters ell H
+            sequence)
+          (DFunLike.coe.{1, 1, 1}
+            (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+              sequence)
+            slot)))
+      (Fintype.card.{0}
+        (@Equation588GlobalEdgeSlotPortFiber parameters ell H
+          sequence slot)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRaw_portsOfEdge_card parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_source_portsOfEdge_card :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (edge :
+      @Equation588SurvivingTaggedEdge parameters ell H
+        sequence),
+    Eq.{1}
+      (Finset.card.{0}
+        (RawIncidence.portsOfEdge
+          (@equation588CandidateRawIncidence parameters ell H
+            sequence)
+          (DFunLike.coe.{1, 1, 1}
+            (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+              sequence)
+            (Sum.inl.{0, 0} edge))))
+      (Finset.card.{0}
+        (RawIncidence.portsOfEdge
+          (MoleculeData.incidence
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence
+                  (Sigma.fst.{0, 0} (Subtype.val.{1} edge))))))
+          (Sigma.snd.{0, 0} (Subtype.val.{1} edge)))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRaw_source_portsOfEdge_card parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_source_portsOfEdgeOnSide_card :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (edge :
+      @Equation588SurvivingTaggedEdge parameters ell H
+        sequence)
+    (side : Side),
+    Eq.{1}
+      (Finset.card.{0}
+        (RawIncidence.portsOfEdgeOnSide
+          (@equation588CandidateRawIncidence parameters ell H
+            sequence)
+          (DFunLike.coe.{1, 1, 1}
+            (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+              sequence)
+            (Sum.inl.{0, 0} edge))
+          side))
+      (Finset.card.{0}
+        (RawIncidence.portsOfEdgeOnSide
+          (MoleculeData.incidence
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence
+                  (Sigma.fst.{0, 0} (Subtype.val.{1} edge))))))
+          (Sigma.snd.{0, 0} (Subtype.val.{1} edge)) side)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRaw_source_portsOfEdgeOnSide_card parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawIncidence_arityWellFormed :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    RawIncidence.ArityWellFormed
+      (@equation588CandidateRawIncidence parameters ell H
+        sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_arityWellFormed parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawIncidence_atomsHaveTwoBottomPorts :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    RawIncidence.AtomsHaveTwoBottomPorts
+      (@equation588CandidateRawIncidence parameters ell H
+        sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_atomsHaveTwoBottomPorts parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawIncidence_atomsHaveTwoTopPorts :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    RawIncidence.AtomsHaveTwoTopPorts
+      (@equation588CandidateRawIncidence parameters ell H
+        sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_atomsHaveTwoTopPorts parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawIncidence_bondOrientationWellFormed :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    RawIncidence.BondOrientationWellFormed
+      (@equation588CandidateRawIncidence parameters ell H
+        sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_bondOrientationWellFormed parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateRawIncidence_edgeForm_naming :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (edge :
+      @Equation588GlobalEdgeSlot parameters ell H
+        sequence),
+    Eq.{1}
+      (RawIncidence.edgeForm
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+            sequence)
+          edge))
+      (@equation588GlobalEdgeSlotForm parameters ell H
+        sequence edge) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_edgeForm_naming parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawIncidence_emptyEndsHaveNoPorts :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    RawIncidence.EmptyEndsHaveNoPorts
+      (@equation588CandidateRawIncidence parameters ell H
+        sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_emptyEndsHaveNoPorts parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateRawIncidence_lineOfEdge_naming :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (edge :
+      @Equation588GlobalEdgeSlot parameters ell H
+        sequence),
+    Eq.{1}
+      (RawIncidence.lineOfEdge
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+            sequence)
+          edge))
+      (DFunLike.coe.{1, 1, 1}
+        (@equation588PushoutLineEquivIdentity parameters ell H
+          sequence)
+        (@equation588GlobalEdgeSlotOwner parameters ell H
+          sequence edge)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_lineOfEdge_naming parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawIncidence_nonemptyEndsHaveOnePort :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    RawIncidence.NonemptyEndsHaveOnePort
+      (@equation588CandidateRawIncidence parameters ell H
+        sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_nonemptyEndsHaveOnePort parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateRawIncidence_portAtom_naming :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence),
+    Eq.{1}
+      (RawIncidence.portAtom
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588TaggedPortEquivIdentity parameters ell H
+            sequence)
+          port))
+      (DFunLike.coe.{1, 1, 1}
+        (@equation588TaggedAtomEquivIdentity parameters ell H
+          sequence)
+        (@equation588TaggedPortAtom parameters ell H
+          sequence port)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_portAtom_naming parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateRawIncidence_portEdge_naming :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence),
+    Eq.{1}
+      (RawIncidence.portEdge
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588TaggedPortEquivIdentity parameters ell H
+            sequence)
+          port))
+      (DFunLike.coe.{1, 1, 1}
+        (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+          sequence)
+        (@equation588GlobalPortEdge parameters ell H
+          sequence port)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_portEdge_naming parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateRawIncidence_portSide_naming :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence),
+    Eq.{1}
+      (RawIncidence.portSide
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588TaggedPortEquivIdentity parameters ell H
+            sequence)
+          port))
+      (@equation588TaggedPortSide parameters ell H
+        sequence port) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_portSide_naming parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588CandidateRawPortsOfEdgeOnSideEquivFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (slot :
+              @Equation588GlobalEdgeSlot parameters ell H
+                sequence) →
+            (side : Side) →
+              Equiv.{1, 1}
+                (Subtype.{1}
+                  fun
+                    (port :
+                      RawIncidence.Port
+                        (@equation588CandidateRawIncidence parameters ell H
+                          sequence)) =>
+                  Membership.mem.{0, 0}
+                    (RawIncidence.portsOfEdgeOnSide
+                      (@equation588CandidateRawIncidence parameters ell H
+                        sequence)
+                      (DFunLike.coe.{1, 1, 1}
+                        (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+                          sequence)
+                        slot)
+                      side)
+                    port)
+                (@Equation588CandidateRawEdgePortSideFiber parameters ell H
+                  sequence slot side) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPortsOfEdgeOnSideEquivFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588CompressionBondRoleSideFiber :=
+  Section15StructuralEngine.Equation588CompressionBondRoleSideFiber
+
+noncomputable abbrev equation588CompressionBondRoleSideFiberEquivCandidateRaw :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (bond :
+              @Equation588GlobalCompressionBond parameters ell H
+                sequence) →
+            (side : Side) →
+              Equiv.{1, 1} (Equation588CompressionBondRoleSideFiber side)
+                (@Equation588CandidateRawEdgePortSideFiber parameters ell H
+                  sequence
+                  (Sum.inr.{0, 0} (Sum.inl.{0, 0} bond)) side) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CompressionBondRoleSideFiberEquivCandidateRaw parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588GlobalEdgeSlotPortFiberEquivCandidateRaw :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (slot :
+              @Equation588GlobalEdgeSlot parameters ell H
+                sequence) →
+            Equiv.{1, 1}
+              (@Equation588GlobalEdgeSlotPortFiber parameters ell H
+                sequence slot)
+              (@Equation588CandidateRawEdgePortFiber parameters ell H
+                sequence slot) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalEdgeSlotPortFiberEquivCandidateRaw parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588GlobalEdgeSlotPortSideFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588GlobalEdgeSlot parameters ell H
+              sequence →
+            Side → Type :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588GlobalEdgeSlotPortSideFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588GlobalEdgeSlotPortSideFiberEquivCandidateRaw :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (slot :
+              @Equation588GlobalEdgeSlot parameters ell H
+                sequence) →
+            (side : Side) →
+              Equiv.{1, 1}
+                (@Equation588GlobalEdgeSlotPortSideFiber parameters ell H
+                  sequence slot side)
+                (@Equation588CandidateRawEdgePortSideFiber parameters ell H
+                  sequence slot side) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalEdgeSlotPortSideFiberEquivCandidateRaw parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588LocalAtomPortSideFiberEquivCandidateRaw :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (atom :
+              @Equation588TaggedAtom parameters ell H
+                sequence) →
+            (side : Side) →
+              Equiv.{1, 1}
+                (Subtype.{1}
+                  fun
+                    (port :
+                      RawIncidence.Port
+                        (MoleculeData.incidence
+                          (LabeledMolecule.data
+                            (Subtype.val.{1}
+                              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                sequence
+                                (Sigma.fst.{0, 0} atom)))))) =>
+                  Membership.mem.{0, 0}
+                    (RawIncidence.portsAtAtomOnSide
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              (Sigma.fst.{0, 0} atom)))))
+                      (Sigma.snd.{0, 0} atom) side)
+                    port)
+                (@Equation588CandidateRawAtomPortSideFiber parameters ell H
+                  sequence atom side) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588LocalAtomPortSideFiberEquivCandidateRaw parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588LocalEdgePortFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588TaggedEdge parameters ell H
+              sequence →
+            Type :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588LocalEdgePortFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588LocalEdgePortFiberEquivTagged :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (edge :
+              @Equation588TaggedEdge parameters ell H
+                sequence) →
+            Equiv.{1, 1}
+              (@Equation588LocalEdgePortFiber parameters ell H
+                sequence edge)
+              (@Equation588TaggedEdgePortFiber parameters ell H
+                sequence edge) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588LocalEdgePortFiberEquivTagged parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588LocalEdgePortSideFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588TaggedEdge parameters ell H
+              sequence →
+            Side → Type :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588LocalEdgePortSideFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588LocalPortsOfEdgeEquivFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (edge :
+              @Equation588TaggedEdge parameters ell H
+                sequence) →
+            Equiv.{1, 1}
+              (Subtype.{1}
+                fun
+                  (port :
+                    RawIncidence.Port
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              (Sigma.fst.{0, 0} edge)))))) =>
+                Membership.mem.{0, 0}
+                  (RawIncidence.portsOfEdge
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            (Sigma.fst.{0, 0} edge)))))
+                    (Sigma.snd.{0, 0} edge))
+                  port)
+              (@Equation588LocalEdgePortFiber parameters ell H
+                sequence edge) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588LocalPortsOfEdgeEquivFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588LocalPortsOfEdgeOnSideEquivFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (edge :
+              @Equation588TaggedEdge parameters ell H
+                sequence) →
+            (side : Side) →
+              Equiv.{1, 1}
+                (Subtype.{1}
+                  fun
+                    (port :
+                      RawIncidence.Port
+                        (MoleculeData.incidence
+                          (LabeledMolecule.data
+                            (Subtype.val.{1}
+                              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                sequence
+                                (Sigma.fst.{0, 0} edge)))))) =>
+                  Membership.mem.{0, 0}
+                    (RawIncidence.portsOfEdgeOnSide
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              (Sigma.fst.{0, 0} edge)))))
+                      (Sigma.snd.{0, 0} edge) side)
+                    port)
+                (@Equation588LocalEdgePortSideFiber parameters ell H
+                  sequence edge side) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588LocalPortsOfEdgeOnSideEquivFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588SourcePortsOfEdgeEquivCandidateRaw :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (edge :
+              @Equation588SurvivingTaggedEdge parameters ell H
+                sequence) →
+            Equiv.{1, 1}
+              (Subtype.{1}
+                fun
+                  (port :
+                    RawIncidence.Port
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              (Sigma.fst.{0, 0} (Subtype.val.{1} edge))))))) =>
+                Membership.mem.{0, 0}
+                  (RawIncidence.portsOfEdge
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            (Sigma.fst.{0, 0} (Subtype.val.{1} edge))))))
+                    (Sigma.snd.{0, 0} (Subtype.val.{1} edge)))
+                  port)
+              (@Equation588CandidateRawEdgePortFiber parameters ell H
+                sequence
+                (Sum.inl.{0, 0} edge)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588SourcePortsOfEdgeEquivCandidateRaw parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588SourcePortsOfEdgeOnSideEquivCandidateRaw :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (edge :
+              @Equation588SurvivingTaggedEdge parameters ell H
+                sequence) →
+            (side : Side) →
+              Equiv.{1, 1}
+                (Subtype.{1}
+                  fun
+                    (port :
+                      RawIncidence.Port
+                        (MoleculeData.incidence
+                          (LabeledMolecule.data
+                            (Subtype.val.{1}
+                              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                sequence
+                                (Sigma.fst.{0, 0} (Subtype.val.{1} edge))))))) =>
+                  Membership.mem.{0, 0}
+                    (RawIncidence.portsOfEdgeOnSide
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              (Sigma.fst.{0, 0} (Subtype.val.{1} edge))))))
+                      (Sigma.snd.{0, 0} (Subtype.val.{1} edge)) side)
+                    port)
+                (Subtype.{1}
+                  fun
+                    (port :
+                      RawIncidence.Port
+                        (@equation588CandidateRawIncidence parameters ell H
+                          sequence)) =>
+                  Membership.mem.{0, 0}
+                    (RawIncidence.portsOfEdgeOnSide
+                      (@equation588CandidateRawIncidence parameters ell H
+                        sequence)
+                      (DFunLike.coe.{1, 1, 1}
+                        (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+                          sequence)
+                        (Sum.inl.{0, 0} edge))
+                      side)
+                    port) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588SourcePortsOfEdgeOnSideEquivCandidateRaw parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588SurvivingLocalEdgePortFiberEquivCandidateRaw :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (edge :
+              @Equation588SurvivingTaggedEdge parameters ell H
+                sequence) →
+            Equiv.{1, 1}
+              (@Equation588LocalEdgePortFiber parameters ell H
+                sequence
+                (Subtype.val.{1} edge))
+              (@Equation588CandidateRawEdgePortFiber parameters ell H
+                sequence
+                (Sum.inl.{0, 0} edge)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588SurvivingLocalEdgePortFiberEquivCandidateRaw parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588SurvivingLocalEdgePortSideFiberEquivCandidateRaw :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (edge :
+              @Equation588SurvivingTaggedEdge parameters ell H
+                sequence) →
+            (side : Side) →
+              Equiv.{1, 1}
+                (@Equation588LocalEdgePortSideFiber parameters ell H
+                  sequence
+                  (Subtype.val.{1} edge) side)
+                (@Equation588CandidateRawEdgePortSideFiber parameters ell H
+                  sequence
+                  (Sum.inl.{0, 0} edge) side) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588SurvivingLocalEdgePortSideFiberEquivCandidateRaw parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588TaggedAtomKind :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          @Equation588TaggedAtom parameters ell H
+              sequence →
+            AtomKind :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588TaggedAtomKind parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateRawIncidence_atomKind_naming :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (atom :
+      @Equation588TaggedAtom parameters ell H
+        sequence),
+    Eq.{1}
+      (RawIncidence.atomKind
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588TaggedAtomEquivIdentity parameters ell H
+            sequence)
+          atom))
+      (@equation588TaggedAtomKind parameters ell H
+        sequence atom) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_atomKind_naming parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588TaggedAtomPortSideFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588TaggedAtom parameters ell H
+              sequence →
+            Side → Type :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588TaggedAtomPortSideFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588LocalAtomPortSideFiberEquivTagged :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (atom :
+              @Equation588TaggedAtom parameters ell H
+                sequence) →
+            (side : Side) →
+              Equiv.{1, 1}
+                (Subtype.{1}
+                  fun
+                    (port :
+                      RawIncidence.Port
+                        (MoleculeData.incidence
+                          (LabeledMolecule.data
+                            (Subtype.val.{1}
+                              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                sequence
+                                (Sigma.fst.{0, 0} atom)))))) =>
+                  Membership.mem.{0, 0}
+                    (RawIncidence.portsAtAtomOnSide
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              (Sigma.fst.{0, 0} atom)))))
+                      (Sigma.snd.{0, 0} atom) side)
+                    port)
+                (@Equation588TaggedAtomPortSideFiber parameters ell H
+                  sequence atom side) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588LocalAtomPortSideFiberEquivTagged parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588TaggedAtomPortSideFiberEquivCandidateRaw :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (atom :
+              @Equation588TaggedAtom parameters ell H
+                sequence) →
+            (side : Side) →
+              Equiv.{1, 1}
+                (@Equation588TaggedAtomPortSideFiber parameters ell H
+                  sequence atom side)
+                (@Equation588CandidateRawAtomPortSideFiber parameters ell H
+                  sequence atom side) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedAtomPortSideFiberEquivCandidateRaw parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

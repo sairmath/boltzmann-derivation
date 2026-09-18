@@ -28,6 +28,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -39,7 +40,7 @@ def equation588CandidateRawAtom
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (atom : (sequence.pieces piece).1.data.incidence.Atom) :
     (equation588CandidateRawIncidence sequence).Atom :=
@@ -51,7 +52,7 @@ def equation588CandidateRawPort
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (port : (sequence.pieces piece).1.data.incidence.Port) :
     (equation588CandidateRawIncidence sequence).Port :=
@@ -64,7 +65,7 @@ def equation588CandidateRawPortTargetEdge
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (port : (sequence.pieces piece).1.data.incidence.Port) :
     (equation588CandidateRawIncidence sequence).Edge :=
@@ -77,7 +78,7 @@ def equation588CandidateRawPortTargetEdge
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (port : (sequence.pieces piece).1.data.incidence.Port) :
     (equation588CandidateRawIncidence sequence).portAtom
@@ -93,7 +94,7 @@ def equation588CandidateRawPortTargetEdge
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (port : (sequence.pieces piece).1.data.incidence.Port) :
     (equation588CandidateRawIncidence sequence).portSide
@@ -108,7 +109,7 @@ def equation588CandidateRawPortTargetEdge
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (port : (sequence.pieces piece).1.data.incidence.Port) :
     (equation588CandidateRawIncidence sequence).portEdge
@@ -123,7 +124,7 @@ literal tagged source edge. -/
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (port : (sequence.pieces piece).1.data.incidence.Port) :
     (equation588CandidateRawIncidence sequence).lineOfEdge
@@ -144,7 +145,7 @@ theorem equation588GlobalPortEdge_eq_of_taggedPortEdge_eq
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (first second : Equation588TaggedPort sequence)
     (edgeEqual : equation588TaggedPortEdge sequence first =
       equation588TaggedPortEdge sequence second) :
@@ -191,7 +192,7 @@ theorem equation588CandidateRawPortTargetEdge_eq_of_localPortEdge_eq
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (first second : (sequence.pieces piece).1.data.incidence.Port)
     (edgeEqual :
@@ -213,7 +214,7 @@ theorem equation588CandidateRaw_edgeAtAtomOnSide_of_port
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (port : (sequence.pieces piece).1.data.incidence.Port) :
     (equation588CandidateRawIncidence sequence).EdgeAtAtomOnSide
@@ -234,7 +235,7 @@ theorem equation588CandidateRaw_serialAt_of_ports
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (localAtom : (sequence.pieces piece).1.data.incidence.Atom)
     (bottomEdge topEdge : (sequence.pieces piece).1.data.incidence.Edge)
@@ -282,7 +283,7 @@ theorem equation588CandidateRaw_exists_serialAt_of_local
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     {atom : (sequence.pieces piece).1.data.incidence.Atom}
     {bottom top : (sequence.pieces piece).1.data.incidence.Edge}
@@ -318,7 +319,7 @@ theorem equation588GlobalCompressionBoundaryEdge_form_ne_bond
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (bond : Equation588GlobalCompressionBond sequence)
     (role : Equation588MatchedEndRoleTag) :
     equation588TaggedEdgeForm sequence
@@ -363,7 +364,7 @@ theorem equation588TaggedBondEdge_survives
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (edge : (sequence.pieces piece).1.data.incidence.Edge)
     (port : (sequence.pieces piece).1.data.incidence.Port)
@@ -401,7 +402,7 @@ theorem equation588CandidateRaw_parentVia_of_ports
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (bond : (sequence.pieces piece).1.data.incidence.Edge)
     (parent child : (sequence.pieces piece).1.data.incidence.Atom)
@@ -472,7 +473,7 @@ theorem equation588CandidateRaw_exists_parentVia_of_local
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     {bond : (sequence.pieces piece).1.data.incidence.Edge}
     {parent child : (sequence.pieces piece).1.data.incidence.Atom}
@@ -511,7 +512,7 @@ def Equation588CandidateRawEdgeRepresentsLocal
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (localEdge : (sequence.pieces piece).1.data.incidence.Edge)
     (rawEdge : (equation588CandidateRawIncidence sequence).Edge) : Prop :=
@@ -527,7 +528,7 @@ structure Equation588CandidateRawTraversalSegment
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     {incoming top : (sequence.pieces piece).1.data.incidence.Edge}
     {atom : (sequence.pieces piece).1.data.incidence.Atom}
@@ -569,7 +570,7 @@ theorem equation588CandidateRawTraversalSegment_nonempty
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     {incoming top : (sequence.pieces piece).1.data.incidence.Edge}
     {atom : (sequence.pieces piece).1.data.incidence.Atom}
@@ -680,7 +681,7 @@ theorem equation588CandidateRawPortTargetEdge_eq_source_of_survives
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (port : (sequence.pieces piece).1.data.incidence.Port)
     (survives : Equation588TaggedEdgeSurvives
@@ -700,7 +701,7 @@ theorem equation588CandidateRawPortTargetEdge_eq_compression_of_boundary
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (port : (sequence.pieces piece).1.data.incidence.Port)
     (bond : Equation588GlobalCompressionBond sequence)
@@ -724,7 +725,7 @@ owner obtained from the literal source incoming edge. -/
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {piece : PositiveCumulantLayerIndex ell.1}
     {incoming top : (sequence.pieces piece).1.data.incidence.Edge}
     {atom : (sequence.pieces piece).1.data.incidence.Atom}
@@ -746,7 +747,7 @@ obtained from the literal source top edge. -/
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {piece : PositiveCumulantLayerIndex ell.1}
     {incoming top : (sequence.pieces piece).1.data.incidence.Edge}
     {atom : (sequence.pieces piece).1.data.incidence.Atom}
@@ -767,7 +768,7 @@ edge, including its dependent piece owner. -/
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {piece : PositiveCumulantLayerIndex ell.1}
     {incoming top : (sequence.pieces piece).1.data.incidence.Edge}
     {atom : (sequence.pieces piece).1.data.incidence.Atom}
@@ -787,7 +788,7 @@ including its dependent piece owner. -/
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {piece : PositiveCumulantLayerIndex ell.1}
     {incoming top : (sequence.pieces piece).1.data.incidence.Edge}
     {atom : (sequence.pieces piece).1.data.incidence.Atom}
@@ -807,7 +808,7 @@ theorem Equation588CandidateRawTraversalSegment.incoming_target_eq_source_of_no_
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {owner : Equation588PushoutLine sequence}
     (occurrence : Equation588PushoutLineOccurrence sequence owner)
     (nonempty : ¬ Equation588PushoutLineOccurrenceIsEmpty occurrence)
@@ -870,7 +871,7 @@ theorem Equation588CandidateRawTraversalSegment.top_target_eq_source_of_no_later
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {owner : Equation588PushoutLine sequence}
     (occurrence : Equation588PushoutLineOccurrence sequence owner)
     (nonempty : ¬ Equation588PushoutLineOccurrenceIsEmpty occurrence)
@@ -932,7 +933,7 @@ theorem Equation588CandidateRawTraversalSegment.incoming_target_eq_compression_o
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {owner : Equation588PushoutLine sequence}
     (occurrence : Equation588PushoutLineOccurrence sequence owner)
     (nonempty : ¬ Equation588PushoutLineOccurrenceIsEmpty occurrence)
@@ -977,7 +978,7 @@ theorem Equation588CandidateRawTraversalSegment.top_target_eq_compression_of_lat
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {owner : Equation588PushoutLine sequence}
     (occurrence : Equation588PushoutLineOccurrence sequence owner)
     (nonempty : ¬ Equation588PushoutLineOccurrenceIsEmpty occurrence)
@@ -1023,7 +1024,7 @@ theorem equation588CandidateRawTraversalSegment_exists_of_nonempty_occurrence
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {owner : Equation588PushoutLine sequence}
     (occurrence : Equation588PushoutLineOccurrence sequence owner)
     (nonempty : ¬ Equation588PushoutLineOccurrenceIsEmpty occurrence) :
@@ -1047,5 +1048,2449 @@ theorem equation588CandidateRawTraversalSegment_exists_of_nonempty_occurrence
     equation588CandidateRawTraversalSegment_nonempty occurrence.1.1 walk⟩
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+noncomputable abbrev equation588CandidateRawAtom :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) →
+            RawIncidence.Atom
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence
+                        piece)))) →
+              RawIncidence.Atom
+                (@equation588CandidateRawIncidence parameters ell H
+                  sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawAtom parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588CandidateRawEdgeRepresentsLocal :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) →
+            RawIncidence.Edge
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence
+                        piece)))) →
+              RawIncidence.Edge
+                  (@equation588CandidateRawIncidence parameters ell H
+                    sequence) →
+                Prop :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawEdgeRepresentsLocal parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588CandidateRawPort :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) →
+            RawIncidence.Port
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence
+                        piece)))) →
+              RawIncidence.Port
+                (@equation588CandidateRawIncidence parameters ell H
+                  sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPort parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateRawPort_atom :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (port :
+      RawIncidence.Port
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+      (RawIncidence.portAtom
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (@equation588CandidateRawPort parameters ell H
+          sequence piece port))
+      (@equation588CandidateRawAtom parameters ell H
+        sequence piece
+        (RawIncidence.portAtom
+          (MoleculeData.incidence
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence piece))))
+          port)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPort_atom parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateRawPort_side :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (port :
+      RawIncidence.Port
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+      (RawIncidence.portSide
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (@equation588CandidateRawPort parameters ell H
+          sequence piece port))
+      (RawIncidence.portSide
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        port) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPort_side parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588CandidateRawPortTargetEdge :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) →
+            RawIncidence.Port
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence
+                        piece)))) →
+              RawIncidence.Edge
+                (@equation588CandidateRawIncidence parameters ell H
+                  sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPortTargetEdge parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_edgeAtAtomOnSide_of_port :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (port :
+      RawIncidence.Port
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    RawIncidence.EdgeAtAtomOnSide
+      (@equation588CandidateRawIncidence parameters ell H
+        sequence)
+      (@equation588CandidateRawAtom parameters ell H
+        sequence piece
+        (RawIncidence.portAtom
+          (MoleculeData.incidence
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence piece))))
+          port))
+      (RawIncidence.portSide
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        port)
+      (@equation588CandidateRawPortTargetEdge parameters ell H
+        sequence piece port) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRaw_edgeAtAtomOnSide_of_port parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_exists_parentVia_of_local :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    {bond :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {parent child :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))},
+    RawIncidence.ParentVia
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        bond parent child →
+      Exists.{1}
+        fun
+          (bottomPort :
+            RawIncidence.Port
+              (MoleculeData.incidence
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence
+                      piece))))) =>
+        Exists.{1}
+          fun
+            (topPort :
+              RawIncidence.Port
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence
+                        piece))))) =>
+          Eq.{1}
+              (RawIncidence.portAtom
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence piece))))
+                bottomPort)
+              parent ∧
+            Eq.{1}
+                (RawIncidence.portSide
+                  (MoleculeData.incidence
+                    (LabeledMolecule.data
+                      (Subtype.val.{1}
+                        (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                          sequence
+                          piece))))
+                  bottomPort)
+                Side.bottom ∧
+              Eq.{1}
+                  (RawIncidence.portEdge
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            piece))))
+                    bottomPort)
+                  bond ∧
+                Eq.{1}
+                    (RawIncidence.portAtom
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              piece))))
+                      topPort)
+                    child ∧
+                  Eq.{1}
+                      (RawIncidence.portSide
+                        (MoleculeData.incidence
+                          (LabeledMolecule.data
+                            (Subtype.val.{1}
+                              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                sequence
+                                piece))))
+                        topPort)
+                      Side.top ∧
+                    Eq.{1}
+                        (RawIncidence.portEdge
+                          (MoleculeData.incidence
+                            (LabeledMolecule.data
+                              (Subtype.val.{1}
+                                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                  sequence
+                                  piece))))
+                          topPort)
+                        bond ∧
+                      RawIncidence.ParentVia
+                        (@equation588CandidateRawIncidence parameters ell H
+                          sequence)
+                        (@equation588CandidateRawPortTargetEdge parameters ell H
+                          sequence piece
+                          bottomPort)
+                        (@equation588CandidateRawAtom parameters ell H
+                          sequence piece
+                          parent)
+                        (@equation588CandidateRawAtom parameters ell H
+                          sequence piece
+                          child) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRaw_exists_parentVia_of_local parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_exists_serialAt_of_local :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {bottom top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))},
+    RawIncidence.SerialAt
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        atom bottom top →
+      Exists.{1}
+        fun
+          (bottomPort :
+            RawIncidence.Port
+              (MoleculeData.incidence
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence
+                      piece))))) =>
+        Exists.{1}
+          fun
+            (topPort :
+              RawIncidence.Port
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence
+                        piece))))) =>
+          Eq.{1}
+              (RawIncidence.portAtom
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence piece))))
+                bottomPort)
+              atom ∧
+            Eq.{1}
+                (RawIncidence.portSide
+                  (MoleculeData.incidence
+                    (LabeledMolecule.data
+                      (Subtype.val.{1}
+                        (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                          sequence
+                          piece))))
+                  bottomPort)
+                Side.bottom ∧
+              Eq.{1}
+                  (RawIncidence.portEdge
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            piece))))
+                    bottomPort)
+                  bottom ∧
+                Eq.{1}
+                    (RawIncidence.portAtom
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              piece))))
+                      topPort)
+                    atom ∧
+                  Eq.{1}
+                      (RawIncidence.portSide
+                        (MoleculeData.incidence
+                          (LabeledMolecule.data
+                            (Subtype.val.{1}
+                              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                sequence
+                                piece))))
+                        topPort)
+                      Side.top ∧
+                    Eq.{1}
+                        (RawIncidence.portEdge
+                          (MoleculeData.incidence
+                            (LabeledMolecule.data
+                              (Subtype.val.{1}
+                                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                  sequence
+                                  piece))))
+                          topPort)
+                        top ∧
+                      RawIncidence.SerialAt
+                        (@equation588CandidateRawIncidence parameters ell H
+                          sequence)
+                        (@equation588CandidateRawAtom parameters ell H
+                          sequence piece
+                          atom)
+                        (@equation588CandidateRawPortTargetEdge parameters ell H
+                          sequence piece
+                          bottomPort)
+                        (@equation588CandidateRawPortTargetEdge parameters ell H
+                          sequence piece
+                          topPort) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRaw_exists_serialAt_of_local parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_parentVia_of_ports :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (bond :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece)))))
+    (parent child :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece)))))
+    (bottomPort topPort :
+      RawIncidence.Port
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+        (RawIncidence.portAtom
+          (MoleculeData.incidence
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence piece))))
+          bottomPort)
+        parent →
+      Eq.{1}
+          (RawIncidence.portSide
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence piece))))
+            bottomPort)
+          Side.bottom →
+        Eq.{1}
+            (RawIncidence.portEdge
+              (MoleculeData.incidence
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence piece))))
+              bottomPort)
+            bond →
+          Eq.{1}
+              (RawIncidence.portAtom
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence piece))))
+                topPort)
+              child →
+            Eq.{1}
+                (RawIncidence.portSide
+                  (MoleculeData.incidence
+                    (LabeledMolecule.data
+                      (Subtype.val.{1}
+                        (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                          sequence
+                          piece))))
+                  topPort)
+                Side.top →
+              Eq.{1}
+                  (RawIncidence.portEdge
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            piece))))
+                    topPort)
+                  bond →
+                Eq.{1}
+                    (RawIncidence.edgeForm
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              piece))))
+                      bond)
+                    EdgeForm.bond →
+                  RawIncidence.ParentVia
+                    (@equation588CandidateRawIncidence parameters ell H
+                      sequence)
+                    (@equation588CandidateRawPortTargetEdge parameters ell H
+                      sequence piece
+                      bottomPort)
+                    (@equation588CandidateRawAtom parameters ell H
+                      sequence piece
+                      parent)
+                    (@equation588CandidateRawAtom parameters ell H
+                      sequence piece child) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRaw_parentVia_of_ports parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_serialAt_of_ports :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (localAtom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece)))))
+    (bottomEdge topEdge :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece)))))
+    (bottomPort topPort :
+      RawIncidence.Port
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+        (RawIncidence.portAtom
+          (MoleculeData.incidence
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence piece))))
+          bottomPort)
+        localAtom →
+      Eq.{1}
+          (RawIncidence.portSide
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence piece))))
+            bottomPort)
+          Side.bottom →
+        Eq.{1}
+            (RawIncidence.portEdge
+              (MoleculeData.incidence
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence piece))))
+              bottomPort)
+            bottomEdge →
+          Eq.{1}
+              (RawIncidence.portAtom
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence piece))))
+                topPort)
+              localAtom →
+            Eq.{1}
+                (RawIncidence.portSide
+                  (MoleculeData.incidence
+                    (LabeledMolecule.data
+                      (Subtype.val.{1}
+                        (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                          sequence
+                          piece))))
+                  topPort)
+                Side.top →
+              Eq.{1}
+                  (RawIncidence.portEdge
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            piece))))
+                    topPort)
+                  topEdge →
+                Eq.{1}
+                    (RawIncidence.lineOfEdge
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              piece))))
+                      bottomEdge)
+                    (RawIncidence.lineOfEdge
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              piece))))
+                      topEdge) →
+                  RawIncidence.SerialAt
+                    (@equation588CandidateRawIncidence parameters ell H
+                      sequence)
+                    (@equation588CandidateRawAtom parameters ell H
+                      sequence piece
+                      localAtom)
+                    (@equation588CandidateRawPortTargetEdge parameters ell H
+                      sequence piece
+                      bottomPort)
+                    (@equation588CandidateRawPortTargetEdge parameters ell H
+                      sequence piece
+                      topPort) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRaw_serialAt_of_ports parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateRawPort_edge :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (port :
+      RawIncidence.Port
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+      (RawIncidence.portEdge
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (@equation588CandidateRawPort parameters ell H
+          sequence piece port))
+      (@equation588CandidateRawPortTargetEdge parameters ell H
+        sequence piece port) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPort_edge parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawPortTargetEdge_eq_compression_of_boundary :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (port :
+      RawIncidence.Port
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece)))))
+    (bond :
+      @Equation588GlobalCompressionBond parameters ell H
+        sequence)
+    (role : Equation588MatchedEndRoleTag),
+    Eq.{1}
+        (@equation588TaggedPortEdge parameters ell H
+          sequence
+          (Sigma.mk.{0, 0} piece port))
+        (@equation588GlobalCompressionBoundaryEdgeByRole parameters ell H
+          sequence bond role) →
+      Eq.{1}
+        (@equation588CandidateRawPortTargetEdge parameters ell H
+          sequence piece port)
+        (@equation588CandidateRawCompressionBondEdge parameters ell H
+          sequence bond) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPortTargetEdge_eq_compression_of_boundary parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawPortTargetEdge_eq_of_localPortEdge_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (first second :
+      RawIncidence.Port
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+        (RawIncidence.portEdge
+          (MoleculeData.incidence
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence piece))))
+          first)
+        (RawIncidence.portEdge
+          (MoleculeData.incidence
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence piece))))
+          second) →
+      Eq.{1}
+        (@equation588CandidateRawPortTargetEdge parameters ell H
+          sequence piece first)
+        (@equation588CandidateRawPortTargetEdge parameters ell H
+          sequence piece second) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPortTargetEdge_eq_of_localPortEdge_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawPortTargetEdge_eq_source_of_survives :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (port :
+      RawIncidence.Port
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece)))))
+    (survives :
+      @Equation588TaggedEdgeSurvives parameters ell H
+        sequence
+        (@equation588TaggedPortEdge parameters ell H
+          sequence
+          (Sigma.mk.{0, 0} piece port))),
+    Eq.{1}
+      (@equation588CandidateRawPortTargetEdge parameters ell H
+        sequence piece port)
+      (DFunLike.coe.{1, 1, 1}
+        (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+          sequence)
+        (Sum.inl.{0, 0}
+          (Subtype.mk.{1}
+            (@equation588TaggedPortEdge parameters ell H
+              sequence
+              (Sigma.mk.{0, 0} piece port))
+            survives))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPortTargetEdge_eq_source_of_survives parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateRawPortTargetEdge_owner :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (port :
+      RawIncidence.Port
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+      (RawIncidence.lineOfEdge
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (@equation588CandidateRawPortTargetEdge parameters ell H
+          sequence piece port))
+      (DFunLike.coe.{1, 1, 1}
+        (@equation588PushoutLineEquivIdentity parameters ell H
+          sequence)
+        (@equation588PushoutLineMk parameters ell H
+          sequence
+          (Sigma.mk.{0, 0} piece
+            (RawIncidence.lineOfEdge
+              (MoleculeData.incidence
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence piece))))
+              (RawIncidence.portEdge
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence piece))))
+                port))))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPortTargetEdge_owner parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588CandidateRawTraversalSegment :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) →
+            {incoming top :
+                RawIncidence.Edge
+                  (MoleculeData.incidence
+                    (LabeledMolecule.data
+                      (Subtype.val.{1}
+                        (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                          sequence
+                          piece))))} →
+              {atom :
+                  RawIncidence.Atom
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            piece))))} →
+                RawIncidence.LineTraversal
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            piece))))
+                    incoming atom top →
+                  Type :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawTraversalSegment_exists_of_nonempty_occurrence :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {owner :
+      @Equation588PushoutLine parameters ell H
+        sequence}
+    (occurrence :
+      @Equation588PushoutLineOccurrence parameters ell H
+        sequence owner),
+    ¬@Equation588PushoutLineOccurrenceIsEmpty parameters ell H
+          sequence owner occurrence →
+      Exists.{1}
+        fun
+          (startAtom :
+            RawIncidence.Atom
+              (MoleculeData.incidence
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence
+                      (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))) =>
+        Exists.{1}
+          fun
+            (walk :
+              RawIncidence.LineTraversal
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence
+                        (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))
+                (Sigma.snd.{0, 0}
+                  (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                    sequence owner
+                    occurrence))
+                startAtom
+                (Sigma.snd.{0, 0}
+                  (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                    sequence owner
+                    occurrence))) =>
+          List.Nodup.{0} (RawIncidence.LineTraversal.edges walk) ∧
+            List.Nodup.{0} (RawIncidence.LineTraversal.atoms walk) ∧
+              Eq.{1} (List.toFinset.{0} (RawIncidence.LineTraversal.edges walk))
+                  (RawIncidence.edgesOfLine
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))
+                    (Sigma.snd.{0, 0} (Subtype.val.{1} occurrence))) ∧
+                Nonempty.{1}
+                  (@Equation588CandidateRawTraversalSegment parameters ell H
+                    sequence
+                    (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+                    (Sigma.snd.{0, 0}
+                      (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                        sequence owner
+                        occurrence))
+                    (Sigma.snd.{0, 0}
+                      (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                        sequence owner
+                        occurrence))
+                    startAtom walk) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawTraversalSegment_exists_of_nonempty_occurrence parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawTraversalSegment_nonempty :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    (walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top),
+    Nonempty.{1}
+      (@Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawTraversalSegment_nonempty parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588CandidateRawTraversalSegment.incomingPort :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)} →
+            {incoming top :
+                RawIncidence.Edge
+                  (MoleculeData.incidence
+                    (LabeledMolecule.data
+                      (Subtype.val.{1}
+                        (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                          sequence
+                          piece))))} →
+              {atom :
+                  RawIncidence.Atom
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            piece))))} →
+                {walk :
+                    RawIncidence.LineTraversal
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              piece))))
+                      incoming atom top} →
+                  @Equation588CandidateRawTraversalSegment parameters ell H
+                      sequence piece
+                      incoming top atom walk →
+                    RawIncidence.Port
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              piece)))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.incomingPort parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem Equation588CandidateRawTraversalSegment.incoming_taggedPortEdge :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (segment :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (@equation588TaggedPortEdge parameters ell H
+        sequence
+        (Sigma.mk.{0, 0} piece
+          (@Equation588CandidateRawTraversalSegment.incomingPort parameters ell H
+            sequence piece incoming top
+            atom walk segment)))
+      (Sigma.mk.{0, 0} piece incoming) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.incoming_taggedPortEdge parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.incoming_target_eq_compression_of_earlier :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {owner :
+      @Equation588PushoutLine parameters ell H
+        sequence}
+    (occurrence :
+      @Equation588PushoutLineOccurrence parameters ell H
+        sequence owner),
+    ¬@Equation588PushoutLineOccurrenceIsEmpty parameters ell H
+          sequence owner occurrence →
+      ∀
+        {startAtom :
+          RawIncidence.Atom
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))}
+        {walk :
+          RawIncidence.LineTraversal
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner occurrence))
+            startAtom
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner
+                occurrence))}
+        (segment :
+          @Equation588CandidateRawTraversalSegment parameters ell H
+            sequence
+            (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner occurrence))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner occurrence))
+            startAtom walk),
+        (Exists.{1}
+            fun
+              (lower :
+                @Equation588PushoutLineOccurrenceIndex parameters ell H
+                  sequence owner) =>
+            @Equation588PushoutLineOccurrenceIndexIsNonempty parameters ell H
+                sequence owner lower ∧
+              LT.lt.{0} lower
+                (DFunLike.coe.{1, 1, 1}
+                  (@equation588PushoutLineOccurrenceEquivIndex parameters ell H
+                    sequence owner)
+                  occurrence)) →
+          Exists.{1}
+            fun
+              (bond :
+                @Equation588GlobalCompressionBond parameters ell H
+                  sequence) =>
+            Exists.{1} fun (role : Equation588MatchedEndRoleTag) =>
+              Eq.{1}
+                  (@equation588GlobalCompressionBoundaryEdgeByRole parameters ell H
+                    sequence bond role)
+                  (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                    sequence owner
+                    occurrence) ∧
+                Eq.{1}
+                  (@equation588CandidateRawPortTargetEdge parameters ell H
+                    sequence
+                    (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+                    (@Equation588CandidateRawTraversalSegment.incomingPort parameters ell H
+                      sequence
+                      (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+                      (Sigma.snd.{0, 0}
+                        (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                          sequence owner
+                          occurrence))
+                      (Sigma.snd.{0, 0}
+                        (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                          sequence owner
+                          occurrence))
+                      startAtom walk segment))
+                  (@equation588CandidateRawCompressionBondEdge parameters ell H
+                    sequence bond) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.incoming_target_eq_compression_of_earlier parameters ell
+      H (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.incoming_target_eq_source_of_no_earlier :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {owner :
+      @Equation588PushoutLine parameters ell H
+        sequence}
+    (occurrence :
+      @Equation588PushoutLineOccurrence parameters ell H
+        sequence owner),
+    ¬@Equation588PushoutLineOccurrenceIsEmpty parameters ell H
+          sequence owner occurrence →
+      ∀
+        {startAtom :
+          RawIncidence.Atom
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))}
+        {walk :
+          RawIncidence.LineTraversal
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner occurrence))
+            startAtom
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner
+                occurrence))}
+        (segment :
+          @Equation588CandidateRawTraversalSegment parameters ell H
+            sequence
+            (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner occurrence))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner occurrence))
+            startAtom walk),
+        (¬Exists.{1}
+              fun
+                (lower :
+                  @Equation588PushoutLineOccurrenceIndex parameters ell H
+                    sequence owner) =>
+              @Equation588PushoutLineOccurrenceIndexIsNonempty parameters ell H
+                  sequence owner lower ∧
+                LT.lt.{0} lower
+                  (DFunLike.coe.{1, 1, 1}
+                    (@equation588PushoutLineOccurrenceEquivIndex parameters ell H
+                      sequence owner)
+                    occurrence)) →
+          Exists.{0}
+            fun
+              (survives :
+                @Equation588TaggedEdgeSurvives parameters ell H
+                  sequence
+                  (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                    sequence owner
+                    occurrence)) =>
+            Eq.{1}
+              (@equation588CandidateRawPortTargetEdge parameters ell H
+                sequence
+                (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+                (@Equation588CandidateRawTraversalSegment.incomingPort parameters ell H
+                  sequence
+                  (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+                  (Sigma.snd.{0, 0}
+                    (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                      sequence owner
+                      occurrence))
+                  (Sigma.snd.{0, 0}
+                    (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                      sequence owner
+                      occurrence))
+                  startAtom walk segment))
+              (DFunLike.coe.{1, 1, 1}
+                (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+                  sequence)
+                (Sum.inl.{0, 0}
+                  (Subtype.mk.{1}
+                    (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                      sequence owner
+                      occurrence)
+                    survives))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.incoming_target_eq_source_of_no_earlier parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem Equation588CandidateRawTraversalSegment.incoming_target_owner :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (segment :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (RawIncidence.lineOfEdge
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (@equation588CandidateRawPortTargetEdge parameters ell H
+          sequence piece
+          (@Equation588CandidateRawTraversalSegment.incomingPort parameters ell H
+            sequence piece incoming top
+            atom walk segment)))
+      (DFunLike.coe.{1, 1, 1}
+        (@equation588PushoutLineEquivIdentity parameters ell H
+          sequence)
+        (@equation588PushoutLineMk parameters ell H
+          sequence
+          (Sigma.mk.{0, 0} piece
+            (RawIncidence.lineOfEdge
+              (MoleculeData.incidence
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence piece))))
+              incoming)))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.incoming_target_owner parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.incomingPort_atom :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (self :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (RawIncidence.portAtom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        (@Equation588CandidateRawTraversalSegment.incomingPort parameters ell H
+          sequence piece incoming top atom
+          walk self))
+      atom :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.incomingPort_atom parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.incomingPort_edge :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (self :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (RawIncidence.portEdge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        (@Equation588CandidateRawTraversalSegment.incomingPort parameters ell H
+          sequence piece incoming top atom
+          walk self))
+      incoming :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.incomingPort_edge parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.incomingPort_side :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (self :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (RawIncidence.portSide
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        (@Equation588CandidateRawTraversalSegment.incomingPort parameters ell H
+          sequence piece incoming top atom
+          walk self))
+      Side.bottom :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.incomingPort_side parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[match_pattern] noncomputable abbrev Equation588CandidateRawTraversalSegment.mk :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)} →
+            {incoming top :
+                RawIncidence.Edge
+                  (MoleculeData.incidence
+                    (LabeledMolecule.data
+                      (Subtype.val.{1}
+                        (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                          sequence
+                          piece))))} →
+              {atom :
+                  RawIncidence.Atom
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            piece))))} →
+                {walk :
+                    RawIncidence.LineTraversal
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              piece))))
+                      incoming atom top} →
+                  (incomingPort :
+                      RawIncidence.Port
+                        (MoleculeData.incidence
+                          (LabeledMolecule.data
+                            (Subtype.val.{1}
+                              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                sequence
+                                piece))))) →
+                    Eq.{1}
+                        (RawIncidence.portAtom
+                          (MoleculeData.incidence
+                            (LabeledMolecule.data
+                              (Subtype.val.{1}
+                                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                  sequence
+                                  piece))))
+                          incomingPort)
+                        atom →
+                      Eq.{1}
+                          (RawIncidence.portSide
+                            (MoleculeData.incidence
+                              (LabeledMolecule.data
+                                (Subtype.val.{1}
+                                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                    sequence
+                                    piece))))
+                            incomingPort)
+                          Side.bottom →
+                        Eq.{1}
+                            (RawIncidence.portEdge
+                              (MoleculeData.incidence
+                                (LabeledMolecule.data
+                                  (Subtype.val.{1}
+                                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                      sequence
+                                      piece))))
+                              incomingPort)
+                            incoming →
+                          (topPort :
+                              RawIncidence.Port
+                                (MoleculeData.incidence
+                                  (LabeledMolecule.data
+                                    (Subtype.val.{1}
+                                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                        sequence
+                                        piece))))) →
+                            Eq.{1}
+                                (RawIncidence.portAtom
+                                  (MoleculeData.incidence
+                                    (LabeledMolecule.data
+                                      (Subtype.val.{1}
+                                        (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                          sequence
+                                          piece))))
+                                  topPort)
+                                (RawIncidence.LineTraversal.terminalAtom walk) →
+                              Eq.{1}
+                                  (RawIncidence.portSide
+                                    (MoleculeData.incidence
+                                      (LabeledMolecule.data
+                                        (Subtype.val.{1}
+                                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                            sequence
+                                            piece))))
+                                    topPort)
+                                  Side.top →
+                                Eq.{1}
+                                    (RawIncidence.portEdge
+                                      (MoleculeData.incidence
+                                        (LabeledMolecule.data
+                                          (Subtype.val.{1}
+                                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                              sequence
+                                              piece))))
+                                      topPort)
+                                    top →
+                                  (rawWalk :
+                                      RawIncidence.LineTraversal
+                                        (@equation588CandidateRawIncidence parameters ell H
+                                          sequence)
+                                        (@equation588CandidateRawPortTargetEdge parameters ell H
+                                          sequence
+                                          piece incomingPort)
+                                        (@equation588CandidateRawAtom parameters ell H
+                                          sequence
+                                          piece atom)
+                                        (@equation588CandidateRawPortTargetEdge parameters ell H
+                                          sequence
+                                          piece topPort)) →
+                                    List.Forall₂.{0, 0}
+                                        (@Equation588CandidateRawEdgeRepresentsLocal parameters ell H
+                                          sequence
+                                          piece)
+                                        (RawIncidence.LineTraversal.edges walk)
+                                        (RawIncidence.LineTraversal.edges rawWalk) →
+                                      Eq.{1} (RawIncidence.LineTraversal.atoms rawWalk)
+                                          (List.map.{0, 0}
+                                            (@equation588CandidateRawAtom parameters ell H
+                                              sequence
+                                              piece)
+                                            (RawIncidence.LineTraversal.atoms walk)) →
+                                        Eq.{1} (RawIncidence.LineTraversal.terminalAtom rawWalk)
+                                            (@equation588CandidateRawAtom parameters ell H
+                                              sequence
+                                              piece (RawIncidence.LineTraversal.terminalAtom walk)) →
+                                          @Equation588CandidateRawTraversalSegment parameters ell H
+                                            sequence
+                                            piece incoming top atom walk :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.mk parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588CandidateRawTraversalSegment.topPort :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)} →
+            {incoming top :
+                RawIncidence.Edge
+                  (MoleculeData.incidence
+                    (LabeledMolecule.data
+                      (Subtype.val.{1}
+                        (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                          sequence
+                          piece))))} →
+              {atom :
+                  RawIncidence.Atom
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            piece))))} →
+                {walk :
+                    RawIncidence.LineTraversal
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              piece))))
+                      incoming atom top} →
+                  @Equation588CandidateRawTraversalSegment parameters ell H
+                      sequence piece
+                      incoming top atom walk →
+                    RawIncidence.Port
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              piece)))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.topPort parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588CandidateRawTraversalSegment.rawWalk :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)} →
+            {incoming top :
+                RawIncidence.Edge
+                  (MoleculeData.incidence
+                    (LabeledMolecule.data
+                      (Subtype.val.{1}
+                        (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                          sequence
+                          piece))))} →
+              {atom :
+                  RawIncidence.Atom
+                    (MoleculeData.incidence
+                      (LabeledMolecule.data
+                        (Subtype.val.{1}
+                          (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                            sequence
+                            piece))))} →
+                {walk :
+                    RawIncidence.LineTraversal
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              piece))))
+                      incoming atom top} →
+                  (self :
+                      @Equation588CandidateRawTraversalSegment parameters ell H
+                        sequence piece
+                        incoming top atom walk) →
+                    RawIncidence.LineTraversal
+                      (@equation588CandidateRawIncidence parameters ell H
+                        sequence)
+                      (@equation588CandidateRawPortTargetEdge parameters ell H
+                        sequence piece
+                        (@Equation588CandidateRawTraversalSegment.incomingPort parameters ell H
+                          sequence piece
+                          incoming top atom walk self))
+                      (@equation588CandidateRawAtom parameters ell H
+                        sequence piece
+                        atom)
+                      (@equation588CandidateRawPortTargetEdge parameters ell H
+                        sequence piece
+                        (@Equation588CandidateRawTraversalSegment.topPort parameters ell H
+                          sequence piece
+                          incoming top atom walk self)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.atoms_exact :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (self :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (RawIncidence.LineTraversal.atoms
+        (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+          sequence piece incoming top atom
+          walk self))
+      (List.map.{0, 0}
+        (@equation588CandidateRawAtom parameters ell H
+          sequence piece)
+        (RawIncidence.LineTraversal.atoms walk)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.atoms_exact parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.edges_exact :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (self :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    List.Forall₂.{0, 0}
+      (@Equation588CandidateRawEdgeRepresentsLocal parameters ell H
+        sequence piece)
+      (RawIncidence.LineTraversal.edges walk)
+      (RawIncidence.LineTraversal.edges
+        (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+          sequence piece incoming top atom
+          walk self)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.edges_exact parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.terminal_atom_exact :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (self :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (RawIncidence.LineTraversal.terminalAtom
+        (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+          sequence piece incoming top atom
+          walk self))
+      (@equation588CandidateRawAtom parameters ell H
+        sequence piece
+        (RawIncidence.LineTraversal.terminalAtom walk)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.terminal_atom_exact parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem Equation588CandidateRawTraversalSegment.top_taggedPortEdge :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (segment :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (@equation588TaggedPortEdge parameters ell H
+        sequence
+        (Sigma.mk.{0, 0} piece
+          (@Equation588CandidateRawTraversalSegment.topPort parameters ell H
+            sequence piece incoming top
+            atom walk segment)))
+      (Sigma.mk.{0, 0} piece top) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.top_taggedPortEdge parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.top_target_eq_compression_of_later :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {owner :
+      @Equation588PushoutLine parameters ell H
+        sequence}
+    (occurrence :
+      @Equation588PushoutLineOccurrence parameters ell H
+        sequence owner),
+    ¬@Equation588PushoutLineOccurrenceIsEmpty parameters ell H
+          sequence owner occurrence →
+      ∀
+        {startAtom :
+          RawIncidence.Atom
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))}
+        {walk :
+          RawIncidence.LineTraversal
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner occurrence))
+            startAtom
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner
+                occurrence))}
+        (segment :
+          @Equation588CandidateRawTraversalSegment parameters ell H
+            sequence
+            (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner occurrence))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner occurrence))
+            startAtom walk),
+        (Exists.{1}
+            fun
+              (upper :
+                @Equation588PushoutLineOccurrenceIndex parameters ell H
+                  sequence owner) =>
+            @Equation588PushoutLineOccurrenceIndexIsNonempty parameters ell H
+                sequence owner upper ∧
+              LT.lt.{0}
+                (DFunLike.coe.{1, 1, 1}
+                  (@equation588PushoutLineOccurrenceEquivIndex parameters ell H
+                    sequence owner)
+                  occurrence)
+                upper) →
+          Exists.{1}
+            fun
+              (bond :
+                @Equation588GlobalCompressionBond parameters ell H
+                  sequence) =>
+            Exists.{1} fun (role : Equation588MatchedEndRoleTag) =>
+              Eq.{1}
+                  (@equation588GlobalCompressionBoundaryEdgeByRole parameters ell H
+                    sequence bond role)
+                  (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                    sequence owner
+                    occurrence) ∧
+                Eq.{1}
+                  (@equation588CandidateRawPortTargetEdge parameters ell H
+                    sequence
+                    (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+                    (@Equation588CandidateRawTraversalSegment.topPort parameters ell H
+                      sequence
+                      (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+                      (Sigma.snd.{0, 0}
+                        (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                          sequence owner
+                          occurrence))
+                      (Sigma.snd.{0, 0}
+                        (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                          sequence owner
+                          occurrence))
+                      startAtom walk segment))
+                  (@equation588CandidateRawCompressionBondEdge parameters ell H
+                    sequence bond) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.top_target_eq_compression_of_later parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.top_target_eq_source_of_no_later :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {owner :
+      @Equation588PushoutLine parameters ell H
+        sequence}
+    (occurrence :
+      @Equation588PushoutLineOccurrence parameters ell H
+        sequence owner),
+    ¬@Equation588PushoutLineOccurrenceIsEmpty parameters ell H
+          sequence owner occurrence →
+      ∀
+        {startAtom :
+          RawIncidence.Atom
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))}
+        {walk :
+          RawIncidence.LineTraversal
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))))))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner occurrence))
+            startAtom
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner
+                occurrence))}
+        (segment :
+          @Equation588CandidateRawTraversalSegment parameters ell H
+            sequence
+            (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner occurrence))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner occurrence))
+            startAtom walk),
+        (¬Exists.{1}
+              fun
+                (upper :
+                  @Equation588PushoutLineOccurrenceIndex parameters ell H
+                    sequence owner) =>
+              @Equation588PushoutLineOccurrenceIndexIsNonempty parameters ell H
+                  sequence owner upper ∧
+                LT.lt.{0}
+                  (DFunLike.coe.{1, 1, 1}
+                    (@equation588PushoutLineOccurrenceEquivIndex parameters ell H
+                      sequence owner)
+                    occurrence)
+                  upper) →
+          Exists.{0}
+            fun
+              (survives :
+                @Equation588TaggedEdgeSurvives parameters ell H
+                  sequence
+                  (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                    sequence owner
+                    occurrence)) =>
+            Eq.{1}
+              (@equation588CandidateRawPortTargetEdge parameters ell H
+                sequence
+                (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+                (@Equation588CandidateRawTraversalSegment.topPort parameters ell H
+                  sequence
+                  (Sigma.fst.{0, 0} (Subtype.val.{1} occurrence))
+                  (Sigma.snd.{0, 0}
+                    (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                      sequence owner
+                      occurrence))
+                  (Sigma.snd.{0, 0}
+                    (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                      sequence owner
+                      occurrence))
+                  startAtom walk segment))
+              (DFunLike.coe.{1, 1, 1}
+                (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+                  sequence)
+                (Sum.inl.{0, 0}
+                  (Subtype.mk.{1}
+                    (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                      sequence owner
+                      occurrence)
+                    survives))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.top_target_eq_source_of_no_later parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem Equation588CandidateRawTraversalSegment.top_target_owner :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (segment :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (RawIncidence.lineOfEdge
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (@equation588CandidateRawPortTargetEdge parameters ell H
+          sequence piece
+          (@Equation588CandidateRawTraversalSegment.topPort parameters ell H
+            sequence piece incoming top
+            atom walk segment)))
+      (DFunLike.coe.{1, 1, 1}
+        (@equation588PushoutLineEquivIdentity parameters ell H
+          sequence)
+        (@equation588PushoutLineMk parameters ell H
+          sequence
+          (Sigma.mk.{0, 0} piece
+            (RawIncidence.lineOfEdge
+              (MoleculeData.incidence
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence piece))))
+              top)))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.top_target_owner parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.topPort_atom :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (self :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (RawIncidence.portAtom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        (@Equation588CandidateRawTraversalSegment.topPort parameters ell H
+          sequence piece incoming top atom
+          walk self))
+      (RawIncidence.LineTraversal.terminalAtom walk) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.topPort_atom parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.topPort_edge :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (self :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (RawIncidence.portEdge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        (@Equation588CandidateRawTraversalSegment.topPort parameters ell H
+          sequence piece incoming top atom
+          walk self))
+      top :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.topPort_edge parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.topPort_side :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (self :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    Eq.{1}
+      (RawIncidence.portSide
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        (@Equation588CandidateRawTraversalSegment.topPort parameters ell H
+          sequence piece incoming top atom
+          walk self))
+      Side.top :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.topPort_side parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588GlobalCompressionBoundaryEdge_form_ne_bond :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (bond :
+      @Equation588GlobalCompressionBond parameters ell H
+        sequence)
+    (role : Equation588MatchedEndRoleTag),
+    Ne.{1}
+      (@equation588TaggedEdgeForm parameters ell H
+        sequence
+        (@equation588GlobalCompressionBoundaryEdgeByRole parameters ell H
+          sequence bond role))
+      EdgeForm.bond :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalCompressionBoundaryEdge_form_ne_bond parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588GlobalPortEdge_eq_of_taggedPortEdge_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (first second :
+      @Equation588TaggedPort parameters ell H
+        sequence),
+    Eq.{1}
+        (@equation588TaggedPortEdge parameters ell H
+          sequence first)
+        (@equation588TaggedPortEdge parameters ell H
+          sequence second) →
+      Eq.{1}
+        (@equation588GlobalPortEdge parameters ell H
+          sequence first)
+        (@equation588GlobalPortEdge parameters ell H
+          sequence second) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalPortEdge_eq_of_taggedPortEdge_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588TaggedBondEdge_survives :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (edge :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece)))))
+    (port :
+      RawIncidence.Port
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+        (RawIncidence.portEdge
+          (MoleculeData.incidence
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence piece))))
+          port)
+        edge →
+      Eq.{1}
+          (RawIncidence.edgeForm
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence piece))))
+            edge)
+          EdgeForm.bond →
+        @Equation588TaggedEdgeSurvives parameters ell H
+          sequence
+          (Sigma.mk.{0, 0} piece edge) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedBondEdge_survives parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

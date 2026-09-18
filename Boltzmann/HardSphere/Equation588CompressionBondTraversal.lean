@@ -20,6 +20,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -30,7 +31,7 @@ def equation588CandidateRawCompressionBondEdge
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (bond : Equation588GlobalCompressionBond sequence) :
     (equation588CandidateRawIncidence sequence).Edge :=
   equation588GlobalEdgeSlotEquivIdentity sequence (Sum.inr (Sum.inl bond))
@@ -41,7 +42,7 @@ def equation588CandidateRawCompressionBondParentAtom
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (bond : Equation588GlobalCompressionBond sequence) :
     (equation588CandidateRawIncidence sequence).Atom :=
   equation588TaggedAtomEquivIdentity sequence
@@ -54,7 +55,7 @@ def equation588CandidateRawCompressionBondChildAtom
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (bond : Equation588GlobalCompressionBond sequence) :
     (equation588CandidateRawIncidence sequence).Atom :=
   equation588TaggedAtomEquivIdentity sequence
@@ -68,7 +69,7 @@ theorem equation588CandidateRawCompressionBond_parentVia
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (bond : Equation588GlobalCompressionBond sequence) :
     (equation588CandidateRawIncidence sequence).ParentVia
       (equation588CandidateRawCompressionBondEdge bond)
@@ -102,5 +103,86 @@ theorem equation588CandidateRawCompressionBond_parentVia
       rfl
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+noncomputable abbrev equation588CandidateRawCompressionBondChildAtom :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588GlobalCompressionBond parameters ell H
+              sequence →
+            RawIncidence.Atom
+              (@equation588CandidateRawIncidence parameters ell H
+                sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawCompressionBondChildAtom parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588CandidateRawCompressionBondEdge :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588GlobalCompressionBond parameters ell H
+              sequence →
+            RawIncidence.Edge
+              (@equation588CandidateRawIncidence parameters ell H
+                sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawCompressionBondEdge parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588CandidateRawCompressionBondParentAtom :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588GlobalCompressionBond parameters ell H
+              sequence →
+            RawIncidence.Atom
+              (@equation588CandidateRawIncidence parameters ell H
+                sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawCompressionBondParentAtom parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawCompressionBond_parentVia :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (bond :
+      @Equation588GlobalCompressionBond parameters ell H
+        sequence),
+    RawIncidence.ParentVia
+      (@equation588CandidateRawIncidence parameters ell H
+        sequence)
+      (@equation588CandidateRawCompressionBondEdge parameters ell H
+        sequence bond)
+      (@equation588CandidateRawCompressionBondParentAtom parameters ell H
+        sequence bond)
+      (@equation588CandidateRawCompressionBondChildAtom parameters ell H
+        sequence bond) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawCompressionBond_parentVia parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

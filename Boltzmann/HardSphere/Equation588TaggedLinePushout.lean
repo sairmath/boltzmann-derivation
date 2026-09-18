@@ -1,4 +1,4 @@
-import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
+import Boltzmann.HardSphere.Section15ExceptionalSequence
 
 /-!
 # Tagged line pushout before equation (5.88)
@@ -22,6 +22,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -32,7 +33,7 @@ abbrev Equation588TaggedLine
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :=
+      Section15StructuralSequence parameters ell H) :=
   Σ k : PositiveCumulantLayerIndex ell.1,
     (sequence.pieces k).1.data.incidence.Line
 
@@ -42,7 +43,7 @@ def Equation588TaggedLineInterfaceStep
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (first second : Equation588TaggedLine sequence) : Prop :=
   ∃ (current next : PositiveCumulantLayerIndex ell.1)
       (hnext : current.1 + 1 = next.1)
@@ -56,7 +57,7 @@ def Equation588TaggedLineSetoid
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     Setoid (Equation588TaggedLine sequence) :=
   Relation.EqvGen.setoid (Equation588TaggedLineInterfaceStep sequence)
 
@@ -65,14 +66,14 @@ abbrev Equation588PushoutLine
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :=
+      Section15StructuralSequence parameters ell H) :=
   Quotient (Equation588TaggedLineSetoid sequence)
 
 noncomputable instance equation588PushoutLineFintype
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     Fintype (Equation588PushoutLine sequence) :=
   Fintype.ofFinite _
 
@@ -81,7 +82,7 @@ def equation588PushoutLineMk
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (line : Equation588TaggedLine sequence) :
     Equation588PushoutLine sequence :=
   Quotient.mk (Equation588TaggedLineSetoid sequence) line
@@ -92,7 +93,7 @@ theorem equation588PushoutLineMk_eq_iff
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (first second : Equation588TaggedLine sequence) :
     equation588PushoutLineMk sequence first =
         equation588PushoutLineMk sequence second ↔
@@ -105,7 +106,7 @@ theorem equation588PushoutLineMk_interface_eq
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (current next : PositiveCumulantLayerIndex ell.1)
     (hnext : current.1 + 1 = next.1)
     (line : RootLine (sequence.pieces current).1.data.layers) :
@@ -121,7 +122,7 @@ def equation588PushoutLineEquivIdentity
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     Equation588PushoutLine sequence ≃
       Identity .line (Fintype.card (Equation588PushoutLine sequence)) :=
   (Fintype.equivFin (Equation588PushoutLine sequence)).trans
@@ -134,7 +135,7 @@ def equation588TaggedLineLabel
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (line : Equation588TaggedLine sequence) : ℕ :=
   (sequence.pieces line.1).1.labels line.2
 
@@ -143,7 +144,7 @@ theorem Equation588TaggedLineInterfaceStep.label_eq
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {first second : Equation588TaggedLine sequence}
     (hstep : Equation588TaggedLineInterfaceStep sequence first second) :
     equation588TaggedLineLabel sequence first =
@@ -156,7 +157,7 @@ theorem equation588TaggedLineEqv_label_eq
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {first second : Equation588TaggedLine sequence}
     (hsame : Relation.EqvGen
       (Equation588TaggedLineInterfaceStep sequence) first second) :
@@ -174,7 +175,7 @@ def equation588PushoutLineLabel
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     Equation588PushoutLine sequence → ℕ :=
   Quotient.lift (equation588TaggedLineLabel sequence)
     (fun _ _ hsame => equation588TaggedLineEqv_label_eq hsame)
@@ -183,7 +184,7 @@ def equation588PushoutLineLabel
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (line : Equation588TaggedLine sequence) :
     equation588PushoutLineLabel sequence
         (equation588PushoutLineMk sequence line) =
@@ -197,7 +198,7 @@ def Equation588InheritedLabelKernelExact
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) : Prop :=
+      Section15StructuralSequence parameters ell H) : Prop :=
   ∀ first second : Equation588TaggedLine sequence,
     equation588TaggedLineLabel sequence first =
         equation588TaggedLineLabel sequence second →
@@ -210,7 +211,7 @@ theorem equation588PushoutLineLabel_injective_iff
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     Function.Injective (equation588PushoutLineLabel sequence) ↔
       Equation588InheritedLabelKernelExact sequence := by
   constructor
@@ -234,7 +235,7 @@ def equation588PushoutLineLabelEmbedding
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (hkernel : Equation588InheritedLabelKernelExact sequence) :
     Equation588PushoutLine sequence ↪ ℕ where
   toFun := equation588PushoutLineLabel sequence
@@ -244,7 +245,7 @@ def equation588PushoutLineLabelEmbedding
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (hkernel : Equation588InheritedLabelKernelExact sequence)
     (line : Equation588TaggedLine sequence) :
     equation588PushoutLineLabelEmbedding sequence hkernel
@@ -253,5 +254,296 @@ def equation588PushoutLineLabelEmbedding
   rfl
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+noncomputable abbrev Equation588TaggedLine
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence :
+      Equation587ExactRegularRepresentativeSequence parameters ell H) :=
+  Σ k : PositiveCumulantLayerIndex ell.1,
+    (sequence.pieces k).1.data.incidence.Line
+
+noncomputable def Equation588TaggedLineInterfaceStep
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence :
+      Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (first second : Equation588TaggedLine sequence) : Prop :=
+  ∃ (current next : PositiveCumulantLayerIndex ell.1)
+      (hnext : current.1 + 1 = next.1)
+      (line : RootLine (sequence.pieces current).1.data.layers),
+    first = ⟨current, line.1⟩ ∧
+      second = ⟨next,
+        (sequence.interfaceLineEquiv current next hnext line).1⟩
+
+noncomputable def equation588TaggedLineLabel
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence :
+      Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (line : Equation588TaggedLine sequence) : ℕ :=
+  (sequence.pieces line.1).1.labels line.2
+
+/-- One interface generator preserves the literal source label. -/
+
+noncomputable def Equation588InheritedLabelKernelExact
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence :
+      Equation587ExactRegularRepresentativeSequence parameters ell H) : Prop :=
+  ∀ first second : Equation588TaggedLine sequence,
+    equation588TaggedLineLabel sequence first =
+        equation588TaggedLineLabel sequence second →
+      Relation.EqvGen (Equation588TaggedLineInterfaceStep sequence)
+        first second
+
+/-- The inherited quotient label is injective exactly under the explicit
+kernel condition; no cardinality argument or label-equality gluing is used. -/
+
+theorem equation588TaggedLineEqv_label_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {first second :
+      @Equation588TaggedLine parameters ell H
+        sequence},
+    Relation.EqvGen.{0}
+        (@Equation588TaggedLineInterfaceStep parameters ell H
+          sequence)
+        first second →
+      Eq.{1}
+        (@equation588TaggedLineLabel parameters ell H
+          sequence first)
+        (@equation588TaggedLineLabel parameters ell H
+          sequence second) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedLineEqv_label_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588TaggedLineInterfaceStep.label_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {first second :
+      @Equation588TaggedLine parameters ell H
+        sequence},
+    @Equation588TaggedLineInterfaceStep parameters ell H
+        sequence first second →
+      Eq.{1}
+        (@equation588TaggedLineLabel parameters ell H
+          sequence first)
+        (@equation588TaggedLineLabel parameters ell H
+          sequence second) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588TaggedLineInterfaceStep.label_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable def Equation588TaggedLineSetoid
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence :
+      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+    Setoid (Equation588TaggedLine sequence) :=
+  Relation.EqvGen.setoid (Equation588TaggedLineInterfaceStep sequence)
+
+noncomputable abbrev Equation588PushoutLine
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence :
+      Equation587ExactRegularRepresentativeSequence parameters ell H) :=
+  Quotient (Equation588TaggedLineSetoid sequence)
+
+noncomputable instance equation588PushoutLineFintype :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          Fintype.{0}
+            (@Equation588PushoutLine parameters ell H
+              sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PushoutLineFintype parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588PushoutLineEquivIdentity :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          Equiv.{1, 1}
+            (@Equation588PushoutLine parameters ell H
+              sequence)
+            (Identity CarrierKind.line
+              (Fintype.card.{0}
+                (@Equation588PushoutLine parameters ell H
+                  sequence))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PushoutLineEquivIdentity parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable def equation588PushoutLineLabel
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence :
+      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+    Equation588PushoutLine sequence → ℕ :=
+  Quotient.lift (equation588TaggedLineLabel sequence)
+    (fun _ _ hsame => equation588TaggedLineEqv_label_eq hsame)
+
+theorem equation588PushoutLineLabel_injective_iff :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    Function.Injective.{1, 1}
+        (@equation588PushoutLineLabel parameters ell H
+          sequence) ↔
+      @Equation588InheritedLabelKernelExact parameters ell H
+        sequence :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PushoutLineLabel_injective_iff parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable def equation588PushoutLineLabelEmbedding
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence :
+      Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (hkernel : Equation588InheritedLabelKernelExact sequence) :
+    Equation588PushoutLine sequence ↪ ℕ where
+  toFun := equation588PushoutLineLabel sequence
+  inj' := (equation588PushoutLineLabel_injective_iff sequence).mpr hkernel
+
+noncomputable def equation588PushoutLineMk
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence :
+      Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (line : Equation588TaggedLine sequence) :
+    Equation588PushoutLine sequence :=
+  Quotient.mk (Equation588TaggedLineSetoid sequence) line
+
+@[simp] theorem equation588PushoutLineLabel_mk :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (line :
+      @Equation588TaggedLine parameters ell H
+        sequence),
+    Eq.{1}
+      (@equation588PushoutLineLabel parameters ell H
+        sequence
+        (@equation588PushoutLineMk parameters ell H
+          sequence line))
+      (@equation588TaggedLineLabel parameters ell H
+        sequence line) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PushoutLineLabel_mk parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588PushoutLineLabelEmbedding_mk :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (hkernel :
+      @Equation588InheritedLabelKernelExact parameters ell H
+        sequence)
+    (line :
+      @Equation588TaggedLine parameters ell H
+        sequence),
+    Eq.{1}
+      (DFunLike.coe.{1, 1, 1}
+        (@equation588PushoutLineLabelEmbedding parameters ell H
+          sequence hkernel)
+        (@equation588PushoutLineMk parameters ell H
+          sequence line))
+      (@equation588TaggedLineLabel parameters ell H
+        sequence line) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PushoutLineLabelEmbedding_mk parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588PushoutLineMk_eq_iff :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (first second :
+      @Equation588TaggedLine parameters ell H
+        sequence),
+    Eq.{1}
+        (@equation588PushoutLineMk parameters ell H
+          sequence first)
+        (@equation588PushoutLineMk parameters ell H
+          sequence second) ↔
+      Relation.EqvGen.{0}
+        (@Equation588TaggedLineInterfaceStep parameters ell H
+          sequence)
+        first second :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PushoutLineMk_eq_iff parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588PushoutLineMk_interface_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (current next : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (hnext : Eq.{1} (HAdd.hAdd.{0, 0, 0} (Subtype.val.{1} current) (OfNat.ofNat.{0} 1)) (Subtype.val.{1} next))
+    (line :
+      RootLine
+        (MoleculeData.layers
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence current))))),
+    Eq.{1}
+      (@equation588PushoutLineMk parameters ell H
+        sequence
+        (Sigma.mk.{0, 0} current (Subtype.val.{1} line)))
+      (@equation588PushoutLineMk parameters ell H
+        sequence
+        (Sigma.mk.{0, 0} next
+          (Subtype.val.{1}
+            (DFunLike.coe.{1, 1, 1}
+              (@Equation587ExactRegularRepresentativeSequence.interfaceLineEquiv parameters ell H
+                sequence current next
+                hnext)
+              line)))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PushoutLineMk_interface_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

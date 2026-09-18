@@ -26,6 +26,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -34,7 +35,7 @@ noncomputable section
 variable {parameters : Proposition325Parameters}
 variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
 variable
-  (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+  (sequence : Section15StructuralSequence parameters ell H)
 variable (owner : Equation588PushoutLine sequence)
 
 /-- Strict order of two attached occurrence indices transports through the
@@ -151,5 +152,196 @@ theorem equation588OrderedRawTraversalFold_atoms_nodup
   exact fullNodup.of_append_right
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+theorem equation588ChosenSourceSegmentRawWalk_atoms_disjoint_of_lt :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (first second :
+      @Equation588NonemptyOccurrenceIndex parameters ell H
+        sequence owner),
+    LT.lt.{0} (Subtype.val.{1} first) (Subtype.val.{1} second) →
+      List.Disjoint.{0}
+        (RawIncidence.LineTraversal.atoms
+          (@equation588ChosenSourceSegmentRawWalk parameters ell H
+            sequence owner first))
+        (RawIncidence.LineTraversal.atoms
+          (@equation588ChosenSourceSegmentRawWalk parameters ell H
+            sequence owner second)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588ChosenSourceSegmentRawWalk_atoms_disjoint_of_lt parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OccurrenceOfNonemptyIndex_piece_lt :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (first second :
+      @Equation588NonemptyOccurrenceIndex parameters ell H
+        sequence owner),
+    LT.lt.{0} (Subtype.val.{1} first) (Subtype.val.{1} second) →
+      LT.lt.{0}
+        (Sigma.fst.{0, 0}
+          (Subtype.val.{1}
+            (@Equation588OccurrenceOfNonemptyIndex parameters ell H
+              sequence owner first)))
+        (Sigma.fst.{0, 0}
+          (Subtype.val.{1}
+            (@Equation588OccurrenceOfNonemptyIndex parameters ell H
+              sequence owner second))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OccurrenceOfNonemptyIndex_piece_lt parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedNonemptyOccurrenceIndicesAttached_atoms_pairwise_disjoint :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence),
+    List.Pairwise.{0}
+      (fun
+          (first second :
+            @Equation588NonemptyOccurrenceIndex parameters ell H
+              sequence owner) =>
+        List.Disjoint.{0}
+          (RawIncidence.LineTraversal.atoms
+            (@equation588ChosenSourceSegmentRawWalk parameters ell H
+              sequence owner first))
+          (RawIncidence.LineTraversal.atoms
+            (@equation588ChosenSourceSegmentRawWalk parameters ell H
+              sequence owner second)))
+      (@equation588OrderedNonemptyOccurrenceIndicesAttached parameters ell H
+        sequence owner) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedNonemptyOccurrenceIndicesAttached_atoms_pairwise_disjoint parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedNonemptyOccurrenceIndicesAttached_flatMap_atoms_nodup :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence),
+    List.Nodup.{0}
+      (List.flatMap.{0, 0}
+        (fun
+            (index :
+              @Equation588NonemptyOccurrenceIndex parameters ell H
+                sequence owner) =>
+          RawIncidence.LineTraversal.atoms
+            (@equation588ChosenSourceSegmentRawWalk parameters ell H
+              sequence owner index))
+        (@equation588OrderedNonemptyOccurrenceIndicesAttached parameters ell H
+          sequence owner)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedNonemptyOccurrenceIndicesAttached_flatMap_atoms_nodup parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedRawTraversalFold_atoms :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (before :
+      List.{0}
+        (@Equation588NonemptyOccurrenceIndex parameters ell H
+          sequence owner))
+    (head :
+      @Equation588NonemptyOccurrenceIndex parameters ell H
+        sequence owner)
+    (tail :
+      List.{0}
+        (@Equation588NonemptyOccurrenceIndex parameters ell H
+          sequence owner))
+    (whole :
+      Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndicesAttached parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before (List.cons.{0} head tail))),
+    Eq.{1}
+      (RawIncidence.LineTraversal.atoms
+        (@equation588OrderedRawTraversalFold parameters ell H
+          sequence owner before head tail
+          whole))
+      (List.flatMap.{0, 0}
+        (fun
+            (index :
+              @Equation588NonemptyOccurrenceIndex parameters ell H
+                sequence owner) =>
+          RawIncidence.LineTraversal.atoms
+            (@equation588ChosenSourceSegmentRawWalk parameters ell H
+              sequence owner index))
+        (List.cons.{0} head tail)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedRawTraversalFold_atoms parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedRawTraversalFold_atoms_nodup :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (before :
+      List.{0}
+        (@Equation588NonemptyOccurrenceIndex parameters ell H
+          sequence owner))
+    (head :
+      @Equation588NonemptyOccurrenceIndex parameters ell H
+        sequence owner)
+    (tail :
+      List.{0}
+        (@Equation588NonemptyOccurrenceIndex parameters ell H
+          sequence owner))
+    (whole :
+      Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndicesAttached parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before (List.cons.{0} head tail))),
+    List.Nodup.{0}
+      (RawIncidence.LineTraversal.atoms
+        (@equation588OrderedRawTraversalFold parameters ell H
+          sequence owner before head tail
+          whole)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedRawTraversalFold_atoms_nodup parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere
