@@ -1,5 +1,22 @@
 # Statement review and freeze ledger
 
+## C549: Actual first-atom and selected-child carriers (2026-09-18)
+
+The [three-source manifest](OV_ENDPOINT_CARRIER_C549_SHA256.txt) freezes
+27 public declarations with no private declarations.
+The [proof record](OV_ENDPOINT_CARRIER_C549.md) fixes the original edge
+and atom orders, inherited-bottom-end case, exact selected-child image
+and derived consumer nonemptiness, as well as original O-vector factors
+and native-volume reflection normalization. No total child-bond map,
+output-anchor identity or full operator reconstruction is assumed.
+All three prototypes strictly passed; all 3660 prior sources unchanged.
+Independent final production source review passed. Production build and
+all five actual-path strict checks ACTUALLY passed, session92377 exit0:
+build53.272s and strict batch106.077s. All 27 declarations use only standard
+Lean axioms; source/umbrella logs are empty. Frozen sources, exact public
+registrations, actual commands/log hashes and environment passed root QA.
+Final unchanged full gates remain required before checkpoint.
+
 ## C548: Exact original-bond Dirac chain/star measures (2026-09-18)
 
 The [six-source manifest](OV_CHAIN_MEASURE_C548_SHA256.txt) freezes

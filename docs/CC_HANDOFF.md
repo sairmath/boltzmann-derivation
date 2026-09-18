@@ -1,5 +1,30 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C549 (2026-09-18)
+
+C548 COMPLETE and PUSHED d03f7e15, tree8c69ff9b. Final31123 actual0
+in96.411s; safe mainFF/sairmath push/exact remote56788 actual0.
+C549 identifies the actual first atom as the no-child-bond singleton,
+handles a bottom end without conflating lowestAtoms, and derives exact
+selected-child image/count/empty iff. The actual atom-selection consumer
+derives bond nonemptiness outside the singleton-first branch.
+Original O-vector kernel factorization and normalized residual reversal
+preserve the SAME ordered phase carrier; no scalar radial factor is lost.
+All three prototypes strictly passed; independent production source
+review passed. 27 public declarations and no private helpers.
+Production build and all five actual-path strict checks ACTUALLY passed,
+session92377 exit0: build53.272s and strict batch106.077s. Source/umbrella
+logs are empty; all 27 declarations use only standard Lean axioms. Root
+source/registry/receipt/environment QA passed; all 3660 prior sources are
+unchanged. Final unchanged full gates remain required before checkpoint.
+See [scope and receipts](OV_ENDPOINT_CARRIER_C549.md).
+Next construct the actual incoming bond/output anchor for singleton-first
+selection, then the general Definition 8.12(3) output-edge assignment.
+Keep inherited ends, radial/flux factors, SAME Q, domain, epsilon powers
+and free-outer/fixed-inner operator order. Local orientation reversal
+alone is not an order-exchange theorem. Full Proposition 8.14 remains open.
+All external ownership and protected main edits remain unchanged.
+
 ## Latest operational frontier: C548 (2026-09-18)
 
 C547 COMPLETE and PUSHED b8b9d3c8, tree0dd5f27b. Final69167 actual0

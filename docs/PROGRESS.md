@@ -1,5 +1,27 @@
 # Progress log
 
+## C549: Actual first-atom exception and selected-child consumer (2026-09-18)
+
+Three additive modules locate the no-child-bond exception at the first
+ACTUAL low-to-high atom, including inherited-bottom-end cases. Exact
+selected-child image, cardinality and empty iff remove the false total
+child-bond reading. The local chain/star consumer now derives its bond
+nonemptiness from the actual atom selection outside the singleton case.
+The ORIGINAL O-vector kernel is bridged to literal residual factors,
+including normalized independent orientation reversal.
+27 public declarations, no private helpers; all three prototypes strictly
+passed. Independent final production source review passed. Production
+build and all five actual-path strict checks ACTUALLY passed, session92377
+exit0: build53.272s and strict batch106.077s. All source/umbrella logs are
+empty; the 27 declarations use only standard Lean axioms. Root frozen-source,
+exact-registration, actual-command/log and environment QA passed. The prior
+3660 sources are unchanged. Final unchanged full gates remain required.
+See [scope and evidence](OV_ENDPOINT_CARRIER_C549.md).
+Actual singleton-first output anchor and full operator reconstruction
+remain; no Proposition 8.14 or Sections 1--8 closure is claimed.
+C548 COMPLETE and pushed d03f7e15; final31123 actual0 in96.411s,
+safe mainFF/push/exact remote56788 actual0. Do not repeat completed gates.
+
 ## C548: Normalized original-bond ov-chain/star measure identity (2026-09-18)
 
 Six additive modules prove literal residual-Dirac normalization, independent

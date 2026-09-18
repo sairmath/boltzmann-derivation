@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C549: Actual selected child bonds and original (7.4) factors (2026-09-18)
+
+The [27 proved interfaces](OV_ENDPOINT_CARRIER_C549.md) locate the
+Definition 3.1/8.3 endpoint exception using the complete actual atom list,
+derive the exact (8.6) selected-child carrier and its cardinality/empty
+criterion, and feed that actual carrier into C548's local identity.
+Literal reversed residuals preserve native volume and reproduce the
+ORIGINAL (7.4) O-vector kernel on the unchanged ordered phase pair.
+Complete relevant pages25--27 and64--73 were read; Figure16/page72 and
+page73 were visually inspected. The singleton-first output anchor,
+Definition8.12(3) full assignments and full operator reconstruction remain;
+no Proposition8.14 closure is asserted.
+
 ## C548: Local normalized equation (8.5)--(8.6) bond-measure identity (2026-09-18)
 
 The [93 proved interfaces](OV_CHAIN_MEASURE_C548.md) expand the local
