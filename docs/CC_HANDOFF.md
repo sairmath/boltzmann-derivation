@@ -1,5 +1,25 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C541 (2026-09-17)
+
+C540 is COMPLETE and ACTUALLY PUSHED atff243390,tree1325ee80;
+finalfull77751 exit0 in93.735s,push+remote49376 exit0. Do not rerun it.
+C541 constructs the actual cut presentation,retains both ordered phase
+pairs,literal vector residual and negative incoming flux,and removes
+presentation alignment from both actual standalone contact predicates.
+The actual atom sum proves all original contacts iff both output families.
+Ten public declarations,one private helper;both prototypes strictly passed.
+Production build and all four actual-path strict checks ACTUALLY passed,
+session32546 exit0:build93.032s,strict batch101.608s. Every strict check
+used trust=0,warningAsError=true and autoImplicit=false. Source/umbrella
+logs are empty;all ten new public declarations use only standard axioms.
+See [exact scope and receipts](CUT_CONTACT_CORRESPONDENCE_C541.md).
+Next actual fixed-end/local-factor or ordered integral bridge.
+Pointwise contact equivalence does NOT identify singular measures or
+justify commuting operators. Keep the same original Q and whole D.
+Important verified milestone pushes via sairmath SSH remain authorized.
+Preserve the protected main doc and all external worker ownership.
+
 ## Latest operational frontier: C540 (2026-09-17)
 
 C539 is COMPLETE and ACTUALLY PUSHED atbb1049d1,tree841b330b,

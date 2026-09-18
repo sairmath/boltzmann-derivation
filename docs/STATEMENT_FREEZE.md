@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C541: Actual cut local equations and contact predicates (2026-09-17)
+
+The [two-source manifest](CUT_CONTACT_CORRESPONDENCE_C541_SHA256.txt) freezes
+ten public declarations and excludes one private serial helper.
+The [proof record](CUT_CONTACT_CORRESPONDENCE_C541.md) fixes actual ports,
+serial pairings,ordered phase readers,literal vector residual,negative
+incoming flux,independent genuine presentations and actual output coverage.
+Both prototypes strictly passed;no earlier production source changed.
+Production build and all four actual-path strict checks ACTUALLY passed,
+session32546 exit0:build93.032s,strict batch101.608s. Every strict check
+used trust=0,warningAsError=true and autoImplicit=false. Source/umbrella
+logs are empty;all ten new public declarations use only standard axioms.
+C-only paper interpretation and pointwise-only scope remain explicit.
+
 ## C540: Actual cut E-star partition and ordinary-volume chart (2026-09-17)
 
 The [four-source manifest](CUT_INTEGRATION_CARRIERS_C540_SHA256.txt) freezes

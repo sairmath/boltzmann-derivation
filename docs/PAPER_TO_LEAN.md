@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C541: Local contact step of Proposition8.14 (2026-09-17)
+
+The [ten interfaces](CUT_CONTACT_CORRESPONDENCE_C541.md) implement the local
+factor/contact correspondence for Definition8.3(1)/8.12(2).
+Actual whole-cut presentations retain the exact printed vector residual
+and incoming flux. Independently presented standalone outputs have exactly
+the source atom contacts,with all atoms covered by their actual partition.
+This is a pointwise regular-contact bridge toward(8.3)--(8.4),not singular
+measure equality,ordered integral composition,general O-segment
+assignment(8.5)--(8.6),or full Proposition8.14.
+
 ## C540: Exact carrier/prefactor step of Proposition8.14 (2026-09-17)
 
 The [33 interfaces](CUT_INTEGRATION_CARRIERS_C540.md) implement the actual

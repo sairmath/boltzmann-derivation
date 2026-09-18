@@ -1,5 +1,22 @@
 # Progress log
 
+## C541: Actual cut contact correspondence (2026-09-17)
+
+Two additive modules construct genuine whole-cut atom presentations and
+prove exact ordered phases,printed vector residual and negative incoming
+flux correspondence. Arbitrary genuine standalone presentations give the
+same original local contacts;BOTH actual output contact conjunctions are
+equivalent to the source conjunction through the actual atom partition.
+Ten public declarations,one private helper;both prototypes strictly passed.
+Production build and all four actual-path strict checks ACTUALLY passed,
+session32546 exit0:build93.032s,strict batch101.608s. Every strict check
+used trust=0,warningAsError=true and autoImplicit=false. Source/umbrella
+logs are empty;all ten new public declarations use only standard axioms.
+See [source,scope and evidence](CUT_CONTACT_CORRESPONDENCE_C541.md).
+C540 is complete and PUSHED atff243390,full77751 actual0 in93.735s.
+This is pointwise C-only contact correspondence,not singular operator
+composition,general O-segment surgery or full Proposition8.14.
+
 ## C540: Actual cut integration carriers and variable volumes (2026-09-17)
 
 Four additive modules derive actual whole-cut and standalone-output E-star
