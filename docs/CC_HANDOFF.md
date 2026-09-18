@@ -1,5 +1,33 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C552 (2026-09-18)
+
+C551 COMPLETE and PUSHED e062843b, tree beffa5ea. Final52812 actual0
+in93.754s; safe mainFF/sairmath push/exact remote69868 actual0.
+C552 identifies selected-down output edges with actual original child
+bonds and derives the singleton-first anchor exception. Exact original
+bond/side and atom/side coordinates identify literal M.Port identities.
+Independent new cut incidence has proved complete end and selected-chain
+fibers; genuine selected predecessors/successors supply one/two-port arity.
+Actual source-port transport retains raw atom/side/edge identities and
+derives new incidence surjectivity and exact original end-port fibers.
+Seven modules, 125 public declarations, one private helper; all prototypes
+strictly passed, all3672prior sources unchanged. Independent reviews passed.
+Production build and all nine actual-path strict checks ACTUALLY passed,
+session44244 exit0: build99.062s and strict batch167.598s. Source/umbrella
+logs are empty; all125declarations use no axioms beyond standard Lean ones.
+Independent final production source review and exact source/registry/
+private-exclusion/receipt/compiler-environment QA passed. Final full remains.
+See [scope and evidence](OV_ACTUAL_CUT_INCIDENCE_C552.md).
+Next assemble global edges via original maximal EDGE classes, keeping
+inherited nonbond ends and untouched ports, and derive new parent paths
+from true original ancestor chains. Do not partition overlapping atom sets.
+New cut incidence is NOT the nearest-anchor phase-label map. An inherited
+O-bottom-free/top-fixed boundary needs an explicit bridge to legacy abstract
+fixed-bottom/free-top convention. Keep the endpoint-exact operator carrier.
+Full output well-formedness, assignments and Proposition8.14 remain open.
+All external ownership and protected main changes remain unchanged.
+
 ## Latest operational frontier: C551 (2026-09-18)
 
 C550 COMPLETE and PUSHED262e1f67, tree51fe3f98. Final64419 actual0

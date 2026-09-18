@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C552: Definition 8.3 exact original-port incidence (2026-09-18)
+
+The [125 proved interfaces](OV_ACTUAL_CUT_INCIDENCE_C552.md) identify
+selected-down output labels with original selected child bonds, construct
+literal source-port coordinates and derive the NEW selected-chain and
+free/fixed end incidence from actual selected predecessors/successors.
+Complete fibers and original atom/side readers are proved, not postulated.
+Complete relevant25--27/64--73 context and Figure16 were inspected.
+Inherited nonbond ends must survive global assembly. Their endpoint-sensitive
+O-pair status requires an explicit bridge to the abstract canonical pair
+convention; Remark7.7 is not replaced by mere branch permutation. Full
+assignments, scalar factors and ordered operators remain; no P8.14 closure.
+
 ## C551: Definition 8.12 nearest endpoints on original source carriers (2026-09-18)
 
 The [62 proved interfaces](OV_ORIGINAL_ORDER_C551.md) derive joint original

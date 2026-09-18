@@ -2264,6 +2264,7 @@ import Boltzmann.Molecule.Cutting.OvOrder
 import Boltzmann.Molecule.Cutting.OvSegmentAtomCoordinates
 import Boltzmann.Molecule.Cutting.OvSegmentBondAtomAdjacency
 import Boltzmann.Molecule.Cutting.OvSegmentBondCoordinates
+import Boltzmann.Molecule.Cutting.OvSegmentBondPortCoordinates
 import Boltzmann.Molecule.Cutting.OvSegmentFirstAtom
 import Boltzmann.Molecule.Cutting.OvSegmentIncomingBond
 import Boltzmann.Molecule.Cutting.OvSegmentIndexedEndpoints
@@ -3340,7 +3341,13 @@ import Boltzmann.Molecule.Definition812CutStarCarrier
 import Boltzmann.Molecule.Definition812CutStarCoordinates
 import Boltzmann.Molecule.Definition812CutWholeDomainIteratedLimit
 import Boltzmann.Molecule.Definition812OrderedCutCarrier
+import Boltzmann.Molecule.Definition812OrderedCutIncidence
+import Boltzmann.Molecule.Definition812OrderedPortIndex
 import Boltzmann.Molecule.Definition812OriginalBondOutput
+import Boltzmann.Molecule.Definition812OriginalCutIncidence
+import Boltzmann.Molecule.Definition812OriginalPortBridge
+import Boltzmann.Molecule.Definition812SelectedDownArity
+import Boltzmann.Molecule.Definition812SelectedDownOriginalBonds
 import Boltzmann.Molecule.Definition814DiracCopyChain
 import Boltzmann.Molecule.Definition814InheritedEndFactor
 import Boltzmann.Molecule.Definition814LocalSingletonAnchor

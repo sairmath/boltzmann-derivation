@@ -1,5 +1,28 @@
 # Progress log
 
+## C552: Actual original-port cut incidence (2026-09-18)
+
+Seven additive modules remove actual selected-child and source-port
+correspondence obligations. The independent cut incidence is constructed
+using actual selected predecessor/successor atoms; complete one/two-port
+fibers, sides and endpoint identities are proved. Exact transport retains
+literal original ports, not merely equal cardinalities, and supplies the
+new actual cut incidence and its end-edge fibers. Zero/bottom boundaries
+and arbitrary outside-segment selection are retained.
+125 public declarations, one private helper; all seven prototypes strictly
+passed and independent reviews passed. All3672prior sources are unchanged.
+Production build and all nine actual-path strict checks ACTUALLY passed,
+session44244 exit0: build99.062s and strict batch167.598s. Source/umbrella
+logs are empty; all125declarations use no axioms beyond standard Lean ones.
+Independent final production source review and exact source/registry/
+private-exclusion/receipt/compiler-environment QA passed. Final full remains.
+See [scope and evidence](OV_ACTUAL_CUT_INCIDENCE_C552.md).
+Inherited ends, global output assembly, original-parent reachability and
+full phase/operator transport remain. Cut incidence and nearest phase
+labels are distinct; legacy O-boundary form convention needs an exact bridge.
+C551 COMPLETE and PUSHED e062843b; final52812 actual0 in93.754s,
+safe mainFF/push/exact remote69868 actual0. Do not repeat completed gates.
+
 ## C551: Original ordered endpoints and inherited-end factors (2026-09-18)
 
 Six additive modules prove incidence-derived joint bond/atom lists,
