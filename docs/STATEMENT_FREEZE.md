@@ -1,5 +1,23 @@
 # Statement review and freeze ledger
 
+## C544: Actual profiles and compact ordered limit (2026-09-17)
+
+The [four-source manifest](CUT_COMPACT_LIMIT_C544_SHA256.txt) freezes
+12 public declarations and excludes two private chart helpers.
+The [proof record](CUT_COMPACT_LIMIT_C544.md) fixes original atom carrier,
+full local/global dimensions, proved unit mass, exact printed residual
+and flux, derived source L1, SAME Q and outer-dependent fixed parameters.
+All four prototypes strictly passed; all 3639 preceding sources unchanged.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session34369 exit0: build141.680s and strict batch149.185s. Every check
+used trust=0, warningAsError=true and autoImplicit=false. Source and umbrella
+logs are empty; the 12 new public declarations use only standard Lean axioms.
+Source, namespace, both registries, private exclusion, original-source
+preservation and actual command/log-hash QA passed.
+Final unchanged full gates remain required before the checkpoint.
+The limit's existing FULL-source/continuous compact-test scope is explicit;
+no inner-limit interchange or general fixed-end singular closure.
+
 ## C543: Literal local-factor product through actual cutting (2026-09-17)
 
 The [four-source manifest](CUT_LOCAL_FACTORS_C543_SHA256.txt) freezes20public

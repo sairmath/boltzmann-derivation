@@ -1,5 +1,27 @@
 # Progress log
 
+## C544: Constructed profiles and compact ordered cut limit (2026-09-17)
+
+Four additive modules prove the actual product profile's compactness,
+unit mass and exact finite-dimensional scaling, connect scaled local
+printed factors to the existing full-real approximant, derive ORIGINAL
+source L1, and prove the actual same-Q ordered ordinary cut-integral limit.
+12 public declarations and two private chart helpers; all four prototypes
+strictly passed.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session34369 exit0: build141.680s and strict batch149.185s. Every check
+used trust=0, warningAsError=true and autoImplicit=false. Source and umbrella
+logs are empty; the 12 new public declarations use only standard Lean axioms.
+Source, namespace, both registries, private exclusion, original-source
+preservation and actual command/log-hash QA passed.
+Final unchanged full gates remain required before the checkpoint.
+The limit retains the existing FULL-source continuous compact-test scope.
+No inner-limit interchange, arbitrary-fixed-end singular composition,
+physical indicator, unrestricted Delta or Proposition 8.14 is claimed.
+See [exact scope and evidence](CUT_COMPACT_LIMIT_C544.md).
+C543 is complete and actually pushed at df00b55f; final33323 actual0 in
+122.494s, push and remote35969 actual0. Do not rerun completed gates.
+
 ## C543: Actual local residual/flux factors and cut formula (2026-09-17)
 
 Four additive modules construct exact ordered target presentations,bridge

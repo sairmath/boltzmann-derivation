@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C544: Constructed regular approximation of (8.3)--(8.4) (2026-09-17)
+
+The [12 proved interfaces](CUT_COMPACT_LIMIT_C544.md) connect the actual
+Definition 7.3 local residual/flux factors to a constructed compact
+unit-mass global product profile with exact finite-dimensional scaling.
+Derived source L1 and C542 ordered Fubini prove convergence of the SAME-Q
+whole cut approximation to the existing full regular source measure.
+This is a FULL-source continuous compact-test limit, not the arbitrary
+fixed-end singular composition or unrestricted Proposition 8.14.
+The remaining general O-segment equations (8.5)--(8.6) are unchanged.
+
 ## C543: Exact local factors in the ordinary form of (8.3)--(8.4) (2026-09-17)
 
 The [20 interfaces](CUT_LOCAL_FACTORS_C543.md) preserve Definition7.3's

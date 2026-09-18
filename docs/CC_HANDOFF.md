@@ -1,5 +1,27 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C544 (2026-09-17)
+
+C543 is COMPLETE and ACTUALLY PUSHED at df00b55f, tree f427a23b.
+Final33323 actual0 in122.494s; push and remote35969 actual0.
+C544 proves constructed product-profile compactness, mass and scaling,
+actual scaled-factor equivalence, derived original L1 BEFORE Fubini,
+and the compact full-source WHOLE ordered cut-approximation limit.
+All four prototypes strictly passed; 12 public declarations, two private.
+Production build and all six actual-path strict checks ACTUALLY passed,
+session34369 exit0: build141.680s and strict batch149.185s. Every check
+used trust=0, warningAsError=true and autoImplicit=false. Source and umbrella
+logs are empty; the 12 new public declarations use only standard Lean axioms.
+Source, namespace, both registries, private exclusion, original-source
+preservation and actual command/log-hash QA passed.
+Final unchanged full gates remain required before the checkpoint.
+See [scope and receipts](CUT_COMPACT_LIMIT_C544.md).
+Do not move a limit through the inner integral or identify full compact
+regular limits with arbitrary-fixed-end/physical/unrestricted Delta.
+Next retain exact epsilon factors and address a genuine remaining
+singular/operator or admissible-test dependency. All external ownership
+and protected main edits remain unchanged; verified pushes are authorized.
+
 ## Latest operational frontier: C543 (2026-09-17)
 
 C542 COMPLETE and ACTUALLY PUSHED atef180d20,treee3ddfd98;
