@@ -4,9 +4,9 @@ Repository: `sairmath/boltzmann-derivation`.
 Branch: `worker/section15-error-cutting`.
 Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
 
-Delivery status (2026-09-17 local date): the fourth frozen checkpoint has
-passed the complete ten-stage repository verification. It contains 208
-Section-15 worker modules and 1389 registered worker declarations. This is
+Delivery status (2026-09-17 local date): the fifth frozen checkpoint has
+passed the complete ten-stage repository verification. It contains 260
+Section-15 worker modules and 1672 registered worker declarations. This is
 a verified partial proof checkpoint, not full Section 15 closure. The older
 checkpoint receipts below retain their historical verification scope.
 
@@ -68,6 +68,16 @@ is a raw multigraph extension, not silently the original source definition.
 
 | Source | Modules | Exact scope |
 |---|---|---|
+| Proposition 15.1, unified finite subcases | `Cutting/Section15WeakProfileRestriction`, `Section15CombinedProfiles`, `Section15CombinedPairCases`, `Section15CombinedNativeRepair` | One original weak profile restricts to every later base and decides every original bond-time test. Combined strong/weak profiles give at most `(2^82)^number_of_atoms` measurable cells and an exact indicator sum for the same Q. A negative primitive flag handles every actual A-piece by its genuine original bond identity: original good-A, or the actual near-time nested three/two repair. Prior trace, positive earlier degrees, current-state reader laws and support time order are still explicit internal integration obligations. This 12-module strong/combined family passed a 59-declaration strict axiom audit, not yet the next full gate. |
+| Definitions 8.16 and 9.4, Remark 9.5; Proposition 15.1 primitive branch | `Section15NativeConnectivity`, `Cutting/Section15NativeProvenance`, `Section15NativeClassification`, `Section15NativeExecutionProvenance`, `Section15NativeCutOrder`, `Section15NativeCounts`, `Section15PrimitiveNativeOutputs`, `Section15PrimitiveNativeInventory`, `Section15PrimitiveNativeCounts` | Original endpoint and initial-link provenance, complete all-C good/normal/bad alternatives, and a literal free-before-fixed binary native-cut tree. Counts accept only a type-enforced inventory of single native C components or component-empty leaves; arbitrary disconnected outputs cannot be silently classified as whole leaves. The qualified full/native-connected/NoTwo primitive theorem constructs actual cuts, retains the final residual, proves all actual components good or normal, good count at least one and bad count zero, and derives the original weighted inequality. Nine modules and 68 declarations passed strict compilation and their audit; the unrestricted Proposition 15.1 remains open. |
+| Proposition 15.10(2), complete original-data MAINTRDN accounting | `Cutting/Section15MaintrDnCountsTerminal`, `Section15MaintrDnCountsActual`, `Section15MaintrDnWeakGoodness*`, `Section15MaintrDnConnectionCounts*` | Completes the original lower-seed Four budget, no-44 and B-output core-location claims, sufficient B-goodness on the same original weak cell, and original lower-connection pair lower bound with constants 1/10 and 10^5. The existing whole-output B reader statement locates a matching core output by its data value; the new per-index full-reader bridge must still prove goodness for each identical data value's specific reader. These conditional qualified structural endpoints are not full Proposition 15.10 closure. |
+| Definition 15.9 Option 2, complete per-position readers | `Cutting/Section15MaintrComponentReaders`, `Section15MaintrOptionTwoCoreReaders`, `Section15MaintrOptionTwoPrefixReaders`, `Section15MaintrOptionTwoFullReaders`, `Section15MaintrOptionTwoDnReaders` | Both original UP/DN decorations forget to the exact existing executor output list, all inner residuals and final remainder. Different positions retain their own readers even when molecule data coincide. Twenty-five declarations passed strict compilation and their independent audit. Native classification and exact cut-tree order remain separate from this reader-forgetting identity. |
+| Proposition 15.1, printed final numerical margins | `Cutting/Section15FinalCaseArithmeticConstants`, `Section15FinalCaseArithmetic` | Pure numerical proofs for original T=(30d)^(30d), D=(60d)^(60d), and the existing upsilon, including the growth, TRANS, Option-1 and Option-2 score margins. Eighteen declarations passed strict compilation and their audit. No molecular gain, final classifier count or physical realization is a premise disguised as a closed source proposition. |
+| Proposition 15.1, original scale recurrence, pp.185--186 | `Cutting/Section15FinalScaleFormula`, `Section15FinalScaleGrowth`, `Section15FinalScaleCases` | Exact natural factorization of `(60d G(q))^(60d)`, including the half-integral power, without ceilings or enlarged constants. Zero-based Lean index n denotes printed K_(n+1), starting at K_1=D. Proves growth, literal /20 and /40 thresholds, scalar inversion of original G to the strict large-connection threshold, and first rank crossing. Twenty-seven declarations passed strict compilation and audit. Rank sequences and physical collision bounds must still be constructed independently. |
+| Definition 12.4 and Proposition 15.1, original strong splitting | `Cutting/Section15StrongTests`, `Section15StrongSplitting`, `Section15StrongPairProfiles` | Separately records original position and velocity comparisons at literal original bond-end port pairs. At most `(2^64)^number_of_atoms` profiles; measurable exact indicator decomposition of the same Q. Two positive bits give the original strong-pair predicate; a negative bit gives one fixed support-wide far coordinate, including on empty cells. |
+| Definition 12.4, eligibility of a later actual A-pair | `Cutting/Section15StrongFixedPorts`, `Section15StrongFixedMaps`, `Section15StrongFirstCutDecode`, `Section15StrongCurrentPair`, `Section15StrongCurrentCases` | Derives the actual current fixed ports, maps their original free-piece copies into the same actual first free cut, and proves that fixing precisely those ends gives the current A shape. Literal original phase/atom identities are proved. A negative primitive profile flag gives original good-A or a genuine alternative directed chain with strong inequalities; eligibility and Proposition 15.1 are not hypotheses. These files passed strict compilation and the 59-declaration strong/combined audit; the next whole-repository gate is not yet claimed. |
+| Proposition 15.10(1), complete UP and DOWN output gain | `Cutting/Section15OptionOneSweepReaders`, `Section15OptionOneFullReaders`, `Section15OptionOneFullWeakGain`, `Section15OptionOneDown*` | Exact complete actual ordered readers, retaining all inner sweep residuals and the final remainder. Both original UP and DOWN satisfy `card Y1/10-rho(A)-1` on sufficient native weak-good output indices; the DOWN output carrier and support remain original, unreversed data. Nine files and 36 registered-target declarations passed strict compilation and independent axiom audits. Full Definition 9.4 classification and original component counting remain separate. |
+| Proposition 15.2 applied to the original lower closure | `Section15BoundaryBalance`, `Section15LowerClosureBoundary`, `HardSphere/Section15LowerClosureCollisionBound` | Proves top/bottom boundary-card equality from actual two-top/two-bottom port counts, identifies the literal lower-closure top boundary with original lower connections, and applies the collision bound to the same prescribed reduction, labels, trajectory and E certificate. E realization of a source-supported molecule is still an internal bridge, not an external BFK input. Eighteen declarations passed strict compilation and the independent audit. |
 | Proposition 15.10(1), native central-UP weak gain | `Cutting/Section15OptionOneWeakGoodNative*`, `Section15OptionOneWeakGoodReadRun`, `Section15OptionOneWeakGoodMacro*`, `Section15OptionOneWeakGoodPullback`, `Section15OptionOneWeakGoodActual` | Constructs structural original-piece certificates from actual chronological UP actions, injects original good-record positions into actual reader-list positions, and proves the printed `card Y1/10-rho(A)-1` lower bound on sufficient weak-good indices of the same actual central-UP complete outputs. Both current and prior outputs read the same original point; forgetting readers gives exactly the chosen actual output list. This closes central-UP native transport, not the later whole-Option-1 reader decoration, the dual gain or all cases of physical GoodThree. |
 | Definition 9.4(3a), Lemma 12.6, Proposition 15.1 | `Cutting/Section15NonprimitiveMacroShapes`, `Section15NonprimitiveActualRefinement`, `Section15NonprimitiveActualReaders`, `Section15NonprimitiveNativeGoodness` | Transports the original near-time refinement through the actual pair-free cut and actual inner singleton-free cut. The actual second output is the saved fixed remainder, not a replacement free cut. Proves actual three/two shapes and the sufficient native weak-good time alternative with both readers evaluated at the same original point. Exact prior trace, positive piece degrees, reader identities and support parent order are explicit internal integration obligations. |
 | Proposition 15.1, strongly degenerate primitive branch, p.185 | `Cutting/Section15PrimitiveRemainder`, `Section15PrimitiveRemainderActual`, `Section15PrimitiveSequence` | Constructs the actual first good forty-four followed by a genuine saved-state UP remainder sequence. Each later output is elementary, is neither Four nor 33B nor 44, has no empty end, and has exactly one native component. The final residual has no native component. Fullness and other source qualifications remain explicit; the first free output's original empty ends are not silently discarded. |
@@ -222,23 +232,33 @@ theorems that can be freely postulated:
    The MAINTRUP pair lower bound no longer depends on postulating this
    missing general theorem: the actual Section-15 core relation now has
    its own first-break and potential accounting, reusing the local proofs.
-5. Strong-degeneracy splitting and complete associated support/good-count
-   accounting. The weak-degeneracy profile splitting, derived Y1 and local
-   unmarked-base 33B goodness are now constructed and strictly compiled;
-   the full MAINTRUP B-goodness bridge is also proved. This is not yet
-   whole-execution good-count accounting or the weak-good-three gain.
+5. Complete associated support/good-count accounting. The strong/weak
+   finite splitting and original input reconstruction are now proved;
+   actual UP/DOWN Option-1 sufficient weak-good gains are also proved.
+   Full per-position B-goodness and final native component counts still
+   need to be composed with the new complete Option-2 reader inventories.
    `ToyAllThirtyThreeGood` cannot replace the proof that a
    nongood `{33A}` refines into `{2}` and good `{3}`, nor the primitive-pair
    good `{44}` case.
-6. Definition 15.9 Option 2's complete MAINTRUP/MAINTRDN executions, Proposition 15.10,
-   and Proposition 15.1's actual operation sequence, subcase count and
-   original good/bad inequality (15.1).
+6. The general source Proposition 15.10 and Proposition 15.1's full
+   all-case sequence, subcase bound and original good/bad inequality.
+   Qualified complete MAINTRUP/MAINTRDN executors and their shape budgets
+   exist; the qualified primitive branch now has its actual sequence,
+   correct cut tree and original native good/bad inequality. Other final
+   branches still require global chronological repair and counting.
 7. Complete cutting-output accounting must include retained residuals and
    empty edges/links. For completed TRANS and Option 1, the new residual
    modules prove emptiness of the actual native component carriers, not
    merely zero atoms. Empty ends emitted in an earlier actual free output
    still require separate accounting, as do the remaining complete
    Option-2 and Proposition-15.1 executions.
+   In particular, appending all saved sweep residuals after all emitted
+   outputs preserves data but is not Definition 8.16 leaf order. Each
+   free macro's residual belongs before subsequent fixed-branch leaves.
+   The primitive native theorem has an exact tree; general macro native
+   inventories must use the actual interleaved leaf order and prove that
+   inserted residuals have no native components. Components within one
+   leaf may not be arbitrarily ordered as earlier cut components.
 8. Proposition 15.1's printed hypothesis is connected all-C, with its
    size/rank bounds; it does not explicitly require fullness. Definitions
    15.3 and 15.5 expressly use a full molecule. Applying the full-carrier
@@ -379,6 +399,33 @@ BFK/Alexander inputs.
   as a counterexample to the complete preprocessed Section 15 context.
 
 ## Verification receipt
+
+### Fifth checkpoint freeze
+
+After `f02aad89f3988bc814b17f85d1dab876d49a0f1c`, the next frozen batch
+contains 52 new Section-15 modules and 283 new registered public
+declarations, including the relevant structure fields, constructors and
+the finite combined-profile instance. Every file has passed individual
+strict compilation with `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+The aggregate worker inventory is 260 modules and 1672 declarations.
+This is still partial Section-15 closure, not a completion percentage.
+The combined strict audit `tmp/Section15FifthCheckpointAudit283.lean`
+completed successfully: 283 expected results, 283 present, no missing or
+extra result, and no forbidden axiom. The log is
+`tmp/section15-fifth-checkpoint-audit-283.log`; only `propext`,
+`Classical.choice`, and `Quot.sound` occur.
+
+At 2026-09-18 03:23 UTC the canonical
+`LEAN_NUM_THREADS=3 bash scripts/verify.sh` completed successfully (exit 0).
+The log is `tmp/section15-fifth-full-verification.log`: 11951 build jobs,
+3295 umbrella modules, 3296 trust-audited Lean files, 6951 internal import
+edges, 20434 permitted-axiom checks and 22587 existing blueprint declarations.
+English and local-link checks passed for 30 documents and 573 links.
+The examples target is absent and was skipped by the canonical script;
+generated/dependency cleanliness passed. No Lean source changed during
+the gate. This receipt covers the frozen 52-module continuation, not
+later work; the final receipt text was separately rechecked for English
+and local links before the commit.
 
 ### Autonomous continuation after the pushed checkpoint
 
