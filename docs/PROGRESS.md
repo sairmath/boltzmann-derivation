@@ -1,5 +1,18 @@
 # Progress log
 
+## C528: Exact head-removal assembly and clock transport (2026-09-17)
+
+Root resumes its protected proof queue after C527. Four production modules
+prove collision-germ transport, original-kind regularity transport, the
+actual retained associated reduction and exact forward/inverse clock
+commutation. Nine public declarations are registered, six private helpers
+excluded. No existing core definitions are changed.
+See [scope, source and verification](HEAD_REMOVAL_C528.md).
+Fresh build and all six strict commands completed in session 50358 with
+actual exit zero; unchanged final full gates precede the checkpoint.
+The prescribed governing-flow/physical-indicator step remains open;
+Section 15 and new Alexander/BFK proof work remain externally owned.
+
 ## C527: Integrate the conditional Section 15 checkpoint (2026-09-17)
 
 The user authorizes merging completed conditional work, not waiting for

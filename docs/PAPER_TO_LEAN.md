@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C528: Exact retained-state step toward (7.14)--(7.16) (2026-09-17)
+
+Definitions 3.7--3.8 and 3.15--3.17 (including Footnote 6), 3.22,
+Remark 3.24, Definition 7.3, Remark 7.4 and Proposition 7.5 part 3
+map to [the four head-removal modules](HEAD_REMOVAL_C528.md).
+They prove actual collision-germ, original-kind regular-contact,
+assembled-reduction and two-direction clock transport statements.
+The source has only parent order in D; auxiliary total chronology and
+prescribed governing-history continuation are not inferred from it.
+The physical indicator identity and full (7.7)/(7.10)/(7.13) remain open.
+
 ## C527: Qualified Section 15 source correspondence (2026-09-17)
 
 Locked source: printed 177--187. The [integration record](SECTION15_MAIN_INTEGRATION.md)

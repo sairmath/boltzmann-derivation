@@ -5,7 +5,19 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C527 (2026-09-17)
+## Current operational frontier: C528 (2026-09-17)
+
+C528 resumes root's four protected head-removal drafts on verified C527.
+See [the proof record](HEAD_REMOVAL_C528.md) for the nine public results,
+frozen source identities, explicit residual premises and fresh gates.
+Build and all six strict checks actually exited zero in session 50358.
+The unchanged full gates run on the final intended index before committing.
+The next dependency is exact prescribed-history/oracle acceptance and
+governing continuation; the physical-indicator recursion is not closed.
+New Alexander/BFK work and Section 15 continuation remain externally owned.
+Preserve the unrelated main PARALLEL_WORK_SPLIT edit. No push is authorized.
+
+### Completed integration predecessor C527
 
 C525 and C526 are verified local main checkpoints f0e6181f and 53ffc448.
 C527 integrates the exact conditional Section15 checkpoint9616ad9a,

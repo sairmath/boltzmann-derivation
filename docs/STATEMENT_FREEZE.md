@@ -1,5 +1,18 @@
 # Statement review and freeze ledger
 
+## C528: Retained physical labels, original kinds and unchanged clocks (2026-09-17)
+
+The [four-source manifest](HEAD_REMOVAL_C528_SHA256.txt) freezes the nine
+public declarations detailed in [the proof record](HEAD_REMOVAL_C528.md).
+The source context is complete printed pages 27--30, 32--33 and 64--67.
+The strict after-head boundary, original retained C/O kinds, full strict D,
+separate injectivity and unchanged layer origin are preserved explicitly.
+This is an exact assembly bridge, not the full prescribed-flow or
+Proposition 7.5 identity. No source carrier or normalization is replaced.
+Fresh build and source/umbrella/audit strict checks exited zero in session
+50358 on index `237758a9d67c26d686c7a1e49ac34878d8fa8190`; the proof record
+contains the exact source, receipt and environment hashes.
+
 ## C527: Unchanged Section 15 source freeze (2026-09-17)
 
 Parents: verified C526 `53ffc448` and worker `9616ad9a`; common base
