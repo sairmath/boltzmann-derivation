@@ -1,5 +1,22 @@
 # Statement review and freeze ledger
 
+## C546: Original sharp-domain one-sided cut bound (2026-09-17)
+
+The [three-source manifest](SHARP_DOMAIN_LIMINF_C546_SHA256.txt) freezes
+six public theorems and excludes one private fullGlue helper.
+The [proof record](SHARP_DOMAIN_LIMINF_C546.md) fixes finite real-profile
+kernels, original regular measure and source volume, derived L1, original
+strict D, SAME nonnegative Q and actual dependent ordered cut parameters.
+Only lower/liminf is proved, with NO boundary-nullity or limit exchange.
+All three prototypes strictly passed; all 3647 prior sources unchanged.
+Production build and all five actual-path strict checks ACTUALLY passed,
+session68579 exit0: build72.123s and strict batch104.529s. Every check
+used trust=0, warningAsError=true and autoImplicit=false. Source/umbrella
+logs are empty; all six new public theorems use only standard Lean axioms.
+Source, namespace, exact registrations, private exclusion, actual command
+and log hashes, and unchanged prior-source QA passed.
+Final unchanged full gates remain required before the local checkpoint.
+
 ## C545: Canonical normalized and strict-domain cut limits (2026-09-17)
 
 The [four-source manifest](CANONICAL_CUT_DOMAIN_C545_SHA256.txt) freezes

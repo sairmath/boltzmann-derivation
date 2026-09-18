@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C546: Sharp-domain one-sided approximation of (8.3)--(8.4) (2026-09-17)
+
+The [six proved interfaces](SHARP_DOMAIN_LIMINF_C546.md) show that the
+original sharp-domain regular integral is bounded below the liminf of
+actual ordinary canonical approximants, including the actual ordered
+cut expression. Definition 7.3's full residual and original flux remain;
+all of (7.5)'s strict domain is evaluated with SAME Q through the actual
+cut chart. This is unnormalized full-source, compact nonnegative-test
+scope; neither a limit exchange nor sharp-D convergence is claimed.
+It does not close unrestricted Proposition 8.14 or general O surgery.
+
 ## C545: Constructed profile and whole-D approximation of (8.4) (2026-09-17)
 
 The [16 proved interfaces](CANONICAL_CUT_DOMAIN_C545.md) construct actual

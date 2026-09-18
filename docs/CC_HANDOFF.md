@@ -1,5 +1,30 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C546 (2026-09-17)
+
+C545 COMPLETE and PUSHED at eca7e3cb, tree000175ee. Final82231 actual0
+in130.203s; push and remote3384 actual0. Protected main edits unchanged.
+C546 proves a nonnegative sharp-D LOWER/liminf bound without exchanging
+limits or assuming boundary nullity, then transports it through the
+actual ordered free/fixed cut formula. Original source L1 and finite
+ordinary kernels justify conversion to lower integrals. The entire
+original domain and SAME Q use the genuine inverse integration chart.
+Three prototypes strictly passed; six public theorems and one private
+chart helper.
+Production build and all five actual-path strict checks ACTUALLY passed,
+session68579 exit0: build72.123s and strict batch104.529s. Every check
+used trust=0, warningAsError=true and autoImplicit=false. Source/umbrella
+logs are empty; all six new public theorems use only standard Lean axioms.
+Source, namespace, exact registrations, private exclusion, actual command
+and log hashes, and unchanged prior-source QA passed.
+Final unchanged full gates remain required before the local checkpoint.
+See [scope and receipts](SHARP_DOMAIN_LIMINF_C546.md).
+The result is unnormalized and retains full source, positive d/epsilon,
+compact continuous nonnegative Q. Sharp-D convergence, arbitrary fixed-end
+singular composition, general O surgery and physical/noncompact tests
+remain open. Do not replace them by this one-sided inequality. All
+external ownership and authorized verified-push discipline remain.
+
 ## Latest operational frontier: C545 (2026-09-17)
 
 C544 is COMPLETE and ACTUALLY PUSHED at f3c8c8d6, tree4d8eec9f.

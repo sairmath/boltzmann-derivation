@@ -1,5 +1,26 @@
 # Progress log
 
+## C546: Original sharp-domain lower/liminf cut bound (2026-09-17)
+
+Three additive modules prove canonical lower-integral approximation from
+actual source L1 and finite kernels, compare every inner cutoff with the
+original sharp-D test, and use liminf monotonicity plus regular-measure
+DCT to obtain a genuine one-sided bound. The actual ordered cut consumer
+retains SAME Q, whole D and outer-dependent fixed phases. Six public
+theorems, one private helper; all three prototypes strictly passed.
+Production build and all five actual-path strict checks ACTUALLY passed,
+session68579 exit0: build72.123s and strict batch104.529s. Every check
+used trust=0, warningAsError=true and autoImplicit=false. Source/umbrella
+logs are empty; all six new public theorems use only standard Lean axioms.
+Source, namespace, exact registrations, private exclusion, actual command
+and log hashes, and unchanged prior-source QA passed.
+Final unchanged full gates remain required before the local checkpoint.
+This is UNNORMALIZED, FULL-source and compact NONNEGATIVE-test scope,
+not sharp-D convergence, limit interchange or Proposition 8.14 closure.
+See [exact scope and evidence](SHARP_DOMAIN_LIMINF_C546.md).
+C545 COMPLETE and actually pushed at eca7e3cb; final82231 actual0 in
+130.203s, push and remote3384 actual0. Do not rerun finished gates.
+
 ## C545: Canonical profiles and whole-domain two-stage cut limit (2026-09-17)
 
 Four additive modules construct an actual normalized local bump, remove
