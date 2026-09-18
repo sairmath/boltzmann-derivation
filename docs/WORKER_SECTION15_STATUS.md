@@ -12,7 +12,10 @@ domain and the genuine E/T bad-mass estimate, and constructs actual ordered
 sector densities without the impossible legacy global context. The
 exceptional-terminal structural engine is being generalized with an explicit
 backward-compatibility gate. Its incomplete working-tree state is NOT covered
-by the twelfth receipt. No full Section-15 or physical (3.20) closure is claimed.
+by the twelfth receipt. Audited source checkpoint
+`f9af5a9052368f6e135f3b659295fd2a970ed36c` has been pushed as `ianlovecode`,
+with the full gate explicitly pending. No full Section-15 or physical (3.20)
+closure is claimed.
 
 Delivery status (2026-09-18 local date): the twelfth continuation follows
 fully verified and pushed code commit
@@ -747,6 +750,25 @@ consumers passed strict compilation, including the repaired computational
 normal-form boundary. Remaining consumer regression is delegated to the
 canonical full build, not claimed to have passed. The full gate and delivery SHA will be recorded
 after they actually complete; this is not yet a full verification receipt.
+
+The first canonical attempt, recorded in
+`tmp/section15-thirteenth-full-verification.log`, finished with exit 1
+at stage 1 on 2026-09-18. It exposed seven existing downstream consumers
+whose proofs relied on the old computational unfolding of regular-sequence
+wrappers. They are the consumed-end obstruction, piecewise and fresh
+global-edge slots, selected-cut initial links, selected-cut surviving
+forms, candidate C-skeleton equivalence, and cut-candidate lifespan.
+Compatibility repairs preserve every existing statement, carrier and
+constant; they use explicit original-carrier equalities and naming laws.
+The initial failure log is retained. A successful resumed ten-stage gate
+must be recorded separately; no pass is inferred from partial build output.
+
+By 2026-09-18 21:33 UTC all seven repaired source modules separately passed
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`. No public declaration
+was added, removed or weakened. The respective receipts are the ignored
+`tmp/section15-*-compatibility-fix.log` files for consumed-end, piecewise-edge,
+initial-links, fresh-edge, cskeleton, lifespan and surviving-forms. The
+production source remains frozen for a fresh canonical attempt.
 
 ### Twelfth checkpoint freeze
 

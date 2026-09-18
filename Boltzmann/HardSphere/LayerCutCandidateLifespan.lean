@@ -179,9 +179,9 @@ theorem layerCutCandidate_finishLayer
     rfl
   change FinishLayer.exactCode (equation588CandidateFinishLayer sequence line) =
     FinishLayer.exactCode (M.data.layers.finishLayer originalLine)
-  unfold equation588CandidateFinishLayer
+  unfold equation588CandidateFinishLayer Section15StructuralEngine.equation588CandidateFinishLayer
   dsimp only
-  rw [sourceFinish]
+  erw [sourceFinish]
   change (equation588LastOccurrenceIndex sequence owner).1.1 =
     (match M.data.layers.finishLayer originalLine with
       | .physical last => last.1

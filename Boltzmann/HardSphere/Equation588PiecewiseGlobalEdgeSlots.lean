@@ -48,15 +48,27 @@ theorem equation588GlobalCompressionBoundaryEdgeByRoleOfPieceIso
           source target pieceIso hcompatible bond) role := by
   cases role with
   | leftTop =>
-      simp only [equation588GlobalCompressionBoundaryEdgeByRole,
-        equation588GlobalCompressionBondEquivOfPieceIso_run,
+      change equation588TaggedEdgeEquivOfPieceIso source target pieceIso
+          (equation588PushoutLineOccurrenceTopEdge
+            (equation588GlobalCompressionBondRun bond).lower) =
+        equation588PushoutLineOccurrenceTopEdge
+          (equation588GlobalCompressionBondRun
+            (equation588GlobalCompressionBondEquivOfPieceIso
+              source target pieceIso hcompatible bond)).lower
+      rw [equation588GlobalCompressionBondEquivOfPieceIso_run,
         equation588CompressionRunEquivOfPieceIso_lower]
       exact (equation588OccurrenceEquivOfPieceIso_topEdge
         source target pieceIso hcompatible bond.1
         (equation588GlobalCompressionBondRun bond).lower).symm
   | rightBottom =>
-      simp only [equation588GlobalCompressionBoundaryEdgeByRole,
-        equation588GlobalCompressionBondEquivOfPieceIso_run,
+      change equation588TaggedEdgeEquivOfPieceIso source target pieceIso
+          (equation588PushoutLineOccurrenceBottomEdge
+            (equation588GlobalCompressionBondRun bond).upper) =
+        equation588PushoutLineOccurrenceBottomEdge
+          (equation588GlobalCompressionBondRun
+            (equation588GlobalCompressionBondEquivOfPieceIso
+              source target pieceIso hcompatible bond)).upper
+      rw [equation588GlobalCompressionBondEquivOfPieceIso_run,
         equation588CompressionRunEquivOfPieceIso_upper]
       exact (equation588OccurrenceEquivOfPieceIso_bottomEdge
         source target pieceIso hcompatible bond.1
@@ -123,7 +135,14 @@ theorem equation588TaggedEdge_survives_iff_of_pieceIso
     change (target.pieces edge.1).1.data.incidence.edgeForm
         ((pieceIso edge.1).incidenceIso.edgeEquiv _) = .emptyEnd ↔ _
     rw [(pieceIso edge.1).incidenceIso.edgeForm_map]
-  unfold Equation588TaggedEdgeSurvives
+  change (¬ Equation588PushoutLineOccurrenceIsEmpty
+      (equation588TaggedEdgeOccurrence target
+        (equation588TaggedEdgeEquivOfPieceIso source target pieceIso edge))) ∧
+      (¬ Equation588TaggedEdgeConsumed
+        (equation588TaggedEdgeEquivOfPieceIso source target pieceIso edge)) ↔
+    (¬ Equation588PushoutLineOccurrenceIsEmpty
+      (equation588TaggedEdgeOccurrence source edge)) ∧
+      (¬ Equation588TaggedEdgeConsumed edge)
   rw [emptyIff, equation588TaggedEdge_consumed_iff_of_pieceIso
     source target pieceIso hcompatible]
 

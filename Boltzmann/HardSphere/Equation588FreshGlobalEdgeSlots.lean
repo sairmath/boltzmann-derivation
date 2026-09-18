@@ -160,9 +160,25 @@ theorem equation588FreshGlobalCompressionBoundaryEdgeByRole
         (equation588GlobalCompressionBoundaryEdgeByRole bond role) =
       equation588GlobalCompressionBoundaryEdgeByRole
         (equation588FreshGlobalCompressionBondEquiv sequence hkernel bond) role := by
-  cases role <;>
-    simp only [equation588GlobalCompressionBoundaryEdgeByRole,
-      equation588FreshGlobalCompressionBondEquiv_run] <;> rfl
+  cases role with
+  | leftTop =>
+      change equation588FreshTaggedEdgeEquiv sequence hkernel
+          (equation588PushoutLineOccurrenceTopEdge
+            (equation588GlobalCompressionBondRun bond).lower) =
+        equation588PushoutLineOccurrenceTopEdge
+          (equation588GlobalCompressionBondRun
+            (equation588FreshGlobalCompressionBondEquiv sequence hkernel bond)).lower
+      rw [equation588FreshGlobalCompressionBondEquiv_run]
+      rfl
+  | rightBottom =>
+      change equation588FreshTaggedEdgeEquiv sequence hkernel
+          (equation588PushoutLineOccurrenceBottomEdge
+            (equation588GlobalCompressionBondRun bond).upper) =
+        equation588PushoutLineOccurrenceBottomEdge
+          (equation588GlobalCompressionBondRun
+            (equation588FreshGlobalCompressionBondEquiv sequence hkernel bond)).upper
+      rw [equation588FreshGlobalCompressionBondEquiv_run]
+      rfl
 
 /-- The selected source port of each complete compression boundary is
 preserved, including its literal endpoint role. -/
@@ -175,9 +191,10 @@ theorem equation588FreshGlobalCompressionBoundaryPort
         (equation588GlobalCompressionBoundaryPort (bond, role)) =
       equation588GlobalCompressionBoundaryPort
         (equation588FreshGlobalCompressionBondEquiv sequence hkernel bond, role) := by
-  unfold equation588GlobalCompressionBoundaryPort
-  rw [equation588FreshGlobalCompressionBondEquiv_run]
-  cases role <;> rfl
+  apply equation588TaggedPort_eq_globalCompressionBoundaryPort_of_edge_eq
+  rw [equation588FreshTaggedPortEquiv_edge,
+    equation588GlobalCompressionBoundaryPort_edge,
+    equation588FreshGlobalCompressionBoundaryEdgeByRole]
 
 theorem equation588FreshTaggedEdge_consumed_iff
     (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
@@ -206,7 +223,14 @@ theorem equation588FreshTaggedEdge_survives_iff
     Equation588TaggedEdgeSurvives
         (equation588FreshTaggedEdgeEquiv sequence hkernel edge) ↔
       Equation588TaggedEdgeSurvives edge := by
-  unfold Equation588TaggedEdgeSurvives
+  change (¬ Equation588PushoutLineOccurrenceIsEmpty
+      (equation588TaggedEdgeOccurrence sequence
+        (equation588FreshTaggedEdgeEquiv sequence hkernel edge))) ∧
+      (¬ Equation588TaggedEdgeConsumed
+        (equation588FreshTaggedEdgeEquiv sequence hkernel edge)) ↔
+    (¬ Equation588PushoutLineOccurrenceIsEmpty
+      (equation588TaggedEdgeOccurrence (equation588FreshSequence sequence hkernel) edge)) ∧
+      (¬ Equation588TaggedEdgeConsumed edge)
   rw [equation588FreshTaggedEdge_consumed_iff]
   rfl
 
