@@ -8,10 +8,10 @@ Delivery status (2026-09-17 local date): the eighth frozen checkpoint adds
 50 strictly compiled modules and 112 audited public declarations after
 `111e12508ef3f686c43ed56cff61d96f9d833ed5`. The worker inventory is now
 374 modules and 2059 registered declarations. Its complete new-surface
-audit passed; the new full-repository verification is pending. Per the
-user's instruction, this is a progress checkpoint for `ianlovecode` SSH
-delivery, not full Section 15 closure. Older receipts retain their own
-historical verification scope and do not certify this new source graph.
+audit and full-repository verification passed. The checkpoint was pushed
+as `2a4f0c1e46e6b747d05955992f2dbf7098b4432b` using `ianlovecode` for
+author, committer and SSH delivery. This is not full Section 15 closure.
+Older receipts retain their own historical verification scope.
 
 The sixth continuation is now source-frozen: 58 new modules and 258 new
 registered public declarations, bringing the worker inventory to 318 modules
@@ -498,11 +498,18 @@ native-decide declaration was added. The source graph was frozen before
 aggregate verification. The standalone trust check passed on 3410 Lean
 files; the import-layer check passed on 3409 modules and 7219 edges.
 
-The full ten-stage repository verification for this new checkpoint is
-pending; the older full-gate receipts do not cover these 50 modules. The
-user explicitly authorized publishing strict-audited progress checkpoints
-before a new full-gate receipt. Git author/committer and SSH delivery remain
-`ianlovecode`. Declaration and module counts are not a closure percentage.
+At 2026-09-18 06:43 UTC the canonical full ten-stage verification was
+confirmed complete with exit 0. The log is
+`tmp/section15-eighth-full-verification.log`: 12065 build jobs, 3409
+umbrella modules, 3410 trust-audited files, 7219 import edges, 20821
+permitted-axiom checks and 22974 blueprint declarations. English checks
+covered 30 project documents; local-link checks covered 31 documents and
+573 links. The absent examples target was skipped normally, and generated
+and dependency-file cleanliness passed. No Lean source changed during
+the gate. This receipt covers pushed commit
+`2a4f0c1e46e6b747d05955992f2dbf7098b4432b`, not subsequent continuation.
+Git author/committer and SSH delivery remain `ianlovecode`. Declaration
+and module counts are not a closure percentage.
 
 ### Seventh checkpoint freeze
 
