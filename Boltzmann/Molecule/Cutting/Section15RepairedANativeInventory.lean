@@ -49,7 +49,7 @@ theorem section15CombinedCell_exists_repaired_native_inventory (source : Molecul
         (records.filter fun entry => decide (source.incidence.PieceIsFour entry.1 entry.2)).length := by
   have positive := fun entry member q contains =>
     section15_elementary_degree_positive (shapes entry member) contains (q := q)
-  obtain ⟨final, finalWF, finalMap, finalReader, blocks, repaired, _, tree, leaves⟩ :=
+  obtain ⟨final, finalWF, finalMap, finalReader, blocks, repaired, _, tree, leaves, _⟩ :=
     source.section15CombinedCell_repair_original_trace wf allC full orientation profile notPrimitive
       d epsilon support contained ordered trace positive
       (source.incidence.section15_native_prior_time_cover_initial d) wf

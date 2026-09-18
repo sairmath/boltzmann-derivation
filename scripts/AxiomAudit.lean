@@ -1,4 +1,10 @@
 import Boltzmann
+import Boltzmann.Molecule.Cutting.Section15MaintrNonupperGoodness
+import Boltzmann.Molecule.Cutting.Section15RepairedATraceContinuation
+import Boltzmann.Molecule.Cutting.Section15TraceFixedEndpoint
+import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceCore
+import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceIdentity
+import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceShapes
 import Boltzmann.Molecule.Cutting.Section15ARepairNativeClassification
 import Boltzmann.Molecule.Cutting.Section15ARepairNativeCounts
 import Boltzmann.Molecule.Cutting.Section15ARepairNativeSource
@@ -21210,3 +21216,22 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.Section15RepairedABlocks.four_count
 #print axioms Boltzmann.Molecule.RawIncidence.Section15RepairedABlocks.output_length
 #print axioms Boltzmann.Molecule.RawIncidence.Section15RepairedABlocks.no_exceptional
+
+-- Seventh Section-15 continuation: exact repaired endpoints and original central replay.
+#print axioms Boltzmann.Molecule.RawIncidence.Section15MaintrCoreStep.actual_weak_goodThirtyThree_of_not_upperPair
+#print axioms Boltzmann.Molecule.RawIncidence.section15MaintrDnCoreStep_actual_weak_goodThirtyThree_of_not_upperPair
+#print axioms Boltzmann.Molecule.MoleculeData.section15CombinedCell_repair_original_trace_continue
+#print axioms Boltzmann.Molecule.RawIncidence.section15TraceFixedEndpoint
+#print axioms Boltzmann.Molecule.RawIncidence.section15TraceFixedEndpoint_eq_of_cuts
+#print axioms Boltzmann.Molecule.RawIncidence.section15TraceFixedEndpoint_eq_mainReaders
+#print axioms Boltzmann.Molecule.RawIncidence.section15TransOriginalRecords
+#print axioms Boltzmann.Molecule.RawIncidence.Section15TransDnRun.original_trace
+#print axioms Boltzmann.Molecule.RawIncidence.Section15TransDnRun.originalExtraction
+#print axioms Boltzmann.Molecule.RawIncidence.Section15TransDnRun.originalExtraction_records
+#print axioms Boltzmann.Molecule.MoleculeData.section15TransDn_originalExtraction
+#print axioms Boltzmann.Molecule.RawIncidence.Section15TransDnRun.original_cut_carriers
+#print axioms Boltzmann.Molecule.RawIncidence.Section15TransDnRun.original_endpoint_eq_replayReader
+#print axioms Boltzmann.Molecule.RawIncidence.Section15TransDnRun.original_records_shapes
+#print axioms Boltzmann.Molecule.RawIncidence.Section15TransDnRun.original_records_positive
+#print axioms Boltzmann.Molecule.RawIncidence.Section15TransDnRun.originalExtraction_spec
+#print axioms Boltzmann.Molecule.MoleculeData.section15TransDn_originalExtraction_spec

@@ -4,9 +4,9 @@ Repository: `sairmath/boltzmann-derivation`.
 Branch: `worker/section15-error-cutting`.
 Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
 
-Delivery status (2026-09-17 local date): the sixth frozen checkpoint has
-passed the complete ten-stage repository verification. It contains 318
-Section-15 worker modules and 1930 registered worker declarations. This is
+Delivery status (2026-09-17 local date): the seventh frozen checkpoint has
+passed the complete ten-stage repository verification. It contains 324
+Section-15 worker modules and 1947 registered worker declarations. This is
 a verified partial proof checkpoint, not full Section 15 closure. The older
 checkpoint receipts below retain their historical verification scope.
 
@@ -19,6 +19,14 @@ below. This continuation follows fully verified commit
 `23db164cd1caa79acd61a323d44e6dfd10724f1b`; delivery uses the same
 `ianlovecode` author, committer and SSH account. These counts are not a
 closure percentage.
+
+The seventh continuation is source-frozen with six further modules and
+17 new public declarations, plus the strengthened exact-endpoint conclusion
+of the existing recursive repair theorem. All changed/new files passed
+individual strict compilation; its 25-declaration aggregate audit and full
+repository gate passed with only the three permitted axioms. It follows
+the fully verified and pushed checkpoint
+`5e4315039c4029459396a2db509fac3ae5bc073c` (`ianlovecode`).
 
 Autonomous continuation: a second frozen checkpoint adds 49 Section-15
 modules. It constructs weak-degeneracy indicator cells, actual MAINTRUP
@@ -78,6 +86,9 @@ is a raw multigraph extension, not silently the original source definition.
 
 | Source | Modules | Exact scope |
 |---|---|---|
+| Definition 8.16; Lemma 12.6; Proposition 15.1 continuation identity | `Cutting/Section15TraceFixedEndpoint`, `Section15RepairedATraceContinuation`, strengthened `Section15RepairedATrace` | The actual saved fixed endpoint depends only on the ordered original cut carriers. It equals the complete dependent reader pair of the unchanged main-action replay, including arbitrary internal refinements and empty bookkeeping. Recursive A repair now proves this exact identity, enabling an original continuation tree to be grafted with the exact ordered leaf append. This is a proved compositional interface, not a final TRANS/MAINTR count assumption. |
+| Definition 15.5 central TRANSDN | `Cutting/Section15TransOriginalTraceCore`, `Section15TransOriginalTraceShapes`, `Section15TransOriginalTraceIdentity` | Extracts the literal filtered original trace of the chosen actual central replay, retaining all nonempty records and exact positional shape correspondence. The fixed-end invariant derives elementary status, positive degrees and noB/no44. The original cut sequence gives the identical complete final molecule/reader pair of that same chosen executor. Terminal sweeps and final repaired native TRANS gain remain separate. |
+| Proposition 15.10(2), selective core repair | `Cutting/Section15MaintrNonupperGoodness` | Every actual 33 output of a non-upperPair UP or DN core action is already good A or B on its own literal original weak-cell reader, including the inner fixed pair of a greedy triple. Only the control is reversed in DN. This reduces the remaining selective repair target to the unsplit upper pairs; prior-time coverage and one combined 33-occurrence-to-Good injection remain to be constructed. Two separate A and B lower bounds into the same Good count cannot simply be added. |
 | Proposition 15.1 case (1), actual original records | `Cutting/Section15GrowthOriginalTraceCore`, `Section15GrowthOriginalTracePhases`, `Section15GrowthOriginalTraceSingleton`, `Section15GrowthOriginalTracePlan`, `Section15GrowthOriginalTraceCounts`, `Section15GrowthOriginalTraceExclusions` | Extracts the literal original before-state and selected atoms of the same actual growth execution, with original trace from the full carrier to the empty carrier. Derives elementary status, positive degrees, no B/44, exact Four multiplicity one and exact A multiplicity `1+activeCount`. A genuine long closure chain constructs the activation and plan giving at least original D A-records. No final trace or count is assumed. |
 | Lemma 12.6; Proposition 15.1 recursive repair and genuine native gain | `Cutting/Section15ARepairNative*`, `Section15ARepairShapeExclusions`, `Section15RepairedATrace*`, `Section15RepairedAGoodCount*`, `Section15RepairedANative*`, `Section15CombinedLongGrowthGain` | Replays the original records by real cuts, repairing each A with zero or one inner cut while continuing on its actual saved outer fixed remainder. Preserves universal prior-time witnesses and exact Four multiplicity. Nonempty blocks give strictly increasing first-leaf positions, injecting original A occurrences into distinct actual Good components. Original noB/no44 is proved to survive repair; every actual component is Good, Normal or independently Bad. The long-growth endpoint constructs the same actual tree and qualified inventory with Good at least D, Bad exactly one and the original upsilon/dimension weighted inequality. Full/NoTwo/native-connected/ordered-support qualifications remain explicit; no unrestricted Proposition 15.1 or exact-root bridge is claimed. |
 | Proposition 15.1 case (1), complete unrepaired native execution | `Cutting/Section15GrowthNativeCore`, `Section15GrowthNativePhases`, `Section15GrowthNativePlan`, `Section15GrowthNativeInventory`, `Section15GrowthNativePositions`, `Section15GrowthNativeCounts` | Constructs genuine native tree leaves with identical readers and original provenance for the existing complete growth execution. Each emitted elementary leaf has exactly one actual component; the retained final leaf truly has none. Actual A-shape multiplicity is `1+activeCount` and independent native Bad is one. The subsequent repaired endpoint, not this shape theorem, proves physical Good. |
@@ -290,6 +301,15 @@ theorems that can be freely postulated:
    algorithms to the general Proposition-15.1 statement therefore requires
    a proved reduction or treatment of the nonfull case. Adding fullness to
    the final target would change its quantifiers and is not permitted.
+   A renewed source-context check finds no explicit global full convention:
+   page 68 imposes regularity, page 83 uses full locally in Definition 9.4,
+   and page 95 explicitly limits the following proof regime to Sections
+   10--13. Section 15 separately repeats full for Proposition 15.2 and its
+   algorithm definitions. Page 178's free-cut application is a promising
+   source bridge, but its real originating truncation carrier still needs
+   proof. Thus both the printed quantifier interpretation and the precise
+   application bridge remain recorded; an unstated global full assumption
+   is not silently introduced.
 
 The physical `NoTwoOvSegments` input remains explicit at generic graph APIs. The
 baseline's `Proposition104NoTwoOvSegments` proves obstruction consequences;
@@ -429,6 +449,30 @@ BFK/Alexander inputs.
   as a counterexample to the complete preprocessed Section 15 context.
 
 ## Verification receipt
+
+### Seventh checkpoint freeze
+
+After `5e4315039c4029459396a2db509fac3ae5bc073c`, six new modules and
+17 public declarations bring the worker inventory to 324 modules and
+1947 registered declarations. The recursive repair theorem is strengthened
+to retain its exact saved fixed endpoint; its native-inventory client was
+updated and strictly recompiled. The remaining source definitions and paper
+constants are unchanged. The complete affected-surface audit is
+`tmp/Section15SeventhCheckpointAudit25.lean`: 17 new declarations and eight
+existing declarations in the two modified modules, including the repaired
+block constructors. Its strict audit passed with 25 expected and 25 actual
+results, no missing or extra result, and only `propext`, `Classical.choice`,
+and `Quot.sound`. The log is `tmp/section15-seventh-checkpoint-audit-25.log`.
+At 2026-09-18 05:31 UTC the canonical full gate was confirmed complete,
+exit 0, after a final whitespace-only cleanup and complete rerun. The log
+is `tmp/section15-seventh-full-verification.log`: 12015 build jobs, 3359
+umbrella modules, 3360 trust-audited files, 7091 import edges, 20709 axiom
+checks and 22862 blueprint declarations. English checks covered the 30
+project documents; local links covered those plus the ignored temporary
+Option-2 design note (31 files, 573 links). The absent examples target was
+skipped normally and generated/dependency cleanliness passed. No Lean
+source changed during the final rerun; final receipt text was separately
+checked before the `ianlovecode` commit and SSH push.
 
 ### Sixth checkpoint freeze
 

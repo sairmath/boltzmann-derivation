@@ -2,6 +2,7 @@ import Boltzmann.Molecule.Cutting.Section15CombinedARepairBlock
 import Boltzmann.Molecule.Cutting.Section15MaintrWeakGoodnessPrefixReader
 import Boltzmann.Molecule.Cutting.Section15NativeCutOrder
 import Boltzmann.Molecule.Cutting.Section15ARepairShapeExclusions
+import Boltzmann.Molecule.Cutting.Section15TraceFixedEndpoint
 
 /-!
 # Recursive real A-repair along original positive-degree cut records
@@ -100,13 +101,16 @@ theorem section15CombinedCell_repair_original_trace (source : MoleculeData)
       source.incidence.Section15RepairedABlocks d epsilon support prior records blocks ∧
       source.incidence.Section15NativePriorTimeCover d (prior ++ blocks.flatten) T ∧
       ∃ tree : Section15NativeCutTree source.incidence d ⟨current, reader.read⟩,
-        tree.leaves = blocks.flatten ++ [⟨final, finalReader.read⟩] := by
+        tree.leaves = blocks.flatten ++ [⟨final, finalReader.read⟩] ∧
+        (⟨final, finalReader.read⟩ : ToyCutReadOutput source.incidence d) =
+          source.incidence.section15TraceFixedEndpoint source.layers d allC S records
+            current wf stateMap reader := by
   let M := source.incidence
   induction trace generalizing current prior with
   | nil S =>
     refine ⟨current, wf, stateMap, reader, [], .nil prior, ?_, .leaf _, ?_⟩
     · simpa using cover
-    · rfl
+    · exact ⟨rfl, rfl⟩
   | @cons S A T rest inside tail ih =>
     have step : ∃ cuts : List (Finset M.Atom),
         let emitted := (current.toyCutMacroExecutionReaders wf
@@ -180,7 +184,7 @@ theorem section15CombinedCell_repair_original_trace (source : MoleculeData)
     let emitted := (current.toyCutMacroExecutionReaders wf selected innerCuts M d reader.read).1
     have laterPositive : ∀ entry ∈ rest, ∀ q ∈ entry.2, 0 < M.pieceDegree entry.1 entry.2 q :=
       fun entry member q contains => positive entry (List.mem_cons_of_mem _ member) q contains
-    obtain ⟨final, finalWF, finalMap, finalReader, blocks, blockTrace, finalCover, tree, leaves⟩ :=
+    obtain ⟨final, finalWF, finalMap, finalReader, blocks, blockTrace, finalCover, tree, leaves, endpoint⟩ :=
       ih laterPositive nextCover (current.toyCutOutput_wellFormed wf selected false)
         (M.toyCutStateTransition S stateMap allC wf A) (reader.fixed allC wf A)
     refine ⟨final, finalWF, finalMap, finalReader, emitted :: blocks,
@@ -190,12 +194,13 @@ theorem section15CombinedCell_repair_original_trace (source : MoleculeData)
         ((current.toyCutOutput wf selected true).section15NativeExecutionTree
           (current.toyCutOutput_wellFormed wf selected true)
           (innerCuts.map (current.toyCutFreeSelection wf selected)) M d
-          (current.toyCutOutputReader wf selected true d ∘ reader.read)) tree, ?_⟩
-      rw [Section15NativeCutTree.leaves, section15NativeExecutionTree_leaves]
-      erw [leaves]
-      rw [List.flatten_cons]
-      simp only [emitted, toyCutMacroExecutionReaders, List.append_assoc]
-      rfl
+          (current.toyCutOutputReader wf selected true d ∘ reader.read)) tree, ?_, ?_⟩
+      · rw [Section15NativeCutTree.leaves, section15NativeExecutionTree_leaves]
+        erw [leaves]
+        rw [List.flatten_cons]
+        simp only [emitted, toyCutMacroExecutionReaders, List.append_assoc]
+        rfl
+      · exact endpoint
 
 end
 end Boltzmann.Molecule.MoleculeData

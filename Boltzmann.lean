@@ -1977,6 +1977,7 @@ import Boltzmann.Molecule.Cutting.Section15MaintrDnStepShapes
 import Boltzmann.Molecule.Cutting.Section15MaintrDnWeakGoodnessActual
 import Boltzmann.Molecule.Cutting.Section15MaintrDnWeakGoodnessRun
 import Boltzmann.Molecule.Cutting.Section15MaintrDnWeakGoodnessSource
+import Boltzmann.Molecule.Cutting.Section15MaintrNonupperGoodness
 import Boltzmann.Molecule.Cutting.Section15MaintrOptionOne
 import Boltzmann.Molecule.Cutting.Section15MaintrOptionOneSweep
 import Boltzmann.Molecule.Cutting.Section15MaintrOptionTwoCoreReaders
@@ -2081,6 +2082,7 @@ import Boltzmann.Molecule.Cutting.Section15RepairedANativeClassification
 import Boltzmann.Molecule.Cutting.Section15RepairedANativeCounts
 import Boltzmann.Molecule.Cutting.Section15RepairedANativeInventory
 import Boltzmann.Molecule.Cutting.Section15RepairedATrace
+import Boltzmann.Molecule.Cutting.Section15RepairedATraceContinuation
 import Boltzmann.Molecule.Cutting.Section15RepairedATraceShapes
 import Boltzmann.Molecule.Cutting.Section15ResidualExecutions
 import Boltzmann.Molecule.Cutting.Section15ResidualMacros
@@ -2111,6 +2113,7 @@ import Boltzmann.Molecule.Cutting.Section15StrongFixedPorts
 import Boltzmann.Molecule.Cutting.Section15StrongPairProfiles
 import Boltzmann.Molecule.Cutting.Section15StrongSplitting
 import Boltzmann.Molecule.Cutting.Section15StrongTests
+import Boltzmann.Molecule.Cutting.Section15TraceFixedEndpoint
 import Boltzmann.Molecule.Cutting.Section15TransActual
 import Boltzmann.Molecule.Cutting.Section15TransCentralActual
 import Boltzmann.Molecule.Cutting.Section15TransCentralCount
@@ -2127,6 +2130,9 @@ import Boltzmann.Molecule.Cutting.Section15TransInvariantDual
 import Boltzmann.Molecule.Cutting.Section15TransInvariantFour
 import Boltzmann.Molecule.Cutting.Section15TransInvariantShapes
 import Boltzmann.Molecule.Cutting.Section15TransInvariantTerminal
+import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceCore
+import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceIdentity
+import Boltzmann.Molecule.Cutting.Section15TransOriginalTraceShapes
 import Boltzmann.Molecule.Cutting.Section15TransPrefix
 import Boltzmann.Molecule.Cutting.Section15TransProposition156
 import Boltzmann.Molecule.Cutting.Section15TransSigmaCount
