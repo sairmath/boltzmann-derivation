@@ -4,19 +4,27 @@ Repository: `sairmath/boltzmann-derivation`.
 Branch: `worker/section15-error-cutting`.
 Base: `26157c0151c18248f21799b275543c1bc42d46e0` (C524).
 
-Delivery status (2026-09-18 local date): the ninth frozen checkpoint adds
-12 strictly compiled modules and 37 audited public declarations after
-the fully verified eighth checkpoint
-`2a4f0c1e46e6b747d05955992f2dbf7098b4432b` and its receipt commit
-`ddd7de8e`. The worker inventory is now 386 modules and 2096 registered
-declarations. The new complete finite cutting family applies to the
-original literal equation-(7.8) input and derives its support time order,
-measurability and original logarithmic-domain bound. The same prescribed
-reduction now derives NoTwo pointwise. The complete full-repository gate
-passed for `551f0d15204f166a12ae4929a6913498f1384ed0`, which is pushed.
-Author, committer and SSH delivery remain `ianlovecode`. Fullness, native
-connectivity and the exact original truncation-source realization remain
-internal qualifications, so this is not full Section 15 closure.
+Delivery status (2026-09-18 local date): the tenth continuation follows
+fully verified code commit `551f0d15204f166a12ae4929a6913498f1384ed0`
+and receipt `5cb63414a137cb6ccb3c1822f5f5b1bb9fac12f4`. It constructs
+the real first-bad prefix, transfers its bounds to the actual molecule,
+cuts actual single components using only the ambient E certificate, and
+constructs corrected exact-root truncation fibers and their class-integral
+sums. The frozen batch contains 26 new modules and 126 audited public
+declarations, bringing the worker inventory to 412 modules and 2222
+registered declarations. These counts are not a closure percentage.
+The individual checks and aggregate receipt are recorded below.
+Author, committer and SSH delivery remain `ianlovecode`.
+
+There is now a PROVED internal obstruction, not just a missing bridge:
+the current `Definition48GrandCanonicalDynamics` type is uninhabited.
+Its mandatory globally certified two-particle history oracle contradicts
+the existing first-band head-on-collision counterexample. No contradiction
+is used to claim a physical inequality or Section 15 closure. The actual
+local history and canonical positive-grid constructions avoid this global
+oracle. Repairing the upstream semantic interface requires changing core
+definitions, which this worker has not done. Full Section 15 and the
+physical exact-root (3.20) application are NOT claimed closed.
 
 The sixth continuation is now source-frozen: 58 new modules and 258 new
 registered public declarations, bringing the worker inventory to 318 modules
@@ -72,7 +80,7 @@ The source is [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3),
 printed pages 177--187. Its PDF was downloaded and its SHA256 checked against
 [PAPER_VERSION.md](PAPER_VERSION.md):
 `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
-Pages 150, 177, 180--181 and 184--186 were also rendered for visual checking of the
+Pages 59--61, 150, 177, 180--181 and 184--186 were also rendered for visual checking of the
 definitions, orientation conventions, figures, exponents and constants.
 No source constant is replaced.
 
@@ -89,6 +97,21 @@ NoTwo structural hypotheses. Outside that context, the two-bond construction
 is a raw multigraph extension, not silently the original source definition.
 
 ## Source mapping: established components
+
+### Tenth continuation: actual component sources and corrected root fibers
+
+| Source | Modules | Exact scope |
+|---|---|---|
+| (5.96)--(5.97), first failing collision | `Cutting/Section15BadPrefixGraph`, `Section15BadPrefixWord`, `Section15BadPrefixSelection`, `Section15BadPrefixActual` | Uses the actual original collision word and one-edge insertion formulas, including repeated edges. Selects the least bad prefix, proves every earlier component cap, and returns the actual time/pair and component with particle count at most `2 Lambda`, rank at most `2 Gamma`, and the original rank-or-particle failure alternative. The whole-word failure is not assumed to be supplied by a physical error oracle. |
+| Definition 4.6, local actual history | `Cutting/Section15BadPrefixErrorPartition`, `Section15BadPrefixErrorHistory`, `Section15BadPrefixErrorSelection` | Constructs the original partition from actual one-based particle-label fibers and proves the converse cap criterion. The primary endpoint uses ONE real terminal history-reduction witness and failure of the ORIGINAL partition condition to select the first bad E event. Regularity, positive particle/cap parameters and pointwise terminal exclusion remain explicit. The separately named global-context clients have the known uninhabited-input obstruction and are not a physical source construction. |
+| Actual prefix including the selected collision | `Cutting/Section15BadPrefixAfterEvent` | Constructs the midpoint between the selected event and the next actual event or query. Proves it is before the original query and is not a collision, with the SAME trajectory's strict history exactly `take (i+1)` and count `i+1`. No ambient event is omitted. The new query is generally nongrid; no fixed-width reduction is silently supplied. |
+| (5.97), actual molecular window | `Section15WordComponentBounds`, `Cutting/Section15BadPrefixMolecule` | Constructs the same original particle's complete component in the literal closed-layer word molecule. Restricts the genuine graph isomorphism to prove exact particle cardinality and original induced-bond recollision equality. The least bad prefix therefore yields an actual molecule with both doubled upper bounds and the rank-or-particle alternative, with clocks restricted by the true prefix-index inclusion. This is not yet a nongrid physical reduction or spectator-root padding. |
+| Proposition 15.2, genuine ambient component | `Section15ComponentBoundary`, `Section15ComponentConvex`, `HardSphere/Section15ComponentCollisionBound` | Actual component atom/edge embeddings preserve all original incidences, parallel bonds and bottom-boundary edges. Line convexity transports to the ambient selected atoms. Applying the already proved SAME-E event partition yields original `G(q)` on the actual component, with exact boundary cardinality and both closure bounds. No target E certificate or target prescribed reduction is postulated. |
+| Proposition 15.1, actual component cutting | `Section15ComponentQualification`, `Section15ComponentHistory`, `Cutting/Section15ComponentFinalGrowth`, `Section15ComponentNativeSource`, `Section15ComponentLiteralPartition` | Derives actual component fullness, C-only status, NoTwo, native connectivity, nonemptiness and no-empty ends from the precise source qualifications. Preserves actual particle/event ownership and clocks. Constructs all finite literal-(7.8) cells, real trees and original native gain using the ambient E realization and original gamma/rank regime. Ambient native connectivity and any separate component-dynamics certificate are eliminated. The general cell-gain assembly lemma is expressly conditional composition, not the original proposition. |
+| Original positive-grid E history | `HardSphere/Section15CanonicalOriginalSource`, `Section15CanonicalOriginalSourceLiteral` | Constructs the canonical source view, ORIGINAL-trajectory prescribed reduction, exact clocks, label agreement and fullness, then applies the actual component literal-input client. The incoming free continuation is not substituted for E. Pointwise regularity, positive grid, no terminal collision, independent BFK and the original gamma/rank window remain explicit. Neither nongrid first-failure realization nor an arbitrary structural (3.20) term is identified. |
+| Corrected Definition 3.20(4), literal (3.20) carrier | `Section15ExactTruncationRootFiber`, `Section15ExactTruncationLayerCount`, `Section15ExactTruncationRawBounds`, `Section15ExactTruncationRootFinite` | Uses `ExactIsFTruncationErrorRepresentative`, not the legacy predicate. The real temporal-cut bond bijection and line/bond identity bound layer atoms by actual lines plus ORIGINAL induced rank; they give all five raw-carrier bounds. An actual bounded code gives finiteness and constructs every positive-layer exact `[s]` fiber with `1 <= s <= A_L`. Taking the fixed-root quotient before or after fixing the fiber is proved equivalent. No finite enumeration is assumed. |
+| Corrected exact-root numerical class contribution | `Section15ExactTruncationIntegralSum` | Constructs unsigned associated-integral L1 sums using the proved finite corrected fibers and a supplied coherent class-integral realization family. Proves representative computation, enumeration independence and exact fixed-root quotient reindexing. The positive layer and terminal root cap are unchanged. No arbitrary error field or equation-(3.20) inequality is introduced; physical realization, analytic regrouping and the propagated previous-error term remain open. |
+| Upstream source obstruction audit | `HardSphere/Section15PhysicalSourceObstruction` | Proves that the current certified two-particle truncation context, Definition-4.8 two-particle sector and grand-canonical dynamics types are uninhabited. Uses the actual existing fields and the previously constructed first-band collision counterexample; no new axiom or modified core definition. This audits the implementation, not the paper, and is never used to prove a physical target by contradiction. |
 
 ### Ninth continuation: all-case source construction and exact finite splitting
 
@@ -268,6 +291,26 @@ specialization must use pointwise regularity/finite collision occurrences for
 the trajectory in question. An almost-everywhere Alexander assertion alone
 does not authorize specializing to an arbitrary prescribed trajectory.
 
+The upstream global history-semantic interface is now known to be
+inconsistent with its own intended realizations. The existing theorems
+`not_definition43ReductionRelationSemanticallySound_twoParticles` in
+[ConcreteHistoryOracleFirstBandObstruction.lean](../Boltzmann/HardSphere/ConcreteHistoryOracleFirstBandObstruction.lean)
+and `not_nonempty_definition43HistoryReductionWitness_of_firstBandCollision`
+in [HistoryReductionFirstBandObstruction.lean](../Boltzmann/HardSphere/HistoryReductionFirstBandObstruction.lean)
+exhibit the positive-band/zero-view gap for a real collision before tau.
+Deleting only the selected-zero-layer condition is insufficient: the
+positive prescribed terminal band itself requires tau <= query. The new
+[Section15PhysicalSourceObstruction.lean](../Boltzmann/HardSphere/Section15PhysicalSourceObstruction.lean)
+derives emptiness of `Definition48GrandCanonicalDynamics` from its actual
+mandatory two-particle sector. `Definition48Parameters.L_positive` already
+ensures that sector requires a positive-layer certified context. Thus the
+current input type of `definition48ErrorCorrelation` cannot be physically
+realized without an upstream semantic repair. This is not a permissible
+BFK/Alexander dependency and not evidence against the paper. The worker
+does not change the core band, zero-layer, oracle or error definitions.
+Local terminal-witness and canonical-original-grid endpoints avoid that
+global context and remain independently constructive.
+
 The following are internal obligations, not additional named external
 theorems that can be freely postulated:
 
@@ -418,7 +461,7 @@ unrestricted structural hypotheses.
 
 ## Exact (3.20) boundary for Proposition 6.3
 
-The acceptable existing starting point is
+The older exact-root-indexed starting API is
 `Proposition325ExactRootFiberEquation320` in
 [Proposition325ExactRootFiberFormula.lean](../Boltzmann/Molecule/Proposition325ExactRootFiberFormula.lean).
 It retains the same supplied Section 4--5 fields `data.truncationError`,
@@ -440,8 +483,13 @@ machinery, not an unconditional legacy-to-corrected physical formula bridge.
 The regular-F `toSourceExactF` adapter still requires fiber equivalences;
 pointwise equality of the two predicates is explicitly false on strict
 multilayers. No corresponding corrected truncation-fiber/(3.20) bridge was
-found. Exact root indexing alone does not discharge this separate carrier
-discrepancy.
+found in the baseline. The tenth continuation now constructs the CORRECTED
+truncation fibers, proves their finiteness and exact-root enumeration, and
+constructs their coherent class-integral contribution with proved
+reindexing. It does not identify the old legacy predicate with the
+corrected predicate or prove the physical inequality. The old named
+equation predicate is therefore not, by itself, an acceptable closed
+physical starting theorem.
 
 No Proposition 6.3 claim is made here. Its representation-neutral estimates
 still contain the principal numerical bounds as inputs. No arbitrary error
@@ -468,13 +516,19 @@ molecules. A history-supported source inequality requires the actual
 (5.96)--(5.100) proof and exact-root transport, or an independently proved
 termwise realization result.
 
-The constructive upstream targets are: select the least bad event in the
-actual E prefix and derive its cap/rank bounds; identify its nonempty top
-component by an edge-form-, event-, clock- and particle-preserving map;
-adjoin exactly the missing root labels as empty spectator lines; and
-identify the supplied truncation-error field with the physical
+The least bad original event, its actual doubled cap/rank window and
+the unchanged word/component count transport are now constructed. A real
+post-event noncollision query includes exactly that prefix. Complete
+ambient component restrictions preserve actual edges, events, clocks and
+particles, and their cutting needs only the ambient E certificate. What
+is still missing is the nongrid/top-layer source identification with the
+original shifted clock, adjoining exactly the missing root labels as
+empty spectator lines, and identifying the supplied error contribution
+with a realizable physical
 `definition48ErrorCorrelation` in
 [TruncatedCorrelation.lean](../Boltzmann/HardSphere/TruncatedCorrelation.lean).
+Its CURRENT global input is provably uninhabited as recorded above;
+repairing that interface precedes any claimed physical identification.
 Spectator roots may collide elsewhere in the ambient history. Thus the
 safe physical target is the actual-history embedding of the nonempty
 component, not a false same-trajectory E certificate for the entire padded
@@ -520,6 +574,37 @@ BFK/Alexander inputs.
   as a counterexample to the complete preprocessed Section 15 context.
 
 ## Verification receipt
+
+### Tenth checkpoint freeze
+
+All 26 new modules passed individual strict compilation using
+`LEAN_NUM_THREADS=1 lake env lean --trust=0 -DwarningAsError=true
+-DautoImplicit=false`, with no additional heartbeat allowance in the new
+sources. The actual canonical-source literal client uses abstract local
+let bindings to avoid unfolding the entire history construction during
+elaboration; this does not introduce source assumptions. The source batch
+is frozen. There are 126 public declarations and five excluded private
+helpers; no new structures, constructors, fields or instances are omitted
+from the public inventory.
+
+The independent complete aggregate `tmp/Section15TenthCheckpointAudit.lean`
+passed strict compilation with exit 0. Its parsed inventory has exactly
+126 expected and 126 returned declarations, with no missing, duplicate,
+unexpected or forbidden-axiom results. 124 declarations use only
+`propext`, `Classical.choice` and `Quot.sound`; two use only `propext`.
+The machine-readable receipt is
+`tmp/Section15TenthCheckpointInventory.json`. All declarations are also
+registered in the tracked blueprint and axiom-audit files. No new axiom,
+sorry, unsafe or native-decide declaration is introduced. The obstruction
+theorems audit an existing impossible input, and are not used to derive
+a physical estimate by contradiction.
+
+The prior full-repository receipt below certifies the ninth checkpoint,
+not this new batch. At this checkpoint the tenth full gate is pending;
+the user explicitly authorized pushing strictly audited checkpoints with
+that limitation. The full gate log will be
+`tmp/section15-tenth-full-verification.log`; its result must be separately
+recorded before this checkpoint is described as fully verified.
 
 ### Ninth checkpoint freeze
 
