@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C563: Definition7.3 fixed-top fibers and Proposition8.14 source consumer (2026-09-18)
+
+The [proof record](OV_RETAINED_FIXED_TOP_CONTACT_C563.md) constructs literal
+retained fixed-top kernels with a native scalar-one complement split,
+reconstructs the existing regular joint measure, and proves actual
+original contact support at EVERY supplied fixed-top tuple by direct
+reverse C/O and full backward-history induction. The exact inverse
+charts preserve all original bottoms, phase outputs and signed clocks.
+This removes the extra support input in the fixed-top source-to-cut
+joint law and SAME-Q ordered boundary integral. It retains the exact
+correlated transported-bottom measure of that fiber.
+Complete printed64--67/71--74 context was reread. Mixed fixed-end/star
+gluing, unrestricted Delta and physical acceptance remain, so this is
+not full Proposition7.5/8.14/Sections1--8 closure.
+
 ## C562: Definition7.3 source and actual Definition8.12 component kernels (2026-09-18)
 
 The [proof record](OV_GENERAL_CUT_COMPONENT_KERNELS_C562.md) connects

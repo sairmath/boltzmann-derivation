@@ -1,5 +1,35 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C563 (2026-09-18)
+
+C562 COMPLETE and PUSHED cbba89ecd6a57354a9eacf015f367598f5bea7ea.
+Final full7614 ACTUAL0 in99.167s; safe FF/sairmath push/readback7702 ACTUAL0.
+C563 constructs the literal original fixed-top fiber by integrating only
+complementary top volume against the actual backward source. Direct
+reverse-step support and full-history induction supply contact at every
+atom for EVERY fixed-top tuple, without ambient-volume restriction.
+The fixed-top general-cut consumer removes the extra support premise
+and retains the same observable and EXACT correlated transported bottom.
+Seven modules1294lines46public/sixprivate; prior3752sources unchanged.
+See [scope and evidence](OV_RETAINED_FIXED_TOP_CONTACT_C563.md).
+Production runner78574 ACTUALLY completed: build exit 0 in115.253s,
+then all nine actual-path strict checks exit 0 in182.327s (seven sources,
+umbrella and audit), on tree
+`375e6a4432a75d807de90544b890aef32dbd8b88`.
+Strict results SHA256:
+`7413f7980639de93eb155579ba1c5cb00c15fc8c85be597ef83e231725f9fb36`;
+environment SHA256:
+`d973f120a48227758159dcfc848de96a2870e4f4c2cfc972762e88e415460257`.
+Exact source/registry/environment and independent promotion QA passed.
+New declarations use only standard Lean axioms. Final unchanged full
+verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Next construct independent ordered free/fixed boundary gluing, retaining
+future killing mass. The completed source marginal is not independent
+bottom volume. Original mixed fixed-bottom/top parameters and unrestricted
+Delta remain; fixed bottom labels here are OUTPUTS, not conditioned inputs.
+No P7.5/P8.14/first-eight closure; new BFK and12--15 externally owned.
+
 ## Latest operational frontier: C562 (2026-09-18)
 
 C561 COMPLETE and PUSHED 2abe81595d0991da071aa1978f894a9707878592.

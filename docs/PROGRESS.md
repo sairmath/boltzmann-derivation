@@ -1,5 +1,33 @@
 # Progress log
 
+## C563: Literal retained fixed-top fibers and original contact support (2026-09-18)
+
+Seven additive modules, 1294 lines, 46 public declarations, six private helpers.
+The actual backward raw source reads its original top at EVERY supplied input.
+A native scalar-one literal fixed-top/complement split constructs a genuine
+retained fixed-top kernel and reconstructs the existing regular joint source.
+Direct reverse C/O and finite full-history induction prove contact support
+at every atom for EACH fixed-top tuple, not by restricting an ambient AE law.
+The concrete source-to-cut consumer now needs no extra contact premise.
+See [scope and evidence](OV_RETAINED_FIXED_TOP_CONTACT_C563.md).
+Production runner78574 ACTUALLY completed: build exit 0 in115.253s,
+then all nine actual-path strict checks exit 0 in182.327s (seven sources,
+umbrella and audit), on tree
+`375e6a4432a75d807de90544b890aef32dbd8b88`.
+Strict results SHA256:
+`7413f7980639de93eb155579ba1c5cb00c15fc8c85be597ef83e231725f9fb36`;
+environment SHA256:
+`d973f120a48227758159dcfc848de96a2870e4f4c2cfc972762e88e415460257`.
+Exact source/registry/environment and independent promotion QA passed.
+New declarations use only standard Lean axioms. Final unchanged full
+verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Mixed original fixed-bottom/top conditioning, independent ordered star
+gluing, unrestricted Delta and physical acceptance remain. The exact
+correlated outer bottom law is retained, not replaced by volume.
+No P7.5/P8.14/first-eight closure; Section 6 still needs later estimates.
+C562 completed and pushed cbba89ec; final full7614 and push7702 actual0.
+
 ## C562: Actual cut component and bottom-boundary joint laws (2026-09-18)
 
 Six additive modules prove every-input intermediate-fiber readback, actual

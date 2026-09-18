@@ -1,5 +1,33 @@
 # Statement review and freeze ledger
 
+## C563: Literal fixed-top input and every-fiber original contact (2026-09-18)
+
+The [seven-source manifest](OV_RETAINED_FIXED_TOP_CONTACT_C563_SHA256.txt)
+freezes46public declarations and excludes six private helpers.
+Each literal fixed-top tuple has actual readback and simultaneous original
+contact support from the constructed reverse finite-history kernel.
+All original bottom phases, ordered outputs and signed times remain.
+Support requires positive radius, not positive dimension; source reversal
+reconstruction uses the existing positive-dimension/radius hypotheses.
+No zero/infinite mass normalization or outer exceptional set is introduced.
+The cut consumer keeps the SAME observable and exact correlated bottom law.
+See [scope and evidence](OV_RETAINED_FIXED_TOP_CONTACT_C563.md).
+Production runner78574 ACTUALLY completed: build exit 0 in115.253s,
+then all nine actual-path strict checks exit 0 in182.327s (seven sources,
+umbrella and audit), on tree
+`375e6a4432a75d807de90544b890aef32dbd8b88`.
+Strict results SHA256:
+`7413f7980639de93eb155579ba1c5cb00c15fc8c85be597ef83e231725f9fb36`;
+environment SHA256:
+`d973f120a48227758159dcfc848de96a2870e4f4c2cfc972762e88e415460257`.
+Exact source/registry/environment and independent promotion QA passed.
+New declarations use only standard Lean axioms. Final unchanged full
+verification remains required before checkpoint; its completed receipt
+will be recorded in the commit message.
+Fixed bottom labels remain outputs. No mixed fixed-end conditioning,
+independent star gluing, unrestricted Delta or full P7.5/P8.14 is asserted.
+C562 final full7614 and push/readback7702 actual0; protected main unchanged.
+
 ## C562: Actual component joint and genuine raw boundary laws (2026-09-18)
 
 The [six-source manifest](OV_GENERAL_CUT_COMPONENT_KERNELS_C562_SHA256.txt)
