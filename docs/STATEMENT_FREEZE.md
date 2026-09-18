@@ -1,5 +1,29 @@
 # Statement review and freeze ledger
 
+## C557: Exact original pinned fibers and regular cut reconstruction (2026-09-18)
+
+The [eight-source manifest](OV_GENERAL_CUT_PINNED_FIBERS_C557_SHA256.txt)
+freezes115explicitpublicdeclarations, excludingtwoprivatehelpers.
+The [proof record](OV_GENERAL_CUT_PINNED_FIBERS_C557.md) retains actual
+original bond order and arbitrary pivot, independently normalized recursive
+branches, both actual endpoint outputs, real clocks and the SAME joint Q.
+Actual anchor products retain untouched/empty edges and original fixed
+inputs. Full cut-image pushforward characterization requires both recovered
+measure and AE image equations. Native contact-kernel reconstruction retains
+the EXACT transported bottom marginal and its real scalar/flux normalization.
+No support-only measure identification or independent bottom-volume claim
+is inserted. All eight final prototypes strictly passed; independent
+mathematical reviews passed and all3713prior sources remain unchanged.
+Production build and all ten actual-path strict checks ACTUALLY passed,
+session3118 exit0: build96.065s/strict187.944s. All source/umbrella
+logs are empty; all115new declarations use standard Lean axioms or none.
+Independent final promotion/docs review and exact source/registry/private/
+receipt/compiler-environment QA passed. All3713prior sources unchanged.
+Final unchanged full gates remain required before checkpoint.
+The true ordered fixed-parameter singular operator, general fixed-end
+disintegration and printed lowest-C convention remain separate; no P8.14
+or Sections1--8 closure. C556 finalfull35046 and push24075 actually exited0.
+
 ## C556: Actual regular support and anchored integral order (2026-09-18)
 
 The [eight-source manifest](OV_GENERAL_CUT_INTEGRATION_C556_SHA256.txt)

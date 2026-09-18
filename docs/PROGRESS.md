@@ -1,5 +1,31 @@
 # Progress log
 
+## C557: Original pinned fibers and native regular cut reconstruction (2026-09-18)
+
+Eight additive modules prove genuine two-sided original-bond disintegration
+at arbitrary original-bond pivots and simultaneously at the actual affected-class
+anchors. Exact cut phase recovery and image constraints give a full measure
+pushforward criterion, not support-only uniqueness. Independently, actual
+regular-contact transport and the cut's native scheduled kernel reconstruct
+the full source pushforward from its EXACT transported bottom marginal.
+The actual regular radial/contact endpoint is coupled to normalized pinned
+chains with both outputs and SAME Q; the singleton-lowest case uses the
+proved original incoming bond's TOP slot and complete raw-state update.
+115 public declarations, two private helpers, all eight final prototypes
+strictly passed and independent mathematical reviews passed.
+See [scope and evidence](OV_GENERAL_CUT_PINNED_FIBERS_C557.md).
+Production build and all ten actual-path strict checks ACTUALLY passed,
+session3118 exit0: build96.065s/strict187.944s. All source/umbrella
+logs are empty; all115new declarations use standard Lean axioms or none.
+Independent final promotion/docs review and exact source/registry/private/
+receipt/compiler-environment QA passed. All3713prior sources unchanged.
+Final unchanged full gates remain required before checkpoint.
+The transported marginal is not yet the ordered free/fixed native marginal.
+Arbitrary fixed-end disintegration, printed lowest-C bottom convention and
+unrestricted Delta remain open; no P8.14/Sections1--8/Theorem1 closure.
+C556 COMPLETE and PUSHED80cc9ea5; final35046 actual0 in99.610s;
+mainFF/sairmathpush/exactremote24075 actual0. No repeated gates.
+
 ## C556: Original support and actual anchored ordered integrals (2026-09-18)
 
 Eight additive modules construct the exact original vector-chain product,

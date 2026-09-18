@@ -1,5 +1,22 @@
 # Paper-to-Lean crosswalk
 
+## C557: Equations (8.5)--(8.6), exact pivots and regular cut law (2026-09-18)
+
+The [proof record](OV_GENERAL_CUT_PINNED_FIBERS_C557.md) constructs genuine
+original two-sided residual fibers at arbitrary original bonds, then at
+the actual affected-class anchors, proving native unit normalization and
+the exact original vector-chain/root-volume disintegration.
+The actual singleton incoming-bond TOP slot couples both original endpoint
+outputs to the real regular radial/contact law and full reader update.
+Exact all-edge cut recovery and its closed image give full pushforward
+criteria. Original regular-contact laws reconstruct through the actual cut
+raw kernel from the EXACT transported bottom marginal; that marginal is
+not replaced by independent volume or the printed fixed-parameter law.
+Complete68--74context was reread, including the actual72/73formulas.
+SAME-Q ordered singular operator equality, arbitrary fixed-end
+disintegration, printed lowest-C bottom convention and unrestricted Delta
+remain explicit obligations. No Proposition8.14 closure is claimed.
+
 ## C556: Equations (8.3)--(8.6), actual chain support and ordered anchors (2026-09-18)
 
 The [proof record](OV_GENERAL_CUT_INTEGRATION_C556.md) transports the
