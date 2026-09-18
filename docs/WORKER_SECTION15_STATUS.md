@@ -15,6 +15,8 @@ declarations, bringing the worker inventory to 412 modules and 2222
 registered declarations. These counts are not a closure percentage.
 The individual checks and aggregate receipt are recorded below.
 Author, committer and SSH delivery remain `ianlovecode`.
+The complete tenth full-repository gate passed for code commit
+`d9228f6aa33465197f02579c1590647521c31935`, which is pushed.
 
 There is now a PROVED internal obstruction, not just a missing bridge:
 the current `Definition48GrandCanonicalDynamics` type is uninhabited.
@@ -427,6 +429,21 @@ generic arbitrary-Q client. Neither fact supplies the missing original
 truncation-history-to-top-component realization, its shifted physical
 clock, spectator-root deletion identity, or exact-root-fiber transport.
 
+The tenth component and canonical-source clients remove additional
+source assumptions on their actual constructed path, but two support
+distinctions must remain explicit. The literal equation-(7.8) Q is the
+time-domain indicator times initial links and bottom density factors; it
+does NOT contain the equation-(3.8) trajectory-reduction indicator.
+Nonzero literal Q therefore cannot supply a physical reduction. Conversely,
+a nonzero associated trajectory indicator can supply its actual prescribed
+modified-dynamics reduction, but not an E certificate: its governing rule
+is selective, and the O-event correspondence is injective rather than
+exhaustive. Fullness and all-C alone do not establish that every relevant
+contact is enabled. The existing independent subsystem BFK input explicitly
+requires E dynamics. Neither support-domain identification nor an extension
+of BFK to arbitrary admissible or selectively colliding trajectories is
+silently assumed here.
+
 ## Unclosed quantitative targets, with the printed constants
 
 These distinguish source targets from their qualified proved endpoints;
@@ -599,12 +616,25 @@ sorry, unsafe or native-decide declaration is introduced. The obstruction
 theorems audit an existing impossible input, and are not used to derive
 a physical estimate by contradiction.
 
-The prior full-repository receipt below certifies the ninth checkpoint,
-not this new batch. At this checkpoint the tenth full gate is pending;
-the user explicitly authorized pushing strictly audited checkpoints with
-that limitation. The full gate log will be
-`tmp/section15-tenth-full-verification.log`; its result must be separately
-recorded before this checkpoint is described as fully verified.
+The code was initially pushed as the user-authorized strictly audited
+checkpoint, with its full gate explicitly pending. At 2026-09-18 13:17 UTC,
+`LEAN_NUM_THREADS=3 bash scripts/verify.sh` completed successfully, exit 0.
+The log is `tmp/section15-tenth-full-verification.log`: 12103 build jobs,
+3447 umbrella modules, 3448 trust-audited files, 7310 internal import edges,
+20984 permitted-axiom checks and 23137 blueprint declarations. English
+checks passed for 30 project documents, and local-link checks passed for
+31 documents and 576 links. The absent examples target was skipped
+normally; generated/dependency-file cleanliness passed. The existing
+checkdecls linker warning about `/usr/local/lib` was nonfatal and its
+declaration check passed.
+
+This complete receipt covers `d9228f6aa33465197f02579c1590647521c31935`.
+Author, committer and the verified GitHub SSH account are `ianlovecode`.
+The Lean sources remained frozen throughout the full gate. This final
+receipt and additional source-support caveat are documentation-only;
+English, links and whitespace are rechecked before the receipt commit.
+Passing the verification gate does not make an uninhabited physical
+source type inhabited or close the explicitly remaining paper targets.
 
 ### Ninth checkpoint freeze
 
