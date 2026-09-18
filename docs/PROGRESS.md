@@ -1,5 +1,28 @@
 # Progress log
 
+## C553: Constructed general-cut paths and acyclicity (2026-09-18)
+
+Ten additive modules construct actual global cut incidence over disjoint
+original maximal EDGE classes, preserving all original atoms/ports and
+untouched inherited/empty ends. Complete new edge fibers derive arities
+and orientations. New parent bonds witness true nonempty original ancestor
+paths, deriving output acyclicity. Proved serial pairing supplies actual
+connected line components and complete LinePathWellFormed; original atom
+valence is retained. No target structural certificate is assumed.
+108 public declarations, four private helpers, all ten prototypes strictly
+passed. Independent mathematical and final production reviews passed;
+all3679prior sources are unchanged. Production build and all twelve
+actual-path strict checks ACTUALLY passed, session58570 exit0:
+build118.122s/strict213.533s. All108public declarations use only standard
+Lean axioms or none. Exact source/registry/private/receipt/compiler QA
+passed. Final unchanged full gates remain required. Actual-target regularity
+also remains separate from the legacy abstract CutRegular certificate.
+See [scope and evidence](OV_GENERAL_CUT_PATHS_C553.md).
+Endpoint layers, original initial links, component classification and full
+phase/operator transport remain. Incidence is not the phase-label map.
+C552 COMPLETE and PUSHED2e662b77; final68777 actual0 in95.825s,
+safe mainFF/push/exact remote54051 actual0. Do not repeat completed gates.
+
 ## C552: Actual original-port cut incidence (2026-09-18)
 
 Seven additive modules remove actual selected-child and source-port

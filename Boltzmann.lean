@@ -2261,6 +2261,7 @@ import Boltzmann.Molecule.Cutting.FourCount
 import Boltzmann.Molecule.Cutting.Mono
 import Boltzmann.Molecule.Cutting.OvNotions
 import Boltzmann.Molecule.Cutting.OvOrder
+import Boltzmann.Molecule.Cutting.OvSegmentAtomAncestor
 import Boltzmann.Molecule.Cutting.OvSegmentAtomCoordinates
 import Boltzmann.Molecule.Cutting.OvSegmentBondAtomAdjacency
 import Boltzmann.Molecule.Cutting.OvSegmentBondCoordinates
@@ -3341,9 +3342,11 @@ import Boltzmann.Molecule.Definition812CutStarCarrier
 import Boltzmann.Molecule.Definition812CutStarCoordinates
 import Boltzmann.Molecule.Definition812CutWholeDomainIteratedLimit
 import Boltzmann.Molecule.Definition812OrderedCutCarrier
+import Boltzmann.Molecule.Definition812OrderedCutEdgeForm
 import Boltzmann.Molecule.Definition812OrderedCutIncidence
 import Boltzmann.Molecule.Definition812OrderedPortIndex
 import Boltzmann.Molecule.Definition812OriginalBondOutput
+import Boltzmann.Molecule.Definition812OriginalCutArity
 import Boltzmann.Molecule.Definition812OriginalCutIncidence
 import Boltzmann.Molecule.Definition812OriginalPortBridge
 import Boltzmann.Molecule.Definition812SelectedDownArity
@@ -3357,6 +3360,13 @@ import Boltzmann.Molecule.Definition814SelectedAnchorMeasure
 import Boltzmann.Molecule.Definition814SelectedBondReindex
 import Boltzmann.Molecule.Definition814SelectedChildCarrier
 import Boltzmann.Molecule.Definition814SingletonFirstAnchor
+import Boltzmann.Molecule.Definition83AffectedSegmentPorts
+import Boltzmann.Molecule.Definition83GeneralCutArity
+import Boltzmann.Molecule.Definition83GeneralCutLinePath
+import Boltzmann.Molecule.Definition83GeneralCutParent
+import Boltzmann.Molecule.Definition83GeneralCutRaw
+import Boltzmann.Molecule.Definition83GeneralCutSerial
+import Boltzmann.Molecule.Definition83OriginalCutBondAncestor
 import Boltzmann.Molecule.DeletedClusterGraph
 import Boltzmann.Molecule.DeletedClusterGraphComponents
 import Boltzmann.Molecule.DeletedClusterGraphIsomorphism

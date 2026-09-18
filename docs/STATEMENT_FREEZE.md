@@ -1,5 +1,24 @@
 # Statement review and freeze ledger
 
+## C553: Actual global cut incidence and connected paths (2026-09-18)
+
+The [ten-source manifest](OV_GENERAL_CUT_PATHS_C553_SHA256.txt) freezes
+108 public declarations and excludes four private helpers.
+The [proof record](OV_GENERAL_CUT_PATHS_C553.md) preserves genuine original
+maximal EDGE classes, literal ports, inherited/empty ends, independently
+constructed new fibers, true original ancestor paths and actual connected
+serial-component lines. Output arity, acyclicity and LinePathWellFormed
+are derived, not supplied. Parent bonds that skip atoms are NOT falsely
+reflected to old single bonds. Atom valence is retained.
+All ten prototypes strictly passed; all3679prior sources unchanged.
+Independent mathematical and final production source reviews passed.
+Production build and all twelve actual-path strict checks ACTUALLY passed,
+session58570 exit0: build118.122s/strict213.533s. All108declarations use
+standard Lean axioms or none; source/umbrella logs are empty. Exact source,
+registration, private exclusion, receipts and compiler-environment QA
+passed. Final unchanged full gates remain required. Actual-target regularity,
+layer/link data and full operators remain separate obligations.
+
 ## C552: Original-port fibers and independent new cut incidence (2026-09-18)
 
 The [seven-source manifest](OV_ACTUAL_CUT_INCIDENCE_C552_SHA256.txt) freezes

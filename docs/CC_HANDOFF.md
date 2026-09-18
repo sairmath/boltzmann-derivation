@@ -1,5 +1,33 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C553 (2026-09-18)
+
+C552 COMPLETE and PUSHED2e662b77, tree dcc00fbc. Final68777 actual0
+in95.825s; safe mainFF/sairmath push/exact remote54051 actual0.
+C553 constructs actual global cut incidence from the original maximal
+EDGE-class partition, keeping all untouched ends, empty edges and original
+atoms/ports. Independent exact fibers derive orientation and arity;
+actual new bond endpoints give genuine original parent chains and hence
+new acyclicity. Original serial pairing yields connected relined paths
+and LinePathWellFormed with inherited original atom valence.
+Ten modules,108public,four private helpers; all prototypes strictly passed.
+Independent mathematical reviews passed; all3679prior sources unchanged.
+Production build and all twelve actual-path strict checks ACTUALLY passed,
+session58570 exit0: build118.122s/strict213.533s. Source/umbrella logs empty;
+all108public declarations use standard Lean axioms or none. Independent
+final production review and exact source/registry/private/receipt/compiler
+QA passed. Final unchanged full gates remain required before checkpoint.
+Actual-target regularity also remains separate from legacy CutRegular.
+See [scope and evidence](OV_GENERAL_CUT_PATHS_C553.md).
+Next construct endpoint layers and initial-link transport for this ACTUAL
+relined incidence; retain root sentinels, inherited/empty ends and all
+original link pairs. Exact nonfixed phase-edge correspondence then connects
+the global carrier to the already proved local nearest-selected measures.
+Never identify the new incidence with the phase-label reader. Full fixed
+assignments and ordered operators remain open, including inherited O-pair
+normalization. No full P8.14 or Sections1--8 closure. External ownership
+and protected main changes remain unchanged.
+
 ## Latest operational frontier: C552 (2026-09-18)
 
 C551 COMPLETE and PUSHED e062843b, tree beffa5ea. Final52812 actual0

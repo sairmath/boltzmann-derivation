@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C553: Definition 8.3 actual global incidence and paths (2026-09-18)
+
+The [108 proved interfaces](OV_GENERAL_CUT_PATHS_C553.md) assemble the
+general cut using genuine original maximal EDGE classes, not overlapping
+atom sets. All inherited ends and empty edges survive. New local forms and
+complete original-port fibers derive arities and orientations; consecutive
+selected endpoints give true original ancestor chains and output acyclicity.
+Derived serial pairing constructs actual connected lines, full line-path
+well-formedness and preserved atom valence. Complete relevant25--27/64--73
+context and Figure16 were inspected.
+Layer lifetimes/root sentinels, initial links, component classification,
+fixed-variable prescriptions and exact full operators remain separate.
+No unchanged port-incidence/phase-label square or P8.14 closure is claimed.
+
 ## C552: Definition 8.3 exact original-port incidence (2026-09-18)
 
 The [125 proved interfaces](OV_ACTUAL_CUT_INCIDENCE_C552.md) identify
