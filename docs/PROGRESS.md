@@ -1,5 +1,27 @@
 # Progress log
 
+## C527: Integrate the conditional Section 15 checkpoint (2026-09-17)
+
+The user authorizes merging completed conditional work, not waiting for
+whole Section 15 closure. Exact worker `9616ad9a` is combined with verified
+C526 `53ffc448`; its remote metadata variant `42db3e42` has the same tree.
+All 105 incoming and 3474 existing main Lean sources are unchanged.
+One omitted public theorem is registered in both lists, giving 914 added
+names, 3579 imports, 24278 blueprint entries and 22125 audit entries.
+
+Fresh build, 105 individual strict source checks, umbrella and global audit
+passed; session 93940 actually exited zero. See the
+[integration record](SECTION15_MAIN_INTEGRATION.md) for exact receipts and
+source hashes. The unchanged full gate runs on the final intended index
+before the local two-parent checkpoint; its receipt is in the commit.
+
+Actual closures, SELECT2, qualified TRANS/MAINTR executions, collision
+partition/G(q) consumers and growth-phase counts are available. Physical
+realization/NoTwo, physical goodness, full P15.10/P15.1 and the corrected
+(3.20)/P6.3 chain remain open. The [worker continuation](WORKER_SECTION15_CONTINUATION.md)
+separates concrete next proofs from coordinated upstreams. Root resumes
+its protected physical-prescription queue as C528. No push authorized.
+
 ## C526: Integrate Section 10 structural delivery (2026-09-17)
 
 The complete worker `72454c46` branch is combined with verified C525

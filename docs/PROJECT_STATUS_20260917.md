@@ -6,6 +6,12 @@ do not measure closure of the paper.
 
 ## Main checkpoints and this integration
 
+- C527 combines conditional Section15 worker9616ad9a with verified C526
+  53ffc448. All105sources, umbrella and global audit pass fresh strict
+  checks; build passes, and session93940 actually exited zero. One omitted
+  public registration is repaired. See [the record](SECTION15_MAIN_INTEGRATION.md)
+  and [remaining work](WORKER_SECTION15_CONTINUATION.md). Final full gates
+  precede the local checkpoint. This is not whole Section15/P6.3 closure.
 - C526 integrates Section10 worker72454c46 with verified C525f0e6181f.
   All35sources/umbrella/audit strict checks and build passed with actual
   session33156 exit zero; final full intended-index gates precede commit.
@@ -75,7 +81,7 @@ general multilayer input satisfies one of those endpoint hypotheses.
 | Section 10 | C526 integrates35modules/204declarations at72454c46; all incoming sources unchanged, fresh build/strict checks passed | Source smallness/fullness/physical/execution inputs and error-top recollision gap remain; not full P10.4/P7.2 or analytic initial-link replacement |
 | Sections 11--13 | Reviewed toy actual-cut and quantitative selection results; separate Section-12 worker branch exists | Full general reduction, exceptional components, fixed ends and general cutting/quantitative-gain integration; worker branches are not automatically verified main results |
 | Proposition 7.2 | Corrected finite-root-fiber injections and finite size/rho sum bounds | Quantitative uniform counting and its faithful real-scale/small-epsilon bridge remain conditional |
-| Sections 14--15 | Substantial Boltzmann solution/norm groundwork and exact numerical collision-bound formulas | General tree-cancellation/comparison estimates and the P15.2 to P15.1 to P6.3 chain |
+| Sections 14--15 | Boltzmann solution/norm groundwork; C527 actual closures, SELECT2, qualified TRANS/MAINTR executions, same-trajectory G(q) and actual growth counts | Physical realization/NoTwo, Y1 and degeneracy splitting, full P15.10/P15.1 including nonfull inputs and subcase/good-bad bounds, corrected physical (3.20) to P6.3; general tree-cancellation/comparison estimates |
 | Main estimates and Theorem 1 | Concrete classical target, exact normalization/representative and integrability bridges, conditional reductions | General estimates 6.1--6.3 and the final correlation-error bound; the actual Theorem-1 conclusion is not constructed |
 
 The numerical-estimate records in
@@ -97,10 +103,11 @@ Repository: https://github.com/sairmath/boltzmann-derivation
 
 The existing Section-10 owner delivered the
 [long-horizon structural assignment](WORKER_SECTION10_STRUCTURAL_HANDOFF.md)
-at `72454c46`, integrated and strictly checked in C526. The user also authorized integrating the
-conditional Section15 checkpoint `9616ad9a` after it, as C527. That checkpoint
-needs one missing public registration and fresh integrated strict/full gates;
-its completed work does not mean all Section15 or P6.3 is closed.
+at `72454c46`, integrated on verified local main as C526 `53ffc448`.
+The user also authorized integrating conditional Section15 `9616ad9a` as
+C527. Its missing registration is fixed; fresh build and all105source,
+umbrella/audit strict checks passed. Final full gates precede checkpointing.
+Its completed work does not mean all Section15 or P6.3 is closed.
 General cutting/UD work and the toy work retain their existing owners.
 Claude's Section-12 tip `a2156fd7fe09b1cc2ffdc30193df6517016813db` is not
 an ancestor of the reviewed main baseline; this integration does not merge it.

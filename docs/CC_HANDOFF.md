@@ -5,7 +5,26 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C526 (2026-09-17)
+## Current operational frontier: C527 (2026-09-17)
+
+C525 and C526 are verified local main checkpoints f0e6181f and 53ffc448.
+C527 integrates the exact conditional Section15 checkpoint9616ad9a,
+preserving all105incoming/all3474main Lean sources. One public registration
+omission is fixed; the proof is unchanged. Source/umbrella/audit strict
+checks and full build passed with actual session93940 exit zero.
+See [the integration record](SECTION15_MAIN_INTEGRATION.md), the
+[worker continuation](WORKER_SECTION15_CONTINUATION.md) and its
+[concrete case1 API guide](WORKER_SECTION15_CASE1_GUIDANCE.md).
+Final unchanged full gates run on the intended index before checkpointing.
+
+Do not claim full Section15/P15.1/P15.10/P6.3. Full/NoTwo and physical
+realization/goodness, nonfull inputs and corrected physical(3.20) remain.
+The next worker endpoint is real case1 cleanup and execution concatenation
+through the unpaired terminal tail to univ, not merely its first D stages.
+All new Alexander/BFK work remains externally owned. Root resumes its
+protected head-removal/prescription/integral queue as C528. No push authorized.
+
+## Previous operational frontier: C526 (2026-09-17)
 
 The complete Section10 worker branch72454c46 is integrated with C525.
 All35incoming/all3439main Lean sources are unchanged. The exact204-name

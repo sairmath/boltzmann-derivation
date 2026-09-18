@@ -1,5 +1,21 @@
 # Statement review and freeze ledger
 
+## C527: Unchanged Section 15 source freeze (2026-09-17)
+
+Parents: verified C526 `53ffc448` and worker `9616ad9a`; common base
+`26157c01`. The requested worker and remote `42db3e42` have identical
+source trees. All 105 worker and 3474 main Lean sources are preserved.
+The published [105-source manifest](SECTION15_MAIN_SHA256.txt) hashes to
+`b2549b3e59a28e95c23b2846ef5ca47c9c0b23f2927d1aab3d4894b39e803312`.
+
+Only the public registration omission is repaired; the source theorem is
+unchanged. Exact registry unions add 914 names. All 105 source strict
+checks, umbrella and audit plus build passed on index
+`493ce527ecc186206b74551c3df465c16a293b3d`, with actual session 93940 exit 0.
+The [integration record](SECTION15_MAIN_INTEGRATION.md) records the command,
+environment and log hashes and retains every conditional boundary.
+Final intended-index full-gate evidence belongs to the local merge receipt.
+
 ## C526: Unchanged Section 10 source freeze (2026-09-17)
 
 Parents: main `f0e6181f`, worker `72454c46`; common base `60b214e0`.
