@@ -1,5 +1,22 @@
 # Statement review and freeze ledger
 
+## C531: Exact component-event volume and normalized initial layer (2026-09-17)
+
+The [three-source manifest](REGULAR_BOTTOM_EVENTS_C531_SHA256.txt) freezes
+eight public theorems; [the proof record](REGULAR_BOTTOM_EVENTS_C531.md)
+maps original source and residual obligations. The event identity retains
+the actual residual/single-root parts, original empty ends and full strict
+time domain, without adding fullness or epsilon positivity. The signed
+product theorem assumes precisely local-event integrability. The genuine
+initial source bound derives event and original literal-Q integrability,
+uses the displayed `0 < epsilon <= 1`, and preserves the exact prefactor.
+Fullness remains only where required by the original full-real consumer.
+No physical indicator, positive-time L1 or numbered-result closure is claimed.
+Strict prototypes and fresh production build/source/umbrella/audit checks
+passed with actual session 58690 exit zero on index
+`a31bec9171d54d6efd08d88cfac9a33a8ab1c026`. Exact hashes are in the proof
+record; unchanged final full-gate evidence precedes the checkpoint.
+
 ## C530: Literal-Q integrability equivalence (2026-09-17)
 
 The [source manifest](LITERAL_INTEGRABILITY_C530_SHA256.txt) freezes one module

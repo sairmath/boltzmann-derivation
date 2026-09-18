@@ -1,5 +1,20 @@
 # Progress log
 
+## C531: Actual component events and first-layer source L1 (2026-09-17)
+
+Three new modules prove exact actual component-event correspondence,
+restricted ordinary-volume and signed integral products, and genuine
+initial-source literal-Q integrability. The first-layer exact-F consumer
+derives zero bottom times and uses the normalized initial density rather
+than assuming L1. Eight public theorems, two private helpers; no prior
+definition or proof is modified. See [scope and verification](REGULAR_BOTTOM_EVENTS_C531.md).
+All three prototypes passed strict checks; fresh production build, all
+three actual source checks, umbrella and audit also ACTUALLY exited zero
+in session 58690. Final unchanged full gates precede the checkpoint.
+Positive-time estimates, physical indicators and full P7.5/P5.16 remain open.
+The previous authorized identity-only sync put C530 on origin/main at
+`b4cd3d40`; this new proof work is local only.
+
 ## C530: Exact ordinary-event criterion for original literal Q (2026-09-17)
 
 The actual restricted full regular measure now pushes forward to ordinary

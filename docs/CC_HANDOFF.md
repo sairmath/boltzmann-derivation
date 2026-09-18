@@ -5,7 +5,32 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C530 (2026-09-17)
+## Current operational frontier: C531 (2026-09-17)
+
+The user asks to advance the remaining Section 1--8 closure chain. C531
+adds exact actual Definition-5.14 bottom-event correspondence, its restricted
+ordinary-volume/signed-integral product, and a genuine normalized
+first-layer source L1 estimate. See [the proof record](REGULAR_BOTTOM_EVENTS_C531.md).
+The initial case derives target integrability instead of adding an L1
+package. Positive-time source estimates and physical prescribed-history
+acceptance are still required; Section 6 also depends on Sections 9--15.
+All three prototypes and fresh production build, actual source checks,
+umbrella and audit passed with actual session 58690 exit zero. Full
+unchanged gates on the final intended index precede the checkpoint.
+No prior core source was changed. Next advance norm-independent actual
+integral/physical-prescription work; a refined lattice is not an exact
+replacement for the current original norm across uncovered regions.
+
+The earlier user-authorized historical Codex-to-sairmath metadata rewrite
+and one force-with-lease sync are complete: C530 is `b4cd3d40` on both main
+and origin/main, with unchanged tree `78b27178`. Other authors and existing
+worker branches were preserved, so old worker SHA ancestry requires the
+local identity mapping rather than an unreviewed merge of duplicate history.
+Future commits use sairmath. This proof checkpoint has no new push authority.
+Keep new Alexander/BFK and Section 15 proofs with their existing workers;
+preserve the unrelated main PARALLEL_WORK_SPLIT edit.
+
+### Completed predecessor C530
 
 C529 is verified on local main at 00726f6f. C530 proves the exact original
 literal-Q integrability equivalence on the ordinary bottom regular-extension

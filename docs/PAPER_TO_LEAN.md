@@ -1,5 +1,17 @@
 # Paper-to-Lean crosswalk
 
+## C531: Actual component events and normalized initial (7.8) (2026-09-17)
+
+Definition 5.14's actual component partition and whole (7.5) regular
+extensions give an exact bottom-event product and restricted-volume
+identity. Local-event L1 then supplies the signed integral product.
+The actual initial-value clause of (3.16) and probability normalization
+give first-layer literal-(7.8) integrability and its original regular
+associated bound, with the Definition-7.3 factor unchanged.
+The [eight proved endpoints](REGULAR_BOTTOM_EVENTS_C531.md) do not replace
+cross-part initial links, physical indicators, unrestricted Delta or
+positive-time source estimates. Full P5.16, P7.5 and P3.25 remain open.
+
 ## C530: Exact integrability carrier for literal (7.8) (2026-09-17)
 
 The [three proved bridges](LITERAL_INTEGRABILITY_C530.md) transport the actual
