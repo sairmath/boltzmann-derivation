@@ -26,6 +26,23 @@ SELECT2/cut-S/DOWN prefix are also available. MAINTR Option 1 now has actual
 elementary-output and B/44/four structural counts in both directions.
 The later ordered growth phase has exactly one actual 33A and no four,
 without assuming its distinguished partner is removed.
+The resumed structural batch proves the original componentwise SELECT2
+union bound with constant 200, the actual phase-(2) four count bounded by
+marks plus base rank, and zero four/44 counts for the actual MAINTRUP core.
+The complete actual MAINTRUP now has the original Four upper bound,
+zero 44 count, and original pair lower bound with constants `1/10` and
+`10^5`. Actual complete B outputs are good on the original weak cell
+through constructed source-prefix/core readers. No aggregate pair gain,
+goodness certificate or reader identity is supplied at these source wrappers.
+Growth outputs now have an exhaustive three/33A classification. A separately
+identified upper-lowest/lower-highest closure cleanup emits exactly the
+remaining number of two pieces on the original complete executor.
+`Section15WeakDegeneracy`, `Section15WeakSplitting`, `Section15WeakGoodness`
+and `Section15WeakMarksExact` construct the source weak-degeneracy profiles,
+their measurable indicator partition of the original input, derived Y1,
+and good-33B inequalities on each unmarked-base piece. They do not supply
+strong-degeneracy reduction, good-three counts, or whole-execution goodness
+merely by asserting a uniform good-output predicate.
 The exact boundaries and remaining source assembly are in the worker ledger.
 No supplied goodness predicate closes a missing argument.
 No full Proposition 15.1 or Proposition 6.3 closure is claimed by this entry.

@@ -34,6 +34,24 @@ global selection. Option 1 structural counts do not imply physical goodness.
 The existing `NoTwoOvSegments` structural exclusion is still explicit
 where required; it is not silently inferred from raw admissibility.
 
+The resumed weak-degeneracy construction adds no external premise. Its
+finite profiles inspect the original edge velocities and original atom
+times with the original epsilon-to-upsilon threshold. Profile cells are
+measurable and exhaustively partition the same Q on the actual full input
+carrier. Derived unmarked-atom and adjacent-pair separation proves local
+33B goodness. This does not imply physical realization of an arbitrary
+reader point, and no AE assertion is specialized to an arbitrary trajectory.
+The source-prefix reader transport and actual B-output location are now
+proved for the complete MAINTRUP execution. Its source theorem constructs
+the readers through the same chosen prefix and uses the original weak cell;
+it does not assume a reader or goodness certificate. Full source closure,
+general/dual execution and native-component
+good/bad accounting remain separate from this B-goodness result.
+The original MAINTRUP pair lower bound is separately derived from literal
+original cross-bond first breaks, core event shapes and a telescoping lower
+potential. It does not use the requested bound or a general Proposition
+13.13 conclusion as an assumption.
+
 Status: M0 proof-body citation audit completed for arXiv:2408.07818v3.
 This ledger records the trust boundary of the first conditional release. It
 must be revised if inspection of the original cited sources changes any source

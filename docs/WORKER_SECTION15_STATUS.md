@@ -9,6 +9,13 @@ repository gate has completed. The 105 new modules have passed individual
 strict compilation and the combined 913-declaration axiom audit. This
 checkpoint is not a fully verified release and not full Section 15 closure.
 
+Autonomous continuation: a second frozen checkpoint adds 49 Section-15
+modules. It constructs weak-degeneracy indicator cells, actual MAINTRUP
+Option-2 structural counts, the original pair lower bound and B-goodness,
+and a complete qualified growth
+execution with exact shape counts. This is still a checkpoint, not full
+Section 15 closure; its separate audit receipt appears below.
+
 This work does **not** claim that the full Section 15 chain is closed.
 The statements below distinguish proved source components, explicit external
 theory, and missing internal bridges. A declaration count is not a completion
@@ -20,7 +27,7 @@ The source is [arXiv:2408.07818v3](https://arxiv.org/abs/2408.07818v3),
 printed pages 177--187. Its PDF was downloaded and its SHA256 checked against
 [PAPER_VERSION.md](PAPER_VERSION.md):
 `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
-Pages 177, 180--181 and 184 were also rendered for visual checking of the
+Pages 150, 177, 180--181 and 184--186 were also rendered for visual checking of the
 definitions, orientation conventions, figures, exponents and constants.
 No source constant is replaced.
 
@@ -37,6 +44,20 @@ NoTwo structural hypotheses. Outside that context, the two-bond construction
 is a raw multigraph extension, not silently the original source definition.
 
 ## Source mapping: established components
+
+### Continued actual execution and support proofs
+
+| Source | Modules | Exact scope |
+|---|---|---|
+| Definition 12.16 / Definition 15.9 preamble, pp.150, 183--184 | `Cutting/Section15WeakDegeneracy`, `Section15WeakSplitting`, `Section15WeakMarksExact` | Original-edge velocity and internal-original-bond time tests; at most `(2^18)^|A|` profiles; measurable exact indicator partition of the same original input Q; derived Y1 and pointwise/uniform source-test characterizations. |
+| Definition 9.4(3c) / Proposition 15.10(2) | `Cutting/Section15WeakGoodness`, `Section15MaintrWeakGoodness*` | Derives B-goodness on actual complete MAINTRUP outputs, using each output's reader constructed through the same preprocessing, componentwise selection and core replay. The input support is the actual original weak cell. No supplied output-goodness or source-reader identity premise remains at the source wrapper. Full/NoTwo/connectedness/nonempty-upper/normalization qualifications remain explicit. |
+| Proposition 15.10(2), p.185 | `Cutting/Section15MaintrComponentCounts*`, `Section15MaintrCoreShapes*`, `Section15MaintrUpCounts*` | The actual selected union satisfies the printed constant-200 bound. Literal complete MAINTRUP outputs are elementary atom shapes, have zero 44 count, and Four count at most `|XPlusZero| + |extraMarks| + rho(A)`. Actual B outputs occur only in the core. Retained atomless residuals leave these shape counts unchanged; native empty-edge components remain a separate issue. |
+| Proposition 15.10(2), original pair lower bound (15.9), p.185 | `Cutting/Section15MaintrConnectionCounts*` | Preserves each original live cross-bond; derives the factor-two loss and printed `10^4` relaxation, genuine remaining-base component budget, first-break and lower-potential event accounting, and actual full-output pair lower bound `(connPlus - 10^5*(rho(A)+marks+card XPlusZero))/10`. The same original constants hold after including every retained atomless residual. No aggregate gain premise or missing general Section-13 theorem is postulated. |
+| Proposition 15.1 case (1), p.186 | `Cutting/Section15GrowthCutElementary*`, `Section15ClosureCut*`, `Section15GrowthExecution*` | Constructs the same original complete execution from an active initial tree and genuine closure-growth chain. Exact Four count is one; exact A-pair count is the actual chain length; recursive exact Two/Three counters are proved. Outputs are elementary, not B or 44, and the actual final remainder has zero atoms. Cleanup uses the explicitly qualified two-sided order; this is an existential sequence, not an identity with the printed mixed-lowest algorithm. Physical goodness is not inferred from A shape. |
+| Proposition 15.10(1), local charging and weak-goodness steps | `Cutting/Section15WeakCharge`, `Section15WeakGoodThree` | Actual weak marks charge to later endpoints, with a proved factor-five valence bound. Actual original singleton-three pieces satisfy the velocity or earlier-component time alternatives of (9.46), with real ends and fixed-end witnesses. These are sufficient weak subcases, not a replacement definition of all good/normal/bad molecules or a completed Option-1 gain theorem. |
+| Lemma 12.6 / Proposition 15.1, local live-path obstruction | `Cutting/Section15NonprimitivePorts` | Two distinct surviving children/parents fill the original bottom/top port fiber. Full nonprimitive-chain, strong-degeneracy, splitting and output-goodness reductions remain unproved. |
+
+### First checkpoint components
 
 | Source | Modules | Exact scope |
 |---|---|---|
@@ -147,8 +168,13 @@ theorems that can be freely postulated:
    not an independently chosen global output, derives properness, degree
    bounds, the forest, original seed coverage and central exhaustion.
    Complete actual MAINTRUP including its terminal sweeps is assembled
-   in the nonempty-upper application context. The general/dual Option-2
-   statement and quantitative/physical-goodness accounting remain internal.
+   in the nonempty-upper application context. The resumed batch additionally
+   proves the actual selected-union constant-200 bound, complete actual four
+   upper bound and zero 44 count. Actual full MAINTRUP B-goodness is proved
+   through the constructed common-source readers on the original weak cell. The
+   original pair lower bound is now also derived by reusing the existing
+   local Section-11/13 event and potential proofs. The general/dual
+   Option-2 statement and native-component good/bad accounting remain internal.
    The literal macro graph, rank, forest, degree-three seed and constant-10
    bound are proved. Directly
    using `degreeIn A` on the original ambient molecule would incorrectly
@@ -158,8 +184,15 @@ theorems that can be freely postulated:
    Definition 15.9, including Definitions 13.10/13.12 and Propositions
    13.4/13.11/13.13. They are not present as general source theorems on C524.
    Restricted two-layer toy endpoints are not interchangeable with them.
-5. Source-faithful strong/weak degeneracy splitting and associated support
-   inequalities. `ToyAllThirtyThreeGood` cannot replace the proof that a
+   The MAINTRUP pair lower bound no longer depends on postulating this
+   missing general theorem: the actual Section-15 core relation now has
+   its own first-break and potential accounting, reusing the local proofs.
+5. Strong-degeneracy splitting and complete associated support/good-count
+   accounting. The weak-degeneracy profile splitting, derived Y1 and local
+   unmarked-base 33B goodness are now constructed and strictly compiled;
+   the full MAINTRUP B-goodness bridge is also proved. This is not yet
+   whole-execution good-count accounting or the weak-good-three gain.
+   `ToyAllThirtyThreeGood` cannot replace the proof that a
    nongood `{33A}` refines into `{2}` and good `{3}`, nor the primitive-pair
    good `{44}` case.
 6. Definition 15.9 Option 2's complete MAINTRUP/MAINTRDN executions, Proposition 15.10,
@@ -236,6 +269,15 @@ function or legacy global enumeration is introduced by this worker.
 
 ## Locked-source ambiguities retained for review
 
+- Page 186 says to cut the lowest remaining atom of the mixed closure
+  `X(A)`. The generic transversal witness does not make that atom an
+  immediate two-bond activation: a lower-closure atom can have an uncut
+  parent in a later activation layer. New local cleanup results therefore
+  use lowest upper / highest lower activation, and explicitly identify
+  that order. This is a valid candidate for the existential cutting sequence
+  in Proposition 15.1, with unchanged counts, but is not advertised as an
+  identification with the literal mixed-lowest printed algorithm.
+
 - Page 186 invokes TRANSUP in the large-`X_0^+` case, whereas Definition 15.5
   and Proposition 15.6 assign that set to TRANSDN. The formal orientation
   conventions follow the actual definitions; the discrepancy is not hidden.
@@ -263,6 +305,47 @@ function or legacy global enumeration is introduced by this worker.
   as a counterexample to the complete preprocessed Section 15 context.
 
 ## Verification receipt
+
+### Autonomous continuation after the pushed checkpoint
+
+The resumed batch is not included in the frozen audit receipt below.
+Its first frozen sub-batch contains 23 new modules and 115 additional
+registered public declarations. All 23 passed individual strict compilation;
+the combined `Section15ResumedFrozenAudit115` check also completed with
+115 results and only `propext`, `Classical.choice`, and `Quot.sound`.
+Later continuation modules are not included in this receipt.
+The second checkpoint expands this freeze to 49 new modules and 234
+additional registered declarations (154 worker modules and 1147 registered
+worker declarations in total). Its combined strict audit completed and was
+rechecked by 2026-09-18 00:36 UTC: 234 expected results, 234 present, no missing or
+extra results, and no forbidden dependency; only `propext`,
+`Classical.choice`, and `Quot.sound` occur. All 49 sources also passed
+individual strict compilation. This audit does not cover later uncommitted
+continuation files. The checkpoint umbrella contains precisely the frozen
+tracked modules, not those unfinished continuation files.
+
+The resumed canonical full verification is still in its initial cold build
+(11652/11796 jobs in the last recorded progress sample) and has not reached
+a successful ten-stage completion. The new checkpoint therefore retains
+the user's explicit permission to publish audited partial work, and is not
+presented as a whole-repository verified release.
+New `Section15WeakDegeneracy` and `Section15WeakSplitting` modules have
+passed individual strict compilation. They construct at most
+`(2^18)^|A|` Boolean profiles of original same-atom distinct-edge velocity
+tests and internal original-bond time tests. Every cell is measurable,
+every reader belongs to exactly one cell, and the finite sum of actual
+indicator branches equals the same input Q. For a full molecule, the
+existing reader equivalence pulls these branches back to its original
+integrated real carrier. No physical support realization or equation
+(3.20) follows merely from this algebraic identity.
+
+`Y1` is now defined from the true tests of the selected profile rather
+than supplied as arbitrary marks. Output-location and original-reader
+transport have been proved for the complete actual MAINTRUP B outputs.
+Strong degeneracy, good-three counting,
+and the final Proposition 15.1 subcase bound remain separate obligations.
+
+### Frozen pushed checkpoint
 
 Individual strict compilations use
 `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
