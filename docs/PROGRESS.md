@@ -1,5 +1,30 @@
 # Progress log
 
+## C561: Actual intermediate source and cut free-anchor fibers (2026-09-18)
+
+Ten additive modules prove exact genuine suffix factorization and retention,
+full past/future joint transport, existing original regular source at every
+actual intermediate frontier, native single-line splitting and one-edge
+disintegration at the actual cut free anchor with all same-class fixed copies.
+All original bottoms, raw phases, real times and zero/infinite masses remain.
+77 public declarations, five private helpers, 2019 lines.
+See [scope and evidence](OV_INTERMEDIATE_SOURCE_ANCHORS_C561.md).
+Production session39996 ACTUALLY completed: lake build exit 0 in 132.134s,
+then all twelve actual-path strict checks exit 0 in 225.413s (ten sources,
+umbrella and axiom audit), on tree
+`3a01329674094d71184abfad257ea4a474e31279`.
+Strict results SHA256:
+`bbb626842047c67e440615bf413e9282bdd4e543ead559fae854a595fabbba0f`;
+environment SHA256:
+`992c1877e218cee833091a0af60c793b1bd6b9f57cef5aa09540b3ed1aafd67e`.
+Final source/registry/environment QA passed; new declarations use only the
+standard Lean axioms. Final unchanged full verification remains required
+before checkpoint and will be recorded in the commit receipt.
+The independently constructed ordered free/fixed measure identity, original
+fixed-input composition, unrestricted Delta and physical indicators remain.
+No P7.5/P8.14/Sections 1--8 closure; Section 6 depends on later estimates.
+C560 completed and pushed ab2b7f6a; final full36728 and push83522 actual0.
+
 ## C560: Constructed backward prefixes and original regular joint law (2026-09-18)
 
 Eight additive modules prove the actual full-prefix graph law at every

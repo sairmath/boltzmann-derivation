@@ -1,5 +1,31 @@
 # Statement review and freeze ledger
 
+## C561: Actual suffix, original frontier and free-anchor joint laws (2026-09-18)
+
+The [ten-source manifest](OV_INTERMEDIATE_SOURCE_ANCHORS_C561_SHA256.txt)
+freezes77public declarations and excludes five private helpers.
+Genuine changing-carrier recursion preserves all bottom/output/time labels.
+Only the SECOND prefix/future marginal is identified; actual future mass
+remains. Exact count transport and both original inverse charts recover
+the existing raw source. A combinatorial count precedes every state.
+The literal cut free anchor and same-class new fixed copies keep the
+original bond phase without independent copy volumes or external-bottom
+substitution. See [scope and evidence](OV_INTERMEDIATE_SOURCE_ANCHORS_C561.md).
+Production session39996 ACTUALLY completed: lake build exit 0 in 132.134s,
+then all twelve actual-path strict checks exit 0 in 225.413s (ten sources,
+umbrella and axiom audit), on tree
+`3a01329674094d71184abfad257ea4a474e31279`.
+Strict results SHA256:
+`bbb626842047c67e440615bf413e9282bdd4e543ead559fae854a595fabbba0f`;
+environment SHA256:
+`992c1877e218cee833091a0af60c793b1bd6b9f57cef5aa09540b3ed1aafd67e`.
+Final source/registry/environment QA passed; new declarations use only the
+standard Lean axioms. Final unchanged full verification remains required
+before checkpoint and will be recorded in the commit receipt.
+This is ALL-bottom-integrated REGULAR source disintegration, not the full
+ordered-cut/fixed-input/unrestricted-Delta or physical-indicator theorem.
+C560 final full36728 and push/readback83522 actual0; main protection unchanged.
+
 ## C560: Full actual backward-prefix graph and original raw measure (2026-09-18)
 
 The [eight-source manifest](OV_BACKWARD_PREFIX_JOINT_C560_SHA256.txt)

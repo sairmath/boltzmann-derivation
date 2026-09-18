@@ -1,5 +1,35 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C561 (2026-09-18)
+
+C560 COMPLETE and PUSHED ab2b7f6a, tree eb7908bf. Final unchanged full36728
+ACTUAL0 90.873s; safe main FF/sairmath push/readback83522 ACTUAL0.
+C561 removes the actual prefix/future and one-original-edge source bridge.
+It proves a genuine suffix's EVERY-input retention, keeps future mass,
+transports the full joint law through exact terminal count and raw charts,
+and gives the existing source jointly with its actual cut free anchor.
+All same-class new fixed copies read that same anchor. No independent
+copy volume, first-marginal preservation or fixed-input inference is made.
+Ten modules2019lines77public/fiveprivate; prior3736sources unchanged.
+See [scope and evidence](OV_INTERMEDIATE_SOURCE_ANCHORS_C561.md).
+Production session39996 ACTUALLY completed: lake build exit 0 in 132.134s,
+then all twelve actual-path strict checks exit 0 in 225.413s (ten sources,
+umbrella and axiom audit), on tree
+`3a01329674094d71184abfad257ea4a474e31279`.
+Strict results SHA256:
+`bbb626842047c67e440615bf413e9282bdd4e543ead559fae854a595fabbba0f`;
+environment SHA256:
+`992c1877e218cee833091a0af60c793b1bd6b9f57cef5aa09540b3ed1aafd67e`.
+Final source/registry/environment QA passed; new declarations use only the
+standard Lean axioms. Final unchanged full verification remains required
+before checkpoint and will be recorded in the commit receipt.
+Next prove genuine kernel composition toward the independent ordered
+free/fixed cut measure; source support or one-edge formulas do not determine
+that law. Compatibility restriction is not fixed-output disintegration.
+C595 ignored prototype targets EVERY-input intermediate-fiber readback
+directly from backward/suffix recursion, not ambient-volume AE.
+No full P7.5/P8.14/first-eight closure; BFK and12--15 externally owned.
+
 ## Latest operational frontier: C560 (2026-09-18)
 
 C559 COMPLETE and PUSHED 1fa8b4df, tree ec14c9e9; final full 53878 ACTUAL0

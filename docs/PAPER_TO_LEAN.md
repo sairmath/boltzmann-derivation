@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C561: Definition7.3 source through actual intermediate and cut anchors (2026-09-18)
+
+The [proof record](OV_INTERMEDIATE_SOURCE_ANCHORS_C561.md) proves exact
+forward suffix factorization, whole-prefix retention and constructed
+backward/future source composition. It connects the existing regular
+all-edge/time measure to every actual intermediate frontier, then to ANY
+literal original edge and the actual affected-class free-output anchor.
+All same-class new fixed copies retain that SAME anchor; arbitrary joint
+tests keep the entire original state and all times. This advances
+Definition7.3/P7.5 and Definition8.12/P8.14 (8.3)--(8.6), with complete
+printed64--67/71--74 context reviewed. The independent ordered free/fixed
+singular measure identity and original fixed-input formula remain open;
+ordinary profile identities or compatibility restrictions cannot replace
+them. No full P7.5/P8.14 or first-eight closure is claimed.
+
 ## C560: Definition 7.3 actual backward-history assembly (2026-09-18)
 
 The [proof record](OV_BACKWARD_PREFIX_JOINT_C560.md) derives exact all-line
