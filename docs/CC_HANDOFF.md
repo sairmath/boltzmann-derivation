@@ -5,7 +5,30 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C536 (2026-09-17)
+## Current operational frontier: C537 (2026-09-17)
+
+Arbitrary admissible whole initial-link factors and INDEPENDENT normalized
+labels now have a proved actual bottom-chart AE comparison. Exact regular
+event formulas transfer it to original full-real Q-L1 and lower/real
+integrals; carrier iso and complete O-deletion consumers allow arbitrary
+terminal labels/factors. Six prototypes ACTUALLY strictly passed; twenty
+public theorems,two private helpers,six additive modules. Fresh production
+build plus eight actual-path strict source/umbrella/audit checks ACTUALLY
+passed,session36265 exit0. Final unchanged full gates precede the checkpoint.
+See [scope and evidence](INITIAL_FACTOR_CHOICE_C537.md).
+The physical-prescription acceptance and general fixed-end cutting
+correspondence remain open. Retain regular-only scope,positive epsilon,
+original full-real premises,and external ownership. The latest human request
+authorizes important verified milestone pushes then continued proof work.
+C531--C536 are now actually on GitHub main df9122bd via sairmath SSH.
+Push C537 only after final gates; never include protected/temporary files.
+
+C536 is complete on local main df9122bd,tree89a2e00f,full59695 ACTUALLY
+exit0 in95.372s,logSHA256
+8d9410645d9d279d979717af65746bf52b8f86e266136262e1782fe0727fc4f7.
+Its final-index receipt is in the commit body. Do not rerun completed gates.
+
+### Completed predecessor C536
 
 Two actual complete deletion traces now have a CONSTRUCTED terminal iso
 from proved global confluence, with physical line/bottom/label coherence.

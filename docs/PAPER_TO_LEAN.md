@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C537: Whole-factor and label choice for (3.9),(7.5)--(7.8) (2026-09-17)
+
+The [twenty new theorems](INITIAL_FACTOR_CHOICE_C537.md) prove uniqueness
+of arbitrary complete initial-link values off the true finite contact
+boundaries,then AE equality under original configuration/all-bottom volume.
+Both normalized charts preserve each original unordered endpoint pair.
+Exact regular-event formulas give original-Q L1 and lower/real equality
+for independent labels and factors,not merely deterministic conventions.
+Actual iso and complete O-deletion consumers no longer require transported
+target labels/factors. Positive diameter and original full-real premises
+remain; no boundary-point equality,singular ambient-AE substitution,
+unrestricted Delta or Proposition 7.5/8.13/8.14 closure is asserted.
+
 ## C536: Actual normalization-choice invariance for (7.6)--(7.8) (2026-09-17)
 
 The [twenty new interfaces](TERMINAL_NORMALIZATION_CHOICE_C536.md) apply

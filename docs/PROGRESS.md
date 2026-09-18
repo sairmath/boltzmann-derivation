@@ -1,5 +1,24 @@
 # Progress log
 
+## C537: Independent literal factors and normalized labels (2026-09-17)
+
+Six modules prove AE uniqueness of arbitrary admissible WHOLE (3.9)
+factors under original configuration/bottom volume,including choices
+depending on configuration. Actual endpoint chart correspondence removes
+normalized-label alignment too. Exact regular-event formulas then give
+original Q-L1 equivalence and lower/real integral equality; carrier iso and
+complete O-deletion consumers allow independently chosen terminal data.
+Twenty public theorems,two excluded private helpers,no prior source changes.
+All six prototypes and fresh production build plus eight actual-path strict
+source/umbrella/audit checks ACTUALLY passed,session36265 exit0. Final
+unchanged full gates precede the checkpoint; see [scope and evidence](INITIAL_FACTOR_CHOICE_C537.md).
+C536 is complete on local main df9122bd,full59695 ACTUALLY exit0 in95.372s.
+Physical prescribed acceptance and general fixed-end cutting remain open.
+No unrestricted Delta,numbered closure or Sections 1--8 completion is claimed.
+The human authorized milestone pushes; C531--C536 are now on GitHub main
+df9122bd via sairmath SSH. Push C537 only after final gates. New Alexander/BFK
+and external-worker ownership is preserved.
+
 ## C536: Actual all-O terminal-choice independence (2026-09-17)
 
 Six modules construct the terminal iso from PROVED global confluence and

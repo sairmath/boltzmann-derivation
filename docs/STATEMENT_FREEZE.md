@@ -1,5 +1,22 @@
 # Statement review and freeze ledger
 
+## C537: Arbitrary whole-factor and actual-label invariance (2026-09-17)
+
+The [six-source manifest](INITIAL_FACTOR_CHOICE_C537_SHA256.txt) freezes
+twenty public theorems and excludes two private lowest-layer helpers.
+The [proof record](INITIAL_FACTOR_CHOICE_C537.md) fixes actual finite link
+pairs,positive epsilon,configuration-dependent admissible values,explicit
+normalized-bottom charts,original ordinary bottom volume,whole D,minus
+shifts and epsilon prefactors. Original-Q L1 and lower/real formulas use
+the exact regular-event bridge,not arbitrary singular AE substitution.
+Carrier iso/all-O consumers permit independent target labels and factors.
+All prototypes and fresh production build plus six actual source checks,
+umbrella and global audit ACTUALLY strictly passed,session36265 exit0.
+Exact source/index/compiler/command/log receipts are in the proof record;
+final unchanged full gates precede the checkpoint.
+No earlier production source changes and no unrestricted Delta,physical
+acceptance,fixed-end cutting or numbered closure are claimed.
+
 ## C536: Constructed terminal measure and complete-input coherence (2026-09-17)
 
 The [six-source manifest](TERMINAL_NORMALIZATION_CHOICE_C536_SHA256.txt)
