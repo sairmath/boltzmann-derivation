@@ -17,7 +17,7 @@ AE set using joint shared/disjoint contact nullity, not an E-only trigger
 for modified dynamics. The frozen batch has 32 modules and 159 public
 declarations, bringing the worker inventory to 461 modules and 2523
 registered declarations. Its strict aggregate passed; whole-repository
-receipts are recorded below only when obtained. Counts are not closure
+verification also passed, with the exact receipt below. Counts are not closure
 percentages. Author, committer and SSH delivery remain `ianlovecode`.
 
 There is now a PROVED internal obstruction, not just a missing bridge:
@@ -676,8 +676,22 @@ no missing or extra results, and only `propext`, `Classical.choice` and
 and tracked axiom audit. Static checks pass for 3496 umbrella modules,
 3497 trust-audited files and 7416 internal import edges. English checks
 pass for 30 project documents and links for 31 documents with 576 links.
-The production Lean source graph is frozen for the canonical gate; no
-whole-repository success is claimed until the command completes.
+The production Lean source graph remained frozen throughout the canonical
+gate. Later ignored scratch drafts were not included in its source graph.
+
+At 2026-09-18 15:31 UTC the canonical
+`LEAN_NUM_THREADS=3 bash scripts/verify.sh` was confirmed complete with
+exit 0. The receipt is `tmp/section15-twelfth-full-verification.log`:
+12152 build jobs; 3496 umbrella modules; 3497 trust-audited files; 7416
+internal import edges; 21285 permitted-axiom checks; 23438 existing blueprint
+declarations; English checks for 30 project documents; local links for 31
+documents and 576 links. The absent examples target was skipped normally,
+and generated/dependency cleanliness passed. The pre-existing nonfatal
+`/usr/local/lib` linker-directory warning did not affect the declaration
+check. This receipt covers code commit
+`a7fec1c599bccfd363d7d0dbca039d95ecfaf6c6`, whose author and committer are
+both `ianlovecode`, not any later continuation. Receipt documentation is
+separately checked before committing and pushing by the same GitHub account.
 
 ### Eleventh checkpoint freeze
 
