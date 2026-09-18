@@ -5,7 +5,21 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier: C532 (2026-09-17)
+## Current operational frontier: C533 (2026-09-17)
+
+The actual initial-link relation and original literal-(7.8) bottom weight
+now transport exactly under O-deletion, preserving both boundary choices,
+physical identities, start times and minus shifts. Actual event inclusion
+and volume domination derive source L1 from target L1 and give the actual
+literal-Q lower/real regular integral inequalities. All four prototypes
+and fresh production build/source/umbrella/audit checks ACTUALLY passed
+in session 21647. Final unchanged full gates precede the checkpoint. See
+[scope and evidence](LITERAL_O_DELETION_C533.md). Next advance actual all-O
+literal-Q iteration, cutting/fixed-end integral correspondence or the
+independent physical prescription queue. No unrestricted P8.13 is claimed.
+Keep external ownership, sairmath identity and the no-new-push boundary.
+
+### Completed predecessor C532
 
 Actual one-step regular fiber/joint domination, original full-real integral
 and L1 consumers, and actual all-O sequence domination are proved in three

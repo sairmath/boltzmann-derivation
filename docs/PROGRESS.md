@@ -1,5 +1,21 @@
 # Progress log
 
+## C533: Actual literal-Q regular deletion comparison (2026-09-17)
+
+Four new modules prove exact initial-link relation and literal bottom-weight
+transport, genuine whole-D event inclusion and restricted-volume domination,
+source literal-Q L1 from target L1, and the actual lower/real associated
+integral inequalities with the unchanged epsilon factor. This removes
+C532's remaining observable-descent obligation for the existing (7.8) input.
+Both initial-link equality branches and the printed minus shifts remain.
+Sixteen public declarations and one private helper; no prior source changes.
+See [scope and verification](LITERAL_O_DELETION_C533.md). All four prototypes
+strictly passed; fresh production build and all six actual-path strict
+source/umbrella/audit checks ACTUALLY passed in session 21647. Final
+unchanged full gates precede the local checkpoint.
+Regular-only and source-fullness boundaries remain explicit; unrestricted
+Delta, physical acceptance and full P8.13 are not claimed.
+
 ## C532: Actual O-deletion regular integral domination (2026-09-17)
 
 Three new modules prove actual raw-fiber and joint-measure domination

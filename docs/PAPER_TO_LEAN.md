@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C533: Actual (3.9)/(7.8) weights in the regular P8.13 comparison (2026-09-17)
+
+The [sixteen proved interfaces](LITERAL_O_DELETION_C533.md) preserve the
+entire initial-link relation, its actual selected value, original physical
+labels, exact start times and printed minus shifts under O-deletion.
+The literal whole-D regular event is mapped into its target event.
+Thus the ACTUAL existing (7.8) input, not an assumed-descending replacement,
+satisfies the regular lower/real associated integral comparison. Source L1
+is derived from target L1. No epsilon loss, unrestricted Delta, fixed-end
+operator or physical-indicator substitution is introduced.
+
 ## C532: Proposition 8.13 regular measure comparison (2026-09-17)
 
 The [twenty proved interfaces](O_DELETION_REGULAR_DOMINATION_C532.md) derive

@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C533: Actual literal-input O-deletion transport (2026-09-17)
+
+The [four-source manifest](LITERAL_O_DELETION_C533_SHA256.txt) freezes
+sixteen public declarations and one excluded private helper. The
+[proof record](LITERAL_O_DELETION_C533.md) fixes both initial-link boundary
+branches, the actual physical-count chart, original minus shifts,
+whole-D events, regular full-real measures and unchanged epsilon factor.
+Target factor, positivity of its lowest layer, target extension and source
+L1 are derived. The real inequality uses positive epsilon and target L1,
+never a divergent totalized integral. Full P8.13 is not asserted.
+All four prototypes and fresh production build/source/umbrella/audit checks
+ACTUALLY passed, session 21647 exit zero on strict index
+`19030e73bffefb79099e7536ace73992713bd4d4`. Exact receipts are in the proof
+record. Final unchanged full gates precede the local checkpoint.
+
 ## C532: Actual regular O-deletion domination (2026-09-17)
 
 The [three-source manifest](O_DELETION_REGULAR_DOMINATION_C532_SHA256.txt)
