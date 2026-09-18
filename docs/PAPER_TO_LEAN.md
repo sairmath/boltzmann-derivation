@@ -1,5 +1,40 @@
 # Paper-to-Lean crosswalk
 
+## C573: Definition 8.12 / Proposition 8.14 bounded native composition
+
+Nineteen additive modules, 3290 lines, 71 explicit public declarations and
+24 private helpers. For the actual terminal singleton all-C cut, with the
+original fixed ends explicitly all top, the genuine original retained-top
+kernel mapped to BOTH complete actual raw outputs equals the independently
+constructed composition of their OWN retained-top kernels. The free side
+is outer; the fixed side receives its copied top phase from the SAME free
+raw state. This holds at every supplied original fixed-top tuple, with
+arbitrary joint nonnegative tests, real epsilon, arbitrary natural dimension,
+empty carriers, zero prefixes and zero or infinite mass.
+
+See [scope and evidence](TERMINAL_NATIVE_CUT_MEASURE_C573.md).
+No source equality, support identity, fullness or positivity is assumed.
+This removes the bounded native cut-composition dependency, not general
+Proposition 8.14, unrestricted Delta, P7.5, the Section 6 estimates, Sections
+1--8 or Theorem 1. Original star/time normalization and its printed-source
+comparison are subsequent work; arbitrary cuts, O chains and mixed fixed
+ends remain separate. New Alexander/BFK and Sections 12--15 work remains
+externally owned.
+
+Production build and all 21 actual-path strict checks completed with exit
+zero on source tree `ede213f0ff289c0e1d4c3a8cfe8b071ebc5355e1`.
+Build: 209.376 seconds; strict batch: 400.760 seconds. All nineteen sources,
+the umbrella and full audit used trust zero, warnings as errors and
+explicit autoImplicit false. All 71 new public declarations use only
+standard Lean axioms; all 24 private helpers are excluded from both
+registries. Independent promotion/registration/source-preservation QA
+and root receipt/environment/axiom QA passed. Strict-results SHA256:
+`d7669f31fc366c3ff92076e09a4f0bdaa6365dbf9d0e1ec32b26191bab89ed80`.
+Final unchanged full verification is required on the stable intended index
+before commit; the durable receipt is designated
+`tmp/c573-terminal-native-cut-full-final/completion.json`.
+Queued or running gates are not treated as completed.
+
 ## C572: Terminal all-C output law, full reconstruction and native tops
 
 Locked printed64--75, with72--76 reread: Definition7.3/(7.3)--(7.4),
