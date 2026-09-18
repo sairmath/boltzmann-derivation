@@ -1,5 +1,24 @@
 # Progress log
 
+## C550: Actual incoming-bond and local singleton-first port (2026-09-18)
+
+Three additive modules construct the first atom's unique INCOMING original
+bond, prove its exact final high-to-low position, and construct its original
+top port with a free decoration. The result extends to arbitrary global A
+with singleton local intersection, and derives empty selected child bonds.
+The local chain/star identity uses that SAME incoming phase coordinate.
+14 public declarations, one private helper; all three prototypes ACTUALLY
+passed strict compilation. Full original-molecule fixed-variable assignment
+and the complete ordered operator reconstruction remain separate.
+See [scope and evidence](OV_INCOMING_ANCHOR_C550.md).
+Production build and all five actual-path strict checks ACTUALLY passed,
+session21239 exit0: build66.914s and strict batch99.020s. Source/umbrella
+logs are empty; all 14 new declarations use only standard Lean axioms.
+Independent final source review and root exact source/registry/receipt/
+environment QA passed. Final unchanged full gates remain required.
+C549 COMPLETE and pushed8c35f34e; final56491 actual0 in89.959s,
+safe mainFF/push/exact remote54737 actual0. Do not repeat finished gates.
+
 ## C549: Actual first-atom exception and selected-child consumer (2026-09-18)
 
 Three additive modules locate the no-child-bond exception at the first

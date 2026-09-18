@@ -1,5 +1,29 @@
 # CC handoff: Boltzmann formalization
 
+## Latest operational frontier: C550 (2026-09-18)
+
+C549 COMPLETE and PUSHED8c35f34e, tree820be941. Final56491 actual0
+in89.959s; safe mainFF/sairmath push/exact remote54737 actual0.
+C550 constructs the exact incoming bond at the first actual atom and its
+original top-port free decoration, then extends the proof to arbitrary A
+whose local segment intersection is {first}. It also derives the empty
+actual child-bond carrier and the same-incoming-coordinate local measure.
+14 public declarations, one private helper; all three prototypes passed.
+Production build and all five actual-path strict checks ACTUALLY passed,
+session21239 exit0: build66.914s and strict batch99.020s. All 14 new
+declarations use only standard Lean axioms; source/umbrella logs are empty.
+Independent final source review and root exact source/registry/receipt/
+environment QA passed. Final unchanged full gates remain required.
+See [scope and receipts](OV_INCOMING_ANCHOR_C550.md).
+Next prove actual indexed parent/child adjacency and the general
+Definition 8.12(3) output-edge/fixed-variable assignment. The ordered
+implementation alone excludes inherited ends and is not the actual output.
+The TOP free candidate is not yet the prescribed bottom-edge assignment:
+distinguish a C endpoint from an O endpoint with an inherited bottom end.
+Keep SAME Q, full domain, radial/flux factors, epsilon powers and exact
+ordered integration. No Proposition 8.14 or theorem closure is claimed.
+All external ownership and protected main edits remain unchanged.
+
 ## Latest operational frontier: C549 (2026-09-18)
 
 C548 COMPLETE and PUSHED d03f7e15, tree8c69ff9b. Final31123 actual0

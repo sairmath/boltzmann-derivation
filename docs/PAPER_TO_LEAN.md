@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C550: Definition 8.3 endpoint branch on original carriers (2026-09-18)
+
+The [14 proved interfaces](OV_INCOMING_ANCHOR_C550.md) expand the actual
+singleton-first branch: unique INCOMING bond, last high-to-low identity,
+original top port and free decoration, including arbitrary global A with
+local intersection {first}. Empty selected child bonds are proved directly.
+The same incoming coordinate supplies the normalized local chain/star
+identity. Complete relevant pages25--27 and64--73 were read; Figure16 and
+(8.5)--(8.6) inspected. This does NOT complete Definition8.12(3)'s prescribed
+fixed-variable assignment, actual general output carrier or full operators.
+
 ## C549: Actual selected child bonds and original (7.4) factors (2026-09-18)
 
 The [27 proved interfaces](OV_ENDPOINT_CARRIER_C549.md) locate the

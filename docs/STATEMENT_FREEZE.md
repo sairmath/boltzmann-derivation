@@ -1,5 +1,22 @@
 # Statement review and freeze ledger
 
+## C550: Exact incoming-bond and local first-atom free port (2026-09-18)
+
+The [three-source manifest](OV_INCOMING_ANCHOR_C550_SHA256.txt) freezes
+14 public declarations and excludes one private incidence helper.
+The [proof record](OV_INCOMING_ANCHOR_C550.md) retains original incoming
+bond identity, last high-to-low position, original TOP port, actual free
+decoration, arbitrary outside-segment selection and empty owned-child
+carrier. No maximality or global parent-acyclicity is newly assumed.
+All three promoted prototypes strictly passed; all 3663 prior sources are
+unchanged. The top-port candidate is not silently identified with the full
+fixed-variable assignment. Independent final source review passed.
+Production build and all five actual-path strict checks ACTUALLY passed,
+session21239 exit0: build66.914s and strict batch99.020s. All 14 declarations
+use only standard Lean axioms; source/umbrella logs are empty. Root frozen
+source, exact registration, private exclusion, command/log and environment
+QA passed. Final unchanged full gates remain required.
+
 ## C549: Actual first-atom and selected-child carriers (2026-09-18)
 
 The [three-source manifest](OV_ENDPOINT_CARRIER_C549_SHA256.txt) freezes
