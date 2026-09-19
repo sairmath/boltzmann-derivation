@@ -49354,3 +49354,32 @@ Two omitted explicit public inductive constructors, single and cons, are
 registered without proof changes. No equation-(5.14) physical operator
 realization, Proposition 5.16 or Sections 3--5 closure is claimed.
 See [integration scope and verification](SECTION5_WIRING_TAIL_C587.md).
+
+## C588: Conditional (5.59) product and covered (5.61) class factorization
+
+Definition 5.7(2b), printed p41, and the ordered decomposition (5.59), p52:
+Definition514Equation559FromDefinition57 derives a separable-input product
+from the explicitly supplied ambient component-composition law. The same
+normalized component readers and singles-first/retained-last order are used.
+The actual Penrose family's (5.14) realization and physical input separation
+remain separate; Remark 5.8 does not discharge them.
+
+Definition514CoveredOuterClassEquiv descends canonical-slot initial-link
+coverage through marked isomorphism and proves a class/independent-choice
+bijection on that subtype at every layer. The finite assembly supplies its
+inverse. Coverage is automatic away from layer one. A slot is not necessarily
+a connected component: the retained slot may contain several components.
+
+Definition514CoveredClassSumFactorization gives summability and the weighted
+class factorization in the shape of (5.61), printed pp52--54, on that covered
+subtype. It retains equation515, root-subset/single integrability, coherent
+cumulant and every-choice pointwise Penrose compatibility. It does not prove
+the full original first-layer class sum: the physical source coverage bridge
+or vanishing of uncovered contributions is not supplied. Proposition 5.18
+states an initial-cumulant bound involving pair collections in H0, not by
+itself this Lean carrier identification. No Proposition 5.16, (5.88), or
+Section 3--5 closure is claimed. Three sources have only scope comments
+corrected; 22 public declarations are registered and one private helper is
+excluded. Current-main build and all five actual-path strict checks exited
+zero; the unchanged final full-gate receipt belongs to the merge message.
+[Scope and verification](COVERED_CLASS_FACTORIZATION_C588.md).

@@ -1,5 +1,17 @@
 # Statement review and freeze ledger
 
+## C588: Covered-class factorization delivery (2026-09-18)
+
+[Manifest](COVERED_CLASS_FACTORIZATION_C588_SHA256.txt) and
+[transport](COVERED_CLASS_FACTORIZATION_C588_TRANSPORT.json) freeze three
+sources from 7c1df23f. Only comments are corrected; 22 public declarations
+are registered once in both registries and the private helper is excluded.
+All prior main sources remain unchanged. [Boundaries](COVERED_CLASS_FACTORIZATION_C588.md)
+retain h514, equation515, integrability and per-choice compatibility, and
+do not identify the covered subtype with the actual physical first-layer
+sum. Build and all five actual-path strict checks exited zero; the final
+unchanged full-gate receipt belongs to the merge message.
+
 ## C587: Two additional Section 5 modules (2026-09-18)
 
 [Manifest](SECTION5_WIRING_TAIL_C587_SHA256.txt) and

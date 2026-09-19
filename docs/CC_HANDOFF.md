@@ -1,5 +1,17 @@
 # CC handoff: Boltzmann formalization
 
+## C588: Covered-class continuation of the active worker branch (2026-09-18)
+
+C587 is verified and pushed at cfc8b85f7cbc74440edc109d75ba1c0bc81f704f.
+The worker advanced to 7c1df23f: three modules, 22 public declarations and
+one excluded private helper. [Exact scope](COVERED_CLASS_FACTORIZATION_C588.md).
+The separable product retains its operator-law premise; the all-layer
+factorization is on the canonical-slot-covered subtype, not the full
+first-layer physical sum. Source realization and pointwise compatibility
+remain open. Build and all five strict checks actually exited zero; the final
+unchanged full-gate receipt belongs to the merge message.
+Root remains integration-only; proof work and heartbeat remain paused.
+
 ## C587: Additional Section 5 wiring on the active worker branch (2026-09-18)
 
 C586 is verified and pushed at 5714b1dc50b4a75624184227f2b0303e4f105112.

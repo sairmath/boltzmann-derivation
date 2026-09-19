@@ -1,5 +1,17 @@
 # Progress log
 
+## C588: Covered carrier equivalence and conditional class factorization (2026-09-18)
+
+Reviewed worker continuation through 7c1df23f: three modules/598 original
+lines, 22 public declarations and one private helper. Scope comments clarify
+canonical slots versus connected components and preserve physical source
+coverage and actual Penrose realization as residual obligations.
+[Integration scope](COVERED_CLASS_FACTORIZATION_C588.md). Production build
+(106.249s) and all five actual-path strict checks (172.761s) exited zero.
+Root receipt/axiom and independent source/staged/document QA passed. The
+final unchanged full-gate receipt belongs to the merge message.
+No whole-section closure is claimed; external proof ownership is preserved.
+
 ## C587: Literal coproduct and proved-criterion consumers (2026-09-18)
 
 Reviewed four additional commits through 391a1645: two modules/440 original
