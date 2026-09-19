@@ -1,5 +1,32 @@
 # Progress log
 
+## C628: Actual O output source and original comparison constants (2026-09-19)
+
+C627 completed/pushed f11ebd8d after production56.350s/all5strict115.260s,
+unchanged full110.076s actual0, independent final QA and exact safe push/readback.
+The [source map](ACTUAL_O_SOURCE_ORIGINAL_CONSTANTS_C628.md) follows P9.3(1),
+printed78--79. Literal O second-output phase equality is proved under the
+actual retained singular source, not ambient AE. A measurable equality
+cutoff preserves the SAME Q lower integral and transfers its original speed
+and contact support to the incoming phase, giving both legal O-output source
+bounds with unchanged coefficients. High-speed retains finite real B;
+large-axis allows arbitrary ENNReal B. Native affine-time integration now
+retains positive kappa in the high-speed comparison. Original layered D
+supplies T=max(1,ellHi)*tau; axis<delta/2 and2max(1,T)*speed<delta derive both
+endpoint proximities, so literal9.22 forces original time separation and
+exact(3+T)*epsilon^(1-2upsilon) velocity bound with first contact derived.
+Four modules657lines7public0private passed scratch strict and independent
+full-source reviews. Production build69.148s/all6actual-path strict128.505s
+completed actual0. Root and independent receipt/compiler/standard-axiom
+QA passed with no source drift. Unchanged stable full remains required.
+[Freeze](ACTUAL_O_SOURCE_ORIGINAL_CONSTANTS_C628_SHA256.txt) and
+[transport](ACTUAL_O_SOURCE_ORIGINAL_CONSTANTS_C628_TRANSPORT.json) retain exact promotion.
+Global matching half-axis/scaled-speed case assembly, remaining small-speed
+volume/source bound, original second-clock realization, mixed-fixed cut9.26,
+physical/weak indicators, essential/Delta and fullP9.3/P9.7/Section6 remain.
+No O first-output claim, interval rescaling or independent first8 closure.
+External/protected ownership unchanged.
+
 ## C627: Original incoming and distinct-layer source bounds (2026-09-19)
 
 C626 completed/pushed ee551cba after production59.345s/all6strict133.449s,
