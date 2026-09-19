@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C595: Definition7.3 fixed parameters and Remark8.15 joint cut limit
+
+The [four-source map](NONFULL_JOINT_CUT_LIMIT_C595.md) follows the paper's
+distributional common-regularization route without a full-root restriction.
+Actual original history coordinates derive the mixed-fixed joint L1/limit;
+the all-C arbitrary-cut consumer uses exact free-outer/fixed-inner Fubini
+at each positive scale and retains both epsilon factors. The singular
+target is the existing native nonfull joint measure; it is not declared
+to have independent fixed-volume density. All scratch strict checks passed;
+production build and all six actual-path strict checks exited0; root
+receipt/axiom QA passed. Final unchanged verification remains required,
+with its actual receipt in the commit message. Pointwise native mixed-fixed,
+general C/O/physical Q/Delta and P8.14/P8.18 remain separate.
+
 ## C594: Remark8.17 specified created ends through all later actual cuts
 
 The [four-source map](SPECIFIED_CREATED_EDGE_ORIGIN_C594.md) follows a named

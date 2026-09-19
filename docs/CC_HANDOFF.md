@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## C595: Nonfull mixed-fixed joint cut limit (2026-09-19)
+
+C594 is verified/pushed83e15adb. [C595](NONFULL_JOINT_CUT_LIMIT_C595.md)
+removes C579's full-root restriction for compact JOINT tests retaining all
+original fixed parameters. Actual ambient volume/history identities derive
+joint L1 and the native nonfull regular joint limit. For arbitrary all-C
+selections, ordinary-volume AE slice L1 gives the actual ordered cut limit
+with the SAME Q/free boundary and exact two output epsilon factors. Four
+scratch strict checks passed; production build79.655s/all six strict138.324s
+completed with actual exit0. Root receipt/compiler/axiom QA passed. Final
+unchanged verification remains required, with its actual receipt in the
+commit message.
+Pointwise singular output fibers, general C/O source composition, physical
+Q/Delta and P8.14/P8.18 remain separate. External ownership is unchanged.
+
 ## C594: Specified created-end provenance without fullness (2026-09-19)
 
 C593 is verified/pushed93e193a2. [C594](SPECIFIED_CREATED_EDGE_ORIGIN_C594.md)

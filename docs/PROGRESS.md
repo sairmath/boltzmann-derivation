@@ -1,5 +1,21 @@
 # Progress log
 
+## C595: Actual cut limit without full-root restriction (2026-09-19)
+
+Four modules/543 lines/8 public declarations/one private helper establish
+the original mixed-fixed JOINT profile limit and its actual all-C
+arbitrary-selection ordered-cut consumer. All fixed parameters are tested,
+not discarded; the limit uses the independently defined native joint
+measure, not an asserted product with fixed volume. Genuine joint L1 is
+derived before ordinary-volume AE slicing and signed Fubini. Exact epsilon
+factors and whole Q remain. All exact scratch strict checks passed after
+one explicit finite-product SigmaFinite elaboration repair. Production
+build79.655s/all six actual-path strict138.324s completed with actual exit0;
+root receipt/compiler/axiom QA passed. Final unchanged verification remains
+required, with its actual receipt in the commit message.
+[Scope](NONFULL_JOINT_CUT_LIMIT_C595.md) retains
+native pointwise/general C/O/physical dependencies and all external owners.
+
 ## C594: Arbitrary actual creation nodes have specified earlier edges (2026-09-19)
 
 Four modules/622 lines/17 public declarations/one private helper remove

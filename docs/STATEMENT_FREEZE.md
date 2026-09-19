@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C595: Mixed-fixed joint approximation and actual cut limit (2026-09-19)
+
+[Four-source freeze](NONFULL_JOINT_CUT_LIMIT_C595_SHA256.txt) and
+[exact transport](NONFULL_JOINT_CUT_LIMIT_C595_TRANSPORT.json) preserve
+successful scratch proofs with only import/comment changes. Eight public
+names are registered once; the private history-volume helper is excluded.
+All scratch strict checks passed. Production build79.655s and all six
+actual-path strict checks138.324s completed with actual exit0; root
+receipt/compiler/standard-axiom QA passed. Final unchanged verification
+remains required, with its actual receipt in the commit message.
+[Scope](NONFULL_JOINT_CUT_LIMIT_C595.md) retains every fixed coordinate,
+the same compact joint Q, actual free/fixed carriers and boundary, complete
+times, real dilations and epsilon exponents. Ordinary fixed-volume slicing
+does not assert singular-marginal AE or pointwise native composition.
+
 ## C594: Literal specified creation events and terminal readbacks (2026-09-19)
 
 [Four-source freeze](SPECIFIED_CREATED_EDGE_ORIGIN_C594_SHA256.txt) and
