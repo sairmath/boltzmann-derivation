@@ -41569,6 +41569,35 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 319: the (5.59) certificate and (5.60) follow from Definition 5.7(2b) (2026-09-18)
+
+Locked source: Definition 5.7(2b) and Remark 5.8, printed page 41; Part 2 of
+the proof of Proposition 5.16, equations (5.58)-(5.60), printed page 52.
+
+`Definition514CanonicalMarkedEquation559Certificate` is the pointwise product
+law that the already proved equation-(5.60) integral factorization consumes.
+It was an explicit hypothesis whose module comment said "neither cumulant
+symmetry nor the class-average algebra implies it".  That is correct, and the
+paper does not derive it from either: it derives it from the postulated
+disconnected-union property (5.14).
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Surjectivity of the canonical assembly | `definition514CanonicalMarkedAssembleAmbient_surjective` (`Definition514Equation559CertificateFromDefinition57.lean`) | Every configuration is an assembled one, so a pointwise identity at assembled points is an identity of functions. |
+| Reader agreement | `definition514ComponentConfigurationAt_canonicalMarkedAssembleAmbient` | The lifted-operator component reader and the canonical component assembly agree on the canonical ambient assembly. |
+| **The (5.42) input is the component product** | `definition514MarkedEquation542Input_eq_liftedComponentMultiplierProduct` | Function-level form of the already proved pointwise input factorization. |
+| The component operators | `definition514CanonicalMarkedComponentPenroseOperator`, `Definition514CanonicalMarkedPenroseIsComponentComposition` | Definition 5.7(2b) stated at the canonical marked decomposition. |
+| **The (5.59) certificate** | `definition514CanonicalMarkedEquation559Certificate_of_penroseIsComponentComposition` | The pointwise product law, from the disconnected-union property alone. |
+| **Equation (5.60)** | `definition514CanonicalMarkedEquation560_of_penroseIsComponentComposition` | With componentwise integrability, the ambient nonroot integral factors over the component product carrier, and the ambient integrand is integrable. |
+
+So the chain Definition 5.7(2b) implies (5.59) implies (5.60) is closed.  The
+only Penrose input is the property the paper postulates and says it will use;
+Remark 5.8 is explicit that the construction (5.29) "is never used in the rest
+of this paper".
+
+Not claimed: no Penrose family is constructed, (5.12), (5.13) and (5.15) are
+not proved here, and neither (5.61) nor Proposition 5.16 is asserted.
+
 ## CYCLE 318: equation (5.61) at every layer, on link-covered classes (2026-09-18)
 
 Locked source: Proposition 5.16, equations (5.61)-(5.69), printed pages 52-54;
