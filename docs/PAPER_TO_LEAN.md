@@ -1,5 +1,30 @@
 # Paper-to-Lean crosswalk
 
+## C627: Original incoming and distinct-layer source bounds (2026-09-19)
+
+C626 completed/pushed ee551cba after production59.345s/all6strict133.449s,
+unchanged full116.144s actual0, independent final QA and safe exact push/readback.
+The [source map](ACTUAL_INCOMING_LAYER_SOURCES_C627.md) follows P9.3(1), printed78--79.
+The SAME original measurable Q now has incoming j=2 weighted-source bounds
+for both C and O in the high-relative-speed and support-only large-axis
+branches. Actual bottom/time readbacks preserve every fixed tuple, incoming
+flux, epsilon factor and sphere mass. The high-speed time/normal swap uses
+only a proved jointly measurable actual weight; no existential-event
+measurability is assumed. The large-axis bound even retains arbitrary
+ENNReal B. A separate original incidence and its time-domain short-gap
+witness give the exact one-sided width delta, hence normalized norm bound,
+raw source L1 and signed bound for the SAME local source. Local one-atom
+and original two-atom carriers are never identified.
+Three modules643lines3public2private passed scratch strict and independent
+full-source reviews. Production build56.350s and all5actual-path strict
+checks115.260s completed actual0. Root exact receipt/compiler/axiom QA
+passed without source drift. Unchanged stable full remains required.
+[Freeze](ACTUAL_INCOMING_LAYER_SOURCES_C627_SHA256.txt) and
+[transport](ACTUAL_INCOMING_LAYER_SOURCES_C627_TRANSPORT.json) preserve exact promotion.
+Original second-clock reconstruction, mixed-fixed cutlaw9.26, remaining
+small-relative-speed and legal O-output assembly, physical/weak indicators,
+essential-supremum/Delta and fullP9.3/P9.7/Section6 remain open.
+
 ## C626: Actual contact high-relative-speed time and source bounds (2026-09-19)
 
 C625 completed/pushed ca40fcb9 after production82.774s/all8strict156.369s,
