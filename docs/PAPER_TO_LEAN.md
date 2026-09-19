@@ -41569,6 +41569,39 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 316: the equation-(5.88) candidate frontier loses its recollision condition (2026-09-18)
+
+Locked source: the gluing correspondence following equation (5.88), printed
+pages 57-58; Definition 3.20(1a), printed page 31.
+
+`equation588Candidate_exactIsFRepresentative_iff` reduces the corrected
+regular representative predicate of the equation-(5.88) candidate to three
+conditions: the positive-layer root cardinality caps, the first piece's bottom
+initial-link forest, and all candidate cluster recollision caps.  The third is
+already a theorem, `equation588Candidate_exactLayerClusterRecollisionNumber_le`,
+proved with no hypothesis by transporting each candidate cluster to the
+selected piece cluster it comes from and reading that piece's own Definition-5.7
+recollision cap; the frontier module simply does not import it.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Clause (1a) of the candidate | `equation588Candidate_allExactClauseA_iff_rootCaps` (`Equation588CandidateFrontierReduced.lean`) | Equivalent to the positive-layer root cardinality caps alone. |
+| **The frontier with two conditions** | `equation588Candidate_exactIsFRepresentative_iff_rootCaps_and_forest`, `equation588Candidate_exactIsFRepresentative_of_rootCaps_and_forest` | The candidate is a corrected regular representative exactly when the root caps hold and the first piece's bottom initial-link graph is a forest. |
+
+Both remaining conditions are properties the equation-(5.87) index set has to
+supply, not properties of a piece:
+`Definition57ExactCommonRepresentativeConditionsAtRoot` contains neither a root
+cardinality cap nor an initial-link forest clause, and
+`Equation588ExactRegularPregluingData` adds only the first piece's initial-link
+label support.  Recorded here so that the two are not searched for inside the
+piece data again.
+
+This is not equation (5.88).  In particular it says nothing about injectivity
+of the gluing map, which `Equation588LiteralSourceNoninjectivity` refutes
+unconditionally on the literal domain
+(`exists_equation588LiteralSource_sameOutput_differentPieceClass`), nor about
+the weighted summation identity that (5.88) actually asserts.
+
 ## CYCLE 315: finite fixed-root fibers for all five Definition-3.20 families (2026-09-18)
 
 Locked source: Definition 3.20(1)-(4) and equation (3.7), printed pages
