@@ -1,5 +1,20 @@
 # Progress log
 
+## C606: Perpendicular volume on the original C source (2026-09-19)
+
+The [milestone](CROSS_VELOCITY_GAIN_C606.md) follows (9.21) by rotating
+integrated v2 into an exact coordinate box, retaining arbitrary fixed v1.
+Its center-independent volume is proved, then original C pair{1,4}
+readbacks give actual L1 and signed norm bounds. Original D/all-edge Q
+remain in the d>=2 real-log consumer; no fixed-speed or source premise
+is added. Three modules711lines/4public/5private passed scratch strict
+17.056s/17.311s/16.017s. C811's two local elaboration failures were repaired;
+statements unchanged. Root and independent source reviews passed;
+production build72.921s/all five strict110.291s exited0, with root receipt/
+compiler/axiom QA. Unchanged final verification remains required, with
+actual receipt in the checkpoint message. C605 completed/pushed6c4353ac
+with unchanged full113.600s actual0. No whole proposition/chapter closure.
+
 ## C605: Incoming relative speed on the original source (2026-09-19)
 
 The [milestone](INCOMING_VELOCITY_GAIN_C605.md) follows literal incoming

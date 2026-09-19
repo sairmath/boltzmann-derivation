@@ -1,5 +1,21 @@
 # Paper-to-Lean crosswalk
 
+## C606: Proposition9.2 perpendicular case (9.21), C pair{1,4}
+
+The [source map](CROSS_VELOCITY_GAIN_C606.md) follows complete pp75--78:
+rotate integrated velocity, keep translated transverse box centers, prove
+the exact finite-volume bound, and apply it to the actual original source.
+Pointwise incoming speeds on nonzero-Q support give flux<=2R; the original
+positive normal and C partner output identify the literal cross gap.
+Original D/all-edge Q and real tau are preserved through L1/signed bounds
+and the epsilon^upsilon log consumer at fixed d/tau. Scratch checks actual0
+17.056s/17.311s/16.017s and source reviews passed. Production build72.921s/
+all five strict110.291s exited0; root receipt/compiler/axiom QA passed.
+Unchanged final verification remains required, with actual receipt in the
+checkpoint message.
+Other pairs/tube/physical/Delta/native/P9.7/Section6 are not inferred.
+C605 completed/pushed6c4353ac with unchanged final113.600s actual0.
+
 ## C605: Proposition9.2 incoming pair{1,2} velocity case
 
 The [source map](INCOMING_VELOCITY_GAIN_C605.md) follows complete pp75--78:

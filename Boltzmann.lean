@@ -62,6 +62,7 @@ import Boltzmann.Estimates.AEWeightedCollisionFactors
 import Boltzmann.Estimates.AEWeightedCollisionTransport
 import Boltzmann.Estimates.ActualBoundedTestDuhamel
 import Boltzmann.Estimates.ActualCharacteristicL1Continuity
+import Boltzmann.Estimates.ActualCrossVelocityLogGain
 import Boltzmann.Estimates.ActualEmptyOriginalSupportLogBound
 import Boltzmann.Estimates.ActualEmptyWeightedLogGain
 import Boltzmann.Estimates.ActualFirstSerialVelocityLogGain
@@ -1651,6 +1652,7 @@ import Boltzmann.HardSphere.PenroseClasses
 import Boltzmann.HardSphere.PenroseMolecules
 import Boltzmann.HardSphere.PenroseOperatorBridge
 import Boltzmann.HardSphere.PenroseOperatorRegrouping
+import Boltzmann.HardSphere.PerpendicularVelocityVolume
 import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
 import Boltzmann.HardSphere.PhysicalCollisionWordActualStructure
 import Boltzmann.HardSphere.PhysicalOwnerAllowedPrimeCarrier
@@ -3724,6 +3726,7 @@ import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
 import Boltzmann.Molecule.Definition91ActualTwoFixedBottomEvaluation
 import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
 import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+import Boltzmann.Molecule.Definition92ActualCrossVelocityBound
 import Boltzmann.Molecule.Definition92ActualEmptyWeightedBound
 import Boltzmann.Molecule.Definition92ActualFirstSerialVelocityBound
 import Boltzmann.Molecule.Definition92ActualIncomingVelocityBound

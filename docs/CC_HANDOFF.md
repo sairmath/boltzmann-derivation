@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## C606: Actual C cross-pair perpendicular gain (2026-09-19)
+
+C605 is verified/pushed6c4353ac: production58.203s/all4strict94.979s,
+unchanged final113.600s actual0, independent finalQA and safe push/readback.
+The [next three modules](CROSS_VELOCITY_GAIN_C606.md) prove the rotated
+perpendicular cylinder volume for arbitrary fixed velocity, connect it to
+the original C pair{1,4} source, derive raw L1, then preserve original D/
+all-edge Q in the real-log consumer. BOTH original nonzero-Q speed supports
+give flux<=2R, not delta. For d>=2 the gain is epsilon^upsilon with real
+log exponent2Cv, then2Cv+1 after fixed-d/tau coefficient absorption.
+Scratch strict17.056s/17.311s/16.017s actual0; source-local elaboration
+failures were repaired without statement changes. Production build72.921s/
+all5strict110.291s exited0; root receipt/compiler/axiom QA passed. Unchanged
+final verification remains required, with receipt in the checkpoint message.
+Other pairs/geometry/physical/Delta/native/P9.7/Section6 remain separate.
+
 ## C605: Actual incoming pair velocity gain (2026-09-19)
 
 C604 is verified/pushed2af92d15: production58.296s/all4strict94.325s,

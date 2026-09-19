@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C606: Exact cylinder volume and original cross pair (2026-09-19)
+
+[Scope](CROSS_VELOCITY_GAIN_C606.md), [freeze](CROSS_VELOCITY_GAIN_C606_SHA256.txt)
+and [transport](CROSS_VELOCITY_GAIN_C606_TRANSPORT.json) retain exact scratch
+proofs with import/status-comment substitutions only. Four public names are
+registered once; five private helpers excluded. Arbitrary fixed tuple,
+original Q/D, actual C pair14, unnormalized sphere and real log powers
+remain. Dimension>=2 is explicit at the gain consumer, not hidden by a
+coordinate choice. No old proof source changes. Scratch strict and root/
+independent source review passed; local integral tactic repairs changed
+no statement. Production build72.921s/all five strict110.291s exited0;
+root receipt/compiler/axiom QA passed. Unchanged final verification remains
+required, with actual receipt in the checkpoint message. C605 is verified/pushed6c4353ac
+with unchanged full113.600s actual0 and independent finalQA.
+
 ## C605: Actual incoming pair and exact real-power gain (2026-09-19)
 
 [Scope](INCOMING_VELOCITY_GAIN_C605.md), [freeze](INCOMING_VELOCITY_GAIN_C605_SHA256.txt)
