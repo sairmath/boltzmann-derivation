@@ -41569,6 +41569,31 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 341: the (5.29) output and the (5.42) integrand are integrable when the transports preserve `L^1` (2026-09-19)
+
+Locked source: Definition 3.22 and equation (3.4), printed pages 27 and 32;
+Proposition 4.5(4), printed page 35; Proposition 5.10 and equation (5.29),
+printed pages 43-44; equation (5.42), printed page 50.
+
+The marked (5.61) chain's integrability premise (CYCLE 329, in its
+almost-everywhere form) follows from joint integrability of the (5.42)
+integrand.  In the factorized form (5.29) the operator is the associated
+transport of a bounded measurable multiple of its input, so the output is
+integrable when the input is and the associated transport preserves `L^1`,
+which is Proposition 4.5(4) for the molecule's prescribed dynamics.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Proposition 4.5(4) for the associated transport | `Definition57AssociatedTransportRealization.PreservesL1`, `.integrable_transportOperator`, `.integral_transportOperator`, `.preservesL1_of_piecewise` (`ExactPenroseEquation529SubdomainL1.lean`) | Equation (4.4) for the prescribed dynamics of one molecule; supplied by a Liouville decomposition of that flow (CYCLE 335). |
+| Bounded measurable multipliers | `Definition510Equation529SubdomainCarrierExactPresentation.BoundedMeasurableMultipliers`, `.integrable_multiplied`, `.integrable_artificialPenroseOperator` | The (5.29) output of an integrable input is integrable. |
+| The certified (5.10) factors lie in `[0, 1]` | `definition57ExactEquation510AmbientFactor_nonneg`, `_le_one`, `Definition510Equation529SubdomainCarrierExactFactorFamily.multiplier_nonneg`, `.multiplier_le_one`, `.measurable_multiplier`, `definition510Equation529SubdomainFactorizedPresentation_ofUniform_boundedMeasurableMultipliers` | Products of indicators; measurability of the factors is the remaining hypothesis. |
+| **The (5.29) output is integrable** | `definition510Equation529SubdomainFactorizedPresentation_ofUniform_integrable` | For the factorized uniform presentation. |
+| **The (5.42) integrand is integrable, and the premise holds** | `definition514MarkedEquation542FullIntegrand_integrable_ofFullBounded`, `definition514MarkedEquation542IntegrableAE_ofFullBounded` | For a full bounded marked molecule with the actual full-bounded (5.29) operator, from integrability of the tensor input `f^A ⊗ E_H`. |
+
+Not done: measurability of the certified (5.10) factors (a property of the
+truncated dynamics), integrability of the tensor input from `f^A ∈ L^1` and
+`E_H ∈ L^1`, and the Liouville decomposition of the prescribed flows.
+
 ## CYCLE 340: the (5.42) weight naturality from one instance of (5.15), fed by the full bounded domain (2026-09-19)
 
 Locked source: Definition 5.7(2c) and equation (5.15), printed page 41;
