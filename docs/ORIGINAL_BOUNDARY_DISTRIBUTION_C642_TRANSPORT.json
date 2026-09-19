@@ -1,0 +1,148 @@
+{
+  "base": "1aa84b0d48598b72fe01e7a2e07a9c94f7c3d28f",
+  "inventory": {
+    "modules": 4,
+    "publics": 4,
+    "privates": 0,
+    "lines": 842
+  },
+  "transform": "Exact scratch import/status promotion, unchanged proofs and namespaces. Preserve original same-Q support and epsilon threshold. Prove native ALL-fixed output essential bound, original absQ-weighted marginal domination, finite-pointwise-B homogeneity, and canonical common-scale literal profile convergence with native boundary L1-test gain. Actual source/test integrability and canonical profile witnesses are derived. All fixed ends/clocks/native volumes/original prefactor remain. No ambient-AE input restriction or every-fiber/source-law premise. Physical indicators, other approximation regimes/orientations/cases and full Section6 remain open.",
+  "sources": [
+    {
+      "source": "tmp/C994OrientedActualOriginalLogEssentialBound.lean",
+      "target": "Boltzmann/Estimates/OrientedActualOriginalLogEssentialBound.lean",
+      "source_sha256": "a519a6ea1ea4110aae209497db44652e628824a3fcc3b2cb2e3cefc919da7f1a",
+      "sha256": "906da0dca670b6a0f3b0e914db2f59c794933ba62a56f0e41f854254e1b57894",
+      "lines": 194,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualOriginalLogEssentialBound.measurable_and_eLpNorm_top_normalizedIntegral_le_original_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C994OrientedActualOriginalLogEssentialBound.lean",
+        "source_sha256": "a519a6ea1ea4110aae209497db44652e628824a3fcc3b2cb2e3cefc919da7f1a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C994OrientedActualOriginalLogEssentialBound.olean",
+          "tmp/C994OrientedActualOriginalLogEssentialBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.033,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c642-original-log-marginal-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C995OrientedActualOriginalLogMarginalDomination.lean",
+      "target": "Boltzmann/Estimates/OrientedActualOriginalLogMarginalDomination.lean",
+      "source_sha256": "23bebb24fbc17128047293066e2a146c8b5d08e31932c2b37df1cb54a2816be6",
+      "sha256": "54b35fd60a0298eebf52fe3ff2f791fc6c83333909586bfca841c63b851d6765",
+      "lines": 214,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualOriginalLogMarginalDomination.normalized_weighted_joint_fixed_le_volume"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C995OrientedActualOriginalLogMarginalDomination.lean",
+        "source_sha256": "23bebb24fbc17128047293066e2a146c8b5d08e31932c2b37df1cb54a2816be6",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C995OrientedActualOriginalLogMarginalDomination.olean",
+          "tmp/C995OrientedActualOriginalLogMarginalDomination.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.663,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c642-original-log-marginal-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C996OrientedActualOriginalBoundedLogGain.lean",
+      "target": "Boltzmann/Estimates/OrientedActualOriginalBoundedLogGain.lean",
+      "source_sha256": "408e2848af9823798b353c7ccf933608cc8bde457a8fa18fc8392c072d46586a",
+      "sha256": "18497e02cbc18760037b05688091270f46e9a015be8e881156e5c880a3e308ab",
+      "lines": 211,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualOriginalBoundedLogGain.integrable_and_abs_normalizedIntegral_le_original_bounded_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C996OrientedActualOriginalBoundedLogGain.lean",
+        "source_sha256": "408e2848af9823798b353c7ccf933608cc8bde457a8fa18fc8392c072d46586a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C996OrientedActualOriginalBoundedLogGain.olean",
+          "tmp/C996OrientedActualOriginalBoundedLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.023,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c642-bounded-log-gain-scratch-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C997OrientedOriginalBoundaryDistributionLogGain.lean",
+      "target": "Boltzmann/Estimates/OrientedOriginalBoundaryDistributionLogGain.lean",
+      "source_sha256": "fe4eb9b11bf90923cc31fca5e60bc834166d3bdfb0569c47ff12d1dd46da1a3d",
+      "sha256": "d0439e143f006c8e43a2022d361db7fe231c79129415bf0c6e6a56fbfd7ad01e",
+      "lines": 223,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedOriginalBoundaryDistributionLogGain.tendsto_normalized_profile_and_abs_boundary_test_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C997OrientedOriginalBoundaryDistributionLogGain.lean",
+        "source_sha256": "fe4eb9b11bf90923cc31fca5e60bc834166d3bdfb0569c47ff12d1dd46da1a3d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C997OrientedOriginalBoundaryDistributionLogGain.olean",
+          "tmp/C997OrientedOriginalBoundaryDistributionLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.323,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c642-boundary-distribution-scratch-retry/results.json"
+      }
+    }
+  ]
+}

@@ -1,5 +1,37 @@
 # Statement review and freeze ledger
 
+## C642: Original fixed-boundary distributional logarithmic gain (2026-09-19)
+
+C641 completed/pushed1aa84b0d after build83.022s/all6strict141.666s,
+unchanged full118.471s actual0 and all QA/safeFF/sairmath push/readback.
+Full log3b854b7ffe0df5836b0d61d902185a017f1795f5c5b0c68ddb8a91d87945382c.
+The [source map](ORIGINAL_BOUNDARY_DISTRIBUTION_C642.md) follows locked
+Definition7.3(4) and P9.3(1), literal(9.22), oriented j=2. It proves native
+ALL-fixed output measurability/L-infinity, original absQ-weighted fixed
+marginal domination, and finite pointwise B homogeneity with genuine L1.
+Canonical common-scale literal residual profiles tested against compact
+continuous Q and boundary phi converge to the original regular-source
+integral; its absolute value is bounded by the logarithmic gain times
+native boundary integral abs(phi). Source/test integrability and actual
+unit-mass profile witnesses are derived, not extra inputs. No every-fixed-
+fiber/source-law or limit-exchange premise; original clocks, all fixed
+ends, associated factor and SAME-Q support remain. Input support/bounds
+are pointwise, not an ambient-AE restriction to a singular source.
+Four modules842lines4public0private; final-hash scratch strict and root/
+independent full-source review PASS. C996/C997 proof-only elaboration/API
+repairs preserve statements; failed initial receipts are retained.
+Production61585 completed actual0: build66.007s and all6 actual-path
+strict checks134.735s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAec86419972508f7c6dcfa8abaad043b522a3a0900a5c3b86a2f5312cd994c16f.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_BOUNDARY_DISTRIBUTION_C642_SHA256.txt) and
+[transport](ORIGINAL_BOUNDARY_DISTRIBUTION_C642_TRANSPORT.json) retain exact promotion.
+Discontinuous/noncompact approximation passages, physical prescribed
+indicator, other regularization rates/orientations/cases and fullP9.3/
+P9.7/Section6 remain open. No independent first-eight closure.
+External ownership and protected main edit are unchanged.
+
 ## C641: Original-support uniform logarithmic gain (2026-09-19)
 
 C640 completed/pushed abba1ec1 after build117.136s/all9strict197.016s,
