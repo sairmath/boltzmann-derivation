@@ -1,0 +1,159 @@
+{
+  "base": "e31038184989b8f9b37107deff6e8a95ca97d91e",
+  "transform": "Exact scratch import substitutions and status comments only; no declaration or proof changes.",
+  "sources": [
+    {
+      "source": "tmp/C795ActualEmptyEndBound.lean",
+      "target": "Boltzmann/Molecule/Definition91ActualEmptyEndBound.lean",
+      "source_sha256": "17c32674b8a1fed7c4742669c45dfd5441a04b9d7a37b4d504897d3920613e99",
+      "sha256": "43bab73fb58d41c008211022b885aebf7ab8c61deffd7004aa676d5fa8f0760e",
+      "lines": 173,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualEmptyEndBound.integrable_and_abs_associatedIntegral_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C795ActualEmptyEndBound.lean",
+        "source_sha256": "17c32674b8a1fed7c4742669c45dfd5441a04b9d7a37b4d504897d3920613e99",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C795ActualEmptyEndBound.olean",
+          "tmp/C795ActualEmptyEndBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.515,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c601-source-support-retry5/results.json"
+      }
+    },
+    {
+      "source": "tmp/C796ActualFullOneAtomBound.lean",
+      "target": "Boltzmann/Molecule/Definition91ActualFullOneAtomBound.lean",
+      "source_sha256": "5da162d986fb1ea111fc6cc9b13224ee1284f950f8ae457caae1b03e01ad83e3",
+      "sha256": "fb9087f6d7b024b74a666277244214830642b6bb5c18aad0efc2668fefafbeb2",
+      "lines": 292,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullOneAtomBound.fullRegularAssociated_bound_of_original_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFullOneAtomBound.lintegral_const_if",
+          "Boltzmann.Molecule.ActualFullOneAtomBound.lintegral_if_mem_const",
+          "Boltzmann.Molecule.ActualFullOneAtomBound.negative_flux_le_speed_sum"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C796ActualFullOneAtomBound.lean",
+        "source_sha256": "5da162d986fb1ea111fc6cc9b13224ee1284f950f8ae457caae1b03e01ad83e3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C796ActualFullOneAtomBound.olean",
+          "tmp/C796ActualFullOneAtomBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.862,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c601-full-bound-layer-repair/results.json"
+      }
+    },
+    {
+      "source": "tmp/C797ActualEmptyEndAmbientMeasure.lean",
+      "target": "Boltzmann/Molecule/Definition91ActualEmptyEndAmbientMeasure.lean",
+      "source_sha256": "c797c1280ab3560ae9b05704647d1ac21266ea6d2a131eda67b6545577786d02",
+      "sha256": "564845426e8e3dec7b71badf819cc6cc897f9a42d3e3279d90331c4daecd74ef",
+      "lines": 93,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualEmptyEndAmbientMeasure.fullRegularAssociatedMeasure_eq_ambient"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C797ActualEmptyEndAmbientMeasure.lean",
+        "source_sha256": "c797c1280ab3560ae9b05704647d1ac21266ea6d2a131eda67b6545577786d02",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C797ActualEmptyEndAmbientMeasure.olean",
+          "tmp/C797ActualEmptyEndAmbientMeasure.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.298,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c601-empty-ambient-bound-retry2/results.json"
+      }
+    },
+    {
+      "source": "tmp/C798ActualEmptyEndEssentialBound.lean",
+      "target": "Boltzmann/Molecule/Definition91ActualEmptyEndEssentialBound.lean",
+      "source_sha256": "5a2f33c1371a7e83c977b4231dd0387afe08594bd0f1a909a06585e7bedf7935",
+      "sha256": "f1aa9c38c1c07e96374fc0bf1487391799cd90b2d845cdb45e78770f9044523a",
+      "lines": 121,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualEmptyEndEssentialBound.integrable_and_abs_associatedIntegral_le_of_ambient_ae"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C798ActualEmptyEndEssentialBound.lean",
+        "source_sha256": "5a2f33c1371a7e83c977b4231dd0387afe08594bd0f1a909a06585e7bedf7935",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C798ActualEmptyEndEssentialBound.olean",
+          "tmp/C798ActualEmptyEndEssentialBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.042,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c601-full-essential-retry8/results.json"
+      }
+    }
+  ],
+  "comment_only_correction": {
+    "target": "Boltzmann/Molecule/Definition91ActualEmptyEndSource.lean",
+    "old_sha256": "f909913b38479b6e0f1fafdd262aeac875eae1696af15d4b0c4b024b39ba691a",
+    "sha256": "2bbdc0259ec23a2405901353d6b95a760362d0ff9ca74c158562eb1702aa3f35",
+    "old": "scheduled source is the image of one PhasePoint volume, not a unit mass.",
+    "new": "scheduled source is the image of one PhasePoint volume, without an assumed unit-mass normalization.",
+    "reason": "The d=0 phase volume may have unit mass; no assumed normalization is used."
+  },
+  "pre_final_gate_failure": {
+    "directory": "tmp/c601-actual-source-support-full-final",
+    "actual_exit": 1,
+    "seconds": 25.699,
+    "cause": "Gate4 rejected Molecule importing higher-layer Estimates.GaussianCollisionMoment.",
+    "repair": "Remove that import; prove the unchanged private speed bound directly by Cauchy-Schwarz, norm of the collision normal, and norm_sub_le. Public statements unchanged; project gate unchanged."
+  }
+}

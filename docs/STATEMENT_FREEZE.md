@@ -1,5 +1,26 @@
 # Statement review and freeze ledger
 
+## C601: Supported actual-source norm and signed bounds (2026-09-19)
+
+[Scope](ACTUAL_SOURCE_SUPPORT_C601.md) preserves original literal readers,
+Q, measure, closed supports, scalar and unnormalized sphere. Actual-source
+L1 is a conclusion. Empty-source ambient equality is separately proved and
+used only for its own AE consumer; no ambient-AE collision transfer is added.
+Four public names are registered exactly once; three private helpers are
+excluded. [Exact scratch transport](ACTUAL_SOURCE_SUPPORT_C601_TRANSPORT.json)
+and [current freeze](ACTUAL_SOURCE_SUPPORT_C601_SHA256.txt) explicitly record
+the comment-only d=0 correction. Scratch strict, independent full-source/
+delta/receipt/staged QA passed. Initial production75.527s/all seven strict
+149.144s exited0; final check25.699s exited1 on a higher-layer import.
+The refreshed freeze/transport records its removal and direct private flux
+proof, unchanged public statements, and repaired scratch21.862s exit0.
+The unchanged layer checker passed. Repaired production build39.984s/all
+seven strict137.818s exited0; root receipt/compiler/axiom QA passed. Final
+unchanged verification remains required; actual final receipt in the commit,
+no gate weakening.
+C600 already completed full verification112.652s actual0 and was pushed
+e3103818; its prior hashes and commit evidence remain historical and intact.
+
 ## C600: Literal full-one-atom and empty-end original sources (2026-09-19)
 
 [Scope](ACTUAL_FULL_EMPTY_SOURCE_C600.md) keeps actual bottom/edge carriers,

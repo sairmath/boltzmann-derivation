@@ -1,5 +1,25 @@
 # Paper-to-Lean crosswalk
 
+## C601: Proposition9.1(3)/(4) finite-support estimate step
+
+The [source map](ACTUAL_SOURCE_SUPPORT_C601.md) follows the complete proof
+on printed pages75--77: read the original support in angular variables,
+bound negative flux by the incoming speed sum, and integrate finite box
+volumes. Empty-end integration uses its literal phase coordinate. Actual
+unscaled-source L1 is proved before using the signed functional. The exact
+empty-source ambient comparison supplies a valid AE variant for that case
+only. Real log-power substitution and original-D support projection remain
+next steps, not inferred chapter closure. All four exact scratch sources
+and independent source/delta/receipt/staged QA passed. Initial production
+and seven strict checks exited0, but final import-layer gate rejected a
+higher-layer Gaussian dependency. The same private flux bound is now proved
+directly by Cauchy-Schwarz; repaired scratch21.862s and unchanged layer check
+passed, public statements unchanged. Repaired production build39.984s/all
+seven strict137.818s exited0; root receipt/compiler/axiom QA passed. Final
+unchanged verification remains required, with actual final receipt in the
+checkpoint commit message.
+C600's unchanged final112.652s actual0 and main push e3103818 are complete.
+
 ## C600: Proposition9.1(3)/(4), original (9.6)/(9.8) sources
 
 The [source map](ACTUAL_FULL_EMPTY_SOURCE_C600.md) follows printed pages75--77:

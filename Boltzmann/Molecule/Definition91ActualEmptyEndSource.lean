@@ -6,7 +6,7 @@ import Boltzmann.Molecule.Definition73FullRegularAssociatedIntegral
 Locked source: arXiv:2408.07818v3, Proposition 9.1(4),
 equation (9.8), printed pages 75--77, using Definition 7.3 (7.6).
 The actual original edge carrier has one empty end and no atoms. Its raw
-scheduled source is the image of one PhasePoint volume, not a unit mass.
+scheduled source is the image of one PhasePoint volume, without an assumed unit-mass normalization.
 The original star/time observable is retained through the existing exact
 full associated chart. Fullness and the one-star normalization are derived.
 No event time, flux, sphere, support bound, or extra source-law premise is

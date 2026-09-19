@@ -1,5 +1,26 @@
 # CC handoff: Boltzmann formalization
 
+## C601: Actual-source support estimates (2026-09-19)
+
+C600 is verified/pushed e3103818: production62.031s/all6strict133.100s,
+unchanged final112.652s all actual0, with independent finalQA and safe main
+push/readback. [C601](ACTUAL_SOURCE_SUPPORT_C601.md) derives actual unscaled
+source L1 and signed finite-support bounds for full one-atom and empty-end
+sources. Exact original empty-source/ambient equality also justifies its
+ambient-AE consumer, exclusively in that nonsingular case. The sphere,
+incoming speed sum, original Q/support and inverse epsilon factor remain.
+Four modules679lines/four public declarations/three private helpers passed
+exact scratch strict checks and independent source/delta/receipt/staged QA.
+Initial production75.527s/all seven strict149.144s exited0; final check
+exited1 at the import-layer gate25.699s. The higher-layer Gaussian import
+was removed via a direct unchanged private Cauchy-Schwarz bound; repaired
+scratch21.862s and unchanged layer check passed. Repaired production build
+39.984s/all seven strict137.818s exited0; root receipt/compiler/axiom QA passed.
+Final unchanged verification remains required; actual final receipt goes
+in the checkpoint message.
+Original all-edge/D/log-radius consumers and coefficient absorption are next;
+physical/Delta/native-cut/P9.7/P6.2 remain. External ownership is unchanged.
+
 ## C600: Original all-free and empty-end source consumers (2026-09-19)
 
 C599 is verified/pushed165000d3. [C600](ACTUAL_FULL_EMPTY_SOURCE_C600.md)

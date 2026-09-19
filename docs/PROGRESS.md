@@ -1,5 +1,26 @@
 # Progress log
 
+## C601: Actual unscaled-source L1 from finite support (2026-09-19)
+
+C600 completed and pushed e3103818 after actual finalfull112.652s exit0.
+The next [four-source milestone](ACTUAL_SOURCE_SUPPORT_C601.md) proves
+actual-source integrability rather than assuming slice L1. The full case
+uses original bottom/time readbacks, speed-sum flux domination, the exact
+five-variable box and positive original normalization. The empty case
+retains all real epsilon/d and uses genuine phase volume, then proves its
+original ambient-measure equality and ambient-AE representative consumer.
+Four modules679lines/four public theorems/three private helpers passed exact
+scratch strict and independent source/delta/receipt/staged QA. Production
+build75.527s/all seven strict149.144s initially completed actual0, but final
+check exited1 at the import-layer gate25.699s. The repaired direct private
+flux proof removes the higher-layer Gaussian import, preserving all public
+statements; scratch21.862s and unchanged layer check passed. Repaired
+production build39.984s/all seven strict137.818s exited0; root receipt/
+compiler/axiom QA passed. Final unchanged verification remains required,
+with actual final receipt in the checkpoint message.
+The existing empty-source header gets a recorded d=0 wording correction;
+its proofs are unchanged. No full elementary/chapter estimate is claimed.
+
 ## C600: Actual all-free and single-empty-end phase volumes (2026-09-19)
 
 The literal two-bottom chart preserves native volume and the ordered incoming
