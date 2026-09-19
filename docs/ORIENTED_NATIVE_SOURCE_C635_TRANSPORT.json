@@ -1,0 +1,210 @@
+{
+  "base": "fae7c3e7510202175ee62e2562dd50c8acde1cbe",
+  "transform": "Exact scratch import/status promotion, unchanged proofs and namespaces. Six modules: original first reverse-pair readback after the actual last-line update; native actual reverse live-step pair integral; original retained-top complementary pair-volume integral; two-step native backward-pair expansion; exact oriented original retained-top two-contact source; native forward retained-top source form. Original fixed-top tuples, actual C/O kinds, signed clocks, dependent bond phase, complete raw-state decoder and SAME joint test are retained. Explicit oriented and no-empty geometry remains where stated. No fixed-bottom conditioning, actual cut-output source identity, general33A orientation reduction, physical/Delta or full P9.3/Section6 closure claimed.",
+  "sources": [
+    {
+      "source": "tmp/C952OrientedFirstReversePairReadback.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedFirstReversePairReadback.lean",
+      "source_sha256": "6ba06f181ea826236317b313cdb084b4d578e92121d6f19f351096679862e4a6",
+      "sha256": "2fc861e52e3ef06279d9d49bfe62e611b12e5220d95adf0a94150e85355fbe13",
+      "lines": 143,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedFirstReversePairReadback.actualTopOutputPair_first_after_last_update"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C952OrientedFirstReversePairReadback.lean",
+        "source_sha256": "6ba06f181ea826236317b313cdb084b4d578e92121d6f19f351096679862e4a6",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C952OrientedFirstReversePairReadback.olean",
+          "tmp/C952OrientedFirstReversePairReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.545,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c635-native-pair-coordinate-scratch-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C953ActualReverseLivePairIntegral.lean",
+      "target": "Boltzmann/Molecule/Definition93ActualReverseLivePairIntegral.lean",
+      "source_sha256": "920f222761a63c144ec0b7ae7201bb39a94fba6d16be8d747c3997a52195e956",
+      "sha256": "8f718f1af3abecabf2f58a792ff32e7a0bc5032fdfc4b85cb30dd15c3534d73a",
+      "lines": 91,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualReverseLivePairIntegral.lintegral_actualReverseLiveKernel_pair"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C953ActualReverseLivePairIntegral.lean",
+        "source_sha256": "920f222761a63c144ec0b7ae7201bb39a94fba6d16be8d747c3997a52195e956",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C953ActualReverseLivePairIntegral.olean",
+          "tmp/C953ActualReverseLivePairIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.427,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c635-native-pair-coordinate-scratch-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C954OrientedRetainedTopPairIntegral.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedRetainedTopPairIntegral.lean",
+      "source_sha256": "22ff53b9aa83baab0c481f5774754562daf8e26dbc4723ec5cd867ea4ea1eae5",
+      "sha256": "6bae5ff16950e743051ed782e2fe2f20ddfc5a29c76604c4825bfc52cad537ce",
+      "lines": 92,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedRetainedTopPairIntegral.lintegral_retainedFixedTopKernel_eq_topPair"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C954OrientedRetainedTopPairIntegral.lean",
+        "source_sha256": "22ff53b9aa83baab0c481f5774754562daf8e26dbc4723ec5cd867ea4ea1eae5",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C954OrientedRetainedTopPairIntegral.olean",
+          "tmp/C954OrientedRetainedTopPairIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.066,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c635-native-pair-coordinate-scratch-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C955TwoAtomBackwardPairExpansion.lean",
+      "target": "Boltzmann/Molecule/Definition93TwoAtomBackwardPairExpansion.lean",
+      "source_sha256": "9181917d4276e51c79020a1ab16877fc83285701f83117c2619613bda5db5e9f",
+      "sha256": "d89ad1d678a34462511e7b4859a284759af33b196ddec6e4a7f31266cc296240",
+      "lines": 169,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.TwoAtomBackwardPairExpansion.lintegral_backwardRegularStateKernel_two_pair"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C955TwoAtomBackwardPairExpansion.lean",
+        "source_sha256": "9181917d4276e51c79020a1ab16877fc83285701f83117c2619613bda5db5e9f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C955TwoAtomBackwardPairExpansion.olean",
+          "tmp/C955TwoAtomBackwardPairExpansion.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.478,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c635-two-atom-pair-expansion-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C956OrientedTwoAtomRetainedSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedTwoAtomRetainedSource.lean",
+      "source_sha256": "c66e234ae16d4ded61a05c793cfc9b4857122bca3befe23be9a5d9f802b4d147",
+      "sha256": "b9f37b8ba5a4a7f77cc1b015ac358b3458ae0b063425fafa23db7bf0d8fcb789",
+      "lines": 181,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedTwoAtomRetainedSource.lintegral_retainedFixedTopKernel_two_contact_pair"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C956OrientedTwoAtomRetainedSource.lean",
+        "source_sha256": "c66e234ae16d4ded61a05c793cfc9b4857122bca3befe23be9a5d9f802b4d147",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C956OrientedTwoAtomRetainedSource.olean",
+          "tmp/C956OrientedTwoAtomRetainedSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.31,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c635-oriented-two-contact-source-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C957OrientedTwoAtomForwardRetainedSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedTwoAtomForwardRetainedSource.lean",
+      "source_sha256": "924f87d3d138f39e39d49b55756e595290a7a24185c05f35462197bb8834943f",
+      "sha256": "c9802df5222d75b97c1dbf1e2113b2eccc6c31152de7201907da7d2a8bb8ab5c",
+      "lines": 185,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedTwoAtomForwardRetainedSource.lintegral_retainedFixedTopKernel_forward_pair"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C957OrientedTwoAtomForwardRetainedSource.lean",
+        "source_sha256": "924f87d3d138f39e39d49b55756e595290a7a24185c05f35462197bb8834943f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C957OrientedTwoAtomForwardRetainedSource.olean",
+          "tmp/C957OrientedTwoAtomForwardRetainedSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.655,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c635-oriented-forward-source-scratch/results.json"
+      }
+    }
+  ]
+}

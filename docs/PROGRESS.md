@@ -1,5 +1,40 @@
 # Progress log
 
+## C635: Actual oriented native two-contact source (2026-09-19)
+
+C634 completed/pushed fae7c3e7 after build93.453s/all9strict181.468s,
+unchanged full112.385s actual0 and all QA/safeFF/sairmath push/readback.
+Full loge26a82930d3802eb8a728e2a9a68d7c1892917713cad3c87ce575f6356f16592.
+The [source map](ORIENTED_NATIVE_SOURCE_C635.md) follows locked P9.3(1),
+printed78--79, the original oriented j=2 source step toward (9.26).
+The actual first reverse input after the last update is the SAME second
+F bottom phase and original fixed G top, pointwise. Actual reverse live
+kernels become their native pair laws, retaining every spectator and clock.
+Native complementary-TOP volume is the ordered F pair volume under the
+explicit oriented/no-empty geometry. The original backward raw kernel
+now expands into the two dependent actual C/O contact-pair laws, through
+the SAME original terminal decoder and measurable Q. This proves the
+actual retained-TOP source formula at EVERY supplied original fixed tuple.
+Dependent joint reversal converts F to its forward native law and F
+bottom-pair volume; G still depends on the SAME second F bottom phase.
+The joint test measurability is derived, not supplied as a new premise.
+Six modules861lines6public0private passed strict scratch checks and
+root/independent full-source review. C952's failed API-name attempt is
+retained; only the existing update_self theorem replaced update_same.
+C953--C957 passed first compilation; all final logs are empty.
+Production92922 completed actual0: build91.614s and all8 actual-path
+strict checks166.091s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAd95b36c83e654ad656ac2b1125a8a384399f4795e64d4525b71914c5093112ef.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIENTED_NATIVE_SOURCE_C635_SHA256.txt) and
+[transport](ORIENTED_NATIVE_SOURCE_C635_TRANSPORT.json) retain exact promotion.
+Both F bottom phases remain integrated. Actual cut-output state equality,
+the every-fixed-bottom source law, normalization, other orientations,
+original physical clocks/contacts, indicators, essential/Delta/fullP9.3/
+P9.7/Section6 remain open. No independent first-eight closure is claimed.
+External ownership and protected main edit remain unchanged.
+
 ## C634: Oriented two-atom fixed ends and native source coordinates (2026-09-19)
 
 C633 completed/pushed d8d436c7 after build89.319s/all7strict150.102s,
