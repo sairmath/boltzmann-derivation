@@ -1,5 +1,33 @@
 # Progress log
 
+## C631: Original small-axis support and actual-source gains (2026-09-19)
+
+C630 completed/pushed86b2ddbe after build135.436s/all9strict217.546s,
+unchanged full171.706sactual0, allQA/safeFF/sairmathnonforcepush/readback.
+Full log814c7551c24908cc852714c44a011631ad618ee94e9bea50b3aaadfcd2fd14d3.
+The [source map](ACTUAL_SMALL_AXIS_SOURCES_C631.md) follows lockedP9.3(1),
+printed78--79, (9.22)--(9.29). OriginalN domain/clock/contact/small-axis
+support now implies actual retained-source AE velocity proximity, with
+first contact derived and originalN distinct from one-atomM. Measurable
+velocity cutoffs preserve SAMEQ norm/rawL1/signed finite-radius bounds.
+Incoming, both C outputs and legal O second-output consumers derive the
+actual AE gap and exact signed layer width tau, removing separate gap,
+window and L1 premises. Full3+T/ball/transverse constants and real powers
+remain; no delta<=1, ambientAE transfer or support-to-measure identity.
+Nine modules1390lines11public0private passed strict scratch and independent
+full-source reviews; one C932 let-intro elaboration repair was necessary,
+with failed receipt retained. C935 received the same preemptive lambda fix.
+Production43676 completed actual0: build161.448s/12856jobs and
+all11actual-pathstrict263.49s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAaba1e1e5bd9326d69a9224fb987cbed18ecfb11b8e302425e6c317199414459a.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ACTUAL_SMALL_AXIS_SOURCES_C631_SHA256.txt) and
+[transport](ACTUAL_SMALL_AXIS_SOURCES_C631_TRANSPORT.json) retain exact promotion.
+Original second-clock realization, full complementary-case assembly,
+mixed-fixedcut9.26, physical/weak indicators, essential/Delta/fullP9.3/
+P9.7/Section6 remain open. No independent first8closure or external overlap.
+
 ## C630: Actual weighted sources at exact contact thresholds (2026-09-19)
 
 C629 completed/pushed2f3e8268 after build93.632s/all5strict149.024s,
