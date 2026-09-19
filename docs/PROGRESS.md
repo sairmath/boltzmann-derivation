@@ -1,5 +1,19 @@
 # Progress log
 
+## C616: All legal canonical full-source velocity pairs (2026-09-19)
+
+The [milestone](FULL_INDEXED_VELOCITY_C616.md) completes the perpendicular
+C cross source bound and its original-D/ALL-edge log consumers, then
+combines all legal supplied velocity pairs without summing tests or
+retagging ends. The maximum real exponent handles negative Cx/Cv, with
+the explicit O exclusions and d>=2 preserved. Raw L1 is proved, not assumed.
+Three modules922lines4public5private passed current scratch strict checks
+and independent source review. Production build63.973s/all5strict105.833s
+completed with actual0; root and independent receipt/compiler/axiom QA passed.
+Unchanged final verification remains required, with actual checkpoint receipt.
+C615 actually pushedc47c0398 with full102.746s actual0.
+Complete P9.2/9.7 and Section6 remain separate from these scoped estimates.
+
 ## C615: Full-source outgoing, O-cross and C-serial gains (2026-09-19)
 
 The [milestone](FULL_VELOCITY_PAIRS_C615.md) follows the full-source

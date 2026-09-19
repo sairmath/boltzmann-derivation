@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C616: Proposition9.2 full perpendicular and indexed velocity gains
+
+The [source map](FULL_INDEXED_VELOCITY_C616.md) follows full printed75--78
+and visual78. Literal C14/C23 identities produce one perpendicular-cylinder
+constraint; actual full (9.6) integration retains both speed boxes and
+all volume factors. Original D/ALL-edge supports yield real logarithmic
+coefficients. The canonical finite-index consumer keeps O exclusions,
+physical d>=2, the SAME Q/source and one inverse epsilon. No union factor
+or nonnegative-log-exponent premise is added. Three current scratch checks
+and full-source reviews passed; production build63.973s/all5strict105.833s
+completed with actual0 and root/independent receipt/compiler/axiom QA passed.
+Unchanged final verification remains required, with actual checkpoint receipt.
+C615 completed/pushedc47c0398 after full102.746s actual0.
+Position/fixed/weighted/essential-supremum/physical/Delta/P9.7/Section6 remain.
+
 ## C615: Proposition9.2 full outgoing, O-cross and C-serial velocity gains
 
 The [source map](FULL_VELOCITY_PAIRS_C615.md) follows full printed75--78

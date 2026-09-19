@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## C616: Full-source cross and indexed velocity gains (2026-09-19)
+
+C615 completed/pushedc47c0398: production71.139s/all8strict157.137s,
+unchanged full102.746s actual0, independent finalQA and safe exact push/readback.
+The [milestone](FULL_INDEXED_VELOCITY_C616.md) proves original C cross
+perpendicular gains, then dispatches every legal full-source velocity pair
+with one threshold and a maximum real log exponent. Both speed boxes,
+O exclusions, d>=2 for the perpendicular small gain, original Q/source/D,
+raw L1 and one inverse epsilon remain. Three modules922lines4public5private
+passed scratch strict18.069s/15.400s/16.165s and full-source review.
+One additive-comparison elaboration repair changed no statement.
+Production build63.973s/all5strict105.833s completed with actual0; root
+and independent receipt/compiler/axiom QA passed. Unchanged final verification
+remains required, with actual checkpoint receipt. Position/
+other-fixed/weighted/essential-supremum/physical/Delta/P9.7/Section6 remain.
+
 ## C615: Original full-source velocity-pair gains (2026-09-19)
 
 C614 completed/pusheded034495: production88.480s/all8strict163.867s,

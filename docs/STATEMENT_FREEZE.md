@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C616: Original full-source indexed velocity gains (2026-09-19)
+
+[Scope](FULL_INDEXED_VELOCITY_C616.md), [freeze](FULL_INDEXED_VELOCITY_C616_SHA256.txt)
+and [transport](FULL_INDEXED_VELOCITY_C616_TRANSPORT.json) preserve proofs
+except import/status substitutions. Four public declarations registered
+once; five private helpers excluded. Original Q/full flags/source, D/ALL-edge
+real powers, both speed boxes, all constants, legal pairs and the inverse
+epsilon factor remain. No source/L1/ambient-AE premise is introduced.
+Three current scratch strict checks and independent full-source reviews
+passed; one elaboration repair changes no statement. Production
+build63.973s/all5strict105.833s completed with actual0; root and independent
+receipt/compiler/axiom QA passed. Unchanged final verification remains
+required, with actual checkpoint receipt. C615 completed/pushedc47c0398
+with full102.746s actual0; external ownership is unchanged.
+
 ## C615: Original full-source velocity pairs (2026-09-19)
 
 [Scope](FULL_VELOCITY_PAIRS_C615.md), [freeze](FULL_VELOCITY_PAIRS_C615_SHA256.txt)

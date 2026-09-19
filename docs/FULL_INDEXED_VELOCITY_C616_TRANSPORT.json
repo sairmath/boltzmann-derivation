@@ -1,0 +1,112 @@
+{
+  "base": "c47c0398f12f2143a755dc3cc1d5576f8a73f64c",
+  "transform": "Exact scratch imports and status comments only; proof texts and namespaces unchanged. Original source estimates are in Molecule; logarithmic consumers are in Estimates.",
+  "sources": [
+    {
+      "source": "tmp/C862ActualFullCCrossVelocityGain.lean",
+      "target": "Boltzmann/Molecule/Definition92ActualFullCCrossVelocityGain.lean",
+      "source_sha256": "2cc21481a07d3a03965edc5c571f1a5a06761393445c34dbf0829a4bcbe39cc9",
+      "sha256": "e1afd71bd1fc7936573a02091cd4a9e4b47f9e2214574177f53e2ba344ab1f57",
+      "lines": 424,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullCCrossVelocityGain.fullRegularAssociated_bound_of_original_C_cross_velocity_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFullCCrossVelocityGain.lintegral_const_if",
+          "Boltzmann.Molecule.ActualFullCCrossVelocityGain.lintegral_if_mem_const",
+          "Boltzmann.Molecule.ActualFullCCrossVelocityGain.negative_flux_le_speed_sum"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C862ActualFullCCrossVelocityGain.lean",
+        "source_sha256": "2cc21481a07d3a03965edc5c571f1a5a06761393445c34dbf0829a4bcbe39cc9",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C862ActualFullCCrossVelocityGain.olean",
+          "tmp/C862ActualFullCCrossVelocityGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.069,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c616-full-cross-indexed-scratch-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C863ActualFullCCrossVelocityLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualFullCCrossVelocityLogGain.lean",
+      "source_sha256": "f1a8c74c805bc823457d44372b0aaf2feb9613f60bd732222a74c19f897e53a7",
+      "sha256": "ff698b74b03604fdc27c236e7fce7dcbf1a92b46b1ba7097bfba33b2829abdc9",
+      "lines": 255,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullCCrossVelocityLogGain.integrable_and_abs_associatedIntegral_le_C_cross_velocity_coefficient",
+          "Boltzmann.Molecule.ActualFullCCrossVelocityLogGain.integrable_and_abs_associatedIntegral_le_C_cross_velocity_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFullCCrossVelocityLogGain.ball_rpow_volume",
+          "Boltzmann.Molecule.ActualFullCCrossVelocityLogGain.cross_factor_eq_power"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C863ActualFullCCrossVelocityLogGain.lean",
+        "source_sha256": "f1a8c74c805bc823457d44372b0aaf2feb9613f60bd732222a74c19f897e53a7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C863ActualFullCCrossVelocityLogGain.olean",
+          "tmp/C863ActualFullCCrossVelocityLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.4,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c616-full-cross-indexed-scratch-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C864ActualFullIndexedVelocityLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualFullIndexedVelocityLogGain.lean",
+      "source_sha256": "3c053dbbbe5f6a46cb8823384ed6d7fcef8f0cd4def73f46774090e0fd43d9d1",
+      "sha256": "8c6ccf8594f982f01c51bbf1632a31ce2af8303b26142e77f5df417417d7fb33",
+      "lines": 243,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullIndexedVelocityLogGain.integrable_and_abs_associatedIntegral_le_indexed_velocity_pair_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C864ActualFullIndexedVelocityLogGain.lean",
+        "source_sha256": "3c053dbbbe5f6a46cb8823384ed6d7fcef8f0cd4def73f46774090e0fd43d9d1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C864ActualFullIndexedVelocityLogGain.olean",
+          "tmp/C864ActualFullIndexedVelocityLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.165,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c616-indexed-position-inner-retry-strict/results.json"
+      }
+    }
+  ]
+}
