@@ -19488,3 +19488,16 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.PiecewiseMeasurePreservingFlow.integral_fiberSumFormula
 #print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.PiecewiseMeasurePreservingFlow.l1IntegralWitness
 #print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.preservesL1Integral_of_piecewise
+#print axioms Boltzmann.HardSphere.phaseFreeFlight
+#print axioms Boltzmann.HardSphere.phaseFreeFlight_zero
+#print axioms Boltzmann.HardSphere.phaseFreeFlight_add
+#print axioms Boltzmann.HardSphere.measurable_phaseFreeFlight
+#print axioms Boltzmann.HardSphere.measurePreserving_phaseFreeFlight
+#print axioms Boltzmann.HardSphere.configurationFreeFlight
+#print axioms Boltzmann.HardSphere.configurationFreeFlight_zero
+#print axioms Boltzmann.HardSphere.configurationFreeFlight_add
+#print axioms Boltzmann.HardSphere.measurable_configurationFreeFlight
+#print axioms Boltzmann.HardSphere.measurePreserving_configurationFreeFlight
+#print axioms Boltzmann.HardSphere.configurationFreeFlightEquiv
+#print axioms Boltzmann.HardSphere.configurationFreeFlightEquiv_apply
+#print axioms Boltzmann.HardSphere.measurePreserving_configurationFreeFlightEquiv
