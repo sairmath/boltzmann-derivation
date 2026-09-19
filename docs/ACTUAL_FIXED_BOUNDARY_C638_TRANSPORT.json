@@ -1,0 +1,217 @@
+{
+  "base": "04ea8545db5e807dacedcb17bbaae380bb853bcb",
+  "inventory": {
+    "modules": 6,
+    "publics": 7,
+    "privates": 0,
+    "lines": 1031
+  },
+  "transform": "Exact scratch import/status promotion, unchanged proofs and namespaces. Six modules prove literal original boundary readback, arbitrary original boundary-weighted joint tests, general-cut joint measurability of the actual anchored fixed-output integral, native original ALL-fixed-volume disintegration into actual dependent F-bottom/G-top sources, the exact original Q-weighted fixed-boundary marginal measure, and the normalized angular formula for its actual nested density. All original fixed flags, empty coordinates, signed clocks, C/O kinds, original Q, native measures and epsilon normalization are retained. Infinite nonnegative weights/tests are allowed. No source law, finite mass, input AE, original-fiber equality or paper indicator identity is assumed. Every-input original physical mixed-fixed fibers, weak/grazing contact identification, other33A orientations, unrestricted Delta and full P9.3/P9.7/Section6 remain separate.",
+  "sources": [
+    {
+      "source": "tmp/C973OrientedOriginalBoundaryReadback.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedOriginalBoundaryReadback.lean",
+      "source_sha256": "ff37367ef766263cbe0ab1d7147773632e877e09f05a179fe232f3f9253bd36c",
+      "sha256": "dc1b725bc3a59484aa2f7603339547e783b028465877e08d17ae66727e492357",
+      "lines": 103,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedOriginalBoundaryReadback.actual_free_bottom_zero_original",
+          "Boltzmann.Molecule.OrientedOriginalBoundaryReadback.actual_free_original_boundary_eq_fixedPairChart"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C973OrientedOriginalBoundaryReadback.lean",
+        "source_sha256": "ff37367ef766263cbe0ab1d7147773632e877e09f05a179fe232f3f9253bd36c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C973OrientedOriginalBoundaryReadback.olean",
+          "tmp/C973OrientedOriginalBoundaryReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.096,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c638-boundary-and-joint-measurability-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C974OrientedActualBoundaryWeightedTest.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualBoundaryWeightedTest.lean",
+      "source_sha256": "38b10d38cb6724afdbaca6b48783d4dd10017f278cbbabe52f98be9b13f5f312",
+      "sha256": "6b36f7534a3071abee3be644cbbdc800c5ef6b089615c4252fa48ec822981bd6",
+      "lines": 204,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualBoundaryWeightedTest.lintegral_joint_boundary_weight_actual_nested_sources"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C974OrientedActualBoundaryWeightedTest.lean",
+        "source_sha256": "38b10d38cb6724afdbaca6b48783d4dd10017f278cbbabe52f98be9b13f5f312",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C974OrientedActualBoundaryWeightedTest.olean",
+          "tmp/C974OrientedActualBoundaryWeightedTest.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.745,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c638-boundary-and-joint-measurability-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C975OrientedActualNestedBoundaryMeasurable.lean",
+      "target": "Boltzmann/Molecule/Definition812GeneralCutActualFixedIntegralMeasurable.lean",
+      "source_sha256": "8b8dde66fc61fd5ff96a14b21b5c1d51a5ccb82c4732aba4573d63637bcbf34b",
+      "sha256": "0ff4e86840209e30cf8d98fb4d92943c9715714c8efbcc7352b2f732fde98f61",
+      "lines": 118,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualNestedBoundaryMeasurable.measurable_lintegral_actual_fixed_output_original_test"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C975OrientedActualNestedBoundaryMeasurable.lean",
+        "source_sha256": "8b8dde66fc61fd5ff96a14b21b5c1d51a5ccb82c4732aba4573d63637bcbf34b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C975OrientedActualNestedBoundaryMeasurable.olean",
+          "tmp/C975OrientedActualNestedBoundaryMeasurable.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.01,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c638-fixed-boundary-marginal-scratch-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C976OrientedActualFixedBoundaryDisintegration.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualFixedBoundaryDisintegration.lean",
+      "source_sha256": "a7fb584f7915d641ccecf5c4a168f1d921501ce8188fd7e2d6e331732d8939c8",
+      "sha256": "f7882c7db51155f8b09ba7d992c75cc41cbd7d25a601dc35accf0532559b85ef",
+      "lines": 255,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualFixedBoundaryDisintegration.lintegral_joint_boundary_weight_eq_fixed_boundary_nested"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C976OrientedActualFixedBoundaryDisintegration.lean",
+        "source_sha256": "a7fb584f7915d641ccecf5c4a168f1d921501ce8188fd7e2d6e331732d8939c8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C976OrientedActualFixedBoundaryDisintegration.olean",
+          "tmp/C976OrientedActualFixedBoundaryDisintegration.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.973,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c638-fixed-boundary-marginal-scratch-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C977OrientedActualFixedBoundaryMarginal.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualFixedBoundaryMarginal.lean",
+      "source_sha256": "7fa3fae678a7ea2780a3ee172ae29ed5aaae0942fdc66d36673a2abccbf0e533",
+      "sha256": "341cfa4a981ab229c7393afd9da058544e78ca8b979e2871689c00224cb99729",
+      "lines": 156,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualFixedBoundaryMarginal.map_weighted_joint_fixed_eq_actual_nested_density"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C977OrientedActualFixedBoundaryMarginal.lean",
+        "source_sha256": "7fa3fae678a7ea2780a3ee172ae29ed5aaae0942fdc66d36673a2abccbf0e533",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C977OrientedActualFixedBoundaryMarginal.olean",
+          "tmp/C977OrientedActualFixedBoundaryMarginal.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.304,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c638-fixed-boundary-marginal-measure-scratch-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C978OrientedActualFixedBoundaryAngular.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualFixedBoundaryAngular.lean",
+      "source_sha256": "45611d668e17401fa27823e5ccc64107dc6799da778fa67befa82d09659c3738",
+      "sha256": "049bdc022f5a30a7353557e2dbf650dc49aaeb0f606ef318ccd0944d9bb4c871",
+      "lines": 195,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualFixedBoundaryAngular.lintegral_actual_fixed_boundary_normalized_angular"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C978OrientedActualFixedBoundaryAngular.lean",
+        "source_sha256": "45611d668e17401fa27823e5ccc64107dc6799da778fa67befa82d09659c3738",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C978OrientedActualFixedBoundaryAngular.olean",
+          "tmp/C978OrientedActualFixedBoundaryAngular.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.86,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c638-fixed-boundary-angular-scratch-retry4/results.json"
+      }
+    }
+  ]
+}

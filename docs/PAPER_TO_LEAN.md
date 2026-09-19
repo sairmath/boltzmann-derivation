@@ -1,5 +1,33 @@
 # Paper-to-Lean crosswalk
 
+## C638: Original fixed-boundary weighted marginal (2026-09-19)
+
+C637 completed/pushed04ea8545 after build110.745s/all11strict211.851s,
+unchanged full114.514s actual0 and all QA/safeFF/sairmath push/readback.
+Full logcb8583cc8f0e5a4e65a38e1eca07ef0f5b1d9165305e331f2ad55b58ccab53eb.
+The [source map](ACTUAL_FIXED_BOUNDARY_C638.md) follows locked P9.3(1)
+and Definition7.3's literal original ALL-fixed boundary.
+The original Q-weighted scheduled joint source pushed to that boundary
+equals native fixed volume with the actual dependent F-bottom/G-top
+nested density. Arbitrary original Q and infinite nonnegative boundary
+weights are retained. Joint measurability and actual-kernel parameter
+readback are derived; Tonelli swaps only independent native phase volumes.
+Original normalization times this density has the actual F angular
+formula, retaining the SAME G kernel, signed clocks, sphere measure and flux.
+Six modules1031lines7public0private passed current scratch strict checks
+and full-source reviews; failed elaboration attempts remain recorded.
+Production54256 completed actual0: build95.548s and all8 actual-path
+strict checks166.922s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA1aab7805a9309c697842ebb32fc52961a5e2b2ff0beeab427addab53aa34a214.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ACTUAL_FIXED_BOUNDARY_C638_SHA256.txt) and
+[transport](ACTUAL_FIXED_BOUNDARY_C638_TRANSPORT.json) record exact promotion.
+Every-input original physical mixed-fixed fibers, strict/weak contact
+identification, physical Q/clock/indicator, other orientations, unrestricted
+Delta/fullP9.3/P9.7/Section6 remain open. No input AE restriction to singular
+sources or independent first-eight closure is claimed. Ownership unchanged.
+
 ## C637: Actual nested cut sources and original joint tests (2026-09-19)
 
 C636 completed/pushed 778b3ec8 after build77.701s/all8strict165.929s,
