@@ -41569,6 +41569,23 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 339: the contact boundary of `D_N` is null, and Proposition 4.5(2) almost everywhere on `D_N` (2026-09-19)
+
+Locked source: Definition 1.1, printed page 3; Proposition 4.5(2), printed
+page 35; Appendix A, printed pages 186-188.
+
+The paper's `D_N` is the non-strict non-overlap set; Appendix A argues from
+strict separation.  The difference is the contact boundary, on which some
+pair is at distance exactly `ε`: for each pair the preimage of a sphere under
+one position coordinate, hence null, and the boundary is the finite union.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The contact sets | `contactPairSet`, `contactBoundary`, `contactBoundary_eq_iUnion` (`ContactBoundaryNull.lean`) | One pair at contact; some pair at contact. |
+| **Each pair's contact set is null** | `volume_contactPairSet_eq_zero` | Split off the `i`-th position; for fixed other coordinates the section is a sphere (`addHaar_sphere_of_ne_zero`); Fubini (`measure_prod_null`). |
+| **The boundary is null** | `volume_contactBoundary_eq_zero`, `strictNonoverlap_of_nonoverlap_of_notMem`, `ae_strictNonoverlap_of_nonoverlap` | Almost every point of `D_N` is strictly separated. |
+| **Proposition 4.5(2), flow-map half, on `D_N`** | `ExtendedDynamicsAERealization.ae_mem_agreementDomain`, `.ae_flowMap_eq_original` | For almost every regular initial datum the E-flow is the original flow at every time. |
+
 ## CYCLE 338: Proposition 4.5(2) on the almost-everywhere E-realization (2026-09-19)
 
 Locked source: Proposition 4.5(2), printed page 35; Definition 1.1 and

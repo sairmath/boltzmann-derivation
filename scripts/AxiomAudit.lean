@@ -19552,3 +19552,12 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.ExtendedDynamicsAERealization.fiberSummable
 #print axioms Boltzmann.HardSphere.ExtendedDynamicsAERealization.originalAmbientFlowOperator_eq_fiberValue
 #print axioms Boltzmann.HardSphere.ExtendedDynamicsAERealization.flowOperator_eq_originalAmbient
+#print axioms Boltzmann.HardSphere.contactPairSet
+#print axioms Boltzmann.HardSphere.contactBoundary
+#print axioms Boltzmann.HardSphere.contactBoundary_eq_iUnion
+#print axioms Boltzmann.HardSphere.volume_contactPairSet_eq_zero
+#print axioms Boltzmann.HardSphere.volume_contactBoundary_eq_zero
+#print axioms Boltzmann.HardSphere.strictNonoverlap_of_nonoverlap_of_notMem
+#print axioms Boltzmann.HardSphere.ae_strictNonoverlap_of_nonoverlap
+#print axioms Boltzmann.HardSphere.ExtendedDynamicsAERealization.ae_mem_agreementDomain
+#print axioms Boltzmann.HardSphere.ExtendedDynamicsAERealization.ae_flowMap_eq_original
