@@ -41569,6 +41569,32 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 335: Proposition 4.5(4) from a piecewise Liouville decomposition of the flow (2026-09-19)
+
+Locked source: Proposition 4.5(4) and equation (4.4), printed page 35;
+equation (3.4), printed page 27; Appendix A.
+
+Equation (4.4), preservation of the integral by the E- and T-transports, is
+consumed by the almost-everywhere Section-4 chain as the premise
+`PreservesL1Integral` of `Definition48SectorAEDynamics.ofProposition45`.  Its
+Appendix-A proof is Liouville's theorem for the modified hard-sphere flow:
+off the null exceptional set the flow is, on finitely many measurable pieces
+indexed by the collision sequences (finitely many by Proposition 4.5(5)),
+the restriction of a volume-preserving bijection of phase space.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| **The Liouville decomposition** | `ModifiedDynamicsAERealization.PiecewiseMeasurePreservingFlow` (`ModifiedDynamicsAEPiecewiseLiouville.lean`) | Finitely many disjoint measurable pieces covering the complement of the exceptional set, each carrying a measure-preserving measurable bijection equal to the flow map there. |
+| The exceptional set is measurable | `.exceptional_measurableSet` | Its complement is the finite union of the pieces. |
+| The fiber of the flow map | `.PieceAt`, `.ExceptionalAt`, `.pieceOf`, `.fiberEquiv` | One preimage per piece whose bijection sends `z` back into the piece, plus `z` itself when exceptional. |
+| The fiber sum of (3.4) | `.fiberSummable`, `.fiberSumFormula`, `.flowOperator_eq` | Finite, and equal to the sum over pieces of the piece-indicated input pulled back by the bijection, plus the exceptional term. |
+| Integrability and the integral | `.integrable_pieceTerm`, `.integral_pieceTerm`, `.exceptionalTerm_ae_eq_zero`, `.integrable_fiberSumFormula`, `.integral_compl_exceptional`, `.integral_fiberSumFormula` | Each piece term is integrable with integral `∫_{piece} f`; the exceptional term vanishes almost everywhere; the pieces sum to the integral of `f`. |
+| **Equation (4.4)** | `.l1IntegralWitness`, `preservesL1Integral_of_piecewise` | The `L^1` witness at each time, and `PreservesL1Integral` from a decomposition at every time. |
+
+Not done: the decomposition itself for the E- and T-dynamics, which is the
+Liouville content of Appendix A; the building blocks (free flight and
+velocity reflection preserve volume) are the next entry.
+
 ## CYCLE 334: equation (3.14) almost everywhere from the grand-canonical `L^1` bounds (2026-09-19)
 
 Locked source: equations (1.7)-(1.8), printed page 4; equation (3.14),
