@@ -41569,6 +41569,53 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 315: finite fixed-root fibers for all five Definition-3.20 families (2026-09-18)
+
+Locked source: Definition 3.20(1)-(4) and equation (3.7), printed pages
+31-32; Proposition 7.2, proof part 1, printed page 63.
+
+Context.  Equation (3.17) of Proposition 3.25 sums over the fixed-root fibers
+of five Definition-3.20 quotients.  Before this cycle only the regular-`F`
+fiber was known finite (`exactDefinition320FRootFiber_finite`); the `FError`,
+`FTruncationError` and `TError` fibers had no carrier bound and no finiteness
+at all, and `T` was finite only under the explicit compatibility hypothesis
+`Definition57320ExactTCompatibility`.  This cycle closes all four.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The per-layer facts every carrier bound consumes | `ExactLayerCarrierBounded`, `exactLayerCarrierBounded_of_clauseA`, `card_linesOccurringAt_le_of_bounded`, `card_layerOAtom_le_of_bounded`, `card_layerCAtom_le_of_bounded`, `card_atomsAt_le_of_bounded` (`ExactLayerCarrierBounds.lean`) | Clause (1a) is consumed only through a root cap, a NON-STRICT component cluster cap and the per-cluster caps.  Isolating them lets the error families, whose top-layer cluster cap is non-strict, reuse the regular bounds verbatim. |
+| The per-cluster half alone, and all-C layers | `ExactLayerClusterCapped`, `layerCut_clusterBounds_of_capped`, `card_layerCAtom_le_of_capped`, `card_layerOAtom_eq_zero_of_isCAtomSet`, `card_atomsAt_le_of_capped_of_isCAtomSet` | The C-atom bound needs only the per-cluster caps.  A layer all of whose atoms are C-atoms has no O-atoms, so its atoms are its C-atoms. |
+| **Definition 3.20(2), `F^err`** | `ExactDefinition320TopErrorRetainedCaps`, `ExactIsFErrorRepresentativeBounded`, its five carrier bounds, `exactDefinition320FErrorRootFiber_finite`, `exactDefinition320FErrorRootFiberEnumeration` (`ExactDefinition320FErrorRootFiberFinite.lean`) | Under the bounded reading (see below) every layer carries the regular caps, so the raw bounds and the finite code are the regular-`F` ones verbatim and every fixed-root fiber is finite. |
+| **Definition 3.20(3), `T`** | `Definition320TParameters.exactTBounds`, `.exactTLineBound`, `.exactTAtomBound`, `ExactIsTRepresentative.exactTRawBounded`, `exactDefinition320T_finite_of_parameters`, `exactDefinition320TEnumerationOfParameters` (`ExactDefinition320TFinite.lean`) | Unconditional: the single layer carries clause (1a) with all three caps, and Definition 3.20(3) fixes the unique root line's label to `1`, so the code of a class is its representative's molecule data alone.  This removes the `Definition57320ExactTCompatibility` hypothesis of the existing `exactDefinition320T_finite`. |
+| **Definition 3.20(4), `F^{trc.err}`** | `Definition320TruncationTopClusterCaps`, `ExactIsFTruncationErrorRepresentativeBounded`, `.atomCount_le`, `.rawBounded`, `exactDefinition320FTruncationErrorRootFiber_finite`, `exactDefinition320FTruncationErrorRootFiberEnumeration` | Below the top layer the regular clauses give the regular bounds; the top layer has its occurring lines capped by `3 Lambda_ell` by equation (3.7), has no O-atoms because it is all C-atoms, and has its C-atoms capped through the per-cluster recollision cap `2 Gamma`. |
+| **Definition 3.20(3), `T^err`** | `atomCount_eq_of_oCreation`, `lineCount_eq_of_oCreation`, `linkCount_eq_of_oCreation`, `bounds_eq_of_oCreation`, `ExactIsTErrorRepresentative.rawBounded`, `exactDefinition320TErrorRootFiber_finite`, `exactDefinition320TErrorRootFiberEnumeration` | One certified O-creation keeps the particle lines, the initial links and the layer interval, and adds exactly one atom, so the `T` bounds transfer with `+1` on the atoms. |
+
+Readings adopted, at the user's instruction to use whichever reading closes
+the family.  Both are recorded in the module docstrings.
+
+* `F^err`, Definition 3.20(2).  The printed sentence says that at the top
+  layer, "instead of (1a)", each component has `<= Lambda_ell` clusters with a
+  unique component attaining `Lambda_ell`.  Read as replacing (1a) in full, the
+  top-layer per-cluster caps and root cap all disappear and the family is
+  unbounded, so no fiber finiteness can hold.  The reading used replaces only
+  the conjunct the sentence restates, the count of clusters per component, and
+  retains the other conjuncts of (1a) at the top layer.
+  `ExactIsFErrorRepresentativeBounded` is the committed literal predicate
+  conjoined with those retained caps, so it refines the committed predicate.
+* `F^{trc.err}`, Definition 3.20(4).  Equation (3.7) caps the particle number
+  and the recollision number of the complete top layer, which the same sentence
+  also requires to be connected.  On a connected layer the layer is a single
+  cluster and the per-layer and per-cluster forms agree.  That identification,
+  which would compare the C-skeleton cluster graph of an all-C layer with its
+  raw bond graph, is not formalized, so the per-cluster form is carried as the
+  explicit conjunct `Definition320TruncationTopClusterCaps` rather than derived.
+
+Not proved here: any cardinality estimate, equations (3.16)-(3.20), the
+integral realizations `MoleculeClassIntegralRealization` (which remain an
+oracle interface to be supplied by Sections 4-5), and any Proposition 3.25
+formula or existence statement.  The legacy `IsFRepresentative` carrier is
+untouched; these results are all on the corrected `Exact*` predicates.
+
 ## CYCLE 314: truncation-error line bound and component recollision bounds (2026-09-18)
 
 Locked source: Definition 3.20(4) and equation (3.7), printed page 32;
