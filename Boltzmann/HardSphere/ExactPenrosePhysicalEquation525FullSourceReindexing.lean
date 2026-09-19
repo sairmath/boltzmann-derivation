@@ -29,9 +29,14 @@ the other input is equality of the complete `AL(F)` multiplier product.  No
 transport of its individual overlap factors is claimed.
 
 The final-O-atom criterion below is a sufficient geometric route to the
-extensional reconstruction boundary.  Neither it nor the reconstruction
-boundary is inhabited here, and the chosen target multiplier is not claimed
-to be an intrinsic target-side construction of `AL(F)`.
+extensional reconstruction boundary.  Neither is inhabited in this file, but
+the reconstruction boundary is not open:
+`definition510Equation525PhysicalExtensionalBijectionBoundary_proved`
+(`ExactPenrosePhysicalEquation525ProvedExtensionalBijection.lean`) supplies it
+unconditionally, and it reaches the consumers through
+`ExactPenrosePhysicalEquation517PaperRootSupport.lean`.  The chosen target
+multiplier is still not claimed to be an intrinsic target-side construction
+of `AL(F)`.
 -/
 
 namespace Boltzmann.HardSphere
