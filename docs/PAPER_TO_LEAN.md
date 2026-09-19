@@ -41569,6 +41569,28 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 327: Remark 5.17 supplies the cross-carrier cumulant naturality (2026-09-18)
+
+Locked source: Proposition 5.16, printed page 49; Remark 5.17, printed
+page 53.
+
+The marked orbit implementation of equation (5.61) consumes
+`Definition514RelabelingCoherentCumulant`, naturality of the cumulant under
+equivalences between different label carriers, and
+`Definition514CoherentCumulantNormalization.lean` records that the
+Proposition-5.16 premise (symmetry on each carrier, `E_∅ = 1`) does not give
+it.  Remark 5.17 states the missing clause: "the function `E_H(ℓτ)` depends
+only on `|H|` and is symmetric in its variables ... These will be guaranteed
+for the rest of this paper."
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Remark 5.17's form of a cumulant | `Definition514Remark517CardinalityCumulant` (`Definition514Remark517CardinalityCumulant.lean`) | One permutation-symmetric function of `n` phase points for each `n`, with the empty value one. |
+| Its value on a carrier | `.onCarrier`, `.onCarrier_symmetric`, `.onCarrier_empty`, `.value_cast` | Read through the enumeration `H ≃ Fin |H|`; carrierwise symmetry and normalization follow. |
+| **Cross-carrier naturality** | `.onCarrier_natural`, `.toProposition516Convention`, `.toProposition516Convention_crossCarrierNatural` | Two carriers related by an equivalence have the same cardinality and enumerations differing by a permutation. |
+| The marked orbit input | `.toNormalizedCoherent`, `_value` | The normalized relabeling-coherent cumulant the (5.61) chain consumes, with no separate cross-carrier premise. |
+| The converse | `Definition514Proposition516CumulantConvention.toRemark517` | A cross-carrier natural convention depends only on the cardinality. |
+
 ## CYCLE 326: the layer cut recovers every full piece of an equation-(5.88) index datum (2026-09-18)
 
 Locked source: Definition 3.2, printed page 26; Definition 5.7(3), printed
