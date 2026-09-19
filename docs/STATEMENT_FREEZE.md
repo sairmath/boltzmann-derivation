@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C605: Actual incoming pair and exact real-power gain (2026-09-19)
+
+[Scope](INCOMING_VELOCITY_GAIN_C605.md), [freeze](INCOMING_VELOCITY_GAIN_C605_SHA256.txt)
+and [transport](INCOMING_VELOCITY_GAIN_C605_TRANSPORT.json) retain exact scratch
+proofs with import/status-comment substitutions only. Three public names
+are registered once; four private helpers excluded. Same Q/fixed tuple/D,
+both C/O, original sphere measure, real powers and fixed-tau threshold
+remain. No old proof source changes. Both scratch strict checks and root/
+independent full-source, receipt and transport review passed. Production
+build58.203s/all four strict94.979s exited0; root receipt/compiler/axiom QA
+passed. Unchanged final verification remains required, with actual receipt
+in the checkpoint message. C604 is verified/pushed
+2af92d15 with unchanged full113.970s actual0 and independent finalQA.
+
 ## C604: Actual C pair{1,3} flux and log bounds (2026-09-19)
 
 [Scope](FIRST_SERIAL_VELOCITY_GAIN_C604.md), [freeze](FIRST_SERIAL_VELOCITY_GAIN_C604_SHA256.txt)

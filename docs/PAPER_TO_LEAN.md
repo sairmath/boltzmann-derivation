@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C605: Proposition9.2 incoming pair{1,2} velocity case
+
+The [source map](INCOMING_VELOCITY_GAIN_C605.md) follows complete pp75--78:
+original incoming readers put the integrated velocity in a delta-ball around
+the arbitrary fixed velocity. Negative flux<=delta and Haar translation
+then prove the (9.15)-shaped gain without additional speed assumptions.
+The exact coefficient is tau*sphere*c_d and the stronger epsilon power is
+upsilon*(d+1). Original D and all-edge support are retained by the real-log
+consumer. Scratch strict16.373s/15.637s and independent full-source/receipt
+reviews passed. Production build58.203s/all four strict94.979s exited0;
+root receipt/compiler/axiom QA passed. Unchanged final verification remains
+required, with actual receipt in the checkpoint message. Other geometric cases,
+physical/Delta/native/P9.7/Section6 stay separate. C604 completed/pushed
+2af92d15 after unchanged full113.970s actual0 and independent finalQA.
+
 ## C604: Proposition9.2 C serial-pair velocity case (9.14)/(9.21)
 
 The [source map](FIRST_SERIAL_VELOCITY_GAIN_C604.md) follows complete

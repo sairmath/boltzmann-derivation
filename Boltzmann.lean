@@ -66,6 +66,7 @@ import Boltzmann.Estimates.ActualEmptyOriginalSupportLogBound
 import Boltzmann.Estimates.ActualEmptyWeightedLogGain
 import Boltzmann.Estimates.ActualFirstSerialVelocityLogGain
 import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
+import Boltzmann.Estimates.ActualIncomingVelocityLogGain
 import Boltzmann.Estimates.ActualLocalMassContinuity
 import Boltzmann.Estimates.ActualOneFixedTimeLogGain
 import Boltzmann.Estimates.ActualPhysicalL1Continuity
@@ -3725,6 +3726,7 @@ import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
 import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
 import Boltzmann.Molecule.Definition92ActualEmptyWeightedBound
 import Boltzmann.Molecule.Definition92ActualFirstSerialVelocityBound
+import Boltzmann.Molecule.Definition92ActualIncomingVelocityBound
 import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
 import Boltzmann.Molecule.DeletedClusterGraph
 import Boltzmann.Molecule.DeletedClusterGraphComponents

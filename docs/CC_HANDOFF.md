@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## C605: Actual incoming pair velocity gain (2026-09-19)
+
+C604 is verified/pushed2af92d15: production58.296s/all4strict94.325s,
+unchanged final113.970s actual0, independent finalQA and safe push/readback.
+The [next two modules](INCOMING_VELOCITY_GAIN_C605.md) prove the actual
+incoming pair{1,2} estimate for both C/O with arbitrary fixed tuple and no
+absolute velocity input. Haar translation gives center-independent volume;
+flux and ball volume yield epsilon^(upsilon*(d+1)), then the original-D
+consumer gives epsilon^upsilon times one log. Actual unscaled L1 is proved.
+Two scratch strict checks16.373s/15.637s and independent source/receipt QA
+passed. Production build58.203s/all4strict94.979s exited0; root receipt/
+compiler/axiom QA passed. Unchanged final verification remains required,
+with actual receipt in the checkpoint message. Other pairs,
+geometry/physical/Delta/native/P9.7/Section6 remain separate; owners unchanged.
+
 ## C604: Literal C first-serial velocity gain (2026-09-19)
 
 C603 verified/pushed95c75353 after production57.975s/all6strict131.366s,

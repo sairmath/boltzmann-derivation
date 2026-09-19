@@ -1,5 +1,19 @@
 # Progress log
 
+## C605: Incoming relative speed on the original source (2026-09-19)
+
+The [milestone](INCOMING_VELOCITY_GAIN_C605.md) follows literal incoming
+pair{1,2} in P9.2 for both atom types. It proves actual-source L1 and norm/
+signed bounds from original support, then exact small-power and coefficient-
+one log consumers on the same Q and original D. Arbitrary fixed velocity
+is retained; no absolute speed premise or ambient-AE transfer is introduced.
+Two modules477lines/3public/4private passed scratch strict16.373s/15.637s
+and independent full-source/receipt review. Production build58.203s/all
+four strict94.979s exited0; root receipt/compiler/axiom QA passed. Unchanged
+final verification remains required, with receipt in the checkpoint message.
+C604 completed/pushed2af92d15 with unchanged full113.970s actual0 and finalQA.
+No full P9.2/P9.7/Section6 or external-worker scope change is claimed.
+
 ## C604: Original first-serial velocity proximity (2026-09-19)
 
 The [two-source milestone](FIRST_SERIAL_VELOCITY_GAIN_C604.md) follows the
