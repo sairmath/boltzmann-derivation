@@ -1,5 +1,37 @@
 # CC handoff: Boltzmann formalization
 
+## C634: Oriented two-atom fixed ends and native source coordinates (2026-09-19)
+
+C633 completed/pushed d8d436c7 after build89.319s/all7strict150.102s,
+unchanged full113.481s actual0 and all QA/safeFF/sairmath push/readback.
+Full log7fafd0eb74d88ade2a89fe022f16c5bbfdadc1857517e331c3667deb6ef04116.
+The [source map](ORIENTED_TWO_ATOM_SOURCE_C634.md) follows locked P9.3(1),
+printed78--79, the literal oriented two-atom prerequisite for (9.26).
+Actual free/fixed output fixed ends are proved, without all-C/no-empty
+premises; empty components are retained. Explicit noEmpty is required
+only for the exact original complementary-TOP pair chart, which preserves
+native volume with coefficient one. Every schedule is G0/F1 by its bond.
+The actual two-step backward raw kernel is expanded through the existing
+terminal chart, retaining every line and both signed clocks. Original-top
+assembly reads the supplied F pair and exact same fixed G top pointwise.
+Native dependent pair reversal now covers independent actual C/O choices
+for both atoms, retaining the SAME second kernel and supplied z7.
+Seven modules1349lines20public6private passed strict scratch checks and
+root/independent full-source and exact-repair reviews. Failed elaboration
+attempts are retained; no public statement or premise was changed.
+Production24042 completed actual0: build93.453s and all9 actual-path
+strict checks181.468s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA6248d268245c4b83d915e70f206262850112e4dff90e1aba87a37d97b7996e97.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIENTED_TWO_ATOM_SOURCE_C634_SHA256.txt) and
+[transport](ORIENTED_TWO_ATOM_SOURCE_C634_TRANSPORT.json) record exact promotion.
+Original retained-TOP source/live-kernel assembly, fixed-bottom fiber law,
+other port orientations, physical clock/contact realization, indicators,
+essential/Delta/fullP9.3/P9.7/Section6 remain open. No source identity is
+inferred from coordinate support; no independent first-eight closure.
+External ownership and protected main edit remain unchanged.
+
 ## C633: Distinct-layer gains and concrete cut bridges (2026-09-19)
 
 C632 completed/pushed645d0ab1 after build94.699s/all5strict124.650s,
