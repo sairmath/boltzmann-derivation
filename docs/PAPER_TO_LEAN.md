@@ -41569,6 +41569,32 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 326: the layer cut recovers every full piece of an equation-(5.88) index datum (2026-09-18)
+
+Locked source: Definition 3.2, printed page 26; Definition 5.7(3), printed
+pages 40-42; the merge before equation (5.88), printed pages 57-58;
+Definition 8.1(3), printed pages 67-68.
+
+The reverse direction of the equation-(5.88) map was left at a literal
+obstruction: the ordinary cut of the glued candidate returns a free end at
+every consumed endpoint, so it recovers a selected piece only if every
+endpoint that piece contributes to a compression bond was free already, and
+`Equation588FixedEndQualifiedCounterexample.lean` exhibits a piece with a
+consumed fixed end.  CYCLE 321 located the paper's answer: every molecule of
+a Section-5 family is full.  This entry closes the obstruction on that
+domain.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| A consumed endpoint is a nonempty end | `equation588PushoutLineOccurrenceTopEdge_form_ne_emptyEnd`, `equation588TaggedEdgeForm_nonemptyEnd_of_consumed` (`Equation588FullPiecesLayerCutRecovery.lean`) | It is the top end of the lower nonempty occurrence or the bottom end of the upper nonempty occurrence of a compression bond, and a nonempty occurrence's ends are not empty ends. |
+| **Definition 3.2 discharges the consumed-end premise** | `equation588TaggedEdgeConsumed_free_of_isFull` | On a full piece every consumed endpoint is free. |
+| Layer-cut recovery of a full piece | `equation588CandidateLayerCut_exactIsFRepresentative_of_isFull`, `equation588CandidateLayerCutExactFAtRootOfIsFull`, `equation588CandidateLayerCut_pieceClass_of_isFull` | The layer cut of the candidate at a full piece is a regular representative at the piece's root set and represents the piece's Definition-5.11 class. |
+| Index data with full pieces | `Equation588ExactRegularFullIndexDatum`, `.layerCutExactFAtRoot`, `.layerCut_pieceClass` | The index datum of CYCLE 321 with Definition 3.2 on every piece; every piece class is recovered from the candidate. |
+
+Not claimed: equation (5.88) as a summation identity, or that the candidate
+map is a bijection onto the layer-`ℓ` family; the root sets and the
+inherited-label kernel are still read off the datum, not the candidate.
+
 ## CYCLE 325: equation (5.15) on the full bounded domain, without a deletion premise (2026-09-18)
 
 Locked source: Definition 3.2, printed page 26; Definition 5.7(2), printed
