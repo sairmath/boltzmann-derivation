@@ -1,5 +1,29 @@
 # Paper-to-Lean crosswalk
 
+## C626: Actual contact high-relative-speed time and source bounds (2026-09-19)
+
+C625 completed/pushed ca40fcb9 after production82.774s/all8strict156.369s,
+unchanged full102.135s actual0, independent final QA and safe exact push/readback.
+The [source map](ACTUAL_CONTACT_HIGH_SPEED_C626.md) follows P9.3(1), printed78--79.
+Both literal C output contact events now have a native time-volume bound
+under the original high-relative-speed condition. The incoming C/O contact
+tube has a linear-width bound and the corresponding per-normal time gain.
+The SAME original Q in the actual one-fixed-bottom regular source inherits
+the C output gain through exact incoming/top/time readbacks and its actual
+negative flux. The signed interval, fixed velocities, epsilon factor and
+finite real pointwise Q bound remain explicit. Only native real-time
+zero-axis nullity is used; no measurable existential event or ambient-AE
+transfer is assumed. Four modules646lines4public1private passed current
+scratch strict and independent full-source reviews. Production build59.345s
+and all6actual-path strict checks133.449s completed actual0. Root receipt,
+compiler, exact registration and standard-axiom QA passed without source
+drift. Unchanged stable full verification remains required before checkpoint.
+[Freeze](ACTUAL_CONTACT_HIGH_SPEED_C626_SHA256.txt) and
+[transport](ACTUAL_CONTACT_HIGH_SPEED_C626_TRANSPORT.json) retain exact promotion.
+Native mixed-fixed cutlaw9.26, incoming weighted-source assembly, remaining
+small-relative-speed source assembly, physical/weak indicators, essential
+supremum/Delta and fullP9.3/P9.7/Section6 remain open. Ownership unchanged.
+
 ## C625: Actual contact real-power and native time gains (2026-09-19)
 
 C624 completed/pushed557817d6 after production80.559s/all9strict157.514s,
