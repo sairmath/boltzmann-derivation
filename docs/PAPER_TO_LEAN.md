@@ -41569,6 +41569,48 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 325: equation (5.15) on the full bounded domain, without a deletion premise (2026-09-18)
+
+Locked source: Definition 3.2, printed page 26; Definition 5.7(2), printed
+page 41; Proposition 5.10 and equation (5.29), printed pages 43-44; the proof
+of (5.15) after (5.31), printed page 45.
+
+CYCLE 321 left the equation-(5.15) endpoints on the bounded domain, where
+their selected complete-O-deletion family is refuted by one molecule with a
+fixed end at an O-atom, and noted that restating them on the full domain
+touches the bounded chain in about twenty modules.  That estimate was too
+pessimistic.  Every step of the bounded assembly is pairwise in a source, a
+target and a relabeling, and the endpoint-local docking lemmas it rests on
+(`Definition57ExactEquation510ClusterMoleculeDockingAt.cluster_event_iff`,
+`definition57ExactJoinedPairInteractionEvent_orientedDocking_iff_at`,
+`definition57ExactCertifiedOverlapOrderEvent_relabel_iff`,
+`definition57ExactEquation510_permuted_merged_eq`,
+`definition57AssociatedTransportOperator_covariant_of_flowMap`) are stated
+for two explicit molecules and boundaries.  So the assembly is restated once
+for an arbitrary type `D` embedded in the bounded domain, and the full
+bounded domain is one instance.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Carrier boundaries and coherence on a subdomain | `Definition57SubdomainOrderPreservingNonrootRelabeling`, `Definition57ExactEquation510SubdomainUniformCarrierBoundaryFamily`, `definition57ExactCanonicalSubdomainUniformCarrierBoundaryFamily`, `Definition57ExactEquation510SubdomainPermutedAmbientCoherenceBoundary` with `.of_orientedDockingAt` (`ExactPenroseEquation510SubdomainCoherence.lean`) | The bounded interface with the embedding `emb : D → bounded` inserted; `definition57ExactCanonicalSubdomainUniformCarrierBoundaryFamily_id` checks that `D := bounded`, `emb := id` is the bounded family. |
+| Canonical docking and coherence on a subdomain | `definition57ExactCanonicalSubdomainClusterMoleculeDockingFamily`, `definition57ExactCanonicalSubdomainOrientedJoinedPairDockingFamily`, `definition57ExactCanonicalSubdomainPermutedAmbientCoherenceBoundary`, `…_ofProvedAllODeletionIsoNormalFormCriterion` | Proved global O-deletion confluence supplies the endpoint witnesses for every selected deletion family on `D`. |
+| Equation (5.29) on a subdomain | `Definition57SubdomainCarrierExactPenroseFamily`, `Definition57SubdomainEquation515CarrierExact`, `Definition510Equation529SubdomainCarrierExactMultiplierFamily`, `Definition510Equation529SubdomainCarrierExactPresentation` with `.artificialPenroseOperator` and `_apply`, `Definition510Equation529SubdomainCarrierExactComponentNaturality` with `.truncatedMultiplicationOperator_covariant`, `.allowedPrimeMultiplicationOperator_covariant`, `.artificialPenroseOperator_equation515` (`ExactPenroseEquation529SubdomainFactorizedWiring.lean`) | Componentwise covariance gives (5.15) on `D`. |
+| Factor families on a subdomain | `Definition510Equation529SubdomainCarrierExactFactorFamily` with `.multiplier`, `Definition510Equation529SubdomainCarrierExactFactorNaturality` with `.multiplier_covariant`, `definition510Equation529RestrictFactorFamilyToSubdomain`, `definition510Equation529RestrictFactorNaturalityToSubdomain`, `definition57ExactEquation510SubdomainUniformTruncatedFactorFamily` with `_multiplier_chart_restrict` | The three-summand certified (5.10) family and the `AL'(F)` family on `D`. |
+| Coherence gives factorwise naturality | `Definition57ExactEquation510SubdomainPermutedAmbientCoherenceBoundary.cluster_covariant_derived`, `.pair_covariant_derived`, `.order_covariant_derived`, `.toFactorNaturality` | As on the bounded domain. |
+| The subdomain endpoint | `definition510Equation529SubdomainFactorizedPresentation`, `_ofUniform`, `_ofUniform_truncatedIndicator`, `definition510Equation529SubdomainComponentNaturality_ofFactorized`, `definition510Equation529Subdomain_equation515_ofPermutedAmbientCoherence`, `definition510Equation529CanonicalSubdomain_equation515` | (5.15) on `D` from a selected deletion family, partial-dynamics covariance, the local governing-value boundary, flow-map conjugacy and `AL'(F)` naturality. |
+| **Equation (5.15) on the paper's domain** | `definition57FullBoundedEmbedding`, `Definition57FullBoundedEquation515CarrierExact`, `definition57ExactCanonicalFullBoundedUniformCarrierBoundaryFamily`, `definition57ExactCanonicalFullBoundedPermutedAmbientCoherenceBoundary`, `definition510Equation529CanonicalFullBounded_equation515` (`ExactPenroseEquation529FullBoundedEquation515.lean`) | `D` is the full bounded domain and the deletion family is `definition57FullBoundedGlobalDeletion`.  No complete-deletion premise, no label-range premise. |
+| The same endpoint on all-molecule data | `definition510Equation529RestrictFactorFamilyToFullBounded`, `definition510Equation529RestrictFactorNaturalityToFullBounded`, `definition510Equation529CanonicalFullBounded_equation515_ofAllMoleculeData`, `definition510Equation529CanonicalFullBounded_equation515_unit` | The associated transports, flow conjugacy and `AL'(F)` family given on every one-layer molecule, as the unbounded endpoints take them; the unit-factor specialization. |
+
+What remains explicit is what the paper's data carry: relabel covariance
+of the truncated partial dynamics, the local Definition-5.3 governing-value
+boundary, flow-map conjugacy of the associated transports, and factorwise
+naturality of the `AL'(F)` family.  The three unbounded endpoints of
+`ExactPenroseEquation529CanonicalProvedCriterionWiring.lean` remain vacuous
+in their `globalDeletion` and `labelBounds` premises; the full bounded
+endpoints are their non-vacuous replacements.  The exact-`F` carrier of
+Section 5 still omits fullness; the full bounded domain is a subtype of the
+bounded domain and does not touch it.
+
 ## CYCLE 324: Definitions 4.6 and 4.8 on almost-everywhere realizations (2026-09-18)
 
 Locked source: Definition 4.1, printed page 34; Proposition 4.5(1), printed
