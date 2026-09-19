@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C611: Proposition9.2 position argument for the C outputs
+
+The [source map](ACTUAL_C_POSITION_LOG_C611.md) follows full pp75--78 and
+the visual position paragraph after (9.21). Exact collision readbacks give
+normal/perpendicular tubes; actual sphere/velocity/time integration proves
+the perpendicular source norm and unscaled L1. Both C outputs then obtain
+original-D/all-edge-support coefficient-one bounds at explicit fixed-d/tau
+thresholds. All real powers, measures, external centers and zero/signed
+times remain. Five scratch strict checks and source reviews passed.
+Production build74.935s/all7strict162.201s exited0; root receipt/compiler/
+axiom QA passed. Unchanged final verification remains required, with actual
+receipt in the checkpoint message. C610 completed/pusheda5aefcba with
+final131.953s actual0. No all-free, other-fixed, physical/Delta/P9.7 or
+Section6 assembly is inferred.
+
 ## C610: Proposition9.2 position constraint on the literal source
 
 The [source map](ACTUAL_POSITION_SOURCE_LOG_C610.md) follows full pp75--78:

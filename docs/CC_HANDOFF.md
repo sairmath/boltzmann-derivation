@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## C611: Both C output-position gains on the original source (2026-09-19)
+
+C610 completed/pusheda5aefcba: production66.479s/all7strict159.928s,
+unchanged final131.953s actual0, independent finalQA and exact push/readback.
+The [milestone](ACTUAL_C_POSITION_LOG_C611.md) proves the actual perpendicular
+source norm/L1/signed estimate, exact normal/perpendicular real coefficients,
+and original-D/all-edge coefficient-one log consumers for both C outputs.
+Exact rho versus abs(epsilon)+rho, signed/zero time and d>=2 for the
+perpendicular gain remain. Five modules1276lines7public3private passed
+scratch strict29.484s/18.709s/18.624s/18.207s/17.738s and independent source
+reviews. Production build74.935s/all7strict162.201s exited0; root receipt,
+compiler and axiom QA passed. Unchanged final verification remains required,
+with actual stable-index receipt in the checkpoint message.
+Pair positions, O output, other orientations/all-free/physical/Delta/P9.7
+and Section6 closure remain separate.
+
 ## C610: Actual position-source bounds and original-D logarithmic gain (2026-09-19)
 
 C609 completed/pushed9f9a69f7: production65.312s/all8strict140.404s,

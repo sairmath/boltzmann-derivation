@@ -1,5 +1,18 @@
 # Progress log
 
+## C611: C normal/perpendicular output-position gain (2026-09-19)
+
+The [milestone](ACTUAL_C_POSITION_LOG_C611.md) proves actual perpendicular
+source L1 and derives exact log coefficients for both C outputs, then
+instantiates original D and ALL-edge supports. Fixed parameters, centers,
+unnormalized measures and arbitrary real Cv/Cx are unchanged. Five modules
+1276lines7public3private passed scratch strict29.484s/18.709s/18.624s/
+18.207s/17.738s and independent source reviews. Production build74.935s/
+all7strict162.201s exited0; root receipt/compiler/axiom QA passed. Unchanged
+final verification remains required, with actual receipt in the checkpoint
+message. C610 completed/pusheda5aefcba with final131.953s actual0.
+This is not all P9.2/9.7 or Section6 closure.
+
 ## C610: Literal position support gives actual source L1 and gain (2026-09-19)
 
 The [milestone](ACTUAL_POSITION_SOURCE_LOG_C610.md) instantiates the signed-

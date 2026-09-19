@@ -71,8 +71,11 @@ import Boltzmann.Estimates.ActualFirstSerialVelocityLogGain
 import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
 import Boltzmann.Estimates.ActualIncomingVelocityLogGain
 import Boltzmann.Estimates.ActualLocalMassContinuity
+import Boltzmann.Estimates.ActualNormalPositionLogGain
 import Boltzmann.Estimates.ActualNormalPositionTubeBound
 import Boltzmann.Estimates.ActualOneFixedTimeLogGain
+import Boltzmann.Estimates.ActualPerpendicularPositionLogGain
+import Boltzmann.Estimates.ActualPerpendicularPositionTubeBound
 import Boltzmann.Estimates.ActualPhysicalL1Continuity
 import Boltzmann.Estimates.ActualPhysicalL1Limits
 import Boltzmann.Estimates.ActualPositiveGainLossRepresentation
@@ -196,6 +199,7 @@ import Boltzmann.Estimates.MildJointBolControl
 import Boltzmann.Estimates.MildSolutionUniqueness
 import Boltzmann.Estimates.MildSpatialGradientBolControl
 import Boltzmann.Estimates.MildSpatialIncrementPropagation
+import Boltzmann.Estimates.NormalPositionLogCoefficient
 import Boltzmann.Estimates.OriginalBolCoveredRegionL1
 import Boltzmann.Estimates.OriginalBolRealUncoveredPositiveMass
 import Boltzmann.Estimates.OriginalBolUncoveredPositiveMass
@@ -242,6 +246,7 @@ import Boltzmann.Estimates.PairFactorization
 import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
 import Boltzmann.Estimates.ParameterizedEssSup
 import Boltzmann.Estimates.ParameterizedSpatialDerivative
+import Boltzmann.Estimates.PerpendicularPositionLogCoefficient
 import Boltzmann.Estimates.PhysicalCollisionDerivativeDifference
 import Boltzmann.Estimates.PhysicalCollisionTimePositionContinuity
 import Boltzmann.Estimates.PhysicalDerivativeContractionTime

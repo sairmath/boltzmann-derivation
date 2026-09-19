@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C611: Exact C output positions, source L1 and logarithmic gain (2026-09-19)
+
+[Scope](ACTUAL_C_POSITION_LOG_C611.md), [freeze](ACTUAL_C_POSITION_LOG_C611_SHA256.txt)
+and [transport](ACTUAL_C_POSITION_LOG_C611_TRANSPORT.json) retain same Q,
+fixed tuple, original D/all-edge supports and exact real coefficients.
+The normal radius is rho; perpendicular radius is abs(epsilon)+rho and
+its dimension condition d>=2 remains explicit. No source/L1 assumption or
+ambient-AE restriction is introduced. Five scratch strict checks and source
+reviews passed;7public registered once,3private excluded. Production
+build74.935s/all7strict162.201s exited0; root receipt/compiler/axiom QA
+passed. Unchanged final verification remains required, with actual receipt
+in the checkpoint message. C610 completed/pusheda5aefcba with
+unchanged final131.953s actual0 and independent finalQA.
+
 ## C610: Original position support and real logarithmic coefficients (2026-09-19)
 
 [Scope](ACTUAL_POSITION_SOURCE_LOG_C610.md), [freeze](ACTUAL_POSITION_SOURCE_LOG_C610_SHA256.txt)

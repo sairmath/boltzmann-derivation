@@ -1,0 +1,178 @@
+{
+  "base": "a5aefcbaa4389db52988eaf489dc34e058baf735",
+  "transform": "Exact scratch imports and status comments only; proof texts and namespaces unchanged. Actual source and numeric consumers remain in Estimates.",
+  "sources": [
+    {
+      "source": "tmp/C833ActualPerpendicularPositionTubeBound.lean",
+      "target": "Boltzmann/Estimates/ActualPerpendicularPositionTubeBound.lean",
+      "source_sha256": "d9e364ebd9b939011e84a1618f49fdbcfa34a69076f69722a56ca9915076dbcd",
+      "sha256": "99d75c5cf6e1484e6c466a991a88830a569cab61df2e093684947bf85f0f21a3",
+      "lines": 397,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualPerpendicularPositionTubeBound.retainedFixedBottom_bound_of_original_perpendicular_position_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualPerpendicularPositionTubeBound.negative_flux_le_speed_sum"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C833ActualPerpendicularPositionTubeBound.lean",
+        "source_sha256": "d9e364ebd9b939011e84a1618f49fdbcfa34a69076f69722a56ca9915076dbcd",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C833ActualPerpendicularPositionTubeBound.olean",
+          "tmp/C833ActualPerpendicularPositionTubeBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 29.484,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c611-c-position-source-log-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C834NormalPositionLogCoefficient.lean",
+      "target": "Boltzmann/Estimates/NormalPositionLogCoefficient.lean",
+      "source_sha256": "4854f5cfda8e9e08dec66d9951f9640ed312356090aa0c4166ea54731c55475c",
+      "sha256": "564595f931db63685006c9d5629459be08bdc1dd89bed17ebdecda0078e6b2df",
+      "lines": 244,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Estimates.NormalPositionLogCoefficient.normal_position_coefficient_toReal_le_log_gain"
+        ],
+        "privates": [
+          "Boltzmann.Estimates.NormalPositionLogCoefficient.real_coefficient_majorant"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C834NormalPositionLogCoefficient.lean",
+        "source_sha256": "4854f5cfda8e9e08dec66d9951f9640ed312356090aa0c4166ea54731c55475c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C834NormalPositionLogCoefficient.olean",
+          "tmp/C834NormalPositionLogCoefficient.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.709,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c611-c-position-source-log-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C835ActualNormalPositionLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualNormalPositionLogGain.lean",
+      "source_sha256": "d55abd9d714ae00e5ba5b560211005c6d479d93c9a30fec2e757109d313d13d7",
+      "sha256": "4cb005f5fe3c551486f0d19b12363d8a4a69904ce6f3412673a99e4ff274f36b",
+      "lines": 177,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualNormalPositionLogGain.integrable_and_abs_normalizedIntegral_le_normal_position_log_coefficient",
+          "Boltzmann.Molecule.ActualNormalPositionLogGain.integrable_and_abs_normalizedIntegral_le_normal_position_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C835ActualNormalPositionLogGain.lean",
+        "source_sha256": "d55abd9d714ae00e5ba5b560211005c6d479d93c9a30fec2e757109d313d13d7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C835ActualNormalPositionLogGain.olean",
+          "tmp/C835ActualNormalPositionLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.624,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c611-c-position-source-log-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C836PerpendicularPositionLogCoefficient.lean",
+      "target": "Boltzmann/Estimates/PerpendicularPositionLogCoefficient.lean",
+      "source_sha256": "14a75d91577e4310119dd730540ad25500935434ddff5a2d87dffb0bee153169",
+      "sha256": "4b118ea5dc4344f3851ae1f09a9b3bbc3004f4f0b8736d9cb403b4c40cb67c6c",
+      "lines": 262,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Estimates.PerpendicularPositionLogCoefficient.perpendicular_position_coefficient_toReal_le_log_gain"
+        ],
+        "privates": [
+          "Boltzmann.Estimates.PerpendicularPositionLogCoefficient.real_coefficient_majorant"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C836PerpendicularPositionLogCoefficient.lean",
+        "source_sha256": "14a75d91577e4310119dd730540ad25500935434ddff5a2d87dffb0bee153169",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C836PerpendicularPositionLogCoefficient.olean",
+          "tmp/C836PerpendicularPositionLogCoefficient.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.207,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c611-perpendicular-log-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C837ActualPerpendicularPositionLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualPerpendicularPositionLogGain.lean",
+      "source_sha256": "731ef92ede2203656c79deea49b51d8f71bb6ee6737cd93d6b09a946e361b688",
+      "sha256": "9c59a50f074294ab3a92499f7afce638d004474f6270d73d1156f8f0ee150f17",
+      "lines": 196,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualPerpendicularPositionLogGain.integrable_and_abs_normalizedIntegral_le_perpendicular_position_log_coefficient",
+          "Boltzmann.Molecule.ActualPerpendicularPositionLogGain.integrable_and_abs_normalizedIntegral_le_perpendicular_position_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C837ActualPerpendicularPositionLogGain.lean",
+        "source_sha256": "731ef92ede2203656c79deea49b51d8f71bb6ee6737cd93d6b09a946e361b688",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C837ActualPerpendicularPositionLogGain.olean",
+          "tmp/C837ActualPerpendicularPositionLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.738,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c611-perpendicular-log-strict/results.json"
+      }
+    }
+  ]
+}
