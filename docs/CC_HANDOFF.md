@@ -1,5 +1,35 @@
 # CC handoff: Boltzmann formalization
 
+## C633: Distinct-layer gains and concrete cut bridges (2026-09-19)
+
+C632 completed/pushed645d0ab1 after build94.699s/all5strict124.650s,
+unchanged full163.980sactual0, allQA/safeFF/sairmathnonforcepush/readback.
+Full log6df3b07e57db48b8f2ced4d03252626bb411031efe55fb4e4553609846888c50.
+The [source map](DISTINCT_LAYER_CUT_BRIDGES_C633.md) follows lockedP9.3(1),
+printed78--79. Different ORIGINAL layers now remove the (9.22) alternative
+for incoming C/O, both C outputs and legal O second-output source gains.
+A fixed measurable short window has EXACT epsilon^upsilon width; outside,
+every original witness has a long gap. Actual raw L1 precedes addition,
+SAMEQ/fixed tuples/native measures/full coefficients remain unchanged.
+Actual two-atom cut carriers, bottom slots and ordered phase/clock readers
+are proved from explicit geometry; no-empty is transported, not inferred.
+Native pair-volume dependent two-contact reversal preserves actual second
+C/O kernel and every z7, with first atom C. No full cut law is inferred.
+Five modules990lines8public4private passed strict scratch and independent
+full-source reviews. C940 private dependent-match/cond and unused-simp
+repairs are recorded with both failed receipts; C941--C944 passed first try.
+Production89010 completed actual0: build89.319s/12864jobs and
+all7actual-pathstrict150.102s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA4227f4f627630afc2a69d7a754b0616f451cb38f2a7ab61c693b8a52de065ab1.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](DISTINCT_LAYER_CUT_BRIDGES_C633_SHA256.txt) and
+[transport](DISTINCT_LAYER_CUT_BRIDGES_C633_TRANSPORT.json) record exact promotion.
+Original physical clock/contact realization, actual fixed-end classification,
+every-fixed mixed-cut9.26, other port orientations, physical/weak indicators,
+essential/Delta/fullP9.3/P9.7/Section6 remain open. No independent first-eight
+closure or external ownership overlap.
+
 ## C632: Original contact-alternative case assembly (2026-09-19)
 
 C631 completed/pushed7aa1b55d after build161.448s/all11strict263.490s,
