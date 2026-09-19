@@ -41569,6 +41569,46 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 346: the (5.61) orbit sum is representative independent from (5.15) alone (2026-09-19)
+
+Locked source: Definition 5.7(2c) and equation (5.15), printed page 41;
+Remark 5.13 and equation (5.42), printed pages 48-50.
+
+`definition514MarkedEquation542OrbitSum_eq_of_normalized_iso` proves that the
+marked orbit sum does not depend on the chosen `Q`-normalized representative,
+but takes equation (5.15) for every pair of one-layer molecules — false on
+that domain — and the pointwise integrability premise
+`Definition514MarkedOrbitIntegrable`, which it uses only to transport the
+stored integrability proof of the checked weight.  The orbit sum is built
+from the unchecked weight (CYCLE 344), so neither is needed in that form.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Nonroot relabelings stay in the full bounded domain | `labelSet_relabelByNonrootPermutation`, `definition57IsFullBounded_markedRelabelByNonrootPermutation` (`Definition514MarkedOrbitSumNaturalityLocal.lean`) | The molecule data is untouched and the labels are permuted among themselves. |
+| **Representative independence from the instances of (5.15) used** | `definition514MarkedEquation542OrbitSum_eq_of_normalized_iso_ofPair`, `definition514MarkedEquation542OrbitAverage_eq_of_normalized_iso_ofPair` | One instance of (5.15) per reindexed orbit term; no integrability premise. |
+| From the global (5.15) | `definition514MarkedEquation542OrbitSum_eq_of_normalized_iso'` | Strictly weaker hypotheses than the present theorem. |
+| **On the actual full-bounded (5.29) operator** | `definition514MarkedEquation542OrbitSum_eq_of_normalized_iso_ofFullBounded`, `definition514MarkedEquation542OrbitAverage_eq_of_normalized_iso_ofFullBounded` | The only hypotheses are the full-bounded equation (5.15) of CYCLE 325 and membership of the two representatives in the full bounded domain. |
+
+So the Remark-5.13 average of the actual (5.29) operator descends to the
+Definition-5.11 class on the paper's domain with no interface premise left.
+
+**A finding about the termwise Penrose compatibility.**  The remaining
+obligation `Definition514Equation561ConstructedAmbientPenroseCompatibilityAtRoot`
+of CYCLE 330 asks for a *termwise* identity: for every ambient root-fixing
+permutation, the ambient (5.42) weight equals the product of the realized
+component weights.  It cannot be derived from equation (5.60) and (5.15):
+(5.60) factors the ambient weight into the weights of its *canonical*
+components, whose single factors carry the discarded root labels `r`, while
+the realized single components carry the paper's normalized root label `1`
+(Definition 3.20(3)).  Identifying those two requires a relabeling that moves
+a root, and (5.15) is stated — as Definition 5.7(2c) is — only for
+relabelings that fix the roots.  The paper does not make the termwise claim
+either: (5.64)-(5.67) reindex the *sum* over labelings and absorb the root
+renaming into the multinomial count, which is what the orbit-level
+invariance above is for.  The termwise endpoint should therefore be replaced
+by the sum-level one; that replacement is a change to the shared (5.61)
+carriers and is not made here.
+
 ## CYCLE 345: time-homogeneity of the E-dynamics, and the semigroup data of the E-realization (2026-09-19)
 
 Locked source: Definition 3.7, printed page 28; Definition 3.15, printed
