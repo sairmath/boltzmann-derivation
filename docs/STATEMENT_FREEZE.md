@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C615: Original full-source velocity pairs (2026-09-19)
+
+[Scope](FULL_VELOCITY_PAIRS_C615.md), [freeze](FULL_VELOCITY_PAIRS_C615_SHA256.txt)
+and [transport](FULL_VELOCITY_PAIRS_C615_TRANSPORT.json) preserve proofs
+except import/status substitutions. Nine public declarations registered
+once; eight private helpers excluded. Original full flags/Q/source,
+real D/ALL-edge supports, all volume factors, signed time and the single
+inverse epsilon remain. No source/L1/ambient-AE premise is introduced.
+Six current scratch strict checks and independent full-source reviews
+passed; two EOF-only cleanups are reflected in the exact successful hashes.
+Production build71.139s/all8strict157.137s completed with actual0; root and
+independent receipt/compiler/axiom QA passed. Unchanged final verification
+remains required, with actual receipt in the checkpoint. C614 completed/
+pusheded034495 with full102.380s actual0; external ownership is unchanged.
+
 ## C614: Same-source full local gains (2026-09-19)
 
 [Scope](FULL_SOURCE_LOCAL_GAINS_C614.md), [freeze](FULL_SOURCE_LOCAL_GAINS_C614_SHA256.txt)

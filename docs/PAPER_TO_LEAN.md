@@ -1,5 +1,22 @@
 # Paper-to-Lean crosswalk
 
+## C615: Proposition9.2 full outgoing, O-cross and C-serial velocity gains
+
+The [source map](FULL_VELOCITY_PAIRS_C615.md) follows full printed75--78
+and visual78. Original (9.6) integration retains first-phase volumes;
+actual (9.1)/(9.21) norm identities give one SAME-Q source-AE cutoff for
+outgoing C/O and legal O-cross pairs. Direct C serial support bounds the
+original flux by epsilon^upsilon while retaining both velocity balls.
+Original D and ALL-edge supports give exact real log powers; fixed-d/tau
+absorption adds one power without changing the single inverse epsilon.
+Six current scratch strict checks and independent full-source reviews
+passed; production build71.139s/all8strict157.137s completed with actual0
+and root/independent receipt/compiler/axiom QA passed. Unchanged final
+verification remains required, with actual receipt in the checkpoint.
+C614 completed/pusheded034495 after full102.380s actual0. Remaining full
+C cross/positions/fixed/weighted/essential-supremum/physical/Delta/P9.7/
+Section6 claims are not inferred.
+
 ## C614: Proposition9.2 full first-phase gains and canonical indices
 
 The [source map](FULL_SOURCE_LOCAL_GAINS_C614.md) follows complete pp75--78

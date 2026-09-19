@@ -1,5 +1,20 @@
 # Progress log
 
+## C615: Full-source outgoing, O-cross and C-serial gains (2026-09-19)
+
+The [milestone](FULL_VELOCITY_PAIRS_C615.md) follows the full-source
+velocity alternatives of (9.16)/(9.21). Outgoing C/O and legal O-cross
+pairs retain the exact incoming-ball gain; C serial pairs instead gain
+directly from flux and retain BOTH velocity volumes. Original D/all-edge
+support gives real log exponents d*(Cx+Cv) and d*(Cx+2*Cv), respectively,
+with derived raw L1, one inverse epsilon and no factor from OR alternatives.
+Six modules1527lines9public8private passed current scratch strict checks
+and independent source review. Production build71.139s/all8strict157.137s
+completed with actual0; root and independent receipt/compiler/axiom QA passed.
+Unchanged final verification remains required, with actual checkpoint receipt.
+C614 actually pusheded034495 with full102.380s actual0.
+Complete P9.2/9.7 and Section6 do not follow from these scoped estimates.
+
 ## C614: Actual first-phase integration and full-source gains (2026-09-19)
 
 The [milestone](FULL_SOURCE_LOCAL_GAINS_C614.md) follows (9.6)/(9.16) with

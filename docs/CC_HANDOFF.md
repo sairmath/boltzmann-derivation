@@ -1,5 +1,22 @@
 # CC handoff: Boltzmann formalization
 
+## C615: Original full-source velocity-pair gains (2026-09-19)
+
+C614 completed/pusheded034495: production88.480s/all8strict163.867s,
+unchanged full102.380s actual0, independent finalQA and safe exact push/readback.
+The [milestone](FULL_VELOCITY_PAIRS_C615.md) proves original full outgoing
+C/O and allowed O-cross velocity gains, via one actual-source AE cutoff,
+and both C serial alternatives by direct normal-flux angular integration.
+Original Q/flags/source, D/all-edge real log supports, and one inverse
+epsilon remain; true raw L1 is derived. Six modules1527lines9public8private
+passed current-hash scratch strict17.311s/16.741s/16.343s/13.471s/15.358s/
+14.982s and root/independent source review. Only two EOF blank lines were
+removed before promotion, with current-hash strict checks. Production
+build71.139s/all8strict157.137s completed with actual0; root and independent
+receipt/compiler/axiom QA passed. Unchanged final verification remains
+required, with actual receipt in the checkpoint. Full C cross/position/other
+fixed/weighted/essential-supremum/physical/Delta/P9.7/Section6 remain separate.
+
 ## C614: Full-source local gains and indexed pairs (2026-09-19)
 
 C613 completed/pushed7689c220: production69.002s/all7strict146.493s,
