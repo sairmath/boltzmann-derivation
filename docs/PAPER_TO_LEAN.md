@@ -41569,6 +41569,29 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 338: Proposition 4.5(2) on the almost-everywhere E-realization (2026-09-19)
+
+Locked source: Proposition 4.5(2), printed page 35; Definition 1.1 and
+Proposition 1.2, printed pages 3-5; Appendix A, printed pages 186-188.
+
+Appendix A proves that from strictly separated regular initial data the
+E-trajectory is the original trajectory, and
+`ExtendedOriginalTrajectory.lean` records that proof for one certificate.
+This entry states both halves of Proposition 4.5(2) on the
+almost-everywhere E-realization.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Appendix A's hypotheses | `StrictNonoverlap`, `ExtendedDynamicsAERealization.FiniteCollisionHistories`, `.agreementDomain`, `.regularOfMem` (`ExtendedDynamicsAEOriginalAgreement.lean`) | Strict pairwise separation; Proposition 4.5(5)'s finite collision histories on the selected certificates; the domain of regular, strictly separated, non-exceptional initial data. |
+| **`H^E_N(t) = H_N(t)` on the domain** | `.flowMap_eq_original`, `.flowMap_eq_flow` | The E-flow map is the original flow. |
+| The fiber above a point | `.eq_of_flowMap_eq`, `originalPreimage`, `.flowMap_originalPreimage`, `.eq_originalPreimage_of_mem`, `.notMem_agreementDomain_of_flowMap_eq` | On the domain the E-flow is injective; the only fiber point in the domain above a regular `z` is the original preimage; above a non-regular `z` there is none. |
+| The fiber sum | `fiberValue`, `.hasSum_fiber`, `.fiberSummable`, `originalAmbientFlowOperator_eq_fiberValue` | For an input supported in the domain the fiber series of (3.4) has at most one nonzero term. |
+| **`S^E_N(t) f = S_N(t) f` on the domain** | `.SupportedInAgreementDomain`, `.flowOperator_eq_originalAmbient` | Pointwise, for inputs supported in the domain: the E-transport is the zero-extended original transport of Proposition 4.5. |
+
+Not done: the contact boundary separating the paper's non-strict `D_N` from
+the strict domain, which is not shown to be null here; Proposition 4.5(5)'s
+finite collision histories, taken as a hypothesis.
+
 ## CYCLE 337: Proposition 4.5(3), the flow and transport semigroup laws (2026-09-19)
 
 Locked source: Proposition 4.5(3) and equation (4.3), printed page 35;

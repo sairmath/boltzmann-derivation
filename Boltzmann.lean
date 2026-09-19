@@ -1032,6 +1032,7 @@ import Boltzmann.HardSphere.ExtendedAESeparation
 import Boltzmann.HardSphere.ExtendedCertificateRestart
 import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
 import Boltzmann.HardSphere.ExtendedDynamics
+import Boltzmann.HardSphere.ExtendedDynamicsAEOriginalAgreement
 import Boltzmann.HardSphere.ExtendedFiniteHistoryAlexanderCoverage
 import Boltzmann.HardSphere.ExtendedOriginalAgreementAE
 import Boltzmann.HardSphere.ExtendedOriginalDomainVolumePreservation
