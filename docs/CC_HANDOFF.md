@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## C598: Actual bottom-fixed elementary source (2026-09-19)
+
+C597 is verified/pushedbb1b1fed. [C598](ACTUAL_TWO_FIXED_BOTTOM_C598.md)
+connects the original one-atom two-fixed-bottom source to its actual local
+phase-time law and derives its epsilon factor one structurally. The SAME
+real Q then has exact contact/zero evaluation and coefficient-one bound,
+with integrability proved from the actual source. No fiber-L1, source-law
+or normalization premise is added. Both exact scratch strict checks passed
+(16.509s/15.727s); independent full-source/staged reviews passed. Production
+build54.303s/all four strict92.809s completed with actual exit0; root receipt/
+compiler/axiom QA passed. Final unchanged verification remains required,
+with its actual receipt in the commit message. Weak/grazing,
+fixed-top symmetry, native cut composition, physical/Delta and the full
+Section6 estimates remain separate; all external ownership is unchanged.
+
 ## C597: Actual cut-bottom contact restriction (2026-09-19)
 
 C596 is verified/pushed03d6f373. [C597](ACTUAL_CUT_BOTTOM_CONTACT_C597.md)

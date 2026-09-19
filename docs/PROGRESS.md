@@ -1,5 +1,20 @@
 # Progress log
 
+## C598: Original normalized two-fixed-bottom estimate (2026-09-19)
+
+Two modules/six public declarations/no private helpers connect the existing
+retained-fixed source of an actual singleton atom to the original local
+measure. The native empty complementary volume contributes one; the literal
+star/top-slot count gives epsilon exponent zero. Exact original-state/time
+evaluation and the no-contact zero branch prove real integrability and the
+coefficient-one pointwise bound on the SAME Q. No local collision calculation
+is duplicated. Both exact scratch strict checks passed (16.509s/15.727s),
+with independent full-source/staged review. Production build54.303s/all four
+strict92.809s completed with actual exit0; root receipt/compiler/axiom QA
+passed. Final unchanged verification remains required, with its actual
+receipt in the commit message. [Scope](ACTUAL_TWO_FIXED_BOTTOM_C598.md) retains weak/grazing,
+other orientations, physical/Delta/native-composition and external dependencies.
+
 ## C597: Exact original selected-clock contact weight (2026-09-19)
 
 Two modules/290 lines/7 public declarations/3 private helpers compute the

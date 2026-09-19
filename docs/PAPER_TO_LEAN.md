@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C598: Proposition9.1(1) bottom-fixed original-source consumer
+
+The [two-source map](ACTUAL_TWO_FIXED_BOTTOM_C598.md) follows the proof on
+printed pages75--77: identify the original source with the already evaluated
+local fiber, evaluate the SAME original real Q at the serial output and
+unchanged time, then deduce the coefficient-one bound. The original epsilon
+factor one follows from the actual star/top-slot carriers. Integrability
+comes from the genuine zero/Dirac alternatives, not a supplied slice-L1
+premise. Both exact scratch strict checks and independent full-source/staged
+reviews passed; production build and all four actual-path strict checks
+exited0. Root receipt/compiler/axiom QA passed. Final unchanged verification
+remains required, with its actual receipt in the commit message.
+The printed weak-contact and fixed-top symmetry bridges, unrestricted
+Delta, physical prescribed events and full P9.1/P6.2 remain separate.
+
 ## C597: Original (7.4)/(7.15) clock weights in (8.3)--(8.6)
 
 The [two-source map](ACTUAL_CUT_BOTTOM_CONTACT_C597.md) evaluates the

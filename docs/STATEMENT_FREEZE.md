@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C598: Actual two-fixed-bottom original source and bound (2026-09-19)
+
+[Two-source freeze](ACTUAL_TWO_FIXED_BOTTOM_C598_SHA256.txt) and
+[exact transport](ACTUAL_TWO_FIXED_BOTTOM_C598_TRANSPORT.json) preserve
+scratch proof text with import/status-comment changes only. Six explicit
+public declarations are registered once; there are no private helpers.
+Both exact scratch strict checks and independent full-source/staged reviews
+passed. Production build54.303s/all four strict92.809s completed with actual
+exit0; root receipt/compiler/standard-axiom QA passed. Final unchanged
+verification remains required, with its actual receipt in the commit message.
+[Scope](ACTUAL_TWO_FIXED_BOTTOM_C598.md) keeps the actual fixed/bottom shape,
+singleton schedule, original C/O update, all real clocks and the SAME Q.
+The epsilon factor and source integrability are derived, not assumed.
+
 ## C597: Actual compressed-source restriction and joint output law (2026-09-19)
 
 [Two-source freeze](ACTUAL_CUT_BOTTOM_CONTACT_C597_SHA256.txt) and
