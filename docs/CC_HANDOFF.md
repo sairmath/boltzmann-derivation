@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## C619: Original one-fixed-bottom position weights (2026-09-19)
+
+C618 completed/pushedaf108ceb: production67.754s/all6strict127.983s,
+unchanged full100.494s actual0, independent finalQA and safe exact push/readback.
+The [milestone](ONE_FIXED_POSITION_WEIGHTS_C619.md) derives the event-free
+actual-source bound from original D/ALL-edge support, then uses existing
+near estimates to prove literal near-closed pair and external-position weights.
+Original fixed tuples, real exponents, actual L1 before linearity, O index
+exclusions and the true factor two remain. No inverse epsilon is added.
+Four modules833lines5public1private passed current scratch strict
+15.731s/15.540s/15.568s/15.796s without source repair. Root and independent
+full-source/staged reviews passed. Production build54.408s/all6strict126.147s
+completed actual0, with root and independent receipt/compiler/axiom QA passed.
+Unchanged final verification remains required. Other fixed orientations,
+essential-supremum/physical/Delta/nativecuts/P9.7/Section6 remain separate.
+
 ## C618: Original full position pairs and weighted gains (2026-09-19)
 
 C617 completed/pushed10ac5fd0: production79.306s/all6strict120.736s,

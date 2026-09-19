@@ -1,5 +1,19 @@
 # Progress log
 
+## C619: One-fixed original support and concrete position weights (2026-09-19)
+
+The [milestone](ONE_FIXED_POSITION_WEIGHTS_C619.md) follows original(9.5)
+and the near/far proof of(9.20). The far estimate uses only original support;
+all permitted external-position near cases use one existing bound at a common
+threshold. Both pair and external weights derive actual raw L1 before
+linearity and keep arbitrary real Cv and the actual addition factor two.
+Four modules833lines5public1private passed all current scratch strict checks
+and independent full-source review. Production build54.408s/all6strict126.147s
+completed actual0; root and independent receipt/compiler/axiom QA passed.
+Unchanged final gate remains required. C618 actually pushed
+af108ceb after full100.494s actual0. Native two-top-fixed/source composition,
+complete P9.2/9.7 and Section6 are not inferred from these estimates.
+
 ## C618: Original full position-pair source and concrete weights (2026-09-19)
 
 The [milestone](FULL_INDEXED_POSITION_C618.md) follows P9.2's signed-time

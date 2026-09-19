@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C619: Proposition9.2 original one-fixed position weights
+
+The [source map](ONE_FIXED_POSITION_WEIGHTS_C619.md) follows complete printed
+75--79 and visual78--79. Original(9.5) with width tau gives the event-free
+far bound; the permitted external cases of(9.14) dispatch literal Fin4 slots.
+Both forms of(9.20) then use actual-source near/far integrability before
+linearity, exact coefficients and the retained addition factor two. Fixed
+tuples and support exponents are not changed. Four current scratch strict
+checks and full-source reviews passed. Production build54.408s/all6strict126.147s
+completed actual0, with root and independent receipt/compiler/axiom QA passed.
+Unchanged final gate remains required.
+C618 pushedaf108ceb after full100.494s actual0. The two-top-fixed inner
+source and original cut identity needed in(9.26), essential-supremum/physical/
+Delta/P9.7/Section6 remain separate from this milestone.
+
 ## C618: Proposition9.2 original full position pairs and pair weights
 
 The [source map](FULL_INDEXED_POSITION_C618.md) follows complete printed

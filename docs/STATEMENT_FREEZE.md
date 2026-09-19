@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C619: One-fixed original source and concrete position weights (2026-09-19)
+
+[Scope](ONE_FIXED_POSITION_WEIGHTS_C619.md), [freeze](ONE_FIXED_POSITION_WEIGHTS_C619_SHA256.txt)
+and [transport](ONE_FIXED_POSITION_WEIGHTS_C619_TRANSPORT.json) preserve proofs
+except import/status substitutions. Five public declarations registered once;
+one private helper excluded. Original Q/fixed tuple/source/D/ALL-edge supports,
+O exclusions, real powers, unnormalized sphere and exact2*tau*sigma*c_d remain.
+No inverse epsilon, extra proximity, source-law or L1 premise is introduced.
+Near-closed boundary convention and real maximum/actual factor2 are explicit.
+Four current scratch strict checks and full-source reviews passed without
+repairs. Production build54.408s/all6strict126.147s completed actual0, with
+root and independent receipt/compiler/axiom QA passed. Unchanged final gate
+remains required. C618 completed/pushedaf108ceb with
+full100.494s actual0; external ownership remains unchanged.
+
 ## C618: Original full indexed position pairs and weights (2026-09-19)
 
 [Scope](FULL_INDEXED_POSITION_C618.md), [freeze](FULL_INDEXED_POSITION_C618_SHA256.txt)
