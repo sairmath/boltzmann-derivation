@@ -41569,6 +41569,45 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 318: equation (5.61) at every layer, on link-covered classes (2026-09-18)
+
+Locked source: Proposition 5.16, equations (5.61)-(5.69), printed pages 52-54;
+Proposition 5.18 with equations (5.70)-(5.72), printed page 54; Definition
+3.1(3), printed page 25.
+
+The outer correspondence of (5.61) sends a marked exact-`F` class to a
+retained root subset, a retained class with that root subset, and one
+normalized single-root class per discarded root.  It was surjective at every
+layer, with the finite-assembly section as an explicit right inverse, and
+injective only for `ell` other than one.  Layer one was not merely unproved:
+`definition514Equation561MarkedClassChoiceDecoder_not_injective_firstLayer`
+refutes injectivity there, with an explicit witness carrying an initial link
+whose two ends sit in different components.
+
+That obstruction does not occur in the paper.  Proposition 5.18 gives the
+initial cumulant as a sum over collections `L` of pairs with `p(L) = H_0`, so
+at layer one every initial link has both ends among the previously marked
+particles and is internal to one component.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Definition 3.1(3) coverage of a representative | `Definition514MarkedInitialLinksCovered` (`Definition514CoveredOuterClassEquiv.lean`) | Every original initial link is internal to one canonical component slot. |
+| The same condition on a class | `definition514MarkedInitialLinksCovered_congr`, `Definition514MarkedInitialLinksCoveredClass`, `definition514MarkedInitialLinksCoveredClass_mk`, `Definition514CoveredMarkedExactFAtRootClass` | Marked-isomorphism invariance comes from `linksInternal_canonicalParts_iff`, so the predicate descends to the quotient. |
+| The section lands in the covered carrier | `definition514Equation561MarkedClassChoiceSection_covered`, `definition514Equation561CoveredMarkedClassChoiceSection` | Every original link of the actual permutation-robust reconstruction is already proved internal to a canonical part. |
+| **The outer bijection at every layer** | `definition514Equation561CoveredMarkedClassChoiceDecoder_injective`, `..._surjective`, `definition514Equation561CoveredMarkedClassChoiceEquiv` with `_apply` and `_symm_apply` | Injectivity is the already proved covered left inverse, read off the subtype certificate; surjectivity is unchanged. The forward map is literally the decoder and the inverse literally the finite-assembly section. |
+| The extension is genuine | `definition514MarkedInitialLinksCoveredClass_of_layer_ne_one` | Away from layer one the link carrier is empty, so the covered carrier is the whole class carrier and the new correspondence contains the old one. |
+| Reindexed component product | `definition514Equation561CoveredClassOrbitAverage_tsum_eq_prod_componentClassAverages` (`Definition514CoveredClassSumFactorization.lean`) | The layer-free reindexing along the covered equivalence. |
+| **Weighted equation (5.61), no layer hypothesis** | `definition514Equation561CoveredClassOrbitAverage_tsum_factorization` | The covered class series is summable and equals the sum over retained root subsets of the retained fixed-root class series times one single-root class series per discarded root. |
+
+The premises are exactly those the layer-restricted version already carried:
+integrability on retained root subsets of `Q` and on the single-root carrier,
+and the per-choice pointwise Penrose compatibility.  The layer hypothesis
+`hell` is gone.
+
+Not claimed: the coverage condition is not derived from Proposition 5.18 here,
+the Penrose compatibility premise is not proved, and this is not Proposition
+5.16.
+
 ## CYCLE 317: equation (5.59) is a consequence of Definition 5.7(2b) (2026-09-18)
 
 Locked source: Definition 5.7(2) and Remark 5.8, printed page 41; Part 2 of
