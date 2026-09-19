@@ -1040,6 +1040,7 @@ import Boltzmann.HardSphere.ExtendedCertificateRestart
 import Boltzmann.HardSphere.ExtendedCollisionFreeIntervalReader
 import Boltzmann.HardSphere.ExtendedDynamics
 import Boltzmann.HardSphere.ExtendedDynamicsAEOriginalAgreement
+import Boltzmann.HardSphere.ExtendedDynamicsAESemigroupData
 import Boltzmann.HardSphere.ExtendedFiniteHistoryAlexanderCoverage
 import Boltzmann.HardSphere.ExtendedOriginalAgreementAE
 import Boltzmann.HardSphere.ExtendedOriginalDomainVolumePreservation
@@ -1477,6 +1478,7 @@ import Boltzmann.HardSphere.StrictHistoryCollisionEventGraph
 import Boltzmann.HardSphere.TotalPaperIndicatorInitialConfigurationLocalityAE
 import Boltzmann.HardSphere.TotalPaperIndicatorParticleCoordinates
 import Boltzmann.HardSphere.Trajectory
+import Boltzmann.HardSphere.TrajectoryTimeShift
 import Boltzmann.HardSphere.TruncatedCorrelation
 import Boltzmann.HardSphere.TruncatedCorrelationAE
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314

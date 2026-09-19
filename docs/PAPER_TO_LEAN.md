@@ -41569,6 +41569,33 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 345: time-homogeneity of the E-dynamics, and the semigroup data of the E-realization (2026-09-19)
+
+Locked source: Definition 3.7, printed page 28; Definition 3.15, printed
+page 30; Definition 4.1, printed page 34; Proposition 4.5(3) and equation
+(4.3), printed page 35.
+
+The E-flow satisfies (4.3) because the E-rule is constant in time: the
+shift `t ↦ γ(t + s)` of an E-certificate from `z_0` is an E-certificate from
+`γ(s)`.  The one point of care is the initial time of the shift: continuity
+of the shift at `0` is right-continuity of the original at `s`, which is
+two-sided continuity through the left-continuous velocity convention of
+Definition 3.7.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The topological core on `ℝ≥0` | `shift_continuousAt_of`, `continuousAt_of_shift`, `continuousWithinAt_Ici_of_shift`, `continuousAt_shift_iff`, `continuousWithinAt_Iic_shift`, `tendsto_shift_right`, `tendsto_right_of_shift`, `tendsto_shift_right_iff`, `isDiscrete_preimage_add_const` (`TrajectoryTimeShift.lean`) | Continuity, left continuity, right limits and discreteness under `t ↦ t + s`. |
+| The shifted trajectory | `shiftTrajectory` with `_apply`, `trajectoryVelocity_shift`, `trajectoryPosition_shift` | `γ(· + s)`. |
+| Definition 3.7's clauses shift | `velocityLeftContinuousAt_shift`, `velocityContinuousAt_shift_iff`, `velocityDiscontinuousAt_shift_iff`, `continuous_trajectoryPosition_shift`, `hasOutgoingPhasePairAt_shift_iff`, `exactlyDiscontinuousPairAt_shift_iff`, `precollisionalAt_shift_iff`, `collisionAtPair_shift_iff`, `collisionAt_shift_iff`, `particlePairCollisionAt_shift_iff`, `particlePairPrecollisionalAt_shift_iff`, `velocityDiscontinuityTimes_shift`, `particleFreeFlightOn_shift`, `particleFreeFlightOn_mono`, `piecewiseAffineParticle_shift`, **`admissibleTrajectory_shift`**, `originalFreeFlightAt_shift` | Each predicate at `t` for the shift is the predicate at `t + s` for the original. |
+| **The E-certificate shifts** | `modifiedCollisionEnabledAt_extended_iff`, `modifiedParticleEnabledAt_extended_shift_iff`, `ExtendedDynamicsCertificate.shift` with `shift_trajectory` | Definition 3.15's certificate for the constant-true rule from `γ(s)`. |
+| The semigroup data of an E-realization | `ExtendedDynamicsAERealization.GoodSetInvariant`, `.UniqueOnGoodSet`, `.shift_clause`, `.semigroupData_of_invariant_of_unique`, `.ofWellDefinedAE'`, `.ofWellDefinedAE'_uniqueOnGoodSet`, **`.semigroupData_ofWellDefinedAE'`** (`ExtendedDynamicsAESemigroupData.lean`) | The shift clause holds for every E-realization; uniqueness holds on the Remark-3.16 realization; the semigroup data reduces to forward invariance of the good set. |
+| **Equation (4.3) for the E-dynamics** | `.flowMap_add_ofWellDefinedAE'`, `.flowOperator_add_ofWellDefinedAE'` | The E-flow and E-transport laws under forward invariance (and finite fibers for the transport). |
+
+Not done: forward invariance of the good set of `ofWellDefinedAE'`, which
+requires concatenating a certificate from `γ(s)` after `γ` on `[0, s]`; on
+the Alexander exceptional set of Appendix A the invariance is part of the
+definition of that set.
+
 ## CYCLE 344: naturality of the unchecked (5.42) weight, with no integrability premise (2026-09-19)
 
 Locked source: Definition 5.7(2c) and equation (5.15), printed page 41;
