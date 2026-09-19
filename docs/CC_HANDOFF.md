@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## C603: Actual elementary-source epsilon gains (2026-09-19)
+
+C602 verified/pushed3c6fa09a: production52.518s/all5strict112.820s and
+unchanged final108.850s allactual0, independent finalQA/safe mainpush.
+[C603](ELEMENTARY_SOURCE_GAINS_C603.md) proves the actual one-fixed time-box
+norm/L1/signed estimate and its original-D/logarithmic epsilon^upsilon gain.
+The SAME arbitrary fixed tuple remains; its speed is derived from nonzero
+Q support, not separately assumed. The actual single-empty-end near-closed
+weight gains epsilon^upsilon by exact near/far volumes; Cx>=0 is explicit.
+Four exact scratch sources890lines/5public/4private passed strict checks
+and source reviews. Production build57.975s/all six strict131.366s exited0;
+root receipt/compiler/axiom QA passed. Unchanged final verification remains
+required, with its actual receipt in the checkpoint message. Other geometric
+cases, fixed orientations, singular essential-supremum/physical/Delta/native
+cut/P9.7/P6.2 remain. No whole chapter closure; external owners unchanged.
+
 ## C602: Original support and logarithmic source estimates (2026-09-19)
 
 C601 is verified/pushed481875df: repaired production39.984s/all7strict137.818s,

@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C603: Proposition9.2 time-window (9.15) and empty weight (9.19)
+
+The [source map](ELEMENTARY_SOURCE_GAINS_C603.md) follows full pp77--78:
+the first (9.14) alternative gains from the true time integral in (9.5),
+while the empty-end case gains from the original spatial integral (9.8).
+Pointwise readbacks, finite norm majorants and actual L1 precede signed
+estimates. Real power comparisons and exact coefficients are proved, not
+assumed. The near-closed weight convention is explicit. Four scratch strict
+checks passed; root/independent source reviews passed. Production build57.975s
+and all six strict131.366s exited0; root receipt/compiler/axiom QA passed.
+Unchanged final verification remains required, with actual receipt in the
+checkpoint message. Other geometric cases/physical/Delta/native
+composition/P9.7/Section6 closure are not inferred. C602 is already verified
+and pushed3c6fa09a with final108.850s actual0.
+
 ## C602: Proposition9.1(3)/(4), original (9.7)/(9.9) support conversion
 
 The [source map](ORIGINAL_SOURCE_LOG_C602.md) follows printed pages75--77

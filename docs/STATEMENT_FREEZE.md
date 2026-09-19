@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C603: Actual elementary gain source and logarithmic consumers (2026-09-19)
+
+[Scope](ELEMENTARY_SOURCE_GAINS_C603.md), [freeze](ELEMENTARY_SOURCE_GAINS_C603_SHA256.txt)
+and [transport](ELEMENTARY_SOURCE_GAINS_C603_TRANSPORT.json) preserve exact
+scratch proofs with import/status-comment substitutions only. Five public
+names are registered once; four private helpers excluded. Original fixed
+tuples, Q, D, volumes, real powers and precise epsilon factors are retained.
+Near-closed boundary convention and Cx>=0 are explicit. Root/independent
+source/delta review and four final scratch strict checks passed. Production
+build57.975s/all six strict131.366s exited0; root receipt/compiler/axiom QA
+passed. Unchanged final verification remains required, with actual stable-tree
+receipt in the checkpoint message. No old proof module changes. C602 completed
+and pushed3c6fa09a after actual unchanged full108.850s and independent finalQA.
+
 ## C602: Exact original-support/log-power consumers (2026-09-19)
 
 [Scope](ORIGINAL_SOURCE_LOG_C602.md), [freeze](ORIGINAL_SOURCE_LOG_C602_SHA256.txt)

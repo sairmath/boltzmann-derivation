@@ -1,5 +1,20 @@
 # Progress log
 
+## C603: Direct time-window and weighted empty-end gains (2026-09-19)
+
+Following complete P9.2 pp77--78, [four modules](ELEMENTARY_SOURCE_GAINS_C603.md)
+derive true source L1 and exact norm/signed bounds, then logarithmic gains
+on the same original Q. Every retained fixed tuple and original D remain.
+The time coefficient4*sphere*c and empty coefficient2*c^2 are absorbed into
+one extra real log power, with epsilon^upsilon unchanged. The explicit
+near-closed convention and Cx>=0 comparison are not hidden. Four exact
+scratch strict checks passed18.746s/17.845s/17.028s/15.947s; local tactic
+repairs changed no statements. Production build57.975s/all six strict131.366s
+exited0; root receipt/compiler/axiom QA passed. Unchanged final verification
+remains required, with actual receipt in the checkpoint message.
+C602 completed/pushed3c6fa09a after unchanged final108.850s actual0 and
+independent finalQA. No full proposition/chapter or external-owner change.
+
 ## C602: Real logarithmic support on the same original source (2026-09-19)
 
 C601 completed/pushed481875df after repaired production/all7strict and full
