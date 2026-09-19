@@ -1,5 +1,18 @@
 # Paper-to-Lean crosswalk
 
+## C585: Conditional Section 12 algorithm delivery
+
+The incoming source maps Definitions 12.1--12.16, identity (12.1), the
+UP/DOWN and layer-selection/counting statements, and Proposition 12.17's
+exact rhoThird / 8 - cFive inverse * rhoThird bound. The [integration review](SECTION12_DELIVERY_C585.md)
+records ambient-erasure versus serial-replacement, coarse versus native
+adjacency, the 6R versus printed 2R difference, and explicit selection,
+goodness/execution and Proposition 12.18 inputs. Historical worker prose
+is preserved but superseded by these qualifications. This contribution
+does not prove full Sections 12--13, Proposition 6.3, or first-eight closure.
+The frozen 60-source delivery passed current-main build and all 62 strict
+checks; the final unchanged full-gate receipt belongs to the merge message.
+
 ## C584A: Truncation-error raw-line and induced-component bounds
 
 The incoming CYCLE 314 maps the exact corrected carrier at Definition 3.20(4)

@@ -1,5 +1,18 @@
 # Progress log
 
+## C585: Conditional Section 12 worker results (2026-09-18)
+
+Prepared 60 incoming source paths with exact recorded compatibility
+transport: 58 new modules, 2,989 public additions and no private declarations.
+Independent model/endpoint review passed at the qualified statements;
+comment-only corrections remove misleading equivalence and vacuity claims.
+Production build (1539.534s) and all 62 strict checks
+(238.059s) exited zero on the unchanged intended source tree.
+The earlier intentionally interrupted build is not counted as a pass.
+The final unchanged full-gate receipt is recorded in the merge message.
+[Scope and evidence](SECTION12_DELIVERY_C585.md). No general Section 12--13
+or first-eight-section closure is claimed; theorem development stays paused.
+
 ## C584A: Review of the advanced Section 11 branch (2026-09-18)
 
 The worker added a three-module / ten-public tail during C584 verification.

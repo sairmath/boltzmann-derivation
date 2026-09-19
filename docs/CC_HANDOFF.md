@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## C585: Qualified Section 12 delivery integration (2026-09-18)
+
+Worker a2156fd7 is normalized without duplicate old ancestry. Both parallel
+count/segment APIs are preserved by mechanical renames. The 60-source
+delivery adds 2,989 public names; one prior audit omission is repaired.
+Current-main build and all 62 actual-path strict checks exited zero.
+The unchanged final full-gate receipt belongs to the merge message.
+P12.10 counting and indexed-cycle endpoints retain separate inputs; P12.17
+still needs selected-rho identification and actual Option-1/2/UP linkage. [Exact scope and transport](SECTION12_DELIVERY_C585.md).
+Serial replacement bonds, native refined adjacency, selected-layer and
+execution/goodness identifications, and later counting premises remain
+explicit. This is not chapter closure. Historical status is preserved with
+a superseding scope note. Root proof work and heartbeat remain paused;
+Sections 3--5 remain externally owned.
+
 ## C584A: Newly published Section 11 branch tail (2026-09-18)
 
 C584 is verified and pushed at 589a6867. The remote worker then advanced to

@@ -204,6 +204,7 @@ theorem exists_mem_newlyFixedPortsAt_of_live (M : RawIncidence)
     (hintact : M.SegmentIntact S (M.portEdge r)) {b : M.Atom}
     (hb : b ∈ M.segmentAtoms (M.portEdge r)) (hbk : b ≠ k) (hbT : b ∉ T) :
     ∃ r' : M.Port, M.portAtom r' = k ∧ r' ∈ M.newlyFixedPortsAt S T k ∧
+      M.SameMaximalOvSegment (M.portEdge r) (M.portEdge r') ∧
       (M.atomKind k = .C → r' = r) := by
   classical
   have hbroken : ¬ M.SegmentIntact T (M.portEdge r) := fun hint => hbT (hint hb)
@@ -213,13 +214,14 @@ theorem exists_mem_newlyFixedPortsAt_of_live (M : RawIncidence)
       (M.sameMaximalOvSegment_refl _)
   cases hkind : M.atomKind k with
   | C =>
-      refine ⟨r, hratom, ?_, fun _ => rfl⟩
+      refine ⟨r, hratom, ?_, M.sameMaximalOvSegment_refl _, fun _ => rfl⟩
       exact (M.mem_newlyFixedPortsAt S T k r).mpr ⟨hratom, hrlive,
         M.portForm_of_broken_cAtom hbroken (hratom ▸ hkind)⟩
   | O =>
       cases hside : M.portSide r with
       | bottom =>
-          refine ⟨r, hratom, ?_, fun hC => AtomKind.noConfusion hC⟩
+          refine ⟨r, hratom, ?_, M.sameMaximalOvSegment_refl _,
+            fun hC => AtomKind.noConfusion hC⟩
           exact (M.mem_newlyFixedPortsAt S T k r).mpr ⟨hratom, hrlive,
             M.portForm_of_broken_oAtom_bottom hbroken (hratom ▸ hkind) hside⟩
       | top =>
@@ -238,7 +240,7 @@ theorem exists_mem_newlyFixedPortsAt_of_live (M : RawIncidence)
             M.portForm_ne_fixed_on_segment hpath hreg hintact
               (M.portAtom_mem_segmentAtoms r) hb
               (by rw [hratom]; exact Ne.symm hbk) hwsame
-          refine ⟨w, hwatom, ?_, fun hC => AtomKind.noConfusion hC⟩
+          refine ⟨w, hwatom, ?_, hwsame, fun hC => AtomKind.noConfusion hC⟩
           exact (M.mem_newlyFixedPortsAt S T k w).mpr ⟨hwatom, hwlive,
             M.portForm_of_broken_oAtom_bottom hwbroken (hwatom ▸ hkind) hwside⟩
 
@@ -337,7 +339,7 @@ theorem pieceShape_pair (M : RawIncidence) (hpath : M.LinePathWellFormed)
   -- cutting `m` as free leaves a `{2}` molecule at the other atom
   refine ⟨hthirty, m, k, Ne.symm hkm, rfl, ?_⟩
   have hkerase : k ∈ st.remaining.erase m := Finset.mem_erase.mpr ⟨hkm, hk⟩
-  obtain ⟨r, hratom, hrmem, hrC⟩ :=
+  obtain ⟨r, hratom, hrmem, _, hrC⟩ :=
     M.exists_mem_newlyFixedPortsAt_of_live hpath hreg (T := st.remaining.erase m)
       hqatom hqintact (M.mem_segmentAtoms_of_seesAtom hqsees)
       (by exact hqne) (by simp)
@@ -358,6 +360,44 @@ theorem pieceShape_pair (M : RawIncidence) (hpath : M.LinePathWellFormed)
       (M.mem_newlyFixedPortsAt _ _ _ _).mpr ⟨hzatom, hold, hzfix⟩
     have hzr : z = r := Finset.card_le_one.mp hcard z hzmem r hrmem
     rw [hzr, hrC hC]
+
+
+/-! ## The partner of a pair cut loses exactly one degree -/
+
+/-- Two atoms that are ov-adjacent in a state face each other across one intact
+maximal ov-segment. -/
+theorem exists_port_facing_of_ovAdjacentIn (M : RawIncidence)
+    {S : Finset M.Atom} {m k : M.Atom}
+    (hov : M.OvParentIn S k m ∨ M.OvParentIn S m k) :
+    ∃ r : M.Port, M.portAtom r = k ∧ M.SegmentIntact S (M.portEdge r) ∧
+      m ∈ M.segmentAtoms (M.portEdge r) := by
+  rcases hov with hkm | hmk
+  · obtain ⟨r, hratom, _, hrintact, _, hrsees⟩ := hkm
+    exact ⟨r, hratom, hrintact, M.mem_segmentAtoms_of_seesAtom hrsees⟩
+  · obtain ⟨r, hratom, _, hrintact, hrmem, _⟩ :=
+      M.exists_top_port_of_ovParentIn hmk
+    exact ⟨r, hratom, hrintact, hrmem⟩
+
+/-- **The degree drop of a pair cut.**  Cutting one atom of an ov-adjacent pair
+as free lowers the other one's degree by exactly one. -/
+theorem degreeIn_erase_of_ovAdjacentIn (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (h104 : M.NoTwoOvSegments) {S : Finset M.Atom}
+    {m k : M.Atom} (hk : k ∈ S) (hkm : k ≠ m)
+    (hov : M.OvParentIn S k m ∨ M.OvParentIn S m k) :
+    M.degreeIn (S.erase m) k + 1 = M.degreeIn S k := by
+  classical
+  obtain ⟨r, hratom, hrintact, hrmem⟩ := M.exists_port_facing_of_ovAdjacentIn hov
+  obtain ⟨r', _, hr'mem, _, _⟩ :=
+    M.exists_mem_newlyFixedPortsAt_of_live hpath hreg (T := S.erase m) hratom
+      hrintact hrmem (Ne.symm hkm) (by simp)
+  have hlaw := M.degreeIn_add_card_newlyFixedPortsAt hpath hreg
+    (Finset.erase_subset m S) (Finset.mem_erase.mpr ⟨hkm, hk⟩)
+  have hle := M.card_newlyFixedPortsAt_erase_le_one hpath hacyclic h104
+    (S := S) (b := m) hkm
+  have hpos : 1 ≤ (M.newlyFixedPortsAt S (S.erase m) k).card :=
+    Finset.card_pos.mpr ⟨r', hr'mem⟩
+  omega
 
 
 end RawIncidence

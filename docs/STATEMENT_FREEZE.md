@@ -1,5 +1,15 @@
 # Statement review and freeze ledger
 
+## C585: Qualified Section 12 source transport (2026-09-18)
+
+[The 60-source manifest](SECTION12_DELIVERY_C585_SHA256.txt) and
+[original/integrated transport](SECTION12_DELIVERY_C585_TRANSPORT.json)
+freeze worker a2156fd7 with explicit file/identifier renames and ten
+comment-only corrections. Main's parallel APIs and all prior registry names
+are preserved. All 3,011 incoming explicit declarations are public; 2,989
+are new. Current-main build and all 62 strict checks exited zero. [Review boundaries](SECTION12_DELIVERY_C585.md)
+retain every weaker constant, structural carrier and residual premise.
+
 ## C584A: Truncation-error line and component bounds (2026-09-18)
 
 [SECTION11_TAIL_C584A_SHA256.txt](SECTION11_TAIL_C584A_SHA256.txt)
