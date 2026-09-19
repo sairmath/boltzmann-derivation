@@ -41569,6 +41569,26 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 340: the (5.42) weight naturality from one instance of (5.15), fed by the full bounded domain (2026-09-19)
+
+Locked source: Definition 5.7(2c) and equation (5.15), printed page 41;
+equation (5.42), printed page 50.
+
+The naturality chain of `Definition514MarkedPenroseSummandNaturality.lean`
+takes equation (5.15) for every pair of one-layer molecules, but uses it only
+at the pair being related.  Equation (5.15) is proved on the full bounded
+domain (CYCLE 325) and is false on the domain of all one-layer molecules, so
+the global hypothesis could not be discharged.  This entry restates the chain
+with the single instance as hypothesis and connects it to the full-bounded
+theorem.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Equation (5.15) at one pair | `Definition57Equation515AtPair`, `Definition57Equation515CarrierExact.atPair`, `Definition57Equation515AtPair.apply` (`Definition514MarkedPenroseWeightNaturalityLocal.lean`) | The instance and its pointwise form. |
+| **The naturality chain from one instance** | `Definition514MarkedOrderPreservingIso.Equation515Instance`, `.equation515Instance_of_global`, `.markedEquation542Integrand_natural_ofPair`, `.markedEquation542Integrable_natural_ofPair`, `.markedEquation542PenroseSummand_natural_ofPair`, `.markedEquation542PenroseWeight_natural_ofPair`, `Definition514MarkedExactFAtRootIso.markedEquation542PenroseWeight_eq_ofPair` | The proofs of the global versions with the instance substituted for the quantifier. |
+| The full-bounded family on all molecules | `Definition57IsFullBounded`, `definition57FullBoundedOfIsFullBounded`, `definition57FullBoundedPenroseExtend` with `_of_isFullBounded` (`ExactPenroseEquation529FullBoundedExtension.lean`) | Extension by zero outside the full bounded domain. |
+| **(5.15) at every pair inside the domain** | `definition57FullBoundedPenroseExtend_equation515AtPair`, `Definition514MarkedOrderPreservingIso.equation515Instance_ofFullBounded` | From the full-bounded equation (5.15) of CYCLE 325; so the (5.42) weight of the actual full-bounded (5.29) operator is invariant under marked order-preserving isomorphisms of full bounded marked molecules. |
+
 ## CYCLE 339: the contact boundary of `D_N` is null, and Proposition 4.5(2) almost everywhere on `D_N` (2026-09-19)
 
 Locked source: Definition 1.1, printed page 3; Proposition 4.5(2), printed
