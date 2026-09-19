@@ -180,6 +180,7 @@ import Boltzmann.Estimates.IntervalWeightedMass
 import Boltzmann.Estimates.IntervalWeightedVolterra
 import Boltzmann.Estimates.LatticeBallsCoverDimension
 import Boltzmann.Estimates.LayerErrorIteration
+import Boltzmann.Estimates.LinearVelocitySliceCoefficients
 import Boltzmann.Estimates.LipschitzBallAverage
 import Boltzmann.Estimates.LipschitzRepresentativeTimeContinuity
 import Boltzmann.Estimates.LocalizedSpatialIncrementDuhamel
@@ -1679,6 +1680,7 @@ import Boltzmann.HardSphere.PhysicalRestrictionOriginalAllowed
 import Boltzmann.HardSphere.PhysicalRestrictionSelection
 import Boltzmann.HardSphere.PhysicalRetainedOwnerRegion
 import Boltzmann.HardSphere.PhysicalRetainedSourceEdgeReader
+import Boltzmann.HardSphere.PositionTubeVelocitySlices
 import Boltzmann.HardSphere.PositivePrefixCollisionGraphHistoryInvariant
 import Boltzmann.HardSphere.PrescribedCollisionEventGraph
 import Boltzmann.HardSphere.ProfileCollisionConsecutiveGaps
@@ -1988,6 +1990,8 @@ import Boltzmann.HardSphere.SelectedOAtomOwnerRegion
 import Boltzmann.HardSphere.SelectedPairEuclideanTable
 import Boltzmann.HardSphere.SeparatedProfileFirstTime
 import Boltzmann.HardSphere.SeparatedProfileRightNeighborhood
+import Boltzmann.HardSphere.SignedTimeDyadicCover
+import Boltzmann.HardSphere.SignedTimeSliceIntegral
 import Boltzmann.HardSphere.SingleCollisionFixedEnd
 import Boltzmann.HardSphere.SingleLayerRerooting
 import Boltzmann.HardSphere.SingleLayerRerootingRecovery
@@ -1998,6 +2002,7 @@ import Boltzmann.HardSphere.StrictHistoryCollisionEventGraph
 import Boltzmann.HardSphere.TotalPaperIndicatorInitialConfigurationLocalityAE
 import Boltzmann.HardSphere.TotalPaperIndicatorParticleCoordinates
 import Boltzmann.HardSphere.Trajectory
+import Boltzmann.HardSphere.TranslatedNormalSlabVolume
 import Boltzmann.HardSphere.TruncatedCorrelation
 import Boltzmann.HardSphere.TruncatedDomain
 import Boltzmann.HardSphere.TruncatedDynamics
@@ -3730,6 +3735,7 @@ import Boltzmann.Molecule.Definition91ActualOneFixedBottomSource
 import Boltzmann.Molecule.Definition91ActualTwoFixedBottomEvaluation
 import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
 import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
+import Boltzmann.Molecule.Definition92ActualAngularPositionReadbacks
 import Boltzmann.Molecule.Definition92ActualCrossVelocityBound
 import Boltzmann.Molecule.Definition92ActualEmptyWeightedBound
 import Boltzmann.Molecule.Definition92ActualFirstSerialVelocityBound

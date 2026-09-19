@@ -1,5 +1,21 @@
 # Paper-to-Lean crosswalk
 
+## C609: Proposition9.2 position paragraph after (9.21)
+
+The [source map](POSITION_TUBE_SLICES_C609.md) follows complete pp75--78:
+actual angular positions give the transported-point diameter; translated
+full/normal/perpendicular velocity slices give center-uniform volume
+bounds; an explicit finite signed-time cover proves the logarithmic
+integral cost. It retains zero time and the arbitrary-location tail.
+The coefficient wrappers use the existing Euclidean c_d and preserve
+d>=2 for a perpendicular gain. All six scratch sources passed strict
+checks and independent source reviews. Production build65.312s/all8strict
+140.404s exited0; root receipt/compiler/axiom QA passed. Unchanged final
+verification remains required, with actual receipt in the checkpoint message;
+original-Q position norm/L1/log consumers, physical/Delta/native/P9.7 and
+Section6 assembly are separate. C608 is completed/pushed892da4a4 after
+unchanged final121.187s actual0 and independent QA.
+
 ## C608: Remaining velocity reductions in Proposition9.2(1)/(9.21)
 
 The [source map](REMAINING_VELOCITY_GAIN_C608.md) follows full pp75--78:

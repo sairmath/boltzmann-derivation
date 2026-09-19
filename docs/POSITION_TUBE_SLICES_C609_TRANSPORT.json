@@ -1,0 +1,219 @@
+{
+  "base": "892da4a44d29821150ed28cfc0fc58b08d0d503f",
+  "transform": "Exact scratch imports and status comments only; proof texts and namespaces unchanged. Linear coefficient consumers remain in Estimates.",
+  "sources": [
+    {
+      "source": "tmp/C822ActualAngularPositionReadbacks.lean",
+      "target": "Boltzmann/Molecule/Definition92ActualAngularPositionReadbacks.lean",
+      "source_sha256": "8ba811edda22d575ff4add5e79ad3c5f94b2e3ec2661c6111f935c1aa189e4ce",
+      "sha256": "b53eef6c335fa55eda2266df6b6260c55e757bb68f2fbd87782cfceb1f600586",
+      "lines": 164,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualAngularPositionReadbacks.serialOutput_angular_transported_positions",
+          "Boltzmann.Molecule.ActualAngularPositionReadbacks.angular_external_position_drift_le",
+          "Boltzmann.Molecule.ActualAngularPositionReadbacks.angular_pair_position_drift_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualAngularPositionReadbacks.angular_transported_distance_le"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C822ActualAngularPositionReadbacks.lean",
+        "source_sha256": "8ba811edda22d575ff4add5e79ad3c5f94b2e3ec2661c6111f935c1aa189e4ce",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C822ActualAngularPositionReadbacks.olean",
+          "tmp/C822ActualAngularPositionReadbacks.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 23.288,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c609-position-readbacks-slab-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C823TranslatedNormalSlabVolume.lean",
+      "target": "Boltzmann/HardSphere/TranslatedNormalSlabVolume.lean",
+      "source_sha256": "762bad47637420229e5a11e62338b1d566a568339848bd64920b0d53a5a7db6b",
+      "sha256": "f134f463a6f8eab6abf6136917612e4aa9d12a8e9f1dc90bdd1dac896739c47e",
+      "lines": 116,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.TranslatedNormalSlabVolume.volume_shifted_normal_velocity_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C823TranslatedNormalSlabVolume.lean",
+        "source_sha256": "762bad47637420229e5a11e62338b1d566a568339848bd64920b0d53a5a7db6b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C823TranslatedNormalSlabVolume.olean",
+          "tmp/C823TranslatedNormalSlabVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.695,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c609-position-readbacks-slab-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C824SignedTimeDyadicCover.lean",
+      "target": "Boltzmann/HardSphere/SignedTimeDyadicCover.lean",
+      "source_sha256": "2828f3720c0d70286fb94f6dfdf16ae0496145dc2b98ae566a84b53708dc508b",
+      "sha256": "ca2ac52e0a591f1cfc9b9c6d70262d5ed6a3393ca6e024c498778c304f750264",
+      "lines": 127,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.SignedTimeDyadicCover.exists_signed_time_dyadic_cover",
+          "Boltzmann.HardSphere.SignedTimeDyadicCover.volume_abs_window",
+          "Boltzmann.HardSphere.SignedTimeDyadicCover.volume_signed_dyadic_shell_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C824SignedTimeDyadicCover.lean",
+        "source_sha256": "2828f3720c0d70286fb94f6dfdf16ae0496145dc2b98ae566a84b53708dc508b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C824SignedTimeDyadicCover.olean",
+          "tmp/C824SignedTimeDyadicCover.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 5.768,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c609-signed-time-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C825PositionTubeVelocitySlices.lean",
+      "target": "Boltzmann/HardSphere/PositionTubeVelocitySlices.lean",
+      "source_sha256": "e8e0c1969b48ee707096e6367008fbd0a6d6f46baf06e0120610ad923627c24c",
+      "sha256": "e5c150a669dd9845264470295d9380402479098f27c5f7f8ca3926348d92c601",
+      "lines": 171,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.PositionTubeVelocitySlices.volume_full_position_tube_le",
+          "Boltzmann.HardSphere.PositionTubeVelocitySlices.volume_normal_position_tube_le",
+          "Boltzmann.HardSphere.PositionTubeVelocitySlices.volume_perpendicular_position_tube_le"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.PositionTubeVelocitySlices.norm_le_div_abs_of_smul_norm_le"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C825PositionTubeVelocitySlices.lean",
+        "source_sha256": "e8e0c1969b48ee707096e6367008fbd0a6d6f46baf06e0120610ad923627c24c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C825PositionTubeVelocitySlices.olean",
+          "tmp/C825PositionTubeVelocitySlices.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.156,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c609-tube-slices-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C826SignedTimeSliceIntegral.lean",
+      "target": "Boltzmann/HardSphere/SignedTimeSliceIntegral.lean",
+      "source_sha256": "cc4b1ec4787c27d2b2f855cb1e94aac96bc02d7c88aaf6a8eef173e1102a39ac",
+      "sha256": "464c5ee3949339ff71fe65e1442e25454654ef211296ddbfd20b3fbb14792309",
+      "lines": 147,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.SignedTimeSliceIntegral.lintegral_le_of_signed_time_cover",
+          "Boltzmann.HardSphere.SignedTimeSliceIntegral.lintegral_le_logarithmic_signed_time_slices"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C826SignedTimeSliceIntegral.lean",
+        "source_sha256": "cc4b1ec4787c27d2b2f855cb1e94aac96bc02d7c88aaf6a8eef173e1102a39ac",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C826SignedTimeSliceIntegral.olean",
+          "tmp/C826SignedTimeSliceIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 5.141,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c609-slice-integral-tubes-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C827LinearVelocitySliceCoefficients.lean",
+      "target": "Boltzmann/Estimates/LinearVelocitySliceCoefficients.lean",
+      "source_sha256": "27e20fefd8e60385c1b2fca38e75507ccf5225cd76b0d89baec378d3f4b4ff20",
+      "sha256": "c8f4c55195652e24ad1a2c345e53a6022b1591cd6f7d8f087991fe25f79bffb8",
+      "lines": 126,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Estimates.LinearVelocitySliceCoefficients.volume_closedBall_le_linear",
+          "Boltzmann.Estimates.LinearVelocitySliceCoefficients.volume_shifted_normal_velocity_le_linear",
+          "Boltzmann.Estimates.LinearVelocitySliceCoefficients.volume_perpendicular_velocity_le_linear"
+        ],
+        "privates": [
+          "Boltzmann.Estimates.LinearVelocitySliceCoefficients.power_le_two_pow_mul"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C827LinearVelocitySliceCoefficients.lean",
+        "source_sha256": "27e20fefd8e60385c1b2fca38e75507ccf5225cd76b0d89baec378d3f4b4ff20",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C827LinearVelocitySliceCoefficients.olean",
+          "tmp/C827LinearVelocitySliceCoefficients.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.465,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c609-linear-slice-retry/results.json"
+      }
+    }
+  ]
+}

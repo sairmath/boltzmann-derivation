@@ -1,5 +1,20 @@
 # Progress log
 
+## C609: Direct translation of the position-time decomposition (2026-09-19)
+
+The [milestone](POSITION_TUBE_SLICES_C609.md) derives actual transported
+position identities and uniform translated tube volumes, then constructs
+the finite signed-time cover and integrates each shell with the precise
+4h cost. The logarithmic count and arbitrary-location tail are proved,
+not assumed. Existing c_d and the d>=2 perpendicular restriction remain.
+Six modules851lines15public3private passed strict23.288s/15.695s/5.768s/
+17.156s/5.141s/16.465s and source reviews. Production build65.312s/all8strict
+140.404s exited0; root receipt/compiler/axiom QA passed. Unchanged final
+verification remains required, with actual receipt in the checkpoint
+message. C608 completed/pushed892da4a4
+after unchanged final121.187s actual0 and independent QA. Actual original-Q
+position bounds, later-section dependencies and Section6 remain open.
+
 ## C608: Same-source remaining velocity pairs (2026-09-19)
 
 The [milestone](REMAINING_VELOCITY_GAIN_C608.md) transfers the C24, C/O34

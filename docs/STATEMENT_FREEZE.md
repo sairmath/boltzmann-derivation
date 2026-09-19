@@ -1,5 +1,21 @@
 # Statement review and freeze ledger
 
+## C609: Literal positions and translated slice integration (2026-09-19)
+
+[Scope](POSITION_TUBE_SLICES_C609.md), [freeze](POSITION_TUBE_SLICES_C609_SHA256.txt)
+and [transport](POSITION_TUBE_SLICES_C609_TRANSPORT.json) preserve exact actual angular phases,
+arbitrary centers/fixed velocity, signed real time, zero radii and the
+original interval in the time bound. The dyadic cover and logarithmic count
+are constructed. Shifted slabs do not supply a small-flux assertion.
+The numerical linear coefficients preserve existing c_d and the explicit
+dimension restriction; no old proof source is changed. All six scratch
+sources passed strict checks and source reviews; exact import/status-only
+promotion registers15public names once and excludes3private helpers.
+Production build65.312s/all8strict140.404s exited0; root receipt/compiler/
+axiom QA passed. Unchanged final verification remains required, with actual
+receipt in the checkpoint message. C608 completed/pushed892da4a4 with unchanged final
+121.187s actual0 and independent finalQA.
+
 ## C608: Literal serial/outgoing/O-cross source bounds (2026-09-19)
 
 [Scope](REMAINING_VELOCITY_GAIN_C608.md),

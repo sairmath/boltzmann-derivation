@@ -1,5 +1,23 @@
 # CC handoff: Boltzmann formalization
 
+## C609: Position tubes and the signed-time proof step (2026-09-19)
+
+C608 completed/pushed892da4a4: production79.981s/all7strict147.528s,
+unchanged final121.187s actual0, independent finalQA and exact push/readback.
+The [next milestone](POSITION_TUBE_SLICES_C609.md) proves literal angular
+transported positions, shifted normal/full/perpendicular tube slices,
+linear volume coefficients, and a constructed finite signed-time cover
+with its exact logarithmic integral bound. External centers, negative/zero
+time, original interval location and the separate tail are retained.
+Shifted slabs do not imply a small collision flux; original speed support
+is still needed in the source consumer. Six modules851lines15public3private
+passed scratch strict23.288s/15.695s/5.768s/17.156s/5.141s/16.465s;
+root and independent source reviews passed. Production build65.312s and
+all8strict140.404s exited0; root receipt/compiler/axiom QA passed. Unchanged
+final verification remains required, with actual receipt in the checkpoint
+message. Original-Q position norm/L1/log consumers and broader P9.2/P9.7/
+Section6 closure are not asserted by these local analytic steps.
+
 ## C608: Remaining canonical velocity-pair estimates (2026-09-19)
 
 C607 completed/pushed484f40d8: production75.718s/all6strict131.086s,
