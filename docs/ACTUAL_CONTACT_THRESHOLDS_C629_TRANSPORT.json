@@ -1,0 +1,109 @@
+{
+  "base": "aba53b62a12ab39180a52e5275ab41fb99bb8704",
+  "transform": "Exact scratch imports and status comments only; proofs and namespaces unchanged. Three modules derive exact half-axis real-power tube coefficients and actual incoming and both C output contact event time-volume gains retaining positive speed comparison constants. The original measures, phases, intervals and existential signed contact times are unchanged. Weighted source assembly and native mixed-fixed cut remain residual. No physical-indicator, unrestricted Delta or full proposition closure claimed.",
+  "sources": [
+    {
+      "source": "tmp/C918ContactTubeHalfThresholdGain.lean",
+      "target": "Boltzmann/HardSphere/ContactTubeHalfThresholdGain.lean",
+      "source_sha256": "bb5d41ef7d6f02624f0d702dcac17a71f8037d1e57140b45eae81bb25a109b7c",
+      "sha256": "2b634c1d923b8a1b6936010c334ad79e6346a5b8eae55c9cbb75ab5338b682c2",
+      "lines": 138,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.ContactTubeHalfThresholdGain.half_axis_radius_and_log_bounds",
+          "Boltzmann.HardSphere.ContactTubeHalfThresholdGain.contact_tube_half_axis_log_coefficient_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C918ContactTubeHalfThresholdGain.lean",
+        "source_sha256": "bb5d41ef7d6f02624f0d702dcac17a71f8037d1e57140b45eae81bb25a109b7c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C918ContactTubeHalfThresholdGain.olean",
+          "tmp/C918ContactTubeHalfThresholdGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 22.398,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c629-half-threshold-scaled-incoming-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C919ActualIncomingScaledHighSpeedTimeVolume.lean",
+      "target": "Boltzmann/Molecule/Definition93ActualIncomingScaledHighSpeedTimeVolume.lean",
+      "source_sha256": "d6b4d1db388a6489b3243b5eb0084692f5f41c67459bc1ad6e4c63a7d32dcb17",
+      "sha256": "b66ae7642448626ed715eec9a1622459d236122789098df52e7c53f8a1d4183b",
+      "lines": 122,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualIncomingScaledHighSpeedTimeVolume.lintegral_volume_angular_incoming_contact_exists_le_power_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C919ActualIncomingScaledHighSpeedTimeVolume.lean",
+        "source_sha256": "d6b4d1db388a6489b3243b5eb0084692f5f41c67459bc1ad6e4c63a7d32dcb17",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C919ActualIncomingScaledHighSpeedTimeVolume.olean",
+          "tmp/C919ActualIncomingScaledHighSpeedTimeVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.344,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c629-half-threshold-scaled-incoming-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C920ActualCOutputScaledHighSpeedTimeVolume.lean",
+      "target": "Boltzmann/Molecule/Definition93ActualCOutputScaledHighSpeedTimeVolume.lean",
+      "source_sha256": "c79bf7ebd6965910710aa09e41273d6afcf9a525576fdceb022336a5655496c2",
+      "sha256": "5148e38cb8387cf24a3d0fb701e66c06344af6e6371d152d3ba0183a5deb85e8",
+      "lines": 186,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualCOutputScaledHighSpeedTimeVolume.lintegral_volume_C_output_contact_exists_le_power_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C920ActualCOutputScaledHighSpeedTimeVolume.lean",
+        "source_sha256": "c79bf7ebd6965910710aa09e41273d6afcf9a525576fdceb022336a5655496c2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C920ActualCOutputScaledHighSpeedTimeVolume.olean",
+          "tmp/C920ActualCOutputScaledHighSpeedTimeVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.26,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c629-scaled-C-output-scratch/results.json"
+      }
+    }
+  ]
+}

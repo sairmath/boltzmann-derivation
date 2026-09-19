@@ -1,5 +1,32 @@
 # CC handoff: Boltzmann formalization
 
+## C629: Exact contact thresholds and scaled-speed event volumes (2026-09-19)
+
+C628 completed/pushed aba53b62 after build69.148s/all6strict128.505s,
+unchanged full107.135sactual0, allQA and safe exact push/readback.
+The [source map](ACTUAL_CONTACT_THRESHOLDS_C629.md) follows P9.3(1),
+printed78--79. The exact half-axis threshold yields the native polar
+coefficient16 with original ball term unchanged. Actual incoming C/O and
+both literal C output events now gain epsilon^upsilon under positive
+kappa speed comparison, with kappa only in near/shell terms. Fixed phases,
+original normal or sphere-times-velocity measure, signed Icc and second
+contact time remain unchanged. Native zero-axis nullity supplies only a
+real-time AE comparison; no event measurability or source-AE transfer.
+These are the matching thresholds needed by the proved original-D
+small-axis argument, not replacement coefficient-one assumptions.
+Three modules446lines4public0private passed current scratch strict and
+independent full-source/receipt reviews. Production6063 completed actual0:
+build93.632s/12840jobs and all5actual-pathstrict149.024s, with required
+trust0/warningAsError/autoImplicitfalse flags; root/independent receipt QA PASS.
+Strict-results SHA499480e2da405283b0a15df4a552a4d4daa2fbfbad26ca6d8c3ec79167b450f8.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ACTUAL_CONTACT_THRESHOLDS_C629_SHA256.txt) and
+[transport](ACTUAL_CONTACT_THRESHOLDS_C629_TRANSPORT.json) retain exact promotion.
+Half-axis actual event/source assembly, scaled weighted-source consumers,
+small-speed source gain, original second clock, mixed-fixed cut9.26,
+physical/weak indicators, essential/Delta/fullP9.3/P9.7/Section6 remain open.
+No independent first8closure; external/protected ownership unchanged.
+
 ## C628: Actual O output source and original comparison constants (2026-09-19)
 
 C627 completed/pushed f11ebd8d after production56.350s/all5strict115.260s,
