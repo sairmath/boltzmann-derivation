@@ -63,6 +63,9 @@ import Boltzmann.Estimates.AEWeightedCollisionTransport
 import Boltzmann.Estimates.ActualBottomPositionLogGain
 import Boltzmann.Estimates.ActualBottomPositionTubeBound
 import Boltzmann.Estimates.ActualBoundedTestDuhamel
+import Boltzmann.Estimates.ActualCCrossPositionPairBound
+import Boltzmann.Estimates.ActualCPositionPairLogGain
+import Boltzmann.Estimates.ActualCSerialPositionPairBound
 import Boltzmann.Estimates.ActualCharacteristicL1Continuity
 import Boltzmann.Estimates.ActualCrossVelocityLogGain
 import Boltzmann.Estimates.ActualEmptyOriginalSupportLogBound
@@ -74,6 +77,8 @@ import Boltzmann.Estimates.ActualIncomingVelocityLogGain
 import Boltzmann.Estimates.ActualLocalMassContinuity
 import Boltzmann.Estimates.ActualNormalPositionLogGain
 import Boltzmann.Estimates.ActualNormalPositionTubeBound
+import Boltzmann.Estimates.ActualOCrossPositionPairBound
+import Boltzmann.Estimates.ActualOCrossPositionPairLogGain
 import Boltzmann.Estimates.ActualOOutputPositionLogGain
 import Boltzmann.Estimates.ActualOOutputPositionTubeBound
 import Boltzmann.Estimates.ActualOneFixedTimeLogGain

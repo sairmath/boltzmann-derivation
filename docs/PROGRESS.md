@@ -1,5 +1,20 @@
 # Progress log
 
+## C613: C serial/cross and legal O-cross position gains (2026-09-19)
+
+The [milestone](REMAINING_POSITION_PAIRS_C613.md) completes separate
+canonical first-fixed-bottom position-pair consumers, preserving original
+Q/source/D/all-edge supports and exact normal/perpendicular/full coefficients.
+Actual-source AE cutoff equalities return the same Q with raw L1 derived,
+not assumed. Five modules1333lines9public0private passed scratch strict
+17.971s/17.132s/17.548s/17.279s/17.160s and independent source review.
+Production build69.002s/all7strict146.493s exited0; root receipt/compiler/
+axiom QA passed. Unchanged final verification remains required, with actual
+receipt in the checkpoint message. Two inherited EOF blank lines are retained
+as a harmless recorded hygiene exception. C612 is actually
+pushed882ffa84 with unchanged full107.171s actual0 and finalQA. No complete
+P9.2/9.7 or Section6 closure follows; indexed/all-free and other scopes remain.
+
 ## C612: Same-source O output and position-pair gains (2026-09-19)
 
 The [milestone](ACTUAL_POSITION_PAIRS_C612.md) proves legal O-output and

@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C613: Exact remaining position-pair source consumers (2026-09-19)
+
+[Scope](REMAINING_POSITION_PAIRS_C613.md), [freeze](REMAINING_POSITION_PAIRS_C613_SHA256.txt)
+and [transport](REMAINING_POSITION_PAIRS_C613_TRANSPORT.json) preserve
+scratch proofs except import/status substitutions. Nine public declarations
+are registered once; no private declarations. SAME Q/fixed/source/D and
+all-edge supports, exact rho or abs(epsilon)+rho and real coefficients
+remain; no OR factor or L1/source premise is introduced. All five scratch
+strict checks and independent full-source reviews passed. Production
+build69.002s/all7strict146.493s exited0; root receipt/compiler/axiom QA passed.
+Unchanged final verification remains required; actual receipt belongs in the
+checkpoint message. Exact EOF whitespace is retained as recorded in scope.
+C612 completed/pushed882ffa84
+with unchanged full107.171s actual0; external ownership is unchanged.
+
 ## C612: Literal O output and incoming/outgoing position pairs (2026-09-19)
 
 [Scope](ACTUAL_POSITION_PAIRS_C612.md), [freeze](ACTUAL_POSITION_PAIRS_C612_SHA256.txt)

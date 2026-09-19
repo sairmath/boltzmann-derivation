@@ -1,5 +1,21 @@
 # Paper-to-Lean crosswalk
 
+## C613: Proposition9.2 remaining canonical position pairs
+
+The [source map](REMAINING_POSITION_PAIRS_C613.md) follows full pp75--78
+and visual p78: exact C serial/cross and allowed O norm identities permit
+one actual-source AE cutoff per OR support. Existing normal/perpendicular/
+full tube integration gives SAME-Q norm, raw L1 and signed bounds; original
+D and ALL-edge support then give explicit and coefficient-one log gains.
+Every fixed coordinate, exact radius and arbitrary real Cv/Cx remains.
+Five scratch strict checks and independent source reviews passed.
+Production build69.002s/all7strict146.493s exited0; root receipt/compiler/
+axiom QA passed. Unchanged final verification remains required, with actual
+receipt in the checkpoint message. Two inherited EOF blank lines are retained
+without proof or statement changes. C612 completed/
+pushed882ffa84 after unchanged full107.171s actual0. Arbitrary-index,
+other-fixed/all-free/essential-supremum/physical/Delta/P9.7/Section6 remain.
+
 ## C612: Proposition9.2 permitted O output and pair-position cases
 
 The [source map](ACTUAL_POSITION_PAIRS_C612.md) follows full pp75--78 and

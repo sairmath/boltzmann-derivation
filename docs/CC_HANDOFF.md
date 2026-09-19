@@ -1,5 +1,23 @@
 # CC handoff: Boltzmann formalization
 
+## C613: Remaining canonical position-pair source gains (2026-09-19)
+
+C612 completed/pushed882ffa84: production72.638s/all9strict190.353s,
+unchanged full107.171s actual0, independent finalQA and safe exact push/readback.
+The [milestone](REMAINING_POSITION_PAIRS_C613.md) proves C serial/cross
+and allowed O cross source norm/L1/signed gains on SAME Q, followed by
+original-D/all-edge logarithmic consumers. Exact normal rho versus
+perpendicular/full abs(epsilon)+rho, d>=2 for the perpendicular case,
+original fixed tuple, signed time and real exponents are retained. No
+factor two is added for OR support. Five modules1333lines9public0private
+passed scratch strict17.971s/17.132s/17.548s/17.279s/17.160s and independent
+full-source review. Production build69.002s/all7strict146.493s exited0;
+root receipt/compiler/axiom QA passed. Unchanged final verification remains
+required, with actual stable-index receipt in the checkpoint message.
+Two inherited blank EOF lines are an explicitly retained hygiene exception.
+Index packaging, other fixed orientations/all-free, essential-supremum,
+physical/Delta/native/P9.7 and Section6 closure remain separate.
+
 ## C612: Actual position-pair and legal O-output gains (2026-09-19)
 
 C611 completed/pusheda220acab: production74.935s/all7strict162.201s,
