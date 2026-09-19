@@ -1,0 +1,518 @@
+{
+  "base": "b231acb738bd1c0458fb8ef85f8bb237b192ba14",
+  "transform": "Exact scratch-import substitutions and scratch-status/comment-reference cleanup only.",
+  "sources": [
+    {
+      "source": "tmp/C741ActualComponentCarrierPartition.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualComponentCarrierPartition.lean",
+      "source_sha256": "c4e70cda8b2996de0532885e1bd93511b9b69a3e743c365e0cd99cd98bc9fd38",
+      "sha256": "c4e70cda8b2996de0532885e1bd93511b9b69a3e743c365e0cd99cd98bc9fd38",
+      "lines": 152,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualComponentCarrierPartition.atomSigmaEquiv",
+          "Boltzmann.Molecule.ActualComponentCarrierPartition.atomSigmaEquiv_apply",
+          "Boltzmann.Molecule.ActualComponentCarrierPartition.atomSigmaEquiv_kind",
+          "Boltzmann.Molecule.ActualComponentCarrierPartition.edgeSigmaEquiv",
+          "Boltzmann.Molecule.ActualComponentCarrierPartition.edgeSigmaEquiv_apply",
+          "Boltzmann.Molecule.ActualComponentCarrierPartition.edgeSigmaEquiv_form",
+          "Boltzmann.Molecule.ActualComponentCarrierPartition.starSigmaEquiv",
+          "Boltzmann.Molecule.ActualComponentCarrierPartition.starSigmaEquiv_apply"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualComponentCarrierPartition.atom_mem_singleton_iff",
+          "Boltzmann.Molecule.ActualComponentCarrierPartition.sigmaSubtypeEquiv"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C741ActualComponentCarrierPartition.lean",
+        "source_sha256": "c4e70cda8b2996de0532885e1bd93511b9b69a3e743c365e0cd99cd98bc9fd38",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C741ActualComponentCarrierPartition.olean",
+          "tmp/C741ActualComponentCarrierPartition.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 25.34,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-components-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C742ActualComponentNormalization.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualComponentNormalization.lean",
+      "source_sha256": "fb1aaa8817a1f19d1bc21b1cd3b1f2796344d87efa530ce899a5beae0b06b340",
+      "sha256": "64da0beb9232fbbd16a681593e4926e0f07783ab48263a5fe9515e300ac1464d",
+      "lines": 82,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualComponentNormalization.atomCount_sum",
+          "Boltzmann.Molecule.ActualComponentNormalization.starEdges_card_sum",
+          "Boltzmann.Molecule.ActualComponentNormalization.associatedEpsilonExponent_sum",
+          "Boltzmann.Molecule.ActualComponentNormalization.associatedEpsilonFactor_prod"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C742ActualComponentNormalization.lean",
+        "source_sha256": "fb1aaa8817a1f19d1bc21b1cd3b1f2796344d87efa530ce899a5beae0b06b340",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C742ActualComponentNormalization.olean",
+          "tmp/C742ActualComponentNormalization.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 29.169,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-components-notation-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C743ActualComponentCoordinates.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualComponentCoordinates.lean",
+      "source_sha256": "fbcdeab285a7e53d7373889815c9c4fa753ab28327eaeecf39f73845337c3705",
+      "sha256": "8b804f1292897bafdd8c084c7f0c3fa189132daf5168905bddfedaabd8e74d46",
+      "lines": 109,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualComponentCoordinates.phaseMeasurableEquiv",
+          "Boltzmann.Molecule.ActualComponentCoordinates.timeMeasurableEquiv",
+          "Boltzmann.Molecule.ActualComponentCoordinates.phaseMeasurableEquiv_apply",
+          "Boltzmann.Molecule.ActualComponentCoordinates.timeMeasurableEquiv_apply",
+          "Boltzmann.Molecule.ActualComponentCoordinates.measurePreserving_phaseMeasurableEquiv",
+          "Boltzmann.Molecule.ActualComponentCoordinates.measurePreserving_timeMeasurableEquiv",
+          "Boltzmann.Molecule.ActualComponentCoordinates.associatedMeasurableEquiv",
+          "Boltzmann.Molecule.ActualComponentCoordinates.measurePreserving_associatedMeasurableEquiv"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C743ActualComponentCoordinates.lean",
+        "source_sha256": "fbcdeab285a7e53d7373889815c9c4fa753ab28327eaeecf39f73845337c3705",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C743ActualComponentCoordinates.olean",
+          "tmp/C743ActualComponentCoordinates.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.367,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-components-real-carrier-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C744ActualComponentProductCoordinates.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualComponentProductCoordinates.lean",
+      "source_sha256": "4e425fd58b43b3abd6c6f0ad7b2cc92bbc001f06c6020090c67acdede8304554",
+      "sha256": "81892adc1ddf15dbeecb9521c6ea5cbcf7a41aa51463275082429123b647c99e",
+      "lines": 142,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualComponentProductCoordinates.dependentPiProdMeasurableEquiv",
+          "Boltzmann.Molecule.ActualComponentProductCoordinates.measurePreserving_dependentPiProdMeasurableEquiv",
+          "Boltzmann.Molecule.ActualComponentProductCoordinates.associatedMeasurableEquiv",
+          "Boltzmann.Molecule.ActualComponentProductCoordinates.associatedMeasurableEquiv_phase",
+          "Boltzmann.Molecule.ActualComponentProductCoordinates.associatedMeasurableEquiv_time",
+          "Boltzmann.Molecule.ActualComponentProductCoordinates.associatedMeasurableEquiv_symm_phase",
+          "Boltzmann.Molecule.ActualComponentProductCoordinates.associatedMeasurableEquiv_symm_time",
+          "Boltzmann.Molecule.ActualComponentProductCoordinates.measurePreserving_associatedMeasurableEquiv"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C744ActualComponentProductCoordinates.lean",
+        "source_sha256": "4e425fd58b43b3abd6c6f0ad7b2cc92bbc001f06c6020090c67acdede8304554",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C744ActualComponentProductCoordinates.olean",
+          "tmp/C744ActualComponentProductCoordinates.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 26.678,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-components-pi-product-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C745ActualComponentProfileDensity.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualComponentProfileDensity.lean",
+      "source_sha256": "5e8560838b7eb037cb09afc149e14251935e5a5dabb67cefacb39d1afe81af1d",
+      "sha256": "e71279338a661373462c6a6f0ff2e627e4036a779f6e1d25da02a0b331234178",
+      "lines": 244,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualComponentProfileDensity.fixedEdgeOriginal",
+          "Boltzmann.Molecule.ActualComponentProfileDensity.fixedRestriction",
+          "Boltzmann.Molecule.ActualComponentProfileDensity.measurable_fixedRestriction",
+          "Boltzmann.Molecule.ActualComponentProfileDensity.associatedRestriction",
+          "Boltzmann.Molecule.ActualComponentProfileDensity.pullback_glue",
+          "Boltzmann.Molecule.ActualComponentProfileDensity.componentPresentations",
+          "Boltzmann.Molecule.ActualComponentProfileDensity.componentProfiles",
+          "Boltzmann.Molecule.ActualComponentProfileDensity.componentResidual_eq",
+          "Boltzmann.Molecule.ActualComponentProfileDensity.componentFactor_eq",
+          "Boltzmann.Molecule.ActualComponentProfileDensity.profileFluxProduct_eq_prod",
+          "Boltzmann.Molecule.ActualComponentProfileDensity.fixedProfileFluxDensity_eq_prod"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C745ActualComponentProfileDensity.lean",
+        "source_sha256": "5e8560838b7eb037cb09afc149e14251935e5a5dabb67cefacb39d1afe81af1d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C745ActualComponentProfileDensity.olean",
+          "tmp/C745ActualComponentProfileDensity.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 26.355,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-joint-density-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C746FinitePiDensity.lean",
+      "target": "Boltzmann/Molecule/Definition818FinitePiDensity.lean",
+      "source_sha256": "b20866c34ea9aa5a233afd001195dacab9ace37fbafeb6eca2682237652f16bf",
+      "sha256": "b20866c34ea9aa5a233afd001195dacab9ace37fbafeb6eca2682237652f16bf",
+      "lines": 87,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.FinitePiDensity.lintegral_pi_prod",
+          "Boltzmann.Molecule.FinitePiDensity.pi_withDensity"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.FinitePiDensity.lintegral_fin_prod"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C746FinitePiDensity.lean",
+        "source_sha256": "b20866c34ea9aa5a233afd001195dacab9ace37fbafeb6eca2682237652f16bf",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C746FinitePiDensity.olean",
+          "tmp/C746FinitePiDensity.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 4.594,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-joint-density-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C747ActualComponentProfileMeasure.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualComponentProfileMeasure.lean",
+      "source_sha256": "5c58d92879e3eab43591646ca5539c1eb1d0e5ed7881f715c1eb574bc8800954",
+      "sha256": "c886a2faa318a4e10a3cf648af3d2efd4cadfecb02950ff6904eb18bea614d61",
+      "lines": 152,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualComponentProfileMeasure.componentProductMeasure",
+          "Boltzmann.Molecule.ActualComponentProfileMeasure.map_fixedProfileFluxKernel",
+          "Boltzmann.Molecule.ActualComponentProfileMeasure.lintegral_fixedProfileFluxKernel_eq_componentProduct"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualComponentProfileMeasure.componentProductMeasure_eq_withDensity"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C747ActualComponentProfileMeasure.lean",
+        "source_sha256": "5c58d92879e3eab43591646ca5539c1eb1d0e5ed7881f715c1eb574bc8800954",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C747ActualComponentProfileMeasure.olean",
+          "tmp/C747ActualComponentProfileMeasure.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 38.111,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-profile-measure-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C748ActualComponentNormalizedMeasure.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualComponentNormalizedMeasure.lean",
+      "source_sha256": "6a59d43824966856d1c594122da4ce2a9c2ef8cc8dc8cc4b4b11065c4107bbdd",
+      "sha256": "69318f2099c316f895be7919cfb66086e41ffb1f9379e1a20c538da3cac9cb40",
+      "lines": 142,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualComponentNormalizedMeasure.map_normalized_fixedProfileFluxKernel",
+          "Boltzmann.Molecule.ActualComponentNormalizedMeasure.lintegral_normalized_fixedProfileFluxKernel_eq_componentProduct"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualComponentNormalizedMeasure.pi_smul_finite",
+          "Boltzmann.Molecule.ActualComponentNormalizedMeasure.sigmaFinite_fixedProfileFluxKernel"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C748ActualComponentNormalizedMeasure.lean",
+        "source_sha256": "6a59d43824966856d1c594122da4ce2a9c2ef8cc8dc8cc4b4b11065c4107bbdd",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C748ActualComponentNormalizedMeasure.olean",
+          "tmp/C748ActualComponentNormalizedMeasure.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.88,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-profile-measure-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C749ActualComponentLeafKernel.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualComponentLeafKernel.lean",
+      "source_sha256": "1fe5b95292566215908536a40da65ae97d37df71317aec037c91ff325f541b9c",
+      "sha256": "6fdbf65da0cf090822d152f6eaff028de0ae7d02dfc8408b9aff9a82e6ff148e",
+      "lines": 178,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualComponentLeafKernel.normalizedComponentProductMeasure",
+          "Boltzmann.Molecule.ActualComponentLeafKernel.assembledLeafMeasure",
+          "Boltzmann.Molecule.ActualComponentLeafKernel.assembledLeafMeasure_eq",
+          "Boltzmann.Molecule.ActualComponentLeafKernel.componentLeafKernel",
+          "Boltzmann.Molecule.ActualComponentLeafKernel.componentLeafKernel_apply",
+          "Boltzmann.Molecule.ActualComponentLeafKernel.componentLeafKernel_eq",
+          "Boltzmann.Molecule.ActualComponentLeafKernel.isSFiniteKernel_componentLeafKernel",
+          "Boltzmann.Molecule.ActualComponentLeafKernel.lintegral_componentLeafKernel"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C749ActualComponentLeafKernel.lean",
+        "source_sha256": "1fe5b95292566215908536a40da65ae97d37df71317aec037c91ff325f541b9c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C749ActualComponentLeafKernel.olean",
+          "tmp/C749ActualComponentLeafKernel.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.648,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-profile-measure-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C750ActualComponentRefinedCutTree.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualComponentRefinedCutTree.lean",
+      "source_sha256": "c2d110a0cfc3f9e597cd323246304149f58b71e53e9af310ba01e971b497c1c9",
+      "sha256": "4bcfff54267231bd3183132b1a78573f2ce80fca8f1c9c36705fbdf96f428009",
+      "lines": 188,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualComponentRefinedCutTree.componentRefinedKernel",
+          "Boltzmann.Molecule.ActualComponentRefinedCutTree.componentRefinedKernel_eq_normalized",
+          "Boltzmann.Molecule.ActualComponentRefinedCutTree.isSFiniteKernel_componentRefinedKernel",
+          "Boltzmann.Molecule.ActualComponentRefinedCutTree.componentRefinedKernel_eq_original",
+          "Boltzmann.Molecule.ActualComponentRefinedCutTree.lintegral_componentRefinedKernel_eq_original"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C750ActualComponentRefinedCutTree.lean",
+        "source_sha256": "c2d110a0cfc3f9e597cd323246304149f58b71e53e9af310ba01e971b497c1c9",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C750ActualComponentRefinedCutTree.olean",
+          "tmp/C750ActualComponentRefinedCutTree.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.52,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-profile-measure-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C751ActualCutTreeFinalComponentOrder.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualCutTreeFinalComponentOrder.lean",
+      "source_sha256": "759185e81eb01d1d987dc68b44979b57c2b0317714b0e13bc56d12f490cd1302",
+      "sha256": "afabc68f2bb7e103c4ff4a9eaed654b624052e25065868d0bfb79d750cb1b911",
+      "lines": 167,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.TerminalComponent",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.terminalCount",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.terminalEquivFin",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.terminalComponentFintype",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.card_terminalComponent",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.terminalEquivFin_leaf",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.terminalEquivFin_inl",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.terminalEquivFin_inr",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.free_before_fixed",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.terminalData",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.terminalWellFormed",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.terminalData_leaf",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.terminalData_inl",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.terminalData_inr",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.orderedTerminalData",
+          "Boltzmann.Molecule.ActualCutTreeFinalComponentOrder.orderedTerminalData_rank"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C751ActualCutTreeFinalComponentOrder.lean",
+        "source_sha256": "759185e81eb01d1d987dc68b44979b57c2b0317714b0e13bc56d12f490cd1302",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C751ActualCutTreeFinalComponentOrder.olean",
+          "tmp/C751ActualCutTreeFinalComponentOrder.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.59,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-terminal-theorem-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C752FiniteOrderedJointIntegral.lean",
+      "target": "Boltzmann/Molecule/Definition818FiniteOrderedJointIntegral.lean",
+      "source_sha256": "7ddbbb718e4c5b2d4360d2eb91cd31ffafe17913de3d088f233d5bf931e7ab3e",
+      "sha256": "fce0772c9711eadf5565b605e73e6ca0045922999d96dcc7637395c1dd72ee58",
+      "lines": 118,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.FiniteOrderedJointIntegral.finIteratedLIntegral",
+          "Boltzmann.Molecule.FiniteOrderedJointIntegral.lintegral_pi_eq_finIterated",
+          "Boltzmann.Molecule.FiniteOrderedJointIntegral.orderedLIntegral",
+          "Boltzmann.Molecule.FiniteOrderedJointIntegral.lintegral_pi_eq_ordered",
+          "Boltzmann.Molecule.FiniteOrderedJointIntegral.orderedLIntegral_eq_of_orders"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C752FiniteOrderedJointIntegral.lean",
+        "source_sha256": "7ddbbb718e4c5b2d4360d2eb91cd31ffafe17913de3d088f233d5bf931e7ab3e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C752FiniteOrderedJointIntegral.olean",
+          "tmp/C752FiniteOrderedJointIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 4.876,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-joint-density-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C753ActualComponentOrderedLeafIntegral.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualComponentOrderedLeafIntegral.lean",
+      "source_sha256": "d1093434a803be5eabdf7a5ccffff9e0bad8aebfdf181a06866681edc1636b61",
+      "sha256": "8d761e056e836b5b8a55be1c3a17466068b503f72e9edf35d10dc059f404354a",
+      "lines": 101,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualComponentOrderedLeafIntegral.lintegral_componentLeafKernel_eq_ordered"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualComponentOrderedLeafIntegral.sigmaFinite_normalizedProfileMeasure"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C753ActualComponentOrderedLeafIntegral.lean",
+        "source_sha256": "d1093434a803be5eabdf7a5ccffff9e0bad8aebfdf181a06866681edc1636b61",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C753ActualComponentOrderedLeafIntegral.olean",
+          "tmp/C753ActualComponentOrderedLeafIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.76,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c590-terminal-theorem-retry/results.json"
+      }
+    }
+  ]
+}

@@ -1,5 +1,21 @@
 # Progress log
 
+## C590: Actual complete-component measures and recursive refinement (2026-09-19)
+
+Thirteen sources/1862 lines/81 public declarations/seven private helpers
+prove actual singleton-component carrier recovery, exact normalization,
+ordinary coordinate volumes and independently constructed component-profile
+measure identities. Component products replace EVERY actual cut-tree leaf;
+internal copied-boundary dependence and the entire joint Q are preserved.
+All current scratch strict checks exited zero. Production build174.514s
+and all15 actual-path strict checks271.584s also exited zero; exact
+receipt/compiler/axiom QA passed. [Scope and evidence](ACTUAL_COMPONENT_REFINEMENT_C590.md)
+retain original-source all-C, the missing flattened global dependent
+evaluator, and native singular/physical Q/general C/O/Delta boundaries.
+The unchanged final full-gate receipt belongs to the commit message.
+No previous production source is changed; root continues
+Section6+ while the external Section3--5 worker retains proof ownership.
+
 ## C589: Canonical component certificate derivation (2026-09-18)
 
 Integrated the scoped d4a6dfd3 delta into the isolated main-baseline index:

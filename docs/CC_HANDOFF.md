@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## C590: Complete components at each actual cut-tree leaf (2026-09-19)
+
+C589 is verified and pushed at b231acb7; the newer external worker tail is
+preserved. Root resumes direct Section6+ paper translation. The 13-module
+[C590 milestone](ACTUAL_COMPONENT_REFINEMENT_C590.md) proves actual carrier,
+normalization, density and ordinary measure factorization at every leaf,
+retaining isolated empty edges, inherited fixed tuples and the SAME joint Q.
+Internal cut recursion stays dependent free-before-fixed; original-source
+equality retains all-C. Ordered leaf integration and global structural
+terminal ordering are proved separately; their single flattened dependent
+global evaluator is still missing. Production build174.514s and all15
+actual-path strict checks271.584s exited zero; exact receipt/axiom QA passed.
+The unchanged final full-gate receipt belongs to the commit message. Native
+singular/general C/O/physical Q/Delta and full P8.18 remain open. Section3--5
+and later externally owned proof work are not duplicated.
+
 ## C589: Root-owned Section5 certificate integration (2026-09-18)
 
 The user requested integration now rather than waiting for the worker gate.

@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C590: Definition8.16 / (8.7) actual complete-component refinement
+
+Locked pp68--75, especially printed p74: the [source map](ACTUAL_COMPONENT_REFINEMENT_C590.md)
+connects actual singleton complete-component partitions, original (7.6)
+normalizations, unchanged ordinary volume and local profile densities to
+the actual cut-tree leaf kernels. Every leaf is refined, including isolated
+empty edges. Internal free-outer/fixed-inner composition stays dependent.
+The actual global terminal ordering and SAME-Q ordered leaf integration
+are proved, but not their single flattened dependent global evaluator.
+Original-source equality still needs all-C; no physical Q limit, unrestricted
+Delta, general mixed C/O singular operation, or full Proposition8.18 follows.
+All13 production sources, umbrella and public audit passed strict checking;
+the production build also exited zero. The unchanged final full-gate
+receipt belongs to the commit message. Earlier C581 results are reused unchanged.
+
 ## C587: Literal-union grouping and proved normal-form consumers
 
 Printed pp41 and 52: genuine literal coproduct carriers and ordered (5.59)

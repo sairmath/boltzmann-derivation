@@ -1,5 +1,21 @@
 # Statement review and freeze ledger
 
+## C590: Exact component-profile refinement (2026-09-19)
+
+[Thirteen-source freeze](ACTUAL_COMPONENT_REFINEMENT_C590_SHA256.txt) and
+[transport](ACTUAL_COMPONENT_REFINEMENT_C590_TRANSPORT.json) record exact
+successful scratch hashes and import/comment-only production promotion.
+The 81 public declarations, including the named Fintype instance, are
+registered once; seven private helpers are excluded. [Qualified scope](ACTUAL_COMPONENT_REFINEMENT_C590.md)
+preserves arbitrary fixed orientations, empty-edge components, pointwise
+finite profiles, the same joint Q, positive epsilon in normalized measure
+transport and all-C only for original-source cut equality. Global terminal
+order and within-leaf ordered integrals are distinct from a flattened global
+dependent evaluator. Production build and all15 actual-path strict checks
+exited zero; receipt/compiler/standard-axiom QA passed. The final unchanged
+full-gate receipt belongs to the commit message. No singular Delta or full
+Section8 closure is claimed.
+
 ## C589: Canonical certificate and corrected provenance (2026-09-18)
 
 [Four-source freeze](SECTION5_CERTIFICATE_C589_SHA256.txt) and
