@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C586: Corrected enumeration subcarriers and candidate recollision discharge
+
+Definition 3.20, Proposition 3.25, Proposition 7.2 and the pp57--59 gluing
+context map to seven reviewed modules, with exact bounds and label data.
+[The integration review](CORRECTED_FAMILY_ENUMERATIONS_C586.md) separates
+genuine T/TError finiteness from the bounded F-error subcarriers. It also
+records the root-cap/forest criterion under the unchanged inherited-label
+kernel premise; the weighted equation-(5.88) correspondence is still open.
+Current-main build and all nine strict checks exited zero. The final
+unchanged full-gate receipt belongs to the merge message.
+
 ## C585: Conditional Section 12 algorithm delivery
 
 The incoming source maps Definitions 12.1--12.16, identity (12.1), the
@@ -49255,3 +49266,58 @@ including the 18,463-declaration global axiom audit. The separate audit of
 all 204 new public declarations also passed; only `propext`,
 `Classical.choice` and `Quot.sound` occur. Exact process exits, log hashes
 and scope are recorded in the worker status. No merge or push was performed.
+
+## CYCLE 315 / C586 review: exact T and bounded error-carrier enumerations
+
+Locked Definition 3.20, printed pp31--32; Proposition 3.25 and Remark 3.26,
+pp33--34; Proposition 7.2 proof part 1, p63. This entry integrates the new
+six-module worker delivery through b9ec5e2c with its actual carrier scope.
+
+ExactLayerCarrierBounds separates root, non-strict component-cluster, and
+per-cluster caps and proves the corresponding line, C/O-atom and atom
+bounds. ExactDefinition320TFinite proves the corrected single-layer T
+quotient finite without Definition57320ExactTCompatibility, using its
+literal unique root label 1. ExactDefinition320TErrorRootFiberFinite uses
+the existing certified O-creation to preserve lines/links/layers and add
+exactly one atom, proving fixed-root-fiber finiteness for corrected TError.
+
+The other two finite-fiber results concern explicitly restricted carriers:
+ExactIsFErrorRepresentativeBounded adds top-layer retained caps to the
+existing error predicate; ExactIsFTruncationErrorRepresentativeBounded
+adds per-cluster top-layer caps to the existing truncation-error predicate.
+No existing predicate is replaced. Neither additional-cap implication nor
+full-carrier equality/coverage is proved here. In particular, the all-C
+connected atom-bearing portion cannot simply replace the complete line
+carrier: Definition 3.20(4) permits isolated empty root ends. Relating the
+complete-layer (3.7) caps to every C-skeleton cluster remains a bridge.
+
+Proposition325CorrectedRootFiberClassEnumerations is a NEW five-field
+record using those bounded error subcarriers. Its constructor has no extra
+numerical premises, since the restrictions are already in its field types.
+The regular-F enumeration was previously available and is reused; the
+toSourceExactF projection supplies that existing boundary only. This is
+not an inhabitant of the legacy full-error-family record, not a rewrite of
+the paper's carriers, and not a proof of all Proposition 3.25 dependencies.
+The source quotients preserve literal root labels and forget only the
+allowed nonroot labels in their equality-of-code arguments.
+
+Still open here: full error-source coverage/identification, physical
+integral realizations, equations (3.16)--(3.20), cardinality estimates,
+L1 bounds and any Proposition 3.25 formula or existence statement.
+No conclusion about paper invalidity or authority to choose a weaker
+reading is inferred from this implementation. Root performs integration
+only; Sections 3--5 proof development remains externally owned.
+
+See [integration and verification](CORRECTED_FAMILY_ENUMERATIONS_C586.md).
+
+## C586 addition: equation-(5.88) candidate recollision discharge
+
+Locked printed pp57--59 and Definition3.20(1a), p31.
+`Equation588CandidateFrontierReduced.lean` connects the existing candidate
+criterion to its already-proved layer-cluster recollision bounds. Its three
+theorems reduce clause(1a) to positive-layer root caps and, under the SAME
+inherited-label-kernel certificate, reduce the full representative criterion
+to those root caps plus the first piece's bottom initial-link forest.
+No kernel existence, full admissible-index identification, quotient coverage,
+weighted summation or equation(5.88) integral identity is supplied. Existing
+literal-domain noninjectivity does not refute the weighted paper identity.

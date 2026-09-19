@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## C586: Recreated worker branch, enumerations and candidate criterion (2026-09-18)
+
+C585 is verified and pushed at 5c5d221382548e8f4d329caf2f0e4d6618085460;
+its exact remote Section 12 delivery was deleted. The three previously
+integrated physical/residual/Section 10 remotes were also safely deleted.
+The Section 11 worker recreated its remote branch and added eight commits
+through 6583a6e7: seven modules and 118 public declarations, fully reviewed.
+[Qualified scope and verification](CORRECTED_FAMILY_ENUMERATIONS_C586.md).
+T and certified TError finiteness are genuine; the two F-error enumerations
+use bounded subcarriers without full-carrier coverage. The candidate theorem
+discharges recollision caps but retains the inherited-label kernel, root
+caps and first-piece forest. Build and all nine strict checks exited zero;
+the final unchanged full-gate receipt belongs to the merge message.
+Root performs integration only; Sections 3--5 remain externally owned.
+The former root proof queue and existing heartbeat remain paused.
+
 ## C585: Qualified Section 12 delivery integration (2026-09-18)
 
 Worker a2156fd7 is normalized without duplicate old ancestry. Both parallel

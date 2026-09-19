@@ -1,5 +1,17 @@
 # Statement review and freeze ledger
 
+## C586: Enumerations and reduced candidate criterion (2026-09-18)
+
+[Seven-source manifest](CORRECTED_FAMILY_ENUMERATIONS_C586_SHA256.txt) and
+[exact transport](CORRECTED_FAMILY_ENUMERATIONS_C586_TRANSPORT.json) freeze
+worker 6583a6e7: 118 public declarations, no private helpers, three sources
+byte-identical and four scope-comment-only corrections. Prior main sources
+are unchanged. [Scope](CORRECTED_FAMILY_ENUMERATIONS_C586.md) preserves the
+bounded F-error carriers and supplied inherited-label-kernel certificate;
+neither full error-carrier coverage nor weighted equation (5.88) is claimed.
+Current-main build and all nine actual-path strict checks exited zero;
+the final unchanged full-gate receipt belongs to the merge message.
+
 ## C585: Qualified Section 12 source transport (2026-09-18)
 
 [The 60-source manifest](SECTION12_DELIVERY_C585_SHA256.txt) and

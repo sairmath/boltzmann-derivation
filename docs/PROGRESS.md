@@ -1,5 +1,19 @@
 # Progress log
 
+## C586: Additional delivery on the recreated Section 11 branch (2026-09-18)
+
+Reviewed eight new worker commits through 6583a6e7, preserving all seven
+source modules and 118 public declarations. Four scope-comment corrections
+retain exact non-comment bytes. T/TError finiteness, bounded F-error fiber
+enumerations, and the existing-candidate recollision discharge are accepted
+at their stated premises, not as Section 3--5 or equation-(5.88) closure.
+[Source transport and review](CORRECTED_FAMILY_ENUMERATIONS_C586.md).
+Current-main build (205.967s) and all nine strict checks (190.529s) exited
+zero. Source/transport, semantic and receipt/axiom reviews passed. The final
+unchanged full-gate receipt is recorded in the merge message.
+C585 is pushed; Section 12 and the three already-integrated worker remotes
+are cleaned up with local branches, worktrees and backup refs preserved.
+
 ## C585: Conditional Section 12 worker results (2026-09-18)
 
 Prepared 60 incoming source paths with exact recorded compatibility
