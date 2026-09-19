@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C591: Actual terminal charts and prefix causality (2026-09-19)
+
+[Three-source freeze](ACTUAL_TERMINAL_CAUSALITY_C591_SHA256.txt) and
+[exact transport](ACTUAL_TERMINAL_CAUSALITY_C591_TRANSPORT.json) record the
+strictly checked scratch inputs. Twenty public names are registered once;
+there are no private declarations. [Scope](ACTUAL_TERMINAL_CAUSALITY_C591.md)
+preserves literal terminal data, inherited/copied fixed tuples, all complete
+components, the same joint Q and dependent child ordering. No source law
+or measurable-evaluator premise is added. Production build and all five
+actual-path strict checks exited zero; root receipt/compiler/standard-axiom
+QA passed. Final unchanged full-gate evidence belongs to the commit message.
+Flat-prefix execution and native singular/Delta closure are not
+inferred from coordinate causality.
+
 ## C590: Exact component-profile refinement (2026-09-19)
 
 [Thirteen-source freeze](ACTUAL_COMPONENT_REFINEMENT_C590_SHA256.txt) and

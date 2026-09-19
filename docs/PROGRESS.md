@@ -1,5 +1,19 @@
 # Progress log
 
+## C591: Literal terminal chart and causal ordered recursion (2026-09-19)
+
+Three modules/570 lines/20 public declarations connect the actual global
+terminal carriers to original variables, prove direct dependent ordered
+evaluation, and remove current/future-coordinate dependence from each
+actual terminal fixed tuple. Continuation measurability is derived, not
+assumed. All three scratch checks exited zero; production build85.493s and
+all five actual-path strict checks114.929s also exited zero. Root receipt/
+compiler/axiom QA passed. The final unchanged full-gate receipt belongs to
+the commit message. [Source map and scope](ACTUAL_TERMINAL_CAUSALITY_C591.md)
+retain all-C source equality, flat-prefix descent/concatenation, literal
+edge/printed-bottom identification and native singular/physical boundaries.
+No previous source or externally owned proof is changed.
+
 ## C590: Actual complete-component measures and recursive refinement (2026-09-19)
 
 Thirteen sources/1862 lines/81 public declarations/seven private helpers

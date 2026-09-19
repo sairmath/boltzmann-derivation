@@ -1,5 +1,22 @@
 # CC handoff: Boltzmann formalization
 
+## C591: Actual ordered evaluation and fixed-tuple causality (2026-09-19)
+
+C590 is verified/pushed82bd1790. [C591](ACTUAL_TERMINAL_CAUSALITY_C591.md)
+connects original coordinates to all actual ordered terminals, identifies
+the directly integrated dependent recursion with the component-refined
+kernel, and proves current fixed tuples depend only on strictly earlier
+terminal coordinates. The copied boundary uses the SAME free output;
+all-C remains only in the source-law consumer. Three scratch sources passed
+strict checks; production build85.493s and all five actual-path strict
+checks114.929s exited zero. Root receipt/axiom QA passed; unchanged final
+full verification remains required, with its receipt in the commit message.
+Flat-prefix execution
+still needs measurable prefix descent and block concatenation. The literal
+earlier-edge witness, printed-bottom anchor bridge and native singular/
+general C/O/physical Q/Delta/P8.18 closure remain separate. External proof
+ownership and original definitions are preserved.
+
 ## C590: Complete components at each actual cut-tree leaf (2026-09-19)
 
 C589 is verified and pushed at b231acb7; the newer external worker tail is

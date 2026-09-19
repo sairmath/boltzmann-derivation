@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C591: Definition8.16 / Remark8.17 / p74 ordered induction
+
+The [three-source map](ACTUAL_TERMINAL_CAUSALITY_C591.md) gives the actual
+global terminal coordinate chart, direct dependent ordered evaluator and
+earlier-coordinate-only terminal fixed tuples. This is a literal
+ordinary-profile realization of the recursive ordering, including empty
+components and unchanged joint Q; it is not a global independent product.
+The flat Fin-prefix execution, literal earlier-edge witness and inherited
+printed-bottom anchor correspondence remain separate. Source equality
+keeps all-C and physical/singular limits remain open. Scratch strict checks
+passed; production build and all five actual-path strict checks also exited
+zero. Root exact receipt/axiom QA passed. The unchanged final full gate is
+required before checkpointing; its receipt belongs to the commit message.
+
 ## C590: Definition8.16 / (8.7) actual complete-component refinement
 
 Locked pp68--75, especially printed p74: the [source map](ACTUAL_COMPONENT_REFINEMENT_C590.md)
