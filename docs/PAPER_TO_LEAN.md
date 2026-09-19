@@ -41569,6 +41569,69 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 324: Definitions 4.6 and 4.8 on almost-everywhere realizations (2026-09-18)
+
+Locked source: Definition 4.1, printed page 34; Proposition 4.5(1), printed
+page 35; Definition 4.6, equations (4.5)-(4.6) and Proposition 4.7, printed
+pages 35-36; Definition 4.8 and Section 4.3, printed pages 37-39.
+
+Proposition 4.5(1) provides the E- and T-dynamics for almost every initial
+configuration.  `Definition46Context` and `Definition48SectorDynamics` store
+total realizations, and for the E-dynamics that type is provably empty, so
+every statement conditional on those records is vacuous there.  CYCLE 321
+gave the repaired carrier `ModifiedDynamicsAERealization` the flow machinery
+Section 4 consumes.  This entry restates the two records and the
+definitions on them.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The repaired E- and T-realizations | `ExtendedDynamicsAERealization`, `Definition43TruncatedDynamicsAERealization` (`TruncatedDomainAE.lean`) | Certificates off a null exceptional set. |
+| Definition 4.6's inputs | `Definition46AEContext`, `Definition46Context.toAE`, `Definition46AEContext.Good`, `.ae_good` | The total context embeds with empty exceptional set; almost every initial configuration is good. |
+| The E-history and its reduction | `Definition46AEContext.extendedHistory`, `.extendedReductionView` | Defined at good initial configurations. |
+| **Equations (4.5)-(4.6)** | `Definition46AEContext.TruncatedDomainMembership`, `.truncatedDomain`, `.errorDomain`, `.good_of_mem_truncatedDomain`, `.exceptional_subset_errorDomain`, `.truncatedDomainIndicator` | The truncated domain consists of good initial configurations whose selected reduction admits a cluster partition; the exceptional null set lies in the error domain. |
+| Agreement with the total context | `Definition46Context.toAE_truncatedDomainMembership_iff`, `.toAE_truncatedDomain`, `.toAE_errorDomain` and the history and reduction `rfl` lemmas | On a total context the repaired domains are the present ones. |
+| Proposition 4.7 | `Proposition47AEClaim`, `proposition47AEClaim_toAE_iff` | The T- and E-flow maps agree on the truncated domain for every `t ∈ [0, tau]`; on total data this is the present claim. |
+| Definition 4.8's transports | `definition48AEModifiedTransport` with `_apply` and `_ofTotal`, `Definition48SectorAEDynamics`, `Definition48SectorDynamics.toAE`, `.domainContext`, `.extendedTransport`, `.truncatedTransport`, `.extendedPositiveTransport`, `.truncatedPositiveTransport`, and the four `toAE_*Transport` agreements | The sector dynamics with almost-everywhere realizations and the `L^1` preservation of Proposition 4.5(4); every transport agrees with the present one on total data. |
+
+The three transport laws the Section-4.3 chain consumes are restated too:
+`integral_definition48AEModifiedTransport` (equation (4.4)),
+`definition48AEModifiedTransport_nonnegative` and
+`definition48AEModifiedTransport_add` (`TruncatedCorrelationAE.lean`).
+
+Proposition 4.7's consequences and the first Section-4.3 equations are
+re-derived on the repaired records in
+`TruncatedCorrelationAEEquation411.lean`: the supported-input flow-operator
+identity and equation (4.7) (`proposition47AE_flowOperator_eq_of_supported`,
+`proposition47AE_equation47`), the partition (4.10)
+(`Definition46AEContext.domain_partition`), equations (4.14)-(4.15)
+(`Definition48SectorAEDynamics.truncatedPositiveSectorDensity`,
+`.truncatedSignedSectorDensity`, `.truncatedPositiveFinalSectorDensity`),
+the error transport (4.12) (`.errorTransport`), the claim (4.11)
+(`.Equation411Claim`), and **Proposition 4.7 implies (4.11)**
+(`.equation411Claim_of_proposition47AE`), with the same error-domain
+integrability premise as the total version.
+
+Equations (4.9), (4.13) and (4.16) follow in
+`TruncatedCorrelationAEEquation413.lean`, all in the
+`Definition48SectorAEDynamics` namespace: `Equation49`,
+`telescopingRemainder`, `equation413Telescoping_proved`,
+`PositiveSignedCompatibility`, `DecompositionBoundary`, `errorSectorSummand`,
+`telescopingTerm_eq_errorSectorSummand`, `errorSectorDensity`, `equation416`,
+`telescopingRemainder_eq_errorSectorDensity`, and **`equation413_proved`**,
+with the same decomposition boundary as the total version.
+
+The grand-canonical records and equations (4.17)-(4.18) follow in
+`TruncatedCorrelationAEEquation417.lean`: `Definition48GrandCanonicalAEDynamics`
+with `Definition48GrandCanonicalDynamics.toAE`, and in its namespace
+`Equation49`, `DecompositionBoundary`, `PositiveSignedCompatibility`,
+`truncatedCorrelationENNReal` with `equation417`, `CorrelationAnalyticBoundary`,
+`truncatedCorrelation`, `errorCorrelation` with `equation418`.
+
+The whole Section-4 chain from Definition 4.6 to equation (4.18) is now
+stated on the repaired carrier, with the total chain embedded in it.  Not
+done: no realization is constructed, equation (4.9) is not proved, and
+Propositions 4.5 and 4.7 are not proved.
+
 ## CYCLE 323: the error family at layer one is Definition 5.7(3b) (2026-09-18)
 
 Locked source: Definition 3.20(2), printed page 31; Definition 5.7(3),
