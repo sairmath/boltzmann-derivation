@@ -41569,6 +41569,26 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 333: the tail integrabilities of (3.14) hold almost everywhere by Fubini (2026-09-19)
+
+Locked source: equations (1.8) and (1.11), printed pages 4-5; equation
+(3.14), printed page 33; equations (4.13)-(4.18), printed page 37.
+
+CYCLE 331 proved (3.14) under `Equation314Boundary`, which states absolute
+convergence of every tail integral and convergence of both series.  The
+truncated and error sector densities are integrable on the full
+`(s+n)`-particle configuration, so Fubini gives the tail integrabilities at
+almost every retained configuration; only the two series convergences
+remain.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Concatenation preserves the phase measure | `Statistical.configurationAppendMeasurableEquiv` with `_apply`, `measurePreserving_configurationAppendMeasurableEquiv` (`Statistical/ConfigurationAppendMeasure.lean`) | `appendConfiguration` as a measure-preserving measurable equivalence from the pair of blocks to the combined configuration. |
+| **Fubini for tails** | `Statistical.Integrable.ae_integrable_tail_of_append` | An integrable `(s+n)`-particle function has an integrable `n`-particle tail at almost every retained configuration. |
+| The tails of (4.17)-(4.18) | `Definition48GrandCanonicalAEDynamics.ae_truncated_tail_integrable`, `.ae_error_tail_integrable` (`TruncatedCorrelationAEEquation314AlmostEverywhere.lean`) | At almost every `z`, every truncated and every error tail is integrable. |
+| (4.13) inside every tail integral | `.ae_finalCorrelationTailIntegral_eq` | At almost every `z`, with no integrability premise. |
+| **Equation (3.14) almost everywhere** | `.ae_equation314` | Under the two series convergences at almost every `z`. |
+
 ## CYCLE 332: label-preserving marked isomorphisms are order preserving (2026-09-19)
 
 Locked source: Definition 5.7(2c) and equation (5.15), printed page 41;
