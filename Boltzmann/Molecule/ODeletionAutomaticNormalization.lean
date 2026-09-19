@@ -13,8 +13,12 @@ proves that the resulting four edges and two lines are distinct.  No
 naturality of the chosen ordering is claimed.
 
 A site certificate does not by itself construct the target surgery data.
-That existence remains exactly the input
-`ODeletionAtSiteExistenceCriterion`.  Moreover, general `WellFormed` data may
+That existence is exactly the input `ODeletionAtSiteExistenceCriterion`, which
+is kept here as a named premise; it is not open.
+`oDeletionAtSiteExistenceCriterion_proved`
+(`Molecule/ODeletionAtSiteCanonicalConstruction.lean`) proves it
+unconditionally, and `Molecule/ODeletionCanonicalConsequences.lean` supplies
+it to the theorem below.  Moreover, general `WellFormed` data may
 contain fixed ends, while the current Definition 3.10 splice relation covers
 only bonds and free ends.  The `IsFull` premise in the normalization theorem
 therefore cannot be removed through the present splice API: it supplies

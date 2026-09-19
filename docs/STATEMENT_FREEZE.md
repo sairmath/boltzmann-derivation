@@ -1,5 +1,21 @@
 # Statement review and freeze ledger
 
+## C589: Canonical certificate and corrected provenance (2026-09-18)
+
+[Four-source freeze](SECTION5_CERTIFICATE_C589_SHA256.txt) and
+[transport](SECTION5_CERTIFICATE_C589_TRANSPORT.json) preserve exact worker
+sources at d4a6dfd3: one new 204-line module/seven public declarations,
+plus three comment-only modifications. Five C587/C588 sources stay unchanged.
+Actual component composition, cumulant coherence and componentwise
+integrability remain inputs; full physical source coverage is not supplied.
+[Scope and gates](SECTION5_CERTIFICATE_C589.md). Root build and all six
+actual-path strict checks exited zero; exact source, declaration, receipt
+and standard-axiom QA passed. Only evidence/resumption documentation changes
+after this strict source freeze. The unchanged final full-gate receipt
+belongs to the commit message. Physical realization and source coverage
+remain explicit; resumed root work is Section6+, not duplicate Section3--5
+development.
+
 ## C588: Covered-class factorization delivery (2026-09-18)
 
 [Manifest](COVERED_CLASS_FACTORIZATION_C588_SHA256.txt) and

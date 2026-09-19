@@ -1,5 +1,26 @@
 # CC handoff: Boltzmann formalization
 
+## C589: Root-owned Section5 certificate integration (2026-09-18)
+
+The user requested integration now rather than waiting for the worker gate.
+Delivery d4a6dfd3 is taken file-wise onto verified C588, preserving five
+reviewed modules and original worker history. One 204-line module adds seven
+public declarations; three sources receive comments only. The canonical
+(5.59) certificate and (5.60) integral core retain the component-composition
+law, cumulant coherence and component L1. No Section3--5 closure is claimed.
+[Scope and gates](SECTION5_CERTIFICATE_C589.md). Root build (2612.737s) and
+all six strict checks (167.123s) actually exited zero; exact receipt/axiom
+QA passed. The unchanged final full-gate receipt belongs to the commit.
+The latest human instruction resumes root Section6+ proof work and the same
+active ten-minute heartbeat after integration, superseding old pause prose.
+Sections3--5 and other external proof ownership remain protected. The next
+Section8 route refines every actual cut-tree leaf into ALL complete
+components, preserving isolated empty edges, fixed inputs and joint Q.
+The Section7 physical acceptance gap is the original prescribed governing
+rule on actual closed histories; existing head/tail recursion and assembled
+strict-after-head continuation are already proved. This acceptance remains
+a Section3 dependency, not a new uniqueness-interface task for root.
+
 ## C588: Covered-class continuation of the active worker branch (2026-09-18)
 
 C587 is verified and pushed at cfc8b85f7cbc74440edc109d75ba1c0bc81f704f.

@@ -1,5 +1,19 @@
 # Progress log
 
+## C589: Canonical component certificate derivation (2026-09-18)
+
+Integrated the scoped d4a6dfd3 delta into the isolated main-baseline index:
+one exact 204-line module, seven public declarations, three comment-only
+fixes, and corrected paper-map scope. Actual physical Penrose realization
+and full first-layer coverage remain open.
+[Scope and evidence](SECTION5_CERTIFICATE_C589.md). Root production build
+(2612.737s) and all six actual-path strict checks (167.123s) exited zero;
+root exact receipt/axiom QA passed. Earlier intentionally stopped attempts
+remain recorded as failures, not passes. The unchanged final full-gate
+receipt belongs to the commit message. The latest human instruction resumes
+automatic Section6+ work with the existing heartbeat active; Sections3--5
+proof development stays external. No whole-section closure is claimed.
+
 ## C588: Covered carrier equivalence and conditional class factorization (2026-09-18)
 
 Reviewed worker continuation through 7c1df23f: three modules/598 original

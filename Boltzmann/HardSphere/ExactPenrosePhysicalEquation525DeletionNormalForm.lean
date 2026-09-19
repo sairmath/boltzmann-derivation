@@ -13,10 +13,13 @@ isomorphism of their bases as soon as all-O deletion satisfies the generic
 line-coherent normal-form criterion from
 `Molecule/AllODeletionNormalForm.lean`.
 
-This file proves that implication.  It does not assert the criterion: the
-remaining mathematical obligation is still the port/line/layer/link lift of
-the unconditional C-skeleton normal form, or equivalently a suitable local
-diamond theorem for complete certified O-surgery.
+This file proves that implication.  It does not assert the criterion here,
+but the criterion is no longer an open obligation:
+`allODeletionIsoNormalFormCriterion_proved`
+(`Molecule/ODeletionGlobalConfluence.lean`) establishes it unconditionally
+from global confluence of complete O-deletion chains, and
+`ExactPenrosePhysicalEquation525ProvedBaseNormalForm.lean` feeds it into the
+theorem below.  The premise is kept in this file only as a named interface.
 -/
 
 namespace Boltzmann.Molecule
