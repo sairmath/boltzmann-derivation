@@ -41569,6 +41569,32 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 330: the component root configurations induced by `z_Q` in equations (5.58)-(5.60) (2026-09-19)
+
+Locked source: Part 2 of the proof of Proposition 5.16, equations
+(5.58)-(5.60), printed page 52.
+
+The constructed ambient-orbit endpoint of equation (5.61)
+(`definition514Equation561ConstructedAmbientMarkedOrbitAverage_eq`) takes the
+component root configurations as an argument independent of the ambient root
+configuration `z_Q`, and its pointwise Penrose compatibility premise is
+therefore stated for arbitrary component root configurations, where it need
+not hold.  In (5.58)-(5.60) the component terms are evaluated at the
+restrictions of `z_Q`: `z_r` for the single component of a discarded root
+`r`, `z_{H_ℓ}` for the retained component.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The induced component root configurations | `definition514Equation561RootRestriction` with `_none`, `_some` (`Definition514ConstructedAmbientOrbitRootRestriction.lean`) | The retained component reads `z_Q` along `retainedRootLabels ⊆ Q`; the single component of `r` reads `z_r` at the paper's normalized label `1`. |
+| The compatibility premise at the induced configurations | `Definition514Equation561ConstructedAmbientPenroseCompatibilityAtRoot` | The remaining pointwise obligation of the (5.61) chain, stated at the paper's instance. |
+| **(5.59)-(5.60) in the constructed endpoint** | `definition514Equation561ConstructedAmbientMarkedOrbitAverage_eq_rootRestriction` | The ambient marked orbit average at `z_Q` equals the product of the component orbit averages at the restrictions of `z_Q`, under that premise. |
+
+The premise itself reduces, per the merge notes, to equation (5.60) at the
+relabeled ambient molecule (proved from (5.14) and componentwise
+integrability in `definition514CanonicalMarkedEquation560_of_penroseIsComponentComposition`)
+and the label-preserving iso invariance of the (5.42) weight from (5.15);
+that assembly is not made here.
+
 ## CYCLE 329: the equation-(5.42) integrability premise at almost every root configuration (2026-09-19)
 
 Locked source: Definition 3.23 and equations (3.11)-(3.13), printed page
