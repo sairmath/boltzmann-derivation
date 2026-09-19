@@ -41569,6 +41569,64 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 320: Lemma 5.9, transport domination for (5.12)-(5.13), and layer-one coverage (2026-09-18)
+
+Locked source: Lemma 5.9 and equation (5.16), printed page 42; Definition
+5.7(2a), printed page 41, and its proof after equation (5.31), printed page
+45; the gluing data after equation (5.88), printed pages 57-58; Definition
+3.1(3), printed page 26.
+
+This entry answers three items of the review of CYCLE 319: the artificial
+Penrose operator's own properties, and the layer-one coverage condition of
+the covered (5.61).
+
+**Lemma 5.9.**  The paper proves `1^{Λ,Γ}_M ≤ 1_M` in one sentence for
+C-molecules and by equation (5.16) for molecules with O-atoms.  Neither had a
+Lean counterpart.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The equation-(3.8) event on the Definition-5.3 carrier | `Definition38MoleculeReductionWitness`, `Definition38MoleculeEvent`, `definition38MoleculeIndicator` (`Lemma59TruncatedIndicatorBound.lean`) | The Definition-5.3 witness without Footnote 7's `noUnexpectedPrecollisions`, on the same partial trajectory. |
+| **Lemma 5.9, C-molecules** | `definition38MoleculeEvent_of_definition53TruncatedMoleculeEvent`, `lemma59_definition53TruncatedMoleculeIndicator_le` | The truncated indicator is pointwise at most the equation-(3.8) indicator; the proof forgets one field. |
+| Joined-pair overlap event | `Definition57ExactJoinedPairOverlapWitness`, `Definition57ExactJoinedPairOverlapEvent`, `definition57ExactJoinedPairOverlapIndicator`, `definition57ExactJoinedPairOverlapEvent_of_interaction`, `definition57ExactJoinedPairInteractionIndicator_le_overlapIndicator` (`Lemma59Equation516.lean`) | The pair's own fixed interaction context with Remark 5.4's natural overlap in place of Definition 5.3's interaction; interaction implies overlap by `Definition53EdgeInteraction.naturalOverlap`. |
+| **Lemma 5.9, equation (5.16)** | `definition57Equation516RightHandSide`, `lemma59_equation516` | The certified-boundary equation-(5.10) indicator is at most the product of the cluster indicators `1_{M_j}`, the joined-pair overlap indicators and the order factor `1_≺`, factor by factor. The paper's remark that this product "exactly equals `1_M`" is not made: it needs the equation-(3.8) event of the whole O-molecule on the ambient carrier. |
+
+**Definition 5.7(2a) at the truncated level.**  After (5.31) the paper
+derives (5.12) from Lemma 5.9 and `1_{≁} ≤ 1`, and (5.13) from
+`∏ 1_{≁} − 1 ≤ ∑ 1_{∼}`, passing both through the transport `S_M`.  The two
+pointwise estimates were already in `ExactPenroseEquation529.lean`, whose
+comment says passing them through the transport "still needs the dynamical
+positivity/domination results not asserted here".
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| `S_M` dominates and is monotone | `Definition57AssociatedTransportRealization.abs_transportOperator_le`, `.transportOperator_mono`, `.transportOperator_nonneg` (`ExactPenroseEquation529TransportDomination.lean`) | From the universal fiber summability alone: the transport is a sum over flow preimages. |
+| The same on the common carrier | `Definition510Equation529RetainedBoundary.transportOnPhase_apply`, `.abs_transportOnPhase_le`, `.transportOnPhase_mono`, `.transportOnPhase_nonneg` | Conjugation and the fiberwise lift preserve domination and monotonicity. |
+| The multipliers lie in `[0, 1]` | `.truncatedIndicator_nonneg`, `.truncatedIndicator_le_one`, `.allowedPrimeInteractionIndicator_nonneg`, `.allowedPrimeInteractionIndicator_le_one`, `.allowedPrimeNoninteractionMultiplier_nonneg`, `.allowedPrimeNoninteractionMultiplier_le_one` | Products of zero-one indicators. |
+| The truncated operators | `.truncatedUnsignedOperator`, `.truncatedSignedOperator` with `_apply` | `|(S o 1)^{Λ,Γ}_M| = S_M o 1^{Λ,Γ}_M` and `(S o 1)^{Λ,Γ}_M = (-1)^{|M|_O} S_M o 1^{Λ,Γ}_M`. |
+| **(5.12) relative to the truncated operator** | `.abs_artificialPenroseOperator_le_truncatedUnsigned` | `|(S o 1)^Pen_M f| ≤ |(S o 1)^{Λ,Γ}_M|(|f|)`. |
+| **(5.13) relative to the truncated operator** | `.abs_artificialPenroseOperator_sub_truncatedSigned_le` | `|(S o 1)^Pen_M f − (S o 1)^{Λ,Γ}_M f|` is at most the sum over `AL'(F)` of the transport of `1^{Λ,Γ}_M · 1_{∼} · |f|`. |
+
+These are (5.12)-(5.13) with `1^{Λ,Γ}_M` where the paper prints `1_M`.  The
+step from the truncated to the printed right-hand sides is Lemma 5.9 at the
+certified boundary together with the identification of the `AL'(F)` terms
+with the created molecules `M_{e,e'}`; neither is claimed.
+
+**Layer-one coverage of the actual source.**  The covered (5.61) of CYCLE
+318 holds on classes whose initial links are internal to one component slot,
+a carrier condition that was not derived.  An equation-(5.88) pregluing datum
+stores that the initial-link label support of its first positive piece is
+literally `H_0`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The first piece, marked with `H_0` | `equation588FirstLayerParameters`, `equation588FirstLayerMarkedPiece`, `equation588FirstLayerMarkedPiece_previousLabels` (`Equation588FirstLayerMarkedCoverage.lean`) | A marked exact-`F` object at root `H_1` whose previous labels are `H_0`, which is the piece's initial-link label support. |
+| **The layer-one source is covered** | `equation588FirstLayerMarkedPiece_incidentLabels_marked`, `equation588FirstLayerMarkedPiece_covered`, `equation588FirstLayerCoveredClass` | Every line incident to an initial link is labeled in `H_0`, so every link is internal to the canonical residual slot, and the marked class lies in the covered carrier on which the weighted (5.61) holds with no layer hypothesis. |
+
+Not claimed: the coverage condition is derived for the (5.88) pregluing
+sources, not for an arbitrary marked object; Proposition 5.18 is not proved;
+the physical Penrose compatibility premise of (5.61) is untouched.
+
 ## CYCLE 319: the (5.59) certificate and (5.60) follow from Definition 5.7(2b) (2026-09-18)
 
 Locked source: Definition 5.7(2b) and Remark 5.8, printed page 41; Part 2 of
