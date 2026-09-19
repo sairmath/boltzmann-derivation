@@ -885,6 +885,8 @@ import Boltzmann.HardSphere.CollisionExchange
 import Boltzmann.HardSphere.CollisionMeasure
 import Boltzmann.HardSphere.CollisionNormalReversal
 import Boltzmann.HardSphere.CollisionPairBeforeTransition
+import Boltzmann.HardSphere.CollisionPolarCapVolume
+import Boltzmann.HardSphere.CollisionPolarDyadicSlices
 import Boltzmann.HardSphere.CollisionQuotient
 import Boltzmann.HardSphere.ComponentRestrictionCanonicalPairs
 import Boltzmann.HardSphere.ComponentRestrictionClusterDeletedEdges
@@ -1670,6 +1672,8 @@ import Boltzmann.HardSphere.ModifiedDynamicsCertificateTransport
 import Boltzmann.HardSphere.ModifiedFlowFiberTransportAECongruence
 import Boltzmann.HardSphere.ModifiedFlowForwardNullImage
 import Boltzmann.HardSphere.NonunitAffineVelocityTubeVolume
+import Boltzmann.HardSphere.NormalAffineTubeJointVolume
+import Boltzmann.HardSphere.NormalAffineTubeVelocitySlice
 import Boltzmann.HardSphere.ODeletionExactClusterRecollision
 import Boltzmann.HardSphere.OrdinaryLocus
 import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
@@ -1694,6 +1698,8 @@ import Boltzmann.HardSphere.PenroseClasses
 import Boltzmann.HardSphere.PenroseMolecules
 import Boltzmann.HardSphere.PenroseOperatorBridge
 import Boltzmann.HardSphere.PenroseOperatorRegrouping
+import Boltzmann.HardSphere.PerpendicularAffineTubeJointVolume
+import Boltzmann.HardSphere.PerpendicularAffineTubeVelocitySlice
 import Boltzmann.HardSphere.PerpendicularVelocityVolume
 import Boltzmann.HardSphere.PhysicalCollisionWordActualEvents
 import Boltzmann.HardSphere.PhysicalCollisionWordActualStructure

@@ -1,5 +1,26 @@
 # CC handoff: Boltzmann formalization
 
+## C623: Native joint angular affine-tube bounds (2026-09-19)
+
+C622 completed/pushed5dd6cc95 after production49.779s/all5strict109.140s,
+unchanged full103.565s actual0, independent finalQA and exact safe push/readback.
+The [source map](JOINT_ANGULAR_TUBE_C623.md) follows P9.3(1), printed78--79.
+Actual radial cones bound double polar caps, both C velocity components
+give translated scalar slabs, and finite dyadic shells bound the actual
+inverse-angle integral. In dimension at least2, zero angles have zero
+ACTUAL sphere measure, derived from the cap theorem. Both original
+sphere-times-velocity tube volumes obey the same finite-depth bound.
+Arbitrary fixed centers, original velocity balls, zero radii and N=0 remain.
+Six modules796lines11public3private passed current scratch strict and
+independent full-source/receipt QA. Production build69.445s/all8actual-path
+strict155.038s completed actual0; root and independent receipt/compiler/
+axiom QA passed. Unchanged stable full remains required before checkpoint.
+[Freeze](JOINT_ANGULAR_TUBE_C623_SHA256.txt) and
+[transport](JOINT_ANGULAR_TUBE_C623_TRANSPORT.json) retain exact promotion.
+Finite-depth sums still need the logarithmic gain; native independent
+cutlaw9.26, physical/weak indicators, essential-supremum/Delta/P9.3/9.7
+and Section6 closure remain open. External/protected ownership unchanged.
+
 ## C622: Actual two-contact affine tube and native velocity volume (2026-09-19)
 
 C621 completed/pushed18d96b02 after production51.897s/all6strict123.505s,
