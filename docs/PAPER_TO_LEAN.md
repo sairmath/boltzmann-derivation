@@ -1,5 +1,36 @@
 # Paper-to-Lean crosswalk
 
+## C641: Original-support uniform logarithmic gain (2026-09-19)
+
+C640 completed/pushed abba1ec1 after build117.136s/all9strict197.016s,
+unchanged full119.816s actual0 and all QA/safeFF/sairmath push/readback.
+The [source map](ORIGINAL_SUPPORT_LOG_GAIN_C641.md) follows locked P9.3(1),
+printed78--79, literal (9.22), oriented j=2: nonzero SAME-Q actual nested
+functional derives both original supplied fixed endpoint speed bounds
+using native actual F readback. No fixed-speed premise or ambient AE transfer.
+The exact high/half/small coefficient sum is bounded by Kbox independent
+of epsilon, endpoints, real Cstar and Q. A threshold fixed before tuple/Q
+absorbs that coefficient and gives original-normalized epsilon^upsilon
+log-power ((d+1)*max(0,Cstar)+2), with genuine outer integrability.
+Four modules834lines4public1private; all current-hash scratch strict checks
+and root/independent full-source reviews passed. C991 first failure was
+proof elaboration/unused simp only, retained; statement/coefficients unchanged.
+Production63296 completed actual0: build83.022s and all6 actual-path
+strict checks141.666s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAdb6e030e155458946adec51de99842024354876e567180c6d96ef19f634f65ee.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_SUPPORT_LOG_GAIN_C641_SHA256.txt) and
+[transport](ORIGINAL_SUPPORT_LOG_GAIN_C641_TRANSPORT.json) preserve exact promotion.
+Next original regular weighted marginal domination/native output essential
+bound does not require every-fixed-fiber equality. Input pointwise Q support
+remains essential; no ambient-AE restriction. Existing common-scale compact
+joint-test printed-residual/flux correspondence is already proved; canonical
+profiles exist and no strict cutoff remains in that theorem. Discontinuous/
+noncompact-test limit passages, physical prescribed indicator, other
+orientations and fullP9.3/P9.7/Section6 remain open.
+No independent first-eight closure. External ownership/protected main unchanged.
+
 ## C640: Original Q support to actual nested-source gain (2026-09-19)
 
 C639 completed/pushed e478f777 after build130.796s/all6strict208.794s,
