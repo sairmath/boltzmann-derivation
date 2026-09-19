@@ -24,10 +24,16 @@ component multiplier product of the component inputs.  The canonical assembly
 is surjective onto configurations, so the pointwise factorization upgrades to
 an equality of functions, which is what an operator may be applied to.
 
-Consequently the chain Definition 5.7(2b) implies (5.59) implies (5.60) is
-closed: `definition514CanonicalMarkedEquation560_fixedRoot_integral_factorization`
-now follows from a postulated property of `(S o 1)^Pen` plus componentwise
-integrability, rather than from an unexplained pointwise certificate.
+What this achieves is a reduction, not a discharge.  The pointwise
+certificate is replaced by the single component-composition hypothesis, so
+`definition514CanonicalMarkedEquation560_fixedRoot_integral_factorization`
+rests on that hypothesis plus componentwise integrability instead of on an
+unexplained assumption.  The hypothesis itself is not established for any
+actual Lean Penrose family.  Remark 5.8 permits downstream proofs to use the
+listed properties, but the paper discharges them through the construction
+(5.29); transporting the paper's literal disconnected decomposition to the
+canonical marked decomposition, and establishing the property for a
+constructed operator family, are separate obligations.
 
 Not claimed: no Penrose family is constructed, (5.12), (5.13) and (5.15) are
 not proved, and neither (5.61) nor Proposition 5.16 is asserted.
