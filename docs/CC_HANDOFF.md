@@ -1,5 +1,32 @@
 # CC handoff: Boltzmann formalization
 
+## C630: Actual weighted sources at exact contact thresholds (2026-09-19)
+
+C629 completed/pushed2f3e8268 after build93.632s/all5strict149.024s,
+unchanged full132.537sactual0, allQA and safe exact push/readback.
+The [source map](ACTUAL_EXACT_THRESHOLD_SOURCES_C630.md) follows P9.3(1),
+printed78--79. Actual incoming C/O and both C-output scaled-speed volumes
+now bound the SAME original retained-fixed-bottom Q, retaining positive
+kappa only in near/shell terms. Half-axis event volumes and weighted
+sources use the exact coefficient16 for C outputs and eight inside the
+incoming transverse power. Half-axis is only an original-Q support
+condition. Finite real B for time integration and arbitrary ENNReal B
+for constant interval bounds remain distinct; no event measurability
+or illegal infinite-scalar extraction is assumed. Legal O second-output
+bounds transfer through proved actual-source phase equality and preserve
+that same integral, fixed tuple, signed Icc, flux and native sphere factors.
+Seven modules1458lines9public4private passed scratch strict firsttry and
+root/independent full-source review. Production64309 completed actual0:
+build135.436s/12847jobs and all9actual-pathstrict217.546s, with required
+trust0/warningAsError/autoImplicitfalse flags; root/independent receipt QA PASS.
+Strict-results SHAff1a02258211118da279a203f79e7e27c755723595d172b2227438aa2fe036fe.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ACTUAL_EXACT_THRESHOLD_SOURCES_C630_SHA256.txt) and
+[transport](ACTUAL_EXACT_THRESHOLD_SOURCES_C630_TRANSPORT.json) retain exact promotion.
+Small-speed source integration, original second-clock realization,
+mixed-fixedcut9.26, physical/weak indicators, essential/Delta/fullP9.3/
+P9.7/Section6 remain open. No independent first8closure or external overlap.
+
 ## C629: Exact contact thresholds and scaled-speed event volumes (2026-09-19)
 
 C628 completed/pushed aba53b62 after build69.148s/all6strict128.505s,
