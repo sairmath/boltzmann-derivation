@@ -41569,6 +41569,28 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 343: the certified (5.10) factors are measurable when the events are (2026-09-19)
+
+Locked source: Definition 5.3, printed page 38; equation (5.10), printed
+page 43.
+
+The three certified (5.10) factors are indicators of events of the
+truncated partial dynamics.  Measurability of those events is a property of
+the dynamics, recorded as `MeasurableEvents`; from it every normalized factor
+is measurable, which discharges the measurability hypothesis of CYCLE 341.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Measurable events of the truncated dynamics | `Definition53TruncatedPartialDynamicsRealization.MeasurableEvents` (`ExactPenroseEquation510FactorMeasurability.lean`) | The cluster reduction event, the joined-pair interaction event, and the overlap-order event are measurable sets. |
+| Indicators of measurable events | `measurable_definition57PropositionIndicator`, `measurable_definition53TruncatedMoleculeIndicator`, `measurable_definition57ExactEquation510AmbientFactor` | Every ambient factor is measurable. |
+| The carrier chart | `measurable_definition57ExactEquation510CarrierChart_symm`, `measurable_definition57ExactEquation510AmbientLift` | The chart to the ambient block and the merge with the zero complement are measurable. |
+| **Every normalized factor is measurable** | `measurable_definition57ExactEquation510NormalizeAmbientFactor`, `measurable_definition57ExactEquation510SubdomainUniformTruncatedFactorFamily` | The hypothesis `htruncated` of CYCLE 341's bounded measurable multipliers. |
+
+With CYCLES 341-343, the (5.42) integrand of a full bounded marked molecule
+is integrable from `f^A ∈ L^1`, `E_H ∈ L^1`, measurable events of the
+truncated dynamics, an `AL'(F)` family with measurable `[0, 1]`-valued
+factors, and `L^1` preservation of the associated transports.
+
 ## CYCLE 342: the tensor input `f^A ⊗ E_H` of (5.42) is integrable (2026-09-19)
 
 Locked source: equation (5.42) and Proposition 5.16, printed pages 49-50.
