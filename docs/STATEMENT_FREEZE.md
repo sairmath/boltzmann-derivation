@@ -1,5 +1,21 @@
 # Statement review and freeze ledger
 
+## C593: Literal terminal edge origins and nonempty witnesses (2026-09-19)
+
+[Four-source freeze](ACTUAL_EARLIER_EDGE_ORIGIN_C593_SHA256.txt) and
+[exact transport](ACTUAL_EARLIER_EDGE_ORIGIN_C593_TRANSPORT.json) preserve
+the successful scratch proofs with import/comment-only changes. Fifteen
+explicit public names are registered exactly once; there are no private
+declarations. All scratch strict checks passed. Production build117.089s
+and all six actual-path strict checks149.630s completed with exit0; root
+receipt/compiler/standard-axiom QA passed. Final unchanged verification
+remains required, with its actual receipt in the commit message.
+[Scope](ACTUAL_EARLIER_EDGE_ORIGIN_C593.md) retains original
+fixed ends, every complete component, exact labels, all dimensions/tuples
+and the strict actual order. Root fullness occurs only in the separate
+full-root consumer. No singular source or full printed R8.17/P8.18 closure
+is inferred; specified creation history and printed-bottom alignment remain.
+
 ## C592: Actual prefix kernels and flat tree induction (2026-09-19)
 
 [Twelve-source freeze](ACTUAL_PREFIX_EXECUTION_C592_SHA256.txt) and

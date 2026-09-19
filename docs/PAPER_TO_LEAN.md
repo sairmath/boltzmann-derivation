@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C593: Remark8.17 actual earlier bond/free coordinate witnesses
+
+The [four-source map](ACTUAL_EARLIER_EDGE_ORIGIN_C593.md) proves the actual
+terminal/original star equivalence and phase readback, empty-sector
+equivalence and original-or-earlier nonempty fixed-parameter origin.
+In the explicit full-root scope of Proposition8.18 the latter gives a
+strictly earlier bond/free edge, with its witness chosen before every
+dimension and phase tuple. General nonfull fixed parameters are not erased.
+All scratch strict checks passed. Production build and all six actual-path
+strict checks exited0; root receipt/axiom QA passed. Final unchanged
+verification remains required, with its actual receipt in the commit message.
+The result uses actual endpoint-complete anchors: singleton-lowest-C
+printed-bottom identification and specified-created-end history remain
+separate, as do native mixed-fixed singular/general C/O/physical Q/Delta.
+
 ## C592: Definition8.16/(8.7) actual flat component execution
 
 The [twelve-source map](ACTUAL_PREFIX_EXECUTION_C592.md) translates the

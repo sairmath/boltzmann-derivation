@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## C593: Actual earlier nonempty edge origins (2026-09-19)
+
+C592 is verified/pushed df18c70a. [C593](ACTUAL_EARLIER_EDGE_ORIGIN_C593.md)
+proves exact original labels and phase readbacks for all terminal stars,
+empty/nonempty preservation and actual fixed-parameter origin: a supplied
+root fixed edge or a strictly earlier nonempty terminal star. Witnesses
+precede all dimension/tuple quantifiers, and the general result assumes no
+fullness. Its separate full-root consumer yields a bond or free end, in
+the existing Proposition8.18 root scope. Four exact scratch strict checks
+passed; production build117.089s/all six strict149.630s completed with
+actual exit0. Root receipt/compiler/axiom QA passed. Final unchanged
+verification remains required, with its actual receipt in the commit message. Specified
+created-end provenance in nonfull roots, singleton-lowest-C printed-bottom
+alignment and native singular/general C/O/physical Q/Delta remain separate.
+Root continues direct Section6+ translation; external ownership is unchanged.
+
 ## C592: Actual causal prefix laws and flat ordered execution (2026-09-19)
 
 C591 is verified/pushed fa74ccb4. [C592](ACTUAL_PREFIX_EXECUTION_C592.md)

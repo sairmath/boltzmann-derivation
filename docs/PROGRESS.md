@@ -1,5 +1,20 @@
 # Progress log
 
+## C593: Actual fixed parameters read literal earlier nonempty edges (2026-09-19)
+
+Four modules/628 lines/15 public declarations/no private helpers remove
+the actual earlier-edge identity gap behind prefix causality. The literal
+star partition, phase readback and empty-sector equivalence construct the
+witness, rather than assuming it. The original-fixed alternative remains
+in the general nonfull theorem; the full-root corollary yields an actual
+earlier bond/free end. All four exact scratch strict checks passed.
+Production build117.089s/all six actual-path strict149.630s completed
+with exit0; root receipt/compiler/axiom QA passed. Final unchanged
+verification remains required; its actual receipt belongs to the commit message.
+[Scope/source map](ACTUAL_EARLIER_EDGE_ORIGIN_C593.md) retain the printed-bottom,
+specified-created-end and native singular/physical dependencies. No old
+production source or externally owned proof development is changed.
+
 ## C592: Actual global ordered integral from local prefix laws (2026-09-19)
 
 Twelve modules/2238 lines/77 public declarations/eight private helpers
