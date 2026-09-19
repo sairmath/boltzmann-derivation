@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## C602: Original support and logarithmic source estimates (2026-09-19)
+
+C601 is verified/pushed481875df: repaired production39.984s/all7strict137.818s,
+unchanged final108.273s all actual0, independent finalQA and safe mainpush.
+[C602](ORIGINAL_SOURCE_LOG_C602.md) projects original all-edge/D support,
+proves the exact real tau width, and consumes C601's genuine source L1/bounds.
+Exact ball volumes yield full exponent d*Cx+(2*d+1)*Cv and empty d*(Cx+Cv).
+Fixed coefficients are absorbed into one further REAL logarithmic power,
+with original epsilon power unchanged and threshold dependencies explicit.
+Three scratch sources395lines/7public/1private passed exact strict checks
+and independent full-source/receipt reviews. Production build52.518s/all
+five strict112.820s exited0; root receipt/compiler/axiom QA passed. Final
+unchanged verification remains required, with actual receipt in the commit.
+Physical/Delta/other orientations/native cut/P9.7/P6.2 stay open;
+singular-source ambient-AE bounds are not inferred. External owners unchanged.
+
 ## C601: Actual-source support estimates (2026-09-19)
 
 C600 is verified/pushed e3103818: production62.031s/all6strict133.100s,

@@ -1,5 +1,20 @@
 # Progress log
 
+## C602: Real logarithmic support on the same original source (2026-09-19)
+
+C601 completed/pushed481875df after repaired production/all7strict and full
+108.273s actual0, with independent finalQA. The [next milestone](ORIGINAL_SOURCE_LOG_C602.md)
+retains all original edge centers and strict time-domain support. Its exact
+finite-volume conversion and explicit coefficient absorption preserve real
+exponents and the original inverse epsilon power. True source L1 is a
+conclusion. Empty ambient-AE input uses the proved exact empty-source equality;
+no such transfer is made for the singular full atom. Three modules395lines,
+7public/1private passed scratch strict15.725s/16.970s/16.038s and independent
+source/receipt review. Production build52.518s/all five strict112.820s
+exited0; root receipt/compiler/axiom QA passed. Final unchanged verification
+remains required, with actual receipt in the checkpoint message.
+No whole proposition/chapter closure or external-owner change is claimed.
+
 ## C601: Actual unscaled-source L1 from finite support (2026-09-19)
 
 C600 completed and pushed e3103818 after actual finalfull112.652s exit0.

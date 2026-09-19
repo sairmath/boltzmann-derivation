@@ -1,0 +1,112 @@
+{
+  "base": "481875df506f324525ed0400f592687535de2921",
+  "transform": "Exact scratch imports and status comments only; proof texts and namespaces unchanged. Estimates layer retains TwoParticle dependency.",
+  "sources": [
+    {
+      "source": "tmp/C799ActualSupportLogPowers.lean",
+      "target": "Boltzmann/Estimates/ActualSupportLogPowers.lean",
+      "source_sha256": "982fb11d2340f76bfa2d219d278fbb8d061e6c34612db2f2a74d9f6347d2540b",
+      "sha256": "5dda951916a5879a27e040f5270d152b1a7dc096cf25ab2c38956efa3cda5e51",
+      "lines": 125,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualSupportLogPowers.full_support_factor_eq_log_power",
+          "Boltzmann.Molecule.ActualSupportLogPowers.empty_support_factor_eq_log_power",
+          "Boltzmann.Molecule.ActualSupportLogPowers.same_epsilon_factor_log_coefficient_absorption"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualSupportLogPowers.closedBall_rpow_volume"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C799ActualSupportLogPowers.lean",
+        "source_sha256": "982fb11d2340f76bfa2d219d278fbb8d061e6c34612db2f2a74d9f6347d2540b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C799ActualSupportLogPowers.olean",
+          "tmp/C799ActualSupportLogPowers.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.725,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c602-log-powers-empty-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C800ActualFullOriginalSupportLogBound.lean",
+      "target": "Boltzmann/Estimates/ActualFullOriginalSupportLogBound.lean",
+      "source_sha256": "d78766d879303cd5f88a644e429a907373efbfd7cdc72075f94941283bf248ce",
+      "sha256": "19e10f695218bf1d4119bf80eab9b6bfb76074e0f2753ba8c5087568290b7346",
+      "lines": 159,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullOriginalSupportLogBound.integrable_and_abs_associatedIntegral_le_log_coefficient",
+          "Boltzmann.Molecule.ActualFullOriginalSupportLogBound.integrable_and_abs_associatedIntegral_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C800ActualFullOriginalSupportLogBound.lean",
+        "source_sha256": "d78766d879303cd5f88a644e429a907373efbfd7cdc72075f94941283bf248ce",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C800ActualFullOriginalSupportLogBound.olean",
+          "tmp/C800ActualFullOriginalSupportLogBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.97,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c602-full-original-log-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C801ActualEmptyOriginalSupportLogBound.lean",
+      "target": "Boltzmann/Estimates/ActualEmptyOriginalSupportLogBound.lean",
+      "source_sha256": "dc28895dddc4e45189444e9b5b608f3b6a903dcda0301de6305f694ec34d87f4",
+      "sha256": "a2481ae69f94223f459ba52caf51f9d029598b55cb3a3e8281261b0ed1edfac1",
+      "lines": 111,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualEmptyOriginalSupportLogBound.integrable_and_abs_associatedIntegral_le_log_factor",
+          "Boltzmann.Molecule.ActualEmptyOriginalSupportLogBound.integrable_and_abs_associatedIntegral_le_log_power"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C801ActualEmptyOriginalSupportLogBound.lean",
+        "source_sha256": "dc28895dddc4e45189444e9b5b608f3b6a903dcda0301de6305f694ec34d87f4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C801ActualEmptyOriginalSupportLogBound.olean",
+          "tmp/C801ActualEmptyOriginalSupportLogBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.038,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c602-log-powers-empty-strict/results.json"
+      }
+    }
+  ]
+}

@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C602: Exact original-support/log-power consumers (2026-09-19)
+
+[Scope](ORIGINAL_SOURCE_LOG_C602.md), [freeze](ORIGINAL_SOURCE_LOG_C602_SHA256.txt)
+and [transport](ORIGINAL_SOURCE_LOG_C602_TRANSPORT.json) retain all scratch
+proof text with import/status-comment substitutions only. Seven public names
+are registered once; one private helper is excluded. Real Cx,Cv, original
+D/centers/Q, finite coefficients and small-epsilon quantifier dependencies
+are explicit; only the logarithmic exponent is enlarged, by one. No old
+proof source is modified. All three scratch strict checks and independent
+full-source/receipt review passed. Production build52.518s/all five strict
+112.820s exited0; root receipt/compiler/axiom QA passed. Final unchanged
+verification remains required, with actual stable-tree receipt in the commit.
+C601's repaired actual0 production and final108.273s/mainpush481875df are complete.
+
 ## C601: Supported actual-source norm and signed bounds (2026-09-19)
 
 [Scope](ACTUAL_SOURCE_SUPPORT_C601.md) preserves original literal readers,

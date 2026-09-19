@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C602: Proposition9.1(3)/(4), original (9.7)/(9.9) support conversion
+
+The [source map](ORIGINAL_SOURCE_LOG_C602.md) follows printed pages75--77
+and the page14 constant convention. Original D implies the actual closed
+layer interval of width tau; literal incoming readers carry the all-edge
+support into C601. Exact Euclidean volumes give real logarithmic exponents;
+fixed coefficients are absorbed by explicit thresholds without epsilon loss.
+The empty consumer alone uses actual-source=ambient equality for AE input.
+All three exact scratch sources passed strict checking and independent
+full-source/receipt review. Production build52.518s/all five strict112.820s
+exited0; root receipt/compiler/axiom QA passed. Final unchanged verification
+remains required, with actual receipt in the checkpoint commit message.
+Other orientations/physical/Delta/P9.2/P9.7/Section6 closure are not inferred.
+C601's repaired unchanged final108.273s and mainpush481875df are complete.
+
 ## C601: Proposition9.1(3)/(4) finite-support estimate step
 
 The [source map](ACTUAL_SOURCE_SUPPORT_C601.md) follows the complete proof
