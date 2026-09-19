@@ -1,0 +1,250 @@
+{
+  "base": "e478f777cbedf2eb86133a83028c91a4b36548f2",
+  "inventory": {
+    "modules": 7,
+    "publics": 7,
+    "privates": 0,
+    "lines": 1140
+  },
+  "transform": "Exact scratch import/status promotion, unchanged proofs and namespaces. ONE recovered original-Q witness derives actual incoming velocity, original time-domain, original alternative and second-contact support. Genuine signed actual G fiber L1, coefficient-one bound and joint measurability feed the existing actual incoming gain. Original epsilon factor and all Khigh/Khalf/Ksmall coefficients remain exact; no profile support or clock-alignment premise. Not every original physical mixed-fixed fiber, weak contact indicator, logarithmic absorption, unrestricted Delta or full Section6 closure.",
+  "sources": [
+    {
+      "source": "tmp/C983OrientedActualContactSupportWitness.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualContactSupportWitness.lean",
+      "source_sha256": "eb10c1fc442fb1f6676f2033e824c41d41ca0a5a877208f8b58c0a0a3d8938fd",
+      "sha256": "09d9feb114e1efa54922ac2da631b57d05ce47fb3381566a2804c1625624f70f",
+      "lines": 191,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualContactSupportWitness.exists_original_contact_witness_of_actual_fixed_integral_ne_zero"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C983OrientedActualContactSupportWitness.lean",
+        "source_sha256": "eb10c1fc442fb1f6676f2033e824c41d41ca0a5a877208f8b58c0a0a3d8938fd",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C983OrientedActualContactSupportWitness.olean",
+          "tmp/C983OrientedActualContactSupportWitness.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 41.444,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c640-original-support-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C984OrientedActualOriginalTimeContact.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualOriginalTimeContact.lean",
+      "source_sha256": "73899423e1047ae8eed85c3eee8021de8f8f8599dfb1ab268825dbd1ddfca5a2",
+      "sha256": "7ba4d0b4ee9afa0b880f7f293080070e469cd6809cae8a2d6a8a3b204862f048",
+      "lines": 135,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualOriginalTimeContact.exists_original_time_contact_of_actual_fixed_integral_ne_zero"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C984OrientedActualOriginalTimeContact.lean",
+        "source_sha256": "73899423e1047ae8eed85c3eee8021de8f8f8599dfb1ab268825dbd1ddfca5a2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C984OrientedActualOriginalTimeContact.olean",
+          "tmp/C984OrientedActualOriginalTimeContact.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 22.889,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c640-original-support-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C985GeneralCutActualFixedSignedIntegralMeasurable.lean",
+      "target": "Boltzmann/Molecule/Definition812GeneralCutActualFixedSignedIntegralMeasurable.lean",
+      "source_sha256": "460cca3d8b087b7ae2289f6d1cb855816adef24ba8da9732e467cdf6d417618e",
+      "sha256": "6afa10a345c72f7b5a4693448464bef8f9b490e9490be9dbc3c98a36a4271c6c",
+      "lines": 119,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.GeneralCutActualFixedSignedIntegralMeasurable.measurable_integral_actual_fixed_output_original_test"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C985GeneralCutActualFixedSignedIntegralMeasurable.lean",
+        "source_sha256": "460cca3d8b087b7ae2289f6d1cb855816adef24ba8da9732e467cdf6d417618e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C985GeneralCutActualFixedSignedIntegralMeasurable.olean",
+          "tmp/C985GeneralCutActualFixedSignedIntegralMeasurable.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.184,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c640-original-support-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C986OrientedActualFixedSignedProfile.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualFixedSignedProfile.lean",
+      "source_sha256": "4721da8f3adf92133b086fcf5647d974af1769e69b36a0622e5da726545e8e33",
+      "sha256": "edb1cd617afe51a33ab2849b1085a56cc017506510dd19ba1ae3052e5d1595e0",
+      "lines": 145,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualFixedSignedProfile.integrable_and_abs_integral_actual_fixed_output_original_test_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C986OrientedActualFixedSignedProfile.lean",
+        "source_sha256": "4721da8f3adf92133b086fcf5647d974af1769e69b36a0622e5da726545e8e33",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C986OrientedActualFixedSignedProfile.olean",
+          "tmp/C986OrientedActualFixedSignedProfile.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.347,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c640-actual-signed-support-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C987OrientedRecoveredUpdatedBoundary.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedRecoveredUpdatedBoundary.lean",
+      "source_sha256": "e3431c71d91baddbfe6673cc63c1c20b3be7fc763076b007b0337b99235afda2",
+      "sha256": "824d84965216485b4c4a01f21745f476ce08a61828955bcef970b0d42d0864ff",
+      "lines": 66,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedRecoveredUpdatedBoundary.recoverOriginalCutPair_fixed_top_one_update"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C987OrientedRecoveredUpdatedBoundary.lean",
+        "source_sha256": "e3431c71d91baddbfe6673cc63c1c20b3be7fc763076b007b0337b99235afda2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C987OrientedRecoveredUpdatedBoundary.olean",
+          "tmp/C987OrientedRecoveredUpdatedBoundary.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.52,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c640-actual-signed-support-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C988OrientedActualOriginalSupport.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualOriginalSupport.lean",
+      "source_sha256": "f1f2538a02ed99e1922027aba129b3ed02620182fa58fed539531400fd2eca03",
+      "sha256": "fe396ac9e3c6be42a3ced52ddaa037c4f0b91f9ca3efddaae8cc3f5aba3a9719",
+      "lines": 211,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualOriginalSupport.actual_free_support_of_original_support"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C988OrientedActualOriginalSupport.lean",
+        "source_sha256": "f1f2538a02ed99e1922027aba129b3ed02620182fa58fed539531400fd2eca03",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C988OrientedActualOriginalSupport.olean",
+          "tmp/C988OrientedActualOriginalSupport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 22.604,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c640-actual-signed-support-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C989OrientedActualOriginalAlternativeGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualOriginalAlternativeGain.lean",
+      "source_sha256": "f5f45be0e85018ebeb53ff05a9a33d6e415f4bea042c1c4a33fd5916eeb0b4a0",
+      "sha256": "91c25f8998f435ba0eec85591454849ba4baead6c51340b905822cf1ae00fbec",
+      "lines": 273,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualOriginalAlternativeGain.integrable_and_abs_normalizedIntegral_le_original_alternative"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C989OrientedActualOriginalAlternativeGain.lean",
+        "source_sha256": "f5f45be0e85018ebeb53ff05a9a33d6e415f4bea042c1c4a33fd5916eeb0b4a0",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C989OrientedActualOriginalAlternativeGain.olean",
+          "tmp/C989OrientedActualOriginalAlternativeGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.29,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c640-original-alternative-gain-scratch/results.json"
+      }
+    }
+  ]
+}

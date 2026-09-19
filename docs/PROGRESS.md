@@ -1,5 +1,33 @@
 # Progress log
 
+## C640: Original Q support to actual nested-source gain (2026-09-19)
+
+C639 completed/pushed e478f777 after build130.796s/all6strict208.794s,
+unchanged full131.390s actual0 and all QA/safeFF/sairmath push/readback.
+Full log4c7aec4512e2261d7327f19db7652e667cf530402babfc7acc5c5408a83490ce.
+The [source map](ORIGINAL_SUPPORT_GAIN_C640.md) follows locked P9.3(1),
+printed78--79: one recovered original-Q nonzero witness simultaneously
+gives actual incoming speeds, original time domain, literal (9.22) and
+second contact at the same original G clock. Inherited fixed endpoints
+and free star phase are recovered exactly; C time/velocities reverse together.
+Actual signed G fiber L1/bound and joint profile measurability are proved.
+The existing C937 gain now consumes H without H-support/L1/alignment inputs,
+with derived canonical atom equality and ORIGINAL epsilon normalization.
+All Khigh/Khalf/Ksmall constants, native sphere/velocity volumes, original
+layers/tau and C/O kinds remain. Seven modules1140lines7public0private;
+all current-hash first scratch strict checks and full-source reviews PASS.
+Production80981 completed actual0: build117.136s and all9 actual-path
+strict checks197.016s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA31ff0c3261010c2017f391d867f9e5c0bb4f3714ca5977af6fb17d5a643f4869.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_SUPPORT_GAIN_C640_SHA256.txt) and
+[transport](ORIGINAL_SUPPORT_GAIN_C640_TRANSPORT.json) retain exact promotion.
+Uniform logarithmic absorption, every original physical mixed-fixed fiber,
+weak/grazing contact identification, other orientations, unrestrictedDelta,
+fullP9.3/P9.7/Section6 remain open. No independent first-eight closure.
+External ownership and protected main edit are unchanged.
+
 ## C639: Actual contact angular formula and coordinate recovery (2026-09-19)
 
 C638 completed/pushed a001254c after build95.548s/all8strict166.922s,
