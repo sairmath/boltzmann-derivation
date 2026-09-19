@@ -1,5 +1,29 @@
 # Progress log
 
+## C624: Actual C output contact logarithmic volumes (2026-09-19)
+
+C623 completed/pushed2dc7d8ab after production69.445s/all8strict155.038s,
+unchanged full107.033s actual0, independent finalQA and exact safe push/readback.
+The [source map](ACTUAL_CONTACT_LOG_C624.md) follows P9.3(1), printed78--79.
+Finite native angular sums now give an exact logarithmic joint-volume bound.
+The natural depth is proved to reach the unchanged real cutoff; only positive
+finite dyadic widths are canceled, not arbitrary ENNReal coefficients.
+Both literal C outputs supply their first contact and exact relative velocity.
+Their original speed cutoff and any real second contact imply the derived
+tube with radius2epsilon*(R+norm(v7))/norm(A), preserving the fixed seventh
+velocity. Native product measure monotonicity yields both actual contact-set
+logarithmic volume bounds. Native ball-to-box volume also bounds the scalar
+coefficient without hidden finiteness or positive-radius assumptions.
+Seven modules772lines14public3private passed current scratch strict and
+independent full-source/delta reviews. Production build80.559s/all9strict
+157.514s completed actual0; root and independent receipt/compiler/axiom
+QA passed. Unchanged stable full remains required before checkpoint.
+[Freeze](ACTUAL_CONTACT_LOG_C624_SHA256.txt) and
+[transport](ACTUAL_CONTACT_LOG_C624_TRANSPORT.json) retain exact promotion.
+The large/small-axis time integration, native independent cutlaw9.26,
+physical/weak indicators, weighted source/essential-supremum/Delta and full
+P9.3/P9.7/Section6 remain open. External/protected ownership unchanged.
+
 ## C623: Native joint angular affine-tube bounds (2026-09-19)
 
 C622 completed/pushed5dd6cc95 after production49.779s/all5strict109.140s,

@@ -1,0 +1,251 @@
+{
+  "base": "2dc7d8ab38c609c7693d1fa65e0f2803c660bd4b",
+  "transform": "Exact scratch imports and status comments only; proof texts and namespaces unchanged. Seven modules compress native finite dyadic sums, derive exact real logarithmic depth, prove both actual joint tube bounds and connect literal C output contacts. Original sphere/velocity measures, incoming and outgoing speed cutoffs, fixed seventh velocity, arbitrary signed times and nonzero original axis remain. No source-cut identity, physical indicator, unrestricted Delta or full proposition closure is claimed.",
+  "sources": [
+    {
+      "source": "tmp/C894CollisionPolarDyadicLinearBound.lean",
+      "target": "Boltzmann/HardSphere/CollisionPolarDyadicLinearBound.lean",
+      "source_sha256": "a9de51f7599faf248223e4ce769e18475fe526693b2cd27073c78441d22f3e29",
+      "sha256": "2d2464d8cf058d3596552c5741d4bfe55fe0fb50b3a6e53725e3a88b7083683b",
+      "lines": 132,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.CollisionPolarDyadicLinearBound.finite_dyadic_bound_le_linear",
+          "Boltzmann.HardSphere.CollisionPolarDyadicLinearBound.lintegral_min_inv_perpendicular_le_linear_dyadic"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.CollisionPolarDyadicLinearBound.cap_factor_le_linear"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C894CollisionPolarDyadicLinearBound.lean",
+        "source_sha256": "a9de51f7599faf248223e4ce769e18475fe526693b2cd27073c78441d22f3e29",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C894CollisionPolarDyadicLinearBound.olean",
+          "tmp/C894CollisionPolarDyadicLinearBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.58,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c624-angular-log-scratch-ac-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C895DyadicLogDepth.lean",
+      "target": "Boltzmann/HardSphere/DyadicLogDepth.lean",
+      "source_sha256": "3e1beb139efb0d9e9e06ffc202cfc1197e212400f2f289e12fcd0420747f89b7",
+      "sha256": "7bd4c3086af9b0de55edebd9b1c2c4a5b8c681af20ff2365f20481f3cabe0f2a",
+      "lines": 43,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.DyadicLogDepth.exists_dyadic_depth_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C895DyadicLogDepth.lean",
+        "source_sha256": "3e1beb139efb0d9e9e06ffc202cfc1197e212400f2f289e12fcd0420747f89b7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C895DyadicLogDepth.olean",
+          "tmp/C895DyadicLogDepth.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 5.051,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c624-angular-log-scratch-ac-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C896CollisionPolarLogBound.lean",
+      "target": "Boltzmann/HardSphere/CollisionPolarLogBound.lean",
+      "source_sha256": "7b17bd612dbfd69ad593733b28fab4453b161eab092938577ef338f2c805d7e4",
+      "sha256": "775673c265d394fbeef5e06abfe08147933c307bd7001f6812b9fd755c45eb03",
+      "lines": 78,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.CollisionPolarLogBound.exists_finite_dyadic_bound_le_log",
+          "Boltzmann.HardSphere.CollisionPolarLogBound.lintegral_min_inv_perpendicular_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C896CollisionPolarLogBound.lean",
+        "source_sha256": "7b17bd612dbfd69ad593733b28fab4453b161eab092938577ef338f2c805d7e4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C896CollisionPolarLogBound.olean",
+          "tmp/C896CollisionPolarLogBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.679,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c624-angular-log-scratch-ac-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C897AffineTubeJointLogVolume.lean",
+      "target": "Boltzmann/HardSphere/AffineTubeJointLogVolume.lean",
+      "source_sha256": "f69bf68c62feb6d3049808a7eec8e4db16c93b971104f28870ead385b6f70726",
+      "sha256": "a473ac7afe3163d6b4f4829746342f6f6e04bb24601d0cfdca390ec5b3b34e2e",
+      "lines": 82,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.AffineTubeJointLogVolume.volume_normal_affine_tube_joint_le_log",
+          "Boltzmann.HardSphere.AffineTubeJointLogVolume.volume_perpendicular_affine_tube_joint_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C897AffineTubeJointLogVolume.lean",
+        "source_sha256": "f69bf68c62feb6d3049808a7eec8e4db16c93b971104f28870ead385b6f70726",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C897AffineTubeJointLogVolume.olean",
+          "tmp/C897AffineTubeJointLogVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.065,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c624-angular-log-scratch-ac-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C898ActualCOutputContactTube.lean",
+      "target": "Boltzmann/Molecule/Definition93ActualCOutputContactTube.lean",
+      "source_sha256": "d32e94f629369d77bca795ce2004bf75fe78da005e3d832158dccb40c86d5a44",
+      "sha256": "2f4b77f7f21610adb8d4d5a8bbfa0f5f78a7fed1e47279a548a5ca580780418d",
+      "lines": 201,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualCOutputContactTube.angular_selected_phase_affine_tube_le",
+          "Boltzmann.Molecule.ActualCOutputContactTube.angular_C_first_output_affine_tube_le",
+          "Boltzmann.Molecule.ActualCOutputContactTube.angular_C_second_output_affine_tube_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualCOutputContactTube.angular_C_relative_velocities"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C898ActualCOutputContactTube.lean",
+        "source_sha256": "d32e94f629369d77bca795ce2004bf75fe78da005e3d832158dccb40c86d5a44",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C898ActualCOutputContactTube.olean",
+          "tmp/C898ActualCOutputContactTube.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.658,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c624-actual-contact-log-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C899AffineTubeLogCoefficient.lean",
+      "target": "Boltzmann/HardSphere/AffineTubeLogCoefficient.lean",
+      "source_sha256": "5e4c956a7d0e42f397007dbf907eee1549438b1c0f9ed37e27a6d52e80486d88",
+      "sha256": "307dadf2a4ddf123ad4e61b14d5ea8479a0ebc1d3a65a11dd4449dfd8d828080",
+      "lines": 118,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.AffineTubeLogCoefficient.volume_velocity_closedBall_le_box",
+          "Boltzmann.HardSphere.AffineTubeLogCoefficient.affine_tube_log_coefficient_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C899AffineTubeLogCoefficient.lean",
+        "source_sha256": "5e4c956a7d0e42f397007dbf907eee1549438b1c0f9ed37e27a6d52e80486d88",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C899AffineTubeLogCoefficient.olean",
+          "tmp/C899AffineTubeLogCoefficient.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.941,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c624-coefficient-consumer-scratch-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C900ActualCOutputContactLogVolume.lean",
+      "target": "Boltzmann/Molecule/Definition93ActualCOutputContactLogVolume.lean",
+      "source_sha256": "af66022c5e67d26eb82896a44e7c41e1f2051ac6456c412c585a5c36ae278710",
+      "sha256": "60c318bb1fee47fb5fef642d91808e4a72c54397f1beb9d490ec97e94d3f76fb",
+      "lines": 118,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualCOutputContactLogVolume.volume_C_first_output_contact_exists_le_log",
+          "Boltzmann.Molecule.ActualCOutputContactLogVolume.volume_C_second_output_contact_exists_le_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualCOutputContactLogVolume.normalizedAxis"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C900ActualCOutputContactLogVolume.lean",
+        "source_sha256": "af66022c5e67d26eb82896a44e7c41e1f2051ac6456c412c585a5c36ae278710",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C900ActualCOutputContactLogVolume.olean",
+          "tmp/C900ActualCOutputContactLogVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.21,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c624-coefficient-consumer-scratch-retry/results.json"
+      }
+    }
+  ]
+}
