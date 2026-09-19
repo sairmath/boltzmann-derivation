@@ -41610,6 +41610,17 @@ the family.  Both are recorded in the module docstrings.
   raw bond graph, is not formalized, so the per-cluster form is carried as the
   explicit conjunct `Definition320TruncationTopClusterCaps` rather than derived.
 
+Consequence, same cycle: `Proposition325CorrectedRootFiberClassEnumerations`
+(`Proposition325CorrectedRootFiberEnumerations.lean`) is the five-field
+class-enumeration premise record of equations (3.16)-(3.20) on the corrected
+carriers, and `proposition325CorrectedRootFiberClassEnumerations` inhabits it
+unconditionally.  Before this cycle no field of the corresponding record had
+an inhabitant.  Its regular-`F` field supplies the premise-minimal boundary
+record `Proposition325SourceExactFRootFiberEnumerations` through
+`toSourceExactF`.  The `T^err` field is indexed by a literal root carrier like
+the `F` families, rather than by the whole quotient, because only its fibers
+are proved finite; `T` keeps the whole quotient.
+
 Not proved here: any cardinality estimate, equations (3.16)-(3.20), the
 integral realizations `MoleculeClassIntegralRealization` (which remain an
 oracle interface to be supplied by Sections 4-5), and any Proposition 3.25
