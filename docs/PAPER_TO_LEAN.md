@@ -41569,6 +41569,27 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 336: the two building blocks of Liouville's theorem for the hard-sphere flow (2026-09-19)
+
+Locked source: Definition 1.1 and equation (1.2), printed page 3;
+Proposition 4.5(4), printed page 35; Appendix A.
+
+The Liouville decomposition of CYCLE 335 asks that the flow be, on each
+piece, a volume-preserving bijection.  Along the hard-sphere flow each piece
+is a composition of free flights and collision reflections; both preserve
+phase-space volume.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| **Free flight preserves volume** | `phaseFreeFlight`, `configurationFreeFlight` with `_zero`, `_add`, `measurable_*`, `measurePreserving_phaseFreeFlight`, `measurePreserving_configurationFreeFlight`, `configurationFreeFlightEquiv` with `_apply`, `measurePreserving_configurationFreeFlightEquiv` (`HardSphereFreeFlightLiouville.lean`) | The one-particle shear `(x, v) ↦ (x + t v, v)` and its `N`-fold product; free flight is a measurable equivalence inverted by flight for `-t`. |
+| Equation (1.2) is linear in the velocities | `collisionCoefficient_add`, `_smul`, `postVelocity_add`, `_smul`, `postPartnerVelocity_add`, `_smul` (`HardSphereCollisionLiouville.lean`) | For a fixed normal. |
+| The pair reflection | `velocityReflection` with `_apply_self`, `_apply_partner`, `_apply_of_ne`, `velocityReflection_twice`, `velocityReflectionLinear` with `_apply`, `_comp_self` | Equation (1.2) on the pair `(i, j)` of a velocity configuration; an involution for a unit normal; a linear map. |
+| **Determinant `±1` and volume preservation** | `velocityReflectionLinear_det_mul_self`, `velocityReflectionLinear_abs_det`, `measurable_velocityReflection`, `measurePreserving_velocityReflection` | An involution has `det² = 1`, so the Haar transformation formula gives measure preservation. |
+| **Position-dependent normals** | `splitCollisionReflection`, `measurable_uncurry_velocityReflection`, `measurePreserving_splitCollisionReflection`, `configurationCollisionReflection` with `_eq`, `measurePreserving_configurationCollisionReflection` | With a measurable unit normal read off the positions, as along the flow, the reflection is a skew product over the identity on positions and preserves `N`-particle phase volume. |
+
+Not done: the assembly of the pieces of `PiecewiseMeasurePreservingFlow`
+from these blocks, which needs the collision-sequence analysis of the flow.
+
 ## CYCLE 335: Proposition 4.5(4) from a piecewise Liouville decomposition of the flow (2026-09-19)
 
 Locked source: Proposition 4.5(4) and equation (4.4), printed page 35;
