@@ -1,5 +1,21 @@
 # Progress log
 
+## C592: Actual global ordered integral from local prefix laws (2026-09-19)
+
+Twelve modules/2238 lines/77 public declarations/eight private helpers
+remove the ordinary-profile flat-execution gap. Actual causal readers,
+measurable prefix charts and local laws feed a directly defined finite
+update integral. All initial coordinates are overwritten in the leaf
+case; tree induction preserves the SAME anchored free output, original
+fixed tuple and complete joint Q. No probability or independence shortcut
+is used. All exact scratch strict checks passed; production build197.707s
+and all fourteen actual-path strict checks296.780s completed with exit0.
+Root receipt/compiler/axiom QA passed. Final unchanged verification remains
+required, with its actual receipt in the commit message.
+[Scope/source map](ACTUAL_PREFIX_EXECUTION_C592.md)
+retain the original source hypotheses and native singular/physical gaps.
+No prior production proof or externally owned work is changed.
+
 ## C591: Literal terminal chart and causal ordered recursion (2026-09-19)
 
 Three modules/570 lines/20 public declarations connect the actual global

@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C592: Definition8.16/(8.7) actual flat component execution
+
+The [twelve-source map](ACTUAL_PREFIX_EXECUTION_C592.md) translates the
+page74 free-block/fixed-block induction into an actual global finite
+update integral. Exact measurable earlier-prefix laws and literal child
+transport are proved; the flat executor equals the recursive evaluator
+for every initial tuple without an alignment premise. Original-source
+equality retains all-C/positive epsilon/measurable finite profiles/measurable
+Q. All complete components, including isolated empty edges, are retained.
+All scratch strict checks passed. Production build and all fourteen
+actual-path strict checks exited0; root receipt/axiom QA passed. Final
+unchanged verification remains required before checkpointing, with its
+actual receipt in the commit message. Native singular general C/O/physical Q/Delta and the literal
+earlier-edge/printed-bottom bridges remain open, so full P8.18 is not claimed.
+
 ## C591: Definition8.16 / Remark8.17 / p74 ordered induction
 
 The [three-source map](ACTUAL_TERMINAL_CAUSALITY_C591.md) gives the actual

@@ -1,5 +1,22 @@
 # CC handoff: Boltzmann formalization
 
+## C592: Actual causal prefix laws and flat ordered execution (2026-09-19)
+
+C591 is verified/pushed fa74ccb4. [C592](ACTUAL_PREFIX_EXECUTION_C592.md)
+constructs actual measurable prefix boundaries and local laws, then proves
+that the flat complete-component execution equals the recursive ordered
+evaluator for every starting tuple and whole Q. Leaf enumeration and
+dependent free/fixed block transport are proved, not assumed. The original
+source corollary retains all-C/positive epsilon/measurable finite profiles
+and measurable Q. Twelve exact scratch sources passed strict checks;
+production build197.707s and all fourteen actual-path strict checks296.780s
+completed with actual exit0. Root receipt/compiler/axiom QA passed. Final
+unchanged stable-index verification remains required before checkpointing;
+its actual receipt belongs to the commit message. Literal
+earlier-edge and printed-bottom correspondence, native singular/general
+C/O/physical Q/Delta and full P8.18 remain separate. Root continues direct
+Section6+ translation, without duplicating externally owned proof work.
+
 ## C591: Actual ordered evaluation and fixed-tuple causality (2026-09-19)
 
 C590 is verified/pushed82bd1790. [C591](ACTUAL_TERMINAL_CAUSALITY_C591.md)

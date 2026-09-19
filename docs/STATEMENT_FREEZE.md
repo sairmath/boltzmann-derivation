@@ -1,5 +1,22 @@
 # Statement review and freeze ledger
 
+## C592: Actual prefix kernels and flat tree induction (2026-09-19)
+
+[Twelve-source freeze](ACTUAL_PREFIX_EXECUTION_C592_SHA256.txt) and
+[exact transport](ACTUAL_PREFIX_EXECUTION_C592_TRANSPORT.json) preserve
+all successful scratch statements/proofs, changing imports/comments only.
+Seventy-seven explicit public declarations, including named kernel
+instances, are registered once; eight private helpers are excluded.
+All exact scratch strict checks passed. Production build and all fourteen
+actual-path strict checks completed with exit0 (197.707s/296.780s); root
+receipt/compiler/standard-axiom QA passed. Final stable-index verification
+remains required; the actual receipt belongs to the commit message.
+[Scope](ACTUAL_PREFIX_EXECUTION_C592.md)
+keeps every complete component and the original fixed/phase carriers,
+real epsilon factors, full Q and dependent ordering. The original source
+law still requires all-C and measurable finite profiles with positive
+epsilon. No singular Delta, physical-Q or full P8.18 closure is inferred.
+
 ## C591: Actual terminal charts and prefix causality (2026-09-19)
 
 [Three-source freeze](ACTUAL_TERMINAL_CAUSALITY_C591_SHA256.txt) and
