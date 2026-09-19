@@ -1,5 +1,41 @@
 # Statement review and freeze ledger
 
+## C636: Native actual cut state and component-source bridges (2026-09-19)
+
+C635 completed/pushed a8f7d013 after build91.614s/all8strict166.091s,
+unchanged full111.461s actual0 and all QA/safeFF/sairmath push/readback.
+Full logdb44ffff9f6b9b18bbdc9e568461be83f950a56e5296968166197e60ec08802c.
+The [source map](NATIVE_CUT_COMPONENT_SOURCE_C636.md) follows locked
+P9.3(1), printed78--79, with the original Definition7.3 fixed boundary.
+Complete actual F/G cut states now equal their own singleton seed/updates
+under the original decoder, pointwise at arbitrary phases and signed times.
+Literal two-atom/seven-edge incidence removes extra empty spectators by
+existing exact counts, not by discarding atom-free components.
+The actual all-top-fixed singleton source has its native C/O pair/seed
+formula at every supplied fixed tuple. The actual dependent G parameters
+read the SAME free F.bottom1 and original supplied G.top1, without assuming
+the original fixed ends are all top or imposing a free-state bottom0 match.
+The original retained-TOP integral of arbitrary joint Q on actual cut
+states is the native bottomF/forwardF/dependent-backwardG formula.
+The original ALL-fixed pair chart preserves native volume with scalar one.
+Six modules1093lines10public4private passed current-hash scratch strict
+checks and root/independent full-source review. C958 dependent-reader
+elaboration failures are preserved; exact repair review confirms unchanged
+public hypotheses and conclusion. The other five passed first attempts.
+Production73902 completed actual0: build77.701s and all8 actual-path
+strict checks165.929s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA17673563337eb3bfb3c8400222a12bf2740d455ec334d97b8aa19f58f471bc6c.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](NATIVE_CUT_COMPONENT_SOURCE_C636_SHA256.txt) and
+[transport](NATIVE_CUT_COMPONENT_SOURCE_C636_TRANSPORT.json) retain exact promotion.
+Actual F/G native source factorization, original weighted ALL-fixed
+marginal and normalization, other orientations, physical clocks/contacts
+and indicators, unrestricted Delta/fullP9.3/P9.7/Section6 remain open.
+Proved output boundary-AE identity may serve standalone Linfinity; it
+cannot be assumed on singular input or under a subsequent singular cut.
+External ownership/protected main unchanged; no independent first-eight closure.
+
 ## C635: Actual oriented native two-contact source (2026-09-19)
 
 C634 completed/pushed fae7c3e7 after build93.453s/all9strict181.468s,

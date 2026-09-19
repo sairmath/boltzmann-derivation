@@ -1,0 +1,221 @@
+{
+  "base": "a8f7d0139f39d99e600a5b959617c71d646b5a70",
+  "inventory": {
+    "modules": 6,
+    "publics": 10,
+    "privates": 4,
+    "lines": 1093
+  },
+  "transform": "Exact scratch import/status promotion, unchanged proofs and namespaces. Six modules: complete pointwise actual oriented two-atom cut-state readback; exact two-atom/seven-edge exclusion of empty spectators; actual singleton retained-top native pair/seed source formula; actual shared fixed-output tuple readback; original retained-top integral of the actual cut pair; native original fixed-boundary pair-volume chart. Original fixed tuples, actual C/O kinds, signed clocks, dependent bond phase, full raw component states, kernel masses and arbitrary SAME joint tests remain literal. The stated oriented geometry and explicit geometric carrier premises are retained or discharged only where proved. This is not an every-fixed-bottom original mixed-fixed source identity, independent G boundary sampling, general33A orientation reduction, unrestricted Delta or full (9.26)/Proposition9.3/Section6 closure.",
+  "sources": [
+    {
+      "source": "tmp/C958OrientedTwoAtomCutStateReadback.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedTwoAtomCutStateReadback.lean",
+      "source_sha256": "06486a072854e673a403704f056290c96e3d85dd419906e8f15594e55585f0ed",
+      "sha256": "90f240419730895609a0bffee80345f0b4457487e30e0cca3f85b545f556a1c6",
+      "lines": 375,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedTwoAtomCutStateReadback.generalCutJointOutputState_two_contact_decoder"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OrientedTwoAtomCutStateReadback.singleton_eq_seed_update",
+          "Boltzmann.Molecule.OrientedTwoAtomCutStateReadback.two_step_raw_readback"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C958OrientedTwoAtomCutStateReadback.lean",
+        "source_sha256": "06486a072854e673a403704f056290c96e3d85dd419906e8f15594e55585f0ed",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C958OrientedTwoAtomCutStateReadback.olean",
+          "tmp/C958OrientedTwoAtomCutStateReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.158,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c636-oriented-cut-state-readback-scratch-retry2/results.json"
+      }
+    },
+    {
+      "source": "tmp/C959TwoAtomSevenEdgeNoEmpty.lean",
+      "target": "Boltzmann/Molecule/Definition93TwoAtomSevenEdgeNoEmpty.lean",
+      "source_sha256": "41720d9ff7f92db6663d9efcee996aa5e9fd2cf115dca3c29775055f48e02bb0",
+      "sha256": "da99119ca4461ba55f7be5b39c869a070357c174a02053da23527931421905c2",
+      "lines": 48,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.TwoAtomSevenEdgeNoEmpty.no_empty_of_two_atoms_seven_edges"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C959TwoAtomSevenEdgeNoEmpty.lean",
+        "source_sha256": "41720d9ff7f92db6663d9efcee996aa5e9fd2cf115dca3c29775055f48e02bb0",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C959TwoAtomSevenEdgeNoEmpty.olean",
+          "tmp/C959TwoAtomSevenEdgeNoEmpty.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.36,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c636-two-atom-seven-edge-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C960TwoFixedTopPairSeedSource.lean",
+      "target": "Boltzmann/Molecule/Definition93TwoFixedTopPairSeedSource.lean",
+      "source_sha256": "8cfd35d62f51aa0264237a80263231775dd5c9915d3f2c470d6dfa4269ad583e",
+      "sha256": "2197823b7f7389e93f9227333880516ccca727eeffcd988c497a726b00b28ca8",
+      "lines": 207,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.TwoFixedTopPairSeedSource.lintegral_retainedFixedTopKernel_eq_pair_seed"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.TwoFixedTopPairSeedSource.singleton_decoder_eq_pair_seed"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C960TwoFixedTopPairSeedSource.lean",
+        "source_sha256": "8cfd35d62f51aa0264237a80263231775dd5c9915d3f2c470d6dfa4269ad583e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C960TwoFixedTopPairSeedSource.olean",
+          "tmp/C960TwoFixedTopPairSeedSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.986,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c636-native-pair-seed-cut-boundary-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C961OrientedSharedFixedTupleReadback.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedSharedFixedTupleReadback.lean",
+      "source_sha256": "809a57e6eb3cb15f58b875d5754cc7c36586f0515e0e40c6a4223619d4e53e37",
+      "sha256": "fd6ab799129348faab3447a6e0a334d38c77739ae0a6afadb240cfff5fa912f7",
+      "lines": 206,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedSharedFixedTupleReadback.anchored_output_fixedPhase_source",
+          "Boltzmann.Molecule.OrientedSharedFixedTupleReadback.actual_fixed_top_pair_from_free_state"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C961OrientedSharedFixedTupleReadback.lean",
+        "source_sha256": "809a57e6eb3cb15f58b875d5754cc7c36586f0515e0e40c6a4223619d4e53e37",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C961OrientedSharedFixedTupleReadback.olean",
+          "tmp/C961OrientedSharedFixedTupleReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.981,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c636-shared-fixed-tuple-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C962OrientedActualCutPairIntegral.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualCutPairIntegral.lean",
+      "source_sha256": "baa99a5fa442febff18004aa31046923ad2ea1c38648ad6c95572504afd00b31",
+      "sha256": "621f47c35087c2fc10d8295ef50fe9bcd120db1f356055a123756dc840267480",
+      "lines": 144,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualCutPairIntegral.lintegral_retainedFixedTop_actualCutPair_forward"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C962OrientedActualCutPairIntegral.lean",
+        "source_sha256": "baa99a5fa442febff18004aa31046923ad2ea1c38648ad6c95572504afd00b31",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C962OrientedActualCutPairIntegral.olean",
+          "tmp/C962OrientedActualCutPairIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.581,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c636-native-pair-seed-cut-boundary-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C963OrientedOriginalFixedPairVolume.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedOriginalFixedPairVolume.lean",
+      "source_sha256": "9609c3f6613cd04f379380419127315a0b4dfb5fab45a593476c1519bfe6bfca",
+      "sha256": "d644afd3de564769e3b3e130050ad3b0f917961277c03817f6b975da72e8655b",
+      "lines": 113,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedOriginalFixedPairVolume.fixedPairChart",
+          "Boltzmann.Molecule.OrientedOriginalFixedPairVolume.fixedPairChart_apply",
+          "Boltzmann.Molecule.OrientedOriginalFixedPairVolume.fixedPairChart_restrict",
+          "Boltzmann.Molecule.OrientedOriginalFixedPairVolume.measurePreserving_fixedPairChart"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OrientedOriginalFixedPairVolume.fixedSlotEquiv"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C963OrientedOriginalFixedPairVolume.lean",
+        "source_sha256": "9609c3f6613cd04f379380419127315a0b4dfb5fab45a593476c1519bfe6bfca",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C963OrientedOriginalFixedPairVolume.olean",
+          "tmp/C963OrientedOriginalFixedPairVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.741,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c636-native-pair-seed-cut-boundary-scratch/results.json"
+      }
+    }
+  ]
+}
