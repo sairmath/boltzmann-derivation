@@ -41569,6 +41569,38 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 344: naturality of the unchecked (5.42) weight, with no integrability premise (2026-09-19)
+
+Locked source: Definition 5.7(2c) and equation (5.15), printed page 41;
+equation (5.42), printed page 50.
+
+The orbit sums and averages of the (5.61) chain
+(`definition514MarkedEquation542OrbitSum`, `…OrbitAverage`) are built from
+the unchecked (5.42) weight, the Bochner integral with no stored
+integrability proof.  The naturality of the checked weight carries the
+pointwise integrability premise `Definition514MarkedNormalizedOrbitIntegrable`
+only to transport that stored proof, and the class-average descent modules
+inherit the premise from it.  The Bochner integral transforms under a
+measure-preserving equivalence for every integrand, so the unchecked weight
+is natural from equation (5.15) alone.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| **The unchecked weight is invariant from one instance of (5.15)** | `Definition514MarkedOrderPreservingIso.uncheckedPenroseWeight_natural_ofPair`, `.uncheckedPenroseWeight_natural` (`Definition514MarkedUncheckedWeightNaturality.lean`) | Under a marked order-preserving isomorphism, with the cumulant pulled back; no integrability hypothesis. |
+| The label-preserving corollary | `Definition514MarkedExactFAtRootIso.uncheckedPenroseWeight_eq_ofPair` | For the component identifications of the (5.61) reconstruction. |
+| **On the actual full-bounded operator** | `Definition514MarkedOrderPreservingIso.uncheckedPenroseWeight_natural_ofFullBounded` | From the full-bounded equation (5.15), for full bounded marked molecules. |
+
+Consequence for the chain: the pointwise premise carried by
+`Definition514CoveredClassSumFactorization.lean`,
+`Definition514LaterLayerClassSumFactorization.lean`,
+`Definition514NormalizedComponentClassAverage.lean` and
+`Definition514MarkedClassComponentRepresentation.lean` is not needed for the
+invariance those modules use; their restatement without it is a
+main-thread edit of shared modules and is not made here.  The
+almost-everywhere integrability of CYCLES 329 and 341-343 remains what
+identifies the unchecked weight with the paper's integral at almost every
+root configuration.
+
 ## CYCLE 343: the certified (5.10) factors are measurable when the events are (2026-09-19)
 
 Locked source: Definition 5.3, printed page 38; equation (5.10), printed
