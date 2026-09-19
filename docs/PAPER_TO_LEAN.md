@@ -41569,6 +41569,30 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 328: the recollision half of the per-cluster reading of (3.7) (2026-09-19)
+
+Locked source: Definition 3.13, printed page 28; Definition 3.20(4) and
+equation (3.7), printed page 32.
+
+Equation (3.7) caps the whole top layer: `|M_ℓ|_p ≤ 3Λ_ℓ` and `ρ(M_ℓ) ≤ 2Γ`,
+on a layer that is connected and has only C-atoms.  The corrected finiteness
+result for `F^{trc.err}` reads both caps per cluster.  CYCLE 322 proved the
+particle half; this entry proves the recollision half, which was left at
+"the identification of the cluster bond multigraph with a bond component of
+the layer".
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| A bond between C-atoms is its own maximal ov-segment | `BondOrientationWellFormed.eq_childAtom_of_edgeAtAtomOnSide_top`, `.eq_parentAtom_of_edgeAtAtomOnSide_bottom`, `.oSerialAdjacent_bond_endpoint`, `.sameMaximalOvSegment_iff_eq_of_endpoints_C`, `.maximalOvSegmentEdges_eq_singleton_of_endpoints_C`, `LinePathWellFormed.edgeForm_eq_bond_of_ports_both_sides` (`Molecule/Definition320TruncationClusterRecollisionCap.lean`) | An O-serial step out of a bond passes through one of its endpoint atoms; an edge with a port on each side is a bond. |
+| **Skeleton bonds of a C-only layer are its literal bonds** | `MoleculeData.LayerBondIn`, `layerBondInToSkeleton`, `layerCSkeletonBondToLayerBondIn`, `layerBondInEquivSkeleton`, with `layerBondIn_orientedCSkeletonEdge_edges`, `layerCSkeletonBond_edges`, `layerCSkeletonBond_firstEdge_form` and the endpoint identifications `layerCSkeletonBondLowerEndpoint_eq_childAtom`, `layerCSkeletonBondUpperEndpoint_eq_parentAtom` | The oriented maximal ov-segment of every layer skeleton bond is a single edge, and conversely; the lower endpoint is the bond's child and the upper its parent. |
+| Connectedness puts every layer C-atom in one cluster | `layerCAtomEquivAtomIn`, `exactLayerClusterOfCAtom_eq_of_atomOnLine`, `_of_bondAdjacent`, `_of_sameBondComponent`, `exactLayerClusterOfCAtom_eq_of_connected` | Bond-adjacent atoms share a line, hence a cluster; with at most one bond component all layer C-atoms share a cluster. |
+| **The cluster multigraph is the induced bond multigraph** | `exactLayerClusterBondMultigraphIsoInduced`, `exactLayerClusterRecollisionNumber_le_recollisionNumber` | A carrier-exact multigraph isomorphism for the cluster carrying the C-atoms, so its recollision number is `ρ(M_ℓ)`; every other cluster has no C-atom and recollision number zero. |
+| **The recollision half of (3.7)** | `definition320TruncationTopClause_clusterRecollisionNumber_le` | The literal `ρ(M_ℓ) ≤ 2Γ` bounds every top cluster. |
+
+With CYCLE 322's `definition320TruncationTopClause_clusterParticleNumber_le`, the
+literal clause (3.7) implies the per-cluster reading under which the
+`F^{trc.err}` finiteness result was proved.
+
 ## CYCLE 327: Remark 5.17 supplies the cross-carrier cumulant naturality (2026-09-18)
 
 Locked source: Proposition 5.16, printed page 49; Remark 5.17, printed

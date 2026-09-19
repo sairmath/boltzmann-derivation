@@ -2318,6 +2318,7 @@ import Boltzmann.Molecule.Definition320LayerLineBounds
 import Boltzmann.Molecule.Definition320LifespanCoverageGap
 import Boltzmann.Molecule.Definition320SizeBound
 import Boltzmann.Molecule.Definition320TError
+import Boltzmann.Molecule.Definition320TruncationClusterRecollisionCap
 import Boltzmann.Molecule.Definition715LocalContactIdentity
 import Boltzmann.Molecule.Definition715PhysicalAffineContactBridge
 import Boltzmann.Molecule.Definition71IsomorphismInvariance
