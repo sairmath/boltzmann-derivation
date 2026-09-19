@@ -1,5 +1,25 @@
 # Paper-to-Lean crosswalk
 
+## C621: Original-layer short windows and contact-time gains (2026-09-19)
+
+C620 completed/pushed2ef4c472 after production68.037s/all6strict126.395s,
+unchanged full105.036s actual0, independent finalQA and safe exact push/readback.
+The [source map](TWO_CONTACT_TIME_GAINS_C621.md) follows P9.3(1), printed78--79.
+Distinct original layers and close times imply one fixed measurable interval
+of exact length delta. Literal two-contact geometry gives coefficient3+T
+and REAL epsilon^(1-2*upsilon); original D then removes T via max(1,ellHi)*tau,
+retaining layer zero. Affine time residence has exact native volume upper
+bound ofReal(2*r/norm(v)), with actual projection center and signed times.
+Four modules449lines11public2private passed current scratch strict
+15.784s/15.938s/15.868s/14.047s and independent full-source/delta reviews.
+Proof-only linter/additive repairs changed no statement. Production build51.897s
+and all6strict123.505s completed actual0; root and independent receipt/compiler/
+axiom QA passed. Unchanged full final remains required before checkpoint.
+[Freeze](TWO_CONTACT_TIME_GAINS_C621_SHA256.txt) and
+[transport](TWO_CONTACT_TIME_GAINS_C621_TRANSPORT.json) retain exact promotion.
+No source/cutlaw9.26, physical/weak indicator, angular wedge-volume, Delta,
+essential-supremum, P9.3/9.7 or Section6 closure is inferred; ownership remains.
+
 ## C620: Original two-fixed-top source and contact subtraction (2026-09-19)
 
 C619 completed/pushed2fb2f63a after production54.408s/all6strict126.147s,
