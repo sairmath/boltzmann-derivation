@@ -1,5 +1,21 @@
 # Statement review and freeze ledger
 
+## C617: Full external-position and concrete weighted source (2026-09-19)
+
+[Scope](FULL_EXTERNAL_POSITION_C617.md), [freeze](FULL_EXTERNAL_POSITION_C617_SHA256.txt)
+and [transport](FULL_EXTERNAL_POSITION_C617_TRANSPORT.json) preserve proofs
+except import/status substitutions. Five public declarations registered
+once; six private helpers excluded. Original Q/full flags/source, D/ALL-edge
+real powers, both speed boxes, translated position volume and inverse
+epsilon remain. The literal near-closed weight has no extra input support
+or L1 premise; its max real exponent and sum factor are explicit.
+All four current scratch strict checks and independent source reviews passed.
+One proof-only additive-comparison repair changed no statement. Production
+build79.306s/all6strict120.736s completed with actual0; root and independent
+receipt/compiler/axiom QA passed. Unchanged final verification remains
+required, with its actual checkpoint receipt. C616 completed/pushed999a0e9f
+with full102.361s actual0; external ownership remains unchanged.
+
 ## C616: Original full-source indexed velocity gains (2026-09-19)
 
 [Scope](FULL_INDEXED_VELOCITY_C616.md), [freeze](FULL_INDEXED_VELOCITY_C616_SHA256.txt)

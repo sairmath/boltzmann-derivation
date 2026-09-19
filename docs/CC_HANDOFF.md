@@ -1,5 +1,23 @@
 # CC handoff: Boltzmann formalization
 
+## C617: Original full external-position and weighted gains (2026-09-19)
+
+C616 completed/pushed999a0e9f: production63.973s/all5strict105.833s,
+unchanged full102.361s actual0, independent finalQA and safe exact push/readback.
+The [milestone](FULL_EXTERNAL_POSITION_C617.md) integrates first position
+inside the original full angular source, bounds every supplied external
+position by one translated ball, and derives actual L1 and logarithmic gains.
+The literal near-closed weighted observable splits into two genuinely
+integrable original-source terms; real max exponents and L>=2 retain the
+addition factor. Four modules993lines5public6private passed scratch strict
+16.085s/20.251s/15.875s/14.461s and independent full-source reviews.
+One additive-comparison elaboration repair changed no statement. Production
+build79.306s/all6strict120.736s completed with actual0; root and independent
+receipt/compiler/axiom QA passed. Unchanged final verification remains
+required before checkpoint, with its actual stable-index receipt.
+Full position-pairs/other-fixed/essential-supremum/physical/Delta/nativecuts/
+P9.7/Section6 remain separate; external proof ownership is unchanged.
+
 ## C616: Full-source cross and indexed velocity gains (2026-09-19)
 
 C615 completed/pushedc47c0398: production71.139s/all8strict157.137s,

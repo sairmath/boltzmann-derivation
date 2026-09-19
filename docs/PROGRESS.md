@@ -1,5 +1,20 @@
 # Progress log
 
+## C617: Original full external-position and concrete weight (2026-09-19)
+
+The [milestone](FULL_EXTERNAL_POSITION_C617.md) follows the direct position
+integration and near/far argument of P9.2. All four canonical external
+slots retain the original Q/source, one translated-ball volume, both speed
+volumes and the inverse epsilon factor. Original support gives real log
+powers; actual-source L1 precedes weighted integral linearity. The closed
+boundary convention is explicit, and the actual sum factor two is retained.
+Four modules993lines5public6private passed current scratch strict checks
+and root/independent source review. Production build79.306s/all6strict120.736s
+completed with actual0; root and independent receipt/compiler/axiom QA passed.
+Unchanged final verification remains required, with its actual receipt.
+C616 actually pushed999a0e9f with full102.361s actual0.
+Complete P9.2/9.7 and Section6 are not inferred from these scoped estimates.
+
 ## C616: All legal canonical full-source velocity pairs (2026-09-19)
 
 The [milestone](FULL_INDEXED_VELOCITY_C616.md) completes the perpendicular

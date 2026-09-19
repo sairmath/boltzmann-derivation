@@ -1,5 +1,22 @@
 # Paper-to-Lean crosswalk
 
+## C617: Proposition9.2 original full external-position and weight
+
+The [source map](FULL_EXTERNAL_POSITION_C617.md) follows complete printed
+75--78 and visual78. Tonelli in original(9.6) places first position inside;
+every literal C/O slot is that position plus a velocity/time/direction shift.
+One translated ball gives the external-position alternative of(9.16),
+without index-union factors. Original D/ALL-edge support gives exact real
+powers, and(9.20)'s near/far proof gives a concrete near-closed weighted
+consumer after actual raw L1. The printed overlapping boundary clauses
+are explicitly qualified, not silently equated. Four current scratch strict
+checks and source reviews passed. Production build79.306s/all6strict120.736s
+completed with actual0; root and independent receipt/compiler/axiom QA passed.
+Unchanged final verification remains required, with its actual receipt.
+C616 pushed999a0e9f after full102.361s actual0.
+Full pair-position/fixed/essential-supremum/physical/Delta/nativecuts/P9.7/
+Section6 remain separate from these original regular-source estimates.
+
 ## C616: Proposition9.2 full perpendicular and indexed velocity gains
 
 The [source map](FULL_INDEXED_VELOCITY_C616.md) follows full printed75--78
