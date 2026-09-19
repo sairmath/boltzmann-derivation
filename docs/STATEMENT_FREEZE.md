@@ -1,5 +1,25 @@
 # Statement review and freeze ledger
 
+## C620: Original two-fixed-top source and contact subtraction (2026-09-19)
+
+C619 completed/pushed2fb2f63a after production54.408s/all6strict126.147s,
+unchanged full102.847s actual0, independent finalQA and safe exact push/readback.
+The [source map](TWO_FIXED_TOP_SOURCE_C620.md) follows P9.3(1), printed78--79.
+The existing retained-top source collapses its native empty complementary
+volume; literal fixed/top shape proves the original integer prefactor one.
+The actual C reversePair/reverseOutput and O unchanged overlap law then
+prove zero/Dirac evaluation, raw L1 and a coefficient-one same-Q bound.
+Exact contact subtraction retains original signed times and both endpoints.
+Four modules553lines11public3private passed current scratch strict
+15.263s/14.763s/14.353s/16.948s and independent full-source/delta reviews.
+Proof-only elaboration repairs changed no statement or measure. Production
+build68.037s/all6strict126.395s completed actual0; root and independent
+receipt/compiler/axiom QA passed. Unchanged full final remains required.
+[Freeze](TWO_FIXED_TOP_SOURCE_C620_SHA256.txt) and
+[transport](TWO_FIXED_TOP_SOURCE_C620_TRANSPORT.json) record exact promotion.
+No native independent cutlaw(9.26), weak/physical indicator, unrestrictedDelta,
+essential-supremum, P9.3/9.7 or Section6 closure is asserted; external ownership remains.
+
 ## C619: One-fixed original source and concrete position weights (2026-09-19)
 
 [Scope](ONE_FIXED_POSITION_WEIGHTS_C619.md), [freeze](ONE_FIXED_POSITION_WEIGHTS_C619_SHA256.txt)
