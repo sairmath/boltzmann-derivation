@@ -1,5 +1,20 @@
 # Progress log
 
+## C604: Original first-serial velocity proximity (2026-09-19)
+
+The [two-source milestone](FIRST_SERIAL_VELOCITY_GAIN_C604.md) follows the
+normal-component case of P9.2(1), retaining the original C-only pair{1,3},
+fixed tuple and Q. Exact pointwise normal/output readbacks bound the true
+flux by the original velocity proximity and prove source L1. Original D
+gives exact real tau, then volume and log algebra preserve epsilon^upsilon.
+The threshold depends on FIXED tau as well as dimension. Exact scratch
+strict15.388s/15.139s and independent source/receipt review passed. Production
+build58.296s/all four strict94.325s exited0; root receipt/compiler/axiom QA
+passed. Unchanged final verification remains required, with actual receipt
+in the checkpoint message. C603 completed/pushed
+95c75353 after full115.423s actual0 and independent finalQA. No full P9.2,
+P9.7/Section6 or external-worker scope change is claimed.
+
 ## C603: Direct time-window and weighted empty-end gains (2026-09-19)
 
 Following complete P9.2 pp77--78, [four modules](ELEMENTARY_SOURCE_GAINS_C603.md)

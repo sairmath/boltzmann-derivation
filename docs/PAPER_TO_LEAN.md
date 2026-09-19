@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C604: Proposition9.2 C serial-pair velocity case (9.14)/(9.21)
+
+The [source map](FIRST_SERIAL_VELOCITY_GAIN_C604.md) follows complete
+pp75--78: the original C collision rule makes the literal pair{1,3} jump
+equal the absolute normal relative velocity. Bounding the original incoming
+flux by this small quantity in (9.5) proves the (9.15)-shaped gain for this
+case, without importing perpendicular geometry or adding source assumptions.
+All original fixed parameters, Q and D remain; exact coefficienttau*sphere*c
+is absorbed only at the stated fixed-tau threshold. Both scratch strict and
+independent full-source/receipt reviews passed. Production build58.296s/all
+four strict94.325s exited0; root receipt/compiler/axiom QA passed. Unchanged
+final verification remains required, with actual receipt in the checkpoint.
+Other geometric cases/physical/Delta/native/P9.7/Section6 stay separate.
+C603 is verified/pushed95c75353 with unchanged final115.423s actual0.
+
 ## C603: Proposition9.2 time-window (9.15) and empty weight (9.19)
 
 The [source map](ELEMENTARY_SOURCE_GAINS_C603.md) follows full pp77--78:

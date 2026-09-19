@@ -1,0 +1,77 @@
+{
+  "base": "95c75353383c3dd39a809cfa9f7151564ca723ea",
+  "transform": "Exact scratch imports and status comments only; proof texts and namespaces unchanged. Numeric log consumers remain in Estimates.",
+  "sources": [
+    {
+      "source": "tmp/C806ActualFirstSerialVelocityBound.lean",
+      "target": "Boltzmann/Molecule/Definition92ActualFirstSerialVelocityBound.lean",
+      "source_sha256": "68c41b993014b379aad81c284f2909a9bf1e0ad512536d921e843026ef45a655",
+      "sha256": "58dafbed76d42d47123d8cbbac8d7b56794bc76f751f5d7013b2f7b485c2f6fe",
+      "lines": 302,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFirstSerialVelocityBound.retainedFixedBottom_bound_of_original_first_serial_velocity_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFirstSerialVelocityBound.lintegral_const_if",
+          "Boltzmann.Molecule.ActualFirstSerialVelocityBound.lintegral_if_mem_const",
+          "Boltzmann.Molecule.ActualFirstSerialVelocityBound.first_serial_velocity_gap"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C806ActualFirstSerialVelocityBound.lean",
+        "source_sha256": "68c41b993014b379aad81c284f2909a9bf1e0ad512536d921e843026ef45a655",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C806ActualFirstSerialVelocityBound.olean",
+          "tmp/C806ActualFirstSerialVelocityBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.388,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c604-first-serial-velocity-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C807ActualFirstSerialVelocityLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualFirstSerialVelocityLogGain.lean",
+      "source_sha256": "947c9af7bb4c62a13eab4592d025ed920b115c89a3f7c01f8d8ff80de846fed4",
+      "sha256": "12bed0c9b079f3a2917f1873554c746e98c57febe74c1625e5d258815897c05a",
+      "lines": 206,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFirstSerialVelocityLogGain.integrable_and_abs_normalizedIntegral_le_first_serial_velocity_log_coefficient",
+          "Boltzmann.Molecule.ActualFirstSerialVelocityLogGain.integrable_and_abs_normalizedIntegral_le_first_serial_velocity_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFirstSerialVelocityLogGain.velocity_factor_eq_log"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C807ActualFirstSerialVelocityLogGain.lean",
+        "source_sha256": "947c9af7bb4c62a13eab4592d025ed920b115c89a3f7c01f8d8ff80de846fed4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C807ActualFirstSerialVelocityLogGain.olean",
+          "tmp/C807ActualFirstSerialVelocityLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.139,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c604-first-serial-log-strict/results.json"
+      }
+    }
+  ]
+}

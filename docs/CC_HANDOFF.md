@@ -1,5 +1,22 @@
 # CC handoff: Boltzmann formalization
 
+## C604: Literal C first-serial velocity gain (2026-09-19)
+
+C603 verified/pushed95c75353 after production57.975s/all6strict131.366s,
+unchanged final115.423s actual0, independent finalQA and safe mainpush.
+[C604](FIRST_SERIAL_VELOCITY_GAIN_C604.md) derives the original C pair{1,3}
+jump=absolute normal relative velocity at the actual angular input, hence
+flux<=delta, finite norm, genuine raw-source L1 and signed bounds. The SAME
+arbitrary fixed tuple/Q remain; no fixed-speed/sign/source-law premise.
+Original D/all-edge support yields exact tau*sphere*c and real exponentd*Cv;
+fixed d,tau threshold absorbs the coefficient without losing epsilon^upsilon.
+Two sources508lines/3public/4private passed exact strict15.388s/15.139s and
+independent full-source/receipt review. Production build58.296s/all four
+strict94.325s exited0; root receipt/compiler/axiom QA passed. Unchanged
+final verification remains required, with actual receipt in the checkpoint.
+Other pairs/geometry/orientations/physical/Delta/native-cut/P9.7/P6.2 remain;
+no chapter closure or external-owner change.
+
 ## C603: Actual elementary-source epsilon gains (2026-09-19)
 
 C602 verified/pushed3c6fa09a: production52.518s/all5strict112.820s and

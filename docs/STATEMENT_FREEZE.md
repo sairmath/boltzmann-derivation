@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C604: Actual C pair{1,3} flux and log bounds (2026-09-19)
+
+[Scope](FIRST_SERIAL_VELOCITY_GAIN_C604.md), [freeze](FIRST_SERIAL_VELOCITY_GAIN_C604_SHA256.txt)
+and [transport](FIRST_SERIAL_VELOCITY_GAIN_C604_TRANSPORT.json) preserve exact
+scratch proof texts with import/status-comment substitutions only. Three
+public declarations are registered once; four private helpers excluded.
+Literal serial slots, C-only premise, original Q/fixed tuple/D, unnormalized
+sphere, real powers and fixed-tau threshold remain. No old proof module
+changes. Root and independent source/receipt/transport review and both exact
+scratch strict checks passed. Production build58.296s/all four strict94.325s
+exited0; root receipt/compiler/axiom QA passed. Unchanged final verification
+remains required, with actual stable-tree receipt in the checkpoint message.
+C603 is verified/pushed95c75353 with full115.423s actual0 and independent QA.
+
 ## C603: Actual elementary gain source and logarithmic consumers (2026-09-19)
 
 [Scope](ELEMENTARY_SOURCE_GAINS_C603.md), [freeze](ELEMENTARY_SOURCE_GAINS_C603_SHA256.txt)
