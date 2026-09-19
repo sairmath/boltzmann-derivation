@@ -1,5 +1,30 @@
 # Progress log
 
+## C625: Actual contact real-power and native time gains (2026-09-19)
+
+C624 completed/pushed557817d6 after production80.559s/all9strict157.514s,
+unchanged full105.884s actual0, independent finalQA and safe exact push/readback.
+The [source map](ACTUAL_CONTACT_POWER_TIME_C625.md) follows P9.3(1), printed78--79.
+Both actual C output contact sets and the incoming C/O branch now gain
+the exact real power epsilon^upsilon under the original large-axis bound.
+Native affine-time residence and constructed dyadic shells give the
+high-relative-speed time gain with zero-axis times and the original signed
+interval retained. No real exponent is rounded and no arbitrary ENNReal
+coefficient is canceled. The actual one-fixed-bottom regular source now
+has a SAME-Q weighted large-axis bound at either original C output edge,
+derived through exact original readbacks and the real incoming flux.
+Fixed velocities remain explicit; no measurable existential event is assumed.
+Six modules821lines9public1private passed current scratch strict and
+independent full-source reviews. Production build82.774s/all8actual-path
+strict156.369s completed actual0; root and independent receipt/compiler/
+axiom QA passed. Unchanged stable full remains required before checkpoint.
+[Freeze](ACTUAL_CONTACT_POWER_TIME_C625_SHA256.txt) and
+[transport](ACTUAL_CONTACT_POWER_TIME_C625_TRANSPORT.json) retain exact promotion.
+Native independent cutlaw9.26, small-axis actual joint/source assembly,
+physical/weak indicators, essential-supremum/Delta and fullP9.3/P9.7/Section6
+remain open. External/protected ownership unchanged.
+
+
 ## C624: Actual C output contact logarithmic volumes (2026-09-19)
 
 C623 completed/pushed2dc7d8ab after production69.445s/all8strict155.038s,
