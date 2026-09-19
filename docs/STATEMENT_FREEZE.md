@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C596: Complete actual execution and nonfull joint limit (2026-09-19)
+
+[Two-source freeze](ACTUAL_NONFULL_TREE_LIMIT_C596_SHA256.txt) and
+[exact transport](ACTUAL_NONFULL_TREE_LIMIT_C596_TRANSPORT.json) preserve
+successful scratch proofs with an import substitution only. Four public
+names are registered once; two private helpers are excluded. Both strict
+scratch checks and independent complete source reviews passed. Production
+build50.437s/all four strict92.322s completed with actual exit0; root receipt/
+compiler/standard-axiom QA passed. Final unchanged verification remains
+required, with its actual receipt in the commit message. The
+[scope](ACTUAL_NONFULL_TREE_LIMIT_C596.md) retains all fixed parameters, same Q,
+complete components, arbitrary starting tuple, dependent ordering and
+original epsilon factors. No pointwise singular composition is inferred.
+
 ## C595: Mixed-fixed joint approximation and actual cut limit (2026-09-19)
 
 [Four-source freeze](NONFULL_JOINT_CUT_LIMIT_C595_SHA256.txt) and

@@ -1,5 +1,19 @@
 # CC handoff: Boltzmann formalization
 
+## C596: Actual nonfull complete-component execution limit (2026-09-19)
+
+C595 is verified/pushed62f3672e. [C596](ACTUAL_NONFULL_TREE_LIMIT_C596.md)
+proves the actual chronological readback measure equality and its signed
+consumer, then the actual complete-component tree/executor compact JOINT
+limit without fullness. All original fixed parameters, the same Q, all
+components including isolated empty edges and exact epsilon factors remain.
+Both exact scratch strict checks and independent source review passed.
+Production build50.437s/all four strict92.322s completed with actual exit0;
+root receipt/compiler/axiom QA passed. Final unchanged verification remains
+required, with its actual receipt in the commit message.
+Native pointwise/general C/O/physical Q/Delta/deletion-splitting and full
+P8.18 remain separate; external proof ownership is unchanged.
+
 ## C595: Nonfull mixed-fixed joint cut limit (2026-09-19)
 
 C594 is verified/pushed83e15adb. [C595](NONFULL_JOINT_CUT_LIMIT_C595.md)

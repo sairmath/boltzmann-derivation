@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C596: Remark8.15 / Definition8.16 actual chronological joint limit
+
+The [two-source map](ACTUAL_NONFULL_TREE_LIMIT_C596.md) reuses the actual
+page74 cut-only induction and complete-component ordering. Independently
+constructed chronological updates read back to the refined tree measure;
+signed transport then connects C595's whole nonfull common-scale joint
+limit to every actual terminal execution. All original fixed parameters,
+isolated empty components, the same Q and exact original normalization
+remain. Both scratch strict checks and independent source reviews passed;
+production build and all four actual-path strict checks exited0. Root
+receipt/compiler/axiom QA passed. Final unchanged verification remains
+required, with its actual receipt in the commit message.
+Native pointwise/general C/O/physical Q/Delta/deletion-splitting and full
+P8.18 remain separate. No first-eight closure is claimed.
+
 ## C595: Definition7.3 fixed parameters and Remark8.15 joint cut limit
 
 The [four-source map](NONFULL_JOINT_CUT_LIMIT_C595.md) follows the paper's

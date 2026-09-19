@@ -1,5 +1,20 @@
 # Progress log
 
+## C596: Actual chronological measure and joint tree limit (2026-09-19)
+
+Two modules/314 lines/4 public declarations/2 private helpers connect the
+independently constructed chronological local-update law to the actual
+complete-component tree, and both to C595's nonfull joint compact limit.
+Structural measure transport allows arbitrary C/O; the source-limit
+consumer retains all-C. No independent-product, mass-one, slice-L1 or
+inner-limit-exchange premise is added. Both scratch strict checks passed
+(16.328s/13.973s); independent full source review passed. Production
+build50.437s/all four strict92.322s completed with actual exit0; root receipt/
+compiler/axiom QA passed. Final unchanged verification remains required,
+with its actual receipt in the commit message. The
+[scope and source map](ACTUAL_NONFULL_TREE_LIMIT_C596.md) preserve the native singular/physical
+gaps, original fixed parameters, exact normalizations and external owners.
+
 ## C595: Actual cut limit without full-root restriction (2026-09-19)
 
 Four modules/543 lines/8 public declarations/one private helper establish

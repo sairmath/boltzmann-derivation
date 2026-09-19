@@ -1,0 +1,77 @@
+{
+  "base": "62f3672e230ca78a728c0e28b34815061baa089f",
+  "transform": "Exact scratch import substitutions and comments only; no declaration or proof changes.",
+  "sources": [
+    {
+      "source": "tmp/C781ActualChronologicalMeasure.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualChronologicalMeasure.lean",
+      "source_sha256": "bdb0248db800fe3a934cf594e551d7856d3e96ce7265d5a932d6a555840cd2e5",
+      "sha256": "bdb0248db800fe3a934cf594e551d7856d3e96ce7265d5a932d6a555840cd2e5",
+      "lines": 105,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualChronologicalMeasure.chronologicalKernel_map_eq_componentRefinedKernel",
+          "Boltzmann.Molecule.ActualChronologicalMeasure.integral_chronologicalKernel_eq_componentRefinedKernel"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C781ActualChronologicalMeasure.lean",
+        "source_sha256": "bdb0248db800fe3a934cf594e551d7856d3e96ce7265d5a932d6a555840cd2e5",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C781ActualChronologicalMeasure.olean",
+          "tmp/C781ActualChronologicalMeasure.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.328,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c596-chronological-retry2/results.json"
+      }
+    },
+    {
+      "source": "tmp/C782ActualNonfullJointTreeLimit.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualNonfullJointTreeLimit.lean",
+      "source_sha256": "3d2f63bb84927bab2b005195f9a86706a6f8f1f5ed255aa0080edbf888ab3c49",
+      "sha256": "ead5acb23a76f1c00d92839b7bf0cd9d67984bf9b0ddb7f4d7c03cedd7f0f75f",
+      "lines": 209,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualNonfullJointTreeLimit.tendsto_componentRefinedKernel_canonical_nonfull_joint_compact",
+          "Boltzmann.Molecule.ActualNonfullJointTreeLimit.tendsto_terminalChronologicalKernel_canonical_nonfull_joint_compact"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualNonfullJointTreeLimit.canonicalMeasurable",
+          "Boltzmann.Molecule.ActualNonfullJointTreeLimit.integral_componentRefinedKernel_eq_density"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C782ActualNonfullJointTreeLimit.lean",
+        "source_sha256": "3d2f63bb84927bab2b005195f9a86706a6f8f1f5ed255aa0080edbf888ab3c49",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C782ActualNonfullJointTreeLimit.olean",
+          "tmp/C782ActualNonfullJointTreeLimit.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 13.973,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c596-nonfull-tree-first/results.json"
+      }
+    }
+  ]
+}
