@@ -1,5 +1,17 @@
 # Progress log
 
+## C587: Literal coproduct and proved-criterion consumers (2026-09-18)
+
+Reviewed four additional commits through 391a1645: two modules/440 original
+lines, 20 declaration headers plus two explicit public constructors omitted
+by the worker. Both constructor registrations are repaired without proof
+changes. Scope comments clarify the assumed operator law and the impossible
+universal ambient-label premise of the unbounded endpoints.
+[Evidence and boundaries](SECTION5_WIRING_TAIL_C587.md).
+Current-main build (93.954s) and all four actual-path strict checks
+(87.214s) exited zero. Root receipt/axiom and independent staged QA passed.
+The unchanged final full-gate receipt belongs to the merge message.
+
 ## C586: Additional delivery on the recreated Section 11 branch (2026-09-18)
 
 Reviewed eight new worker commits through 6583a6e7, preserving all seven

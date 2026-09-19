@@ -1,5 +1,16 @@
 # Statement review and freeze ledger
 
+## C587: Two additional Section 5 modules (2026-09-18)
+
+[Manifest](SECTION5_WIRING_TAIL_C587_SHA256.txt) and
+[transport](SECTION5_WIRING_TAIL_C587_TRANSPORT.json) freeze both source
+files, with only scope comments changed. The 22 explicit public declarations
+include the single/cons constructors; no private declaration is registered.
+Prior main Lean sources are unchanged. [Scope](SECTION5_WIRING_TAIL_C587.md)
+retains h514, chosen deletions and all premises not discharged by confluence.
+Current-main build and all four strict checks exited zero; the unchanged
+final full-gate receipt belongs to the merge message.
+
 ## C586: Enumerations and reduced candidate criterion (2026-09-18)
 
 [Seven-source manifest](CORRECTED_FAMILY_ENUMERATIONS_C586_SHA256.txt) and

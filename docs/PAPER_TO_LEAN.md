@@ -1,5 +1,16 @@
 # Paper-to-Lean crosswalk
 
+## C587: Literal-union grouping and proved normal-form consumers
+
+Printed pp41 and 52: genuine literal coproduct carriers and ordered (5.59)
+grouping conditional on h514; existing confluence supplies only the
+normal-form criterion in canonical docking consumers. The unbounded
+ambient-label obstruction and every other premise are retained.
+[Scope and source freeze](SECTION5_WIRING_TAIL_C587.md).
+Current-main build and all four strict checks exited zero; the unchanged
+final full-gate receipt belongs to the merge message. No equation-(5.14)
+physical operator realization or Section 3--5 closure is claimed.
+
 ## C586: Corrected enumeration subcarriers and candidate recollision discharge
 
 Definition 3.20, Proposition 3.25, Proposition 7.2 and the pp57--59 gluing
@@ -49321,3 +49332,25 @@ to those root caps plus the first piece's bottom initial-link forest.
 No kernel existence, full admissible-index identification, quotient coverage,
 weighted summation or equation(5.88) integral identity is supplied. Existing
 literal-domain noninjectivity does not refute the weighted paper identity.
+
+## C587: Literal disconnected unions and proved normal-form criterion wiring
+
+Definition 5.7(2b--c), equations (5.14)--(5.15), printed p41, and the ordered
+grouping step (5.59), p52. Definition57Equation514LiteralUnion realizes a
+nonempty finite literal coproduct predicate, proves additive line/atom
+counts, and groups ordered operator composition under the explicit h514
+operator-law premise. It does not construct that law for an actual Penrose
+family, the actual source decomposition, or product/integral factorization.
+
+ExactPenroseEquation529CanonicalProvedCriterionWiring substitutes the proved
+global O-deletion confluence criterion into prior canonical and endpoint-local
+docking consumers. Chosen deletions and all other assumptions remain.
+Its three unbounded fixed-N coherence/(5.15) endpoints retain a universal
+ambient-label bound already known impossible on a nontrivial one-layer
+domain. They are not nonvacuous paper realizations; endpoint-local and bounded
+docking constructors avoid that universal ambient-label premise.
+
+Two omitted explicit public inductive constructors, single and cons, are
+registered without proof changes. No equation-(5.14) physical operator
+realization, Proposition 5.16 or Sections 3--5 closure is claimed.
+See [integration scope and verification](SECTION5_WIRING_TAIL_C587.md).

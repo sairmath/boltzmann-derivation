@@ -1,5 +1,18 @@
 # CC handoff: Boltzmann formalization
 
+## C587: Additional Section 5 wiring on the active worker branch (2026-09-18)
+
+C586 is verified and pushed at 5714b1dc50b4a75624184227f2b0303e4f105112.
+The worker advanced again to 391a1645; its two modules are fully reviewed
+and staged, with 22 public entries including two repaired constructor
+omissions. [Actual scope and gates](SECTION5_WIRING_TAIL_C587.md).
+Literal-union grouping still assumes h514. Proved confluence discharges only
+the normal-form criterion; unbounded ambient-label premises are already
+known impossible on a nontrivial domain. Endpoint-local/bounded docking
+constructors retain their genuine scope. Build and all four strict checks
+exited zero; the final full-gate receipt belongs to the merge message.
+No Section 3--5 closure is claimed; root proof work and heartbeat stay paused.
+
 ## C586: Recreated worker branch, enumerations and candidate criterion (2026-09-18)
 
 C585 is verified and pushed at 5c5d221382548e8f4d329caf2f0e4d6618085460;
