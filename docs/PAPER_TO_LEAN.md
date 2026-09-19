@@ -41569,6 +41569,26 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 342: the tensor input `f^A ⊗ E_H` of (5.42) is integrable (2026-09-19)
+
+Locked source: equation (5.42) and Proposition 5.16, printed pages 49-50.
+
+The bracketed input of (5.42) is the tensor power of `f^A` on the lines
+outside `H` times `E_H` on the lines of `H`.  Splitting the configuration
+into the `H`-coordinates and the others, the input is the product of a
+function of the first block and a function of the second; each is integrable
+when `f^A` and `E_H` are, and Fubini gives integrability of the input.  With
+CYCLE 341 the (5.42) integrand of a full bounded marked molecule is now
+integrable from `f^A ∈ L^1`, `E_H ∈ L^1`, measurability of the (5.10)
+factors, and `L^1` preservation of the associated transports.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The marked coordinates | `Definition514IsMarkedIndex`, `definition514MarkedLabelIndexEquiv` (`Definition514MarkedInputIntegrable.lean`) | The labels of `H` index the coordinates of the lines carrying them. |
+| The split | `definition514MarkedSplit`, `measurePreserving_definition514MarkedSplit` | Marked and unmarked coordinates, measure preserving. |
+| The two factors | `definition514MarkedCumulantFactor`, `definition514MarkedTensorFactor`, `definition514MarkedEquation542Input_eq_split` | The input is the cumulant factor on the marked block times the tensor factor on the unmarked block. |
+| **Integrability of the input** | `definition514MarkedEquation542Input_integrable` | From `f^A ∈ L^1` and `E_H ∈ L^1`. |
+
 ## CYCLE 341: the (5.29) output and the (5.42) integrand are integrable when the transports preserve `L^1` (2026-09-19)
 
 Locked source: Definition 3.22 and equation (3.4), printed pages 27 and 32;
