@@ -1,5 +1,19 @@
 # Progress log
 
+## C618: Original full position-pair source and concrete weights (2026-09-19)
+
+The [milestone](FULL_INDEXED_POSITION_C618.md) follows P9.2's signed-time
+volume argument for every legal supplied full-source position pair. Original
+Q, O exclusions, d>=2, near-zero time region, both outer phase volumes and
+one inverse epsilon are retained. The maximum slice coefficient introduces
+no source sum; the normal enlargement explicitly retains factor2. Actual L1
+precedes signed and weighted near/far conclusions, with arbitrary real
+support exponents. Four modules1275lines6public7private passed current
+scratch strict and full-source review. Production build67.754s/all6strict127.983s
+completed actual0, with root and independent receipt/compiler/axiom QA passed.
+Unchanged final gate remains required. C617 actually pushed10ac5fd0 after full102.808s actual0.
+Complete P9.2/9.7 and Section6 are not inferred from these scoped estimates.
+
 ## C617: Original full external-position and concrete weight (2026-09-19)
 
 The [milestone](FULL_EXTERNAL_POSITION_C617.md) follows the direct position

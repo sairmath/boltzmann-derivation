@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C618: Proposition9.2 original full position pairs and pair weights
+
+The [source map](FULL_INDEXED_POSITION_C618.md) follows complete printed
+75--78 and visual78. Literal(9.1) pairs select one velocity tube in original
+(9.6); signed-time dyadic integration includes zero time without division.
+The common width is an explicit enlargement, and the numeric maximum retains
+twice the normal bound. Original D/ALL-edge support gives exact outer-volume
+real powers and derived raw L1. Equation(9.20)'s literal near-closed pair
+weight uses actual-source near/far integrability before linearity, with the
+sum factor two absorbed at L>=2. Four scratch strict checks and full-source
+reviews passed. Production build67.754s/all6strict127.983s completed actual0;
+root and independent receipt/compiler/axiom QA passed. Unchanged final remains required.
+C617 pushed10ac5fd0 after full102.808s actual0. Other-fixed/one-fixed-weighted/
+essential-supremum/physical/Delta/nativecuts/P9.7/Section6 remain separate.
+
 ## C617: Proposition9.2 original full external-position and weight
 
 The [source map](FULL_EXTERNAL_POSITION_C617.md) follows complete printed

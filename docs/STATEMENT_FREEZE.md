@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C618: Original full indexed position pairs and weights (2026-09-19)
+
+[Scope](FULL_INDEXED_POSITION_C618.md), [freeze](FULL_INDEXED_POSITION_C618_SHA256.txt)
+and [transport](FULL_INDEXED_POSITION_C618_TRANSPORT.json) preserve proofs
+except import/status substitutions. Six public declarations registered once;
+seven private helpers excluded. Original Q/full flags/source/D/ALL-edge
+supports, O exclusions, actual near/shell/tail constants and both outer
+volumes remain. Common abs(epsilon)+rho enlarges normal width explicitly,
+with its factor2; weighted addition has its own retained factor2. No L1,
+source-law or ambient-AE premise is added. Four scratch strict checks and
+full-source reviews passed; elaboration repairs changed no statement.
+Production build67.754s/all6strict127.983s completed actual0; root and independent
+receipt/compiler/axiom QA passed. Unchanged final gate remains required. C617 completed/pushed
+10ac5fd0 with full102.808s actual0; external ownership remains unchanged.
+
 ## C617: Full external-position and concrete weighted source (2026-09-19)
 
 [Scope](FULL_EXTERNAL_POSITION_C617.md), [freeze](FULL_EXTERNAL_POSITION_C617_SHA256.txt)

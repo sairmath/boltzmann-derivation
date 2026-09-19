@@ -1,0 +1,148 @@
+{
+  "base": "10ac5fd0024b5102ed7ed280424d65869627e7e0",
+  "transform": "Exact scratch imports and status comments only; proof texts and namespaces unchanged. All four consumers are in Estimates, preserving numerical-layer dependencies.",
+  "sources": [
+    {
+      "source": "tmp/C869ActualFullIndexedPositionPairBound.lean",
+      "target": "Boltzmann/Estimates/ActualFullIndexedPositionPairBound.lean",
+      "source_sha256": "506b483cd0cc6dee5a871c3c053160e15609f142c70326ecf9d42eca336a791a",
+      "sha256": "23b9b759cbb8e6469b9dac4abdbb9eee26f09fd65a30bdb99003ed53351ec983",
+      "lines": 606,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullIndexedPositionPairBound.fullRegularAssociated_bound_of_original_indexed_position_pair_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFullIndexedPositionPairBound.pairDirection",
+          "Boltzmann.Molecule.ActualFullIndexedPositionPairBound.angular_pair_tube",
+          "Boltzmann.Molecule.ActualFullIndexedPositionPairBound.lintegral_const_if",
+          "Boltzmann.Molecule.ActualFullIndexedPositionPairBound.lintegral_if_mem_const",
+          "Boltzmann.Molecule.ActualFullIndexedPositionPairBound.negative_flux_le_speed_sum"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C869ActualFullIndexedPositionPairBound.lean",
+        "source_sha256": "506b483cd0cc6dee5a871c3c053160e15609f142c70326ecf9d42eca336a791a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C869ActualFullIndexedPositionPairBound.olean",
+          "tmp/C869ActualFullIndexedPositionPairBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.187,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c618-indexed-position-source-retry-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C870UniformPositionPairLogCoefficient.lean",
+      "target": "Boltzmann/Estimates/UniformPositionPairLogCoefficient.lean",
+      "source_sha256": "dfae029598fcc7863503cdf5df75e0bac227eb3adb86b66f11514b8ae5fa86ff",
+      "sha256": "dfae029598fcc7863503cdf5df75e0bac227eb3adb86b66f11514b8ae5fa86ff",
+      "lines": 202,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Estimates.UniformPositionPairLogCoefficient.uniform_position_pair_coefficient_toReal_le_log_gain"
+        ],
+        "privates": [
+          "Boltzmann.Estimates.UniformPositionPairLogCoefficient.coefficient_width_le_double"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C870UniformPositionPairLogCoefficient.lean",
+        "source_sha256": "dfae029598fcc7863503cdf5df75e0bac227eb3adb86b66f11514b8ae5fa86ff",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C870UniformPositionPairLogCoefficient.olean",
+          "tmp/C870UniformPositionPairLogCoefficient.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.686,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c618-uniform-position-coefficient-scratch-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C871ActualFullIndexedPositionPairLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualFullIndexedPositionPairLogGain.lean",
+      "source_sha256": "6238903c3a2e58a47e2cfe34939d20191ced21c0d1fd8a7efde5e77809ec6e17",
+      "sha256": "9f1b9c3b50e5f6656f5b16f43174e7ba09aba57d506f33b1582cee6ac6ed62e0",
+      "lines": 240,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullIndexedPositionPairLogGain.uniformPositionPairLogConstant",
+          "Boltzmann.Molecule.ActualFullIndexedPositionPairLogGain.integrable_and_abs_associatedIntegral_le_indexed_position_pair_coefficient",
+          "Boltzmann.Molecule.ActualFullIndexedPositionPairLogGain.integrable_and_abs_associatedIntegral_le_indexed_position_pair_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFullIndexedPositionPairLogGain.ball_rpow_volume"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C871ActualFullIndexedPositionPairLogGain.lean",
+        "source_sha256": "6238903c3a2e58a47e2cfe34939d20191ced21c0d1fd8a7efde5e77809ec6e17",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C871ActualFullIndexedPositionPairLogGain.olean",
+          "tmp/C871ActualFullIndexedPositionPairLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.464,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c618-indexed-position-log-power-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C872ActualFullWeightedPositionPairLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualFullWeightedPositionPairLogGain.lean",
+      "source_sha256": "17de7734b49526890f6783b7333de0d37ab3c33969fcfdb6a0eccbd0db507600",
+      "sha256": "d66a565811942da35efe1cc526ad9a06aa401edc57348ef7379cd1cba2582450",
+      "lines": 227,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullWeightedPositionPairLogGain.integrable_and_abs_associatedIntegral_le_weighted_position_pair_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C872ActualFullWeightedPositionPairLogGain.lean",
+        "source_sha256": "17de7734b49526890f6783b7333de0d37ab3c33969fcfdb6a0eccbd0db507600",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C872ActualFullWeightedPositionPairLogGain.olean",
+          "tmp/C872ActualFullWeightedPositionPairLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.514,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c618-indexed-position-log-power-strict/results.json"
+      }
+    }
+  ]
+}

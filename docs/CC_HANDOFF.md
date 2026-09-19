@@ -1,5 +1,22 @@
 # CC handoff: Boltzmann formalization
 
+## C618: Original full position pairs and weighted gains (2026-09-19)
+
+C617 completed/pushed10ac5fd0: production79.306s/all6strict120.736s,
+unchanged full102.808s actual0, independent finalQA and safe exact push/readback.
+The [milestone](FULL_INDEXED_POSITION_C618.md) directly integrates the actual
+full-source position-pair constraints with signed-time dyadic slices. Exactly
+one full/normal/perpendicular tube is selected; the common enlarged radius
+and twice-normal coefficient remain explicit. Original D/ALL-edge support
+gives real log bounds with both outer volumes; a literal near-closed weight
+then splits into genuinely integrable same-source near/far observables.
+Four modules1275lines6public7private passed current scratch strict
+18.187s/14.686s/15.464s/15.514s and independent full-source reviews.
+Proof-only elaboration repairs preserve all statements. Production build67.754s
+and all6strict127.983s completed actual0; root and independent receipt/compiler/
+axiom QA passed. Unchanged final verification remains required. Other-fixed/one-fixed-weighted/
+essential-supremum/physical/Delta/nativecuts/P9.7/Section6 remain separate.
+
 ## C617: Original full external-position and weighted gains (2026-09-19)
 
 C616 completed/pushed999a0e9f: production63.973s/all5strict105.833s,
