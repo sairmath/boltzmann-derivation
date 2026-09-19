@@ -41569,6 +41569,31 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 329: the equation-(5.42) integrability premise at almost every root configuration (2026-09-19)
+
+Locked source: Definition 3.23 and equations (3.11)-(3.13), printed page
+33; equation (5.42) and Proposition 5.16, printed pages 49-50.
+
+The marked orbit chain of equation (5.61) asks for integrability of the
+non-root section of the (5.42) integrand at every root configuration, for
+every relabeling (`Definition514MarkedNormalizedOrbitIntegrable`).  The paper
+integrates `L^1` functions of all variables; Fubini yields the non-root
+section's integrability at almost every root configuration, which is the
+form the premise should take.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The root/non-root split preserves the phase measure | `moleculeConfigurationSplitMeasurableEquiv` with `_apply`, `_symm_apply`, `measurePreserving_moleculeConfigurationSplitMeasurableEquiv` (`Molecule/AssociatedIntegralRootNonrootFubini.lean`) | `splitMoleculeConfiguration` as a measurable equivalence onto the product of the root and non-root carriers, measure preserving for the product Lebesgue phase measure. |
+| **Fubini for the associated integral** | `Integrable.ae_integrable_nonroot_of_assemble` | An integrable function of the full configuration has an integrable non-root section at almost every root configuration. |
+| The premises in almost-everywhere form | `definition514MarkedEquation542FullIntegrand`, `Definition514MarkedEquation542IntegrableAE`, `Definition514MarkedOrbitIntegrableAE`, `Definition514MarkedNormalizedOrbitIntegrableAE` (`Definition514MarkedEquation542IntegrableAE.lean`) | The pointwise, orbit, and normalized-orbit premises with "every root configuration" replaced by "almost every". |
+| Pointwise implies almost everywhere | `Definition514MarkedEquation542Integrable.toAE`, `Definition514MarkedOrbitIntegrable.toAE`, `Definition514MarkedNormalizedOrbitIntegrable.toAE` | Trivial weakenings. |
+| **Joint integrability gives the premise** | `definition514MarkedEquation542IntegrableAE_of_integrable`, `definition514MarkedOrbitIntegrableAE_of_integrable` | From `L^1` of the (5.42) integrand over the full configuration. |
+
+Not done: the marked orbit chain still consumes the pointwise premises; its
+change-of-variables steps would have to be restated on the almost-everywhere
+form.  Joint `L^1` of the (5.42) integrand, from (5.12) and the `L^1`
+preservation of the transport, is not derived.
+
 ## CYCLE 328: the recollision half of the per-cluster reading of (3.7) (2026-09-19)
 
 Locked source: Definition 3.13, printed page 28; Definition 3.20(4) and
