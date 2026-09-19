@@ -1469,6 +1469,7 @@ import Boltzmann.HardSphere.TruncatedCorrelation
 import Boltzmann.HardSphere.TruncatedCorrelationAE
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314AlmostEverywhere
+import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314GrandCanonical
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314Realization
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation411
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation413
@@ -2893,6 +2894,7 @@ import Boltzmann.Spikes.MoleculeRepresentation
 import Boltzmann.Statistical.ComparisonDensityAEInvariance
 import Boltzmann.Statistical.ConfigurationAppend
 import Boltzmann.Statistical.ConfigurationAppendMeasure
+import Boltzmann.Statistical.ConfigurationAppendTonelli
 import Boltzmann.Statistical.ContactBoundary
 import Boltzmann.Statistical.Correlation
 import Boltzmann.Statistical.CorrelationCertificateIndependence

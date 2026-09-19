@@ -41569,6 +41569,27 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 334: equation (3.14) almost everywhere from the grand-canonical `L^1` bounds (2026-09-19)
+
+Locked source: equations (1.7)-(1.8), printed page 4; equation (3.14),
+printed page 33; equations (4.13)-(4.18), printed page 37.
+
+After CYCLE 333 the almost-everywhere form of (3.14) needed only the
+convergences of the truncated and error correlation series.  The paper's
+setting supplies them through the grand-canonical `L^1` bounds
+`Σ_n (1/n!) ‖W̃_{s+n}(t_fin)‖_{L^1} < ∞` and
+`Σ_n (1/n!) ‖W^err_{s+n}(t_fin)‖_{L^1} < ∞`; Tonelli turns each into
+absolute convergence of the tail series at almost every retained
+configuration.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The `L^1` norm as an iterated tail integral | `Statistical.lintegral_enorm_eq_lintegral_tail` (`Statistical/ConfigurationAppendTonelli.lean`) | Through the measure-preserving concatenation. |
+| **Tonelli for a series of tails** | `Statistical.ae_summable_tail_integral_of_tsum_ne_top` | A finite weighted sum of `L^1` norms gives absolute convergence of the weighted tail integrals at almost every retained configuration. |
+| The grand-canonical bounds | `Definition48GrandCanonicalAEDynamics.TruncatedGrandCanonicalL1Bound`, `.ErrorGrandCanonicalL1Bound`, `.inverseFactorial_ne_top` (`TruncatedCorrelationAEEquation314GrandCanonical.lean`) | The two `L^1` series of the paper's setting. |
+| Both series converge almost everywhere | `.ae_truncated_series_summable`, `.ae_error_series_summable` | From the bounds by Tonelli. |
+| **Equation (3.14) almost everywhere, from the bounds alone** | `.ae_equation314_of_grandCanonicalL1Bounds` | No integrability or summability premise remains beyond the two `L^1` bounds. |
+
 ## CYCLE 333: the tail integrabilities of (3.14) hold almost everywhere by Fubini (2026-09-19)
 
 Locked source: equations (1.8) and (1.11), printed pages 4-5; equation
