@@ -1,5 +1,20 @@
 # Progress log
 
+## C594: Arbitrary actual creation nodes have specified earlier edges (2026-09-19)
+
+Four modules/622 lines/17 public declarations/one private helper remove
+the actual specified-created-end provenance gap left at C593. Exact fixed
+carrier inverses route retained and newly created ends, preserving their
+literal class/copy identity. The arbitrary-node theorem supplies fixed
+locations, strict order, bond/free form and uniform same-phase readback,
+without fullness or semantic noninheritance. All scratch strict checks
+passed; production build101.751s/all six actual-path strict124.707s
+completed with actual exit0. Root receipt/compiler/axiom QA passed. Final
+unchanged verification remains required; its actual receipt belongs to the
+commit message. [Scope](SPECIFIED_CREATED_EDGE_ORIGIN_C594.md)
+retains printed-bottom and native singular/physical dependencies. No old
+production proof or externally owned work is changed.
+
 ## C593: Actual fixed parameters read literal earlier nonempty edges (2026-09-19)
 
 Four modules/628 lines/15 public declarations/no private helpers remove

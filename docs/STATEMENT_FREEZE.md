@@ -1,5 +1,21 @@
 # Statement review and freeze ledger
 
+## C594: Literal specified creation events and terminal readbacks (2026-09-19)
+
+[Four-source freeze](SPECIFIED_CREATED_EDGE_ORIGIN_C594_SHA256.txt) and
+[exact transport](SPECIFIED_CREATED_EDGE_ORIGIN_C594_TRANSPORT.json) preserve
+successful scratch proofs with only import/comment changes. Seventeen
+explicit public names are registered exactly once; one private regrouping
+helper is excluded. All scratch strict checks passed. Production
+build101.751s and all six actual-path strict checks124.707s completed with
+actual exit0; root receipt/compiler/standard-axiom QA passed. Final unchanged
+verification remains required, with its actual receipt in the commit message.
+[Scope](SPECIFIED_CREATED_EDGE_ORIGIN_C594.md) preserves
+literal creation-node/class/copy identities, actual complete-component
+carriers, root fixed parameters and all dimension/tuple quantifiers.
+No fullness or semantic noninheritance premise is added. Printed-bottom
+alignment and native singular/source/physical conclusions remain separate.
+
 ## C593: Literal terminal edge origins and nonempty witnesses (2026-09-19)
 
 [Four-source freeze](ACTUAL_EARLIER_EDGE_ORIGIN_C593_SHA256.txt) and

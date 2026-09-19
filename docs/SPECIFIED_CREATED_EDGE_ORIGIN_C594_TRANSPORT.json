@@ -1,0 +1,155 @@
+{
+  "base": "93e193a2900773020208820aaa3aedb107c52db5",
+  "transform": "Exact scratch import substitutions and comments only; no declaration or proof changes.",
+  "sources": [
+    {
+      "source": "tmp/C773ActualComponentFixedPartition.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualComponentFixedPartition.lean",
+      "source_sha256": "0c77b8b4d0ac9445534b1c14413a5a9f218291e42f68fce228a8b1a718de90f1",
+      "sha256": "a02aa9398b4156efa4524328dcf72e03f563f0ed9c658ba3e2644d48039aa86c",
+      "lines": 102,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualComponentFixedPartition.fixedSigmaEquiv",
+          "Boltzmann.Molecule.ActualComponentFixedPartition.fixedSigmaEquiv_apply",
+          "Boltzmann.Molecule.ActualComponentFixedPartition.fixedEdgeOriginal_fixedSigmaEquiv_symm",
+          "Boltzmann.Molecule.ActualComponentFixedPartition.fixedSigmaEquiv_symm_fixedEdgeOriginal",
+          "Boltzmann.Molecule.ActualComponentFixedPartition.fixedRestriction_fixedSigmaEquiv_symm"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualComponentFixedPartition.sigmaSubtypeEquiv"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C773ActualComponentFixedPartition.lean",
+        "source_sha256": "0c77b8b4d0ac9445534b1c14413a5a9f218291e42f68fce228a8b1a718de90f1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C773ActualComponentFixedPartition.olean",
+          "tmp/C773ActualComponentFixedPartition.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 33.714,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c594-retained-created-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C774ActualTerminalRetainedFixed.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualTerminalRetainedFixed.lean",
+      "source_sha256": "cf08cf9c8f465dd97b8a436f2f7c6a8b480974295cad3621fd3a29460dc9f927",
+      "sha256": "f4dc9882fc83916ecfa4f626a146ebdd52ae5f1fbf16112142a74984c3576e3f",
+      "lines": 197,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualTerminalRetainedFixed.terminalRetainedFixed",
+          "Boltzmann.Molecule.ActualTerminalRetainedFixed.terminalRetainedFixed_leaf",
+          "Boltzmann.Molecule.ActualTerminalRetainedFixed.terminalRetainedFixed_cut",
+          "Boltzmann.Molecule.ActualTerminalRetainedFixed.terminalFixedParameters_retained"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C774ActualTerminalRetainedFixed.lean",
+        "source_sha256": "cf08cf9c8f465dd97b8a436f2f7c6a8b480974295cad3621fd3a29460dc9f927",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C774ActualTerminalRetainedFixed.olean",
+          "tmp/C774ActualTerminalRetainedFixed.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.537,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c594-retained-created-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C775ActualCreatedFixedOrigin.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualCreatedFixedOrigin.lean",
+      "source_sha256": "2c9ddf9f31051525214c3321a39b5f6de9b8ac89881ecb6f46e789546a1f15f1",
+      "sha256": "87667f5aedcc90647af453e401a4c61f36b8c9fd60da6622ca3aeeef2bd8b211",
+      "lines": 168,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualCreatedFixedOrigin.createdFixedOutput",
+          "Boltzmann.Molecule.ActualCreatedFixedOrigin.createdFixedOutput_whole",
+          "Boltzmann.Molecule.ActualCreatedFixedOrigin.createdFixedOutput_phase",
+          "Boltzmann.Molecule.ActualCreatedFixedOrigin.specified_created_copy_earlier"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C775ActualCreatedFixedOrigin.lean",
+        "source_sha256": "2c9ddf9f31051525214c3321a39b5f6de9b8ac89881ecb6f46e789546a1f15f1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C775ActualCreatedFixedOrigin.olean",
+          "tmp/C775ActualCreatedFixedOrigin.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.413,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c594-retained-created-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C776ActualCreatedEventOrigin.lean",
+      "target": "Boltzmann/Molecule/Definition818ActualCreatedEventOrigin.lean",
+      "source_sha256": "6a26d3b2ccea09bcbe1a188b9795ba675e4b2f4e4f5f2dad3e37f61ed47c3ff5",
+      "sha256": "c41f3b9eeaf9f99c3a72419932a6385a19f0ce10100f43ac396a0d625cdbad6d",
+      "lines": 155,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualCreatedEventOrigin.CreatedEvent",
+          "Boltzmann.Molecule.ActualCreatedEventOrigin.createdFixedLocation",
+          "Boltzmann.Molecule.ActualCreatedEventOrigin.createdStarLocation",
+          "Boltzmann.Molecule.ActualCreatedEventOrigin.createdEvent_earlier"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C776ActualCreatedEventOrigin.lean",
+        "source_sha256": "6a26d3b2ccea09bcbe1a188b9795ba675e4b2f4e4f5f2dad3e37f61ed47c3ff5",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C776ActualCreatedEventOrigin.olean",
+          "tmp/C776ActualCreatedEventOrigin.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 38.491,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c594-created-event-first/results.json"
+      }
+    }
+  ]
+}

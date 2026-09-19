@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## C594: Specified created-end provenance without fullness (2026-09-19)
+
+C593 is verified/pushed93e193a2. [C594](SPECIFIED_CREATED_EDGE_ORIGIN_C594.md)
+constructs the actual retained-original fixed-edge route and applies it
+to a specified cut class/copy. Literal creation-event tags then cover any
+actual cut node, yielding its exact final fixed/star locations, strict
+order, bond/free form and same-phase readback before all coordinate inputs.
+No fullness or semantic noninheritance premise is used. Four exact scratch
+strict checks passed; production build101.751s/all six strict124.707s
+completed with actual exit0. Root receipt/compiler/axiom QA passed. Final
+unchanged verification remains required, with its actual receipt in the
+commit message. Printed
+singleton-lowest-C bottom alignment and native mixed-fixed/general C/O/
+physical Q/Delta/P8.18 remain separate. External ownership is unchanged.
+
 ## C593: Actual earlier nonempty edge origins (2026-09-19)
 
 C592 is verified/pushed df18c70a. [C593](ACTUAL_EARLIER_EDGE_ORIGIN_C593.md)

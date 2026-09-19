@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C594: Remark8.17 specified created ends through all later actual cuts
+
+The [four-source map](SPECIFIED_CREATED_EDGE_ORIGIN_C594.md) follows a named
+cut class/copy through literal inherited-fixed carrier inverses to its
+actual terminal edge. Creation-event tags cover any node in the existing
+tree. The same free anchor yields an earlier actual bond/free terminal
+edge with uniform phase equality, without assuming fullness or semantic
+noninheritance. This closes actual created-end history, not the printed
+singleton-lowest-C bottom identification. Native mixed-fixed singular/
+general C/O/physical Q/Delta/P8.18 remain separate. All scratch strict
+checks passed; production build and all six actual-path strict checks
+exited0. Root receipt/axiom QA passed. Final unchanged verification remains
+required, with its actual receipt in the commit message.
+
 ## C593: Remark8.17 actual earlier bond/free coordinate witnesses
 
 The [four-source map](ACTUAL_EARLIER_EDGE_ORIGIN_C593.md) proves the actual
