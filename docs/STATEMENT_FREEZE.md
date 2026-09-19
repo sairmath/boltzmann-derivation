@@ -1,5 +1,19 @@
 # Statement review and freeze ledger
 
+## C612: Literal O output and incoming/outgoing position pairs (2026-09-19)
+
+[Scope](ACTUAL_POSITION_PAIRS_C612.md), [freeze](ACTUAL_POSITION_PAIRS_C612_SHA256.txt)
+and [transport](ACTUAL_POSITION_PAIRS_C612_TRANSPORT.json) preserve exact
+scratch proofs except import/status substitutions. Thirteen public names
+are registered once, one private helper excluded. Same Q, supplied fixed
+tuple, original D/all-edge supports, full-tube constants and real powers
+remain; source L1 is proved, not assumed. Seven scratch strict checks and
+independent full-source reviews passed; the one-line unused-tactic repair
+changes no statement. Production build72.638s/all9strict190.353s exited0;
+root receipt/compiler/axiom QA passed. Unchanged final verification remains
+required, with actual receipt in the checkpoint message. C611 is
+completed/pusheda220acab with unchanged final129.545s actual0 and finalQA.
+
 ## C611: Exact C output positions, source L1 and logarithmic gain (2026-09-19)
 
 [Scope](ACTUAL_C_POSITION_LOG_C611.md), [freeze](ACTUAL_C_POSITION_LOG_C611_SHA256.txt)

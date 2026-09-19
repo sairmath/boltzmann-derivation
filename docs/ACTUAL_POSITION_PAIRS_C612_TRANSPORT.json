@@ -1,0 +1,250 @@
+{
+  "base": "a220acabbe5e1461abe943751cbb83005a6c37da",
+  "transform": "Exact scratch imports and status comments only; proof texts and namespaces unchanged. Actual source consumers are in Estimates; algebraic pair readbacks are in Molecule.",
+  "sources": [
+    {
+      "source": "tmp/C838ActualOOutputPositionTubeBound.lean",
+      "target": "Boltzmann/Estimates/ActualOOutputPositionTubeBound.lean",
+      "source_sha256": "2c586392fec8df477863f226e327cbbf1dac8c042b23abe7470f97ae51e28951",
+      "sha256": "8183f58c5f146164dd961a59a6ad67925de0aa9ebd219c2bab5e7db0a1a14e63",
+      "lines": 204,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOOutputPositionTubeBound.retainedFixedBottom_bound_of_original_O_output_position_support"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C838ActualOOutputPositionTubeBound.lean",
+        "source_sha256": "2c586392fec8df477863f226e327cbbf1dac8c042b23abe7470f97ae51e28951",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C838ActualOOutputPositionTubeBound.olean",
+          "tmp/C838ActualOOutputPositionTubeBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.659,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c612-O-position-source-log-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C839ActualOOutputPositionLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualOOutputPositionLogGain.lean",
+      "source_sha256": "9ac9d02511a28ed9a1e99a5bdc1e301294d5621f4fed9711c9fdf99d8c325af4",
+      "sha256": "9567654f11e48bdd05a7b7c05948f5dac9bcd7c14812710f972e5e74f719538d",
+      "lines": 186,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOOutputPositionLogGain.integrable_and_abs_normalizedIntegral_le_O_output_position_log_coefficient",
+          "Boltzmann.Molecule.ActualOOutputPositionLogGain.integrable_and_abs_normalizedIntegral_le_O_output_position_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C839ActualOOutputPositionLogGain.lean",
+        "source_sha256": "9ac9d02511a28ed9a1e99a5bdc1e301294d5621f4fed9711c9fdf99d8c325af4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C839ActualOOutputPositionLogGain.olean",
+          "tmp/C839ActualOOutputPositionLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.67,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c612-O-position-source-log-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C840AngularPositionPairConstraints.lean",
+      "target": "Boltzmann/Molecule/Definition92AngularPositionPairConstraints.lean",
+      "source_sha256": "306ea95919534216f1ab6df8ec4c5699e9d1fee8bfd0ef4092f42e49813c3ffa",
+      "sha256": "d5ec7120608e8ec0d97c1b3a2f8792497ddcf7a2ca5b60e9ba32d169b8718202",
+      "lines": 155,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.AngularPositionPairConstraints.serialOutput_C_angular_position_pair_constraints",
+          "Boltzmann.Molecule.AngularPositionPairConstraints.serialOutput_O_angular_position_pair_constraints"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C840AngularPositionPairConstraints.lean",
+        "source_sha256": "306ea95919534216f1ab6df8ec4c5699e9d1fee8bfd0ef4092f42e49813c3ffa",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C840AngularPositionPairConstraints.olean",
+          "tmp/C840AngularPositionPairConstraints.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.774,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c612-position-pairs-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C841ActualIncomingPositionPairBound.lean",
+      "target": "Boltzmann/Estimates/ActualIncomingPositionPairBound.lean",
+      "source_sha256": "4840e37d1a1bc3e83635c5bb94f7af597fc2a59786da61bc514c866b7d399d9b",
+      "sha256": "28c4a4c5c49e4ed4a04fb216d6c08c1828842fac615ae879f7e4998a2dbd37dd",
+      "lines": 190,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualIncomingPositionPairBound.retainedFixedBottom_bound_of_original_incoming_position_pair_support"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C841ActualIncomingPositionPairBound.lean",
+        "source_sha256": "4840e37d1a1bc3e83635c5bb94f7af597fc2a59786da61bc514c866b7d399d9b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C841ActualIncomingPositionPairBound.olean",
+          "tmp/C841ActualIncomingPositionPairBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.801,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c612-position-pairs-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C842ActualOutgoingPositionPairBound.lean",
+      "target": "Boltzmann/Estimates/ActualOutgoingPositionPairBound.lean",
+      "source_sha256": "bc8ac07ed1f51f30abac3c56aa0592cb1f59529bc4934cd4b6dafdfad1448e63",
+      "sha256": "a12070cf8e7ef15320fb02d80392b53de1447eb453eb29f56630b17647270835",
+      "lines": 374,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOutgoingPositionPairBound.retainedFixedBottom_bound_of_original_outgoing_position_pair_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualOutgoingPositionPairBound.negative_flux_le_speed_sum"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C842ActualOutgoingPositionPairBound.lean",
+        "source_sha256": "bc8ac07ed1f51f30abac3c56aa0592cb1f59529bc4934cd4b6dafdfad1448e63",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C842ActualOutgoingPositionPairBound.olean",
+          "tmp/C842ActualOutgoingPositionPairBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.241,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c612-position-pairs-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C843ActualPositionPairLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualPositionPairLogGain.lean",
+      "source_sha256": "6e9e6edbdcba67d2085d579a92c47b76f34065d112a3a92ad1f4fcd67838e16d",
+      "sha256": "2213db2b73a801e859d999dde5edd2e9204d88d98d882a0c6fa9d0feace85ebb",
+      "lines": 357,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_incoming_position_pair_log_coefficient",
+          "Boltzmann.Molecule.ActualPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_incoming_position_pair_log",
+          "Boltzmann.Molecule.ActualPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_outgoing_position_pair_log_coefficient",
+          "Boltzmann.Molecule.ActualPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_outgoing_position_pair_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C843ActualPositionPairLogGain.lean",
+        "source_sha256": "6e9e6edbdcba67d2085d579a92c47b76f34065d112a3a92ad1f4fcd67838e16d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C843ActualPositionPairLogGain.olean",
+          "tmp/C843ActualPositionPairLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.552,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c612-position-pairs-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C844ActualAngularPositionPairIdentities.lean",
+      "target": "Boltzmann/Molecule/Definition92ActualAngularPositionPairIdentities.lean",
+      "source_sha256": "622af9a3ebc5acefb4bb53bbc9f9ae91f205a515d0cee6957acd098649d0b038",
+      "sha256": "7b8fc0476ddc3ae29bf9f01643e971173ef9d637550c3a35de6a72c27fba0922",
+      "lines": 71,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualAngularPositionPairIdentities.serialOutput_C_angular_remaining_position_pairs",
+          "Boltzmann.Molecule.ActualAngularPositionPairIdentities.serialOutput_O_angular_nonserial_position_pairs"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C844ActualAngularPositionPairIdentities.lean",
+        "source_sha256": "622af9a3ebc5acefb4bb53bbc9f9ae91f205a515d0cee6957acd098649d0b038",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C844ActualAngularPositionPairIdentities.olean",
+          "tmp/C844ActualAngularPositionPairIdentities.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.303,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c612-position-identities-final-strict/results.json"
+      }
+    }
+  ]
+}

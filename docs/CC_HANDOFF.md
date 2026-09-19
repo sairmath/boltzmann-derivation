@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## C612: Actual position-pair and legal O-output gains (2026-09-19)
+
+C611 completed/pusheda220acab: production74.935s/all7strict162.201s,
+unchanged final129.545s actual0, independent finalQA and exact push/readback.
+The [milestone](ACTUAL_POSITION_PAIRS_C612.md) proves SAME-Q actual source
+norm/L1/signed bounds and original-D/all-edge log consumers for legal O
+output and incoming/outgoing position pairs of both kinds. Exact remaining
+C/O pair-position norm identities are algebraic, not source consumers yet.
+Seven modules1537lines13public1private passed scratch strict and independent
+source review; one redundant tactic was removed without statement changes.
+Production build72.638s/all9strict190.353s exited0; root receipt/compiler/
+axiom QA passed. Unchanged final verification remains required, with actual
+stable-index receipt in the checkpoint message. Other C/O cross/serial consumers,
+orientations/all-free/physical/Delta/P9.7 and Section6 remain separate.
+
 ## C611: Both C output-position gains on the original source (2026-09-19)
 
 C610 completed/pusheda5aefcba: production66.479s/all7strict159.928s,

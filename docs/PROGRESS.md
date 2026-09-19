@@ -1,5 +1,19 @@
 # Progress log
 
+## C612: Same-source O output and position-pair gains (2026-09-19)
+
+The [milestone](ACTUAL_POSITION_PAIRS_C612.md) proves legal O-output and
+incoming/outgoing pair source L1 and logarithmic gains, with original Q,
+fixed tuple, D/all-edge support, signed time and exact coefficients.
+Seven modules1537lines13public1private passed scratch strict20.659s/
+17.670s/15.774s/15.801s/17.241s/16.552s/16.303s and source review.
+One unused tactic was removed; no statement changed. Production
+build72.638s/all9strict190.353s exited0; root receipt/compiler/axiom QA passed.
+Unchanged final verification remains required, with actual receipt in the
+checkpoint message. C611 completed/pusheda220acab with unchanged final
+129.545s actual0. Remaining pair consumers and broader P9.2/9.7/Section6
+closure are not inferred from these local estimates.
+
 ## C611: C normal/perpendicular output-position gain (2026-09-19)
 
 The [milestone](ACTUAL_C_POSITION_LOG_C611.md) proves actual perpendicular

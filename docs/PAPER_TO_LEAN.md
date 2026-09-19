@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C612: Proposition9.2 permitted O output and pair-position cases
+
+The [source map](ACTUAL_POSITION_PAIRS_C612.md) follows full pp75--78 and
+visual p78. Actual angular O-output identity and incoming fixed-anchor
+readback transfer via proved actual-source AE; outgoing C/O readbacks
+give a full velocity tube and exact original normalized source bound.
+Original D/all-edge log consumers preserve SAME Q, raw L1, fixed tuple,
+real coefficients and signed time. Exact remaining pair-position norm
+identities are separate from their still-needed source consumers.
+Seven scratch strict checks and source reviews passed. Production
+build72.638s/all9strict190.353s exited0; root receipt/compiler/axiom QA passed.
+Unchanged final verification remains required, with actual receipt in the
+checkpoint message. C611 completed/pusheda220acab with final129.545s
+actual0. No full P9.2/9.7 or Section6 conclusion is inferred.
+
 ## C611: Proposition9.2 position argument for the C outputs
 
 The [source map](ACTUAL_C_POSITION_LOG_C611.md) follows full pp75--78 and
