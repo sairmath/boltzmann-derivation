@@ -41569,6 +41569,29 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 332: label-preserving marked isomorphisms are order preserving (2026-09-19)
+
+Locked source: Definition 5.7(2c) and equation (5.15), printed page 41;
+Part 2 of the proof of Proposition 5.16, printed page 52.
+
+The component identifications of the equation-(5.61) reconstruction
+(`retainedIso`, `singleIso`) preserve every particle label, while the (5.42)
+weight naturality `markedEquation542PenroseWeight_natural` is stated for
+marked order-preserving isomorphisms.  A relabeling that preserves every
+label preserves every order.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Label preservation | `Definition514MarkedExactFAtRootIso.LabelPreserving` (`Definition514MarkedLabelPreservingIso.lean`) | Every line keeps its label. |
+| Order preservation follows | `Definition514MarkedExactFAtRootIso.toOrderPreserving` | The Definition-5.7(2c) order clause within components is immediate. |
+| **(5.42) weight invariance from (5.15)** | `Definition514MarkedExactFAtRootIso.markedEquation542PenroseWeight_eq` | The weight at the target equals the weight at the source, with the cumulant pulled back and the integrability transported. |
+
+This is one of the two ingredients of the pointwise Penrose compatibility
+of CYCLE 330; the other, equation (5.60) at the relabeled ambient molecule,
+is `definition514CanonicalMarkedEquation560_of_penroseIsComponentComposition`.
+Their assembly through the constructed permutation certificate is not made
+here.
+
 ## CYCLE 331: equation (3.14) from equation (4.13) on the almost-everywhere records (2026-09-19)
 
 Locked source: Proposition 3.25 and equation (3.14), printed page 33;
@@ -41590,10 +41613,19 @@ once every tail integral converges absolutely and both series converge.
 | **Equation (3.14)** | `.equation314`, `.equation314_errorCorrelation` | `f_s(t_fin) = f̃_s(t_fin) + f^err_s(t_fin)`, the second form with the (4.18) error correlation displayed. |
 | Real and extended-real (4.17) agree | `.truncatedCorrelationSignedTailIntegral_eq_toReal` | Under positive/signed compatibility and tail measurability, each signed tail integral is the real value of the positive one. |
 
-Not done: the identification of `truncatedCorrelationSigned` with the
-extended-real `truncatedCorrelation` at the series level (termwise finiteness
-and `ENNReal.tsum_toReal_eq`), and the discharge of `Equation314Boundary`
-from the `L^1` bounds of Section 4.
+**The real series of (4.17) is the (4.17) realization.**  In
+`TruncatedCorrelationAEEquation314Realization.lean`, finiteness of the
+terminal-layer series (`CorrelationAnalyticBoundary.truncated_finite`) gives
+finiteness of every summand (`truncatedCorrelationSummand_ne_top`), and with
+the positive/signed compatibility and tail measurability
+(`TruncatedTailMeasurable`) the real series equals the real value of the
+extended-real form (`truncatedCorrelationSigned_eq_truncatedCorrelation`,
+via `correlationRescaling_ne_zero`, `correlationRescaling_toReal`).  So
+equation (3.14) holds with the (4.17) and (4.18) realizations displayed:
+`equation314_realizations`.
+
+Not done: the discharge of `Equation314Boundary` and of the tail
+measurability from the `L^1` bounds of Section 4.
 
 ## CYCLE 330: the component root configurations induced by `z_Q` in equations (5.58)-(5.60) (2026-09-19)
 
