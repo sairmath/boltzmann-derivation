@@ -41569,6 +41569,43 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 323: the error family at layer one is Definition 5.7(3b) (2026-09-18)
+
+Locked source: Definition 3.20(2), printed page 31; Definition 5.7(3),
+printed page 41; the error sum (5.53), printed page 51.
+
+The review of CYCLE 315 asked whether the finiteness results for the error
+families, proved on the bounded reading `ExactIsFErrorRepresentativeBounded`,
+cover the paper's whole error family.  Definition 3.20(2) says that at the
+top layer, "instead of (1a)", each component has at most `Λ_ℓ` clusters with
+a unique one at exactly `Λ_ℓ`; read literally that drops the root cap and the
+per-cluster caps there.  Definition 5.7(3b), the one-layer family the error
+molecules of (5.53) come from, keeps the per-cluster caps explicitly, and the
+sum (5.53) runs over `r(M_ℓ) = Q_ℓ` with `|Q_ℓ| ≤ A_ℓ`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Definition 5.7(3b) at an arbitrary root set | `Definition57ExactIsFErrorRepresentativeAtRoot`, `definition57ExactIsFErrorRepresentativeAtRoot_Icc_iff` (`ExactDefinition57Definition320ErrorFBaseBridge.lean`) | Specializes definitionally to the initial-segment predicate. |
+| Bounded reading implies Definition 5.7(3b) | `exactIsFErrorRepresentativeBounded_to_definition57ExactIsFErrorRepresentativeAtRoot_one` | At layer one, with the parameter agreement of the regular bridge. |
+| Definition 5.7(3b) implies the bounded reading | `definition57ExactIsFErrorRepresentativeAtRoot_one_to_exactIsFErrorRepresentativeBounded` | Given no initial link and `|r(M)| ≤ A_ℓ`, the two conditions (5.53) supplies from outside the one-layer family. |
+| **The two readings coincide at layer one** | `exactIsFErrorRepresentativeBounded_iff_definition57ExactIsFErrorRepresentativeAtRoot_one` | The bounded reading neither adds molecules to nor omits molecules from the family Section 5 sums over. |
+
+**The particle half of (3.7) for `F^{trc.err}`.**  Equation (3.7) bounds
+the whole top layer, `|M_ℓ|_p ≤ 3Λ_ℓ` and `ρ(M_ℓ) ≤ 2Γ`, while the
+finiteness of `F^{trc.err}` was proved under a per-cluster reading.
+`exactLayerClusterParticleNumber_le_card_linesOccurringAt` and
+`definition320TruncationTopClause_clusterParticleNumber_le`
+(`ExactDefinition320TruncationClusterParticleCap.lean`) show that the
+literal whole-layer particle bound implies the per-cluster particle bound:
+a cluster's particle number is at most the number of lines occurring at its
+layer.
+
+Not claimed: the multi-layer identification of `F^err` classes with glued
+layer sequences, and the recollision half of (3.7) for `F^{trc.err}`, that
+every top cluster's recollision number is at most the whole-layer one on a
+connected all-C layer, which needs the identification of the cluster bond
+multigraph with a bond component of the layer.
+
 ## CYCLE 322: Proposition 3.25 restated on the corrected carriers (2026-09-18)
 
 Locked source: Proposition 3.25 and equations (3.14)-(3.20), printed pages
