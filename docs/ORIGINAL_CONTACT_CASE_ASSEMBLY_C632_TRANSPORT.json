@@ -1,0 +1,108 @@
+{
+  "base": "7aa1b55d554ce5bcccd2a4936f6d7c9f7a7eaa3d",
+  "transform": "Exact scratch imports and unique draft-status comments only; proofs and namespaces unchanged. Three modules assemble the full original (9.22) clock alternative for incoming C/O, either C output and legal O second output. Actual-source measurable phase and axis cutoffs preserve SAME Q and every supplied fixed tuple. Genuine raw L1 is proved before signed integral assembly. No axis/speed branch, velocity-gap, window, or L1 premise remains. Original N domain, first clock and second contact remain explicit; exact epsilon powers, native measures and full conservative coefficients are retained. Native mixed-fixed cut (9.26), physical witness/indicators, unrestricted Delta and full P9.3/Section6 remain open.",
+  "sources": [
+    {
+      "source": "tmp/C937ActualIncomingOriginalAlternativeSourceGain.lean",
+      "target": "Boltzmann/Molecule/Definition93ActualIncomingOriginalAlternativeSourceGain.lean",
+      "source_sha256": "4ae615c175e85f06bb375817b28913b9d4c3125baad2a1e87b2541713916dd99",
+      "sha256": "a74dccbe718b968c8a0da9298e1431e068f6fde50ff30134e44305c467112200",
+      "lines": 346,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualIncomingOriginalAlternativeSourceGain.integrable_and_abs_normalizedIntegral_le_original_alternative_incoming"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualIncomingOriginalAlternativeSourceGain.integrable_and_abs_mul_integral_le"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C937ActualIncomingOriginalAlternativeSourceGain.lean",
+        "source_sha256": "4ae615c175e85f06bb375817b28913b9d4c3125baad2a1e87b2541713916dd99",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C937ActualIncomingOriginalAlternativeSourceGain.olean",
+          "tmp/C937ActualIncomingOriginalAlternativeSourceGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 39.003,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c632-original-alternative-incoming-scratch-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C938ActualCOutputOriginalAlternativeSourceGain.lean",
+      "target": "Boltzmann/Molecule/Definition93ActualCOutputOriginalAlternativeSourceGain.lean",
+      "source_sha256": "807fa99aa9abdab5b2a11d1dd525a1c4af3537df5917b6eabaef0aafb2207c94",
+      "sha256": "704dba2eb55f579d91de80d1f5cd7630872423a66b77ade76120d7276319625e",
+      "lines": 398,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualCOutputOriginalAlternativeSourceGain.integrable_and_abs_normalizedIntegral_le_original_alternative_C_output"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualCOutputOriginalAlternativeSourceGain.integrable_and_abs_mul_integral_le"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C938ActualCOutputOriginalAlternativeSourceGain.lean",
+        "source_sha256": "807fa99aa9abdab5b2a11d1dd525a1c4af3537df5917b6eabaef0aafb2207c94",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C938ActualCOutputOriginalAlternativeSourceGain.olean",
+          "tmp/C938ActualCOutputOriginalAlternativeSourceGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 41.826,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c632-original-alternative-output-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C939ActualOOutputOriginalAlternativeSourceGain.lean",
+      "target": "Boltzmann/Molecule/Definition93ActualOOutputOriginalAlternativeSourceGain.lean",
+      "source_sha256": "4093c21bab6fec1c2bfa646b85718d3f18d5764586bf08a8c20111154612e491",
+      "sha256": "7a53d33c38a37ed5d61be7faaa72c510d80e7cf8d6e1a0ac43f956dba101f0e9",
+      "lines": 144,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOOutputOriginalAlternativeSourceGain.integrable_and_abs_normalizedIntegral_le_original_alternative_O_output"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C939ActualOOutputOriginalAlternativeSourceGain.lean",
+        "source_sha256": "4093c21bab6fec1c2bfa646b85718d3f18d5764586bf08a8c20111154612e491",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C939ActualOOutputOriginalAlternativeSourceGain.olean",
+          "tmp/C939ActualOOutputOriginalAlternativeSourceGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 24.895,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c632-original-alternative-output-scratch/results.json"
+      }
+    }
+  ]
+}

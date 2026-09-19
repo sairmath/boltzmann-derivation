@@ -1,5 +1,34 @@
 # CC handoff: Boltzmann formalization
 
+## C632: Original contact-alternative case assembly (2026-09-19)
+
+C631 completed/pushed7aa1b55d after build161.448s/all11strict263.490s,
+unchanged full177.128sactual0, allQA/safeFF/sairmathnonforcepush/readback.
+Full log30af709720680cb135004c0ab296758e322b344753ec02ba156323c4a709884d.
+The [source map](ORIGINAL_CONTACT_CASE_ASSEMBLY_C632.md) follows lockedP9.3(1),
+printed78--79, (9.22)--(9.29). Incoming C/O, both C outputs and legal O
+second output now obtain raw L1 and signed epsilon gains from the common
+original clock alternative, without branch/axis/gap/window/L1 premises.
+Actual-source full-phase and measurable axis cutoffs preserve SAMEQ and
+all fixed parameters. Finite norm bounds prove L1 before sum/triangle;
+O uses proved full-phase AE equality. OriginalN domain/firstclock/second
+contact and speed support remain explicit. Exact signed tau, kappa terms,
+native sphere/ball measures, coefficient16 and full3+T factors remain.
+Three modules888lines3public2private passed strict scratch and independent
+full-source reviews. C937 needed only integral_add/abs_add_le elaboration
+repairs; failed receipt retained. C938/C939 passed first attempt.
+Production85885 completed actual0: build94.699s/12859jobs and
+all5actual-pathstrict124.65s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA868d44356e66592ad2ed199a93eef3cfaeef00d9bf1011a2f8212c47e0427651.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_CONTACT_CASE_ASSEMBLY_C632_SHA256.txt) and
+[transport](ORIGINAL_CONTACT_CASE_ASSEMBLY_C632_TRANSPORT.json) record exact promotion.
+Original second-clock realization, distinct-layer short-time assembly,
+every-fixed mixed-cut9.26, orientation identification, physical/weak
+indicators, essential/Delta/fullP9.3/P9.7/Section6 remain open. No independent
+first-eight closure or external ownership overlap.
+
 ## C631: Original small-axis support and actual-source gains (2026-09-19)
 
 C630 completed/pushed86b2ddbe after build135.436s/all9strict217.546s,
