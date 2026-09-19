@@ -1,5 +1,36 @@
 # Paper-to-Lean crosswalk
 
+## C639: Actual contact angular formula and coordinate recovery (2026-09-19)
+
+C638 completed/pushed a001254c after build95.548s/all8strict166.922s,
+unchanged full114.245s actual0 and all QA/safeFF/sairmath push/readback.
+Full log3dd3f9c477a73d921fcb31024be2c3c849cc746aac85a9ffb79fdf69c32909e0.
+The [source map](ACTUAL_CONTACT_ANGULAR_C639.md) follows locked P9.3(1),
+printed78--79, toward (9.26), with exact Definition8.12 original recovery.
+Actual anchored G now has strict-contact evaluation and no-contact zero
+laws for the SAME measurable original Q. C reverses both velocities and
+the actual clock; O keeps the original pair and signed clock. Pointwise
+substitution gives the normalized actual F angular density, retaining
+native sphere measure, flux, seeds, original epsilon factor and fixed tuple.
+Arbitrary actual pairs recover original clocks, integrated star phases
+(including empty stars) and inherited fixed F.bottom0/G.top1 coordinates,
+without a reader-image, new-copy-agreement, contact or AE assumption.
+Four modules824lines9public3private passed current scratch strict checks;
+root and independent full-source reviews passed. Failed elaboration
+attempts remain recorded.
+Production82543 completed actual0: build130.796s and all6 actual-path
+strict checks208.794s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAd53422fb04e0bac84f906a2df6055412f2ba392b19040df006c03a469227f269.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ACTUAL_CONTACT_ANGULAR_C639_SHA256.txt) and
+[transport](ACTUAL_CONTACT_ANGULAR_C639_TRANSPORT.json) retain exact promotion.
+Original physical mixed-fixed fibers, weak/grazing contact identification,
+recovered original Q support/time-domain transfer, physical prescription,
+other orientations, unrestrictedDelta/fullP9.3/P9.7/Section6 remain open.
+No ambient-AE restriction to singular measures or first-eight closure.
+External ownership and protected main edit are unchanged.
+
 ## C638: Original fixed-boundary weighted marginal (2026-09-19)
 
 C637 completed/pushed04ea8545 after build110.745s/all11strict211.851s,
