@@ -19525,3 +19525,12 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.configurationCollisionReflection
 #print axioms Boltzmann.HardSphere.configurationCollisionReflection_eq
 #print axioms Boltzmann.HardSphere.measurePreserving_configurationCollisionReflection
+#print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.SemigroupData
+#print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.SemigroupData.flowMap_add
+#print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.SemigroupData.preimageSigmaEquiv
+#print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.FiniteFibers
+#print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.fiberSummable_of_finiteFibers
+#print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.SemigroupData.flowOperator_add
+#print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.finiteFibers_of_piecewise
+#print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.ofWellDefinedAE'
+#print axioms Boltzmann.HardSphere.ModifiedDynamicsAERealization.ofWellDefinedAE'_unique

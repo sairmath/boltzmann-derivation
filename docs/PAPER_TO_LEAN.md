@@ -41569,6 +41569,31 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 337: Proposition 4.5(3), the flow and transport semigroup laws (2026-09-19)
+
+Locked source: Proposition 4.5(3) and equation (4.3), printed page 35;
+Remark 3.16, printed page 30; Appendix A.
+
+Equation (4.3) holds for the E-dynamics and, as the paper notes, need not
+hold for the T-dynamics.  On an almost-everywhere realization the flow law
+off the exceptional set is exactly forward invariance of the good set,
+uniqueness of the certificate at good points (Remark 3.16), and
+time-homogeneity: the shift of a certified trajectory is the certificate at
+the shifted point.  The E-rule is time-homogeneous; the history-dependent
+T-rule is not, which is the paper's caveat.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The data behind (4.3) | `ModifiedDynamicsAERealization.SemigroupData` (`ModifiedDynamicsAESemigroup.lean`) | Invariance, uniqueness, shift. |
+| **The flow law `H(t+s) = H(t) H(s)`** | `.SemigroupData.flowMap_add` | Everywhere: off the exceptional set by the data, on it because the flow is frozen. |
+| The fiber at `t + s` | `.SemigroupData.preimageSigmaEquiv` | The fibers at `s` above the points of the fiber at `t`. |
+| Finite fibers | `.FiniteFibers`, `.fiberSummable_of_finiteFibers`, `.finiteFibers_of_piecewise` | Supplied by the Liouville decomposition of CYCLE 335. |
+| **The transport law `S(t+s) = S(t) S(s)`** | `.SemigroupData.flowOperator_add` | For finite fibers, by splitting the fiber sum of (3.4). |
+| Uniqueness from Remark 3.16 | `.ofWellDefinedAE'`, `.ofWellDefinedAE'_unique` | The realization with the non-unique points placed in the exceptional set satisfies the uniqueness clause. |
+
+Not done: the invariance and shift clauses for the E-dynamics, which are
+the time-homogeneity of Definition 4.1 in Appendix A.
+
 ## CYCLE 336: the two building blocks of Liouville's theorem for the hard-sphere flow (2026-09-19)
 
 Locked source: Definition 1.1 and equation (1.2), printed page 3;
