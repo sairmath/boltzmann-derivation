@@ -1,5 +1,14 @@
 # Statement review and freeze ledger
 
+## C584A: Truncation-error line and component bounds (2026-09-18)
+
+[SECTION11_TAIL_C584A_SHA256.txt](SECTION11_TAIL_C584A_SHA256.txt)
+freezes three sources and ten public declarations from worker 2591c2ef.
+Only a printed-page comment citation differs; all statements and proofs
+are unchanged. Build and all five actual-path strict checks exited zero,
+with exact receipt/axiom and independent intended-index QA.
+[Scope and verification](SECTION11_TAIL_C584A.md).
+
 ## C584: Exact Section 11 worker continuation sources (2026-09-18)
 
 [SECTION11_DELIVERY_C584_SHA256.txt](SECTION11_DELIVERY_C584_SHA256.txt)

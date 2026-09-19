@@ -1,5 +1,15 @@
 # Progress log
 
+## C584A: Review of the advanced Section 11 branch (2026-09-18)
+
+The worker added a three-module / ten-public tail during C584 verification.
+The raw-line cap and component-rank bounds are genuine conditional bounds,
+not atom/fiber or Section 3--5 closure. Complete independent source review
+passed. [Gate evidence and exact scope](SECTION11_TAIL_C584A.md).
+Current-main build (64.799s) and all five strict checks (90.974s) exited zero.
+Root receipt/axiom and independent intended-index QA passed. The final
+unchanged full-gate receipt is recorded in the merge message.
+
 ## C584: Section 11 worker continuation (2026-09-18)
 
 Prepared exact integration of 26 unchanged modules / 519 public declarations

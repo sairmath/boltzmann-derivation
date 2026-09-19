@@ -1,5 +1,16 @@
 # CC handoff: Boltzmann formalization
 
+## C584A: Newly published Section 11 branch tail (2026-09-18)
+
+C584 is verified and pushed at 589a6867. The remote worker then advanced to
+2591c2ef; its four new commits add three modules and ten public declarations
+for truncation-error raw lines and component rank bounds. Complete source
+review passed; the only source edit corrects a printed-page citation.
+[Scope and verification](SECTION11_TAIL_C584A.md). Build and all five strict
+checks exited zero; the final full-gate receipt belongs to the merge message.
+Section 3--5 proof ownership stays external;
+the root proof queue and heartbeat remain paused.
+
 ## C584: Requested Section 11 worker continuation integration (2026-09-18)
 
 The six new commits through 2cb9c359 are normalized onto their mapped old
