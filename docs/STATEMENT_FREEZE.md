@@ -1,5 +1,27 @@
 # Statement review and freeze ledger
 
+## C622: Actual two-contact affine tube and native velocity volume (2026-09-19)
+
+C621 completed/pushed18d96b02 after production51.897s/all6strict123.505s,
+unchanged full103.493s actual0, independent finalQA and safe exact push/readback.
+The [source map](TWO_CONTACT_AFFINE_TUBE_C622.md) follows P9.3(1), printed78--79.
+Two literal contacts give the exact affine error and Gram identities, deriving
+radius2epsilon*norm(w)/norm(A) without time-gap division. Literal axis
+normalization reuses the native cylinder volume. The actual incoming angular
+position supplies the first contact, and all original cutoff velocities
+admitting a second contact time have the derived volume upper bound.
+Three modules306lines7public0private passed current scratch strict
+14.066s/14.990s/15.588s; proof-only lint/additive repairs changed no statement.
+Production build49.779s/all5strict109.140s completed actual0; root and
+independent exact receipt/compiler/axiom QA passed. Unchanged full final
+remains required before checkpoint.
+[Freeze](TWO_CONTACT_AFFINE_TUBE_C622_SHA256.txt) and
+[transport](TWO_CONTACT_AFFINE_TUBE_C622_TRANSPORT.json) retain exact promotion.
+Axis-zero and joint C angular degeneracy, native independent cutlaw9.26,
+physical/weak indicators, essential-supremum/Delta/P9.3/9.7/Section6 remain open.
+External ownership and protected sources are unchanged.
+
+
 ## C621: Original-layer short windows and contact-time gains (2026-09-19)
 
 C620 completed/pushed2ef4c472 after production68.037s/all6strict126.395s,
