@@ -1,5 +1,37 @@
 # Progress log
 
+## C637: Actual nested cut sources and original joint tests (2026-09-19)
+
+C636 completed/pushed 778b3ec8 after build77.701s/all8strict165.929s,
+unchanged full122.907s actual0 and all QA/safeFF/sairmath push/readback.
+Full log1df7e0356a043de10ef2be1f2bc9ed072008086d6bff649093798aa6c062772d.
+The [source map](ACTUAL_NESTED_CUT_SOURCE_C637.md) follows locked
+P9.3(1), printed78--79, and the literal original fixed boundary.
+The original retained-TOP source now equals actual F joint followed by
+actual anchored G retained-TOP integration, with SAME dependent shared
+phase and arbitrary joint tests. A measurable pointwise left inverse
+recovers every original raw phase and signed clock from its actual cut
+pair; the identity therefore preserves arbitrary original raw-state Q.
+Native original TOP and actual F fixed-BOTTOM phase disintegrations,
+actual-kernel joint bottom readback, and actual G source independence
+from the unused original F-bottom parameter are proved, not assumed.
+Nine modules1437lines12public5private passed exact-current-hash scratch
+strict checks and independent full-source review. Failed earlier proof
+elaboration attempts remain recorded; none is reported as passing.
+Production46387 completed actual0: build110.745s and all11 actual-path
+strict checks211.851s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAed5140bf9ce417e7176df250a9df58c61158a8f86044448fd1b84957db878b7c.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ACTUAL_NESTED_CUT_SOURCE_C637_SHA256.txt) and
+[transport](ACTUAL_NESTED_CUT_SOURCE_C637_TRANSPORT.json) retain exact promotion.
+Both original F bottom phases remain integrated. The original ALL-fixed
+weighted marginal, every-input mixed-fixed fiber, epsilon normalization,
+physical Q/clock/contact/indicator, other orientations and unrestricted
+Delta/fullP9.3/P9.7/Section6 remain separate. No ambient AE restriction
+to singular input and no independent first-eight closure is claimed.
+External ownership and protected main edit are unchanged.
+
 ## C636: Native actual cut state and component-source bridges (2026-09-19)
 
 C635 completed/pushed a8f7d013 after build91.614s/all8strict166.091s,

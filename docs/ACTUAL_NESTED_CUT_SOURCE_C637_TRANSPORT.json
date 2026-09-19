@@ -1,0 +1,323 @@
+{
+  "base": "778b3ec86cb5d7d990627b1977eb505922392802",
+  "inventory": {
+    "modules": 9,
+    "publics": 12,
+    "privates": 5,
+    "lines": 1437
+  },
+  "transform": "Exact scratch import/status promotion, unchanged proofs and namespaces. Nine modules derive actual F/G nested source integration for the oriented original retained-TOP source; native free fixed-bottom and original fixed-top phase-volume disintegration; joint actual free bottom readback; complete measurable original raw-state recovery; the SAME arbitrary original Q in the actual nested source; and actual anchored G measure independence from the unused original F bottom parameter. The inner G source remains dependent on the SAME free-state shared phase and original retained G top. Original fixed flags, all original raw phases, signed clocks, C/O kinds, kernel masses and non-product tests are retained. No source, alignment or measure identity is added as a premise. Both original F bottom phases remain integrated in the retained-TOP identity. Original ALL-fixed weighted marginal, every-input mixed-fixed source, normalization, physical clock/contact and indicator, other33A orientations, unrestricted Delta and full P9.3/P9.7/Section6 remain separate.",
+  "sources": [
+    {
+      "source": "tmp/C964OrientedActualFreeSourceFactorization.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualFreeSourceFactorization.lean",
+      "source_sha256": "e9e6824a85d0d61006c3fd7e6c39a2aa36ce18c0a9e367ddf4b35637d5d0436a",
+      "sha256": "f862a3a05d22f61e5547da90a52b8f8a1b001f8b6401c71ededb9ca5c11ee95a",
+      "lines": 307,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualFreeSourceFactorization.lintegral_retainedFixedTop_actualCutPair_actualFreeSource"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OrientedActualFreeSourceFactorization.lintegral_singleton_schedule_pair"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C964OrientedActualFreeSourceFactorization.lean",
+        "source_sha256": "e9e6824a85d0d61006c3fd7e6c39a2aa36ce18c0a9e367ddf4b35637d5d0436a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C964OrientedActualFreeSourceFactorization.olean",
+          "tmp/C964OrientedActualFreeSourceFactorization.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.523,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c637-actual-component-sources-scratch-retry2/results.json"
+      }
+    },
+    {
+      "source": "tmp/C965OrientedActualFixedSourcePair.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualFixedSourcePair.lean",
+      "source_sha256": "ad5012e36bd8a5052cbb9a74edbe3c6816a01a2bce1c9dedebd4c780d8a3cd6f",
+      "sha256": "98a083511ea3cca9d67531884d7bf0bcbea03b772ee8862eda6e3d6d412d0dee",
+      "lines": 237,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualFixedSourcePair.lintegral_actual_fixed_output_retainedTop_eq_pair_seed"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OrientedActualFixedSourcePair.actualTopOutputPair_from_fixed_top_slots"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C965OrientedActualFixedSourcePair.lean",
+        "source_sha256": "ad5012e36bd8a5052cbb9a74edbe3c6816a01a2bce1c9dedebd4c780d8a3cd6f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C965OrientedActualFixedSourcePair.olean",
+          "tmp/C965OrientedActualFixedSourcePair.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.661,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c637-actual-component-sources-scratch-retry2/results.json"
+      }
+    },
+    {
+      "source": "tmp/C966OrientedActualNestedCutSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualNestedCutSource.lean",
+      "source_sha256": "6f582c86dfa35c6462935784a75ae921beca243a508106ccb6f15ff3834a1a9e",
+      "sha256": "c7e5f96a46e0d5400519a7a9076bd3f2cd09cd7379c3998efa9358346d695b38",
+      "lines": 201,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualNestedCutSource.lintegral_retainedFixedTop_actual_nested_cut_sources"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C966OrientedActualNestedCutSource.lean",
+        "source_sha256": "6f582c86dfa35c6462935784a75ae921beca243a508106ccb6f15ff3834a1a9e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C966OrientedActualNestedCutSource.olean",
+          "tmp/C966OrientedActualNestedCutSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.782,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c637-nested-and-recovery-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C967OrientedActualFreeBottomDisintegration.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualFreeBottomDisintegration.lean",
+      "source_sha256": "edd341f46b20ef3ce29154d69a7f39823e008fea14b724e304a0c3555ce7a443",
+      "sha256": "e7bc9935efd74374b943e489f166f0cb509a40dbded498ae22e6806462c0743e",
+      "lines": 152,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualFreeBottomDisintegration.free_fixedBottom_singleton",
+          "Boltzmann.Molecule.OrientedActualFreeBottomDisintegration.lintegral_actualFreeJoint_eq_phase_retainedFixedBottom"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C967OrientedActualFreeBottomDisintegration.lean",
+        "source_sha256": "edd341f46b20ef3ce29154d69a7f39823e008fea14b724e304a0c3555ce7a443",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C967OrientedActualFreeBottomDisintegration.olean",
+          "tmp/C967OrientedActualFreeBottomDisintegration.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.149,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c637-actual-free-bottom-disintegration-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C968OrientedOriginalTopPhaseDisintegration.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedOriginalTopPhaseDisintegration.lean",
+      "source_sha256": "bdc2479e4aa88ecce246929a35fae8a00040327ced6a27a9180e8dfae19b0db8",
+      "sha256": "e8c0b1ed57eee4bdc0a1d929f9ad17e81509d426ce92ed115bdd2bbf4faadf89",
+      "lines": 86,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedOriginalTopPhaseDisintegration.lintegral_joint_retained_top_phase_test"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C968OrientedOriginalTopPhaseDisintegration.lean",
+        "source_sha256": "bdc2479e4aa88ecce246929a35fae8a00040327ced6a27a9180e8dfae19b0db8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C968OrientedOriginalTopPhaseDisintegration.olean",
+          "tmp/C968OrientedOriginalTopPhaseDisintegration.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.492,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c637-original-top-phase-disintegration-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C969GeneralCutRawStateRecovery.lean",
+      "target": "Boltzmann/Molecule/Definition814GeneralCutRawStateRecovery.lean",
+      "source_sha256": "9280fc4db892b028718b6a53f48aeecfdb2818ca113732580d395e05dbd0f91b",
+      "sha256": "3c0e5cffbe61f3157353f39c15417e27d3dd3cfbe3c523c200bab6e0a9e5c797",
+      "lines": 120,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.GeneralCutRawStateRecovery.recoverOriginalCutPair",
+          "Boltzmann.Molecule.GeneralCutRawStateRecovery.measurable_recoverOriginalCutPair",
+          "Boltzmann.Molecule.GeneralCutRawStateRecovery.recoverOriginalCutPair_read"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.GeneralCutRawStateRecovery.wholeState",
+          "Boltzmann.Molecule.GeneralCutRawStateRecovery.measurable_wholeState",
+          "Boltzmann.Molecule.GeneralCutRawStateRecovery.wholeState_read"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C969GeneralCutRawStateRecovery.lean",
+        "source_sha256": "9280fc4db892b028718b6a53f48aeecfdb2818ca113732580d395e05dbd0f91b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C969GeneralCutRawStateRecovery.olean",
+          "tmp/C969GeneralCutRawStateRecovery.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.92,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c637-raw-recovery-and-original-tests-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C970OrientedActualFreeBottomJointTest.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedActualFreeBottomJointTest.lean",
+      "source_sha256": "3adf3f2aa69f9e0660538cc24ce1b8b96cbb1f91c760f82ed0780febdc758d21",
+      "sha256": "8203a81c9aaae0f031cee9a5a965cba7fa72283a135689f5f85bdfda6c5909c7",
+      "lines": 92,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedActualFreeBottomJointTest.lintegral_actualFreeJoint_bottom_phase_test"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C970OrientedActualFreeBottomJointTest.lean",
+        "source_sha256": "3adf3f2aa69f9e0660538cc24ce1b8b96cbb1f91c760f82ed0780febdc758d21",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C970OrientedActualFreeBottomJointTest.olean",
+          "tmp/C970OrientedActualFreeBottomJointTest.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.828,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c637-raw-recovery-and-original-tests-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C971OrientedOriginalTestNestedSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedOriginalTestNestedSource.lean",
+      "source_sha256": "7298a88d30f028c767512a1c0bf6da679376fb5ebbb1638ce082e4f8556100cc",
+      "sha256": "f0a5cdbeb4b9e2df2b2c165059dfda9918f06ecd744dd92c5179a7b7a1640921",
+      "lines": 123,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedOriginalTestNestedSource.lintegral_retainedFixedTop_original_test_actual_nested_sources"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C971OrientedOriginalTestNestedSource.lean",
+        "source_sha256": "7298a88d30f028c767512a1c0bf6da679376fb5ebbb1638ce082e4f8556100cc",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C971OrientedOriginalTestNestedSource.olean",
+          "tmp/C971OrientedOriginalTestNestedSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.218,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c637-raw-recovery-and-original-tests-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C972OrientedAnchoredFixedSourceIndependence.lean",
+      "target": "Boltzmann/Molecule/Definition93OrientedAnchoredFixedSourceIndependence.lean",
+      "source_sha256": "2e7f29769f948f2b878147e8213b87ab0ab81361748f60c4fba96d0fbdcc085b",
+      "sha256": "50a6ac671e44893d659e11b439dc6dcf4a222f639d0ed0466e3be98275eb5ecc",
+      "lines": 119,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OrientedAnchoredFixedSourceIndependence.retainedFixedTop_anchored_eq_of_original_top_agree"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C972OrientedAnchoredFixedSourceIndependence.lean",
+        "source_sha256": "2e7f29769f948f2b878147e8213b87ab0ab81361748f60c4fba96d0fbdcc085b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C972OrientedAnchoredFixedSourceIndependence.olean",
+          "tmp/C972OrientedAnchoredFixedSourceIndependence.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.209,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c637-anchored-fixed-source-independence-scratch-retry/results.json"
+      }
+    }
+  ]
+}
