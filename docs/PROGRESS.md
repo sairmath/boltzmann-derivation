@@ -1,5 +1,21 @@
 # Progress log
 
+## C597: Exact original selected-clock contact weight (2026-09-19)
+
+Two modules/290 lines/7 public declarations/3 private helpers compute the
+true source-pushed cut-bottom law. The selected clock block contributes
+exactly its actual strict-contact indicator, once per original O atom;
+empty products and zero fibers remain. Only the phase reader is clock
+independent. The existing full-output reconstruction retains every atom
+time and arbitrary joint Q, with the correlated restricted compressed law
+as outer marginal. Both exact scratch strict checks passed (15.625s/16.817s).
+Independent source/staged QA passed. Production build52.811s/all four strict
+93.718s completed with actual exit0; root receipt/compiler/axiom QA passed.
+Final unchanged verification remains required, with its actual receipt in
+the commit message.
+[Scope](ACTUAL_CUT_BOTTOM_CONTACT_C597.md) explicitly retains independent
+native output composition and physical/Delta dependencies and all owners.
+
 ## C596: Actual chronological measure and joint tree limit (2026-09-19)
 
 Two modules/314 lines/4 public declarations/2 private helpers connect the

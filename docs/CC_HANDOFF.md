@@ -1,5 +1,19 @@
 # CC handoff: Boltzmann formalization
 
+## C597: Actual cut-bottom contact restriction (2026-09-19)
+
+C596 is verified/pushed03d6f373. [C597](ACTUAL_CUT_BOTTOM_CONTACT_C597.md)
+evaluates the actual transported cut-bottom marginal as the independently
+compressed source restricted to genuine selected original O contact, then
+mapped by the literal original phase reader. The full joint output consumer
+uses the existing genuine boundary kernels and retains all clocks/SAME Q.
+No all-C, positivity, fullness, independent marginal or unit-mass premise is
+added. Two exact scratch strict checks and independent full-source/staged QA
+passed. Production build52.811s/all four strict93.718s completed with actual
+exit0; root receipt/compiler/axiom QA passed. Final unchanged verification
+remains required, with its actual receipt in the commit message. Independent native output-law
+comparison, mixed-fixed/physical/Delta/P8.18 remain separate.
+
 ## C596: Actual nonfull complete-component execution limit (2026-09-19)
 
 C595 is verified/pushed62f3672e. [C596](ACTUAL_NONFULL_TREE_LIMIT_C596.md)

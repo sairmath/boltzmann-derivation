@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C597: Actual compressed-source restriction and joint output law (2026-09-19)
+
+[Two-source freeze](ACTUAL_CUT_BOTTOM_CONTACT_C597_SHA256.txt) and
+[exact transport](ACTUAL_CUT_BOTTOM_CONTACT_C597_TRANSPORT.json) preserve
+successful scratch proofs with one import substitution. Seven explicit
+public declarations are registered once; three private helpers are excluded.
+Both scratch strict checks and independent full-source/staged QA passed.
+Production build52.811s/all four strict93.718s completed with actual exit0;
+root receipt/compiler/standard-axiom QA passed. Final unchanged verification
+remains required, with its actual receipt in the commit message.
+[Scope](ACTUAL_CUT_BOTTOM_CONTACT_C597.md)
+retains all C/O kinds, original bottom tuples, real radii, dimension,
+actual contact killing weights and complete joint output clocks/Q.
+The correlated marginal is evaluated, not assumed independent.
+
 ## C596: Complete actual execution and nonfull joint limit (2026-09-19)
 
 [Two-source freeze](ACTUAL_NONFULL_TREE_LIMIT_C596_SHA256.txt) and

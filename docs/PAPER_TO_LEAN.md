@@ -1,5 +1,19 @@
 # Paper-to-Lean crosswalk
 
+## C597: Original (7.4)/(7.15) clock weights in (8.3)--(8.6)
+
+The [two-source map](ACTUAL_CUT_BOTTOM_CONTACT_C597.md) evaluates the
+remaining genuine selected O clock masses after vector-coordinate
+compression. Their exact contact indicator restricts the independently
+constructed compressed source; its literal phase reader gives the actual
+transported cut-bottom marginal. Existing full output reconstruction then
+retains arbitrary joint Q and all clocks, rather than erasing time-dependent
+factors. Both scratch strict checks and independent full-source/staged QA
+passed; production build and all four actual-path strict checks exited0.
+Root receipt/compiler/axiom QA passed. Final unchanged verification remains
+required, with its actual receipt in the commit message. No independent native C/O operator
+composition, mixed-fixed pointwise kernel or physical indicator is inferred.
+
 ## C596: Remark8.15 / Definition8.16 actual chronological joint limit
 
 The [two-source map](ACTUAL_NONFULL_TREE_LIMIT_C596.md) reuses the actual
