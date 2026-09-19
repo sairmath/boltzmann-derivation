@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C600: Proposition9.1(3)/(4), original (9.6)/(9.8) sources
+
+The [source map](ACTUAL_FULL_EMPTY_SOURCE_C600.md) follows printed pages75--77:
+integrate both actual incoming phases, use the existing first-fixed surface
+formula, retain one inverse radius factor; separately evaluate the literal
+one-empty-end zero-step source. No fixed flag is changed to reuse an
+incompatible one-fixed-source theorem. The full associated consumer keeps
+the original Q through the exact existing singular-measure/full-real chart.
+All four exact scratch strict checks and independent full-source/delta/receipt
+QA and independent staged review passed. Production build and all six
+actual-path strict checks exited0; root receipt/compiler/axiom QA passed.
+Final unchanged verification remains required, with its actual receipt in
+the commit message. Bounds9.7/9.9 and physical/Delta/native-cut/
+combinatorial/Section6 dependencies are not inferred from these identities.
+
 ## C599: Proposition9.1(2), original (9.10)--(9.13) source consumer
 
 The [four-source map](ACTUAL_ONE_FIXED_ANGULAR_C599.md) connects the existing

@@ -1,5 +1,21 @@
 # Progress log
 
+## C600: Actual all-free and single-empty-end phase volumes (2026-09-19)
+
+The literal two-bottom chart preserves native volume and the ordered incoming
+pair; singleton schedule execution then gives the actual one-atom source.
+Four original stars and one atom leave one inverse epsilon power after the
+single surface scalar. A unique empty end instead gives one phase volume,
+no atoms or clocks, with fullness and normalization derived. Four modules,
+796 lines, thirteen public declarations and four private helpers passed
+exact scratch strict checks (16.535s/16.105s/14.637s/17.094s) and independent
+full-source/delta/receipt/staged QA. Production build62.031s/all six
+strict133.100s completed with actual exit0; root receipt/compiler/axiom QA
+passed. Final unchanged verification remains required, with its actual
+receipt in the commit message.
+[Scope](ACTUAL_FULL_EMPTY_SOURCE_C600.md) retains SAME Q,
+all source coordinates, time/support conditions and explicit remaining gaps.
+
 ## C599: Actual first-fixed source and original angular order (2026-09-19)
 
 The direct Proposition9.1(2) route preserves the original second-phase

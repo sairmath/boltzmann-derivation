@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C600: Literal full-one-atom and empty-end original sources (2026-09-19)
+
+[Scope](ACTUAL_FULL_EMPTY_SOURCE_C600.md) keeps actual bottom/edge carriers,
+original end flags, signed real clocks, SAME original Q and native phase
+volumes. The actual four-star/one-atom and one-star/zero-atom factors are
+derived. No source identity, L1, contact, probability or target normalization
+premise is supplied. All four exact scratch strict checks and independent
+full-source/delta/receipt QA passed. [Source freeze](ACTUAL_FULL_EMPTY_SOURCE_C600_SHA256.txt)
+and [exact transport](ACTUAL_FULL_EMPTY_SOURCE_C600_TRANSPORT.json) retain proof
+text with import/status-comment substitutions only. Thirteen public names
+are registered once; four private helpers are excluded. Independent staged
+QA passed. Production build62.031s/all six strict133.100s completed with
+actual exit0; root receipt/compiler/standard-axiom QA passed. Final unchanged
+verification remains required, with its actual receipt in the commit message.
+
 ## C599: Original one-fixed-bottom normalized angular source (2026-09-19)
 
 [Source freeze](ACTUAL_ONE_FIXED_ANGULAR_C599_SHA256.txt) and

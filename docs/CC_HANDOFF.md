@@ -1,5 +1,19 @@
 # CC handoff: Boltzmann formalization
 
+## C600: Original all-free and empty-end source consumers (2026-09-19)
+
+C599 is verified/pushed165000d3. [C600](ACTUAL_FULL_EMPTY_SOURCE_C600.md)
+follows P9.1(3)/(4) on the existing original regular source. Both original
+incoming phases retain volume; the actual all-free normalization leaves
+one inverse radius power. A literal empty end retains one full PhasePoint
+volume and its inverse radius factor, with no clock or collision variable.
+All four exact scratch strict checks and independent full-source/delta/receipt
+QA and independent staged review passed. Production build62.031s/all six
+strict133.100s completed with actual exit0; root receipt/compiler/axiom QA
+passed. Final unchanged verification remains required, with its actual
+receipt in the commit message. Bounds9.7/9.9,
+physical/Delta/native-composition/P9.7/P6.2 and external owners remain separate.
+
 ## C599: Original one-fixed-bottom angular integral (2026-09-19)
 
 C598 is verified/pushed136a2540. [C599](ACTUAL_ONE_FIXED_ANGULAR_C599.md)
