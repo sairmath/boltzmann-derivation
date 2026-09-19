@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C614: Same-source full local gains (2026-09-19)
+
+[Scope](FULL_SOURCE_LOCAL_GAINS_C614.md), [freeze](FULL_SOURCE_LOCAL_GAINS_C614_SHA256.txt)
+and [transport](FULL_SOURCE_LOCAL_GAINS_C614_TRANSPORT.json) preserve proofs
+except import/status substitutions. Nine public declarations registered
+once; eight private helpers excluded. Actual full Q/flags, original D,
+ALL-edge supports, exact epsilon/log powers, sphere mass and signed time
+remain. No L1/source-law/ambient-AE premise is added. Six scratch strict
+checks and independent full-source reviews passed; explicit type arguments
+repaired two elaboration failures without changing statements. Production
+build88.480s/all8strict163.867s completed with actual0; root and independent
+receipt/compiler/axiom QA passed. Unchanged final verification remains
+required, with actual receipt in the checkpoint. C613 completed/pushed
+7689c220 with full108.443s actual0; external ownership is unchanged.
+
 ## C613: Exact remaining position-pair source consumers (2026-09-19)
 
 [Scope](REMAINING_POSITION_PAIRS_C613.md), [freeze](REMAINING_POSITION_PAIRS_C613_SHA256.txt)

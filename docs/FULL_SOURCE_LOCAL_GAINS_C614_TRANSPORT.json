@@ -1,0 +1,217 @@
+{
+  "base": "7689c2201406abd94ac1cd8b456de2654f48513a",
+  "transform": "Exact scratch imports and status comments only; proof texts and namespaces unchanged. Actual source/angular identities are in Molecule; logarithmic and indexed consumers are in Estimates.",
+  "sources": [
+    {
+      "source": "tmp/C850ActualIndexedPositionPairLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualIndexedPositionPairLogGain.lean",
+      "source_sha256": "8d7583dd1dcd073a04643b349ada78c15a9bd13b1414631fb9d9126870bf13ae",
+      "sha256": "1dfa64e0769b1567f4edb16e43dc750ee0aaaedc701800983a642e2e031f347a",
+      "lines": 226,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualIndexedPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_indexed_position_pair_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C850ActualIndexedPositionPairLogGain.lean",
+        "source_sha256": "8d7583dd1dcd073a04643b349ada78c15a9bd13b1414631fb9d9126870bf13ae",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C850ActualIndexedPositionPairLogGain.olean",
+          "tmp/C850ActualIndexedPositionPairLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.687,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c614-indexed-full-incoming-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C851ActualFullFirstPhaseAngularSlice.lean",
+      "target": "Boltzmann/Molecule/Definition92ActualFullFirstPhaseAngularSlice.lean",
+      "source_sha256": "d5097b14cc95930afcdb7ee12775eb6335f74edd59b461af5ac7f5975e7f0891",
+      "sha256": "d5097b14cc95930afcdb7ee12775eb6335f74edd59b461af5ac7f5975e7f0891",
+      "lines": 175,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullFirstPhaseAngularSlice.fullRegularAssociatedLIntegral_eq_firstPhase_angular"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFullFirstPhaseAngularSlice.lintegral_two_blocks_swap"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C851ActualFullFirstPhaseAngularSlice.lean",
+        "source_sha256": "d5097b14cc95930afcdb7ee12775eb6335f74edd59b461af5ac7f5975e7f0891",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C851ActualFullFirstPhaseAngularSlice.olean",
+          "tmp/C851ActualFullFirstPhaseAngularSlice.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.376,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c614-full-incoming-retry1/results.json"
+      }
+    },
+    {
+      "source": "tmp/C852ActualFullIncomingVelocityGain.lean",
+      "target": "Boltzmann/Molecule/Definition92ActualFullIncomingVelocityGain.lean",
+      "source_sha256": "2356fc6442d9767dcb5d4dcecc4ef5db52b0370d9ce1258a6cf3d5a875b56686",
+      "sha256": "c89d7faa74e1eba8be9ecd5c3901d53a3c7ccd26bceba15835f1778aa40d667d",
+      "lines": 311,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullIncomingVelocityGain.fullRegularAssociated_bound_of_original_incoming_velocity_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFullIncomingVelocityGain.lintegral_const_if",
+          "Boltzmann.Molecule.ActualFullIncomingVelocityGain.lintegral_if_mem_const",
+          "Boltzmann.Molecule.ActualFullIncomingVelocityGain.negative_flux_le_relative_speed"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C852ActualFullIncomingVelocityGain.lean",
+        "source_sha256": "2356fc6442d9767dcb5d4dcecc4ef5db52b0370d9ce1258a6cf3d5a875b56686",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C852ActualFullIncomingVelocityGain.olean",
+          "tmp/C852ActualFullIncomingVelocityGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.363,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c614-full-incoming-retry1/results.json"
+      }
+    },
+    {
+      "source": "tmp/C853ActualFullIncomingVelocityLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualFullIncomingVelocityLogGain.lean",
+      "source_sha256": "dfc4f003571aecf2ce75ea00024a68960cf121cdcfc59f572ac1d83be062a677",
+      "sha256": "bb5b172d3f3554f0a4b1c0877ad3cf23524d7337df0f795439ddfa1bb2219709",
+      "lines": 219,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullIncomingVelocityLogGain.integrable_and_abs_associatedIntegral_le_incoming_velocity_coefficient",
+          "Boltzmann.Molecule.ActualFullIncomingVelocityLogGain.integrable_and_abs_associatedIntegral_le_incoming_velocity_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFullIncomingVelocityLogGain.ball_rpow_volume",
+          "Boltzmann.Molecule.ActualFullIncomingVelocityLogGain.incoming_factor_eq_power"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C853ActualFullIncomingVelocityLogGain.lean",
+        "source_sha256": "dfc4f003571aecf2ce75ea00024a68960cf121cdcfc59f572ac1d83be062a677",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C853ActualFullIncomingVelocityLogGain.olean",
+          "tmp/C853ActualFullIncomingVelocityLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.779,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c614-full-incoming-retry1/results.json"
+      }
+    },
+    {
+      "source": "tmp/C854ActualFullFirstPositionLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualFullFirstPositionLogGain.lean",
+      "source_sha256": "de8bc2c48c06bd800c218d84e76f5ece21a9d5a06efb8fabc6d1e6149ffe8f4b",
+      "sha256": "de8bc2c48c06bd800c218d84e76f5ece21a9d5a06efb8fabc6d1e6149ffe8f4b",
+      "lines": 236,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullFirstPositionLogGain.integrable_and_abs_associatedIntegral_le_first_position_coefficient",
+          "Boltzmann.Molecule.ActualFullFirstPositionLogGain.integrable_and_abs_associatedIntegral_le_first_position_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFullFirstPositionLogGain.ball_rpow_volume",
+          "Boltzmann.Molecule.ActualFullFirstPositionLogGain.first_position_factor_eq_power"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C854ActualFullFirstPositionLogGain.lean",
+        "source_sha256": "de8bc2c48c06bd800c218d84e76f5ece21a9d5a06efb8fabc6d1e6149ffe8f4b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C854ActualFullFirstPositionLogGain.olean",
+          "tmp/C854ActualFullFirstPositionLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.745,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c614-full-position-support-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C855ActualFullAngularSourceSupport.lean",
+      "target": "Boltzmann/Molecule/Definition92ActualFullAngularSourceSupport.lean",
+      "source_sha256": "c0d69c8806059c4bbd8029e5eb0e0c8887dd49d69a61778dcd7e6bd6d6092734",
+      "sha256": "c16af4f9ec541cb086e33bd9fa900345140388f0983de088fe244f0fdda833a7",
+      "lines": 155,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullAngularSourceSupport.ae_mem_fullRegularAssociatedMeasure_of_angular",
+          "Boltzmann.Molecule.ActualFullAngularSourceSupport.ae_eq_fullRegularAssociatedMeasure_of_angular"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C855ActualFullAngularSourceSupport.lean",
+        "source_sha256": "c0d69c8806059c4bbd8029e5eb0e0c8887dd49d69a61778dcd7e6bd6d6092734",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C855ActualFullAngularSourceSupport.olean",
+          "tmp/C855ActualFullAngularSourceSupport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.63,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c614-full-support-retry1/results.json"
+      }
+    }
+  ]
+}

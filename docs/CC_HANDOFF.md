@@ -1,5 +1,22 @@
 # CC handoff: Boltzmann formalization
 
+## C614: Full-source local gains and indexed pairs (2026-09-19)
+
+C613 completed/pushed7689c220: production69.002s/all7strict146.493s,
+unchanged full108.443s actual0, independent finalQA and safe exact push/readback.
+The [milestone](FULL_SOURCE_LOCAL_GAINS_C614.md) proves uniform canonical
+indexed one-fixed position pairs, exact original full first-phase Tonelli,
+full incoming velocity and first incoming external-position gains, and
+actual full-source angular AE transport. All original Q/flags/coordinates
+and the single inverse epsilon factor remain; raw L1 is derived. Six
+modules1322lines9public8private passed scratch strict17.687s/17.376s/
+17.363s/16.779s/15.745s/15.630s and independent full-source review.
+Two elaboration-only repairs preserved statements. Production build88.480s
+and all8strict163.867s completed with actual0; root and independent receipt/
+compiler/axiom QA passed. Unchanged final verification remains required,
+with actual receipt in the checkpoint. Other fixed orientations, remaining full
+pairs/weighted/essential-supremum/physical/Delta/P9.7/Section6 remain separate.
+
 ## C613: Remaining canonical position-pair source gains (2026-09-19)
 
 C612 completed/pushed882ffa84: production72.638s/all9strict190.353s,

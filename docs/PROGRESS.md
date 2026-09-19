@@ -1,5 +1,20 @@
 # Progress log
 
+## C614: Actual first-phase integration and full-source gains (2026-09-19)
+
+The [milestone](FULL_SOURCE_LOCAL_GAINS_C614.md) follows (9.6)/(9.16) with
+the original full source. Incoming relative speed gives the exact
+epsilon^(upsilon*(d+1)) gain, first incoming external position gives
+epsilon^(d*(1-upsilon)); coefficient-one consumers retain real log powers
+and one inverse epsilon factor. Source L1 and full-source AE are proved,
+not assumed. One-fixed indexed position pairs use a uniform max threshold.
+Six modules1322lines9public8private passed all scratch strict checks and
+independent source review. Production build88.480s/all8strict163.867s
+completed with actual0; root and independent receipt/compiler/axiom QA passed.
+Unchanged final verification remains required, with actual checkpoint receipt.
+C613 is actually pushed7689c220 with full108.443s actual0.
+No whole P9.2/9.7 or Section6 closure follows from these scoped results.
+
 ## C613: C serial/cross and legal O-cross position gains (2026-09-19)
 
 The [milestone](REMAINING_POSITION_PAIRS_C613.md) completes separate

@@ -1,5 +1,21 @@
 # Paper-to-Lean crosswalk
 
+## C614: Proposition9.2 full first-phase gains and canonical indices
+
+The [source map](FULL_SOURCE_LOCAL_GAINS_C614.md) follows complete pp75--78
+and visual p78. Original full angular Tonelli exposes first-phase slices
+without fixed retagging. Incoming flux/translated-ball integration and
+first-position volume give their exact epsilon gains, followed by original
+D/all-edge real-log consumers. Complement indicators prove actual full
+source AE for later literal angular equalities. Fin4 dispatch supplies all
+legal one-fixed position pairs with one common threshold and SAME Q.
+All six scratch strict checks and independent full-source reviews passed;
+production build88.480s/all8strict163.867s completed with actual0 and root/
+independent receipt/compiler/axiom QA passed. Unchanged final verification
+remains required, with actual receipt in the checkpoint. C613 completed/
+pushed7689c220 after full108.443s actual0. Remaining full pairs/orientations,
+weighted/essential-supremum/physical/Delta/P9.7/Section6 are not inferred.
+
 ## C613: Proposition9.2 remaining canonical position pairs
 
 The [source map](REMAINING_POSITION_PAIRS_C613.md) follows full pp75--78
