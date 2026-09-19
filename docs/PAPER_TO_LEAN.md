@@ -1,5 +1,21 @@
 # Paper-to-Lean crosswalk
 
+## C610: Proposition9.2 position constraint on the literal source
+
+The [source map](ACTUAL_POSITION_SOURCE_LOG_C610.md) follows full pp75--78:
+actual bottom-slot1 proximity gives the full tube, actual C top-slot0
+proximity gives the normal tube with exact rho. Original nonzero-Q speed
+support bounds flux; signed-time slice integration proves finite source
+norm and unscaled L1. The bottom-position consumer projects original D to
+the exact real-tau interval, preserves all-edge support and arbitrary real
+Cv/Cx, and proves the explicit coefficient then its small-epsilon
+coefficient-one absorption. Five scratch strict checks and source reviews
+passed. Production build66.479s/all7strict159.928s exited0; root receipt/
+compiler/axiom QA passed. Unchanged final verification remains required,
+with actual receipt in the checkpoint message. C609 completed/pushed9f9a69f7
+with final121.206s actual0. Broader fixed/all-free/physical/Delta/P9.7 and
+Section6 conclusions are not inferred.
+
 ## C609: Proposition9.2 position paragraph after (9.21)
 
 The [source map](POSITION_TUBE_SLICES_C609.md) follows complete pp75--78:

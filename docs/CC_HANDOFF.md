@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## C610: Actual position-source bounds and original-D logarithmic gain (2026-09-19)
+
+C609 completed/pushed9f9a69f7: production65.312s/all8strict140.404s,
+unchanged final121.206s actual0, independent finalQA and exact push/readback.
+The [milestone](ACTUAL_POSITION_SOURCE_LOG_C610.md) proves SAME-Q bottom-slot1
+position norm, genuine source L1 and signed bound for both C/O, then its
+original-D/all-edge-support logarithmic gain with arbitrary real Cv/Cx.
+The C first-output source bound retains exact radius rho; both C output
+position identities are proved. Five modules1272lines7public3private passed
+scratch strict26.835s/17.080s/17.338s/18.054s/16.498s and independent source
+reviews. Production build66.479s/all7strict159.928s exited0; root receipt,
+compiler and axiom QA passed. Unchanged final verification remains required,
+with actual stable-index receipt in the checkpoint message.
+Other position slots/orientations, physical/Delta/P9.7 and Section6 remain.
+
 ## C609: Position tubes and the signed-time proof step (2026-09-19)
 
 C608 completed/pushed892da4a4: production79.981s/all7strict147.528s,

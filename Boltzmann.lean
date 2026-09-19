@@ -60,6 +60,8 @@ import Boltzmann.Estimates.AECollisionProductLocalization
 import Boltzmann.Estimates.AEPairedGaussian
 import Boltzmann.Estimates.AEWeightedCollisionFactors
 import Boltzmann.Estimates.AEWeightedCollisionTransport
+import Boltzmann.Estimates.ActualBottomPositionLogGain
+import Boltzmann.Estimates.ActualBottomPositionTubeBound
 import Boltzmann.Estimates.ActualBoundedTestDuhamel
 import Boltzmann.Estimates.ActualCharacteristicL1Continuity
 import Boltzmann.Estimates.ActualCrossVelocityLogGain
@@ -69,6 +71,7 @@ import Boltzmann.Estimates.ActualFirstSerialVelocityLogGain
 import Boltzmann.Estimates.ActualFullOriginalSupportLogBound
 import Boltzmann.Estimates.ActualIncomingVelocityLogGain
 import Boltzmann.Estimates.ActualLocalMassContinuity
+import Boltzmann.Estimates.ActualNormalPositionTubeBound
 import Boltzmann.Estimates.ActualOneFixedTimeLogGain
 import Boltzmann.Estimates.ActualPhysicalL1Continuity
 import Boltzmann.Estimates.ActualPhysicalL1Limits
@@ -94,6 +97,7 @@ import Boltzmann.Estimates.BolNormParameterMeasurable
 import Boltzmann.Estimates.BolNormTimeSpatialRegularity
 import Boltzmann.Estimates.BolSpatialEssentialLocalization
 import Boltzmann.Estimates.BolToL1
+import Boltzmann.Estimates.BottomPositionLogCoefficient
 import Boltzmann.Estimates.BoundedVolterraGronwall
 import Boltzmann.Estimates.CharacteristicGainUpperBound
 import Boltzmann.Estimates.CharacteristicSpatialContinuity
@@ -3736,6 +3740,7 @@ import Boltzmann.Molecule.Definition91ActualTwoFixedBottomEvaluation
 import Boltzmann.Molecule.Definition91ActualTwoFixedBottomSource
 import Boltzmann.Molecule.Definition91FixedFirstPositionSurface
 import Boltzmann.Molecule.Definition92ActualAngularPositionReadbacks
+import Boltzmann.Molecule.Definition92ActualAngularPositionTubeReadbacks
 import Boltzmann.Molecule.Definition92ActualCrossVelocityBound
 import Boltzmann.Molecule.Definition92ActualEmptyWeightedBound
 import Boltzmann.Molecule.Definition92ActualFirstSerialVelocityBound

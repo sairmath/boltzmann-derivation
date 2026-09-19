@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C610: Original position support and real logarithmic coefficients (2026-09-19)
+
+[Scope](ACTUAL_POSITION_SOURCE_LOG_C610.md), [freeze](ACTUAL_POSITION_SOURCE_LOG_C610_SHA256.txt)
+and [transport](ACTUAL_POSITION_SOURCE_LOG_C610_TRANSPORT.json) retain exact
+scratch proofs with import/status-comment changes only. Seven public names
+are registered once; three private helpers excluded. SAME Q, original D,
+fixed tuple, all-edge supports, measures, signed/zero time and arbitrary
+real Cv/Cx are preserved. C normal radius is rho exactly; shifted tubes
+do not supply a small-flux premise. Actual source L1 is proved. Five
+scratch strict checks and independent source reviews passed. Production
+build66.479s/all7strict159.928s exited0; root receipt/compiler/axiom QA
+passed. Unchanged final verification remains required, with actual receipt
+in the checkpoint message. C609 completed/pushed9f9a69f7
+with unchanged final121.206s actual0 and independent finalQA.
+
 ## C609: Literal positions and translated slice integration (2026-09-19)
 
 [Scope](POSITION_TUBE_SLICES_C609.md), [freeze](POSITION_TUBE_SLICES_C609_SHA256.txt)

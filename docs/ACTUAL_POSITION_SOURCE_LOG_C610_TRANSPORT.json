@@ -1,0 +1,178 @@
+{
+  "base": "9f9a69f76592ec67d3fc992ef5a4818c880195cd",
+  "transform": "Exact scratch imports and status comments only; proof texts and namespaces unchanged. Actual source and numeric consumers remain in Estimates.",
+  "sources": [
+    {
+      "source": "tmp/C828ActualBottomPositionTubeBound.lean",
+      "target": "Boltzmann/Estimates/ActualBottomPositionTubeBound.lean",
+      "source_sha256": "3fb9c1936c03c667be40186ee6cf72e3d7291bf1cfbac948978fe4adc13def86",
+      "sha256": "f7f1a5bc7c46d499145b95d810685d93a845a9858c3baa2f2387fe9c34068030",
+      "lines": 341,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualBottomPositionTubeBound.retainedFixedBottom_bound_of_original_bottom_position_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualBottomPositionTubeBound.negative_flux_le_speed_sum"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C828ActualBottomPositionTubeBound.lean",
+        "source_sha256": "3fb9c1936c03c667be40186ee6cf72e3d7291bf1cfbac948978fe4adc13def86",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C828ActualBottomPositionTubeBound.olean",
+          "tmp/C828ActualBottomPositionTubeBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 26.835,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c610-bottom-position-readbacks-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C829ActualAngularPositionTubeReadbacks.lean",
+      "target": "Boltzmann/Molecule/Definition92ActualAngularPositionTubeReadbacks.lean",
+      "source_sha256": "b0d84542bd01e387c906a13f853e3abb2dcbc01c0be3c5e31bc7e778083cd962",
+      "sha256": "cd1fdfec60c59b0ab1f17df38df6291603c4cd6c73c04870a64e413b921eac21",
+      "lines": 118,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualAngularPositionTubeReadbacks.serialOutput_C_angular_positions",
+          "Boltzmann.Molecule.ActualAngularPositionTubeReadbacks.serialOutput_C_angular_external_position_tubes"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C829ActualAngularPositionTubeReadbacks.lean",
+        "source_sha256": "b0d84542bd01e387c906a13f853e3abb2dcbc01c0be3c5e31bc7e778083cd962",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C829ActualAngularPositionTubeReadbacks.olean",
+          "tmp/C829ActualAngularPositionTubeReadbacks.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.08,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c610-bottom-position-readbacks-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C830BottomPositionLogCoefficient.lean",
+      "target": "Boltzmann/Estimates/BottomPositionLogCoefficient.lean",
+      "source_sha256": "a5642664ec18ffc9f4b0fdfc01d8bf49ed244706e142d45b58885863c8d351a3",
+      "sha256": "579cf821c307cc1a7fd6e79a4d667c1c4ee1af821fe1646ff7ad399516276011",
+      "lines": 246,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Estimates.BottomPositionLogCoefficient.bottom_position_coefficient_toReal_le_log_gain"
+        ],
+        "privates": [
+          "Boltzmann.Estimates.BottomPositionLogCoefficient.real_coefficient_majorant"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C830BottomPositionLogCoefficient.lean",
+        "source_sha256": "a5642664ec18ffc9f4b0fdfc01d8bf49ed244706e142d45b58885863c8d351a3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C830BottomPositionLogCoefficient.olean",
+          "tmp/C830BottomPositionLogCoefficient.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.338,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c610-bottom-log-normal-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C831ActualNormalPositionTubeBound.lean",
+      "target": "Boltzmann/Estimates/ActualNormalPositionTubeBound.lean",
+      "source_sha256": "8291227f21488781e025d85616c462effbe3dd4998cbb66672bdbd439b3c2a9b",
+      "sha256": "f79ec6f004f5f843e67e4b149e0f587267458761ef2d2e6b29c57790a7be256d",
+      "lines": 367,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualNormalPositionTubeBound.retainedFixedBottom_bound_of_original_normal_position_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualNormalPositionTubeBound.negative_flux_le_speed_sum"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C831ActualNormalPositionTubeBound.lean",
+        "source_sha256": "8291227f21488781e025d85616c462effbe3dd4998cbb66672bdbd439b3c2a9b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C831ActualNormalPositionTubeBound.olean",
+          "tmp/C831ActualNormalPositionTubeBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.054,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c610-bottom-log-normal-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C832ActualBottomPositionLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualBottomPositionLogGain.lean",
+      "source_sha256": "766847405a30b8e0b95608994d36f68514022920e0cca4f7b5512907e69efc08",
+      "sha256": "f09ddf7631fd6773c4bb746af1605d9c5295eebe4f2f95891dcbee14734f9e7c",
+      "lines": 200,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualBottomPositionLogGain.integrable_and_abs_normalizedIntegral_le_bottom_position_log_coefficient",
+          "Boltzmann.Molecule.ActualBottomPositionLogGain.integrable_and_abs_normalizedIntegral_le_bottom_position_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C832ActualBottomPositionLogGain.lean",
+        "source_sha256": "766847405a30b8e0b95608994d36f68514022920e0cca4f7b5512907e69efc08",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C832ActualBottomPositionLogGain.olean",
+          "tmp/C832ActualBottomPositionLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.498,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c610-bottom-position-log-retry/results.json"
+      }
+    }
+  ]
+}

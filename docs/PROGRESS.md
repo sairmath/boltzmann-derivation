@@ -1,5 +1,19 @@
 # Progress log
 
+## C610: Literal position support gives actual source L1 and gain (2026-09-19)
+
+The [milestone](ACTUAL_POSITION_SOURCE_LOG_C610.md) instantiates the signed-
+time slices on the actual source, preserving original Q and fixed tuple.
+Bottom-slot1 for both kinds has an original-D coefficient-one log consumer;
+the first C output has its exact-rho normal source bound. No L1 or source
+identity premise is added. Five modules1272lines7public3private passed
+scratch strict26.835s/17.080s/17.338s/18.054s/16.498s and source reviews.
+Production build66.479s/all7strict159.928s exited0; root receipt/compiler/
+axiom QA passed. Unchanged final verification remains required, with actual
+receipt in the checkpoint message. C609 completed/pushed9f9a69f7 after
+unchanged final121.206s actual0 and independent finalQA. This is not full
+Proposition9.2/9.7 or Section6 closure; later dependencies remain explicit.
+
 ## C609: Direct translation of the position-time decomposition (2026-09-19)
 
 The [milestone](POSITION_TUBE_SLICES_C609.md) derives actual transported
