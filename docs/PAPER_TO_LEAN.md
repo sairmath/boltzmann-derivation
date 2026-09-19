@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C607: Proposition9.2 pair23 reduction through original (9.5)
+
+The [source map](SECOND_CROSS_VELOCITY_GAIN_C607.md) follows complete
+pp75--78: literal serial-output identities give the C/O pair reductions
+in (9.21). The original angular integral formula, applied to a complement
+indicator, proves the actual-source AE transfer needed for support changes.
+A measurable pair14 cutoff then yields the C pair23 estimate on the SAME Q,
+with raw L1 and original-D/log gain, unchanged coefficients and fixed ends.
+Scratch strict16.937s/15.989s/16.590s/16.696s and source reviews passed.
+Production build75.718s/all6strict131.086s exited0; root receipt/compiler/
+axiom QA passed. Unchanged final verification remains required, with actual
+receipt in the checkpoint message. Other pair consumers/
+geometry/physical/Delta/native/P9.7/Section6 are not inferred. C606 completed/
+pushed3226505e with unchanged final123.883s actual0 and independent finalQA.
+
 ## C606: Proposition9.2 perpendicular case (9.21), C pair{1,4}
 
 The [source map](CROSS_VELOCITY_GAIN_C606.md) follows complete pp75--78:

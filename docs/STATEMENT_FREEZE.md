@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C607: Angular-to-source transfer with literal C pair23 (2026-09-19)
+
+[Scope](SECOND_CROSS_VELOCITY_GAIN_C607.md),
+[freeze](SECOND_CROSS_VELOCITY_GAIN_C607_SHA256.txt) and
+[transport](SECOND_CROSS_VELOCITY_GAIN_C607_TRANSPORT.json) preserve exact
+scratch proof texts with import/status-comment changes only. Seven public
+names are registered once; two private helpers excluded. The normalized
+formula proves actual-source AE support; the same original Q/fixed tuple
+is restored after the measurable cutoff. Original D, literal labels and
+real log powers remain. Scratch strict and root/independent full-source
+review passed. Production build75.718s/all6strict131.086s exited0; root
+receipt/compiler/axiom QA passed. Unchanged final verification remains
+required, with actual stable-tree receipt in the checkpoint message.
+C606 completed/pushed3226505e, unchanged final123.883s actual0 and finalQA.
+
 ## C606: Exact cylinder volume and original cross pair (2026-09-19)
 
 [Scope](CROSS_VELOCITY_GAIN_C606.md), [freeze](CROSS_VELOCITY_GAIN_C606_SHA256.txt)

@@ -1,5 +1,22 @@
 # CC handoff: Boltzmann formalization
 
+## C607: Actual-source equality and second C cross pair (2026-09-19)
+
+C606 completed/pushed3226505e after production72.921s/all5strict110.291s,
+unchanged final123.883s actual0, independent finalQA and exact push/readback.
+The [four-module milestone](SECOND_CROSS_VELOCITY_GAIN_C607.md) proves
+literal angular C/O pair identities, derives actual retained-source AE
+support/equality from the original normalized formula, then transfers a
+canonical pair14 cutoff bound back to the SAME original pair23-supported Q.
+True unscaled L1, all coefficients, original fixed tuple/D/all-edge support
+and real log powers remain. There is no ambient-AE or all-state collision
+assumption. Four scratch strict checks actual0 in16.937s/15.989s/16.590s/
+16.696s and root/independent source review passed; local elaboration repairs
+changed no statements. Production build75.718s/all6strict131.086s exited0;
+root receipt/compiler/axiom QA passed. Unchanged final verification remains
+required, with actual stable-tree receipt in the checkpoint message.
+Other geometry/fixed orientations/physical/Delta/native/P9.7/Section6 remain.
+
 ## C606: Actual C cross-pair perpendicular gain (2026-09-19)
 
 C605 is verified/pushed6c4353ac: production58.203s/all4strict94.979s,

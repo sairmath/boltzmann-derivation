@@ -73,6 +73,7 @@ import Boltzmann.Estimates.ActualOneFixedTimeLogGain
 import Boltzmann.Estimates.ActualPhysicalL1Continuity
 import Boltzmann.Estimates.ActualPhysicalL1Limits
 import Boltzmann.Estimates.ActualPositiveGainLossRepresentation
+import Boltzmann.Estimates.ActualSecondCrossVelocityLogGain
 import Boltzmann.Estimates.ActualSolutionCharacteristicL1
 import Boltzmann.Estimates.ActualSolutionFreeTransportL1
 import Boltzmann.Estimates.ActualSupportLogPowers
@@ -3712,6 +3713,7 @@ import Boltzmann.Molecule.Definition83GeneralCutRegular
 import Boltzmann.Molecule.Definition83GeneralCutSelection
 import Boltzmann.Molecule.Definition83GeneralCutSerial
 import Boltzmann.Molecule.Definition83OriginalCutBondAncestor
+import Boltzmann.Molecule.Definition91ActualAngularSourceSupport
 import Boltzmann.Molecule.Definition91ActualEmptyEndAmbientMeasure
 import Boltzmann.Molecule.Definition91ActualEmptyEndBound
 import Boltzmann.Molecule.Definition91ActualEmptyEndEssentialBound
@@ -3731,6 +3733,8 @@ import Boltzmann.Molecule.Definition92ActualEmptyWeightedBound
 import Boltzmann.Molecule.Definition92ActualFirstSerialVelocityBound
 import Boltzmann.Molecule.Definition92ActualIncomingVelocityBound
 import Boltzmann.Molecule.Definition92ActualOneFixedTimeWindowBound
+import Boltzmann.Molecule.Definition92ActualSecondCrossVelocityBound
+import Boltzmann.Molecule.Definition92ActualVelocityPairReadbacks
 import Boltzmann.Molecule.DeletedClusterGraph
 import Boltzmann.Molecule.DeletedClusterGraphComponents
 import Boltzmann.Molecule.DeletedClusterGraphIsomorphism

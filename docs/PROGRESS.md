@@ -1,5 +1,19 @@
 # Progress log
 
+## C607: Second cross-pair gain on the same actual source (2026-09-19)
+
+The [milestone](SECOND_CROSS_VELOCITY_GAIN_C607.md) removes the missing
+actual-source AE transfer: original angular identities now justify the
+measurable cutoff used for C pair23, without assuming an off-source
+collision identity. Norm, genuine L1 and signed estimates return to the
+original Q. The original-D/log consumer preserves the C606 coefficient
+and fixed-tau threshold. Four modules747lines/7public/2private passed
+scratch strict16.937s/15.989s/16.590s/16.696s and independent source review.
+Production build75.718s/all6strict131.086s exited0; root receipt/compiler/
+axiom QA passed. Unchanged final verification remains required, with actual
+receipt in the checkpoint message. C606 is completed/
+pushed3226505e with final123.883s actual0. No whole chapter closure.
+
 ## C606: Perpendicular volume on the original C source (2026-09-19)
 
 The [milestone](CROSS_VELOCITY_GAIN_C606.md) follows (9.21) by rotating
