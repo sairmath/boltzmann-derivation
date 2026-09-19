@@ -1,5 +1,21 @@
 # Paper-to-Lean crosswalk
 
+## C599: Proposition9.1(2), original (9.10)--(9.13) source consumer
+
+The [four-source map](ACTUAL_ONE_FIXED_ANGULAR_C599.md) connects the existing
+retained-fixed source to the already proved local surface formula, explicitly
+correcting its second-fixed orientation by branch swap and normal negation.
+The SAME Q keeps the original second position and full phase/time output.
+Exact original edge counts cancel the single sphere radius factor; Tonelli
+gives the printed time/normal/velocity order with no L1 assumption.
+All four exact scratch strict checks and independent full-source/delta/receipt
+QA and independent staged review passed. Production build and all six
+actual-path strict checks exited0; root receipt/compiler/axiom QA passed.
+Final unchanged verification remains required, with its actual receipt in
+the commit message.
+Regular source is not renamed unrestricted Delta or an independently
+composed native operator; other orientations/physical/support/counting gaps remain.
+
 ## C598: Proposition9.1(1) bottom-fixed original-source consumer
 
 The [two-source map](ACTUAL_TWO_FIXED_BOTTOM_C598.md) follows the proof on

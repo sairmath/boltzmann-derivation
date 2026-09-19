@@ -1,5 +1,20 @@
 # Progress log
 
+## C599: Actual first-fixed source and original angular order (2026-09-19)
+
+The direct Proposition9.1(2) route preserves the original second-phase
+volume and derives the first-fixed angular formula by actual branch swap
+and sphere-normal negation. The literal epsilon factor cancels the one
+surface scalar using the derived four-edge/three-star shape. Nonnegative
+Tonelli retains arbitrary measurable original Q and all infinite cases.
+Four modules/689 lines/six public/two private declarations have passed exact
+scratch strict checks and independent full-source/delta/receipt/staged QA.
+Production build70.405s/all six strict131.050s completed with actual exit0;
+root receipt/compiler/axiom QA passed. Final unchanged verification remains
+required, with its actual receipt in the commit message.
+[Scope](ACTUAL_ONE_FIXED_ANGULAR_C599.md) does not claim unrestricted
+Delta, physical acceptance, independent cut composition or full P9.1/P6.2.
+
 ## C598: Original normalized two-fixed-bottom estimate (2026-09-19)
 
 Two modules/six public declarations/no private helpers connect the existing

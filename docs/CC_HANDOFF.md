@@ -1,5 +1,20 @@
 # CC handoff: Boltzmann formalization
 
+## C599: Original one-fixed-bottom angular integral (2026-09-19)
+
+C598 is verified/pushed136a2540. [C599](ACTUAL_ONE_FIXED_ANGULAR_C599.md)
+connects the existing one-fixed-bottom source to the normalized (9.5)-shaped
+angular integral on its actual regular measure. Complementary phase volume,
+branch/output order, normal sign, full Q and signed time remain. The actual
+four-edge/three-star count derives the epsilon cancellation. No source-law,
+probability, contact or slice-L1 premise is added. All four exact scratch
+strict checks and independent full-source/delta/receipt/staged QA passed.
+Production build70.405s/all six strict131.050s completed with actual exit0;
+root receipt/compiler/axiom QA passed. Final unchanged verification remains
+required before checkpointing, with its actual receipt in the commit message.
+Native independent cut composition, other orientations, physical/Delta and
+later component/counting estimates remain separate; external owners unchanged.
+
 ## C598: Actual bottom-fixed elementary source (2026-09-19)
 
 C597 is verified/pushedbb1b1fed. [C598](ACTUAL_TWO_FIXED_BOTTOM_C598.md)

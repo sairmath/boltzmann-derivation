@@ -1,0 +1,144 @@
+{
+  "base": "136a2540960f02c189a0374cc722f1990d1a2954",
+  "transform": "Exact scratch import substitutions and comments only; no declaration or proof changes.",
+  "sources": [
+    {
+      "source": "tmp/C787ActualOneFixedBottomSource.lean",
+      "target": "Boltzmann/Molecule/Definition91ActualOneFixedBottomSource.lean",
+      "source_sha256": "ac4ec32b5a60882692518c1d80fd3a7005685f42f81913966c24fdc94d4fdcae",
+      "sha256": "bb6accf47f5b2e2dd9713fe67c0bc059d460048ba56b6113404b7213f8cbd56c",
+      "lines": 178,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedBottomSource.lintegral_retainedFixedBottomKernel_eq_local"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C787ActualOneFixedBottomSource.lean",
+        "source_sha256": "ac4ec32b5a60882692518c1d80fd3a7005685f42f81913966c24fdc94d4fdcae",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C787ActualOneFixedBottomSource.olean",
+          "tmp/C787ActualOneFixedBottomSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.461,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c599-one-fixed-source-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C788FixedFirstPositionSurface.lean",
+      "target": "Boltzmann/Molecule/Definition91FixedFirstPositionSurface.lean",
+      "source_sha256": "3e749075a87558c89352a45abb3d6b431b5aa83f311dfb2fd62ca72552d1130f",
+      "sha256": "7a4213425e63e737282c0ba0389543c396326f9fb9087a4151d5e0c25b9d32d0",
+      "lines": 188,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.FixedFirstPositionSurface.lintegral_regularContact_fixedFirst_position_sphere",
+          "Boltzmann.Molecule.FixedFirstPositionSurface.lintegral_phaseTimeRegularContact_fixedFirst_position_sphere"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C788FixedFirstPositionSurface.lean",
+        "source_sha256": "3e749075a87558c89352a45abb3d6b431b5aa83f311dfb2fd62ca72552d1130f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C788FixedFirstPositionSurface.olean",
+          "tmp/C788FixedFirstPositionSurface.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.603,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c599-normalization-surface-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C789ActualOneFixedBottomNormalization.lean",
+      "target": "Boltzmann/Molecule/Definition91ActualOneFixedBottomNormalization.lean",
+      "source_sha256": "dc75016443c43f5ad450cfe354c340a16697dfc101663854d1c21fc87a32908d",
+      "sha256": "2e023258f6eb4fab066ef42d55983a3eff0c95b0ce263a6f111a4fc372701511",
+      "lines": 109,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedBottomNormalization.associatedEpsilonFactor_eq_inv_pow",
+          "Boltzmann.Molecule.ActualOneFixedBottomNormalization.ofReal_associatedEpsilonFactor_mul_surfaceScalar"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualOneFixedBottomNormalization.starEdges_card"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C789ActualOneFixedBottomNormalization.lean",
+        "source_sha256": "dc75016443c43f5ad450cfe354c340a16697dfc101663854d1c21fc87a32908d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C789ActualOneFixedBottomNormalization.olean",
+          "tmp/C789ActualOneFixedBottomNormalization.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.508,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c599-normalization-surface-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C790ActualOneFixedBottomAngular.lean",
+      "target": "Boltzmann/Molecule/Definition91ActualOneFixedBottomAngular.lean",
+      "source_sha256": "b395061c59efde52faf8e40a1467264aef22f82fd20856583d216ee677378b03",
+      "sha256": "8e8d6b715d20db938d375ee49dcb027150315e7f1a20d2673b1f5240fd433db3",
+      "lines": 214,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedBottomAngular.lintegral_retainedFixedBottomKernel_normalized_angular"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualOneFixedBottomAngular.lintegral_three_rotate"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C790ActualOneFixedBottomAngular.lean",
+        "source_sha256": "b395061c59efde52faf8e40a1467264aef22f82fd20856583d216ee677378b03",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C790ActualOneFixedBottomAngular.olean",
+          "tmp/C790ActualOneFixedBottomAngular.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.157,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c599-one-fixed-angular-retry1/results.json"
+      }
+    }
+  ]
+}

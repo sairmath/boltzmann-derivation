@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C599: Original one-fixed-bottom normalized angular source (2026-09-19)
+
+[Source freeze](ACTUAL_ONE_FIXED_ANGULAR_C599_SHA256.txt) and
+[exact transport](ACTUAL_ONE_FIXED_ANGULAR_C599_TRANSPORT.json) retain the
+original proof texts with import/status-comment substitutions only.
+All four exact scratch strict checks and independent full-source/delta/receipt
+QA passed. Six public declarations are registered once; two private helpers
+are excluded. Independent staged QA passed. Production build70.405s/all six
+strict131.050s completed with actual exit0; root receipt/compiler/standard-axiom
+QA passed. Final unchanged verification remains required, with its actual
+receipt in the commit message. [Scope](ACTUAL_ONE_FIXED_ANGULAR_C599.md) preserves exact actual
+bottom/fixed carriers, C/O kind, ordered serial output, real clock, whole Q,
+ordinary complementary volume and the unnormalized sphere. Counts and
+normalization are derived, not supplied as analytic premises.
+
 ## C598: Actual two-fixed-bottom original source and bound (2026-09-19)
 
 [Two-source freeze](ACTUAL_TWO_FIXED_BOTTOM_C598_SHA256.txt) and
