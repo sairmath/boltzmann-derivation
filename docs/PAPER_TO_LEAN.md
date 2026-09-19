@@ -41569,6 +41569,32 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 331: equation (3.14) from equation (4.13) on the almost-everywhere records (2026-09-19)
+
+Locked source: Proposition 3.25 and equation (3.14), printed page 33;
+equations (4.13)-(4.18) and "This completes the proof of (3.14)", printed
+page 37.
+
+Section 4 closes with the definitions (4.17)-(4.18) and the statement that
+(3.14) is proved.  The step is the sector identity (4.13),
+`W_N(t_fin) = W̃_N(t_fin) + W^err_N(t_fin)`, inserted into the correlation
+series `ε^{s(d-1)} Σ_n (1/n!) ∫ W_{s+n}(t_fin) dz_{[s+1:s+n]}`, which is linear
+once every tail integral converges absolutely and both series converge.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| `W_N(t_fin)` and `f_s(t_fin)` | `Definition48GrandCanonicalAEDynamics.finalSectorDensity`, `.finalCorrelationTailIntegral`, `.finalCorrelation` (`TruncatedCorrelationAEEquation314.lean`) | The `L`-fold extended transport of the initial law and its (1.8)-form correlation series. |
+| The real-series form of (4.17) | `.truncatedCorrelationSignedTailIntegral`, `.truncatedCorrelationSigned` | The terminal-layer truncated correlation as a real series of signed tail integrals. |
+| The convergences the sentence uses | `.Equation314Boundary` | Absolute convergence of the truncated and error tail integrals, and convergence of both series. |
+| (4.13) inside each tail integral | `.finalCorrelationTailIntegral_eq` | `equation413_proved` pointwise, then linearity of the integral. |
+| **Equation (3.14)** | `.equation314`, `.equation314_errorCorrelation` | `f_s(t_fin) = f̃_s(t_fin) + f^err_s(t_fin)`, the second form with the (4.18) error correlation displayed. |
+| Real and extended-real (4.17) agree | `.truncatedCorrelationSignedTailIntegral_eq_toReal` | Under positive/signed compatibility and tail measurability, each signed tail integral is the real value of the positive one. |
+
+Not done: the identification of `truncatedCorrelationSigned` with the
+extended-real `truncatedCorrelation` at the series level (termwise finiteness
+and `ENNReal.tsum_toReal_eq`), and the discharge of `Equation314Boundary`
+from the `L^1` bounds of Section 4.
+
 ## CYCLE 330: the component root configurations induced by `z_Q` in equations (5.58)-(5.60) (2026-09-19)
 
 Locked source: Part 2 of the proof of Proposition 5.16, equations

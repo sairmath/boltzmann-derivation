@@ -1466,6 +1466,7 @@ import Boltzmann.HardSphere.TotalPaperIndicatorParticleCoordinates
 import Boltzmann.HardSphere.Trajectory
 import Boltzmann.HardSphere.TruncatedCorrelation
 import Boltzmann.HardSphere.TruncatedCorrelationAE
+import Boltzmann.HardSphere.TruncatedCorrelationAEEquation314
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation411
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation413
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation417
