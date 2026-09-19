@@ -1,5 +1,19 @@
 # Progress log
 
+## C608: Same-source remaining velocity pairs (2026-09-19)
+
+The [milestone](REMAINING_VELOCITY_GAIN_C608.md) transfers the C24, C/O34
+and legal O-cross supports to existing canonical bounds under actual-source
+AE equality, then restores original Q, true L1 and exact signed coefficients.
+Original-D/log consumers preserve epsilon powers and fixed-tau thresholds.
+Five modules1240lines/9public/2private passed scratch strict23.557s/17.913s/
+19.649s/17.065s/17.203s and independent source review. Production build79.981s/
+all7strict147.528s exited0; root receipt/compiler/axiom QA passed. Unchanged
+final verification remains required, with actual receipt in the checkpoint
+message. C607 completed/pushed484f40d8 with final
+115.677s actual0. Canonical velocity cases are not whole Proposition9.2 or
+Section6 closure; original position/tube and later dependencies remain.
+
 ## C607: Second cross-pair gain on the same actual source (2026-09-19)
 
 The [milestone](SECOND_CROSS_VELOCITY_GAIN_C607.md) removes the missing

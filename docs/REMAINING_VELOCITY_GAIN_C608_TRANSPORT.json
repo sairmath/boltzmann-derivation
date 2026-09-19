@@ -1,0 +1,180 @@
+{
+  "base": "484f40d87e82c48e248b03ecbc20e2e3c7362e4a",
+  "transform": "Exact scratch imports and status comments only; proof texts and namespaces unchanged. Numeric log consumers remain in Estimates.",
+  "sources": [
+    {
+      "source": "tmp/C817ActualSecondSerialVelocityBound.lean",
+      "target": "Boltzmann/Molecule/Definition92ActualSecondSerialVelocityBound.lean",
+      "source_sha256": "840867570e868bc882e8b59d23590ec879554c990227c912ac002c5bffbd711b",
+      "sha256": "2f4e876e6e414214c170726d059a3ea8aa4322aeed72e3cbddf2b521f1e47895",
+      "lines": 225,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualSecondSerialVelocityBound.retainedFixedBottom_bound_of_original_second_serial_velocity_support"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C817ActualSecondSerialVelocityBound.lean",
+        "source_sha256": "840867570e868bc882e8b59d23590ec879554c990227c912ac002c5bffbd711b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C817ActualSecondSerialVelocityBound.olean",
+          "tmp/C817ActualSecondSerialVelocityBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 23.557,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c608-second-serial-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C818ActualSecondSerialVelocityLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualSecondSerialVelocityLogGain.lean",
+      "source_sha256": "47018958291bcbc1473fd94b0d1a48e6f7ccc6003fcb89f4157c67719f285fc1",
+      "sha256": "ce15826f56577ffd05318a8e8ed2f34ee2945c386f94789a1059e0cf1eb7e9d8",
+      "lines": 207,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualSecondSerialVelocityLogGain.integrable_and_abs_normalizedIntegral_le_second_serial_velocity_log_coefficient",
+          "Boltzmann.Molecule.ActualSecondSerialVelocityLogGain.integrable_and_abs_normalizedIntegral_le_second_serial_velocity_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualSecondSerialVelocityLogGain.velocity_factor_eq_log"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C818ActualSecondSerialVelocityLogGain.lean",
+        "source_sha256": "47018958291bcbc1473fd94b0d1a48e6f7ccc6003fcb89f4157c67719f285fc1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C818ActualSecondSerialVelocityLogGain.olean",
+          "tmp/C818ActualSecondSerialVelocityLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.913,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c608-second-serial-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C819ActualOutgoingVelocityBound.lean",
+      "target": "Boltzmann/Molecule/Definition92ActualOutgoingVelocityBound.lean",
+      "source_sha256": "7083987543fbffb8b85d3ac7d98366993f4edd093ede8b41c6aa0c1abdf60bd2",
+      "sha256": "8a2d75cbae741523954ae81a70b6fc1d69014f769689d49775d331e85b369267",
+      "lines": 230,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOutgoingVelocityBound.retainedFixedBottom_bound_of_original_outgoing_velocity_support"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C819ActualOutgoingVelocityBound.lean",
+        "source_sha256": "7083987543fbffb8b85d3ac7d98366993f4edd093ede8b41c6aa0c1abdf60bd2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C819ActualOutgoingVelocityBound.olean",
+          "tmp/C819ActualOutgoingVelocityBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.649,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c608-remaining-pairs-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C820ActualOCrossVelocityBound.lean",
+      "target": "Boltzmann/Molecule/Definition92ActualOCrossVelocityBound.lean",
+      "source_sha256": "264076f93f11cfdaae50f42e484fdbf654e376178689e253504066e1998595fc",
+      "sha256": "42647c2003153403e84ade4a27aa3fa439777c158cb2614dcc0e1266a2200e6c",
+      "lines": 230,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOCrossVelocityBound.retainedFixedBottom_bound_of_original_O_cross_velocity_support"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C820ActualOCrossVelocityBound.lean",
+        "source_sha256": "264076f93f11cfdaae50f42e484fdbf654e376178689e253504066e1998595fc",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C820ActualOCrossVelocityBound.olean",
+          "tmp/C820ActualOCrossVelocityBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.065,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c608-remaining-pairs-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C821ActualRemainingVelocityLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualRemainingVelocityLogGain.lean",
+      "source_sha256": "e4835e2635b47b2ff268c20269ca1a0b2b3f28717f260eb12a24f3c82b012d26",
+      "sha256": "c7704a2759e367ba6d8a4af17040bfedbb1fd1c6d108b810a4cb807b2ee6ee76",
+      "lines": 348,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualRemainingVelocityLogGain.integrable_and_abs_normalizedIntegral_le_outgoing_velocity_coefficient",
+          "Boltzmann.Molecule.ActualRemainingVelocityLogGain.integrable_and_abs_normalizedIntegral_le_outgoing_velocity_log",
+          "Boltzmann.Molecule.ActualRemainingVelocityLogGain.integrable_and_abs_normalizedIntegral_le_O_cross_velocity_coefficient",
+          "Boltzmann.Molecule.ActualRemainingVelocityLogGain.integrable_and_abs_normalizedIntegral_le_O_cross_velocity_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualRemainingVelocityLogGain.incoming_factor_eq_power"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C821ActualRemainingVelocityLogGain.lean",
+        "source_sha256": "e4835e2635b47b2ff268c20269ca1a0b2b3f28717f260eb12a24f3c82b012d26",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C821ActualRemainingVelocityLogGain.olean",
+          "tmp/C821ActualRemainingVelocityLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.203,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c608-remaining-pairs-strict/results.json"
+      }
+    }
+  ]
+}

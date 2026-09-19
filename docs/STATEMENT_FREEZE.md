@@ -1,5 +1,20 @@
 # Statement review and freeze ledger
 
+## C608: Literal serial/outgoing/O-cross source bounds (2026-09-19)
+
+[Scope](REMAINING_VELOCITY_GAIN_C608.md),
+[freeze](REMAINING_VELOCITY_GAIN_C608_SHA256.txt) and
+[transport](REMAINING_VELOCITY_GAIN_C608_TRANSPORT.json) retain exact scratch
+proofs with import/status-comment changes only. Nine public names registered
+once, two private helpers excluded; no old proof source changed. Same Q,
+fixed tuple/source/D, all-edge support, sphere mass and real powers remain.
+No extra fixed speed, L1, source identity or forbidden O pair is assumed.
+Scratch strict and independent source review passed. Production build79.981s/
+all7strict147.528s exited0; root receipt/compiler/axiom QA passed. Unchanged
+final verification remains required, with actual receipt in the checkpoint
+message. C607 completed/pushed484f40d8 with
+unchanged final115.677s actual0 and independent finalQA.
+
 ## C607: Angular-to-source transfer with literal C pair23 (2026-09-19)
 
 [Scope](SECOND_CROSS_VELOCITY_GAIN_C607.md),

@@ -1,5 +1,20 @@
 # Paper-to-Lean crosswalk
 
+## C608: Remaining velocity reductions in Proposition9.2(1)/(9.21)
+
+The [source map](REMAINING_VELOCITY_GAIN_C608.md) follows full pp75--78:
+C24 reduces to C13, outgoing34 to incoming12 for both kinds, and either
+legal O-cross gap to incoming12. A proved actual-source AE cutoff preserves
+original Q and coefficients. Original D and real ball-volume/log algebra
+yield the stated epsilon gains without inverse epsilon or doubled O factor.
+All five scratch checks actual0 and source reviews passed. Production
+build79.981s/all7strict147.528s exited0; root receipt/compiler/axiom QA passed.
+Unchanged final verification remains required, with actual receipt in the
+checkpoint message. All canonical unordered pairs
+now have separate first-fixed-bottom consumers; arbitrary-index packaging,
+other fixed/all-free/position/physical/Delta/P9.7/Section6 remain distinct.
+C607 completed/pushed484f40d8 after unchanged final115.677s actual0.
+
 ## C607: Proposition9.2 pair23 reduction through original (9.5)
 
 The [source map](SECOND_CROSS_VELOCITY_GAIN_C607.md) follows complete

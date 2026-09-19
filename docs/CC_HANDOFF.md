@@ -1,5 +1,21 @@
 # CC handoff: Boltzmann formalization
 
+## C608: Remaining canonical velocity-pair estimates (2026-09-19)
+
+C607 completed/pushed484f40d8: production75.718s/all6strict131.086s,
+unchanged final115.677s actual0, independent finalQA and exact push/readback.
+The [five-module milestone](REMAINING_VELOCITY_GAIN_C608.md) proves SAME-Q
+actual-source bounds for C pair24, both-kind outgoing34 and either legal
+O cross pair14/23, using the proved source-AE cutoff. The O disjunction
+costs no doubled coefficient. Original fixed tuple, D, all-edge support,
+real log exponents and fixed-tau thresholds remain. Five scratch strict
+checks actual0 in23.557s/17.913s/19.649s/17.065s/17.203s and source reviews
+passed. Production build79.981s/all7strict147.528s exited0, with root receipt,
+compiler and axiom QA. Unchanged final verification remains required; its
+actual stable-index receipt will be in the checkpoint message. This gives
+canonical first-fixed-bottom pair consumers, not arbitrary-index uniform
+packaging, other orientations/all-free/position/physical/Delta/P9.7/Section6.
+
 ## C607: Actual-source equality and second C cross pair (2026-09-19)
 
 C606 completed/pushed3226505e after production72.921s/all5strict110.291s,
