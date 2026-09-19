@@ -41628,9 +41628,22 @@ with `Definition48GrandCanonicalDynamics.toAE`, and in its namespace
 `truncatedCorrelation`, `errorCorrelation` with `equation418`.
 
 The whole Section-4 chain from Definition 4.6 to equation (4.18) is now
-stated on the repaired carrier, with the total chain embedded in it.  Not
-done: no realization is constructed, equation (4.9) is not proved, and
-Propositions 4.5 and 4.7 are not proved.
+stated on the repaired carrier, with the total chain embedded in it.
+
+**The repaired records are inhabited by Proposition 4.5.**
+`TruncatedDomainAEOfProposition45.lean` builds the E- and T-realizations from
+the almost-everywhere well-definedness of Proposition 4.5(1)
+(`extendedDynamicsAERealizationOfWellDefined`,
+`definition43TruncatedDynamicsAERealizationOfWellDefined`), the
+Definition-4.6 context from the Proposition-4.5(1) claim
+(`Definition46AEContext.ofProposition45Part1`), and the Definition-4.8 sector
+record from Proposition 4.5(1) together with the `L^1` preservation of
+Proposition 4.5(4) (`Definition48SectorAEDynamics.ofProposition45`, with
+`ofProposition45_domainContext`).  On the total carriers this was
+impossible.
+
+Not done: Proposition 4.5 itself is the Appendix-A input and is not proved,
+equation (4.9) is not proved, and Proposition 4.7 is not proved.
 
 ## CYCLE 323: the error family at layer one is Definition 5.7(3b) (2026-09-18)
 

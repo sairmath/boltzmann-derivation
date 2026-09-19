@@ -1464,6 +1464,7 @@ import Boltzmann.HardSphere.TruncatedCorrelationAEEquation413
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation417
 import Boltzmann.HardSphere.TruncatedDomain
 import Boltzmann.HardSphere.TruncatedDomainAE
+import Boltzmann.HardSphere.TruncatedDomainAEOfProposition45
 import Boltzmann.HardSphere.TruncatedDynamics
 import Boltzmann.HardSphere.UniformInitialCollisionExclusion
 import Boltzmann.HardSphere.UnitNormalCoordinateNullPullback
