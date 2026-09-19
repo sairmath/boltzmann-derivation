@@ -41569,6 +41569,30 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 322: Proposition 3.25 restated on the corrected carriers (2026-09-18)
+
+Locked source: Proposition 3.25 and equations (3.14)-(3.20), printed pages
+33-34; Definition 3.20, printed pages 31-32.
+
+The review of CYCLE 315 noted that the corrected chain stopped at the class
+enumerations: `proposition325CorrectedRootFiberClassEnumerations` was
+unconditionally inhabited but had no consumer, and the only route to
+(3.16)-(3.20) still ran through the refuted legacy carrier.  This entry
+continues the corrected chain to the formulas.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| `T_{Λ_ell}` classes have root set `{1}` | `rootLabelSet_eq_singleton_one_of_hasUniqueRootLabeledOne`, `proposition325CorrectedTClass_rootLabelSet` (`Proposition325CorrectedRootFiberFormula.lean`) | From the unique root labeled `1` in `ExactIsTRepresentative`. |
+| The `T^err` root carrier | `paperParticleLabelSet_one`, `proposition325TErrorCardinalityIndex` | `[1] = {1}`, the cardinality index `s = 1` of Definition 3.20(4). |
+| Definition 3.23 realizations on the corrected classes | `Proposition325CorrectedRootFiberIntegralRealizations` | One `MoleculeClassIntegralRealization` per enumerated corrected class; a premise record, as in the legacy package. |
+| The five molecule sums | `proposition325CorrectedFAbsoluteRootSum`, `proposition325CorrectedFErrorAbsoluteRootSum`, `proposition325CorrectedFTruncationClassL1`, `proposition325CorrectedFTruncationErrorL1Sum`, `proposition325CorrectedTSignedSum`, `proposition325CorrectedTErrorAbsoluteSum` | The sums of (3.16)-(3.20) on the corrected fibers, with the literal root filters carried by the fibers rather than by an `if`. |
+| Equations (3.16), (3.17), (3.18), (3.20) and the `L^1` premises | `Proposition325CorrectedRootFiberEquation316`, `...317`, `...318`, `Proposition325CorrectedRootFiberL1Finiteness`, `Proposition325CorrectedRootFiberEquation320` | Mirror the exact-root-fiber package declaration for declaration; (3.14), (3.15), (3.19) and the empty-cumulant convention are reused unchanged. |
+| **The formula package and Proposition 3.25** | `Proposition325CorrectedRootFiberFormulae`, `Proposition325CorrectedRootFiberExistence` | The existence statement quantifies only over the Section 4-5 data, the integral realizations on the corrected classes, and the formulas; the class enumerations are the unconditional record. |
+
+The existence statement is a named proposition.  Its inhabitant is the
+Sections 4-5 proof: the Definition-3.23 realizations on every corrected class
+and the formulas.  Nothing analytic is proved here.
+
 ## CYCLE 321: full molecules for the (5.15) domain, and the (5.87) index clauses (2026-09-18)
 
 Locked source: Definition 3.1(1b) and Definition 3.2, printed pages 25-26;
