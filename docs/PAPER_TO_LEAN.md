@@ -41569,6 +41569,87 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 321: full molecules for the (5.15) domain, and the (5.87) index clauses (2026-09-18)
+
+Locked source: Definition 3.1(1b) and Definition 3.2, printed pages 25-26;
+Definition 3.20(1a) and (1c), printed page 31; Definition 5.7(3), printed
+page 41; Section 7's first use of fixed ends, printed page 64; equations
+(5.87)-(5.88), printed pages 57-58.
+
+**Where fixed ends live in the paper.**  Fixed ends are introduced with
+Definition 3.1 and defined away by Definition 3.2 ("full molecule").  They do
+not occur again until Section 7, printed page 64 onward, where cutting
+creates them.  Every molecule of Sections 3.2 to 5, from the topological
+reductions of Definition 3.8 to the families of Definitions 3.20 and 5.7, is
+full.  The Lean one-layer, bounded and exact-`F` carriers of Section 5 do not
+record this, and `ExactPenroseEquation529CanonicalBoundedAdmissibleDeletionSectors`
+notes that exact-`F` membership admits a molecule with a fixed end at an
+O-atom.
+
+That is exactly why the complete-O-deletion premise of the bounded
+equation-(5.15) endpoints could not be discharged.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Definition 3.2 implies local admissibility | `noFixedEndIncidentToOAtom_of_isFull`, `allODeletedCMolecule_nonempty_of_isFull` (`Molecule/ODeletionFullNormalization.lean`) | A full well-formed molecule admits a complete O-deletion chain. |
+| The full bounded domain | `Definition57FullBoundedOneLayerMolecule` (`ExactPenroseEquation510FullBoundedDomain.lean`) | Bounded one-layer molecules with no fixed end: the paper's Definition-5.7 domain at fixed `N`. |
+| The premise is impossible off it | `not_forall_allODeletedCMolecule_of_fixedEndAtOAtom` | One bounded molecule with a fixed end at an O-atom refutes the universal complete-O-deletion premise. |
+| **The premise is a theorem on it** | `definition57FullBounded_allODeletedCMolecule_nonempty`, `definition57FullBoundedGlobalDeletion`, `definition57FullBounded_noFixedEndIncidentToOAtom` | On the full bounded domain the object the endpoints call `globalDeletion` exists. |
+
+Not done: the equation-(5.15) endpoints are not restated on the full domain.
+Their definitions quantify over the bounded domain in about twenty modules,
+and the Section-5 exact-`F` carrier itself omits fullness; adding fullness to
+the shared carrier is the correction that makes the bounded chain
+non-vacuous, and it is a coordinated change rather than an addition here.
+
+**The equation-(5.87) index set.**  The reduced frontier of CYCLE 316 left
+the equation-(5.88) candidate's regular-representative membership on two
+conditions: the positive-layer root caps and the layer-one initial-link
+forest.  Both are literal clauses of Definition 3.20(1), (1a) `|r(M_{ℓ'})| ≤
+A_{ℓ'}` and (1c) the initial-link graph on `p(M_1)` is a forest, and neither is
+a property of a single piece.  The (5.87) index set is the set of tuples
+that arise from a molecule of `F_{Λ_ℓ}`, so it carries them.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The index datum | `Equation588ExactRegularIndexDatum` with `.sequence`, `.candidate` (`Equation588ExactRegularIndexDatum.lean`) | The pregluing datum plus Definition 3.20(1a), Definition 3.20(1c), and the inherited-label kernel expressing that the pieces carry one injective labeling. |
+| **The candidate is a regular representative** | `Equation588ExactRegularIndexDatum.candidate_exactIsFRepresentative` | Unconditional on the datum. |
+
+Not claimed: that the candidate map is a bijection onto `F_{Λ_ℓ}` at root `H`,
+equation (5.88) as a summation identity, or removal of the literal
+fixed-end obstruction on the reverse direction.
+
+**Equation (5.12) with the (5.16) right-hand side.**  Composing the
+truncated-level (5.12) of CYCLE 320 with equation (5.16) through the
+monotone transport gives
+`|(S o 1)^Pen_M f| ≤ S_M(∏_j 1_{M_j} · ∏ 1_{e overlaps e'} · 1_≺ · |f|)`:
+`equation516Majorant`, `truncatedIndicator_le_equation516Majorant` and
+`abs_artificialPenroseOperator_le_transport_equation516Majorant`
+(`ExactPenroseEquation529TransportDominationEquation516.lean`), all in the
+`Definition510Equation529RetainedBoundary` namespace.  The paper's
+identification of that majorant with `1_M` is the only step separating this
+from the printed (5.12).
+
+**Section 4: flow machinery on the almost-everywhere carrier.**  Proposition
+4.5(1), printed page 35, defines the E- and T-dynamics for almost every
+initial configuration.  The total carrier `ModifiedDynamicsRealization` is
+provably uninhabited for the E-dynamics, and `Definition46Context` and
+`Definition48SectorDynamics` store it, so the Section-4 chain is empty at
+those parameters.  `ModifiedDynamicsAEFlow.lean` gives the repaired carrier
+`ModifiedDynamicsAERealization` the machinery Section 4 consumes from the
+total one, declaration for declaration: `flowMap_of_notMem`, `flowMap_of_mem`,
+`flowMap_ae_eq_certificate`, `preimageSet`, `Preimage`, `FiberSummable`,
+`flowOperator`, `flowOperatorENNReal`, `le_flowOperatorENNReal`,
+`L1IntegralWitness`, `PreservesL1Integral`.  It then proves that a total
+realization viewed as an almost-everywhere one with empty exceptional set
+(`ofTotal`) has the same flow map, fibers, fiber sums and `L^1` witnesses:
+`ofTotal_flowMap`, `ofTotalPreimageEquiv`, `ofTotal_fiberSummable_iff`,
+`ofTotal_flowOperator`, `ofTotal_flowOperatorENNReal`,
+`ofTotal_l1IntegralWitness_iff`, `ofTotal_preservesL1Integral_iff`.  So a
+Section-4 statement restated on the repaired carrier specializes to the
+present one.  The restatement of Definitions 4.6 and 4.8 themselves touches
+the shared Section-4 modules and is not made here.
+
 ## CYCLE 320: Lemma 5.9, transport domination for (5.12)-(5.13), and layer-one coverage (2026-09-18)
 
 Locked source: Lemma 5.9 and equation (5.16), printed page 42; Definition
