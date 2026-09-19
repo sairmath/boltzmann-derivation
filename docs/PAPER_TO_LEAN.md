@@ -41569,6 +41569,77 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 317: equation (5.59) is a consequence of Definition 5.7(2b) (2026-09-18)
+
+Locked source: Definition 5.7(2) and Remark 5.8, printed page 41; Part 2 of
+the proof of Proposition 5.16, printed page 52.
+
+Definition 5.7(2) introduces the artificial operator `(S o 1)^Pen_M` and then
+says of it: "The exact definition is very complicated and can be found in
+(5.29) (which is never used in the rest of this paper); in the proof we will
+only rely on its several natural properties, which we list as follows."
+Remark 5.8 repeats this.  The listed properties are (5.12) and (5.13) in
+(2a), the disconnected-union law (5.14) in (2b), and the order-preserving
+relabeling law (5.15) in (2c).
+
+Part 2 of the proof of Proposition 5.16 states the component factorization
+
+    (S o 1)^Pen_{M_l} = prod_{r not in H_l} (S o 1)^Pen_{M_l(r)} o (S o 1)^Pen_{M'_l}   (5.59)
+
+and justifies it with the single phrase "by (5.14)".  So (5.59) is not a
+dynamical theorem about the truncated flow.  It is an algebraic consequence of
+a postulated interface property, and the right Lean shape is a hypothesis plus
+a derivation.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| The literal coproduct semantics of (5.14) | `Definition57IsLiteralDisjointUnion`, `definition57LiteralDisconnectedUnion` (`Definition57Equation514LiteralUnion.lean`) | Iterated genuine `LabeledMolecule.disjointUnion`, so the realization boundary of `PenroseMolecules.lean` is no longer an arbitrary predicate. Not closed under labeled-molecule isomorphism, deliberately: that would make (5.14) imply full iso-invariance, which is strictly stronger than (5.15). |
+| Faithfulness of that semantics | `Definition57IsLiteralDisjointUnion.ne_nil`, `.lineCount_eq`, `.atomCount_eq`, `definition57IsLiteralDisjointUnion_self`, `definition57IsLiteralDisjointUnion_pair` | Decomposition lists are never empty, and line and atom counts really add. |
+| **Equation (5.59), operator form** | `definition57Equation514_append`, `definition57Equation559`, `definition57Equation559_apply`, `definition57Equation559_literal`, `definition57Equation559_literal_pair` | From (5.14) alone, splitting the decomposition list into discarded singles followed by the retained molecule gives the printed composition. Uses only the concatenation law for ordered composition; no operators are commuted. |
+| (5.14) at the actual component decomposition | `Definition514AmbientPenroseIsComponentComposition` (`Definition514Equation559FromDefinition57.lean`) | The ambient Penrose operator is the ordered composition of the lifted component operators in the paper's singles-first, retained-last order. |
+| **Equation (5.59), product form** | `definition514Equation559_of_ambientPenroseIsComponentComposition`, `definition514LiftedComponentMultiplierProduct_paperComponentOrder`, `definition514Equation559_retained_mul_singles` | Under that hypothesis the ambient Penrose term on a separable input is the retained factor times the `Finset` product of the single-component factors, which is the printed right-hand side of (5.58) and (5.60). |
+
+Everything past the hypothesis was already proved:
+`definition514PaperComposeNormalizedComponentLifts_separableInput` supplies the
+separable-input law for the lifted operators from component support
+disjointness and linearity alone.
+
+Two corrections to earlier readings recorded here.
+
+* `Definition514InternalCollisionLaw` is not open.
+  `definition514GeneralPrescription_internalCollisionLaw`
+  (`Definition514GeneralPrescriptionProjectedCertificate.lean`) proves it with
+  no extra hypothesis, from the general molecule prescription of the last
+  paragraph of Definition 3.17: an enabled target C-atom is incident to its two
+  target lines, the complete O-deletion pulls that incidence back to a source
+  C-atom, and both source lines then lie in one Definition-5.14 slot.
+* The multinomial half of (5.61) is not open either.  Part 4 of the proof of
+  Proposition 5.16, equations (5.64)-(5.69), is carried by
+  `Proposition516Equation565ClassOrbitFactorial.lean`,
+  `Proposition516Equation567MultinomialCancellation.lean`,
+  `Proposition516Equation567LabelAllocationCount.lean`,
+  `Proposition516Equation567ActualLabelAllocationCancellation.lean`,
+  `Proposition516Equation568InfiniteSumReordering.lean`,
+  `Proposition516Equation568ActualInfiniteFactorization.lean` and
+  `Proposition516Equations567To569ClassAverageFactorization.lean`, whose
+  terminal theorem `proposition516Equations567To569_actualClassAverageFactorization`
+  already concludes the retained class series times all single-root class
+  series, under componentwise absolute summability only.  What remains for
+  (5.61) is the class-level bijection between the ambient marked carrier and
+  the independent class-choice carrier, not the combinatorics.
+
+Separately, the all-O normal-form criterion of the canonical branch is
+discharged.  `allODeletionIsoNormalFormCriterion_proved` is unconditional, and
+`ExactPenroseEquation529CanonicalProvedCriterionWiring.lean` now supplies it at
+the four call sites that still carried it as a premise, giving
+`definition510Equation529Canonical_equation515_ofProvedAllODeletionIsoNormalFormCriterion`
+and its unit specialization, the canonical permuted ambient coherence boundary,
+and both endpoint-local docking witness families.
+
+This entry proves no Penrose construction, none of (5.12), (5.13) or (5.15),
+no input separability for a particular physical integrand, and neither (5.58),
+(5.60), (5.61) nor Proposition 5.16.
+
 ## CYCLE 316: the equation-(5.88) candidate frontier loses its recollision condition (2026-09-18)
 
 Locked source: the gluing correspondence following equation (5.88), printed
