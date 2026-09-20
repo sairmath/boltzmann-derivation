@@ -400,6 +400,15 @@ All these axiom audits use only the standard three axioms. Standalone
 integration found one missing import, now added; the integration retry
 PASSED: session 11220, 11628 jobs, exit zero. Its log SHA256 is
 0b11434b7c0e44852bba4b5436542c26943180bbe2d29c02d9951a4982fc1c7c.
-Full ten-stage verification is pending. Printed (4.2), actual
+The complete ten-stage gate PASSED on frozen proof commit
+ad14e8be47dbd4bd65afd06e0d737d308143de40: session 52397, exit zero.
+Counts: 11628 build jobs, 2972 modules, 2973 trust-scanned files, 6248
+internal import edges, 19597 public axiom reports and 21750 blueprint
+declarations. English checks covered 23 documents; links covered 30 files
+and 552 local links. The absent Examples target was explicitly skipped.
+Log SHA256: 9a2606f0a14cd67c9d482531b9e1a934f47843cf6bc08e5804135718aba557c4.
+Only this verification receipt and its source-map summary change after
+the frozen gate; all production proofs and registrations are unchanged.
+Printed (4.2), actual
 (5.12)--(5.15), Lemma 5.9 on its M-prescribed dynamics, weighted
 (5.61)/(5.88), and supported composition (5.92)--(5.94) are not declared closed.

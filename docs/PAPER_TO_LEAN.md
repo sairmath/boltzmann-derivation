@@ -19485,7 +19485,11 @@ component/edge transport and reduction-witness independence. The actual
 root-moving single orbit map, native fA factors (5.91), and unique literal
 initial-forest source index are also proved. No created-core flow
 naturality, arbitrary-data (5.15), or original weighted (5.88) is inferred.
-Strict proof/public-axiom checks pass; full integration is pending.
+Strict proof/public-axiom checks pass. Frozen proof commit
+ad14e8be47dbd4bd65afd06e0d737d308143de40 also passed the full ten-stage
+gate: 11628 jobs, 2972 modules, 19597 public axiom reports and 21750
+blueprint declarations. The worker ledger records the log hash and exact
+remaining source boundaries; this is not chapter-closure certification.
 
 ## Sections 3--5 closure worker: structural classes and nonconstant sums
 
