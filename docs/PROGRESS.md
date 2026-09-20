@@ -1,5 +1,42 @@
 # Progress log
 
+## C669: Original incoming mixed short-time and speed gains (2026-09-20)
+
+C668 completed and actually pushed b2a6020ff1ce15d4e477006487ff39f8c392bfc8,
+tree 8b3642de97b618750eddfdb93886833787e8dc93. Build74.732s/all6strict129.750s and unchanged
+full103.622s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact readback passed.
+Full log 2a25bff1049f4750b50f05473b0236dd6619b275fac297f83675d602b2fc0df5.
+The [source map](INCOMING_O_MIXED_SHORT_SPEED_GAINS_C669.md) translates
+the short-time, scaled-high-speed and small-axis steps in complete
+P9.3(1), printed78--79. Literal fixedF.top0/G.bottom1, both bond slots,
+original D, SAMEQ and original signed clocks are retained. Distinct
+original layers yield one short window of volume ofReal(delta), for all
+real delta. The literal9.22 alternative and small-axis/small-speed branch
+give original time separation and the correct normal/transverse velocity
+constraint from one actual O witness. Native angular integration then
+gives the scaled high-speed estimate with exact kappa placement and the
+piecewise small-axis flux/cylinder coefficients, including full 3+T
+powers. The normal case needs positive dimension; the transverse power
+gain additionally needs d>=2. Arbitrary ENNReal B may be infinite;
+finite truncation and Tonelli use only the derived measurable profile.
+Four modules1718lines4public9private; all current-hash scratch strict0,
+root/independent complete-source/API reviews PASS. No source/contact/
+alignment/profile/AE/L1 assumption is added. Exact import/status-only
+promotion, public declarations once/private excluded, no old proof edits.
+Production78545 completed actual0: build63.077s and all6 actual-path
+strict checks139.099s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA10c917a74295c3495b5aa1b2b687d93f7acceda56c5fa7ad7f60bd0a9eeff1cd.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](INCOMING_O_MIXED_SHORT_SPEED_GAINS_C669_SHA256.txt) and
+[transport](INCOMING_O_MIXED_SHORT_SPEED_GAINS_C669_TRANSPORT.json) pin sources.
+Original support branch assembly, log/signed/RN consumers, exhaustive
+orientation and physical test/Delta correspondence remain separate.
+No every-physical-fiber identity, ambient essential-input trace or full
+P9.3/P9.7/Section6/independent-first-eight closure is asserted. External
+ownership and protected MAIN work-split remain unchanged.
+
 ## C668: Original incoming mixed C-angular source and half-axis gain (2026-09-20)
 
 C667 completed and actually pushed 6da61edb3b33c983afebc7dd838084cbd2b9281e,
