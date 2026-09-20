@@ -1,5 +1,44 @@
 # CC handoff: Boltzmann formalization
 
+## C671: Original boundary density and orientation reductions (2026-09-20)
+
+C670 completed and actually pushed df994b570b77c22f0f1ad4279620d3aef22a8f75,
+tree 5189abca66302c5c5373ccb587e951da5020a279. Build113.860s/all9strict175.280s and unchanged
+full106.026s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact readback passed.
+Full log f2baaec898083fe226096b7e9090f8b3eeefece2ed61c759eb984e3e3c64d1b6.
+The [source map](ORIGINAL_BOUNDARY_ORIENTATION_C671.md) follows complete
+P9.3(1), printed78--79, and Definition8.11/Figure15, printed71.
+Six modules973lines8public7private prove original all-bottom nonnegative
+boundary density, signed original O/C RN gains, exact incoming O/O
+presentation reorientation, original regular O bond-slot restrictions,
+the complete original fixed carrier of an actual whole33 molecule, and
+the exclusion of opposed C/C fixed orientations from actual whole33A.
+All-bottom signed gains derive actual fiber L1 before positive-minus-negative
+RN decomposition. Original thresholds, Q, signed clocks, D, fixed flags,
+labels and epsilon normalization are unchanged; p+2 O/p+3 C remain exact.
+The incoming O/O proof uses equality of the original scheduled joint law
+under presentation choices, not a reversal or equality at every fiber.
+The whole33 structural theorem derives the two distinct original fixed
+labels and their exact carrier without a fixed_shape hypothesis or
+excluding isolated empty edges. The whole33A proof uses the actual
+auxiliary cut and specializes cut-side persistence only at C-atoms.
+All six current-hash scratch strict checks completed actual0; complete
+root/independent source/API reviews passed. Proof elaboration repairs
+only resolve finite-index instances, explicit unfolding and specialized
+constructor goals; no theorem statement was weakened.
+Production82630 completed actual0: build57.04s and all8 actual-path
+strict checks129.67s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAf3ff82e3b813387bfaae43ea49bde05c4bfe10604f95d959242d6941bbaf25ea.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_BOUNDARY_ORIENTATION_C671_SHA256.txt) and
+[transport](ORIGINAL_BOUNDARY_ORIENTATION_C671_TRANSPORT.json) pin sources.
+Exhaustive original presentation selection, unique-bond derivation and
+empty-component treatment, physical test/Delta identification, fullP9.3/
+P9.7 and Section6 remain separate. No independent-first-eight closure.
+External ownership and protected MAIN work-split remain unchanged.
+
 ## C670: Original incoming mixed signed logarithmic density gain (2026-09-20)
 
 C669 completed and actually pushed 43c3e54eafff3a3cfd0084d1e1b9441266a04b32,
