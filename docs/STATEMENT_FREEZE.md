@@ -1,5 +1,45 @@
 # Statement review and freeze ledger
 
+## C670: Original incoming mixed signed logarithmic density gain (2026-09-20)
+
+C669 completed and actually pushed 43c3e54eafff3a3cfd0084d1e1b9441266a04b32,
+tree ae661af467b5f0eb7182b3e607301ac4c26628ed. Build63.077s/all6strict139.099s and unchanged
+full106.124s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact readback passed.
+Full log de289f1b33fc0d726e03a3e5cb4e02d23249b3bcdf84256f23a2580b13301657.
+The [source map](INCOMING_O_MIXED_SIGNED_LOG_GAIN_C670.md) follows complete
+P9.3(1), printed78--79 and the fixed-constant convention on printed14.
+Original fixedF.top0/G.bottom1, F=C/G=O, both literal bond slots, complete
+Q, original D/clocks and epsilon normalization are retained. The native
+free-phase volume.bind actual backward source is explicitly constructed.
+The original9.22 branches and distinct-original-layer case are assembled
+using a measurable original-clock partition and one short window, retaining
+the distinct normal/transverse coefficients. Finite absolute coefficients
+give genuine source L1 before signed Fubini. In the source/log/RN endpoints,
+both fixed endpoint speeds are derived from same-Q actual support. The pure
+numerical lemma retains explicit speed bounds, discharged there. One d/ellHi/tau-only
+epsilon threshold precedes slot/upsilon/fixed/Cstar/Q/B; the exact p+3
+logarithmic bound has coefficient one, and finite-B scaling includes B=0.
+Independently defined positive/negative original scheduled-joint ALL-fixed
+RN derivatives agree native-volume AE with the actual signed functional
+and satisfy its output essential bound, without global boundary L1 or
+finite marginal mass. Input Q boundedness remains pointwise.
+Seven modules1496lines7public2private; all current-hash scratch strict0,
+root/independent complete-source/API reviews PASS. Only a redundant
+unchanged-goal tactic was removed after warningAsError; statements unchanged.
+Exact import/status-only promotion, publics once/private excluded.
+Production92240 completed actual0: build113.86s and all9 actual-path
+strict checks175.28s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA9e7628bb41d7e4156eb1fdb8e09450afb580d830edda6becaa432f17948b3bd5.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](INCOMING_O_MIXED_SIGNED_LOG_GAIN_C670_SHA256.txt) and
+[transport](INCOMING_O_MIXED_SIGNED_LOG_GAIN_C670_TRANSPORT.json) pin sources.
+Exhaustive orientation/atom-kind coverage, physical test/Delta correspondence,
+fullP9.3/P9.7 and Section6 remain separate. No every-physical-fiber identity,
+ambient essential-input trace or independent-first-eight closure is asserted.
+External ownership and protected MAIN work-split remain unchanged.
+
 ## C669: Original incoming mixed short-time and speed gains (2026-09-20)
 
 C668 completed and actually pushed b2a6020ff1ce15d4e477006487ff39f8c392bfc8,
