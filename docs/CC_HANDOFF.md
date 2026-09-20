@@ -1,5 +1,40 @@
 # CC handoff: Boltzmann formalization
 
+## C682: Original opposed C/C joint two-surface source (2026-09-20)
+
+C681 completed and actually pushed 660afb2f32f701f3afcaf3a69468c7300e7189cb,
+tree d5ebd8580097a072578a40631e3953d37792a2d1. Build90.809s/all9strict175.929s and unchanged
+full104.523s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log 1f90e7cb2be2182c8db3168d09d7de10b875a977d68bc9c5cf6097fea5a2a935.
+The [source map](OPPOSED_CC_ORIGINAL_JOINT_SURFACE_C682.md) follows original
+P9.3(2) Case1, printed79--80, (9.30)--(9.33).
+Six modules780lines10public1private derive the original scheduled joint
+source identity with native three-top volume and two actual reverse C
+kernels. The second anchor is the first actual bottom-first phase.
+Both complete original pairs, all raw labels, signed clocks and the SAME
+arbitrary measurable nonnegative test are retained. Actual kernel/profile
+measurability and native Tonelli give two independently constructed
+contact surfaces; their source law is proved rather than assumed.
+Local angular expansion preserves native partner/time, unnormalized sphere,
+the exact positive flux and one epsilon^(d-1) factor, even for infinite tests.
+All six current-hash scratch strict checks actual0; full source/API review
+PASS. Exact import/status-only promotion; all10public registered once,
+the one private proof helper excluded. No existing proof source changes.
+Production14608 completed actual0: build83.088s and all8 actual-path
+strict checks156.534s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAef24a4c807bbd9ec364e974889f4b4c0ef79a6f2a2b1372e58449d3e200d339f.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OPPOSED_CC_ORIGINAL_JOINT_SURFACE_C682_SHA256.txt) and
+[transport](OPPOSED_CC_ORIGINAL_JOINT_SURFACE_C682_TRANSPORT.json) pin sources.
+This is the unconditioned whole joint law, not every prescribed fixed fiber.
+Original fixed flags are unchanged, not retagged to reuse an O premise.
+Two-output/perpendicular substitution, native mixed-fixed boundary density
+and remaining profile/time exchanges remain separate. No unrestricted
+Delta, full P9.3/P9.7/Section6 or independent first-eight closure.
+External ownership/protected MAIN unchanged.
+
 ## C681: Native actual positive-flux output disintegration (2026-09-20)
 
 C680 completed and actually pushed 4153750e30ff8032f38f0a16da858a512ecc006c,

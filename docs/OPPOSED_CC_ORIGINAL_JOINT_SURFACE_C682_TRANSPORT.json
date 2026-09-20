@@ -1,0 +1,220 @@
+{
+  "base": "660afb2f32f701f3afcaf3a69468c7300e7189cb",
+  "inventory": {
+    "modules": 6,
+    "publics": 10,
+    "privates": 1,
+    "lines": 780
+  },
+  "transform": "Exact scratch import/status-only promotion. Locked P9.3(2) Case1 (9.30)--(9.33): original scheduled regular joint source equals native original top-triple volume and two actual dependent reverse C kernels. The literal unique bond is F.bottom0=G.top0, with unchanged original fixed flags, signed clocks and SAME complete raw-state test. Derived measurable original terminal decoder and actual kernel profiles justify native Tonelli. Two independently constructed genuine contact surfaces retain the actual F.bottom-first phase as G anchor, never an independent second contact. Joint surface-profile measurability is derived from the anchor-independent native base and actual flux. A separate local angular identity retains native velocity/time volumes, unnormalized sphere and epsilon^(d-1), without reversing time or velocity. No supplied source, alignment, contact, measurable-profile, finite-test or L1 premise. No every-fixed mixed conditional law, two-output/perpendicular substitution, remaining integral/profile exchange, unrestricted physicalDelta, or fullP9.3/P9.7/Section6 closure.",
+  "sources": [
+    {
+      "source": "tmp/C1195OpposedCCJointPairSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OpposedCCJointPairSource.lean",
+      "source_sha256": "a801acfeb85e1bba650b2c88358188465b585eba7c5c9a5c63b98c5b23acb5dd",
+      "sha256": "280f7bdd63a66bef4ec859e1b8c34db09a64bb16f92d857f1cbdb7ccab67535f",
+      "lines": 246,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OpposedCCJointPairSource.terminalPairDecoder",
+          "Boltzmann.Molecule.OpposedCCJointPairSource.measurable_terminalPairDecoder",
+          "Boltzmann.Molecule.OpposedCCJointPairSource.lintegral_joint_eq_three_top_two_reverse"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1195OpposedCCJointPairSource.lean",
+        "source_sha256": "a801acfeb85e1bba650b2c88358188465b585eba7c5c9a5c63b98c5b23acb5dd",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1195OpposedCCJointPairSource.olean",
+          "tmp/C1195OpposedCCJointPairSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.306,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c682-pair-angular-second/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1196ContactSurfaceProfileMeasurable.lean",
+      "target": "Boltzmann/Molecule/Definition73ContactSurfaceProfileMeasurable.lean",
+      "source_sha256": "59ca9b92b1fb4fe42eefb3bc7cb1071743dd4c94e04bedf9c25257a10542db46",
+      "sha256": "326978955a165ce9c0f4681de34bce7187d1a04d4fe7ee50ac0385820cc34946",
+      "lines": 103,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ContactSurfaceProfileMeasurable.lintegral_surface_profile_eq_base",
+          "Boltzmann.Molecule.ContactSurfaceProfileMeasurable.measurable_surface_profile"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ContactSurfaceProfileMeasurable.measurable_slotSurfaceDecoder_joint"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1196ContactSurfaceProfileMeasurable.lean",
+        "source_sha256": "59ca9b92b1fb4fe42eefb3bc7cb1071743dd4c94e04bedf9c25257a10542db46",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1196ContactSurfaceProfileMeasurable.olean",
+          "tmp/C1196ContactSurfaceProfileMeasurable.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.099,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c682-dependent-surface-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1197SerialTwoContactSurface.lean",
+      "target": "Boltzmann/Molecule/Definition73SerialTwoContactSurface.lean",
+      "source_sha256": "d5b205129a188bba4cfad8816b1b738302c96933f30b3930c9d6bbf047f3d2f5",
+      "sha256": "2b25071a279ab3d6c9289e5d8ab5e509a7526830944682740b294de1785c23e2",
+      "lines": 78,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SerialTwoContactSurface.lintegral_two_reverse_contacts_eq_surfaces"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1197SerialTwoContactSurface.lean",
+        "source_sha256": "d5b205129a188bba4cfad8816b1b738302c96933f30b3930c9d6bbf047f3d2f5",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1197SerialTwoContactSurface.olean",
+          "tmp/C1197SerialTwoContactSurface.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.105,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c682-dependent-surface-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1198SerialTwoContactTopOrder.lean",
+      "target": "Boltzmann/Molecule/Definition73SerialTwoContactTopOrder.lean",
+      "source_sha256": "328f8d51b8e474959074778ca510cdb6e7a7973704db7442860d45c507c03264",
+      "sha256": "57a1fdd063d251465d89379721e02feafb6801390e6e2d59097a537364010414",
+      "lines": 100,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SerialTwoContactTopOrder.lintegral_top_order_two_reverse_contacts_eq_surfaces"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1198SerialTwoContactTopOrder.lean",
+        "source_sha256": "328f8d51b8e474959074778ca510cdb6e7a7973704db7442860d45c507c03264",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1198SerialTwoContactTopOrder.olean",
+          "tmp/C1198SerialTwoContactTopOrder.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.148,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c682-top-angular-third/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1199NativeContactSurfaceAngular.lean",
+      "target": "Boltzmann/Molecule/Definition73NativeContactSurfaceAngular.lean",
+      "source_sha256": "efa6830a09c481c1242f78d4ba557fa42427cf2d87c7568f2652947d45f036d7",
+      "sha256": "0729f73863d9dbd522d1adce922aee6068683854671edfc0aa06e6f227310f0b",
+      "lines": 111,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeContactSurfaceAngular.reverseSurfaceFlux_unitRadius",
+          "Boltzmann.Molecule.NativeContactSurfaceAngular.lintegral_surfaceParameterMeasure_eq_angular"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1199NativeContactSurfaceAngular.lean",
+        "source_sha256": "efa6830a09c481c1242f78d4ba557fa42427cf2d87c7568f2652947d45f036d7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1199NativeContactSurfaceAngular.olean",
+          "tmp/C1199NativeContactSurfaceAngular.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.447,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c682-top-angular-third/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1200OpposedCCJointSurface.lean",
+      "target": "Boltzmann/Molecule/Definition93OpposedCCJointSurface.lean",
+      "source_sha256": "66120042215fdb056b2f5595a6d16b4b5845aa51b94868f10ab9659fd15230c2",
+      "sha256": "5c73e308651fe554ac96b2d9630bdf2d4013e1261b4c27fd5892277aea39713e",
+      "lines": 142,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OpposedCCJointSurface.lintegral_joint_eq_two_surfaces"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1200OpposedCCJointSurface.lean",
+        "source_sha256": "66120042215fdb056b2f5595a6d16b4b5845aa51b94868f10ab9659fd15230c2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1200OpposedCCJointSurface.olean",
+          "tmp/C1200OpposedCCJointSurface.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.957,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c682-original-joint-surface-final/results.json"
+      }
+    }
+  ]
+}
