@@ -1,5 +1,38 @@
 # Statement review and freeze ledger
 
+## C696: Native compact-annular equator reciprocity (2026-09-20)
+
+C695 completed and actually pushed 7e61d832d076c3fbf0302e611673597f96c2cf00,
+treef9810e94a7eb04f63e217daa015e793a288aff4c. Production93022actual0:
+build96.493s/all9strict136.567s. Finalfull53843actual0/124.734s,
+log032ccf0b5641341fcf282a974c3d5d73a16e2e2943625dfbd5e5f7cb329b78cd.
+Rootfinal18177/indfinal8c7abc PASS; guardedfinalizer74676actual0 confirms
+sairmath identity, safe MAIN fast-forward, ordinary push and exact readback.
+
+C696 proves the native equator identity for SAME continuous compact
+paired tests vanishing near zero velocity. Genuine positive-offset
+incidence and perpendicular Haar dilation are combined with two derived
+dominated limits. Fixed-profile bounds, compact velocity support,
+sphere mass transport and actual native ball bounds are proved, not
+assumed. HeightChart at zero is the literal embedded equator normal.
+The d=2 negative height exponent and genuine S0 measure remain intact.
+
+Five modules707lines6public1private; exact import/status-only promotion,
+15paths/4561imports31535blueprint29383audit. All five current scratch
+strict checks actual0; source/API, receipts and helper reviews passed.
+Details and exact hashes: [C696 source map](NATIVE_ANNULAR_EQUATOR_C696.md).
+
+Production94003 completed actual0: build94.034s and all7 actual-path
+strict checks125.841s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA6d86bd3cd35166723c56b9618d069f76fe88f6ff1b3d8396aa223afa398fc0c8.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Arbitrary-measurable incidence equality, physical prescribed boundary,
+Case3 Jacobian, fullP9.3/P9.7/Section6/Delta remain. No first-eight closure.
+Future actual measure/zero-extension drafts remain ignored and excluded.
+External Sections3--5/12--15/newBFK/Fable and protected MAIN are unchanged.
+
 ## C695: Original nonserial C/C source and partner-output coordinates (2026-09-20)
 
 C694 completed and actually pushed 95b2ea925beacf51df098ed5085702fe8edad9d3,
