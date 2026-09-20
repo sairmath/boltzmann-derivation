@@ -1,0 +1,115 @@
+{
+  "base": "b64cb8b96fe6804fe725bb1c171da37d1cd1375d",
+  "inventory": {
+    "modules": 3,
+    "publics": 4,
+    "privates": 0,
+    "lines": 335
+  },
+  "transform": "Exact scratch import/status-only promotion. Open-domain continuity, MemLp and native full support eliminate an open null violation set, giving a POINTWISE bound for the literal sharp indicator by its OWN ambient lpNorm before singular-source evaluation. Compact continuity derives MemLp. The literal original star/time times ALL-fixed carrier supplies full support, and existing scalar-one chart identifies its input norm with original all-edge/time ambient volume. Actual whole33A signed native gain consumes the proved bound on SAME sharpQ, with original fixed-port quantifier order, velocity support, layer-difference OR (9.22) separation, real exponents, uniform threshold, original source/RN output and epsilon normalization unchanged. Time-domain support is derived from nonzero literal indicator. No independent B/MemLp/source law/trace or AC premise at actual endpoint. Continuous compact sharp-input subclass only, not arbitrary measurable ambient-AE representatives, other physical indicators, noncompact Q, every fixed fiber, unrestricted physical Delta or full P9.3/P9.7/Section6 closure.",
+  "sources": [
+    {
+      "source": "tmp/C1175OpenSharpDomainAmbientNorm.lean",
+      "target": "Boltzmann/Molecule/Definition73OpenSharpDomainAmbientNorm.lean",
+      "source_sha256": "7123024fe8bfac05f96904cd3c15425e2a9314b33ae0a5c4acb2f1c31df55e10",
+      "sha256": "eebb976fed4755c0f077b16b7a26b75d9703e58488a0c6e03261e2b16dc3f5d0",
+      "lines": 81,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OpenSharpDomainAmbientNorm.indicator_abs_le_lpNorm",
+          "Boltzmann.Molecule.OpenSharpDomainAmbientNorm.memLp_and_indicator_abs_le_lpNorm_of_compact"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1175OpenSharpDomainAmbientNorm.lean",
+        "source_sha256": "7123024fe8bfac05f96904cd3c15425e2a9314b33ae0a5c4acb2f1c31df55e10",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1175OpenSharpDomainAmbientNorm.olean",
+          "tmp/C1175OpenSharpDomainAmbientNorm.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 5.355,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c677-sharp-ambient-norm-initial/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1176OriginalSharpDomainAmbientNorm.lean",
+      "target": "Boltzmann/Molecule/Definition73OriginalSharpDomainAmbientNorm.lean",
+      "source_sha256": "e43fde23fdf113f4be8871691834f72fd8c12f743856415ac0f47a8579b744e3",
+      "sha256": "d9f0e78bef28abbc64c69362481d8d464842c1482dfcfd76578fcb09d698daa8",
+      "lines": 123,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalSharpDomainAmbientNorm.memLp_pointwise_bound_and_raw_norm_eq"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1176OriginalSharpDomainAmbientNorm.lean",
+        "source_sha256": "e43fde23fdf113f4be8871691834f72fd8c12f743856415ac0f47a8579b744e3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1176OriginalSharpDomainAmbientNorm.olean",
+          "tmp/C1176OriginalSharpDomainAmbientNorm.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.14,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c677-sharp-ambient-norm-third/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1177ActualThirtyThreeASharpAmbientGain.lean",
+      "target": "Boltzmann/Estimates/Definition93ActualThirtyThreeASharpAmbientGain.lean",
+      "source_sha256": "96dca27e4687b2819a9e57ac0708e2e73ccef4c9330500c1d060ca8795b5ee4d",
+      "sha256": "f33dee365723be63b4c8dcc7e78f90ac0822121229f6cc9e40de0bc459db84a6",
+      "lines": 131,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualThirtyThreeASharpAmbientGain.exists_original_fixed_ports_sharp_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1177ActualThirtyThreeASharpAmbientGain.lean",
+        "source_sha256": "96dca27e4687b2819a9e57ac0708e2e73ccef4c9330500c1d060ca8795b5ee4d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1177ActualThirtyThreeASharpAmbientGain.olean",
+          "tmp/C1177ActualThirtyThreeASharpAmbientGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.789,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c677-sharp-ambient-norm-third/results.json"
+      }
+    }
+  ]
+}
