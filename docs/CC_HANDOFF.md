@@ -1,5 +1,44 @@
 # CC handoff: Boltzmann formalization
 
+## C661: Original two-top O source and signed case gains (2026-09-20)
+
+C660 completed and actually pushed b6f5195efa3944a8b77fa0ee8009b85b632e8fdb,
+tree ce698f3de2f5a61a67c9c5d4c55706a0effa41c5. Build68.270s/all4strict95.321s and
+unchanged full131.704s all actual0;
+root/independent final QA, safe MAIN FF/sairmath push/readback passed.
+Full log a562f1f9cc9f9734cc02638e63182709caef81340ba53bbc98150dba0038c8b9.
+The [source map](ORIGINAL_TWO_TOP_O_GAINS_C661.md) follows the complete
+P9.3(1) proof, printed78--79, including literal9.22 and9.26--9.29.
+Original fixedF.top0/G.top1, unique bondF.bottom1=G.top0, F=O/Gany,
+same raw Q/decoder, signed clocks/D and epsilon normalization remain.
+The actual O angular source uses the unreflected F clock. One actual
+G-fiber witness supplies original support/readbacks/contact before the
+short-window, half-axis, general-kappa high-speed and small-axis gains.
+Native sphere/ball/flux/layer factors and full3+T are retained. Tonelli
+uses the measurable actual weighted profile, not a measurable existential
+contact event; finite truncation also permits an arbitrary ENNReal B.
+Global fixedspeed splitting and a measurable original raw-axis partition
+prove the9.22 bound. Distinct original layers use one short clock window,
+without factor two. Finite real bounded tests with original D/F.top1-speed
+support and distinct layers OR literal9.22 have actual raw-source L1
+proved before the signed normalized integral bound. No added contact,
+source identity, branch-case, fixed-speed, ambient-AE or L1 premise.
+Seven modules2685lines7public11private; all current scratch strict0 and
+complete root/independent source/API/paper reviews PASS. Exact import/
+status-only promotion, every public registered once, old modules untouched.
+Production29875 completed actual0: build120.592s and all9 actual-path
+strict checks194.502s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA7dec02b9376627fab87724cc0fac95a923a13ac29e079d4b726ae62f010e88d6.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_TOP_O_GAINS_C661_SHA256.txt) and
+[transport](ORIGINAL_TWO_TOP_O_GAINS_C661_TRANSPORT.json) pin sources.
+The O uniform logarithmic/RN extension is still separate. Pointwise test
+bounds are not ambient essential-input trace bounds. Physical sources,
+events, unrestricted Delta, other configurations, fullP9.3/P9.7 and
+Section6 remain; no independent first-eight closure. Sections3--5/12--15,
+newBFK/counting, old gates and protected MAIN remain unchanged.
+
 ## C660: Original two-top boundary density and signed RN gain (2026-09-19)
 
 C659 completed and actually pushed e94791319af282832619aa25863ab08c3e0ce4da,
