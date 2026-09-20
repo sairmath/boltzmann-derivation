@@ -1,5 +1,37 @@
 # Statement review and freeze ledger
 
+## C644: Original outgoing source and fixed-boundary transport (2026-09-19)
+
+C643 completed/pushed3b2e6eb3, tree266f4db0af162eee9106c7541c515d95853af55c,
+build101.376s/all8strict176.478s/unchanged full124.227s all actual0;
+root/independent QA and safeFF/sairmath ordinary push/readback passed.
+Full log a46f81c34fdd2abb679fa5494ffd9ebab8c9c5cbf1a231eaed2561374919b6d8.
+The [source map](OUTGOING_ORIGINAL_SOURCE_C644.md) follows Definition7.3(4)
+and P9.3(1), printed64--65/78--79: explicit F.top(slot)=G.bottom0,
+original fixed F.bottom0/G.bottom1. Exact bottom carriers/native scalar-one
+free-phase chart and forced F-then-G schedule give the actual original
+two-forward-contact source, retaining SAME Q, all labels, signed clocks,
+C/O and native measures. Double-update readers and one actual G witness
+derive original support/time/contact. Bounded original raw-atom fibers
+have genuine L1 and coefficient-one bound, not original-factor one.
+Native ALL-fixed joint-test disintegration and actual free-output fixed
+singleton are proved, not assumed. Nine modules1377L22public7private;
+all current-hash scratch strict and root/independent full-source reviews PASS.
+Failed kernel-expansion/native-instance elaboration receipts retained;
+generic opaque composition and exact enumeration equality repair proofs
+without weakened statements or final diagnostic budget overrides.
+Production50052 completed actual0: build103.363s and all11 actual-path
+strict checks210.421s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA79d0686aefc7279a2595ef786863f9549b1d35b1be6d7ef4a8200d3a4c15cde8.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OUTGOING_ORIGINAL_SOURCE_C644_SHA256.txt) and
+[transport](OUTGOING_ORIGINAL_SOURCE_C644_TRANSPORT.json) retain exact promotion.
+Actual free-F/original-state lift and outgoing gain consumer remain next;
+other orientations/cases/physical indicators and full P9.3/P9.7/Section6
+remain open. No independent first-eight closure or ambient-AE transfer.
+External ownership and protected main remain unchanged.
+
 ## C643: Original different-layer gain and both paper alternatives (2026-09-19)
 
 C642 completed/pushed2c8bdcbe after build66.007s/all6strict134.735s,

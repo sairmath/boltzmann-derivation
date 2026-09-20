@@ -1,0 +1,334 @@
+{
+  "base": "3b2e6eb35328a9d5760a6996595fba0e3a13cf42",
+  "inventory": {
+    "modules": 9,
+    "publics": 22,
+    "privates": 7,
+    "lines": 1377
+  },
+  "transform": "Exact scratch import/status promotion with unchanged proofs and namespaces. Original outgoing F.top(slot)=G.bottom0, fixed F.bottom0/G.bottom1: derive bottom carriers and native scalar-one singleton chart, actual F-then-G schedule and source, literal double-update readers, original raw G fiber L1/bound, same-Q contact witness, native ALL-fixed joint-test disintegration, and actual free-output fixed-end singleton. No source/fiber/contact/alignment premise, no normalization change. Other orientations, downstream outgoing gain, physical indicators and full P9.3/P9.7/Section6 remain open.",
+  "sources": [
+    {
+      "source": "tmp/C1005OutgoingTwoAtomBottomCarriers.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingTwoAtomBottomCarriers.lean",
+      "source_sha256": "8e0e83691a90ce8691912788af5da0bc279b38cefff176f27233ee4f6024cbe4",
+      "sha256": "ff021e5d84ac019bb92d8e76a2508ed5c12a45c8964636be308a5dab513a3d6a",
+      "lines": 244,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingTwoAtomBottomCarriers.fixedEnd_isBottomEnd",
+          "Boltzmann.Molecule.OutgoingTwoAtomBottomCarriers.bottom_end_iff",
+          "Boltzmann.Molecule.OutgoingTwoAtomBottomCarriers.nonfixed_bottom_iff",
+          "Boltzmann.Molecule.OutgoingTwoAtomBottomCarriers.complementBottomEdge",
+          "Boltzmann.Molecule.OutgoingTwoAtomBottomCarriers.complementBottomUnique",
+          "Boltzmann.Molecule.OutgoingTwoAtomBottomCarriers.complementBottomPhaseChart",
+          "Boltzmann.Molecule.OutgoingTwoAtomBottomCarriers.complementBottomPhaseChart_apply",
+          "Boltzmann.Molecule.OutgoingTwoAtomBottomCarriers.complementBottomPhaseChart_symm_apply",
+          "Boltzmann.Molecule.OutgoingTwoAtomBottomCarriers.measurePreserving_complementBottomPhaseChart"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OutgoingTwoAtomBottomCarriers.bottom_edges_ne_of_atoms_ne",
+          "Boltzmann.Molecule.OutgoingTwoAtomBottomCarriers.bottom_slot_isBottomEnd_of_nonbond"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1005OutgoingTwoAtomBottomCarriers.lean",
+        "source_sha256": "8e0e83691a90ce8691912788af5da0bc279b38cefff176f27233ee4f6024cbe4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1005OutgoingTwoAtomBottomCarriers.olean",
+          "tmp/C1005OutgoingTwoAtomBottomCarriers.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.346,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c644-outgoing-carriers-readback-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1006OutgoingTwoAtomSchedule.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingTwoAtomSchedule.lean",
+      "source_sha256": "bedaf26e8a4a706ed60beb7e9649d6e2617317736e7e37b7ac8288d75a3992a5",
+      "sha256": "f89f0471c44597a7ac949a6e7c1537cf6c560584d73a1c38991864335c7ff21a",
+      "lines": 88,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingTwoAtomSchedule.schedule_indices_and_atoms",
+          "Boltzmann.Molecule.OutgoingTwoAtomSchedule.schedule_list_eq"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1006OutgoingTwoAtomSchedule.lean",
+        "source_sha256": "bedaf26e8a4a706ed60beb7e9649d6e2617317736e7e37b7ac8288d75a3992a5",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1006OutgoingTwoAtomSchedule.olean",
+          "tmp/C1006OutgoingTwoAtomSchedule.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.206,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c644-outgoing-schedule-source-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1007OutgoingTwoAtomForwardSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingTwoAtomForwardSource.lean",
+      "source_sha256": "cf38d4dc35d7ba76dc8cc44ad8eebef8081978a1893c906931dbae71722b087f",
+      "sha256": "676de04ccf40256bc93c0119777aa2136ac117ee4f08d00618fc6d29e1e16b6f",
+      "lines": 178,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingTwoAtomForwardSource.lintegral_rawBottomBoundaryKernel_two_forward",
+          "Boltzmann.Molecule.OutgoingTwoAtomForwardSource.lintegral_retainedFixedBottomKernel_two_forward"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OutgoingTwoAtomForwardSource.forward_two",
+          "Boltzmann.Molecule.OutgoingTwoAtomForwardSource.rawBottom_two",
+          "Boltzmann.Molecule.OutgoingTwoAtomForwardSource.lintegral_rawAtom_local"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1007OutgoingTwoAtomForwardSource.lean",
+        "source_sha256": "cf38d4dc35d7ba76dc8cc44ad8eebef8081978a1893c906931dbae71722b087f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1007OutgoingTwoAtomForwardSource.olean",
+          "tmp/C1007OutgoingTwoAtomForwardSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 13.263,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c644-final-source-witness-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1008OutgoingTwoAtomDoubleUpdateReadback.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingTwoAtomDoubleUpdateReadback.lean",
+      "source_sha256": "3609344c84bf35a3f1b8475e0a31aee1c34d703d4ffc301534c67e0d302c85c4",
+      "sha256": "bf65ef9477dd5ce1d7c0d2e81ec2a1d5e630e9522f77133b10a082f41593d0b8",
+      "lines": 142,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingTwoAtomDoubleUpdateReadback.double_update_readbacks"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1008OutgoingTwoAtomDoubleUpdateReadback.lean",
+        "source_sha256": "3609344c84bf35a3f1b8475e0a31aee1c34d703d4ffc301534c67e0d302c85c4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1008OutgoingTwoAtomDoubleUpdateReadback.olean",
+          "tmp/C1008OutgoingTwoAtomDoubleUpdateReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.473,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c644-outgoing-carriers-readback-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1009OutgoingOriginalSingletonSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOriginalSingletonSource.lean",
+      "source_sha256": "af9b3042b96c887c51bbdbe1886a86538f721bf204f794757160ad11e26ea4b8",
+      "sha256": "e28e890b81385e1c15223d78f01eb760feefd981f0cb6939911a0a4c0afbc1fd",
+      "lines": 179,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalSingletonSource.lintegral_retainedFixedBottomKernel_eq_two_local"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1009OutgoingOriginalSingletonSource.lean",
+        "source_sha256": "af9b3042b96c887c51bbdbe1886a86538f721bf204f794757160ad11e26ea4b8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1009OutgoingOriginalSingletonSource.olean",
+          "tmp/C1009OutgoingOriginalSingletonSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.142,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c644-final-native-transport-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1011OriginalRawAtomFiberBound.lean",
+      "target": "Boltzmann/Molecule/Definition73OriginalRawAtomFiberBound.lean",
+      "source_sha256": "96053a190723ff62590ea61c45e043c41dcc579e4f415757375806576cc34634",
+      "sha256": "21ad351bfcc4eb8d56a3b26b1ad9b7176136bbba0c2b5ef9c656673fc0b158f5",
+      "lines": 80,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalRawAtomFiberBound.integrable_and_abs_integral_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1011OriginalRawAtomFiberBound.lean",
+        "source_sha256": "96053a190723ff62590ea61c45e043c41dcc579e4f415757375806576cc34634",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1011OriginalRawAtomFiberBound.olean",
+          "tmp/C1011OriginalRawAtomFiberBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.159,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c644-original-fiber-witness-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1012OutgoingOriginalContactWitness.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOriginalContactWitness.lean",
+      "source_sha256": "1717a514211f1e521e5ce0da9a0f83cf9bebfbe17d4aaa5ef966785ffe580f67",
+      "sha256": "6558c818fbecd87297203bcafbbb0f9edbf240030580d53194440d40823efe96",
+      "lines": 169,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalContactWitness.exists_original_contact_witness_of_inner_integral_ne_zero"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OutgoingOriginalContactWitness.exists_local_output_of_lintegral_ne_zero"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1012OutgoingOriginalContactWitness.lean",
+        "source_sha256": "1717a514211f1e521e5ce0da9a0f83cf9bebfbe17d4aaa5ef966785ffe580f67",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1012OutgoingOriginalContactWitness.olean",
+          "tmp/C1012OutgoingOriginalContactWitness.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.116,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c644-final-native-transport-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1013OutgoingOriginalFixedBottomVolume.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOriginalFixedBottomVolume.lean",
+      "source_sha256": "27155a1d6da3c189ab019785240a85b771a18c85a69ff0aa75d10a04dc0971a9",
+      "sha256": "38e00abbd3142771b8e6d873ed3f2e5af744d498a36be7c5c2851b97c85b3d5c",
+      "lines": 151,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalFixedBottomVolume.fixedBottomChart",
+          "Boltzmann.Molecule.OutgoingOriginalFixedBottomVolume.fixedBottomChart_apply",
+          "Boltzmann.Molecule.OutgoingOriginalFixedBottomVolume.measurePreserving_fixedBottomChart",
+          "Boltzmann.Molecule.OutgoingOriginalFixedBottomVolume.lintegral_joint_allFixed_retainedBottom_test"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OutgoingOriginalFixedBottomVolume.fixedBottomEdgeEquiv"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1013OutgoingOriginalFixedBottomVolume.lean",
+        "source_sha256": "27155a1d6da3c189ab019785240a85b771a18c85a69ff0aa75d10a04dc0971a9",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1013OutgoingOriginalFixedBottomVolume.olean",
+          "tmp/C1013OutgoingOriginalFixedBottomVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.239,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c644-final-native-transport-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1014OutgoingActualFreeFixedEnd.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingActualFreeFixedEnd.lean",
+      "source_sha256": "b3cf50c7d11b208a15f01a8801bf282bc86f782a3f9aa11a20eb6e8ae575b120",
+      "sha256": "259fe30187d584fc4f5ea31318dd60656df8b1c58c782258dcfda9b7e28b59b6",
+      "lines": 146,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingActualFreeFixedEnd.free_output_fixed_iff_bottom_zero"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1014OutgoingActualFreeFixedEnd.lean",
+        "source_sha256": "b3cf50c7d11b208a15f01a8801bf282bc86f782a3f9aa11a20eb6e8ae575b120",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1014OutgoingActualFreeFixedEnd.olean",
+          "tmp/C1014OutgoingActualFreeFixedEnd.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.282,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c644-final-native-transport-scratch/results.json"
+      }
+    }
+  ]
+}
