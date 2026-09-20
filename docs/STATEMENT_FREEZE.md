@@ -1,5 +1,39 @@
 # Statement review and freeze ledger
 
+## C687: Actual opposed C/C signed logarithmic gain (2026-09-20)
+
+C686 completed and actually pushed 9d45fb7be94901060b25fcbd494ac9b213752819,
+tree 31dfc8cf7f2df295414514c69357a0c70277abd0. Build94.816s/all8strict163.966s and unchanged
+full112.429s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log e5003584b7ce19cdb46f76b3f858cecffea3bd8784be67e518c13d708b3a5f62.
+The [source map](OPPOSED_CC_SIGNED_LOG_GAIN_C687.md) continues original
+P9.3(2) Case1, printed79--80 after (9.34), and Definition7.3(4).
+Five modules765lines5public0private derive the exact logarithmic coefficient
+2*(d-1)*Cstar+1, actual original absolute-weight marginal domination,
+signed boundary-test integrability/gain and coefficient-one signed RN
+essential bound. Cstar remains real; the small-epsilon threshold is fixed
+before the exponents and Q. Boundary L1 suffices: no global source Q-L1,
+finite weighted mass, supplied source identity or density bound is assumed.
+The literal canonical common-scale compact profile integrals converge to
+the SAME normalized actual signed source pairing with that bound.
+Original F.top0/G.bottom0 labels, F.bottom0=G.top0 bond, original support,
+signed clocks, schedule and epsilon prefactor are retained throughout.
+All5 current-hash scratch strict checks actual0; full source/API reviews PASS.
+Exact import/status-only promotion; all5public registered once,0private.
+Production72179 completed actual0: build84.629s and all7 actual-path
+strict checks143.614s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA7d042283282c2acccc0c1ba523596e8d49029c9c84d756fdc272d9c68d2d5230.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OPPOSED_CC_SIGNED_LOG_GAIN_C687_SHA256.txt) and
+[transport](OPPOSED_CC_SIGNED_LOG_GAIN_C687_TRANSPORT.json) pin sources.
+Physical associated-integral identification, discontinuous physical-domain
+approximants and Cases2/3 remain separate. No every-fixed physical source,
+unrestricted Delta, full P9.3/P9.7/Section6 or first-eight closure is claimed.
+External ownership/protected MAIN unchanged. Next: reproduce Case2's actual
+mixed-fixed C/C source transformation, retaining the second bottom endpoint.
+
 ## C686: Actual original opposed C/C supported native gain (2026-09-20)
 
 C685 completed and actually pushed ad708e156c0978d790e70024cd43295d29073e0d,
