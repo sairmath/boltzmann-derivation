@@ -1436,6 +1436,160 @@ def definition514Equation561ConstructedAmbientAllocatedPermutationCertificate
     definition514Equation561ConstructedAllocation_componentBlock_eq
       (rhs := rhs) (reconstruction := reconstruction) ambientPermutation part
 
+/-! ## Pointwise ordered fiber action for the nonconstant orbit calculation -/
+
+/-- The literal reference-block label of a realized nonroot line. This is
+the existing decoder's chart, not a new cardinality-selected equivalence. -/
+abbrev section5Equation561ReferenceLabelEquiv
+    {rhs : Definition514Equation561IndependentRHS parameters ell Q}
+    {realization : Definition514Equation561IndependentRHSRealization rhs}
+    (reconstruction :
+      Definition514Equation561PermutationRobustExactFComponentReconstruction realization)
+    (part : Definition514Equation561Component rhs.classChoice) :
+    NonrootLine (definition514Equation561RealizedMarkedComponent realization part
+      ).molecule.1.data.layers ≃
+      {value : ℕ // value ∈
+        definition514Equation561AnyAllocationComponentBlock rhs rhs.allocation part} :=
+  c635RealizedLineReferenceBlockEquiv reconstruction part
+
+/-- The actual allocation chart is increasing on literal labels. This is
+the order retained in the paper's multinomial calculation (5.64)--(5.67). -/
+def section5Equation561AllocationBlockOrderIso
+    (rhs : Definition514Equation561IndependentRHS parameters ell Q)
+    (allocation : Definition514Equation561AllocationCarrier rhs)
+    (part : Definition514Equation561Component rhs.classChoice) :
+    {value : ℕ // value ∈
+      definition514Equation561AnyAllocationComponentBlock rhs rhs.allocation part} ≃o
+    {value : ℕ // value ∈
+      definition514Equation561AnyAllocationComponentBlock rhs allocation part} :=
+  ((c635ReferenceBlock rhs part).orderIsoOfFin
+      (rfl : (c635ReferenceBlock rhs part).card =
+        (c635ReferenceBlock rhs part).card)).symm.trans
+    ((definition514Equation561AnyAllocationComponentBlock rhs allocation part).orderIsoOfFin
+      (c635ReferenceBlock_card_eq_anyBlock_card rhs allocation part).symm)
+
+/-- Lift a realized nonroot line into the actual ambient line carrier by
+its allocated physical label. The lift uses the same reference chart as the
+constructed permutation equivalence. -/
+def section5Equation561AmbientNonrootLift
+    {rhs : Definition514Equation561IndependentRHS parameters ell Q}
+    {realization : Definition514Equation561IndependentRHSRealization rhs}
+    (reconstruction :
+      Definition514Equation561PermutationRobustExactFComponentReconstruction realization)
+    (part : Definition514Equation561Component rhs.classChoice)
+    (line : NonrootLine (definition514Equation561RealizedMarkedComponent realization part
+      ).molecule.1.data.layers) :
+    NonrootLine reconstruction.ambient.molecule.1.data.layers :=
+  (c635AmbientLineLabelEquiv reconstruction).symm
+    ⟨(section5Equation561ReferenceLabelEquiv reconstruction part line).1,
+      c635ReferenceBlock_subset_ambient rhs part
+        (section5Equation561ReferenceLabelEquiv reconstruction part line).2⟩
+
+/-- The ambient lift reads precisely the realized line's allocated label. -/
+theorem section5Equation561AmbientNonrootLift_label
+    {rhs : Definition514Equation561IndependentRHS parameters ell Q}
+    {realization : Definition514Equation561IndependentRHSRealization rhs}
+    (reconstruction :
+      Definition514Equation561PermutationRobustExactFComponentReconstruction realization)
+    (part : Definition514Equation561Component rhs.classChoice)
+    (line : NonrootLine (definition514Equation561RealizedMarkedComponent realization part
+      ).molecule.1.data.layers) :
+    reconstruction.ambient.molecule.1.labels
+        (section5Equation561AmbientNonrootLift reconstruction part line).1 =
+      (section5Equation561ReferenceLabelEquiv reconstruction part line).1 := by
+  have square := (c635AmbientLineLabelEquiv reconstruction).apply_symm_apply
+    ⟨(section5Equation561ReferenceLabelEquiv reconstruction part line).1,
+      c635ReferenceBlock_subset_ambient rhs part
+        (section5Equation561ReferenceLabelEquiv reconstruction part line).2⟩
+  exact congrArg Subtype.val square
+
+/-- Pointwise allocation/permutation compatibility, retaining every
+nonconstant component permutation. The ambient relabeled line has exactly
+the component-permuted reference label transported by the increasing chart.
+No weight invariance, operator covariance, or orbit constancy is assumed. -/
+theorem section5Equation561RelabeledAmbientNonrootLift_label
+    {rhs : Definition514Equation561IndependentRHS parameters ell Q}
+    {realization : Definition514Equation561IndependentRHSRealization rhs}
+    (reconstruction :
+      Definition514Equation561PermutationRobustExactFComponentReconstruction realization)
+    (ambientPermutation : NonrootLinePermutation reconstruction.ambient.molecule.1)
+    (part : Definition514Equation561Component rhs.classChoice)
+    (line : NonrootLine (definition514Equation561RealizedMarkedComponent realization part
+      ).molecule.1.data.layers) :
+    (definition514MarkedRelabelByNonrootPermutation
+      reconstruction.ambient ambientPermutation).molecule.1.labels
+        (section5Equation561AmbientNonrootLift reconstruction part line).1 =
+      (section5Equation561AllocationBlockOrderIso rhs
+        (definition514Equation561ConstructedAmbientAllocatedPermutationEquiv
+          reconstruction ambientPermutation).1 part
+        (section5Equation561ReferenceLabelEquiv reconstruction part
+          (NonrootLinePermutation.equivPermNonrootLine
+            (definition514Equation561RealizedMarkedComponent realization part).molecule.1
+            ((definition514Equation561ConstructedAmbientAllocatedPermutationEquiv
+              reconstruction ambientPermutation).2 part) line))).1 := by
+  let indexed := definition514Equation561ConstructedAmbientAllocatedPermutationEquiv
+    reconstruction ambientPermutation
+  have decode := definition514Equation561ConstructedAmbientAllocatedPermutationEquiv_decode
+    reconstruction ambientPermutation
+  have labelDecode : c635DecodeAllocatedLabelPermutation reconstruction indexed =
+      c635AmbientPermutationLabelAction reconstruction ambientPermutation := by
+    have square := congrArg
+      (fun permutation => (c635AmbientLineLabelEquiv reconstruction).permCongr
+        (NonrootLinePermutation.equivPermNonrootLine
+          reconstruction.ambient.molecule.1 permutation)) decode
+    simpa only [indexed, c635AmbientPermutationLabelAction,
+      c635DecodeAllocatedPermutation, Equiv.apply_symm_apply] using square
+  have square := c635DecodeAllocatedLabelPermutation_apply_reference_val
+    reconstruction indexed part
+    (section5Equation561ReferenceLabelEquiv reconstruction part line)
+  rw [labelDecode] at square
+  calc
+    _ = (c635AmbientPermutationLabelAction reconstruction ambientPermutation
+        ⟨(section5Equation561ReferenceLabelEquiv reconstruction part line).1,
+          c635ReferenceBlock_subset_ambient rhs part
+            (section5Equation561ReferenceLabelEquiv reconstruction part line).2⟩).1 := rfl
+    _ = (c635OrderedReferenceBlockEquiv rhs indexed.1 part
+        (c635RealizedLineReferenceBlockEquiv reconstruction part
+          (c635RealizedComponentPermutationEquiv realization part
+            (indexed.2 part) line))).1 := by
+      simpa only [section5Equation561ReferenceLabelEquiv, Equiv.permCongr_apply,
+        Equiv.symm_apply_apply] using square
+    _ = _ := rfl
+
+/-- The complete within-block order is precisely that of the encoded
+component permutation. Allocations move labels increasingly, and therefore
+do not collapse or change the component permutation orbit. -/
+theorem section5Equation561RelabeledAmbientNonrootLift_lt_iff
+    {rhs : Definition514Equation561IndependentRHS parameters ell Q}
+    {realization : Definition514Equation561IndependentRHSRealization rhs}
+    (reconstruction :
+      Definition514Equation561PermutationRobustExactFComponentReconstruction realization)
+    (ambientPermutation : NonrootLinePermutation reconstruction.ambient.molecule.1)
+    (part : Definition514Equation561Component rhs.classChoice)
+    (first second : NonrootLine
+      (definition514Equation561RealizedMarkedComponent realization part).molecule.1.data.layers) :
+    (definition514MarkedRelabelByNonrootPermutation
+        reconstruction.ambient ambientPermutation).molecule.1.labels
+        (section5Equation561AmbientNonrootLift reconstruction part first).1 <
+      (definition514MarkedRelabelByNonrootPermutation
+        reconstruction.ambient ambientPermutation).molecule.1.labels
+        (section5Equation561AmbientNonrootLift reconstruction part second).1 ↔
+      (section5Equation561ReferenceLabelEquiv reconstruction part
+        (NonrootLinePermutation.equivPermNonrootLine
+          (definition514Equation561RealizedMarkedComponent realization part).molecule.1
+          ((definition514Equation561ConstructedAmbientAllocatedPermutationEquiv
+            reconstruction ambientPermutation).2 part) first)).1 <
+      (section5Equation561ReferenceLabelEquiv reconstruction part
+        (NonrootLinePermutation.equivPermNonrootLine
+          (definition514Equation561RealizedMarkedComponent realization part).molecule.1
+          ((definition514Equation561ConstructedAmbientAllocatedPermutationEquiv
+            reconstruction ambientPermutation).2 part) second)).1 := by
+  rw [section5Equation561RelabeledAmbientNonrootLift_label,
+    section5Equation561RelabeledAmbientNonrootLift_label]
+  exact (section5Equation561AllocationBlockOrderIso rhs
+    (definition514Equation561ConstructedAmbientAllocatedPermutationEquiv
+      reconstruction ambientPermutation).1 part).lt_iff_lt
+
 /-!
 This module constructs only the finite carrier equivalence demanded by the
 C313 boundary.  It does not assert the pointwise Penrose product
