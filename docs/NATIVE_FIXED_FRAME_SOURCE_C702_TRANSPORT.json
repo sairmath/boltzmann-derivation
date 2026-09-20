@@ -1,0 +1,291 @@
+{
+  "base": "0f0950999c6f11dd6d95743e11c08dc694156bcb",
+  "inventory": {
+    "modules": 8,
+    "publics": 14,
+    "privates": 7,
+    "lines": 1611
+  },
+  "transform": "Exact import/status-only promotion. At the original exponent derive literal inverse-clock/two-speed weight absorption. Transport complete dependent two-partner tests through coefficient-one native fixed-sphere maps; derive joint weighted measurability. Preserve both radius factors and flux weights while reordering clocks, spheres and fluxes, then apply the coefficient-one relative-to-terminal/shared velocity shear. The actual weighted terminal-position branch gains 2 times epsilon^upsilon at a dimension-only threshold, retaining arbitrary ENNReal position tests. Derive four disjoint exhaustive original raw hemisphere branches, with strict positive complements and exact arbitrary-test integral decomposition. Derive the original ALL-fixed boundary-test majorant unconditionally from both actual joint readbacks and the unit raw-test bound. Same raw source/test, original fixed ends, signed clocks, native sphere carriers and measures remain unchanged. Final branch/support/window/flux composition, physical operator correspondence and fullP9.3/P9.7/Section6/Delta closure remain separate.",
+  "sources": [
+    {
+      "source": "tmp/C1334OriginalNonserialCCNativeWeight.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCNativeWeight.lean",
+      "source_sha256": "c67ae098c3b5b170fdea2996a019e10d1420df933a84d7092662062d06288c7b",
+      "sha256": "a74e1988ee27e325a77747cb90c4b12d266010aaaf7807e2887acb906cb4c102",
+      "lines": 163,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCNativeWeight.weight_le_half_and_prefactor_le_power",
+          "Boltzmann.Molecule.OriginalNonserialCCNativeWeight.native_coefficient_le_power"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalNonserialCCNativeWeight.paper_upsilon_range"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1334OriginalNonserialCCNativeWeight.lean",
+        "source_sha256": "c67ae098c3b5b170fdea2996a019e10d1420df933a84d7092662062d06288c7b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1334OriginalNonserialCCNativeWeight.olean",
+          "tmp/C1334OriginalNonserialCCNativeWeight.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 28.768,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c702-native-fixed-frame-source-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1335NativeTwoPartnerFixedFrameSource.lean",
+      "target": "Boltzmann/Molecule/NativeTwoPartnerFixedFrameSource.lean",
+      "source_sha256": "bfddc59cb23edbeab0dfa2487b11b4b97308e15f479467b3ffee5b8ea5d60824",
+      "sha256": "c330081a32fda835aa1636a974952e0d31557383a79f1aa2616354f57a2a5603",
+      "lines": 255,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource.FixedFrameParameters",
+          "Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource.fixedFrameJoints",
+          "Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource.measurable_fixedFrame_test_and_weighted_test",
+          "Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource.lintegral_two_equators_eq_fixed_frames"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource.measurable_frameNormal",
+          "Boltzmann.Molecule.NativeTwoPartnerFixedFrameSource.measurable_fixedFrameJoints"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1335NativeTwoPartnerFixedFrameSource.lean",
+        "source_sha256": "bfddc59cb23edbeab0dfa2487b11b4b97308e15f479467b3ffee5b8ea5d60824",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1335NativeTwoPartnerFixedFrameSource.olean",
+          "tmp/C1335NativeTwoPartnerFixedFrameSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 37.817,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c702-native-fixed-frame-source-strict-retry2/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1336NativeTwoPartnerFixedFrameVelocityIntegral.lean",
+      "target": "Boltzmann/Molecule/NativeTwoPartnerFixedFrameVelocityIntegral.lean",
+      "source_sha256": "70f132fc3ee68ca621bf1d628a3ad41ab7f4ed0a75e160c39c333478a2e1c425",
+      "sha256": "79714ab60eea79cd8bfe02baaf1b957cd5dc3cf4379108862e4b831cd499bccc",
+      "lines": 94,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeTwoPartnerFixedFrameVelocityIntegral.lintegral_fixedFrame_velocities_eq_terminal_shared"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1336NativeTwoPartnerFixedFrameVelocityIntegral.lean",
+        "source_sha256": "70f132fc3ee68ca621bf1d628a3ad41ab7f4ed0a75e160c39c333478a2e1c425",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1336NativeTwoPartnerFixedFrameVelocityIntegral.olean",
+          "tmp/C1336NativeTwoPartnerFixedFrameVelocityIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 27.262,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c702-native-fixed-frame-source-strict-retry2/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1337NativeWeightedTerminalPositionGain.lean",
+      "target": "Boltzmann/Molecule/NativeWeightedTerminalPositionGain.lean",
+      "source_sha256": "a100104bd8183a1313a7777b2c1e46b6249d000741fec6bf818cdc44723058f2",
+      "sha256": "aa80312ff84323899798ac6ed29897138a09a2f75052029af2be4ed3c48561a5",
+      "lines": 209,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeWeightedTerminalPositionGain.exists_positive_scale_lintegral_weighted_terminalPositionMap_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.NativeWeightedTerminalPositionGain.uniform_native_coefficient_le"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1337NativeWeightedTerminalPositionGain.lean",
+        "source_sha256": "a100104bd8183a1313a7777b2c1e46b6249d000741fec6bf818cdc44723058f2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1337NativeWeightedTerminalPositionGain.olean",
+          "tmp/C1337NativeWeightedTerminalPositionGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 29.241,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c702-native-fixed-frame-source-strict-retry2/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1338OriginalNonserialCCFixedFrameSource.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCFixedFrameSource.lean",
+      "source_sha256": "8232e8e87c479911234adaac2b97dc5b986d276a64d1a2653060b15cb01bc2aa",
+      "sha256": "ff6bde35630066f388641788b7005b5734fd60f52d9a3f301249155ca3667270",
+      "lines": 181,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCFixedFrameSource.lintegral_joint_eq_two_fixed_partner_frames"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalNonserialCCFixedFrameSource.lintegral_native_equator_eq_fixed_reference"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1338OriginalNonserialCCFixedFrameSource.lean",
+        "source_sha256": "8232e8e87c479911234adaac2b97dc5b986d276a64d1a2653060b15cb01bc2aa",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1338OriginalNonserialCCFixedFrameSource.olean",
+          "tmp/C1338OriginalNonserialCCFixedFrameSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 33.335,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c702-native-fixed-frame-source-strict-retry4/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1339OriginalNonserialCCRawHemispherePartition.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCRawHemispherePartition.lean",
+      "source_sha256": "252e6abb1175c1f662a39d810f2e7a321c499e691941848c8eb452929e494323",
+      "sha256": "964973ae1248bbb68fb7afcb07cc01b02e42aeee10a90dd92d158a8a8cd4e720",
+      "lines": 248,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition.rawHemisphereBranch",
+          "Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition.raw_hemisphere_partition",
+          "Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition.raw_relative_velocities_two_partner_readback"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalNonserialCCRawHemispherePartition.hemisphere_choice_unique"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1339OriginalNonserialCCRawHemispherePartition.lean",
+        "source_sha256": "252e6abb1175c1f662a39d810f2e7a321c499e691941848c8eb452929e494323",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1339OriginalNonserialCCRawHemispherePartition.olean",
+          "tmp/C1339OriginalNonserialCCRawHemispherePartition.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 28.348,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c702-native-fixed-frame-source-strict-retry5/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1340OriginalNonserialCCFixedFrameVelocitySource.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCFixedFrameVelocitySource.lean",
+      "source_sha256": "238a263d76900518fb263e37c3d4f418f24462e8ced8ff6e9e4cb94d8c3580c7",
+      "sha256": "f0c8c5edb8e34c386998d6bb93d89c8e12d07adff3c996fbbf949412ec94f4b2",
+      "lines": 324,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCFixedFrameVelocitySource.lintegral_joint_eq_clock_frame_terminal_shared"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalNonserialCCFixedFrameVelocitySource.clock_frame_order"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1340OriginalNonserialCCFixedFrameVelocitySource.lean",
+        "source_sha256": "238a263d76900518fb263e37c3d4f418f24462e8ced8ff6e9e4cb94d8c3580c7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1340OriginalNonserialCCFixedFrameVelocitySource.olean",
+          "tmp/C1340OriginalNonserialCCFixedFrameVelocitySource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 41.99,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c702-native-fixed-frame-source-strict-retry5/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1341OriginalNonserialCCBoundaryTestReadback.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCBoundaryTestReadback.lean",
+      "source_sha256": "f81a85176efabf37da08b616fe95c5a246f3b9b509c1f5d3ace2a5f2cd058d7e",
+      "sha256": "8fc79aa0be706a3ca41494741fd865563b131a974217400589c52c88326a4463",
+      "lines": 137,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCBoundaryTestReadback.decoded_boundary_test_le_terminal_position_test"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1341OriginalNonserialCCBoundaryTestReadback.lean",
+        "source_sha256": "f81a85176efabf37da08b616fe95c5a246f3b9b509c1f5d3ace2a5f2cd058d7e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1341OriginalNonserialCCBoundaryTestReadback.olean",
+          "tmp/C1341OriginalNonserialCCBoundaryTestReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 30.471,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c702-native-fixed-frame-source-strict-retry5/results.json"
+      }
+    }
+  ]
+}

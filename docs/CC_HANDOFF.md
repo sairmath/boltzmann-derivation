@@ -1,5 +1,42 @@
 # CC handoff: Boltzmann formalization
 
+## C702: Native fixed-frame whole source and weighted terminal-position gain (2026-09-20)
+
+C701 actually pushed 0f0950999c6f11dd6d95743e11c08dc694156bcb,
+tree6831743f337115e3b5d0a32d126ccbdb23d0fa6d. Production37827 actual0:
+build1407.411s/all7strict294.173s. Unchangedfull83723 actual0/220.2s,
+log1048b33b73b97341a06575e84b0feb0ddf6427164f155feaec9978d400d82aca.
+ROOTfinal8591/ind268402 PASS; finalizer18348 actual0/safeFF/push/readback.
+
+C702 directly translates locked printed78--83, (9.23),(9.41)--(9.45).
+The original exponent absorbs the exact clock/two-speed coefficient.
+Both native equators become fixed spheres with coefficient one while
+the complete dependent joints and both radius/flux factors are preserved.
+Joint weighted measurability supports the actual velocity shear and ten
+Tonelli swaps for the SAME original raw source. A dimension-only threshold
+gives the weighted terminal-position branch bound2*epsilon^upsilon.
+Four original raw hemisphere branches are disjoint and exhaustive, with
+zero assigned only to the nonpositive side. The ALL-fixed boundary reader
+gives an unconditional unit-raw-test majorant for arbitrary boundary tests.
+
+Eight modules,1611lines,14public7private, exact import/status-only promotion;
+18paths/4598imports31605blueprint29453audit. Current source hashes,
+declarations, repaired elaboration evidence and remaining composition:
+[C702 source map](NATIVE_FIXED_FRAME_SOURCE_C702.md).
+
+Production17788 completed actual0: build236.456s and all10 actual-path
+strict checks410.928s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA151fa41bc702018dd7c24c8376247abe9efd53ad609c4307920944a65d553104.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Actual branch/support/clock-window/scalar-flux composition into the weighted
+ALL-fixed marginal remains. Preserve both sphere masses and cancel exactly
+one radius factor using the already proved original normalization.
+Physical operator correspondence/fullCase3/P9.3/P9.7/Section6/unrestrictedDelta
+remain separate; no independent first-eight closure. External ownership and
+protected MAIN are unchanged.
+
 ## C701: Original support and actual terminal-position marginal (2026-09-20)
 
 C700 completed and actually pushed c554dae7472a3cda82c85d06f29843cb93e47f4a,
