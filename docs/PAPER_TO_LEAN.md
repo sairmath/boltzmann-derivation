@@ -41569,6 +41569,40 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 349: the Remark-5.13 orbit is constant, with no order and no integrability premise (2026-09-19)
+
+Locked source: Definition 5.7(2c) and equation (5.15), printed page 41;
+Remark 5.13 and equation (5.42), printed pages 44 and 50; Part 2 of the proof
+of Proposition 5.16, printed page 52.
+
+The naturality chain of the (5.42) weight carried two premises for a marked
+isomorphism: the printed (5.15), stated for relabelings that preserve the
+order of labels within each component, and the order certificate needed to
+produce such a relabeling. A Definition-3.3 isomorphism of marked
+representatives carries no order certificate, and a non-root permutation of
+one representative need not preserve the order either. Against the data form
+of (5.15) from CYCLE 348, the order plays no part.
+
+`Definition514MarkedPenroseOrbitCollapsesToScalar` was recorded as a
+deliberately strong local premise for exactly that reason. It is now a
+theorem.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Cumulant transport | `Definition514RelabelingCoherentCumulant.value_eq_pullback_dataIso` | A coherent cumulant is the pullback of its own value along every marked data isomorphism. |
+| Root correspondence | `Definition514MarkedExactFAtRootIso.rootConfigurationOfLabels_natural` | Every Definition-3.3 marked isomorphism preserves root physical labels, so the two root configurations read from one external configuration correspond. |
+| (5.42) naturality without order | `Definition514MarkedExactFAtRootIso.uncheckedPenroseWeight_natural_ofDataPair`, `.uncheckedPenroseWeight_cumulant_natural_ofDataPair` | The only Penrose input is (5.15) at the underlying data isomorphism. |
+| The instances an orbit uses | `Definition514MarkedOrbitEquation515Data`, `.of_dataCarrierExact` | (5.15) at each non-root permutation of one representative. |
+| Orbit constancy | `definition514MarkedEquation542UncheckedOrbitTerm_eq`, `definition514MarkedEquation542OrbitSum_eq_factorial_mul` | Every orbit term is the term of the representative; the sum is the non-root factorial multiple of it. |
+| Remark-5.13 average | `definition514MarkedEquation542OrbitAverage_eq_uncheckedWeight`, `definition514MarkedEquation542OrbitAverage_eq_ofDataIso` | The average is that one term, read either on the representative or on any data-isomorphic representative at a corresponding evaluation point. |
+| The premise discharged | `definition514MarkedPenroseOrbitCollapsesToScalar_ofOrbitEquation515`, `definition514MarkedPenroseOrbitCollapsesToScalar_ofDataIso` | The orbit-collapse proposition of the raw-term provenance module, proved rather than assumed. |
+
+The production source has 287 lines / 15,074 bytes, SHA256
+`4ef46378ff23d1dec4d7c8a6b627a1fa6df7eb5e23ec5998d962afcae6f78a34`, with 12
+registered public declarations. The (5.15) premise is carried, not proved. No
+(5.61) summation identity, no (5.62)-(5.63) component identification and no
+(5.88) result is supplied.
+
 ## CYCLE 348: the (5.15) Penrose law for bare data isomorphisms, and the (5.42) weight under a root renaming (2026-09-19)
 
 Locked source: Definition 5.7(2) with equations (5.10) and (5.15), printed
