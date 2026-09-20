@@ -1,5 +1,44 @@
 # Paper-to-Lean crosswalk
 
+## C700: Actual native residual injectivity and change of variables (2026-09-20)
+
+C699 completed and actually pushed b5ccce652df9df0c43450938dc329a336bc17fa0,
+tree567461b812186592667a81ede636a77302f8a701. Production46621actual0:
+build105.138s/all10strict142.004s. Finalfull73594actual0/138.438s,
+log9df1ed28ebbe960fa8cf988a3ba1425d2ff739582c46327b28e06af238f88e64.
+ROOTfinal35c717/indfinal241053 PASS; guardedfinalizer36886actual0 confirms
+sairmath identity, safe MAIN fast-forward, ordinary push and exact readback.
+
+C700 follows the actual substitution after locked printed82 (9.45).
+A direct two-point frame estimate proves the actual residual is injective
+on the separated hemisphere branch, without assuming convexity or a
+path avoiding excluded velocity balls. Branch/image measurability and
+the exact native-volume Jacobian formula are derived for arbitrary
+ENNReal tests. The literal coefficient is bounded by32*epsilon^(1-2*upsilon).
+A positive threshold is chosen before all clocks, endpoints and native
+sphere vectors; actual determinant control gives pullback integral at
+most twice the original integral. Definition9.4's actual exponent
+3^(-d-1) is proved below1/2, removing the separate exponent-range premise.
+Signed clocks, both endpoints, native volumes and sphere carriers remain.
+
+Six modules670lines8public5private, exact import/status-only promotion,
+16paths/4585imports31582blueprint29430audit. All current scratch strict
+checks actual0; ROOT/independent full-source and proof-repair reviews PASS.
+Details and hashes: [C700 source map](NATIVE_RESIDUAL_CHANGE_VARIABLES_C700.md).
+
+Production70901 completed actual0: build120.576s and all8 actual-path
+strict checks122.293s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA5c5a6750c836020e584be075ac606f2f96b836cca896dd8d9cda153da426237f.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Actual ordinary-volume injectivity and change of variables are now proved
+in this stated separated-branch scope. The actual prescribed-boundary
+source law, terminal-position disintegration and Dirac fiber remain.
+No fullCase3/P9.3/P9.7/Section6, first-eight or unrestrictedDelta closure.
+Future1329+ remains ignored; external Sections3--5/12--15/newBFK/Fable
+and protected MAIN are unchanged.
+
 ## C699: Actual native residual derivative and determinant (2026-09-20)
 
 C698 completed and actually pushed 36250117f6931cca55fc8997457a91c9d7951885,

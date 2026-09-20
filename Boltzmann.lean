@@ -1750,6 +1750,7 @@ import Boltzmann.HardSphere.NativeClockGapIncidence
 import Boltzmann.HardSphere.NativeEquatorHemispherePartition
 import Boltzmann.HardSphere.NativeEquatorMeasureIdentity
 import Boltzmann.HardSphere.NativeHemisphereFrameDerivative
+import Boltzmann.HardSphere.NativeHemisphereFrameLipschitz
 import Boltzmann.HardSphere.NativeHemisphereFrameSmooth
 import Boltzmann.HardSphere.NativeIncidenceFiberReadback
 import Boltzmann.HardSphere.NativeIncidenceHomogeneousSlab
@@ -1763,7 +1764,9 @@ import Boltzmann.HardSphere.NativePerpendicularBallVolume
 import Boltzmann.HardSphere.NativePerpendicularNegation
 import Boltzmann.HardSphere.NativePerpendicularProfile
 import Boltzmann.HardSphere.NativePerpendicularSphereProfile
+import Boltzmann.HardSphere.NativePositionResidualChangeVariables
 import Boltzmann.HardSphere.NativePositionResidualDerivative
+import Boltzmann.HardSphere.NativePositionResidualInjectivity
 import Boltzmann.HardSphere.NativePositionResidualJacobian
 import Boltzmann.HardSphere.NativePositiveOffsetIncidence
 import Boltzmann.HardSphere.NativePositiveOffsetRadialMass
@@ -1771,6 +1774,8 @@ import Boltzmann.HardSphere.NativePuncturedEquatorMeasure
 import Boltzmann.HardSphere.NativeRadialHeightSlabComposition
 import Boltzmann.HardSphere.NativeRadialIncidenceAmbient
 import Boltzmann.HardSphere.NativeRadialSlabHeight
+import Boltzmann.HardSphere.NativeResidualRealPowerSmallness
+import Boltzmann.HardSphere.NativeResidualSmallScaleIntegral
 import Boltzmann.HardSphere.NativeSphereExactHeightLaw
 import Boltzmann.HardSphere.NativeSphereHeightCoordinates
 import Boltzmann.HardSphere.NativeSphereHeightSubstitution
@@ -4367,6 +4372,7 @@ import Boltzmann.Molecule.MeasurablePartialEquivRestriction
 import Boltzmann.Molecule.MeasurablePartialEquivSourceTransfer
 import Boltzmann.Molecule.NativePartnerEquatorSurface
 import Boltzmann.Molecule.NativePositionResidualReadback
+import Boltzmann.Molecule.NativeResidualPaperExponent
 import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
 import Boltzmann.Molecule.NativeTwoPartnerEquatorSurface
 import Boltzmann.Molecule.NativeTwoPartnerResidualLocalization
