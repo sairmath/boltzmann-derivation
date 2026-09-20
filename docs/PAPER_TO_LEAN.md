@@ -1,5 +1,43 @@
 # Paper-to-Lean crosswalk
 
+## C664: Original serial two-top analytic gains and signed source L1 (2026-09-20)
+
+C663 completed and actually pushed 2794706ca4fd1cd92e35698ec7bf38c33ae1572f,
+tree 8b2cc8719169b50be647d96a3cc68358416856ba. Production build70.858s/all7strict140.756s,
+unchanged full104.333s actual0; all root and
+independent QA, safe MAIN FF/sairmath ordinary push/exact readback passed.
+Full log 368b3d034cfe9ae9abc6732a79c783c359ccbcf2eafb7a4f8e5f9b8c3a76af66.
+The [source map](ORIGINAL_TWO_TOP_SERIAL_GAINS_C664.md) follows the complete
+P9.3(1) proof on printed78--79, specifically original9.22--9.29.
+Original fixedF.top0/G.top1 and serial bondF.bottom0=G.top0, F=C/Gany,
+full Q/raw carrier/schedule/signed clocks/epsilon factor are unchanged.
+One actual G-fiber SAMEQ witness supplies contact and original support
+internally. Native first-output half-axis, highspeed, short-window and
+small-normal-flux bounds preserve all original coefficients. The serial
+small branch uses velocity-gap/normal-flux control, not the nonserial
+transverse cylinder. Its coefficient is exactly (3+T)*B*sphereMass*
+ballVolume*tau. Highspeed accepts arbitrary ENNReal B by finite truncations
+and two monotone convergences. Internal measurable original-axis/speed and
+original-clock partitions assemble original9.22 OR distinct layers.
+Finite coefficients and positive original normalization establish genuine
+RAW source L1 before the signed integral estimate; L1 is not a premise.
+Seven modules2542lines7public10private, all current scratch strict0 and
+complete root/independent source reviews PASS. C1113's unused radius binder
+was renamed _hR with its argument/type/order unchanged; ineffective clear
+was removed. Exact import/status-only promotion, publics once and private
+helpers excluded. All existing production proof modules stay unchanged.
+Production6666 completed actual0: build104.653s and all9 actual-path
+strict checks184.348s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA351cccf5ae00ad1727656f10be7a374662fc8f985b6179487d4247e4013b82b8.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_TOP_SERIAL_GAINS_C664_SHA256.txt) and
+[transport](ORIGINAL_TWO_TOP_SERIAL_GAINS_C664_TRANSPORT.json) pin sources.
+Uniform logarithmic/RN consumers, converse mixed boundaries and exhaustive
+orientation reduction remain separate; physical events/Delta, fullP9.3/
+P9.7/Section6 are not closed. No independent first-eight closure. External
+ownership and protected MAIN remain unchanged.
+
 ## C663: Original serial two-top source and contact readbacks (2026-09-20)
 
 C662 completed and actually pushed 8fc0287a85f2ba096f6c4c99e4bd3bc4e66fd666,

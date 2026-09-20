@@ -1,0 +1,255 @@
+{
+  "base": "2794706ca4fd1cd92e35698ec7bf38c33ae1572f",
+  "inventory": {
+    "modules": 7,
+    "publics": 7,
+    "privates": 10,
+    "lines": 2542
+  },
+  "transform": "Exact import/status-only promotion, namespaces/statements/proofs unchanged. P9.3(1) complete printed78--79, original9.22--9.29. Original fixedF.top0/G.top1, serial bondF.bottom0=G.top0, F=C/Gany; SAME actual source/Q/D/signed clocks/epsilon factor. One SAMEQ actual-contact witness derives native first-output half-axis, scaled-highspeed, short-single-window and small-normal-flux bounds. No transverse-cylinder substitution in serial small branch: exact coefficient(3+T)*B*sphereMass*ballVolume*tau. Half/high keep every native coefficient; high allows arbitrary ENNReal B via finite truncations and two monotone convergences. Internal measurable original-axis/speed and original-clock partitions assemble original9.22 OR distinct layers. Finite coefficient and positive original normalization prove genuine raw-source L1 BEFORE signed bound. C1113 unused radius binder renamed _hR with argument/order/type unchanged and ineffectual clear removed. Uniform logarithmic/RN, remaining orientations, physicalDelta/fullP9.3/Section6 remain separate.",
+  "sources": [
+    {
+      "source": "tmp/C1109OriginalTwoTopSerialReflectedSmallAxis.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialReflectedSmallAxis.lean",
+      "source_sha256": "98425fc710d016694547efae26d6e5996cad95da9f6b433014d7c717a6b4100e",
+      "sha256": "a2be2543ee103100d2361bb94a8a8e8d1ceafb08d0c38336f52e6c57e0ead511",
+      "lines": 112,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialReflectedSmallAxis.original_relative_velocity_le_of_reflected_C_small_axis"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1109OriginalTwoTopSerialReflectedSmallAxis.lean",
+        "source_sha256": "98425fc710d016694547efae26d6e5996cad95da9f6b433014d7c717a6b4100e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1109OriginalTwoTopSerialReflectedSmallAxis.olean",
+          "tmp/C1109OriginalTwoTopSerialReflectedSmallAxis.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.89,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c664-original-two-top-serial-small-half-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1110OriginalTwoTopSerialHalfAxisGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialHalfAxisGain.lean",
+      "source_sha256": "e7ec5852c9049ae35576f3dacad21a9bc2fafd4171f036a17e35347f0bf70a31",
+      "sha256": "afdfb4b40b62e0065d2b5f003ed7ffb4ddb759ac85d7731fd1a6ba3784bc8fb2",
+      "lines": 450,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialHalfAxisGain.lintegral_retainedFixedTopKernel_half_axis_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialHalfAxisGain.lintegral_backward_pair_le",
+          "Boltzmann.Molecule.OriginalTwoTopSerialHalfAxisGain.lintegral_le_const_mul_of_support"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1110OriginalTwoTopSerialHalfAxisGain.lean",
+        "source_sha256": "e7ec5852c9049ae35576f3dacad21a9bc2fafd4171f036a17e35347f0bf70a31",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1110OriginalTwoTopSerialHalfAxisGain.olean",
+          "tmp/C1110OriginalTwoTopSerialHalfAxisGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.385,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c664-original-two-top-serial-small-half-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1111OriginalTwoTopSerialDistinctLayerShortGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialDistinctLayerShortGain.lean",
+      "source_sha256": "824042bdae22bdf77d5768b7213d7d925c5c814d93831048a825781d3b7c4ac1",
+      "sha256": "6e9ac5ddac6fc0929c251c5e3c7b7f393a04902094cf95eba824ad78edef4d73",
+      "lines": 403,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialDistinctLayerShortGain.lintegral_retainedFixedTopKernel_distinct_layer_short_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialDistinctLayerShortGain.lintegral_backward_pair_le",
+          "Boltzmann.Molecule.OriginalTwoTopSerialDistinctLayerShortGain.lintegral_le_const_mul_of_support"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1111OriginalTwoTopSerialDistinctLayerShortGain.lean",
+        "source_sha256": "824042bdae22bdf77d5768b7213d7d925c5c814d93831048a825781d3b7c4ac1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1111OriginalTwoTopSerialDistinctLayerShortGain.olean",
+          "tmp/C1111OriginalTwoTopSerialDistinctLayerShortGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.486,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c664-original-two-top-serial-short-high-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1112OriginalTwoTopSerialScaledHighSpeedGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialScaledHighSpeedGain.lean",
+      "source_sha256": "f6afcf20182648ad6c36c5b513ef5557e1673feb9c95a0a9635a2291e1d63eb6",
+      "sha256": "233662236c0cef0226a3b742f004e4e27321106a3030bea737908f5be16edfd4",
+      "lines": 529,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialScaledHighSpeedGain.lintegral_retainedFixedTopKernel_scaled_high_speed_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialScaledHighSpeedGain.lintegral_backward_pair_le",
+          "Boltzmann.Molecule.OriginalTwoTopSerialScaledHighSpeedGain.lintegral_le_const_mul_of_support",
+          "Boltzmann.Molecule.OriginalTwoTopSerialScaledHighSpeedGain.lintegral_lintegral_le_const_mul_of_support"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1112OriginalTwoTopSerialScaledHighSpeedGain.lean",
+        "source_sha256": "f6afcf20182648ad6c36c5b513ef5557e1673feb9c95a0a9635a2291e1d63eb6",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1112OriginalTwoTopSerialScaledHighSpeedGain.olean",
+          "tmp/C1112OriginalTwoTopSerialScaledHighSpeedGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.54,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c664-original-two-top-serial-short-high-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1113OriginalTwoTopSerialSmallAxisGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialSmallAxisGain.lean",
+      "source_sha256": "c0e6c917489be2c05be57cad5dd8e84c593d89a866b21424c0c4b5c8a389d205",
+      "sha256": "2fe6355fd20d330210328a107b293628c4eb1b8c8bc81380ec704e05de25ffb8",
+      "lines": 490,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialSmallAxisGain.lintegral_retainedFixedTopKernel_small_axis_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialSmallAxisGain.lintegral_backward_pair_le",
+          "Boltzmann.Molecule.OriginalTwoTopSerialSmallAxisGain.lintegral_le_const_mul_of_support"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1113OriginalTwoTopSerialSmallAxisGain.lean",
+        "source_sha256": "c0e6c917489be2c05be57cad5dd8e84c593d89a866b21424c0c4b5c8a389d205",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1113OriginalTwoTopSerialSmallAxisGain.olean",
+          "tmp/C1113OriginalTwoTopSerialSmallAxisGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.366,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c664-original-two-top-serial-small-assembly-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1114OriginalTwoTopSerialBranchAssembly.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialBranchAssembly.lean",
+      "source_sha256": "260f655728a661580e4a089d9a39ebcd74aa57385ccd2bf04d849ed24c146b0b",
+      "sha256": "6aecc8a81d8e1396ee679257f72a13f4ff1cd31d291e2138e26e7bc31813efcb",
+      "lines": 260,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialBranchAssembly.lintegral_retainedFixedTopKernel_original_alternative_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1114OriginalTwoTopSerialBranchAssembly.lean",
+        "source_sha256": "260f655728a661580e4a089d9a39ebcd74aa57385ccd2bf04d849ed24c146b0b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1114OriginalTwoTopSerialBranchAssembly.olean",
+          "tmp/C1114OriginalTwoTopSerialBranchAssembly.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.748,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c664-original-two-top-serial-small-assembly-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1115OriginalTwoTopSerialSignedCasesGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialSignedCasesGain.lean",
+      "source_sha256": "d79563155160de5f7002c3fc02f4abe98b9b1c054adef5df9bd81ec32d5facba",
+      "sha256": "3c2c90d39bb56dac1775b51c049620011a8e8d8d3f6f97ffdf2d2e3709598e13",
+      "lines": 298,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialSignedCasesGain.integrable_and_abs_normalizedIntegral_le_original_cases"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialSignedCasesGain.integrable_and_abs_mul_integral_le"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1115OriginalTwoTopSerialSignedCasesGain.lean",
+        "source_sha256": "d79563155160de5f7002c3fc02f4abe98b9b1c054adef5df9bd81ec32d5facba",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1115OriginalTwoTopSerialSignedCasesGain.olean",
+          "tmp/C1115OriginalTwoTopSerialSignedCasesGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.119,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c664-original-two-top-serial-small-assembly-retry/results.json"
+      }
+    }
+  ]
+}
