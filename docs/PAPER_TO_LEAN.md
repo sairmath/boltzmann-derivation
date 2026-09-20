@@ -1,5 +1,39 @@
 # Paper-to-Lean crosswalk
 
+## C650: Both original signed boundary hypotheses (2026-09-19)
+
+C649 completed and actually pushed79771267a0d3ef2d098d5f29825bd4298b097af5,
+tree434c7f884bdc616ce78a40a413f3d33f2d05c968. Production75643 actual0:
+build65.062s/all5strict100.159s; unchanged final70568 actual0/123.786s.
+Full log02f98dc413f9a1bd5541fb40955bd66afd3899989cb373dd25dc501e6a19011e.
+All QA and safe main FF/sairmath ordinary push/readback38605 passed.
+The [source map](ORIGINAL_BOUNDARY_EITHER_C650.md) follows P9.3(1),
+printed78--79. Mandatory9.22 is removed from the original signed RN
+output estimate: the literal alternative is different ORIGINAL layers
+OR original9.22, at one larger common Ktotal fixed before upsilon,
+original fixed phases, Q, finite B and real Cstar. Genuine actual profile
+L1 and finite-B gain follow by Q/B for B>0, pointwise Q=0 for B=0.
+The positive/negative tests inherit BOTH alternatives, and their actual
+L1 justifies signed lower-to-real decomposition. The independent TWO
+original weighted marginals' normalized RN difference remains measurable,
+AE equal to the SAME signed nested Q, and bounded in native ALL-fixed
+output eLpNorm by ofReal(B*epsilon^upsilon*L^((d+1)*max(0,Cstar)+2)).
+Original incoming F.bottom1=G.top0, fixed F.bottom0/G.top1, all original
+labels/clocks/support, actual dependent kernels and epsilon factor remain.
+Two modules517lines2public0private; current-hash scratch strict checks
+and root/independent full source reviews PASS. Exact import/status promotion.
+Production10626 completed actual0: build61.0s and all4 actual-path
+strict checks94.338s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA69f9d84c2d0d778a213ebe7efcf3c7cdf8bf9b5a30052f17c9ec5bd8db3c70b5.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_BOUNDARY_EITHER_C650_SHA256.txt) and
+[transport](ORIGINAL_BOUNDARY_EITHER_C650_TRANSPORT.json) record exact hashes.
+No new source/L1 premise or ambient-input-AE transfer is introduced.
+Other orientations, full physical tests/events, unrestricted Delta,
+sharp/noncompact limits and fullP9.3/P9.7/Section6 remain separate.
+No independent first-eight closure; external ownership/protected main intact.
+
 ## C649: Original signed boundary density (2026-09-19)
 
 C648 completed and actually pushedd3f1dd43d033ddf3172af1c652f74f328a881406,
