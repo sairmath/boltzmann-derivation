@@ -1,5 +1,38 @@
 # Statement review and freeze ledger
 
+## C694: Original cross-bottom signed pairing and compact profile gain (2026-09-20)
+
+C693 completed and actually pushed 2ca01fde22e80eb3bb38554aee2383b962cd75cc,
+treec3c30489e94372ee7c8bd32231bdd9510ffe541b. Production build161.059s/
+all8strict145.596s and unchanged full125.832s actual0. Root/independent
+final QA, safe MAIN FF, ordinary sairmath push and exact remote readback
+passed. Final log b45f38da6b07dcffd1ffaef22ac7b53fac04323b95812eb63f3ace606c0eb47e.
+
+The [source map](ORIGINAL_CROSS_BOTTOM_SIGNED_PROFILE_C694.md) follows
+Definition7.3/Remark7.4, printed64--65, and P9.3(2) Case2,
+printed78--81, (9.23),(9.35)--(9.40). Three modules518lines3public0private
+derive actual signed source-product L1 from native boundary L1 and C693's
+absolute-weighted marginal domination, without global Q-L1. Positive and
+negative actual RN parts have the SAME gain, giving a signed essential
+bound without factor two. The common-scale canonical compact profile
+limit converges to the SAME bounded original-source pairing. Native
+sphere mass, all fixed labels, both signed clocks, normalization, threshold
+before upsilon/Cstar/Q and the unrounded real exponent remain unchanged.
+All three current-hash scratch strict checks completed actual0 with
+required flags and empty logs. Independent fullsource/API/receipt QA PASS.
+[Freeze](ORIGINAL_CROSS_BOTTOM_SIGNED_PROFILE_C694_SHA256.txt) and
+[transport](ORIGINAL_CROSS_BOTTOM_SIGNED_PROFILE_C694_TRANSPORT.json) pin sources.
+Production13652 completed actual0: build80.704s and all5 actual-path
+strict checks104.61s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAebcb0969234194453d93d0ed35cbed72399ae11ec97bcf3f05db30fb73359a1a.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Next follow Case3's actual bottom-second dependent joint source.
+Every-prescribed physical associated-integral correspondence, the remaining
+Case3 coarea/Jacobian, fullP9.3/P9.7 and Section6 remain. No unrestricted
+Delta or independent first-eight closure. External/protected MAIN unchanged.
+
 ## C693: Original cross-bottom supported native gain (2026-09-20)
 
 C692 completed and actually pushed 01d5cf59fcceb93ac813c49fe3870c454d2efc9c,
