@@ -1,5 +1,42 @@
 # Paper-to-Lean crosswalk
 
+## C673: Native signed gain from actual whole33A geometry (2026-09-20)
+
+C672 completed and actually pushed bf375fac96c55c77012b159650429231fa921c81,
+tree 308e594c6cb3641939f277caa2e00fe59dc12ff0. Build54.230s/all6strict124.600s and unchanged
+full104.317s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log 7bacc6d49022b401f2af495297303f66ca3fbb14f39f358625ccc05c3e234ac3.
+The [source map](ACTUAL_THIRTY_THREE_A_NATIVE_GAIN_C673.md) follows complete
+P9.3(1), printed78--79, with actual Definition8.11/Figure15, printed71.
+Five modules1253lines12public5private prove original all-bottom and
+opposed O/C signed RN role/choice transports, a positive common threshold,
+complete fixed-side/kind/slot dispatch, and its actual whole33A consumer.
+Actual shape, original wellformedness, regularity and the paper seven-edge
+condition now supply every geometric premise. The final theorem does not
+ask for exhaustive two-atom carriers, uniqueBond, noEmpty, fixed_shape or
+an anchored presentation family. It produces genuine original fixed ports
+before dimension, analytic parameters, Q, B and arbitrary presentations.
+The same original signed native ALL-fixed RN derivative obeys the gain
+with exact epsilon^upsilon, real p+3, 0<upsilon<1/3 and d>=2. Its positive
+common epsilon threshold depends only on d/ellHi/tau. Raw Q, D, signed
+clocks, labels, fixed flags and epsilon normalization are unchanged.
+All five CURRENT-hash scratch strict checks actual0; root/independent full
+source and API review PASS. Only missing ENNReal notation and three Fin
+rewrite-pattern elaboration failures were repaired; no premise weakened.
+Production95536 completed actual0: build80.303s and all7 actual-path
+strict checks142.075s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAe0d52b30b856dfeeb7492cdf7cf682da28ace12c39c1a11a3a9e0610460faf70.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ACTUAL_THIRTY_THREE_A_NATIVE_GAIN_C673_SHA256.txt) and
+[transport](ACTUAL_THIRTY_THREE_A_NATIVE_GAIN_C673_TRANSPORT.json) pin sources.
+Pointwise finite B remains an input. Native output-volume RN/AE is not a
+physical Delta or every-fiber identity and does not allow restriction of
+an ambient essential-input bound to a singular trace. These exact bridges,
+other P9.3 cases, full P9.3/P9.7 and Section6 remain separate. No independent
+first-eight closure claimed; external ownership/protected MAIN unchanged.
+
 ## C672: Actual whole33A geometry from the original cut (2026-09-20)
 
 C671 completed and actually pushed a34074242babc080ae9cd5a320befc8eec512657,

@@ -1,0 +1,190 @@
+{
+  "base": "bf375fac96c55c77012b159650429231fa921c81",
+  "inventory": {
+    "modules": 5,
+    "publics": 12,
+    "privates": 5,
+    "lines": 1253
+  },
+  "transform": "Exact scratch import/status-only promotion. Actual whole33A plus original wellformedness, regularity and the paper seven-edge condition derive every geometric premise of the native signed ALL-fixed RN gain. No supplied exhaustive atoms, uniqueBond, noEmpty or fixed_shape remains at the actual endpoint. Original fixed ports precede dimension, test, bound and arbitrary original presentations. Two exact role/choice transports and finite original side/kind/slot dispatch preserve raw Q, signed clocks, D, original measure and epsilon normalization. A positive common threshold depending only on d/ellHi/tau gives p+3 with unchanged epsilon^upsilon, 0<upsilon<1/3, d>=2 and pointwise finite B. No physical Delta/every-fiber/ambient essential-input trace/fullP9.3/P9.7/Section6 closure claimed.",
+  "sources": [
+    {
+      "source": "tmp/C1155OriginalAllBottomSignedReorientation.lean",
+      "target": "Boltzmann/Estimates/Definition93OriginalAllBottomSignedReorientation.lean",
+      "source_sha256": "8e7d4f574bda21c27155c05bebd974edc94e2aa7ad1aa1a3f52856bbfc77a667",
+      "sha256": "5eac75f71de057ff726169c62f5d83d1d90901cee212307728b7e04c44c276f0",
+      "lines": 388,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalAllBottomSignedReorientation.measurable_and_eLpNorm_top_signed_original_rnDeriv_le_either_case_O_log",
+          "Boltzmann.Molecule.OriginalAllBottomSignedReorientation.measurable_and_eLpNorm_top_signed_original_rnDeriv_le_either_case_C_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalAllBottomSignedReorientation.swapPresentation"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1155OriginalAllBottomSignedReorientation.lean",
+        "source_sha256": "8e7d4f574bda21c27155c05bebd974edc94e2aa7ad1aa1a3f52856bbfc77a667",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1155OriginalAllBottomSignedReorientation.olean",
+          "tmp/C1155OriginalAllBottomSignedReorientation.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.185,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c673-original-reorientations-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1156OriginalOpposedOCSignedReorientation.lean",
+      "target": "Boltzmann/Estimates/Definition93OriginalOpposedOCSignedReorientation.lean",
+      "source_sha256": "eacd31a394fe583c164803979b690473f583a525919a58fa52dbb07dc81a6cba",
+      "sha256": "cb9ad0e54ded6f3c182475b60aa0e0cc2dfeb8136e25159dd391580de25e911c",
+      "lines": 231,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalOpposedOCSignedReorientation.measurable_and_eLpNorm_top_signed_original_rnDeriv_le_either_case_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalOpposedOCSignedReorientation.swapPresentation"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1156OriginalOpposedOCSignedReorientation.lean",
+        "source_sha256": "eacd31a394fe583c164803979b690473f583a525919a58fa52dbb07dc81a6cba",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1156OriginalOpposedOCSignedReorientation.olean",
+          "tmp/C1156OriginalOpposedOCSignedReorientation.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.449,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c673-original-reorientations-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1157OriginalThirtyThreeCommonThreshold.lean",
+      "target": "Boltzmann/Estimates/Definition93OriginalThirtyThreeCommonThreshold.lean",
+      "source_sha256": "ce5fe4c79fa772c2313c28be1503591144ac4887ccdf9d76cf268b7313050fae",
+      "sha256": "3160a92a76aaf381ba615c7de62f7a609752c732be250815b00349183b4c18d6",
+      "lines": 133,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalThirtyThreeCommonThreshold.coefficientO",
+          "Boltzmann.Molecule.OriginalThirtyThreeCommonThreshold.coefficientC",
+          "Boltzmann.Molecule.OriginalThirtyThreeCommonThreshold.coefficientTwoTopO",
+          "Boltzmann.Molecule.OriginalThirtyThreeCommonThreshold.commonThreshold",
+          "Boltzmann.Molecule.OriginalThirtyThreeCommonThreshold.commonThreshold_pos",
+          "Boltzmann.Molecule.OriginalThirtyThreeCommonThreshold.bounds_of_le_commonThreshold",
+          "Boltzmann.Molecule.OriginalThirtyThreeCommonThreshold.bounded_log_power_two_le_three"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1157OriginalThirtyThreeCommonThreshold.lean",
+        "source_sha256": "ce5fe4c79fa772c2313c28be1503591144ac4887ccdf9d76cf268b7313050fae",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1157OriginalThirtyThreeCommonThreshold.olean",
+          "tmp/C1157OriginalThirtyThreeCommonThreshold.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.766,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c673-original-common-threshold-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1158OriginalAnchoredFiniteDispatch.lean",
+      "target": "Boltzmann/Estimates/Definition93OriginalAnchoredFiniteDispatch.lean",
+      "source_sha256": "16ad62997c5703b3384c6006c13fab8493598839c21333e778a781c7f9db35c7",
+      "sha256": "7b7eb01f4a2fc6cc5f2cd717213154febb3cc27f4012d529b03324c2e81ad159",
+      "lines": 323,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalAnchoredFiniteDispatch.measurable_and_eLpNorm_top_signed_original_rnDeriv_le_either_case_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalAnchoredFiniteDispatch.swapPresentation",
+          "Boltzmann.Molecule.OriginalAnchoredFiniteDispatch.top_bond_slot_eq_zero_of_bottom_one_fixed"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1158OriginalAnchoredFiniteDispatch.lean",
+        "source_sha256": "16ad62997c5703b3384c6006c13fab8493598839c21333e778a781c7f9db35c7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1158OriginalAnchoredFiniteDispatch.olean",
+          "tmp/C1158OriginalAnchoredFiniteDispatch.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.547,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c673-actual-native-dispatch-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1159ActualThirtyThreeASignedNativeGain.lean",
+      "target": "Boltzmann/Estimates/Definition93ActualThirtyThreeASignedNativeGain.lean",
+      "source_sha256": "3fac42ed093d74fd0a3f74674a8eb55e35bdc9a7761474fdd4af4cdb408af810",
+      "sha256": "f2067a1c78886743172a67257b6c2e844aa0ac58ebf6b27b8bda9e2eada4627b",
+      "lines": 178,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualThirtyThreeASignedNativeGain.exists_original_fixed_ports_signed_native_gain"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualThirtyThreeASignedNativeGain.edge_anchor"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1159ActualThirtyThreeASignedNativeGain.lean",
+        "source_sha256": "3fac42ed093d74fd0a3f74674a8eb55e35bdc9a7761474fdd4af4cdb408af810",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1159ActualThirtyThreeASignedNativeGain.olean",
+          "tmp/C1159ActualThirtyThreeASignedNativeGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.606,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c673-actual-native-dispatch-retry/results.json"
+      }
+    }
+  ]
+}
