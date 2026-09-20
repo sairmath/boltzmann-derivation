@@ -19462,6 +19462,25 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## Sections 3--5 closure worker: total causal replay and literal root phases
+
+Checkpoint 7 adds thirty-nine registered declarations in eleven modules. The
+[English worker ledger](WORKER_SECTION3_5_STATUS.md#checkpoint-7-total-causal-replay-physical-collision-law-and-literal-root-phases)
+records exact source mapping, full reviews and strict receipts. The total
+finite-replay governing rule on the existing history carrier satisfies the
+original nonstrict physical collision law on genuine C-reductions. Actual
+time-shifted trajectories have an exact collision-event equivalence with
+an explicit noncollision restart endpoint. Particular normalized-single
+transport is derived from ORIGINAL printed (5.15), preserving the encoded
+nonconstant orbit weight and evaluating at exactly z_r. This is not the
+stronger arbitrary-data covariance input. Actual C-atom/event bijection
+also supplies finite history and the exact original closed collision count,
+removing an independent regularity premise. The TOTAL rule is covariant on
+all actual admissible histories, including histories with no regular
+extension, by transporting extensions both ways. Converse Footnote-6 semantics,
+actual selected subsystem dynamics and full weighted (5.61)/(5.88) remain
+open; no chapter-level closure is claimed. Integration and full gate pending.
+
 ## Sections 3--5 closure worker: actual prefix semantics and layer gates
 
 Checkpoint 6 adds 66 registered declarations in twelve modules. The

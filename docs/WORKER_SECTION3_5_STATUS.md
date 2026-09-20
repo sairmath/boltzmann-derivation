@@ -658,3 +658,135 @@ declarations. English checks passed for 24 files and link checks for
 skipped. Only propext, Classical.choice and Quot.sound occur in the
 permitted axiom reports. Full gate log SHA256:
 d3e09a5f13891cd5b8d6c25331e91d8b8ab1340c82fe8af6f8e9b38aab728421.
+
+## Checkpoint 7: total causal replay, physical collision law and literal root phases
+
+Thirty-nine registered declarations in eleven additive modules were independently
+fully reviewed before promotion. Production files are byte-identical to
+the strict-audited drafts; registries and umbrella remain root-owned.
+
+### Source mapping and precise scope
+
+- Definitions 3.7--3.8 and 3.17, pp.27--30:
+  Section5ActualReductionCollisionGate (1) proves the original NONSTRICT
+  physical collision equivalence on the original closed time window of a
+  GENUINE associated reduction. Its physical chart is the reduction's
+  own lineParticleEquiv. The reverse direction uses actual edge-time cells,
+  recovered incoming affine phases, and uniqueness of incoming contact.
+  No regularity, atom-time injectivity, selector coherence, independent
+  chart alignment, or AE-to-arbitrary-trajectory argument is assumed.
+  O-atoms may be recorded in the given completed set; this is NOT the
+  general all-O-deleted Definition-3.17 prescription.
+- Definition 3.17 and Footnote 6, p.30:
+  Section5CausalReplayGoverning (8) constructs a TOTAL rule on the existing
+  AdmissibleHistory carrier. A history satisfies it exactly when a regular
+  extension of that SAME closed history has successful finite replay.
+  Proved actual-word history invariance makes the decision independent
+  of any such extension. Histories with no regular extension receive
+  false; no emptiness or measure-zero assertion is added for that domain.
+  On a genuine C-only reduction at any regular query in its original
+  horizon, the rule equals the actual completedBefore gate and satisfies
+  the original nonstrict physical collision law. This is not a proof
+  of the converse Footnote-6 relative-prefix classification, the outside
+  branch's geometric meaning, or existence of the prescribed flow.
+- Definition 3.18, p.30, and the supported restart in (5.92)--(5.94),
+  pp.58--59:
+  Section5ActualTrajectoryRestart (7) restricts the SAME actual trajectory
+  by a real time shift. With an EXPLICIT noncollision restart endpoint,
+  it proves exact collision-time translation, finite-history regularity
+  and an actual event equivalence preserving both time and the SAME
+  unordered physical particle pair. It does not assert that separately
+  chosen subsystem flows compose or remove endpoint hypotheses by AE.
+- Original printed (5.15), pp.41--43; (5.42), pp.49--50; and
+  (5.58)--(5.63), pp.52--54:
+  Section5Equation561SingleRootNormalization (4) proves positivity of
+  actual physical roots and the concrete normalized-single data map with
+  its full order certificate. Generic roots require explicit positivity;
+  the root-zero obstruction is not silently removed.
+  Section5Equation561SingleRootPhase (3) identifies the actual canonical
+  single configuration and ambient root phase.
+  Section5Equation561SingleOrbitPrinted515 (3) constructs the PARTICULAR
+  fixed-root, within-component order-preserving relabeling and obtains
+  its covariance from the ORIGINAL printed Equation515CarrierExact input,
+  not the stronger arbitrary-data version.
+  Section5Equation561SingleOrbitWeight (2) and
+  Section5Equation561SingleOrbitCanonicalWeight (2) transport the actual
+  encoded, potentially NONCONSTANT component-permutation weight at exactly
+  the ambient phase z_r. Original (5.15) and the stated coherent cumulant
+  remain explicit premises; no physical operator covariance is fabricated.
+- Definition 3.8(1), pp.27--28:
+  Section5ReductionFiniteHistory (4) identifies the ENTIRE original closed
+  collision-time set with the image of the actual finite C-atom carrier.
+  Its finiteness and exact cardinality follow from the actual event
+  equivalence, without BFK or any AE statement. Regularity on every
+  original-window query is derived given explicit GLOBAL admissibility;
+  the reduction's local admissibility is not silently promoted.
+  Section5CausalReductionCollisionLaw (2) uses this producer to remove
+  the independent regularity premise from the actual C-reduction's
+  total-rule gate and original nonstrict physical collision law.
+- Definition 3.17 and the coordinate change required by (5.15), pp.30,42:
+  Section5CausalReplayGoverningNaturality (3) proves covariance of the
+  TOTAL rule on the literal admissibleHistoryEquiv. Genuine regular
+  extensions are transported BOTH ways through the actual coordinate
+  equivalence; their collision sets agree exactly. Thus histories with
+  no regular extension and failed-replay histories are included, without
+  a separate existence or exceptional-domain premise. This still does
+  not identify independently selected prescribed flows.
+
+The single-root normalization proofs use local maxHeartbeats up to
+5000000 for large dependent-type conversion. This changes the CPU budget,
+not logical trust: trust zero, warnings-as-errors and autoImplicit false
+are retained. No new axiom or incomplete proof is introduced.
+
+### Strict receipts
+
+- Actual collision gate (1): session 70521, exit zero.
+  Source c16cfcadc9c95de70e6a9269478b0ce70fa1f5ae75c0c44e330bbf0f54a50ee1;
+  audit 7eb648648b2238905f90a2984bd22a87be3fc4eea46c0c750245ddf1bc83eea0;
+  log a2e553406478653192a7337968d8532829dcb9d380bd9113e6f78278dbc7cfc7.
+- Causal governing rule (8), cumulative nine-public audit: session 89798,
+  exit zero.
+  Source 9403598331b1eca58f6c898d039bea9a8c3a99af98948fa3a7f988d076850afe;
+  audit b5ec87d2e830d17cfc0f371ddf9a38992e4f8e223684641c7f93d4c58d57b8bc;
+  log fa2ea86abc783c6f14dcae628702a57ce18c0cba8964bd7fa0add89272b9f6db.
+- Actual restart (7): session 64213, exit zero.
+  Source 277c3d1d9415d0b75716576611b9733cd3498633e835f2feaaba4098e70bb093;
+  audit 4e651eb3d65012c281640f68febbe871344720efc46f78365c16d35ffdb25861;
+  log d3eb5c344f882e5051a8620113b7de45786c5f9b6fc987458800a64b7bb74dc5.
+- Normalized-single transport (14): cumulative session 27984, exit zero.
+  Final source 2de9dc2ec8db8041384180376b564dd17c82fdf6bafa441b4121f3b436a8b972;
+  audit 572575a329e0ee23caac8a9997ef75ff786e13217951e538bed2664a07cc2b89;
+  log 3ede3aa109085ab778eeed0399e28852b1e1fe666d3d12a2a751e5f0a70bf902.
+- Actual reduction finiteness (4): session 42788, exit zero.
+  Source 7eaad7ffeee0a5827306ac2b6cff14ca0909787b8fb9258d9f77121cc85ddb4b;
+  audit 829b3bb7f1655fa2de80de386c3200affcb9d158cabe98f44de55f70645aac89;
+  log ceccad7454550fe74ae177f22b206eff406d6364104fba711858adb6742d5b7b.
+- Causal law without independent regularity (2), cumulative six-public
+  audit: session 58619, exit zero.
+  Source b9fdd4fe29d33b069261944ab343c06d5a9619fda745e14eaeac839c0db29286;
+  audit 950c0e6bb9ab30ead82e7946303787d2e85a1279ab08f3042d7712840f51fb8e;
+  log 740aa0fde8b550cb5666b94cdcb39746be616bb4430c18f6a4b23995025b6c45.
+- Total history covariance (3): session 46147, exit zero.
+  Source e46fe3af978d1c3965a6a9230f12df18af4dded45ef7beee2d3e26e1c7d3bbba;
+  audit 91d448ca2fc98ffb489d647627f98c3c896f38866848553187968cb29b7c1d39;
+  log 1efba846d9ab469844da6a5e30e2e742cb532152b43cebc752a0ed54e1c2375e.
+All thirty-nine declarations use only propext, Classical.choice and Quot.sound.
+The initial thirty-declaration production integration passed: session 27921,
+exit zero, 11656 jobs. The final nine declarations were reviewed and added
+before the checkpoint freeze. Final integration passed: session 39828,
+exit zero, 11659 jobs. Its log SHA256 is
+742d58cc5a8a4d1c7e9808488dd9bcbf206a767b4cba87fed01123cfc69a9dc3.
+The frozen ten-stage gate remains pending.
+
+### Remaining chapter-level obligations
+
+These results do NOT close Chapter 5. The remaining source-critical steps
+include converse geometric relative-prefix semantics, actual prescribed
+flow/indicator realization, independent-component dynamics and actual
+operator (5.12)--(5.15), first-layer initial-link coverage and physical
+weight identification in the original weighted (5.61), and the endpoint
+convention plus supported subsystem composition and full weighted (5.88).
+The current formal-carrier endpoint obstruction is a faithfulness audit,
+not a claim that the paper is false. Chapter 4's particle-cap reading and
+its external Alexander/Liouville inputs remain explicitly distinguished
+from the inconsistent literal atom-cap reading described above.
