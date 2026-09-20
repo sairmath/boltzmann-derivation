@@ -1,0 +1,467 @@
+{
+  "base": "2f58a7b93c52262bd9df125f57a700da774925cc",
+  "inventory": {
+    "modules": 13,
+    "publics": 22,
+    "privates": 11,
+    "lines": 1603
+  },
+  "transform": "Exact import/status-only promotion. Native positive-offset homogenization, actual scalar reciprocal/dilation Jacobians, native polar-height coarea, and original signed clock-gap incidence with SAME original coordinate/test. Exact height density (1-a^2)^((d-3)/2), intrinsic d2 sphere, original measures and infinite tests retained. No assumed Jacobian/profile/conditional/source law. Physical associated-integral/fixed-boundary correspondence, Case3/fullP9.3/P9.7/Section6 remain.",
+  "sources": [
+    {
+      "source": "tmp/C1258NativeOffsetHomogeneousSlice.lean",
+      "target": "Boltzmann/HardSphere/NativeOffsetHomogeneousSlice.lean",
+      "source_sha256": "85b4bb10d0e1e934858faae2851f69c63d3c2dfda3e4b3d3d9a379e9a0c9da3f",
+      "sha256": "e0c1dec326ce81bab329cb9b4d68666cf4f4fde29f5df5425cc3ff6674ae5c78",
+      "lines": 153,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeOffsetHomogeneousSlice.offsetMass",
+          "Boltzmann.HardSphere.NativeOffsetHomogeneousSlice.one_le_offsetMass_and_lt_top",
+          "Boltzmann.HardSphere.NativeOffsetHomogeneousSlice.lintegral_homogeneous_offset_slice"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.NativeOffsetHomogeneousSlice.finrank_perpendicular",
+          "Boltzmann.HardSphere.NativeOffsetHomogeneousSlice.lintegral_rescaled_perpendicular"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1258NativeOffsetHomogeneousSlice.lean",
+        "source_sha256": "85b4bb10d0e1e934858faae2851f69c63d3c2dfda3e4b3d3d9a379e9a0c9da3f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1258NativeOffsetHomogeneousSlice.olean",
+          "tmp/C1258NativeOffsetHomogeneousSlice.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.242,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-native-offset-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1259PositiveHeightReciprocalSubstitution.lean",
+      "target": "Boltzmann/HardSphere/PositiveHeightReciprocalSubstitution.lean",
+      "source_sha256": "6323419df2826fd2647c619e3aa295b131e93fe5a99e0b5b0f12ffa97dce5ac3",
+      "sha256": "ef4183ef74a0e9533d9550b31b63d75121dcfa9d23a442f7ed54c39cc92bec4c",
+      "lines": 83,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.PositiveHeightReciprocalSubstitution.lintegral_height_eq_reciprocal_radius"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.PositiveHeightReciprocalSubstitution.reciprocal_image_Ioi_one",
+          "Boltzmann.HardSphere.PositiveHeightReciprocalSubstitution.reciprocal_weight"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1259PositiveHeightReciprocalSubstitution.lean",
+        "source_sha256": "6323419df2826fd2647c619e3aa295b131e93fe5a99e0b5b0f12ffa97dce5ac3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1259PositiveHeightReciprocalSubstitution.olean",
+          "tmp/C1259PositiveHeightReciprocalSubstitution.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 5.546,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-reciprocal-height-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1260NativePerpendicularSphereProfile.lean",
+      "target": "Boltzmann/HardSphere/NativePerpendicularSphereProfile.lean",
+      "source_sha256": "862e6ede0d7606496d80eaeafa248f82854900c1c2b20933d09b318f1b582570",
+      "sha256": "e3f7dae4a44d6af1b0ceff18944486abbf719ffac7690cccde1d31b92c68afec",
+      "lines": 233,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativePerpendicularSphereProfile.perpendicularSphereReflection",
+          "Boltzmann.HardSphere.NativePerpendicularSphereProfile.measurePreserving_perpendicularSphereReflection",
+          "Boltzmann.HardSphere.NativePerpendicularSphereProfile.measurable_parameterized_nativePerpendicularSphereProfile",
+          "Boltzmann.HardSphere.NativePerpendicularSphereProfile.measurable_parameterized_heightProfile"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.NativePerpendicularSphereProfile.cone_preimage_perpendicularSphereReflection",
+          "Boltzmann.HardSphere.NativePerpendicularSphereProfile.measurable_reflected_heightChart"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1260NativePerpendicularSphereProfile.lean",
+        "source_sha256": "862e6ede0d7606496d80eaeafa248f82854900c1c2b20933d09b318f1b582570",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1260NativePerpendicularSphereProfile.olean",
+          "tmp/C1260NativePerpendicularSphereProfile.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.392,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-perpendicular-sphere-explicit-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1261NativePositiveOffsetRadialMass.lean",
+      "target": "Boltzmann/HardSphere/NativePositiveOffsetRadialMass.lean",
+      "source_sha256": "05496e421aa19c43703ae4c8db251c9a116b3a988e7856d4cc51795de3ee815c",
+      "sha256": "1d4f6049175c91f91be0f99797eb5937405054a30741b916736dcee24e71cae5",
+      "lines": 122,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativePositiveOffsetRadialMass.radial_cutoff_mass_eq_offsetMass",
+          "Boltzmann.HardSphere.NativePositiveOffsetRadialMass.radial_cutoff_mass_eq_zero_of_nonpos"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.NativePositiveOffsetRadialMass.lintegral_real_scale"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1261NativePositiveOffsetRadialMass.lean",
+        "source_sha256": "05496e421aa19c43703ae4c8db251c9a116b3a988e7856d4cc51795de3ee815c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1261NativePositiveOffsetRadialMass.olean",
+          "tmp/C1261NativePositiveOffsetRadialMass.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.197,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-radial-mass-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1262NativeIncidenceHomogeneousSlab.lean",
+      "target": "Boltzmann/HardSphere/NativeIncidenceHomogeneousSlab.lean",
+      "source_sha256": "04814fc3b98b49367bbb31a592a478ad9c88ce8a5643675a1311589f247009ec",
+      "sha256": "c08b4ae462b182043ee617ccb4af00abb00837f130645afa9349bbd51fe1f497",
+      "lines": 71,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeIncidenceHomogeneousSlab.offsetMass_mul_incidence_eq_ambient_slab"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1262NativeIncidenceHomogeneousSlab.lean",
+        "source_sha256": "04814fc3b98b49367bbb31a592a478ad9c88ce8a5643675a1311589f247009ec",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1262NativeIncidenceHomogeneousSlab.olean",
+          "tmp/C1262NativeIncidenceHomogeneousSlab.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.967,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-radial-mass-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1263NativeRadialSlabHeight.lean",
+      "target": "Boltzmann/HardSphere/NativeRadialSlabHeight.lean",
+      "source_sha256": "a3dba3066f06b89388a5f0606027326276cfee58b3f1b725982b26b25a08b2a8",
+      "sha256": "5298c47a513b059418ece16edd6085b380fde3d9a93e8de2a4428bee712e8760",
+      "lines": 75,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeRadialSlabHeight.inner_radial_heightChart",
+          "Boltzmann.HardSphere.NativeRadialSlabHeight.lintegral_radial_slab_eq_height"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1263NativeRadialSlabHeight.lean",
+        "source_sha256": "a3dba3066f06b89388a5f0606027326276cfee58b3f1b725982b26b25a08b2a8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1263NativeRadialSlabHeight.olean",
+          "tmp/C1263NativeRadialSlabHeight.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.649,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-radial-mass-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1264NativeRadialHeightSlabComposition.lean",
+      "target": "Boltzmann/HardSphere/NativeRadialHeightSlabComposition.lean",
+      "source_sha256": "0df51804873509f74130471770c8784c9e9e094da0f05fe853f1343347ffc4f3",
+      "sha256": "c4fc8ac994fc5bc122a02080789b3340fe5e5f4c362d4a9b3a429a397994281b",
+      "lines": 113,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeRadialHeightSlabComposition.lintegral_radial_height_slab_eq_reciprocal"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1264NativeRadialHeightSlabComposition.lean",
+        "source_sha256": "0df51804873509f74130471770c8784c9e9e094da0f05fe853f1343347ffc4f3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1264NativeRadialHeightSlabComposition.olean",
+          "tmp/C1264NativeRadialHeightSlabComposition.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.248,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-radial-height-composition-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1265NativeAffineIncidenceScale.lean",
+      "target": "Boltzmann/HardSphere/NativeAffineIncidenceScale.lean",
+      "source_sha256": "fee121971ca8ea2ea7a4c50e24026a8ec42a104447b846f780bfda3bcd2f04f8",
+      "sha256": "8bca32f1857f6c3279753f87d3ee11087238dd1072451ff335414ebd74ab4a71",
+      "lines": 146,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeAffineIncidenceScale.lintegral_same_joint_test",
+          "Boltzmann.HardSphere.NativeAffineIncidenceScale.lintegral_affine_incidence"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.NativeAffineIncidenceScale.lintegral_fixed_normal_same_test"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1265NativeAffineIncidenceScale.lean",
+        "source_sha256": "fee121971ca8ea2ea7a4c50e24026a8ec42a104447b846f780bfda3bcd2f04f8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1265NativeAffineIncidenceScale.olean",
+          "tmp/C1265NativeAffineIncidenceScale.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.809,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-affine-incidence-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1266NativeUnitOffsetPolarIncidence.lean",
+      "target": "Boltzmann/HardSphere/NativeUnitOffsetPolarIncidence.lean",
+      "source_sha256": "f47b11b18273007208cf4591fbe9f2ba231d1756699fb67d39b48e016a6b27dd",
+      "sha256": "4cdd023692097c2b2a5230b73a55d1642c64c00efd4ea1e44e5defd9ef93de09",
+      "lines": 171,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeUnitOffsetPolarIncidence.lintegral_unit_offset_eq_polar_height"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.NativeUnitOffsetPolarIncidence.lintegral_native_polar",
+          "Boltzmann.HardSphere.NativeUnitOffsetPolarIncidence.measurable_fixed_height_profile"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1266NativeUnitOffsetPolarIncidence.lean",
+        "source_sha256": "f47b11b18273007208cf4591fbe9f2ba231d1756699fb67d39b48e016a6b27dd",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1266NativeUnitOffsetPolarIncidence.olean",
+          "tmp/C1266NativeUnitOffsetPolarIncidence.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.324,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-unit-polar-fixed-profile/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1267NativeRadialIncidenceAmbient.lean",
+      "target": "Boltzmann/HardSphere/NativeRadialIncidenceAmbient.lean",
+      "source_sha256": "556a7274650ebd05e44d2050513fe786a14dca5c06d98a38cb664e9471a96775",
+      "sha256": "556a7274650ebd05e44d2050513fe786a14dca5c06d98a38cb664e9471a96775",
+      "lines": 104,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeRadialIncidenceAmbient.lintegral_radial_weight_eq_ambient"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.NativeRadialIncidenceAmbient.lintegral_native_polar"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1267NativeRadialIncidenceAmbient.lean",
+        "source_sha256": "556a7274650ebd05e44d2050513fe786a14dca5c06d98a38cb664e9471a96775",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1267NativeRadialIncidenceAmbient.olean",
+          "tmp/C1267NativeRadialIncidenceAmbient.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.552,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-native-ambient-unit-polar-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1268PositiveRadiusHomogeneousScaling.lean",
+      "target": "Boltzmann/HardSphere/PositiveRadiusHomogeneousScaling.lean",
+      "source_sha256": "10ae3754dd7c0075f13e24b086f6cf522a2852b8f18a09ef1a4786ba2fbab890",
+      "sha256": "91bf8bb1d3c638bbb053b684c6f79e21e59dfb57f656b5d7960693fae8b87464",
+      "lines": 90,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.PositiveRadiusHomogeneousScaling.lintegral_positive_radius_scale"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1268PositiveRadiusHomogeneousScaling.lean",
+        "source_sha256": "10ae3754dd7c0075f13e24b086f6cf522a2852b8f18a09ef1a4786ba2fbab890",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1268PositiveRadiusHomogeneousScaling.olean",
+          "tmp/C1268PositiveRadiusHomogeneousScaling.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 5.83,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-unit-polar-explicit-profile-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1269NativePositiveOffsetIncidence.lean",
+      "target": "Boltzmann/HardSphere/NativePositiveOffsetIncidence.lean",
+      "source_sha256": "b34a9855c4620210f56dea1582871df66a0fd2ba442a994062110e9964243996",
+      "sha256": "bb74d9cb4c83f7235f091d6d1ddd44532e2939afbf4fa69a3fc28a345d80831f",
+      "lines": 138,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativePositiveOffsetIncidence.lintegral_positive_offset_eq_ambient"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1269NativePositiveOffsetIncidence.lean",
+        "source_sha256": "b34a9855c4620210f56dea1582871df66a0fd2ba442a994062110e9964243996",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1269NativePositiveOffsetIncidence.olean",
+          "tmp/C1269NativePositiveOffsetIncidence.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.866,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-unit-polar-fixed-profile/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1270NativeClockGapIncidence.lean",
+      "target": "Boltzmann/HardSphere/NativeClockGapIncidence.lean",
+      "source_sha256": "b3c5d730f72ad6b6cc56eb41a64453550db5efd841bfd9bb7fed8c6ed3d742c3",
+      "sha256": "50a07f3dd27974d70265965c4099358cfa5e46e6b0fc67e33c468bf34e31b4d0",
+      "lines": 104,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeClockGapIncidence.lintegral_clock_gap_eq_ambient",
+          "Boltzmann.HardSphere.NativeClockGapIncidence.lintegral_clock_gap_same_joint_test"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1270NativeClockGapIncidence.lean",
+        "source_sha256": "b3c5d730f72ad6b6cc56eb41a64453550db5efd841bfd9bb7fed8c6ed3d742c3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1270NativeClockGapIncidence.olean",
+          "tmp/C1270NativeClockGapIncidence.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.095,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c690-unit-polar-fixed-profile/results.json"
+      }
+    }
+  ]
+}

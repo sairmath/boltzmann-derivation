@@ -1,5 +1,37 @@
 # CC handoff: Boltzmann formalization
 
+## C690: Native positive-offset and signed clock-gap incidence (2026-09-20)
+
+C689 completed and actually pushed 2f58a7b93c52262bd9df125f57a700da774925cc,
+tree6bc4182f15e9c29846dec87e5ea7e44993116877. Build102.675s/all11strict143.070s
+and unchanged finalfull135.004s all actual0; safe MAIN FF, sairmath ordinary
+push and exact readback passed. Full log
+caa1aa052cb421902ab254b542ba46a681dd981d67f545f6872db1f78e2c1baf.
+The [source map](NATIVE_OFFSET_INCIDENCE_C690.md) follows locked
+P9.3(2) Case2 (9.39)--(9.40), printed81, complete80--83 context.
+Thirteen modules1603lines22public11private prove the genuine native
+positive-offset incidence/coarea law and original signed clock-gap law.
+The SAME original perpendicular coordinate survives by its exact inverse.
+Native sphere measures, d2/S0, density (1-a^2)^((d-3)/2), open radius
+threshold, real powers and arbitrary infinite measurable tests are retained.
+Positive finite slab mass, scalar reciprocal/dilation Jacobians and all
+profile measurability are derived, not supplied as residual premises.
+All current-hash scratch strict checks actual0; root/independent source,
+API and exact repair reviews passed.22public registered once;11private excluded.
+Production18675 completed actual0: build145.77s and all15 actual-path
+strict checks165.693s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA518a9b9e5fca49b3384ad60a3e0d5b65375ad17010df1e2f3393f232fd2ff342.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](NATIVE_OFFSET_INCIDENCE_C690_SHA256.txt) and
+[transport](NATIVE_OFFSET_INCIDENCE_C690_TRANSPORT.json) pin the exact sources.
+Next compose this proved incidence law with the original normalized C/C
+source and fixed readers; physical associated-integral/fixed-boundary
+identification, Case3/fullP9.3/P9.7/Section6 remain. No every-fixed physical,
+unrestricted Delta or first-eight closure claim. External ownership and
+protected MAIN unchanged.
+
+
 ## C689: Original Case2 cross-bottom coordinates and native height gain (2026-09-20)
 
 C688 completed and actually pushed 16bb8a3e68dc716bfa8a7399cd01632cb47f1e02, tree 16d6e5a1ea2a76ef83402e8b87fba7b7ade9cc0d.
