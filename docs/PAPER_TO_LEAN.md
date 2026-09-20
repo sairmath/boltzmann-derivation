@@ -41569,6 +41569,38 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 347: Proposition 4.5 and the Section-4 chain from the Appendix-A inputs (2026-09-19)
+
+Locked source: Proposition 4.5, printed page 35; Appendix A, printed pages
+186-188; Remark 3.16, printed page 30.
+
+Appendix A proves Proposition 4.5 from two classical facts: Alexander's, that
+off a null set the E- and T-dynamics are well defined with finitely many
+collisions on every bounded horizon, and the Liouville decomposition of page
+187, "we can divide `R^{2dN}` into a countable union of disjoint open sets
+`(O_α)` ... `H^E_N(t)`, when restricted to `O_α`, is injective and volume
+preserving".  This entry packages both as inputs and derives from them every
+part of Proposition 4.5 the Section-4 chain consumes.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Alexander's E-data | `AppendixAExtendedCertificates` with `.realization`, `_exceptional`, `.flowMap_eq` (`Proposition45AppendixAInputs.lean`) | Certificates, Remark-3.16 uniqueness, finite collision histories, and forward invariance off a null set. |
+| Its consequences | `.goodSetInvariant`, `.uniqueOnGoodSet`, **`.semigroupData`**, `.finiteCollisionHistories`, `.wellDefinedAE` | The three clauses of CYCLE 337's semigroup data, and Proposition 4.5(1) for the E-dynamics. |
+| Page 187's decomposition | `AppendixAExtendedInput` | Alexander's certificates plus the Liouville pieces at every time. |
+| **Proposition 4.5(3) and (4.4)** | `AppendixAExtendedInput.preservesL1`, `.finiteFibers`, `.flowMap_add`, `.flowOperator_add` | Both laws of (4.3) and the `L^1` preservation. |
+| **Proposition 4.5(2)** | `AppendixAExtendedInput.ae_flowMap_eq_original` | On the paper's `D_N`, almost everywhere (CYCLES 338-339). |
+| The T-side | `AppendixATruncatedCertificates` with `.realization`, `.wellDefinedAE`, `AppendixATruncatedInput` with `.preservesL1` | No invariance: Proposition 4.5(3) excludes the T-flow. |
+| Proposition 4.5(1) | `proposition45Part1Claim_ofAppendixA` | Both halves. |
+| **The Definition-4.8 sector dynamics** | `Definition48SectorAEDynamics.ofAppendixA` with `_extended` | The whole Definition 4.6 to (4.18) chain, and with CYCLES 331-334 equation (3.14), is inhabited from the Appendix-A inputs. |
+
+So Section 4 closes on exactly the two facts Appendix A itself invokes:
+Alexander's a.e. well-definedness with finite collision histories (with its
+forward-invariant good set) and the page-187 Liouville decomposition.  The
+construction of the decomposition from the collision-sequence partition is
+the classical Liouville theorem for the hard-sphere flow; its two building
+blocks, free flight and the collision reflection, are proved measure
+preserving in CYCLE 336.
+
 ## CYCLE 346: the (5.61) orbit sum is representative independent from (5.15) alone (2026-09-19)
 
 Locked source: Definition 5.7(2c) and equation (5.15), printed page 41;
