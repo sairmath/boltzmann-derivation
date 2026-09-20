@@ -1,5 +1,46 @@
 # CC handoff: Boltzmann formalization
 
+## C662: Original two-top O uniform log and signed RN gains (2026-09-20)
+
+C661 completed and actually pushed 9afded1a07c529d9af2bb33313e57660e642c359,
+tree c375faa52ed19ed5de38902086889e1309f9c66c. Build120.592s/all9strict194.502s and
+unchanged full126.378s all actual0;
+root/independent final QA, safe MAIN FF/sairmath push/readback passed.
+Full log 125c58d608dbc4fa54d097529b498c308eeff552d9b2f227827c312c685f06f3.
+The [source map](ORIGINAL_TWO_TOP_O_LOG_RN_C662.md) follows complete P9.3(1),
+printed78--79, and the constant convention on printed14. The exact O
+high/half/small/short coefficient sum has a uniform p+2 logarithmic bound,
+p=(d+1)*max(0,Cstar). High/half match the established incoming NUMERICAL
+coefficients by commutativity; no source orientations are compared.
+The transverse R-squared coefficient retains full3+T and the short term
+retains native sphere/ball measures. One further logarithm absorbs the
+explicit fixed constant. The threshold depends only on d, ellHi and tau,
+before upsilon, arbitrary real Cstar, endpoint phases, Q and finite B.
+For literal original fixedF.top0/G.top1, bondF.bottom1=G.top0, F=O/Gany,
+original D/all-edge-speed support and distinct layers OR literal9.22,
+the actual source theorem derives endpoint speeds in its nonzero branch,
+raw Q L1 and the normalized signed bound. B=0 and Q/B scaling preserve
+the SAME source/flags/clocks/support and epsilon factor. Strict paper
+0<upsilon<1/3 is retained by source consumers.
+The original scheduled-joint positive/negative weighted ALL-fixed marginal
+RN difference is measurable, agrees with the actual functional native-
+volume AE and has output eLpNorm infinity <=ofReal(B*eps^ups*abslog^(p+2)).
+Actual per-fiber L1 precedes signed decomposition; no global boundary L1,
+finite marginal mass, input ambient-essential trace or physical-fiber
+identification is assumed. Four modules694lines4public0private; current
+scratch strict0 and full root/independent source/API reviews PASS.
+Exact import/status-only promotion in Estimates preserves layer direction.
+Production98818 completed actual0: build92.171s and all6 actual-path
+strict checks119.32s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAa05b994e792d390b2a4156c204526c057dd90b248f0f59c9d4d9a0bd282a58e3.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_TOP_O_LOG_RN_C662_SHA256.txt) and
+[transport](ORIGINAL_TWO_TOP_O_LOG_RN_C662_TRANSPORT.json) pin sources.
+Other configurations, physical tests/events/sources, unrestricted Delta,
+fullP9.3/P9.7 and Section6 remain separate; no independent first-eight
+closure. External ownership, old proofs/gates and protected MAIN unchanged.
+
 ## C661: Original two-top O source and signed case gains (2026-09-20)
 
 C660 completed and actually pushed b6f5195efa3944a8b77fa0ee8009b85b632e8fdb,
