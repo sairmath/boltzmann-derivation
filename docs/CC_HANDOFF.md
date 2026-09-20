@@ -1,5 +1,39 @@
 # CC handoff: Boltzmann formalization
 
+## C645: Actual free-source lift and original normalization (2026-09-19)
+
+C644 completed and actually pushed5b3e8ad910dc51c3320216ec528c176e35219fd8,
+tree61b8e8ebc657d219fa0e4188e0424afa00fbe6e3. Production50052 actual0:
+build103.363s/all11strict210.421s; unchanged final61727 actual0/113.360s.
+Full log29a5933c86a5957baec0a9ced3a9f1df0253b89154638ac8f0d3b73756eb97e6.
+All QA and safe main FF/sairmath ordinary push/readback passed.
+The [source map](OUTGOING_ACTUAL_SOURCE_LIFT_C645.md) follows original
+Definition7.3(4)/P9.3(1), printed64--65/78--79. For the explicit outgoing
+bond F.top(slot)=G.bottom0 with original fixed F.bottom0/G.bottom1,
+a measurable lift rebuilds the original intermediate state from actual
+free-F bottom/output/signed-clock readers. The all-output seed/update
+identity derives actual phase alignment without assuming contact.
+The original retained-bottom source equals actual free-F source followed
+by ORIGINAL rawG at that lift, with SAME Q and every original fixed end,
+label and signed clock. Literal bottom3/edge7/star5 counting proves the
+original epsilon factor equals inverse epsilon^(d-1), for every real
+epsilon. Genuine original raw-atom fiber L1 and exact abs-integral identity
+follow from its actual zero/unitDirac law, not arbitrary kernel bounds.
+Four modules668lines6public4private; all current-hash scratch strict and
+root/independent source/helper reviews PASS. Exact import/status promotion.
+Production53756 completed actual0: build75.421s and all6 actual-path
+strict checks130.399s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA760b0f19f46097ddf71cde4ef28fb6e59e5a3a3abbb2efdf4ea2112f9cb3cc43.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OUTGOING_ACTUAL_SOURCE_LIFT_C645_SHA256.txt) and
+[transport](OUTGOING_ACTUAL_SOURCE_LIFT_C645_TRANSPORT.json) record exact hashes.
+Pointwise equality-cutoff support, outer original Q L1 and signed outgoing
+gain transport remain next. Other orientations/native mixed-fixed cases,
+physical prescribed indicators/sharp limits, fullP9.3/P9.7/Section6 remain
+open; no independent first-eight closure. External ownership, old proofs,
+dependency pins and protected main remain unchanged.
+
 ## C644: Original outgoing source and fixed-boundary transport (2026-09-19)
 
 C643 completed/pushed3b2e6eb3, tree266f4db0af162eee9106c7541c515d95853af55c,

@@ -1,0 +1,151 @@
+{
+  "base": "5b3e8ad910dc51c3320216ec528c176e35219fd8",
+  "inventory": {
+    "modules": 4,
+    "publics": 6,
+    "privates": 4,
+    "lines": 668
+  },
+  "transform": "Exact scratch import/status promotion with unchanged proofs/namespaces. Prove a measurable original-middle lift and exact all-output actual-free seed/update readback. Derive original bottom3/edge7/star5 counts and exact inverse radius factor for every real epsilon. Prove original retained-bottom source equals actual freeF source followed by original rawG at that lift, with SAME Q/fixed tuple/clocks. Prove genuine integrability and exact absolute integral identity on the actual zero/unitDirac fiber. No source/alignment/contact/L1/positivity/count premises added. Pointwise cutoff support, downstream signed gain transport and other orientations/physical/full Section6 remain open.",
+  "sources": [
+    {
+      "source": "tmp/C1016OutgoingOriginalMiddleLift.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOriginalMiddleLift.lean",
+      "source_sha256": "74d5089da20e0beb8ce9c6700d6314aa7e217a35668226c04a03a0ac5108a1cc",
+      "sha256": "592bb95c59389d1db2204b663e368d862d4ec2170110db144ba4eefd6edcccba",
+      "lines": 170,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalMiddleLift.originalMiddleLift",
+          "Boltzmann.Molecule.OutgoingOriginalMiddleLift.measurable_originalMiddleLift",
+          "Boltzmann.Molecule.OutgoingOriginalMiddleLift.originalMiddleLift_actual_free_seed_update"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OutgoingOriginalMiddleLift.originalMiddleLift_seed_update"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1016OutgoingOriginalMiddleLift.lean",
+        "source_sha256": "74d5089da20e0beb8ce9c6700d6314aa7e217a35668226c04a03a0ac5108a1cc",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1016OutgoingOriginalMiddleLift.olean",
+          "tmp/C1016OutgoingOriginalMiddleLift.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.788,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c645-outgoing-lift-normalization-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1017OutgoingOriginalNormalization.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOriginalNormalization.lean",
+      "source_sha256": "8d4d7e111bbf43cdbbb2b7952066247eb3fb2c662c7dca3a18ae516a09c21454",
+      "sha256": "8012d2096d89dbfb7428af2d3ec2773585b5b50d2ee480622fecd05282eeddbf",
+      "lines": 182,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalNormalization.associatedEpsilonFactor_eq_inv_pow"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OutgoingOriginalNormalization.bottom_edges_ne_of_atoms_ne",
+          "Boltzmann.Molecule.OutgoingOriginalNormalization.starEdges_card"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1017OutgoingOriginalNormalization.lean",
+        "source_sha256": "8d4d7e111bbf43cdbbb2b7952066247eb3fb2c662c7dca3a18ae516a09c21454",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1017OutgoingOriginalNormalization.olean",
+          "tmp/C1017OutgoingOriginalNormalization.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.227,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c645-outgoing-lift-normalization-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1018OutgoingOriginalActualFreeSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOriginalActualFreeSource.lean",
+      "source_sha256": "1d6718d1135d0ff3c359dea4663152918c042733e449ce80f6259535e4d35703",
+      "sha256": "529955582cbff4a0733e28643a2ab5a66a1fba20d44d3bb576b0d58081580447",
+      "lines": 237,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalActualFreeSource.lintegral_retainedOriginal_eq_actualFree_rawG"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OutgoingOriginalActualFreeSource.lintegral_rawAtom_local"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1018OutgoingOriginalActualFreeSource.lean",
+        "source_sha256": "1d6718d1135d0ff3c359dea4663152918c042733e449ce80f6259535e4d35703",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1018OutgoingOriginalActualFreeSource.olean",
+          "tmp/C1018OutgoingOriginalActualFreeSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.573,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c645-actual-free-original-source-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1019OriginalRawAtomAbsoluteIntegral.lean",
+      "target": "Boltzmann/Molecule/Definition73OriginalRawAtomAbsoluteIntegral.lean",
+      "source_sha256": "e642f3442b4d9ce1bf37c0a34552a8ddef54d3694428ae75ff24d484963c92a7",
+      "sha256": "6ea27cf2e58366b8dcc63e108355ceb7db5893051388e1d3b8e23ab1a5be0a72",
+      "lines": 79,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalRawAtomAbsoluteIntegral.integrable_and_integral_abs_eq_abs_integral"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1019OriginalRawAtomAbsoluteIntegral.lean",
+        "source_sha256": "e642f3442b4d9ce1bf37c0a34552a8ddef54d3694428ae75ff24d484963c92a7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1019OriginalRawAtomAbsoluteIntegral.olean",
+          "tmp/C1019OriginalRawAtomAbsoluteIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.621,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c645-original-fiber-absolute-scratch/results.json"
+      }
+    }
+  ]
+}
