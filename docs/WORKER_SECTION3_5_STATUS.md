@@ -412,3 +412,101 @@ the frozen gate; all production proofs and registrations are unchanged.
 Printed (4.2), actual
 (5.12)--(5.15), Lemma 5.9 on its M-prescribed dynamics, weighted
 (5.61)/(5.88), and supported composition (5.92)--(5.94) are not declared closed.
+
+## Checkpoint 5: actual replay, actual inputs and target AL reconstruction
+
+Eight new modules add 35 public declarations, all individually registered
+and audited. Each proof group passed strict trust-zero compilation with
+warnings as errors and explicit variables. The actual standalone build
+and the complete frozen gate are reported separately below.
+
+### Source map and honest scope
+
+- Definition 3.17, p.30, with Definitions 3.1(2) and 3.5, pp.26--27:
+  Section5PrescribedNextAtomUniqueness (5) and
+  Section5PrescribedHistoryReplay (7) prove the actual next C-atom is
+  unique for a physical unordered pair, using ancestor comparability on
+  the original oriented particle lines. Finite replay consumes the
+  actual chronological strict collision word and inserts exactly that
+  atom. Successful final subsets are unique and independent of the
+  certified future extension of the same closed history. Failure is
+  permitted. No reduction oracle, arbitrary completed-set selection or
+  history-locality premise is used. This is not yet equivalence to an
+  actual relative topological prefix with Footnote-6 layer semantics.
+- Presentation transport for Definition 3.17, needed before physical
+  (5.14)--(5.15): Section5PrescribedReplayNaturality (3) transports the
+  entire replay by the SAME actual atom and physical-pair equivalences.
+  The exact final set and existence/nonexistence of a successful replay
+  are preserved in both directions, with compatible normalized charts.
+  The proof uses actual parent-path gate naturality, not an assumed
+  coherence of oracle views. No prescribed-flow equality follows yet.
+- (5.25)--(5.29), pp.45--47:
+  Section5PhysicalAllowedMultiplierReconstruction (3) combines the
+  previous actual local factors with the EXISTING proved extensional
+  source reconstruction. The COMPLETE literal AL product now depends
+  only on the physically equivalent created target. Both former
+  reconstruction/factor boundaries are discharged. The third theorem
+  explicitly retains actual created-core flow/indicator naturality;
+  it is not unconditional original operator closure.
+- Literal input in (5.87), p.57, input factorization (5.91) and inverse
+  initial T1 in (5.93), p.58:
+  Section5Equation588InitialForestWeight (8),
+  Section5Equation591NativeUnsignedQ (1),
+  Section5Equation591LiteralSourceInput (4) and
+  Section5Equation591LiteralInputNaturality (4).
+  The actual first-piece link carrier is reindexed as the independently
+  selected literal forest. Its vertex is proved to be the SAME H0 birth
+  line used by the original density tensor. The complete actual input
+  equals genuine unsigned Q after inverse T1, with original fA, start
+  times, epsilon, and physical pair distances. Covariance under the
+  independently defined coherent source relation follows from actual
+  candidate data isomorphisms. The same constant initial-link boundary
+  convention is explicitly fixed on both sides. No arbitrary invariant
+  weight, Penrose covariance, flow conjugacy or weighted sum identity is
+  substituted for these concrete factors.
+
+The [endpoint source audit](SECTION5_ENDPOINT_SOURCE_AUDIT.md) records the
+precise remaining original-index issue. Existing consumed-fixed-end
+counterexamples obstruct ordinary-cut recovery on the CURRENT wider Lean
+carrier, but they are not a refutation of the paper. Remark 3.9 and the
+physical dictionary suggest a canonical endpoint convention whose faithful
+formal interface must still be justified. Definition 3.2 alone does not
+supply a Full premise to every later regular family. No silent restriction
+of original carriers, fixed-end support-vanishing claim, or final (5.88)
+closure is made.
+
+### Strict receipts
+
+- Next-atom uniqueness, five public: session 26047, exit zero.
+  Audit source: abd40f277501627e039c33ea7b8b353c5e243781296d285caa6908efa92657cf.
+  Log: 4366c5f3f09cfcc55d670420377e91b88610a67f6fcb15c99b30565505a39fc4.
+- Actual finite replay, cumulative twelve public: session 19966, exit zero.
+  Audit source: 1ffa2b521357121a22f9beed670b01f40cc217c1b823cdcb6b717f0d1af6b35f.
+  Log: 73180bec16d3f4cc152e35d1875b4f3291e2a1905c78bfbd0d18ff489a0f4d06.
+- Replay covariance, three new public, with exact producer proofs inlined:
+  session 35762, exit zero.
+  Audit source: e219e71c15d4dc4a2c121acd8e7b45c24b63250f6c145c6ae9cf98022dfbc131.
+  Log: 6bbbe9c3a2325f54bad278cbbe3e5b17744fcda716dbe4260deecfe5b0de7119.
+- Complete AL target reconstruction, three public: session 74633, exit zero.
+  Audit source: 76ce5041442f375b0ba6d55ddff754203d5064a601130423df8d015d88e0cfad.
+  Log: 969dc40ef8be358bc94d06edcd30a0fc9ad9b85815ba2f04347d9fc55ea2f772.
+- Actual forest factors, eight public: session 10335, exit zero.
+  Draft: a22c3e409d6bb1540e779bc30242fc482f3f485cabf56ff54b8a6b0240f0f040.
+  Log: 79c160cca443a981e19ea65bb12054670244b96e37fb2d2968bbecb73a2b493d.
+- Genuine unsigned Q, one public: session 62669, exit zero.
+  Draft: 0b6b7db1bd07ff0fadbd5e9d9d1065afa49027a64f95be1938ced0de24a5ab3f.
+  Log: 889903c5c7cd9dc9ec04256c987e0bf8b0939495777dce957fb6314b0bd3752d.
+- Complete literal source input, four public: session 57665, exit zero.
+  Draft: 2e336eb2d96e4d0c70ba4db3465e309f396fd2217ea81e4689840b5ec8229d9d.
+  Log: 6d34732bfd139bb37e21a4787729a58fc33e97e2056119419d397796db8bd3fe.
+- Actual input covariance, four public: session 65560, exit zero.
+  Draft: 563ab9b0aeb1358d5159eb55414d79920ddfc785532dfc3b32b1a5f72f77cb2e.
+  Log: 795f0d76ecac71a1f3120e04faec6f5760d3f582a1ebb22ca11513a56a05a757.
+
+Every report contains only propext, Classical.choice and Quot.sound.
+Independent full review of the replay-covariance proof and its direct
+gate-naturality dependency passed. Standalone integration PASSED: session
+57623, exit zero, 11636 jobs. Integration log SHA256:
+cf8bd5bcc5ca912b61a0e3cce48c9421013d43adf58018c74585a0b882f398dc.
+The frozen full ten-stage gate remains pending for this checkpoint.
+No chapter-closure claim is made.

@@ -19462,6 +19462,23 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## Sections 3--5 closure worker: actual replay and original input factors
+
+Checkpoint 5 adds 35 registered declarations in eight new modules. The
+[English worker ledger](WORKER_SECTION3_5_STATUS.md#checkpoint-5-actual-replay-actual-inputs-and-target-al-reconstruction)
+maps every group to the original source pages and records strict receipts.
+The actual physical-pair replay has unique completed subsets, is independent
+of certified future extensions, and is covariant under actual molecule-data
+maps. This does not yet identify it with the Footnote-6 relative prefix.
+The complete physical AL product is reconstructed from its actual target.
+The literal forest factor and H0 tensor use the SAME initial line; original
+unsigned Q after inverse T1 equals the actual source input. This input is
+proved covariant under coherent source isomorphisms, without Penrose or
+flow covariance assumptions. Full weighted (5.61)/(5.88) and the actual
+prescribed-flow composition remain open. The separately recorded endpoint
+audit distinguishes a current formal-carrier obstruction from a claim
+against the paper. Strict proofs pass; the full gate is pending.
+
 ## Sections 3--5 closure worker: actual AE comparison and physical factors
 
 Checkpoint 4 adds 68 registered declarations in 11 modules. Its complete
