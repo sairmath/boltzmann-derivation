@@ -1,5 +1,41 @@
 # CC handoff: Boltzmann formalization
 
+## C659: Original two-top uniform logarithmic gain (2026-09-19)
+
+C658 completed and actually pushed 3cd7aeb651d8dabf0245e1a7d77ebe5d25fe15d7,
+tree a0aa997199fa8f98038dccb86486c4d253381c07. Build101.139s/all7strict173.389s and
+unchanged full138.129s all actual0;
+root/independent final QA, safe MAIN FF/sairmath push/readback passed.
+Full log ebf4f19af1c5e2b71f8ef1a2ea9146855f8f07c24450869b175bc6ccb2ca016c.
+The [source map](ORIGINAL_TWO_TOP_UNIFORM_LOG_C659.md) follows complete
+P9.3(1), printed78--79, and the constant convention on printed14.
+The exact native high/half/small/short coefficient sum is compared to
+the established numerical majorant; its serial term is only nonnegative
+padding. Two angular logarithms remain and one further logarithm absorbs
+the explicit constant, giving exponent (d+1)*max(0,Cstar)+3.
+The epsilon threshold depends only on d, ellHi and tau and precedes
+upsilon, fixed parameters, arbitrary real Cstar, Q and finite real B.
+In the original fixedF.top0/G.top1, F=C/Gany geometry, distinct layers
+OR literal9.22 and all-edge speed/original-D support imply actual raw L1
+and the signed normalized bound B*epsilon^upsilon*abslog^((d+1)*max0Cstar+3).
+The range is strict0<upsilon<1/3. Fixed endpoint speed bounds come from
+one actual nonzero/readback witness, not a supplied speed/L1/source law.
+Scaling Q/B for B>0 preserves the same source/support; B=0 forces Q=0.
+Three modules514lines3public0private, all current-hash scratch strict0
+and root/independent full source/API reviews PASS. Estimates placement
+respects the existing dependency direction, with namespaces unchanged.
+Production8908 completed actual0: build82.696s and all5 actual-path
+strict checks107.639s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAaed48ffe04a2be6a5c911aadcbe38628c59e71ba302ba29bebd00778fa03d656.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_TOP_UNIFORM_LOG_C659_SHA256.txt) and
+[transport](ORIGINAL_TWO_TOP_UNIFORM_LOG_C659_TRANSPORT.json) pin sources.
+Pointwise test bounds stay pointwise. Original-boundary signed RN/output
+essential bounds, other geometries, physical tests/events, unrestricted
+Delta, fullP9.3/P9.7 and Section6 remain separate. No independent first-eight
+closure; old proofs, gates, external ownership and protected MAIN unchanged.
+
 ## C658: Original two-top branch assembly and signed original cases (2026-09-19)
 
 C657 completed and actually pushed 5ef11ba1637e53fa414d8915cfebcf44841077e0,

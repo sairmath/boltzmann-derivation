@@ -1,0 +1,114 @@
+{
+  "base": "3cd7aeb651d8dabf0245e1a7d77ebe5d25fe15d7",
+  "inventory": {
+    "modules": 3,
+    "publics": 3,
+    "privates": 0,
+    "lines": 514
+  },
+  "transform": "Exact import/status-only promotion. P9.3(1), complete printed78--79, fixed-constant convention printed14. Preserve original fixed F.top0/G.top1, sole F.bottom1=G.top0 bond, F=C and either G kind, SAME retainedTOP source, Q, clocks, D and epsilon normalization. Native high/half/small/short B=1 coefficients are bounded numerically using both fixed speeds derived only from an actual nonzero/readback witness. The old serial term is solely nonnegative numerical padding, not a source branch. Keep two angular logarithms and absorb the explicit dimension/layer/tau constant into one more log: exponent (d+1)*max(0,Cstar)+3. Threshold precedes upsilon, fixed phases, arbitrary real Cstar, Q and finite real B. Strict0<upsilon<1/3; original distinct layers OR literal9.22. Actual raw L1 precedes the signed bound, no L1/fixed-speed/source/contact premise. Q/B scaling for B>0 and pointwise Q=0 for B=0 yield B*eps^ups*logpower. Bounds stay pointwise, not ambient essential traces. No RN/physical/other orientations/unrestrictedDelta/fullP9.3/P9.7/Section6 closure. Estimates-layer placement preserves dependency direction; namespaces unchanged.",
+  "sources": [
+    {
+      "source": "tmp/C1088OriginalTwoTopUniformLogCoefficient.lean",
+      "target": "Boltzmann/Estimates/OriginalTwoTopUniformLogCoefficient.lean",
+      "source_sha256": "cf3868ed2839ebe0825ae331d4937867d49342b27b08c32f259897f3ee10659b",
+      "sha256": "b6f025b9cf5f57a3370bf785fb819be8223c06800b3daffc56ee61a9e4e60cbd",
+      "lines": 204,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.OriginalTwoTopUniformLogCoefficient.original_two_top_coefficient_toReal_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1088OriginalTwoTopUniformLogCoefficient.lean",
+        "source_sha256": "cf3868ed2839ebe0825ae331d4937867d49342b27b08c32f259897f3ee10659b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1088OriginalTwoTopUniformLogCoefficient.olean",
+          "tmp/C1088OriginalTwoTopUniformLogCoefficient.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 33.922,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c659-original-two-top-uniform-log-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1089OriginalTwoTopUniformLogGain.lean",
+      "target": "Boltzmann/Estimates/OriginalTwoTopUniformLogGain.lean",
+      "source_sha256": "d7a2472599e7cad35f72fcb889ed1e2fb4ae98eca55b3737ddb4ccc32f95156c",
+      "sha256": "94e9593bc2201423b726932cd12f295a72affdda66e737e4a4b93f3cae2d15c5",
+      "lines": 151,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopUniformLogGain.integrable_and_abs_normalizedIntegral_le_original_cases_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1089OriginalTwoTopUniformLogGain.lean",
+        "source_sha256": "d7a2472599e7cad35f72fcb889ed1e2fb4ae98eca55b3737ddb4ccc32f95156c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1089OriginalTwoTopUniformLogGain.olean",
+          "tmp/C1089OriginalTwoTopUniformLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.164,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c659-original-two-top-uniform-log-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1090OriginalTwoTopScaledUniformLogGain.lean",
+      "target": "Boltzmann/Estimates/OriginalTwoTopScaledUniformLogGain.lean",
+      "source_sha256": "a7034149bb3629cc275c590d58e439a80bb165ff115f02c0d3d290c5f80eaf3b",
+      "sha256": "9d3ac63d9143373bb884f4b42bd1bdd533d78eb47cd4ebf32fdb2085a5db683f",
+      "lines": 159,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopScaledUniformLogGain.integrable_and_abs_normalizedIntegral_le_scaled_original_cases_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1090OriginalTwoTopScaledUniformLogGain.lean",
+        "source_sha256": "a7034149bb3629cc275c590d58e439a80bb165ff115f02c0d3d290c5f80eaf3b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1090OriginalTwoTopScaledUniformLogGain.olean",
+          "tmp/C1090OriginalTwoTopScaledUniformLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 33.599,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c659-original-two-top-scaled-uniform-log-scratch/results.json"
+      }
+    }
+  ]
+}
