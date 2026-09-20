@@ -19462,6 +19462,30 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## Sections 3--5 closure worker: structural classes and nonconstant sums
+
+Checkpoint 3 on codex/section3-5-closure adds 157 registered declarations
+in 15 modules. Detailed original-page mappings, exact carriers, strict
+aggregate hashes and remaining physical premises are recorded in
+[the worker ledger](WORKER_SECTION3_5_STATUS.md#checkpoint-3-original-structural-carriers-and-nonconstant-sums).
+
+The actual native cut/glue correspondence now reaches the ENTIRE original
+Proposition325SourceExactFRootFiber, without a blanket fullness premise or
+the old label kernel. The relation uses actual piece-data isomorphisms and
+coherent adjacent interfaces; it is not defined by the candidate image.
+Actual nonconstant permutation sums retain the original allocation counts
+and factorials. Ordered Penrose selection transports AL and AL-prime, with
+the actual physical source bridge proved. Equation (5.90) now uses the
+same selected native pieces for exact epsilon factors and product-volume
+coordinate transport.
+
+These statements do not identify arbitrary data isomorphisms with printed
+(5.15), the decoded (5.61) product weights with physical weights, or the
+structural (5.88) class equivalence with its original weighted sum. The
+physical operator and AE-domain frontiers remain explicit. All 157 new
+declarations pass strict aggregate compilation and individual standard-axiom
+checks; full-repository validation is still pending.
+
 ## Sections 3--5 closure worker: actual-history comparison checkpoint
 
 Branch `codex/section3-5-closure`, based on `58ecabfc`. This entry is a

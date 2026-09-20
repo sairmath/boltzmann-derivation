@@ -11,7 +11,7 @@ import Boltzmann.HardSphere.ExtendedDynamics
 
 Source: arXiv:2408.07818v3, Definitions 4.3 and 4.6, Proposition 4.7.
 This is a minimal port of the exact graph insertion/word-prefix arguments
-from the Section4 component-cap development. It has no cutting, collision
+from the prior Section15 component-cap development. It has no cutting, collision
 word admission, measurable selection or AE-rigidity dependency.
 The final physical comparison below is new and uses finite-history
 certificate uniqueness on the actual pre-collisional source histories.

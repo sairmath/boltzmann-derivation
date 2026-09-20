@@ -42,12 +42,15 @@ The baseline is being rebuilt in this isolated checkout.
    must not duplicate these results or assert unconditional reconstruction
    on that carrier. The original nonconstant-weight, order-preserving
    multinomial argument of (5.64)--(5.69) is the active sum route.
-3. Fullness removes the fixed-end loss in (5.88). It does not itself prove
+3. The entry audit identified fullness as one way to remove the fixed-end
+   loss in (5.88). Checkpoint 3 below proves a less restrictive route on
+   the ENTIRE original root fiber using the exact consumed-end condition.
+   Fullness does not itself prove
    `Equation588RequiredLabelKernelExact`: that condition also retains
    unnecessary literal intermediate label names. Printed pages 57--58
    merge unlabeled pieces and retain the terminal root labels. The active
-   route uses an explicit full subcarrier and coherent interface
-   isomorphisms, with actual cut/glue inverses. Existing counterexamples
+   route now uses coherent interface isomorphisms and actual cut/glue
+   inverses without a blanket fullness premise. Existing counterexamples
    and existing wider carriers are not silently redefined.
 4. Total legacy Definition-4.3 reduction interfaces have an independently
    proved first-band obstruction. Genuine positive-band history witnesses
@@ -61,7 +64,7 @@ The baseline is being rebuilt in this isolated checkout.
   pushes, and quota checks.
 - Section-5.61 worker: actual allocation/component-permutation action and
   original nonconstant weighted regrouping; no repeated assembly engine.
-- Section-5.88 worker: explicit full carriers, full cut/glue preservation,
+- Section-5.88 worker: exact native cut/glue preservation,
   terminal-root-only coherent class correspondence.
 - Section-4.3 worker: genuine positive-query incoming-history reductions,
   governing-decision invariance, and physical consumers without a total
@@ -152,3 +155,113 @@ quantifying the component premises over arbitrary data isomorphisms is a
 strict strengthening, not a proof of those premises. Existing conditional
 theorem bodies and statements are unchanged. Full-repository verification
 is still pending; no closure or ten-stage receipt is claimed here.
+
+## Checkpoint 3: original structural carriers and nonconstant sums
+
+Fifteen new modules contain 157 registered public declarations. Every
+declaration was checked with trust zero, warnings as errors and explicit
+variables in a complete aggregate of its changed dependencies, and every
+public axiom report contains only propext, Classical.choice and Quot.sound.
+Standalone production integration and the full ten-stage gate are separate
+checks; neither is claimed completed by this checkpoint entry.
+
+### Source map and exact scope
+
+- Definition 4.3 and (4.2), printed p. 35:
+  Section4IncomingHistoryGateInvariant (3 declarations) proves equality of
+  the actual finite-history gate and ANY genuine incoming positive-band
+  reduction's gate. The original layer width is arbitrary; terminal
+  collision histories are retained. No inconsistent total oracle is used.
+- Proposition 5.16, (5.61)--(5.69), pp. 53--54:
+  Section5Equation561PhysicalReassembly (6), CompleteFiberOrder (2),
+  RetainedOrbitOrder (4), NonconstantSums (4), and RetainedOrbitMarked (2)
+  preserve actual root and nonroot labels, the full ambient permutation,
+  each component permutation, exact markings, and original factorials.
+  Physical creation targets and their complete-component restrictions have
+  the initial-link coverage required by the EXISTING assembly theorem.
+  No duplicate assembly engine is introduced. The retained covariance
+  instance follows from the PRINTED fixed-root order-preserving (5.15),
+  which remains a physical input rather than a proved operator law.
+  The sum identities are unconditional for their explicitly decoded product
+  weights. The full later-layer class carrier is retained; at layer one
+  the class identity is on the link-covered carrier. Identification with
+  the physical ambient weight and its first-layer support is still open.
+- Complete-component restrictions in (5.26)--(5.29), pp. 46--47:
+  Section5ComponentRestrictionComparison (5) constructs the exact
+  molecule-data isomorphism between ANY two complete realizations of the
+  SAME restriction. It preserves all five primitive carriers, all
+  incidence maps, layers, and the unordered initial-link endpoint pairs.
+- Actual layered cutting and (5.88), pp. 57--58:
+  Section5LayerCutNaturality (34) transports native cut atoms, ports,
+  occurring lines, incident and synthetic edges, initial links, and their
+  actual owner readers under a full data isomorphism.
+  Section5Equation588TerminalAnchoring (18), CoherentInterfaces (6),
+  ConsumedFreeIndex (13), and StructuralClassEquiv (9) give a genuine
+  equivalence with Proposition325SourceExactFRootFiber on the ENTIRE
+  original root fiber. Only terminal root labels are anchored; intermediate
+  labels are presentation data. The left relation consists of actual
+  piece-data isomorphisms and adjacent-interface commutative squares, NOT
+  equality of candidate outputs. Literal cut recovery proves the inverse.
+  The exact consumed-ends-free condition is automatically satisfied by cuts
+  of every original molecule. Neither Full nor the old required-label
+  kernel nor a target-image condition is assumed.
+  This closes the structural cut/glue class correspondence, NOT the
+  independently indexed, physically weighted sum (5.88).
+- Penrose selection, (5.20)--(5.25), pp. 43--47:
+  Section5PenroseOrderedNaturality (36) proves covariance of the actual
+  graph distances, chosen parent edges, discovery order, both selection
+  regimes, AL and AL-prime under an EXPLICIT edge/root order isomorphism.
+  Section5PhysicalPenroseAllowedNaturality (4) constructs that isomorphism
+  from actual physical-label-preserving source presentations and discharges
+  the former allowed-membership boundary premise. The separate physical
+  interaction-factor equality is NOT supplied by this combinatorial proof.
+  No arbitrary molecule-data covariance or orbit constancy is inferred.
+- First identity (5.89) and (5.90), printed p. 58:
+  Section5Equation590NativeMeasure (11) identifies the candidate's nonroot
+  lines with the disjoint union of the SAME selected pieces' nonroot lines.
+  It proves the exact integer epsilon exponent, the original epsilon
+  prefactor product for nonzero epsilon, and the actual volume-preserving
+  phase-coordinate equivalence, including integrability equivalence and
+  integral transport. No fullness, label-kernel or consumed-end premise is
+  needed. Input-density (5.91) and flow composition (5.92) remain separate.
+
+### Auditable strict receipts
+
+The following aggregate source/log SHA256 pairs record the exact checked
+proof bodies; production module imports are integrated separately.
+
+- Incoming-history extension, all 53 declarations: session 97284, exit zero.
+  Source: tmp/Section4IncomingInvariantAuditDraft.lean.
+  Log: tmp/section4-incoming-invariant-audit.log.
+- Actual allocation, order, physical reassembly and nonconstant sums:
+  all 28 declarations, session 43249, exit zero.
+  Source: b8137480de71ba9d93ddf1d870e266b04a7e8e7aea31eeed985ac5c97e77dc7f.
+  Log: 4cbe3596f9b22e84ca58774ca35dfa0f3769f6bedd0d6930f9c99fffcf7b5790.
+- Restriction comparison, all 5 declarations: session 80894, exit zero.
+  Source: ee95607d8de23c76d2c470e06ef4b4998965e67a6d20ab0ed4911de60f2f3bf4.
+  Log: 5a364a7bcc09e14675646a35c156b2c55244c6b0a3155e5c75eb22af12109e53.
+- Native cut and structural class correspondence, all 80 declarations:
+  session 99701, exit zero.
+  Source: 25425b4a4dec2c5dacb97231e38cbc2ca1be567b6ed33713cdd1e721a4432cfc.
+  Log: 7e71e46c987ac568fa067666f939e442c74c1adf1994b32e51c768665edc30f5.
+- Ordered Penrose selection and actual source bridge, all 40 declarations:
+  session 6019, exit zero.
+  Source: a987a9daa5d9dcc2367884c25e14a1811f3326d9b517ef245cbf1f91972e64a4.
+  Log: 253915653e924d395485722f523c86d8069c889eb7189ac0fa329819d9975cce.
+- Native (5.90), all 11 declarations: session 83165, exit zero.
+  Source: 7e7f22ed3a50e9ace5a792e92a881b020b7e34b02b10cfe7e27bc45d62cc840e.
+  Log: d1d92434266dab1ef853b64aee1784fabb6bd3c96b847f93ade1a7ed76f3df37.
+
+The first working-tree build compiled its module graph and then failed at
+the umbrella because the umbrella had acquired NEW imports after the build
+started. This is not a passing full-build receipt. The fresh build with the
+updated graph subsequently PASSED: session 21434, 11617 jobs, exit zero.
+Its log SHA256 is cb0d27d9d6cc5c9785845a4d224d7c97e435970af6705d2eaeeaf3b81bd4bfde.
+The complete ten-stage verification is still pending.
+Independent full review of both ordered-Penrose modules and their exact
+selection-fiber/source-isomorphism dependencies found no correctness issue.
+In particular, the insertion-fiber characterization derives AL covariance
+without assuming covariance of the forbidden set.
+Original Proposition 4.7's common AE output set,
+literal physical Penrose weights, original (5.61)/(5.88), and supported
+layered flow composition remain open; Sections 3--5 are not declared closed.
