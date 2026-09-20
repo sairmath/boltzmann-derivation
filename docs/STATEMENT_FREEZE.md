@@ -1,5 +1,39 @@
 # Statement review and freeze ledger
 
+## C674: Intrinsic input norm and actual unwindowed time boundary (2026-09-20)
+
+C673 completed and actually pushed 3892bf4bde58239bfd972bcd737c04ac1b230013,
+tree 5e9dc648c2f9a6d91ead1cfe3b0faf9d8fd691e0. Build80.303s/all7strict142.075s and unchanged
+full104.085s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log b6b9890796d533e8e3f5e635911f9921db0be99b6e583b5cff72576680479453.
+The [source map](NATIVE_INPUT_TIME_BOUNDARY_C674.md) follows literal
+Definition7.3/Remark7.4, printed64--65, and P9.3(1), printed78--79.
+Six modules912lines9public3private remove two concrete dependencies:
+the actual whole33A native signed RN gain now uses the SAME source's
+intrinsic L-infinity input norm instead of a supplied global B; and the
+UNWINDOWED original joint measure gives zero mass to the strict time-domain
+boundary. A bounded measurable representative preserves zeros and both
+signed weighted measures exactly. Genuine dependent two-contact expansion
+and first-fixed partner-position coarea prove equal-clock nullity; actual
+whole33A+wellformed+regular+seven supplies time injectivity. General fixed-time
+avoidance handles literal layer endpoints; parent acyclicity handles ties.
+Original Q, fixed flags, phases, clocks, layers and epsilon factors remain.
+All six CURRENT-hash scratch strict checks actual0 and full source/API
+review PASS; fixes were elaboration-only, with unchanged public statements.
+Production11575 completed actual0: build68.997s and all8 actual-path
+strict checks149.971s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA03e6e2a0c3b9eb1706df176d71150c0e69de7cb1c546897fb0d4a2410c1a51a4.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](NATIVE_INPUT_TIME_BOUNDARY_C674_SHA256.txt) and
+[transport](NATIVE_INPUT_TIME_BOUNDARY_C674_TRANSPORT.json) pin the sources.
+The norm is source-intrinsic, not an ambient essential bound restricted to
+a singular trace. Boundary nullity is not yet sharp-D profile convergence.
+Physical Delta/every-fiber identities, other P9.3 cases, full P9.3/P9.7 and
+Section6 remain separate. No independent first-eight closure claimed;
+external ownership and protected MAIN work-split remain unchanged.
+
 ## C673: Native signed gain from actual whole33A geometry (2026-09-20)
 
 C672 completed and actually pushed bf375fac96c55c77012b159650429231fa921c81,
