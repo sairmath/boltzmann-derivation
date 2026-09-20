@@ -1,5 +1,43 @@
 # Progress log
 
+## C666: Original incoming mixed-O native boundary and two-pair source (2026-09-20)
+
+C665 completed and actually pushed 6bb2fbeae987a4ce47bf7893aa9abb32a1ad8921,
+tree 56026f184bea92248a2133153f901ed99a38916f. Build78.252s/all6strict118.779s and unchanged
+full103.902s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact readback passed.
+Full log 508d01d7c59495904b8273731241e66a9b101d3c01a55b97e43be1359d69f58e.
+The [source map](INCOMING_O_MIXED_NATIVE_SOURCE_C666.md) follows complete
+P9.3(1), printed78--79, and Definition7.3(4), printed64--65. The literal
+original fixed ends are F.top0/G.bottom1, with bondG.top0=F.bottom(slot)
+and G=O. The ORIGINAL ALL-fixed carrier, labels, full state and both
+signed clocks are preserved. The native top-line triple and fixed pair
+charts have scalar-one volume. Actual O top/bottom equality is used only
+under the original joint source before backward disintegration. Its
+arbitrary boundary/state test then regroups over native ALL-fixed volume
+and one free top phase. Joint measurability is proved from the actual
+s-finite backward kernel. Both bond slots force the original G/F order;
+the literal F owner update supplies G's dependent input and proves its
+other phase is untouched. The actual two-pair expansion therefore
+retains the complete terminal decoder without alignment/contact/source/
+L1/finite-mass premises. Six modules1050lines14public5private; current
+scratch strict0/root+independent full-source/API/paper reviews PASS.
+Exact import/status promotion, public declarations once/private excluded,
+old proof modules unchanged. C1121 adds its missing API import; C1124
+uses an explicitly typed measurable test, with public statement unchanged.
+Production37208 completed actual0: build82.671s and all8 actual-path
+strict checks158.939s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA7be53889831ae7b7a3e682ae63f21f1f09fb4589097e96f2c1088e6bdd37ec64.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](INCOMING_O_MIXED_NATIVE_SOURCE_C666_SHA256.txt) and
+[transport](INCOMING_O_MIXED_NATIVE_SOURCE_C666_TRANSPORT.json) pin sources.
+This is an integrated actual-source identity, not an every-tuple physical
+conditional law, unrestricted Delta, normalization or analytic gain.
+Mixed contact/support/log consumers, finite whole33A orientation coverage,
+physical tests, fullP9.3/P9.7/Section6 remain separate. No independent
+first-eight closure; external ownership/protected MAIN remain unchanged.
+
 ## C665: Original serial two-top uniform log and signed RN gain (2026-09-20)
 
 C664 completed and actually pushed a1435f6427bf51e25844029fe74ab96824a66a9b,
