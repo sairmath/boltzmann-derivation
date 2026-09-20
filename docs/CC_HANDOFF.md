@@ -1,5 +1,39 @@
 # CC handoff: Boltzmann formalization
 
+## C693: Original cross-bottom supported native gain (2026-09-20)
+
+C692 completed and actually pushed 01d5cf59fcceb93ac813c49fe3870c454d2efc9c,
+tree0231c590b0da7c7eda8d7249587bdfbae67fab9b. Production build135.460s/
+all9strict161.701s and unchanged full128.290s actual0. Root/independent
+final QA, safe MAIN FF, ordinary sairmath push and exact remote readback
+passed. Final log 71473e230b45bfc0996dba4cd80bbcd603f49190704eac5a117bb373209ffac7.
+
+The [source map](ORIGINAL_CROSS_BOTTOM_GAIN_C693.md) follows locked
+P9.3(2) Case2, printed78--81, (9.23),(9.35)--(9.40).
+Six modules1078lines6public3private derive native cutoffs and distinct
+incident-edge velocity gaps from the SAME original-Q support. The actual
+native coefficient is bounded by epsilon^upsilon, retaining dimension2,
+the native height factor and intrinsic sphere mass. Original weighted
+ALL-fixed marginal/RN domination follows from the derived C692 source
+identity. Native ball scaling and logarithmic absorption give the exact
+real exponent (((d-1):Real)+2)*Cstar+1, with a threshold chosen before
+upsilon, Cstar and Q. No source/profile finiteness, transformed support,
+density domination or conditional-law premise is inserted.
+All six current-hash scratch strict checks completed actual0 with required
+flags and empty logs. Independent source/API/exact-repair reviews PASS.
+[Freeze](ORIGINAL_CROSS_BOTTOM_GAIN_C693_SHA256.txt) and
+[transport](ORIGINAL_CROSS_BOTTOM_GAIN_C693_TRANSPORT.json) pin sources.
+Production93504 completed actual0: build161.059s and all8 actual-path
+strict checks145.596s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAa17376c813b7d9c887481a6f4bf7327e4be52c4b83f74544f9e7976356f8da2d.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Next derive actual signed source-product integrability and the boundary
+test gain. Every-prescribed physical associated-integral correspondence,
+Case3/fullP9.3/P9.7 and Section6 remain. No unrestricted Delta or independent
+first-eight closure. External ownership/protected MAIN unchanged.
+
 ## C692: Original cross-bottom native boundary measure (2026-09-20)
 
 C691 completed and actually pushed 5cd20d94a44dc5d1aa22c7274351a331093c052a,
