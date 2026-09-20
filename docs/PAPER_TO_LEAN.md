@@ -1,5 +1,37 @@
 # Paper-to-Lean crosswalk
 
+## C643: Original different-layer gain and both paper alternatives (2026-09-19)
+
+C642 completed/pushed2c8bdcbe after build66.007s/all6strict134.735s,
+unchanged full120.302s actual0 and all QA/safeFF/sairmath push/readback.
+Full log91e7d18bd58e1fd143b574b882887f4a0e64da30b307e547294c65405b0ab834.
+The [source map](ORIGINAL_DISTINCT_LAYER_GAIN_C643.md) follows locked
+P9.3(1), printed78--79, especially the original distinct-layer short-time
+case. ONE original nonzero-Q witness gives actual incoming speeds, original
+D/clock/contact without(9.22). Actual G fiberL1, joint profile measurability,
+canonical atom and original normalization are derived; the existing source
+gain now consumes SAME Q with exact Kshort+Khigh+Khalf+Ksmall and outerL1.
+The native short coefficient plus existing three-term majorant yields
+Ktotal independent of epsilon/endpoints/Cstar/Q. A threshold fixed before
+tuple/Q gives coefficient-one epsilon^upsilon L^((d+1)max0Cstar+2);
+nonzero-source endpoint bounds are derived, not supplied. Original absQ
+weighted ALL-fixed marginal domination follows. The literal paper
+different-layer OR(9.22) alternatives now share that threshold and gain.
+Six modules1133lines6public0private; all first current-hash scratch strict
+checks and root/independent full-source reviews PASS. No source/fiber/L1,
+endpoint/alignment or ambient-AE restriction premise is introduced.
+Production60720 completed actual0: build101.376s and all8 actual-path
+strict checks176.478s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA4ec61d8aa12616532d2325ecda8a3fa57ec81475bb89e5e3495b20c99d035de3.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_DISTINCT_LAYER_GAIN_C643_SHA256.txt) and
+[transport](ORIGINAL_DISTINCT_LAYER_GAIN_C643_TRANSPORT.json) retain exact promotion.
+Other orientations/cases, physical indicators/discontinuous approximation
+passages and fullP9.3/P9.7/Section6 remain open. No first-eight closure.
+Original clocks/fixed ends/native measures/factor and external ownership/
+protected main edit remain unchanged.
+
 ## C642: Original fixed-boundary distributional logarithmic gain (2026-09-19)
 
 C641 completed/pushed1aa84b0d after build83.022s/all6strict141.666s,
