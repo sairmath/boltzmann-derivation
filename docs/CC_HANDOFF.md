@@ -1,5 +1,38 @@
 # CC handoff: Boltzmann formalization
 
+## C679: Original two-clock signed residual-profile limit (2026-09-20)
+
+C678 completed and actually pushed 493ad07c1fb11c00c4fcb2e51cdb3224eb0d4677,
+tree aa470d81dfb684876d9cfc594e5e422292a2edf0. Build63.417s/all5strict106.691s and unchanged
+full105.933s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log 58c5c306192fbdaba227bb145f8366e5d96d94b65aa813b053f06e35b52f3a98.
+The [source map](ORIGINAL_TWO_CLOCK_PROFILE_LIMIT_C679.md) follows the
+two-position residual elimination in P9.3(2) Case1, (9.33)--(9.34).
+Three modules333lines5public1private derive native product-profile unit mass,
+L1 and approximation for the SAME continuous compact signed test. C678's
+inverse chart is now proved to be a homeomorphism; compact-test pullback,
+exact signed transport and L1 transfer follow with abs(t2-t1)^(-d).
+The original positive-scale two-profile integrand is genuinely integrable,
+and its limit is the inverse time-gap power times the SAME Q at the literal
+zero-residual common phase. Both signed clocks and original endpoint phases
+are unchanged. Only unequal clocks; all natural dimensions including zero.
+All three current-hash scratch strict checks actual0; full source/API review
+PASS. A local native-product Haar instance repaired elaboration only, with
+no new theorem premise. No profile continuity premise is added.
+Production85717 completed actual0: build54.302s and all5 actual-path
+strict checks110.263s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA8a606a1174412d90ec40a460378b36a1aba74104cbc30ba7126f74d40eae669d.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_CLOCK_PROFILE_LIMIT_C679_SHA256.txt) and
+[transport](ORIGINAL_TWO_CLOCK_PROFILE_LIMIT_C679_TRANSPORT.json) pin sources.
+This is a fixed-clock compact-test limit, not an exchange through remaining
+time/normal/perpendicular-velocity integrals or an actual singular-source law.
+Velocity-output disintegration, opposed C/C source correspondence, singular
+weights, other 33B cases and full P9.3/P9.7/Section6 remain separate.
+External ownership/protected MAIN unchanged; no independent first-eight closure.
+
 ## C678: Original two-clock residual Jacobian and same-test substitution (2026-09-20)
 
 C677 completed and actually pushed 12d4fe7bc849c4d2433319c7795ff0bf2d03b5e6,
