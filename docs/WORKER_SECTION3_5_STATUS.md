@@ -796,3 +796,37 @@ The current formal-carrier endpoint obstruction is a faithfulness audit,
 not a claim that the paper is false. Chapter 4's particle-cap reading and
 its external Alexander/Liouville inputs remain explicitly distinguished
 from the inconsistent literal atom-cap reading described above.
+
+## Checkpoint 8: genuine replay-rule certificate covariance
+
+Section5CausalReplayCertificateTransport adds four registered declarations.
+Source: Definitions 3.15--3.17 and the coordinate change needed for (5.15),
+arXiv:2408.07818v3, pp.29--30,42. The proved TOTAL governing covariance
+discharges the existing certificate transport's entire compatibility
+premise. The target certificate is constructed with its literal inverse
+coordinate trajectory. A SEPARATELY supplied target certificate agrees
+on every finite closed query window by the proved finite-history
+uniqueness theorem, not an assumed WellDefinedAt or selected-flow equality.
+Zero and incoming terminal values remain. Both actual finite collision
+sets, matched initial coordinates, full data isomorphism, source
+well-formedness and compatible physical charts stay explicit. Genuine
+associated reductions can supply the finite sets through checkpoint 7.
+
+This theorem concerns the constructed finite-replay rule. It does not
+close Footnote-6 relative geometry, prove existence of all selected
+prescribed dynamics, or establish the original associated-integral (5.15).
+All remaining chapter-level obligations listed in checkpoint 7 remain.
+
+Main-agent complete source review passed. Strict single-thread audit
+session 60153 exited zero; all four declarations use only propext,
+Classical.choice and Quot.sound. Production is byte-identical to the
+checked source. SHA256 receipts:
+
+- Source: 8622406bf197701f3dab4b8e568ec5db7ac4048f225a1779f0af1ca282dbb282.
+- Audit: 0cb7034f5322feacfad6e2525c3b7707c59c9b8d3f1bb8f1bcdb8068246a5703.
+- Log: f2e18053207851b50747c97fe30f0c6d811da1c69fb941281970faf70c4733c1.
+
+The frozen complete ten-stage verification is pending. The final live
+quota check before this freeze reported 94 percent weekly used. No new
+proof slice is being opened; the user's five-percent remaining stop rule
+is retained. No chapter-level completion is claimed.

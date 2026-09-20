@@ -19462,6 +19462,18 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## Sections 3--5 closure worker: actual finite certificate covariance
+
+Checkpoint 8 adds four declarations in Section5CausalReplayCertificateTransport.
+The proved total-history covariance constructs a genuine reindexed dynamics
+certificate without a governing-compatibility premise. Proved finite-history
+uniqueness compares it to a separately supplied target certificate, retaining
+the explicit actual finite collision sets and coordinate-matched initials.
+This is covariance for the constructed finite-replay rule, not original
+associated-integral (5.15) or Footnote-6 closure. The
+[English worker ledger](WORKER_SECTION3_5_STATUS.md#checkpoint-8-genuine-replay-rule-certificate-covariance)
+records source pages, strict hashes and the remaining frontier. Full gate pending.
+
 ## Sections 3--5 closure worker: total causal replay and literal root phases
 
 Checkpoint 7 adds thirty-nine registered declarations in eleven modules. The
