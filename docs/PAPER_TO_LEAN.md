@@ -19476,8 +19476,10 @@ records source pages, strict hashes and the remaining frontier. Frozen proof
 commit 6a6cdd7b2daa80952f98436e9d10e188cd4de8f9 passed all ten stages:
 11660 jobs, 3004 modules, 19741 public axiom reports and 21894 blueprint
 declarations. The source ledger includes the complete receipt and a compact
-current review snapshot. Cumulative additions are 429 declarations in
-63 new production modules, without a chapter-level closure claim.
+current review snapshot. Cumulative additions are 429 registered declarations
+and 63 new production modules, without a chapter-level closure claim.
+A fresh strict production umbrella check also passed; its empty-log
+receipt and final baseline-diff audit are recorded in the worker ledger.
 
 ## Sections 3--5 closure worker: total causal replay and literal root phases
 

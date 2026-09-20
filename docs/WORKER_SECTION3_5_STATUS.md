@@ -865,6 +865,18 @@ English checks covered 24 files; links covered 41 files / 557 local links.
 The absent Examples target was explicitly skipped. Full gate log SHA256:
 0d7ff00da2c32baaba0d4ee08d721df0721468be8a140ef570763d6cd24b5384.
 
+After the full gate, a fresh production umbrella compilation also PASSED
+with --threads=1 --trust=0 -DwarningAsError=true -DautoImplicit=false:
+session 9497, exit zero, explicitly reaped, empty log. Its SHA256 is
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.
+The final baseline diff confirms 429 additions to EACH public registry
+and 63 added Lean modules. Only three existing Lean modules changed:
+the existing allocation producer gains six additive declarations, while
+the two strong-data-covariance modules have source-warning comments
+corrected without changing their definitions or proofs. No old carrier,
+constant, theorem statement, or proof body was overwritten. Remote HEAD
+was explicitly checked after pushing the proof and full-gate receipt.
+
 The final live
 quota check before this freeze reported 94 percent weekly used. No new
 proof slice is being opened; the user's five-percent remaining stop rule
