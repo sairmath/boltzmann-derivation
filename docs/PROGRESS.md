@@ -1,5 +1,40 @@
 # Progress log
 
+## C647: Original outgoing uniform logarithmic gains (2026-09-19)
+
+C646 completed and actually pushed96bbfbe43d765a9a0d31cbfda10fdd005c205236,
+treebc39f76f312b757dcc3d7db096729b81ab69cbe1. Production75655 actual0:
+build93.828s/all10strict197.707s; unchanged final86071 actual0/125.099s.
+Full logcf43c326d3cd31d12f99b831809323f9d8e3ec22a9268be1af2896903a2a4eed.
+All QA and safe main FF/sairmath ordinary push/readback passed.
+The [source map](OUTGOING_ORIGINAL_LOG_GAINS_C647.md) follows P9.3(1),
+printed78--79 and the fixed-constant convention on printed14. The exact
+outgoing original retained-bottom source now has coefficient-one uniform
+logarithmic gains: C both literal slots and O legal slot1, either original
+(9.22) or different original layers. Original Q L1 is proved first;
+only the nonzero original signed-integral branch derives fixed endpoint
+speeds from actual readback. Thresholds depend only on physical dimension,
+original ellHi and tau, before varying upsilon/fixed phases/real Cstar/Q.
+For p=(d+1)*max(0,Cstar), O reuses the exact existing scalar coefficients
+and yields p+2; C retains the high coefficient's double logarithm, bounds
+the exact coefficient by K_C times L^(p+2), and yields p+3 after one
+constant absorption. The distinct-layer short term is included once.
+No stronger C exponent p+2 is claimed. Arbitrary negative real Cstar,
+SAME Q/source/fixed tuple, native measures and original epsilon factor
+are preserved; auxiliary numerical dimension1 changes no physical dimension.
+Five modules1154lines6public0private; all current-hash scratch strict and
+root/independent source/helper reviews PASS. Exact import/status promotion.
+Production5808 completed actual0: build80.174s and all7 actual-path
+strict checks154.195s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA4de6942fce090e0d6f8d39bf42ddaaa6df831b2aa3ff98702c1b891d1fc439dc.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OUTGOING_ORIGINAL_LOG_GAINS_C647_SHA256.txt) and
+[transport](OUTGOING_ORIGINAL_LOG_GAINS_C647_TRANSPORT.json) record exact hashes.
+Other orientations, ambient essential-norm transfer on singular sources,
+physical Delta/prescribed events/sharp limits, fullP9.3/P9.7/Section6 remain
+open; no independent first-eight closure. Ownership and protected main unchanged.
+
 ## C646: Original outgoing signed-source gains (2026-09-19)
 
 C645 completed and actually pushed fc7a608d65b6fd86a24b3482fcfaca1d29009800,

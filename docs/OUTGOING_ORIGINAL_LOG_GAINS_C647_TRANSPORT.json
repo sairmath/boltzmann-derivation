@@ -1,0 +1,183 @@
+{
+  "base": "96bbfbe43d765a9a0d31cbfda10fdd005c205236",
+  "inventory": {
+    "modules": 5,
+    "publics": 6,
+    "privates": 0,
+    "lines": 1154
+  },
+  "transform": "Exact scratch import/status promotion; unchanged public statements. Original outgoing C both slots/O legal slot1 source gains for literal9.22 or different original layers. L1 is proved first; only a nonzero original signed functional derives both supplied fixed speeds. Preserve all original Q/fixed tuple/source/epsilon factor. O exact existing coefficients yield p+2; C exact double-N numerical bound yields p+2 before one coefficient absorption and hence p+3. Constants depend only d/original ellHi/tau, before varying epsilon/upsilon/fixed/Q/arbitrary real Cstar. No extra source/contact/profile-L1/alignment/fixed-speed premises. Other orientations, ambient essential-norm transfer, physical/full P9.3/Section6 remain open.",
+  "sources": [
+    {
+      "source": "tmp/C1030OriginalCOutputLogCoefficient.lean",
+      "target": "Boltzmann/HardSphere/OriginalCOutputLogCoefficient.lean",
+      "source_sha256": "9977d49e6b02774ba2f0f4502cc47ff393c8afdda94972ccdaa2e3c8b9ad7413",
+      "sha256": "0887d1173fe93e12d125b444cff50351feb6aa8cdb51d2a9ac41c35cb3978283",
+      "lines": 379,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.OriginalCOutputLogCoefficient.original_C_output_coefficient_toReal_le_log",
+          "Boltzmann.HardSphere.OriginalCOutputLogCoefficient.original_C_output_distinct_layer_coefficient_toReal_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1030OriginalCOutputLogCoefficient.lean",
+        "source_sha256": "9977d49e6b02774ba2f0f4502cc47ff393c8afdda94972ccdaa2e3c8b9ad7413",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1030OriginalCOutputLogCoefficient.olean",
+          "tmp/C1030OriginalCOutputLogCoefficient.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 22.048,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c647-c-original-coefficient-scratch-retry1/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1029OutgoingOriginalOLogGain.lean",
+      "target": "Boltzmann/Estimates/OutgoingOriginalOLogGain.lean",
+      "source_sha256": "0b0cf62e16ac2651b09e74b3822ff074ef0eb4089dcb1e0c5948aec0030f2c82",
+      "sha256": "ae307458e357cacf7fdb03082eec9e7c0de85fdf36f374ce218d9081f161b091",
+      "lines": 183,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalOLogGain.integrable_and_abs_normalizedIntegral_le_original_alternative_O_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1029OutgoingOriginalOLogGain.lean",
+        "source_sha256": "0b0cf62e16ac2651b09e74b3822ff074ef0eb4089dcb1e0c5948aec0030f2c82",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1029OutgoingOriginalOLogGain.olean",
+          "tmp/C1029OutgoingOriginalOLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 23.88,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c647-o-original-log-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1031OutgoingOriginalODistinctLayerLogGain.lean",
+      "target": "Boltzmann/Estimates/OutgoingOriginalODistinctLayerLogGain.lean",
+      "source_sha256": "a2a3bee3ef1e3c1ddd2acfc49051b4c98ff61fc51d50932480413b302f3278df",
+      "sha256": "811f0594f4c83bd9fc326a4027492550dd90ba034a57933312922b146c880b98",
+      "lines": 195,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalODistinctLayerLogGain.integrable_and_abs_normalizedIntegral_le_distinct_layers_O_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1031OutgoingOriginalODistinctLayerLogGain.lean",
+        "source_sha256": "a2a3bee3ef1e3c1ddd2acfc49051b4c98ff61fc51d50932480413b302f3278df",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1031OutgoingOriginalODistinctLayerLogGain.olean",
+          "tmp/C1031OutgoingOriginalODistinctLayerLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.517,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c647-o-original-log-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1032OutgoingOriginalCLogGain.lean",
+      "target": "Boltzmann/Estimates/OutgoingOriginalCLogGain.lean",
+      "source_sha256": "259dc0c0543d71493f1d3fd118d71412808160d2ac6365229f390bd9c7560dc0",
+      "sha256": "8983754440de83a592d6fbc7afaac560b78f41d87ee858e9bf34142690b3089f",
+      "lines": 198,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalCLogGain.integrable_and_abs_normalizedIntegral_le_original_alternative_C_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1032OutgoingOriginalCLogGain.lean",
+        "source_sha256": "259dc0c0543d71493f1d3fd118d71412808160d2ac6365229f390bd9c7560dc0",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1032OutgoingOriginalCLogGain.olean",
+          "tmp/C1032OutgoingOriginalCLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.862,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c647-c-original-log-consumers-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1033OutgoingOriginalCDistinctLayerLogGain.lean",
+      "target": "Boltzmann/Estimates/OutgoingOriginalCDistinctLayerLogGain.lean",
+      "source_sha256": "ffc18e6f9f6228ffe81447513c6356abaefed8e193faac4efcdcdcea17b0f5f6",
+      "sha256": "254a95b7e93600f242273558f39b4e908a903f05b94c786b750b60baa06cc6cf",
+      "lines": 199,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalCDistinctLayerLogGain.integrable_and_abs_normalizedIntegral_le_distinct_layers_C_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1033OutgoingOriginalCDistinctLayerLogGain.lean",
+        "source_sha256": "ffc18e6f9f6228ffe81447513c6356abaefed8e193faac4efcdcdcea17b0f5f6",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1033OutgoingOriginalCDistinctLayerLogGain.olean",
+          "tmp/C1033OutgoingOriginalCDistinctLayerLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.122,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c647-c-original-log-consumers-scratch/results.json"
+      }
+    }
+  ]
+}

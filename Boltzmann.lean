@@ -238,6 +238,10 @@ import Boltzmann.Estimates.OrientedOriginalBoundaryDistributionLogGain
 import Boltzmann.Estimates.OriginalBolCoveredRegionL1
 import Boltzmann.Estimates.OriginalBolRealUncoveredPositiveMass
 import Boltzmann.Estimates.OriginalBolUncoveredPositiveMass
+import Boltzmann.Estimates.OutgoingOriginalCDistinctLayerLogGain
+import Boltzmann.Estimates.OutgoingOriginalCLogGain
+import Boltzmann.Estimates.OutgoingOriginalODistinctLayerLogGain
+import Boltzmann.Estimates.OutgoingOriginalOLogGain
 import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCombinedCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
@@ -1693,6 +1697,7 @@ import Boltzmann.HardSphere.ODeletionExactClusterRecollision
 import Boltzmann.HardSphere.OrdinaryLocus
 import Boltzmann.HardSphere.OriginalAlternativeLogCoefficient
 import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
+import Boltzmann.HardSphere.OriginalCOutputLogCoefficient
 import Boltzmann.HardSphere.OriginalFlow
 import Boltzmann.HardSphere.OriginalShortTimeLogCoefficient
 import Boltzmann.HardSphere.PaperComponentLocalAE
