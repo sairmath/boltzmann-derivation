@@ -1,0 +1,187 @@
+{
+  "base": "c554dae7472a3cda82c85d06f29843cb93e47f4a",
+  "inventory": {
+    "modules": 5,
+    "publics": 9,
+    "privates": 3,
+    "lines": 686
+  },
+  "transform": "Exact import/status-only promotion. Original slot1 nonserial C/C support on the SAME decoded state derives the signed clock gap, both actual relative-speed gaps and the original ALL-fixed readback. Derive coefficient-one native relative-to-shared/terminal velocity shear with the full joint test and explicit inverse. The actual two output joints realize the native terminal-position map, whose centered value is exactly the signed clock gap times the existing residual. At the actual paper exponent, a dimension-only threshold gives ordinary terminal-position pullback domination by 2 times the inverse absolute clock-gap power in native dimension d. Original all-edge speed support derives both scalar flux bounds by native-sphere orthogonality proved internally. Preserve both clocks, endpoint phases, actual native measures and carriers, full decoded tests and both flux parameters. Physical whole-source to weighted fixed-boundary marginal composition remains separate; no fullCase3/P9.3/P9.7/Section6/Delta closure.",
+  "sources": [
+    {
+      "source": "tmp/C1329OriginalNonserialCCActualSupport.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCActualSupport.lean",
+      "source_sha256": "bab47227d4baea845d1e51102f2229c1e3c9a318a99ddfdadb648004613aa91e",
+      "sha256": "31791816189bbf63320e13f4288005aea3060c9d6db87475dd260ccd04b2af65",
+      "lines": 185,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCActualSupport.original_support_implies_clock_and_partner_velocity_gaps"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1329OriginalNonserialCCActualSupport.lean",
+        "source_sha256": "bab47227d4baea845d1e51102f2229c1e3c9a318a99ddfdadb648004613aa91e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1329OriginalNonserialCCActualSupport.olean",
+          "tmp/C1329OriginalNonserialCCActualSupport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 36.806,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c701-native-boundary-support-shear-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1330NativeTwoPartnerVelocityShear.lean",
+      "target": "Boltzmann/Molecule/NativeTwoPartnerVelocityShear.lean",
+      "source_sha256": "f7902db6dbca0eb966383141374b5fb225b0fe578c22eb7f4366353eabb4e337",
+      "sha256": "8b40e471923c22ad02c63742c4bf1e996496afbc4e443f85576e8909eb88c105",
+      "lines": 101,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeTwoPartnerVelocityShear.velocityShear",
+          "Boltzmann.Molecule.NativeTwoPartnerVelocityShear.measurePreserving_velocityShear",
+          "Boltzmann.Molecule.NativeTwoPartnerVelocityShear.lintegral_velocityShear_same_joint_test"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1330NativeTwoPartnerVelocityShear.lean",
+        "source_sha256": "f7902db6dbca0eb966383141374b5fb225b0fe578c22eb7f4366353eabb4e337",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1330NativeTwoPartnerVelocityShear.olean",
+          "tmp/C1330NativeTwoPartnerVelocityShear.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 39.707,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c701-native-boundary-shear-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1331NativeTerminalPositionMap.lean",
+      "target": "Boltzmann/Molecule/NativeTerminalPositionMap.lean",
+      "source_sha256": "4242fe32592fc3d8b53e305a0fba70684e7a8fb3949c0ac4f402b5198211dcb7",
+      "sha256": "0e1ee54ae7673607a9ce9fb9448173eefc7d44a02beeeca51e31c18663889a16",
+      "lines": 92,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeTerminalPositionMap.terminalPositionMap",
+          "Boltzmann.Molecule.NativeTerminalPositionMap.two_outputJoint_partner_boundary_readback",
+          "Boltzmann.Molecule.NativeTerminalPositionMap.terminalPositionMap_sub_eq_clock_smul_nativeResidualMap"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1331NativeTerminalPositionMap.lean",
+        "source_sha256": "4242fe32592fc3d8b53e305a0fba70684e7a8fb3949c0ac4f402b5198211dcb7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1331NativeTerminalPositionMap.olean",
+          "tmp/C1331NativeTerminalPositionMap.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 32.363,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c701-native-boundary-shear-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1332NativeTerminalPositionMarginal.lean",
+      "target": "Boltzmann/Molecule/NativeTerminalPositionMarginal.lean",
+      "source_sha256": "863bf4854048d069734b2ed5101c6fb582fd850cdcc7aec46e9ea49868004aba",
+      "sha256": "0b96e159a169af67d11a223575bc2c269b60d6d0aaf13234d7c0b04a78479ad4",
+      "lines": 128,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeTerminalPositionMarginal.exists_positive_scale_lintegral_terminalPositionMap_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.NativeTerminalPositionMarginal.lintegral_clock_smul"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1332NativeTerminalPositionMarginal.lean",
+        "source_sha256": "863bf4854048d069734b2ed5101c6fb582fd850cdcc7aec46e9ea49868004aba",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1332NativeTerminalPositionMarginal.olean",
+          "tmp/C1332NativeTerminalPositionMarginal.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 31.0,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c701-native-terminal-marginal-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1333OriginalNonserialCCPartnerFluxBounds.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCPartnerFluxBounds.lean",
+      "source_sha256": "7d6f536f6241d287d73db421a367b42b997ecf42bead2675977f8f75c2a91e2f",
+      "sha256": "dcffc4335b6cfdd6a47f96a4e266e4a0ca9708870628e672545de475d35a98f0",
+      "lines": 180,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCPartnerFluxBounds.original_speed_support_implies_partner_flux_bounds"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalNonserialCCPartnerFluxBounds.inner_displacement_frameNormal_eq_zero",
+          "Boltzmann.Molecule.OriginalNonserialCCPartnerFluxBounds.abs_normal_coordinate_le_two_mul"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1333OriginalNonserialCCPartnerFluxBounds.lean",
+        "source_sha256": "7d6f536f6241d287d73db421a367b42b997ecf42bead2675977f8f75c2a91e2f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1333OriginalNonserialCCPartnerFluxBounds.olean",
+          "tmp/C1333OriginalNonserialCCPartnerFluxBounds.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 33.636,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c701-native-boundary-shear-retry/results.json"
+      }
+    }
+  ]
+}

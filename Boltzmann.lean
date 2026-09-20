@@ -4373,9 +4373,12 @@ import Boltzmann.Molecule.MeasurablePartialEquivSourceTransfer
 import Boltzmann.Molecule.NativePartnerEquatorSurface
 import Boltzmann.Molecule.NativePositionResidualReadback
 import Boltzmann.Molecule.NativeResidualPaperExponent
+import Boltzmann.Molecule.NativeTerminalPositionMap
+import Boltzmann.Molecule.NativeTerminalPositionMarginal
 import Boltzmann.Molecule.NativeTwoPartnerBoundaryReadback
 import Boltzmann.Molecule.NativeTwoPartnerEquatorSurface
 import Boltzmann.Molecule.NativeTwoPartnerResidualLocalization
+import Boltzmann.Molecule.NativeTwoPartnerVelocityShear
 import Boltzmann.Molecule.NonrootLabelPermutations
 import Boltzmann.Molecule.OCreationDeletedClusterGraph
 import Boltzmann.Molecule.OCreationDeletedClusters
@@ -4414,7 +4417,9 @@ import Boltzmann.Molecule.ODeletionTargetLinePathWellFormed
 import Boltzmann.Molecule.ODeletionTargetStructuralWellFormed
 import Boltzmann.Molecule.OSurgery
 import Boltzmann.Molecule.OneCollisionReductionFixedBottom
+import Boltzmann.Molecule.OriginalNonserialCCActualSupport
 import Boltzmann.Molecule.OriginalNonserialCCEquatorSource
+import Boltzmann.Molecule.OriginalNonserialCCPartnerFluxBounds
 import Boltzmann.Molecule.OriginalNonserialCCTwoEquatorSource
 import Boltzmann.Molecule.OvSegment
 import Boltzmann.Molecule.Parent

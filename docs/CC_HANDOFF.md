@@ -1,5 +1,45 @@
 # CC handoff: Boltzmann formalization
 
+## C701: Original support and actual terminal-position marginal (2026-09-20)
+
+C700 completed and actually pushed c554dae7472a3cda82c85d06f29843cb93e47f4a,
+tree e578aa93755803ea76ab97de64bad6d839661020. Production70901 actual0:
+build120.576s/all8strict122.293s. Finalfull48585 actual0/191.108s,
+log ddab3aa4657863861e8f7585b63f3f0892574802f4409519b25efb27f5ee3588.
+ROOTfinal1767/indfinal447fbc PASS; guardedfinalizer24146 actual0 confirms
+sairmath identity, safe MAIN fast-forward, ordinary push and exact readback.
+
+C701 follows locked printed82 (9.42)--(9.45). On the SAME decoded original
+nonserial C/C state, original support gives the actual clock and two
+relative-speed lower bounds and original ALL-fixed endpoint readback.
+The native relative-to-shared/terminal velocity shear preserves product
+volume with coefficient one and keeps the complete paired test and inverse.
+Both actual output joints realize the terminal-position map; centering it
+equals the signed clock gap times the existing residual. A dimension-only
+threshold at the actual paper exponent gives the ordinary position
+pullback bound 2*|timeG-timeF|^(-d), for arbitrary ENNReal position tests.
+Original all-edge speed cutoff also gives both scalar flux bounds |a|,|b|<=2R;
+native orthogonality is proved internally, including zero displacement.
+
+Five modules686lines9public3private, exact import/status-only promotion,
+15paths/4590imports31591blueprint29439audit. All five current scratch strict
+checks actual0; two local elaboration repairs preserve their statements.
+Details, scope and receipts: [C701 source map](NATIVE_TERMINAL_BOUNDARY_C701.md).
+
+Production37827 completed actual0: build1407.411s and all7 actual-path
+strict checks294.173s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAc3f4be9b9a07d38f34c8e16d37455f77cccfa58f6dc8215f0b590b7b4c6cac3e.
+Unchanged stable full and final QA remain required before checkpoint.
+
+The remaining composition must keep the original full test, flux weights,
+native sphere measures, normalization and every fixed flag. The position-only
+marginal cannot directly bound a raw test still depending on shared velocity.
+Whole-source fixed-frame/Tonelli composition and boundary-test domination
+remain; this is not an every-fixed physical fiber law, fullCase3/P9.3/P9.7,
+Section6, first-eight or unrestrictedDelta closure. External ownership and
+the protected MAIN edit are unchanged. Future C1334+ remains ignored.
+
 ## C700: Actual native residual injectivity and change of variables (2026-09-20)
 
 C699 completed and actually pushed b5ccce652df9df0c43450938dc329a336bc17fa0,
