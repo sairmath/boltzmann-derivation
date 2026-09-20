@@ -1,0 +1,148 @@
+{
+  "base": "1f88ce7b147ed8af15bef02f0d25cf9181a30b2d",
+  "inventory": {
+    "modules": 4,
+    "publics": 4,
+    "privates": 0,
+    "lines": 634
+  },
+  "transform": "Exact scratch import/status promotion; unchanged public statements. Original outgoing finite B and either literal layer inequality or original9.22, using one common fixed threshold before fixed tuple/Q/B/real Cstar. Original Q L1 proved by zero-B or exact Q/B scaling on unchanged source/factor. O p+2, C p+3. Original ALL-fixed functional measurability derived from actual s-finite retained kernel and existing literal scalar-one chart; output eLpNorm bound on original native ALL-fixed volume. No ambient AE input restriction to singular measure, no extra source/L1/fixed-speed premise. Other orientations, physical/full P9.3/Section6 remain open.",
+  "sources": [
+    {
+      "source": "tmp/C1034OutgoingOriginalOBoundedEitherGain.lean",
+      "target": "Boltzmann/Estimates/OutgoingOriginalOBoundedEitherGain.lean",
+      "source_sha256": "c0a080adb15b3e416745d4a01e46ec2522facbab34753d9c739ea0dc7b682700",
+      "sha256": "77e627e84a7c2274122ed8b1de1fcff0b37aba808c0cf92e9c4999198c8d92dc",
+      "lines": 168,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalOBoundedEitherGain.integrable_and_abs_normalizedIntegral_le_original_bounded_either_O_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1034OutgoingOriginalOBoundedEitherGain.lean",
+        "source_sha256": "c0a080adb15b3e416745d4a01e46ec2522facbab34753d9c739ea0dc7b682700",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1034OutgoingOriginalOBoundedEitherGain.olean",
+          "tmp/C1034OutgoingOriginalOBoundedEitherGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 22.399,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c648-original-bounded-either-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1035OutgoingOriginalCBoundedEitherGain.lean",
+      "target": "Boltzmann/Estimates/OutgoingOriginalCBoundedEitherGain.lean",
+      "source_sha256": "1267d3909ce2d5a2398944a453d211ddbabe22bf0d653f0ba3abe3bc9c68c511",
+      "sha256": "57d7ff4c81a09011fd73503a3b26ebe3b4609717c9433fcfe042725ffed5bc87",
+      "lines": 180,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalCBoundedEitherGain.integrable_and_abs_normalizedIntegral_le_bounded_either_case_C_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1035OutgoingOriginalCBoundedEitherGain.lean",
+        "source_sha256": "1267d3909ce2d5a2398944a453d211ddbabe22bf0d653f0ba3abe3bc9c68c511",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1035OutgoingOriginalCBoundedEitherGain.olean",
+          "tmp/C1035OutgoingOriginalCBoundedEitherGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.734,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c648-original-bounded-either-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1037OutgoingOriginalOFunctionalBound.lean",
+      "target": "Boltzmann/Estimates/OutgoingOriginalOFunctionalBound.lean",
+      "source_sha256": "0b7b7115e4ffbd803b54ba8fdf610fe9646478dc543bfb6468c0bd4e82d96901",
+      "sha256": "be593dda3db97e8f83d4032da0cfc117746da2c13b412b902ad9f44ba198e5d4",
+      "lines": 141,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalOFunctionalBound.measurable_and_eLpNorm_top_normalizedIntegral_le_bounded_either_O_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1037OutgoingOriginalOFunctionalBound.lean",
+        "source_sha256": "0b7b7115e4ffbd803b54ba8fdf610fe9646478dc543bfb6468c0bd4e82d96901",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1037OutgoingOriginalOFunctionalBound.olean",
+          "tmp/C1037OutgoingOriginalOFunctionalBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.095,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c648-original-o-functional-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1038OutgoingOriginalCFunctionalBound.lean",
+      "target": "Boltzmann/Estimates/OutgoingOriginalCFunctionalBound.lean",
+      "source_sha256": "d51cc2ca0777e15a94b1564d00db8aafbed133f8f63e4eb81a10b2d82cff6df3",
+      "sha256": "a8cd1360e07dfbce732bed27439fa2451a6b8e271017f0ffaa777e9ff06a8f73",
+      "lines": 145,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOriginalCFunctionalBound.measurable_and_eLpNorm_top_normalizedIntegral_le_bounded_either_C_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1038OutgoingOriginalCFunctionalBound.lean",
+        "source_sha256": "d51cc2ca0777e15a94b1564d00db8aafbed133f8f63e4eb81a10b2d82cff6df3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1038OutgoingOriginalCFunctionalBound.olean",
+          "tmp/C1038OutgoingOriginalCFunctionalBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.465,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c648-original-c-functional-scratch/results.json"
+      }
+    }
+  ]
+}

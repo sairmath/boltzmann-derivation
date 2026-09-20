@@ -1,5 +1,38 @@
 # Paper-to-Lean crosswalk
 
+## C648: Bounded original outgoing functional (2026-09-19)
+
+C647 completed and actually pushed1f88ce7b147ed8af15bef02f0d25cf9181a30b2d,
+treefa8c1b4bbb17e076ea8ca73421ef1ac8f4989d75. Production5808 actual0:
+build80.174s/all7strict154.195s; unchanged final64871 actual0/121.488s.
+Full logad3abf836ac8a5d1449b3a2a483cba69fa9dac256856fb1a272b4e20b6de6986.
+All QA and safe main FF/sairmath ordinary push/readback68356 passed.
+The [source map](OUTGOING_BOUNDED_FUNCTIONAL_C648.md) follows the input
+normalization and output norm in P9.3(1), printed78--79. For the actual
+original outgoing source, finite pointwise B replaces unit input bound,
+and one common threshold covers different original layers OR literal9.22.
+The zero-B branch proves Q=0; the positive branch derives original Q L1
+and its signed bound by exact Q/B scaling on the unchanged source/factor.
+The original ALL-fixed functional is measurably constructed using the
+actual s-finite kernel and existing literal scalar-one fixedBottomChart.
+Its native ALL-fixed output eLpNorm bound is proved from the every-tuple
+bound: B*epsilon^upsilon*L^(p+2) for legal Oslot1, p+3 for both Cslots,
+p=(d+1)*max(0,Cstar). Thresholds precede fixed phases/Q/B/real Cstar.
+Four modules634lines4public0private; current-hash scratch strict checks
+and root/independent full source reviews PASS. Exact import/status promotion.
+Production57382 completed actual0: build68.506s and all6 actual-path
+strict checks132.348s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA2b72aa896ac777367d542bb0d2b6e419fb10c7590eacf8c2de063ba18ccc1b65.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OUTGOING_BOUNDED_FUNCTIONAL_C648_SHA256.txt) and
+[transport](OUTGOING_BOUNDED_FUNCTIONAL_C648_TRANSPORT.json) record exact hashes.
+Input bounds remain pointwise: no ambient-AE transfer to a singular source
+or reinterpretation of arbitrary paper test representatives is asserted.
+Other fixed orientations, physical Delta/prescribed events/sharp limits,
+fullP9.3/P9.7/Section6 remain open; no independent first-eight closure.
+Existing proofs, external ownership and protected main remain unchanged.
+
 ## C647: Original outgoing uniform logarithmic gains (2026-09-19)
 
 C646 completed and actually pushed96bbfbe43d765a9a0d31cbfda10fdd005c205236,
