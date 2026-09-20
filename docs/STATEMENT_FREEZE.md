@@ -1,5 +1,42 @@
 # Statement review and freeze ledger
 
+## C658: Original two-top branch assembly and signed original cases (2026-09-19)
+
+C657 completed and actually pushed 5ef11ba1637e53fa414d8915cfebcf44841077e0,
+tree db0b2459b5d04fe5bbf61179b9af1f636dc5c653. Production build 79.848s /
+all5 strict 130.711s; unchanged final
+138.386s, all actual0, all QA, safe MAIN FF/push/readback.
+Full log 8397a6e143a1c8d830361e7823fc1204922a643ceb30b9940d44192f4682fc40.
+The [source map](ORIGINAL_TWO_TOP_BRANCH_ASSEMBLY_C658.md) follows P9.3(1),
+complete printed78--79, on original fixed F.top0/G.top1, sole bond
+F.bottom1=G.top0, F=C and either kind of G. Original Q, clocks and D remain.
+One actual G-fiber witness derives the small-axis transverse cylinder;
+the full (3+T) coefficient is retained before the epsilon power comparison.
+The global fixed-speed split and measurable ORIGINAL raw-axis partition
+assemble the three branch gains on the SAME Q/source without an equality
+cutoff, extra AE premise, or factor two.
+Distinct layers OR literal original9.22 now gives a finite norm bound;
+positivity of the original epsilon factor proves genuine raw-source L1
+before the signed normalized estimate. The distinct-layer route splits
+the original gap and uses exactly one short-window coefficient Kshort.
+The separate signed short-window consumer keeps every real delta.
+One actual-kernel nonzero/readback witness also derives both supplied
+fixed endpoint speeds from the original endpoint support; no L1 or
+ambient-AE restriction is required for that necessary implication.
+Five modules1291lines5public4private, all current scratch strict0 and
+root/independent full source and exact repair reviews PASS.
+Production82785 completed actual0: build101.139s and all7 actual-path
+strict checks173.389s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAa88ee6e288648bd93173afd702952a1232b13c2cb5cf0b5d78047f58101fc319.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_TOP_BRANCH_ASSEMBLY_C658_SHA256.txt) and
+[transport](ORIGINAL_TWO_TOP_BRANCH_ASSEMBLY_C658_TRANSPORT.json) pin sources.
+Pointwise Q bounds remain pointwise. Uniform logarithmic/RN/essential
+bounds, other orientations, physical tests/events, unrestricted Delta and
+fullP9.3/P9.7/Section6 remain. No independent first-eight closure is claimed.
+External ownership, old proofs, gate scripts and protected MAIN remain unchanged.
+
 ## C657: Original two-top half-axis, short-window and high-speed gains (2026-09-19)
 
 C656 completed and actually pushed 62cc37419531ba168eb93e9f931ec6de694583a7,
