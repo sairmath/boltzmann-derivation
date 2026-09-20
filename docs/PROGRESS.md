@@ -1,5 +1,37 @@
 # Progress log
 
+## C689: Original Case2 cross-bottom coordinates and native height gain (2026-09-20)
+
+C688 completed and actually pushed 16bb8a3e68dc716bfa8a7399cd01632cb47f1e02, tree 16d6e5a1ea2a76ef83402e8b87fba7b7ade9cc0d.
+Build106.980s/all11strict149.093s and unchanged full108.039s
+all actual0, root/independent final QA, safe MAIN FF, ordinary sairmath push
+and exact remote readback passed. Full log 66612844c3baed7708abb0b04dbda657eae3ae2afc803c1effca20f9d0c220f2.
+The [source map](OPPOSED_CC_NATIVE_HEIGHT_C689.md) follows locked
+P9.3(2) Case2, printed81, (9.37)--(9.40), with complete80--82 context.
+Nine modules1305lines17public13private prove actual cross-bottom normal/
+perpendicular residual transport, original incidence normalization and all
+fixed-coordinate/clock readers. Native sphere slope and exact height laws
+retain arbitrary infinite tests and intrinsic S0 when d=2. The exact density
+is (1-a^2)^((d-3)/2), derived rather than assumed. Original real lower gaps
+give the two-thirds loss; the proved native central-height bound removes
+an extra finite-K premise and yields coefficient-one epsilon^upsilon after
+the original radius prefactor. Every current scratch strict check actual0;
+root/independent full source, API, repair and receipt reviews PASS.
+All17 public declarations registered exactly once;13 private excluded.
+Production91170 completed actual0: build102.675s and all11 actual-path
+strict checks143.07s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA07391c9b2459d9f361faf5558f3ccc52f650c809ed444e4506b97623e1a9958c.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OPPOSED_CC_NATIVE_HEIGHT_C689_SHA256.txt) and
+[transport](OPPOSED_CC_NATIVE_HEIGHT_C689_TRANSPORT.json) pin sources.
+This is not a prescribed-height conditional measure or a physical fixed-end
+source identity. True mixed-fixed incidence/coarea transport, physical
+associated-integral correspondence, Case3/fullP9.3/P9.7/Section6 remain.
+No unrestricted Delta or first-eight closure is claimed. External ownership
+and protected MAIN unchanged. Next: exact positive-offset homogenization
+and native coarea composition for the original fixed-end source.
+
 ## C688: Original opposed C/C cross-bottom source transport (2026-09-20)
 
 C687 completed and actually pushed ecb7cec8c09802a5fe267bbee605cd023b63548d,

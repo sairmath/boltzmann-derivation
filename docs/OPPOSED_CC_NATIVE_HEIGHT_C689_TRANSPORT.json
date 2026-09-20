@@ -1,0 +1,335 @@
+{
+  "base": "16bb8a3e68dc716bfa8a7399cd01632cb47f1e02",
+  "inventory": {
+    "modules": 9,
+    "publics": 17,
+    "privates": 13,
+    "lines": 1305
+  },
+  "transform": "Exact scratch import/status-only promotion. Locked P9.3(2) Case2 (9.37)--(9.40), printed81, complete80--82 context. Actual cross-bottom C joint velocity decomposes into native normal/perpendicular coordinates; the SAME full joint test and actual projected residual undergo the exact inverse clock-gap Jacobian. Original F.top0/G.bottom1 incidence normalization and complete terminal fixed/clock readers are proved without retagging or O-kind assumptions. Native sphere cone/polar integrates to the exact slope law; the actual scalar unit-ball homeomorphism and derivative produce the open-interval height density (1-a^2)^((d-3)/2). Geometric heightChart is proved, and the whole native sphere identity retains arbitrary infinite tests and intrinsic S0 when d=2. Original lower gaps and real exponents yield the literal two-thirds weight loss under an explicit threshold fixed before geometry. The actual native central-height density bound removes the extra finite-K premise and yields coefficient-one epsilon^upsilon after the original radius prefactor. No assumed measure/Jacobian/source law, no singular-slice AE transfer, no prescribed-height conditional claim. Remaining: true mixed-fixed incidence/coarea transport of the original joint source, physical associated-integral identity, Case3/fullP9.3/P9.7/Section6. Externalownership/protectedMAIN unchanged.",
+  "sources": [
+    {
+      "source": "tmp/C1249ActualCrossBottomPerpendicularSource.lean",
+      "target": "Boltzmann/Molecule/Definition93ActualCrossBottomPerpendicularSource.lean",
+      "source_sha256": "6a1c392f9ef02716c282f862a31c141a9c3a60231c6e47e804aaed125efcd31f",
+      "sha256": "9768b9de2742072ae9c14c447569f8d98e46252890535e90bde3791628529066",
+      "lines": 195,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualCrossBottomPerpendicularSource.lintegral_velocity_eq_normal_perpendicular",
+          "Boltzmann.Molecule.ActualCrossBottomPerpendicularSource.lintegral_velocity_eq_affine_residual"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualCrossBottomPerpendicularSource.measurable_forward_joint",
+          "Boltzmann.Molecule.ActualCrossBottomPerpendicularSource.actual_coordinate_readback"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1249ActualCrossBottomPerpendicularSource.lean",
+        "source_sha256": "6a1c392f9ef02716c282f862a31c141a9c3a60231c6e47e804aaed125efcd31f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1249ActualCrossBottomPerpendicularSource.olean",
+          "tmp/C1249ActualCrossBottomPerpendicularSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.069,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c689-cross-bottom-coordinates-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1250NativeSphereSlopeCoordinates.lean",
+      "target": "Boltzmann/HardSphere/NativeSphereSlopeCoordinates.lean",
+      "source_sha256": "020ef9e74b2ac927a4dc31bc914bef39d969566327a3a99bacd2393f73ad5128",
+      "sha256": "24d69f9aae0d585aa96a59012016d04f1012d30dadbd425817779dba770cc9ca",
+      "lines": 272,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeSphereSlopeCoordinates.slopeChart",
+          "Boltzmann.HardSphere.NativeSphereSlopeCoordinates.lintegral_sphere_eq_slope"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.NativeSphereSlopeCoordinates.norm_slope_vector",
+          "Boltzmann.HardSphere.NativeSphereSlopeCoordinates.measurable_slopeChart",
+          "Boltzmann.HardSphere.NativeSphereSlopeCoordinates.measurable_cone",
+          "Boltzmann.HardSphere.NativeSphereSlopeCoordinates.cone_positive_smul",
+          "Boltzmann.HardSphere.NativeSphereSlopeCoordinates.lintegral_real_scale",
+          "Boltzmann.HardSphere.NativeSphereSlopeCoordinates.radial_slope_integral"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1250NativeSphereSlopeCoordinates.lean",
+        "source_sha256": "020ef9e74b2ac927a4dc31bc914bef39d969566327a3a99bacd2393f73ad5128",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1250NativeSphereSlopeCoordinates.olean",
+          "tmp/C1250NativeSphereSlopeCoordinates.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.061,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c689-native-slope-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1251OpposedCCCrossBottomNormalizedSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OpposedCCCrossBottomNormalizedSource.lean",
+      "source_sha256": "4e93e41c68e1fc16c740a9062369e7cebfd4b23efeff0cad197bfd7c2765ffd4",
+      "sha256": "7a0766d849bb102bf6222f601a75a78fc1ec60926bbd632ee920c958e1a887f3",
+      "lines": 92,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OpposedCCCrossBottomNormalizedSource.normalized_lintegral_joint_eq_cross_bottom_angular"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1251OpposedCCCrossBottomNormalizedSource.lean",
+        "source_sha256": "4e93e41c68e1fc16c740a9062369e7cebfd4b23efeff0cad197bfd7c2765ffd4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1251OpposedCCCrossBottomNormalizedSource.olean",
+          "tmp/C1251OpposedCCCrossBottomNormalizedSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.45,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c689-native-slope-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1252OpposedCCCrossBottomFixedReadback.lean",
+      "target": "Boltzmann/Molecule/Definition93OpposedCCCrossBottomFixedReadback.lean",
+      "source_sha256": "a14e774af80d41194332caf639e7fec09424563a923a91086730156cd54c180a",
+      "sha256": "0b76b8428b429560e25d06a134ae76f81a1e6dcd5d0002067cfa98e9750ea8cd",
+      "lines": 163,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OpposedCCCrossBottomFixedReadback.terminalPairDecoder_cross_bottom_readbacks",
+          "Boltzmann.Molecule.OpposedCCCrossBottomFixedReadback.terminalPairDecoder_restrictFixed_eq_cross_bottom"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1252OpposedCCCrossBottomFixedReadback.lean",
+        "source_sha256": "a14e774af80d41194332caf639e7fec09424563a923a91086730156cd54c180a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1252OpposedCCCrossBottomFixedReadback.olean",
+          "tmp/C1252OpposedCCCrossBottomFixedReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.822,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c689-native-slope-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1253OriginalCaseTwoWeightAbsorption.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCaseTwoWeightAbsorption.lean",
+      "source_sha256": "0451d9767d25b22a08cac830d6a2793a85388c29a9a54f7c7581ad2a741f57db",
+      "sha256": "fcdce9e12a7f95da9bd9a088dbc5cd38da1d6079886328345accdebd3865429a",
+      "lines": 157,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCaseTwoWeightAbsorption.weight_le_two_mul_third",
+          "Boltzmann.Molecule.OriginalCaseTwoWeightAbsorption.scalar_weight_le_two_thirds_and_prefactor_le_power"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1253OriginalCaseTwoWeightAbsorption.lean",
+        "source_sha256": "0451d9767d25b22a08cac830d6a2793a85388c29a9a54f7c7581ad2a741f57db",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1253OriginalCaseTwoWeightAbsorption.olean",
+          "tmp/C1253OriginalCaseTwoWeightAbsorption.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.109,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c689-case-two-weight-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1254NativeSphereHeightSubstitution.lean",
+      "target": "Boltzmann/HardSphere/NativeSphereHeightSubstitution.lean",
+      "source_sha256": "96c0316c80e4c4f6bd861643096d452447a8e9fd3f7175ebe50d09c3de02618d",
+      "sha256": "bbc84a9749445dd7d42932ea3292d08d316a599d1359ddab5f51c8c68aeda6c9",
+      "lines": 131,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeSphereHeightSubstitution.hasDerivAt_slope_to_height",
+          "Boltzmann.HardSphere.NativeSphereHeightSubstitution.lintegral_slope_eq_height"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.NativeSphereHeightSubstitution.slope_to_height_coordinates",
+          "Boltzmann.HardSphere.NativeSphereHeightSubstitution.slope_to_height_mul_rpow",
+          "Boltzmann.HardSphere.NativeSphereHeightSubstitution.height_complement",
+          "Boltzmann.HardSphere.NativeSphereHeightSubstitution.transformed_density"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1254NativeSphereHeightSubstitution.lean",
+        "source_sha256": "96c0316c80e4c4f6bd861643096d452447a8e9fd3f7175ebe50d09c3de02618d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1254NativeSphereHeightSubstitution.olean",
+          "tmp/C1254NativeSphereHeightSubstitution.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 5.477,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c689-scalar-height-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1255NativeSphereExactHeightLaw.lean",
+      "target": "Boltzmann/HardSphere/NativeSphereExactHeightLaw.lean",
+      "source_sha256": "2afd8260cc38851b19c3da9c6465d047337e55baec32f47127e5dc80f09adba2",
+      "sha256": "29c52fdcf1de33a169dd254ea2b169a0f3d0bcfbc792d12866dff9fe3a92649f",
+      "lines": 119,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeSphereExactHeightLaw.heightChart",
+          "Boltzmann.HardSphere.NativeSphereExactHeightLaw.heightChart_coe",
+          "Boltzmann.HardSphere.NativeSphereExactHeightLaw.lintegral_sphere_eq_height"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.NativeSphereExactHeightLaw.inverse_height_slope"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1255NativeSphereExactHeightLaw.lean",
+        "source_sha256": "2afd8260cc38851b19c3da9c6465d047337e55baec32f47127e5dc80f09adba2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1255NativeSphereExactHeightLaw.olean",
+          "tmp/C1255NativeSphereExactHeightLaw.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 23.009,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c689-scalar-height-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1256NativeCentralHeightBound.lean",
+      "target": "Boltzmann/HardSphere/NativeCentralHeightBound.lean",
+      "source_sha256": "0493c73c9eeeb7515fc2099b92383aa06fce90290e1e1d3d326df03820b00e04",
+      "sha256": "813c9f38353fd1315a52c16a9ee8d883b56f71b8ec0d0584a90134fb11de01b8",
+      "lines": 109,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeCentralHeightBound.native_height_density_le_two",
+          "Boltzmann.HardSphere.NativeCentralHeightBound.case_two_centrality_and_density_le_two"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1256NativeCentralHeightBound.lean",
+        "source_sha256": "0493c73c9eeeb7515fc2099b92383aa06fce90290e1e1d3d326df03820b00e04",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1256NativeCentralHeightBound.olean",
+          "tmp/C1256NativeCentralHeightBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 26.932,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c689-central-height-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1257OriginalCaseTwoNativeWeightGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCaseTwoNativeWeightGain.lean",
+      "source_sha256": "7ac4bf5377690c16051eb4b115811ab97e7fe1da46fa1be4a01e7b957b085165",
+      "sha256": "0c2b88496c26c52350e072be023ac0f48f194b3ea576decb90a7ef64eb67dce5",
+      "lines": 67,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCaseTwoNativeWeightGain.native_weight_le_two_thirds_and_prefactor_le_power"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1257OriginalCaseTwoNativeWeightGain.lean",
+        "source_sha256": "7ac4bf5377690c16051eb4b115811ab97e7fe1da46fa1be4a01e7b957b085165",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1257OriginalCaseTwoNativeWeightGain.olean",
+          "tmp/C1257OriginalCaseTwoNativeWeightGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.96,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c689-native-height-weight-first/results.json"
+      }
+    }
+  ]
+}
