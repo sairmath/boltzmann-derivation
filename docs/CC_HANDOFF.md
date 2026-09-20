@@ -1,5 +1,40 @@
 # CC handoff: Boltzmann formalization
 
+## C683: Original opposed C/C joint output disintegration (2026-09-20)
+
+C682 completed and actually pushed 66a8325d6ed5597d47ddc3e332a7e4c76e3c45a7,
+tree d426dc09be41459da593ac01038e71a4e8e6b4fa. Build83.088s/all8strict156.534s and unchanged
+full107.949s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log 2e952562942f0bf0825b7be70d60c3a7c4a7ef056fc61b37d5abaf306f67c7b0.
+The [source map](OPPOSED_CC_ORIGINAL_JOINT_OUTPUT_C683.md) follows original
+P9.3(2) Case1, printed79--80, (9.30)--(9.33).
+Seven modules622lines13public0private transform the original scheduled
+joint source through both actual positive-flux output substitutions.
+The SAME complete raw-state test retains all ordered pairs, signed clocks,
+positions and the actual first-bottom phase as dependent second anchor.
+Full slot0 angular readback and actual perpendicular collision algebra
+derive the output identification pointwise, including zero displacement;
+the latter is algebra, not a singleton conditional-measure claim.
+Both native perpendicular measures, real -(d-2) powers and original
+epsilon^(d-1) factors remain explicit at their integral levels.
+Measurability is derived from the actual surface profile; no source,
+alignment, contact, finite-test, L1 or measurable-family premise is added.
+All seven current-hash scratch strict checks actual0; full source/API review
+PASS. Exact import/status-only promotion; all13public registered once.
+Production43486 completed actual0: build108.553s and all9 actual-path
+strict checks171.962s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAd7750fec28c62c53b9482678639fb58128e4f92624c550861bab15164e9bb099.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OPPOSED_CC_ORIGINAL_JOINT_OUTPUT_C683_SHA256.txt) and
+[transport](OPPOSED_CC_ORIGINAL_JOINT_OUTPUT_C683_TRANSPORT.json) pin sources.
+Literal first-normal/perpendicular sign reorientation, native mixed-fixed
+boundary density, associated normalization and remaining profile/time
+exchanges remain separate. No every-fixed law, unrestricted Delta,
+full P9.3/P9.7/Section6 or independent first-eight closure.
+External ownership/protected MAIN unchanged.
+
 ## C682: Original opposed C/C joint two-surface source (2026-09-20)
 
 C681 completed and actually pushed 660afb2f32f701f3afcaf3a69468c7300e7189cb,

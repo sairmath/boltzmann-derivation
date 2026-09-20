@@ -1,0 +1,256 @@
+{
+  "base": "66a8325d6ed5597d47ddc3e332a7e4c76e3c45a7",
+  "inventory": {
+    "modules": 7,
+    "publics": 13,
+    "privates": 0,
+    "lines": 622
+  },
+  "transform": "Exact scratch import/status-only promotion. Locked P9.3(2) Case1 (9.30)--(9.33): the original scheduled regular joint source is transformed by both genuine positive-flux output substitutions. The original complete raw-state test retains every ordered phase pair, original signed clock and actual dependent second anchor. Complete slot0 surface readbacks, actual native perpendicular output algebra including zero displacement, and explicit measurable full-joint reconstruction identify the literal output variables. Native Tonelli retains unnormalized sphere, native partner and real time volumes. Each original epsilon^(d-1) factor remains at its displayed integral level, along with each real norm-displacement exponent -(d-2) and native intrinsic perpendicular measure. Outer profile measurability is derived from the actual dependent surface law, not postulated for a new family. No fixed-flag retagging, source/alignment/contact/finiteness/L1 premise or every-fixed conditional law. Literal first-normal/perpendicular sign reorientation, mixed-fixed native boundary density, associated normalization and remaining time/profile exchanges are separate. No unrestricted physicalDelta or fullP9.3/P9.7/Section6 closure.",
+  "sources": [
+    {
+      "source": "tmp/C1201SlotZeroAngularReadback.lean",
+      "target": "Boltzmann/Molecule/Definition73SlotZeroAngularReadback.lean",
+      "source_sha256": "8860ceeb405ade80fdd81321f8b41af0c2a74c3549f5c5eaa79c68d249939ae1",
+      "sha256": "0ed897bd9cfcfa38ca785edaacd9df5c61c6eaf9f42839a99863881e06963b2b",
+      "lines": 100,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SlotZeroAngularReadback.slotSurfaceDecoder_zero_angular",
+          "Boltzmann.Molecule.SlotZeroAngularReadback.slotSurfaceDecoder_zero_bottom_first_velocity"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1201SlotZeroAngularReadback.lean",
+        "source_sha256": "8860ceeb405ade80fdd81321f8b41af0c2a74c3549f5c5eaa79c68d249939ae1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1201SlotZeroAngularReadback.olean",
+          "tmp/C1201SlotZeroAngularReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.733,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c683-output-readback-second/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1203NativeContactSurfaceOutput.lean",
+      "target": "Boltzmann/Molecule/Definition73NativeContactSurfaceOutput.lean",
+      "source_sha256": "d73136784662586de6040647f7247dfdc12e6ed570f82d8edb190d9b2990aa8c",
+      "sha256": "9c38e4edf32dd3cf4eef27e4751c12d76138b2aa661d7bc215bd669f5dfff614",
+      "lines": 94,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeContactSurfaceOutput.lintegral_surfaceParameterMeasure_eq_output"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1203NativeContactSurfaceOutput.lean",
+        "source_sha256": "d73136784662586de6040647f7247dfdc12e6ed570f82d8edb190d9b2990aa8c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1203NativeContactSurfaceOutput.olean",
+          "tmp/C1203NativeContactSurfaceOutput.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.168,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c683-output-readback-second/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1204PerpendicularOutputReadback.lean",
+      "target": "Boltzmann/HardSphere/PerpendicularOutputReadback.lean",
+      "source_sha256": "641ff5d6cd100f44c338bfb7ee059eacb4b907bedd686ab7334e57314f301830",
+      "sha256": "555d35c6e2ab6c96543842fa66ebbe4de4e0fbe5de59ff81fb9150480b21d4cf",
+      "lines": 87,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.PerpendicularOutputReadback.norm_sub_smul_outputNormal",
+          "Boltzmann.HardSphere.PerpendicularOutputReadback.postVelocity_perpendicular_output",
+          "Boltzmann.HardSphere.PerpendicularOutputReadback.postPartnerVelocity_perpendicular_output"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1204PerpendicularOutputReadback.lean",
+        "source_sha256": "641ff5d6cd100f44c338bfb7ee059eacb4b907bedd686ab7334e57314f301830",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1204PerpendicularOutputReadback.olean",
+          "tmp/C1204PerpendicularOutputReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.942,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c683-output-readback-second/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1205SlotZeroOutputJoint.lean",
+      "target": "Boltzmann/Molecule/Definition73SlotZeroOutputJoint.lean",
+      "source_sha256": "bb77a0f71cacc6cd0eb5991829c56b38ea4e618bb3290c28ccee8fea69b8563d",
+      "sha256": "858b0a1885eef18fb56b835ebfee3ca139639ee4cb4117db61e11630c1b6c90c",
+      "lines": 93,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SlotZeroOutputJoint.outputJoint",
+          "Boltzmann.Molecule.SlotZeroOutputJoint.measurable_outputJoint",
+          "Boltzmann.Molecule.SlotZeroOutputJoint.slotSurfaceDecoder_zero_eq_outputJoint",
+          "Boltzmann.Molecule.SlotZeroOutputJoint.slotSurfaceDecoder_zero_perpendicular_eq_outputJoint"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1205SlotZeroOutputJoint.lean",
+        "source_sha256": "bb77a0f71cacc6cd0eb5991829c56b38ea4e618bb3290c28ccee8fea69b8563d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1205SlotZeroOutputJoint.olean",
+          "tmp/C1205SlotZeroOutputJoint.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.914,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c683-output-readback-second/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1206SlotZeroOutputIntegral.lean",
+      "target": "Boltzmann/Molecule/Definition73SlotZeroOutputIntegral.lean",
+      "source_sha256": "21279491bc4f323638c40f7aae0685448a7e90e2b572efad09cff89da4d4bbb9",
+      "sha256": "f38c6d9c9e874bc56bca451483758787ce6c575a8a0be4e25ae0552a1c3402c1",
+      "lines": 69,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SlotZeroOutputIntegral.lintegral_slot_zero_surface_eq_output"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1206SlotZeroOutputIntegral.lean",
+        "source_sha256": "21279491bc4f323638c40f7aae0685448a7e90e2b572efad09cff89da4d4bbb9",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1206SlotZeroOutputIntegral.olean",
+          "tmp/C1206SlotZeroOutputIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.061,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c683-output-integral-third/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1208SerialTwoContactOutput.lean",
+      "target": "Boltzmann/Molecule/Definition73SerialTwoContactOutput.lean",
+      "source_sha256": "314b7456288881ca71dd94c487f94f334299e98c85c0801dbcab2baa4db59353",
+      "sha256": "5604689590b3916b64d2428be540e1194c5866b16ce7d818ee3ede276baf8f63",
+      "lines": 89,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SerialTwoContactOutput.lintegral_two_surfaces_eq_outputs"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1208SerialTwoContactOutput.lean",
+        "source_sha256": "314b7456288881ca71dd94c487f94f334299e98c85c0801dbcab2baa4db59353",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1208SerialTwoContactOutput.olean",
+          "tmp/C1208SerialTwoContactOutput.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.818,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c683-output-integral-third/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1209OpposedCCJointOutput.lean",
+      "target": "Boltzmann/Molecule/Definition93OpposedCCJointOutput.lean",
+      "source_sha256": "aa9b7596a83e6c59c35dab49b2e2da760e771e133ce38d11dca8eaa65d309575",
+      "sha256": "9dd9bf3a1be312a569910acaa620a8105f7270e5d1ce26e67e6cbc790ceb90c9",
+      "lines": 90,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OpposedCCJointOutput.lintegral_joint_eq_two_outputs"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1209OpposedCCJointOutput.lean",
+        "source_sha256": "aa9b7596a83e6c59c35dab49b2e2da760e771e133ce38d11dca8eaa65d309575",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1209OpposedCCJointOutput.olean",
+          "tmp/C1209OpposedCCJointOutput.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.711,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c683-original-joint-output-final/results.json"
+      }
+    }
+  ]
+}
