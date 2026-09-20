@@ -1,0 +1,231 @@
+{
+  "base": "7d39837c09cb2b98c39ca8c26242cfc9c0d8ed53",
+  "inventory": {
+    "modules": 6,
+    "publics": 20,
+    "privates": 6,
+    "lines": 1445
+  },
+  "transform": "Exact scratch import/status-only promotion. Original fixed F.top0/G.top1, bond F.bottom1=G.top0, literal two atoms/one bond/no empty edges. Derive complementary original top singleton and native phase volume; literal ALL-fixed ordered pair and retainedTOP charts preserve native volume; derive exact inverse epsilon^(d-1) normalization including zero/dimension zero. For every supplied original fixedTOP tuple and arbitrary full measurable Q, derive one native complementary phase followed by actual dependent F/G backward pair kernels and original terminal raw decoder. Both original incoming/outgoing pairs and signed clocks are recovered pointwise. A nonzero actual innerG lower integral yields ONE SAME Q-nonzero original state, its six readbacks and original-time contact, from actual zero/Dirac laws (C reversal/O unchanged). No independent G input, additional alignment/source law/contact/AE/L1/cardinality/positivity premise; no global time reversal, fixed-flag retagging, physical every-fiber/Delta/fullP9.3/Section6 claim.",
+  "sources": [
+    {
+      "source": "tmp/C1068OriginalTwoTopComplementChart.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopComplementChart.lean",
+      "source_sha256": "afcfa718baaf4dd260ea1b5bb09ca5e369dde5db8890bac12478f2a2ca40c7a2",
+      "sha256": "9cef349d9193826a3f2395851812dbab1c78a94fc0e79d78c83d854fb0b7be4b",
+      "lines": 249,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopComplementChart.nonfixed_top_iff",
+          "Boltzmann.Molecule.OriginalTwoTopComplementChart.complementTopLineEquiv",
+          "Boltzmann.Molecule.OriginalTwoTopComplementChart.complementTopLineEquiv_val",
+          "Boltzmann.Molecule.OriginalTwoTopComplementChart.complementTopPhaseChart",
+          "Boltzmann.Molecule.OriginalTwoTopComplementChart.complementTopPhaseChart_apply",
+          "Boltzmann.Molecule.OriginalTwoTopComplementChart.complementTopPhaseChart_symm_apply",
+          "Boltzmann.Molecule.OriginalTwoTopComplementChart.measurePreserving_complementTopPhaseChart",
+          "Boltzmann.Molecule.OriginalTwoTopComplementChart.lintegral_retainedFixedTopKernel_eq_phase"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopComplementChart.F_top_one_properties"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1068OriginalTwoTopComplementChart.lean",
+        "source_sha256": "afcfa718baaf4dd260ea1b5bb09ca5e369dde5db8890bac12478f2a2ca40c7a2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1068OriginalTwoTopComplementChart.olean",
+          "tmp/C1068OriginalTwoTopComplementChart.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 73.409,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c655-original-two-top-source-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1069OriginalTwoTopFixedPairVolume.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopFixedPairVolume.lean",
+      "source_sha256": "234839906977e4797244feb49e224207c7ddb0d139fd80c5885791ac2565e874",
+      "sha256": "e4dfd8ee276eddcc600313ad0eceac1989e23ada16708407009b39735b471068",
+      "lines": 191,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopFixedPairVolume.fixedPairChart",
+          "Boltzmann.Molecule.OriginalTwoTopFixedPairVolume.fixedPairChart_apply",
+          "Boltzmann.Molecule.OriginalTwoTopFixedPairVolume.fixedPairChart_restrict",
+          "Boltzmann.Molecule.OriginalTwoTopFixedPairVolume.measurePreserving_fixedPairChart",
+          "Boltzmann.Molecule.OriginalTwoTopFixedPairVolume.fixedEnd_isTopEnd",
+          "Boltzmann.Molecule.OriginalTwoTopFixedPairVolume.fixedTopChart",
+          "Boltzmann.Molecule.OriginalTwoTopFixedPairVolume.fixedTopChart_apply",
+          "Boltzmann.Molecule.OriginalTwoTopFixedPairVolume.measurePreserving_fixedTopChart"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopFixedPairVolume.fixedSlotEquiv",
+          "Boltzmann.Molecule.OriginalTwoTopFixedPairVolume.fixedTopEdgeEquiv"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1069OriginalTwoTopFixedPairVolume.lean",
+        "source_sha256": "234839906977e4797244feb49e224207c7ddb0d139fd80c5885791ac2565e874",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1069OriginalTwoTopFixedPairVolume.olean",
+          "tmp/C1069OriginalTwoTopFixedPairVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 30.522,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c655-original-two-top-source-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1070OriginalTwoTopNormalization.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopNormalization.lean",
+      "source_sha256": "7f9cd70f018583bc4068cf211670aaadb95c8a06fbb402cd0ddb452b0865524e",
+      "sha256": "2adc631b40b3971b4a39cfeae653c484522131416e8b936ad017e5852d678214",
+      "lines": 113,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopNormalization.associatedEpsilonFactor_eq_inv_pow"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1070OriginalTwoTopNormalization.lean",
+        "source_sha256": "7f9cd70f018583bc4068cf211670aaadb95c8a06fbb402cd0ddb452b0865524e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1070OriginalTwoTopNormalization.olean",
+          "tmp/C1070OriginalTwoTopNormalization.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 58.435,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c655-original-two-top-source-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1071OriginalTwoTopActualPairSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopActualPairSource.lean",
+      "source_sha256": "d08ff13957d8ee4cf22d6325b3a3e1c86a8e9ce0ea80583ba21ad3699eba3c51",
+      "sha256": "1d10275347ec4b5971d6fe8341c51a134ea724c1347f12e6d7825d99ecac4848",
+      "lines": 307,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopActualPairSource.lintegral_retainedFixedTopKernel_two_contact_pair"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopActualPairSource.actual_pair_readbacks"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1071OriginalTwoTopActualPairSource.lean",
+        "source_sha256": "d08ff13957d8ee4cf22d6325b3a3e1c86a8e9ce0ea80583ba21ad3699eba3c51",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1071OriginalTwoTopActualPairSource.olean",
+          "tmp/C1071OriginalTwoTopActualPairSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 29.544,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c655-original-two-top-source-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1072OriginalTwoTopRawReadback.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopRawReadback.lean",
+      "source_sha256": "7b3bed71f5d523bf05f51115a1d7c5e72d0df2e1c5112369b1168d451ffb8416",
+      "sha256": "e0274f047d377c627229a162c24f17d02c1ccea3242e217c6a22bb0747548be2",
+      "lines": 308,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopRawReadback.terminalRawChart_two_contact_readbacks"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopRawReadback.two_step_raw_readback"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1072OriginalTwoTopRawReadback.lean",
+        "source_sha256": "7b3bed71f5d523bf05f51115a1d7c5e72d0df2e1c5112369b1168d451ffb8416",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1072OriginalTwoTopRawReadback.olean",
+          "tmp/C1072OriginalTwoTopRawReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 23.6,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c655-original-two-top-source-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1073OriginalTwoTopContactWitness.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopContactWitness.lean",
+      "source_sha256": "e8b7b25f4ba699476a3136341e7af05d4b4d2b5d6fc6984fe8a3c240f32cf513",
+      "sha256": "e6b7f9d0e06f17b224b648e23b43ff20c911cb73cf47b64f50a988025096ef1e",
+      "lines": 277,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopContactWitness.exists_original_contact_witness_of_inner_integral_ne_zero"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopContactWitness.exists_backward_contact_witness"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1073OriginalTwoTopContactWitness.lean",
+        "source_sha256": "e8b7b25f4ba699476a3136341e7af05d4b4d2b5d6fc6984fe8a3c240f32cf513",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1073OriginalTwoTopContactWitness.olean",
+          "tmp/C1073OriginalTwoTopContactWitness.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 41.827,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c655-two-top-witness-reflected-scratch/results.json"
+      }
+    }
+  ]
+}

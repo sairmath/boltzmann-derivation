@@ -1,5 +1,40 @@
 # Statement review and freeze ledger
 
+## C655: Original two-fixed-top source, native volume and contact witness (2026-09-19)
+
+C654 completed and actually pushed 7d39837c09cb2b98c39ca8c26242cfc9c0d8ed53,
+tree fa89e44c6f07477b300903a0c80786504008669f. Corrected production build 86.696s /
+all6 strict 221.631s; unchanged final
+193.921s, all actual0, all QA, safe MAIN FF/push/readback.
+Full log 863fae15d33799bcdb693a35fbe30757f4ccbfdc688288487084963fca63e402.
+The [source map](ORIGINAL_TWO_TOP_SOURCE_C655.md) follows Definition7.3/(7.4)
+and P9.3(1), printed64--65/78--79, with ORIGINAL fixed F.top0/G.top1
+and bond F.bottom1=G.top0. The literal two-atom/one-bond/no-empty geometry
+derives the complementary singleton top phase, native volume-preserving
+fixed-pair/retained-top charts and exact inverse epsilon^(d-1) normalization.
+For every supplied original fixedTOP tuple and measurable full Q, the
+actual retained source equals one native complementary phase followed by
+dependent actual F/G backward kernels and the SAME whole raw-state test.
+All six incoming/outgoing/time readbacks are proved pointwise. Nonzero
+actual innerG integral yields ONE Q-nonzero original state with all six
+readbacks and its original-time contact, from actual zero/Dirac laws.
+No additional source/alignment/contact/AE/L1/cardinality or positivity
+premise; basic source/chart/witness results allow both kinds and all
+real epsilon/natural dimensions. No molecule-wide time reversal or
+fixed-flag retagging. Six modules1445lines20public6private, current-hash
+scratch strict0 and root/independent full source review PASS.
+Production39857 completed actual0: build315.038s and all8 actual-path
+strict checks301.297s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAababa941bdd4d064d2725567c5ed2967342ff6e561a8f2b077896d5e2c0f6bbc.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_TOP_SOURCE_C655_SHA256.txt) and
+[transport](ORIGINAL_TWO_TOP_SOURCE_C655_TRANSPORT.json) pin sources.
+Original two-top surface/analytic gains, native signed boundary density,
+physical test/event realization, unrestricted Delta and fullP9.3/P9.7/
+Section6 remain separate. No independent first-eight closure.
+External ownership and protected main edit remain unchanged.
+
 ## C654: Original mixed-fixed either-case logarithmic and signed RN gains (2026-09-19)
 
 C653 completed and actually pushedba926a1fb2ef0e333578de9e1c59e6c68f19c2f5,
