@@ -41569,6 +41569,39 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 353: equation (4.9), the initial law transported to the final time (2026-09-19)
+
+Locked source: equation (4.9) and the paragraph before it, printed page 36;
+Proposition 4.5(2), (3) and (5), printed page 35; equations (1.7) and (1.10),
+printed pages 6 and 8.
+
+The paper derives (4.9) from two parts of Proposition 4.5. The semigroup
+property (3) gives the `L`-fold factorization of the E-transport to the final
+time, since the final time is `L tau`. Part (2) identifies the original
+evolution of the initial law with its E-transport, because that law is
+supported in the paper's domain by (1.7).
+
+Both parts are available on the almost-everywhere records. The transport law
+of (4.3) was proved for real inputs under finite fibers. On nonnegative
+densities no fiber finiteness is needed, because the extended-nonnegative
+fiber sum always converges, so it is proved there from the semigroup data
+alone and iterated. The comparison with the original dynamics was proved for
+real inputs supported in the agreement domain, and the same statement is
+proved here for nonnegative densities.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| (4.3) on densities | `ModifiedDynamicsAERealization.SemigroupData.flowOperatorENNReal_add`, `.flowOperatorENNReal_zero`, `.flowOperatorENNReal_natCast_mul` | The transport law and its iterate, from the semigroup data alone; no fiber finiteness. |
+| Proposition 4.5(2) on densities | `ExtendedDynamicsAERealization.SupportedInAgreementDomainENNReal`, `.flowOperatorENNReal_eq_originalEvolvedSectorDensity` | For an input supported in the agreement domain, the fiber sum of (3.4) is the equation-(1.10) original evolution. |
+| Equation (4.9) | `Definition48SectorAEDynamics.equation49_of_supported`, `.equation49_ofAppendixA` | Both premises are exactly what the Appendix-A extended certificates carry: Proposition 4.5(5) and Proposition 4.5(3). |
+
+The production source has 212 lines / 10,140 bytes, SHA256
+`06c14a215eb0c27f32f221fd5be4cf9acadaf63c1a2943831d39a081d2848611`, with 7
+registered public declarations. The support premise is the agreement domain,
+which is the paper's domain minus the contact boundary and the two exceptional
+sets; the passage from domain support to agreement-domain support is not made
+here.
+
 ## CYCLE 352: the (5.61) product formula at the actual assembly, and the (5.42) integrability premise from Appendix A (2026-09-19)
 
 Locked source: Part 2 of the proof of Proposition 5.16, equations
