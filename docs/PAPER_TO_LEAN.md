@@ -41569,37 +41569,42 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
-## CYCLE 352: the equation-(5.61) reconstruction, with no certificate (2026-09-19)
+## CYCLE 352: the (5.61) product formula at the actual assembly, and the (5.42) integrability premise from Appendix A (2026-09-19)
 
 Locked source: Part 2 of the proof of Proposition 5.16, equations
-(5.58)-(5.64), printed pages 52-53.
+(5.58)-(5.64), printed pages 52-53; Proposition 4.5(4), printed page 35;
+Appendix A, printed page 187; equations (5.29) and (5.42), printed pages
+43-44 and 50.
 
-The right-hand side of (5.61) chooses a retained marked class, one normalized
-single-root class per discarded root, and an allocation of the ambient
-non-root labels. Reading that choice back as one ambient molecule is the
-inverse direction of the correspondence, and every ambient endpoint of the
-(5.61) chain was stated against a reconstruction certificate carrying it.
+Two loose ends of the (5.61) chain are tied off.
 
-Every field of that certificate is already available for the actual finite
-assembly: the assembled molecule is an exact Definition-5.7 representative at
-`Q`, the canonical residual recovers the retained representative, the
-canonical single components recover the normalized single representatives,
-and the discarded roots correspond. The one field with no supplier was the
-identification of the assembled component label blocks with the allocated
-blocks. The physical recovery isomorphisms give it.
+The product formula of CYCLE 351 is stated against a reconstruction
+certificate. That certificate already exists for every independent
+right-hand-side realization, with the actual finite assembly as its ambient
+molecule, so the formula is read off there directly.
+
+Joint integrability of the (5.42) integrand on the paper's domain was reduced
+to `L^1` preservation by the associated transport of every molecule, which is
+Proposition 4.5(4) for that molecule's prescribed dynamics. Appendix A proves
+Proposition 4.5(4) from the page-187 decomposition, and that decomposition is
+recorded here for a whole family of associated transports, exactly as the
+Section-4 chain records it for the extended dynamics.
 
 | Paper-facing role | Lean declarations | Exact scope |
 | --- | --- | --- |
-| Label sets transport | `PhysicalLabeledMoleculeIso.nonrootLabelSet_eq` | A physical-label isomorphism preserves the non-root label set. |
-| Components as restrictions | `definition514ComponentPart_eq_restriction` | The Definition-5.14 component is the canonical restriction at its component set. |
-| The missing field | `definition514Equation561Assembled_componentBlock_eq` | The assembled molecule's component label blocks are the allocated blocks. |
-| The decoder closure | `definition514Equation561AssembledPermutationRobustDecoderClosure` | Every field a theorem about the assembly, none assumed. |
-| The reconstruction | `definition514Equation561PermutationRobustReconstruction_ofRealization`, `…_ambient` | The reconstruction exists for every independent right-hand-side realization, with the actual finite assembly as its ambient molecule. |
+| The assembled ambient | `definition514Equation561RealizationAmbient` | The ambient marked representative assembled from an independently chosen right-hand side. |
+| (5.59)-(5.60) at the assembly | `definition514Equation561AssembledMarkedOrbitAverage_eq` | The Remark-5.13 average of the assembled ambient at `z_Q` is the product of the chosen component averages at the restrictions of `z_Q`. |
+| Appendix A for the transports | `Definition57AssociatedTransportLiouvilleInput`, `.preservesL1` | One page-187 decomposition of each molecule's prescribed flow, at every time; Proposition 4.5(4) follows for the whole family. |
+| (5.42) integrability | `definition514MarkedEquation542FullIntegrand_integrable_ofAppendixA`, `definition514MarkedEquation542IntegrableAE_ofAppendixA` | The `L^1` premise of the (5.42) endpoints is replaced by that decomposition. |
 
-The production source has 153 lines / 7,605 bytes, SHA256
-`0c1ac9cad48554bf05eb040568a39e251a6756dfc6249b39652fc7d37cda9608`, with 6
-registered public declarations. The (5.61) summation over classes and the
-multinomial calculation of Part 4 are not supplied.
+The production sources have 104 lines / 5,454 bytes, SHA256
+`abae9078eb486a61cc34863a441ee6217c18f304b24c5244789f7edf36ce735a`, and 119
+lines / 6,204 bytes, SHA256
+`51ee82c7e8ed7e06a79f17ce3be18e43e965c12a00be6c7b6c7fc6fbe0342162`, with 6
+registered public declarations. The Definition-5.7(2b) certificate behind
+(5.59)-(5.60), equation (5.15), the bounded-measurable multipliers and the
+integrability of the tensor input remain inputs. The (5.61) summation over
+classes and every (5.88) result are not supplied.
 
 ## CYCLE 351: equations (5.59)-(5.61) in the constructed endpoint, with no Penrose premise (2026-09-19)
 
