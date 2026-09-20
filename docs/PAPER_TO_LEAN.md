@@ -19462,6 +19462,29 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## Sections 3--5 closure worker: actual-history comparison checkpoint
+
+Branch `codex/section3-5-closure`, based on `58ecabfc`. This entry is a
+separate worker checkpoint, not a revision of older full-build receipts.
+The current source audit and verification scope are recorded in
+[the worker ledger](WORKER_SECTION3_5_STATUS.md).
+
+Definitions 4.3/4.6, equations (4.2)/(4.5), and the finite-history
+comparison needed by Proposition 4.7 map to `Section4ActualHistoryGate`,
+`Section4PrecollisionalRuleTransport`, `Section4ActualCapAgreement`, and
+`Section4OriginalPartitionAgreement`. Fifty public declarations are
+registered and individually audited with only the standard three axioms.
+The constructed incoming history retains actual physical particles and
+collision occurrences. Original partition caps imply agreement of two
+actual finite E/causal-T certificates through the horizon.
+
+This is NOT the original oracle-based Proposition 4.7 or its AE operator
+claim. Causal-T existence, faithful selected-rule/domain identification,
+and common-good-domain transport remain separate. The bare-data version
+of (5.15) is likewise still conditional on stronger component premises;
+not reading root/order fields in a consumer does not prove those premises.
+No whole-repository verification receipt is asserted by this entry.
+
 ## CYCLE 417: exact choice fibers, increasing allocations and separable operator inputs (2026-09-15)
 
 C417 preflight and independent saved-blob receipt:

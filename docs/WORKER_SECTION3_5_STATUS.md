@@ -102,3 +102,53 @@ This is a verified proof checkpoint, NOT a full-repository verification
 receipt. The isolated working build is still running. Root/nonroot order,
 actual operator weight transport, and the original (5.61) class sum remain
 to be completed. Sections 3--5 are not declared closed.
+
+## Checkpoint 2: actual incoming histories and finite physical comparison
+
+Source: Definitions 3.7--3.8 and 3.15--3.17 (printed pp. 27--30),
+Definition 4.3 and (4.2) (p. 35), Definition 4.6, (4.5), and Proposition
+4.7 (pp. 35--36). Four new modules contain 50 public declarations:
+
+- `Section4ActualHistoryGate`: the literal finite collision-word gate,
+  invariance under extension of the same incoming history, a constructed
+  total causal Boolean, and actual positive-query reduction witnesses.
+- `Section4PrecollisionalRuleTransport`: source-only pre-collisional rule
+  agreement implies pointwise equality of two actual finite certificates.
+- `Section4ActualCapAgreement`: original final component caps enable each
+  actual earlier E event, hence determine the E/causal-T incoming prefix.
+- `Section4OriginalPartitionAgreement`: the EXISTING Definition 4.6
+  particle partition supplies the exact particle-count and integer-rank
+  bounds of that SAME physical history, and thus the comparison.
+
+Thirty-four declarations are minimal independent ports of previous
+graph/history arguments; sixteen are new physical constructors and
+consumers. No Section-15 cutting or error-counting module is imported.
+The internal one-layer width is the query itself. Only equality of the
+gate with a genuine original-width positive-band reduction is asserted,
+not equality of these differently layered carriers.
+
+The proof text in all four production modules is exactly present in the
+passing aggregate; only their standalone import headers differ. Strict
+trust-zero, warnings-as-errors, explicit-variable checking and all 50
+individual axiom reports passed (session 35176, exit zero). Only the
+three standard axioms occur. Receipts:
+
+- Audit source SHA256:
+  `960898bba4d2b93880b85447fa14b6d16ed5f39ac82b226d08f49fc93f3510db`.
+- Audit log SHA256:
+  `d8ebe7b976e0f8676c6cc2407690b229d76616f26c7202cce807add8ca50b82f`.
+
+This is NOT original Proposition 4.7 closure. The legacy total reduction
+oracle is not inhabited. Existence/measurability of causal-T dynamics,
+identification with an arbitrary selected rule, and common-good-domain
+operator comparison remain open. The existing AE claim cannot be filled
+by specializing AE existence to every E-domain state: its T realization
+can have its own exceptional set and identity fallback. Both actual
+finite certificates remain explicit in the proved pointwise theorem.
+Lemma 5.9's indicator identity and actual (5.14) remain open as well.
+
+The two older data-(5.15) source comments have also been corrected:
+quantifying the component premises over arbitrary data isomorphisms is a
+strict strengthening, not a proof of those premises. Existing conditional
+theorem bodies and statements are unchanged. Full-repository verification
+is still pending; no closure or ten-stage receipt is claimed here.

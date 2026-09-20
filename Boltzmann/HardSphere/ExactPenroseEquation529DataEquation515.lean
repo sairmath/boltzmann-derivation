@@ -17,18 +17,20 @@ the roots: there the single component of `M_ℓ` at root `r` is identified with
 a class of `T_Λℓ`, whose representatives carry the root label `1` by
 Definition 3.20(3).
 
-This file records the root-moving statement, `Definition57Equation515Data…`,
-proves that it implies the printed one, gives its pointwise form, and derives
-it on a subdomain from componentwise covariance stated for data isomorphisms,
-by the proof of the printed endpoint.
+This file records the strictly stronger statement
+`Definition57Equation515Data…`, proves that it implies the printed one,
+gives its pointwise form, and derives it on a subdomain from SEPARATELY
+ASSUMED componentwise covariance under arbitrary data isomorphisms.
 
-Every declaration of the equation-(5.10) coherence and equation-(5.29)
-naturality chain consumes a relabeling only through its `dataIso` field: the
-`rootLabel_map` and `order_within_component` certificates of
-`Definition57OrderPreservingNonrootRelabeling` are never used.  Re-typing that
-chain's relabeling argument as a bare `MoleculeDataIso` is therefore a
-mechanical change, and it discharges the componentwise hypothesis below; it
-touches the shared Section-5 modules and is not made here.
+Using a relabeling only through its `dataIso` field in a downstream proof
+does not discharge this stronger premise. Replacing the relabeling type
+also strengthens the quantified flow and multiplier hypotheses. In
+particular the literal Penrose selection and forbidden set on printed
+pages 46--47 use the particle-label order; their stated invariance is for
+the order-preserving relabelings in the paper. No arbitrary-data-isomorphism
+naturality of the actual equation-(5.29) operator is proved here. Consumers
+of this interface, including orbit-constancy results, remain conditional
+on this stronger covariance until a genuine construction supplies it.
 -/
 
 set_option autoImplicit false
@@ -149,9 +151,9 @@ namespace Definition510Equation529SubdomainDataComponentNaturality
 
 variable {presentation : Definition510Equation529SubdomainCarrierExactPresentation d emb}
 
-/-- **Equation (5.15) for data isomorphisms**, from componentwise covariance.
-The proof is the printed one; the order and root-label certificates play no
-part in it. -/
+/-- Strong data-isomorphism covariance, from the separately assumed strong
+componentwise covariance. This is not a discharge of those physical inputs
+and does not derive the stronger statement from printed (5.15). -/
 theorem artificialPenroseOperator_dataEquation515
     (natural : Definition510Equation529SubdomainDataComponentNaturality presentation) :
     Definition57SubdomainEquation515DataCarrierExact emb

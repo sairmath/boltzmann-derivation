@@ -4,7 +4,7 @@ import Boltzmann.HardSphere.Definition514CanonicalComponentRegularity
 import Boltzmann.HardSphere.Definition514RootNonrootCoordinateEvaluation
 
 /-!
-# Equations (5.59)-(5.61) in the constructed endpoint, with no Penrose premise
+# Equations (5.59)-(5.61) from component factorization and data covariance
 
 Locked source: arXiv:2408.07818v3, Part 2 of the proof of Proposition 5.16,
 equations (5.58)-(5.61), printed pages 52-53; Definition 5.7(2b)-(2c) and
@@ -23,8 +23,11 @@ single component at `z_r`, where `r` is the ambient label of its root.  Each
 transport consumes one instance of (5.15) for the underlying molecule-data
 isomorphism, which is where the root renaming of (5.62)-(5.63) enters.
 
-The result is the (5.59)-(5.60) product formula and the (5.61) compatibility
-in the constructed endpoint, with no pointwise Penrose premise at all.
+The result removes the extra pointwise compatibility premise in the
+constructed endpoint. It still assumes the displayed data-isomorphism
+instances of (5.15), which are stronger than the printed order-preserving
+statement. This file does not prove them for the actual Penrose operator;
+its product and orbit conclusions must retain that qualification.
 -/
 
 set_option autoImplicit false
