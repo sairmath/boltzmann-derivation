@@ -1,5 +1,40 @@
 # Paper-to-Lean crosswalk
 
+## C698: Original two-contact native equator substitution (2026-09-20)
+
+C697 completed and actually pushed 89bc781f008209ee02ce04f5bb941a9a573373e0,
+tree549a550bb82d236b9d4c5def6b199a15945e9c5a. Production73029actual0:
+build102.23s/all7strict121.573s. Finalfull60479actual0/138.668s,
+loga5577647151fe0ba6dfd8676e0e5076df3cc1de8f94e5a8db23294c9500d6aba.
+ROOTfinal30618/indfinal1eb72e PASS; guardedfinalizer27166actual0 confirms
+sairmath identity, safe MAIN fast-forward, ordinary push and exact readback.
+
+C698 derives both native partner-equator substitutions for the original
+whole nonserial C/C scheduled joint source. The SAME complete raw test,
+actual dependent second anchor, all original edges/fixed flags/ordered
+pairs and both signed clocks remain. Both native radius powers, inverse
+displacement norms, scalar fluxes and native perpendicular spheres remain.
+Exact shared/terminal phase readback proves the original signed residual;
+scalar fluxes cancel only in these phases, not in the complete tests.
+No finite-test/L1/profile/source-law/alignment premise is added.
+
+Five modules569lines7public1private; exact import/status-only promotion,
+15paths/4571imports31556blueprint29404audit. All five current scratch
+strict checks actual0; full source/API and independent reviews passed.
+Details and exact hashes: [C698 source map](NATIVE_TWO_PARTNER_EQUATOR_SOURCE_C698.md).
+
+Production53580 completed actual0: build86.65s and all7 actual-path
+strict checks124.554s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA2b927223d7a644e6cf46146729eea626f6adc6a73adff6bcd199cd0703914907.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Physical prescribed-boundary density and the actual Jacobian step remain.
+Whole-source identities are not every-fixed physical laws or the paper's
+normalized fixed-boundary integral. FullCase3/P9.3/P9.7/Section6/Delta
+remain open; no first-eight closure. Future1315+ drafts remain ignored.
+External Sections3--5/12--15/newBFK/Fable and protected MAIN are unchanged.
+
 ## C697: Full native equator incidence equality (2026-09-20)
 
 C696 completed and actually pushed b52a6d425297a6ac884115fe302e291ab365c5fa,
