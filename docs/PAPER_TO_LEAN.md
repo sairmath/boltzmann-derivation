@@ -41569,6 +41569,38 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 352: the equation-(5.61) reconstruction, with no certificate (2026-09-19)
+
+Locked source: Part 2 of the proof of Proposition 5.16, equations
+(5.58)-(5.64), printed pages 52-53.
+
+The right-hand side of (5.61) chooses a retained marked class, one normalized
+single-root class per discarded root, and an allocation of the ambient
+non-root labels. Reading that choice back as one ambient molecule is the
+inverse direction of the correspondence, and every ambient endpoint of the
+(5.61) chain was stated against a reconstruction certificate carrying it.
+
+Every field of that certificate is already available for the actual finite
+assembly: the assembled molecule is an exact Definition-5.7 representative at
+`Q`, the canonical residual recovers the retained representative, the
+canonical single components recover the normalized single representatives,
+and the discarded roots correspond. The one field with no supplier was the
+identification of the assembled component label blocks with the allocated
+blocks. The physical recovery isomorphisms give it.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Label sets transport | `PhysicalLabeledMoleculeIso.nonrootLabelSet_eq` | A physical-label isomorphism preserves the non-root label set. |
+| Components as restrictions | `definition514ComponentPart_eq_restriction` | The Definition-5.14 component is the canonical restriction at its component set. |
+| The missing field | `definition514Equation561Assembled_componentBlock_eq` | The assembled molecule's component label blocks are the allocated blocks. |
+| The decoder closure | `definition514Equation561AssembledPermutationRobustDecoderClosure` | Every field a theorem about the assembly, none assumed. |
+| The reconstruction | `definition514Equation561PermutationRobustReconstruction_ofRealization`, `…_ambient` | The reconstruction exists for every independent right-hand-side realization, with the actual finite assembly as its ambient molecule. |
+
+The production source has 153 lines / 7,605 bytes, SHA256
+`0c1ac9cad48554bf05eb040568a39e251a6756dfc6249b39652fc7d37cda9608`, with 6
+registered public declarations. The (5.61) summation over classes and the
+multinomial calculation of Part 4 are not supplied.
+
 ## CYCLE 351: equations (5.59)-(5.61) in the constructed endpoint, with no Penrose premise (2026-09-19)
 
 Locked source: Part 2 of the proof of Proposition 5.16, equations
