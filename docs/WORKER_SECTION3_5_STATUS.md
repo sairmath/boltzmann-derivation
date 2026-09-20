@@ -776,7 +776,13 @@ exit zero, 11656 jobs. The final nine declarations were reviewed and added
 before the checkpoint freeze. Final integration passed: session 39828,
 exit zero, 11659 jobs. Its log SHA256 is
 742d58cc5a8a4d1c7e9808488dd9bcbf206a767b4cba87fed01123cfc69a9dc3.
-The frozen ten-stage gate remains pending.
+Frozen proof commit 96e8c2b3897e8eee0b9428831c4144413449b232 PASSED all
+ten stages: session 63514, exit zero, explicitly reaped. Counts: 11659
+jobs, 3003 modules, 3004 trust-scanned files, 6318 internal import edges,
+19737 public axiom reports and 21890 blueprint declarations. English
+checks passed for 24 files; links for 40 files / 556 local links. The
+absent Examples target was explicitly skipped. Full gate log SHA256:
+4ff4be7551396be22c3e9b9218bce9a8268ba1e943085e69f03816b9e8fe8694.
 
 ### Remaining chapter-level obligations
 

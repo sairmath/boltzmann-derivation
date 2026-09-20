@@ -19479,7 +19479,12 @@ removing an independent regularity premise. The TOTAL rule is covariant on
 all actual admissible histories, including histories with no regular
 extension, by transporting extensions both ways. Converse Footnote-6 semantics,
 actual selected subsystem dynamics and full weighted (5.61)/(5.88) remain
-open; no chapter-level closure is claimed. Integration and full gate pending.
+open; no chapter-level closure is claimed. Frozen proof commit
+96e8c2b3897e8eee0b9428831c4144413449b232 passed standalone integration
+and all ten verification stages: 11659 jobs, 3003 modules, 19737 public
+axiom reports and 21890 blueprint declarations. The worker ledger records
+the complete receipt and hash. Since the baseline, 425 public declarations
+are registered and 62 new production modules have been added.
 
 ## Sections 3--5 closure worker: actual prefix semantics and layer gates
 
