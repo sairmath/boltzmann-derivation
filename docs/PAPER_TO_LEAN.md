@@ -1,5 +1,41 @@
 # Paper-to-Lean crosswalk
 
+## C688: Original opposed C/C cross-bottom source transport (2026-09-20)
+
+C687 completed and actually pushed ecb7cec8c09802a5fe267bbee605cd023b63548d,
+tree bc96a7a2ca6571fc78f3c273cc510dcd38774d2d. Build84.629s/all7strict143.614s and unchanged
+full112.229s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log 895186fa2e030abcf316eb3ea482b719a6737423a45e1230f9bf306745e0b24c.
+The [source map](OPPOSED_CC_CROSS_BOTTOM_SOURCE_C688.md) follows literal
+P9.3(2) Case2, printed80--81, (9.35)--(9.39).
+Nine modules1454lines15public6private prove actual G contact/sign/residual
+readback, first-output native shared-phase shear, full native-pair reversal,
+derived first-profile measurability and genuine second-source angular law.
+The original scheduled joint source now equals the SAME complete raw-state
+test in those angular coordinates, with exactly two native radius factors.
+The original data, fixed flags, signed clocks and actual C/C outputs remain.
+Native perpendicular Haar transport supplies the exact clock-gap Jacobian;
+actual residual-zero plus original gaps supplies zeta separation.
+Separately, native sphere unit-cone/normal/perpendicular-polar transport is
+proved with coefficient d and radial power d-2, including d2 and infinite H.
+All9 current-hash scratch strict checks actual0; full source/API reviews PASS.
+Exact import/status-only promotion; all15public registered once,6private excluded.
+Production24647 completed actual0: build106.98s and all11 actual-path
+strict checks149.093s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA8b1d759b461f39ef453b014e9deca91552c875cd183ddd5aecd9ba636c75a50b.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OPPOSED_CC_CROSS_BOTTOM_SOURCE_C688_SHA256.txt) and
+[transport](OPPOSED_CC_CROSS_BOTTOM_SOURCE_C688_TRANSPORT.json) pin sources.
+This is an unconditioned original-source identity, not an arbitrary fixed
+boundary trace. Native fixed-boundary/coarea composition, final scalar
+sphere-height substitutions, prescribed-height identification, normalized
+gain and physical associated-integral identification remain separate.
+No unrestricted Delta/fullP9.3/P9.7/Section6 or first-eight closure is claimed.
+External ownership/protected MAIN unchanged. Next: literal normal/perp
+residual transport and native height coordinates in (9.37)--(9.40).
+
 ## C687: Actual opposed C/C signed logarithmic gain (2026-09-20)
 
 C686 completed and actually pushed 9d45fb7be94901060b25fcbd494ac9b213752819,
