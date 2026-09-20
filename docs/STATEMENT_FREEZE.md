@@ -1,5 +1,43 @@
 # Statement review and freeze ledger
 
+## C676: Actual native signed output pairing (2026-09-20)
+
+C675 completed and actually pushed f533c48430c3d420be204f1bfee626da1814b008,
+tree d73ac65310f5e3d33b4aa0290500f40347e06a3b. Build69.646s/all7strict129.945s and unchanged
+full102.467s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log 97bbc0ec42fdc34f06f74789daa3d3015e39584849e9187a0369b6557c77332f.
+The [source map](ACTUAL_NATIVE_SIGNED_PAIRING_C676.md) follows literal
+Definition7.3/Remark7.4, printed64--65, Remark8.15, printed73,
+and Proposition9.3(1), printed78--79.
+Four modules618lines4public3private derive the ENTIRE actual weighted
+ALL-fixed marginal's absolute continuity from whole33A geometry and the
+existing five orientation-specific measure identities, not from RN bounds.
+Arbitrary measurable ENNReal weights, including infinity, are allowed here.
+For compact continuous signed joint Q with the original sharp-D indicator,
+source L1 derives finite positive/negative weighted marginals and native
+signed RN pairing integrability before subtraction. The actual endpoint
+derives its AC/L1 inputs; it retains the original epsilon factor, ALL fixed
+labels, clocks, schedule and presentations. C675's same-scale profile limit
+for Q times a compact boundary test identifies the SAME signed native RN
+output in the exact normalized boundary-test pairing.
+All four current-hash scratch strict checks actual0; root/independent full
+source/API reviews PASS. Elaboration repairs leave public statements intact.
+Production14103 completed actual0: build68.586s and all6 actual-path
+strict checks111.993s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAeb344fdb33173da9a292c1f02f541554bae435cb54d72c3c3c9a4f5432bf41d7.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ACTUAL_NATIVE_SIGNED_PAIRING_C676_SHA256.txt) and
+[transport](ACTUAL_NATIVE_SIGNED_PAIRING_C676_TRANSPORT.json) pin the sources.
+Next derive a pointwise bound for the SAME sharp-D compact input from its
+ambient essential norm using openness/full support BEFORE singular-source
+evaluation. The existing source-intrinsic norm result is not that ambient
+bridge. Arbitrary measurable Q, other physical indicators, noncompact tests,
+every prescribed fixed fiber and unrestricted physical Delta remain separate.
+Full P9.3/P9.7 and Section6 are not closed; no independent first-eight closure.
+External ownership and MAIN protected work-split remain unchanged.
+
 ## C675: Actual signed sharp-domain joint profile limit (2026-09-20)
 
 C674 completed and actually pushed 22fae0fdbc6cfcdd2b1109683edc012060b77770,
