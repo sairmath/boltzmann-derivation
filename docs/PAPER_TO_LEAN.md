@@ -19484,7 +19484,10 @@ These statements do not identify arbitrary data isomorphisms with printed
 structural (5.88) class equivalence with its original weighted sum. The
 physical operator and AE-domain frontiers remain explicit. All 157 new
 declarations pass strict aggregate compilation and individual standard-axiom
-checks; full-repository validation is still pending.
+checks. Frozen proof commit 3d0d59d7a1fd058f97c8393929269cf6e19dd0ad also
+passed all ten verification stages: 11617 jobs, 2961 modules, 19529 public
+axiom reports and 21682 blueprint declarations. Receipt and log hash are
+recorded in the worker ledger; physical chapter closure is not inferred.
 
 ## Sections 3--5 closure worker: actual-history comparison checkpoint
 

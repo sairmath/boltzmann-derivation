@@ -162,8 +162,8 @@ Fifteen new modules contain 157 registered public declarations. Every
 declaration was checked with trust zero, warnings as errors and explicit
 variables in a complete aggregate of its changed dependencies, and every
 public axiom report contains only propext, Classical.choice and Quot.sound.
-Standalone production integration and the full ten-stage gate are separate
-checks; neither is claimed completed by this checkpoint entry.
+Standalone production integration and the full ten-stage gate subsequently
+passed, as recorded in the frozen receipt below.
 
 ### Source map and exact scope
 
@@ -257,7 +257,16 @@ the umbrella because the umbrella had acquired NEW imports after the build
 started. This is not a passing full-build receipt. The fresh build with the
 updated graph subsequently PASSED: session 21434, 11617 jobs, exit zero.
 Its log SHA256 is cb0d27d9d6cc5c9785845a4d224d7c97e435970af6705d2eaeeaf3b81bd4bfde.
-The complete ten-stage verification is still pending.
+The complete ten-stage verification subsequently PASSED on the frozen proof
+commit 3d0d59d7a1fd058f97c8393929269cf6e19dd0ad: session 34021, exit zero.
+Counts: 11617 build jobs, 2961 modules, 2962 trust-scanned Lean files, 6219
+internal import edges, 19529 axiom-audited declarations and 21682 blueprint
+declarations. Documentation checks covered 23 English documents and 27 link
+files with 551 local links. No Examples target exists; that check was
+explicitly skipped. The log ends with All local verification checks passed.
+Log SHA256: fccfb09d289c9afd2edacc58a735b966f55a1e50e1fe7d3c19dda43a2195e5e2.
+Only this receipt and its source-map summary change after the frozen gate;
+all production proofs, imports and declarations retain their checked bytes.
 Independent full review of both ordered-Penrose modules and their exact
 selection-fiber/source-isomorphism dependencies found no correctness issue.
 In particular, the insertion-fiber characterization derives AL covariance
