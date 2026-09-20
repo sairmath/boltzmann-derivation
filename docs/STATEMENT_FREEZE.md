@@ -1,5 +1,43 @@
 # Statement review and freeze ledger
 
+## C668: Original incoming mixed C-angular source and half-axis gain (2026-09-20)
+
+C667 completed and actually pushed 6da61edb3b33c983afebc7dd838084cbd2b9281e,
+tree bc27d2f7aef9a10a0f4faeb708665b3a16a9c726. Build53.895s/all6strict126.017s and unchanged
+full101.366s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact readback passed.
+Full log c83d772a8005b23f2d1711af38cc6a55751b9f87e4b428aeff8aa6b4579ba319.
+The [source map](INCOMING_O_MIXED_ANGULAR_HALF_AXIS_C668.md) follows complete
+P9.3(1), printed78--79, and Definition7.3(4), printed64--65. The literal
+fixedF.top0/G.bottom1, F=C/G=O, both bond slots, full raw Q and signed
+clocks remain unchanged. The actual native backward density now has its
+dependent two-contact C-surface formula and normalized reflected angular
+formula. Reflection is local to the C chart; original G time is retained.
+Every-input actual top/contact AE proves literal ALL-fixed boundary
+readback, and nonzero density forces both endpoint speeds from Q support.
+ONE original Q-nonzero O-contact witness supplies the original D, speed
+cutoffs, half-axis event and reflected original-layer window of width tau.
+Both output-volume estimates retain coefficient16, with no extra slot
+union or sphere factor. Arbitrary ENNReal pointwise B includes infinity;
+only the derived measurable weighted integrand is reordered by Tonelli.
+No source/contact/alignment/profile/L1/event-measurability premise is added.
+Four modules1075lines5public2private; all current-hash scratch strict0,
+complete root and independent source/API/paper and repair reviews PASS.
+Exact import/status-only promotion; public declarations once/private
+excluded, and no old proof source is modified.
+Production12498 completed actual0: build74.732s and all6 actual-path
+strict checks129.75s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAd402ba06e02b1b29b8b18955f7d5f845f8ef8ea407dc67b96db6e5028f3470c0.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](INCOMING_O_MIXED_ANGULAR_HALF_AXIS_C668_SHA256.txt) and
+[transport](INCOMING_O_MIXED_ANGULAR_HALF_AXIS_C668_TRANSPORT.json) pin sources.
+Short-time/high-speed/small-axis assembly, uniform logarithmic and signed
+consumers, whole33A orientation coverage, physical tests/Delta and full
+P9.3/P9.7/Section6 remain separate. No every-physical-fiber identity or
+ambient essential-input trace follows. External ownership/protected MAIN
+unchanged; no independent first-eight closure is claimed.
+
 ## C667: Original incoming mixed-O contact, normalization and boundary density (2026-09-20)
 
 C666 completed and actually pushed aef5d51779d3c82b8f2ce4a3dae02a27e1cfa673,
