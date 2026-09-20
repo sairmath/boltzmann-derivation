@@ -459,6 +459,8 @@ import Boltzmann.ForMathlib.UniformIntervalPropagation
 import Boltzmann.HardSphere.ActualCollisionFreeIntervalGate
 import Boltzmann.HardSphere.ActualCollisionFullOutgoingState
 import Boltzmann.HardSphere.ActualCollisionProfilePartition
+import Boltzmann.HardSphere.ActualOutputNormal
+import Boltzmann.HardSphere.ActualPositiveFluxOutput
 import Boltzmann.HardSphere.ActualReductionSupportedFlowNullImage
 import Boltzmann.HardSphere.ActualTrajectorySpeed
 import Boltzmann.HardSphere.AdmissibleHistoryReindex
@@ -1648,6 +1650,7 @@ import Boltzmann.HardSphere.FixedBoundsLayerDataFinite
 import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
 import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
 import Boltzmann.HardSphere.FixedIncomingSecondOutgoingNullPullback
+import Boltzmann.HardSphere.FixedNormalPositiveFlux
 import Boltzmann.HardSphere.FixedPairTimedInitialConfigurationTransport
 import Boltzmann.HardSphere.FixedSeparatedPairProfileCells
 import Boltzmann.HardSphere.FreeFlight
@@ -1713,6 +1716,7 @@ import Boltzmann.HardSphere.LocalGoverningCutoffCertificate
 import Boltzmann.HardSphere.LocalHistoryFreeContinuationPointwiseFlight
 import Boltzmann.HardSphere.LocalPointwiseFreeFlightInterval
 import Boltzmann.HardSphere.MassConservation
+import Boltzmann.HardSphere.MeasurableNormalReflection
 import Boltzmann.HardSphere.ModifiedAEBackwardNullPreservation
 import Boltzmann.HardSphere.ModifiedAECanonicalReductionCoverage
 import Boltzmann.HardSphere.ModifiedAEConditionalRawTransferIntegral
@@ -1727,6 +1731,8 @@ import Boltzmann.HardSphere.ModifiedDynamicsAERealization
 import Boltzmann.HardSphere.ModifiedDynamicsCertificateTransport
 import Boltzmann.HardSphere.ModifiedFlowFiberTransportAECongruence
 import Boltzmann.HardSphere.ModifiedFlowForwardNullImage
+import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
+import Boltzmann.HardSphere.NativePerpendicularProfile
 import Boltzmann.HardSphere.NonunitAffineVelocityTubeVolume
 import Boltzmann.HardSphere.NormalAffineTubeJointVolume
 import Boltzmann.HardSphere.NormalAffineTubeVelocitySlice
@@ -1784,6 +1790,7 @@ import Boltzmann.HardSphere.PhysicalRestrictionSelection
 import Boltzmann.HardSphere.PhysicalRetainedOwnerRegion
 import Boltzmann.HardSphere.PhysicalRetainedSourceEdgeReader
 import Boltzmann.HardSphere.PositionTubeVelocitySlices
+import Boltzmann.HardSphere.PositiveFluxPolarWeight
 import Boltzmann.HardSphere.PositivePrefixCollisionGraphHistoryInvariant
 import Boltzmann.HardSphere.PrescribedCollisionEventGraph
 import Boltzmann.HardSphere.ProfileCollisionConsecutiveGaps

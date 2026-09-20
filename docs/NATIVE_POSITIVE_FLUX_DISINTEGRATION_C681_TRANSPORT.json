@@ -1,0 +1,270 @@
+{
+  "base": "4153750e30ff8032f38f0a16da858a512ecc006c",
+  "inventory": {
+    "modules": 7,
+    "publics": 27,
+    "privates": 0,
+    "lines": 737
+  },
+  "transform": "Exact scratch import/status-only promotion. Locked P9.3(2) Case1 (9.31)--(9.32): actual unit-normal scalar/intrinsic-perpendicular coordinates preserve native product volume with coefficient one. An explicit Borel reflection family derives native perpendicular profile measurability. The original positive flux restricts radius to Ioi0, whose r density divided by the genuine r^(d-1) polar density gives the exact real power -(d-2). The original postVelocity and flux sign are retained in the whole-joint-test source identity, including the normal and partner and output arguments of the SAME arbitrary measurable nonnegative J, allowing infinity. The direction totalization at the incoming velocity does not assert any conditional law at that individual output. No measurable-family, source-identity, finite-output-marginal or transverse-finiteness premise is supplied. No ambient-restricted hyperplane volume, factor two, opposed C/C composition, remaining profile/time exchange, physicalDelta or fullP9.3/P9.7/Section6 closure.",
+  "sources": [
+    {
+      "source": "tmp/C1188NativeNormalPerpendicularCoordinates.lean",
+      "target": "Boltzmann/HardSphere/NativeNormalPerpendicularCoordinates.lean",
+      "source_sha256": "a1affd3a16a6b70a7a2f3e4294c871cc99dc61adde7c931b6ecd3d6323b2738b",
+      "sha256": "23a27ffdcb186f3b0a282bdc3fa724353aa4ea735ba06a1111f73d3475ec7482",
+      "lines": 131,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates.normalPerpendicularChart",
+          "Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates.normalPerpendicularChart_apply",
+          "Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates.normalPerpendicularChart_symm_fst",
+          "Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates.measurePreserving_normalPerpendicularChart",
+          "Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates.lintegral_same_joint_test"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1188NativeNormalPerpendicularCoordinates.lean",
+        "source_sha256": "a1affd3a16a6b70a7a2f3e4294c871cc99dc61adde7c931b6ecd3d6323b2738b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1188NativeNormalPerpendicularCoordinates.olean",
+          "tmp/C1188NativeNormalPerpendicularCoordinates.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.23,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c681-native-normal-polar-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1189MeasurableNormalReflection.lean",
+      "target": "Boltzmann/HardSphere/MeasurableNormalReflection.lean",
+      "source_sha256": "f2a5b7cc79c808c1d980e0414c9c45484f870679d1979f4d413b05fd8bc16783",
+      "sha256": "4e42fe32ed1ae48586a888416f8466f406e26bb7f415c26bbba35c7478e9849d",
+      "lines": 163,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.MeasurableNormalReflection.referenceNormal",
+          "Boltzmann.HardSphere.MeasurableNormalReflection.normalReflection",
+          "Boltzmann.HardSphere.MeasurableNormalReflection.normalReflection_apply",
+          "Boltzmann.HardSphere.MeasurableNormalReflection.normalReflection_self",
+          "Boltzmann.HardSphere.MeasurableNormalReflection.normalReflection_reference",
+          "Boltzmann.HardSphere.MeasurableNormalReflection.normalReflection_involutive",
+          "Boltzmann.HardSphere.MeasurableNormalReflection.measurable_normalReflection",
+          "Boltzmann.HardSphere.MeasurableNormalReflection.normalReflection_mem_perpendicular_iff",
+          "Boltzmann.HardSphere.MeasurableNormalReflection.perpendicularReflection",
+          "Boltzmann.HardSphere.MeasurableNormalReflection.measurePreserving_perpendicularReflection",
+          "Boltzmann.HardSphere.MeasurableNormalReflection.measurable_perpendicularReflection"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1189MeasurableNormalReflection.lean",
+        "source_sha256": "f2a5b7cc79c808c1d980e0414c9c45484f870679d1979f4d413b05fd8bc16783",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1189MeasurableNormalReflection.olean",
+          "tmp/C1189MeasurableNormalReflection.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.263,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c681-reflection-flux-third/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1190PositiveFluxPolarWeight.lean",
+      "target": "Boltzmann/HardSphere/PositiveFluxPolarWeight.lean",
+      "source_sha256": "2a6098dd90d1a76841e1fcc59485ba6fdd85bee1e2d6265404a6e26088ad7244",
+      "sha256": "4ce9183c3e0fedc260895dee7751a186fba317e1d25d6bfdf5cf8b019b5a6be7",
+      "lines": 84,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.PositiveFluxPolarWeight.radial_density_mul_printed_weight",
+          "Boltzmann.HardSphere.PositiveFluxPolarWeight.lintegral_positive_radial_flux"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1190PositiveFluxPolarWeight.lean",
+        "source_sha256": "2a6098dd90d1a76841e1fcc59485ba6fdd85bee1e2d6265404a6e26088ad7244",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1190PositiveFluxPolarWeight.olean",
+          "tmp/C1190PositiveFluxPolarWeight.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.805,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c681-flux-profile-fifth/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1191FixedNormalPositiveFlux.lean",
+      "target": "Boltzmann/HardSphere/FixedNormalPositiveFlux.lean",
+      "source_sha256": "7a70a248b524d3e76248c2546f2e6d072e46f280e461a1e595941b0b1e3a930e",
+      "sha256": "39aeb21ab351d8d74b914f85b93d81b8461c28d3f01bed1e3d6c69d9892cc40f",
+      "lines": 83,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.FixedNormalPositiveFlux.lintegral_fixed_normal_positive_flux"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1191FixedNormalPositiveFlux.lean",
+        "source_sha256": "7a70a248b524d3e76248c2546f2e6d072e46f280e461a1e595941b0b1e3a930e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1191FixedNormalPositiveFlux.olean",
+          "tmp/C1191FixedNormalPositiveFlux.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.872,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c681-positive-output-sixth/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1192NativePerpendicularProfile.lean",
+      "target": "Boltzmann/HardSphere/NativePerpendicularProfile.lean",
+      "source_sha256": "f46e4488fec5acc8c34b30bb4c338cd706834450aa22e0c01ad5b26c9c2290c7",
+      "sha256": "d049b496f04275612ebbdf2b6dc0e718e3c88031179308d5a5dbdf95d0dbfc16",
+      "lines": 103,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativePerpendicularProfile.nativePerpendicularProfile",
+          "Boltzmann.HardSphere.NativePerpendicularProfile.nativePerpendicularProfile_eq_reference",
+          "Boltzmann.HardSphere.NativePerpendicularProfile.measurable_nativePerpendicularProfile"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1192NativePerpendicularProfile.lean",
+        "source_sha256": "f46e4488fec5acc8c34b30bb4c338cd706834450aa22e0c01ad5b26c9c2290c7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1192NativePerpendicularProfile.olean",
+          "tmp/C1192NativePerpendicularProfile.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.648,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c681-positive-output-sixth/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1193ActualOutputNormal.lean",
+      "target": "Boltzmann/HardSphere/ActualOutputNormal.lean",
+      "source_sha256": "6395bbcb908a9e07a685d5eec85d5777835a700ebaa17a722f7283e4b39fcc1c",
+      "sha256": "9f774f03719ea04e27d0583de0df3016bc82f88ac53f77db6bdde74de8749954",
+      "lines": 78,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.ActualOutputNormal.outputNormal",
+          "Boltzmann.HardSphere.ActualOutputNormal.outputNormal_coe_of_ne",
+          "Boltzmann.HardSphere.ActualOutputNormal.measurable_outputNormal",
+          "Boltzmann.HardSphere.ActualOutputNormal.outputNormal_add_pos_smul"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1193ActualOutputNormal.lean",
+        "source_sha256": "6395bbcb908a9e07a685d5eec85d5777835a700ebaa17a722f7283e4b39fcc1c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1193ActualOutputNormal.olean",
+          "tmp/C1193ActualOutputNormal.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.361,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c681-positive-output-sixth/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1194ActualPositiveFluxOutput.lean",
+      "target": "Boltzmann/HardSphere/ActualPositiveFluxOutput.lean",
+      "source_sha256": "7b68a37ae428ebc9099b5a6b9e8ca423e787cebe99bbe49d17ddcee7624ef7ac",
+      "sha256": "09f8da03ce615ecc5f1e8494f040e946501190cfdad9927cb470d1f5c83d140e",
+      "lines": 95,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.ActualPositiveFluxOutput.lintegral_actual_positive_flux_output"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1194ActualPositiveFluxOutput.lean",
+        "source_sha256": "7b68a37ae428ebc9099b5a6b9e8ca423e787cebe99bbe49d17ddcee7624ef7ac",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1194ActualPositiveFluxOutput.olean",
+          "tmp/C1194ActualPositiveFluxOutput.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.146,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c681-actual-output-final/results.json"
+      }
+    }
+  ]
+}

@@ -1,5 +1,40 @@
 # Paper-to-Lean crosswalk
 
+## C681: Native actual positive-flux output disintegration (2026-09-20)
+
+C680 completed and actually pushed 4153750e30ff8032f38f0a16da858a512ecc006c,
+tree addcb4a07446d581402d83e2842d11289b0ec207. Build65.927s/all6strict126.752s and unchanged
+full102.642s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log f9413c2c3e0e36ae365ae554cbd93b9d14553ebf11067d42eac0b848f9ffbe4a.
+The [source map](NATIVE_POSITIVE_FLUX_DISINTEGRATION_C681.md) follows original
+P9.3(2) Case1, printed79--80, (9.31)--(9.32).
+Seven modules737lines27public0private prove native real/perpendicular
+volume disintegration at each actual normal, with coefficient one.
+An explicit Borel reflection preserves intrinsic perpendicular volume and
+derives joint measurability of the actual varying-perpendicular profile.
+The actual positive normal flux restricts the radius to Ioi0; dividing its
+r density by the proved native r^(d-1) polar density gives the literal
+real exponent -(d-2), with no sphere normalization or factor two.
+The whole-joint-test identity retains the SAME normal, partner and actual
+postVelocity arguments of arbitrary measurable nonnegative J, even infinite.
+No frame-measurability, source identity or finite transverse/marginal premise.
+Direction totalization at the incoming velocity is not a conditional law
+at that individual output, and no ambient-AE restriction is used.
+All seven current-hash scratch strict checks actual0; full source/API review
+PASS. Exact import/status-only promotion; all27public registered once.
+Production10471 completed actual0: build90.809s and all9 actual-path
+strict checks175.929s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA819ff3ca297759ed87d4d206581e9ba908d579d72e1aed76bd87e39d6319953d.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](NATIVE_POSITIVE_FLUX_DISINTEGRATION_C681_SHA256.txt) and
+[transport](NATIVE_POSITIVE_FLUX_DISINTEGRATION_C681_TRANSPORT.json) pin sources.
+Composition of both original opposed C/C contacts, their full Q/clock/source
+correspondence and remaining profile/time exchanges are still separate.
+No full P9.3/P9.7/Section6, unrestricted Delta or independent first-eight closure.
+External ownership/protected MAIN unchanged.
+
 ## C680: Literal Case1 weighted profile limit and epsilon gain (2026-09-20)
 
 C679 completed and actually pushed ddcff1fce716e60399a0d3caa08bf8f708a5aa92,
