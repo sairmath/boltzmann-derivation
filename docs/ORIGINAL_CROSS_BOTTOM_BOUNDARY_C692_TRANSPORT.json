@@ -1,0 +1,253 @@
+{
+  "base": "5cd20d94a44dc5d1aa22c7274351a331093c052a",
+  "inventory": {
+    "modules": 7,
+    "publics": 9,
+    "privates": 3,
+    "lines": 1142
+  },
+  "transform": "Exact import/status-only promotion. Original cross-bottom C/C scheduled regular joint source transported to the native F.top0/G.bottom1 boundary. Joint measurability, coefficient-one residual-position reflection and native clock Tonelli are proved. Full boundary/raw-state weighted tests retain actual fixed readers, signed clocks, native height sphere and real powers. Original reciprocal normalization derives both unnormalized radius factors. Actual weighted ALL-fixed marginal and native-volume RN density AE follow from indicator tests, without finite source/profile premises. Every-prescribed physical fiber identification, actual supported density gain, Case3/fullP9.3/P9.7/Section6 remain.",
+  "sources": [
+    {
+      "source": "tmp/C1277CrossBottomIncidenceProfileMeasurable.lean",
+      "target": "Boltzmann/Molecule/Definition93CrossBottomIncidenceProfileMeasurable.lean",
+      "source_sha256": "b6cf439271b3bca9855aea6deb72d539a770890c8617af8ee3575a2ce68ae619",
+      "sha256": "6c1618a7c4d24fa60f4eb9939cb826a308a5d48e7ea8ec30bbd2c2171a33ada6",
+      "lines": 177,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.CrossBottomIncidenceProfileMeasurable.measurable_boundary_incidence_profile"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.CrossBottomIncidenceProfileMeasurable.measurable_first_profile",
+          "Boltzmann.Molecule.CrossBottomIncidenceProfileMeasurable.measurable_forward_joint"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1277CrossBottomIncidenceProfileMeasurable.lean",
+        "source_sha256": "b6cf439271b3bca9855aea6deb72d539a770890c8617af8ee3575a2ce68ae619",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1277CrossBottomIncidenceProfileMeasurable.olean",
+          "tmp/C1277CrossBottomIncidenceProfileMeasurable.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.126,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c692-native-boundary-parse-alias-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1278CrossBottomIncidenceBoundaryPosition.lean",
+      "target": "Boltzmann/Molecule/Definition93CrossBottomIncidenceBoundaryPosition.lean",
+      "source_sha256": "194aeefe8c30c09c7ced1f7db47e5978ca7cf1a36cba101763a52ce08ad17811",
+      "sha256": "b015fbbebecefd790b723a49199a2cbd2a1913d47f684292224e944900c8b869",
+      "lines": 211,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.CrossBottomIncidenceBoundaryPosition.lintegral_incidence_eq_boundary_position"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.CrossBottomIncidenceBoundaryPosition.lintegral_position_flip"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1278CrossBottomIncidenceBoundaryPosition.lean",
+        "source_sha256": "194aeefe8c30c09c7ced1f7db47e5978ca7cf1a36cba101763a52ce08ad17811",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1278CrossBottomIncidenceBoundaryPosition.olean",
+          "tmp/C1278CrossBottomIncidenceBoundaryPosition.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 24.169,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c692-boundary-position-dependent-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1279CrossBottomBoundaryClockOrder.lean",
+      "target": "Boltzmann/Molecule/Definition93CrossBottomBoundaryClockOrder.lean",
+      "source_sha256": "d12cd4d486ce5e2268527b75d7884179963057305de361ab839dca9d9d4ee9e2",
+      "sha256": "9561ae0bbb0533a6660e3e22d950009d18b00ed0973c67758a754d28cf23bb14",
+      "lines": 107,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.CrossBottomBoundaryClockOrder.lintegral_velocity_clocks_boundary_position_eq_pair_clocks"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1279CrossBottomBoundaryClockOrder.lean",
+        "source_sha256": "d12cd4d486ce5e2268527b75d7884179963057305de361ab839dca9d9d4ee9e2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1279CrossBottomBoundaryClockOrder.olean",
+          "tmp/C1279CrossBottomBoundaryClockOrder.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.627,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c692-native-boundary-parse-alias-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1280OriginalCrossBottomBoundarySource.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossBottomBoundarySource.lean",
+      "source_sha256": "6345ef42a5150a8c72f33717c68509107434e7943c2c78bd1ebdd7e739e39a1d",
+      "sha256": "8f1bd61d38c10ae52d1adc65cbd5502061cdbc37ec4a0175c852b458ca74b107",
+      "lines": 170,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossBottomBoundarySource.normalized_lintegral_joint_eq_native_boundary"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1280OriginalCrossBottomBoundarySource.lean",
+        "source_sha256": "6345ef42a5150a8c72f33717c68509107434e7943c2c78bd1ebdd7e739e39a1d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1280OriginalCrossBottomBoundarySource.olean",
+          "tmp/C1280OriginalCrossBottomBoundarySource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 23.826,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c692-boundary-position-dependent-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1281OriginalCrossBottomBoundaryWeightedTest.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossBottomBoundaryWeightedTest.lean",
+      "source_sha256": "10912fa540b9301c6f7468b5acc15c2a6619879df117d63b6198f5ce5306db74",
+      "sha256": "5978a69076ddf0c9c9f5e1fa8389007b4425fa74ad0b1ab9de31ae22b924c10a",
+      "lines": 162,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossBottomBoundaryWeightedTest.normalized_lintegral_joint_fixed_boundary_test"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1281OriginalCrossBottomBoundaryWeightedTest.lean",
+        "source_sha256": "10912fa540b9301c6f7468b5acc15c2a6619879df117d63b6198f5ce5306db74",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1281OriginalCrossBottomBoundaryWeightedTest.olean",
+          "tmp/C1281OriginalCrossBottomBoundaryWeightedTest.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.526,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c692-weighted-native-profile-strict/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1282OriginalCrossBottomNativeBoundaryProfile.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossBottomNativeBoundaryProfile.lean",
+      "source_sha256": "107eda91f803cb8fbfff674bb49f26ecf98fa9cd13818bd36da645ae7db02b90",
+      "sha256": "41fa5d8be7032ee92c43877a60e3ed84099669975d59f9ca8fc472a849a4bb3c",
+      "lines": 137,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossBottomNativeBoundaryProfile.orderedBoundaryDensity",
+          "Boltzmann.Molecule.OriginalCrossBottomNativeBoundaryProfile.nativeBoundaryDensity",
+          "Boltzmann.Molecule.OriginalCrossBottomNativeBoundaryProfile.measurable_boundary_densities"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1282OriginalCrossBottomNativeBoundaryProfile.lean",
+        "source_sha256": "107eda91f803cb8fbfff674bb49f26ecf98fa9cd13818bd36da645ae7db02b90",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1282OriginalCrossBottomNativeBoundaryProfile.olean",
+          "tmp/C1282OriginalCrossBottomNativeBoundaryProfile.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 40.727,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c692-profile-density-scoped-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1283OriginalCrossBottomBoundaryDensity.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossBottomBoundaryDensity.lean",
+      "source_sha256": "c63ccaf9a54787020b11bdb2771ced3ec2fb71e7969aad82b84f4644fe4a06d4",
+      "sha256": "f457a4eb1c58dcf8cb9e058bdf4500d522c99a044e917d0d724efaaa71b1e2d8",
+      "lines": 178,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossBottomBoundaryDensity.measurable_map_withDensity_and_rnDeriv_eq_native_density"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1283OriginalCrossBottomBoundaryDensity.lean",
+        "source_sha256": "c63ccaf9a54787020b11bdb2771ced3ec2fb71e7969aad82b84f4644fe4a06d4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1283OriginalCrossBottomBoundaryDensity.olean",
+          "tmp/C1283OriginalCrossBottomBoundaryDensity.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.934,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c692-profile-density-scoped-retry/results.json"
+      }
+    }
+  ]
+}

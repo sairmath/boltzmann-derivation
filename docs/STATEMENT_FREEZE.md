@@ -1,5 +1,42 @@
 # Statement review and freeze ledger
 
+## C692: Original cross-bottom native boundary measure (2026-09-20)
+
+C691 completed and actually pushed 5cd20d94a44dc5d1aa22c7274351a331093c052a,
+tree27005c77c5c2e626f19384099c864936e466f068. Production build100.146s/
+all8strict131.276s and unchanged full119.526s actual0. Root/independent
+final QA, safe MAIN FF, ordinary sairmath push and exact remote readback
+passed. Final log 8b908ab47f4bbe94fcc27b4c7d3d8cd6b9746478911f3fd39546ed580fc726b3.
+
+The [source map](ORIGINAL_CROSS_BOTTOM_BOUNDARY_C692.md) follows locked
+P9.3(2) Case2, printed80--81, (9.35)--(9.40), in complete80--83 context.
+Seven modules1142lines9public3private prove actual joint boundary-profile
+measurability, coefficient-one residual-position reflection, native clock
+Tonelli, original whole-source boundary transport and full fixed/raw test
+transport. The actual weighted ALL-fixed marginal is the derived native
+density times native volume; its RN derivative equals that density AE.
+Original F.top0/G.bottom1, complete raw Q, signed clocks, strict radial
+cutoff, native height sphere and real powers are retained. The original
+reciprocal normalization recovers both unnormalized radius factors.
+Measurability and base sigma-finiteness are derived; no source/profile
+finiteness or conditional-law premise is added. Equal clocks are removed
+only under ordinary real time volume, never by restricting ambient AE.
+All seven current-hash scratch strict checks completed actual0 with
+required flags and empty logs. Independent source/API/repair reviews PASS.
+[Freeze](ORIGINAL_CROSS_BOTTOM_BOUNDARY_C692_SHA256.txt) and
+[transport](ORIGINAL_CROSS_BOTTOM_BOUNDARY_C692_TRANSPORT.json) pin sources.
+Production6143 completed actual0: build135.46s and all9 actual-path
+strict checks161.701s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA9edd1e8935fc7751524ce54be90fede4ec9708591220100aa22209ae7bd3020a.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Next translate original support (9.23) into the actual native profile
+cutoffs and compose the proved Case2 weight absorption. Every-prescribed
+physical fixed-boundary correspondence, supported signed logarithmic gain,
+Case3/fullP9.3/P9.7 and Section6 remain. No unrestricted Delta or independent
+first-eight closure. External ownership/protected MAIN unchanged.
+
 ## C691: Original cross-bottom incidence source and fixed readers (2026-09-20)
 
 C690 completed and actually pushed 7f72aa43c50736c56a983fea4d059fa4148d8219,
