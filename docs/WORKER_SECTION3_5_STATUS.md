@@ -517,3 +517,136 @@ and 554 local links. The absent Examples target was explicitly skipped.
 Full log SHA256: 0c434f38e501acd78347d210946a72cdba836e5f813bd635c4ea1e91bcdc7dee.
 Only the two documentation receipts change after this frozen gate.
 No chapter-closure claim is made.
+
+## Checkpoint 6: actual prefix semantics and actual current-layer gates
+
+Twelve new modules add 66 registered public declarations. Every group has
+a strict trust-zero, warnings-as-errors, explicit-variable receipt and a
+complete public axiom census containing only the standard three axioms.
+The scope below distinguishes actual geometric inputs from assumed target
+equalities and preserves all original carriers and clocks.
+
+### Source map and proved interfaces
+
+- Definitions 3.7--3.8 and 3.17, pp.27--30:
+  Section5PrescribedReplaySubmolecule (9) proves descendant closure,
+  C-only membership and exact event cardinality of a successful actual
+  replay. It constructs the EXISTING complete original-bounds all-line
+  atom-submolecule realization, including actual retained atoms, edges,
+  ports and crossing free ends. This is not merely a cardinality model,
+  and it does not silently change to Footnote 6's shorter layer carrier.
+- The SAME definitions and actual physical coordinates:
+  Section5ActualHistoryReplayNaturality (6) proves that coordinate-copied
+  trajectories have the same strict time finset, count and sorted event
+  positions, and their actual physical unordered pairs are mapped at
+  those SAME positions. The complete real-history replay is transported.
+  The supplied trajectory conjugacy is explicitly a coordinate-copy
+  input, not a theorem equating independently selected prescribed flows.
+- Definition 3.17's finite-history decision:
+  Section5ConstructedHistoryReplayView (8) builds a total view from actual
+  replay success, returning outsideAmbient exactly on failure. Success
+  determines the selected subset by the proved uniqueness theorem.
+  The ACTUAL finite history view and Boolean decision are independent of
+  any certified future extension of the same incoming history.
+  Section5ConstructedReplayViewNaturality (3) proves both branches and the
+  constructed Boolean commute with the same actual data/coordinate maps.
+  No legacy oracle, arbitrary view relation, or view-coherence field is
+  introduced. These constructions do not inhabit the old zero-layer oracle.
+- Actual reductions, rather than a replay-success premise:
+  Section5AssociatedReductionReplay (6) pulls each real chronological
+  event through the actual reduction's collision equivalence, proving its
+  original time, particle pair, injectivity and readiness.
+  Section5AssociatedReductionActualReplay (1) constructs the full replay
+  at the associated horizon. Section5AssociatedReductionPrefixReplay (7)
+  proves it for EVERY query at most that SAME original horizon, on the
+  SAME trajectory, ending at exactly completedBefore query.
+  Its chart is the actual lineParticleEquiv derived from represented
+  maximal pieces. Zero-time events preceding a positive query are kept;
+  the query-time outgoing event is excluded. No AE existence statement
+  is specialized to an arbitrary trajectory.
+- The actual history-to-completed-subset bridge:
+  Section5ActualReductionReplayView (3) proves the constructed view and
+  Boolean equal the true completedBefore subset and its next-atom gate
+  for EVERY such query of a supplied C-reduction. Two actual reductions
+  of the same incoming history and SAME physical chart have identical
+  completed subsets, even with different futures or layer widths.
+  Chart agreement is explicit; oracle-view agreement is a conclusion,
+  not a premise. Full independent source/direct-API reviews of this
+  module, the constructed view and actual-word covariance passed.
+- Definition 3.1(5c), p.26; Definition 3.8(4), p.28; Definition 3.17
+  and Footnote 6, p.30; supported (5.92)--(5.94), pp.58--59:
+  Section5LayerCutGoverning (6) proves fixed-layer convexity of actual
+  parent paths and the full descendant equivalence for the literal cut.
+  The exact next-C-atom readiness agrees at a CURRENT-layer atom after
+  completing all lower atoms and the actual local completed subset.
+  Section5LayerCutPhysicalGate (6) constructs the actual normalized
+  particle inclusion and non-diagonal pair map. Its two-sided gate
+  statement has the indispensable CURRENT-layer witness on the ambient
+  side, not an unjustified all-global-gates converse.
+  Section5LayerCutActualPast (8) derives the completed-set decomposition
+  from the GENUINE reduction's layer_time fields. The query window is
+  lower-open and upper-closed. No compatibility of selected views is
+  assumed. Section5LayerCutActualCollision (3) identifies an actual
+  chronological collision STRICTLY INSIDE the current layer with the
+  genuine cut-particle pair and cut gate. Its physical chart is the SAME
+  reduction-induced owner chart, and pair equality is exact.
+
+### Endpoint and closure boundaries
+
+The past decomposition and event-at-query identification have DIFFERENT
+endpoint requirements. At the lower endpoint, a previous-layer atom may
+not yet be strictly past. At the upper endpoint, a genuine event can
+belong to the next layer under the source's closed layer_time certificate.
+Accordingly the former uses Ioc and the latter Ioo. These endpoints are
+not discarded by an implicit genericity or AE-to-pointwise argument.
+
+The new forward geometric bridge does not prove that every successful
+replay is the unique complete Footnote-6 relative topological reduction.
+Neither actual selected subsystem dynamics, global future-layer disabling,
+nor the full supported flow/indicator/operator composition is established
+by finite gate transport alone. Original weighted (5.61)/(5.88), the
+faithful endpoint convention and prescribed-flow construction remain open.
+
+### Strict receipts
+
+- Actual history covariance (6), session 23392, exit zero:
+  audit fbc3e5e2eda48823c7e32355f5353d0beab7514a9d690e90b7f5069090094a2f;
+  log dfe1d6d7254750d7e19b6c1f085ae3108d18a9c4226e6b0949efb3aaac93023d.
+- Constructed history view (8), session 10623, exit zero:
+  audit 9601a9ef0738d3bbe0296baf67098cc1655ff546dcfca60a01ffdc8082419d94;
+  log 30dbcc45c358292aace4d611d56b0a6ad2a0f41eda2778eb362d0de22e169654.
+- Constructed view covariance (3), session 89710, exit zero:
+  audit 08fad17c9d5d40cdebfdd250a7bf528bf46cfc82453dac5149d90592e582c573;
+  log 118cd40f46c436e48dacd1bec720361de83be373c4fbd6420cd8d7564edb9da5.
+- Actual reduction/view identification (3), session 9911, exit zero:
+  audit dfdb194dc625e2aead61e7ebe745e0fbe27a142a8d19f142e03ca5962b2e4f11;
+  log 8642b14d1a29df4a3bec5a66061bb9edd0e27a03975d6560cc9962c31495985b.
+- Actual replayed submolecule (9), session 20625, exit zero:
+  audit 6ee8541fb018e86ff8d07e132155aebba27e7f5ebeab5005901db7e0665555ae;
+  log 404c619190ca897e9026b467f829d388cca77c36497a18f7d17beb7037786f2a.
+- Original event bridge (6), session 56023, exit zero:
+  audit 3ba3280299f7ddbd1d720bb9f8fb2ddcf36859e2392cc089be0a7bdb34658102;
+  log 7c3f06eb961c6d8a965e491a930a8534bd52ede95f8563ef70496bf6c858ceb3.
+- Actual whole-horizon replay (1), cumulative audit session 93112, exit zero:
+  audit 73d6076ac06565b3d618059d1c0ff621cbcf9df8bc2dab81ed4b43fd34eb4535;
+  log 2f119944804aa00c0052153b4b29013c19ee27207b969f4cc0db425817b81f04.
+- Actual ANY-query replay (7), session 18042, exit zero:
+  audit c95513d1c81cdca7faf58130d10f62b1cf1fe5a01e60838b2dd54610e7cf8140;
+  log 828e3a3f218355e595960b5d9b832a087e54813b6a0bebb57852373885726211.
+- Actual layer-cut descendants/readiness (6), session 1803, exit zero:
+  source cb75b049c03c3a7ec2ed4f9fca81bf50ac936ec037f46010087e7c58d2cbc039;
+  log e53a8ed18ce29026a74bf0fb500d681f3fc7aae4cf401dc272eb0d3bb7d289ef.
+- Actual layer-cut physical pairs/gate (6), session 66434, exit zero:
+  source d0b27e1ce3339511cd2bcb5520dd91f9548bab406056e8196f3890e2b8c44a6b;
+  log 05de505044a10cf5d56124f8440b702cc01338518d117aae774e44b4c9b1fc73.
+- Actual completed-layer past (8), session 28141, exit zero:
+  audit f67cd519365788199282c5edd0a588cdc6e5edb8c98a7b75d8f4b6d6b85fa0c6;
+  log 0d76e63ab133b62a0dbe97caa38593e21e154f84103dfa271d8f1ef130ab310f.
+- Actual interior collision (3), session 63326, exit zero:
+  audit dd28172f0968a5767fb728398e2cb40b54e7850a87d526fb65a59c023b548334;
+  log 105fe78342bfa19b722bf03141d593d7eabe4e2c865b2f7379df0af70ef58c1d.
+
+All production proof bodies are the reviewed passing bodies. Standalone
+integration PASSED: session 71531, exit zero, 11648 jobs. Its log SHA256 is
+7f427661e95c1a321e3f3eae537b5904e1e3128230097536168b5e8c8e65c4fe.
+The frozen full ten-stage gate remains pending for this checkpoint.

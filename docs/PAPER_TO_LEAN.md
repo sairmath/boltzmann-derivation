@@ -19462,6 +19462,24 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## Sections 3--5 closure worker: actual prefix semantics and layer gates
+
+Checkpoint 6 adds 66 registered declarations in twelve modules. The
+[English worker ledger](WORKER_SECTION3_5_STATUS.md#checkpoint-6-actual-prefix-semantics-and-actual-current-layer-gates)
+records source pages, exact carriers, independent reviews and strict hashes.
+Actual C-reductions now prove successful real-history replay at EVERY query
+in their original horizon. The constructed view and Boolean equal their
+actual completedBefore subset and next-atom gate; same-history, same-chart
+completed subsets are proved equal, not assumed oracle-coherent. Actual
+replay selects genuine well-formed induced submolecules. Layer cutting
+preserves full descendant paths and current-layer physical gate witnesses;
+the genuine layer-time certificate supplies the exact completed-set split.
+Real interior collisions map to SAME physical cut pairs. Past decomposition
+uses Ioc; event-at-query layer identification uses Ioo, retaining the source
+endpoint distinction. Converse full relative-prefix semantics and actual
+selected-flow/operator composition remain separate. Strict groups pass;
+standalone integration and the complete frozen gate are pending.
+
 ## Sections 3--5 closure worker: actual replay and original input factors
 
 Checkpoint 5 adds 35 registered declarations in eight new modules. The
