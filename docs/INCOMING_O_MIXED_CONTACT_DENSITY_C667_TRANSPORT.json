@@ -1,0 +1,148 @@
+{
+  "base": "aef5d51779d3c82b8f2ce4a3dae02a27e1cfa673",
+  "inventory": {
+    "modules": 4,
+    "publics": 4,
+    "privates": 1,
+    "lines": 681
+  },
+  "transform": "Exact import/status-only promotion; statements/proofs unchanged. Original fixedF.top0/G.bottom1 and actual mixed two-pair terminal decoder retained. Derive all F/G incoming/outgoing pairs and signed clocks on the SAME raw state for both bond slots. Nonzero actual O fiber gives one strict-contact SAMEQ-support witness, original fixed-coordinate reads and unchanged originalGtime. Literal diagram normalization derives 7edges/5stars using explicit noEmpty and fixed-label distinctness, all real epsilon/natural d. Derive measurable backward density and original weighted ALL-fixed marginal/native-volume RN equality AE from actual joint tests, no finite target/weight/L1/source/alignment premises. No retag/ambientAE restriction/physical-every-fiber/analyticgain/finitewhole33A/physicalDelta/fullP9.3/Section6.",
+  "sources": [
+    {
+      "source": "tmp/C1126IncomingOMixedRawReadback.lean",
+      "target": "Boltzmann/Molecule/Definition93IncomingOMixedRawReadback.lean",
+      "source_sha256": "542b1d38c76de3a1d950b18ed9ba6397a24126e79b0d35cebefb0f34fb212ed1",
+      "sha256": "6bce9b9fbccade126614b633d25666900a023669bb62a875c9283743e283ebab",
+      "lines": 232,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.IncomingOMixedRawReadback.terminalRawChart_two_contact_readbacks"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.IncomingOMixedRawReadback.two_step_raw_readback"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1126IncomingOMixedRawReadback.lean",
+        "source_sha256": "542b1d38c76de3a1d950b18ed9ba6397a24126e79b0d35cebefb0f34fb212ed1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1126IncomingOMixedRawReadback.olean",
+          "tmp/C1126IncomingOMixedRawReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 13.041,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c667-incoming-o-contact-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1127IncomingOMixedContactWitness.lean",
+      "target": "Boltzmann/Molecule/Definition93IncomingOMixedContactWitness.lean",
+      "source_sha256": "33671310259129275fe18f2a1782f19d9863a47b1bddd000314ed669c5da6403",
+      "sha256": "ba841f2271d2f6dda10d5787457eba26f44fc59a25ce17525661989662cf9a97",
+      "lines": 158,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.IncomingOMixedContactWitness.exists_original_O_contact_witness_of_inner_integral_ne_zero"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1127IncomingOMixedContactWitness.lean",
+        "source_sha256": "33671310259129275fe18f2a1782f19d9863a47b1bddd000314ed669c5da6403",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1127IncomingOMixedContactWitness.olean",
+          "tmp/C1127IncomingOMixedContactWitness.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.596,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c667-incoming-o-contact-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1128IncomingOMixedNormalization.lean",
+      "target": "Boltzmann/Molecule/Definition93IncomingOMixedNormalization.lean",
+      "source_sha256": "1cdaa7196402381a969dc061d69cb837ba0780add9970c0c430f007c7c95ecac",
+      "sha256": "f8eef03be22d0075bb474ad6775a0b12f7dd990e3f4a81d7a3d2a7d59d998bd7",
+      "lines": 133,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.IncomingOMixedNormalization.associatedEpsilonFactor_eq_inv_pow"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1128IncomingOMixedNormalization.lean",
+        "source_sha256": "1cdaa7196402381a969dc061d69cb837ba0780add9970c0c430f007c7c95ecac",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1128IncomingOMixedNormalization.olean",
+          "tmp/C1128IncomingOMixedNormalization.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.14,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c667-incoming-o-contact-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1129IncomingOMixedBoundaryDensity.lean",
+      "target": "Boltzmann/Molecule/Definition93IncomingOMixedBoundaryDensity.lean",
+      "source_sha256": "376911f3dbe6c7b23785be8952ac035975fe018af3097c693f09306700cf7f91",
+      "sha256": "0674ff590546d4da07de069113b99c37f65e1eeccefa2897c1a5e35ba6d67fd1",
+      "lines": 158,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.IncomingOMixedBoundaryDensity.measurable_map_withDensity_and_rnDeriv_eq_backward_density"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1129IncomingOMixedBoundaryDensity.lean",
+        "source_sha256": "376911f3dbe6c7b23785be8952ac035975fe018af3097c693f09306700cf7f91",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1129IncomingOMixedBoundaryDensity.olean",
+          "tmp/C1129IncomingOMixedBoundaryDensity.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.032,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c667-incoming-o-contact-scratch/results.json"
+      }
+    }
+  ]
+}

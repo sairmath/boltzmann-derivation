@@ -1,5 +1,45 @@
 # CC handoff: Boltzmann formalization
 
+## C667: Original incoming mixed-O contact, normalization and boundary density (2026-09-20)
+
+C666 completed and actually pushed aef5d51779d3c82b8f2ce4a3dae02a27e1cfa673,
+tree 37afc3d38894fafb7d9c98a363db35a788ce94e8. Build82.671s/all8strict158.939s and unchanged
+full104.837s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact readback passed.
+Full log d36f09d7ba07c2f71e7ec2f021b22946c07f2420ea6100fc760e37fcd50a0765.
+The [source map](INCOMING_O_MIXED_CONTACT_DENSITY_C667.md) follows complete
+P9.3(1), printed78--79, and Definition7.3(4), printed64--65. Literal
+fixedF.top0/G.bottom1, actual dependent pair inputs, full raw state and
+both original signed clocks are retained. The two-step terminal decoder
+now supplies all original incoming/outgoing pairs and times for both
+F bond slots. A nonzero actual O inner fiber yields one strict-contact
+state where the SAME Q is nonzero and both literal fixed coordinates
+are recovered, without a supplied selector/contact/source/alignment.
+Original edge/line identities explicitly retain the empty-end term;
+noEmpty and proved mixed fixed-label distinctness give seven edges and
+five stars, hence the original inverse epsilon power for every natural
+dimension and real epsilon. Actual s-finite backward integration derives
+measurable native-free density. Indicator tests identify the ORIGINAL
+weighted ALL-fixed marginal and its native-volume RN derivative AE,
+without finite weight, finite target mass, target sigma-finiteness or L1.
+Four modules681lines4public1private; current-hash scratch strict0 and
+root/independent complete-source/API/paper reviews PASS. Exact import/
+status promotion; public declarations once/private excluded, old proofs
+unchanged. The native marginal law retains G=O and positive dimension/
+epsilon from the existing joint source law; no every-physical-fiber law
+or ambient essential-input trace follows.
+Production72375 completed actual0: build53.895s and all6 actual-path
+strict checks126.017s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAbda10880dc4bff0e28d992dac9e1bbb8a6b2bd026002f5ebc07a08289019718c.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](INCOMING_O_MIXED_CONTACT_DENSITY_C667_SHA256.txt) and
+[transport](INCOMING_O_MIXED_CONTACT_DENSITY_C667_TRANSPORT.json) pin sources.
+Actual C-surface/angular and analytic/log consumers, finite whole33A
+geometry, physical tests/Delta, fullP9.3/P9.7 and Section6 remain separate.
+External ownership/protected MAIN unchanged; no independent first-eight
+closure is claimed.
+
 ## C666: Original incoming mixed-O native boundary and two-pair source (2026-09-20)
 
 C665 completed and actually pushed 6bb2fbeae987a4ce47bf7893aa9abb32a1ad8921,
