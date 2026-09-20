@@ -649,4 +649,12 @@ faithful endpoint convention and prescribed-flow construction remain open.
 All production proof bodies are the reviewed passing bodies. Standalone
 integration PASSED: session 71531, exit zero, 11648 jobs. Its log SHA256 is
 7f427661e95c1a321e3f3eae537b5904e1e3128230097536168b5e8c8e65c4fe.
-The frozen full ten-stage gate remains pending for this checkpoint.
+Frozen proof commit 1c97f2561d20d6d554b77807441705af28601e08 PASSED all
+ten verification stages (session 2829, exit zero, explicitly reaped):
+11648 build jobs, 2992 modules, 2993 trust-scanned Lean files, 6291
+internal import edges, 19698 public axiom reports and 21851 blueprint
+declarations. English checks passed for 24 files and link checks for
+37 files / 555 local links. The absent Examples target was explicitly
+skipped. Only propext, Classical.choice and Quot.sound occur in the
+permitted axiom reports. Full gate log SHA256:
+d3e09a5f13891cd5b8d6c25331e91d8b8ab1340c82fe8af6f8e9b38aab728421.

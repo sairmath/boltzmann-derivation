@@ -19477,8 +19477,11 @@ the genuine layer-time certificate supplies the exact completed-set split.
 Real interior collisions map to SAME physical cut pairs. Past decomposition
 uses Ioc; event-at-query layer identification uses Ioo, retaining the source
 endpoint distinction. Converse full relative-prefix semantics and actual
-selected-flow/operator composition remain separate. Strict groups pass;
-standalone integration and the complete frozen gate are pending.
+selected-flow/operator composition remain separate. Frozen proof commit
+1c97f2561d20d6d554b77807441705af28601e08 passed standalone integration
+and all ten verification stages: 11648 jobs, 2992 modules, 19698 public
+axiom reports and 21851 blueprint declarations. The worker ledger records
+the complete gate receipt and log hash. No Chapter 5 closure is claimed.
 
 ## Sections 3--5 closure worker: actual replay and original input factors
 
