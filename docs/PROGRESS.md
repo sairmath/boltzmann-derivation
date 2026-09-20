@@ -1,5 +1,40 @@
 # Progress log
 
+## C652: Original mixed-fixed O test/source transport (2026-09-19)
+
+C651 completed and actually pushed5d7295e0c4fb48b3f75cce4615663852219f5cbe,
+tree4e10fee9e47b858ed652ec0cb9031d6693dffdc2. Production73499 actual0:
+build78.912s/all7strict150.984s; unchanged final16607 actual0/129.019s.
+Full logbebe165247075dc91e06b50698bcdb0cddf84a493d1eb7891805ee9e7c0d3c98.
+All QA and safe main FF/sairmath ordinary push/readback60815 passed.
+The [source map](OUTGOING_O_MIXED_TEST_C652.md) follows Definition7.3,
+P8.14 and P9.3(1), printed64--65/71--74/78--79. Original outgoing
+F.top(slot)=G.bottom0, G=O keeps ORIGINAL fixed F.bottom0/G.top1.
+Derive the seven-edge/five-star/two-atom normalization and jointly
+measurable literal original-state lift. Prove actual-free-F then raw-G
+equals the original two-forward slice; combine C651 to obtain the original
+joint test over native ALL-fixed volume followed by these actual sources.
+The signed cutoff profile is measurable, preserves a coefficient-one
+pointwise bound and exact absolute-value identity using actual zero/unit
+Dirac fibers. Its cutoff is removed only on actual-free retained-bottom
+AE support. ONE original nonzero-Q witness carries the original domain,
+both signed clocks, free readers/speeds and strict G contact; original
+G.top1 equals the second boundary value by actual O output, not retagging.
+Seven modules1338lines14public6private; current-hash scratch strict and
+root/independent full source reviews PASS. Exact import/status promotion.
+Production96729 completed actual0: build276.788s and all9 actual-path
+strict checks342.167s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA7414fb73b141dc5c90d3334d5775f5ed3ae3c4e5ede1d376c7d9fb87b262b167.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OUTGOING_O_MIXED_TEST_C652_SHA256.txt) and
+[transport](OUTGOING_O_MIXED_TEST_C652_TRANSPORT.json) pin exact sources.
+No assumed source law, global outer L1 or ambient-AE singular trace is
+introduced. Original signed slice L1/gain consumers, native RN output,
+other orientations, physical tests/events, unrestricted Delta and full
+P9.3/P9.7/Section6 remain separate. No independent first-eight closure.
+External ownership and protected main remain unchanged.
+
 ## C651: Original mixed-fixed O source (2026-09-19)
 
 C650 completed and actually pushed6f6645d54a42d6a721ee012420110d06b442dad1,
