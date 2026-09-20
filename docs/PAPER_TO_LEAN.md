@@ -19462,6 +19462,31 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## Sections 3--5 closure worker: actual AE comparison and physical factors
+
+Checkpoint 4 adds 68 registered declarations in 11 modules. Its complete
+[English source and audit ledger](WORKER_SECTION3_5_STATUS.md#checkpoint-4-actual-ae-operators-and-physical-interaction-factors)
+records the following actual constructions.
+
+The original trajectory-defined Definition-4.6 domain and literal (3.4)
+fibers now support the AE operator comparison (4.7)/(4.8), using two actual
+certificates and two proved exceptional-set null images. A literal
+Definition-3.8 reduction retains the actual physical labels. IMPORTANT:
+this comparison uses the particle-cap interpretation of (4.2); the printed
+atom count conflicts with Proposition 4.5(5) and Definition 4.6 and is NOT
+silently corrected or claimed closed. The ledger gives a formal separating
+example already proved in Section4ActualHistoryGate.
+
+Equation (4.9) now follows from the original nonoverlap support (1.7) and
+existing Alexander E/original-flow certificates, without an irrelevant
+T/oracle record or separate Liouville assumption for input-AE congruence.
+Both physical AL-factor boundary fields in (5.25) are proved from actual
+component/edge transport and reduction-witness independence. The actual
+root-moving single orbit map, native fA factors (5.91), and unique literal
+initial-forest source index are also proved. No created-core flow
+naturality, arbitrary-data (5.15), or original weighted (5.88) is inferred.
+Strict proof/public-axiom checks pass; full integration is pending.
+
 ## Sections 3--5 closure worker: structural classes and nonconstant sums
 
 Checkpoint 3 on codex/section3-5-closure adds 157 registered declarations

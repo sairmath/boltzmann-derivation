@@ -274,3 +274,132 @@ without assuming covariance of the forbidden set.
 Original Proposition 4.7's common AE output set,
 literal physical Penrose weights, original (5.61)/(5.88), and supported
 layered flow composition remain open; Sections 3--5 are not declared closed.
+
+## Checkpoint 4: actual AE operators and physical interaction factors
+
+Eleven new modules add 68 registered public declarations. The proofs have
+passed strict trust-zero compilation and individual standard-axiom audits;
+their standalone production integration and the complete gate are checked
+separately below. No conditional source theorem is labeled unconditional.
+
+### A source notation conflict must remain explicit
+
+Definition 3.1(1), p. 25, identifies a molecule with its atom set.
+Definition 3.6(2), p. 27, distinguishes atom count |M| from particle-line
+count |M|_p. Printed (4.2), p. 35, and Appendix A(4), p. 187, use |M|,
+whereas Proposition 4.5(5) uses |M|_p and Definition 4.6 bounds the particle
+label sets. These are NOT interchangeable: two isolated particles have
+zero atoms; the printed atom-count rule admits their collision at Lambda=1
+and therefore violates the claimed one-particle component cap.
+The existing theorem section4UnlayeredGraphGate_empty_iff formally
+distinguishes the rules: the atom version is True, while the particle
+version is equivalent to 2 <= Lambda. No new counterexample axiom is used.
+
+The new physical comparison applies to the PARTICLE-CAP interpretation
+consistent with Definition 4.6. It is not claimed as closure of the
+inconsistent literal atom-count reading of printed (4.2). Both existing
+readings are preserved. This distinction is separate from the correct
+handling of exceptional initial states and original reduction carriers.
+
+### Source map, results and external boundary
+
+- Definitions 3.7--3.8, pp. 27--28; Definition 4.6 and (4.7)--(4.8),
+  pp. 35--36: Section4ActualAEProposition47 (13),
+  Section4OriginalDomainRepresentative (3),
+  Section4OriginalAETruncatedDomain (9) and
+  Section4LiteralOriginalReduction (2).
+  TWO actual finite certificates prove pointwise E/T comparison on their
+  common good domain. At a fixed output time, BOTH images of the initial
+  exceptional sets are proved null using actual finite collision words.
+  The resulting single output-AE set compares the literal (3.4) restricted
+  fibers for ALL densities. Actual summability equivalence is separate.
+  At the fixed positive terminal time, the existing backward-null theorem
+  supplies terminal noncollision AE, yielding a genuine original-path
+  reduction with identical molecule data and physical labels. The literal
+  Definition-3.8 adapter retains all pieces, events, times and incidence.
+  The ORIGINAL trajectory-defined partition domain occurs in the final
+  (4.7) and supported (4.8) operator conclusions. No AE statement is
+  specialized to arbitrary trajectories, and the distinct exact-root
+  formula (3.20) is not replaced by these full-particle fibers.
+  External inputs: guarded E and constructed particle-cap T realizations,
+  their null exceptional sets and selected finite histories, positive
+  dimension and diameter. No operator-comparison premise, selected-flow
+  measurability, additional Liouville input or legacy total oracle occurs.
+- Original (1.7), (1.10), (4.9): Section4OriginalDensityEquation49 (6).
+  Input-AE congruence of actual fiber sums follows from the actual forward
+  null-image theorem, without a Liouville decomposition. Original/E
+  equality uses exactly nonoverlap support (1.7). Iteration yields the
+  original L-fold transport identity. The final endpoint supplies
+  semigroup data from the EXISTING Alexander E certificate record and its
+  proved time-shift theorem, uniqueness and invariant good set; it needs
+  no T realization, reduction oracle or extra semigroup assumption.
+  The original hard-sphere flow certificate remains explicit. This removes
+  an irrelevant T/oracle dependency in the old packaging of (4.9), not the
+  separate Liouville requirement for L1 preservation in Proposition 4.5(4).
+- Definition 5.3 and (5.25)--(5.29): Section5PhysicalRestrictionComparison
+  (3), Section5PhysicalComponentPresentation (8) and
+  Section5PhysicalInteractionFactorNaturality (3).
+  Independent complete restrictions are compared through the SAME
+  five-carrier isomorphism. Both line and RAW-EDGE readers are proved;
+  equality of physical labels is never used to infer edge equality.
+  The actual physical subsets and component events agree. The unchanged
+  selected rule is evaluated on identical physical subset/history/pair
+  inputs, not assumed equivariant under arbitrary relabelings.
+  Proved reduction-witness independence compares the two independently
+  supplied interaction contexts. Off-support branches are included.
+  Consequently BOTH fields of the former physical AL-factor naturality
+  boundary are now proved, including the actual noninteraction factors.
+  Existence of the supplied partial dynamics and created-core flow
+  naturality remain separate. Independent full source/API review passed.
+- (5.62)--(5.64): Section5Equation561SingleOrbitOrder (4) constructs the
+  actual complete single-component orbit map, its ambient-line reader,
+  label reader and GLOBAL strict-order equivalence, including roots.
+  The root really moves from 1 to r. This RAW map is NOT mislabeled as
+  the fixed-root hypothesis of printed (5.15).
+- Second identity (5.89) and (5.91), p. 58:
+  Section5Equation591NativeInputFactors (5) proves the native line's exact
+  birth layer using actual crossing data and adjacent interfaces. The
+  original absolute fA product splits over those SAME native selected
+  pieces, with the H0 factor at time zero. This is not an arbitrary weight.
+- Initial-forest sum (5.87), p. 57, and (5.71), p. 54:
+  Section5Equation588LiteralInitialForestIndex (12) selects the actual
+  literal initial forest independently of gluing. Its complete endpoint
+  realization fiber is Unique, so no unexplained forest multiplicity is
+  inserted. A genuine two-sided raw equivalence and coherent quotient
+  equivalence reach the original exact-F root fiber. The independently
+  normalized piece-class index and physical weighted (5.88) remain open.
+
+### Strict receipts and integration
+
+- Original-domain comparison: cumulative 80-public audit, session 41041,
+  exit zero; 27 are new.
+  Source SHA256: 514887cfe429096c6a7aaf9969adb18b2ee2a55ef6e9fb5f6d62dd6a1beae69a.
+  Log SHA256: f68934bb87dfd81743350cd7cd0b66db3b63c61dde32c8b867a6b89ea7ca66e0.
+  Subsequent changes only clarify source-warning headers and add the
+  standalone ModifiedDynamicsAEFlow import in OriginalDomainRepresentative.
+  Every declaration/proof body remains identical to the passing aggregate.
+- E-only (4.9), six-public audit, session 96763, exit zero.
+  Source SHA256: 9ce4340f2a5ee240e629912b132cfcf440396cbc69a45da4bbb67130b2eaa951.
+  Log SHA256: 41d775cf740f028122a107e0b23030cdd5c98eef04bd1456cf6b71dc4f2e42e9.
+- Physical restriction/component/factor transport, all 14 public, session
+  61344, exit zero.
+  Source SHA256: fba19207a761c3d6a22ac79b017dc52049aaf4e25d846daa94592bd28f8e5cd1.
+  Log SHA256: d54d044e016e58c4adf75013c359e502e26f3de10bf58a45565721cd654cd66b.
+- Raw single-component map, all four public, session 29268, exit zero.
+  Source SHA256: 8b1702e5b8f655aaf253bf75bf213c8a33c49a33a651ebc109aa984a2de6f8fb.
+  Log SHA256: c8b881d0a2de6b635163c0f2c76007bc579ff866285d14d4f540a1ff322b9888.
+- Native (5.91), all five public, session 85018, exit zero.
+  Source SHA256: 89ae468147f8fb653428b5192f428e8259b877a297bd0d0bc723d4dfd18c4177.
+  Log SHA256: ade42bd4a4d370ca3c01726072a32332b3819f098e0d93d231402a2e622a5c2a.
+- Literal initial-forest source index, all twelve public, session 29442,
+  exit zero.
+  Source SHA256: dc1f03685c82241cb7cd0837671cf9d7c9b1badc5df6c763d25b484228a87d7f.
+  Log SHA256: 28cab638bdddf46755bc78061ac59704b6027862e5fe7a7017141c6a9bbb6c66.
+
+All these axiom audits use only the standard three axioms. Standalone
+integration found one missing import, now added; the integration retry
+PASSED: session 11220, 11628 jobs, exit zero. Its log SHA256 is
+0b11434b7c0e44852bba4b5436542c26943180bbe2d29c02d9951a4982fc1c7c.
+Full ten-stage verification is pending. Printed (4.2), actual
+(5.12)--(5.15), Lemma 5.9 on its M-prescribed dynamics, weighted
+(5.61)/(5.88), and supported composition (5.92)--(5.94) are not declared closed.
