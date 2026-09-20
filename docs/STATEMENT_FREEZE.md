@@ -1,5 +1,40 @@
 # Statement review and freeze ledger
 
+## C646: Original outgoing signed-source gains (2026-09-19)
+
+C645 completed and actually pushed fc7a608d65b6fd86a24b3482fcfaca1d29009800,
+tree a6d7037cd27f2b98bed165977a87a4de5f05a73b. Production53756 actual0:
+build75.421s/all6strict130.399s; unchanged final23397 actual0/111.541s.
+Full log278f6a246f6402386b11412809cf156b704a1c47f94723bd8d6fac679e257827.
+All QA and safe main FF/sairmath ordinary push/readback passed.
+The [source map](OUTGOING_ORIGINAL_GAINS_C646.md) follows original
+Definition7.3(4)/P9.3(1), printed64--65/78--79. For the explicit outgoing
+bond F.top(slot)=G.bottom0 with original fixed F.bottom0/G.bottom1,
+the equality-cutoff profile is measurable, bounded and equal to the
+uncut profile only almost everywhere for the actual free source.
+One original SAME-Q witness supplies the original domain, signed clocks,
+phase readbacks, speed bounds and contact. The actual rawG zero/unitDirac
+identity proves genuine original-Q L1 equivalence and signed source
+transport. Existing analytic estimates then give original normalized
+C gains for both slots and O gains for legal slot1, under either the
+literal original (9.22) or different original layers. Every displayed
+coefficient is unchanged; no source, contact, profile-L1, alignment or
+fixed-speed premise is inserted. Nonzero original signed integral also
+forces all supplied fixed-bottom speeds directly by actual source readback.
+Eight modules1677lines13public2private; all current-hash scratch strict
+and root/independent source/helper reviews PASS. Exact import/status promotion.
+Production75655 completed actual0: build93.828s and all10 actual-path
+strict checks197.707s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA4de1e9090e7b8888e79f1dd819a50b56f06b8979d5891c0a65609fff2de94461.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OUTGOING_ORIGINAL_GAINS_C646_SHA256.txt) and
+[transport](OUTGOING_ORIGINAL_GAINS_C646_TRANSPORT.json) record exact hashes.
+Uniform logarithmic thresholds, other fixed-end orientations, physical
+Delta/prescribed indicators/sharp limits, fullP9.3/P9.7/Section6 remain
+open; no independent first-eight closure. External ownership, old proofs,
+dependency pins and protected main remain unchanged.
+
 ## C645: Actual free-source lift and original normalization (2026-09-19)
 
 C644 completed and actually pushed5b3e8ad910dc51c3320216ec528c176e35219fd8,
