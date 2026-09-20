@@ -1,5 +1,39 @@
 # CC handoff: Boltzmann formalization
 
+## C695: Original nonserial C/C source and partner-output coordinates (2026-09-20)
+
+C694 completed and actually pushed 95b2ea925beacf51df098ed5085702fe8edad9d3,
+tree6fef4fcfa3f6dc3fdbb878c8423747ece3b202ff. Production build80.704s/
+all5strict104.610s and unchanged full130.058s actual0. Root/independent
+final QA, safe MAIN FF, ordinary sairmath push and exact remote readback
+passed. Final log c232b5f84548d177400bbb9848b131c9c94afdfaa12fdb640a81bbdd27ecce8e.
+
+The [source map](ORIGINAL_NONSERIAL_CC_PARTNER_SOURCE_C695.md) follows
+Definition7.3/Remark7.4 and P9.3(2) Case3, printed81--82,(9.41)--(9.43).
+Seven modules844lines9public0private derive the original F.bottom1=G.top0
+joint source, both genuinely dependent contact surfaces and coefficient-one
+native second-output normal/perpendicular coordinates. The complete joint
+readback and original-source composition retain the SAME arbitrary raw
+test, every edge, both signed clocks, ordered pairs and fixed flags.
+Native omega is explicitly minus the paper normal; the positive real flux,
+intrinsic perpendicular volume and unnormalized sphere are unchanged.
+The first radius power is explicit and the second remains in its surface.
+No source/profile-measurability/contact/alignment/finite/L1 premise is added.
+All seven current-hash scratch strict checks completed actual0 with required
+flags and empty logs. Independent fullsource/API/repair/receipt QA PASS.
+[Freeze](ORIGINAL_NONSERIAL_CC_PARTNER_SOURCE_C695_SHA256.txt) and
+[transport](ORIGINAL_NONSERIAL_CC_PARTNER_SOURCE_C695_TRANSPORT.json) pin sources.
+Production93022 completed actual0: build96.493s and all9 actual-path
+strict checks136.567s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA3f93efcd40768a4a1a20e6333ca28bf3ab4d40bc7da41a2a906f916aa470d5be.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Next derive the actual zero-offset equator law by a genuine annular limit,
+then finish the prescribed-boundary/Jacobian steps. Every-prescribed physical
+correspondence, Case3/fullP9.3/P9.7/Section6 and unrestricted Delta remain.
+No independent first-eight closure. External/protected MAIN unchanged.
+
 ## C694: Original cross-bottom signed pairing and compact profile gain (2026-09-20)
 
 C693 completed and actually pushed 2ca01fde22e80eb3bb38554aee2383b962cd75cc,
