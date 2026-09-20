@@ -41569,6 +41569,40 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 348: the (5.15) Penrose law for bare data isomorphisms, and the (5.42) weight under a root renaming (2026-09-19)
+
+Locked source: Definition 5.7(2) with equations (5.10) and (5.15), printed
+pages 41-42; equation (5.42), printed page 50; equations (5.58)-(5.63),
+printed pages 52-53; Definition 3.20(3), printed page 31.
+
+Equations (5.62)-(5.63) read the single component `M_ell(r)` of `M_ell`, whose
+root carries the label `r`, as a class of `T_{Lambda_ell}`, whose
+representatives carry the root label `1`. The identification is a
+Definition-3.3 isomorphism that renames a root, so the previous naturality
+chain, which fixes the root-label set, does not apply to it. Auditing that
+chain shows the whole (5.10)/(5.15) argument consumes a relabeling only
+through its underlying molecule-data isomorphism: neither the root-label
+agreement nor the within-component order is ever used. This cycle therefore
+restates the Penrose law and the (5.42) naturality for a bare data
+isomorphism, which is what a root renaming supplies.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| (5.15) for a bare data isomorphism | `Definition57Equation515DataAtPair`, `Definition57Equation515DataCarrierExact`, `.apply`, `.atPair` | Conjugation by the configuration equivalence of a `MoleculeDataIso`; the relabeling form is the special case `.toEquation515CarrierExact`. |
+| Subdomain and full-bounded carriers | `Definition57SubdomainEquation515DataCarrierExact`, `.toSubdomainEquation515`, `Definition57FullBoundedEquation515DataCarrierExact` | Same pairwise assembly as CYCLE 325, retyped on data isomorphisms. |
+| (5.10) componentwise naturality | `Definition510Equation529SubdomainDataComponentNaturality`, `.artificialPenroseOperator_dataEquation515`, `.toComponentNaturality` | The overlap-sign and multiplication-operator rewrites of CYCLE 325 hold verbatim for data isomorphisms. |
+| Root-renaming marked isomorphism | `Definition514MarkedDataIso`, `.ofMarkedIso`, `.previousLabelEquiv`, `.pullbackCumulant` | A data isomorphism plus the transport of the (5.14) marking; `.ofMarkedIso` recovers the root-label-fixing case. |
+| (5.42) input and integrand | `.markedLabelConfiguration_natural`, `.markedEquation542Input_natural`, `.configurationEquiv_eq`, `.markedEquation542Integrand_natural` | The marked cumulant input and the Penrose integrand transport with no root-label premise. |
+| (5.42) weight at a corresponding point | `.uncheckedPenroseWeight_eq_of_rootAgreement` | The unchecked (5.42) weight agrees whenever the two evaluation points correspond under the isomorphism, which is what "evaluated at `z_r`" means on both sides of (5.62)-(5.63). |
+
+The production sources have 222 lines / 11,202 bytes, SHA256
+`81948453a869b2617478289cc14e8d075057c53777dff4a2648af100a203f713`, and 289
+lines / 14,579 bytes, SHA256
+`0638c8da01b92fa542c2baf335923ece7fd1f4e44018b585a94e00029b0bc013`, with 20
+registered public declarations. Both endpoints are exact: the (5.15) premise
+is carried, not proved, and no (5.61)-(5.63) sum-level identity, no (5.88)
+summation and no surjectivity onto `F_{Lambda_ell}` is supplied.
+
 ## CYCLE 347: Proposition 4.5 and the Section-4 chain from the Appendix-A inputs (2026-09-19)
 
 Locked source: Proposition 4.5, printed page 35; Appendix A, printed pages
