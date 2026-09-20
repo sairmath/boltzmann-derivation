@@ -41569,6 +41569,43 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 350: the pointwise equation-(5.61) premise, reduced to one factorization identity (2026-09-19)
+
+Locked source: Part 2 of the proof of Proposition 5.16, equations
+(5.58)-(5.61), printed pages 52-53; equations (5.59)-(5.60) and equation
+(5.42), printed pages 50 and 52.
+
+The constructed (5.61) endpoint carried a pointwise premise: every ambient
+Remark-5.13 orbit term must equal the product of the realized component orbit
+terms at the allocation and component permutations selected by the explicit
+carrier equivalence. It quantifies over every ambient non-root permutation,
+and the paper asserts nothing termwise.
+
+Orbit constancy from CYCLE 349 removes the quantifier. Every ambient orbit
+term is the term of the ambient representative and every component orbit term
+is the term of that component, so the whole family collapses to the single
+identity that the ambient (5.42) weight at one point is the product of the
+component weights at the induced points. That identity is the (5.60)
+factorization read on the realized components, and the two are equivalent.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| (5.60) at root labels | `definition514CanonicalMarkedComponentRoots`, `definition514RootConfigurationMeasurableEquiv_componentRoots`, `definition514CanonicalRetainedRootLabelConfiguration`, `definition514CanonicalSingleRootLabelConfiguration` | The component root configurations an external root-label configuration induces, through the explicit root-label chart. |
+| (5.60) for the unchecked weight | `definition514MarkedEquation542UncheckedPenroseWeight_factorization` | The ambient unchecked (5.42) weight at `z` is the product of the canonical component weights at the induced configurations. Same epsilon factors and same integrability premises as (5.60). |
+| The single identity | `Definition514Equation561RealizedWeightFactorization` | The (5.60) factorization read on the realized components of the reconstruction. |
+| The premise, reduced | `definition514Equation561AmbientAllocatedOrbitTermCompatibility_ofOrbitConstant`, `definition514Equation561ConstructedAmbientPenroseCompatibilityAtRoot_ofOrbitConstant` | The pointwise (5.61) premise follows from the (5.15) instances the orbits consume plus that one identity. |
+| (5.59)-(5.60) in the endpoint | `definition514Equation561ConstructedAmbientMarkedOrbitAverage_eq_ofOrbitConstant` | The ambient Remark-5.13 average at `z_Q` is the product of the component averages at the restrictions of `z_Q`, with no pointwise Penrose premise. |
+| Equivalence | `definition514Equation561RealizedWeightFactorization_of_orbitAverage_eq` | The product formula returns the identity, so nothing is lost by carrying it. |
+
+The production sources have 205 lines / 10,656 bytes, SHA256
+`686e7c42578abdf86c537e93f52ffb2a10910ee55c5dcb0c6c057fd8c05b3ef0`, and 149
+lines / 7,653 bytes, SHA256
+`4b2ec3edb967673b795289cb38738214caac0a3aed4f41969af673ecdf706bee`, with 10
+registered public declarations. The (5.15) instances and the (5.59)
+certificate are carried, not proved. The identification of the canonical
+components with the realized representatives, the (5.61) summation identity,
+and every (5.88) result are not supplied.
+
 ## CYCLE 349: the Remark-5.13 orbit is constant, with no order and no integrability premise (2026-09-19)
 
 Locked source: Definition 5.7(2c) and equation (5.15), printed page 41;
