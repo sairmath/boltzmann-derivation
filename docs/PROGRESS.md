@@ -1,5 +1,44 @@
 # Progress log
 
+## C656: Original two-top normalized reflected angular source (2026-09-19)
+
+C655 completed and actually pushed aa5a3b9289ae9457d80fa33b221a9d8fd02b3b72,
+tree 9c250655d72357453b1cbc52f7480de870ea892c. Production build 315.038s /
+all8 strict 301.297s; unchanged final
+141.693s, all actual0, all QA, safe MAIN FF/push/readback.
+Full log c4f830e036f299ffec2be62ffe62c8632e10b83b806daebf7ef36ae57b19d5d3.
+The [source map](ORIGINAL_TWO_TOP_ANGULAR_C656.md) follows Definition7.3/(7.4)
+and P9.3(1), printed64--65/78--79, source coordinates toward (9.26).
+Original fixed F.top0/G.top1, unique F.bottom1=G.top0 bond and SAME full Q
+are preserved. Original D gives reflected local layer windows; distinct
+original layers give reflected short-gap windows, with exact native widths
+tau/delta and no membership of a negated tuple in D.
+The pointwise small-axis implication retains original D, (9.22), small
+endpoint speed, actual selected-C-output membership and second-contact
+premises; it is not an integral gain.
+For F=C, positive dimension and epsilon, the actual first-fixed-top surface
+retains both original ordered pairs, signed time and the dependent actual
+G backward kernel at (decoded F.bottom1,fixed G.top1), for either kind of G.
+Local velocity/time/normal reflection yields the exact decoder and incoming
+negative flux. Native parameter substitution contributes one epsilon^(d-1),
+cancelled by the proved original inverse factor. The resulting normalized
+angular identity allows infinite integrals and every supplied original fixed
+tuple with measurable Q; its joint inner-test measurability is proved.
+The source formula assumes no extra source/alignment/H-measurability/L1 law;
+it performs no fixed-flag retagging or global time-domain reversal.
+Six modules913lines9public1private, current-hash scratch strict0 and
+root/independent full source review PASS; exact import/status-only promotion.
+Production11103 completed actual0: build106.592s and all8 actual-path
+strict checks176.117s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAa11f15fe329ccd740b2b39bafd9472a3f21767d65c6d66082777670a6aa70b21.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_TOP_ANGULAR_C656_SHA256.txt) and
+[transport](ORIGINAL_TWO_TOP_ANGULAR_C656_TRANSPORT.json) pin sources.
+Two-top integral/logarithmic gains, signed RN/essential-bound consequences,
+physical tests/events and fullP9.3/P9.7/Section6 remain separate.
+No independent first-eight closure; external ownership/protected edit unchanged.
+
 ## C655: Original two-fixed-top source, native volume and contact witness (2026-09-19)
 
 C654 completed and actually pushed 7d39837c09cb2b98c39ca8c26242cfc9c0d8ed53,
