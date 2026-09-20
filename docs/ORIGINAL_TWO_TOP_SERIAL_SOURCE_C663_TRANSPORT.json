@@ -1,0 +1,182 @@
+{
+  "base": "8fc0287a85f2ba096f6c4c99e4bd3bc4e66fd666",
+  "inventory": {
+    "modules": 5,
+    "publics": 5,
+    "privates": 3,
+    "lines": 1370
+  },
+  "transform": "Exact import/status-only promotion, namespaces/statements/proofs unchanged. P9.3(1) complete printed78--79 and Definition8.11 printed71. Original fixedF.top0/G.top1, unique serial bondF.bottom0=G.top0; original schedule, carriers, fullQ and signed clocks unchanged. One native complementary phase feeds actual backwardF then dependent backwardG(backF.bottom0,fixedG), whose first-owner recovery and fixed spectator are derived. Complete raw decoder has pointwise pair/clock readbacks; nonzero actual G fiber supplies ONE strict contact and SAMEQ-support state. For F=C/Gany, actual first-top surface and reflected local angular substitution retain both F outputs and cancel exactly one original epsilon^(d-1) factor. Arbitrary nonnegative lower integrals may be infinite; no source/alignment/contact/L1 premise. First-owner congrArg repair is elaboration-only and preserves statements. Algebraic C/O source is not a physical regular serial-O case. Serial analytic gains/log/RN, remaining orientations, physical Delta/fullP9.3/Section6 are separate.",
+  "sources": [
+    {
+      "source": "tmp/C1104OriginalTwoTopSerialActualPairSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialActualPairSource.lean",
+      "source_sha256": "660f3039b21474dd8ab2ef0f802a8757df8b5d093e23ab825f1a0578f8da3a05",
+      "sha256": "05d4e9198f26fbfc834b585bee27cf4af3735bf76be8fe32428deebd6b4f8b34",
+      "lines": 320,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialActualPairSource.lintegral_retainedFixedTopKernel_two_contact_pair"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialActualPairSource.actual_pair_readbacks"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1104OriginalTwoTopSerialActualPairSource.lean",
+        "source_sha256": "660f3039b21474dd8ab2ef0f802a8757df8b5d093e23ab825f1a0578f8da3a05",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1104OriginalTwoTopSerialActualPairSource.olean",
+          "tmp/C1104OriginalTwoTopSerialActualPairSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.939,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c663-original-two-top-serial-source-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1105OriginalTwoTopSerialRawReadback.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialRawReadback.lean",
+      "source_sha256": "ab53fac6255763009a8badf93cba9ce81fac07e0056601a3be0c0bf1bc38dd75",
+      "sha256": "529c70469ba6d0ed335d331e7af7b8f0f9bc635e9ac6a048824a864001688f19",
+      "lines": 314,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialRawReadback.terminalRawChart_two_contact_readbacks"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialRawReadback.two_step_raw_readback"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1105OriginalTwoTopSerialRawReadback.lean",
+        "source_sha256": "ab53fac6255763009a8badf93cba9ce81fac07e0056601a3be0c0bf1bc38dd75",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1105OriginalTwoTopSerialRawReadback.olean",
+          "tmp/C1105OriginalTwoTopSerialRawReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.263,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c663-original-two-top-serial-source-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1106OriginalTwoTopSerialContactWitness.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialContactWitness.lean",
+      "source_sha256": "f5a4873fe849c61e7b7b9d9e291c6896f398b7ff940ab99582d14dd452dd24ec",
+      "sha256": "d73bca84a7342833f2c9bf4c98803f194b371e4c459204ab490128afbb155f5d",
+      "lines": 279,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialContactWitness.exists_original_contact_witness_of_inner_integral_ne_zero"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialContactWitness.exists_backward_contact_witness"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1106OriginalTwoTopSerialContactWitness.lean",
+        "source_sha256": "f5a4873fe849c61e7b7b9d9e291c6896f398b7ff940ab99582d14dd452dd24ec",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1106OriginalTwoTopSerialContactWitness.olean",
+          "tmp/C1106OriginalTwoTopSerialContactWitness.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.578,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c663-original-two-top-serial-source-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1107OriginalTwoTopSerialActualCSurface.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialActualCSurface.lean",
+      "source_sha256": "a9a8c50c9f293a8e2ef3ad5e2336fa8026a6cee3e7a7b9a1b5012a9fa04bd316",
+      "sha256": "e8f9d1fbe078f941cb12b5846fcc963e32439377cb683aa41976d6393b21ac9b",
+      "lines": 214,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialActualCSurface.lintegral_retainedFixedTopKernel_two_contact_surface"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1107OriginalTwoTopSerialActualCSurface.lean",
+        "source_sha256": "a9a8c50c9f293a8e2ef3ad5e2336fa8026a6cee3e7a7b9a1b5012a9fa04bd316",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1107OriginalTwoTopSerialActualCSurface.olean",
+          "tmp/C1107OriginalTwoTopSerialActualCSurface.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.785,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c663-original-two-top-serial-source-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1108OriginalTwoTopSerialActualAngularSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopSerialActualAngularSource.lean",
+      "source_sha256": "13ef3ecd0021856ebff32ee35ff0f02cd6035511266c8c803851eae5758a7d96",
+      "sha256": "e9595dca69251f8f11d2b0d237db8649a097abaadaf793c1da9bb4931123f492",
+      "lines": 243,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopSerialActualAngularSource.lintegral_retainedFixedTopKernel_normalized_reflected_angular"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1108OriginalTwoTopSerialActualAngularSource.lean",
+        "source_sha256": "13ef3ecd0021856ebff32ee35ff0f02cd6035511266c8c803851eae5758a7d96",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1108OriginalTwoTopSerialActualAngularSource.olean",
+          "tmp/C1108OriginalTwoTopSerialActualAngularSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.214,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c663-original-two-top-serial-source-retry/results.json"
+      }
+    }
+  ]
+}

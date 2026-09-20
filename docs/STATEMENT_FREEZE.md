@@ -1,5 +1,46 @@
 # Statement review and freeze ledger
 
+## C663: Original serial two-top source and contact readbacks (2026-09-20)
+
+C662 completed and actually pushed 8fc0287a85f2ba096f6c4c99e4bd3bc4e66fd666,
+tree f7e133f84b66dd9e376cedffadfb7c54c5c2e29d. Build92.171s/all6strict119.32s and
+unchanged full104.988s all actual0;
+root/independent final QA, safe MAIN FF/sairmath push/readback passed.
+Full log c56e43b1e7554829871e3b1025e9f26e884cee84e77fdd4fd0f3e3d1bd51fe52.
+The [source map](ORIGINAL_TWO_TOP_SERIAL_SOURCE_C663.md) follows the
+complete P9.3(1) proof on printed78--79 and Definition8.11 on printed71.
+This is the distinct SERIAL geometry: original fixedF.top0/G.top1 and
+unique bondF.bottom0=G.top0. Fixed flags, original order/schedule, fullQ,
+raw carrier and both signed clocks are unchanged. One native complementary
+phase feeds actual backwardF then dependent backwardG(backF.bottom0,fixedG).
+The first-owner update and untouched G fixed spectator are proved from
+the original line paths, not supplied as alignment or source premises.
+The complete terminal decoder reads both incoming/outgoing pairs and
+both clocks pointwise. A nonzero actual G fiber supplies ONE strict
+contact and ONE SAMEQ-support state, including its original signed G clock.
+For F=C/Gany, the actual first-top C surface and local reflected angular
+substitution preserve both F outputs and exactly cancel one epsilon radius
+factor against the original incidence normalization. Lower integrals may
+be infinite; no contact/profile/source law or L1 hypothesis is added.
+The algebraic pair identity permits either kind, but does not assert a
+physical regular serial-O molecule, which regularity excludes.
+Five modules1370lines5public3private; all current scratch strict0 and
+complete root/independent source/API/paper reviews PASS. A typed first-
+projection elaboration repair leaves both public statements unchanged.
+Exact import/status-only promotion; every public registered once and
+private helpers excluded. Old production proof modules remain untouched.
+Production3353 completed actual0: build70.858s and all7 actual-path
+strict checks140.756s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAe64f6532a3204f389de46c83014d8e6153aeed521bd25014ad45fa4e651f0828.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_TOP_SERIAL_SOURCE_C663_SHA256.txt) and
+[transport](ORIGINAL_TWO_TOP_SERIAL_SOURCE_C663_TRANSPORT.json) pin sources.
+Serial analytic/log/RN gains, converse mixed boundaries and finite original
+orientation coverage remain separate, as do physical tests/events/Delta,
+fullP9.3/P9.7 and Section6. No independent first-eight closure. External
+ownership, old gates and protected MAIN remain unchanged.
+
 ## C662: Original two-top O uniform log and signed RN gains (2026-09-20)
 
 C661 completed and actually pushed 9afded1a07c529d9af2bb33313e57660e642c359,
