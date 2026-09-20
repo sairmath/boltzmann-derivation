@@ -41569,6 +41569,32 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 354: equation (4.9) under the paper's own support hypothesis (2026-09-19)
+
+Locked source: equation (4.9), printed page 36; Proposition 4.5(2) and (4),
+printed page 35; equation (1.7), printed page 6; Appendix A, printed page 187.
+
+Equation (4.9) was proved for an initial law supported in the agreement
+domain, which is the paper's domain minus the contact boundary and the two
+exceptional sets. Equation (1.7) supplies only support in the paper's domain.
+
+The two differ by a null set, and both transports only see their input almost
+everywhere. On the E-side that is the Liouville decomposition of Appendix A:
+on each piece the flow is a volume-preserving bijection and on the exceptional
+null set it is the identity, so the flow carries null sets to null sets. On
+the original side it is the measure preservation of the hard-sphere flow.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| E-side congruence | `ModifiedDynamicsAERealization.PiecewiseMeasurePreservingFlow.flowOperatorENNReal_congr_ae` | The nonnegative fiber sum of (3.4) only sees its input almost everywhere, from the page-187 decomposition. |
+| Original-side congruence | `Statistical.originalEvolvedSectorDensity_congr_ae` | The equation-(1.10) evolution only sees its input almost everywhere, from measure preservation of the hard-sphere flow. |
+| Equation (4.9) | `Definition48SectorAEDynamics.equation49_of_supportedOnNonoverlap`, `.equation49_ofAppendixA_ofNonoverlap` | Support in the paper's domain suffices; every premise is supplied by the Appendix-A inputs. |
+
+The production source has 236 lines / 10,767 bytes, SHA256
+`4ad593ba2692e6a7b1a9e70170cf59b8545257a80d7f901ed44796336364daf9`, with 4
+registered public declarations. Proposition 4.5 itself is assumed through the
+Appendix-A inputs, as in CYCLE 347.
+
 ## CYCLE 353: equation (4.9), the initial law transported to the final time (2026-09-19)
 
 Locked source: equation (4.9) and the paragraph before it, printed page 36;

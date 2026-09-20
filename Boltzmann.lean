@@ -1499,6 +1499,7 @@ import Boltzmann.HardSphere.TruncatedCorrelationAEEquation411
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation413
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation417
 import Boltzmann.HardSphere.TruncatedCorrelationAEEquation49
+import Boltzmann.HardSphere.TruncatedCorrelationAEEquation49Support
 import Boltzmann.HardSphere.TruncatedDomain
 import Boltzmann.HardSphere.TruncatedDomainAE
 import Boltzmann.HardSphere.TruncatedDomainAEOfProposition45
