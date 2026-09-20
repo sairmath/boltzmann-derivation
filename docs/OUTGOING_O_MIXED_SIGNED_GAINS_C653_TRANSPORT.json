@@ -1,0 +1,216 @@
+{
+  "base": "1cffa680f306e5cff628651001f7e4284e0e5e50",
+  "inventory": {
+    "modules": 6,
+    "publics": 6,
+    "privates": 1,
+    "lines": 1401
+  },
+  "transform": "Exact scratch import/status-only promotion. Original outgoing F.top(slot)=G.bottom0 with ORIGINAL fixed F.bottom0/G.top1. Prove independent original native phase-pair slice equals actualfree/rawG source and genuine L1 equivalence/signed/lower-absolute transport. Derive original C/O alternative and distinct-layer gains without changing coefficients or assuming L1. Original weighted ALLfixed marginal has measurable actualfree density and native-volume RN AE identity. No target finiteness/global outer L1, every-physical-fiber identification, ambient-AE trace transfer, unrestrictedDelta/fullP9.3/Section6 closure.",
+  "sources": [
+    {
+      "source": "tmp/C1058OutgoingOMixedSignedSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOMixedSignedSource.lean",
+      "source_sha256": "e7f864415d54197d1b8b430bc4b6eea3404abf3ff2005a0cf6c51740048b9c73",
+      "sha256": "ea3a085a527662db783c16b3bbb455566aed080c7459927c6225dec5aa5eb057",
+      "lines": 280,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOMixedSignedSource.integrable_iff_and_integral_eq_actualFree_profile"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OutgoingOMixedSignedSource.rawAtom_comap_integrable_iff_and_integral_eq"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1058OutgoingOMixedSignedSource.lean",
+        "source_sha256": "e7f864415d54197d1b8b430bc4b6eea3404abf3ff2005a0cf6c51740048b9c73",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1058OutgoingOMixedSignedSource.olean",
+          "tmp/C1058OutgoingOMixedSignedSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 109.908,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c653-o-mixed-signed-density-scratch-retry1/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1059OutgoingOMixedCAlternativeGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOMixedCAlternativeGain.lean",
+      "source_sha256": "8eeedd72fef4a0218fe1753baa135f119d4857907dfbd2acdd9e3cbeda9fec9a",
+      "sha256": "6078ec77e5ccb5c445f83a5a200348d45318a7e25e213a7f6b049a707b44c555",
+      "lines": 252,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOMixedCAlternativeGain.integrable_and_abs_normalizedIntegral_le_original_alternative_C"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1059OutgoingOMixedCAlternativeGain.lean",
+        "source_sha256": "8eeedd72fef4a0218fe1753baa135f119d4857907dfbd2acdd9e3cbeda9fec9a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1059OutgoingOMixedCAlternativeGain.olean",
+          "tmp/C1059OutgoingOMixedCAlternativeGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 42.278,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c653-o-mixed-four-gains-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1060OutgoingOMixedOAlternativeGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOMixedOAlternativeGain.lean",
+      "source_sha256": "ef3b3866c7276750e97b65fb946ee53a3ec856d6356426b553f1782908e57541",
+      "sha256": "1b79c64d4bd1ea90866c894a7d829ae9701ed12cf467bdb7bdb134e1191e2d51",
+      "lines": 232,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOMixedOAlternativeGain.integrable_and_abs_normalizedIntegral_le_original_alternative_O"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1060OutgoingOMixedOAlternativeGain.lean",
+        "source_sha256": "ef3b3866c7276750e97b65fb946ee53a3ec856d6356426b553f1782908e57541",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1060OutgoingOMixedOAlternativeGain.olean",
+          "tmp/C1060OutgoingOMixedOAlternativeGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 37.747,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c653-o-mixed-four-gains-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1061OutgoingOMixedBoundaryDensity.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOMixedBoundaryDensity.lean",
+      "source_sha256": "8db006f6253efbdfd26fd05cdc5b528efead3faeb2779885d048fcdc9ef6bee4",
+      "sha256": "36b099374797dcd27d2682757daa11a5647d82bafd5fac7f732cdf6bed3b1416",
+      "lines": 195,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOMixedBoundaryDensity.measurable_map_withDensity_and_rnDeriv_eq_actualFree_density"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1061OutgoingOMixedBoundaryDensity.lean",
+        "source_sha256": "8db006f6253efbdfd26fd05cdc5b528efead3faeb2779885d048fcdc9ef6bee4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1061OutgoingOMixedBoundaryDensity.olean",
+          "tmp/C1061OutgoingOMixedBoundaryDensity.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 41.318,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c653-o-mixed-density-infer-first-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1062OutgoingOMixedCDistinctLayerGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOMixedCDistinctLayerGain.lean",
+      "source_sha256": "380de528f9b277389636bb2d5af59983b59e0f208191a638395f6040202131ef",
+      "sha256": "97f851ce75f9beee3af9e28e9cbf0f4b062551c26e9b57b792b847b24414070f",
+      "lines": 226,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOMixedCDistinctLayerGain.integrable_and_abs_normalizedIntegral_le_distinct_layers_C"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1062OutgoingOMixedCDistinctLayerGain.lean",
+        "source_sha256": "380de528f9b277389636bb2d5af59983b59e0f208191a638395f6040202131ef",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1062OutgoingOMixedCDistinctLayerGain.olean",
+          "tmp/C1062OutgoingOMixedCDistinctLayerGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 59.358,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c653-o-mixed-four-gains-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1063OutgoingOMixedODistinctLayerGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOMixedODistinctLayerGain.lean",
+      "source_sha256": "2663affe2efb98daf295e7e7812cb1cc423c155bb94e35fcd5e56bc0c6f87d16",
+      "sha256": "8c3a44214f7c43ce7a4bb1121346e813c5bb6920e76a7312a37ba05cb74d8990",
+      "lines": 216,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOMixedODistinctLayerGain.integrable_and_abs_normalizedIntegral_le_distinct_layers_O"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1063OutgoingOMixedODistinctLayerGain.lean",
+        "source_sha256": "2663affe2efb98daf295e7e7812cb1cc423c155bb94e35fcd5e56bc0c6f87d16",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1063OutgoingOMixedODistinctLayerGain.olean",
+          "tmp/C1063OutgoingOMixedODistinctLayerGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.444,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c653-o-mixed-four-gains-scratch/results.json"
+      }
+    }
+  ]
+}

@@ -1,5 +1,42 @@
 # Progress log
 
+## C653: Original mixed-fixed signed slice and local gains (2026-09-19)
+
+C652 completed and actually pushed1cffa680f306e5cff628651001f7e4284e0e5e50,
+tree76d7e7017b6836a050015a3f5ffab4ad6d1df7b5. Production96729 actual0:
+build276.788s/all9strict342.167s; unchanged final15927 actual0/175.825s.
+Full logbb6285fa967b0439858c6e8f93766d7b7a6f5705d4caf4ddddda8024559dad3b.
+All QA and safe main FF/sairmath ordinary push/readback55270 passed.
+The [source map](OUTGOING_O_MIXED_SIGNED_GAINS_C653.md) follows
+Definition7.3 and P9.3(1), printed64--65/78--79. Original outgoing
+F.top(slot)=G.bottom0 keeps ORIGINAL fixed F.bottom0/G.top1.
+Construct the original native phase-pair slice independently from its
+original bottom chart and raw-bottom kernel. Prove its equality with
+actualfree-F/raw-G composition, genuine L1 equivalence, signed equality
+and lower absolute equality via the actual zero/unit-Dirac G law.
+Original support and either literal9.22 or distinct layers now give
+original Q integrability and unchanged C/O finite-coefficient gains.
+Both C slots are retained; O uses the legal F.top1 slot, with G=O.
+ONE original nonzero-Q witness supplies boundary speeds, original clocks,
+domain and actual G.top1 readback. No endpoint-speed or L1 premise added.
+The original weighted ALL-fixed marginal is native volume with a
+measurable actualfree/raw-G density, hence has that native RN derivative
+AE. No target finiteness or global fixed-volume L1 is required.
+Six modules1401lines6public1private; current-hash scratch strict and
+root/independent full source reviews PASS. Exact import/status promotion.
+Production17816 completed actual0: build224.098s and all8 actual-path
+strict checks427.359s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA748dc5b8eb04f7ffdfc458475c79c23ae5a5b39dc64f11917d228163d807154a.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OUTGOING_O_MIXED_SIGNED_GAINS_C653_SHA256.txt) and
+[transport](OUTGOING_O_MIXED_SIGNED_GAINS_C653_TRANSPORT.json) pin sources.
+Uniform logarithmic/either-case and signed RN gain assembly, other
+orientations, physical tests/events, ambient essential trace bridges,
+unrestricted Delta and fullP9.3/P9.7/Section6 remain separate.
+No every-physical-fiber identification or independent first-eight closure.
+External ownership and protected main remain unchanged.
+
 ## C652: Original mixed-fixed O test/source transport (2026-09-19)
 
 C651 completed and actually pushed5d7295e0c4fb48b3f75cce4615663852219f5cbe,
