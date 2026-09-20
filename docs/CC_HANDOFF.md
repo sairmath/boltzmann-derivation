@@ -1,5 +1,40 @@
 # CC handoff: Boltzmann formalization
 
+## C675: Actual signed sharp-domain joint profile limit (2026-09-20)
+
+C674 completed and actually pushed 22fae0fdbc6cfcdd2b1109683edc012060b77770,
+tree e6c4636929b95de546505e054974378b9d6a45dd. Build68.997s/all8strict149.971s and unchanged
+full106.062s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log 341113ada85c39a5ece7ca6a44d77ead5eadd4e6de796d2605a632f037cfdc80.
+The [source map](ACTUAL_SHARP_DOMAIN_PROFILE_LIMIT_C675.md) follows literal
+Definition7.3/Remark7.4, printed64--65, and P9.3(1), printed78--79.
+Five modules592lines5public0private prove the sharp original time-domain
+profile limit for continuous compact signed joint Q on actual whole33A,
+with wellformedness, regularity, the seven-edge condition, positive dimension
+and epsilon, and nonnegative compact unit-mass atom profiles.
+All original fixed coordinates, clocks, layers, profile flux and the native
+joint source remain. Actual geometry supplies frontier nullity; existing
+compact L1 and profile limits yield lower/upper cutoff convergence.
+A two-index squeeze proves convergence at one common profile scale,
+without exchanging limits or assuming finite source mass/probability.
+Source and approximant indicator L1 are derived before comparison or signed
+subtraction. No boundary-nullity or L1 premise is added to the actual endpoint.
+All five current-hash scratch strict checks actual0; root and independent
+full source/API and receipt reviews PASS. Elaboration repairs preserve statements.
+Production76556 completed actual0: build69.646s and all7 actual-path
+strict checks129.945s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA2ff1f8c627b2ca142dae85b5bd4dd15272cc7926aafe20f63a89d8593768814c.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ACTUAL_SHARP_DOMAIN_PROFILE_LIMIT_C675_SHA256.txt) and
+[transport](ACTUAL_SHARP_DOMAIN_PROFILE_LIMIT_C675_TRANSPORT.json) pin the sources.
+Next is the complete native signed weighted-marginal/RN pairing, not an
+inference of measure identity from an RN norm bound. Noncompact tests,
+other physical indicators, every fixed fiber and physical Delta remain
+separate. Full P9.3/P9.7 and Section6 are not closed; no independent first-eight
+closure claimed. External ownership and MAIN protected work-split unchanged.
+
 ## C674: Intrinsic input norm and actual unwindowed time boundary (2026-09-20)
 
 C673 completed and actually pushed 3892bf4bde58239bfd972bcd737c04ac1b230013,
