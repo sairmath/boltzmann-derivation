@@ -1,5 +1,38 @@
 # CC handoff: Boltzmann formalization
 
+## C678: Original two-clock residual Jacobian and same-test substitution (2026-09-20)
+
+C677 completed and actually pushed 12d4fe7bc849c4d2433319c7795ff0bf2d03b5e6,
+tree 08bb81f40440b858f04932edb769d94d117754f8. Build56.590s/all5strict97.060s and unchanged
+full104.012s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log c9bfb4cdd55c86a92a5e8d468d1343053ec9c51f4eaa58a5957a0a065a5e6578.
+The [source map](ORIGINAL_TWO_CLOCK_RESIDUAL_C678.md) follows literal
+P9.3(2) Case1, printed79--80, equations (9.33)--(9.34).
+Three modules307lines8public2private prove the original two serial residuals'
+measurable coordinate equivalence, explicit inverse and zero-residual readback.
+The ordinary native phase-volume map has exact inverse ofReal(abs(t2-t1)^d)
+coefficient, proved from free transport, Haar scaling and affine invariance.
+The SAME arbitrary nonnegative joint test retains the original common phase
+and both residuals; no measurability or finiteness assumption on that test.
+Both original fixed endpoint phases and signed clocks survive. Only unequal
+clocks are required; all natural dimensions, including zero, are retained.
+All current-hash scratch strict checks actual0 and full source/API review PASS.
+Two explicit measurability changes and one namespace qualification repaired
+elaboration only; no statement, coefficient or mathematical premise changed.
+Production18305 completed actual0: build63.417s and all5 actual-path
+strict checks106.691s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA51457790ced752248c10947e419e8e230e9e38cdcaaf23b70325cb87115292df.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_CLOCK_RESIDUAL_C678_SHA256.txt) and
+[transport](ORIGINAL_TWO_CLOCK_RESIDUAL_C678_TRANSPORT.json) pin the sources.
+This ordinary-volume identity does not evaluate a singular measure at residual
+zero. The next step is the normalized residual-profile limit for the SAME test.
+Velocity-output disintegration, original opposed C/C source composition, other
+33B cases, physical Delta, full P9.3/P9.7 and Section6 remain separate.
+External ownership/protected MAIN unchanged; no independent first-eight closure.
+
 ## C677: Original sharp-input ambient norm gain (2026-09-20)
 
 C676 completed and actually pushed b64cb8b96fe6804fe725bb1c171da37d1cd1375d,
