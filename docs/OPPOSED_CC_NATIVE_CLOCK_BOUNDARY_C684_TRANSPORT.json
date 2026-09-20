@@ -1,0 +1,395 @@
+{
+  "base": "3c7155fcc3133c9b68f670145f8710f63203f22b",
+  "inventory": {
+    "modules": 11,
+    "publics": 20,
+    "privates": 2,
+    "lines": 1066
+  },
+  "transform": "Exact scratch import/status-only promotion. Locked P9.3(2) Case1 (9.30)--(9.34): actual native output-profile measurability with arbitrary passive parameters is derived, then both signed clocks and the second output are moved outside the first output by nonnegative Tonelli. SAME complete joints, actual dependent anchor, real inverse velocity powers and both epsilon^(d-1) factors remain. Native perpendicular negation preserves volume with coefficient one; literal paper first-contact phase and normal signs are proved. The actual second-bottom position gives an explicit common-output-to-boundary measurable equivalence with inverse absolute time-gap Jacobian. The actual two-surface source and original scheduled whole-joint source are connected to this native boundary change. The clock diagonal is excluded only under original native time volume. No source/contact/alignment/finiteness/L1/measurable-family premise, fixed-flag retagging or global clock reversal. Whole-joint identity is not every-fixed conditional identity. Associated normalization, fixed-boundary marginal identification/gain and other cases remain separate; no unrestricted physicalDelta or fullP9.3/P9.7/Section6 closure.",
+  "sources": [
+    {
+      "source": "tmp/C1202ParameterizedPerpendicularProfile.lean",
+      "target": "Boltzmann/HardSphere/ParameterizedPerpendicularProfile.lean",
+      "source_sha256": "fc471c842b1b07b0fb6d994ad5dcfbc1a9ffa48d98a8fbfa54066c0e9d7d4875",
+      "sha256": "6bd500ef62cf479080721f714e2ba079e07a9057f3c3b177a93686833cc1dc77",
+      "lines": 81,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.ParameterizedPerpendicularProfile.measurable_parameterized_nativePerpendicularProfile"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1202ParameterizedPerpendicularProfile.lean",
+        "source_sha256": "fc471c842b1b07b0fb6d994ad5dcfbc1a9ffa48d98a8fbfa54066c0e9d7d4875",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1202ParameterizedPerpendicularProfile.olean",
+          "tmp/C1202ParameterizedPerpendicularProfile.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.952,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c683-output-readback-second/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1207JointOutputNormalMeasurable.lean",
+      "target": "Boltzmann/HardSphere/JointOutputNormalMeasurable.lean",
+      "source_sha256": "9ac34ac9c7368bfab115b0713524b273b4b8e0eb1256e24650c559caee5ee2fc",
+      "sha256": "283e558775a77d0ef2781e8367091f5953c837c5f5c526d3c1f55b12fc5085a6",
+      "lines": 37,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.JointOutputNormalMeasurable.measurable_outputNormal_joint"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1207JointOutputNormalMeasurable.lean",
+        "source_sha256": "9ac34ac9c7368bfab115b0713524b273b4b8e0eb1256e24650c559caee5ee2fc",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1207JointOutputNormalMeasurable.olean",
+          "tmp/C1207JointOutputNormalMeasurable.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.244,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c683-output-integral-third/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1210SlotZeroOutputProfileMeasurable.lean",
+      "target": "Boltzmann/Molecule/Definition73SlotZeroOutputProfileMeasurable.lean",
+      "source_sha256": "bae28132d14cbd04d36a21df4b26b85291957c6395318df35375f3c76e89183d",
+      "sha256": "e5407420d255299e7f23c929be5533f7e0194de4096f456d5fde659f022a8097",
+      "lines": 77,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SlotZeroOutputProfileMeasurable.measurable_slotZero_output_profile"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1210SlotZeroOutputProfileMeasurable.lean",
+        "source_sha256": "bae28132d14cbd04d36a21df4b26b85291957c6395318df35375f3c76e89183d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1210SlotZeroOutputProfileMeasurable.olean",
+          "tmp/C1210SlotZeroOutputProfileMeasurable.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.156,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c684-slot-zero-output-profile-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1211NativePerpendicularNegation.lean",
+      "target": "Boltzmann/HardSphere/NativePerpendicularNegation.lean",
+      "source_sha256": "082bf93f69a66e9ec9d4ac38b11d633c2b0083d8e30cbb017892f075e3d68f11",
+      "sha256": "4359c277162a8c3a3e2a991e2850e96a5b1656018f8b2ab623bdc79c0f5b7760",
+      "lines": 82,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativePerpendicularNegation.perpendicularNegation",
+          "Boltzmann.HardSphere.NativePerpendicularNegation.perpendicularNegation_apply",
+          "Boltzmann.HardSphere.NativePerpendicularNegation.measurePreserving_perpendicularNegation",
+          "Boltzmann.HardSphere.NativePerpendicularNegation.lintegral_perpendicular_eq_neg"
+        ],
+        "privates": [
+          "Boltzmann.HardSphere.NativePerpendicularNegation.perpendicular_eq_neg"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1211NativePerpendicularNegation.lean",
+        "source_sha256": "082bf93f69a66e9ec9d4ac38b11d633c2b0083d8e30cbb017892f075e3d68f11",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1211NativePerpendicularNegation.olean",
+          "tmp/C1211NativePerpendicularNegation.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.276,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c684-native-output-tonelli-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1212SerialOutputProfileMeasurable.lean",
+      "target": "Boltzmann/Molecule/Definition73SerialOutputProfileMeasurable.lean",
+      "source_sha256": "1c887b12af4314912358684195a05f3932169805821fef0310720aa9cae59f45",
+      "sha256": "a6210c932dc26f4a08493475a0da2f5ddd9cdfac2b24c3b31cfe6f20b3689df3",
+      "lines": 95,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SerialOutputProfileMeasurable.measurable_serial_output_profile"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1212SerialOutputProfileMeasurable.lean",
+        "source_sha256": "1c887b12af4314912358684195a05f3932169805821fef0310720aa9cae59f45",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1212SerialOutputProfileMeasurable.olean",
+          "tmp/C1212SerialOutputProfileMeasurable.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.904,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c684-native-output-tonelli-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1213SerialOutputInnerTonelli.lean",
+      "target": "Boltzmann/Molecule/Definition73SerialOutputInnerTonelli.lean",
+      "source_sha256": "e52fcf3b77d7f451e971a1b0e835ead6403e9a2f9868c6ad87af78f535810802",
+      "sha256": "a90a7046eb99f16136ba093d74d6671ec146382dd42a26c61548b59c920a6adb",
+      "lines": 129,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SerialOutputInnerTonelli.lintegral_first_perpendicular_swap_second_parameters"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.SerialOutputInnerTonelli.measurable_second_output_profile"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1213SerialOutputInnerTonelli.lean",
+        "source_sha256": "e52fcf3b77d7f451e971a1b0e835ead6403e9a2f9868c6ad87af78f535810802",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1213SerialOutputInnerTonelli.olean",
+          "tmp/C1213SerialOutputInnerTonelli.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.77,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c684-native-clock-boundary-second/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1214SerialOutputClockOrder.lean",
+      "target": "Boltzmann/Molecule/Definition73SerialOutputClockOrder.lean",
+      "source_sha256": "e587f7ff873c753e14d93047f9e670131b26732018ae718ee216401c3cf30b99",
+      "sha256": "1fece6370c5b4066199c7356238b116d5dc0e8bc0448b4e796318438f03ee534",
+      "lines": 179,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SerialOutputClockOrder.lintegral_two_surfaces_eq_clock_order"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1214SerialOutputClockOrder.lean",
+        "source_sha256": "e587f7ff873c753e14d93047f9e670131b26732018ae718ee216401c3cf30b99",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1214SerialOutputClockOrder.olean",
+          "tmp/C1214SerialOutputClockOrder.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.382,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c684-clock-boundary-third/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1215PaperFirstOutputJoint.lean",
+      "target": "Boltzmann/Molecule/Definition73PaperFirstOutputJoint.lean",
+      "source_sha256": "bdce345004e11eec6f2c7eb80fa1fd62dce3f2a0e3c0eafea3e9a22490d18a43",
+      "sha256": "6eb692b6055cb84897559316ef2f82fe565c25a834291a982754341db006be44",
+      "lines": 68,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.PaperFirstOutputJoint.outputJoint_first_paper",
+          "Boltzmann.Molecule.PaperFirstOutputJoint.collisionNormalNeg_outputNormal_coe_of_ne"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1215PaperFirstOutputJoint.lean",
+        "source_sha256": "bdce345004e11eec6f2c7eb80fa1fd62dce3f2a0e3c0eafea3e9a22490d18a43",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1215PaperFirstOutputJoint.olean",
+          "tmp/C1215PaperFirstOutputJoint.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.968,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c684-paper-first-clean/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1216SerialOutputBoundaryChart.lean",
+      "target": "Boltzmann/Molecule/Definition73SerialOutputBoundaryChart.lean",
+      "source_sha256": "7b2880b41e2a61633b7a9070ed852f30aeb587dbdff03d9245424e1d8790a2c2",
+      "sha256": "8126804cdf676f5b1680d9b28c6f03ca51dcb4ee5b70a7506e2ac7781fd703d4",
+      "lines": 142,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SerialOutputBoundaryChart.secondBottomPosition",
+          "Boltzmann.Molecule.SerialOutputBoundaryChart.outputJoint_second_bottom_first",
+          "Boltzmann.Molecule.SerialOutputBoundaryChart.recoverFirstOutput",
+          "Boltzmann.Molecule.SerialOutputBoundaryChart.outputBoundaryChart",
+          "Boltzmann.Molecule.SerialOutputBoundaryChart.map_outputBoundaryChart_volume",
+          "Boltzmann.Molecule.SerialOutputBoundaryChart.lintegral_same_output_boundary_test"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1216SerialOutputBoundaryChart.lean",
+        "source_sha256": "7b2880b41e2a61633b7a9070ed852f30aeb587dbdff03d9245424e1d8790a2c2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1216SerialOutputBoundaryChart.olean",
+          "tmp/C1216SerialOutputBoundaryChart.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.032,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c684-clock-boundary-third/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1217SerialOutputNativeBoundary.lean",
+      "target": "Boltzmann/Molecule/Definition73SerialOutputNativeBoundary.lean",
+      "source_sha256": "8c5b6452f91644ef8173cadbae2119f1225d780478e2cfdaed3033f0d24e8352",
+      "sha256": "7965c12307bf857a1d4c79b6287e2dfc9b22afe054c424f36a8643c16d7d10c1",
+      "lines": 85,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SerialOutputNativeBoundary.lintegral_two_surfaces_eq_native_boundary"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1217SerialOutputNativeBoundary.lean",
+        "source_sha256": "8c5b6452f91644ef8173cadbae2119f1225d780478e2cfdaed3033f0d24e8352",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1217SerialOutputNativeBoundary.olean",
+          "tmp/C1217SerialOutputNativeBoundary.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 13.414,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c684-original-native-boundary-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1218OpposedCCJointNativeBoundary.lean",
+      "target": "Boltzmann/Molecule/Definition93OpposedCCJointNativeBoundary.lean",
+      "source_sha256": "a6aee51127e41fee06b27a852ce83ed38cdb008d7b9c70d77737b8ba9cd35a0c",
+      "sha256": "b97050d3804d54877f657e86e5d83e5ae5a9557ad4dca4cc8f2fefeb7cbcc47b",
+      "lines": 91,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OpposedCCJointNativeBoundary.lintegral_joint_eq_native_boundary"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1218OpposedCCJointNativeBoundary.lean",
+        "source_sha256": "a6aee51127e41fee06b27a852ce83ed38cdb008d7b9c70d77737b8ba9cd35a0c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1218OpposedCCJointNativeBoundary.olean",
+          "tmp/C1218OpposedCCJointNativeBoundary.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.759,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c684-original-native-boundary-first/results.json"
+      }
+    }
+  ]
+}

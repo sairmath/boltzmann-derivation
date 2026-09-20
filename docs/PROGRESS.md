@@ -1,5 +1,41 @@
 # Progress log
 
+## C684: Actual opposed C/C native clock and boundary coordinates (2026-09-20)
+
+C683 completed and actually pushed 3c7155fcc3133c9b68f670145f8710f63203f22b,
+tree 651ff9b8ac588840adf9b50ed8865bda13f23b4a. Build108.553s/all9strict171.962s and unchanged
+full105.168s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log 0af2f148e0de9a3468970a9e8a1d4f5bd73021a2cff32389c0cee17628b627be.
+The [source map](OPPOSED_CC_NATIVE_CLOCK_BOUNDARY_C684.md) follows original
+P9.3(2) Case1, printed79--80, (9.30)--(9.34).
+Eleven modules1066lines20public2private derive native output-profile
+measurability, genuine Tonelli clock/output exchanges and the actual
+second-bottom position chart with inverse absolute time-gap Jacobian.
+The actual two-surface source and original scheduled whole-joint source
+are connected to these boundary coordinates with the SAME entire raw test.
+Both signed clocks, dependent second anchor, native perpendicular volumes,
+real inverse velocity powers and both epsilon^(d-1) factors are retained.
+Local first-normal/perpendicular negation preserves native volume exactly;
+literal first-contact paper phases/signs are proved separately. The final
+source formula still uses native first coordinates, not a silent reversal.
+Only ordinary native time volume removes the equal-clock diagonal.
+No source/finiteness/measurable-family premise or fixed-flag retagging is added.
+All11 current-hash scratch strict checks actual0; full source/API review PASS.
+Exact import/status-only promotion; all20public registered once,2private excluded.
+Production64558 completed actual0: build135.716s and all13 actual-path
+strict checks237.378s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA741ffdcfac10d6456051f75043723338fdf51fc2d2da75213d6875d568f1067c.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OPPOSED_CC_NATIVE_CLOCK_BOUNDARY_C684_SHA256.txt) and
+[transport](OPPOSED_CC_NATIVE_CLOCK_BOUNDARY_C684_TRANSPORT.json) pin sources.
+Associated normalization, actual fixed-boundary marginal/density identification,
+the physical gain estimate and Cases2/3 remain separate. The whole-joint
+identity is not every-fixed disintegration or unrestricted physical Delta.
+No full P9.3/P9.7/Section6 or independent first-eight closure.
+External ownership/protected MAIN unchanged.
+
 ## C683: Original opposed C/C joint output disintegration (2026-09-20)
 
 C682 completed and actually pushed 66a8325d6ed5597d47ddc3e332a7e4c76e3c45a7,
