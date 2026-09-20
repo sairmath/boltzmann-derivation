@@ -1,5 +1,39 @@
 # CC handoff: Boltzmann formalization
 
+## C660: Original two-top boundary density and signed RN gain (2026-09-19)
+
+C659 completed and actually pushed e94791319af282832619aa25863ab08c3e0ce4da,
+tree d81a41c12d7ef59cd46eb7317ea86e0faf4c624b. Build82.696s/all5strict107.639s and
+unchanged full130.124s all actual0;
+root/independent final QA, safe MAIN FF/sairmath push/readback passed.
+Full log 7789dabc240bc656c7ecf0a0e19b51833eee2b639c60e8af649b65f9b5e5059c.
+The [source map](ORIGINAL_TWO_TOP_BOUNDARY_RN_C660.md) follows Definition7.3(4),
+(7.6), printed64--65, and P9.3(1), complete printed78--79. Literal original
+fixedTopChart/scalar-one volume transport the arbitrary ALL-fixed/raw joint
+test. Every measurable ENNReal weight has an actual retainedTOP density for
+its original weighted scheduled-joint ALL-fixed marginal; the density is
+measurable and is its native-volume RN derivative AE. Only base SigmaFinite
+is derived; no finite target mass, L1, bond/kind/exhaustiveness premise.
+The C659 configured F=C/Gany consumer gives actual Q L1 at every fixed tuple
+before direct signed lower decomposition. Hence the independently defined
+positive-minus-negative marginal RN function is measurable, equals the
+actual normalized functional AE, and has native output eLpNorm infinity
+bounded by B*epsilon^upsilon*abslog^((d+1)*max0Cstar+3).
+Same original fixed flags, support/either cases, threshold and epsilon factor.
+Two modules359lines3public0private, current scratch strict0 and full root/
+independent source/API review PASS; exact import/status-only promotion.
+Production72138 completed actual0: build68.27s and all4 actual-path
+strict checks95.321s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAf6307af2f0081d38200d5854c60b2490cb70886408ac0c259ed0c30d69bbe453.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_TOP_BOUNDARY_RN_C660_SHA256.txt) and
+[transport](ORIGINAL_TWO_TOP_BOUNDARY_RN_C660_TRANSPORT.json) pin sources.
+No global boundary L1, finite marginal mass, input ambient-essential trace
+or every-physical-fiber identification. Other geometries/physical Delta/
+fullP9.3/P9.7/Section6 remain; no independent first-eight closure.
+External ownership, old proofs/gates and protected MAIN remain unchanged.
+
 ## C659: Original two-top uniform logarithmic gain (2026-09-19)
 
 C658 completed and actually pushed 3cd7aeb651d8dabf0245e1a7d77ebe5d25fe15d7,
