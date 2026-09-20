@@ -1,5 +1,39 @@
 # Progress log
 
+## C685: Original opposed C/C native fixed-boundary density (2026-09-20)
+
+C684 completed and actually pushed 709bc28453f34ec46a9ada22e9e798e0551a9226,
+tree 4c2b6608b365709e00912130596d55a8791fdbb6. Build135.716s/all13strict237.378s and unchanged
+full107.654s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log 75f4fbfb013e972b6a794f39383fbcb7b9b05dab0aeafe63d6bd9eb2cab2fdc1.
+The [source map](OPPOSED_CC_NATIVE_BOUNDARY_DENSITY_C685.md) follows original
+P9.3(2) Case1, printed79--80, (9.30)--(9.34).
+Ten modules1225lines14public0private derive native boundary-profile
+measurability, phase/clock Tonelli and literal fixed F.top0/G.bottom0 readback.
+The SAME original weighted ALL-fixed marginal equals native volume with
+the explicit double-perpendicular clock density; its RN derivative is
+that density almost everywhere under native ALL-fixed volume.
+Both unnormalized radius factors, real velocity powers, signed clocks,
+original fixed flags and complete raw-state test remain unchanged.
+Infinite nonnegative weights are allowed; no supplied source law, finite
+target/profile, L1, or every-fixed physical conditional law is assumed.
+Separately, exact original incidence normalization cancels one of the two
+surface factors in the actual whole-source integral, including infinite tests.
+All10 current-hash scratch strict checks actual0; full source/API reviews PASS.
+Exact import/status-only promotion; all14public registered once,0private.
+Production79483 completed actual0: build118.784s and all12 actual-path
+strict checks222.068s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA280f9f24d40603a59b1e91cf26875fa2a6ac05659d8ae08607ff037f7c0b7f3f.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OPPOSED_CC_NATIVE_BOUNDARY_DENSITY_C685_SHA256.txt) and
+[transport](OPPOSED_CC_NATIVE_BOUNDARY_DENSITY_C685_TRANSPORT.json) pin sources.
+The physical associated-integral/gain consumer, complete paper-sign
+composition and Cases2/3 remain separate. No unrestricted physical Delta,
+full P9.3/P9.7/Section6 or independent first-eight closure is claimed.
+External ownership/protected MAIN unchanged.
+
 ## C684: Actual opposed C/C native clock and boundary coordinates (2026-09-20)
 
 C683 completed and actually pushed 3c7155fcc3133c9b68f670145f8710f63203f22b,
