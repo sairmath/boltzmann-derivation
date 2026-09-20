@@ -1,5 +1,43 @@
 # Statement review and freeze ledger
 
+## C649: Original signed boundary density (2026-09-19)
+
+C648 completed and actually pushedd3f1dd43d033ddf3172af1c652f74f328a881406,
+treea1dfca9ee8c079c777baccfa43e21778895bde62. Production57382 actual0:
+build68.506s/all6strict132.348s; unchanged final27846 actual0/129.996s.
+Full log259a34c9567358960d5546bf5ddae2cafe0979e0c64599e8fbba1118d8bcfa9d.
+All QA and safe main FF/sairmath ordinary push/readback54742 passed.
+The [source map](ORIGINAL_BOUNDARY_RN_C649.md) follows Definition7.3(4),
+P8.14 and P9.3(1), printed64--65/71--74/78--79. For the incoming original
+bond F.bottom1=G.top0 and fixed F.bottom0/G.top1, the original nonnegative
+weighted ALL-fixed marginal RN derivative equals its actual nested density
+AE on native ALL-fixed volume. Density measurability and native base
+sigma-finiteness are derived; no finite weighted target mass is needed.
+The signed function is independently defined using TWO original weighted
+marginals, ofReal Q and ofReal(-Q), with the original epsilon factor
+outside. Actual inner Q L1 and both outer max-positive/negative profile
+L1 are derived from existing actual kernel/log estimates before every
+lower-to-real conversion and subtraction. The resulting measurable
+function equals the SAME signed nested Q AE and satisfies output eLpNorm
+at infinity <= ofReal(B*epsilon^upsilon*L^((d+1)*max(0,Cstar)+2)).
+The original bounded measurable test, literal9.22 support, native measures,
+labels, clocks, fixed ends, real exponents and epsilon factor are unchanged.
+Three modules535lines3public0private; current-hash scratch strict checks
+and root/independent full source reviews PASS. Exact import/status promotion.
+Production75643 completed actual0: build65.062s and all5 actual-path
+strict checks100.159s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA7a9f8c1e4bc6ec89ac1235c45ebebca9b474a639cdad3568253c52e5ba619521.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_BOUNDARY_RN_C649_SHA256.txt) and
+[transport](ORIGINAL_BOUNDARY_RN_C649_TRANSPORT.json) record exact hashes.
+No additional source/L1 premise, global finite mass, infinity subtraction,
+ambient-AE test restriction or every-boundary fiber identity is used.
+This actual regular source is not unrestricted Delta. Other orientations,
+full physical test realization, sharp/noncompact limits, fullP9.3/P9.7/
+Section6 remain separate; no independent first-eight closure is asserted.
+Existing proofs, external ownership and protected main remain unchanged.
+
 ## C648: Bounded original outgoing functional (2026-09-19)
 
 C647 completed and actually pushed1f88ce7b147ed8af15bef02f0d25cf9181a30b2d,
