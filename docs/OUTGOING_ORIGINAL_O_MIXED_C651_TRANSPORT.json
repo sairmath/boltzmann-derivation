@@ -1,0 +1,190 @@
+{
+  "base": "6f6645d54a42d6a721ee012420110d06b442dad1",
+  "inventory": {
+    "modules": 5,
+    "publics": 10,
+    "privates": 5,
+    "lines": 904
+  },
+  "transform": "Exact scratch import/status-only promotion. Original outgoing F.top(slot)=G.bottom0, G=O, fixed F.bottom0/G.top1. Derive original three-bottom chart with scalar-one native volume, actual-source O serial AE, arbitrary original boundary/state joint-test identity, and native ALL-fixed outer-volume/free-phase/two-forward-contact law. Whole original state, clocks, labels, flags and SAME test retained. Bottom and two-update readers require no all-bottom fixed shape; arbitrary fixed-top invariance is not asserted. No source-law/profile-measurability/finite/L1/positive-radius premise or ambient AE transfer. No every-physical-fiber/unrestrictedDelta/fullP9.3/Section6 claim.",
+  "sources": [
+    {
+      "source": "tmp/C1046OutgoingOMixedBottomChart.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOMixedBottomChart.lean",
+      "source_sha256": "c503c65919a5297f211bc397ca46e03df2711172ce7c11e11e099f5a64e94a95",
+      "sha256": "1aff9cc6c98beece5bd2efcc04e68f71f44b57477754fd16774d9a0ef994d929",
+      "lines": 244,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOMixedBottomChart.bottom_end_iff",
+          "Boltzmann.Molecule.OutgoingOMixedBottomChart.originalBottomTripleChart",
+          "Boltzmann.Molecule.OutgoingOMixedBottomChart.originalBottomTripleChart_apply",
+          "Boltzmann.Molecule.OutgoingOMixedBottomChart.originalBottomTripleChart_symm_apply",
+          "Boltzmann.Molecule.OutgoingOMixedBottomChart.measurePreserving_originalBottomTripleChart"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OutgoingOMixedBottomChart.bottom_edges_ne_of_atoms_ne",
+          "Boltzmann.Molecule.OutgoingOMixedBottomChart.bottom_slot_isBottomEnd_of_nonbond",
+          "Boltzmann.Molecule.OutgoingOMixedBottomChart.bottomSlotEquiv"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1046OutgoingOMixedBottomChart.lean",
+        "source_sha256": "c503c65919a5297f211bc397ca46e03df2711172ce7c11e11e099f5a64e94a95",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1046OutgoingOMixedBottomChart.olean",
+          "tmp/C1046OutgoingOMixedBottomChart.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.764,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c651-o-mixed-bottom-chart-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1047ScheduledOriginalOSerialReadback.lean",
+      "target": "Boltzmann/Molecule/Definition73ScheduledOriginalOSerialReadback.lean",
+      "source_sha256": "81086a5b77be4d6a157ec6fc037c3ab84fb6790d393f35a097e373d9aecaac87",
+      "sha256": "67732a080fbddca0e956974d9a7cc50f41ee18c5550d012445373e4d71498132",
+      "lines": 78,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ScheduledOriginalOSerialReadback.ae_top_phase_eq_bottom_of_O",
+          "Boltzmann.Molecule.ScheduledOriginalOSerialReadback.lintegral_joint_test_top_eq_bottom_of_O"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1047ScheduledOriginalOSerialReadback.lean",
+        "source_sha256": "81086a5b77be4d6a157ec6fc037c3ab84fb6790d393f35a097e373d9aecaac87",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1047ScheduledOriginalOSerialReadback.olean",
+          "tmp/C1047ScheduledOriginalOSerialReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.518,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c651-o-serial-readback-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1048OutgoingOMixedJointBoundary.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOMixedJointBoundary.lean",
+      "source_sha256": "496102cb53a9fe5e2bd5c39e4fd01f33dca580a045da16aee23cfef0957c06e1",
+      "sha256": "95eb765604be06b525abb934b9e6ec5e3b27eea1a6ccc41ad43370ae1b95c810",
+      "lines": 247,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOMixedJointBoundary.lintegral_joint_allFixed_test_eq_three_bottom_two_forward"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1048OutgoingOMixedJointBoundary.lean",
+        "source_sha256": "496102cb53a9fe5e2bd5c39e4fd01f33dca580a045da16aee23cfef0957c06e1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1048OutgoingOMixedJointBoundary.olean",
+          "tmp/C1048OutgoingOMixedJointBoundary.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.309,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c651-o-mixed-joint-scratch-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1049OutgoingUnfixedDoubleUpdateReadback.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingUnfixedDoubleUpdateReadback.lean",
+      "source_sha256": "4da0bc0149bd7254bcd548003fdc1ad76c879f8274760404e4845c3c0b347162",
+      "sha256": "add3876cc58381a56daddca81747e4df370023dd3cf50061cc599eb7fe9ca2e9",
+      "lines": 133,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingUnfixedDoubleUpdateReadback.double_update_readbacks_without_fixed_shape"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1049OutgoingUnfixedDoubleUpdateReadback.lean",
+        "source_sha256": "4da0bc0149bd7254bcd548003fdc1ad76c879f8274760404e4845c3c0b347162",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1049OutgoingUnfixedDoubleUpdateReadback.olean",
+          "tmp/C1049OutgoingUnfixedDoubleUpdateReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 22.084,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c651-unfixed-double-update-scratch/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1050OutgoingOMixedNativeFixedDisintegration.lean",
+      "target": "Boltzmann/Molecule/Definition93OutgoingOMixedNativeFixedDisintegration.lean",
+      "source_sha256": "c43011182a5d336423f0b8a25bf8572ecc4a8cac56be2899f03eef6de8c16b36",
+      "sha256": "676c9476448cb4045e79f9adb953da79da18036bf8539a51eb96389c3bf373eb",
+      "lines": 202,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OutgoingOMixedNativeFixedDisintegration.lintegral_joint_allFixed_test_eq_native_fixed_two_forward"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OutgoingOMixedNativeFixedDisintegration.regroup",
+          "Boltzmann.Molecule.OutgoingOMixedNativeFixedDisintegration.measurePreserving_regroup"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1050OutgoingOMixedNativeFixedDisintegration.lean",
+        "source_sha256": "c43011182a5d336423f0b8a25bf8572ecc4a8cac56be2899f03eef6de8c16b36",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1050OutgoingOMixedNativeFixedDisintegration.olean",
+          "tmp/C1050OutgoingOMixedNativeFixedDisintegration.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.075,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c651-o-mixed-native-and-contact-scratch/results.json"
+      }
+    }
+  ]
+}

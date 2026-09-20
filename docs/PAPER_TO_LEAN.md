@@ -1,5 +1,44 @@
 # Paper-to-Lean crosswalk
 
+## C651: Original mixed-fixed O source (2026-09-19)
+
+C650 completed and actually pushed6f6645d54a42d6a721ee012420110d06b442dad1,
+treeed393038ed2d8c1e00e766d30094269aa8988965. Production10626 actual0:
+build61.000s/all4strict94.338s; unchanged final9862 actual0/131.346s.
+Full log170423ad6c08fa93e25a2d5b0206f0042d22a5e5b1cebffea5bf04ece6efc291.
+All QA and safe main FF/sairmath ordinary push/readback10183 passed.
+The [source map](OUTGOING_ORIGINAL_O_MIXED_C651.md) follows Definition7.3,
+P8.14 and P9.3(1), printed64--65/71--74/78--79. In the original outgoing
+F.top(slot)=G.bottom0 orientation with G=O, fixed ends remain F.bottom0
+and G.top1. The actual joint-source O equation permits replacing the
+fixed TOP reader by its serial bottom reader AE, while leaving the whole
+state argument of an arbitrary measurable joint test unchanged.
+The exact original three-bottom chart preserves native phase volume with
+scalar one. Raw-bottom support and actual F-then-G source expansion give
+the joint test over three native phases and both dependent forward kernels.
+Regrouping this product and the original fixedPairChart then give OUTER
+native original ALL-fixed volume, one inner free phase and the same kernels.
+Measurability is proved from the actual s-finite kernels and state updates,
+not supplied as a new profile assumption. Both signed clocks, all original
+labels, fixed flags, native measures and the SAME test remain explicit.
+Independent algebraic two-update readers retain bottom phases and both
+outputs/clocks without an all-bottom fixed-shape premise; arbitrary fixed
+top invariance is deliberately not concluded.
+Five modules904lines10public5private; current-hash scratch strict checks
+and root/independent full source reviews PASS. Exact import/status promotion.
+Production73499 completed actual0: build78.912s and all7 actual-path
+strict checks150.984s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAb8278fdb52622a202c143aa4b0875ece0d5b8688ae74a366f88135a53d87be0e.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OUTGOING_ORIGINAL_O_MIXED_C651_SHA256.txt) and
+[transport](OUTGOING_ORIGINAL_O_MIXED_C651_TRANSPORT.json) record exact hashes.
+This proves a new actual-source representation, not a retagged-boundary
+assumption. No finite mass, L1, positive radius or contact-support premise
+is added. A pointwise physical conditional law, unrestricted Delta,
+other orientations, physical tests/events and fullP9.3/P9.7/Section6 remain
+separate; no independent first-eight closure. External ownership intact.
+
 ## C650: Both original signed boundary hypotheses (2026-09-19)
 
 C649 completed and actually pushed79771267a0d3ef2d098d5f29825bd4298b097af5,
