@@ -1,5 +1,39 @@
 # Progress log
 
+## C680: Literal Case1 weighted profile limit and epsilon gain (2026-09-20)
+
+C679 completed and actually pushed ddcff1fce716e60399a0d3caa08bf8f708a5aa92,
+tree d9207caedd4f8d345b0e3a82701d88ba181e1b0b. Build54.302s/all5strict110.263s and unchanged
+full103.795s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log 4e8529c894c33c6d94ed6fd1b02c0c86b2cf542b622c39bdfff7c6631e78c184.
+The [source map](ORIGINAL_WEIGHTED_PROFILE_GAIN_C680.md) follows original
+P9.3(2) Case1, printed78--80, (9.23),(9.33)--(9.34).
+Four modules421lines10public0private derive continuity and compactness of
+the literal inverse-velocity-weighted SAME signed test from its original
+positive separation support. Proof-local clipping changes no weighted value.
+An exact d>=2 bridge preserves the printed real -(d-2) exponents. Original
+weighted approximants are genuinely L1 and converge with the proved native
+inverse time-gap coefficient, original endpoints and common profile scale.
+The three original separation bounds give the literal epsilon^(-1/2) loss;
+the epsilon^(d-1) prefactor absorbs it into epsilon^upsilon for all0<epsilon<=1
+and0<upsilon<1/(6*d). The original scaled profile limit inherits this gain
+at the SAME common phase; unequal clocks are derived, not separately assumed.
+All four current-hash scratch strict checks actual0; full source/API review
+PASS. No weighted continuity/L1/gain premise or arbitrary replacement input.
+Production24114 completed actual0: build65.927s and all6 actual-path
+strict checks126.752s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA5a7a79e614363fbf5449b00b1b86c6784a07e815744c466e4d61f74aee94071a.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_WEIGHTED_PROFILE_GAIN_C680_SHA256.txt) and
+[transport](ORIGINAL_WEIGHTED_PROFILE_GAIN_C680_TRANSPORT.json) pin sources.
+This is a local weighted compact-test limit and scalar gain, not the full
+remaining time/perpendicular-velocity integral or original singular-source law.
+Velocity-output coarea, opposed C/C source correspondence, other 33B cases,
+physical Delta and full P9.3/P9.7/Section6 remain separate.
+External ownership/protected MAIN unchanged; no independent first-eight closure.
+
 ## C679: Original two-clock signed residual-profile limit (2026-09-20)
 
 C678 completed and actually pushed 493ad07c1fb11c00c4fcb2e51cdb3224eb0d4677,
