@@ -1747,6 +1747,7 @@ import Boltzmann.HardSphere.NativeAnnularEquatorIdentity
 import Boltzmann.HardSphere.NativeAnnularHeightLimit
 import Boltzmann.HardSphere.NativeCentralHeightBound
 import Boltzmann.HardSphere.NativeClockGapIncidence
+import Boltzmann.HardSphere.NativeEquatorMeasureIdentity
 import Boltzmann.HardSphere.NativeIncidenceFiberReadback
 import Boltzmann.HardSphere.NativeIncidenceHomogeneousSlab
 import Boltzmann.HardSphere.NativeNormalPerpendicularCoordinates
@@ -1760,6 +1761,7 @@ import Boltzmann.HardSphere.NativePerpendicularProfile
 import Boltzmann.HardSphere.NativePerpendicularSphereProfile
 import Boltzmann.HardSphere.NativePositiveOffsetIncidence
 import Boltzmann.HardSphere.NativePositiveOffsetRadialMass
+import Boltzmann.HardSphere.NativePuncturedEquatorMeasure
 import Boltzmann.HardSphere.NativeRadialHeightSlabComposition
 import Boltzmann.HardSphere.NativeRadialIncidenceAmbient
 import Boltzmann.HardSphere.NativeRadialSlabHeight
@@ -1770,6 +1772,8 @@ import Boltzmann.HardSphere.NativeSphereSlopeCoordinates
 import Boltzmann.HardSphere.NativeTranslatedFiberLimit
 import Boltzmann.HardSphere.NativeUnitOffsetPolarIncidence
 import Boltzmann.HardSphere.NativeZeroHeightProfileLimit
+import Boltzmann.HardSphere.NativeZeroOffsetLeftMeasure
+import Boltzmann.HardSphere.NativeZeroOffsetRightMeasure
 import Boltzmann.HardSphere.NonunitAffineVelocityTubeVolume
 import Boltzmann.HardSphere.NormalAffineTubeJointVolume
 import Boltzmann.HardSphere.NormalAffineTubeVelocitySlice
@@ -2062,6 +2066,7 @@ import Boltzmann.HardSphere.Proposition516Equation590LayeredConfiguration
 import Boltzmann.HardSphere.Proposition516Equations567To569ClassAverageFactorization
 import Boltzmann.HardSphere.Proposition72FiberReduction
 import Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+import Boltzmann.HardSphere.PuncturedCompactAnnularExtension
 import Boltzmann.HardSphere.ReductionWitnessComparison
 import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
 import Boltzmann.HardSphere.RegularTrajectory

@@ -1,5 +1,38 @@
 # Statement review and freeze ledger
 
+## C697: Full native equator incidence equality (2026-09-20)
+
+C696 completed and actually pushed b52a6d425297a6ac884115fe302e291ab365c5fa,
+tree3115f6cc3bd4438b0bb2ff6108f7645657cad7d2. Production94003actual0:
+build94.034s/all7strict125.841s. Finalfull89544actual0/128.931s,
+logea4589090b64c66d057057f52ba00344b58aaabf32fbbfa5f310f1ae053b9d78.
+Rootfinal91146/indfinalb34de2 PASS; guardedfinalizer34188actual0 confirms
+sairmath identity, safe MAIN fast-forward, ordinary push and exact readback.
+
+C697 proves equality of the two actual native paired incidence measures,
+then reciprocity for the SAME arbitrary measurable ENNReal paired test,
+including infinity. Genuine compact annular extensions and internally
+derived regularity identify the punctured measures. Each actual zero
+fiber is proved null before subtype restrictions are removed. The d=2
+native S0 atoms, unnormalized measures and inverse radius remain intact.
+No compact/annular/finite/L1/regularity/test-law/source-law premise is added.
+
+Five modules620lines14public1private; exact import/status-only promotion,
+15paths/4566imports31549blueprint29397audit. All five current scratch
+strict checks actual0; full source/API and proof-only repair reviews passed.
+Details and exact hashes: [C697 source map](NATIVE_EQUATOR_MEASURE_C697.md).
+
+Production73029 completed actual0: build102.23s and all7 actual-path
+strict checks121.573s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAf283d48c80df3e5c7914c5bcaa848b62a15d4ad67f6da2962f1a9f659314d6fc.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Actual contact-source composition is next. Physical prescribed boundary,
+Case3 Jacobian, fullP9.3/P9.7/Section6/Delta remain. No first-eight closure.
+Future contact-surface drafts remain ignored and excluded.
+External Sections3--5/12--15/newBFK/Fable and protected MAIN are unchanged.
+
 ## C696: Native compact-annular equator reciprocity (2026-09-20)
 
 C695 completed and actually pushed 7e61d832d076c3fbf0302e611673597f96c2cf00,
