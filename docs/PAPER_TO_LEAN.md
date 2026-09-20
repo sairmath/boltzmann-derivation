@@ -1,5 +1,40 @@
 # Paper-to-Lean crosswalk
 
+## C699: Actual native residual derivative and determinant (2026-09-20)
+
+C698 completed and actually pushed 36250117f6931cca55fc8997457a91c9d7951885,
+tree6adf8cc9c09c2b1d90222c9bf0cf1de506c6ecef. Production53580actual0:
+build86.650s/all7strict124.554s. Finalfull87487actual0/133.198s,
+logf13c4382cdeaa90660c256c540f633b3137056ea858341e61218d98447a19783.
+ROOTfinal91912/indfinal37321f PASS; guardedfinalizer69138actual0 confirms
+sairmath identity, safe MAIN fast-forward, ordinary push and exact readback.
+
+C699 follows the actual final substitution in locked printed82 (9.45).
+The existing native reflection is genuinely locally smooth and its
+derivative bound is derived. Exact native sphere transport partitions
+two fixed hemispheres without assuming a globally smooth frame.
+The signed residual keeps both original endpoints and clocks; actual
+dependent output joints recover the relative velocities internally and
+make this same residual zero. Native sphere unit norms and a dimension-only
+threshold give the actual determinant bound, with no supplied derivative,
+smoothness, alignment or residual equation. Scalar fluxes remain in joints.
+
+Eight modules954lines18public8private, exact import/status-only promotion,
+18paths/4579imports31574blueprint29422audit. All current scratch strict
+checks actual0; ROOT/independent full-source and proof-repair reviews PASS.
+Details and hashes: [C699 source map](NATIVE_RESIDUAL_JACOBIAN_C699.md).
+
+Production46621 completed actual0: build105.138s and all10 actual-path
+strict checks142.004s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA2ecf70e0a81a45d0277da48f62eb0b149865bf2f43a6ed526e6d4c991a36b69f.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Actual nonlinear injectivity, prescribed-boundary density/change of
+variables and original support bounds remain. No fullCase3/P9.3/P9.7,
+Section6, first-eight or unrestrictedDelta closure. Future1323+ is ignored;
+external Sections3--5/12--15/newBFK/Fable and protected MAIN are unchanged.
+
 ## C698: Original two-contact native equator substitution (2026-09-20)
 
 C697 completed and actually pushed 89bc781f008209ee02ce04f5bb941a9a573373e0,
