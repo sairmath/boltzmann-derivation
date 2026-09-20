@@ -1,5 +1,40 @@
 # CC handoff: Boltzmann formalization
 
+## C686: Actual original opposed C/C supported native gain (2026-09-20)
+
+C685 completed and actually pushed ad708e156c0978d790e70024cd43295d29073e0d,
+tree 0ad251ab0d487700c18f97702bdb4ef61d4f4ab1. Build118.784s/all12strict222.068s and unchanged
+full110.423s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact remote readback passed.
+Full log f1919eda427ec266ba3aba291783d6b75af45ca5e67db7691dd66f216648722b.
+The [source map](OPPOSED_CC_ACTUAL_NATIVE_GAIN_C686.md) continues original
+P9.3(2) Case1, printed79--80, (9.23)/(9.30)--(9.34).
+Six modules894lines8public3private derive the exact supported native gain.
+The SAME original Q supplies signed layer windows, the three clock/velocity
+gaps and both native perpendicular radius-2R cutoffs. Clock readback comes
+before the proof of distinctness; incident-edge gaps exclude self-pairs.
+Actual normalization, intrinsic ball volumes and both length-tau windows
+give normalized native density <= epsilon^upsilon*B*V(2R)^2*tau^2.
+Zero profiles are treated before inverse-gap evaluation; arbitrary infinite
+B is allowed without an assumed source law, density bound or finiteness.
+The actual C/C weighted ALL-fixed marginal inherits native-volume AE RN
+control and measure domination. A separate coefficient-one perpendicular
+sign substitution places the COMPLETE Q into literal first-paper contact
+coordinates, preserving the dependent second anchor and original clocks.
+All6 current-hash scratch strict checks actual0; full source/API reviews PASS.
+Exact import/status-only promotion; all8public registered once,3private excluded.
+Production5364 completed actual0: build94.816s and all8 actual-path
+strict checks163.966s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA181d113669447484743dfc3c2e113dd4b25355e9028deaa27ddeb7cd8675e8e5.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OPPOSED_CC_ACTUAL_NATIVE_GAIN_C686_SHA256.txt) and
+[transport](OPPOSED_CC_ACTUAL_NATIVE_GAIN_C686_TRANSPORT.json) pin sources.
+The signed logarithmic/norm consumer, associated physical-integral bridge
+and Cases2/3 remain separate. No every-fixed physical source, unrestricted
+Delta, full P9.3/P9.7/Section6 or independent first-eight closure is claimed.
+External ownership/protected MAIN unchanged.
+
 ## C685: Original opposed C/C native fixed-boundary density (2026-09-20)
 
 C684 completed and actually pushed 709bc28453f34ec46a9ada22e9e798e0551a9226,
