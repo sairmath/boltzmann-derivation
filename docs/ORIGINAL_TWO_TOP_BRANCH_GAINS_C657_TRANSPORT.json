@@ -1,0 +1,117 @@
+{
+  "base": "62cc37419531ba168eb93e9f931ec6de694583a7",
+  "inventory": {
+    "modules": 3,
+    "publics": 3,
+    "privates": 6,
+    "lines": 1316
+  },
+  "transform": "Exact import/status-only promotion. P9.3(1), printed78--79: derive three actual original normalized retained-top source gains for fixed F.top0/G.top1, sole bond F.bottom1=G.top0, F=C and either kind of G. One nonzero actual inner G fiber supplies one SAME-Q original state, original clocks and second-contact readbacks. Original time-domain support supplies reflected local windows, not global domain reversal. Half-axis: original endpoint-axis threshold epsilon^(1-upsilon)/2 gives the exact native second-C-output cap coefficient and tau factor; ENNReal test bound may be infinite. Distinct original layers and original short gap yield one window of volume ofReal delta for any real delta, with one sphere mass and one velocity-ball volume. Scaled high speed retains positive kappa only in near/shell terms, finite real test bound and native tau; no extra sphere factor. Measurability of the actual weighted integrand is derived before Tonelli; existential event measurability is not assumed. No extra source, alignment, time-window, contact, profile-measurability or L1 premise, no ambient-AE restriction or fixed-flag retagging. Small-axis/low-speed assembly, uniform logarithmic/RN conclusions, physical tests/events, unrestrictedDelta and fullP9.3/P9.7/Section6 remain separate.",
+  "sources": [
+    {
+      "source": "tmp/C1080OriginalTwoTopHalfAxisGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopHalfAxisGain.lean",
+      "source_sha256": "fd44ff2cf40f50d369eff3abd9b70d24c72a6456dae0547b393d54e76ed8b8d7",
+      "sha256": "15d462f40aee819dd7f571ce11c0921226b42dace94ab62d65ca8022f8868c1e",
+      "lines": 445,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopHalfAxisGain.lintegral_retainedFixedTopKernel_half_axis_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopHalfAxisGain.lintegral_backward_pair_le",
+          "Boltzmann.Molecule.OriginalTwoTopHalfAxisGain.lintegral_le_const_mul_of_support"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1080OriginalTwoTopHalfAxisGain.lean",
+        "source_sha256": "fd44ff2cf40f50d369eff3abd9b70d24c72a6456dae0547b393d54e76ed8b8d7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1080OriginalTwoTopHalfAxisGain.olean",
+          "tmp/C1080OriginalTwoTopHalfAxisGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 22.023,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c657-original-two-top-gains-scratch-clean/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1081OriginalTwoTopDistinctLayerShortGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopDistinctLayerShortGain.lean",
+      "source_sha256": "5d9cfbe221006b79962c41c8a187fe6b087668743010f0159d161887003b98a6",
+      "sha256": "36addf3f0ee35b1ab9c4543303f0360ea2453bff1dee449b81d23c199f67b334",
+      "lines": 399,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopDistinctLayerShortGain.lintegral_retainedFixedTopKernel_distinct_layer_short_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopDistinctLayerShortGain.lintegral_backward_pair_le",
+          "Boltzmann.Molecule.OriginalTwoTopDistinctLayerShortGain.lintegral_le_const_mul_of_support"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1081OriginalTwoTopDistinctLayerShortGain.lean",
+        "source_sha256": "5d9cfbe221006b79962c41c8a187fe6b087668743010f0159d161887003b98a6",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1081OriginalTwoTopDistinctLayerShortGain.olean",
+          "tmp/C1081OriginalTwoTopDistinctLayerShortGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.206,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c657-original-two-top-gains-scratch-clean/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1082OriginalTwoTopScaledHighSpeedGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalTwoTopScaledHighSpeedGain.lean",
+      "source_sha256": "b90f9a0731bc3b3070a34a58e60b676dc8d7eadf1fb3d7daeeaf566d24ba2f93",
+      "sha256": "b4a5c13758c1235da6e2e568386e48f6462e504f513f4825d5b6d853bdc9ec00",
+      "lines": 472,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoTopScaledHighSpeedGain.lintegral_retainedFixedTopKernel_scaled_high_speed_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoTopScaledHighSpeedGain.lintegral_backward_pair_le",
+          "Boltzmann.Molecule.OriginalTwoTopScaledHighSpeedGain.lintegral_le_const_mul_of_support"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1082OriginalTwoTopScaledHighSpeedGain.lean",
+        "source_sha256": "b90f9a0731bc3b3070a34a58e60b676dc8d7eadf1fb3d7daeeaf566d24ba2f93",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1082OriginalTwoTopScaledHighSpeedGain.olean",
+          "tmp/C1082OriginalTwoTopScaledHighSpeedGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 23.674,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c657-original-two-top-scaled-high-speed-explicit-slot/results.json"
+      }
+    }
+  ]
+}

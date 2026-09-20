@@ -1,5 +1,41 @@
 # Statement review and freeze ledger
 
+## C657: Original two-top half-axis, short-window and high-speed gains (2026-09-19)
+
+C656 completed and actually pushed 62cc37419531ba168eb93e9f931ec6de694583a7,
+tree 905f031e8fc68792857c17ad8a927803e1972e55. Production build 106.592s /
+all8 strict 176.117s; unchanged final
+143.345s, all actual0, all QA, safe MAIN FF/push/readback.
+Full log 871aca1b2e405e0fefe1cafcb57cbd0e6f25ce1021f6a920e6143e29b633cf1a.
+The [source map](ORIGINAL_TWO_TOP_BRANCH_GAINS_C657.md) follows P9.3(1),
+printed78--79, using the proved original normalized angular source.
+Original fixed F.top0/G.top1, sole F.bottom1=G.top0 bond, complete Q,
+original clocks and domain remain. F=C and G may be either kind.
+One nonzero actual G fiber gives ONE original Q-support witness; reflected
+contact and local time windows are derived from its original readbacks.
+The half-axis branch retains the exact second-C-output coefficient and
+one tau factor. The distinct-layer short-gap branch retains one fixed
+window of volume ofReal delta for every real delta, with sphere mass
+and velocity-ball volume each once. These two allow arbitrary ENNReal B.
+The scaled-high-speed branch uses finite real B and keeps positive kappa
+only on the near/shell terms of the native time-volume coefficient.
+The actual weighted integrand is proved measurable before Tonelli;
+existential contact-event measurability and inner L1 are not premises.
+No source/alignment/time-window/contact/profile-measurability premise
+is added, no ambient-AE restriction, domain reversal or fixed retagging.
+Three modules1316lines3public6private, current-hash scratch strict0 and
+root/independent full source and proof-only repair reviews PASS.
+Production55563 completed actual0: build79.848s and all5 actual-path
+strict checks130.711s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA270b7a869e8632e03700d16f6efbc5c3b2141593b5529617110b006857566ac8.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_TOP_BRANCH_GAINS_C657_SHA256.txt) and
+[transport](ORIGINAL_TWO_TOP_BRANCH_GAINS_C657_TRANSPORT.json) pin sources.
+Small-axis/low-speed branch, original-Q partition, uniform logarithmic and
+signed RN bounds, physical tests/events and fullP9.3/P9.7/Section6 remain.
+No independent first-eight closure; external ownership/protected edit unchanged.
+
 ## C656: Original two-top normalized reflected angular source (2026-09-19)
 
 C655 completed and actually pushed aa5a3b9289ae9457d80fa33b221a9d8fd02b3b72,
