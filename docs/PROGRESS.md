@@ -1,5 +1,44 @@
 # Progress log
 
+## C665: Original serial two-top uniform log and signed RN gain (2026-09-20)
+
+C664 completed and actually pushed a1435f6427bf51e25844029fe74ab96824a66a9b,
+tree 3aebf860bcc715bdcb8edaf34b6e4333f56bf0f6. Build104.653s/all9strict184.348s and
+unchanged full104.876s all actual0; root/independent
+final QA, safe MAIN FF/sairmath ordinary push/exact readback passed.
+Full log 55915acfbaa95549190da8ca1e6cd0a77b32544b1d06f3516d4eb9cd463b4692.
+The [source map](ORIGINAL_TWO_TOP_SERIAL_LOG_RN_C665.md) follows complete
+P9.3(1), printed78--79, and Definition7.3(4), printed64--65. Original
+fixedF.top0/G.top1, serialbondF.bottom0=G.top0, F=C/Gany, raw source,
+full Q, signed clocks and original epsilon normalization are preserved.
+The exact serial normal-flux coefficient is compared with the existing
+numerical C majorant. Nonnegative cross padding is arithmetic, not an
+orientation/source identity. The coefficient-one log exponent is
+(d+1)*max(0,Cstar)+3 at an explicit d/ellHi/tau-only threshold chosen
+before upsilon, arbitrary real Cstar, supplied fixed phases, Q and B.
+Actual raw-source L1 precedes the signed bound. Fixed speeds are derived
+only in the nonzero-integral case on the same actual Q-support state.
+Finite real B scaling treats zero separately. Positive/negative weighted
+ORIGINAL ALL-fixed marginals independently define the signed RN function;
+actual boundary density and per-tuple L1 prove native-volume AE equality
+with the retainedTOP functional and its output essential bound.
+Four modules691lines4public0private; all current scratch strict0 and
+complete root/independent source/API/paper reviews PASS. Exact import/status
+promotion; public declarations once, old proof modules unchanged.
+Production76993 completed actual0: build78.252s and all6 actual-path
+strict checks118.779s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA4ec724d16419d8e2bfdcf4dc649c01516540be27814a619a828d91744c4f8f76.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ORIGINAL_TWO_TOP_SERIAL_LOG_RN_C665_SHA256.txt) and
+[transport](ORIGINAL_TWO_TOP_SERIAL_LOG_RN_C665_TRANSPORT.json) pin sources.
+This closes the displayed serial-C native log/RN consumer, not converse
+mixed-O source disintegration, exhaustive orientation coverage, arbitrary
+physical tests or unrestricted Delta. Pointwise input boundedness is not
+an ambient essential-input trace onto singular fibers. FullP9.3/P9.7/
+Section6 and independent first-eight closure remain unproved. External
+ownership and protected MAIN are unchanged.
+
 ## C664: Original serial two-top analytic gains and signed source L1 (2026-09-20)
 
 C663 completed and actually pushed 2794706ca4fd1cd92e35698ec7bf38c33ae1572f,
