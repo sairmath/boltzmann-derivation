@@ -1,5 +1,42 @@
 # Paper-to-Lean crosswalk
 
+## C691: Original cross-bottom incidence source and fixed readers (2026-09-20)
+
+C690 completed and actually pushed 7f72aa43c50736c56a983fea4d059fa4148d8219,
+tree0b2f88986bf256b11b68d3433de5a7be93d62f99. Production build145.770s/
+all15strict165.693s and unchanged full119.049s actual0. Root/independent
+final QA, safe MAIN FF, ordinary sairmath push and exact remote readback
+passed. Final log f13c5b9809a4c5e722f74b26b32f0db62ac3316b57370dc9f97901bd4a0c03de.
+
+The [source map](ORIGINAL_CROSS_BOTTOM_INCIDENCE_C691.md) follows locked
+P9.3(2) Case2, printed80--81, (9.35)--(9.40), in complete80--83 context.
+Six modules825lines6public5private compose the original normalized
+scheduled regular joint source with native normal/perpendicular and exact
+signed clock-gap incidence, each coordinate change applied once.
+The SAME full raw-state test, original F.top0/G.bottom1 fixed coordinates,
+both signed clocks, native sphere measures, exact height factor and
+original radius normalization remain. Actual incidence fibers recover
+the prescribed first anchor and all original fixed readers. Measurability
+and clock Tonelli are derived. The ordinary time diagonal alone is
+discarded; no ambient AE statement is restricted to a singular measure.
+Every current-hash scratch strict check completed actual0 with required
+flags and empty logs. C1273's full-tail private abstraction resolves
+elaboration timeouts without changing its public premise or conclusion.
+[Freeze](ORIGINAL_CROSS_BOTTOM_INCIDENCE_C691_SHA256.txt) and
+[transport](ORIGINAL_CROSS_BOTTOM_INCIDENCE_C691_TRANSPORT.json) pin sources.
+Production32693 completed actual0: build100.146s and all8 actual-path
+strict checks131.276s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA4f1fba97f971af135f3186a84982a508ade43769455597660eddd4587efaf6c0.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Next derive actual boundary-profile joint measurability and native
+translation/reflection/Tonelli, then weighted fixed-reader tests and
+marginal/RN equality. Whole-source identity is not every-prescribed
+physical fixed-boundary identification. That physical correspondence,
+Case3/fullP9.3/P9.7 and Section6 remain; no unrestricted Delta or
+independent first-eight closure. External ownership/protected MAIN unchanged.
+
 ## C690: Native positive-offset and signed clock-gap incidence (2026-09-20)
 
 C689 completed and actually pushed 2f58a7b93c52262bd9df125f57a700da774925cc,

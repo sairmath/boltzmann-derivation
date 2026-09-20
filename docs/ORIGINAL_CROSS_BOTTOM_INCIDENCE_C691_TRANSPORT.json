@@ -1,0 +1,219 @@
+{
+  "base": "7f72aa43c50736c56a983fea4d059fa4148d8219",
+  "inventory": {
+    "modules": 6,
+    "publics": 6,
+    "privates": 5,
+    "lines": 825
+  },
+  "transform": "Exact import/status-only promotion. Original normalized cross-bottom C/C scheduled regular joint source, complete original raw test, native normal/perpendicular decomposition and signed clock-gap incidence composed once. Actual native fibers recover original prescribed first anchor, ALL-fixed F.top0/G.bottom1 and both signed clocks. Native sphere measures, exact density (1-a^2)^((d-3)/2), original radius factor and infinite tests retained. Joint profile measurability and clock Tonelli are derived, not assumed. Equal clocks removed only under ordinary real time volume. Physical associated-integral/every-fixed-boundary identification, marginal/RN transport, Case3/fullP9.3/P9.7/Section6 remain.",
+  "sources": [
+    {
+      "source": "tmp/C1271NativeIncidenceFiberReadback.lean",
+      "target": "Boltzmann/HardSphere/NativeIncidenceFiberReadback.lean",
+      "source_sha256": "d1c69b82e763bb9cedc2a3f30aa8898e09a0a2a2da44550a1531196a37835ee2",
+      "sha256": "1b3fc5fd3db26f3a7bcf87abaf4907ab6843b598d4fb38e8131d84059c1e9cd8",
+      "lines": 78,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeIncidenceFiberReadback.height_fiber_readbacks"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1271NativeIncidenceFiberReadback.lean",
+        "source_sha256": "d1c69b82e763bb9cedc2a3f30aa8898e09a0a2a2da44550a1531196a37835ee2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1271NativeIncidenceFiberReadback.olean",
+          "tmp/C1271NativeIncidenceFiberReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.279,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c691-native-fixed-fiber-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1272ActualCrossBottomIncidenceFiber.lean",
+      "target": "Boltzmann/Molecule/Definition93ActualCrossBottomIncidenceFiber.lean",
+      "source_sha256": "60b18b2f1661fcee003b5efdcff2716188808f840acdd3941a56d9f6593207f1",
+      "sha256": "cde12406fd1d1474e67978684b917fc3990d53b6a4e32dedf5a9d4bad78177e8",
+      "lines": 89,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualCrossBottomIncidenceFiber.forwardJoint_prescribed_anchor_readbacks"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1272ActualCrossBottomIncidenceFiber.lean",
+        "source_sha256": "60b18b2f1661fcee003b5efdcff2716188808f840acdd3941a56d9f6593207f1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1272ActualCrossBottomIncidenceFiber.olean",
+          "tmp/C1272ActualCrossBottomIncidenceFiber.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.547,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c691-native-fixed-fiber-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1273SecondForwardNativeProfileIncidence.lean",
+      "target": "Boltzmann/Molecule/Definition93SecondForwardNativeProfileIncidence.lean",
+      "source_sha256": "86fa6a4a27964931b0079985c6ef0469d6a361dc2aadc3aaf56855609b213526",
+      "sha256": "062c7fd0f500ccffa7a52bc857f070b647799432b2a94c4b7baa45d58ac93940",
+      "lines": 298,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SecondForwardNativeProfileIncidence.lintegral_angular_profile_eq_incidence"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.SecondForwardNativeProfileIncidence.normal_shared_anchor_readback",
+          "Boltzmann.Molecule.SecondForwardNativeProfileIncidence.measurable_incidence_test",
+          "Boltzmann.Molecule.SecondForwardNativeProfileIncidence.lintegral_measurable_profile_eq_incidence"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1273SecondForwardNativeProfileIncidence.lean",
+        "source_sha256": "86fa6a4a27964931b0079985c6ef0469d6a361dc2aadc3aaf56855609b213526",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1273SecondForwardNativeProfileIncidence.olean",
+          "tmp/C1273SecondForwardNativeProfileIncidence.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.969,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c691-native-two-joint-abstract-profile-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1274OriginalCrossBottomIncidenceFixedReadback.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossBottomIncidenceFixedReadback.lean",
+      "source_sha256": "8f61e008f199b2b0a20f8863a41498f1e7fd595b06d2d9cf06ac5cfb51bc9080",
+      "sha256": "512e30b6c4c63b491515be30498a619e6ca2b9730c1fb2d3338912e3a165d1c8",
+      "lines": 105,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossBottomIncidenceFixedReadback.terminalPairDecoder_incidence_fixed_readbacks"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1274OriginalCrossBottomIncidenceFixedReadback.lean",
+        "source_sha256": "8f61e008f199b2b0a20f8863a41498f1e7fd595b06d2d9cf06ac5cfb51bc9080",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1274OriginalCrossBottomIncidenceFixedReadback.olean",
+          "tmp/C1274OriginalCrossBottomIncidenceFixedReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 27.453,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c691-native-fixed-reader-budget-retry/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1275CrossBottomNativeClockOrder.lean",
+      "target": "Boltzmann/Molecule/Definition93CrossBottomNativeClockOrder.lean",
+      "source_sha256": "44a548c2ceee899f8889b5746cd3db7fd13d564dbe3936e7d30941875f378300",
+      "sha256": "813d3db6225ee9e662cf3eab0fe90b8bdb108585b2537a2767bb678484bfb844",
+      "lines": 139,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.CrossBottomNativeClockOrder.lintegral_velocity_clock_eq_clock_velocity"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.CrossBottomNativeClockOrder.measurable_first_profile",
+          "Boltzmann.Molecule.CrossBottomNativeClockOrder.measurable_forward_joint"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1275CrossBottomNativeClockOrder.lean",
+        "source_sha256": "44a548c2ceee899f8889b5746cd3db7fd13d564dbe3936e7d30941875f378300",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1275CrossBottomNativeClockOrder.olean",
+          "tmp/C1275CrossBottomNativeClockOrder.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.953,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c691-native-clock-order-first/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1276OriginalCrossBottomIncidenceSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossBottomIncidenceSource.lean",
+      "source_sha256": "83ce06c4c9596192ba78c1157ec055ff67816d4eba49064d66305b5550dc40d6",
+      "sha256": "f11f05e5545093fd0996fd22791ac9e7881cbae3fe432f0a724b3e77542f5ab2",
+      "lines": 116,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossBottomIncidenceSource.normalized_lintegral_joint_eq_native_incidence"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1276OriginalCrossBottomIncidenceSource.lean",
+        "source_sha256": "83ce06c4c9596192ba78c1157ec055ff67816d4eba49064d66305b5550dc40d6",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1276OriginalCrossBottomIncidenceSource.olean",
+          "tmp/C1276OriginalCrossBottomIncidenceSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.439,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c691-native-two-joint-abstract-profile-retry/results.json"
+      }
+    }
+  ]
+}
