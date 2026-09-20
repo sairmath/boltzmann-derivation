@@ -19472,7 +19472,12 @@ the explicit actual finite collision sets and coordinate-matched initials.
 This is covariance for the constructed finite-replay rule, not original
 associated-integral (5.15) or Footnote-6 closure. The
 [English worker ledger](WORKER_SECTION3_5_STATUS.md#checkpoint-8-genuine-replay-rule-certificate-covariance)
-records source pages, strict hashes and the remaining frontier. Full gate pending.
+records source pages, strict hashes and the remaining frontier. Frozen proof
+commit 6a6cdd7b2daa80952f98436e9d10e188cd4de8f9 passed all ten stages:
+11660 jobs, 3004 modules, 19741 public axiom reports and 21894 blueprint
+declarations. The source ledger includes the complete receipt and a compact
+current review snapshot. Cumulative additions are 429 declarations in
+63 new production modules, without a chapter-level closure claim.
 
 ## Sections 3--5 closure worker: total causal replay and literal root phases
 

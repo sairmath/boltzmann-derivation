@@ -1,5 +1,36 @@
 # Sections 3--5 closure worker
 
+## Latest reviewed state
+
+The eight checkpoints add 429 registered declarations and 63 production
+modules relative to 58ecabfc8dd1181c59c352bb4404298554ffebc1. The final
+proof freeze is 6a6cdd7b2daa80952f98436e9d10e188cd4de8f9. All ten
+verification stages passed; all new declarations have individual strict
+receipts and use only the standard three axioms. Author and committer
+are ianlovecode. This is substantial progress, NOT closure of Chapters 3--5.
+
+- Chapter 3: actual finite-history replay, completed-prefix identification,
+  the total causal Boolean, full history-coordinate covariance and actual
+  finite-certificate covariance are proved. The literal Footnote-6 relative
+  geometric carrier and its converse identification remain separate.
+- Chapter 4: the original-domain AE (4.7)/(4.8) comparison is proved for
+  the particle-cap interpretation with explicit actual E/T realizations.
+  E-only (4.9) uses original support (1.7). The atom-versus-particle cap
+  notation conflict and Alexander/Liouville external boundaries remain
+  recorded; these are not silently repaired by changing the theorem.
+- Chapter 5: native cut/glue classes, actual input factors, nonconstant
+  allocation sums and particular transports from PRINTED (5.15) are
+  proved on their stated original or explicitly qualified carriers.
+  Original weighted (5.61)/(5.88), physical operator (5.12)--(5.15),
+  Lemma 5.9 on its prescribed dynamics, and supported subsystem
+  composition remain open. The endpoint-carrier issue is a source
+  interpretation obligation, not a claimed refutation of the paper.
+
+Review the entry audit before reusing the baseline arbitrary-data (5.15)
+interface. Its stronger premise was not proved by deleting root/order
+fields. The new route keeps actual component permutations and original
+factorials; it never assumes orbit constancy.
+
 ## Assignment and source boundary
 
 The source branch is `milestone/section11-toy-algorithms`, frozen at
@@ -826,7 +857,15 @@ checked source. SHA256 receipts:
 - Audit: 0cb7034f5322feacfad6e2525c3b7707c59c9b8d3f1bb8f1bcdb8068246a5703.
 - Log: f2e18053207851b50747c97fe30f0c6d811da1c69fb941281970faf70c4733c1.
 
-The frozen complete ten-stage verification is pending. The final live
+Frozen proof commit 6a6cdd7b2daa80952f98436e9d10e188cd4de8f9 PASSED
+all ten stages: session 97386, exit zero, explicitly reaped. Counts:
+11660 build jobs, 3004 modules, 3005 trust-scanned files, 6321 internal
+edges, 19741 public axiom reports and 21894 blueprint declarations.
+English checks covered 24 files; links covered 41 files / 557 local links.
+The absent Examples target was explicitly skipped. Full gate log SHA256:
+0d7ff00da2c32baaba0d4ee08d721df0721468be8a140ef570763d6cd24b5384.
+
+The final live
 quota check before this freeze reported 94 percent weekly used. No new
 proof slice is being opened; the user's five-percent remaining stop rule
 is retained. No chapter-level completion is claimed.
