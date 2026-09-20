@@ -1,5 +1,43 @@
 # CC handoff: Boltzmann formalization
 
+## C672: Actual whole33A geometry from the original cut (2026-09-20)
+
+C671 completed and actually pushed a34074242babc080ae9cd5a320befc8eec512657,
+tree 723b44ab9d6e7f164bd7c4d90823f497378bf706. Build57.040s/all8strict129.670s and unchanged
+full105.672s all actual0; root/independent final QA,
+safe MAIN FF/sairmath ordinary push/exact readback passed.
+Full log a07d38c551e46493b34ec9003f5f6058e71958da2d561350acafc1fe3b9cbbef.
+The [source map](ACTUAL_THIRTY_THREE_A_GEOMETRY_C672.md) follows actual
+Definition8.11/Figure15, printed71, and complete P9.3(1), printed78--79.
+Four modules664lines5public10private derive a unique ORIGINAL bond from
+actual whole33A, exact edgeCount=7+emptyEndEdges.card, genuine presentations
+anchoring the original fixed ports, and an actual parent-child ordered
+presentation family with literal Fin2 bond slots. All original labels,
+fixed flags and sides remain unchanged. The unique-bond proof uses the
+actual auxiliary degree3-to2 cut, parent acyclicity, and the injective
+O-top serial partner; it does not assume seven edges, noEmpty, NoTwo,
+a prescribed fixed carrier or a source law. Exact empty-edge counting
+then proves seven edges IFF no empty edges under the actual geometry;
+seven edges alone is never used to infer noEmpty or uniqueBond.
+Whole33 and native arities construct the actual complete fixed carrier;
+whole33A orders the two atoms by their original bond. Simultaneous serial
+swaps only choose genuine presentations, not new molecules or fixed sides.
+All four CURRENT-hash scratch strict checks completed actual0; complete
+root/independent source/API reviews passed. The sole failed edge-count
+attempt had one redundant non-definitional change; removing it changed
+neither statement nor proof premises.
+Production67011 completed actual0: build54.23s and all6 actual-path
+strict checks124.6s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAeac26328619f4714f7de08af9360ab19d3a80e21ed65da98ff478fa6377a1d08.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](ACTUAL_THIRTY_THREE_A_GEOMETRY_C672_SHA256.txt) and
+[transport](ACTUAL_THIRTY_THREE_A_GEOMETRY_C672_TRANSPORT.json) pin sources.
+Finite dispatch into existing native analytic estimates remains separate,
+as do physical test/Delta correspondence, ambient essential-input traces,
+fullP9.3/P9.7 and Section6. No independent-first-eight closure claimed.
+External ownership and protected MAIN work-split remain unchanged.
+
 ## C671: Original boundary density and orientation reductions (2026-09-20)
 
 C670 completed and actually pushed df994b570b77c22f0f1ad4279620d3aef22a8f75,
