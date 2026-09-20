@@ -1,5 +1,44 @@
 # Statement review and freeze ledger
 
+## C654: Original mixed-fixed either-case logarithmic and signed RN gains (2026-09-19)
+
+C653 completed and actually pushedba926a1fb2ef0e333578de9e1c59e6c68f19c2f5,
+tree589ff4cf3412fac51f2a215011e0c324e0ba9e21. Production build224.098s/
+all8strict427.359s; unchanged final
+186.03s, allactual0/allQA/safeMAINFF/push/readback.
+Full logcff79554ad2e84f0adb0b3a1ee545698bcbb4cb5254960720b68bf9d0239313d.
+The [source map](OUTGOING_O_MIXED_EITHER_RN_GAINS_C654.md) translates
+P9.3(1), printed78--79, using Definition7.3's original source.
+Original outgoing F.top(slot)=G.bottom0, G=O, fixed F.bottom0/G.top1:
+either distinct original layers or literal9.22 yields a common-threshold
+bounded-test estimate of the independent original slice, with C logarithmic
+power (d+1)*max(0,Cstar)+3 and O power (d+1)*max(0,Cstar)+2.
+Both C slots/legal O slot1 and the original normalization are retained.
+Original Q L1 and endpoint speeds are derived, not additional premises.
+The original normalization times the difference of the two original
+nonnegative weighted marginal RN derivatives is measurable, equals the
+normalized signed original slice AE for the
+native ALL-fixed volume, and obeys the matching essential-supremum bound.
+Inner Q L1 and both outer nonnegative profile L1 conditions are proved
+before signed subtraction. No target finiteness/global outer-volume L1,
+ambient-AE restriction or every-physical-fiber identification is assumed.
+Four modules1258lines4public0private, all current scratch strict and
+root/independent full source reviews PASS; exact import/status promotion.
+Initial production17887 passed build118.565s/all6strict195.764s; initial
+full24500 failed actual1/28.221s at layer audit. Four new consumers moved
+to Estimates, preserving all statements/proofs and remapping two RN imports.
+Original receipts retained; the following gates use corrected production paths.
+Production86532 completed actual0: build86.696s and all6 actual-path
+strict checks221.631s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAc96b61e513dce34239030067014aa65bf303522317432a461cb7d85a11741a1c.
+Unchanged stable full and final QA remain required before checkpoint.
+[Freeze](OUTGOING_O_MIXED_EITHER_RN_GAINS_C654_SHA256.txt) and
+[transport](OUTGOING_O_MIXED_EITHER_RN_GAINS_C654_TRANSPORT.json) pin sources.
+Other original fixed orientations, physical tests/events, ambient essential
+trace bridges, unrestricted Delta and fullP9.3/P9.7/Section6 remain separate.
+No independent first-eight closure; external ownership/protected main unchanged.
+
 ## C653: Original mixed-fixed signed slice and local gains (2026-09-19)
 
 C652 completed and actually pushed1cffa680f306e5cff628651001f7e4284e0e5e50,
