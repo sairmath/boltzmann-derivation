@@ -508,5 +508,12 @@ Independent full review of the replay-covariance proof and its direct
 gate-naturality dependency passed. Standalone integration PASSED: session
 57623, exit zero, 11636 jobs. Integration log SHA256:
 cf8bd5bcc5ca912b61a0e3cce48c9421013d43adf58018c74585a0b882f398dc.
-The frozen full ten-stage gate remains pending for this checkpoint.
+The complete ten-stage gate PASSED on frozen proof commit
+3c29f913b6f62106a43a581a02ae243a5f1fb954: session 87150, exit zero.
+Counts: 11636 build jobs, 2980 modules, 2981 trust-scanned files, 6267
+internal import edges, 19632 public axiom reports and 21785 blueprint
+declarations. English checks covered 24 documents; links covered 32 files
+and 554 local links. The absent Examples target was explicitly skipped.
+Full log SHA256: 0c434f38e501acd78347d210946a72cdba836e5f813bd635c4ea1e91bcdc7dee.
+Only the two documentation receipts change after this frozen gate.
 No chapter-closure claim is made.

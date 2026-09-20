@@ -19477,7 +19477,10 @@ proved covariant under coherent source isomorphisms, without Penrose or
 flow covariance assumptions. Full weighted (5.61)/(5.88) and the actual
 prescribed-flow composition remain open. The separately recorded endpoint
 audit distinguishes a current formal-carrier obstruction from a claim
-against the paper. Strict proofs pass; the full gate is pending.
+against the paper. Frozen proof commit 3c29f913b6f62106a43a581a02ae243a5f1fb954
+passed all ten gate stages: 11636 jobs, 2980 modules, 19632 public axiom
+reports and 21785 blueprint declarations. The worker ledger records the
+exact log hash and remaining source boundaries.
 
 ## Sections 3--5 closure worker: actual AE comparison and physical factors
 
