@@ -41569,6 +41569,44 @@ Not mapped in this entry: Proposition 12.3 and Definition 12.4 (see the next
 entry), Proposition 12.5, Lemma 12.6, Lemma 8.5's deletion half, Definition
 8.1(1) with its replacement bond (decision D1 of the work plan).
 
+## CYCLE 351: equations (5.59)-(5.61) in the constructed endpoint, with no Penrose premise (2026-09-19)
+
+Locked source: Part 2 of the proof of Proposition 5.16, equations
+(5.58)-(5.61), printed pages 52-53; Definition 5.7(2b)-(2c) and equations
+(5.14)-(5.15), printed page 41.
+
+The reduction of CYCLE 350 left one identity: the ambient (5.42) weight at
+`z_Q` is the product of the realized component weights at the restrictions of
+`z_Q`. Equation (5.60) factors that weight over the canonical components of
+the ambient representative, and the reconstruction of the independent
+right-hand side already carries a Definition-3.3 isomorphism from each
+canonical component onto the realized representative occupying its slot.
+
+This cycle transports (5.60) along those isomorphisms. The evaluation points
+correspond: the retained component is read on its own root labels, and each
+single component at `z_r`, where `r` is the ambient label of its root. Each
+transport consumes one instance of (5.15) for the underlying molecule-data
+isomorphism, which is exactly where the root renaming of (5.62)-(5.63)
+enters.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Component transports | `Definition514Equation561PermutationRobustExactFComponentReconstruction.retainedDataIso`, `.singleDataIso` | The reconstruction's own isomorphisms, read as marked data isomorphisms. |
+| Corresponding points | `.retained_root_agreement`, `.single_root_agreement` | The retained component reads `z` on its own root labels; each single component reads `z_r` at the ambient label of its root. |
+| The single identity, proved | `definition514Equation561RealizedWeightFactorization_ofEquation560` | Equation (5.60) transported onto the realized components. |
+| The (5.61) premise, proved | `definition514Equation561ConstructedAmbientPenroseCompatibilityAtRoot_ofEquation560` | No pointwise Penrose premise remains. |
+| (5.59)-(5.60) in the endpoint | `definition514Equation561ConstructedAmbientMarkedOrbitAverage_eq_ofEquation560` | The ambient Remark-5.13 average at `z_Q` is the product of the component averages at the restrictions of `z_Q`. |
+
+The remaining inputs are the paper's own: the Definition-5.7(2b) certificate
+behind (5.59)-(5.60), the integrability of the component integrands, and
+equation (5.15).
+
+The production source has 345 lines / 19,805 bytes, SHA256
+`0956d972cc8d16bad66e1c01c282c8cbf2992db05febf533a41e7ede44732c0a`, with 7
+registered public declarations. The (5.61) summation over classes, the
+(5.62)-(5.63) evaluation of `f^A` and `E_H`, and every (5.88) result are not
+supplied.
+
 ## CYCLE 350: the pointwise equation-(5.61) premise, reduced to one factorization identity (2026-09-19)
 
 Locked source: Part 2 of the proof of Proposition 5.16, equations
