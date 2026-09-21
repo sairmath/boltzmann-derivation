@@ -1,5 +1,86 @@
 # Paper-to-Lean crosswalk
 
+## C728: Original closed-gap convention and signed profile limits
+
+C727 actually pushed 7c6d59ad9206e42222f1403127e1a0b4ac124969, tree 71e1a767efe7ef5b186ac014e62a51c63636011e.
+Its production build completed actual0/88.179s and
+all5 actual-path strict checks completed actual0/125.668s.
+The unchanged full verification completed actual0/126.513s,
+with log SHA256 6a561004963774c292883717f49d1ee47e8985b7e1818f057bc23b8196e6b5e5.
+The actual pushed receipt is `tmp/c727-finalization.json`,
+SHA256 04d720c934945357eb5696ef3291489701878a91dfe1ffd5bb0d33a0e89ddfd0.
+These historical C727 results are not C728 production evidence.
+
+C728 retains the literal non-strict clock and distinct incident-edge
+velocity lower bounds of printed (9.23), at the existing canonical
+RawIncidence.upsilon d specialization. It proves the missing exact
+convention bridge rather than identifying strict and closed events.
+
+C1461 defines that original all-edge/signed-time closed cell and proves
+closedness, Borel measurability, strict-cell inclusion and a frontier
+inclusion into the same positive gap levels. Away from those levels,
+closed separation implies strict separation. C727 actual two-contact
+joint nullity then proves AE equality of the strict and closed indicators
+for ANY SAME signed test. This equality needs no test measurability or
+integrability, no finite total source and no supplied nullity premise.
+The private strictness helper stays private and unregistered.
+
+C1462 transports the entire closed-cell frontier through the unchanged
+native nonfull homeomorphism. The exact target is the mapped scheduled
+joint source, not independent volume over original fixed coordinates.
+Its complement has the same frontier. The existing signed compact
+null-frontier profile theorem gives BOTH cell and complement limits
+for the SAME continuous compact signed Q and the original nonnegative
+compact unit-mass profiles. The common real scale, full unnormalized
+flux product, ordinary star/time--ALL-fixed approximating volume and
+actual target measure remain unchanged. L1 is derived in providers.
+
+Both source conclusions retain original well-formed data, distinct
+exhaustive C-atoms, a genuine ParentVia unique bond, no-empty edges,
+supplied presentations/schedule, positive dimension and epsilon.
+Fixed labels remain joint variables. Canonical exponent specialization
+is explicit; this is not the free-upsilon quantitative estimate.
+No every-fixed-fiber law, ambient AE restriction, arbitrary Borel-test
+profile convergence, physical algorithm, native singular cut, unrestricted
+Delta or full P9.3/Section6 closure is claimed. External ownership remains.
+
+2 new modules / 267 production lines / 7 public /
+1 private; 12 intended paths, with NO old-source edits.
+Counts: 4718 imports / 31787 blueprint / 29635 audit.
+[C728 source map](ORIGINAL_CLOSED_GAP_PROFILE_C728.md) records exact source and receipt hashes.
+
+Production67053 completed actual0: build63.072s and all4 actual-path
+strict checks102.694s, with trust0/warningAsError/autoImplicitfalse flags.
+Both source logs plus umbrella are empty; all29635 audited declarations
+are unique and standard-only. Seven public registrations occur once,
+including cell; private mem_strict_of_away remains excluded. Root and
+independent exact receipt QA PASS.
+Strict-results SHA256 f6cd3b8542b96191deb7d64c7ef6df36eadc68e1249629d42ac61430920a08f5.
+Only five evidence/resumption documents change; both sources, eight named
+headers (one public def/six public theorems/one private theorem), empty
+contexts, registries, current metadata and historical proofs/freezes
+remain unchanged.
+The literal printed non-strict clock and ALL distinct-incident velocity
+cell is closed/Borel. Its frontier is contained in actual positive gap
+equality levels. The SAME arbitrary real test has AE-equal strict/closed
+indicators under the ACTUAL original scheduled joint source, without a
+test-measurability/L1 premise or ambient-AE restriction.
+At epsilon^RawIncidence.upsilon d with epsilon>0, genuine source-null
+frontier and exact native nonfull homeomorphism give BOTH literal closed
+cell and complement signed compact common-profile limits. Original signed
+clocks, flux, volume and nonnegative compact unit-mass profiles are unchanged;
+source/positive-scale L1 is derived, not assumed. This is a joint-carrier
+result, not an every-prescribed-fixed-fiber claim.
+No arbitrary Borel convergence, finite-total-source premise, supplied
+boundary nullity, algorithmic selection/history, unrestricted Delta,
+native cut/composition, full P9.3/P9.7/Section6 or external algorithmic
+result is claimed. Later drafts remain excluded.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C728 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C727: Original joint gap frontier and signed profile limits
 
 C726 actually pushed e0b4a88bdf4c97a33a89d2e4fd32c7a742f3393d, tree b4b7ddbc53e8cf4c8233e5d64196100148929b90.

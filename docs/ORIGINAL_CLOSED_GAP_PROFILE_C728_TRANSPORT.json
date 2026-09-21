@@ -1,0 +1,172 @@
+{
+  "base": "7c6d59ad9206e42222f1403127e1a0b4ac124969",
+  "branch": "proof/original-closed-gap-profile-c728",
+  "base_finalization": "tmp/c727-finalization.json",
+  "base_finalization_sha256": "04d720c934945357eb5696ef3291489701878a91dfe1ffd5bb0d33a0e89ddfd0",
+  "inventory": {
+    "modules": 2,
+    "publics": 7,
+    "privates": 1,
+    "lines": 267,
+    "intended_paths": 12,
+    "imports": 4718,
+    "blueprint": 31787,
+    "audit": 29635
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1461OriginalClosedNondegenerateCell.lean",
+      "target": "Boltzmann/Molecule/OriginalClosedNondegenerateCell.lean",
+      "source_sha256": "d0d5e2d550ee93e7a6cefb8bf39c55a781f8c79218eeeee8bc6ff2513f725804",
+      "sha256": "da73a8d2fef0e295e97c6909070790f4755bf6518128bd6413369579ce705a05",
+      "lines": 146,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalClosedNondegenerateCell.cell",
+          "Boltzmann.Molecule.OriginalClosedNondegenerateCell.isClosed_cell",
+          "Boltzmann.Molecule.OriginalClosedNondegenerateCell.measurableSet_cell",
+          "Boltzmann.Molecule.OriginalClosedNondegenerateCell.strict_cell_subset",
+          "Boltzmann.Molecule.OriginalClosedNondegenerateCell.frontier_cell_subset_gap_levels",
+          "Boltzmann.Molecule.OriginalClosedNondegenerateCell.indicator_strict_ae_eq_closed"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalClosedNondegenerateCell.mem_strict_of_away"
+        ]
+      },
+      "signature_sha256": [
+        "88fee25e7f28abbd3424712c89f70c4c7c75fc399cf53a05c15d7f32dcbba92d",
+        "b3bf67aaece74a821e993f4f94626dd8d10f6658c9cbefd79fb25d0be9eb18ca",
+        "a582b9492fb8567c1ad4d12fe2490f099b37cbde88d54ce82e20280f1ee16825",
+        "b8013ec8254a3f453d8ca1d8a4192d5d6e1ac74d3e0375d9e8b959daee3014db",
+        "38a6dab88b8c79bbebf3e25098703bfe6e00bf73135a12d5bff096aabf28fd1d",
+        "92a7f19221baaa5259d10a31a01c947c319454bdc0262b6e052f87bea325ce33"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalClosedNondegenerateCell.cell",
+          "kind": "def",
+          "private": false,
+          "sha256": "88fee25e7f28abbd3424712c89f70c4c7c75fc399cf53a05c15d7f32dcbba92d"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalClosedNondegenerateCell.isClosed_cell",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "b3bf67aaece74a821e993f4f94626dd8d10f6658c9cbefd79fb25d0be9eb18ca"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalClosedNondegenerateCell.measurableSet_cell",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "a582b9492fb8567c1ad4d12fe2490f099b37cbde88d54ce82e20280f1ee16825"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalClosedNondegenerateCell.strict_cell_subset",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "b8013ec8254a3f453d8ca1d8a4192d5d6e1ac74d3e0375d9e8b959daee3014db"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalClosedNondegenerateCell.frontier_cell_subset_gap_levels",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "38a6dab88b8c79bbebf3e25098703bfe6e00bf73135a12d5bff096aabf28fd1d"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalClosedNondegenerateCell.indicator_strict_ae_eq_closed",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "92a7f19221baaa5259d10a31a01c947c319454bdc0262b6e052f87bea325ce33"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalClosedNondegenerateCell.mem_strict_of_away",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "5456a3e3f43226ddfaf652fecfd99f925a650a93745856708797d10778bded15"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1461OriginalClosedNondegenerateCell.lean",
+        "source_sha256": "d0d5e2d550ee93e7a6cefb8bf39c55a781f8c79218eeeee8bc6ff2513f725804",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1461OriginalClosedNondegenerateCell.olean",
+          "tmp/C1461OriginalClosedNondegenerateCell.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.073,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c728-original-closed-gap-profile-strict-retry1/results.json",
+        "receipt_sha256": "afaa811bbb9090a4def526613d04f32f4568fed02b778fff3312167ada82ae79",
+        "log_path": "tmp/c728-original-closed-gap-profile-strict-retry1/C1461OriginalClosedNondegenerateCell.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1462OriginalClosedNondegenerateProfileLimit.lean",
+      "target": "Boltzmann/Molecule/OriginalClosedNondegenerateProfileLimit.lean",
+      "source_sha256": "6eba863377dc7e0f774193f40ed587fedd3a6ed60f3be12a21c84db5a6a1de06",
+      "sha256": "9fcae5d6c89d34f576db18194ec8969c1a6add4adfd6ac84bb4b5039b561aab1",
+      "lines": 121,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalClosedNondegenerateProfileLimit.tendsto_compact_cell_and_complement"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "0e55ef4e3f7c31611fbfca18b70d60531ee39695de87a7a300aacb04ead03c8f"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalClosedNondegenerateProfileLimit.tendsto_compact_cell_and_complement",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "0e55ef4e3f7c31611fbfca18b70d60531ee39695de87a7a300aacb04ead03c8f"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1462OriginalClosedNondegenerateProfileLimit.lean",
+        "source_sha256": "6eba863377dc7e0f774193f40ed587fedd3a6ed60f3be12a21c84db5a6a1de06",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1462OriginalClosedNondegenerateProfileLimit.olean",
+          "tmp/C1462OriginalClosedNondegenerateProfileLimit.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.825,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c728-original-closed-gap-profile-strict-retry1/results.json",
+        "receipt_sha256": "afaa811bbb9090a4def526613d04f32f4568fed02b778fff3312167ada82ae79",
+        "log_path": "tmp/c728-original-closed-gap-profile-strict-retry1/C1462OriginalClosedNondegenerateProfileLimit.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.OriginalClosedNondegenerateCell.cell",
+    "Boltzmann.Molecule.OriginalClosedNondegenerateCell.isClosed_cell",
+    "Boltzmann.Molecule.OriginalClosedNondegenerateCell.measurableSet_cell",
+    "Boltzmann.Molecule.OriginalClosedNondegenerateCell.strict_cell_subset",
+    "Boltzmann.Molecule.OriginalClosedNondegenerateCell.frontier_cell_subset_gap_levels",
+    "Boltzmann.Molecule.OriginalClosedNondegenerateCell.indicator_strict_ae_eq_closed",
+    "Boltzmann.Molecule.OriginalClosedNondegenerateProfileLimit.tendsto_compact_cell_and_complement"
+  ],
+  "transform": "Two exact import/status-only Molecule promotions preserve original namespaces, seven public headers (one direct-term definition/six theorems), one private theorem header, empty shared contexts and one current-hash own-label successful strict row per source. C1461 defines the literal closed clock/ALL distinct incident-edge velocity lower bounds on the original all-edge/signed-clock carrier at epsilon^RawIncidence.upsilon d. It proves closedness, Borel measurability, strict-cell inclusion and topological frontier containment in the same literal gap-level union. The proved actual two-contact joint nullity gives strict/closed indicator AE equality for an arbitrary SAME signed real test, without measurability or L1 assumptions on that test. No ambient-volume AE restriction or conditional fixed-fiber conclusion is used. C1462 derives the closed-cell frontier nullity at the positive canonical radius, transports the WHOLE frontier through the exact nonfull homeomorphism to the actual mapped star/time--ALL-fixed source, and applies the existing signed compact null-frontier profile theorem to BOTH the closed branch and its complement. Signed continuous compact Q, nonnegative compact unit-mass profiles, a single common real scale atTop, original unnormalized flux product and ordinary approximating joint volume remain unchanged. Well-formed two exhaustive distinct C-atoms, genuine ParentVia unique bond, no-empty edges, supplied presentations/schedule, positive dimension and epsilon remain explicit for the actual-source results. This is the canonical-upsilon closed convention of printed (9.23), not an all-upsilon upgrade. No finite-source, source-L1, supplied-nullity or source-law premise is added; no arbitrary Borel profile convergence, ambient-essential-norm trace, algorithmic selection, native singular cutting/composition, every-fixed physical law, unrestricted Delta or full P9.3/Section6 closure follows. Only C1461/C1462 are included, with all old sources, historical freezes, and external ownership unchanged."
+}
