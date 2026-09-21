@@ -109,7 +109,7 @@ private theorem output_no_empty
   exact whole (generalCutOutputEdgeEquiv data wellFormed selection side edge).val
     ((generalCutOutputEdgeEquiv_edgeForm data wellFormed selection side edge).trans empty)
 
-private theorem single_atom_bottom_shape
+theorem single_atom_bottom_shape
     {M : RawIncidence} (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
     (atom : M.Atom) (onlyAtom : ∀ other : M.Atom, other = atom)
     (noEmpty : ∀ edge : M.Edge, M.edgeForm edge ≠ .emptyEnd)

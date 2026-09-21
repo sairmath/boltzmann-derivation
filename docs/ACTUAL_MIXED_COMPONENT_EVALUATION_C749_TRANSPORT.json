@@ -1,0 +1,530 @@
+{
+  "base": "5e77197f02e56d51453a1b4ebfd300b674210c0c",
+  "branch": "proof/actual-mixed-component-evaluation-c749",
+  "base_finalization": "tmp/c748-finalization.json",
+  "base_finalization_sha256": "09d8db08b0139bde649a9316fccc24744ed783560445960cc58d819324806aa3",
+  "inventory": {
+    "modules": 5,
+    "publics": 5,
+    "privates": 1,
+    "lines": 810,
+    "visibility_updates": 1,
+    "exposed_publics": 1,
+    "registry_additions": 6,
+    "preserved_existing_publics": 4,
+    "touched_modules": 6,
+    "touched_publics": 10,
+    "touched_privates": 4,
+    "touched_lines": 1091,
+    "intended_paths": 16,
+    "imports": 4836,
+    "blueprint": 31956,
+    "audit": 29804,
+    "internal_edges": 10384
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1576ActualMixedOFixedSharpProfilePairing.lean",
+      "target": "Boltzmann/Molecule/ActualMixedOFixedSharpProfilePairing.lean",
+      "source_sha256": "82b35cf61dfe274aa49084827b2528519195732faccbd496db7aa0c214471d26",
+      "sha256": "6e14003600b7ea52156b5e16dcbd8e1116a00b0ffbd8460906d63a793e5028c0",
+      "lines": 332,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing.measurable_integrable_and_tendsto_sharp_profile_pairing"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing.raw_time_frontier_eq_zero"
+        ]
+      },
+      "signature_sha256": [
+        "86f116c97b7c4d244d71fe0f8508d8cdfa06cbcdd92c802dddbd4955b4c66393"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing.measurable_integrable_and_tendsto_sharp_profile_pairing",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "86f116c97b7c4d244d71fe0f8508d8cdfa06cbcdd92c802dddbd4955b4c66393"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing.raw_time_frontier_eq_zero",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "6774207da80dc665370629647cf2cf46b67792db66c2da601f2a0a80377bb752"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1576ActualMixedOFixedSharpProfilePairing.lean",
+        "source_sha256": "82b35cf61dfe274aa49084827b2528519195732faccbd496db7aa0c214471d26",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1576ActualMixedOFixedSharpProfilePairing.olean",
+          "tmp/C1576ActualMixedOFixedSharpProfilePairing.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 9.472,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-actual-mixed-fixed-sharp-profile-pairing-strict-retry1/results.json",
+        "receipt_sha256": "f0d24455e8a35a4ee91686071265c7bbf5a0b5c03c764711f018bd16f24ee20e",
+        "log_path": "tmp/c777-actual-mixed-fixed-sharp-profile-pairing-strict-retry1/C1576ActualMixedOFixedSharpProfilePairing.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1577ActualSingleAtomComponentBottomShape.lean",
+      "target": "Boltzmann/Molecule/ActualSingleAtomComponentBottomShape.lean",
+      "source_sha256": "2adb7671cec8d66fe4d93c5b300964544386e9a397a1a519b8d25bb677007092",
+      "sha256": "58ace3dff32fd0f6f8522268f066481782c180d796d418a8baf532fc5c7ff908",
+      "lines": 81,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualSingleAtomComponentBottomShape.canonical_singleton_bottom_shape"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "616d1e4f60f34e59af76a98422b9fb46449e1bd478887c063db2f99ca398b219"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualSingleAtomComponentBottomShape.canonical_singleton_bottom_shape",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "616d1e4f60f34e59af76a98422b9fb46449e1bd478887c063db2f99ca398b219"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": {
+        "before": "SOURCE DEPENDENCY: OrientedTwoAtomCutCarriers.single_atom_bottom_shape is\ncurrently PRIVATE in its production provider. This draft requires ROOT's\nfuture exact visibility-only export of that SAME theorem. No export has\nbeen performed here, and no duplicate proof or replacement interface is\nintroduced. The candidate is not currently callable/verified production.\n",
+        "after": "SOURCE DEPENDENCY: OrientedTwoAtomCutCarriers.single_atom_bottom_shape is\nreused through its visibility-only public export in this checkpoint.\nIts original proof body and statement are unchanged. The other three\nprivate helpers in that provider remain private. This consumer derives\nits component hypotheses rather than supplying a replacement interface.\n",
+        "occurrences": 1
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1577ActualSingleAtomComponentBottomShape.lean",
+        "source_sha256": "2adb7671cec8d66fe4d93c5b300964544386e9a397a1a519b8d25bb677007092",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1577ActualSingleAtomComponentBottomShape.olean",
+          "tmp/C1577ActualSingleAtomComponentBottomShape.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 7.479,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c778-actual-mixed-component-consumers-strict/results.json",
+        "receipt_sha256": "2c97c18292bc28ca59260f100e0fdaf74d8b2d30834f2705806ed4aec7383ae6",
+        "log_path": "tmp/c778-actual-mixed-component-consumers-strict/C1577ActualSingleAtomComponentBottomShape.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1578ActualMixedSingleComponentPresentation.lean",
+      "target": "Boltzmann/Molecule/ActualMixedSingleComponentPresentation.lean",
+      "source_sha256": "811f01d57b2dd21b0906edb91560cbd11ddaf975dd92b4070c8eaf45024c0542",
+      "sha256": "69cce79ab71f25ce8a3d0e6d1ce5e94faaaf35f89f214c50230b691b4d1636a7",
+      "lines": 109,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualMixedSingleComponentPresentation.exists_original_mixed_family_and_carriers"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "8db84a4cf28d71e6fac4250bdb9b88881889b292030aa15cb970f71593e4245f"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualMixedSingleComponentPresentation.exists_original_mixed_family_and_carriers",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "8db84a4cf28d71e6fac4250bdb9b88881889b292030aa15cb970f71593e4245f"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": {
+        "before": "SOURCE DEPENDENCY: C1577 awaits ROOT's future visibility-only public export\nof the existing OrientedTwoAtomCutCarriers.single_atom_bottom_shape.\nThat export has not been performed here. This draft remains uncompiled\nuntil that dependency and the complete candidate are verified by ROOT.\n",
+        "after": "SOURCE DEPENDENCY: The canonical bottom-carrier theorem reuses the public\nOrientedTwoAtomCutCarriers.single_atom_bottom_shape, exported without\nchanging its original proof body or statement. No duplicate generic\nproof or additional component assumption is introduced here.\n",
+        "occurrences": 1
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1578ActualMixedSingleComponentPresentation.lean",
+        "source_sha256": "811f01d57b2dd21b0906edb91560cbd11ddaf975dd92b4070c8eaf45024c0542",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1578ActualMixedSingleComponentPresentation.olean",
+          "tmp/C1578ActualMixedSingleComponentPresentation.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 7.792,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c778-actual-mixed-component-consumers-strict/results.json",
+        "receipt_sha256": "2c97c18292bc28ca59260f100e0fdaf74d8b2d30834f2705806ed4aec7383ae6",
+        "log_path": "tmp/c778-actual-mixed-component-consumers-strict/C1578ActualMixedSingleComponentPresentation.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1579ActualMixedComponentSharpNorm.lean",
+      "target": "Boltzmann/Estimates/ActualMixedComponentSharpNorm.lean",
+      "source_sha256": "04599860484ab8710c363c40eb4209dd22d3ba4a0e98ec013c80c008d2fa1245",
+      "sha256": "75d4f102828528af8b1567b577e0456898d69fa533aa7c7c1b94d555c5a549b5",
+      "lines": 138,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualMixedComponentSharpNorm.exists_family_joint_law_and_sharp_norm"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "0509fdd3dd1b836bf654253c9738dbb3f3a26e540bd8e8e2c18100d398668d50"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualMixedComponentSharpNorm.exists_family_joint_law_and_sharp_norm",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "0509fdd3dd1b836bf654253c9738dbb3f3a26e540bd8e8e2c18100d398668d50"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 2000] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "0f4f7ba948a5cd4d86df62637ce96fe47368c88edaeb010e8280eac19c069615",
+      "dependency_prose_transform": {
+        "before": "SOURCE DEPENDENCY: C1578 uses C1577, which awaits ROOT's future exact\nvisibility-only export of OrientedTwoAtomCutCarriers.single_atom_bottom_shape.\nNo visibility edit is performed here; this dependent candidate is uncompiled.\n",
+        "after": "SOURCE DEPENDENCY: The presentation construction reuses the canonical\nbottom-carrier theorem and the visibility-only exported original\nOrientedTwoAtomCutCarriers.single_atom_bottom_shape, with unchanged proof.\n",
+        "occurrences": 1
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1579ActualMixedComponentSharpNorm.lean",
+        "source_sha256": "04599860484ab8710c363c40eb4209dd22d3ba4a0e98ec013c80c008d2fa1245",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1579ActualMixedComponentSharpNorm.olean",
+          "tmp/C1579ActualMixedComponentSharpNorm.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 8.051,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c778-actual-mixed-component-consumers-strict/results.json",
+        "receipt_sha256": "2c97c18292bc28ca59260f100e0fdaf74d8b2d30834f2705806ed4aec7383ae6",
+        "log_path": "tmp/c778-actual-mixed-component-consumers-strict/C1579ActualMixedComponentSharpNorm.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1580ActualMixedComponentSharpProfilePairing.lean",
+      "target": "Boltzmann/Molecule/ActualMixedComponentSharpProfilePairing.lean",
+      "source_sha256": "4dd5ebfb4359fe7543877ef9f273e4e3802e763469b110bb46e97628812fcad2",
+      "sha256": "b1864cce9e69a20c6bf1999272d46190b2d0b89dfb2daa5004ef032ff246dbd3",
+      "lines": 150,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualMixedComponentSharpProfilePairing.exists_family_sharp_profile_pairing"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "67b6eaabfd23eeae48beb333fbb2245afc6434e920246565f7f416befda9b498"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualMixedComponentSharpProfilePairing.exists_family_sharp_profile_pairing",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "67b6eaabfd23eeae48beb333fbb2245afc6434e920246565f7f416befda9b498"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": {
+        "before": "SOURCE DEPENDENCY: C1578 uses C1577, which awaits ROOT's future exact\nvisibility-only export of OrientedTwoAtomCutCarriers.single_atom_bottom_shape.\nNo visibility edit is performed here; this dependent candidate is uncompiled.\n",
+        "after": "SOURCE DEPENDENCY: The presentation construction reuses the canonical\nbottom-carrier theorem and the visibility-only exported original\nOrientedTwoAtomCutCarriers.single_atom_bottom_shape, with unchanged proof.\n",
+        "occurrences": 1
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1580ActualMixedComponentSharpProfilePairing.lean",
+        "source_sha256": "4dd5ebfb4359fe7543877ef9f273e4e3802e763469b110bb46e97628812fcad2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1580ActualMixedComponentSharpProfilePairing.olean",
+          "tmp/C1580ActualMixedComponentSharpProfilePairing.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 8.214,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c778-actual-mixed-component-consumers-strict/results.json",
+        "receipt_sha256": "2c97c18292bc28ca59260f100e0fdaf74d8b2d30834f2705806ed4aec7383ae6",
+        "log_path": "tmp/c778-actual-mixed-component-consumers-strict/C1580ActualMixedComponentSharpProfilePairing.log"
+      }
+    }
+  ],
+  "visibility_change": {
+    "kind": "visibility-only",
+    "source": "Boltzmann/Molecule/Definition93OrientedTwoAtomCutCarriers.lean",
+    "target": "Boltzmann/Molecule/Definition93OrientedTwoAtomCutCarriers.lean",
+    "theorem": "single_atom_bottom_shape",
+    "before_sha256": "eb206b0a2ef304bc4b56883e04f1fd4d6f47d22f19a541efffd88a1b6f0c6157",
+    "sha256": "3b3c98d698edecfdc1f583ab954efa6540c758640ca564ccb54a9b71d7536a5a",
+    "source_sha256": "3b3c98d698edecfdc1f583ab954efa6540c758640ca564ccb54a9b71d7536a5a",
+    "lines": 281,
+    "signature_sha256": "a132ceef2c740d8e9fd2ca9e14e8097f8798e4c03d177d416af7a43b15d9191a",
+    "declaration_headers": [
+      {
+        "name": "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_atomCount",
+        "kind": "theorem",
+        "private": false,
+        "sha256": "9c7d158bb8179332819aa7470a9d3a8f5c485b2b55338e7bf39e83280cd34e46"
+      },
+      {
+        "name": "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.single_atom_bottom_shape",
+        "kind": "theorem",
+        "private": false,
+        "sha256": "a132ceef2c740d8e9fd2ca9e14e8097f8798e4c03d177d416af7a43b15d9191a"
+      },
+      {
+        "name": "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_bottom_shape",
+        "kind": "theorem",
+        "private": false,
+        "sha256": "15dc6bc4d4910660a5897145241184dfb6c71bc125456447465155342d53ccfc"
+      },
+      {
+        "name": "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_original_phasePairs",
+        "kind": "theorem",
+        "private": false,
+        "sha256": "69ec5cb8a8f8306d8941faa1603b20cde745f032596fdfc09a1a986698139747"
+      },
+      {
+        "name": "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.oriented_j2_same_bond_phase",
+        "kind": "theorem",
+        "private": false,
+        "sha256": "a39628a2a0a5f4e6c312f215edaeda63a56f7af79541f13a82d7c363b58c7353"
+      },
+      {
+        "name": "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.output_original_atom",
+        "kind": "theorem",
+        "private": true,
+        "sha256": "b0f9d786a75928e9e46cc22fda05b23fd60bf7e196bd1e1aac763a47bf0e3359"
+      },
+      {
+        "name": "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.output_no_empty",
+        "kind": "theorem",
+        "private": true,
+        "sha256": "65605122562076efc4f5b41518cfd7f207ca27d170cfd2b0c8572dac9f154d34"
+      },
+      {
+        "name": "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.single_bond_diagonal",
+        "kind": "theorem",
+        "private": true,
+        "sha256": "aef1e9483e6e95e85389aeffa1776cf196b9c0f79aed2b4a72c85a6ba22ca2be"
+      }
+    ],
+    "shared_context": [
+
+    ],
+    "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "local_attributes": [
+
+    ],
+    "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transform": {
+      "old": "private theorem single_atom_bottom_shape\n",
+      "new": "theorem single_atom_bottom_shape\n",
+      "occurrences": 1
+    },
+    "before_declarations": {
+      "publics": [
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_atomCount",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_bottom_shape",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_original_phasePairs",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.oriented_j2_same_bond_phase"
+      ],
+      "privates": [
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.output_original_atom",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.output_no_empty",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.single_atom_bottom_shape",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.single_bond_diagonal"
+      ]
+    },
+    "declarations": {
+      "publics": [
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_atomCount",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.single_atom_bottom_shape",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_bottom_shape",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_original_phasePairs",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.oriented_j2_same_bond_phase"
+      ],
+      "privates": [
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.output_original_atom",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.output_no_empty",
+        "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.single_bond_diagonal"
+      ]
+    },
+    "new_publics": [
+      "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.single_atom_bottom_shape"
+    ],
+    "preserved_publics": [
+      "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_atomCount",
+      "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_bottom_shape",
+      "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_original_phasePairs",
+      "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.oriented_j2_same_bond_phase"
+    ],
+    "strict_receipt": {
+      "results_path": "tmp/c749-single-atom-bottom-public-strict/results.json",
+      "results_sha256": "aba4e9d9bfe05aaa3797af322da91194720cdb95846e44dfa15f2f222cca20a1",
+      "log_path": "tmp/c749-single-atom-bottom-public-strict/Definition93OrientedTwoAtomCutCarriers.log",
+      "result": {
+        "source": "Boltzmann/Molecule/Definition93OrientedTwoAtomCutCarriers.lean",
+        "theorem": "single_atom_bottom_shape",
+        "before_sha256": "eb206b0a2ef304bc4b56883e04f1fd4d6f47d22f19a541efffd88a1b6f0c6157",
+        "source_sha256": "3b3c98d698edecfdc1f583ab954efa6540c758640ca564ccb54a9b71d7536a5a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/Boltzmann/Molecule/Definition93OrientedTwoAtomCutCarriers.olean",
+          "Boltzmann/Molecule/Definition93OrientedTwoAtomCutCarriers.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 7.318,
+        "log": "tmp/c749-single-atom-bottom-public-strict/Definition93OrientedTwoAtomCutCarriers.log",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "log_bytes": 0,
+        "lean_num_threads": 2
+      },
+      "completion_path": "tmp/c749-single-atom-bottom-public-strict/completion.json",
+      "completion_sha256": "b5e7b56c1c16862325c721f9f1a6b2a2509882ea67862e339ba18e0a9d9a5946",
+      "completion": {
+        "all_exit_zero": true,
+        "source_checks": 1,
+        "predecessor_commit": "5e77197f02e56d51453a1b4ebfd300b674210c0c",
+        "predecessor_tree": "062d8d1b4df533fd838532534236c3f2e0be7d10",
+        "predecessor_base": "ca55356fd02a2513ed0ff8fcac6fa3e5d90c3d36",
+        "predecessor_receipt_sha256": "09d8db08b0139bde649a9316fccc24744ed783560445960cc58d819324806aa3",
+        "runner_sha256": "8f5aa6ba1e5ba860351d961da03e7c4ae4697aef5e2ccf210a76aeb54f6aafc2",
+        "branch": "proof/actual-mixed-component-evaluation-c749",
+        "sources": [
+          {
+            "source": "Boltzmann/Molecule/Definition93OrientedTwoAtomCutCarriers.lean",
+            "theorem": "single_atom_bottom_shape",
+            "before_sha256": "eb206b0a2ef304bc4b56883e04f1fd4d6f47d22f19a541efffd88a1b6f0c6157",
+            "source_sha256": "3b3c98d698edecfdc1f583ab954efa6540c758640ca564ccb54a9b71d7536a5a"
+          }
+        ],
+        "retained_private_theorems": [
+          "output_original_atom",
+          "output_no_empty",
+          "single_bond_diagonal"
+        ],
+        "results_sha256": "aba4e9d9bfe05aaa3797af322da91194720cdb95846e44dfa15f2f222cca20a1",
+        "lean_num_threads": 2,
+        "source_jobs": 1,
+        "build_performed": false,
+        "mode": "strict-only-visibility-export"
+      },
+      "runner_path": "tmp/run_c749_visibility_strict.py",
+      "runner_sha256": "8f5aa6ba1e5ba860351d961da03e7c4ae4697aef5e2ccf210a76aeb54f6aafc2"
+    }
+  },
+  "new_publics": [
+    "Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing.measurable_integrable_and_tendsto_sharp_profile_pairing",
+    "Boltzmann.Molecule.ActualSingleAtomComponentBottomShape.canonical_singleton_bottom_shape",
+    "Boltzmann.Molecule.ActualMixedSingleComponentPresentation.exists_original_mixed_family_and_carriers",
+    "Boltzmann.Molecule.ActualMixedComponentSharpNorm.exists_family_joint_law_and_sharp_norm",
+    "Boltzmann.Molecule.ActualMixedComponentSharpProfilePairing.exists_family_sharp_profile_pairing"
+  ],
+  "exposed_publics": [
+    "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.single_atom_bottom_shape"
+  ],
+  "registry_additions": [
+    "Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing.measurable_integrable_and_tendsto_sharp_profile_pairing",
+    "Boltzmann.Molecule.ActualSingleAtomComponentBottomShape.canonical_singleton_bottom_shape",
+    "Boltzmann.Molecule.ActualMixedSingleComponentPresentation.exists_original_mixed_family_and_carriers",
+    "Boltzmann.Molecule.ActualMixedComponentSharpNorm.exists_family_joint_law_and_sharp_norm",
+    "Boltzmann.Molecule.ActualMixedComponentSharpProfilePairing.exists_family_sharp_profile_pairing",
+    "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.single_atom_bottom_shape"
+  ],
+  "preserved_publics": [
+    "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_atomCount",
+    "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_bottom_shape",
+    "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.actual_output_original_phasePairs",
+    "Boltzmann.Molecule.OrientedTwoAtomCutCarriers.oriented_j2_same_bond_phase"
+  ],
+  "transform": "Five exact import/status/dependency-comment-only promotions preserve five public and one private theorem, all six complete headers, whole-source hashes, empty effective shared context and local Fintype.ofFinite priority2000 only in C1579. Four explicitly pinned whole dependency-status paragraphs are updated with equal line counts and exact forward/inverse byte checks; all proof/header/option bytes remain unchanged. The old 281-line provider changes only private theorem single_atom_bottom_shape to public, with exact whole-file forward/inverse identity; four old public declarations and three private helpers are preserved. Six new registry entries are distinct from ten touched publics. The historical C633 freeze is not rewritten. C1576 derives SAME strict-D mixed-O common-real-scale profile pairing with continuous-only boundary test and no source/L1/nullity premise. C1577 derives the actual singleton complete component bottom carrier; C1578 derives original mixed O family and both carriers without discarding other components. C1579 and C1580 choose those witnesses before analytic parameters, supplying actual joint identity, SAME sharp-own-norm bound and native/ordinary profile pairing. Original sides/fixed flags/layers/signed clocks, native measures and epsilon factor are unchanged. No physical Delta/grazing, conditional uniqueness, arbitrary Borel-test profile limit, full Proposition9.1/Section6 or general cutting closure is claimed. C1581 and later are excluded."
+}

@@ -1,5 +1,115 @@
 # Statement review and freeze ledger
 
+## C749: Actual mixed component evaluation, own norm and profile pairing
+
+C748 actually pushed 5e77197f02e56d51453a1b4ebfd300b674210c0c, tree 062d8d1b4df533fd838532534236c3f2e0be7d10.
+Its production build completed actual0/54.854s and
+all7 actual-path strict checks completed actual0/84.437s.
+The unchanged full verification completed actual0/76.778s,
+with log SHA256 8349fcf26b0632addbb734fbfafa73d69446640eb0470a1992799dafea0b1318.
+The actual pushed receipt is tmp/c748-finalization.json,
+SHA256 09d8db08b0139bde649a9316fccc24744ed783560445960cc58d819324806aa3.
+These historical C748 results are not C749 production evidence.
+
+C749 assembles the actual canonical singleton COMPLETE component of
+an original well-formed molecule, preserving its inherited layers and
+literal fixed top/bottom ports. It supplies the mixed O extension of
+the explicit evaluation underlying Proposition9.1, not its depicted
+same-side case and not the whole proposition.
+
+C1576 starts with explicit original TOP0/BOTTOM1 O geometry. It proves
+the SAME continuous-compact Q cut by the original strict-time domain D
+has the genuine ordinary common-real-scale profile pairing with the
+native ALL-fixed output. The entire original fixed tuple is read by
+phi, which need only be continuous. Compactness of Q absorbs phi.
+Actual endpoint avoidance removes the time frontier internally.
+Every-fixed source L1, scheduled-source and source-test L1, kernel-
+product L1, native pairing L1 and positive-scale ordinary L1 are
+derived, not supplied. The ordinary carrier, signed clocks and original
+epsilon factor are identical on both sides. Positive dimension and
+epsilon are exactly the existing profile-limit scope; profiles need
+nonnegativity, compact support and unit mass, not continuity.
+
+C1577 uses an actual atom of the canonical singleton component to
+derive that the source component is atom-bearing. The existing
+atom-bearing component theorem then excludes empty edges ONLY in
+that target. Inherited well-formedness, singleton cardinality and the
+unchanged generic single_atom_bottom_shape proof give its exhaustive
+original bottom carrier. Other complete components, including
+isolated empty edges, remain untouched.
+
+C1578 starts from the literal whole-{2} predicate and original fixed
+top and bottom ports. It derives O, chooses their genuine presentation
+as TOP0/BOTTOM1, constructs an actual presentation family, and obtains
+both fixed and bottom carriers. No family, O kind, atom-bearing,
+no-empty, nonserial alignment, acyclicity or carrier shape is supplied.
+
+C1579 chooses these geometry witnesses BEFORE dimension, real epsilon,
+width or Q. Its explicit original mixed kernel satisfies the actual
+measurable nonnegative ALL-fixed/state joint identity. For the SAME
+continuous-compact Q sharpened by the target's inherited D, it derives
+every-fixed L1 and pointwise own-norm control, measurable output and
+the coefficient-one essential bound on native ALL-fixed volume.
+All natural dimensions and real epsilon values, including zero, are
+retained. Norm zero is included. No B, support or source-L1 premise is
+added, and no ambient-AE representative is traced onto the source.
+
+C1580 chooses the same structural witnesses before all profile
+parameters and applies C1576 on the unchanged target. Its positive-
+dimension/epsilon theorem derives all source/product/ordinary/native
+integrability and the common REAL-scale limit against continuous phi.
+It does not assert convergence on every individual fixed fiber.
+
+One EXISTING theorem is exported by deleting exactly the word
+private from single_atom_bottom_shape in the 281-line
+Definition93OrientedTwoAtomCutCarriers provider. Its complete statement
+and proof body, four existing publics and three remaining private
+helpers are unchanged. The historical C633 freeze remains historical;
+the new C749 freeze records the current provider digest. No duplicate
+generic proof or replacement structural assumption is introduced.
+
+No fixed flag, original side, layer, signed clock, associated epsilon
+factor or native measure is retagged. No physical Delta/grazing
+identification, conditional uniqueness, arbitrary Borel-test profile
+limit, general mixed cutting procedure or full Proposition9.1/Section6
+closure is claimed. C1581 and all later sources are excluded.
+
+5 NEW modules / 810 production lines / 5 public /
+1 private, plus one existing281-line visibility-only provider.
+Six touched sources total1091lines/10public4private; only SIX new registry
+entries (five new theorems and one export), not ten. Four old publics stay
+registered once. 16 intended paths; no other old-source change.
+Counts: 4836 imports / 31956 blueprint / 29804 audit.
+[C749 source map](ACTUAL_MIXED_COMPONENT_EVALUATION_C749.md) records exact source and receipt hashes.
+
+Production11830 completed actual0: build903.841s/all8 actual-path
+strict99.866s with trust0/warningAsError/autoImplicitfalse flags.
+Six source logs plus umbrella are empty; all29804 unique audit identities
+are standard-only. Six additions occur once, four existing publics stay
+once, and all four private theorems remain excluded. ROOT and independent
+completed-receipt QA PASS. Strict-results SHA256 41a88230042938f2eca22e4c9efe03e5165d9657162cf0e0a357bbedb529845e.
+Only five evidence documents change. Five import/status new sources with
+four exact reviewed dependency-comment forward/inverse replacements
+and the sole old private-to-public qualifier change retain exact complete
+headers/source bytes, empty contexts, C1579 priority2000, original proof
+bodies, registries, imports and historical freezes. Separate strict-only
+visibility provenance makes no build claim or historical failed-batch claim.
+The SAME canonical atom-bearing singleton component supplies original O
+mixed fixed and bottom carriers before analytic parameters; other original
+components, including empty ones, stay untouched. Actual mixed joint law,
+SAME sharp-Q own ambient coefficient-one bound and common-real ordinary
+profile pairing retain their exact dimensional/epsilon hypotheses, original
+layers, ALL-fixed reader, source, normalization and derived L1. Phi need
+only be continuous; profiles nonnegative compact unit-mass, not necessarily
+continuous. No singular ambient-AE trace, every-fixed profile law, physical
+Delta, conditional uniqueness, arbitrary Borel-test convergence, whole
+P9.1/P9.3/Section6 or external closure is claimed. C1581 onward excluded.
+Unchanged full and final QA remain required; no completed C749 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C748: Original mixed-fixed O source, evaluation and own norm
 
 C747 actually pushed ca55356fd02a2513ed0ff8fcac6fa3e5d90c3d36, tree ddba15fd5829712e7db70fc0acea81b14308af53.
