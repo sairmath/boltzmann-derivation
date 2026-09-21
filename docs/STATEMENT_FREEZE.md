@@ -1,5 +1,99 @@
 # Statement review and freeze ledger
 
+## C720: Original component free-upsilon own-norm profile output
+
+C719 actually pushed 4dcb01f038a19a9d8dec49a6e77acc8f08670110, tree ca02bee8e6fac2b0ccff0551eb1f4cc694b0cd7f.
+Its production build completed actual0/98.304s and
+all6 actual-path strict checks completed actual0/138.734s.
+The unchanged full verification completed actual0/128.573s,
+with log SHA256 c176bce8a6434f1298e328b4a58f92bb60940d18f49204f59d87fbdbfb9d49f9.
+The actual pushed receipt is `tmp/c719-finalization.json`,
+SHA256 d4e5c8cd1516711790ac3c423698c92649113b57461ed5a98a034fd991f8fa8d.
+These historical C719 results are not C720 production evidence.
+
+C720 concerns the SAME canonical complete component with actual whole
+{33B} shape, two C atoms and seven original edges. It derives genuine
+atoms, parent bond, uniqueness, no-empty data, presentations and the full
+fixed-end carrier from that component. No serial-case flag or geometric
+provider is supplied to the final case-free theorem.
+
+A single positive threshold is chosen after d>=2, a native reference
+normal and layer width, BEFORE epsilon and all component data. Actual
+geometric witnesses and slots precede the schedule, EVERY real
+0<upsilon<1/(6*d), arbitrary real Cstar and Q. The four slot triples
+(first bond, second bond, child fixed bottom) are (0,0,0), (0,0,1),
+(1,1,1), and (1,0,1). Original source, signed clocks, strict domain (7.5),
+ALL-fixed reader and associated epsilon factor are not replaced.
+In particular no reflected negative-clock domain is retagged as positive.
+
+The common logarithmic exponent is the maximum of the THREE FULL real
+expressions 2*(d-1)*Cstar+1, (d+1)*Cstar+1, and 4*Cstar+1 (with the
+literal Nat d-1 cast in Lean). The explicit exp(-1) cutoff gives
+|log epsilon|>=1. Taking the maximum of full exponents, rather than
+coefficients, preserves negative real Cstar as well. The actual
+coefficient-one gain is epsilon^upsilon times that logarithmic power.
+
+The case-free unit-input endpoint accepts measurable real Q with an
+EVERY-point unit bound and original D/speed/(9.23) support. Its actual
+signed RN representative has the native essential bound and every
+measurable native-L1 boundary pairing. Source-product and boundary-product
+L1 are conclusions; no global source finiteness or Q-L1 is imposed.
+The native sphere normalization, including genuine d=2 atoms, is inherited
+unchanged from the actual case providers.
+
+The OWN ambient norm and common-profile endpoints apply to
+sharpQ = 1_D * baseQ with continuous original baseQ. C1433 first assumes
+a compact base and proves an EVERY-raw-point bound by the OWN all-edge/
+real-time ambient essential norm. The zero-norm case therefore gives
+pointwise zero, not merely ambient-AE zero. Unitization and scaling retain
+the SAME sharp input on the singular source and prove exact native-L1
+pairings. For continuous compact boundary tests, every nonnegative compact
+unit-mass local profile family has the same common-scale represented limit,
+using actual arbitrary-slot source time-boundary nullity.
+
+C1434 removes compactness of the base from the original position/velocity
+boxes. The compact continuous replacement has the SAME sharp test at
+EVERY raw point, so the input norm, original source and profile integrals
+are preserved exactly. It does NOT remove continuity. No assumed source,
+density, nullity, profile law, global Q-L1 or finite-source premise is added.
+
+Definition7.3/Remark7.4 permit a function OR distribution of the fixed
+ends. The native RN/weak pairing output is appropriate on this stated
+input class; an every-fixed physical-fiber identity is a separate goal,
+not an additional requirement inferred from the displayed L-infinity
+estimate. Arbitrary-measurable OWN ambient-norm trace transfer and
+arbitrary-discontinuous-input profile convergence remain unproved here.
+No unrestricted Delta, full P9.3/P9.7/Section6 or externally owned
+Sections3--5/12--15/newBFK/Fable assertion is made. C1435 is excluded.
+No pre-existing proof, visibility qualifier or historical freeze changes.
+
+4 new modules / 745 production lines / 4 public /
+0 private; 14 intended paths, with NO old-source edits.
+Counts: 4690 imports / 31726 blueprint / 29574 audit.
+[C720 source map](ORIGINAL_COMPONENT_FREE_UPSILON_PROFILE_C720.md) records exact source and receipt hashes.
+
+Production1517 completed actual0: build98.453s and all6 actual-path
+strict checks143.261s, with trust0/warningAsError/autoImplicitfalse flags.
+Four source logs plus umbrella are empty; all29574 audited declarations are
+unique and standard-only. Four new public registrations occur once; there
+are no new private declarations. Root/independent exact receipt QA PASS.
+Strict-results SHA256 3ac6355a4a91f47dc3bb4ec0dba1ccb3ebd5d8b9827b13313dec145b75b12981.
+Only five evidence/resumption documents change; the exact four promoted
+sources, public registries, current freeze/transport and all old proofs
+remain unchanged. Actual all-case component geometry, free-exponent uniform
+scale and max of the FULL real log exponents retain their exact scope.
+The measurable unit-input native-L1 endpoint is distinct from the sharp
+continuous-input OWN ambient-norm/common-profile endpoint. Original phase
+boxes remove compactness, not continuity. Distributional output is allowed;
+every-fixed physical fibers remain separate. No arbitrary-measurable
+ambient-norm trace, arbitrary-discontinuous profile law, full P9.3 or
+Section6 claim is made. C1435 and all later drafts remain outside C720.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C720 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C719: Original free-upsilon whole source, marginal and signed pairing
 
 C718 actually pushed b21af740c249b80ab01260c5af1f623468bdf553, tree 1dca023bf0a5c6f2312c4640843e5b3f9b74d653.
