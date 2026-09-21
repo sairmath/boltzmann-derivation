@@ -1,5 +1,54 @@
 # Paper-to-Lean crosswalk
 
+## C708: Sharp-time native output and its own ambient input norm
+
+C707 actually pushed 26c24a5362cee141f2c00394bdb49367e9a46393, tree 5e9b8c4d315de3bf905d8d93c252480b3ae967c5.
+Its production build completed actual0/231.943s and
+all11 actual-path strict checks completed actual0/378.829s.
+The unchanged full verification completed actual0/189.65s,
+with log SHA256 b666a29146d596b0b0bc0abfa5a4d6cb01e4396862ee540f9dde3ddef0f25042.
+The actual pushed receipt is `tmp/c707-finalization.json`,
+SHA256 8d68012c45d6868767a3e9e8c0cc8113ab3407108e6a3cf4c6cecdb34b412d1a.
+These historical C707 results are not C708 production evidence.
+
+C708 separates measurable signed-output control from profile convergence.
+The measurable unit-test theorem supplies actual normalized positive/negative
+native marginal densities and native-L1 boundary pairing; it asserts NO
+profile limit. The sharp-profile chain starts instead with continuous compact
+baseQ and uses the literal strict-time indicator sharpQ=D.indicator baseQ,
+which need not be continuous and need not equal baseQ outside D.
+The SAME densities then represent its joint common-profile distribution.
+The sharp test is bounded at every raw point by its OWN ordinary ambient
+essential norm; norm scaling, including norm zero, retains coefficient one.
+
+Quantitative output fixes d>=2,n0,tau before epsilon0, then epsilon, original
+geometry, real Cstar and the input test. Original F.bottom1/G.top0,
+fixed F.top0/G.bottom1, all signed clocks and distinct incident-edge gaps
+remain. The exponent is RawIncidence.upsilon d and 4*Cstar+1, not a free
+replacement exponent. Profiles are nonnegative, compact and unit mass at
+one common real scale. Native dimension-two sphere atoms remain inherited.
+Continuity and compact support in profile/norm consumers apply to baseQ,
+not to sharpQ. No arbitrary physical-input profile limit, every-fixed trace,
+unrestricted Delta, general-upsilon/fullP9.3/P9.7/Section6 claim follows.
+
+5 new modules / 926 production lines / 5 public /
+2 private; 15 intended paths, with NO old-source edits.
+Counts: 4641 imports / 31661 blueprint / 29509 audit.
+[C708 source map](SHARP_TIME_NATIVE_OUTPUT_C708.md) records exact source and receipt hashes.
+
+Production23622 completed actual0: build169.238s and all7 actual-path
+strict checks270.45s, with trust0/warningAsError/autoImplicitfalse flags.
+Five source logs plus umbrella are empty; all29509 audited declarations are
+unique and standard-only. Root/independent exact receipt QA PASS.
+Strict-results SHA256 ca2a9598b01c9ee61296b153ffea776c1c68b117ddc5a80f8e0056bc3ca5af8b.
+Only five evidence/resumption documents change; the exact five promoted
+sources, public registries, current freeze/transport and all old proofs
+remain unchanged. Stable unchanged full and final QA remain required before
+checkpoint. No completed C708 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C707: Original profile output, ambient input norm and sharp domain (2026-09-20)
 
 C706 actually pushed 9d813204381870e27a6e2d34532c9d30591784ca, tree 885952c2666663a0ad5d8709b156b0ae0e4a17d3.
