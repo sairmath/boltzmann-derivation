@@ -1,5 +1,128 @@
 # CC handoff: Boltzmann formalization
 
+## C743: Actual fixed-top weighted pairs and C external-position gains
+
+C742 actually pushed d511d5b7a223a4fef3b3bd5d4bc27de7a49a136f, tree ea38c20003bfbc5bad640f3b1ed1754e090f5821.
+Its production build completed actual0/97.213s and
+all8 actual-path strict checks completed actual0/190.74s.
+The unchanged full verification completed actual0/129.252s,
+with log SHA256 c78576424a12a0ded16bac302f2764d28a2b3714f57c78d271184dda93ff521e.
+The actual pushed receipt is tmp/c742-finalization.json,
+SHA256 6fed20cb31f1c1aaba3164de63c8080aeb5afe4ec77b734056a667874bc7a357.
+These historical C742 results are not C743 production evidence.
+
+C743 retains the SAME actual retained-fixed-TOP0 source, original edge
+labels, signed clocks, native measures and associated epsilon factor.
+The genuine one-atom schedule and original top_shape/fixed_shape remain.
+Free real 0<upsilon<1/2, arbitrary real Cx/Cv including negative Cv,
+strict D and all original phase boxes are preserved where used.
+Thresholds depend only on dimension and fixed real tau, before fixed
+tuples, external centers, tests and support exponents vary.
+
+C1537 and C1538 prove the weighted position-pair estimate (9.20) for
+a fixed ORIGINAL incident pair chosen before Q. C requires distinct
+edges and d>=2. O retains both unordered serial exclusions through
+the literal legalPair predicate and requires only d>0.
+W is one on the CLOSED near set of radius epsilon^(1-upsilon), and
+epsilon^upsilon on its complement. This explicit convention resolves
+the printed boundary overlap; the two pieces are complementary.
+Near and far source L1 are derived BEFORE adding signed integrals.
+The C near branch uses the genuine original position-event estimate;
+the O near branch uses the exact legal-position source-AE reduction.
+The far branch is the event-free original layer bound times epsilon^upsilon.
+Writing S for native sphere mass, c_d for native ball volume constant,
+Knormal=S*(4*c_d+2^(d+1)*(4*(1+1/log2)+tau)),
+Kperp=S*(4*c_d+2^(2d-1)*(8*(1+1/log2)+2*tau)),
+Kfull=S*c_d*(4+2^d*(8*(1+1/log2)+2*tau)), and Kbase=2*tau*S*c_d,
+the C threshold is exp(-max(6,max(max(Knormal,max(Kperp,Kfull)),Kbase)));
+the O threshold is exp(-max(2,max(Kfull,Kbase))).
+The exact C logarithmic exponent is
+max((d+1)*max(0,Cv)+3,(d+1)*Cv+1)+1;
+the O exponent is max((d+1)*max(0,Cv)+2,(d+1)*Cv+1)+1.
+In particular, the far exponent is NOT replaced by a nonnegative
+support exponent. The final extra logarithm absorbs only the sum.
+
+C1539 and C1540 treat the third alternative of (9.14): proximity of
+original C BOTTOM0 or BOTTOM1 to an ARBITRARY external center, with
+original TOP0 fixed. No relation or bound on the center is supplied.
+Actual terminal outgoing/incoming append readbacks identify the SAME
+original Q. C reversal changes velocities and signed clock, not position.
+The native angular source gives translated normal and perpendicular
+position tubes, not an identification with a bottom-fixed source.
+For BOTTOM0, the normal radius is exactly rho, with d>0 and no epsilon
+enlargement or rho<=2r premise. For BOTTOM1, d>=2 and the genuine
+perpendicular radius abs(epsilon)+rho<=2r are retained.
+The actual translated velocity-slice bound is uniform in x_fixed-center.
+Original TOP0/TOP1 speed support controls the flux; there is no extra
+fixed-speed premise. Reflecting [a,b] to [-b,-a] preserves its native
+volume. Each explicit finite native K yields normalized ENNReal
+domination, unscaled original-source L1 and the signed K.toReal bound.
+No source law, total finite mass or input-L1 premise is assumed.
+
+C1541/C1542 specialize rho=r=epsilon^(1-upsilon) using original strict
+D and all original phase boxes. The original layer interval has exact
+real width tau. The normal/perpendicular numeric coefficients are
+UNCHANGED, including native sphere/ball factors. Both give
+epsilon^upsilon*B*K*abs(log epsilon)^((d+1)*max(0,Cv)+1).
+The respective exp(-max(1,K)) threshold absorbs K into one more
+logarithm, giving coefficient-one exponent (d+1)*max(0,Cv)+2.
+For BOTTOM1 the required abs(epsilon)+rho<=2r is derived, not supplied.
+Both centers and real exponents remain arbitrary; no center
+measurability condition is required for a single fixed center.
+
+C1543/C1544 take the SAME continuous compact original base Q, cut by
+strict D, and the SAME literal C/O pair weight as C1537/C1538.
+The existing sharp-domain result supplies finite OWN ambient infinity
+norm and an EVERYPOINT bound for the UNWEIGHTED sharpQ.
+Weighted-source L1 follows at EVERY fixed TOP0, then global output
+measurability and the native fixed-top essential bound follow.
+The bound uses that same unweighted sharp norm, NOT the weighted
+input's norm. Norm zero needs no division; no ambient-AE bound is
+restricted to a singular source. There is no near-support assumption.
+
+These eight results do not assert an O bottom-external estimate,
+a whole external-center or position union, arbitrary Borel own-norm
+traces, every-fixed profile convergence, unrestricted Delta, a literal
+physical-operation identity, full P9.2/Section6 or external algorithm
+closure. C1545 and all later drafts are excluded.
+
+8 new modules / 2006 production lines / 10 public /
+2 private; 18 intended paths, with NO old-source edits.
+Counts: 4800 imports / 31904 blueprint / 29752 audit.
+[C743 source map](ACTUAL_FIXED_TOP_WEIGHTED_EXTERNAL_POSITION_C743.md) records exact source and receipt hashes.
+
+Production83462 completed actual0: build112.293s/all10 actual-path
+strict235.414s with exact trust0/warningsAsError/autoImplicitfalse flags.
+Eight source logs plus umbrella are empty; all29752 unique audits are
+standard-only. Ten public theorems occur once; two private helpers stay
+excluded. ROOT and independent exact completed-receipt QA PASS.
+Strict-results SHA256 56e8f4a12f58c50145b28569548aba2535173a3e1b1c9cd02808c3a4c7f0015e.
+Only five evidence documents change. Eight source bodies, twelve
+complete headers, empty contexts, exact C1543/C1544 local attributes
+and historical freezes stay fixed; no EOF relocation or old-source edit.
+The C-distinct/O-legal weighted pair is chosen before Q; weight one
+on the CLOSED near set and epsilon^upsilon on its complement retains
+the exact thresholds and max of the near/far REAL exponents. Both
+pieces have source L1 before their signed integrals are added.
+Original C BOTTOM0/BOTTOM1 external centers remain arbitrary: genuine
+incoming readbacks give translated normal/perpendicular native bounds,
+signed-clock reflection preserves interval mass, and finite K derives
+source L1. Original D/all phase boxes then give unchanged logarithmic
+coefficients and dimension/tau-only coefficient-one thresholds.
+The weighted own-norm consumers control the SAME weighted output with
+the SAME UNWEIGHTED continuous-compact sharp-D input's OWN ambient norm,
+proved EVERYPOINT. Every-fixed L1/bound, global output measurability and
+native essential bounds include norm zero without division or a singular
+ambient-AE trace. Original TOP0, labels, source and normalization remain.
+No O bottom-external bound, whole union, arbitrary Borel own-norm theorem,
+every-fixed profile, physical-operation/Delta identity, whole P9.2/
+Section6 or external closure. C1545 and later are excluded.
+Unchanged full and final QA remain required; no completed C743 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C742: Actual fixed-top position-event and supported own-norm gains
 
 C741 actually pushed 4eb25445a887810c4187a7ab0d6c89c40c50454d, tree 1b63f81e145e2e3cd5df492d9831778c0d45b8aa.
