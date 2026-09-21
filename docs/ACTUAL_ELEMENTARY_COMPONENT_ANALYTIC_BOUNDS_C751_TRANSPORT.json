@@ -1,0 +1,706 @@
+{
+  "base": "9b01261b18befee71344730d81e259d96681f4d9",
+  "branch": "proof/actual-elementary-component-analytic-bounds-c751",
+  "base_finalization": "tmp/c750-finalization.json",
+  "base_finalization_sha256": "d8472d25a4cb9669bd2aaaf5fbba47ef8e903c23f4b7a25539704778909cee55",
+  "inventory": {
+    "modules": 10,
+    "publics": 19,
+    "privates": 3,
+    "lines": 1362,
+    "intended_paths": 20,
+    "imports": 4853,
+    "blueprint": 31984,
+    "audit": 29832,
+    "internal_edges": 10435
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1588ActualSingleFixedNativeChart.lean",
+      "target": "Boltzmann/Molecule/ActualSingleFixedNativeChart.lean",
+      "source_sha256": "38f82b8f9fed4b2aac3192e809f09f9a770e3e684a8c3a274da1ed0d1404692d",
+      "sha256": "bf1814d667cc8d758f58477fac35a005a86029d40f9cb6ec849a7ff3871ca0c3",
+      "lines": 280,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedEnd_isBottomEnd",
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedBottomChart",
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedBottomChart_apply",
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.measurePreserving_fixedBottomChart",
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.lintegral_joint_allFixed_retainedBottom_test",
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedEnd_isTopEnd",
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedTopChart",
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedTopChart_apply",
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.measurePreserving_fixedTopChart",
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.lintegral_joint_allFixed_retainedTop_test"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedBottomEdgeEquiv",
+          "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedTopEdgeEquiv"
+        ]
+      },
+      "signature_sha256": [
+        "2bbd83f2dccc2095854cf633183873a633f73fd9336abfa2b7f953c8e008c536",
+        "e5546ddceadac777a599ff6f3efeb5d2f78713977d5a9459436e310c8f59c8e2",
+        "1f276e0d963e9a1501e79e59b4ab5928b60203cf862e2d9d666b13fd3a89a796",
+        "b413f1b909dcc1084e8b6d4f5a8a63cc0373b84fab3619f246c0b8b189c85d98",
+        "f64c16933da387df53c02dd8b7e251ba2587765af223394ce6c3fb50b0bfca46",
+        "ae9b52e1a394d4aabe48b76fcbe133bef389b27cca09f94707d9eead0dbae1a3",
+        "21aa5ff32ad62bfe8c3914b2ee88e341d0ce4642b21bd0cc8cba011396498ae9",
+        "2e52ae1536769578d118feb2f9777ecaac9000d5568317246bab40264aad2d6c",
+        "04064452acfe8f66e6a46c248b7e81c821c80bf907733d0b251a87c0f4a8e861",
+        "b21390c0a0a0412ac239a5eabe6d0bb0a08523a4429eac89c06eeb191ffeb708"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedEnd_isBottomEnd",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "2bbd83f2dccc2095854cf633183873a633f73fd9336abfa2b7f953c8e008c536"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedBottomChart",
+          "kind": "def",
+          "private": false,
+          "sha256": "e5546ddceadac777a599ff6f3efeb5d2f78713977d5a9459436e310c8f59c8e2"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedBottomChart_apply",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "1f276e0d963e9a1501e79e59b4ab5928b60203cf862e2d9d666b13fd3a89a796"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.measurePreserving_fixedBottomChart",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "b413f1b909dcc1084e8b6d4f5a8a63cc0373b84fab3619f246c0b8b189c85d98"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.lintegral_joint_allFixed_retainedBottom_test",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "f64c16933da387df53c02dd8b7e251ba2587765af223394ce6c3fb50b0bfca46"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedEnd_isTopEnd",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "ae9b52e1a394d4aabe48b76fcbe133bef389b27cca09f94707d9eead0dbae1a3"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedTopChart",
+          "kind": "def",
+          "private": false,
+          "sha256": "21aa5ff32ad62bfe8c3914b2ee88e341d0ce4642b21bd0cc8cba011396498ae9"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedTopChart_apply",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "2e52ae1536769578d118feb2f9777ecaac9000d5568317246bab40264aad2d6c"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.measurePreserving_fixedTopChart",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "04064452acfe8f66e6a46c248b7e81c821c80bf907733d0b251a87c0f4a8e861"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.lintegral_joint_allFixed_retainedTop_test",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "b21390c0a0a0412ac239a5eabe6d0bb0a08523a4429eac89c06eeb191ffeb708"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedBottomEdgeEquiv",
+          "kind": "def",
+          "private": true,
+          "sha256": "e4c6788b84f134b2b6eaadf72ed7b06ae976a94af545be40bd5cc3761620ba8d"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedTopEdgeEquiv",
+          "kind": "def",
+          "private": true,
+          "sha256": "728ae19e77f343e42fd0e0baea7a0aa09911ce1da92c3fb395e7dd0073f8f1f9"
+        }
+      ],
+      "shared_context": [
+        "variable {M : RawIncidence}\n",
+        "variable (atom : M.Atom) (presentations : M.Definition73AtomBranchPresentationFamily)\n  (fixed_shape : ∀ edge : M.Edge, edge ∈ M.fixedEndEdges ↔\n    edge = (presentations atom).bottomEdgeAtSlot 0)\n",
+        "include fixed_shape in\n",
+        "variable (atom : M.Atom) (presentations : M.Definition73AtomBranchPresentationFamily)\n  (fixed_shape : ∀ edge : M.Edge, edge ∈ M.fixedEndEdges ↔\n    edge = (presentations atom).topEdgeAtSlot 0)\n",
+        "include fixed_shape in\n"
+      ],
+      "shared_context_sha256": "4434c6d768b3170e85a4485043fde00e8b41d5f3a2b0418376fd000e934badb0",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1588ActualSingleFixedNativeChart.lean",
+        "source_sha256": "38f82b8f9fed4b2aac3192e809f09f9a770e3e684a8c3a274da1ed0d1404692d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1588ActualSingleFixedNativeChart.olean",
+          "tmp/C1588ActualSingleFixedNativeChart.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 7.424,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c782-actual-elementary-component-sources-strict-retry5/results.json",
+        "receipt_sha256": "07247b9fb48d9cf573b2e9d5402ab4a5f74c5bf4b6850dfc87b5f152cb40f808",
+        "log_path": "tmp/c782-actual-elementary-component-sources-strict-retry5/C1588ActualSingleFixedNativeChart.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1589PrintedIncomingContactAlmostEverywhere.lean",
+      "target": "Boltzmann/Molecule/PrintedIncomingContactAlmostEverywhere.lean",
+      "source_sha256": "0a0840b0f27427a7884ffc3e85b3c7610ab881cc09ad2917f461b88d2ae73dc8",
+      "sha256": "2f88d0037d4328243a84dfd244690a09c8e44a3c67f0e389a4baff00de2b4fa8",
+      "lines": 84,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.PrintedIncomingContactAlmostEverywhere.ae_unique_printed_contact_iff_strict"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "76f1466a4013d0024c6a919df8fd48c87cb4cbb9c43476931bf57bea1380a5de"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.PrintedIncomingContactAlmostEverywhere.ae_unique_printed_contact_iff_strict",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "76f1466a4013d0024c6a919df8fd48c87cb4cbb9c43476931bf57bea1380a5de"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1589PrintedIncomingContactAlmostEverywhere.lean",
+        "source_sha256": "0a0840b0f27427a7884ffc3e85b3c7610ab881cc09ad2917f461b88d2ae73dc8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1589PrintedIncomingContactAlmostEverywhere.olean",
+          "tmp/C1589PrintedIncomingContactAlmostEverywhere.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 6.915,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c782-actual-elementary-component-sources-strict-retry6/results.json",
+        "receipt_sha256": "8574e5ae7f4a195a1f2d54d801fa01ccf3b8affd0e6bc2db5df8f477e5296b07",
+        "log_path": "tmp/c782-actual-elementary-component-sources-strict-retry6/C1589PrintedIncomingContactAlmostEverywhere.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1590ActualSingleFixedComponentJointKernel.lean",
+      "target": "Boltzmann/Molecule/ActualSingleFixedComponentJointKernel.lean",
+      "source_sha256": "d7e38c8375fc0f3c3d8fdccd48359da843bc6b37208430180deb8e22683b090a",
+      "sha256": "63110dfb0372aa8633bea66c8efcbcb6f688963d47f7630e3f336b77c82dffe3",
+      "lines": 91,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualSingleFixedComponentJointKernel.exists_actual_joint_kernel"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "ba43389d93d3a2cc76dd15eb28d7b2271973264da1dfc6c5c15ca6cdea3de6d0"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedComponentJointKernel.exists_actual_joint_kernel",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "ba43389d93d3a2cc76dd15eb28d7b2271973264da1dfc6c5c15ca6cdea3de6d0"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1590ActualSingleFixedComponentJointKernel.lean",
+        "source_sha256": "d7e38c8375fc0f3c3d8fdccd48359da843bc6b37208430180deb8e22683b090a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1590ActualSingleFixedComponentJointKernel.olean",
+          "tmp/C1590ActualSingleFixedComponentJointKernel.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 7.106,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c782-actual-elementary-component-sources-strict-retry6/results.json",
+        "receipt_sha256": "8574e5ae7f4a195a1f2d54d801fa01ccf3b8affd0e6bc2db5df8f477e5296b07",
+        "log_path": "tmp/c782-actual-elementary-component-sources-strict-retry6/C1590ActualSingleFixedComponentJointKernel.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1591ActualFourComponentSharpLogBound.lean",
+      "target": "Boltzmann/Estimates/ActualFourComponentSharpLogBound.lean",
+      "source_sha256": "59a173b33c0e77be4c489c611e4094a4ad84549ddec5c121080a85cb0e24eb1e",
+      "sha256": "1aed00a4a3aebd250cca8a559f44ecdd189410de604b6b73f78fd63d87faaed8",
+      "lines": 124,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFourComponentSharpLogBound.exists_full_family_memLp_integrable_and_abs_associatedIntegral_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "6192a31436d2193f25892884927a4b9a78d9304c3ece69c35d806de3e50599c0"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFourComponentSharpLogBound.exists_full_family_memLp_integrable_and_abs_associatedIntegral_le_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "6192a31436d2193f25892884927a4b9a78d9304c3ece69c35d806de3e50599c0"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1591ActualFourComponentSharpLogBound.lean",
+        "source_sha256": "59a173b33c0e77be4c489c611e4094a4ad84549ddec5c121080a85cb0e24eb1e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1591ActualFourComponentSharpLogBound.olean",
+          "tmp/C1591ActualFourComponentSharpLogBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 7.204,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c782-actual-elementary-component-sources-strict-retry6/results.json",
+        "receipt_sha256": "8574e5ae7f4a195a1f2d54d801fa01ccf3b8affd0e6bc2db5df8f477e5296b07",
+        "log_path": "tmp/c782-actual-elementary-component-sources-strict-retry6/C1591ActualFourComponentSharpLogBound.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1592ActualSingleFixedComponentSharpLogBound.lean",
+      "target": "Boltzmann/Estimates/ActualSingleFixedComponentSharpLogBound.lean",
+      "source_sha256": "0c9ba9fe94d730fc379ea10f926267444d3072657fa25180744c963d6f6a533a",
+      "sha256": "73d3f3778e31ffcba5195fe14e3589ae4de26aefd3b1510943d8ae1bf6de9e32",
+      "lines": 205,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualSingleFixedComponentSharpLogBound.exists_actual_joint_kernel_and_sharp_log_bound"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "3f9085b37be8b793017fcd97e000741db2006fa7b3bfe4bf364abde2c7b43882"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualSingleFixedComponentSharpLogBound.exists_actual_joint_kernel_and_sharp_log_bound",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "3f9085b37be8b793017fcd97e000741db2006fa7b3bfe4bf364abde2c7b43882"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1592ActualSingleFixedComponentSharpLogBound.lean",
+        "source_sha256": "0c9ba9fe94d730fc379ea10f926267444d3072657fa25180744c963d6f6a533a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1592ActualSingleFixedComponentSharpLogBound.olean",
+          "tmp/C1592ActualSingleFixedComponentSharpLogBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 8.099,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c783-actual-single-fixed-component-log-strict/results.json",
+        "receipt_sha256": "6f4430e98b2cdaa3f24bdf02d448325aacdc3794fe97593e618c8992b4ed6a9b",
+        "log_path": "tmp/c783-actual-single-fixed-component-log-strict/C1592ActualSingleFixedComponentSharpLogBound.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1593ActualThirtyThreeAComponentEdgeCount.lean",
+      "target": "Boltzmann/Molecule/ActualThirtyThreeAComponentEdgeCount.lean",
+      "source_sha256": "8e56f559dab6669af2720ecd4fd7722953e3243d8546d82e2cacbe8bbf7abc5f",
+      "sha256": "d461cef51facbd5f074654b1acfdc53984475ba0dfd4802c0a7f77fce308d630",
+      "lines": 70,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount.canonical_singleton_edgeCount_eq_seven"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "a4c4cc2a3906fee588cfb2e8af87aa06b629560625beceaa6943a8d8234ed150"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount.canonical_singleton_edgeCount_eq_seven",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "a4c4cc2a3906fee588cfb2e8af87aa06b629560625beceaa6943a8d8234ed150"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1593ActualThirtyThreeAComponentEdgeCount.lean",
+        "source_sha256": "8e56f559dab6669af2720ecd4fd7722953e3243d8546d82e2cacbe8bbf7abc5f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1593ActualThirtyThreeAComponentEdgeCount.olean",
+          "tmp/C1593ActualThirtyThreeAComponentEdgeCount.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 5.981,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c784-actual-thirty-three-a-component-edge-count-strict/results.json",
+        "receipt_sha256": "3e50093db68228259f1da61c8bf242d5c8a15e6167b216d8f60ecd01a295e52e",
+        "log_path": "tmp/c784-actual-thirty-three-a-component-edge-count-strict/C1593ActualThirtyThreeAComponentEdgeCount.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1594ActualEmptyComponentGeometry.lean",
+      "target": "Boltzmann/Molecule/ActualEmptyComponentGeometry.lean",
+      "source_sha256": "84e069200819704c1a8b1812be1dcc5307216120378cbb0ee73d5127c4a96b2f",
+      "sha256": "e389ec79c61c64bf3ce3e99636ed49d278675a9c1da2bd88a21be4bddb5f33b3",
+      "lines": 119,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualEmptyComponentGeometry.exists_original_empty_edge_zero_atoms_and_full"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualEmptyComponentGeometry.eq_empty_anchor_iff_of_same_component"
+        ]
+      },
+      "signature_sha256": [
+        "3b3be6652b15181e420d35f4fd58a55e5e85808d386efc4e09da05c76874e8dd"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualEmptyComponentGeometry.exists_original_empty_edge_zero_atoms_and_full",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "3b3be6652b15181e420d35f4fd58a55e5e85808d386efc4e09da05c76874e8dd"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualEmptyComponentGeometry.eq_empty_anchor_iff_of_same_component",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "15054a6ce89ff3e88fbf1be23f3cd61b192610ed8201204ea64bc14b641cd043"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1594ActualEmptyComponentGeometry.lean",
+        "source_sha256": "84e069200819704c1a8b1812be1dcc5307216120378cbb0ee73d5127c4a96b2f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1594ActualEmptyComponentGeometry.olean",
+          "tmp/C1594ActualEmptyComponentGeometry.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 11.272,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c785-actual-empty-and-full-components-strict/results.json",
+        "receipt_sha256": "935c47acdc730a3a2500c78cc4022ae87f31c7e14112114d57eadba73934fee6",
+        "log_path": "tmp/c785-actual-empty-and-full-components-strict/C1594ActualEmptyComponentGeometry.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1595ActualThirtyThreeAComponentSharpGain.lean",
+      "target": "Boltzmann/Estimates/ActualThirtyThreeAComponentSharpGain.lean",
+      "source_sha256": "85c8c7085d509eefbfe8bd5f7b6dee46de2ed643a7bd88d9c036c3eee90756a6",
+      "sha256": "f043401881bbc9a59b584ec1e9e995ada5376860c887b32c640eef9d117719b1",
+      "lines": 156,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualThirtyThreeAComponentSharpGain.exists_original_fixed_ports_sharp_gain_and_profile_pairing"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "248f1be96c46a5106bf521575bdc22c2f4c138ed360813a37e5b7ada027d49ea"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualThirtyThreeAComponentSharpGain.exists_original_fixed_ports_sharp_gain_and_profile_pairing",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "248f1be96c46a5106bf521575bdc22c2f4c138ed360813a37e5b7ada027d49ea"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1595ActualThirtyThreeAComponentSharpGain.lean",
+        "source_sha256": "85c8c7085d509eefbfe8bd5f7b6dee46de2ed643a7bd88d9c036c3eee90756a6",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1595ActualThirtyThreeAComponentSharpGain.olean",
+          "tmp/C1595ActualThirtyThreeAComponentSharpGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 13.968,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c786-actual-thirty-three-a-and-empty-own-norm-strict/results.json",
+        "receipt_sha256": "1ab02488c72163f9395854689033685776de1e9feb51f415b0b2c8dda5209fe7",
+        "log_path": "tmp/c786-actual-thirty-three-a-and-empty-own-norm-strict/C1595ActualThirtyThreeAComponentSharpGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1596ActualFourComponentCompositeSharpGain.lean",
+      "target": "Boltzmann/Estimates/ActualFourComponentCompositeSharpGain.lean",
+      "source_sha256": "4f2c0d02af453c210445f57e535d83d0715745d90d588b5ea72ed6afdd76547c",
+      "sha256": "6debaff05abc453541f9892ead1510c37f4e77d1849319f75cd2d175c206111b",
+      "lines": 119,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFourComponentCompositeSharpGain.exists_full_family_memLp_integrable_and_composite_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "5b8213f63b379e251f77e6d7e54ed5b1ae7c28e139e56aa7acfc5d6d13c91a8c"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFourComponentCompositeSharpGain.exists_full_family_memLp_integrable_and_composite_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "5b8213f63b379e251f77e6d7e54ed5b1ae7c28e139e56aa7acfc5d6d13c91a8c"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1596ActualFourComponentCompositeSharpGain.lean",
+        "source_sha256": "4f2c0d02af453c210445f57e535d83d0715745d90d588b5ea72ed6afdd76547c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1596ActualFourComponentCompositeSharpGain.olean",
+          "tmp/C1596ActualFourComponentCompositeSharpGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 7.268,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c785-actual-empty-and-full-components-strict/results.json",
+        "receipt_sha256": "935c47acdc730a3a2500c78cc4022ae87f31c7e14112114d57eadba73934fee6",
+        "log_path": "tmp/c785-actual-empty-and-full-components-strict/C1596ActualFourComponentCompositeSharpGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1597ActualEmptyComponentOwnNormBound.lean",
+      "target": "Boltzmann/Estimates/ActualEmptyComponentOwnNormBound.lean",
+      "source_sha256": "74f815abab37f5a7c098f4836dafa8d56561504eb2a5ae6145f51a576592a682",
+      "sha256": "b8599f01e3a42bf4e66abafb94eee0abc7c17fa5ea495301ced17ff9abd1bdbb",
+      "lines": 114,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualEmptyComponentOwnNormBound.exists_full_family_source_eq_ambient_and_own_norm_bound"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "106a8778f17535f5198891a8f3778221d835db8e5c8b21ff0b29b0b3f266de4d"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualEmptyComponentOwnNormBound.exists_full_family_source_eq_ambient_and_own_norm_bound",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "106a8778f17535f5198891a8f3778221d835db8e5c8b21ff0b29b0b3f266de4d"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1597ActualEmptyComponentOwnNormBound.lean",
+        "source_sha256": "74f815abab37f5a7c098f4836dafa8d56561504eb2a5ae6145f51a576592a682",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1597ActualEmptyComponentOwnNormBound.olean",
+          "tmp/C1597ActualEmptyComponentOwnNormBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 7.968,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c786-actual-thirty-three-a-and-empty-own-norm-strict/results.json",
+        "receipt_sha256": "1ab02488c72163f9395854689033685776de1e9feb51f415b0b2c8dda5209fe7",
+        "log_path": "tmp/c786-actual-thirty-three-a-and-empty-own-norm-strict/C1597ActualEmptyComponentOwnNormBound.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedEnd_isBottomEnd",
+    "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedBottomChart",
+    "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedBottomChart_apply",
+    "Boltzmann.Molecule.ActualSingleFixedNativeChart.measurePreserving_fixedBottomChart",
+    "Boltzmann.Molecule.ActualSingleFixedNativeChart.lintegral_joint_allFixed_retainedBottom_test",
+    "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedEnd_isTopEnd",
+    "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedTopChart",
+    "Boltzmann.Molecule.ActualSingleFixedNativeChart.fixedTopChart_apply",
+    "Boltzmann.Molecule.ActualSingleFixedNativeChart.measurePreserving_fixedTopChart",
+    "Boltzmann.Molecule.ActualSingleFixedNativeChart.lintegral_joint_allFixed_retainedTop_test",
+    "Boltzmann.Molecule.PrintedIncomingContactAlmostEverywhere.ae_unique_printed_contact_iff_strict",
+    "Boltzmann.Molecule.ActualSingleFixedComponentJointKernel.exists_actual_joint_kernel",
+    "Boltzmann.Molecule.ActualFourComponentSharpLogBound.exists_full_family_memLp_integrable_and_abs_associatedIntegral_le_log",
+    "Boltzmann.Molecule.ActualSingleFixedComponentSharpLogBound.exists_actual_joint_kernel_and_sharp_log_bound",
+    "Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount.canonical_singleton_edgeCount_eq_seven",
+    "Boltzmann.Molecule.ActualEmptyComponentGeometry.exists_original_empty_edge_zero_atoms_and_full",
+    "Boltzmann.Molecule.ActualThirtyThreeAComponentSharpGain.exists_original_fixed_ports_sharp_gain_and_profile_pairing",
+    "Boltzmann.Molecule.ActualFourComponentCompositeSharpGain.exists_full_family_memLp_integrable_and_composite_gain",
+    "Boltzmann.Molecule.ActualEmptyComponentOwnNormBound.exists_full_family_source_eq_ambient_and_own_norm_bound"
+  ],
+  "transform": "Ten exact import/status-only promotions preserve nineteen public declarations (two definitions and seventeen theorems), three private declarations (two definitions and one theorem) and all twenty-two complete named headers. Whole-source hashes freeze every proof, option, command placement and exact EOF. C1588 preserves all five complete shared-context commands and its where/direct/inline-rfl header forms; the remaining contexts are empty. Local priority900 Fintype attributes occur only in C1591/C1592/C1596. No prose substitution or old-source edit is authorized. Native scalar-one ALL-fixed charts and arbitrary measurable joint laws use unchanged original retained sources and signed clocks; bottom law is all-real while the common top law keeps positive dimension/epsilon. The printed weak incoming-contact condition is equivalent to strict contact only almost everywhere on ordinary pair-phase volume, with grazing removed at all real times. Whole-three data supplies its family and actual kernel before the test and yields the SAME strict-D compact input's own-norm logarithmic bound. Whole-four geometry supplies both event-free and original legal three-way full-source gains, preserving inverse epsilon powers, thresholds and real exponents. Actual whole-33A regularity remains explicit while seven edges are derived before fixed-port selection and the signed native RN/common-real-profile pairing. Empty-edge component geometry proves actual source equals ambient volume, justifying its measurable ambient-AE own-norm estimate only in that empty case. No arbitrary singular ambient-AE trace, conditional uniqueness, unrestricted physical Delta, whole Section6 or full Proposition9.1/9.2/9.3 closure is claimed. C1598 and later are excluded. Each source requires its own current-hash successful row; C1588's successful c782 retry5 row does not certify its later-failing batch."
+}
