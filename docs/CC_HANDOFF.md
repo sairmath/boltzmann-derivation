@@ -1,5 +1,85 @@
 # CC handoff: Boltzmann formalization
 
+## C733: Exact original fixed-top source and normalized angular formula
+
+C732 actually pushed f8c0680ca276fba64364826f725aea6ce12962c9, tree f5124389440586ac229de0ff09c37fb95d1a60c8.
+Its production build completed actual0/70.042s and
+all5 actual-path strict checks completed actual0/127.264s.
+The unchanged full verification completed actual0/139.35s,
+with log SHA256 292e4874038562e1dbe57c6c8e8a16f7637cf8ea2bf6a9a5b0f288b453b230fd.
+The actual pushed receipt is tmp/c732-finalization.json,
+SHA256 06aa4e546c27c684f52124cfcde268c2738f7aea7b6bba4814e8899e0e4ec57f.
+These historical C732 results are not C733 production evidence.
+
+C733 proves the exact native source and normalized angular formula at an
+ORIGINAL fixed top-first edge. Both the original incidence and the given
+schedule/presentations remain unchanged. The literal two-top-end shape
+and sole fixed top-first edge are retained; empty spectator ends are
+excluded by those hypotheses, not silently removed from the carrier.
+
+C1478 identifies the existing complementary top-line carrier with the
+second original top phase. Native product volume becomes native phase
+volume with coefficient one. The actual singleton backward recursion
+and terminal raw chart then retain the SAME measurable ENNReal test of
+ALL original edge phases and the original signed atom time at EACH
+supplied fixed tuple. For C, the local law is reverseContactKernel; for
+O it is the unchanged ordinary overlap kernel. This source identity has
+no positivity, dimension, contact-existence or finite-mass hypothesis.
+
+C1479 assumes d>0 and epsilon>0. For C, a genuine measure-preserving
+velocity negation on the complementary phase converts the reverse law
+to the existing forward contact law with anchor (x,-v). The original
+second top is recovered by velocity reversal, and reverseOutput restores
+the original bottom phases and clock -s. For O these maps are identities,
+the anchor is (x,v), and the original clock is s. No positive clock window
+or reflected time-domain identity is substituted for the original test.
+
+The BOTH-kind first-fixed position/sphere theorem and measurable Tonelli
+reordering produce native signed-real-clock, unnormalized collision-sphere
+and native velocity integration in that order. The incoming negative-part
+flux -min(inner(anchor.v-velocity,omega),0) remains explicit. Actual
+geometry gives two lines, four edges and three star edges, so the original
+associated epsilon factor cancels EXACTLY one epsilon^(d-1) surface factor.
+There is no remaining radius prefactor and no sphere probability scaling.
+
+Measurable tests may take infinity; no integrability, source law,
+finite-total measure, support or ambient-AE restriction is assumed.
+No analytic bound, own ambient norm gain, arbitrary physical fixed-fiber
+identification, profile convergence, full P9.2/Section6 or cutting/algorithm
+claim follows in this cohort. C1480/C1481 are excluded.
+
+2 new modules / 576 production lines / 2 public /
+3 private; 12 intended paths, with NO old-source edits.
+Counts: 4735 imports / 31815 blueprint / 29663 audit.
+[C733 source map](ACTUAL_FIXED_TOP_ANGULAR_C733.md) records exact source and receipt hashes.
+
+Production60818 completed actual0: build68.858s and all4 actual-path
+strict checks104.27s, with trust0/warningAsError/autoImplicitfalse flags.
+Both source logs plus umbrella are empty; all29663 audited declarations
+are unique and standard-only. Two public theorems occur once; all three
+private helpers stay excluded. No old-source edit. ROOT and independent
+exact receipt QA PASS. Strict-results SHA256 c9570c5a8cd73c40287fc45105df4ce85613db02887dafc9835a6a2e6a273921.
+Only five evidence/resumption documents change; both sources, all five
+full public/private theorem headers, empty contexts/attributes, registries,
+metadata and historical freezes remain unchanged. The actual original
+fixed-top source retains the SAME complete raw test at EACH fixed tuple.
+Native complementary phase volume has coefficient one; C reverses
+velocity and has original clock -s, while O is unchanged with clock s.
+The angular formula uses signed time, unnormalized native sphere and
+native velocity volume. The original associated factor cancels exactly
+one epsilon^(d-1) radius factor; the negative-part flux remains explicit.
+C1478 needs no positive dimension/epsilon; C1479 needs d>0 and epsilon>0,
+without a smallness threshold. Infinite measurable ENNReal tests are
+allowed without a source-law, integrability or finite-mass premise.
+No positive-D substitution, ambient-AE trace, analytic estimate, physical
+fixed-fiber/profile identification, full P9.2/Section6, unrestricted Delta
+or algorithmic closure is claimed. C1480/C1481 are excluded.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C733 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C732: Full weighted estimates with the sharp input's own norm
 
 C731 actually pushed 1abb553b1fd8ef7cc5d51fe082601ebfc0aa21c0, tree 503837b4fc5f31d6fd965cafef15d84626fd27e0.

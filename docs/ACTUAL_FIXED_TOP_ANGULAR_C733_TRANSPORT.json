@@ -1,0 +1,149 @@
+{
+  "base": "f8c0680ca276fba64364826f725aea6ce12962c9",
+  "branch": "proof/actual-fixed-top-angular-c733",
+  "base_finalization": "tmp/c732-finalization.json",
+  "base_finalization_sha256": "06aa4e546c27c684f52124cfcde268c2738f7aea7b6bba4814e8899e0e4ec57f",
+  "inventory": {
+    "modules": 2,
+    "publics": 2,
+    "privates": 3,
+    "lines": 576,
+    "intended_paths": 12,
+    "imports": 4735,
+    "blueprint": 31815,
+    "audit": 29663
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1478ActualOneFixedTopSource.lean",
+      "target": "Boltzmann/Molecule/ActualOneFixedTopSource.lean",
+      "source_sha256": "31e4381c04dbef721246dae1a537e4cdb76c1bf234db99c273166398c7feb42d",
+      "sha256": "a457f0bffb5f7516925fa59e1949f110dc6001ecc05c665b8f218e139617e4a6",
+      "lines": 224,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopSource.lintegral_retainedFixedTopKernel_eq_local"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "3f66f2ff03ba2908a4cc5336863f9edc1cfd54b21f8b87a1ad9dabd0b642ae71"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopSource.lintegral_retainedFixedTopKernel_eq_local",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "3f66f2ff03ba2908a4cc5336863f9edc1cfd54b21f8b87a1ad9dabd0b642ae71"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1478ActualOneFixedTopSource.lean",
+        "source_sha256": "31e4381c04dbef721246dae1a537e4cdb76c1bf234db99c273166398c7feb42d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1478ActualOneFixedTopSource.olean",
+          "tmp/C1478ActualOneFixedTopSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.208,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c733-actual-one-fixed-top-source-strict/results.json",
+        "receipt_sha256": "0ccd049dee623bbf286574149007e96207612e1bb6a60b0d02716d41b796dc55",
+        "log_path": "tmp/c733-actual-one-fixed-top-source-strict/C1478ActualOneFixedTopSource.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1479ActualOneFixedTopAngular.lean",
+      "target": "Boltzmann/Molecule/ActualOneFixedTopAngular.lean",
+      "source_sha256": "7c48e60fe40a4c561823c0ef73fb736a10860f91d526017fc8226b4acce18431",
+      "sha256": "0a8d1a7171fb8ef5c3962c49ed5f5f582e9500252121e745ac24b1eeccd0ab4f",
+      "lines": 352,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopAngular.lintegral_retainedFixedTopKernel_normalized_angular"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualOneFixedTopAngular.normalization",
+          "Boltzmann.Molecule.ActualOneFixedTopAngular.lintegral_three_rotate",
+          "Boltzmann.Molecule.ActualOneFixedTopAngular.lintegral_regularContact_fixedFirst_phase_sphere"
+        ]
+      },
+      "signature_sha256": [
+        "a337e5b07357cf4da0113ffb644dca330859296324c227c718f2aabd61d72635"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopAngular.lintegral_retainedFixedTopKernel_normalized_angular",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "a337e5b07357cf4da0113ffb644dca330859296324c227c718f2aabd61d72635"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopAngular.normalization",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "7176a6c369d692e59145c35059838fe4282d66dc3570a4e1af8758c9a2494b49"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopAngular.lintegral_three_rotate",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "a4a76e2dfda130ec986d43b6ac914eb6d446025cb4af18159a7357efc24e3f49"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopAngular.lintegral_regularContact_fixedFirst_phase_sphere",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "46f746733c54ec7b5d912d39f74f15d7bd4f432a449702e6ed6a6b2bd92b49da"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1479ActualOneFixedTopAngular.lean",
+        "source_sha256": "7c48e60fe40a4c561823c0ef73fb736a10860f91d526017fc8226b4acce18431",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1479ActualOneFixedTopAngular.olean",
+          "tmp/C1479ActualOneFixedTopAngular.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.274,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c733-actual-one-fixed-top-angular-strict-retry2/results.json",
+        "receipt_sha256": "45f3aaeeca800c3cbd4d0fcf9d02e5885473e48db3f9b6e3bdd627d26b92bac3",
+        "log_path": "tmp/c733-actual-one-fixed-top-angular-strict-retry2/C1479ActualOneFixedTopAngular.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualOneFixedTopSource.lintegral_retainedFixedTopKernel_eq_local",
+    "Boltzmann.Molecule.ActualOneFixedTopAngular.lintegral_retainedFixedTopKernel_normalized_angular"
+  ],
+  "transform": "Two exact import/status-only promotions preserve original Boltzmann.Molecule namespaces, two full public theorem headers, three full private theorem headers and empty shared variable/local-attribute contexts. Both targets are in Molecule; C1479 imports promoted C1478. Each current-hash successful own-label strict row is required; no historical failed angular batch is certified. C1478 derives native complementary-top volume with coefficient one from the literal two-top/sole-fixed-top-first shape, then expands the actual singleton backward source with the SAME complete original all-edge and signed-time test at EACH supplied fixed tuple. C uses reverseContactKernel; O uses its unchanged overlap kernel. C1479 applies genuine phase-volume velocity negation for C and identity for O, the existing BOTH-kind first-fixed position/sphere formula and measurable Tonelli reordering. Actual line/edge/star counts prove two lines, four edges, three stars and the exact cancellation of the original associated factor with the single epsilon^(d-1) surface radius power. The native sphere remains unnormalized; the negative-part incoming flux and complete original decoder remain explicit. C has original clock -s and O clock s; no original D window is replaced. The source law needs no positive dimension/epsilon; the angular theorem needs d>0 and epsilon>0, no smallness threshold. Measurable ENNReal tests may be infinite. No supplied source/finite-mass/integrability or ambient-AE premise, old-source edit, visibility export, analytic bound, arbitrary physical fixed-fiber identification, full P9.2/Section6, native singular cutting or external algorithm claim is included. C1480/C1481 are excluded."
+}
