@@ -1,5 +1,60 @@
 # Paper-to-Lean crosswalk
 
+## C707: Original profile output, ambient input norm and sharp domain (2026-09-20)
+
+C706 actually pushed 9d813204381870e27a6e2d34532c9d30591784ca, tree 885952c2666663a0ad5d8709b156b0ae0e4a17d3.
+Its completed production receipts record build actual0/363.245s
+and all12 actual-path strict checks actual0/447.889s.
+The unchanged full verification completed actual0/195.756s,
+log SHA256 c4dc22761dc59cab83454bcf5f5985a25c28f7430685ea0bfb673403fe8c958f.
+`tmp/c706-finalization.json` records pushed=true at the exact C707 base;
+its SHA256 is 29d53b7966ae13993d6142cd82c60a5c8e4874d253a178c10932ef9a82b38c5c.
+These are historical C706 results, not C707 production evidence.
+
+C707 follows Definition7.3/Remark7.4, printed64--65, and P9.3(2), Case3,
+printed78--82. The SAME explicit positive/negative native densities give a
+signed compact-profile distribution and every measurable native-L1 boundary
+test pairing. The ambient-norm consumer removes the supplied unit bound
+for continuous compact Q: continuity and original open-D support give a
+pointwise bound by Q's OWN ordinary all-edge/time essential norm, including
+the zero-norm case. It never restricts ambient AE data to a singular source.
+Actual nonserial unwindowed clock injectivity and endpoint avoidance yield
+strict-D frontier nullity; the reusable two-sided cutoff squeeze gives the
+signed common-scale limit for D.indicator Q, with Q continuous compact.
+Printed finite phase boxes and layer support can discharge compactness,
+but do NOT discharge continuity or prove an arbitrary physical-input limit.
+
+6 new modules / 1209 new lines / 10 new-source public /
+3 new private; one old visibility-only export and two old
+public-statement-identical proof refactors. Exactly 11 new registrations;
+all 3 old public declarations remain registered once.
+19 intended paths / 4636 imports / 31656 blueprint / 29504 audit.
+[C707 source map](ORIGINAL_PROFILE_NORM_C707.md) records actual hashes and receipts.
+Historical C674/C675 freezes remain unchanged; the C707 freeze separately
+records the exact diagonal visibility and generic-wrapper proof exceptions.
+
+Production80611 completed actual0: build231.943s and all11 actual-path
+strict checks378.829s, with trust0/warningAsError/autoImplicitfalse flags.
+Nine source logs plus umbrella are empty; all29504 audited declarations are
+unique and standard-only. Root/independent exact receipt QA PASS.
+Strict-results SHA256 147bdd1d5f3ac6afb00122adfbc16b0124e6fa4c9831f67a8122e961e2439ab8.
+Only five evidence/resumption documents change; sources, the exact diagonal
+visibility and two statement-preserving proof refactors, public registries
+and current freeze/transport remain unchanged. Stable unchanged full and
+final QA remain required before checkpoint.
+
+The quantitative signed-output endpoints retain actual RawIncidence.upsilon d,
+real Cstar, the original C/C geometry, fixed F.top0/G.bottom1 and full raw
+support. Their scale is chosen after d,n0,tau and before geometry/Cstar/Q.
+The sharp-D geometry theorem needs neither whole33A shape nor C-kind; its
+generic provider explicitly requires nullity for the SAME source, which the
+actual nonserial consumer proves. No finite-total-source or global Q-L1
+premise is added. Native dimension-two sphere atoms remain. These are joint
+regular-source/distribution statements, not every-prescribed-fiber equality,
+arbitrary physical Q, general upsilon, unrestricted Delta, fullP9.3/P9.7/
+Section6 or independent first-eight closure. External ownership unchanged.
+
+
 ## C706: Explicit normalized native density and logarithmic bound (2026-09-20)
 
 C705 actually pushed 9681f9c6addb7f30abff9de94196af873db93f47, tree 80190676310126f82f8367b6bc8f289465df3f4a.

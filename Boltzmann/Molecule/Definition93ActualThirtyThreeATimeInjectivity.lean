@@ -49,7 +49,7 @@ private def swapPresentation {M : RawIncidence} {atom : M.Atom}
   bottom_exhaustive port member := (presentation.bottom_exhaustive port member).symm
   top_exhaustive port member := (presentation.top_exhaustive port member).symm
 
-private theorem diagonal_any_slots
+theorem diagonal_any_slots
     {d : ℕ} (data : MoleculeData) (wellFormed : data.WellFormed)
     (F G : data.incidence.Atom) (different : F ≠ G)
     (exhaustive : ∀ atom : data.incidence.Atom, atom = F ∨ atom = G)
