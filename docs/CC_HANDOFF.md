@@ -1,5 +1,87 @@
 # CC handoff: Boltzmann formalization
 
+## C719: Original free-upsilon whole source, marginal and signed pairing
+
+C718 actually pushed b21af740c249b80ab01260c5af1f623468bdf553, tree 1dca023bf0a5c6f2312c4640843e5b3f9b74d653.
+Its production build completed actual0/419.568s and
+all8 actual-path strict checks completed actual0/195.815s.
+The unchanged full verification completed actual0/132.877s,
+with log SHA256 e2996d0c25c445298950a255a70ebf841ef51bf347003c5d660508d11ebebdfb.
+The actual pushed receipt is `tmp/c718-finalization.json`,
+SHA256 a01e2b05b6d12ad63c5ab87aa332bcb960dca1bdebc5c117a796ec98e58a5499.
+These historical C718 results are not C719 production evidence.
+
+C719 retains the actual original nonserial graph, fixed flags, SAME full
+raw Q and scheduled regular joint measure. The bond is F.bottom1=G.top0;
+the fixed ends are F.top0/G.bottom1. Original signed clocks, strict time
+domain, speed boxes and distinct-incident-edge separation are unchanged.
+
+The geometric dimension-only scale from C718 precedes epsilon and EVERY
+real 0<upsilon<1/(6*d), d>=2. Four genuinely disjoint raw sign indicators
+partition the SAME full test. Zero inner products belong only to their
+nonpositive branches. Each branch is bounded before exact finite
+addition; no termwise conclusion is inferred from an aggregate estimate.
+Actual native perpendicular-sphere reflection preserves unnormalized
+sphere masses, including the genuine d=2 atoms. Four coefficients two
+give eight, retaining both scalar fluxes and original layer windows.
+
+The logarithmic scale is the minimum of that geometric scale and
+exp(-max(1,128*S.toReal^2*tau^2)), where S is the actual native reference
+perpendicular-sphere mass. It is chosen after d, reference normal and
+layer width, BEFORE epsilon, upsilon, all original geometry, real Cstar
+and tests. The radius is |log epsilon|^Cstar; the exact coefficient is
+absorbed into epsilon^upsilon*|log epsilon|^(4*Cstar+1).
+Cstar is any REAL value, with no rounding or imposed sign.
+The measurable ENNReal boundary test may have infinite native mass.
+
+Indicator tests give domination of the actual absolute-Q weighted
+ALL-fixed marginal. Native volume is proved sigma-finite; the RN bound
+comes from its actual measure domination and the unconditional
+setLIntegral_rnDeriv_le inequality. No absolute-continuity, finite-source,
+finite-marginal, global Q-L1 or supplied source/density-law premise is
+added. Two short local measure arguments remain private and unregistered.
+
+Positive and negative parts of the SAME measurable real Q inherit its
+unit bound and original support. Each normalized nonnegative RN part
+is bounded by the same gain, so their difference has coefficient ONE,
+not twice that gain. The signed representative is measurable and obeys
+the native essential-infinity bound for every printed free upsilon.
+Every measurable native-L1 real boundary test has the exact original
+source pairing; both source-product and boundary-product integrability
+are derived before integral subtraction.
+
+This is the actual weak native marginal/signed pairing endpoint.
+No continuity or compactness premise is needed, but the original support
+and unit input bound remain. It does not assert a profile limit for
+arbitrary measurable inputs, a free-upsilon all-component dispatcher,
+an equality on every prescribed physical fiber, unrestricted Delta or
+full P9.3/Section6 closure. C718's canonical paper-box profile theorem
+remains a separate result and is not silently upgraded to free upsilon.
+No existing source, visibility qualifier or historical freeze is edited.
+
+4 new modules / 653 production lines / 4 public /
+2 private; 14 intended paths, with NO old-source edits.
+Counts: 4686 imports / 31722 blueprint / 29570 audit.
+[C719 source map](ORIGINAL_FREE_UPSILON_SIGNED_SOURCE_C719.md) records exact source and receipt hashes.
+
+Production94523 completed actual0: build98.304s and all6 actual-path
+strict checks138.734s, with trust0/warningAsError/autoImplicitfalse flags.
+Four source logs plus umbrella are empty; all29570 audited declarations are
+unique and standard-only. Four new public registrations occur once; the two
+private C1429 helpers stay unregistered. Root/independent exact receipt QA PASS.
+Strict-results SHA256 071711c80cefd635889207fc151e4317f598330bb1ea69beb93eecdcb0d3eb89.
+Only five evidence/resumption documents change; the exact four promoted
+sources, public registries, current freeze/transport and all old proofs
+remain unchanged. The actual free-exponent four-branch source gain, literal
+4*Cstar+1 log absorption, original weighted marginal and signed native-L1
+pairing retain their stated scope; no free-exponent profile/component
+dispatcher, every-fixed physical trace or full P9.3 is claimed here.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C719 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C718: Free-upsilon original one-branch source and canonical paper-box output
 
 C717 actually pushed d57c0a321d6b2f9fed875a92ebf1618c46e63f5d, tree 63480c6e045e612fcac25df9af18d41f9bf1ad78.
