@@ -33,7 +33,7 @@ open scoped ENNReal
 
 noncomputable section
 
-private theorem lintegral_clock_smul {d : ℕ} {delta : ℝ}
+theorem lintegral_clock_smul {d : ℕ} {delta : ℝ}
     (different : delta ≠ 0) (Q : Position d → ℝ≥0∞) :
     (∫⁻ z, Q (delta • z) ∂(volume : Measure (Velocity d))) =
       (ENNReal.ofReal (|delta| ^ d))⁻¹ *

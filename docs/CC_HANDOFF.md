@@ -1,5 +1,89 @@
 # CC handoff: Boltzmann formalization
 
+## C718: Free-upsilon original one-branch source and canonical paper-box output
+
+C717 actually pushed d57c0a321d6b2f9fed875a92ebf1618c46e63f5d, tree 63480c6e045e612fcac25df9af18d41f9bf1ad78.
+Its production build completed actual0/91.168s and
+all7 actual-path strict checks completed actual0/169.165s.
+The unchanged full verification completed actual0/140.515s,
+with log SHA256 3f31547e9359a2094ffd5fd3f93f2715e4e124b2e7c6cca54edde074e39ab51f.
+The actual pushed receipt is `tmp/c717-finalization.json`,
+SHA256 f14cb408423de58ccd2b77e7ff2001b577618738762361104288ecd26a70a418.
+These historical C717 results are not C718 production evidence.
+
+C718 contains two distinct direct-paper advances, not a merged free-exponent
+profile theorem. The native/free-upsilon chain keeps every real exponent
+0 < upsilon < 1/(6*d), d>=2, with a dimension-only positive scale chosen
+BEFORE upsilon and all original geometry/tests. The reference residual
+scale uses 1/(6*d); epsilon<=1 gives the required inclusion of the actual
+separated branch into that reference branch. The actual signed-clock Haar
+factor |timeG-timeF|^(-d) and both inverse relative-speed factors are retained.
+No test measurability or finiteness is needed at this native integral step.
+
+The SAME decoded original raw Q and literal disjoint sign branch are then
+retained in the shared-velocity bound. Original nonzero-Q support supplies
+the clock gap; if the gap fails, the actual entire integrand is zero.
+No transformed gap, chosen source law or replacement position-only input
+is assumed. The final one-branch source theorem uses measurable ENNReal
+Q<=1 and arbitrary measurable ENNReal H, including infinite boundary mass.
+Its original nonserial geometry is bond F.bottom1=G.top0 with fixed
+F.top0/G.bottom1, and the actual scheduled source is unchanged.
+Normalization cancels exactly one of two native radius factors. Both
+genuine native sphere masses, both scalar fluxes and original layer windows
+give the coefficient 2*ofReal(epsilon^upsilon)*S_refF*S_refG*
+ofReal(2*R)^4*ofReal(tau)^2 times the SAME native ALL-fixed boundary mass.
+Only ONE disjoint raw sign branch is estimated, including its zero-sign
+ownership; there is no overlapping-hemisphere partition.
+
+Separately, the all-case canonical component paper-box endpoint reuses
+C717 without changing its canonical RawIncidence.upsilon d. Original
+position and velocity boxes give a compact continuous replacement base
+whose sharp test is equal at EVERY raw point to the original sharp test.
+Thus no compact-base premise remains, but continuity of the original base,
+its literal strict-time domain and SAME original phase-box/gap support
+remain. The component's genuine original presentations precede schedule,
+real Cstar, centers and baseQ. The OWN sharp raw ambient norm, including
+zero norm, controls the essential norm of the represented output.
+Both product-integrability conclusions, all native-L1 pairings and every
+valid common-profile limit are retained. The gain is still the maximum
+of the three FULL real logarithmic exponents, so negative Cstar is not
+replaced by a maximum of coefficients. This is not the free-upsilon endpoint.
+
+Only lintegral_clock_smul and window_integral_le are made public in their
+existing modules, by deleting each private qualifier exactly once.
+Their complete statements, proof bodies and prose are unchanged. The
+window proof's restrict_of_zero_off remains private and unregistered.
+
+4 new modules / 875 new production lines / 5 new public / 0 new private,
+plus two exact old visibility exports. 6 touched Lean files /
+1365 lines / 9 public / 1 private;
+7 NEW registry entries. Two old public declarations remain once;
+the one remaining private helper is not registered.
+Counts: 4682 imports / 31718 blueprint / 29566 audit; 16 intended paths.
+[C718 source map](ORIGINAL_FREE_UPSILON_SOURCE_C718.md) records exact source/receipt hashes.
+
+Production64846 completed actual0: build419.568s and all8 actual-path
+strict checks195.815s, with trust0/warningAsError/autoImplicitfalse flags.
+Four new source logs, both existing visibility providers and umbrella are
+empty; all29566 audited declarations are unique and standard-only.
+Seven new registrations occur once; two old public declarations remain
+once and restrict_of_zero_off stays private/unregistered.
+Root/independent exact receipt QA PASS. Each of the two old sources has only
+one private qualifier removed; its proof, statement and prose are unchanged.
+The ordered dual-source strict-only export receipt is checked separately.
+Strict-results SHA256 09d7e3eb101b2eb8ece042a593cd4a1195509332e8c44d4941ec5836892682f6.
+Only five evidence/resumption documents change after strict verification;
+all touched sources, registries, imports, transport and freezes remain fixed.
+Free-upsilon ONE-branch source and canonical all-case paper-box output remain
+separate results, with original source/support, signed clocks and native
+measures intact. No free-upsilon profile/RN or prescribed physical-fiber law
+is claimed; continuity remains in the canonical paper-box profile result.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C718 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C717: Original component sharp-profile output without serial-case premises
 
 C716 actually pushed 5e9610b56f6d2cadb9221885be224fe1406f2c22, tree 3ed70012224c314cf65bae38ae3524edc92574c5.

@@ -1,0 +1,456 @@
+{
+  "base": "d57c0a321d6b2f9fed875a92ebf1618c46e63f5d",
+  "branch": "proof/free-upsilon-original-source-c718",
+  "base_finalization": "tmp/c717-finalization.json",
+  "base_finalization_sha256": "f14cb408423de58ccd2b77e7ff2001b577618738762361104288ecd26a70a418",
+  "inventory": {
+    "modules": 4,
+    "publics": 5,
+    "privates": 0,
+    "lines": 875,
+    "visibility_updates": 2,
+    "exposed_publics": 2,
+    "registry_additions": 7,
+    "preserved_existing_publics": 2,
+    "touched_modules": 6,
+    "touched_publics": 9,
+    "touched_privates": 1,
+    "touched_lines": 1365,
+    "intended_paths": 16,
+    "imports": 4682,
+    "blueprint": 31718,
+    "audit": 29566
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1423NativeFreeUpsilonTerminalPositionGain.lean",
+      "target": "Boltzmann/Molecule/NativeFreeUpsilonTerminalPositionGain.lean",
+      "source_sha256": "113277bb65cadffa26aafbabfd43af72fd63f1217d33a5e3db6d1649eba18f16",
+      "sha256": "c87339f67b0790f6ced4ea624955f0d153afd1c45364d31a1c3847c14acf0c3e",
+      "lines": 247,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeFreeUpsilonTerminalPositionGain.uniform_native_coefficient_le",
+          "Boltzmann.Molecule.NativeFreeUpsilonTerminalPositionGain.exists_positive_scale_lintegral_weighted_terminalPositionMap_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "7c2c5f2e0df7a567ca8d37b97ef681c17f0e00c81c7e37ca18fd061187352552",
+        "cc5bd276ae861e4c254b6ef49e02548a5493f06159ffa68e042242a7f9762358"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.NativeFreeUpsilonTerminalPositionGain.uniform_native_coefficient_le",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "7c2c5f2e0df7a567ca8d37b97ef681c17f0e00c81c7e37ca18fd061187352552"
+        },
+        {
+          "name": "Boltzmann.Molecule.NativeFreeUpsilonTerminalPositionGain.exists_positive_scale_lintegral_weighted_terminalPositionMap_le",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "cc5bd276ae861e4c254b6ef49e02548a5493f06159ffa68e042242a7f9762358"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1423NativeFreeUpsilonTerminalPositionGain.lean",
+        "source_sha256": "113277bb65cadffa26aafbabfd43af72fd63f1217d33a5e3db6d1649eba18f16",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1423NativeFreeUpsilonTerminalPositionGain.olean",
+          "tmp/C1423NativeFreeUpsilonTerminalPositionGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.401,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c718-original-free-upsilon-source-strict/results.json",
+        "receipt_sha256": "3f861972bc078c97b948b6afdce3827365b08596661f02b0b17214d2eada0430",
+        "log_path": "tmp/c718-original-free-upsilon-source-strict/C1423NativeFreeUpsilonTerminalPositionGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1425NativeFreeUpsilonTerminalMarginal.lean",
+      "target": "Boltzmann/Molecule/NativeFreeUpsilonTerminalMarginal.lean",
+      "source_sha256": "826628e1f83f00d7ca9b750cc064f7f7b8f68a13243b05fb9e71e1bad80495ae",
+      "sha256": "70c34fbf84adbba002b61b2cd352144a2dec2f67294ca2cd889efe1b7daccc4f",
+      "lines": 187,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeFreeUpsilonTerminalMarginal.exists_positive_scale_branch_shared_integral_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "028660ad5dd666eb087e7202b721d20437dcd6cc73ce52f5478ae7856895168b"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.NativeFreeUpsilonTerminalMarginal.exists_positive_scale_branch_shared_integral_le",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "028660ad5dd666eb087e7202b721d20437dcd6cc73ce52f5478ae7856895168b"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1425NativeFreeUpsilonTerminalMarginal.lean",
+        "source_sha256": "826628e1f83f00d7ca9b750cc064f7f7b8f68a13243b05fb9e71e1bad80495ae",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1425NativeFreeUpsilonTerminalMarginal.olean",
+          "tmp/C1425NativeFreeUpsilonTerminalMarginal.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.901,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c718-original-free-upsilon-source-strict/results.json",
+        "receipt_sha256": "3f861972bc078c97b948b6afdce3827365b08596661f02b0b17214d2eada0430",
+        "log_path": "tmp/c718-original-free-upsilon-source-strict/C1425NativeFreeUpsilonTerminalMarginal.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1426OriginalFreeUpsilonBranchBoundarySourceGain.lean",
+      "target": "Boltzmann/Molecule/OriginalFreeUpsilonBranchBoundarySourceGain.lean",
+      "source_sha256": "7342808ac4f43634acd588345b28ab26d6bb45eb5e99c8e5ad938f424a42402b",
+      "sha256": "4aebda622e1e5b5f86f88a674b365883379dae743d2c6e62e5e4be47014f96dd",
+      "lines": 301,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalFreeUpsilonBranchBoundarySourceGain.exists_positive_scale_branch_boundary_source_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "b81f3cd5a901624c312666035be254cc2362d69c12f0b0e0a8fb0012e69c983d"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalFreeUpsilonBranchBoundarySourceGain.exists_positive_scale_branch_boundary_source_le",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "b81f3cd5a901624c312666035be254cc2362d69c12f0b0e0a8fb0012e69c983d"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1426OriginalFreeUpsilonBranchBoundarySourceGain.lean",
+        "source_sha256": "7342808ac4f43634acd588345b28ab26d6bb45eb5e99c8e5ad938f424a42402b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1426OriginalFreeUpsilonBranchBoundarySourceGain.olean",
+          "tmp/C1426OriginalFreeUpsilonBranchBoundarySourceGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 22.401,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c718-original-free-upsilon-source-strict/results.json",
+        "receipt_sha256": "3f861972bc078c97b948b6afdce3827365b08596661f02b0b17214d2eada0430",
+        "log_path": "tmp/c718-original-free-upsilon-source-strict/C1426OriginalFreeUpsilonBranchBoundarySourceGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1424OriginalComponentPaperBoxProfileOutput.lean",
+      "target": "Boltzmann/Estimates/OriginalComponentPaperBoxProfileOutput.lean",
+      "source_sha256": "59f71ca4fd1e72789d3cad0e9e784ec3b9011e62c7c708d5288a527a83719121",
+      "sha256": "0caefb755ef11f1e179c148f338a68a54b368d804c9c94f8309c1eaaf7cfb4c4",
+      "lines": 140,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalComponentPaperBoxProfileOutput.exists_positive_scale_component_paper_box_profile_output"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "1f7f884da64d83847b8efedbfa7e6c39459184af9e5df0678ffccb78c547acbe"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalComponentPaperBoxProfileOutput.exists_positive_scale_component_paper_box_profile_output",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "1f7f884da64d83847b8efedbfa7e6c39459184af9e5df0678ffccb78c547acbe"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1424OriginalComponentPaperBoxProfileOutput.lean",
+        "source_sha256": "59f71ca4fd1e72789d3cad0e9e784ec3b9011e62c7c708d5288a527a83719121",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1424OriginalComponentPaperBoxProfileOutput.olean",
+          "tmp/C1424OriginalComponentPaperBoxProfileOutput.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.663,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c718-original-component-paper-box-strict-retry1/results.json",
+        "receipt_sha256": "021042f510e4e1742c9a73d9ffd187fe508f16815d6bb01c610d2f0ab726c777",
+        "log_path": "tmp/c718-original-component-paper-box-strict-retry1/C1424OriginalComponentPaperBoxProfileOutput.log"
+      }
+    }
+  ],
+  "visibility_changes": [
+    {
+      "kind": "visibility-only",
+      "source": "Boltzmann/Molecule/NativeTerminalPositionMarginal.lean",
+      "target": "Boltzmann/Molecule/NativeTerminalPositionMarginal.lean",
+      "theorem": "lintegral_clock_smul",
+      "before_sha256": "0b96e159a169af67d11a223575bc2c269b60d6d0aaf13234d7c0b04a78479ad4",
+      "sha256": "2734745f7d27eedc686c08c94e6c9193619309bb9579c99f7a63a5580b8218bd",
+      "source_sha256": "2734745f7d27eedc686c08c94e6c9193619309bb9579c99f7a63a5580b8218bd",
+      "lines": 128,
+      "signature_sha256": "244f91d94ccbe30d2817bf010b212097fd861359114a54d6dacfa06c946ba67e",
+      "transform": {
+        "old": "private theorem lintegral_clock_smul",
+        "new": "theorem lintegral_clock_smul",
+        "occurrences": 1
+      },
+      "before_declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeTerminalPositionMarginal.exists_positive_scale_lintegral_terminalPositionMap_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.NativeTerminalPositionMarginal.lintegral_clock_smul"
+        ]
+      },
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeTerminalPositionMarginal.lintegral_clock_smul",
+          "Boltzmann.Molecule.NativeTerminalPositionMarginal.exists_positive_scale_lintegral_terminalPositionMap_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "new_publics": [
+        "Boltzmann.Molecule.NativeTerminalPositionMarginal.lintegral_clock_smul"
+      ],
+      "preserved_publics": [
+        "Boltzmann.Molecule.NativeTerminalPositionMarginal.exists_positive_scale_lintegral_terminalPositionMap_le"
+      ],
+      "strict_receipt": {
+        "results_path": "tmp/c718-native-helpers-public-strict/results.json",
+        "results_sha256": "f058bd1fdba7057921c7d83ae9ff95620de35008c06e922b762452f8e7bcc250",
+        "row_index": 0,
+        "log_path": "tmp/c718-native-helpers-public-strict/NativeTerminalPositionMarginal.log",
+        "result": {
+          "source": "Boltzmann/Molecule/NativeTerminalPositionMarginal.lean",
+          "theorem": "lintegral_clock_smul",
+          "before_sha256": "0b96e159a169af67d11a223575bc2c269b60d6d0aaf13234d7c0b04a78479ad4",
+          "source_sha256": "2734745f7d27eedc686c08c94e6c9193619309bb9579c99f7a63a5580b8218bd",
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "--trust=0",
+            "-DwarningAsError=true",
+            "-DautoImplicit=false",
+            "-o",
+            ".lake/build/lib/lean/Boltzmann/Molecule/NativeTerminalPositionMarginal.olean",
+            "Boltzmann/Molecule/NativeTerminalPositionMarginal.lean"
+          ],
+          "exit_code": 0,
+          "seconds": 21.531,
+          "log": "tmp/c718-native-helpers-public-strict/NativeTerminalPositionMarginal.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "log_bytes": 0,
+          "lean_num_threads": 2
+        },
+        "completion_path": "tmp/c718-native-helpers-public-strict/completion.json",
+        "completion_sha256": "6b0a87db00912505749fd0afd8b8edffd184593b29c64a0c2e2d62c84da83702",
+        "completion": {
+          "all_exit_zero": true,
+          "source_checks": 2,
+          "predecessor_commit": "d57c0a321d6b2f9fed875a92ebf1618c46e63f5d",
+          "predecessor_tree": "63480c6e045e612fcac25df9af18d41f9bf1ad78",
+          "predecessor_base": "5e9610b56f6d2cadb9221885be224fe1406f2c22",
+          "predecessor_receipt_sha256": "f14cb408423de58ccd2b77e7ff2001b577618738762361104288ecd26a70a418",
+          "runner_sha256": "ca0c14c0ed45a9bfac8c28a3076b69fad8757a18c6e01b8b9dcd1d87e7558ce9",
+          "branch": "proof/free-upsilon-original-source-c718",
+          "sources": [
+            {
+              "source": "Boltzmann/Molecule/NativeTerminalPositionMarginal.lean",
+              "theorem": "lintegral_clock_smul",
+              "before_sha256": "0b96e159a169af67d11a223575bc2c269b60d6d0aaf13234d7c0b04a78479ad4",
+              "source_sha256": "2734745f7d27eedc686c08c94e6c9193619309bb9579c99f7a63a5580b8218bd"
+            },
+            {
+              "source": "Boltzmann/Molecule/OriginalNonserialCCBranchBoundarySourceGain.lean",
+              "theorem": "window_integral_le",
+              "before_sha256": "81c263b11e914c00ca638a871c710a0655e9c0c72c4115f20f53b41615c2d68b",
+              "source_sha256": "d1e071e9b2569ffc884ee265ebf7912b57149b4f6581d6c2e0c76799804b0c17"
+            }
+          ],
+          "results_sha256": "f058bd1fdba7057921c7d83ae9ff95620de35008c06e922b762452f8e7bcc250",
+          "lean_num_threads": 2,
+          "source_jobs": 1,
+          "build_performed": false,
+          "mode": "strict-only-visibility-export"
+        },
+        "runner_path": "tmp/run_c718_visibility_strict.py",
+        "runner_sha256": "ca0c14c0ed45a9bfac8c28a3076b69fad8757a18c6e01b8b9dcd1d87e7558ce9"
+      }
+    },
+    {
+      "kind": "visibility-only",
+      "source": "Boltzmann/Molecule/OriginalNonserialCCBranchBoundarySourceGain.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCBranchBoundarySourceGain.lean",
+      "theorem": "window_integral_le",
+      "before_sha256": "81c263b11e914c00ca638a871c710a0655e9c0c72c4115f20f53b41615c2d68b",
+      "sha256": "d1e071e9b2569ffc884ee265ebf7912b57149b4f6581d6c2e0c76799804b0c17",
+      "source_sha256": "d1e071e9b2569ffc884ee265ebf7912b57149b4f6581d6c2e0c76799804b0c17",
+      "lines": 362,
+      "signature_sha256": "882747106c0e49ffed0ac2a737ca38c44f327db02c2ad2670348d10943a308ae",
+      "transform": {
+        "old": "private theorem window_integral_le",
+        "new": "theorem window_integral_le",
+        "occurrences": 1
+      },
+      "before_declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.exists_positive_scale_branch_boundary_source_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.restrict_of_zero_off",
+          "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.window_integral_le"
+        ]
+      },
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.window_integral_le",
+          "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.exists_positive_scale_branch_boundary_source_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.restrict_of_zero_off"
+        ]
+      },
+      "new_publics": [
+        "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.window_integral_le"
+      ],
+      "preserved_publics": [
+        "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.exists_positive_scale_branch_boundary_source_le"
+      ],
+      "strict_receipt": {
+        "results_path": "tmp/c718-native-helpers-public-strict/results.json",
+        "results_sha256": "f058bd1fdba7057921c7d83ae9ff95620de35008c06e922b762452f8e7bcc250",
+        "row_index": 1,
+        "log_path": "tmp/c718-native-helpers-public-strict/OriginalNonserialCCBranchBoundarySourceGain.log",
+        "result": {
+          "source": "Boltzmann/Molecule/OriginalNonserialCCBranchBoundarySourceGain.lean",
+          "theorem": "window_integral_le",
+          "before_sha256": "81c263b11e914c00ca638a871c710a0655e9c0c72c4115f20f53b41615c2d68b",
+          "source_sha256": "d1e071e9b2569ffc884ee265ebf7912b57149b4f6581d6c2e0c76799804b0c17",
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "--trust=0",
+            "-DwarningAsError=true",
+            "-DautoImplicit=false",
+            "-o",
+            ".lake/build/lib/lean/Boltzmann/Molecule/OriginalNonserialCCBranchBoundarySourceGain.olean",
+            "Boltzmann/Molecule/OriginalNonserialCCBranchBoundarySourceGain.lean"
+          ],
+          "exit_code": 0,
+          "seconds": 21.909,
+          "log": "tmp/c718-native-helpers-public-strict/OriginalNonserialCCBranchBoundarySourceGain.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "log_bytes": 0,
+          "lean_num_threads": 2
+        },
+        "completion_path": "tmp/c718-native-helpers-public-strict/completion.json",
+        "completion_sha256": "6b0a87db00912505749fd0afd8b8edffd184593b29c64a0c2e2d62c84da83702",
+        "completion": {
+          "all_exit_zero": true,
+          "source_checks": 2,
+          "predecessor_commit": "d57c0a321d6b2f9fed875a92ebf1618c46e63f5d",
+          "predecessor_tree": "63480c6e045e612fcac25df9af18d41f9bf1ad78",
+          "predecessor_base": "5e9610b56f6d2cadb9221885be224fe1406f2c22",
+          "predecessor_receipt_sha256": "f14cb408423de58ccd2b77e7ff2001b577618738762361104288ecd26a70a418",
+          "runner_sha256": "ca0c14c0ed45a9bfac8c28a3076b69fad8757a18c6e01b8b9dcd1d87e7558ce9",
+          "branch": "proof/free-upsilon-original-source-c718",
+          "sources": [
+            {
+              "source": "Boltzmann/Molecule/NativeTerminalPositionMarginal.lean",
+              "theorem": "lintegral_clock_smul",
+              "before_sha256": "0b96e159a169af67d11a223575bc2c269b60d6d0aaf13234d7c0b04a78479ad4",
+              "source_sha256": "2734745f7d27eedc686c08c94e6c9193619309bb9579c99f7a63a5580b8218bd"
+            },
+            {
+              "source": "Boltzmann/Molecule/OriginalNonserialCCBranchBoundarySourceGain.lean",
+              "theorem": "window_integral_le",
+              "before_sha256": "81c263b11e914c00ca638a871c710a0655e9c0c72c4115f20f53b41615c2d68b",
+              "source_sha256": "d1e071e9b2569ffc884ee265ebf7912b57149b4f6581d6c2e0c76799804b0c17"
+            }
+          ],
+          "results_sha256": "f058bd1fdba7057921c7d83ae9ff95620de35008c06e922b762452f8e7bcc250",
+          "lean_num_threads": 2,
+          "source_jobs": 1,
+          "build_performed": false,
+          "mode": "strict-only-visibility-export"
+        },
+        "runner_path": "tmp/run_c718_visibility_strict.py",
+        "runner_sha256": "ca0c14c0ed45a9bfac8c28a3076b69fad8757a18c6e01b8b9dcd1d87e7558ce9"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.NativeFreeUpsilonTerminalPositionGain.uniform_native_coefficient_le",
+    "Boltzmann.Molecule.NativeFreeUpsilonTerminalPositionGain.exists_positive_scale_lintegral_weighted_terminalPositionMap_le",
+    "Boltzmann.Molecule.NativeFreeUpsilonTerminalMarginal.exists_positive_scale_branch_shared_integral_le",
+    "Boltzmann.Molecule.OriginalFreeUpsilonBranchBoundarySourceGain.exists_positive_scale_branch_boundary_source_le",
+    "Boltzmann.Molecule.OriginalComponentPaperBoxProfileOutput.exists_positive_scale_component_paper_box_profile_output"
+  ],
+  "exposed_publics": [
+    "Boltzmann.Molecule.NativeTerminalPositionMarginal.lintegral_clock_smul",
+    "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.window_integral_le"
+  ],
+  "registry_additions": [
+    "Boltzmann.Molecule.NativeFreeUpsilonTerminalPositionGain.uniform_native_coefficient_le",
+    "Boltzmann.Molecule.NativeFreeUpsilonTerminalPositionGain.exists_positive_scale_lintegral_weighted_terminalPositionMap_le",
+    "Boltzmann.Molecule.NativeFreeUpsilonTerminalMarginal.exists_positive_scale_branch_shared_integral_le",
+    "Boltzmann.Molecule.OriginalFreeUpsilonBranchBoundarySourceGain.exists_positive_scale_branch_boundary_source_le",
+    "Boltzmann.Molecule.OriginalComponentPaperBoxProfileOutput.exists_positive_scale_component_paper_box_profile_output",
+    "Boltzmann.Molecule.NativeTerminalPositionMarginal.lintegral_clock_smul",
+    "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.window_integral_le"
+  ],
+  "preserved_publics": [
+    "Boltzmann.Molecule.NativeTerminalPositionMarginal.exists_positive_scale_lintegral_terminalPositionMap_le",
+    "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.exists_positive_scale_branch_boundary_source_le"
+  ],
+  "transform": "Four exact import/status-only promotions and two exact private-to-public helper exports, with unchanged old proof/prose and successful actual-path strict receipts. Five new public declarations plus two already-proved helpers are registered; two existing public declarations remain registered once, and restrict_of_zero_off remains private and unregistered. The free real range 0<upsilon<1/(6*d) propagates through the actual signed-clock native terminal map, SAME raw shared-velocity test and one disjoint original nonserial source branch, with a dimension-only threshold before upsilon and geometry. The original epsilon normalization cancels one of two radius factors; both native sphere masses, two scalar fluxes and original clock windows remain exact. Separately, the canonical-upsilon all-case component profile output removes the compact-base premise using the original position/velocity boxes and an all-point-equal sharp test; continuous base and original support remain. No free-upsilon four-branch/log/RN/profile endpoint, arbitrary discontinuous-input profile law, prescribed physical fiber, unrestricted Delta or full Proposition9.3/Section6 closure is claimed."
+}

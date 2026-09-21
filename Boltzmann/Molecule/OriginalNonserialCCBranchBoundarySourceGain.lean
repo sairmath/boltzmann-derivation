@@ -48,7 +48,7 @@ private theorem restrict_of_zero_off {X : Type*} [MeasurableSpace X]
   by_contra outside
   exact hx (zero x outside)
 
-private theorem window_integral_le
+theorem window_integral_le
     {A B : Type*} [MeasurableSpace A] [MeasurableSpace B]
     (muA : Measure A) (muB : Measure B) (windowF windowG scalarWindow : Set ℝ)
     (hF : MeasurableSet windowF) (hG : MeasurableSet windowG)
