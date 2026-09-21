@@ -1,0 +1,171 @@
+{
+  "base": "3c0be4d7b26437604f61adb4421bb80c2c07100e",
+  "branch": "proof/nonfull-borel-splitting-c722",
+  "base_finalization": "tmp/c721-finalization.json",
+  "base_finalization_sha256": "2296fad8e630b15dd69128005304f85a896b306cc328bc1115534f448657fad6",
+  "inventory": {
+    "modules": 3,
+    "publics": 3,
+    "privates": 0,
+    "lines": 228,
+    "intended_paths": 13,
+    "imports": 4696,
+    "blueprint": 31738,
+    "audit": 29586
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1438NonfullBorelIntegralSplitting.lean",
+      "target": "Boltzmann/Molecule/NonfullBorelIntegralSplitting.lean",
+      "source_sha256": "5408a4d9d555bc2f0e9faa123113bebbdcb2967cf62db57d4a27a7d9110ebf8d",
+      "sha256": "1e3fab04169c0e1df7ab7a345470dc64e0adb7afdd506cd74aa3d8a610a11817",
+      "lines": 83,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NonfullBorelIntegralSplitting.integrable_and_integral_eq_sum_indicator"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "c1d5ecf78bec650cb8065296d987958f5eb9eb3da9acbc8c822b362197cc60f6"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.NonfullBorelIntegralSplitting.integrable_and_integral_eq_sum_indicator",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "c1d5ecf78bec650cb8065296d987958f5eb9eb3da9acbc8c822b362197cc60f6"
+        }
+      ],
+      "shared_context_sha256": "5982172a259f69b3a8cb1229c66e2d9e072f56919dc79eed0f4565b35280a27e",
+      "scratch_receipt": {
+        "source": "tmp/C1438NonfullBorelIntegralSplitting.lean",
+        "source_sha256": "5408a4d9d555bc2f0e9faa123113bebbdcb2967cf62db57d4a27a7d9110ebf8d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1438NonfullBorelIntegralSplitting.olean",
+          "tmp/C1438NonfullBorelIntegralSplitting.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 23.509,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c722-nonfull-borel-splitting-strict/results.json",
+        "receipt_sha256": "590f9d37b1fc47d1738a77b89eb2473fedde146353f523bf99d4a08a49875e7d",
+        "log_path": "tmp/c722-nonfull-borel-splitting-strict/C1438NonfullBorelIntegralSplitting.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1439OriginalPaperBoxBorelIntegration.lean",
+      "target": "Boltzmann/Molecule/OriginalPaperBoxBorelIntegration.lean",
+      "source_sha256": "062cb834c1a095e8752bd16b7a024b0fe57fb5265bc77523408895ac23702a90",
+      "sha256": "b30c63626484cbcaf36236b26837af24ba95e5c625f0d1b633df2f9b265c2168",
+      "lines": 54,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalPaperBoxBorelIntegration.integrable_scheduledRegularJointMeasure_of_original_phase_box"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "403ec47ba2caf86184efcb129f2b062e4888e4c1e2e5f28e303d859719e524d1"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalPaperBoxBorelIntegration.integrable_scheduledRegularJointMeasure_of_original_phase_box",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "403ec47ba2caf86184efcb129f2b062e4888e4c1e2e5f28e303d859719e524d1"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1439OriginalPaperBoxBorelIntegration.lean",
+        "source_sha256": "062cb834c1a095e8752bd16b7a024b0fe57fb5265bc77523408895ac23702a90",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1439OriginalPaperBoxBorelIntegration.olean",
+          "tmp/C1439OriginalPaperBoxBorelIntegration.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.839,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c722-nonfull-borel-splitting-strict/results.json",
+        "receipt_sha256": "590f9d37b1fc47d1738a77b89eb2473fedde146353f523bf99d4a08a49875e7d",
+        "log_path": "tmp/c722-nonfull-borel-splitting-strict/C1439OriginalPaperBoxBorelIntegration.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1440OriginalPaperBoxBorelSplitting.lean",
+      "target": "Boltzmann/Molecule/OriginalPaperBoxBorelSplitting.lean",
+      "source_sha256": "a2235c78b6acfb4e29444a62a89f41191e7eab091f6b30ec9e4a5246110e4fae",
+      "sha256": "e57af3c5bca2baf2ab6f43c56979e5f500c4140de25fadac7a5c962c785a9a31",
+      "lines": 91,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalPaperBoxBorelSplitting.integrable_and_scaled_integral_eq_sum_indicator"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "a2b36c07e0a9d2bc30918faba5a5e92a85df4da6acba1007bc58305c08f61007"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalPaperBoxBorelSplitting.integrable_and_scaled_integral_eq_sum_indicator",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "a2b36c07e0a9d2bc30918faba5a5e92a85df4da6acba1007bc58305c08f61007"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1440OriginalPaperBoxBorelSplitting.lean",
+        "source_sha256": "a2235c78b6acfb4e29444a62a89f41191e7eab091f6b30ec9e4a5246110e4fae",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1440OriginalPaperBoxBorelSplitting.olean",
+          "tmp/C1440OriginalPaperBoxBorelSplitting.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.79,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c722-original-paper-box-borel-splitting-strict/results.json",
+        "receipt_sha256": "5dae7af933d31fbc7ae1c8a6119a6eaa85b877a64ef87b0838390f858d58f76e",
+        "log_path": "tmp/c722-original-paper-box-borel-splitting-strict/C1440OriginalPaperBoxBorelSplitting.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.NonfullBorelIntegralSplitting.integrable_and_integral_eq_sum_indicator",
+    "Boltzmann.Molecule.OriginalPaperBoxBorelIntegration.integrable_scheduledRegularJointMeasure_of_original_phase_box",
+    "Boltzmann.Molecule.OriginalPaperBoxBorelSplitting.integrable_and_scaled_integral_eq_sum_indicator"
+  ],
+  "transform": "Three exact import/status-only theorem promotions in Molecule, with three frozen named public headers, exact per-source shared declaration contexts (M/d/iota only in C1438; none in C1439/C1440) and current-hash successful own-label strict receipts. C1439 preserves its direct-term theorem header. No pre-existing source, visibility or historical freeze changes; three public declarations are added once and no private declarations are introduced. C1438 derives L1 for a bounded measurable compact test and every finite measurable disjoint support-partition indicator branch of the EXISTING nonfull fixed regular joint measure, then the exact unscaled signed integral splitting. C1439 derives SAME original scheduled all-edge/time source L1 from literal original time-domain and all-edge phase-box support, with no continuity or separately supplied compactness. C1440 combines that genuine L1 conclusion with the original finite signed support partition and distributes the EXISTING real epsilon factor without cancellation or positivity assumptions. All fixed labels and signed clocks stay joint. No independent fixed-volume product, supplied physical-cell support, arbitrary-discontinuous profile limit, ambient-essential-norm transfer, native cut-composition, fixed-fiber identity or full P8.18/P9.3/Section6 claim. C1441 and later drafts are excluded."
+}

@@ -1,5 +1,87 @@
 # Statement review and freeze ledger
 
+## C722: Nonfull Borel and original paper-box splitting
+
+C721 actually pushed 3c0be4d7b26437604f61adb4421bb80c2c07100e, tree 97eb1a135f205d5857d9236f2d9ec47fac0d9fb7.
+Its production build completed actual0/72.895s and
+all5 actual-path strict checks completed actual0/127.654s.
+The unchanged full verification completed actual0/127.843s,
+with log SHA256 18ab21d9ed85bb25272a475269b5845ea0f2ed03a46cc7aa0d1f77684a8c1abe.
+The actual pushed receipt is `tmp/c721-finalization.json`,
+SHA256 2296fad8e630b15dd69128005304f85a896b306cc328bc1115534f448657fad6.
+These historical C721 results are not C722 production evidence.
+
+C722 proves finite Borel splitting for the EXISTING scheduled regular
+joint source. The nonfull carrier retains original star phases, real
+atom clocks and ALL fixed-edge phases together, and its exact coordinate
+equivalence retains the complete original all-edge/time observable.
+It is not a replacement by independent fixed-phase volume.
+
+C1438 derives actual L1 for a bounded measurable compactly supported
+real test from the existing compact-finite nonfull source. Each branch
+is the literal measurable-cell indicator times that SAME signed test.
+A finite pairwise-disjoint family need cover only its support, not the
+whole carrier. Indicator additivity and the proved branch L1 yield
+the exact unscaled signed integral identity. Branch integrability is
+derived, not supplied as a premise.
+
+C1439 uses the ORIGINAL real-time domain and ALL-edge position and
+velocity boxes to derive compact support, then actual scheduled source
+L1. Centers, radius and bound are explicit and the radius or bound need
+not be positive. No continuity or separately supplied compactness,
+global source finiteness, positive dimension or positive epsilon is
+required for this implication; the existing schedule, line-path
+well-formedness and presentations remain explicit.
+
+C1440 applies that original phase-box L1 theorem and proves the finite
+signed partition identity on the SAME original scheduled source.
+It then distributes the EXISTING definition73AssociatedEpsilonFactor
+over the finite sum. Its literal integer exponent and real epsilon are
+unchanged. There is no cancellation, division, positivity argument or
+new normalized operator.
+
+The measurable cells, pairwise disjointness and support cover remain
+explicit hypotheses about the actual observable. This does not supply
+the support or geometry of a physical algorithmic splitting cell.
+The EVERY-point bound is not replaced by an ambient essential norm.
+No arbitrary-discontinuous common-profile limit, native singular
+cut/composition identity, every-fixed fiber formula, unrestricted Delta,
+complete P8.18/P9.3/P9.7/Section6 or external Sections3--5/12--15/newBFK
+claim follows. C1441 and later drafts are excluded. No pre-existing
+proof, visibility qualifier or historical freeze changes.
+
+3 new modules / 228 production lines / 3 public /
+0 private; 13 intended paths, with NO old-source edits.
+Counts: 4696 imports / 31738 blueprint / 29586 audit.
+[C722 source map](NONFULL_BOREL_SPLITTING_C722.md) records exact source and receipt hashes.
+
+Production73919 completed actual0: build71.025s and all5 actual-path
+strict checks127.137s, with trust0/warningAsError/autoImplicitfalse flags.
+Three source logs plus umbrella are empty; all29586 audited declarations
+are unique and standard-only. Three new public registrations occur once;
+there are no new private declarations. Root/independent exact receipt QA PASS.
+Strict-results SHA256 6b2ca5d172d17049e402abdee40ee9d7f03707db01490e51da706274901fb05d.
+Only five evidence/resumption documents change; the three promoted
+sources, three named public headers, per-source shared contexts, registries,
+current freeze/transport and all old proofs remain unchanged.
+Actual bounded Borel compact-test and branch L1 justify finite signed
+support-partition splitting on the EXISTING nonfull joint source.
+Original phase boxes and the literal time domain derive compact support
+and L1 for the SAME original scheduled observable without continuity.
+The unchanged real epsilon factor distributes over the finite sum,
+without cancellation, positivity assumptions or a new normalized operator.
+The actual cell measurability, disjointness and support cover remain
+explicit; no physical-cell support or algorithmic good-cell claim follows.
+Fixed labels and signed clocks stay joint. No independent fixed-volume
+product, discontinuous profile limit, ambient-norm trace, native cut
+composition, every-fixed physical formula, unrestricted Delta or full
+P8.18/P9.3/Section6 claim is made. C1441 and later drafts remain excluded.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C722 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C721: Nonfull joint Radon and bounded Borel source
 
 C720 actually pushed c3320b5e5bf31654007dd32c8f04503ff8264513, tree eb93a98a8309a92641414d6ccaeaff7699246348.
