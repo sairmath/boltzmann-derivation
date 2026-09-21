@@ -1,5 +1,53 @@
 # Paper-to-Lean crosswalk
 
+## C709: Original paper-box output without compactness of the base
+
+C708 actually pushed 2f919ee6dd85492a1968c5b2e122eb210816b71b, tree 3034931328b18b74f4998502d50ab1bc206a630b.
+Its production build completed actual0/169.238s and
+all7 actual-path strict checks completed actual0/270.45s.
+The unchanged full verification completed actual0/203.067s,
+with log SHA256 bf88f42f122e79f41e6516bf0b247db86f6285a0cd1b7a5a1971fabb4248c6df.
+The actual pushed receipt is `tmp/c708-finalization.json`,
+SHA256 f43a7c7569d0c39b3a21db3259b087e27fabbeafcb96e70e61cd3772a17a8a1a.
+These historical C708 results are not C709 production evidence.
+
+C709 removes compact support of the continuous BASE input, not continuity.
+The original finite position/velocity boxes and literal strict layer domain
+make the SAME sharp test sharpQ=D.indicator baseQ compactly supported.
+A compact continuous cutoff is one on its closed support; multiplying the
+base by that cutoff leaves sharpQ unchanged at EVERY original raw state.
+The sharp test itself need not be continuous, and baseQ outside D need not
+vanish, be compactly supported or agree with its replacement.
+
+The actual normalized positive/negative native marginal laws, coefficient-one
+all-point and essential output bounds, native-L1 pairing and common-profile
+limits therefore apply to this SAME sharpQ and its OWN ambient input norm.
+The inherited scale is unchanged: d>=2,n0,tau precede epsilon0; epsilon,
+original geometry, real Cstar, box centers and baseQ follow it. Both original
+C atoms, bond F.bottom1/G.top0, fixed F.top0/G.bottom1, all signed clocks,
+clock-gap and distinct-incident-edge separation support remain. The gain
+uses RawIncidence.upsilon d and 4*Cstar+1, with native dimension-two sphere
+atoms retained. This does not cover arbitrary physical inputs, reflected
+cases, every-fixed traces, unrestricted Delta, fullP9.3 or Section6.
+
+2 new modules / 244 production lines / 3 public /
+0 private; 12 intended paths, with NO old-source edits.
+Counts: 4643 imports / 31664 blueprint / 29512 audit.
+[C709 source map](ORIGINAL_PAPER_BOX_OUTPUT_C709.md) records exact source and receipt hashes.
+
+Production14470 completed actual0: build112.365s and all4 actual-path
+strict checks158.188s, with trust0/warningAsError/autoImplicitfalse flags.
+Two source logs plus umbrella are empty; all29512 audited declarations are
+unique and standard-only. Root/independent exact receipt QA PASS.
+Strict-results SHA256 d2849dc1ba2b405b3651567f217e32c6b96e2df13bbb25121d8d2db4374ca044.
+Only five evidence/resumption documents change; the exact two promoted
+sources, public registries, current freeze/transport and all old proofs
+remain unchanged. Stable unchanged full and final QA remain required before
+checkpoint. No completed C709 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C708: Sharp-time native output and its own ambient input norm
 
 C707 actually pushed 26c24a5362cee141f2c00394bdb49367e9a46393, tree 5e9b8c4d315de3bf905d8d93c252480b3ae967c5.

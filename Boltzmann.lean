@@ -278,6 +278,7 @@ import Boltzmann.Estimates.OriginalNonserialCCLogBoundarySourceGain
 import Boltzmann.Estimates.OriginalNonserialCCLogNativeDensity
 import Boltzmann.Estimates.OriginalNonserialCCMeasurableSignedOutput
 import Boltzmann.Estimates.OriginalNonserialCCNativeLogCoefficient
+import Boltzmann.Estimates.OriginalNonserialCCPaperBoxProfileOutput
 import Boltzmann.Estimates.OriginalNonserialCCSharpNormProfileOutput
 import Boltzmann.Estimates.OriginalNonserialCCSharpUnitProfileOutput
 import Boltzmann.Estimates.OriginalTwoTopOScaledUniformLogGain
@@ -4471,6 +4472,7 @@ import Boltzmann.Molecule.OriginalNonserialCCTimeDomainBoundary
 import Boltzmann.Molecule.OriginalNonserialCCTwoEquatorSource
 import Boltzmann.Molecule.OriginalNonserialCCWindowFluxSupport
 import Boltzmann.Molecule.OriginalPaperSupportCompactness
+import Boltzmann.Molecule.OriginalSharpCompactExtension
 import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
 import Boltzmann.Molecule.OvSegment
 import Boltzmann.Molecule.Parent
