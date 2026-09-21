@@ -1,5 +1,65 @@
 # CC handoff: Boltzmann formalization
 
+## C713: Original component Case1 signed native boundary output
+
+C712 actually pushed 585627104a6c915b8ef28fbe73ad647d6c239a6d, tree f2c8d109d57a4996a6f1243592ac4472759e4c4c.
+Its production build completed actual0/172.06s and
+all6 actual-path strict checks completed actual0/148.2s.
+The unchanged full verification completed actual0/139.295s,
+with log SHA256 82a8354c438f2e3eb87b10053835533459a587fe988e8202b2adebe0542d56da.
+The actual pushed receipt is `tmp/c712-finalization.json`,
+SHA256 e9de1ee8b892900c8fd4fd0e6b4e2541ebe82091c36083f415759dc8d37b7056.
+These historical C712 results are not C713 production evidence.
+
+C713 retains the SAME canonical complete component of the original
+well-formed source, with target whole {33B}, all-C and seven-edge.
+Its intrinsic predicate requires seriality between every original fixed
+port and bond port at the same atom, before presentations are chosen.
+The existing fixed-port provider places BOTH genuine fixed ports at
+slot0. Original seriality then forces bond slots parent-bottom0/child-top0,
+while the fixed ends are literally parent-top0/child-bottom0. Exhaustive
+atoms, unique parent bond, no-empty and the complete fixed carrier are
+derived, not added as component-consumer premises.
+
+The actual Case1 signed RN endpoint now pairs exactly with every
+measurable native-L1 boundary test. Source-product and boundary-product
+integrability are conclusions, with no global Q-L1, finite source mass
+or supplied absolute-continuity premise. The component threshold depends
+only on d>=2, a fixed native reference normal n0 and layer width tau,
+before epsilon and all source/component geometry. Atoms, bond and genuine
+presentations precede every schedule, real upsilon in 0<upsilon<1/(6*d),
+real Cstar and measurable unit-bounded original Q. All original speed,
+strict-time-domain, clock-gap and DISTINCT incident-edge velocity-gap
+support is retained, together with signed clocks, original scheduled
+source, ALL-fixed reader and associated epsilon normalization.
+
+The coefficient-one logarithmic essential bound is epsilon^upsilon times
+|log epsilon|^(2*((d-1:Nat):Real)*Cstar+1). The existing generic positive-
+weight pairing theorem is already public and is reused unchanged; no
+Case3 geometric or analytic estimate is imported into Case1. No old
+source or visibility changes occur in C713. This is a native RN/weak
+pairing endpoint, not a compact-profile theorem, prescribed physical
+fiber, reflected signed-clock law, unrestricted Delta identity or full
+P9.3/P9.7/Section6 closure. External ownership remains unchanged.
+
+3 new modules / 507 production lines / 3 public /
+0 private; 13 intended paths, with NO old-source edits.
+Counts: 4656 imports / 31682 blueprint / 29530 audit.
+[C713 source map](ORIGINAL_COMPONENT_SERIAL_OUTPUT_C713.md) records exact source and receipt hashes.
+
+Production56413 completed actual0: build68.357s and all5 actual-path
+strict checks129.9s, with trust0/warningAsError/autoImplicitfalse flags.
+Three source logs plus umbrella are empty; all29530 audited declarations are
+unique and standard-only. Root/independent exact receipt QA PASS.
+Strict-results SHA256 98c00b7fc17efc39a697776270b59767344d5f6ab6d27a6eeba19edc1113b3c9.
+Only five evidence/resumption documents change; the exact three promoted
+sources, public registries, current freeze/transport and all old proofs
+remain unchanged. Stable unchanged full and final QA remain required before
+checkpoint. No completed C713 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C712: Original component Case2 signed native boundary output
 
 C711 actually pushed fa3a8525ba7e1670c31f7e6d594a78a00f49f6b1, tree 290d297f1172f5108409ae99dd5fca80e14c40b8.

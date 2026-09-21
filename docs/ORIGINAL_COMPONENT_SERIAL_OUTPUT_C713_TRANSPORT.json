@@ -1,0 +1,144 @@
+{
+  "base": "585627104a6c915b8ef28fbe73ad647d6c239a6d",
+  "branch": "proof/original-serial-component-output-c713",
+  "base_finalization": "tmp/c712-finalization.json",
+  "base_finalization_sha256": "e9de1ee8b892900c8fd4fd0e6b4e2541ebe82091c36083f415759dc8d37b7056",
+  "inventory": {
+    "modules": 3,
+    "publics": 3,
+    "privates": 0,
+    "lines": 507,
+    "intended_paths": 13,
+    "imports": 4656,
+    "blueprint": 31682,
+    "audit": 29530
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1398OriginalComponentSerialGeometry.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalComponentSerialGeometry.lean",
+      "source_sha256": "2dbcd8d554e6e30fb2490017ef052060e9f1b6ff92c78eb1a0d45c0c3172f9d5",
+      "sha256": "a8937d9ab076e52c5957c1993f4b594ffee549515e339875334fbdf2e6903087",
+      "lines": 153,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalComponentSerialGeometry.exists_original_serial_geometry"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "c9e7b0c408edb9dfc03efd54307272cf579465d435592b36b6b579f5bca89df7"
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1398OriginalComponentSerialGeometry.lean",
+        "source_sha256": "2dbcd8d554e6e30fb2490017ef052060e9f1b6ff92c78eb1a0d45c0c3172f9d5",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1398OriginalComponentSerialGeometry.olean",
+          "tmp/C1398OriginalComponentSerialGeometry.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.596,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c713-original-component-serial-output-strict/results.json",
+        "receipt_sha256": "b83598a4e5bc44e614a5795058591500f0f20a724366762d53481a2a27254f78",
+        "log_path": "tmp/c713-original-component-serial-output-strict/C1398OriginalComponentSerialGeometry.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1399OriginalSerialSignedRNPairing.lean",
+      "target": "Boltzmann/Estimates/OriginalSerialSignedRNPairing.lean",
+      "source_sha256": "831474914c17afd0b3e7abc7e0a811338080b858965c10b2db06a526e14b4ce8",
+      "sha256": "37483ac83f9608a7b23584cae041bac8f0c4d6ff0097dd054a938f2cab7a456f",
+      "lines": 226,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalSerialSignedRNPairing.measurable_eLpNorm_and_pairing"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "ad012327e54b2150041435edd299a3d7a46b61c7ad648f814921e6f946612bf4"
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1399OriginalSerialSignedRNPairing.lean",
+        "source_sha256": "831474914c17afd0b3e7abc7e0a811338080b858965c10b2db06a526e14b4ce8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1399OriginalSerialSignedRNPairing.olean",
+          "tmp/C1399OriginalSerialSignedRNPairing.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.947,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c713-original-component-serial-output-strict/results.json",
+        "receipt_sha256": "b83598a4e5bc44e614a5795058591500f0f20a724366762d53481a2a27254f78",
+        "log_path": "tmp/c713-original-component-serial-output-strict/C1399OriginalSerialSignedRNPairing.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1400OriginalComponentSerialSignedOutput.lean",
+      "target": "Boltzmann/Estimates/OriginalComponentSerialSignedOutput.lean",
+      "source_sha256": "7cc9e32d4a04bb3872972cfdd2bbd4b70814e60c3e1ebf1768835bef53f8f2b4",
+      "sha256": "b9abc10744076886ba75dda240e11369e930a097885dd8d3af94bf901553e4a6",
+      "lines": 128,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalComponentSerialSignedOutput.exists_positive_scale_component_signed_output"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "9d4c685fe6401989be22e5752950414ee61543150bc36826f6e81644f0a346a1"
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1400OriginalComponentSerialSignedOutput.lean",
+        "source_sha256": "7cc9e32d4a04bb3872972cfdd2bbd4b70814e60c3e1ebf1768835bef53f8f2b4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1400OriginalComponentSerialSignedOutput.olean",
+          "tmp/C1400OriginalComponentSerialSignedOutput.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.344,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c713-original-component-serial-output-strict/results.json",
+        "receipt_sha256": "b83598a4e5bc44e614a5795058591500f0f20a724366762d53481a2a27254f78",
+        "log_path": "tmp/c713-original-component-serial-output-strict/C1400OriginalComponentSerialSignedOutput.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.OriginalComponentSerialGeometry.exists_original_serial_geometry",
+    "Boltzmann.Molecule.OriginalSerialSignedRNPairing.measurable_eLpNorm_and_pairing",
+    "Boltzmann.Molecule.OriginalComponentSerialSignedOutput.exists_positive_scale_component_signed_output"
+  ],
+  "transform": "Three exact import/status-only promotions; no old-source or visibility exceptions. Three complete public theorem signatures frozen, no private declarations, and current proof bytes require individual successful own-label strict receipts. On the SAME canonical whole33B all-C seven-edge component, intrinsic seriality of both original fixed ends yields genuine F.top0/G.bottom0 anchoring and bond slots0/0, with unique parent bond and exact original fixed carrier derived. Existing Case1 logarithmic RN bounds and actual positive/negative marginal domination yield native-L1 signed pairing without global Q-L1, finite source, or supplied AC. The component consumer chooses the explicit positive Case1 threshold before epsilon/component geometry, then derives all geometry before schedule, real upsilon, real Cstar, Q and boundary tests. It retains all original speed/strict-time/clock/distinct-incident-edge support. The already-public positive_weight_pairing helper is reused unchanged; no reflection, compact profile, physical prescribed fiber, unrestricted Delta or full Proposition9.3 claim."
+}
