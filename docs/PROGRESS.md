@@ -1,5 +1,116 @@
 # Progress log
 
+## C738: Actual fixed-top remaining velocity pairs, log gains and sharp own norms
+
+C737 actually pushed a5f40bd9412df64c4c998c515eb4db1e3127de4f, tree 5219b4aba5e4777b67b8c9234488ce1a492c1958.
+Its production build completed actual0/95.552s and
+all8 actual-path strict checks completed actual0/189.158s.
+The unchanged full verification completed actual0/127.534s,
+with log SHA256 fc28d99ed9b16ce73f3ad3ecb8169407917155316c5fe29030e1e424a64005e2.
+The actual pushed receipt is tmp/c737-finalization.json,
+SHA256 1c574fa7e432d18e68facd7b921083985780ce4b86facc0e90c43cb277163633.
+These historical C737 results are not C738 production evidence.
+
+C738 keeps the actual retained-fixed-top kernel, original presentations
+and labels, native measures, associated epsilon normalization and SAME
+complete signed real Q. TOP0 stays fixed in all one-atom consumers;
+the original top_shape and fixed carrier are not relabeled.
+
+C1500 derives literal velocity-pair equalities from the actual contact
+equations at EVERY supplied fixed tuple, for arbitrary atom count.
+For C, top1/bottom0 equals top0/bottom1, top1/bottom1 equals
+top0/bottom0, and bottom0/bottom1 equals top0/top1 in norm.
+For O, both legal cross pairs and the bottom pair equal the top-relative
+norm. These are source-AE equalities, not ambient-AE restrictions or
+pointwise assertions away from actual contact.
+
+C1501/C1503 use measurable canonical-gap cutoffs agreeing source-AE
+with SAME Q, then reuse the genuine first-serial and first-cross
+native bounds. The literal pairs are respectively C top1/bottom1
+and C top1/bottom0. Signed clock intervals and native constants are
+unchanged. The serial bound uses the original top1 speed ball;
+the cross bound projects both original top speed cutoffs only on
+nonzero-Q support, with no independent fixed-speed assumption.
+
+C1504 transfers literal bottom0/bottom1 proximity for BOTH C and O.
+For O, either legal cross gap gives the SAME top-relative cutoff;
+its disjunction costs no extra factor and requires no disjointness.
+The native bound is B*delta*volume([a,b])*S*volume(ball(0,delta)).
+There is no absolute-speed or extra-radius premise in these two
+elementary relative bounds. Excluded O serial pairs remain excluded.
+
+The finite native majorants derive unscaled source L1 before the signed
+normalized estimates. C1505 retains Kserial=tau*S*c_d and real exponent
+d*Cv; C1506 retains physical d>=2, Kcross=2^(d+1)*tau*S and exponent
+2Cv. At epsilon<=exp(-max(1,K)), coefficient-one gains are
+epsilon^upsilon*B*L^(d*Cv+1) and epsilon^upsilon*B*L^(2*Cv+1),
+where L=abs(log epsilon). Original strict D supplies the signed interval
+of exact real width tau; all original phase boxes remain.
+
+C1507/C1508 use continuous compact base Q and SAME sharp-D Q.
+Its OWN finite native ambient infinity norm bounds EVERY raw point.
+This gives every-fixed actual source L1, globally measurable normalized
+kernel output and native fixed-top essential norm control. Norm zero
+needs no division; no ambient-AE bound is restricted to a singular
+source or arbitrary measurable representative.
+
+C1509 retains original D/all-edge boxes and the literal bottom pair
+for BOTH kinds, or the legal O cross disjunction. The relative-ball
+coefficient is K=tau*S*c_d and its stronger intermediate epsilon power
+is epsilon^(upsilon*(d+1)). At epsilon<=exp(-max(1,K)), its
+coefficient-one conclusion is epsilon^upsilon*B*L, with no new speed
+bound, R, source identity or norm premise. It does not claim an own-norm
+consumer for these relative alternatives.
+
+Thresholds depend on dimension and fixed real tau before fixed tuples,
+free real 0<upsilon<1/2, centers, real Cx/Cv and tests vary. Negative
+Cv is retained. Numerical d=1 in scalar coefficient absorption does
+not replace physical dimension. No threshold uniform in unbounded
+epsilon-dependent tau is claimed.
+
+Only these listed alternatives are proved. There is no supplied source
+law, L1 or finite-source premise, bottom-source identification, arbitrary
+pair-union theorem, O serial gain, arbitrary Borel own-norm trace,
+physical fixed-fiber/profile identity, unrestricted Delta, whole
+Proposition9.2/Section6 or external algorithmic closure. C1502 and
+C1510 are explicitly excluded from this cohort.
+
+9 new modules / 1625 production lines / 14 public /
+4 private; 19 intended paths, with NO old-source edits.
+Counts: 4764 imports / 31855 blueprint / 29703 audit.
+[C738 source map](ACTUAL_FIXED_TOP_REMAINING_VELOCITY_C738.md) records exact source and receipt hashes.
+
+Production26328 completed actual0: build126.676s/all11 actual-path
+strict242.244s, exact trust0/warningsAsError/autoImplicitfalse flags.
+Nine source logs plus umbrella are empty; all29703 unique audits are
+standard-only. Fourteen public theorems occur once; four private helpers
+stay excluded. ROOT and independent exact receipt QA PASS.
+Strict-results SHA256 e15191dd0d539c8cdd9ea6869243ff19b614d4a098cc0c4b7fe4557ff8ded674.
+Only five evidence documents change; all nine sources, eighteen full
+headers, empty contexts, C1507/C1508 local attributes and old freezes
+stay fixed. Import/status-only transport makes no EOF relocation.
+Actual contact support yields the original source-AE pair identities,
+and SAME-Q canonical cutoffs transfer the existing native bounds.
+C second serial top1/bottom1 and cross top1/bottom0 keep TOP0 fixed;
+native majorants derive every-fixed source L1 before signed estimates.
+Both-kind bottom0/bottom1 and the legal O cross disjunction use one
+relative cutoff with no extra factor or absolute-speed premise.
+Explicit fixed-tau thresholds give coefficient-one serial/cross gains
+epsilon^upsilon*B*L^(d*Cv+1) and epsilon^upsilon*B*L^(2*Cv+1);
+physical cross d>=2, negative Cv and native masses remain.
+The SAME sharp continuous-compact input's OWN ambient norm supplies
+an all-point bound, measurable output and native essential control
+for these second C serial/cross branches. Relative bottom/O-cross
+log gain is epsilon^upsilon*B*L, preserving original D/all-edge boxes.
+No ambient-AE singular trace, supplied source law/L1, arbitrary Borel
+own-norm, O serial gain, arbitrary pair union, physical fiber/profile
+identity, uniform varying-tau threshold or full-paper closure is added.
+C1502/C1510 are excluded. Unchanged full and final QA remain required.
+No completed C738 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C737: Actual fixed-top C serial/cross velocity gains and sharp own norms
 
 C736 actually pushed 7bdc216296e217cc8ad5c705fdceea506aa535e3, tree 93557242931badfa97f7b1638656b398dd0fb218.
