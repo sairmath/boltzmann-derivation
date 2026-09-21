@@ -1,5 +1,112 @@
 # Progress log
 
+## C741: Actual fixed-top remaining position-pair gains
+
+C740 actually pushed 927a4b7c954744bb6469e40696055f63316a491e, tree d2ab0d11f2b87c18eca4e62a7ec28d6f39c6faf0.
+Its production build completed actual0/125.363s and
+all10 actual-path strict checks completed actual0/242.578s.
+The unchanged full verification completed actual0/131.29s,
+with log SHA256 e29629c304e14687b04fe92b99d71e9a84b1254e6e1729a301d79b344f1ba902.
+The actual pushed receipt is tmp/c740-finalization.json,
+SHA256 0af580bb18b645f3ac0ac48de5a3e2de2c76dc4098a3cc51efaf9c8fe8e7eb54.
+These historical C740 results are not C741 production evidence.
+
+C741 retains the SAME actual retained-fixed-TOP0 source, original edge
+labels, signed clocks, native measures and associated epsilon factor.
+All analytic endpoints keep the genuine one-atom schedule, top_shape
+and fixed_shape; no top source is renamed from a bottom source.
+
+C1522 treats literal BOTTOM0/BOTTOM1 position proximity for BOTH C and O.
+Actual angular and terminal append readers identify both incoming phases.
+The collision position constraint gives the genuine full velocity tube
+abs(time)*norm(v1-v2)<=abs(epsilon)+rho. It does NOT equate incoming
+and outgoing position gaps. On nonzero-Q support, the two original top
+speed bounds control flux by 2R. C uses the reflected interval [-b,-a];
+O uses [a,b], with the SAME native interval volume. Zero time stays in
+the near part. The full-tube volume coefficient is c_d*2^(d-1), not a
+normal/perpendicular coefficient or an assumed source law. Positive
+dimension and abs(epsilon)+rho<=2r remain. The finite explicit native
+K derives unscaled source L1 and the signed estimate at EVERY fixed tuple.
+
+C1523 projects original strict D to the closed interval of exact real
+width tau and keeps all original position/velocity boxes. Its full-tube
+coefficient is Kfull=S*c_d*(4+2^d*(8*(1+1/log2)+2*tau)), with S the
+actual sphere mass and c_d the native ball constant. Under
+epsilon<=exp(-max(1,Kfull)), one logarithmic power absorbs this coefficient.
+C1524 uses the SAME unselected sharp-D continuous-compact input's OWN
+native ambient infinity norm, which bounds every raw point by the existing
+sharp-domain result. It derives every-fixed source L1, measurable
+normalized output and its native fixed-top essential bound. Norm zero
+needs no division, and no ambient-AE bound is restricted to a singular source.
+
+C1525/C1526 treat literal C second-serial TOP1/BOTTOM1 and second-cross
+TOP1/BOTTOM0 support. Genuine retained-top contact POSITION identities
+produce measurable first-pair cutoffs that equal the SAME original Q
+source-almost-everywhere at EACH fixed tuple. The existing first-serial
+normal and first-cross perpendicular native coefficients, source L1 and
+signed integrals transfer unchanged. This uses neither velocity identities
+nor an ambient-AE trace. The serial radius is rho, not abs(epsilon)+rho;
+the cross width remains abs(epsilon)+rho and its scale condition remains.
+The serial estimate requires d>0; the cross estimate requires d>=2.
+
+C1527 treats literal TOP0/TOP1 for BOTH kinds. The actual fixed-top reader
+identifies TOP0 almost everywhere; choosing its supplied fixed position
+as the external center gives a measurable cutoff equal to Q on that source.
+The existing external-position full-tube theorem then gives the SAME native
+K, unscaled L1 and signed bound. No separate center/readback/fixed-position
+premise or change of original source is introduced.
+
+C1528/C1529/C1530 apply original strict D and all-edge boxes to the second
+serial, second cross and top-pair native estimates. Their coefficients are
+respectively Knormal=S*(4*c_d+2^(d+1)*(4*(1+1/log2)+tau)),
+Kperp=S*(4*c_d+2^(2d-1)*(8*(1+1/log2)+2*tau)), and Kfull above.
+The normal/perpendicular/full-tube distinctions are not merged.
+All logarithmic conclusions keep free real 0<upsilon<1/2 and real Cx/Cv,
+including negative Cv, with gain epsilon^upsilon*B*
+abs(log epsilon)^((d+1)*max(0,Cv)+2). The explicit threshold depends
+only on dimension and fixed real tau, before fixed tuples, centers,
+tests and real exponents vary. Only C1524 adds an own-norm endpoint here.
+
+The cohort supplies individual actual-source estimates, not a theorem
+for the whole position-pair union. It does not prove a weighted union,
+an excluded O serial estimate, C bottom/top POSITION equality,
+arbitrary Borel own-norm trace, every-fixed profile convergence,
+unrestricted Delta, literal physical operation identity, whole P9.2/
+Section6 or external algorithmic closure. C1531 and later drafts are excluded.
+
+9 new modules / 1759 production lines / 13 public /
+1 private; 19 intended paths, with NO old-source edits.
+Counts: 4786 imports / 31888 blueprint / 29736 audit.
+[C741 source map](ACTUAL_FIXED_TOP_REMAINING_POSITION_C741.md) records exact source and receipt hashes.
+
+Production55998 completed actual0: build125.668s/all11 actual-path
+strict247.844s with exact trust0/warningsAsError/autoImplicitfalse flags.
+Nine source logs plus umbrella are empty; all29736 unique audits are
+standard-only. Thirteen public theorems occur once; the sole private
+helper stays excluded. ROOT and independent exact receipt QA PASS.
+Strict-results SHA256 c79ba7673bdb3bc19ec8285cd246b84d003a0f10bbc4ea2f00e06850817b9f4f.
+Only five evidence documents change. Nine source bodies, fourteen full
+headers, empty contexts, exact C1524 local attribute and historical
+freezes remain fixed; no EOF relocation or old-source change occurs.
+Literal BOTH-kind bottom/top position pairs retain the actual fixed TOP0,
+full velocity-tube coefficients and original signed clocks. Genuine
+contact-position/readback identities transfer C second-serial/cross
+or top-pair support via source-AE cutoffs of the SAME original Q.
+Finite domination derives source L1; original D gives real-width tau,
+all-edge boxes and coefficient-one logarithmic bounds with free upsilon,
+negative Cv and unchanged dimension/fixed-tau thresholds.
+C1524 alone adds SAME continuous-compact sharp-input own-norm control
+and globally measurable native output; no singular ambient-AE trace.
+No C bottom/top position equality, excluded O serial estimate, position
+union, weighted union, arbitrary Borel own-norm trace, physical operation/
+Delta identification, every-fixed profile, whole P9.2/Section6 or
+external closure is added. C1531 and later drafts are excluded.
+Unchanged full and final QA remain required; no completed C741 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C740: Actual fixed-top position-pair gains and source identities
 
 C739 actually pushed 12476e1ce79552fc0f012c612f205ff9422a3807, tree 3bc13fe95b6f55adb4ce5f7b6e7b19cf8a4c6dca.
