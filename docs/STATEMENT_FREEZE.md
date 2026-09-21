@@ -1,5 +1,71 @@
 # Statement review and freeze ledger
 
+## C714: Original cross-top reflection and native boundary source
+
+C713 actually pushed 4bb059881d479ad841a97ed5be327e39f4df21d9, tree 41b7b117181ba1e9c22bd0ed68e9b3f4981953a7.
+Its production build completed actual0/68.357s and
+all5 actual-path strict checks completed actual0/129.9s.
+The unchanged full verification completed actual0/129.943s,
+with log SHA256 214a5009f4ad16b8a7ac75483d277707eb84f46ff7a42a600bbed31433b98bd5.
+The actual pushed receipt is `tmp/c713-finalization.json`,
+SHA256 c242fd6c5aff22c9a5d658a1a1d349fec1bc7a4629528444b3e226a3fe83a582.
+These historical C713 results are not C714 production evidence.
+
+C714 retains the original reflected Case2 configuration: the bottom fixed
+end is serial and the top fixed end is not, stated using original ports
+before choosing presentations. Actual complete-component geometry gives
+genuine parent-bottom1/child-top1 bond slots and fixed F.top0/G.bottom1.
+No source reflection is assumed from these geometric statements.
+
+An exact paired-contact reversal retains both complete joints in the SAME
+arbitrary measurable nonnegative test, including infinity. Original signed
+clocks are (-newG.time,-newF.time), not a substituted positive-time tuple.
+Native whole-pair volume is exposed by Tonelli BEFORE each joint reversal.
+Actual presentation choice-independence and local branch-swap covariance
+then give the original scheduled raw source in reversed serial kernel00
+coordinates, without changing original graph, edges or fixed labels.
+
+All four original incoming/outgoing phase pairs, ALL-fixed reader and
+clocks have exact readbacks. SAME original support gives reflected oldG
+and oldF layer windows, each with volume tau, original signed clock gaps,
+distinct-incident velocity gaps, perpendicular/alpha bounds and zeta
+separation. Original D remains D(-sG,-sF); no equality with positive D is
+asserted. Support readback requires the displayed nonzero-Q, different-
+clock and strict radial fiber hypotheses, not a supplied transformed law.
+
+Separately, the serial kernel00 source is written in literal native
+boundary-pair coordinates with both radius factors c*c, c=ofReal(epsilon
+^(d-1)), unchanged signed clocks, positive alpha flux, inverse clock-gap
+power, strict radial cutoff, real height exponent and native perpendicular
+sphere. The d=2 zero-sphere stays native and unnormalized. All profile
+measurability is derived from the complete test. Equal clocks are removed
+only under ordinary real time volume, never on a prescribed singular fiber.
+No finite test/profile/source mass, input gain or supplied source identity
+is assumed. This cohort proves geometry, exact source/readbacks and support
+transport; it does NOT prove the remaining reflected analytic gain,
+marginal/RN theorem, physical fixed-fiber identity or full P9.3 closure.
+No historical production source or visibility is changed.
+
+7 new modules / 1402 production lines / 8 public /
+6 private; 17 intended paths, with NO old-source edits.
+Counts: 4663 imports / 31690 blueprint / 29538 audit.
+[C714 source map](ORIGINAL_CROSS_TOP_REFLECTION_C714.md) records exact source and receipt hashes.
+
+Production6166 completed actual0: build137.769s and all9 actual-path
+strict checks237.675s, with trust0/warningAsError/autoImplicitfalse flags.
+Seven source logs plus umbrella are empty; all29538 audited declarations are
+unique and standard-only. Eight new public registrations occur once and all
+six private declarations are excluded. Root/independent exact receipt QA PASS.
+Strict-results SHA256 2aa46d32f8d0ba4d7368bb3b7dd335143a35839d06ba3cc58f457be79fe94477.
+Only five evidence/resumption documents change; the exact seven promoted
+sources, public registries, current freeze/transport and all old proofs
+remain unchanged. The reflected analytic gain remains outside this source
+and support checkpoint. Stable unchanged full and final QA remain required
+before checkpoint. No completed C714 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C713: Original component Case1 signed native boundary output
 
 C712 actually pushed 585627104a6c915b8ef28fbe73ad647d6c239a6d, tree f2c8d109d57a4996a6f1243592ac4472759e4c4c.

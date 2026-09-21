@@ -1,0 +1,412 @@
+{
+  "base": "4bb059881d479ad841a97ed5be327e39f4df21d9",
+  "branch": "proof/original-cross-top-reflection-c714",
+  "base_finalization": "tmp/c713-finalization.json",
+  "base_finalization_sha256": "c242fd6c5aff22c9a5d658a1a1d349fec1bc7a4629528444b3e226a3fe83a582",
+  "inventory": {
+    "modules": 7,
+    "publics": 8,
+    "privates": 6,
+    "lines": 1402,
+    "intended_paths": 17,
+    "imports": 4663,
+    "blueprint": 31690,
+    "audit": 29538
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1397TwoContactJointReversal.lean",
+      "target": "Boltzmann/Molecule/Definition93TwoContactJointReversal.lean",
+      "source_sha256": "fa0887c50d27d02a93bd6cfa148a38d866d56ecf043ca99cc87b167b78ce4e5d",
+      "sha256": "887831b9ec886f17375bec69fdf9dbcd26bfc9fa76bfb6d4c2846b93194822b1",
+      "lines": 269,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.TwoContactJointReversal.reverseSwapJoint",
+          "Boltzmann.Molecule.TwoContactJointReversal.lintegral_two_reverse_contacts_eq_reversed_serial"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.TwoContactJointReversal.measurable_kernel_integral",
+          "Boltzmann.Molecule.TwoContactJointReversal.lintegral_two_reverse_eq_two_forward",
+          "Boltzmann.Molecule.TwoContactJointReversal.reverseSwapOutput",
+          "Boltzmann.Molecule.TwoContactJointReversal.lintegral_forward_eq_reverse_swap"
+        ]
+      },
+      "signature_sha256": [
+        "5c1794f1f5412153f788659ce2211b99b139984d74b9462ca8e9412dee46d64f",
+        "49e8731346821b7907109df5a610d643313b07f58ea0640bf879226cb0eee1c7"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.TwoContactJointReversal.reverseSwapJoint",
+          "kind": "def",
+          "private": false,
+          "sha256": "5c1794f1f5412153f788659ce2211b99b139984d74b9462ca8e9412dee46d64f"
+        },
+        {
+          "name": "Boltzmann.Molecule.TwoContactJointReversal.lintegral_two_reverse_contacts_eq_reversed_serial",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "49e8731346821b7907109df5a610d643313b07f58ea0640bf879226cb0eee1c7"
+        },
+        {
+          "name": "Boltzmann.Molecule.TwoContactJointReversal.measurable_kernel_integral",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "e4a14f04c6d4afcf34e75369bd018f72cd44ff8eb3ee62aab1d5908a02397a1c"
+        },
+        {
+          "name": "Boltzmann.Molecule.TwoContactJointReversal.lintegral_two_reverse_eq_two_forward",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "e4dd9f330ee2257d6c10b88f18d096f5b8d6930397e938f5f68b76e4305adc89"
+        },
+        {
+          "name": "Boltzmann.Molecule.TwoContactJointReversal.reverseSwapOutput",
+          "kind": "def",
+          "private": true,
+          "sha256": "1eb0d58613431573eb89312a30647f510ff4900cf0bcb13b9d52359460de8202"
+        },
+        {
+          "name": "Boltzmann.Molecule.TwoContactJointReversal.lintegral_forward_eq_reverse_swap",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "f0c4f51aaaa9121b5d6b1debc42b8d8e9e7cbc665daf83178773b050d20e6eed"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1397TwoContactJointReversal.lean",
+        "source_sha256": "fa0887c50d27d02a93bd6cfa148a38d866d56ecf043ca99cc87b167b78ce4e5d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1397TwoContactJointReversal.olean",
+          "tmp/C1397TwoContactJointReversal.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.619,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c714-original-cross-top-reflection-strict-retry2/results.json",
+        "receipt_sha256": "62530a6235df6c8f870b9132a2aa43ce16e2a2a3c55ef676b1dd1151e60cb0b6",
+        "log_path": "tmp/c714-original-cross-top-reflection-strict-retry2/C1397TwoContactJointReversal.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1401OriginalComponentCrossTopGeometry.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalComponentCrossTopGeometry.lean",
+      "source_sha256": "9acc453ea25ca3ebe2da8bfbc81064adc59ba50cb6df727fbc5053d5c4c62598",
+      "sha256": "637f4302ddd2afee2ffb8feb7745731472e5fa9d249dcf1b095cd2558f70c646",
+      "lines": 115,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalComponentCrossTopGeometry.exists_original_cross_top_geometry"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "f48fc8525f1a42b772bf6646cfc26bf9237842ed59dd82608d822ed63c81eccb"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalComponentCrossTopGeometry.exists_original_cross_top_geometry",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "f48fc8525f1a42b772bf6646cfc26bf9237842ed59dd82608d822ed63c81eccb"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1401OriginalComponentCrossTopGeometry.lean",
+        "source_sha256": "9acc453ea25ca3ebe2da8bfbc81064adc59ba50cb6df727fbc5053d5c4c62598",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1401OriginalComponentCrossTopGeometry.olean",
+          "tmp/C1401OriginalComponentCrossTopGeometry.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.585,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c714-original-cross-top-reflection-strict-retry2/results.json",
+        "receipt_sha256": "62530a6235df6c8f870b9132a2aa43ce16e2a2a3c55ef676b1dd1151e60cb0b6",
+        "log_path": "tmp/c714-original-cross-top-reflection-strict-retry2/C1401OriginalComponentCrossTopGeometry.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1402OriginalCrossTopJointPairSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossTopJointPairSource.lean",
+      "source_sha256": "52d0dc9a5775aa496fa14115ccc48d682605d2017221ee8e0911a7ee997b0588",
+      "sha256": "c0e8c89e975bd591c48d67a5f11df94a47528fdadc690734cdf0ea65e81f9896",
+      "lines": 203,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossTopJointPairSource.exists_swapped_presentation_and_lintegral_joint_eq_two_reverse"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalCrossTopJointPairSource.lintegral_top_triple_eq_cross_order"
+        ]
+      },
+      "signature_sha256": [
+        "939a8af33b25606007c51a666d22d32ae45c99370ef051be3376acb06d68c10c"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopJointPairSource.exists_swapped_presentation_and_lintegral_joint_eq_two_reverse",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "939a8af33b25606007c51a666d22d32ae45c99370ef051be3376acb06d68c10c"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopJointPairSource.lintegral_top_triple_eq_cross_order",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "64612dbde86b457c5de86b547f50098b1ba8dbffd79b3fe981fefe7ccc03ac0a"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1402OriginalCrossTopJointPairSource.lean",
+        "source_sha256": "52d0dc9a5775aa496fa14115ccc48d682605d2017221ee8e0911a7ee997b0588",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1402OriginalCrossTopJointPairSource.olean",
+          "tmp/C1402OriginalCrossTopJointPairSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.93,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c714-original-cross-top-reflection-strict-retry3/results.json",
+        "receipt_sha256": "d74743075b03018c5063e7fb14a4ca2ea77cfe3168e45d6daebb54626c9dd4bc",
+        "log_path": "tmp/c714-original-cross-top-reflection-strict-retry3/C1402OriginalCrossTopJointPairSource.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1403CrossTopReflectedReadbacks.lean",
+      "target": "Boltzmann/Molecule/Definition93CrossTopReflectedReadbacks.lean",
+      "source_sha256": "44fc5ad0500ed463936de490b0c7f072d23242d3a617031ec515a1c67c4c5c12",
+      "sha256": "124d30e704d178263147b08af713d1ccd0b56c2aa39631a49d5e4c58c24b9f3b",
+      "lines": 158,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.CrossTopReflectedReadbacks.terminalPairDecoder_reflected_readbacks"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "dd8c2ff5bdf95ead83bdde8e9c7642cf0be098fe99f217bebacec04dcf1182b3"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.CrossTopReflectedReadbacks.terminalPairDecoder_reflected_readbacks",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "dd8c2ff5bdf95ead83bdde8e9c7642cf0be098fe99f217bebacec04dcf1182b3"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1403CrossTopReflectedReadbacks.lean",
+        "source_sha256": "44fc5ad0500ed463936de490b0c7f072d23242d3a617031ec515a1c67c4c5c12",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1403CrossTopReflectedReadbacks.olean",
+          "tmp/C1403CrossTopReflectedReadbacks.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.289,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c714-original-cross-top-reflection-strict-retry4/results.json",
+        "receipt_sha256": "1112f71ff4118cbca23ce865f5db511dcda87963ad4575e4f39a4dd969835907",
+        "log_path": "tmp/c714-original-cross-top-reflection-strict-retry4/C1403CrossTopReflectedReadbacks.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1404OriginalCrossTopReversedSource.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossTopReversedSource.lean",
+      "source_sha256": "d5626632309ea6717e927a7a418cd03476bafdf0ebddeb55dea072576c90f1e3",
+      "sha256": "56479034958689743aec313fa847a8f260a0e9d0a4946831eb599371ac956eb4",
+      "lines": 91,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossTopReversedSource.exists_swapped_presentation_and_lintegral_joint_eq_reversed_serial"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "34afff0d86f5535945481760f19774d3a23829f03660b3ea73f9172aeb0156b8"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopReversedSource.exists_swapped_presentation_and_lintegral_joint_eq_reversed_serial",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "34afff0d86f5535945481760f19774d3a23829f03660b3ea73f9172aeb0156b8"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1404OriginalCrossTopReversedSource.lean",
+        "source_sha256": "d5626632309ea6717e927a7a418cd03476bafdf0ebddeb55dea072576c90f1e3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1404OriginalCrossTopReversedSource.olean",
+          "tmp/C1404OriginalCrossTopReversedSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.706,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c714-original-cross-top-reflection-strict-retry4/results.json",
+        "receipt_sha256": "1112f71ff4118cbca23ce865f5db511dcda87963ad4575e4f39a4dd969835907",
+        "log_path": "tmp/c714-original-cross-top-reflection-strict-retry4/C1404OriginalCrossTopReversedSource.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1406OriginalCrossTopReflectedSupport.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossTopReflectedSupport.lean",
+      "source_sha256": "2beab6047e03e38f25994ff81ee9ce618cf7f511f814ebbe0c44749453e31db7",
+      "sha256": "95c768ea56b12c766b7b67fc5bf147219ab585c39f4cc03d391adaf609769a34",
+      "lines": 288,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossTopReflectedSupport.original_support_implies_reflected_windows_gaps_and_coordinate_bounds"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "2d5ebf7fa6d653bf94d939967b2b55278294416d560b661d00f081614ac24661"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopReflectedSupport.original_support_implies_reflected_windows_gaps_and_coordinate_bounds",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "2d5ebf7fa6d653bf94d939967b2b55278294416d560b661d00f081614ac24661"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1406OriginalCrossTopReflectedSupport.lean",
+        "source_sha256": "2beab6047e03e38f25994ff81ee9ce618cf7f511f814ebbe0c44749453e31db7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1406OriginalCrossTopReflectedSupport.olean",
+          "tmp/C1406OriginalCrossTopReflectedSupport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 36.833,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c714-original-cross-top-reflection-strict-retry6/results.json",
+        "receipt_sha256": "9e62a8ec004e93f374b1aa1de0bc5a0a45a0d4afda066f128682bd1a08670d41",
+        "log_path": "tmp/c714-original-cross-top-reflection-strict-retry6/C1406OriginalCrossTopReflectedSupport.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1407SerialContactNativeBoundarySource.lean",
+      "target": "Boltzmann/Molecule/Definition93SerialContactNativeBoundarySource.lean",
+      "source_sha256": "5353fe179157f8a368694128a3d4e00c63b537ce44104fa08524ed8bffa4af04",
+      "sha256": "1f3e27ea6084305e7fa40bcffbf23797c1e83ecdf3c1f627055110970cb15079",
+      "lines": 278,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.SerialContactNativeBoundarySource.lintegral_two_reverse_contacts_eq_native_boundary"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.SerialContactNativeBoundarySource.lintegral_outer_partner_eq_top_order"
+        ]
+      },
+      "signature_sha256": [
+        "ebf7cc2c307807db8d7a4f715ea8201ec456c9df292591b2ee24cd54d0ea8698"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.SerialContactNativeBoundarySource.lintegral_two_reverse_contacts_eq_native_boundary",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "ebf7cc2c307807db8d7a4f715ea8201ec456c9df292591b2ee24cd54d0ea8698"
+        },
+        {
+          "name": "Boltzmann.Molecule.SerialContactNativeBoundarySource.lintegral_outer_partner_eq_top_order",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "47571e6103db7a7ca734ec44e1cf616b0165b08ab5d07540ba2cfdd3cf64b1c7"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1407SerialContactNativeBoundarySource.lean",
+        "source_sha256": "5353fe179157f8a368694128a3d4e00c63b537ce44104fa08524ed8bffa4af04",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1407SerialContactNativeBoundarySource.olean",
+          "tmp/C1407SerialContactNativeBoundarySource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 32.422,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c714-original-cross-top-reflection-strict-retry6/results.json",
+        "receipt_sha256": "9e62a8ec004e93f374b1aa1de0bc5a0a45a0d4afda066f128682bd1a08670d41",
+        "log_path": "tmp/c714-original-cross-top-reflection-strict-retry6/C1407SerialContactNativeBoundarySource.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.TwoContactJointReversal.reverseSwapJoint",
+    "Boltzmann.Molecule.TwoContactJointReversal.lintegral_two_reverse_contacts_eq_reversed_serial",
+    "Boltzmann.Molecule.OriginalComponentCrossTopGeometry.exists_original_cross_top_geometry",
+    "Boltzmann.Molecule.OriginalCrossTopJointPairSource.exists_swapped_presentation_and_lintegral_joint_eq_two_reverse",
+    "Boltzmann.Molecule.CrossTopReflectedReadbacks.terminalPairDecoder_reflected_readbacks",
+    "Boltzmann.Molecule.OriginalCrossTopReversedSource.exists_swapped_presentation_and_lintegral_joint_eq_reversed_serial",
+    "Boltzmann.Molecule.OriginalCrossTopReflectedSupport.original_support_implies_reflected_windows_gaps_and_coordinate_bounds",
+    "Boltzmann.Molecule.SerialContactNativeBoundarySource.lintegral_two_reverse_contacts_eq_native_boundary"
+  ],
+  "transform": "Seven exact import/status-only promotions, with no old-source or visibility exceptions. One public definition and seven full theorem signatures are frozen; all six private declarations remain excluded. Each current source requires its own successful strict receipt. Original component bottom-serial/top-nonserial geometry yields genuine bond11/fixed F.top0/G.bottom1. Actual paired-contact reversal retains complete joints and original clocks (-newG.time,-newF.time), with whole-pair native volume exposed before reversal. Original choices/local branch covariance produce the same scheduled whole raw source; all four phase-pair, ALL-fixed and signed-clock readbacks are literal. SAME original support gives reflected oldG/oldF windows, each volume tau, velocity/clock/zeta/perpendicular/alpha bounds, without asserting positive D. The serial kernel00 source has the exact native boundary profile, preserving arbitrary measurable infinite tests, c*c, native perpendicular sphere, signed clock gap, real exponents and strict radial cutoff. Clock diagonal is removed only under ordinary real time volume. No gain, marginal/RN, prescribed physical fiber, graph reflection, unrestricted Delta or full Proposition9.3 claim."
+}
