@@ -1,5 +1,81 @@
 # Statement review and freeze ledger
 
+## C716: Original component signed outputs and intrinsic case exhaustion
+
+C715 actually pushed 6b363f8b080241b29af462d953efb4ad7b483465, tree e0737a769adacce0d03ea1714ddad4b7640c356c.
+Its production build completed actual0/173.48s and
+all8 actual-path strict checks completed actual0/257.3s.
+The unchanged full verification completed actual0/129.777s,
+with log SHA256 f4f87d437e5a746ab82fb1445ce5d02d99a0a3b4144e11a73813f159f1ba4120.
+The actual pushed receipt is `tmp/c715-finalization.json`,
+SHA256 47273836fc0162eb6cd9ba1995237d17eddcefd7b61bf4dd4f1d2b521773b9b3.
+These historical C715 results are not C716 production evidence.
+
+C716 retains the actual original graph, fixed flags, full raw test and
+signed clocks. The reflected Case2 analytic endpoints keep bond slots1/1
+and fixed F.top0/G.bottom1. The original domain is not replaced by a
+positive-time reflected domain. Existing native marginal domination
+provides the two positive/negative RN parts for the SAME real Q.
+
+Each normalized nonnegative RN part is bounded by the same gain. Their
+difference therefore has the coefficient-one essential bound, not twice
+the gain. All measurable native-L1 boundary tests are admitted, and both
+source-product and boundary-product integrability are conclusions.
+Neither a finite original source nor global Q-L1 is assumed.
+
+The reflected component consumer chooses a genuine presentation before
+the schedule, upsilon, logarithmic exponent and Q. Its only component
+inputs are source well-formedness, the actual canonical complete
+component, whole {33B}, all-C, seven edges and the intrinsic bottom-only
+serial predicate. It derives the original bond1/1 geometry, no-empty
+condition, unique bond and exact fixed carrier.
+
+The separate finite geometric theorem derives an exhaustive disjunction:
+both fixed ends serial, top only, bottom only, or neither. These are
+literal predicates on ORIGINAL ports, sides, edge forms and atoms, with
+no supplied presentation or case premise. Fixed-end and bond-side port
+uniqueness reduce the predicates to two actual endpoint comparisons.
+The neither case also rules out different-atom pairs using the definition
+of SerialPortsAt. This is not itself an analytic all-case dispatcher.
+
+The Case3 component theorem independently reuses the existing measurable
+unit-Q signed RN/native-L1 theorem with canonical RawIncidence.upsilon d.
+It has no continuity, compactness or position-box premise. Its intrinsic
+neither-serial premise yields bond1/0 and fixed F.top0/G.bottom1 before
+schedules and tests. It does not claim arbitrary upsilon or a profile limit.
+
+The reflected logarithmic exponent remains
+(((d-1:Nat):Real)+2)*Cstar+1 for arbitrary real Cstar and
+0<upsilon<1/(6*d); the explicit native threshold precedes both.
+Case3 retains its actual upsilon and exponent 4*Cstar+1.
+RN identities and essential bounds are on native ALL-fixed volume.
+They do not identify every prescribed physical conditional fiber.
+No compact/profile conclusion, all-case analytic dispatcher, new
+visibility export, unrestricted Delta or full P9.3/Section6 closure
+is part of this cohort. Historical proofs and ownership remain unchanged.
+
+5 new modules / 823 production lines / 5 public /
+0 private; 15 intended paths, with NO old-source edits.
+Counts: 4674 imports / 31704 blueprint / 29552 audit.
+[C716 source map](ORIGINAL_COMPONENT_SIGNED_CASES_C716.md) records exact source and receipt hashes.
+
+Production8240 completed actual0: build90.208s and all7 actual-path
+strict checks170.085s, with trust0/warningAsError/autoImplicitfalse flags.
+Five source logs plus umbrella are empty; all29552 audited declarations are
+unique and standard-only. Five new public registrations occur once; there
+are no new private declarations. Root/independent exact receipt QA PASS.
+Strict-results SHA256 621eaecee5b1cec1659aa7db5ff1b4ad5cd3c7073aa1a71307a8cb855d796bc2.
+Only five evidence/resumption documents change; the exact five promoted
+sources, public registries, current freeze/transport and all old proofs
+remain unchanged. Actual signed native-L1 output and intrinsic component
+case exhaustion retain their distinct analytic and geometric scopes;
+no unified analytic dispatcher or physical fixed-fiber law is claimed.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C716 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C715: Original cross-top native density and logarithmic marginal gain
 
 C714 actually pushed 8a4b6d922d1953afc72a79ea9a0a8fdaa7d4a381, tree 932c9c754be0b4a772f0549878815e1ba3c6968a.

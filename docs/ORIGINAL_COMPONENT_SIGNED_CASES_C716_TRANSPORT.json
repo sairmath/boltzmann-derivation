@@ -1,0 +1,266 @@
+{
+  "base": "6b363f8b080241b29af462d953efb4ad7b483465",
+  "branch": "proof/original-component-signed-cases-c716",
+  "base_finalization": "tmp/c715-finalization.json",
+  "base_finalization_sha256": "47273836fc0162eb6cd9ba1995237d17eddcefd7b61bf4dd4f1d2b521773b9b3",
+  "inventory": {
+    "modules": 5,
+    "publics": 5,
+    "privates": 0,
+    "lines": 823,
+    "intended_paths": 15,
+    "imports": 4674,
+    "blueprint": 31704,
+    "audit": 29552
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1414OriginalCrossTopActualSignedRNBound.lean",
+      "target": "Boltzmann/Estimates/OriginalCrossTopActualSignedRNBound.lean",
+      "source_sha256": "c3238138ce470240425f7acaa42ae59524b50ff260f99cce59675a53508a4177",
+      "sha256": "5ed6730677e1f53d29a6860b6cad0d6cb5b9b464a5a4f22a767cae4a19ee740f",
+      "lines": 196,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossTopActualSignedRNBound.measurable_and_eLpNorm_top_signed_rnDeriv_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "605c39911cc076fb005ef7c1d68fa8b195cbdab1f95397cc3faf470060026dc9"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopActualSignedRNBound.measurable_and_eLpNorm_top_signed_rnDeriv_le_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "605c39911cc076fb005ef7c1d68fa8b195cbdab1f95397cc3faf470060026dc9"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1414OriginalCrossTopActualSignedRNBound.lean",
+        "source_sha256": "c3238138ce470240425f7acaa42ae59524b50ff260f99cce59675a53508a4177",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1414OriginalCrossTopActualSignedRNBound.olean",
+          "tmp/C1414OriginalCrossTopActualSignedRNBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.738,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c716-reflected-signed-component-strict/results.json",
+        "receipt_sha256": "96e310fdc0504a22faeb0b6abc6e408d56275a5248c92a7e34d3b47908f3e609",
+        "log_path": "tmp/c716-reflected-signed-component-strict/C1414OriginalCrossTopActualSignedRNBound.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1415OriginalCrossTopSignedRNPairing.lean",
+      "target": "Boltzmann/Estimates/OriginalCrossTopSignedRNPairing.lean",
+      "source_sha256": "e4a859914b036907412a67cbdb54b7186993568f12e11dbca053687c68ed0e52",
+      "sha256": "251ec257ef77fc46738b31b64e6d5cde2e5486b0087b72e256546ad069dc3749",
+      "lines": 230,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossTopSignedRNPairing.measurable_eLpNorm_and_pairing"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "7d309d4f68dbee3570db7d11c3054ad55cf649a41892eeb3e1935093784c803b"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopSignedRNPairing.measurable_eLpNorm_and_pairing",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "7d309d4f68dbee3570db7d11c3054ad55cf649a41892eeb3e1935093784c803b"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1415OriginalCrossTopSignedRNPairing.lean",
+        "source_sha256": "e4a859914b036907412a67cbdb54b7186993568f12e11dbca053687c68ed0e52",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1415OriginalCrossTopSignedRNPairing.olean",
+          "tmp/C1415OriginalCrossTopSignedRNPairing.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.248,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c716-reflected-signed-component-strict/results.json",
+        "receipt_sha256": "96e310fdc0504a22faeb0b6abc6e408d56275a5248c92a7e34d3b47908f3e609",
+        "log_path": "tmp/c716-reflected-signed-component-strict/C1415OriginalCrossTopSignedRNPairing.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1416OriginalComponentCrossTopSignedOutput.lean",
+      "target": "Boltzmann/Estimates/OriginalComponentCrossTopSignedOutput.lean",
+      "source_sha256": "0ad419c7d72cdac0b1b71cd8f04b349b8d29c13887832f54035610f3d739e5f7",
+      "sha256": "7cf3e50b4195a2ff8d78197802e66e6cde6dcaaf839916fe8fd4a95082f55db4",
+      "lines": 132,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalComponentCrossTopSignedOutput.exists_positive_scale_component_signed_output"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "fd84411f4647420751e8143c2b1d132350ce22798fff4929ef6c648917303094"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalComponentCrossTopSignedOutput.exists_positive_scale_component_signed_output",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "fd84411f4647420751e8143c2b1d132350ce22798fff4929ef6c648917303094"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1416OriginalComponentCrossTopSignedOutput.lean",
+        "source_sha256": "0ad419c7d72cdac0b1b71cd8f04b349b8d29c13887832f54035610f3d739e5f7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1416OriginalComponentCrossTopSignedOutput.olean",
+          "tmp/C1416OriginalComponentCrossTopSignedOutput.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.032,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c716-reflected-signed-component-strict/results.json",
+        "receipt_sha256": "96e310fdc0504a22faeb0b6abc6e408d56275a5248c92a7e34d3b47908f3e609",
+        "log_path": "tmp/c716-reflected-signed-component-strict/C1416OriginalComponentCrossTopSignedOutput.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1417OriginalComponentSerialCaseExhaustion.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalComponentSerialCaseExhaustion.lean",
+      "source_sha256": "ebf4cfa4d2e108e364e106e1932b312c49b332a2bf14dfedba1d2163c3992084",
+      "sha256": "2138c68449a0eea2bad5faf82b1b48d2b674b6b70d751a31b410c63d7d8b9763",
+      "lines": 147,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalComponentSerialCaseExhaustion.original_serial_cases_exhaustive"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "78009e2039215326f3e272cca6a3cecff04cf7aa7daaf87c927233d868235612"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalComponentSerialCaseExhaustion.original_serial_cases_exhaustive",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "78009e2039215326f3e272cca6a3cecff04cf7aa7daaf87c927233d868235612"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1417OriginalComponentSerialCaseExhaustion.lean",
+        "source_sha256": "ebf4cfa4d2e108e364e106e1932b312c49b332a2bf14dfedba1d2163c3992084",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1417OriginalComponentSerialCaseExhaustion.olean",
+          "tmp/C1417OriginalComponentSerialCaseExhaustion.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 27.459,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c716-original-component-case-geometry-strict/results.json",
+        "receipt_sha256": "5a179efbff173574195c5e90d238048f4a63fc08d0dc6d4016153d7753d2960a",
+        "log_path": "tmp/c716-original-component-case-geometry-strict/C1417OriginalComponentSerialCaseExhaustion.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1418OriginalComponentNonserialSignedOutput.lean",
+      "target": "Boltzmann/Estimates/OriginalComponentNonserialSignedOutput.lean",
+      "source_sha256": "8db9a7b1c27bbdb0f11ba8c619d0c6b84e71155c9fdfbd947a2a52dbd0c6d428",
+      "sha256": "f9afea336ebdb0d03f4fccbc0db2ecfdb3c866b09ced61092dd82a4e37079e49",
+      "lines": 118,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalComponentNonserialSignedOutput.exists_positive_scale_component_signed_output"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "b61fb3f7419f123ec78752c69217416d03cb11bdf6b8ea7e0438a86e88ef8d37"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalComponentNonserialSignedOutput.exists_positive_scale_component_signed_output",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "b61fb3f7419f123ec78752c69217416d03cb11bdf6b8ea7e0438a86e88ef8d37"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1418OriginalComponentNonserialSignedOutput.lean",
+        "source_sha256": "8db9a7b1c27bbdb0f11ba8c619d0c6b84e71155c9fdfbd947a2a52dbd0c6d428",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1418OriginalComponentNonserialSignedOutput.olean",
+          "tmp/C1418OriginalComponentNonserialSignedOutput.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.369,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c716-original-component-case-geometry-strict/results.json",
+        "receipt_sha256": "5a179efbff173574195c5e90d238048f4a63fc08d0dc6d4016153d7753d2960a",
+        "log_path": "tmp/c716-original-component-case-geometry-strict/C1418OriginalComponentNonserialSignedOutput.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.OriginalCrossTopActualSignedRNBound.measurable_and_eLpNorm_top_signed_rnDeriv_le_log",
+    "Boltzmann.Molecule.OriginalCrossTopSignedRNPairing.measurable_eLpNorm_and_pairing",
+    "Boltzmann.Molecule.OriginalComponentCrossTopSignedOutput.exists_positive_scale_component_signed_output",
+    "Boltzmann.Molecule.OriginalComponentSerialCaseExhaustion.original_serial_cases_exhaustive",
+    "Boltzmann.Molecule.OriginalComponentNonserialSignedOutput.exists_positive_scale_component_signed_output"
+  ],
+  "transform": "Five exact import/status-only theorem promotions, with no old-source, private or visibility exceptions. All public headers are frozen, and current bytes require individual successful own-label strict receipts. C1414 gives the original cross-top coefficient-one signed RN bound; C1415 adds all measurable native-L1 pairings with source-product integrability derived. C1416 derives the literal bottom-only serial component geometry before schedules, upsilon and tests. C1417 gives the exhaustive four intrinsic global serial predicates without supplied presentations or case premises. C1418 supplies the existing actual-upsilon Case3 measurable signed RN/native-L1 endpoint on its intrinsic component case. The four-case analytic dispatcher, general-upsilon Case3 output, profile limits, every-prescribed physical fibers and full P9.3/Section6 remain outside this cohort."
+}
