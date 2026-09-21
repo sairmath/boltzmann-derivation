@@ -1,5 +1,62 @@
 # Paper-to-Lean crosswalk
 
+## C711: Original component branch geometry and paper-box output
+
+C710 actually pushed 17a779afefdc45441e4272903222acb6a69e3dae, tree ce11d91535aa4989dbd6122200f1c2a210886afe.
+Its production build completed actual0/73.977s and
+all5 actual-path strict checks completed actual0/120.764s.
+The unchanged full verification completed actual0/119.77s,
+with log SHA256 5d8ac010f1953b0dd58a9ac6948ee0e1b1d4d1d3e0f961a2ec3efc917d6a5cf1.
+The actual pushed receipt is `tmp/c710-finalization.json`,
+SHA256 1810c015ab684cad41a1f71b4e8a7d7fd326d6cf52bd7289e4cf7c8518bee6d2.
+These historical C710 results are not C711 production evidence.
+
+C711 starts from the SAME canonical complete component of a well-formed
+source, with the target's whole {33B}, all-C, seven-edge and intrinsic
+nonserial fixed-port facts. Genuine branch presentations anchor the
+original parent-fixed TOP port in slot0 and child-fixed BOTTOM port in
+slot1. Intrinsic seriality is equivalent to equality of branch slots;
+Case3 forces the actual bond to parent-bottom1 and child-top0. The unique
+bond, exhaustive atoms, no-empty property and complete fixed carrier are
+derived internally, not supplied as a presentation certificate.
+
+The final consumer uses the published C709 analytic theorem at its SAME
+uniform threshold. The choices of atoms, bond and presentations precede
+all schedules, real Cstar, centers and inputs. The original sharp test's
+OWN ambient norm, normalized positive/negative native marginal laws,
+coefficient-one output bounds, native-L1 pairing and common-profile limits
+are unchanged. The base is continuous, not assumed compact; original
+phase boxes, signed-clock gap and incident-velocity separation remain.
+
+Only the neither-fixed-end-serial Case3 is consumed analytically here.
+No source covariance, reflected-case substitution, arbitrary discontinuous
+base, general-upsilon upgrade, every-fixed physical trace or unrestricted
+Delta is supplied. FullP9.3/P9.7/Section6 and the other analytic cases remain
+separate. Existing complete-component constructors are reused; isolated
+empty components elsewhere in the source remain allowed. No new BFK
+construction or source-law premise is introduced.
+
+4 new modules / 483 new production lines / 5 new public /
+1 new private, plus one exact visibility-only export in an existing module.
+5 touched modules / 664 touched lines; 6 new registrations,
+one pre-existing public retained; 15 intended paths. No old proof body changes.
+Counts: 4650 imports / 31675 blueprint / 29523 audit.
+[C711 source map](ORIGINAL_COMPONENT_BRANCH_OUTPUT_C711.md) records exact source and receipt hashes.
+
+Production94315 completed actual0: build229.784s and all7 actual-path
+strict checks150.678s, with trust0/warningAsError/autoImplicitfalse flags.
+Five source logs plus umbrella are empty; all29523 audited declarations are
+unique and standard-only. Root/independent exact receipt QA PASS.
+Strict-results SHA256 3be07c0d7aed256df3e942e424a4fcc717fe2873423d1a1335c15745affd9d88.
+Only five evidence/resumption documents change. The four promoted sources,
+one exact visibility-only provider, six new registrations, preserved public
+name, current freeze/transport and historical proofs/freezes remain unchanged.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C711 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C710: Original complete-component fixed geometry
 
 C709 actually pushed 6b6fdfe7809db9db3742645b3e146055979a4ddf, tree 97d532da21838eadadf0e770a03cb0f539b064cb.

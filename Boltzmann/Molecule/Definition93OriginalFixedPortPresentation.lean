@@ -50,7 +50,7 @@ private def swapPresentation {M : RawIncidence} {atom : M.Atom}
   bottom_exhaustive port member := (presentation.bottom_exhaustive port member).symm
   top_exhaustive port member := (presentation.top_exhaustive port member).symm
 
-private theorem exists_presentation_at_port
+theorem exists_presentation_at_port
     (M : RawIncidence) (hpath : M.LinePathWellFormed)
     (bottom : M.AtomsHaveTwoBottomPorts)
     (atom : M.Atom) (port : M.Port) (side : Side)
