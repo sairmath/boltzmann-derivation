@@ -1,5 +1,94 @@
 # Progress log
 
+## C755: Fixed-end regular source and exact strong-close volume
+
+C754 actually pushed 18e1a2009e828fc558671665ad05acdac77164a7, tree 9eccc64128b382f00f64fac39baee3289a860383.
+Its production build completed actual0/78.705s and
+all5 actual-path strict checks completed actual0/117.599s.
+The unchanged full verification completed actual0/118.113s,
+with log SHA256 d35959ac70ead0df2915336337ac790692c4934c59e8eed6ac2314233fc85886.
+The actual pushed receipt is tmp/c754-finalization.json,
+SHA256 480d6ca1936cbd0eb193ceafd346780bed8ac9ab268905e339ea86fec35ede47.
+These historical C754 results are not C755 production evidence.
+
+C755 isolates the exact source and numerical preparations in the printed
+proof of Proposition9.3(3), rather than asserting the complete {44} gain.
+
+C1615 uses the EXISTING admissible fixed-end marking. It keeps the literal
+atom order, four ports and branches, all-edge/time carrier and signed
+clocks. The complete bottom-phase chart, including empty ends, preserves
+ordinary volume with scalar one. Exact seed and raw-kernel equality then
+proves equality of the actual scheduled regular JOINT sources for every
+natural dimension and real epsilon. Both joint measures integrate ALL
+bottom phases: this is NOT equality of conditioned fixed fibers or of
+the differently normalized fixed/free associated operators.
+
+C1616 gives the exact native volume of simultaneous position AND velocity
+proximity. The first phase is in its original two closed balls and the
+second differs from the first by a phase in two small closed balls.
+A scalar-one shear gives the product of FOUR native ball volumes.
+Finiteness holds for all dimensions and real radii; a measurable bounded
+signed test supported in this region has derived ordinary L1 and an
+absolute integral bound. Positive dimension, L and epsilon give the exact
+power c_d^4 L^(2*d*Cstar) epsilon^(2*d*(1-upsilon)), with real exponents.
+
+C1617 proves marked starEdges = original starEdges minus marks and the
+exact cardinality change for valid free marks. The literal integer (7.6)
+normalization gives the inverse factor epsilon^(-2*(d-1)) for two DISTINCT
+free ends, for every nonzero real epsilon. The existing natural d-1
+convention is preserved at dimensions zero and one; no signed-dimension
+convention is silently substituted.
+
+C1618 combines that factor with the native pair volume, for d>=1 and
+positive L and epsilon, giving exactly
+c_d^4 L^(2*d*Cstar) epsilon^(2-2*d*upsilon).
+For d>=2, 0<epsilon<=1 and 0<upsilon<1/(4*d), this is at most the SAME
+coefficient times epsilon^upsilon. No rounding or logarithmic absorption
+changes the real Cstar exponent or native coefficient.
+
+The marked two-fixed source disintegration and remaining crude {33A}
+integral estimate are still separate steps. Strong closeness does not
+supply the far/time-gap alternatives of the previously gained {33A}
+statement. No complete {44} source gain, physical Delta identification,
+arbitrary Borel collision trace, whole Proposition9/Section6 closure or
+operation-selection algorithm is claimed. C1619 and later are excluded.
+
+4 new modules / 565 production lines / 21 public /
+2 private; 14 intended paths, with NO old-source edits.
+Counts: 4874 imports / 32025 blueprint / 29873 audit; 10499 project edges.
+[C755 source map](FIXED_END_STRONG_CLOSE_C755.md) records exact source and receipt hashes.
+
+Production93054 completed actual0: build68.234s/all6 actual-path
+strict130.73s with exact trust0/warningAsError/autoImplicitfalse flags.
+Four source logs plus umbrella are empty; all29873 unique audit
+identities are standard-only. All21 public declarations occur once;
+both private theorems remain excluded. ROOT and independent
+completed-receipt QA PASS.
+Strict-results SHA256 8877731213f1c8905e827fd12ea2d29ff76ebf27c6adda4946c1c2ca0029b657.
+Only five evidence documents change. All23 complete headers, C1615's
+shared variable command/scoped heartbeat, empty local attributes,
+source hashes, registries and historical freezes remain fixed. Exact
+import/status-only forward/inverse source bytes retain both EOF orders.
+The actual marked raw source preserves its schedule, branch kernels,
+bottom seed and all original identities/empty ends. A scalar-one bottom
+chart proves equality of ALL-bottom regular JOINT measures, not
+associated fixed/free operators or conditional fibers.
+The native phase-pair shear gives four exact ball volumes and derives
+same-test L1. Two distinct free-end marks retain the exact INTEGER
+epsilon^(-2*(d-1)) normalization. Multiplying the native volume leaves
+epsilon^(2-2*d*upsilon), bounded by epsilon^upsilon in the printed range,
+with the same c_d^4 coefficient and full real logarithmic power.
+No rounding of negative Cstar, time-gap hypothesis, source
+disintegration, native two-fixed Fubini, inner-{33A} bound, physical
+Delta, arbitrary Borel trace, whole P9.3 or Section6 closure is asserted.
+No old source edit or visibility export. C1619 onward are excluded.
+Successful rows never certify failed historical batches.
+Unchanged full and final QA remain required; no completed C755 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C754: Closed-gap own norm, paper boxes and chronological profile pairing
 
 C753 actually pushed 9af8d76d796d018689d7ae3542da12c17a623140, tree 5c5cf272a90e8c2b9ec52f140b6f0c32a236ed90.

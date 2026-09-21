@@ -596,6 +596,8 @@ import Boltzmann.Estimates.SpatialTranslationDuhamel
 import Boltzmann.Estimates.SpatialTranslationParameterMeasurable
 import Boltzmann.Estimates.SpatialWeightedGain
 import Boltzmann.Estimates.SpatialWeightedMass
+import Boltzmann.Estimates.StrongCloseNormalizedVolume
+import Boltzmann.Estimates.StrongClosePhasePairVolume
 import Boltzmann.Estimates.TensorDifference
 import Boltzmann.Estimates.TimeJointSpatialGradient
 import Boltzmann.Estimates.TimeSliceInitialRegularity
@@ -4485,6 +4487,8 @@ import Boltzmann.Molecule.FiniteEnumerationOfFinite
 import Boltzmann.Molecule.FiniteTouchOrderNaturality
 import Boltzmann.Molecule.FiniteTouchRank
 import Boltzmann.Molecule.FixedEndMarkEndpoints
+import Boltzmann.Molecule.FixedEndMarkNormalization
+import Boltzmann.Molecule.FixedEndMarkRegularSource
 import Boltzmann.Molecule.GoodDomainBranchFiberEquivalence
 import Boltzmann.Molecule.Governing
 import Boltzmann.Molecule.GoverningGateNaturality

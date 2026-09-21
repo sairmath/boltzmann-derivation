@@ -1,0 +1,420 @@
+{
+  "base": "18e1a2009e828fc558671665ad05acdac77164a7",
+  "branch": "proof/fixed-end-strong-close-source-c755",
+  "base_finalization": "tmp/c754-finalization.json",
+  "base_finalization_sha256": "480d6ca1936cbd0eb193ceafd346780bed8ac9ab268905e339ea86fec35ede47",
+  "inventory": {
+    "modules": 4,
+    "publics": 21,
+    "privates": 2,
+    "lines": 565,
+    "intended_paths": 14,
+    "imports": 4874,
+    "blueprint": 32025,
+    "audit": 29873,
+    "internal_edges": 10499
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1615FixedEndMarkRegularSource.lean",
+      "target": "Boltzmann/Molecule/FixedEndMarkRegularSource.lean",
+      "source_sha256": "daf7cb197e6b7f7dc468c8063013cc880b878650d5ce6d47a22a1ab060d34646",
+      "sha256": "096f05a1dc353ccdabb7dba8227927d3dd2ebb7c256c00df3e42a5e599b3d587",
+      "lines": 200,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.FixedEndMarkRegularSource.markedSchedule",
+          "Boltzmann.Molecule.FixedEndMarkRegularSource.markedPresentation",
+          "Boltzmann.Molecule.FixedEndMarkRegularSource.bottomPhaseChart",
+          "Boltzmann.Molecule.FixedEndMarkRegularSource.measurePreserving_bottomPhaseChart",
+          "Boltzmann.Molecule.FixedEndMarkRegularSource.bottomSeed_eq",
+          "Boltzmann.Molecule.FixedEndMarkRegularSource.rawAtomStateKernel_eq",
+          "Boltzmann.Molecule.FixedEndMarkRegularSource.rawBottomBoundaryKernel_eq",
+          "Boltzmann.Molecule.FixedEndMarkRegularSource.scheduledRegularJointMeasure_eq"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.FixedEndMarkRegularSource.marked_bond_iff",
+          "Boltzmann.Molecule.FixedEndMarkRegularSource.marked_parent_eq"
+        ]
+      },
+      "signature_sha256": [
+        "590efab905b138c1a5ec84de9136e916b2f304ecd97b0a2cb74674fb2f82266e",
+        "0906786efabb75dec6e25a660e8a75e9df69f6cf8ad56a566a0a28c88b4fbd72",
+        "88d8f2a4c71e9a3cf148f5015041638a9b7ad94f22ba72052fb86f20ffce5849",
+        "2c38cbc411f03765121840b512e0e48b258a7ee75a66df655a7681cfc2e8a754",
+        "a0ecfdcf65fb3d778f4fbd17b52ab0822415b3cb2210f9c0fe170235aac9a714",
+        "e7254af9f06d20fb070c2b5dcf1afe7e5eb12a1266658d63c7d227a7c65b944c",
+        "8e7c618e516760194669a8de66c4194da01525436084d9700dac2f627852021f",
+        "590006bce44f1230799002a01132daa69fbc038228f4d89c01d6744ccdcd457c"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkRegularSource.markedSchedule",
+          "kind": "def",
+          "private": false,
+          "sha256": "590efab905b138c1a5ec84de9136e916b2f304ecd97b0a2cb74674fb2f82266e"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkRegularSource.markedPresentation",
+          "kind": "def",
+          "private": false,
+          "sha256": "0906786efabb75dec6e25a660e8a75e9df69f6cf8ad56a566a0a28c88b4fbd72"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkRegularSource.bottomPhaseChart",
+          "kind": "def",
+          "private": false,
+          "sha256": "88d8f2a4c71e9a3cf148f5015041638a9b7ad94f22ba72052fb86f20ffce5849"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkRegularSource.measurePreserving_bottomPhaseChart",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "2c38cbc411f03765121840b512e0e48b258a7ee75a66df655a7681cfc2e8a754"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkRegularSource.bottomSeed_eq",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "a0ecfdcf65fb3d778f4fbd17b52ab0822415b3cb2210f9c0fe170235aac9a714"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkRegularSource.rawAtomStateKernel_eq",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "e7254af9f06d20fb070c2b5dcf1afe7e5eb12a1266658d63c7d227a7c65b944c"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkRegularSource.rawBottomBoundaryKernel_eq",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "8e7c618e516760194669a8de66c4194da01525436084d9700dac2f627852021f"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkRegularSource.scheduledRegularJointMeasure_eq",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "590006bce44f1230799002a01132daa69fbc038228f4d89c01d6744ccdcd457c"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkRegularSource.marked_bond_iff",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "89e648c6ce22bfb2597b7bb246c8a5e24c4611935d13ba4162cef406f02d4983"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkRegularSource.marked_parent_eq",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "581a925810b142d1379143b12754d875947497e01e60eba8c76468cdf430c894"
+        }
+      ],
+      "shared_context": [
+        "variable {M : RawIncidence} {d : ℕ}\n"
+      ],
+      "shared_context_sha256": "cad37127b48e5ab4fd37cb3b118be80e2ff3d353d13ddb450bc38c18d37a953b",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1615FixedEndMarkRegularSource.lean",
+        "source_sha256": "daf7cb197e6b7f7dc468c8063013cc880b878650d5ce6d47a22a1ab060d34646",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1615FixedEndMarkRegularSource.olean",
+          "tmp/C1615FixedEndMarkRegularSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 25.958,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c755-fixed-end-source-volume-strict-retry2/results.json",
+        "receipt_sha256": "dba9ab12445857d147297e70fbd3c1b073b798a27a99c621e974f878a2de5cd0",
+        "log_path": "tmp/c755-fixed-end-source-volume-strict-retry2/C1615FixedEndMarkRegularSource.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1616StrongClosePhasePairVolume.lean",
+      "target": "Boltzmann/Estimates/StrongClosePhasePairVolume.lean",
+      "source_sha256": "8cc0f8d855bf75944798b4834383c381bc1c7ab6ae5a8af102a76d0882150030",
+      "sha256": "e36427e83c254f81840313b563401aafdc03a6f1a995dccbe477a214c963c299",
+      "lines": 171,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.StrongClosePhasePairVolume.pairRegion",
+          "Boltzmann.Molecule.StrongClosePhasePairVolume.measurableSet_pairRegion",
+          "Boltzmann.Molecule.StrongClosePhasePairVolume.volume_pairRegion",
+          "Boltzmann.Molecule.StrongClosePhasePairVolume.volume_pairRegion_ne_top",
+          "Boltzmann.Molecule.StrongClosePhasePairVolume.integrable_and_abs_integral_le",
+          "Boltzmann.Molecule.StrongClosePhasePairVolume.volume_pairRegion_real_powers"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "fa7742334745adca5d368fe5743eaedfdf0feec3585c870dd70e848172af8e9d",
+        "8f7b832e49814ce8e6db8b25f09dc731b17f61be90bdccf60e8aa7f62d1d940a",
+        "17e403a4828187a60cb5af699343c8c37facde9275e8dcf5f69846a62d8d8277",
+        "a7954115941e526e48bb65fabe7edf1c08595dfc6076153e83fa12f5674b72f6",
+        "5c91821cb09dcf3f9b0d8627fd5e87e0c59eb0e557d48b1e983288353471e8a4",
+        "10c0df9187c74441fc2ee56e6c0756bef158563866704a09b160a05461a4f81c"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.StrongClosePhasePairVolume.pairRegion",
+          "kind": "def",
+          "private": false,
+          "sha256": "fa7742334745adca5d368fe5743eaedfdf0feec3585c870dd70e848172af8e9d"
+        },
+        {
+          "name": "Boltzmann.Molecule.StrongClosePhasePairVolume.measurableSet_pairRegion",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "8f7b832e49814ce8e6db8b25f09dc731b17f61be90bdccf60e8aa7f62d1d940a"
+        },
+        {
+          "name": "Boltzmann.Molecule.StrongClosePhasePairVolume.volume_pairRegion",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "17e403a4828187a60cb5af699343c8c37facde9275e8dcf5f69846a62d8d8277"
+        },
+        {
+          "name": "Boltzmann.Molecule.StrongClosePhasePairVolume.volume_pairRegion_ne_top",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "a7954115941e526e48bb65fabe7edf1c08595dfc6076153e83fa12f5674b72f6"
+        },
+        {
+          "name": "Boltzmann.Molecule.StrongClosePhasePairVolume.integrable_and_abs_integral_le",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "5c91821cb09dcf3f9b0d8627fd5e87e0c59eb0e557d48b1e983288353471e8a4"
+        },
+        {
+          "name": "Boltzmann.Molecule.StrongClosePhasePairVolume.volume_pairRegion_real_powers",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "10c0df9187c74441fc2ee56e6c0756bef158563866704a09b160a05461a4f81c"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1616StrongClosePhasePairVolume.lean",
+        "source_sha256": "8cc0f8d855bf75944798b4834383c381bc1c7ab6ae5a8af102a76d0882150030",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1616StrongClosePhasePairVolume.olean",
+          "tmp/C1616StrongClosePhasePairVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.599,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c755-fixed-end-source-volume-strict-retry2/results.json",
+        "receipt_sha256": "dba9ab12445857d147297e70fbd3c1b073b798a27a99c621e974f878a2de5cd0",
+        "log_path": "tmp/c755-fixed-end-source-volume-strict-retry2/C1616StrongClosePhasePairVolume.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1617FixedEndMarkNormalization.lean",
+      "target": "Boltzmann/Molecule/FixedEndMarkNormalization.lean",
+      "source_sha256": "037c9b6ea630924227d20bcf25320579bfda3de32f48e722cb9b7f32af775de0",
+      "sha256": "a9643d178a333e6b96464777f854e7c815c762dd2dd7d7a76d9f0423df93ec9b",
+      "lines": 102,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.FixedEndMarkNormalization.starEdges_eq_sdiff",
+          "Boltzmann.Molecule.FixedEndMarkNormalization.starEdges_card_add",
+          "Boltzmann.Molecule.FixedEndMarkNormalization.associatedExponent_eq",
+          "Boltzmann.Molecule.FixedEndMarkNormalization.originalFactor_eq",
+          "Boltzmann.Molecule.FixedEndMarkNormalization.twoFreeEnds_originalFactor_eq"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "e65be5e44470c13e5270126e6d33deae34a53b69219d606f13f88ab073a462b7",
+        "af0efe8b3053b17fe17414d6087aa019e6f8407d6eb2f5f46757f8da9e2336dc",
+        "fdb3e4d921d6bf375dd97eeefb82cdd10938226aedf38dae735d84eafde1fcd3",
+        "272ee2ddac06676345386f275597eec8774fe67356fa1eb973e7aa4332b017ee",
+        "fa1de43b4c57ca6ef886efab822d70d7798d3840a12d2b2641ee386093de39f9"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkNormalization.starEdges_eq_sdiff",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "e65be5e44470c13e5270126e6d33deae34a53b69219d606f13f88ab073a462b7"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkNormalization.starEdges_card_add",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "af0efe8b3053b17fe17414d6087aa019e6f8407d6eb2f5f46757f8da9e2336dc"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkNormalization.associatedExponent_eq",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "fdb3e4d921d6bf375dd97eeefb82cdd10938226aedf38dae735d84eafde1fcd3"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkNormalization.originalFactor_eq",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "272ee2ddac06676345386f275597eec8774fe67356fa1eb973e7aa4332b017ee"
+        },
+        {
+          "name": "Boltzmann.Molecule.FixedEndMarkNormalization.twoFreeEnds_originalFactor_eq",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "fa1de43b4c57ca6ef886efab822d70d7798d3840a12d2b2641ee386093de39f9"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1617FixedEndMarkNormalization.lean",
+        "source_sha256": "037c9b6ea630924227d20bcf25320579bfda3de32f48e722cb9b7f32af775de0",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1617FixedEndMarkNormalization.olean",
+          "tmp/C1617FixedEndMarkNormalization.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.799,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c755-fixed-end-source-volume-scalar-strict-retry5/results.json",
+        "receipt_sha256": "7224f7d5d7ddcddec9c1bc15ebcaa1746bd1f9a9e8aedd06f7d4e4bf8de1191c",
+        "log_path": "tmp/c755-fixed-end-source-volume-scalar-strict-retry5/C1617FixedEndMarkNormalization.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1618StrongCloseNormalizedVolume.lean",
+      "target": "Boltzmann/Estimates/StrongCloseNormalizedVolume.lean",
+      "source_sha256": "af8c27f73003398bc167083505abdd88ff41168e8a71b44447ba2273281e80db",
+      "sha256": "e24d4d529420175ac6cca17d183952e3450b13c12af96f1dcfb3b8bd934a1b81",
+      "lines": 92,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.StrongCloseNormalizedVolume.normalized_pair_volume_eq",
+          "Boltzmann.Molecule.StrongCloseNormalizedVolume.normalized_pair_volume_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "a045c64aee0ea48136640f378fd1209fa839135026af5b882d260e8e374a532f",
+        "1e25ddc69a9a7bda18be5b1be43863a5bc830289c88871268500dc4d05e0dad9"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.StrongCloseNormalizedVolume.normalized_pair_volume_eq",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "a045c64aee0ea48136640f378fd1209fa839135026af5b882d260e8e374a532f"
+        },
+        {
+          "name": "Boltzmann.Molecule.StrongCloseNormalizedVolume.normalized_pair_volume_le",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "1e25ddc69a9a7bda18be5b1be43863a5bc830289c88871268500dc4d05e0dad9"
+        }
+      ],
+      "shared_context": [
+
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dependency_prose_transform": null,
+      "scratch_receipt": {
+        "source": "tmp/C1618StrongCloseNormalizedVolume.lean",
+        "source_sha256": "af8c27f73003398bc167083505abdd88ff41168e8a71b44447ba2273281e80db",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1618StrongCloseNormalizedVolume.olean",
+          "tmp/C1618StrongCloseNormalizedVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.668,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c755-strong-close-normalized-volume-strict-retry1/results.json",
+        "receipt_sha256": "4ad179c50eb13838972c2ab8a5e5bd8c793405a4c60c8a2673883620ca73e872",
+        "log_path": "tmp/c755-strong-close-normalized-volume-strict-retry1/C1618StrongCloseNormalizedVolume.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.FixedEndMarkRegularSource.markedSchedule",
+    "Boltzmann.Molecule.FixedEndMarkRegularSource.markedPresentation",
+    "Boltzmann.Molecule.FixedEndMarkRegularSource.bottomPhaseChart",
+    "Boltzmann.Molecule.FixedEndMarkRegularSource.measurePreserving_bottomPhaseChart",
+    "Boltzmann.Molecule.FixedEndMarkRegularSource.bottomSeed_eq",
+    "Boltzmann.Molecule.FixedEndMarkRegularSource.rawAtomStateKernel_eq",
+    "Boltzmann.Molecule.FixedEndMarkRegularSource.rawBottomBoundaryKernel_eq",
+    "Boltzmann.Molecule.FixedEndMarkRegularSource.scheduledRegularJointMeasure_eq",
+    "Boltzmann.Molecule.StrongClosePhasePairVolume.pairRegion",
+    "Boltzmann.Molecule.StrongClosePhasePairVolume.measurableSet_pairRegion",
+    "Boltzmann.Molecule.StrongClosePhasePairVolume.volume_pairRegion",
+    "Boltzmann.Molecule.StrongClosePhasePairVolume.volume_pairRegion_ne_top",
+    "Boltzmann.Molecule.StrongClosePhasePairVolume.integrable_and_abs_integral_le",
+    "Boltzmann.Molecule.StrongClosePhasePairVolume.volume_pairRegion_real_powers",
+    "Boltzmann.Molecule.FixedEndMarkNormalization.starEdges_eq_sdiff",
+    "Boltzmann.Molecule.FixedEndMarkNormalization.starEdges_card_add",
+    "Boltzmann.Molecule.FixedEndMarkNormalization.associatedExponent_eq",
+    "Boltzmann.Molecule.FixedEndMarkNormalization.originalFactor_eq",
+    "Boltzmann.Molecule.FixedEndMarkNormalization.twoFreeEnds_originalFactor_eq",
+    "Boltzmann.Molecule.StrongCloseNormalizedVolume.normalized_pair_volume_eq",
+    "Boltzmann.Molecule.StrongCloseNormalizedVolume.normalized_pair_volume_le"
+  ],
+  "transform": "Four exact import/status-only promotions preserve 21 complete public headers (four definitions and seventeen theorems) and two private theorem headers, excluding the private names from both registries. Whole-source hashes freeze all proofs, options, scoped commands and exact EOF; C1615 retains its M/d variable context and theorem-scoped maxHeartbeats800000, with all other contexts and all local attribute lists empty. The two namespace/section closing orders are preserved without trimming. No prose substitution, old-source edit or visibility change is authorized. C1615 transports admissible free-end marking through the literal original atom order, presentations, bottom-phase chart, seed and raw kernels, proving equality of actual scheduled regular JOINT sources for every dimension and real epsilon. This does not equate fixed/free associated operators or conditioned fibers. C1616 uses a scalar-one phase shear to prove the exact simultaneous position/velocity close-pair volume, its finiteness, and L1 plus integral bound for a measurable bounded signed test supported there. Its real-power identity retains the full native ball coefficient and real Cstar. C1617 derives the original integer normalization change from the exact star-edge difference for valid marks, including the distinct-two-end inverse factor. C1618 combines that factor with the native pair volume: c_d^4 L^(2*d*Cstar) epsilon^(2-2*d*upsilon), bounded by the same coefficient times epsilon^upsilon in the printed range. The actual marked two-fixed source disintegration and remaining crude {33A} estimate are not supplied; no complete {44} gain, physical Delta identification, arbitrary Borel singular trace, whole Proposition9 or Section6 closure is claimed. Original labels, signed clocks and isolated empty ends remain. C1619 and later are excluded. Current successful own-source strict rows are required even when their historical batch later failed; no batch-wide success is inferred."
+}
