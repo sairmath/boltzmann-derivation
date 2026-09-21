@@ -1,5 +1,103 @@
 # Progress log
 
+## C735: Actual fixed-top position gain, layer bound and sharp own norm
+
+C734 actually pushed 1492667e3af69909745a32cfd7e8f2713c1445c2, tree d6ad77c1fbcb4113771debef4a5f9ad339c1792f.
+Its production build completed actual0/90.083s and
+all7 actual-path strict checks completed actual0/168.181s.
+The unchanged full verification completed actual0/125.657s,
+with log SHA256 81733cd8e9f48485c021fb3379cd2c4bdcd2ba46fa6a588bba46a8909032ddfe.
+The actual pushed receipt is tmp/c734-finalization.json,
+SHA256 e5d37a149751b95f0163eb967d5347ee1b24f950d3ac6d0d72d2068b9fcd3532.
+These historical C734 results are not C735 production evidence.
+
+C735 adds the actual original second-TOP external-position gain, its
+same-sharp-test own-norm consumer, and a separate event-free layer bound.
+All four analytic modules retain the SAME original measurable raw test,
+literal fixed-top source, schedule/presentations and native normalization.
+Only C1488 requires a continuous compact base; the other three use a
+pointwise bounded measurable real test.
+
+C1485 reads both original top phases and the signed clock from the actual
+one-fixed-top angular decoder. On nonzero Q, original top0/top1 speeds
+are bounded and the literal second top lies near the external center.
+For C, the angular clock is the negative of the original clock and the
+interval is [-b,-a]; for O it is [a,b]. Both have exactly the native volume
+of the original interval. No identity D(-s)=D(s) is asserted.
+
+The actual translated full velocity tube, its linear volume bound and
+the signed-time dyadic cover give a finite native coefficient K. Zero
+time remains in the near region with the original velocity-ball bound.
+No separate fixed-speed, center or window-location bound is assumed.
+The native collision sphere is not normalized. Positivity of the actual
+associated epsilon factor derives unscaled source L1 and the signed
+normalized bound at EVERY supplied fixed-top tuple.
+
+C1486 retains original D, all original phase boxes, free real upsilon in
+(0,1/2) and arbitrary real Cx/Cv. With r=epsilon^(1-upsilon), the explicit
+position coefficient gives epsilon^upsilon*B*L^((d+1)*max(0,Cv)+1),
+where L=abs(log epsilon). At the displayed threshold depending on d and
+fixed tau, coefficient one costs one more logarithmic power. Negative Cv
+is preserved by max(0,Cv). There is no inverse epsilon factor.
+
+C1487 is separately the event-free original layer estimate. Original D
+gives the midpoint (layer-1/2)*tau and halfwidth tau/2, not an assumed
+window. C1481's actual time-source estimate yields coefficient
+2*tau*sphereMass*ballConstant and exponent (d+1)*Cv. Its optional explicit
+threshold adds one logarithmic power, but NO epsilon gain or weighted
+near/far conclusion is asserted.
+
+C1488 supplies B from the SAME sharp-D input's OWN native all-edge/time
+ambient norm using a proved EVERY-point bound. Its position center may
+be an arbitrary function of the actual fixed-top reader, with NO
+measurability hypothesis. At each fixed tuple, the constant-center
+selection is measurable and the actual every-input source-AE readback
+identifies it with sharpQ on that source. The final measurable output
+integrates globally measurable sharpQ, not a potentially nonmeasurable
+selected family. Every-fixed source L1 and the native fixed-top essential
+bound follow. Norm zero needs no division and no ambient-AE restriction.
+
+The thresholds precede centers, tests, fixed tuples, support exponents
+and free upsilon but depend on the fixed real tau as well as dimension.
+If tau varies with epsilon, a uniform bound is needed before choosing a
+single threshold. Only the literal second-top external-position branch
+and the stated layer prerequisite are addressed. No other position slot,
+near/far weighted assembly, arbitrary measurable own-norm trace, physical
+fixed-fiber/profile identity, unrestricted Delta, full P9.2/Section6,
+singular cutting or external algorithmic closure is claimed.
+
+4 new modules / 937 production lines / 6 public /
+1 private; 14 intended paths, with NO old-source edits.
+Counts: 4744 imports / 31827 blueprint / 29675 audit.
+[C735 source map](ACTUAL_FIXED_TOP_POSITION_C735.md) records exact source and receipt hashes.
+
+Production37595 completed actual0: build94.869s/all6 actual-path
+strict149.16s, exact trust0/warningsAsError/autoImplicitfalse flags.
+Four source logs plus umbrella are empty; all29675 unique audits are
+standard-only. Six public theorems occur once; one private helper stays
+excluded. ROOT and independent exact receipt QA PASS.
+Strict-results SHA256 c51c09fbe28aa524d5d80a5ee46e6fbf3d79f469279c24c1ce6b87ac1dcccf02.
+Only five evidence documents change; all four sources, seven full headers,
+empty contexts, exact C1488 attribute and historical freezes stay fixed.
+The literal original second-TOP position tube yields finite native
+majorants, actual source L1 and signed normalized logarithmic gain.
+C/O signed clocks retain the original interval volume and D support.
+The d-and-fixed-tau threshold gives epsilon^upsilon*B*
+L^((d+1)*max(0,Cv)+2), preserving negative Cv and native sphere masses.
+The separate event-free layer bound adds no epsilon gain or weighting.
+C1488 replaces B by the SAME sharp input's OWN ambient norm. Arbitrary
+reader-dependent centers use constant-center measurable selections at
+each fixed input and proved SOURCE-AE readback; measurable output
+integrates sharpQ and has the native fixed-top essential bound.
+No ambient-AE trace, input L1, finite-source or source-law premise,
+other position slot, near/far assembly, physical fiber/profile law,
+uniform varying-tau threshold or full-paper/algorithmic closure is claimed.
+Unchanged full and final QA remain required. No completed C735 full gate,
+commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C734: Actual fixed-top time gain and same-sharp-test own norms
 
 C733 actually pushed 651a6218c3b051316bb0f1cacdaeb8e618c00563, tree aaf3ac0fcad73777f39ecc32dfa7777ec947177d.
