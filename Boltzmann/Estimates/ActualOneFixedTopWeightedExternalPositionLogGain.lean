@@ -1,0 +1,223 @@
+import Boltzmann.Estimates.ActualOneFixedTopExternalPositionLogGain
+import Boltzmann.Estimates.ActualOneFixedTopLayerBound
+
+/-!
+# Original fixed-TOP weighted second-top position gain
+
+
+Locked Proposition 9.2(4), equation (9.20), and its complete proof on
+printed pages 77--78. The weight is one on the CLOSED literal original
+top1 external-position event of radius epsilon^(1-upsilon), and
+epsilon^upsilon on its complement. This fixes the overlapping printed
+boundary clauses without asserting that their two values agree there.
+
+The SAME original measurable real Q, arbitrary supplied fixed-top tuple,
+original strict time domain D, all original phase boxes and real support
+exponents are retained. No near-support premise is imposed on Q. Both C
+and O are handled by the actual retained-top providers, with their proved
+reflected/unchanged clocks and no replacement of D by a positive clock.
+
+The near observable inherits actual source L1 and the top1 position gain.
+The far observable inherits source L1 from the actual event-free layer
+bound, with numerical bound epsilon^upsilon*B. Only after both integrability
+conclusions do we split the normalized integral. The two complete real
+exponents are promoted to their maximum, retaining negative Cv. The
+factor two is absorbed by abs(log epsilon)>=2 and one further real
+logarithmic power. The threshold depends only on d and tau before the
+free upsilon, exponents, fixed tuple, centers or Q vary.
+
+This is the literal top1 weighted external-position regular-source case
+for every positive dimension, not other slots or position pairs. No
+source-law, finite-source, input L1 or extra fixed-speed premise is added.
+There is no own-norm, arbitrary ambient-AE trace, unrestricted Delta,
+full Proposition 9.2 or Section 6 closure claim.
+-/
+
+set_option autoImplicit false
+set_option warningAsError true
+
+namespace Boltzmann.Molecule.ActualOneFixedTopWeightedExternalPositionLogGain
+
+open Classical MeasureTheory RetainedFixedTopDisintegration
+open scoped ENNReal
+
+noncomputable section
+
+/-- The literal original top1 near-closed/far weight has actual source L1
+and the epsilon gain, without a near-support premise on the original Q. -/
+theorem integrable_and_abs_normalizedIntegral_le_weighted_external_position_log
+    {M : RawIncidence} {d : ℕ} (hd : 0 < d)
+    (schedule : M.Definition73AtomLinearization)
+    (hpath : M.LinePathWellFormed)
+    (presentations : M.Definition73AtomBranchPresentationFamily)
+    (one : M.atomCount = 1)
+    (top_shape : ∀ edge : M.Edge, M.IsTopEnd edge ↔
+      edge = (presentations (schedule.atomAt
+        (Fin.cast one.symm (0 : Fin 1)))).topEdgeAtSlot 0 ∨
+      edge = (presentations (schedule.atomAt
+        (Fin.cast one.symm (0 : Fin 1)))).topEdgeAtSlot 1)
+    (fixed_shape : ∀ edge : M.Edge, edge ∈ M.fixedEndEdges ↔
+      edge = (presentations (schedule.atomAt
+        (Fin.cast one.symm (0 : Fin 1)))).topEdgeAtSlot 0)
+    (layers : LayerData M) (tau : PositiveLayerWidth)
+    {epsilon : ℝ} (he : 0 < epsilon)
+    (hsmall :
+      let sigma := (HardSphere.collisionSphereMeasure d Set.univ).toReal
+      let c := (Estimates.euclideanBallVolumeConstant d).toReal
+      let nearCoefficient := sigma * c *
+        (4 + (2 : ℝ) ^ d * (8 * (1 + 1 / Real.log 2) + 2 * (tau.1 : ℝ)))
+      let baseCoefficient := 2 * (tau.1 : ℝ) * sigma * c
+      epsilon ≤ Real.exp (-(max 2 (max nearCoefficient baseCoefficient))))
+    (upsilon : ℝ) (hupsilon : 0 < upsilon ∧ upsilon < 1 / 2)
+    (fixed : FixedTopPhase d M) (Cx Cv : ℝ) (centers : M.Edge → Position d)
+    (center : Position d)
+    (Q : Definition73AllEdgeRealAssociatedVariables d M → ℝ) (hQ : Measurable Q)
+    (B : ℝ) (hB : 0 ≤ B) (bound : ∀ state, |Q state| ≤ B)
+    (support : ∀ state, Q state ≠ 0 →
+      state.2 ∈ definition73RealAssociatedTimeDomain layers tau ∧
+      ∀ original : M.Edge,
+        ‖(state.1 original).1 - centers original‖ ≤ |Real.log epsilon| ^ Cx ∧
+        ‖(state.1 original).2‖ ≤ |Real.log epsilon| ^ Cv) :
+    let second := (presentations (schedule.atomAt
+      (Fin.cast one.symm (0 : Fin 1)))).topEdgeAtSlot 1
+    let W : Definition73AllEdgeRealAssociatedVariables d M → ℝ := fun state =>
+      if ‖(state.1 second).1 - center‖ ≤ epsilon ^ (1 - upsilon)
+        then 1 else epsilon ^ upsilon
+    Integrable (fun state => W state * Q state)
+        (retainedFixedTopKernel schedule hpath presentations epsilon fixed) ∧
+      |definition73AssociatedEpsilonFactor d M epsilon *
+        ∫ state, W state * Q state
+          ∂retainedFixedTopKernel schedule hpath presentations epsilon fixed| ≤
+        epsilon ^ upsilon * B * |Real.log epsilon| ^
+          (max (((d : ℝ) + 1) * max 0 Cv + 2) (((d : ℝ) + 1) * Cv + 1) + 1) := by
+  let sigma := (HardSphere.collisionSphereMeasure d Set.univ).toReal
+  let c := (Estimates.euclideanBallVolumeConstant d).toReal
+  let Knear := sigma * c *
+    (4 + (2 : ℝ) ^ d * (8 * (1 + 1 / Real.log 2) + 2 * (tau.1 : ℝ)))
+  let Kfar := 2 * (tau.1 : ℝ) * sigma * c
+  let K := max Knear Kfar
+  let L := |Real.log epsilon|
+  let a := epsilon ^ upsilon
+  let p := max (((d : ℝ) + 1) * max 0 Cv + 2) (((d : ℝ) + 1) * Cv + 1)
+  have smallNear : epsilon ≤ Real.exp (-(max 1 Knear)) :=
+    hsmall.trans (Real.exp_le_exp.mpr
+      (neg_le_neg (max_le_max (by norm_num : (1 : ℝ) ≤ 2) (le_max_left Knear Kfar))))
+  have smallFar : epsilon ≤ Real.exp (-(max 1 Kfar)) :=
+    hsmall.trans (Real.exp_le_exp.mpr
+      (neg_le_neg (max_le_max (by norm_num : (1 : ℝ) ≤ 2) (le_max_right Knear Kfar))))
+  have logarithm : Real.log epsilon ≤ -(max 2 K) :=
+    (Real.log_le_iff_le_exp he).mpr hsmall
+  have max_le_log : max 2 K ≤ L :=
+    (by linarith : max 2 K ≤ -Real.log epsilon).trans (neg_le_abs _)
+  have logTwo : 2 ≤ L := (le_max_left 2 K).trans max_le_log
+  have logOne : 1 ≤ L := (by norm_num : (1 : ℝ) ≤ 2).trans logTwo
+  have logPositive : 0 < L := zero_lt_one.trans_le logOne
+  have aNonnegative : 0 ≤ a := Real.rpow_nonneg he.le upsilon
+  have aBNonnegative : 0 ≤ a * B := mul_nonneg aNonnegative hB
+  let second := (presentations (schedule.atomAt
+    (Fin.cast one.symm (0 : Fin 1)))).topEdgeAtSlot 1
+  let near : Set (Definition73AllEdgeRealAssociatedVariables d M) :=
+    {state | ‖(state.1 second).1 - center‖ ≤ epsilon ^ (1 - upsilon)}
+  have nearMeasurable : MeasurableSet near := by
+    have positionMeasurable : Measurable (fun state :
+        Definition73AllEdgeRealAssociatedVariables d M => (state.1 second).1) :=
+      ((measurable_pi_apply second).comp measurable_fst).fst
+    exact measurableSet_le (positionMeasurable.sub measurable_const).norm measurable_const
+  let Qnear : Definition73AllEdgeRealAssociatedVariables d M → ℝ := near.indicator Q
+  let Qfar : Definition73AllEdgeRealAssociatedVariables d M → ℝ :=
+    nearᶜ.indicator (fun state => a * Q state)
+  have nearObservableMeasurable : Measurable Qnear := hQ.indicator nearMeasurable
+  have farObservableMeasurable : Measurable Qfar :=
+    (measurable_const.mul hQ).indicator nearMeasurable.compl
+  have nearBound (state : Definition73AllEdgeRealAssociatedVariables d M) : |Qnear state| ≤ B := by
+    by_cases member : state ∈ near
+    · simpa only [Qnear, Set.indicator_of_mem member] using bound state
+    · simpa only [Qnear, Set.indicator_of_notMem member, abs_zero] using hB
+  have farBound (state : Definition73AllEdgeRealAssociatedVariables d M) :
+      |Qfar state| ≤ a * B := by
+    by_cases member : state ∈ nearᶜ
+    · simpa only [Qfar, Set.indicator_of_mem member, abs_mul,
+        abs_of_nonneg aNonnegative] using
+        mul_le_mul_of_nonneg_left (bound state) aNonnegative
+    · simpa only [Qfar, Set.indicator_of_notMem member, abs_zero] using aBNonnegative
+  have nearNonzero (state : Definition73AllEdgeRealAssociatedVariables d M)
+      (nonzero : Qnear state ≠ 0) : Q state ≠ 0 ∧ state ∈ near := by
+    have member : state ∈ near := by
+      by_contra outside
+      exact nonzero (Set.indicator_of_notMem outside Q)
+    exact ⟨by simpa only [Qnear, Set.indicator_of_mem member] using nonzero, member⟩
+  have farNonzero (state : Definition73AllEdgeRealAssociatedVariables d M)
+      (nonzero : Qfar state ≠ 0) : Q state ≠ 0 := by
+    intro zero
+    apply nonzero
+    simp only [Qfar, Set.indicator_apply, zero, mul_zero, ite_self]
+  have nearResult :=
+    ActualOneFixedTopExternalPositionLogGain.integrable_and_abs_normalizedIntegral_le_top_position_log
+      hd schedule hpath presentations one top_shape fixed_shape layers tau
+      he smallNear upsilon hupsilon fixed Cx Cv centers center Qnear nearObservableMeasurable B hB nearBound
+      (fun state nonzero =>
+        ⟨(support state (nearNonzero state nonzero).1).1,
+          (support state (nearNonzero state nonzero).1).2,
+          (nearNonzero state nonzero).2⟩)
+  have farResult :=
+    ActualOneFixedTopLayerBound.integrable_and_abs_normalizedIntegral_le_layer_log
+      hd schedule hpath presentations one top_shape fixed_shape layers tau he smallFar
+      fixed Cx Cv centers Qfar farObservableMeasurable (a * B) aBNonnegative farBound
+      (fun state nonzero => support state (farNonzero state nonzero))
+  let W : Definition73AllEdgeRealAssociatedVariables d M → ℝ := fun state =>
+    if ‖(state.1 second).1 - center‖ ≤ epsilon ^ (1 - upsilon)
+      then 1 else a
+  have weighted_eq : (fun state => W state * Q state) =
+      (fun state => Qnear state + Qfar state) := by
+    funext state
+    by_cases proximity : ‖(state.1 second).1 - center‖ ≤ epsilon ^ (1 - upsilon)
+    · simp [W, Qnear, Qfar, near, proximity]
+    · simp [W, Qnear, Qfar, near, proximity]
+  have normalized_add :
+      definition73AssociatedEpsilonFactor d M epsilon *
+          (∫ state, Qnear state + Qfar state
+            ∂retainedFixedTopKernel schedule hpath presentations epsilon fixed) =
+        definition73AssociatedEpsilonFactor d M epsilon *
+          (∫ state, Qnear state ∂retainedFixedTopKernel schedule hpath presentations epsilon fixed) +
+        definition73AssociatedEpsilonFactor d M epsilon *
+          (∫ state, Qfar state ∂retainedFixedTopKernel schedule hpath presentations epsilon fixed) := by
+    rw [integral_add nearResult.1 farResult.1, mul_add]
+  have promote (q : ℝ) (hq : q ≤ p) : (a * B) * L ^ q ≤ (a * B) * L ^ p :=
+    mul_le_mul_of_nonneg_left (Real.rpow_le_rpow_of_exponent_le logOne hq) aBNonnegative
+  have nearEstimate :
+      |definition73AssociatedEpsilonFactor d M epsilon *
+        ∫ state, Qnear state ∂retainedFixedTopKernel schedule hpath presentations epsilon fixed| ≤
+        (a * B) * L ^ p := nearResult.2.trans (promote _ (le_max_left _ _))
+  have farEstimate :
+      |definition73AssociatedEpsilonFactor d M epsilon *
+        ∫ state, Qfar state ∂retainedFixedTopKernel schedule hpath presentations epsilon fixed| ≤
+        (a * B) * L ^ p := farResult.2.trans (promote _ (le_max_right _ _))
+  have power : L ^ (p + 1) = L ^ p * L := by
+    rw [Real.rpow_add logPositive, Real.rpow_one]
+  have doubled : 2 * L ^ p ≤ L ^ (p + 1) := by
+    calc
+      _ ≤ L * L ^ p :=
+        mul_le_mul_of_nonneg_right logTwo (Real.rpow_nonneg logPositive.le _)
+      _ = _ := by rw [power]; ring
+  change Integrable (fun state => W state * Q state)
+      (retainedFixedTopKernel schedule hpath presentations epsilon fixed) ∧
+    |definition73AssociatedEpsilonFactor d M epsilon *
+      ∫ state, W state * Q state
+        ∂retainedFixedTopKernel schedule hpath presentations epsilon fixed| ≤
+      (a * B) * L ^ (p + 1)
+  rw [weighted_eq]
+  refine ⟨nearResult.1.add farResult.1, ?_⟩
+  rw [normalized_add]
+  calc
+    _ ≤ |definition73AssociatedEpsilonFactor d M epsilon *
+          ∫ state, Qnear state ∂retainedFixedTopKernel schedule hpath presentations epsilon fixed| +
+        |definition73AssociatedEpsilonFactor d M epsilon *
+          ∫ state, Qfar state ∂retainedFixedTopKernel schedule hpath presentations epsilon fixed| :=
+      abs_add_le _ _
+    _ ≤ (a * B) * L ^ p + (a * B) * L ^ p := add_le_add nearEstimate farEstimate
+    _ = (a * B) * (2 * L ^ p) := by ring
+    _ ≤ (a * B) * L ^ (p + 1) := mul_le_mul_of_nonneg_left doubled aBNonnegative
+
+end
+
+end Boltzmann.Molecule.ActualOneFixedTopWeightedExternalPositionLogGain

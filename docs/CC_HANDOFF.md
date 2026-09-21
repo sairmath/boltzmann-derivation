@@ -1,5 +1,115 @@
 # CC handoff: Boltzmann formalization
 
+## C736: Actual fixed-top weighted position and relative-velocity own-norm gains
+
+C735 actually pushed 5e27e7d9a34bcc9a15a2aadc6f1ebc00e3d2ab16, tree 8bd50163ab639d84d7f911cfb003923ef2aca7fc.
+Its production build completed actual0/94.869s and
+all6 actual-path strict checks completed actual0/149.16s.
+The unchanged full verification completed actual0/142.259s,
+with log SHA256 b85b020619ff9212e760f43d8ec430d1222947ba2cab7607dbbb66c5c5157edc.
+The actual pushed receipt is tmp/c735-finalization.json,
+SHA256 0119ed8f87c6c984f49d212a7d828989013b5d25365a9a90e86e1717f27f939f.
+These historical C735 results are not C736 production evidence.
+
+C736 adds actual retained-fixed-TOP estimates for the literal top0/top1
+relative-velocity pair and the top1 weighted external-position branch.
+All five sources retain the SAME original real test, complete raw decoder,
+fixed-top source, native measures, schedule/presentations and original
+normalization. BOTH C and O kinds are covered, without supplying a source
+law, input L1, finite-source or separate fixed-speed premise.
+
+C1489 uses the CLOSED literal top1 external-position ball of radius
+epsilon^(1-upsilon) for weight one, and its complement for weight
+epsilon^upsilon. No near-support premise is imposed on Q. Actual source
+L1 follows separately for the near observable and the weighted far
+observable before adding the normalized integrals. The near estimate
+uses existing C735 position gain; the far estimate uses its event-free
+layer bound with numerical bound epsilon^upsilon*B.
+
+Put L=abs(log epsilon), Knear=S*c_d*(4+2^d*(8*(1+1/log(2))+2*tau))
+and Kfar=2*tau*S*c_d. At epsilon<=exp(-max(2,max(Knear,Kfar))),
+the signed weighted bound is epsilon^upsilon*B*L^(P+1), where
+P=max((d+1)*max(0,Cv)+2,(d+1)*Cv+1). Both complete real exponents
+are retained, including negative Cv. L>=2 absorbs factor two by one
+additional real logarithmic power. No inverse epsilon factor remains.
+
+C1490 starts from the proved actual fixed-top angular formula and
+terminal append readbacks. For C, both original velocities and the
+signed clock are reversed; for O the maps are identities. The original
+relative norm and native interval volume are unchanged. Nonzero Q in
+the original clock interval [a,b] and relative ball of radius delta
+bounds native negative-part flux by delta. Haar translation gives the
+literal velocity-ball volume. The finite majorant
+B*delta*volume([a,b])*sphereMass*volume(closedBall(0,delta))
+yields a normalized nonnegative integral bound, unscaled source L1
+and signed normalized bound at EVERY supplied fixed tuple. No absolute
+fixed velocity bound is assumed; empty/reversed intervals are allowed.
+
+C1491 derives the original closed layer window of exact width tau from
+strict D, preserving all original phase boxes, arbitrary real Cx/Cv and
+free real 0<upsilon<1/2. Its first theorem retains the stronger exact
+bound Krel*epsilon^(upsilon*(d+1))*B, Krel=tau*S*c_d. At
+epsilon<=exp(-max(1,Krel)), the second theorem gives coefficient-one
+epsilon^upsilon*B*L. The scalar absorption specialization d=1 is only
+an auxiliary numeric coefficient lemma, never a physical dimension
+substitution. No bottom-source identification is assumed.
+
+C1492/C1493 take a continuous compact base and the SAME unweighted
+original sharp-D test. Its OWN finite native ambient infinity norm
+bounds EVERY raw point, including norm zero without division.
+C1492 uses literal top-pair support to derive each-fixed source L1,
+measurable normalized output and native fixed-top essential bound with
+gain epsilon^upsilon*L. C1493 imposes NO near-support premise: its
+global raw weight reads a MEASURABLE position-center function of the
+actual fixed-top reader. Genuine every-input source-AE readback freezes
+that center on each fixed source, where C1489 supplies weighted L1 and
+gain epsilon^upsilon*L^(P+1). The measurable output integrates the
+globally measurable weighted sharp test. No ambient-AE estimate is
+restricted to the singular source, and the own norm is that of the
+UNWEIGHTED sharp input, not of a newly selected representative.
+
+Thresholds depend on dimension and fixed real tau, before fixed tuples,
+centers, free upsilon, all real support exponents and tests vary.
+No threshold uniform over unbounded epsilon-dependent tau is asserted.
+Only this literal top pair and second-top weighted external-position
+branch are addressed, not other slots/pairs, arbitrary measurable
+own-norm traces, physical fixed-fiber/profile identities, unrestricted
+Delta, full P9.2/Section6, singular cutting or external algorithmic closure.
+
+5 new modules / 1032 production lines / 6 public /
+4 private; 15 intended paths, with NO old-source edits.
+Counts: 4749 imports / 31833 blueprint / 29681 audit.
+[C736 source map](ACTUAL_FIXED_TOP_WEIGHTED_VELOCITY_C736.md) records exact source and receipt hashes.
+
+Production57125 completed actual0: build95.333s/all7 actual-path
+strict172.821s, exact trust0/warningsAsError/autoImplicitfalse flags.
+Five source logs plus umbrella are empty; all29681 unique audits are
+standard-only. Six public theorems occur once; four private helpers stay
+excluded. ROOT and independent exact receipt QA PASS.
+Strict-results SHA256 86ecdcb5f12f57661c6244443fe575600c22be2037de9188e8595ae32d1b3e8f.
+Only five evidence documents change; all five sources, ten full headers,
+empty contexts, exact C1492/C1493 attributes and historical freezes stay fixed.
+Actual signed near/complement splitting yields the literal top1 weighted
+position gain epsilon^upsilon*B*L^(P+1), with
+P=max((d+1)*max(0,Cv)+2,(d+1)*Cv+1), retaining negative Cv.
+The literal top0/top1 velocity pair gives exact
+Krel*epsilon^(upsilon*(d+1))*B and coefficient-one epsilon^upsilon*B*L.
+Source L1 is DERIVED from actual native majorants and normalization.
+Original D/boxes, signed C/O clocks, native masses and free upsilon remain.
+C1492/C1493 replace B by the SAME unweighted sharp input's OWN finite
+ambient norm at EVERY point. C1493 uses a measurable reader-dependent
+center and genuine source-AE fixed-center readback, with no near-support
+premise. Output measurability and native essential bounds follow without
+ambient-AE trace restriction or norm division.
+No other pair/slot, supplied L1/finite-source/source law, arbitrary Borel
+trace, physical fiber/profile law, uniform varying-tau threshold or
+full-paper/algorithmic closure is claimed.
+Unchanged full and final QA remain required. No completed C736 full gate,
+commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C735: Actual fixed-top position gain, layer bound and sharp own norm
 
 C734 actually pushed 1492667e3af69909745a32cfd7e8f2713c1445c2, tree d6ad77c1fbcb4113771debef4a5f9ad339c1792f.

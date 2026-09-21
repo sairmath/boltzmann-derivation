@@ -1,0 +1,326 @@
+{
+  "base": "5e27e7d9a34bcc9a15a2aadc6f1ebc00e3d2ab16",
+  "branch": "proof/actual-fixed-top-weighted-velocity-c736",
+  "base_finalization": "tmp/c735-finalization.json",
+  "base_finalization_sha256": "0119ed8f87c6c984f49d212a7d828989013b5d25365a9a90e86e1717f27f939f",
+  "inventory": {
+    "modules": 5,
+    "publics": 6,
+    "privates": 4,
+    "lines": 1032,
+    "intended_paths": 15,
+    "imports": 4749,
+    "blueprint": 31833,
+    "audit": 29681
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1489ActualOneFixedTopWeightedExternalPositionLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualOneFixedTopWeightedExternalPositionLogGain.lean",
+      "source_sha256": "2e0a7a5b9a92d7f5354a1f0085d69eb0bb25233556cafe1668f239424131cf22",
+      "sha256": "78d59b04a7e24dd5ff1b9965bb7bd73e456c48a448de6dbcdd97239da31cc0e3",
+      "lines": 223,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopWeightedExternalPositionLogGain.integrable_and_abs_normalizedIntegral_le_weighted_external_position_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "ff546c0c91ccd8f8c5daab3ca0f37361fdfbd12325558a367b2dd7f3562a27e2"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopWeightedExternalPositionLogGain.integrable_and_abs_normalizedIntegral_le_weighted_external_position_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "ff546c0c91ccd8f8c5daab3ca0f37361fdfbd12325558a367b2dd7f3562a27e2"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1489ActualOneFixedTopWeightedExternalPositionLogGain.lean",
+        "source_sha256": "2e0a7a5b9a92d7f5354a1f0085d69eb0bb25233556cafe1668f239424131cf22",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1489ActualOneFixedTopWeightedExternalPositionLogGain.olean",
+          "tmp/C1489ActualOneFixedTopWeightedExternalPositionLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.958,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c736-actual-fixed-top-weighted-relative-velocity-strict-retry1/results.json",
+        "receipt_sha256": "32ab773ffe8cde9071cf22b9d20703c37c092a60f162fd35de74a610511c44ca",
+        "log_path": "tmp/c736-actual-fixed-top-weighted-relative-velocity-strict-retry1/C1489ActualOneFixedTopWeightedExternalPositionLogGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1490ActualOneFixedTopRelativeVelocityBound.lean",
+      "target": "Boltzmann/Molecule/ActualOneFixedTopRelativeVelocityBound.lean",
+      "source_sha256": "9a85f86bfef6b18e6958d0b48d735a08559f34a40682646577384fee3ad60095",
+      "sha256": "37f15ae857aa428983aa1d67efba5a0e6224acfbc6f3caf409ca0f4349182321",
+      "lines": 287,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound.retainedFixedTop_bound_of_original_top_velocity_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound.lintegral_const_if",
+          "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound.lintegral_if_mem_const",
+          "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound.negative_flux_le_relative_speed"
+        ]
+      },
+      "signature_sha256": [
+        "25779c6fa0c2a133ae4a6c5d6e789d3d73a11ea1a399ae7312b19fb0a37fdd9f"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound.retainedFixedTop_bound_of_original_top_velocity_support",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "25779c6fa0c2a133ae4a6c5d6e789d3d73a11ea1a399ae7312b19fb0a37fdd9f"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound.lintegral_const_if",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "770c9d8606e745e6da125ef44c0459a58e88c4168766e494740aa8d1f0d49a7c"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound.lintegral_if_mem_const",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "11942a5691b0d164e00359930cf2f16951b6067f32ec26bb37f7582f59478c35"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound.negative_flux_le_relative_speed",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "fb39c1e2ed3fb27eb6cff4eeda515b2913ba9f640681ced54b6bfb42af06db47"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1490ActualOneFixedTopRelativeVelocityBound.lean",
+        "source_sha256": "9a85f86bfef6b18e6958d0b48d735a08559f34a40682646577384fee3ad60095",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1490ActualOneFixedTopRelativeVelocityBound.olean",
+          "tmp/C1490ActualOneFixedTopRelativeVelocityBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.756,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c736-actual-fixed-top-weighted-relative-velocity-strict-retry1/results.json",
+        "receipt_sha256": "32ab773ffe8cde9071cf22b9d20703c37c092a60f162fd35de74a610511c44ca",
+        "log_path": "tmp/c736-actual-fixed-top-weighted-relative-velocity-strict-retry1/C1490ActualOneFixedTopRelativeVelocityBound.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1491ActualOneFixedTopRelativeVelocityLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualOneFixedTopRelativeVelocityLogGain.lean",
+      "source_sha256": "04d76794eaae9dc4e3257882b7ccc4bc7237c2299d50819550e5e03bb0ba0cd2",
+      "sha256": "10314e6708350c37ca9516877d2cc9ccaeeeb7696ef554a36618bfd2f6a08cc6",
+      "lines": 200,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityLogGain.integrable_and_abs_normalizedIntegral_le_top_relative_velocity_coefficient",
+          "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityLogGain.integrable_and_abs_normalizedIntegral_le_top_relative_velocity_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityLogGain.top_relative_factor_eq_power"
+        ]
+      },
+      "signature_sha256": [
+        "0d8ece3e29cd49f2149a4da42bfe06e39f9c4af874eb6f8a42594e6bb3da0a95",
+        "8bc726b7475335d54864666a5a3ef0f7c157327bb1b9976a0d6a88de97bf54ac"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityLogGain.integrable_and_abs_normalizedIntegral_le_top_relative_velocity_coefficient",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "0d8ece3e29cd49f2149a4da42bfe06e39f9c4af874eb6f8a42594e6bb3da0a95"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityLogGain.integrable_and_abs_normalizedIntegral_le_top_relative_velocity_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "8bc726b7475335d54864666a5a3ef0f7c157327bb1b9976a0d6a88de97bf54ac"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityLogGain.top_relative_factor_eq_power",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "7fb6a7a682fc2f92a57bab880a8e1e9583e090b034e539423d0f7bc358d13bc9"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1491ActualOneFixedTopRelativeVelocityLogGain.lean",
+        "source_sha256": "04d76794eaae9dc4e3257882b7ccc4bc7237c2299d50819550e5e03bb0ba0cd2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1491ActualOneFixedTopRelativeVelocityLogGain.olean",
+          "tmp/C1491ActualOneFixedTopRelativeVelocityLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.564,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c736-actual-fixed-top-weighted-relative-velocity-strict-retry1/results.json",
+        "receipt_sha256": "32ab773ffe8cde9071cf22b9d20703c37c092a60f162fd35de74a610511c44ca",
+        "log_path": "tmp/c736-actual-fixed-top-weighted-relative-velocity-strict-retry1/C1491ActualOneFixedTopRelativeVelocityLogGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1492ActualOneFixedTopRelativeVelocityNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualOneFixedTopRelativeVelocityNormGain.lean",
+      "source_sha256": "8326d1dd2393209ddf97595a22e3d64ad2ea225177e44a8c98955b53f6781e50",
+      "sha256": "be32ce13a9ad19e627f2a23fbd463d7674dfea5c365397f2fbba316d36971072",
+      "lines": 148,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "7c9ed7501b1f7d8204fcbc8a2d705d4a4fd00dd7f950921d3f2acf23f30e03f7"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "7c9ed7501b1f7d8204fcbc8a2d705d4a4fd00dd7f950921d3f2acf23f30e03f7"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1492ActualOneFixedTopRelativeVelocityNormGain.lean",
+        "source_sha256": "8326d1dd2393209ddf97595a22e3d64ad2ea225177e44a8c98955b53f6781e50",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1492ActualOneFixedTopRelativeVelocityNormGain.olean",
+          "tmp/C1492ActualOneFixedTopRelativeVelocityNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.871,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c736-actual-fixed-top-own-norm-strict/results.json",
+        "receipt_sha256": "1f56d3cdc76b94d87ab5b92014f42d59313fb842d9d4390e9b930fff38dd3176",
+        "log_path": "tmp/c736-actual-fixed-top-own-norm-strict/C1492ActualOneFixedTopRelativeVelocityNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1493ActualOneFixedTopWeightedExternalNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualOneFixedTopWeightedExternalNormGain.lean",
+      "source_sha256": "8f47faffdc8bae707d65e842d4a093829193a12dbf4e0808381bf78c5aefc64a",
+      "sha256": "78bce46878384d155939818c0391ebb481ddc721820bde90b9152e2259d7a62c",
+      "lines": 174,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopWeightedExternalNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "862cf14c267e50ad5304b83b14517060fdadb8a9179b850956ffff8da1b1bb77"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopWeightedExternalNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "862cf14c267e50ad5304b83b14517060fdadb8a9179b850956ffff8da1b1bb77"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1493ActualOneFixedTopWeightedExternalNormGain.lean",
+        "source_sha256": "8f47faffdc8bae707d65e842d4a093829193a12dbf4e0808381bf78c5aefc64a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1493ActualOneFixedTopWeightedExternalNormGain.olean",
+          "tmp/C1493ActualOneFixedTopWeightedExternalNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.76,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c736-actual-fixed-top-own-norm-strict/results.json",
+        "receipt_sha256": "1f56d3cdc76b94d87ab5b92014f42d59313fb842d9d4390e9b930fff38dd3176",
+        "log_path": "tmp/c736-actual-fixed-top-own-norm-strict/C1493ActualOneFixedTopWeightedExternalNormGain.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualOneFixedTopWeightedExternalPositionLogGain.integrable_and_abs_normalizedIntegral_le_weighted_external_position_log",
+    "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityBound.retainedFixedTop_bound_of_original_top_velocity_support",
+    "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityLogGain.integrable_and_abs_normalizedIntegral_le_top_relative_velocity_coefficient",
+    "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityLogGain.integrable_and_abs_normalizedIntegral_le_top_relative_velocity_log",
+    "Boltzmann.Molecule.ActualOneFixedTopRelativeVelocityNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualOneFixedTopWeightedExternalNormGain.measurable_output_and_ambient_norm_gain"
+  ],
+  "transform": "Five exact import/status-only promotions retain original Boltzmann.Molecule namespaces, six complete public theorem headers, four complete private theorem headers, empty shared contexts and the exact local priority-900 Fintype attribute only in C1492/C1493. C1490 targets Molecule with no Estimates import; the other four analytic consumers target Estimates without relaxing the layer guard. C1489 splits the SAME original signed measurable Q into the closed top1 near observable and epsilon^upsilon-weighted complement. Actual source L1 is derived separately before integral addition. At epsilon<=exp(-max(2,max(Knear,Kfar))), the two complete real log exponents are promoted to their maximum and factor two costs one additional log power; negative Cv is retained. C1490 uses the actual retained-fixed-top angular source for both C/O, original top0/top1 relative velocity and original signed clock. The native flux bound by delta and translated full velocity ball give finite explicit majorant, normalized lower bound, unscaled source L1 and signed gain at EVERY fixed tuple, without separate fixed-speed or source premises. C1491 derives the original layer interval from D and exact gain Krel*epsilon^(upsilon*(d+1))*B, Krel=tau*sphereMass*ballConstant. At its dimension-and-fixed-tau threshold this is coefficient-one epsilon^upsilon*B*abs(log epsilon). No physical dimension substitution or inverse-epsilon loss occurs. C1492/C1493 derive the SAME unweighted sharp-D continuous-compact input's own finite ambient norm at EVERY raw point, then actual source L1, globally measurable normalized output and native fixed-top essential bounds. C1493 retains the literal closed-near/far global weight with a measurable actual-reader-dependent position center; genuine source-AE readback freezes that center on each fixed source. Norm zero needs no division, and no ambient-AE estimate is restricted to a singular source. Thresholds depend on dimension and fixed real tau, before free upsilon, all real Cx/Cv, fixed tuples, centers and tests vary. Only the literal top0/top1 velocity pair and top1 weighted external-position branch are covered; no other pair/slot, unbounded epsilon-dependent tau uniformity, supplied L1/finite-source/source law, arbitrary Borel norm trace, physical fixed-fiber/profile identity, unrestricted Delta, full P9.2/Section6 or external algorithm claim is added."
+}
