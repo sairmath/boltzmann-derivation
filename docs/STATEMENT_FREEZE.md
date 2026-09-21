@@ -1,5 +1,88 @@
 # Statement review and freeze ledger
 
+## C732: Full weighted estimates with the sharp input's own norm
+
+C731 actually pushed 1abb553b1fd8ef7cc5d51fe082601ebfc0aa21c0, tree 503837b4fc5f31d6fd965cafef15d84626fd27e0.
+Its production build completed actual0/73.298s and
+all6 actual-path strict checks completed actual0/147.276s.
+The unchanged full verification completed actual0/141.265s,
+with log SHA256 0ca5929a4c089eecee4d9d96333c943dc05e2b1e1ae902d4b061aad253c135e2.
+The actual pushed receipt is tmp/c731-finalization.json,
+SHA256 e319164578a352b17357425b9545f8452f767c130a9ba63a8986f1a1ba71c556.
+These historical C731 results are not C732 production evidence.
+
+C732 supplies full original weighted source estimates using the SAME
+sharp input's own native ambient infinity norm. All tests remain on
+original star-edge phases and real atom times; no fixed tuple, alternate
+carrier, surrogate test or source law is introduced. The continuous
+compact BASE hypothesis remains, although its literal strict-D indicator
+need not be continuous across the time-domain boundary.
+
+C1475 proves MemLp sharpQ infinity and EVERY-associated-point control
+by lpNorm sharpQ infinity for sharpQ=D.indicator Q. Native associated
+volume is the actual product of original star-edge phase and real-clock
+volumes, positive on nonempty open sets. The existing open-domain norm
+theorem converts continuity on D into pointwise control; it does not
+restrict an ambient almost-everywhere assertion to a singular source.
+The construction also covers empty coordinate carriers and norm zero.
+
+C1476 applies that pointwise norm bound to the existing full-source
+weighted external-position estimate. C1477 applies it to the legal
+distinct ordered Fin4 position-pair estimate, retaining BOTH unordered
+O serial exclusions {bottom0,top0} and {bottom1,top1}. Their weights
+equal one on the CLOSED near event and epsilon^upsilon on its complement.
+The norm on the right is the unweighted sharp input's OWN norm, not a
+weighted-input norm. Original all-edge boxes are required only where
+base Q is nonzero and the literal original time tuple lies in D.
+
+Both consumers derive actual weighted source L1 and the normalized
+scalar associated-integral estimate. No numerical B, integrability,
+finite-total-source or positive-norm premise is supplied. The exact
+dimension/tau thresholds, single inverse natural epsilon power,
+free real range 0<upsilon<1/2 and complete real maximum exponents,
+including negative Cx/Cv, remain unchanged.
+
+C1475 requires no full-molecule or positive-dimension hypothesis.
+C1476/C1477 retain the original one-atom schedule, path well-formedness,
+fullness, presentations and exact two-bottom-end shape. External
+position allows d>0 and any original Fin4 slot; the pair estimate
+requires d>=2, distinct slots and its conditional O legality.
+No fixed-top source expansion, arbitrary measurable ambient trace,
+profile law, unrestricted Delta, complete P9.2/Section6, native
+singular cutting or external algorithm conclusion is asserted.
+
+3 new modules / 299 production lines / 3 public /
+0 private; 13 intended paths, with NO old-source edits.
+Counts: 4733 imports / 31813 blueprint / 29661 audit.
+[C732 source map](FULL_WEIGHTED_OWN_NORM_C732.md) records exact source and receipt hashes.
+
+Production92839 completed actual0: build70.042s and all5 actual-path
+strict checks127.264s, with trust0/warningAsError/autoImplicitfalse flags.
+Three source logs plus umbrella are empty; all29661 audited declarations
+are unique and standard-only. Three public theorem registrations occur
+once, with no private declarations or old-source edits. ROOT and
+independent exact receipt QA PASS. Strict-results SHA256 b1e083f627690cb82003350ada5ad0d575b51e774d74eadb5b932020b77ed149.
+Only five evidence/resumption documents change; all three sources,
+three named theorem headers, empty contexts, three exact priority900
+Fintype attributes, registries, metadata and historical freezes remain
+unchanged. The SAME original sharp test has finite OWN ambient infinity
+norm and EVERY-associated-point control by open-positive native volume.
+The full weighted external-position and legal pair estimates derive
+weighted source L1 and scalar gain using this unweighted sharp norm.
+Norm zero needs no division; no ambient-AE-to-source restriction occurs.
+The closed near weight is one and its complement has epsilon^upsilon;
+both O pair exclusions, original signed clocks, D, boxes, free upsilon,
+real maximum exponents, literal thresholds and normalization remain exact.
+One inverse natural epsilon power remains. No numerical B, input source
+L1, finite total source, arbitrary measurable trace, fixed-top result,
+profile law, unrestricted Delta or full-paper/algorithmic closure is
+claimed. Only C1475/C1476/C1477 are new; C1478 is excluded.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C732 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C731: Fiber-dependent parameters and weighted own-norm outputs
 
 C730 actually pushed 642a7099d1ed7c907b7bcca45a68588ef996d32d, tree 3307acf07716db3cf15c7012df32207e53e5306f.

@@ -1,0 +1,183 @@
+{
+  "base": "1abb553b1fd8ef7cc5d51fe082601ebfc0aa21c0",
+  "branch": "proof/full-weighted-own-norm-c732",
+  "base_finalization": "tmp/c731-finalization.json",
+  "base_finalization_sha256": "e319164578a352b17357425b9545f8452f767c130a9ba63a8986f1a1ba71c556",
+  "inventory": {
+    "modules": 3,
+    "publics": 3,
+    "privates": 0,
+    "lines": 299,
+    "intended_paths": 13,
+    "imports": 4733,
+    "blueprint": 31813,
+    "audit": 29661
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1475OriginalSharpAssociatedAmbientNorm.lean",
+      "target": "Boltzmann/Molecule/OriginalSharpAssociatedAmbientNorm.lean",
+      "source_sha256": "b8ef03b447a6dd1823f7c5ce12237897e2f9f87f04105c8e2f76910a7495b7a7",
+      "sha256": "ab21572f635f7aa567fb17cbc66b535e204841dba64969efba3321d1f989e92e",
+      "lines": 71,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm.memLp_and_pointwise_bound"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "45cdf34a781592e7b083242a61c967c3c321191a1604cec77f0904a4b7ee4831"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm.memLp_and_pointwise_bound",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "45cdf34a781592e7b083242a61c967c3c321191a1604cec77f0904a4b7ee4831"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1475OriginalSharpAssociatedAmbientNorm.lean",
+        "source_sha256": "b8ef03b447a6dd1823f7c5ce12237897e2f9f87f04105c8e2f76910a7495b7a7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1475OriginalSharpAssociatedAmbientNorm.olean",
+          "tmp/C1475OriginalSharpAssociatedAmbientNorm.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 25.497,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c732-original-sharp-associated-norm-strict/results.json",
+        "receipt_sha256": "c970b58a52fa99de2f62991b7ba3401e9d8ae9a7618ae2fc42e102cd7ca8e1cf",
+        "log_path": "tmp/c732-original-sharp-associated-norm-strict/C1475OriginalSharpAssociatedAmbientNorm.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1476ActualFullWeightedExternalAmbientNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFullWeightedExternalAmbientNormGain.lean",
+      "source_sha256": "6e87b751f8d437666daa78b9b10f4e01d6677af9345e89b12341094cfc84013e",
+      "sha256": "e4e640200ed72d376d453fdeeefdbe17d7a0834d2ab9e04a758f46090012c262",
+      "lines": 112,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullWeightedExternalAmbientNormGain.memLp_integrable_and_abs_associatedIntegral_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "86690b765ce3690d63c02824abf04f8029e6c70c5ba59f148e96141838b8de92"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFullWeightedExternalAmbientNormGain.memLp_integrable_and_abs_associatedIntegral_le",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "86690b765ce3690d63c02824abf04f8029e6c70c5ba59f148e96141838b8de92"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1476ActualFullWeightedExternalAmbientNormGain.lean",
+        "source_sha256": "6e87b751f8d437666daa78b9b10f4e01d6677af9345e89b12341094cfc84013e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1476ActualFullWeightedExternalAmbientNormGain.olean",
+          "tmp/C1476ActualFullWeightedExternalAmbientNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.321,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c732-actual-full-weighted-external-norm-strict/results.json",
+        "receipt_sha256": "a930ae63b6d1691914b12f2ee87d10761e1676294733b8b08fa6344cf0041a13",
+        "log_path": "tmp/c732-actual-full-weighted-external-norm-strict/C1476ActualFullWeightedExternalAmbientNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1477ActualFullWeightedPairAmbientNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFullWeightedPairAmbientNormGain.lean",
+      "source_sha256": "90dfe41b50ae0c2392785def072550316333d08366bec8d343355a46fdbb28de",
+      "sha256": "22206db2eecc6d67af73623b33d8f0e432941a62284beedc42ef6efbadeb2e31",
+      "lines": 116,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullWeightedPairAmbientNormGain.memLp_integrable_and_abs_associatedIntegral_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "855cf892aa79b4cbc0d2c416c8eed93ec9aa573e69134cf59ef0de952dacb8f5"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFullWeightedPairAmbientNormGain.memLp_integrable_and_abs_associatedIntegral_le",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "855cf892aa79b4cbc0d2c416c8eed93ec9aa573e69134cf59ef0de952dacb8f5"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1477ActualFullWeightedPairAmbientNormGain.lean",
+        "source_sha256": "90dfe41b50ae0c2392785def072550316333d08366bec8d343355a46fdbb28de",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1477ActualFullWeightedPairAmbientNormGain.olean",
+          "tmp/C1477ActualFullWeightedPairAmbientNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.186,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c732-actual-full-weighted-pair-norm-strict/results.json",
+        "receipt_sha256": "adf14d5f4a33d880718261593943ff9fd437a4ac926b6538afde583cbaea9503",
+        "log_path": "tmp/c732-actual-full-weighted-pair-norm-strict/C1477ActualFullWeightedPairAmbientNormGain.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm.memLp_and_pointwise_bound",
+    "Boltzmann.Molecule.ActualFullWeightedExternalAmbientNormGain.memLp_integrable_and_abs_associatedIntegral_le",
+    "Boltzmann.Molecule.ActualFullWeightedPairAmbientNormGain.memLp_integrable_and_abs_associatedIntegral_le"
+  ],
+  "transform": "Three exact import/status-only promotions preserve original Boltzmann.Molecule namespaces, three public theorem headers, no private declarations, empty shared variable contexts and exact local priority900 Fintype.ofFinite attributes. C1475 targets Molecule; C1476/C1477 target Estimates and import the promoted C1475 norm provider. Each current-hash successful own-label strict row is required; no historical failed batch is certified. C1475 proves finite native ambient infinity norm and EVERY-associated-point control of the literal open-D indicator of a continuous compact base test, directly on original star-edge and real-clock coordinates. C1476/C1477 substitute that OWN unweighted sharp-input norm into the existing full-source weighted external-position and legal Fin4 pair estimates. Actual weighted source L1 is derived, including zero input norm without division. The original full source, associated epsilon normalization, single inverse natural epsilon power, free real upsilon, exact dimension/tau thresholds, all original support boxes, complete real maximum exponents and both O serial-pair exclusions remain unchanged. Weight is one on the closed near event and epsilon^upsilon on its complement; no equality of overlapping printed boundary values is asserted. No supplied numerical B, integrability, finite source mass, ambient-AE restriction or surrogate input is introduced. No old-source edit, visibility export, fixed-top source expansion C1478, arbitrary measurable ambient trace, profile identification, unrestricted Delta, full Proposition9.2/Section6, native singular cutting or external algorithm claim is included."
+}
