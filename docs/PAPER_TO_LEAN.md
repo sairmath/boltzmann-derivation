@@ -1,5 +1,126 @@
 # Paper-to-Lean crosswalk
 
+## C744: Actual fixed-top external-position events and weights
+
+C743 actually pushed d30470f066e53fc9b99d3cb7a8052c86fd8a3c8d, tree d4005e4d6dc8f1957a96edddca7f6e2070f04e38.
+Its production build completed actual0/112.293s and
+all10 actual-path strict checks completed actual0/235.414s.
+The unchanged full verification completed actual0/138.725s,
+with log SHA256 b5922fd56b6d4f15e190e6ecc9151a1c9eeb67ee45290c8e36a358a647fa2300.
+The actual pushed receipt is tmp/c743-finalization.json,
+SHA256 b66da9c88f14a08649276ca824705ee2893d3c25e32e8a7b6b4c5f68061b6257.
+These historical C743 results are not C744 production evidence.
+
+C744 keeps the actual retained-fixed-TOP0 source, original edge labels,
+signed clocks, native measures and associated epsilon normalization.
+The one-atom schedule and top_shape/fixed_shape hypotheses remain.
+Where present, original strict D, all phase boxes, free real
+0<upsilon<1/2 and arbitrary real Cx/Cv, including negative Cv, are
+unchanged. Log thresholds depend only on dimension and fixed tau,
+not on the fixed tuple, external center, test or support exponents.
+
+C1545 proves the legal O BOTTOM1 external-position native bound by
+literal incoming/outgoing PHASE equality on EVERY actual fixed-top
+source. It projects POSITION, not an equality of velocity/gap norms.
+A measurable TOP1-near cutoff agrees with the SAME Q source-AE.
+The existing full-tube K, h=abs(epsilon)+rho<=2r, signed interval
+[a,b] and native sphere/ball masses are unchanged; O time is unchanged.
+Normalized ENNReal domination yields unscaled source L1 and signed
+K.toReal domination, without a supplied readback or source law.
+C1546 specializes rho=r=epsilon^(1-upsilon), original D and all phase
+boxes. The original layer interval has real width tau. The exact
+full-tube coefficient and its coefficient-one threshold are retained.
+
+Writing S for native sphere mass and c_d for native ball volume,
+Knormal=S*(4*c_d+2^(d+1)*(4*(1+1/log2)+tau)),
+Kperp=S*(4*c_d+2^(2d-1)*(8*(1+1/log2)+2*tau)),
+Kfull=S*c_d*(4+2^d*(8*(1+1/log2)+2*tau)), and Kbase=2*tau*S*c_d,
+C1547 handles the literal C external-position existential:
+an ORIGINAL incident edge other than TOP0 lies near the arbitrary
+center. Three positive abs-Q restrictions (BOTTOM0/BOTTOM1/TOP1)
+first give source L1, then dominate the signed event restriction.
+The threshold exp(-max(3,max(Knormal,max(Kperp,Kfull)))) absorbs
+three into one logarithm. Dimension d>=2 and the exponent
+(d+1)*max(0,Cv)+3 remain explicit.
+C1548 handles O in positive dimension, excluding TOP0 AND BOTTOM0.
+Actual contact coordinates make its literal event source-AE identical
+to TOP1 proximity, not merely dominated by two witnesses. Original
+incidence and top-end laws establish the legal witness without extra
+slot-distinctness premises. Its exp(-max(1,Kfull)) threshold and
+(d+1)*max(0,Cv)+2 exponent incur NO finite-sum loss.
+
+C1549/C1550 use the SAME continuous compact base Q cut by strict D.
+The existing norm theorem bounds EVERY raw point by the OWN ambient
+infinity norm of UNSELECTED sharpQ. They derive selected-source L1
+at EVERY fixed TOP0, globally measurable normalized output and its
+native fixed-top essential bound, with no division in the norm-zero
+case. C1552/C1553 add literal original external-event support inside D
+and prove event.indicator(sharpQ)=sharpQ EVERYWHERE. This removes
+selection from the output and source L1 while preserving the SAME
+sharp-input norm, C/O thresholds, exponents and exact exclusions.
+
+C1554/C1555 prove (9.20) external-position weights for one ORIGINAL
+legal incident edge chosen before Q and an arbitrary fixed center.
+C excludes TOP0; O excludes TOP0 AND BOTTOM0. W is one on the CLOSED
+near set and epsilon^upsilon on its complement; the near value is
+chosen at the printed overlap, not claimed equal to the far value.
+No near-support hypothesis is imposed. Each near part is unchanged
+by its event indicator everywhere. Near/far source L1 is derived
+before signed integral addition. The C threshold is
+exp(-max(3,max(max(Knormal,max(Kperp,Kfull)),Kbase))); the O threshold
+is exp(-max(2,max(Kfull,Kbase))). Their exact real exponents are
+max((d+1)*max(0,Cv)+3,(d+1)*Cv+1)+1 and
+max((d+1)*max(0,Cv)+2,(d+1)*Cv+1)+1, respectively.
+The far exponent is NOT truncated, and the extra logarithm absorbs two.
+
+These results add no finite-source, input-L1, independent fixed-speed
+or ambient-AE singular-trace premise. They do not assert excluded O
+BOTTOM0 gain, arbitrary Borel own-norm control, a weighted-input norm
+bound, every-fixed profile/physical-operation identity, unrestricted
+Delta, whole composite/P9.2/Section6 or external algorithm closure.
+Only the ten listed modules are new; C1551/C1556/C1557 are excluded.
+
+10 new modules / 1894 production lines / 11 public /
+1 private; 20 intended paths, with NO old-source edits.
+Counts: 4810 imports / 31915 blueprint / 29763 audit.
+[C744 source map](ACTUAL_FIXED_TOP_EXTERNAL_EVENT_WEIGHTS_C744.md) records exact source and receipt hashes.
+
+Production16278 completed actual0: build127.855s/all12 actual-path
+strict265.932s with exact trust0/warningsAsError/autoImplicitfalse flags.
+Ten source logs plus umbrella are empty; all29763 unique audits are
+standard-only. Eleven public theorems occur once; the single C1547
+private cover helper stays excluded. ROOT and independent receipt QA PASS.
+Strict-results SHA256 f87c2d8bb0b9662f0223ba8a5a88daee4ec74810606e2b1ef7c9a7ad725dd008.
+Only five evidence documents change. Ten source bodies, twelve full
+headers, empty contexts, exact C1549/C1550/C1552/C1553 local attributes,
+registries and historical freezes stay fixed; no old-source or EOF edit.
+Actual O BOTTOM1 external proximity is transferred by original PHASE
+coordinates to TOP1 on EACH fixed-top source. The original interval,
+unchanged O clock, full native tube K and exact coefficient remain.
+Original D/all boxes derive the real-width-tau logarithmic specialization.
+The C original external event excludes TOP0 and has a genuine positive
+three-piece cover with L1 before signed union domination; the O event
+excludes TOP0 AND BOTTOM0 and reduces source-AE to TOP1 without sum loss.
+Their exponents are (d+1)*max(0,Cv)+3 and +2 respectively.
+The selected own-norm consumers use the SAME UNSELECTED continuous-
+compact sharp-D test's EVERYPOINT ambient bound. Every-fixed L1,
+global measurable output and native essential bounds include norm zero.
+Support inside D removes selection EVERYWHERE in C1552/C1553.
+The fixed original legal-edge external weights are one on CLOSED near
+and epsilon^upsilon on its complement. No near support is assumed.
+Near/far L1 precedes addition; exact thresholds and maxima with
+(d+1)*Cv+1 preserve negative real Cv, with one log absorbing the sum.
+Original TOP0, labels, signed clocks, actual source and normalization
+remain. No ambient-AE singular trace, weighted-input own norm,
+four-alternative composite, physical-operation/Delta identity,
+every-fixed profile, whole P9.2/Section6 or external closure is claimed.
+C1551 and C1556 onward are excluded.
+Unchanged full and final QA remain required; no completed C744 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C743: Actual fixed-top weighted pairs and C external-position gains
 
 C742 actually pushed d511d5b7a223a4fef3b3bd5d4bc27de7a49a136f, tree ea38c20003bfbc5bad640f3b1ed1754e090f5821.
