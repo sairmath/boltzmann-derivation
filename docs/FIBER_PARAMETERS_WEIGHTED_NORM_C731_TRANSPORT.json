@@ -1,0 +1,237 @@
+{
+  "base": "642a7099d1ed7c907b7bcca45a68588ef996d32d",
+  "branch": "proof/fiber-parameters-weighted-norm-c731",
+  "base_finalization": "tmp/c730-finalization.json",
+  "base_finalization_sha256": "b91c1ca597f75b7246758e9a352701726d8e6a8dfe8b8cfdbfe639a2e953e276",
+  "inventory": {
+    "modules": 4,
+    "publics": 4,
+    "privates": 0,
+    "lines": 646,
+    "intended_paths": 14,
+    "imports": 4730,
+    "blueprint": 31810,
+    "audit": 29658
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1471ActualCompositeFiberParameterNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualCompositeFiberParameterNormGain.lean",
+      "source_sha256": "7fb63c1f41efddbd6258b895d9727f1879b9f5825c68bd1dfa1ce803092a783d",
+      "sha256": "cbd8037764454f118ece8d1b29840167e5c6627d7164bcd83f75e662cdaefd5d",
+      "lines": 152,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "96ab277a3e0f8d48566c1d23d2e7c586472bc4f37cf98801b0f9dac498c9119a"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "96ab277a3e0f8d48566c1d23d2e7c586472bc4f37cf98801b0f9dac498c9119a"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1471ActualCompositeFiberParameterNormGain.lean",
+        "source_sha256": "7fb63c1f41efddbd6258b895d9727f1879b9f5825c68bd1dfa1ce803092a783d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1471ActualCompositeFiberParameterNormGain.olean",
+          "tmp/C1471ActualCompositeFiberParameterNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.425,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c731-actual-composite-fiber-parameter-strict-retry1/results.json",
+        "receipt_sha256": "26f01e4d63ed9f05a94c7914b19a153db61440bbf3c92490d679008ff5786f29",
+        "log_path": "tmp/c731-actual-composite-fiber-parameter-strict-retry1/C1471ActualCompositeFiberParameterNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1472ActualOCompositeFiberParameterNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualOCompositeFiberParameterNormGain.lean",
+      "source_sha256": "67483e65377fd05c86a71bb2e8f4714ca347357e8255d14a1216eac7b7b2a8aa",
+      "sha256": "2f3ff292a18cdd3c9e4da803ccc0cb26445dd8387d1f99613edfd8f44efb0f20",
+      "lines": 150,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "111373fc7f1124870765c196deb918880ad0c8446ccce1d2ff076ba32a2a6854"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "111373fc7f1124870765c196deb918880ad0c8446ccce1d2ff076ba32a2a6854"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1472ActualOCompositeFiberParameterNormGain.lean",
+        "source_sha256": "67483e65377fd05c86a71bb2e8f4714ca347357e8255d14a1216eac7b7b2a8aa",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1472ActualOCompositeFiberParameterNormGain.olean",
+          "tmp/C1472ActualOCompositeFiberParameterNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.676,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c731-actual-o-composite-fiber-parameter-strict/results.json",
+        "receipt_sha256": "5e5ce79b215aad7c92f54b759bba8f75985b41cf8f5c0702d051f725edce2cc7",
+        "log_path": "tmp/c731-actual-o-composite-fiber-parameter-strict/C1472ActualOCompositeFiberParameterNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1473ActualWeightedExternalAmbientNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualWeightedExternalAmbientNormGain.lean",
+      "source_sha256": "1225ee9db34a56ddc3c8ecd599b6290256987ecf648e3a8e3f82f0be667b6817",
+      "sha256": "98493512b7dc9fa0eda2f79ff1e62c68f620b3894c84b1b7ed4d6e1a76742a4f",
+      "lines": 176,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualWeightedExternalAmbientNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "74226302783a09aa8cee0253bb77b6c74d04466ae860663682174ad0e6cd41c7"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualWeightedExternalAmbientNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "74226302783a09aa8cee0253bb77b6c74d04466ae860663682174ad0e6cd41c7"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1473ActualWeightedExternalAmbientNormGain.lean",
+        "source_sha256": "1225ee9db34a56ddc3c8ecd599b6290256987ecf648e3a8e3f82f0be667b6817",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1473ActualWeightedExternalAmbientNormGain.olean",
+          "tmp/C1473ActualWeightedExternalAmbientNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.187,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c731-actual-weighted-external-norm-strict/results.json",
+        "receipt_sha256": "148dd96f94c05976918952a8c045a14a6bd80b2032a95bd88b472664d0a15835",
+        "log_path": "tmp/c731-actual-weighted-external-norm-strict/C1473ActualWeightedExternalAmbientNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1474ActualWeightedPositionPairAmbientNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualWeightedPositionPairAmbientNormGain.lean",
+      "source_sha256": "01eb2db9fa5e88e9af55e858db9eac1a147ae6a1af73c613a4d789d899b78a58",
+      "sha256": "523c9afc2bdb2667727f7ed5a5dd730a055bd49409d68410c33262cde4da8181",
+      "lines": 168,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualWeightedPositionPairAmbientNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "9f3aad4baa011001af8512bcd7e726c55ae34044c7a2e0424475ca14777153d4"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualWeightedPositionPairAmbientNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "9f3aad4baa011001af8512bcd7e726c55ae34044c7a2e0424475ca14777153d4"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1474ActualWeightedPositionPairAmbientNormGain.lean",
+        "source_sha256": "01eb2db9fa5e88e9af55e858db9eac1a147ae6a1af73c613a4d789d899b78a58",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1474ActualWeightedPositionPairAmbientNormGain.olean",
+          "tmp/C1474ActualWeightedPositionPairAmbientNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.253,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c731-actual-weighted-pair-norm-strict/results.json",
+        "receipt_sha256": "45248b7a2dc760c8fc7083f25cf9d2612ecfbea65c5344df3dd8affba39797c4",
+        "log_path": "tmp/c731-actual-weighted-pair-norm-strict/C1474ActualWeightedPositionPairAmbientNormGain.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualOCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualWeightedExternalAmbientNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualWeightedPositionPairAmbientNormGain.measurable_output_and_ambient_norm_gain"
+  ],
+  "transform": "Four exact import/status-only promotions retain original Boltzmann.Molecule namespaces, four public theorem headers, no private declarations, empty shared variable contexts and exact local priority900 Fintype.ofFinite attributes on every source. All four target files are in Estimates. Import translation maps C1471's C1467 dependency to published C729 and C1472's C1468 dependency to the actual pushed C730 source. All four current-hash own-label strict successes are required; an individual successful row never certifies a historically failed batch. C1471/C1472 allow arbitrary fixed-bottom-reader-dependent time and position centers in the supported original continuous compact C/O tests. Actual retained-kernel AE readback, valid at every supplied fixed tuple, removes each frozen event indicator; global Q itself gives measurable output, so no measurability of these parameter functions is assumed. C1473 keeps the actual closed-near/far external-position weight and permits a measurable fixed-bottom-dependent center. It derives a single measurable raw weight, compares it with the frozen-center weight by actual source AE readback and retains the sharp-D test's OWN norm. C1474 proves the corresponding exact legal Fin4 position-pair weighted bound, retaining both O exclusions. The near value is one, the far value epsilon^upsilon, and no boundary-value equality is claimed for the overlapping printed clauses. All results derive weighted or unweighted source L1 at every fixed tuple and native essential output bounds from the proved EVERY-raw-point sharp norm estimate. Literal original D, all phase boxes, signed clocks, free upsilon, complete real maximum exponents including negative Cv, original small thresholds and normalization remain unchanged. No supplied B, source L1, finite total source or ambient AE trace is used. No old-source edit, visibility export, other fixed orientation, arbitrary measurable ambient trace, profile identification, unrestricted Delta, full P9.2/P9.3/Section6, native singular cutting or external algorithm is claimed."
+}

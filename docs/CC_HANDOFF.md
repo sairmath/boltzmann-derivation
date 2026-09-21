@@ -1,5 +1,96 @@
 # CC handoff: Boltzmann formalization
 
+## C731: Fiber-dependent parameters and weighted own-norm outputs
+
+C730 actually pushed 642a7099d1ed7c907b7bcca45a68588ef996d32d, tree 3307acf07716db3cf15c7012df32207e53e5306f.
+Its production build completed actual0/108.588s and
+all7 actual-path strict checks completed actual0/171.34s.
+The unchanged full verification completed actual0/132.329s,
+with log SHA256 d13103c92415b9794bbbd204803fc6efbc700c6065db724304a04c68698ba91a.
+The actual pushed receipt is tmp/c730-finalization.json,
+SHA256 b91c1ca597f75b7246758e9a352701726d8e6a8dfe8b8cfdbfe639a2e953e276.
+These historical C730 results are not C731 production evidence.
+
+C731 supplies actual retained-bottom own-norm output estimates for
+fixed-fiber-dependent support parameters and the weighted near/far
+position alternatives. All tests keep their original all-edge labels,
+signed clocks, D, phase boxes, associated-epsilon normalization and
+native fixed-bottom output volume. The continuous compact BASE
+hypothesis remains; no arbitrary ambient-AE trace is asserted.
+
+C1471/C1472 assume full support of the original continuous compact Q:
+D, all phase boxes and the literal C or legal O composite event whose
+external time/position parameters are functions of fixedBottomReader.
+These functions may be arbitrary. For EACH supplied fixed tuple, the
+proved retained-source AE readback freezes that reader to the tuple.
+Thus the frozen event indicator equals Q SOURCE-AE, while D.indicator Q
+equals Q everywhere. The final integrand is global Q, so output
+measurability needs no measurability of the parameter functions. The
+bound uses Q's OWN ambient norm, including norm zero.
+
+C1473 uses a MEASURABLE fixed-bottom-dependent external position center.
+Its global raw weight is one on the CLOSED near-position event, and
+epsilon^upsilon outside. Readback identifies this global weight with
+the fixed-center provider's weight on each actual source. The index is
+not bottom0 and, for O, not top0. C1474 uses the same exact near/far
+weight for a fixed distinct ordered Fin4 pair, excluding BOTH unordered
+O serial pairs {bottom0,top0} and {bottom1,top1}. The sharp time test
+sharpQ=D.indicator Q is unchanged. Its OWN ambient norm controls every
+raw point by the existing open-domain theorem, never by restriction of
+an ambient AE inequality to the singular source.
+
+Every consumer derives actual source L1 at EVERY fixed tuple,
+measurable normalized output and its native essential norm bound.
+No B, source-L1 premise, positive input norm or finite-total-source
+premise is supplied. The provider's exact small threshold depends only
+on d and fixed tau, before upsilon, centers, pair/index, support
+exponents and Q. The free real range 0<upsilon<1/2 and complete real
+maximum exponents, including negative Cv, are retained. No extra
+inverse-epsilon factor or doubled gain is introduced.
+
+The original one-atom path/schedule/presentations, explicit retained
+bottom0/fixed shape and d>=2 remain. C1471 is C-only and C1472 O-only;
+the weighted consumers retain their conditional O legality rather
+than asserting unrestricted indices. No other fixed orientation,
+profile identification, arbitrary measurable ambient trace,
+unrestricted Delta, full P9.2/P9.3/Section6, native singular cutting
+or external algorithm is claimed.
+
+4 new modules / 646 production lines / 4 public /
+0 private; 14 intended paths, with NO old-source edits.
+Counts: 4730 imports / 31810 blueprint / 29658 audit.
+[C731 source map](FIBER_PARAMETERS_WEIGHTED_NORM_C731.md) records exact source and receipt hashes.
+
+Production97807 completed actual0: build73.298s and all6 actual-path
+strict checks147.276s, with trust0/warningAsError/autoImplicitfalse flags.
+Four source logs plus umbrella are empty; all29658 audited declarations
+are unique and standard-only. Four public theorem registrations occur
+once, with no private declarations or old-source edits. ROOT and
+independent exact receipt QA PASS. Strict-results SHA256 631745d32ccd7fbd91198f02cd31fa810ab9f6359426ed7c5775c19f29ed29fc.
+Only five evidence/resumption documents change; all four sources,
+four named theorem headers, empty variable contexts, four exact
+priority900 Fintype attributes, registries, metadata and historical
+sources/freezes remain unchanged.
+The original C/O composite support may use arbitrary retained-reader-
+dependent parameters. Actual source AE readback freezes them on each
+fiber, while global Q has measurable output and its OWN norm.
+The external weighted center is measurable and enters a single global
+raw weighted test; the pair weight preserves original Fin4/O legality.
+Weights equal one on the closed near event and epsilon^upsilon outside.
+Weighted consumers use sharpQ=D.indicator Q with its OWN ambient norm.
+Every-point sharp control gives each fixed tuple's source L1 and native
+essential output bounds without ambient-AE trace or norm division.
+Original signed clocks, D, boxes, free upsilon, real maximum exponents,
+literal thresholds and normalization remain unchanged.
+No input L1, source finiteness, supplied B, arbitrary measurable trace,
+other fixed orientation, profile law, unrestricted Delta or full-paper
+or algorithmic closure is claimed. Only C1471/C1472/C1473/C1474 are new.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C731 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C730: Legal O composite gain and original supported C/O own norms
 
 C729 actually pushed 281cfbbef665884dba358f9c2f3dafa33003f502, tree 29eb22859dc72c529a45be7feb65455017c1da66.

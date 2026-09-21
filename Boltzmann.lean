@@ -67,6 +67,7 @@ import Boltzmann.Estimates.ActualCCrossPositionPairBound
 import Boltzmann.Estimates.ActualCPositionPairLogGain
 import Boltzmann.Estimates.ActualCSerialPositionPairBound
 import Boltzmann.Estimates.ActualCharacteristicL1Continuity
+import Boltzmann.Estimates.ActualCompositeFiberParameterNormGain
 import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
 import Boltzmann.Estimates.ActualCompositeSupportedAmbientNormGain
 import Boltzmann.Estimates.ActualCompositeWeakEventGain
@@ -94,6 +95,7 @@ import Boltzmann.Estimates.ActualIndexedPositionPairLogGain
 import Boltzmann.Estimates.ActualLocalMassContinuity
 import Boltzmann.Estimates.ActualNormalPositionLogGain
 import Boltzmann.Estimates.ActualNormalPositionTubeBound
+import Boltzmann.Estimates.ActualOCompositeFiberParameterNormGain
 import Boltzmann.Estimates.ActualOCompositeSharpAmbientNormGain
 import Boltzmann.Estimates.ActualOCompositeSupportedAmbientNormGain
 import Boltzmann.Estimates.ActualOCompositeWeakEventGain
@@ -119,6 +121,8 @@ import Boltzmann.Estimates.ActualSolutionCharacteristicL1
 import Boltzmann.Estimates.ActualSolutionFreeTransportL1
 import Boltzmann.Estimates.ActualSupportLogPowers
 import Boltzmann.Estimates.ActualWeakVelocityUnionGain
+import Boltzmann.Estimates.ActualWeightedExternalAmbientNormGain
+import Boltzmann.Estimates.ActualWeightedPositionPairAmbientNormGain
 import Boltzmann.Estimates.AllVelocityCollisionCongruence
 import Boltzmann.Estimates.AllVelocityPointwiseDuhamel
 import Boltzmann.Estimates.AllVelocityRepresentativeDuhamel
