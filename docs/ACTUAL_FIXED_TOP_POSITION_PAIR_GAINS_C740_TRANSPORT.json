@@ -1,0 +1,507 @@
+{
+  "base": "12476e1ce79552fc0f012c612f205ff9422a3807",
+  "branch": "proof/actual-fixed-top-position-pair-gains-c740",
+  "base_finalization": "tmp/c739-finalization.json",
+  "base_finalization_sha256": "c4820b5f920217232da1b9c5f8cf590f063b28d295e5ed3ddd123eb70f7b48c6",
+  "inventory": {
+    "modules": 8,
+    "publics": 12,
+    "privates": 3,
+    "lines": 1835,
+    "intended_paths": 18,
+    "imports": 4777,
+    "blueprint": 31875,
+    "audit": 29723
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1512ActualOneFixedTopSerialPositionPairBound.lean",
+      "target": "Boltzmann/Molecule/ActualOneFixedTopSerialPositionPairBound.lean",
+      "source_sha256": "799955c0279cb3a1a4e170016b7790372fbaf1ff3f0e62a657d3530ffc21eb4a",
+      "sha256": "f8529fcde82d70f832a87d80e26e09c0a07245b62cccf1ae78cdcc79b8556724",
+      "lines": 397,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairBound.retainedFixedTop_bound_of_original_C_serial_position_pair_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairBound.negative_flux_le_speed_sum"
+        ]
+      },
+      "signature_sha256": [
+        "c48c82a23de9985c55b97b70f648f3acce39cecee2393c7fc3bf57193ed7b92f"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairBound.retainedFixedTop_bound_of_original_C_serial_position_pair_support",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "c48c82a23de9985c55b97b70f648f3acce39cecee2393c7fc3bf57193ed7b92f"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairBound.negative_flux_le_speed_sum",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "bd8030a483a7cd901511cdac38e2db6905f7432961ad757614f782da3f108584"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1512ActualOneFixedTopSerialPositionPairBound.lean",
+        "source_sha256": "799955c0279cb3a1a4e170016b7790372fbaf1ff3f0e62a657d3530ffc21eb4a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1512ActualOneFixedTopSerialPositionPairBound.olean",
+          "tmp/C1512ActualOneFixedTopSerialPositionPairBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.582,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c741-actual-fixed-top-serial-position-strict/results.json",
+        "receipt_sha256": "daf57e084fee617e13931e4fd1f479608cf96ecffc3751df75dae3d9ea7dd5be",
+        "log_path": "tmp/c741-actual-fixed-top-serial-position-strict/C1512ActualOneFixedTopSerialPositionPairBound.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1513ActualOneFixedTopSerialPositionPairLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualOneFixedTopSerialPositionPairLogGain.lean",
+      "source_sha256": "3631878106809c6f63d7520f056e7967bb4f01c45c3572b872fba26a4aa14cc3",
+      "sha256": "88a5cc1366f5f0cce512404f194d930cb89c546d8a71bac7c072bf34bd0c49ae",
+      "lines": 177,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_serial_position_pair_log_coefficient",
+          "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_serial_position_pair_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "522596810977c9f3128cfff80d354d0578e197fe112e5c2e93e3382b67aca26f",
+        "85b2d93233a38cddb4158754b6f8a972831cb372dc9b37d793b4a9ecbd015991"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_serial_position_pair_log_coefficient",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "522596810977c9f3128cfff80d354d0578e197fe112e5c2e93e3382b67aca26f"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_serial_position_pair_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "85b2d93233a38cddb4158754b6f8a972831cb372dc9b37d793b4a9ecbd015991"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1513ActualOneFixedTopSerialPositionPairLogGain.lean",
+        "source_sha256": "3631878106809c6f63d7520f056e7967bb4f01c45c3572b872fba26a4aa14cc3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1513ActualOneFixedTopSerialPositionPairLogGain.olean",
+          "tmp/C1513ActualOneFixedTopSerialPositionPairLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.304,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c741-actual-fixed-top-serial-position-strict/results.json",
+        "receipt_sha256": "daf57e084fee617e13931e4fd1f479608cf96ecffc3751df75dae3d9ea7dd5be",
+        "log_path": "tmp/c741-actual-fixed-top-serial-position-strict/C1513ActualOneFixedTopSerialPositionPairLogGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1514ActualOneFixedTopSerialPositionPairNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualOneFixedTopSerialPositionPairNormGain.lean",
+      "source_sha256": "e4d74612687b4152618cf8a95648809cb5b5751061f3d7c238df8f55a326b9f6",
+      "sha256": "a3e14621dbb6e450fdfa82dd3f7935859580eae8bf42a88f64f4d80143c6ed4b",
+      "lines": 149,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "84001a93440e4de988c4ea4e3e8ea1206ba35fadf2b0956df85331250f519d29"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "84001a93440e4de988c4ea4e3e8ea1206ba35fadf2b0956df85331250f519d29"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1514ActualOneFixedTopSerialPositionPairNormGain.lean",
+        "source_sha256": "e4d74612687b4152618cf8a95648809cb5b5751061f3d7c238df8f55a326b9f6",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1514ActualOneFixedTopSerialPositionPairNormGain.olean",
+          "tmp/C1514ActualOneFixedTopSerialPositionPairNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.894,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c741-actual-fixed-top-serial-position-strict/results.json",
+        "receipt_sha256": "daf57e084fee617e13931e4fd1f479608cf96ecffc3751df75dae3d9ea7dd5be",
+        "log_path": "tmp/c741-actual-fixed-top-serial-position-strict/C1514ActualOneFixedTopSerialPositionPairNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1517ActualOneFixedTopCrossPositionPairBound.lean",
+      "target": "Boltzmann/Molecule/ActualOneFixedTopCrossPositionPairBound.lean",
+      "source_sha256": "582abd37b67d74b247b6b300a30566c0c9bc9e26b786a773c768198bf2621f3a",
+      "sha256": "11ff690b818449313f508d96ecff572bdad9ca8f47d93f4fb00a473ed455ee49",
+      "lines": 427,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairBound.retainedFixedTop_bound_of_original_C_cross_position_pair_support"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairBound.negative_flux_le_speed_sum"
+        ]
+      },
+      "signature_sha256": [
+        "2e0e9f06c694e5f740cef268f22321a82aa99854080acb26f523ac5897144393"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairBound.retainedFixedTop_bound_of_original_C_cross_position_pair_support",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "2e0e9f06c694e5f740cef268f22321a82aa99854080acb26f523ac5897144393"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairBound.negative_flux_le_speed_sum",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "bd8030a483a7cd901511cdac38e2db6905f7432961ad757614f782da3f108584"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1517ActualOneFixedTopCrossPositionPairBound.lean",
+        "source_sha256": "582abd37b67d74b247b6b300a30566c0c9bc9e26b786a773c768198bf2621f3a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1517ActualOneFixedTopCrossPositionPairBound.olean",
+          "tmp/C1517ActualOneFixedTopCrossPositionPairBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.894,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c743-actual-fixed-top-cross-position-strict/results.json",
+        "receipt_sha256": "c54ab1e728459da0c500d13f93543f8696cd0365910b252103031487828d8578",
+        "log_path": "tmp/c743-actual-fixed-top-cross-position-strict/C1517ActualOneFixedTopCrossPositionPairBound.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1518ActualOneFixedTopCrossPositionPairLogGain.lean",
+      "target": "Boltzmann/Estimates/ActualOneFixedTopCrossPositionPairLogGain.lean",
+      "source_sha256": "aa29272a861bed92878f7acc64c7d288afd6b1c65222a5ef8d16f864d9a72203",
+      "sha256": "cec268228834d1eea6ff9e43b23ea398eb1f3839ec99f424915c6839f9a57e8f",
+      "lines": 184,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_cross_position_pair_log_coefficient",
+          "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_cross_position_pair_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "60baaabd94803b58d39fb655dbebcd1e140d7aab3449bb51f8d74d38d29b8ad8",
+        "b5eec8a2bc6e3f7cf4cbdc74dd3e691f4b8699284cd551fed677d33a84e0cce9"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_cross_position_pair_log_coefficient",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "60baaabd94803b58d39fb655dbebcd1e140d7aab3449bb51f8d74d38d29b8ad8"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_cross_position_pair_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "b5eec8a2bc6e3f7cf4cbdc74dd3e691f4b8699284cd551fed677d33a84e0cce9"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1518ActualOneFixedTopCrossPositionPairLogGain.lean",
+        "source_sha256": "aa29272a861bed92878f7acc64c7d288afd6b1c65222a5ef8d16f864d9a72203",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1518ActualOneFixedTopCrossPositionPairLogGain.olean",
+          "tmp/C1518ActualOneFixedTopCrossPositionPairLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.333,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c743-actual-fixed-top-cross-position-strict/results.json",
+        "receipt_sha256": "c54ab1e728459da0c500d13f93543f8696cd0365910b252103031487828d8578",
+        "log_path": "tmp/c743-actual-fixed-top-cross-position-strict/C1518ActualOneFixedTopCrossPositionPairLogGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1519ActualOneFixedTopCrossPositionPairNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualOneFixedTopCrossPositionPairNormGain.lean",
+      "source_sha256": "b86996e155752d7bf8d4ebe734660e418cdca31ecb84abaf467d09c2674e51cb",
+      "sha256": "5e352d8a352ae7353ea84b66ccdc8e6fe2579e814bcd417e5736f07a89ad8a01",
+      "lines": 150,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "2fb4c38746854b16974662af02b909f83d95fb9dead4d3d63baa7aa030e2291b"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "2fb4c38746854b16974662af02b909f83d95fb9dead4d3d63baa7aa030e2291b"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1519ActualOneFixedTopCrossPositionPairNormGain.lean",
+        "source_sha256": "b86996e155752d7bf8d4ebe734660e418cdca31ecb84abaf467d09c2674e51cb",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1519ActualOneFixedTopCrossPositionPairNormGain.olean",
+          "tmp/C1519ActualOneFixedTopCrossPositionPairNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.323,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c743-actual-fixed-top-cross-position-strict/results.json",
+        "receipt_sha256": "c54ab1e728459da0c500d13f93543f8696cd0365910b252103031487828d8578",
+        "log_path": "tmp/c743-actual-fixed-top-cross-position-strict/C1519ActualOneFixedTopCrossPositionPairNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1520ActualFixedTopSupportedWeakVelocityNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopSupportedWeakVelocityNormGain.lean",
+      "source_sha256": "9cd6d0a00abbc61cb176f61c6437147a322618fc7bd42f7c34a514729cd7610e",
+      "sha256": "253990297eeae7109c87f607664774d357868a15a81b5222d4d221d8204f7ad9",
+      "lines": 197,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopSupportedWeakVelocityNormGain.measurable_C_output_and_ambient_norm_gain",
+          "Boltzmann.Molecule.ActualFixedTopSupportedWeakVelocityNormGain.measurable_O_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "c396620621832f17193766c0c17b729dd2eaa2d4d6408ac2799c8f45ae6589d1",
+        "170e79fe47e61ddb93edda071f42038e99c555b132b931d18db80aaba975624f"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopSupportedWeakVelocityNormGain.measurable_C_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "c396620621832f17193766c0c17b729dd2eaa2d4d6408ac2799c8f45ae6589d1"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopSupportedWeakVelocityNormGain.measurable_O_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "170e79fe47e61ddb93edda071f42038e99c555b132b931d18db80aaba975624f"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1520ActualFixedTopSupportedWeakVelocityNormGain.lean",
+        "source_sha256": "9cd6d0a00abbc61cb176f61c6437147a322618fc7bd42f7c34a514729cd7610e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1520ActualFixedTopSupportedWeakVelocityNormGain.olean",
+          "tmp/C1520ActualFixedTopSupportedWeakVelocityNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 28.348,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c744-actual-fixed-top-supported-velocity-position-identities-strict/results.json",
+        "receipt_sha256": "666a664795fa7b9dce8e61e3e376c07266e3499a0c0cad3bd4438e62f4ad985e",
+        "log_path": "tmp/c744-actual-fixed-top-supported-velocity-position-identities-strict/C1520ActualFixedTopSupportedWeakVelocityNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1521ActualFixedTopPositionPairSupport.lean",
+      "target": "Boltzmann/Molecule/ActualFixedTopPositionPairSupport.lean",
+      "source_sha256": "d6882de3f83a5b2fa7db44f3943407cc63c9f4e7669f7a7e93dbe31b1083d4f7",
+      "sha256": "ff399df3686291a2f9fa955679a6acc60b4d3d9192a7aaca7ee859793bf7e28e",
+      "lines": 154,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopPositionPairSupport.retainedFixedTopKernel_ae_C_position_pairs",
+          "Boltzmann.Molecule.ActualFixedTopPositionPairSupport.retainedFixedTopKernel_ae_O_nonserial_position_pairs"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFixedTopPositionPairSupport.serialOutput_C_contact_position_pairs"
+        ]
+      },
+      "signature_sha256": [
+        "293a725468074edb83c9a7a9a25a7c13cc3028a814aaca75882ba6b3c7e8bba7",
+        "676e546dc70f093329e7426ea31477e220f330b364507991e6235b028e1ec0de"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopPositionPairSupport.retainedFixedTopKernel_ae_C_position_pairs",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "293a725468074edb83c9a7a9a25a7c13cc3028a814aaca75882ba6b3c7e8bba7"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopPositionPairSupport.retainedFixedTopKernel_ae_O_nonserial_position_pairs",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "676e546dc70f093329e7426ea31477e220f330b364507991e6235b028e1ec0de"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopPositionPairSupport.serialOutput_C_contact_position_pairs",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "ad78edee92d76f23064351910da8f7717e72a3ba68a2e2330b9a40d70dfbf651"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1521ActualFixedTopPositionPairSupport.lean",
+        "source_sha256": "d6882de3f83a5b2fa7db44f3943407cc63c9f4e7669f7a7e93dbe31b1083d4f7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1521ActualFixedTopPositionPairSupport.olean",
+          "tmp/C1521ActualFixedTopPositionPairSupport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.114,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c744-actual-fixed-top-supported-velocity-position-identities-strict/results.json",
+        "receipt_sha256": "666a664795fa7b9dce8e61e3e376c07266e3499a0c0cad3bd4438e62f4ad985e",
+        "log_path": "tmp/c744-actual-fixed-top-supported-velocity-position-identities-strict/C1521ActualFixedTopPositionPairSupport.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairBound.retainedFixedTop_bound_of_original_C_serial_position_pair_support",
+    "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_serial_position_pair_log_coefficient",
+    "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_serial_position_pair_log",
+    "Boltzmann.Molecule.ActualOneFixedTopSerialPositionPairNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairBound.retainedFixedTop_bound_of_original_C_cross_position_pair_support",
+    "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_cross_position_pair_log_coefficient",
+    "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairLogGain.integrable_and_abs_normalizedIntegral_le_C_cross_position_pair_log",
+    "Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopSupportedWeakVelocityNormGain.measurable_C_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopSupportedWeakVelocityNormGain.measurable_O_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopPositionPairSupport.retainedFixedTopKernel_ae_C_position_pairs",
+    "Boltzmann.Molecule.ActualFixedTopPositionPairSupport.retainedFixedTopKernel_ae_O_nonserial_position_pairs"
+  ],
+  "transform": "Eight exact import/status-only promotions retain all original Boltzmann.Molecule namespaces, twelve complete public theorem headers, three complete private theorem headers, empty shared contexts and the exact local priority-900 Fintype attribute only in C1514/C1519/C1520. Every final namespace ends in exactly one LF; no EOF trimming or relocation is allowed. C1512-C1514 prove original C TOP0/BOTTOM0 serial-position bounds at every actual fixed TOP0 tuple: the genuine angular source and terminal incoming/outgoing readbacks give radius rho with no epsilon error, signed-time normal slices yield explicit finite K and source L1, then original D/all phase boxes give coefficient-one logarithmic gains and the SAME sharp continuous-compact input's own ambient norm. C1517-C1519 prove the original C TOP0/BOTTOM1 cross-position counterparts with h=abs(epsilon)+rho, d>=2 and h<=2r, native perpendicular factor (2R)*2^(2d-3), and the exact fixed-d/tau threshold. C1520 proves the literal original C distinct-edge or O-legal velocity-event indicator of sharpQ equals sharpQ EVERYWHERE from support, removing selection while preserving the SAME sharp input's own norm and each original gain/threshold. C1521 derives original C second-serial/second-cross position-norm equalities and the three nontrivial O legal position-pair equalities on every actual fixed-top source, for arbitrary atom counts and dimensions, from genuine contact support and position algebra. It deliberately does NOT identify C bottom-pair and top-pair position norms. All original phase boxes, labels, signed clocks, native volumes and normalization remain. No supplied source law/L1/finiteness, ambient-AE trace, all-position-pair union, weighted position union, arbitrary Borel own-norm theorem, every-fixed profile convergence, unrestricted Delta or full P9.2/Section6 closure is claimed. C1522-C1524 are excluded."
+}

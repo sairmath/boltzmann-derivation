@@ -1,5 +1,118 @@
 # Progress log
 
+## C740: Actual fixed-top position-pair gains and source identities
+
+C739 actually pushed 12476e1ce79552fc0f012c612f205ff9422a3807, tree 3bc13fe95b6f55adb4ce5f7b6e7b19cf8a4c6dca.
+Its production build completed actual0/95.49s and
+all7 actual-path strict checks completed actual0/178.419s.
+The unchanged full verification completed actual0/129.698s,
+with log SHA256 3efbd4eba11780dc01e780897d7adb9a05aa81dded933f23ac3f910019d9abe2.
+The actual pushed receipt is tmp/c739-finalization.json,
+SHA256 c4820b5f920217232da1b9c5f8cf590f063b28d295e5ed3ddd123eb70f7b48c6.
+These historical C739 results are not C740 production evidence.
+
+C740 retains the original fixed TOP0 source, genuine presentations, all
+original edge labels, signed clocks, native volumes and associated
+epsilon normalization. No actual top source is renamed from a bottom
+source. The one-atom analytic consumers retain literal top_shape and
+fixed_shape; C1521 alone works for arbitrary atom counts and dimensions.
+
+C1512 treats the C serial position pair TOP0/BOTTOM0 for d>0.
+Exact terminal incoming/outgoing reads identify the original bottom port
+inside the actual fixed-top angular law. C reversal flips velocities and
+clock, but not positions: the original gap is the normal displacement
+with radius rho, not abs(epsilon)+rho. Its interval [a,b] becomes [-b,-a]
+of equal volume. Flux is bounded by 2R only on Q's support. The native
+normal slice and signed-time dyadic estimate give explicit finite K,
+then unscaled source L1 and signed K.toReal control at EVERY fixed tuple.
+There is no supplied fixed-speed bound, source law or integrability.
+
+C1513 projects original strict D to its closed real-width tau interval
+and retains every original position/velocity box. With S the actual
+sphere mass and c_d the native unit-ball constant, its coefficient is
+Knormal=S*(4*c_d+2^(d+1)*(4*(1+1/log2)+tau)).
+The threshold epsilon<=exp(-max(1,Knormal)) absorbs one logarithm.
+C1514 uses the SAME sharp-D continuous-compact input's OWN ambient norm,
+not an ambient-AE restriction on the singular source. It derives
+every-fixed source L1, globally measurable normalized output and native
+essential bound with gain epsilon^upsilon*L^((d+1)*max(0,Cv)+2),
+where L=abs(log epsilon). Norm zero needs no division.
+
+C1517 treats the distinct literal C cross position pair TOP0/BOTTOM1.
+Here d>=2 and h=abs(epsilon)+rho<=2r are retained. The perpendicular
+velocity slice has exact linearized factor (2R)*2^(2d-3), obtained
+using h/abs(time)<=2 outside the near-zero region. The signed-time
+estimate keeps the entire original interval, including negative clocks,
+and derives finite K and source L1. C1518 retains original D/all boxes
+and the coefficient
+Kperp=S*(4*c_d+2^(2d-1)*(8*(1+1/log2)+2*tau)).
+At epsilon<=exp(-max(1,Kperp)), it gives the same coefficient-one
+logarithmic exponent. C1519 derives the corresponding sharp-input
+own-norm and native-output bounds without additional numerical B.
+
+All these log/norm consumers retain free 0<upsilon<1/2, full real Cx/Cv
+including negative Cv, and thresholds depending only on d and fixed tau.
+The real max(0,Cv) in their established bound is explicit, not replaced
+by a nonnegative-exponent premise.
+
+C1520 consumes the existing literal original velocity-event norm theorem.
+Its support gives EVERYWHERE event.indicator(sharpQ)=sharpQ, for the
+C distinct-incident-edge event or the O event with both unordered serial
+pairs excluded. Thus the actual output and L1 conclusions become
+unselected without changing the SAME sharp input's OWN ambient norm.
+C keeps d>=2, thresholdCoefficient(d,tau), P=max(1,d*Cv+1,2*Cv+1) and
+gain epsilon^upsilon*L^(P+1); O keeps d>0, threshold max(1,tau*S*c_d)
+and its stronger gain epsilon^upsilon*L. The witness pair may vary
+with the original state; no global pair choice is assumed.
+
+C1521 starts from simultaneous original contact support on EACH genuine
+retained-fixed-top kernel. Actual position algebra gives C second serial
+TOP1/BOTTOM1=TOP0/BOTTOM0 and second cross TOP1/BOTTOM0=TOP0/BOTTOM1
+in norm. O's two legal cross gaps and bottom gap equal its top gap.
+No C bottom-pair/top-pair POSITION equality is inferred from a velocity
+identity; that position equality is generally false. These equalities
+need no singleton/top-shape, dimension positivity, finite mass or test.
+
+The cohort does not prove a full position-pair union, weighted position
+union, arbitrary Borel own-norm trace, every-fixed physical profile
+convergence, unrestricted Delta identity, all alternatives of (9.14),
+full Proposition9.2/Section6 or external algorithmic closure.
+C1522--C1524 and all other future drafts are excluded.
+
+8 new modules / 1835 production lines / 12 public /
+3 private; 18 intended paths, with NO old-source edits.
+Counts: 4777 imports / 31875 blueprint / 29723 audit.
+[C740 source map](ACTUAL_FIXED_TOP_POSITION_PAIR_GAINS_C740.md) records exact source and receipt hashes.
+
+Production53708 completed actual0: build125.363s/all10 actual-path
+strict242.578s with exact trust0/warningsAsError/autoImplicitfalse flags.
+Eight source logs plus umbrella are empty; all29723 unique audits are
+standard-only. Twelve public theorems occur once; three private helpers
+stay excluded. ROOT and independent exact receipt QA PASS.
+Strict-results SHA256 9ae77e5f11144e0a838b364471c03896ec72e936d8a12a06e9947cc4fe059037.
+Only five evidence documents change. All eight sources, fifteen full
+headers, empty contexts, exact C1514/C1519/C1520 local attributes and
+historical freezes remain fixed; no EOF relocation occurs.
+Actual C fixed-TOP0 serial and cross POSITION source estimates derive
+L1 with exact normal/perpendicular constants and signed-time windows.
+Original D gives real width tau; the complete real logarithmic exponent,
+free upsilon, negative Cv and original phase boxes remain unchanged.
+Continuous compact sharp-D inputs use their SAME all-point own ambient
+norm to control every-fixed source integrals and measurable native output.
+C1520 removes the velocity-event indicator by an EVERYWHERE support
+identity, retaining distinct C and legal-O thresholds and logarithms.
+C1521 uses actual contact to derive position-pair equalities at every
+fixed top, with arbitrary atom counts/dimensions. No C bottom/top
+position equality or forbidden O serial pair is asserted.
+No singular ambient-AE trace, supplied L1/source law, all-pair position
+union, O position estimate, physical operation/Delta identification,
+every-fixed profile, whole P9.2/Section6 or external closure is added.
+C1522--C1524 are excluded. Unchanged full and final QA remain required;
+no completed C740 full gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C739: Actual fixed-top velocity event and sharp-profile pairing
 
 C738 actually pushed 9e34e0cb8d1061d3b69b6c85a19c6045eed5eff3, tree 89fac14148a2ec13eae27ac9ed704f2ffdbafbe3.
