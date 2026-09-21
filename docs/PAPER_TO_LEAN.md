@@ -1,5 +1,111 @@
 # Paper-to-Lean crosswalk
 
+## C748: Original mixed-fixed O source, evaluation and own norm
+
+C747 actually pushed ca55356fd02a2513ed0ff8fcac6fa3e5d90c3d36, tree ddba15fd5829712e7db70fc0acea81b14308af53.
+Its production build completed actual0/40.68s and
+all6 actual-path strict checks completed actual0/75.14s.
+The unchanged full verification completed actual0/72.526s,
+with log SHA256 408288ed0bbfdc52b12ee48be9d921bd1d88c7c5c04951ee5109ccde1b4ed287.
+The actual pushed receipt is tmp/c747-finalization.json,
+SHA256 0f4df3b426c7d232236921a01ad08d640ebb9b5ab69ebad5c923c86e4c23c71c.
+These historical C747 results are not C748 production evidence.
+
+C748 proves the ORIGINAL mixed TOP0/BOTTOM1 O source and its exact
+coefficient-one evaluation and sharp-own-norm bounds. These are not
+retagged all-bottom coordinates, a hypothetical conditional source,
+or an ambient-AE restriction to a singular measure.
+
+C1571 first proves that the original mixed labels are distinct and
+constructs their native ALL-fixed measurable chart. Its pushforward
+is ordinary ordered phase volume with scalar ONE, for every dimension,
+including zero. The actual scheduled O source copies TOP0 from BOTTOM0.
+Using that source-AE identity and the existing one-atom joint formula
+gives an equality for arbitrary measurable nonnegative ALL-fixed/state
+tests, including zero or infinite lower integrals. This joint identity
+is established BEFORE the explicit mixed kernel is evaluated.
+
+C1572 counts the original atom-bearing four-edge source under the
+stated bottom and fixed shapes. The ORIGINAL associated epsilon factor
+is exactly one for every natural dimension and every real epsilon,
+including zero. No normalization constant is supplied as an assumption.
+
+C1573 defines mixedFixedKernel by comapping the existing raw atom
+kernel through the same original bottom seed and mixed chart.
+Its ALL-fixed/state joint formula follows from C1571. At strict
+incoming contact the O phase pair is unchanged and the original
+signed clock is retained; without strict contact this kernel is zero.
+These facts derive integrability for every measurable real Q at EVERY
+explicit mixed fixed tuple. An EVERYWHERE bound |Q|<=B gives the
+coefficient-one pointwise output bound, measurable output and native
+ALL-fixed essential bound, including the zero-bound case.
+
+C1574 starts from the genuine original whole two-mixed-fixed-port
+data. It derives the atom's O kind, a presentation with the original
+upper fixed edge in TOP0 and lower fixed edge in BOTTOM1, and the
+whole fixed-carrier shape. It does not discard isolated empty-edge
+components, derive the separate bottom_shape, or identify the entire
+molecule with a full one-atom graph.
+
+C1575 takes the SAME real continuous compact original Q and cuts it
+by its literal original strict-time domain D. The existing sharp
+ambient-norm theorem bounds this SAME sharp test at EVERY point by
+its OWN raw ambient essential norm. C1573 then yields measurable
+normalized output, EVERY-fixed source integrability and pointwise
+control, and a coefficient-one essential bound on native ALL-fixed
+volume. Norm zero is included. No numerical B, source-L1, support,
+finite-mass or ambient-AE singular-trace premise is added.
+
+The explicit original bottom_shape remains in the source, evaluation
+and norm statements; C1574 supplies only its claimed fixed-port data.
+All original fixed labels, native measures, associated factor and
+signed clocks are preserved. The unrestricted real epsilon and
+dimension assertions concern this regular mixed source, not a new
+physical Delta or grazing-contact interpretation.
+
+No independent conditional uniqueness, arbitrary Borel profile
+convergence, full mixed-fixed cutting algorithm, complete physical
+operation-integral identification, full Proposition9.1/Section6 or
+external algorithm closure is asserted. Only C1571--C1575 are new;
+C1576 and all later sources are excluded.
+
+5 new modules / 823 production lines / 16 public /
+2 private; 15 intended paths, with NO old-source edits.
+Counts: 4831 imports / 31950 blueprint / 29798 audit.
+[C748 source map](ACTUAL_MIXED_FIXED_SOURCE_EVALUATION_C748.md) records exact source and receipt hashes.
+
+Production29358 completed actual0: build54.854s/all7 actual-path
+strict84.437s with exact trust0/warningsAsError/autoImplicitfalse flags.
+Five source logs plus umbrella are empty; all29798 unique audit identities
+are standard-only. Sixteen publics (two definitions/fourteen theorems)
+occur once; the private definition and theorem stay excluded.
+ROOT and independent completed-receipt QA PASS.
+Strict-results SHA256 a1815979c695fe1c26c11ba3b6d44d27bb41541df862fe028c04d5a7fa26c6c9.
+Only five evidence documents change. All eighteen full named headers,
+complete multiline shared contexts/notations/include hO, local priority2000
+in C1571/C1573/C1575, exact source hashes, registries and historical freezes
+remain fixed. No old proof/qualifier change, relocation or EOF trim occurs.
+The actual original TOP0/BOTTOM1 O native chart and joint identity precede
+the explicit raw-kernel comap evaluation. Original normalization is ONE
+in every dimension and at every real epsilon. Strict contact gives SAME
+test evaluation at unchanged O phases and signed clock; no contact gives
+zero. Every measurable real test has EVERY-fixed source integrability.
+C1574 derives original O presentation and fixed shape, NOT bottom_shape.
+C1575's SAME continuous-compact original Q cut by strict D has its own
+raw ambient norm as an EVERY-point bound, yielding measurable output and
+coefficient-one native ALL-fixed norm control, including norm zero.
+Explicit bottom_shape and original carrier scope remain; isolated empty
+components are not discarded. No source-L1/finite-mass/ambient-AE trace
+premise, physical Delta/grazing identification, conditional uniqueness,
+arbitrary Borel profile convergence, whole P9.1/Section6 or external closure
+is asserted. C1576 onward are excluded. Current individual scratch rows
+do not certify historical failed batches.
+Unchanged full and final QA remain required; no completed C748 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C747: Actual weighted position sharp-profile pairings
 
 C746 actually pushed 6c9ba2c6b5b43e49c68d1f2c40e4fbfe8e46f29b, tree 2f7121806be9ce1299d820d8e7d668f67b787eed.
