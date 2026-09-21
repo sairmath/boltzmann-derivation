@@ -1,5 +1,105 @@
 # Statement review and freeze ledger
 
+## C746: Actual full composite weak event and sharp-input norm
+
+C745 actually pushed 85eaeadb571a996f437e6ff54bdd3c05dbf207b2, tree 4f5c5af0aafa04bac451e4583117decc2ff2399e.
+Its production build completed actual0/132.509s and
+all12 actual-path strict checks completed actual0/269.199s.
+The unchanged full verification completed actual0/132.49s,
+with log SHA256 dbea550e6b7238ae55137e9e59c00e73b0113f1c0455fe450b3be57e21b59a7f.
+The actual pushed receipt is tmp/c745-finalization.json,
+SHA256 5b040673edab4023687b6bf52858b687ff5ad281b6a7c83e9dade3a3c69104b0.
+These historical C745 results are not C746 production evidence.
+
+C746 treats the actual FULL-associated one-atom source of locked
+P9.2(2)/(9.16)--(9.17), not a retained fixed-top source. The actual
+full-star edge equivalence, original associated variables, hfull/hpath,
+genuine schedule/presentations, one atom and bottom_shape remain.
+The SAME supplied distinct Fin4 indices i,j are fixed before the test.
+For O, both unordered serial pairs {0,2} and {1,3} remain excluded.
+The external center xStar is arbitrary; the external reader is edge i.
+There is NO time-near alternative and no all-pairs existential.
+
+C1565 accepts measurable signed Q with a pointwise numerical B.
+Where Q is nonzero, original strict D and all original phase boxes
+hold, together with the literal THREE-way alternative: position i/j
+proximity, OR position i near xStar, OR velocity i/j proximity.
+The branch may depend on the input. Three nonnegative abs-Q cuts first
+have actual source L1 by existing full indexed providers. Their finite
+sum dominates abs Q, giving original Q source L1 BEFORE the signed
+bound. No disjointness or single globally valid branch is required.
+
+Let S and c be the real native sphere mass and unit-ball volume.
+Kv=max(tau*S*c^3,2^(d+1)*tau*S*c^2),
+Kp=ActualFullIndexedPositionPairLogGain.uniformPositionPairLogConstant(d,tau),
+and Ke=2*tau*S*c^3. The threshold epsilon<=exp(-max(3,max(Kv,max(Kp,Ke))))
+depends only on d and tau, before free upsilon, Cx/Cv, centers and Q.
+It dominates all three existing thresholds and ensures |log epsilon|>=3.
+For L=|log epsilon|, define
+Pv=max(d*(Cx+Cv),max(d*(Cx+2*Cv),d*Cx+(d+2)*Cv))+1,
+Pp=d*(Cx+Cv)+(d+1)*max(0,Cv)+2, Pe=(2*d+1)*Cv+1,
+and P=max(Pv,max(Pp,Pe)). The coefficient-one bound is
+(epsilon^(d-1))^(-1)*(epsilon^upsilon*B)*L^(P+1).
+The SINGLE inverse epsilon prefactor is unchanged. Complete REAL
+exponents, including negative Cx/Cv, are compared using L>=1;
+three<=L absorbs the finite sum with one additional power.
+Both kinds, d>=2, fixed positive tau and free 0<upsilon<1/2 remain.
+
+C1566 uses continuous compact base Q cut by the literal original
+strict D. Phase boxes and the same three-way support are required
+only where base Q is nonzero INSIDE D, not outside D.
+OriginalSharpAssociatedAmbientNorm proves MemLp and an EVERYPOINT
+bound by the OWN associated ambient infinity norm of SAME sharpQ.
+Applying C1565 derives sharp-source L1 and the identical normalized
+signed bound with B replaced by lpNorm sharpQ. The norm-zero case
+uses this pointwise theorem without division or a singular AE trace.
+The norm is not that of a branch-selected or differently weighted test.
+
+No source law, finite source mass, input L1, angular/readback premise,
+arbitrary measurable own-norm trace, unrestricted Delta/physical
+operation identification, full Proposition9.2/Section6 or external
+algorithm closure is assumed or claimed. This own-norm endpoint is
+for the continuous-compact sharp subclass. Only C1565/C1566 are new;
+C1567 and all later sources are excluded.
+
+2 new modules / 417 production lines / 2 public /
+1 private; 12 intended paths, with NO old-source edits.
+Counts: 4822 imports / 31927 blueprint / 29775 audit.
+[C746 source map](ACTUAL_FULL_COMPOSITE_SHARP_NORMS_C746.md) records exact source and receipt hashes.
+
+Production41501 completed actual0: build67.077s/all4 actual-path
+strict104.247s with exact trust0/warningsAsError/autoImplicitfalse flags.
+Two source logs plus umbrella are empty; all29775 unique audits are
+standard-only. Two public theorems occur once; the private Fin3 helper
+stays excluded. ROOT and independent completed-receipt QA PASS.
+Strict-results SHA256 b68b6d687df0e94be72b6d8fdd0b4cedfae3760247de2c82855d21b2f0a8c45e.
+Only five evidence documents change. Exact source bodies, three full
+headers, empty contexts, C1566-only priority900 attribute, registries
+and historical freezes remain; no old-source or EOF change.
+C1565 proves the literal FULL-source (9.16) three-way alternative for
+SAME supplied legal i,j and arbitrary xStar, not an all-pairs/time event.
+O excludes both unordered serial index pairs. Three positive abs-Q
+branches have source L1 before finite domination derives SAME Q L1.
+The dimension/tau max3 threshold dominates all existing branch bounds.
+The complete real Pv/Pp/Pe maximum plus one log absorbs three and
+preserves negative Cx/Cv and exactly ONE inverse epsilon^(d-1) factor.
+C1566 uses SAME continuous-compact original test cut by strict D,
+requiring support only on nonzero base Q inside D. Its OWN associated
+ambient infinity norm bounds EVERY input, including the zero-norm case,
+and yields MemLp, actual source L1 and the same normalized signed bound.
+Original source/full-star readers/labels/hfull/hpath/one/bottom_shape,
+all phase boxes, free upsilon and real powers remain. No numerical B
+or source-L1 premise is added to the own-norm consumer.
+No arbitrary Borel norm trace, singular ambient-AE restriction,
+selected/weighted-input norm, source law/finite mass assumption,
+unrestricted Delta/physical identity, whole P9.2/Section6 or external
+closure is claimed. Only C1565/C1566 are new; later drafts are excluded.
+Unchanged full and final QA remain required; no completed C746 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C745: Actual fixed-top composite, fiber-parameter and weighted norms
 
 C744 actually pushed b370639366fbb3966bdeeaf65c0cb3c36f8df35f, tree 6f9cb1698f19924edd22648c7a054648a1f73b49.

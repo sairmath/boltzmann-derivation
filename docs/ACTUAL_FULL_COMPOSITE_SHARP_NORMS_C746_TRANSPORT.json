@@ -1,0 +1,135 @@
+{
+  "base": "85eaeadb571a996f437e6ff54bdd3c05dbf207b2",
+  "branch": "proof/actual-full-composite-sharp-norms-c746",
+  "base_finalization": "tmp/c745-finalization.json",
+  "base_finalization_sha256": "5b040673edab4023687b6bf52858b687ff5ad281b6a7c83e9dade3a3c69104b0",
+  "inventory": {
+    "modules": 2,
+    "publics": 2,
+    "privates": 1,
+    "lines": 417,
+    "intended_paths": 12,
+    "imports": 4822,
+    "blueprint": 31927,
+    "audit": 29775
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1565ActualFullCompositeWeakEventGain.lean",
+      "target": "Boltzmann/Estimates/ActualFullCompositeWeakEventGain.lean",
+      "source_sha256": "9644fcd7a6bc6b82ea02a15f82ba3d2adc3908f26ab9625a157432cbb7159669",
+      "sha256": "e33fea5d1b69f403d35cef4e7a073cdfbbca708b24ef7a5362e9edd4d2f8ced0",
+      "lines": 273,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullCompositeWeakEventGain.integrable_and_abs_associatedIntegral_le_composite_weak_event_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFullCompositeWeakEventGain.integrable_cover_and_abs_scaled_integral_le"
+        ]
+      },
+      "signature_sha256": [
+        "78adc52bf079fe7b6724a168a10f180e895a8ca275bb9574a519911a6651146b"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFullCompositeWeakEventGain.integrable_and_abs_associatedIntegral_le_composite_weak_event_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "78adc52bf079fe7b6724a168a10f180e895a8ca275bb9574a519911a6651146b"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFullCompositeWeakEventGain.integrable_cover_and_abs_scaled_integral_le",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "32652e8600fc59b7b6fe5a91d5c4ca3f98d76679e620d0fec9df3479056693d0"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1565ActualFullCompositeWeakEventGain.lean",
+        "source_sha256": "9644fcd7a6bc6b82ea02a15f82ba3d2adc3908f26ab9625a157432cbb7159669",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1565ActualFullCompositeWeakEventGain.olean",
+          "tmp/C1565ActualFullCompositeWeakEventGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.22,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c767-actual-full-composite-weak-event-strict/results.json",
+        "receipt_sha256": "54048955256f984f728e715040d7de8062382c9ca49610da8317702a54e56b50",
+        "log_path": "tmp/c767-actual-full-composite-weak-event-strict/C1565ActualFullCompositeWeakEventGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1566ActualFullCompositeSharpAmbientNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFullCompositeSharpAmbientNormGain.lean",
+      "source_sha256": "afedcba475cdf344b715a732e44dda20c6d7f987c426195cb56ff09c8e3554b4",
+      "sha256": "4a13e7fe5f7104134dd6529794620a80e36741966468d38998a88d7853091d59",
+      "lines": 144,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFullCompositeSharpAmbientNormGain.memLp_integrable_and_abs_associatedIntegral_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "e2164c71a668c0a54e8132c5d9c1ebbef41ea6b18e2603cb7c70dacc0eb994a8"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFullCompositeSharpAmbientNormGain.memLp_integrable_and_abs_associatedIntegral_le",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "e2164c71a668c0a54e8132c5d9c1ebbef41ea6b18e2603cb7c70dacc0eb994a8"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1566ActualFullCompositeSharpAmbientNormGain.lean",
+        "source_sha256": "afedcba475cdf344b715a732e44dda20c6d7f987c426195cb56ff09c8e3554b4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1566ActualFullCompositeSharpAmbientNormGain.olean",
+          "tmp/C1566ActualFullCompositeSharpAmbientNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.063,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c768-actual-full-composite-sharp-norm-strict/results.json",
+        "receipt_sha256": "8c6b4cb675ec8b7ebf4597a8a3fc3283a062323f157c505c45fcfbe58c2cdf51",
+        "log_path": "tmp/c768-actual-full-composite-sharp-norm-strict/C1566ActualFullCompositeSharpAmbientNormGain.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualFullCompositeWeakEventGain.integrable_and_abs_associatedIntegral_le_composite_weak_event_log",
+    "Boltzmann.Molecule.ActualFullCompositeSharpAmbientNormGain.memLp_integrable_and_abs_associatedIntegral_le"
+  ],
+  "transform": "Two exact import/status-only promotions preserve two public and one private complete theorem headers, frozen whole-source hashes, empty contexts, and priority900 Fintype.ofFinite only in C1566. Each namespace retains its single final LF; no trimming or relocation occurs. C1565 proves the actual full-source THREE-way (9.16) alternative for the SAME supplied legal Fin4 pair i,j and arbitrary external center: position-pair proximity OR external proximity of edge i OR velocity-pair proximity. There is NO time alternative or all-pairs existential. Three nonnegative abs-Q restrictions derive original source L1 before finite domination of the SAME signed integral. The dimension/tau-only max3 threshold dominates all branch thresholds, and the complete REAL maximum Pv/Pp/Pe plus one log absorbs three, preserving negative Cx/Cv. The actual full-associated source, hfull/hpath, one atom, bottom shape, original strict D/all-edge boxes, free 0<upsilon<1/2 and the SINGLE inverse epsilon^(d-1) prefactor remain. O excludes both unordered serial index pairs. C1566 cuts continuous compact base Q by literal strict D and uses the SAME sharp input OWN associated ambient infinity norm at EVERY input, including norm zero without division. Support is required only for nonzero base Q INSIDE D, not globally outside D. This derives actual sharp-source L1 and the identical normalized signed bound without numerical B. No new source identity, supplied L1/finite-mass premise, ambient-AE singular trace, arbitrary Borel own-norm theorem, unrestricted Delta/physical-operation identity, complete P9.2/Section6 or external algorithm closure is claimed. Only C1565/C1566 are new; C1567 onward are excluded."
+}
