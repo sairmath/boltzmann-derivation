@@ -1,5 +1,128 @@
 # CC handoff: Boltzmann formalization
 
+## C745: Actual fixed-top composite, fiber-parameter and weighted norms
+
+C744 actually pushed b370639366fbb3966bdeeaf65c0cb3c36f8df35f, tree 6f9cb1698f19924edd22648c7a054648a1f73b49.
+Its production build completed actual0/127.855s and
+all12 actual-path strict checks completed actual0/265.932s.
+The unchanged full verification completed actual0/132.584s,
+with log SHA256 72eb6cc2668e925b18da9ccaa7c081bb8fe683129800b62aed817a7fbe1e1bf2.
+The actual pushed receipt is tmp/c744-finalization.json,
+SHA256 c94d9ba5b771a3a2a1b7c609ac4c05933cf8dceee739c6599e1f2589f8d1022a.
+These historical C744 results are not C745 production evidence.
+
+C745 keeps the actual retained-fixed-TOP0 source, original edge labels,
+signed clocks, native measures and associated epsilon normalization.
+One-atom, genuine schedule, top_shape/fixed_shape and C/O kind hypotheses
+remain. Original strict D and all phase boxes, free real 0<upsilon<1/2
+and arbitrary real Cx/Cv, including negative Cv, are unchanged.
+Thresholds depend only on dimension and fixed tau, not on the fixed
+tuple, external parameters, test or support exponents.
+
+C1551 proves the literal C FOUR-alternative event in dimension d>=2:
+signed time near tstar; the original distinct-incident-edge velocity
+event; an original incident edge OTHER THAN TOP0 near an arbitrary
+external center; or the original distinct-incident-edge position event.
+C1556 proves its O counterpart in positive dimension. BOTH velocity
+and position pairs obey legalPair, excluding both unordered serial
+pairs. Its external edge excludes TOP0 AND BOTTOM0. Neither theorem
+relabels a bottom-source event or assumes source covariance.
+
+Four nonnegative abs-Q restrictions first yield source L1. Their finite
+sum then dominates the signed union integral. The existing
+ActualCompositeWeakEventGain.thresholdCoefficient (max11) and
+ActualOCompositeWeakEventGain.thresholdCoefficient (max10) dominate
+all respective branch thresholds and absorb four by an extra log.
+For L=|log epsilon|, put Pt=(d+1)*Cv+1,
+Pv=max(1,max(d*Cv+1,2*Cv+1))+1 and Px=(d+1)*max(0,Cv)+3.
+The C gain is epsilon^upsilon*B*L^(max(Pt,max(Pv,Px))+1).
+The O exponent is max((d+1)*Cv+1,max(1,(d+1)*max(0,Cv)+2))+1.
+The time and velocity exponents retain their full REAL values; Cv
+is not silently replaced by max(0,Cv) outside the stated position term.
+
+C1557/C1558 use the SAME continuous compact base Q cut by strict D.
+The existing sharp-norm theorem bounds EVERY raw point by the OWN
+ambient infinity norm of UNSELECTED sharpQ. They derive selected-source
+L1 at EVERY fixed TOP0, globally measurable normalized output and its
+native fixed-top essential bound. The norm-zero case uses no division.
+C1559/C1560 assume literal composite-event support only where Q is
+nonzero INSIDE D. They prove event.indicator(sharpQ)=sharpQ EVERYWHERE,
+removing selection from source L1/output while preserving the SAME
+sharp-input norm, threshold, exponent and exact legal exclusions.
+No global requirement that Q vanish outside D is imposed.
+
+C1561/C1564 allow arbitrary time-center and position-center FUNCTIONS
+of the original fixedTopReader. They need no measurability of either
+function. On each retained source, genuine source-AE readback freezes
+both parameters at the supplied fixed tuple; applying the constant-event
+indicator to sharpQ leaves sharpQ SOURCE-AE. Integrability and integral equality
+transfer to globally measurable sharpQ. This is actual-source AE,
+not ambient-AE transfer onto a singular source or an assumed source law.
+
+C1562/C1563 derive own-norm bounds for literal (9.20) external-position
+weights. An ORIGINAL incident edge is chosen before Q: C excludes
+TOP0, O excludes TOP0 AND BOTTOM0. The center is an arbitrary constant.
+W equals one on CLOSED near and epsilon^upsilon on its complement.
+No near-support premise is imposed on Q; the norm is that of the SAME
+UNWEIGHTED sharp input, not W*sharpQ. Every-fixed source L1, global
+output measurability and native essential bounds follow from the
+actual weighted providers. Writing Knear=max(Knormal,max(Kperp,Kfull))
+for their exact native tube coefficients and Kbase=2*tau*S*c_d, the C
+threshold is exp(-max(3,max(Knear,Kbase))); O uses
+exp(-max(2,max(Kfull,Kbase))). The corresponding real log exponents are
+max((d+1)*max(0,Cv)+3,(d+1)*Cv+1)+1 and
+max((d+1)*max(0,Cv)+2,(d+1)*Cv+1)+1. The far exponent is not truncated.
+
+No finite-total-source or input-L1 premise is assumed. No general
+arbitrary-Borel own-norm trace, weighted-input norm, every-fixed
+profile/physical-operation identity, unrestricted Delta, whole
+P9.2/Section6 or external algorithm closure is supplied. Only the ten listed
+modules are new; fully free source drafts C1565 and later are excluded.
+
+10 new modules / 2040 production lines / 10 public /
+2 private; 20 intended paths, with NO old-source edits.
+Counts: 4820 imports / 31925 blueprint / 29773 audit.
+[C745 source map](ACTUAL_FIXED_TOP_COMPOSITE_FIBER_NORMS_C745.md) records exact source and receipt hashes.
+
+Production37518 completed actual0: build132.509s/all12 actual-path
+strict269.199s with exact trust0/warningsAsError/autoImplicitfalse flags.
+Ten source logs plus umbrella are empty; all29773 unique audits are
+standard-only. Ten public theorems occur once; two private Fin4 cover
+helpers stay excluded. ROOT and independent completed-receipt QA PASS.
+Strict-results SHA256 0e523f95b52a3e661f2227752943a5cdea93160326a6192bbd74630b3cb2f73a.
+Only five evidence documents change. Ten source bodies, twelve full
+headers, empty contexts, exact C1557--C1564 local priority900 attributes,
+registries and historical freezes stay fixed; no old-source or EOF edit.
+C1551/C1556 treat the SAME actual fixed-TOP0 C/O four-alternative event.
+Positive abs-Q branch L1 precedes signed finite domination. C distinct
+original pairs/TOP0 exclusion and O both unordered serial-pair
+exclusions/TOP0 AND BOTTOM0 external exclusions remain literal.
+C d>=2/max11 and O d>0/max10 thresholds are unchanged. Full REAL
+time/velocity/position exponent maxima preserve negative Cv; the
+extra log absorbs four, without assuming disjointness or one witness.
+C1557/C1558 use SAME UNSELECTED continuous-compact strict-D sharpQ's
+EVERYPOINT own ambient norm, including zero, for every-fixed selected
+L1, measurable output and native essential bounds. C1559/C1560 remove
+selection EVERYWHERE from support inside D.
+C1561/C1564 freeze arbitrary, not necessarily measurable, clock and
+position parameter functions by the genuine EACH-fixed source reader
+identity. Cutoff equality is SOURCE-AE, never an ambient singular trace;
+the final globally measurable output integrates SAME sharpQ.
+C1562/C1563 keep the SAME UNWEIGHTED sharp-input norm for legal-edge
+external weights: one on CLOSED near, epsilon^upsilon on complement.
+No near-support premise is added; exact C/O thresholds and complete
+real near/far maxima remain.
+Original TOP0, source, labels, signed clocks, native masses and epsilon
+normalization remain. No supplied L1/source law, arbitrary Borel trace,
+selected/weighted-input own norm, every-fixed profile, unrestricted
+Delta/physical-operation identity, whole P9.2/Section6 or external
+closure is claimed. Only C1551/C1556--C1564 are new.
+Unchanged full and final QA remain required; no completed C745 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C744: Actual fixed-top external-position events and weights
 
 C743 actually pushed d30470f066e53fc9b99d3cb7a8052c86fd8a3c8d, tree d4005e4d6dc8f1957a96edddca7f6e2070f04e38.

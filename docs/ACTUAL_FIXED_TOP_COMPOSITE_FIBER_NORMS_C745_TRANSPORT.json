@@ -1,0 +1,573 @@
+{
+  "base": "b370639366fbb3966bdeeaf65c0cb3c36f8df35f",
+  "branch": "proof/actual-fixed-top-composite-fiber-norms-c745",
+  "base_finalization": "tmp/c744-finalization.json",
+  "base_finalization_sha256": "c94d9ba5b771a3a2a1b7c609ac4c05933cf8dceee739c6599e1f2589f8d1022a",
+  "inventory": {
+    "modules": 10,
+    "publics": 10,
+    "privates": 2,
+    "lines": 2040,
+    "intended_paths": 20,
+    "imports": 4820,
+    "blueprint": 31925,
+    "audit": 29773
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1551ActualFixedTopCCompositeWeakEventGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopCCompositeWeakEventGain.lean",
+      "source_sha256": "2f8e214d9049bd259e4ca6f281ab8c65288453d7ab69199c8717e7af560c7df3",
+      "sha256": "8684482bec701b767708aa50d13e9b731fd2c1456bfe7e412d701dc01980585a",
+      "lines": 318,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopCCompositeWeakEventGain.integrable_and_abs_normalizedIntegral_le_C_composite_event_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFixedTopCCompositeWeakEventGain.integrable_cover_and_abs_scaled_integral_le"
+        ]
+      },
+      "signature_sha256": [
+        "6d1cc6eae2de5e08b31bf86f0d7085025c29b6d728c93d54c79e17273b7de496"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopCCompositeWeakEventGain.integrable_and_abs_normalizedIntegral_le_C_composite_event_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "6d1cc6eae2de5e08b31bf86f0d7085025c29b6d728c93d54c79e17273b7de496"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopCCompositeWeakEventGain.integrable_cover_and_abs_scaled_integral_le",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "0973ea2fec240549db57455f38efd13a04e2702ef094741ba6a33917d791e6b9"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1551ActualFixedTopCCompositeWeakEventGain.lean",
+        "source_sha256": "2f8e214d9049bd259e4ca6f281ab8c65288453d7ab69199c8717e7af560c7df3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1551ActualFixedTopCCompositeWeakEventGain.olean",
+          "tmp/C1551ActualFixedTopCCompositeWeakEventGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.803,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-actual-fixed-top-external-composite-strict/results.json",
+        "receipt_sha256": "4df152beba71e5fa39d356b0118672ba20e1e81cc7025aee0c8295869831dee6",
+        "log_path": "tmp/c761-actual-fixed-top-external-composite-strict/C1551ActualFixedTopCCompositeWeakEventGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1556ActualFixedTopOCompositeWeakEventGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopOCompositeWeakEventGain.lean",
+      "source_sha256": "979515602d853be6bf74e3394fcdad32ab3ab3903fd1832bbaa82283caa852ef",
+      "sha256": "41c970d64ff368d1738fbbf2db0cc697544353f3d7176a837ed606b76845d476",
+      "lines": 334,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopOCompositeWeakEventGain.integrable_and_abs_normalizedIntegral_le_O_composite_event_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFixedTopOCompositeWeakEventGain.integrable_cover_and_abs_scaled_integral_le"
+        ]
+      },
+      "signature_sha256": [
+        "2eb66e30f55df4ecc4b8d030c2790e46e2f0901216a1947cd00ead0326b6dd3e"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopOCompositeWeakEventGain.integrable_and_abs_normalizedIntegral_le_O_composite_event_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "2eb66e30f55df4ecc4b8d030c2790e46e2f0901216a1947cd00ead0326b6dd3e"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopOCompositeWeakEventGain.integrable_cover_and_abs_scaled_integral_le",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "0973ea2fec240549db57455f38efd13a04e2702ef094741ba6a33917d791e6b9"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1556ActualFixedTopOCompositeWeakEventGain.lean",
+        "source_sha256": "979515602d853be6bf74e3394fcdad32ab3ab3903fd1832bbaa82283caa852ef",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1556ActualFixedTopOCompositeWeakEventGain.olean",
+          "tmp/C1556ActualFixedTopOCompositeWeakEventGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.749,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c762-actual-fixed-top-composite-supported-strict/results.json",
+        "receipt_sha256": "ea2b33ac0cd0cd4df20ead744cb8f5e099de17f7f70a19f67a19508146fe1dac",
+        "log_path": "tmp/c762-actual-fixed-top-composite-supported-strict/C1556ActualFixedTopOCompositeWeakEventGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1557ActualFixedTopCCompositeSharpAmbientNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopCCompositeSharpAmbientNormGain.lean",
+      "source_sha256": "47ef2c258d9d73adc554485e2b75642d7c25b3e9c5b9252611eb86654578b141",
+      "sha256": "ff1f62b6fa1d96b3f6f757daf4419ebe591eb7690d25f12e7de2d1f29e9756f2",
+      "lines": 192,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopCCompositeSharpAmbientNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "721cfcf5d5c9f41b244d35f7c71e6a198a9847bddb9059b0654e7abf8ca03742"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopCCompositeSharpAmbientNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "721cfcf5d5c9f41b244d35f7c71e6a198a9847bddb9059b0654e7abf8ca03742"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1557ActualFixedTopCCompositeSharpAmbientNormGain.lean",
+        "source_sha256": "47ef2c258d9d73adc554485e2b75642d7c25b3e9c5b9252611eb86654578b141",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1557ActualFixedTopCCompositeSharpAmbientNormGain.olean",
+          "tmp/C1557ActualFixedTopCCompositeSharpAmbientNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.863,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-actual-fixed-top-external-composite-strict/results.json",
+        "receipt_sha256": "4df152beba71e5fa39d356b0118672ba20e1e81cc7025aee0c8295869831dee6",
+        "log_path": "tmp/c761-actual-fixed-top-external-composite-strict/C1557ActualFixedTopCCompositeSharpAmbientNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1558ActualFixedTopOCompositeSharpAmbientNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopOCompositeSharpAmbientNormGain.lean",
+      "source_sha256": "4410f418118d0f1f8170e7d3e23c03cb215312d02790e693a4914a0f320fce4d",
+      "sha256": "3854d27bf511d337a8f0357ea189002990d33f12ac502659c73daac62869b1e2",
+      "lines": 216,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopOCompositeSharpAmbientNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "be5470b0a6477b51e175d761de7fb799ac3bb2522008b80b84b6d050699eeb73"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopOCompositeSharpAmbientNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "be5470b0a6477b51e175d761de7fb799ac3bb2522008b80b84b6d050699eeb73"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1558ActualFixedTopOCompositeSharpAmbientNormGain.lean",
+        "source_sha256": "4410f418118d0f1f8170e7d3e23c03cb215312d02790e693a4914a0f320fce4d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1558ActualFixedTopOCompositeSharpAmbientNormGain.olean",
+          "tmp/C1558ActualFixedTopOCompositeSharpAmbientNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.981,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-actual-fixed-top-O-composite-norm-strict/results.json",
+        "receipt_sha256": "e7bf7a51463ff68ae3763ccf73d251cd6629c35543e158d77ca976094cb6d50b",
+        "log_path": "tmp/c765-actual-fixed-top-O-composite-norm-strict/C1558ActualFixedTopOCompositeSharpAmbientNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1559ActualFixedTopSupportedCCompositeNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopSupportedCCompositeNormGain.lean",
+      "source_sha256": "fb845be91da1b936802e8905a874a4701fa6a80782817e120fe61e5a25d2527f",
+      "sha256": "035c30e19381a113e0fcc7448b1dbabd13388c30e5dc71e99a2662957939c875",
+      "lines": 127,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopSupportedCCompositeNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "aa9d6747435713497b785c146e2a4b52535e0179d6a492d5daf6b6f2c8569d04"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopSupportedCCompositeNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "aa9d6747435713497b785c146e2a4b52535e0179d6a492d5daf6b6f2c8569d04"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1559ActualFixedTopSupportedCCompositeNormGain.lean",
+        "source_sha256": "fb845be91da1b936802e8905a874a4701fa6a80782817e120fe61e5a25d2527f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1559ActualFixedTopSupportedCCompositeNormGain.olean",
+          "tmp/C1559ActualFixedTopSupportedCCompositeNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.073,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c762-actual-fixed-top-composite-supported-strict/results.json",
+        "receipt_sha256": "ea2b33ac0cd0cd4df20ead744cb8f5e099de17f7f70a19f67a19508146fe1dac",
+        "log_path": "tmp/c762-actual-fixed-top-composite-supported-strict/C1559ActualFixedTopSupportedCCompositeNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1560ActualFixedTopSupportedOCompositeNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopSupportedOCompositeNormGain.lean",
+      "source_sha256": "e831b27b254a72dd7955d33d286784388d7d3beb3e460365269b04783c8e136a",
+      "sha256": "ea196aeec74746f095dcd1e9b5675b36dab495d5b5da562ca696697e2412a119",
+      "lines": 138,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopSupportedOCompositeNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "f84da448414110f0c66fdaa2edf025fdfa8801438e9c431f35125d45ef1aa86b"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopSupportedOCompositeNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "f84da448414110f0c66fdaa2edf025fdfa8801438e9c431f35125d45ef1aa86b"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1560ActualFixedTopSupportedOCompositeNormGain.lean",
+        "source_sha256": "e831b27b254a72dd7955d33d286784388d7d3beb3e460365269b04783c8e136a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1560ActualFixedTopSupportedOCompositeNormGain.olean",
+          "tmp/C1560ActualFixedTopSupportedOCompositeNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.562,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-actual-fixed-top-O-composite-norm-strict/results.json",
+        "receipt_sha256": "e7bf7a51463ff68ae3763ccf73d251cd6629c35543e158d77ca976094cb6d50b",
+        "log_path": "tmp/c765-actual-fixed-top-O-composite-norm-strict/C1560ActualFixedTopSupportedOCompositeNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1561ActualFixedTopCCompositeFiberParameterNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopCCompositeFiberParameterNormGain.lean",
+      "source_sha256": "6e7159a8b4c85b994e1ff1abbd500a6f35f1c79d4ae4f22afee3de3eef0bcc7d",
+      "sha256": "b5debf6df4e0a254f4bcde3208020f9a450739728cb0cd6831ed68e4871551a6",
+      "lines": 187,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopCCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "687188e367d6582c87caacb42ff02d4e4089c47d08ca786ea324ab68decf8044"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopCCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "687188e367d6582c87caacb42ff02d4e4089c47d08ca786ea324ab68decf8044"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1561ActualFixedTopCCompositeFiberParameterNormGain.lean",
+        "source_sha256": "6e7159a8b4c85b994e1ff1abbd500a6f35f1c79d4ae4f22afee3de3eef0bcc7d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1561ActualFixedTopCCompositeFiberParameterNormGain.olean",
+          "tmp/C1561ActualFixedTopCCompositeFiberParameterNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.605,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c764-actual-fixed-top-composite-fiber-parameter-strict-retry1/results.json",
+        "receipt_sha256": "9706cbffed3675cb6c120480c88412e630805a5ba8deca2a7b7018e58b71af62",
+        "log_path": "tmp/c764-actual-fixed-top-composite-fiber-parameter-strict-retry1/C1561ActualFixedTopCCompositeFiberParameterNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1562ActualFixedTopCWeightedExternalPositionNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopCWeightedExternalPositionNormGain.lean",
+      "source_sha256": "c03389b7b70e99a1337728d0abac46e0c1ee7d982ab6a81c5ecd2cac5a94aee3",
+      "sha256": "4cf7c221632e52087f8812fa22535f611e41dd505d28ff139b0513509b00c77d",
+      "lines": 167,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopCWeightedExternalPositionNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "f223b1d501eb6384f5891a1268d9757bcae350e525f2058cae00d653452e795f"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopCWeightedExternalPositionNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "f223b1d501eb6384f5891a1268d9757bcae350e525f2058cae00d653452e795f"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1562ActualFixedTopCWeightedExternalPositionNormGain.lean",
+        "source_sha256": "c03389b7b70e99a1337728d0abac46e0c1ee7d982ab6a81c5ecd2cac5a94aee3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1562ActualFixedTopCWeightedExternalPositionNormGain.olean",
+          "tmp/C1562ActualFixedTopCWeightedExternalPositionNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.274,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c763-actual-fixed-top-weighted-external-norm-strict/results.json",
+        "receipt_sha256": "5f66e20561428af07cfc20763cbfdf566af43bc2b4deacae526286a5dbcf9669",
+        "log_path": "tmp/c763-actual-fixed-top-weighted-external-norm-strict/C1562ActualFixedTopCWeightedExternalPositionNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1563ActualFixedTopOWeightedExternalPositionNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopOWeightedExternalPositionNormGain.lean",
+      "source_sha256": "bd0b9afa14eadf5aab56a48b0194a5e3117e10709b29c6e5746a4d00730e23e0",
+      "sha256": "a46854ea4513448ae25b5b3ed842bfc7daf223a5b09c7a0d7629385ba83cb3d2",
+      "lines": 163,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopOWeightedExternalPositionNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "6739a2a803fe094da3f5d96ef9e90ac05d2af5f600b4e5829aba730c177c3ffe"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopOWeightedExternalPositionNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "6739a2a803fe094da3f5d96ef9e90ac05d2af5f600b4e5829aba730c177c3ffe"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1563ActualFixedTopOWeightedExternalPositionNormGain.lean",
+        "source_sha256": "bd0b9afa14eadf5aab56a48b0194a5e3117e10709b29c6e5746a4d00730e23e0",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1563ActualFixedTopOWeightedExternalPositionNormGain.olean",
+          "tmp/C1563ActualFixedTopOWeightedExternalPositionNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.277,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c763-actual-fixed-top-weighted-external-norm-strict/results.json",
+        "receipt_sha256": "5f66e20561428af07cfc20763cbfdf566af43bc2b4deacae526286a5dbcf9669",
+        "log_path": "tmp/c763-actual-fixed-top-weighted-external-norm-strict/C1563ActualFixedTopOWeightedExternalPositionNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1564ActualFixedTopOCompositeFiberParameterNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopOCompositeFiberParameterNormGain.lean",
+      "source_sha256": "fa98968c98dadd4f3181fb5c7a7d1f5cb34e4067458d1a2c547031d3cbb29214",
+      "sha256": "68acd8f24bf08a8ca7adf244c5db6f46f71783ed4a0259f4de9f3b0c50e5550f",
+      "lines": 198,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopOCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "17484cc8e643fd4ea00ec07d28ad951b6067415d10e933ead89652c8b8651107"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopOCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "17484cc8e643fd4ea00ec07d28ad951b6067415d10e933ead89652c8b8651107"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1564ActualFixedTopOCompositeFiberParameterNormGain.lean",
+        "source_sha256": "fa98968c98dadd4f3181fb5c7a7d1f5cb34e4067458d1a2c547031d3cbb29214",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1564ActualFixedTopOCompositeFiberParameterNormGain.olean",
+          "tmp/C1564ActualFixedTopOCompositeFiberParameterNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 26.735,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c766-actual-fixed-top-O-composite-fiber-parameter-strict/results.json",
+        "receipt_sha256": "9a80e32baf5acd883ffd198f719159279351b67482e37a407bcf79518fea786f",
+        "log_path": "tmp/c766-actual-fixed-top-O-composite-fiber-parameter-strict/C1564ActualFixedTopOCompositeFiberParameterNormGain.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualFixedTopCCompositeWeakEventGain.integrable_and_abs_normalizedIntegral_le_C_composite_event_log",
+    "Boltzmann.Molecule.ActualFixedTopOCompositeWeakEventGain.integrable_and_abs_normalizedIntegral_le_O_composite_event_log",
+    "Boltzmann.Molecule.ActualFixedTopCCompositeSharpAmbientNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopOCompositeSharpAmbientNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopSupportedCCompositeNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopSupportedOCompositeNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopCCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopCWeightedExternalPositionNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopOWeightedExternalPositionNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopOCompositeFiberParameterNormGain.measurable_output_and_ambient_norm_gain"
+  ],
+  "transform": "Ten exact import/status-only promotions preserve ten public and two private complete theorem headers, frozen whole-source hashes, empty contexts, and priority-900 Fintype.ofFinite only in C1557--C1564. Each namespace retains its single final LF; no trimming or relocation occurs. C1551/C1556 prove all four literal original fixed-TOP0 alternatives on the SAME actual retained source: signed time; original velocity pairs; non-TOP0 external position; original position pairs. O velocity and position use legalPair excluding both unordered serial pairs, and O external witnesses exclude TOP0 AND BOTTOM0. Four positive abs-Q restrictions derive L1 before finite union domination. The existing dimension/tau max11 C or max10 O threshold dominates all branch thresholds and absorbs four by one extra logarithm; complete REAL exponent maxima retain negative Cv. C1557/C1558 derive selected-source L1 at EVERY fixed tuple, globally measurable output and native fixed-top essential bounds using the SAME UNSELECTED continuous-compact strict-D input's own ambient norm, proved pointwise including norm zero. C1559/C1560 remove the event indicator EVERYWHERE under literal support only inside D, retaining that same sharp test. C1561/C1564 allow arbitrary, not necessarily measurable, time/position parameter functions of the original fixedTopReader; genuine per-fixed source readback freezes them SOURCE-AE, so final output still integrates globally measurable sharpQ. C1562/C1563 bound the literal external weighted output for an original legal edge chosen before Q: one on CLOSED near and epsilon^upsilon on its complement. The norm is the SAME UNWEIGHTED sharp input's norm, never the weighted norm. Original labels, signed clocks, actual sources, native normalization, free upsilon, boxes and exact C/O exclusions remain. No bottom-source covariance, ambient-AE singular trace, arbitrary Borel own-norm control, supplied input L1/finite mass/source law, every-fixed profile/physical-operation identity, unrestricted Delta, whole P9.2/Section6, fully free source or external algorithm closure is claimed. C1565 and later drafts are excluded."
+}
