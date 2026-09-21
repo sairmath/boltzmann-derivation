@@ -4452,6 +4452,8 @@ import Boltzmann.Molecule.NativeWeightedTerminalPositionGain
 import Boltzmann.Molecule.NonfullBorelIntegralSplitting
 import Boltzmann.Molecule.NonfullJointBoundedBorelIntegration
 import Boltzmann.Molecule.NonfullJointRadonCharacterization
+import Boltzmann.Molecule.NonfullNullFrontierProfileLimit
+import Boltzmann.Molecule.NonfullPhaseBoxProfileLimit
 import Boltzmann.Molecule.NonrootLabelPermutations
 import Boltzmann.Molecule.OCreationDeletedClusterGraph
 import Boltzmann.Molecule.OCreationDeletedClusters
@@ -4525,6 +4527,7 @@ import Boltzmann.Molecule.OriginalNonserialCCWindowFluxSupport
 import Boltzmann.Molecule.OriginalPaperBoxBorelIntegration
 import Boltzmann.Molecule.OriginalPaperBoxBorelSplitting
 import Boltzmann.Molecule.OriginalPaperSupportCompactness
+import Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity
 import Boltzmann.Molecule.OriginalSharpCompactExtension
 import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
 import Boltzmann.Molecule.OvSegment

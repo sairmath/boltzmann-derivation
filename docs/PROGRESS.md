@@ -1,5 +1,89 @@
 # Progress log
 
+## C723: Nonfull null-frontier and original phase-box profile limits
+
+C722 actually pushed 054afcefe2e762854d3bac5e0539e63ed4b97c73, tree 93c0b9bfa88369f12535b1ad0cc605ab0665af0d.
+Its production build completed actual0/71.025s and
+all5 actual-path strict checks completed actual0/127.137s.
+The unchanged full verification completed actual0/132.066s,
+with log SHA256 74819cab6f6adad1d03553b7a770f536446f1fba81172b37b7c7977fb595eff2.
+The actual pushed receipt is `tmp/c722-finalization.json`,
+SHA256 aac1222f3a32baa34955f7fe2487bddf642b6ba79d9055e2e21f0280c151b794.
+These historical C722 results are not C723 production evidence.
+
+C723 proves a specific discontinuous-test common-profile limit for the
+EXISTING nonfull scheduled regular JOINT source. Original star phases,
+signed atom clocks and ALL fixed-edge phases stay together in that
+carrier. Ordinary fixed-parameter volume occurs only on the approximating
+side; the limiting source is not replaced by independent volume.
+
+C1441 multiplies the SAME nonnegative continuous compact joint test Q
+by a measurable event indicator. The event's frontier is explicitly
+assumed null for that SAME actual joint source, not ambient volume.
+Continuous thickened indicators of the event and its complement give
+upper/lower cutoffs dominated by Q. Actual compact-test L1 supplies
+source dominated convergence and all required positive-scale L1.
+The two-sided cutoff squeeze preserves the original common real scale
+and the original nonnegative compact unit-mass profiles.
+
+C1442 removes that frontier premise for the literal finite intersection
+of all ORIGINAL edge position and velocity boxes. It uses the proved
+actual one-edge sphere nullity, finite frontier subadditivity, and the
+existing all-edge/time to star/time/ALL-fixed homeomorphism and actual
+pushforward law. Every original edge remains, including fixed and
+atom-free edges. No several-edge independence is assumed. Centers and
+the radius are explicit; any real radius and an empty edge carrier
+are allowed.
+
+C1443 proves measurability of those literal inverse-chart boxes from
+coordinate continuity, then applies C1441 with C1442's derived nullity.
+Its indicator is unchanged on both sides of the limit. Positive
+dimension and epsilon, a nonnegative continuous compact joint test,
+and nonnegative compact unit-mass profiles remain explicit; there is
+no separate measurable-event, boundary-nullity, integrability or
+finite-total-source premise for this phase-box consumer.
+
+These results do not assert profile convergence for arbitrary bounded
+Borel tests, relative-edge-gap cutoffs or the physical trajectory
+indicator. They do not transfer an ambient AE statement to a singular
+source, prove a native cut/composition operation, or supply an
+every-prescribed-fixed fiber formula. The C722 finite Borel source
+splitting identities remain unchanged. No unrestricted Delta, full
+P8.18/P9.3/P9.7/Section6 or external Sections3--5/12--15/newBFK claim
+follows. No pre-existing proof, visibility or historical freeze changes.
+
+3 new modules / 474 production lines / 4 public /
+1 private; 13 intended paths, with NO old-source edits.
+Counts: 4699 imports / 31742 blueprint / 29590 audit.
+[C723 source map](NONFULL_PHASE_BOX_PROFILE_C723.md) records exact source and receipt hashes.
+
+Production47655 completed actual0: build69.99s and all5 actual-path
+strict checks128.737s, with trust0/warningAsError/autoImplicitfalse flags.
+Three source logs plus umbrella are empty; all29590 audited declarations
+are unique and standard-only. Four new public registrations occur once;
+the one private finite-intersection helper stays excluded. Root and
+independent exact receipt QA PASS.
+Strict-results SHA256 680bca6e7186a685cce5c919481c234bc1003ffb6e09fd5938ba30fd979345bc.
+Only five evidence/resumption documents change; the three promoted
+sources, all five named headers, empty per-source shared contexts,
+registries, current freeze/transport and all old proofs remain unchanged.
+Actual source-null frontiers permit event indicators in the SAME
+nonnegative continuous compact joint profile limit. Original all-edge
+position/velocity boxes have derived null frontier and measurability
+using actual one-edge sphere nullity and the exact joint homeomorphism.
+The original common real scale, valid nonnegative compact unit-mass
+profiles, positive dimension/epsilon, every fixed label and signed clock
+remain. Radius positivity and finite total source are not assumed.
+No arbitrary Borel or relative-edge-gap profile limit, ambient-norm
+trace, native cut composition, every-fixed physical formula,
+unrestricted Delta or full P8.18/P9.3/Section6 claim is made.
+All later drafts remain excluded.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C723 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C722: Nonfull Borel and original paper-box splitting
 
 C721 actually pushed 3c0be4d7b26437604f61adb4421bb80c2c07100e, tree 97eb1a135f205d5857d9236f2d9ec47fac0d9fb7.

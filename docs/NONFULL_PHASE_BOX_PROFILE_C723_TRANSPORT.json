@@ -1,0 +1,186 @@
+{
+  "base": "054afcefe2e762854d3bac5e0539e63ed4b97c73",
+  "branch": "proof/nonfull-phase-box-profile-c723",
+  "base_finalization": "tmp/c722-finalization.json",
+  "base_finalization_sha256": "aac1222f3a32baa34955f7fe2487bddf642b6ba79d9055e2e21f0280c151b794",
+  "inventory": {
+    "modules": 3,
+    "publics": 4,
+    "privates": 1,
+    "lines": 474,
+    "intended_paths": 13,
+    "imports": 4699,
+    "blueprint": 31742,
+    "audit": 29590
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1441NonfullNullFrontierProfileLimit.lean",
+      "target": "Boltzmann/Molecule/NonfullNullFrontierProfileLimit.lean",
+      "source_sha256": "d031e136b255352292dcfba03d5cd077fd7c3695a842bcb9eb7d78163f073155",
+      "sha256": "ad43895fc04f2868f4a635a2bab06102f8ac66ddfe31e805092d87e571d22e2f",
+      "lines": 236,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NonfullNullFrontierProfileLimit.tendsto_nonnegative_compact_indicator_of_null_frontier"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "a72292ddf7561f94b1803e9128c5439eecd8e51b253b0f27f612199f830b68a3"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.NonfullNullFrontierProfileLimit.tendsto_nonnegative_compact_indicator_of_null_frontier",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "a72292ddf7561f94b1803e9128c5439eecd8e51b253b0f27f612199f830b68a3"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1441NonfullNullFrontierProfileLimit.lean",
+        "source_sha256": "d031e136b255352292dcfba03d5cd077fd7c3695a842bcb9eb7d78163f073155",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1441NonfullNullFrontierProfileLimit.olean",
+          "tmp/C1441NonfullNullFrontierProfileLimit.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.697,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c723-nonfull-null-frontier-profile-strict-retry1/results.json",
+        "receipt_sha256": "0b8f073ce91fdc11f48234af6200769a52d6805ae244d7163de823ccce6142b9",
+        "log_path": "tmp/c723-nonfull-null-frontier-profile-strict-retry1/C1441NonfullNullFrontierProfileLimit.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1442OriginalPhaseBoxFrontierNullity.lean",
+      "target": "Boltzmann/Molecule/OriginalPhaseBoxFrontierNullity.lean",
+      "source_sha256": "585732cd06562357d4420dd4bbbf6ef2835fdb54c86d84ebda4a93e35313c01f",
+      "sha256": "cac203569479015ee9ebd1a25b1dea163f74b809413fbd627e91a51501758fc0",
+      "lines": 134,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity.original_phase_box_frontier_eq_zero",
+          "Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity.nonfull_joint_original_phase_box_frontier_eq_zero"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity.finiteIntersection_frontier_null"
+        ]
+      },
+      "signature_sha256": [
+        "ee9fd698639a1c16adc1d256ebb2faafec2eb6c0f67b16498327070f71af60e5",
+        "b1925ea6bad64f47956c2a6803cbbd5a8149a88a30e4d4c0feebd87d8b95b814"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity.original_phase_box_frontier_eq_zero",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "ee9fd698639a1c16adc1d256ebb2faafec2eb6c0f67b16498327070f71af60e5"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity.nonfull_joint_original_phase_box_frontier_eq_zero",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "b1925ea6bad64f47956c2a6803cbbd5a8149a88a30e4d4c0feebd87d8b95b814"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity.finiteIntersection_frontier_null",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "024b1761c56e1bda6cde205d8c072660a96eda56c94a92fc80296c93f87577c9"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1442OriginalPhaseBoxFrontierNullity.lean",
+        "source_sha256": "585732cd06562357d4420dd4bbbf6ef2835fdb54c86d84ebda4a93e35313c01f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1442OriginalPhaseBoxFrontierNullity.olean",
+          "tmp/C1442OriginalPhaseBoxFrontierNullity.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.224,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c723-original-phase-box-frontier-strict-retry2/results.json",
+        "receipt_sha256": "97af264661a75f6bb3d980be4d444d027214cd0bfad9ab3b1bfe73ef7c5f8ee8",
+        "log_path": "tmp/c723-original-phase-box-frontier-strict-retry2/C1442OriginalPhaseBoxFrontierNullity.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1443NonfullPhaseBoxProfileLimit.lean",
+      "target": "Boltzmann/Molecule/NonfullPhaseBoxProfileLimit.lean",
+      "source_sha256": "3419f656c38804047f9a12ab5665eaa0c567f8536dbf83a98338ac0368cf2994",
+      "sha256": "e351f7babbf9a9130581548969fdb0c7be1dce1acf432f70fb8161f7cf96df5c",
+      "lines": 104,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NonfullPhaseBoxProfileLimit.tendsto_nonnegative_compact_original_phase_box"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "5ea1032a69319ba00ba34baa91ab186ead64936f9f459dda531e02a67f71049b"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.NonfullPhaseBoxProfileLimit.tendsto_nonnegative_compact_original_phase_box",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "5ea1032a69319ba00ba34baa91ab186ead64936f9f459dda531e02a67f71049b"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1443NonfullPhaseBoxProfileLimit.lean",
+        "source_sha256": "3419f656c38804047f9a12ab5665eaa0c567f8536dbf83a98338ac0368cf2994",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1443NonfullPhaseBoxProfileLimit.olean",
+          "tmp/C1443NonfullPhaseBoxProfileLimit.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.598,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c723-nonfull-phase-box-profile-strict/results.json",
+        "receipt_sha256": "1646999ef17977d88a8fa2ad9efc9ed77538c49b130271fc56f148b79247b3fb",
+        "log_path": "tmp/c723-nonfull-phase-box-profile-strict/C1443NonfullPhaseBoxProfileLimit.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.NonfullNullFrontierProfileLimit.tendsto_nonnegative_compact_indicator_of_null_frontier",
+    "Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity.original_phase_box_frontier_eq_zero",
+    "Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity.nonfull_joint_original_phase_box_frontier_eq_zero",
+    "Boltzmann.Molecule.NonfullPhaseBoxProfileLimit.tendsto_nonnegative_compact_original_phase_box"
+  ],
+  "transform": "Three exact import/status-only theorem promotions in Molecule, with four frozen named public headers and one frozen private header, no shared variable context, and current-hash successful own-label strict receipts. No pre-existing source, visibility or historical freeze changes; four public declarations are added once and finiteIntersection_frontier_null remains private and unregistered. C1441 proves the original nonnegative continuous compact joint common-profile limit after multiplying by a measurable event whose frontier is null for the SAME actual nonfull regular joint source. Its continuous upper/lower cutoffs, actual source domination and positive-scale L1 are derived internally, without finite-total source or profile-measurability assumptions. C1442 derives frontier nullity for the literal finite intersection of ALL original position/velocity boxes from actual one-edge sphere nullity, then transports it through the existing star/time/ALL-fixed homeomorphism and actual pushforward. C1443 derives box measurability and combines both providers, retaining arbitrary real radius, every original edge, all fixed labels, signed clocks, positive dimension/epsilon and the SAME compact test/profiles/common scale. No arbitrary Borel profile convergence, relative-edge-gap boundary nullity, ambient-essential-norm restriction, native cut-composition, every-fixed physical fiber, unrestricted Delta, full P8.18/P9.3/P9.7/Section6 or external Sections3--5/12--15/newBFK claim. Later drafts are excluded."
+}
