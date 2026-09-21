@@ -60,7 +60,7 @@ private theorem sigmaFinite_and_absolutelyContinuous_of_domination
   exact ⟨Measure.sigmaFinite_of_le (K • ν) bounded,
     Measure.absolutelyContinuous_of_le_smul unscaled⟩
 
-private theorem positive_weight_pairing
+theorem positive_weight_pairing
     {α β : Type*} [MeasurableSpace α] [MeasurableSpace β]
     (μ : Measure α) (ν : Measure β) [SigmaFinite ν]
     (reader : α → β) (hreader : Measurable reader)

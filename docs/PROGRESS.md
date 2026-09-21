@@ -1,5 +1,66 @@
 # Progress log
 
+## C712: Original component Case2 signed native boundary output
+
+C711 actually pushed fa3a8525ba7e1670c31f7e6d594a78a00f49f6b1, tree 290d297f1172f5108409ae99dd5fca80e14c40b8.
+Its production build completed actual0/229.784s and
+all7 actual-path strict checks completed actual0/150.678s.
+The unchanged full verification completed actual0/131.514s,
+with log SHA256 91cd318ef20a308cc23b78a8814178baa0ccd953e94c8db98168abdee8625336.
+The actual pushed receipt is `tmp/c711-finalization.json`,
+SHA256 47036c7b5107896e8bf8d91bf9a0861921481a8117d3e573f7aabd58d27896d6.
+These historical C711 results are not C712 production evidence.
+
+C712 starts from the SAME canonical complete component of a well-formed
+source, whose target is whole {33B}, all-C and seven-edge. Its intrinsic
+original port condition says that a fixed port is serial with a bond
+port at the same atom exactly when the fixed port is TOP. Genuine
+anchoring therefore forces bond slots parent-bottom0/child-top0, with
+original fixed ends parent-top0/child-bottom1. Exhaustive atoms, the
+unique bond, no-empty property and exact fixed carrier are derived.
+
+The actual Case2 signed RN endpoint is extended to exact pairing against
+every measurable native-L1 boundary test. Source-product and boundary-
+product integrability are conclusions, with no global Q-L1 or finite
+source-mass premise. The component consumer chooses its positive scale
+using only d>=2, n0 and tau, before epsilon and all component geometry.
+Its atoms, bond and presentations are chosen before every valid schedule,
+real upsilon in 0<upsilon<1/(6*d), real Cstar and measurable unit-bounded Q.
+Original velocity, strict-time-domain, clock-gap and distinct-incident-
+edge velocity-gap support remains unchanged, as do both signed clocks,
+the actual scheduled source, ALL-fixed reader and associated factor.
+
+The logarithmic gain is epsilon^upsilon times |log epsilon| raised to
+(((d-1:Nat):Real)+2)*Cstar+1. The signed RN representative is measurable
+and has the coefficient-one native essential L-infinity bound. This is
+the literal top-fixed-serial/bottom-fixed-nonserial Case2, not a reflected
+orientation or a new physical conditional-fiber identity. No arbitrary
+ambient-AE restriction, compact-profile claim, unrestricted Delta or full
+P9.3/P9.7/Section6 closure is supplied. Existing complete-component
+constructors and analytic measures are reused; external Sections3--5,
+12--15/newBFK/Fable work and protected MAIN remain untouched.
+
+3 new modules / 474 new production lines / 3 new public /
+0 new private, plus one exact visibility-only export in an existing module.
+4 touched modules / 794 touched lines; 4 new registrations,
+one pre-existing public retained; 14 intended paths. No old proof body changes.
+Counts: 4653 imports / 31679 blueprint / 29527 audit.
+[C712 source map](ORIGINAL_COMPONENT_CROSS_BOTTOM_OUTPUT_C712.md) records exact source and receipt hashes.
+
+Production23481 completed actual0: build172.06s and all6 actual-path
+strict checks148.2s, with trust0/warningAsError/autoImplicitfalse flags.
+Four source logs plus umbrella are empty; all29527 audited declarations are
+unique and standard-only. Root/independent exact receipt QA PASS.
+Strict-results SHA256 a2c7b000a1cddcd5b1d9dd042770da1f41dbaff7d891290cce256459ce6a185e.
+Only five evidence/resumption documents change. The three promoted sources,
+one exact visibility-only provider, four new registrations, preserved public
+name, current freeze/transport and historical proofs/freezes remain unchanged.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C712 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C711: Original component branch geometry and paper-box output
 
 C710 actually pushed 17a779afefdc45441e4272903222acb6a69e3dae, tree ce11d91535aa4989dbd6122200f1c2a210886afe.
