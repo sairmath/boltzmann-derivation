@@ -1,0 +1,356 @@
+{
+  "base": "9e34e0cb8d1061d3b69b6c85a19c6045eed5eff3",
+  "branch": "proof/actual-fixed-top-velocity-event-profile-c739",
+  "base_finalization": "tmp/c738-finalization.json",
+  "base_finalization_sha256": "225e0ddf5bf0154cec8144504ad15d49d5fc9741354c657c42b5aa1f914d4e9e",
+  "inventory": {
+    "modules": 5,
+    "publics": 8,
+    "privates": 6,
+    "lines": 1530,
+    "intended_paths": 15,
+    "imports": 4769,
+    "blueprint": 31863,
+    "audit": 29711
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1502ActualOneAtomFixedTopSharpProfilePairing.lean",
+      "target": "Boltzmann/Molecule/ActualOneAtomFixedTopSharpProfilePairing.lean",
+      "source_sha256": "67a9495714e2d543188b42e4a1bad71d5074f939a53f050b3d4f21396ab5c1b2",
+      "sha256": "948d013fdad52b5e33bcf3d436182c9589278a6fe8a93217fb1405c1707ef45c",
+      "lines": 244,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing.measurable_integrable_and_tendsto_sharp_profile_pairing"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing.nonfull_time_frontier_eq_zero"
+        ]
+      },
+      "signature_sha256": [
+        "e02bba979dbb00bfbee38deb5f4505f7dd0e718191704117797b8f1448811c2f"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing.measurable_integrable_and_tendsto_sharp_profile_pairing",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "e02bba979dbb00bfbee38deb5f4505f7dd0e718191704117797b8f1448811c2f"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing.nonfull_time_frontier_eq_zero",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "0babd5acb701cc7ed3ffe0d4b27306518485600fb99423e78af03175da8d3e43"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1502ActualOneAtomFixedTopSharpProfilePairing.lean",
+        "source_sha256": "67a9495714e2d543188b42e4a1bad71d5074f939a53f050b3d4f21396ab5c1b2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1502ActualOneAtomFixedTopSharpProfilePairing.olean",
+          "tmp/C1502ActualOneAtomFixedTopSharpProfilePairing.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.179,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c739-actual-one-atom-top-profile-pairing-strict/results.json",
+        "receipt_sha256": "dfa2a5fc7b4b439f2492eaf1d457a1a6421a64aab57c97cdc8525c9f46b2e425",
+        "log_path": "tmp/c739-actual-one-atom-top-profile-pairing-strict/C1502ActualOneAtomFixedTopSharpProfilePairing.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1510ActualFixedTopWeakVelocityEventGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopWeakVelocityEventGain.lean",
+      "source_sha256": "11d631d01c5ca0696e6e5268cd7ec59618fae2e4e1ab26a3096467f0fd9ea163",
+      "sha256": "b355b0a04c7e97e5e051938b1995263ce798d34196ca653051a1cc1b22be9234",
+      "lines": 435,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopWeakVelocityEventGain.integrable_and_abs_normalizedIntegral_le_C_weak_velocity_event_log",
+          "Boltzmann.Molecule.ActualFixedTopWeakVelocityEventGain.integrable_and_abs_normalizedIntegral_le_O_weak_velocity_event_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFixedTopWeakVelocityEventGain.integrable_event_and_abs_scaled_integral_le",
+          "Boltzmann.Molecule.ActualFixedTopWeakVelocityEventGain.legal_velocity_pair_implies_four"
+        ]
+      },
+      "signature_sha256": [
+        "78a65eeec4bf44180f5ef188040d4d7d0aee8e4dc9cd23d6bf9fbbb8f8d6f71b",
+        "6684d148fc45b72c81680ed3466bd178a7a3bc2ba069db23304c3a6497e76c15"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopWeakVelocityEventGain.integrable_and_abs_normalizedIntegral_le_C_weak_velocity_event_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "78a65eeec4bf44180f5ef188040d4d7d0aee8e4dc9cd23d6bf9fbbb8f8d6f71b"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopWeakVelocityEventGain.integrable_and_abs_normalizedIntegral_le_O_weak_velocity_event_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "6684d148fc45b72c81680ed3466bd178a7a3bc2ba069db23304c3a6497e76c15"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopWeakVelocityEventGain.integrable_event_and_abs_scaled_integral_le",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "61ec387ec5be37eaddb74fdb30152fdc951fe5da6e95ee499f893cc797dbd151"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopWeakVelocityEventGain.legal_velocity_pair_implies_four",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "a242ea05b81a9d7bc442c901c2a95517d9e930cdab4c99937111daf368391f2f"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1510ActualFixedTopWeakVelocityEventGain.lean",
+        "source_sha256": "11d631d01c5ca0696e6e5268cd7ec59618fae2e4e1ab26a3096467f0fd9ea163",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1510ActualFixedTopWeakVelocityEventGain.olean",
+          "tmp/C1510ActualFixedTopWeakVelocityEventGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 22.3,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c740-actual-fixed-top-weak-velocity-event-strict-retry2/results.json",
+        "receipt_sha256": "bc17f7b03274764e2bdecadbbf124475cf723046bf410b379dde6c2dc57b57b1",
+        "log_path": "tmp/c740-actual-fixed-top-weak-velocity-event-strict-retry2/C1510ActualFixedTopWeakVelocityEventGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1511ActualFixedTopWeakVelocityNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualFixedTopWeakVelocityNormGain.lean",
+      "source_sha256": "573ae820e3f36fb33b4a604d2d03a3b05509e19473d119fe5b08ea4426362438",
+      "sha256": "8ed1b6fdce494a6b3719517eb290c2f3b4471bcd943b65ca3d730c8d1695c7a6",
+      "lines": 260,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopWeakVelocityNormGain.measurable_C_output_and_ambient_norm_gain",
+          "Boltzmann.Molecule.ActualFixedTopWeakVelocityNormGain.measurable_O_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "e41c2facdb81ab46dc6cd2ab566762416c81fbdcfe8a5d313842d8ad74af6e74",
+        "fe71ce2b51740372ae0eb9da1ffa1b84303d1d5ff56487aabc5f84d5bc99e8ff"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopWeakVelocityNormGain.measurable_C_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "e41c2facdb81ab46dc6cd2ab566762416c81fbdcfe8a5d313842d8ad74af6e74"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopWeakVelocityNormGain.measurable_O_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "fe71ce2b51740372ae0eb9da1ffa1b84303d1d5ff56487aabc5f84d5bc99e8ff"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1511ActualFixedTopWeakVelocityNormGain.lean",
+        "source_sha256": "573ae820e3f36fb33b4a604d2d03a3b05509e19473d119fe5b08ea4426362438",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1511ActualFixedTopWeakVelocityNormGain.olean",
+          "tmp/C1511ActualFixedTopWeakVelocityNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.947,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c740-actual-fixed-top-weak-velocity-norm-strict-retry1/results.json",
+        "receipt_sha256": "b4d95b74ef54d016f08682088df0b23662a7cfd8fe3ae5ee607c226e5d9e20a2",
+        "log_path": "tmp/c740-actual-fixed-top-weak-velocity-norm-strict-retry1/C1511ActualFixedTopWeakVelocityNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1515ActualFixedTopWeakVelocityFrontier.lean",
+      "target": "Boltzmann/Molecule/ActualFixedTopWeakVelocityFrontier.lean",
+      "source_sha256": "42a8939b252ab7ac7284630b9b695ff64d02085197ba0e47823c2951ce7a8e48",
+      "sha256": "452c3168635507d4b580d898da4e8f9a933ebbddbc967b92386cf893dc72ca46",
+      "lines": 275,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier.retainedFixedTopKernel_frontier_event_eq_zero",
+          "Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier.scheduledRegularJoint_frontier_event_eq_zero"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier.frontier_event_subset_levels",
+          "Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier.velocityBoundary_of_original_level"
+        ]
+      },
+      "signature_sha256": [
+        "f0948508639449b57d93fcb90f1fb40444ba31adb790d74a368eb863b7a749fd",
+        "6899e3f623190b78987fe2707ee1503f62ba851222b764ef1ee67280819ec951"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier.retainedFixedTopKernel_frontier_event_eq_zero",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "f0948508639449b57d93fcb90f1fb40444ba31adb790d74a368eb863b7a749fd"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier.scheduledRegularJoint_frontier_event_eq_zero",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "6899e3f623190b78987fe2707ee1503f62ba851222b764ef1ee67280819ec951"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier.frontier_event_subset_levels",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "2b98f45eb65960366e29d78b7a397d923bd7a58d292d7e8d3b3bce0d917512a5"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier.velocityBoundary_of_original_level",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "7aa0e20dd43c5f1cc33b4b4842fe2111a62f3be3760e27ffb0b254e1f06e8b7b"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1515ActualFixedTopWeakVelocityFrontier.lean",
+        "source_sha256": "42a8939b252ab7ac7284630b9b695ff64d02085197ba0e47823c2951ce7a8e48",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1515ActualFixedTopWeakVelocityFrontier.olean",
+          "tmp/C1515ActualFixedTopWeakVelocityFrontier.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 22.659,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c742-actual-fixed-top-velocity-frontier-strict-retry2/results.json",
+        "receipt_sha256": "c0ccc66f51e7644ec2fb45ca73a8adfa507bd79e8a54813961982c44ad940d04",
+        "log_path": "tmp/c742-actual-fixed-top-velocity-frontier-strict-retry2/C1515ActualFixedTopWeakVelocityFrontier.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1516ActualFixedTopVelocityEventProfilePairing.lean",
+      "target": "Boltzmann/Molecule/ActualFixedTopVelocityEventProfilePairing.lean",
+      "source_sha256": "c3a142f6337f3793b1510d123506a15027402b325933be839608a86c91d05da8",
+      "sha256": "d00d8ece28eaa16897fbb2663ae6d6a76040e40f96ab49971fbca6372dc510f6",
+      "lines": 316,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualFixedTopVelocityEventProfilePairing.measurable_integrable_and_tendsto_velocity_event_profile_pairing"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualFixedTopVelocityEventProfilePairing.raw_time_frontier_eq_zero"
+        ]
+      },
+      "signature_sha256": [
+        "f9a283ed879ee7f5792c2567869d33fd934b74819de09aecde3516bcae09216f"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopVelocityEventProfilePairing.measurable_integrable_and_tendsto_velocity_event_profile_pairing",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "f9a283ed879ee7f5792c2567869d33fd934b74819de09aecde3516bcae09216f"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualFixedTopVelocityEventProfilePairing.raw_time_frontier_eq_zero",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "6774207da80dc665370629647cf2cf46b67792db66c2da601f2a0a80377bb752"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1516ActualFixedTopVelocityEventProfilePairing.lean",
+        "source_sha256": "c3a142f6337f3793b1510d123506a15027402b325933be839608a86c91d05da8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1516ActualFixedTopVelocityEventProfilePairing.olean",
+          "tmp/C1516ActualFixedTopVelocityEventProfilePairing.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.57,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c742-actual-fixed-top-velocity-frontier-strict-retry2/results.json",
+        "receipt_sha256": "c0ccc66f51e7644ec2fb45ca73a8adfa507bd79e8a54813961982c44ad940d04",
+        "log_path": "tmp/c742-actual-fixed-top-velocity-frontier-strict-retry2/C1516ActualFixedTopVelocityEventProfilePairing.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing.measurable_integrable_and_tendsto_sharp_profile_pairing",
+    "Boltzmann.Molecule.ActualFixedTopWeakVelocityEventGain.integrable_and_abs_normalizedIntegral_le_C_weak_velocity_event_log",
+    "Boltzmann.Molecule.ActualFixedTopWeakVelocityEventGain.integrable_and_abs_normalizedIntegral_le_O_weak_velocity_event_log",
+    "Boltzmann.Molecule.ActualFixedTopWeakVelocityNormGain.measurable_C_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopWeakVelocityNormGain.measurable_O_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier.retainedFixedTopKernel_frontier_event_eq_zero",
+    "Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier.scheduledRegularJoint_frontier_event_eq_zero",
+    "Boltzmann.Molecule.ActualFixedTopVelocityEventProfilePairing.measurable_integrable_and_tendsto_velocity_event_profile_pairing"
+  ],
+  "transform": "Five exact import/status-only promotions preserve all original Boltzmann.Molecule namespaces, eight complete public theorem headers, six complete private theorem headers, empty shared contexts and the exact local priority-900 Fintype attribute only in C1511. Every final namespace has exactly one LF; no EOF trimming or relocation is permitted. C1502 identifies the one-atom original sharp-D common-real-scale profile distribution with its actual retained-fixed-top output paired against a merely continuous phi; compact Q supplies product compactness and source/native-pairing L1. It needs no fixed shape and retains all original fixed labels on the approximating side. C1510 bounds the literal original distinct-edge C velocity event by six positive pair tests, uses the complete maximum of real exponents and absorbs factor six with one logarithm; it retains d>=2 and epsilon<=exp(-thresholdCoefficient(d,tau)). The legal O event excludes both unordered serial pairs and agrees source-AE with one top-relative cutoff, giving epsilon^upsilon*B*abs(log epsilon) without a sum loss for d>0. C1511 uses the SAME unselected sharp continuous-compact input's own ambient norm, deriving every-fixed selected-source L1, measurable output and native essential bounds without ambient-AE restriction or division by the norm. C1515 covers the original C weak-event frontier by positive incident-edge velocity levels and transports them through exact incoming/outgoing append reads to the native contact surface, deriving nullity at EVERY fixed-top tuple and for the scheduled joint source without finite mass. C1516 intersects original strict D with either the literal C event or its exact complement, derives frontier nullity and signed source-product/native pairing integrability, and proves the same common-real-scale profile pairing for both branches. No event=slot-union identity is assumed with possible original edge aliases. No supplied source law/L1/finiteness, selected-own-norm trace, every-fixed profile convergence, O frontier/profile analogue, unrestricted Delta, full composite (9.14), whole P9.2/Section6 or external algorithm closure is claimed. C1512-C1514 and C1517-C1518 are excluded."
+}

@@ -1,5 +1,116 @@
 # Progress log
 
+## C739: Actual fixed-top velocity event and sharp-profile pairing
+
+C738 actually pushed 9e34e0cb8d1061d3b69b6c85a19c6045eed5eff3, tree 89fac14148a2ec13eae27ac9ed704f2ffdbafbe3.
+Its production build completed actual0/126.676s and
+all11 actual-path strict checks completed actual0/242.244s.
+The unchanged full verification completed actual0/134.284s,
+with log SHA256 6de5f1e571b4fc5023e66667fc0747a10cde3e9b9b574704d7b1a8cc74c52a9f.
+The actual pushed receipt is tmp/c738-finalization.json,
+SHA256 225e0ddf5bf0154cec8144504ad15d49d5fc9741354c657c42b5aa1f914d4e9e.
+These historical C738 results are not C739 production evidence.
+
+C739 keeps the SAME original signed real Q, original strict time domain D,
+all original fixed labels and star variables, signed clocks, native measures
+and associated epsilon normalization. The analytic one-fixed-top consumers
+retain TOP0 and the literal top_shape/fixed_shape instead of retagging an edge.
+
+C1502 concerns any genuinely scheduled ONE atom, with no kind or fixed-shape
+premise. Actual unwindowed endpoint avoidance and the absence of parent-time
+ties give the original time-domain null frontier. The common-real-scale
+signed compact profile limit is paired with the actual retained-fixed-top
+output through its proved joint compProd law. A boundary test phi need only
+be continuous: compact Q makes Q*phi(fixedTopReader) compact. Source-product
+and native boundary-pairing L1 and output measurability are derived.
+
+C1510 treats a close pair that may depend on the state. The C event is the
+literal existential over DISTINCT ORIGINAL incident edges, not an asserted
+equality with the six coordinate-pair union when original labels may alias.
+Six nonnegative pair restrictions dominate its absolute test, each with
+derived source L1. With L=abs(log epsilon), P=max(1,d*Cv+1,2*Cv+1), and
+epsilon<=exp(-thresholdCoefficient(d,tau)), L>=6 absorbs the finite sum:
+the coefficient-one bound is epsilon^upsilon*B*L^(P+1), retaining d>=2.
+Negative real Cv is included in the exact maximum, not silently truncated.
+
+For O, the original event excludes exactly the two unordered serial pairs.
+Its four legal coordinate alternatives have the SAME top-relative norm on
+the actual source at every fixed tuple. A measurable cutoff agreeing
+source-AE with the selected Q gives epsilon^upsilon*B*L without a sum loss.
+This retains d>0 and epsilon<=exp(-max(1,tau*S*c_d)); it is not an O serial gain.
+Both estimates keep original D and every original phase box. Thresholds
+depend only on dimension and fixed real tau before free 0<upsilon<1/2,
+fixed tuples, real Cx/Cv, centers and measurable bounded tests vary.
+
+C1511 applies these two estimates to the SAME sharp-D continuous-compact
+base test. Its OWN UNSELECTED native ambient infinity norm supplies an
+all-point bound, including norm zero without division. The selected
+outputs have every-fixed actual source L1, global measurability and native
+fixed-top essential bounds. No selected-test own norm is substituted and
+no ambient-AE inequality is restricted to a singular source.
+
+C1515 proves that the original C weak-event frontier is covered by positive
+original incident-edge relative-velocity levels. Exact terminal incoming
+and outgoing pair readbacks transport them into the six native contact
+surface levels. This derives frontier nullity at EVERY fixed-top tuple,
+then for the actual scheduled joint source by native disintegration.
+Only d>0, epsilon>0 and r>0 are required analytically; the sphere S0 and
+zero-dimensional perpendicular cases remain. No finite total mass is used.
+
+C1516 restricts the SAME sharp-D signed compact test to either the literal
+C velocity event or its exact complement. Time and velocity null frontiers
+give a null frontier for their intersection, transported through the exact
+all-fixed/star/time homeomorphism. Selected joint-source L1, source-product
+L1, native pairing L1 and output measurability are derived, followed by the
+unchanged common-real-scale profile pairing for BOTH branches. Phi is only
+continuous, and no phase-box support or small-epsilon upper bound is added
+to this convergence endpoint.
+
+These are genuine original-source estimates and distributional pairings,
+not every-fixed profile convergence or an unrestricted physical Delta
+identity. No supplied source law, L1, finite-source or boundary-nullity
+premise, arbitrary Borel own-norm trace, O frontier/profile analogue,
+all spatial/time alternatives of composite (9.14), full P9.2/Section6
+or external algorithmic closure is claimed. C1512--C1514 and C1517--C1518
+are outside this cohort.
+
+5 new modules / 1530 production lines / 8 public /
+6 private; 15 intended paths, with NO old-source edits.
+Counts: 4769 imports / 31863 blueprint / 29711 audit.
+[C739 source map](ACTUAL_FIXED_TOP_VELOCITY_EVENT_PROFILE_C739.md) records exact source and receipt hashes.
+
+Production60216 completed actual0: build95.49s/all7 actual-path
+strict178.419s, exact trust0/warningsAsError/autoImplicitfalse flags.
+Five source logs plus umbrella are empty; all29711 unique audits are
+standard-only. Eight public theorems occur once; six private helpers
+stay excluded. ROOT and independent exact receipt QA PASS.
+Strict-results SHA256 b8fe00582ad6c7419f5009e2859f2ee181f6ffeaaa6e66d9c925dd140938c341.
+Only five evidence documents change; all five sources, fourteen full
+headers, empty contexts, C1511 local attribute and historical freezes
+stay fixed. Import/status-only transport makes no EOF relocation.
+Original DISTINCT-edge C events use six positive pair estimates to
+derive L1 and epsilon^upsilon*B*L^(max(1,max(d*Cv+1,2*Cv+1))+1).
+Legal O events preserve both unordered serial exclusions and the
+stronger single-relative epsilon^upsilon*B*L gain. SAME UNSELECTED
+sharp-D continuous-compact input norm supplies every-point control,
+every-fixed source L1 and native output essential bounds.
+Actual C positive-radius event frontier nullity holds at each retained
+top and then jointly, without a boundary/source law or finite mass.
+Original sharp-D profile pairing, and both event/complement pairings,
+retain ALL fixed labels, star variables, signed clocks and the SAME
+common real scale. Compact raw Q absorbs merely continuous phi;
+selected/source-product/native pairing L1 and measurable output follow
+from actual nullity, exact chart and proved top compProd.
+Free real upsilon, negative Cv, original boxes and fixed-tau threshold
+order remain. No selected-input own norm, ambient-AE trace, arbitrary
+Borel limit, every-fixed profile, physical operation identity,
+unrestricted Delta, whole P9.2/Section6 or external closure is added.
+C1512--C1514/C1517/C1518 are excluded. Unchanged full and final QA
+remain required. No completed C739 full gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C738: Actual fixed-top remaining velocity pairs, log gains and sharp own norms
 
 C737 actually pushed a5f40bd9412df64c4c998c515eb4db1e3127de4f, tree 5219b4aba5e4777b67b8c9234488ce1a492c1958.
