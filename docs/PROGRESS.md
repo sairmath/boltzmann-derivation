@@ -1,5 +1,115 @@
 # Progress log
 
+## C747: Actual weighted position sharp-profile pairings
+
+C746 actually pushed 6c9ba2c6b5b43e49c68d1f2c40e4fbfe8e46f29b, tree 2f7121806be9ce1299d820d8e7d668f67b787eed.
+Its production build completed actual0/67.077s and
+all4 actual-path strict checks completed actual0/104.247s.
+The unchanged full verification completed actual0/123.484s,
+with log SHA256 599fa9f5219d410eb67c9439325f857928cca28845b79be1af91638ddecaf19f.
+The actual pushed receipt is tmp/c746-finalization.json,
+SHA256 b6c4e18bd672385e2b00a1c375d64f74e762cea5674f3a7ad892323814d7b251.
+These historical C746 results are not C747 production evidence.
+
+C747 proves two original weighted sharp-D COMMON-PROFILE PAIRING
+identities, with the boundary-nullity bridge needed for relative
+position weights. It does not add a quantitative weighted gain.
+The SAME real continuous compact original Q is cut by literal strict
+D. Write a=epsilon^upsilon and W=a+(1-a)*1_near: W is exactly one on
+the CLOSED near set and a on its complement, with no boundary change.
+
+C1567 uses one original edge and an arbitrary constant external center,
+near={norm(original edge position-center)<=epsilon^(1-upsilon)}.
+It needs epsilon>0, d>0, the genuine one-atom schedule/presentations
+and original layers/tau. Upsilons are arbitrary real in this identity;
+there is no epsilon<1 or upper-upsilon restriction, gain threshold,
+top-shape, fixed-TOP0 shape, incident-edge or C/O-kind restriction.
+Existing actual one-edge sphere nullity is used only for this external
+event; it is NOT treated as relative two-edge sphere nullity.
+
+C1568 works in an arbitrary real inner-product space. If norm(x)<r,
+the real-time level norm(x+t*v)=r is finite and Lebesgue-null.
+For v=0 it is empty; otherwise subtraction from one root factors a
+quadratic and yields at most two times. No nonzero-velocity premise
+or relative-velocity exceptional null set is assumed.
+
+C1569 keeps the actual one-atom original top shape and fixed-TOP0
+shape, epsilon>0, d>0 and TWO original incident edges. Literal C/O
+readbacks make each original position affine in signed angular time
+with offset zero or -epsilon*omega, so every pair intercept has norm
+at most abs epsilon. For r>abs epsilon, C1568 plus native-flux Tonelli
+gives sphere nullity for EVERY actual retained fixed-top tuple.
+Only a positive original epsilon factor is cancelled to infer zero.
+The actual retained-top disintegration gives scheduled-joint sphere
+nullity, hence null frontier of the closed-near pair event.
+Equal edges, zero slopes and O serial pairs are allowed: no distinct,
+legal-velocity, fullness, input-L1 or boundary-nullity premise occurs.
+The strict r>abs epsilon hypothesis is essential; r=abs epsilon is
+NOT included, since constant contact-distance levels can occur.
+
+C1570 derives abs epsilon<epsilon^(1-upsilon) from 0<epsilon<1 and
+upsilon>0, then applies that actual pair-frontier theorem. It retains
+the same one/top/fixed-TOP0 and incident-edge hypotheses, both kinds,
+and does NOT need an upper-upsilon bound or a legal/distinct pair.
+
+For BOTH pairings, the boundary test phi is merely continuous: Q's
+compact support controls Q*(phi composed with the original fixed-top
+reader), so no compact-support assumption on phi is added.
+Profiles retain nonnegativity, compact support and unit mass, with
+one common REAL scale tending to infinity. All original fixed labels,
+the original all-fixed ordinary product carrier and signed clocks
+remain on the approximating side. The associated epsilon factor is
+unchanged. Actual time-endpoint avoidance gives null frontier of D;
+the appropriate near-event nullity gives null frontier of D intersect
+near. The exact nonfull homeomorphism transports these frontiers.
+The existing signed null-frontier theorem handles the two compact
+pieces; real linear combination produces the SAME weighted limit.
+
+Selected source L1, source-test-product L1, compProd L1, ordinary
+positive-scale profile L1 and native boundary-pairing L1 are derived.
+The native output is measurable; the actual joint integral equals
+its retained-top boundary pairing, and the ordinary common-profile
+pairing converges to that value. No source identity/nullity/L1/finite
+mass is supplied as a premise. The result is not convergence on
+EVERY fixed fiber, a weighted own-norm estimate, arbitrary Borel
+singular trace, unrestricted Delta/physical-operation identification,
+whole Proposition9.2/Section6, or external algorithm closure.
+Only C1567--C1570 are new; C1571 and all later sources are excluded.
+
+4 new modules / 1288 production lines / 7 public /
+4 private; 14 intended paths, with NO old-source edits.
+Counts: 4826 imports / 31934 blueprint / 29782 audit.
+[C747 source map](ACTUAL_WEIGHTED_POSITION_PROFILE_PAIRINGS_C747.md) records exact source and receipt hashes.
+
+Production53083 completed actual0: build40.68s/all6 actual-path
+strict75.14s with exact trust0/warningsAsError/autoImplicitfalse flags.
+Four source logs plus umbrella are empty; all29782 unique audits are
+standard-only. Seven public theorems occur once; four private helpers stay
+excluded. ROOT and independent completed-receipt QA PASS.
+Strict-results SHA256 34ba1bf8e2324d42ca71267bf82318d014117b51e0513906d82eb2ca6d71451f.
+Only five evidence documents change. Exact source bodies, eleven full
+headers (including the direct-term theorem), empty contexts/attributes,
+registries and historical freezes remain; no old source or EOF change.
+C1568's affine-time sphere nullity includes zero slope. C1569 derives
+EVERY-fixed original pair-sphere nullity at r>abs(epsilon) from authentic
+C/O angular readbacks and native flux, then actual joint/frontier nullity.
+C1567 external-position and C1570 pair-position weighted common-profile
+limits retain SAME continuous-compact original Q cut by strict D and
+closed-near weight. The pair radius condition follows from epsilon<1,
+upsilon>0. Source-product, native pairing and positive-scale ordinary
+profile L1 are established before integration identities. Continuous
+fixed-top tests and nonnegative compact unit-mass profiles remain exact.
+This identifies native representative pairings/distributions, not an
+individual-fixed profile or physical Delta law. No arbitrary Borel-test
+convergence/ambient trace, gain/own-norm, whole P9.2/P9.3/Section6 or external
+closure is claimed. C1571 onward are excluded; no mixed-source batch
+success is inferred from the current C1570 successful row.
+Unchanged full and final QA remain required; no completed C747 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C746: Actual full composite weak event and sharp-input norm
 
 C745 actually pushed 85eaeadb571a996f437e6ff54bdd3c05dbf207b2, tree 4f5c5af0aafa04bac451e4583117decc2ff2399e.
