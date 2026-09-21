@@ -1,0 +1,184 @@
+{
+  "base": "dcd2081309a1721b38b5d29c6ecbddeee205cc27",
+  "inventory": {
+    "modules": 5,
+    "publics": 5,
+    "privates": 5,
+    "lines": 1085
+  },
+  "transform": "Exact import/status-only promotion. Derive actual normalized absolute-Q marginal domination and RN AE gain from original source boundary tests. Native-L1 boundary tests imply integrability of the actual signed Q product. Derive sigma-finiteness and absolute continuity of both weighted signed marginals from domination, then exact signed RN weak pairing with coefficient-one essential logarithmic gain. Derive an actual separated terminal-position branch image and measurable inverse with exact inverse residual Jacobian and signed-clock absolute power, for arbitrary measurable infinite weights. Connect the literal whole common compact residual-profile integral to the SAME original normalized source and bound. Original fixed ends, raw Q, signed clocks, native spheres and quantifier order retained. Joint outer-parameter inverse/Jacobian, physical fiber/operator, fullP9.3/P9.7/Section6/Delta and first-eight closure remain separate.",
+  "sources": [
+    {
+      "source": "tmp/C1351OriginalNonserialCCActualLogMarginalGain.lean",
+      "target": "Boltzmann/Estimates/OriginalNonserialCCActualLogMarginalGain.lean",
+      "source_sha256": "919f3af80ece851bf0c928c1e2734e51b99f5f3a67171f52ffd3008504675b6c",
+      "sha256": "89c50d465b289c370d22eff9c0dfb040a6abe19b1e469450ed731585cd2f1328",
+      "lines": 165,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCActualLogMarginalGain.exists_positive_scale_normalized_rnDeriv_le_and_marginal_le_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalNonserialCCActualLogMarginalGain.weighted_map_apply_eq_indicator_integral",
+          "Boltzmann.Molecule.OriginalNonserialCCActualLogMarginalGain.normalized_rnDeriv_le_of_measure_domination"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1351OriginalNonserialCCActualLogMarginalGain.lean",
+        "source_sha256": "919f3af80ece851bf0c928c1e2734e51b99f5f3a67171f52ffd3008504675b6c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1351OriginalNonserialCCActualLogMarginalGain.olean",
+          "tmp/C1351OriginalNonserialCCActualLogMarginalGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 36.047,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c704-actual-signed-boundary-strict-retry1/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1352OriginalNonserialCCActualBoundaryTestGain.lean",
+      "target": "Boltzmann/Estimates/OriginalNonserialCCActualBoundaryTestGain.lean",
+      "source_sha256": "ecf39736c686fbe1a83789d3e2a24a0f676f39b8cc0cf7b88b14aee00c2e4ccf",
+      "sha256": "743f73b193c4f778692753e60d59c9e6148815bbfcff74ae95928c267df45142",
+      "lines": 169,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCActualBoundaryTestGain.exists_positive_scale_integrable_and_abs_normalized_boundary_test_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1352OriginalNonserialCCActualBoundaryTestGain.lean",
+        "source_sha256": "ecf39736c686fbe1a83789d3e2a24a0f676f39b8cc0cf7b88b14aee00c2e4ccf",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1352OriginalNonserialCCActualBoundaryTestGain.olean",
+          "tmp/C1352OriginalNonserialCCActualBoundaryTestGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 30.36,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c704-actual-signed-boundary-strict-retry2/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1353OriginalNonserialCCActualSignedRNPairing.lean",
+      "target": "Boltzmann/Estimates/OriginalNonserialCCActualSignedRNPairing.lean",
+      "source_sha256": "2ba96fe050bd55c3a8bbe654cbb13d9d89d24347fca14c49c5b04c49e46441f9",
+      "sha256": "95f6b8db28bb81bb87698d1bcf82acdc937de1a30ef03faaa5c635e4f3e6b3d9",
+      "lines": 320,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCActualSignedRNPairing.exists_positive_scale_measurable_eLpNorm_and_pairing"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalNonserialCCActualSignedRNPairing.sigmaFinite_and_absolutelyContinuous_of_domination",
+          "Boltzmann.Molecule.OriginalNonserialCCActualSignedRNPairing.positive_weight_pairing"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1353OriginalNonserialCCActualSignedRNPairing.lean",
+        "source_sha256": "2ba96fe050bd55c3a8bbe654cbb13d9d89d24347fca14c49c5b04c49e46441f9",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1353OriginalNonserialCCActualSignedRNPairing.olean",
+          "tmp/C1353OriginalNonserialCCActualSignedRNPairing.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 33.089,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c704-actual-signed-boundary-strict-retry3/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1354NativeTerminalPositionExactDensity.lean",
+      "target": "Boltzmann/Molecule/NativeTerminalPositionExactDensity.lean",
+      "source_sha256": "7f59ab1f49208bbe10cfc15fe7c102ec2249e1aa5ea1bedb86e385e9b0978f30",
+      "sha256": "0e3e027bada3f9760896aa9454ceafc169f2a189527435ae8490d52b7768cf8d",
+      "lines": 279,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeTerminalPositionExactDensity.exists_positive_threshold_weighted_terminalPositionMap_density"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.NativeTerminalPositionExactDensity.weighted_scaled_branch"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1354NativeTerminalPositionExactDensity.lean",
+        "source_sha256": "7f59ab1f49208bbe10cfc15fe7c102ec2249e1aa5ea1bedb86e385e9b0978f30",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1354NativeTerminalPositionExactDensity.olean",
+          "tmp/C1354NativeTerminalPositionExactDensity.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 33.635,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c704-actual-signed-boundary-strict-retry4/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1355OriginalNonserialCCCompactProfileGain.lean",
+      "target": "Boltzmann/Estimates/OriginalNonserialCCCompactProfileGain.lean",
+      "source_sha256": "56e17863d04fa92d290476a00ac85fc5ef5ac3a05e51597b62d14494a1898d32",
+      "sha256": "0dab4c88451a48df4cdd7972cb22af78c6b44e9baaba7c40fbd26e88c16cb1cf",
+      "lines": 152,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCCompactProfileGain.exists_positive_scale_tendsto_profile_and_abs_boundary_test_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1355OriginalNonserialCCCompactProfileGain.lean",
+        "source_sha256": "56e17863d04fa92d290476a00ac85fc5ef5ac3a05e51597b62d14494a1898d32",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1355OriginalNonserialCCCompactProfileGain.olean",
+          "tmp/C1355OriginalNonserialCCCompactProfileGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 31.865,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c704-actual-signed-boundary-strict-retry4/results.json"
+      }
+    }
+  ]
+}

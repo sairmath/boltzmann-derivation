@@ -1,5 +1,45 @@
 # CC handoff: Boltzmann formalization
 
+## C704: Original nonserial native boundary representation (2026-09-20)
+
+C703 actually pushed dcd2081309a1721b38b5d29c6ecbddeee205cc27,
+tree4b63bb85b9271214d86527ba0e02e1cfb25d7ca0. Production19942 actual0:
+build382.382s/all11strict528.234s; unchangedfull32205 actual0/204.772s,
+log7730c0053456a1ae02eba237ddaf4ac3689d5f67cf18060ea9980aebae75df93.
+ROOTfinal54291/independent C627 final PASS; finalizer33227 actual0 confirms
+safe main fast-forward, ordinary sairmath push and exact remote readback.
+
+C704 continues Definition7.3/(7.6) and P9.3(2), Case3, printed81--82.
+Actual absolute-Q marginal domination and normalized RN AE bounds are
+derived from C703 original-source tests. Native boundary L1 supplies all
+signed source-product integrability. Finite-multiple domination derives
+sigma-finiteness and absolute continuity of both signed weighted marginals;
+their RN difference is the exact original-source weak representative with
+coefficient-one essential logarithmic bound. No global Q-L1 is assumed.
+The actual terminal-position branch has a measurable image and inverse,
+with exact inverse residual determinant and absolute signed-clock power,
+retaining empty branches and arbitrary infinite measurable weights.
+The literal whole common compact residual-profile integral converges to
+the SAME normalized source and inherits the native boundary-test bound.
+
+Five modules,1085lines,5public5private; exact import/status-only promotion.
+15paths/4612imports31619blueprint29467audit. Current hashes, exact source
+crosswalk, scratch receipts and preserved residual premises:
+[C704 source map](NONSERIAL_NATIVE_BOUNDARY_REPRESENTATION_C704.md).
+
+Production88959 completed actual0: build164.107s and all7 actual-path
+strict checks354.577s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAc7a6fa7981eb4039d1c4d124ec65691b40e473de26b04f677c02e7784e7cc5fc.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Joint outer-parameter inverse/Jacobian measurability, physical operator
+and prescribed-fiber correspondence remain separate. The compact profile
+limit does not assert arbitrary physical-indicator convergence. General
+upsilon, fullP9.3/P9.7/Section6 and unrestrictedDelta remain open; no
+independent first-eight closure. External owners/protected MAIN unchanged.
+
+
 ## C703: Original nonserial C/C normalized boundary-source gain (2026-09-20)
 
 C702 was actually pushed f5f5433cdabdde523eed4ed56b05e4b3db3a58c3,
