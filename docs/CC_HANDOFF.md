@@ -1,5 +1,114 @@
 # CC handoff: Boltzmann formalization
 
+## C737: Actual fixed-top C serial/cross velocity gains and sharp own norms
+
+C736 actually pushed 7bdc216296e217cc8ad5c705fdceea506aa535e3, tree 93557242931badfa97f7b1638656b398dd0fb218.
+Its production build completed actual0/95.333s and
+all7 actual-path strict checks completed actual0/172.821s.
+The unchanged full verification completed actual0/130.367s,
+with log SHA256 fba26c2b0370f3817b3518c481413e0891b7b30b2f99d1edc17bb9f5b8dae917.
+The actual pushed receipt is tmp/c736-finalization.json,
+SHA256 49bf48cbf460c96f6b7366ef7587a310d77d603224684ea938c7762cf38ba2db.
+These historical C736 results are not C737 production evidence.
+
+C737 treats ONLY actual C atoms with retained fixed top0. The serial
+pair is the literal original top0/bottom0 pair; the cross pair is the
+literal original top0/bottom1 pair. The SAME complete original signed
+real Q, genuine source kernel, presentations, native measures and
+associated epsilon normalization remain. Neither a bottom-source
+identification nor a supplied source law, L1 or finite-source premise
+is used.
+
+C1494 derives the incoming phase pair from actual terminal append and
+distinct owner-line updates. Under the true C angular reversal, both
+velocities change sign and the serial gap is the absolute normal
+relative component. On nonzero-Q support the negative-part flux is at
+most delta. The original top1 speed cutoff bounds the remaining native
+radius-R velocity ball; no independent fixed-speed restriction occurs.
+Original clock -s maps the literal signed interval with the same Haar
+volume. Finite K=B*delta*volume([a,b])*S*volume(ball(0,R)) and positive
+normalization derive unscaled source L1 and signed gain at EVERY fixed
+tuple. The elementary statement keeps any positive dimension.
+
+C1495 projects original strict D and all-edge phase boxes, retaining
+free real 0<upsilon<1/2 and arbitrary real Cx/Cv. With L=abs(log epsilon),
+Kserial=tau*S*c_d, its exact coefficient is
+Kserial*epsilon^upsilon*B*L^(d*Cv). At
+epsilon<=exp(-max(1,Kserial)), coefficient-one gain is
+epsilon^upsilon*B*L^(d*Cv+1). Negative Cv is retained.
+Numerical d=1 coefficient absorption never changes physical dimension.
+
+C1497 derives the cross jump as the perpendicular relative component
+through the SAME original decoder. Both original top speed cutoffs are
+projected ONLY on nonzero-Q support, yielding flux<=2R without any
+separate condition on the supplied fixed tuple. The uniform ordinary
+native perpendicular-cylinder bound is exactly
+(2R)*(2delta)^(d-1), not a normalized perpendicular-ball constant.
+The finite bound B*(2R)*volume([a,b])*S*(2R)*(2delta)^(d-1)
+again derives unscaled source L1 before the signed integral estimate.
+The elementary bound includes positive d, d=1 and zero radii.
+
+C1498 keeps the essential physical assumption d>=2 for the epsilon
+gain: delta=epsilon^upsilon<=1 gives delta^(d-1)<=delta.
+Its coefficient Kcross=2^(d+1)*tau*S and full real exponent 2Cv give
+Kcross*epsilon^upsilon*B*L^(2Cv). At
+epsilon<=exp(-max(1,Kcross)), gain is
+epsilon^upsilon*B*L^(2Cv+1). There is no inverse epsilon loss,
+suppressed native constant or substitution of d=1 for physical d.
+
+C1496/C1499 take continuous compact base Q and the SAME original
+sharp-D test. Its OWN finite native ambient infinity norm bounds EVERY
+raw point, including zero norm without division. The corresponding
+actual serial/cross provider derives every-fixed source L1 and
+pointwise output control. Kernel integration gives globally measurable
+normalized output and the native fixed-top essential norm bounds,
+with gains epsilon^upsilon*L^(d*Cv+1) and
+epsilon^upsilon*L^(2Cv+1), respectively. No ambient-AE estimate is
+restricted to a singular source or arbitrary measurable representative.
+
+Thresholds depend on dimension and fixed real tau, before fixed inputs,
+free upsilon, centers, real support exponents and tests vary. No uniform
+threshold for unbounded epsilon-dependent tau is asserted. Both branches
+here are C-only: the serial O pair is excluded by printed(9.14), and no
+O cross assertion is included in this cohort. Other pairs, a full weak
+union, arbitrary Borel own-norm traces, physical fixed-fiber/profile
+identities, unrestricted Delta, full P9.2/Section6 and external algorithmic
+closure remain outside scope.
+
+6 new modules / 1402 production lines / 8 public /
+7 private; 16 intended paths, with NO old-source edits.
+Counts: 4755 imports / 31841 blueprint / 29689 audit.
+[C737 source map](ACTUAL_FIXED_TOP_SERIAL_CROSS_VELOCITY_C737.md) records exact source and receipt hashes.
+
+Production64139 completed actual0: build95.552s/all8 actual-path
+strict189.158s, exact trust0/warningsAsError/autoImplicitfalse flags.
+Six source logs plus umbrella are empty; all29689 unique audits are
+standard-only. Eight public theorems occur once; seven private helpers
+stay excluded. ROOT and independent exact receipt QA PASS.
+Strict-results SHA256 8cdd7955bb3465b9490854a444e228e0521dad296d48a383e23f720e2625567b.
+Only five evidence documents change; all six sources, fifteen full
+headers, empty contexts, C1496/C1499 local attributes and old freezes
+stay fixed. The literal C top0/bottom0 serial pair and C top0/bottom1
+cross pair use their actual native fixed-top source/readbacks.
+Finite ball/cylinder majorants derive unscaled source L1 BEFORE signed
+normalized bounds at every fixed tuple. Serial normal flux<=delta
+retains Kserial=tau*S*c_d and exponent d*Cv; cross perpendicular
+volume (2R)*(2delta)^(d-1) retains Kcross=2^(d+1)*tau*S and 2Cv.
+The cross epsilon gain uses physical d>=2. Explicit fixed-tau
+thresholds give coefficient-one gains epsilon^upsilon*B*L^(d*Cv+1)
+and epsilon^upsilon*B*L^(2Cv+1), retaining negative Cv and native masses.
+The SAME sharp-D continuous-compact input's OWN finite ambient norm
+bounds every raw point, including norm zero, then yields measurable
+normalized output and native fixed-top essential bounds.
+No ambient-AE singular trace, supplied source law/L1, O/other-pair/full
+union, arbitrary Borel own-norm, physical fiber/profile identity,
+uniform varying-tau threshold or full-paper/algorithmic closure is added.
+Unchanged full and final QA remain required. No completed C737 full gate,
+commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C736: Actual fixed-top weighted position and relative-velocity own-norm gains
 
 C735 actually pushed 5e27e7d9a34bcc9a15a2aadc6f1ebc00e3d2ab16, tree 8bd50163ab639d84d7f911cfb003923ef2aca7fc.
