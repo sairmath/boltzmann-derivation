@@ -4449,6 +4449,8 @@ import Boltzmann.Molecule.NativeTwoPartnerFixedFrameVelocityIntegral
 import Boltzmann.Molecule.NativeTwoPartnerResidualLocalization
 import Boltzmann.Molecule.NativeTwoPartnerVelocityShear
 import Boltzmann.Molecule.NativeWeightedTerminalPositionGain
+import Boltzmann.Molecule.NonfullJointBoundedBorelIntegration
+import Boltzmann.Molecule.NonfullJointRadonCharacterization
 import Boltzmann.Molecule.NonrootLabelPermutations
 import Boltzmann.Molecule.OCreationDeletedClusterGraph
 import Boltzmann.Molecule.OCreationDeletedClusters
@@ -4487,6 +4489,7 @@ import Boltzmann.Molecule.ODeletionTargetLinePathWellFormed
 import Boltzmann.Molecule.ODeletionTargetStructuralWellFormed
 import Boltzmann.Molecule.OSurgery
 import Boltzmann.Molecule.OneCollisionReductionFixedBottom
+import Boltzmann.Molecule.OriginalEdgePhaseBoundaryNullity
 import Boltzmann.Molecule.OriginalFreeUpsilonBoundarySourceGain
 import Boltzmann.Molecule.OriginalFreeUpsilonBranchBoundarySourceGain
 import Boltzmann.Molecule.OriginalNonserialCCActualSupport

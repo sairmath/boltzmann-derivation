@@ -1,5 +1,99 @@
 # CC handoff: Boltzmann formalization
 
+## C721: Nonfull joint Radon and bounded Borel source
+
+C720 actually pushed c3320b5e5bf31654007dd32c8f04503ff8264513, tree eb93a98a8309a92641414d6ccaeaff7699246348.
+Its production build completed actual0/98.453s and
+all6 actual-path strict checks completed actual0/143.261s.
+The unchanged full verification completed actual0/124.638s,
+with log SHA256 571da8dc2a8a144e2baba815c37e21c377c335890c44364ca38b72049d160fa2.
+The actual pushed receipt is `tmp/c720-finalization.json`,
+SHA256 49d9db008a60e417fec4aa249a8094fad597c41d527992b1af9c46bd3f2912e9.
+These historical C720 results are not C721 production evidence.
+
+C721 concerns the EXISTING scheduled regular joint source on the complete
+original all-edge/real-time carrier, equivalently the exact original
+star/time/ALL-fixed carrier. The fixed labels are retained jointly;
+no independent fixed-volume product or replacement source is inserted.
+The existing schedule, line-path well-formedness and presentations are
+explicit. No fullness, all-C/two-atom geometry, original D restriction,
+time windows or finite-total-source premise is added.
+
+C1435 first derives finite mass of each compact set from the proved
+continuous-compact joint L1 theorem, using a genuine compact cutoff.
+It then derives local finiteness and regularity in the unchanged
+finite-dimensional topology for EVERY natural dimension and real
+epsilon, including empty edge or atom subtypes.
+
+Its uniqueness theorem assumes positive dimension and epsilon, an
+explicit nonnegative compact unit-mass profile family, and a LOCALLY
+FINITE comparison measure with the same literal compact-test limits.
+These are comparison-class and comparison-limit hypotheses, not new
+assumptions about the existing source. The actual source regularity
+and actual common-profile limit are derived from existing providers.
+Thus the positive Radon joint measure is uniquely characterized by the
+original continuous-compact profile distribution on that precise scope.
+
+C1436 proves real L1 for bounded measurable compactly supported tests
+against this SAME joint measure and, by the genuine coordinate
+equivalence, against the original scheduled all-edge/time source.
+The bound is EVERY-point, with an explicit real constant; continuity
+is removed only from these L1 conclusions. This is integration against
+the identified Borel measure, NOT convergence of profile approximants
+on arbitrary discontinuous tests. No ambient essential-norm bound is
+substituted for the pointwise bound.
+
+C1437 uses the already proved original-edge JOINT disintegration.
+A native phase-volume-null set, even if not measurable, is contained
+in its native measurable null hull, whose full raw-state product has
+zero actual-source mass. The anchored kernel is genuinely constructed
+and s-finite; no finite kernel or finite source is supplied.
+For positive dimension and epsilon, every prescribed position- or
+velocity-sphere boundary at one literal original edge is therefore
+null, for every center and every real radius, including zero and
+negative radii. Atom-free and terminal edges are included.
+All other original phases and real clocks remain unrestricted.
+No several-edge independence or relative two-edge sphere nullity follows.
+
+Definition7.3/Remark7.4 explicitly allow a function OR distribution
+of the original fixed ends. This cohort strengthens that joint Borel
+measure interpretation; it does not assert an every-fixed physical
+fiber formula. It does not prove arbitrary-measurable OWN ambient-norm
+trace transfer, arbitrary-discontinuous common-profile convergence,
+unrestricted Delta, complete P9.3/P9.7/Section6 or externally owned
+Sections3--5/12--15/newBFK/Fable results. C1438 and later drafts are excluded.
+No pre-existing proof, visibility qualifier or historical freeze changes.
+
+3 new modules / 373 production lines / 9 public /
+0 private; 13 intended paths, with NO old-source edits.
+Counts: 4693 imports / 31735 blueprint / 29583 audit.
+[C721 source map](NONFULL_RADON_BOREL_SOURCE_C721.md) records exact source and receipt hashes.
+
+Production76883 completed actual0: build72.895s and all5 actual-path
+strict checks127.654s, with trust0/warningAsError/autoImplicitfalse flags.
+Three source logs plus umbrella are empty; all29583 audited declarations
+are unique and standard-only. Nine new public registrations occur once;
+there are no new private declarations. Root/independent exact receipt QA PASS.
+Strict-results SHA256 ee5fdaf28601799e780ff86ec1ef5a2bd3ef39fdb5991cd9c7c6a4faf4ca6846.
+Only five evidence/resumption documents change; the three promoted
+sources, all nine public headers, exact shared M/d context, registries,
+current freeze/transport and all old proofs remain unchanged.
+The actual nonfull joint source is compact-finite, locally finite and
+regular. Its positive-dimension/epsilon compact-profile characterization
+uses explicit locally finite comparison measures, not an assumed source law.
+Bounded Borel compact tests are genuinely L1 on the same joint/raw source;
+this is not arbitrary-discontinuous profile convergence or ambient-norm trace.
+One-original-edge native phase-null pullbacks and sphere boundaries use
+the actual disintegration, not several-edge independence or singular-AE
+restriction. Fixed labels and signed clocks remain unchanged.
+No every-fixed physical formula, unrestricted Delta or full P9.3/Section6
+claim is made. C1438 and all later drafts remain outside C721.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C721 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C720: Original component free-upsilon own-norm profile output
 
 C719 actually pushed 4dcb01f038a19a9d8dec49a6e77acc8f08670110, tree ca02bee8e6fac2b0ccff0551eb1f4cc694b0cd7f.
