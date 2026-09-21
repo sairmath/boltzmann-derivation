@@ -31,7 +31,7 @@ open scoped ENNReal
 
 noncomputable section
 
-private theorem paper_upsilon_range {d : ℕ} (hd : 1 ≤ d) :
+theorem paper_upsilon_range {d : ℕ} (hd : 1 ≤ d) :
     0 < RawIncidence.upsilon d ∧
       RawIncidence.upsilon d < 1 / (6 * (d : ℝ)) := by
   have naturalLower : ∀ n : ℕ, 1 ≤ n → 6 * n < 3 ^ (n + 1) := by

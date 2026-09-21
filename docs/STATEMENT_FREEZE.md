@@ -1,5 +1,85 @@
 # Statement review and freeze ledger
 
+## C717: Original component sharp-profile output without serial-case premises
+
+C716 actually pushed 5e9610b56f6d2cadb9221885be224fe1406f2c22, tree 3ed70012224c314cf65bae38ae3524edc92574c5.
+Its production build completed actual0/90.208s and
+all7 actual-path strict checks completed actual0/170.085s.
+The unchanged full verification completed actual0/133.387s,
+with log SHA256 9368c0ed244635c3c9513b990169a96c0858a1353c45361d297a80ba35a7d86a.
+The actual pushed receipt is `tmp/c716-finalization.json`,
+SHA256 bebaa1c7043b6efb99a88fcd19145d49957cca737ec30a5543df1bf9e8df0953.
+These historical C716 results are not C717 production evidence.
+
+C717 treats the SAME actual canonical complete atom-bearing component:
+source well-formedness, whole {33B}, all-C and exactly seven edges.
+Its intrinsic four-case exhaustion is used internally, with no supplied
+serial-case or presentation premise. Genuine original presentations and
+bond/fixed-slot witnesses precede schedules and tests. The actual source,
+signed clocks, original fixed flags, ALL-fixed reader and associated
+epsilon factor are retained in every branch.
+
+The common positive scale is selected before epsilon and ALL geometry,
+Cstar and Q. It intersects all four existing component thresholds and
+exp(-1). The latter gives abs(log epsilon)>=1, allowing monotonicity in
+the maximum of the THREE REAL exponents:
+max(2*(d-1)*Cstar+1, max((d-1+2)*Cstar+1, 4*Cstar+1)).
+This is not a maximum of coefficients times Cstar; negative real Cstar
+is retained exactly. Only the existing RawIncidence.upsilon d is used.
+The already-proved paper_upsilon_range theorem is exported by deleting
+its private qualifier only. Its statement, proof and surrounding prose,
+and both previously public weight theorems, are unchanged.
+
+The unit-input endpoint admits measurable real Q bounded by one under
+the SAME original domain, speed, clock-gap and distinct-incident-edge
+support. Its explicit normalized signed RN function has a coefficient-one
+native essential-infinity bound and exact pairing against every
+measurable native-L1 test. Source-product and boundary-product L1 are
+derived, without source finiteness or global Q-L1 assumptions.
+
+Separately, actual two-atom arbitrary bond slots give unwindowed clock
+injectivity and literal strict-time frontier nullity. Generic profile
+approximation then proves the SAME sharp-domain common-scale boundary
+pairing for a continuous compact original base and arbitrary valid
+nonnegative compact unit-mass profiles. No new nullity or profile law
+is assumed, and no ambient null set is restricted to a singular source.
+
+The final component endpoint scales by its OWN sharp raw ambient norm.
+The existing open-domain all-point bound makes norm zero imply that the
+literal sharp input is identically zero. Its derived representative is
+measurable, with essential norm bounded by the real logarithmic gain
+times that same sharp input norm. It retains both genuine L1 products,
+all native-L1 pairings, and the common-profile limit for continuous
+compact boundary tests. This is a native distribution-level output,
+not an equality at every prescribed physical conditional fiber.
+
+4 new modules / 753 new production lines / 6 new public /
+0 remaining private, plus one exact old visibility export.
+5 touched Lean files / 916 lines /
+9 public; 7 NEW registry entries.
+Two old public weight declarations remain registered exactly once.
+Counts: 4678 imports / 31711 blueprint / 29559 audit; 15 intended paths.
+[C717 source map](ORIGINAL_COMPONENT_SHARP_PROFILE_C717.md) records exact source/receipt hashes.
+
+Production47791 completed actual0: build91.168s and all7 actual-path
+strict checks169.165s, with trust0/warningAsError/autoImplicitfalse flags.
+Four new source logs, the existing visibility provider and umbrella are
+empty; all29559 audited declarations are unique and standard-only.
+Seven new registrations occur once; two old public weight theorems remain
+once. Root/independent exact receipt QA PASS. The old theorem has only its
+private qualifier removed; its original proof and prose are unchanged.
+Strict-results SHA256 c3f5e445ad4c09693ebe71094b472e5bd871424477dd5a955942d2539c0f5f8f.
+Only five evidence/resumption documents change after strict verification;
+all touched sources, registries, imports, transport and freezes remain fixed.
+Canonical-upsilon all-case signed output and compact-base sharp profile
+limits retain original source/clock/support and own-input norm semantics.
+No prescribed physical-fiber or unrestricted Delta law is claimed.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C717 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C716: Original component signed outputs and intrinsic case exhaustion
 
 C715 actually pushed 6b363f8b080241b29af462d953efb4ad7b483465, tree e0737a769adacce0d03ea1714ddad4b7640c356c.
