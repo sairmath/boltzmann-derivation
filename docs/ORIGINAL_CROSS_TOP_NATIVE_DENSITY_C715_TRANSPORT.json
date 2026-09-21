@@ -1,0 +1,368 @@
+{
+  "base": "8a4b6d922d1953afc72a79ea9a0a8fdaa7d4a381",
+  "branch": "proof/original-cross-top-marginal-c715",
+  "base_finalization": "tmp/c714-finalization.json",
+  "base_finalization_sha256": "a562120fc009b894c8e90a39f76ee7333db917f10fcd79acc1f207908b1b6134",
+  "inventory": {
+    "modules": 6,
+    "publics": 9,
+    "privates": 4,
+    "lines": 1395,
+    "intended_paths": 16,
+    "imports": 4669,
+    "blueprint": 31699,
+    "audit": 29547
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1408WindowedCrossBottomDensityGain.lean",
+      "target": "Boltzmann/Molecule/Definition93WindowedCrossBottomDensityGain.lean",
+      "source_sha256": "abc3c4ee7355ef3de1e9f713f987912942e2ddddfc35ae3bf382f5df40311e8a",
+      "sha256": "5955b5e3e7c1bfed2e2bf76d5a55ed1df6fb0ee196fae337a24bbe88105ae917",
+      "lines": 333,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.WindowedCrossBottomDensityGain.native_boundary_profile_le_power"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.WindowedCrossBottomDensityGain.lintegral_le_const_mul_of_support",
+          "Boltzmann.Molecule.WindowedCrossBottomDensityGain.exists_nonzero_of_lintegral_ne_zero",
+          "Boltzmann.Molecule.WindowedCrossBottomDensityGain.lintegral_three_le_of_support"
+        ]
+      },
+      "signature_sha256": [
+        "9f7f6ef6803df39f0399c15500576cae84bca31e4fc84f4a4a622e186e010a99"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.WindowedCrossBottomDensityGain.native_boundary_profile_le_power",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "9f7f6ef6803df39f0399c15500576cae84bca31e4fc84f4a4a622e186e010a99"
+        },
+        {
+          "name": "Boltzmann.Molecule.WindowedCrossBottomDensityGain.lintegral_le_const_mul_of_support",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "d36272138d2dada3deb3876472ba13407f0e8d9f9c4f35bca3af3e36f0e3a57e"
+        },
+        {
+          "name": "Boltzmann.Molecule.WindowedCrossBottomDensityGain.exists_nonzero_of_lintegral_ne_zero",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "1b3002dde67e56bbf25b53f7453718a6e4469f74b64682aa880b92a287f6c034"
+        },
+        {
+          "name": "Boltzmann.Molecule.WindowedCrossBottomDensityGain.lintegral_three_le_of_support",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "8a6ce8cbdededcc5aabfb1022ab1dee084f8143a24054425a6084c82c44227ee"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1408WindowedCrossBottomDensityGain.lean",
+        "source_sha256": "abc3c4ee7355ef3de1e9f713f987912942e2ddddfc35ae3bf382f5df40311e8a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1408WindowedCrossBottomDensityGain.olean",
+          "tmp/C1408WindowedCrossBottomDensityGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 31.982,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c715-reflected-native-density-strict-retry1/results.json",
+        "receipt_sha256": "b2fa337d331a049c02bfd429eb8382015f71f8e4334976203280acbe296215f4",
+        "log_path": "tmp/c715-reflected-native-density-strict-retry1/C1408WindowedCrossBottomDensityGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1409OriginalCrossTopActualDensityGain.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossTopActualDensityGain.lean",
+      "source_sha256": "91de548ed92d29c700c42c83641024573cc2c53f8cc12a0bf80c51357c1d8d5a",
+      "sha256": "b2926981cd68e9a7195df83aaf389a3f4f5136e055c83cef3602dad58ff64d4f",
+      "lines": 240,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.orderedBoundaryDensity",
+          "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.nativeBoundaryDensity",
+          "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.measurable_boundary_densities",
+          "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.normalized_nativeBoundaryDensity_le_power"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "1a545441dc29a26f9718651018476b2bcd087e80feae0ff923eaccd47e326943",
+        "daa8add663505e499c0734d978975ab87ae810a7b239777b846188b61c444fe1",
+        "c888c23a14e90a3c46a7c571e43551920da984504672beba545882368dcd9f43",
+        "cccb531f99406cf40ab1ccb3801425871bb79d1b483a7bb1f9325aeefe381980"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.orderedBoundaryDensity",
+          "kind": "def",
+          "private": false,
+          "sha256": "1a545441dc29a26f9718651018476b2bcd087e80feae0ff923eaccd47e326943"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.nativeBoundaryDensity",
+          "kind": "def",
+          "private": false,
+          "sha256": "daa8add663505e499c0734d978975ab87ae810a7b239777b846188b61c444fe1"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.measurable_boundary_densities",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "c888c23a14e90a3c46a7c571e43551920da984504672beba545882368dcd9f43"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.normalized_nativeBoundaryDensity_le_power",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "cccb531f99406cf40ab1ccb3801425871bb79d1b483a7bb1f9325aeefe381980"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1409OriginalCrossTopActualDensityGain.lean",
+        "source_sha256": "91de548ed92d29c700c42c83641024573cc2c53f8cc12a0bf80c51357c1d8d5a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1409OriginalCrossTopActualDensityGain.olean",
+          "tmp/C1409OriginalCrossTopActualDensityGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 59.059,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c715-reflected-native-density-strict-retry3/results.json",
+        "receipt_sha256": "d35215289a70213e90d2c45857013f52aad7373226f03bcabe281e01f94949e4",
+        "log_path": "tmp/c715-reflected-native-density-strict-retry3/C1409OriginalCrossTopActualDensityGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1410OriginalCrossTopBoundarySource.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossTopBoundarySource.lean",
+      "source_sha256": "62c74a7c1ef6f90cc198ea5d633d2dcf50c2f39b25510b1157731d6ba6c5f518",
+      "sha256": "fd464e772f1ed98c12099a29b1d6ff44ba98ec8a2be355a31aeb369604a9ca19",
+      "lines": 275,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossTopBoundarySource.exists_swapped_presentation_and_normalized_lintegral_joint_fixed_boundary_test"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalCrossTopBoundarySource.reflected_fixed_reader_of_sharing"
+        ]
+      },
+      "signature_sha256": [
+        "bd4e5aa8388b3180a909ca4778683d4095bf44f6992350562dac1f6308b16a82"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopBoundarySource.exists_swapped_presentation_and_normalized_lintegral_joint_fixed_boundary_test",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "bd4e5aa8388b3180a909ca4778683d4095bf44f6992350562dac1f6308b16a82"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopBoundarySource.reflected_fixed_reader_of_sharing",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "75399f8f06a48c73c648aece2007eec48f1cdebfb021aef8e02bef82fb5a4862"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1410OriginalCrossTopBoundarySource.lean",
+        "source_sha256": "62c74a7c1ef6f90cc198ea5d633d2dcf50c2f39b25510b1157731d6ba6c5f518",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1410OriginalCrossTopBoundarySource.olean",
+          "tmp/C1410OriginalCrossTopBoundarySource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 27.529,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c715-reflected-native-density-strict-retry3/results.json",
+        "receipt_sha256": "d35215289a70213e90d2c45857013f52aad7373226f03bcabe281e01f94949e4",
+        "log_path": "tmp/c715-reflected-native-density-strict-retry3/C1410OriginalCrossTopBoundarySource.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1411OriginalCrossTopBoundaryMarginal.lean",
+      "target": "Boltzmann/Molecule/Definition93OriginalCrossTopBoundaryMarginal.lean",
+      "source_sha256": "bcce36ce3a7cd6ad1d5f84babe84d730e30e5454ff8a78b5fd753031796db584",
+      "sha256": "1c697a0b1d93964881320b6752580294c152c7b0e515bee4de36920a7069b202",
+      "lines": 293,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossTopBoundaryMarginal.exists_swapped_presentation_and_native_marginal"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "9bf2cdb8a19fc541da48eb79f2a1b84989e8aff5f34b9add72eb62b04d9eda1f"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopBoundaryMarginal.exists_swapped_presentation_and_native_marginal",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "9bf2cdb8a19fc541da48eb79f2a1b84989e8aff5f34b9add72eb62b04d9eda1f"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1411OriginalCrossTopBoundaryMarginal.lean",
+        "source_sha256": "bcce36ce3a7cd6ad1d5f84babe84d730e30e5454ff8a78b5fd753031796db584",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1411OriginalCrossTopBoundaryMarginal.olean",
+          "tmp/C1411OriginalCrossTopBoundaryMarginal.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 31.628,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c715-reflected-native-density-strict-retry8/results.json",
+        "receipt_sha256": "88c8232fd48e7a8f51f60b288c9f3b0ca09e8185be075ab028e685649742fc7c",
+        "log_path": "tmp/c715-reflected-native-density-strict-retry8/C1411OriginalCrossTopBoundaryMarginal.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1412OriginalCrossTopNativeLogDensity.lean",
+      "target": "Boltzmann/Estimates/OriginalCrossTopNativeLogDensity.lean",
+      "source_sha256": "6c61b8ba8cc06903acc7f7f4df6200ee4b8924ff3cd0db35a7b251f9d3f9476e",
+      "sha256": "e688c5a4bc287f5f70c36e033a4869daf1d01ca46137cce8f37206c2138b6421",
+      "lines": 115,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossTopNativeLogDensity.normalized_nativeBoundaryDensity_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "d652e6c12ad0c13a0357eefc5a6412f4449be1bce59a37fc6eca1fb0977a2249"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopNativeLogDensity.normalized_nativeBoundaryDensity_le_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "d652e6c12ad0c13a0357eefc5a6412f4449be1bce59a37fc6eca1fb0977a2249"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1412OriginalCrossTopNativeLogDensity.lean",
+        "source_sha256": "6c61b8ba8cc06903acc7f7f4df6200ee4b8924ff3cd0db35a7b251f9d3f9476e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1412OriginalCrossTopNativeLogDensity.olean",
+          "tmp/C1412OriginalCrossTopNativeLogDensity.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.517,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c715-reflected-native-density-strict-retry8/results.json",
+        "receipt_sha256": "88c8232fd48e7a8f51f60b288c9f3b0ca09e8185be075ab028e685649742fc7c",
+        "log_path": "tmp/c715-reflected-native-density-strict-retry8/C1412OriginalCrossTopNativeLogDensity.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1413OriginalCrossTopActualLogMarginalGain.lean",
+      "target": "Boltzmann/Estimates/OriginalCrossTopActualLogMarginalGain.lean",
+      "source_sha256": "2b50390b0fdbd9c81779d1c2ae2205de88ae5e96d9a84bc882bfde8bf524aafb",
+      "sha256": "b08aa452c896c5c58f5351470cf38b8c6dad3b293af206aab39a82a433a7ed7a",
+      "lines": 139,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalCrossTopActualLogMarginalGain.normalized_rnDeriv_le_and_marginal_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "b8da521668ac0b434d83ea814414f0e049bffab7103395c743d6c36fc23ac436"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalCrossTopActualLogMarginalGain.normalized_rnDeriv_le_and_marginal_le_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "b8da521668ac0b434d83ea814414f0e049bffab7103395c743d6c36fc23ac436"
+        }
+      ],
+      "scratch_receipt": {
+        "source": "tmp/C1413OriginalCrossTopActualLogMarginalGain.lean",
+        "source_sha256": "2b50390b0fdbd9c81779d1c2ae2205de88ae5e96d9a84bc882bfde8bf524aafb",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1413OriginalCrossTopActualLogMarginalGain.olean",
+          "tmp/C1413OriginalCrossTopActualLogMarginalGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.914,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c715-reflected-native-density-strict-retry8/results.json",
+        "receipt_sha256": "88c8232fd48e7a8f51f60b288c9f3b0ca09e8185be075ab028e685649742fc7c",
+        "log_path": "tmp/c715-reflected-native-density-strict-retry8/C1413OriginalCrossTopActualLogMarginalGain.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.WindowedCrossBottomDensityGain.native_boundary_profile_le_power",
+    "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.orderedBoundaryDensity",
+    "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.nativeBoundaryDensity",
+    "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.measurable_boundary_densities",
+    "Boltzmann.Molecule.OriginalCrossTopActualDensityGain.normalized_nativeBoundaryDensity_le_power",
+    "Boltzmann.Molecule.OriginalCrossTopBoundarySource.exists_swapped_presentation_and_normalized_lintegral_joint_fixed_boundary_test",
+    "Boltzmann.Molecule.OriginalCrossTopBoundaryMarginal.exists_swapped_presentation_and_native_marginal",
+    "Boltzmann.Molecule.OriginalCrossTopNativeLogDensity.normalized_nativeBoundaryDensity_le_log",
+    "Boltzmann.Molecule.OriginalCrossTopActualLogMarginalGain.normalized_rnDeriv_le_and_marginal_le_log"
+  ],
+  "transform": "Six exact import/status-only promotions, with no old-source or visibility exceptions. Two public density definitions, seven public theorems and four private helpers have frozen named/kinded headers; the shared density declaration context is also frozen. Current source bytes require individual own-label strict success. Window-general native gain allows arbitrary sets, infinite test bounds and native dimension-two sphere mass; its concrete original support consumer retains reflected oldG/oldF windows and original D(-sG,-sF). The genuine auxiliary presentation precedes analytic parameters. Exact whole-source fixed/raw tests give the original ALL-fixed weighted marginal equal to native volume.withDensity the explicit unnormalized density, and RN identification only native-AE. Original normalization cancels exactly one positive finite radius factor, preserving infinite weights. The coefficient-one logarithmic native bound uses the existing scalar theorem and real exponent ((d-1)+2)*Cstar+1; its threshold precedes upsilon/Cstar/Q. Actual absolute-Q weighted marginal/RN domination follows without finite source, global L1 or supplied density/source law. No signed pairing, compact profile, every-prescribed physical fiber, reflected graph identity, unrestricted Delta or full Proposition9.3/Section6 claim."
+}

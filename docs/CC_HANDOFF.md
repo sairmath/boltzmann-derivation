@@ -1,5 +1,76 @@
 # CC handoff: Boltzmann formalization
 
+## C715: Original cross-top native density and logarithmic marginal gain
+
+C714 actually pushed 8a4b6d922d1953afc72a79ea9a0a8fdaa7d4a381, tree 932c9c754be0b4a772f0549878815e1ba3c6968a.
+Its production build completed actual0/137.769s and
+all9 actual-path strict checks completed actual0/237.675s.
+The unchanged full verification completed actual0/126.007s,
+with log SHA256 355f7b7890e82d1ddf157c14577bd484953cf0b759efc39998fb05deb48aa1ab.
+The actual pushed receipt is `tmp/c714-finalization.json`,
+SHA256 a562120fc009b894c8e90a39f76ee7333db917f10fcd79acc1f207908b1b6134.
+These historical C714 results are not C715 production evidence.
+
+C715 consumes the proved original reflected Case2 source without changing
+the graph, edges, signed clocks, original bond1/1 configuration or fixed
+F.top0/G.bottom1 labels. The explicit native ordered and ALL-fixed density
+retain both unnormalized radius factors c*c, where c=ofReal(epsilon^(d-1)).
+The original associated factor is c^-1 and cancels exactly one finite
+positive c, including when weights or integrals are infinite.
+
+The auxiliary swapped presentation is genuinely constructed before all
+analytic parameters in the source and marginal existence theorems. The
+SAME complete original raw test, and joint fixed/raw test where required,
+are preserved. Reflected original windows have native length tau; the
+original domain remains D(-sG,-sF), not a substituted positive-time domain.
+The window-general analytic helper has explicit actual-fiber support
+hypotheses; the original consumer derives them from SAME original-Q
+support. No transformed support premise is added to the final endpoints.
+
+Measurable nonnegative weights yield an exact equality of the original
+ALL-fixed weighted marginal with native volume.withDensity of the explicit
+density, and RN identification only native-volume almost everywhere.
+Pointwise estimates of that explicit density hold at every native fixed
+tuple. These are not pointwise identifications of prescribed physical
+conditional fibers. Native perpendicular volume and sphere mass, including
+the dimension-two S0, are unchanged and not normalized or assumed atomless.
+
+The actual power gain uses epsilon<=1/64 and real 0<upsilon<1/(6*d).
+For radius abs(log epsilon)^Cstar, an existing native ball/sphere scalar
+theorem gives coefficient one and real log exponent
+(((d-1:Nat):Real)+2)*Cstar+1. Its explicit minimum scale depends on the
+native reference, dimension and tau, not on upsilon, Cstar or Q.
+The actual absolute-value weighted real-Q marginal then obeys the
+logarithmic RN AE bound and normalized measure domination.
+
+No supplied source equality or density law, finite source/profile/test mass,
+global Q-L1 or new Jacobian premise is assumed. No ambient-AE fact is
+restricted to a singular fiber. C715 adds no signed pairing, common-profile limit,
+component dispatcher, prescribed physical fiber or full P9.3/Section6
+claim. All historical source files and visibility remain unchanged.
+
+6 new modules / 1395 production lines / 9 public /
+4 private; 16 intended paths, with NO old-source edits.
+Counts: 4669 imports / 31699 blueprint / 29547 audit.
+[C715 source map](ORIGINAL_CROSS_TOP_NATIVE_DENSITY_C715.md) records exact source and receipt hashes.
+
+Production16856 completed actual0: build173.48s and all8 actual-path
+strict checks257.3s, with trust0/warningAsError/autoImplicitfalse flags.
+Six source logs plus umbrella are empty; all29547 audited declarations are
+unique and standard-only. Nine new public registrations occur once and all
+four private declarations are excluded. Root/independent exact receipt QA PASS.
+Strict-results SHA256 1be5ff9c85a551531f416a8fda0e06e0337fa8333b77a056108488bdfeb06a25.
+Only five evidence/resumption documents change; the exact six promoted
+sources, public registries, current freeze/transport and all old proofs
+remain unchanged. The actual reflected marginal/RN and coefficient-one
+logarithmic gain retain SAME original support and the original ALL-fixed reader;
+no signed pairing, profile limit or physical fixed-fiber law is claimed.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C715 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C714: Original cross-top reflection and native boundary source
 
 C713 actually pushed 4bb059881d479ad841a97ed5be327e39f4df21d9, tree 41b7b117181ba1e9c22bd0ed68e9b3f4981953a7.
