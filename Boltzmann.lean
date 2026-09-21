@@ -112,6 +112,7 @@ import Boltzmann.Estimates.ActualSecondSerialVelocityLogGain
 import Boltzmann.Estimates.ActualSolutionCharacteristicL1
 import Boltzmann.Estimates.ActualSolutionFreeTransportL1
 import Boltzmann.Estimates.ActualSupportLogPowers
+import Boltzmann.Estimates.ActualWeakVelocityUnionGain
 import Boltzmann.Estimates.AllVelocityCollisionCongruence
 import Boltzmann.Estimates.AllVelocityPointwiseDuhamel
 import Boltzmann.Estimates.AllVelocityRepresentativeDuhamel
@@ -316,6 +317,7 @@ import Boltzmann.Estimates.OriginalTwoTopSerialUniformLogGain
 import Boltzmann.Estimates.OriginalTwoTopSignedRadonNikodymGain
 import Boltzmann.Estimates.OriginalTwoTopUniformLogCoefficient
 import Boltzmann.Estimates.OriginalTwoTopUniformLogGain
+import Boltzmann.Estimates.OriginalWeakVelocityEventGain
 import Boltzmann.Estimates.OutgoingOriginalCBoundedEitherGain
 import Boltzmann.Estimates.OutgoingOriginalCDistinctLayerLogGain
 import Boltzmann.Estimates.OutgoingOriginalCFunctionalBound
@@ -2368,6 +2370,8 @@ import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
 import Boltzmann.Molecule.ActualCollisionWordReachability
 import Boltzmann.Molecule.ActualCollisionWordTransferIntegral
 import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
+import Boltzmann.Molecule.ActualContactClockBoundary
+import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
 import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
 import Boltzmann.Molecule.ActualOpenGapTerminalWord
 import Boltzmann.Molecule.ActualOpenGapWordRelabeling
@@ -4499,6 +4503,7 @@ import Boltzmann.Molecule.OneCollisionReductionFixedBottom
 import Boltzmann.Molecule.OriginalEdgePhaseBoundaryNullity
 import Boltzmann.Molecule.OriginalFreeUpsilonBoundarySourceGain
 import Boltzmann.Molecule.OriginalFreeUpsilonBranchBoundarySourceGain
+import Boltzmann.Molecule.OriginalNondegenerateFrontier
 import Boltzmann.Molecule.OriginalNondegenerateIntegralSplitting
 import Boltzmann.Molecule.OriginalNonserialCCActualSupport
 import Boltzmann.Molecule.OriginalNonserialCCBoundarySourceGain
@@ -4537,6 +4542,7 @@ import Boltzmann.Molecule.OriginalPointwiseNondegenerateCell
 import Boltzmann.Molecule.OriginalSharpCompactExtension
 import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
 import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
+import Boltzmann.Molecule.OriginalWeakVelocityEvent
 import Boltzmann.Molecule.OvSegment
 import Boltzmann.Molecule.Parent
 import Boltzmann.Molecule.PartialEquivSourceFiberTransfer

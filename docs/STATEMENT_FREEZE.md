@@ -1,5 +1,106 @@
 # Statement review and freeze ledger
 
+## C726: Original weak-velocity source gain and contact boundaries
+
+C725 actually pushed 865adcbcb4d897484ad48a9de421973364b7ed1b, tree f7c7b57ddef900151c6cac274aaf975dd958ee4a.
+Its production build completed actual0/73.419s and
+all6 actual-path strict checks completed actual0/144.936s.
+The unchanged full verification completed actual0/130.964s,
+with log SHA256 add476d5235bf1c01909e3cb83cca3133926724d8a9baf51428f99adbe948517.
+The actual pushed receipt is `tmp/c725-finalization.json`,
+SHA256 1d8f0304e86df8ced78aecea5a6ba2fe28fc9cdb25d25aca1e68e2dad1348b50.
+These historical C725 results are not C726 production evidence.
+
+C726 combines a literal original weak-velocity event estimate with
+single-contact gap-level nullity and a topological frontier inclusion.
+It does not yet lift those nullities to the original two-contact joint
+source; that separate C1458 step is explicitly outside this checkpoint.
+
+C1452 retains all six unordered velocity pairs of the complete actual
+contact joint. Native normal/perpendicular coordinates identify their
+positive levels with |a|, norm w or norm(a*omega+w) levels. Genuine
+product Haar transport proves these levels null, including a
+zero-dimensional perpendicular space. The native normal sphere is not
+assumed atomless: its S0 case and actual flux are unchanged.
+
+C1453 forms the six literal closed pair events in slot order
+bottom0, bottom1, top0, top1. They need not be disjoint. Their positive
+indicator times abs Q sum dominates the SAME union-restricted signed Q.
+All six existing actual pair estimates supply the summands' L1, so
+union L1 is a conclusion, not an extra premise. The retained original
+fixed-bottom tuple is arbitrary. Original strict D, all original
+position/velocity boxes, signed source measure and epsilon factor remain.
+For d>=2 and EVERY real 0<upsilon<1/2, a threshold depending only on
+dimension and layer width precedes upsilon, fixed tuple, Cx/Cv, centers
+and Q. It uses max 6(max Kball Kcross). The full real exponent
+max 1(max(d*Cv+1)(2*Cv+1))+1 absorbs six into one logarithmic power,
+including negative Cv; no pair is chosen uniformly on the support.
+
+C1454 defines the genuine existential event over DISTINCT original
+incident edges, including fixed edges. Finite coordinate measurability
+and actual presentation coverage give inclusion in the six-pair union.
+No equality with that union or extra slot-edge distinctness is assumed.
+Its canonical specialization equals the existing pointwise weak-atom
+predicate only under exact original scale and velocity-reader matches.
+
+C1455 keeps the actual slot-zero signed clock. Under its native angular
+surface measure a positive absolute gap level consists of two
+real-time singletons, hence is null without finite velocity/time tails.
+No dimension or atomlessness-of-sphere premise is added.
+
+C1456 applies C1453 to the SAME original weak-event indicator of Q.
+C1454's inclusion leaves that selected test unchanged. Measurability,
+bound and inherited original D/phase-box support are derived; source
+L1 and the exact coefficient-one log gain follow with all retained
+fixed-end, presentation, schedule, kind and support hypotheses intact.
+
+C1457 proves only that the strict original nondegenerate cell's frontier
+is contained in a clock level or a DISTINCT original incident-velocity
+level. It supplies no source-nullity premise or inference. Connecting
+single-contact nullities to this joint-source frontier remains separate.
+There is no component-geometry removal, reflected retained-fixed
+orientation, algorithmic cell selection, arbitrary ambient-essential-
+norm trace, discontinuous profile limit, native singular cut, every-fixed
+physical law, unrestricted Delta or full P9.2/P9.3/P9.7/Section6 closure.
+External Sections3--5/12--15/newBFK ownership remains unchanged.
+
+6 new modules / 888 production lines / 18 public /
+2 private; 16 intended paths, with NO old-source edits.
+Counts: 4713 imports / 31776 blueprint / 29624 audit.
+[C726 source map](ORIGINAL_WEAK_VELOCITY_SOURCE_C726.md) records exact source and receipt hashes.
+
+Production71435 completed actual0: build109.436s and all8 actual-path
+strict checks189.701s, with trust0/warningAsError/autoImplicitfalse flags.
+Six source logs plus umbrella are empty; all29624 audited declarations
+are unique and standard-only. Eighteen public registrations occur once;
+both private theorems remain excluded. Root and independent exact receipt
+QA PASS.
+Strict-results SHA256 b7cc13f526b21f4f3a1996e6a34cc6c0d69493bd847589ba8136d5dd03f67f5f.
+Only five evidence/resumption documents change; all six sources, twenty
+named headers (five public defs/thirteen public theorems/two private
+theorems), empty contexts, registries, current metadata and historical
+proofs/freezes remain unchanged.
+The literal original weak-event indicator Q has derived actual one-C
+retained-source L1 and coefficient-one logarithmic gain. The six-pair
+cover is an inclusion, not an event equality or a uniformly selected pair.
+Original signed D/all-edge boxes, arbitrary retained fixed tuple,
+dimension/width threshold before free upsilon and test data, full maximum
+of real log exponents and epsilon normalization remain unchanged.
+Positive relative-velocity and clock levels are null under the actual
+SINGLE-contact surface, preserving flux, signed clock and native S0 mass.
+The original nondegenerate-cell frontier result is only topological.
+No original two-contact source-nullity or profile limit follows yet;
+the separate genuine lift and all later drafts remain excluded.
+No component-geometry reduction, reflected retained orientation,
+algorithmic selection, source-L1/finite-source premise, ambient norm trace,
+native cut/composition, every-fixed physical law, unrestricted Delta,
+full P9.2/P9.3/P9.7/Section6 or external algorithmic result is claimed.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C726 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C725: Original nondegenerate event and exact signed splitting
 
 C724 actually pushed df3e674a77966da913b07db35b0618673c5466a5, tree e24699c1dfb8ac0d74c9d52e8a825140e286e1ad.

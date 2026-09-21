@@ -1,0 +1,441 @@
+{
+  "base": "865adcbcb4d897484ad48a9de421973364b7ed1b",
+  "branch": "proof/original-weak-velocity-source-c726",
+  "base_finalization": "tmp/c725-finalization.json",
+  "base_finalization_sha256": "1d8f0304e86df8ced78aecea5a6ba2fe28fc9cdb25d25aca1e68e2dad1348b50",
+  "inventory": {
+    "modules": 6,
+    "publics": 18,
+    "privates": 2,
+    "lines": 888,
+    "intended_paths": 16,
+    "imports": 4713,
+    "blueprint": 31776,
+    "audit": 29624
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1452ActualContactRelativeVelocityBoundary.lean",
+      "target": "Boltzmann/Molecule/ActualContactRelativeVelocityBoundary.lean",
+      "source_sha256": "9135152ee826efe73e23dcdc7b5bad78263a303349c40f14787bc7a1280d9366",
+      "sha256": "390b8a0ff4638b4486b0cc9ae52ab0915937b20cfba48030c7f9d49cb4a8da6f",
+      "lines": 177,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.velocityBoundary",
+          "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.partnerOutputJoint_mem_velocityBoundary_iff",
+          "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.native_coordinate_boundary_eq_zero",
+          "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.surface_velocityBoundary_eq_zero"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.measurableSet_velocityBoundary"
+        ]
+      },
+      "signature_sha256": [
+        "33873073e87f3d5af7e839b90720fe0c6328d33d3be4290c1310ca48ca7fecb0",
+        "df6844c942a5bd4904c055776b60790233e4db5ba1e8e1145ad5bbc1ac988514",
+        "5e981ceaf5485bde3ff8e28a24bbbd8529a7d424a9f1df5a576ce90e6548d721",
+        "1b6fde8acfa33b40868122a16052a9f0ef31834f7596a5cab5667be4db2e2560"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.velocityBoundary",
+          "kind": "def",
+          "private": false,
+          "sha256": "33873073e87f3d5af7e839b90720fe0c6328d33d3be4290c1310ca48ca7fecb0"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.partnerOutputJoint_mem_velocityBoundary_iff",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "df6844c942a5bd4904c055776b60790233e4db5ba1e8e1145ad5bbc1ac988514"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.native_coordinate_boundary_eq_zero",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "5e981ceaf5485bde3ff8e28a24bbbd8529a7d424a9f1df5a576ce90e6548d721"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.surface_velocityBoundary_eq_zero",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "1b6fde8acfa33b40868122a16052a9f0ef31834f7596a5cab5667be4db2e2560"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.measurableSet_velocityBoundary",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "5328cd42b6c15f7ae2e183fd5ee30708859068012101b7467ad81f5bfa83ec9f"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1452ActualContactRelativeVelocityBoundary.lean",
+        "source_sha256": "9135152ee826efe73e23dcdc7b5bad78263a303349c40f14787bc7a1280d9366",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1452ActualContactRelativeVelocityBoundary.olean",
+          "tmp/C1452ActualContactRelativeVelocityBoundary.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.067,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c726-contact-boundary-weak-event-strict-retry1/results.json",
+        "receipt_sha256": "4dcdb310db04ce5f972921c097b9e897d7d0d84d5db8a4359009bf2d4c78610c",
+        "log_path": "tmp/c726-contact-boundary-weak-event-strict-retry1/C1452ActualContactRelativeVelocityBoundary.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1453ActualWeakVelocityUnionGain.lean",
+      "target": "Boltzmann/Estimates/ActualWeakVelocityUnionGain.lean",
+      "source_sha256": "113ab854e68d0cfae84f6d2dd2961c6fabaa92e7f8797f0bdde8bcbde3912979",
+      "sha256": "8cd4ec33449def2a8d398e285ffd6c9b0a63aa852b598ca4f63b173a9b504b2b",
+      "lines": 279,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualWeakVelocityUnionGain.pairEvent",
+          "Boltzmann.Molecule.ActualWeakVelocityUnionGain.event",
+          "Boltzmann.Molecule.ActualWeakVelocityUnionGain.measurableSet_pairEvent",
+          "Boltzmann.Molecule.ActualWeakVelocityUnionGain.measurableSet_event",
+          "Boltzmann.Molecule.ActualWeakVelocityUnionGain.thresholdCoefficient",
+          "Boltzmann.Molecule.ActualWeakVelocityUnionGain.integrable_and_abs_normalizedIntegral_le_velocity_union_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualWeakVelocityUnionGain.integrable_union_and_abs_scaled_integral_le"
+        ]
+      },
+      "signature_sha256": [
+        "0d1e8fc040356f9c99242a74870a73f2cbd62d685ff3d5c34979eb3659835fb5",
+        "658d07cf20a2d17bbe81ef14798c7ce0f1ad3c03cce9da95347392d520e136fc",
+        "93f9656f65acdde2380d913683c67fade71a166dc04ad4ce7183a01cf7d67ca3",
+        "e9e00d150e08dd2692d13abcbf6ed5267eda6ae0459c34b42c9bc4a0904dc6db",
+        "3539f79c5340e3be1bc3a8e4f17853d3c5e5cac771570232bdb63bd64c84a9b9",
+        "35205fe42e5c6014d3927e1ed7c753eeb01ab1cd17501305f7afa914e46fd3b0"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualWeakVelocityUnionGain.pairEvent",
+          "kind": "def",
+          "private": false,
+          "sha256": "0d1e8fc040356f9c99242a74870a73f2cbd62d685ff3d5c34979eb3659835fb5"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualWeakVelocityUnionGain.event",
+          "kind": "def",
+          "private": false,
+          "sha256": "658d07cf20a2d17bbe81ef14798c7ce0f1ad3c03cce9da95347392d520e136fc"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualWeakVelocityUnionGain.measurableSet_pairEvent",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "93f9656f65acdde2380d913683c67fade71a166dc04ad4ce7183a01cf7d67ca3"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualWeakVelocityUnionGain.measurableSet_event",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "e9e00d150e08dd2692d13abcbf6ed5267eda6ae0459c34b42c9bc4a0904dc6db"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualWeakVelocityUnionGain.thresholdCoefficient",
+          "kind": "def",
+          "private": false,
+          "sha256": "3539f79c5340e3be1bc3a8e4f17853d3c5e5cac771570232bdb63bd64c84a9b9"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualWeakVelocityUnionGain.integrable_and_abs_normalizedIntegral_le_velocity_union_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "35205fe42e5c6014d3927e1ed7c753eeb01ab1cd17501305f7afa914e46fd3b0"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualWeakVelocityUnionGain.integrable_union_and_abs_scaled_integral_le",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "a9addd59a538bec80e4c2d5fd09aad1a14d9229e3d6ef57d19a87a2369c08779"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1453ActualWeakVelocityUnionGain.lean",
+        "source_sha256": "113ab854e68d0cfae84f6d2dd2961c6fabaa92e7f8797f0bdde8bcbde3912979",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1453ActualWeakVelocityUnionGain.olean",
+          "tmp/C1453ActualWeakVelocityUnionGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.869,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c726-weak-event-clock-frontier-strict-retry3/results.json",
+        "receipt_sha256": "1d7318bd0677ccd9300fd0880024350cf919029d066152ec7ea5d8d1f244ebb0",
+        "log_path": "tmp/c726-weak-event-clock-frontier-strict-retry3/C1453ActualWeakVelocityUnionGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1454OriginalWeakVelocityEvent.lean",
+      "target": "Boltzmann/Molecule/OriginalWeakVelocityEvent.lean",
+      "source_sha256": "52204a3f2799861cc004cadd6b962654b41870e3de2b68f78f815780a33245fc",
+      "sha256": "97526bfd3174d074c631f8313650f08aca0a6b89619a6a95b2bf53d41c3d95cd",
+      "lines": 139,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalWeakVelocityEvent.event",
+          "Boltzmann.Molecule.OriginalWeakVelocityEvent.measurableSet_event",
+          "Boltzmann.Molecule.OriginalWeakVelocityEvent.incident_eq_one_of_four",
+          "Boltzmann.Molecule.OriginalWeakVelocityEvent.mem_event_implies_six_pairs",
+          "Boltzmann.Molecule.OriginalWeakVelocityEvent.mem_event_iff_weaklyDegenerateAtom"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "fce7745e7180d4f22d44f5f3688cecd8d9749db9a26545d7dee1e65d744025fa",
+        "2d8c513fbbe67bd1804756a29f9ef4012d1bcf64d05c7822a3d74bfa5fbda262",
+        "dceb3f961220747161891e1f767e5b51f18202df75d43bcd57206f00d8572d46",
+        "ea2872ef89c16b47b1489ee58c436f16a0b1a3f2254ae377a801ca02ecb8c1f1",
+        "d105e54e3834e37df6deada1edaea198930014ab3e7969bee26a03a4952d1aa8"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalWeakVelocityEvent.event",
+          "kind": "def",
+          "private": false,
+          "sha256": "fce7745e7180d4f22d44f5f3688cecd8d9749db9a26545d7dee1e65d744025fa"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalWeakVelocityEvent.measurableSet_event",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "2d8c513fbbe67bd1804756a29f9ef4012d1bcf64d05c7822a3d74bfa5fbda262"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalWeakVelocityEvent.incident_eq_one_of_four",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "dceb3f961220747161891e1f767e5b51f18202df75d43bcd57206f00d8572d46"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalWeakVelocityEvent.mem_event_implies_six_pairs",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "ea2872ef89c16b47b1489ee58c436f16a0b1a3f2254ae377a801ca02ecb8c1f1"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalWeakVelocityEvent.mem_event_iff_weaklyDegenerateAtom",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "d105e54e3834e37df6deada1edaea198930014ab3e7969bee26a03a4952d1aa8"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1454OriginalWeakVelocityEvent.lean",
+        "source_sha256": "52204a3f2799861cc004cadd6b962654b41870e3de2b68f78f815780a33245fc",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1454OriginalWeakVelocityEvent.olean",
+          "tmp/C1454OriginalWeakVelocityEvent.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 24.335,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c726-weak-event-clock-frontier-strict-retry3/results.json",
+        "receipt_sha256": "1d7318bd0677ccd9300fd0880024350cf919029d066152ec7ea5d8d1f244ebb0",
+        "log_path": "tmp/c726-weak-event-clock-frontier-strict-retry3/C1454OriginalWeakVelocityEvent.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1455ActualContactClockBoundary.lean",
+      "target": "Boltzmann/Molecule/ActualContactClockBoundary.lean",
+      "source_sha256": "70ac6fae3735fc039712fc1d3c276a6233fe8e2b818686bba7bb9d55ced0d3a1",
+      "sha256": "0a92b8916ab2c03c1bbfdcee48350f6242c491f4cbc9cac79365fe5e5b9ff39f",
+      "lines": 84,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualContactClockBoundary.surfaceParameterMeasure_clock_level_eq_zero"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "18678dfd3521d8258a76570b24390a01a57e96177c1b5e8f2feff75b6a1b2c20"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualContactClockBoundary.surfaceParameterMeasure_clock_level_eq_zero",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "18678dfd3521d8258a76570b24390a01a57e96177c1b5e8f2feff75b6a1b2c20"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1455ActualContactClockBoundary.lean",
+        "source_sha256": "70ac6fae3735fc039712fc1d3c276a6233fe8e2b818686bba7bb9d55ced0d3a1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1455ActualContactClockBoundary.olean",
+          "tmp/C1455ActualContactClockBoundary.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.425,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c726-weak-event-clock-frontier-strict-retry3/results.json",
+        "receipt_sha256": "1d7318bd0677ccd9300fd0880024350cf919029d066152ec7ea5d8d1f244ebb0",
+        "log_path": "tmp/c726-weak-event-clock-frontier-strict-retry3/C1455ActualContactClockBoundary.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1456OriginalWeakVelocityEventGain.lean",
+      "target": "Boltzmann/Estimates/OriginalWeakVelocityEventGain.lean",
+      "source_sha256": "47ce901e0c75e816047d2a55cd244ff1821de385f04fc8bbc351b648a181d821",
+      "sha256": "14e41ebee271b48c091189a7a9e9c39ed8df9e76cf2b4191c8f147d870adf441",
+      "lines": 132,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalWeakVelocityEventGain.integrable_and_abs_normalizedIntegral_le_weak_velocity_event_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "f96defdf101c9080e914d2bd3b448dc4861a5a2547826d170531013443c46add"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalWeakVelocityEventGain.integrable_and_abs_normalizedIntegral_le_weak_velocity_event_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "f96defdf101c9080e914d2bd3b448dc4861a5a2547826d170531013443c46add"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1456OriginalWeakVelocityEventGain.lean",
+        "source_sha256": "47ce901e0c75e816047d2a55cd244ff1821de385f04fc8bbc351b648a181d821",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1456OriginalWeakVelocityEventGain.olean",
+          "tmp/C1456OriginalWeakVelocityEventGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.095,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c726-weak-event-clock-frontier-strict-retry3/results.json",
+        "receipt_sha256": "1d7318bd0677ccd9300fd0880024350cf919029d066152ec7ea5d8d1f244ebb0",
+        "log_path": "tmp/c726-weak-event-clock-frontier-strict-retry3/C1456OriginalWeakVelocityEventGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1457OriginalNondegenerateFrontier.lean",
+      "target": "Boltzmann/Molecule/OriginalNondegenerateFrontier.lean",
+      "source_sha256": "d3289b2e8e53879cf03d026b042128cd42652771ed024c3e87905847ec7a9272",
+      "sha256": "b5a433086540822a5a3726b993d4f56b1d74d7216209cf4d9ca2312f6fb74e58",
+      "lines": 77,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNondegenerateFrontier.frontier_cell_subset_gap_levels"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "2646c1289cdd5876405042cf0024042a43ed4d33fc1bda9869413b8873718b5c"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalNondegenerateFrontier.frontier_cell_subset_gap_levels",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "2646c1289cdd5876405042cf0024042a43ed4d33fc1bda9869413b8873718b5c"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1457OriginalNondegenerateFrontier.lean",
+        "source_sha256": "d3289b2e8e53879cf03d026b042128cd42652771ed024c3e87905847ec7a9272",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1457OriginalNondegenerateFrontier.olean",
+          "tmp/C1457OriginalNondegenerateFrontier.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.404,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c726-weak-event-clock-frontier-strict-retry3/results.json",
+        "receipt_sha256": "1d7318bd0677ccd9300fd0880024350cf919029d066152ec7ea5d8d1f244ebb0",
+        "log_path": "tmp/c726-weak-event-clock-frontier-strict-retry3/C1457OriginalNondegenerateFrontier.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.velocityBoundary",
+    "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.partnerOutputJoint_mem_velocityBoundary_iff",
+    "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.native_coordinate_boundary_eq_zero",
+    "Boltzmann.Molecule.ActualContactRelativeVelocityBoundary.surface_velocityBoundary_eq_zero",
+    "Boltzmann.Molecule.ActualWeakVelocityUnionGain.pairEvent",
+    "Boltzmann.Molecule.ActualWeakVelocityUnionGain.event",
+    "Boltzmann.Molecule.ActualWeakVelocityUnionGain.measurableSet_pairEvent",
+    "Boltzmann.Molecule.ActualWeakVelocityUnionGain.measurableSet_event",
+    "Boltzmann.Molecule.ActualWeakVelocityUnionGain.thresholdCoefficient",
+    "Boltzmann.Molecule.ActualWeakVelocityUnionGain.integrable_and_abs_normalizedIntegral_le_velocity_union_log",
+    "Boltzmann.Molecule.OriginalWeakVelocityEvent.event",
+    "Boltzmann.Molecule.OriginalWeakVelocityEvent.measurableSet_event",
+    "Boltzmann.Molecule.OriginalWeakVelocityEvent.incident_eq_one_of_four",
+    "Boltzmann.Molecule.OriginalWeakVelocityEvent.mem_event_implies_six_pairs",
+    "Boltzmann.Molecule.OriginalWeakVelocityEvent.mem_event_iff_weaklyDegenerateAtom",
+    "Boltzmann.Molecule.ActualContactClockBoundary.surfaceParameterMeasure_clock_level_eq_zero",
+    "Boltzmann.Molecule.OriginalWeakVelocityEventGain.integrable_and_abs_normalizedIntegral_le_weak_velocity_event_log",
+    "Boltzmann.Molecule.OriginalNondegenerateFrontier.frontier_cell_subset_gap_levels"
+  ],
+  "transform": "Six exact import/status-only promotions, four in Molecule and two in Estimates, preserve original namespaces, all eighteen frozen public headers (five definitions/thirteen theorems), both frozen private theorem headers, empty shared contexts and one current-hash own-label successful strict row per source. C1452 identifies all six actual contact relative-velocity levels in native normal/perpendicular coordinates and proves positive-level nullity under the genuine slot-zero surface measure, including zero-dimensional perpendicular Haar volume and unchanged native S0 normal mass. C1453 applies all six existing actual one-C-atom velocity gains to positive pair-indicator absolute-Q tests, derives union L1 without a source-L1 premise, preserves arbitrary retained fixed-bottom tuple, original signed D/all-edge phase boxes and epsilon factor, then absorbs six into one extra log power under a dimension/width threshold before free upsilon and test parameters; the full maximum of real exponents handles negative Cv. C1454 defines the actual distinct-incident-edge existential event, proves Borel measurability and inclusion in the six literal presentation pairs, and identifies the existing pointwise weak-atom predicate only under matching scale/velocity readers. C1455 proves positive clock-gap levels null for the actual single-contact surface from its signed real clock. C1456 estimates the SAME original weak-event indicator of Q via the proved inclusion, without an event equality or uniformly selected pair. C1457 gives only a topological frontier inclusion in clock/incident-velocity level sets. Neither the single-surface nullities nor that inclusion assert joint two-contact source nullity: C1458 is excluded and remains a separate lift. No arbitrary component geometry, reflected retained orientation, ambient-essential-norm trace, arbitrary discontinuous profile convergence, algorithmic splitting selection, native singular cutting/composition, every-fixed physical law, unrestricted Delta or full P9.2/P9.3/P9.7/Section6 closure. Existing external Sections3--5/12--15/newBFK ownership and all old sources/historical freezes remain unchanged. Only C1452--C1457 are included."
+}
