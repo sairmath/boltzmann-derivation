@@ -1,0 +1,357 @@
+{
+  "base": "281cfbbef665884dba358f9c2f3dafa33003f502",
+  "branch": "proof/actual-o-composite-supported-norm-c730",
+  "base_finalization": "tmp/c729-finalization.json",
+  "base_finalization_sha256": "9793656599583e91d68aea658c0c399a00265f9a73e3c9d43f0b6cb081cbb9a3",
+  "inventory": {
+    "modules": 5,
+    "publics": 11,
+    "privates": 2,
+    "lines": 850,
+    "intended_paths": 15,
+    "imports": 4726,
+    "blueprint": 31806,
+    "audit": 29654
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1465ActualOCompositeWeakEvent.lean",
+      "target": "Boltzmann/Molecule/ActualOCompositeWeakEvent.lean",
+      "source_sha256": "609c3009f990b7d9ee85a641f2038098fdb7681b51b791f4531e9999d194dd05",
+      "sha256": "0788cf906bd441af228b4549b9fdf7bab0eddaf491e3283edbfdca4de5b5c5c0",
+      "lines": 196,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOCompositeWeakEvent.legalPair",
+          "Boltzmann.Molecule.ActualOCompositeWeakEvent.event",
+          "Boltzmann.Molecule.ActualOCompositeWeakEvent.pieceEvent",
+          "Boltzmann.Molecule.ActualOCompositeWeakEvent.measurableSet_pieceEvent",
+          "Boltzmann.Molecule.ActualOCompositeWeakEvent.measurableSet_event",
+          "Boltzmann.Molecule.ActualOCompositeWeakEvent.event_subset_iUnion_pieceEvent"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualOCompositeWeakEvent.legal_pair_four_distances"
+        ]
+      },
+      "signature_sha256": [
+        "2cb8eb2cb635af651fb35b1ebdc7f3a4832fb0ef0690d777a2f29626872c4cf2",
+        "5e3e30f61b1b52c5176492018d250d64aa1464a5ee6db10c58c80a21c12299fb",
+        "a3d2b45aa91fd108b1e1067ecda4cfa7452d59cdd168ef28c55b30e68dc0b79f",
+        "fa13b5fd0c40af2877767eaca54462ef5eabd0d1b174bbcbc28e73460ccfdea5",
+        "2e2b7d69cd718a4a2cb159746a80c41c504a95a1aa54a0fe09c53805ce935d5c",
+        "4e432d4b68576ca9e66cef2e2f913024b169533576f5bf130becebafe3631787"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeWeakEvent.legalPair",
+          "kind": "def",
+          "private": false,
+          "sha256": "2cb8eb2cb635af651fb35b1ebdc7f3a4832fb0ef0690d777a2f29626872c4cf2"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeWeakEvent.event",
+          "kind": "def",
+          "private": false,
+          "sha256": "5e3e30f61b1b52c5176492018d250d64aa1464a5ee6db10c58c80a21c12299fb"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeWeakEvent.pieceEvent",
+          "kind": "def",
+          "private": false,
+          "sha256": "a3d2b45aa91fd108b1e1067ecda4cfa7452d59cdd168ef28c55b30e68dc0b79f"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeWeakEvent.measurableSet_pieceEvent",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "fa13b5fd0c40af2877767eaca54462ef5eabd0d1b174bbcbc28e73460ccfdea5"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeWeakEvent.measurableSet_event",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "2e2b7d69cd718a4a2cb159746a80c41c504a95a1aa54a0fe09c53805ce935d5c"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeWeakEvent.event_subset_iUnion_pieceEvent",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "4e432d4b68576ca9e66cef2e2f913024b169533576f5bf130becebafe3631787"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeWeakEvent.legal_pair_four_distances",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "5055a9cd22d99993473401f884b09cd8ca9f881c7133bb3fae93ad2223645f8d"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1465ActualOCompositeWeakEvent.lean",
+        "source_sha256": "609c3009f990b7d9ee85a641f2038098fdb7681b51b791f4531e9999d194dd05",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1465ActualOCompositeWeakEvent.olean",
+          "tmp/C1465ActualOCompositeWeakEvent.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.658,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c730-actual-o-composite-weak-event-strict-retry1/results.json",
+        "receipt_sha256": "573dc0c7d520e48f68e61bfa146f5780c3ed758b420f7ee798ecde98c1a9525f",
+        "log_path": "tmp/c730-actual-o-composite-weak-event-strict-retry1/C1465ActualOCompositeWeakEvent.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1466ActualOCompositeWeakEventGain.lean",
+      "target": "Boltzmann/Estimates/ActualOCompositeWeakEventGain.lean",
+      "source_sha256": "e1921c9ee382132ed5be04b32dc7643bf28910e4c71f9f291f2a512614af3fab",
+      "sha256": "18b76e1d814393086858a918f551cc4f956f61dc36ee949f6a001e7ff0f6b356",
+      "lines": 297,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOCompositeWeakEventGain.thresholdCoefficient",
+          "Boltzmann.Molecule.ActualOCompositeWeakEventGain.integrable_and_abs_normalizedIntegral_le_O_composite_event_log"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.ActualOCompositeWeakEventGain.integrable_cover_and_abs_scaled_integral_le"
+        ]
+      },
+      "signature_sha256": [
+        "3539f79c5340e3be1bc3a8e4f17853d3c5e5cac771570232bdb63bd64c84a9b9",
+        "44e901e8681cd956db436072dc26ea698cab9659ccabd0f3b966f671c97fe391"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeWeakEventGain.thresholdCoefficient",
+          "kind": "def",
+          "private": false,
+          "sha256": "3539f79c5340e3be1bc3a8e4f17853d3c5e5cac771570232bdb63bd64c84a9b9"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeWeakEventGain.integrable_and_abs_normalizedIntegral_le_O_composite_event_log",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "44e901e8681cd956db436072dc26ea698cab9659ccabd0f3b966f671c97fe391"
+        },
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeWeakEventGain.integrable_cover_and_abs_scaled_integral_le",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "7b817c4f31458eaa49a75b81b785625465b716d5cecbc08829545dd0d042eb9d"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+
+      ],
+      "local_attribute_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1466ActualOCompositeWeakEventGain.lean",
+        "source_sha256": "e1921c9ee382132ed5be04b32dc7643bf28910e4c71f9f291f2a512614af3fab",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1466ActualOCompositeWeakEventGain.olean",
+          "tmp/C1466ActualOCompositeWeakEventGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.478,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c730-actual-o-composite-weak-event-strict-retry1/results.json",
+        "receipt_sha256": "573dc0c7d520e48f68e61bfa146f5780c3ed758b420f7ee798ecde98c1a9525f",
+        "log_path": "tmp/c730-actual-o-composite-weak-event-strict-retry1/C1466ActualOCompositeWeakEventGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1468ActualOCompositeSharpAmbientNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualOCompositeSharpAmbientNormGain.lean",
+      "source_sha256": "142667dcc394e4422911e274089d27f87bf06462608b25dec51a4f9316a51296",
+      "sha256": "e9acee42dbca6c03805f16c1cf471ac4f4486642eca90c8854a3ea9e811daaed",
+      "lines": 144,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOCompositeSharpAmbientNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "da7d72689c0cafc7274c33b929bd2b0626dd5bd48e3d280caae415fbe48157d0"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeSharpAmbientNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "da7d72689c0cafc7274c33b929bd2b0626dd5bd48e3d280caae415fbe48157d0"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1468ActualOCompositeSharpAmbientNormGain.lean",
+        "source_sha256": "142667dcc394e4422911e274089d27f87bf06462608b25dec51a4f9316a51296",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1468ActualOCompositeSharpAmbientNormGain.olean",
+          "tmp/C1468ActualOCompositeSharpAmbientNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.925,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c730-actual-o-composite-weak-event-strict-retry1/results.json",
+        "receipt_sha256": "573dc0c7d520e48f68e61bfa146f5780c3ed758b420f7ee798ecde98c1a9525f",
+        "log_path": "tmp/c730-actual-o-composite-weak-event-strict-retry1/C1468ActualOCompositeSharpAmbientNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1469ActualCompositeSupportedAmbientNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualCompositeSupportedAmbientNormGain.lean",
+      "source_sha256": "0daadd852945aa8ee103ec9702843cd9bcfda88e758f53a850a04e4284097ce0",
+      "sha256": "f60cf507654cc7a0f3934bb334385cff95f5040c83996b66993d200969316551",
+      "lines": 107,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualCompositeSupportedAmbientNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "388ed3e9aecc85e32852ce9a3b82650cd89350bf11320758871c623da6788ecb"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualCompositeSupportedAmbientNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "388ed3e9aecc85e32852ce9a3b82650cd89350bf11320758871c623da6788ecb"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1469ActualCompositeSupportedAmbientNormGain.lean",
+        "source_sha256": "0daadd852945aa8ee103ec9702843cd9bcfda88e758f53a850a04e4284097ce0",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1469ActualCompositeSupportedAmbientNormGain.olean",
+          "tmp/C1469ActualCompositeSupportedAmbientNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.483,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c730-actual-supported-ambient-norm-strict/results.json",
+        "receipt_sha256": "b2e5e3d9d2b5fcb48213167f2ba2af92a18cc89182931d0a93251bf8f029f699",
+        "log_path": "tmp/c730-actual-supported-ambient-norm-strict/C1469ActualCompositeSupportedAmbientNormGain.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1470ActualOCompositeSupportedAmbientNormGain.lean",
+      "target": "Boltzmann/Estimates/ActualOCompositeSupportedAmbientNormGain.lean",
+      "source_sha256": "b4eb2597358ca564fc3c9cca69ca317faa11d882447f30e8510c1d3a9b592400",
+      "sha256": "5f0ff744021f34f81c3625e07bfcf889229ac9452ff758dbd76570cb89d4752b",
+      "lines": 106,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.ActualOCompositeSupportedAmbientNormGain.measurable_output_and_ambient_norm_gain"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "cf88796b17201f482c5abc32bb8ff60b9b3646edcd49ec770a14c4991afb9b8c"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.ActualOCompositeSupportedAmbientNormGain.measurable_output_and_ambient_norm_gain",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "cf88796b17201f482c5abc32bb8ff60b9b3646edcd49ec770a14c4991afb9b8c"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_attributes": [
+        "attribute [local instance 900] Fintype.ofFinite\n"
+      ],
+      "local_attribute_sha256": "18753219ac768b96c5a189e424fe5524b77f491b5836e102bb18ec80327d39fc",
+      "scratch_receipt": {
+        "source": "tmp/C1470ActualOCompositeSupportedAmbientNormGain.lean",
+        "source_sha256": "b4eb2597358ca564fc3c9cca69ca317faa11d882447f30e8510c1d3a9b592400",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1470ActualOCompositeSupportedAmbientNormGain.olean",
+          "tmp/C1470ActualOCompositeSupportedAmbientNormGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.96,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c730-actual-supported-ambient-norm-strict/results.json",
+        "receipt_sha256": "b2e5e3d9d2b5fcb48213167f2ba2af92a18cc89182931d0a93251bf8f029f699",
+        "log_path": "tmp/c730-actual-supported-ambient-norm-strict/C1470ActualOCompositeSupportedAmbientNormGain.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualOCompositeWeakEvent.legalPair",
+    "Boltzmann.Molecule.ActualOCompositeWeakEvent.event",
+    "Boltzmann.Molecule.ActualOCompositeWeakEvent.pieceEvent",
+    "Boltzmann.Molecule.ActualOCompositeWeakEvent.measurableSet_pieceEvent",
+    "Boltzmann.Molecule.ActualOCompositeWeakEvent.measurableSet_event",
+    "Boltzmann.Molecule.ActualOCompositeWeakEvent.event_subset_iUnion_pieceEvent",
+    "Boltzmann.Molecule.ActualOCompositeWeakEventGain.thresholdCoefficient",
+    "Boltzmann.Molecule.ActualOCompositeWeakEventGain.integrable_and_abs_normalizedIntegral_le_O_composite_event_log",
+    "Boltzmann.Molecule.ActualOCompositeSharpAmbientNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualCompositeSupportedAmbientNormGain.measurable_output_and_ambient_norm_gain",
+    "Boltzmann.Molecule.ActualOCompositeSupportedAmbientNormGain.measurable_output_and_ambient_norm_gain"
+  ],
+  "transform": "Five exact import/status-only promotions retain original Boltzmann.Molecule namespaces, eleven public headers (four definitions/seven theorems), two private theorems, empty shared variable contexts and exact local priority900 Fintype.ofFinite attributes only in C1468/C1469/C1470. The event module is in Molecule; the four analytic modules are in Estimates. Import translation includes the existing C729 Estimates/ActualCompositeSharpAmbientNormGain dependency for C1469. All five current-hash own-label strict successes are required; an individual successful row never certifies a historically failed batch. C1465 defines the literal original O event: clock proximity OR an original distinct incident velocity pair excluding both unordered serial pairs OR an external position excluding bottom0/top0 OR a similarly legal original distinct position pair. Genuine original-edge coverage yields ten measurable positive pieces; the two legal cross velocities stay together inside the existing actual O-cross provider. No unfiltered C event or global witness is substituted. C1466 derives original source L1 by positive domination and a signed normalized gain with the unchanged D, all phase boxes, retained-bottom source, arbitrary fixed tuple, native constants and free real 0<upsilon<1/2. Its threshold depends only on dimension/fixed tau before all analytic parameters; the maximum of the complete real exponents retains negative Cv, and one logarithm absorbs ten. C1468 obtains the same sharp-D test's OWN finite ambient norm on the continuous compact subclass via an EVERY-raw-point bound, not an ambient AE restriction. C1469/C1470 use literal original full support to prove both time/event indicators equal Q everywhere, yielding actual integrals of original supported C/O tests with their OWN ambient norms. No supplied source-L1, total finiteness or norm-bound constant remains in these norm consumers. No old source or visibility edit, arbitrary measurable ambient trace, profile identification, alternate fixed orientation, unrestricted Delta, full P9.2/P9.3/Section6, native singular cutting or external algorithm is claimed."
+}

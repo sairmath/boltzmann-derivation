@@ -1,5 +1,100 @@
 # CC handoff: Boltzmann formalization
 
+## C730: Legal O composite gain and original supported C/O own norms
+
+C729 actually pushed 281cfbbef665884dba358f9c2f3dafa33003f502, tree 29eb22859dc72c529a45be7feb65455017c1da66.
+Its production build completed actual0/90.314s and
+all5 actual-path strict checks completed actual0/123.19s.
+The unchanged full verification completed actual0/126.404s,
+with log SHA256 3e29401809c74b43f355d2c9c03b413b9f163d445f6ecc0441505203c04f3c70.
+The actual pushed receipt is `tmp/c729-finalization.json`,
+SHA256 9793656599583e91d68aea658c0c399a00265f9a73e3c9d43f0b6cb081cbb9a3.
+These historical C729 results are not C730 production evidence.
+
+C730 supplies the literal legal one-O-atom composite event and its actual
+source gain, then removes both indicator restrictions for ORIGINAL
+supported continuous compact C/O tests. It does not reuse the unfiltered
+C velocity event for O atoms.
+
+C1465 excludes BOTH unordered serial pairs {bottom0,top0} and
+{bottom1,top1} from original incident velocity AND position pairs.
+External positions exclude bottom0 AND top0. State-dependent witnesses
+are covered by ten measurable positive pieces: clock; incoming velocity;
+outgoing velocity; the two legal cross velocities together; two external
+positions; and four legal position pairs. This is inclusion, not an
+event equality, disjoint partition or globally selected witness.
+
+C1466 derives each positive test's actual retained-bottom source L1 from
+existing time, velocity and indexed-position providers, then dominates
+the SAME signed original event restriction. Its threshold depends only
+on dimension and fixed tau, before free 0<upsilon<1/2, every fixed tuple,
+all external parameters, REAL Cx/Cv, Q and B. The full real maximum of
+time/velocity/position exponents is retained, including negative Cv;
+one additional logarithm absorbs ten. Original D, all original phase
+boxes, native masses, signed clocks and associated-epsilon normalization
+remain exact. No source finiteness or input source-L1 premise is used.
+
+C1468 applies the proved EVERY-raw-point bound of sharpQ=D.indicator Q
+by its OWN finite ambient norm for continuous compact base Q. It obtains
+source L1 at every original fixed tuple, measurable normalized output
+and a native fixed-bottom essential bound. It never restricts an ambient
+AE inequality to the singular source.
+
+C1469/C1470 now assume the literal printed full support of the ORIGINAL
+continuous compact Q, including D, all phase boxes and the appropriate
+C/O event. That support proves D.indicator Q=Q and event.indicator Q=Q
+EVERYWHERE. The resulting output therefore integrates Q itself, and
+the right side uses its OWN ambient norm. No replacement test, supplied
+pointwise B, source-L1 premise or measure-law premise is introduced.
+
+Genuine presentations, original schedule/path, one atom, retained
+bottom0/fixed shape, explicit C or O kind, d>=2, epsilon>0 and free real
+upsilon remain. Centers and external time stay fixed when the output
+varies. The three norm consumers retain exactly the local priority900
+Fintype.ofFinite attribute, preserving the native ambient representation.
+Arbitrary measurable ambient trace, arbitrary Borel own-norm extension,
+other fixed orientations, profile identification, unrestricted Delta,
+native singular cutting and full P9.2/P9.3/Section6 or external algorithms
+are not asserted.
+
+5 new modules / 850 production lines / 11 public /
+2 private; 15 intended paths, with NO old-source edits.
+Counts: 4726 imports / 31806 blueprint / 29654 audit.
+[C730 source map](ACTUAL_O_COMPOSITE_SUPPORTED_NORM_C730.md) records exact source and receipt hashes.
+
+Production11990 completed actual0: build108.588s and all7 actual-path
+strict checks171.34s, with trust0/warningAsError/autoImplicitfalse flags.
+Five source logs plus umbrella are empty; all29654 audited declarations
+are unique and standard-only. Eleven public registrations occur once;
+both private theorems remain excluded. ROOT and independent exact receipt
+QA PASS. Strict-results SHA256 5a0804726594de25b2578787598cb808c63e96d1acef21b693b43981c47c5077.
+Only five evidence/resumption documents change; all five sources,
+thirteen named headers (four public defs/seven public theorems/two private
+theorems), empty variable contexts, three exact priority900 Fintype
+attributes, registries, metadata and historical sources/freezes remain
+unchanged. The original legal O event excludes both unordered serial
+pairs and both forbidden external edges. Its actual state-dependent
+witnesses are covered by ten positive pieces, not an unfiltered C event.
+Their source L1 gives the SAME signed event-test gain with complete real
+exponent maximum and one further logarithm. The threshold precedes free
+upsilon, fixed data, centers and tests. Full D, boxes and normalization
+remain exact.
+The sharp O own-norm consumer uses a genuine EVERY-point bound for the
+SAME sharp-D test of a continuous compact base, not ambient-AE restriction.
+For original supported continuous compact C/O Q, both indicators equal Q
+everywhere: the output integrates Q and uses its OWN ambient norm.
+Source L1 holds at every fixed tuple and normalized output is measurable
+with native fixed-bottom essential bound. External parameters remain
+fixed across the output. No input L1, finite total source, arbitrary
+measurable trace, arbitrary Borel own-norm extension, profile law, other
+fixed orientation, unrestricted Delta or full-paper/algorithmic closure
+is claimed. Only C1465/C1466/C1468/C1469/C1470 are new.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C730 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C729: Actual C composite weak event and sharp own-norm output
 
 C728 actually pushed 184e6408398c8ae8c93a8489e78a52ddfd05adbd, tree 71ffa7be74409e0a0032f763fe28e8d9a802cd39.
