@@ -1,5 +1,95 @@
 # Statement review and freeze ledger
 
+## C725: Original nondegenerate event and exact signed splitting
+
+C724 actually pushed df3e674a77966da913b07db35b0618673c5466a5, tree e24699c1dfb8ac0d74c9d52e8a825140e286e1ad.
+Its production build completed actual0/70.018s and
+all6 actual-path strict checks completed actual0/147.059s.
+The unchanged full verification completed actual0/127.772s,
+with log SHA256 0cb0976516473bc0dc75e7aca4fe2f262598ab74e436d70787d6bbf8152ec9c5.
+The actual pushed receipt is `tmp/c724-finalization.json`,
+SHA256 3e534e50437986df69e3610fa9de71398c17e02f556e8886b7582c5a7180bba1.
+These historical C724 results are not C725 production evidence.
+
+C725 gives actual original integral semantics to the EXISTING finite
+classifier and a concrete binary strict-nondegeneracy split. No new
+partition record, molecular operation or history is introduced.
+
+C1448 derives measurability of Splitting.Part fibers from the classifying
+map. Existing uniqueness and coverage give the finite disjoint partition.
+Literal original phase-box and signed-time support derive source and
+every branch L1 for bounded measurable signed Q. Both the ordinary
+integral sum and its unchanged original epsilon-factor sum follow.
+
+C1449 defines an event on the SAME original all-edge/signed-clock
+carrier: strict clock separation and ALL strict distinct incident-edge
+velocity gaps at canonical RawIncidence.upsilon d. Finite coordinate
+inequalities prove openness and Borel measurability. For EXISTING
+SplittingData with matching scale, original velocities and signed
+clocks, membership is equivalent to the actual three pointwise nonweak
+predicates at two exhaustive C-atoms with a genuine ParentVia bond.
+Initial links, cut order and history are neither invented nor replaced.
+
+C1450 restricts the SAME original measurable unit-bounded Q to this
+literal event. The existing four-case complete-component theorem chooses
+epsilon0 before epsilon and geometry, and genuine presentations before Q.
+Event measurability, indicator unit bound and ALL required lower gaps
+are derived. Original Q still supplies strict D and the logarithmic
+speed cap. No SplittingData, external cell invariant, continuity,
+compactness or global source-finiteness premise is added to this output.
+The exact original normalization, signed native RN representative,
+maximum of the THREE full real log exponents (also for negative Cstar),
+native-L1 weak pairing and both product-L1 conclusions are retained.
+
+C1451 realizes the event and its exact complement as the EXISTING Fin2
+classifier. Equality in a gap goes to the complement because the event
+is strict. Both signed source branches are proved L1 from the literal
+original phase-box/time support, and BOTH integrals occur in the exact
+ordinary and epsilon-scaled sums. Neither branch is discarded, and no
+bound for the complementary branch is asserted.
+
+The event output estimates only the explicitly restricted test. It
+does not assert algorithmic selection, a selected-cell invariant,
+legacy existential goodness, or a support-wide negation argument.
+Openness does not prove source-null frontier or a common-profile limit.
+There is no arbitrary Borel profile convergence, native singular cut,
+every-fixed physical law, unrestricted Delta, full P8.18/P9.3/P9.7/
+Section6 or external Sections3--5/12--15/newBFK claim.
+
+4 new modules / 433 production lines / 11 public /
+0 private; 14 intended paths, with NO old-source edits.
+Counts: 4707 imports / 31758 blueprint / 29606 audit.
+[C725 source map](ORIGINAL_NONDEGENERATE_SPLITTING_C725.md) records exact source and receipt hashes.
+
+Production38959 completed actual0: build73.419s and all6 actual-path
+strict checks144.936s, with trust0/warningAsError/autoImplicitfalse flags.
+Four source logs plus umbrella are empty; all29606 audited declarations
+are unique and standard-only. Eleven public registrations occur once;
+there are no new private declarations. Root and independent exact receipt
+QA PASS.
+Strict-results SHA256 f4153d494f88047d45e0d0986eb1b2f66855f7866492dd2ea7cef9793ead0cbe.
+Only five evidence/resumption documents change; all four sources, eleven
+named headers (nine theorems/two definitions), empty shared contexts,
+registries, current metadata and historical proofs/freezes remain unchanged.
+The existing classifier has actual signed integral semantics, with source
+and branch L1 derived from original boxes/time support. The strict literal
+nondegenerate event is open/Borel, with exact pointwise-predicate iff only
+for existing matching SplittingData. Its SAME indicator Q has actual
+four-case signed native output: threshold/presentation order, full real
+log exponents, epsilon normalization and native-L1 pairing are unchanged.
+Both binary event/complement branches remain in the exact ordinary and
+epsilon-scaled integral sums. The complement has no claimed gain.
+No algorithmic selection/invariant, replacement history, legacy goodness,
+null-frontier/profile theorem, arbitrary Borel convergence, native cut
+composition, every-fixed physical law, unrestricted Delta, full
+P8.18/P9.3/P9.7/Section6 or external algorithmic result is claimed.
+Later drafts remain excluded.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C725 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C724: Nondegenerate-cell signed output and signed phase-box profiles
 
 C723 actually pushed 1d76451598e38e0c3b19e130a5f198d4fb003dca, tree 807afa9b16216b57f2cdaf88727e341c4a61bf53.
