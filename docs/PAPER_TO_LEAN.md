@@ -1,5 +1,106 @@
 # Paper-to-Lean crosswalk
 
+## C753: Actual single-fixed weighted and supported native bounds
+
+C752 actually pushed 415b37f4edeb9a346406727f68beca3c2738bdd6, tree 233c7262d15f97fb1b29c7db57df88b84936e9f9.
+Its production build completed actual0/94.102s and
+all10 actual-path strict checks completed actual0/196.439s.
+The unchanged full verification completed actual0/121.575s,
+with log SHA256 1dd7e69bc66ec3b22effb84a098a5d3d1441a92510fe041ef60f9b17bf0044e8.
+The actual pushed receipt is tmp/c752-finalization.json,
+SHA256 0cb0d2cdea94fa1cee4da0cd5c9a38d16bb248eadfa3ce2dec9b4e49a123b716.
+These historical C752 results are not C753 production evidence.
+
+C753 supplies native weighted and supported estimates for literal whole-{3}
+C/O components on the SAME original scheduled regular source. The sole
+atom, unique fixed port, actual side, genuine family and exhaustive end
+carriers are derived before analytic parameters. For d>=2 and epsilon>0,
+an explicit ALL-fixed kernel, arbitrary measurable joint ENN identity and
+EVERY-fixed source readback are chosen before the edge, tau, centers or Q.
+
+C1606/C1607 use external-position weights whose center is a MEASURABLE
+function of ALL original fixed coordinates. The global weight reads that
+tuple from the same raw state and equals one on CLOSED near, otherwise
+epsilon^upsilon. C excludes the derived fixed-port edge; O excludes BOTH
+TOP0 and BOTTOM0. Exact source-AE readback freezes the center on each
+native fiber. The C top threshold is max3 and near exponent +3; its bottom
+threshold is max2 and near +2. O keeps top max2(full,base) and the larger
+bottom max2(max(full,max(normal,perpendicular)),base), with near +2.
+No symmetry or replacement by a common strengthened threshold is used.
+
+C1608/C1609 apply the same closed-near weight to two DISTINCT original
+incident edges, not assumed Fin4 indices. C keeps top max6 and near +3,
+bottom max2 and near +2. O keeps the exact top/bottom max2 thresholds and
+BOTH unordered original serial exclusions. Literal Finset.image transport
+proves the bottom indexed exclusions without assuming slot injectivity.
+No near-support assumption on Q is added for these four weighted results.
+Their P is max((d+1)*max(0,Cv)+k,(d+1)*Cv+1), with k=3 only on C top
+and k=2 otherwise; the final exponent is P+1, including negative Cv.
+
+C1610/C1611 instead integrate the SAME UNSELECTED sharpQ under the original
+four-alternative composite support inside D. The time and position centers
+are ARBITRARY functions of ALL fixed coordinates, with NO measurability
+premise. Their parameters are frozen on the actual native source; the
+constant-parameter event indicator equals sharpQ SOURCE-almost everywhere.
+Global output measurability follows because its integrand is sharpQ itself,
+not an arbitrary parameterized event. The uncut continuous Q need not be
+globally supported in D. C retains max11 and
+P=max((d+1)*Cv+1,max(max(1,max(d*Cv+1,2*Cv+1))+1,(d+1)*max(0,Cv)+k)),
+where k=3 on top and k=2 on bottom. O retains max10 and
+P=max((d+1)*Cv+1,max(1,(d+1)*max(0,Cv)+2)). Both gains use P+1.
+The O velocity and position pairs retain BOTH unordered serial exclusions;
+its external-position alternative excludes TOP0 AND BOTTOM0.
+
+Every result derives source L1 at EVERY native fixed tuple, global
+measurable output, its pointwise gain and native essential bound from the
+SAME unweighted continuous-compact strict-D input's EVERYWHERE ambient
+own-norm bound, including zero. Original phase boxes, signed clocks,
+0<upsilon<1/2, real Cx/Cv and epsilon normalization remain. No numerical B,
+supplied L1/source law/family/carrier/fullness/no-empty premise is added.
+Other source components, including isolated empty edges, are untouched.
+No arbitrary ambient-AE singular trace, weighted-profile convergence,
+physical Delta identity, general cutting algorithm or whole
+Proposition9.2/Section6 closure is claimed. C1612 and later are excluded.
+
+6 new modules / 1653 production lines / 6 public /
+0 private; 16 intended paths, with NO old-source edits.
+Counts: 4867 imports / 32001 blueprint / 29849 audit; 10482 project edges.
+[C753 source map](ACTUAL_SINGLE_FIXED_WEIGHTED_SUPPORTED_NATIVE_C753.md) records exact source and receipt hashes.
+
+Production74689 completed actual0: build83.468s/all8 actual-path
+strict167.332s with exact trust0/warningAsError/autoImplicitfalse flags.
+Six source logs plus umbrella are empty; all29849 unique audit identities
+are standard-only. Six public theorems occur once; no new privates.
+ROOT and independent completed-receipt QA PASS.
+Strict-results SHA256 9fd45038522f5310fe6927f5b89620be0ee4aa83db23c3c4a9339ae81a6e2f58.
+Only five evidence documents change. All6 full headers, empty shared
+contexts, exact priority900 attributes/source hashes, registries and
+historical freezes remain fixed. Only qualified imports and one status
+line per source change, with full byte inverses and exact EOF.
+Actual whole-{3} C/O data derives its original family, fixed port/side
+and end carriers before analytic parameters; explicit native joint
+kernels and EVERY-fixed source readbacks precede Q and its parameters.
+Original legal external-center and pair weights preserve closed-near
+conventions, both O exclusions, exact side-specific thresholds and full
+REAL exponents. External weighted centers are measurable functions of
+the ALL-fixed tuple. Supported composite time/position parameters are
+arbitrary functions of that tuple: source-AE freezing removes their
+constant-parameter restriction without global-D support or measurability.
+Max11/max10 and C top +3/bottom +2 versus O near +2 remain unchanged,
+with only the existing final +1 logarithmic loss.
+All outputs use the SAME continuous-compact strict-D input's OWN
+UNWEIGHTED sharp norm, with derived every-fixed L1 and native bounds.
+No old source edit, visibility export, dependency prose substitution,
+input source/L1 premise, ambient-AE trace, physical Delta, individual
+fixed-fiber profile limit, whole P9.1/P9.2/P9.3, Section6 or external
+closure is claimed. C1612 onward are excluded. Successful scratch rows
+do not certify failed historical batches.
+Unchanged full and final QA remain required; no completed C753 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C752: Actual weighted-component native bounds
 
 C751 actually pushed 7d51a83812b730702edc68ce37394195cbbb0ead, tree f5dc1700144de36ea29cf297708e0ccaffe76102.
