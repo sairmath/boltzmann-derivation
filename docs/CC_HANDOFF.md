@@ -1,5 +1,58 @@
 # CC handoff: Boltzmann formalization
 
+## C710: Original complete-component fixed geometry
+
+C709 actually pushed 6b6fdfe7809db9db3742645b3e146055979a4ddf, tree 97d532da21838eadadf0e770a03cb0f539b064cb.
+Its production build completed actual0/112.365s and
+all4 actual-path strict checks completed actual0/158.188s.
+The unchanged full verification completed actual0/193.865s,
+with log SHA256 43aafba5d89167e831996ee283fb59e14175c6a6f36a0187633f774e5f1492ca.
+The actual pushed receipt is `tmp/c709-finalization.json`,
+SHA256 40b0cf0b8e6dea7bfe46aa605342ad816d6ecc967e593a94b73f42e3a98113b3.
+These historical C709 results are not C710 production evidence.
+
+C710 derives original fixed-end geometry on the SAME canonical restriction
+to a complete edge-incidence component. It does not replace that restriction
+by an atom-only cut or delete isolated empty components from the source.
+Empty-edge status is invariant along the generated component relation;
+an actual atom excludes empty edges only in its own complete component.
+Inherited well-formedness and the exact two-atom/seven-edge counting
+identities then force one original bond in that selected target.
+
+For a whole {33B} C-target, an actual parent bond and its uniqueness force
+its original fixed ports to be parent-TOP and child-BOTTOM. The final
+canonical-component theorem derives atom-bearing status and two atoms from
+the whole shape, then derives that unique bond and the exact two-label
+fixed-edge carrier. It assumes source well-formedness and the target's
+whole {33B}, all-C and seven-edge facts; it does NOT assume hasAtom,
+no-empty, two atoms, a unique bond, regularity or a supplied fixed shape.
+The earlier standalone lemmas retain their explicit intermediate premises.
+
+This is a structural result, not an analytic {33B} dispatcher. It constructs
+no branch presentation, reflected source measure, physical operator,
+profile limit or normalized bound. Parent/child side orientation is not a
+new chronological inequality. FullP9.3/P9.7/Section6 remain separate.
+The existing canonical restriction constructor is consumed, not replaced,
+and no new BFK construction is supplied.
+
+3 new modules / 507 production lines / 5 public /
+2 private; 13 intended paths, with NO old-source edits.
+Counts: 4646 imports / 31669 blueprint / 29517 audit.
+[C710 source map](ORIGINAL_COMPONENT_FIXED_GEOMETRY_C710.md) records exact source and receipt hashes.
+
+Production88333 completed actual0: build73.977s and all5 actual-path
+strict checks120.764s, with trust0/warningAsError/autoImplicitfalse flags.
+Three source logs plus umbrella are empty; all29517 audited declarations are
+unique and standard-only. Root/independent exact receipt QA PASS.
+Strict-results SHA256 1845c6955c7db574b052f708ceb0acf46402531d2f3a35583ae64cb6c9986b68.
+Only five evidence/resumption documents change; the exact three promoted
+sources, public registries, current freeze/transport and all old proofs
+remain unchanged. Stable unchanged full and final QA remain required before
+checkpoint. No completed C710 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C709: Original paper-box output without compactness of the base
 
 C708 actually pushed 2f919ee6dd85492a1968c5b2e122eb210816b71b, tree 3034931328b18b74f4998502d50ab1bc206a630b.
