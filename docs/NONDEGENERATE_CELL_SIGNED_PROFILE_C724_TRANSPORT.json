@@ -1,0 +1,230 @@
+{
+  "base": "1d76451598e38e0c3b19e130a5f198d4fb003dca",
+  "branch": "proof/nondegenerate-cell-signed-profile-c724",
+  "base_finalization": "tmp/c723-finalization.json",
+  "base_finalization_sha256": "f99232449976a005ebe145a3e25777cb893d9d2323b56fec1d0b69e952aef7a1",
+  "inventory": {
+    "modules": 4,
+    "publics": 5,
+    "privates": 0,
+    "lines": 494,
+    "intended_paths": 14,
+    "imports": 4703,
+    "blueprint": 31747,
+    "audit": 29595
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1444PointwiseNondegenerateSerialSupport.lean",
+      "target": "Boltzmann/Molecule/PointwiseNondegenerateSerialSupport.lean",
+      "source_sha256": "0f850b0a8ce23c5fd5441acc34632f6c0a428bb0c0cebb8bcfc77ff18d000f0f",
+      "sha256": "f0090f3444fd8c8be098d6d09e7c391de880b6e2991a8fb6e5e437a4f83fdbd5",
+      "lines": 130,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.PointwiseNondegenerateSerialSupport.clock_and_incident_velocity_gaps",
+          "Boltzmann.Molecule.PointwiseNondegenerateSerialSupport.indicator_support_of_pointwise_nondegenerate"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "f3d02a938fe75a57daf454cf3e75b63486c2ba3f0e2f28c6cc16171602114518",
+        "f6cbaba2d67351cfca57f0f7796f9196b3b1f5eee9e512df677c63ae504695fe"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.PointwiseNondegenerateSerialSupport.clock_and_incident_velocity_gaps",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "f3d02a938fe75a57daf454cf3e75b63486c2ba3f0e2f28c6cc16171602114518"
+        },
+        {
+          "name": "Boltzmann.Molecule.PointwiseNondegenerateSerialSupport.indicator_support_of_pointwise_nondegenerate",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "f6cbaba2d67351cfca57f0f7796f9196b3b1f5eee9e512df677c63ae504695fe"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1444PointwiseNondegenerateSerialSupport.lean",
+        "source_sha256": "0f850b0a8ce23c5fd5441acc34632f6c0a428bb0c0cebb8bcfc77ff18d000f0f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1444PointwiseNondegenerateSerialSupport.olean",
+          "tmp/C1444PointwiseNondegenerateSerialSupport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.046,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c724-pointwise-nondegenerate-serial-support-strict/results.json",
+        "receipt_sha256": "5c0b13b16d48092095637cc33a7842cfdfa78d64a8d934da39e1e8d1c00e27d4",
+        "log_path": "tmp/c724-pointwise-nondegenerate-serial-support-strict/C1444PointwiseNondegenerateSerialSupport.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1445NonfullSignedNullFrontierProfileLimit.lean",
+      "target": "Boltzmann/Molecule/NonfullSignedNullFrontierProfileLimit.lean",
+      "source_sha256": "cc3ef7eae1c2564635c4ca21d17d9fc19df99fbdfea24cca2927b9e31d9c0fdb",
+      "sha256": "23d6b069a1a1dd907ad3d87aef55c4a6d504cfc3c3cb9d9f062ff5308ab53002",
+      "lines": 125,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit.tendsto_compact_indicator_of_null_frontier"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "4e34768746639a29646c1c5962b3615e17de33f8d2aeb2537c42d09799323f03"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit.tendsto_compact_indicator_of_null_frontier",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "4e34768746639a29646c1c5962b3615e17de33f8d2aeb2537c42d09799323f03"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1445NonfullSignedNullFrontierProfileLimit.lean",
+        "source_sha256": "cc3ef7eae1c2564635c4ca21d17d9fc19df99fbdfea24cca2927b9e31d9c0fdb",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1445NonfullSignedNullFrontierProfileLimit.olean",
+          "tmp/C1445NonfullSignedNullFrontierProfileLimit.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.475,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c724-nonfull-signed-null-frontier-strict-retry1/results.json",
+        "receipt_sha256": "d8bf0e3fccb87c6bf4de32fdf4c3916b7d1273b9a73ae35aa77022c97443f6d0",
+        "log_path": "tmp/c724-nonfull-signed-null-frontier-strict-retry1/C1445NonfullSignedNullFrontierProfileLimit.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1446NonfullSignedPhaseBoxProfileLimit.lean",
+      "target": "Boltzmann/Molecule/NonfullSignedPhaseBoxProfileLimit.lean",
+      "source_sha256": "0e3c071f11ea33881bd947a4e563ae780dd41b0ec691724574ad5f08ab65d0d3",
+      "sha256": "72ebe1c1f71ce6aef9f186ee481b20d8f3e90f73eb2c3f28e6cb5e3001cfef43",
+      "lines": 103,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NonfullSignedPhaseBoxProfileLimit.tendsto_compact_original_phase_box"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "9f471d8cc20b59764b5767ec750a4f3921e6f8385f62445625f0028e1d927fb5"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.NonfullSignedPhaseBoxProfileLimit.tendsto_compact_original_phase_box",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "9f471d8cc20b59764b5767ec750a4f3921e6f8385f62445625f0028e1d927fb5"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1446NonfullSignedPhaseBoxProfileLimit.lean",
+        "source_sha256": "0e3c071f11ea33881bd947a4e563ae780dd41b0ec691724574ad5f08ab65d0d3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1446NonfullSignedPhaseBoxProfileLimit.olean",
+          "tmp/C1446NonfullSignedPhaseBoxProfileLimit.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.553,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c724-nonfull-signed-phase-box-strict/results.json",
+        "receipt_sha256": "ad543b8217e008797dc72837d13907ec84ab0eaee6f7fd0e3380a8578db0519f",
+        "log_path": "tmp/c724-nonfull-signed-phase-box-strict/C1446NonfullSignedPhaseBoxProfileLimit.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1447OriginalComponentNondegenerateCellSignedOutput.lean",
+      "target": "Boltzmann/Estimates/OriginalComponentNondegenerateCellSignedOutput.lean",
+      "source_sha256": "0e256036a884e5206dad0e3871b20453bdc196ee70bbfb40c7a4fc77f29b051a",
+      "sha256": "c54636951351dbc52e3586f043c0fb220199de37af0ed8943c124f390671fdf9",
+      "lines": 136,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalComponentNondegenerateCellSignedOutput.exists_positive_scale_component_cell_signed_output"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "ce141fb8aace8aa5f660c056e39becf67eeee47d59ed5edd17b36f000055ffa0"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalComponentNondegenerateCellSignedOutput.exists_positive_scale_component_cell_signed_output",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "ce141fb8aace8aa5f660c056e39becf67eeee47d59ed5edd17b36f000055ffa0"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1447OriginalComponentNondegenerateCellSignedOutput.lean",
+        "source_sha256": "0e256036a884e5206dad0e3871b20453bdc196ee70bbfb40c7a4fc77f29b051a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1447OriginalComponentNondegenerateCellSignedOutput.olean",
+          "tmp/C1447OriginalComponentNondegenerateCellSignedOutput.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 25.654,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c724-original-component-nondegenerate-cell-strict/results.json",
+        "receipt_sha256": "7302c69befe259ba37b9e20e997d3dced5310c43230ac08c9c0af947b4f099e9",
+        "log_path": "tmp/c724-original-component-nondegenerate-cell-strict/C1447OriginalComponentNondegenerateCellSignedOutput.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.PointwiseNondegenerateSerialSupport.clock_and_incident_velocity_gaps",
+    "Boltzmann.Molecule.PointwiseNondegenerateSerialSupport.indicator_support_of_pointwise_nondegenerate",
+    "Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit.tendsto_compact_indicator_of_null_frontier",
+    "Boltzmann.Molecule.NonfullSignedPhaseBoxProfileLimit.tendsto_compact_original_phase_box",
+    "Boltzmann.Molecule.OriginalComponentNondegenerateCellSignedOutput.exists_positive_scale_component_cell_signed_output"
+  ],
+  "transform": "Four exact import/status-only promotions, three in Molecule and one in Estimates, with five frozen named public theorem headers, no private declarations, no shared-variable contexts and current-hash successful own-label strict receipts. C1444 derives ALL incident-edge velocity gaps and the absolute signed-clock gap at actual RawIncidence.upsilon d from pointwise nondegeneracy at two exhaustive C-atoms and a genuine ParentVia bond; SAME cell.indicator Q inherits strict original D and speed cap through explicit matching scale/velocity/signed-time readers. C1445 removes only nonnegativity of the continuous compact joint Q in the SAME actual source-null-frontier profile theorem by positive decomposition and derived source/positive-scale L1. C1446 derives measurability and actual source-nullity for literal ALL-original-edge phase boxes and applies that signed theorem, retaining arbitrary real radius, all fixed labels, signed clocks and a common scale. C1447 consumes C1444 and the existing actual four-case original-component signed-output theorem: epsilon0 precedes epsilon and geometry, geometry precedes cell/Q, both C-kinds are derived from allC, indicator measurability/unit bound/support are proved, and the full max of real log exponents, original normalization, native signed RN marginals and native-L1 weak pairing are preserved. The cell nondegeneracy invariant and exact readers remain explicit; no algorithmic selection, legacy existential-goodness implication, support-wide existential negation, arbitrary exponent or arbitrary measurable-cell profile limit is asserted. No old-source/visibility/historical-freeze edits, native cut composition, physical fixed-fiber law, unrestricted Delta, full P8.18/P9.3/P9.7/Section6 or external Sections3--5/12--15/newBFK claim. Only C1444--C1447 are included."
+}

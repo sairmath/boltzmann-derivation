@@ -1,5 +1,102 @@
 # Progress log
 
+## C724: Nondegenerate-cell signed output and signed phase-box profiles
+
+C723 actually pushed 1d76451598e38e0c3b19e130a5f198d4fb003dca, tree 807afa9b16216b57f2cdaf88727e341c4a61bf53.
+Its production build completed actual0/69.99s and
+all5 actual-path strict checks completed actual0/128.737s.
+The unchanged full verification completed actual0/131.533s,
+with log SHA256 950f8be1a2644cea167c6be585dd33a541f81a12291b0171f885aa17c33dd058.
+The actual pushed receipt is `tmp/c723-finalization.json`,
+SHA256 f99232449976a005ebe145a3e25777cb893d9d2323b56fec1d0b69e952aef7a1.
+These historical C723 results are not C724 production evidence.
+
+C724 proves two complementary, explicitly delimited consequences on the
+EXISTING original joint carriers. It does not identify an arbitrary
+nondegenerate algorithmic cell with a source-null-frontier event.
+
+C1444 derives the clock gap and ALL distinct incident-edge velocity
+gaps from pointwise absence of weak degeneracy at two exhaustive
+C-atoms and their genuine ParentVia bond. The bond supplies actual
+ov-adjacency. The threshold is exactly RawIncidence.upsilon d,
+not an arbitrary exponent. The SAME cell.indicator Q inherits strict
+original D and its speed cap. Matching scale, original velocities
+and signed atom times are explicit reader equalities on the cell.
+The pointwise cell invariant is not inferred from legacy existential
+goodness or from negating a support-wide existential assertion.
+
+C1445 removes only nonnegativity of the continuous compact joint Q
+in the actual source-null-frontier theorem. The decomposition
+Q = (abs Q + Q) - abs Q keeps two nonnegative continuous compact
+tests. Actual source L1 and positive-scale weighted L1 are derived
+before subtracting integrals and their limits. The measurable event,
+its null frontier for the SAME source, original profiles, fixed
+labels, signed clocks and common real scale remain unchanged.
+
+C1446 derives measurability and source-frontier nullity for the
+literal ALL-original-edge position/velocity boxes in the inverse
+star/time/ALL-fixed chart. It applies C1445 to signed continuous
+compact Q, arbitrary real radius and nonnegative compact unit-mass
+profiles, retaining the same original joint source and common
+scale. No separate L1, finite-total-source, event-measurability or
+frontier-nullity premise is added to this phase-box consumer.
+
+C1447 applies the established four-case actual complete-component
+signed-output theorem to the SAME cell.indicator Q. The positive
+epsilon0 precedes epsilon and component geometry; genuine atoms,
+bond, presentations and exact fixed carrier precede cell and Q.
+Measurability and the unit bound of the indicator are derived.
+Original Q supplies strict D and speed cap; C1444 supplies every
+lower gap from the explicit cell invariant and matching readers.
+The all-C hypothesis supplies both atom kinds. The full maximum
+of real logarithmic exponents, including negative Cstar, original
+epsilon factor, signed native RN marginals, native-L1 weak pairing
+and both product-L1 conclusions are preserved. This output consumer
+requires measurable unit-bounded Q, not continuity or compactness.
+
+No algorithm selects or constructs cells here. The analytic output
+does not itself establish a common-profile limit for those cells:
+arbitrary relative-edge/gap cutoffs still need their own actual
+source-frontier argument. No ambient AE trace, new source measure,
+native singular cut/composition, every-fixed physical fiber or
+unrestricted Delta is asserted. Full P8.18/P9.3/P9.7/Section6 and
+external Sections3--5/12--15/newBFK are not claimed.
+
+4 new modules / 494 production lines / 5 public /
+0 private; 14 intended paths, with NO old-source edits.
+Counts: 4703 imports / 31747 blueprint / 29595 audit.
+[C724 source map](NONDEGENERATE_CELL_SIGNED_PROFILE_C724.md) records exact source and receipt hashes.
+
+Production29763 completed actual0: build70.018s and all6 actual-path
+strict checks147.059s, with trust0/warningAsError/autoImplicitfalse flags.
+Four source logs plus umbrella are empty; all29595 audited declarations
+are unique and standard-only. Five new public registrations occur once;
+there are no new private declarations. Root and independent exact receipt
+QA PASS.
+Strict-results SHA256 060b17dcefae99e32ec9858d190b22e7ae23b42c090c17bf940bf995486ab3e3.
+Only five evidence/resumption documents change; the four promoted sources,
+five named headers, empty shared contexts, registries, current metadata
+and all historical proofs/freezes remain unchanged.
+Pointwise nondegeneracy and matching original readers derive every
+required gap at the paper upsilon. The SAME cell.indicator Q then has
+the actual four-case normalized native signed RN bound and native-L1
+weak pairing with unchanged full real log exponents. The cell invariant
+remains explicit, not supplied by an algorithm or legacy goodness.
+Separately, signed continuous compact Q inherits the actual joint
+null-frontier profile limit; literal ALL-original-edge phase boxes have
+derived measurability/source-nullity. Original profiles, fixed labels,
+signed clocks, arbitrary real radius and one common scale are retained.
+These profile statements do not apply to arbitrary nondegenerate cells
+or gap cutoffs without further actual source-frontier results.
+No arbitrary Borel profile limit, ambient-norm trace, native cut composition,
+every-fixed physical formula, unrestricted Delta, full P8.18/P9.3/Section6
+or external algorithmic result is claimed. Later drafts remain excluded.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C724 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C723: Nonfull null-frontier and original phase-box profile limits
 
 C722 actually pushed 054afcefe2e762854d3bac5e0539e63ed4b97c73, tree 93c0b9bfa88369f12535b1ad0cc605ab0665af0d.
