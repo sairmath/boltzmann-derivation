@@ -1,5 +1,109 @@
 # CC handoff: Boltzmann formalization
 
+## C742: Actual fixed-top position-event and supported own-norm gains
+
+C741 actually pushed 4eb25445a887810c4187a7ab0d6c89c40c50454d, tree 1b63f81e145e2e3cd5df492d9831778c0d45b8aa.
+Its production build completed actual0/125.668s and
+all11 actual-path strict checks completed actual0/247.844s.
+The unchanged full verification completed actual0/128.772s,
+with log SHA256 ee324d4e918afe3daddd2df90b3ca0d80ceb069a0394e2956e5e1b96dfd7c743.
+The actual pushed receipt is tmp/c741-finalization.json,
+SHA256 832a05b739a3f626ce54e80fa6092ec87df9bc16a80bd6309821d93a4c3ab521.
+These historical C741 results are not C742 production evidence.
+
+C742 retains the SAME actual retained-fixed-TOP0 source, original edge
+labels, signed clocks, native measures and associated epsilon factor.
+The genuine one-atom schedule, original top_shape/fixed_shape, original
+strict D and all original position/velocity boxes remain. Free real
+0<upsilon<1/2, real Cx/Cv including negative Cv, and dimension/fixed-tau
+threshold dependence are preserved before fixed tuples and tests vary.
+
+C1531 estimates the literal original distinct incident POSITION event
+for C and d>=2. The weak pair can depend on the state. The genuine
+presentation covers it by six coordinate pairs without assuming four
+distinct slots or choosing a globally fixed witness. Each positive pair
+indicator times abs Q has actual source L1 and its individual position
+gain; their finite sum dominates the SAME original-event signed test.
+No disjointness or source finiteness is needed. A measurable pointwise
+swap of phase coordinates only reuses the proved Borel/combinatorial
+edge coverage; it never transports the source or asserts covariance.
+With S the native sphere mass and c_d the native ball constant,
+Knormal=S*(4*c_d+2^(d+1)*(4*(1+1/log2)+tau)),
+Kperp=S*(4*c_d+2^(2d-1)*(8*(1+1/log2)+2*tau)),
+Kfull=S*c_d*(4+2^d*(8*(1+1/log2)+2*tau)).
+The exact threshold epsilon<=exp(-max(6,max(Knormal,max(Kperp,Kfull))))
+gives abs(log epsilon)>=6 and absorbs the sum, yielding
+epsilon^upsilon*B*abs(log epsilon)^((d+1)*max(0,Cv)+3).
+
+C1532 estimates the literal O-legal original position event for d>0.
+Both unordered serial pairs are excluded by the actual legalPair
+predicate. Genuine retained-top source-AE POSITION identities at EACH
+fixed tuple equate the four allowed coordinate gaps with the top gap.
+A measurable top-pair cutoff therefore equals the SAME selected Q on
+that source; the actual top-position estimate derives L1 and transfers
+the signed bound. No ambient-AE inequality is restricted to a singular
+source. The full-tube threshold epsilon<=exp(-max(1,Kfull)) and gain
+epsilon^upsilon*B*abs(log epsilon)^((d+1)*max(0,Cv)+2) have no sum loss.
+This does not infer C bottom/top position equality or an O serial gain.
+
+C1533/C1534 take the SAME original continuous compact base Q cut by
+strict D. The existing sharp-domain theorem gives finite OWN ambient
+infinity norm and an EVERYPOINT bound for this unselected sharpQ.
+The C/O event estimates derive selected-source L1 at every fixed tuple.
+The selected normalized output is globally measurable and has the
+native FixedTopPhase essential bound, with the respective exact gains.
+There is no division by the norm, so norm zero is retained. The norm
+belongs to the unselected sharp input, not a discontinuously selected
+test, and no numerical B/L1/source-law premise is supplied.
+
+C1535/C1536 assume original nonzero-Q support inside strict D satisfies
+all original phase boxes AND the corresponding literal position event.
+They prove event.indicator sharpQ=sharpQ EVERYWHERE. Rewriting the
+selected estimates gives the original UNSELECTED output, its source L1,
+global measurability and SAME sharp own-norm native infinity bound.
+The C distinct-edge and O legal-edge existential witnesses may still
+vary with the state; neither case introduces a global pair choice.
+
+These are the POSITION alternative's actual-source consequences, not
+the whole time/velocity/external-position/position composite (9.14).
+No weighted union, arbitrary Borel own-norm trace, every-fixed profile
+convergence, unrestricted Delta, literal physical operation identity,
+whole P9.2/Section6 or external algorithm closure is claimed.
+C1537, C1538 and all later drafts are excluded.
+
+6 new modules / 1095 production lines / 6 public /
+2 private; 16 intended paths, with NO old-source edits.
+Counts: 4792 imports / 31894 blueprint / 29742 audit.
+[C742 source map](ACTUAL_FIXED_TOP_POSITION_EVENT_NORM_C742.md) records exact source and receipt hashes.
+
+Production95409 completed actual0: build97.213s/all8 actual-path
+strict190.74s with exact trust0/warningsAsError/autoImplicitfalse flags.
+Six source logs plus umbrella are empty; all29742 unique audits are
+standard-only. Six public theorems occur once; two private helpers stay
+excluded. ROOT and independent exact completed-receipt QA PASS.
+Strict-results SHA256 07d50bf6602659a10faad5abf87f58f01c074c9de89633d2f04e8d7f287f582e.
+Only five evidence documents change. Six source bodies, eight complete
+headers, empty contexts, exact C1533--C1536 attributes and historical
+freezes stay fixed; no EOF relocation or old-source change occurs.
+The literal original C position event uses a state-dependent six-pair
+cover and positive abs-Q domination to derive L1 before its +3 log bound.
+The legal O event excludes both unordered serial pairs; actual-source-AE
+POSITION identities reduce it to the top pair, giving +2 with no sum loss.
+C/O selected outputs use the SAME unselected continuous-compact sharp-D
+input's OWN pointwise ambient norm, not a selected norm or singular trace.
+Position-supported C/O consumers prove the event indicator redundant
+EVERYWHERE and retain source L1, measurable output and native essential
+bounds for that SAME sharp input. Original fixed TOP0, signed D, all
+phase boxes, free upsilon, negative Cv and exact thresholds remain.
+No weighted union, all alternatives of (9.14), arbitrary Borel own-norm
+trace, physical operation/Delta identification, every-fixed profile,
+whole P9.2/Section6 or external closure. C1537 and later are excluded.
+Unchanged full and final QA remain required; no completed C742 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C741: Actual fixed-top remaining position-pair gains
 
 C740 actually pushed 927a4b7c954744bb6469e40696055f63316a491e, tree d2ab0d11f2b87c18eca4e62a7ec28d6f39c6faf0.
