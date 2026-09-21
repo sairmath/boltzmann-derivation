@@ -1,5 +1,95 @@
 # Paper-to-Lean crosswalk
 
+## C729: Actual C composite weak event and sharp own-norm output
+
+C728 actually pushed 184e6408398c8ae8c93a8489e78a52ddfd05adbd, tree 71ffa7be74409e0a0032f763fe28e8d9a802cd39.
+Its production build completed actual0/63.072s and
+all4 actual-path strict checks completed actual0/102.694s.
+The unchanged full verification completed actual0/128.91s,
+with log SHA256 b41e887e7cef99c3f3289afa000342806fd9bf38fe8d252f1b8170b4e4001cd4.
+The actual pushed receipt is `tmp/c728-finalization.json`,
+SHA256 ce88460be4794f97b519cb9f3b99472f286ac50ea86c7b59247da1f11b4dffc3.
+These historical C728 results are not C729 production evidence.
+
+C729 removes fixed-witness premises from the actual one-C-atom composite
+weak event in printed Proposition9.2(1)/(9.14), and then supplies the
+SAME sharp test's own ambient norm on the continuous compact subclass.
+
+C1463 defines the original all-edge/signed-time event: time proximity OR
+an original DISTINCT incident-velocity pair OR a legal external incident
+position OR an original DISTINCT incident-position pair. The incident
+witnesses may vary by state. Genuine presentation coverage gives eleven
+measurable positive pieces, not a disjoint partition or global witness.
+
+C1464 integrates those pieces against the unchanged retained-bottom0
+kernel. Each source-L1 assertion is derived from an existing actual time,
+velocity or indexed-position provider. Positive domination of absolute Q
+proves L1 and the signed normalized estimate for the original event.
+The full D, all original phase boxes, arbitrary fixed tuple, unnormalized
+measures and associated-epsilon normalization remain. No finite-source,
+input-L1 or extra fixed-velocity premise is introduced.
+
+The threshold is explicit in dimension and fixed tau, before free real
+0<upsilon<1/2, fixed tuple, external parameters, REAL Cx/Cv, Q and B.
+The maximum of complete real exponents is used even when Cv is negative;
+one further logarithmic power absorbs eleven. The bound is pointwise B
+for measurable Q, not an ambient-essential-norm transfer for arbitrary Q.
+
+C1467 applies the existing EVERY-raw-point bound of the SAME
+sharpQ = D.indicator Q by its OWN finite raw-ambient lpNorm, when the
+uncut base Q is continuous and compact. It derives source L1 for every
+fixed tuple, measurability of the actual normalized output, a pointwise
+output bound by that sharp norm, and the native fixed-bottom eLpNorm
+bound. Neither the sharp test nor the composite indicator is assumed
+continuous. No ambient AE bound is restricted to the singular source.
+The exact local priority900 Fintype.ofFinite attribute preserves the
+native ambient enumeration and is frozen with the declaration contexts.
+
+These gain statements remain C-only, with hd>=2, one actual atom,
+original schedule/path, presentations and exact bottom/fixed shapes.
+The unfiltered C event does not implement the forbidden O serial-pair
+exclusions. O drafts1465/1466 are excluded. Other fixed orientations,
+arbitrary measurable ambient trace, common-profile identification of this
+output, native singular cutting, unrestricted Delta and full
+P9.2/P9.3/Section6 or external algorithms are not asserted.
+
+3 new modules / 592 production lines / 8 public /
+1 private; 13 intended paths, with NO old-source edits.
+Counts: 4721 imports / 31795 blueprint / 29643 audit.
+[C729 source map](ACTUAL_COMPOSITE_WEAK_EVENT_C729.md) records exact source and receipt hashes.
+
+Production32040 completed actual0: build90.314s and all5 actual-path
+strict checks123.19s, with trust0/warningAsError/autoImplicitfalse flags.
+Three source logs plus umbrella are empty; all29643 audited declarations
+are unique and standard-only. Eight public registrations occur once; the
+one private domination theorem remains excluded. ROOT and independent
+exact receipt QA PASS.
+Strict-results SHA256 6b1e30a6987714b8bb85860e9405336c5465c511305a72c3151454e6f6bcae8e.
+Only five evidence/resumption documents change; all three sources, nine
+named headers (three public defs/five public theorems/one private theorem),
+empty variable contexts, sole priority900 local Fintype attribute,
+registries, current metadata and historical proofs/freezes are unchanged.
+The literal one-C composite event has state-dependent original witnesses
+covered by eleven positive pieces. Their actual retained-source L1 is
+derived and gives the SAME signed event-test gain with the full real
+exponent maximum and one further log power. Threshold depends only on
+dimension and fixed tau, before free upsilon/all fixed tuples/centers/tests.
+Full original D, all phase boxes, native masses and normalization remain.
+For continuous compact base Q, the SAME sharp-D input is bounded at EVERY
+raw point by its OWN finite ambient norm, including zero. This supplies
+actual source L1 at every fixed tuple and measurable normalized output
+with native fixed-bottom essential bound. No ambient-AE restriction,
+arbitrary representative trace or supplied source-L1 premise is used.
+External parameters remain fixed across that output. No O-event gain,
+arbitrary Borel own-norm extension, profile limit, other fixed orientation,
+unrestricted Delta, full-paper or external algorithmic closure is claimed.
+Only C1463/C1464/C1467 are included; C1465/C1466 and later drafts are excluded.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C729 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C728: Original closed-gap convention and signed profile limits
 
 C727 actually pushed 7c6d59ad9206e42222f1403127e1a0b4ac124969, tree 71e1a767efe7ef5b186ac014e62a51c63636011e.
