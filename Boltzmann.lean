@@ -73,6 +73,7 @@ import Boltzmann.Estimates.ActualCompositeSupportedAmbientNormGain
 import Boltzmann.Estimates.ActualCompositeWeakEventGain
 import Boltzmann.Estimates.ActualCrossVelocityLogGain
 import Boltzmann.Estimates.ActualEmptyOriginalSupportLogBound
+import Boltzmann.Estimates.ActualEmptyWeightedAmbientNormGain
 import Boltzmann.Estimates.ActualEmptyWeightedLogGain
 import Boltzmann.Estimates.ActualFirstSerialVelocityLogGain
 import Boltzmann.Estimates.ActualFullCCrossVelocityLogGain
@@ -107,6 +108,9 @@ import Boltzmann.Estimates.ActualOOutputPositionLogGain
 import Boltzmann.Estimates.ActualOOutputPositionTubeBound
 import Boltzmann.Estimates.ActualOneFixedOriginalSupportLogBound
 import Boltzmann.Estimates.ActualOneFixedTimeLogGain
+import Boltzmann.Estimates.ActualOneFixedTopFiberTimeNormGain
+import Boltzmann.Estimates.ActualOneFixedTopTimeAmbientNormGain
+import Boltzmann.Estimates.ActualOneFixedTopTimeLogGain
 import Boltzmann.Estimates.ActualOneFixedWeightedExternalPositionLogGain
 import Boltzmann.Estimates.ActualOneFixedWeightedPositionPairLogGain
 import Boltzmann.Estimates.ActualOutgoingPositionPairBound
@@ -2388,6 +2392,7 @@ import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
 import Boltzmann.Molecule.ActualOneFixedTopAngular
 import Boltzmann.Molecule.ActualOneFixedTopSource
+import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
 import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
 import Boltzmann.Molecule.ActualOpenGapTerminalWord
 import Boltzmann.Molecule.ActualOpenGapWordRelabeling

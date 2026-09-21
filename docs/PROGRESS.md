@@ -1,5 +1,106 @@
 # Progress log
 
+## C734: Actual fixed-top time gain and same-sharp-test own norms
+
+C733 actually pushed 651a6218c3b051316bb0f1cacdaeb8e618c00563, tree aaf3ac0fcad73777f39ecc32dfa7777ec947177d.
+Its production build completed actual0/68.858s and
+all4 actual-path strict checks completed actual0/104.27s.
+The unchanged full verification completed actual0/142.174s,
+with log SHA256 2555a7a7e64322dba18709aa569a29516e51ebabd7b34c28bf6c9d538e4d4ca1.
+The actual pushed receipt is tmp/c733-finalization.json,
+SHA256 9fea7b204628f34645964d7a9328525da88aba89307104f39d65a861d314709b.
+These historical C733 results are not C734 production evidence.
+
+C734 adds the actual original fixed-TOP time-window gain and its own-norm
+consumers, together with the weighted single-empty-edge own-norm consumer.
+Each estimate retains its SAME original test and native source. The
+own-norm conclusions use the literal sharp-D restriction of a continuous
+compact base, not an arbitrary measurable trace or full Proposition9.2.
+
+C1480 applies the existing actual weighted empty-source gain to the literal
+open-D restriction of a continuous compact associated test. The numerical
+bound is that SAME unweighted sharp test's own native associated infinity
+norm, derived at EVERY input. The source is the genuine single-empty-edge,
+zero-atom full associated measure; weighted source L1 is concluded. The
+near ball is closed, its weight is one, and the weight outside is
+epsilon^upsilon. Cx>=0 and arbitrary real Cv are retained; the natural-power
+inverse epsilon factor is not identified with an unproved real-power law.
+
+C1481 uses the exact original one-fixed-top angular source and terminal
+raw-append readback. The given schedule/presentations, literal two-top
+shape and sole fixed top-first edge remain unchanged. At EACH supplied
+fixed tuple, the SAME measurable real raw test has original clock in a
+closed window and both original top velocities in native closed balls.
+C reflects the angular clock and O leaves it unchanged. Genuine native
+real-volume preservation gives the exact original window volume. A finite
+clock/sphere/velocity majorant bounds the normalized absolute integral;
+positive normalization then derives unscaled source L1. No separate speed
+bound on the fixed tuple or finite-total source premise is supplied.
+
+C1482 retains original D and all original phase boxes, free real upsilon
+in (0,1/2), and real Cx/Cv. The epsilon^upsilon clock window gives the exact
+coefficient 4*sphereMass*ballConstant and exponent (d+1)*Cv. An explicit
+dimension-only epsilon threshold absorbs that coefficient into one extra
+real logarithmic power, leaving epsilon^upsilon and no inverse epsilon
+loss. Native collision-sphere measure remains unnormalized, including d=1.
+The numerical absorption lemma's auxiliary d=1 does not change the actual
+physical dimension, source carrier or normalization.
+
+C1483 derives the SAME sharp raw test's finite own ambient norm and its
+EVERY-raw-point bound by the existing open-domain norm theorem. The actual
+time-window gain yields source L1 and the signed normalized bound for
+EVERY fixed-top tuple. The output is measurable and has the native
+fixed-top essential bound. No ambient-AE statement is restricted to a
+singular source; norm zero is handled without division.
+
+C1484 allows the time center to be an ARBITRARY function of the actual
+fixed-top reader, without measurability of that function. For each fixed
+tuple its constant-center indicator is measurable, and the actual
+every-input source-AE readback makes the selected test equal to the same
+sharpQ on that source. The final output integrates globally measurable
+sharpQ, not a potentially nonmeasurable parameterized selected family.
+Its threshold, own norm, every-fixed L1 and native essential bound are
+unchanged. No supplied source law, L1, finite-source or parameter-regularity
+hypothesis is added.
+
+Only the time alternative of (9.14) and the specified weighted empty-end
+case are addressed. No other weak alternative, physical fixed-fiber
+identification, profile convergence, unrestricted Delta, full P9.2 or
+Section6 closure, singular cutting or external algorithm claim is made.
+
+5 new modules / 912 production lines / 6 public /
+4 private; 15 intended paths, with NO old-source edits.
+Counts: 4740 imports / 31821 blueprint / 29669 audit.
+[C734 source map](FIXED_TOP_TIME_OWN_NORM_C734.md) records exact source and receipt hashes.
+
+Production58781 completed actual0: build90.083s and all7 actual-path
+strict checks168.181s, with trust0/warningAsError/autoImplicitfalse flags.
+Five source logs plus umbrella are empty; all29669 audited declarations
+are unique and standard-only. Six public theorems occur once; four private
+helpers stay excluded. No old-source edit. ROOT and independent exact
+receipt QA PASS. Strict-results SHA256 58b10cbfea1913cc9080ba58dd10a20eb1356936eae121488f654dc91c5e5194.
+Only five evidence documents change; all five sources, ten complete headers,
+empty shared contexts, exact attributes, registries and historical freezes
+remain unchanged. C1480 proves the empty-end weighted estimate with the
+unweighted sharp input's OWN norm and its literal inverse epsilon factor.
+C1481/C1482 derive actual fixed-TOP time-window source L1 and normalized
+logarithmic gain, with original C/O clock conventions and no inverse factor.
+C1483/C1484 give the SAME sharp raw input's own-norm pointwise/native
+fixed-top essential bound and measurable output. An arbitrary fixed-reader-
+dependent time center needs no measurability: constant-center selections
+are measurable on each fiber and agree SOURCE-almost everywhere by the
+actual fixed-reader law; output integrates globally measurable sharpQ.
+Original D/all-edge boxes, dimension-only thresholds, free real upsilon,
+real exponents, native volumes and normalization remain exact. Norm zero
+needs no division. No input L1, finite source mass, source law, ambient-AE
+trace, physical fixed-fiber/profile identity, other weak alternatives,
+unrestricted Delta or full-paper/algorithmic closure is asserted.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C734 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C733: Exact original fixed-top source and normalized angular formula
 
 C732 actually pushed f8c0680ca276fba64364826f725aea6ce12962c9, tree f5124389440586ac229de0ff09c37fb95d1a60c8.
