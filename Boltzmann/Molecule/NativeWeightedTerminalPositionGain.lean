@@ -35,7 +35,7 @@ open scoped ENNReal
 
 noncomputable section
 
-private theorem uniform_native_coefficient_le {d : ℕ} (hd : 2 ≤ d)
+theorem uniform_native_coefficient_le {d : ℕ} (hd : 2 ≤ d)
     {epsilon : ℝ} (he : 0 < epsilon) (heOne : epsilon ≤ 1)
     (timeF timeG : ℝ)
     (gapLower : epsilon ^ RawIncidence.upsilon d ≤ |timeG - timeF|) :

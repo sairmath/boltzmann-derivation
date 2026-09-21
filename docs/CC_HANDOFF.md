@@ -1,5 +1,57 @@
 # CC handoff: Boltzmann formalization
 
+## C706: Explicit normalized native density and logarithmic bound (2026-09-20)
+
+C705 actually pushed 9681f9c6addb7f30abff9de94196af873db93f47, tree 80190676310126f82f8367b6bc8f289465df3f4a.
+Its completed production receipts record build actual0/411.865s
+and all11 actual-path strict checks actual0/615.780s.
+The unchanged full verification completed actual0/216.243s,
+log SHA256 a5792c201357b40350761a0741815b70bab02566573360ca74d2e0e9d50d8132.
+`tmp/c705-finalization.json` records pushed=true at the exact C706 base;
+its SHA256 is 7f895903777d28433983ecce7424e467a48e2f092bbc1ca30785f8929263c123.
+These are historical C705 results, not C706 production evidence.
+
+C706 follows the original P9.3(2), Case3, printed78--82, (9.23),(9.41)--(9.45).
+Four disjoint original raw sign branches choose their actual joint inverses
+at one source tolerance and scale; true target images need not be disjoint.
+The genuine associated factor c^(-1) cancels one of the two surface factors.
+Original clock windows, both scalar-flux cutoffs, velocity gaps and the
+actual residual Jacobian give the native ordered bound with coefficient8.
+The existing numeric theorem absorbs 128*S.toReal^2*tau^2 into one extra
+logarithmic power, preserving actual RawIncidence.upsilon d and real Cstar.
+The SAME explicit density representative is bounded at EVERY native fixed
+coordinate by ofReal(epsilon^upsilon*|log epsilon|^(4*Cstar+1)); its RN
+identification is only native ALL-fixed-volume AE, not a prescribed-fiber law.
+
+9 new modules / 1612 new lines / 9 new-source public /
+2 private; one existing-module visibility-only edit exposes one
+already proved helper. Exactly 10 registry additions preserve the existing
+1 public declaration in that old module without re-registering it.
+20 intended paths / 4630 imports / 31645 blueprint / 29493 audit.
+[C706 source map](NONSERIAL_NATIVE_DENSITY_C706.md) records actual source/receipt hashes.
+The historical C702 freeze is unchanged; the C706 manifest separately records
+the exact post-visibility hash. No old coefficient proof is changed or reproved.
+
+Production49763 completed actual0: build363.245s and all12 actual-path
+strict checks447.889s, with trust0/warningAsError/autoImplicitfalse flags.
+Ten source logs plus umbrella are empty; all29493 audited declarations are unique
+and standard-only. Root/independent exact receipt QA PASS.
+Strict-results SHA256 009b7f48c1e6cb373e1086b0d21d2ce2fb8e29965f31fc6de25835c1eb3f99dd.
+Only five evidence/resumption documents change; sources, the visibility-only
+exception, registries and current freeze/transport remain unchanged.
+Stable unchanged full and final QA remain required before checkpoint.
+
+The exact density/normalization law permits measurable nonnegative Q without
+a unit bound. The quantitative endpoint explicitly assumes Q<=1 and the
+original D/all-edge-speed/distinct-incident-edge and clock-gap support.
+For d>=2, n0 and tau precede the final epsilon threshold; original geometry,
+real Cstar and Q follow it. No finite mass, global Q-L1, supplied source law
+or ambient-AE restriction to a singular fiber is used. Dimension-two native
+sphere atoms and their masses remain. General upsilon, physical operator
+identification, fullP9.3/P9.7/Section6, unrestricted Delta and independent
+first-eight closure remain separate. External owners/protected MAIN untouched.
+
+
 ## C705: Joint native original-source density (2026-09-20)
 
 C704 actually pushed fb38272f548d2f92ecfd7ee583d18efaac6bbacc,
