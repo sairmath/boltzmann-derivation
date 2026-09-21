@@ -1,0 +1,193 @@
+{
+  "base": "e0b4a88bdf4c97a33a89d2e4fd32c7a742f3393d",
+  "branch": "proof/original-gap-frontier-profile-c727",
+  "base_finalization": "tmp/c726-finalization.json",
+  "base_finalization_sha256": "7e5bed73993653b787a112398b384ef4e0dda7a4fbbc7f4d63679f430dcbf7e0",
+  "inventory": {
+    "modules": 3,
+    "publics": 4,
+    "privates": 2,
+    "lines": 418,
+    "intended_paths": 13,
+    "imports": 4716,
+    "blueprint": 31780,
+    "audit": 29628
+  },
+  "sources": [
+    {
+      "kind": "new",
+      "source": "tmp/C1458OriginalTwoContactGapBoundary.lean",
+      "target": "Boltzmann/Molecule/OriginalTwoContactGapBoundary.lean",
+      "source_sha256": "018f01f0fef4b5db50633f50aae695a21960c542a5fbc5a3f8e626e99e5fded2",
+      "sha256": "661c31034fc14657aa5db242668e955187b3370c2a1552623b46ec4fc3416e4b",
+      "lines": 230,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalTwoContactGapBoundary.joint_gap_boundary_eq_zero"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalTwoContactGapBoundary.incident_velocity_cases",
+          "Boltzmann.Molecule.OriginalTwoContactGapBoundary.velocityBoundary_of_incident_level"
+        ]
+      },
+      "signature_sha256": [
+        "ce30e536a54209ae211fd0ba809cd9449dc759b587481134d7b78436fd74ae88"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalTwoContactGapBoundary.joint_gap_boundary_eq_zero",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "ce30e536a54209ae211fd0ba809cd9449dc759b587481134d7b78436fd74ae88"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalTwoContactGapBoundary.incident_velocity_cases",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "76a4612931f298a3fb9b9c98f4da7cbc33f151b901dacbd498a275050432c912"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalTwoContactGapBoundary.velocityBoundary_of_incident_level",
+          "kind": "theorem",
+          "private": true,
+          "sha256": "75198b4a44440a06c929d014e671ca35233cfb7e00177f89dc5b5a7db7ec31f0"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1458OriginalTwoContactGapBoundary.lean",
+        "source_sha256": "018f01f0fef4b5db50633f50aae695a21960c542a5fbc5a3f8e626e99e5fded2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1458OriginalTwoContactGapBoundary.olean",
+          "tmp/C1458OriginalTwoContactGapBoundary.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 22.569,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c727-original-gap-boundary-strict-retry1/results.json",
+        "receipt_sha256": "970c8379f9be2736d0a7dc40961e48e0ab32e414bc32f4079173e56128b0e91f",
+        "log_path": "tmp/c727-original-gap-boundary-strict-retry1/C1458OriginalTwoContactGapBoundary.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1459OriginalNondegenerateFrontierNullity.lean",
+      "target": "Boltzmann/Molecule/OriginalNondegenerateFrontierNullity.lean",
+      "source_sha256": "bd79430bcd5f9c327b5bf4c06e8ec8485f9c47ecf22189724b88f794e482116d",
+      "sha256": "4c075b59cddd3e0573ba2dc9591fca13df186fe362c4315415420e1749386051",
+      "lines": 85,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNondegenerateFrontierNullity.original_cell_frontier_eq_zero",
+          "Boltzmann.Molecule.OriginalNondegenerateFrontierNullity.nonfull_cell_frontier_eq_zero"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "a16bc8272d78a57c01538addd53bc6337651dcf2013bcd1612269266f3374fc2",
+        "bcf0c19f26be222e1af0cc77ea14382e807c6c66c83e40b9be0c6b5315ead6bf"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalNondegenerateFrontierNullity.original_cell_frontier_eq_zero",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "a16bc8272d78a57c01538addd53bc6337651dcf2013bcd1612269266f3374fc2"
+        },
+        {
+          "name": "Boltzmann.Molecule.OriginalNondegenerateFrontierNullity.nonfull_cell_frontier_eq_zero",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "bcf0c19f26be222e1af0cc77ea14382e807c6c66c83e40b9be0c6b5315ead6bf"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1459OriginalNondegenerateFrontierNullity.lean",
+        "source_sha256": "bd79430bcd5f9c327b5bf4c06e8ec8485f9c47ecf22189724b88f794e482116d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1459OriginalNondegenerateFrontierNullity.olean",
+          "tmp/C1459OriginalNondegenerateFrontierNullity.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.567,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c727-original-gap-boundary-strict-retry1/results.json",
+        "receipt_sha256": "970c8379f9be2736d0a7dc40961e48e0ab32e414bc32f4079173e56128b0e91f",
+        "log_path": "tmp/c727-original-gap-boundary-strict-retry1/C1459OriginalNondegenerateFrontierNullity.log"
+      }
+    },
+    {
+      "kind": "new",
+      "source": "tmp/C1460OriginalNondegenerateSignedProfileLimit.lean",
+      "target": "Boltzmann/Molecule/OriginalNondegenerateSignedProfileLimit.lean",
+      "source_sha256": "990d6a8e2f39049a023af45491fc3b442a18833d7da90547e41cac28bf67c544",
+      "sha256": "693a24932420735be93447bcd86bfe453e12ee5e7aba6e91396d00d2f6466015",
+      "lines": 103,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNondegenerateSignedProfileLimit.tendsto_compact_cell_and_complement"
+        ],
+        "privates": [
+
+        ]
+      },
+      "signature_sha256": [
+        "91aeae4ff1b93584b34cb17e4038b29457dc92d0a3cc5b0163f3e5a628d1d20d"
+      ],
+      "declaration_headers": [
+        {
+          "name": "Boltzmann.Molecule.OriginalNondegenerateSignedProfileLimit.tendsto_compact_cell_and_complement",
+          "kind": "theorem",
+          "private": false,
+          "sha256": "91aeae4ff1b93584b34cb17e4038b29457dc92d0a3cc5b0163f3e5a628d1d20d"
+        }
+      ],
+      "shared_context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scratch_receipt": {
+        "source": "tmp/C1460OriginalNondegenerateSignedProfileLimit.lean",
+        "source_sha256": "990d6a8e2f39049a023af45491fc3b442a18833d7da90547e41cac28bf67c544",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1460OriginalNondegenerateSignedProfileLimit.olean",
+          "tmp/C1460OriginalNondegenerateSignedProfileLimit.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.026,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c727-original-nondegenerate-signed-profile-strict/results.json",
+        "receipt_sha256": "d6887415d14205b17a5fe15e0c5d56cf39b1d67c1ddcfc9e1f13a545604ce808",
+        "log_path": "tmp/c727-original-nondegenerate-signed-profile-strict/C1460OriginalNondegenerateSignedProfileLimit.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.OriginalTwoContactGapBoundary.joint_gap_boundary_eq_zero",
+    "Boltzmann.Molecule.OriginalNondegenerateFrontierNullity.original_cell_frontier_eq_zero",
+    "Boltzmann.Molecule.OriginalNondegenerateFrontierNullity.nonfull_cell_frontier_eq_zero",
+    "Boltzmann.Molecule.OriginalNondegenerateSignedProfileLimit.tendsto_compact_cell_and_complement"
+  ],
+  "transform": "Three exact import/status-only Molecule promotions preserve original namespaces, four public theorem headers, two private theorem headers, empty shared contexts and one current-hash own-label successful strict row per source. C1458 proves positive clock-gap and all distinct original incident-edge velocity-level nullity for the actual two-C-contact scheduled joint source, retaining every original fixed label. Genuine auxiliary bond-slot-zero presentations are derived and source choice independence preserves the supplied presentations; exact two-surface integration and complete decoder readbacks support nested AE zero proofs without a null-set-times-infinite-tail calculation. C1459 combines that actual source nullity with the original topological frontier inclusion at the literal positive epsilon^RawIncidence.upsilon d, then transports the complete frontier through the existing exact nonfull homeomorphism to the actual mapped star/time--ALL-fixed joint measure. C1460 derives measurable event/complement and their null frontiers, then applies the existing signed compact null-frontier profile theorem to both branches of the SAME Q, retaining nonnegative compact unit-mass profiles, a single common real scale atTop, original flux product, ordinary approximating joint volume and unnormalized source target. Source and positive-scale L1 are derived in existing providers; no source-nullity, finite-source or integrability premise is added. Well-formed two exhaustive distinct C-atoms, genuine ParentVia unique bond, no-empty edges, positive dimension and epsilon remain explicit. No component geometry, arbitrary discontinuous Borel profile convergence, ambient-essential-norm trace, algorithmic event selection, native singular cut/composition, every-fixed physical law, unrestricted Delta or full P9.3/Section6 closure is asserted. Existing external ownership and all old sources/historical freezes remain unchanged. Only C1458--C1460 are included."
+}

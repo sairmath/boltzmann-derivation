@@ -1,5 +1,96 @@
 # Statement review and freeze ledger
 
+## C727: Original joint gap frontier and signed profile limits
+
+C726 actually pushed e0b4a88bdf4c97a33a89d2e4fd32c7a742f3393d, tree b4b7ddbc53e8cf4c8233e5d64196100148929b90.
+Its production build completed actual0/109.436s and
+all8 actual-path strict checks completed actual0/189.701s.
+The unchanged full verification completed actual0/128.399s,
+with log SHA256 09115c9e4f5e83970951f5cd979546c6bbf6d678b2ecd94e6f1a4ca2ba2eba53.
+The actual pushed receipt is `tmp/c726-finalization.json`,
+SHA256 7e5bed73993653b787a112398b384ef4e0dda7a4fbbc7f4d63679f430dcbf7e0.
+These historical C726 results are not C727 production evidence.
+
+C727 derives an actual two-contact source-null gap frontier and uses
+it to obtain signed common-profile limits for BOTH the original strict
+nondegenerate cell and its complement. It closes this specific joint
+nullity/profile step without changing any earlier source or provider.
+
+C1458 retains two distinct exhaustive C-atoms, original well-formed
+data, a genuine ParentVia bond, unique bond, no-empty edges, arbitrary
+supplied genuine presentations and schedule, and positive dimension/
+epsilon/radius. Auxiliary genuine presentations put the shared bond at
+slots 0/0 only inside the proof; existing choice independence returns
+the identical supplied scheduled regular joint source. Its exact
+two-surface law and complete terminal decoder readbacks keep every
+original incident edge and both signed clocks. Single-contact positive
+levels give a nested AE proof of zero integral, without multiplying a
+null first-contact set by an infinite remaining mass. No fixed shape,
+original D, compact support, finite source or supplied nullity is needed.
+ALL original fixed labels remain joint variables, not prescribed fibers.
+
+C1459 specializes the radius to the literal positive
+epsilon^RawIncidence.upsilon d and combines actual joint nullity with
+the existing topological frontier inclusion. The unchanged nonfull
+coordinate homeomorphism transports the WHOLE frontier exactly.
+The target measure is the pushforward of the actual scheduled source,
+not independent fixed-parameter volume and not a restricted ambient
+AE law. No canonical-exponent rounding or replacement occurs.
+
+C1460 uses the same original cell pulled through the inverse chart.
+Measurability is derived; its complement has the same null frontier.
+The existing signed compact null-frontier profile theorem applies to
+both event.indicator Q and complement.indicator Q, keeping the SAME
+continuous compact signed joint test, nonnegative compact unit-mass
+local profiles, signed clocks and one common real scale tending to
+positive infinity. The full flux product and ordinary approximating
+star/time times ALL-fixed volume are unchanged and unnormalized.
+The limit is the actual mapped regular joint source. Source and
+positive-scale L1 are derived in the providers, not assumed.
+
+This is not arbitrary Borel/discontinuous profile convergence,
+an ambient-essential-norm trace, a prescribed-fixed-parameter law,
+algorithmic cell selection, native singular cut/composition,
+unrestricted Delta or full P9.3/Section6 closure. No new component
+geometry or externally owned Sections3--5/12--15/newBFK work is included.
+
+3 new modules / 418 production lines / 4 public /
+2 private; 13 intended paths, with NO old-source edits.
+Counts: 4716 imports / 31780 blueprint / 29628 audit.
+[C727 source map](ORIGINAL_GAP_FRONTIER_PROFILE_C727.md) records exact source and receipt hashes.
+
+Production58533 completed actual0: build88.179s and all5 actual-path
+strict checks125.668s, with trust0/warningAsError/autoImplicitfalse flags.
+Three source logs plus umbrella are empty; all29628 audited declarations
+are unique and standard-only. Four public registrations occur once;
+both private theorems remain excluded. Root and independent exact receipt
+QA PASS.
+Strict-results SHA256 681d560f9c83447b13703a201aa732a8e9ae2e64b1cbe6fdc4c994412210d4fe.
+Only five evidence/resumption documents change; all three sources, six
+named theorem headers (four public/two private), empty contexts, registries,
+current metadata and historical proofs/freezes remain unchanged.
+Positive original clock and all distinct-incident velocity levels are
+null under the ACTUAL two-contact scheduled JOINT source. Proved
+presentation-choice independence and complete terminal readbacks preserve
+original labels and signed clocks; nested AE exclusion avoids a spurious
+finite remaining-mass requirement.
+The literal strict nondegenerate event at epsilon^RawIncidence.upsilon d
+has source-null frontier for epsilon>0. Exact native nonfull homeomorphism
+transport retains the star/time--ALL-fixed joint carrier, not every fixed
+fiber. BOTH event and complement indicators of SAME signed continuous
+compact Q have the established common-real-scale profile limit. Original
+flux/volume and nonnegative compact unit-mass profiles are unchanged;
+source/positive-scale L1 is derived, not assumed.
+No arbitrary Borel convergence, ambient-AE trace, finite-total-source,
+algorithmic selection/history, every-fixed physical law, unrestricted
+Delta, native cut/composition, full P9.3/P9.7/Section6 or external
+algorithmic result is claimed. Later drafts remain excluded.
+Stable unchanged full and final QA remain required before checkpoint.
+No completed C727 full gate, commit or push is claimed yet.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C726: Original weak-velocity source gain and contact boundaries
 
 C725 actually pushed 865adcbcb4d897484ad48a9de421973364b7ed1b, tree f7c7b57ddef900151c6cac274aaf975dd958ee4a.

@@ -4504,7 +4504,9 @@ import Boltzmann.Molecule.OriginalEdgePhaseBoundaryNullity
 import Boltzmann.Molecule.OriginalFreeUpsilonBoundarySourceGain
 import Boltzmann.Molecule.OriginalFreeUpsilonBranchBoundarySourceGain
 import Boltzmann.Molecule.OriginalNondegenerateFrontier
+import Boltzmann.Molecule.OriginalNondegenerateFrontierNullity
 import Boltzmann.Molecule.OriginalNondegenerateIntegralSplitting
+import Boltzmann.Molecule.OriginalNondegenerateSignedProfileLimit
 import Boltzmann.Molecule.OriginalNonserialCCActualSupport
 import Boltzmann.Molecule.OriginalNonserialCCBoundarySourceGain
 import Boltzmann.Molecule.OriginalNonserialCCBoundaryTestReadback
@@ -4542,6 +4544,7 @@ import Boltzmann.Molecule.OriginalPointwiseNondegenerateCell
 import Boltzmann.Molecule.OriginalSharpCompactExtension
 import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
 import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
+import Boltzmann.Molecule.OriginalTwoContactGapBoundary
 import Boltzmann.Molecule.OriginalWeakVelocityEvent
 import Boltzmann.Molecule.OvSegment
 import Boltzmann.Molecule.Parent
