@@ -1,5 +1,117 @@
 # CC handoff: Boltzmann formalization
 
+## C752: Actual weighted-component native bounds
+
+C751 actually pushed 7d51a83812b730702edc68ce37394195cbbb0ead, tree f5dc1700144de36ea29cf297708e0ccaffe76102.
+Its production build completed actual0/113.946s and
+all12 actual-path strict checks completed actual0/226.132s.
+The unchanged full verification completed actual0/119.384s,
+with log SHA256 69e0ae857da3e825a593d498f95134a55e29ba172e3b2dc0762502257ac88a72.
+The actual pushed receipt is tmp/c751-finalization.json,
+SHA256 fe1797422d37c6a3de664284c0b7f4151ab6eb9c707ecab92bd832355669c4b7.
+These historical C751 results are not C752 production evidence.
+
+C752 supplies weighted and composite own-norm consumers on unchanged
+original component sources. Original labels, signed clocks, strict-time D,
+native volumes, complete real exponents and normalization are retained.
+
+C1598 derives the literal empty-edge component, zero atoms and fullness
+before analytic parameters. Actual source equals original ambient volume
+for all dimensions and real epsilon. ONLY this equality permits measurable
+ambient-L-infinity Q and ambient-AE phase-box support in its weighted
+own-norm estimate. The near-closed weight is one, otherwise epsilon^upsilon.
+For d>0, epsilon>0 and 0<upsilon<1/2 it retains
+exp(-max(1,2*c_d^2)), inverse epsilon^(d-1), epsilon^upsilon and
+real log exponent d*(Cx+Cv)+1. Source L1 is derived, not assumed.
+C1599 separately proves near-open/near-closed weighted expressions equal
+source-almost-everywhere, equivalent for integrability and identical under
+the normalized integral, for arbitrary Q and real upsilon. This uses a
+positive-radius sphere-null set on the actual empty source, even in d=0;
+it is not pointwise equality of the two weight conventions.
+
+C1600 derives a genuine full family and carriers from literal whole-{4}
+before BOTH external-position and distinct-pair weighted estimates.
+The pair branch keeps d>=2 and both O unordered serial exclusions;
+the external branch keeps d>0. Both retain the SAME continuous compact
+strict-D input's unweighted ambient own norm, inverse epsilon^(d-1),
+epsilon^upsilon, exact dimension/tau thresholds and full real exponent
+maxima. Negative support exponents are not silently strengthened.
+
+C1601/C1602 derive the family, unique original fixed port and its side
+from literal whole-{3}, for C-kind or all original target atoms O-kind.
+For d>=2 and epsilon>0 the arbitrary nonnegative joint-test kernel is
+chosen before tau, events and Q. Literal clock, velocity, external-position
+and position-pair events yield EVERY-fixed source L1, global measurable
+output and the native ALL-fixed essential bound. All use the SAME
+unselected continuous compact sharp-D input's pointwise own norm,
+including norm zero. The C threshold is max11 and retains its side-dependent
+real exponent; the O threshold is max10 and retains BOTH unordered serial
+exclusions in BOTH pair events and TOP0 AND BOTTOM0 external exclusions.
+Their final exponent is the full provider maximum plus one.
+
+C1603/C1604 keep the actual retained-TOP0 one-atom C/O source and original
+incident edge. C excludes TOP0; O excludes TOP0 and BOTTOM0. The external
+center may depend measurably on the literal retained-top fixed tuple. Actual EVERY-fixed
+kernel reader identities freeze that center on its own source, transferring
+the fixed-center closed-near weighted L1 and integral bounds. Global
+measurability uses the explicit measurable-center hypothesis. The C/O
+dimensions remain d>=2/d>0 and the near/base threshold maxima remain
+max3/max2. Real exponents are
+max((d+1)*max(0,Cv)+3,(d+1)*Cv+1)+1 for C and
+max((d+1)*max(0,Cv)+2,(d+1)*Cv+1)+1 for O. The norm is the SAME
+unweighted sharp input's own ambient norm, not a selected or weighted norm.
+
+C1605 supplies FOUR separate native readback theorems: pointwise
+bottom/top chart-inverse reader identities and EVERY-fixed bottom/top
+kernel-almost-everywhere ALL-fixed readback. These keep all dimensions
+and all real epsilon, exact singleton original fixed carriers and the
+genuine family. They impose no test regularity, finite mass or source L1.
+Fiberwise freezing of a function does not by itself assert that the
+resulting global parameter-dependent output is measurable.
+
+No arbitrary ambient-AE bound is traced onto a singular collision source.
+The collision estimates derive source L1 and use EVERYWHERE sharp-input
+own-norm control, without a numerical B or supplied source estimate.
+No weighted-profile convergence, conditional uniqueness, unrestricted
+physical Delta identity, general cutting algorithm or whole
+Proposition9.1/9.2/Section6 closure is claimed. C1606 and later are excluded.
+
+8 new modules / 1320 production lines / 11 public /
+0 private; 18 intended paths, with NO old-source edits.
+Counts: 4861 imports / 31995 blueprint / 29843 audit; 10453 project edges.
+[C752 source map](ACTUAL_WEIGHTED_COMPONENT_NATIVE_BOUNDS_C752.md) records exact source and receipt hashes.
+
+Production28279 completed actual0: build94.102s/all10 actual-path
+strict196.439s with exact trust0/warningAsError/autoImplicitfalse flags.
+Eight source logs plus umbrella are empty; all29843 unique audit identities
+are standard-only. Eleven public theorems occur once; no new privates.
+ROOT and independent completed-receipt QA PASS.
+Strict-results SHA256 163fa572874f8e25929a2a89e044026f663960da5716f14c5e1f0de455d155c9.
+Only five evidence documents change. All11 full headers, empty shared
+contexts, exact local attributes/source hashes, registries and historical
+freezes remain fixed. Transport changes only qualified imports and one
+status line per source, with complete byte inverses and exact EOF.
+The actual empty-source equality justifies its measurable own-norm weighted
+gain and boundary-convention equivalence, never a singular ambient trace.
+One actual whole-{4} family supplies both original legal weighted gains
+with the SAME unweighted continuous-compact sharp-input norm.
+Actual whole-{3} C/O components derive the original fixed side and native
+joint kernels, then literal four-event gains with unchanged thresholds,
+side-specific exponents, O exclusions and SAME unselected sharp norm.
+Legal retained-top C/O weights admit measurable parameter centers using
+EVERY-fixed source readback. Native ALL-fixed chart readers and source-AE
+readbacks hold for both sides at every fixed tuple, all d and real epsilon.
+No old source edit, visibility export, dependency prose substitution,
+source/L1 premise, physical Delta, conditional uniqueness, arbitrary Borel
+collision trace, individual fixed-fiber profile limit, whole P9.1/P9.2/P9.3,
+Section6 or external closure is asserted. C1606 onward are excluded.
+Successful individual scratch rows do not certify failed historical batches.
+Unchanged full and final QA remain required; no completed C752 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C751: Actual elementary-component native analytic bounds
 
 C750 actually pushed 9b01261b18befee71344730d81e259d96681f4d9, tree efaa5086b8deb5792e618600fb0c4a67e69d5028.
