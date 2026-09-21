@@ -1,5 +1,45 @@
 # Paper-to-Lean crosswalk
 
+## C703: Original nonserial C/C normalized boundary-source gain (2026-09-20)
+
+C702 was actually pushed f5f5433cdabdde523eed4ed56b05e4b3db3a58c3,
+tree5ea34bcbdc53caf42df716dbf293633e62ae3a23. Production17788 actual0:
+build236.456s/all10strict410.928s. Unchanged full38536 actual0/193.816s,
+logb5c1fb887af52cf0425b3b7ab506706f1b9ab9b77755447f0b9fd30334b69364.
+ROOTfinal72758/independent3563a6 PASS; finalizer92416 actual0 confirms
+safe main fast-forward, ordinary sairmath push and exact remote readback.
+
+C703 directly translates locked Proposition9.3(2), Case3, printed78--82,
+(9.23),(9.41)--(9.45), and the fixed-constant convention on printed14.
+The SAME original raw support supplies the actual shared-velocity gaps,
+two original signed-clock windows and two positive scalar-flux cutoffs.
+Original normalization cancels exactly one of the two radius factors;
+the remaining factor enters the proved weighted terminal-position gain.
+The complete actual scheduled source is integrated against the original
+ALL-fixed test, which may be infinite. Four disjoint original raw sign
+branches are summed exactly; native sphere reflection preserves both
+masses, including dimension-two atoms. The fixed coefficient128 is absorbed
+into exactly one additional logarithmic power: real exponent4*Cstar+1.
+One positive threshold precedes epsilon, all geometry, real Cstar and tests.
+
+Nine modules,1377lines,9public3private; exact import/status-only promotion.
+19paths/4607imports31614blueprint29462audit. Current hashes, full source
+crosswalk, successful scratch receipts and unchanged residual premises:
+[C703 source map](ORIGINAL_NONSERIAL_SOURCE_GAIN_C703.md).
+
+Production19942 completed actual0: build382.382s and all11 actual-path
+strict checks528.234s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHAdba478a24249d49f0367602eb5b0e387c9e278417aadb1626b8177d5b86a428f.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Native absolute-Q marginal domination, RN and signed boundary-L1 consequences
+remain the next derived consumers. Physical operator/source identification,
+every prescribed fixed fiber, fullP9.3/P9.7/Section6 and unrestrictedDelta
+remain separate. No independent first-eight closure is claimed.
+External Sections3--5/12--15/newBFK/Fable and protected MAIN are unchanged.
+
+
 ## C702: Native fixed-frame whole source and weighted terminal-position gain (2026-09-20)
 
 C701 actually pushed 0f0950999c6f11dd6d95743e11c08dc694156bcb,

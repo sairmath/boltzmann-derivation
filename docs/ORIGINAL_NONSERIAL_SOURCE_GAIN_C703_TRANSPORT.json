@@ -1,0 +1,319 @@
+{
+  "base": "f5f5433cdabdde523eed4ed56b05e4b3db3a58c3",
+  "inventory": {
+    "modules": 9,
+    "publics": 9,
+    "privates": 3,
+    "lines": 1377
+  },
+  "transform": "Exact import/status-only promotion. Derive original raw sign branch domination and actual clock/flux support on the same decoded state. Bound native positive flux windows without an extra factor two. Combine the original support and weighted terminal-position gain, including the no-gap original-test zero case. Normalize the actual whole scheduled source by cancelling exactly one radius factor, integrate both original clock and scalar windows and retain both native sphere masses. Sum the four disjoint original raw sign branches with coefficient eight; native reflection identifies their sphere masses including dimension-two atoms. Absorb the fixed coefficient128 into one additional real logarithmic power, with threshold before all geometry, real cutoff exponent and tests. Actual native ALL-fixed boundary pairing, arbitrary infinite measurable boundary tests and original fixed labels remain unchanged. Native weighted marginal/RN and physical operator correspondence remain separate; no fullP9.3/P9.7/Section6/Delta or first-eight closure.",
+  "sources": [
+    {
+      "source": "tmp/C1342NativeScalarFluxWindow.lean",
+      "target": "Boltzmann/HardSphere/NativeScalarFluxWindow.lean",
+      "source_sha256": "bab8c5ceb148c3a2c4a8a2ea90df180852abcb58be46da646e66d9c419700da9",
+      "sha256": "9ede43605759f8deb0766e27b667ace59e922d51ce83fcc42648b72dcfc0c569",
+      "lines": 66,
+      "declarations": {
+        "publics": [
+          "Boltzmann.HardSphere.NativeScalarFluxWindow.lintegral_ofReal_on_abs_window_le_square"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1342NativeScalarFluxWindow.lean",
+        "source_sha256": "bab8c5ceb148c3a2c4a8a2ea90df180852abcb58be46da646e66d9c419700da9",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1342NativeScalarFluxWindow.olean",
+          "tmp/C1342NativeScalarFluxWindow.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 6.954,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c703-original-branch-gain-strict-retry1/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1343OriginalNonserialCCBranchBoundaryMajorant.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCBranchBoundaryMajorant.lean",
+      "source_sha256": "56abde278082e7b71e1b5f26c1544260c8fa0a3d6c23b81f7ef8ee5729b15546",
+      "sha256": "0ec2aaede250848421f79c564275442b610da34adf7fbe5b1ea26ec9bddbe9c0",
+      "lines": 204,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCBranchBoundaryMajorant.decoded_branch_boundary_test_le_closed_branch"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalNonserialCCBranchBoundaryMajorant.chosen_reference_nonpos"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1343OriginalNonserialCCBranchBoundaryMajorant.lean",
+        "source_sha256": "56abde278082e7b71e1b5f26c1544260c8fa0a3d6c23b81f7ef8ee5729b15546",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1343OriginalNonserialCCBranchBoundaryMajorant.olean",
+          "tmp/C1343OriginalNonserialCCBranchBoundaryMajorant.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 104.876,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c703-original-branch-gain-strict-retry2/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1344OriginalNonserialCCWindowFluxSupport.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCWindowFluxSupport.lean",
+      "source_sha256": "98e1890a98d914dfee6d53b0b38518dad684f92a1eb9d5d6f81938c91faf6647",
+      "sha256": "173b25bd64a4f580872d7980fdad06baa52ea43266596fbeaaec8a5a9e95de6a",
+      "lines": 95,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCWindowFluxSupport.original_support_implies_fixed_frame_windows_and_flux_bounds"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1344OriginalNonserialCCWindowFluxSupport.lean",
+        "source_sha256": "98e1890a98d914dfee6d53b0b38518dad684f92a1eb9d5d6f81938c91faf6647",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1344OriginalNonserialCCWindowFluxSupport.olean",
+          "tmp/C1344OriginalNonserialCCWindowFluxSupport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 48.478,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c703-original-branch-gain-strict-retry2/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1345NativeTwoFluxClockWindowBound.lean",
+      "target": "Boltzmann/Molecule/NativeTwoFluxClockWindowBound.lean",
+      "source_sha256": "aca6b43da17f259ad2ee50402e9a34cdc2339e58e28da2b72a376806c1413d11",
+      "sha256": "33cbb57a7e67c00f3d812940733a0de4225e6334f29de9e11746dcbc3294eaca",
+      "lines": 115,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.NativeTwoFluxClockWindowBound.lintegral_two_flux_clock_windows_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1345NativeTwoFluxClockWindowBound.lean",
+        "source_sha256": "aca6b43da17f259ad2ee50402e9a34cdc2339e58e28da2b72a376806c1413d11",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1345NativeTwoFluxClockWindowBound.olean",
+          "tmp/C1345NativeTwoFluxClockWindowBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 51.718,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c703-original-branch-gain-strict-retry3/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1346OriginalNonserialCCBranchSharedIntegral.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCBranchSharedIntegral.lean",
+      "source_sha256": "d1ea485a55088cd3b5855c4a3b37f4c7ccb56fc22ce57eb9093e5f47bc387d40",
+      "sha256": "5004ce8d87b0bc39b5cfe42584768f3346be8d31cbe0f3d7100deeb86d5adbbb",
+      "lines": 176,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCBranchSharedIntegral.exists_positive_scale_branch_shared_integral_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1346OriginalNonserialCCBranchSharedIntegral.lean",
+        "source_sha256": "d1ea485a55088cd3b5855c4a3b37f4c7ccb56fc22ce57eb9093e5f47bc387d40",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1346OriginalNonserialCCBranchSharedIntegral.olean",
+          "tmp/C1346OriginalNonserialCCBranchSharedIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 29.842,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c703-original-branch-gain-strict-retry5/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1347OriginalNonserialCCBranchBoundarySourceGain.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCBranchBoundarySourceGain.lean",
+      "source_sha256": "0dc7a2a0b60e1991fbeaccf43dd30ec46a4e1b4457d014b539ece88fcd94f571",
+      "sha256": "81c263b11e914c00ca638a871c710a0655e9c0c72c4115f20f53b41615c2d68b",
+      "lines": 362,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.exists_positive_scale_branch_boundary_source_le"
+        ],
+        "privates": [
+          "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.restrict_of_zero_off",
+          "Boltzmann.Molecule.OriginalNonserialCCBranchBoundarySourceGain.window_integral_le"
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1347OriginalNonserialCCBranchBoundarySourceGain.lean",
+        "source_sha256": "0dc7a2a0b60e1991fbeaccf43dd30ec46a4e1b4457d014b539ece88fcd94f571",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1347OriginalNonserialCCBranchBoundarySourceGain.olean",
+          "tmp/C1347OriginalNonserialCCBranchBoundarySourceGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 41.073,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c703-original-branch-gain-strict-retry7/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1348OriginalNonserialCCNativeLogCoefficient.lean",
+      "target": "Boltzmann/Estimates/OriginalNonserialCCNativeLogCoefficient.lean",
+      "source_sha256": "51f12cdad0dbf9abce255cbb11903914eddf925683d29873a428d3ef83ebce80",
+      "sha256": "89c293c543a260c8e1d0e72c2a2bf4fb49f0fef914c93637bbf2d97a9f8649bb",
+      "lines": 111,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCNativeLogCoefficient.native_two_sphere_coefficient_le_log"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1348OriginalNonserialCCNativeLogCoefficient.lean",
+        "source_sha256": "51f12cdad0dbf9abce255cbb11903914eddf925683d29873a428d3ef83ebce80",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1348OriginalNonserialCCNativeLogCoefficient.olean",
+          "tmp/C1348OriginalNonserialCCNativeLogCoefficient.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 37.394,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c703-original-branch-gain-strict-retry7/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1349OriginalNonserialCCBoundarySourceGain.lean",
+      "target": "Boltzmann/Molecule/OriginalNonserialCCBoundarySourceGain.lean",
+      "source_sha256": "a626d8997278d8514502854bd535b9365ef1555b1f1e6549865821a951bc811c",
+      "sha256": "989efe88dbc5454579a911b8a49468d181dbbe2c9e0855bef96e7251e800a06b",
+      "lines": 133,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCBoundarySourceGain.exists_positive_scale_boundary_source_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1349OriginalNonserialCCBoundarySourceGain.lean",
+        "source_sha256": "a626d8997278d8514502854bd535b9365ef1555b1f1e6549865821a951bc811c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1349OriginalNonserialCCBoundarySourceGain.olean",
+          "tmp/C1349OriginalNonserialCCBoundarySourceGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 34.379,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c703-original-branch-gain-strict-retry9/results.json"
+      }
+    },
+    {
+      "source": "tmp/C1350OriginalNonserialCCLogBoundarySourceGain.lean",
+      "target": "Boltzmann/Estimates/OriginalNonserialCCLogBoundarySourceGain.lean",
+      "source_sha256": "724bbbf7803e83bd8c8e5e031b16fa4c8285ce7cad41396389c1469f39b69abb",
+      "sha256": "6042db1667181a57a07cdf49229663e2ea0f23cb73edc588b5c698d9bccdc324",
+      "lines": 115,
+      "declarations": {
+        "publics": [
+          "Boltzmann.Molecule.OriginalNonserialCCLogBoundarySourceGain.exists_positive_scale_log_boundary_source_le"
+        ],
+        "privates": [
+
+        ]
+      },
+      "scratch_receipt": {
+        "source": "tmp/C1350OriginalNonserialCCLogBoundarySourceGain.lean",
+        "source_sha256": "724bbbf7803e83bd8c8e5e031b16fa4c8285ce7cad41396389c1469f39b69abb",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1350OriginalNonserialCCLogBoundarySourceGain.olean",
+          "tmp/C1350OriginalNonserialCCLogBoundarySourceGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 32.066,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c703-original-branch-gain-strict-retry9/results.json"
+      }
+    }
+  ]
+}
