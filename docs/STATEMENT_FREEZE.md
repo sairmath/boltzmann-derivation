@@ -1,5 +1,49 @@
 # Statement review and freeze ledger
 
+## C705: Joint native original-source density (2026-09-20)
+
+C704 actually pushed fb38272f548d2f92ecfd7ee583d18efaac6bbacc,
+tree c5c2863d17a6e890eeeb26b9edcbf43a777281f4. Production88959 actual0:
+build164.107s/all7strict354.577s;
+unchanged full77674 actual0/333.271s,
+log 71da575b0e8f55e3626f3a114d5dfa7bb3e188b7f816235887a18545f4fa6000.
+Finalizer85965 actual0; the completed finalization receipt records pushed=true
+at the exact C705 base. The protected MAIN state was preserved.
+
+C705 follows P9.3(2), Case3, printed81--82, (9.42)--(9.45).
+The actual terminal-position family now has a jointly measurable inverse,
+true image and domain-local measurable partial Jacobian. Its exact joint
+weighted pushforward retains both the inverse absolute signed-clock power
+and actual residual determinant. The SAME original raw branch and both
+scalar fluxes are packed into the literal native parameter weight W;
+its measurability is derived, not assumed in the original-source consumer.
+Original lower-gap support inserts the separated domain pointwise at the
+SAME dimension-only Jacobian tolerance, with the epsilon threshold before
+all original geometry, Q and branch choices. Native coefficient-one
+reordering and the literal F.top0/G.bottom1 chart identify the actual
+single-branch weighted ALL-fixed marginal with its explicit image/inverse-
+Jacobian density and give RN equality only native-volume AE.
+
+9 modules / 1952 lines / 16 public / 8 private;
+exact import/status-only promotion. 19 paths / 4621 imports /
+31635 blueprint / 29483 audit declarations. Current source hashes,
+successful scratch receipts and the direct-paper crosswalk are recorded in
+[C705 source map](JOINT_NATIVE_ORIGINAL_SOURCE_C705.md).
+
+Production81017 completed actual0: build411.865s and all11 actual-path
+strict checks615.78s with required trust0/warningAsError/
+autoImplicitfalse flags. Root/independent exact receipt QA PASS.
+Strict-results SHA351e9d87e16c2a8fa728129bb944b0bd8c7c9dcd0906a1443bfbffa7bc4a0b05.
+Unchanged stable full and final QA remain required before checkpoint.
+
+Both unnormalized radius factors c*c remain; four-branch summation and
+normalized quantitative assembly are separate. No unit bound, finite mass,
+global Q-L1, supplied inverse/source law or physical prescribed-fiber premise
+is added. General upsilon, physical operator correspondence, full P9.3/P9.7/
+Section6, unrestricted Delta and independent first-eight closure remain open.
+External owners and protected MAIN remain unchanged.
+
+
 ## C704: Original nonserial native boundary representation (2026-09-20)
 
 C703 actually pushed dcd2081309a1721b38b5d29c6ecbddeee205cc27,
