@@ -1,5 +1,117 @@
 # Paper-to-Lean crosswalk
 
+## C750: Intrinsic elementary-component sources and native sharp bounds
+
+C749 actually pushed 6743d49c102835bc641e04976520131695b60048, tree 18a3a80b89e9aa5c356851aeefff75423e6be2c6.
+Its production build completed actual0/903.841s and
+all8 actual-path strict checks completed actual0/99.866s.
+The unchanged full verification completed actual0/85.055s,
+with log SHA256 aefb776e8fdc2f9f472be6d42c853eeb350675e09e0c21459146330b63c9cc01.
+The actual pushed receipt is tmp/c749-finalization.json,
+SHA256 e341dd8a55a5c71dd98d9a80b57b7f2b4f45fc0d06c14428d3297630c0c53574.
+These historical C749 results are not C750 production evidence.
+
+C750 supplies intrinsic original elementary-component source geometry
+and the actual two-fixed joint-kernel sharp bound. The original
+component restriction, fixed labels, signed clocks, strict-time D,
+native phase volumes and associated epsilon factor are preserved.
+No fixed-side flag is retagged and no hypothetical source law replaces
+the existing original regular-contact source.
+
+C1581 begins with a canonical singleton component, its one-atom count
+and literal PieceIsTwoAt data. Inherited well-formedness and the
+atom-bearing component argument supply the needed no-empty-edge fact.
+Its original fixed ports are exhaustively both top, both bottom or
+mixed O. This is not an assumption about a chosen side, nor a claim
+that unrelated components contain no isolated empty edges.
+
+C1582 uses an explicit one-atom family and same-side fixed shape.
+For BOTH retained bottom and retained top sources it derives measurable
+output, EVERY-fixed source integrability and pointwise own-norm control,
+then the native retained-side essential bound with coefficient one.
+The input norm is that of the SAME continuous compact Q cut by literal
+strict D, not a new selected test or an arbitrary ambient-AE trace.
+These sidewise norm statements allow every dimension and real epsilon.
+The C top source uses its proved velocity/time reversal; O is unchanged.
+
+C1583 derives the canonical singleton TOP carrier as the two original
+presentation slots from inherited geometry, without kind or fixed-side
+premises. C1584 then chooses genuine same-side presentation families
+and the exact fixed shape BEFORE all analytic parameters. Existing
+scalar-one native charts identify ALL-fixed volume with the appropriate
+retained side. The arbitrary nonnegative ALL-fixed/state joint law uses
+the SAME sole atom in both chart atom positions, where the provider does
+not require distinct atoms. The bottom joint law allows every dimension
+and real epsilon; the top joint law retains positive dimension/epsilon.
+The two sidewise sharp-norm results retain their stronger all-real scope.
+
+C1585 starts from literal whole-{3} on the actual complete singleton
+component. It derives one atom, the unique ORIGINAL fixed port, a
+presentation placing that port in slot zero on its actual side, the
+exact fixed carrier, and both original end carriers. Side, kind,
+no-empty-edge property and presentation family are not supplied.
+This is structural preparation, not the single-fixed angular estimate.
+
+C1586 starts from literal whole-{2}; it DERIVES one atom and the
+exhaustive fixed-side classification. A genuine family is chosen first.
+For each positive dimension and positive epsilon an actual measurable
+ALL-fixed kernel is obtained BEFORE tau or Q is chosen. Its arbitrary
+nonnegative joint identity is followed by the SAME sharp-input
+coefficient-one pointwise and native essential bounds, with EVERY-fixed
+source integrability. The same-side branches use C1584 and the mixed O
+branch reuses the already proved original C749 component result.
+No source-law, L1, B, side, kind, family, carrier or no-empty premise
+is added to this whole-{2} consumer. Positivity is explicitly retained
+at the common joint-law theorem; stronger branch scope is not conflated.
+
+C1587 starts from literal whole-{4} and derives one atom, no fixed
+edges, fullness, a genuine family and both original end carriers.
+It does not assume fullness or prove the full angular/logarithmic bound.
+The mixed O case used above is permitted by Definition8.11, not the
+pictured same-side calculation silently renamed as Proposition9.1.
+
+No full Proposition9.1/Section6, physical Delta identification, general
+cutting algorithm, arbitrary Borel-test profile extension or ambient-AE
+singular trace is claimed. C1588 and all later sources are excluded.
+
+7 new modules / 1108 production lines / 9 public /
+1 private; 17 intended paths, with NO old-source edits.
+Counts: 4843 imports / 31965 blueprint / 29813 audit; 10407 project edges.
+[C750 source map](ACTUAL_ELEMENTARY_COMPONENT_SOURCES_C750.md) records exact source and receipt hashes.
+
+Production77115 completed actual0: build54.242s/all9 actual-path
+strict92.01s with exact trust0/warningAsError/autoImplicitfalse flags.
+Seven source logs plus umbrella are empty; all29813 unique audit identities
+are standard-only. Nine public theorems occur once; the private theorem
+stays excluded. ROOT and independent completed-receipt QA PASS.
+Strict-results SHA256 2446a3e35a7b418cee56366f82c5fa7ae7f867286e5bdc223d324ee19c07554b.
+Only five evidence documents change. All ten full theorem headers, empty
+shared contexts/local attributes, exact source hashes, registries and
+historical freezes remain fixed. Transport changes only qualified imports,
+one status line per source and the exact three-line C1581 dependency comment;
+complete forward/inverse checks preserve proof and statement bytes.
+No old source edit, visibility export, namespace change or EOF trim occurs.
+Original whole-{2} fixed ports split into same-side or mixed O. Existing
+actual two-fixed sources receive SAME strict-D sharp-input own-norm bounds
+at every fixed tuple. The singleton top carrier is derived, and actual
+same-side families precede analytic parameters. Whole-{3} supplies one atom,
+the anchored family and both carriers. Whole-{2} supplies a family and then
+an actual joint kernel before layer width/test, with positive dimension/
+epsilon retained for the common joint law and coefficient-one native norm.
+Whole-{4} supplies fullness, one atom, family and both carriers.
+All witnesses and sources remain original; no side/flag retagging,
+source-L1/finite-mass/covariance assumption or singular ambient-AE trace is
+introduced. Other components are not silently deleted.
+No physical Delta/grazing identification, conditional uniqueness,
+arbitrary Borel trace/profile extension, new cutting law, whole P9.1/
+Section6 or external closure is asserted. C1588 onward are excluded.
+Current successful individual scratch rows do not certify failed batches.
+Unchanged full and final QA remain required; no completed C750 full
+gate, commit or push is claimed.
+
+External ownership and protected MAIN remain unchanged.
+
+
 ## C749: Actual mixed component evaluation, own norm and profile pairing
 
 C748 actually pushed 5e77197f02e56d51453a1b4ebfd300b674210c0c, tree 062d8d1b4df533fd838532534236c3f2e0be7d10.
