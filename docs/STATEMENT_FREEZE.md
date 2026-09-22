@@ -1,5 +1,43 @@
 # Statement review and freeze ledger
 
+## C766: Original real-scale Proposition9.8 simultaneous estimates
+
+The exact producer
+`ActualProposition98RealScale.original_real_scale_common_prefactor`
+derives (9.84)--(9.85) from only the four original real (1a) inequalities
+and (1c). Actual connected-block caps replace the extra global atom-count
+premise. The SAME constructive feedback partition and B survive pointwise
+whole-clock/layer recombination, original rho and sqrt-gamma scaling.
+Uniform constants and the positive epsilon threshold precede epsilon/M;
+the original real recurrence is evaluated before auxiliary ceilings.
+Original gamma range, ALL bottom energy, omitted labels and projected
+clock domain are retained. No (1b)/(1d), full-F adapter or target law.
+
+Thirteen modules/2032lines/20public/5private;24intended paths;
+5011imports/10860internal edges/32330blueprint/30178audit.
+All final current scratch hashes passed strict trust0/warningsAsError/
+autoImplicitfalse. ROOT source/dependency/receipt preflight42a0cf PASS;
+independent final-endpoint full paper/source comparison PASS, unchanged
+public header. Failed elaboration logs remain; successful rows are reused.
+Production90196 completed actual0: build155.072s/all15strict270.850s.
+ROOT receipt QA72de49 PASS; strict-results SHA256
+544175ca7d35e38b166dcd083888547a45b34c18c332219faaf41870a35092a6.
+One unchanged full gate is next; no C766 commit/push is claimed yet.
+
+[Proof map and paper hypotheses](ACTUAL_PROPOSITION98_REAL_SCALE_C766.md).
+[Reviewer node queue](NODE_CLOSURE_QUEUE.md) marks the P9.8 scalar/clock
+endpoint separately from actual Q_M operator applications, P9.9 and P6.2.
+P9.9's local collision isometry and cut provenance are already proved;
+next is actual reverse-endpoint classification and global shared-energy
+contraction, followed by quantitative Y coverage. No chapter closure claim.
+First5/newBFK/Sections12--15 and Fable development remain externally owned.
+
+C765 ACTUALLY pushed8925c2b86072c8dd5543ce0f9a79cb0db9b27070,
+tree3f11d1b400ee3d9dd2394fd2ff93925c0a11413b; production47205 actual0/
+226.645s+431.900s; unchangedfull96269 actual0/120.693s;
+finalizer53435 actual0 safeMAINFF/ordinarypush/exactreadback. Prior pending
+C765 prose below is historical and superseded; no completed gates repeated.
+
 ## C765: Original multilayer Gaussian and whole-clock prefactor with raw-rho budgets
 
 Direct locked-paper Proposition9.8, printed90--94, Parts3--4. Actual temporal

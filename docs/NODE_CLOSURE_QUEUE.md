@@ -55,8 +55,8 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 | P9.1 | partial | `ActualTwoComponentNativeSharpBound.exists_actual_joint_kernel_and_native_sharp_bound`; `ActualSingleFixedComponentSharpLogBound.exists_actual_joint_kernel_and_sharp_log_bound`; `ActualFourComponentSharpLogBound.exists_full_family_memLp_integrable_and_abs_associatedIntegral_le_log`; `ActualEmptyComponentOwnNormBound.exists_full_family_source_eq_ambient_and_own_norm_bound`. See [two](../Boltzmann/Estimates/ActualTwoComponentNativeSharpBound.lean), [three](../Boltzmann/Estimates/ActualSingleFixedComponentSharpLogBound.lean), [four](../Boltzmann/Estimates/ActualFourComponentSharpLogBound.lean), [empty](../Boltzmann/Estimates/ActualEmptyComponentOwnNormBound.lean). | [ ] Audit/assemble all clauses and exact application inputs. These actual component source/norm endpoints are proof-closed locally; do not reopen their geometry, carriers or source-L1 conclusions. ROOT Section 9. |
 | P9.2 | partial | `ActualSingleFixedCParameterCompositeNativeGain.exists_actual_joint_kernel_and_parameter_composite_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedNativeGain.exists_actual_joint_kernel_and_weighted_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedPairNativeGain.exists_actual_joint_kernel_and_weighted_pair_sharp_gain` and its O counterpart. Also [empty weighted](../Boltzmann/Estimates/ActualEmptyComponentWeightedOwnNormGain.lean) `exists_full_family_weighted_own_norm_gain` and [full weighted](../Boltzmann/Estimates/ActualFourComponentWeightedOwnNormGains.lean) `exists_full_family_external_and_pair_weighted_gains`. | [ ] Match the complete printed hypotheses and the inputs actually used by the cutting argument. Arbitrary fixed-reader parameters, same unselected sharp norms, legal pair exclusions and both fixed sides already have concrete consumers. ROOT Section 9. |
 | P9.3 | partial | [ActualThirtyThreeAComponentSharpGain](../Boltzmann/Estimates/ActualThirtyThreeAComponentSharpGain.lean) `exists_original_fixed_ports_sharp_gain_and_profile_pairing`; [OriginalClosedGapChronologicalProfilePairing](../Boltzmann/Estimates/OriginalClosedGapChronologicalProfilePairing.lean) `exists_positive_scale_component_chronological_closed_gap_pairing`; [RegularMarkedFortyFourSharpLogGain](../Boltzmann/Estimates/RegularMarkedFortyFourSharpLogGain.lean) `memLp_integrable_and_abs_selected_jointIntegral_le_upsilon_log`. | [ ] Audit parent scope and actual `Q_M` application. Preserve explicit seven-edge/all-C/regular-marked hypotheses where printed; do not turn common-profile pairing into every-fiber convergence or claim an unproved complementary gain. ROOT Section 9. |
-| P9.8 | partial | [ActualRootedProposition98](../Boltzmann/Estimates/ActualRootedProposition98.lean) `exists_common_velocity_projected_clock_prefactor`; [ActualAncestorEnergyOnlyPrefactor](../Boltzmann/Estimates/ActualAncestorEnergyOnlyPrefactor.lean) `exists_common_ancestor_velocity_projected_clock_prefactor`; [ActualForestCommonPrefactor](../Boltzmann/Estimates/ActualForestCommonPrefactor.lean) `exists_common_gaussian_projected_clock_prefactor`; [ActualFeedbackWholeClock](../Boltzmann/Estimates/ActualFeedbackWholeClock.lean) `exists_feedback_whole_clock_prefactor`. | [ ] Finish/review the actual multilayer assembly and paper-parameter alignment after the C765 candidate chain below. Rooted clocks, energy-only ancestor bounds, actual forest partition/common B, C-only feedback deletion, total/per-cluster budgets and whole original single-layer projected clocks are already proved. ROOT owns current work. |
-| P9.9 | needs-audit | MAIN identifies the target as (9.109)–(9.111). Bounded production searches for `Proposition99`, `Proposition 9.9`, `9.109`, `9.111` did not identify a complete named actual-cutting/Y-volume producer. | [ ] Locate or construct the exact linear-contraction/velocity-box volume consumer and its application. Search limitations are not evidence that all ingredients are absent. ROOT Section 9; do not mark proof-closed from P9.8 alone. |
+| P9.8 (9.84)–(9.85) | proof-closed | `M.ActualProposition98RealScale.original_real_scale_common_prefactor` in [ActualProposition98RealScale](../Boltzmann/Estimates/ActualProposition98RealScale.lean), C766: actual real (1a)+(1c), uniform constants/epsilon threshold, SAME B, original gamma, bottom energy, rho and projected omitted-clock domain. Final scratch strict0 and independent paper comparison passed; batch verification status is in the [proof map](ACTUAL_PROPOSITION98_REAL_SCALE_C766.md). | [ ] Apply this proved endpoint to the actual Section9.2/P6.2 operator inputs. No total-N, (1b)/(1d), assumed clock/Gaussian or new external certificate. P9.9 and actual Q_M application remain distinct consumers, not unproved clauses of this scalar/clock theorem. ROOT integration. |
+| P9.9 | partial | `Boltzmann.HardSphere.collisionL2LinearIsometryEquiv` in [CollisionMeasure](../Boltzmann/HardSphere/CollisionMeasure.lean), `M.ActualCreatedEventOrigin.createdEvent_earlier` in [ActualCreatedEventOrigin](../Boltzmann/Molecule/Definition818ActualCreatedEventOrigin.lean), and `M.ActualTerminalFixedOrigin.terminalFixedParameters_original_or_earlier` in [ActualTerminalFixedOrigin](../Boltzmann/Molecule/Definition818ActualTerminalFixedOrigin.lean) provide local fixed-normal isometry and actual arbitrary-depth cut provenance. | [ ] Construct the reached-new-free-end endpoint classification, then the global G-to-F contraction with shared energy accounting and quantitative Y-image cover (9.109)–(9.111). Local collision algebra/source provenance are not missing. ROOT Section9; no parent inference from P9.8. |
 | P10.4 | partial | `M.AssociatedTopologicalReduction.noTwoOvSegments_of_regularContact` in [PhysicalNoTwoRegular](../Boltzmann/Molecule/Section10/PhysicalNoTwoRegular.lean); `M.MoleculeData.WellFormed.definition73FullRegularAssociatedMeasure_restrict_eq_zero_of_not_noTwoOvSegments` and its scheduled-joint version in [PhysicalNoTwoMeasure](../Boltzmann/Molecule/Section10/PhysicalNoTwoMeasure.lean). | [ ] Audit all nine clauses and source-family applications. Physical regular-source NoTwo and null exclusions are genuine proved results, not wholly absent geometry. Section 10 worker / integration. |
 | P11.24 | needs-audit | `M.RawIncidence.Definition1123LayerSelection.p1124_conclusion` in [Proposition1124](../Boltzmann/Molecule/Cutting/Proposition1124.lean) proves the displayed conclusion with forest, attachment, ascent, first-exit and quantitative inputs. | [ ] Resolve model-to-paper hypotheses and goodness correspondence; neither a conditional assembled theorem nor a finite-model diagnostic closes/refutes the printed original endpoint. Section 11 worker / integration. |
 | P12.10 | partial | `M.RawIncidence.p1210_exists_thirtyThreeA_of_turning_step_on`, `p1210_exists_thirtyThreeA_of_ovCycle_on`, and `p1210_conclusion` in [Proposition1210](../Boltzmann/Molecule/Cutting/Proposition1210.lean). | [ ] Derive global `#33A >= #cyclic-components/4` and required component accounting. `p1210_conclusion` explicitly lacks that clause and retains `hfours`; selected turning-step results remain proved. Sections 12–13 worker. |
@@ -82,7 +82,7 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 |---|---|---|
 | P8.14 native joint boundary identity | proof-closed | The two `GeneralCutNativeBoundaryLaw` measure/test identities above; mixed-fixed operator identification is separate. |
 | P9.1 actual component norm endpoints; P9.2 listed native gains; P9.3 listed selected gains | proof-closed | At each linked declaration's displayed structural/input scope. Parent coverage and application are separate tasks, not missing local proofs. |
-| P9.8 rooted, ancestor energy-only, C763 forest common B, C764 feedback/whole-clock | proof-closed | Named above; the partition, target geometry, feedback selection and local clock laws are constructed, not supplied. Full multilayer P9.8 remains separate. |
+| P9.8 rooted, ancestor energy-only, C763 forest common B, C764 feedback/whole-clock | proof-closed | Named above; the partition, target geometry, feedback selection and local clock laws are constructed, not supplied. C766 now supplies the original multilayer (9.84)--(9.85); actual operator application remains separate. |
 | P15.4 literal source theorem | proof-closed | `M.RawIncidence.section15_source_proposition154` in [Section15SourceTransversalClosure](../Boltzmann/Molecule/Section15SourceTransversalClosure.lean), all four local clauses with displayed structural hypotheses. |
 | P15.6 both actual directions/counts | proof-closed | `M.MoleculeData.section15TransDn_exists_proposition156_of_noTwo` and `section15TransUp_exists_proposition156_of_noTwo` in [TRANSDN](../Boltzmann/Molecule/Cutting/Section15TransProposition156.lean) / [TRANSUP](../Boltzmann/Molecule/Cutting/Section15TransUpProposition156.lean). Upstream NoTwo applicability and P15.1 are separate; physical goodness is not a missing local P15.6 clause. |
 
@@ -98,7 +98,34 @@ Sections 10–15 worker ownership does not make their internal target conclusion
 permitted external axioms. Neither accepted literature boundary authorizes a
 new global project axiom, a hidden instance, or a conclusion-shaped source law.
 
-## Active P9.8 batch and exact residual boundary
+## Current C766 P9.8 endpoint and application boundary
+
+`ActualProposition98RealScale.original_real_scale_common_prefactor` now
+discharges the C765 scalar/clock residuals below: the actual local block cap
+uses only (1a)+(1c), pointwise recombination keeps the SAME B, and the real
+recurrence, uniform threshold and scalar absorption give (9.84)--(9.85).
+Production90196 passed: build155.072s/all15 actual-path strict checks270.850s,
+using trust0/warningsAsError/autoImplicitfalse. ROOT receipt QA72de49 passed;
+the actual endpoint received an independent complete paper/source comparison.
+Final unchanged full validation and verified push are still pending.
+[C766 proof map and batch verification status](ACTUAL_PROPOSITION98_REAL_SCALE_C766.md).
+
+P9.9 remains separate: production already contains `collisionL2LinearIsometryEquiv`,
+`ActualCreatedEventOrigin.createdEvent_earlier` and
+`ActualTerminalFixedOrigin.terminalFixedParameters_original_or_earlier`.
+The concrete next implication is an actual reached-new-free-end endpoint
+classification followed by one sequence-wide finite-L2 contraction (9.111).
+Independent per-end bounds cannot be summed if they charge a G-coordinate
+more than once. The quantitative Y-cover consumer remains separate.
+
+For P9.1, the four local source/norm endpoints and angular/evaluation formulas
+are proved. The actual common-input slice needs its original finite support
+and pointwise majorant at the selected component application. Existing
+measurable pointwise-bound consumers suffice when those original estimates
+are supplied; continuity of the original approximate density is not silently
+assumed. No new unrestricted Delta/Borel theory is added to this queue.
+
+## Historical C765 boundary, discharged by C766 at the stated endpoint
 
 C765's production/verification status is recorded once in
 [the batch proof map](ACTUAL_MULTILAYER_GAUSSIAN_C765.md). These producers
@@ -118,12 +145,13 @@ is a genuine producer for the full regular-F source, using real recurrence
 before auxiliary ceilings. Its route uses clause (1b); it must not be called
 a producer from the larger P9.8 scope of only (1a)+(1c).
 
-Next direct-paper steps: absorb the rho/cutoff/crossing factors, derive the
+The then-next direct-paper steps were to absorb the rho/cutoff/crossing factors, derive the
 fixed small-epsilon threshold, and use per-connected-block size bounds from
 (1a)+(1c) for the full printed scope. Existing scalar factorial cancellation
 already accepts per-block bounds. Do not redo the C763/C764 forest or feedback
 proofs, infer independent clock products, or replace this residual with an
-assumed P9.8 estimate. P9.8 remains partial until the original scopes match.
+assumed P9.8 estimate. C766 now matches that original real-scale scope;
+the separate actual operator/P6.2 application is still required.
 
 ## Downstream order and handoff fields
 
