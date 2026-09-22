@@ -1,5 +1,32 @@
 # Paper-to-Lean crosswalk
 
+## C758: Actual mixed/all-bottom strong-close gain
+
+Printed83 Proposition9.3(3): existing one-fixed window estimate -> actual
+original signed source L1/crude bound -> native joint close-pair volume ->
+whole44 marking/source equality -> one inverse normalization -> epsilon gain.
+The ordinary mixed, all-bottom and outgoing mixed native sources remain distinct.
+
+Other orientation/kind dispatch and physical-Q/Delta identification remain.
+This is not full Proposition9.3 or Section6 closure. Algebraic marking does
+not establish regular marked33A. First-five, new BFK and Sections12--15
+development remain externally owned; external results are not project axioms.
+
+C758 production completed actual exit0: build 121.319s;
+all10 actual-path strict checks 204.3s, with exact
+trust0/warningAsError/autoImplicitfalse flags, 2 threads and 1 source job.
+All8 new sources and umbrella have empty strict logs; all29913 unique
+audit identities use only standard axioms. All12 public declarations are
+registered exactly once and all12 private declarations remain excluded.
+Counts: 4898 imports / 10600 internal edges / 32065 blueprint / 29913 audit.
+Strict-results SHA256 5dea2c4f65a156a3b1911afc62d83b3906db49fcf3b9d197007f946a5f4e2f25.
+Only these five evidence documents change after strict verification;
+source bytes, complete contracts, registries and prior freezes are fixed.
+Unchanged full verification and final QA are required before checkpoint.
+No completed C758 full gate, commit or push is claimed in this record.
+
+[C758 proof and freeze map](ACTUAL_MIXED_BOTTOM_STRONG_CLOSE_C758.md).
+
 ## C757: Actual mixed and serial strong-close gain
 
 Printed83 Proposition9.3(3): actual crude fibers -> native fixed-pair integration

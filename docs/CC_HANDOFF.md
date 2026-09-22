@@ -1,5 +1,39 @@
 # CC handoff: Boltzmann formalization
 
+## C758: Actual mixed/all-bottom strong-close gain
+
+Direct locked-paper83 Proposition9.3(3) translation now derives the actual
+regular joint L1, native pair-volume bound and original whole44 epsilon gain
+for three more literal endpoint orientations. Ordinary mixed fixes F.bottom0/
+G.top1 with F.bottom1=G.top0 and both kinds arbitrary. All-bottom fixes
+F.bottom0/G.bottom1 with F.top(slot)=G.bottom0 and both kinds arbitrary.
+Outgoing mixed fixes F.bottom0/G.top1 with that outgoing bond and G=O/F arbitrary.
+The original Q, all original speed support, strict signed clocks and real
+exponents are retained. No far/time-gap or marked-regularity premise is added.
+
+Next: use the actual reorientation laws for remaining kind/slot dispatch;
+do not infer marked regularity or repeat completed source/gate work.
+
+Other orientation/kind dispatch and physical-Q/Delta identification remain.
+This is not full Proposition9.3 or Section6 closure. Algebraic marking does
+not establish regular marked33A. First-five, new BFK and Sections12--15
+development remain externally owned; external results are not project axioms.
+
+C758 production completed actual exit0: build 121.319s;
+all10 actual-path strict checks 204.3s, with exact
+trust0/warningAsError/autoImplicitfalse flags, 2 threads and 1 source job.
+All8 new sources and umbrella have empty strict logs; all29913 unique
+audit identities use only standard axioms. All12 public declarations are
+registered exactly once and all12 private declarations remain excluded.
+Counts: 4898 imports / 10600 internal edges / 32065 blueprint / 29913 audit.
+Strict-results SHA256 5dea2c4f65a156a3b1911afc62d83b3906db49fcf3b9d197007f946a5f4e2f25.
+Only these five evidence documents change after strict verification;
+source bytes, complete contracts, registries and prior freezes are fixed.
+Unchanged full verification and final QA are required before checkpoint.
+No completed C758 full gate, commit or push is claimed in this record.
+
+[C758 proof and freeze map](ACTUAL_MIXED_BOTTOM_STRONG_CLOSE_C758.md).
+
 ## C757: Actual mixed and serial strong-close gain
 
 The two additional literal orientations now have actual regular joint-source
