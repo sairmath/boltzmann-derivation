@@ -1,0 +1,984 @@
+{
+  "base": "22d225da24b16b510ae43af0890c2e0bd82e6ad0",
+  "branch": "proof/actual-two-sided-union-source-c788",
+  "base_finalization": "tmp/c787-finalization.json",
+  "base_finalization_sha256": "165284c23fd35b17d6ee9f3d3026104e089199b1184040a2316df6352872696c",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "modified_sources": [
+
+  ],
+  "inventory": {
+    "modules": 4,
+    "modified_modules": 0,
+    "lines": 1122,
+    "publics": 75,
+    "privates": 18,
+    "intended_paths": 15,
+    "strict_checks": 6,
+    "imports": 5175,
+    "internal_edges": 11199,
+    "blueprint": 33233,
+    "audit": 31081
+  },
+  "sources": [
+    {
+      "source": "tmp/C1917ActualTreeConsumedMasks.lean",
+      "target": "Boltzmann/Molecule/ActualTreeConsumedMasks.lean",
+      "source_sha256": "25cb116548675f8f1ef2c5b777733a5fe1fb6d0851309ae29740016ec2135bca",
+      "sha256": "25cb116548675f8f1ef2c5b777733a5fe1fb6d0851309ae29740016ec2135bca",
+      "lines": 283,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualTreeConsumedMasks.childMaskLift",
+            "Boltzmann.Molecule.ActualTreeConsumedMasks.masked_profiles_both_children",
+            "Boltzmann.Molecule.ActualTreeConsumedMasks.treeConsumedMask",
+            "Boltzmann.Molecule.ActualTreeConsumedMasks.treeConsumedMask_kind",
+            "Boltzmann.Molecule.ActualTreeConsumedMasks.inheritedTerminalProfiles",
+            "Boltzmann.Molecule.ActualTreeConsumedMasks.inheritedTerminalProfiles_eq"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualTreeConsumedMasks.lifted_mem",
+            "Boltzmann.Molecule.ActualTreeConsumedMasks.profile_pullback_union",
+            "Boltzmann.Molecule.ActualTreeConsumedMasks.profile_off_lift",
+            "Boltzmann.Molecule.ActualTreeConsumedMasks.output_injective",
+            "Boltzmann.Molecule.ActualTreeConsumedMasks.output_separate"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualTreeConsumedMasks.childMaskLift",
+            "kind": "def",
+            "private": false,
+            "sha256": "9200b2c5e23dc945e72bff3f7c13c354c156b8a65fa1ee2f77c40e7c69baa654"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTreeConsumedMasks.masked_profiles_both_children",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "36d7cabb1ac3ceb8835a57b1a385c07895f50bdf92d5f223ef28e329456bf48e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTreeConsumedMasks.treeConsumedMask",
+            "kind": "def",
+            "private": false,
+            "sha256": "d2d79fdbba816a902016460b48051b4f51428a7d19d7fab1072988485ab42762"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTreeConsumedMasks.treeConsumedMask_kind",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f45fe6b8f8b38504bbf70b982e93daedb0eb43a6a98d29693195f0dc9330156d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTreeConsumedMasks.inheritedTerminalProfiles",
+            "kind": "def",
+            "private": false,
+            "sha256": "795b1d09ead9d5d8000a6291ecdff16d41cd763eafd4541f217cf2fd436b543c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTreeConsumedMasks.inheritedTerminalProfiles_eq",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "94dc3eb66eba93c68ffdb69d2883325804580bbe4bec2feb4d49b8e505f74c6e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTreeConsumedMasks.lifted_mem",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "e4c5b8370d0b0fb7b6067c07b078dbd652c34af8c7c79dfe79a6de74da164dc6"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTreeConsumedMasks.profile_pullback_union",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "6e9d34df7fee7ae004824a97908914d5fbcca21dff575f69302f20ed81445cc3"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTreeConsumedMasks.profile_off_lift",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "fc78fe5154a760dcfa8e41356d9cc67aa419cf744fe6a607adbb60c22f0d6574"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTreeConsumedMasks.output_injective",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "b083b8c075a77df4fde4e9118bf53019bb6a42650e423bff3b47d1dc079552bc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTreeConsumedMasks.output_separate",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "cbe49c57e26e942f86169bbe2c5f36b7c14048290510ff23e5a785b77a86e1ec"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualTreeConsumedMasks\n"
+      },
+      "contract_sha256": "2c1c9aa0167fafb2d75fb6a26c30a4ee827e6981686f58df626755d03923ba2f",
+      "scratch_receipt": {
+        "source": "tmp/C1917ActualTreeConsumedMasks.lean",
+        "source_sha256": "25cb116548675f8f1ef2c5b777733a5fe1fb6d0851309ae29740016ec2135bca",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1917ActualTreeConsumedMasks.olean",
+          "tmp/C1917ActualTreeConsumedMasks.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.475,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c788-tree-consumed-projections/results.json",
+        "receipt_sha256": "cf10496b32751e23492a0b73a0ef703ef1bbc11b3f84131a230d645a548a6cf3",
+        "log_path": "tmp/c788-tree-consumed-projections/C1917ActualTreeConsumedMasks.log"
+      }
+    },
+    {
+      "source": "tmp/C1918ActualBothChildClassAllocation.lean",
+      "target": "Boltzmann/Molecule/ActualBothChildClassAllocation.lean",
+      "source_sha256": "1e7cf93bf7a891b9ef88dfb98e23fe47ec8dfa32bd2254f90af5fb3cb6978675",
+      "sha256": "1e7cf93bf7a891b9ef88dfb98e23fe47ec8dfa32bd2254f90af5fb3cb6978675",
+      "lines": 257,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.originalChildSelection",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.originalChildSelection_side",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.NewlyAffectedClass",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffected_all_atoms_side",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondUntouched",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOnParentSide",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBond_side",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOutput",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOutput_original",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOutput_form",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffected_union_phase_readback",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffected_firstFreeBonds"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.canonical_bond_class",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffected_named_bond_side",
+            "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOutput_whole"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.originalChildSelection",
+            "kind": "def",
+            "private": false,
+            "sha256": "a09b4e7036611a2bae7a15f592e3062eceda625a499d44be95b5a54448ea8e30"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.originalChildSelection_side",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f8bca3a3f64a9048632e6b5adf668e7a832549bda962f6f3b1efeaa7a9825811"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.NewlyAffectedClass",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "2bb1cff7b13fa4d344f7b3ee669c62a110a0c7df1fdec7c3c665c8b78be14855"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffected_all_atoms_side",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "16ba9a1c6d82d3708c291f35a3205652ee83a8e229978977da9784e3a98d4186"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondUntouched",
+            "kind": "def",
+            "private": false,
+            "sha256": "9ca4207f92b40dce8fb776e39b7f9db2ee30899d2336f0c852d3b4d5a08969ed"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOnParentSide",
+            "kind": "def",
+            "private": false,
+            "sha256": "774d5979ea80fe7676f3c88039a54a63990a31ba9821eba9b0c5dc37ff166bb5"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBond_side",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0261c50ab38157adb5a28d0c102820a20bb9c4b910ad582e4e10dbb300793dac"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOutput",
+            "kind": "def",
+            "private": false,
+            "sha256": "a5390b62f227e93f1d12c4cc2935554f1c97d1bc9f964d4af3f31b83c190dab2"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOutput_original",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "15c664889c24ee76495fe14aca70726e03369d5e152bdfc3c5af81f74e78d1db"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOutput_form",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a6bacdbf3f70128b77356c4bee188be15c3af7948630926c1d19a32c72079b31"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffected_union_phase_readback",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d928be212066dc722a61d169d29afe504d68542c3288d02861b825bb93f413b8"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffected_firstFreeBonds",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a2af5d941e0d1a381578078db81b08ddd41186b4994880d5595be3978942f29f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.canonical_bond_class",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "88f52bebe6927b55ce771efc4c72276cc151a180b48af5c8292cc91080560a31"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffected_named_bond_side",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "b0c535abaa1f15175bde70544d35288641008dc61e73e53cfa8de04f0962ff07"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOutput_whole",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "1eaaffef37c7c6e8ed42bac9983f46cbab30fefa8309b00f804926cac204b27d"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (selection : Finset data.incidence.Atom) (side : Bool)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wf.linePathWellFormed\n",
+          "local notation \"ha\" => wf.parentAcyclic\n",
+          "local notation \"Out\" => MoleculeData.incidence (generalCutOutputData data wf selection side)\n",
+          "variable (child : Finset (MoleculeData.incidence\n  (generalCutOutputData data wf selection side)).Atom)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualBothChildClassAllocation\n"
+      },
+      "contract_sha256": "b196d7c4d0efba3e5a8e78d191ea5f73d8ef2e8ff42e361993da7d67ff744d97",
+      "scratch_receipt": {
+        "source": "tmp/C1918ActualBothChildClassAllocation.lean",
+        "source_sha256": "1e7cf93bf7a891b9ef88dfb98e23fe47ec8dfa32bd2254f90af5fb3cb6978675",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1918ActualBothChildClassAllocation.olean",
+          "tmp/C1918ActualBothChildClassAllocation.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.05,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c788-explicit-decide-class-source/results.json",
+        "receipt_sha256": "4f96d7d9236d06ec88e3cd1dbbe7904937f9900d76572264d8c0829cef6ecc03",
+        "log_path": "tmp/c788-explicit-decide-class-source/C1918ActualBothChildClassAllocation.log"
+      }
+    },
+    {
+      "source": "tmp/C1919ActualTwoSidedUnionClassSource.lean",
+      "target": "Boltzmann/Molecule/ActualTwoSidedUnionClassSource.lean",
+      "source_sha256": "4bf75149da926711bb084395e77b3087db16ef086cd81e5fb1ade771e7addb9c",
+      "sha256": "4bf75149da926711bb084395e77b3087db16ef086cd81e5fb1ade771e7addb9c",
+      "lines": 342,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.OriginalClass",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.firstFreeBonds",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.mem_firstFreeBonds",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FreeRootClass",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FixedRootClass",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FreeBond",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.CopyBond",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.freeAnchor",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedRoot_firstFreeBonds_eq_empty",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FreeClassPhases",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.CopyClassPhases",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.RetainedClassPhases",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FixedClassPhases",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.constantFree",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.constantRetained",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_constantFree",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_constantRetained",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.freeChains",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.freeChains_eq_root_map",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.sigmaFinite_freeChains",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.copies",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_copies",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.copyProduct",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.copyProduct_eq_dirac",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.retainedChains",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.retainedChains_eq_root_map",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedClassFiber",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.sigmaFinite_fixedClassFiber",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedClassReader",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_fixedClassReader",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedClassFiber_eq_root_map",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.lintegral_fixedClassFiber",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_fixedFiber_lintegral",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classSplit",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_classSplit",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classJoin",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_classJoin",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classJoin_split",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classSplit_join",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.rootSplit",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurePreserving_rootSplit",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.lintegral_originalUnionClasses_firstSplit"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.phaseVolume_sigmaFinite",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedRootVolume_sigmaFinite",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.freeRootVolume_sigmaFinite",
+            "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.embedding_free_constant"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.OriginalClass",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "8cb43167e36fb8f883af7940d55fac59ca58f58b9942177df7a86d4474fc21a2"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.firstFreeBonds",
+            "kind": "def",
+            "private": false,
+            "sha256": "ca898fd70024005ae9fd85667d0509361500e75da3d4fb971ec9414d8ad723c0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.mem_firstFreeBonds",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "5c4a319bf899f42f3f7f9e35d79117e93654eadf4f27090056d9eae0e15e0fb0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FreeRootClass",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "d87b9387105539262435b8e27b5b1e2c261b0c8a8323b67e0cf8288d36cf6785"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FixedRootClass",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "8769f3331f2b0ce7da6c1537d86c019b488dca994fbdfd929630c3d8cd4bfa12"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FreeBond",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "9b1ad63c637bbea78aabc2c8263cbc2368d24a4bf592ee0cb2e1e48bafb09031"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.CopyBond",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "847dcf99e0f01f3cfb8a637d32b4f20c994adab2bdc62d6094d2d62739ed998d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.freeAnchor",
+            "kind": "def",
+            "private": false,
+            "sha256": "5be0e4e9f2cadf135ac6a69f652a9571694e9823c0a4d29c56d175a578579740"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedRoot_firstFreeBonds_eq_empty",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "3a32a1abf73c7c5deb6dfb5decc46d28e4052348e17dc8149aad611174bbce02"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FreeClassPhases",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "cc16fc78f5f032f4b0fe6995d3852aa16148dcb6f409b9fa64d4753b568ee008"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.CopyClassPhases",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "d329ea62827e10c775afffdcb4b7b44e7db82172a3d7370b3eabceb70164cf30"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.RetainedClassPhases",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "6f79344b59392b715e7a47ac67362bf35688f123f3310e180aecaecb55c2d5c0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FixedClassPhases",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "552371c5c97247986ce60b00126d087be3a5ef73ffafa7594cd4daaed72f9ff4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.constantFree",
+            "kind": "def",
+            "private": false,
+            "sha256": "2d90402bb112cbce5ec0e80cb10f0999b6234151724e675c6bd983d92a23a1bb"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.constantRetained",
+            "kind": "def",
+            "private": false,
+            "sha256": "76ea22f5e1d8ba33f1808c9d3b84d76676b771b9895b914dc63a79320bc39634"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_constantFree",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "648f00e9c6e2382e8c0c32cea9da94f5a710ec8ba52c7ca573dcc26e4ae15426"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_constantRetained",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "2f9cd920795ccdb80c6bab2c4fc36d80842829b633446e74f6d523814164e489"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.freeChains",
+            "kind": "def",
+            "private": false,
+            "sha256": "3a4c4655b01580e11dd0404fcdaa04b41ad3c9ee6a05690681f1d079ca96ada1"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.freeChains_eq_root_map",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "77563d328cebae6fe6f4e60013ff92eafaf50169dfadb725a248b6063b31c3ea"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.sigmaFinite_freeChains",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "7fae28f4b5e54c1ec72ea1265009be28ead144ddcca62d4a4d94a4471603418d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.copies",
+            "kind": "def",
+            "private": false,
+            "sha256": "fb62603cb21a5aeeaa8cbd98296200b8dcd20c7011db04bbc512091a3c0ed75d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_copies",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "32243f997747bc41243cdb6bad3e63ae4c74b44138fdcfeb7a2ffd78b048d714"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.copyProduct",
+            "kind": "def",
+            "private": false,
+            "sha256": "cb973200e183bf504a42c730f5ffb8d0662e3be83e1b7af9c2752f1681e571d5"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.copyProduct_eq_dirac",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "3ab650b3b22fb3ad706a94d43d75ec22b04ba747046c1c43fb31025699d9ffb5"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.retainedChains",
+            "kind": "def",
+            "private": false,
+            "sha256": "477a50f5b4edf46bcbd0f89c76f336109090db6ae75434dbb64dca452b289611"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.retainedChains_eq_root_map",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "038ab68db1e4b470869224796aa84b0c88381a3b52cb379427b980dd17608be7"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedClassFiber",
+            "kind": "def",
+            "private": false,
+            "sha256": "ee73a0f69451f5793a59a9d1c7caa35fcf71816c4bb3950a070e688fe4542984"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.sigmaFinite_fixedClassFiber",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "4204c33a9e7e892a38124247f20d15cc909d7b9e23d7105453e70ba8a928f44f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedClassReader",
+            "kind": "def",
+            "private": false,
+            "sha256": "d83412ecf00a855d2ac9d9c6dfbf398ed4040e94c10dede925f3d9682313fcc2"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_fixedClassReader",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "ac81283a87fe0162c8efcaaa4899f3735a316d468ed82ee3776894eb37652531"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedClassFiber_eq_root_map",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "8b589da5140a3b22ec682b69885d5111e8b914fdb356b3ddd80b22eb56530b6d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.lintegral_fixedClassFiber",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "604678906ff48b3fb0a4cc0ce0e5c77c23269f8e1b8d37bf87bb01af71fa95cc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_fixedFiber_lintegral",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "4db9bb3719ce01e5c2c74576e3de3e7dfe0370c50c7b8027f9313b8c28c41303"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classSplit",
+            "kind": "def",
+            "private": false,
+            "sha256": "dd24b5a9212f629684a8fc69025e1b4e7a150556db0a53cbf92a55dedf51f6cd"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_classSplit",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f91ca426f291f6e8b5c1bef2402a0488d8ba81d14266a357dcebf7dccc0ac65a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classJoin",
+            "kind": "def",
+            "private": false,
+            "sha256": "7cef0b0a0c0e8fd3f7ae1b7d3fc37f4d9e085497c401419a6c797c24de4baf6e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_classJoin",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "4a1966b424d007c917b5f66e52fd7a15162ad7ff673273a4591170b3187454fc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classJoin_split",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "99d32e414a4099d6ef4ba838df1843b5922be75d6d52838f275bc3473978ff18"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classSplit_join",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "5aaea93a4a1e28500606b05dc7e5a8b509d44e9a156897f88c93359c81a3bad2"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.rootSplit",
+            "kind": "def",
+            "private": false,
+            "sha256": "22c4cf4a9cbada9e4ffeb387b794b07d8fc05907a75d6597ebfb163927e5f7be"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurePreserving_rootSplit",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "6aaa77d591db23f57fb1bb3e7e15f9b4448588afc1a7baa878a858cadc989c71"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.lintegral_originalUnionClasses_firstSplit",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "6c879437babb1177fe0a7a2e832140f12db8d31828c835d270b06fb9c90ba43a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.phaseVolume_sigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "1baa0254b68cc93ce752dcc5bab684a3f85147fe071383fe1f9607b0a7b5f1ae"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedRootVolume_sigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "82739d6c3195d39cf9c8741fef583953ce53dd1d6d4fa4346890d31f603b61ee"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.freeRootVolume_sigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "f7c4bc14d794009b0133d4f558c1f518f6532219d555c86abb1b171518b9c9f4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.embedding_free_constant",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "765b11d1be0a6b551a4fe7d1b1a83368fd637b678745d169755abbcff0674428"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (first second : Finset data.incidence.Atom)\n",
+          "local notation \"C\" => OriginalClass data wf first second\n",
+          "local notation \"Seg\" c => canonicalOriginalSegment wf.linePathWellFormed (Subtype.val c)\n",
+          "local notation \"CP\" => FreeRootClass data wf first second\n",
+          "local notation \"CZ\" => FixedRootClass data wf first second\n",
+          "local notation \"A\" c => firstFreeBonds data wf first second c\n",
+          "variable (d : ℕ)\n",
+          "local notation \"F\" => FreeClassPhases data wf first second d\n",
+          "local notation \"X\" => FixedClassPhases data wf first second d\n",
+          "local notation \"XP\" => CopyClassPhases data wf first second d\n",
+          "local notation \"XZ\" => RetainedClassPhases data wf first second d\n",
+          "local notation \"RP\" => CP → PhasePoint d\n",
+          "local notation \"RZ\" => CZ → PhasePoint d\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualTwoSidedUnionClassSource\n"
+      },
+      "contract_sha256": "83bdb2c256f0535e3d1506be6a702d31a632b3f620fc439d4a303eaa056db1db",
+      "scratch_receipt": {
+        "source": "tmp/C1919ActualTwoSidedUnionClassSource.lean",
+        "source_sha256": "4bf75149da926711bb084395e77b3087db16ef086cd81e5fb1ade771e7addb9c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1919ActualTwoSidedUnionClassSource.olean",
+          "tmp/C1919ActualTwoSidedUnionClassSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.407,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c788-root-instance-block-source/results.json",
+        "receipt_sha256": "5a22c6fb1bc11de79bece6e5af15858883618a865fc950cdfcf0675e3a8dceff",
+        "log_path": "tmp/c788-root-instance-block-source/C1919ActualTwoSidedUnionClassSource.log"
+      }
+    },
+    {
+      "source": "tmp/C1920ActualTwoSidedUnionBlockSource.lean",
+      "target": "Boltzmann/Molecule/ActualTwoSidedUnionBlockSource.lean",
+      "source_sha256": "41fa7045abb5b9d49907b4338bbcbe43cb12653ec99e78d867adff603f1a951d",
+      "sha256": "16f0b6d5526684da21c384d17fb7697a1641d30eae7accc1b99ec6efc081fa5f",
+      "lines": 240,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FreeUntouched",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FixedUntouched",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.untouchedSplit",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.measurePreserving_untouchedSplit",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FreeBlock",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FixedBlock",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.freeBlockMeasure",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.fixedBlockFiber",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.blockSplit",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.measurable_blockSplit",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.blockJoin",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.measurable_blockJoin",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.blockJoin_split",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.lintegral_originalUnionBlock_firstSplit",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.lintegral_originalUnionBlock_fixed_allEdge"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.phaseVolume_sigmaFinite",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.indexedPhaseVolume_sigmaFinite",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.rootPairing",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.measurable_rootPairing",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.rootPairing_eq",
+            "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.independentBlocks_eq"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FreeUntouched",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "b913f6aef769b45733d1348e73a3b1ec79f8d30a3108c03e336b463a599c0571"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FixedUntouched",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "1ac261e13c7295bce881d3cd1c0de0e3f2b0a8b20e6aea9fd8f77a66dbcb76d6"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.untouchedSplit",
+            "kind": "def",
+            "private": false,
+            "sha256": "750a553b9c0b1a7cde2259ff7a06f895ebb0cd8f2ca2d682d2af078b5ee738f5"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.measurePreserving_untouchedSplit",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "ba6d722c335cad6ac056fab952a2b1ba621edac47b0db70ae5c54c429e63044c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FreeBlock",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "3b7cf84c807cf0d3098b22be048a9fcbd9f30fd92f9cc48370386d0733e75e10"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FixedBlock",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "5009857ecb50062d8b32a901626487481cacb3ca71c5fb0c5625048e01daaafc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.freeBlockMeasure",
+            "kind": "def",
+            "private": false,
+            "sha256": "10b3e9a64ea7d8a093e7a7fec5a6dee39d86d1d5bab16221ceeaf86e9b228aee"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.fixedBlockFiber",
+            "kind": "def",
+            "private": false,
+            "sha256": "b20acd66e115a29e9380ae1b51912acca9abab1c1c41716e900d68d7204f6bd9"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.blockSplit",
+            "kind": "def",
+            "private": false,
+            "sha256": "cbbd474a662a77e87109f2d253f3d80c24d4e2a55cc8614fc2af4a7a8565c065"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.measurable_blockSplit",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "9e88b58cd29242466a7b1d3cd16a3bccc593f70dc58a23a97dcd8c4fe1bdc7ce"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.blockJoin",
+            "kind": "def",
+            "private": false,
+            "sha256": "5bfb6feb27445d45d354ba3008e8ebaa031216c03579602b7789b487f11af5c6"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.measurable_blockJoin",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "c289abe7b9aaf57a1744a996e6f4342bcbda31c4bb37c3ef1a4b2bba39e6f766"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.blockJoin_split",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b3232f93c887f4473232f0e2171960862b4a1197256779627ff417214136fb2c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.lintegral_originalUnionBlock_firstSplit",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "8c65234acb420edb7894bacbb6803edf470a6a0d5d896f53f560c246e07bbd84"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.lintegral_originalUnionBlock_fixed_allEdge",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1b2258b04f5a8694e9f92cc9059019def935e311826faceb517d9f39ff6ae997"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.phaseVolume_sigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "1baa0254b68cc93ce752dcc5bab684a3f85147fe071383fe1f9607b0a7b5f1ae"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.indexedPhaseVolume_sigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "8df38f9965fe35e0956cf4ac95a780b80c5fb70c37df55d74df90f3a2164e171"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.rootPairing",
+            "kind": "def",
+            "private": true,
+            "sha256": "778e53285215379457b2a039aa17079cc28670b581f73167b110d3195f9a87db"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.measurable_rootPairing",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "2f602b197d59d3bcf994ac54d1b0113022bd3ea3b138703941570bbc1f33557a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.rootPairing_eq",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "6152c58cdb5af30b074192e824a1a3d832212ab563427ae147c882eabf34e4e8"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.independentBlocks_eq",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "689afd14e3c2398893a14892738042d23901e1f68c433515d7af1bcfb9c7434e"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (first second : Finset data.incidence.Atom) (d : ℕ)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wf.linePathWellFormed\n",
+          "local notation \"ha\" => wf.parentAcyclic\n",
+          "local notation \"Untouched\" => OriginalUnionStarSource.UnionUntouchedStar hp first second\n",
+          "local notation \"UF\" => FreeUntouched data wf first second → PhasePoint d\n",
+          "local notation \"UX\" => FixedUntouched data wf first second → PhasePoint d\n",
+          "local notation \"U\" => Untouched → PhasePoint d\n",
+          "local notation \"CF\" => FreeClassPhases data wf first second d\n",
+          "local notation \"CX\" => FixedClassPhases data wf first second d\n",
+          "local notation \"RX\" => FixedRootClass data wf first second → PhasePoint d\n",
+          "local notation \"BF\" => FreeBlock data wf first second d\n",
+          "local notation \"BX\" => FixedBlock data wf first second d\n",
+          "local notation \"Original\" => OriginalUnionStarSource.UnionPhaseBlocks hp first second d\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualTwoSidedUnionBlockSource\n"
+      },
+      "contract_sha256": "83fabfa59df4feb5a05bc42d32295b2e023f08fdbae2868d01b0c6983c74fb17",
+      "scratch_receipt": {
+        "source": "tmp/C1920ActualTwoSidedUnionBlockSource.lean",
+        "source_sha256": "41fa7045abb5b9d49907b4338bbcbe43cb12653ec99e78d867adff603f1a951d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1920ActualTwoSidedUnionBlockSource.olean",
+          "tmp/C1920ActualTwoSidedUnionBlockSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.619,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c788-block-explicit-tonelli/results.json",
+        "receipt_sha256": "8109f59d89569b8212513528e2c817740041e9d53ac36224c30dd1a66a27184c",
+        "log_path": "tmp/c788-block-explicit-tonelli/C1920ActualTwoSidedUnionBlockSource.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualTreeConsumedMasks.childMaskLift",
+    "Boltzmann.Molecule.ActualTreeConsumedMasks.masked_profiles_both_children",
+    "Boltzmann.Molecule.ActualTreeConsumedMasks.treeConsumedMask",
+    "Boltzmann.Molecule.ActualTreeConsumedMasks.treeConsumedMask_kind",
+    "Boltzmann.Molecule.ActualTreeConsumedMasks.inheritedTerminalProfiles",
+    "Boltzmann.Molecule.ActualTreeConsumedMasks.inheritedTerminalProfiles_eq",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.originalChildSelection",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.originalChildSelection_side",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.NewlyAffectedClass",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffected_all_atoms_side",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondUntouched",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOnParentSide",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBond_side",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOutput",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOutput_original",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffectedBondOutput_form",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffected_union_phase_readback",
+    "Boltzmann.Molecule.ActualBothChildClassAllocation.newlyAffected_firstFreeBonds",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.OriginalClass",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.firstFreeBonds",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.mem_firstFreeBonds",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FreeRootClass",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FixedRootClass",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FreeBond",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.CopyBond",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.freeAnchor",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedRoot_firstFreeBonds_eq_empty",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FreeClassPhases",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.CopyClassPhases",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.RetainedClassPhases",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.FixedClassPhases",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.constantFree",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.constantRetained",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_constantFree",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_constantRetained",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.freeChains",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.freeChains_eq_root_map",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.sigmaFinite_freeChains",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.copies",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_copies",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.copyProduct",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.copyProduct_eq_dirac",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.retainedChains",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.retainedChains_eq_root_map",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedClassFiber",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.sigmaFinite_fixedClassFiber",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedClassReader",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_fixedClassReader",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.fixedClassFiber_eq_root_map",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.lintegral_fixedClassFiber",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_fixedFiber_lintegral",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classSplit",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_classSplit",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classJoin",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurable_classJoin",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classJoin_split",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.classSplit_join",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.rootSplit",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.measurePreserving_rootSplit",
+    "Boltzmann.Molecule.ActualTwoSidedUnionClassSource.lintegral_originalUnionClasses_firstSplit",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FreeUntouched",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FixedUntouched",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.untouchedSplit",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.measurePreserving_untouchedSplit",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FreeBlock",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.FixedBlock",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.freeBlockMeasure",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.fixedBlockFiber",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.blockSplit",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.measurable_blockSplit",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.blockJoin",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.measurable_blockJoin",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.blockJoin_split",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.lintegral_originalUnionBlock_firstSplit",
+    "Boltzmann.Molecule.ActualTwoSidedUnionBlockSource.lintegral_originalUnionBlock_fixed_allEdge"
+  ]
+}

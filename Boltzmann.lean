@@ -2569,6 +2569,7 @@ import Boltzmann.Molecule.ActualAlternatingForestPartition
 import Boltzmann.Molecule.ActualAncestorClockVolume
 import Boltzmann.Molecule.ActualAncestorProjectedClockBound
 import Boltzmann.Molecule.ActualAncestorWeightSummability
+import Boltzmann.Molecule.ActualBothChildClassAllocation
 import Boltzmann.Molecule.ActualCOnlyForestDeletion
 import Boltzmann.Molecule.ActualClockOrientationReversal
 import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
@@ -2759,8 +2760,11 @@ import Boltzmann.Molecule.ActualTerminalEmptyBudget
 import Boltzmann.Molecule.ActualTerminalFixedInjection
 import Boltzmann.Molecule.ActualTerminalFreeBirth
 import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
+import Boltzmann.Molecule.ActualTreeConsumedMasks
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
+import Boltzmann.Molecule.ActualTwoSidedUnionBlockSource
+import Boltzmann.Molecule.ActualTwoSidedUnionClassSource
 import Boltzmann.Molecule.ActualUnionDecodedSource
 import Boltzmann.Molecule.ActualUnionFirstOutputReadback
 import Boltzmann.Molecule.ActualUnionFirstSourceSplit

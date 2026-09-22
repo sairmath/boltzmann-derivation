@@ -1,5 +1,55 @@
 # Statement review and freeze ledger
 
+## C788: actual two-sided union source and tree mask consistency
+
+Both actual child masks now have a proved arbitrary-depth original-union
+profile consistency law on the EXISTING complete terminal components.
+Newly affected original classes are proved wholly on their actual parent
+side, preserving original bonds, labels and source phases. For a fixed
+descendant the actual first-free bond subset is EMPTY: its existing whole
+original chain is retained in the fixed inner source, not assigned a fake
+free anchor or discarded.
+[Declarations, paper inputs, residuals and calls](ACTUAL_TWO_SIDED_UNION_SOURCE_C788.md).
+
+Independently defined selected chains, complement-copy factors and retained
+original chains yield an exact SAME-Q source equality for arbitrary two
+original selections. The native untouched-star partition and Tonelli extend
+it to the whole original vector block, including empty/nonbond ends. The
+actual all-edge consumer glues SAME original supplied fixed values. No
+source, alignment, L1, probability or second-free-side premise is added.
+
+Four modules1122L/75public18private;15paths;5175imports11199edges/
+33233blueprint31081audit. Exact current scratch strict exits0:
+18.475s/16.050s/18.407s/18.619s, trust0/warningsAsError/autoImplicitfalse.
+ROOT fullread and independent bounded semantic/repair reviews PASS. Exact
+import-only promotion preserves all proof/header/context/EOF bytes.
+Failed elaboration logs remain; passed current siblings are reused.
+Production41201 REAPED actual0: build61.291s/all6 actual-path strict140.663s,
+frozen treea7f6b4a047bd4f66c8851557bfb7b28ae98c3c63;
+completionabcf747f200be40e238601db4ea987353c8fb9d96f31fcb89945b0b70fe6420c.
+ROOT receipt QA PASS: current hashes/compiler/flags and all31081 audit names,
+only standard axioms. Independent staged QA PASS. Only six evidence documents
+change after production; one unchanged stable-index full verification follows.
+No C788 completed final gate, commit or push is claimed by this snapshot.
+
+Next: actual BOTH-child canonical-class correspondence, then whole joint
+mixed-C/O source refinement/common-profile induction and legal-operation
+assembly. This cohort proves two-selection source splitting and arbitrary-
+tree mask algebra, not arbitrary-tree source composition. Existing complete
+carriers, flat executors, local positive realization, literal-Q/event
+consumers, finite splitting and all-O deletion are not reopened. Parent
+P8.14/P8.18/P9.9/Section6/Theorem1 remain partial. No everywhere classical
+fixed-fiber law is added to the paper's distributional scope.
+
+C787 COMPLETE and ACTUALLY PUSHED22d225da24b16b510ae43af0890c2e0bd82e6ad0,
+tree19bbf140272b4b6bea61692b8f0273fd8a232382. Production59074actual0:
+build60.933s/all5strict120.747s; unchangedfull35342actual0/116.197s,
+logf687bf36e5c11ebff3f8d897a5e93e1878aba6acee584682b86bd7a9727226b9.
+Finalizer98137actual0/safeMAINFF/ordinarysairmathpush/exactreadback.
+Four MAIN reviewer edits preserved; external proof ownership unchanged.
+All older pending C787 prose is historical.
+
+
 ## C787: actual ordered positive distribution and literal input
 
 The literal independently ordered FF/FX/X profile common limit now constructs
