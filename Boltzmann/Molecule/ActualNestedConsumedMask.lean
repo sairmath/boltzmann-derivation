@@ -27,7 +27,7 @@ open MoleculeData.GeneralCutOutputFactors
 
 noncomputable section
 
-private theorem branch_serial {M : RawIncidence}
+theorem branch_serial {M : RawIncidence}
     (p : M.Definition73AtomBranchPresentationFamily) (c : M.Atom × Bool) :
     M.SerialAt c.1 (branchBottomEdge p c) (branchTopEdge p c) := by
   rcases c with ⟨atom, branch⟩
@@ -65,7 +65,7 @@ private theorem canonical_atoms {M : RawIncidence} (hp : M.LinePathWellFormed)
   rw [canonicalOriginalSegment_edges]
   exact M.mem_maximalOvSegmentOf edge
 
-private theorem affected_iff {M : RawIncidence} (hp : M.LinePathWellFormed)
+theorem affected_iff {M : RawIncidence} (hp : M.LinePathWellFormed)
     (selection : Finset M.Atom) (edge : M.Edge) :
     OriginalClassAffected hp selection (M.maximalOvSegmentOf edge) ↔
       (∃ atom ∈ M.segmentAtoms edge, atom ∈ selection) ∧
@@ -158,7 +158,7 @@ theorem mem_actualConsumedMask_iff {M : RawIncidence}
     exact (mem_actualConsumedMask hp p selection c).mpr
       ⟨⟨edgeClass, index⟩, coordinateEq⟩
 
-private theorem unaffected_of_same {M : RawIncidence} (hp : M.LinePathWellFormed)
+theorem unaffected_of_same {M : RawIncidence} (hp : M.LinePathWellFormed)
     (selection : Finset M.Atom) {first second : M.Edge}
     (same : M.SameMaximalOvSegment first second)
     (unaffected : ¬ OriginalClassAffected hp selection (M.maximalOvSegmentOf first)) :
@@ -285,7 +285,7 @@ theorem cut_sameClass_iff {M : RawIncidence}
           exact (ih p pe).trans (N.sameMaximalOvSegment_of_oSerialAdjacent mapped)
     exact lift same second rfl
 
-private theorem cut_segmentAtoms {M : RawIncidence}
+theorem cut_segmentAtoms {M : RawIncidence}
     (hp : M.LinePathWellFormed) (ha : M.ParentAcyclic) (selection : Finset M.Atom)
     (port : M.Port)
     (unaffected : ¬ OriginalClassAffected hp selection (M.maximalOvSegmentOf (M.portEdge port))) :
@@ -314,7 +314,7 @@ private theorem inverse_port_readers {source target : MoleculeData}
       rw [← r.portEdge_map, Equiv.apply_symm_apply, Equiv.apply_symm_apply]
     exact congrArg Subtype.val same
 
-private theorem restriction_segmentAtoms {source target : MoleculeData}
+theorem restriction_segmentAtoms {source target : MoleculeData}
     {components : Finset source.incidence.MoleculeComponent}
     (r : ComponentRestrictionRealization source target components)
     (edge : target.incidence.Edge) (atom : target.incidence.Atom) :
@@ -342,7 +342,7 @@ private theorem restriction_segmentAtoms {source target : MoleculeData}
       rw [r.portEdge_map]
       exact mapped
 
-private theorem restriction_branch_edges {source target : MoleculeData}
+theorem restriction_branch_edges {source target : MoleculeData}
     {components : Finset source.incidence.MoleculeComponent}
     (r : ComponentRestrictionRealization source target components)
     (p : source.incidence.Definition73AtomBranchPresentationFamily)
@@ -363,7 +363,7 @@ private theorem restriction_branch_edges {source target : MoleculeData}
     · exact (inverse_port_readers r _).2.symm.trans (congrArg source.incidence.portEdge direct.2.1)
     · exact (inverse_port_readers r _).2.symm.trans (congrArg source.incidence.portEdge direct.2.2.2)
 
-private theorem branch_atoms {M : RawIncidence}
+theorem branch_atoms {M : RawIncidence}
     (p : M.Definition73AtomBranchPresentationFamily) (c : M.Atom × Bool) :
     c.1 ∈ M.segmentAtoms (branchBottomEdge p c) := by
   obtain ⟨port, atAtom, _, atEdge⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp (branch_serial p c).1

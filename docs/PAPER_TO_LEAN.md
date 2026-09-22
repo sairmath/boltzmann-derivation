@@ -1,5 +1,43 @@
 # Paper-to-Lean crosswalk
 
+## C789: actual fixed-child joint composition reaches literal Q_M 1_P
+
+The actual first-FIXED-child route now has independently defined chain/copy
+laws, whole SAME-Q source insertion, actual output readback, inherited
+parent-dependent fixed parameters and joint-L1 transport. Each output keeps
+its own original epsilon factor, ALL original fixed values and signed clocks.
+The consumer is
+`ActualFixedChildLiteralConsumer.fixedChild_realization_and_literal_indicator`:
+its compact-test pairing realizes the SAME existing positive locally finite
+joint measure that evaluates the actual literal Q_M indicator. No new source
+identity, L1, alignment, per-fixed classical-kernel or indicator-limit premise.
+[Exact producers, paper inputs, residuals and calls](ACTUAL_FIXED_CHILD_LITERAL_CONSUMER_C789.md).
+
+Local composition is proof-closed in this regular-source joint-distribution
+scope. The general P8.18 sequence/Section9 call is NOT closed: refine an
+actual leaf under the SAME ancestor/sibling source, retaining one original
+root per consumed class, then assemble deletion/splitting and (9.52).
+Complete components/empty edges, tree masks, finite partitions and all-O
+deletion are reused. No local all-fixed law is pulled back to a singular
+ancestor graph. Other internal inputs remain internal despite worker ownership.
+
+C788 ACTUALLY PUSHED99a3393928c7d8abb55fd4d0ac56f4a9a210ee5f;
+unchanged full84069 actual0/118.333s; finalizer55488 actual0, exact readback.
+C789 current exact scratch checks and independent bounded source reviews
+PASS. Import-only promotion preserves headers/context/proofs; seven existing
+proofs only change visibility. Unused inverse C1939 is excluded. 35 intended
+paths; 23 new modules4763L/210public80private plus7exports; 5198imports/
+33450blueprint31298audit. Production47853 REAPED actual0: build517.972s,
+all26 actual-path strict534.932s; frozen tree
+ea7bb48d1f5689f88ec06d71a84a26588965075c.
+Completion76b15eb84b6fb9e846fc49951b2291bbe6f9bacd79a16d9f7935f4cb01777b52.
+ROOT and independent receipt QA PASS: exact source/compiler/flags, empty
+source/umbrella diagnostics and all31298 unique standard-only audit names.
+Only six evidence documents change after production; one unchanged full
+verification follows on the final stable index. No C789 completed full gate,
+commit or push is claimed in this snapshot.
+
+
 ## C788: actual two-sided union source and tree mask consistency
 
 Both actual child masks now have a proved arbitrary-depth original-union
