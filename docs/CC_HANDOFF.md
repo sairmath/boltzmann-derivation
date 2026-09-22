@@ -1,5 +1,37 @@
 # CC handoff: Boltzmann formalization
 
+## C785: actual parameterized and normalized nested profiles
+
+Actual FF/FX/X states now read their proved inherited/derived fixed tuples.
+The literal three common profiles have finite ordered absolute pairing and
+both original regular/nonfull joint limits at those parameters, with each
+output's OWN original epsilon prefactor. Actual signed clocks preserve
+volume in ((FF,FX),X) order; no domain splitting or child-limit exchange.
+[Declarations, paper inputs, residuals and calls](ACTUAL_PARAMETERIZED_PROFILE_C785.md).
+
+Fourmodules876L/14public2private;15paths/5165imports11179edges/
+33114blueprint30962audit. All4current scratchstrict0:15.556s/15.642s/
+15.873s/17.578s. ROOT fullread and bounded nonauthor semantic reviews PASS;
+dependent-carrier and scalar-elaboration repairs do not change assumptions.
+Exact import/status-only promotion; publicsonce/privateexcluded.
+Production8582 REAPED actual0: build70.303s/all6 actual-path strict135.850s,
+frozen tree513311977d0abb3eb28d0918736b7ac0ad431177.
+ROOT receipt QA PASS, exact30962-name audit contains only standard axioms;
+independent staged QA PASS. Only six evidence documents change after production.
+One unchanged stable-index full gate follows; no C785 commit/push claimed here.
+
+Actual parameter alignment/prefactors/clock charts are no longer missing
+for this common-profile consumer. Endpoint-explicit printed prescriptions,
+required physical Q_M/partition tests, arbitrary legal operations/deletion/
+replacement/splitting remain. P814/P818/P99/Section6/Main parents staypartial.
+
+C784 COMPLETE and ACTUALLY PUSHED48dba52406f437656b849a1e078ce12347288cbc,
+tree23a05f8ab64cf8032ad480af9c073fc9cfd31d61. Production30219actual0:
+build117.816s/all10strict213.823s; unchangedfull32093actual0/112.495s,
+log4b3365ba00580113b3d374cb52f765362986e9a8e035618fc5af928c8a797e78.
+Finalizer1080actual0/safeMAINFF/ordinarysairmathpush/exactreadback.
+FourMAINreviewer edits preserved; older pendingC784prose is historical.
+
 ## C784: independent full nested kernels and original profile pairing
 
 The independently defined actual full FF selected-chain / FX copy-and-

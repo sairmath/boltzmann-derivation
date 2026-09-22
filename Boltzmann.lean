@@ -2673,6 +2673,8 @@ import Boltzmann.Molecule.ActualNestedFullKernelSource
 import Boltzmann.Molecule.ActualNestedMaskedProfiles
 import Boltzmann.Molecule.ActualNestedMaskedRemainder
 import Boltzmann.Molecule.ActualNestedNativeRootTransport
+import Boltzmann.Molecule.ActualNestedParameterizedNormalization
+import Boltzmann.Molecule.ActualNestedParameterizedStates
 import Boltzmann.Molecule.ActualNestedParentClassSplit
 import Boltzmann.Molecule.ActualNestedRootOutputReadback
 import Boltzmann.Molecule.ActualNestedRootProfileLimit
@@ -2682,6 +2684,7 @@ import Boltzmann.Molecule.ActualNestedUntouchedVolume
 import Boltzmann.Molecule.ActualNewChildClass
 import Boltzmann.Molecule.ActualNewChildSource
 import Boltzmann.Molecule.ActualNoBondCycleExtraction
+import Boltzmann.Molecule.ActualNormalizedParameterizedProfileLimit
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
 import Boltzmann.Molecule.ActualODeletionPrefix
 import Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing
@@ -2710,6 +2713,7 @@ import Boltzmann.Molecule.ActualOriginalRootClockVolume
 import Boltzmann.Molecule.ActualOverlapCompatibleSource
 import Boltzmann.Molecule.ActualOverlapFreeRouteReadback
 import Boltzmann.Molecule.ActualOverlapSelectedReadback
+import Boltzmann.Molecule.ActualParameterizedKernelProfileLimit
 import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
 import Boltzmann.Molecule.ActualProjectedClockBound
 import Boltzmann.Molecule.ActualProjectedClockDomain
