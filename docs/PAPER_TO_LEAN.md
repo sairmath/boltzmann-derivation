@@ -1,5 +1,41 @@
 # Paper-to-Lean crosswalk
 
+## C782: actual union radial transport and common-profile limit
+
+The genuine ORIGINAL union-chain source now has a same-profile,
+same-Q printed-flux approximation, with positive-scale joint L1 and
+a common real-scale residual-Dirac limit. Exact union residual image,
+actual causal rows, radial event maps, printed-flux cancellation and
+joint/fiber integrability equivalences are proved internally.
+[Declarations, original assumptions, residuals and calls](ACTUAL_UNION_RADIAL_PROFILE_C782.md).
+
+Twelve new modules3064L/51public21private, plus one existing P9.8
+dimension-only correction;24paths/5138imports/11134internaledges/
+32839blueprint/30687audit. All twelve current scratch hashes strict0.
+ROOT complete source review and bounded non-author peer reviews passed.
+The P9.8 signature now uses the paper's d>=2; its proof body and all
+logarithmic thresholds are unchanged. Production58796 actual0:
+build170.680s/all15 actual-path strict279.485s, including the corrected
+P9.8 source. ROOT receipt QA PASS:30687 unique standard-axiom entries,
+clean source/umbrella diagnostic logs and unchanged source/registry hashes.
+Independent staged source/registry/EOF-delta and production receipt QA PASS. One unchanged
+stable-index full gate follows; no pending commit or push is claimed.
+
+The whole ordered nested child-output disintegration, matching original
+domains/common profiles, arbitrary legal child/frontier operations and
+actual Q_M/partition-restricted domination remain. P8.14/P8.18/P9.9 and
+Section6/Main parents stay partial. No independent fixed-bottom law is
+inferred from joint source transport, and no weak child limits exchanged.
+
+C781 COMPLETE/PUSHED86bcbd34645074cfff69298c76f617c9d033155b,
+treee5f12c2d0eac5a29174a6b29e0ea4d8b36aa5ecc. Build123.342s actual0;
+all10strict0 (four retained/six resumed, individualsum186.959s);
+unchangedfull82721 actual0/115.364s,
+log0caa5a1742545f1a068c80dadea4d2324728d8dfd568d47338757d3f04e08584.
+Finalizer25910 actual0/safe MAIN FF/ordinarypush/exactreadback.
+Four MAIN reviewer edits and all external proof ownership preserved.
+Older pending C781 prose below is historical.
+
 ## C781: original union-source causal coordinates
 
 The genuine original union-chain source, jointly with ALL fixed phases

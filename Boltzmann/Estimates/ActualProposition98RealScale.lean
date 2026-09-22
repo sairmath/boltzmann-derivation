@@ -22,6 +22,9 @@ omitted set, and its gamma range is the printed logarithmic range.
 This is the scalar/clock endpoint of Proposition9.8, not the actual Q_M
 operator application, Proposition9.9 or Section6 closure.
 
+The dimension hypothesis is exactly the paper's d >= 2. The proof only
+uses its consequence 1 <= d for the previously proved real-scale local cap.
+
 -/
 
 set_option autoImplicit false
@@ -37,7 +40,7 @@ noncomputable section
 /-- The two original estimates with uniform fixed-parameter constants,
 literal real source scales and only original clauses (1a) and (1c). -/
 theorem original_real_scale_common_prefactor
-    (d layers Gamma : ℕ) (dimension : 3 ≤ d)
+    (d layers Gamma : ℕ) (dimension : 2 ≤ d)
     (tau : PositiveLayerWidth) (Cv : ℝ) :
     let c := 4 + ActualAncestorWeightSummability.ancestorWeightConstant
     let A := c * (1 + 8 * (Gamma : ℝ))
