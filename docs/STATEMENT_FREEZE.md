@@ -1,5 +1,24 @@
 # Statement review and freeze ledger
 
+## C759: Regular strong-close dispatch and native boundary law
+
+The source manifest and complete transport record freeze every explicit
+public/private header, shared context, local attribute, original source and
+proof byte. Production transport changes only imports and the draft-status
+line. Public declarations are registered once; private helpers are excluded.
+Existing production sources and earlier freezes remain unchanged.
+C759 production completed actual exit0: build93.808s/all8 strict170.753s.
+All6 current sources and umbrella have empty strict logs; all29921 audit
+identities use only standard axioms. Source contracts and registries are fixed.
+Strict-results SHA256 0f3fe22829923f46bf247bdefde046707883116b7d7841b8bba90b282dcf02ad.
+Only these evidence documents change before the unchanged full gate.
+Final verification and the push checkpoint are pending.
+
+Marked regularity and {33A}, original real powers, fixed labels, independent
+centers, SAME Q/source and contact restrictions remain explicit. The literal
+own-norm theorem is not an arbitrary Borel or physical-Delta theorem.
+[C759 contracts and source map](REGULAR_STRONG_CLOSE_NATIVE_BOUNDARY_C759.md).
+
 ## C758: Actual mixed/all-bottom strong-close gain
 
 Eight modules/2548 production lines/12 public/12 private;

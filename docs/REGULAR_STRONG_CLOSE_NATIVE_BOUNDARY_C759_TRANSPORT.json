@@ -1,0 +1,479 @@
+{
+  "base": "95adba6c676c7162179795341bc0cf0cf0860154",
+  "branch": "proof/strong-close-dispatch-c759",
+  "base_finalization": "tmp/c758-finalization.json",
+  "base_finalization_sha256": "8b0baa8d5f88629e531ddc93c3256e2a3faa2e2e4ca373a31f0e6d547c3aecfd",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "inventory": {
+    "modules": 6,
+    "lines": 1494,
+    "publics": 8,
+    "privates": 11,
+    "intended_paths": 16,
+    "strict_checks": 8,
+    "imports": 4904,
+    "internal_edges": 10621,
+    "blueprint": 32073,
+    "audit": 29921
+  },
+  "sources": [
+    {
+      "source": "tmp/C1643ActualFortyFourIncomingOStrongCloseGain.lean",
+      "target": "Boltzmann/Estimates/ActualFortyFourIncomingOStrongCloseGain.lean",
+      "source_sha256": "3860740faa68dd6eb857fcc02d372c0e6d503018f38d9d96f5c67be9dfe5364c",
+      "sha256": "b2d693fee4ed9caa1ce6398d44eba17c60cd626e210b671a33591d07324c32f3",
+      "lines": 145,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualFortyFourIncomingOStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualFortyFourIncomingOStrongCloseGain.swapPresentation"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourIncomingOStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "13aa2252275e62156ad1893f4b73a42a139c848af4d68afb42e11663a6d23c54"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourIncomingOStrongCloseGain.swapPresentation",
+            "kind": "def",
+            "private": true,
+            "sha256": "e96cbabd80a21ae3f207e9fe25694976c9627fc1d8ed8d1630ca7c1571e608f7"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualFortyFourIncomingOStrongCloseGain\n"
+      },
+      "contract_sha256": "e4204e2715d7aa24308369d5b89c089bb99bd773d08bde05e43bb565b4b3737e",
+      "scratch_receipt": {
+        "source": "tmp/C1643ActualFortyFourIncomingOStrongCloseGain.lean",
+        "source_sha256": "3860740faa68dd6eb857fcc02d372c0e6d503018f38d9d96f5c67be9dfe5364c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1643ActualFortyFourIncomingOStrongCloseGain.olean",
+          "tmp/C1643ActualFortyFourIncomingOStrongCloseGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 13.779,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c759-dispatch-batch-strict/results.json",
+        "receipt_sha256": "6c30505fc96e246d25823ecbbfa8f29c4afc178dc8d3677b50e82c17b92f3cf9",
+        "log_path": "tmp/c759-dispatch-batch-strict/C1643ActualFortyFourIncomingOStrongCloseGain.log"
+      }
+    },
+    {
+      "source": "tmp/C1644ActualFortyFourOutgoingOCStrongCloseGain.lean",
+      "target": "Boltzmann/Estimates/ActualFortyFourOutgoingOCStrongCloseGain.lean",
+      "source_sha256": "43d4309cb78c290befa24ce22ba250c767c8f09d51ed2bd20be0ccc6babcfb8a",
+      "sha256": "76bd34023d8f630ea4565e18239f4b761f89f542305e1666af7ee38ab34b9aac",
+      "lines": 142,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualFortyFourOutgoingOCStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualFortyFourOutgoingOCStrongCloseGain.swapPresentation"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourOutgoingOCStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "75b171e68593f4c136131f94a00d0590f8d4b74d08c9fcca63f6e58a30797213"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourOutgoingOCStrongCloseGain.swapPresentation",
+            "kind": "def",
+            "private": true,
+            "sha256": "e96cbabd80a21ae3f207e9fe25694976c9627fc1d8ed8d1630ca7c1571e608f7"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualFortyFourOutgoingOCStrongCloseGain\n"
+      },
+      "contract_sha256": "3de9feab2c96f8b4c1b1eb3964b079d2735e1d878f6ae301cb13d4e6975b3f86",
+      "scratch_receipt": {
+        "source": "tmp/C1644ActualFortyFourOutgoingOCStrongCloseGain.lean",
+        "source_sha256": "43d4309cb78c290befa24ce22ba250c767c8f09d51ed2bd20be0ccc6babcfb8a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1644ActualFortyFourOutgoingOCStrongCloseGain.olean",
+          "tmp/C1644ActualFortyFourOutgoingOCStrongCloseGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.822,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c759-reoriented-strong-close-first-strict/results.json",
+        "receipt_sha256": "1514d782a5791de0ca0fb5702d2e08d8c8f3b9b50ad5957a71f1f310c6984120",
+        "log_path": "tmp/c759-reoriented-strong-close-first-strict/C1644ActualFortyFourOutgoingOCStrongCloseGain.log"
+      }
+    },
+    {
+      "source": "tmp/C1645MarkedOpposedThirtyThreeADispatch.lean",
+      "target": "Boltzmann/Molecule/MarkedOpposedThirtyThreeADispatch.lean",
+      "source_sha256": "c1d761200d2aeee2e3031b1135571893eccaa853e87e6382f6769c017ca6e0cd",
+      "sha256": "004742638bc001cb43a2717cd5c8604dfbe86809f5e6ce75d678d0bc8affcb4c",
+      "lines": 422,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.survivor_directed_opposed_slot_disjunction"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.serial_at_slot",
+            "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.c_fixed_segment_isolated",
+            "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.free_serial_segment_isolated",
+            "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.not_two_of_broken_o_branch",
+            "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.c_survivor_sides_equal",
+            "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.free_port_off_fixed_and_bond"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.survivor_directed_opposed_slot_disjunction",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "6da9016ad5ec8185717f3b768e5718c6b1f9dd15f00cba910d57f254a3eab63e"
+          },
+          {
+            "name": "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.serial_at_slot",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "3312ba31cfaf16a705d6468f59d5928f57860511718c231f5fabbf127437ba48"
+          },
+          {
+            "name": "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.c_fixed_segment_isolated",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "18566db5d7f6d31cf75679eb39b7d72fd411449590d0c088dd669b56ea023c62"
+          },
+          {
+            "name": "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.free_serial_segment_isolated",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "1a548f7b03b35821e86e20864c8d7fd9727b2171c2693b51bd7465a3b8f4899a"
+          },
+          {
+            "name": "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.not_two_of_broken_o_branch",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "a31f8e2a6977019cf087b10167e15048995500ea50b679d892252f5ddd6c89ed"
+          },
+          {
+            "name": "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.c_survivor_sides_equal",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "0c41f6b6e20e67602f2cedab5bc3a250af11d0d0a6ad7f63417c1cde7c6c98b4"
+          },
+          {
+            "name": "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.free_port_off_fixed_and_bond",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "9a51ae484be66f4ef0b39594bb15529c7c7ca85bfad4b2629df35cecdcb83f34"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch\n"
+      },
+      "contract_sha256": "4a339aca159c2924834472be9ce9571f6fdc94123c5996d5dac35bddbfe0afb0",
+      "scratch_receipt": {
+        "source": "tmp/C1645MarkedOpposedThirtyThreeADispatch.lean",
+        "source_sha256": "c1d761200d2aeee2e3031b1135571893eccaa853e87e6382f6769c017ca6e0cd",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1645MarkedOpposedThirtyThreeADispatch.olean",
+          "tmp/C1645MarkedOpposedThirtyThreeADispatch.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.53,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c759-dispatch-boundary-batch-strict/results.json",
+        "receipt_sha256": "de164a76d31f87aa2883c79461d047b032c8f61340a6800dcdf43c58786acf85",
+        "log_path": "tmp/c759-dispatch-boundary-batch-strict/C1645MarkedOpposedThirtyThreeADispatch.log"
+      }
+    },
+    {
+      "source": "tmp/C1646RegularMarkedFortyFourStrongCloseDispatch.lean",
+      "target": "Boltzmann/Estimates/RegularMarkedFortyFourStrongCloseDispatch.lean",
+      "source_sha256": "a5576a91563e99c0a5a51c0de36b4539c24d5f5200d28348e32e774d8c6052fb",
+      "sha256": "295523ca6071d1ab439fba616e1b1ec8b7104c97341bb5e574eeea85e654d906",
+      "lines": 322,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.RegularMarkedFortyFourStrongCloseDispatch.integrable_and_abs_original_jointIntegral_le_upsilon"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.RegularMarkedFortyFourStrongCloseDispatch.swapPresentation"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.RegularMarkedFortyFourStrongCloseDispatch.integrable_and_abs_original_jointIntegral_le_upsilon",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "e07cf0686f95d26531904c9c12e64b21d204382a750176052091ce2e6170b9de"
+          },
+          {
+            "name": "Boltzmann.Molecule.RegularMarkedFortyFourStrongCloseDispatch.swapPresentation",
+            "kind": "def",
+            "private": true,
+            "sha256": "e96cbabd80a21ae3f207e9fe25694976c9627fc1d8ed8d1630ca7c1571e608f7"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.RegularMarkedFortyFourStrongCloseDispatch\n"
+      },
+      "contract_sha256": "095c60a68561a8adc1a981c8d01c46478a1ca2ce0cab0ec8f2221ca3e3769007",
+      "scratch_receipt": {
+        "source": "tmp/C1646RegularMarkedFortyFourStrongCloseDispatch.lean",
+        "source_sha256": "a5576a91563e99c0a5a51c0de36b4539c24d5f5200d28348e32e774d8c6052fb",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1646RegularMarkedFortyFourStrongCloseDispatch.olean",
+          "tmp/C1646RegularMarkedFortyFourStrongCloseDispatch.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.43,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c759-dispatch-batch-strict-retry1/results.json",
+        "receipt_sha256": "33e08829fc559516d3409867d217955dda944e333f3c431471d1b866fe250aec",
+        "log_path": "tmp/c759-dispatch-batch-strict-retry1/C1646RegularMarkedFortyFourStrongCloseDispatch.log"
+      }
+    },
+    {
+      "source": "tmp/C1647RegularMarkedFortyFourSharpLogGain.lean",
+      "target": "Boltzmann/Estimates/RegularMarkedFortyFourSharpLogGain.lean",
+      "source_sha256": "4b6439d8247bba2d094dd088c28417f890b3b8fad37c37c15346a60b37be09b0",
+      "sha256": "e580ace3c6e3a5e95cae02b5abfac0fa9847e6445b34ec69f476c7ca3502d0e5",
+      "lines": 230,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.RegularMarkedFortyFourSharpLogGain.memLp_integrable_and_abs_selected_jointIntegral_le_upsilon_log"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.RegularMarkedFortyFourSharpLogGain.memLp_integrable_and_abs_selected_jointIntegral_le_upsilon_log",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "bbd2090fd8baaa0e60a1c161c02baa1fb290f9197b8bdaa242dd1dedc5e48149"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.RegularMarkedFortyFourSharpLogGain\n"
+      },
+      "contract_sha256": "3787dd04b76e889d3b64927a377dbd2902430cd9edd757c5a8d7419972a6f589",
+      "scratch_receipt": {
+        "source": "tmp/C1647RegularMarkedFortyFourSharpLogGain.lean",
+        "source_sha256": "4b6439d8247bba2d094dd088c28417f890b3b8fad37c37c15346a60b37be09b0",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1647RegularMarkedFortyFourSharpLogGain.olean",
+          "tmp/C1647RegularMarkedFortyFourSharpLogGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.877,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c759-sharp-native-batch-strict-retry2/results.json",
+        "receipt_sha256": "f07db30d19139ed927a30ccb9b262d66715285ecc323cd469e6a85703a94c4f3",
+        "log_path": "tmp/c759-sharp-native-batch-strict-retry2/C1647RegularMarkedFortyFourSharpLogGain.log"
+      }
+    },
+    {
+      "source": "tmp/C1648GeneralCutNativeBoundaryLaw.lean",
+      "target": "Boltzmann/Molecule/GeneralCutNativeBoundaryLaw.lean",
+      "source_sha256": "55456f233cfb4f79c268e4cafc94ff176a8254744737c6271f973c254b0cb361",
+      "sha256": "ff89c555c62a2aff3e4994f0d070f7855463564300ab3f1b2b4c726da3a78794",
+      "lines": 233,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.map_retainedFixedBottom_transportedBottom_eq_restrict_compressed",
+            "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.map_retainedFixedBottom_joint_eq_nativeBoundary_restrict_compressed",
+            "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.lintegral_retainedFixedBottom_joint_eq_nativeBoundary_restrict_compressed"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.retained_seed_bind",
+            "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.measurable_compressed_boundary"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.map_retainedFixedBottom_transportedBottom_eq_restrict_compressed",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f69440975b0b9c841c4a81cee98d14f9c34fea8c74c1f418e950c0867fef96ea"
+          },
+          {
+            "name": "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.map_retainedFixedBottom_joint_eq_nativeBoundary_restrict_compressed",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d6a3b287864b275b37d788db48915534ef1030f5d3278877a70e5fba0bd56c07"
+          },
+          {
+            "name": "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.lintegral_retainedFixedBottom_joint_eq_nativeBoundary_restrict_compressed",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "ccdfe2c7de9ff39d3f67c00a5e7613bd9877555a1623ba362e033269e8cbb6c7"
+          },
+          {
+            "name": "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.retained_seed_bind",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "e883e9205259b95a94b2749d3e9476e0d0d09f788a26090972d14301eefaf235"
+          },
+          {
+            "name": "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.measurable_compressed_boundary",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "26635350bbdea84fb23556366059f8d462288b3a7e1d0b898ae2238ecc55a6b1"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wellFormed : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n  (schedule : data.incidence.Definition73AtomLinearization)\n  (presentations : data.incidence.Definition73AtomBranchPresentationFamily) {d : ℕ}\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wellFormed.linePathWellFormed\n",
+          "local notation \"ha\" => wellFormed.parentAcyclic\n",
+          "local notation \"Whole\" => MoleculeData.incidence (generalCutData data wellFormed selection)\n",
+          "local notation \"Out\" side => MoleculeData.incidence (generalCutOutputData data wellFormed selection side)\n",
+          "local notation \"State\" X => Definition73AllEdgeRealAssociatedVariables d X\n",
+          "local notation \"T\" => generalCutTransportedBottom hp ha selection d\n",
+          "local notation \"J\" => generalCutJointOutputState (d := d) data wellFormed selection\n",
+          "local notation \"R\" => generalCutOriginalState (d := d) hp ha selection\n",
+          "local notation \"W\" => generalCutOriginalBranchPresentationFamily hp ha selection presentations\n",
+          "local notation \"reader\" => compressedCutBottom (d := d)\n  data wellFormed selection schedule presentations\n",
+          "local notation \"event\" epsilon => compressedSelectedContactSet (d := d)\n  data wellFormed selection schedule presentations epsilon\n",
+          "local notation \"compressed\" => (fun epsilon : ℝ => compressedPrefixKernel (d := d)\n  schedule hp presentations selection epsilon (RawIncidence.atomCount data.incidence) le_rfl)\n"
+        ],
+        "attributes": [
+          "attribute [local instance 2000] Fintype.ofFinite\n"
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.GeneralCutNativeBoundaryLaw\n"
+      },
+      "contract_sha256": "0d6342148d5d572210b61c7fe9efcae6652908285d3b2710c5a7974a6f2bfb08",
+      "scratch_receipt": {
+        "source": "tmp/C1648GeneralCutNativeBoundaryLaw.lean",
+        "source_sha256": "55456f233cfb4f79c268e4cafc94ff176a8254744737c6271f973c254b0cb361",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1648GeneralCutNativeBoundaryLaw.olean",
+          "tmp/C1648GeneralCutNativeBoundaryLaw.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.258,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c759-native-boundary-retry3-strict/results.json",
+        "receipt_sha256": "f270b0ae75c707440a445e158072efdaf53338a9debf112abbe0225842c4c0de",
+        "log_path": "tmp/c759-native-boundary-retry3-strict/C1648GeneralCutNativeBoundaryLaw.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualFortyFourIncomingOStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon",
+    "Boltzmann.Molecule.ActualFortyFourOutgoingOCStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon",
+    "Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch.survivor_directed_opposed_slot_disjunction",
+    "Boltzmann.Molecule.RegularMarkedFortyFourStrongCloseDispatch.integrable_and_abs_original_jointIntegral_le_upsilon",
+    "Boltzmann.Molecule.RegularMarkedFortyFourSharpLogGain.memLp_integrable_and_abs_selected_jointIntegral_le_upsilon_log",
+    "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.map_retainedFixedBottom_transportedBottom_eq_restrict_compressed",
+    "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.map_retainedFixedBottom_joint_eq_nativeBoundary_restrict_compressed",
+    "Boltzmann.Molecule.GeneralCutNativeBoundaryLaw.lintegral_retainedFixedBottom_joint_eq_nativeBoundary_restrict_compressed"
+  ]
+}

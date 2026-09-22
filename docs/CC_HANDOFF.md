@@ -1,5 +1,28 @@
 # CC handoff: Boltzmann formalization
 
+## C759: Regular strong-close dispatch and native boundary law
+
+All four selected-side cases are assembled under the paper's exact marked
+regularity and {33A} conditions. The closed strong-degeneracy test gains
+epsilon^upsilon using the SAME unselected sharp input's own ambient norm.
+An every-fixed-bottom cut law evaluates the compressed contact-restricted
+marginal with native complement volume and reconstructs the joint output.
+No independence or ambient-AE singular trace is assumed.
+
+Next: direct Proposition9.8 ancestor-weight summability and energy/time-volume
+steps, then collective normal-{3} estimates. Mixed-fixed star identification,
+physical-Q/Delta and the three Section6 estimates remain open. Do not duplicate
+externally owned first-five, new BFK or Sections12--15 development.
+Batch adjacent proofs; do not repeat completed checks or per-lemma QA cycles.
+C759 production completed actual exit0: build93.808s/all8 strict170.753s.
+All6 current sources and umbrella have empty strict logs; all29921 audit
+identities use only standard axioms. Source contracts and registries are fixed.
+Strict-results SHA256 0f3fe22829923f46bf247bdefde046707883116b7d7841b8bba90b282dcf02ad.
+Only these evidence documents change before the unchanged full gate.
+Final verification and the push checkpoint are pending.
+
+[C759 proof, scope and verification map](REGULAR_STRONG_CLOSE_NATIVE_BOUNDARY_C759.md).
+
 ## C758: Actual mixed/all-bottom strong-close gain
 
 Direct locked-paper83 Proposition9.3(3) translation now derives the actual

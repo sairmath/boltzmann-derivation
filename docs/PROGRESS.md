@@ -1,5 +1,23 @@
 # Progress log
 
+## C759: Regular strong-close dispatch and native boundary law
+
+The regular-marked {44} close-pair estimate now assembles all four side
+orientations and consumes the literal closed (9.24) selection with its OWN
+unselected sharp input norm. The actual cut-bottom marginal is evaluated
+at each inherited fixed-bottom tuple; its correlations are preserved.
+C759 production completed actual exit0: build93.808s/all8 strict170.753s.
+All6 current sources and umbrella have empty strict logs; all29921 audit
+identities use only standard axioms. Source contracts and registries are fixed.
+Strict-results SHA256 0f3fe22829923f46bf247bdefde046707883116b7d7841b8bba90b282dcf02ad.
+Only these evidence documents change before the unchanged full gate.
+Final verification and the push checkpoint are pending.
+
+This is not full Proposition9.3, native mixed-fixed star composition or Section6.
+The batch workflow reuses completed checks and reserves full verification for
+the meaningful push checkpoint, as requested by the user.
+[C759 proof and residual map](REGULAR_STRONG_CLOSE_NATIVE_BOUNDARY_C759.md).
+
 ## C758: Actual mixed/all-bottom strong-close gain
 
 Three further literal strong-close orientations now reach actual regular
