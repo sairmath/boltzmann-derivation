@@ -264,6 +264,7 @@ import Boltzmann.Estimates.ActualRootedProposition98
 import Boltzmann.Estimates.ActualSameSideComponentJointNorm
 import Boltzmann.Estimates.ActualSecondCrossVelocityLogGain
 import Boltzmann.Estimates.ActualSecondSerialVelocityLogGain
+import Boltzmann.Estimates.ActualSelectedSourceEnergy
 import Boltzmann.Estimates.ActualSerialTwoTopStrongCloseGain
 import Boltzmann.Estimates.ActualSingleFixedCComponentCompositeGain
 import Boltzmann.Estimates.ActualSingleFixedCParameterCompositeNativeGain
@@ -337,6 +338,7 @@ import Boltzmann.Estimates.CommonParameterRepresentativeMeasurable
 import Boltzmann.Estimates.CommonParameterSpatialRepresentative
 import Boltzmann.Estimates.CommonVelocityDuhamel
 import Boltzmann.Estimates.CommonVelocitySpatialRepresentative
+import Boltzmann.Estimates.CompatibleSelectedContraction
 import Boltzmann.Estimates.ContractiveBoxImageCover
 import Boltzmann.Estimates.ContractiveLinearFactorization
 import Boltzmann.Estimates.CoordinateQuotientBolControl
@@ -2585,6 +2587,8 @@ import Boltzmann.Molecule.ActualCompositeWeakEvent
 import Boltzmann.Molecule.ActualContactClockBoundary
 import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
 import Boltzmann.Molecule.ActualCreatedFreeFixedRoute
+import Boltzmann.Molecule.ActualCutFreeRouteReadback
+import Boltzmann.Molecule.ActualCutTreeRegularContact
 import Boltzmann.Molecule.ActualDeletionClockRecombination
 import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
 import Boltzmann.Molecule.ActualElementaryEdgeCap
@@ -2616,6 +2620,7 @@ import Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks
 import Boltzmann.Molecule.ActualFortyFourTwoTopMarks
 import Boltzmann.Molecule.ActualFourComponentFullCarriers
 import Boltzmann.Molecule.ActualGlobalFreeFixedRoute
+import Boltzmann.Molecule.ActualGlobalFreeRouteReadback
 import Boltzmann.Molecule.ActualInternalCopyRoute
 import Boltzmann.Molecule.ActualLayerClusterRankBudget
 import Boltzmann.Molecule.ActualLayerCycleReflection
@@ -2661,8 +2666,11 @@ import Boltzmann.Molecule.ActualRootClockDomain
 import Boltzmann.Molecule.ActualRootClockFubini
 import Boltzmann.Molecule.ActualRootClockVolume
 import Boltzmann.Molecule.ActualRootedDescendantPartition
+import Boltzmann.Molecule.ActualSelectedCompatibleSource
 import Boltzmann.Molecule.ActualSelectedEnergyLedger
+import Boltzmann.Molecule.ActualSelectedInputRoute
 import Boltzmann.Molecule.ActualSelectedSingletonSlots
+import Boltzmann.Molecule.ActualSelectedSourceReadback
 import Boltzmann.Molecule.ActualSelectedTimeSpectatorNullity
 import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
 import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
@@ -2674,6 +2682,7 @@ import Boltzmann.Molecule.ActualSingleFixedNativeReadback
 import Boltzmann.Molecule.ActualSkeletonRawRankBound
 import Boltzmann.Molecule.ActualSplitDeletionClock
 import Boltzmann.Molecule.ActualSplitDeletionForest
+import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
 import Boltzmann.Molecule.ActualTerminalAtomBudget
 import Boltzmann.Molecule.ActualTerminalEmptyBudget
 import Boltzmann.Molecule.ActualTerminalFixedInjection
@@ -2771,6 +2780,7 @@ import Boltzmann.Molecule.ChronologicalStrictPastPrefix
 import Boltzmann.Molecule.Classification
 import Boltzmann.Molecule.Clusters
 import Boltzmann.Molecule.CollisionEventClusterRank
+import Boltzmann.Molecule.CompatibleRouteLinearSpace
 import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
 import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
 import Boltzmann.Molecule.ComponentRestriction

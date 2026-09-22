@@ -1,5 +1,39 @@
 # Progress log
 
+## C769: Actual source readback and one selected-normal contraction
+
+Direct paper pp94--95: original regular contact now propagates through
+the actual cut tree, and the SAME free-origin route reads full phase at
+its original end or specified created fixed location. One injective
+selected R-to-H/original-end/bad-edge route precedes analytic assignments.
+It yields actual selected energy domination, with no supplied ledger.
+
+Every terminal edge has an unconditional original-coordinate reader.
+Keeping original fixed velocities variable gives a homogeneous space:
+concrete linear kernels impose only selected C/O equations and routed
+readback. The actual slot ledger and injection derive ONE contraction,
+before concrete velocities, fixing only selected normals. Genuine original
+regular sources satisfying the paper's selected equations are proved to
+belong to that space; no source-readback or contraction oracle is assumed.
+
+P9.9 remains partial: instantiate the measurable image and certify the
+paper's associated-variable convention for bare selected-only inputs.
+Complete deletion/splitting scope and actual Q_M applications remain.
+No independent terminal law, unrestricted Delta or Section6 closure.
+[Exact declarations/premises/calls](ACTUAL_P99_SOURCE_READBACK_C769.md)
+and [reviewer node queue](NODE_CLOSURE_QUEUE.md).
+
+Ten modules1745L/27public23private;21paths5042imports10924internaledges;
+32423blueprint30271audit. All current scratch hashes strict0; ROOT full
+source/paper and dependency review passed. Production81085 actual0:
+build128.770s/all12 actual-path strict252.949s; ROOT receipt594602 PASS,
+including all30271 exact standard-axiom audit entries. One unchanged full
+gate is next; no C769 commit/push claimed yet. Reuse passed sibling rows,
+retain failed attempts, and avoid duplicate whole-project QA.
+C768 COMPLETE/PUSHED33bcdab1: production89223 actual0/build105.007s,
+all13strict225.271s; full70383 actual0/115.569s; finalizer73082 actual0.
+This supersedes historical pending-C768 prose; four MAIN edits unchanged.
+
 ## C768: Actual free-birth injection, selected energy and measurable velocity image
 
 Direct locked-paper pp94--95, (9.109)--(9.111), with Definition8.12/Figure16.
