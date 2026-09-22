@@ -1,0 +1,414 @@
+{
+  "base": "83b2d27c5c5d615f52cd0baa93267c9a1541a516",
+  "branch": "proof/actual-cut-endpoint-residual-measures-c786",
+  "base_finalization": "tmp/c785-finalization.json",
+  "base_finalization_sha256": "7138b25ceb2412cd99fc8970fa9136f28482a2eae9d153c500bd83f7685c3575",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "modified_sources": [
+
+  ],
+  "inventory": {
+    "modules": 3,
+    "modified_modules": 0,
+    "lines": 703,
+    "publics": 22,
+    "privates": 7,
+    "intended_paths": 14,
+    "strict_checks": 5,
+    "imports": 5168,
+    "internal_edges": 11185,
+    "blueprint": 33136,
+    "audit": 30984
+  },
+  "sources": [
+    {
+      "source": "tmp/C1911ActualNoDownEndpointAnchor.lean",
+      "target": "Boltzmann/Molecule/ActualNoDownEndpointAnchor.lean",
+      "source_sha256": "b05ac225f5c251fceff4bf97dc64e419a4ed480f9b72bc9cc595e7044b545e6a",
+      "sha256": "b05ac225f5c251fceff4bf97dc64e419a4ed480f9b72bc9cc595e7044b545e6a",
+      "lines": 264,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.lowestAtom",
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.atomOrder_eq_lowestAtom_cons",
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.affectedAnchorBond_eq_singletonFirstIncomingBond",
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.highestSelected_atom_eq_lowestAtom",
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.anchorSlot",
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.anchorSlot_edge",
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.freeAnchor_phase",
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.freeAnchor_update_phase",
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.lintegral_freeAnchor_endpointVector"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.originalBonds_nonempty",
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.atomOrder_ne_nil",
+            "Boltzmann.Molecule.ActualNoDownEndpointAnchor.get_last_of_append"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.lowestAtom",
+            "kind": "def",
+            "private": false,
+            "sha256": "da079c999ac22d14b3ba17bc2b7c4f4aae7f6adeb2c77cc68761ad0c62a4f1a1"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.atomOrder_eq_lowestAtom_cons",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b7aef6444729879e1163b4171c860c1cb4b9eca8d91d89b2849f215058c686bb"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.affectedAnchorBond_eq_singletonFirstIncomingBond",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "fde64823869b5465ab925a1528b30568650da88910ef22670f78d80aa8717893"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.highestSelected_atom_eq_lowestAtom",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "35efb9758f555e9afe4433006b82adce79773981b3aab38df9d81033cbe46b0d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.anchorSlot",
+            "kind": "def",
+            "private": false,
+            "sha256": "1af523788e192abb850aa4c92681e8b258b13aa1ef63f10d60d45e3f682975a0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.anchorSlot_edge",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f70a13963c37f7f2e14cfa0fdf972bc512b49873701cf9fb8ab56f91d58fdc3c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.freeAnchor_phase",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "c254f6e4902d27817094fd5f6fa74a97b253e76c9ed2fdf1f3fdf25dc203940c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.freeAnchor_update_phase",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "97973cc58f6eb8904f9f2e1ee23066006fea8a5b889e0180bfa4bfe5a31645a5"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.lintegral_freeAnchor_endpointVector",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f7bed04bba092801d30b3b06549c9fbc6e3d5006055320611335987f0c25235f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.originalBonds_nonempty",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "bf5c96a356a386e0db04e492c73c9caf5534e022c3fb25ed4f29ae5c5e7d244a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.atomOrder_ne_nil",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "849361c3e435f0a6d0cf82995a2c109017bdb8590e76c23ae29ef29965c9df4b"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownEndpointAnchor.get_last_of_append",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "4cae24603f0bcedcd6f610d85cbf09beedc922be39c47c350d66f3f9c2a85f9a"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n",
+          "variable (selection : Finset data.incidence.Atom)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend Boltzmann.Molecule.ActualNoDownEndpointAnchor\n"
+      },
+      "contract_sha256": "3be8c08494cfd2fa884d9aa3f5b029b6b7c40ef8c97294fdd0d7970553aed314",
+      "scratch_receipt": {
+        "source": "tmp/C1911ActualNoDownEndpointAnchor.lean",
+        "source_sha256": "b05ac225f5c251fceff4bf97dc64e419a4ed480f9b72bc9cc595e7044b545e6a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1911ActualNoDownEndpointAnchor.olean",
+          "tmp/C1911ActualNoDownEndpointAnchor.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.936,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c786-no-down-endpoint-index-elaboration/results.json",
+        "receipt_sha256": "93f171edb1c87d68011c3d8e0188a13a43af01bdb06c983475b993e4038f4d4f",
+        "log_path": "tmp/c786-no-down-endpoint-index-elaboration/C1911ActualNoDownEndpointAnchor.log"
+      }
+    },
+    {
+      "source": "tmp/C1912ActualNoDownRegularCutParameters.lean",
+      "target": "Boltzmann/Molecule/ActualNoDownRegularCutParameters.lean",
+      "source_sha256": "dd29d5818c2eb4188509a2548bd5099f60e68e5c9ff98e76fd79fd20f712fd22",
+      "sha256": "60958ec3485ec6cc7d86ea07e6c5c90786e330721323aa03064fe8089dcc6a4a",
+      "lines": 208,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualNoDownRegularCutParameters.updatedFixedParameters",
+            "Boltzmann.Molecule.ActualNoDownRegularCutParameters.measurable_updatedFixedParameters",
+            "Boltzmann.Molecule.ActualNoDownRegularCutParameters.updatedFixedParameters_original",
+            "Boltzmann.Molecule.ActualNoDownRegularCutParameters.updatedFixedParameters_new",
+            "Boltzmann.Molecule.ActualNoDownRegularCutParameters.jointReader",
+            "Boltzmann.Molecule.ActualNoDownRegularCutParameters.measurable_jointReader",
+            "Boltzmann.Molecule.ActualNoDownRegularCutParameters.lintegral_jointReader_regularEndpoint_radial"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualNoDownRegularCutParameters.freeAnchor_endpointUpdate"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownRegularCutParameters.updatedFixedParameters",
+            "kind": "def",
+            "private": false,
+            "sha256": "603029a747d642ddc3f60c5a6f2399c8a009eeca8307c4dc0df38d4b4e5e9cb0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownRegularCutParameters.measurable_updatedFixedParameters",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "7c260e72c7d72a3c9c47e1b968f16c8b63c29697d57daa6fbe1c1dbc84590fe8"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownRegularCutParameters.updatedFixedParameters_original",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "8c2a844471a59dcf27a268808906a3f54e96ea6c7aa11c10ef6ae8b25d783702"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownRegularCutParameters.updatedFixedParameters_new",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "48f3b357f4d9079a806513aabe1ccef85447e38fcb3f245f1989e07e58a52941"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownRegularCutParameters.jointReader",
+            "kind": "def",
+            "private": false,
+            "sha256": "d4fcc97895dd8ff698693bd95fc3bbe56042afc4452f0b89060a9849f330ef09"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownRegularCutParameters.measurable_jointReader",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a93db9539c08c6a8eda6a79eea4d0e1775f7180231ca85d8a9d1dbfc2d03f5d3"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownRegularCutParameters.lintegral_jointReader_regularEndpoint_radial",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "29d63f3fb19cb4f1a5cc501b69121fff89a6e5c4aeff1464297b43067d11d502"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualNoDownRegularCutParameters.freeAnchor_endpointUpdate",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "0f4d55047ca0c036f5214766ef30d743dfe10f342fd768391ca2ab78c2aac5bc"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n",
+          "variable (selection : Finset data.incidence.Atom)\n",
+          "variable (edgeClass : AffectedOriginalClass wf.linePathWellFormed selection)\n",
+          "variable (presentation : data.incidence.Definition73AtomBranchPresentation\n  (lowestAtom data wf selection edgeClass)) (d : ℕ)\n",
+          "variable (originalFixed : Definition73FixedPhaseConfiguration d data.incidence)\n",
+          "variable (source : Definition73AllEdgeRealAssociatedVariables d data.incidence)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend Boltzmann.Molecule.ActualNoDownRegularCutParameters\n"
+      },
+      "contract_sha256": "424182736bbcf9f45edfb096fa9c0fc317ae2a4340c0a3489831788555aadcb2",
+      "scratch_receipt": {
+        "source": "tmp/C1912ActualNoDownRegularCutParameters.lean",
+        "source_sha256": "dd29d5818c2eb4188509a2548bd5099f60e68e5c9ff98e76fd79fd20f712fd22",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1912ActualNoDownRegularCutParameters.olean",
+          "tmp/C1912ActualNoDownRegularCutParameters.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.683,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c786-actual-regular-cut-parameters/results.json",
+        "receipt_sha256": "d57d7b7ce1151cb47b7b9c8ba6df981133d6bd1a81702d89578769158079407a",
+        "log_path": "tmp/c786-actual-regular-cut-parameters/C1912ActualNoDownRegularCutParameters.log"
+      }
+    },
+    {
+      "source": "tmp/C1913ActualUnionResidualDiracMeasure.lean",
+      "target": "Boltzmann/Molecule/ActualUnionResidualDiracMeasure.lean",
+      "source_sha256": "477a4994910bebff16f48e0e165ef99725e0de9acedac499fb075e64bb9e8df3",
+      "sha256": "477a4994910bebff16f48e0e165ef99725e0de9acedac499fb075e64bb9e8df3",
+      "lines": 231,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.measurableEmbedding_strictReducedResidual",
+            "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.reducedDiracMeasure",
+            "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.reducedDiracMeasure_eq_dirac_of_residual",
+            "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.reducedDiracMeasure_eq_zero_of_not_mem_image",
+            "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.map_reducedDiracMeasure_decodedOutputs",
+            "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.lintegral_reducedDiracMeasure_jointTest"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.measurable_decode",
+            "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.literalResidual_zero",
+            "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.density_eq_one"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.measurableEmbedding_strictReducedResidual",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "acbb000a713aec83cf1a2ac4648d42b94493ea06d497f446efac3b4274b1fee3"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.reducedDiracMeasure",
+            "kind": "def",
+            "private": false,
+            "sha256": "88dd65a1ea0af4a024025fa67f598adc668aac8ecc09a53ec701d909202b5d51"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.reducedDiracMeasure_eq_dirac_of_residual",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "2acf806d079959775bd95b23de6795a7fff3694c16fbec59b4bffabdd9569e58"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.reducedDiracMeasure_eq_zero_of_not_mem_image",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "803451ac7c6b33798037f7a4905297f8d7feebc8a05d9ecaa6c0df5fc63a6b4a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.map_reducedDiracMeasure_decodedOutputs",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "83d8c65b6a9c21593e37297bd35ecbef029012d245e47b3e442ab1a4e29d3a14"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.lintegral_reducedDiracMeasure_jointTest",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "e328491b4aa7423835b20e1db1ee7df88a1dfa37941cb47f566c8d280ded5180"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.measurable_decode",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "61ba1748a19403534c5d2abf1525adfb3a51527a8d016131e19300142fccc515"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.literalResidual_zero",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "12565ced314cb353b2c4b72d69b0c3c283d802eb76a2286d2169098249dfb188"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.density_eq_one",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "d94da82dd740e3bc71b0cddf6f3618a053168303a1d0f04afc99e0871a40b002"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n",
+          "variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily) (first second : Finset M.Atom)\n",
+          "local notation \"U\" => UnionResidual hpath presentations first second d\n",
+          "local notation \"S\" => strictStratum schedule hpath presentations first second\n",
+          "local notation \"R\" => reducedResidual schedule hpath presentations first second\n",
+          "local notation \"D\" => decodedOutputs schedule hpath presentations first second\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualUnionResidualDiracMeasure\n"
+      },
+      "contract_sha256": "1c38e93b4de22ebbd25b456951bad4ffab33f1ace09fc27c02e87d1bcf93886d",
+      "scratch_receipt": {
+        "source": "tmp/C1913ActualUnionResidualDiracMeasure.lean",
+        "source_sha256": "477a4994910bebff16f48e0e165ef99725e0de9acedac499fb075e64bb9e8df3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1913ActualUnionResidualDiracMeasure.olean",
+          "tmp/C1913ActualUnionResidualDiracMeasure.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.943,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c786-union-residual-dirac-embedding/results.json",
+        "receipt_sha256": "8ba62d088e420fff830cd544d9856c0bf71aeb5f47a729bfb72343561dc5bd04",
+        "log_path": "tmp/c786-union-residual-dirac-embedding/C1913ActualUnionResidualDiracMeasure.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualNoDownEndpointAnchor.lowestAtom",
+    "Boltzmann.Molecule.ActualNoDownEndpointAnchor.atomOrder_eq_lowestAtom_cons",
+    "Boltzmann.Molecule.ActualNoDownEndpointAnchor.affectedAnchorBond_eq_singletonFirstIncomingBond",
+    "Boltzmann.Molecule.ActualNoDownEndpointAnchor.highestSelected_atom_eq_lowestAtom",
+    "Boltzmann.Molecule.ActualNoDownEndpointAnchor.anchorSlot",
+    "Boltzmann.Molecule.ActualNoDownEndpointAnchor.anchorSlot_edge",
+    "Boltzmann.Molecule.ActualNoDownEndpointAnchor.freeAnchor_phase",
+    "Boltzmann.Molecule.ActualNoDownEndpointAnchor.freeAnchor_update_phase",
+    "Boltzmann.Molecule.ActualNoDownEndpointAnchor.lintegral_freeAnchor_endpointVector",
+    "Boltzmann.Molecule.ActualNoDownRegularCutParameters.updatedFixedParameters",
+    "Boltzmann.Molecule.ActualNoDownRegularCutParameters.measurable_updatedFixedParameters",
+    "Boltzmann.Molecule.ActualNoDownRegularCutParameters.updatedFixedParameters_original",
+    "Boltzmann.Molecule.ActualNoDownRegularCutParameters.updatedFixedParameters_new",
+    "Boltzmann.Molecule.ActualNoDownRegularCutParameters.jointReader",
+    "Boltzmann.Molecule.ActualNoDownRegularCutParameters.measurable_jointReader",
+    "Boltzmann.Molecule.ActualNoDownRegularCutParameters.lintegral_jointReader_regularEndpoint_radial",
+    "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.measurableEmbedding_strictReducedResidual",
+    "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.reducedDiracMeasure",
+    "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.reducedDiracMeasure_eq_dirac_of_residual",
+    "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.reducedDiracMeasure_eq_zero_of_not_mem_image",
+    "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.map_reducedDiracMeasure_decodedOutputs",
+    "Boltzmann.Molecule.ActualUnionResidualDiracMeasure.lintegral_reducedDiracMeasure_jointTest"
+  ]
+}

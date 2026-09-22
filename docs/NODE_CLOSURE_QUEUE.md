@@ -27,6 +27,48 @@ this is not a fresh proof-by-proof audit of every chapter.
 
 ## Labels and evidence rules
 
+## C786: actual endpoint carriers and reduced residual measures
+
+The actual noDown lowest-singleton anchor is identified with its original
+TOP bond/slot, then with the genuine regular pinned-chain SAME-Q radial
+law and actual cut fixed-parameter reader. The independent actual union
+strict residual Dirac-comap measure, with ORIGINAL Jacobian-inverse times
+printed flux, maps to the existing original fixed-bottom residual measure.
+The SAME measurable nonnegative joint test transports, including indicators
+and infinite lower integrals. No compact weak-limit extension is assumed.
+[Exact declarations, paper inputs, residuals and calls](ACTUAL_ENDPOINT_RESIDUAL_MEASURES_C786.md).
+
+Three new modules703L/22public7private,14paths;5168imports11185edges/
+33136blueprint30984audit. Current scratch strict exits0:
+15.936s/15.683s/15.943s. Failed predecessor logs remain; unchanged passed
+siblings were not rerun. ROOT full source/paper review and bounded nonauthor
+source reviews cover the actual scopes. Exact import-only promotion preserves
+all proof/header/context bytes; each public once, private helpers excluded.
+Production2084 REAPED actual0: build51.927s/all5 actual-path strict116.218s,
+frozen tree6a3f13c265075852abfc3668262affff8472960d;
+completionc0faaad76e931a0a6d0d1e671382ac859b4e1119bf636826da57a42f591cae1c.
+ROOT receipt QA PASS; complete30984-name audit uses only standard axioms.
+Only six evidence docs change after production, including one EOF blank-line
+fix found by initial preflight. One unchanged stable-index full gate follows;
+no completed final gate or C786 commit/push is claimed here.
+
+Endpoint-completed LOCAL carrier/regular law and exact reduced Dirac image
+are proved. C785 ALREADY gives the actual two-free-cut FF/FX/X joint
+distributional composition allowed by Remark8.15, with ALL original fixed
+parameters tested jointly. An everywhere fixed-parameter classical kernel
+is NOT an added obligation for this accepted route. Next identify/use the
+positive joint realization for actual Q_M/partition lower integrals and
+complete legal-operation assembly. Existing actual Q positivity/measurability,
+finite splitting and all-O deletion are NOT reopened. P8.14/P8.18/P9.9,
+Section6 and Main parents remain partial; external ownership is unchanged.
+
+C785 COMPLETE and ACTUALLY PUSHED83b2d27c5c5d615f52cd0baa93267c9a1541a516,
+tree63574d3e165caea29d43545b3394011e86f60414. Production8582actual0:
+build70.303s/all6strict135.850s; unchangedfull99965actual0/111.986s,
+log96b1c69c4cfd7ab7d9bb40d0259a44afabaea87850784bfdcd23511bee0e8151.
+Finalizer61320actual0/safeMAINFF/ordinarysairmathpush/exactreadback.
+Four MAIN reviewer edits preserved; older pending C785 prose is historical.
+
 ## C785: actual parameterized and normalized nested profiles
 
 Actual FF/FX/X states now read their proved inherited/derived fixed tuples.
@@ -364,8 +406,8 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 |---|---|---|---|
 | P7.2 | partial | `M.proposition72NaturalCapFamilyF_fixedSizeRhoFiber_finite` and `M.LabeledMolecule.definition71Rho_le_exactFRhoBound` in [NaturalCapCountingScope](../Boltzmann/HardSphere/Proposition72NaturalCapCountingScope.lean). | [ ] Match the literal parameter hierarchy and quantitative paper count. The file's stronger uniform-counting statement is a definition, not a proof of P7.2. ROOT integration; avoid duplicating external first-five counting work. |
 | P7.5 | partial | `M.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedLIntegral_literalEquation78` and `definition73FullRegularAssociatedIntegral_literalEquation78` in [LiteralRegularAssociatedIntegral](../Boltzmann/Molecule/Definition73LiteralRegularAssociatedIntegral.lean); `M.Definition75SmallestAtomRemovalInput.allOCompletedBeforeCollisionEnabled_after_head_iff` in [HeadRemovalAllOEnabling](../Boltzmann/Molecule/Definition75HeadRemovalAllOEnabling.lean). | [ ] Supply/check the physical molecule-indicator equality on the actual paper input; the local regular-source and head-removal identities are already proved. ROOT/source integration, coordinated with P3.25's worker. |
-| P8.14 | partial | C785 `ActualNormalizedParameterizedProfileLimit.finite_and_tendsto_actualNormalizedParameterizedProfile_regularSource` supplies the actual parameterized FF/FX/X pairing with each output's OWN epsilon prefactor and both original joint common limits. `ActualNestedParameterizedStates` proves inherited/derived fixed tuples; `ActualNestedParameterizedNormalization` proves exact prefactor and signed-clock alignment. C784's independent full source/STAR laws remain proved. [Exact declarations and residuals](ACTUAL_PARAMETERIZED_PROFILE_C785.md). | [x] Actual parameter/fixed-tuple/prefactor/clock alignment for the SAME-Q common-profile distributional consumer. [ ] Finish endpoint-explicit printed-prescription/carrier correspondence and required actual test scope; no new full canonical chain reconstruction or general Delta theory is required by this local result. ROOT Section8. |
-| P8.18 | partial | C785 connects the actual nested common profiles to their inherited/derived fixed parameters, independently normalizes FF/FX/X, and retains the original finite absolute pairing and regular/nonfull limits without caller source/L1 premises. Earlier full source, deletion/readback, signed splitting and all-C chronological results remain proved. [Premises/calls](ACTUAL_PARAMETERIZED_PROFILE_C785.md). | [x] Actual nested parameter/prefactor/clock and common-profile source alignment. [ ] Endpoint-explicit prescriptions, arbitrary legal child/frontier operations, deletion/replacement/splitting and actual Q_M/partition-restricted domination, retaining atom-empty components. Local nodes do not close the entire sequence. ROOT Section8. |
+| P8.14 | partial | C785 `ActualNormalizedParameterizedProfileLimit.finite_and_tendsto_actualNormalizedParameterizedProfile_regularSource` already proves the actual two-free-cut FF/FX/X JOINT distributional composition allowed by Remark8.15, with actual parameters, independent chain/copy kernels, each prefactor and SAME arbitrary compact test including ALL fixed parameters. C786 adds actual endpoint regular parameter laws and independent reduced fixed-bottom measure/test identity. [Declarations and residuals](ACTUAL_ENDPOINT_RESIDUAL_MEASURES_C786.md). | [x] Local joint distributional composition; no added everywhere classical fixed-fiber requirement. [x] Local endpoint and reduced measure law. [ ] Identify/use the positive joint realization for actual Q_M/partition inputs and connect the needed general operator/sequence scope. ROOT Section8. |
+| P8.18 | partial | C785 local joint distributional composition and C786 SAME measurable joint-Q reduced measure identity complement the earlier full source/deletion/readback/splitting results. [Premises/calls](ACTUAL_ENDPOINT_RESIDUAL_MEASURES_C786.md). | [x] Local normalized joint composition and endpoint/fixed-bottom measure laws. [ ] Apply the positive joint realization to actual Q_M/partition domination and complete arbitrary legal child/frontier sequences, retaining atom-empty components. No everywhere fixed-fiber strengthening; existing positivity/measurability, finite splitting and all-O deletion are not reopened. ROOT Section8. |
 | P9.1 | partial | `ActualTwoComponentNativeSharpBound.exists_actual_joint_kernel_and_native_sharp_bound`; `ActualSingleFixedComponentSharpLogBound.exists_actual_joint_kernel_and_sharp_log_bound`; `ActualFourComponentSharpLogBound.exists_full_family_memLp_integrable_and_abs_associatedIntegral_le_log`; `ActualEmptyComponentOwnNormBound.exists_full_family_source_eq_ambient_and_own_norm_bound`. See [two](../Boltzmann/Estimates/ActualTwoComponentNativeSharpBound.lean), [three](../Boltzmann/Estimates/ActualSingleFixedComponentSharpLogBound.lean), [four](../Boltzmann/Estimates/ActualFourComponentSharpLogBound.lean), [empty](../Boltzmann/Estimates/ActualEmptyComponentOwnNormBound.lean). | [ ] Audit/assemble all clauses and exact application inputs. These actual component source/norm endpoints are proof-closed locally; do not reopen their geometry, carriers or source-L1 conclusions. ROOT Section 9. |
 | P9.2 | partial | `ActualSingleFixedCParameterCompositeNativeGain.exists_actual_joint_kernel_and_parameter_composite_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedNativeGain.exists_actual_joint_kernel_and_weighted_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedPairNativeGain.exists_actual_joint_kernel_and_weighted_pair_sharp_gain` and its O counterpart. Also [empty weighted](../Boltzmann/Estimates/ActualEmptyComponentWeightedOwnNormGain.lean) `exists_full_family_weighted_own_norm_gain` and [full weighted](../Boltzmann/Estimates/ActualFourComponentWeightedOwnNormGains.lean) `exists_full_family_external_and_pair_weighted_gains`. | [ ] Match the complete printed hypotheses and the inputs actually used by the cutting argument. Arbitrary fixed-reader parameters, same unselected sharp norms, legal pair exclusions and both fixed sides already have concrete consumers. ROOT Section 9. |
 | P9.3 | partial | [ActualThirtyThreeAComponentSharpGain](../Boltzmann/Estimates/ActualThirtyThreeAComponentSharpGain.lean) `exists_original_fixed_ports_sharp_gain_and_profile_pairing`; [OriginalClosedGapChronologicalProfilePairing](../Boltzmann/Estimates/OriginalClosedGapChronologicalProfilePairing.lean) `exists_positive_scale_component_chronological_closed_gap_pairing`; [RegularMarkedFortyFourSharpLogGain](../Boltzmann/Estimates/RegularMarkedFortyFourSharpLogGain.lean) `memLp_integrable_and_abs_selected_jointIntegral_le_upsilon_log`. | [ ] Audit parent scope and actual `Q_M` application. Preserve explicit seven-edge/all-C/regular-marked hypotheses where printed; do not turn common-profile pairing into every-fiber convergence or claim an unproved complementary gain. ROOT Section 9. |
@@ -394,6 +436,7 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 
 | Local node | Label | Exact evidence / boundary |
 |---|---|---|
+| Actual endpoint and independent reduced residual-Dirac law (C786) | proof-closed in stated local scopes; three current scratch and production build/all5 strict0; final full gate follows | `ActualNoDownRegularCutParameters.lintegral_jointReader_regularEndpoint_radial` retains actual original pivot/slot/fixed parameters under SAME Q. `ActualUnionResidualDiracMeasure.map_reducedDiracMeasure_decodedOutputs` and `lintegral_reducedDiracMeasure_jointTest` prove positive measure/test transport, including zero fibers and indicators. Every-fixed-END classical kernels are not claimed or required by the accepted joint-distribution route. [Declarations/premises/calls](ACTUAL_ENDPOINT_RESIDUAL_MEASURES_C786.md). |
 | Actual parameterized and independently normalized nested profiles (C785) | proof-closed in the stated common-profile distributional scope; four current scratch sources and production build/all6 strict checks actual0; final full gate follows | `ActualNormalizedParameterizedProfileLimit.finite_and_tendsto_actualNormalizedParameterizedProfile_regularSource` proves finite ordered absolute pairing and both original normalized joint limits at actual FF/FX/X parameters. Fixed inheritance, derived anchors, each OWN epsilon factor and signed-clock alignment are proved internally; physical tests/whole legal sequences remain separate. [Declarations/premises/calls](ACTUAL_PARAMETERIZED_PROFILE_C785.md). |
 | Actual independent full nested kernels and ordered profile pairing (C784) | proof-closed in the stated distributional compact-test scope; production/all10 strict and unchanged full gate actual0; pushed 48dba524 | `ActualFullKernelProfileLimit.finite_and_tendsto_actualFullKernelProfile_regularSource` pairs the literal inherited three-output profiles with independent actual full FF/FX/X laws, proves absolute finiteness internally and both original regular/nonfull limits. Actual STAR readback, whole-parent fibers and ALL fixed/clocks are retained; required physical-Q/legal-operation consumers remain separate. [Premises/calls](ACTUAL_FULL_KERNEL_PAIRING_C784.md). |
 | Actual nested whole-root source and original three-profile limit (C783) | proof-closed in the stated two scopes; production build/all19strict actual0, final gate pending in this snapshot | `ActualNestedRootSource.lintegral_originalUnion_actualNestedOutputStars` proves the SAME measurable joint Q integral on the actual FF/FX/X root coordinates with the whole dependent fixed fiber. `OriginalNestedProfileSourceLimit.integrable_and_tendsto_originalNestedProfile_regularSource` proves positive-scale joint L1/common regular and nonfull limits of the literal three profiles on the original source. [Declarations/premises/calls](ACTUAL_NESTED_ROOT_SOURCE_C783.md). These are not yet an identification with the independent full FX bond kernel or the complete physical operator. |

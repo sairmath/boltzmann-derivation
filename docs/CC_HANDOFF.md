@@ -1,5 +1,47 @@
 # CC handoff: Boltzmann formalization
 
+## C786: actual endpoint carriers and reduced residual measures
+
+The actual noDown lowest-singleton anchor is identified with its original
+TOP bond/slot, then with the genuine regular pinned-chain SAME-Q radial
+law and actual cut fixed-parameter reader. The independent actual union
+strict residual Dirac-comap measure, with ORIGINAL Jacobian-inverse times
+printed flux, maps to the existing original fixed-bottom residual measure.
+The SAME measurable nonnegative joint test transports, including indicators
+and infinite lower integrals. No compact weak-limit extension is assumed.
+[Exact declarations, paper inputs, residuals and calls](ACTUAL_ENDPOINT_RESIDUAL_MEASURES_C786.md).
+
+Three new modules703L/22public7private,14paths;5168imports11185edges/
+33136blueprint30984audit. Current scratch strict exits0:
+15.936s/15.683s/15.943s. Failed predecessor logs remain; unchanged passed
+siblings were not rerun. ROOT full source/paper review and bounded nonauthor
+source reviews cover the actual scopes. Exact import-only promotion preserves
+all proof/header/context bytes; each public once, private helpers excluded.
+Production2084 REAPED actual0: build51.927s/all5 actual-path strict116.218s,
+frozen tree6a3f13c265075852abfc3668262affff8472960d;
+completionc0faaad76e931a0a6d0d1e671382ac859b4e1119bf636826da57a42f591cae1c.
+ROOT receipt QA PASS; complete30984-name audit uses only standard axioms.
+Only six evidence docs change after production, including one EOF blank-line
+fix found by initial preflight. One unchanged stable-index full gate follows;
+no completed final gate or C786 commit/push is claimed here.
+
+Endpoint-completed LOCAL carrier/regular law and exact reduced Dirac image
+are proved. C785 ALREADY gives the actual two-free-cut FF/FX/X joint
+distributional composition allowed by Remark8.15, with ALL original fixed
+parameters tested jointly. An everywhere fixed-parameter classical kernel
+is NOT an added obligation for this accepted route. Next identify/use the
+positive joint realization for actual Q_M/partition lower integrals and
+complete legal-operation assembly. Existing actual Q positivity/measurability,
+finite splitting and all-O deletion are NOT reopened. P8.14/P8.18/P9.9,
+Section6 and Main parents remain partial; external ownership is unchanged.
+
+C785 COMPLETE and ACTUALLY PUSHED83b2d27c5c5d615f52cd0baa93267c9a1541a516,
+tree63574d3e165caea29d43545b3394011e86f60414. Production8582actual0:
+build70.303s/all6strict135.850s; unchangedfull99965actual0/111.986s,
+log96b1c69c4cfd7ab7d9bb40d0259a44afabaea87850784bfdcd23511bee0e8151.
+Finalizer61320actual0/safeMAINFF/ordinarysairmathpush/exactreadback.
+Four MAIN reviewer edits preserved; older pending C785 prose is historical.
+
 ## C785: actual parameterized and normalized nested profiles
 
 Actual FF/FX/X states now read their proved inherited/derived fixed tuples.

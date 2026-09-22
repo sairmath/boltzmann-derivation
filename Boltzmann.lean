@@ -2684,6 +2684,8 @@ import Boltzmann.Molecule.ActualNestedUntouchedVolume
 import Boltzmann.Molecule.ActualNewChildClass
 import Boltzmann.Molecule.ActualNewChildSource
 import Boltzmann.Molecule.ActualNoBondCycleExtraction
+import Boltzmann.Molecule.ActualNoDownEndpointAnchor
+import Boltzmann.Molecule.ActualNoDownRegularCutParameters
 import Boltzmann.Molecule.ActualNormalizedParameterizedProfileLimit
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
 import Boltzmann.Molecule.ActualODeletionPrefix
@@ -2762,6 +2764,7 @@ import Boltzmann.Molecule.ActualUnionFirstSourceSplit
 import Boltzmann.Molecule.ActualUnionLocalResidualTransport
 import Boltzmann.Molecule.ActualUnionPrintedFluxTransport
 import Boltzmann.Molecule.ActualUnionProductProfile
+import Boltzmann.Molecule.ActualUnionResidualDiracMeasure
 import Boltzmann.Molecule.ActualUnionResidualImage
 import Boltzmann.Molecule.ActualUnionResidualRows
 import Boltzmann.Molecule.ActualUnionResidualTransport
