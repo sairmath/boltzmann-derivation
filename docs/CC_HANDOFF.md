@@ -1,5 +1,55 @@
 # CC handoff: Boltzmann formalization
 
+## C764: Actual cluster feedback with one whole-clock and velocity prefactor
+
+Direct locked-paper Proposition9.8, printed92--94, equations(9.96)--(9.108).
+Construct C-only feedback deletion from the original cluster ranks, with
+both total and per-cluster deletion budgets. The actual split-line output
+has proved well-formedness and no bond cycle. It keeps all original labels
+and empty components; original ordered velocities and the retained product
+are read back exactly. The original auxiliary cluster-forest premise remains.
+
+The literal 4/3 forest estimate, original cluster-energy accounting and
+coefficient-one new-boundary comparison now use the SAME constructed forest
+partition. One B>=1, chosen before velocities, cutoff, L, K and omitted clocks,
+bounds the original velocity product with its explicit deleted-atom cutoff
+factor, and the WHOLE original projected clock domain. Removed clocks are
+restored by the actual box/projection inequality,
+not independence. The bound retains (c*tau)^N L^((K+1)*|omitted|), real K,
+original omitted cardinalities, N<=L^K and tau^-1<=L.
+
+Actual cross-layer bonds have exactly two incident endpoint copies, one
+on each side. Original energy gives coefficient-one threshold frontiers
+and a derived layer-summed Gaussian bound with explicit constants. These
+are genuine constructions and inequalities, not supplied target laws.
+The full multilayer P9.8 assembly, P9.9, physical singular-source identities
+and Section6 are NOT claimed. Sections1--5/newBFK/Sections12--15/Fable remain
+externally owned; no external citation is used to conceal an internal gap.
+
+Twenty-three modules4973L/57public49private;33paths;4975imports10778edges;
+32263blueprint30111audit. All23 final scratch sources passed strict trust0,
+warningsAsError and autoImplicitfalse checks. Successful unchanged-hash rows
+were reused; failed attempts are retained and not called successful batches.
+C764 production98721 completed with actual exit0: build212.414s;
+all25 actual-path trust0/warningsAsError/autoImplicitfalse checks429.166s.
+ROOT receipt5f2d60 PASS: current sources/compiler,30111 unique audited public
+declarations and only standard Lean axioms. Strict-results SHA256
+3b9b09eac04d6194523511000de185ffd86b26f4dfe5946dc3bb5a9062cc2203;
+production tree3480ca383cb227af940cbd29a19bbd2403781cab.
+Only these five evidence documents changed afterward, including removal
+of the batch document's extra EOF blank found by the staging check.
+One unchanged full verification is next; no C764 full result/commit/push yet.
+
+C763 ACTUALLY pushed f8950f436faddaae4bfc3c39ea5dccf3254c53f7,
+tree8a61e227fc7bdd835b02bffff68e0fa48ceb0c02. Production18999 actual0,
+build153.526s/all19strict292.270s; unchangedfull10269 actual0/118.880s,
+logbcf636cba073f35139fab1c7bd869d8e91fd370ed912b59e227673fd2727a0f6.
+Finalizer53186 actual0: safeMAINFF/ordinarypush/exactreadback. This supersedes
+the historical pending-full text below. No completed gate is rerun.
+Next: exact actual-layer input/presentation transport, inherited/crossing
+boundary accounting, original crossing counts and whole multilayer clocks.
+[C764 proof map and frozen evidence](ACTUAL_CLUSTER_FEEDBACK_C764.md).
+
 ## C763: One actual forest prefactor for velocities and projected clocks
 
 The direct locked-paper Figure17 construction and equations(9.96)--(9.97)
