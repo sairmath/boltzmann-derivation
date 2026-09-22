@@ -2666,6 +2666,7 @@ import Boltzmann.Molecule.ActualMixedOSimplePairChart
 import Boltzmann.Molecule.ActualMixedOTargetKernel
 import Boltzmann.Molecule.ActualMixedSingleComponentPresentation
 import Boltzmann.Molecule.ActualNativeComplementProfileLimit
+import Boltzmann.Molecule.ActualNativePointwiseConsumed
 import Boltzmann.Molecule.ActualNativeUnionProfileLimit
 import Boltzmann.Molecule.ActualNestedConsumedMask
 import Boltzmann.Molecule.ActualNestedFullBondKernel
@@ -2709,6 +2710,8 @@ import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
 import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
 import Boltzmann.Molecule.ActualOpenGapTerminalWord
 import Boltzmann.Molecule.ActualOpenGapWordRelabeling
+import Boltzmann.Molecule.ActualOrderedDistributionRealization
+import Boltzmann.Molecule.ActualOrderedLiteralIntegral
 import Boltzmann.Molecule.ActualOriginalAncestorClockBounds
 import Boltzmann.Molecule.ActualOriginalProjectedClockBound
 import Boltzmann.Molecule.ActualOriginalRootClockVolume

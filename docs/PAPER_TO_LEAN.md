@@ -1,5 +1,51 @@
 # Paper-to-Lean crosswalk
 
+## C787: actual ordered positive distribution and literal input
+
+The literal independently ordered FF/FX/X profile common limit now constructs
+a positive linear functional and its Riesz measure. Equality to the original
+normalized nonfull joint source is PROVED, not used as its definition or an
+assumed source certificate. Hence SAME nonnegative tests and measurable event
+restrictions are legitimate without demanding mollifier convergence for rough
+indicators or an everywhere fixed-END classical kernel.
+[Declarations, paper inputs, residuals and calls](ACTUAL_ORDERED_DISTRIBUTION_C787.md).
+
+For the original full root, the actual history-source projection is proved
+and consumed by the literal (7.8) Q_M, SAME Q_M 1_P, and existing measurable
+finite support splitting. Original minus shift, signed time domain, labels,
+links, bottom/fixed ends and the SINGLE original normalization remain.
+Native bond/consumed-mask alignment is separately pointwise, not transferred
+from ambient AE to a singular source. No L1 or physical acceptance is assumed.
+
+Three modules697L/22public9private;14paths;5171imports11191edges/
+33158blueprint31006audit. Current scratch strict exits0:
+14.022s/18.415s/16.698s with trust0/warningsAsError/autoImplicitfalse.
+ROOT fullread and all three bounded nonauthor semantic reviews PASS.
+Only exact import transport is used; headers/context/proofs are unchanged.
+Failed elaboration logs remain; passed current siblings are not rerun.
+Production59074 REAPED actual0: build60.933s/all5 actual-path strict120.747s,
+frozen treec88b47c0997663eda563a25ab1c9b5aa4c2f97a0;
+completione5488fa8f8d63416e42e711ffa5a4d3aea917fc7b4215dafb8b5e27e05ed6be1.
+ROOT receipt QA PASS: current hashes/compiler/flags and all31006 audit names,
+only standard axioms. Independent staged QA PASS. Only six evidence documents
+change after production; one unchanged stable-index full verification follows.
+No C787 completed final gate, commit or push is claimed by this snapshot.
+
+P8.14/P8.18 now have the local positive distribution realization and actual
+Q_M/partition consumer. Next is the mixed-C/O whole joint source refinement
+through BOTH actual child branches, then complete legal-operation assembly.
+Reuse existing complete terminal components (including atom-empty edges),
+ordered/flat executors, finite splitting and all-O deletion; do not reopen
+them or require every-fixed classical disintegration. Parent P8.14/P8.18,
+P9.9, Section6 and Theorem1 remain partial. External ownership is unchanged.
+
+C786 COMPLETE and ACTUALLY PUSHED45d908fa8f4da07578b20206703f12f324ae2e53,
+tree03e33986d745eb4885d06e3ba87632ee246492ec. Production2084actual0:
+build51.927s/all5strict116.218s; unchangedfull22407actual0/112.909s,
+log10828c48b3dc005f565a4174b3a77eab560394b0be351138c04ea52fb2e9fbdf.
+Finalizer82321actual0/safeMAINFF/ordinarysairmathpush/exactreadback.
+Four MAIN reviewer edits preserved. Older pending C786 prose is historical.
+
 ## C786: actual endpoint carriers and reduced residual measures
 
 The actual noDown lowest-singleton anchor is identified with its original
