@@ -1,0 +1,345 @@
+{
+  "base": "438140b6ddd8d93a8bd1d4cbb7a1256c3139fbfd",
+  "branch": "proof/actual-partial-deletion-route-c773",
+  "base_finalization": "tmp/c772-finalization.json",
+  "base_finalization_sha256": "89a7497fe4fa93b032068a42f2f36964cec6b0ef667ba09e140fbfb6ddecb47d",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "inventory": {
+    "modules": 4,
+    "lines": 428,
+    "publics": 13,
+    "privates": 2,
+    "intended_paths": 15,
+    "strict_checks": 6,
+    "imports": 5061,
+    "internal_edges": 10968,
+    "blueprint": 32475,
+    "audit": 30323
+  },
+  "sources": [
+    {
+      "source": "tmp/C1803ODeletionOverlapPhaseDescent.lean",
+      "target": "Boltzmann/Molecule/ODeletionOverlapPhaseDescent.lean",
+      "source_sha256": "84d8c9770dac37adfa1e842d0888c93361168984fc7bc12d063df0eb917460b2",
+      "sha256": "30ca497f50d96aa5e1b13b59c2a35630ba24aeef70492a44588c35d60d97f8d3",
+      "lines": 99,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ODeletion.upperRepresentativePhaseTransport_apply_edgeMap_of_overlapCopies"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ODeletion.serialAt_of_overlap_presentation_pair",
+            "Boltzmann.Molecule.ODeletion.edgePhase_eq_of_overlapCopies_serialAt"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ODeletion.upperRepresentativePhaseTransport_apply_edgeMap_of_overlapCopies",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f8101a48ac0dd859560481ef16564161192912d3111158ffb72f1128cd4ca0b7"
+          },
+          {
+            "name": "Boltzmann.Molecule.ODeletion.serialAt_of_overlap_presentation_pair",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "059cc32cfae2db5db73e712508971568afe42f01e8ba5176a03cee640e556146"
+          },
+          {
+            "name": "Boltzmann.Molecule.ODeletion.edgePhase_eq_of_overlapCopies_serialAt",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "0a6f2dab163ca8f7f2f230e2add0348f0cea9f603529a0e94d6e2f1995c93053"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ODeletion\n"
+      },
+      "contract_sha256": "8272b090cb014250c9828889f9ce03356e6ad1e612cae8ff73c8583d90baa76c",
+      "scratch_receipt": {
+        "source": "tmp/C1803ODeletionOverlapPhaseDescent.lean",
+        "source_sha256": "84d8c9770dac37adfa1e842d0888c93361168984fc7bc12d063df0eb917460b2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1803ODeletionOverlapPhaseDescent.olean",
+          "tmp/C1803ODeletionOverlapPhaseDescent.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.827,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c773-partial-deletion-route-first/results.json",
+        "receipt_sha256": "13e6db4e1571820ae070880bc1e7be5cb00c264e905c81efa42c9a92ee45862d",
+        "log_path": "tmp/c773-partial-deletion-route-first/C1803ODeletionOverlapPhaseDescent.log"
+      }
+    },
+    {
+      "source": "tmp/C1804ODeletionOverlapCopies.lean",
+      "target": "Boltzmann/Molecule/ODeletionOverlapCopies.lean",
+      "source_sha256": "31282df90c20eed0c5c4fa23d7614bfe1e8192a80a9a40b24b7cf9210dd19f64",
+      "sha256": "980895d5bca8d7df33d3368b3cb9ae64f10246d6b0af1cbb68435c2c475f50b5",
+      "lines": 95,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ODeletion.overlapCopies_of_presentation",
+            "Boltzmann.Molecule.ODeletion.all_overlapCopies_upperRepresentativePhaseTransport"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ODeletion.overlapCopies_of_presentation",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "7352d67a582b8b78a6fda09d77f67a7155379758d7eaac42d1711059e578e123"
+          },
+          {
+            "name": "Boltzmann.Molecule.ODeletion.all_overlapCopies_upperRepresentativePhaseTransport",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "37a81870150c78223c2f20a2f5bfd8d5b2948c62ad33a4e8dfc99da2a8dd7c4c"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ODeletion\n"
+      },
+      "contract_sha256": "cb302c112ff87980e12e2d5f99f25374e5a9881a668c6a039fcda20ad7c3decf",
+      "scratch_receipt": {
+        "source": "tmp/C1804ODeletionOverlapCopies.lean",
+        "source_sha256": "31282df90c20eed0c5c4fa23d7614bfe1e8192a80a9a40b24b7cf9210dd19f64",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1804ODeletionOverlapCopies.olean",
+          "tmp/C1804ODeletionOverlapCopies.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.85,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c773-partial-deletion-route-first/results.json",
+        "receipt_sha256": "13e6db4e1571820ae070880bc1e7be5cb00c264e905c81efa42c9a92ee45862d",
+        "log_path": "tmp/c773-partial-deletion-route-first/C1804ODeletionOverlapCopies.log"
+      }
+    },
+    {
+      "source": "tmp/C1805ActualODeletionPrefix.lean",
+      "target": "Boltzmann/Molecule/ActualODeletionPrefix.lean",
+      "source_sha256": "1fd623751e8a0a9916a1d38594ba05410820be6792f4c576366bcd6c0e8266c3",
+      "sha256": "ed0f159397b45d0d4a9fb86a85c576305aa0db83690fa3e5f38f46290b0bc189",
+      "lines": 133,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ODeletionPrefix",
+            "Boltzmann.Molecule.ODeletionPrefix.source_wellFormed",
+            "Boltzmann.Molecule.ODeletionPrefix.target_wellFormed",
+            "Boltzmann.Molecule.ODeletionPrefix.stateTransport",
+            "Boltzmann.Molecule.ODeletionPrefix.edgeMap",
+            "Boltzmann.Molecule.ODeletionPrefix.edgeMap_surjective",
+            "Boltzmann.Molecule.ODeletionPrefix.measurable_stateTransport",
+            "Boltzmann.Molecule.ODeletionPrefix.all_overlapCopies_stateTransport",
+            "Boltzmann.Molecule.ODeletionPrefix.stateTransport_phase_edgeMap"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ODeletionPrefix",
+            "kind": "inductive",
+            "private": false,
+            "sha256": "de52fb2b0ccf1d7bcbd3edd9e29f8615fe4b395d8be8e63cc976d54cfccb33d3"
+          },
+          {
+            "name": "Boltzmann.Molecule.ODeletionPrefix.source_wellFormed",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d12620a63e21cd97a8ec30e1b0d3e1393a9042ad106718b6096782b279afd148"
+          },
+          {
+            "name": "Boltzmann.Molecule.ODeletionPrefix.target_wellFormed",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "2ec7191aee20955648bbc2b8da9a8c83dbf481bb5d73918b8193a4ec2f41fd5f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ODeletionPrefix.stateTransport",
+            "kind": "def",
+            "private": false,
+            "sha256": "6f2ec3fb5863e3f33f5c63ff753be8f32d160dce2bd4c7078e8b79a1018da5a0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ODeletionPrefix.edgeMap",
+            "kind": "def",
+            "private": false,
+            "sha256": "39ab7b57930d2304a6e708d331aba9fa484c73290be158904b6be46b085b2e1c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ODeletionPrefix.edgeMap_surjective",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "3abc64f38da700baa33e62103f7d93684cbfb56f03686198f1620551fa4c5e89"
+          },
+          {
+            "name": "Boltzmann.Molecule.ODeletionPrefix.measurable_stateTransport",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "bb7ce4817214043823e8d5243a298ccb07052002b0e395c74307e445dd6afe7e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ODeletionPrefix.all_overlapCopies_stateTransport",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "2051a803cde8be4d967e1d4f53f88b650074b16641c736821569e2faf633772b"
+          },
+          {
+            "name": "Boltzmann.Molecule.ODeletionPrefix.stateTransport_phase_edgeMap",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "79e3302b42ef572df980a317c01df4d720318cb490e3006375c68142a4b8f533"
+          }
+        ],
+        "context": [
+          "variable {source target : MoleculeData} {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend ODeletionPrefix\n\nend\n\nend Boltzmann.Molecule\n"
+      },
+      "contract_sha256": "54198159eaa9f7f2f9062bfd7e410e8091d4ff93e1306088d6f342bdcebc0d4b",
+      "scratch_receipt": {
+        "source": "tmp/C1805ActualODeletionPrefix.lean",
+        "source_sha256": "1fd623751e8a0a9916a1d38594ba05410820be6792f4c576366bcd6c0e8266c3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1805ActualODeletionPrefix.olean",
+          "tmp/C1805ActualODeletionPrefix.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.272,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c773-partial-deletion-route-first/results.json",
+        "receipt_sha256": "13e6db4e1571820ae070880bc1e7be5cb00c264e905c81efa42c9a92ee45862d",
+        "log_path": "tmp/c773-partial-deletion-route-first/C1805ActualODeletionPrefix.log"
+      }
+    },
+    {
+      "source": "tmp/C1806ActualVectorDeletionCutReadback.lean",
+      "target": "Boltzmann/Molecule/ActualVectorDeletionCutReadback.lean",
+      "source_sha256": "e0fc6813481b75d30fe2876611b24e32f16ece67503c8ce22abbef270a0c7374",
+      "sha256": "02d1b221214346208b799120e3615e4747e0e83928f81f28d6f5e2d3294fefdb",
+      "lines": 101,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualVectorDeletionCutReadback.ae_vectorJointSource_prefix_and_terminal_readback"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualVectorDeletionCutReadback.ae_vectorJointSource_prefix_and_terminal_readback",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "e8320f50e4d9002ab775103fbe12b6dcd6b7831352a7fea1d9d0fdeb0ce9a49a"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualVectorDeletionCutReadback\n"
+      },
+      "contract_sha256": "9ae17603d5a7b41ca1ccd4a0819b418854cc2d1504a7a9837fb60f77ef0ebdf3",
+      "scratch_receipt": {
+        "source": "tmp/C1806ActualVectorDeletionCutReadback.lean",
+        "source_sha256": "e0fc6813481b75d30fe2876611b24e32f16ece67503c8ce22abbef270a0c7374",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1806ActualVectorDeletionCutReadback.olean",
+          "tmp/C1806ActualVectorDeletionCutReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.827,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c773-prefix-readback-split-origin/results.json",
+        "receipt_sha256": "25e4db2c9eb35eb3906556ddedcd9bbcac1f34650a91255426bc3ea7e25a6ebd",
+        "log_path": "tmp/c773-prefix-readback-split-origin/C1806ActualVectorDeletionCutReadback.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ODeletion.upperRepresentativePhaseTransport_apply_edgeMap_of_overlapCopies",
+    "Boltzmann.Molecule.ODeletion.overlapCopies_of_presentation",
+    "Boltzmann.Molecule.ODeletion.all_overlapCopies_upperRepresentativePhaseTransport",
+    "Boltzmann.Molecule.ODeletionPrefix",
+    "Boltzmann.Molecule.ODeletionPrefix.source_wellFormed",
+    "Boltzmann.Molecule.ODeletionPrefix.target_wellFormed",
+    "Boltzmann.Molecule.ODeletionPrefix.stateTransport",
+    "Boltzmann.Molecule.ODeletionPrefix.edgeMap",
+    "Boltzmann.Molecule.ODeletionPrefix.edgeMap_surjective",
+    "Boltzmann.Molecule.ODeletionPrefix.measurable_stateTransport",
+    "Boltzmann.Molecule.ODeletionPrefix.all_overlapCopies_stateTransport",
+    "Boltzmann.Molecule.ODeletionPrefix.stateTransport_phase_edgeMap",
+    "Boltzmann.Molecule.ActualVectorDeletionCutReadback.ae_vectorJointSource_prefix_and_terminal_readback"
+  ]
+}

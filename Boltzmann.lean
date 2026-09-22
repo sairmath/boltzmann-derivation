@@ -2637,6 +2637,7 @@ import Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing
 import Boltzmann.Molecule.ActualMixedSingleComponentPresentation
 import Boltzmann.Molecule.ActualNoBondCycleExtraction
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
+import Boltzmann.Molecule.ActualODeletionPrefix
 import Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing
 import Boltzmann.Molecule.ActualOneAtomMixedFixedNormalization
 import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
@@ -2698,6 +2699,7 @@ import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
 import Boltzmann.Molecule.ActualVectorCutRoute
+import Boltzmann.Molecule.ActualVectorDeletionCutReadback
 import Boltzmann.Molecule.ActualVectorJointCutReadback
 import Boltzmann.Molecule.AllLineAtomPrefixAssembledMotion
 import Boltzmann.Molecule.AllLineAtomPrefixBondOrientation
@@ -4821,6 +4823,8 @@ import Boltzmann.Molecule.ODeletionInsideRestrictionCarriers
 import Boltzmann.Molecule.ODeletionIsoNormalization
 import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
 import Boltzmann.Molecule.ODeletionOutsideComponentRestrictionIso
+import Boltzmann.Molecule.ODeletionOverlapCopies
+import Boltzmann.Molecule.ODeletionOverlapPhaseDescent
 import Boltzmann.Molecule.ODeletionOverlappingPeakConfluence
 import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
 import Boltzmann.Molecule.ODeletionRawIncidenceConstruction

@@ -1,5 +1,42 @@
 # Paper-to-Lean crosswalk
 
+## C773: actual partial deletion prefixes feed the same cut route
+
+Original O-copy equations now descend every actual replacement-edge fiber
+and remain true for arbitrary genuine retained presentations. The literal
+finite ODeletionPrefix may stop with O atoms remaining. Its actual state
+and edge maps are composed, measurable/surjective, and recover EVERY
+original phase including replacement lower edges and isolated empty ends.
+
+On ONE original C772 vector joint-source AE set, the whole prefix preserves
+target copies and all original edge readers, and every subsequent actual
+cut-tree free-origin/created-anchor reader is correct. This derives an
+application of the prefix, not closure from merely adding its data type.
+No regular-contact or supplied target compatibility premise is introduced.
+[Declarations, premises, residuals and calls](ACTUAL_PARTIAL_DELETION_ROUTE_C773.md).
+
+P9.9/P8.18 remain partial. A general legacy operation branch still needs an
+exact O-simple-pair endpoint convention comparison and retention of its
+atom-empty components. Actual cut construction, regular-source deletion
+domination, complete-deletion Q_M transport and signed splitting already
+exist. Full physical Q/native fixed-fiber composition is not inferred.
+This representation boundary is not a paper refutation.
+
+Four modules428L/13public2private;15paths5061imports10968internaledges,
+32475blueprint30323audit. All four current scratch hashes strict0;
+ROOT full source/paper review. Production12882 actual0/build77.621s/
+all6 actual-path strict125.456s; ROOT receipt review PASS with30323 unique
+standard-axiom entries. One unchanged full gate next; no C773 push claimed.
+Successful siblings reused; final C1806 dependent match was split into its
+two exact origin cases without changing its statement.
+
+C772 COMPLETE/PUSHED438140b6ddd8d93a8bd1d4cbb7a1256c3139fbfd,
+treed7ce3cad1f82adff9c16cd7f5ec8daaf79327d23: production96922 actual0,
+build91.167s/all8strict171.850s; unchangedfull40864 actual0/114.820s;
+finalizer97422 actual0 safe MAIN FF/ordinary push/exact readback.
+This supersedes historical pending-C772 prose. Four MAIN reviewer edits
+and external first-five/newBFK/Sections12--15/Fable ownership are preserved.
+
 ## C772: the actual finite vector source supplies its own O copies
 
 The local Definition7.3 vector kernel is proved to be the exact pushforward
