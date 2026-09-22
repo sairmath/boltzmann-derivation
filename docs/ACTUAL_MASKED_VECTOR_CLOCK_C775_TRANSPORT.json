@@ -1,0 +1,444 @@
+{
+  "base": "034a279abca9489d4e7c64118eabc2fed8e987a2",
+  "branch": "proof/actual-masked-vector-clock-c775",
+  "base_finalization": "tmp/c774-finalization.json",
+  "base_finalization_sha256": "b3bb828fbdc4b9659be1d350a977001c329e0c4b9bccb3649fda0ae8931f86a4",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "inventory": {
+    "modules": 5,
+    "lines": 739,
+    "publics": 16,
+    "privates": 2,
+    "intended_paths": 16,
+    "strict_checks": 7,
+    "imports": 5073,
+    "internal_edges": 10992,
+    "blueprint": 32526,
+    "audit": 30374
+  },
+  "sources": [
+    {
+      "source": "tmp/C1814ActualVectorSourceProfileFactors.lean",
+      "target": "Boltzmann/Molecule/ActualVectorSourceProfileFactors.lean",
+      "source_sha256": "7f8c80cde1cc752e1dd0e9abac72402985107480c593643e5ddfe66ac946ea74",
+      "sha256": "fdc8555634ce7dfb0fd96675e9a9f2a461d0404c7d8f1eae8d0bc835035e64e2",
+      "lines": 127,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualVectorSourceProfileFactors.ae_originalWholeProfile",
+            "Boltzmann.Molecule.ActualVectorSourceProfileFactors.ae_originalOutputProfile"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualVectorSourceProfileFactors.ae_originalWholeProfile",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "c78b35bb856a149c7d99c430ca4ffd4cd63850655a0896de8d7981bd67906b9c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualVectorSourceProfileFactors.ae_originalOutputProfile",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b83c0e8186f9a11f9ef1f81e3ed81920a3676d98556db83dbeaf5e63e5336978"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wellFormed : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wellFormed.linePathWellFormed\n",
+          "local notation \"ha\" => wellFormed.parentAcyclic\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualVectorSourceProfileFactors\n"
+      },
+      "contract_sha256": "7a348c9add523a36a3b3838a6dd95a816510101786b3581ef02ee3800b872397",
+      "scratch_receipt": {
+        "source": "tmp/C1814ActualVectorSourceProfileFactors.lean",
+        "source_sha256": "7f8c80cde1cc752e1dd0e9abac72402985107480c593643e5ddfe66ac946ea74",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1814ActualVectorSourceProfileFactors.olean",
+          "tmp/C1814ActualVectorSourceProfileFactors.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.634,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c775-anchored-factor-namespace-retry/results.json",
+        "receipt_sha256": "3c5fbb40dc6d858e0f73dc436199c6df9208111a12b4781fab0d26365d698589",
+        "log_path": "tmp/c775-anchored-factor-namespace-retry/C1814ActualVectorSourceProfileFactors.log"
+      }
+    },
+    {
+      "source": "tmp/C1815ActualVectorClockGluing.lean",
+      "target": "Boltzmann/Molecule/ActualVectorClockGluing.lean",
+      "source_sha256": "e66cfc780ab6ff1c3b1781f783cb9355c348d43e6e368fe90565bb14fdd10aa8",
+      "sha256": "8ddfc8ed1a8194496cd1c38eeecc87a9c3a57f1b834e080df1cb7258f7584299",
+      "lines": 177,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualVectorClockGluing.lintegral_originalVectorClock_actualSplit"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockGluing.lintegral_originalVectorClock_actualSplit",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1449996317e8454678df70e55e3044598cd4957971c653f8537a0543ad31224e"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wellFormed : data.WellFormed)\n  (selection : Finset data.incidence.Atom) (d : ℕ)\n",
+          "local notation \"hp\" => wellFormed.linePathWellFormed\n",
+          "local notation \"ha\" => wellFormed.parentAcyclic\n",
+          "local notation \"B\" => OriginalVectorPhaseBlocks hp selection d\n",
+          "local notation \"BF\" => VectorPhaseBlocksOnSide data wellFormed selection d true\n",
+          "local notation \"BX\" => VectorPhaseBlocksOnSide data wellFormed selection d false\n",
+          "local notation \"UX\" => UntouchedOnSide data wellFormed selection false → PhasePoint d\n",
+          "local notation \"T\" => Definition73RealAtomTimes data.incidence\n",
+          "local notation \"TF\" => Definition73RealAtomTimes\n  (MoleculeData.incidence (generalCutOutputData data wellFormed selection true))\n",
+          "local notation \"TX\" => Definition73RealAtomTimes\n  (MoleculeData.incidence (generalCutOutputData data wellFormed selection false))\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualVectorClockGluing\n"
+      },
+      "contract_sha256": "0d6fdb40aa0f71c5ce22026bff8690667ad382b3d75b5f8979967b4ac20d7dde",
+      "scratch_receipt": {
+        "source": "tmp/C1815ActualVectorClockGluing.lean",
+        "source_sha256": "e66cfc780ab6ff1c3b1781f783cb9355c348d43e6e368fe90565bb14fdd10aa8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1815ActualVectorClockGluing.olean",
+          "tmp/C1815ActualVectorClockGluing.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.197,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c775-vector-clock-readers-retry/results.json",
+        "receipt_sha256": "58f82120b33da3c9083383aa23c7cdfb94135d18c593beddc2cf6c70a4aa454b",
+        "log_path": "tmp/c775-vector-clock-readers-retry/C1815ActualVectorClockGluing.log"
+      }
+    },
+    {
+      "source": "tmp/C1816ActualMaskedVectorClockIntegral.lean",
+      "target": "Boltzmann/Molecule/ActualMaskedVectorClockIntegral.lean",
+      "source_sha256": "c24c9297c8dc0a40ea8f98d542b43f093aa185509cdbadb12758601ba4f91e2c",
+      "sha256": "270c990f3afa98f84b00c364e8cf2a24b71f44b0025d2f269c41978e3935e85d",
+      "lines": 201,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualMaskedVectorClockIntegral.lintegral_masked_originalVectorClock_actualOutputs"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedVectorClockIntegral.lintegral_masked_originalVectorClock_actualOutputs",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "5ccd01e4233a12b19e1dadfa5fe66a0e7226795c7763d8af11d20f2025d3fecc"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wellFormed : data.WellFormed)\n  (selection : Finset data.incidence.Atom) (d : ℕ)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wellFormed.linePathWellFormed\n",
+          "local notation \"ha\" => wellFormed.parentAcyclic\n",
+          "local notation \"Free\" => MoleculeData.incidence\n  (generalCutOutputData data wellFormed selection true)\n",
+          "local notation \"Fixed\" => MoleculeData.incidence\n  (generalCutOutputData data wellFormed selection false)\n",
+          "local notation \"B\" => OriginalVectorPhaseBlocks hp selection d\n",
+          "local notation \"BF\" => VectorPhaseBlocksOnSide data wellFormed selection d true\n",
+          "local notation \"BX\" => VectorPhaseBlocksOnSide data wellFormed selection d false\n",
+          "local notation \"T\" => Definition73RealAtomTimes M\n",
+          "local notation \"TF\" => Definition73RealAtomTimes Free\n",
+          "local notation \"TX\" => Definition73RealAtomTimes Fixed\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualMaskedVectorClockIntegral\n"
+      },
+      "contract_sha256": "fe6e80214146f99df30cd4d1bc367f17b919e85aa0b6ac50c0cbfbe16a9dc974",
+      "scratch_receipt": {
+        "source": "tmp/C1816ActualMaskedVectorClockIntegral.lean",
+        "source_sha256": "c24c9297c8dc0a40ea8f98d542b43f093aa185509cdbadb12758601ba4f91e2c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1816ActualMaskedVectorClockIntegral.olean",
+          "tmp/C1816ActualMaskedVectorClockIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.238,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c775-masked-integral-explicit-pair-retry/results.json",
+        "receipt_sha256": "52a368eb7f82fffd56c0ad0be239d26ac4831b33ea07e8526480af3a7997ba75",
+        "log_path": "tmp/c775-masked-integral-explicit-pair-retry/C1816ActualMaskedVectorClockIntegral.log"
+      }
+    },
+    {
+      "source": "tmp/C1817IsolatedOSimplePairNormalization.lean",
+      "target": "Boltzmann/Molecule/IsolatedOSimplePairNormalization.lean",
+      "source_sha256": "2747b27f51404f590e98e2124ddd7cc84c5aaf324c18cf5980da9c12c8a49244",
+      "sha256": "f7fa2946764a2870163f5e3f99bd1b2c055c7f09b8ac6da47066c59df00d6d46",
+      "lines": 48,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.IsolatedOSimplePairNormalization.associatedEpsilonExponent_exchange",
+            "Boltzmann.Molecule.IsolatedOSimplePairNormalization.associatedEpsilonFactor_exchange"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.IsolatedOSimplePairNormalization.associatedEpsilonExponent_exchange",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "40d4a87710e99d0d4357a9bb16c4bb44fb4614a591bf53c5cc31d1c7429e64f2"
+          },
+          {
+            "name": "Boltzmann.Molecule.IsolatedOSimplePairNormalization.associatedEpsilonFactor_exchange",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "35f40e740ba0a90a2e5c56dab264ba71f33db6eaa8aa015431bdda55a9d5dc55"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.IsolatedOSimplePairNormalization\n"
+      },
+      "contract_sha256": "7a8de46cef8575c607bee5197f0d16bc545650114ecbf05df9afddb0f02b97e8",
+      "scratch_receipt": {
+        "source": "tmp/C1817IsolatedOSimplePairNormalization.lean",
+        "source_sha256": "2747b27f51404f590e98e2124ddd7cc84c5aaf324c18cf5980da9c12c8a49244",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1817IsolatedOSimplePairNormalization.olean",
+          "tmp/C1817IsolatedOSimplePairNormalization.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.967,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c775-normalization-slice-density-diagnostic/results.json",
+        "receipt_sha256": "7197c78426eae0e1a0f7f69bccdbb58d771ecb4ca830ac0f7e56b9be04ed0cea",
+        "log_path": "tmp/c775-normalization-slice-density-diagnostic/C1817IsolatedOSimplePairNormalization.log"
+      }
+    },
+    {
+      "source": "tmp/C1818ActualConsumedResidualSlice.lean",
+      "target": "Boltzmann/Molecule/ActualConsumedResidualSlice.lean",
+      "source_sha256": "fb7d72b4d6708bf0c2d1f460126749c9f8dabae52de0d53ee9bb7f8a831a224a",
+      "sha256": "cbd8a233b265cad76dbe627d29e80a9e1e0ebddb89b0dafb37235f593c7ab9f0",
+      "lines": 186,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.ComplementResidual",
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.projectResidual",
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.insertConsumedZero",
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.measurable_projectResidual",
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.continuous_insertConsumedZero",
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.insertConsumedZero_zero",
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.projectResidual_insertConsumedZero",
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.insertConsumedZero_projectResidual_iff",
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.literalResidual_reconstruction_iff_diagonal",
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.ae_originalVectorBlock_literalResidual_reconstruction"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.vectorResidual",
+            "Boltzmann.Molecule.ActualConsumedResidualSlice.vectorResidual_insertConsumedZero"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.ComplementResidual",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "5c729d7b49b6d67f8857ed4b3d75afac4931cabd74f7fe557ac9c0d3d3d3920c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.projectResidual",
+            "kind": "def",
+            "private": false,
+            "sha256": "aab4408d6829f844e88eae60b9d29094b1312f2ff83644dfd994c912984b0748"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.insertConsumedZero",
+            "kind": "def",
+            "private": false,
+            "sha256": "f8a623ebc5288946a4aad722160385b3646d0ef22cdd93f5dec853f4d70cc9db"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.measurable_projectResidual",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d16e3e62032fba47c25c9b7eb52c5a33ee7e2aedc82a80db69be8b9bae4be70f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.continuous_insertConsumedZero",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f8aa66d766474e50171ee85e8e867aa34689b2438c18ae7df957612678128401"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.insertConsumedZero_zero",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "fbedc2ca5ab31099f25a5417929ef873f3349f9e001abb5e6a432cd09ca4ebc0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.projectResidual_insertConsumedZero",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "e7d9676fb3321f4eb540d1cb9f9d5c56670a472cb40a2219b602c54134c84c60"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.insertConsumedZero_projectResidual_iff",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "7b686463925bb4f8db7c2801d57b613e0433edc4269791250ea8f674cd7d176d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.literalResidual_reconstruction_iff_diagonal",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "60b2eaeb38589251c9ae8183f9facc0f7aacba7dcd108a90086a1563052c7338"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.ae_originalVectorBlock_literalResidual_reconstruction",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "5219c3b6399e96b21d31f2297fd8bb4176eda5f4ff18ff8a2b78e5b42e3ec164"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.vectorResidual",
+            "kind": "def",
+            "private": true,
+            "sha256": "76bff319416597ea1de01dcecd256e3bb04744d533bd4b913209cec02fd212ea"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualConsumedResidualSlice.vectorResidual_insertConsumedZero",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "0271ee06f1999466b25fa6a94fe11af446a099e4311eb476c4707869036ce806"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n",
+          "variable (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily)\n  (selection : Finset M.Atom)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualConsumedResidualSlice\n"
+      },
+      "contract_sha256": "9616d0ebd5c57d55b37fb388a02b64b716628d01973a591e3a3fbaeaca861733",
+      "scratch_receipt": {
+        "source": "tmp/C1818ActualConsumedResidualSlice.lean",
+        "source_sha256": "fb7d72b4d6708bf0c2d1f460126749c9f8dabae52de0d53ee9bb7f8a831a224a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1818ActualConsumedResidualSlice.olean",
+          "tmp/C1818ActualConsumedResidualSlice.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.299,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c775-normalization-slice-density-diagnostic/results.json",
+        "receipt_sha256": "7197c78426eae0e1a0f7f69bccdbb58d771ecb4ca830ac0f7e56b9be04ed0cea",
+        "log_path": "tmp/c775-normalization-slice-density-diagnostic/C1818ActualConsumedResidualSlice.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualVectorSourceProfileFactors.ae_originalWholeProfile",
+    "Boltzmann.Molecule.ActualVectorSourceProfileFactors.ae_originalOutputProfile",
+    "Boltzmann.Molecule.ActualVectorClockGluing.lintegral_originalVectorClock_actualSplit",
+    "Boltzmann.Molecule.ActualMaskedVectorClockIntegral.lintegral_masked_originalVectorClock_actualOutputs",
+    "Boltzmann.Molecule.IsolatedOSimplePairNormalization.associatedEpsilonExponent_exchange",
+    "Boltzmann.Molecule.IsolatedOSimplePairNormalization.associatedEpsilonFactor_exchange",
+    "Boltzmann.Molecule.ActualConsumedResidualSlice.ComplementResidual",
+    "Boltzmann.Molecule.ActualConsumedResidualSlice.projectResidual",
+    "Boltzmann.Molecule.ActualConsumedResidualSlice.insertConsumedZero",
+    "Boltzmann.Molecule.ActualConsumedResidualSlice.measurable_projectResidual",
+    "Boltzmann.Molecule.ActualConsumedResidualSlice.continuous_insertConsumedZero",
+    "Boltzmann.Molecule.ActualConsumedResidualSlice.insertConsumedZero_zero",
+    "Boltzmann.Molecule.ActualConsumedResidualSlice.projectResidual_insertConsumedZero",
+    "Boltzmann.Molecule.ActualConsumedResidualSlice.insertConsumedZero_projectResidual_iff",
+    "Boltzmann.Molecule.ActualConsumedResidualSlice.literalResidual_reconstruction_iff_diagonal",
+    "Boltzmann.Molecule.ActualConsumedResidualSlice.ae_originalVectorBlock_literalResidual_reconstruction"
+  ]
+}

@@ -2588,6 +2588,7 @@ import Boltzmann.Molecule.ActualCollisionWordReachability
 import Boltzmann.Molecule.ActualCollisionWordTransferIntegral
 import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
 import Boltzmann.Molecule.ActualCompositeWeakEvent
+import Boltzmann.Molecule.ActualConsumedResidualSlice
 import Boltzmann.Molecule.ActualContactClockBoundary
 import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
 import Boltzmann.Molecule.ActualCreatedFreeFixedRoute
@@ -2631,6 +2632,7 @@ import Boltzmann.Molecule.ActualLayerCycleReflection
 import Boltzmann.Molecule.ActualLayerFeedbackInputs
 import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
 import Boltzmann.Molecule.ActualLineSkeletonBondCount
+import Boltzmann.Molecule.ActualMaskedVectorClockIntegral
 import Boltzmann.Molecule.ActualMixedComponentSharpProfilePairing
 import Boltzmann.Molecule.ActualMixedFixedPortPresentation
 import Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing
@@ -2701,9 +2703,11 @@ import Boltzmann.Molecule.ActualTerminalFreeBirth
 import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
+import Boltzmann.Molecule.ActualVectorClockGluing
 import Boltzmann.Molecule.ActualVectorCutRoute
 import Boltzmann.Molecule.ActualVectorDeletionCutReadback
 import Boltzmann.Molecule.ActualVectorJointCutReadback
+import Boltzmann.Molecule.ActualVectorSourceProfileFactors
 import Boltzmann.Molecule.AllLineAtomPrefixAssembledMotion
 import Boltzmann.Molecule.AllLineAtomPrefixBondOrientation
 import Boltzmann.Molecule.AllLineAtomPrefixBottomInput
@@ -4694,6 +4698,7 @@ import Boltzmann.Molecule.InitialLinkFactorNaturality
 import Boltzmann.Molecule.InitialLinkRelationalAE
 import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Molecule.IntegrableBranchSeries
+import Boltzmann.Molecule.IsolatedOSimplePairNormalization
 import Boltzmann.Molecule.IsolatedOSimplePairOrientation
 import Boltzmann.Molecule.IsolatedOSimplePairPhaseCharts
 import Boltzmann.Molecule.IsolatedOSimplePairRegularity

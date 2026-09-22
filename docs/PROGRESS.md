@@ -1,5 +1,45 @@
 # Progress log
 
+## C775: actual masked vector/clock composition and complementary residual slice
+
+The actual consumed O-copy mask now enters the proved anchored integral
+identity on the ORIGINAL vector-chain measure times signed-clock volume.
+It retains the SAME joint Q, original fixed parameters, dependent fixed
+fiber and both actual output profile/flux factors. No all-C condition or
+caller-supplied diagonal/source law is added. A literal complementary
+residual retraction retains every radial and unconsumed vector coordinate;
+its reconstruction is derived on this source's own AE set.
+The simple-pair convention also preserves the exact integer epsilon
+exponent and real prefactor.
+[Actual declarations, paper premises, residuals and calls](ACTUAL_MASKED_VECTOR_CLOCK_C775.md).
+
+Five modules739L/16public2private;16paths5073imports10992internaledges,
+32526blueprint30374audit. All current scratch hashes strict0:
+15.634s/18.197s/17.238s/15.967s/17.299s. ROOT full source/paper review.
+C1816's elaboration failure was repaired with explicit measurable maps;
+the full theorem header and default compiler budget are unchanged.
+Failed logs retained; successful sibling checks reused.
+Production65166 actual0/build73.658s/all7 actual-path strict151.947s.
+ROOT receipt review PASS, including30374 unique standard-axiom entries.
+Proof/registry treea81c97665c8911a8880a743005307b279bf0d466 is frozen.
+One unchanged full gate next; C775 commit and push not yet claimed.
+
+P8.14/P8.18/P9.9 remain partial. Next prove the scalar-one complementary
+vector/history transport and actual compact inverse-test slice limit,
+then the whole native joint source correspondence. Do not infer a measure
+from support, restrict ambient AE facts to a singular slice, or use a
+full-dimensional unit-mass theorem for profiles constant on masked slots.
+P9.8 scalar/clock endpoint stays closed; its operator use remains separate.
+Four MAIN reviewer edits and external proof ownership are preserved.
+
+C774 COMPLETE/PUSHED034a279abca9489d4e7c64118eabc2fed8e987a2,
+treecd5f6357653391f52d16ba37b577f9310f4f16d0:
+production99827 actual0/build94.421s/all9strict183.836s;
+unchangedfull66260 actual0/119.361s; finalizer56155 actual0,
+safe MAIN FF/ordinary push/exact remote readback.
+Full log cb72a18121268d4edecda9df69aafc08751792b8831fa0575bdfe216d2813ee5.
+Earlier pending-C774 prose below is historical.
+
 ## C774: actual O-simple-pair fixed/star convention and source application
 
 The literal end-decoration exchange preserves incidence, line paths, O

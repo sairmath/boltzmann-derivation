@@ -23,6 +23,17 @@ this is not a fresh proof-by-proof audit of every chapter.
 
 ## Labels and evidence rules
 
+C775 proves the actual masked vector/clock integral and literal complementary
+residual slice; [declarations, paper premises and downstream calls](ACTUAL_MASKED_VECTOR_CLOCK_C775.md).
+Five modules739L/16public2private, all current scratch hashes strict0.
+Production65166 actual0/build73.658s/all7strict151.947s; ROOT receipt PASS.
+One unchanged full gate and push pending. This is not the complete radial/contact
+source law: scalar-one hybrid/history transport and its joint compact limit
+remain explicit. P8.14/P8.18/P9.9 parent labels stay partial.
+C774 is COMPLETE/PUSHED034a279a, unchangedfull66260 actual0/119.361s,
+finalizer56155 actual0/safe MAIN FF/ordinary push/exact readback.
+Its pending-full prose below is historical.
+
 C774 adds the literal O-simple-pair end convention and its actual one-atom
 mixed-fixed source application. See the [declaration/premise/call map](ACTUAL_O_SIMPLE_PAIR_CONVENTION_C774.md).
 All seven current scratch sources are strict0, including the independent
@@ -125,6 +136,7 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 | Local node | Label | Exact evidence / boundary |
 |---|---|---|
 | P8.14 native joint boundary identity | proof-closed | The two `GeneralCutNativeBoundaryLaw` measure/test identities above; mixed-fixed operator identification is separate. |
+| P8.14 actual masked vector/clock composition | proof-closed | `M.ActualMaskedVectorClockIntegral.lintegral_masked_originalVectorClock_actualOutputs` proves the SAME joint Q and actual anchored factor identity on the original vector/time source, with its dependent fixed fiber. `M.ActualConsumedResidualSlice.ae_originalVectorBlock_literalResidual_reconstruction` supplies its own zero-slice reconstruction. Full native radial/contact transport and joint limit remain separate. [C775 mapping](ACTUAL_MASKED_VECTOR_CLOCK_C775.md). |
 | P9.1 actual component norm endpoints; P9.2 listed native gains; P9.3 listed selected gains | proof-closed | At each linked declaration's displayed structural/input scope. Parent coverage and application are separate tasks, not missing local proofs. |
 | P9.8 rooted, ancestor energy-only, C763 forest common B, C764 feedback/whole-clock | proof-closed | Named above; the partition, target geometry, feedback selection and local clock laws are constructed, not supplied. C766 now supplies the original multilayer (9.84)--(9.85); actual operator application remains separate. |
 | P15.4 literal source theorem | proof-closed | `M.RawIncidence.section15_source_proposition154` in [Section15SourceTransversalClosure](../Boltzmann/Molecule/Section15SourceTransversalClosure.lean), all four local clauses with displayed structural hypotheses. |
