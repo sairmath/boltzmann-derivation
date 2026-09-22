@@ -1,5 +1,40 @@
 # CC handoff: Boltzmann formalization
 
+## C772: the actual finite vector source supplies its own O copies
+
+The local Definition7.3 vector kernel is proved to be the exact pushforward
+through the existing shared-edge update. Its literal finite composition is
+the Dirac at the actual update fold, with arbitrary-test evaluation and
+arbitrary-source image identity. Joint bottom-phase/signed-clock assembly
+is measurable and has its exact lower-integral formula. Every original O
+copy and the SAME actual cut-tree free-origin readback hold on this source
+without supplied contact or compatibility. Empty edges and zero atoms remain.
+
+This closes the finite VECTOR-only source-copy producer, not an arbitrary
+fixed-top fiber or the full radial/flux Delta operator. P9.9 remains partial:
+general legal deletion/splitting, original operator/source identification,
+and actual Q_M application remain. Selected (9.109) equations retain their
+printed hypothesis status. No full P8.14/P8.18/P6.2/Main claim.
+[Declarations, paper premises, residuals and calls](FINITE_VECTOR_SOURCE_C772.md)
+and the [reviewer queue](NODE_CLOSURE_QUEUE.md) specify the exact endpoint.
+
+Six modules781L/28public1private;17paths5057imports10958internaledges,
+32462blueprint30310audit. All six current scratch hashes strict0;
+ROOT full source/paper review. Production96922 actual0/build91.167s/
+all8 actual-path strict171.850s; ROOT receipt88492 PASS including30310
+standard-axiom entries. One unchanged full gate next; no C772 push claimed.
+Successful siblings reused; failed elaboration logs retained. Explicit
+composition normalization resolved the joint-measurability elaboration;
+no enlarged heartbeat setting or weakened statement remains.
+
+C771 COMPLETE/PUSHED54c730bb3affd75b3f389153de19101aa87658f7,
+treeb83e5216f3644579544dee72ad5ae8d912198cfa: production27370 actual0,
+build117.812s/all8strict180.125s; unchangedfull96968 actual0/115.492s,
+log5d8ad32ded47698902f9eae898a649dadbbdf41bec02ceae8012ed389b02521a.
+Finalizer16074 actual0 safe MAIN FF/ordinary push/exact readback.
+This supersedes historical pending-C771 prose. Four MAIN reviewer edits,
+first-five/newBFK/Sections12--15/Fable proof ownership remain preserved.
+
 ## C771: overlap-only actual cut route and measurable velocity image
 
 Original O phase-copy equations now derive each affected-bond diagonal,

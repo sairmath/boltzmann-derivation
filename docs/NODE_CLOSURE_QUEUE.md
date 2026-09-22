@@ -23,15 +23,21 @@ this is not a fresh proof-by-proof audit of every chapter.
 
 ## Labels and evidence rules
 
-C771 adds six proof modules/8 public declarations, not six closed parents.
-All six current scratch sources strict0; ROOT source/paper review complete.
-Production27370 actual0/build117.812s/all8strict180.125s; ROOT receipt039a56
-PASS including30282 standard-axiom entries. One unchanged full gate is next;
-no C771 commit/push claimed.
-Its P9.9 route needs only original O phase copies, not full regular contact.
-[Exact declarations, premises and calls](OVERLAP_ONLY_CUT_ROUTE_C771.md)
-also distinguish the proved exact prefix-recovery criterion from remaining
-source-locus realization and actual Q_M application.
+C772 closes the finite original VECTOR-only source-copy producer: exact
+normalized local/whole kernel, original bottom/clock image, ALL O copies
+and SAME actual cut-route readback, with no supplied regular-contact premise.
+Six modules781L/28public1private are not six closed parent propositions.
+All current scratch hashes strict0; ROOT full source/paper review complete.
+Production96922 actual0/build91.167s/all8strict171.850s; ROOT receipt88492
+PASS including30310 standard-axiom entries. One unchanged full gate next;
+no C772 commit/push claimed.
+[Actual declarations, premises and calls](FINITE_VECTOR_SOURCE_C772.md).
+
+C771 COMPLETE/PUSHED54c730bb: production27370 actual0/build117.812s/
+all8strict180.125s; full96968 actual0/115.492s; finalizer16074 actual0,
+safe MAIN fast-forward/ordinary push/exact readback. Its O-only route and
+exact consumed-copy recovery criterion remain proved, not arbitrary-profile
+recovery. This supersedes earlier pending-C771 prose.
 
 C770 COMPLETE/PUSHED2047570b: production44253 actual0/build57.916s/
 all5strict120.904s; full29705 actual0/114.392s; finalizer13035 actual0
@@ -71,7 +77,7 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 | P9.2 | partial | `ActualSingleFixedCParameterCompositeNativeGain.exists_actual_joint_kernel_and_parameter_composite_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedNativeGain.exists_actual_joint_kernel_and_weighted_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedPairNativeGain.exists_actual_joint_kernel_and_weighted_pair_sharp_gain` and its O counterpart. Also [empty weighted](../Boltzmann/Estimates/ActualEmptyComponentWeightedOwnNormGain.lean) `exists_full_family_weighted_own_norm_gain` and [full weighted](../Boltzmann/Estimates/ActualFourComponentWeightedOwnNormGains.lean) `exists_full_family_external_and_pair_weighted_gains`. | [ ] Match the complete printed hypotheses and the inputs actually used by the cutting argument. Arbitrary fixed-reader parameters, same unselected sharp norms, legal pair exclusions and both fixed sides already have concrete consumers. ROOT Section 9. |
 | P9.3 | partial | [ActualThirtyThreeAComponentSharpGain](../Boltzmann/Estimates/ActualThirtyThreeAComponentSharpGain.lean) `exists_original_fixed_ports_sharp_gain_and_profile_pairing`; [OriginalClosedGapChronologicalProfilePairing](../Boltzmann/Estimates/OriginalClosedGapChronologicalProfilePairing.lean) `exists_positive_scale_component_chronological_closed_gap_pairing`; [RegularMarkedFortyFourSharpLogGain](../Boltzmann/Estimates/RegularMarkedFortyFourSharpLogGain.lean) `memLp_integrable_and_abs_selected_jointIntegral_le_upsilon_log`. | [ ] Audit parent scope and actual `Q_M` application. Preserve explicit seven-edge/all-C/regular-marked hypotheses where printed; do not turn common-profile pairing into every-fiber convergence or claim an unproved complementary gain. ROOT Section 9. |
 | P9.8 (9.84)–(9.85) | proof-closed | `M.ActualProposition98RealScale.original_real_scale_common_prefactor` in [ActualProposition98RealScale](../Boltzmann/Estimates/ActualProposition98RealScale.lean), C766: actual real (1a)+(1c), uniform constants/epsilon threshold, SAME B, original gamma, bottom energy, rho and projected omitted-clock domain. Final scratch strict0 and independent paper comparison passed; batch verification status is in the [proof map](ACTUAL_PROPOSITION98_REAL_SCALE_C766.md). | [ ] Apply this proved endpoint to the actual Section9.2/P6.2 operator inputs. No total-N, (1b)/(1d), assumed clock/Gaussian or new external certificate. P9.9 and actual Q_M application remain distinct consumers, not unproved clauses of this scalar/clock theorem. ROOT integration. |
-| P9.9 | partial | C771 `M.ActualOverlapVelocityImage.exists_overlap_selected_velocity_image` derives ONE contraction/Y and actual F inclusion using only original O phase copies plus printed selected (9.109); no original radial/C-contact or supplied child diagonal. `CompressedPrefixRightInverse.decodeCompressedPrefix_compressPrefix_eq_iff` proves the exact consumed-copy recovery criterion. [Premises/calls](OVERLAP_ONLY_CUT_ROUTE_C771.md). C769/C770 energy/cover and all empty-edge budgets are reused. | [ ] Realize the required O-copy or smaller tree-wide consumed-copy locus on the paper's OWN actual source. A current-selection-only measure or arbitrary finite profile does not supply it. Complete legal deletion/splitting and actual Q_M application remain. Selected (9.109) is an original hypothesis, not missing proof debt. ROOT Section9. |
+| P9.9 | partial | C772 `M.FixedClockVectorExecution.forwardVectorKernel_eq_deterministic` proves the literal finite vector law; `M.ActualVectorJointCutReadback.ae_vectorJointSource_overlapCopies` and `ae_vectorJointSource_terminal_phase_eq_decoded_origin` derive OWN-source copies and SAME actual cut readback without regular contact. [Premises/calls](FINITE_VECTOR_SOURCE_C772.md). C771 `M.ActualOverlapVelocityImage.exists_overlap_selected_velocity_image` supplies ONE contraction/Y and actual F inclusion on the copy locus plus printed selected (9.109), reusing C769/C770 energy/cover and all empty edges. | [x] Finite VECTOR-only source-copy producer. [ ] Relate that exact source, weights/domains and fixed-end convention to the intended operator application; no arbitrary fixed-top disintegration follows. Complete legal deletion/splitting and actual Q_M application remain. Selected (9.109) is an original hypothesis, not proof debt. ROOT Section9. |
 | P10.4 | partial | `M.AssociatedTopologicalReduction.noTwoOvSegments_of_regularContact` in [PhysicalNoTwoRegular](../Boltzmann/Molecule/Section10/PhysicalNoTwoRegular.lean); `M.MoleculeData.WellFormed.definition73FullRegularAssociatedMeasure_restrict_eq_zero_of_not_noTwoOvSegments` and its scheduled-joint version in [PhysicalNoTwoMeasure](../Boltzmann/Molecule/Section10/PhysicalNoTwoMeasure.lean). | [ ] Audit all nine clauses and source-family applications. Physical regular-source NoTwo and null exclusions are genuine proved results, not wholly absent geometry. Section 10 worker / integration. |
 | P11.24 | needs-audit | `M.RawIncidence.Definition1123LayerSelection.p1124_conclusion` in [Proposition1124](../Boltzmann/Molecule/Cutting/Proposition1124.lean) proves the displayed conclusion with forest, attachment, ascent, first-exit and quantitative inputs. | [ ] Resolve model-to-paper hypotheses and goodness correspondence; neither a conditional assembled theorem nor a finite-model diagnostic closes/refutes the printed original endpoint. Section 11 worker / integration. |
 | P12.10 | partial | `M.RawIncidence.p1210_exists_thirtyThreeA_of_turning_step_on`, `p1210_exists_thirtyThreeA_of_ovCycle_on`, and `p1210_conclusion` in [Proposition1210](../Boltzmann/Molecule/Cutting/Proposition1210.lean). | [ ] Derive global `#33A >= #cyclic-components/4` and required component accounting. `p1210_conclusion` explicitly lacks that clause and retains `hfours`; selected turning-step results remain proved. Sections 12–13 worker. |
