@@ -1,5 +1,55 @@
 # Paper-to-Lean crosswalk
 
+## C768: Actual free-birth injection, selected energy and measurable velocity image
+
+Direct locked-paper pp94--95, (9.109)--(9.111), with Definition8.12/Figure16.
+The actual cut tree now has a structural injective decoder for EVERY
+terminal nonempty free position into an original free end or a specified
+creation event. Current/below-child computation equations retain the SAME
+local class/copy map. Distinct creations have distinct terminal fixed
+locations, jointly disjoint from retained original fixed ends. No shared
+anchor injectivity, rank assumption or dropped empty component is used.
+
+Actual whole-{3} terminals supply their sole atom, original fixed side,
+H/F/opposite R slots and global slot injections before normals/velocities.
+The literal unit-normal C equations and two O copies prove ONE energy
+ledger E(F)+E(H)=E(R), including top-fixed terminals. Finite injective
+readback cancels H and constructs one contractive linear factor on a
+uniform linear assignment space. These generic algebraic consumers do
+NOT assume P or the norm domination they prove; actual global readback
+is still required. The quantitative cover now yields an actual measurable
+Euclidean Y with the original X product and logarithmic K loss.
+
+The own internal-copy phase equality is proved pointwise on every actual
+decoded/restored compressed source; local created-end readback needs only
+the exact affected-bond diagonal. Existing anchored-state identities give
+exact parent-to-child readers. Still connect each visited node to the SAME
+appropriate actual source, then apply global selected-to-H/input routing.
+Arbitrary terminal coordinates and an ordinary-profile chronological law
+do not supply that diagonal. P9.9 stays partial; no full mixed-fixed Delta,
+Q_M, complete deletion/splitting sequence or Section6 closure is inferred.
+
+Eleven modules/2139 lines/42 public/25 private;22 intended paths;
+5032 imports/10897 internal edges/32396 blueprint/30244 audit.
+Every final scratch source has actual completed strict-zero evidence.
+Passed current-hash rows are reused; failed attempts remain recorded.
+Exact production transport changes only scratch imports/status lines.
+Production89223 completed actual0: build105.007s/all13strict225.271s.
+ROOT receipt QA076849 PASS:30244 unique audit entries, standard Lean axioms
+only. Strict-results SHAa89bfc22e2af7c45e4b503286cc17d55faec092584ec74589b33aae9b3e9edaa.
+Only six evidence documents change afterward; one unchanged full validation
+is next. No C768 commit/push is claimed. [Proof map](ACTUAL_P99_BIRTH_ENERGY_C768.md) and
+[reviewer queue](NODE_CLOSURE_QUEUE.md) give exact residuals and calls.
+
+C767 is COMPLETE/ACTUALLY PUSHED95626aae7b7c15c79ff9a67697dc49de1939c0cc,
+treeb472389d8b77b5b5ebc59bdf0d26e60d5b260b5c. Production18270 actual0:
+95.916s build/all12strict209.274s; fullretry92419 actual0/112.186s/all10,
+loge748b7443a721ab6ef05c06678a2c9c8cc6ad037c2a511dea339612ab7e9320c.
+Finalizer66506 actual0 safeMAINFF/ordinarypush/exactreadback. This supersedes
+historical C767 pending-full prose below; no completed gate is repeated.
+The four unrelated MAIN edits and first-five/newBFK/12--15/Fable ownership
+are preserved. Accepted literature certificates are not new internal axioms.
+
 ## C767: Actual P9.9 endpoint routing and quantitative tagged-velocity cover
 
 Direct locked-paper pp94--95. The reached-new-free-end classification is now
