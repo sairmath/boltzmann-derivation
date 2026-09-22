@@ -2552,7 +2552,17 @@ import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
 import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
 import Boltzmann.Molecule.ActualOpenGapTerminalWord
 import Boltzmann.Molecule.ActualOpenGapWordRelabeling
+import Boltzmann.Molecule.ActualOriginalProjectedClockBound
+import Boltzmann.Molecule.ActualOriginalRootClockVolume
+import Boltzmann.Molecule.ActualProjectedClockBound
+import Boltzmann.Molecule.ActualProjectedClockDomain
+import Boltzmann.Molecule.ActualProjectedRootClockSections
+import Boltzmann.Molecule.ActualProjectedRootClockVolume
 import Boltzmann.Molecule.ActualRegularLocalEnergy
+import Boltzmann.Molecule.ActualRootClockDomain
+import Boltzmann.Molecule.ActualRootClockFubini
+import Boltzmann.Molecule.ActualRootClockVolume
+import Boltzmann.Molecule.ActualRootedDescendantPartition
 import Boltzmann.Molecule.ActualSelectedTimeSpectatorNullity
 import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
 import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
@@ -4771,6 +4781,7 @@ import Boltzmann.Molecule.PointwiseNondegenerateSerialSupport
 import Boltzmann.Molecule.PrescribedReductionIsoTransport
 import Boltzmann.Molecule.PrescribedReductionLineParticleEquiv
 import Boltzmann.Molecule.PrintedIncomingContactAlmostEverywhere
+import Boltzmann.Molecule.ProjectedClockFactorialBound
 import Boltzmann.Molecule.Proposition104NoTwoOvSegments
 import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
 import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
@@ -4789,6 +4800,7 @@ import Boltzmann.Molecule.Remark513Normalization
 import Boltzmann.Molecule.Remark513NormalizedOrbit
 import Boltzmann.Molecule.Remark513OrbitAverage
 import Boltzmann.Molecule.Remark513OrbitTransport
+import Boltzmann.Molecule.RootClockMoment
 import Boltzmann.Molecule.RootDescent
 import Boltzmann.Molecule.RootDescentLabels
 import Boltzmann.Molecule.ScheduledFrontierIndexCut

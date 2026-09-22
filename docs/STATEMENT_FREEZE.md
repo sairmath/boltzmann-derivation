@@ -1,5 +1,28 @@
 # Statement review and freeze ledger
 
+## C761: Exact actual rooted clock and projected-domain volumes
+
+Direct paper90--92(9.86),(9.91)--(9.95) now has actual descendant
+partitions, native root Fubini, the exact scalar moment and quotient,
+literal projected-image recurrences for both root cases, and the exact
+factorial bound. Scalar-one finite reindexing proves both ORIGINAL
+single-layer domain consumers, with unchanged tau, labels and counts.
+No supplied volume law, L1 premise or fixed omitted clocks are introduced.
+Twelve modules1958L/37public12private;4923imports/10650edges/32131blueprint29979audit.
+
+C761 production completed with actual exit zero: build 106.162s and all fourteen
+actual-path strict checks 217.650s (twelve modules, umbrella and axiom audit).
+The single ROOT receipt check passed; strict-results SHA256
+`6a0f6e34499e34a3605acd985980dc99cb1fa157f4c6f4ad2a8dc6f2a4af19fb`.
+Sources and registries remain frozen. One unchanged full `scripts/verify.sh`
+is next; no C761 commit or push is claimed before that gate completes.
+
+C760 actually pushed e90c12aa863fe5dbe22db495b93a1cf42c1a6263; its full
+gate and exact remote readback completed. Do not rerun those checks.
+Next: upside-down blocks and actual general-forest/layer assembly.
+P9.8/P9.9/physicalDelta/fullSection6 remain open; ownership unchanged.
+[C761 direct paper proof, scope and verification](ACTUAL_ROOT_CLOCK_VOLUME_C761.md).
+
 ## C760: Actual descendant energy and Gaussian velocity product
 
 The direct printed90--91/94 proof now has literal local energy, actual

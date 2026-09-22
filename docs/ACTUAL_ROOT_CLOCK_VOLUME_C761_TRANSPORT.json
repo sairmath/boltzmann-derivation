@@ -1,0 +1,1013 @@
+{
+  "base": "e90c12aa863fe5dbe22db495b93a1cf42c1a6263",
+  "branch": "proof/actual-root-clock-volume-c761",
+  "base_finalization": "tmp/c760-finalization.json",
+  "base_finalization_sha256": "63b433ee6b41dbe0217c8ded82f0e5cf5d627528674e4d32ae69191c1830333c",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "inventory": {
+    "modules": 12,
+    "lines": 1958,
+    "publics": 37,
+    "privates": 12,
+    "intended_paths": 22,
+    "strict_checks": 14,
+    "imports": 4923,
+    "internal_edges": 10650,
+    "blueprint": 32131,
+    "audit": 29979
+  },
+  "sources": [
+    {
+      "source": "tmp/C1656ActualRootedDescendantPartition.lean",
+      "target": "Boltzmann/Molecule/ActualRootedDescendantPartition.lean",
+      "source_sha256": "feca1a81be73808b7b9b92bb13a0b0c2d134f27c21c7e353d0511da08114c6b8",
+      "sha256": "aacda5ffa078f18d281e291115ac7f0f9eb1ab65e4d3ad9e90c116ee17924131",
+      "lines": 147,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualRootedDescendantPartition.descendants_erase_eq_children_biUnion",
+            "Boltzmann.Molecule.ActualRootedDescendantPartition.children_descendants_pairwiseDisjoint",
+            "Boltzmann.Molecule.ActualRootedDescendantPartition.descendant_count_eq_one_add_child_counts",
+            "Boltzmann.Molecule.ActualRootedDescendantPartition.descendant_count_product_eq_root_mul_children"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualRootedDescendantPartition.children_eq_of_descendant"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualRootedDescendantPartition.descendants_erase_eq_children_biUnion",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "471576e9700bf7daaac7a174eda5cba8807225beece06d3c874d4a7b76094793"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootedDescendantPartition.children_descendants_pairwiseDisjoint",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0edbabdc976bd0769a96cd31a8a43f036c1a9a6c476d626fbd04b9e6b8d7889f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootedDescendantPartition.descendant_count_eq_one_add_child_counts",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "e11341d45b1acd774fd2eb1bfa7ffdf529b7123142885a53e6859fb5f6f142d0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootedDescendantPartition.descendant_count_product_eq_root_mul_children",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "7ffba13ed56ef5ca38638d09c677c52b867bd1af7c1be91034cbee9d0ba806a2"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootedDescendantPartition.children_eq_of_descendant",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "d4a9c739ace7327ee7f7f99baa51426f5d55de47327923fa124252759366b1e7"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualRootedDescendantPartition\n"
+      },
+      "contract_sha256": "1913f73fda8b927b8e63926423871bdddbd5134afdceeee01f8156321d88271e",
+      "scratch_receipt": {
+        "source": "tmp/C1656ActualRootedDescendantPartition.lean",
+        "source_sha256": "feca1a81be73808b7b9b92bb13a0b0c2d134f27c21c7e353d0511da08114c6b8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1656ActualRootedDescendantPartition.olean",
+          "tmp/C1656ActualRootedDescendantPartition.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 3.617,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c760-gaussian-partition-batch-strict-retry1/results.json",
+        "receipt_sha256": "4c3d0d303713aa62506e2f80f348e7634836199573750bfbb651a8006ccf3576",
+        "log_path": "tmp/c760-gaussian-partition-batch-strict-retry1/C1656ActualRootedDescendantPartition.log"
+      }
+    },
+    {
+      "source": "tmp/C1657RootClockMoment.lean",
+      "target": "Boltzmann/Molecule/RootClockMoment.lean",
+      "source_sha256": "f48953fc8fc4a1d04cc097c8d3181450c8dc18edabcc348289c8833ca5b32826",
+      "sha256": "ea369d7b844c770789e79ce3c13d3b16b3b624fc80711190acfa015366d16920",
+      "lines": 54,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.RootClockMoment.lintegral_Ioo_sub_pow"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.RootClockMoment.lintegral_Ioo_sub_pow",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "2b39b50c98b6cdf36a41f02a6f381f31bcb62c54109ca1eace7cd7e416043de1"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.RootClockMoment\n"
+      },
+      "contract_sha256": "9062d977bf71f19a46197320c03904e65ab3627e717321ed0acc9ae659082ab4",
+      "scratch_receipt": {
+        "source": "tmp/C1657RootClockMoment.lean",
+        "source_sha256": "f48953fc8fc4a1d04cc097c8d3181450c8dc18edabcc348289c8833ca5b32826",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1657RootClockMoment.olean",
+          "tmp/C1657RootClockMoment.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 5.715,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-clock-domain-batch-strict/results.json",
+        "receipt_sha256": "3ffd54d6ff63d764c2f032fe233fa1616413179bb9e4dc457f52c95af05985fa",
+        "log_path": "tmp/c761-clock-domain-batch-strict/C1657RootClockMoment.log"
+      }
+    },
+    {
+      "source": "tmp/C1658ActualRootClockDomain.lean",
+      "target": "Boltzmann/Molecule/ActualRootClockDomain.lean",
+      "source_sha256": "1adc1837342a7cfd60305d5a10adf2ef7637b505bd803fe44124b7578dfb38b4",
+      "sha256": "13b1d210b271ee9a694a0aa2863817e4c1e88c7642a8cda47eb04ef38c6c6fc1",
+      "lines": 169,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualRootClockDomain.rootClockDomain",
+            "Boltzmann.Molecule.ActualRootClockDomain.time_lt_of_precedes",
+            "Boltzmann.Molecule.ActualRootClockDomain.mem_rootClockDomain_iff_root_children",
+            "Boltzmann.Molecule.ActualRootClockDomain.isOpen_rootClockDomain",
+            "Boltzmann.Molecule.ActualRootClockDomain.measurableSet_rootClockDomain",
+            "Boltzmann.Molecule.ActualRootClockDomain.rootClockDomain_eq_realAssociatedTimeDomain_of_single_layer"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockDomain.rootClockDomain",
+            "kind": "def",
+            "private": false,
+            "sha256": "234104ffa9f3c4b29b0369cbaca58a5da489c8bad9e671e19f8e6065fcf776cb"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockDomain.time_lt_of_precedes",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "66d1abae248fb031e9a67c9cf6165c2944c3b7a37098a88aeb349de81b513cb0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockDomain.mem_rootClockDomain_iff_root_children",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0741d76871d233b3dfca3c4796b0ded7d7ac3195632bd7ba41fb969252c9ad83"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockDomain.isOpen_rootClockDomain",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "46faee807ad4c128911a39fddbeef477666f9dadf001cacf7c01b58218e5d046"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockDomain.measurableSet_rootClockDomain",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "88613d3f746e029106df0ea4a5829a49664dec09e285f84e5838baf7cdcd75b5"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockDomain.rootClockDomain_eq_realAssociatedTimeDomain_of_single_layer",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f8967679f7be5d32c1d9f8ae4ecd1d3557eb5782a1e554c8afebaa39458f9ed0"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualRootClockDomain\n"
+      },
+      "contract_sha256": "28131db325a0f0f536a468cb302575215aa1697d4ae73f20c2546d697e3cfc61",
+      "scratch_receipt": {
+        "source": "tmp/C1658ActualRootClockDomain.lean",
+        "source_sha256": "1adc1837342a7cfd60305d5a10adf2ef7637b505bd803fe44124b7578dfb38b4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1658ActualRootClockDomain.olean",
+          "tmp/C1658ActualRootClockDomain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.877,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-clock-domain-batch-strict/results.json",
+        "receipt_sha256": "3ffd54d6ff63d764c2f032fe233fa1616413179bb9e4dc457f52c95af05985fa",
+        "log_path": "tmp/c761-clock-domain-batch-strict/C1658ActualRootClockDomain.log"
+      }
+    },
+    {
+      "source": "tmp/C1659ActualProjectedClockDomain.lean",
+      "target": "Boltzmann/Molecule/ActualProjectedClockDomain.lean",
+      "source_sha256": "c345a052d52a5cab25a45daa9a9ae74aea3f2899a9fd02401be51fa4c862b71d",
+      "sha256": "a897e7d4edd241489b31c2c08d438ca563784b149961238796263c1b41d8d4d1",
+      "lines": 91,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualProjectedClockDomain.projectedDomain",
+            "Boltzmann.Molecule.ActualProjectedClockDomain.mem_projectedDomain_iff",
+            "Boltzmann.Molecule.ActualProjectedClockDomain.isOpenMap_restrict",
+            "Boltzmann.Molecule.ActualProjectedClockDomain.isOpen_projectedDomain",
+            "Boltzmann.Molecule.ActualProjectedClockDomain.measurableSet_projectedDomain"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedClockDomain.projectedDomain",
+            "kind": "def",
+            "private": false,
+            "sha256": "1fe9d2f4f514ff6e6bc0ac6cf3448a2fed95543033d721a611329ebd42185184"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedClockDomain.mem_projectedDomain_iff",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "fcf60c0c27134bffcb4b5d9eb95fc29a75762a7444cbe57842ee81569d0cd08b"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedClockDomain.isOpenMap_restrict",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "c01e1a3b9460451420857803c002d4ec7826dc38a9d9f0aa057a2bd934b1cbc5"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedClockDomain.isOpen_projectedDomain",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "2ef506989fca102f83624254fab408e72860f093204d338669f4a3bfa2bad99e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedClockDomain.measurableSet_projectedDomain",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "fd7c03023477fa1684bd6ea583e25f586d151c1970b21ae9b37c635738680241"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualProjectedClockDomain\n"
+      },
+      "contract_sha256": "64c3728cd32f4e4d04333218931f204edfc6cdc95a5a29a5994b0956e2012368",
+      "scratch_receipt": {
+        "source": "tmp/C1659ActualProjectedClockDomain.lean",
+        "source_sha256": "c345a052d52a5cab25a45daa9a9ae74aea3f2899a9fd02401be51fa4c862b71d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1659ActualProjectedClockDomain.olean",
+          "tmp/C1659ActualProjectedClockDomain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.401,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-clock-domain-batch-strict-retry1/results.json",
+        "receipt_sha256": "e6ab31c34a8094f1c688ef46daa04acad27d381a96c64e9e989bdacb09ba9cb0",
+        "log_path": "tmp/c761-clock-domain-batch-strict-retry1/C1659ActualProjectedClockDomain.log"
+      }
+    },
+    {
+      "source": "tmp/C1660ActualRootClockFubini.lean",
+      "target": "Boltzmann/Molecule/ActualRootClockFubini.lean",
+      "source_sha256": "5702bc690401ae33ca8855e5d6befc35ecbf062da627d26845cc27d881019213",
+      "sha256": "89107460c9cd6955b817d5d972a1969cf74862628030cc12dc31260071cac08e",
+      "lines": 351,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualRootClockFubini.descendantClockDomain",
+            "Boltzmann.Molecule.ActualRootClockFubini.mem_descendantClockDomain_iff",
+            "Boltzmann.Molecule.ActualRootClockFubini.measurableSet_descendantClockDomain",
+            "Boltzmann.Molecule.ActualRootClockFubini.lmarginal_product_disjoint_blocks",
+            "Boltzmann.Molecule.ActualRootClockFubini.volume_descendantClockDomain_eq_root_integral"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualRootClockFubini.indicator_dependsOn_descendants",
+            "Boltzmann.Molecule.ActualRootClockFubini.lmarginal_eq_of_dependsOn",
+            "Boltzmann.Molecule.ActualRootClockFubini.lmarginal_indicator_eq_volume"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockFubini.descendantClockDomain",
+            "kind": "def",
+            "private": false,
+            "sha256": "aa56713be76de3374ddbdbf47c20b9d1d5a8907e75117322570110549d5acee3"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockFubini.mem_descendantClockDomain_iff",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "3fbb1108e861c399a941f3d8d3641405f22b41b1f828dfde488f9ff15c2413c1"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockFubini.measurableSet_descendantClockDomain",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "4df8980c46d416dd234007c9898d9b15541978c95063b8e7d72041b0269999fa"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockFubini.lmarginal_product_disjoint_blocks",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b3e4324d577e5344dcd33524971e6d0596c26127f4d5f970988b4e9a106f2edb"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockFubini.volume_descendantClockDomain_eq_root_integral",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "968f7f9500e8423677bda0ad13bd4d61c9a98d4d88c19608870b52d3931d11fa"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockFubini.indicator_dependsOn_descendants",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "cfc3de93a937915c9dd13470528d71e6fafb69ee9c2dd3dc32db468887f97a91"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockFubini.lmarginal_eq_of_dependsOn",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "e8dcfcdad2be0d17b0ee14fb96a851e661e9939ed8b7c9dd4b6333165ec7060d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockFubini.lmarginal_indicator_eq_volume",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "f6a6a5b17b13fe1fbfb55af503f962304b74fa5cee2310ee8a2d86a09606b16a"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualRootClockFubini\n"
+      },
+      "contract_sha256": "806b7a403f456f814d9020b61ab2e39c867dafd7b2c02315eef3302054a29063",
+      "scratch_receipt": {
+        "source": "tmp/C1660ActualRootClockFubini.lean",
+        "source_sha256": "5702bc690401ae33ca8855e5d6befc35ecbf062da627d26845cc27d881019213",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1660ActualRootClockFubini.olean",
+          "tmp/C1660ActualRootClockFubini.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.735,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-fubini-quotient-strict-retry2/results.json",
+        "receipt_sha256": "fee7dcc7dd8e258b9405a4e4c1ca9038374a896efe056f575c9e0c4ce42c5130",
+        "log_path": "tmp/c761-fubini-quotient-strict-retry2/C1660ActualRootClockFubini.log"
+      }
+    },
+    {
+      "source": "tmp/C1661ProjectedClockFactorialBound.lean",
+      "target": "Boltzmann/Molecule/ProjectedClockFactorialBound.lean",
+      "source_sha256": "0d91ed1922b7d8b408213b3c1449b0524182054fdbefc140f7e5ac56eb87ed54",
+      "sha256": "dd3370c2b7c26d700754e220e22bdca86ffc6e7792a187e7b932d7b30d7544a3",
+      "lines": 99,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ProjectedClockFactorialBound.prod_descFactorial_le_sum_descFactorial",
+            "Boltzmann.Molecule.ProjectedClockFactorialBound.prod_real_factorial_ratio_le",
+            "Boltzmann.Molecule.ProjectedClockFactorialBound.two_block_real_factorial_ratio_le"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ProjectedClockFactorialBound.two_block_descFactorial_le",
+            "Boltzmann.Molecule.ProjectedClockFactorialBound.real_factorial_ratio_eq_descFactorial"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ProjectedClockFactorialBound.prod_descFactorial_le_sum_descFactorial",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "070673b03b669c84f4e378ead9bcb1fa0ec25d2bae29b17a49f16671de540157"
+          },
+          {
+            "name": "Boltzmann.Molecule.ProjectedClockFactorialBound.prod_real_factorial_ratio_le",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "cc7b2b6063e4c96d6997e373ffe589c55c1b14ffcc2378e0fd9c41b66effec7e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ProjectedClockFactorialBound.two_block_real_factorial_ratio_le",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "5cd140b6ae1400072e48e2148270ee5a1308e07fdf3d494334a7925cd846a47f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ProjectedClockFactorialBound.two_block_descFactorial_le",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "f5b5189b087c97e4304f9b5d99c66b90ed22b3b02f458f901cc67b9bafb0cbb6"
+          },
+          {
+            "name": "Boltzmann.Molecule.ProjectedClockFactorialBound.real_factorial_ratio_eq_descFactorial",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "77dd5d0dd4f32626b8c323dbf6c5d0d57bc871d8a5a9d82a1c9182f2038c7c9c"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend Boltzmann.Molecule.ProjectedClockFactorialBound\n"
+      },
+      "contract_sha256": "5026ab177f97918c8591d6817db338e1b447bd2a72cb574898dbc5c77f8f7030",
+      "scratch_receipt": {
+        "source": "tmp/C1661ProjectedClockFactorialBound.lean",
+        "source_sha256": "0d91ed1922b7d8b408213b3c1449b0524182054fdbefc140f7e5ac56eb87ed54",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1661ProjectedClockFactorialBound.olean",
+          "tmp/C1661ProjectedClockFactorialBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 5.955,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-clock-domain-batch-strict-retry1/results.json",
+        "receipt_sha256": "e6ab31c34a8094f1c688ef46daa04acad27d381a96c64e9e989bdacb09ba9cb0",
+        "log_path": "tmp/c761-clock-domain-batch-strict-retry1/C1661ProjectedClockFactorialBound.log"
+      }
+    },
+    {
+      "source": "tmp/C1662ActualProjectedRootClockSections.lean",
+      "target": "Boltzmann/Molecule/ActualProjectedRootClockSections.lean",
+      "source_sha256": "7abe5b9016c39235344f83fb8a64b88b2d3b576d1b86ec7d9a9183dbdcdd1fed",
+      "sha256": "f438982de388f15bc78f25093abf2c72999777d8abe6bfb9ebba148c4181a232",
+      "lines": 159,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualProjectedRootClockSections.projectedRootDomain",
+            "Boltzmann.Molecule.ActualProjectedRootClockSections.childRetained_subset",
+            "Boltzmann.Molecule.ActualProjectedRootClockSections.isOpen_projectedRootDomain",
+            "Boltzmann.Molecule.ActualProjectedRootClockSections.measurableSet_projectedRootDomain",
+            "Boltzmann.Molecule.ActualProjectedRootClockSections.projectedRootDomain_subset_retained_root",
+            "Boltzmann.Molecule.ActualProjectedRootClockSections.projectedRootDomain_subset_children",
+            "Boltzmann.Molecule.ActualProjectedRootClockSections.retained_carrier_eq_children_of_root_omitted"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockSections.projectedRootDomain",
+            "kind": "def",
+            "private": false,
+            "sha256": "2c83c8adc56bba05f8a87a9295656f04266061f36f01be882d8fb5caf409f14d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockSections.childRetained_subset",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "aed28c2c7506068351b485f7d44672b2f4f9b82e417d34080527a5ece180bf57"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockSections.isOpen_projectedRootDomain",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "485261221ffb0c7780918ca54e23bd32621b8c4188087cdf317a83e6b5294252"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockSections.measurableSet_projectedRootDomain",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "4e803aeed167ea3cbdb65d1fdd48724367a79324869ff8124cf01ab8c52ef858"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockSections.projectedRootDomain_subset_retained_root",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "928ffba5bcecca2d52756e2b5099f06fbf45659bfff91e82e1a40da0684155b1"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockSections.projectedRootDomain_subset_children",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1820c4602d57e37349d732ea1a3bb71ac688d2c3ba60b032bdeef50164f3a14c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockSections.retained_carrier_eq_children_of_root_omitted",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "40dfd74e01b2505186b68c56927ad0e81e2a168526efdf41d6daef392ba308db"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualProjectedRootClockSections\n"
+      },
+      "contract_sha256": "10af06b11a49ea5755426be15b173f59ae1494dd79054a5d6116dab87093ae1a",
+      "scratch_receipt": {
+        "source": "tmp/C1662ActualProjectedRootClockSections.lean",
+        "source_sha256": "7abe5b9016c39235344f83fb8a64b88b2d3b576d1b86ec7d9a9183dbdcdd1fed",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1662ActualProjectedRootClockSections.olean",
+          "tmp/C1662ActualProjectedRootClockSections.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.737,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-root-fubini-batch-strict-retry1/results.json",
+        "receipt_sha256": "e311080c3031f6b64bc0306cb9fa0635465db52980bb055758757f65a4cf1380",
+        "log_path": "tmp/c761-root-fubini-batch-strict-retry1/C1662ActualProjectedRootClockSections.log"
+      }
+    },
+    {
+      "source": "tmp/C1663ActualRootClockVolume.lean",
+      "target": "Boltzmann/Molecule/ActualRootClockVolume.lean",
+      "source_sha256": "2d2f2effefbdfa34c59231615974665d37c467333c1adc7d66ccfaeb1151ca1f",
+      "sha256": "bb2b6ea4639e52d749afb6a949e7e8a95a08cc4a15117a19678315e405a5b0b6",
+      "lines": 149,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualRootClockVolume.volume_descendantClockDomain_eq_descendant_count_quotient"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualRootClockVolume.volume_descendantClockDomain_eq_descendant_count_quotient",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "27f0bf28f4d6650e87c90de862349801f19ddba74c4a4b196928c9af13f54ab4"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualRootClockVolume\n"
+      },
+      "contract_sha256": "9b9e49258019afd0c8f84d5677d2b25a6a4fd3f5dd873727ac4c8d7414eb2ab1",
+      "scratch_receipt": {
+        "source": "tmp/C1663ActualRootClockVolume.lean",
+        "source_sha256": "2d2f2effefbdfa34c59231615974665d37c467333c1adc7d66ccfaeb1151ca1f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1663ActualRootClockVolume.olean",
+          "tmp/C1663ActualRootClockVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.009,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-root-quotient-strict-retry1/results.json",
+        "receipt_sha256": "31400be8f0697be5fa8a5daace316b159ff122d03f4fe07638c2235352a85603",
+        "log_path": "tmp/c761-root-quotient-strict-retry1/C1663ActualRootClockVolume.log"
+      }
+    },
+    {
+      "source": "tmp/C1664ActualProjectedRootClockVolume.lean",
+      "target": "Boltzmann/Molecule/ActualProjectedRootClockVolume.lean",
+      "source_sha256": "faa6a010e60a6a0a943ec18b0a5668f643510d8f1f9f98a77ae36aaa39e4adda",
+      "sha256": "ef9b1ab4b944e7cf4a9eaa0263904191061a4e5301d0b1d858896adc024d298b",
+      "lines": 269,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualProjectedRootClockVolume.volume_projectedRootDomain_le_root_integral",
+            "Boltzmann.Molecule.ActualProjectedRootClockVolume.volume_projectedRootDomain_le_children_product"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualProjectedRootClockVolume.projectedIndicator",
+            "Boltzmann.Molecule.ActualProjectedRootClockVolume.measurable_projectedIndicator",
+            "Boltzmann.Molecule.ActualProjectedRootClockVolume.projectedIndicator_dependsOn",
+            "Boltzmann.Molecule.ActualProjectedRootClockVolume.lmarginal_projectedIndicator_eq_volume",
+            "Boltzmann.Molecule.ActualProjectedRootClockVolume.retained_erase_root_eq_child_blocks",
+            "Boltzmann.Molecule.ActualProjectedRootClockVolume.retained_child_blocks_disjoint"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockVolume.volume_projectedRootDomain_le_root_integral",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "c8c26cfaf937f0abebeb067aa4f183a319d6e3f744acb56868b4a0532a9f79a7"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockVolume.volume_projectedRootDomain_le_children_product",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0587f3052c465bd4452aba38c4dc3cd990612febf520ab0be980208df2b52ea6"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockVolume.projectedIndicator",
+            "kind": "def",
+            "private": true,
+            "sha256": "a034a9f9fa6a2ed1d65b2e0333453fa5d94cf9a3a2b70f68d26d1c8e4ad836cd"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockVolume.measurable_projectedIndicator",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "f809e7857795d6960af4138870052ef159ed39ce9512c939dd41acbbcfcd9c0f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockVolume.projectedIndicator_dependsOn",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "ab65caadbe12cdfc24954a5ddabe0b82cb89ab70b3641eb6c2713f604fc16cec"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockVolume.lmarginal_projectedIndicator_eq_volume",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "3523f3221d3005fbe941a94188ca843f518aa6d0964f2125c55ad80bd054bd6b"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockVolume.retained_erase_root_eq_child_blocks",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "88112a68ed63af71f8c233a35b7353df9b7759929036a51adb75584b7c085d90"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedRootClockVolume.retained_child_blocks_disjoint",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "a8c93d34662358b935176f0905d58c0302b58e640aa8727d3a394f998c43ea14"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualProjectedRootClockVolume\n"
+      },
+      "contract_sha256": "2da99093efbee6ba5be40459f772da66f8795999a4b621256fe725c2cd93c1ca",
+      "scratch_receipt": {
+        "source": "tmp/C1664ActualProjectedRootClockVolume.lean",
+        "source_sha256": "faa6a010e60a6a0a943ec18b0a5668f643510d8f1f9f98a77ae36aaa39e4adda",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1664ActualProjectedRootClockVolume.olean",
+          "tmp/C1664ActualProjectedRootClockVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.756,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-projected-recurrences-strict-retry1/results.json",
+        "receipt_sha256": "aa66f8efc0aa71fe673b9f829e11049a7e948d3670a74923a3ae3531c757d6f5",
+        "log_path": "tmp/c761-projected-recurrences-strict-retry1/C1664ActualProjectedRootClockVolume.log"
+      }
+    },
+    {
+      "source": "tmp/C1665ActualOriginalRootClockVolume.lean",
+      "target": "Boltzmann/Molecule/ActualOriginalRootClockVolume.lean",
+      "source_sha256": "c4313d38d0904e5765a30bf391a333b69cf8a00264d60dab443b1cc839d346e2",
+      "sha256": "bd616d73c00c947bd2f0903039e47db4939673015c4a436c8724bf74bc07ce2e",
+      "lines": 94,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualOriginalRootClockVolume.volume_realAssociatedTimeDomain_eq_descendant_count_quotient"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualOriginalRootClockVolume.volume_realAssociatedTimeDomain_eq_descendant_count_quotient",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "288a4f99b939fdc69072a32ae92c26b1bb26e5eb2b0830babd62ddd6c45ff743"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualOriginalRootClockVolume\n"
+      },
+      "contract_sha256": "557ce60a374c8781f7b234c653f501e051a0f8e9467441f9a3cff2b755e2343c",
+      "scratch_receipt": {
+        "source": "tmp/C1665ActualOriginalRootClockVolume.lean",
+        "source_sha256": "c4313d38d0904e5765a30bf391a333b69cf8a00264d60dab443b1cc839d346e2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1665ActualOriginalRootClockVolume.olean",
+          "tmp/C1665ActualOriginalRootClockVolume.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.061,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-original-clock-strict/results.json",
+        "receipt_sha256": "1bc9a2b930be10f2d7109949534fb95b0e2c98a9859c2097549d1142da6dde29",
+        "log_path": "tmp/c761-original-clock-strict/C1665ActualOriginalRootClockVolume.log"
+      }
+    },
+    {
+      "source": "tmp/C1666ActualProjectedClockBound.lean",
+      "target": "Boltzmann/Molecule/ActualProjectedClockBound.lean",
+      "source_sha256": "78fb582e92933862a849d78091542f0fb6fabd9cf69dab81c70a7230c581a0bf",
+      "sha256": "533d95ec6bd25f874f18b5ab4ff5dfca085f8277903d6c767ff026fa5bce450f",
+      "lines": 257,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualProjectedClockBound.volume_projectedRootDomain_le_descendant_factorial_quotient"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualProjectedClockBound.volume_projectedRootDomain_le_descendant_factorial_quotient",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1b36019ca545ffa440e78e335c398d8131cea9a5cc18a069a81eefa28430faf7"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n",
+          "set_option maxHeartbeats 800000\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualProjectedClockBound\n"
+      },
+      "contract_sha256": "9c85e7ff9e81c49c815e5d6b85e66b6a105631467f61ec3ae78f6a2b4076a3cc",
+      "scratch_receipt": {
+        "source": "tmp/C1666ActualProjectedClockBound.lean",
+        "source_sha256": "78fb582e92933862a849d78091542f0fb6fabd9cf69dab81c70a7230c581a0bf",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1666ActualProjectedClockBound.olean",
+          "tmp/C1666ActualProjectedClockBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.497,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-projected-quotient-strict-retry3/results.json",
+        "receipt_sha256": "66da82487ab1936afc8d94666e0793868673c5d1cfa3ddb0c97720596445e157",
+        "log_path": "tmp/c761-projected-quotient-strict-retry3/C1666ActualProjectedClockBound.log"
+      }
+    },
+    {
+      "source": "tmp/C1667ActualOriginalProjectedClockBound.lean",
+      "target": "Boltzmann/Molecule/ActualOriginalProjectedClockBound.lean",
+      "source_sha256": "0daa4c7b2dd8bb3c953e1b1a5916e285dd6a724904eb5f91fdf0f8a4bbeaf84b",
+      "sha256": "949b0d1730ea7bc5b2d407a4b8361a8db12ed0acd74aa94000f85bb0724c9698",
+      "lines": 119,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualOriginalProjectedClockBound.volume_projectedDomain_le_descendant_factorial_quotient"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualOriginalProjectedClockBound.volume_projectedDomain_le_descendant_factorial_quotient",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "29eec989e52bc09926cd09cbab35cfd8023d97b4f3bce76cbf272658b5075cc3"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualOriginalProjectedClockBound\n"
+      },
+      "contract_sha256": "8fea34857e51b5cc667a092a83ef9c17cbb20ab9b3ac2f62801f1d2418ff2bbd",
+      "scratch_receipt": {
+        "source": "tmp/C1667ActualOriginalProjectedClockBound.lean",
+        "source_sha256": "0daa4c7b2dd8bb3c953e1b1a5916e285dd6a724904eb5f91fdf0f8a4bbeaf84b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1667ActualOriginalProjectedClockBound.olean",
+          "tmp/C1667ActualOriginalProjectedClockBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.568,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c761-projected-quotient-strict-retry3/results.json",
+        "receipt_sha256": "66da82487ab1936afc8d94666e0793868673c5d1cfa3ddb0c97720596445e157",
+        "log_path": "tmp/c761-projected-quotient-strict-retry3/C1667ActualOriginalProjectedClockBound.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualRootedDescendantPartition.descendants_erase_eq_children_biUnion",
+    "Boltzmann.Molecule.ActualRootedDescendantPartition.children_descendants_pairwiseDisjoint",
+    "Boltzmann.Molecule.ActualRootedDescendantPartition.descendant_count_eq_one_add_child_counts",
+    "Boltzmann.Molecule.ActualRootedDescendantPartition.descendant_count_product_eq_root_mul_children",
+    "Boltzmann.Molecule.RootClockMoment.lintegral_Ioo_sub_pow",
+    "Boltzmann.Molecule.ActualRootClockDomain.rootClockDomain",
+    "Boltzmann.Molecule.ActualRootClockDomain.time_lt_of_precedes",
+    "Boltzmann.Molecule.ActualRootClockDomain.mem_rootClockDomain_iff_root_children",
+    "Boltzmann.Molecule.ActualRootClockDomain.isOpen_rootClockDomain",
+    "Boltzmann.Molecule.ActualRootClockDomain.measurableSet_rootClockDomain",
+    "Boltzmann.Molecule.ActualRootClockDomain.rootClockDomain_eq_realAssociatedTimeDomain_of_single_layer",
+    "Boltzmann.Molecule.ActualProjectedClockDomain.projectedDomain",
+    "Boltzmann.Molecule.ActualProjectedClockDomain.mem_projectedDomain_iff",
+    "Boltzmann.Molecule.ActualProjectedClockDomain.isOpenMap_restrict",
+    "Boltzmann.Molecule.ActualProjectedClockDomain.isOpen_projectedDomain",
+    "Boltzmann.Molecule.ActualProjectedClockDomain.measurableSet_projectedDomain",
+    "Boltzmann.Molecule.ActualRootClockFubini.descendantClockDomain",
+    "Boltzmann.Molecule.ActualRootClockFubini.mem_descendantClockDomain_iff",
+    "Boltzmann.Molecule.ActualRootClockFubini.measurableSet_descendantClockDomain",
+    "Boltzmann.Molecule.ActualRootClockFubini.lmarginal_product_disjoint_blocks",
+    "Boltzmann.Molecule.ActualRootClockFubini.volume_descendantClockDomain_eq_root_integral",
+    "Boltzmann.Molecule.ProjectedClockFactorialBound.prod_descFactorial_le_sum_descFactorial",
+    "Boltzmann.Molecule.ProjectedClockFactorialBound.prod_real_factorial_ratio_le",
+    "Boltzmann.Molecule.ProjectedClockFactorialBound.two_block_real_factorial_ratio_le",
+    "Boltzmann.Molecule.ActualProjectedRootClockSections.projectedRootDomain",
+    "Boltzmann.Molecule.ActualProjectedRootClockSections.childRetained_subset",
+    "Boltzmann.Molecule.ActualProjectedRootClockSections.isOpen_projectedRootDomain",
+    "Boltzmann.Molecule.ActualProjectedRootClockSections.measurableSet_projectedRootDomain",
+    "Boltzmann.Molecule.ActualProjectedRootClockSections.projectedRootDomain_subset_retained_root",
+    "Boltzmann.Molecule.ActualProjectedRootClockSections.projectedRootDomain_subset_children",
+    "Boltzmann.Molecule.ActualProjectedRootClockSections.retained_carrier_eq_children_of_root_omitted",
+    "Boltzmann.Molecule.ActualRootClockVolume.volume_descendantClockDomain_eq_descendant_count_quotient",
+    "Boltzmann.Molecule.ActualProjectedRootClockVolume.volume_projectedRootDomain_le_root_integral",
+    "Boltzmann.Molecule.ActualProjectedRootClockVolume.volume_projectedRootDomain_le_children_product",
+    "Boltzmann.Molecule.ActualOriginalRootClockVolume.volume_realAssociatedTimeDomain_eq_descendant_count_quotient",
+    "Boltzmann.Molecule.ActualProjectedClockBound.volume_projectedRootDomain_le_descendant_factorial_quotient",
+    "Boltzmann.Molecule.ActualOriginalProjectedClockBound.volume_projectedDomain_le_descendant_factorial_quotient"
+  ]
+}
