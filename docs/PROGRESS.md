@@ -1,5 +1,80 @@
 # Progress log
 
+## C756: Actual strong-close joint integration in the two-top orientation
+
+Verified and pushed predecessor C755 is 48a0d038ed67395b2607328acaedf28ea7c391e3, tree
+1b2bc90ec52fe9ba89f091fc967dce9e5d95e41e. Its completed gates are not
+evidence for this new cohort. C756 follows the actual fixed-end integration
+step of locked Proposition9.3(3), printed78--79/83, with Definition7.3(4)
+and the original strict time domain (7.5), printed64.
+
+The two actual retained-top crude bounds treat the first atom as C and O
+respectively, with arbitrary downstream kind and the literal two-top bond.
+They derive source L1 and the common normalized coefficient
+K = ofReal(2*Rv)*ofReal(B)*sphereMass*velocityBallVolume(Rv)*ofReal(tau).
+The incoming C/O mixed orientation separately proves the corresponding
+crude bound on its actual free-phase/backward-kernel source, including a
+genuine signed Fubini identity. It is not replaced by a retained-top source.
+No gained {33A} far-end/time-gap alternative is inferred from closeness.
+
+Actual whole-{44} incidence proves fullness and, for the literal selected
+F.top0/G.top1 labels, admissible distinct free ends. Marking preserves all
+molecule-data well-formedness fields, layers, paths, links and empty lines.
+Its fixed carrier has a scalar-one native pair chart. The exact original
+strict time domain is unchanged, and its selected ALL-bottom joint lower
+integral transports through the actual source equality. These statements
+do not identify differently normalized conditional fixed/free operators.
+
+For EVERY actual fixed tuple, genuine kernel readback makes the SAME Q
+vanish outside the strong-close endpoint region. The proved joint
+disintegration and native pair chart integrate the crude fiber bound to
+K times that region's volume. Finiteness derives joint L1 before the
+signed bound. The velocity and endpoint-box radii are initially separate.
+The original whole-{44} source inherits this bound through actual marking
+and source equality, with epsilon^(-2*(d-1)) restored exactly ONCE.
+
+The final consumer uses the paper's literal two-atom/seven-edge/unique-bond
+incidence to DERIVE noEmpty, never from fullness alone. For d>=2,
+0<epsilon<=1, L>0 and 0<upsilon<1/(4*d), the original normalized signed
+joint integral is bounded by
+2*B*tau*sphereMass*c_d^5 * L^((3*d+1)*Cstar) * epsilon^upsilon.
+L and Cstar remain real; L may be instantiated by the positive absolute
+logarithm in the paper's small-epsilon range. B appears exactly once and
+its nonnegativity follows from the actual global test bound. The fifth
+ball constant comes from the crude fiber's velocity ball. No coefficient,
+real exponent, layer width or original normalization is absorbed or rounded.
+
+This closes this literal TWO-TOP actual regular joint-source estimate.
+Other endpoint orientations, physical-Q/Delta identification, arbitrary
+Borel singular traces, full Proposition9.3 and Section6 remain separate.
+Sections1--5 development, new Alexander/BFK providers and Sections12--15
+remain externally owned. No external theorem is added as a project axiom.
+
+Ten new modules / 2479 production lines / 19 public declarations /
+20 private declarations; twenty intended paths, no old-source edits.
+All39 complete headers and all proof bytes are preserved by exact
+qualified-import/status-only forward and inverse transport. All shared
+declaration contexts and local attributes are empty. Public names are
+registered once each; private names are excluded. Current-hash own-source
+scratch strict checks all exited zero. Successful rows do not certify
+failed historical batches; failed attempts and exact proof-only repairs
+are retained in ignored recovery evidence.
+
+C756 production completed actual exit0: build 158.429s;
+all12 actual-path strict checks 252.395s, with exact
+trust0/warningAsError/autoImplicitfalse flags, 2 threads and 1 source job.
+All10 new sources and umbrella have empty strict logs; all29892 unique
+audit identities use only standard axioms. All19 public declarations are
+registered exactly once and all20 private declarations remain excluded.
+Counts: 4884 imports / 10530 internal edges / 32044 blueprint / 29892 audit.
+Strict-results SHA256 7d96f9d189fa23259c1fc43ab7e9fe62c945ed847f43495e7db46cd0c47254a8.
+Only these five evidence documents change after strict verification;
+source bytes, complete contracts, registries and prior freezes are fixed.
+Unchanged full verification and final QA are required before checkpoint.
+No completed C756 full gate, commit or push is claimed in this record.
+
+[C756 source map](ACTUAL_STRONG_CLOSE_JOINT_BOUND_C756.md).
+
 ## C755: Fixed-end regular source and exact strong-close volume
 
 C754 actually pushed 18e1a2009e828fc558671665ad05acdac77164a7, tree 9eccc64128b382f00f64fac39baee3289a860383.
