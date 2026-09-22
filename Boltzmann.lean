@@ -2657,6 +2657,9 @@ import Boltzmann.Molecule.ActualMixedOSimplePairChart
 import Boltzmann.Molecule.ActualMixedOTargetKernel
 import Boltzmann.Molecule.ActualMixedSingleComponentPresentation
 import Boltzmann.Molecule.ActualNativeComplementProfileLimit
+import Boltzmann.Molecule.ActualNestedConsumedMask
+import Boltzmann.Molecule.ActualNestedMaskedProfiles
+import Boltzmann.Molecule.ActualNestedMaskedRemainder
 import Boltzmann.Molecule.ActualNoBondCycleExtraction
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
 import Boltzmann.Molecule.ActualODeletionPrefix
@@ -2726,6 +2729,7 @@ import Boltzmann.Molecule.ActualTerminalFreeBirth
 import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
+import Boltzmann.Molecule.ActualUnionSourceNestedFactors
 import Boltzmann.Molecule.ActualVectorClockGluing
 import Boltzmann.Molecule.ActualVectorClockSignedGluing
 import Boltzmann.Molecule.ActualVectorCutRoute
@@ -4834,6 +4838,7 @@ import Boltzmann.Molecule.NativeTwoPartnerFixedFrameVelocityIntegral
 import Boltzmann.Molecule.NativeTwoPartnerResidualLocalization
 import Boltzmann.Molecule.NativeTwoPartnerVelocityShear
 import Boltzmann.Molecule.NativeWeightedTerminalPositionGain
+import Boltzmann.Molecule.NestedOriginalClassDisintegration
 import Boltzmann.Molecule.NonfullBorelIntegralSplitting
 import Boltzmann.Molecule.NonfullJointBoundedBorelIntegration
 import Boltzmann.Molecule.NonfullJointRadonCharacterization
@@ -4934,6 +4939,8 @@ import Boltzmann.Molecule.OriginalSharpCompactExtension
 import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
 import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
 import Boltzmann.Molecule.OriginalTwoContactGapBoundary
+import Boltzmann.Molecule.OriginalUnionClassMeasure
+import Boltzmann.Molecule.OriginalUnionStarSource
 import Boltzmann.Molecule.OriginalWeakVelocityEvent
 import Boltzmann.Molecule.OvSegment
 import Boltzmann.Molecule.OverlapSingleSerialAdjoint

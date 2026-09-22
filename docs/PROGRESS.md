@@ -1,5 +1,37 @@
 # Progress log
 
+## C780: coherent nested masks and the original union source
+
+The actual cut followed by its free-child cut now has a proved ORIGINAL
+mask union, unchanged original fixed labels and SAME joint Q. Distinct
+original affected classes carry one genuine chain/root each, even when
+both cuts meet the same class. The own-source copy equations supply the
+literal three-output factor identity without caller alignment/diagonal
+premises. [Declarations, original inputs, residuals and calls](ACTUAL_NESTED_UNION_SOURCE_C780.md).
+
+Seven modules1863L/45public43private;18 intended paths/5118 imports/
+11084 internal edges/32710 blueprint/30558 audit declarations. Every current
+scratch hash has actual strict0. Import/status-only promotion preserves all
+proof/header/context bytes. Production15737 actual0: build92.066s/all9
+actual-path strict198.982s. ROOT receipt PASS:30558 unique standard-axiom
+entries and clean source/umbrella logs. Independent full-source semantic
+review PASS. One unchanged stable-index full gate follows; final tree,
+gate and push readback belong to the checkpoint commit and receipt.
+
+The full ordered union-source disintegration, common union profile limit,
+arbitrary child/tree composition and actual physical-Q application remain
+separate. P8.14/P8.18/P9.9 parent labels stay partial. One-class nested
+disintegration includes the empty second-free carrier; it does not supply
+the whole nested source by itself. No source equality is inferred from support.
+
+C779 COMPLETE/PUSHED d3e547c6ffd38ed7e87a272c152130e6476aab29,
+tree39d69ed85cc3ac4e7ac1236e524aa9aa22f3d8cd. Production95268 actual0:
+build104.639s/all7strict148.075s; unchangedfull9707 actual0/113.569s,
+log704f770217831043198797b43f21a9204153aa0c23fefe52cefdb703ba29955e;
+finalizer92553 actual0/safe MAIN FF/ordinary push/exact readback.
+Older pending C779 prose is historical. Four MAIN reviewer edits, external
+proof ownership and the existing heartbeat remain preserved.
+
 ## C779: actual masked ordered joint distributional limits
 
 The original signed vector/clock source now feeds the actual free-outer /
