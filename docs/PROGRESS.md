@@ -1,5 +1,47 @@
 # Progress log
 
+## C790: whole-tree literal joint realization and actual deletion application
+
+The actual complete CutTree now reaches the literal Q_M 1_P consumer:
+`ActualTerminalLiteralIntegral.terminal_realization_and_literal_indicator`.
+The positive measure is the Riesz realization of the independently ordered,
+individually epsilon-normalized actual terminal profile limit. Its local
+finiteness, compact-test pairing, original-source equality and joint L1 are
+proved internally. SAME Q, ALL original fixed phases, signed clocks, radial
+factors and complete components including isolated empty edges are preserved.
+
+The immediate actual caller is
+`ODeletion.literalRegularAssociatedLIntegral_le_sum_terminalDistribution`:
+one chosen actual deletion, then measurable target splitting, then a different
+mixed C/O CutTree for each branch. Target fullness/labels/links/lowest-layer
+condition are derived. No target all-C, complete O-deletion, branch source
+law, observable-descent or L1 premise is introduced. Splitting before deletion
+with a deleted-clock event is NOT covered by this bounded application.
+
+[Producer/input/premise/call ledger](ACTUAL_TERMINAL_LITERAL_CONSUMER_C790.md).
+Parent P8.18 and the actual Section9 (9.52) estimate remain partial:
+canonical terminal/native-kernel identification and complete legal operation
+sequences must still be attached to the algorithm's actual subcases. P9.7,
+P3.25, P6.1 and P6.3 remain internal inputs despite worker ownership.
+Only the agreed Alexander/BFK certificates are external. No Theorem1 closure.
+
+All 35 exact current scratch sources passed trust=0, warningAsError and
+autoImplicit=false; no repeated successful source checks. Import-only
+promotion freezes every complete non-import byte. 35 modules7510L,
+281 public/89 private,46 intended paths;5233 imports33731 blueprint31579 audit.
+C1981/C1982/C1983 strict96414 ALL0:16.612/17.627/17.777s;
+actual deletion/splitting caller31992 actual0/13.888s.
+Production session83665 completed exit0: build455.002s and all37 actual-path
+strict checks668.182s, on tree95669bc3f155bfbbf323ceeb56ea5fc0494ec5f8.
+Root receipt validation and independent receipt QA accompany the checkpoint.
+Unchanged stable-index full verification and safe push are the next gates;
+no C790 commit or push is claimed at this evidence snapshot.
+
+C789 is COMPLETE and actually pushed9d7706f01ea81abcea75089cf35a6a167af84bca.
+Production47853 actual0/build517.972s/all26strict534.932s; final46380 actual0
+114.617s; finalizer70833 actual0 safeFF/ordinarypush/exact remote readback.
+The older pending C789 snapshots below are historical, not missing gates.
+
 ## C789: actual fixed-child joint composition reaches literal Q_M 1_P
 
 The actual first-FIXED-child route now has independently defined chain/copy
