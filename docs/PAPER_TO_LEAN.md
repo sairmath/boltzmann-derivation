@@ -1,5 +1,35 @@
 # Paper-to-Lean crosswalk
 
+## C781: original union-source causal coordinates
+
+The genuine original union-chain source, jointly with ALL fixed phases
+and signed clocks, now has a proved scalar-one native bottom/complement
+coordinate law. The SAME-source actual decoder recovers the complete
+history and all-edge/time state on ONE block-AE set before every fixed
+and clock choice. No caller alignment, diagonal or source-map premise
+survives. [Declarations, original assumptions, residuals and calls](ACTUAL_UNION_CAUSAL_COORDINATES_C781.md).
+
+Eight modules2110L/78public36private;19paths/5126imports/11100internaledges/
+32788blueprint/30636audit. All current scratch hashes strict0; ROOT full
+source review and bounded second semantic review complete, with authorship
+transparency for C1866/C1868. Build actual0/123.342s; four completed strict
+rows retained, six resumed checks actual0/121.370s (session19001).
+All ten individual strict times sum186.959s; ROOT receipt QA PASS with
+30636 unique standard-axiom entries and clean source/umbrella logs.
+The interrupted original batch has no claimed batch exit. One unchanged
+stable-index full gate follows; no C781 commit/push is claimed.
+Union strict residual image/event application, common profile limit,
+whole nested-source disintegration and actual physical-Q/legal operation
+consumers remain. P8.14/P8.18/P9.9 parents stay partial.
+
+C780 COMPLETE/PUSHED f38feb9181cbd1b4e678eb33052025985c338bc3,
+tree51527c4237ccfa46cb970a3c8fea5a7a407fbce1. Production15737 actual0:
+build92.066s/all9strict198.982s; unchangedfull68968 actual0/115.873s,
+log33399f2e2443aa4071a34621ecb6cfe8e990faf183daad2cdafc205531ddd8c2;
+finalizer51961 actual0/safe MAIN FF/ordinary push/exact readback.
+Earlier pending C780 prose is historical. Four MAIN reviewer edits,
+external proof ownership and existing heartbeat remain preserved.
+
 ## C780: coherent nested masks and the original union source
 
 The actual cut followed by its free-child cut now has a proved ORIGINAL

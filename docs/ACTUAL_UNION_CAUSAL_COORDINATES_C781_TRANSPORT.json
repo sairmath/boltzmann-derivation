@@ -1,0 +1,1307 @@
+{
+  "base": "f38feb9181cbd1b4e678eb33052025985c338bc3",
+  "branch": "proof/union-source-causal-coordinates-c781",
+  "base_finalization": "tmp/c780-finalization.json",
+  "base_finalization_sha256": "0e5292a0c643999e1219d980b9925d1b853e47f18c98dabeaf36676442d7cf31",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "inventory": {
+    "modules": 8,
+    "lines": 2110,
+    "publics": 78,
+    "privates": 36,
+    "intended_paths": 19,
+    "strict_checks": 10,
+    "imports": 5126,
+    "internal_edges": 11100,
+    "blueprint": 32788,
+    "audit": 30636
+  },
+  "sources": [
+    {
+      "source": "tmp/C1864UnionRetainedRootBasis.lean",
+      "target": "Boltzmann/Molecule/UnionRetainedRootBasis.lean",
+      "source_sha256": "a713d8ceb1addb7f90332823ba7b5b59ec89f3da1a6c6bb1a583f972aca3fdfe",
+      "sha256": "3116c934850708dc822eff9f4d80c38fb97f0cf4455c836bc41007af00327435",
+      "lines": 295,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.UnionRetainedRootBasis.consumedTopEdges",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.consumedTopEdges_eq_union",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.RetainedVectorEdge",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.nonbond_not_consumed",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.affected_bond_retained_iff_last",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.lastBond",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.RootCoordinate",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv_untouched",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv_class",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv_fixed"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.UnionRetainedRootBasis.canonicalBond_class",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.consumed_original_bond",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.fullBlockEquiv",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.rootIntoFull",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.fullToRoot",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.rootIntoFull_injective",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.untouched_not_consumed",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.lastBond_not_consumed",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.fixed_not_consumed",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.rootBasisEdge",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.rootBasisEdge_value",
+            "Boltzmann.Molecule.UnionRetainedRootBasis.rootBasisEdge_bijective"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.consumedTopEdges",
+            "kind": "def",
+            "private": false,
+            "sha256": "ef371b34b8b3cfc22cd257329c991eaaea2be7bc1fe687c1d36287c15e066be1"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.consumedTopEdges_eq_union",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0332fd10b69429369a4a582a255612751ce054e0a2f03bd4564bfce90a0d9344"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.RetainedVectorEdge",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "59dadda6aaf16192cddce197d3807994a7622a9580e538ff61934a5452122590"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.nonbond_not_consumed",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "36df7b0d90da398400aeb3da9442143a3415b4edaf3be2535848c66adbc047bf"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.affected_bond_retained_iff_last",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "59033e26ee7d7a10ec42ad1e4ea532d5676e6094f2c1d19802675f417e3e1a33"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.lastBond",
+            "kind": "def",
+            "private": false,
+            "sha256": "1a4c70509a46101ba47943b08ac50ed2492722c14a27b86e38efaac0d139d63c"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.RootCoordinate",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "15e6d5021af4cbfaa9d6af3c808bb743e9a9ec4b1b0d7e4de38836ef270258b9"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "03b0000eb59a745187c586b25e660ee1c64ecd6d63da9122b0046f2aa5a02c20"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv_untouched",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "04653a9f9e526855ff13564334ab8ca6b8421d17ed2e6b99fe57ada7aa236d6c"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv_class",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f9cfeee81ac207ef5e7018db83a989f4d4d6da640e75203ec7c16c275f5864a7"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv_fixed",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "c54066be2ea6d2218879611df821677d66bed0cdd94b2d8c575f7811b570a894"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.canonicalBond_class",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "6faac9b295c73f77f11e88f212036314c200af3d1f262118ec8532aa7316eb26"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.consumed_original_bond",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "fa5dafc700402f53533b90e9c0dd75396f4399d1f4d13d76975ecee98af87818"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.fullBlockEquiv",
+            "kind": "def",
+            "private": true,
+            "sha256": "1e589821b895a06b9580f00dada09fafa1c17d0eb2595132b2d5a73edb6b8704"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.rootIntoFull",
+            "kind": "def",
+            "private": true,
+            "sha256": "545553ba759bc289b700ecc8d75c7c08123bb2d621901cae374a3bcfd62ca49a"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.fullToRoot",
+            "kind": "def",
+            "private": true,
+            "sha256": "c5cddf8ce27d1482f1834335aa8307f70a19e1e121a6a1389d0e28fd22f9ba23"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.rootIntoFull_injective",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "114d11596e88f5bdea5bad1a511d04db8d6933f6c96bd81a36f2fb4e55cac59c"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.untouched_not_consumed",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "e0139ad80252b53fe23e70f3a03e19dceb655c380f6d337c074f8ad5d08a44d8"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.lastBond_not_consumed",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "51c00124b88fde389abfba1bf05891ecd241ba207e67d42831ee1857dae69f5c"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.fixed_not_consumed",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "ea0ee734c118d0d0d1f63b4a14fef361c61a6b128007e135c4575f149c77a21a"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.rootBasisEdge",
+            "kind": "def",
+            "private": true,
+            "sha256": "f85662820a2f076ab75aace8da82ca77c3b7c04ecdbbf4d8401d0471cce0e939"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.rootBasisEdge_value",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "4a2d2b528e720718627c1b3a56b677543cd836d532459f4365afcb7d1c1132cc"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRetainedRootBasis.rootBasisEdge_bijective",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "cfbf1825bc83e28ef91dfad7cf3e5626486b11ecfd5b1d19604bc2c9d126e093"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.UnionRetainedRootBasis\n"
+      },
+      "contract_sha256": "bc6faf09d2514018bb5fb39aea0293690744ce22ee83b20cf83c46b6cb76a590",
+      "scratch_receipt": {
+        "source": "tmp/C1864UnionRetainedRootBasis.lean",
+        "source_sha256": "a713d8ceb1addb7f90332823ba7b5b59ec89f3da1a6c6bb1a583f972aca3fdfe",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1864UnionRetainedRootBasis.olean",
+          "tmp/C1864UnionRetainedRootBasis.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.989,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c781-union-root-source-first/results.json",
+        "receipt_sha256": "625e908d6d90f4b10efd6f3c187b509f31719d0cb9f148d269526e3ceb374ed9",
+        "log_path": "tmp/c781-union-root-source-first/C1864UnionRetainedRootBasis.log"
+      }
+    },
+    {
+      "source": "tmp/C1865UnionRootPhaseTransport.lean",
+      "target": "Boltzmann/Molecule/UnionRootPhaseTransport.lean",
+      "source_sha256": "c77ab35231de9afaa47db9eab8d22f0866cbb8972c5c6d8469347c5821bda0e3",
+      "sha256": "304cc71f89f021aaaecefb75425c7a36b44108e93deda6d605dec5f687f0bea7",
+      "lines": 250,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.UnionRootPhaseTransport.RootPhaseBlocks",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.rootPhaseEquiv",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.rootPhaseEquiv_apply_basis",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.measurePreserving_rootPhaseEquiv",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.originalRetainedReader",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.measurable_originalRetainedReader",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.originalRetainedReader_basis",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.measurePreserving_originalRetainedReader"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.UnionRootPhaseTransport.rootPhaseSplit",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.rootUntouchedSigmaFinite",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.rootClassSigmaFinite",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.rootFixedSigmaFinite",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.expandRoots",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.measurePreserving_expandRoots",
+            "Boltzmann.Molecule.UnionRootPhaseTransport.originalRetainedReader_expandRoots"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.RootPhaseBlocks",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "e8fcaa6d0c759885ed57bae133a09f6ceb3966a6d5c23544a10be64e0e6ec823"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.rootPhaseEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "03d62b10a72acbc39b01ef1c364d1766fe1ecd6eda09be6e203f08ecd5679593"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.rootPhaseEquiv_apply_basis",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d702651db4df741e76affede565e24424b879ff6bf362dbda2174ddb23ee2566"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.measurePreserving_rootPhaseEquiv",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "76e3d305207fd105f132f59d41f2ab25ebd05e06e73757685567f54a74553a9b"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.originalRetainedReader",
+            "kind": "def",
+            "private": false,
+            "sha256": "2e94e2f043c1d90f9c72f17cf28ebfe2527fcc8df5118279c1bfe7134fe1c404"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.measurable_originalRetainedReader",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "73e0c8f600dc5bd56677fc14f3b4427a25d0e541798011d75a0fbdd415ea4a8e"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.originalRetainedReader_basis",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "c3a1039d39bd4786eea2e224596f52862d9d0f7c90ba0c4b6c8916560a075fab"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.measurePreserving_originalRetainedReader",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "3462beb6d88101b580c526c6abb247b5a191e55218899b61e2d266f798f01595"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.rootPhaseSplit",
+            "kind": "def",
+            "private": true,
+            "sha256": "b6047bf62c47a908f53d326e2303acea05d7a2861eace556e0ab142d61ab76ee"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.rootUntouchedSigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "374ff0410efcfc6422e35c8a29e84a4abc92b6727852415dea16bc55c23cf869"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.rootClassSigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "149244db6d9e27c97a4ec7b5e4628d4c65d84d8051dde94098ba39b5c05014ec"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.rootFixedSigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "be546946337d27beb5a4a76a8203dd5d43fbf08b35e0e01942816bb5664f81a8"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.expandRoots",
+            "kind": "def",
+            "private": true,
+            "sha256": "cbcd8d6c8f9e29978178b1e67451701ab49ae928c08d99aa60a58f9701fb962b"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.measurePreserving_expandRoots",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "c55de250d4d9d22a965b1671ccf508d5a917294139aa0088609aa02d7131a7a3"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionRootPhaseTransport.originalRetainedReader_expandRoots",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "01a93fe8d6bde8a87a9c135e1c86d7a7d6859dfceccf4c9fa89f95951db9e834"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence}\n"
+        ],
+        "attributes": [
+          "attribute [local instance] Fintype.ofFinite\n"
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.UnionRootPhaseTransport\n"
+      },
+      "contract_sha256": "572e1997e65be20e486c02b8b536b00b2b857980119ebd6595a94d92f6a2d6a6",
+      "scratch_receipt": {
+        "source": "tmp/C1865UnionRootPhaseTransport.lean",
+        "source_sha256": "c77ab35231de9afaa47db9eab8d22f0866cbb8972c5c6d8469347c5821bda0e3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1865UnionRootPhaseTransport.olean",
+          "tmp/C1865UnionRootPhaseTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.483,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c781-union-source-mask-prefix/results.json",
+        "receipt_sha256": "61f911571da14ce9b46ff3f29a18ae524a3ea0fbd883bd047bb75d63ca79f4d3",
+        "log_path": "tmp/c781-union-source-mask-prefix/C1865UnionRootPhaseTransport.log"
+      }
+    },
+    {
+      "source": "tmp/C1866ActualMaskPrefixCoordinates.lean",
+      "target": "Boltzmann/Molecule/ActualMaskPrefixCoordinates.lean",
+      "source_sha256": "5336a20a1952958dd9126407fb643e317854552f63ea443f871125007953c317",
+      "sha256": "7642149d4a37aad4e3a4deedf5fa420e93f9708f3a99472c6e727fd14641f677",
+      "lines": 541,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.CompressedPrefix",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.instMeasurableSpaceCompressedPrefix",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_zero",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_succ",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix_zero",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.measurable_decodeCompressedPrefix",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.measurable_compressPrefix",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix_append",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_truncate_succ",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_old_output",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_last_compressed",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix_decode",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_last_time",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_last_remaining",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressedBottom",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_bottom",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_consumed",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_compressPrefix_of_consumed_agree",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_compressPrefix_eq_iff"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressedPrefixMeasurableSpace",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.truncateAppend",
+            "Boltzmann.Molecule.ActualMaskPrefixCoordinates.append_truncate_last"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.CompressedPrefix",
+            "kind": "def",
+            "private": false,
+            "sha256": "db31d2e9b4632294ce5755aa92c3d7985b8af0b1255bdee9466ecb65a2020fef"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.instMeasurableSpaceCompressedPrefix",
+            "kind": "instance",
+            "private": false,
+            "sha256": "c741ad0d698df50d16efd339c15a7f3b1ccb9b5e88f7028c366d5202db9b88be"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix",
+            "kind": "def",
+            "private": false,
+            "sha256": "815d59215d310df1120b50e405cf3fe76127527ac3f5aa305b3a03aadd3e7b78"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix",
+            "kind": "def",
+            "private": false,
+            "sha256": "4ffedc3885e990a733a9d25d90d6a3289776be0f4084882df4b22310297c92e7"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_zero",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1d495ef3948e6dcb8c97dc336f7c065886fbf5d090524b09b02eee0be01c3505"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_succ",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "513935f3572adf0d1ddfc232f26e0b2a88ab71b9d08b57f1098046695cdb0d93"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix_zero",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0e0559e35bd576f6ad1715bcfd5d4c7bf3b8192f068ab4a649b0380a58e2c598"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.measurable_decodeCompressedPrefix",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b15eba75e6667ea1177f54be9cba047401f595d469b01d034bfc7309a1486c79"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.measurable_compressPrefix",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "5f272f2ac881abf7ce673a160b1c2c9448aa3e0614d1fd61e92ae7126e322d76"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix_append",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "dc520e87079a2469c095e12fb6b57e4c7a75e5bdcea2d154690c5c91f2654aef"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_truncate_succ",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "61d399e85758e9d1f61df47909fed9a7ddfe96c01a5631c4b0acd23f6ce89d1d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_old_output",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f6ec32cd84d70275fba09593e9fc9aa8f74b282a27968ae4e7d0ed0b49db9fa7"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_last_compressed",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "41abfc99fa8987508da380161cb6665ffc15c2afe97bcb5ca01fcc63c33b36d1"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix_decode",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "541b112d7836bdef07eaedc4d88f28a81bf36ff533fe4aef5e9f53a0286cf3ec"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_last_time",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f6409b8503694aa2b4f9fe386331c04f227719e13174d116a8b558ea66d2aac4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_last_remaining",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d1e4f9342eef3f786fbadb5d7ed7553f6112f5df70826a3fc8a6efbad53c740d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressedBottom",
+            "kind": "def",
+            "private": false,
+            "sha256": "9b4d91d58d90bf8a141b314b45c529e713349863f9db73aed69b466b41ddd8a1"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_bottom",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f6a99a966692ebaa73939f834e87ad4aac105689ffb700a1573f2ee5d24222b6"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_consumed",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "63616ec6ea46fe929a181cd97a262e6132b624269f62939acb5614fcc18990dd"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_compressPrefix_of_consumed_agree",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "6cefc1791cb1d91c1e84eab688a44cc8a0a961465faa22eef8dc73a2d443617f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_compressPrefix_eq_iff",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1838d77dbad4e90d9cfaaecc5b8653a218811721508d8db628d0d3001a6c43dd"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressedPrefixMeasurableSpace",
+            "kind": "def",
+            "private": true,
+            "sha256": "7900a4d9dd6868489c87404947e4c62fe13a6ff9d5029d0dc81eeb431a9080a8"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.truncateAppend",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "56744be3fa6eae8d4a7f24a017db2f88ca748a814c240a57052c68e9c4f1fc1e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskPrefixCoordinates.append_truncate_last",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "f694ba589b90e9b02d57fefa62f4af0bd351285affb6db17c71998b64efb4d99"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence}\n",
+          "variable {d : ℕ}\n",
+          "variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily) (masks : Fin M.atomCount → Finset Bool)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualMaskPrefixCoordinates\n"
+      },
+      "contract_sha256": "c736f7950fc6d80b4eb7bc2cbc66edf55cf15ebf5d07df5a66713937516842fa",
+      "scratch_receipt": {
+        "source": "tmp/C1866ActualMaskPrefixCoordinates.lean",
+        "source_sha256": "5336a20a1952958dd9126407fb643e317854552f63ea443f871125007953c317",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1866ActualMaskPrefixCoordinates.olean",
+          "tmp/C1866ActualMaskPrefixCoordinates.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.188,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c781-union-source-mask-prefix/results.json",
+        "receipt_sha256": "61f911571da14ce9b46ff3f29a18ae524a3ea0fbd883bd047bb75d63ca79f4d3",
+        "log_path": "tmp/c781-union-source-mask-prefix/C1866ActualMaskPrefixCoordinates.log"
+      }
+    },
+    {
+      "source": "tmp/C1867UnionComplementVectorCoordinates.lean",
+      "target": "Boltzmann/Molecule/UnionComplementVectorCoordinates.lean",
+      "source_sha256": "d6eed505b7bedb25e1460cd822f36b97c3f5eb04af22d5eab6f11230efe656e1",
+      "sha256": "fdfb022d67a1d5d57db5d76829967f077e63c2bc031e60b2baa8aad15d750f60",
+      "lines": 249,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.ComplementVectorCoordinate",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.retainedVectorEdgeEquiv",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.complementPhaseEquiv",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.complementPhaseEquiv_apply",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.measurePreserving_complementPhaseEquiv",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.originalCoordinates",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.originalCoordinates_eq_comp",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.originalCoordinates_eq_history",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.measurePreserving_originalCoordinates"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.bottomOutputEquiv",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.bottomOutputEquiv_top",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.bottomOutputEquiv_bottom",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.branchTopEdge_injective",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.bottom_not_consumed",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.top_not_consumed_iff",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.retainedEdge",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.retainedEdge_injective",
+            "Boltzmann.Molecule.UnionComplementVectorCoordinates.retainedEdge_surjective"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.ComplementVectorCoordinate",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "1c9af995a56d4ac3876eed5aa7982caa833a2f99a30750fa2458aff7ec2f61cc"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.retainedVectorEdgeEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "e5039f19176e5d2b69710427d7ea323b0d079ee07738cd3199e6fdf1f458b818"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.complementPhaseEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "afcb327e33b333bd12c6d222d0c7b04e3646473321790ae75ad30da997b58773"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.complementPhaseEquiv_apply",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "8c108768664f8bba242b5f069f4d8d90884249fa9d0d6f3ebb7d057663ed4e9f"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.measurePreserving_complementPhaseEquiv",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "106651be6a64ec09859ec5e841f36d174fbe995e4f1b1052c960123dfdc0fb21"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.originalCoordinates",
+            "kind": "def",
+            "private": false,
+            "sha256": "a563c237f3dfa65a275e8237cea5c3dcd7b44d9595e796465dede0be376b0676"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.originalCoordinates_eq_comp",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "04f38eb1d46d0c4d30b67c9c9c8172523de3a8c025327200235c0d633faaef5e"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.originalCoordinates_eq_history",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "4e115bfd2afedb8d6fdce20b944bb05abbd9812ef35244269748131e0c7922c0"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.measurePreserving_originalCoordinates",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f420f3be04066f776a2b6273a85ef2fc37cc2887e90b36df3aaf344d70c4b1b3"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.bottomOutputEquiv",
+            "kind": "def",
+            "private": true,
+            "sha256": "a7d08ac58178f624b3726ec89115a45f2820b2ee48a591d3f72a16707f8ee817"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.bottomOutputEquiv_top",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "6c447c67878356c33724abd5985200d7fd089f1ec4a2e8f2a852a0f22f36f226"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.bottomOutputEquiv_bottom",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "53c6ac24ec8ef24d25cac9ef2ae5ff3714b10f94631bc286560330e05ce5eabf"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.branchTopEdge_injective",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "d9f2530ff595236214428880b63363fef9b788a13cf735c9a8ede7af371227d9"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.bottom_not_consumed",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "666ed1a669f5e0896bf206a40a07583d65452b52d7dd90257e2780b8df873060"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.top_not_consumed_iff",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "e37da62363168d17ad9f9323f8309ddd7fb92034fa080132f395d1ce7cd5331e"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.retainedEdge",
+            "kind": "def",
+            "private": true,
+            "sha256": "55bc05b07131bfaa7df898e12b091e2902da118be05a77ba9f90d19bb2787555"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.retainedEdge_injective",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "462a47e63b6dcf9c5dfcc425e3399397085ad0e2bb495690abf506f09b851a53"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionComplementVectorCoordinates.retainedEdge_surjective",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "bd539adc705c6da711dcd4cb6aa2a9f183a45ffa61e38f45eae3356d1da9e518"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence}\n"
+        ],
+        "attributes": [
+          "attribute [local instance] Fintype.ofFinite\n"
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.UnionComplementVectorCoordinates\n"
+      },
+      "contract_sha256": "4287e59d5f0708ad3de62415e559046a542e05c06bca9e407c6c45f7a15a9188",
+      "scratch_receipt": {
+        "source": "tmp/C1867UnionComplementVectorCoordinates.lean",
+        "source_sha256": "d6eed505b7bedb25e1460cd822f36b97c3f5eb04af22d5eab6f11230efe656e1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1867UnionComplementVectorCoordinates.olean",
+          "tmp/C1867UnionComplementVectorCoordinates.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.918,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c781-union-complement-first/results.json",
+        "receipt_sha256": "cc1214462fb67a492f70aebb4e0684783f88729244b4b27af8061abb373ddd30",
+        "log_path": "tmp/c781-union-complement-first/C1867UnionComplementVectorCoordinates.log"
+      }
+    },
+    {
+      "source": "tmp/C1868ActualMaskHistoryPacking.lean",
+      "target": "Boltzmann/Molecule/ActualMaskHistoryPacking.lean",
+      "source_sha256": "43294e7391be9e2da6185a7e1f159705027d874379d551246f08a5c86980b8d4",
+      "sha256": "36f8300cd85ac736052f8138eb3626f066809511b8522d2d23319c8318e8becb",
+      "lines": 253,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.prefixMeasurableEquiv",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.decodePrefix_bottom",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.decodePrefix_compress",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedHistory",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.measurable_decodedHistory",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedHistory_bottom",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.measurable_decodedOutputs",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs_compress",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs_remaining",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs_time",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.projectHistory",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.measurable_projectHistory",
+            "Boltzmann.Molecule.ActualMaskHistoryPacking.projectHistory_decodedHistory"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.prefixMeasurableEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "1220c018d2e8d5da9973a79705dfa4f1209b2bd6dde8ca58a48b70bb565b12b0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.decodePrefix_bottom",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "9a213a7e07f7f361d8f8aaba8d321b430c4f968ccb4f9eb848d93c23ce46fc9e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.decodePrefix_compress",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "88d20b0dbb359ee3cbc7d27cf6f28fa17be7ef0532266d90df445ccedc5c1bbc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedHistory",
+            "kind": "def",
+            "private": false,
+            "sha256": "922c9e13a50ab0659d61e7b9cc8a9024793100a81e73e8f3dde881c091c6853e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.measurable_decodedHistory",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "ce7131ede92a92de27eb2b627b5cc616eaf338ca597cae42a9fdc1ad7f4fab61"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedHistory_bottom",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "e655b04ae936209fa49d410ce87687faca534399caa67e339a02f048b0744b4a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs",
+            "kind": "def",
+            "private": false,
+            "sha256": "bee20938453fe84e0094a5bdce96e1bdd290e666c7aea0a650de3cbfda29f3ad"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.measurable_decodedOutputs",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "63bb5c1c01dc25968f6f4a5abbbb65893f3b74a329800b8dbdb3f3e00cfe774f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs_compress",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0a10d298893408f01e964aa823c207b2273998b6b08644547215a90fb38a81d4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs_remaining",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f4e634cf952eb4bf3b46bc448b3ab2e5ac1d0a507b7b7ce8995a9f37958534bd"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs_time",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "8276aa837c0eece434182e3a59cbe37029f4ec618eabe6c4eb721046a69ea586"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.projectHistory",
+            "kind": "def",
+            "private": false,
+            "sha256": "a747c2167dc4b0a97a7a078323a98bcb788e282626b805a15cc04abe15ac6fe3"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.measurable_projectHistory",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "2c4e01fe13ae56bf0ba6c999037fb1d38f61f0601ed23f1682a1b4d44daa311a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskHistoryPacking.projectHistory_decodedHistory",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "01a50a539ccbaa7d58959f730bf14b0b2221fe99e222d29317ad4d7c603c8e51"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence}\n",
+          "variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily)\n  (masks : Fin M.atomCount → Finset Bool)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualMaskHistoryPacking\n"
+      },
+      "contract_sha256": "7fc9a694f8cd9b9ebc61a2022c22efb058aa04312cc31e771ffd0469a1d753de",
+      "scratch_receipt": {
+        "source": "tmp/C1868ActualMaskHistoryPacking.lean",
+        "source_sha256": "43294e7391be9e2da6185a7e1f159705027d874379d551246f08a5c86980b8d4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1868ActualMaskHistoryPacking.olean",
+          "tmp/C1868ActualMaskHistoryPacking.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.658,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c781-actual-mask-history-first/results.json",
+        "receipt_sha256": "4fa85919a8f61489f1535bfd1fea260138ba3bfae6ad642383f073cfa58463ac",
+        "log_path": "tmp/c781-actual-mask-history-first/C1868ActualMaskHistoryPacking.log"
+      }
+    },
+    {
+      "source": "tmp/C1869ActualUnionSourcePrefixRecovery.lean",
+      "target": "Boltzmann/Molecule/ActualUnionSourcePrefixRecovery.lean",
+      "source_sha256": "ae6f8407189c85fd5456833a7ffc2784c9c3565ac10d67e0b9e9cfedbcc9a4db",
+      "sha256": "0977de67078bfe9e80c2a86cdd96cade62b1cc33b0c00c0fbcb47c11b4f6ad8f",
+      "lines": 162,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.unionBranchesAtIndex",
+            "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.mem_unionBranchesAtIndex",
+            "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.atomKind_eq_overlap_of_mem",
+            "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.unionBranchesAtIndex_eq_empty_of_collision",
+            "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.ae_decode_compress_original_history"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.ordered_branch_eq_of_zero"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.unionBranchesAtIndex",
+            "kind": "def",
+            "private": false,
+            "sha256": "2657aa4fcf22c1392b867dce9b24bd3b19520998a7b2aa03d7ef5c0aea1a39db"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.mem_unionBranchesAtIndex",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a01206b4ccf5b04bf62afbe72a19d38094c9746c63866f4d18fbfb0abe0613a5"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.atomKind_eq_overlap_of_mem",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "65bf37aefa18f56085b149cd0bcdf8ffd5a2431189bdb97bf9c9e3a05e5986c7"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.unionBranchesAtIndex_eq_empty_of_collision",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0e8a29c7e99d30373b3dcf79a2eecbe195b24892140e67dd058c4ff832a4057d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.ae_decode_compress_original_history",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "be93a172a46656efba2025caa0a838f4e2fc7fcdba8eb787f52ae113aec055fb"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.ordered_branch_eq_of_zero",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "24fac9307e4d1ce2022dca209cf728c00f08c745bcba5ca6043ca5ff6c74693f"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualUnionSourcePrefixRecovery\n"
+      },
+      "contract_sha256": "6f411dda2724680831a38806e3431f372bd9d5d321e70dffe0532d5c003ba63f",
+      "scratch_receipt": {
+        "source": "tmp/C1869ActualUnionSourcePrefixRecovery.lean",
+        "source_sha256": "ae6f8407189c85fd5456833a7ffc2784c9c3565ac10d67e0b9e9cfedbcc9a4db",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1869ActualUnionSourcePrefixRecovery.olean",
+          "tmp/C1869ActualUnionSourcePrefixRecovery.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.332,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c781-own-source-exact-causal-index/results.json",
+        "receipt_sha256": "d4d9c1824d5e8dcdcb6ba8a9e6b5c44f7397b5c06af035cb0a6d7328d43a0789",
+        "log_path": "tmp/c781-own-source-exact-causal-index/C1869ActualUnionSourcePrefixRecovery.log"
+      }
+    },
+    {
+      "source": "tmp/C1870UnionScheduleCoordinates.lean",
+      "target": "Boltzmann/Molecule/UnionScheduleCoordinates.lean",
+      "source_sha256": "5207f413a4bace3f430bb63cca5b28c0f3c1f8a97690a843f83f9a1b347be47e",
+      "sha256": "d99ca9fd66b16103d1481bab51379af2cffd6df19741c4b3eb0c5383b59476bf",
+      "lines": 144,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.UnionScheduleCoordinates.UnionResidual",
+            "Boltzmann.Molecule.UnionScheduleCoordinates.remainingCoordinateEquiv",
+            "Boltzmann.Molecule.UnionScheduleCoordinates.remainingCoordinateEquiv_originalCoordinate",
+            "Boltzmann.Molecule.UnionScheduleCoordinates.scheduleMeasurableEquiv",
+            "Boltzmann.Molecule.UnionScheduleCoordinates.scheduleMeasurableEquiv_phase",
+            "Boltzmann.Molecule.UnionScheduleCoordinates.scheduleMeasurableEquiv_scalar",
+            "Boltzmann.Molecule.UnionScheduleCoordinates.measurePreserving_scheduleMeasurableEquiv"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.UnionScheduleCoordinates.phaseMeasurableEquiv",
+            "Boltzmann.Molecule.UnionScheduleCoordinates.scalarMeasurableEquiv"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.UnionScheduleCoordinates.UnionResidual",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "c4fa024aa35a95a28612213d814e7f9e0c002838cbf556aa0e6d34d427779d6e"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionScheduleCoordinates.remainingCoordinateEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "31eecd1014f3e8108c74501f3962da5da40a0a3b03dc945808423f3b3a622b4a"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionScheduleCoordinates.remainingCoordinateEquiv_originalCoordinate",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "93b7f389b80876e8ce938c2a92146aaddae0af39157552404587252b98de09b0"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionScheduleCoordinates.scheduleMeasurableEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "00b90720e057bbfd8f00b8732cf0862d262bf93740423fb30a6963728858ede1"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionScheduleCoordinates.scheduleMeasurableEquiv_phase",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "35b287355d7974f69741aa768cd4417b53e9a5f97709c11b1633925dc5947186"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionScheduleCoordinates.scheduleMeasurableEquiv_scalar",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "dfca75e911219cb97884018a064c26325aaf7186a387c364f298fe53da67491e"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionScheduleCoordinates.measurePreserving_scheduleMeasurableEquiv",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0fba469fdee128ec4f81d439f538fe39258334bf6f3f8616c3845f12a71a6206"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionScheduleCoordinates.phaseMeasurableEquiv",
+            "kind": "def",
+            "private": true,
+            "sha256": "92d37e93baea64e4a97314bd8eb16919d1fc7cde1f4a988bdc974c35e4a8c493"
+          },
+          {
+            "name": "Boltzmann.Molecule.UnionScheduleCoordinates.scalarMeasurableEquiv",
+            "kind": "def",
+            "private": true,
+            "sha256": "df9b1548ca0813c16a997542311bf24278ac10b7c25ce1a738867fd9c4f84715"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence}\n",
+          "variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily) (first second : Finset M.Atom)\n",
+          "local notation \"U\" => ComplementVectorCoordinate hpath presentations first second\n",
+          "local notation \"mask\" => unionBranchesAtIndex schedule hpath presentations first second\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.UnionScheduleCoordinates\n"
+      },
+      "contract_sha256": "49f53f206f7b70649e5dd606b8866b786f004ac3c284ed70716770ce9d5001fc",
+      "scratch_receipt": {
+        "source": "tmp/C1870UnionScheduleCoordinates.lean",
+        "source_sha256": "5207f413a4bace3f430bb63cca5b28c0f3c1f8a97690a843f83f9a1b347be47e",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1870UnionScheduleCoordinates.olean",
+          "tmp/C1870UnionScheduleCoordinates.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.771,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c781-own-source-exact-causal-index/results.json",
+        "receipt_sha256": "d4d9c1824d5e8dcdcb6ba8a9e6b5c44f7397b5c06af035cb0a6d7328d43a0789",
+        "log_path": "tmp/c781-own-source-exact-causal-index/C1870UnionScheduleCoordinates.log"
+      }
+    },
+    {
+      "source": "tmp/C1871ActualUnionDecodedSource.lean",
+      "target": "Boltzmann/Molecule/ActualUnionDecodedSource.lean",
+      "source_sha256": "040f3cc2dc7e02c5244b0e4d66ed77167804a547c3aeebdbda9894fb773f99f8",
+      "sha256": "20c4863a401fdb74d8a8ec9051e336378bae1271bbfe3534c5bf69a33509b73f",
+      "lines": 216,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualUnionDecodedSource.originalHybridCoordinates",
+            "Boltzmann.Molecule.ActualUnionDecodedSource.measurePreserving_originalHybridCoordinates",
+            "Boltzmann.Molecule.ActualUnionDecodedSource.ae_originalUnionBlock_decodedHistory"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualUnionDecodedSource.packed_compression",
+            "Boltzmann.Molecule.ActualUnionDecodedSource.scheduled_coordinates_eq_projection"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualUnionDecodedSource.originalHybridCoordinates",
+            "kind": "def",
+            "private": false,
+            "sha256": "49d54d6647099bd6e77a7b06320684cc2b1b9b3ba4c1bc7aa0e12a48fed29e98"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionDecodedSource.measurePreserving_originalHybridCoordinates",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "70d3e435b8c52e69d18f65cd42cfb19b8e177ce9c2dec45c081c565b9a5a0afd"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionDecodedSource.ae_originalUnionBlock_decodedHistory",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "312bf01f0ab8d3032365cbb77b0cd664b45ce386aadf4aec6bdd7a811cad0e34"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionDecodedSource.packed_compression",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "293f2c28dae7d5033cb7ea1a95306d08f7a09cb7c5bdc6e3aed2c25c65fc2669"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualUnionDecodedSource.scheduled_coordinates_eq_projection",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "455d4f62cb4abced7b8c53c730c76f594227a637a46bc73c27b3ac2bd202d92d"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualUnionDecodedSource\n"
+      },
+      "contract_sha256": "ef1596902d4071eac33c07c7e0b2d71a95d6e3d000bb1d17f0892088436a8803",
+      "scratch_receipt": {
+        "source": "tmp/C1871ActualUnionDecodedSource.lean",
+        "source_sha256": "040f3cc2dc7e02c5244b0e4d66ed77167804a547c3aeebdbda9894fb773f99f8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1871ActualUnionDecodedSource.olean",
+          "tmp/C1871ActualUnionDecodedSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.565,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c781-actual-union-decoded-source-exact-packing/results.json",
+        "receipt_sha256": "fd8db7dcc3d2adc5e8baaf280ae10da4eadfcc563efac3b1f00a0ed8b9d545f8",
+        "log_path": "tmp/c781-actual-union-decoded-source-exact-packing/C1871ActualUnionDecodedSource.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.UnionRetainedRootBasis.consumedTopEdges",
+    "Boltzmann.Molecule.UnionRetainedRootBasis.consumedTopEdges_eq_union",
+    "Boltzmann.Molecule.UnionRetainedRootBasis.RetainedVectorEdge",
+    "Boltzmann.Molecule.UnionRetainedRootBasis.nonbond_not_consumed",
+    "Boltzmann.Molecule.UnionRetainedRootBasis.affected_bond_retained_iff_last",
+    "Boltzmann.Molecule.UnionRetainedRootBasis.lastBond",
+    "Boltzmann.Molecule.UnionRetainedRootBasis.RootCoordinate",
+    "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv",
+    "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv_untouched",
+    "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv_class",
+    "Boltzmann.Molecule.UnionRetainedRootBasis.rootCoordinateEquiv_fixed",
+    "Boltzmann.Molecule.UnionRootPhaseTransport.RootPhaseBlocks",
+    "Boltzmann.Molecule.UnionRootPhaseTransport.rootPhaseEquiv",
+    "Boltzmann.Molecule.UnionRootPhaseTransport.rootPhaseEquiv_apply_basis",
+    "Boltzmann.Molecule.UnionRootPhaseTransport.measurePreserving_rootPhaseEquiv",
+    "Boltzmann.Molecule.UnionRootPhaseTransport.originalRetainedReader",
+    "Boltzmann.Molecule.UnionRootPhaseTransport.measurable_originalRetainedReader",
+    "Boltzmann.Molecule.UnionRootPhaseTransport.originalRetainedReader_basis",
+    "Boltzmann.Molecule.UnionRootPhaseTransport.measurePreserving_originalRetainedReader",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.CompressedPrefix",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.instMeasurableSpaceCompressedPrefix",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_zero",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_succ",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix_zero",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.measurable_decodeCompressedPrefix",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.measurable_compressPrefix",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix_append",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_truncate_succ",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_old_output",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_last_compressed",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressPrefix_decode",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_last_time",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_last_remaining",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.compressedBottom",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_bottom",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_consumed",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_compressPrefix_of_consumed_agree",
+    "Boltzmann.Molecule.ActualMaskPrefixCoordinates.decodeCompressedPrefix_compressPrefix_eq_iff",
+    "Boltzmann.Molecule.UnionComplementVectorCoordinates.ComplementVectorCoordinate",
+    "Boltzmann.Molecule.UnionComplementVectorCoordinates.retainedVectorEdgeEquiv",
+    "Boltzmann.Molecule.UnionComplementVectorCoordinates.complementPhaseEquiv",
+    "Boltzmann.Molecule.UnionComplementVectorCoordinates.complementPhaseEquiv_apply",
+    "Boltzmann.Molecule.UnionComplementVectorCoordinates.measurePreserving_complementPhaseEquiv",
+    "Boltzmann.Molecule.UnionComplementVectorCoordinates.originalCoordinates",
+    "Boltzmann.Molecule.UnionComplementVectorCoordinates.originalCoordinates_eq_comp",
+    "Boltzmann.Molecule.UnionComplementVectorCoordinates.originalCoordinates_eq_history",
+    "Boltzmann.Molecule.UnionComplementVectorCoordinates.measurePreserving_originalCoordinates",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.prefixMeasurableEquiv",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.decodePrefix_bottom",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.decodePrefix_compress",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedHistory",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.measurable_decodedHistory",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedHistory_bottom",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.measurable_decodedOutputs",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs_compress",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs_remaining",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.decodedOutputs_time",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.projectHistory",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.measurable_projectHistory",
+    "Boltzmann.Molecule.ActualMaskHistoryPacking.projectHistory_decodedHistory",
+    "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.unionBranchesAtIndex",
+    "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.mem_unionBranchesAtIndex",
+    "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.atomKind_eq_overlap_of_mem",
+    "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.unionBranchesAtIndex_eq_empty_of_collision",
+    "Boltzmann.Molecule.ActualUnionSourcePrefixRecovery.ae_decode_compress_original_history",
+    "Boltzmann.Molecule.UnionScheduleCoordinates.UnionResidual",
+    "Boltzmann.Molecule.UnionScheduleCoordinates.remainingCoordinateEquiv",
+    "Boltzmann.Molecule.UnionScheduleCoordinates.remainingCoordinateEquiv_originalCoordinate",
+    "Boltzmann.Molecule.UnionScheduleCoordinates.scheduleMeasurableEquiv",
+    "Boltzmann.Molecule.UnionScheduleCoordinates.scheduleMeasurableEquiv_phase",
+    "Boltzmann.Molecule.UnionScheduleCoordinates.scheduleMeasurableEquiv_scalar",
+    "Boltzmann.Molecule.UnionScheduleCoordinates.measurePreserving_scheduleMeasurableEquiv",
+    "Boltzmann.Molecule.ActualUnionDecodedSource.originalHybridCoordinates",
+    "Boltzmann.Molecule.ActualUnionDecodedSource.measurePreserving_originalHybridCoordinates",
+    "Boltzmann.Molecule.ActualUnionDecodedSource.ae_originalUnionBlock_decodedHistory"
+  ]
+}

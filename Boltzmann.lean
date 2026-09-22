@@ -2643,6 +2643,8 @@ import Boltzmann.Molecule.ActualLayerCycleReflection
 import Boltzmann.Molecule.ActualLayerFeedbackInputs
 import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
 import Boltzmann.Molecule.ActualLineSkeletonBondCount
+import Boltzmann.Molecule.ActualMaskHistoryPacking
+import Boltzmann.Molecule.ActualMaskPrefixCoordinates
 import Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit
 import Boltzmann.Molecule.ActualMaskedComplementProfileProduct
 import Boltzmann.Molecule.ActualMaskedLocalResidualTransport
@@ -2729,7 +2731,9 @@ import Boltzmann.Molecule.ActualTerminalFreeBirth
 import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
+import Boltzmann.Molecule.ActualUnionDecodedSource
 import Boltzmann.Molecule.ActualUnionSourceNestedFactors
+import Boltzmann.Molecule.ActualUnionSourcePrefixRecovery
 import Boltzmann.Molecule.ActualVectorClockGluing
 import Boltzmann.Molecule.ActualVectorClockSignedGluing
 import Boltzmann.Molecule.ActualVectorCutRoute
@@ -5090,6 +5094,10 @@ import Boltzmann.Molecule.TrajectoryPiecePointwiseFreeFlight
 import Boltzmann.Molecule.TrajectoryPieceTransport
 import Boltzmann.Molecule.TrajectoryPieceUniqueness
 import Boltzmann.Molecule.TrajectoryPieceVirtualPhaseContact
+import Boltzmann.Molecule.UnionComplementVectorCoordinates
+import Boltzmann.Molecule.UnionRetainedRootBasis
+import Boltzmann.Molecule.UnionRootPhaseTransport
+import Boltzmann.Molecule.UnionScheduleCoordinates
 import Boltzmann.Molecule.WeightedResidualEventComposition
 import Boltzmann.Spikes.CollisionKernel
 import Boltzmann.Spikes.FlowTotalization
