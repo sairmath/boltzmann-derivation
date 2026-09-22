@@ -23,6 +23,17 @@ this is not a fresh proof-by-proof audit of every chapter.
 
 ## Labels and evidence rules
 
+C776 removes two concrete local debts: original-root-to-retained-vector
+volume transport, and the actual complementary inverse-test joint L1/Fubini
+and bottom-integrated limit. [Exact declarations and calls](ACTUAL_COMPLEMENT_RESIDUAL_TRANSPORT_C776.md).
+Eight modules1759L/38public38private; all eight current scratch hashes strict0.
+Production46380 actual0/build92.400s/all10strict211.129s; ROOT receipt PASS.
+One unchanged full gate and push pending. P8.14/P8.18/P9.9 remain partial:
+the causal reduced output/time-to-residual source law and complete actual
+operator application are not inferred from the inverse-test limit.
+C775 COMPLETE/PUSHEDd3c4b758, full44057 actual0/114.228s, finalizer77877
+actual0/safeMAINFF/push/exactreadback. Its pending prose below is historical.
+
 C775 proves the actual masked vector/clock integral and literal complementary
 residual slice; [declarations, paper premises and downstream calls](ACTUAL_MASKED_VECTOR_CLOCK_C775.md).
 Five modules739L/16public2private, all current scratch hashes strict0.
@@ -136,6 +147,7 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 | Local node | Label | Exact evidence / boundary |
 |---|---|---|
 | P8.14 native joint boundary identity | proof-closed | The two `GeneralCutNativeBoundaryLaw` measure/test identities above; mixed-fixed operator identification is separate. |
+| P8.14 complementary source basis and whole inverse-test slice limit | proof-closed | C776 `ActualVectorRootBasisTransport.measurePreserving_originalRetainedReader` proves the exact original vector-source/all-fixed-volume image; `ActualResidualSliceJointLimit.integrable_and_tendsto_joint_complementResidual` derives actual joint L1/Fubini and bottom-integrated convergence for SAME compact Q. Complement/schedule charts and constructed normalized local-product profiles supply literal inputs. Causal radial source transport is still distinct. [Declarations/premises/calls](ACTUAL_COMPLEMENT_RESIDUAL_TRANSPORT_C776.md). |
 | P8.14 actual masked vector/clock composition | proof-closed | `M.ActualMaskedVectorClockIntegral.lintegral_masked_originalVectorClock_actualOutputs` proves the SAME joint Q and actual anchored factor identity on the original vector/time source, with its dependent fixed fiber. `M.ActualConsumedResidualSlice.ae_originalVectorBlock_literalResidual_reconstruction` supplies its own zero-slice reconstruction. Full native radial/contact transport and joint limit remain separate. [C775 mapping](ACTUAL_MASKED_VECTOR_CLOCK_C775.md). |
 | P9.1 actual component norm endpoints; P9.2 listed native gains; P9.3 listed selected gains | proof-closed | At each linked declaration's displayed structural/input scope. Parent coverage and application are separate tasks, not missing local proofs. |
 | P9.8 rooted, ancestor energy-only, C763 forest common B, C764 feedback/whole-clock | proof-closed | Named above; the partition, target geometry, feedback selection and local clock laws are constructed, not supplied. C766 now supplies the original multilayer (9.84)--(9.85); actual operator application remains separate. |

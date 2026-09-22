@@ -1,5 +1,46 @@
 # Paper-to-Lean crosswalk
 
+## C776: complementary source basis and joint residual-slice limit
+
+The original vector-chain source, jointly with ALL original fixed-parameter
+volume, now maps to literal retained-edge volume with coefficient one.
+Exact bottom/unconsumed-output and dependent scheduled-block charts retain
+every empty edge and signed scalar. The SAME continuous compact Q has
+every-bottom slice L1, joint L1/Fubini and the whole bottom-integrated limit
+to the existing residual-Dirac pairing. Actual complementary local-product
+profiles supply their own compactness, unit mass and exact real scaling.
+The reduced O local radial transport is proved on native remaining phases
+and ONE clock, including the mask consuming both phase branches.
+[Actual declarations, paper premises, residuals and downstream calls](ACTUAL_COMPLEMENT_RESIDUAL_TRANSPORT_C776.md).
+
+Eight modules1759L/38public38private;19paths5081imports11012internaledges,
+32564blueprint30412audit. All eight current scratch hashes strict0:
+1819 18.375s;1820 18.514s;1821 15.993s;1822 18.149s;
+1823 18.193s;1824 17.096s;1825 17.305s;1826 16.836s.
+ROOT full source/paper review; default compiler budgets unchanged.
+Failed elaboration logs retained; successful sibling receipts reused.
+Production46380 actual0/build92.400s/all10 actual-path strict211.129s.
+ROOT receipt review PASS, including30412 unique standard-axiom entries.
+Proof/registry treeec53b4f946ef4bce0cd1b4a2cbf31ef37b567548 is frozen.
+One unchanged full gate next; C776 commit and push not yet claimed.
+
+P8.14/P8.18/P9.9 remain partial. The missing theorem is the actual CAUSAL
+complementary output/time-to-residual measure transport and its exact
+zero-insertion image. A joint inverse-test limit is not that physical
+source law. Keep earlier-history correlations, one radial Jacobian and
+the inverse-Jacobian/printed-flux ratio off contact; do not restrict ambient
+AE facts to the consumed-zero slice or exchange separate child limits.
+P9.8 scalar/clock endpoint stays closed; physical operator use is separate.
+Four MAIN reviewer edits and external proof ownership are preserved.
+
+C775 COMPLETE/PUSHEDd3c4b7582f850330cec61008b4537cfcbf15cd20,
+treec87824d366e5a8def62c259b52506576b3477317:
+production65166 actual0/build73.658s/all7strict151.947s;
+unchangedfull44057 actual0/114.228s; finalizer77877 actual0,
+safe MAIN FF/ordinary push/exact remote readback.
+Full log acd4db8eddaa90b81364f7f9bffb7175082a071f5bf922106f1eb4107ef9b91e.
+Earlier pending-C775 prose below is historical.
+
 ## C775: actual masked vector/clock composition and complementary residual slice
 
 The actual consumed O-copy mask now enters the proved anchored integral

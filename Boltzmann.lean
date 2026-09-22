@@ -2587,6 +2587,9 @@ import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
 import Boltzmann.Molecule.ActualCollisionWordReachability
 import Boltzmann.Molecule.ActualCollisionWordTransferIntegral
 import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
+import Boltzmann.Molecule.ActualComplementProductProfile
+import Boltzmann.Molecule.ActualComplementScheduleVolume
+import Boltzmann.Molecule.ActualComplementVectorTransport
 import Boltzmann.Molecule.ActualCompositeWeakEvent
 import Boltzmann.Molecule.ActualConsumedResidualSlice
 import Boltzmann.Molecule.ActualContactClockBoundary
@@ -2674,6 +2677,9 @@ import Boltzmann.Molecule.ActualProjectedClockDomain
 import Boltzmann.Molecule.ActualProjectedRootClockSections
 import Boltzmann.Molecule.ActualProjectedRootClockVolume
 import Boltzmann.Molecule.ActualRegularLocalEnergy
+import Boltzmann.Molecule.ActualResidualSliceApproximation
+import Boltzmann.Molecule.ActualResidualSliceJointLimit
+import Boltzmann.Molecule.ActualResidualSliceJointMeasurability
 import Boltzmann.Molecule.ActualRootClockDomain
 import Boltzmann.Molecule.ActualRootClockFubini
 import Boltzmann.Molecule.ActualRootClockVolume
@@ -2707,6 +2713,7 @@ import Boltzmann.Molecule.ActualVectorClockGluing
 import Boltzmann.Molecule.ActualVectorCutRoute
 import Boltzmann.Molecule.ActualVectorDeletionCutReadback
 import Boltzmann.Molecule.ActualVectorJointCutReadback
+import Boltzmann.Molecule.ActualVectorRootBasisTransport
 import Boltzmann.Molecule.ActualVectorSourceProfileFactors
 import Boltzmann.Molecule.AllLineAtomPrefixAssembledMotion
 import Boltzmann.Molecule.AllLineAtomPrefixBondOrientation
@@ -4777,6 +4784,7 @@ import Boltzmann.Molecule.LineTraversalSpliceNodup
 import Boltzmann.Molecule.LineTraversalTransport
 import Boltzmann.Molecule.LocalAdmissibleCollisionContact
 import Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch
+import Boltzmann.Molecule.MaskedOverlapResidualTransport
 import Boltzmann.Molecule.MaximalOvSegmentCollisionBoundaries
 import Boltzmann.Molecule.MeasurableAgreeingPriorityPartition
 import Boltzmann.Molecule.MeasurablePartialEquivBranchSeries
