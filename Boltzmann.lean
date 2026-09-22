@@ -2633,6 +2633,10 @@ import Boltzmann.Molecule.ActualFortyFourFixedCarriers
 import Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks
 import Boltzmann.Molecule.ActualFortyFourTwoTopMarks
 import Boltzmann.Molecule.ActualFourComponentFullCarriers
+import Boltzmann.Molecule.ActualFullKernelJointPairing
+import Boltzmann.Molecule.ActualFullKernelOutputReadback
+import Boltzmann.Molecule.ActualFullKernelProfileLimit
+import Boltzmann.Molecule.ActualFullKernelSignedTransport
 import Boltzmann.Molecule.ActualGlobalFreeFixedRoute
 import Boltzmann.Molecule.ActualGlobalFreeRouteReadback
 import Boltzmann.Molecule.ActualInternalCopyRoute
@@ -2664,10 +2668,14 @@ import Boltzmann.Molecule.ActualMixedSingleComponentPresentation
 import Boltzmann.Molecule.ActualNativeComplementProfileLimit
 import Boltzmann.Molecule.ActualNativeUnionProfileLimit
 import Boltzmann.Molecule.ActualNestedConsumedMask
+import Boltzmann.Molecule.ActualNestedFullBondKernel
+import Boltzmann.Molecule.ActualNestedFullKernelSource
 import Boltzmann.Molecule.ActualNestedMaskedProfiles
 import Boltzmann.Molecule.ActualNestedMaskedRemainder
+import Boltzmann.Molecule.ActualNestedNativeRootTransport
 import Boltzmann.Molecule.ActualNestedParentClassSplit
 import Boltzmann.Molecule.ActualNestedRootOutputReadback
+import Boltzmann.Molecule.ActualNestedRootProfileLimit
 import Boltzmann.Molecule.ActualNestedRootSource
 import Boltzmann.Molecule.ActualNestedUnionClassAllocation
 import Boltzmann.Molecule.ActualNestedUntouchedVolume

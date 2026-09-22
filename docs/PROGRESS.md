@@ -1,5 +1,40 @@
 # Progress log
 
+## C784: independent full nested kernels and original profile pairing
+
+The independently defined actual full FF selected-chain / FX copy-and-
+retained-chain kernels now reproduce the WHOLE original union source.
+Actual FF/FX/X output-star readback is pointwise even off the diagonal.
+The literal inherited three-output profile pairing has finite ordered
+absolute integral, exact native joint signed integral and BOTH original
+regular/nonfull common limits, retaining ALL fixed phases and signed clocks.
+[Declarations, paper inputs, residuals and downstream calls](ACTUAL_FULL_KERNEL_PAIRING_C784.md).
+
+Eight modules2019L/96public47private;19paths/5161imports/11172edges/
+33100blueprint/30948audit. All eight current scratch hashes strict0.
+Production30219 REAPED actual0: build117.816s/all10 actual-path strict213.823s,
+frozen treebf8c60a51c31b469a331aaeb943ebdc955b67a04.
+ROOT and independent staged/production receipt QA PASS; complete30948-name
+audit contains only standard axioms. Every proof/header/context byte is
+preserved, each public registered once, private declarations excluded.
+Only six evidence documents change after production; one unchanged stable-index
+full gate follows. This pre-final-gate snapshot claims no C784 commit/push;
+the verified checkpoint message records its actual final gate and code tree.
+
+The standalone mixed-fixed operator's exact parameter/carrier readback,
+required actual tests, arbitrary legal operations, deletion/replacement,
+splitting and Q_M/partition domination remain. Full-kernel source and the
+common-profile pairing are no longer listed as missing. P8.14/P8.18/P9.9
+and Section6/Main parents stay partial; external ownership is unchanged.
+
+C783 COMPLETE/PUSHED81e2e545d31d002614f3554d38083e46fbfa688b,
+tree4577bb518a3af2f0bfcc61a7d6a76152bce62778. Production22350 actual0:
+build252.984s/all19strict363.535s; unchangedfull27078 actual0/114.016s,
+logfe521fd680c4aa9204e66e57aba78d476913a8843624eddf3c5c449c1d7b510d.
+Finalizer96681 actual0/safe MAIN FF/ordinarypush/exactremote readback.
+Four MAIN reviewer edits preserved. Older pending C783 prose is historical.
+
+
 ## C783: actual ordered nested-root source and original local profiles
 
 The WHOLE original union vector source now equals its ordered actual
