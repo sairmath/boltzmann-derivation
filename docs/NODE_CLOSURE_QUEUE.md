@@ -1,0 +1,155 @@
+# Node closure queue and reviewer handoff
+
+Execution ledger maintained by ROOT, initialized from the user's C763 audit
+and C764 P9.8 correction on 2026-09-21. It tracks work, evidence, residual
+premises and ownership; it does not replace the blueprint reviewer's semantic
+status table. Nodes absent from the audit are unreviewed, not presumed open.
+A numbered parent and its local proved children are not additive work units.
+
+At each verified milestone ROOT updates only changed node rows and provides
+this file, the linked proof map, frozen source/header hashes, verification
+receipt and commit identifier. The reviewer checks the paper-hypothesis and
+actual-call correspondence, then reconciles blueprint colors. A review reply
+should name the node, declaration, exact premise/call-site discrepancy and
+requested correction. ROOT incorporates accepted corrections in the next
+batch. Unrelated concurrent MAIN blueprint/status edits are preserved.
+
+Baseline: C763 `f8950f436faddaae4bfc3c39ea5dccf3254c53f7`, with C764
+`82f3f4e965ab48af11990a65b25aa6b76eba9512` already verified and pushed.
+The reviewer-provided MAIN status snapshot has SHA256
+`4b23d776e84955ca23fe3e2e651afb884c441b8a71255b33425203a474f56a51`.
+Parent judgments below inherit that bounded audit unless explicitly updated;
+this is not a fresh proof-by-proof audit of every chapter.
+
+## Labels and evidence rules
+
+- **proof-closed:** the named local conclusion is proved under its displayed
+  original/structural hypotheses; upstream applicability is a separate task.
+- **partial:** proved constituents exist, but full paper scope/application is
+  not yet certified by this route.
+- **open-internal:** a specifically identified internal target remains a
+  conclusion-shaped input in the audited consumer.
+- **needs-audit:** the complete producer or source correspondence has not been
+  established by this audit; this does not assert that no producer exists.
+- **external-owned:** a worker assignment, not theorem completion. Accepted
+  Alexander/BFK literature certificates are separately identified below.
+
+A new record, wrapper, registry entry or assumed analytic conclusion does not
+change a parent to proof-closed. Original induction hypotheses are not new
+proof debt. Namespace abbreviations: `M = Boltzmann.Molecule`,
+`E = Boltzmann.Estimates`, `Main = Boltzmann.Main`; many Section 9 namespaces
+remain under `M` although their files are in `Estimates`.
+
+## Numbered parent nodes
+
+Each unchecked item is a reviewer action, not a request to reprove the named
+completed local theorem. Ordinary structural hypotheses and original induction
+hypotheses must not be relabeled as missing proofs merely because they are inputs.
+
+| Node | Label | Existing exact evidence | Next check / ownership |
+|---|---|---|---|
+| P7.2 | partial | `M.proposition72NaturalCapFamilyF_fixedSizeRhoFiber_finite` and `M.LabeledMolecule.definition71Rho_le_exactFRhoBound` in [NaturalCapCountingScope](../Boltzmann/HardSphere/Proposition72NaturalCapCountingScope.lean). | [ ] Match the literal parameter hierarchy and quantitative paper count. The file's stronger uniform-counting statement is a definition, not a proof of P7.2. ROOT integration; avoid duplicating external first-five counting work. |
+| P7.5 | partial | `M.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedLIntegral_literalEquation78` and `definition73FullRegularAssociatedIntegral_literalEquation78` in [LiteralRegularAssociatedIntegral](../Boltzmann/Molecule/Definition73LiteralRegularAssociatedIntegral.lean); `M.Definition75SmallestAtomRemovalInput.allOCompletedBeforeCollisionEnabled_after_head_iff` in [HeadRemovalAllOEnabling](../Boltzmann/Molecule/Definition75HeadRemovalAllOEnabling.lean). | [ ] Supply/check the physical molecule-indicator equality on the actual paper input; the local regular-source and head-removal identities are already proved. ROOT/source integration, coordinated with P3.25's worker. |
+| P8.14 | partial | `M.GeneralCutNativeBoundaryLaw.map_retainedFixedBottom_joint_eq_nativeBoundary_restrict_compressed` and `lintegral_retainedFixedBottom_joint_eq_nativeBoundary_restrict_compressed` in [GeneralCutNativeBoundaryLaw](../Boltzmann/Molecule/GeneralCutNativeBoundaryLaw.lean). | [ ] Identify the correlated native boundary law with the required mixed-fixed operator composition. The proved law retains selected-O correlations and original fixed-bottom parameters; it does not assert this remaining identification. ROOT Section 8. |
+| P8.18 | partial | `M.ActualNonfullJointTreeLimit.tendsto_componentRefinedKernel_canonical_nonfull_joint_compact` and `tendsto_terminalChronologicalKernel_canonical_nonfull_joint_compact` in [ActualNonfullJointTreeLimit](../Boltzmann/Molecule/Definition818ActualNonfullJointTreeLimit.lean). | [ ] Complete domination for the allowed cut/deletion/splitting sequences and actual `Q_M`/partition-restricted inputs. Existing all-C common-profile, joint, compact-test cut-tree limits are not missing. ROOT Section 8; distributional identities are permitted. |
+| P9.1 | partial | `ActualTwoComponentNativeSharpBound.exists_actual_joint_kernel_and_native_sharp_bound`; `ActualSingleFixedComponentSharpLogBound.exists_actual_joint_kernel_and_sharp_log_bound`; `ActualFourComponentSharpLogBound.exists_full_family_memLp_integrable_and_abs_associatedIntegral_le_log`; `ActualEmptyComponentOwnNormBound.exists_full_family_source_eq_ambient_and_own_norm_bound`. See [two](../Boltzmann/Estimates/ActualTwoComponentNativeSharpBound.lean), [three](../Boltzmann/Estimates/ActualSingleFixedComponentSharpLogBound.lean), [four](../Boltzmann/Estimates/ActualFourComponentSharpLogBound.lean), [empty](../Boltzmann/Estimates/ActualEmptyComponentOwnNormBound.lean). | [ ] Audit/assemble all clauses and exact application inputs. These actual component source/norm endpoints are proof-closed locally; do not reopen their geometry, carriers or source-L1 conclusions. ROOT Section 9. |
+| P9.2 | partial | `ActualSingleFixedCParameterCompositeNativeGain.exists_actual_joint_kernel_and_parameter_composite_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedNativeGain.exists_actual_joint_kernel_and_weighted_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedPairNativeGain.exists_actual_joint_kernel_and_weighted_pair_sharp_gain` and its O counterpart. Also [empty weighted](../Boltzmann/Estimates/ActualEmptyComponentWeightedOwnNormGain.lean) `exists_full_family_weighted_own_norm_gain` and [full weighted](../Boltzmann/Estimates/ActualFourComponentWeightedOwnNormGains.lean) `exists_full_family_external_and_pair_weighted_gains`. | [ ] Match the complete printed hypotheses and the inputs actually used by the cutting argument. Arbitrary fixed-reader parameters, same unselected sharp norms, legal pair exclusions and both fixed sides already have concrete consumers. ROOT Section 9. |
+| P9.3 | partial | [ActualThirtyThreeAComponentSharpGain](../Boltzmann/Estimates/ActualThirtyThreeAComponentSharpGain.lean) `exists_original_fixed_ports_sharp_gain_and_profile_pairing`; [OriginalClosedGapChronologicalProfilePairing](../Boltzmann/Estimates/OriginalClosedGapChronologicalProfilePairing.lean) `exists_positive_scale_component_chronological_closed_gap_pairing`; [RegularMarkedFortyFourSharpLogGain](../Boltzmann/Estimates/RegularMarkedFortyFourSharpLogGain.lean) `memLp_integrable_and_abs_selected_jointIntegral_le_upsilon_log`. | [ ] Audit parent scope and actual `Q_M` application. Preserve explicit seven-edge/all-C/regular-marked hypotheses where printed; do not turn common-profile pairing into every-fiber convergence or claim an unproved complementary gain. ROOT Section 9. |
+| P9.8 | partial | [ActualRootedProposition98](../Boltzmann/Estimates/ActualRootedProposition98.lean) `exists_common_velocity_projected_clock_prefactor`; [ActualAncestorEnergyOnlyPrefactor](../Boltzmann/Estimates/ActualAncestorEnergyOnlyPrefactor.lean) `exists_common_ancestor_velocity_projected_clock_prefactor`; [ActualForestCommonPrefactor](../Boltzmann/Estimates/ActualForestCommonPrefactor.lean) `exists_common_gaussian_projected_clock_prefactor`; [ActualFeedbackWholeClock](../Boltzmann/Estimates/ActualFeedbackWholeClock.lean) `exists_feedback_whole_clock_prefactor`. | [ ] Finish/review the actual multilayer assembly and paper-parameter alignment after the C765 candidate chain below. Rooted clocks, energy-only ancestor bounds, actual forest partition/common B, C-only feedback deletion, total/per-cluster budgets and whole original single-layer projected clocks are already proved. ROOT owns current work. |
+| P9.9 | needs-audit | MAIN identifies the target as (9.109)–(9.111). Bounded production searches for `Proposition99`, `Proposition 9.9`, `9.109`, `9.111` did not identify a complete named actual-cutting/Y-volume producer. | [ ] Locate or construct the exact linear-contraction/velocity-box volume consumer and its application. Search limitations are not evidence that all ingredients are absent. ROOT Section 9; do not mark proof-closed from P9.8 alone. |
+| P10.4 | partial | `M.AssociatedTopologicalReduction.noTwoOvSegments_of_regularContact` in [PhysicalNoTwoRegular](../Boltzmann/Molecule/Section10/PhysicalNoTwoRegular.lean); `M.MoleculeData.WellFormed.definition73FullRegularAssociatedMeasure_restrict_eq_zero_of_not_noTwoOvSegments` and its scheduled-joint version in [PhysicalNoTwoMeasure](../Boltzmann/Molecule/Section10/PhysicalNoTwoMeasure.lean). | [ ] Audit all nine clauses and source-family applications. Physical regular-source NoTwo and null exclusions are genuine proved results, not wholly absent geometry. Section 10 worker / integration. |
+| P11.24 | needs-audit | `M.RawIncidence.Definition1123LayerSelection.p1124_conclusion` in [Proposition1124](../Boltzmann/Molecule/Cutting/Proposition1124.lean) proves the displayed conclusion with forest, attachment, ascent, first-exit and quantitative inputs. | [ ] Resolve model-to-paper hypotheses and goodness correspondence; neither a conditional assembled theorem nor a finite-model diagnostic closes/refutes the printed original endpoint. Section 11 worker / integration. |
+| P12.10 | partial | `M.RawIncidence.p1210_exists_thirtyThreeA_of_turning_step_on`, `p1210_exists_thirtyThreeA_of_ovCycle_on`, and `p1210_conclusion` in [Proposition1210](../Boltzmann/Molecule/Cutting/Proposition1210.lean). | [ ] Derive global `#33A >= #cyclic-components/4` and required component accounting. `p1210_conclusion` explicitly lacks that clause and retains `hfours`; selected turning-step results remain proved. Sections 12–13 worker. |
+| P12.18 | open-internal | `M.RawIncidence.q1217_residual_complete_cutting` in [Prop1217Proof](../Boltzmann/Molecule/Cutting/Prop1217Proof.lean) proves the complete residual cutting consequence, but takes `hobl : proposition1217Prop1218Obligation`. | [ ] Produce that internal obligation from Section 13 and check all original conclusions. The inspected consumer explicitly does not prove P12.18; do not promote the parent because the obligation is registered. Sections 12–13 worker, not a permitted external certificate. |
+| P15.10 | partial | `M.MoleculeData.section15MaintrOptionOne_up_counts_of_noTwo`, `section15MaintrOptionOne_down_counts_of_noTwo` in [Section15MaintrOptionOne](../Boltzmann/Molecule/Cutting/Section15MaintrOptionOne.lean); `section15MaintrUpOptionTwoExecution_atomCount` in [Section15MaintrUpExecution](../Boltzmann/Molecule/Cutting/Section15MaintrUpExecution.lean). | [ ] Complete quantitative Option-2 and original Y1 goodness scope; retain completed actual execution/Option-1 counts. Section 15 worker; [worker ledger](../docs/WORKER_SECTION15_STATUS.md) separates these claims. |
+| P15.1 | partial | `M.RawIncidence.section15_exists_initial_tree_and_growth_chain` in [Section15GrowthChain](../Boltzmann/Molecule/Section15GrowthChain.lean), actual initial/growth cuts, and complete TRANS local macros. | [ ] Assemble full operation/splitting sequence, subcase bound and original good/bad gain, including nonfull inputs. Do not assume fullness in the final paper target or mistake graph-growth length for subcase count. Section 15 worker. |
+| P6.1 | partial | `E.CommonProposition61Bounds` is an exact target definition in [RepresentationNeutralMainEstimates](../Boltzmann/Estimates/Proposition325RepresentationNeutralMainEstimates.lean); downstream transport/assembly is proved. | [ ] Supply a complete producer of (6.1)–(6.2) for actual recursive `fA`, rather than a record field containing the target. Section 14 / ROOT integration; detailed Section 14 clauses require their own audit. |
+| P6.2 | partial | `E.CommonProposition62Bounds` is the exact target; `E.RepresentationNeutralMainEstimates.proposition62At`, `cumulantBound`, `errorBound` are consumers in the [same module](../Boltzmann/Estimates/Proposition325RepresentationNeutralMainEstimates.lean). | [ ] Assemble actual counting/operator/local-estimate/cutting inputs into (6.3)–(6.4). Earlier-layer P6.1 is an original induction hypothesis, not an extra external certificate. ROOT Section 9.2/integration. |
+| P6.3 | partial | `E.CommonProposition63Bounds` is the exact target in the [same module](../Boltzmann/Estimates/Proposition325RepresentationNeutralMainEstimates.lean); conditional propagation/final-rate assembly exist. | [ ] Supply the original truncation-error estimate using P9.7 and P15.1 in their respective roles. ROOT integration plus Section 15 worker. |
+| Theorem 1 | needs-audit | `Main.TheoremOneClassicalExplicitRateStatement` is a target definition in [TheoremOneClassicalStatement](../Boltzmann/Main/TheoremOneClassicalStatement.lean); `E.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1` in [FinalRateClosure](../Boltzmann/Estimates/PageSixtyTwoCommonFinalRateClosure.lean), and `Main.exists_pos_concreteMainStatementModel_correlationError_positiveTime_le_paperTheta_of_contextFamily` in [PositiveTimeContextFamily](../Boltzmann/Main/PositiveTimeContextFamily.lean) are genuine downstream proofs. | [ ] Produce the input estimates/context under original assumptions and accepted certificates, and check solution/dimension scope. The explicit-rate wrapper receives the target proof; the positive-time theorem receives `PositiveTimeAnalyticInputs`. Conditional parents remain unclosed. ROOT final integration. |
+
+### P9.7 and representation reviews
+
+| Node | Label | Existing exact evidence | Next check / ownership |
+|---|---|---|---|
+| P9.7 | partial | `M.RawIncidence.proposition123EstimateNineFiftyOne` in [GainBranches](../Boltzmann/Molecule/Cutting/GainBranches.lean) records (9.51), not its proof or the whole proposition. The existing finite-cutting and gain branches, including `q1217_residual_complete_cutting` above, must be reused at their displayed scope. | [ ] Assemble actual `Q_M`, both F/Ferr inputs, legal operation sequences, subcase count, elementary classification and final gain. P12.18 remains an internal input on the audited route. ROOT integration with Sections12–13 worker; no new development in their owned files. |
+| Deletion/refinement semantics | needs-audit | [RefinementLimitation](../Boltzmann/Molecule/Cutting/RefinementLimitation.lean) isolates the legacy ambient-survivor representation's absent replacement bonds. This is an implementation diagnosis, not a refutation of printed Definitions8.1/12.8. | [ ] Repair or bypass each affected consumer through a proved actual-deletion correspondence; preserve existing correct deletion constructions. Sections12–13 worker plus ROOT integration. |
+| Main solution class/dimension | needs-audit | [TheoremOneClassicalStatement](../Boltzmann/Main/TheoremOneClassicalStatement.lean) and [CommonRemainderL1Boundary](../Boltzmann/Estimates/PageSixtyTwoCommonRemainderL1Boundary.lean) identify the solution and remainder-to-L1 scope. | [ ] Check the original dimension and solution class at the actual final application; no silent restriction or stronger universal target. Existing scoped differentiable-representative/gradient results are not reopened. |
+
+## Local green entries that must not be reopened
+
+| Local node | Label | Exact evidence / boundary |
+|---|---|---|
+| P8.14 native joint boundary identity | proof-closed | The two `GeneralCutNativeBoundaryLaw` measure/test identities above; mixed-fixed operator identification is separate. |
+| P9.1 actual component norm endpoints; P9.2 listed native gains; P9.3 listed selected gains | proof-closed | At each linked declaration's displayed structural/input scope. Parent coverage and application are separate tasks, not missing local proofs. |
+| P9.8 rooted, ancestor energy-only, C763 forest common B, C764 feedback/whole-clock | proof-closed | Named above; the partition, target geometry, feedback selection and local clock laws are constructed, not supplied. Full multilayer P9.8 remains separate. |
+| P15.4 literal source theorem | proof-closed | `M.RawIncidence.section15_source_proposition154` in [Section15SourceTransversalClosure](../Boltzmann/Molecule/Section15SourceTransversalClosure.lean), all four local clauses with displayed structural hypotheses. |
+| P15.6 both actual directions/counts | proof-closed | `M.MoleculeData.section15TransDn_exists_proposition156_of_noTwo` and `section15TransUp_exists_proposition156_of_noTwo` in [TRANSDN](../Boltzmann/Molecule/Cutting/Section15TransProposition156.lean) / [TRANSUP](../Boltzmann/Molecule/Cutting/Section15TransUpProposition156.lean). Upstream NoTwo applicability and P15.1 are separate; physical goodness is not a missing local P15.6 clause. |
+
+## Ownership and accepted external boundaries
+
+| Boundary | Label | Reviewer treatment |
+|---|---|---|
+| P3.25 | external-owned | Explicit current user assignment. Existing exact-root-fiber target `M.Proposition325ExactRootFiberExistence` and proved `Proposition325Existence.toExactRootFiber` transport are in [Proposition325ExactRootFiberFormula](../Boltzmann/Molecule/Proposition325ExactRootFiberFormula.lean). Request the worker's exact producer/receipt and integrate it; do not duplicate its proof or infer completion from a formula record. |
+| Alexander | external-owned | Accepted explicit source-exact certificate boundary. `Boltzmann.HardSphere.alexanderOriginalHardSphereRegularityInput` is a constructed provider in [AlexanderOriginalRegularityInput](../Boltzmann/HardSphere/AlexanderOriginalRegularityInput.lean). Preserve exact E/T transfer scope and actual-dynamics application; do not call all Alexander work absent. |
+| BFK | external-owned | Accepted explicit collision-count certificate, including agreed subsystem scope. `Boltzmann.HardSphere.Section15.prescribed_atom_card_le_moleculeCollisionBound` in [Section15MolecularCollisionBound](../Boltzmann/HardSphere/Section15MolecularCollisionBound.lean) is a proved molecular consumer. Trajectory/subsystem/source identification remains an internal application check, not a new freely assumed certificate. |
+
+Sections 10–15 worker ownership does not make their internal target conclusions
+permitted external axioms. Neither accepted literature boundary authorizes a
+new global project axiom, a hidden instance, or a conclusion-shaped source law.
+
+## Active P9.8 batch and exact residual boundary
+
+C765's production/verification status is recorded once in
+[the batch proof map](ACTUAL_MULTILAYER_GAUSSIAN_C765.md). These producers
+remove actual prerequisites; they do not by themselves close the full parent.
+
+| Subnode | Actual producer and hypothesis correspondence | Remaining consumer |
+|---|---|---|
+| Actual temporal layer inputs | `ActualLayerFeedbackInputs.actual_layer_feedback_inputs`, `ActualLayerVelocityTransport.local_energy_O_copy_and_original_product`, `ActualLayerFeedbackPrefactor.exists_actual_layer_feedback_prefactor` construct the actual cut's forest inputs, ordered presentations, local energy/O-copy and original atom product. | Used by `ActualMultilayerFeedbackPrefactor.exists_multilayer_feedback_prefactor`. |
+| Whole multilayer clocks and boundary | `ActualLayerProjectedClockProduct.volume_projectedDomain_le_layerCut_product`, `ActualLayerBoundaryWeightSum.sum_layer_bottom_top_weights`: original clock image, inherited incident ends once, both copies of each crossing bond. | Same multilayer prefactor; no clock independence or singular-measure identity assumed. |
+| Original raw-rho budget | `ActualLayerRecollisionBudget.sum_exact_cluster_rank_le_original_layer_recollision`, `total_deletion_le_definition71Rho`, and `ActualCrossingRhoBudget.card_crossLayerBond_le_definition71Rho`: exact raw-layer transport, actual finite graph ranks, all empty/parallel components retained. | Supply deletion and crossing bounds to the final C765 producer, not as new budget assumptions. |
+| Same gamma Gaussian/clock prefactor | `ActualRhoGammaGaussianClock.exists_rho_gamma_gaussian_clock_prefactor` in [the final module](../Boltzmann/Estimates/ActualRhoGammaGaussianClock.lean): original Definition3.20 clauses A/C supply forests/caps; original local energy and O-copy supply (9.83); sqrt-gamma scaling gives the ALL-bottom energy. One B is fixed before dimension, velocities, real K and omitted clocks. | Final (9.85) still needs logarithmic loss absorption and source bounds, as below. |
+
+The C765 clock conclusion retains exact `N <= L^K`, `tau^-1 <= L`, real K,
+cutoff V, gamma and a crossing coefficient depending on the actual layer
+count. The existing `Section10.realScaleRegularF_atomCount_cast_le_log_pow`
+is a genuine producer for the full regular-F source, using real recurrence
+before auxiliary ceilings. Its route uses clause (1b); it must not be called
+a producer from the larger P9.8 scope of only (1a)+(1c).
+
+Next direct-paper steps: absorb the rho/cutoff/crossing factors, derive the
+fixed small-epsilon threshold, and use per-connected-block size bounds from
+(1a)+(1c) for the full printed scope. Existing scalar factorial cancellation
+already accepts per-block bounds. Do not redo the C763/C764 forest or feedback
+proofs, infer independent clock products, or replace this residual with an
+assumed P9.8 estimate. P9.8 remains partial until the original scopes match.
+
+## Downstream order and handoff fields
+
+These are paper dependencies, not assertions that every Lean application is
+already implemented. Each completed application must record its actual call.
+
+| Route | Required downstream endpoint |
+|---|---|
+| P7.2, P7.5, P8.18 and P9.1-P9.3 | Section9.2's actual counting/operator/local-estimate assembly |
+| P8.14 plus deletion and splitting | P8.18's full legal operation sequence |
+| P12.10 / P12.18 and associated cutting work | P9.7, then Section9.2 and the appropriate Section15 layers |
+| P9.8 and P9.9 | P6.2 via Section9.2; earlier-layer P6.1 stays the paper's induction hypothesis |
+| P15.10, actual local macros and source-preservation proofs | P15.1, then P6.3 together with P9.7 |
+| Actual P3.25 and Section14 | P6.1 on the actual recursive fA |
+| Actual P3.25 and P6.1-P6.3, matched solution/dimension scope | Theorem1 |
+
+For every changed node, the handoff records (1) exact declaration/module,
+(2) locked-paper clauses and quantifier/carrier correspondence, (3) unchanged
+residual premises, (4) downstream call or still-needed application, and
+(5) verified revision/receipt. Only nodes affected by the batch need a new
+semantic review; successful unchanged source checks are reused.
+
+## Maintenance checklist
+
+- [ ] For each promotion, record the exact producer, source hypotheses, commit/strict receipt and application site; keep local theorem and parent endpoint as separate rows.
+- [ ] Recheck newer worker deliveries before turning a historical residual into a new proof task.
+- [ ] Close each parent's full clause list and exact input scope, not merely declaration existence or an audit-registry entry.
+- [ ] Keep physical `Q_M`/partition input obligations explicit, but do not invent arbitrary singular-source L-infinity traces, all-Borel profile limits, every-fixed convergence, universal Delta theory, or physical trajectories for every post-cut molecule as mandatory paper debts.
+- [ ] Reconcile reviewer-owned blueprint colors after a verified push; preserve concurrent edits and keep this execution queue consistent with accepted review findings.

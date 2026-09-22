@@ -1,5 +1,55 @@
 # Progress log
 
+## C765: Original multilayer Gaussian and whole-clock prefactor with raw-rho budgets
+
+Direct locked-paper Proposition9.8, printed90--94, Parts3--4. Actual temporal
+layer presentations and inputs are constructed; inherited incident ends are
+counted once and BOTH copies of each distinct crossing bond are retained.
+One common prefactor controls the original whole incoming velocity product
+and the original projected clock domain. Original local energy and O-copy
+are sufficient; no momentum or independent-clock hypothesis is added.
+The exact sqrt-gamma scaling preserves original labels, cutoff and all
+bottom ends, including isolated empty ends.
+
+Exact per-line skeleton counts, complete cluster-rank additivity and the
+actual layer-cut/raw-induced-bond isomorphism prove the deletion budget
+against the ORIGINAL Definition7.1 rho. The distinct crossing count has
+its own proved rho bound. The final producer
+`ActualRhoGammaGaussianClock.exists_rho_gamma_gaussian_clock_prefactor`
+uses original Definition3.20 clauses A/C, not assumed forests, budgets or
+Gaussian estimates. Its SAME B is chosen before dimensions, velocities,
+real K and omitted clocks; V, gamma, tau and the source molecule are fixed.
+
+Remaining: final logarithmic absorption, uniform source thresholds and
+per-connected-block size transport for the full printed (1a)+(1c) scope.
+The existing global real-scale N bound uses full regular-F including (1b)
+and must not silently replace that scope. P9.8/P9.9/physical applications
+and Section6 are not claimed closed. The [node queue](NODE_CLOSURE_QUEUE.md)
+records actual declarations, unchanged residuals, ownership and reviewer
+handoff; local green proofs are not reopened or added up as parent progress.
+
+C765: 23 modules/3667 lines/47 public/34 private;
+34 intended paths; 4998 imports/10827 internal edges;
+32310 blueprint/30158 audit entries. All current scratch sources
+passed strict trust0/warningsAsError/autoImplicitfalse compilation. Successful
+exact-hash rows are reused even when later siblings failed; failures remain
+in their original logs. Production47205 completed actual exit0: build226.645s;
+all25 actual-path trust0/warningsAsError/autoImplicitfalse checks431.900s.
+ROOT receipt51774c PASS: frozen source/compiler hashes, all30158 unique audit
+entries, standard Lean axioms only. Strict-results SHA256
+de3baa9b4d111386cf64b70548cc18fb094fd854f753d7f83a6ed5982bfcc260;
+production tree1103f09d95e0de13b6aedda6d450414ee7b4b7db. Only six evidence
+documents may change afterward. One unchanged full verification is next;
+no C765 full result, commit or push is claimed yet.
+
+C764 ACTUALLY pushed 82f3f4e965ab48af11990a65b25aa6b76eba9512,
+tree7a80e3758acd328e854f2da0e57d8647360f36aa: production98721 actual0,
+build212.414s/all25strict429.166s; unchangedfull38815 actual0/115.772s,
+log4bd2f08f976232d4ff1c1a1df024576ebf6633f5c614a4af9896d2a7cb92da96.
+Finalizer40192 actual0 safeMAINFF/ordinarypush/exactreadback. This supersedes
+historical pending-full prose below. Completed C764 gates are not repeated.
+[Current proof map and evidence](ACTUAL_MULTILAYER_GAUSSIAN_C765.md).
+
 ## C764: Actual cluster feedback with one whole-clock and velocity prefactor
 
 Direct locked-paper Proposition9.8, printed92--94, equations(9.96)--(9.108).

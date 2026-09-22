@@ -1,0 +1,1802 @@
+{
+  "base": "82f3f4e965ab48af11990a65b25aa6b76eba9512",
+  "branch": "proof/actual-multilayer-gaussian-clock-c765",
+  "base_finalization": "tmp/c764-finalization.json",
+  "base_finalization_sha256": "11934e55ed5b327e60f7db38ff50d0a6e61a4da44249cff424309b462503596a",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "inventory": {
+    "modules": 23,
+    "lines": 3667,
+    "publics": 47,
+    "privates": 34,
+    "intended_paths": 34,
+    "strict_checks": 25,
+    "imports": 4998,
+    "internal_edges": 10827,
+    "blueprint": 32310,
+    "audit": 30158
+  },
+  "sources": [
+    {
+      "source": "tmp/C1720ActualInheritedLayerBoundary.lean",
+      "target": "Boltzmann/Estimates/ActualInheritedLayerBoundary.lean",
+      "source_sha256": "81bdee464a300630ba58a94e039144712b1c21c58f74cffab5b020e8ccd8506a",
+      "sha256": "0afdc29603a24294d83d05c65b9386c35a8ce2a22f1769a419148d8c0b1a22d3",
+      "lines": 214,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualInheritedLayerBoundary.retained_nonbond_end_iff",
+            "Boltzmann.Molecule.ActualInheritedLayerBoundary.OriginalIncidentEnd",
+            "Boltzmann.Molecule.ActualInheritedLayerBoundary.InheritedIncidentEndCopy",
+            "Boltzmann.Molecule.ActualInheritedLayerBoundary.inheritedIncidentEndCopyEquiv",
+            "Boltzmann.Molecule.ActualInheritedLayerBoundary.synthetic_not_incident",
+            "Boltzmann.Molecule.ActualInheritedLayerBoundary.sum_inherited_incident_end_copies",
+            "Boltzmann.Molecule.ActualInheritedLayerBoundary.sum_both_inherited_incident_end_copies"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualInheritedLayerBoundary.copyOriginal",
+            "Boltzmann.Molecule.ActualInheritedLayerBoundary.copyOriginal_bijective"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualInheritedLayerBoundary.retained_nonbond_end_iff",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "60c5d89f41ad446068be84348db92b3373241b61f94c6f96db836a7a177fe407"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualInheritedLayerBoundary.OriginalIncidentEnd",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "7d48cf7154b204823ac995e23f60b2024a907f5da9790212c823b13a51a08ae8"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualInheritedLayerBoundary.InheritedIncidentEndCopy",
+            "kind": "abbrev",
+            "private": false,
+            "sha256": "2a0abc4efc8d1c756c25abf38d0816c0737a4caee8ee2b6865f7dd4f05a2b392"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualInheritedLayerBoundary.inheritedIncidentEndCopyEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "72e22897bcf9a3f7d120d1b798af168a852beb94bfea0e0597cb054e1ef27ddb"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualInheritedLayerBoundary.synthetic_not_incident",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "962a682296a35262bcf4c5ec3854be04654497b2adb8d80f6d5dde521ab90a4b"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualInheritedLayerBoundary.sum_inherited_incident_end_copies",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1a18e17d18ba7606290ab77cbef1cca5211394ecf211868642cbe7d2a91f3c58"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualInheritedLayerBoundary.sum_both_inherited_incident_end_copies",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "13b9c13b244351f1cd184fb85abfb98b7a42c93f6edfce84584de864c5604364"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualInheritedLayerBoundary.copyOriginal",
+            "kind": "def",
+            "private": true,
+            "sha256": "d995680aeff05604c65e7322caa72eccef934683bb8dea5a21221257b9ea61bc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualInheritedLayerBoundary.copyOriginal_bijective",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "64cf1c0d9f026d53469eda163429380ff3484a78356babee99d798771c0601ab"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualInheritedLayerBoundary\n"
+      },
+      "contract_sha256": "560d95ae45cc6863bcbd55cebf18ddd54e139b248423994e4eafd33dbaa6bcfa",
+      "scratch_receipt": {
+        "source": "tmp/C1720ActualInheritedLayerBoundary.lean",
+        "source_sha256": "81bdee464a300630ba58a94e039144712b1c21c58f74cffab5b020e8ccd8506a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1720ActualInheritedLayerBoundary.olean",
+          "tmp/C1720ActualInheritedLayerBoundary.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 13.317,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-first/results.json",
+        "receipt_sha256": "62fdc6429833cfa129e8e8935ae735b379a2d8625735c5b6e17cb45e8bc0d160",
+        "log_path": "tmp/c765-multilayer-first/C1720ActualInheritedLayerBoundary.log"
+      }
+    },
+    {
+      "source": "tmp/C1721ActualLayerFeedbackInputs.lean",
+      "target": "Boltzmann/Molecule/ActualLayerFeedbackInputs.lean",
+      "source_sha256": "eb592c1f2e384b70329008404bdd407025d521fa6e350eff9f0dc9a307ff1e9f",
+      "sha256": "db4d91921cea27cb498474fdf292bd37b016a61a2c7d1a9c97a670ea7f27543d",
+      "lines": 75,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLayerFeedbackInputs.actual_layer_feedback_inputs"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualLayerFeedbackInputs.actual_layer_feedback_inputs",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0a4522945adac1467b8bac16368d29091c0464899f2b1c403b2857783bf0010a"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLayerFeedbackInputs\n"
+      },
+      "contract_sha256": "1aa19421a87c3bcb47b71c9ab7039b8570d2ddee86723605df3369eef404b680",
+      "scratch_receipt": {
+        "source": "tmp/C1721ActualLayerFeedbackInputs.lean",
+        "source_sha256": "eb592c1f2e384b70329008404bdd407025d521fa6e350eff9f0dc9a307ff1e9f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1721ActualLayerFeedbackInputs.olean",
+          "tmp/C1721ActualLayerFeedbackInputs.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.788,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-first/results.json",
+        "receipt_sha256": "62fdc6429833cfa129e8e8935ae735b379a2d8625735c5b6e17cb45e8bc0d160",
+        "log_path": "tmp/c765-multilayer-first/C1721ActualLayerFeedbackInputs.log"
+      }
+    },
+    {
+      "source": "tmp/C1722ActualLayerVelocityTransport.lean",
+      "target": "Boltzmann/Estimates/ActualLayerVelocityTransport.lean",
+      "source_sha256": "b814abf5c45d340570d99a9661891ddb7689174b2617a33c1c82479d8b7d0ad4",
+      "sha256": "63734057a096c7bf007ec3cb142795321f65249426eaa0dccdde4455b9e612e8",
+      "lines": 236,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLayerVelocityTransport.presentationFamily",
+            "Boltzmann.Molecule.ActualLayerVelocityTransport.slot_velocities",
+            "Boltzmann.Molecule.ActualLayerVelocityTransport.local_energy_O_copy_and_original_product"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualLayerVelocityTransport.presentationFamily",
+            "kind": "def",
+            "private": false,
+            "sha256": "648008f4008d3bba04b9c3efd05c67fdcfdfd88f2841724b5de9a5a52af9a089"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerVelocityTransport.slot_velocities",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "62d76a6adc102a49ab77fdbefb14dbd99af1c0581fac31f006cffc6b3bcde28a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerVelocityTransport.local_energy_O_copy_and_original_product",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "6d77278c94a75919460bae0cd656354a674dcae79e2056bbfccee421f88a0042"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLayerVelocityTransport\n"
+      },
+      "contract_sha256": "4f6cb5786832d2a15d11200d0cdfff3faf5638f311ca02bf5fedee9a7ecd5a76",
+      "scratch_receipt": {
+        "source": "tmp/C1722ActualLayerVelocityTransport.lean",
+        "source_sha256": "b814abf5c45d340570d99a9661891ddb7689174b2617a33c1c82479d8b7d0ad4",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1722ActualLayerVelocityTransport.olean",
+          "tmp/C1722ActualLayerVelocityTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.075,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry2/results.json",
+        "receipt_sha256": "7af821959452bc9df28c12ccbfc3187f51a6281aa4b9cf10ecb3ea4c9865b577",
+        "log_path": "tmp/c765-multilayer-retry2/C1722ActualLayerVelocityTransport.log"
+      }
+    },
+    {
+      "source": "tmp/C1723ActualCrossLayerBondCount.lean",
+      "target": "Boltzmann/Estimates/ActualCrossLayerBondCount.lean",
+      "source_sha256": "4172b19b15dd06aacef4c06ea093879012d7133a0ec534864f1426a13e62d9c7",
+      "sha256": "20c034be3f2b3e8240324bb1d6c02e57cba3726311e019bd5193d832d074119c",
+      "lines": 147,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualCrossLayerBondCount.card_crossLayerBond_le_sum_linesCrossingAt"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualCrossLayerBondCount.copy_above_lower",
+            "Boltzmann.Molecule.ActualCrossLayerBondCount.previousLayer",
+            "Boltzmann.Molecule.ActualCrossLayerBondCount.owner_crosses_previous",
+            "Boltzmann.Molecule.ActualCrossLayerBondCount.crossingSlot",
+            "Boltzmann.Molecule.ActualCrossLayerBondCount.crossingSlot_injective"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualCrossLayerBondCount.card_crossLayerBond_le_sum_linesCrossingAt",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "22f3ed18ac4ee87ee7b0e655a556f00d7cbb9d17fbbbf8b60ba7e7cf7b310f4e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualCrossLayerBondCount.copy_above_lower",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "246419042dd437bec1b809aab785e553a345d57e1b9d0a1462b0c2b440478036"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualCrossLayerBondCount.previousLayer",
+            "kind": "def",
+            "private": true,
+            "sha256": "d2ba6eafdfc3b3ad26bd998cd1f203ccbd6d95acc34a2be0c750f0ae3f78777a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualCrossLayerBondCount.owner_crosses_previous",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "b551c48a39511a3c3e3e077f21f4f64379ea16bfdd05cbfde074cde7dd7fba2f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualCrossLayerBondCount.crossingSlot",
+            "kind": "def",
+            "private": true,
+            "sha256": "4164fc86a6a46dff3280bee89c464a612079162f8426712da07e3d0f94714465"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualCrossLayerBondCount.crossingSlot_injective",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "6f4523799dfc4ac9bfa306b95991ddccc84c294718cde984ffcef41f7967b069"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualCrossLayerBondCount\n"
+      },
+      "contract_sha256": "9386a43faeaf5dd0f51fd9b66d02368457d1a4b08d8c1c1395abea006fedb1e5",
+      "scratch_receipt": {
+        "source": "tmp/C1723ActualCrossLayerBondCount.lean",
+        "source_sha256": "4172b19b15dd06aacef4c06ea093879012d7133a0ec534864f1426a13e62d9c7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1723ActualCrossLayerBondCount.olean",
+          "tmp/C1723ActualCrossLayerBondCount.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.714,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry4/results.json",
+        "receipt_sha256": "6d9bbf3b307bf7657da47c3935be1ee4f863aa387d7cb7e258595b2b69e2fe27",
+        "log_path": "tmp/c765-multilayer-retry4/C1723ActualCrossLayerBondCount.log"
+      }
+    },
+    {
+      "source": "tmp/C1724ActualLayerFeedbackPrefactor.lean",
+      "target": "Boltzmann/Estimates/ActualLayerFeedbackPrefactor.lean",
+      "source_sha256": "b1c39a05b1f9fb1649db36ec5ee1b09fa8a6aa1192852e8487c4d2cccc2ae7b8",
+      "sha256": "173c21c654c48545623c5f5c1fb70be019a47968760adbc7a967eafa9e8e9b4b",
+      "lines": 128,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLayerFeedbackPrefactor.exists_actual_layer_feedback_prefactor"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualLayerFeedbackPrefactor.exists_actual_layer_feedback_prefactor",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1cc85cd7cf9109792754401d5c6df74d84dd44a4c2444705ffd8b0b3ff1965fc"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLayerFeedbackPrefactor\n"
+      },
+      "contract_sha256": "a19f4c0682d58cfda142d69bd4f57ceee7df2fa0c46808641508c99e38b09e47",
+      "scratch_receipt": {
+        "source": "tmp/C1724ActualLayerFeedbackPrefactor.lean",
+        "source_sha256": "b1c39a05b1f9fb1649db36ec5ee1b09fa8a6aa1192852e8487c4d2cccc2ae7b8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1724ActualLayerFeedbackPrefactor.olean",
+          "tmp/C1724ActualLayerFeedbackPrefactor.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.081,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry4/results.json",
+        "receipt_sha256": "6d9bbf3b307bf7657da47c3935be1ee4f863aa387d7cb7e258595b2b69e2fe27",
+        "log_path": "tmp/c765-multilayer-retry4/C1724ActualLayerFeedbackPrefactor.log"
+      }
+    },
+    {
+      "source": "tmp/C1725ActualLayerProjectedClockProduct.lean",
+      "target": "Boltzmann/Estimates/ActualLayerProjectedClockProduct.lean",
+      "source_sha256": "3c6e39e7986667c0e5aae612029c6a825e3638cce613dc9be6149c8cc08d7deb",
+      "sha256": "bdfedadcd100c595fca72404daa4aa81e08edbe083a039e41169e61324392d7c",
+      "lines": 218,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLayerProjectedClockProduct.volume_projectedBlockClockDomain_eq_layerCut",
+            "Boltzmann.Molecule.ActualLayerProjectedClockProduct.volume_projected_layerCut_eq_one_of_empty",
+            "Boltzmann.Molecule.ActualLayerProjectedClockProduct.volume_projectedDomain_le_layerCut_product"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualLayerProjectedClockProduct.namedOmitted",
+            "Boltzmann.Molecule.ActualLayerProjectedClockProduct.retainedNaming"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualLayerProjectedClockProduct.volume_projectedBlockClockDomain_eq_layerCut",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0a81c4456160c420811e5f4cc6a5d1fe27c37228bb17bf9ba0c0911bd78964f4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerProjectedClockProduct.volume_projected_layerCut_eq_one_of_empty",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "402d4b6da07082b6d9464202ee6d7c05873dae0e1db902f47777f2f256094468"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerProjectedClockProduct.volume_projectedDomain_le_layerCut_product",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "96f67ed0708e033f6048aea78a0d77be5288e196b59680b4423a0395957d61f8"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerProjectedClockProduct.namedOmitted",
+            "kind": "def",
+            "private": true,
+            "sha256": "e82a1031d27bce1fc4f1c9b31dc305f7c64b3345583e16e2fe370b59057a5b6d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerProjectedClockProduct.retainedNaming",
+            "kind": "def",
+            "private": true,
+            "sha256": "fde93e67d35680bdb6ff1b8fd2d469f6117331ae4e1b7c9c0b7d9d6fa114360f"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLayerProjectedClockProduct\n"
+      },
+      "contract_sha256": "258f6a2a6fbe087456b1cd3919ee391068219462573749d9f58746e9df70e652",
+      "scratch_receipt": {
+        "source": "tmp/C1725ActualLayerProjectedClockProduct.lean",
+        "source_sha256": "3c6e39e7986667c0e5aae612029c6a825e3638cce613dc9be6149c8cc08d7deb",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1725ActualLayerProjectedClockProduct.olean",
+          "tmp/C1725ActualLayerProjectedClockProduct.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.23,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry5/results.json",
+        "receipt_sha256": "b69694dc1f316ec1d022f2166fcd57172fac8d771a9a40553247f46efa75c05b",
+        "log_path": "tmp/c765-multilayer-retry5/C1725ActualLayerProjectedClockProduct.log"
+      }
+    },
+    {
+      "source": "tmp/C1726ActualLayerBoundaryWeightSum.lean",
+      "target": "Boltzmann/Estimates/ActualLayerBoundaryWeightSum.lean",
+      "source_sha256": "4fb6a9441fa8db2d9e73e0c5bf8dfe5c7f3e58d45f98501c474fa70312433aaf",
+      "sha256": "457b60f366adcf98af8f891e3df1397bdaf3c1987fe5ad31fb7f78d9a83b69d4",
+      "lines": 250,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.transportedWeight",
+            "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.transportedWeight_retained",
+            "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.incidentEndSplitEquiv",
+            "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.sum_layer_incident_end_weights",
+            "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.sum_layer_bottom_top_weights"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.retained_end_incident",
+            "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.retainedIncidentEndEquiv",
+            "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.layer_sum_split"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.transportedWeight",
+            "kind": "def",
+            "private": false,
+            "sha256": "0e0d7c411d1de6301df3ba18eac775453a2e1c70731c2604e590581d029a65dc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.transportedWeight_retained",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "38cb2977e683e750a6fd3d9d43a244349771f8c4eae1f4bb87446c5023013284"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.incidentEndSplitEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "c6c6a0cb284afc5026746976b4262c3bc81b9c9feff3ebfd6ee73d13be99f806"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.sum_layer_incident_end_weights",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "73afb7fcb528f77ad06e179bab9845d9c56dc86c79db4f6c9696acad80383089"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.sum_layer_bottom_top_weights",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a6f471446a39cf0f35b421c9e4351427bb488bc3522f979d6445e4b3e628ee2c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.retained_end_incident",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "02e229e649a3742d18ba7ea410f28b58bb6e8f130763239682f9271c56653709"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.retainedIncidentEndEquiv",
+            "kind": "def",
+            "private": true,
+            "sha256": "a705046771b8da28cf7eb1df16fc12444fc47263b953393b7963bf8078faa37a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.layer_sum_split",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "9a02ead251d9b6a64f8d7d43c00e87097f66592efdb57c8074c8ad6add6c9cdd"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLayerBoundaryWeightSum\n"
+      },
+      "contract_sha256": "4be1b32e12b0eb0225497e34c60524e3469fc01e11c146fdd0b3fd74a0502119",
+      "scratch_receipt": {
+        "source": "tmp/C1726ActualLayerBoundaryWeightSum.lean",
+        "source_sha256": "4fb6a9441fa8db2d9e73e0c5bf8dfe5c7f3e58d45f98501c474fa70312433aaf",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1726ActualLayerBoundaryWeightSum.olean",
+          "tmp/C1726ActualLayerBoundaryWeightSum.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.62,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry7/results.json",
+        "receipt_sha256": "d3e7106ac5e2a4c15c04f1ecaa991faf02f96c873ad2b3bff99d000976f557fb",
+        "log_path": "tmp/c765-multilayer-retry7/C1726ActualLayerBoundaryWeightSum.log"
+      }
+    },
+    {
+      "source": "tmp/C1727ActualIncidentEndGaussian.lean",
+      "target": "Boltzmann/Estimates/ActualIncidentEndGaussian.lean",
+      "source_sha256": "c39511b79ae53511f5da0ac9a0046375c172f172341b559404ae00979ce9ca89",
+      "sha256": "d7859fd6494be1b8f355c47e1ae348deb5a3ffc4fa77c3aefb0911fa82354df2",
+      "lines": 130,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualIncidentEndGaussian.exp_incident_end_fourThird_le_bottom_gaussian"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualIncidentEndGaussian.exp_incident_end_fourThird_le_bottom_gaussian",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b4094e660bdecb4090c2330d604291853fbe3911badd399434bcd5d384d7cfc8"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualIncidentEndGaussian\n"
+      },
+      "contract_sha256": "475711669bd54e7526c12aa1e9aaaab641897ab2fc502718bb26a1847365b427",
+      "scratch_receipt": {
+        "source": "tmp/C1727ActualIncidentEndGaussian.lean",
+        "source_sha256": "c39511b79ae53511f5da0ac9a0046375c172f172341b559404ae00979ce9ca89",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1727ActualIncidentEndGaussian.olean",
+          "tmp/C1727ActualIncidentEndGaussian.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.037,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry7/results.json",
+        "receipt_sha256": "d3e7106ac5e2a4c15c04f1ecaa991faf02f96c873ad2b3bff99d000976f557fb",
+        "log_path": "tmp/c765-multilayer-retry7/C1727ActualIncidentEndGaussian.log"
+      }
+    },
+    {
+      "source": "tmp/C1728ActualLayerClockPrefactorProduct.lean",
+      "target": "Boltzmann/Estimates/ActualLayerClockPrefactorProduct.lean",
+      "source_sha256": "85a73b9ff3afb86482ce44c22b36c78a4af58ba76cde061222b946ee6e7c0d3d",
+      "sha256": "4bedec8e43b1cd71ece5856d723772c599d8eb42f15af7577273fdae0937023a",
+      "lines": 226,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.nativeOmitted",
+            "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.sum_native_clock_counts",
+            "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.product_prefactors_mul_projected_volume_le"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.nativeOmitted_card",
+            "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.sum_layer_inter_card"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.nativeOmitted",
+            "kind": "def",
+            "private": false,
+            "sha256": "b21b150052e1e3cb957431c4d4129453dc8c73cc32879dba9d39fae86f40d17c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.sum_native_clock_counts",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "e985bca5922bc47f5da049ee20dea4f95271fdaed47ada1c34657715848d77b9"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.product_prefactors_mul_projected_volume_le",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "78c73b8d22a764c6c95fe0e984581eb5d2267cb47e9d405f8f09be2ad60d4cee"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.nativeOmitted_card",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "30ace1f2bd3114b682f1021c53afbd8d3de63c3cc499581de2f5b06dbe6147dc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.sum_layer_inter_card",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "41ddb5128e88151664dea68082b3d2bb06621a843b229946d38c9b6e5709bfa7"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLayerClockPrefactorProduct\n"
+      },
+      "contract_sha256": "45600be704b1db328495fbfeb53f48936f1831f2fe0aa44aead25e3b7faa0de4",
+      "scratch_receipt": {
+        "source": "tmp/C1728ActualLayerClockPrefactorProduct.lean",
+        "source_sha256": "85a73b9ff3afb86482ce44c22b36c78a4af58ba76cde061222b946ee6e7c0d3d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1728ActualLayerClockPrefactorProduct.olean",
+          "tmp/C1728ActualLayerClockPrefactorProduct.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.232,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry7/results.json",
+        "receipt_sha256": "d3e7106ac5e2a4c15c04f1ecaa991faf02f96c873ad2b3bff99d000976f557fb",
+        "log_path": "tmp/c765-multilayer-retry7/C1728ActualLayerClockPrefactorProduct.log"
+      }
+    },
+    {
+      "source": "tmp/C1729ActualMultilayerFeedbackPrefactor.lean",
+      "target": "Boltzmann/Estimates/ActualMultilayerFeedbackPrefactor.lean",
+      "source_sha256": "1730f4b0413fa2f6f6a04a3bf9db9a4ec52b2fa8af9f154c4070ff7fc96ef799",
+      "sha256": "60e7e74f230a4f3afa2f86617900549da15c6d95456c9d9c13122e723c327695",
+      "lines": 163,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualMultilayerFeedbackPrefactor.exists_multilayer_feedback_prefactor"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualMultilayerFeedbackPrefactor.exists_multilayer_feedback_prefactor",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "ac61c9ca6fbcf5bbf5992d4cfac3f0e4e7282beca0f2e005ae3591401d1aa619"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualMultilayerFeedbackPrefactor\n"
+      },
+      "contract_sha256": "e81cc19bb4fe520331ca46071524d2f46b7aa29940cb4d64d4256bc87dae78de",
+      "scratch_receipt": {
+        "source": "tmp/C1729ActualMultilayerFeedbackPrefactor.lean",
+        "source_sha256": "1730f4b0413fa2f6f6a04a3bf9db9a4ec52b2fa8af9f154c4070ff7fc96ef799",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1729ActualMultilayerFeedbackPrefactor.olean",
+          "tmp/C1729ActualMultilayerFeedbackPrefactor.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.935,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry7/results.json",
+        "receipt_sha256": "d3e7106ac5e2a4c15c04f1ecaa991faf02f96c873ad2b3bff99d000976f557fb",
+        "log_path": "tmp/c765-multilayer-retry7/C1729ActualMultilayerFeedbackPrefactor.log"
+      }
+    },
+    {
+      "source": "tmp/C1730ActualMultilayerBoundaryGaussian.lean",
+      "target": "Boltzmann/Estimates/ActualMultilayerBoundaryGaussian.lean",
+      "source_sha256": "3a9d09d96120e3d704bfb642206177196a813484b85d100bdcf2ddf858f00f69",
+      "sha256": "77e7098078c11f33a11c225c6c7eb3cfec09a4bfb3059bbaa4efa83590e7ebe0",
+      "lines": 121,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualMultilayerBoundaryGaussian.exp_original_boundary_fourThird_le_bottom_gaussian"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualMultilayerBoundaryGaussian.exp_original_boundary_fourThird_le_bottom_gaussian",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "89e8b6a1ad4b69638e732596f68c1cf9720255215c14c3b9c653f967070b7b67"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualMultilayerBoundaryGaussian\n"
+      },
+      "contract_sha256": "d5195f5c4bfc3aaaa062b9333f96cf4db55b43ce318811b4d4838c7eea70399e",
+      "scratch_receipt": {
+        "source": "tmp/C1730ActualMultilayerBoundaryGaussian.lean",
+        "source_sha256": "3a9d09d96120e3d704bfb642206177196a813484b85d100bdcf2ddf858f00f69",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1730ActualMultilayerBoundaryGaussian.olean",
+          "tmp/C1730ActualMultilayerBoundaryGaussian.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.149,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry8/results.json",
+        "receipt_sha256": "6b99527f916de50deb9e69a6139fee36a0d18bd5c00e0d23dc4c49895e8116ba",
+        "log_path": "tmp/c765-multilayer-retry8/C1730ActualMultilayerBoundaryGaussian.log"
+      }
+    },
+    {
+      "source": "tmp/C1731ActualLayerClusterRankBudget.lean",
+      "target": "Boltzmann/Molecule/ActualLayerClusterRankBudget.lean",
+      "source_sha256": "961bc0fc50f483277d30182f80c768464d667f265b112d2c5c2e19e1b8a66482",
+      "sha256": "2e54e326612f5f64444efd0a98f8ccd3b519b7c638a0b2aad64622aa9965da58",
+      "lines": 197,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLayerClusterRankBudget.cCollisionComponentEquivSkeletonOrFree",
+            "Boltzmann.Molecule.ActualLayerClusterRankBudget.card_cCollisionComponent_eq_skeleton_add_free",
+            "Boltzmann.Molecule.ActualLayerClusterRankBudget.circuitRank_difference_eq_bond_line_excess"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualLayerClusterRankBudget.skeletonCluster_eq_of_onLine",
+            "Boltzmann.Molecule.ActualLayerClusterRankBudget.lineClusterTag",
+            "Boltzmann.Molecule.ActualLayerClusterRankBudget.lineClusterTag_eq_collision",
+            "Boltzmann.Molecule.ActualLayerClusterRankBudget.lineClusterTag_eq_free",
+            "Boltzmann.Molecule.ActualLayerClusterRankBudget.lineClusterTag_eq_of_adjacent",
+            "Boltzmann.Molecule.ActualLayerClusterRankBudget.lineClusterTag_eq_of_sameComponent"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClusterRankBudget.cCollisionComponentEquivSkeletonOrFree",
+            "kind": "def",
+            "private": false,
+            "sha256": "3ab19afc597b0283726bd78ab0a522cc3ecd7f0c46e3aa2ab5582603086c6ddb"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClusterRankBudget.card_cCollisionComponent_eq_skeleton_add_free",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "df4035a83862bd7182101d5934e87075e87d762871d5e73a447ef533f79a45a4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClusterRankBudget.circuitRank_difference_eq_bond_line_excess",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "67712df975f2a4e769cc7f5784ba030cbb18525a77a898a7f3eba5ed16bcd238"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClusterRankBudget.skeletonCluster_eq_of_onLine",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "552b6e5cc7ca7427928fec24798d3b1989f9663a283453a93291f28bf91bfbf4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClusterRankBudget.lineClusterTag",
+            "kind": "def",
+            "private": true,
+            "sha256": "5773f2f602529f920063f07dbee1ba2854226383852eec94e3b37915b494c43d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClusterRankBudget.lineClusterTag_eq_collision",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "86e52d09394bde23d6a7e8dab09c24221b246154327ad34137367a4730ab87d4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClusterRankBudget.lineClusterTag_eq_free",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "5e2a893b7951fd0eec9f7f760ac8d1070fad520658402d75fa2fcb543f55be09"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClusterRankBudget.lineClusterTag_eq_of_adjacent",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "5c2d96791dc28f123c498debb9eccbfb1f871bda8656623dd94596ec0de3b042"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerClusterRankBudget.lineClusterTag_eq_of_sameComponent",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "bba46dc025735fd00e96af5bf6e741bda2d49d2cb9f852416f626093e085a992"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLayerClusterRankBudget\n"
+      },
+      "contract_sha256": "2b9688222fdc09aba5a589b43aa9fe22c2917321056aaf3cbe7201280760778a",
+      "scratch_receipt": {
+        "source": "tmp/C1731ActualLayerClusterRankBudget.lean",
+        "source_sha256": "961bc0fc50f483277d30182f80c768464d667f265b112d2c5c2e19e1b8a66482",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1731ActualLayerClusterRankBudget.olean",
+          "tmp/C1731ActualLayerClusterRankBudget.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.637,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry8/results.json",
+        "receipt_sha256": "6b99527f916de50deb9e69a6139fee36a0d18bd5c00e0d23dc4c49895e8116ba",
+        "log_path": "tmp/c765-multilayer-retry8/C1731ActualLayerClusterRankBudget.log"
+      }
+    },
+    {
+      "source": "tmp/C1732ActualMultilayerGaussianClock.lean",
+      "target": "Boltzmann/Estimates/ActualMultilayerGaussianClock.lean",
+      "source_sha256": "aa1fd84fc3cf7e9ef3bbc0317777ee7d68f77b4415645f77021967e5dcbf168f",
+      "sha256": "bfdf34b052ec14e6052ae6c98d6d72a106ca8814ba4b190d911a8201f0371d4a",
+      "lines": 185,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualMultilayerGaussianClock.exists_multilayer_gaussian_clock_prefactor"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualMultilayerGaussianClock.exists_multilayer_gaussian_clock_prefactor",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "38662512aab843bbd3a9190378cacdd658af28b90e3645fe944d999acdb866c6"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualMultilayerGaussianClock\n"
+      },
+      "contract_sha256": "247e678808e67006492ba8adf939ed8a2f74f5b477b19274774e7ad020d9971b",
+      "scratch_receipt": {
+        "source": "tmp/C1732ActualMultilayerGaussianClock.lean",
+        "source_sha256": "aa1fd84fc3cf7e9ef3bbc0317777ee7d68f77b4415645f77021967e5dcbf168f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1732ActualMultilayerGaussianClock.olean",
+          "tmp/C1732ActualMultilayerGaussianClock.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.368,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry9/results.json",
+        "receipt_sha256": "db589f06a8c5766f8cbd1b49e7c80b4ab6af178dfa30d99c1c1a8c9e3ebd46d6",
+        "log_path": "tmp/c765-multilayer-retry9/C1732ActualMultilayerGaussianClock.log"
+      }
+    },
+    {
+      "source": "tmp/C1733ActualGaussianVelocityScaling.lean",
+      "target": "Boltzmann/Estimates/ActualGaussianVelocityScaling.lean",
+      "source_sha256": "6f81039cf59b3c73d94bdd7159a09225ec64c632beb663b32db0720a3592100c",
+      "sha256": "5e1a3cc57dcc6a45674998e03230ac91adc85f17cf7e1f120f355ce87dc889e9",
+      "lines": 152,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualGaussianVelocityScaling.scaling_preserves_original_inputs_and_product",
+            "Boltzmann.Molecule.ActualGaussianVelocityScaling.sqrt_scaling_preserves_original_inputs_and_product"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualGaussianVelocityScaling.scaling_preserves_original_inputs_and_product",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "274ec988a4c3cba5e263fa9b3c3b4c7d2c1ec651822d89b2c07774a3dc8a29dd"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualGaussianVelocityScaling.sqrt_scaling_preserves_original_inputs_and_product",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "ce22780d1ea9d2947e4cf065fd1eaa6d7153f2163ef3e05159d9c9f4d044364f"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualGaussianVelocityScaling\n"
+      },
+      "contract_sha256": "bcdf222c03dab3b10f9fce23cdd09e0b7760e0d3c17898d3de496702bf24c8b1",
+      "scratch_receipt": {
+        "source": "tmp/C1733ActualGaussianVelocityScaling.lean",
+        "source_sha256": "6f81039cf59b3c73d94bdd7159a09225ec64c632beb663b32db0720a3592100c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1733ActualGaussianVelocityScaling.olean",
+          "tmp/C1733ActualGaussianVelocityScaling.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.154,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry10/results.json",
+        "receipt_sha256": "c08de66544ba80eb7c477c4dcbe7215f36dee534033780a7e8cc972711711a8c",
+        "log_path": "tmp/c765-multilayer-retry10/C1733ActualGaussianVelocityScaling.log"
+      }
+    },
+    {
+      "source": "tmp/C1734ActualLineSkeletonBondCount.lean",
+      "target": "Boltzmann/Molecule/ActualLineSkeletonBondCount.lean",
+      "source_sha256": "1041cdafb1457c4ef0ea4b4976a96396bdc128fc559c2d0d589c0e88286f3fb7",
+      "sha256": "123751757657b5408c175eacc522e2c19217fb00dc64c59adf6f9d86b3d89e08",
+      "lines": 252,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLineSkeletonBondCount.card_bondsOnLine_add_one_eq_collisions",
+            "Boltzmann.Molecule.ActualLineSkeletonBondCount.card_skeletonBond_add_lines_eq_twice_collisions_add_free"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualLineSkeletonBondCount.traversal_sameSegment_of_allO",
+            "Boltzmann.Molecule.ActualLineSkeletonBondCount.traversal_exists_last_collision",
+            "Boltzmann.Molecule.ActualLineSkeletonBondCount.bottom_nonempty_of_collision",
+            "Boltzmann.Molecule.ActualLineSkeletonBondCount.exists_nonbond_topPort",
+            "Boltzmann.Molecule.ActualLineSkeletonBondCount.card_bond_topPorts_eq_bonds"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualLineSkeletonBondCount.card_bondsOnLine_add_one_eq_collisions",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "c082b7907ddb540b3e72dd837fae74abf5d3d16b946c109d23dc6cafd09bd88f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLineSkeletonBondCount.card_skeletonBond_add_lines_eq_twice_collisions_add_free",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "9297886c5cd10e0547e3fdf286ed7cd67b0e6257b966e668be4d07afc3c989ea"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLineSkeletonBondCount.traversal_sameSegment_of_allO",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "8507798bea8307bd9b8827e9005dca18feeea92f72627f604e908b20184ce7c7"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLineSkeletonBondCount.traversal_exists_last_collision",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "0e99fa161cb97e6ad1287170e7421a0cd42c15acc4c698531c049d76a1385127"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLineSkeletonBondCount.bottom_nonempty_of_collision",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "4e77d50ccb4fa1e89c35772068b590fd27e8380b58b98c16039a6e06e0430f7c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLineSkeletonBondCount.exists_nonbond_topPort",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "71b9bf4f60c8496a7dbf7374bd5f888bc21ad7b55371b98e387bc699dcbb40c2"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLineSkeletonBondCount.card_bond_topPorts_eq_bonds",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "2d31efd656778ce25c594fd2cc19f9899d355317298e2b73c096eebf89a3f0d0"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLineSkeletonBondCount\n"
+      },
+      "contract_sha256": "74ee46e97a930803a7854c5349d1709c2f5e9de4bdc37b9220734aaa6555f4c4",
+      "scratch_receipt": {
+        "source": "tmp/C1734ActualLineSkeletonBondCount.lean",
+        "source_sha256": "1041cdafb1457c4ef0ea4b4976a96396bdc128fc559c2d0d589c0e88286f3fb7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1734ActualLineSkeletonBondCount.olean",
+          "tmp/C1734ActualLineSkeletonBondCount.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.492,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry12/results.json",
+        "receipt_sha256": "e86da1095b38ff4f63717d93d522068d3a21065ecfaa2b032e020f0ffd181f2d",
+        "log_path": "tmp/c765-multilayer-retry12/C1734ActualLineSkeletonBondCount.log"
+      }
+    },
+    {
+      "source": "tmp/C1735ActualCrossingRhoBudget.lean",
+      "target": "Boltzmann/Estimates/ActualCrossingRhoBudget.lean",
+      "source_sha256": "a61edf34669e9b7b78364fc6919c7b3f63a55288d708fbb898a11a1cbddaeac9",
+      "sha256": "b58d775290c706f4bd755b9025bd8c5ffda26fc085e83f729157032cda3504a6",
+      "lines": 40,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualCrossingRhoBudget.card_crossLayerBond_le_definition71Rho"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualCrossingRhoBudget.card_crossLayerBond_le_definition71Rho",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "df4732c6030a0eb0010b697efd16c47989736b9d2c44816c726641b8336f4aa8"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend Boltzmann.Molecule.ActualCrossingRhoBudget\n"
+      },
+      "contract_sha256": "a418f0928f0778d3e2468ab2314727d17762c6c06cba9b87dffeb55711496634",
+      "scratch_receipt": {
+        "source": "tmp/C1735ActualCrossingRhoBudget.lean",
+        "source_sha256": "a61edf34669e9b7b78364fc6919c7b3f63a55288d708fbb898a11a1cbddaeac9",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1735ActualCrossingRhoBudget.olean",
+          "tmp/C1735ActualCrossingRhoBudget.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.815,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry12/results.json",
+        "receipt_sha256": "e86da1095b38ff4f63717d93d522068d3a21065ecfaa2b032e020f0ffd181f2d",
+        "log_path": "tmp/c765-multilayer-retry12/C1735ActualCrossingRhoBudget.log"
+      }
+    },
+    {
+      "source": "tmp/C1736ActualGammaMultilayerGaussianClock.lean",
+      "target": "Boltzmann/Estimates/ActualGammaMultilayerGaussianClock.lean",
+      "source_sha256": "773cc79aafdbf05ffe980014f10e2f4f3208e9eb464db102a8b738ed682dcb68",
+      "sha256": "f4dca165cbdea1f8d03478effd998f54e2a7b055635a75c0cb8ae601b66657f0",
+      "lines": 166,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualGammaMultilayerGaussianClock.exists_gamma_multilayer_gaussian_clock_prefactor"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualGammaMultilayerGaussianClock.exists_gamma_multilayer_gaussian_clock_prefactor",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "19293d58fb32b3a2274537920c1850b32a4daf0a4bc30feb12ce561ff11ba2dc"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualGammaMultilayerGaussianClock\n"
+      },
+      "contract_sha256": "5e95f68f0d07f45c8a423203b34db597d8631a8084866aa2f8846dc372653a01",
+      "scratch_receipt": {
+        "source": "tmp/C1736ActualGammaMultilayerGaussianClock.lean",
+        "source_sha256": "773cc79aafdbf05ffe980014f10e2f4f3208e9eb464db102a8b738ed682dcb68",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1736ActualGammaMultilayerGaussianClock.olean",
+          "tmp/C1736ActualGammaMultilayerGaussianClock.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.641,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry12/results.json",
+        "receipt_sha256": "e86da1095b38ff4f63717d93d522068d3a21065ecfaa2b032e020f0ffd181f2d",
+        "log_path": "tmp/c765-multilayer-retry12/C1736ActualGammaMultilayerGaussianClock.log"
+      }
+    },
+    {
+      "source": "tmp/C1737ActualCollisionRankMonotonicity.lean",
+      "target": "Boltzmann/Molecule/ActualCollisionRankMonotonicity.lean",
+      "source_sha256": "f863274f0d08a2a05cebcb53e32978ce9012d7a518da4c70f6feee0c10ff5879",
+      "sha256": "1079dff2e494ce4120735dce997a9a237f84e610f4e737d1afb8a59364b0aa2f",
+      "lines": 42,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualCollisionRankMonotonicity.circuitRank_cCollision_le_lineCollision"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualCollisionRankMonotonicity.circuitRank_cCollision_le_lineCollision",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "191fc4cf15f4067bf2c3c0b919c1b1b65f5e17fb7e5a2d986e9023b790f2ba9f"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend Boltzmann.Molecule.ActualCollisionRankMonotonicity\n"
+      },
+      "contract_sha256": "565cdb176225c23ef7aadaec792e6949b3e1fe80996a4f87646791d1390805c7",
+      "scratch_receipt": {
+        "source": "tmp/C1737ActualCollisionRankMonotonicity.lean",
+        "source_sha256": "f863274f0d08a2a05cebcb53e32978ce9012d7a518da4c70f6feee0c10ff5879",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1737ActualCollisionRankMonotonicity.olean",
+          "tmp/C1737ActualCollisionRankMonotonicity.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.393,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry12/results.json",
+        "receipt_sha256": "e86da1095b38ff4f63717d93d522068d3a21065ecfaa2b032e020f0ffd181f2d",
+        "log_path": "tmp/c765-multilayer-retry12/C1737ActualCollisionRankMonotonicity.log"
+      }
+    },
+    {
+      "source": "tmp/C1738ActualExactClusterRankSum.lean",
+      "target": "Boltzmann/Molecule/ActualExactClusterRankSum.lean",
+      "source_sha256": "265afd864418f5f69f5af88e905abb0ba00d56ed97b7bef390a3bcc6b3451b05",
+      "sha256": "0be5cfa6fe37b1f650ef48fae02f78aec4e59e214b2044e11553890b239fc8ce",
+      "lines": 276,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualExactClusterRankSum.sum_exact_cluster_rank_eq_layer_skeleton_rank",
+            "Boltzmann.Molecule.ActualExactClusterRankSum.sum_exact_cluster_rank_eq_original_skeleton_rank"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualExactClusterRankSum.owner_eq_of_sameComponent",
+            "Boltzmann.Molecule.ActualExactClusterRankSum.lift_adjacent",
+            "Boltzmann.Molecule.ActualExactClusterRankSum.lift_sameComponent",
+            "Boltzmann.Molecule.ActualExactClusterRankSum.forget_sameComponent",
+            "Boltzmann.Molecule.ActualExactClusterRankSum.componentMap",
+            "Boltzmann.Molecule.ActualExactClusterRankSum.componentMap_bijective",
+            "Boltzmann.Molecule.ActualExactClusterRankSum.all_bonds_in_single_layer",
+            "Boltzmann.Molecule.ActualExactClusterRankSum.singleLayerSkeletonIso"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualExactClusterRankSum.sum_exact_cluster_rank_eq_layer_skeleton_rank",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "81e2830a0292985108b187e80613a71b992d419da5cc6154704db9f3f2bcf6a8"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualExactClusterRankSum.sum_exact_cluster_rank_eq_original_skeleton_rank",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "9b21f720c3ee0db4a4e6d380b56f2bef3cddd5fc224636939e61ccd4d764ce9d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualExactClusterRankSum.owner_eq_of_sameComponent",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "d858a8ea279e5ba441a3874978c79978ab5d72d97940cb6e4c1cc37b75fa76cc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualExactClusterRankSum.lift_adjacent",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "44b85ecb31661f0a21fdeaf099dda22cb310e78a8283c2de9e2d3dc24af85b7f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualExactClusterRankSum.lift_sameComponent",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "3a27cffc88717c89d107b77a79711adb1d5c5e613d477732b862945b7d578729"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualExactClusterRankSum.forget_sameComponent",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "5cb8d3d2330bc2620783f3de3b3927881bba1779427b593762a821b1b5f11b96"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualExactClusterRankSum.componentMap",
+            "kind": "def",
+            "private": true,
+            "sha256": "1d6c0470404862ef5bf77bbfd610b79f416f1582a0bbe0af62c946197fdccda0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualExactClusterRankSum.componentMap_bijective",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "689499018993fd044941ecbe76e1273f186ed6ac5914f53b88727eae0c53adb4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualExactClusterRankSum.all_bonds_in_single_layer",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "bf2a586d9166c31f9c41314cd18e35dba7c50b153b8a6848d8955861914ef59e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualExactClusterRankSum.singleLayerSkeletonIso",
+            "kind": "def",
+            "private": true,
+            "sha256": "e85d4d19e9d064a7aabcd63ec4eb576fda50ab9ce17b89b714555cc2ce6f0ea8"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualExactClusterRankSum\n"
+      },
+      "contract_sha256": "20a7ee0177985bd4147a8fe2cdc04d6becf58f768739342da6f94b70358d106f",
+      "scratch_receipt": {
+        "source": "tmp/C1738ActualExactClusterRankSum.lean",
+        "source_sha256": "265afd864418f5f69f5af88e905abb0ba00d56ed97b7bef390a3bcc6b3451b05",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1738ActualExactClusterRankSum.olean",
+          "tmp/C1738ActualExactClusterRankSum.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.828,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry12/results.json",
+        "receipt_sha256": "e86da1095b38ff4f63717d93d522068d3a21065ecfaa2b032e020f0ffd181f2d",
+        "log_path": "tmp/c765-multilayer-retry12/C1738ActualExactClusterRankSum.log"
+      }
+    },
+    {
+      "source": "tmp/C1739ActualLayerRawRecollisionTransport.lean",
+      "target": "Boltzmann/Molecule/ActualLayerRawRecollisionTransport.lean",
+      "source_sha256": "f4ed9eee4265887b740f971adad46e5ecf17928ca3613b8aed35f4d7bab0889b",
+      "sha256": "49e0ef4b476339f018864b8b95bf4a34546671be5fa31c4eeb98b935a1b2f4d7",
+      "lines": 138,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLayerRawRecollisionTransport.layerCut_atomBond_circuitRank_eq_original_recollisionNumber"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualLayerRawRecollisionTransport.layerCutAtomBondIso"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualLayerRawRecollisionTransport.layerCut_atomBond_circuitRank_eq_original_recollisionNumber",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "53f67efb87031fe6cef379d140cc0775067933fa54f19a6247b03bbd2882f6e0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerRawRecollisionTransport.layerCutAtomBondIso",
+            "kind": "def",
+            "private": true,
+            "sha256": "63fd861db50f6b5c64ad55f88941fdfa367a629ca62e0ab15ef3d62775a89830"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLayerRawRecollisionTransport\n"
+      },
+      "contract_sha256": "622f895b83242ef90bce76c61f4d8d5b8e7409d4c07a8a57f8ce5a65e5c4350e",
+      "scratch_receipt": {
+        "source": "tmp/C1739ActualLayerRawRecollisionTransport.lean",
+        "source_sha256": "f4ed9eee4265887b740f971adad46e5ecf17928ca3613b8aed35f4d7bab0889b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1739ActualLayerRawRecollisionTransport.olean",
+          "tmp/C1739ActualLayerRawRecollisionTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.002,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry13/results.json",
+        "receipt_sha256": "fe706b001ec13672b50bf11b6e25f673fe0998d4247519d49defd07752e56eea",
+        "log_path": "tmp/c765-multilayer-retry13/C1739ActualLayerRawRecollisionTransport.log"
+      }
+    },
+    {
+      "source": "tmp/C1740ActualSkeletonRawRankBound.lean",
+      "target": "Boltzmann/Molecule/ActualSkeletonRawRankBound.lean",
+      "source_sha256": "5f56b46fce3054e750c9a578b34a33d885b66fa42aac373ce3469bc9b045fa68",
+      "sha256": "e056999d8f70f08a0c50d64470f3d6ff9aa088baf03c032f3c0ab0fca0257ae7",
+      "lines": 62,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualSkeletonRawRankBound.circuitRank_skeleton_eq_cCollision",
+            "Boltzmann.Molecule.ActualSkeletonRawRankBound.circuitRank_skeleton_le_atomBond"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualSkeletonRawRankBound.circuitRank_skeleton_eq_cCollision",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "86c820b40d543413d06699ab9488288f1826adddbb3dbfc9f946668904390f19"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualSkeletonRawRankBound.circuitRank_skeleton_le_atomBond",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "8b624e884200689ea99d019116de485ca0df1ace4d51f96a4647136c22b485f1"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend Boltzmann.Molecule.ActualSkeletonRawRankBound\n"
+      },
+      "contract_sha256": "31b6871941da40d0cd4727b5772937fe4546e55c2a50603b3f7d55ceffd5e827",
+      "scratch_receipt": {
+        "source": "tmp/C1740ActualSkeletonRawRankBound.lean",
+        "source_sha256": "5f56b46fce3054e750c9a578b34a33d885b66fa42aac373ce3469bc9b045fa68",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1740ActualSkeletonRawRankBound.olean",
+          "tmp/C1740ActualSkeletonRawRankBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.16,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry13/results.json",
+        "receipt_sha256": "fe706b001ec13672b50bf11b6e25f673fe0998d4247519d49defd07752e56eea",
+        "log_path": "tmp/c765-multilayer-retry13/C1740ActualSkeletonRawRankBound.log"
+      }
+    },
+    {
+      "source": "tmp/C1741ActualLayerRecollisionBudget.lean",
+      "target": "Boltzmann/Estimates/ActualLayerRecollisionBudget.lean",
+      "source_sha256": "12d0fdc4ea6a242367e06084b1413cfc65263ac9f03d484f37d16f57ab63292b",
+      "sha256": "4703dba01f8601b7c9250530d9fc527a130b0b88577ff90c955fbd8373f38e02",
+      "lines": 108,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLayerRecollisionBudget.sum_exact_cluster_rank_le_original_layer_recollision",
+            "Boltzmann.Molecule.ActualLayerRecollisionBudget.sum_exact_cluster_rank_le_definition71Rho",
+            "Boltzmann.Molecule.ActualLayerRecollisionBudget.total_deletion_le_definition71Rho"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualLayerRecollisionBudget.sum_exact_cluster_rank_le_original_layer_recollision",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1cb07c19069e1d89cb9f34d4cdede101bb481e47c5a1126a22d99d450a576c71"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerRecollisionBudget.sum_exact_cluster_rank_le_definition71Rho",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f1ec208edab10e97c877d14a816dcab1b5dd11f12e20ec24822b9ffaedf34de9"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualLayerRecollisionBudget.total_deletion_le_definition71Rho",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "e7230058f0e050fb87b94ac7c28fbab831531b2932a0a2fa6fd2e07f468c65e7"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLayerRecollisionBudget\n"
+      },
+      "contract_sha256": "cc7abee9ec5323d1b4261263171860217657b6ae4781fd5501213b06c3778f31",
+      "scratch_receipt": {
+        "source": "tmp/C1741ActualLayerRecollisionBudget.lean",
+        "source_sha256": "12d0fdc4ea6a242367e06084b1413cfc65263ac9f03d484f37d16f57ab63292b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1741ActualLayerRecollisionBudget.olean",
+          "tmp/C1741ActualLayerRecollisionBudget.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.103,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry14/results.json",
+        "receipt_sha256": "5518c460134f1296f322869a043f9fdb5ca20e4ed5da3bba1e8c9f6c95e431cb",
+        "log_path": "tmp/c765-multilayer-retry14/C1741ActualLayerRecollisionBudget.log"
+      }
+    },
+    {
+      "source": "tmp/C1742ActualRhoGammaGaussianClock.lean",
+      "target": "Boltzmann/Estimates/ActualRhoGammaGaussianClock.lean",
+      "source_sha256": "6ae57720e5239b772f1a9e3bc5cbe9b6aade910c5b8d8e4b4040c3859c697710",
+      "sha256": "ebd4d528e73158081ef408439bd5654fc17884bfec998f2520e5ecd827b9f28d",
+      "lines": 141,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualRhoGammaGaussianClock.exists_rho_gamma_gaussian_clock_prefactor"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualRhoGammaGaussianClock.exists_rho_gamma_gaussian_clock_prefactor",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b364c8d05030c9040c99ebddd2ae4b25a945aba2644776550d865a600dc71cc8"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualRhoGammaGaussianClock\n"
+      },
+      "contract_sha256": "3195244853558fa71cd4b88a533d92cc6cd4c7bd660b40e44b70ef6759f4c454",
+      "scratch_receipt": {
+        "source": "tmp/C1742ActualRhoGammaGaussianClock.lean",
+        "source_sha256": "6ae57720e5239b772f1a9e3bc5cbe9b6aade910c5b8d8e4b4040c3859c697710",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1742ActualRhoGammaGaussianClock.olean",
+          "tmp/C1742ActualRhoGammaGaussianClock.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.818,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c765-multilayer-retry14/results.json",
+        "receipt_sha256": "5518c460134f1296f322869a043f9fdb5ca20e4ed5da3bba1e8c9f6c95e431cb",
+        "log_path": "tmp/c765-multilayer-retry14/C1742ActualRhoGammaGaussianClock.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualInheritedLayerBoundary.retained_nonbond_end_iff",
+    "Boltzmann.Molecule.ActualInheritedLayerBoundary.OriginalIncidentEnd",
+    "Boltzmann.Molecule.ActualInheritedLayerBoundary.InheritedIncidentEndCopy",
+    "Boltzmann.Molecule.ActualInheritedLayerBoundary.inheritedIncidentEndCopyEquiv",
+    "Boltzmann.Molecule.ActualInheritedLayerBoundary.synthetic_not_incident",
+    "Boltzmann.Molecule.ActualInheritedLayerBoundary.sum_inherited_incident_end_copies",
+    "Boltzmann.Molecule.ActualInheritedLayerBoundary.sum_both_inherited_incident_end_copies",
+    "Boltzmann.Molecule.ActualLayerFeedbackInputs.actual_layer_feedback_inputs",
+    "Boltzmann.Molecule.ActualLayerVelocityTransport.presentationFamily",
+    "Boltzmann.Molecule.ActualLayerVelocityTransport.slot_velocities",
+    "Boltzmann.Molecule.ActualLayerVelocityTransport.local_energy_O_copy_and_original_product",
+    "Boltzmann.Molecule.ActualCrossLayerBondCount.card_crossLayerBond_le_sum_linesCrossingAt",
+    "Boltzmann.Molecule.ActualLayerFeedbackPrefactor.exists_actual_layer_feedback_prefactor",
+    "Boltzmann.Molecule.ActualLayerProjectedClockProduct.volume_projectedBlockClockDomain_eq_layerCut",
+    "Boltzmann.Molecule.ActualLayerProjectedClockProduct.volume_projected_layerCut_eq_one_of_empty",
+    "Boltzmann.Molecule.ActualLayerProjectedClockProduct.volume_projectedDomain_le_layerCut_product",
+    "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.transportedWeight",
+    "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.transportedWeight_retained",
+    "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.incidentEndSplitEquiv",
+    "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.sum_layer_incident_end_weights",
+    "Boltzmann.Molecule.ActualLayerBoundaryWeightSum.sum_layer_bottom_top_weights",
+    "Boltzmann.Molecule.ActualIncidentEndGaussian.exp_incident_end_fourThird_le_bottom_gaussian",
+    "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.nativeOmitted",
+    "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.sum_native_clock_counts",
+    "Boltzmann.Molecule.ActualLayerClockPrefactorProduct.product_prefactors_mul_projected_volume_le",
+    "Boltzmann.Molecule.ActualMultilayerFeedbackPrefactor.exists_multilayer_feedback_prefactor",
+    "Boltzmann.Molecule.ActualMultilayerBoundaryGaussian.exp_original_boundary_fourThird_le_bottom_gaussian",
+    "Boltzmann.Molecule.ActualLayerClusterRankBudget.cCollisionComponentEquivSkeletonOrFree",
+    "Boltzmann.Molecule.ActualLayerClusterRankBudget.card_cCollisionComponent_eq_skeleton_add_free",
+    "Boltzmann.Molecule.ActualLayerClusterRankBudget.circuitRank_difference_eq_bond_line_excess",
+    "Boltzmann.Molecule.ActualMultilayerGaussianClock.exists_multilayer_gaussian_clock_prefactor",
+    "Boltzmann.Molecule.ActualGaussianVelocityScaling.scaling_preserves_original_inputs_and_product",
+    "Boltzmann.Molecule.ActualGaussianVelocityScaling.sqrt_scaling_preserves_original_inputs_and_product",
+    "Boltzmann.Molecule.ActualLineSkeletonBondCount.card_bondsOnLine_add_one_eq_collisions",
+    "Boltzmann.Molecule.ActualLineSkeletonBondCount.card_skeletonBond_add_lines_eq_twice_collisions_add_free",
+    "Boltzmann.Molecule.ActualCrossingRhoBudget.card_crossLayerBond_le_definition71Rho",
+    "Boltzmann.Molecule.ActualGammaMultilayerGaussianClock.exists_gamma_multilayer_gaussian_clock_prefactor",
+    "Boltzmann.Molecule.ActualCollisionRankMonotonicity.circuitRank_cCollision_le_lineCollision",
+    "Boltzmann.Molecule.ActualExactClusterRankSum.sum_exact_cluster_rank_eq_layer_skeleton_rank",
+    "Boltzmann.Molecule.ActualExactClusterRankSum.sum_exact_cluster_rank_eq_original_skeleton_rank",
+    "Boltzmann.Molecule.ActualLayerRawRecollisionTransport.layerCut_atomBond_circuitRank_eq_original_recollisionNumber",
+    "Boltzmann.Molecule.ActualSkeletonRawRankBound.circuitRank_skeleton_eq_cCollision",
+    "Boltzmann.Molecule.ActualSkeletonRawRankBound.circuitRank_skeleton_le_atomBond",
+    "Boltzmann.Molecule.ActualLayerRecollisionBudget.sum_exact_cluster_rank_le_original_layer_recollision",
+    "Boltzmann.Molecule.ActualLayerRecollisionBudget.sum_exact_cluster_rank_le_definition71Rho",
+    "Boltzmann.Molecule.ActualLayerRecollisionBudget.total_deletion_le_definition71Rho",
+    "Boltzmann.Molecule.ActualRhoGammaGaussianClock.exists_rho_gamma_gaussian_clock_prefactor"
+  ]
+}
