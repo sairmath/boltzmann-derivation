@@ -1,5 +1,31 @@
 # Progress log
 
+## C771: overlap-only actual cut route and measurable velocity image
+
+Original O phase-copy equations now derive each affected-bond diagonal,
+propagate to both actual anchored children and give whole-tree free-origin
+readback. The actual injective selected route, compatible linear-source
+membership and measurable Y therefore no longer require original radial
+contact, C scattering or supplied child diagonals. Separately, compressed
+prefix recovery is proved iff exactly its consumed causal copies agree.
+All fixed values, signed clocks, actual slots and isolated empty edges remain.
+
+P9.9 stays partial: realize the exact copy locus on the paper's own source,
+then complete legal-operation and actual Q_M applications. The selected
+(9.109) equations are original hypotheses. No arbitrary-profile or singular
+measure AE transfer is asserted. [Declarations/premises/calls](OVERLAP_ONLY_CUT_ROUTE_C771.md)
+and [reviewer node queue](NODE_CLOSURE_QUEUE.md) identify the precise scope.
+
+Six modules1039L/8public6private;17paths5051imports10944internaledges,
+32434blueprint30282audit. All six current scratch sources strict0; ROOT
+full source/paper review. Production27370 actual0/build117.812s/
+all8strict180.125s; ROOT receipt039a56 PASS including30282 standard-axiom
+entries. One unchanged full gate next; no C771 commit/push claimed.
+C770 COMPLETE/PUSHED2047570b: production44253/full29705/finalizer13035
+actual0, full114.392s. This supersedes earlier pending-C770 prose.
+Four MAIN reviewer edits and all external proof ownership are unchanged.
+No duplicate successful scratch or independent whole-project QA.
+
 ## C770: one measurable image for the SAME actual selected velocities
 
 Direct paper pp94--95: C769's derived contraction and actual compatible

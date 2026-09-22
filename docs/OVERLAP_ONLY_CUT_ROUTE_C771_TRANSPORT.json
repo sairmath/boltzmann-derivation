@@ -1,0 +1,437 @@
+{
+  "base": "2047570bd545c0fd7533ec41212cc227c5e9f4e8",
+  "branch": "proof/overlap-only-cut-route-c771",
+  "base_finalization": "tmp/c770-finalization.json",
+  "base_finalization_sha256": "3ba89e785f3c32b82f7fdbc64d7dcc5a284a244df55214bd4ae028d22960ae68",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "inventory": {
+    "modules": 6,
+    "lines": 1039,
+    "publics": 8,
+    "privates": 6,
+    "intended_paths": 17,
+    "strict_checks": 8,
+    "imports": 5051,
+    "internal_edges": 10944,
+    "blueprint": 32434,
+    "audit": 30282
+  },
+  "sources": [
+    {
+      "source": "tmp/C1791CompressedPrefixRightInverse.lean",
+      "target": "Boltzmann/Molecule/CompressedPrefixRightInverse.lean",
+      "source_sha256": "03b405607af657ddfad99e77d600877320c4961921e75c3009a669f3237c25d7",
+      "sha256": "4750dc8e1c17479b212406cdea8efe5892164a98c7dcc47913599ffc881323f4",
+      "lines": 137,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.CompressedPrefixRightInverse.decodeCompressedPrefix_compressPrefix_of_consumed_agree",
+            "Boltzmann.Molecule.CompressedPrefixRightInverse.decodeCompressedPrefix_compressPrefix_eq_iff"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.CompressedPrefixRightInverse.append_truncate_last"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.CompressedPrefixRightInverse.decodeCompressedPrefix_compressPrefix_of_consumed_agree",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "53cc23ec7be5da02d6d467b9acba4ae8a0cc1495f797705a45acc871781e9591"
+          },
+          {
+            "name": "Boltzmann.Molecule.CompressedPrefixRightInverse.decodeCompressedPrefix_compressPrefix_eq_iff",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "3ee24eb82d675e58987b91909c483383efbac1ff657c3999f3268aa162883638"
+          },
+          {
+            "name": "Boltzmann.Molecule.CompressedPrefixRightInverse.append_truncate_last",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "f694ba589b90e9b02d57fefa62f4af0bd351285affb6db17c71998b64efb4d99"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.CompressedPrefixRightInverse\n"
+      },
+      "contract_sha256": "551a13d689298caf3c461796820ce8c20c0c4a4994ca0c545d4febe4afbb7bb9",
+      "scratch_receipt": {
+        "source": "tmp/C1791CompressedPrefixRightInverse.lean",
+        "source_sha256": "03b405607af657ddfad99e77d600877320c4961921e75c3009a669f3237c25d7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1791CompressedPrefixRightInverse.olean",
+          "tmp/C1791CompressedPrefixRightInverse.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.359,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c771-prefix-right-inverse-first/results.json",
+        "receipt_sha256": "9f22f062597375799681784caf0c71bdf2131bc4b2e9102edb6247003d1f8a21",
+        "log_path": "tmp/c771-prefix-right-inverse-first/C1791CompressedPrefixRightInverse.log"
+      }
+    },
+    {
+      "source": "tmp/C1792GeneralCutOverlapCopyTransport.lean",
+      "target": "Boltzmann/Molecule/GeneralCutOverlapCopyTransport.lean",
+      "source_sha256": "e746fcf92f69b64af76932d33d564248479a1586298502cc54adf124012acc5d",
+      "sha256": "e746fcf92f69b64af76932d33d564248479a1586298502cc54adf124012acc5d",
+      "lines": 113,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.GeneralCutOverlapCopyTransport.originalAffectedBondDiagonal_of_overlapCopies",
+            "Boltzmann.Molecule.GeneralCutOverlapCopyTransport.anchored_output_overlapCopies"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.GeneralCutOverlapCopyTransport.originalAffectedBondDiagonal_of_overlapCopies",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "9dea693c35d98876d60f107087cfa3a014f0ca4fecaf3f9c5af94325271ff70b"
+          },
+          {
+            "name": "Boltzmann.Molecule.GeneralCutOverlapCopyTransport.anchored_output_overlapCopies",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b1f4ed1a7f9ab42717642da66702e2517bda5f8424c09aab68261497781cdb90"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.GeneralCutOverlapCopyTransport\n"
+      },
+      "contract_sha256": "55d4570440e768a0abddecc6feaa24df9f514efa08278af0696749ffafd47ab3",
+      "scratch_receipt": {
+        "source": "tmp/C1792GeneralCutOverlapCopyTransport.lean",
+        "source_sha256": "e746fcf92f69b64af76932d33d564248479a1586298502cc54adf124012acc5d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1792GeneralCutOverlapCopyTransport.olean",
+          "tmp/C1792GeneralCutOverlapCopyTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 13.493,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c771-overlap-route-first/results.json",
+        "receipt_sha256": "794aad01df916219ad4b38bc2495fabe6de570e7fd163563c7ecb1bfed13af71",
+        "log_path": "tmp/c771-overlap-route-first/C1792GeneralCutOverlapCopyTransport.log"
+      }
+    },
+    {
+      "source": "tmp/C1793ActualOverlapFreeRouteReadback.lean",
+      "target": "Boltzmann/Molecule/ActualOverlapFreeRouteReadback.lean",
+      "source_sha256": "6cba096e860340c5b43c4405cec6485827752d7a034683c4f07a0e7eb6e61189",
+      "sha256": "df208fd1a0f903592dc3283898a84b0b69e8d37d24d23e023e5a198525959b45",
+      "lines": 260,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualOverlapFreeRouteReadback.terminal_phase_eq_decoded_origin_of_overlapCopies"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualOverlapFreeRouteReadback.retained_phase",
+            "Boltzmann.Molecule.ActualOverlapFreeRouteReadback.current_birth_phase",
+            "Boltzmann.Molecule.ActualOverlapFreeRouteReadback.created_phase"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualOverlapFreeRouteReadback.terminal_phase_eq_decoded_origin_of_overlapCopies",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "3ad09f3c9f867eb9cde083117742dcb4e2facf65b61a8f83888c4367d75cff98"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualOverlapFreeRouteReadback.retained_phase",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "f91dc5b614846f500524fbc36ca9a0f4fc651ab7f1a57826715402ad5b8c01ab"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualOverlapFreeRouteReadback.current_birth_phase",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "9f8cadf22bb57746fe2eaf3b1f33ce9c23e71b839ecd34fd992d7db5f9bc7c76"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualOverlapFreeRouteReadback.created_phase",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "b6215296ccaba574c2f0c846625a3d66eafcc69f687646f552b3bd32c6fc638d"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wellFormed : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n",
+          "set_option maxHeartbeats 800000\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualOverlapFreeRouteReadback\n"
+      },
+      "contract_sha256": "4e43a86b42055bc6c24238de61508fb1b0d097783f9818db2c39859dc48c0ef0",
+      "scratch_receipt": {
+        "source": "tmp/C1793ActualOverlapFreeRouteReadback.lean",
+        "source_sha256": "6cba096e860340c5b43c4405cec6485827752d7a034683c4f07a0e7eb6e61189",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1793ActualOverlapFreeRouteReadback.olean",
+          "tmp/C1793ActualOverlapFreeRouteReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 30.12,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c771-overlap-route-first/results.json",
+        "receipt_sha256": "794aad01df916219ad4b38bc2495fabe6de570e7fd163563c7ecb1bfed13af71",
+        "log_path": "tmp/c771-overlap-route-first/C1793ActualOverlapFreeRouteReadback.log"
+      }
+    },
+    {
+      "source": "tmp/C1794ActualOverlapSelectedReadback.lean",
+      "target": "Boltzmann/Molecule/ActualOverlapSelectedReadback.lean",
+      "source_sha256": "7089954ef71ec79e037eb8baaa7c11d50cf689e359b89d00c48e6be3abc15627",
+      "sha256": "65d853dc997eabfcef8997a9f0db7aa58c8e73d925b55ad49a3a797ba91d9a37",
+      "lines": 118,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualOverlapSelectedReadback.exists_injective_selected_route_with_overlap_phase"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualOverlapSelectedReadback.fixed_phase"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualOverlapSelectedReadback.exists_injective_selected_route_with_overlap_phase",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "96e095deb8029b1b288f635d724f78e21d3cff89d9d9fe3f859c60d99056431a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualOverlapSelectedReadback.fixed_phase",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "11d9e229abaca6931f45d86463e3a7ffb251b7570fc9b74ea6728b765870ce79"
+          }
+        ],
+        "context": [
+          "variable {data : MoleculeData} {wellFormed : data.WellFormed}\n  (tree : CutTree data wellFormed) (selected : Finset (TerminalComponent tree))\n",
+          "local notation \"Bad\" =>\n  Σ terminal : {t : TerminalComponent tree // t ∉ selected},\n    (terminalData tree terminal.val).incidence.Edge\n",
+          "local notation \"Target\" => ↥selected ⊕ (↥(data.incidence.endEdges) ⊕ Bad)\n",
+          "local notation \"LocatedEdge\" =>\n  Σ terminal : TerminalComponent tree, (terminalData tree terminal).incidence.Edge\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n",
+          "set_option quotPrecheck false\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualOverlapSelectedReadback\n"
+      },
+      "contract_sha256": "18574a0126821332875096358ce62fa30edf0c4acd58c43973dcb8e329f48b39",
+      "scratch_receipt": {
+        "source": "tmp/C1794ActualOverlapSelectedReadback.lean",
+        "source_sha256": "7089954ef71ec79e037eb8baaa7c11d50cf689e359b89d00c48e6be3abc15627",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1794ActualOverlapSelectedReadback.olean",
+          "tmp/C1794ActualOverlapSelectedReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.103,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c771-overlap-route-first/results.json",
+        "receipt_sha256": "794aad01df916219ad4b38bc2495fabe6de570e7fd163563c7ecb1bfed13af71",
+        "log_path": "tmp/c771-overlap-route-first/C1794ActualOverlapSelectedReadback.log"
+      }
+    },
+    {
+      "source": "tmp/C1795ActualOverlapCompatibleSource.lean",
+      "target": "Boltzmann/Molecule/ActualOverlapCompatibleSource.lean",
+      "source_sha256": "929546d1f634f8c381ca1df014e36e5ccd337ee83d002e5068013503595af9a8",
+      "sha256": "8d223a772e7f75d41ef26ea14c4109bcc46697ef6c370cb79f9e5668b3efc3db",
+      "lines": 123,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualOverlapCompatibleSource.exists_injective_route_with_overlap_compatible_source"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualOverlapCompatibleSource.exists_injective_route_with_overlap_compatible_source",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d365e7a6c349a3d5d818b744c1f4c6926eacbf67818ba1991826e8bb0f2e251e"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualOverlapCompatibleSource\n"
+      },
+      "contract_sha256": "38ce9a54827a8f1ca849a2eaf2e17b49fe18d2b289fdf6215df0dc0d550c4f00",
+      "scratch_receipt": {
+        "source": "tmp/C1795ActualOverlapCompatibleSource.lean",
+        "source_sha256": "929546d1f634f8c381ca1df014e36e5ccd337ee83d002e5068013503595af9a8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1795ActualOverlapCompatibleSource.olean",
+          "tmp/C1795ActualOverlapCompatibleSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.075,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c771-overlap-route-first/results.json",
+        "receipt_sha256": "794aad01df916219ad4b38bc2495fabe6de570e7fd163563c7ecb1bfed13af71",
+        "log_path": "tmp/c771-overlap-route-first/C1795ActualOverlapCompatibleSource.log"
+      }
+    },
+    {
+      "source": "tmp/C1796ActualOverlapVelocityImage.lean",
+      "target": "Boltzmann/Estimates/ActualOverlapVelocityImage.lean",
+      "source_sha256": "54b6ba54d57145bd4e072d725efae21e535fee48d6d0b570efefed439239ddb0",
+      "sha256": "997958ad83b684065eafa3850f17295e72417f5e553adee7c0e10b325872defa",
+      "lines": 288,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualOverlapVelocityImage.exists_overlap_selected_velocity_image"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualOverlapVelocityImage.exists_overlap_source_contraction"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualOverlapVelocityImage.exists_overlap_selected_velocity_image",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "93e44c4629ac59afe2cc97a74240db69b4084af3f6a0cd424798c14fa30bdd9b"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualOverlapVelocityImage.exists_overlap_source_contraction",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "1be636a398fc7d0b71b9f0734491c5b79204a30f13d9952112c683978d36e046"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualOverlapVelocityImage\n"
+      },
+      "contract_sha256": "ec69588f6a140d277fcbf0d51165528e8064f08d2328eff8576f311c9ae4f295",
+      "scratch_receipt": {
+        "source": "tmp/C1796ActualOverlapVelocityImage.lean",
+        "source_sha256": "54b6ba54d57145bd4e072d725efae21e535fee48d6d0b570efefed439239ddb0",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1796ActualOverlapVelocityImage.olean",
+          "tmp/C1796ActualOverlapVelocityImage.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.041,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c771-overlap-route-first/results.json",
+        "receipt_sha256": "794aad01df916219ad4b38bc2495fabe6de570e7fd163563c7ecb1bfed13af71",
+        "log_path": "tmp/c771-overlap-route-first/C1796ActualOverlapVelocityImage.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.CompressedPrefixRightInverse.decodeCompressedPrefix_compressPrefix_of_consumed_agree",
+    "Boltzmann.Molecule.CompressedPrefixRightInverse.decodeCompressedPrefix_compressPrefix_eq_iff",
+    "Boltzmann.Molecule.GeneralCutOverlapCopyTransport.originalAffectedBondDiagonal_of_overlapCopies",
+    "Boltzmann.Molecule.GeneralCutOverlapCopyTransport.anchored_output_overlapCopies",
+    "Boltzmann.Molecule.ActualOverlapFreeRouteReadback.terminal_phase_eq_decoded_origin_of_overlapCopies",
+    "Boltzmann.Molecule.ActualOverlapSelectedReadback.exists_injective_selected_route_with_overlap_phase",
+    "Boltzmann.Molecule.ActualOverlapCompatibleSource.exists_injective_route_with_overlap_compatible_source",
+    "Boltzmann.Molecule.ActualOverlapVelocityImage.exists_overlap_selected_velocity_image"
+  ]
+}

@@ -244,6 +244,7 @@ import Boltzmann.Estimates.ActualOneFixedWeightedExternalPositionLogGain
 import Boltzmann.Estimates.ActualOneFixedWeightedPositionPairLogGain
 import Boltzmann.Estimates.ActualOutgoingDescendantProduct
 import Boltzmann.Estimates.ActualOutgoingPositionPairBound
+import Boltzmann.Estimates.ActualOverlapVelocityImage
 import Boltzmann.Estimates.ActualPerpendicularPositionLogGain
 import Boltzmann.Estimates.ActualPerpendicularPositionTubeBound
 import Boltzmann.Estimates.ActualPhysicalL1Continuity
@@ -2659,6 +2660,9 @@ import Boltzmann.Molecule.ActualOpenGapWordRelabeling
 import Boltzmann.Molecule.ActualOriginalAncestorClockBounds
 import Boltzmann.Molecule.ActualOriginalProjectedClockBound
 import Boltzmann.Molecule.ActualOriginalRootClockVolume
+import Boltzmann.Molecule.ActualOverlapCompatibleSource
+import Boltzmann.Molecule.ActualOverlapFreeRouteReadback
+import Boltzmann.Molecule.ActualOverlapSelectedReadback
 import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
 import Boltzmann.Molecule.ActualProjectedClockBound
 import Boltzmann.Molecule.ActualProjectedClockDomain
@@ -2806,6 +2810,7 @@ import Boltzmann.Molecule.ComponentRestrictionTargetIso
 import Boltzmann.Molecule.ComponentRestrictionTimeDomain
 import Boltzmann.Molecule.ComponentRestrictionWellFormed
 import Boltzmann.Molecule.CompressedInternalCopyReadback
+import Boltzmann.Molecule.CompressedPrefixRightInverse
 import Boltzmann.Molecule.Connections
 import Boltzmann.Molecule.Core
 import Boltzmann.Molecule.CumulantFormula
@@ -4656,6 +4661,7 @@ import Boltzmann.Molecule.FixedEndMarkNormalization
 import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
 import Boltzmann.Molecule.FixedEndMarkRegularSource
 import Boltzmann.Molecule.GeneralCutNativeBoundaryLaw
+import Boltzmann.Molecule.GeneralCutOverlapCopyTransport
 import Boltzmann.Molecule.GeneralCutReachedFreeEndpoint
 import Boltzmann.Molecule.GoodDomainBranchFiberEquivalence
 import Boltzmann.Molecule.Governing
