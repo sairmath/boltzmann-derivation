@@ -1,5 +1,51 @@
 # CC handoff: Boltzmann formalization
 
+## C767: Actual P9.9 endpoint routing and quantitative tagged-velocity cover
+
+Direct locked-paper pp94--95. The reached-new-free-end classification is now
+proved on the actual general-cut carriers, with exact endpoint fixed-copy
+and original velocity-label readback. Its finite frontier injects into actual
+fixed positions, and the injection survives the complete fixed subtree.
+The singleton-lowest case reads its incoming anchor; it does not assert an
+unproved equality with the printed external bottom edge.
+
+Complete terminal atom/edge accounting retains isolated empty components.
+Original empty edges inject into unselected terminal components. Thus the
+actual tagged scalar-coordinate budget is 5dN+9dK, and its extra exponential
+factor is absorbed by the original logarithmic K loss. A Gaussian/unit-cell
+argument constructs finite unit-box covers for L2 contractions; the actual
+anisotropic application keeps the ORIGINAL product of X_e^d and yields
+C(d)^N L^((1+8d max(0,Cv))K). The boxes are chosen before velocity values.
+
+The global contraction is still an explicit premise of this quantitative
+consumer. Tagged inputs are not silently identified with the paper's union
+G. The next producer is ONE simultaneous selected C/O energy ledger and an
+injective velocity-preserving actual route; separate per-output bounds do
+not suffice. Full deletion/splitting scope, actual Q_M application and the
+mixed-fixed singular operator composition remain separate. P9.9 stays partial.
+
+Ten modules/1791lines/24public/15private;21intended paths;
+5021imports/10880internal edges/32354blueprint/30202audit.
+All ten current scratch hashes passed strict trust0/warningsAsError/
+autoImplicitfalse. Successful rows are reused and failed attempts retained.
+Exact whole-file inverse transport changes only scratch imports/status.
+Production18270 completed actual0: build95.916s/all12strict209.274s.
+ROOT receipt QAef9736 PASS, standard Lean axioms only; strict-results SHA256
+2ed6e809c787516b059e633f3ad244ce10144a2e5b9de216f8a2040f858bf0af.
+Only six evidence documents change afterward. One unchanged full validation
+is next; no C767 full result, commit or push is claimed yet.
+[Proof map and exact premises](ACTUAL_P99_EXPLORATION_COVER_C767.md).
+[Reviewer node queue](NODE_CLOSURE_QUEUE.md).
+
+C766 is COMPLETE/ACTUALLY pushed0ae068f995ea219292b447e584904bb13cd898c6,
+tree5f3b2a678c3959fb5629fdf6e9e85d1d3657aa12. Production90196 actual0/
+155.072s+270.850s; unchangedfullretry5071 actual0/115.991s/all10,
+loge5ed298b4764b50a2380b8e7662907a039ae4107585bff67a1ca57a4322b2332.
+Finalizer21210 actual0 safeMAINFF/ordinarypush/exactreadback. This supersedes
+historical C766 pending-full text below; no completed C766 check is repeated.
+First5/newBFK/Sections12--15/Fable ownership and four unrelated MAIN edits
+remain unchanged. P9.8 scalar/clock closure is not Section6 closure.
+
 ## C766: Original real-scale Proposition9.8 simultaneous estimates
 
 The exact producer

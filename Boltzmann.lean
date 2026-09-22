@@ -283,6 +283,8 @@ import Boltzmann.Estimates.ActualSupportLogPowers
 import Boltzmann.Estimates.ActualThirtyThreeAComponentSharpGain
 import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
 import Boltzmann.Estimates.ActualTwoFixedSharpOwnNorm
+import Boltzmann.Estimates.ActualVelocityBoxCover
+import Boltzmann.Estimates.ActualVelocityCoordinateBudget
 import Boltzmann.Estimates.ActualWeakVelocityUnionGain
 import Boltzmann.Estimates.ActualWeightedExternalAmbientNormGain
 import Boltzmann.Estimates.ActualWeightedPositionPairAmbientNormGain
@@ -292,6 +294,7 @@ import Boltzmann.Estimates.AllVelocityCollisionCongruence
 import Boltzmann.Estimates.AllVelocityPointwiseDuhamel
 import Boltzmann.Estimates.AllVelocityRepresentativeDuhamel
 import Boltzmann.Estimates.AllVelocityRepresentativeTimeContinuity
+import Boltzmann.Estimates.AnisotropicContractionImageCover
 import Boltzmann.Estimates.BolCollisionLocalization
 import Boltzmann.Estimates.BolLocalSupEssentialBridge
 import Boltzmann.Estimates.BolLocalSupSpatialBridge
@@ -333,6 +336,7 @@ import Boltzmann.Estimates.CommonParameterRepresentativeMeasurable
 import Boltzmann.Estimates.CommonParameterSpatialRepresentative
 import Boltzmann.Estimates.CommonVelocityDuhamel
 import Boltzmann.Estimates.CommonVelocitySpatialRepresentative
+import Boltzmann.Estimates.ContractiveBoxImageCover
 import Boltzmann.Estimates.CoordinateQuotientBolControl
 import Boltzmann.Estimates.Definition93ActualThirtyThreeASharpAmbientGain
 import Boltzmann.Estimates.Definition93ActualThirtyThreeASignedNativeGain
@@ -2579,10 +2583,12 @@ import Boltzmann.Molecule.ActualContactClockBoundary
 import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
 import Boltzmann.Molecule.ActualDeletionClockRecombination
 import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
+import Boltzmann.Molecule.ActualElementaryEdgeCap
 import Boltzmann.Molecule.ActualElementaryFixedSideExhaustion
 import Boltzmann.Molecule.ActualEmptyComponentGeometry
 import Boltzmann.Molecule.ActualEmptyWeightBoundaryCompatibility
 import Boltzmann.Molecule.ActualExactClusterRankSum
+import Boltzmann.Molecule.ActualExplorationFrontier
 import Boltzmann.Molecule.ActualFeedbackClusterAlignment
 import Boltzmann.Molecule.ActualFixedTopExternalWeightedProfilePairing
 import Boltzmann.Molecule.ActualFixedTopPairWeightedProfilePairing
@@ -2659,6 +2665,9 @@ import Boltzmann.Molecule.ActualSingleFixedNativeReadback
 import Boltzmann.Molecule.ActualSkeletonRawRankBound
 import Boltzmann.Molecule.ActualSplitDeletionClock
 import Boltzmann.Molecule.ActualSplitDeletionForest
+import Boltzmann.Molecule.ActualTerminalAtomBudget
+import Boltzmann.Molecule.ActualTerminalEmptyBudget
+import Boltzmann.Molecule.ActualTerminalFixedInjection
 import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
@@ -4623,6 +4632,7 @@ import Boltzmann.Molecule.FixedEndMarkNormalization
 import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
 import Boltzmann.Molecule.FixedEndMarkRegularSource
 import Boltzmann.Molecule.GeneralCutNativeBoundaryLaw
+import Boltzmann.Molecule.GeneralCutReachedFreeEndpoint
 import Boltzmann.Molecule.GoodDomainBranchFiberEquivalence
 import Boltzmann.Molecule.Governing
 import Boltzmann.Molecule.GoverningGateNaturality

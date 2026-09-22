@@ -56,7 +56,7 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 | P9.2 | partial | `ActualSingleFixedCParameterCompositeNativeGain.exists_actual_joint_kernel_and_parameter_composite_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedNativeGain.exists_actual_joint_kernel_and_weighted_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedPairNativeGain.exists_actual_joint_kernel_and_weighted_pair_sharp_gain` and its O counterpart. Also [empty weighted](../Boltzmann/Estimates/ActualEmptyComponentWeightedOwnNormGain.lean) `exists_full_family_weighted_own_norm_gain` and [full weighted](../Boltzmann/Estimates/ActualFourComponentWeightedOwnNormGains.lean) `exists_full_family_external_and_pair_weighted_gains`. | [ ] Match the complete printed hypotheses and the inputs actually used by the cutting argument. Arbitrary fixed-reader parameters, same unselected sharp norms, legal pair exclusions and both fixed sides already have concrete consumers. ROOT Section 9. |
 | P9.3 | partial | [ActualThirtyThreeAComponentSharpGain](../Boltzmann/Estimates/ActualThirtyThreeAComponentSharpGain.lean) `exists_original_fixed_ports_sharp_gain_and_profile_pairing`; [OriginalClosedGapChronologicalProfilePairing](../Boltzmann/Estimates/OriginalClosedGapChronologicalProfilePairing.lean) `exists_positive_scale_component_chronological_closed_gap_pairing`; [RegularMarkedFortyFourSharpLogGain](../Boltzmann/Estimates/RegularMarkedFortyFourSharpLogGain.lean) `memLp_integrable_and_abs_selected_jointIntegral_le_upsilon_log`. | [ ] Audit parent scope and actual `Q_M` application. Preserve explicit seven-edge/all-C/regular-marked hypotheses where printed; do not turn common-profile pairing into every-fiber convergence or claim an unproved complementary gain. ROOT Section 9. |
 | P9.8 (9.84)–(9.85) | proof-closed | `M.ActualProposition98RealScale.original_real_scale_common_prefactor` in [ActualProposition98RealScale](../Boltzmann/Estimates/ActualProposition98RealScale.lean), C766: actual real (1a)+(1c), uniform constants/epsilon threshold, SAME B, original gamma, bottom energy, rho and projected omitted-clock domain. Final scratch strict0 and independent paper comparison passed; batch verification status is in the [proof map](ACTUAL_PROPOSITION98_REAL_SCALE_C766.md). | [ ] Apply this proved endpoint to the actual Section9.2/P6.2 operator inputs. No total-N, (1b)/(1d), assumed clock/Gaussian or new external certificate. P9.9 and actual Q_M application remain distinct consumers, not unproved clauses of this scalar/clock theorem. ROOT integration. |
-| P9.9 | partial | `Boltzmann.HardSphere.collisionL2LinearIsometryEquiv` in [CollisionMeasure](../Boltzmann/HardSphere/CollisionMeasure.lean), `M.ActualCreatedEventOrigin.createdEvent_earlier` in [ActualCreatedEventOrigin](../Boltzmann/Molecule/Definition818ActualCreatedEventOrigin.lean), and `M.ActualTerminalFixedOrigin.terminalFixedParameters_original_or_earlier` in [ActualTerminalFixedOrigin](../Boltzmann/Molecule/Definition818ActualTerminalFixedOrigin.lean) provide local fixed-normal isometry and actual arbitrary-depth cut provenance. | [ ] Construct the reached-new-free-end endpoint classification, then the global G-to-F contraction with shared energy accounting and quantitative Y-image cover (9.109)–(9.111). Local collision algebra/source provenance are not missing. ROOT Section9; no parent inference from P9.8. |
+| P9.9 | partial | C767 `M.GeneralCutReachedFreeEndpoint.reached_free_endpoint_cases`, `M.ActualTerminalFixedInjection.exists_injective_terminal_endpoint_frontier`, `M.ActualVelocityCoordinateBudget.scalar_coordinate_count_le`, and `M.ActualVelocityBoxCover.exists_actual_tagged_velocity_box_cover`: actual endpoint-copy routing, retained-fixed injection, original empty-edge accounting and quantitative original-X cover are proved; see [exact scope/calls](ACTUAL_P99_EXPLORATION_COVER_C767.md). Existing collision isometry and arbitrary-depth provenance remain reused. | [ ] Construct ONE global velocity-preserving selected-slot route and simultaneous C/O energy cancellation, then derive the G-to-F contraction (9.111). The tagged-coordinate box theorem explicitly takes a contraction; it does not silently identify tagged inputs with original union G. Y-volume/full deletion-splitting scope and actual Q_M application remain. ROOT Section9; no parent inference from P9.8. |
 | P10.4 | partial | `M.AssociatedTopologicalReduction.noTwoOvSegments_of_regularContact` in [PhysicalNoTwoRegular](../Boltzmann/Molecule/Section10/PhysicalNoTwoRegular.lean); `M.MoleculeData.WellFormed.definition73FullRegularAssociatedMeasure_restrict_eq_zero_of_not_noTwoOvSegments` and its scheduled-joint version in [PhysicalNoTwoMeasure](../Boltzmann/Molecule/Section10/PhysicalNoTwoMeasure.lean). | [ ] Audit all nine clauses and source-family applications. Physical regular-source NoTwo and null exclusions are genuine proved results, not wholly absent geometry. Section 10 worker / integration. |
 | P11.24 | needs-audit | `M.RawIncidence.Definition1123LayerSelection.p1124_conclusion` in [Proposition1124](../Boltzmann/Molecule/Cutting/Proposition1124.lean) proves the displayed conclusion with forest, attachment, ascent, first-exit and quantitative inputs. | [ ] Resolve model-to-paper hypotheses and goodness correspondence; neither a conditional assembled theorem nor a finite-model diagnostic closes/refutes the printed original endpoint. Section 11 worker / integration. |
 | P12.10 | partial | `M.RawIncidence.p1210_exists_thirtyThreeA_of_turning_step_on`, `p1210_exists_thirtyThreeA_of_ovCycle_on`, and `p1210_conclusion` in [Proposition1210](../Boltzmann/Molecule/Cutting/Proposition1210.lean). | [ ] Derive global `#33A >= #cyclic-components/4` and required component accounting. `p1210_conclusion` explicitly lacks that clause and retains `hfours`; selected turning-step results remain proved. Sections 12–13 worker. |
@@ -100,6 +100,26 @@ new global project axiom, a hidden instance, or a conclusion-shaped source law.
 
 ## Current C766 P9.8 endpoint and application boundary
 
+C766 is now COMPLETE/ACTUALLY PUSHED at0ae068f995ea219292b447e584904bb13cd898c6.
+Final unchanged fullretry5071 actual0/115.991s/all10; finalizer21210 actual0
+safeMAINFF/ordinarypush/exactreadback. This supersedes pending-full prose
+below. No successful C766 check is repeated.
+
+C767 removes the reached-new-free classification, one-cut-to-terminal fixed
+injection and quantitative anisotropic-cover prerequisites from the active
+P9.9 queue. The actual original ends and all empty components yield the
+5dN+9dK coordinate budget; fixed extra exponentials are charged to the
+original logarithmic K loss. The full parent remains partial: global
+birth/nonduplication, ONE summed C/O energy ledger, input-coordinate
+adaptation and complete operation-sequence application are not assumed.
+Ten modules1791lines/24public15private;5021imports/32354blueprint/30202audit.
+All current scratch hashes passed strict trust0/warningsAsError/
+autoImplicitfalse. Production18270 actual0: build95.916s/all12strict209.274s;
+ROOT receipt QAef9736 PASS. Only evidence docs changed afterward; one
+unchanged full verification is next, no C767 commit/push claimed yet.
+The [C767 proof map](ACTUAL_P99_EXPLORATION_COVER_C767.md) identifies every
+actual declaration, structural premise, residual and downstream call.
+
 `ActualProposition98RealScale.original_real_scale_common_prefactor` now
 discharges the C765 scalar/clock residuals below: the actual local block cap
 uses only (1a)+(1c), pointwise recombination keeps the SAME B, and the real
@@ -110,7 +130,8 @@ the actual endpoint received an independent complete paper/source comparison.
 Final unchanged full validation and verified push are still pending.
 [C766 proof map and batch verification status](ACTUAL_PROPOSITION98_REAL_SCALE_C766.md).
 
-P9.9 remains separate: production already contains `collisionL2LinearIsometryEquiv`,
+Historical C766 next-step context, updated by C767 above:
+production already contained `collisionL2LinearIsometryEquiv`,
 `ActualCreatedEventOrigin.createdEvent_earlier` and
 `ActualTerminalFixedOrigin.terminalFixedParameters_original_or_earlier`.
 The concrete next implication is an actual reached-new-free-end endpoint
