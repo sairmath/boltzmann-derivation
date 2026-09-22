@@ -1,0 +1,201 @@
+{
+  "base": "be188504eaee6a25c5b7f811f59af32f0dd90055",
+  "branch": "proof/actual-p99-velocity-image-c770",
+  "base_finalization": "tmp/c769-finalization.json",
+  "base_finalization_sha256": "98eed8fba0b95a2fef38961ad65508fb819e09d8694baf3b12ba55fbdb4d63db",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "inventory": {
+    "modules": 3,
+    "lines": 443,
+    "publics": 3,
+    "privates": 0,
+    "intended_paths": 14,
+    "strict_checks": 5,
+    "imports": 5045,
+    "internal_edges": 10929,
+    "blueprint": 32426,
+    "audit": 30274
+  },
+  "sources": [
+    {
+      "source": "tmp/C1788CompatibleCutVelocityImage.lean",
+      "target": "Boltzmann/Estimates/CompatibleCutVelocityImage.lean",
+      "source_sha256": "c9bae543cda8e2cfa306bc9b35578ecd763cb333ca7ffddf652a2eb31fa6efab",
+      "sha256": "334dadc66d6bf6becc95597db0f4f9a8310af007348329db6df9a8ed59bb1355",
+      "lines": 118,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.CompatibleCutVelocityImage.exists_compatible_tagged_velocity_image_volume"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.CompatibleCutVelocityImage.exists_compatible_tagged_velocity_image_volume",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b8c5441b83870461b4e448e3f1117cfca857fbdb72032ba1d5bdaae64a68d78f"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.CompatibleCutVelocityImage\n"
+      },
+      "contract_sha256": "c4387ed46b065d66f71880c3a81e87b3f9965ac585878a9470daf2fcaae2e051",
+      "scratch_receipt": {
+        "source": "tmp/C1788CompatibleCutVelocityImage.lean",
+        "source_sha256": "c9bae543cda8e2cfa306bc9b35578ecd763cb333ca7ffddf652a2eb31fa6efab",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1788CompatibleCutVelocityImage.olean",
+          "tmp/C1788CompatibleCutVelocityImage.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 19.555,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c770-source-image-first/results.json",
+        "receipt_sha256": "0586b8f06270935c1a2b0bd13ee884257e762dc2fedf45ca58a7bdd8b85d9605",
+        "log_path": "tmp/c770-source-image-first/C1788CompatibleCutVelocityImage.log"
+      }
+    },
+    {
+      "source": "tmp/C1789ActualSelectedSourceContraction.lean",
+      "target": "Boltzmann/Estimates/ActualSelectedSourceContraction.lean",
+      "source_sha256": "7cce60774759752dd160ffe0a1190278a3769f94523b303418571cb2e27a4921",
+      "sha256": "2a4da18e420c80f1fa64afebde601420437297f5fb5431db247ef4f0c62ed1f4",
+      "lines": 166,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualSelectedSourceContraction.exists_actual_selected_source_contraction"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualSelectedSourceContraction.exists_actual_selected_source_contraction",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "6240e3fd5fe0197d5871c709a7a62cb6a67eb2519cba361f709d7ba96bd0b78b"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualSelectedSourceContraction\n"
+      },
+      "contract_sha256": "07282c0e1b979a61a8504006bf029c7abd1f1629c0aee3e5ca4ac4d572debd03",
+      "scratch_receipt": {
+        "source": "tmp/C1789ActualSelectedSourceContraction.lean",
+        "source_sha256": "7cce60774759752dd160ffe0a1190278a3769f94523b303418571cb2e27a4921",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1789ActualSelectedSourceContraction.olean",
+          "tmp/C1789ActualSelectedSourceContraction.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.87,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c770-source-image-retry1/results.json",
+        "receipt_sha256": "a0b114dacc631b057e787e09a3f9067e282fcfca8d0d9a24b8824a85d489e3b2",
+        "log_path": "tmp/c770-source-image-retry1/C1789ActualSelectedSourceContraction.log"
+      }
+    },
+    {
+      "source": "tmp/C1790ActualSelectedVelocityImage.lean",
+      "target": "Boltzmann/Estimates/ActualSelectedVelocityImage.lean",
+      "source_sha256": "7e4be3898fe2d33fd2e406546a44ffd1142fe39185aae6554091d2df4eb189b3",
+      "sha256": "b785537b215d5e1a9654a47d13f7b6f14276d772332314bab4a457e9ea43f80d",
+      "lines": 159,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualSelectedVelocityImage.exists_actual_selected_velocity_image"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualSelectedVelocityImage.exists_actual_selected_velocity_image",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "11074aeb48a204baa1524b718e603caa42736802ba780a4d049a4ecfe73489b2"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualSelectedVelocityImage\n"
+      },
+      "contract_sha256": "58f738e42b7117117778c81d594d872b19efd180c52c1d8145903ed649ccc700",
+      "scratch_receipt": {
+        "source": "tmp/C1790ActualSelectedVelocityImage.lean",
+        "source_sha256": "7e4be3898fe2d33fd2e406546a44ffd1142fe39185aae6554091d2df4eb189b3",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1790ActualSelectedVelocityImage.olean",
+          "tmp/C1790ActualSelectedVelocityImage.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.897,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c770-source-image-retry1/results.json",
+        "receipt_sha256": "a0b114dacc631b057e787e09a3f9067e282fcfca8d0d9a24b8824a85d489e3b2",
+        "log_path": "tmp/c770-source-image-retry1/C1790ActualSelectedVelocityImage.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.CompatibleCutVelocityImage.exists_compatible_tagged_velocity_image_volume",
+    "Boltzmann.Molecule.ActualSelectedSourceContraction.exists_actual_selected_source_contraction",
+    "Boltzmann.Molecule.ActualSelectedVelocityImage.exists_actual_selected_velocity_image"
+  ]
+}

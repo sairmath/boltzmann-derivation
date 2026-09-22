@@ -1,5 +1,35 @@
 # Progress log
 
+## C770: one measurable image for the SAME actual selected velocities
+
+Direct paper pp94--95: C769's derived contraction and actual compatible
+source now give ONE measurable Y before concrete source assignments.
+Actual original-end norm bounds and ALL bad-terminal edge bounds imply
+the literal selected-F inclusion with the original radius product and
+explicit N/K/logarithmic volume budget. Geometry precedes selected normals;
+the contraction/Y precede original fixed values, inputs and presentations.
+No energy, source-readback or covering-set conclusion is assumed.
+
+P9.9 remains partial only in the stated broader scope: certify bare
+associated-variable copies and SAME child histories, then full legal
+deletion/splitting and actual Q_M application. The selected C/O equations
+are original (9.109) hypotheses, not missing producers. No ambient-profile
+AE is transferred to singular contact support. [Proof map](ACTUAL_P99_VELOCITY_IMAGE_C770.md)
+and [node queue](NODE_CLOSURE_QUEUE.md) identify exact declarations/calls.
+
+Three modules443L/3public0private;14paths5045imports10929internaledges,
+32426blueprint30274audit. All current scratch hashes strict0:
+1788 19.555s;1789 16.870s;1790 17.897s. ROOT full source/paper review.
+Production44253 actual0/build57.916s/all5strict120.904s. ROOT receipt6c1e71
+PASS including30274 standard-axiom entries and current source hashes.
+One unchanged full is next; no C770 commit/push claimed.
+Reuse passed siblings; retain failed elaboration logs; no duplicate QA.
+C769 COMPLETE/PUSHEDbe188504: production81085actual0/build128.770s,
+all12strict252.949s; final9749actual0/116.072s; finalizer68492actual0.
+Four MAIN reviewer edits unchanged; external first-five/newBFK/later
+worker-owned proofs remain external. No Section6/Theorem1 closure inferred.
+
+
 ## C769: Actual source readback and one selected-normal contraction
 
 Direct paper pp94--95: original regular contact now propagates through
