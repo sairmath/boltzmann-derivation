@@ -2634,6 +2634,8 @@ import Boltzmann.Molecule.ActualLineSkeletonBondCount
 import Boltzmann.Molecule.ActualMixedComponentSharpProfilePairing
 import Boltzmann.Molecule.ActualMixedFixedPortPresentation
 import Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing
+import Boltzmann.Molecule.ActualMixedOSimplePairChart
+import Boltzmann.Molecule.ActualMixedOTargetKernel
 import Boltzmann.Molecule.ActualMixedSingleComponentPresentation
 import Boltzmann.Molecule.ActualNoBondCycleExtraction
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
@@ -2681,6 +2683,7 @@ import Boltzmann.Molecule.ActualSelectedSingletonSlots
 import Boltzmann.Molecule.ActualSelectedSourceReadback
 import Boltzmann.Molecule.ActualSelectedTimeSpectatorNullity
 import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
+import Boltzmann.Molecule.ActualSimplePairSourceCopy
 import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
 import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
 import Boltzmann.Molecule.ActualSingleFixedComponentJointKernel
@@ -4691,6 +4694,9 @@ import Boltzmann.Molecule.InitialLinkFactorNaturality
 import Boltzmann.Molecule.InitialLinkRelationalAE
 import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Molecule.IntegrableBranchSeries
+import Boltzmann.Molecule.IsolatedOSimplePairOrientation
+import Boltzmann.Molecule.IsolatedOSimplePairPhaseCharts
+import Boltzmann.Molecule.IsolatedOSimplePairRegularity
 import Boltzmann.Molecule.Isomorphism
 import Boltzmann.Molecule.IteratedSignedLowerDecomposition
 import Boltzmann.Molecule.LabeledAssociatedTopologicalReduction
@@ -4889,6 +4895,7 @@ import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
 import Boltzmann.Molecule.OriginalTwoContactGapBoundary
 import Boltzmann.Molecule.OriginalWeakVelocityEvent
 import Boltzmann.Molecule.OvSegment
+import Boltzmann.Molecule.OverlapSingleSerialAdjoint
 import Boltzmann.Molecule.Parent
 import Boltzmann.Molecule.PartialEquivSourceFiberTransfer
 import Boltzmann.Molecule.ParticleLine

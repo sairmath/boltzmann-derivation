@@ -1,5 +1,40 @@
 # Paper-to-Lean crosswalk
 
+## C774: actual O-simple-pair fixed/star convention and source application
+
+The literal end-decoration exchange preserves incidence, line paths, O
+regularity and every unrelated/empty end. Exact fixed/star measurable
+charts retain the SAME phase state on serial copies. Those copies are
+derived independently under both the actual vector and regular joint
+sources. The actual one-atom TOP0/BOTTOM1 mixed-O fiber supplies its own
+fixed/readback support at EVERY original fixed tuple.
+
+The new target is the independently assembled retained-bottom kernel of
+the exchanged incidence, using genuine transported schedule/presentations.
+Its bottom seed agrees with the original mixed source. The local chart
+image is therefore connected to this target without assuming its law.
+[Declarations, paper hypotheses, residuals and calls](ACTUAL_O_SIMPLE_PAIR_CONVENTION_C774.md).
+
+This local statement does not close general many-atom mixed-fixed
+composition. P8.14/P8.18/P9.9 remain partial. Next translate the remaining
+factor argument after (8.5)--(8.6), reusing actual vector-chain gluing and
+masked residual factors with SAME joint Q and signed clocks. Do not count
+consumed O-copy factors twice or identify a full source from support.
+
+Seven modules1216L/35public15private;18paths5068imports10983internaledges,
+32510blueprint30358audit. ROOT full source/paper review; all seven current
+scratch hashes strict0. Final target-source18.494s. Production99827 actual0:
+build94.421s/all9 actual-path strict183.836s. ROOT receipt review PASS,
+including30358 unique standard-axiom entries and unchanged proof/registry
+tree8e915d68eb2cd5f04c846b832d24466409ab2693. One unchanged full gate next;
+no C774 commit/push claimed. Successful siblings are reused.
+C773 COMPLETE/PUSHED954a2c36809199c93e7520e8ed451ac1a017aee0,
+tree69f5721d4827f63de61f4e5cd51dcb8d8899b266: production12882 actual0,
+build77.621s/all6strict125.456s; unchangedfull14368 actual0/114.279s;
+finalizer44474 actual0 safe MAIN FF/ordinary push/exact remote readback.
+This supersedes historical pending-C773 prose. Four MAIN reviewer edits
+and external first-five/newBFK/Sections12--15/Fable ownership are preserved.
+
 ## C773: actual partial deletion prefixes feed the same cut route
 
 Original O-copy equations now descend every actual replacement-edge fiber
