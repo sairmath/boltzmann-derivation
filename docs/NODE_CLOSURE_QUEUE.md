@@ -23,6 +23,21 @@ this is not a fresh proof-by-proof audit of every chapter.
 
 ## Labels and evidence rules
 
+C778 proves the original hybrid printed-flux/source-limit step:
+actual single-bottom and joint L1 equivalences, own-source decoded recovery,
+native transport and original regular/nonfull target. All nine sources
+1843--1850 and1852 are strict0 (1714L/12public3private); the literal masked-
+profile consumer derives local-product hypotheses internally.
+[Exact original hypotheses and downstream calls](ORIGINAL_HYBRID_PROFILE_LIMIT_C778.md).
+Production74455 actual0/build135.273s/all11 strict218.649s; ROOT receipt
+PASS with30508 unique standard-axiom entries. Final unchanged full-gate
+and push evidence belong to the checkpoint commit/readback. P8.14/P8.18/P9.9
+stay partial: the whole signed ordered free/dependent-fixed composition is
+the next application. Do not reopen C777's actual causal radial map.
+C777 COMPLETE/PUSHED8e4e6d4a, unchangedfull83702 actual0/116.667s and
+finalizer37651 actual0/safe MAIN FF/ordinary push/exact readback.
+Older pending-status paragraphs below are historical.
+
 C777 proves the ACTUAL causal complementary radial-volume producer and
 its exact zero-insertion image, discharging every local-map/causality/
 Jacobian premise internally. [Actual declarations and downstream boundary](ACTUAL_CAUSAL_COMPLEMENT_VOLUME_C777.md).
@@ -160,6 +175,7 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 
 | Local node | Label | Exact evidence / boundary |
 |---|---|---|
+| Original hybrid masked-profile source limit (C778) | proof-closed | `Boltzmann.Molecule.OriginalMaskedProfileSourceLimit.integrable_and_tendsto_originalMaskedProfile_regularSource` derives original positive-scale L1 and whole compact-test regular-source limit from original nonnegative compact unit-mass local profiles. SAME original vector source, ALL fixed phases and signed clocks; no supplied source/L1 equality. Production strict0; signed ordered application remains next; parent P8.14 stays partial. [Exact premise/call map](ORIGINAL_HYBRID_PROFILE_LIMIT_C778.md). |
 | P8.14 actual causal complementary radial volume | proof-closed | C777 `ActualComplementResidualTransport.map_reducedResidual_radialJacobian_event`: original schedule/path/presentations/selection/bottom, arbitrary d/real epsilon, measurable event inside exact decoded strict stratum. Actual local substitutions, causal rows, exact event images, radial product and native chart are proved inputs, not caller premises. All masks/empty carriers remain. [Proof/call map and verification](ACTUAL_CAUSAL_COMPLEMENT_VOLUME_C777.md). Printed-flux cancellation and whole actual operator application are separate. |
 | P8.14 native joint boundary identity | proof-closed | The two `GeneralCutNativeBoundaryLaw` measure/test identities above; mixed-fixed operator identification is separate. |
 | P8.14 complementary source basis and whole inverse-test slice limit | proof-closed | C776 `ActualVectorRootBasisTransport.measurePreserving_originalRetainedReader` proves the exact original vector-source/all-fixed-volume image; `ActualResidualSliceJointLimit.integrable_and_tendsto_joint_complementResidual` derives actual joint L1/Fubini and bottom-integrated convergence for SAME compact Q. Complement/schedule charts and constructed normalized local-product profiles supply literal inputs. Causal radial source transport is still distinct. [Declarations/premises/calls](ACTUAL_COMPLEMENT_RESIDUAL_TRANSPORT_C776.md). |

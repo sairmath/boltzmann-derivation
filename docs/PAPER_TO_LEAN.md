@@ -1,5 +1,34 @@
 # Paper-to-Lean crosswalk
 
+## C778: original hybrid printed-flux profile convergence
+
+The actual native radial law now yields unrestricted single-bottom and
+JOINT printed-flux integral/L1 identities. The SAME compact test and profile
+are transferred through the source's own simultaneous decoded readback and
+scalar-one hybrid reader to the ORIGINAL vector-chain, ALL fixed phases and
+signed clocks. Existing compact coordinate transfers identify the target
+with the original regular joint source and exact nonfull joint coordinates.
+Literal masked-profile factors retain every unconsumed vector and radial
+factor once. [Declarations, original hypotheses, residuals and calls](ORIGINAL_HYBRID_PROFILE_LIMIT_C778.md).
+
+Nine modules1714L/12public3private;20 intended paths;5106 imports,
+32660 blueprint/30508 audit. All current scratch hashes strict0.
+Production74455 actual0: build135.273s/all11 actual-path strict218.649s.
+ROOT receipt review PASS:30508 unique entries with only standard axioms,
+clean source/umbrella logs, exact original compiler flags and frozen hashes.
+One unchanged full gate follows on the final intended index; its actual
+result and push readback are recorded in the checkpoint receipt/commit.
+ROOT full source/paper review complete; failed logs retained, default budgets
+unchanged, successful siblings reused.
+P8.14/P8.18/P9.9 remain partial: apply the whole signed free-outer/dependent-
+fixed-inner formula and its common joint limit; do not exchange inner limits,
+invent independent fixed volume or identify the physical indicator.
+C777 COMPLETE/PUSHED8e4e6d4a, production11212 actual0/build142.470s/all18strict
+262.996s; unchangedfull83702 actual0/116.667s, finalizer37651 actual0,
+safe MAIN FF/ordinary push/exact readback. Older pending prose is historical.
+Four MAIN reviewer edits and external proof ownership remain preserved.
+
+
 ## C777: actual causal complementary radial volume transport
 
 The actual decoder, exact strict image/inverse, original C/O event laws,
