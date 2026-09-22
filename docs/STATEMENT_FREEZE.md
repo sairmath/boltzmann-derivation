@@ -1,5 +1,24 @@
 # Statement review and freeze ledger
 
+## C777: actual causal complementary radial volume transport
+
+The actual decoder, exact strict image/inverse, original C/O event laws,
+causal rows/weights and reverse finite induction now prove native reduced
+radial-Jacobian transport on every measurable original strict event.
+No caller local-law, image, causality or Jacobian premise survives.
+[Declarations, original premises, remaining inputs and downstream calls](ACTUAL_CAUSAL_COMPLEMENT_VOLUME_C777.md).
+Sixteen modules3065L/84public34private; all current scratch hashes strict0.
+Production11212 actual0/build142.470s/all18 actual-path strict262.996s.
+ROOT receipt PASS:30496 unique standard-axiom entries and clean source logs.
+Final full-gate/push status belongs to the checkpoint commit and remote
+readback; this entry records the frozen pre-final verification evidence.
+P8.14/P8.18/P9.9 remain partial: printed-flux/inverse-density cancellation,
+joint source-limit application and complete actual operator use remain.
+C776 COMPLETE/PUSHED84e630bf, full45534 actual0/117.945s, finalizer89595
+actual0/safe MAIN FF/ordinary push/exact readback; older pending prose below
+is historical. Four MAIN reviewer edits and external ownership preserved.
+
+
 ## C776: complementary source basis and joint residual-slice limit
 
 The original vector-chain source, jointly with ALL original fixed-parameter

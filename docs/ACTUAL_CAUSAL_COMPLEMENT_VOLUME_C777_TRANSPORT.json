@@ -1,0 +1,1745 @@
+{
+  "base": "84e630bf57d8ef641c522259d26736dbed662945",
+  "branch": "proof/actual-complement-residual-events-c777",
+  "base_finalization": "tmp/c776-finalization.json",
+  "base_finalization_sha256": "04c75bf2acda8948a2bc2634beeb42da6d3f1b2cfa0a7a99dda3b69e5392523d",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "inventory": {
+    "modules": 16,
+    "lines": 3065,
+    "publics": 84,
+    "privates": 34,
+    "intended_paths": 27,
+    "strict_checks": 18,
+    "imports": 5097,
+    "internal_edges": 11045,
+    "blueprint": 32648,
+    "audit": 30496
+  },
+  "sources": [
+    {
+      "source": "tmp/C1827MaskedOverlapResidualEvents.lean",
+      "target": "Boltzmann/Molecule/MaskedOverlapResidualEvents.lean",
+      "source_sha256": "f8c96b7463a2bf19e9dbf257ff10117a47e87abe3d97bc1e823a328ab95bcc25",
+      "sha256": "cddab8bceea742df78663f8acbd38dd7926497fd72f5c08d0502262bf7cb3535",
+      "lines": 229,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.injOn_residualCoordinates",
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.measurableEmbedding_residualCoordinates",
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.measurableSet_residualCoordinates_image",
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.map_residualCoordinates_radialFlux_event",
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.lintegral_residualCoordinates_radialFlux_event"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.phasePolish",
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.remainingPolish",
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.outputPolish",
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.remainingSigmaFinite",
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.continuous_residualCoordinates",
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.measurable_incomingTimes",
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.phase_prod_restrict",
+            "Boltzmann.Molecule.MaskedOverlapResidualEvents.image_incoming_stratum"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.injOn_residualCoordinates",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "aebcd59925ac3bbaffb02232b5fafa9b377e721d0e04f04965bc12cd8374862b"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.measurableEmbedding_residualCoordinates",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "ff84f69c6c397855d222b27c35873673b6e3f0be84ed83cfe3637f2c273a4717"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.measurableSet_residualCoordinates_image",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "492dab4f0cc3e87143bd219f71224d08600add433bccaf697d58e39dc92ef3bb"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.map_residualCoordinates_radialFlux_event",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "038d2c26e5d59cc84fa39e9fbce5f8b62e594162436012567de0bd1014c55ae3"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.lintegral_residualCoordinates_radialFlux_event",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d82b52a48dceba21416b19c07d9fdf3555bd321eb834a4aecdd4ba25e5c4ec3e"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.phasePolish",
+            "kind": "instance",
+            "private": true,
+            "sha256": "5786a8d092e67e31aea7271d48332defd5e9e53805834d606900b4adcb7a96de"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.remainingPolish",
+            "kind": "instance",
+            "private": true,
+            "sha256": "8b66758c146e148bdd023ea5bad22e0cd4cf4d3b587cd694943cf6abc41bdbce"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.outputPolish",
+            "kind": "instance",
+            "private": true,
+            "sha256": "c01023f0ea31e595b38c5ee9c87ac8a9b80249546e8e683c11a97b4bb04bab82"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.remainingSigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "a0d131659cd39e94a2f03e17d391e05ac89e91333a233604a0be596c9f933214"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.continuous_residualCoordinates",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "0742014b7628175f0f1223cf321b2884799eb58f2d34238e97ae44f28d62e237"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.measurable_incomingTimes",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "c3fc2db15c8373cad4ac37b1f20cf743d1d47d883268148cbafacb8ba3a6aca1"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.phase_prod_restrict",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "d74aec70abd7d143e5e519314790fe1bcbefdf9c198e046b7b9364e2f7ab3c81"
+          },
+          {
+            "name": "Boltzmann.Molecule.MaskedOverlapResidualEvents.image_incoming_stratum",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "46d73da61d45a71bf02b6da6a0a02b77459563575b3fe6245cb9c474af2fc625"
+          }
+        ],
+        "context": [
+          "variable {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.MaskedOverlapResidualEvents\n"
+      },
+      "contract_sha256": "7889bfa692ed212bc71eb35688a47bbc5248447d927363d9b5f4d2b86ddbb650",
+      "scratch_receipt": {
+        "source": "tmp/C1827MaskedOverlapResidualEvents.lean",
+        "source_sha256": "f8c96b7463a2bf19e9dbf257ff10117a47e87abe3d97bc1e823a328ab95bcc25",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1827MaskedOverlapResidualEvents.olean",
+          "tmp/C1827MaskedOverlapResidualEvents.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.48,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-local-events-product-volume/results.json",
+        "receipt_sha256": "98cc740f4e5298f1bb4e0609dde9c6c9a48334af6fbfafd04268f89f17a898b2",
+        "log_path": "tmp/c777-local-events-product-volume/C1827MaskedOverlapResidualEvents.log"
+      }
+    },
+    {
+      "source": "tmp/C1828ActualComplementHistoryCoordinates.lean",
+      "target": "Boltzmann/Molecule/ActualComplementHistoryCoordinates.lean",
+      "source_sha256": "50a600b867eb479d01c7f57b6de0f0a0ca0b036872ef8f8ea933886d19db722b",
+      "sha256": "812423505a165759f4503ae238f6409281bdae1633a7079725f75c191d43882e",
+      "lines": 252,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.historyMeasurableEquiv",
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedHistory",
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.measurable_decodedHistory",
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedHistory_bottom",
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs",
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.measurable_decodedOutputs",
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs_compress",
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs_remaining",
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs_time"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.prefixMeasurableEquiv",
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decode_prefix_bottom",
+            "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decode_prefix_compress"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.historyMeasurableEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "4509847e6bcd4f186ae46885fd7f9635e5ce9bee999fb1aca1763fc1bfa5253d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedHistory",
+            "kind": "def",
+            "private": false,
+            "sha256": "502e7b94a8bce0dca0aed70897f552fbe19bf6ec2df3d9a1a7f131549ecb9835"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.measurable_decodedHistory",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f99d567233d3dcba4749caba18b53b9ef9ba1857ed7243a147f1aba25b3478c6"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedHistory_bottom",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d1e627c076154053311bf37dab23c84ec4c77169874d0654e5e050c737cccc2d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs",
+            "kind": "def",
+            "private": false,
+            "sha256": "d5bb32e303711e0d250761cfad1393b6455fb45a159f91b16855644a0c9a4ee1"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.measurable_decodedOutputs",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "5efee09882e5fea5d439487c9b873c58f463c3c870a4202848843ad80296168a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs_compress",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "6e057d39cd5d8e9ea9831bfde62c890f6659f316d4cb56da9fed118205f01974"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs_remaining",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "444b8664652a1524cb02efac6d9447d83291282bf46fcf02ef8cb4780190292b"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs_time",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "8fbcb3532b03cfcc919581f00b6b77b2cd8a3f6a7ed18c06fef0a177d97b60ee"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.prefixMeasurableEquiv",
+            "kind": "def",
+            "private": true,
+            "sha256": "a66546a8995a61fa8be60f3921619f4e4347e52dbff56d6e9184d8d7d1842f3b"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decode_prefix_bottom",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "eb0d5fa1f680d061a1779a592360ddaa15416f52b785062ee13b9517355d5ec7"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decode_prefix_compress",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "5592c029639eb52cd123d12e5f6cec21f8f51fee31a6c8dff83a198cd522297e"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence}\n",
+          "variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily) (selection : Finset M.Atom)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualComplementHistoryCoordinates\n"
+      },
+      "contract_sha256": "8355fcb6269ce7893d4833638f8740bfe0e2924c5376b8b23a2efcd948e72fd4",
+      "scratch_receipt": {
+        "source": "tmp/C1828ActualComplementHistoryCoordinates.lean",
+        "source_sha256": "50a600b867eb479d01c7f57b6de0f0a0ca0b036872ef8f8ea933886d19db722b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1828ActualComplementHistoryCoordinates.olean",
+          "tmp/C1828ActualComplementHistoryCoordinates.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.344,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-history-snoc-reduction/results.json",
+        "receipt_sha256": "915ed9de01d65a5cc4a18e082d252943c2c8de9e69b6605d86cb028d4d436c3a",
+        "log_path": "tmp/c777-history-snoc-reduction/C1828ActualComplementHistoryCoordinates.log"
+      }
+    },
+    {
+      "source": "tmp/C1829OriginalLocalLiteralResidualTransport.lean",
+      "target": "Boltzmann/Molecule/OriginalLocalLiteralResidualTransport.lean",
+      "source_sha256": "ea325a023650b9445da54f0f58d96d8c98c252f7c5d946b6963e093bb56094ca",
+      "sha256": "a01c30c18118cf791a5ba5d4a19dedc265f10659c505135a1e451f7e700ec030",
+      "lines": 90,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.OriginalLocalLiteralResidualTransport.measurePreserving_radiusResidual",
+            "Boltzmann.Molecule.OriginalLocalLiteralResidualTransport.map_literalResidual_radialFlux_volume"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.OriginalLocalLiteralResidualTransport.measurePreserving_radiusResidual",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "6760dbb047ab835dc8bd898714e6cbcb8c24b0da53da305aca066ca3e788bd68"
+          },
+          {
+            "name": "Boltzmann.Molecule.OriginalLocalLiteralResidualTransport.map_literalResidual_radialFlux_volume",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b3e4fc2147767391a2f07208efbec1eebcca1fa5925d3cd9158d72ed1a4b5fa9"
+          }
+        ],
+        "context": [
+          "variable {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.OriginalLocalLiteralResidualTransport\n"
+      },
+      "contract_sha256": "4919bdffa341d856b85520e976c92f0125ae5b5a4481f804cccdc26091cdba01",
+      "scratch_receipt": {
+        "source": "tmp/C1829OriginalLocalLiteralResidualTransport.lean",
+        "source_sha256": "ea325a023650b9445da54f0f58d96d8c98c252f7c5d946b6963e093bb56094ca",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1829OriginalLocalLiteralResidualTransport.olean",
+          "tmp/C1829OriginalLocalLiteralResidualTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.327,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-local-literal-typed-composition/results.json",
+        "receipt_sha256": "3cf7a6a8bf24332afa7d7f8e3020bb755589827ca2697598511af510c08de838",
+        "log_path": "tmp/c777-local-literal-typed-composition/C1829OriginalLocalLiteralResidualTransport.log"
+      }
+    },
+    {
+      "source": "tmp/C1830ActualComplementResidualImage.lean",
+      "target": "Boltzmann/Molecule/ActualComplementResidualImage.lean",
+      "source_sha256": "f17e0080b769237e87480e8248a7cc2a8e6d7b5dab6c41a3a0fe034a1a6cf3a8",
+      "sha256": "4ea27215ba245fc0c03a5efef98928870f199c0b609b3bbeb74412c9bd15334c",
+      "lines": 263,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualComplementResidualImage.reducedResidual",
+            "Boltzmann.Molecule.ActualComplementResidualImage.strictStratum",
+            "Boltzmann.Molecule.ActualComplementResidualImage.fullResidual_eq_insertReduced",
+            "Boltzmann.Molecule.ActualComplementResidualImage.image_strictStratum",
+            "Boltzmann.Molecule.ActualComplementResidualImage.project_decodedOutputs",
+            "Boltzmann.Molecule.ActualComplementResidualImage.fullInverse_insert_reduced",
+            "Boltzmann.Molecule.ActualComplementResidualImage.inverse_on_image"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualComplementResidualImage.allEdgeResidual_history",
+            "Boltzmann.Molecule.ActualComplementResidualImage.decoded_diagonal",
+            "Boltzmann.Molecule.ActualComplementResidualImage.exists_decoded_of_diagonal"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualImage.reducedResidual",
+            "kind": "def",
+            "private": false,
+            "sha256": "b6b8d28ba1d692f45675ebcb2daacd0a1e5e8869cc445e58e7214938447dd92f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualImage.strictStratum",
+            "kind": "def",
+            "private": false,
+            "sha256": "e9cc1ba245e8c1511aa42aafa7eb4dee3e407d7b2ee64e185c0adbe7322ccc57"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualImage.fullResidual_eq_insertReduced",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "3c202615aa6dd06b336bdaf2b5c2e7f3cdf5d8d064c2fb24a35026b466ca1e19"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualImage.image_strictStratum",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b9aee795e465bd9a2dc76de01b56971d41a2c1cbe60ec56ae99c99ba0e27f450"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualImage.project_decodedOutputs",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "42cf90016628f354e8d0db7279556be4e6a01b845c89f3713e308dcdc2ed752a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualImage.fullInverse_insert_reduced",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "34c5d0e5865be13a104137b4c228b47e079bba87ca55b88e3c8eecb7093ae3d4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualImage.inverse_on_image",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "93a88d27ba1972fe958c5d6cba845a638a5ce7469470675c36f877cd12b7c67a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualImage.allEdgeResidual_history",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "fe1007ad4a490542039ee5bb81327ff258c387e0a9f03fce9cbaaef6b6372260"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualImage.decoded_diagonal",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "0d360a3fec65d12aa2fc477ca30dd0b812639c133607ae13cb667e92f1ba2a2d"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualImage.exists_decoded_of_diagonal",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "e17c2d7ae1647ed7461bc25ab0bc5ed0d7d0e3e8d74515a63f8a080005b8e5c4"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n",
+          "variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily) (selection : Finset M.Atom)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualComplementResidualImage\n"
+      },
+      "contract_sha256": "b66698f0b1c2ebacce3a2140dc6c1c56c126cd36435436cbd0b285beb3a1e375",
+      "scratch_receipt": {
+        "source": "tmp/C1830ActualComplementResidualImage.lean",
+        "source_sha256": "f17e0080b769237e87480e8248a7cc2a8e6d7b5dab6c41a3a0fe034a1a6cf3a8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1830ActualComplementResidualImage.olean",
+          "tmp/C1830ActualComplementResidualImage.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.074,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-image-explicit-stratum/results.json",
+        "receipt_sha256": "3423387c3e8e5fa58a9af092f85da73dd2f8ce3e6c1749768c2cda968652f8ff",
+        "log_path": "tmp/c777-image-explicit-stratum/C1830ActualComplementResidualImage.log"
+      }
+    },
+    {
+      "source": "tmp/C1831EmptyMaskLocalResidualTransport.lean",
+      "target": "Boltzmann/Molecule/EmptyMaskLocalResidualTransport.lean",
+      "source_sha256": "5ed83b25b5852c5b8893c5502f5a9b58a50b2fb192bf4f9bbd0b9a2fb5a40df1",
+      "sha256": "4e5a8dc5d135015e687c14d6ac81f3e9790ad2bac4a39443567fba638e088f8a",
+      "lines": 198,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.emptyOutputEquiv",
+            "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.emptyOutputEquiv_apply",
+            "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.emptyOutputEquiv_symm_eq_decode",
+            "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.measurePreserving_emptyOutputEquiv",
+            "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.literalResidualCoordinates",
+            "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.map_literalResidualCoordinates_radialFlux_event"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.map_emptyOutputEquiv_symm_radialFlux"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.emptyOutputEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "3ba60c993cd7acf81668fc406c025dbc4f1b2418813258bb119ed11fb13b8579"
+          },
+          {
+            "name": "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.emptyOutputEquiv_apply",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "48ad55aee34b1dd74803f30ebdcb9e6cf99b67ed8ebc7ab6be48dbacf5cd453f"
+          },
+          {
+            "name": "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.emptyOutputEquiv_symm_eq_decode",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "2b49a103858463e9a9196f1dac644c65df6c84cfb842405c687d06e31894c20e"
+          },
+          {
+            "name": "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.measurePreserving_emptyOutputEquiv",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "aacc4959e5bf85e451f9b2ffaffe1e81779e80190b8b35eec48bf7dcad3b6c85"
+          },
+          {
+            "name": "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.literalResidualCoordinates",
+            "kind": "def",
+            "private": false,
+            "sha256": "04e7a71d99c998a5152980ca0a7520d49beddde976b052a48dd66e444e10c05b"
+          },
+          {
+            "name": "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.map_literalResidualCoordinates_radialFlux_event",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "c1ad0026dcb0de861ff8ad787ba810d8c7763069496bf679f4affd15b4134648"
+          },
+          {
+            "name": "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.map_emptyOutputEquiv_symm_radialFlux",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "3fd8a7a7dba574a9dd4b585b7553a1dd15861d98d4cb77f9f30841936bfc229d"
+          }
+        ],
+        "context": [
+          "variable {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.EmptyMaskLocalResidualTransport\n"
+      },
+      "contract_sha256": "3e5550b25b7a6ae26a3ed11a5bc9bcba824f135fa70663e40a5335f807ae5c55",
+      "scratch_receipt": {
+        "source": "tmp/C1831EmptyMaskLocalResidualTransport.lean",
+        "source_sha256": "5ed83b25b5852c5b8893c5502f5a9b58a50b2fb192bf4f9bbd0b9a2fb5a40df1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1831EmptyMaskLocalResidualTransport.olean",
+          "tmp/C1831EmptyMaskLocalResidualTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.354,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-local-conjugation-reduction/results.json",
+        "receipt_sha256": "6770f630996d079c4d51fe60c90917e1c276c2b12fa4ebd250f9652b7d9d6be8",
+        "log_path": "tmp/c777-local-conjugation-reduction/C1831EmptyMaskLocalResidualTransport.log"
+      }
+    },
+    {
+      "source": "tmp/C1832ActualMaskedLocalResidualTransport.lean",
+      "target": "Boltzmann/Molecule/ActualMaskedLocalResidualTransport.lean",
+      "source_sha256": "b7b53378059cdd9a3572d8e46d8a041759022da8ddeec8e04260f0da6700442b",
+      "sha256": "d95d838d9bf526ca20c59355d2ac3eed29f0b554f47e7bf0175fb8d8b8cf872a",
+      "lines": 183,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.localResidualCoordinates",
+            "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.measurable_localResidualCoordinates",
+            "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.localResidualCoordinates_overlap",
+            "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.map_localResidualCoordinates_radialFlux_event",
+            "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.lintegral_localResidualCoordinates_radialFlux_event"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.map_localResidualCoordinates_of_collision_empty"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.localResidualCoordinates",
+            "kind": "def",
+            "private": false,
+            "sha256": "536d58325d541f6e6e00edf8d1c44d8771f902d0ec048980a1eb4fcbcd94292b"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.measurable_localResidualCoordinates",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "973ffd7bb895b1e89fe4a5c0d3ba7f7bd3c4c6f4d9d5f8c1325878b2b250619e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.localResidualCoordinates_overlap",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "312c3795a2ba841b9fde1475716cbc9b3467e437607f124b166b5bcd02fdacf9"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.map_localResidualCoordinates_radialFlux_event",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "af49f51e4fb69a01feccdee5fe95890a470c9afaa695693d9ed28aae9ca2b6a2"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.lintegral_localResidualCoordinates_radialFlux_event",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "4e4c98035366014c4dd226b54c326ec393215721ce1d30b687450f20a0c86093"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.map_localResidualCoordinates_of_collision_empty",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "e6f1a3ed7ff7e778f28b248c45cd3247314277d6bd730ca32e77934b8ccd05cc"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualMaskedLocalResidualTransport\n"
+      },
+      "contract_sha256": "7a4a64a0297fb1351ae138aa31ed6fa18a143b733286271292f8c6ee763df152",
+      "scratch_receipt": {
+        "source": "tmp/C1832ActualMaskedLocalResidualTransport.lean",
+        "source_sha256": "b7b53378059cdd9a3572d8e46d8a041759022da8ddeec8e04260f0da6700442b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1832ActualMaskedLocalResidualTransport.olean",
+          "tmp/C1832ActualMaskedLocalResidualTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.677,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-local-actual-typed-maps/results.json",
+        "receipt_sha256": "e8025efa8da6e307a80baa34353dd70ab97f9a9ebd2c1abd4f04ab14170ecaa0",
+        "log_path": "tmp/c777-local-actual-typed-maps/C1832ActualMaskedLocalResidualTransport.log"
+      }
+    },
+    {
+      "source": "tmp/C1833JointEventResidualTransport.lean",
+      "target": "Boltzmann/Molecule/JointEventResidualTransport.lean",
+      "source_sha256": "52d170aaf1f3237060275d538e728874b0ffc8d01881260ca2b75ca59611245f",
+      "sha256": "8a703c7fb6d95bba021b10a03f15a4c0d326581a58f2ffda56ab94c4cc739bc6",
+      "lines": 129,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.JointEventResidualTransport.map_joint_restrict_withDensity_of_section",
+            "Boltzmann.Molecule.JointEventResidualTransport.measurableSet_joint_image_of_injOn"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.JointEventResidualTransport.map_joint_restrict_withDensity_of_section",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "4e9d58259b0221c568e24023e2c0a956273233f6418414f8b1119b26cb4abea3"
+          },
+          {
+            "name": "Boltzmann.Molecule.JointEventResidualTransport.measurableSet_joint_image_of_injOn",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b13c8cfecbbd47f6aabaa1ceca6772b361755d8ab608dfea18b596f585d744e0"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.JointEventResidualTransport\n"
+      },
+      "contract_sha256": "bbc34b68e08be79aad97d5b479f66856a1d768928c3950605622799639b61e04",
+      "scratch_receipt": {
+        "source": "tmp/C1833JointEventResidualTransport.lean",
+        "source_sha256": "52d170aaf1f3237060275d538e728874b0ffc8d01881260ca2b75ca59611245f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1833JointEventResidualTransport.olean",
+          "tmp/C1833JointEventResidualTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 4.635,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-joint-explicit-sections/results.json",
+        "receipt_sha256": "4b10d140c20e5965997185c4a9c41a58f6d586e214beb852e1ad11b046fccb3c",
+        "log_path": "tmp/c777-joint-explicit-sections/C1833JointEventResidualTransport.log"
+      }
+    },
+    {
+      "source": "tmp/C1834ActualComplementCausalReadback.lean",
+      "target": "Boltzmann/Molecule/ActualComplementCausalReadback.lean",
+      "source_sha256": "16a0b28e0066db9e6ac0c1cf729bcd635191bb465a971a580f78e11fadd3b7fc",
+      "sha256": "cd2321d5d3b9f3838b4fe348920b648849790fd4a22e1e1ee1af42165ce03ef9",
+      "lines": 194,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualComplementCausalReadback.scheduledIncoming",
+            "Boltzmann.Molecule.ActualComplementCausalReadback.measurable_scheduledIncoming",
+            "Boltzmann.Molecule.ActualComplementCausalReadback.decodedOutputs_eq_decodeOutput",
+            "Boltzmann.Molecule.ActualComplementCausalReadback.decodedOutputs_eq_of_agree_through",
+            "Boltzmann.Molecule.ActualComplementCausalReadback.scheduledIncoming_eq_of_agree_before"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualComplementCausalReadback.decodedOutputs_consumed",
+            "Boltzmann.Molecule.ActualComplementCausalReadback.scheduledIncoming_eq_of_earlier_outputs"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualComplementCausalReadback.scheduledIncoming",
+            "kind": "def",
+            "private": false,
+            "sha256": "1afd4d2f4efba2d680995180668a8547a562cd1598b11d20dcb11696a3f28dfd"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementCausalReadback.measurable_scheduledIncoming",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a2de28bd2bda31cc01b7a1479acfbc32f4d4f61625ac2bcce7b0f561314fd7de"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementCausalReadback.decodedOutputs_eq_decodeOutput",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "662b252517ffd31528dfabb5df6c48c14ec51e5a02f8b7ab2aff2b3a91734cb4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementCausalReadback.decodedOutputs_eq_of_agree_through",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "117b9224fb894c79974ca07dd03de57f26a4dc6b7d41d3c2379d9aaa6fceac1c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementCausalReadback.scheduledIncoming_eq_of_agree_before",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "98969897e3dc56079269a35834ee76a155afd267a41cf2f9359a8b28365af175"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementCausalReadback.decodedOutputs_consumed",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "cfc41a135ec4bf260603683268d66e9492903087f9e18eea2f268d69a5cac022"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementCausalReadback.scheduledIncoming_eq_of_earlier_outputs",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "a816c97b507b961bd4fc7b96ceccced736cf3072dfcb6797e2df7c8139d37772"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n",
+          "variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily) (selection : Finset M.Atom)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualComplementCausalReadback\n"
+      },
+      "contract_sha256": "a1fcdf26aff414100b24cfa77a50757cccded272ab5caee4fa77bde42e490819",
+      "scratch_receipt": {
+        "source": "tmp/C1834ActualComplementCausalReadback.lean",
+        "source_sha256": "16a0b28e0066db9e6ac0c1cf729bcd635191bb465a971a580f78e11fadd3b7fc",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1834ActualComplementCausalReadback.olean",
+          "tmp/C1834ActualComplementCausalReadback.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.784,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-causal-prefix-product/results.json",
+        "receipt_sha256": "bc8416e762e84a91b383a60f8f5b634739682b37dde175ed78f3be7912df527e",
+        "log_path": "tmp/c777-causal-prefix-product/C1834ActualComplementCausalReadback.log"
+      }
+    },
+    {
+      "source": "tmp/C1835WeightedResidualEventComposition.lean",
+      "target": "Boltzmann/Molecule/WeightedResidualEventComposition.lean",
+      "source_sha256": "acc637bab71dc5eddb1d163613145bcc5f7e2818cc5cf351957e97bdc2c68616",
+      "sha256": "3c09e9a12490cc439e9aaa073737e30288df7762084cb041ddcf91051fbff960",
+      "lines": 103,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.WeightedResidualEventComposition.map_withDensity_mul_pullback",
+            "Boltzmann.Molecule.WeightedResidualEventComposition.map_equiv_restrict_withDensity",
+            "Boltzmann.Molecule.WeightedResidualEventComposition.map_comp_restrict_density"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.WeightedResidualEventComposition.map_withDensity_mul_pullback",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "2c055ef9bd4944d1facde48e1cb61c97e9007a16ff2938c53417c01dcee1319a"
+          },
+          {
+            "name": "Boltzmann.Molecule.WeightedResidualEventComposition.map_equiv_restrict_withDensity",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "5fed41f8b9a8c4e433432d5d2768c30f3576cacc457894564d2d022ef0b34ce7"
+          },
+          {
+            "name": "Boltzmann.Molecule.WeightedResidualEventComposition.map_comp_restrict_density",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1a39627a3d89ca7e2aab8c67fa91f4bee85801fabcb483c2ac8c3ab3aac96a0d"
+          }
+        ],
+        "context": [
+          "variable {X Y Z : Type*} [MeasurableSpace X] [MeasurableSpace Y] [MeasurableSpace Z]\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.WeightedResidualEventComposition\n"
+      },
+      "contract_sha256": "fc607e993b47089a3ec09ac3285b021ff1484a3bdaa3a7be7c152827b7c9f874",
+      "scratch_receipt": {
+        "source": "tmp/C1835WeightedResidualEventComposition.lean",
+        "source_sha256": "acc637bab71dc5eddb1d163613145bcc5f7e2818cc5cf351957e97bdc2c68616",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1835WeightedResidualEventComposition.olean",
+          "tmp/C1835WeightedResidualEventComposition.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 4.614,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-density-pointwise-products/results.json",
+        "receipt_sha256": "b42b97db24c1d40fb78cc06429026676048d1ef1725269304a3c2c9e1de94ed2",
+        "log_path": "tmp/c777-density-pointwise-products/C1835WeightedResidualEventComposition.log"
+      }
+    },
+    {
+      "source": "tmp/C1836FiniteTailResidualAlgebra.lean",
+      "target": "Boltzmann/Molecule/FiniteTailResidualAlgebra.lean",
+      "source_sha256": "fcaa5bab42a9cdf70b9d077ea95db3bb53cfff838bb07110a4a3301737f8dbae",
+      "sha256": "ef6635620607e8a6a3bc4b5b0d33969229528cd2af7e8db66ff9007d442f3236",
+      "lines": 189,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.step",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_apply_of_lt",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_apply_of_le",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_n",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_zero",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.step_apply_self",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.step_apply_of_ne",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.prefix_reading_tailResidual",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.row_tailResidual_of_lt",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_eq_step_comp",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_injOn",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_image_eq_step_image",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.step_injOn_tailResidual_image",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.measurable_tailResidual",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.measurable_step",
+            "Boltzmann.Molecule.FiniteTailResidualAlgebra.measurableSet_tailResidual_image"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual",
+            "kind": "def",
+            "private": false,
+            "sha256": "c5c07eb90c94b727aa918960c668a0ecbe5ba1de6ebce57523419749afac4c7b"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.step",
+            "kind": "def",
+            "private": false,
+            "sha256": "b61380da593f2a76f8fbe9d5030123327d9a6c4e0d97372083d99acb674cca2f"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_apply_of_lt",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a1c47928760dcf73cef7adf36bd58b5ed806d33aa94623910e6e8309eef74f58"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_apply_of_le",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d2208b3bf51f6872f3d21a4927d4b9af54a13ff85dda0058410114003f4def4e"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_n",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "6c2313d640fd8fc4fb38d85274ba8dc3c6123250e96eccc373d672dcb8183414"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_zero",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "3bdcf71c385281576d1eeaf5f70e409d986161b1d0b4b70d25c88325870a4cf3"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.step_apply_self",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "11b6d6008b38100f740c924f6e26db1d694908196aa1074fab11328768bf15aa"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.step_apply_of_ne",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "33c6e6bd40c73321085bb48cc61be9d366b6afe9fb2e02f0ebb21c9b95de9859"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.prefix_reading_tailResidual",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "3c2a4ff2eeaddfe73f772081042ac84598648eaf008fb4c3119c2c3a5a0528a8"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.row_tailResidual_of_lt",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a31501a4f59c13020c0a642b3e9e70f4b5a13d236753b3b73c4e0051c75bb6db"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_eq_step_comp",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "87818129bdcec209c90fc68b10ca562805d7452b50daafa985c60a9791720daa"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_injOn",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "be92b934a980bb3ce330029704ed3a8e65b362e454dfb9f69c0486d2240659a0"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_image_eq_step_image",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1144c1f6ab93fde7cd63ffc297a577b375185426702c2131d737012e422a0ff8"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.step_injOn_tailResidual_image",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "6bd0e5e1e22c504c301cda2723c14cb7c997de3fa4c78645c55fbecc39dcbc39"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.measurable_tailResidual",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "333eb05059a217fab3d158ee9aa0c32f8934e27370cbe07157c55793e0eb6245"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.measurable_step",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f0429f74297b54150e27ea564a170ec3b9028ccdb5dcd5aff12339d2ccfac8be"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualAlgebra.measurableSet_tailResidual_image",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b35849db4df3237056eda7504a8b1369907b346d7d5f1370cca5fac112c148b8"
+          }
+        ],
+        "context": [
+          "variable {n : ℕ} {E : Fin n → Type u}\n  (F : (∀ i, E i) → (∀ i, E i))\n",
+          "variable [∀ i, MeasurableSpace (E i)]\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend Measurable\n\nend Boltzmann.Molecule.FiniteTailResidualAlgebra\n"
+      },
+      "contract_sha256": "5b2d2b2d2149e1a98e2b4e817aaf391d2ef3a27bc980fa5248f894ce35284cb1",
+      "scratch_receipt": {
+        "source": "tmp/C1836FiniteTailResidualAlgebra.lean",
+        "source_sha256": "fcaa5bab42a9cdf70b9d077ea95db3bb53cfff838bb07110a4a3301737f8dbae",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1836FiniteTailResidualAlgebra.olean",
+          "tmp/C1836FiniteTailResidualAlgebra.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 4.62,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-tail-explicit-causality/results.json",
+        "receipt_sha256": "7682d98a5a4c16bb084c459c8387acf3ae27aa3020d83be3acb13693a540dcf4",
+        "log_path": "tmp/c777-tail-explicit-causality/C1836FiniteTailResidualAlgebra.log"
+      }
+    },
+    {
+      "source": "tmp/C1837ActualComplementResidualEmbedding.lean",
+      "target": "Boltzmann/Molecule/ActualComplementResidualEmbedding.lean",
+      "source_sha256": "5fbaef5c5c6ef0fbf2f2c304185393735958f8ed8a4170c7cae232e14bfb06eb",
+      "sha256": "ae308941b8e113e2d22f9e3d151f80c5da5fe9d634c9c9277c9549998eb69f1c",
+      "lines": 209,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurable_reducedResidual_joint",
+            "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_strictStratum_joint",
+            "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_strictStratum",
+            "Boltzmann.Molecule.ActualComplementResidualEmbedding.injOn_reducedResidual",
+            "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableEmbedding_reducedResidual",
+            "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_reducedResidual_image",
+            "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableEmbedding_reducedResidual_joint",
+            "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_reducedResidual_joint_image"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualComplementResidualEmbedding.complement_standardBorel",
+            "Boltzmann.Molecule.ActualComplementResidualEmbedding.bottom_standardBorel",
+            "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_image_of_restrict_embedding"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurable_reducedResidual_joint",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "4747bae02b2346d189bb8ca1b4c9a5c052cc376c8974c207ea512e0e00c51847"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_strictStratum_joint",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "cf6a7964b313436bcb93ed42ea6d53bec5627a06662caa069f37989beb7c267e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_strictStratum",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "53714d30ef09f4dd6a31516dce9a77392b1f83513c86fd317f158b250ecb209e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualEmbedding.injOn_reducedResidual",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "ed4a5d6a9aa29605ed82f1a61892adf0c3f2f94a008e041b57724f9684aca683"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableEmbedding_reducedResidual",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "4a5b11d6c5059c5efcd4cf4cd7cd6462f3904c465caa52011c70ef039fb55065"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_reducedResidual_image",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "bc678e79a4160f3bbcd5809c62b281e62a21815168a26a811d54bbc8c6ec9f75"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableEmbedding_reducedResidual_joint",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "8bb5e6fa7e7319a279b1be309c02ea4be95d8de1e9858b7824d4e39fbf239cf4"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_reducedResidual_joint_image",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "34006f3d25c6096e6bebfba5b668c1563c874dd7105e3b6652596f459c015645"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualEmbedding.complement_standardBorel",
+            "kind": "instance",
+            "private": true,
+            "sha256": "82cb107b71c6f5bf98277119777320fc27ce7ac19d9978f795d922e5a0bceb14"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualEmbedding.bottom_standardBorel",
+            "kind": "instance",
+            "private": true,
+            "sha256": "578b03175e588baf33bc9464fbbb89026bdb8ba633d0a97f6d75f1cc4aa81bfd"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_image_of_restrict_embedding",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "a22ff4edd238660652faa7ae610c5c74a1c036877a16a18863281a294dab1106"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n",
+          "variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily) (selection : Finset M.Atom)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualComplementResidualEmbedding\n"
+      },
+      "contract_sha256": "df9dde5ca0c882ad310be506367f5d2cc46cc414f7a67122b55cbec278739861",
+      "scratch_receipt": {
+        "source": "tmp/C1837ActualComplementResidualEmbedding.lean",
+        "source_sha256": "5fbaef5c5c6ef0fbf2f2c304185393735958f8ed8a4170c7cae232e14bfb06eb",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1837ActualComplementResidualEmbedding.olean",
+          "tmp/C1837ActualComplementResidualEmbedding.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.262,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-actual-embedding-and-rows/results.json",
+        "receipt_sha256": "d445050d5aff0fe3856976b1b13e7d2a1e43b37a4156efd704adb23c08eb3333",
+        "log_path": "tmp/c777-actual-embedding-and-rows/C1837ActualComplementResidualEmbedding.log"
+      }
+    },
+    {
+      "source": "tmp/C1838ActualScheduledResidualRows.lean",
+      "target": "Boltzmann/Molecule/ActualScheduledResidualRows.lean",
+      "source_sha256": "e167ddc190b505ef0eb06709838588249fe55711ab5ce9bae33be2d4771841be",
+      "sha256": "a0f725cd94411aa1638af062e8bdbe7c894beb88a35839c1d4a743976a008593",
+      "lines": 278,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledReducedResidual",
+            "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledReducedResidual_apply",
+            "Boltzmann.Molecule.ActualScheduledResidualRows.measurable_scheduledReducedResidual",
+            "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledReducedResidual_eq_of_agree_through",
+            "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledRadialWeight",
+            "Boltzmann.Molecule.ActualScheduledResidualRows.measurable_scheduledRadialWeight",
+            "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledRadialWeight_eq_of_agree_through",
+            "Boltzmann.Molecule.ActualScheduledResidualRows.radialJacobianProduct_eq_prod_scheduledRadialWeight",
+            "Boltzmann.Molecule.ActualScheduledResidualRows.mem_strictStratum_iff_incomingTimes"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualScheduledResidualRows.schedule_projectResidual_apply",
+            "Boltzmann.Molecule.ActualScheduledResidualRows.incoming_eq_of_blocks_agree_before",
+            "Boltzmann.Molecule.ActualScheduledResidualRows.decodedOutputs_block_time"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledReducedResidual",
+            "kind": "def",
+            "private": false,
+            "sha256": "08d599711b706174b0a375736130203bfe779cde11357d027903c33f10588e03"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledReducedResidual_apply",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "94204857df3c37d1275b505fc3f754cb23daf8325bc86002e61ca81cc0b68a80"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.measurable_scheduledReducedResidual",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b5643674832ce4b4df0b49538ce46b11eaeb7fe53b9386374e903617c858d4d3"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledReducedResidual_eq_of_agree_through",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "60a8c05ef3ab5beb933c4147b888c28de67bcfb56b6d9287bfbcb3005a014ded"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledRadialWeight",
+            "kind": "def",
+            "private": false,
+            "sha256": "e1ca0dd208910108afb9e1e8079a4dda117486ff47d2b43adff607281ebfdec1"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.measurable_scheduledRadialWeight",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "064fcc4bfe9a4a7ed1424b2a885017dc27ccd74bb82c5706ef657bd53d769902"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledRadialWeight_eq_of_agree_through",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "bcdfb8134711553311581c826d51377f7a3a43d0e2898df6e42fe97f90631a6f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.radialJacobianProduct_eq_prod_scheduledRadialWeight",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a4d42401eab0067837d2d36175aa06ecb83f4f89e30597e3c082a940f1ec33e9"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.mem_strictStratum_iff_incomingTimes",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "9856b2d6b0c946e633d0fe4896a2683593dfd86ef9d23bcba1edd6dbae8ac6bc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.schedule_projectResidual_apply",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "c5100385ea3c184a639285f9e49acbaf63d275659175d759213fe9a78106a2c7"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.incoming_eq_of_blocks_agree_before",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "fa5e2e6a12866e5783e9ecabf61f856176ce23054c7f0d98063400652dc95e20"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledResidualRows.decodedOutputs_block_time",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "4e7f7275d03b36e89de6e10e937009af6eaa87edc03a687e4dbe8a5162290427"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n",
+          "variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily) (selection : Finset M.Atom)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualScheduledResidualRows\n"
+      },
+      "contract_sha256": "1df8b9c12e6ede18281d7b1ee42f55ba06f564132a931761e1d582296c6e2606",
+      "scratch_receipt": {
+        "source": "tmp/C1838ActualScheduledResidualRows.lean",
+        "source_sha256": "e167ddc190b505ef0eb06709838588249fe55711ab5ce9bae33be2d4771841be",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1838ActualScheduledResidualRows.olean",
+          "tmp/C1838ActualScheduledResidualRows.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.84,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-actual-rows-surjective-labels/results.json",
+        "receipt_sha256": "f6705f5306f52894b456e2981e3bb30141ed8ddc3c3d28d5b1cce3d5ba3cf6fe",
+        "log_path": "tmp/c777-actual-rows-surjective-labels/C1838ActualScheduledResidualRows.log"
+      }
+    },
+    {
+      "source": "tmp/C1839PiCoordinateEventTransport.lean",
+      "target": "Boltzmann/Molecule/PiCoordinateEventTransport.lean",
+      "source_sha256": "2e2e61c5147ba7fd9ab70e9bcd709084cd5db8325e3935086113da965684a05f",
+      "sha256": "d69b573279ae27c72c1188fa18517990f450d2689dadbccf259f7063ae637309",
+      "lines": 145,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.PiCoordinateEventTransport.coordinateMeasurableEquiv",
+            "Boltzmann.Molecule.PiCoordinateEventTransport.coordinateMeasurableEquiv_apply",
+            "Boltzmann.Molecule.PiCoordinateEventTransport.map_pi_coordinate_restrict_withDensity_of_sections"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.PiCoordinateEventTransport.map_conjugate_restrict_withDensity"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.PiCoordinateEventTransport.coordinateMeasurableEquiv",
+            "kind": "def",
+            "private": false,
+            "sha256": "b5558dd304d1da5ffebb9e4b94663483f56439e6220708d1b051268a31aa721f"
+          },
+          {
+            "name": "Boltzmann.Molecule.PiCoordinateEventTransport.coordinateMeasurableEquiv_apply",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a12d34ea0d5b95af64be4b536b179e6971619b6ccfd9da3f4773fda921d19904"
+          },
+          {
+            "name": "Boltzmann.Molecule.PiCoordinateEventTransport.map_pi_coordinate_restrict_withDensity_of_sections",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "36bbc3c32e205203836806d914439c1b5c83780ed0b74acd28410cb076d1b311"
+          },
+          {
+            "name": "Boltzmann.Molecule.PiCoordinateEventTransport.map_conjugate_restrict_withDensity",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "e5a24aaa03e3c6cca010def35872f82a31e803f931be7d9777bf6a9dee4a7d77"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.PiCoordinateEventTransport\n"
+      },
+      "contract_sha256": "52d62e95bfba8e785a4f1b90b76f25320696869f1b10658a907c74e962e9bf62",
+      "scratch_receipt": {
+        "source": "tmp/C1839PiCoordinateEventTransport.lean",
+        "source_sha256": "2e2e61c5147ba7fd9ab70e9bcd709084cd5db8325e3935086113da965684a05f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1839PiCoordinateEventTransport.olean",
+          "tmp/C1839PiCoordinateEventTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 4.835,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-pi-conjugation-reduction/results.json",
+        "receipt_sha256": "346ef5b2e3c941e812f82abb5e17990d06cd93a612fe4acdf2bd322d3b07b434",
+        "log_path": "tmp/c777-pi-conjugation-reduction/C1839PiCoordinateEventTransport.log"
+      }
+    },
+    {
+      "source": "tmp/C1840FiniteTailResidualTransport.lean",
+      "target": "Boltzmann/Molecule/FiniteTailResidualTransport.lean",
+      "source_sha256": "cde8eac15edbf192c6a2abc7eca910f11f65564c8b8eea612749bba6fa9c0de1",
+      "sha256": "4e631579c26da39a5d2f9a78594362ac2d35818ad54683e86c8f6e688c17a1dd",
+      "lines": 156,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.FiniteTailResidualTransport.measurable_images_and_map_full_weight"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.FiniteTailResidualTransport.tailWeight",
+            "Boltzmann.Molecule.FiniteTailResidualTransport.tailWeight_n",
+            "Boltzmann.Molecule.FiniteTailResidualTransport.tailWeight_zero",
+            "Boltzmann.Molecule.FiniteTailResidualTransport.tailWeight_succ",
+            "Boltzmann.Molecule.FiniteTailResidualTransport.measurable_tailWeight",
+            "Boltzmann.Molecule.FiniteTailResidualTransport.tail_transport"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualTransport.measurable_images_and_map_full_weight",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d998d39afc5efaa9b98704e233e0380f69732308d64476a4fcdc683a43d2c05a"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualTransport.tailWeight",
+            "kind": "def",
+            "private": true,
+            "sha256": "b13445efcb6073e1aaf6a0bba552138bf3412d6a5e415406ba49c339e0b824e1"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualTransport.tailWeight_n",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "8f370839f92e6a160d03a4f863badf5e670104bb206f1ef7cc2268dc48ae58f1"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualTransport.tailWeight_zero",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "87bc798306809d0d13d9162684cf1ffbefb01e87f1fe103a2b8cbcd3f3c6ef97"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualTransport.tailWeight_succ",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "5282444702b16432f5d81286c2b2f1183a0af2f336636c7e3e309bbd2d72a909"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualTransport.measurable_tailWeight",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "3b7a7266edc3e5bf91d91898b961f04ac80d010ba7eff766c8da4e60c36defc3"
+          },
+          {
+            "name": "Boltzmann.Molecule.FiniteTailResidualTransport.tail_transport",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "dc9343b23278ea2f3d6f6e9b9a70b916a61b9a9da7d735dc52ccdd1862b0d4c9"
+          }
+        ],
+        "context": [
+          "variable {n : ℕ} {E : Fin n → Type u}\n",
+          "variable [∀ i, MeasurableSpace (E i)]\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.FiniteTailResidualTransport\n"
+      },
+      "contract_sha256": "4e50eabdb2b0f4fda2f86eaeec3380706995135abc3d69e3f032ca30211af539",
+      "scratch_receipt": {
+        "source": "tmp/C1840FiniteTailResidualTransport.lean",
+        "source_sha256": "cde8eac15edbf192c6a2abc7eca910f11f65564c8b8eea612749bba6fa9c0de1",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1840FiniteTailResidualTransport.olean",
+          "tmp/C1840FiniteTailResidualTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 4.346,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-finite-density-native-namespace/results.json",
+        "receipt_sha256": "ee77928b75527e8653ad2f5ff92b776c617a6684fe580cbce80582a4c6fecf08",
+        "log_path": "tmp/c777-finite-density-native-namespace/C1840FiniteTailResidualTransport.log"
+      }
+    },
+    {
+      "source": "tmp/C1841ActualScheduledStepTransport.lean",
+      "target": "Boltzmann/Molecule/ActualScheduledStepTransport.lean",
+      "source_sha256": "daa188db1785845be5e7e3bed59ad10fccf56380ab8ad17491d38144120de7a8",
+      "sha256": "fdaa2daaa2fbf1fdadd85c4f6f88bc9f7829966d03f772bfa1f4a57cc2f5e47a",
+      "lines": 269,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualScheduledStepTransport.map_scheduledStep_tailResidual_image"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualScheduledStepTransport.block_standardBorel",
+            "Boltzmann.Molecule.ActualScheduledStepTransport.block_sigmaFinite"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledStepTransport.map_scheduledStep_tailResidual_image",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1a29659c0c1d7d46b9cb536fcbdfa237095ec0cd77673dd15034a5a8fa5b961f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledStepTransport.block_standardBorel",
+            "kind": "instance",
+            "private": true,
+            "sha256": "ce3445d9b277fca5dda86405bb9749409813b10cbc27ffc819112ae2edfcae18"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualScheduledStepTransport.block_sigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "212ecdb9188abfa34890401158d3022d83cfae2a790523cc95716e671a4140fd"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualScheduledStepTransport\n"
+      },
+      "contract_sha256": "5264b0f87cb036bf6c376de44873aaa9252f1295bfe9bcabb839ed15a7e8f1b1",
+      "scratch_receipt": {
+        "source": "tmp/C1841ActualScheduledStepTransport.lean",
+        "source_sha256": "daa188db1785845be5e7e3bed59ad10fccf56380ab8ad17491d38144120de7a8",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1841ActualScheduledStepTransport.olean",
+          "tmp/C1841ActualScheduledStepTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.685,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-actual-step-coordinate-readback/results.json",
+        "receipt_sha256": "37517d391a9b55f31e84bc8c832703158a219af013235f4e7d5fff7652e61404",
+        "log_path": "tmp/c777-actual-step-coordinate-readback/C1841ActualScheduledStepTransport.log"
+      }
+    },
+    {
+      "source": "tmp/C1842ActualComplementResidualTransport.lean",
+      "target": "Boltzmann/Molecule/ActualComplementResidualTransport.lean",
+      "source_sha256": "89d9bd1e23d96dfdd09efe890e5a19f366e2bdf989d7c09d3ceb717d7ebf2702",
+      "sha256": "abd7ef7e0d95359f926991763f526a3945d687e578e439bd5bc5dd4cdf2409c9",
+      "lines": 178,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualComplementResidualTransport.map_reducedResidual_radialJacobian_event"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualComplementResidualTransport.block_standardBorel"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualTransport.map_reducedResidual_radialJacobian_event",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "94c24e5a0f9fce7bcdf48d4519970041dcba083d44bde3853d810b95f81f3b1e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualComplementResidualTransport.block_standardBorel",
+            "kind": "instance",
+            "private": true,
+            "sha256": "ce3445d9b277fca5dda86405bb9749409813b10cbc27ffc819112ae2edfcae18"
+          }
+        ],
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualComplementResidualTransport\n"
+      },
+      "contract_sha256": "25d9d5c62d4ade09767bb08c539e599e779ae8f567755dad8cc1de831ba228f3",
+      "scratch_receipt": {
+        "source": "tmp/C1842ActualComplementResidualTransport.lean",
+        "source_sha256": "89d9bd1e23d96dfdd09efe890e5a19f366e2bdf989d7c09d3ceb717d7ebf2702",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1842ActualComplementResidualTransport.olean",
+          "tmp/C1842ActualComplementResidualTransport.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.046,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c777-actual-step-coordinate-readback/results.json",
+        "receipt_sha256": "37517d391a9b55f31e84bc8c832703158a219af013235f4e7d5fff7652e61404",
+        "log_path": "tmp/c777-actual-step-coordinate-readback/C1842ActualComplementResidualTransport.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.MaskedOverlapResidualEvents.injOn_residualCoordinates",
+    "Boltzmann.Molecule.MaskedOverlapResidualEvents.measurableEmbedding_residualCoordinates",
+    "Boltzmann.Molecule.MaskedOverlapResidualEvents.measurableSet_residualCoordinates_image",
+    "Boltzmann.Molecule.MaskedOverlapResidualEvents.map_residualCoordinates_radialFlux_event",
+    "Boltzmann.Molecule.MaskedOverlapResidualEvents.lintegral_residualCoordinates_radialFlux_event",
+    "Boltzmann.Molecule.ActualComplementHistoryCoordinates.historyMeasurableEquiv",
+    "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedHistory",
+    "Boltzmann.Molecule.ActualComplementHistoryCoordinates.measurable_decodedHistory",
+    "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedHistory_bottom",
+    "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs",
+    "Boltzmann.Molecule.ActualComplementHistoryCoordinates.measurable_decodedOutputs",
+    "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs_compress",
+    "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs_remaining",
+    "Boltzmann.Molecule.ActualComplementHistoryCoordinates.decodedOutputs_time",
+    "Boltzmann.Molecule.OriginalLocalLiteralResidualTransport.measurePreserving_radiusResidual",
+    "Boltzmann.Molecule.OriginalLocalLiteralResidualTransport.map_literalResidual_radialFlux_volume",
+    "Boltzmann.Molecule.ActualComplementResidualImage.reducedResidual",
+    "Boltzmann.Molecule.ActualComplementResidualImage.strictStratum",
+    "Boltzmann.Molecule.ActualComplementResidualImage.fullResidual_eq_insertReduced",
+    "Boltzmann.Molecule.ActualComplementResidualImage.image_strictStratum",
+    "Boltzmann.Molecule.ActualComplementResidualImage.project_decodedOutputs",
+    "Boltzmann.Molecule.ActualComplementResidualImage.fullInverse_insert_reduced",
+    "Boltzmann.Molecule.ActualComplementResidualImage.inverse_on_image",
+    "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.emptyOutputEquiv",
+    "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.emptyOutputEquiv_apply",
+    "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.emptyOutputEquiv_symm_eq_decode",
+    "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.measurePreserving_emptyOutputEquiv",
+    "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.literalResidualCoordinates",
+    "Boltzmann.Molecule.EmptyMaskLocalResidualTransport.map_literalResidualCoordinates_radialFlux_event",
+    "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.localResidualCoordinates",
+    "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.measurable_localResidualCoordinates",
+    "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.localResidualCoordinates_overlap",
+    "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.map_localResidualCoordinates_radialFlux_event",
+    "Boltzmann.Molecule.ActualMaskedLocalResidualTransport.lintegral_localResidualCoordinates_radialFlux_event",
+    "Boltzmann.Molecule.JointEventResidualTransport.map_joint_restrict_withDensity_of_section",
+    "Boltzmann.Molecule.JointEventResidualTransport.measurableSet_joint_image_of_injOn",
+    "Boltzmann.Molecule.ActualComplementCausalReadback.scheduledIncoming",
+    "Boltzmann.Molecule.ActualComplementCausalReadback.measurable_scheduledIncoming",
+    "Boltzmann.Molecule.ActualComplementCausalReadback.decodedOutputs_eq_decodeOutput",
+    "Boltzmann.Molecule.ActualComplementCausalReadback.decodedOutputs_eq_of_agree_through",
+    "Boltzmann.Molecule.ActualComplementCausalReadback.scheduledIncoming_eq_of_agree_before",
+    "Boltzmann.Molecule.WeightedResidualEventComposition.map_withDensity_mul_pullback",
+    "Boltzmann.Molecule.WeightedResidualEventComposition.map_equiv_restrict_withDensity",
+    "Boltzmann.Molecule.WeightedResidualEventComposition.map_comp_restrict_density",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.step",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_apply_of_lt",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_apply_of_le",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_n",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_zero",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.step_apply_self",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.step_apply_of_ne",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.prefix_reading_tailResidual",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.row_tailResidual_of_lt",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_eq_step_comp",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_injOn",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.tailResidual_image_eq_step_image",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.step_injOn_tailResidual_image",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.measurable_tailResidual",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.measurable_step",
+    "Boltzmann.Molecule.FiniteTailResidualAlgebra.measurableSet_tailResidual_image",
+    "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurable_reducedResidual_joint",
+    "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_strictStratum_joint",
+    "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_strictStratum",
+    "Boltzmann.Molecule.ActualComplementResidualEmbedding.injOn_reducedResidual",
+    "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableEmbedding_reducedResidual",
+    "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_reducedResidual_image",
+    "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableEmbedding_reducedResidual_joint",
+    "Boltzmann.Molecule.ActualComplementResidualEmbedding.measurableSet_reducedResidual_joint_image",
+    "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledReducedResidual",
+    "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledReducedResidual_apply",
+    "Boltzmann.Molecule.ActualScheduledResidualRows.measurable_scheduledReducedResidual",
+    "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledReducedResidual_eq_of_agree_through",
+    "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledRadialWeight",
+    "Boltzmann.Molecule.ActualScheduledResidualRows.measurable_scheduledRadialWeight",
+    "Boltzmann.Molecule.ActualScheduledResidualRows.scheduledRadialWeight_eq_of_agree_through",
+    "Boltzmann.Molecule.ActualScheduledResidualRows.radialJacobianProduct_eq_prod_scheduledRadialWeight",
+    "Boltzmann.Molecule.ActualScheduledResidualRows.mem_strictStratum_iff_incomingTimes",
+    "Boltzmann.Molecule.PiCoordinateEventTransport.coordinateMeasurableEquiv",
+    "Boltzmann.Molecule.PiCoordinateEventTransport.coordinateMeasurableEquiv_apply",
+    "Boltzmann.Molecule.PiCoordinateEventTransport.map_pi_coordinate_restrict_withDensity_of_sections",
+    "Boltzmann.Molecule.FiniteTailResidualTransport.measurable_images_and_map_full_weight",
+    "Boltzmann.Molecule.ActualScheduledStepTransport.map_scheduledStep_tailResidual_image",
+    "Boltzmann.Molecule.ActualComplementResidualTransport.map_reducedResidual_radialJacobian_event"
+  ]
+}

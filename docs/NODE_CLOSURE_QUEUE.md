@@ -23,6 +23,20 @@ this is not a fresh proof-by-proof audit of every chapter.
 
 ## Labels and evidence rules
 
+C777 proves the ACTUAL causal complementary radial-volume producer and
+its exact zero-insertion image, discharging every local-map/causality/
+Jacobian premise internally. [Actual declarations and downstream boundary](ACTUAL_CAUSAL_COMPLEMENT_VOLUME_C777.md).
+Sixteen modules3065L/84public34private; all current scratch hashes strict0.
+Production11212 actual0/build142.470s/all18 actual-path strict262.996s.
+ROOT receipt PASS:30496 unique standard-axiom entries and clean source logs.
+Final full-gate/push status belongs to the checkpoint commit and remote
+readback; this entry records the frozen pre-final verification evidence.
+P8.14/P8.18/P9.9 stay partial: inverse-density/printed-flux cancellation,
+joint source-limit application and complete actual operator use remain.
+C776 COMPLETE/PUSHED84e630bf, full45534 actual0/117.945s and finalizer89595
+actual0/safe MAIN FF/ordinary push/exact readback. Its older pending prose
+is historical; its listed causal radial debt is removed by C777.
+
 C776 removes two concrete local debts: original-root-to-retained-vector
 volume transport, and the actual complementary inverse-test joint L1/Fubini
 and bottom-integrated limit. [Exact declarations and calls](ACTUAL_COMPLEMENT_RESIDUAL_TRANSPORT_C776.md).
@@ -146,6 +160,7 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 
 | Local node | Label | Exact evidence / boundary |
 |---|---|---|
+| P8.14 actual causal complementary radial volume | proof-closed | C777 `ActualComplementResidualTransport.map_reducedResidual_radialJacobian_event`: original schedule/path/presentations/selection/bottom, arbitrary d/real epsilon, measurable event inside exact decoded strict stratum. Actual local substitutions, causal rows, exact event images, radial product and native chart are proved inputs, not caller premises. All masks/empty carriers remain. [Proof/call map and verification](ACTUAL_CAUSAL_COMPLEMENT_VOLUME_C777.md). Printed-flux cancellation and whole actual operator application are separate. |
 | P8.14 native joint boundary identity | proof-closed | The two `GeneralCutNativeBoundaryLaw` measure/test identities above; mixed-fixed operator identification is separate. |
 | P8.14 complementary source basis and whole inverse-test slice limit | proof-closed | C776 `ActualVectorRootBasisTransport.measurePreserving_originalRetainedReader` proves the exact original vector-source/all-fixed-volume image; `ActualResidualSliceJointLimit.integrable_and_tendsto_joint_complementResidual` derives actual joint L1/Fubini and bottom-integrated convergence for SAME compact Q. Complement/schedule charts and constructed normalized local-product profiles supply literal inputs. Causal radial source transport is still distinct. [Declarations/premises/calls](ACTUAL_COMPLEMENT_RESIDUAL_TRANSPORT_C776.md). |
 | P8.14 actual masked vector/clock composition | proof-closed | `M.ActualMaskedVectorClockIntegral.lintegral_masked_originalVectorClock_actualOutputs` proves the SAME joint Q and actual anchored factor identity on the original vector/time source, with its dependent fixed fiber. `M.ActualConsumedResidualSlice.ae_originalVectorBlock_literalResidual_reconstruction` supplies its own zero-slice reconstruction. Full native radial/contact transport and joint limit remain separate. [C775 mapping](ACTUAL_MASKED_VECTOR_CLOCK_C775.md). |
