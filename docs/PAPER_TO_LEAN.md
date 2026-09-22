@@ -1,5 +1,27 @@
 # Paper-to-Lean crosswalk
 
+## C779: actual masked ordered joint distributional limits
+
+The original signed vector/clock source now feeds the actual free-outer /
+dependent-fixed-inner masked profile formula, retaining SAME Q and ALL
+fixed labels. The common joint limit, canonical normalized profiles and
+original-D scale-first/cutoff-second route are the coherent candidate batch.
+[Actual declarations, original hypotheses, residuals and calls](ACTUAL_MASKED_ORDERED_LIMIT_C779.md).
+ROOT fully read all five sources; all current scratch hashes strict0:
+1851/17.177s,1853/17.092s,1854/18.284s,1855/16.984s,1856/16.867s.
+Five modules1012L/5public12private;16paths/5111imports/32665blueprint/
+30513audit. Production95268 actual0: build104.639s/all7strict148.075s.
+ROOT receipt PASS:30513 unique standard-axiom entries and clean source logs.
+One unchanged full gate follows on the stable intended index; final results
+and push readback are recorded in the checkpoint commit and receipt.
+The scoped one-cut regular-source distributional result is not recursive
+hybrid-mask coherence, unrestricted Delta or physical-Q identification.
+P8.14/P8.18/P9.9 parents retain those explicit application boundaries.
+C778 COMPLETE/PUSHED289c7e79, production74455 actual0/build135.273s/
+all11strict218.649s; unchangedfull51251 actual0/116.232s; finalizer59323
+actual0/safe MAIN FF/ordinary push/readback. Older pending prose is historical.
+Four MAIN reviewer edits and external proof ownership remain unchanged.
+
 ## C778: original hybrid printed-flux profile convergence
 
 The actual native radial law now yields unrestricted single-bottom and

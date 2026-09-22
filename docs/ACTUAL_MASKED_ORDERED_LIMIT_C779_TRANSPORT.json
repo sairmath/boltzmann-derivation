@@ -1,0 +1,436 @@
+{
+  "base": "289c7e79f98b153c449f1d38a8883100087c5714",
+  "branch": "proof/masked-ordered-joint-limit-c779",
+  "base_finalization": "tmp/c778-finalization.json",
+  "base_finalization_sha256": "b05f6409ec10f2c8a131f8165351e7c56a13535ecdaf31eef5c07bfdd8c386f9",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "inventory": {
+    "modules": 5,
+    "lines": 1012,
+    "publics": 5,
+    "privates": 12,
+    "intended_paths": 16,
+    "strict_checks": 7,
+    "imports": 5111,
+    "internal_edges": 11073,
+    "blueprint": 32665,
+    "audit": 30513
+  },
+  "sources": [
+    {
+      "source": "tmp/C1851ActualVectorClockSignedGluing.lean",
+      "target": "Boltzmann/Molecule/ActualVectorClockSignedGluing.lean",
+      "source_sha256": "c8533ec14bd60e94631eb177b85af9f99ff54705fc1fff1385ea5f90d54d8f05",
+      "sha256": "93c73b575583c1ac31ae31438bb7a412c1f9f008f27a089c5becd09457741809",
+      "lines": 232,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualVectorClockSignedGluing.integral_originalVectorClock_actualSplit"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualVectorClockSignedGluing.phaseVolume_sigmaFinite",
+            "Boltzmann.Molecule.ActualVectorClockSignedGluing.untouchedVolume_sigmaFinite",
+            "Boltzmann.Molecule.ActualVectorClockSignedGluing.freeTimeVolume_sigmaFinite",
+            "Boltzmann.Molecule.ActualVectorClockSignedGluing.fixedTimeVolume_sigmaFinite",
+            "Boltzmann.Molecule.ActualVectorClockSignedGluing.clockSplit",
+            "Boltzmann.Molecule.ActualVectorClockSignedGluing.measurable_clockSplit",
+            "Boltzmann.Molecule.ActualVectorClockSignedGluing.fixedClockRealization",
+            "Boltzmann.Molecule.ActualVectorClockSignedGluing.measurable_fixedClockRealization",
+            "Boltzmann.Molecule.ActualVectorClockSignedGluing.fixedFiberClock_eq_map",
+            "Boltzmann.Molecule.ActualVectorClockSignedGluing.map_clockSplit_eq_realization"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockSignedGluing.integral_originalVectorClock_actualSplit",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "c5c8b031bf4b2ce3666da3bb25afad64b8ef41447d8f160a22169fa2777fe5a0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockSignedGluing.phaseVolume_sigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "1baa0254b68cc93ce752dcc5bab684a3f85147fe071383fe1f9607b0a7b5f1ae"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockSignedGluing.untouchedVolume_sigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "d08c6b88c06d0188cd67fccbe87c294f1640987bed5dcb4e049ac6b56b52c44c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockSignedGluing.freeTimeVolume_sigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "b54855c31d3216e90910aab985762a7ee86787a674654e2e4a2578a249229582"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockSignedGluing.fixedTimeVolume_sigmaFinite",
+            "kind": "instance",
+            "private": true,
+            "sha256": "ed6a5fec151fc3b44c804744c4dbf7eac52427f0d0c80cb6785e6b4f02066143"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockSignedGluing.clockSplit",
+            "kind": "def",
+            "private": true,
+            "sha256": "abaa162a7be9dac389fbc401386d9a537a9381ac8a5d5a4db497a9d96df203ab"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockSignedGluing.measurable_clockSplit",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "bb51eb2fff4e0c6cc188f7bfbd6b2f444e173b5d2109f3e40473a73c7f73d714"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockSignedGluing.fixedClockRealization",
+            "kind": "def",
+            "private": true,
+            "sha256": "6f64d55ced767a3d830fe95fe47c3517ad9336084b313cc9cc45a1d367e7a99f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockSignedGluing.measurable_fixedClockRealization",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "ce90632a27bb6dce20b537157979ebf43c595781e9a799dba960961a9c115007"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockSignedGluing.fixedFiberClock_eq_map",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "161bc3004626b749c2835dfa049e2981d1a3d4dcf20213cf30791c222e6789c0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualVectorClockSignedGluing.map_clockSplit_eq_realization",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "90278616dd40a5491b84301eaa701dd287ab83273a72d747441272e2add0503e"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wellFormed : data.WellFormed)\n  (selection : Finset data.incidence.Atom) (d : ℕ)\n",
+          "local notation \"hp\" => wellFormed.linePathWellFormed\n",
+          "local notation \"ha\" => wellFormed.parentAcyclic\n",
+          "local notation \"B\" => OriginalVectorPhaseBlocks hp selection d\n",
+          "local notation \"BF\" => VectorPhaseBlocksOnSide data wellFormed selection d true\n",
+          "local notation \"BX\" => VectorPhaseBlocksOnSide data wellFormed selection d false\n",
+          "local notation \"UX\" => UntouchedOnSide data wellFormed selection false → PhasePoint d\n",
+          "local notation \"T\" => Definition73RealAtomTimes data.incidence\n",
+          "local notation \"TF\" => Definition73RealAtomTimes\n  (MoleculeData.incidence (generalCutOutputData data wellFormed selection true))\n",
+          "local notation \"TX\" => Definition73RealAtomTimes\n  (MoleculeData.incidence (generalCutOutputData data wellFormed selection false))\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualVectorClockSignedGluing\n"
+      },
+      "contract_sha256": "0c6a63aa1741e89f53e47a23550b1f5fdfe8bdc742a05cc93a0753c69c7e147c",
+      "scratch_receipt": {
+        "source": "tmp/C1851ActualVectorClockSignedGluing.lean",
+        "source_sha256": "c8533ec14bd60e94631eb177b85af9f99ff54705fc1fff1385ea5f90d54d8f05",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1851ActualVectorClockSignedGluing.olean",
+          "tmp/C1851ActualVectorClockSignedGluing.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.177,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c779-signed-ordered-fiber-congr/results.json",
+        "receipt_sha256": "4e5f7e8bbc9356f579359e0cb115e78e633f8a3acfae67be45575c4cc6fb7639",
+        "log_path": "tmp/c779-signed-ordered-fiber-congr/C1851ActualVectorClockSignedGluing.log"
+      }
+    },
+    {
+      "source": "tmp/C1853ActualMaskedVectorClockSignedIntegral.lean",
+      "target": "Boltzmann/Molecule/ActualMaskedVectorClockSignedIntegral.lean",
+      "source_sha256": "1c2238a094244aa6b918795e39dd347cf25c527ee14f61111f34309a50525d23",
+      "sha256": "34e69d853816bb57c537bcd3bad3d315b78fbec3b9436b5b4733f4be35da20a8",
+      "lines": 242,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualMaskedVectorClockSignedIntegral.integrable_and_integral_masked_originalVectorClock_actualOutputs"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedVectorClockSignedIntegral.integrable_and_integral_masked_originalVectorClock_actualOutputs",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "dfe5d66945d99ebec170cea445900476a95763386a3472c7f8961725f194a1a7"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wellFormed : data.WellFormed)\n  (selection : Finset data.incidence.Atom) (d : ℕ)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wellFormed.linePathWellFormed\n",
+          "local notation \"ha\" => wellFormed.parentAcyclic\n",
+          "local notation \"Free\" => MoleculeData.incidence\n  (generalCutOutputData data wellFormed selection true)\n",
+          "local notation \"Fixed\" => MoleculeData.incidence\n  (generalCutOutputData data wellFormed selection false)\n",
+          "local notation \"B\" => OriginalVectorPhaseBlocks hp selection d\n",
+          "local notation \"BF\" => VectorPhaseBlocksOnSide data wellFormed selection d true\n",
+          "local notation \"BX\" => VectorPhaseBlocksOnSide data wellFormed selection d false\n",
+          "local notation \"T\" => Definition73RealAtomTimes M\n",
+          "local notation \"TF\" => Definition73RealAtomTimes Free\n",
+          "local notation \"TX\" => Definition73RealAtomTimes Fixed\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualMaskedVectorClockSignedIntegral\n"
+      },
+      "contract_sha256": "6ff3fc166797bb9e1fbf38430223c1df13809bbb1ee3907fa164f28f794a6209",
+      "scratch_receipt": {
+        "source": "tmp/C1853ActualMaskedVectorClockSignedIntegral.lean",
+        "source_sha256": "1c2238a094244aa6b918795e39dd347cf25c527ee14f61111f34309a50525d23",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1853ActualMaskedVectorClockSignedIntegral.olean",
+          "tmp/C1853ActualMaskedVectorClockSignedIntegral.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.092,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c779-signed-ordered-fiber-congr/results.json",
+        "receipt_sha256": "4e5f7e8bbc9356f579359e0cb115e78e633f8a3acfae67be45575c4cc6fb7639",
+        "log_path": "tmp/c779-signed-ordered-fiber-congr/C1853ActualMaskedVectorClockSignedIntegral.log"
+      }
+    },
+    {
+      "source": "tmp/C1854ActualMaskedOrderedJointLimit.lean",
+      "target": "Boltzmann/Molecule/ActualMaskedOrderedJointLimit.lean",
+      "source_sha256": "8bf08726e55be8c441947f48fdd45ae94dda000c0c429ec117a311d2460873de",
+      "sha256": "87d647ef013dc809cda2eff247e12393f6f8e2ed245153300e4110c4dbcfef2e",
+      "lines": 236,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualMaskedOrderedJointLimit.tendsto_actualMasked_generalCut_scaledProfiles_nonfull_joint_compact"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedOrderedJointLimit.tendsto_actualMasked_generalCut_scaledProfiles_nonfull_joint_compact",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "d827a778bd6f2b4e69f8b7d9b2491af50ba88102c9763b038aeabed4ae68c943"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wellFormed : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wellFormed.linePathWellFormed\n",
+          "local notation \"ha\" => wellFormed.parentAcyclic\n",
+          "local notation \"Free\" => MoleculeData.incidence\n  (generalCutOutputData data wellFormed selection true)\n",
+          "local notation \"Fixed\" => MoleculeData.incidence\n  (generalCutOutputData data wellFormed selection false)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualMaskedOrderedJointLimit\n"
+      },
+      "contract_sha256": "9b952c2fb00770072d28d8a34c0cd812ae86f5b97eaa95b01f7fc1c543e9e083",
+      "scratch_receipt": {
+        "source": "tmp/C1854ActualMaskedOrderedJointLimit.lean",
+        "source_sha256": "8bf08726e55be8c441947f48fdd45ae94dda000c0c429ec117a311d2460873de",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1854ActualMaskedOrderedJointLimit.olean",
+          "tmp/C1854ActualMaskedOrderedJointLimit.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.284,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c779-ordered-joint-explicit-integrand/results.json",
+        "receipt_sha256": "2d7dcc4859615281236b06c3b7c3a85b123720462050ed8fdbcea47fbeea9e93",
+        "log_path": "tmp/c779-ordered-joint-explicit-integrand/C1854ActualMaskedOrderedJointLimit.log"
+      }
+    },
+    {
+      "source": "tmp/C1855ActualMaskedCanonicalOrderedLimit.lean",
+      "target": "Boltzmann/Molecule/ActualMaskedCanonicalOrderedLimit.lean",
+      "source_sha256": "130319e38d63dddcfc050bf2770c4eeb9ce00a4aaeb448be3a9fe8ceef91edf2",
+      "sha256": "4e5fe5978d58769f580e461e12deffb5426b760c1d2d7805230e0b6861cf3705",
+      "lines": 137,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit.tendsto_actualMasked_generalCut_canonical_normalized_nonfull_joint_compact"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit.phaseBump",
+            "Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit.radialBump"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit.tendsto_actualMasked_generalCut_canonical_normalized_nonfull_joint_compact",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "66801f554fc292eee8b6630fe5e423021af6033dd26bf928a05a28108ba9a6cc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit.phaseBump",
+            "kind": "def",
+            "private": true,
+            "sha256": "d339f27ddaa4003980a3cb56d948acf84f00227dc4beb758ab805f2f768543e7"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit.radialBump",
+            "kind": "def",
+            "private": true,
+            "sha256": "d099b9ce80d7583c86f5f8fa1df3ea18364da4d8ffaefdc475bcd50b6f649dd1"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wellFormed : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wellFormed.linePathWellFormed\n",
+          "local notation \"ha\" => wellFormed.parentAcyclic\n",
+          "local notation \"Free\" => MoleculeData.incidence\n  (generalCutOutputData data wellFormed selection true)\n",
+          "local notation \"Fixed\" => MoleculeData.incidence\n  (generalCutOutputData data wellFormed selection false)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit\n"
+      },
+      "contract_sha256": "168b27be7400194be2a210587028441342c2b123e0a226c376d7ed55cc586cd3",
+      "scratch_receipt": {
+        "source": "tmp/C1855ActualMaskedCanonicalOrderedLimit.lean",
+        "source_sha256": "130319e38d63dddcfc050bf2770c4eeb9ce00a4aaeb448be3a9fe8ceef91edf2",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1855ActualMaskedCanonicalOrderedLimit.olean",
+          "tmp/C1855ActualMaskedCanonicalOrderedLimit.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.984,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c779-ordered-joint-explicit-integrand/results.json",
+        "receipt_sha256": "2d7dcc4859615281236b06c3b7c3a85b123720462050ed8fdbcea47fbeea9e93",
+        "log_path": "tmp/c779-ordered-joint-explicit-integrand/C1855ActualMaskedCanonicalOrderedLimit.log"
+      }
+    },
+    {
+      "source": "tmp/C1856ActualMaskedWholeDomainLimit.lean",
+      "target": "Boltzmann/Molecule/ActualMaskedWholeDomainLimit.lean",
+      "source_sha256": "c3f4bc917e0c4acfcba1d70ec6b606267bcde543262b4c59ae38c6035e2ef2a7",
+      "sha256": "19952e74594b30356e78a595e13fc65383ff17066a0eb269eddd128e0cd98be4",
+      "lines": 165,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualMaskedWholeDomainLimit.exists_actualMasked_generalCut_canonical_wholeDomain_iteratedLimit_nonfull_joint_compact"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualMaskedWholeDomainLimit.exists_actualMasked_generalCut_canonical_wholeDomain_iteratedLimit_nonfull_joint_compact",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "1330640bf8ec4132b49db44a9adc72a87e4c415c851e1263ff6216750fe4b3c1"
+          }
+        ],
+        "context": [
+          "variable (data : MoleculeData) (wellFormed : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wellFormed.linePathWellFormed\n",
+          "local notation \"ha\" => wellFormed.parentAcyclic\n",
+          "local notation \"Free\" => MoleculeData.incidence\n  (generalCutOutputData data wellFormed selection true)\n",
+          "local notation \"Fixed\" => MoleculeData.incidence\n  (generalCutOutputData data wellFormed selection false)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualMaskedWholeDomainLimit\n"
+      },
+      "contract_sha256": "ec26cf7f8d08a11d0929f3c6d376d7df035f65ceaabbae4eced6f1073e1b4c09",
+      "scratch_receipt": {
+        "source": "tmp/C1856ActualMaskedWholeDomainLimit.lean",
+        "source_sha256": "c3f4bc917e0c4acfcba1d70ec6b606267bcde543262b4c59ae38c6035e2ef2a7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1856ActualMaskedWholeDomainLimit.olean",
+          "tmp/C1856ActualMaskedWholeDomainLimit.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.867,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c779-whole-domain-explicit-joint/results.json",
+        "receipt_sha256": "b00ad344cbeb7a99979d010b1e224bd3b87f27480b7dad87ec02c8df8b51a8ff",
+        "log_path": "tmp/c779-whole-domain-explicit-joint/C1856ActualMaskedWholeDomainLimit.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualVectorClockSignedGluing.integral_originalVectorClock_actualSplit",
+    "Boltzmann.Molecule.ActualMaskedVectorClockSignedIntegral.integrable_and_integral_masked_originalVectorClock_actualOutputs",
+    "Boltzmann.Molecule.ActualMaskedOrderedJointLimit.tendsto_actualMasked_generalCut_scaledProfiles_nonfull_joint_compact",
+    "Boltzmann.Molecule.ActualMaskedCanonicalOrderedLimit.tendsto_actualMasked_generalCut_canonical_normalized_nonfull_joint_compact",
+    "Boltzmann.Molecule.ActualMaskedWholeDomainLimit.exists_actualMasked_generalCut_canonical_wholeDomain_iteratedLimit_nonfull_joint_compact"
+  ]
+}

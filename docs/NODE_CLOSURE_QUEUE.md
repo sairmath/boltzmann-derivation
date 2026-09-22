@@ -23,6 +23,21 @@ this is not a fresh proof-by-proof audit of every chapter.
 
 ## Labels and evidence rules
 
+C779 removes the all-C/fullness restriction from the actual normalized
+ONE-cut regular-source compact distributional limit, and restores original
+D by an explicit scale-first/cutoff-second limit on the SAME nonfull joint
+source. ALL fixed labels, dependent copy fibers and two epsilon factors
+remain. [Exact declarations, premises and calls](ACTUAL_MASKED_ORDERED_LIMIT_C779.md).
+All five current scratch hashes strict0;1012L/5public12private. Production95268
+actual0/build104.639s/all7strict148.075s; ROOT receipt PASS. Final unchanged
+full-gate/push evidence belongs to the checkpoint commit and receipt.
+P8.14/P8.18/P9.9 parent labels still retain
+actual-operator/physical-test and recursive SAME-source application scope.
+C778 COMPLETE/PUSHED289c7e79, full51251 actual0/116.232s and finalizer59323
+actual0/safe MAIN FF/ordinary push/exact readback. Its listed signed ordered
+limit debt is discharged at the new scoped child endpoint; historical
+pending paragraphs below do not reopen completed local proofs.
+
 C778 proves the original hybrid printed-flux/source-limit step:
 actual single-bottom and joint L1 equivalences, own-source decoded recovery,
 native transport and original regular/nonfull target. All nine sources
@@ -175,6 +190,7 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 
 | Local node | Label | Exact evidence / boundary |
 |---|---|---|
+| P8.14 normalized actual general C/O one-cut joint limit and original-D recovery (C779) | proof-closed in the stated regular-source distributional scope | `ActualMaskedCanonicalOrderedLimit.tendsto_actualMasked_generalCut_canonical_normalized_nonfull_joint_compact` constructs profiles internally and retains both output factors; `ActualMaskedWholeDomainLimit.exists_actualMasked_generalCut_canonical_wholeDomain_iteratedLimit_nonfull_joint_compact` retains original D through ordered limits. SAME Q, ALL fixed labels and dependent copy fibers. No all-C/fullness/source/L1/boundary-nullity premise. [Exact scope and calls](ACTUAL_MASKED_ORDERED_LIMIT_C779.md); not a weak-limit interchange, physical test theorem or full P8.18. |
 | Original hybrid masked-profile source limit (C778) | proof-closed | `Boltzmann.Molecule.OriginalMaskedProfileSourceLimit.integrable_and_tendsto_originalMaskedProfile_regularSource` derives original positive-scale L1 and whole compact-test regular-source limit from original nonnegative compact unit-mass local profiles. SAME original vector source, ALL fixed phases and signed clocks; no supplied source/L1 equality. Production strict0; signed ordered application remains next; parent P8.14 stays partial. [Exact premise/call map](ORIGINAL_HYBRID_PROFILE_LIMIT_C778.md). |
 | P8.14 actual causal complementary radial volume | proof-closed | C777 `ActualComplementResidualTransport.map_reducedResidual_radialJacobian_event`: original schedule/path/presentations/selection/bottom, arbitrary d/real epsilon, measurable event inside exact decoded strict stratum. Actual local substitutions, causal rows, exact event images, radial product and native chart are proved inputs, not caller premises. All masks/empty carriers remain. [Proof/call map and verification](ACTUAL_CAUSAL_COMPLEMENT_VOLUME_C777.md). Printed-flux cancellation and whole actual operator application are separate. |
 | P8.14 native joint boundary identity | proof-closed | The two `GeneralCutNativeBoundaryLaw` measure/test identities above; mixed-fixed operator identification is separate. |
