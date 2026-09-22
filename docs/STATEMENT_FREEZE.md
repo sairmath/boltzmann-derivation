@@ -1,5 +1,39 @@
 # Statement review and freeze ledger
 
+## C783: actual ordered nested-root source and original local profiles
+
+The WHOLE original union vector source now equals its ordered actual
+FF/FX/X ROOT-coordinate integral for the SAME arbitrary measurable joint Q.
+Actual child-class/side allocation, empty-FF roots retained in FX, all
+untouched empty ends and the fixed fiber's WHOLE parent-free dependence
+are proved internally. Separately, the literal three-output profiles on
+that SAME original source have positive-scale joint L1 and a common
+regular/nonfull joint limit, retaining all fixed phases and signed clocks.
+[Actual declarations, paper inputs, residuals and calls](ACTUAL_NESTED_ROOT_SOURCE_C783.md).
+
+Fifteen modules3739L/163public78private plus two proof-unchanged public
+exports;28paths/5153imports/11161edges/33004blueprint/30852audit.
+All fifteen exact scratch hashes strict0; final whole-source60450
+actual0/17.648s. ROOT and bounded nonauthor semantic reviews passed.
+Production22350 REAPED actual0: build252.984s/all19actualpathstrict363.535s.
+ROOT and independent production receipt QA PASS; frozen tree
+336cd53a673fc0cb0d8862ba74b0eedfc98c6ebb. Sources/registries remain unchanged;
+only six evidence documents are updated before one unchanged stable-index
+full gate. This is the pre-final-gate snapshot, not a commit/push receipt;
+the verified checkpoint message records the final full gate and code tree.
+
+The independent full second-fixed bond-space kernel, retained fixed-end/
+clock/profile operator identification, arbitrary legal operations and
+actual Q_M/partition domination remain. P8.14/P8.18/P9.9 and Section6/Main
+parents stay partial; this is not unrestricted Delta or an exchanged
+weak-limit proof. External proof ownership is unchanged.
+
+C782 COMPLETE/PUSHED609d8e10cac550046b61a3d76c8b5c341b02a2c6,
+treead8e17d5eefa78b942668c1acada70a5bff32623. Build170.680s/all15strict279.485s
+actual0; unchangedfull28566 actual0/109.540s; finalizer45056 actual0
+safe MAIN FF/ordinary sairmath push/exact remote readback. Four MAIN
+reviewer edits preserved. Older pending C782 prose below is historical.
+
 ## C782: actual union radial transport and common-profile limit
 
 The genuine ORIGINAL union-chain source now has a same-profile,

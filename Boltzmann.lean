@@ -2666,6 +2666,13 @@ import Boltzmann.Molecule.ActualNativeUnionProfileLimit
 import Boltzmann.Molecule.ActualNestedConsumedMask
 import Boltzmann.Molecule.ActualNestedMaskedProfiles
 import Boltzmann.Molecule.ActualNestedMaskedRemainder
+import Boltzmann.Molecule.ActualNestedParentClassSplit
+import Boltzmann.Molecule.ActualNestedRootOutputReadback
+import Boltzmann.Molecule.ActualNestedRootSource
+import Boltzmann.Molecule.ActualNestedUnionClassAllocation
+import Boltzmann.Molecule.ActualNestedUntouchedVolume
+import Boltzmann.Molecule.ActualNewChildClass
+import Boltzmann.Molecule.ActualNewChildSource
 import Boltzmann.Molecule.ActualNoBondCycleExtraction
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
 import Boltzmann.Molecule.ActualODeletionPrefix
@@ -2710,6 +2717,8 @@ import Boltzmann.Molecule.ActualRootClockVolume
 import Boltzmann.Molecule.ActualRootedDescendantPartition
 import Boltzmann.Molecule.ActualScheduledResidualRows
 import Boltzmann.Molecule.ActualScheduledStepTransport
+import Boltzmann.Molecule.ActualSecondUnionAllocation
+import Boltzmann.Molecule.ActualSecondUnionChainProduct
 import Boltzmann.Molecule.ActualSelectedCompatibleSource
 import Boltzmann.Molecule.ActualSelectedEnergyLedger
 import Boltzmann.Molecule.ActualSelectedInputRoute
@@ -2736,8 +2745,11 @@ import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
 import Boltzmann.Molecule.ActualUnionDecodedSource
+import Boltzmann.Molecule.ActualUnionFirstOutputReadback
+import Boltzmann.Molecule.ActualUnionFirstSourceSplit
 import Boltzmann.Molecule.ActualUnionLocalResidualTransport
 import Boltzmann.Molecule.ActualUnionPrintedFluxTransport
+import Boltzmann.Molecule.ActualUnionProductProfile
 import Boltzmann.Molecule.ActualUnionResidualImage
 import Boltzmann.Molecule.ActualUnionResidualRows
 import Boltzmann.Molecule.ActualUnionResidualTransport
@@ -4910,6 +4922,7 @@ import Boltzmann.Molecule.OriginalHybridProfileLimit
 import Boltzmann.Molecule.OriginalHybridRegularSourceLimit
 import Boltzmann.Molecule.OriginalLocalLiteralResidualTransport
 import Boltzmann.Molecule.OriginalMaskedProfileSourceLimit
+import Boltzmann.Molecule.OriginalNestedProfileSourceLimit
 import Boltzmann.Molecule.OriginalNondegenerateFrontier
 import Boltzmann.Molecule.OriginalNondegenerateFrontierNullity
 import Boltzmann.Molecule.OriginalNondegenerateIntegralSplitting
@@ -4954,7 +4967,9 @@ import Boltzmann.Molecule.OriginalSharpRawAmbientNorm
 import Boltzmann.Molecule.OriginalSplittingIntegralSemantics
 import Boltzmann.Molecule.OriginalTwoContactGapBoundary
 import Boltzmann.Molecule.OriginalUnionClassMeasure
+import Boltzmann.Molecule.OriginalUnionMaskedProfileSourceLimit
 import Boltzmann.Molecule.OriginalUnionProfileLimit
+import Boltzmann.Molecule.OriginalUnionRegularSourceLimit
 import Boltzmann.Molecule.OriginalUnionStarSource
 import Boltzmann.Molecule.OriginalWeakVelocityEvent
 import Boltzmann.Molecule.OvSegment

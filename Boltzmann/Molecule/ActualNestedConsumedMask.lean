@@ -232,7 +232,9 @@ private theorem original_adjacent_ports {M : RawIncidence}
     exact ⟨p, q, pe, qe, Or.inr ⟨atom, kind, serial_ports
       ((generalCut_definition73SerialPairAt_iff hp ha selection atom q p).mpr pair)⟩⟩
 
-private theorem cut_sameClass_iff {M : RawIncidence}
+/-- On an unaffected original class, the actual whole cut preserves and
+reflects maximal O-connectivity of the original port labels. -/
+theorem cut_sameClass_iff {M : RawIncidence}
     (hp : M.LinePathWellFormed) (ha : M.ParentAcyclic) (selection : Finset M.Atom)
     (first second : M.Port)
     (unaffected : ¬ OriginalClassAffected hp selection (M.maximalOvSegmentOf (M.portEdge first))) :

@@ -108,7 +108,9 @@ def fixedClassCopyFiber (free : FreeClassPhases data wellFormed selection d) :
   Measure.pi (fun edgeClass : Class =>
     actualFixedCopyFiber data wellFormed selection d edgeClass (free edgeClass))
 
-private theorem finitePiDirac {I : Type*} [Fintype I] {X : I → Type*}
+/-- A finite product of genuine Dirac measures is the Dirac measure at
+the joint point, also for an empty index type. -/
+theorem finitePiDirac {I : Type*} [Fintype I] {X : I → Type*}
     [∀ i, MeasurableSpace (X i)] [∀ i, MeasurableSingletonClass (X i)] (point : ∀ i, X i) :
     Measure.pi (fun i => Measure.dirac (point i)) = Measure.dirac point := by
   apply Measure.pi_eq
