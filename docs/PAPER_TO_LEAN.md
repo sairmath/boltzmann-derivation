@@ -1,5 +1,47 @@
 # Paper-to-Lean crosswalk
 
+## C763: One actual forest prefactor for velocities and projected clocks
+
+The direct locked-paper Figure17 construction and equations(9.96)--(9.97)
+now use a constructed finite alternating partition of the ORIGINAL
+single-layer forest. Connected residual blocks have proved literal
+line intervals and target line-path well-formedness; no target geometry,
+partition, boundary invariant or clock-volume law is assumed.
+Original crossing orientation is proved inductively. It excludes crossing
+bonds on each block's controlled side. Same-side disjointness and exact
+whole-end energy balance give the original ALL-bottom Gaussian.
+Isolated empty ends are retained and never charged as extra atom blocks.
+
+One explicit B>=1 is chosen before ALL dimensions, velocities, omitted
+sets and real loss parameters. The SAME B controls the original incoming
+velocity product and native projected clock image. The latter bound is
+(scale*tau)^N * L^((K+1)*|omitted|), with explicit N<=L^K and tau^-1<=L.
+Only local energy is used; no momentum or prescribed dynamics is added.
+This closes the single-layer forest common-prefactor construction, not
+recollision removal, multilayer P9.8, P9.9, physical Delta or Section6.
+
+Seventeen modules3516L/40public43private;27paths;4952imports10719edges;
+32206blueprint30054audit. Every current scratch source passed strict
+trust0/warningsAsError/autoImplicitfalse compilation. Successful rows are
+reused, including those preceding a failed sibling. A changed-during-check
+C1693 attempt was rejected and retained; its final frozen source passed.
+C763 production18999 completed with actual exit0: build153.526s;
+all19 actual-path trust0/warningsAsError/autoImplicitfalse checks292.270s.
+ROOT receipt147a47 PASS: current source/compiler hashes and30054 unique
+axiom entries, all using only standard Lean axioms. Strict-results SHA256
+2d16350391d19d09659fab40a927ef3afca92d917f337010f861ef4e6d36fbc5;
+production treec21750f152eaf18c08880878dbd4322bb81eb995.
+Only these five evidence documents changed afterward. One unchanged full
+verification is next; no C763 full success, commit or push is claimed yet.
+
+C762 ACTUALLY pushed087bd3afc95badeb087a3606a4c26ee24b04f707,
+tree9517a681a32b2030d75696173b1b99130e920479; production28433 actual0,
+build106.601s/all14strict211.075s, unchangedfull50915 actual0/112.822s,
+safeFF/push/exactreadback64488 actual0. Do not repeat completed gates.
+Next: literal C-only per-cluster removal and original new-boundary energy,
+then the paper's multilayer assembly. External ownership is unchanged.
+[C763 direct proof and scope](ACTUAL_ALTERNATING_FOREST_C763.md).
+
 ## C762: Original tree clock and common energy-only prefactors
 
 Direct paper90--94: original ancestor clocks and literal projected images
