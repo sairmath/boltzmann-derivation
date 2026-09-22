@@ -1,5 +1,35 @@
 # Progress log
 
+## C762: Original tree clock and common energy-only prefactors
+
+Direct paper90--94: original ancestor clocks and literal projected images
+are transported by proved scalar-one reflection/reindexing. BOTH rooted
+orientations now have one explicit B>=1 chosen before velocities and
+omitted sets, controlling original incoming velocity products and the
+projected factorial bound. The real-K loss follows from explicit actual
+count/inverse-width bounds. No exponent rounding or assumed volume law.
+The upside-down proof uses ENERGY ONLY, not added momentum. Exact full-edge
+accounting equates all original top/bottom end energies, retaining empty
+ends. Conservation-specialized actual-contact results remain separate.
+Forest path convexity identifies surviving global/restricted ancestry.
+
+Twelve modules2225L/35public12private;4935imports10676edges/32166blueprint30014audit.
+
+C762 production28433 completed with actual exit0: build106.601s;
+all14 actual-path trust0/warningsAsError/autoImplicitfalse checks211.075s.
+ROOT batch-receipt review c4027b passed: exact current hashes, native compiler,
+30014 unique audit entries and only standard Lean axioms. Production tree
+5083a89f068c949069142ad526d464052dfe912a; strict completion source count12.
+Only these five evidence documents changed afterward. One unchanged full
+verification is next; no C762 full result, commit or push is claimed here.
+
+C761 actually pushed7816002bce9a98bfc1bc4c15aab7190f9bf5a9a0, full109.924s
+actual0 and exactremote readback complete; do not repeat.
+Next: actual alternating forest partition, induced-block transport and
+original boundaries, then recollision/layer assembly. GeneralP9.8/P9.9,
+physicalDelta/Section6 remain open; external ownership unchanged.
+[C762 direct proof, scope and verification](ACTUAL_TREE_CLOCK_PREFACTOR_C762.md).
+
 ## C761: Exact actual rooted clock and projected-domain volumes
 
 Direct paper90--92(9.86),(9.91)--(9.95) now has actual descendant

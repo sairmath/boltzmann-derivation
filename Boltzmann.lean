@@ -60,6 +60,8 @@ import Boltzmann.Estimates.AECollisionProductLocalization
 import Boltzmann.Estimates.AEPairedGaussian
 import Boltzmann.Estimates.AEWeightedCollisionFactors
 import Boltzmann.Estimates.AEWeightedCollisionTransport
+import Boltzmann.Estimates.ActualAncestorEnergyOnlyPrefactor
+import Boltzmann.Estimates.ActualAncestorGaussianProduct
 import Boltzmann.Estimates.ActualBottomPositionLogGain
 import Boltzmann.Estimates.ActualBottomPositionTubeBound
 import Boltzmann.Estimates.ActualBoundedTestDuhamel
@@ -200,6 +202,7 @@ import Boltzmann.Estimates.ActualOneFixedTopWeightedExternalNormGain
 import Boltzmann.Estimates.ActualOneFixedTopWeightedExternalPositionLogGain
 import Boltzmann.Estimates.ActualOneFixedWeightedExternalPositionLogGain
 import Boltzmann.Estimates.ActualOneFixedWeightedPositionPairLogGain
+import Boltzmann.Estimates.ActualOutgoingDescendantProduct
 import Boltzmann.Estimates.ActualOutgoingPositionPairBound
 import Boltzmann.Estimates.ActualPerpendicularPositionLogGain
 import Boltzmann.Estimates.ActualPerpendicularPositionTubeBound
@@ -209,6 +212,8 @@ import Boltzmann.Estimates.ActualPositionPairLogGain
 import Boltzmann.Estimates.ActualPositiveGainLossRepresentation
 import Boltzmann.Estimates.ActualRegularDescendantVelocityProduct
 import Boltzmann.Estimates.ActualRemainingVelocityLogGain
+import Boltzmann.Estimates.ActualReverseBranchEnergy
+import Boltzmann.Estimates.ActualRootedProposition98
 import Boltzmann.Estimates.ActualSameSideComponentJointNorm
 import Boltzmann.Estimates.ActualSecondCrossVelocityLogGain
 import Boltzmann.Estimates.ActualSecondSerialVelocityLogGain
@@ -231,6 +236,7 @@ import Boltzmann.Estimates.ActualTwoFixedSharpOwnNorm
 import Boltzmann.Estimates.ActualWeakVelocityUnionGain
 import Boltzmann.Estimates.ActualWeightedExternalAmbientNormGain
 import Boltzmann.Estimates.ActualWeightedPositionPairAmbientNormGain
+import Boltzmann.Estimates.ActualWholeEndEnergyBalance
 import Boltzmann.Estimates.AllBottomStrongCloseJointBound
 import Boltzmann.Estimates.AllVelocityCollisionCongruence
 import Boltzmann.Estimates.AllVelocityPointwiseDuhamel
@@ -537,6 +543,7 @@ import Boltzmann.Estimates.PointwiseCandidateDuhamel
 import Boltzmann.Estimates.PointwiseCollisionSpatialLipschitz
 import Boltzmann.Estimates.PositiveTimeCommonContextFamily
 import Boltzmann.Estimates.PositiveTimeCommonContextFamilyConstruction
+import Boltzmann.Estimates.ProjectedClockLogLoss
 import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
 import Boltzmann.Estimates.Proposition325CommonPageSixtyTwo
 import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
@@ -2493,7 +2500,10 @@ import Boltzmann.Main.TimeJointSpatialRepresentative
 import Boltzmann.Main.UniformClassicalRestart
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
+import Boltzmann.Molecule.ActualAncestorClockVolume
+import Boltzmann.Molecule.ActualAncestorProjectedClockBound
 import Boltzmann.Molecule.ActualAncestorWeightSummability
+import Boltzmann.Molecule.ActualClockOrientationReversal
 import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
 import Boltzmann.Molecule.ActualCollisionContactSelector
 import Boltzmann.Molecule.ActualCollisionForwardNullImage
@@ -2523,6 +2533,7 @@ import Boltzmann.Molecule.ActualFixedTopPositionPairSupport
 import Boltzmann.Molecule.ActualFixedTopVelocityEventProfilePairing
 import Boltzmann.Molecule.ActualFixedTopVelocityPairSupport
 import Boltzmann.Molecule.ActualFixedTopWeakVelocityFrontier
+import Boltzmann.Molecule.ActualForestPathConvexity
 import Boltzmann.Molecule.ActualFortyFourFixedCarriers
 import Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks
 import Boltzmann.Molecule.ActualFortyFourTwoTopMarks
@@ -2552,6 +2563,7 @@ import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
 import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
 import Boltzmann.Molecule.ActualOpenGapTerminalWord
 import Boltzmann.Molecule.ActualOpenGapWordRelabeling
+import Boltzmann.Molecule.ActualOriginalAncestorClockBounds
 import Boltzmann.Molecule.ActualOriginalProjectedClockBound
 import Boltzmann.Molecule.ActualOriginalRootClockVolume
 import Boltzmann.Molecule.ActualProjectedClockBound
