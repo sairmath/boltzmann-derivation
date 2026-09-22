@@ -1,5 +1,32 @@
 # Statement review and freeze ledger
 
+## C757: Actual mixed and serial strong-close gain
+
+Six new modules preserve exact whole-source bytes under qualified import
+rewrites and removal of one draft-status line each. All14 complete headers,
+contexts, attributes and namespace scopes are recorded in the linked transport.
+Nine explicit public declarations are registered once; five private ones excluded.
+
+Other endpoint/kind orientations and physical-Q/Delta identification remain;
+this is not full Proposition9.3 or Section6 closure. The regular-marked33A
+dispatch cannot be applied by silently assuming that marking whole44
+preserves regularity. First-five, new BFK and Sections12--15 ownership is unchanged.
+
+C757 production completed actual exit0: build 130.8s;
+all8 actual-path strict checks 223.833s, with exact
+trust0/warningAsError/autoImplicitfalse flags, 2 threads and 1 source job.
+All6 new sources and umbrella have empty strict logs; all29901 unique
+audit identities use only standard axioms. All9 public declarations are
+registered exactly once and all5 private declarations remain excluded.
+Counts: 4890 imports / 10555 internal edges / 32053 blueprint / 29901 audit.
+Strict-results SHA256 cbbaa0c39dd35993b536ed32a9e7759cf5e44426a06696988788ada66d0aa101.
+Only these five evidence documents change after strict verification;
+source bytes, complete contracts, registries and prior freezes are fixed.
+Unchanged full verification and final QA are required before checkpoint.
+No completed C757 full gate, commit or push is claimed in this record.
+
+[C757 proof and freeze map](ACTUAL_MIXED_SERIAL_STRONG_CLOSE_C757.md).
+
 ## C756: Actual strong-close joint integration in the two-top orientation
 
 Verified and pushed predecessor C755 is 48a0d038ed67395b2607328acaedf28ea7c391e3, tree

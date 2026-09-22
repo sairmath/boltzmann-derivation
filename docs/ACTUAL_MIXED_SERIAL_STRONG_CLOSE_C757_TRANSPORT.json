@@ -1,0 +1,433 @@
+{
+  "base": "f50bcdd670b3340204f7fcc42a5e9733e56f24f9",
+  "branch": "proof/actual-mixed-serial-strong-close-c757",
+  "base_finalization": "tmp/c756-finalization.json",
+  "base_finalization_sha256": "095d3c3acb1488bc5fec88dfdf66cec7be8dda51e2ea756b25428a7e99f6dbb5",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact import/status-only whole-file forward and inverse. No old-source, prose, visibility or EOF change. Successful current-source rows do not assert historical whole-batch success.",
+  "inventory": {
+    "modules": 6,
+    "lines": 1614,
+    "publics": 9,
+    "privates": 5,
+    "intended_paths": 16,
+    "strict_checks": 8,
+    "imports": 4890,
+    "internal_edges": 10555,
+    "blueprint": 32053,
+    "audit": 29901
+  },
+  "sources": [
+    {
+      "source": "tmp/C1629IncomingMixedStrongCloseJointBound.lean",
+      "target": "Boltzmann/Estimates/IncomingMixedStrongCloseJointBound.lean",
+      "source_sha256": "18a2bf740d420546650fe22dd0a7724b41f4e4e5708df6d893bdb025fe2f7928",
+      "sha256": "4c86e702e1b71f6b846d6257bf641b5c7a6d177cd6b6a30241512d1874c958f8",
+      "lines": 219,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.IncomingMixedStrongCloseJointBound.integrable_and_abs_normalized_jointIntegral_le_pair_volume"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.IncomingMixedStrongCloseJointBound.integrable_and_abs_normalized_jointIntegral_le_pair_volume",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "310a4250d55e148c582741ca8fe3cab45ed7816513d323e0cc7f7060760d8e5c"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.IncomingMixedStrongCloseJointBound\n"
+      },
+      "contract_sha256": "98283362853887c4cd6a4400295804581cfee4992ced59a8eb7846be1222ea14",
+      "scratch_receipt": {
+        "source": "tmp/C1629IncomingMixedStrongCloseJointBound.lean",
+        "source_sha256": "18a2bf740d420546650fe22dd0a7724b41f4e4e5708df6d893bdb025fe2f7928",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1629IncomingMixedStrongCloseJointBound.olean",
+          "tmp/C1629IncomingMixedStrongCloseJointBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 29.227,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c757-incoming-mixed-strong-close-strict/results.json",
+        "receipt_sha256": "3641fbfe03537877e06423dc1cf7ef5871cee2478def1d32123a364a068eea59",
+        "log_path": "tmp/c757-incoming-mixed-strong-close-strict/C1629IncomingMixedStrongCloseJointBound.log"
+      }
+    },
+    {
+      "source": "tmp/C1630ActualFortyFourIncomingMixedMarks.lean",
+      "target": "Boltzmann/Molecule/ActualFortyFourIncomingMixedMarks.lean",
+      "source_sha256": "f30402a291b5a77d27dcc6b0095867f98f8fafe268152922fb5258915dd6ae41",
+      "sha256": "db8fc2c77571405e9ceb68b0f2389edba40bcfba5bebcdc07b5cf0371c9bd16d",
+      "lines": 157,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks.incoming_mixed_free_and_distinct",
+            "Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks.exists_markedData_wellFormed_and_fixed_shape"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks.free_of_full_incident_nonbond"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks.incoming_mixed_free_and_distinct",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a857b5c414e1b580bf1f739037a431108efc50dcb6596465cca8ba115ab87bd6"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks.exists_markedData_wellFormed_and_fixed_shape",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f9bd2d0aae5c4b1f1540c77602ac5b4f3b62c431ffc05caae63b2372518beff1"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks.free_of_full_incident_nonbond",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "baaeefdab26a1f9a7a91f9caca2705760d62af44d4cc5c05de4af292c976345e"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks\n"
+      },
+      "contract_sha256": "d0e3593e1202915f79af00918877d81888a7ed5db9087c1e0f999f2b8bf7ecf1",
+      "scratch_receipt": {
+        "source": "tmp/C1630ActualFortyFourIncomingMixedMarks.lean",
+        "source_sha256": "f30402a291b5a77d27dcc6b0095867f98f8fafe268152922fb5258915dd6ae41",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1630ActualFortyFourIncomingMixedMarks.olean",
+          "tmp/C1630ActualFortyFourIncomingMixedMarks.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.978,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c757-incoming-mixed-strong-close-strict/results.json",
+        "receipt_sha256": "3641fbfe03537877e06423dc1cf7ef5871cee2478def1d32123a364a068eea59",
+        "log_path": "tmp/c757-incoming-mixed-strong-close-strict/C1630ActualFortyFourIncomingMixedMarks.log"
+      }
+    },
+    {
+      "source": "tmp/C1631ActualFortyFourIncomingMixedStrongCloseBound.lean",
+      "target": "Boltzmann/Estimates/ActualFortyFourIncomingMixedStrongCloseBound.lean",
+      "source_sha256": "4224889e121f278785637e052e8e5b80d59710172511b4619ea75fdbecae5f56",
+      "sha256": "ab76186c8958a58756d2f91dcf81af2583162d4b39f8f9cbce27ce7e55dc19d9",
+      "lines": 178,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualFortyFourIncomingMixedStrongCloseBound.integrable_and_abs_original_jointIntegral_le_marked_pair_volume"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourIncomingMixedStrongCloseBound.integrable_and_abs_original_jointIntegral_le_marked_pair_volume",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "681b68c0096406da602299a8e25a11d25e9954262498259415bf3833ea774b25"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualFortyFourIncomingMixedStrongCloseBound\n"
+      },
+      "contract_sha256": "9f1e1675b5ff287d9f10e3856c45d856aa1e5aa2dc36a22e594036547c3981d3",
+      "scratch_receipt": {
+        "source": "tmp/C1631ActualFortyFourIncomingMixedStrongCloseBound.lean",
+        "source_sha256": "4224889e121f278785637e052e8e5b80d59710172511b4619ea75fdbecae5f56",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1631ActualFortyFourIncomingMixedStrongCloseBound.olean",
+          "tmp/C1631ActualFortyFourIncomingMixedStrongCloseBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 25.136,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c757-incoming-mixed-strong-close-strict/results.json",
+        "receipt_sha256": "3641fbfe03537877e06423dc1cf7ef5871cee2478def1d32123a364a068eea59",
+        "log_path": "tmp/c757-incoming-mixed-strong-close-strict/C1631ActualFortyFourIncomingMixedStrongCloseBound.log"
+      }
+    },
+    {
+      "source": "tmp/C1632ActualFortyFourIncomingMixedStrongCloseGain.lean",
+      "target": "Boltzmann/Estimates/ActualFortyFourIncomingMixedStrongCloseGain.lean",
+      "source_sha256": "1b23bdaac93fbca803c84ddf4764f30f2eb140bdaf537ead0c356feaae5db159",
+      "sha256": "9336521494099634d86fe4bb530e9d3ed900b4ea1c49b9b12842845a6f7f89e3",
+      "lines": 146,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualFortyFourIncomingMixedStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualFortyFourIncomingMixedStrongCloseGain.coefficient_eq"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourIncomingMixedStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "a5706dc980ac3c329ee63a990220170c80d92fbb1a8b60e61990ec1ea7ae4e8f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourIncomingMixedStrongCloseGain.coefficient_eq",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "232285a90c5e37e775a0a903752bec470d1365ce02f66c8917d3ad9ffe405abd"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualFortyFourIncomingMixedStrongCloseGain\n"
+      },
+      "contract_sha256": "0049a62ea4a4aaff7ec6ffd3f9a867193d91d1c626e6923ca4e5b7b5400c70d1",
+      "scratch_receipt": {
+        "source": "tmp/C1632ActualFortyFourIncomingMixedStrongCloseGain.lean",
+        "source_sha256": "1b23bdaac93fbca803c84ddf4764f30f2eb140bdaf537ead0c356feaae5db159",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1632ActualFortyFourIncomingMixedStrongCloseGain.olean",
+          "tmp/C1632ActualFortyFourIncomingMixedStrongCloseGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 24.413,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c757-incoming-mixed-strong-close-strict/results.json",
+        "receipt_sha256": "3641fbfe03537877e06423dc1cf7ef5871cee2478def1d32123a364a068eea59",
+        "log_path": "tmp/c757-incoming-mixed-strong-close-strict/C1632ActualFortyFourIncomingMixedStrongCloseGain.log"
+      }
+    },
+    {
+      "source": "tmp/C1633OriginalTwoTopSerialCrudeSourceBound.lean",
+      "target": "Boltzmann/Estimates/OriginalTwoTopSerialCrudeSourceBound.lean",
+      "source_sha256": "a538f76ea46579050ff5143bf624ee389e5dfbeaf36aaaf5904864eb9bbc425a",
+      "sha256": "2e819a1e71c1657d090ab7ecfcbbc91c55054022a2de4c57807f3e5df8af7a36",
+      "lines": 449,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.OriginalTwoTopSerialCrudeSourceBound.integrable_and_abs_normalizedIntegral_le_original_layer"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.OriginalTwoTopSerialCrudeSourceBound.lintegral_backward_pair_le",
+            "Boltzmann.Molecule.OriginalTwoTopSerialCrudeSourceBound.lintegral_le_const_mul_of_support"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.OriginalTwoTopSerialCrudeSourceBound.integrable_and_abs_normalizedIntegral_le_original_layer",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "ff8044cf5a790e3012dd7457d94beceb5ccef6a1586989113498207f3dab6806"
+          },
+          {
+            "name": "Boltzmann.Molecule.OriginalTwoTopSerialCrudeSourceBound.lintegral_backward_pair_le",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "0cb068af93d7209fb83d72d0bc95f772e58707885b9b88f2de330a1efe0092b4"
+          },
+          {
+            "name": "Boltzmann.Molecule.OriginalTwoTopSerialCrudeSourceBound.lintegral_le_const_mul_of_support",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "d36272138d2dada3deb3876472ba13407f0e8d9f9c4f35bca3af3e36f0e3a57e"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.OriginalTwoTopSerialCrudeSourceBound\n"
+      },
+      "contract_sha256": "f97bd31856e7b30e3ac9889111966eae5de2f17c291fe1d9d696f2ebefbe9265",
+      "scratch_receipt": {
+        "source": "tmp/C1633OriginalTwoTopSerialCrudeSourceBound.lean",
+        "source_sha256": "a538f76ea46579050ff5143bf624ee389e5dfbeaf36aaaf5904864eb9bbc425a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1633OriginalTwoTopSerialCrudeSourceBound.olean",
+          "tmp/C1633OriginalTwoTopSerialCrudeSourceBound.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 21.819,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c757-serial-two-top-strong-close-strict/results.json",
+        "receipt_sha256": "94b86257dbefbe51365ff93588483c4413fd2e7b4c787de71a659aab766ee97f",
+        "log_path": "tmp/c757-serial-two-top-strong-close-strict/C1633OriginalTwoTopSerialCrudeSourceBound.log"
+      }
+    },
+    {
+      "source": "tmp/C1634ActualSerialTwoTopStrongCloseGain.lean",
+      "target": "Boltzmann/Estimates/ActualSerialTwoTopStrongCloseGain.lean",
+      "source_sha256": "c7847344b6f969ad5ab13d698805231ff47c2f2389b0b0784b6aa26f0ae65a74",
+      "sha256": "9d9e738f68ad7b1f4fe2f4610918b430bf0cf6cef621d574827d161ef13c2e50",
+      "lines": 465,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.OriginalTwoTopSerialStrongCloseJointBound.integrable_and_abs_normalized_jointIntegral_le_pair_volume",
+            "Boltzmann.Molecule.ActualFortyFourSerialStrongCloseBound.integrable_and_abs_original_jointIntegral_le_marked_pair_volume",
+            "Boltzmann.Molecule.ActualFortyFourSerialStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualFortyFourSerialStrongCloseGain.coefficient_eq"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.OriginalTwoTopSerialStrongCloseJointBound.integrable_and_abs_normalized_jointIntegral_le_pair_volume",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "48b480a0dfce6b2e8f4b72e10443660303bf0a7a764ba2787601ebfd0038e724"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourSerialStrongCloseBound.integrable_and_abs_original_jointIntegral_le_marked_pair_volume",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "9e0f59e81a0a2dcf02015e8bba01125f3a304d115ed4b5a65dcb051a30033804"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourSerialStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "3215ea1c12e5a2978755e7e014d8efa277c4ef8faeb06cc07ea39aa3445ee0ec"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualFortyFourSerialStrongCloseGain.coefficient_eq",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "232285a90c5e37e775a0a903752bec470d1365ce02f66c8917d3ad9ffe405abd"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualFortyFourSerialStrongCloseGain\n"
+      },
+      "contract_sha256": "ab1beaf03f0e6e9c0cc28aa830526f9c48c107e11d50ef36b9b570fee2aa0fc5",
+      "scratch_receipt": {
+        "source": "tmp/C1634ActualSerialTwoTopStrongCloseGain.lean",
+        "source_sha256": "c7847344b6f969ad5ab13d698805231ff47c2f2389b0b0784b6aa26f0ae65a74",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1634ActualSerialTwoTopStrongCloseGain.olean",
+          "tmp/C1634ActualSerialTwoTopStrongCloseGain.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 20.267,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c757-serial-two-top-strong-close-strict/results.json",
+        "receipt_sha256": "94b86257dbefbe51365ff93588483c4413fd2e7b4c787de71a659aab766ee97f",
+        "log_path": "tmp/c757-serial-two-top-strong-close-strict/C1634ActualSerialTwoTopStrongCloseGain.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.IncomingMixedStrongCloseJointBound.integrable_and_abs_normalized_jointIntegral_le_pair_volume",
+    "Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks.incoming_mixed_free_and_distinct",
+    "Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks.exists_markedData_wellFormed_and_fixed_shape",
+    "Boltzmann.Molecule.ActualFortyFourIncomingMixedStrongCloseBound.integrable_and_abs_original_jointIntegral_le_marked_pair_volume",
+    "Boltzmann.Molecule.ActualFortyFourIncomingMixedStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon",
+    "Boltzmann.Molecule.OriginalTwoTopSerialCrudeSourceBound.integrable_and_abs_normalizedIntegral_le_original_layer",
+    "Boltzmann.Molecule.OriginalTwoTopSerialStrongCloseJointBound.integrable_and_abs_normalized_jointIntegral_le_pair_volume",
+    "Boltzmann.Molecule.ActualFortyFourSerialStrongCloseBound.integrable_and_abs_original_jointIntegral_le_marked_pair_volume",
+    "Boltzmann.Molecule.ActualFortyFourSerialStrongCloseGain.integrable_and_abs_original_jointIntegral_le_upsilon"
+  ]
+}
