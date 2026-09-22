@@ -1,0 +1,588 @@
+{
+  "base": "c7a0d4ecf7c0a91c9f8a21eca0a6bcfd8bee44b6",
+  "branch": "proof/actual-descendant-energy-product-c760",
+  "base_finalization": "tmp/c759-finalization.json",
+  "base_finalization_sha256": "968a30687909a863c6ee2d1663eec7fdba15fce269fa3cf78536a31358b6c608",
+  "parser_sha256": "c5074cd069dd6e89b298bb59f26357284937559ea39f252b2e8d3e50b9ed1b5b",
+  "transform": "Exact scratch-import/status-only whole-file inverse; unchanged proof/header/context/EOF bytes. Current successful source rows do not assert whole failed-batch success.",
+  "inventory": {
+    "modules": 7,
+    "lines": 1255,
+    "publics": 21,
+    "privates": 6,
+    "intended_paths": 17,
+    "strict_checks": 9,
+    "imports": 4911,
+    "internal_edges": 10630,
+    "blueprint": 32094,
+    "audit": 29942
+  },
+  "sources": [
+    {
+      "source": "tmp/C1649ActualAncestorWeightSummability.lean",
+      "target": "Boltzmann/Molecule/ActualAncestorWeightSummability.lean",
+      "source_sha256": "1f101d631fc8f0721ece6550511810f5932d35be1666620031ceaf642c75a81d",
+      "sha256": "5c048db3785c18ec2ea099ec1d5e470051f8986bcedf37edf6cddab646673ea4",
+      "lines": 192,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualAncestorWeightSummability.ancestorWeightConstant",
+            "Boltzmann.Molecule.ActualAncestorWeightSummability.summable_ancestor_weights",
+            "Boltzmann.Molecule.ActualAncestorWeightSummability.ancestorWeightConstant_nonneg",
+            "Boltzmann.Molecule.ActualAncestorWeightSummability.one_le_descendant_count",
+            "Boltzmann.Molecule.ActualAncestorWeightSummability.descendant_count_injective_on_ancestors",
+            "Boltzmann.Molecule.ActualAncestorWeightSummability.ancestor_weight_sum_le",
+            "Boltzmann.Molecule.ActualAncestorWeightSummability.weighted_descendant_sum_le"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualAncestorWeightSummability.descendant_count_lt_of_precedes",
+            "Boltzmann.Molecule.ActualAncestorWeightSummability.ancestors_comparable"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualAncestorWeightSummability.ancestorWeightConstant",
+            "kind": "def",
+            "private": false,
+            "sha256": "028d69c2b795095b4c7b5291c39790aefc413602fa9b82f1dfe776c72138002a"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualAncestorWeightSummability.summable_ancestor_weights",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "7abccb52a7bd677d732623c9db9f3635a7855440e8eacffc8988a1908ae7ca74"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualAncestorWeightSummability.ancestorWeightConstant_nonneg",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "68c10285ed639725337908b8b4d5e37c78a8332a69cee502330fa02292ec2059"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualAncestorWeightSummability.one_le_descendant_count",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "2b59e3ac875a2066c7be649b43d3dff3cbdfb905a947f5c565519e8d843ba2bc"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualAncestorWeightSummability.descendant_count_injective_on_ancestors",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "88cf5a5af5f983da35922c9309ad82e354b434fe4b3bdc812fc9f3b1a5d7f581"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualAncestorWeightSummability.ancestor_weight_sum_le",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "c243adcef3aa56dea5c5f5bd44f0f741a56dd03cae1f1ba4cc5220862e130ded"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualAncestorWeightSummability.weighted_descendant_sum_le",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "14c9bb4d9be151da3581ec66d2c0fe921d66d94fb8c116a2fd88786a0ad53f42"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualAncestorWeightSummability.descendant_count_lt_of_precedes",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "db79bcfc97d93094a0ba884c74d1dc9230e8b63080a0a72497b59d62ca70d100"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualAncestorWeightSummability.ancestors_comparable",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "9f3f499962c8853156671f1b68176bcca5b10afaa0b53217f16098130ac62ccf"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualAncestorWeightSummability\n"
+      },
+      "contract_sha256": "78f8f8176efadc4cf12d91847b7912942c1a4cc228f3859bec7262be55ed2536",
+      "scratch_receipt": {
+        "source": "tmp/C1649ActualAncestorWeightSummability.lean",
+        "source_sha256": "1f101d631fc8f0721ece6550511810f5932d35be1666620031ceaf642c75a81d",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1649ActualAncestorWeightSummability.olean",
+          "tmp/C1649ActualAncestorWeightSummability.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 5.234,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c760-energy-weight-batch-strict-retry1/results.json",
+        "receipt_sha256": "96a27eef5b1ad865d01bfa2145ed6d3fc2c755a4d1cf53669cc744d0bbe17ba7",
+        "log_path": "tmp/c760-energy-weight-batch-strict-retry1/C1649ActualAncestorWeightSummability.log"
+      }
+    },
+    {
+      "source": "tmp/C1650ActualDescendantEnergyTelescoping.lean",
+      "target": "Boltzmann/Molecule/ActualDescendantEnergyTelescoping.lean",
+      "source_sha256": "8ef494f505cf296de7df6d0e4ca6e5d077eb31bca81a0b1d9f13c4bd49ae0c29",
+      "sha256": "7c66ebdb8eb1c558b9b63b3e4fdf1d1c5fdc5ffe9ba1bf13d5f514e483c2ed5f",
+      "lines": 176,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualDescendantEnergyTelescoping.incoming_energy_and_relative_speed_le_bottom_boundary"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualDescendantEnergyTelescoping.incoming_energy_and_relative_speed_le_bottom_boundary",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "369283350b94a930ffae758274b99da81756d9d195e9c664b3a4e1c7f017899d"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualDescendantEnergyTelescoping\n"
+      },
+      "contract_sha256": "fbd50bf9c27f539f557dc316863a289ffb213f38a605b490b37812d4c17ef9fc",
+      "scratch_receipt": {
+        "source": "tmp/C1650ActualDescendantEnergyTelescoping.lean",
+        "source_sha256": "8ef494f505cf296de7df6d0e4ca6e5d077eb31bca81a0b1d9f13c4bd49ae0c29",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1650ActualDescendantEnergyTelescoping.olean",
+          "tmp/C1650ActualDescendantEnergyTelescoping.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.303,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c760-energy-weight-batch-strict-retry1/results.json",
+        "receipt_sha256": "96a27eef5b1ad865d01bfa2145ed6d3fc2c755a4d1cf53669cc744d0bbe17ba7",
+        "log_path": "tmp/c760-energy-weight-batch-strict-retry1/C1650ActualDescendantEnergyTelescoping.log"
+      }
+    },
+    {
+      "source": "tmp/C1651ActualRegularLocalEnergy.lean",
+      "target": "Boltzmann/Molecule/ActualRegularLocalEnergy.lean",
+      "source_sha256": "673b2af3a83e9ba0396031e1f23b10589cefe5aa93fcf366873d39bb916f1985",
+      "sha256": "9103b3b2913e9fa00f5538121ab6596e9db86661cfcc2404a5a76018bbe9f3c2",
+      "lines": 112,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualRegularLocalEnergy.local_energy_eq_of_regularContact",
+            "Boltzmann.Molecule.ActualRegularLocalEnergy.ae_rawBottomBoundaryKernel_local_energy",
+            "Boltzmann.Molecule.ActualRegularLocalEnergy.ae_scheduledRegularJointMeasure_local_energy"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualRegularLocalEnergy.local_energy_eq_of_regularContact",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "2792c4c548a13e3a8b92ab6bbef45521286fc8cae87a6434a64e329c9b6619b0"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRegularLocalEnergy.ae_rawBottomBoundaryKernel_local_energy",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "46167187e1464f4d4c41e02172be36a1dd8e32a8628dced6cc81d53752c359fe"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRegularLocalEnergy.ae_scheduledRegularJointMeasure_local_energy",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "26a17d0d210e181ea1636f7e3f8c4b7c80840685b9f9d38c5fbb693354d5322d"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualRegularLocalEnergy\n"
+      },
+      "contract_sha256": "9793cf78df20e29e2690a9a93fe2fba430bbe05ab61c3b01bb16c2c6a02e34c7",
+      "scratch_receipt": {
+        "source": "tmp/C1651ActualRegularLocalEnergy.lean",
+        "source_sha256": "673b2af3a83e9ba0396031e1f23b10589cefe5aa93fcf366873d39bb916f1985",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1651ActualRegularLocalEnergy.olean",
+          "tmp/C1651ActualRegularLocalEnergy.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.4,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c760-energy-gaussian-batch-strict/results.json",
+        "receipt_sha256": "f717c353719676733fc2010e6d1071d3a1838401136fdd9db3fc29a8a8a09ded",
+        "log_path": "tmp/c760-energy-gaussian-batch-strict/C1651ActualRegularLocalEnergy.log"
+      }
+    },
+    {
+      "source": "tmp/C1652ActualDescendantVelocityProduct.lean",
+      "target": "Boltzmann/Estimates/ActualDescendantVelocityProduct.lean",
+      "source_sha256": "dd8f84fc4e059f9d97187bad1eb510c78bc4e42e16f17b1eb57ae4b70b69315c",
+      "sha256": "f13a1e2be9e235198cd0b57f97ffb045a494e4d915706f7a8e49c59a7fb589d6",
+      "lines": 331,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualDescendantVelocityProduct.velocity_product_le_incident_descendant_product_exp",
+            "Boltzmann.Molecule.ActualDescendantVelocityProduct.velocity_product_le_descendant_product_exp"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualDescendantVelocityProduct.sum_three_halves_le",
+            "Boltzmann.Molecule.ActualDescendantVelocityProduct.one_add_three_halves_le_three_exp",
+            "Boltzmann.Molecule.ActualDescendantVelocityProduct.factor_le_weighted_exp"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualDescendantVelocityProduct.velocity_product_le_incident_descendant_product_exp",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "8a3f3ff34df7d34a61f64fcc8b397f2313c2035a01905867627bd084700b901f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualDescendantVelocityProduct.velocity_product_le_descendant_product_exp",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "13122c8691db38475c44b1f7a096ae1092e99d386ec442d317e524eaacea244b"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualDescendantVelocityProduct.sum_three_halves_le",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "44b1a5bd15d551ab3bc93a4be00d61b7db848f86edda42c87c43fa91eaa8ff7c"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualDescendantVelocityProduct.one_add_three_halves_le_three_exp",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "6cbc8100eb77b4ddd76e12e0b6d225a9d98047dc8c3aa80dc8c99b82b84ceaee"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualDescendantVelocityProduct.factor_le_weighted_exp",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "7fbb0348a2f709a0ec79b324c8a7830a629970d5f139da424feff13590b00941"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualDescendantVelocityProduct\n"
+      },
+      "contract_sha256": "76175616ac11562fb81609be33cb0e44310deaf0e3fb7a69e22f4aba3447f5ef",
+      "scratch_receipt": {
+        "source": "tmp/C1652ActualDescendantVelocityProduct.lean",
+        "source_sha256": "dd8f84fc4e059f9d97187bad1eb510c78bc4e42e16f17b1eb57ae4b70b69315c",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1652ActualDescendantVelocityProduct.olean",
+          "tmp/C1652ActualDescendantVelocityProduct.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.536,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c760-velocity-native-batch-strict/results.json",
+        "receipt_sha256": "cbf2eeed8a724be0ed2ac02e3a2fe699a10815c420fc2fabf19d47c46503a6cc",
+        "log_path": "tmp/c760-velocity-native-batch-strict/C1652ActualDescendantVelocityProduct.log"
+      }
+    },
+    {
+      "source": "tmp/C1653ActualRegularDescendantVelocityProduct.lean",
+      "target": "Boltzmann/Estimates/ActualRegularDescendantVelocityProduct.lean",
+      "source_sha256": "d0e452ba21f55ce9ca0c25a6ee7add6ea197a3e9851d603954ff108ae61bf2e5",
+      "sha256": "7bf6d16ceec783e4439b132bb7db1e14c39952cab8d0fa6701bba537a67b8a8d",
+      "lines": 117,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualRegularDescendantVelocityProduct.ae_rawBottomBoundaryKernel_velocity_product_le",
+            "Boltzmann.Molecule.ActualRegularDescendantVelocityProduct.ae_scheduledRegularJointMeasure_velocity_product_le"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualRegularDescendantVelocityProduct.ae_rawBottomBoundaryKernel_velocity_product_le",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "70792ea4eae5057e3a5e721b88f0055fa92222231a99c87e9e51b5849a285d2e"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualRegularDescendantVelocityProduct.ae_scheduledRegularJointMeasure_velocity_product_le",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "f9a1c767581e60745732a6f281c370ccf9e6c913d56f1bf9b26c998a61116a5a"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualRegularDescendantVelocityProduct\n"
+      },
+      "contract_sha256": "b19d5c9a70f9cac6c6289094dd748b759696bb4cc5180158235056dd7cfc8072",
+      "scratch_receipt": {
+        "source": "tmp/C1653ActualRegularDescendantVelocityProduct.lean",
+        "source_sha256": "d0e452ba21f55ce9ca0c25a6ee7add6ea197a3e9851d603954ff108ae61bf2e5",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1653ActualRegularDescendantVelocityProduct.olean",
+          "tmp/C1653ActualRegularDescendantVelocityProduct.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.511,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c760-velocity-native-batch-strict/results.json",
+        "receipt_sha256": "cbf2eeed8a724be0ed2ac02e3a2fe699a10815c420fc2fabf19d47c46503a6cc",
+        "log_path": "tmp/c760-velocity-native-batch-strict/C1653ActualRegularDescendantVelocityProduct.log"
+      }
+    },
+    {
+      "source": "tmp/C1654FourThirdGaussianAbsorption.lean",
+      "target": "Boltzmann/Estimates/FourThirdGaussianAbsorption.lean",
+      "source_sha256": "5c2314ab92b4db575fa3e47ab4473d8d20e5dab343137e1c35a256ea7d6bf608",
+      "sha256": "1035b74623579d854e9a3d3ff8a16bf094b51269b82b0838624986150dfb3ce7",
+      "lines": 82,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Estimates.FourThirdGaussianAbsorption.coefficient_mul_fourThird_le_gaussian",
+            "Boltzmann.Estimates.FourThirdGaussianAbsorption.exp_fourThird_sum_le_gaussian"
+          ],
+          "privates": [
+            "Boltzmann.Estimates.FourThirdGaussianAbsorption.coefficient_mul_fourThird_le_square_add_cube"
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Estimates.FourThirdGaussianAbsorption.coefficient_mul_fourThird_le_gaussian",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "af7db9b068a3b7a687ec9343e1ee5909a18b3de67c5f65d94686b2b0dd3478dd"
+          },
+          {
+            "name": "Boltzmann.Estimates.FourThirdGaussianAbsorption.exp_fourThird_sum_le_gaussian",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "b1423a1b57dcc14a1eee074f6589fe8b536750614b0a36a83c29a2ac98f90156"
+          },
+          {
+            "name": "Boltzmann.Estimates.FourThirdGaussianAbsorption.coefficient_mul_fourThird_le_square_add_cube",
+            "kind": "theorem",
+            "private": true,
+            "sha256": "9fdea62d6d171ae039a2c99d3c8eec3e54efcf86b4b5bd4a667a130d584cef0d"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend Boltzmann.Estimates.FourThirdGaussianAbsorption\n"
+      },
+      "contract_sha256": "4e8b74775dbfb20a6f1708c3746639ef4fbe4aaf6b1e483ab872af9ad6e4acd3",
+      "scratch_receipt": {
+        "source": "tmp/C1654FourThirdGaussianAbsorption.lean",
+        "source_sha256": "5c2314ab92b4db575fa3e47ab4473d8d20e5dab343137e1c35a256ea7d6bf608",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1654FourThirdGaussianAbsorption.olean",
+          "tmp/C1654FourThirdGaussianAbsorption.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 6.295,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c760-gaussian-strict-retry1/results.json",
+        "receipt_sha256": "920d879df3e342f3588ef00d5f8314007a00dc1c95f811f241f2c7759f24d835",
+        "log_path": "tmp/c760-gaussian-strict-retry1/C1654FourThirdGaussianAbsorption.log"
+      }
+    },
+    {
+      "source": "tmp/C1655ActualDescendantGaussianProduct.lean",
+      "target": "Boltzmann/Estimates/ActualDescendantGaussianProduct.lean",
+      "source_sha256": "cd4fa2774f57a2b92f051decd345492a763c26ccfe986869523fbb7d0215636a",
+      "sha256": "f172e2a7773c8e3758c3bc840b799539862e015b01d85cd7fc6785fc552db71a",
+      "lines": 245,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualDescendantGaussianProduct.incident_bottom_card_le_twice_atomCount",
+            "Boltzmann.Molecule.ActualDescendantGaussianProduct.one_le_scaled_descendant_gaussian_prefactor",
+            "Boltzmann.Molecule.ActualDescendantGaussianProduct.velocity_product_le_descendant_product_gaussian",
+            "Boltzmann.Molecule.ActualDescendantGaussianProduct.velocity_product_le_descendant_product_scaled_gaussian"
+          ],
+          "privates": [
+
+          ]
+        },
+        "headers": [
+          {
+            "name": "Boltzmann.Molecule.ActualDescendantGaussianProduct.incident_bottom_card_le_twice_atomCount",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "add98bbc5511dd1dd9953672dd97c4b0c4c8d323c4195752afe954b07c53cc1f"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualDescendantGaussianProduct.one_le_scaled_descendant_gaussian_prefactor",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "302ffd9964a39f1dcf4c552a9d8cff5a26e70d420a02be27392db1cb04ced093"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualDescendantGaussianProduct.velocity_product_le_descendant_product_gaussian",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "fb7ee7a6fe3efc127e7413a0e3b4a4ff7c6a16151821a96f1e71d2390f479699"
+          },
+          {
+            "name": "Boltzmann.Molecule.ActualDescendantGaussianProduct.velocity_product_le_descendant_product_scaled_gaussian",
+            "kind": "theorem",
+            "private": false,
+            "sha256": "0c71ef0617aab8d3e20477237c7a8b88963baa7ef6041a65d42185bc54dc6216"
+          }
+        ],
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualDescendantGaussianProduct\n"
+      },
+      "contract_sha256": "d4868b1f2d7e22c347fe0751f2878216c4c46af8e7bf06277b6abd8bc55742b4",
+      "scratch_receipt": {
+        "source": "tmp/C1655ActualDescendantGaussianProduct.lean",
+        "source_sha256": "cd4fa2774f57a2b92f051decd345492a763c26ccfe986869523fbb7d0215636a",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C1655ActualDescendantGaussianProduct.olean",
+          "tmp/C1655ActualDescendantGaussianProduct.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.246,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c760-gaussian-partition-batch-strict-retry1/results.json",
+        "receipt_sha256": "4c3d0d303713aa62506e2f80f348e7634836199573750bfbb651a8006ccf3576",
+        "log_path": "tmp/c760-gaussian-partition-batch-strict-retry1/C1655ActualDescendantGaussianProduct.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualAncestorWeightSummability.ancestorWeightConstant",
+    "Boltzmann.Molecule.ActualAncestorWeightSummability.summable_ancestor_weights",
+    "Boltzmann.Molecule.ActualAncestorWeightSummability.ancestorWeightConstant_nonneg",
+    "Boltzmann.Molecule.ActualAncestorWeightSummability.one_le_descendant_count",
+    "Boltzmann.Molecule.ActualAncestorWeightSummability.descendant_count_injective_on_ancestors",
+    "Boltzmann.Molecule.ActualAncestorWeightSummability.ancestor_weight_sum_le",
+    "Boltzmann.Molecule.ActualAncestorWeightSummability.weighted_descendant_sum_le",
+    "Boltzmann.Molecule.ActualDescendantEnergyTelescoping.incoming_energy_and_relative_speed_le_bottom_boundary",
+    "Boltzmann.Molecule.ActualRegularLocalEnergy.local_energy_eq_of_regularContact",
+    "Boltzmann.Molecule.ActualRegularLocalEnergy.ae_rawBottomBoundaryKernel_local_energy",
+    "Boltzmann.Molecule.ActualRegularLocalEnergy.ae_scheduledRegularJointMeasure_local_energy",
+    "Boltzmann.Molecule.ActualDescendantVelocityProduct.velocity_product_le_incident_descendant_product_exp",
+    "Boltzmann.Molecule.ActualDescendantVelocityProduct.velocity_product_le_descendant_product_exp",
+    "Boltzmann.Molecule.ActualRegularDescendantVelocityProduct.ae_rawBottomBoundaryKernel_velocity_product_le",
+    "Boltzmann.Molecule.ActualRegularDescendantVelocityProduct.ae_scheduledRegularJointMeasure_velocity_product_le",
+    "Boltzmann.Estimates.FourThirdGaussianAbsorption.coefficient_mul_fourThird_le_gaussian",
+    "Boltzmann.Estimates.FourThirdGaussianAbsorption.exp_fourThird_sum_le_gaussian",
+    "Boltzmann.Molecule.ActualDescendantGaussianProduct.incident_bottom_card_le_twice_atomCount",
+    "Boltzmann.Molecule.ActualDescendantGaussianProduct.one_le_scaled_descendant_gaussian_prefactor",
+    "Boltzmann.Molecule.ActualDescendantGaussianProduct.velocity_product_le_descendant_product_gaussian",
+    "Boltzmann.Molecule.ActualDescendantGaussianProduct.velocity_product_le_descendant_product_scaled_gaussian"
+  ]
+}

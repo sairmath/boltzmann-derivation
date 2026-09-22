@@ -1,5 +1,27 @@
 # Progress log
 
+## C760: Actual descendant energy and Gaussian velocity product
+
+The direct printed90--91/94 proof now has literal local energy, actual
+descendant boundary cancellation, size-independent ancestor summation,
+the incident/all-bottom velocity-product bounds, native raw/joint source
+consumers, and real-gamma Gaussian absorption with prefactor at least1.
+Unary incident ends are kept; isolated empty ends are not charged to atoms.
+Original labels, velocities, local conservation and actual measures remain.
+Seven modules1255L/21public6private;4911imports/10630edges/32094blueprint29942audit.
+C760 production completed with actual exit zero: build 76.302s and all nine
+actual-path strict checks 154.957s (seven modules, umbrella and axiom audit).
+The single ROOT receipt check passed; strict-results SHA256
+`8ba26f09076c2b14dc67ae1ce45c33bd20891c6cf31f0177419790de0bc6d22d`.
+Sources and registries remain frozen. One unchanged full `scripts/verify.sh`
+is next; no C760 commit or push is claimed before that gate completes.
+
+Next: actual rooted time-volume and projection estimates(9.86),(9.91).
+General forest/layer assembly, physicalDelta/P9.9/fullSection6 remain open;
+first-five/newBFK/external12--15/Fable ownership is unchanged.
+Reuse successful checks; no repeated per-lemma QA or full-gate cycles.
+[C760 paper proof, frozen sources and scope](ACTUAL_DESCENDANT_ENERGY_PRODUCT_C760.md).
+
 ## C759: Regular strong-close dispatch and native boundary law
 
 The regular-marked {44} close-pair estimate now assembles all four side

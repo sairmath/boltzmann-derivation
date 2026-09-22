@@ -72,6 +72,8 @@ import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
 import Boltzmann.Estimates.ActualCompositeSupportedAmbientNormGain
 import Boltzmann.Estimates.ActualCompositeWeakEventGain
 import Boltzmann.Estimates.ActualCrossVelocityLogGain
+import Boltzmann.Estimates.ActualDescendantGaussianProduct
+import Boltzmann.Estimates.ActualDescendantVelocityProduct
 import Boltzmann.Estimates.ActualEmptyComponentOwnNormBound
 import Boltzmann.Estimates.ActualEmptyComponentWeightedOwnNormGain
 import Boltzmann.Estimates.ActualEmptyOriginalSupportLogBound
@@ -205,6 +207,7 @@ import Boltzmann.Estimates.ActualPhysicalL1Continuity
 import Boltzmann.Estimates.ActualPhysicalL1Limits
 import Boltzmann.Estimates.ActualPositionPairLogGain
 import Boltzmann.Estimates.ActualPositiveGainLossRepresentation
+import Boltzmann.Estimates.ActualRegularDescendantVelocityProduct
 import Boltzmann.Estimates.ActualRemainingVelocityLogGain
 import Boltzmann.Estimates.ActualSameSideComponentJointNorm
 import Boltzmann.Estimates.ActualSecondCrossVelocityLogGain
@@ -315,6 +318,7 @@ import Boltzmann.Estimates.FixedVelocitySpatialEssentialGain
 import Boltzmann.Estimates.FixedVelocitySpatialEssentialLoss
 import Boltzmann.Estimates.FixedVelocitySpatialIncrementCollision
 import Boltzmann.Estimates.ForcedGeometricEnvelope
+import Boltzmann.Estimates.FourThirdGaussianAbsorption
 import Boltzmann.Estimates.FreeTransportBolNorm
 import Boltzmann.Estimates.FreeTransportGaussianShell
 import Boltzmann.Estimates.FrozenGainLossDerivativeStability
@@ -2489,6 +2493,7 @@ import Boltzmann.Main.TimeJointSpatialRepresentative
 import Boltzmann.Main.UniformClassicalRestart
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
+import Boltzmann.Molecule.ActualAncestorWeightSummability
 import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
 import Boltzmann.Molecule.ActualCollisionContactSelector
 import Boltzmann.Molecule.ActualCollisionForwardNullImage
@@ -2507,6 +2512,7 @@ import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
 import Boltzmann.Molecule.ActualCompositeWeakEvent
 import Boltzmann.Molecule.ActualContactClockBoundary
 import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
+import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
 import Boltzmann.Molecule.ActualElementaryFixedSideExhaustion
 import Boltzmann.Molecule.ActualEmptyComponentGeometry
 import Boltzmann.Molecule.ActualEmptyWeightBoundaryCompatibility
@@ -2546,6 +2552,7 @@ import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
 import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
 import Boltzmann.Molecule.ActualOpenGapTerminalWord
 import Boltzmann.Molecule.ActualOpenGapWordRelabeling
+import Boltzmann.Molecule.ActualRegularLocalEnergy
 import Boltzmann.Molecule.ActualSelectedTimeSpectatorNullity
 import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
 import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
