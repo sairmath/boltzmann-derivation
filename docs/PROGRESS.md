@@ -1,5 +1,29 @@
 # Progress log
 
+## C811: actual end-labelled dyadic angular application and supremum
+
+Actual source-side localization Q_n=1_Cn Q exp((gamma/2) E_allEnds)
+removes the supplied end-X cutoff internally. EACH angular image V_n
+uses the true original-end radii 2^(n e), with its chosen family and B_n.
+Exact gamma/8 weights multiply the full original angular continuation.
+The scalar gamma/16 split yields an explicit gamma-dependent finite
+coefficient to the literal original end count times the weighted supremum.
+[Declarations, original hypotheses, removed premises and consumers](ACTUAL_DYADIC_ANGULAR_APPLICATION_C811.md).
+Production49409 REAPED actual0: build28.32s /
+all5 actual-path strict54.693s,
+3 sources plus umbrella and complete35863-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+58903a03f1a6cb419b62f01a12de8d90415bc506; strict-results SHA256
+a603aa547e54a564f8a0255fdd8a108dd82b7433c5f68086f94d85834a53242d.
+Unchanged stable-index final verification and C811 commit/push remain pending.
+C810 COMPLETE and ACTUALLY PUSHED f0172cef; unchanged full79.059s actual0,
+loga184bded7ef4d365acc94ee26228b3b95bebee9d851c648654eeadadc6406010.
+The same Q, original epsilon, signed clocks, exact projected domains,
+fixed/empty ends and complete backward/future kernels remain. No finite-cap
+equality, gamma-uniform bound, normalized kernels, end-count<=atom-count
+shortcut or remaining-native-word equality is claimed. Multiple/mixed
+(9.74), (9.77), full P8.18/P6.2/Theorem1 remain internal/open.
+
 ## C810: actual all-end Gaussian and end-labelled dyadic family
 
 The actual singleton O angular application now carries the ALL-original-end
