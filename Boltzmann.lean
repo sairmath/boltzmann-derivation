@@ -2903,12 +2903,14 @@ import Boltzmann.Molecule.ActualMixedOTargetKernel
 import Boltzmann.Molecule.ActualMixedSingleComponentPresentation
 import Boltzmann.Molecule.ActualNativeBottomRootPair
 import Boltzmann.Molecule.ActualNativeComplementProfileLimit
+import Boltzmann.Molecule.ActualNativeOContactFactor
 import Boltzmann.Molecule.ActualNativeOneFixedOInsertion
 import Boltzmann.Molecule.ActualNativePointwiseConsumed
 import Boltzmann.Molecule.ActualNativePolarPrefix
 import Boltzmann.Molecule.ActualNativePrefixCompactLimit
 import Boltzmann.Molecule.ActualNativePrefixTerminalPairing
 import Boltzmann.Molecule.ActualNativeProfileCompactLimit
+import Boltzmann.Molecule.ActualNativeStateReconstruction
 import Boltzmann.Molecule.ActualNativeTerminalCanonicalLimit
 import Boltzmann.Molecule.ActualNativeTerminalProfileLimit
 import Boltzmann.Molecule.ActualNativeUnionProfileLimit
@@ -2992,6 +2994,7 @@ import Boltzmann.Molecule.ActualRegularLocalEnergy
 import Boltzmann.Molecule.ActualResidualSliceApproximation
 import Boltzmann.Molecule.ActualResidualSliceJointLimit
 import Boltzmann.Molecule.ActualResidualSliceJointMeasurability
+import Boltzmann.Molecule.ActualRetainedNativeContinuation
 import Boltzmann.Molecule.ActualRetainedSimplePair
 import Boltzmann.Molecule.ActualRootClockDomain
 import Boltzmann.Molecule.ActualRootClockFubini

@@ -1,5 +1,29 @@
 # Node closure queue and reviewer handoff
 
+## C805: actual retained O contact continuation and full-state readback
+
+The actual O kernel supplies its own overlap/anchor equations, on which
+the native reader has a proved right inverse. Rebuilding the COMPLETE
+original source then restricts to the SAME native all-edge/time state,
+including its actual fixed end and literal original atom clock.
+The actual retained bottom/top angular consumers keep the original
+epsilon normalization, SAME chosen presentation and complete continuation.
+[Declarations, original hypotheses, downstream calls and residuals](ACTUAL_NATIVE_CONTACT_CONTINUATION_C805.md).
+Production39965 REAPED actual0: build70.438s /
+all5 actual-path strict108.669s,
+3 sources plus umbrella and complete35826-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+3507d15494326ce06aae9bb2b0839744d5d4a336; strict-results SHA256
+e945b814dcc454e55d45e366032f9df3de055a6931499de55efd1baba4deaa89.
+Unchanged stable-index final verification and C805 commit/push remain pending.
+C804 is COMPLETE and ACTUALLY PUSHED at1350fd85, with full126.935s actual0;
+its older pending entries are historical and must not trigger repeat gates.
+The original common cut distribution still needs native contact-factor
+identification. Full (9.66), P8.18/P6.2/Theorem 1 are not claimed closed.
+P9.9 contraction/Y-volume producers are already proved; their actual
+angular-continuation application remains, not a new fixed-omega event
+restriction on the original joint measure, which can be a null slice.
+
 ## C804: actual native source with complete one/two-phase continuation
 
 The independently defined actual terminal vector law now receives the
