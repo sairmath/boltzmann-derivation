@@ -1,5 +1,30 @@
 # CC handoff: Boltzmann formalization
 
+## C801: actual joint source, native angular integral and common limit
+
+One common actual presentation now supplies all selected complementary rows,
+their joint scalar-one source chart and ordered complementary-row zeroing laws.
+`exists_actual_joint_whole_profile_pairing` proves the full original-clock
+source equals its explicit native angular integral, retaining SAME Q,
+epsilon, all residual profiles and the earlier copied-anchor offsets.
+`exists_actual_native_angular_canonical_compact_limit` consumes this equality
+and existing joint L1/common convergence: concrete canonical profiles give
+finite positive-scale mass and ONE limit to the original regular joint law.
+No source equality, L1, limit or fixed-boundary alignment premise is added.
+[Actual producers, paper scope, callers and residuals](ACTUAL_JOINT_NATIVE_PROFILE_C801.md).
+Production80043 REAPED actual0: build248.538s/all19 actual-path strict229.434s
+(17 sources, umbrella and complete35707-declaration audit), threads2/sourcejobs2.
+ROOT check36549 and independent receipt QA PASS; production tree
+34b3a774187add23832fdfc3afa0263912785853; strict-results SHA256
+ceea331a3151a178ea7782a638adfe3bf837cf1b0318def98b4e9bc28c1d4ce0.
+Final unchanged stable-index verification and C801 push remain pending.
+Reviewed worker integration3fec1a37 is already actually pushed and is this BASE;
+C800 is also complete. Their completed gates must not be repeated.
+This is one selected O angularization with all remaining shrinking profiles,
+not the complete dependent singular native composition. That identification
+still feeds the existing literal Q_M 1_P callers. Full P8.18, P6.2 and
+Theorem 1 remain internal and unclosed; only Alexander/BFK are external.
+
 ## C800: actual complementary-row integral and native elimination
 
 The actual whole-{3} nonowner-copy geometry now decides whether its SAME

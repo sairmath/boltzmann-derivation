@@ -2776,7 +2776,9 @@ import Boltzmann.Molecule.ActualCollisionWordOpenGapGate
 import Boltzmann.Molecule.ActualCollisionWordReachability
 import Boltzmann.Molecule.ActualCollisionWordTransferIntegral
 import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
+import Boltzmann.Molecule.ActualCommonPresentationResidual
 import Boltzmann.Molecule.ActualComplementCausalReadback
+import Boltzmann.Molecule.ActualComplementFamilySelection
 import Boltzmann.Molecule.ActualComplementHistoryCoordinates
 import Boltzmann.Molecule.ActualComplementPrintedFluxTransport
 import Boltzmann.Molecule.ActualComplementProductProfile
@@ -2862,10 +2864,15 @@ import Boltzmann.Molecule.ActualInheritedFreeCreatedPair
 import Boltzmann.Molecule.ActualInternalCopyRoute
 import Boltzmann.Molecule.ActualJointComplementPrintedFluxTransport
 import Boltzmann.Molecule.ActualJointComplementResidualTransport
+import Boltzmann.Molecule.ActualJointNativeProfileConsumer
 import Boltzmann.Molecule.ActualJointTerminalPrintedFluxTransport
 import Boltzmann.Molecule.ActualJointTerminalResidualTransport
 import Boltzmann.Molecule.ActualJointUnionPrintedFluxTransport
 import Boltzmann.Molecule.ActualJointUnionResidualTransport
+import Boltzmann.Molecule.ActualJointWholeProfileConsumer
+import Boltzmann.Molecule.ActualJointZeroAnchor
+import Boltzmann.Molecule.ActualJointZeroEarlierState
+import Boltzmann.Molecule.ActualJointZeroFold
 import Boltzmann.Molecule.ActualLaterStarCreatedPair
 import Boltzmann.Molecule.ActualLayerClusterRankBudget
 import Boltzmann.Molecule.ActualLayerCycleReflection
@@ -2894,6 +2901,7 @@ import Boltzmann.Molecule.ActualNativeBottomRootPair
 import Boltzmann.Molecule.ActualNativeComplementProfileLimit
 import Boltzmann.Molecule.ActualNativeOneFixedOInsertion
 import Boltzmann.Molecule.ActualNativePointwiseConsumed
+import Boltzmann.Molecule.ActualNativeProfileCompactLimit
 import Boltzmann.Molecule.ActualNativeTerminalProfileLimit
 import Boltzmann.Molecule.ActualNativeUnionProfileLimit
 import Boltzmann.Molecule.ActualNestedConsumedMask
@@ -2921,6 +2929,7 @@ import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
 import Boltzmann.Molecule.ActualNormalizedParameterizedProfileLimit
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
 import Boltzmann.Molecule.ActualODeletionPrefix
+import Boltzmann.Molecule.ActualOProfilePolarPairing
 import Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing
 import Boltzmann.Molecule.ActualOneAtomMixedFixedNormalization
 import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
@@ -2942,9 +2951,12 @@ import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
 import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
 import Boltzmann.Molecule.ActualOpenGapTerminalWord
 import Boltzmann.Molecule.ActualOpenGapWordRelabeling
+import Boltzmann.Molecule.ActualOrderedComplementZero
 import Boltzmann.Molecule.ActualOrderedDistributionRealization
 import Boltzmann.Molecule.ActualOrderedLiteralIntegral
+import Boltzmann.Molecule.ActualOrderedNativeElimination
 import Boltzmann.Molecule.ActualOriginalAncestorClockBounds
+import Boltzmann.Molecule.ActualOriginalNativeRadialFlux
 import Boltzmann.Molecule.ActualOriginalProjectedClockBound
 import Boltzmann.Molecule.ActualOriginalRootClockVolume
 import Boltzmann.Molecule.ActualOriginalSourceNativeCopies
@@ -2969,6 +2981,7 @@ import Boltzmann.Molecule.ActualRetainedSimplePair
 import Boltzmann.Molecule.ActualRootClockDomain
 import Boltzmann.Molecule.ActualRootClockFubini
 import Boltzmann.Molecule.ActualRootClockVolume
+import Boltzmann.Molecule.ActualRootMaskedCompactLimit
 import Boltzmann.Molecule.ActualRootedDescendantPartition
 import Boltzmann.Molecule.ActualScheduledResidualRows
 import Boltzmann.Molecule.ActualScheduledStepTransport
@@ -2982,6 +2995,7 @@ import Boltzmann.Molecule.ActualSelectedSourceReadback
 import Boltzmann.Molecule.ActualSelectedTimeSpectatorNullity
 import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
 import Boltzmann.Molecule.ActualSimplePairSourceCopy
+import Boltzmann.Molecule.ActualSimultaneousNativeZero
 import Boltzmann.Molecule.ActualSingleAtomComponentBottomShape
 import Boltzmann.Molecule.ActualSingleAtomComponentTopShape
 import Boltzmann.Molecule.ActualSingleFixedComponentJointKernel
@@ -2989,6 +3003,7 @@ import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
 import Boltzmann.Molecule.ActualSingleFixedNativeChart
 import Boltzmann.Molecule.ActualSingleFixedNativeReadback
 import Boltzmann.Molecule.ActualSkeletonRawRankBound
+import Boltzmann.Molecule.ActualSpectatorProfilePairing
 import Boltzmann.Molecule.ActualSplitDeletionClock
 import Boltzmann.Molecule.ActualSplitDeletionForest
 import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
@@ -5522,6 +5537,7 @@ import Boltzmann.Molecule.OriginalHybridProfileLimit
 import Boltzmann.Molecule.OriginalHybridRegularSourceLimit
 import Boltzmann.Molecule.OriginalLocalLiteralResidualTransport
 import Boltzmann.Molecule.OriginalMaskedProfileSourceLimit
+import Boltzmann.Molecule.OriginalMaskedRadialFactor
 import Boltzmann.Molecule.OriginalNestedProfileSourceLimit
 import Boltzmann.Molecule.OriginalNondegenerateFrontier
 import Boltzmann.Molecule.OriginalNondegenerateFrontierNullity
@@ -5772,6 +5788,7 @@ import Boltzmann.Molecule.Section5PrescribedNextAtomUniqueness
 import Boltzmann.Molecule.Section5PrescribedReplayNaturality
 import Boltzmann.Molecule.Section5ReductionFiniteHistory
 import Boltzmann.Molecule.SigmaBranchFiberSummability
+import Boltzmann.Molecule.SimultaneousTerminalPresentations
 import Boltzmann.Molecule.StrictPrefixCollisionLocality
 import Boltzmann.Molecule.StrictPrefixOverlapLocality
 import Boltzmann.Molecule.Submolecule
