@@ -1,5 +1,26 @@
 # Progress log
 
+## C798: verified Section 15 actual literal-input delivery integration
+
+The actual finite regular history component now supplies every native cell's
+gain to `section15WordComponent_literal_input_cutting` on the literal (7.8)
+input. Both genuine Option 2 up/down weighted-gain producers are included;
+this is an actual application, not an assumed cell-gain interface.
+[Exact paper scope, calls, residuals and verification](SECTION15_LITERAL_INTEGRATION_C798.md).
+Unrestricted nonfull P15.1, physical P6.3 and the final Theorem 1 remain
+internal and unclosed. Only agreed Alexander/BFK certificates are external.
+
+The 285 exact-source strict passes and unchanged dependency context are
+reused. Combined gate56942 REAPED actual0: build48.767s, strict umbrella18.943s,
+strict global audit51.706s; ROOT receipt QA57934 actual0. Source tree
+f7545295839267346b1f8ff3d75d27ce0e034de6; only evidence docs changed afterward.
+Final unchanged stable-index verification/push are pending at this snapshot.
+No existing Lean source or worker branch is overwritten.
+C796 is already verified and pushed at a6d182d6; its older pending entries
+below are historical and must not trigger repeated gates. ROOT continues the
+actual Section 8 next-component source pairing in ignored C797 drafts.
+
+
 ## C796: actual literal input reaches its native one-fixed O operator
 
 `ActualLiteralNativeOConsumer.exists_fullRegularAssociatedLIntegral_literal_indicator_native_O`
