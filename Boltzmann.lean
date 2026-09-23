@@ -2686,6 +2686,7 @@ import Boltzmann.Molecule.ActualLayerCycleReflection
 import Boltzmann.Molecule.ActualLayerFeedbackInputs
 import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
 import Boltzmann.Molecule.ActualLineSkeletonBondCount
+import Boltzmann.Molecule.ActualLiteralOAngularIntegral
 import Boltzmann.Molecule.ActualMaskCausalReadback
 import Boltzmann.Molecule.ActualMaskHistoryPacking
 import Boltzmann.Molecule.ActualMaskPrefixCoordinates
@@ -2816,6 +2817,7 @@ import Boltzmann.Molecule.ActualTerminalFreeBirth
 import Boltzmann.Molecule.ActualTerminalLiteralIntegral
 import Boltzmann.Molecule.ActualTerminalNormalization
 import Boltzmann.Molecule.ActualTerminalNormalizedProfile
+import Boltzmann.Molecule.ActualTerminalOAngularReadback
 import Boltzmann.Molecule.ActualTerminalOrderedJointPairing
 import Boltzmann.Molecule.ActualTerminalOrderedSource
 import Boltzmann.Molecule.ActualTerminalOriginalForms
@@ -2839,6 +2841,10 @@ import Boltzmann.Molecule.ActualTerminalStarBlocks
 import Boltzmann.Molecule.ActualTerminalStepTransport
 import Boltzmann.Molecule.ActualTerminalUncutClass
 import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
+import Boltzmann.Molecule.ActualThreeComplementStrand
+import Boltzmann.Molecule.ActualThreeNativePairing
+import Boltzmann.Molecule.ActualThreeOJointExtraction
+import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
 import Boltzmann.Molecule.ActualTreeConsumedMasks
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume

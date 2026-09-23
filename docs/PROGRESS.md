@@ -1,5 +1,29 @@
 # Progress log
 
+## C794: actual terminal O extraction reaches the literal input
+
+`ActualLiteralOAngularIntegral.fullRegularAssociatedLIntegral_literal_indicator_O_angular`
+now consumes the SAME original Q_M 1_P and its actual terminal O index,
+with the original epsilon factor, full signed-clock domain and genuine
+past/future kernels. `ActualTerminalOAngularReadback.lintegral_terminal_observation_eq_O_angular`
+uses the native ordered pairs and clock inside that integral. Original atom,
+source law, measurability and retained suffix coordinates are proved inputs,
+not new caller certificates. [Exact producers/premises/calls](ACTUAL_THREE_NATIVE_CONTACT_C794.md).
+
+This is an actual single-O application, not simultaneous normal-{3}
+extraction or full native terminal composition. The specified nonowner-copy
+complement branch is not every {3}; no per-component logarithmic-loss bound
+is substituted for the paper's P9.8/P9.9 argument. P8.14/P8.18/P6.2/Theorem1
+remain partial/internal. Only agreed Alexander/BFK certificates are external.
+Six final-current scratch sources passed strict trust0/default budgets.
+Production43097 REAPED actual0: build107.673s/all8actual-path-strict121.929s;
+ROOT receipt QA PASS, sourcejobs2/threads2, source tree71399a6f998b595d70ea94a70ad984b64b3efd4d.
+Final stable-index gate is pending; no C794 commit/push is yet claimed. C793 is COMPLETE and
+ACTUALLY PUSHED c8a360cf0e731d94d38924c84da6a63a22e5081c: production54061
+actual0/build65.047s/all5strict110.826s; unchangedfull66239actual0/114.081s;
+finalizer55026actual0/safeFF/ordinarypush/exactreadback. Older pending C793
+snapshots below are historical and must not trigger repeated gates.
+
 ## C793: actual original-source insertion of native terminal copies
 
 `ActualOriginalSourceNativeCopies.lintegral_originalState_nativeCopies`
