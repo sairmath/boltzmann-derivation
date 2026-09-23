@@ -1,5 +1,25 @@
 # Statement review and freeze ledger
 
+## C820: actual mixed-two native fixed-child insertion and original literal input
+
+THIS full co-singleton mixed-{2} O cut now supplies its actual fixed family
+before Q, copied fixed tuple and complete original-state recovery. The SAME
+actual free source composes with the independently defined mixed fixed
+kernel at that dependent tuple, retaining original E_A/E_B and full signed
+clocks. Original Q_M 1_P consumes this identity with no event descent.
+[Actual declarations, removed premises and residuals](ACTUAL_MIXED_TWO_NATIVE_C820.md).
+Production28303 REAPED actual0: build142.603s /
+all13 actual-path strict172.02s,
+11 sources plus umbrella and complete36149-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+9c1914500df4ab09ba6373589ce2b32d1209f128; strict-results SHA256
+e3074b1537827c77bb503a6ffa30fa604272882cd9451dce38d457016879949c.
+Unchanged stable-index final verification and C820 commit/push remain pending.
+C819 COMPLETE and ACTUALLY PUSHED 5e60b0ff93d93e22838661d3fd60b7fa6522e600; unchanged full135.758s actual0, log0569ef2f4b50b914ca62bd003c7579a34053eddd6b0939f6c57a1ad18f2f70f2.
+This is the actual mixed top/bottom-fixed co-singleton branch, not same-side
+fixed-{2}, arbitrary earlier-terminal shape or the remaining native word.
+Full P8.14/P8.18, physical target acceptance, P6.2 and Theorem1 remain open.
+
 ## C819: actual normal-O angular source and literal original input
 
 THIS singleton-complement fixed output's normal-three geometry now supplies
