@@ -1,0 +1,556 @@
+{
+  "base": "986deaeb830e959371350f15c57a01bf41b3868c",
+  "branch": "proof/actual-native-one-fixed-o-c796",
+  "transform": "Exact import-only whole-byte inverse. All statements, proofs and contexts unchanged; both contracts frozen and exact inverse proved.",
+  "inventory": {
+    "modules": 6,
+    "lines": 1189,
+    "publics": 12,
+    "privates": 9,
+    "intended_paths": 17,
+    "strict_checks": 8,
+    "imports": 5270,
+    "blueprint": 33876,
+    "audit": 31724
+  },
+  "sources": [
+    {
+      "source": "tmp/C2017ActualNativeOneFixedOInsertion.lean",
+      "target": "Boltzmann/Molecule/ActualNativeOneFixedOInsertion.lean",
+      "source_sha256": "900d0c6089bddb6f64ee3594928e89063964a01af6c7c41150d280487f1a6d69",
+      "sha256": "900d0c6089bddb6f64ee3594928e89063964a01af6c7c41150d280487f1a6d69",
+      "lines": 289,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.orientOutput",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.measurable_orientOutput",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.actualOJointRest",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.measurable_actualOJointRest",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.lintegral_actualRest_nativeBottom_O",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.lintegral_actualRest_nativeTop_O"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.output_after_update",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.output_after_singleton_chart"
+          ]
+        },
+        "complete_nonimport_sha256": "1331537b6391e129ef0d536191525381d5408b03dbb8e812fa567fec1e2822ec",
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n",
+          "variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily) (index : Fin M.atomCount)\n",
+          "local notation \"Lines\" => Definition73LinePhaseConfiguration d M\n",
+          "local notation \"Past\" => Definition73GrowingHistoryPrefix d M (Fin.val index)\n",
+          "local notation \"Next\" => Definition73GrowingHistoryPrefix d M (Fin.val index + 1)\n",
+          "local notation \"owners\" => actualBottomOwnerPair schedule presentations index\n",
+          "local notation \"distinct\" => actualBottomOwnerPair_distinct schedule hpath presentations index\n",
+          "local notation \"Rest\" => Spectators d (Prod.snd owners) (Prod.fst owners)\n",
+          "local notation \"Top\" => topState (Prod.snd owners) (Prod.fst owners) (Ne.symm distinct)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualNativeOneFixedOInsertion\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.orientOutput",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.measurable_orientOutput",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.actualOJointRest",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.measurable_actualOJointRest",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.lintegral_actualRest_nativeBottom_O",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.lintegral_actualRest_nativeTop_O"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.output_after_update",
+            "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.output_after_singleton_chart"
+          ]
+        },
+        "complete_nonimport_sha256": "1331537b6391e129ef0d536191525381d5408b03dbb8e812fa567fec1e2822ec",
+        "context": [
+          "variable {M : RawIncidence} {d : ℕ}\n",
+          "variable (schedule : M.Definition73AtomLinearization) (hpath : M.LinePathWellFormed)\n  (presentations : M.Definition73AtomBranchPresentationFamily) (index : Fin M.atomCount)\n",
+          "local notation \"Lines\" => Definition73LinePhaseConfiguration d M\n",
+          "local notation \"Past\" => Definition73GrowingHistoryPrefix d M (Fin.val index)\n",
+          "local notation \"Next\" => Definition73GrowingHistoryPrefix d M (Fin.val index + 1)\n",
+          "local notation \"owners\" => actualBottomOwnerPair schedule presentations index\n",
+          "local notation \"distinct\" => actualBottomOwnerPair_distinct schedule hpath presentations index\n",
+          "local notation \"Rest\" => Spectators d (Prod.snd owners) (Prod.fst owners)\n",
+          "local notation \"Top\" => topState (Prod.snd owners) (Prod.fst owners) (Ne.symm distinct)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualNativeOneFixedOInsertion\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2017ActualNativeOneFixedOInsertion.lean",
+        "source_sha256": "900d0c6089bddb6f64ee3594928e89063964a01af6c7c41150d280487f1a6d69",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2017ActualNativeOneFixedOInsertion.olean",
+          "tmp/C2017ActualNativeOneFixedOInsertion.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.406,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c796-native-actual-third/results.json",
+        "receipt_sha256": "8b60764d8332f7652244fba32147320f8283d3b4b9f5a320bffe93a5c0c5832c",
+        "log_path": "tmp/c796-native-actual-third/C2017ActualNativeOneFixedOInsertion.log"
+      }
+    },
+    {
+      "source": "tmp/C2018ActualOneFixedOPresentation.lean",
+      "target": "Boltzmann/Molecule/ActualOneFixedOPresentation.lean",
+      "source_sha256": "103bd23f012dceced36a6b1492e35cf2a0b8ebe7e3fdea84cbca5955b30a30d9",
+      "sha256": "103bd23f012dceced36a6b1492e35cf2a0b8ebe7e3fdea84cbca5955b30a30d9",
+      "lines": 170,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualOneFixedOPresentation.exists_native_oneFixed_O_presentation"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualOneFixedOPresentation.terminal_singleton_end_shapes"
+          ]
+        },
+        "complete_nonimport_sha256": "6742ec56c95a132ba82d660e340422dc5650741de11490f707f78940e11141ee",
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualOneFixedOPresentation\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualOneFixedOPresentation.exists_native_oneFixed_O_presentation"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualOneFixedOPresentation.terminal_singleton_end_shapes"
+          ]
+        },
+        "complete_nonimport_sha256": "6742ec56c95a132ba82d660e340422dc5650741de11490f707f78940e11141ee",
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualOneFixedOPresentation\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2018ActualOneFixedOPresentation.lean",
+        "source_sha256": "103bd23f012dceced36a6b1492e35cf2a0b8ebe7e3fdea84cbca5955b30a30d9",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2018ActualOneFixedOPresentation.olean",
+          "tmp/C2018ActualOneFixedOPresentation.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.053,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c796-native-lifts-second/results.json",
+        "receipt_sha256": "0a38d224061ec420e11270c0b5fb6526dace2be757ff8a5d198f5244b9d2718d",
+        "log_path": "tmp/c796-native-lifts-second/C2018ActualOneFixedOPresentation.log"
+      }
+    },
+    {
+      "source": "tmp/C2019ActualTerminalPresentationLift.lean",
+      "target": "Boltzmann/Molecule/ActualTerminalPresentationLift.lean",
+      "source_sha256": "c6c51282900d0b6681f2c9b3beb015ae2288237bc3e8aee894cacb97b148b65b",
+      "sha256": "c6c51282900d0b6681f2c9b3beb015ae2288237bc3e8aee894cacb97b148b65b",
+      "lines": 176,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualTerminalPresentationLift.exists_terminal_presentation_lift"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualTerminalPresentationLift.presentation_eq_of_direct",
+            "Boltzmann.Molecule.ActualTerminalPresentationLift.component_target_source",
+            "Boltzmann.Molecule.ActualTerminalPresentationLift.originalFromWhole",
+            "Boltzmann.Molecule.ActualTerminalPresentationLift.exists_local_lift"
+          ]
+        },
+        "complete_nonimport_sha256": "d54c92070293bcd4272285f24d916e7506af1b03b3a4aac4a92a8552fb9a2a4d",
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualTerminalPresentationLift\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualTerminalPresentationLift.exists_terminal_presentation_lift"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualTerminalPresentationLift.presentation_eq_of_direct",
+            "Boltzmann.Molecule.ActualTerminalPresentationLift.component_target_source",
+            "Boltzmann.Molecule.ActualTerminalPresentationLift.originalFromWhole",
+            "Boltzmann.Molecule.ActualTerminalPresentationLift.exists_local_lift"
+          ]
+        },
+        "complete_nonimport_sha256": "d54c92070293bcd4272285f24d916e7506af1b03b3a4aac4a92a8552fb9a2a4d",
+        "context": [
+
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualTerminalPresentationLift\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2019ActualTerminalPresentationLift.lean",
+        "source_sha256": "c6c51282900d0b6681f2c9b3beb015ae2288237bc3e8aee894cacb97b148b65b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2019ActualTerminalPresentationLift.olean",
+          "tmp/C2019ActualTerminalPresentationLift.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.321,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c796-native-lifts-second/results.json",
+        "receipt_sha256": "0a38d224061ec420e11270c0b5fb6526dace2be757ff8a5d198f5244b9d2718d",
+        "log_path": "tmp/c796-native-lifts-second/C2019ActualTerminalPresentationLift.log"
+      }
+    },
+    {
+      "source": "tmp/C2020ActualAnchoredOAngularSource.lean",
+      "target": "Boltzmann/Molecule/ActualAnchoredOAngularSource.lean",
+      "source_sha256": "ac93f205bbeb233083c5f51db7836b5f683674ee956871e8003ea3e5a6ada7dd",
+      "sha256": "66c054566359963ec4817b3ad40dd9969070908c753406acae1f0115d3604b79",
+      "lines": 127,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualAnchoredOAngularSource.exists_lintegral_terminal_observation_eq_anchored_O_angular"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "5cb5a4046ecc1df3d4131154adfdcc04cdf19ab1d24175c6ba4f44e27ec60107",
+        "context": [
+          "variable {data : MoleculeData} {wf : data.WellFormed} {d : ℕ}\n  (tree : CutTree data wf)\n  (schedule : data.incidence.Definition73AtomLinearization)\n  (presentations : data.incidence.Definition73AtomBranchPresentationFamily)\n  (terminal : TerminalComponent tree)\n  (atom : (terminalData tree terminal).incidence.Atom)\n",
+          "local notation \"State\" => Definition73AllEdgeRealAssociatedVariables d data.incidence\n",
+          "local notation \"Pair\" => PhasePoint d × PhasePoint d\n",
+          "local notation \"original\" => terminalAtomSigmaEquiv tree (Sigma.mk terminal atom)\n",
+          "local notation \"index\" => schedule.indexOf original\n",
+          "local notation \"count\" => Fin.val index\n",
+          "local notation \"start\" => (count + 1)\n",
+          "local notation \"hstart\" => Nat.succ_le_of_lt (Fin.isLt index)\n",
+          "local notation \"remaining\" => (data.incidence.atomCount - start)\n",
+          "local notation \"Past\" => Definition73GrowingHistoryPrefix d data.incidence count\n",
+          "local notation \"Future\" => Definition73GrowingHistoryPrefix d data.incidence (start + remaining)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualAnchoredOAngularSource\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualAnchoredOAngularSource.exists_lintegral_terminal_observation_eq_anchored_O_angular"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "5cb5a4046ecc1df3d4131154adfdcc04cdf19ab1d24175c6ba4f44e27ec60107",
+        "context": [
+          "variable {data : MoleculeData} {wf : data.WellFormed} {d : ℕ}\n  (tree : CutTree data wf)\n  (schedule : data.incidence.Definition73AtomLinearization)\n  (presentations : data.incidence.Definition73AtomBranchPresentationFamily)\n  (terminal : TerminalComponent tree)\n  (atom : (terminalData tree terminal).incidence.Atom)\n",
+          "local notation \"State\" => Definition73AllEdgeRealAssociatedVariables d data.incidence\n",
+          "local notation \"Pair\" => PhasePoint d × PhasePoint d\n",
+          "local notation \"original\" => terminalAtomSigmaEquiv tree (Sigma.mk terminal atom)\n",
+          "local notation \"index\" => schedule.indexOf original\n",
+          "local notation \"count\" => Fin.val index\n",
+          "local notation \"start\" => (count + 1)\n",
+          "local notation \"hstart\" => Nat.succ_le_of_lt (Fin.isLt index)\n",
+          "local notation \"remaining\" => (data.incidence.atomCount - start)\n",
+          "local notation \"Past\" => Definition73GrowingHistoryPrefix d data.incidence count\n",
+          "local notation \"Future\" => Definition73GrowingHistoryPrefix d data.incidence (start + remaining)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualAnchoredOAngularSource\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2020ActualAnchoredOAngularSource.lean",
+        "source_sha256": "ac93f205bbeb233083c5f51db7836b5f683674ee956871e8003ea3e5a6ada7dd",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2020ActualAnchoredOAngularSource.olean",
+          "tmp/C2020ActualAnchoredOAngularSource.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.41,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c796-native-actual-third/results.json",
+        "receipt_sha256": "8b60764d8332f7652244fba32147320f8283d3b4b9f5a320bffe93a5c0c5832c",
+        "log_path": "tmp/c796-native-actual-third/C2020ActualAnchoredOAngularSource.log"
+      }
+    },
+    {
+      "source": "tmp/C2021ActualThreeNativeOConsumer.lean",
+      "target": "Boltzmann/Molecule/ActualThreeNativeOConsumer.lean",
+      "source_sha256": "4507d0ca694959e628426ec2e476d905a02a07b1b0f1fc46e39e8278242fdd16",
+      "sha256": "d4caee3e16d71c015f8d3f050d4602a65f7b12150347e9e752541b8c31704ef0",
+      "lines": 289,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualThreeNativeOConsumer.wholeSourceRest",
+            "Boltzmann.Molecule.ActualThreeNativeOConsumer.exists_originalSource_eq_native_oneFixed_O"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualThreeNativeOConsumer.measurable_wholeSourceRest",
+            "Boltzmann.Molecule.ActualThreeNativeOConsumer.angular_order"
+          ]
+        },
+        "complete_nonimport_sha256": "2787fdbdf87356bc8c8070c535e6239c57a7631097c9a495ebd97f6663199a99",
+        "context": [
+          "variable {data : MoleculeData} {wf : data.WellFormed} {d : ℕ}\n  (tree : CutTree data wf)\n  (schedule : data.incidence.Definition73AtomLinearization)\n  (terminal : TerminalComponent tree)\n",
+          "local notation \"State\" => Definition73AllEdgeRealAssociatedVariables d data.incidence\n",
+          "local notation \"N\" => MoleculeData.incidence (terminalData tree terminal)\n",
+          "local notation \"nativePath\" => MoleculeData.WellFormed.linePathWellFormed (terminalWellFormed tree terminal)\n",
+          "local notation \"nativeSchedule\" =>\n  RawIncidence.ParentAcyclic.definition73AtomLinearization\n    (MoleculeData.WellFormed.parentAcyclic (terminalWellFormed tree terminal))\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualThreeNativeOConsumer\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualThreeNativeOConsumer.wholeSourceRest",
+            "Boltzmann.Molecule.ActualThreeNativeOConsumer.exists_originalSource_eq_native_oneFixed_O"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualThreeNativeOConsumer.measurable_wholeSourceRest",
+            "Boltzmann.Molecule.ActualThreeNativeOConsumer.angular_order"
+          ]
+        },
+        "complete_nonimport_sha256": "2787fdbdf87356bc8c8070c535e6239c57a7631097c9a495ebd97f6663199a99",
+        "context": [
+          "variable {data : MoleculeData} {wf : data.WellFormed} {d : ℕ}\n  (tree : CutTree data wf)\n  (schedule : data.incidence.Definition73AtomLinearization)\n  (terminal : TerminalComponent tree)\n",
+          "local notation \"State\" => Definition73AllEdgeRealAssociatedVariables d data.incidence\n",
+          "local notation \"N\" => MoleculeData.incidence (terminalData tree terminal)\n",
+          "local notation \"nativePath\" => MoleculeData.WellFormed.linePathWellFormed (terminalWellFormed tree terminal)\n",
+          "local notation \"nativeSchedule\" =>\n  RawIncidence.ParentAcyclic.definition73AtomLinearization\n    (MoleculeData.WellFormed.parentAcyclic (terminalWellFormed tree terminal))\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualThreeNativeOConsumer\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2021ActualThreeNativeOConsumer.lean",
+        "source_sha256": "4507d0ca694959e628426ec2e476d905a02a07b1b0f1fc46e39e8278242fdd16",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2021ActualThreeNativeOConsumer.olean",
+          "tmp/C2021ActualThreeNativeOConsumer.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 18.188,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c796-native-consumers-zeta/results.json",
+        "receipt_sha256": "ca7da6d281aeeed379df5d6090fb33562e857fa4ad70dc985f070f951e8db544",
+        "log_path": "tmp/c796-native-consumers-zeta/C2021ActualThreeNativeOConsumer.log"
+      }
+    },
+    {
+      "source": "tmp/C2022ActualLiteralNativeOConsumer.lean",
+      "target": "Boltzmann/Molecule/ActualLiteralNativeOConsumer.lean",
+      "source_sha256": "56c43ce71e4a00ce3405760402183730c17bf3b4525a99c21f5c9b62b106e802",
+      "sha256": "4340ebe5179f35021f7f98fed74e4073c884014fb8771e1f3bf13a27636daa80",
+      "lines": 138,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLiteralNativeOConsumer.exists_fullRegularAssociatedLIntegral_literal_indicator_native_O"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "3a63a8d5062192c71f7c910c2824a2c1f910c112ce567013d8382915de75957a",
+        "context": [
+          "variable {data : MoleculeData} {wf : data.WellFormed} {d : ℕ}\n  (tree : CutTree data wf)\n  (schedule : data.incidence.Definition73AtomLinearization)\n  (presentations : data.incidence.Definition73AtomBranchPresentationFamily)\n  (terminal : TerminalComponent tree)\n",
+          "variable (hfull : data.IsFull) (lowest : 1 ≤ data.layers.bounds.ellLo)\n  (labels : NormalizedLineLabeling data.incidence) (tau : PositiveLayerWidth)\n  (fA : ApproximateOneParticleDensity d)\n  {epsilon : ℝ} (initialLinks : AdmissibleInitialLinkFactor (d := d) wf labels epsilon)\n  (event : Set (Definition73RealAssociatedVariables d data.incidence))\n",
+          "local notation \"State\" => Definition73AllEdgeRealAssociatedVariables d data.incidence\n",
+          "local notation \"N\" => MoleculeData.incidence (terminalData tree terminal)\n",
+          "local notation \"nativePath\" => MoleculeData.WellFormed.linePathWellFormed (terminalWellFormed tree terminal)\n",
+          "local notation \"nativeSchedule\" =>\n  RawIncidence.ParentAcyclic.definition73AtomLinearization\n    (MoleculeData.WellFormed.parentAcyclic (terminalWellFormed tree terminal))\n",
+          "local notation \"literalQ\" => definition73RealTimeZeroExtension\n  (definition73FullLiteralEquation78Input hfull lowest labels tau fA initialLinks)\n",
+          "local notation \"q\" => event.indicator (fun input => ENNReal.ofReal (literalQ input))\n",
+          "local notation \"sourceChart\" =>\n  definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv (d := d) hfull\n",
+          "local notation \"sourceQ\" => (fun source : State => q (MeasurableEquiv.symm sourceChart source))\n",
+          "local notation \"originalFactor\" =>\n  ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLiteralNativeOConsumer\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualLiteralNativeOConsumer.exists_fullRegularAssociatedLIntegral_literal_indicator_native_O"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "3a63a8d5062192c71f7c910c2824a2c1f910c112ce567013d8382915de75957a",
+        "context": [
+          "variable {data : MoleculeData} {wf : data.WellFormed} {d : ℕ}\n  (tree : CutTree data wf)\n  (schedule : data.incidence.Definition73AtomLinearization)\n  (presentations : data.incidence.Definition73AtomBranchPresentationFamily)\n  (terminal : TerminalComponent tree)\n",
+          "variable (hfull : data.IsFull) (lowest : 1 ≤ data.layers.bounds.ellLo)\n  (labels : NormalizedLineLabeling data.incidence) (tau : PositiveLayerWidth)\n  (fA : ApproximateOneParticleDensity d)\n  {epsilon : ℝ} (initialLinks : AdmissibleInitialLinkFactor (d := d) wf labels epsilon)\n  (event : Set (Definition73RealAssociatedVariables d data.incidence))\n",
+          "local notation \"State\" => Definition73AllEdgeRealAssociatedVariables d data.incidence\n",
+          "local notation \"N\" => MoleculeData.incidence (terminalData tree terminal)\n",
+          "local notation \"nativePath\" => MoleculeData.WellFormed.linePathWellFormed (terminalWellFormed tree terminal)\n",
+          "local notation \"nativeSchedule\" =>\n  RawIncidence.ParentAcyclic.definition73AtomLinearization\n    (MoleculeData.WellFormed.parentAcyclic (terminalWellFormed tree terminal))\n",
+          "local notation \"literalQ\" => definition73RealTimeZeroExtension\n  (definition73FullLiteralEquation78Input hfull lowest labels tau fA initialLinks)\n",
+          "local notation \"q\" => event.indicator (fun input => ENNReal.ofReal (literalQ input))\n",
+          "local notation \"sourceChart\" =>\n  definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv (d := d) hfull\n",
+          "local notation \"sourceQ\" => (fun source : State => q (MeasurableEquiv.symm sourceChart source))\n",
+          "local notation \"originalFactor\" =>\n  ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualLiteralNativeOConsumer\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2022ActualLiteralNativeOConsumer.lean",
+        "source_sha256": "56c43ce71e4a00ce3405760402183730c17bf3b4525a99c21f5c9b62b106e802",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2022ActualLiteralNativeOConsumer.olean",
+          "tmp/C2022ActualLiteralNativeOConsumer.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 17.311,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c796-literal-native-consumer-final/results.json",
+        "receipt_sha256": "5707eb789686505f81ba8343de43ec26c0da92dddfaf9fe20296d2780df30797",
+        "log_path": "tmp/c796-literal-native-consumer-final/C2022ActualLiteralNativeOConsumer.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.orientOutput",
+    "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.measurable_orientOutput",
+    "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.actualOJointRest",
+    "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.measurable_actualOJointRest",
+    "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.lintegral_actualRest_nativeBottom_O",
+    "Boltzmann.Molecule.ActualNativeOneFixedOInsertion.lintegral_actualRest_nativeTop_O",
+    "Boltzmann.Molecule.ActualOneFixedOPresentation.exists_native_oneFixed_O_presentation",
+    "Boltzmann.Molecule.ActualTerminalPresentationLift.exists_terminal_presentation_lift",
+    "Boltzmann.Molecule.ActualAnchoredOAngularSource.exists_lintegral_terminal_observation_eq_anchored_O_angular",
+    "Boltzmann.Molecule.ActualThreeNativeOConsumer.wholeSourceRest",
+    "Boltzmann.Molecule.ActualThreeNativeOConsumer.exists_originalSource_eq_native_oneFixed_O",
+    "Boltzmann.Molecule.ActualLiteralNativeOConsumer.exists_fullRegularAssociatedLIntegral_literal_indicator_native_O"
+  ]
+}

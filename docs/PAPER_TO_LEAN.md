@@ -1,5 +1,33 @@
 # Paper-to-Lean crosswalk
 
+## C796: actual literal input reaches its native one-fixed O operator
+
+`ActualLiteralNativeOConsumer.exists_fullRegularAssociatedLIntegral_literal_indicator_native_O`
+consumes the SAME original Q_M indicator in the actual bottom- or top-fixed
+native O operator. The whole-{3} terminal's specified nonowner copy supplies
+the unique fixed carrier and genuine fixed-first presentation; the original
+family is chosen before Q. Source matching, measurability and exact native
+output/time readback are proved, not caller-supplied certificates. Original
+E_M, epsilon^(d-1), E_native, labels, initial links and full signed-clock
+domain remain explicit. [Producers/premises/calls](ACTUAL_NATIVE_ONE_FIXED_O_C796.md).
+
+This closes the actual one-native-O insertion in the stated copy branch,
+not every normal {3} or simultaneous terminal composition. The coupled
+backward-prefix/full-suffix remainder cannot be treated as an independent
+native product. Next is the legal next-component extraction with earlier
+angular parameters retained, for (9.66). P8.14/P8.18/P6.2/Theorem1 remain
+partial; P3.25/P9.7/P6.1/P6.3 remain internal. Only Alexander/BFK external.
+Six current scratch sources passed strict checks.
+Production75860 REAPED actual0: build96.651s/all8 actual-path strict119.121s,
+sourcejobs2/threads2; ROOT receipt/hash/axiom QA PASS. Production tree
+e8856eea02635e139cad2557f36b405b41fe2daa; strict-result SHA
+67a36649a9710c9cbf95c9672202d37e1bce655b838598c68caa7c662625f5bf.
+Final unchanged verification and safe push remain pending at this snapshot.
+C794 is COMPLETE and ACTUALLY PUSHED 986deaeb830e959371350f15c57a01bf41b3868c:
+production43097 actual0/build107.673s/all8strict121.929s; unchangedfull52441
+actual0/112.598s; finalizer20754 actual0/safeFF/push/readback. Older pending
+C794 snapshots below are historical, not gates to repeat.
+
 ## C794: actual terminal O extraction reaches the literal input
 
 `ActualLiteralOAngularIntegral.fullRegularAssociatedLIntegral_literal_indicator_O_angular`

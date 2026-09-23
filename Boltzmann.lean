@@ -2569,6 +2569,7 @@ import Boltzmann.Molecule.ActualAlternatingForestPartition
 import Boltzmann.Molecule.ActualAncestorClockVolume
 import Boltzmann.Molecule.ActualAncestorProjectedClockBound
 import Boltzmann.Molecule.ActualAncestorWeightSummability
+import Boltzmann.Molecule.ActualAnchoredOAngularSource
 import Boltzmann.Molecule.ActualBothChildClassAllocation
 import Boltzmann.Molecule.ActualBothChildClassFamily
 import Boltzmann.Molecule.ActualBothChildConsumedUnion
@@ -2686,6 +2687,7 @@ import Boltzmann.Molecule.ActualLayerCycleReflection
 import Boltzmann.Molecule.ActualLayerFeedbackInputs
 import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
 import Boltzmann.Molecule.ActualLineSkeletonBondCount
+import Boltzmann.Molecule.ActualLiteralNativeOConsumer
 import Boltzmann.Molecule.ActualLiteralOAngularIntegral
 import Boltzmann.Molecule.ActualMaskCausalReadback
 import Boltzmann.Molecule.ActualMaskHistoryPacking
@@ -2704,6 +2706,7 @@ import Boltzmann.Molecule.ActualMixedOSimplePairChart
 import Boltzmann.Molecule.ActualMixedOTargetKernel
 import Boltzmann.Molecule.ActualMixedSingleComponentPresentation
 import Boltzmann.Molecule.ActualNativeComplementProfileLimit
+import Boltzmann.Molecule.ActualNativeOneFixedOInsertion
 import Boltzmann.Molecule.ActualNativePointwiseConsumed
 import Boltzmann.Molecule.ActualNativeTerminalProfileLimit
 import Boltzmann.Molecule.ActualNativeUnionProfileLimit
@@ -2736,6 +2739,7 @@ import Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing
 import Boltzmann.Molecule.ActualOneAtomMixedFixedNormalization
 import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
 import Boltzmann.Molecule.ActualOneAtomMixedOFixedSource
+import Boltzmann.Molecule.ActualOneFixedOPresentation
 import Boltzmann.Molecule.ActualOneFixedTopAngular
 import Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairBound
 import Boltzmann.Molecule.ActualOneFixedTopCrossVelocityBound
@@ -2823,6 +2827,7 @@ import Boltzmann.Molecule.ActualTerminalOrderedSource
 import Boltzmann.Molecule.ActualTerminalOriginalForms
 import Boltzmann.Molecule.ActualTerminalOwnCopyProduct
 import Boltzmann.Molecule.ActualTerminalOwnedChain
+import Boltzmann.Molecule.ActualTerminalPresentationLift
 import Boltzmann.Molecule.ActualTerminalPrintedFluxTransport
 import Boltzmann.Molecule.ActualTerminalProductProfile
 import Boltzmann.Molecule.ActualTerminalProfileSourceLimit
@@ -2842,6 +2847,7 @@ import Boltzmann.Molecule.ActualTerminalStepTransport
 import Boltzmann.Molecule.ActualTerminalUncutClass
 import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
 import Boltzmann.Molecule.ActualThreeComplementStrand
+import Boltzmann.Molecule.ActualThreeNativeOConsumer
 import Boltzmann.Molecule.ActualThreeNativePairing
 import Boltzmann.Molecule.ActualThreeOJointExtraction
 import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
