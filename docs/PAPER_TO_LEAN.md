@@ -1,5 +1,27 @@
 # Paper-to-Lean crosswalk
 
+## C803: actual finite prefix and OWN-normalized terminal common pairing
+
+One actual common presentation supplies every finite native prefix and
+the independently defined COMPLETE ordered terminal profile integral.
+Pointwise actual consumed equations, measure-preserving source grouping
+and exact OWN-terminal epsilon multiplication prove their equality.
+Canonical profiles then give finite positive-scale compact-test mass and
+ONE normalized original joint limit, using the SAME witnesses throughout.
+No source, L1, factorization, alignment or convergence premise is added.
+[Actual declarations, paper scope, consumers and residuals](ACTUAL_NATIVE_TERMINAL_PAIRING_C803.md).
+Production51735 REAPED actual0: build60.525s /
+all5 actual-path strict111.281s,
+3 sources plus umbrella and complete35761-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+6a00be3bd00131aa5815ed00bbb3045d39d590d2; strict-results SHA256
+704021e0645f3021a8c2a5a051ab94154e079615cf626e8863f1f3c8ff5fda48.
+Unchanged stable-index final verification and C803 commit/push remain pending.
+C802 is COMPLETE and ACTUALLY PUSHED at67e0aceb; its older pending entries
+are historical and no completed gate should be repeated. This is the
+common-profile distributional bridge, not an identification with every
+singular retained-fixed kernel or full P8.18/P6.2/Theorem 1 closure.
+
 ## C802: SAME actual whole source through the finite native polar execution
 
 `exists_actual_whole_source_eq_native_prefix` selects ONE actual common
