@@ -1,5 +1,30 @@
 # Paper-to-Lean crosswalk
 
+## C813: actual one-O-deletion source and restored clock block
+
+The independently reduced original source is now identified with the
+genuine deleted molecule's raw source, through exact complete zero
+expansion and both proved zero/unit-Dirac branches. The actual consumer
+replaces that reduced source inside the original selected-clock identity,
+restoring its historical radial-time/ONE-flux law and the SAME complete Q.
+[Declarations, original hypotheses, removed premises and consumers](ACTUAL_DELETION_REDUCED_SOURCE_C813.md).
+Production86101 REAPED actual0: build90.057s /
+all8 actual-path strict124.562s,
+6 sources plus umbrella and complete35882-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+fd35b5de8574a1bb47b5b1f9a4eb3243a0d7a29c; strict-results SHA256
+5c3932b8fb163f7e9e012c3b38885cbd874c82452607588483e9308befcd34e7.
+Unchanged stable-index final verification and C813 commit/push remain pending.
+C812 COMPLETE and ACTUALLY PUSHED 59216faf; unchanged full134.053s actual0,
+logd08930afa4cd0db7287b7715895878d5cffcd78d5a83d70c34e727a6e7272d1a.
+Arbitrary genuine source/target schedules and presentations, epsilon,
+every original edge/clock and fixed/empty bottom end are retained.
+Scalar-one bottom reindexing yields the genuine target joint source.
+No source-equality, alignment, mass, support or regularity oracle remains
+in this one-deletion application. No probability normalization, ordinary
+clock-volume replacement, native-word (9.77), full P8.18/P6.2 or Theorem1
+closure is claimed; physical acceptance and general composition remain.
+
 ## C812: actual singleton-O angular volume application
 
 The SAME C811 dyadic family now supplies its actual velocity-volume and

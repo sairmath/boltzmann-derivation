@@ -2957,7 +2957,11 @@ import Boltzmann.Molecule.ActualNoDownRegularCutParameters
 import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
 import Boltzmann.Molecule.ActualNormalizedParameterizedProfileLimit
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
+import Boltzmann.Molecule.ActualODeletionClockBlock
 import Boltzmann.Molecule.ActualODeletionPrefix
+import Boltzmann.Molecule.ActualODeletionReducedSource
+import Boltzmann.Molecule.ActualODeletionRetainedContact
+import Boltzmann.Molecule.ActualODeletionZeroExpansion
 import Boltzmann.Molecule.ActualOProfilePolarPairing
 import Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing
 import Boltzmann.Molecule.ActualOneAtomMixedFixedNormalization
@@ -5685,6 +5689,8 @@ import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
 import Boltzmann.Molecule.Recollision
 import Boltzmann.Molecule.RecollisionComponentBound
 import Boltzmann.Molecule.RecollisionMultigraph
+import Boltzmann.Molecule.ReducedPrefixDirac
+import Boltzmann.Molecule.ReducedPrefixZero
 import Boltzmann.Molecule.Remark513Normalization
 import Boltzmann.Molecule.Remark513NormalizedOrbit
 import Boltzmann.Molecule.Remark513OrbitAverage
