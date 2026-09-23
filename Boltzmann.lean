@@ -2800,6 +2800,7 @@ import Boltzmann.Molecule.ActualCollisionWordTransferIntegral
 import Boltzmann.Molecule.ActualCollisionWordUniformThirdLineNullity
 import Boltzmann.Molecule.ActualCommonPresentationResidual
 import Boltzmann.Molecule.ActualComplementCausalReadback
+import Boltzmann.Molecule.ActualComplementCopiedFixed
 import Boltzmann.Molecule.ActualComplementFamilySelection
 import Boltzmann.Molecule.ActualComplementHistoryCoordinates
 import Boltzmann.Molecule.ActualComplementPartnerReadback
@@ -2903,6 +2904,7 @@ import Boltzmann.Molecule.ActualFullKernelJointPairing
 import Boltzmann.Molecule.ActualFullKernelOutputReadback
 import Boltzmann.Molecule.ActualFullKernelProfileLimit
 import Boltzmann.Molecule.ActualFullKernelSignedTransport
+import Boltzmann.Molecule.ActualGeneralFreeFullness
 import Boltzmann.Molecule.ActualGlobalFreeFixedRoute
 import Boltzmann.Molecule.ActualGlobalFreeRouteReadback
 import Boltzmann.Molecule.ActualGroupedRootPrefix
@@ -2929,6 +2931,7 @@ import Boltzmann.Molecule.ActualLiteralComplementSource
 import Boltzmann.Molecule.ActualLiteralMixedTwoNative
 import Boltzmann.Molecule.ActualLiteralNativeOConsumer
 import Boltzmann.Molecule.ActualLiteralNormalThreeAngular
+import Boltzmann.Molecule.ActualLiteralNormalThreeNative
 import Boltzmann.Molecule.ActualLiteralOAngularIntegral
 import Boltzmann.Molecule.ActualMaskCausalReadback
 import Boltzmann.Molecule.ActualMaskHistoryPacking
@@ -2957,6 +2960,7 @@ import Boltzmann.Molecule.ActualMixedTwoSourceInsertion
 import Boltzmann.Molecule.ActualMixedTwoStateRecovery
 import Boltzmann.Molecule.ActualNativeBottomRootPair
 import Boltzmann.Molecule.ActualNativeComplementProfileLimit
+import Boltzmann.Molecule.ActualNativeFreeSpine
 import Boltzmann.Molecule.ActualNativeOContactFactor
 import Boltzmann.Molecule.ActualNativeOneFixedOInsertion
 import Boltzmann.Molecule.ActualNativePointwiseConsumed
@@ -2994,7 +2998,11 @@ import Boltzmann.Molecule.ActualNormalOJointStep
 import Boltzmann.Molecule.ActualNormalThreeAngularSource
 import Boltzmann.Molecule.ActualNormalThreeClockSource
 import Boltzmann.Molecule.ActualNormalThreeComplementSource
+import Boltzmann.Molecule.ActualNormalThreeFixedFamily
+import Boltzmann.Molecule.ActualNormalThreeFixedFirst
 import Boltzmann.Molecule.ActualNormalThreeIncomingPair
+import Boltzmann.Molecule.ActualNormalThreeNativeSource
+import Boltzmann.Molecule.ActualNormalThreeNativeState
 import Boltzmann.Molecule.ActualNormalThreeNormalization
 import Boltzmann.Molecule.ActualNormalizedParameterizedProfileLimit
 import Boltzmann.Molecule.ActualOCompositeWeakEvent

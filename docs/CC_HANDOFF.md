@@ -1,5 +1,29 @@
 # CC handoff: Boltzmann formalization
 
+## C821: actual normal-three native source and finite free-spine composition
+
+THIS full co-singleton normal-{3} O cut now supplies its actual fixed-first
+family and original lift before Q. The OWN free-source event supplies the
+copied fixed tuple and complete native state for all partner phases and
+restored signed clocks. The original source equals the actual free source
+followed by the independent retained-bottom/top kernel at that SAME tuple.
+Original Q_M 1_P consumes this law with both original E_A/E_B factors.
+Genuine free-child fullness then enables finite mixed-two/normal-three
+insertion on the existing CutTree's geometric free-spine range, preserving
+dependent boundaries and the COMPLETE original continuation at every node.
+[Actual declarations, removed premises and residuals](ACTUAL_NORMAL_THREE_NATIVE_C821.md).
+Production55103 REAPED actual0: build106.176s /
+all10 actual-path strict145.345s,
+8 sources plus umbrella and complete36162-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+b3bb4a84696ae9128d6effa667a6ab5780379913; strict-results SHA256
+1dc362b5290d1185fbd1c0436cc69d45d4bb2ec051280b03dfb8fe8ef8b9b9fb.
+Unchanged stable-index final verification and C821 commit/push remain pending.
+C820 COMPLETE and ACTUALLY PUSHED 1f09bf5a30f862de8e8f24e88c45b98f5f544749; unchanged full129.449s actual0, log0617cebd8cdf2881528db78c40cf4fccc25899ae5b6fbd473a90f2a2bed9fef7.
+This gives one-node literal insertion and finite admitted free-spine source
+composition, not arbitrary canonical coverage or target physical acceptance.
+Full P8.14/P8.18, P6.2 and Theorem1 remain open.
+
 ## C820: actual mixed-two native fixed-child insertion and original literal input
 
 THIS full co-singleton mixed-{2} O cut now supplies its actual fixed family
