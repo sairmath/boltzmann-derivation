@@ -1,5 +1,35 @@
 # Node closure queue and reviewer handoff
 
+## C791: native copied-boundary measure and actual retained-pair consumers
+
+Proof-closed local steps: actual copied-STAR positive measures equal their
+own fixed-boundary residual products, including original bonds now FREE;
+`ActualCutNativeVectorSource.lintegral_originalVectorOnly_actualNativeCopies`
+consumes this in the whole original vector-source formula with SAME Q and
+both untouched volumes. `ActualCreatedCopyTerminalPair.fixed_side_bond_terminal_pair`
+uses the proved arbitrary-tree retained-pair transport to identify the actual
+creation event and native terminal O pair, exact original label, strict earlier
+order and all-tuple fixed-phase readback. No new alignment/source premise.
+
+[Producers, original inputs, removed premises and calls](ACTUAL_NATIVE_COPY_ALIGNMENT_C791.md).
+P8.14/P8.18 remain partial: full non-owner STAR event coverage, canonical
+native contact factor assembly and complete legal-operation event transport
+are still needed before Section9/(9.52). The singleton-lowest-C printed-bottom
+correspondence is separate; raw TOP=BOTTOM is neither assumed nor claimed.
+No internal theorem becomes external because a worker owns it; only the
+agreed Alexander/BFK certificates remain external. No Theorem1 closure claim.
+
+14 exact-hash scratch sources passed strict trust0/warningAsError/autoImplicitfalse;
+14 modules2448L80public21private,25 intended paths,5247 imports33811 blueprint31659 audit.
+Import-only transport plus one recorded final blank removal preserves all proof bytes.
+Production session42624 completed actual0: build131.817s/all16 actual-path
+strict checks282.156s; ROOT receipt QA PASS, all31659 audit names use only
+standard axioms. Unchanged final verification and C791 commit/push remain
+pending in this pre-final snapshot. C790 is COMPLETE and actually pushed
+bec25586bf27ecd3ff18930d61ad654417b972da: production83665 actual0,
+unchanged full2842 actual0/114.313s, finalizer23184 safeFF/push/exact readback.
+Older C790 pending snapshots below are historical, not gates to repeat.
+
 ## C790: whole-tree literal joint realization and actual deletion application
 
 The actual complete CutTree now reaches the literal Q_M 1_P consumer:

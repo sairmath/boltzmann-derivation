@@ -2608,9 +2608,18 @@ import Boltzmann.Molecule.ActualCompositeWeakEvent
 import Boltzmann.Molecule.ActualConsumedResidualSlice
 import Boltzmann.Molecule.ActualContactClockBoundary
 import Boltzmann.Molecule.ActualContactRelativeVelocityBoundary
+import Boltzmann.Molecule.ActualCreatedClassSplit
+import Boltzmann.Molecule.ActualCreatedCopyTerminalPair
 import Boltzmann.Molecule.ActualCreatedFreeFixedRoute
+import Boltzmann.Molecule.ActualCutClassReflection
+import Boltzmann.Molecule.ActualCutCopyStarCoverage
+import Boltzmann.Molecule.ActualCutCreatedSimplePair
 import Boltzmann.Molecule.ActualCutFreeRouteReadback
+import Boltzmann.Molecule.ActualCutNativeCopyFactor
+import Boltzmann.Molecule.ActualCutNativeVectorSource
 import Boltzmann.Molecule.ActualCutTreeRegularContact
+import Boltzmann.Molecule.ActualDeepCopiedClassRoot
+import Boltzmann.Molecule.ActualDeepCopiedStarFiber
 import Boltzmann.Molecule.ActualDeletionClockRecombination
 import Boltzmann.Molecule.ActualDeletionSplitTerminalConsumer
 import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
@@ -2756,6 +2765,7 @@ import Boltzmann.Molecule.ActualRegularLocalEnergy
 import Boltzmann.Molecule.ActualResidualSliceApproximation
 import Boltzmann.Molecule.ActualResidualSliceJointLimit
 import Boltzmann.Molecule.ActualResidualSliceJointMeasurability
+import Boltzmann.Molecule.ActualRetainedSimplePair
 import Boltzmann.Molecule.ActualRootClockDomain
 import Boltzmann.Molecule.ActualRootClockFubini
 import Boltzmann.Molecule.ActualRootClockVolume
@@ -2785,6 +2795,7 @@ import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
 import Boltzmann.Molecule.ActualTerminalAtomBudget
 import Boltzmann.Molecule.ActualTerminalAtomPartition
 import Boltzmann.Molecule.ActualTerminalClassFamily
+import Boltzmann.Molecule.ActualTerminalClassReflection
 import Boltzmann.Molecule.ActualTerminalClassStarSource
 import Boltzmann.Molecule.ActualTerminalConsumedMask
 import Boltzmann.Molecule.ActualTerminalCutClass
@@ -2798,6 +2809,7 @@ import Boltzmann.Molecule.ActualTerminalNormalization
 import Boltzmann.Molecule.ActualTerminalNormalizedProfile
 import Boltzmann.Molecule.ActualTerminalOrderedJointPairing
 import Boltzmann.Molecule.ActualTerminalOrderedSource
+import Boltzmann.Molecule.ActualTerminalOriginalForms
 import Boltzmann.Molecule.ActualTerminalOwnedChain
 import Boltzmann.Molecule.ActualTerminalPrintedFluxTransport
 import Boltzmann.Molecule.ActualTerminalProductProfile
@@ -2807,11 +2819,13 @@ import Boltzmann.Molecule.ActualTerminalResidualRows
 import Boltzmann.Molecule.ActualTerminalResidualSliceLimit
 import Boltzmann.Molecule.ActualTerminalResidualTransport
 import Boltzmann.Molecule.ActualTerminalRetainedCoordinates
+import Boltzmann.Molecule.ActualTerminalRetainedSimplePair
 import Boltzmann.Molecule.ActualTerminalRetainedTransport
 import Boltzmann.Molecule.ActualTerminalRootGrouping
 import Boltzmann.Molecule.ActualTerminalScheduleCoordinates
 import Boltzmann.Molecule.ActualTerminalSourceFactors
 import Boltzmann.Molecule.ActualTerminalSourceRecovery
+import Boltzmann.Molecule.ActualTerminalStarBlocks
 import Boltzmann.Molecule.ActualTerminalStepTransport
 import Boltzmann.Molecule.ActualTerminalUncutClass
 import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
