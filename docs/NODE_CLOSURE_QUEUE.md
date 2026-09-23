@@ -1,5 +1,24 @@
 # Node closure queue and reviewer handoff
 
+## C814: actual P12.10 counts and marked-cut (12.21)
+
+File-scoped integration of nine reviewed worker sources supplies all four
+numerical (12.13) clauses for the SAME complete actual UP run, and constructs
+the real marked free-cut hypotheses and (12.21) application internally.
+[Actual declarations, residual original inputs and downstream use](ACTUAL_P1210_MARKED_CUT_C814.md).
+Production33707 REAPED actual0: build119.559s /
+all11 actual-path strict144.929s,
+9 sources plus umbrella and complete36003-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+4ef4ad1f8b7fdebd63d5cca7c0113141804a591f; strict-results SHA256
+8346b95f056b0c29caf0e9559d08b735c3832e4aae29b52b12e9b94bf7c3c627.
+Unchanged stable-index final verification and C814 commit/push remain pending.
+C813 is COMPLETE and ACTUALLY PUSHED at 52075b6e518251708d94b15ddc3063d20b9ebe5a.
+The target count, forest, NoTwo, target fullness and supplied-run oracles are
+removed. Original source WellFormed/IsFull/NoTwo, actual refinement and its
+WellFormed certificate, layer monotonicity, thin split/order and original-X
+cyclicity remain. Full P12.11/P9.7/P12.18 and Theorem1 are NOT claimed closed.
+
 ## C813: actual one-O-deletion source and restored clock block
 
 The independently reduced original source is now identified with the
@@ -1103,11 +1122,13 @@ general Delta theory or rough-indicator approximation limit is required.
 Read-only synchronization at committed C788 `99a33939` found the following
 concrete boundaries. No current worker activity or unmerged delivery is
 inferred from a historical ownership record.
+The P12.10 portion below is updated by C814; the other cells retain the
+historical audit's scope and must be read with newer milestone entries.
 
 | Route | Verified delivery | Remaining producer / exact consumer boundary |
 |---|---|---|
 | P3.25 | C589 `b231acb7`; 4/4 frozen source hashes match; actual strict and full exits zero. | `Proposition325Existence.toExactRootFiber` transports an already supplied existence proof. The actual initial-law/flow formula-data constructor was not found in the inspected main route. |
-| P12.10 / P12.18 -> P9.7 | C585 `5c5d2213`; 60/60 frozen source hashes match; actual strict and full exits zero. | Local turning/cycle proofs exist; global assignment/count remains a caller input. `q1217_residual_complete_cutting` still explicitly requires `proposition1217Prop1218Obligation`. No producer of that internal obligation was found. |
+| P12.10 / P12.18 -> P9.7 | Historical C585 `5c5d2213`; 60/60 frozen source hashes match; actual strict and full exits zero. C814 adds [actual count and marked-cut producers](ACTUAL_P1210_MARKED_CUT_C814.md), with production strict checks passed. | C814 proves the actual global cyclic-component assignment, all four numerical (12.13) clauses and marked-cut (12.21), removing the old target count/forest/NoTwo/run inputs. Original source hypotheses remain. Separately, `q1217_residual_complete_cutting` still explicitly requires `proposition1217Prop1218Obligation`; that internal P12.18 producer and full P9.7 assembly remain open. |
 | Section14 -> P6.1 | Existing exact targets and downstream transports verified by source inspection, not a new Section14 delivery. | `CommonProposition61Bounds` remains an input field for actual recursive `fA`. A complete Section14 producer/receipt was not found in this bounded audit; this does not mark every analytic helper absent. |
 | P15.10 / P15.1 -> P6.3 | C527 `a7b9ccf3`; 105/105 frozen source hashes match; actual strict and full exits zero. | Actual Option1 counts and scoped Option2 execution are proved, but physical Y1 quantitative goodness, nonfull final P15.1 and the actual `CommonProposition63Bounds` producer remain unverified/open in the inspected route. |
 
@@ -1165,7 +1186,7 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 | P9.9 | partial | C772 `M.FixedClockVectorExecution.forwardVectorKernel_eq_deterministic` proves the literal finite vector law; `M.ActualVectorJointCutReadback.ae_vectorJointSource_overlapCopies` and `ae_vectorJointSource_terminal_phase_eq_decoded_origin` derive OWN-source copies and SAME actual cut readback without regular contact. [Premises/calls](FINITE_VECTOR_SOURCE_C772.md). C771 `M.ActualOverlapVelocityImage.exists_overlap_selected_velocity_image` supplies ONE contraction/Y and actual F inclusion on the copy locus plus printed selected (9.109), reusing C769/C770 energy/cover and all empty edges. | [x] Finite VECTOR-only source-copy producer. [ ] Relate that exact source, weights/domains and fixed-end convention to the intended operator application; no arbitrary fixed-top disintegration follows. Complete legal deletion/splitting and actual Q_M application remain. Selected (9.109) is an original hypothesis, not proof debt. ROOT Section9. |
 | P10.4 | partial | `M.AssociatedTopologicalReduction.noTwoOvSegments_of_regularContact` in [PhysicalNoTwoRegular](../Boltzmann/Molecule/Section10/PhysicalNoTwoRegular.lean); `M.MoleculeData.WellFormed.definition73FullRegularAssociatedMeasure_restrict_eq_zero_of_not_noTwoOvSegments` and its scheduled-joint version in [PhysicalNoTwoMeasure](../Boltzmann/Molecule/Section10/PhysicalNoTwoMeasure.lean). | [ ] Audit all nine clauses and source-family applications. Physical regular-source NoTwo and null exclusions are genuine proved results, not wholly absent geometry. Section 10 worker / integration. |
 | P11.24 | needs-audit | `M.RawIncidence.Definition1123LayerSelection.p1124_conclusion` in [Proposition1124](../Boltzmann/Molecule/Cutting/Proposition1124.lean) proves the displayed conclusion with forest, attachment, ascent, first-exit and quantitative inputs. | [ ] Resolve model-to-paper hypotheses and goodness correspondence; neither a conditional assembled theorem nor a finite-model diagnostic closes/refutes the printed original endpoint. Section 11 worker / integration. |
-| P12.10 | partial | `M.RawIncidence.p1210_exists_thirtyThreeA_of_turning_step_on`, `p1210_exists_thirtyThreeA_of_ovCycle_on`, and `p1210_conclusion` in [Proposition1210](../Boltzmann/Molecule/Cutting/Proposition1210.lean). | [ ] Derive global `#33A >= #cyclic-components/4` and required component accounting. `p1210_conclusion` explicitly lacks that clause and retains `hfours`; selected turning-step results remain proved. Sections 12–13 worker. |
+| P12.10 | actual (12.13) counts proved | `M.RawIncidence.p1210_actual_cyclicComponentNumber_div_four_le_thirtyThreeA_real` in [ActualComponentAssignment](../Boltzmann/Molecule/Cutting/Proposition1210ActualComponentAssignment.lean) and `p1210_actual_complete_run_first_three` in [ActualFourCount](../Boltzmann/Molecule/Cutting/Proposition1210ActualFourCount.lean). [C814 exact scope and consumer](ACTUAL_P1210_MARKED_CUT_C814.md). | [x] Global quarter-count and all four numerical (12.13) clauses are proved for the SAME complete actual UP run from original `p1210Hypotheses`; old `hfours` is internally discharged. Actual marked-cut (12.21) consumes these counts. Outside-Y cuts, total counts and legal-sequence/gain applications for full P12.11/P9.7 remain separate; P12.18 `hobl` is unchanged. Sections 12–13 worker / reviewed integration. |
 | P12.18 | open-internal | `M.RawIncidence.q1217_residual_complete_cutting` in [Prop1217Proof](../Boltzmann/Molecule/Cutting/Prop1217Proof.lean) proves the complete residual cutting consequence, but takes `hobl : proposition1217Prop1218Obligation`. | [ ] Produce that internal obligation from Section 13 and check all original conclusions. The inspected consumer explicitly does not prove P12.18; do not promote the parent because the obligation is registered. Sections 12–13 worker, not a permitted external certificate. |
 | P15.10 | partial | `M.MoleculeData.section15MaintrOptionOne_up_counts_of_noTwo`, `section15MaintrOptionOne_down_counts_of_noTwo` in [Section15MaintrOptionOne](../Boltzmann/Molecule/Cutting/Section15MaintrOptionOne.lean); `section15MaintrUpOptionTwoExecution_atomCount` in [Section15MaintrUpExecution](../Boltzmann/Molecule/Cutting/Section15MaintrUpExecution.lean). | [ ] Complete quantitative Option-2 and original Y1 goodness scope; retain completed actual execution/Option-1 counts. Section 15 worker; [worker ledger](../docs/WORKER_SECTION15_STATUS.md) separates these claims. |
 | P15.1 | partial | `M.RawIncidence.section15_exists_initial_tree_and_growth_chain` in [Section15GrowthChain](../Boltzmann/Molecule/Section15GrowthChain.lean), actual initial/growth cuts, and complete TRANS local macros. | [ ] Assemble full operation/splitting sequence, subcase bound and original good/bad gain, including nonfull inputs. Do not assume fullness in the final paper target or mistake graph-growth length for subcase count. Section 15 worker. |

@@ -3328,7 +3328,16 @@ import Boltzmann.Molecule.Cutting.Prop129Transfer
 import Boltzmann.Molecule.Cutting.Proposition104
 import Boltzmann.Molecule.Cutting.Proposition1124
 import Boltzmann.Molecule.Cutting.Proposition1210
+import Boltzmann.Molecule.Cutting.Proposition1210ActualComponentAssignment
+import Boltzmann.Molecule.Cutting.Proposition1210ActualFourCount
+import Boltzmann.Molecule.Cutting.Proposition1210CycleRealization
+import Boltzmann.Molecule.Cutting.Proposition1210MarkedCutMultigraph
+import Boltzmann.Molecule.Cutting.Proposition1210MarkedCutNoTwo
+import Boltzmann.Molecule.Cutting.Proposition1210MarkedSubset
+import Boltzmann.Molecule.Cutting.Proposition1210MarkedUnionRealization
+import Boltzmann.Molecule.Cutting.Proposition1210PhaseForest
 import Boltzmann.Molecule.Cutting.Proposition1211
+import Boltzmann.Molecule.Cutting.Proposition1211ActualMarkedCutBounds
 import Boltzmann.Molecule.Cutting.Proposition122
 import Boltzmann.Molecule.Cutting.Proposition122Down
 import Boltzmann.Molecule.Cutting.Proposition125

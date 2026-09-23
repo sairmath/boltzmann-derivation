@@ -1,5 +1,24 @@
 # Progress log
 
+## C814: actual P12.10 counts and marked-cut (12.21)
+
+File-scoped integration of nine reviewed worker sources supplies all four
+numerical (12.13) clauses for the SAME complete actual UP run, and constructs
+the real marked free-cut hypotheses and (12.21) application internally.
+[Actual declarations, residual original inputs and downstream use](ACTUAL_P1210_MARKED_CUT_C814.md).
+Production33707 REAPED actual0: build119.559s /
+all11 actual-path strict144.929s,
+9 sources plus umbrella and complete36003-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+4ef4ad1f8b7fdebd63d5cca7c0113141804a591f; strict-results SHA256
+8346b95f056b0c29caf0e9559d08b735c3832e4aae29b52b12e9b94bf7c3c627.
+Unchanged stable-index final verification and C814 commit/push remain pending.
+C813 is COMPLETE and ACTUALLY PUSHED at 52075b6e518251708d94b15ddc3063d20b9ebe5a.
+The target count, forest, NoTwo, target fullness and supplied-run oracles are
+removed. Original source WellFormed/IsFull/NoTwo, actual refinement and its
+WellFormed certificate, layer monotonicity, thin split/order and original-X
+cyclicity remain. Full P12.11/P9.7/P12.18 and Theorem1 are NOT claimed closed.
+
 ## C813: actual one-O-deletion source and restored clock block
 
 The independently reduced original source is now identified with the
