@@ -1,5 +1,30 @@
 # Node closure queue and reviewer handoff
 
+## C807: actual original-source Gaussian and projected angular clock
+
+The actual singleton O angular consumer now restricts BOTH velocity and
+time to its proved Y image and the literal projection of original (7.5).
+Its same once-chosen geometry precedes Q; actual source contact and the
+original time-domain witness discharge both helper support premises.
+The scalar-one clock correspondence preserves the SAME P9.8 projected
+volume. Separately the existing full real-scale P9.8 prefactor is applied
+to its actual joint source, deriving (9.83) energy/O-copy internally while
+keeping one uniform B and every omitted-clock bound.
+[Actual declarations, inputs, removed premises and consumers](ACTUAL_SOURCE_PROJECTED_ANGULAR_C807.md).
+Production50831 REAPED actual0: build83.604s /
+all6 actual-path strict113.361s,
+4 sources plus umbrella and complete35847-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+5e4708ad37f614ffd3da181943d8e7c2bc935301; strict-results SHA256
+95893bef8637e37e96057e27bacd529fff27f55785f52672b2d22db4d2fc95b1.
+Unchanged stable-index final verification and C807 commit/push remain pending.
+C806 COMPLETE and ACTUALLY PUSHED0724de4f; full128.585s actual0,
+log2748e3a53aa1af12198e937112443be01777f8b6f06a7157988e16b9c2f25ceb.
+Do not repeat completed gates from historical pending prose. The new
+source-AE product bound does NOT insert a second flux or deweight the
+angular source. Complete remaining-operator pairing, mixed-C/multi-angle
+(9.74), P8.18/P6.2/Theorem1 remain open.
+
 ## C806: actual O-source velocity image and singleton angular application
 
 The existing P9.9 Y producer now applies to the OWN original scheduled
