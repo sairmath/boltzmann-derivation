@@ -1,5 +1,28 @@
 # Progress log
 
+## C800: actual complementary-row integral and native elimination
+
+The actual whole-{3} nonowner-copy geometry now decides whether its SAME
+original O row is consumed or has a genuine independent residual coordinate.
+Its scalar-one original ROOT chart feeds an exact positive-profile integral
+equality with the full original clock domain and SAME Q. Zeroing this actual
+residual preserves every earlier complete terminal state and realizes the
+current native O output/update, without a new alignment premise.
+[Actual declarations, paper correspondence, calls and residuals](ACTUAL_COMPLEMENT_NATIVE_ELIMINATION_C800.md).
+Production85740 REAPED actual0: build110.127s/all11 actual-path strict157.484s
+(nine sources, umbrella and global audit), threads2/sourcejobs2. ROOT receipt
+QA PASS; production source tree 235a4476a25fb9a622599519012b50505082a5f9;
+strict-results SHA256 f1a09ed299ff17e9fa52dcf9fd0c57471daba501feba02a3e01a9b91d3df11a5.
+Final unchanged stable-index verification and safe push are pending at this snapshot.
+This removes the one-step residual-source and earlier-state alignment
+obligations, not the simultaneous native contact-measure composition.
+The next actual consumer must use one joint finite residual chart and the
+same original tree mask; an extraction mask is not a new geometric mask.
+Full P8.18, P6.2 and Theorem 1 remain internal and unclosed.
+C799 is COMPLETE and ACTUALLY PUSHED at ffa668b4: production build75.036s /
+twelve strict checks152.21s; final unchanged verify119.684s; ordinary push
+and exact readback succeeded. Its earlier pending snapshots are historical.
+
 ## C799: faithful P6.1 remainder and actual initial-layer consumer
 
 C798 is COMPLETE and ACTUALLY PUSHED at 4c5b5d1d; its earlier pending
