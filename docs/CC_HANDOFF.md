@@ -1,5 +1,26 @@
 # CC handoff: Boltzmann formalization
 
+## C815: actual original-event restoration through a deletion prefix
+
+The existing certified finite O-deletion prefix now restores the SAME full
+original Q, including every deleted signed clock, before an actual target
+splitting and each branch's mixed-C/O positive terminal-distribution pairing.
+[Exact declarations, eliminated event-descent premise and residuals](ACTUAL_ORIGINAL_EVENT_RESTORATION_C815.md).
+Production4260 REAPED actual0: build55.69s /
+all4 actual-path strict92.47s,
+2 sources plus umbrella and complete36007-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+09fbdaac7bcf544d1e5a7003dc684e9c97a1752f; strict-results SHA256
+45ddb4559087ac28776e14734357cdc0f3209183652fa4349cadbe4ceaf3619e.
+Unchanged stable-index final verification and C815 commit/push remain pending.
+C813 COMPLETE and ACTUALLY PUSHED 52075b6e518251708d94b15ddc3063d20b9ebe5a; unchanged full135.355s actual0, logccfc6203348d137659ed31af31f686a413ed2b776c333df9f35ab91b8d993378.
+C814 COMPLETE and ACTUALLY PUSHED 89a3caaefcf7b7c3c5955bc3e4652adeb44a2939; unchanged full132.035s actual0, logd4fd614bf90d6217997e579089dfee686e7b9fe7a1f6c3aa1f8e702414f24b4d.
+C814 supplies all four numerical (12.13) clauses and actual marked-cut
+(12.21) on the same complete run, without claiming its parent nodes closed.
+Here the restored observable is NOT target literal Q_M or a canonical
+native-kernel word. Physical acceptance, (9.77), full P8.18/P6.2 and Theorem1
+remain internal; no future mass normalization or event descent is assumed.
+
 ## C814: actual P12.10 counts and marked-cut (12.21)
 
 File-scoped integration of nine reviewed worker sources supplies all four
