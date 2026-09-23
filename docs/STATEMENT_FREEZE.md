@@ -1,5 +1,38 @@
 # Statement review and freeze ledger
 
+## C792: actual partial-deletion consumer and literal terminal copy coordinates
+
+The actual application now permits ANY finite certified O-deletion prefix
+before measurable target splitting and a branch-dependent mixed C/O CutTree.
+`ODeletionPrefix.literalRegularAssociatedLIntegral_le_sum_terminalDistribution`
+constructs and consumes the genuine literal (7.8) target input: labels,
+initial links, lowest layer and fullness are derived through the surgeries.
+It removes the previous one-deletion restriction, without requiring an all-C
+target, supplied per-step inequalities, source alignment or L1. Splitting
+here is after the prefix; deleted-clock source events are not erased.
+
+The independent terminal copy product now lives on its literal terminal STAR
+subset and is proved to be the image of the actual original copy measure.
+The necessary free-child same-class and inherited-FREE fixed-side pair
+cases are proved, including newly FREE boundaries. These geometry steps
+are not yet the whole native contact/operator identity.
+
+[Actual producers, original hypotheses, residuals and calls](ACTUAL_TERMINAL_COPY_COORDINATES_C792.md).
+P8.18 remains partial until the actual native terminal factors and full
+algorithmic subcases are connected to (9.52)/(9.64). No P6.2 or Theorem1
+closure is claimed. P3.25/P9.7/P6.1/P6.3 are internal obligations despite
+worker ownership; only agreed Alexander/BFK certificates are external.
+
+Eight exact current scratch sources passed the required strict flags;
+8 modules1662L26public23private,19 intended paths,5255 imports33837 blueprint31685 audit.
+All proofs/statements/context are preserved by exact import-only promotion.
+Production47511 ACTUAL EXIT0: build86.040s and all10 actual-path strict
+checks192.634s; ROOT and independent receipt/hash/axiom QA PASS. Unchanged final verification,
+independent final QA and C792 push remain pending. C791 is COMPLETE and ACTUALLY PUSHED
+7fd95a0fc983a706646501c931fdccd11bc8c132: production42624 actual0,
+unchanged full10700 actual0/111.675s, finalizer27594 safeFF/push/readback actual0.
+Older pending C791 entries below are historical, not gates to repeat.
+
 ## C791: native copied-boundary measure and actual retained-pair consumers
 
 Proof-closed local steps: actual copied-STAR positive measures equal their

@@ -1,0 +1,750 @@
+{
+  "base": "7fd95a0fc983a706646501c931fdccd11bc8c132",
+  "branch": "proof/actual-terminal-copy-coordinates-c792",
+  "transform": "Exact import-only whole-byte inverse. All statements, proofs and contexts unchanged; both contracts frozen and exact inverse proved.",
+  "inventory": {
+    "modules": 8,
+    "lines": 1662,
+    "publics": 26,
+    "privates": 23,
+    "intended_paths": 19,
+    "strict_checks": 10,
+    "imports": 5255,
+    "blueprint": 33837,
+    "audit": 31685
+  },
+  "sources": [
+    {
+      "source": "tmp/C2000ActualUntouchedClassSide.lean",
+      "target": "Boltzmann/Molecule/ActualUntouchedClassSide.lean",
+      "source_sha256": "10810b6691436c3f7b51fcfc948fdc1df0aeb31e78c3c81313e8f35450c5db65",
+      "sha256": "10810b6691436c3f7b51fcfc948fdc1df0aeb31e78c3c81313e8f35450c5db65",
+      "lines": 202,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualUntouchedClassSide.unaffected_bond_class_output"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualUntouchedClassSide.bond_class",
+            "Boltzmann.Molecule.ActualUntouchedClassSide.untouchedBond",
+            "Boltzmann.Molecule.ActualUntouchedClassSide.namedBond",
+            "Boltzmann.Molecule.ActualUntouchedClassSide.namedBond_port",
+            "Boltzmann.Molecule.ActualUntouchedClassSide.namedBond_same"
+          ]
+        },
+        "complete_nonimport_sha256": "70090629bff091690a38bd1c753ae494289068b2df72f8fe01be7562a7a87d2b",
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wf.linePathWellFormed\n",
+          "local notation \"ha\" => wf.parentAcyclic\n",
+          "local notation \"Whole\" => MoleculeData.incidence (generalCutData data wf selection)\n",
+          "local notation \"Out\" side => MoleculeData.incidence (generalCutOutputData data wf selection side)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualUntouchedClassSide\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualUntouchedClassSide.unaffected_bond_class_output"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualUntouchedClassSide.bond_class",
+            "Boltzmann.Molecule.ActualUntouchedClassSide.untouchedBond",
+            "Boltzmann.Molecule.ActualUntouchedClassSide.namedBond",
+            "Boltzmann.Molecule.ActualUntouchedClassSide.namedBond_port",
+            "Boltzmann.Molecule.ActualUntouchedClassSide.namedBond_same"
+          ]
+        },
+        "complete_nonimport_sha256": "70090629bff091690a38bd1c753ae494289068b2df72f8fe01be7562a7a87d2b",
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wf.linePathWellFormed\n",
+          "local notation \"ha\" => wf.parentAcyclic\n",
+          "local notation \"Whole\" => MoleculeData.incidence (generalCutData data wf selection)\n",
+          "local notation \"Out\" side => MoleculeData.incidence (generalCutOutputData data wf selection side)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualUntouchedClassSide\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2000ActualUntouchedClassSide.lean",
+        "source_sha256": "10810b6691436c3f7b51fcfc948fdc1df0aeb31e78c3c81313e8f35450c5db65",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2000ActualUntouchedClassSide.olean",
+          "tmp/C2000ActualUntouchedClassSide.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.645,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c792-actual-native-star-incidence/results.json",
+        "receipt_sha256": "f6c45515ab71fc3da70e6fb0f28703c77fe84338fd9223d58ff2392c60128323",
+        "log_path": "tmp/c792-actual-native-star-incidence/C2000ActualUntouchedClassSide.log"
+      }
+    },
+    {
+      "source": "tmp/C2001ActualTerminalOwnCopyProduct.lean",
+      "target": "Boltzmann/Molecule/ActualTerminalOwnCopyProduct.lean",
+      "source_sha256": "f49d67f70f8d0aa1b3b5f1aa333c559a8515099f43db2ff48b02bb9f52546a65",
+      "sha256": "f49d67f70f8d0aa1b3b5f1aa333c559a8515099f43db2ff48b02bb9f52546a65",
+      "lines": 137,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.ownCopy",
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.ownEvent",
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.ownFixedLocation",
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.terminalOwnCopyProduct",
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.actualFixedCopyFiber_eq_terminalOwnCopyProduct",
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.lintegral_actualCopy_terminalOwnCopyProduct"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "c597432723f805592b7fa51131f400e39b87f743aa0aec503e690f7fb6779ede",
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n  (freeTree : CutTree (generalCutOutputData data wf selection true)\n    (generalCutOutputData_wellFormed data wf selection true))\n  (fixedTree : CutTree (generalCutOutputData data wf selection false)\n    (generalCutOutputData_wellFormed data wf selection false))\n  (edgeClass : AffectedOriginalClass wf.linePathWellFormed selection)\n",
+          "local notation \"tree\" => CutTree.cut selection freeTree fixedTree\n",
+          "local notation \"B\" => BondOnSide data wf selection false edgeClass\n",
+          "variable (d : ℕ)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualTerminalOwnCopyProduct\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.ownCopy",
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.ownEvent",
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.ownFixedLocation",
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.terminalOwnCopyProduct",
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.actualFixedCopyFiber_eq_terminalOwnCopyProduct",
+            "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.lintegral_actualCopy_terminalOwnCopyProduct"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "c597432723f805592b7fa51131f400e39b87f743aa0aec503e690f7fb6779ede",
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n  (freeTree : CutTree (generalCutOutputData data wf selection true)\n    (generalCutOutputData_wellFormed data wf selection true))\n  (fixedTree : CutTree (generalCutOutputData data wf selection false)\n    (generalCutOutputData_wellFormed data wf selection false))\n  (edgeClass : AffectedOriginalClass wf.linePathWellFormed selection)\n",
+          "local notation \"tree\" => CutTree.cut selection freeTree fixedTree\n",
+          "local notation \"B\" => BondOnSide data wf selection false edgeClass\n",
+          "variable (d : ℕ)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualTerminalOwnCopyProduct\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2001ActualTerminalOwnCopyProduct.lean",
+        "source_sha256": "f49d67f70f8d0aa1b3b5f1aa333c559a8515099f43db2ff48b02bb9f52546a65",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2001ActualTerminalOwnCopyProduct.olean",
+          "tmp/C2001ActualTerminalOwnCopyProduct.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.015,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c792-actual-native-star-incidence/results.json",
+        "receipt_sha256": "f6c45515ab71fc3da70e6fb0f28703c77fe84338fd9223d58ff2392c60128323",
+        "log_path": "tmp/c792-actual-native-star-incidence/C2001ActualTerminalOwnCopyProduct.log"
+      }
+    },
+    {
+      "source": "tmp/C2002ActualTerminalCopyStarMeasure.lean",
+      "target": "Boltzmann/Molecule/ActualTerminalCopyStarMeasure.lean",
+      "source_sha256": "3a42de36cf8d87202f8231ac4978517940806c1d01bef027dfaff160b9465a4f",
+      "sha256": "f9d2a8d99dbec0cdc2a49f9ae20251c380116a6894202e0f656cb6bedf22b548",
+      "lines": 209,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.TerminalCopyStar",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.bondTerminalStarEquiv",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.nativeFixed",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.nativeFixed_spec",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.coordinates",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.nativeCopyProduct",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.map_actualFixedCopyFiber_nativeCopyProduct"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.original_label_injective",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.terminalCopyStarFintype",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.own_geometry",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.coordinates_apply"
+          ]
+        },
+        "complete_nonimport_sha256": "906b735d6d257bd7e1bfc0fbb375c33aa0c4d58d256aa055e1255c79691deacd",
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n  (freeTree : CutTree (generalCutOutputData data wf selection true)\n    (generalCutOutputData_wellFormed data wf selection true))\n  (fixedTree : CutTree (generalCutOutputData data wf selection false)\n    (generalCutOutputData_wellFormed data wf selection false))\n  (edgeClass : AffectedOriginalClass wf.linePathWellFormed selection)\n",
+          "local notation \"tree\" => CutTree.cut selection freeTree fixedTree\n",
+          "local notation \"B\" => BondOnSide data wf selection false edgeClass\n",
+          "local notation \"Located\" => Sigma (fun terminal : TerminalComponent tree =>\n  Definition73StarEdge (MoleculeData.incidence (terminalData tree terminal)))\n",
+          "local notation \"S\" => TerminalCopyStar data wf selection freeTree fixedTree edgeClass\n",
+          "variable (d : ℕ)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualTerminalCopyStarMeasure\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.TerminalCopyStar",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.bondTerminalStarEquiv",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.nativeFixed",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.nativeFixed_spec",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.coordinates",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.nativeCopyProduct",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.map_actualFixedCopyFiber_nativeCopyProduct"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.original_label_injective",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.terminalCopyStarFintype",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.own_geometry",
+            "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.coordinates_apply"
+          ]
+        },
+        "complete_nonimport_sha256": "906b735d6d257bd7e1bfc0fbb375c33aa0c4d58d256aa055e1255c79691deacd",
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n  (freeTree : CutTree (generalCutOutputData data wf selection true)\n    (generalCutOutputData_wellFormed data wf selection true))\n  (fixedTree : CutTree (generalCutOutputData data wf selection false)\n    (generalCutOutputData_wellFormed data wf selection false))\n  (edgeClass : AffectedOriginalClass wf.linePathWellFormed selection)\n",
+          "local notation \"tree\" => CutTree.cut selection freeTree fixedTree\n",
+          "local notation \"B\" => BondOnSide data wf selection false edgeClass\n",
+          "local notation \"Located\" => Sigma (fun terminal : TerminalComponent tree =>\n  Definition73StarEdge (MoleculeData.incidence (terminalData tree terminal)))\n",
+          "local notation \"S\" => TerminalCopyStar data wf selection freeTree fixedTree edgeClass\n",
+          "variable (d : ℕ)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualTerminalCopyStarMeasure\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2002ActualTerminalCopyStarMeasure.lean",
+        "source_sha256": "3a42de36cf8d87202f8231ac4978517940806c1d01bef027dfaff160b9465a4f",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2002ActualTerminalCopyStarMeasure.olean",
+          "tmp/C2002ActualTerminalCopyStarMeasure.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.786,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c792-actual-star-explicit-map/results.json",
+        "receipt_sha256": "cd54ead59e12f885459ca47b22572dcda53851cda2cb0a5a695d9997e755ffa0",
+        "log_path": "tmp/c792-actual-star-explicit-map/C2002ActualTerminalCopyStarMeasure.log"
+      }
+    },
+    {
+      "source": "tmp/C2003ActualFreeChildClassPreservation.lean",
+      "target": "Boltzmann/Molecule/ActualFreeChildClassPreservation.lean",
+      "source_sha256": "14f33214e94060470dedc04c0f30023fa25ab6808ddb14ee8e2ef642f0b7f984",
+      "sha256": "14f33214e94060470dedc04c0f30023fa25ab6808ddb14ee8e2ef642f0b7f984",
+      "lines": 459,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.actual_free_child_same_class"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.canonical_bond_class",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.opposite_impossible_at_end",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.adjacent_unique_at_end",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.adjacent_not_empty",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.end_has_adjacent_bond",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.ordered_port_readback",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.ordered_internal_same",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.selected_ordered_ports_same",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.selected_port_bond_representative",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.selected_ports_same",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.star_class",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.star_not_empty",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.nonempty_port"
+          ]
+        },
+        "complete_nonimport_sha256": "504797cae5dc54fd05f17d23ec6c2cd9263a9bd2894e0abfc3db930f06ebf0db",
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wf.linePathWellFormed\n",
+          "local notation \"ha\" => wf.parentAcyclic\n",
+          "local notation \"Whole\" => MoleculeData.incidence (generalCutData data wf selection)\n",
+          "local notation \"Free\" => MoleculeData.incidence (generalCutOutputData data wf selection true)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualFreeChildClassPreservation\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.actual_free_child_same_class"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.canonical_bond_class",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.opposite_impossible_at_end",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.adjacent_unique_at_end",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.adjacent_not_empty",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.end_has_adjacent_bond",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.ordered_port_readback",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.ordered_internal_same",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.selected_ordered_ports_same",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.selected_port_bond_representative",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.selected_ports_same",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.star_class",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.star_not_empty",
+            "Boltzmann.Molecule.ActualFreeChildClassPreservation.nonempty_port"
+          ]
+        },
+        "complete_nonimport_sha256": "504797cae5dc54fd05f17d23ec6c2cd9263a9bd2894e0abfc3db930f06ebf0db",
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wf.linePathWellFormed\n",
+          "local notation \"ha\" => wf.parentAcyclic\n",
+          "local notation \"Whole\" => MoleculeData.incidence (generalCutData data wf selection)\n",
+          "local notation \"Free\" => MoleculeData.incidence (generalCutOutputData data wf selection true)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualFreeChildClassPreservation\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2003ActualFreeChildClassPreservation.lean",
+        "source_sha256": "14f33214e94060470dedc04c0f30023fa25ab6808ddb14ee8e2ef642f0b7f984",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2003ActualFreeChildClassPreservation.olean",
+          "tmp/C2003ActualFreeChildClassPreservation.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 16.006,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c792-free-child-explicit-carriers/results.json",
+        "receipt_sha256": "ff04c2a628a6c1d30864b33fcf886929e7c423b83435a660d9d4d15ad4948da0",
+        "log_path": "tmp/c792-free-child-explicit-carriers/C2003ActualFreeChildClassPreservation.log"
+      }
+    },
+    {
+      "source": "tmp/C2004ActualInheritedFreeCreatedPair.lean",
+      "target": "Boltzmann/Molecule/ActualInheritedFreeCreatedPair.lean",
+      "source_sha256": "22abf18abbefee63a3cda855f7b7952ab2e49472a6890d0368a75275ac402ccb",
+      "sha256": "22abf18abbefee63a3cda855f7b7952ab2e49472a6890d0368a75275ac402ccb",
+      "lines": 244,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualInheritedFreeCreatedPair.fixed_side_inherited_free_has_created_simple_pair"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualInheritedFreeCreatedPair.omitted_free_port_has_created_pair"
+          ]
+        },
+        "complete_nonimport_sha256": "ca56929cdc8a7aef7fa7811001c7d351fe6c88444f7ce3d012c22a1e74bbeb9d",
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wf.linePathWellFormed\n",
+          "local notation \"ha\" => wf.parentAcyclic\n",
+          "local notation \"Whole\" => MoleculeData.incidence (generalCutData data wf selection)\n",
+          "local notation \"Out\" => MoleculeData.incidence (generalCutOutputData data wf selection false)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualInheritedFreeCreatedPair\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ActualInheritedFreeCreatedPair.fixed_side_inherited_free_has_created_simple_pair"
+          ],
+          "privates": [
+            "Boltzmann.Molecule.ActualInheritedFreeCreatedPair.omitted_free_port_has_created_pair"
+          ]
+        },
+        "complete_nonimport_sha256": "ca56929cdc8a7aef7fa7811001c7d351fe6c88444f7ce3d012c22a1e74bbeb9d",
+        "context": [
+          "variable (data : MoleculeData) (wf : data.WellFormed)\n  (selection : Finset data.incidence.Atom)\n",
+          "local notation \"M\" => data.incidence\n",
+          "local notation \"hp\" => wf.linePathWellFormed\n",
+          "local notation \"ha\" => wf.parentAcyclic\n",
+          "local notation \"Whole\" => MoleculeData.incidence (generalCutData data wf selection)\n",
+          "local notation \"Out\" => MoleculeData.incidence (generalCutOutputData data wf selection false)\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ActualInheritedFreeCreatedPair\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2004ActualInheritedFreeCreatedPair.lean",
+        "source_sha256": "22abf18abbefee63a3cda855f7b7952ab2e49472a6890d0368a75275ac402ccb",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2004ActualInheritedFreeCreatedPair.olean",
+          "tmp/C2004ActualInheritedFreeCreatedPair.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 15.966,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c792-inherited-free-explicit-carriers/results.json",
+        "receipt_sha256": "bc21fc3ad8318d7fba41a092fe04790e784f5972429be518b47ac3b2a2d76603",
+        "log_path": "tmp/c792-inherited-free-explicit-carriers/C2004ActualInheritedFreeCreatedPair.log"
+      }
+    },
+    {
+      "source": "tmp/C2005ActualPartialDeletionJointDomination.lean",
+      "target": "Boltzmann/Molecule/ActualPartialDeletionJointDomination.lean",
+      "source_sha256": "be6d9eaf77df390f5f00f6b8c33f7e523b92a06f78441ce8eae5659dc5a93da7",
+      "sha256": "be6d9eaf77df390f5f00f6b8c33f7e523b92a06f78441ce8eae5659dc5a93da7",
+      "lines": 136,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ODeletionPrefix.map_regularJointMeasure_le",
+            "Boltzmann.Molecule.ODeletionPrefix.stateTransport_mem_realTimeDomain",
+            "Boltzmann.Molecule.ODeletionPrefix.map_restrict_realTimeDomain_le",
+            "Boltzmann.Molecule.ODeletionPrefix.lintegral_stateTransport_realTimeDomain_le"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "1cb70814e39e7f6e0725404d0b198091298ade797bc6290a08d749e976ad2a7b",
+        "context": [
+          "variable {source target : MoleculeData} {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ODeletionPrefix\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ODeletionPrefix.map_regularJointMeasure_le",
+            "Boltzmann.Molecule.ODeletionPrefix.stateTransport_mem_realTimeDomain",
+            "Boltzmann.Molecule.ODeletionPrefix.map_restrict_realTimeDomain_le",
+            "Boltzmann.Molecule.ODeletionPrefix.lintegral_stateTransport_realTimeDomain_le"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "1cb70814e39e7f6e0725404d0b198091298ade797bc6290a08d749e976ad2a7b",
+        "context": [
+          "variable {source target : MoleculeData} {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ODeletionPrefix\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2005ActualPartialDeletionJointDomination.lean",
+        "source_sha256": "be6d9eaf77df390f5f00f6b8c33f7e523b92a06f78441ce8eae5659dc5a93da7",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2005ActualPartialDeletionJointDomination.olean",
+          "tmp/C2005ActualPartialDeletionJointDomination.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 12.557,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c792-actual-partial-deletion-clock-map/results.json",
+        "receipt_sha256": "383d1b877fd437c15d7ac100414d5af6ffb63d8b8c1be5182da80f231401df24",
+        "log_path": "tmp/c792-actual-partial-deletion-clock-map/C2005ActualPartialDeletionJointDomination.log"
+      }
+    },
+    {
+      "source": "tmp/C2006ActualPartialDeletionLiteralInput.lean",
+      "target": "Boltzmann/Molecule/ActualPartialDeletionLiteralInput.lean",
+      "source_sha256": "6fdaeefeaad4b08451457727dfaaacb0bf5d0c0dcc788e4bfe21cb15333e1769",
+      "sha256": "6fdaeefeaad4b08451457727dfaaacb0bf5d0c0dcc788e4bfe21cb15333e1769",
+      "lines": 143,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ODeletionPrefix.bounds_eq",
+            "Boltzmann.Molecule.ODeletionPrefix.target_isFull",
+            "Boltzmann.Molecule.ODeletionPrefix.transportNormalizedLineLabeling",
+            "Boltzmann.Molecule.ODeletionPrefix.definition73TransportAdmissibleInitialLinkFactor",
+            "Boltzmann.Molecule.ODeletionPrefix.definition73FullRegularAssociatedLIntegral_literalEquation78_le"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "45c7105b8656770db0b2c617a3af8f27ece58dd1f7d677bd1a224e57d1392f88",
+        "context": [
+          "variable {source target : MoleculeData} {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ODeletionPrefix\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ODeletionPrefix.bounds_eq",
+            "Boltzmann.Molecule.ODeletionPrefix.target_isFull",
+            "Boltzmann.Molecule.ODeletionPrefix.transportNormalizedLineLabeling",
+            "Boltzmann.Molecule.ODeletionPrefix.definition73TransportAdmissibleInitialLinkFactor",
+            "Boltzmann.Molecule.ODeletionPrefix.definition73FullRegularAssociatedLIntegral_literalEquation78_le"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "45c7105b8656770db0b2c617a3af8f27ece58dd1f7d677bd1a224e57d1392f88",
+        "context": [
+          "variable {source target : MoleculeData} {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ODeletionPrefix\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2006ActualPartialDeletionLiteralInput.lean",
+        "source_sha256": "6fdaeefeaad4b08451457727dfaaacb0bf5d0c0dcc788e4bfe21cb15333e1769",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2006ActualPartialDeletionLiteralInput.olean",
+          "tmp/C2006ActualPartialDeletionLiteralInput.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 12.412,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c792-literal-prefix-consumer-first/results.json",
+        "receipt_sha256": "09b2615b41f7ade42d8a3aef4d41f2344bb09d6572fa49035788807765946220",
+        "log_path": "tmp/c792-literal-prefix-consumer-first/C2006ActualPartialDeletionLiteralInput.log"
+      }
+    },
+    {
+      "source": "tmp/C2007ActualPartialDeletionSplitConsumer.lean",
+      "target": "Boltzmann/Molecule/ActualPartialDeletionSplitConsumer.lean",
+      "source_sha256": "71c2c2068771b55dc2e364d03e337b46346de93dcb906886fb8c5de27a75345b",
+      "sha256": "93d9b0771c03eb5802b27a4e246c3c165077e8459750b6e00972e880c359739d",
+      "lines": 132,
+      "contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ODeletionPrefix.literalRegularAssociatedLIntegral_le_sum_terminalDistribution"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "e59bceaefc446c16be68d1f47a3addbf72afd2f68cb17b4480ea71591068083f",
+        "context": [
+          "variable {source target : MoleculeData} {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ODeletionPrefix\n"
+      },
+      "production_contract": {
+        "declarations": {
+          "publics": [
+            "Boltzmann.Molecule.ODeletionPrefix.literalRegularAssociatedLIntegral_le_sum_terminalDistribution"
+          ],
+          "privates": [
+
+          ]
+        },
+        "complete_nonimport_sha256": "e59bceaefc446c16be68d1f47a3addbf72afd2f68cb17b4480ea71591068083f",
+        "context": [
+          "variable {source target : MoleculeData} {d : ℕ}\n"
+        ],
+        "attributes": [
+
+        ],
+        "options": [
+          "set_option autoImplicit false\n",
+          "set_option warningAsError true\n"
+        ],
+        "eof": "\nend\n\nend Boltzmann.Molecule.ODeletionPrefix\n"
+      },
+      "removed_eof_blank": false,
+      "scratch_receipt": {
+        "source": "tmp/C2007ActualPartialDeletionSplitConsumer.lean",
+        "source_sha256": "71c2c2068771b55dc2e364d03e337b46346de93dcb906886fb8c5de27a75345b",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--trust=0",
+          "-DwarningAsError=true",
+          "-DautoImplicit=false",
+          "-o",
+          ".lake/build/lib/lean/C2007ActualPartialDeletionSplitConsumer.olean",
+          "tmp/C2007ActualPartialDeletionSplitConsumer.lean"
+        ],
+        "exit_code": 0,
+        "seconds": 14.553,
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_path": "tmp/c792-literal-prefix-consumer-first/results.json",
+        "receipt_sha256": "09b2615b41f7ade42d8a3aef4d41f2344bb09d6572fa49035788807765946220",
+        "log_path": "tmp/c792-literal-prefix-consumer-first/C2007ActualPartialDeletionSplitConsumer.log"
+      }
+    }
+  ],
+  "new_publics": [
+    "Boltzmann.Molecule.ActualUntouchedClassSide.unaffected_bond_class_output",
+    "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.ownCopy",
+    "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.ownEvent",
+    "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.ownFixedLocation",
+    "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.terminalOwnCopyProduct",
+    "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.actualFixedCopyFiber_eq_terminalOwnCopyProduct",
+    "Boltzmann.Molecule.ActualTerminalOwnCopyProduct.lintegral_actualCopy_terminalOwnCopyProduct",
+    "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.TerminalCopyStar",
+    "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.bondTerminalStarEquiv",
+    "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.nativeFixed",
+    "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.nativeFixed_spec",
+    "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.coordinates",
+    "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.nativeCopyProduct",
+    "Boltzmann.Molecule.ActualTerminalCopyStarMeasure.map_actualFixedCopyFiber_nativeCopyProduct",
+    "Boltzmann.Molecule.ActualFreeChildClassPreservation.actual_free_child_same_class",
+    "Boltzmann.Molecule.ActualInheritedFreeCreatedPair.fixed_side_inherited_free_has_created_simple_pair",
+    "Boltzmann.Molecule.ODeletionPrefix.map_regularJointMeasure_le",
+    "Boltzmann.Molecule.ODeletionPrefix.stateTransport_mem_realTimeDomain",
+    "Boltzmann.Molecule.ODeletionPrefix.map_restrict_realTimeDomain_le",
+    "Boltzmann.Molecule.ODeletionPrefix.lintegral_stateTransport_realTimeDomain_le",
+    "Boltzmann.Molecule.ODeletionPrefix.bounds_eq",
+    "Boltzmann.Molecule.ODeletionPrefix.target_isFull",
+    "Boltzmann.Molecule.ODeletionPrefix.transportNormalizedLineLabeling",
+    "Boltzmann.Molecule.ODeletionPrefix.definition73TransportAdmissibleInitialLinkFactor",
+    "Boltzmann.Molecule.ODeletionPrefix.definition73FullRegularAssociatedLIntegral_literalEquation78_le",
+    "Boltzmann.Molecule.ODeletionPrefix.literalRegularAssociatedLIntegral_le_sum_terminalDistribution"
+  ]
+}

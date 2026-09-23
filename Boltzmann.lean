@@ -2665,12 +2665,14 @@ import Boltzmann.Molecule.ActualFortyFourFixedCarriers
 import Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks
 import Boltzmann.Molecule.ActualFortyFourTwoTopMarks
 import Boltzmann.Molecule.ActualFourComponentFullCarriers
+import Boltzmann.Molecule.ActualFreeChildClassPreservation
 import Boltzmann.Molecule.ActualFullKernelJointPairing
 import Boltzmann.Molecule.ActualFullKernelOutputReadback
 import Boltzmann.Molecule.ActualFullKernelProfileLimit
 import Boltzmann.Molecule.ActualFullKernelSignedTransport
 import Boltzmann.Molecule.ActualGlobalFreeFixedRoute
 import Boltzmann.Molecule.ActualGlobalFreeRouteReadback
+import Boltzmann.Molecule.ActualInheritedFreeCreatedPair
 import Boltzmann.Molecule.ActualInternalCopyRoute
 import Boltzmann.Molecule.ActualJointComplementPrintedFluxTransport
 import Boltzmann.Molecule.ActualJointComplementResidualTransport
@@ -2756,6 +2758,9 @@ import Boltzmann.Molecule.ActualOverlapCompatibleSource
 import Boltzmann.Molecule.ActualOverlapFreeRouteReadback
 import Boltzmann.Molecule.ActualOverlapSelectedReadback
 import Boltzmann.Molecule.ActualParameterizedKernelProfileLimit
+import Boltzmann.Molecule.ActualPartialDeletionJointDomination
+import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
+import Boltzmann.Molecule.ActualPartialDeletionSplitConsumer
 import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
 import Boltzmann.Molecule.ActualProjectedClockBound
 import Boltzmann.Molecule.ActualProjectedClockDomain
@@ -2798,6 +2803,7 @@ import Boltzmann.Molecule.ActualTerminalClassFamily
 import Boltzmann.Molecule.ActualTerminalClassReflection
 import Boltzmann.Molecule.ActualTerminalClassStarSource
 import Boltzmann.Molecule.ActualTerminalConsumedMask
+import Boltzmann.Molecule.ActualTerminalCopyStarMeasure
 import Boltzmann.Molecule.ActualTerminalCutClass
 import Boltzmann.Molecule.ActualTerminalDecodedSource
 import Boltzmann.Molecule.ActualTerminalDistributionRealization
@@ -2810,6 +2816,7 @@ import Boltzmann.Molecule.ActualTerminalNormalizedProfile
 import Boltzmann.Molecule.ActualTerminalOrderedJointPairing
 import Boltzmann.Molecule.ActualTerminalOrderedSource
 import Boltzmann.Molecule.ActualTerminalOriginalForms
+import Boltzmann.Molecule.ActualTerminalOwnCopyProduct
 import Boltzmann.Molecule.ActualTerminalOwnedChain
 import Boltzmann.Molecule.ActualTerminalPrintedFluxTransport
 import Boltzmann.Molecule.ActualTerminalProductProfile
@@ -2847,6 +2854,7 @@ import Boltzmann.Molecule.ActualUnionResidualTransport
 import Boltzmann.Molecule.ActualUnionSourceNestedFactors
 import Boltzmann.Molecule.ActualUnionSourcePrefixRecovery
 import Boltzmann.Molecule.ActualUnionStepTransport
+import Boltzmann.Molecule.ActualUntouchedClassSide
 import Boltzmann.Molecule.ActualVectorClockGluing
 import Boltzmann.Molecule.ActualVectorClockSignedGluing
 import Boltzmann.Molecule.ActualVectorCutRoute
