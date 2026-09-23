@@ -1,5 +1,33 @@
 # CC handoff: Boltzmann formalization
 
+## C793: actual original-source insertion of native terminal copies
+
+`ActualOriginalSourceNativeCopies.lintegral_originalState_nativeCopies`
+now starts with the existing original sourceMeasure and the SAME measurable
+all-edge/time observable. It inserts the actual own-native fixed-boundary
+copy product at any specified terminal. Nonowner original-bond geometry
+and exact original-class/root identification are proved, not supplied.
+Original bonds now FREE are covered; original nonbond FREE/empty coordinates,
+other terminals, original fixed parameters and all signed clocks remain.
+[Producers, original hypotheses, residuals and calls](ACTUAL_NATIVE_SOURCE_COPIES_C793.md).
+
+This removes the nonowner native-copy source-identification premise for
+the forthcoming actual elementary-terminal pairing. It does not identify
+Lebesgue clocks with radial contact time or close the complementary strand,
+native contact operator, P8.18, P6.2 or Theorem1. These remain internal.
+Only agreed Alexander/BFK certificates are external; no universal Delta,
+every-fixed classical kernel or rough-indicator profile limit is required.
+
+All three current scratch sources passed strict trust0/warningAsError/
+autoImplicitfalse; exact successful receipts reused. Production54061 REAPED
+ACTUAL0: build65.047s/all5actual-path-strict110.826s on stable tree
+e9c65efe33bd98c47ccfb970149eba3ce4ef54c9; ROOT receipt/hash/axiom QA PASS.
+Unchanged stable-index final verification and safe push remain pending.
+C792 is COMPLETE and ACTUALLY PUSHED 08b7a87b5c5a12575e69c13dd1750a12bc30e465:
+production47511 actual0/build86.040s/all10strict192.634s; full53856 actual0/
+114.642s; finalizer42116 actual0, safe MAIN FF/ordinary push/exact readback.
+Earlier pending C792 entries below are historical and must not trigger reruns.
+
 ## C792: actual partial-deletion consumer and literal terminal copy coordinates
 
 The actual application now permits ANY finite certified O-deletion prefix

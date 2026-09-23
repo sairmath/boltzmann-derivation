@@ -2680,6 +2680,7 @@ import Boltzmann.Molecule.ActualJointTerminalPrintedFluxTransport
 import Boltzmann.Molecule.ActualJointTerminalResidualTransport
 import Boltzmann.Molecule.ActualJointUnionPrintedFluxTransport
 import Boltzmann.Molecule.ActualJointUnionResidualTransport
+import Boltzmann.Molecule.ActualLaterStarCreatedPair
 import Boltzmann.Molecule.ActualLayerClusterRankBudget
 import Boltzmann.Molecule.ActualLayerCycleReflection
 import Boltzmann.Molecule.ActualLayerFeedbackInputs
@@ -2726,6 +2727,7 @@ import Boltzmann.Molecule.ActualNewChildSource
 import Boltzmann.Molecule.ActualNoBondCycleExtraction
 import Boltzmann.Molecule.ActualNoDownEndpointAnchor
 import Boltzmann.Molecule.ActualNoDownRegularCutParameters
+import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
 import Boltzmann.Molecule.ActualNormalizedParameterizedProfileLimit
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
 import Boltzmann.Molecule.ActualODeletionPrefix
@@ -2754,6 +2756,7 @@ import Boltzmann.Molecule.ActualOrderedLiteralIntegral
 import Boltzmann.Molecule.ActualOriginalAncestorClockBounds
 import Boltzmann.Molecule.ActualOriginalProjectedClockBound
 import Boltzmann.Molecule.ActualOriginalRootClockVolume
+import Boltzmann.Molecule.ActualOriginalSourceNativeCopies
 import Boltzmann.Molecule.ActualOverlapCompatibleSource
 import Boltzmann.Molecule.ActualOverlapFreeRouteReadback
 import Boltzmann.Molecule.ActualOverlapSelectedReadback

@@ -1,5 +1,33 @@
 # Node closure queue and reviewer handoff
 
+## C793: actual original-source insertion of native terminal copies
+
+`ActualOriginalSourceNativeCopies.lintegral_originalState_nativeCopies`
+now starts with the existing original sourceMeasure and the SAME measurable
+all-edge/time observable. It inserts the actual own-native fixed-boundary
+copy product at any specified terminal. Nonowner original-bond geometry
+and exact original-class/root identification are proved, not supplied.
+Original bonds now FREE are covered; original nonbond FREE/empty coordinates,
+other terminals, original fixed parameters and all signed clocks remain.
+[Producers, original hypotheses, residuals and calls](ACTUAL_NATIVE_SOURCE_COPIES_C793.md).
+
+This removes the nonowner native-copy source-identification premise for
+the forthcoming actual elementary-terminal pairing. It does not identify
+Lebesgue clocks with radial contact time or close the complementary strand,
+native contact operator, P8.18, P6.2 or Theorem1. These remain internal.
+Only agreed Alexander/BFK certificates are external; no universal Delta,
+every-fixed classical kernel or rough-indicator profile limit is required.
+
+All three current scratch sources passed strict trust0/warningAsError/
+autoImplicitfalse; exact successful receipts reused. Production54061 REAPED
+ACTUAL0: build65.047s/all5actual-path-strict110.826s on stable tree
+e9c65efe33bd98c47ccfb970149eba3ce4ef54c9; ROOT receipt/hash/axiom QA PASS.
+Unchanged stable-index final verification and safe push remain pending.
+C792 is COMPLETE and ACTUALLY PUSHED 08b7a87b5c5a12575e69c13dd1750a12bc30e465:
+production47511 actual0/build86.040s/all10strict192.634s; full53856 actual0/
+114.642s; finalizer42116 actual0, safe MAIN FF/ordinary push/exact readback.
+Earlier pending C792 entries below are historical and must not trigger reruns.
+
 ## C792: actual partial-deletion consumer and literal terminal copy coordinates
 
 The actual application now permits ANY finite certified O-deletion prefix
@@ -707,7 +735,7 @@ hypotheses must not be relabeled as missing proofs merely because they are input
 |---|---|---|---|
 | P7.2 | partial | `M.proposition72NaturalCapFamilyF_fixedSizeRhoFiber_finite` and `M.LabeledMolecule.definition71Rho_le_exactFRhoBound` in [NaturalCapCountingScope](../Boltzmann/HardSphere/Proposition72NaturalCapCountingScope.lean). | [ ] Match the literal parameter hierarchy and quantitative paper count. The file's stronger uniform-counting statement is a definition, not a proof of P7.2. ROOT integration; avoid duplicating external first-five counting work. |
 | P7.5 | partial | `M.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedLIntegral_literalEquation78` and `definition73FullRegularAssociatedIntegral_literalEquation78` in [LiteralRegularAssociatedIntegral](../Boltzmann/Molecule/Definition73LiteralRegularAssociatedIntegral.lean); `M.Definition75SmallestAtomRemovalInput.allOCompletedBeforeCollisionEnabled_after_head_iff` in [HeadRemovalAllOEnabling](../Boltzmann/Molecule/Definition75HeadRemovalAllOEnabling.lean). | [ ] Supply/check the physical molecule-indicator equality on the actual paper input; the local regular-source and head-removal identities are already proved. ROOT/source integration, coordinated with P3.25's worker. |
-| P8.14 | partial | C790 `ActualTerminalDistributionRealization.terminalDistributionMeasure_eq_original` constructs the actual whole-tree ordered positive measure and proves equality with the original normalized joint measure; local finiteness, common-profile pairing, whole source and inherited fixed parameters are proved internally. C791 proves own copied-anchor alignment and retained native O pairs; C792 `ActualTerminalCopyStarMeasure.map_actualFixedCopyFiber_nativeCopyProduct` identifies the actual measure on its literal terminal STAR subset. [Latest exact premises/calls](ACTUAL_TERMINAL_COPY_COORDINATES_C792.md). | [x] BOTH descendants and complete-tree original-class source induction, own-source recovery, normalized common-profile limits, positive joint realization and stated own-copy STAR factors. [ ] Complete the remaining native factor coverage/contact pairing for the terminal operators used by Section9. A joint all-fixed law is not pulled back to a singular ancestor graph. No added everywhere fixed-fiber classical requirement. ROOT Section8. |
+| P8.14 | partial | C790 `ActualTerminalDistributionRealization.terminalDistributionMeasure_eq_original` constructs the actual whole-tree positive measure and its original normalized joint law, local finiteness and test pairing. C791/C792 supply own copied-anchor geometry and literal STAR measures. C793 `ActualOriginalSourceNativeCopies.lintegral_originalState_nativeCopies` now constructs arbitrary-terminal nonowner coverage and consumes its own-native copy product in the SAME original source integral, including original bonds now FREE. [Latest exact premises/calls](ACTUAL_NATIVE_SOURCE_COPIES_C793.md). | [x] Complete-tree source/profile/positive realization and actual nonowner native-copy source substitution. [ ] Complementary strand and native radial/contact pairing for Section9 terminal operators. Full signed-clock volume is not radial contact time. Joint fixed-volume laws are not silently pulled back to singular ancestors; no added everywhere-fixed classical requirement. ROOT Section8. |
 | P8.18 | partial | C790 `ActualTerminalLiteralIntegral.terminal_realization_and_literal_indicator` reaches SAME actual Q_M 1_P on the whole-tree measure. C792 `ODeletionPrefix.literalRegularAssociatedLIntegral_le_sum_terminalDistribution` now consumes an arbitrary finite actual deletion prefix, target classifier splitting and a different mixed tree per branch; target literal labels/links/fullness are constructed. [Latest premises/calls](ACTUAL_TERMINAL_COPY_COORDINATES_C792.md). | [x] Complete-tree regular-source literal consumer, finite partial deletion followed by target splitting and branch-dependent cut domination; the one-deletion restriction is removed. [ ] Canonical native terminal operator alignment and complete legal operation sequences/event transport for Section9 (9.52). A pre-deletion event depending on deleted clocks is not covered by the bounded application. Preserve atom-empty components, original root fullness, SAME observable/event and each original epsilon factor. Existing complete carriers/executors, masks, splitting and all-O deletion are reused. ROOT Section8/9. |
 | P9.1 | partial | `ActualTwoComponentNativeSharpBound.exists_actual_joint_kernel_and_native_sharp_bound`; `ActualSingleFixedComponentSharpLogBound.exists_actual_joint_kernel_and_sharp_log_bound`; `ActualFourComponentSharpLogBound.exists_full_family_memLp_integrable_and_abs_associatedIntegral_le_log`; `ActualEmptyComponentOwnNormBound.exists_full_family_source_eq_ambient_and_own_norm_bound`. See [two](../Boltzmann/Estimates/ActualTwoComponentNativeSharpBound.lean), [three](../Boltzmann/Estimates/ActualSingleFixedComponentSharpLogBound.lean), [four](../Boltzmann/Estimates/ActualFourComponentSharpLogBound.lean), [empty](../Boltzmann/Estimates/ActualEmptyComponentOwnNormBound.lean). | [ ] Audit/assemble all clauses and exact application inputs. These actual component source/norm endpoints are proof-closed locally; do not reopen their geometry, carriers or source-L1 conclusions. ROOT Section 9. |
 | P9.2 | partial | `ActualSingleFixedCParameterCompositeNativeGain.exists_actual_joint_kernel_and_parameter_composite_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedNativeGain.exists_actual_joint_kernel_and_weighted_sharp_gain` and its O counterpart; `ActualSingleFixedCWeightedPairNativeGain.exists_actual_joint_kernel_and_weighted_pair_sharp_gain` and its O counterpart. Also [empty weighted](../Boltzmann/Estimates/ActualEmptyComponentWeightedOwnNormGain.lean) `exists_full_family_weighted_own_norm_gain` and [full weighted](../Boltzmann/Estimates/ActualFourComponentWeightedOwnNormGains.lean) `exists_full_family_external_and_pair_weighted_gains`. | [ ] Match the complete printed hypotheses and the inputs actually used by the cutting argument. Arbitrary fixed-reader parameters, same unselected sharp norms, legal pair exclusions and both fixed sides already have concrete consumers. ROOT Section 9. |
