@@ -1,5 +1,25 @@
 # Node closure queue and reviewer handoff
 
+## C818: actual complement-free source and original literal clock consumer
+
+The actual deleted source is now the ORIGINAL complement-free cut source
+times the complete volume of literal replacement-empty phases. Both regular
+extension branches and scalar-one bottom charts prove this source equality.
+The original literal Q_M 1_P consumes it with its original clock restored,
+full event/time domain and original epsilon factor retained exactly once.
+[Actual declarations, removed premises and residuals](ACTUAL_COMPLEMENT_FREE_SOURCE_C818.md).
+Production9302 REAPED actual0: build128.18s /
+all12 actual-path strict160.452s,
+10 sources plus umbrella and complete36101-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+cb3eca2cf770c5b43e1f3a7934006da130874627; strict-results SHA256
+02af9717acce253e2837b06c44efa9e381acf0568eaa7f87087b33d8fed32d8d.
+Unchanged stable-index final verification and C818 commit/push remain pending.
+C817 COMPLETE and ACTUALLY PUSHED ebd5476fb1da0fdac6a16b003b164bfe9ccd241f; unchanged full134.736s actual0, logc5d46717883571c1b3a0102f001434bc5901369ea86b2fa5ca2babdd1f388fbe.
+This supersedes C817's remaining-bottom/raw-marginal identification gap for
+this actual co-singleton deletion cut, not the remaining canonical native
+word, target-literal factorization or full P8.18/(9.77)/P6.2/Theorem1.
+
 ## C817: actual empty-phase product with original clock restoration
 
 The actual scheduled regular source now separates an existing empty edge's

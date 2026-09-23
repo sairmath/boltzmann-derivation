@@ -2759,6 +2759,8 @@ import Boltzmann.Main.TimeJointSpatialRepresentative
 import Boltzmann.Main.UniformClassicalRestart
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
+import Boltzmann.Molecule.ActualAllSelectedSource
+import Boltzmann.Molecule.ActualAllSelectedState
 import Boltzmann.Molecule.ActualAlternatingForestOriginalBoundary
 import Boltzmann.Molecule.ActualAlternatingForestPartition
 import Boltzmann.Molecule.ActualAncestorClockVolume
@@ -2828,13 +2830,20 @@ import Boltzmann.Molecule.ActualCutTreeRegularContact
 import Boltzmann.Molecule.ActualDeepCopiedClassRoot
 import Boltzmann.Molecule.ActualDeepCopiedStarFiber
 import Boltzmann.Molecule.ActualDeletedAffectedClasses
+import Boltzmann.Molecule.ActualDeletedComplementSource
 import Boltzmann.Molecule.ActualDeletedCutAtomPortEquiv
 import Boltzmann.Molecule.ActualDeletedEmptyClockProduct
 import Boltzmann.Molecule.ActualDeletedFixedContactReadback
 import Boltzmann.Molecule.ActualDeletedFixedCopies
+import Boltzmann.Molecule.ActualDeletedFreeBottom
 import Boltzmann.Molecule.ActualDeletedFreeCutEdges
 import Boltzmann.Molecule.ActualDeletedFreeEdgeEquiv
+import Boltzmann.Molecule.ActualDeletedFreePresentation
+import Boltzmann.Molecule.ActualDeletedFreeSourceProduct
+import Boltzmann.Molecule.ActualDeletedFreeState
+import Boltzmann.Molecule.ActualDeletedFullSelection
 import Boltzmann.Molecule.ActualDeletedPortIndices
+import Boltzmann.Molecule.ActualDeletedRegularExtensions
 import Boltzmann.Molecule.ActualDeletedSelectedOrder
 import Boltzmann.Molecule.ActualDeletedSelectedPortFiber
 import Boltzmann.Molecule.ActualDeletionClockRecombination
@@ -2914,6 +2923,7 @@ import Boltzmann.Molecule.ActualLayerCycleReflection
 import Boltzmann.Molecule.ActualLayerFeedbackInputs
 import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
 import Boltzmann.Molecule.ActualLineSkeletonBondCount
+import Boltzmann.Molecule.ActualLiteralComplementSource
 import Boltzmann.Molecule.ActualLiteralNativeOConsumer
 import Boltzmann.Molecule.ActualLiteralOAngularIntegral
 import Boltzmann.Molecule.ActualMaskCausalReadback
