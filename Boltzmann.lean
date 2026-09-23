@@ -246,6 +246,7 @@ import Boltzmann.Estimates.ActualOneFixedWeightedPositionPairLogGain
 import Boltzmann.Estimates.ActualOutgoingDescendantProduct
 import Boltzmann.Estimates.ActualOutgoingPositionPairBound
 import Boltzmann.Estimates.ActualOverlapVelocityImage
+import Boltzmann.Estimates.ActualOverlapVelocitySupport
 import Boltzmann.Estimates.ActualPerpendicularPositionLogGain
 import Boltzmann.Estimates.ActualPerpendicularPositionTubeBound
 import Boltzmann.Estimates.ActualPhysicalL1Continuity
@@ -281,6 +282,7 @@ import Boltzmann.Estimates.ActualSingleFixedOWeightedNativeGain
 import Boltzmann.Estimates.ActualSingleFixedOWeightedPairNativeGain
 import Boltzmann.Estimates.ActualSingleLayerFeedbackForest
 import Boltzmann.Estimates.ActualSingleLayerFeedbackVelocity
+import Boltzmann.Estimates.ActualSingletonOAngularImage
 import Boltzmann.Estimates.ActualSolutionCharacteristicL1
 import Boltzmann.Estimates.ActualSolutionFreeTransportL1
 import Boltzmann.Estimates.ActualSplitDeletionEnergy
@@ -678,6 +680,7 @@ import Boltzmann.Estimates.Section10RealScaleInitialLinks
 import Boltzmann.Estimates.Section10RealScaleSize
 import Boltzmann.Estimates.Section14ActualRemainder
 import Boltzmann.Estimates.SeparateGainFrequencyDifference
+import Boltzmann.Estimates.SingletonVelocityCoordinates
 import Boltzmann.Estimates.SingularVolterra
 import Boltzmann.Estimates.SpatialEssentialDuhamelComparison
 import Boltzmann.Estimates.SpatialEssentialDuhamelDyadic
@@ -2750,6 +2753,7 @@ import Boltzmann.Molecule.ActualAncestorClockVolume
 import Boltzmann.Molecule.ActualAncestorProjectedClockBound
 import Boltzmann.Molecule.ActualAncestorWeightSummability
 import Boltzmann.Molecule.ActualAnchoredOAngularSource
+import Boltzmann.Molecule.ActualAngularVelocityRestriction
 import Boltzmann.Molecule.ActualAttachedPrefixSuccessor
 import Boltzmann.Molecule.ActualBothChildClassAllocation
 import Boltzmann.Molecule.ActualBothChildClassFamily

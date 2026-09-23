@@ -1,5 +1,29 @@
 # Progress log
 
+## C806: actual O-source velocity image and singleton angular application
+
+The existing P9.9 Y producer now applies to the OWN original scheduled
+source when all selected whole-three pieces are O. Original and selected
+copy equations are derived internally from that source's contact laws.
+The actual singleton consumer chooses ONE measurable native velocity set
+with the original volume bound before Q, then restricts the genuine angular
+partner integral while retaining the full original past/future continuation.
+[Actual declarations, paper scope, removed premises and consumers](ACTUAL_O_VELOCITY_IMAGE_APPLICATION_C806.md).
+Production41560 REAPED actual0: build75.23s /
+all6 actual-path strict111.828s,
+4 sources plus umbrella and complete35837-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+50c2810b4ea51acbe29073d2ca979a970de14272; strict-results SHA256
+c44e50035304a6379bc1dedf9eb3a395464dd9bbe38187e2472d94ccbd0117f3.
+Unchanged stable-index final verification and C806 commit/push remain pending.
+C805 is COMPLETE and ACTUALLY PUSHED at93575528; full127.717s actual0,
+log7f5c1460f47fab0dd24acaf0c44e3b009e378e8936794e31697e357087c12976.
+Historical pending prose must not trigger repeated completed gates.
+This is the all-selected-O support and SINGLE selected O angular branch,
+not mixed-C/multiple-angle (9.74), full P9.9/P8.18/P6.2 or Theorem 1.
+General native cut composition still requires its full paired source law;
+its correlated boundary marginal cannot be replaced by independent volume.
+
 ## C805: actual retained O contact continuation and full-state readback
 
 The actual O kernel supplies its own overlap/anchor equations, on which
