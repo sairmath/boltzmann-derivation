@@ -2827,6 +2827,15 @@ import Boltzmann.Molecule.ActualCutNativeVectorSource
 import Boltzmann.Molecule.ActualCutTreeRegularContact
 import Boltzmann.Molecule.ActualDeepCopiedClassRoot
 import Boltzmann.Molecule.ActualDeepCopiedStarFiber
+import Boltzmann.Molecule.ActualDeletedAffectedClasses
+import Boltzmann.Molecule.ActualDeletedCutAtomPortEquiv
+import Boltzmann.Molecule.ActualDeletedFixedContactReadback
+import Boltzmann.Molecule.ActualDeletedFixedCopies
+import Boltzmann.Molecule.ActualDeletedFreeCutEdges
+import Boltzmann.Molecule.ActualDeletedFreeEdgeEquiv
+import Boltzmann.Molecule.ActualDeletedPortIndices
+import Boltzmann.Molecule.ActualDeletedSelectedOrder
+import Boltzmann.Molecule.ActualDeletedSelectedPortFiber
 import Boltzmann.Molecule.ActualDeletionClockRecombination
 import Boltzmann.Molecule.ActualDeletionPrefixCutConsumer
 import Boltzmann.Molecule.ActualDeletionSplitTerminalConsumer
@@ -2956,6 +2965,7 @@ import Boltzmann.Molecule.ActualNoBondCycleExtraction
 import Boltzmann.Molecule.ActualNoDownEndpointAnchor
 import Boltzmann.Molecule.ActualNoDownRegularCutParameters
 import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
+import Boltzmann.Molecule.ActualNormalOJointStep
 import Boltzmann.Molecule.ActualNormalizedParameterizedProfileLimit
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
 import Boltzmann.Molecule.ActualODeletionClockBlock
@@ -3031,6 +3041,7 @@ import Boltzmann.Molecule.ActualScheduledStepTransport
 import Boltzmann.Molecule.ActualSecondUnionAllocation
 import Boltzmann.Molecule.ActualSecondUnionChainProduct
 import Boltzmann.Molecule.ActualSelectedCompatibleSource
+import Boltzmann.Molecule.ActualSelectedCutPortFiber
 import Boltzmann.Molecule.ActualSelectedEnergyLedger
 import Boltzmann.Molecule.ActualSelectedInputRoute
 import Boltzmann.Molecule.ActualSelectedSingletonSlots
@@ -3217,6 +3228,7 @@ import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
 import Boltzmann.Molecule.CanonicalComponentRestrictionFlattening
 import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
 import Boltzmann.Molecule.CanonicalRestrictionFlatteningEdgeReader
+import Boltzmann.Molecule.CanonicalSelectedCutPortFiber
 import Boltzmann.Molecule.ChronologicalStrictPastPrefix
 import Boltzmann.Molecule.Classification
 import Boltzmann.Molecule.Clusters
@@ -5637,6 +5649,7 @@ import Boltzmann.Molecule.OriginalPaperBoxBorelSplitting
 import Boltzmann.Molecule.OriginalPaperSupportCompactness
 import Boltzmann.Molecule.OriginalPhaseBoxFrontierNullity
 import Boltzmann.Molecule.OriginalPointwiseNondegenerateCell
+import Boltzmann.Molecule.OriginalSelectedAdjacentPorts
 import Boltzmann.Molecule.OriginalSharpAssociatedAmbientNorm
 import Boltzmann.Molecule.OriginalSharpCompactExtension
 import Boltzmann.Molecule.OriginalSharpRawAmbientNorm

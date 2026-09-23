@@ -1,5 +1,27 @@
 # Node closure queue and reviewer handoff
 
+## C816: actual deletion/cut free-edge and fixed-copy boundary
+
+The actual free-output edge carrier after deleting an unselected O site is
+now the original free-output carrier PLUS the explicit new empty splices.
+Literal port incidence and retained new fixed-copy class/atom labels are
+proved from actual carriers, without an affectedness/owner/source oracle.
+The surviving created-fixed tuple is also identified on every genuine
+target regular-contact state after actual zero expansion, then under the
+OWN target joint contact source with arbitrary complete joint tests.
+[Exact declarations, removed finite alignment premises and residuals](ACTUAL_DELETED_CUT_BOUNDARY_C816.md).
+Production56374 REAPED actual0: build138.614s /
+all15 actual-path strict187.824s,
+13 sources plus umbrella and complete36052-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+85c0dac5f05a83cbdeb8279d4fea2e402a8b2b27; strict-results SHA256
+901650cd5addad68f56c7608254c489eae6ac67c2b98f3766e8b2ea87b30f807.
+Unchanged stable-index final verification and C816 commit/push remain pending.
+C815 COMPLETE and ACTUALLY PUSHED ac99e0b4b589b4d14082a5669c15fcaa36ed73d1; unchanged full131.173s actual0, logb0e072ddced07a366f706a90d8daa352c97c324f7a70159e82f21d5e1b02a415.
+C815 restores arbitrary original events through certified deletion prefixes;
+this checkpoint supplies a finite boundary square, NOT its remaining native
+operator/source identification. Full P8.18/(9.77)/P6.2/Theorem1 remain open.
+
 ## C815: actual original-event restoration through a deletion prefix
 
 The existing certified finite O-deletion prefix now restores the SAME full
