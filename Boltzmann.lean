@@ -61,6 +61,7 @@ import Boltzmann.Estimates.AECollisionProductLocalization
 import Boltzmann.Estimates.AEPairedGaussian
 import Boltzmann.Estimates.AEWeightedCollisionFactors
 import Boltzmann.Estimates.AEWeightedCollisionTransport
+import Boltzmann.Estimates.ActualAllEndGaussianAngular
 import Boltzmann.Estimates.ActualAncestorEnergyOnlyPrefactor
 import Boltzmann.Estimates.ActualAncestorGaussianProduct
 import Boltzmann.Estimates.ActualAncestorSubquadraticProduct
@@ -92,6 +93,7 @@ import Boltzmann.Estimates.ActualEmptyComponentWeightedOwnNormGain
 import Boltzmann.Estimates.ActualEmptyOriginalSupportLogBound
 import Boltzmann.Estimates.ActualEmptyWeightedAmbientNormGain
 import Boltzmann.Estimates.ActualEmptyWeightedLogGain
+import Boltzmann.Estimates.ActualEndDyadicGaussian
 import Boltzmann.Estimates.ActualFeedbackBlockComponent
 import Boltzmann.Estimates.ActualFeedbackCommonClockPrefactor
 import Boltzmann.Estimates.ActualFeedbackRawClockWitness

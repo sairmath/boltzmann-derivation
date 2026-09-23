@@ -1,5 +1,27 @@
 # CC handoff: Boltzmann formalization
 
+## C810: actual all-end Gaussian and end-labelled dyadic family
+
+The actual singleton O angular application now carries the ALL-original-end
+Gaussian with the printed beta/12 coefficient, including fixed and isolated
+empty ends. OWN-source energy is proved internally; a measurable compensated
+test transports the bound and cancels pointwise in the complete angular
+continuation, retaining SAME Q/B/V/T and original epsilon. The exact beta/48
+dyadic family majorant is proved over that literal end carrier.
+[Declarations, original hypotheses, removed premises and consumers](ACTUAL_ALL_END_GAUSSIAN_DYADIC_C810.md).
+Production55504 REAPED actual0: build22.938s /
+all4 actual-path strict56.1s,
+2 sources plus umbrella and complete35856-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+acd64d63ff0e472e6668b2b000923257d50f9750; strict-results SHA256
+5954f47e1ddfd699218c7243de9e41503f0e8049cb38ce1ccd5aeb071b408ab8.
+Unchanged stable-index final verification and C810 commit/push remain pending.
+C809 COMPLETE and ACTUALLY PUSHEDd1d49262; full75.654s actual0,
+logdfeb11a673652bb1ddf68cec4a5169f64ddf3a4c3159e902e62385fed27f174e.
+The dyadic family is a safe nonnegative enlargement, not a finite-cap equality
+or an already completed numerical integral estimate. Remaining-operator
+pairing, mixed/multiple (9.74), full P8.18/P6.2/Theorem1 remain internal/open.
+
 ## C809: actual Gaussian angular velocity/time domain
 
 The actual singleton O source now applies its Gaussian bound AND genuine
