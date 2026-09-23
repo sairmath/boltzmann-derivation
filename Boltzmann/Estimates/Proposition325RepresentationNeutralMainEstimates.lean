@@ -74,6 +74,13 @@ def weight (ell : ℕ) : ℝ :=
 def exponent (ell : ℕ) : ℝ :=
   Boltzmann.layerTheta ctx.parameters.L d ell
 
+/-- The equation-(6.1) remainder on the common context. This is the same
+canonical difference as the legacy context's `proposition61Remainder`, and is
+distinct from the equation-(3.16) `ctx.data.fAError`. -/
+def proposition61Remainder (ell : ℕ) : Boltzmann.PhasePoint d → ℝ :=
+  fun z => ctx.data.fA (ctx.parameters.layerTime ell) z -
+    (ctx.solution (ctx.time ell) z).toReal
+
 theorem layerCount_positive : 0 < ctx.layerCount :=
   ctx.parameters.L_positive
 
@@ -97,15 +104,17 @@ end MainEstimateCommonContext
 
 /-! ## Propositions 6.1--6.3 on the common context -/
 
-/-- Equations (6.1)--(6.2) at one layer, with their literal carriers. -/
+/-- Equations (6.1)--(6.2) at one layer, with their literal carriers. The
+remainder is the canonical approximation/solution difference; `fAError` in
+Proposition 3.25 retains only its equation-(3.16) meaning. -/
 def CommonProposition61At {d : ℕ} (ctx : MainEstimateCommonContext d)
     (ell : ℕ) : Prop :=
   (∀ z : Boltzmann.PhasePoint d,
       ctx.data.fA (ctx.parameters.layerTime ell) z =
         (ctx.solution (ctx.time ell) z).toReal +
-          ctx.data.fAError (ctx.parameters.layerTime ell) z) ∧
+          ctx.proposition61Remainder ell z) ∧
     bolNormReal (ctx.weight ell)
-        (ctx.data.fAError (ctx.parameters.layerTime ell)) ≤
+        (ctx.proposition61Remainder ell) ≤
       ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell)
 
 /-- Proposition 6.1 at every layer, retaining `ell <= L`. -/

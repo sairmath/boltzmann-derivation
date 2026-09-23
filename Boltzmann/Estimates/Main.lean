@@ -87,8 +87,9 @@ structure MainEstimateContext (d : ℕ) where
   Cstar_positive : ∀ j, 1 ≤ j → j ≤ 15 → 0 < Cstar j
   /-- The Boltzmann solution `f` of Theorem 1. -/
   solution : TimeDependentDensity d
-  /-- The Section 4-5 quantities: `f^A`, `(f^A)^rem`, `E_H`, `Err`, `Err^1`,
-  `Err^2`, `f^err`, and the correlation functions. -/
+  /-- The Section 4-5 quantities: `f^A`, its equation-(3.16) expansion error
+  `f^{A,err}`, `E_H`, `Err`, `Err^1`, `Err^2`, `f^err`, and the correlation
+  functions. The distinct equation-(6.1) remainder is defined below. -/
   data : Proposition325Dependencies d parameters
   /-- Finite enumerations of the five Definition 3.20 class families. -/
   classes : Proposition325ClassEnumerations parameters
@@ -113,6 +114,13 @@ def weight (ell : ℕ) : ℝ :=
 /-- The exponent `theta_ell` of equation (1.34). -/
 def exponent (ell : ℕ) : ℝ :=
   Boltzmann.layerTheta ctx.parameters.L d ell
+
+/-- The equation-(6.1) remainder is the difference between the recursive
+approximation and the Boltzmann solution at this layer. It is distinct from
+`ctx.data.fAError`, the expansion error of equation (3.16). -/
+def proposition61Remainder (ell : ℕ) : Boltzmann.PhasePoint d → ℝ :=
+  fun z => ctx.data.fA (ctx.parameters.layerTime ell) z -
+    (ctx.solution (ctx.time ell) z).toReal
 
 theorem layerCount_positive : 0 < ctx.layerCount :=
   ctx.parameters.L_positive
@@ -152,17 +160,19 @@ abbrev Proposition325Data {d : ℕ} (ctx : MainEstimateContext d) : Prop :=
 
 /-- Equations (6.1) and (6.2) at one layer.
 
-(6.1) says the approximation splits as the Boltzmann solution plus a remainder,
-and (6.2) bounds that remainder in `Bol_{beta_ell}` by `epsilon^{theta_ell}`.
+(6.1) says the approximation splits as the Boltzmann solution plus its
+canonical difference, and (6.2) bounds that difference in `Bol_{beta_ell}`
+by `epsilon^{theta_ell}`. The equation-(3.16) `f^{A,err}` remains a separate
+field of the Proposition-3.25 data.
 The solution is extended nonnegative and the approximation is real, so the
 equation is read on real values. -/
 def Proposition61At {d : ℕ} (ctx : MainEstimateContext d) (ell : ℕ) : Prop :=
   (∀ z : Boltzmann.PhasePoint d,
       ctx.data.fA (ctx.parameters.layerTime ell) z =
         (ctx.solution (ctx.time ell) z).toReal +
-          ctx.data.fAError (ctx.parameters.layerTime ell) z) ∧
+          ctx.proposition61Remainder ell z) ∧
     bolNormReal (ctx.weight ell)
-        (ctx.data.fAError (ctx.parameters.layerTime ell)) ≤
+        (ctx.proposition61Remainder ell) ≤
       ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell)
 
 /-- **Proposition 6.1.**  The approximation `f^A` is a Boltzmann solution up to

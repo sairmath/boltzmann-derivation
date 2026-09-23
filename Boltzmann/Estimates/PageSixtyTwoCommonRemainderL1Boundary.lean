@@ -13,7 +13,7 @@ Proposition 6.1 on printed page 61 gives the pointwise signed decomposition
 from that `Bol` norm uses the lattice-unit-ball covering condition, which is
 equivalent to `d <= 4`; it cannot justify an unconditional statement in every
 dimension.  This module therefore records the exact common-context `L1`
-remainder inequality as an explicit premise in the all-dimensional consumer.
+canonical remainder inequality as an explicit premise in the all-dimensional consumer.
 In the exact range `d <= 4`, the Euclidean lattice balls of equation (1.15),
 printed page 6, do cover position space, so the signed `Bol`-to-`L1`
 conversion derives that premise from equation (6.2) in Proposition 6.1,
@@ -21,7 +21,8 @@ printed page 61.  The construction reads only the second conjunct; equation
 (6.1) remains for the downstream Step-3 consumer.  This conditional
 implication is recorded below without weakening the all-dimensional interface.
 
-The premise preserves the phase-point carrier, Lebesgue measure, the volume
+The premise uses the canonical difference `f^A - f` and preserves the
+phase-point carrier, Lebesgue measure, the volume
 of the closed unit ball in position space, `gaussianMass beta_ell d`, and the
 epsilon power `epsilon^theta_ell`.  The consumer combines it only with
 equation (6.1), almost-everywhere finiteness and measurability of the
@@ -57,14 +58,14 @@ noncomputable section
 
 variable {d : ℕ}
 
-/-- The exact page-62 field-specific remainder `L1` premise on the common
+/-- The exact page-62 canonical remainder `L1` premise on the common
 context.  It is not asserted to follow from the printed `Bol` norm in every
 dimension. -/
 def CommonProposition61L1RemainderBoundAt
     (ctx : MainEstimateCommonContext d) (ell : ℕ) : Prop :=
   (∫⁻ z : Boltzmann.PhasePoint d,
       ENNReal.ofReal
-        |ctx.data.fAError (ctx.parameters.layerTime ell) z| ∂volume) ≤
+        |ctx.proposition61Remainder ell z| ∂volume) ≤
     volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
       (gaussianMass (ctx.weight ell) d *
         ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell))
@@ -79,7 +80,7 @@ theorem commonProposition61L1RemainderBoundAt_of_dimension_le_four
   refine (lintegral_ofReal_abs_le_bolNormReal
     (beta := ctx.weight ell)
     ((latticeBallsCover_iff_dimension_le_four).2 hd4)
-    (ctx.data.fAError (ctx.parameters.layerTime ell))).trans ?_
+    (ctx.proposition61Remainder ell)).trans ?_
   gcongr
   exact h61.2
 
@@ -107,11 +108,11 @@ private theorem commonLintegral_abs_fA_le_of_remainderL1_of_ae_solution_ne_top_i
       ENNReal.ofReal |ctx.data.fA (ctx.parameters.layerTime ell) z| ≤
         ctx.solution (ctx.time ell) z +
           ENNReal.ofReal
-            |ctx.data.fAError (ctx.parameters.layerTime ell) z| := by
+            |ctx.proposition61Remainder ell z| := by
     filter_upwards [hfin] with z hz
     have habs : |ctx.data.fA (ctx.parameters.layerTime ell) z| ≤
         (ctx.solution (ctx.time ell) z).toReal +
-          |ctx.data.fAError (ctx.parameters.layerTime ell) z| := by
+          |ctx.proposition61Remainder ell z| := by
       rw [h61.1 z]
       refine (abs_add_le _ _).trans ?_
       rw [abs_of_nonneg ENNReal.toReal_nonneg]
@@ -125,13 +126,13 @@ private theorem commonLintegral_abs_fA_le_of_remainderL1_of_ae_solution_ne_top_i
         ∫⁻ z : Boltzmann.PhasePoint d,
           (ctx.solution (ctx.time ell) z +
             ENNReal.ofReal
-              |ctx.data.fAError (ctx.parameters.layerTime ell) z|) ∂volume :=
+              |ctx.proposition61Remainder ell z|) ∂volume :=
       lintegral_mono_ae hpointwise
     _ = (∫⁻ z : Boltzmann.PhasePoint d,
           ctx.solution (ctx.time ell) z ∂volume) +
           ∫⁻ z : Boltzmann.PhasePoint d,
             ENNReal.ofReal
-              |ctx.data.fAError (ctx.parameters.layerTime ell) z| ∂volume :=
+              |ctx.proposition61Remainder ell z| ∂volume :=
       lintegral_add_left' hmeasSol _
     _ ≤ mass +
           volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *

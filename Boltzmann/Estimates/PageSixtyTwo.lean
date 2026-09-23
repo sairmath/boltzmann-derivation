@@ -144,11 +144,12 @@ theorem lintegral_ofReal_abs_le_bolNormReal {beta : ℝ}
 Equation (6.2) bounds it in `Bol_{beta_ell}`, and the previous lemma converts
 that to `L^1`.  The conversion needs the covering hypothesis of equation
 (1.15), which is where it enters this chain. -/
-theorem lintegral_abs_fAError_le {ctx : MainEstimateContext d} {ell : ℕ}
+theorem lintegral_abs_proposition61Remainder_le
+    {ctx : MainEstimateContext d} {ell : ℕ}
     (hcov : LatticeBallsCover d) (h61 : Proposition61At ctx ell) :
     (∫⁻ z : Boltzmann.PhasePoint d,
         ENNReal.ofReal
-          |ctx.data.fAError (ctx.parameters.layerTime ell) z| ∂volume) ≤
+          |ctx.proposition61Remainder ell z| ∂volume) ≤
       volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
         (gaussianMass (ctx.weight ell) d *
           ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell)) := by
@@ -157,10 +158,8 @@ theorem lintegral_abs_fAError_le {ctx : MainEstimateContext d} {ell : ℕ}
   gcongr
   exact h61.2
 
-/-- The approximation and the solution differ in `L^1` by the remainder.
-
-Equation (6.1) is the pointwise identity, so this is the previous bound read
-through it. -/
+/-- The approximation and the solution differ in `L^1` by their canonical
+remainder. This reads the preceding bound through its definition. -/
 theorem lintegral_abs_fA_sub_solution_le {ctx : MainEstimateContext d}
     {ell : ℕ} (hcov : LatticeBallsCover d) (h61 : Proposition61At ctx ell) :
     (∫⁻ z : Boltzmann.PhasePoint d,
@@ -173,12 +172,11 @@ theorem lintegral_abs_fA_sub_solution_le {ctx : MainEstimateContext d}
   have hpt : ∀ z : Boltzmann.PhasePoint d,
       ctx.data.fA (ctx.parameters.layerTime ell) z -
           (ctx.solution (ctx.time ell) z).toReal =
-        ctx.data.fAError (ctx.parameters.layerTime ell) z := by
+        ctx.proposition61Remainder ell z := by
     intro z
-    rw [h61.1 z]
-    ring
+    rfl
   simp only [hpt]
-  exact lintegral_abs_fAError_le hcov h61
+  exact lintegral_abs_proposition61Remainder_le hcov h61
 
 /-- **The `L^1` bound on the approximation.**
 
@@ -215,11 +213,11 @@ theorem lintegral_abs_fA_le {ctx : MainEstimateContext d} {ell : ℕ}
       ENNReal.ofReal |ctx.data.fA (ctx.parameters.layerTime ell) z| ≤
         ctx.solution (ctx.time ell) z +
           ENNReal.ofReal
-            |ctx.data.fAError (ctx.parameters.layerTime ell) z| := by
+            |ctx.proposition61Remainder ell z| := by
     intro z
     have habs : |ctx.data.fA (ctx.parameters.layerTime ell) z| ≤
         (ctx.solution (ctx.time ell) z).toReal +
-          |ctx.data.fAError (ctx.parameters.layerTime ell) z| := by
+          |ctx.proposition61Remainder ell z| := by
       rw [h61.1 z]
       refine (abs_add_le _ _).trans ?_
       rw [abs_of_nonneg ENNReal.toReal_nonneg]
@@ -232,19 +230,19 @@ theorem lintegral_abs_fA_le {ctx : MainEstimateContext d} {ell : ℕ}
       ≤ ∫⁻ z : Boltzmann.PhasePoint d,
           (ctx.solution (ctx.time ell) z +
             ENNReal.ofReal
-              |ctx.data.fAError (ctx.parameters.layerTime ell) z|) ∂volume :=
+              |ctx.proposition61Remainder ell z|) ∂volume :=
         lintegral_mono hpt
     _ = (∫⁻ z : Boltzmann.PhasePoint d,
           ctx.solution (ctx.time ell) z ∂volume) +
           ∫⁻ z : Boltzmann.PhasePoint d,
             ENNReal.ofReal
-              |ctx.data.fAError (ctx.parameters.layerTime ell) z| ∂volume :=
+              |ctx.proposition61Remainder ell z| ∂volume :=
         lintegral_add_left' hmeasSol _
     _ ≤ mass +
           volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
             (gaussianMass (ctx.weight ell) d *
               ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell)) :=
-        add_le_add hmass (lintegral_abs_fAError_le hcov h61)
+        add_le_add hmass (lintegral_abs_proposition61Remainder_le hcov h61)
 
 /-- **Step 3, quantitatively.**
 

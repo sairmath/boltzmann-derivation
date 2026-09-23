@@ -160,15 +160,15 @@ theorem RepresentationNeutralMainEstimates.stepTwo
 
 /-! ## Step 3 -/
 
-/-- Equation (6.1) identifies the approximation-solution difference with the
-remainder controlled by the explicit all-dimensional `L1` premise. -/
+/-- The canonical equation-(6.1) remainder makes the all-dimensional `L1`
+premise a bound on the approximation/solution difference. -/
 private theorem commonLintegral_abs_fA_sub_solution_le_of_remainderL1
     {ctx : MainEstimateCommonContext d} {ell : ℕ}
-    (h61 : CommonProposition61At ctx ell)
+    (_h61 : CommonProposition61At ctx ell)
     (hremainder :
       (∫⁻ z : Boltzmann.PhasePoint d,
           ENNReal.ofReal
-            |ctx.data.fAError (ctx.parameters.layerTime ell) z| ∂volume) ≤
+            |ctx.proposition61Remainder ell z| ∂volume) ≤
         volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
@@ -184,10 +184,9 @@ private theorem commonLintegral_abs_fA_sub_solution_le_of_remainderL1
   have hpt : ∀ z : Boltzmann.PhasePoint d,
       ctx.data.fA (ctx.parameters.layerTime ell) z -
           (ctx.solution (ctx.time ell) z).toReal =
-        ctx.data.fAError (ctx.parameters.layerTime ell) z := by
+        ctx.proposition61Remainder ell z := by
     intro z
-    rw [h61.1 z]
-    ring
+    rfl
   simp only [hpt]
   exact hremainder
 
@@ -198,7 +197,7 @@ private theorem commonTensorPowerGap_le_of_remainderL1
     (hremainder :
       (∫⁻ z : Boltzmann.PhasePoint d,
           ENNReal.ofReal
-            |ctx.data.fAError (ctx.parameters.layerTime ell) z| ∂volume) ≤
+            |ctx.proposition61Remainder ell z| ∂volume) ≤
         volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
@@ -234,7 +233,7 @@ private theorem commonPaperConfigurationTensorPowerGap_le_of_remainderL1
     (hremainder :
       (∫⁻ z : Boltzmann.PhasePoint d,
           ENNReal.ofReal
-            |ctx.data.fAError (ctx.parameters.layerTime ell) z| ∂volume) ≤
+            |ctx.proposition61Remainder ell z| ∂volume) ≤
         volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
@@ -276,7 +275,7 @@ theorem RepresentationNeutralMainEstimates.stepThree
     (hremainder :
       (∫⁻ z : Boltzmann.PhasePoint d,
           ENNReal.ofReal
-            |ctx.data.fAError (ctx.parameters.layerTime ell) z| ∂volume) ≤
+            |ctx.proposition61Remainder ell z| ∂volume) ≤
         volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal

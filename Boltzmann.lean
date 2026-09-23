@@ -675,6 +675,7 @@ import Boltzmann.Estimates.Section10NaturalCapInitialLinks
 import Boltzmann.Estimates.Section10NaturalCapSize
 import Boltzmann.Estimates.Section10RealScaleInitialLinks
 import Boltzmann.Estimates.Section10RealScaleSize
+import Boltzmann.Estimates.Section14ActualRemainder
 import Boltzmann.Estimates.SeparateGainFrequencyDifference
 import Boltzmann.Estimates.SingularVolterra
 import Boltzmann.Estimates.SpatialEssentialDuhamelComparison
@@ -2455,6 +2456,7 @@ import Boltzmann.Main.ActualPointwiseDuhamelRepresentative
 import Boltzmann.Main.ActualTimeJointAllVelocityRepresentative
 import Boltzmann.Main.AllVelocityBolNormBridge
 import Boltzmann.Main.AllVelocitySpatialRepresentative
+import Boltzmann.Main.CanonicalRemainderInitialLayer
 import Boltzmann.Main.CharacteristicUniformSpatialRepresentative
 import Boltzmann.Main.ClosedHorizonIncrementPropagation
 import Boltzmann.Main.ClosedTimeContextFamily

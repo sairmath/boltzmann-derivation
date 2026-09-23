@@ -4995,7 +4995,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Estimates.correlationTruncationGap_le
 #print axioms Boltzmann.Estimates.layerErrorNorm_le_sum_tau
 #print axioms Boltzmann.Estimates.lintegral_ofReal_abs_le_bolNormReal
-#print axioms Boltzmann.Estimates.lintegral_abs_fAError_le
+#print axioms Boltzmann.Estimates.lintegral_abs_proposition61Remainder_le
 #print axioms Boltzmann.Estimates.lintegral_abs_fA_sub_solution_le
 #print axioms Boltzmann.Estimates.lintegral_abs_fA_le
 #print axioms Boltzmann.Estimates.tensorPowerGap_le
@@ -33359,3 +33359,12 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.section15PhysicalNoTwo_of_associated_indicator_ne_zero
 #print axioms Boltzmann.Molecule.PrescribedTopologicalReduction.section15PhysicalNoTwo_parentVia
 #print axioms Boltzmann.Molecule.PrescribedTopologicalReduction.section15PhysicalNoTwo
+
+#print axioms Boltzmann.Estimates.MainEstimateContext.proposition61Remainder
+#print axioms Boltzmann.Estimates.MainEstimateCommonContext.proposition61Remainder
+#print axioms Boltzmann.Estimates.commonProposition61At_iff_exists_remainder
+#print axioms Boltzmann.Estimates.section14_proposition61Remainder_eq_signedSum_sub_solution_add_formulaError
+#print axioms Boltzmann.Estimates.section14FormulaError_bolNorm_le_majorant
+#print axioms Boltzmann.Estimates.section14_proposition61Remainder_bolNorm_le_of_formula316
+#print axioms Boltzmann.Estimates.section14_commonProposition61At_of_formula316
+#print axioms Boltzmann.Estimates.commonProposition61_initialLayer_of_actual_initial_data

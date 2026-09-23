@@ -3274,8 +3274,9 @@ hypotheses and is prohibited.
 neither the phase-space domain nor the closed-ball, Gaussian, or epsilon-power
 constants.  `proposition61L1RemainderBoundAt_of_latticeBallsCover` proves it
 from the old cover and Proposition 6.1, while
-`proposition61L1RemainderBoundAt_iff_difference` identifies it, under equation
-(6.1), with the corresponding approximation-to-solution difference.
+`proposition61L1RemainderBoundAt_iff_difference` now identifies it definitionally
+with the canonical approximation-to-solution difference (C799). The existing
+positional P6.1 argument is retained, but is not used for that identity.
 
 The replacement predicate is not a new cited theorem, paper hypothesis, or
 project axiom, so it adds no row to the external-input summary.  Nor is it

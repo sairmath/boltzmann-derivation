@@ -326,19 +326,12 @@ private theorem canonicalExactLayerZeroContext_mainEstimates
       proposition61 := ?_
       proposition62 := ?_
       proposition63 := ?_ }
-  · simpa [Proposition61Bounds, Proposition61At,
-      canonicalExactLayerZeroContext, canonicalExactLayerZeroData,
-      proposition325DependenciesWithEquation570Cumulant,
-      MainEstimateContext.time, MainEstimateContext.weight,
-      MainEstimateContext.exponent] using estimates.proposition61
+  · change Proposition61Bounds ctx
+    exact estimates.proposition61
   · intro ell hone hL hpast
     have hpast' : ∀ ell' : ℕ, ell' < ell → Proposition61At ctx ell' := by
       intro ell' hell'
-      simpa [Proposition61At, canonicalExactLayerZeroContext,
-        canonicalExactLayerZeroData,
-        proposition325DependenciesWithEquation570Cumulant,
-        MainEstimateContext.time, MainEstimateContext.weight,
-        MainEstimateContext.exponent] using hpast ell' hell'
+      exact hpast ell' hell'
     have hold := estimates.proposition62 ell hone hL hpast'
     have ht := layerTime_ne_zero_of_ne_zero ctx.parameters
       (Nat.ne_of_gt hone)
@@ -445,6 +438,8 @@ private theorem canonicalExactLayerZeroFamily_analyticInputs
       canonicalExactLayerZeroFamily, canonicalExactLayerZeroContext,
       canonicalExactLayerZeroData,
       proposition325DependenciesWithEquation570Cumulant,
+      MainEstimateContext.proposition61Remainder,
+      MainEstimateContext.time, MainEstimateContext.layerCount,
       MainEstimateContext.weight, MainEstimateContext.exponent] using
       inputs.remainderL1 t
   · intro t
@@ -576,19 +571,12 @@ private theorem canonicalExactLayerZeroCommonContext_mainEstimates
       proposition61 := ?_
       proposition62 := ?_
       proposition63 := ?_ }
-  · simpa [CommonProposition61Bounds, CommonProposition61At,
-      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
-      proposition325DependenciesWithEquation570Cumulant,
-      MainEstimateCommonContext.time, MainEstimateCommonContext.weight,
-      MainEstimateCommonContext.exponent] using estimates.proposition61
+  · change CommonProposition61Bounds ctx
+    exact estimates.proposition61
   · intro ell hone hL hpast
     have hpast' : ∀ ell' : ℕ, ell' < ell → CommonProposition61At ctx ell' := by
       intro ell' hell'
-      simpa [CommonProposition61At, canonicalExactLayerZeroCommonContext,
-        canonicalExactLayerZeroData,
-        proposition325DependenciesWithEquation570Cumulant,
-        MainEstimateCommonContext.time, MainEstimateCommonContext.weight,
-        MainEstimateCommonContext.exponent] using hpast ell' hell'
+      exact hpast ell' hell'
     have hold := estimates.proposition62 ell hone hL hpast'
     have ht := layerTime_ne_zero_of_ne_zero ctx.parameters
       (Nat.ne_of_gt hone)
@@ -696,6 +684,9 @@ private theorem canonicalExactLayerZeroCommonFamily_analyticInputs
       canonicalExactLayerZeroCommonFamily,
       canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
       proposition325DependenciesWithEquation570Cumulant,
+      MainEstimateCommonContext.proposition61Remainder,
+      MainEstimateCommonContext.time,
+      MainEstimateCommonContext.layerCount,
       MainEstimateCommonContext.weight,
       MainEstimateCommonContext.exponent] using inputs.remainderL1 t
   · intro t
@@ -760,6 +751,9 @@ private theorem canonicalExactLayerZeroCommonFamily_coreAnalyticInputs
       canonicalExactLayerZeroCommonFamily,
       canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
       proposition325DependenciesWithEquation570Cumulant,
+      MainEstimateCommonContext.proposition61Remainder,
+      MainEstimateCommonContext.time,
+      MainEstimateCommonContext.layerCount,
       MainEstimateCommonContext.weight,
       MainEstimateCommonContext.exponent] using inputs.remainderL1 t
   · intro t

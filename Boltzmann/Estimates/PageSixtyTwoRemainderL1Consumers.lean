@@ -4,8 +4,9 @@ import Boltzmann.Estimates.PageSixtyTwoRemainderL1Boundary
 # Direct Step-3 consumers of the page-62 remainder `L1` boundary
 
 This module replaces the dimension-dependent lattice-cover premise at the
-three direct Step-3 consumers by `Proposition61L1RemainderBoundAt`.  Equation
-(6.1) transports that boundary to the one-particle approximation/solution
+three direct Step-3 consumers by `Proposition61L1RemainderBoundAt`.  The
+canonical equation-(6.1) remainder identifies that boundary with the
+one-particle approximation/solution
 gap, after which the existing integral and tensor-product arguments apply
 without changing their domains, constants, epsilon powers, or conclusions.
 
@@ -25,7 +26,7 @@ noncomputable section
 
 variable {d : ℕ}
 
-/-- Equation (6.1) transports the direct remainder boundary to the
+/-- The direct canonical remainder boundary is the
 one-particle approximation/solution gap. -/
 private theorem lintegral_abs_fA_sub_solution_le_of_remainderL1
     {ctx : MainEstimateContext d} {ell : ℕ}
@@ -66,11 +67,11 @@ theorem lintegral_abs_fA_le_of_remainderL1
       ENNReal.ofReal |ctx.data.fA (ctx.parameters.layerTime ell) z| ≤
         ctx.solution (ctx.time ell) z +
           ENNReal.ofReal
-            |ctx.data.fAError (ctx.parameters.layerTime ell) z| := by
+            |ctx.proposition61Remainder ell z| := by
     intro z
     have habs : |ctx.data.fA (ctx.parameters.layerTime ell) z| ≤
         (ctx.solution (ctx.time ell) z).toReal +
-          |ctx.data.fAError (ctx.parameters.layerTime ell) z| := by
+          |ctx.proposition61Remainder ell z| := by
       rw [h61.1 z]
       refine (abs_add_le _ _).trans ?_
       rw [abs_of_nonneg ENNReal.toReal_nonneg]
@@ -84,13 +85,13 @@ theorem lintegral_abs_fA_le_of_remainderL1
         ∫⁻ z : Boltzmann.PhasePoint d,
           (ctx.solution (ctx.time ell) z +
             ENNReal.ofReal
-              |ctx.data.fAError (ctx.parameters.layerTime ell) z|) ∂volume :=
+              |ctx.proposition61Remainder ell z|) ∂volume :=
       lintegral_mono hpointwise
     _ = (∫⁻ z : Boltzmann.PhasePoint d,
           ctx.solution (ctx.time ell) z ∂volume) +
           ∫⁻ z : Boltzmann.PhasePoint d,
             ENNReal.ofReal
-              |ctx.data.fAError (ctx.parameters.layerTime ell) z| ∂volume :=
+              |ctx.proposition61Remainder ell z| ∂volume :=
       lintegral_add_left' hmeasSol _
     _ ≤ mass +
           volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *

@@ -1,5 +1,26 @@
 # Paper-to-Lean crosswalk
 
+## C799: faithful P6.1 remainder and actual initial-layer consumer
+
+C798 is COMPLETE and ACTUALLY PUSHED at 4c5b5d1d; its earlier pending
+snapshots are historical. C799 separates equation (3.16)'s formula error
+from (6.1)'s canonical fA-minus-solution remainder, preserving both P3.25
+formula modules. Page-62 consumers use the same corrected remainder.
+The actual (3.16) identity now supplies the exact Section-14 decomposition
+and its concrete T/TError norm consumer. The existing matched initial
+datum and Cauchy condition supply zero-layer P6.1 without a new hinit.
+[Declarations, paper correspondence, consumers and residuals](CANONICAL_SECTION6_REMAINDER_C799.md).
+Production c799-canonical-remainder-strict-retry2: actual completed exit zero, build 75.036s,
+all twelve actual-path strict checks 152.21s (ten sources,
+umbrella and global audit). ROOT receipt QA passed; source/index tree
+1043b9c9ee7222f7ef67f0fde8d5512eed6241ac; exact strict-results SHA256
+29e900d9b0d45418ccbf8a0a5a44be01372785b81b85515f54a562620e9dab93.
+Final unchanged stable-index verification and safe push are pending at this snapshot.
+This is not positive-layer P6.1
+or Theorem 1 closure. The actual molecular estimates, all-layer induction,
+actual P3.25 realization, remaining P6.2/P6.3 and all-dimensional final
+analytic bridge remain internal. Only agreed Alexander/BFK are external.
+
 ## C798: verified Section 15 actual literal-input delivery integration
 
 The actual finite regular history component now supplies every native cell's
@@ -12640,7 +12661,7 @@ dependencies.  The reviewed module has SHA-256
 | Equation (1.15), Euclidean unit balls centered at `Z^d` | `Boltzmann.Estimates.latticeBallsCover_iff_dimension_le_four` | The cover required by the existing `Bol`-to-`L1` proof holds exactly for `d <= 4`.  Nearest-integer rounding proves the closed-ball endpoint `d = 4`; the half-integer cell center disproves the cover for every `5 <= d`.  This records a genuine obstruction in the printed all-dimensional formula and does not replace the balls by cubes, enlarge their radius, or refine the lattice. |
 | Equations (6.1)-(6.2), page-62 Step 3 | `Boltzmann.Estimates.Proposition61L1RemainderBoundAt` | The predicate is the exact phase-space `L1` bound for `(f^A)^rem`, with the same closed-unit-ball volume, Gaussian mass at `beta_ell`, and epsilon exponent as the existing conditional conversion.  It is meaningful in every dimension but is not asserted unconditionally. |
 | Existing conditional Step-3 conversion | `Boltzmann.Estimates.proposition61L1RemainderBoundAt_of_latticeBallsCover` | The old route from `LatticeBallsCover d` and `Proposition61At` implies the replacement boundary without changing any constant or domain. |
-| Equation (6.1), approximation/remainder identity | `Boltzmann.Estimates.proposition61L1RemainderBoundAt_iff_difference` | Given the exact pointwise Proposition-6.1 identity, the remainder boundary is equivalent to the same `L1` bound for `f^A - f`. |
+| Equation (6.1), approximation/remainder identity | `Boltzmann.Estimates.proposition61L1RemainderBoundAt_iff_difference` | The canonical remainder makes this the definitionally identical `L1` bound for `f^A - f`; the positional P6.1 parameter is retained for existing callers, but is not needed for this identity (C799). |
 | Equations (6.1)-(6.2), direct page-62 Step-3 consumers | `Boltzmann.Estimates.lintegral_abs_fA_le_of_remainderL1`, `Boltzmann.Estimates.tensorPowerGap_le_of_remainderL1`, `Boltzmann.Estimates.paperConfigurationTensorPowerGap_le_of_remainderL1` | Each theorem has the previous consumer's domain, constants, epsilon exponent, and conclusion; only the cover premise is replaced by the exact remainder boundary. |
 | Printed page 62, five-step explicit final assembly | `Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_explicit_of_remainderL1` | The complete explicit conclusion and every other analytic premise are unchanged; the terminal Step-3 input is the explicit `Proposition61L1RemainderBoundAt ctx ctx.layerCount`. |
 | Printed page 62, named five-term budget | `Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1` | This is the definitionally equal named-budget form of the same conditional assembly and retains the exact equation-(1.18) left-hand side. |
