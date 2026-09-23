@@ -2750,6 +2750,7 @@ import Boltzmann.Molecule.ActualAncestorClockVolume
 import Boltzmann.Molecule.ActualAncestorProjectedClockBound
 import Boltzmann.Molecule.ActualAncestorWeightSummability
 import Boltzmann.Molecule.ActualAnchoredOAngularSource
+import Boltzmann.Molecule.ActualAttachedPrefixSuccessor
 import Boltzmann.Molecule.ActualBothChildClassAllocation
 import Boltzmann.Molecule.ActualBothChildClassFamily
 import Boltzmann.Molecule.ActualBothChildConsumedUnion
@@ -2817,6 +2818,9 @@ import Boltzmann.Molecule.ActualEmptyWeightBoundaryCompatibility
 import Boltzmann.Molecule.ActualExactClusterRankSum
 import Boltzmann.Molecule.ActualExplorationFrontier
 import Boltzmann.Molecule.ActualFeedbackClusterAlignment
+import Boltzmann.Molecule.ActualFinitePrefixIntegral
+import Boltzmann.Molecule.ActualFinitePrefixRadialReadback
+import Boltzmann.Molecule.ActualFinitePrefixSuccessor
 import Boltzmann.Molecule.ActualFixedChildJointPairing
 import Boltzmann.Molecule.ActualFixedChildJointSource
 import Boltzmann.Molecule.ActualFixedChildKernelRootTransport
@@ -2901,6 +2905,7 @@ import Boltzmann.Molecule.ActualNativeBottomRootPair
 import Boltzmann.Molecule.ActualNativeComplementProfileLimit
 import Boltzmann.Molecule.ActualNativeOneFixedOInsertion
 import Boltzmann.Molecule.ActualNativePointwiseConsumed
+import Boltzmann.Molecule.ActualNativePolarPrefix
 import Boltzmann.Molecule.ActualNativeProfileCompactLimit
 import Boltzmann.Molecule.ActualNativeTerminalProfileLimit
 import Boltzmann.Molecule.ActualNativeUnionProfileLimit
@@ -2969,6 +2974,12 @@ import Boltzmann.Molecule.ActualPartialDeletionLiteralInput
 import Boltzmann.Molecule.ActualPartialDeletionSplitConsumer
 import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
 import Boltzmann.Molecule.ActualPartnerEarlierState
+import Boltzmann.Molecule.ActualPrefixAngularMeasure
+import Boltzmann.Molecule.ActualPrefixClockMarginal
+import Boltzmann.Molecule.ActualPrefixFreshness
+import Boltzmann.Molecule.ActualPrefixJointDensity
+import Boltzmann.Molecule.ActualPrefixPolarAppend
+import Boltzmann.Molecule.ActualPrefixPolarCoordinate
 import Boltzmann.Molecule.ActualProjectedClockBound
 import Boltzmann.Molecule.ActualProjectedClockDomain
 import Boltzmann.Molecule.ActualProjectedRootClockSections
@@ -3081,6 +3092,7 @@ import Boltzmann.Molecule.ActualVectorDeletionCutReadback
 import Boltzmann.Molecule.ActualVectorJointCutReadback
 import Boltzmann.Molecule.ActualVectorRootBasisTransport
 import Boltzmann.Molecule.ActualVectorSourceProfileFactors
+import Boltzmann.Molecule.ActualWholeNativePrefixIntegral
 import Boltzmann.Molecule.AllLineAtomPrefixAssembledMotion
 import Boltzmann.Molecule.AllLineAtomPrefixBondOrientation
 import Boltzmann.Molecule.AllLineAtomPrefixBottomInput
@@ -5334,6 +5346,7 @@ import Boltzmann.Molecule.ExtendedReductionUniformSuccessorContactExclusion
 import Boltzmann.Molecule.ExtendedReductionWholeWordRigidityAE
 import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
 import Boltzmann.Molecule.FiniteEnumerationOfFinite
+import Boltzmann.Molecule.FiniteOriginalRadialRemainder
 import Boltzmann.Molecule.FiniteTailResidualAlgebra
 import Boltzmann.Molecule.FiniteTailResidualTransport
 import Boltzmann.Molecule.FiniteTouchOrderNaturality
@@ -5463,6 +5476,7 @@ import Boltzmann.Molecule.NativeJointBoundaryReordering
 import Boltzmann.Molecule.NativeOrderedDensityWindowBound
 import Boltzmann.Molecule.NativePartnerEquatorSurface
 import Boltzmann.Molecule.NativePositionResidualReadback
+import Boltzmann.Molecule.NativePrefixMeasurability
 import Boltzmann.Molecule.NativeResidualJointJacobianMeasurable
 import Boltzmann.Molecule.NativeResidualPaperExponent
 import Boltzmann.Molecule.NativeTerminalPositionExactDensity
@@ -5621,6 +5635,7 @@ import Boltzmann.Molecule.PhysicalOpenGapWordNullImage
 import Boltzmann.Molecule.PhysicalPriorityBranchTransferIntegral
 import Boltzmann.Molecule.PiCoordinateEventTransport
 import Boltzmann.Molecule.PointwiseNondegenerateSerialSupport
+import Boltzmann.Molecule.PrefixAngularPacking
 import Boltzmann.Molecule.PrescribedReductionIsoTransport
 import Boltzmann.Molecule.PrescribedReductionLineParticleEquiv
 import Boltzmann.Molecule.PrintedIncomingContactAlmostEverywhere
@@ -5643,6 +5658,7 @@ import Boltzmann.Molecule.Remark513Normalization
 import Boltzmann.Molecule.Remark513NormalizedOrbit
 import Boltzmann.Molecule.Remark513OrbitAverage
 import Boltzmann.Molecule.Remark513OrbitTransport
+import Boltzmann.Molecule.RetainedMarginalNativePolar
 import Boltzmann.Molecule.RootClockMoment
 import Boltzmann.Molecule.RootDescent
 import Boltzmann.Molecule.RootDescentLabels

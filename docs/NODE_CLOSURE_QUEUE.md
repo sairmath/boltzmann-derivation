@@ -1,5 +1,27 @@
 # Node closure queue and reviewer handoff
 
+## C802: SAME actual whole source through the finite native polar execution
+
+`exists_actual_whole_source_eq_native_prefix` selects ONE actual common
+presentation/tag family before all analytical inputs and proves the original
+whole-source integral equals EVERY actual finite polar prefix, including its
+full length and the empty selected case. `finitePrefixIntegral_succ` consumes
+actual next-clock extraction, actual copied-anchor polar integration, complete
+state/weight/clock append and scalar-one angular parameter transport. No
+source/factor/clock-alignment/measurable-test premise is added. SAME Q,
+original fixed and empty components, all signed clocks, vector profiles,
+original radius Jacobians and epsilon factors remain explicit.
+[Actual declarations, consumers and residuals](ACTUAL_FINITE_NATIVE_PREFIX_C802.md).
+Production4817 REAPED actual0: build197.01s /
+all18 actual-path strict213.346s,
+16 sources plus umbrella and complete35756-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+2b879a31a05d1812f27fa775de5d33527fcf1964; strict-results SHA256
+f2434d3fa6b7e9637fcda3a7f590b54930773a701b2b3681bdab72fbad41d850.
+Unchanged stable-index final verification and C802 commit/push remain pending.
+C801 is already verified and actually pushed at510a7ea7. The native COMMON contact-limit/operator identification remains
+internal; this positive-profile identity is not full P8.18/P6.2/Theorem 1.
+
 ## C801: actual joint source, native angular integral and common limit
 
 One common actual presentation now supplies all selected complementary rows,
