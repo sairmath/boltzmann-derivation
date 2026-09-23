@@ -286,7 +286,9 @@ import Boltzmann.Estimates.ActualSingletonOAngularImage
 import Boltzmann.Estimates.ActualSingletonOProjectedAngularImage
 import Boltzmann.Estimates.ActualSolutionCharacteristicL1
 import Boltzmann.Estimates.ActualSolutionFreeTransportL1
+import Boltzmann.Estimates.ActualSourceGaussianAngularConsumer
 import Boltzmann.Estimates.ActualSourceGaussianPrefactor
+import Boltzmann.Estimates.ActualSourceSelectedFluxGaussian
 import Boltzmann.Estimates.ActualSplitDeletionEnergy
 import Boltzmann.Estimates.ActualSupportLogPowers
 import Boltzmann.Estimates.ActualThirtyThreeAComponentSharpGain
@@ -2755,6 +2757,7 @@ import Boltzmann.Molecule.ActualAncestorClockVolume
 import Boltzmann.Molecule.ActualAncestorProjectedClockBound
 import Boltzmann.Molecule.ActualAncestorWeightSummability
 import Boltzmann.Molecule.ActualAnchoredOAngularSource
+import Boltzmann.Molecule.ActualAngularSourceMajorant
 import Boltzmann.Molecule.ActualAngularVelocityClockRestriction
 import Boltzmann.Molecule.ActualAngularVelocityRestriction
 import Boltzmann.Molecule.ActualAttachedPrefixSuccessor

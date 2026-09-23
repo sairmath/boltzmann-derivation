@@ -1,5 +1,28 @@
 # Paper-to-Lean crosswalk
 
+## C808: actual source Gaussian angular application
+
+The original selected incoming flux is absorbed into the bottom Gaussian
+on its OWN scheduled source. The actual O angular consumer now applies
+that bound internally on the SAME once-chosen presentation, with one B
+and all original projected-clock estimates. Its good-event transport
+removes the helper's supplied flux-majorant premise without dividing by
+a density or normalizing the complete backward/future kernels.
+[Actual declarations, original inputs, removed premises and consumers](ACTUAL_SOURCE_GAUSSIAN_ANGULAR_C808.md).
+Production51363 REAPED actual0: build61.136s /
+all5 actual-path strict109.658s,
+3 sources plus umbrella and complete35850-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+494503707dc68e29b1772052f9cde6dc098be9fd; strict-results SHA256
+8215421e6bb4878bbc2618d2089cb4bbceddade177bd82e1fc013bc4e37a7236.
+Unchanged stable-index final verification and C808 commit/push remain pending.
+C807 COMPLETE and ACTUALLY PUSHED1307c2e2; full125.870s actual0,
+log5be8beec0d662db61b9a5dee675aedac52454958f74153cffe2ea1170ecdfa11.
+Do not repeat completed gates from historical pending prose. This proves
+the first Gaussian absorption step of (9.68) on an actual source, not its
+full all-end dyadic decomposition, joint multi-angle/mixed-C (9.74),
+remaining-operator pairing, full P8.18/P6.2 or Theorem1.
+
 ## C807: actual original-source Gaussian and projected angular clock
 
 The actual singleton O angular consumer now restricts BOTH velocity and
