@@ -1,5 +1,29 @@
 # Statement review and freeze ledger
 
+## C812: actual singleton-O angular volume application
+
+The SAME C811 dyadic family now supplies its actual velocity-volume and
+B-weighted projected-clock bounds. The literal angular continuation is
+bounded by a velocity/time/sphere supremum while retaining BOTH outer
+native integrals and the complete backward/future kernels. Only after
+replacing these volumes by the explicit finite K_n is K_n extracted.
+[Declarations, original hypotheses, removed premises and consumers](ACTUAL_DYADIC_VOLUME_APPLICATION_C812.md).
+Production64435 REAPED actual0: build51.95s /
+all4 actual-path strict89.615s,
+2 sources plus umbrella and complete35866-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+8a8e7c835e394b1dfda0f32c7abf45419a36e53a; strict-results SHA256
+3515aa45c8eb7f46330a1fb0e678d49e0960a82c0dd523b0f71b8488b19372fd.
+Unchanged stable-index final verification and C812 commit/push remain pending.
+C811 COMPLETE and ACTUALLY PUSHED e3da0516; unchanged full75.588s actual0,
+log663d1513f411b47d4adeebcc78e7fc120ce9999a8672905c410a3fce7c522089.
+Original Q, epsilon, end-labelled dyadic indicators, signed clocks,
+fixed/empty ends and all chosen geometry remain. No remaining kernel
+mass or operator norm is assumed one/finite; H_n stays complete and may
+be infinite. No Gaussian/polynomial absorption or end-count shortcut.
+Multiple/mixed (9.74), remaining native-word (9.77), full P8.18/P6.2
+and Theorem1 remain internal/open, not external certificate assumptions.
+
 ## C811: actual end-labelled dyadic angular application and supremum
 
 Actual source-side localization Q_n=1_Cn Q exp((gamma/2) E_allEnds)
