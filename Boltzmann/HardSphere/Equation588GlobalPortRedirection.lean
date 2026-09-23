@@ -23,6 +23,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -37,7 +38,7 @@ theorem equation588TaggedPortOccurrence_nonempty
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence) :
     ¬ Equation588PushoutLineOccurrenceIsEmpty
       (equation588TaggedEdgeOccurrence sequence
@@ -76,7 +77,7 @@ theorem equation588TaggedPort_eq_globalCompressionBoundaryPort_of_edge_eq
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (boundary : Equation588GlobalCompressionBoundaryRole sequence)
     (port : Equation588TaggedPort sequence)
     (edgeEq : equation588TaggedPortEdge sequence port =
@@ -161,7 +162,7 @@ theorem equation588TaggedPortEdge_consumed_iff_existsUnique_boundaryPort
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence) :
     Equation588TaggedEdgeConsumed
         (equation588TaggedPortEdge sequence port) ↔
@@ -188,7 +189,7 @@ noncomputable def equation588GlobalCompressionBoundaryOfConsumedPort
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence)
     (consumed : Equation588TaggedEdgeConsumed
       (equation588TaggedPortEdge sequence port)) :
@@ -201,7 +202,7 @@ noncomputable def equation588GlobalCompressionBoundaryOfConsumedPort
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence)
     (consumed : Equation588TaggedEdgeConsumed
       (equation588TaggedPortEdge sequence port)) :
@@ -218,7 +219,7 @@ theorem equation588GlobalCompressionBoundaryOfConsumedPort_eq
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence)
     (consumed : Equation588TaggedEdgeConsumed
       (equation588TaggedPortEdge sequence port))
@@ -238,7 +239,7 @@ abbrev Equation588SurvivingTaggedPort
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :=
+      Section15StructuralSequence parameters ell H) :=
   {port : Equation588TaggedPort sequence //
     Equation588TaggedEdgeSurvives
       (equation588TaggedPortEdge sequence port)}
@@ -249,7 +250,7 @@ noncomputable def equation588TaggedPortPartition
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence) :
     Equation588SurvivingTaggedPort sequence ⊕
       Equation588GlobalCompressionBoundaryRole sequence := by
@@ -266,7 +267,7 @@ noncomputable def equation588TaggedPortPartition
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence)
     (survives : Equation588TaggedEdgeSurvives
       (equation588TaggedPortEdge sequence port)) :
@@ -278,7 +279,7 @@ noncomputable def equation588TaggedPortPartition
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (boundary : Equation588GlobalCompressionBoundaryRole sequence) :
     equation588TaggedPortPartition
         (equation588GlobalCompressionBoundaryPort boundary) =
@@ -300,7 +301,7 @@ noncomputable def equation588TaggedPortEquivSurvivingOrBoundary
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     Equation588TaggedPort sequence ≃
       Equation588SurvivingTaggedPort sequence ⊕
         Equation588GlobalCompressionBoundaryRole sequence where
@@ -326,7 +327,7 @@ theorem equation588TaggedPortPartition_eq_source_iff
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence)
     (surviving : Equation588SurvivingTaggedPort sequence) :
     equation588TaggedPortPartition port = Sum.inl surviving ↔
@@ -352,7 +353,7 @@ theorem equation588TaggedPortPartition_eq_boundary_iff
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence)
     (boundary : Equation588GlobalCompressionBoundaryRole sequence) :
     equation588TaggedPortPartition port = Sum.inr boundary ↔
@@ -382,7 +383,7 @@ noncomputable def equation588GlobalPortEdge
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence) :
     Equation588GlobalEdgeSlot sequence :=
   match equation588TaggedPortPartition port with
@@ -394,7 +395,7 @@ noncomputable def equation588GlobalPortEdge
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence)
     (survives : Equation588TaggedEdgeSurvives
       (equation588TaggedPortEdge sequence port)) :
@@ -407,7 +408,7 @@ noncomputable def equation588GlobalPortEdge
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (boundary : Equation588GlobalCompressionBoundaryRole sequence) :
     equation588GlobalPortEdge
         (equation588GlobalCompressionBoundaryPort boundary) =
@@ -421,7 +422,7 @@ theorem equation588GlobalPortEdge_eq_source_iff
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence)
     (edge : Equation588SurvivingTaggedEdge sequence) :
     equation588GlobalPortEdge port = Sum.inl edge ↔
@@ -454,7 +455,7 @@ theorem equation588GlobalPortEdge_eq_bond_iff
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence)
     (bond : Equation588GlobalCompressionBond sequence) :
     equation588GlobalPortEdge port = Sum.inr (Sum.inl bond) ↔
@@ -485,7 +486,7 @@ theorem equation588GlobalPortEdge_ne_allEmpty
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence)
     (line : Equation588AllEmptyPushoutLine sequence) :
     equation588GlobalPortEdge port ≠ Sum.inr (Sum.inr line) := by
@@ -505,7 +506,7 @@ theorem equation588GlobalPortEdge_owner
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (port : Equation588TaggedPort sequence) :
     equation588GlobalEdgeSlotOwner sequence
         (equation588GlobalPortEdge port) =
@@ -545,7 +546,7 @@ abbrev Equation588GlobalEdgeSlotPortFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (slot : Equation588GlobalEdgeSlot sequence) :=
   {port : Equation588TaggedPort sequence //
     equation588GlobalPortEdge port = slot}
@@ -555,7 +556,7 @@ abbrev Equation588TaggedEdgePortFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588TaggedEdge sequence) :=
   {port : Equation588TaggedPort sequence //
     equation588TaggedPortEdge sequence port = edge}
@@ -564,7 +565,7 @@ noncomputable instance equation588GlobalEdgeSlotPortFiberFintype
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (slot : Equation588GlobalEdgeSlot sequence) :
     Fintype (Equation588GlobalEdgeSlotPortFiber slot) :=
   Fintype.ofFinite _
@@ -573,7 +574,7 @@ noncomputable instance equation588TaggedEdgePortFiberFintype
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588TaggedEdge sequence) :
     Fintype (Equation588TaggedEdgePortFiber edge) :=
   Fintype.ofFinite _
@@ -584,7 +585,7 @@ def equation588GlobalSourceSlotPortFiberEquiv
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (edge : Equation588SurvivingTaggedEdge sequence) :
     Equation588GlobalEdgeSlotPortFiber (Sum.inl edge) ≃
       Equation588TaggedEdgePortFiber edge.1 where
@@ -601,7 +602,7 @@ theorem equation588GlobalBondPortFiber_existsUnique_role
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (bond : Equation588GlobalCompressionBond sequence)
     (port : Equation588GlobalEdgeSlotPortFiber
       (Sum.inr (Sum.inl bond))) :
@@ -624,7 +625,7 @@ noncomputable def equation588GlobalCompressionBondRoleEquivPortFiber
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (bond : Equation588GlobalCompressionBond sequence) :
     Equation588MatchedEndRoleTag ≃
       Equation588GlobalEdgeSlotPortFiber (Sum.inr (Sum.inl bond)) where
@@ -651,7 +652,7 @@ def equation588GlobalAllEmptySlotPortFiberEquivEmpty
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (line : Equation588AllEmptyPushoutLine sequence) :
     Equation588GlobalEdgeSlotPortFiber (Sum.inr (Sum.inr line)) ≃ Empty where
   toFun port := False.elim
@@ -667,7 +668,7 @@ line of that boundary. -/
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (boundary : Equation588GlobalCompressionBoundaryRole sequence) :
     equation588GlobalEdgeSlotOwner sequence
         (equation588GlobalPortEdge
@@ -682,7 +683,7 @@ prescribed by its role. -/
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (boundary : Equation588GlobalCompressionBoundaryRole sequence) :
     equation588TaggedPortSide sequence
         (equation588GlobalCompressionBoundaryPort boundary) =
@@ -692,5 +693,654 @@ prescribed by its role. -/
   equation588GlobalCompressionBoundaryPort_side boundary
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+noncomputable abbrev equation588GlobalCompressionBoundaryOfConsumedPort :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (port :
+              @Equation588TaggedPort parameters ell H
+                sequence) →
+            @Equation588TaggedEdgeConsumed parameters ell H
+                sequence
+                (@equation588TaggedPortEdge parameters ell H
+                  sequence port) →
+              @Equation588GlobalCompressionBoundaryRole parameters ell H
+                sequence :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalCompressionBoundaryOfConsumedPort parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588GlobalCompressionBoundaryOfConsumedPort_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence)
+    (consumed :
+      @Equation588TaggedEdgeConsumed parameters ell H
+        sequence
+        (@equation588TaggedPortEdge parameters ell H
+          sequence port))
+    (boundary :
+      @Equation588GlobalCompressionBoundaryRole parameters ell H
+        sequence),
+    Eq.{1} port
+        (@equation588GlobalCompressionBoundaryPort parameters ell H
+          sequence boundary) →
+      Eq.{1}
+        (@equation588GlobalCompressionBoundaryOfConsumedPort parameters ell H
+          sequence port consumed)
+        boundary :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalCompressionBoundaryOfConsumedPort_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588GlobalCompressionBoundaryOfConsumedPort_port :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence)
+    (consumed :
+      @Equation588TaggedEdgeConsumed parameters ell H
+        sequence
+        (@equation588TaggedPortEdge parameters ell H
+          sequence port)),
+    Eq.{1}
+      (@equation588GlobalCompressionBoundaryPort parameters ell H
+        sequence
+        (@equation588GlobalCompressionBoundaryOfConsumedPort parameters ell H
+          sequence port consumed))
+      port :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalCompressionBoundaryOfConsumedPort_port parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588GlobalEdgeSlotPortFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588GlobalEdgeSlot parameters ell H
+              sequence →
+            Type :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588GlobalEdgeSlotPortFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable instance equation588GlobalEdgeSlotPortFiberFintype :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (slot :
+              @Equation588GlobalEdgeSlot parameters ell H
+                sequence) →
+            Fintype.{0}
+              (@Equation588GlobalEdgeSlotPortFiber parameters ell H
+                sequence slot) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalEdgeSlotPortFiberFintype parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588GlobalAllEmptySlotPortFiberEquivEmpty :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (line :
+              @Equation588AllEmptyPushoutLine parameters ell H
+                sequence) →
+            Equiv.{1, 1}
+              (@Equation588GlobalEdgeSlotPortFiber parameters ell H
+                sequence
+                (Sum.inr.{0, 0} (Sum.inr.{0, 0} line)))
+              Empty :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalAllEmptySlotPortFiberEquivEmpty parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588GlobalBondPortFiber_existsUnique_role :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (bond :
+      @Equation588GlobalCompressionBond parameters ell H
+        sequence)
+    (port :
+      @Equation588GlobalEdgeSlotPortFiber parameters ell H
+        sequence
+        (Sum.inr.{0, 0} (Sum.inl.{0, 0} bond))),
+    ExistsUnique.{1} fun (role : Equation588MatchedEndRoleTag) =>
+      Eq.{1} (Subtype.val.{1} port)
+        (@equation588GlobalCompressionBoundaryPort parameters ell H
+          sequence
+          (Prod.mk.{0, 0} bond role)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalBondPortFiber_existsUnique_role parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588GlobalCompressionBondRoleEquivPortFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (bond :
+              @Equation588GlobalCompressionBond parameters ell H
+                sequence) →
+            Equiv.{1, 1} Equation588MatchedEndRoleTag
+              (@Equation588GlobalEdgeSlotPortFiber parameters ell H
+                sequence
+                (Sum.inr.{0, 0} (Sum.inl.{0, 0} bond))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalCompressionBondRoleEquivPortFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588GlobalPortEdge :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588TaggedPort parameters ell H
+              sequence →
+            @Equation588GlobalEdgeSlot parameters ell H
+              sequence :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalPortEdge parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588GlobalPortEdge_boundaryPort :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (boundary :
+      @Equation588GlobalCompressionBoundaryRole parameters ell H
+        sequence),
+    Eq.{1}
+      (@equation588GlobalPortEdge parameters ell H
+        sequence
+        (@equation588GlobalCompressionBoundaryPort parameters ell H
+          sequence boundary))
+      (Sum.inr.{0, 0} (Sum.inl.{0, 0} (Prod.fst.{0, 0} boundary))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalPortEdge_boundaryPort parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588GlobalPortEdge_boundaryPort_owner :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (boundary :
+      @Equation588GlobalCompressionBoundaryRole parameters ell H
+        sequence),
+    Eq.{1}
+      (@equation588GlobalEdgeSlotOwner parameters ell H
+        sequence
+        (@equation588GlobalPortEdge parameters ell H
+          sequence
+          (@equation588GlobalCompressionBoundaryPort parameters ell H
+            sequence boundary)))
+      (Sigma.fst.{0, 0} (Prod.fst.{0, 0} boundary)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalPortEdge_boundaryPort_owner parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588GlobalPortEdge_boundaryPort_side :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (boundary :
+      Equation588GlobalCompressionBoundaryRole
+        sequence),
+    Eq.{1}
+      (equation588TaggedPortSide
+        sequence
+        (equation588GlobalCompressionBoundaryPort boundary))
+      (match Prod.snd.{0, 0} boundary with
+      | Equation588MatchedEndRoleTag.leftTop => Side.top
+      | Equation588MatchedEndRoleTag.rightBottom => Side.bottom) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalPortEdge_boundaryPort_side parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588GlobalPortEdge_eq_bond_iff :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence)
+    (bond :
+      @Equation588GlobalCompressionBond parameters ell H
+        sequence),
+    Eq.{1}
+        (@equation588GlobalPortEdge parameters ell H
+          sequence port)
+        (Sum.inr.{0, 0} (Sum.inl.{0, 0} bond)) ↔
+      Exists.{1} fun (role : Equation588MatchedEndRoleTag) =>
+        Eq.{1} port
+          (@equation588GlobalCompressionBoundaryPort parameters ell H
+            sequence
+            (Prod.mk.{0, 0} bond role)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalPortEdge_eq_bond_iff parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588GlobalPortEdge_eq_source_iff :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence)
+    (edge :
+      @Equation588SurvivingTaggedEdge parameters ell H
+        sequence),
+    Eq.{1}
+        (@equation588GlobalPortEdge parameters ell H
+          sequence port)
+        (Sum.inl.{0, 0} edge) ↔
+      Eq.{1}
+        (@equation588TaggedPortEdge parameters ell H
+          sequence port)
+        (Subtype.val.{1} edge) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalPortEdge_eq_source_iff parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588GlobalPortEdge_ne_allEmpty :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence)
+    (line :
+      @Equation588AllEmptyPushoutLine parameters ell H
+        sequence),
+    Ne.{1}
+      (@equation588GlobalPortEdge parameters ell H
+        sequence port)
+      (Sum.inr.{0, 0} (Sum.inr.{0, 0} line)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalPortEdge_ne_allEmpty parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588GlobalPortEdge_of_survives :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence)
+    (survives :
+      @Equation588TaggedEdgeSurvives parameters ell H
+        sequence
+        (@equation588TaggedPortEdge parameters ell H
+          sequence port)),
+    Eq.{1}
+      (@equation588GlobalPortEdge parameters ell H
+        sequence port)
+      (Sum.inl.{0, 0}
+        (Subtype.mk.{1}
+          (@equation588TaggedPortEdge parameters ell H
+            sequence port)
+          survives)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalPortEdge_of_survives parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588GlobalPortEdge_owner :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence),
+    Eq.{1}
+      (@equation588GlobalEdgeSlotOwner parameters ell H
+        sequence
+        (@equation588GlobalPortEdge parameters ell H
+          sequence port))
+      (@equation588PushoutLineMk parameters ell H
+        sequence
+        (@equation588TaggedEdgeOwner parameters ell H
+          sequence
+          (@equation588TaggedPortEdge parameters ell H
+            sequence port))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalPortEdge_owner parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588SurvivingTaggedPort :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.Equation588SurvivingTaggedPort parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588TaggedEdgePortFiber :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588TaggedEdge parameters ell H
+              sequence →
+            Type :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588TaggedEdgePortFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable instance equation588TaggedEdgePortFiberFintype :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (edge :
+              @Equation588TaggedEdge parameters ell H
+                sequence) →
+            Fintype.{0}
+              (@Equation588TaggedEdgePortFiber parameters ell H
+                sequence edge) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedEdgePortFiberFintype parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588GlobalSourceSlotPortFiberEquiv :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          (edge :
+              @Equation588SurvivingTaggedEdge parameters ell H
+                sequence) →
+            Equiv.{1, 1}
+              (@Equation588GlobalEdgeSlotPortFiber parameters ell H
+                sequence
+                (Sum.inl.{0, 0} edge))
+              (@Equation588TaggedEdgePortFiber parameters ell H
+                sequence
+                (Subtype.val.{1} edge)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalSourceSlotPortFiberEquiv parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588TaggedPort_eq_globalCompressionBoundaryPort_of_edge_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (boundary :
+      @Equation588GlobalCompressionBoundaryRole parameters ell H
+        sequence)
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence),
+    Eq.{1}
+        (@equation588TaggedPortEdge parameters ell H
+          sequence port)
+        (@equation588GlobalCompressionBoundaryEdgeByRole parameters ell H
+          sequence
+          (Prod.fst.{0, 0} boundary) (Prod.snd.{0, 0} boundary)) →
+      Eq.{1} port
+        (@equation588GlobalCompressionBoundaryPort parameters ell H
+          sequence boundary) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedPort_eq_globalCompressionBoundaryPort_of_edge_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588TaggedPortEdge_consumed_iff_existsUnique_boundaryPort :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence),
+    @Equation588TaggedEdgeConsumed parameters ell H
+        sequence
+        (@equation588TaggedPortEdge parameters ell H
+          sequence port) ↔
+      ExistsUnique.{1}
+        fun
+          (boundary :
+            @Equation588GlobalCompressionBoundaryRole parameters ell H
+              sequence) =>
+        Eq.{1} port
+          (@equation588GlobalCompressionBoundaryPort parameters ell H
+            sequence boundary) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedPortEdge_consumed_iff_existsUnique_boundaryPort parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588TaggedPortEquivSurvivingOrBoundary :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          Equiv.{1, 1}
+            (@Equation588TaggedPort parameters ell H
+              sequence)
+            (Sum.{0, 0}
+              (@Equation588SurvivingTaggedPort parameters ell H
+                sequence)
+              (@Equation588GlobalCompressionBoundaryRole parameters ell H
+                sequence)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588TaggedPortEquivSurvivingOrBoundary parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588TaggedPortOccurrence_nonempty :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence),
+    ¬@Equation588PushoutLineOccurrenceIsEmpty parameters ell H
+        sequence
+        (@equation588PushoutLineMk parameters ell H
+          sequence
+          (@equation588TaggedEdgeOwner parameters ell H
+            sequence
+            (@equation588TaggedPortEdge parameters ell H
+              sequence port)))
+        (@equation588TaggedEdgeOccurrence parameters ell H
+          sequence
+          (@equation588TaggedPortEdge parameters ell H
+            sequence port)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedPortOccurrence_nonempty parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588TaggedPortPartition :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588TaggedPort parameters ell H
+              sequence →
+            Sum.{0, 0}
+              (@Equation588SurvivingTaggedPort parameters ell H
+                sequence)
+              (@Equation588GlobalCompressionBoundaryRole parameters ell H
+                sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedPortPartition parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588TaggedPortPartition_boundaryPort :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (boundary :
+      @Equation588GlobalCompressionBoundaryRole parameters ell H
+        sequence),
+    Eq.{1}
+      (@equation588TaggedPortPartition parameters ell H
+        sequence
+        (@equation588GlobalCompressionBoundaryPort parameters ell H
+          sequence boundary))
+      (Sum.inr.{0, 0} boundary) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedPortPartition_boundaryPort parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588TaggedPortPartition_eq_boundary_iff :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence)
+    (boundary :
+      @Equation588GlobalCompressionBoundaryRole parameters ell H
+        sequence),
+    Eq.{1}
+        (@equation588TaggedPortPartition parameters ell H
+          sequence port)
+        (Sum.inr.{0, 0} boundary) ↔
+      Eq.{1} port
+        (@equation588GlobalCompressionBoundaryPort parameters ell H
+          sequence boundary) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedPortPartition_eq_boundary_iff parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588TaggedPortPartition_eq_source_iff :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence)
+    (surviving :
+      @Equation588SurvivingTaggedPort parameters ell H
+        sequence),
+    Eq.{1}
+        (@equation588TaggedPortPartition parameters ell H
+          sequence port)
+        (Sum.inl.{0, 0} surviving) ↔
+      Eq.{1} port (Subtype.val.{1} surviving) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedPortPartition_eq_source_iff parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588TaggedPortPartition_of_survives :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (port :
+      @Equation588TaggedPort parameters ell H
+        sequence)
+    (survives :
+      @Equation588TaggedEdgeSurvives parameters ell H
+        sequence
+        (@equation588TaggedPortEdge parameters ell H
+          sequence port)),
+    Eq.{1}
+      (@equation588TaggedPortPartition parameters ell H
+        sequence port)
+      (Sum.inl.{0, 0} (Subtype.mk.{1} port survives)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588TaggedPortPartition_of_survives parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

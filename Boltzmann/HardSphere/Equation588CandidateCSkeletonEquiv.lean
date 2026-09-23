@@ -94,6 +94,9 @@ theorem equation588CandidateRaw_lineOwner_of_represents
     (equation588CandidateRawIncidence sequence).lineOfEdge rawEdge =
       equation588PieceLineToCandidateRaw sequence piece
         ((sequence.pieces piece).1.data.incidence.lineOfEdge localEdge) := by
+  change ∃ port : (sequence.pieces piece).1.data.incidence.Port,
+    (sequence.pieces piece).1.data.incidence.portEdge port = localEdge ∧
+      rawEdge = equation588CandidateRawPortTargetEdge piece port at represents
   rcases represents with ⟨port, portEdge, rawTarget⟩
   rw [rawTarget, equation588CandidateRawPortTargetEdge_owner, portEdge]
   rfl

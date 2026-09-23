@@ -183,13 +183,15 @@ theorem equation588CandidateLayerCut_consumed_free_of_portEdgeForm_square
     (equation588LocalEdgePortFiberEquivTagged ⟨piece, edge⟩).symm
       ⟨equation588GlobalCompressionBoundaryPort (bond, role),
         (equation588GlobalCompressionBoundaryPort_edge (bond, role)).trans edgeEqual⟩
+  have portEdge : (sequence.pieces piece).1.data.incidence.portEdge port.1 = edge :=
+    port.2
   have consumedPort : Equation588TaggedEdgeConsumed (sequence := sequence)
       ⟨piece, (sequence.pieces piece).1.data.incidence.portEdge port.1⟩ := by
-    rw [port.2]
+    rw [portEdge]
     exact ⟨bond, role, edgeEqual⟩
   have square := formSquare
     ((equation588CandidateLayerCutPortEquiv sequence piece).symm port.1)
-  rw [Equiv.apply_symm_apply, port.2] at square
+  rw [Equiv.apply_symm_apply, portEdge] at square
   exact square.trans
     (equation588CandidateLayerCut_portEdgeForm_free_of_consumed
       sequence piece port.1 consumedPort)

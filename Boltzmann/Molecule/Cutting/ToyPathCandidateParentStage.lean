@@ -162,6 +162,8 @@ theorem candidate_parent_event_stage_lt
       exact upper_parent_stage parameters hL m hcap₁ hcap₂ ⟨edge, hp⟩
   · obtain ⟨_, _, p, q, _, _, _, _, _, _, _, hc, hp⟩ :=
       candidate_compression_endpoints parameters hL m hcap₁ hcap₂ bond
+    simp only [equation588CandidateRawCompressionBondChildAtom,
+      equation588CandidateRawCompressionBondParentAtom] at hc hp
     rw [hc, hp]
     have hl := lower_stage_le parameters hL m hcap₁ hcap₂
       ((ToyPathLocal.lower m 1 (Finset.Icc 1 (2 * m + 2))).data.incidence.portAtom p)

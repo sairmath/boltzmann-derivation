@@ -110,10 +110,9 @@ theorem equation588CandidateLayerCut_portEdge_form_of_survives
     ((equation588CandidateRawIncidence sequence).portEdge
       (equation588CandidateRawPort piece port)) = _
   rw [equation588CandidateRawPort_edge,
-    equation588CandidateRawPortTargetEdge_eq_source_of_survives piece port survives,
-    equation588CandidateRawIncidence_edgeForm_naming,
-    equation588GlobalEdgeSlotForm_source]
-  rfl
+    equation588CandidateRawPortTargetEdge_eq_source_of_survives piece port survives]
+  exact equation588CandidateRawIncidence_edgeForm_naming sequence
+    (.inl ⟨equation588TaggedPortEdge sequence ⟨piece, port⟩, survives⟩)
 
 end
 

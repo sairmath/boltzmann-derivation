@@ -28,6 +28,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -36,7 +37,7 @@ noncomputable section
 variable {parameters : Proposition325Parameters}
 variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
 variable
-  (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+  (sequence : Section15StructuralSequence parameters ell H)
 
 theorem equation588CandidateRaw_mixed_fullFold_exact
     (owner : Equation588PushoutLine sequence)
@@ -149,5 +150,162 @@ theorem equation588CandidateRawIncidence_linePathWellFormed :
           sequence rawLine hasNonempty
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+theorem equation588CandidateRaw_formsOrientedLinePath_mixed :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence),
+    @Equation588PushoutLineHasNonemptyOccurrence parameters ell H
+        sequence owner →
+      RawIncidence.FormsOrientedLinePath
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (@equation588CandidateRawIncidence_lineEndWellFormed parameters ell H
+          sequence)
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588PushoutLineEquivIdentity parameters ell H
+            sequence)
+          owner) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRaw_formsOrientedLinePath_mixed parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_formsOrientedLinePath_of_decoded_hasNonempty :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (rawLine :
+      RawIncidence.Line
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)),
+    @Equation588PushoutLineHasNonemptyOccurrence parameters ell H
+        sequence
+        (DFunLike.coe.{1, 1, 1}
+          (Equiv.symm.{1, 1}
+            (@equation588PushoutLineEquivIdentity parameters ell H
+              sequence))
+          rawLine) →
+      RawIncidence.FormsOrientedLinePath
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (@equation588CandidateRawIncidence_lineEndWellFormed parameters ell H
+          sequence)
+        rawLine :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRaw_formsOrientedLinePath_of_decoded_hasNonempty parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRaw_mixed_fullFold_exact :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence),
+    @Equation588PushoutLineHasNonemptyOccurrence parameters ell H
+        sequence owner →
+      Exists.{1} fun (bottomStatus : EndStatus) =>
+        Exists.{1} fun (topStatus : EndStatus) =>
+          Eq.{1}
+              (RawIncidence.edgeForm
+                (@equation588CandidateRawIncidence parameters ell H
+                  sequence)
+                (Subtype.val.{1}
+                  (RawIncidence.LineEndWellFormed.bottomEndOf
+                    (@equation588CandidateRawIncidence_lineEndWellFormed parameters ell H
+                      sequence)
+                    (DFunLike.coe.{1, 1, 1}
+                      (@equation588PushoutLineEquivIdentity parameters ell H
+                        sequence)
+                      owner))))
+              (EdgeForm.nonemptyEnd bottomStatus) ∧
+            Eq.{1}
+                (RawIncidence.edgeForm
+                  (@equation588CandidateRawIncidence parameters ell H
+                    sequence)
+                  (Subtype.val.{1}
+                    (RawIncidence.LineEndWellFormed.topEndOf
+                      (@equation588CandidateRawIncidence_lineEndWellFormed parameters ell H
+                        sequence)
+                      (DFunLike.coe.{1, 1, 1}
+                        (@equation588PushoutLineEquivIdentity parameters ell H
+                          sequence)
+                        owner))))
+                (EdgeForm.nonemptyEnd topStatus) ∧
+              Exists.{1}
+                fun
+                  (startAtom :
+                    RawIncidence.Atom
+                      (@equation588CandidateRawIncidence parameters ell H
+                        sequence)) =>
+                Exists.{1}
+                  fun
+                    (walk :
+                      RawIncidence.LineTraversal
+                        (@equation588CandidateRawIncidence parameters ell H
+                          sequence)
+                        (Subtype.val.{1}
+                          (RawIncidence.LineEndWellFormed.bottomEndOf
+                            (@equation588CandidateRawIncidence_lineEndWellFormed parameters ell H
+                              sequence)
+                            (DFunLike.coe.{1, 1, 1}
+                              (@equation588PushoutLineEquivIdentity parameters ell H
+                                sequence)
+                              owner)))
+                        startAtom
+                        (Subtype.val.{1}
+                          (RawIncidence.LineEndWellFormed.topEndOf
+                            (@equation588CandidateRawIncidence_lineEndWellFormed parameters ell H
+                              sequence)
+                            (DFunLike.coe.{1, 1, 1}
+                              (@equation588PushoutLineEquivIdentity parameters ell H
+                                sequence)
+                              owner)))) =>
+                  List.Nodup.{0} (RawIncidence.LineTraversal.edges walk) ∧
+                    List.Nodup.{0} (RawIncidence.LineTraversal.atoms walk) ∧
+                      Eq.{1} (List.toFinset.{0} (RawIncidence.LineTraversal.edges walk))
+                        (RawIncidence.edgesOfLine
+                          (@equation588CandidateRawIncidence parameters ell H
+                            sequence)
+                          (DFunLike.coe.{1, 1, 1}
+                            (@equation588PushoutLineEquivIdentity parameters ell H
+                              sequence)
+                            owner)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRaw_mixed_fullFold_exact parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawIncidence_linePathWellFormed :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    RawIncidence.LinePathWellFormed
+      (@equation588CandidateRawIncidence parameters ell H
+        sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawIncidence_linePathWellFormed parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

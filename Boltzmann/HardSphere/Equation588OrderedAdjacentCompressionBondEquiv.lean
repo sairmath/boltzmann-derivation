@@ -26,6 +26,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -34,7 +35,7 @@ noncomputable section
 variable {parameters : Proposition325Parameters}
 variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
 variable
-  (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+  (sequence : Section15StructuralSequence parameters ell H)
 variable (owner : Equation588PushoutLine sequence)
 
 /-- Two consecutive entries in one owner's ordered list of nonempty occurrence
@@ -204,5 +205,197 @@ def equation588GlobalOrderedAdjacentPairEquivCompressionBond :
     (equation588GlobalNonterminalNonemptyIndexEquivCompressionBond sequence)
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+noncomputable abbrev Equation588GlobalOrderedAdjacentNonemptyOccurrenceIndexPair :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.Equation588GlobalOrderedAdjacentNonemptyOccurrenceIndexPair parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588GlobalOrderedAdjacentPairEquivCompressionBond :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          Equiv.{1, 1}
+            (@Equation588GlobalOrderedAdjacentNonemptyOccurrenceIndexPair parameters ell H
+              sequence)
+            (@Equation588GlobalCompressionBond parameters ell H
+              sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588GlobalOrderedAdjacentPairEquivCompressionBond parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev Equation588OrderedAdjacentNonemptyOccurrenceIndexPair :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          @Equation588PushoutLine parameters ell H
+              sequence →
+            Type :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.Equation588OrderedAdjacentNonemptyOccurrenceIndexPair parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentNonemptyOccurrenceIndexPair_eq_of_lower_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (first second :
+      @Equation588OrderedAdjacentNonemptyOccurrenceIndexPair parameters ell H
+        sequence owner),
+    Eq.{1} (Prod.fst.{0, 0} (Subtype.val.{1} first)) (Prod.fst.{0, 0} (Subtype.val.{1} second)) → Eq.{1} first second :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentNonemptyOccurrenceIndexPair_eq_of_lower_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentNonemptyOccurrenceIndexPair_spec :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (pair :
+      @Equation588OrderedAdjacentNonemptyOccurrenceIndexPair parameters ell H
+        sequence owner),
+    @Equation588PushoutLineOccurrenceIndexIsNonempty parameters ell H
+        sequence owner
+        (Prod.fst.{0, 0} (Subtype.val.{1} pair)) ∧
+      @Equation588PushoutLineOccurrenceIndexIsNonempty parameters ell H
+          sequence owner
+          (Prod.snd.{0, 0} (Subtype.val.{1} pair)) ∧
+        LT.lt.{0} (Prod.fst.{0, 0} (Subtype.val.{1} pair)) (Prod.snd.{0, 0} (Subtype.val.{1} pair)) ∧
+          ∀
+            (middle :
+              @Equation588PushoutLineOccurrenceIndex parameters ell H
+                sequence owner),
+            LT.lt.{0} (Prod.fst.{0, 0} (Subtype.val.{1} pair)) middle →
+              LT.lt.{0} middle (Prod.snd.{0, 0} (Subtype.val.{1} pair)) →
+                ¬@Equation588PushoutLineOccurrenceIndexIsNonempty parameters ell H
+                    sequence owner middle :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentNonemptyOccurrenceIndexPair_spec parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588OrderedAdjacentNonemptyOccurrenceIndexPairEquivNonterminal :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          (owner :
+              @Equation588PushoutLine parameters ell H
+                sequence) →
+            Equiv.{1, 1}
+              (@Equation588OrderedAdjacentNonemptyOccurrenceIndexPair parameters ell H
+                sequence owner)
+              (@Equation588PushoutLineNonterminalNonemptyIndex parameters ell H
+                sequence owner) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentNonemptyOccurrenceIndexPairEquivNonterminal parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588OrderedAdjacentPairToNonterminalIndex :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          (owner :
+              @Equation588PushoutLine parameters ell H
+                sequence) →
+            @Equation588OrderedAdjacentNonemptyOccurrenceIndexPair parameters ell H
+                sequence owner →
+              @Equation588PushoutLineNonterminalNonemptyIndex parameters ell H
+                sequence owner :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentPairToNonterminalIndex parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentPairToNonterminalIndex_injective :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence),
+    Function.Injective.{1, 1}
+      (@equation588OrderedAdjacentPairToNonterminalIndex parameters ell H
+        sequence owner) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentPairToNonterminalIndex_injective parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentPairToNonterminalIndex_surjective :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence),
+    Function.Surjective.{1, 1}
+      (@equation588OrderedAdjacentPairToNonterminalIndex parameters ell H
+        sequence owner) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentPairToNonterminalIndex_surjective parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588OrderedAdjacentPairToNonterminalIndex_value :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (pair :
+      @Equation588OrderedAdjacentNonemptyOccurrenceIndexPair parameters ell H
+        sequence owner),
+    Eq.{1}
+      (Subtype.val.{1}
+        (@equation588OrderedAdjacentPairToNonterminalIndex parameters ell H
+          sequence owner pair))
+      (Prod.fst.{0, 0} (Subtype.val.{1} pair)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentPairToNonterminalIndex_value parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

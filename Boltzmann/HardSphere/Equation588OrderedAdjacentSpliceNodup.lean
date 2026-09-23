@@ -32,6 +32,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -40,7 +41,7 @@ noncomputable section
 variable {parameters : Proposition325Parameters}
 variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
 variable
-  (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+  (sequence : Section15StructuralSequence parameters ell H)
 variable (owner : Equation588PushoutLine sequence)
 
 /-- Adjacent nonempty occurrence indices recover source pieces in the same
@@ -402,5 +403,615 @@ theorem equation588OrderedAdjacentSourceSegmentPair_splicedWalk_nodup
       sequence owner pair)
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+theorem equation588OrderedAdjacentSourcePieces_lt :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (before after :
+      List.{0}
+        (@Equation588PushoutLineOccurrenceIndex parameters ell H
+          sequence owner))
+    (lower upper :
+      @Equation588PushoutLineOccurrenceIndex parameters ell H
+        sequence owner),
+    Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndices parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before (List.cons.{0} lower (List.cons.{0} upper after))) →
+      LT.lt.{0}
+        (Sigma.fst.{0, 0}
+          (Subtype.val.{1}
+            (@Equation588OccurrenceOfIndex parameters ell H
+              sequence owner lower)))
+        (Sigma.fst.{0, 0}
+          (Subtype.val.{1}
+            (@Equation588OccurrenceOfIndex parameters ell H
+              sequence owner upper))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentSourcePieces_lt parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentSourcePieces_ne :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (before after :
+      List.{0}
+        (@Equation588PushoutLineOccurrenceIndex parameters ell H
+          sequence owner))
+    (lower upper :
+      @Equation588PushoutLineOccurrenceIndex parameters ell H
+        sequence owner),
+    Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndices parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before (List.cons.{0} lower (List.cons.{0} upper after))) →
+      Ne.{1}
+        (Sigma.fst.{0, 0}
+          (Subtype.val.{1}
+            (@Equation588OccurrenceOfIndex parameters ell H
+              sequence owner lower)))
+        (Sigma.fst.{0, 0}
+          (Subtype.val.{1}
+            (@Equation588OccurrenceOfIndex parameters ell H
+              sequence owner upper))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentSourcePieces_ne parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentSourceSegmentPair_bridge_not_lowerPrefix :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    {before after :
+      List.{0}
+        (@Equation588PushoutLineOccurrenceIndex parameters ell H
+          sequence owner)}
+    {lower upper :
+      @Equation588PushoutLineOccurrenceIndex parameters ell H
+        sequence owner}
+    {adjacent :
+      Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndices parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before (List.cons.{0} lower (List.cons.{0} upper after)))}
+    (pair :
+      @Equation588OrderedAdjacentSourceSegmentPair parameters ell H
+        sequence owner before after lower
+        upper adjacent),
+    ¬Membership.mem.{0, 0}
+        (RawIncidence.LineTraversal.edgesBeforeTop
+          (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+            sequence
+            (Sigma.fst.{0, 0}
+              (Subtype.val.{1}
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner lower)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner lower)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner lower)))
+            (@Equation588OrderedAdjacentSourceSegmentPair.lowerStart parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.lowerWalk parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.lowerSegment parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)))
+        (@equation588CandidateRawCompressionBondEdge parameters ell H
+          sequence
+          (@equation588OrderedAdjacentCompressionBond parameters ell H
+            sequence owner before after
+            lower upper adjacent)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentSourceSegmentPair_bridge_not_lowerPrefix parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentSourceSegmentPair_bridge_not_upperTail :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    {before after :
+      List.{0}
+        (@Equation588PushoutLineOccurrenceIndex parameters ell H
+          sequence owner)}
+    {lower upper :
+      @Equation588PushoutLineOccurrenceIndex parameters ell H
+        sequence owner}
+    {adjacent :
+      Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndices parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before (List.cons.{0} lower (List.cons.{0} upper after)))}
+    (pair :
+      @Equation588OrderedAdjacentSourceSegmentPair parameters ell H
+        sequence owner before after lower
+        upper adjacent),
+    ¬Membership.mem.{0, 0}
+        (List.tail.{0}
+          (RawIncidence.LineTraversal.edges
+            (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+              sequence
+              (Sigma.fst.{0, 0}
+                (Subtype.val.{1}
+                  (@Equation588OccurrenceOfIndex parameters ell H
+                    sequence owner upper)))
+              (Sigma.snd.{0, 0}
+                (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                  sequence owner
+                  (@Equation588OccurrenceOfIndex parameters ell H
+                    sequence owner upper)))
+              (Sigma.snd.{0, 0}
+                (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                  sequence owner
+                  (@Equation588OccurrenceOfIndex parameters ell H
+                    sequence owner upper)))
+              (@Equation588OrderedAdjacentSourceSegmentPair.upperStart parameters ell H
+                sequence owner before after
+                lower upper adjacent pair)
+              (@Equation588OrderedAdjacentSourceSegmentPair.upperWalk parameters ell H
+                sequence owner before after
+                lower upper adjacent pair)
+              (@Equation588OrderedAdjacentSourceSegmentPair.upperSegment parameters ell H
+                sequence owner before after
+                lower upper adjacent pair))))
+        (@equation588CandidateRawCompressionBondEdge parameters ell H
+          sequence
+          (@equation588OrderedAdjacentCompressionBond parameters ell H
+            sequence owner before after
+            lower upper adjacent)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentSourceSegmentPair_bridge_not_upperTail parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentSourceSegmentPair_raw_atoms_disjoint :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    {before after :
+      List.{0}
+        (@Equation588PushoutLineOccurrenceIndex parameters ell H
+          sequence owner)}
+    {lower upper :
+      @Equation588PushoutLineOccurrenceIndex parameters ell H
+        sequence owner}
+    {adjacent :
+      Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndices parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before (List.cons.{0} lower (List.cons.{0} upper after)))}
+    (pair :
+      @Equation588OrderedAdjacentSourceSegmentPair parameters ell H
+        sequence owner before after lower
+        upper adjacent),
+    List.Disjoint.{0}
+      (RawIncidence.LineTraversal.atoms
+        (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+          sequence
+          (Sigma.fst.{0, 0}
+            (Subtype.val.{1}
+              (@Equation588OccurrenceOfIndex parameters ell H
+                sequence owner lower)))
+          (Sigma.snd.{0, 0}
+            (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+              sequence owner
+              (@Equation588OccurrenceOfIndex parameters ell H
+                sequence owner lower)))
+          (Sigma.snd.{0, 0}
+            (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+              sequence owner
+              (@Equation588OccurrenceOfIndex parameters ell H
+                sequence owner lower)))
+          (@Equation588OrderedAdjacentSourceSegmentPair.lowerStart parameters ell H
+            sequence owner before after
+            lower upper adjacent pair)
+          (@Equation588OrderedAdjacentSourceSegmentPair.lowerWalk parameters ell H
+            sequence owner before after
+            lower upper adjacent pair)
+          (@Equation588OrderedAdjacentSourceSegmentPair.lowerSegment parameters ell H
+            sequence owner before after
+            lower upper adjacent pair)))
+      (RawIncidence.LineTraversal.atoms
+        (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+          sequence
+          (Sigma.fst.{0, 0}
+            (Subtype.val.{1}
+              (@Equation588OccurrenceOfIndex parameters ell H
+                sequence owner upper)))
+          (Sigma.snd.{0, 0}
+            (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+              sequence owner
+              (@Equation588OccurrenceOfIndex parameters ell H
+                sequence owner upper)))
+          (Sigma.snd.{0, 0}
+            (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+              sequence owner
+              (@Equation588OccurrenceOfIndex parameters ell H
+                sequence owner upper)))
+          (@Equation588OrderedAdjacentSourceSegmentPair.upperStart parameters ell H
+            sequence owner before after
+            lower upper adjacent pair)
+          (@Equation588OrderedAdjacentSourceSegmentPair.upperWalk parameters ell H
+            sequence owner before after
+            lower upper adjacent pair)
+          (@Equation588OrderedAdjacentSourceSegmentPair.upperSegment parameters ell H
+            sequence owner before after
+            lower upper adjacent pair))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentSourceSegmentPair_raw_atoms_disjoint parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentSourceSegmentPair_raw_atoms_nodup :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    {before after :
+      List.{0}
+        (@Equation588PushoutLineOccurrenceIndex parameters ell H
+          sequence owner)}
+    {lower upper :
+      @Equation588PushoutLineOccurrenceIndex parameters ell H
+        sequence owner}
+    {adjacent :
+      Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndices parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before (List.cons.{0} lower (List.cons.{0} upper after)))}
+    (pair :
+      @Equation588OrderedAdjacentSourceSegmentPair parameters ell H
+        sequence owner before after lower
+        upper adjacent),
+    List.Nodup.{0}
+        (RawIncidence.LineTraversal.atoms
+          (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+            sequence
+            (Sigma.fst.{0, 0}
+              (Subtype.val.{1}
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner lower)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner lower)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner lower)))
+            (@Equation588OrderedAdjacentSourceSegmentPair.lowerStart parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.lowerWalk parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.lowerSegment parameters ell H
+              sequence owner before after
+              lower upper adjacent pair))) ∧
+      List.Nodup.{0}
+        (RawIncidence.LineTraversal.atoms
+          (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+            sequence
+            (Sigma.fst.{0, 0}
+              (Subtype.val.{1}
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner upper)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner upper)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner upper)))
+            (@Equation588OrderedAdjacentSourceSegmentPair.upperStart parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.upperWalk parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.upperSegment parameters ell H
+              sequence owner before after
+              lower upper adjacent pair))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentSourceSegmentPair_raw_atoms_nodup parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentSourceSegmentPair_raw_edges_nodup :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    {before after :
+      List.{0}
+        (@Equation588PushoutLineOccurrenceIndex parameters ell H
+          sequence owner)}
+    {lower upper :
+      @Equation588PushoutLineOccurrenceIndex parameters ell H
+        sequence owner}
+    {adjacent :
+      Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndices parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before (List.cons.{0} lower (List.cons.{0} upper after)))}
+    (pair :
+      @Equation588OrderedAdjacentSourceSegmentPair parameters ell H
+        sequence owner before after lower
+        upper adjacent),
+    List.Nodup.{0}
+        (RawIncidence.LineTraversal.edges
+          (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+            sequence
+            (Sigma.fst.{0, 0}
+              (Subtype.val.{1}
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner lower)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner lower)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner lower)))
+            (@Equation588OrderedAdjacentSourceSegmentPair.lowerStart parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.lowerWalk parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.lowerSegment parameters ell H
+              sequence owner before after
+              lower upper adjacent pair))) ∧
+      List.Nodup.{0}
+        (RawIncidence.LineTraversal.edges
+          (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+            sequence
+            (Sigma.fst.{0, 0}
+              (Subtype.val.{1}
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner upper)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner upper)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner upper)))
+            (@Equation588OrderedAdjacentSourceSegmentPair.upperStart parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.upperWalk parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.upperSegment parameters ell H
+              sequence owner before after
+              lower upper adjacent pair))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentSourceSegmentPair_raw_edges_nodup parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentSourceSegmentPair_raw_residual_edges_disjoint :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    {before after :
+      List.{0}
+        (@Equation588PushoutLineOccurrenceIndex parameters ell H
+          sequence owner)}
+    {lower upper :
+      @Equation588PushoutLineOccurrenceIndex parameters ell H
+        sequence owner}
+    {adjacent :
+      Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndices parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before (List.cons.{0} lower (List.cons.{0} upper after)))}
+    (pair :
+      @Equation588OrderedAdjacentSourceSegmentPair parameters ell H
+        sequence owner before after lower
+        upper adjacent),
+    List.Disjoint.{0}
+      (RawIncidence.LineTraversal.edgesBeforeTop
+        (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+          sequence
+          (Sigma.fst.{0, 0}
+            (Subtype.val.{1}
+              (@Equation588OccurrenceOfIndex parameters ell H
+                sequence owner lower)))
+          (Sigma.snd.{0, 0}
+            (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+              sequence owner
+              (@Equation588OccurrenceOfIndex parameters ell H
+                sequence owner lower)))
+          (Sigma.snd.{0, 0}
+            (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+              sequence owner
+              (@Equation588OccurrenceOfIndex parameters ell H
+                sequence owner lower)))
+          (@Equation588OrderedAdjacentSourceSegmentPair.lowerStart parameters ell H
+            sequence owner before after
+            lower upper adjacent pair)
+          (@Equation588OrderedAdjacentSourceSegmentPair.lowerWalk parameters ell H
+            sequence owner before after
+            lower upper adjacent pair)
+          (@Equation588OrderedAdjacentSourceSegmentPair.lowerSegment parameters ell H
+            sequence owner before after
+            lower upper adjacent pair)))
+      (List.tail.{0}
+        (RawIncidence.LineTraversal.edges
+          (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+            sequence
+            (Sigma.fst.{0, 0}
+              (Subtype.val.{1}
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner upper)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceBottomEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner upper)))
+            (Sigma.snd.{0, 0}
+              (@equation588PushoutLineOccurrenceTopEdge parameters ell H
+                sequence owner
+                (@Equation588OccurrenceOfIndex parameters ell H
+                  sequence owner upper)))
+            (@Equation588OrderedAdjacentSourceSegmentPair.upperStart parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.upperWalk parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)
+            (@Equation588OrderedAdjacentSourceSegmentPair.upperSegment parameters ell H
+              sequence owner before after
+              lower upper adjacent pair)))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentSourceSegmentPair_raw_residual_edges_disjoint parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentSourceSegmentPair_splicedWalk_nodup :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    {before after :
+      List.{0}
+        (@Equation588PushoutLineOccurrenceIndex parameters ell H
+          sequence owner)}
+    {lower upper :
+      @Equation588PushoutLineOccurrenceIndex parameters ell H
+        sequence owner}
+    {adjacent :
+      Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndices parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before (List.cons.{0} lower (List.cons.{0} upper after)))}
+    (pair :
+      @Equation588OrderedAdjacentSourceSegmentPair parameters ell H
+        sequence owner before after lower
+        upper adjacent),
+    List.Nodup.{0}
+        (RawIncidence.LineTraversal.edges
+          (@Equation588OrderedAdjacentSourceSegmentPair.splicedWalk parameters ell H
+            sequence owner before after
+            lower upper adjacent pair)) ∧
+      List.Nodup.{0}
+        (RawIncidence.LineTraversal.atoms
+          (@Equation588OrderedAdjacentSourceSegmentPair.splicedWalk parameters ell H
+            sequence owner before after
+            lower upper adjacent pair)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentSourceSegmentPair_splicedWalk_nodup parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588SourceFiberPort_boundary_sourceLine
+    {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+    (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    {owner' : Equation588PushoutLine sequence}
+    (occurrence : Equation588PushoutLineOccurrence sequence owner')
+    (localEdge :
+      (sequence.pieces occurrence.1.1).1.data.incidence.Edge)
+    (localMem : localEdge ∈
+      (sequence.pieces occurrence.1.1).1.data.incidence.edgesOfLine
+        occurrence.1.2)
+    (port : (sequence.pieces occurrence.1.1).1.data.incidence.Port)
+    (portEdge :
+      (sequence.pieces occurrence.1.1).1.data.incidence.portEdge port =
+        localEdge)
+    (bond : Equation588GlobalCompressionBond sequence)
+    (role : Equation588MatchedEndRoleTag)
+    (boundary :
+      (⟨occurrence.1.1, port⟩ : Equation588TaggedPort sequence) =
+        equation588GlobalCompressionBoundaryPort (bond, role)) :
+    occurrence.1 =
+      match role with
+      | .leftTop => (equation588GlobalCompressionBondRun bond).lower.1
+      | .rightBottom =>
+          (equation588GlobalCompressionBondRun bond).upper.1 := by
+  cases role with
+  | leftTop =>
+      exact Section15StructuralEngine.equation588SourceFiberPort_boundary_sourceLine
+        (Section15StructuralSequence.ofRegular sequence) occurrence localEdge localMem port portEdge
+        bond .leftTop boundary
+  | rightBottom =>
+      exact Section15StructuralEngine.equation588SourceFiberPort_boundary_sourceLine
+        (Section15StructuralSequence.ofRegular sequence) occurrence localEdge localMem port portEdge
+        bond .rightBottom boundary
 
 end Boltzmann.HardSphere

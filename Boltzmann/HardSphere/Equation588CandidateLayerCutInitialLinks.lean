@@ -47,7 +47,9 @@ def equation588PieceLinkEquivCandidateLayerLink :
           ⟨piece, second⟩ :=
         (equation588TaggedLinkEquivIdentity sequence).injective
           (congrArg Subtype.val equal)
-      simpa using taggedEqual,
+      have same : first = second := by
+        exact Sigma.mk.inj_iff.mp taggedEqual |>.2 |> eq_of_heq
+      exact same,
     by
       intro target
       let tagged := (equation588TaggedLinkEquivIdentity sequence).symm target.1

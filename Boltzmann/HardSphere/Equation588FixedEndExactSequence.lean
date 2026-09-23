@@ -129,13 +129,21 @@ theorem fixedEndExactSequence_firstBottom_consumed
       lower_lt_upper := by change current.1 < next.1; omega
       lower_nonempty := by
         dsimp only [Equation588PushoutLineOccurrenceIsEmpty,
+          Section15StructuralEngine.Equation588PushoutLineOccurrenceIsEmpty,
           equation588TaggedEdgeForm, equation588PushoutLineOccurrenceBottomEdge,
+          Section15StructuralEngine.equation588TaggedEdgeForm,
+          Section15StructuralEngine.equation588PushoutLineOccurrenceBottomEdge,
+          Section15StructuralSequence.ofRegular,
           lower, sequence, fixedEndExactSequence]
         with_reducible exact (ne_of_eq_of_ne
           (singleCollisionFixedBottomFirstLine_bottomForm current.1) (by decide))
       upper_nonempty := by
         dsimp only [Equation588PushoutLineOccurrenceIsEmpty,
+          Section15StructuralEngine.Equation588PushoutLineOccurrenceIsEmpty,
           equation588TaggedEdgeForm, equation588PushoutLineOccurrenceBottomEdge,
+          Section15StructuralEngine.equation588TaggedEdgeForm,
+          Section15StructuralEngine.equation588PushoutLineOccurrenceBottomEdge,
+          Section15StructuralSequence.ofRegular,
           upper, sequence, fixedEndExactSequence]
         with_reducible exact (ne_of_eq_of_ne
           (singleCollisionFixedBottomFirstLine_bottomForm next.1) (by decide))

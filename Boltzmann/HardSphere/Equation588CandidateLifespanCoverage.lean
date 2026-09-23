@@ -20,6 +20,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -28,7 +29,7 @@ noncomputable section
 variable {parameters : Proposition325Parameters}
 variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
 variable
-  (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+  (sequence : Section15StructuralSequence parameters ell H)
 
 /-- The candidate's lower physical layer is literally one. -/
 @[simp] theorem equation588CandidateLayerData_ellLo_eq_one :
@@ -101,5 +102,118 @@ theorem equation588CandidateMoleculeData_allParticleLinesHaveNonemptyLifespan :
   equation588CandidateLayerData_allParticleLinesHaveNonemptyLifespan sequence
 
 end
+
+end Section15StructuralEngine
+
+/-! The original regular API is retained with its literal public types.
+Each wrapper reuses the structural proof above on the unchanged pieces. -/
+
+open Boltzmann.Molecule
+
+theorem equation588CandidateFinishLayer_contains_startLayer :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (rawLine :
+      RawIncidence.Line
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)),
+    FinishLayer.Contains
+      (LayerData.finishLayer
+        (@equation588CandidateLayerData parameters ell H
+          sequence)
+        rawLine)
+      (LayerData.startLayer
+        (@equation588CandidateLayerData parameters ell H
+          sequence)
+        rawLine) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateFinishLayer_contains_startLayer parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateLayerData_allParticleLinesHaveNonemptyLifespan :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    LayerData.AllParticleLinesHaveNonemptyLifespan
+      (@equation588CandidateLayerData parameters ell H
+        sequence) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateLayerData_allParticleLinesHaveNonemptyLifespan
+      parameters ell H (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateLayerData_ellHi_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    Eq.{1}
+      (LayerBounds.ellHi
+        (LayerData.bounds
+          (@equation588CandidateLayerData parameters ell H
+            sequence)))
+      (Subtype.val.{1} ell) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateLayerData_ellHi_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588CandidateLayerData_ellLo_eq_one :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    Eq.{1}
+      (LayerBounds.ellLo
+        (LayerData.bounds
+          (@equation588CandidateLayerData parameters ell H
+            sequence)))
+      (OfNat.ofNat.{0} 1) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateLayerData_ellLo_eq_one parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateMoleculeData_allParticleLinesHaveNonemptyLifespan :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    LayerData.AllParticleLinesHaveNonemptyLifespan
+      (MoleculeData.layers
+        (@equation588CandidateMoleculeData parameters ell H
+          sequence)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateMoleculeData_allParticleLinesHaveNonemptyLifespan
+      parameters ell H (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588FirstOccurrenceIndex_le_lastOccurrenceIndex :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence),
+    LE.le.{0}
+      (@equation588FirstOccurrenceIndex parameters ell H
+        sequence owner)
+      (@equation588LastOccurrenceIndex parameters ell H
+        sequence owner) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588FirstOccurrenceIndex_le_lastOccurrenceIndex parameters ell
+      H (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

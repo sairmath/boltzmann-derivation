@@ -22,6 +22,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -34,7 +35,7 @@ variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
 of an explicitly encoded pushout owner. -/
 @[simp] theorem equation588CandidateLastOccurrence_owner_piece
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (owner : Equation588PushoutLine sequence) :
     (equation588CandidateLastOccurrence sequence
       (equation588PushoutLineEquivIdentity sequence owner)).1.1 =
@@ -49,7 +50,7 @@ of an explicitly encoded pushout owner. -/
 exactly when it has a literal source line in that piece. -/
 theorem equation588CandidateOwner_lineOccursAt_iff_exists_pieceLine
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (owner : Equation588PushoutLine sequence)
     (piece : PositiveCumulantLayerIndex ell.1) :
     (equation588CandidateLayerData sequence).LineOccursAt
@@ -81,7 +82,7 @@ theorem equation588CandidateOwner_lineOccursAt_iff_exists_pieceLine
 pushout owner, then it is a root line of the fixed source piece. -/
 theorem equation588SourceLine_isRoot_of_laterOccurrence
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (line : (sequence.pieces piece).1.data.incidence.Line)
     (owner : Equation588PushoutLine sequence)
@@ -119,7 +120,7 @@ theorem equation588SourceLine_isRoot_of_laterOccurrence
 source piece. -/
 theorem equation588Occurrence_isRoot_iff_of_piece_eq
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (owner : Equation588PushoutLine sequence)
     (first second : Equation588PushoutLineOccurrence sequence owner)
     (hpiece : first.1.1 = second.1.1) :
@@ -134,7 +135,7 @@ theorem equation588Occurrence_isRoot_iff_of_piece_eq
 when it is a source root line. -/
 theorem equation588PieceLineToCandidateRaw_crosses_iff_isRoot
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (line : (sequence.pieces piece).1.data.incidence.Line) :
     (equation588CandidateLayerData sequence).LineCrossesAt
@@ -219,7 +220,7 @@ theorem equation588PieceLineToCandidateRaw_crosses_iff_isRoot
 subtype. -/
 def equation588RootLineToCandidateCrossing
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (root : RootLine (sequence.pieces piece).1.data.layers) :
     {rawLine : (equation588CandidateRawIncidence sequence).Line //
@@ -234,7 +235,7 @@ def equation588RootLineToCandidateCrossing
 /-- The fixed-piece root-to-crossing map is injective pointwise. -/
 theorem equation588RootLineToCandidateCrossing_injective
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1) :
     Function.Injective
       (equation588RootLineToCandidateCrossing sequence piece) := by
@@ -249,7 +250,7 @@ theorem equation588RootLineToCandidateCrossing_injective
 line in that piece. -/
 theorem equation588RootLineToCandidateCrossing_surjective
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1) :
     Function.Surjective
       (equation588RootLineToCandidateCrossing sequence piece) := by
@@ -296,7 +297,7 @@ carrier in a fixed piece and the candidate crossing-line carrier at the same
 absolute layer. -/
 def equation588RootLineEquivCandidateLinesCrossingAt
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1) :
     RootLine (sequence.pieces piece).1.data.layers ≃
       {rawLine : (equation588CandidateRawIncidence sequence).Line //
@@ -310,7 +311,7 @@ def equation588RootLineEquivCandidateLinesCrossingAt
 /-- Value naming law for the fixed-piece root/crossing equivalence. -/
 @[simp] theorem equation588RootLineEquivCandidateLinesCrossingAt_apply
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (piece : PositiveCumulantLayerIndex ell.1)
     (root : RootLine (sequence.pieces piece).1.data.layers) :
     (equation588RootLineEquivCandidateLinesCrossingAt
@@ -321,7 +322,7 @@ def equation588RootLineEquivCandidateLinesCrossingAt
 /-- The terminal selected piece occupies exactly the top candidate layer. -/
 theorem equation588CandidateTerminalPieceLayer_eq_top
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     equation588CandidatePieceLayer (ell := ell)
         (equation587TerminalPositiveLayer ell) =
       (equation588CandidateLayerData sequence).bounds.top := by
@@ -332,7 +333,7 @@ theorem equation588CandidateTerminalPieceLayer_eq_top
 candidate root lines. -/
 theorem equation588CandidateTerminalLinesCrossing_eq_rootLines
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     (equation588CandidateLayerData sequence).linesCrossingAt
         (equation588CandidatePieceLayer (ell := ell)
           (equation587TerminalPositiveLayer ell)) =
@@ -344,7 +345,7 @@ theorem equation588CandidateTerminalLinesCrossing_eq_rootLines
 root lines. -/
 def equation588CandidateTerminalCrossingEquivRootLines
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     {rawLine : (equation588CandidateRawIncidence sequence).Line //
       rawLine ∈ (equation588CandidateLayerData sequence).linesCrossingAt
         (equation588CandidatePieceLayer (ell := ell)
@@ -359,7 +360,7 @@ terminal source representative are exactly the implemented candidate root
 lines. -/
 def equation588TerminalRootLineEquivCandidateRootLines
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H) :
+      Section15StructuralSequence parameters ell H) :
     RootLine
         (sequence.pieces (equation587TerminalPositiveLayer ell)).1.data.layers ≃
       {rawLine : (equation588CandidateRawIncidence sequence).Line //
@@ -371,7 +372,7 @@ def equation588TerminalRootLineEquivCandidateRootLines
 /-- Value naming law for the terminal source-root/candidate-root equivalence. -/
 @[simp] theorem equation588TerminalRootLineEquivCandidateRootLines_apply
     (sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H)
+      Section15StructuralSequence parameters ell H)
     (root : RootLine
       (sequence.pieces (equation587TerminalPositiveLayer ell)).1.data.layers) :
     (equation588TerminalRootLineEquivCandidateRootLines
@@ -379,6 +380,444 @@ def equation588TerminalRootLineEquivCandidateRootLines
       equation588PieceLineToCandidateRaw sequence
         (equation587TerminalPositiveLayer ell) root.1 :=
   rfl
+
+
+end
+end Section15StructuralEngine
+
+/-! The original regular API is retained with its literal public types.
+Each wrapper reuses the structural proof above on the unchanged pieces. -/
+
+open Boltzmann.Molecule
+
+@[simp] theorem equation588CandidateLastOccurrence_owner_piece :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence),
+    Eq.{1}
+      (Sigma.fst.{0, 0}
+        (Subtype.val.{1}
+          (@equation588CandidateLastOccurrence parameters ell H
+            sequence
+            (DFunLike.coe.{1, 1, 1}
+              (@equation588PushoutLineEquivIdentity parameters ell H
+                sequence)
+              owner))))
+      (Subtype.val.{1}
+        (@equation588LastOccurrenceIndex parameters ell H
+          sequence owner)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateLastOccurrence_owner_piece parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateOwner_lineOccursAt_iff_exists_pieceLine :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)),
+    LayerData.LineOccursAt
+        (@equation588CandidateLayerData parameters ell H
+          sequence)
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588PushoutLineEquivIdentity parameters ell H
+            sequence)
+          owner)
+        (@equation588CandidatePieceLayer parameters ell piece) ↔
+      Exists.{1}
+        fun
+          (line :
+            RawIncidence.Line
+              (MoleculeData.incidence
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence
+                      piece))))) =>
+        Eq.{1}
+          (@equation588PushoutLineMk parameters ell H
+            sequence
+            (Sigma.mk.{0, 0} piece line))
+          owner :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateOwner_lineOccursAt_iff_exists_pieceLine parameters
+      ell H (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588CandidateTerminalCrossingEquivRootLines :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          Equiv.{1, 1}
+            (Subtype.{1}
+              fun
+                (rawLine :
+                  RawIncidence.Line
+                    (@equation588CandidateRawIncidence parameters ell H
+                      sequence)) =>
+              Membership.mem.{0, 0}
+                (LayerData.linesCrossingAt
+                  (@equation588CandidateLayerData parameters ell H
+                    sequence)
+                  (@equation588CandidatePieceLayer parameters ell
+                    (@equation587TerminalPositiveLayer parameters ell)))
+                rawLine)
+            (Subtype.{1}
+              fun
+                (rawLine :
+                  RawIncidence.Line
+                    (@equation588CandidateRawIncidence parameters ell H
+                      sequence)) =>
+              Membership.mem.{0, 0}
+                (LayerData.rootLines
+                  (@equation588CandidateLayerData parameters ell H
+                    sequence))
+                rawLine) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateTerminalCrossingEquivRootLines parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateTerminalLinesCrossing_eq_rootLines :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    Eq.{1}
+      (LayerData.linesCrossingAt
+        (@equation588CandidateLayerData parameters ell H
+          sequence)
+        (@equation588CandidatePieceLayer parameters ell
+          (@equation587TerminalPositiveLayer parameters ell)))
+      (LayerData.rootLines
+        (@equation588CandidateLayerData parameters ell H
+          sequence)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateTerminalLinesCrossing_eq_rootLines parameters ell
+      H (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateTerminalPieceLayer_eq_top :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H),
+    Eq.{1}
+      (@equation588CandidatePieceLayer parameters ell
+        (@equation587TerminalPositiveLayer parameters ell))
+      (LayerBounds.top
+        (LayerData.bounds
+          (@equation588CandidateLayerData parameters ell H
+            sequence))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateTerminalPieceLayer_eq_top parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588Occurrence_isRoot_iff_of_piece_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (first second :
+      @Equation588PushoutLineOccurrence parameters ell H
+        sequence owner),
+    Eq.{1} (Sigma.fst.{0, 0} (Subtype.val.{1} first)) (Sigma.fst.{0, 0} (Subtype.val.{1} second)) →
+      (LayerData.IsRootLine
+          (MoleculeData.layers
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence
+                  (Sigma.fst.{0, 0} (Subtype.val.{1} first))))))
+          (Sigma.snd.{0, 0} (Subtype.val.{1} first)) ↔
+        LayerData.IsRootLine
+          (MoleculeData.layers
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence
+                  (Sigma.fst.{0, 0} (Subtype.val.{1} second))))))
+          (Sigma.snd.{0, 0} (Subtype.val.{1} second))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588Occurrence_isRoot_iff_of_piece_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588PieceLineToCandidateRaw_crosses_iff_isRoot :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (line :
+      RawIncidence.Line
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    LayerData.LineCrossesAt
+        (@equation588CandidateLayerData parameters ell H
+          sequence)
+        (@equation588PieceLineToCandidateRaw parameters ell H
+          sequence piece line)
+        (@equation588CandidatePieceLayer parameters ell piece) ↔
+      LayerData.IsRootLine
+        (MoleculeData.layers
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        line :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PieceLineToCandidateRaw_crosses_iff_isRoot parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588RootLineEquivCandidateLinesCrossingAt :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) →
+            Equiv.{1, 1}
+              (RootLine
+                (MoleculeData.layers
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence piece)))))
+              (Subtype.{1}
+                fun
+                  (rawLine :
+                    RawIncidence.Line
+                      (@equation588CandidateRawIncidence parameters ell H
+                        sequence)) =>
+                Membership.mem.{0, 0}
+                  (LayerData.linesCrossingAt
+                    (@equation588CandidateLayerData parameters ell H
+                      sequence)
+                    (@equation588CandidatePieceLayer parameters ell piece))
+                  rawLine) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588RootLineEquivCandidateLinesCrossingAt parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588RootLineEquivCandidateLinesCrossingAt_apply :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (root :
+      RootLine
+        (MoleculeData.layers
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+      (Subtype.val.{1}
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588RootLineEquivCandidateLinesCrossingAt parameters ell
+            H sequence piece)
+          root))
+      (@equation588PieceLineToCandidateRaw parameters ell H
+        sequence piece
+        (Subtype.val.{1} root)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588RootLineEquivCandidateLinesCrossingAt_apply parameters ell
+      H (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588RootLineToCandidateCrossing :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) →
+            RootLine
+                (MoleculeData.layers
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence
+                        piece)))) →
+              Subtype.{1}
+                fun
+                  (rawLine :
+                    RawIncidence.Line
+                      (@equation588CandidateRawIncidence parameters ell H
+                        sequence)) =>
+                Membership.mem.{0, 0}
+                  (LayerData.linesCrossingAt
+                    (@equation588CandidateLayerData parameters ell H
+                      sequence)
+                    (@equation588CandidatePieceLayer parameters ell piece))
+                  rawLine :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588RootLineToCandidateCrossing parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588RootLineToCandidateCrossing_injective :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)),
+    Function.Injective.{1, 1}
+      (@equation588RootLineToCandidateCrossing parameters ell H
+        sequence piece) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588RootLineToCandidateCrossing_injective parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588RootLineToCandidateCrossing_surjective :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)),
+    Function.Surjective.{1, 1}
+      (@equation588RootLineToCandidateCrossing parameters ell H
+        sequence piece) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588RootLineToCandidateCrossing_surjective parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588SourceLine_isRoot_of_laterOccurrence :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (line :
+      RawIncidence.Line
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece)))))
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence),
+    Eq.{1}
+        (@equation588PushoutLineMk parameters ell H
+          sequence
+          (Sigma.mk.{0, 0} piece line))
+        owner →
+      ∀
+        (later :
+          @Equation588PushoutLineOccurrence parameters ell H
+            sequence owner),
+        LT.lt.{0} (Subtype.val.{1} piece) (Subtype.val.{1} (Sigma.fst.{0, 0} (Subtype.val.{1} later))) →
+          LayerData.IsRootLine
+            (MoleculeData.layers
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence piece))))
+            line :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588SourceLine_isRoot_of_laterOccurrence parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable abbrev equation588TerminalRootLineEquivCandidateRootLines :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          Equiv.{1, 1}
+            (RootLine
+              (MoleculeData.layers
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence
+                      (@equation587TerminalPositiveLayer parameters ell))))))
+            (Subtype.{1}
+              fun
+                (rawLine :
+                  RawIncidence.Line
+                    (@equation588CandidateRawIncidence parameters ell H
+                      sequence)) =>
+              Membership.mem.{0, 0}
+                (LayerData.rootLines
+                  (@equation588CandidateLayerData parameters ell H
+                    sequence))
+                rawLine) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588TerminalRootLineEquivCandidateRootLines parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588TerminalRootLineEquivCandidateRootLines_apply :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (root :
+      RootLine
+        (MoleculeData.layers
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence
+                (@equation587TerminalPositiveLayer parameters ell)))))),
+    Eq.{1}
+      (Subtype.val.{1}
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588TerminalRootLineEquivCandidateRootLines parameters
+            ell H sequence)
+          root))
+      (@equation588PieceLineToCandidateRaw parameters ell H
+        sequence
+        (@equation587TerminalPositiveLayer parameters ell) (Subtype.val.{1} root)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588TerminalRootLineEquivCandidateRootLines_apply parameters
+      ell H (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+noncomputable section
+variable {parameters : Proposition325Parameters}
+variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
 
 /-- The conditional candidate labeling preserves each terminal source root's
 literal natural label. -/

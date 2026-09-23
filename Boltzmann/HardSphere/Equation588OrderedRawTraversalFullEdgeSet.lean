@@ -29,6 +29,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -37,7 +38,7 @@ noncomputable section
 variable {parameters : Proposition325Parameters}
 variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
 variable
-  (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+  (sequence : Section15StructuralSequence parameters ell H)
 variable (owner : Equation588PushoutLine sequence)
 
 theorem equation588NonemptyOccurrenceIndex_mem_orderedAttached
@@ -425,5 +426,342 @@ theorem equation588OrderedRawTraversalFull_edges_toFinset_eq_ownerFiber
     simpa using foldListMember
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+theorem equation588CandidateRawEdge_mem_fullFold_of_ownerFiber :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (hasNonempty :
+      @Equation588PushoutLineHasNonemptyOccurrence parameters ell H
+        sequence owner)
+    (rawEdge :
+      RawIncidence.Edge
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)),
+    Membership.mem.{0, 0}
+        (RawIncidence.edgesOfLine
+          (@equation588CandidateRawIncidence parameters ell H
+            sequence)
+          (DFunLike.coe.{1, 1, 1}
+            (@equation588PushoutLineEquivIdentity parameters ell H
+              sequence)
+            owner))
+        rawEdge →
+      Membership.mem.{0, 0}
+        (RawIncidence.LineTraversal.edges
+          (@equation588OrderedRawTraversalFull parameters ell H
+            sequence owner hasNonempty))
+        rawEdge :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CandidateRawEdge_mem_fullFold_of_ownerFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CompressionBondRawEdge_mem_chosenSegment :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (bond :
+      @Equation588OwnerCompressionBondSlotFiber parameters ell H
+        sequence owner),
+    Exists.{1}
+      fun
+        (index :
+          @Equation588NonemptyOccurrenceIndex parameters ell H
+            sequence owner) =>
+      Membership.mem.{0, 0}
+          (@equation588OrderedNonemptyOccurrenceIndicesAttached parameters ell H
+            sequence owner)
+          index ∧
+        Membership.mem.{0, 0}
+          (RawIncidence.LineTraversal.edges
+            (@equation588ChosenSourceSegmentRawWalk parameters ell H
+              sequence owner index))
+          (@equation588CandidateRawCompressionBondEdge parameters ell H
+            sequence
+            (Subtype.val.{1} bond)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588CompressionBondRawEdge_mem_chosenSegment parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588GlobalOrderedAdjacentPairOfBond_owner :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (bond :
+      @Equation588GlobalCompressionBond parameters ell H
+        sequence),
+    Eq.{1}
+      (Sigma.fst.{0, 0}
+        (DFunLike.coe.{1, 1, 1}
+          (Equiv.symm.{1, 1}
+            (@equation588GlobalOrderedAdjacentPairEquivCompressionBond parameters ell H
+              sequence))
+          bond))
+      (Sigma.fst.{0, 0} bond) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588GlobalOrderedAdjacentPairOfBond_owner parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588NonemptyOccurrenceIndex_mem_orderedAttached :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (index :
+      @Equation588NonemptyOccurrenceIndex parameters ell H
+        sequence owner),
+    Membership.mem.{0, 0}
+      (@equation588OrderedNonemptyOccurrenceIndicesAttached parameters ell H
+        sequence owner)
+      index :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588NonemptyOccurrenceIndex_mem_orderedAttached parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedAdjacentCompressionBond_eq_globalOrderedPair :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (pair :
+      @Equation588OrderedAdjacentNonemptyOccurrenceIndexPair parameters ell H
+        sequence owner)
+    (before after :
+      List.{0}
+        (@Equation588PushoutLineOccurrenceIndex parameters ell H
+          sequence owner))
+    (adjacent :
+      Eq.{1}
+        (@equation588OrderedNonemptyOccurrenceIndices parameters ell H
+          sequence owner)
+        (HAppend.hAppend.{0, 0, 0} before
+          (List.cons.{0} (Prod.fst.{0, 0} (Subtype.val.{1} pair))
+            (List.cons.{0} (Prod.snd.{0, 0} (Subtype.val.{1} pair)) after)))),
+    Eq.{1}
+      (@equation588OrderedAdjacentCompressionBond parameters ell H
+        sequence owner before after
+        (Prod.fst.{0, 0} (Subtype.val.{1} pair)) (Prod.snd.{0, 0} (Subtype.val.{1} pair)) adjacent)
+      (DFunLike.coe.{1, 1, 1}
+        (@equation588GlobalOrderedAdjacentPairEquivCompressionBond parameters ell H
+          sequence)
+        (Sigma.mk.{0, 0} owner pair)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedAdjacentCompressionBond_eq_globalOrderedPair parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OrderedRawTraversalFull_edges_toFinset_eq_ownerFiber :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (hasNonempty :
+      @Equation588PushoutLineHasNonemptyOccurrence parameters ell H
+        sequence owner),
+    Eq.{1}
+      (List.toFinset.{0}
+        (RawIncidence.LineTraversal.edges
+          (@equation588OrderedRawTraversalFull parameters ell H
+            sequence owner hasNonempty)))
+      (RawIncidence.edgesOfLine
+        (@equation588CandidateRawIncidence parameters ell H
+          sequence)
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588PushoutLineEquivIdentity parameters ell H
+            sequence)
+          owner)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OrderedRawTraversalFull_edges_toFinset_eq_ownerFiber parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588OwnerSourceOrBondRawEdge_bond :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (hasNonempty :
+      @Equation588PushoutLineHasNonemptyOccurrence parameters ell H
+        sequence owner)
+    (bond :
+      @Equation588OwnerCompressionBondSlotFiber parameters ell H
+        sequence owner),
+    Eq.{1}
+      (@equation588OwnerSourceOrBondRawEdge parameters ell H
+        sequence owner hasNonempty
+        (Sum.inr.{0, 0} bond))
+      (@equation588CandidateRawCompressionBondEdge parameters ell H
+        sequence (Subtype.val.{1} bond)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OwnerSourceOrBondRawEdge_bond parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588OwnerSourceOrBondRawEdge_mem_fullFold :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (hasNonempty :
+      @Equation588PushoutLineHasNonemptyOccurrence parameters ell H
+        sequence owner)
+    (slot :
+      @Equation588OwnerSourceOrBondSlotFiber parameters ell H
+        sequence owner),
+    Membership.mem.{0, 0}
+      (RawIncidence.LineTraversal.edges
+        (@equation588OrderedRawTraversalFull parameters ell H
+          sequence owner hasNonempty))
+      (@equation588OwnerSourceOrBondRawEdge parameters ell H
+        sequence owner hasNonempty slot) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OwnerSourceOrBondRawEdge_mem_fullFold parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588OwnerSourceOrBondRawEdge_source :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (hasNonempty :
+      @Equation588PushoutLineHasNonemptyOccurrence parameters ell H
+        sequence owner)
+    (source :
+      @Equation588OwnerSurvivingSourceSlotFiber parameters ell H
+        sequence owner),
+    Eq.{1}
+      (@equation588OwnerSourceOrBondRawEdge parameters ell H
+        sequence owner hasNonempty
+        (Sum.inl.{0, 0} source))
+      (DFunLike.coe.{1, 1, 1}
+        (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+          sequence)
+        (Sum.inl.{0, 0} (Subtype.val.{1} source))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588OwnerSourceOrBondRawEdge_source parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588RawEdge_mem_fullFold_of_mem_chosenSegment :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (hasNonempty :
+      @Equation588PushoutLineHasNonemptyOccurrence parameters ell H
+        sequence owner)
+    (index :
+      @Equation588NonemptyOccurrenceIndex parameters ell H
+        sequence owner),
+    Membership.mem.{0, 0}
+        (@equation588OrderedNonemptyOccurrenceIndicesAttached parameters ell H
+          sequence owner)
+        index →
+      ∀
+        (rawEdge :
+          RawIncidence.Edge
+            (@equation588CandidateRawIncidence parameters ell H
+              sequence)),
+        Membership.mem.{0, 0}
+            (RawIncidence.LineTraversal.edges
+              (@equation588ChosenSourceSegmentRawWalk parameters ell H
+                sequence owner index))
+            rawEdge →
+          Membership.mem.{0, 0}
+            (RawIncidence.LineTraversal.edges
+              (@equation588OrderedRawTraversalFull parameters ell H
+                sequence owner
+                hasNonempty))
+            rawEdge :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588RawEdge_mem_fullFold_of_mem_chosenSegment parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588SurvivingSourceRawEdge_mem_chosenSegment :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (owner :
+      @Equation588PushoutLine parameters ell H
+        sequence)
+    (source :
+      @Equation588OwnerSurvivingSourceSlotFiber parameters ell H
+        sequence owner),
+    Exists.{1}
+      fun
+        (index :
+          @Equation588NonemptyOccurrenceIndex parameters ell H
+            sequence owner) =>
+      Membership.mem.{0, 0}
+          (@equation588OrderedNonemptyOccurrenceIndicesAttached parameters ell H
+            sequence owner)
+          index ∧
+        Membership.mem.{0, 0}
+          (RawIncidence.LineTraversal.edges
+            (@equation588ChosenSourceSegmentRawWalk parameters ell H
+              sequence owner index))
+          (DFunLike.coe.{1, 1, 1}
+            (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+              sequence)
+            (Sum.inl.{0, 0} (Subtype.val.{1} source))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588SurvivingSourceRawEdge_mem_chosenSegment parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

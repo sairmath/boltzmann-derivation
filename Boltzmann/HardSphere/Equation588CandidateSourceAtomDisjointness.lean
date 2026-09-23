@@ -17,6 +17,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -28,7 +29,7 @@ theorem equation588CandidateRawAtom_eq_iff_taggedAtom_eq
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (firstPiece secondPiece : PositiveCumulantLayerIndex ell.1)
     (firstAtom : (sequence.pieces firstPiece).1.data.incidence.Atom)
     (secondAtom : (sequence.pieces secondPiece).1.data.incidence.Atom) :
@@ -47,7 +48,7 @@ theorem equation588CandidateRawAtom_injective
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1) :
     Function.Injective (@equation588CandidateRawAtom parameters ell H sequence
       piece) := by
@@ -64,7 +65,7 @@ theorem equation588CandidateRawAtom_piece_eq_of_eq
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {firstPiece secondPiece : PositiveCumulantLayerIndex ell.1}
     {firstAtom : (sequence.pieces firstPiece).1.data.incidence.Atom}
     {secondAtom : (sequence.pieces secondPiece).1.data.incidence.Atom}
@@ -81,7 +82,7 @@ theorem equation588CandidateRawAtom_ne_of_piece_ne
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {firstPiece secondPiece : PositiveCumulantLayerIndex ell.1}
     (pieceNe : firstPiece ≠ secondPiece)
     (firstAtom : (sequence.pieces firstPiece).1.data.incidence.Atom)
@@ -97,7 +98,7 @@ theorem equation588CandidateRawAtom_map_nodup_iff
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (piece : PositiveCumulantLayerIndex ell.1)
     (atoms : List (sequence.pieces piece).1.data.incidence.Atom) :
     (atoms.map (equation588CandidateRawAtom piece)).Nodup ↔ atoms.Nodup := by
@@ -109,7 +110,7 @@ theorem equation588CandidateRawAtom_maps_disjoint_of_piece_ne
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {firstPiece secondPiece : PositiveCumulantLayerIndex ell.1}
     (pieceNe : firstPiece ≠ secondPiece)
     (firstAtoms :
@@ -132,7 +133,7 @@ theorem Equation588CandidateRawTraversalSegment.rawWalk_atoms_nodup
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {piece : PositiveCumulantLayerIndex ell.1}
     {incoming top : (sequence.pieces piece).1.data.incidence.Edge}
     {atom : (sequence.pieces piece).1.data.incidence.Atom}
@@ -151,7 +152,7 @@ theorem Equation588CandidateRawTraversalSegment.rawWalk_atoms_disjoint_of_piece_
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {firstPiece secondPiece : PositiveCumulantLayerIndex ell.1}
     {firstIncoming firstTop :
       (sequence.pieces firstPiece).1.data.incidence.Edge}
@@ -176,5 +177,314 @@ theorem Equation588CandidateRawTraversalSegment.rawWalk_atoms_disjoint_of_piece_
     firstWalk.atoms secondWalk.atoms
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+theorem equation588CandidateRawAtom_eq_iff_taggedAtom_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (firstPiece secondPiece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (firstAtom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence firstPiece)))))
+    (secondAtom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence secondPiece))))),
+    Eq.{1}
+        (@equation588CandidateRawAtom parameters ell H
+          sequence firstPiece firstAtom)
+        (@equation588CandidateRawAtom parameters ell H
+          sequence secondPiece
+          secondAtom) ↔
+      Eq.{1} ((Sigma.mk.{0, 0} firstPiece firstAtom) : @Equation588TaggedAtom parameters ell H sequence) (Sigma.mk.{0, 0} secondPiece secondAtom) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawAtom_eq_iff_taggedAtom_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawAtom_injective :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)),
+    Function.Injective.{1, 1}
+      (@equation588CandidateRawAtom parameters ell H
+        sequence piece) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawAtom_injective parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawAtom_map_nodup_iff :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (atoms :
+      List.{0}
+        (RawIncidence.Atom
+          (MoleculeData.incidence
+            (LabeledMolecule.data
+              (Subtype.val.{1}
+                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                  sequence piece)))))),
+    List.Nodup.{0}
+        (List.map.{0, 0}
+          (@equation588CandidateRawAtom parameters ell H
+            sequence piece)
+          atoms) ↔
+      List.Nodup.{0} atoms :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawAtom_map_nodup_iff parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawAtom_maps_disjoint_of_piece_ne :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {firstPiece secondPiece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)},
+    Ne.{1} firstPiece secondPiece →
+      ∀
+        (firstAtoms :
+          List.{0}
+            (RawIncidence.Atom
+              (MoleculeData.incidence
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence
+                      firstPiece))))))
+        (secondAtoms :
+          List.{0}
+            (RawIncidence.Atom
+              (MoleculeData.incidence
+                (LabeledMolecule.data
+                  (Subtype.val.{1}
+                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                      sequence
+                      secondPiece)))))),
+        List.Disjoint.{0}
+          (List.map.{0, 0}
+            (@equation588CandidateRawAtom parameters ell H
+              sequence firstPiece)
+            firstAtoms)
+          (List.map.{0, 0}
+            (@equation588CandidateRawAtom parameters ell H
+              sequence secondPiece)
+            secondAtoms) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawAtom_maps_disjoint_of_piece_ne parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawAtom_ne_of_piece_ne :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {firstPiece secondPiece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)},
+    Ne.{1} firstPiece secondPiece →
+      ∀
+        (firstAtom :
+          RawIncidence.Atom
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    firstPiece)))))
+        (secondAtom :
+          RawIncidence.Atom
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    secondPiece))))),
+        Ne.{1}
+          (@equation588CandidateRawAtom parameters ell H
+            sequence firstPiece firstAtom)
+          (@equation588CandidateRawAtom parameters ell H
+            sequence secondPiece
+            secondAtom) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawAtom_ne_of_piece_ne parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawAtom_piece_eq_of_eq :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {firstPiece secondPiece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {firstAtom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence firstPiece))))}
+    {secondAtom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence secondPiece))))},
+    Eq.{1}
+        (@equation588CandidateRawAtom parameters ell H
+          sequence firstPiece firstAtom)
+        (@equation588CandidateRawAtom parameters ell H
+          sequence secondPiece
+          secondAtom) →
+      Eq.{1} firstPiece secondPiece :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawAtom_piece_eq_of_eq parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.rawWalk_atoms_disjoint_of_piece_ne :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {firstPiece secondPiece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {firstIncoming firstTop :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence firstPiece))))}
+    {firstAtom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence firstPiece))))}
+    {firstWalk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence firstPiece))))
+        firstIncoming firstAtom firstTop}
+    {secondIncoming secondTop :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence secondPiece))))}
+    {secondAtom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence secondPiece))))}
+    {secondWalk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence secondPiece))))
+        secondIncoming secondAtom secondTop}
+    (firstSegment :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence firstPiece firstIncoming
+        firstTop firstAtom firstWalk)
+    (secondSegment :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence secondPiece secondIncoming
+        secondTop secondAtom secondWalk),
+    Ne.{1} firstPiece secondPiece →
+      List.Disjoint.{0}
+        (RawIncidence.LineTraversal.atoms
+          (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+            sequence firstPiece
+            firstIncoming firstTop firstAtom firstWalk firstSegment))
+        (RawIncidence.LineTraversal.atoms
+          (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+            sequence secondPiece
+            secondIncoming secondTop secondAtom secondWalk secondSegment)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.rawWalk_atoms_disjoint_of_piece_ne parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem Equation588CandidateRawTraversalSegment.rawWalk_atoms_nodup :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)}
+    {incoming top :
+      RawIncidence.Edge
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))}
+    {walk :
+      RawIncidence.LineTraversal
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))
+        incoming atom top}
+    (segment :
+      @Equation588CandidateRawTraversalSegment parameters ell H
+        sequence piece incoming top atom
+        walk),
+    List.Nodup.{0} (RawIncidence.LineTraversal.atoms walk) →
+      List.Nodup.{0}
+        (RawIncidence.LineTraversal.atoms
+          (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+            sequence piece incoming top
+            atom walk segment)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588CandidateRawTraversalSegment.rawWalk_atoms_nodup parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

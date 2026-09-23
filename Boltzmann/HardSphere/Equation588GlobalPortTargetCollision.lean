@@ -24,6 +24,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -38,7 +39,7 @@ def Equation588GlobalPortTargetCollision
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (first second : Equation588TaggedPort sequence) : Prop :=
   (Equation588TaggedEdgeSurvives
         (equation588TaggedPortEdge sequence first) ∧
@@ -60,7 +61,7 @@ theorem equation588GlobalPortEdge_eq_iff_targetCollision
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (first second : Equation588TaggedPort sequence) :
     equation588GlobalPortEdge first = equation588GlobalPortEdge second ↔
       Equation588GlobalPortTargetCollision first second := by
@@ -114,7 +115,7 @@ theorem equation588CandidateRawPortTargetEdge_eq_iff_targetCollision
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     (first second : Equation588TaggedPort sequence) :
     equation588GlobalEdgeSlotEquivIdentity sequence
           (equation588GlobalPortEdge first) =
@@ -130,5 +131,77 @@ theorem equation588CandidateRawPortTargetEdge_eq_iff_targetCollision
       ((equation588GlobalPortEdge_eq_iff_targetCollision first second).mpr collision)
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+noncomputable abbrev Equation588GlobalPortTargetCollision :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} →
+          @Equation588TaggedPort parameters ell H
+              sequence →
+            @Equation588TaggedPort parameters ell H
+                sequence →
+              Prop :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.Equation588GlobalPortTargetCollision parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawPortTargetEdge_eq_iff_targetCollision :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (first second :
+      @Equation588TaggedPort parameters ell H
+        sequence),
+    Eq.{1}
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+            sequence)
+          (@equation588GlobalPortEdge parameters ell H
+            sequence first))
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588GlobalEdgeSlotEquivIdentity parameters ell H
+            sequence)
+          (@equation588GlobalPortEdge parameters ell H
+            sequence second)) ↔
+      @Equation588GlobalPortTargetCollision parameters ell H
+        sequence first second :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPortTargetEdge_eq_iff_targetCollision parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588GlobalPortEdge_eq_iff_targetCollision :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    (first second :
+      @Equation588TaggedPort parameters ell H
+        sequence),
+    Eq.{1}
+        (@equation588GlobalPortEdge parameters ell H
+          sequence first)
+        (@equation588GlobalPortEdge parameters ell H
+          sequence second) ↔
+      @Equation588GlobalPortTargetCollision parameters ell H
+        sequence first second :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588GlobalPortEdge_eq_iff_targetCollision parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

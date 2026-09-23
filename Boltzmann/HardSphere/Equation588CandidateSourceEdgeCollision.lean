@@ -26,6 +26,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -39,7 +40,7 @@ theorem equation588CandidateRawPortTargetEdge_eq_iff_sameCompressionBond_of_piec
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {firstPiece secondPiece : PositiveCumulantLayerIndex ell.1}
     (pieceNe : firstPiece ≠ secondPiece)
     (firstPort : (sequence.pieces firstPiece).1.data.incidence.Port)
@@ -94,7 +95,7 @@ theorem equation588CandidateRawEdgeRepresentsLocal_eq_iff_sameCompressionBond_of
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {firstPiece secondPiece : PositiveCumulantLayerIndex ell.1}
     (pieceNe : firstPiece ≠ secondPiece)
     (firstLocalEdge :
@@ -179,7 +180,7 @@ theorem equation588CandidateRawTraversalSegment_edge_mem_eq_iff_sameCompressionB
     {parameters : Proposition325Parameters}
     {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
     {sequence :
-      Equation587ExactRegularRepresentativeSequence parameters ell H}
+      Section15StructuralSequence parameters ell H}
     {firstPiece secondPiece : PositiveCumulantLayerIndex ell.1}
     (pieceNe : firstPiece ≠ secondPiece)
     {firstIncoming firstTop :
@@ -263,5 +264,345 @@ theorem equation588CandidateRawTraversalSegment_edge_mem_eq_iff_sameCompressionB
     exact firstRawTarget.trans (targetEqual.trans secondRawTarget.symm)
 
 end
+
+end Section15StructuralEngine
+
+/-! Compatibility API: original regular types and computational entry points
+are retained; their proofs and implementation reuse the structural engine. -/
+
+open Boltzmann.Molecule
+
+theorem equation588CandidateRawEdgeRepresentsLocal_eq_iff_sameCompressionBond_of_piece_ne :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {firstPiece secondPiece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)},
+    Ne.{1} firstPiece secondPiece →
+      ∀
+        (firstLocalEdge :
+          RawIncidence.Edge
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    firstPiece)))))
+        (secondLocalEdge :
+          RawIncidence.Edge
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    secondPiece)))))
+        (firstRawEdge secondRawEdge :
+          RawIncidence.Edge
+            (@equation588CandidateRawIncidence parameters ell H
+              sequence)),
+        @Equation588CandidateRawEdgeRepresentsLocal parameters ell H
+            sequence firstPiece
+            firstLocalEdge firstRawEdge →
+          @Equation588CandidateRawEdgeRepresentsLocal parameters ell H
+              sequence secondPiece
+              secondLocalEdge secondRawEdge →
+            (Eq.{1} firstRawEdge secondRawEdge ↔
+              Exists.{1}
+                fun
+                  (firstPort :
+                    RawIncidence.Port
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              firstPiece))))) =>
+                Exists.{1}
+                  fun
+                    (secondPort :
+                      RawIncidence.Port
+                        (MoleculeData.incidence
+                          (LabeledMolecule.data
+                            (Subtype.val.{1}
+                              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                sequence
+                                secondPiece))))) =>
+                  Exists.{1}
+                    fun
+                      (bond :
+                        @Equation588GlobalCompressionBond parameters ell H
+                          sequence) =>
+                    Exists.{1} fun (firstRole : Equation588MatchedEndRoleTag) =>
+                      Exists.{1} fun (secondRole : Equation588MatchedEndRoleTag) =>
+                        Eq.{1}
+                            (RawIncidence.portEdge
+                              (MoleculeData.incidence
+                                (LabeledMolecule.data
+                                  (Subtype.val.{1}
+                                    (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                      sequence
+                                      firstPiece))))
+                              firstPort)
+                            firstLocalEdge ∧
+                          Eq.{1} firstRawEdge
+                              (@equation588CandidateRawPortTargetEdge parameters ell H
+                                sequence
+                                firstPiece firstPort) ∧
+                            Eq.{1}
+                                (RawIncidence.portEdge
+                                  (MoleculeData.incidence
+                                    (LabeledMolecule.data
+                                      (Subtype.val.{1}
+                                        (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                          sequence
+                                          secondPiece))))
+                                  secondPort)
+                                secondLocalEdge ∧
+                              Eq.{1} secondRawEdge
+                                  (@equation588CandidateRawPortTargetEdge parameters ell H
+                                    sequence
+                                    secondPiece secondPort) ∧
+                                Eq.{1} (Sigma.mk.{0, 0} firstPiece firstPort)
+                                    (@equation588GlobalCompressionBoundaryPort parameters ell H
+                                      sequence
+                                      (Prod.mk.{0, 0} bond firstRole)) ∧
+                                  Eq.{1} (Sigma.mk.{0, 0} secondPiece secondPort)
+                                    (@equation588GlobalCompressionBoundaryPort parameters ell H
+                                      sequence
+                                      (Prod.mk.{0, 0} bond secondRole))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawEdgeRepresentsLocal_eq_iff_sameCompressionBond_of_piece_ne parameters ell
+      H (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawPortTargetEdge_eq_iff_sameCompressionBond_of_piece_ne :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {firstPiece secondPiece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)},
+    Ne.{1} firstPiece secondPiece →
+      ∀
+        (firstPort :
+          RawIncidence.Port
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    firstPiece)))))
+        (secondPort :
+          RawIncidence.Port
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    secondPiece))))),
+        Eq.{1}
+            (@equation588CandidateRawPortTargetEdge parameters ell H
+              sequence firstPiece
+              firstPort)
+            (@equation588CandidateRawPortTargetEdge parameters ell H
+              sequence secondPiece
+              secondPort) ↔
+          Exists.{1}
+            fun
+              (bond :
+                @Equation588GlobalCompressionBond parameters ell H
+                  sequence) =>
+            Exists.{1} fun (firstRole : Equation588MatchedEndRoleTag) =>
+              Exists.{1} fun (secondRole : Equation588MatchedEndRoleTag) =>
+                Eq.{1} (Sigma.mk.{0, 0} firstPiece firstPort)
+                    (@equation588GlobalCompressionBoundaryPort parameters ell H
+                      sequence
+                      (Prod.mk.{0, 0} bond firstRole)) ∧
+                  Eq.{1} (Sigma.mk.{0, 0} secondPiece secondPort)
+                    (@equation588GlobalCompressionBoundaryPort parameters ell H
+                      sequence
+                      (Prod.mk.{0, 0} bond secondRole)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawPortTargetEdge_eq_iff_sameCompressionBond_of_piece_ne parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+theorem equation588CandidateRawTraversalSegment_edge_mem_eq_iff_sameCompressionBond_of_piece_ne :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H}
+    {firstPiece secondPiece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)},
+    Ne.{1} firstPiece secondPiece →
+      ∀
+        {firstIncoming firstTop :
+          RawIncidence.Edge
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    firstPiece))))}
+        {firstAtom :
+          RawIncidence.Atom
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    firstPiece))))}
+        {firstWalk :
+          RawIncidence.LineTraversal
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence firstPiece))))
+            firstIncoming firstAtom firstTop}
+        (firstSegment :
+          @Equation588CandidateRawTraversalSegment parameters ell H
+            sequence firstPiece
+            firstIncoming firstTop firstAtom firstWalk)
+        {secondIncoming secondTop :
+          RawIncidence.Edge
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    secondPiece))))}
+        {secondAtom :
+          RawIncidence.Atom
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    secondPiece))))}
+        {secondWalk :
+          RawIncidence.LineTraversal
+            (MoleculeData.incidence
+              (LabeledMolecule.data
+                (Subtype.val.{1}
+                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                    sequence
+                    secondPiece))))
+            secondIncoming secondAtom secondTop}
+        (secondSegment :
+          @Equation588CandidateRawTraversalSegment parameters ell H
+            sequence secondPiece
+            secondIncoming secondTop secondAtom secondWalk)
+        (firstRawEdge secondRawEdge :
+          RawIncidence.Edge
+            (@equation588CandidateRawIncidence parameters ell H
+              sequence)),
+        Membership.mem.{0, 0}
+            (RawIncidence.LineTraversal.edges
+              (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+                sequence firstPiece
+                firstIncoming firstTop firstAtom firstWalk firstSegment))
+            firstRawEdge →
+          Membership.mem.{0, 0}
+              (RawIncidence.LineTraversal.edges
+                (@Equation588CandidateRawTraversalSegment.rawWalk parameters ell H
+                  sequence secondPiece
+                  secondIncoming secondTop secondAtom secondWalk secondSegment))
+              secondRawEdge →
+            (Eq.{1} firstRawEdge secondRawEdge ↔
+              Exists.{1}
+                fun
+                  (firstLocalEdge :
+                    RawIncidence.Edge
+                      (MoleculeData.incidence
+                        (LabeledMolecule.data
+                          (Subtype.val.{1}
+                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                              sequence
+                              firstPiece))))) =>
+                Exists.{1}
+                  fun
+                    (secondLocalEdge :
+                      RawIncidence.Edge
+                        (MoleculeData.incidence
+                          (LabeledMolecule.data
+                            (Subtype.val.{1}
+                              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                sequence
+                                secondPiece))))) =>
+                  Exists.{1}
+                    fun
+                      (firstPort :
+                        RawIncidence.Port
+                          (MoleculeData.incidence
+                            (LabeledMolecule.data
+                              (Subtype.val.{1}
+                                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                  sequence
+                                  firstPiece))))) =>
+                    Exists.{1}
+                      fun
+                        (secondPort :
+                          RawIncidence.Port
+                            (MoleculeData.incidence
+                              (LabeledMolecule.data
+                                (Subtype.val.{1}
+                                  (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                    sequence
+                                    secondPiece))))) =>
+                      Exists.{1}
+                        fun
+                          (bond :
+                            @Equation588GlobalCompressionBond parameters ell H
+                              sequence) =>
+                        Exists.{1} fun (firstRole : Equation588MatchedEndRoleTag) =>
+                          Exists.{1} fun (secondRole : Equation588MatchedEndRoleTag) =>
+                            Membership.mem.{0, 0} (RawIncidence.LineTraversal.edges firstWalk)
+                                firstLocalEdge ∧
+                              Membership.mem.{0, 0} (RawIncidence.LineTraversal.edges secondWalk)
+                                  secondLocalEdge ∧
+                                Eq.{1}
+                                    (RawIncidence.portEdge
+                                      (MoleculeData.incidence
+                                        (LabeledMolecule.data
+                                          (Subtype.val.{1}
+                                            (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                              sequence
+                                              firstPiece))))
+                                      firstPort)
+                                    firstLocalEdge ∧
+                                  Eq.{1} firstRawEdge
+                                      (@equation588CandidateRawPortTargetEdge parameters ell H
+                                        sequence
+                                        firstPiece firstPort) ∧
+                                    Eq.{1}
+                                        (RawIncidence.portEdge
+                                          (MoleculeData.incidence
+                                            (LabeledMolecule.data
+                                              (Subtype.val.{1}
+                                                (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                                                  sequence
+                                                  secondPiece))))
+                                          secondPort)
+                                        secondLocalEdge ∧
+                                      Eq.{1} secondRawEdge
+                                          (@equation588CandidateRawPortTargetEdge parameters ell H
+                                            sequence
+                                            secondPiece secondPort) ∧
+                                        Eq.{1} (Sigma.mk.{0, 0} firstPiece firstPort)
+                                            (@equation588GlobalCompressionBoundaryPort parameters ell
+                                              H
+                                              sequence
+                                              (Prod.mk.{0, 0} bond firstRole)) ∧
+                                          Eq.{1} (Sigma.mk.{0, 0} secondPiece secondPort)
+                                            (@equation588GlobalCompressionBoundaryPort parameters ell
+                                              H
+                                              sequence
+                                              (Prod.mk.{0, 0} bond secondRole))) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      {sequence : Equation587ExactRegularRepresentativeSequence parameters ell H} =>
+    @Section15StructuralEngine.equation588CandidateRawTraversalSegment_edge_mem_eq_iff_sameCompressionBond_of_piece_ne
+      parameters ell H (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

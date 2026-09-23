@@ -13,6 +13,7 @@ set_option autoImplicit false
 set_option warningAsError true
 
 namespace Boltzmann.HardSphere
+namespace Section15StructuralEngine
 
 open Boltzmann.Molecule
 
@@ -21,7 +22,7 @@ noncomputable section
 variable {parameters : Proposition325Parameters}
 variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
 variable
-  (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+  (sequence : Section15StructuralSequence parameters ell H)
 
 /-- For a fixed source piece, its atom carrier is explicitly equivalent to
 the candidate raw atoms in that piece's exact physical layer. -/
@@ -99,5 +100,132 @@ def equation588PieceAtomEquivCandidateAtomsAt
     (equation588PieceAtomEquivCandidateAtomsAt sequence piece atom).2
 
 end
+
+end Section15StructuralEngine
+
+/-! The original regular API is retained with its literal public types.
+Each wrapper reuses the structural proof above on the unchanged pieces. -/
+
+open Boltzmann.Molecule
+
+noncomputable abbrev equation588PieceAtomEquivCandidateAtomsAt :
+  {parameters : Proposition325Parameters} →
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)} →
+      {H : Finset.{0} ℕ} →
+        (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) →
+          (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell)) →
+            Equiv.{1, 1}
+              (RawIncidence.Atom
+                (MoleculeData.incidence
+                  (LabeledMolecule.data
+                    (Subtype.val.{1}
+                      (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                        sequence piece)))))
+              (Subtype.{1}
+                fun
+                  (rawAtom :
+                    RawIncidence.Atom
+                      (@equation588CandidateRawIncidence parameters ell H
+                        sequence)) =>
+                Membership.mem.{0, 0}
+                  (LayerData.atomsAt
+                    (@equation588CandidateLayerData parameters ell H
+                      sequence)
+                    (Subtype.mk.{1} (Subtype.val.{1} piece) (Subtype.property.{1} piece)))
+                  rawAtom) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PieceAtomEquivCandidateAtomsAt parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588PieceAtomEquivCandidateAtomsAt_layer :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+      (LayerData.atomLayer
+        (@equation588CandidateLayerData parameters ell H
+          sequence)
+        (Subtype.val.{1}
+          (DFunLike.coe.{1, 1, 1}
+            (@equation588PieceAtomEquivCandidateAtomsAt parameters ell H
+              sequence piece)
+            atom)))
+      (Subtype.mk.{1} (Subtype.val.{1} piece) (Subtype.property.{1} piece)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PieceAtomEquivCandidateAtomsAt_layer parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588PieceAtomEquivCandidateAtomsAt_tag :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+      (DFunLike.coe.{1, 1, 1}
+        (Equiv.symm.{1, 1}
+          (@equation588TaggedAtomEquivIdentity parameters ell H
+            sequence))
+        (Subtype.val.{1}
+          (DFunLike.coe.{1, 1, 1}
+            (@equation588PieceAtomEquivCandidateAtomsAt parameters ell H
+              sequence piece)
+            atom)))
+      (Sigma.mk.{0, 0} piece atom) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PieceAtomEquivCandidateAtomsAt_tag parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
+
+@[simp] theorem equation588PieceAtomEquivCandidateAtomsAt_value :
+  ∀ {parameters : Proposition325Parameters}
+    {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+    {H : Finset.{0} ℕ} (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+    (piece : PositiveCumulantLayerIndex (Subtype.val.{1} ell))
+    (atom :
+      RawIncidence.Atom
+        (MoleculeData.incidence
+          (LabeledMolecule.data
+            (Subtype.val.{1}
+              (@Equation587ExactRegularRepresentativeSequence.pieces parameters ell H
+                sequence piece))))),
+    Eq.{1}
+      (Subtype.val.{1}
+        (DFunLike.coe.{1, 1, 1}
+          (@equation588PieceAtomEquivCandidateAtomsAt parameters ell H
+            sequence piece)
+          atom))
+      (DFunLike.coe.{1, 1, 1}
+        (@equation588TaggedAtomEquivIdentity parameters ell H
+          sequence)
+        (Sigma.mk.{0, 0} piece atom)) :=
+  fun {parameters : Proposition325Parameters}
+      {ell : PositiveCumulantLayerIndex (Proposition325Parameters.L parameters)}
+      {H : Finset.{0} ℕ}
+      (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H) =>
+    @Section15StructuralEngine.equation588PieceAtomEquivCandidateAtomsAt_value parameters ell H
+      (@Section15StructuralSequence.ofRegular parameters ell H sequence)
 
 end Boltzmann.HardSphere

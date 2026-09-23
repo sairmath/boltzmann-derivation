@@ -172,7 +172,8 @@ theorem coreCompressionBond_owner (line : (ToyPathCore.raw m).Line) :
         (coreCompressionBond parameters hL m hcap₁ hcap₂ line)) =
       equation588PieceLineToCandidateRaw seq first (lowerLine line) := by
   rw [equation588CandidateRawCompressionBondEdge,
-    equation588CandidateRawIncidence_lineOfEdge_naming]
+    Section15StructuralEngine.equation588CandidateRawCompressionBondEdge,
+    Section15StructuralEngine.equation588CandidateRawIncidence_lineOfEdge_naming]
   rfl
 
 /-- The source label is retained on this actual compression edge's owner. -/
