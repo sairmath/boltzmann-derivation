@@ -2942,6 +2942,7 @@ import Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing
 import Boltzmann.Molecule.ActualOneAtomMixedFixedNormalization
 import Boltzmann.Molecule.ActualOneAtomMixedOFixedEvaluation
 import Boltzmann.Molecule.ActualOneAtomMixedOFixedSource
+import Boltzmann.Molecule.ActualOneFixedNativeContinuation
 import Boltzmann.Molecule.ActualOneFixedOPresentation
 import Boltzmann.Molecule.ActualOneFixedTopAngular
 import Boltzmann.Molecule.ActualOneFixedTopCrossPositionPairBound
@@ -3035,6 +3036,10 @@ import Boltzmann.Molecule.ActualTerminalEmptyBudget
 import Boltzmann.Molecule.ActualTerminalFixedInjection
 import Boltzmann.Molecule.ActualTerminalFreeBirth
 import Boltzmann.Molecule.ActualTerminalLiteralIntegral
+import Boltzmann.Molecule.ActualTerminalNativeContinuationReadback
+import Boltzmann.Molecule.ActualTerminalNativeOContinuation
+import Boltzmann.Molecule.ActualTerminalNativeRootRecovery
+import Boltzmann.Molecule.ActualTerminalNativeVectorLaw
 import Boltzmann.Molecule.ActualTerminalNormalization
 import Boltzmann.Molecule.ActualTerminalNormalizedProfile
 import Boltzmann.Molecule.ActualTerminalOAngularReadback

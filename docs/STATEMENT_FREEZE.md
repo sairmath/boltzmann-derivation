@@ -1,5 +1,27 @@
 # Statement review and freeze ledger
 
+## C804: actual native source with complete one/two-phase continuation
+
+The independently defined actual terminal vector law now receives the
+SAME complete original-state/local-STAR test. Measurable recovery and
+actual grouped-root replacement recompute all later copied dependencies.
+Whole-{3} nonowner-copy geometry exhausts the complete local root carrier
+by its two complementary STAR tags: one phase volume when tags coincide,
+two independent phase volumes otherwise, with scalar one. The actual
+continuation consumer uses the SAME geometric choices before all inputs.
+[Declarations, original hypotheses, downstream calls and residuals](ACTUAL_NATIVE_SOURCE_CONTINUATION_C804.md).
+Production25957 REAPED actual0: build86.99s /
+all7 actual-path strict126.001s,
+5 sources plus umbrella and complete35819-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+7b80148e477ba29dcaf2d7967dbc73dc54cd6bb2; strict-results SHA256
+b7bfa7360cf46c0a4e8e22075d1aaebc03cb704c6145f63e36f3e944295fe1de.
+Unchanged stable-index final verification and C804 commit/push remain pending.
+C803 is COMPLETE and ACTUALLY PUSHED at13a2c6e0; its older pending gate
+entries are historical and must not trigger repeated checks. This batch
+removes vector-source/recovery/continuation matching premises, not the
+radial/contact row correspondence or full P8.18/P6.2/Theorem 1 obligations.
+
 ## C803: actual finite prefix and OWN-normalized terminal common pairing
 
 One actual common presentation supplies every finite native prefix and
