@@ -168,6 +168,7 @@ import Boltzmann.Estimates.ActualFullWeightedExternalPositionLogGain
 import Boltzmann.Estimates.ActualFullWeightedPairAmbientNormGain
 import Boltzmann.Estimates.ActualFullWeightedPositionPairLogGain
 import Boltzmann.Estimates.ActualGammaMultilayerGaussianClock
+import Boltzmann.Estimates.ActualGaussianAngularDomain
 import Boltzmann.Estimates.ActualGaussianVelocityScaling
 import Boltzmann.Estimates.ActualIncidentEndGaussian
 import Boltzmann.Estimates.ActualIncomingPositionPairBound
@@ -2757,6 +2758,7 @@ import Boltzmann.Molecule.ActualAncestorClockVolume
 import Boltzmann.Molecule.ActualAncestorProjectedClockBound
 import Boltzmann.Molecule.ActualAncestorWeightSummability
 import Boltzmann.Molecule.ActualAnchoredOAngularSource
+import Boltzmann.Molecule.ActualAngularDomainMajorant
 import Boltzmann.Molecule.ActualAngularSourceMajorant
 import Boltzmann.Molecule.ActualAngularVelocityClockRestriction
 import Boltzmann.Molecule.ActualAngularVelocityRestriction

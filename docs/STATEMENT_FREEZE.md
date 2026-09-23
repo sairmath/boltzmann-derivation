@@ -1,5 +1,27 @@
 # Statement review and freeze ledger
 
+## C809: actual Gaussian angular velocity/time domain
+
+The actual singleton O source now applies its Gaussian bound AND genuine
+velocity/time restrictions with ONE presentation, SAME B and all original
+projected-clock bounds. Both source flux-majorization and domain support
+premises are supplied internally. The complete past/future kernels, Q,
+original epsilon power, fixed data and strict clock projection remain.
+[Declarations, original inputs, removed premises and consumers](ACTUAL_GAUSSIAN_ANGULAR_DOMAIN_C809.md).
+Production97503 REAPED actual0: build31.678s /
+all4 actual-path strict54.564s,
+2 sources plus umbrella and complete35852-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+683d19efe2fc082c17e26bfe34ec7aa2d0eb0f64; strict-results SHA256
+ce02cb950fbad2fb0ff8fa2642e236d218b4f408d363cd43f012e1dd5b2bad4a.
+Unchanged stable-index final verification and C809 commit/push remain pending.
+C808 COMPLETE and ACTUALLY PUSHED235dbcef; full127.467s actual0,
+log0b4ec7534819886ae1876f4866cd174ab0f68162ac1ad77515c57870f58522fd.
+Do not repeat completed gates from historical pending prose. This closes
+the singleton O Gaussian/domain application toward (9.74), not the all-end
+dyadic step, multiple/mixed-C sequence or remaining-operator pairing.
+Full P8.18/P6.2/Theorem1 remain open, with internal paper nodes internal.
+
 ## C808: actual source Gaussian angular application
 
 The original selected incoming flux is absorbed into the bottom Gaussian
