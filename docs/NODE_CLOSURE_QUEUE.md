@@ -1,5 +1,24 @@
 # Node closure queue and reviewer handoff
 
+## C817: actual empty-phase product with original clock restoration
+
+The actual scheduled regular source now separates an existing empty edge's
+phase volume from its complete remaining bottom/raw-kernel source. Applying
+this to an actual empty deletion replacement restores the SAME original
+literal Q_M 1_P, its original signed clock, time domain and epsilon factor.
+[Actual declarations, removed source premises and residuals](ACTUAL_EMPTY_PHASE_CLOCK_PRODUCT_C817.md).
+Production47664 REAPED actual0: build53.562s /
+all4 actual-path strict91.444s,
+2 sources plus umbrella and complete36056-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+b26c78b639fb425b3e737f700aa74f1528204bd9; strict-results SHA256
+80c1432ebe47eadebabc9ea58ad81d9fb291626486187e8c3590184ac6547fce.
+Unchanged stable-index final verification and C817 commit/push remain pending.
+C816 COMPLETE and ACTUALLY PUSHED edca2f6da1654baeac35af4efd2b02bbea677e00; unchanged full137.038s actual0, log9e316b36186201e7e236ead7e10880734abfbc9a631a8a25a9243dfa5fa697b1.
+No exactly-one replacement, independent-boundary or unit-mass premise is
+assumed. The remaining marginal is NOT yet identified with the cut/free
+source or canonical native word; full P8.18/(9.77)/P6.2/Theorem1 remain open.
+
 ## C816: actual deletion/cut free-edge and fixed-copy boundary
 
 The actual free-output edge carrier after deleting an unselected O site is
