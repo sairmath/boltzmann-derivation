@@ -1,5 +1,29 @@
 # Paper-to-Lean crosswalk
 
+## C837: actual selected clock and SAME velocity-image domains
+
+The original literal equation-(7.8) full-associated integral now feeds
+the existing graph-retaining consumer with exact Gaussian cancellation.
+Its compensating exponential remains on the right-hand side. Each
+literal dyadic trace restricts to the actual projected clock domain T,
+before enlargement and with SAME witnesses, B and native continuation.
+Actual finite terminal-F readback is derived for the SAME factory.
+One measurable Y with unchanged constants is chosen BEFORE every theta;
+the SAME literal trace restricts from T to T intersect V, keeping its
+arbitrary multiplicative compensation and original all-edge cutoff.
+[Actual producers and residuals](ACTUAL_SELECTED_CLOCK_VELOCITY_DOMAIN_C837.md).
+Production46402 REAPED actual0: build152.911s /
+all14 actual-path strict189.166s,
+12 new sources plus umbrella and complete36711-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+a09a556a77b4f7bd714c5e51f0e3a49b93c05743; strict-results SHA256
+9d7634d24290f92afb18ecc92d0547c8b4f2bf1ebbb3c681d84b6af91dd288d8.
+Unchanged stable-index final verification and C837 commit/push remain pending.
+C836 is verified and actually pushed at f414342f14b5b8a172a15d27af9cce35e1af24b1; it is not repeated.
+Product-volume application, compensation/native gains, unselected
+classification and general C/fixed-subtree coverage remain separate.
+This is not full P8.18, P6.2 or Theorem 1.
+
 ## C836: actual selected parameter graph retained before density removal
 
 The actual O FreeSpine source now observes selected time/partner parameters,
