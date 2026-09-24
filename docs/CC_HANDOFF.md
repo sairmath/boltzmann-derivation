@@ -1,5 +1,27 @@
 # CC handoff: Boltzmann formalization
 
+## C822: actual same-side-two native source and free-spine extension
+
+THIS full co-singleton elementary-two O cut with its genuine all-bottom
+or all-top fixed ends now supplies the independent retained-side native
+source at the SAME dependent copied tuple and complete recovered Q.
+The original literal Q_M 1_P consumer retains both E_A/E_B factors.
+The existing geometric FreeSpine/nativeMeasure is extended by this actual
+same-side branch; normal-three and mixed-two branches remain intact.
+[Actual declarations, replacement scope and residuals](ACTUAL_SAME_SIDE_TWO_NATIVE_C822.md).
+Production71605 REAPED actual0: build81.517s /
+all5 actual-path strict115.525s,
+3 sources plus umbrella and complete36164-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+843a98a9d5cc4d024c72087d4ba7cc0b3465e744; strict-results SHA256
+241bfc9aa7ee3d91a68d2df86c123de78f53a6cdab3d36a1c41a000247a7a161.
+Unchanged stable-index final verification and C822 commit/push remain pending.
+C821 COMPLETE and ACTUALLY PUSHED 302f6fa0c41116116759425f74c774abe77e13b6; unchanged full134.814s actual0, log39623771254354f698f8cdc7e8918372cad43620dfbde8dfac14a8aee6d0f0dd.
+No supplied source, alignment or kernel-mass premise remains for this node.
+General C/nonleaf fixed-child recursion, arbitrary canonical coverage,
+normalized complete-word estimates and physical acceptance remain separate.
+Full P8.14/P8.18, P6.2 and Theorem1 remain open.
+
 ## C821: actual normal-three native source and finite free-spine composition
 
 THIS full co-singleton normal-{3} O cut now supplies its actual fixed-first

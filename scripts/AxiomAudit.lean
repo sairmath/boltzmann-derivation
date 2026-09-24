@@ -36643,3 +36643,6 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.ActualNativeFreeSpine.nativeMeasure
 #print axioms Boltzmann.Molecule.ActualNativeFreeSpine.nativeMeasure_eq_scheduledRegularJointMeasure
 #print axioms Boltzmann.Molecule.ActualNativeFreeSpine.lintegral_nativeMeasure_eq_original
+
+#print axioms Boltzmann.Molecule.ActualSameSideTwoNativeSource.exists_original_eq_free_native
+#print axioms Boltzmann.Molecule.ActualLiteralSameSideTwoNative.exists_literal_indicator_eq_native_fixed

@@ -2933,6 +2933,7 @@ import Boltzmann.Molecule.ActualLiteralNativeOConsumer
 import Boltzmann.Molecule.ActualLiteralNormalThreeAngular
 import Boltzmann.Molecule.ActualLiteralNormalThreeNative
 import Boltzmann.Molecule.ActualLiteralOAngularIntegral
+import Boltzmann.Molecule.ActualLiteralSameSideTwoNative
 import Boltzmann.Molecule.ActualMaskCausalReadback
 import Boltzmann.Molecule.ActualMaskHistoryPacking
 import Boltzmann.Molecule.ActualMaskPrefixCoordinates
@@ -3075,6 +3076,7 @@ import Boltzmann.Molecule.ActualRootClockFubini
 import Boltzmann.Molecule.ActualRootClockVolume
 import Boltzmann.Molecule.ActualRootMaskedCompactLimit
 import Boltzmann.Molecule.ActualRootedDescendantPartition
+import Boltzmann.Molecule.ActualSameSideTwoNativeSource
 import Boltzmann.Molecule.ActualScheduledResidualRows
 import Boltzmann.Molecule.ActualScheduledStepTransport
 import Boltzmann.Molecule.ActualSecondUnionAllocation

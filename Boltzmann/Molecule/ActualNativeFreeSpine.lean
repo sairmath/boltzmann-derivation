@@ -1,3 +1,4 @@
+import Boltzmann.Molecule.ActualSameSideTwoNativeSource
 import Boltzmann.Molecule.ActualNormalThreeNativeSource
 import Boltzmann.Molecule.ActualGeneralFreeFullness
 import Boltzmann.Molecule.ActualMixedTwoFactoryConsumer
@@ -9,7 +10,8 @@ import Mathlib.Probability.Kernel.Composition.Prod
 
 A geometric witness restricts the EXISTING actual CutTree: each fixed child
 is a leaf, and the current co-singleton O-deletion cut is genuinely mixed-two
-or normal-three. It has no source-law field. The free child is recursively
+or normal-three, or same-side-two. It has no source-law field.
+The free child is recursively
 integrated, followed by the independently defined native fixed kernel at its
 SAME dependent copied tuple. The complete original state is recovered after
 each step; no later-dependent observable or empty component is discarded.
@@ -17,7 +19,7 @@ each step; no later-dependent observable or empty component is discarded.
 Native families are chosen from the proved one-node factories before dimension,
 epsilon and tests. Measure.bind retains zero and infinite masses without a
 probability premise. This does not prove arbitrary canonical-word coverage,
-same-side-two insertion, general fixed-child iteration, or full P8.18.
+general C/fixed-child iteration, or full P8.18.
 -/
 
 set_option autoImplicit false
@@ -57,6 +59,22 @@ inductive FreeSpine : {data : MoleculeData} → {wf : data.WellFormed} →
       (shape : (generalCutOutputData source deletion.sourceWellFormed
         (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsThree
           Finset.univ Finset.univ)
+      (free : CutTree
+        (generalCutOutputData source deletion.sourceWellFormed
+          (Finset.univ.erase deletion.site.atom) true)
+        (generalCutOutputData_wellFormed source deletion.sourceWellFormed
+          (Finset.univ.erase deletion.site.atom) true))
+      (rest : FreeSpine free) :
+      FreeSpine (CutTree.cut (data := source) (wellFormed := deletion.sourceWellFormed)
+        (Finset.univ.erase deletion.site.atom) free
+        (.leaf _ (generalCutOutputData_wellFormed source deletion.sourceWellFormed
+          (Finset.univ.erase deletion.site.atom) false)))
+  | sameSideTwo {source target : MoleculeData} (deletion : ODeletion source target)
+      (shape : (generalCutOutputData source deletion.sourceWellFormed
+        (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsTwo
+          Finset.univ Finset.univ)
+      (sameSide : (∀ edge : (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.Edge, edge ∈ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.fixedEndEdges ↔ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.IsBottomEnd edge) ∨
+      (∀ edge : (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.Edge, edge ∈ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.fixedEndEdges ↔ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.IsTopEnd edge))
       (free : CutTree
         (generalCutOutputData source deletion.sourceWellFormed
           (Finset.univ.erase deletion.site.atom) true)
@@ -237,6 +255,61 @@ private theorem normal_step_source {source target : MoleculeData}
     simpa only [actualSource, native, sideKernel, side, hside,
       Kernel.comap_apply, copied] using actual
 
+private def sameSideStepKernel {source target : MoleculeData}
+    (deletion : ODeletion source target) (full : source.IsFull)
+    (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsTwo Finset.univ Finset.univ)
+    (sameSide : (∀ edge : (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.Edge, edge ∈ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.fixedEndEdges ↔ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.IsBottomEnd edge) ∨
+      (∀ edge : (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.Edge, edge ∈ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.fixedEndEdges ↔ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.IsTopEnd edge))
+    (d : ℕ) (epsilon : ℝ) :
+    Kernel (Definition73AllEdgeRealAssociatedVariables d ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) true)).incidence)
+      (Definition73AllEdgeRealAssociatedVariables d source.incidence) :=
+  let witnesses := ActualSameSideTwoNativeSource.exists_original_eq_free_native
+    deletion full shape sameSide (canonicalSchedule deletion.sourceWellFormed)
+      (canonicalSchedule deletion.targetWellFormed) (canonicalSchedule (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) true))
+      (canonicalFamily deletion.sourceWellFormed) (canonicalFamily deletion.targetWellFormed)
+      (canonicalFamily (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) true))
+  let pB := witnesses.choose_spec.choose
+  let side := witnesses.choose_spec.choose_spec.choose_spec.choose
+  recoveredKernel source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) full d
+    (sideKernel (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false) (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false) pB side d epsilon)
+
+private theorem same_side_step_source {source target : MoleculeData}
+    (deletion : ODeletion source target) (full : source.IsFull)
+    (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsTwo Finset.univ Finset.univ)
+    (sameSide : (∀ edge : (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.Edge, edge ∈ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.fixedEndEdges ↔ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.IsBottomEnd edge) ∨
+      (∀ edge : (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.Edge, edge ∈ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.fixedEndEdges ↔ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.IsTopEnd edge))
+    (d : ℕ) (epsilon : ℝ) :
+    actualSource source deletion.sourceWellFormed d epsilon =
+      (actualSource (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) true) (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) true) d epsilon).bind
+        (sameSideStepKernel deletion full shape sameSide d epsilon) := by
+  let witnesses := ActualSameSideTwoNativeSource.exists_original_eq_free_native
+    deletion full shape sameSide (canonicalSchedule deletion.sourceWellFormed)
+      (canonicalSchedule deletion.targetWellFormed) (canonicalSchedule (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) true))
+      (canonicalFamily deletion.sourceWellFormed) (canonicalFamily deletion.targetWellFormed)
+      (canonicalFamily (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) true))
+  let pB := witnesses.choose_spec.choose
+  let side := witnesses.choose_spec.choose_spec.choose_spec.choose
+  have law := witnesses.choose_spec.choose_spec.choose_spec.choose_spec.2.2.2.2
+  let native := sideKernel (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false) (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false) pB side d epsilon
+  letI : IsSFiniteKernel native := sideKernel_sfinite (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false) (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false) pB side d epsilon
+  apply Measure.ext_of_lintegral
+  intro Q hQ
+  rw [Measure.lintegral_bind
+    (sameSideStepKernel deletion full shape sameSide d epsilon).measurable.aemeasurable hQ.aemeasurable]
+  change (∫⁻ state, Q state ∂actualSource source deletion.sourceWellFormed d epsilon) =
+    ∫⁻ state, ∫⁻ output, Q output
+      ∂recoveredKernel source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) full d native state
+      ∂actualSource (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) true) (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) true) d epsilon
+  simp_rw [lintegral_recoveredKernel source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) full d native _ Q hQ]
+  have actual := law d epsilon Q hQ
+  cases hside : side
+  all_goals
+    change witnesses.choose_spec.choose_spec.choose_spec.choose = _ at hside
+    dsimp only at actual
+    rw [hside] at actual
+    simpa only [actualSource, native, sideKernel, side, hside,
+      Kernel.comap_apply, copied] using actual
+
 private def mixedStepKernel {source target : MoleculeData}
     (deletion : ODeletion source target) (full : source.IsFull)
     (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsTwo Finset.univ Finset.univ)
@@ -319,6 +392,10 @@ def nativeMeasure {data : MoleculeData} {wf : data.WellFormed}
       (nativeMeasure rest (generalCutOutput_free_isFull _ deletion.sourceWellFormed
         (Finset.univ.erase deletion.site.atom) full) d epsilon).bind
           (normalStepKernel deletion full shape d epsilon)
+  | .sameSideTwo deletion shape sameSide _free rest =>
+      (nativeMeasure rest (generalCutOutput_free_isFull _ deletion.sourceWellFormed
+        (Finset.univ.erase deletion.site.atom) full) d epsilon).bind
+          (sameSideStepKernel deletion full shape sameSide d epsilon)
   | .mixedTwo deletion shape upper lower upperSide lowerSide upperFixed lowerFixed _free rest =>
       (nativeMeasure rest (generalCutOutput_free_isFull _ deletion.sourceWellFormed
         (Finset.univ.erase deletion.site.atom) full) d epsilon).bind
@@ -337,6 +414,12 @@ private theorem nativeMeasure_eq_canonical {data : MoleculeData} {wf : data.Well
         (normalStepKernel deletion full shape d epsilon) = _
       rw [ih]
       exact (normal_step_source deletion full shape d epsilon).symm
+  | sameSideTwo deletion shape sameSide free rest ih =>
+      intro full d epsilon
+      change (nativeMeasure rest _ d epsilon).bind
+        (sameSideStepKernel deletion full shape sameSide d epsilon) = _
+      rw [ih]
+      exact (same_side_step_source deletion full shape sameSide d epsilon).symm
   | mixedTwo deletion shape upper lower upperSide lowerSide upperFixed lowerFixed free rest ih =>
       intro full d epsilon
       change (nativeMeasure rest _ d epsilon).bind
