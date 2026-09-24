@@ -1,5 +1,34 @@
 # Paper-to-Lean crosswalk
 
+## C843: actual retained-bottom complete-terminal execution
+
+The independently defined retained-BOTTOM source now equals the
+EXISTING flat complete-component terminal update word on every
+small/noEmpty/bottom-fixed actual CutTree. Both child subtrees execute
+FREE before FIXED at the SAME current copied boundary. All complete
+components, signed clocks and the unchanged complete raw Q remain.
+Child geometry, literal boundary expansion, whole-state recovery and
+continuation measurability are proved rather than supplied.
+The actual full normal-C legal-LAST co-singleton consumer derives
+these small-child hypotheses and preserves original outer-free
+spectators, the SAME copiedBottom and the original joint/literal
+Q_M 1_P input. ORIGINAL epsilon factor occurs exactly once.
+[Actual producers and residuals](ACTUAL_RETAINED_BOTTOM_TERMINAL_EXECUTION_C843.md).
+Production34578 REAPED actual0: build153.571s /
+all12 actual-path strict169.031s,
+10 new sources plus umbrella and complete36895-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+5adecb1cdfb383ae714022be22b817d2f68a0176; strict-results SHA256
+e8e855e9029f329546146ed3dd5efa0bb4686bb6a6f212623414b1c4f20fd1c8.
+Unchanged stable-index final verification and C843 commit/push remain pending.
+C842 is verified and actually pushed at b2fc025933496d66451e196ae73b4eb988bdf794; it is not repeated.
+No all-C requirement is added to the small bottom-tree law; no child
+fullness, source matching, alignment, ambient-AE fiber restriction,
+Q factorization, finite-mass or normalization premise is introduced.
+Many-atom/mixed-cut chronology, operation sums, native gains/product
+volume, full (9.66), Proposition 8.18, Proposition 6.2 and Theorem 1
+remain open.
+
 ## C842: actual retained-bottom EMPTY and TOTAL cut sources
 
 The independently defined retained-BOTTOM law now obeys actual EMPTY

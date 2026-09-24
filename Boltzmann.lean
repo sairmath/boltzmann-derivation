@@ -2793,7 +2793,10 @@ import Boltzmann.Molecule.ActualBothChildNewClass
 import Boltzmann.Molecule.ActualBothChildNewSource
 import Boltzmann.Molecule.ActualBothChildSourceFactors
 import Boltzmann.Molecule.ActualBottomCEmptyRefinementConsumer
+import Boltzmann.Molecule.ActualBottomCFlatTerminalConsumer
 import Boltzmann.Molecule.ActualBottomCJointNativeSource
+import Boltzmann.Molecule.ActualBottomCRetainedTreeConsumer
+import Boltzmann.Molecule.ActualBottomCutCoordinateBridge
 import Boltzmann.Molecule.ActualCOnlyForestDeletion
 import Boltzmann.Molecule.ActualClockOrientationReversal
 import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
@@ -5887,8 +5890,11 @@ import Boltzmann.Molecule.Remark513Normalization
 import Boltzmann.Molecule.Remark513NormalizedOrbit
 import Boltzmann.Molecule.Remark513OrbitAverage
 import Boltzmann.Molecule.Remark513OrbitTransport
+import Boltzmann.Molecule.RetainedBottomFlatSourceConsumer
 import Boltzmann.Molecule.RetainedBottomIsoSource
 import Boltzmann.Molecule.RetainedBottomStarFiber
+import Boltzmann.Molecule.RetainedBottomTerminalExecution
+import Boltzmann.Molecule.RetainedBottomTerminalLocalLaws
 import Boltzmann.Molecule.RetainedFlatSourceConsumer
 import Boltzmann.Molecule.RetainedMarginalNativePolar
 import Boltzmann.Molecule.RetainedTerminalExecutionBlocks
@@ -6042,10 +6048,14 @@ import Boltzmann.Molecule.Section5ReductionFiniteHistory
 import Boltzmann.Molecule.SigmaBranchFiberSummability
 import Boltzmann.Molecule.SimultaneousTerminalPresentations
 import Boltzmann.Molecule.SingletonNativeCutStep
+import Boltzmann.Molecule.SmallBottomComponentOrderedLeaf
+import Boltzmann.Molecule.SmallBottomCutStep
 import Boltzmann.Molecule.SmallComponentOrderedLeaf
 import Boltzmann.Molecule.SmallCutGeometry
+import Boltzmann.Molecule.SmallRetainedBottomCutEvaluator
 import Boltzmann.Molecule.SmallRetainedCutEvaluator
 import Boltzmann.Molecule.SmallSoleComponentIso
+import Boltzmann.Molecule.SoleComponentBottomSource
 import Boltzmann.Molecule.SoleComponentFixedBoundary
 import Boltzmann.Molecule.SoleComponentRetainedSource
 import Boltzmann.Molecule.StrictPrefixCollisionLocality
