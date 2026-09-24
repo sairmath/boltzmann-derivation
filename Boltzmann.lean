@@ -2864,6 +2864,7 @@ import Boltzmann.Molecule.ActualFeedbackClusterAlignment
 import Boltzmann.Molecule.ActualFinitePrefixIntegral
 import Boltzmann.Molecule.ActualFinitePrefixRadialReadback
 import Boltzmann.Molecule.ActualFinitePrefixSuccessor
+import Boltzmann.Molecule.ActualFirstBackwardPair
 import Boltzmann.Molecule.ActualFixedChildJointPairing
 import Boltzmann.Molecule.ActualFixedChildJointSource
 import Boltzmann.Molecule.ActualFixedChildKernelRootTransport
@@ -2941,6 +2942,7 @@ import Boltzmann.Molecule.ActualLiteralNormalThreeAngular
 import Boltzmann.Molecule.ActualLiteralNormalThreeNative
 import Boltzmann.Molecule.ActualLiteralOAngularIntegral
 import Boltzmann.Molecule.ActualLiteralSameSideTwoNative
+import Boltzmann.Molecule.ActualLiteralTopCAngular
 import Boltzmann.Molecule.ActualLiteralTwoNormalThreeAngular
 import Boltzmann.Molecule.ActualMaskCausalReadback
 import Boltzmann.Molecule.ActualMaskHistoryPacking
@@ -3012,6 +3014,7 @@ import Boltzmann.Molecule.ActualNormalCAngularOuter
 import Boltzmann.Molecule.ActualNormalCBottomAngular
 import Boltzmann.Molecule.ActualNormalCCarriers
 import Boltzmann.Molecule.ActualNormalCCopiedAnchor
+import Boltzmann.Molecule.ActualNormalCFirstSchedule
 import Boltzmann.Molecule.ActualNormalCFixedReadback
 import Boltzmann.Molecule.ActualNormalCFreeBottom
 import Boltzmann.Molecule.ActualNormalCFreeRawAngular
@@ -3196,6 +3199,16 @@ import Boltzmann.Molecule.ActualThreeNativeOConsumer
 import Boltzmann.Molecule.ActualThreeNativePairing
 import Boltzmann.Molecule.ActualThreeOJointExtraction
 import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
+import Boltzmann.Molecule.ActualTopCAngularOuter
+import Boltzmann.Molecule.ActualTopCAngularVariables
+import Boltzmann.Molecule.ActualTopCChosenPair
+import Boltzmann.Molecule.ActualTopCFreeBottomFiber
+import Boltzmann.Molecule.ActualTopCFreeRawSource
+import Boltzmann.Molecule.ActualTopCFullSuffix
+import Boltzmann.Molecule.ActualTopCReverseAngular
+import Boltzmann.Molecule.ActualTopCShiftedSuffix
+import Boltzmann.Molecule.ActualTopCSourceAngular
+import Boltzmann.Molecule.ActualTopCSourceSuffix
 import Boltzmann.Molecule.ActualTreeConsumedMasks
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume

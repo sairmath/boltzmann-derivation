@@ -1,5 +1,28 @@
 # Paper-to-Lean crosswalk
 
+## C829: actual top-C full source and literal angular input
+
+The actual first-C suffix is the SAME free child's full history kernel.
+Its genuine backward-first fiber and own free-bottom retention yield the
+independent free RAW source, preserving complete Q, all signed clocks and
+empty components. Actual reverse-C pairing then supplies one angular flux
+and original surface factor at the actual free BOTTOM anchor. Both source
+construction choices are proved interchangeable on their SAME carriers.
+The literal original equation-(7.8) Q_M indicator consumes this identity;
+the original factor times the surface scalar is the true free factor.
+[Actual producers and residuals](ACTUAL_TOP_C_SOURCE_C829.md).
+Production31101 REAPED actual0: build208.79s /
+all16 actual-path strict196.868s,
+14 sources (13 new and 1 normalization) plus umbrella and complete36488-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+a039b9d833f2bf3b16c4adc2bee4942d449fdf53; strict-results SHA256
+f87e0ead193022f367bd680e73c8f1019e13d1a78095c9aa2d8aba8e6248ff85.
+Unchanged stable-index final verification and C829 commit/push remain pending.
+C828 is verified and actually pushed at 6aec6630473f7717d7c2032efec52e708ef2605f; it is not repeated.
+Native copied-fixed TOP correspondence, arbitrary finite mixed (9.66),
+executed-remainder (9.67)-(9.74), full P8.18/P6.2/Theorem1 remain open.
+Internal paper conclusions are not made external; accepted P8.14 is unchanged.
+
 ## C828: actual bottom-C cut readback and native kernel source equality
 
 The complete actual free and retained-child readers now match the literal

@@ -114,6 +114,39 @@ private theorem fixed_three_counts
   change M.starEdges.card = 3 ∧ M.atomNumber = 1
   exact ⟨by omega, M.atomNumber_eq_atomCount.trans atomCount⟩
 
+/-- The genuine general-cut prefactor cancellation depends only on the
+actual fixed child being normal-three, not on an O-deletion witness.
+Both top/bottom orientations and every free empty component are retained. -/
+theorem ofReal_generalCut_mul_surfaceScalar
+    (source : MoleculeData) (wf : source.WellFormed)
+    (selection : Finset source.incidence.Atom)
+    (shape : (generalCutOutputData source wf selection false).incidence.PieceIsThree
+      Finset.univ Finset.univ)
+    (d : ℕ) {epsilon : ℝ} (he : 0 < epsilon) :
+    ENNReal.ofReal (definition73AssociatedEpsilonFactor d source.incidence epsilon) *
+        ENNReal.ofReal (epsilon ^ (d - 1)) =
+      ENNReal.ofReal (definition73AssociatedEpsilonFactor d
+        (generalCutOutputData source wf selection true).incidence epsilon) := by
+  let A := generalCutOutputData source wf selection true
+  let B := generalCutOutputData source wf selection false
+  obtain ⟨stars, atoms⟩ := fixed_three_counts source wf selection shape
+  change B.incidence.starEdges.card = 3 at stars
+  change B.incidence.atomNumber = 1 at atoms
+  have fixedFactor : definition73AssociatedEpsilonFactor d B.incidence epsilon =
+      (epsilon ^ (d - 1))⁻¹ := by
+    simp only [definition73AssociatedEpsilonFactor, definition73AssociatedEpsilonExponent,
+      stars, atoms]
+    norm_num only
+    simp only [mul_one, zpow_neg, zpow_natCast]
+  have product := generalCutOutput_associatedEpsilonFactor_mul source wf selection d he.ne'
+  have realEquality : definition73AssociatedEpsilonFactor d source.incidence epsilon *
+      epsilon ^ (d - 1) = definition73AssociatedEpsilonFactor d A.incidence epsilon := by
+    rw [← product, fixedFactor, mul_assoc, inv_mul_cancel₀ (pow_ne_zero _ he.ne'), mul_one]
+  have nonnegative : 0 ≤ definition73AssociatedEpsilonFactor d source.incidence epsilon := by
+    unfold definition73AssociatedEpsilonFactor
+    positivity
+  rw [← ENNReal.ofReal_mul nonnegative, realEquality]
+
 /-- The actual original prefactor times the angular surface scalar is
 exactly the actual free-output prefactor. The fixed output may be top- or
 bottom-fixed; every original and new empty free edge remains counted. -/
@@ -128,27 +161,8 @@ theorem ofReal_original_mul_surfaceScalar
       ENNReal.ofReal (definition73AssociatedEpsilonFactor d
         (generalCutOutputData source deletion.sourceWellFormed
           (Finset.univ.erase deletion.site.atom) true).incidence epsilon) := by
-  let S := Finset.univ.erase deletion.site.atom
-  let A := generalCutOutputData source deletion.sourceWellFormed S true
-  let B := generalCutOutputData source deletion.sourceWellFormed S false
-  obtain ⟨stars, atoms⟩ := fixed_three_counts source deletion.sourceWellFormed S shape
-  change B.incidence.starEdges.card = 3 at stars
-  change B.incidence.atomNumber = 1 at atoms
-  have fixedFactor : definition73AssociatedEpsilonFactor d B.incidence epsilon =
-      (epsilon ^ (d - 1))⁻¹ := by
-    simp only [definition73AssociatedEpsilonFactor, definition73AssociatedEpsilonExponent,
-      stars, atoms]
-    norm_num only
-    simp only [mul_one, zpow_neg, zpow_natCast]
-  have product := generalCutOutput_associatedEpsilonFactor_mul source
-    deletion.sourceWellFormed S d he.ne'
-  have realEquality : definition73AssociatedEpsilonFactor d source.incidence epsilon *
-      epsilon ^ (d - 1) = definition73AssociatedEpsilonFactor d A.incidence epsilon := by
-    rw [← product, fixedFactor, mul_assoc, inv_mul_cancel₀ (pow_ne_zero _ he.ne'), mul_one]
-  have nonnegative : 0 ≤ definition73AssociatedEpsilonFactor d source.incidence epsilon := by
-    unfold definition73AssociatedEpsilonFactor
-    positivity
-  rw [← ENNReal.ofReal_mul nonnegative, realEquality]
+  exact ofReal_generalCut_mul_surfaceScalar source deletion.sourceWellFormed
+    (Finset.univ.erase deletion.site.atom) shape d he
 
 end
 
