@@ -1,5 +1,29 @@
 # CC handoff: Boltzmann formalization
 
+## C838: actual top-C joint source and fixed-child refinement
+
+The genuine original/free joint normal-C source is preserved through
+the SAME actual copied top boundary and an independently defined
+native composition on the actual co-singleton fixed child.
+Its singleton/all-C/top-fixed facts are derived from actual geometry;
+the inner selected singleton is exactly the whole child atom set.
+Complete joint Q, original signed clocks, copied fixed data and
+outer free empty components survive both actual recoveries.
+The literal equation-(7.8) event/input consumer retains real-time zero
+extension, labels, density, initial links and the original epsilon factor.
+[Actual producers and residuals](ACTUAL_TOP_C_FIXED_REFINEMENT_C838.md).
+Production17612 REAPED actual0: build77.517s /
+all7 actual-path strict128.237s,
+5 new sources plus umbrella and complete36726-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+a3897d2bdca6a59702cfebac2f58f00442287d24; strict-results SHA256
+6e2c13c3eb5ae8940c1544e8c1b782f37ce86152b5afb185ee78e93f10d9854e.
+Unchanged stable-index final verification and C838 commit/push remain pending.
+C837 is verified and actually pushed at c5d3d1921c06b4929dc44ff8507deab2f4666003; it is not repeated.
+This is one top-C total-selection fixed-child refinement, not a proper
+atom subdivision, arbitrary fixed tree or general mixed terminal word.
+Native gains/product volume and full P8.18/P6.2/Theorem 1 remain open.
+
 ## C837: actual selected clock and SAME velocity-image domains
 
 The original literal equation-(7.8) full-associated integral now feeds

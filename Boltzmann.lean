@@ -3037,6 +3037,7 @@ import Boltzmann.Molecule.ActualNormalCFreeBottom
 import Boltzmann.Molecule.ActualNormalCFreeRawAngular
 import Boltzmann.Molecule.ActualNormalCFreeReadback
 import Boltzmann.Molecule.ActualNormalCIncomingReaders
+import Boltzmann.Molecule.ActualNormalCJointReadback
 import Boltzmann.Molecule.ActualNormalCLastStep
 import Boltzmann.Molecule.ActualNormalCLineInjective
 import Boltzmann.Molecule.ActualNormalCLineSplit
@@ -3198,6 +3199,7 @@ import Boltzmann.Molecule.ActualTerminalNativeContinuationReadback
 import Boltzmann.Molecule.ActualTerminalNativeOContinuation
 import Boltzmann.Molecule.ActualTerminalNativeOrderedPairing
 import Boltzmann.Molecule.ActualTerminalNativeRealPairing
+import Boltzmann.Molecule.ActualTerminalNativeRecoveredSource
 import Boltzmann.Molecule.ActualTerminalNativeRootRecovery
 import Boltzmann.Molecule.ActualTerminalNativeVectorLaw
 import Boltzmann.Molecule.ActualTerminalNormalization
@@ -3239,12 +3241,15 @@ import Boltzmann.Molecule.ActualTopCAngularOuter
 import Boltzmann.Molecule.ActualTopCAngularVariables
 import Boltzmann.Molecule.ActualTopCChosenPair
 import Boltzmann.Molecule.ActualTopCCopiedAnchor
+import Boltzmann.Molecule.ActualTopCFixedRefinement
+import Boltzmann.Molecule.ActualTopCFixedRefinementConsumer
 import Boltzmann.Molecule.ActualTopCFixedState
 import Boltzmann.Molecule.ActualTopCFreeBottom
 import Boltzmann.Molecule.ActualTopCFreeBottomFiber
 import Boltzmann.Molecule.ActualTopCFreeHistoryReadback
 import Boltzmann.Molecule.ActualTopCFreeRawSource
 import Boltzmann.Molecule.ActualTopCFullSuffix
+import Boltzmann.Molecule.ActualTopCJointNativeSource
 import Boltzmann.Molecule.ActualTopCNativeAngular
 import Boltzmann.Molecule.ActualTopCNativeGeometry
 import Boltzmann.Molecule.ActualTopCNativeSource
