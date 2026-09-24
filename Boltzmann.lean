@@ -2868,6 +2868,11 @@ import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
 import Boltzmann.Molecule.ActualElementaryEdgeCap
 import Boltzmann.Molecule.ActualElementaryFixedSideExhaustion
 import Boltzmann.Molecule.ActualEmptyComponentGeometry
+import Boltzmann.Molecule.ActualEmptyCutCollapse
+import Boltzmann.Molecule.ActualEmptyFixedAlignment
+import Boltzmann.Molecule.ActualEmptyFixedOutputEquiv
+import Boltzmann.Molecule.ActualEmptyFixedReadback
+import Boltzmann.Molecule.ActualEmptyFixedSource
 import Boltzmann.Molecule.ActualEmptyPhaseProduct
 import Boltzmann.Molecule.ActualEmptyWeightBoundaryCompatibility
 import Boltzmann.Molecule.ActualExactClusterRankSum
@@ -3241,6 +3246,7 @@ import Boltzmann.Molecule.ActualTopCAngularOuter
 import Boltzmann.Molecule.ActualTopCAngularVariables
 import Boltzmann.Molecule.ActualTopCChosenPair
 import Boltzmann.Molecule.ActualTopCCopiedAnchor
+import Boltzmann.Molecule.ActualTopCEmptyRefinementConsumer
 import Boltzmann.Molecule.ActualTopCFixedRefinement
 import Boltzmann.Molecule.ActualTopCFixedRefinementConsumer
 import Boltzmann.Molecule.ActualTopCFixedState
@@ -3363,6 +3369,7 @@ import Boltzmann.Molecule.AssociatedTopologicalReduction
 import Boltzmann.Molecule.AssociatedTransport
 import Boltzmann.Molecule.AtomBearingComponentNoEmpty
 import Boltzmann.Molecule.AtomFreeLineLifespanCoverageBoundary
+import Boltzmann.Molecule.BackwardIsoSource
 import Boltzmann.Molecule.BareExtendedEventThirdContactExclusion
 import Boltzmann.Molecule.BareExtendedFiniteHistoryNullImage
 import Boltzmann.Molecule.BareExtendedFiniteHistoryWordRigidityAE
@@ -5568,6 +5575,7 @@ import Boltzmann.Molecule.FixedEndMarkMoleculeData
 import Boltzmann.Molecule.FixedEndMarkNormalization
 import Boltzmann.Molecule.FixedEndMarkOriginalTimeDomain
 import Boltzmann.Molecule.FixedEndMarkRegularSource
+import Boltzmann.Molecule.FixedTopIsoVolume
 import Boltzmann.Molecule.GeneralCutNativeBoundaryLaw
 import Boltzmann.Molecule.GeneralCutOverlapCopyTransport
 import Boltzmann.Molecule.GeneralCutReachedFreeEndpoint
@@ -5870,6 +5878,7 @@ import Boltzmann.Molecule.Remark513NormalizedOrbit
 import Boltzmann.Molecule.Remark513OrbitAverage
 import Boltzmann.Molecule.Remark513OrbitTransport
 import Boltzmann.Molecule.RetainedMarginalNativePolar
+import Boltzmann.Molecule.RetainedTopIsoSource
 import Boltzmann.Molecule.RootClockMoment
 import Boltzmann.Molecule.RootDescent
 import Boltzmann.Molecule.RootDescentLabels

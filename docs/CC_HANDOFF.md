@@ -1,5 +1,32 @@
 # CC handoff: Boltzmann formalization
 
+## C839: actual empty-selection fixed-child source at every current boundary
+
+The actual empty-selection fixed output carries its OWN independently
+defined retained-top source at EVERY supplied current boundary.
+Finite incidence, rank, ordered-presentation and literal current-boundary
+alignment are proved internally; no source/kernel identity is assumed.
+No-empty geometry descends through actual outputs. Only zero-atom PLUS
+no-empty and true arity yields a genuine empty index block and unit Dirac.
+The actual top-C original/free joint consumer retains complete Q,
+both raw recoveries, signed clocks, the SAME outer free source and
+original empty components. The literal equation-(7.8) input keeps its
+real-time zero extension, event, labels, density, initial links and
+original associated epsilon factor.
+[Actual producers and residuals](ACTUAL_EMPTY_FIXED_SOURCE_C839.md).
+Production73846 REAPED actual0: build125.111s /
+all11 actual-path strict162.019s,
+9 new sources plus umbrella and complete36768-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+6a99192e06672311441c0e9c70998224420a5c85; strict-results SHA256
+091903edb66a9dd39f1c0b5eb060c7c18605fa6250a402fc3ac7d2ba5a3e3a1e.
+Unchanged stable-index final verification and C839 commit/push remain pending.
+C838 is verified and actually pushed at 0cce5c58bdfd72cec8e4bf29c82b02111cb76310; it is not repeated.
+Original full/normal-C/first-site/three-piece assumptions remain in the
+outer consumer. No arbitrary fixed tree or full P8.18 closure is claimed.
+General mixed terminal words, native gains/product volume and full
+P8.18/P6.2/Theorem 1 remain open.
+
 ## C838: actual top-C joint source and fixed-child refinement
 
 The genuine original/free joint normal-C source is preserved through
