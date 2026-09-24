@@ -1,5 +1,30 @@
 # Paper-to-Lean crosswalk
 
+## C826: two actual normal-O angular extractions around the remaining word
+
+Two successive genuine co-singleton normal-three O cuts now admit
+simultaneous outer angular integration with the SAME complete original
+continuation. The first anchor and flux are evaluated AFTER the second
+restoration; all other phases, signed clocks and empty components stay.
+The actual remaining operator is the existing native FreeSpine bind word,
+not a normalized or independently supplied remainder measure.
+[Actual producers and precise instance scope](ACTUAL_TWO_NORMAL_THREE_ANGULAR_C826.md).
+Production42367 REAPED actual0: build76.752s /
+all6 actual-path strict113.197s,
+4 sources plus umbrella and complete36245-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+b45e11b55d906c660fe6ef2e54ac3ef43acbaba2; strict-results SHA256
+4465f011333c9bd6bf720ab02becd23123274150bdb2336f92fe06af80e2fcaf.
+Unchanged stable-index final verification and C826 commit/push remain pending.
+C825 COMPLETE and ACTUALLY PUSHED c34ee5800c9af661fcb5ef0a1df2071f630ca713; unchanged full133.691s actual0, log2214a819a4bc17e4472e9ee5cdf44be546736c6581166e8ae54012c4f6b2e2a0.
+The literal Q_M indicator application uses the original event and converts
+E_original times both surface scalars exactly into the actual E_B. This
+is a proved TWO-successive-normal-O instance, not general finite-S or
+arbitrary-terminal (9.66), normal-C extraction, the supremum/volume
+estimates, (9.77), full P8.18, P6.2 or Theorem1. P8.14's accepted general
+C/O single-cut joint-distribution closure and disclosed endpoint
+completion remain unchanged; no every-fixed classical claim is added.
+
 ## C825: actual finite ordered native joint realization and literal input
 
 The independently defined terminal native partial laws now act in the

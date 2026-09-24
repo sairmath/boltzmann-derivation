@@ -2940,6 +2940,7 @@ import Boltzmann.Molecule.ActualLiteralNormalThreeAngular
 import Boltzmann.Molecule.ActualLiteralNormalThreeNative
 import Boltzmann.Molecule.ActualLiteralOAngularIntegral
 import Boltzmann.Molecule.ActualLiteralSameSideTwoNative
+import Boltzmann.Molecule.ActualLiteralTwoNormalThreeAngular
 import Boltzmann.Molecule.ActualMaskCausalReadback
 import Boltzmann.Molecule.ActualMaskHistoryPacking
 import Boltzmann.Molecule.ActualMaskPrefixCoordinates
@@ -3007,6 +3008,7 @@ import Boltzmann.Molecule.ActualNoDownEndpointAnchor
 import Boltzmann.Molecule.ActualNoDownRegularCutParameters
 import Boltzmann.Molecule.ActualNonownerNativeCopyFactor
 import Boltzmann.Molecule.ActualNormalOJointStep
+import Boltzmann.Molecule.ActualNormalThreeAngularChart
 import Boltzmann.Molecule.ActualNormalThreeAngularSource
 import Boltzmann.Molecule.ActualNormalThreeClockSource
 import Boltzmann.Molecule.ActualNormalThreeComplementSource
@@ -3174,6 +3176,8 @@ import Boltzmann.Molecule.ActualThreeOriginalAtomReadback
 import Boltzmann.Molecule.ActualTreeConsumedMasks
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
+import Boltzmann.Molecule.ActualTwoNormalThreeAngular
+import Boltzmann.Molecule.ActualTwoNormalThreeNativeTree
 import Boltzmann.Molecule.ActualTwoSidedUnionBlockSource
 import Boltzmann.Molecule.ActualTwoSidedUnionClassSource
 import Boltzmann.Molecule.ActualUnionDecodedSource
