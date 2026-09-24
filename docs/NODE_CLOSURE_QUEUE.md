@@ -1,5 +1,31 @@
 # Node closure queue and reviewer handoff
 
+## C827: finite actual normal-O prefixes and actual bottom-C angular insertion
+
+A finite prefix of genuine normalThree FreeSpine nodes now extracts its
+angular variables around the independently defined actual native remainder;
+the literal original Q_M indicator keeps its event and exact epsilon factor.
+Separately, the actual bottom-last normal-C source is reconstructed from
+the actual free child's COMPLETE history and one omitted phase, then its
+genuine C transition is converted to a single-flux angular integral over
+that same free child's scheduled RAW source. No source equality is assumed.
+[Actual producers, original inputs and precise residuals](ACTUAL_FINITE_ANGULAR_PREFIX_C827.md).
+Production99841 REAPED actual0: build163.543s /
+all14 actual-path strict181.315s,
+12 sources plus umbrella and complete36356-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+e9bf29d1ee98294c1dfd84a07b2c6794b6fa4c83; strict-results SHA256
+2af1cec7d1af53ddf63185e397cccc5e8a7205515f8741b0a36bf1aa0e4de2cb.
+Unchanged stable-index final verification and C827 commit/push remain pending.
+C826 COMPLETE and ACTUALLY PUSHED ebe29c6afc82fe74c1c30f480be24a3ab6701ba5; unchanged full151.9s actual0, log9bae92921b685c2f4ba2b5e2cb9ee2905fd37c1c03d5721811ce4a9b5dbff7cc.
+The bottom-C source uses the SAME explicitly chosen site presentation in
+its incoming readers, original source and inherited free source. Original
+empty components, complete clocks and dependent anchors remain. This does
+not yet prove the literal copied-fixed/raw-cut reader correspondence,
+top-C insertion, arbitrary selected mixed finite-S (9.66), the later
+executed-remainder supremum/volume estimate, full P8.18, P6.2 or Theorem1.
+Accepted P8.14 single-cut joint-distribution closure stays unchanged.
+
 ## C826: two actual normal-O angular extractions around the remaining word
 
 Two successive genuine co-singleton normal-three O cuts now admit
