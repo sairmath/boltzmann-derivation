@@ -2792,6 +2792,7 @@ import Boltzmann.Molecule.ActualBothChildJointProfileLimit
 import Boltzmann.Molecule.ActualBothChildNewClass
 import Boltzmann.Molecule.ActualBothChildNewSource
 import Boltzmann.Molecule.ActualBothChildSourceFactors
+import Boltzmann.Molecule.ActualBottomCEmptyRefinementConsumer
 import Boltzmann.Molecule.ActualBottomCJointNativeSource
 import Boltzmann.Molecule.ActualCOnlyForestDeletion
 import Boltzmann.Molecule.ActualClockOrientationReversal
@@ -2868,6 +2869,8 @@ import Boltzmann.Molecule.ActualDeletionSplitTerminalConsumer
 import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
 import Boltzmann.Molecule.ActualElementaryEdgeCap
 import Boltzmann.Molecule.ActualElementaryFixedSideExhaustion
+import Boltzmann.Molecule.ActualEmptyBottomBoundary
+import Boltzmann.Molecule.ActualEmptyBottomSource
 import Boltzmann.Molecule.ActualEmptyComponentGeometry
 import Boltzmann.Molecule.ActualEmptyCutCollapse
 import Boltzmann.Molecule.ActualEmptyFixedAlignment
@@ -3271,6 +3274,7 @@ import Boltzmann.Molecule.ActualTopCSourceAngular
 import Boltzmann.Molecule.ActualTopCSourceSuffix
 import Boltzmann.Molecule.ActualTopCWeightedReadback
 import Boltzmann.Molecule.ActualTopCWeightedSupport
+import Boltzmann.Molecule.ActualTotalBottomComposition
 import Boltzmann.Molecule.ActualTreeConsumedMasks
 import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
@@ -5544,6 +5548,7 @@ import Boltzmann.Molecule.EdgeEquivOfPortKernel
 import Boltzmann.Molecule.EdgeOrder
 import Boltzmann.Molecule.EmptyLineMolecule
 import Boltzmann.Molecule.EmptyMaskLocalResidualTransport
+import Boltzmann.Molecule.EmptyRetainedBottomSource
 import Boltzmann.Molecule.EnabledNextCollisionAtomUnique
 import Boltzmann.Molecule.Equation588AdjacentEndNaturality
 import Boltzmann.Molecule.Equation588AdjacentInterface
@@ -5882,6 +5887,8 @@ import Boltzmann.Molecule.Remark513Normalization
 import Boltzmann.Molecule.Remark513NormalizedOrbit
 import Boltzmann.Molecule.Remark513OrbitAverage
 import Boltzmann.Molecule.Remark513OrbitTransport
+import Boltzmann.Molecule.RetainedBottomIsoSource
+import Boltzmann.Molecule.RetainedBottomStarFiber
 import Boltzmann.Molecule.RetainedFlatSourceConsumer
 import Boltzmann.Molecule.RetainedMarginalNativePolar
 import Boltzmann.Molecule.RetainedTerminalExecutionBlocks
@@ -6046,6 +6053,7 @@ import Boltzmann.Molecule.StrictPrefixOverlapLocality
 import Boltzmann.Molecule.Submolecule
 import Boltzmann.Molecule.TerminalFreeCurrentBoundary
 import Boltzmann.Molecule.TopologicalReduction
+import Boltzmann.Molecule.TotalRetainedBottomSource
 import Boltzmann.Molecule.TrajectoryInitialMaximalPiece
 import Boltzmann.Molecule.TrajectoryInitialPieceNoOutgoingCollision
 import Boltzmann.Molecule.TrajectoryMaximalPieceThroughTime

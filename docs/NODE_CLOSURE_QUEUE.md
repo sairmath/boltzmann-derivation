@@ -1,5 +1,34 @@
 # Node closure queue and reviewer handoff
 
+## C842: actual retained-bottom EMPTY and TOTAL cut sources
+
+The independently defined retained-BOTTOM law now obeys actual EMPTY
+and TOTAL two-child source identities at EVERY supplied fixed-bottom
+tuple, using literal current anchored boundaries and complete raw Q.
+Both independent child laws execute FREE before FIXED. True empty
+carriers are proved before unit Dirac; complementary bottom volume,
+original empty edges and signed real clocks are never normalized away.
+EMPTY retains original noEmpty and bottom-only fixed ends. TOTAL
+retains bottom-only fixed ends but does NOT require original noEmpty.
+The actual full normal-C LAST-site EMPTY fixed-child consumer derives
+its child geometry, preserves SAME copiedBottom and outer free state,
+and reaches the original JOINT/literal event input with ORIGINAL
+epsilon factor exactly once. It is not a bottom-tree source theorem.
+[Actual producers and residuals](ACTUAL_RETAINED_BOTTOM_CUT_SOURCES_C842.md).
+Production9006 REAPED actual0: build111.255s /
+all10 actual-path strict147.091s,
+8 new sources plus umbrella and complete36865-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+27e53a3e2a745b98f1215812d02109680e8f3dbc; strict-results SHA256
+a538982a9469aac0e0bcbc2d04ad9fd33083477065a5a681fd7ef26a43fa28f2.
+Unchanged stable-index final verification and C842 commit/push remain pending.
+C841 is verified and actually pushed at f0091770c0445e4589314ee0a1838c257abf7aaf; it is not repeated.
+No source matching, boundary alignment, ambient-AE fiber restriction,
+Q factorization, finite-mass or probability normalization is added.
+General bottom/mixed fixed-tree composition, complete-component bottom
+execution, native gains/product volume, full (9.66), Proposition 8.18,
+Proposition 6.2 and Theorem 1 remain open.
+
 ## C841: actual retained complete-component terminal execution
 
 The EXISTING complete-component terminal word now equals the genuine
