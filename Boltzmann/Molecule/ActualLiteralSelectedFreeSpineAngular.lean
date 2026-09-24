@@ -35,11 +35,12 @@ variable {data : MoleculeData} {wf : data.WellFormed} {tree : CutTree data wf}
 the existing native spine, including genuine kept operators between
 selected nodes. Geometry is chosen before every analytic input, and
 the complete source-chart correspondence is proved inside the consumer. -/
-theorem exists_literal_indicator_eq_selected_native_angular
+theorem exists_literal_indicator_eq_selected_native_angular_with_incoming
     (mask : Mask spine) (full : data.IsFull)
     (schedule : data.incidence.Definition73AtomLinearization)
     (presentations : data.incidence.Definition73AtomBranchPresentationFamily) :
-    ∃ choices : Choices mask, ∀ (d : ℕ), 0 < d →
+    ∃ (choices : Choices mask) (orientations : Orientations mask),
+      IncomingWitness mask choices orientations ∧ ∀ (d : ℕ), 0 < d →
       ∀ (lowest : 1 ≤ data.layers.bounds.ellLo)
       (labels : NormalizedLineLabeling data.incidence) (tau : PositiveLayerWidth)
       (fA : ApproximateOneParticleDensity d) (epsilon : ℝ), 0 < epsilon →
@@ -56,9 +57,9 @@ theorem exists_literal_indicator_eq_selected_native_angular
         (ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon) *
           ENNReal.ofReal (epsilon ^ (d - 1)) ^ selectedCount mask) *
           angularPairing mask choices full d epsilon allEdgeQ := by
-  obtain ⟨choices, angular⟩ :=
-    exists_lintegral_original_eq_selected_angular mask full schedule presentations
-  refine ⟨choices, ?_⟩
+  obtain ⟨choices, orientations, incoming, angular⟩ :=
+    exists_lintegral_original_eq_selected_angular_with_incoming mask full schedule presentations
+  refine ⟨choices, orientations, incoming, ?_⟩
   intro d hd lowest labels tau fA epsilon he initialLinks event hevent originalQ allEdgeQ
   let sourceChart := definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv
     (d := d) full
@@ -86,6 +87,33 @@ theorem exists_literal_indicator_eq_selected_native_angular
         ∂schedule.definition73FullRegularAssociatedMeasure full
           wf.linePathWellFormed presentations epsilon) = _
   rw [sourcePairing, angular d hd epsilon he allEdgeQ allEdgeMeasurable, ← mul_assoc]
+
+/-- The original literal endpoint is preserved as the exact projection of
+the strengthened SAME-edge/incoming-order actual input consumer. -/
+theorem exists_literal_indicator_eq_selected_native_angular
+    (mask : Mask spine) (full : data.IsFull)
+    (schedule : data.incidence.Definition73AtomLinearization)
+    (presentations : data.incidence.Definition73AtomBranchPresentationFamily) :
+    ∃ choices : Choices mask, ∀ (d : ℕ), 0 < d →
+      ∀ (lowest : 1 ≤ data.layers.bounds.ellLo)
+      (labels : NormalizedLineLabeling data.incidence) (tau : PositiveLayerWidth)
+      (fA : ApproximateOneParticleDensity d) (epsilon : ℝ), 0 < epsilon →
+      ∀ (initialLinks : AdmissibleInitialLinkFactor (d := d) wf labels epsilon)
+      (event : Set (Definition73RealAssociatedVariables d data.incidence)),
+      MeasurableSet event →
+      let originalQ := event.indicator (fun input => ENNReal.ofReal
+        (definition73RealTimeZeroExtension
+          (definition73FullLiteralEquation78Input full lowest labels tau fA initialLinks) input))
+      let allEdgeQ := fun state : Definition73AllEdgeRealAssociatedVariables d data.incidence =>
+        originalQ ((definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv full).symm state)
+      schedule.definition73FullRegularAssociatedLIntegral full wf.linePathWellFormed
+          presentations epsilon originalQ =
+        (ENNReal.ofReal (definition73AssociatedEpsilonFactor d data.incidence epsilon) *
+          ENNReal.ofReal (epsilon ^ (d - 1)) ^ selectedCount mask) *
+          angularPairing mask choices full d epsilon allEdgeQ := by
+  obtain ⟨choices, _, _, law⟩ :=
+    exists_literal_indicator_eq_selected_native_angular_with_incoming mask full schedule presentations
+  exact ⟨choices, law⟩
 
 end
 

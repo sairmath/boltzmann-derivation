@@ -28,7 +28,7 @@ open Classical MeasureTheory ProbabilityTheory
 open MoleculeData.GeneralCutData MoleculeData.GeneralCutComponents
 open ActualProfileCutTree ActualNativeFreeSpine ActualGeneralFreeFullness
 open ActualNormalThreeAngularChart
-open scoped ENNReal ProbabilityTheory
+open scoped ENNReal InnerProductSpace ProbabilityTheory
 
 noncomputable section
 
@@ -134,6 +134,42 @@ def Choices {data : MoleculeData} {wf : data.WellFormed}
         (Finset.univ.erase deletion.site.atom) true).incidence.Edge × Choices next
   | .sameSideTwo _ _ _ _ _ next => Choices next
   | .mixedTwo _ _ _ _ _ _ _ _ _ _ next => Choices next
+
+/-- The orientation of each selected actual incoming pair, in the same order
+as Choices. Kept operators introduce no new geometric choice. -/
+def Orientations {data : MoleculeData} {wf : data.WellFormed}
+    {tree : CutTree data wf} {spine : FreeSpine tree} (mask : Mask spine) : Type :=
+  match mask with
+  | .leaf _ _ => PUnit
+  | .normalKeep _ _ _ _ next => Orientations next
+  | .normalSelect _ _ _ _ next => Bool × Orientations next
+  | .sameSideTwo _ _ _ _ _ next => Orientations next
+  | .mixedTwo _ _ _ _ _ _ _ _ _ _ next => Orientations next
+
+/-- Literal incoming-pair readback for the SAME edges used by selectedPairing.
+This is geometric, not a source or fixed-theta support premise. Its existence
+is proved simultaneously with the full source law below. -/
+def IncomingWitness {data : MoleculeData} {wf : data.WellFormed}
+    {tree : CutTree data wf} {spine : FreeSpine tree} (mask : Mask spine)
+    (choices : Choices mask) (orientations : Orientations mask) : Prop :=
+  match mask with
+  | .leaf _ _ => True
+  | .normalKeep _ _ _ _ next => IncomingWitness next choices orientations
+  | .normalSelect deletion _ _ _ next =>
+      (∀ (d : ℕ) (epsilon : ℝ)
+        (state : Definition73AllEdgeRealAssociatedVariables d
+          (generalCutOutputData _ deletion.sourceWellFormed
+            (Finset.univ.erase deletion.site.atom) true).incidence)
+        (theta : AngularVariables d),
+        let phase : PhasePoint d :=
+          ((state.1 choices.1).1 + theta.1 • ((state.1 choices.1).2 - theta.2.2) -
+            epsilon • (theta.2.1 : Velocity d), theta.2.2)
+        (canonicalFamily deletion.sourceWellFormed deletion.site.atom).incomingPhasePair
+          (restore deletion choices.1 epsilon state theta).1 =
+          if orientations.1 then (phase, state.1 choices.1) else (state.1 choices.1, phase)) ∧
+        IncomingWitness next choices.2 orientations.2
+  | .sameSideTwo _ _ _ _ _ next => IncomingWitness next choices orientations
+  | .mixedTwo _ _ _ _ _ _ _ _ _ _ next => IncomingWitness next choices orientations
 
 @[reducible] def Angles {data : MoleculeData} {wf : data.WellFormed}
     {tree : CutTree data wf} {spine : FreeSpine tree} (mask : Mask spine) (d : ℕ) : Type :=
@@ -372,8 +408,71 @@ private theorem angularPairing_prepend
   rw [lintegral_prod _ hWhole.aemeasurable]
   rfl
 
+private theorem printedFlux_angular
+    {d : ℕ} {epsilon : ℝ} (he : 0 < epsilon)
+    (anchor : PhasePoint d) (velocity : Velocity d) (time : ℝ)
+    (omega : HardSphere.CollisionNormal d) :
+    definition73IncomingFlux epsilon
+      (time, (anchor, (anchor.1 + time • (anchor.2 - velocity) -
+        epsilon • (omega : Velocity d), velocity))) =
+      ENNReal.ofReal (-min (⟪anchor.2 - velocity, (omega : Velocity d)⟫_ℝ) 0) := by
+  have separation : anchor.1 -
+      (anchor.1 + time • (anchor.2 - velocity) - epsilon • (omega : Velocity d)) +
+      time • (anchor.2 - velocity) = epsilon • (omega : Velocity d) := by
+    module
+  unfold definition73IncomingFlux HardSphere.collisionCoefficient definition73ContactNormal
+  dsimp only
+  rw [separation, smul_smul, inv_mul_cancel₀ (ne_of_gt he), one_smul]
+
+/-- The selected angular flux is the actual original incoming flux at this
+restoration. In the swapped case BOTH the velocity order and computed
+contact normal reverse; no unchanged-supplied-normal shortcut is used.
+This local geometric statement makes no claim about later source support. -/
+theorem incomingWitness_normalSelect_flux {source target : MoleculeData}
+    (deletion : ODeletion source target)
+    (shape : (generalCutOutputData source deletion.sourceWellFormed
+      (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsThree
+        Finset.univ Finset.univ)
+    (free : CutTree
+      (generalCutOutputData source deletion.sourceWellFormed
+        (Finset.univ.erase deletion.site.atom) true)
+      (generalCutOutputData_wellFormed source deletion.sourceWellFormed
+        (Finset.univ.erase deletion.site.atom) true))
+    (rest : FreeSpine free) (next : Mask rest)
+    (choices : Choices (.normalSelect deletion shape free rest next))
+    (orientations : Orientations (.normalSelect deletion shape free rest next))
+    (witness : IncomingWitness (.normalSelect deletion shape free rest next)
+      choices orientations)
+    (d : ℕ) {epsilon : ℝ} (he : 0 < epsilon)
+    (state : Definition73AllEdgeRealAssociatedVariables d
+      (generalCutOutputData source deletion.sourceWellFormed
+        (Finset.univ.erase deletion.site.atom) true).incidence)
+    (theta : AngularVariables d) :
+    definition73IncomingFlux epsilon
+      (theta.1, (canonicalFamily deletion.sourceWellFormed deletion.site.atom).incomingPhasePair
+        (restore deletion choices.1 epsilon state theta).1) =
+      flux deletion choices.1 state theta := by
+  let phase : PhasePoint d :=
+    ((state.1 choices.1).1 + theta.1 • ((state.1 choices.1).2 - theta.2.2) -
+      epsilon • (theta.2.1 : Velocity d), theta.2.2)
+  have read := witness.1 d epsilon state theta
+  change (canonicalFamily deletion.sourceWellFormed deletion.site.atom).incomingPhasePair
+      (restore deletion choices.1 epsilon state theta).1 =
+    (if orientations.1 then (phase, state.1 choices.1) else (state.1 choices.1, phase)) at read
+  rw [read]
+  have ordered : definition73IncomingFlux epsilon (theta.1, (state.1 choices.1, phase)) =
+      flux deletion choices.1 state theta :=
+    printedFlux_angular he (state.1 choices.1) theta.2.2 theta.1 theta.2.1
+  cases hswap : orientations.1 with
+  | false => simpa [hswap] using ordered
+  | true =>
+      simpa [hswap] using
+        (definition73IncomingFlux_branchSwap epsilon
+          (theta.1, (state.1 choices.1, phase))).trans ordered
+
 private theorem exists_canonical_pairing (mask : Mask spine) :
-    ∀ (full : data.IsFull), ∃ choices : Choices mask, ∀ (d : ℕ), 0 < d →
+    ∀ (full : data.IsFull), ∃ (choices : Choices mask) (orientations : Orientations mask),
+      IncomingWitness mask choices orientations ∧ ∀ (d : ℕ), 0 < d →
       ∀ (epsilon : ℝ), 0 < epsilon →
       ∀ Q : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞,
       Measurable Q →
@@ -383,7 +482,7 @@ private theorem exists_canonical_pairing (mask : Mask spine) :
   induction mask with
   | @leaf data wf =>
       intro full
-      refine ⟨PUnit.unit, ?_⟩
+      refine ⟨PUnit.unit, PUnit.unit, True.intro, ?_⟩
       intro d _ epsilon _ Q _
       change (∫⁻ state, Q state ∂actualSource data wf d epsilon) =
         (1 : ℝ≥0∞) * ∫⁻ _theta : PUnit,
@@ -394,8 +493,8 @@ private theorem exists_canonical_pairing (mask : Mask spine) :
       intro full
       let freeFull := generalCutOutput_free_isFull _ deletion.sourceWellFormed
         (Finset.univ.erase deletion.site.atom) full
-      obtain ⟨choices, tailLaw⟩ := ih freeFull
-      refine ⟨choices, ?_⟩
+      obtain ⟨choices, orientations, incoming, tailLaw⟩ := ih freeFull
+      refine ⟨choices, orientations, incoming, ?_⟩
       intro d hd epsilon he Q hQ
       let K := normalStepKernel deletion full shape d epsilon
       have hF : Measurable (fun state => ∫⁻ output, Q output ∂K state) :=
@@ -409,13 +508,14 @@ private theorem exists_canonical_pairing (mask : Mask spine) :
         (Finset.univ.erase deletion.site.atom) true
       let freeFull := generalCutOutput_free_isFull source deletion.sourceWellFormed
         (Finset.univ.erase deletion.site.atom) full
-      obtain ⟨old, oneStep⟩ := exists_lintegral_original_eq_angular_product deletion shape
+      obtain ⟨old, swapped, _, headIncoming, oneStep⟩ :=
+        exists_lintegral_original_eq_angular_product_with_incoming deletion shape
         (canonicalSchedule deletion.sourceWellFormed)
         (canonicalSchedule deletion.targetWellFormed) (canonicalSchedule freeWF)
         (canonicalFamily deletion.sourceWellFormed)
         (canonicalFamily deletion.targetWellFormed) (canonicalFamily freeWF)
-      obtain ⟨choices, tailLaw⟩ := ih freeFull
-      refine ⟨(old, choices), ?_⟩
+      obtain ⟨choices, orientations, incoming, tailLaw⟩ := ih freeFull
+      refine ⟨(old, choices), (swapped, orientations), ⟨headIncoming, incoming⟩, ?_⟩
       intro d hd epsilon he Q hQ
       let c : ℝ≥0∞ := ENNReal.ofReal (epsilon ^ (d - 1))
       let A := generalCutOutputData source deletion.sourceWellFormed
@@ -456,8 +556,8 @@ private theorem exists_canonical_pairing (mask : Mask spine) :
       intro full
       let freeFull := generalCutOutput_free_isFull _ deletion.sourceWellFormed
         (Finset.univ.erase deletion.site.atom) full
-      obtain ⟨choices, tailLaw⟩ := ih freeFull
-      refine ⟨choices, ?_⟩
+      obtain ⟨choices, orientations, incoming, tailLaw⟩ := ih freeFull
+      refine ⟨choices, orientations, incoming, ?_⟩
       intro d hd epsilon he Q hQ
       let K := sameSideStepKernel deletion full shape sameSide d epsilon
       have hF : Measurable (fun state => ∫⁻ output, Q output ∂K state) :=
@@ -470,8 +570,8 @@ private theorem exists_canonical_pairing (mask : Mask spine) :
       intro full
       let freeFull := generalCutOutput_free_isFull _ deletion.sourceWellFormed
         (Finset.univ.erase deletion.site.atom) full
-      obtain ⟨choices, tailLaw⟩ := ih freeFull
-      refine ⟨choices, ?_⟩
+      obtain ⟨choices, orientations, incoming, tailLaw⟩ := ih freeFull
+      refine ⟨choices, orientations, incoming, ?_⟩
       intro d hd epsilon he Q hQ
       let K := mixedStepKernel deletion full shape upper lower upperSide lowerSide
         upperFixed lowerFixed d epsilon
@@ -481,6 +581,31 @@ private theorem exists_canonical_pairing (mask : Mask spine) :
         upperFixed lowerFixed d epsilon,
         Measure.lintegral_bind K.measurable.aemeasurable hQ.aemeasurable]
       exact tailLaw d hd epsilon he (fun state => ∫⁻ output, Q output ∂K state) hF
+
+/-- SAME incoming geometry and actual selected-normal extraction on the existing O free
+spine. All geometric choices precede d/epsilon/Q. The complete native
+operators at kept positions remain inside every extracted angular fiber.
+No compatibility, source equality, independent continuation or mass premise
+is supplied, and only the selected surface factors are accumulated. -/
+theorem exists_lintegral_original_eq_selected_angular_with_incoming
+    (mask : Mask spine) (full : data.IsFull)
+    (schedule : data.incidence.Definition73AtomLinearization)
+    (presentations : data.incidence.Definition73AtomBranchPresentationFamily) :
+    ∃ (choices : Choices mask) (orientations : Orientations mask),
+      IncomingWitness mask choices orientations ∧ ∀ (d : ℕ), 0 < d →
+      ∀ (epsilon : ℝ), 0 < epsilon →
+      ∀ Q : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞,
+      Measurable Q →
+      (∫⁻ state, Q state
+        ∂schedule.definition73ScheduledRegularJointMeasure presentations epsilon) =
+        ENNReal.ofReal (epsilon ^ (d - 1)) ^ selectedCount mask *
+          angularPairing mask choices full d epsilon Q := by
+  obtain ⟨choices, orientations, incoming, law⟩ := exists_canonical_pairing mask full
+  refine ⟨choices, orientations, incoming, ?_⟩
+  intro d hd epsilon he Q hQ
+  rw [schedule.definition73ScheduledRegularJointMeasure_eq_of_choices
+    (canonicalSchedule wf) wf.linePathWellFormed presentations (canonicalFamily wf) epsilon]
+  exact law d hd epsilon he Q hQ
 
 /-- Actual separated selected-normal extraction on the existing O free
 spine. All geometric choices precede d/epsilon/Q. The complete native
@@ -499,11 +624,30 @@ theorem exists_lintegral_original_eq_selected_angular
         ∂schedule.definition73ScheduledRegularJointMeasure presentations epsilon) =
         ENNReal.ofReal (epsilon ^ (d - 1)) ^ selectedCount mask *
           angularPairing mask choices full d epsilon Q := by
-  obtain ⟨choices, law⟩ := exists_canonical_pairing mask full
-  refine ⟨choices, ?_⟩
+  obtain ⟨choices, _, _, law⟩ :=
+    exists_lintegral_original_eq_selected_angular_with_incoming mask full schedule presentations
+  exact ⟨choices, law⟩
+
+/-- The left side is also the independently defined SAME actual native
+spine measure. This integrated corollary asserts no equality of selected
+native kernels at individual angular/free-state parameter values. -/
+theorem exists_lintegral_nativeMeasure_eq_selected_angular_with_incoming
+    (mask : Mask spine) (full : data.IsFull) :
+    ∃ (choices : Choices mask) (orientations : Orientations mask),
+      IncomingWitness mask choices orientations ∧ ∀ (d : ℕ), 0 < d →
+      ∀ (epsilon : ℝ), 0 < epsilon →
+      ∀ Q : Definition73AllEdgeRealAssociatedVariables d data.incidence → ℝ≥0∞,
+      Measurable Q →
+      (∫⁻ state, Q state ∂nativeMeasure spine full d epsilon) =
+        ENNReal.ofReal (epsilon ^ (d - 1)) ^ selectedCount mask *
+          angularPairing mask choices full d epsilon Q := by
+  obtain ⟨choices, orientations, incoming, law⟩ :=
+    exists_lintegral_original_eq_selected_angular_with_incoming mask full
+    (canonicalSchedule wf) (canonicalFamily wf)
+  refine ⟨choices, orientations, incoming, ?_⟩
   intro d hd epsilon he Q hQ
-  rw [schedule.definition73ScheduledRegularJointMeasure_eq_of_choices
-    (canonicalSchedule wf) wf.linePathWellFormed presentations (canonicalFamily wf) epsilon]
+  rw [nativeMeasure_eq_scheduledRegularJointMeasure spine full
+    (canonicalSchedule wf) (canonicalFamily wf) d epsilon]
   exact law d hd epsilon he Q hQ
 
 /-- The left side is also the independently defined SAME actual native
@@ -518,13 +662,9 @@ theorem exists_lintegral_nativeMeasure_eq_selected_angular
       (∫⁻ state, Q state ∂nativeMeasure spine full d epsilon) =
         ENNReal.ofReal (epsilon ^ (d - 1)) ^ selectedCount mask *
           angularPairing mask choices full d epsilon Q := by
-  obtain ⟨choices, law⟩ := exists_lintegral_original_eq_selected_angular mask full
-    (canonicalSchedule wf) (canonicalFamily wf)
-  refine ⟨choices, ?_⟩
-  intro d hd epsilon he Q hQ
-  rw [nativeMeasure_eq_scheduledRegularJointMeasure spine full
-    (canonicalSchedule wf) (canonicalFamily wf) d epsilon]
-  exact law d hd epsilon he Q hQ
+  obtain ⟨choices, _, _, law⟩ :=
+    exists_lintegral_nativeMeasure_eq_selected_angular_with_incoming mask full
+  exact ⟨choices, law⟩
 
 end
 

@@ -1,5 +1,31 @@
 # Progress log
 
+## C833: actual native/free readback and SAME incoming witnesses
+
+The actual kept normal-three, same-side-two and mixed-two native
+kernels now recover the full free raw coordinate almost everywhere,
+and retain arbitrary measurable joint original/free observations.
+A selected normal-three angular restoration recovers that SAME own
+free coordinate almost everywhere, uniformly in old edge and angle.
+Original-source, angular-product, selected-spine and literal-input
+laws now expose the SAME chosen incoming edge and orientation before
+dimension, epsilon and the whole test. The local incoming flux is
+derived on the current restored pair, with the genuine sign and
+radius; it is not a final-state B_N trace theorem.
+[Actual producers and residuals](ACTUAL_NATIVE_TRACE_READBACK_C833.md).
+Production6295 REAPED actual0: build397.022s /
+all8 actual-path strict131.352s,
+6 touched sources (4 existing replacements, 2 new) plus umbrella and complete36621-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+505134bb71c8855a6eecbe9f2e2c16cfa2f9a170; strict-results SHA256
+f00126b31ef36f7a5e095bfb70dd8c719880fea116f744bd289afa75243950d7.
+Unchanged stable-index final verification and C833 commit/push remain pending.
+C832 is verified and actually pushed at 09fa88b75dbb5894badabc59cd9bb560a9f15aa1; it is not repeated.
+Existing public statements remain unchanged as projection corollaries.
+Kept native factors, full clocks and complete original Q are retained.
+General C/fixed-subtree coverage, full finite B_N weighted trace
+transport, full (9.66)/(9.67)-(9.74), P8.18, P6.2 and Theorem1 remain open.
+
 ## C832: actual separated selected-normal native-spine extraction
 
 Selected normal-three components now extract across genuine kept

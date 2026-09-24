@@ -195,6 +195,60 @@ private theorem iterated_restore_eq_product {d : ℕ} (old : (A).Edge)
   simpa only [F, flux, restore, expanded] using (lintegral_angularMeasure F hF).symm
 
 /-- The existing actual one-cut source law with its SAME old-edge witness
+and ordered-or-swapped incoming readback, now on the literal angular product
+measure. The SAME old edge and Bool orientation are chosen before dimension,
+epsilon and Q. Restored readback retains the swapped order explicitly; no
+ordered-flux equality or unchanged-normal identification is asserted. -/
+theorem exists_lintegral_original_eq_angular_product_with_incoming
+    (shape : (generalCutOutputData source deletion.sourceWellFormed
+      (Finset.univ.erase deletion.site.atom) false).incidence.PieceIsThree
+        Finset.univ Finset.univ)
+    (schedule : source.incidence.Definition73AtomLinearization)
+    (targetSchedule : target.incidence.Definition73AtomLinearization)
+    (scheduleA : (A).Definition73AtomLinearization)
+    (presentations : source.incidence.Definition73AtomBranchPresentationFamily)
+    (targetPresentations : target.incidence.Definition73AtomBranchPresentationFamily)
+    (pA : (A).Definition73AtomBranchPresentationFamily) :
+    ∃ (old : (A).Edge) (swapped : Bool),
+      (∀ (d : ℕ) (state : Definition73AllEdgeRealAssociatedVariables d A)
+        (phase : PhasePoint d),
+        (presentations deletion.site.atom).incomingPhasePair
+          (zeroExpansion deletion
+            (deletedWholeStateEquiv deletion d (state, fun _ => phase))).1 =
+          if swapped then (phase, state.1 old) else (state.1 old, phase)) ∧
+      (∀ (d : ℕ) (epsilon : ℝ)
+        (state : Definition73AllEdgeRealAssociatedVariables d A)
+        (theta : AngularVariables d),
+        let phase : PhasePoint d :=
+          ((state.1 old).1 + theta.1 • ((state.1 old).2 - theta.2.2) -
+            epsilon • (theta.2.1 : Velocity d), theta.2.2)
+        (presentations deletion.site.atom).incomingPhasePair
+          (restore deletion old epsilon state theta).1 =
+          if swapped then (phase, state.1 old) else (state.1 old, phase)) ∧
+      ∀ (d : ℕ), 0 < d → ∀ (epsilon : ℝ), 0 < epsilon →
+      ∀ Q : Definition73AllEdgeRealAssociatedVariables d source.incidence → ℝ≥0∞,
+      Measurable Q →
+      (∫⁻ state, Q state
+        ∂schedule.definition73ScheduledRegularJointMeasure presentations epsilon) =
+        ENNReal.ofReal (epsilon ^ (d - 1)) *
+          ∫⁻ state, ∫⁻ theta,
+            flux deletion old state theta * Q (restore deletion old epsilon state theta)
+            ∂angularMeasure d
+          ∂scheduleA.definition73ScheduledRegularJointMeasure pA epsilon := by
+  obtain ⟨old, swapped, read, law⟩ :=
+    ActualNormalThreeAngularSource.exists_lintegral_original_eq_angular_with_incoming
+      deletion shape schedule targetSchedule scheduleA presentations targetPresentations pA
+  refine ⟨old, swapped, read, ?_, ?_⟩
+  · intro d epsilon state theta phase
+    exact read d state phase
+  · intro d hd epsilon he Q hQ
+    have regroup := lintegral_congr
+      (μ := scheduleA.definition73ScheduledRegularJointMeasure (d := d) pA epsilon)
+      (fun state => iterated_restore_eq_product deletion old epsilon Q hQ state)
+    exact (law d hd epsilon he Q hQ).trans
+      (congrArg (fun value : ℝ≥0∞ => ENNReal.ofReal (epsilon ^ (d - 1)) * value) regroup)
+
+/-- The existing actual one-cut source law with its SAME old-edge witness
 and complete test, now on the literal angular product measure. The witness
 is chosen before dimension, epsilon and Q, ready for a second actual cut. -/
 theorem exists_lintegral_original_eq_angular_product
@@ -217,16 +271,10 @@ theorem exists_lintegral_original_eq_angular_product
             flux deletion old state theta * Q (restore deletion old epsilon state theta)
             ∂angularMeasure d
           ∂scheduleA.definition73ScheduledRegularJointMeasure pA epsilon := by
-  obtain ⟨old, law⟩ :=
-    ActualNormalThreeAngularSource.exists_lintegral_original_eq_angular
-      deletion shape schedule targetSchedule scheduleA presentations targetPresentations pA
-  refine ⟨old, ?_⟩
-  intro d hd epsilon he Q hQ
-  have regroup := lintegral_congr
-    (μ := scheduleA.definition73ScheduledRegularJointMeasure (d := d) pA epsilon)
-    (fun state => iterated_restore_eq_product deletion old epsilon Q hQ state)
-  exact (law d hd epsilon he Q hQ).trans
-    (congrArg (fun value : ℝ≥0∞ => ENNReal.ofReal (epsilon ^ (d - 1)) * value) regroup)
+  obtain ⟨old, _, _, _, law⟩ :=
+    exists_lintegral_original_eq_angular_product_with_incoming deletion shape schedule
+      targetSchedule scheduleA presentations targetPresentations pA
+  exact ⟨old, law⟩
 
 end
 
