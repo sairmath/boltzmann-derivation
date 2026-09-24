@@ -2873,6 +2873,7 @@ import Boltzmann.Molecule.ActualEmptyFixedAlignment
 import Boltzmann.Molecule.ActualEmptyFixedOutputEquiv
 import Boltzmann.Molecule.ActualEmptyFixedReadback
 import Boltzmann.Molecule.ActualEmptyFixedSource
+import Boltzmann.Molecule.ActualEmptyNativeComposition
 import Boltzmann.Molecule.ActualEmptyPhaseProduct
 import Boltzmann.Molecule.ActualEmptyWeightBoundaryCompatibility
 import Boltzmann.Molecule.ActualExactClusterRankSum
@@ -3260,6 +3261,7 @@ import Boltzmann.Molecule.ActualTopCNativeAngular
 import Boltzmann.Molecule.ActualTopCNativeGeometry
 import Boltzmann.Molecule.ActualTopCNativeSource
 import Boltzmann.Molecule.ActualTopCPostFirstLive
+import Boltzmann.Molecule.ActualTopCRetainedTreeConsumer
 import Boltzmann.Molecule.ActualTopCReverseAngular
 import Boltzmann.Molecule.ActualTopCShiftedSuffix
 import Boltzmann.Molecule.ActualTopCSourceAngular
@@ -6025,9 +6027,13 @@ import Boltzmann.Molecule.Section5PrescribedReplayNaturality
 import Boltzmann.Molecule.Section5ReductionFiniteHistory
 import Boltzmann.Molecule.SigmaBranchFiberSummability
 import Boltzmann.Molecule.SimultaneousTerminalPresentations
+import Boltzmann.Molecule.SingletonNativeCutStep
+import Boltzmann.Molecule.SmallCutGeometry
+import Boltzmann.Molecule.SmallRetainedCutEvaluator
 import Boltzmann.Molecule.StrictPrefixCollisionLocality
 import Boltzmann.Molecule.StrictPrefixOverlapLocality
 import Boltzmann.Molecule.Submolecule
+import Boltzmann.Molecule.TerminalFreeCurrentBoundary
 import Boltzmann.Molecule.TopologicalReduction
 import Boltzmann.Molecule.TrajectoryInitialMaximalPiece
 import Boltzmann.Molecule.TrajectoryInitialPieceNoOutgoingCollision

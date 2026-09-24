@@ -1,5 +1,32 @@
 # Paper-to-Lean crosswalk
 
+## C840: actual top-C retained fixed-subtree recursion
+
+On the EXISTING actual CutTree, BOTH child retained sources are evaluated
+FREE before FIXED at the SAME current copied boundary, with canonical
+original-rank schedules, ordered ports and complete actual recovery.
+A uniform empty-or-terminal step and derived small/noEmpty/top/all-C
+child geometry prove the finite-tree source identity at EVERY supplied
+fixed tuple. Continuation measurability is proved, not assumed.
+The actual top-C original/free JOINT consumer retains complete Q,
+signed clocks, outer free spectators and the ORIGINAL epsilon factor;
+literal zero extension, event, labels, density and initial links remain.
+[Actual producers and residuals](ACTUAL_RETAINED_FIXED_TREE_C840.md).
+Production23680 REAPED actual0: build106.445s /
+all8 actual-path strict128.153s,
+6 new sources plus umbrella and complete36779-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+201bcd73c8e4e6154e9895e15ff50d3dbc1c0428; strict-results SHA256
+e80b0183112e5961f9f83889c2fce2107ba1fcaabcbdccdc5f454235a4bfc33e.
+Unchanged stable-index final verification and C840 commit/push remain pending.
+C839 is verified and actually pushed at 42e195d5752b9d5af7d38562cf15dd13d26d669b; it is not repeated.
+Generic recursion retains well-formedness, atomCount≤1, noEmpty, all-C
+and top-fixed hypotheses. The original full/normal-C/first-site/shape/
+positive-d/positive-epsilon assumptions remain in the actual consumer.
+Whole-leaf retained laws are NOT yet the complete terminal-component
+chronological word. General mixed/bottom-C operations, native gains/
+product volume and full (9.66)/P8.18/P6.2/Theorem 1 remain open.
+
 ## C839: actual empty-selection fixed-child source at every current boundary
 
 The actual empty-selection fixed output carries its OWN independently
