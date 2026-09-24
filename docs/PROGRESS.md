@@ -1,5 +1,31 @@
 # Progress log
 
+## C828: actual bottom-C cut readback and native kernel source equality
+
+The complete actual free and retained-child readers now match the literal
+bottom-C restoration on its genuine single-flux weighted source. The OWN
+free child's regular-contact support separately aligns the genuine copied
+first anchor with the raw top anchor. The actual original complete source
+is paired with the existing retainedFixedBottomKernel at that SAME copied
+tuple, not a supplied source equality or a normalized marginal. The literal
+original Q_M indicator application keeps its full event, clocks and epsilon.
+[Actual producers, original inputs and precise residuals](ACTUAL_NORMAL_C_CUT_READBACK_C828.md).
+Production19362 REAPED actual0: build154.531s /
+all13 actual-path strict173.872s,
+11 sources plus umbrella and complete36423-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+6c4bd767d3e90ccf985e64027f6549a68769783a; strict-results SHA256
+32602be3a8bc0372f57016eb6cdc142e12da881b79942ebba89f8b688c1630ca.
+Unchanged stable-index final verification and C828 commit/push remain pending.
+C827 COMPLETE and ACTUALLY PUSHED 7af8fe9114bb5db8a04972b02cd188167b1177eb; unchanged full128.086s actual0, log4e9e777c41061b8afb7892dad87f0a5347a4616b893839808f39dfc30d896608.
+The top-fixed C source, arbitrary selected mixed finite-S (9.66), and the
+actual executed-remainder (9.67)-(9.74) bounds remain separate. Full P8.18,
+P6.2 and Theorem1 are not claimed. Accepted P8.14 remains unchanged.
+Fresh Section15 delivery audit confirms the locally known 46918435 worker
+delivery is already integrated through 3fec1a37 with exact strict/full
+evidence. No reintegration is needed; the actual P6.3 majorant, quantitative
+epsilon/summability and canonical error identification remain internal.
+
 ## C827: finite actual normal-O prefixes and actual bottom-C angular insertion
 
 A finite prefix of genuine normalThree FreeSpine nodes now extracts its
