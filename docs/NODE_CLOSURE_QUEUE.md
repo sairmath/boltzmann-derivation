@@ -1,5 +1,29 @@
 # Node closure queue and reviewer handoff
 
+## C824: actual endpoint-complete native-child joint realization and literal input
+
+The genuine stable selected-bond chain now matches every actual free
+inherited consumed row, with its exact native endpoints and unchanged Bool.
+The independently recursive free partial law and already verified fixed
+partial law are paired on their actual STAR carriers with ALL signed clocks.
+Their SAME common compact joint limit retains the original fixed outer
+integral, dependent copied tuple, original mask, epsilon factors and full Q.
+The SAME positive original joint measure then evaluates literal Q_M 1_P;
+no rough indicator is passed through that limit.
+[Actual producers and precise remaining scope](ACTUAL_NATIVE_CHILDREN_LITERAL_JOINT_C824.md).
+Production40980 REAPED actual0: build83.468s /
+all6 actual-path strict110.696s,
+4 sources plus umbrella and complete36219-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+0c2871c51538d0ba6c45302306397b66e7ce63dc; strict-results SHA256
+53d95ca20f7657fb3719f0fad1de1e77901e896e2c44be43b87184f26d7161af.
+Unchanged stable-index final verification and C824 commit/push remain pending.
+C823 COMPLETE and ACTUALLY PUSHED 2a3e6d63f4c317460659104d828cfe6b8eec0c05; unchanged full136.787s actual0, log195d0d4ca5c7f4e6eceaf38ebcafc038845e3547c7246ea72fe67d8c35583139.
+This is the implemented endpoint-complete assignment. The printed D8.12
+singleton-lowest-C external-bottom correspondence remains unresolved.
+Arbitrary legal-sequence/native-word iteration and full P8.14/P8.18/T1
+are NOT asserted.
+
 ## C823: actual child consumed-row pairing and fixed native common limit
 
 For an arbitrary actual single cut, the ORIGINAL consumed mask now has
