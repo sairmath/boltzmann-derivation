@@ -1,5 +1,31 @@
 # Progress log
 
+## C845: actual mixed selected source with retained current-state kernels
+
+The bounded actual co-singleton FREE-spine selection keeps fixed
+children as leaves. Kept C/O nodes integrate their OWN recovered native
+kernels and fixed-child epsilon factors at the CURRENT free state.
+Selected C/O nodes supply one angular flux and the complete restored Q.
+Genuine source induction retains the SAME O incoming choices and
+orientations before analytic data; the literal equation-(7.8) Q_M 1_P
+consumer retains real-time zero extension, event, labels, density,
+initial links and the original epsilon factor exactly once.
+Complementary endpoints preserve the actual one-C-LAST fixed terminal
+word plus selected O remainder, and a mixed normal prefix plus O tail.
+[Actual producers and residuals](ACTUAL_MIXED_SELECTED_SOURCE_C845.md).
+Completed production receipts: build 150.16s / all 12 actual-path strict 191.257s.
+10 sources plus umbrella and the complete public-only axiom audit passed with standard axioms only.
+Production tree 8d7b5f66cbf056dab99825dcdebc5480360aeac6; strict-results SHA256 048736aafe1900d1e1ece7858462d5bcf9f97fe287f9f6dad08a366b286faaae.
+Independent production receipt QA precedes recording this evidence. Unchanged full verification and C845 commit/push remain pending.
+C844 was verified and actually pushed at 4334e52ac3258cdb06ef5e41c50dedc691f72c85; it is not repeated.
+Choices and joint continuation measurability are derived, not supplied
+source/matching/support/AE-fiber certificates. Only independent angular
+integrals move outside; current-state native operators are not permuted.
+This does NOT construct the paper-selected SET or prove its coverage,
+arbitrary fixed-subtree recursion, support/product-volume/native-gain
+estimates, full (9.66), Proposition 8.18, Proposition 6.2 or Theorem 1.
+All other original-statement residuals in NODE_CLOSURE_QUEUE remain.
+
 ## C844: actual normalized terminal word and one angular extraction
 
 The actual small/noEmpty/bottom-fixed complete-terminal word now
