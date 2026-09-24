@@ -2943,6 +2943,7 @@ import Boltzmann.Molecule.ActualLiteralNormalThreeAngular
 import Boltzmann.Molecule.ActualLiteralNormalThreeNative
 import Boltzmann.Molecule.ActualLiteralOAngularIntegral
 import Boltzmann.Molecule.ActualLiteralSameSideTwoNative
+import Boltzmann.Molecule.ActualLiteralSelectedFreeSpineAngular
 import Boltzmann.Molecule.ActualLiteralTopCAngular
 import Boltzmann.Molecule.ActualLiteralTopCNativeAngular
 import Boltzmann.Molecule.ActualLiteralTwoNormalThreeAngular
@@ -3127,9 +3128,11 @@ import Boltzmann.Molecule.ActualSecondUnionChainProduct
 import Boltzmann.Molecule.ActualSelectedCompatibleSource
 import Boltzmann.Molecule.ActualSelectedCutPortFiber
 import Boltzmann.Molecule.ActualSelectedEnergyLedger
+import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
 import Boltzmann.Molecule.ActualSelectedInputRoute
 import Boltzmann.Molecule.ActualSelectedSingletonSlots
 import Boltzmann.Molecule.ActualSelectedSourceReadback
+import Boltzmann.Molecule.ActualSelectedSpineNormalization
 import Boltzmann.Molecule.ActualSelectedTimeSpectatorNullity
 import Boltzmann.Molecule.ActualSelectedTimeThirdLineNullity
 import Boltzmann.Molecule.ActualSimplePairSourceCopy

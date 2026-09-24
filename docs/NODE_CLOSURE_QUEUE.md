@@ -1,5 +1,32 @@
 # Node closure queue and reviewer handoff
 
+## C832: actual separated selected-normal native-spine extraction
+
+Selected normal-three components now extract across genuine kept
+normal-three, same-side-two and mixed-two native operators on the
+EXISTING actual O FreeSpine. Every kept kernel retains its current
+copied tuple and original position; the SAME complete Q, signed
+clocks and empty components are recovered at each step. Joint test
+measurability and concrete kernel s-finiteness are derived internally.
+Geometry choices precede dimension, epsilon and Q. The literal
+equation-(7.8) event/input consumes the exact source identity with
+the original epsilon prefactor times ONLY selected surface factors.
+An independent recursive normalized pairing then places each actual
+fixed-child factor on its kept native continuation and retains the
+leaf factor, proved equal to that full original prefactor pairing.
+[Actual producers and residuals](SELECTED_NATIVE_SPINE_ANGULAR_C832.md).
+Production98608 REAPED actual0: build124.876s /
+all6 actual-path strict126.278s,
+4 touched sources (one existing replacement, 3 new) plus umbrella and complete36602-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+b849c6656d26b208ab44fada135021e51c417843; strict-results SHA256
+21dd7b909b1b559f1c7f90d4a80d8e18a45c4dab4a6def3a2b23d51842bccb1c.
+Unchanged stable-index final verification and C832 commit/push remain pending.
+C831 is verified and actually pushed at ab8ef6bd39955a9b5804542a7356d1e957233a2d; it is not repeated.
+Kept factors are distributed, never canceled to one leaf factor.
+Arbitrary C/fixed-subtree coverage, final-state B_N trace readback,
+full (9.66)/(9.67)-(9.74), P8.18, P6.2 and Theorem1 remain open.
+
 ## C831: finite actual mixed normal extraction and literal input
 
 Actual co-singleton normal C and O cuts now compose for an arbitrary

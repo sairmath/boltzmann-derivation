@@ -37,13 +37,13 @@ open scoped ENNReal ProbabilityTheory
 
 noncomputable section
 
-private abbrev canonicalSchedule {data : MoleculeData} (wf : data.WellFormed) :=
+abbrev canonicalSchedule {data : MoleculeData} (wf : data.WellFormed) :=
   wf.parentAcyclic.definition73AtomLinearization
 
-private abbrev canonicalFamily {data : MoleculeData} (wf : data.WellFormed) :=
+abbrev canonicalFamily {data : MoleculeData} (wf : data.WellFormed) :=
   wf.definition73AtomBranchPresentationFamily
 
-private def actualSource (data : MoleculeData) (wf : data.WellFormed)
+def actualSource (data : MoleculeData) (wf : data.WellFormed)
     (d : ℕ) (epsilon : ℝ) :
     Measure (Definition73AllEdgeRealAssociatedVariables d data.incidence) :=
   (canonicalSchedule wf).definition73ScheduledRegularJointMeasure
@@ -204,7 +204,7 @@ private theorem sideKernel_sfinite (data : MoleculeData) (wf : data.WellFormed)
       unfold sideKernel
       infer_instance
 
-private def normalStepKernel {source target : MoleculeData}
+def normalStepKernel {source target : MoleculeData}
     (deletion : ODeletion source target) (full : source.IsFull)
     (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsThree Finset.univ Finset.univ)
     (d : ℕ) (epsilon : ℝ) :
@@ -220,7 +220,7 @@ private def normalStepKernel {source target : MoleculeData}
   recoveredKernel source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) full d
     (sideKernel (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false) (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false) pB side d epsilon)
 
-private theorem normal_step_source {source target : MoleculeData}
+theorem normal_step_source {source target : MoleculeData}
     (deletion : ODeletion source target) (full : source.IsFull)
     (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsThree Finset.univ Finset.univ)
     (d : ℕ) (epsilon : ℝ) :
@@ -255,7 +255,7 @@ private theorem normal_step_source {source target : MoleculeData}
     simpa only [actualSource, native, sideKernel, side, hside,
       Kernel.comap_apply, copied] using actual
 
-private def sameSideStepKernel {source target : MoleculeData}
+def sameSideStepKernel {source target : MoleculeData}
     (deletion : ODeletion source target) (full : source.IsFull)
     (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsTwo Finset.univ Finset.univ)
     (sameSide : (∀ edge : (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.Edge, edge ∈ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.fixedEndEdges ↔ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.IsBottomEnd edge) ∨
@@ -273,7 +273,7 @@ private def sameSideStepKernel {source target : MoleculeData}
   recoveredKernel source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) full d
     (sideKernel (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false) (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false) pB side d epsilon)
 
-private theorem same_side_step_source {source target : MoleculeData}
+theorem same_side_step_source {source target : MoleculeData}
     (deletion : ODeletion source target) (full : source.IsFull)
     (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsTwo Finset.univ Finset.univ)
     (sameSide : (∀ edge : (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.Edge, edge ∈ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.fixedEndEdges ↔ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.IsBottomEnd edge) ∨
@@ -310,7 +310,7 @@ private theorem same_side_step_source {source target : MoleculeData}
     simpa only [actualSource, native, sideKernel, side, hside,
       Kernel.comap_apply, copied] using actual
 
-private def mixedStepKernel {source target : MoleculeData}
+def mixedStepKernel {source target : MoleculeData}
     (deletion : ODeletion source target) (full : source.IsFull)
     (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsTwo Finset.univ Finset.univ)
     (upper lower : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.Port)
@@ -334,7 +334,7 @@ private def mixedStepKernel {source target : MoleculeData}
   recoveredKernel source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) full d
     (mixedFixedKernel (canonicalSchedule (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)) (generalCutOutputData_wellFormed source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).linePathWellFormed pB one bottom fixed epsilon)
 
-private theorem mixed_step_source {source target : MoleculeData}
+theorem mixed_step_source {source target : MoleculeData}
     (deletion : ODeletion source target) (full : source.IsFull)
     (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsTwo Finset.univ Finset.univ)
     (upper lower : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.Port)
@@ -458,6 +458,75 @@ theorem lintegral_nativeMeasure_eq_original
       ∫⁻ state, Q state
         ∂schedule.definition73ScheduledRegularJointMeasure presentations epsilon := by
   rw [nativeMeasure_eq_scheduledRegularJointMeasure spine full schedule presentations d epsilon]
+
+/-!
+## Existing step accessibility for selected angular extraction
+
+The public step/source names above expose their original definitions and
+proved integrated laws unchanged. They do not assert pointwise angular
+identities. The following instances support the kept-step continuation
+in the direct heterogeneous FreeSpine induction; no new execution carrier
+or source representation is introduced.
+-/
+
+/-- S-finiteness of the existing complete-state recovery composite.
+Only native comap/product/map closure is used; its state and copied
+parameters remain those of the unchanged actual step definition. -/
+private theorem recoveredKernel_sfinite (data : MoleculeData) (wf : data.WellFormed)
+    (selection : Finset data.incidence.Atom) (full : data.IsFull) (d : ℕ)
+    (native : Kernel
+      (Definition73FixedPhaseConfiguration d (generalCutOutputData data wf selection false).incidence)
+      (Definition73AllEdgeRealAssociatedVariables d
+        (generalCutOutputData data wf selection false).incidence))
+    (_hNative : IsSFiniteKernel native) :
+    IsSFiniteKernel (recoveredKernel data wf selection full d native) := by
+  letI := _hNative
+  unfold recoveredKernel
+  infer_instance
+
+/-- The SAME actual normal-three step is s-finite. Its local family and
+side still come from the existing source factory, independently of Q. -/
+instance sFinite_normalStepKernel {source target : MoleculeData}
+    (deletion : ODeletion source target) (full : source.IsFull)
+    (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsThree Finset.univ Finset.univ)
+    (d : ℕ) (epsilon : ℝ) :
+    IsSFiniteKernel (normalStepKernel deletion full shape d epsilon) := by
+  unfold normalStepKernel
+  apply recoveredKernel_sfinite
+  exact sideKernel_sfinite _ _ _ _ d epsilon
+
+/-- A kept same-side-two step remains the exact existing native kernel,
+with enough s-finiteness for joint parameter-dependent continuation. -/
+instance sFinite_sameSideStepKernel {source target : MoleculeData}
+    (deletion : ODeletion source target) (full : source.IsFull)
+    (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsTwo Finset.univ Finset.univ)
+    (sameSide : (∀ edge : (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.Edge, edge ∈ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.fixedEndEdges ↔ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.IsBottomEnd edge) ∨
+      (∀ edge : (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.Edge, edge ∈ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.fixedEndEdges ↔ (generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false).incidence.IsTopEnd edge))
+    (d : ℕ) (epsilon : ℝ) :
+    IsSFiniteKernel (sameSideStepKernel deletion full shape sameSide d epsilon) := by
+  unfold sameSideStepKernel
+  apply recoveredKernel_sfinite
+  exact sideKernel_sfinite _ _ _ _ d epsilon
+
+attribute [local instance]
+  RawIncidence.Definition73AtomBranchPresentation.isSFiniteKernel_definition73RawAtomStateKernel in
+/-- The kept mixed-two step is s-finite by the ORIGINAL raw atom kernel
+and the existing scalar-one mixed fixed chart, without a mass-one premise. -/
+instance sFinite_mixedStepKernel {source target : MoleculeData}
+    (deletion : ODeletion source target) (full : source.IsFull)
+    (shape : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.PieceIsTwo Finset.univ Finset.univ)
+    (upper lower : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.Port)
+    (upperSide : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.portSide upper = .top)
+    (lowerSide : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.portSide lower = .bottom)
+    (upperFixed : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.edgeForm (((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.portEdge upper) = .nonemptyEnd .fixed)
+    (lowerFixed : ((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.edgeForm (((generalCutOutputData source deletion.sourceWellFormed (Finset.univ.erase deletion.site.atom) false)).incidence.portEdge lower) = .nonemptyEnd .fixed)
+    (d : ℕ) (epsilon : ℝ) :
+    IsSFiniteKernel (mixedStepKernel deletion full shape upper lower
+      upperSide lowerSide upperFixed lowerFixed d epsilon) := by
+  unfold mixedStepKernel
+  apply recoveredKernel_sfinite
+  unfold mixedFixedKernel
+  infer_instance
 
 end
 
