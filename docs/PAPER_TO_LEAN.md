@@ -1,5 +1,31 @@
 # Paper-to-Lean crosswalk
 
+## C825: actual finite ordered native joint realization and literal input
+
+The independently defined terminal native partial laws now act in the
+actual free-before-fixed order on the CURRENT earlier-owned roots and
+the SAME full continuation. All original fixed coordinates, signed clocks,
+inherited original masks, epsilon factors and empty components remain.
+The canonical caller supplies joint measurability and genuine original
+joint L1 internally, then uses one common scale and the SAME positive
+joint realization for literal Q_M 1_P; no rough indicator limit is taken.
+[Actual producers and precise remaining scope](ACTUAL_NATIVE_ORDERED_CANONICAL_C825.md).
+Production88582 REAPED actual0: build97.395s /
+all8 actual-path strict128.188s,
+6 sources plus umbrella and complete36234-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+b5145f89a85242f61508659c6762cfdfdc399a5a; strict-results SHA256
+073271cc34fc53171b0c04455041467e42ed2ac70387866c39b2f156076c0c45.
+Unchanged stable-index final verification and C825 commit/push remain pending.
+C824 COMPLETE and ACTUALLY PUSHED 3dd281664849dde9d37978dff0cbf3d643032a55; unchanged full131.434s actual0, log1e4c715e861bfe3b40e56827a701ff2216744d0f68a18da79fa5ae11672d5a9c.
+This supersedes C824's historical no-down interpretation frontier:
+D8.12(3) is explicitly completed at a singleton-lowest endpoint with the
+SAME segment's last existing ORIGINAL bond. C2234/C2235 and independent
+paper/source review accept this general C/O single-cut JOINT distributional
+composition. It does not assert a missing external-bottom identity or
+every-fixed classical kernels. Full OperationTree.Branch legal-carrier
+assembly, Section 9 local estimates, P8.18, P6.2 and Theorem1 remain open.
+
 ## C824: actual endpoint-complete native-child joint realization and literal input
 
 The genuine stable selected-bond chain now matches every actual free

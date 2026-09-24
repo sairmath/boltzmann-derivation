@@ -2980,6 +2980,8 @@ import Boltzmann.Molecule.ActualNativePrefixTerminalPairing
 import Boltzmann.Molecule.ActualNativeProfileCompactLimit
 import Boltzmann.Molecule.ActualNativeStateReconstruction
 import Boltzmann.Molecule.ActualNativeTerminalCanonicalLimit
+import Boltzmann.Molecule.ActualNativeTerminalCanonicalPairing
+import Boltzmann.Molecule.ActualNativeTerminalLiteralInput
 import Boltzmann.Molecule.ActualNativeTerminalProfileLimit
 import Boltzmann.Molecule.ActualNativeUnionProfileLimit
 import Boltzmann.Molecule.ActualNestedConsumedMask
@@ -3130,6 +3132,8 @@ import Boltzmann.Molecule.ActualTerminalFreeBirth
 import Boltzmann.Molecule.ActualTerminalLiteralIntegral
 import Boltzmann.Molecule.ActualTerminalNativeContinuationReadback
 import Boltzmann.Molecule.ActualTerminalNativeOContinuation
+import Boltzmann.Molecule.ActualTerminalNativeOrderedPairing
+import Boltzmann.Molecule.ActualTerminalNativeRealPairing
 import Boltzmann.Molecule.ActualTerminalNativeRootRecovery
 import Boltzmann.Molecule.ActualTerminalNativeVectorLaw
 import Boltzmann.Molecule.ActualTerminalNormalization
@@ -3141,6 +3145,7 @@ import Boltzmann.Molecule.ActualTerminalOriginalForms
 import Boltzmann.Molecule.ActualTerminalOriginalResidualRow
 import Boltzmann.Molecule.ActualTerminalOwnCopyProduct
 import Boltzmann.Molecule.ActualTerminalOwnedChain
+import Boltzmann.Molecule.ActualTerminalPairingMeasurability
 import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
 import Boltzmann.Molecule.ActualTerminalPresentationLift
 import Boltzmann.Molecule.ActualTerminalPrintedFluxTransport
@@ -5457,6 +5462,7 @@ import Boltzmann.Molecule.ExtendedReductionWholeWordRigidityAE
 import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
 import Boltzmann.Molecule.FiniteEnumerationOfFinite
 import Boltzmann.Molecule.FiniteOriginalRadialRemainder
+import Boltzmann.Molecule.FiniteRealUpdateIntegral
 import Boltzmann.Molecule.FiniteTailResidualAlgebra
 import Boltzmann.Molecule.FiniteTailResidualTransport
 import Boltzmann.Molecule.FiniteTouchOrderNaturality
