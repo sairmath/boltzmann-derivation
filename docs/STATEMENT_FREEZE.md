@@ -1,5 +1,27 @@
 # Statement review and freeze ledger
 
+## C836: actual selected parameter graph retained before density removal
+
+The actual O FreeSpine source now observes selected time/partner parameters,
+its selected flux product and the SAME complete original state jointly.
+The concrete regular-contact/parameter/flux graph is inserted BEFORE
+density removal and retained through the actual Gaussian, all-end,
+dyadic and complete-integral outside-supremum consumers.
+SAME geometry, B, all omitted-clock bounds, full Q and ordered native
+continuations survive; no source matching or unweighted support is assumed.
+[Actual producers and residuals](ACTUAL_SELECTED_PARAMETER_GRAPH_C836.md).
+Production40400 REAPED actual0: build139.019s /
+all9 actual-path strict148.742s,
+7 new sources plus umbrella and complete36672-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+0c1c64b4735601fb78e74547c13cf208362122bd; strict-results SHA256
+f85f3d38a74583630973519784ec146fb4c36651aa9399d144526cfe349cd416.
+Unchanged stable-index final verification and C836 commit/push remain pending.
+C835 is verified and actually pushed at 5196f3f1091a0ca3346f9b7970bccc285615e4bf; it is not repeated.
+Literal terminal-F/parameter compatibility, T/Y domain and volume application,
+retained native gains and general C/fixed-subtree coverage remain separate.
+This is not full P8.18, P6.2 or Theorem 1.
+
 ## C835: actual finite selected all-end dyadic consumer
 
 The actual finite O FreeSpine Gaussian application now carries all
