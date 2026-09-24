@@ -2878,6 +2878,8 @@ import Boltzmann.Molecule.ActualFixedChildRetainedFamily
 import Boltzmann.Molecule.ActualFixedChildSourceInsertion
 import Boltzmann.Molecule.ActualFixedChildSourceReadback
 import Boltzmann.Molecule.ActualFixedChildUntouchedSplit
+import Boltzmann.Molecule.ActualFixedConsumedBranchEquiv
+import Boltzmann.Molecule.ActualFixedConsumedClockPairing
 import Boltzmann.Molecule.ActualFixedCreationInjection
 import Boltzmann.Molecule.ActualFixedTopExternalWeightedProfilePairing
 import Boltzmann.Molecule.ActualFixedTopPairWeightedProfilePairing
@@ -2900,6 +2902,8 @@ import Boltzmann.Molecule.ActualFortyFourIncomingMixedMarks
 import Boltzmann.Molecule.ActualFortyFourTwoTopMarks
 import Boltzmann.Molecule.ActualFourComponentFullCarriers
 import Boltzmann.Molecule.ActualFreeChildClassPreservation
+import Boltzmann.Molecule.ActualFreeConsumedBranchEquiv
+import Boltzmann.Molecule.ActualFreeConsumedNativeResidual
 import Boltzmann.Molecule.ActualFullKernelJointPairing
 import Boltzmann.Molecule.ActualFullKernelOutputReadback
 import Boltzmann.Molecule.ActualFullKernelProfileLimit
@@ -2961,6 +2965,7 @@ import Boltzmann.Molecule.ActualMixedTwoSourceInsertion
 import Boltzmann.Molecule.ActualMixedTwoStateRecovery
 import Boltzmann.Molecule.ActualNativeBottomRootPair
 import Boltzmann.Molecule.ActualNativeComplementProfileLimit
+import Boltzmann.Molecule.ActualNativeFixedCanonicalLimit
 import Boltzmann.Molecule.ActualNativeFreeSpine
 import Boltzmann.Molecule.ActualNativeOContactFactor
 import Boltzmann.Molecule.ActualNativeOneFixedOInsertion

@@ -1,5 +1,27 @@
 # Progress log
 
+## C823: actual child consumed-row pairing and fixed native common limit
+
+For an arbitrary actual single cut, the ORIGINAL consumed mask now has
+genuine fixed-copy/child-row and free selected-neighbor/child-row carrier
+correspondences. The fixed partial law is independently untouched native
+volume times each row's own residual Dirac, at the SAME dependent tuple.
+Its actual STAR/full signed-clock REAL pairing substitutes inside the
+existing canonical compact joint limit, retaining all original fixed
+integration, complete Q, remaining factors and both child epsilon factors.
+Free residual endpoints also hold on arbitrary child-native STAR inputs.
+[Actual declarations and residual scope](ACTUAL_CHILD_CONSUMED_PAIRING_C823.md).
+Production91329 REAPED actual0: build84.075s /
+all7 actual-path strict130.175s,
+5 sources plus umbrella and complete36202-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+b0d30e415102539c2f59c866a0f25171352fabc6; strict-results SHA256
+686624fc02978a77f171971ff42e4daa1b7669c90aab4858422b976fbbffdcdd.
+Unchanged stable-index final verification and C823 commit/push remain pending.
+C822 COMPLETE and ACTUALLY PUSHED 722c83b64cb6bc3804ac676a065c01c850155559; unchanged full138.029s actual0, log2c5f962e3a7f6b439bba2c5eef150b93e3247cd75f9ad25fc154081dd2a936c6.
+Stable free-chain/native-law assembly and the completed singular child
+operators remain separate; this is not full P8.14/P8.18 or Theorem1.
+
 ## C822: actual same-side-two native source and free-spine extension
 
 THIS full co-singleton elementary-two O cut with its genuine all-bottom
