@@ -1,5 +1,26 @@
 # Node closure queue and reviewer handoff
 
+## C835: actual finite selected all-end dyadic consumer
+
+The actual finite O FreeSpine Gaussian application now carries all
+original ends with coefficient gamma/2, including the empty-end correction.
+Original-source dyadic localization keeps the SAME geometry, incoming
+witness, B, all omitted-clock bounds, complete Q and native continuation.
+Its actual sum-to-supremum consumer preserves the gamma/8 and gamma/16
+weights and proves the explicit gamma-dependent all-end coefficient finite.
+[Actual producers and residuals](ACTUAL_SELECTED_SPINE_DYADIC_C835.md).
+Production95448 REAPED actual0: build66.56s /
+all5 actual-path strict105.468s,
+3 new sources plus umbrella and complete36651-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+286225a40996d8a70e36a20835ca17cc428c36d7; strict-results SHA256
+5c01070c762c8e5a97f91e0f7724b97be69fe9746c593a03c633c4edf38b8349.
+Unchanged stable-index final verification and C835 commit/push remain pending.
+C834 r2 is verified and actually pushed at 717478f89020ef5cbcb5261bc4fbf61f85bfeb46; it is not repeated.
+Scope remains finite O-spine selection, not arbitrary C/fixed subtrees,
+simultaneous selected velocity/clock-domain or remaining-native gains,
+full (9.66), P9.9, P8.18, P6.2 or Theorem 1.
+
 ## C834: actual finite selected-product Gaussian consumer
 
 On the existing actual O FreeSpine Mask, the recursive selected flux
