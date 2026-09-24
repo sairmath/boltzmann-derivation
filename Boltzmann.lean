@@ -2935,6 +2935,7 @@ import Boltzmann.Molecule.ActualLayerFeedbackInputs
 import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
 import Boltzmann.Molecule.ActualLineSkeletonBondCount
 import Boltzmann.Molecule.ActualLiteralComplementSource
+import Boltzmann.Molecule.ActualLiteralMixedNormalAngular
 import Boltzmann.Molecule.ActualLiteralMixedTwoNative
 import Boltzmann.Molecule.ActualLiteralNativeOConsumer
 import Boltzmann.Molecule.ActualLiteralNormalCNativeAngular
@@ -2958,6 +2959,7 @@ import Boltzmann.Molecule.ActualMaskedWholeDomainLimit
 import Boltzmann.Molecule.ActualMixedComponentSharpProfilePairing
 import Boltzmann.Molecule.ActualMixedFixedClockKernel
 import Boltzmann.Molecule.ActualMixedFixedPortPresentation
+import Boltzmann.Molecule.ActualMixedNormalAngularPrefix
 import Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing
 import Boltzmann.Molecule.ActualMixedOSimplePairChart
 import Boltzmann.Molecule.ActualMixedOTargetKernel
@@ -3026,6 +3028,7 @@ import Boltzmann.Molecule.ActualNormalCLineInjective
 import Boltzmann.Molecule.ActualNormalCLineSplit
 import Boltzmann.Molecule.ActualNormalCLiveReadback
 import Boltzmann.Molecule.ActualNormalCNativeAngular
+import Boltzmann.Molecule.ActualNormalCNativeFactory
 import Boltzmann.Molecule.ActualNormalCNativeSource
 import Boltzmann.Molecule.ActualNormalCNativeState
 import Boltzmann.Molecule.ActualNormalCPhaseSplit
@@ -5511,6 +5514,7 @@ import Boltzmann.Molecule.ExtendedReductionUniformEventThirdContactExclusion
 import Boltzmann.Molecule.ExtendedReductionUniformSuccessorContactExclusion
 import Boltzmann.Molecule.ExtendedReductionWholeWordRigidityAE
 import Boltzmann.Molecule.FiniteCollisionReachabilityNullImage
+import Boltzmann.Molecule.FiniteDependentAngularExtraction
 import Boltzmann.Molecule.FiniteEnumerationOfFinite
 import Boltzmann.Molecule.FiniteOriginalRadialRemainder
 import Boltzmann.Molecule.FiniteRealUpdateIntegral

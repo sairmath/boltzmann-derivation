@@ -1,5 +1,31 @@
 # Progress log
 
+## C831: finite actual mixed normal extraction and literal input
+
+Actual co-singleton normal C and O cuts now compose for an arbitrary
+finite normal prefix, keeping the SAME complete Q, current anchors,
+signed clocks and every empty component. C geometry is chosen before
+dimension, radius and Q; actual free fullness is derived at each cut.
+The remaining native FreeSpine source is independently defined and its
+source identity is consumed, not assumed. One actual flux per step
+remains; the exact epsilon factors telescope to the actual remainder.
+The literal equation-(7.8) Q_M indicator application retains its whole
+event, original time zero extension and the true remaining prefactor.
+[Actual producers and residuals](FINITE_MIXED_NORMAL_EXTRACTION_C831.md).
+Production32851 REAPED actual0: build68.672s /
+all6 actual-path strict105.995s,
+4 new sources plus umbrella and complete36571-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+3c70542fa3d837cecb81e13e2f109c50d602b9be; strict-results SHA256
+d92170c046213e31fdb63b64dba900b171be5a9954f097ab24214d9e60c2e560.
+Unchanged stable-index final verification and C831 commit/push remain pending.
+C830 is verified and actually pushed at 4b74ad0a7e26109b1c26e8b6aa9327ff8ad0799c; it is not repeated.
+A separate finite dependent-update Tonelli lemma moves independent
+angular integration, not state-dependent operators. Normal terminals
+separated by unextracted nonnormal steps still need actual selected-set
+coverage; full (9.66), executed remainder (9.67)-(9.74), P8.18, P6.2 and
+Theorem1 are not claimed. Accepted P8.14 scope is unchanged.
+
 ## C830: actual top-C native cut readback and retained kernel source
 
 The actual first/top-C counterpart of C828 is now constructed: OWN free
