@@ -1,5 +1,34 @@
 # Progress log
 
+## C841: actual retained complete-component terminal execution
+
+The EXISTING complete-component terminal word now equals the genuine
+independently defined retained source on a small/noEmpty/all-C/top-fixed
+actual CutTree, at EVERY supplied fixed boundary and initial tuple.
+Literal component incidence/decoders, inherited fixed parameters and
+current free/fixed boundary alignment are proved internally. Both actual
+child blocks execute FREE before FIXED, retaining the SAME complete Q.
+The actual top-C original/free JOINT consumer preserves outer free
+spectators, all signed clocks, original event and ORIGINAL epsilon factor
+through the literal Q_M 1_P endpoint. No child scalar is inserted.
+A separate genuine bottom-C JOINT producer retains the SAME copiedBottom
+and arbitrary free observation; it does NOT prove a bottom fixed-tree law.
+[Actual producers and residuals](ACTUAL_RETAINED_FLAT_COMPONENTS_C841.md).
+Production7940 REAPED actual0: build133.295s /
+all13 actual-path strict178.819s,
+11 new sources plus umbrella and complete36819-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+5fc62820c99ef5d532bb8b298b5e0132184bb656; strict-results SHA256
+e461e52d4ed4912af3d985762b575e4be690624f4ab4a9e41151d2264c7cf4c6.
+Unchanged stable-index final verification and C841 commit/push remain pending.
+C840 is verified and actually pushed at ac4f81a54da12adb7906862c25edc91799a1077d; it is not repeated.
+The small top-fixed source theorem retains its explicit geometry/all-C
+hypotheses. Actual outer consumers retain full parent, normal C,
+co-singleton shape, legal first/top or last/bottom schedule, positive d
+and positive epsilon. Original empty outer components remain.
+General mixed/bottom fixed-tree operations, native gains/product volume,
+full (9.66), Proposition 8.18, Proposition 6.2 and Theorem 1 remain open.
+
 ## C840: actual top-C retained fixed-subtree recursion
 
 On the EXISTING actual CutTree, BOTH child retained sources are evaluated

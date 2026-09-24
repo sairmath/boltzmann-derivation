@@ -2792,6 +2792,7 @@ import Boltzmann.Molecule.ActualBothChildJointProfileLimit
 import Boltzmann.Molecule.ActualBothChildNewClass
 import Boltzmann.Molecule.ActualBothChildNewSource
 import Boltzmann.Molecule.ActualBothChildSourceFactors
+import Boltzmann.Molecule.ActualBottomCJointNativeSource
 import Boltzmann.Molecule.ActualCOnlyForestDeletion
 import Boltzmann.Molecule.ActualClockOrientationReversal
 import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
@@ -3134,6 +3135,7 @@ import Boltzmann.Molecule.ActualRegularLocalEnergy
 import Boltzmann.Molecule.ActualResidualSliceApproximation
 import Boltzmann.Molecule.ActualResidualSliceJointLimit
 import Boltzmann.Molecule.ActualResidualSliceJointMeasurability
+import Boltzmann.Molecule.ActualRetainedCutCoordinateBridge
 import Boltzmann.Molecule.ActualRetainedNativeContinuation
 import Boltzmann.Molecule.ActualRetainedSimplePair
 import Boltzmann.Molecule.ActualRootClockDomain
@@ -3251,6 +3253,7 @@ import Boltzmann.Molecule.ActualTopCEmptyRefinementConsumer
 import Boltzmann.Molecule.ActualTopCFixedRefinement
 import Boltzmann.Molecule.ActualTopCFixedRefinementConsumer
 import Boltzmann.Molecule.ActualTopCFixedState
+import Boltzmann.Molecule.ActualTopCFlatTerminalConsumer
 import Boltzmann.Molecule.ActualTopCFreeBottom
 import Boltzmann.Molecule.ActualTopCFreeBottomFiber
 import Boltzmann.Molecule.ActualTopCFreeHistoryReadback
@@ -5879,7 +5882,11 @@ import Boltzmann.Molecule.Remark513Normalization
 import Boltzmann.Molecule.Remark513NormalizedOrbit
 import Boltzmann.Molecule.Remark513OrbitAverage
 import Boltzmann.Molecule.Remark513OrbitTransport
+import Boltzmann.Molecule.RetainedFlatSourceConsumer
 import Boltzmann.Molecule.RetainedMarginalNativePolar
+import Boltzmann.Molecule.RetainedTerminalExecutionBlocks
+import Boltzmann.Molecule.RetainedTerminalLeafExecution
+import Boltzmann.Molecule.RetainedTerminalLocalLaws
 import Boltzmann.Molecule.RetainedTopIsoSource
 import Boltzmann.Molecule.RootClockMoment
 import Boltzmann.Molecule.RootDescent
@@ -6028,8 +6035,12 @@ import Boltzmann.Molecule.Section5ReductionFiniteHistory
 import Boltzmann.Molecule.SigmaBranchFiberSummability
 import Boltzmann.Molecule.SimultaneousTerminalPresentations
 import Boltzmann.Molecule.SingletonNativeCutStep
+import Boltzmann.Molecule.SmallComponentOrderedLeaf
 import Boltzmann.Molecule.SmallCutGeometry
 import Boltzmann.Molecule.SmallRetainedCutEvaluator
+import Boltzmann.Molecule.SmallSoleComponentIso
+import Boltzmann.Molecule.SoleComponentFixedBoundary
+import Boltzmann.Molecule.SoleComponentRetainedSource
 import Boltzmann.Molecule.StrictPrefixCollisionLocality
 import Boltzmann.Molecule.StrictPrefixOverlapLocality
 import Boltzmann.Molecule.Submolecule
