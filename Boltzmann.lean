@@ -2797,6 +2797,9 @@ import Boltzmann.Molecule.ActualBottomCFlatTerminalConsumer
 import Boltzmann.Molecule.ActualBottomCJointNativeSource
 import Boltzmann.Molecule.ActualBottomCRetainedTreeConsumer
 import Boltzmann.Molecule.ActualBottomCutCoordinateBridge
+import Boltzmann.Molecule.ActualBottomNormalizedTerminalConsumer
+import Boltzmann.Molecule.ActualBottomTerminalAngularConsumer
+import Boltzmann.Molecule.ActualBottomTerminalGeometry
 import Boltzmann.Molecule.ActualCOnlyForestDeletion
 import Boltzmann.Molecule.ActualClockOrientationReversal
 import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
@@ -2959,6 +2962,7 @@ import Boltzmann.Molecule.ActualLayerCycleReflection
 import Boltzmann.Molecule.ActualLayerFeedbackInputs
 import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
 import Boltzmann.Molecule.ActualLineSkeletonBondCount
+import Boltzmann.Molecule.ActualLiteralBottomAngularPrefix
 import Boltzmann.Molecule.ActualLiteralComplementSource
 import Boltzmann.Molecule.ActualLiteralMixedNormalAngular
 import Boltzmann.Molecule.ActualLiteralMixedTwoNative
@@ -3076,6 +3080,7 @@ import Boltzmann.Molecule.ActualNormalThreeIncomingPair
 import Boltzmann.Molecule.ActualNormalThreeNativeSource
 import Boltzmann.Molecule.ActualNormalThreeNativeState
 import Boltzmann.Molecule.ActualNormalThreeNormalization
+import Boltzmann.Molecule.ActualNormalizedBottomAngularPrefix
 import Boltzmann.Molecule.ActualNormalizedParameterizedProfileLimit
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
 import Boltzmann.Molecule.ActualODeletionClockBlock
@@ -3206,6 +3211,7 @@ import Boltzmann.Molecule.ActualTerminalCutClass
 import Boltzmann.Molecule.ActualTerminalDecodedSource
 import Boltzmann.Molecule.ActualTerminalDistributionRealization
 import Boltzmann.Molecule.ActualTerminalEmptyBudget
+import Boltzmann.Molecule.ActualTerminalEpsilonProduct
 import Boltzmann.Molecule.ActualTerminalFixedInjection
 import Boltzmann.Molecule.ActualTerminalFreeBirth
 import Boltzmann.Molecule.ActualTerminalLiteralIntegral
@@ -5730,6 +5736,7 @@ import Boltzmann.Molecule.NonfullPhaseBoxProfileLimit
 import Boltzmann.Molecule.NonfullSignedNullFrontierProfileLimit
 import Boltzmann.Molecule.NonfullSignedPhaseBoxProfileLimit
 import Boltzmann.Molecule.NonrootLabelPermutations
+import Boltzmann.Molecule.NormalizedTerminalUpdateIntegral
 import Boltzmann.Molecule.OCreationDeletedClusterGraph
 import Boltzmann.Molecule.OCreationDeletedClusters
 import Boltzmann.Molecule.ODeletionAdmissibleNormalization
@@ -5893,6 +5900,7 @@ import Boltzmann.Molecule.Remark513OrbitTransport
 import Boltzmann.Molecule.RetainedBottomFlatSourceConsumer
 import Boltzmann.Molecule.RetainedBottomIsoSource
 import Boltzmann.Molecule.RetainedBottomStarFiber
+import Boltzmann.Molecule.RetainedBottomTerminalAngular
 import Boltzmann.Molecule.RetainedBottomTerminalExecution
 import Boltzmann.Molecule.RetainedBottomTerminalLocalLaws
 import Boltzmann.Molecule.RetainedFlatSourceConsumer

@@ -1,5 +1,35 @@
 # Node closure queue and reviewer handoff
 
+## C844: actual normalized terminal word and one angular extraction
+
+The actual small/noEmpty/bottom-fixed complete-terminal word now
+uses each terminal's OWN retained-bottom law scaled by its literal
+associated epsilon factor. The complete ordered product is the
+original factor exactly once, including all empty-edge terminals.
+The actual full normal-C legal-LAST co-singleton literal Q_M 1_P
+consumer is rewritten as the SAME outer-free source times its OWN
+factor and this normalized fixed-tree word at SAME copiedBottom.
+One selected whole-{3} terminal admits literal time/sphere/partner
+angular extraction across any retained prefix. Its flux and STAR/time
+coordinate update read the entire CURRENT tuple after that prefix;
+the normalized rest, original order and complete Q are unchanged.
+[Actual producers and residuals](ACTUAL_NORMALIZED_TERMINAL_ANGULAR_C844.md).
+Production96103 REAPED actual0: build119.673s /
+all10 actual-path strict153.806s,
+8 new sources plus umbrella and complete36910-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+1e4ea54f20a17f6d4ffb7d415182f88124f9dcab; strict-results SHA256
+80b6cbce82dd37f929d556c0676a2b478bf2616d0cfdf2a920dd587a16524c4f.
+Unchanged stable-index final verification and C844 commit/push remain pending.
+C843 is verified and actually pushed at c5d22e8a99acae28d3318bfd7d2949741a0f7bb9; it is not repeated.
+No profile kernel, source matching, alignment, ambient-AE restriction,
+finite mass, probability normalization or measurable-continuation
+premise replaces the actual own laws. Measurability is derived.
+This is ONE selected extraction, not a full multi-extraction or
+mixed-operation induction. Full (9.66), Proposition 8.18, Proposition
+6.2 and Theorem 1 remain open. All other original-statement residuals
+in [the node-closure audit](NODE_CLOSURE_QUEUE.md) remain unchanged.
+
 ## C843: actual retained-bottom complete-terminal execution
 
 The independently defined retained-BOTTOM source now equals the
