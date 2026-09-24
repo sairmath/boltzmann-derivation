@@ -1,5 +1,29 @@
 # Node closure queue and reviewer handoff
 
+## C830: actual top-C native cut readback and retained kernel source
+
+The actual first/top-C counterpart of C828 is now constructed: OWN free
+regular contact aligns copied TOP with actual free BOTTOM. The exact
+weighted restoration map supplies complete actual free/fixed readers;
+the fixed reader equals the literal native TOP decoder with genuine
+reverse-C phases. The SAME complete original Q is integrated against
+the independently defined retainedFixedTopKernel at actual copied data.
+Literal equation-(7.8) Q_M indicator keeps the original whole event,
+signed clocks and full prefactor; the existing epsilon identity yields
+the true free prefactor. No source/anchor/native-state matching premise.
+[Actual producers and residuals](ACTUAL_TOP_C_NATIVE_READBACK_C830.md).
+Production82326 REAPED actual0: build136.84s /
+all13 actual-path strict170.728s,
+11 new sources plus umbrella and complete36542-declaration audit, threads2/sourcejobs2.
+ROOT and independent production receipt QA PASS. Exact production tree
+7871e7346aa5e82584c4f50e1ccc96d30370602e; strict-results SHA256
+349896f6f74503db3ed2558f6801968080b27bc367c124f942098e8ee042f54a.
+Unchanged stable-index final verification and C830 commit/push remain pending.
+C829 is verified and actually pushed at 20ccb402ef04ee9ffb9466364778eff2d9e81ddb; it is not repeated.
+This closes the local actual top-C application of (9.65), not arbitrary
+finite mixed C/O (9.66), executed remainder (9.67)-(9.74), full P8.18,
+P6.2 or Theorem1. Accepted P8.14 scope is unchanged.
+
 ## C829: actual top-C full source and literal angular input
 
 The actual first-C suffix is the SAME free child's full history kernel.
