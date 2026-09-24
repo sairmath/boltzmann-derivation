@@ -1,5 +1,33 @@
 # Statement review and freeze ledger
 
+## C834: actual finite selected-product Gaussian consumer
+
+On the existing actual O FreeSpine Mask, the recursive selected flux
+product now reads back to a distinct Finset of original atoms with
+exact selected cardinality on its own scheduled regular source.
+The finite scalar/full-state observation retains the SAME incoming
+choices and order, complete Q, all clocks and stateful kept kernels.
+A good-set integral argument removes selected density factors without
+division, cancellation, mass-one normalization or unweighted AE transfer.
+The actual real-scale Gaussian consumer reuses the existing SAME B
+and omitted-clock estimates with the original cutoff/energy premises.
+[Actual producers and residuals](ACTUAL_SELECTED_SPINE_GAUSSIAN_C834.md).
+Original production48957 passed (build89.822s/all7strict124.372s); final85536
+failed at the architectural layer check (actual1/32.819s). These receipts
+remain unchanged. C834 r2 relocates ONLY the Gaussian consumer from Molecule
+to Estimates with identical proof bytes; target-corrected gates are pending.
+Target-corrected r2 production25317 REAPED actual0:
+build34.822s / all7 actual-path
+strict121.194s, complete36648-declaration audit.
+ROOT and independent r2 receipt QA PASS; threads2/sourcejobs2.
+Exact corrected production tree 3175cb9ec3aff01dc165c495b564045715729f6b; strict-results
+SHA256 8e5699fac412c6f6fe54c4d1a3f336ae15c7787a8104cd64d56ccf52f43e1dbf.
+Unchanged stable-index r2 full verification and C834 commit/push remain pending.
+C833 is verified and actually pushed at 23a46204ad49a66c7bf680b38a58e3580c60809a; it is not repeated.
+Scope is finite O-spine selection, not arbitrary C/fixed subtrees,
+all-end dyadic absorption, later remainder estimates, full (9.66),
+full P8.18, P6.2 or Theorem 1.
+
 ## C833: actual native/free readback and SAME incoming witnesses
 
 The actual kept normal-three, same-side-two and mixed-two native
