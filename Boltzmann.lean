@@ -85,6 +85,8 @@ import Boltzmann.Estimates.ActualCSectorTrace
 import Boltzmann.Estimates.ActualCSerialPositionPairBound
 import Boltzmann.Estimates.ActualCappedAngularSupremum
 import Boltzmann.Estimates.ActualCappedSectorConsumer
+import Boltzmann.Estimates.ActualCappedSourceSectorIdentity
+import Boltzmann.Estimates.ActualCappedSourceSectorSum
 import Boltzmann.Estimates.ActualCharacteristicL1Continuity
 import Boltzmann.Estimates.ActualClockSectorGain
 import Boltzmann.Estimates.ActualClusterEnergyFrontier
@@ -94,6 +96,7 @@ import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
 import Boltzmann.Estimates.ActualCompositeSupportedAmbientNormGain
 import Boltzmann.Estimates.ActualCompositeWeakEventGain
 import Boltzmann.Estimates.ActualConnectedBlockSize
+import Boltzmann.Estimates.ActualCoveredSpatialSource
 import Boltzmann.Estimates.ActualCrossLayerBondCount
 import Boltzmann.Estimates.ActualCrossLayerGaussianAbsorption
 import Boltzmann.Estimates.ActualCrossVelocityLogGain
@@ -227,6 +230,7 @@ import Boltzmann.Estimates.ActualMultilayerGaussianClock
 import Boltzmann.Estimates.ActualMultilayerLocalCapPrefactor
 import Boltzmann.Estimates.ActualNormalOBoxTrace
 import Boltzmann.Estimates.ActualNormalOExternalClockBox
+import Boltzmann.Estimates.ActualNormalORetainedClockBox
 import Boltzmann.Estimates.ActualNormalOSectorTrace
 import Boltzmann.Estimates.ActualNormalPositionLogGain
 import Boltzmann.Estimates.ActualNormalPositionTubeBound
@@ -349,6 +353,8 @@ import Boltzmann.Estimates.ActualSplitDeletionEnergy
 import Boltzmann.Estimates.ActualSupportLogPowers
 import Boltzmann.Estimates.ActualTerminalSpatialBox
 import Boltzmann.Estimates.ActualThirtyThreeAComponentSharpGain
+import Boltzmann.Estimates.ActualTwoClockBoxGain
+import Boltzmann.Estimates.ActualTwoClockSectorGain
 import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
 import Boltzmann.Estimates.ActualTwoFixedSharpOwnNorm
 import Boltzmann.Estimates.ActualUniformSpatialSectors

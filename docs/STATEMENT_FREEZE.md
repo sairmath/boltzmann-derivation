@@ -1,5 +1,33 @@
 # Statement review and freeze ledger
 
+## C863: actual capped source and retained double-clock gains
+
+The literal original capped-sector graph test is identified pointwise
+with the SAME C855 test. The actual canonical real-scale clock/Y factory
+and C862 spatial/dyadic bound make its sector-source sum finite with one
+choice family fixed BEFORE all sectors. The SAME capped source splits
+exactly into the sector-union part and its retained uncovered tail;
+only the covered part is bounded by the sector sum.
+The first genuine normal-O step retains the second original clock
+window; two nested kept O steps consume their windows in order with
+two exact native coefficients and each child epsilon factor once.
+The direct C855 input consumer uses one bottom coefficient and an
+internally constructed finite tail BEFORE alpha and later parameters.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_SOURCE_DOUBLE_CLOCK_C863.md).
+C863 production completed: build 117.02s; six actual
+sources, umbrella and complete public-only audit all strict exit0 in
+184.656s. Strict-results SHA256 b3a539b0e2edcfbc5a24f2873aa45a9c2435e4a978566dcd5f3f4fbe68d7b912.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C863 commit/push remain pending in this frozen record.
+C862 is COMPLETE and ACTUALLY PUSHED at 0d45568dd785469712b31e56b84bae6656a8e055; unchanged full verify
+exited 0 in 141.351s. Its spatial/dyadic and local clock
+results remain intact, as do earlier uniform-word and Chapter8 results.
+Real structural and unselected terminal-shape hypotheses, earlier P6.1,
+initial links, signed clocks, empty carriers and inverse epsilon powers
+remain. No global lattice-ball cover, small uncovered/high-velocity tail,
+physical good-word producer, sharp whole-word gain, cap removal or
+P6.2/Theorem1 is claimed. Frozen Explanation delivery is not integrated.
+
 ## C862: actual spatial/dyadic remainder and retained clock gains
 
 A finite actual boxed-word bound is now chosen BEFORE every current
