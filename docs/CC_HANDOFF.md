@@ -1,5 +1,34 @@
 # CC handoff: Boltzmann formalization
 
+## C850: actual mixed selected parameter graph
+
+On the EXISTING mixed co-singleton FREE-spine/FIXED-leaf Selection,
+with a full well-formed root and d > 0, epsilon > 0 for source laws,
+the actual selected clock/partner/C-normal reader is jointly observed
+with the physical selected-flux product and complete original state.
+The SAME choices and O orientations precede all analytic data.
+TOP C uses the negative outgoing contact normal; BOTTOM C uses the
+positive incoming normal, recovering the SAME supplied angular vector.
+The genuine seven-case source law retains every current native kernel,
+all clocks, the original order and the leaf/kept epsilon factors.
+Original regular contact and parameter equality are inserted on the
+OWN source before weighted insertion and unweighted-word monotonicity.
+The resulting majorant retains the measurable graph explicitly.
+[Actual producers and residuals](ACTUAL_MIXED_PARAMETER_GRAPH_C850.md).
+Completed production receipts: build 115.409s / all 6 actual-path strict 160.409s.
+4 sources plus umbrella and the complete public-only axiom audit passed with standard axioms only.
+Production tree 76ce57d99d8222b95009764814cda7adae9b1c60; strict-results SHA256 e86164fedaa8c390f720ca009ecb3586a45b53aa30d0a3a8c4eccfcec92a89a7.
+Independent production receipt QA precedes recording this evidence. Unchanged full verification and C850 commit/push remain pending.
+C849 was verified and actually pushed at f4c2c145772c1e2bdf17fbe4b9780e184a92f199; it is not repeated.
+No source/matching identity, graph-support premise, density cancellation
+or source-AE transfer to an enlarged measure is assumed. Arbitrary
+original schedules/presentations and complete measurable Q remain.
+Terminal-factory F/SAME-omega alignment and application of the existing
+measurable Y and its proved volume bound, actual cutoff production,
+classifications, chronological paper R, arbitrary-tree coverage,
+full (9.66)/(9.74), P8.18, P6.2 and Theorem 1 remain open.
+All other original-statement residuals in NODE_CLOSURE_QUEUE remain.
+
 ## C849: actual mixed Gaussian and normals-first retained bounds
 
 On the EXISTING mixed co-singleton FREE-spine/FIXED-leaf Selection,
