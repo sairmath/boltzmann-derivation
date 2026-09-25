@@ -1,5 +1,33 @@
 # Node closure queue and reviewer handoff
 
+## C873: actual finite SELECT and SAME-state UD representation transport
+
+Frozen26 realizes the restricted-quotient initial family and finite
+cardinal-descent SELECT trace, including empty seeds. Frozen27 places
+the SAME original O/serial witnesses in the selected lower component
+union and produces the actual SELECT result on ONE Stage1 V/Q.
+The actual surviving UD source supplies the target Reduction2 format,
+preserving carriers, full-component and selected-connection counts.
+[Exact sources, original premises, consumers and evidence](ACTUAL_SELECT_UD_SOURCE_C873.md).
+Physical Option1 source predicates, post-cut properness and marked
+segment charge, subsequent stages and complete branch coverage remain
+internal. Chapter12 is ACTIVE, NOT CLOSED; necessary Chapter13 work
+stays on its critical path. Chapters14 and15 remain queued.
+No full P13.11/P12.18/P9.7/P6.2/T1 or actual Residual producer is claimed.
+C873 production completed: combined ROOT build 82.99s;
+four exact worker source strict checks reused after frozen source/environment/
+dependency validation. Three actual sources, umbrella and complete public-only
+audit (five current checks) strict exit0 in 97.544s.
+ROOT strict-results SHA256 25788684fe86096785c7016623ff42f7dcbcceba238c79014f88f161e8890da1.
+Independent receipt QA passed. Frozen26 has 24 validated rows with 21
+complete parent25 project rows reused. Frozen27 has 301 validated rows with
+298 complete old project rows reused: 294 from24, two from25, two from26.
+These distinct worker receipts are not new ROOT wider-closure checks.
+Unchanged full verification and C873 commit/push remain pending in this record.
+C872 is COMPLETE and ACTUALLY PUSHED at 9c7323f66dd76e347ac4d0a13c79ed330df21ca4. All 296 existing
+dependencies remain unchanged. Only this exact five-source cohort
+enters the integration; no delivery28 or C2568 is included.
+
 ## C872: actual weak seeds, one SELECT merge and the large residual application
 
 The SAME Stage1 V/Q retains actual weak Y and source statistics. A
