@@ -1,5 +1,30 @@
 # Paper-to-Lean crosswalk
 
+## C867: original initial-link weight and actual native component integrals
+
+The SAME literal input's Gaussian localization now retains its original
+admissible initial-link weight inside the actual native sector/capped trace.
+Only the finite localization coefficient is extracted using earlier P6.1.
+Any supplied original link majorizes that actual product by its near-closed
+contribution, including both allowed equality-boundary values.
+Independently, the actual normalized regular source is proved to map to
+the product of ALL canonical complete-component sources, each with its
+own original epsilon factor. The literal native leaf trace consumes this
+identity for measurable component-product tests, including infinite values.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_INITIAL_LINK_COMPONENT_INTEGRALS_C867.md).
+C867 production completed: build 98.464s; five actual
+sources, umbrella and complete public-only audit all strict exit0 in
+155.473s. Strict-results SHA256 ba369f75b9b882bdc9b67b6ef69d9a90d355aad0951d096475770725d8a394f5.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C867 commit/push remain pending in this frozen record.
+C866 is COMPLETE and ACTUALLY PUSHED at fc18bf72ef53b03b9b6bbce39d6ea112bf862114; unchanged full
+verification exited0/145.235s. Its actual whole-word clock product and
+original associated-source consumer are reused without modification.
+This does not factor an arbitrary original event/link test or identify
+physical goodCount. Actual chosen-link endpoint/earlier-component matching,
+sharp44/terminal domination, uniform support and uncapped/uncovered tails
+remain before full (9.77)--(9.79), P6.2 or Theorem1 closure.
+
 ## C866: actual whole-word clock product and original source application
 
 The existing seven-constructor Selection now has a proved whole-word
