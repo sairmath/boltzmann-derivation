@@ -1,5 +1,33 @@
 # Progress log
 
+## C874: actual SELECT properness and same-execution full-upper bound
+
+Frozen28 derives exact boundary degree loss and all remaining lower
+degrees from the SAME terminal SELECT. Frozen29 supplies its current
+short-path separation and actual properness, preserving the SAME V/Q.
+Original selected lines produce Y attachments; the SAME Option1 run
+preserves them, and full-component injection gives the original
+10*cFive inverse*rhoThird bound on its actual UD molecule.
+[Exact sources, original premises, consumers and evidence](ACTUAL_SELECT_PROPER_FULL_UP_C874.md).
+Source geometry, original fullness, forest/unique-attachment and P12.13
+inputs remain explicit; no attachment/survival/global-no-splitting
+premise is supplied to the final full-upper consumer.
+Chapter12 is ACTIVE, NOT CLOSED. Necessary Chapter13 work stays on
+its critical path; Chapters14 and15 remain queued.
+C874 production completed: combined ROOT build 137.053s;
+four exact worker source strict checks reused after frozen source/environment/
+dependency validation. Five actual sources, umbrella and complete public-only
+audit (seven current checks) strict exit0 in 157.281s.
+ROOT strict-results SHA256 de187c0efc1529ec8f3608ce99ed888def6147295672cc767559b34a549e0781.
+Independent receipt QA passed. Frozen28 has 303 validated rows with 300
+complete immediate-parent27 project rows reused. Frozen29 has 305 validated
+rows with 302 complete immediate-parent28 project rows reused.
+These worker receipts are not new ROOT wider-closure checks.
+Unchanged full verification and C874 commit/push remain pending in this record.
+C873 is COMPLETE and ACTUALLY PUSHED at 598fcfe2f6c539b35e7fdeb556c21326a93e152a. All 309 existing
+dependencies remain unchanged. Only this exact eight-source cohort
+enters integration; no delivery30 or C2573 is included.
+
 ## C873: actual finite SELECT and SAME-state UD representation transport
 
 Frozen26 realizes the restricted-quotient initial family and finite
