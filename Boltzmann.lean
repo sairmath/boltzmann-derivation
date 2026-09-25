@@ -76,6 +76,7 @@ import Boltzmann.Estimates.ActualBottomPositionLogGain
 import Boltzmann.Estimates.ActualBottomPositionTubeBound
 import Boltzmann.Estimates.ActualBottomSectorTrace
 import Boltzmann.Estimates.ActualBoundedTestDuhamel
+import Boltzmann.Estimates.ActualCBoxTrace
 import Boltzmann.Estimates.ActualCCrossPositionPairBound
 import Boltzmann.Estimates.ActualCPositionPairLogGain
 import Boltzmann.Estimates.ActualCSectorTrace
@@ -167,6 +168,7 @@ import Boltzmann.Estimates.ActualFourComponentCompositeSharpGain
 import Boltzmann.Estimates.ActualFourComponentSharpLogBound
 import Boltzmann.Estimates.ActualFourComponentWeightedOwnNormGains
 import Boltzmann.Estimates.ActualFreeOriginalPositionTube
+import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
 import Boltzmann.Estimates.ActualFullCCrossVelocityLogGain
 import Boltzmann.Estimates.ActualFullCSerialVelocityLogGain
 import Boltzmann.Estimates.ActualFullCompositeSharpAmbientNormGain
@@ -218,9 +220,11 @@ import Boltzmann.Estimates.ActualMultilayerBoundaryGaussian
 import Boltzmann.Estimates.ActualMultilayerFeedbackPrefactor
 import Boltzmann.Estimates.ActualMultilayerGaussianClock
 import Boltzmann.Estimates.ActualMultilayerLocalCapPrefactor
+import Boltzmann.Estimates.ActualNormalOBoxTrace
 import Boltzmann.Estimates.ActualNormalOSectorTrace
 import Boltzmann.Estimates.ActualNormalPositionLogGain
 import Boltzmann.Estimates.ActualNormalPositionTubeBound
+import Boltzmann.Estimates.ActualNormalWordBoxFiniteness
 import Boltzmann.Estimates.ActualOCompositeFiberParameterNormGain
 import Boltzmann.Estimates.ActualOCompositeSharpAmbientNormGain
 import Boltzmann.Estimates.ActualOCompositeSupportedAmbientNormGain
@@ -298,6 +302,8 @@ import Boltzmann.Estimates.ActualRootedProposition98
 import Boltzmann.Estimates.ActualSameSideComponentJointNorm
 import Boltzmann.Estimates.ActualSecondCrossVelocityLogGain
 import Boltzmann.Estimates.ActualSecondSerialVelocityLogGain
+import Boltzmann.Estimates.ActualSelectedCBoxTrace
+import Boltzmann.Estimates.ActualSelectedOBoxTrace
 import Boltzmann.Estimates.ActualSelectedSourceContraction
 import Boltzmann.Estimates.ActualSelectedSourceEnergy
 import Boltzmann.Estimates.ActualSelectedSpineAllEndGaussian
@@ -333,6 +339,7 @@ import Boltzmann.Estimates.ActualSourceGaussianPrefactor
 import Boltzmann.Estimates.ActualSourceSelectedFluxGaussian
 import Boltzmann.Estimates.ActualSplitDeletionEnergy
 import Boltzmann.Estimates.ActualSupportLogPowers
+import Boltzmann.Estimates.ActualTerminalSpatialBox
 import Boltzmann.Estimates.ActualThirtyThreeAComponentSharpGain
 import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
 import Boltzmann.Estimates.ActualTwoFixedSharpOwnNorm
@@ -3244,6 +3251,7 @@ import Boltzmann.Molecule.ActualSelectedCutPortFiber
 import Boltzmann.Molecule.ActualSelectedEnergyLedger
 import Boltzmann.Molecule.ActualSelectedFreeSpineAngular
 import Boltzmann.Molecule.ActualSelectedInputRoute
+import Boltzmann.Molecule.ActualSelectedOReadback
 import Boltzmann.Molecule.ActualSelectedOriginalPartnerSlot
 import Boltzmann.Molecule.ActualSelectedParameterCoordinates
 import Boltzmann.Molecule.ActualSelectedSingletonSlots

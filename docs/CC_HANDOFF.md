@@ -1,5 +1,31 @@
 # CC handoff: Boltzmann formalization
 
+## C860: finite actual normal C/O words in transported boxes
+
+The original spatial support from C859 now feeds the SAME existing
+normalized unweighted trace through any explicitly normal-only word:
+kept and selected C/O steps retain the next graph, composed current
+center/radius fields, complete signed clocks and all-edge cap. Kept
+steps use the exact finite native scalar and one child epsilon factor;
+selected steps use actual restored-original readback and coefficient
+one for the state-only unit test at FIXED theta. The unrestricted full
+leaf has an actual finite bottom-box bound, retaining empty edges and
+its literal epsilon factor, including possible inverse powers.
+C855/C859's SAME capped compensated literal input consumes this finite
+word result; original boxes and its coefficient are derived internally.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_NORMAL_WORD_FINITENESS_C860.md).
+C860 production completed: build 116.986s; eight actual
+sources, umbrella and complete public-only audit all strict exit0 in
+218.493s. Strict-results SHA256 1f43516e7956940885ce343ca5b9bcbbd2143cb085d36017967009baa26aad34.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C860 commit/push remain pending in this frozen record.
+C859 is COMPLETE and ACTUALLY PUSHED at c9042435022899d51dabeede78c79427f34c0aeb; unchanged full verify
+exited0 in146.896s. Earlier accepted Chapter8 closure is preserved.
+NormalOnly is a syntactic constructor restriction, not a physical
+producer. Special two-end O steps, integrated selected angles, sharp
+epsilon/log gains, uncapped coverage/tails, full(9.77), P6.2 and
+Theorem1 remain separate. Finite mass is not unit terminal normalization.
+
 ## C859: original spatial support in actual kept C/O consumers
 
 Paper87 support(3) and the one-sector step of (9.66)--(9.77): actual
