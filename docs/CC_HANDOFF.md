@@ -1,5 +1,30 @@
 # CC handoff: Boltzmann formalization
 
+## C865: retained clock families and actual elementary leaf costs
+
+Actual normal O and FIRST/LAST C steps retain EVERY future-clock window
+between actual surviving free atoms on the SAME next graph/box/clocks/cap.
+Their exact native coefficients have a finite-product epsilon/log bound
+with a dimension-only threshold before every real exponent and family.
+The first actual O remainder has its original three-shape/fixed port and
+satisfies existing Definition9.4 in the literal clock-window subcase.
+Actual complete four/empty component leaves now consume their own source
+normalization: one inverse epsilon cost per classified component, with
+explicit sphere/time/phase volumes and literal empty near/far weights.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_CLOCK_FAMILY_LEAF_GAIN_C865.md).
+C865 production completed: build 99.516s; seven actual
+sources, umbrella and complete public-only audit all strict exit0 in
+198.333s. Strict-results SHA256 09d18e60d52da7021cf38836d2960c0a5d0c84fa68d7e71af2631b448c9f74d5.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C865 commit/push remain pending in this frozen record.
+C864 is COMPLETE and ACTUALLY PUSHED at a68a85fe84f275521c8d8a86c0cb9eb64ef4ce35; unchanged full
+verification exited0/148.648s. Its original two-clock source-sector
+consumer and literal cut-prefix results are reused without modification.
+These are genuine local consumers, not a supplied finite-tail interface.
+Full mixed-word induction, physical good-count/initial-link matching,
+other elementary branches and uniform sharp (9.77)--(9.79) remain;
+spatial/uncovered/cap tails, P6.2 and Theorem1 are not closed here.
+
 ## C864: two-clock gain in the actual original source
 
 The two literal original-clock windows now yield their exact native

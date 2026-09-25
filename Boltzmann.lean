@@ -88,6 +88,7 @@ import Boltzmann.Estimates.ActualCappedSectorConsumer
 import Boltzmann.Estimates.ActualCappedSourceSectorIdentity
 import Boltzmann.Estimates.ActualCappedSourceSectorSum
 import Boltzmann.Estimates.ActualCharacteristicL1Continuity
+import Boltzmann.Estimates.ActualClockCoefficientProduct
 import Boltzmann.Estimates.ActualClockSectorGain
 import Boltzmann.Estimates.ActualClusterEnergyFrontier
 import Boltzmann.Estimates.ActualClusterFeedbackEnergySum
@@ -111,6 +112,7 @@ import Boltzmann.Estimates.ActualDyadicAngularVolume
 import Boltzmann.Estimates.ActualDyadicAngularVolumeApplication
 import Boltzmann.Estimates.ActualEmptyComponentOwnNormBound
 import Boltzmann.Estimates.ActualEmptyComponentWeightedOwnNormGain
+import Boltzmann.Estimates.ActualEmptyLeafNativeBound
 import Boltzmann.Estimates.ActualEmptyOriginalSupportLogBound
 import Boltzmann.Estimates.ActualEmptyWeightedAmbientNormGain
 import Boltzmann.Estimates.ActualEmptyWeightedLogGain
@@ -174,6 +176,7 @@ import Boltzmann.Estimates.ActualFortyFourTwoTopStrongCloseGain
 import Boltzmann.Estimates.ActualFourComponentCompositeSharpGain
 import Boltzmann.Estimates.ActualFourComponentSharpLogBound
 import Boltzmann.Estimates.ActualFourComponentWeightedOwnNormGains
+import Boltzmann.Estimates.ActualFourLeafNativeBound
 import Boltzmann.Estimates.ActualFreeOriginalPositionTube
 import Boltzmann.Estimates.ActualFreeSpatialBoxDescent
 import Boltzmann.Estimates.ActualFullCCrossVelocityLogGain
@@ -304,6 +307,8 @@ import Boltzmann.Estimates.ActualRealScaleLocalCap
 import Boltzmann.Estimates.ActualRegularDescendantVelocityProduct
 import Boltzmann.Estimates.ActualRegularSelectedFluxGaussian
 import Boltzmann.Estimates.ActualRemainingVelocityLogGain
+import Boltzmann.Estimates.ActualRetainedCClockFamily
+import Boltzmann.Estimates.ActualRetainedClockFamily
 import Boltzmann.Estimates.ActualReverseBranchEnergy
 import Boltzmann.Estimates.ActualRhoGammaGaussianClock
 import Boltzmann.Estimates.ActualRhoGammaLocalCapClock
@@ -2950,6 +2955,7 @@ import Boltzmann.Molecule.ActualFinitePrefixSuccessor
 import Boltzmann.Molecule.ActualFirstBackwardPair
 import Boltzmann.Molecule.ActualFirstCExternalClockGain
 import Boltzmann.Molecule.ActualFirstCUnitKernel
+import Boltzmann.Molecule.ActualFirstOTimeGood
 import Boltzmann.Molecule.ActualFixedChildJointPairing
 import Boltzmann.Molecule.ActualFixedChildJointSource
 import Boltzmann.Molecule.ActualFixedChildKernelRootTransport
@@ -3154,6 +3160,7 @@ import Boltzmann.Molecule.ActualNormalCStepAngular
 import Boltzmann.Molecule.ActualNormalCWeightedSupport
 import Boltzmann.Molecule.ActualNormalOExternalClock
 import Boltzmann.Molecule.ActualNormalOJointStep
+import Boltzmann.Molecule.ActualNormalOThreeCount
 import Boltzmann.Molecule.ActualNormalOUnitKernel
 import Boltzmann.Molecule.ActualNormalPrefixNativeConsumer
 import Boltzmann.Molecule.ActualNormalThreeAngularChart
