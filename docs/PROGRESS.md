@@ -1,5 +1,34 @@
 # Progress log
 
+## C846: actual selected terminal sets and literal angular source
+
+On an EXISTING full-root mixed co-singleton FREE-spine/FIXED-leaf
+geometry, marking an actual whole-three terminal set gives exactly
+that set and its cardinality, without a supplied matching certificate.
+The complete whole-three filter is also constructed internally.
+Genuine original and literal equation-(7.8) Q_M 1_P source identities
+preserve SAME O incoming witnesses before analytic data, CURRENT kept
+C/O native operators, real times and the original epsilon factor once.
+The independent selected angles are measurably reindexed into the
+finite Pi of the SAME unnormalized angular measures, including the
+empty-selection Dirac case, without moving any kept operator.
+The actual small normal-C fixed branch also supplies its unique
+whole-three terminal owner in any existing fixed cut tree, removing
+the caller's chosen-terminal/terminal-shape inputs.
+[Actual producers and residuals](ACTUAL_SELECTED_TERMINAL_SET_C846.md).
+Completed production receipts: build 95.413s / all 8 actual-path strict 178.087s.
+6 sources plus umbrella and the complete public-only axiom audit passed with standard axioms only.
+Production tree 77fa4e3606282c698b1f6bc395cdbd735fe1205c; strict-results SHA256 db7e7169bb11db77ab6a4c711498d196288373a6f61554c0fc0025d79b5d46e5.
+Independent production receipt QA precedes recording this evidence. Unchanged full verification and C846 commit/push remain pending.
+C845 was verified and actually pushed at 9ab097d97a40df3a720d6fa2cbfbc77100e8228a; it is not repeated.
+No source identity, finite-mass law, ambient-AE fiber restriction or
+continuation-measurability premise replaces an actual producer.
+This does NOT construct a mixed Selection for an arbitrary tree,
+identify physical coordinate chronology or the paper remainder R,
+prove product-flux/support-volume/native-gain assembly, full (9.66),
+Proposition 8.18, Proposition 6.2 or Theorem 1.
+All other original-statement residuals in NODE_CLOSURE_QUEUE remain.
+
 ## C845: actual mixed selected source with retained current-state kernels
 
 The bounded actual co-singleton FREE-spine selection keeps fixed
