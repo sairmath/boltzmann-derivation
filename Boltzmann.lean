@@ -3637,7 +3637,9 @@ import Boltzmann.Molecule.Cutting.Prop1215Options
 import Boltzmann.Molecule.Cutting.Prop1215ThreeB
 import Boltzmann.Molecule.Cutting.Prop1215ThreeC
 import Boltzmann.Molecule.Cutting.Prop1217
+import Boltzmann.Molecule.Cutting.Prop1217ActualResidualReductionOne
 import Boltzmann.Molecule.Cutting.Prop1217Proof
+import Boltzmann.Molecule.Cutting.Prop1218ActualLargeResidual
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
@@ -3649,6 +3651,10 @@ import Boltzmann.Molecule.Cutting.Prop1218StageOneRetention
 import Boltzmann.Molecule.Cutting.Prop1218StageOneRun
 import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
 import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectMerge
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectPath
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeedSource
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeeds
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoAmbientSeedCount
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryCharge
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoBoundaryGraph

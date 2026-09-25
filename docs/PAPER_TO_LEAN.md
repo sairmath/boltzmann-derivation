@@ -1,5 +1,33 @@
 # Paper-to-Lean crosswalk
 
+## C872: actual weak seeds, one SELECT merge and the large residual application
+
+The SAME Stage1 V/Q retains actual weak Y and source statistics. A
+globally shortest current-state SELECT merge preserves its actual family
+and union, decreases its size by one and adds at most three atoms.
+The existing large-branch producer is now consumed on the SAME actual
+Option1 residual, constructing its P12.18 Conclusion and every Reduction1
+condition with (12.11) on ONE complete original-molecule tally.
+[Exact sources, original premises, consumers and evidence](ACTUAL_SEEDS_SELECT_RESIDUAL_C872.md).
+Full SELECT, P13.11 post-cut geometry and segment charge, later stages,
+source/constant/branch coverage and physical exceptions remain internal.
+Chapter12 is ACTIVE, NOT CLOSED; necessary Chapter13 dependencies stay
+on its critical path. Chapters14 and15 remain queued. No P9.7/P6.2/T1
+closure or unrestricted universal hobl is claimed.
+C872 production completed: combined ROOT build 78.188s;
+four exact worker source strict checks reused after frozen source/environment/
+dependency validation. Four actual sources, umbrella and complete public-only
+audit (six current checks) strict exit0 in 132.235s.
+ROOT strict-results SHA256 77b52ccbfb546908a140255ba68c5540293d6a98411ae5feced0945284e94652.
+Independent receipt QA passed. Frozen24 has 295 validated rows with 292
+complete project rows reused from frozen23; frozen25 has 22 validated rows
+with 19 complete old project rows reused from frozen24. These distinct worker
+receipts are not new ROOT checks or a rerun of their wider closures.
+Unchanged full verification and C872 commit/push remain pending in this record.
+C871 is COMPLETE and ACTUALLY PUSHED at 6201bb7ecfc6823f4629f75a58598a888bb29a16. All 293 existing
+imported dependencies remain unchanged; four frozen worker sources and
+two theorem-preserving ROOT source promotions form this exact cohort.
+
 ## C871: actual original large-branch finishing consumer
 
 The SAME source R/V and original large-carrier Q now extend to an actual
