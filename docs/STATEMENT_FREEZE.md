@@ -1,5 +1,32 @@
 # Statement review and freeze ledger
 
+## C858: actual kept clock/cap descent and normal-O time gain
+
+Paper9.1--9.2, Definition9.4(3a)/(9.46), and the local step in (9.77):
+the SAME witness-chosen normal-O native kernel now has both its unit
+layer-width bound and its actual two-original-clock width2epsilon^upsilon
+bound, at EVERY current free state. Actual original STAR recovery and
+OWN kernel readback derive all velocity/fixed-copy support. The genuine
+top law, signed times and one child epsilon factor are unchanged.
+Complete original strict clocks and all-edge speed caps descend
+pointwise to the actual free output, including new ancestral bonds
+and empty edges. The actual collisionKeep/normalKeep consumers use this
+descent to prove zero outside the inherited event and retain the SAME
+next trace, choices, angles and normalization with its clock/cap unit.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_KEPT_CLOCK_SUPPORT_C858.md).
+C858 production completed: build 98.348s; five actual
+sources, umbrella and complete public-only audit all strict exit0 in
+166.626s. Strict-results SHA256 84782d43b907178912760e287d0548226bbbe3111d44d03ea7ef830ca8e08153.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C858 commit/push remain pending in this frozen record.
+C857 is COMPLETE and ACTUALLY PUSHED at 0bc42aa5f1237d03c331b7a8d7de8019cbe77a43; unchanged full verify
+exited0 in169.611s. Its accepted Chapter8 joint-operation closure is
+retained. Historical same-Q/operation gaps are not reopened here.
+Only the extracted local scalar is finite. The remaining clock/cap
+trace can be infinite spatially: original-sector position support,
+graph/event retention, terminal classification and whole-word finite
+estimates remain internal. No (9.77)/P6.2/Theorem1 closure is claimed.
+
 ## C857: Chapter 8 actual same-original-Q operation chain
 
 Chapter 8 is closed in the accepted strict incoming regular-source and
