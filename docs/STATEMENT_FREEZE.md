@@ -1,5 +1,33 @@
 # Statement review and freeze ledger
 
+## C854: actual earlier-layer localization inputs
+
+Paper Section9.2, printed86–87: the SAME approximation's Bol2beta/5
+bound is derived from actual prior P6.1 and the SAME standing solution
+bound. Literal original-bottom start-layer/time alignment is proved;
+only strictly earlier P6.1 layers are used. The actual lattice-product
+coefficients sum exactly to the product of those original Bol norms,
+bounded by (ofReal B+1)^originalLineCount, including empty carriers.
+Original full real-scale regular-F counting gives bottom-energy control
+from bottom radius |logepsilon|^q, with q and Cv=sizeExponent+2q fixed
+BEFORE the analytic B factory. The SAME literal original source is
+exactly the capped part PLUS complementary tail, retaining original
+epsilon, signed time domain, event, labels and every bottom end.
+Its capped part produces C853's actual bottom-energy support premise.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_BOTTOM_LOCALIZATION_INPUTS_C854.md).
+C854 production completed: build 67.574s; four actual
+sources, umbrella and complete public-only audit all strict exit0 in
+154.628s. Strict-results SHA256 f539818fd4773e94393ad5bd76225a9e8e5063e5a8269d03b987f0d23a602966.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C854 commit/push remain pending in this frozen record.
+C853 is COMPLETE and ACTUALLY PUSHED at 8e245d69c43bf2f4b39c581cd79e8c0b630673ae; unchanged full verify
+exited0 in159.125s. Historical pending entries below are superseded.
+Original implementation unit cells are unchanged: spatial coverage,
+actual Q_alpha domination and quantitative original-source tail control
+remain internal, as do P9.7 classification and general legal coverage.
+No dimension shrink, arbitrary cover premise, tail deletion, full
+P8.18/P6.2 or Theorem1 closure is asserted.
+
 ## C853: actual bottom-localized clock-volume consumer
 
 Paper Section9.2, printed87 property(3): every ORIGINAL edge energy is

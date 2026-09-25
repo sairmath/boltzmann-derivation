@@ -65,8 +65,12 @@ import Boltzmann.Estimates.ActualAllEndGaussianAngular
 import Boltzmann.Estimates.ActualAncestorEnergyOnlyPrefactor
 import Boltzmann.Estimates.ActualAncestorGaussianProduct
 import Boltzmann.Estimates.ActualAncestorSubquadraticProduct
+import Boltzmann.Estimates.ActualApproximationBolBound
 import Boltzmann.Estimates.ActualBlockClockPrefactor
+import Boltzmann.Estimates.ActualBottomCapPartition
+import Boltzmann.Estimates.ActualBottomLocalizationWeights
 import Boltzmann.Estimates.ActualBottomLocalizedClockVolume
+import Boltzmann.Estimates.ActualBottomLogEnergy
 import Boltzmann.Estimates.ActualBottomPositionLogGain
 import Boltzmann.Estimates.ActualBottomPositionTubeBound
 import Boltzmann.Estimates.ActualBoundedTestDuhamel
