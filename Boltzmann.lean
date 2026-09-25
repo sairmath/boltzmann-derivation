@@ -121,6 +121,7 @@ import Boltzmann.Estimates.ActualEmptyComponentWeightedOwnNormGain
 import Boltzmann.Estimates.ActualEmptyLeafNativeBound
 import Boltzmann.Estimates.ActualEmptyLinkTerminal
 import Boltzmann.Estimates.ActualEmptyNativeBoxWeight
+import Boltzmann.Estimates.ActualEmptyNativeLogGain
 import Boltzmann.Estimates.ActualEmptyOriginalSupportLogBound
 import Boltzmann.Estimates.ActualEmptyWeightedAmbientNormGain
 import Boltzmann.Estimates.ActualEmptyWeightedLogGain
@@ -384,6 +385,8 @@ import Boltzmann.Estimates.ActualTwoClockSourceGain
 import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
 import Boltzmann.Estimates.ActualTwoFixedSharpOwnNorm
 import Boltzmann.Estimates.ActualUniformSpatialSectors
+import Boltzmann.Estimates.ActualUnspentEmptyLogFiber
+import Boltzmann.Estimates.ActualUnspentInitialLinks
 import Boltzmann.Estimates.ActualVelocityBoxCover
 import Boltzmann.Estimates.ActualVelocityCoordinateBudget
 import Boltzmann.Estimates.ActualVelocityImageVolume

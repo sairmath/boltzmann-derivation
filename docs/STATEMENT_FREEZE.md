@@ -1,5 +1,26 @@
 # Statement review and freeze ledger
 
+## C869: actual empty logarithmic gain with unspent original links
+
+The SAME original link product is retained through one actual empty
+terminal integration. A chosen incident factor is spent once; every other
+incident factor is dropped at most one, and all nonincident factors stay
+unchanged at the SAME joint tuple. The native P9.2 logarithmic estimate
+then supplies epsilon^upsilon with exactly one own normalization, while
+preserving the original event's literal reassembly preimage.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_UNSPENT_EMPTY_LOG_GAIN_C869.md).
+C869 production completed: build 57.235s; three actual
+sources, umbrella and complete public-only audit all strict exit0 in
+69.861s. Strict-results SHA256 7d5bd0e3159fff99d7ffd07ee28393938fa60879fc737368322447b3c966a683.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C869 commit/push remain pending in this frozen record.
+C868 is COMPLETE and ACTUALLY PUSHED at 5e2ce08261a6c785aafa90917a7178d4ff74a743; unchanged full
+verification exited0/170.602s. Its actual endpoint geometry and source
+charts are reused. The log gain reuses the proved public P9.2 producer.
+Actual log-radius bounds, earlier-order/physical good-count allocation,
+whole joint iteration, other elementary gains and uniform tails remain
+internal. No full (9.77)--(9.79), P6.2 or Theorem1 closure is claimed.
+
 ## C868: actual original empty-link native integration
 
 The original forest supplies distinct literal link endpoints. If the chosen
