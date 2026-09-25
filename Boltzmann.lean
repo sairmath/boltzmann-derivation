@@ -355,6 +355,7 @@ import Boltzmann.Estimates.ActualTerminalSpatialBox
 import Boltzmann.Estimates.ActualThirtyThreeAComponentSharpGain
 import Boltzmann.Estimates.ActualTwoClockBoxGain
 import Boltzmann.Estimates.ActualTwoClockSectorGain
+import Boltzmann.Estimates.ActualTwoClockSourceGain
 import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
 import Boltzmann.Estimates.ActualTwoFixedSharpOwnNorm
 import Boltzmann.Estimates.ActualUniformSpatialSectors
@@ -2926,6 +2927,7 @@ import Boltzmann.Molecule.ActualDeletionContactReconstruction
 import Boltzmann.Molecule.ActualDeletionPrefixCutConsumer
 import Boltzmann.Molecule.ActualDeletionSplitTerminalConsumer
 import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
+import Boltzmann.Molecule.ActualEarlierOTopPort
 import Boltzmann.Molecule.ActualElementaryEdgeCap
 import Boltzmann.Molecule.ActualElementaryFixedSideExhaustion
 import Boltzmann.Molecule.ActualEmptyBottomBoundary
@@ -3399,6 +3401,7 @@ import Boltzmann.Molecule.ActualTwoLineCollisionForwardNullImage
 import Boltzmann.Molecule.ActualTwoLineCollisionRestrictedVolume
 import Boltzmann.Molecule.ActualTwoNormalThreeAngular
 import Boltzmann.Molecule.ActualTwoNormalThreeNativeTree
+import Boltzmann.Molecule.ActualTwoOCutPrefix
 import Boltzmann.Molecule.ActualTwoSidedUnionBlockSource
 import Boltzmann.Molecule.ActualTwoSidedUnionClassSource
 import Boltzmann.Molecule.ActualUnionDecodedSource

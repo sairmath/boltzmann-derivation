@@ -1,5 +1,29 @@
 # Node closure queue and reviewer handoff
 
+## C864: two-clock gain in the actual original source
+
+The two literal original-clock windows now yield their exact native
+coefficient product in the SUM of the original capped spatial-sector
+associated integrals. One real-scale factory is chosen BEFORE every
+sector/event/window parameter. The finite remainder is constructed from
+the actual tail, original Gaussian/Y bound, sphere product and earlier
+P6.1 bottom localization sum; it is not an added estimate premise.
+Two actual co-singleton cuts also construct the original ordered record
+prefix and its earlier bond/free port at the SAME second O site.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_TWO_CLOCK_SOURCE_C864.md).
+C864 production completed: build 87.281s; three actual
+sources, umbrella and complete public-only audit all strict exit0 in
+135.385s. Strict-results SHA256 0e292149fb858df0abdb1d579fe2125a8d3227a1b499b1078d704f7845d9bcde.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C864 commit/push remain pending in this frozen record.
+C863 is COMPLETE and ACTUALLY PUSHED at 6145fb567cab12d09f88905ffc4868996e8e7d6f; unchanged
+full verification exited0/158.514s. Its exact source identities and
+retained two-window native coefficients are reused without modification.
+These are capped-sector/local-order results, not full P6.2 or Theorem1.
+The remainder may depend on epsilon; physical three-shape/good-count,
+full terminal-record order, sharp uniform word bounds and uncovered or
+high-velocity tails remain separate. Explanation deliveries stay external.
+
 ## C863: actual capped source and retained double-clock gains
 
 The literal original capped-sector graph test is identified pointwise
