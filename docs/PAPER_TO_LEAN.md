@@ -1,5 +1,32 @@
 # Paper-to-Lean crosswalk
 
+## C870: actual original large-carrier phase potential consumer
+
+The unchanged source-produced phase Q now satisfies the literal endpoint
+potential difference bound by its actual thirtyThreeACount. The original
+census, SAME intermediate states and SAME lower-carrier intersections are
+used; no per-cycle numerical certificate or replacement Run is supplied.
+[Exact source, original hypotheses, residuals and evidence](EXPLANATION_PHASE_POTENTIAL_C870.md).
+The 83 exact worker source strict checks are reused with their unchanged
+compiler, toolchain and dependency pins. ROOT runs its combined build,
+endpoint, regenerated umbrella and complete public-only audit checks.
+C870 production completed: combined ROOT build 751.868s;
+83 exact worker source strict checks reused after full source/environment/
+dependency pin validation. ROOT endpoint, umbrella and complete public-only
+audit (3 current checks) strict exit0 in 96.397s.
+ROOT strict-results SHA256 bba928397e154c369f9c09a0c3d0aa324de8f6e1eb6b6664ff8a9fc1ec1662dc.
+Independent receipt QA passed; 267 frozen worker receipt rows were validated,
+not rerun or conflated with ROOT checks. Unchanged full verification and
+C870 commit/push remain pending in this record.
+C869 is COMPLETE and ACTUALLY PUSHED at cdfdaf94503afd28296ca9c055eaeef72f4b9584. Its verified
+source tree and all 183 identical imported dependencies are preserved.
+This integrates reviewed local producers toward P12.18 -> P9.7, not
+positive phase gain, full Stage 2, original-scope P12.18, P6.2 or Theorem 1
+closure. Original-scope P12.18 and its actual residual application remain
+internal; the old universal hobl is not produced or required.
+Original Definition8.4 restricted-carrier correspondence, lower budgets,
+remaining DOWN/SELECT/stages and native endpoint transport remain internal.
+
 ## C869: actual empty logarithmic gain with unspent original links
 
 The SAME original link product is retained through one actual empty
