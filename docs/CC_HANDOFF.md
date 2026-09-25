@@ -1,5 +1,30 @@
 # CC handoff: Boltzmann formalization
 
+## C855: actual compensated sector input in the SAME retained word
+
+Paper (9.63) to (9.77): the supplied initial-link factor is bounded
+from its actual relation, and the SAME literal bottomWeight and
+equation-(7.8) input absorb exp(2 gamma original-bottom energy)
+inside ONE original minus-shifted unit-cell sector. The original
+full-real chart and complete signed-clock indicator are retained.
+The actual compensated native trace is dominated by the SAME
+coefficient times its unit test, keeping the graph, original end
+radii, event, real clocks and current native kernels/epsilon factors.
+Coefficient finiteness is derived from C854's strictly earlier P6.1
+norm mass and SAME standing bound; it is not an extra premise.
+[Exact declarations, assumptions, consumer and evidence](ACTUAL_BOTTOM_SECTOR_TRACE_C855.md).
+C855 production completed: build 132.787s; two actual
+sources, umbrella and complete public-only audit all strict exit0 in
+190.674s. Strict-results SHA256 bef72620050eb7366501527ae8eda732592cfab38e6475288c0edd88acbb57fe.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C855 commit/push remain pending in this frozen record.
+C854 is COMPLETE and ACTUALLY PUSHED at e338415ad3b1b8a6c63efb5af47b7a25ce277047; unchanged full verify
+exited0 in170.957s. Historical pending entries below are superseded.
+This closes the one-sector compensated-input domination step, not
+original-cell global coverage/Q decomposition or quantitative tails.
+Actual native local gains/classifications and full legal coverage
+remain internal. No full P8.18/P6.2/Theorem1 closure is asserted.
+
 ## C854: actual earlier-layer localization inputs
 
 Paper Section9.2, printed86–87: the SAME approximation's Bol2beta/5
