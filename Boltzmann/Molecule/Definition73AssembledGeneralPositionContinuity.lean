@@ -49,7 +49,9 @@ private theorem serialAt_of_allRegular_presentation_pair
   exact ⟨upper, ((M.mem_topPortsAt atom upper).mp serial.2.1).1,
     ((M.mem_topPortsAt atom upper).mp serial.2.1).2, rfl⟩
 
-private theorem position_join_of_allRegular_serial
+/-- The actual C/O serial join preserves physical position. This local
+identity also propagates original spatial bounds along complete line paths. -/
+theorem position_join_of_allRegular_serial
     {atom : M.Atom} {lower upper : M.Edge}
     (hpath : M.LinePathWellFormed)
     (presentation : M.Definition73AtomBranchPresentation atom)

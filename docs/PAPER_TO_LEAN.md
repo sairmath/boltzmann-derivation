@@ -1,5 +1,32 @@
 # Paper-to-Lean crosswalk
 
+## C859: original spatial support in actual kept C/O consumers
+
+Paper87 support(3) and the one-sector step of (9.66)--(9.77): actual
+regular C/O serial joins and complete original line paths bound every
+edge position by its ORIGINAL bottom lattice center, retaining empty
+edges and literal minus-shifted bottom times. The complete original
+time domain gives H=ellHi*tau and the fixed original finite-path radius;
+no clock is replaced by one layer width. Full-free STAR recovery then
+transfers these ORIGINAL centers to every current free edge.
+Actual FIRST/LAST collisionKeep and normalKeep integrals derive the
+SAME next parameter graph, boxes and full clock/cap test. C855's literal
+compensated input with its original event intersected with the original
+all-edge cap now directly consumes these two bounds through a proved
+pointwise indicator equality, not a matching or support assumption.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_ORIGINAL_SPATIAL_TRACE_C859.md).
+C859 production completed: build 1113.546s; seven actual
+sources, umbrella and complete public-only audit all strict exit0 in
+220.488s. Strict-results SHA256 d2954b83df0b3d5d13a17a19d3e2896bb58d8dcc7fe859da45ad70b520ef5d7b.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C859 commit/push remain pending in this frozen record.
+C858 is COMPLETE and ACTUALLY PUSHED at 23a8a1095c1bd7769bd9a46ba8e277ce536c4ac1; unchanged full verify
+exited0 in166.756s. C857 accepted Chapter8 joint-operation closure stays.
+Residual boxed traces have not been evaluated by this cohort. Repeated
+original-center transport, terminal finite/sharp bounds, selected gains,
+global coverage and tail control remain internal. No full(9.77), P6.2
+or Theorem1 claim follows from these one-constructor inequalities.
+
 ## C858: actual kept clock/cap descent and normal-O time gain
 
 Paper9.1--9.2, Definition9.4(3a)/(9.46), and the local step in (9.77):
