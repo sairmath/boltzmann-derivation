@@ -1,5 +1,29 @@
 # Progress log
 
+## C868: actual original empty-link native integration
+
+The original forest supplies distinct literal link endpoints. If the chosen
+endpoint is empty, actual terminal geometry proves the partner belongs to
+a different terminal, so updating the empty variable retains the partner
+from the SAME joint tuple. The native one-empty-source box estimate then
+consumes the original whole link weight and the literal preimage of any
+original event. Its own epsilon normalization and near/far factor remain.
+Independently, the actual full-leaf source identity now transports a
+chosen-link majorant times any measurable JOINT test, without assuming
+that the test or a crossing link factors over components.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_ORIGINAL_EMPTY_LINK_FIBER_C868.md).
+C868 production completed: build 314.831s; five new and one visibility-only actual
+sources, umbrella and complete public-only audit all strict exit0 in
+190.139s. Strict-results SHA256 a2e414c8c5bd22fe2d6a89f7cc8c31702f8a738e9d916681b9677a2485d82b58.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C868 commit/push remain pending in this frozen record.
+C867 is COMPLETE and ACTUALLY PUSHED at 5b581fc5186a80e044486ab6489e258b03e06e5b; unchanged full
+verification exited0/160.366s. Its literal original weight and native
+full-leaf component source law are reused, not redeveloped.
+One original far factor yields one use, not independent gain at both
+endpoints. Earlier-cut allocation, physical good-count matching, sharp44,
+uniform support and remaining tails precede full9.77--79/P6.2/Theorem1.
+
 ## C867: original initial-link weight and actual native component integrals
 
 The SAME literal input's Gaussian localization now retains its original

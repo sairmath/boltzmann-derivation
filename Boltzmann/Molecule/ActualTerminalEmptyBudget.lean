@@ -62,7 +62,7 @@ private theorem canonical_empty_edge_geometry
   obtain ⟨anchor, _readback, only, _empty, zero, _full⟩ := geometry
   exact ⟨fun other => (only other).trans (only edge).symm, zero⟩
 
-private theorem terminal_empty_edge_geometry
+theorem terminal_empty_edge_geometry
     {data : MoleculeData} {wellFormed : data.WellFormed}
     (tree : CutTree data wellFormed) :
     ∀ (terminal : TerminalComponent tree)
@@ -80,7 +80,7 @@ private theorem terminal_empty_edge_geometry
       | inl terminal => exact ihFree terminal
       | inr terminal => exact ihFixed terminal
 
-private theorem empty_sigma_eq_of_same_terminal
+theorem empty_sigma_eq_of_same_terminal
     {data : MoleculeData} {wellFormed : data.WellFormed}
     (tree : CutTree data wellFormed)
     (first second : Σ terminal : TerminalComponent tree,

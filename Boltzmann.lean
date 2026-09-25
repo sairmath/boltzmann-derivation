@@ -119,6 +119,8 @@ import Boltzmann.Estimates.ActualDyadicAngularVolumeApplication
 import Boltzmann.Estimates.ActualEmptyComponentOwnNormBound
 import Boltzmann.Estimates.ActualEmptyComponentWeightedOwnNormGain
 import Boltzmann.Estimates.ActualEmptyLeafNativeBound
+import Boltzmann.Estimates.ActualEmptyLinkTerminal
+import Boltzmann.Estimates.ActualEmptyNativeBoxWeight
 import Boltzmann.Estimates.ActualEmptyOriginalSupportLogBound
 import Boltzmann.Estimates.ActualEmptyWeightedAmbientNormGain
 import Boltzmann.Estimates.ActualEmptyWeightedLogGain
@@ -214,6 +216,7 @@ import Boltzmann.Estimates.ActualIndexedExternalPositionLogGain
 import Boltzmann.Estimates.ActualIndexedPositionPairLogGain
 import Boltzmann.Estimates.ActualInheritedLayerBoundary
 import Boltzmann.Estimates.ActualInitialLinkCompensation
+import Boltzmann.Estimates.ActualInitialLinkJointIntegral
 import Boltzmann.Estimates.ActualInitialLinkSectorTrace
 import Boltzmann.Estimates.ActualInitialLinkSingleMajorant
 import Boltzmann.Estimates.ActualLayerBoundaryCopyCount
@@ -303,6 +306,8 @@ import Boltzmann.Estimates.ActualOrdinaryOClockFamily
 import Boltzmann.Estimates.ActualOriginalClockHorizon
 import Boltzmann.Estimates.ActualOriginalEdgeEnergy
 import Boltzmann.Estimates.ActualOriginalEdgePositionTube
+import Boltzmann.Estimates.ActualOriginalEmptyLinkFiber
+import Boltzmann.Estimates.ActualOriginalLinkEndpoints
 import Boltzmann.Estimates.ActualOutgoingDescendantProduct
 import Boltzmann.Estimates.ActualOutgoingPositionPairBound
 import Boltzmann.Estimates.ActualOverlapVelocityImage
