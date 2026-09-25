@@ -1,5 +1,29 @@
 # Progress log
 
+## C871: actual original large-branch finishing consumer
+
+The SAME source R/V and original large-carrier Q now extend to an actual
+complete tally retaining literal R/Q prefixes. Whole lower components
+pay Four only when originally full; actual remaining lower and upper UP
+executions preserve the real pair gain and exclude ThirtyThreeB/FortyFour.
+[Exact sources, original hypotheses, residuals and evidence](EXPLANATION_LARGE_BRANCH_C871.md).
+This is a proved large Stage2 branch in its stated source scope, not all
+original P12.18, Chapter12/13, P9.7, P6.2 or Theorem1 closure.
+Original small-seed/Y/SELECT/later branches, earlier P13.3 alternatives,
+constant/branch coverage and actual residual application remain internal.
+The universal unrestricted hobl is neither supplied nor a required target.
+C871 production completed: combined ROOT build 170.358s;
+16 exact worker source strict checks reused after full source/environment/
+dependency pin validation. ROOT endpoint, umbrella and complete public-only
+audit (3 current checks) strict exit0 in 96.977s.
+ROOT strict-results SHA256 eaa398e22ef169160ce6ac7a4f8ae2fd19a8f98937c8b7510beffc3d7d6d3e1a.
+Independent receipt QA passed; 293 frozen worker receipt rows were validated; 270 project rows equal frozen22,
+not rerun or conflated with ROOT checks. Unchanged full verification and
+C871 commit/push remain pending in this record.
+C870 is COMPLETE and ACTUALLY PUSHED at 1d8aeaac79a7bcd428ff2f83d7717e1e98b556cd. All 276 existing imported
+dependencies remain unchanged. ROOT reuses 16 exact worker source checks
+and separately runs a combined build plus endpoint/umbrella/public audit.
+
 ## C870: actual original large-carrier phase potential consumer
 
 The unchanged source-produced phase Q now satisfies the literal endpoint
