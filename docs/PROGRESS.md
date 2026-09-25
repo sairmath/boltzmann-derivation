@@ -1,5 +1,33 @@
 # Progress log
 
+## C862: actual spatial/dyadic remainder and retained clock gains
+
+A finite actual boxed-word bound is now chosen BEFORE every current
+center field. Only the leaf bottom-volume majorant uses Haar translation;
+the SAME source, state, event and graph are never recentered. The actual
+earlier-P6.1 bottom coefficients sum all original spatial sectors with
+the original named time/velocity suprema and unnormalized normal measure.
+The actual normal-O and FIRST/LAST C two-original-clock laws retain the
+next graph, composed boxes, full clocks/cap and one child epsilon factor,
+replacing the ordinary local tau coefficient by exactly 2*epsilon^upsilon.
+Direct capped C855 consumers construct finite tail bounds BEFORE alpha,
+choices, selected parameters, event, dyadics, external atom and exponent.
+The spatial/dyadic remainder retains the stated original end polynomial,
+clock bound and Gaussian weights on the SAME actual capped trace.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_SPATIAL_DYADIC_CLOCK_GAINS_C862.md).
+C862 production completed: build 116.536s; six actual
+sources, umbrella and complete public-only audit all strict exit0 in
+189.197s. Strict-results SHA256 e81833d19ca80fc8051105ce458987a2e5fd4ddfcceeff982c760c463fe67883.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C862 commit/push remain pending in this frozen record.
+C861 is COMPLETE and ACTUALLY PUSHED at 926f47a7619ecc65edb0ad9a6cdbb298b042b909; unchanged full verify
+exited 0 in 139.989s. Its uniform seven-constructor word
+bounds and earlier Chapter8 results are preserved. Initial links, earlier
+P6.1/standing hypotheses, signed clocks, empty coordinates and terminal
+inverse epsilon powers remain. No physical good-event/word coverage,
+sharp whole-word gain, uncapped/high-velocity tail or P6.2/T1 is claimed.
+C2509 is a subsumed unpromoted prototype; C2517/C2518 are outside C862.
+
 ## C861: uniform actual capped-word remainder and named angular supremum
 
 The SAME existing Selection now includes the actual same-side-two and
