@@ -1,5 +1,36 @@
 # Node closure queue and reviewer handoff
 
+## C852: actual literal mixed dyadic clock-volume consumer
+
+Local actual-input consumer proved in the existing mixed co-singleton
+FREE-spine/FIXED-leaf Selection scope. The literal original Q_M 1_P
+source is bounded by the actual all-original-end dyadic sum and then
+its Gaussian supremum. It consumes SAME-word graph T/Y support,
+coefficient-one named clock/partner volume, complete-word supremum,
+and the SAME original P9.8 constant B and omitted-clock bound.
+All fixed parameters, original signed clocks, complete event, original
+epsilon factor, native current boundaries and operation order remain.
+The exact exp(2 gamma E_bottom) compensation remains in the native test.
+The existing small-epsilon threshold is tightened internally; Y's two
+logarithmic thresholds are not new hypotheses. No normal-integral/supremum
+interchange, density cancellation, or unweighted contact-AE transfer occurs.
+[Actual declarations, original hypotheses and consumers](ACTUAL_LITERAL_MIXED_CLOCK_VOLUME_C852.md).
+Completed production: build 105.414s; five actual sources,
+umbrella and complete public-only audit all exit zero in 166.077s.
+Production tree f6e71632c20835b6b23c747ce1d2cad777288761; strict-results SHA256
+97dacd1e6918c33b7561c97862289a83c0a27a87f1d565cf98d80d55922f6b3d.
+Exact scratch receipts were reused, not rerun. Independent receipt QA precedes
+this record. Unchanged full verification and C852 commit/push remain pending.
+C851 is verified and actually pushed at ca195a00d933221ee0f7825f228652427b80f5af.
+Original all-edge cutoff and unselected elementary-or-empty classification,
+full-root and existing Selection geometry remain explicit. Chronological
+paper R and actual arbitrary-operation coverage remain separate. Native
+quantitative gains in (9.77)-(9.79) are downstream, not automatically
+missing subclaims of (9.66)-(9.74). Full P8.18, P6.2 and Theorem 1 remain open.
+Fable v2 has real staged/readback/refinement producers under separate review;
+their existence does not identify every deletion continuation with the
+paper's final Q' integral. Do not reopen already proved local bridges.
+
 ## C851: actual mixed terminal graph support
 
 On the EXISTING mixed co-singleton FREE-spine/FIXED-leaf Selection,
