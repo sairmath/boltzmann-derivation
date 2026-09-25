@@ -2803,7 +2803,9 @@ import Boltzmann.Molecule.ActualBottomNormalizedTerminalConsumer
 import Boltzmann.Molecule.ActualBottomSelectedTerminalProducer
 import Boltzmann.Molecule.ActualBottomTerminalAngularConsumer
 import Boltzmann.Molecule.ActualBottomTerminalGeometry
+import Boltzmann.Molecule.ActualCFluxJointSource
 import Boltzmann.Molecule.ActualCOnlyForestDeletion
+import Boltzmann.Molecule.ActualCStepOriginalFlux
 import Boltzmann.Molecule.ActualClockOrientationReversal
 import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
 import Boltzmann.Molecule.ActualCollisionContactSelector
@@ -2959,6 +2961,7 @@ import Boltzmann.Molecule.ActualJointWholeProfileConsumer
 import Boltzmann.Molecule.ActualJointZeroAnchor
 import Boltzmann.Molecule.ActualJointZeroEarlierState
 import Boltzmann.Molecule.ActualJointZeroFold
+import Boltzmann.Molecule.ActualKeptCFreeReadback
 import Boltzmann.Molecule.ActualLaterStarCreatedPair
 import Boltzmann.Molecule.ActualLayerClusterRankBudget
 import Boltzmann.Molecule.ActualLayerCycleReflection
@@ -2994,11 +2997,13 @@ import Boltzmann.Molecule.ActualMaskedWholeDomainLimit
 import Boltzmann.Molecule.ActualMixedComponentSharpProfilePairing
 import Boltzmann.Molecule.ActualMixedFixedClockKernel
 import Boltzmann.Molecule.ActualMixedFixedPortPresentation
+import Boltzmann.Molecule.ActualMixedFluxObservation
 import Boltzmann.Molecule.ActualMixedNormalAngularPrefix
 import Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing
 import Boltzmann.Molecule.ActualMixedOSimplePairChart
 import Boltzmann.Molecule.ActualMixedOTargetKernel
 import Boltzmann.Molecule.ActualMixedPrefixSelectedRemainder
+import Boltzmann.Molecule.ActualMixedSelectedFluxWeight
 import Boltzmann.Molecule.ActualMixedSelectedSource
 import Boltzmann.Molecule.ActualMixedSelectedSpine
 import Boltzmann.Molecule.ActualMixedSelectedTerminalMap
@@ -3011,6 +3016,7 @@ import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
 import Boltzmann.Molecule.ActualMixedTwoNoExtra
 import Boltzmann.Molecule.ActualMixedTwoSourceInsertion
 import Boltzmann.Molecule.ActualMixedTwoStateRecovery
+import Boltzmann.Molecule.ActualMixedUnweightedTrace
 import Boltzmann.Molecule.ActualNativeBottomRootPair
 import Boltzmann.Molecule.ActualNativeChildrenCanonicalLimit
 import Boltzmann.Molecule.ActualNativeChildrenLiteralInput
@@ -3171,6 +3177,7 @@ import Boltzmann.Molecule.ActualScheduledStepTransport
 import Boltzmann.Molecule.ActualSecondUnionAllocation
 import Boltzmann.Molecule.ActualSecondUnionChainProduct
 import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
+import Boltzmann.Molecule.ActualSelectedAngularSiteOrder
 import Boltzmann.Molecule.ActualSelectedCompatibleSource
 import Boltzmann.Molecule.ActualSelectedCutPortFiber
 import Boltzmann.Molecule.ActualSelectedEnergyLedger
@@ -3228,6 +3235,7 @@ import Boltzmann.Molecule.ActualTerminalEpsilonProduct
 import Boltzmann.Molecule.ActualTerminalFixedInjection
 import Boltzmann.Molecule.ActualTerminalFreeBirth
 import Boltzmann.Molecule.ActualTerminalLiteralIntegral
+import Boltzmann.Molecule.ActualTerminalNamedAngularSource
 import Boltzmann.Molecule.ActualTerminalNativeContinuationReadback
 import Boltzmann.Molecule.ActualTerminalNativeOContinuation
 import Boltzmann.Molecule.ActualTerminalNativeOrderedPairing
@@ -3246,6 +3254,7 @@ import Boltzmann.Molecule.ActualTerminalOwnCopyProduct
 import Boltzmann.Molecule.ActualTerminalOwnedChain
 import Boltzmann.Molecule.ActualTerminalPairingMeasurability
 import Boltzmann.Molecule.ActualTerminalPartnerSourceChart
+import Boltzmann.Molecule.ActualTerminalPhysicalFluxSource
 import Boltzmann.Molecule.ActualTerminalPresentationLift
 import Boltzmann.Molecule.ActualTerminalPrintedFluxTransport
 import Boltzmann.Molecule.ActualTerminalProductProfile

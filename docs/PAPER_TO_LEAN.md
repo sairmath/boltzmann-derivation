@@ -1,5 +1,33 @@
 # Paper-to-Lean crosswalk
 
+## C847: actual terminal-named flux observation and retained-word insertion
+
+On the EXISTING mixed co-singleton FREE-spine/FIXED-leaf Selection,
+selected angles are indexed by their literal original sites and
+complete terminal owners, not an arbitrary cardinality equivalence.
+The chart preserves the SAME unnormalized finite angular Pi law.
+The actual normalized joint source observes the original selected
+incoming-flux product together with the complete current state.
+SAME choices and O incoming witnesses precede all analytic data;
+kept C/O native kernels and original epsilon factors stay in order.
+A separately defined unweighted retained trace records selected
+angular flux only in its observable. Exact measurable weighted
+insertion recovers the existing normalized word, including zero
+and infinite observables, without any division of a density.
+[Actual producers and residuals](ACTUAL_TERMINAL_NAMED_FLUX_C847.md).
+Completed production receipts: build 139.017s / all 11 actual-path strict 176.545s.
+9 sources plus umbrella and the complete public-only axiom audit passed with standard axioms only.
+Production tree 5456f393bf9f4c9bb09bbbb9dd2d0478eac60757; strict-results SHA256 ca515eb75f36c566886b6d9c1f25df58e799661f0fc082f8e7abdfe2f9e4a957.
+Independent production receipt QA precedes recording this evidence. Unchanged full verification and C847 commit/push remain pending.
+C846 was verified and actually pushed at dcc94147e4159e58a2d956d57d9b70c2f3079d82; it is not repeated.
+No supplied source identity, matching law, native unit mass or
+arbitrary-angular/free-reader AE transfer replaces an actual proof.
+This does NOT identify physical original B_S under an unweighted
+measure, identify chronological remainder R, construct geometry
+for arbitrary paper cut trees, or prove support/product-volume,
+native gains, full (9.66), P8.18, P6.2 or Theorem 1.
+All other original-statement residuals in NODE_CLOSURE_QUEUE remain.
+
 ## C846: actual selected terminal sets and literal angular source
 
 On an EXISTING full-root mixed co-singleton FREE-spine/FIXED-leaf
