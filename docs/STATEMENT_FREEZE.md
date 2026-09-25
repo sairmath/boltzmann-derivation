@@ -1,5 +1,32 @@
 # Statement review and freeze ledger
 
+## C856: actual FIRST/LAST-C native clock and unit bounds
+
+Paper (9.14), Definition9.4(3a)/(9.46), and (9.77)(i): four actual
+recovered stepKernel estimates now derive their own local support
+from the complete ORIGINAL strict clock domain and ALL-original-edge
+speed cap. FIRST and LAST use the genuine top and bottom native laws
+at the SAME arbitrary current free state. Copied fixed coordinates
+read actual free STAR anchors; no separate free-state cap or regularity
+is assumed. The child epsilon factor occurs once, with 2L flux,
+unnormalized sphere mass and one radius-L velocity-ball volume.
+Unit bounds have exactly the original layer width tau. For an actual
+retained free atom, both original clocks are recovered, producing
+exactly 2*epsilon^upsilon instead. FIRST-C reflection preserves signed
+clock measure. Only OWN native-kernel AE readback is used.
+[Exact declarations, assumptions, consumer and evidence](ACTUAL_NATIVE_C_CLOCK_BOUNDS_C856.md).
+C856 production completed: build 162.875s; four actual
+sources, umbrella and complete public-only audit all strict exit0 in
+219.273s. Strict-results SHA256 dfe518d60eb8012c73daba4a70163d6847762a6c15d43b86dbde27a9787eb605.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C856 commit/push remain pending in this frozen record.
+C855 is COMPLETE and ACTUALLY PUSHED at b86fe7f3ecf29de1aa3cd3f644d29bbc16334c55; unchanged full verify
+exited0 in246.825s. Historical pending entries below are superseded.
+This removes supplied local time/cap/matching premises for these actual
+C blocks. Legal-sequence classification, all-word gain products, other
+goodness branches, spatial coverage and quantitative tails remain
+internal. No full P8.18/P6.2/Theorem1 closure is asserted.
+
 ## C855: actual compensated sector input in the SAME retained word
 
 Paper (9.63) to (9.77): the supplied initial-link factor is bounded

@@ -2915,6 +2915,8 @@ import Boltzmann.Molecule.ActualFinitePrefixIntegral
 import Boltzmann.Molecule.ActualFinitePrefixRadialReadback
 import Boltzmann.Molecule.ActualFinitePrefixSuccessor
 import Boltzmann.Molecule.ActualFirstBackwardPair
+import Boltzmann.Molecule.ActualFirstCExternalClockGain
+import Boltzmann.Molecule.ActualFirstCUnitKernel
 import Boltzmann.Molecule.ActualFixedChildJointPairing
 import Boltzmann.Molecule.ActualFixedChildJointSource
 import Boltzmann.Molecule.ActualFixedChildKernelRootTransport
@@ -2979,6 +2981,8 @@ import Boltzmann.Molecule.ActualJointZeroAnchor
 import Boltzmann.Molecule.ActualJointZeroEarlierState
 import Boltzmann.Molecule.ActualJointZeroFold
 import Boltzmann.Molecule.ActualKeptCFreeReadback
+import Boltzmann.Molecule.ActualLastCExternalClockGain
+import Boltzmann.Molecule.ActualLastCUnitKernel
 import Boltzmann.Molecule.ActualLaterStarCreatedPair
 import Boltzmann.Molecule.ActualLayerClusterRankBudget
 import Boltzmann.Molecule.ActualLayerCycleReflection
