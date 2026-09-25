@@ -1,5 +1,33 @@
 # CC handoff: Boltzmann formalization
 
+## C848: actual retained-word physical-flux domination
+
+On the EXISTING mixed co-singleton FREE-spine/FIXED-leaf Selection,
+the normalized original source is dominated by the SAME unweighted
+retained word tested against the original selected physical-flux
+product times the original regular-contact indicator and complete Q.
+A measurable good-graph test uses the genuine original source's
+OWN regular-contact AE law; structural monotonicity and weighted
+insertion prove domination without dividing by any density.
+SAME choices and O incoming witnesses precede all analytic data.
+Actual terminal names, unnormalized angular Pi measure, current
+native boundaries, kept C/O order and epsilon factors are unchanged.
+The literal whole-three consumer retains Q_M 1_P, all real clocks
+and the internally selected terminal set and count.
+[Actual producers and residuals](ACTUAL_RETAINED_FLUX_DOMINATION_C848.md).
+Completed production receipts: build 61.811s / all 4 actual-path strict 96.385s.
+2 sources plus umbrella and the complete public-only axiom audit passed with standard axioms only.
+Production tree 89721a4be666e57f4dec700aada0cff991b861cc; strict-results SHA256 9ef289495791e6e1adf3291bd8697f68ae51663ecb2da98c0bb74c703de9b928.
+Independent production receipt QA precedes recording this evidence. Unchanged full verification and C848 commit/push remain pending.
+C847 was verified and actually pushed at fdeaa5d44966dc695c4dfb4fad48571ad723cbca; it is not repeated.
+No assumed source identity, matching law, unit mass or deweighted
+arbitrary-angular/free-reader AE statement replaces an actual proof.
+This is a DOMINATION input toward (9.66)-(9.67), not physical B_S
+equality in zero-density sectors, chronological remainder R,
+arbitrary-tree geometry, support/product-volume or native gains,
+full (9.66), P8.18, P6.2 or Theorem 1.
+All other original-statement residuals in NODE_CLOSURE_QUEUE remain.
+
 ## C847: actual terminal-named flux observation and retained-word insertion
 
 On the EXISTING mixed co-singleton FREE-spine/FIXED-leaf Selection,

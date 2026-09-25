@@ -2978,6 +2978,7 @@ import Boltzmann.Molecule.ActualLiteralNormalCNativeAngular
 import Boltzmann.Molecule.ActualLiteralNormalThreeAngular
 import Boltzmann.Molecule.ActualLiteralNormalThreeNative
 import Boltzmann.Molecule.ActualLiteralOAngularIntegral
+import Boltzmann.Molecule.ActualLiteralRetainedDomination
 import Boltzmann.Molecule.ActualLiteralSameSideTwoNative
 import Boltzmann.Molecule.ActualLiteralSelectedFreeSpineAngular
 import Boltzmann.Molecule.ActualLiteralTopCAngular
@@ -3327,6 +3328,7 @@ import Boltzmann.Molecule.ActualUnionSourceNestedFactors
 import Boltzmann.Molecule.ActualUnionSourcePrefixRecovery
 import Boltzmann.Molecule.ActualUnionStepTransport
 import Boltzmann.Molecule.ActualUntouchedClassSide
+import Boltzmann.Molecule.ActualUnweightedFluxDomination
 import Boltzmann.Molecule.ActualVectorClockGluing
 import Boltzmann.Molecule.ActualVectorClockSignedGluing
 import Boltzmann.Molecule.ActualVectorCutRoute
