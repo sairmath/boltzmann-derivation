@@ -197,6 +197,7 @@ import Boltzmann.Estimates.ActualLiteralSelectedClockConsumer
 import Boltzmann.Estimates.ActualLocalMassContinuity
 import Boltzmann.Estimates.ActualMixedComponentSharpNorm
 import Boltzmann.Estimates.ActualMixedOFixedSharpAmbientNorm
+import Boltzmann.Estimates.ActualMixedRetainedGaussian
 import Boltzmann.Estimates.ActualMultilayerBoundaryGaussian
 import Boltzmann.Estimates.ActualMultilayerFeedbackPrefactor
 import Boltzmann.Estimates.ActualMultilayerGaussianClock
@@ -267,6 +268,7 @@ import Boltzmann.Estimates.ActualPositiveGainLossRepresentation
 import Boltzmann.Estimates.ActualProposition98RealScale
 import Boltzmann.Estimates.ActualRealScaleLocalCap
 import Boltzmann.Estimates.ActualRegularDescendantVelocityProduct
+import Boltzmann.Estimates.ActualRegularSelectedFluxGaussian
 import Boltzmann.Estimates.ActualRemainingVelocityLogGain
 import Boltzmann.Estimates.ActualReverseBranchEnergy
 import Boltzmann.Estimates.ActualRhoGammaGaussianClock
@@ -3000,6 +3002,7 @@ import Boltzmann.Molecule.ActualMixedFixedClockKernel
 import Boltzmann.Molecule.ActualMixedFixedPortPresentation
 import Boltzmann.Molecule.ActualMixedFluxObservation
 import Boltzmann.Molecule.ActualMixedNormalAngularPrefix
+import Boltzmann.Molecule.ActualMixedNormalFirstDomination
 import Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing
 import Boltzmann.Molecule.ActualMixedOSimplePairChart
 import Boltzmann.Molecule.ActualMixedOTargetKernel
@@ -3018,6 +3021,7 @@ import Boltzmann.Molecule.ActualMixedTwoNoExtra
 import Boltzmann.Molecule.ActualMixedTwoSourceInsertion
 import Boltzmann.Molecule.ActualMixedTwoStateRecovery
 import Boltzmann.Molecule.ActualMixedUnweightedTrace
+import Boltzmann.Molecule.ActualNamedAngularProduct
 import Boltzmann.Molecule.ActualNativeBottomRootPair
 import Boltzmann.Molecule.ActualNativeChildrenCanonicalLimit
 import Boltzmann.Molecule.ActualNativeChildrenLiteralInput
@@ -3329,6 +3333,7 @@ import Boltzmann.Molecule.ActualUnionSourcePrefixRecovery
 import Boltzmann.Molecule.ActualUnionStepTransport
 import Boltzmann.Molecule.ActualUntouchedClassSide
 import Boltzmann.Molecule.ActualUnweightedFluxDomination
+import Boltzmann.Molecule.ActualUnweightedJointMeasurable
 import Boltzmann.Molecule.ActualVectorClockGluing
 import Boltzmann.Molecule.ActualVectorClockSignedGluing
 import Boltzmann.Molecule.ActualVectorCutRoute

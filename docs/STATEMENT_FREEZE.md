@@ -1,5 +1,33 @@
 # Statement review and freeze ledger
 
+## C849: actual mixed Gaussian and normals-first retained bounds
+
+On the EXISTING mixed co-singleton FREE-spine/FIXED-leaf Selection,
+actual original-source domination retains the SAME complete Q,
+native current boundaries, kept-kernel order and epsilon factors.
+Original P9.8 supplies ONE common B on regular-contact states with
+the original all-edge logarithmic cutoff, together with the SAME
+complete omitted-clock bounds. The retained Gaussian consumer
+keeps that cutoff as an explicit support condition on Q.
+Joint bare-observable measurability is proved through the actual
+retained word; independent named angles are regrouped exactly into
+normals first, then signed clocks, then partner velocities.
+The actual terminal names and unnormalized sphere Pi are preserved,
+including empty selections. No current-state operator is permuted.
+[Actual producers and residuals](ACTUAL_MIXED_GAUSSIAN_NORMAL_FIRST_C849.md).
+Completed production receipts: build 82.139s / all 7 actual-path strict 131.543s.
+5 sources plus umbrella and the complete public-only axiom audit passed with standard axioms only.
+Production tree 223800a083c73949215f89fa8785d20cb15a2ee0; strict-results SHA256 07c8f060f0ac56f74010cb07fb66cc4cd23c67e4fcb180f24bd1eefac3d47f20.
+Independent production receipt QA precedes recording this evidence. Unchanged full verification and C849 commit/push remain pending.
+C848 was verified and actually pushed at 3bc4d8ac9e991d1050baee7c9ab765ddaa5f6440; it is not repeated.
+No source/matching identity, unit mass, abstract-R measurability
+or deweighted source-AE transfer is assumed. The P9.8 scale and
+cutoff hypotheses and the existing Selection geometry remain.
+No cutoff producer, support graph, Y or volume/native-gain estimate,
+chronological paper R, arbitrary-tree coverage, full (9.66)/(9.74),
+P8.18, P6.2 or Theorem 1 closure is claimed.
+All other original-statement residuals in NODE_CLOSURE_QUEUE remain.
+
 ## C848: actual retained-word physical-flux domination
 
 On the EXISTING mixed co-singleton FREE-spine/FIXED-leaf Selection,
