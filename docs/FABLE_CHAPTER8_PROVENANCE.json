@@ -1,0 +1,4074 @@
+{
+  "schema_version": 1,
+  "paper": {
+    "arxiv": "2408.07818v3",
+    "sha256": "61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed",
+    "printed_pages": [
+      66,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ]
+  },
+  "frozen_originals": [
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Assembly.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Assembly.lean",
+      "sha256": "7b7122b56a8d40dc63842a1846c1d6a4e53baff97ace7e0abd28b7da6f64ea78",
+      "lines": 424
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Axioms.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Axioms.lean",
+      "sha256": "448051caf84958ff97d80226e03ccc68188f9b29374bb67c5720fcd7d7b6d464",
+      "lines": 19
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Axioms2.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Axioms2.lean",
+      "sha256": "5d829fcb2991d720da74f3ef5ddde3c9d9e1f42442e83a7551cdf3d43c9ea1c2",
+      "lines": 68
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Branch.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Branch.lean",
+      "sha256": "e42935951b99c0b5dea2491b52b48adc7c33b372b69463d0f59f5808eaacf263",
+      "lines": 768
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Closure.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Closure.lean",
+      "sha256": "e698494de5d60affcdf8907ac4f9e8513403af2837c08946ee53be10576eedfb",
+      "lines": 411
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Final.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Final.lean",
+      "sha256": "bf0acf97534e4955df1c98409eae4c5b2fdeef67fff6ac85912bdca01934ca91",
+      "lines": 323
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Graft.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Graft.lean",
+      "sha256": "431dd4d1643079b0cb3d947bb1222bf59b3eb46e26c5c3aa0777db5017746534",
+      "lines": 415
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Interface.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Interface.lean",
+      "sha256": "12c0d40f2fc8415ce7535d227523b18a9e839f99c50840a7e09630150f2ac356",
+      "lines": 508
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Leaves.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Leaves.lean",
+      "sha256": "7d965e62962be9b6f74d6400adec055e87030cc24f050596c6ae4df3d77ecd3f",
+      "lines": 291
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818LowestO.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818LowestO.lean",
+      "sha256": "97b2ea4d1c8718ce608029b3b817fb6d6909783b6b0a6e1635c7a57059bcc9d0",
+      "lines": 510
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818OperationTree.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818OperationTree.lean",
+      "sha256": "5c32c10a459e370e10c156ab3583d59c2d025da54168bae267fccd6e8d6d4d17",
+      "lines": 203
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Probe.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Probe.lean",
+      "sha256": "ac128f7368a6595e3e035a413b934461697e0da2b7af64fbf9515cddc6558d49",
+      "lines": 10
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Readback.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Readback.lean",
+      "sha256": "92d77043e04467e58e9297b3be884bec1cd4f4821add33e4233995b53d658c8f",
+      "lines": 244
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Refine.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Refine.lean",
+      "sha256": "d75d7fc52a687693804ef46afb52d0a35a67c1abb6b58fb00dd3010756890dcc",
+      "lines": 609
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Sequence.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Sequence.lean",
+      "sha256": "5949bb0662ac15c2de2f702a46446c3ebe55c6b7f9b0d0ac02a6adddc1e7c63d",
+      "lines": 429
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Staged.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Staged.lean",
+      "sha256": "0478d78237919c0071adcccc3d1975a20d396c3b7482d39d6775191fc82075c0",
+      "lines": 406
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/ScratchFableP818Word.lean",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/ScratchFableP818Word.lean",
+      "sha256": "8e819b47874577f5424ac882267a85bbc6f4d3cbb1538a48a245d4c5c9736b5a",
+      "lines": 239
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/tmp/FABLE_P818_HANDOFF.md",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/FABLE_P818_HANDOFF.md",
+      "sha256": "f5f3ccf91bc0b18189ddb4d0609a96bd40a979b11a72a29f52b0ed73de72279f",
+      "lines": 655
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/tmp/REVIEWER_FABLE_P818_DELIVERY_REVIEW.md",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/REVIEWER_FABLE_P818_DELIVERY_REVIEW.md",
+      "sha256": "ee7719728e833c2b3e97a539db1584a2f210303ae039fac92c1e0c240b1d1cc6",
+      "lines": 288
+    },
+    {
+      "source": "/Users/alan/Documents/lean/Boltzmann/boltzmann-integration-alexander-bfk/tmp/REVIEWER_FABLE_P818_REV2_REVIEW.md",
+      "snapshot": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8/source-v4/REVIEWER_FABLE_P818_REV2_REVIEW.md",
+      "sha256": "521f749094ce6ec05266f662bb827550a0e69fa4bde5aa76105ed7138dbd3dff",
+      "lines": 163
+    }
+  ],
+  "production_map": [
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Leaves.lean",
+      "source_sha256": "7d965e62962be9b6f74d6400adec055e87030cc24f050596c6ae4df3d77ecd3f",
+      "production": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "production_sha256": "7d965e62962be9b6f74d6400adec055e87030cc24f050596c6ae4df3d77ecd3f",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818OperationTree.lean",
+      "source_sha256": "5c32c10a459e370e10c156ab3583d59c2d025da54168bae267fccd6e8d6d4d17",
+      "production": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "production_sha256": "66b56d1a398719227ecdc9bc48f2cf4f49aa5e8fc5a9e1955911f100bbc86143",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Graft.lean",
+      "source_sha256": "431dd4d1643079b0cb3d947bb1222bf59b3eb46e26c5c3aa0777db5017746534",
+      "production": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "production_sha256": "d8da3b59e7e535b1cc1f2c5d62002d35c8c99433798dcb44e2c949de27e62e04",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Branch.lean",
+      "source_sha256": "e42935951b99c0b5dea2491b52b48adc7c33b372b69463d0f59f5808eaacf263",
+      "production": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "production_sha256": "1315a3994a101ae8d2eca3ac89952205e7fa55ae203ed4e51a0b7dbe26308ba7",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Assembly.lean",
+      "source_sha256": "7b7122b56a8d40dc63842a1846c1d6a4e53baff97ace7e0abd28b7da6f64ea78",
+      "production": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "production_sha256": "ff46e06b3768d047203e8d50640934ddf3ab48c0e1ad266d70cc7cc068d3e5f2",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Word.lean",
+      "source_sha256": "8e819b47874577f5424ac882267a85bbc6f4d3cbb1538a48a245d4c5c9736b5a",
+      "production": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "production_sha256": "0dc5e988f36f2c4b9bd8eeabc5a784b64a11ae8a7fcda51648b31e36f4424436",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Refine.lean",
+      "source_sha256": "d75d7fc52a687693804ef46afb52d0a35a67c1abb6b58fb00dd3010756890dcc",
+      "production": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "production_sha256": "83d29f2e12d4c86fb51010c6cb9c7eae6937f214b6f9467f6a2fa620a604467b",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Staged.lean",
+      "source_sha256": "0478d78237919c0071adcccc3d1975a20d396c3b7482d39d6775191fc82075c0",
+      "production": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "production_sha256": "f3a12289d06d6518def91a28273e84d30cce0f7e6e5d16348528a3d233d773ed",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Readback.lean",
+      "source_sha256": "92d77043e04467e58e9297b3be884bec1cd4f4821add33e4233995b53d658c8f",
+      "production": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "production_sha256": "2c02bca04fa51d1571b52d89b436bc9bcc6a7ccfc81f137fb7b3d7d784b7c9ff",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Final.lean",
+      "source_sha256": "bf0acf97534e4955df1c98409eae4c5b2fdeef67fff6ac85912bdca01934ca91",
+      "production": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "production_sha256": "d16128020bb9c81ecac47020117420cb6526f0daadbfd7b3bb39d0773b54aac9",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818LowestO.lean",
+      "source_sha256": "97b2ea4d1c8718ce608029b3b817fb6d6909783b6b0a6e1635c7a57059bcc9d0",
+      "production": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "production_sha256": "78058c5cabbd76e901162e2cd7253257e12b710d2cd7b1ea9ad4ae3ce256617c",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Interface.lean",
+      "source_sha256": "12c0d40f2fc8415ce7535d227523b18a9e839f99c50840a7e09630150f2ac356",
+      "production": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "production_sha256": "888f9555130f8b07b5e65f96693a1d83d09906f2d3f0894b66dac7d3b7594729",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Closure.lean",
+      "source_sha256": "e698494de5d60affcdf8907ac4f9e8513403af2837c08946ee53be10576eedfb",
+      "production": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "production_sha256": "4f1121dee06334fb7fb5ecfcd40b01251dd19aace382ea6213b1b91b7eb4a9fe",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/source-v4/ScratchFableP818Sequence.lean",
+      "source_sha256": "5949bb0662ac15c2de2f702a46446c3ebe55c6b7f9b0d0ac02a6adddc1e7c63d",
+      "production": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "production_sha256": "7b031c0382802e0fa10931966101494d44e8cd716994bf909ed293b32dca4240",
+      "transformation": "imports renamed; mathematical namespace preserved; restored-observable names/docs scoped; no proof changes"
+    },
+    {
+      "source": "tmp/fable-chapter8/WholeCutTransport.lean",
+      "source_sha256": "7e543c190465ea301485649fb1464805bfe381e5263a49485b1c6ba4d0bc777a",
+      "production": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "production_sha256": "7c0f1e99b5f2f9c57098395886ef2a514992670c7d5735796ce4cd7af38e02a7",
+      "transformation": "new bounded integration proof; imports rewritten only if needed"
+    },
+    {
+      "source": "tmp/fable-chapter8/ContactReconstruction.lean",
+      "source_sha256": "b52d6e2ce2b5c23b3f2c3fc3f0078f2376a7cadb0ee44a4e69fe8c303cdbed21",
+      "production": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "production_sha256": "d8305d69468a34c8e45f4ac19b85507110267091969ac2565e3f651b8a41059a",
+      "transformation": "new bounded integration proof; imports rewritten only if needed",
+      "compiler_repairs": [
+        "Split Prod.ext into phase and clock goals; preserve identical statement and witnesses.",
+        "Remove the now-redundant change tactic flagged by warningAsError; keep linter enabled."
+      ]
+    },
+    {
+      "source": "tmp/fable-chapter8/SameObservableEndpoint.lean",
+      "source_sha256": "27e2e1598023a2c578cb86eefb2aee2bb9e18166f81a15268378ae490ecb9654",
+      "production": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "production_sha256": "824f38b514b1ee6ec99c2212602c96c69192e40104663027e92c5ca97f72f47d",
+      "transformation": "new integration same-original-Q endpoint; statements unchanged by compiler repairs",
+      "compiler_repairs": [
+        "Use explicit preimage/intersection membership and indicator rewrites instead of broad simp.",
+        "Type the cut hypothesis as membership of the same setOf used by both indicators.",
+        "Zeta-reduce the local literalQ let before singleton branch-sum rewriting."
+      ]
+    }
+  ],
+  "reviewed_dependencies": [
+    {
+      "path": "Boltzmann/Molecule/ActualDeletionPrefixCutConsumer.lean",
+      "sha256": "e9379b7ab2574e0ff4d28b2f535e2ff269c1414782bcb54abf589bc826902867"
+    },
+    {
+      "path": "Boltzmann/Molecule/ActualNativeTerminalLiteralInput.lean",
+      "sha256": "e4e16fc8c0277f0bc8fc66a7b8c2ccade09e6f0d69a71c54b16ed5386c3db5a2"
+    },
+    {
+      "path": "Boltzmann/Molecule/ActualNativeTerminalCanonicalPairing.lean",
+      "sha256": "0a35db38303ca338a85845f76c90213133dc7476d2b2f03be0c7a2a7f023ee20"
+    },
+    {
+      "path": "Boltzmann/Molecule/ActualTerminalDistributionRealization.lean",
+      "sha256": "21cb787c8d2a0016b3655fed496e5dde7f8b5327ff800c11b2e51168e6859b11"
+    },
+    {
+      "path": "Boltzmann/Molecule/ActualPartialDeletionSplitConsumer.lean",
+      "sha256": "93d9b0771c03eb5802b27a4e246c3c165077e8459750b6e00972e880c359739d"
+    },
+    {
+      "path": "Boltzmann/Molecule/ActualPartialDeletionLiteralInput.lean",
+      "sha256": "6fdaeefeaad4b08451457727dfaaacb0bf5d0c0dcc788e4bfe21cb15333e1769"
+    },
+    {
+      "path": "Boltzmann/Molecule/ActualODeletionPrefixClockBlock.lean",
+      "sha256": "cbc2613bc130bec9dc6c310a99cdd4bcb6f2d5613dc540f9a3f2271ef6435b5e"
+    },
+    {
+      "path": "Boltzmann/Molecule/ActualODeletionPrefix.lean",
+      "sha256": "ed0f159397b45d0d4a9fb86a85c576305aa0db83690fa3e5f38f46290b0bc189"
+    },
+    {
+      "path": "Boltzmann/Molecule/ActualTreeConsumedMasks.lean",
+      "sha256": "25cb116548675f8f1ef2c5b777733a5fe1fb6d0851309ae29740016ec2135bca"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition818ActualCutTreeFinalComponentOrder.lean",
+      "sha256": "afabc68f2bb7e103c4ff4a9eaed654b624052e25065868d0bfb79d750cb1b911"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition818ActualProfileCutTree.lean",
+      "sha256": "98a23bf62dcb40d33c25f3f9e331d60cb7c4bbce6c7a812a2aa29f9ef871eea9"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition818ActualTerminalCoordinateChart.lean",
+      "sha256": "2858a5f84b145e8d7efbfc1d87da294cf1f1275c3a7831bda3a97888be6b5443"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition83GeneralCutComponents.lean",
+      "sha256": "98b5b43ff55b50b3702c1f0cf4aa278d6be94535bd242472dd1e22a82aab4d90"
+    },
+    {
+      "path": "Boltzmann/Molecule/Cutting/OperationSequence.lean",
+      "sha256": "d77c47b0d83d70ae38d83bff615450a205f5c1a8b83365ac799c4378b9d75cab"
+    },
+    {
+      "path": "Boltzmann/Molecule/Cutting/CutComponent.lean",
+      "sha256": "76d496aaa8048133b54eacecfd3f6b75a3ec6fb5a6d1c18907ad592a9bfeebd8"
+    },
+    {
+      "path": "Boltzmann/Molecule/Cutting/Splitting.lean",
+      "sha256": "b2ebc6c21c10617e21ad602f275763ca92dc9d0e298c6ea9fe381bada1c74610"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition818RegularIntegralSplitting.lean",
+      "sha256": "e526a65325aa8e947a9bdefab041d46a4f334d52913f22714733a291864a4006"
+    },
+    {
+      "path": "Boltzmann/Molecule/DisjointUnionComponents.lean",
+      "sha256": "0e257c656af0bf3d376864d88a8b7752ac0bbb255b41ac108b2b618a6aba53fe"
+    },
+    {
+      "path": "Boltzmann/Molecule/ComponentRestrictionConstruction.lean",
+      "sha256": "6dd58d1bf1af7bcac18ada1223b53bbecea17d0f2d373e0836f0b28b258f7c9b"
+    },
+    {
+      "path": "Boltzmann/Molecule/ComponentRestriction.lean",
+      "sha256": "18d2bf04ea970739354ce7baf1b0459f31fe9405f8daf0ee5eee7e3ec19a0015"
+    },
+    {
+      "path": "Boltzmann/Molecule/ODeletionAutomaticNormalization.lean",
+      "sha256": "54b1da4d7bf743e5530b34c65f665da561d6997fed30526443ee971edd571fe1"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition814ActualMaskedBranchRemainder.lean",
+      "sha256": "21c05db78bb39950d45e50470560da8922b2de57e08922f817fab8b2a586e481"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition818ActualTerminalBoundaryCausality.lean",
+      "sha256": "8d223dd2d477fca385525a6c99c0639fd5865a4873e4bc767992f0c925c84cf7"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition812GeneralCutFreeFixedParameters.lean",
+      "sha256": "ef83e7f4b537fa747fd98dfbbd06108b8796d4ecdf0abd81c0f665d03f3aa16b"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition812GeneralCutOrderedCoordinates.lean",
+      "sha256": "79b1cd40414840948ba6abae159d582c14789167677aac02091ed983f0f26852"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition812GeneralCutAnchoredIntegral.lean",
+      "sha256": "6e1968a4fee7b35f7deb385fd7e6e8c1372ff4a82ad382e5dde1aef02faa1a85"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition812GeneralCutOutputVolume.lean",
+      "sha256": "9191576c9e19044f31552b72a477cdf1bbcf1460ff29abb28d6a4dc8dc806979"
+    },
+    {
+      "path": "Boltzmann/Molecule/ActualSingletonClockReadback.lean",
+      "sha256": "6b0da96a41fc01327efd420bd4af756684d2bccec2a0f7234cd2025b42040ef8"
+    },
+    {
+      "path": "Boltzmann/Molecule/ActualODeletionZeroExpansion.lean",
+      "sha256": "d82ab063b2db58982f98450eafe0ee5efba2ff7866d1270e911fc0b04d5f1a22"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition73ODeletionAssembledTrajectory.lean",
+      "sha256": "9d2e750817d024a92b5a939cd9fa60e60cb124b4b0d57978e14774229e9dd3ab"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition73HistoricalClockProduct.lean",
+      "sha256": "cb5a3aa3d1b5e364fba82ab83c0f82d5b4e6bd395aa7f5a5fa1481ee65826776"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition83GeneralCutRegular.lean",
+      "sha256": "99a547bb26983c3ed3e9968048ff0a387b6779771b6b5cdbd9a2db37617ce951"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition83GeneralCutRaw.lean",
+      "sha256": "d2e73ea2dd73cb5dc99ed64959001517d80fcc9da1c14f840a414d121a4a6b45"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition812OrderedCutIncidence.lean",
+      "sha256": "74f7b19c18780fb4e1eaa54775ecddaf1c44bd9c9b3e51e9100042f6adb4c3fe"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition812OrderedCutEdgeForm.lean",
+      "sha256": "de99f346d3477a310006b4d565c6e4b4375f4282b11e942f6e7e3d4826630158"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition812OriginalPortBridge.lean",
+      "sha256": "a54a23d5743992b58af6319299b165adc7fb4392c9f6109be8a37b5168af54e3"
+    },
+    {
+      "path": "Boltzmann/Molecule/Definition83GeneralCutOutputRegular.lean",
+      "sha256": "920a0d2d02b3648aa83f91dbbdac2f500d936da27d93fcd32fdc277e68a35fc5"
+    },
+    {
+      "path": "Boltzmann/Molecule/ODeletionOverlappingSiteClassification.lean",
+      "sha256": "d4381835a27d0beb19557fc34471b9beaedb539ee90b061b4a35927311cd4ce5"
+    },
+    {
+      "path": "Boltzmann/Molecule/Cutting/CutEffect.lean",
+      "sha256": "65f7c6b47e921d775694c7ef97a037ccea999233c73c6c0cdef80f054d2f3e7a"
+    },
+    {
+      "path": "Boltzmann/Molecule/OSurgery.lean",
+      "sha256": "ab36e5fbf6db8f895dc55ac3dd7dde99a425d8c4bc9ded36622c75141eab941c"
+    },
+    {
+      "path": "Boltzmann/Molecule/Cutting/Regular.lean",
+      "sha256": "691b080f2ffef17bcab05d267d72042f81121feb1445d17ba9024e7da4654377"
+    },
+    {
+      "path": "Boltzmann/Molecule/Cutting/Degree.lean",
+      "sha256": "e580fba8876f60ebeb306579a32f95642b7df42b134b0318cbd16def73b0c5ea"
+    }
+  ],
+  "public_declarations": [
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LeafIndex",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 37
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafData",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 42
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafWellFormed",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 51
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafIndexFintype",
+      "kind": "instance",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 59
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafList",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 68
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.mem_leafList",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 74
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafList_nodup",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 84
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtom",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 102
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtom_injective",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 113
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 127
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.mem_leafAtoms",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 131
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtom_inl",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 145
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtom_inr",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 149
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtom_inl_mem",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 154
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtom_inr_not_mem",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 161
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms_inl",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 168
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms_inr",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 182
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms_inl_subset",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 196
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms_inr_disjoint",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 202
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms_pairwiseDisjoint",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 212
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.exists_leaf_of_atom",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 230
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms_biUnion_univ",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 247
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalLeaf",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 257
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalComponentOfLeaf",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 266
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalData_eq_leaf",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "line": 276
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.Branch.cells",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 34
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.Branch.run_restriction",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 40
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.Branch.cutList",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 50
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.Branch.run_molecule",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 56
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.Branch.leafEquiv",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 69
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.Branch.cutEquiv",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 76
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.Branch.splitEquiv",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 85
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.branchEquivFin",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 93
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.instFintypeBranch",
+      "kind": "instance",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 100
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.card_branch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 103
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.SplitCertified",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 110
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.cells_existsUnique",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 119
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.cells_disjoint",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 143
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.iUnion_cells",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 150
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.Branch.measurableSet_cells",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 160
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.leafSplitting",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 171
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.leafSplitting_part_iff",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 177
+    },
+    {
+      "name": "Boltzmann.Molecule.RawIncidence.OperationTree.P818.measurable_leafSplitting_subCase",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "line": 192
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.optionalAtoms",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 39
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.optionalAtoms_of_ne",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 42
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.optionalAtoms_of_eq",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 46
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.optionalAtoms_map",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 50
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.outputAtomEmbedding",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 59
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.outputAtomEmbedding_apply",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 65
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.outputAtomEmbedding_mem_iff",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 71
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blocks",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 84
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms_leaf",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 92
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafList_leaf",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 98
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafList_cut",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 101
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms_comp_inl",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 110
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms_comp_inr",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 120
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.filter_ne_empty_map",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 130
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blocks_eq_filter_leafAtoms",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 141
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.childSelection",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 179
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.map_inter_childSelection",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 185
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.map_sdiff_childSelection",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 200
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.map_univ_output",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 216
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.graftAt",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 229
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blocks_graftAt",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 243
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.map_atoms_optional",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 353
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.map_atoms_cutAt",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 361
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Corresponds",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 376
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.corresponds_graftAt",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 382
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.corresponds_leaf",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "line": 405
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LegalCutList",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 52
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.legalCutList_of_legal",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 57
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.graftFold",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 67
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.corresponds_graftFold",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 72
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Branch.toCutTree",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 85
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.corresponds_toCutTree",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 92
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalLeafAtom",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 105
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalLeafAtom_injective",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 116
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.mem_range_terminalLeafAtom",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 128
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalAtom",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 157
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalAtom_injective",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 162
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalAtoms",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 168
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.mem_terminalAtoms",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 172
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalAtoms_subset_leafAtoms",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 189
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.moleculeComponent_eq_of_mem_atoms",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 197
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.mem_moleculeComponentAtoms_componentOfAtom",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 209
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalAtom_inl",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 224
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalAtom_inr",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 229
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalAtoms_inl",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 234
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalAtoms_inr",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 246
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalAtoms_disjoint",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 261
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.mem_leafAtoms_iff_terminal",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 300
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms_eq_biUnion_terminalAtoms",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 351
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafRank",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 363
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafRank_lt_length",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 371
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.getElem?_map_inl_append",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 385
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.getElem?_map_inr_append",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 392
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafList_getElem?_leafRank",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 400
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.optionalAtoms_length_le",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 409
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blocks_length_cut",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 414
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blockLeaf",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 426
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blocks_getElem?_blockLeaf",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 436
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafRank_blockLeaf_lt",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 481
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalEquivFin_lt_of_leafRank_lt",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 530
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalEquivFin_lt_of_block_lt",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 554
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafPresentations",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 568
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafMaskLift",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 586
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafSelection",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 592
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.treeConsumedMask_leaf",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 597
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.treeConsumedMask_cut",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 610
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafPresentations_inl",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 622
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafPresentations_inr",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 629
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafSelection_inl",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 636
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafSelection_inr",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 650
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.childMaskLift_union",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 664
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.childMaskLift_leafMaskLift_inl",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 670
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.childMaskLift_leafMaskLift_inr",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 678
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.treeConsumedMask_graftAt",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 691
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.treeConsumedMask_subset_graftAt",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "line": 758
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cuttingBranch",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "line": 64
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cells_cuttingBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "line": 70
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.eq_cuttingBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "line": 77
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.splitCertified_of_isCuttingSequence",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "line": 83
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.sum_branch_cutting",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "line": 90
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.literal_indicator_eq_sum_branches",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "line": 109
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.literal_le_sum_branches",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "line": 177
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cutting_sequence_after_deletion_le",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "line": 239
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cutting_sequence_literal_indicator_eq",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "line": 304
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cutting_sequence_literal_indicator_le",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "line": 342
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.branch_native_realization",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "line": 383
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.NoCut",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 48
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cutList_eq_nil_of_noCut",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 54
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.stageMap",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 68
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.measurable_stageMap",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 77
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.pullbackCell",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 87
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.measurableSet_pullbackCell",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 92
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.BranchChoices",
+      "kind": "structure",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 105
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.BranchChoices.measure",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 118
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LegalWord",
+      "kind": "structure",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 131
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LegalWord.IsLegal",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 149
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LegalWord.cutTree",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 154
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LegalWord.corresponds",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 161
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.literal_indicator_eq_sum_word",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "line": 178
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.graftLeaf",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 61
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.graftAt_eq_graftLeaf",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 73
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.liftTerminal",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 132
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalData_liftTerminal",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 149
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalAtoms_liftTerminal",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 163
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.coarsen",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 196
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.coarsen_eq",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 218
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.symm_coarsen",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 277
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.coarsen_lift",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 288
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalFixedParameters_lift",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 310
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.measurable_coarsen",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 349
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalCell",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 364
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.measurableSet_terminalCell",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 370
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalCell_graftLeaf",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 379
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged",
+      "kind": "inductive",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 395
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.normalize",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 412
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.splitCertified_normalize",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 419
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.Branch",
+      "kind": "inductive",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 435
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.finalTree",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 449
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.cumulativeCell",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 456
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.cutList",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 463
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.toBranch",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 469
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.ofBranch",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 475
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.ofBranch_toBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 485
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.toBranch_ofBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 492
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.branchEquiv",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 504
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.instFintypeBranch",
+      "kind": "instance",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 511
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.cutList_toBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 515
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.cells_toBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 523
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.cells_ofBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 533
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.graftFold_cutList",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 540
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.toCutTree_toBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 552
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.legal_toBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 561
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.legal_toBranch_initial",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 591
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.corresponds_finalTree",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "line": 598
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.ODeletionPrefixAppend.append",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 51
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.ODeletionPrefixAppend.stateTransport_append",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 56
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.stageMap_append",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 76
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.pullbackCell_append",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 83
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.stageMap_done",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 91
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.pullbackCell_done",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 96
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged",
+      "kind": "inductive",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 108
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.Branch",
+      "kind": "inductive",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 123
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.target",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 135
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.target_wellFormed",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 140
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.branchFintype",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 147
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.instFintypeBranch",
+      "kind": "instance",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 162
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.cutStaged",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 166
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.tree",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 173
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.tree_certified",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 178
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.traceFrom",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 184
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.trace",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 192
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.cumulativeCell",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 199
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.preSplit",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 212
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.noCut_preSplit",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 222
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.splitWellFormed_preimage",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 231
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.splitCertified_preSplit",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 237
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.toBranch",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 250
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.ofBranch",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 260
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.ofBranch_toBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 270
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.toBranch_ofBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 280
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.branchEquiv",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 296
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.cells_toBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 305
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.cells_ofBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 317
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.target_ofBranch_toBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 325
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.toWord",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 331
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.literal_indicator_eq_sum_staged",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "line": 350
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.stateTransport_update_site",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "line": 47
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.restoredObservable_step_done_indicator",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "line": 64
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.restoredObservable_indicator_stateTransport",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "line": 111
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.traceSchedule",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "line": 138
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.tracePresentations",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "line": 145
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.restoredObservable_append",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "line": 153
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.restoredObservable_append_indicator",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "line": 170
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.preimage_pullbackCell",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "line": 191
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.restoredObservable_indicator_pullbackCell",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "line": 204
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.literal_indicator_eq_sum_actual",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "line": 55
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.last_split_readback",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "line": 107
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.NoSplit",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "line": 140
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.isCuttingSequence_normalize",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "line": 146
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.cuttingBranch",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "line": 154
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.toBranch_cuttingBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "line": 160
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.toCutTree_cuttingBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "line": 170
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cutting_sequence_actual_eq",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "line": 181
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cutting_sequence_actual_after_deletion_le",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "line": 219
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.branch_native_realization_actual",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "line": 270
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.corresponds_actual",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "line": 311
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.whole_remainder_dead",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 87
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.legacy_top_free",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 94
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.legacy_portForm_top_free",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 103
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.legacy_bottom_fixed",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 117
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.legacy_portForm_bottom_fixed",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 130
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.orderedPort_bottom_lt",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 148
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.ordered_top_unselected_lowest_fixed",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 157
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.portClass",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 181
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.segmentOf",
+      "kind": "abbrev",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 187
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.bondCount",
+      "kind": "abbrev",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 192
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.localPort",
+      "kind": "abbrev",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 195
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.orderedIndex",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 200
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.atomOfIndex",
+      "kind": "abbrev",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 206
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.lowestAtom",
+      "kind": "abbrev",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 214
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.atomOfIndex_orderedIndex",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 218
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.lowest_iff",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 228
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.orderedIndex_not_mem_selectedIndices",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 249
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.broken_of_affected",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 265
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.partner_nonbond",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 282
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.data_top_fixed_raw",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 328
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.data_top_fixed_incidence",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 348
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.data_top_fixed_raw_of_lowestAtom",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 357
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.data_bottom_inherited",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 368
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.data_bottom_free",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 379
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.data_top_fixed",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 402
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.fixedOutputPort",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 414
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.output_top_fixed",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 421
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.pair_exchange",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 456
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.LowestO.pair_exchange_regular",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "line": 478
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.traceSchedule_append",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 40
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.tracePresentations_append",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 47
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.restoredObservable_step_done_mono",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 57
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.restoredObservable_mono",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 87
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.stagedRestoredObservable",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 113
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.measurable_stagedRestoredObservable",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 130
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.restored_eq_stagedRestoredObservable",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 150
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.coarsenTo",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 224
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.coarsenTo_eq",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 235
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.terminalCell_coarsenTo",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 249
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.finalCell",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 259
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.measurableSet_finalCell",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 266
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.cumulativeCell_eq_terminalCell_finalCell",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 284
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.literal_indicator_eq_sum_restoredForm",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 305
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.literal_indicator_le_sum_restoredForm",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 358
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.ne_empty_of_mem_blocks",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 391
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafAtoms_blockLeaf_ne_empty",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 397
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.univ_output_eq_empty",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 405
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blocks_graftLeaf_of_atomFree",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 415
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalDistributionMeasure_graftLeaf",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "line": 456
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.literal_le_sum_target_finalCell",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 41
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.cumulativeCell_cuttingBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 108
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.finalCell_cuttingBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 115
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.eq_cuttingBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 122
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.sum_branch_cutting",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 129
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.NoSplit",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 142
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.cuttingBranch",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 148
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.eq_cuttingBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 153
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.cutStaged_cuttingBranch_noSplit",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 160
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.cumulativeCell_cuttingBranch",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 167
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.sum_branch_cutting",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 176
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cutting_sequence_actual_eq_restored",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 189
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cutAll",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 231
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.pieceRemainder",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 240
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.pieceRemainder_map",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 243
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blocks_cutAll",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 252
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.graftAll",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 299
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blocks_foldr_graftAt",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 303
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blocks_graftAll",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 333
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blocks_cutAll_eq_graftAll",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 340
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutMolecule.cutAll",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 347
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.corresponds_cutAll",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 354
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalDistributionMeasure_cutAll",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "line": 369
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.graftLeaf_inter_leafAtoms",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 54
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.blocks_getElem_blockLeaf",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 84
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.graftAt_inter_block",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 90
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cutDown",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 100
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.noSplit_cutDown",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 111
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.finalTree_cutDown",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 119
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.finalTree_cutDown_all",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 138
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.thenCut",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 150
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.noSplit_thenCut",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 156
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.finalTree_thenCut",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 164
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.paperCuts",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 178
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.noSplit_paperCuts",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 187
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.finalTree_paperCuts",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 196
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.paper_cutting_sequence_eq",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 213
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.paper_cutting_sequence_after_deletion_le",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 251
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.not_mem_removedEdges_of_end_at",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 306
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.edgeAtAtomOnSide_target",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 320
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.serialAt_target",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 335
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.ODeletion.target_isRegular",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 348
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.ODeletionPrefix.target_isRegular",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 405
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.leafData_isRegular",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "line": 414
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.WholeCutCoordinates",
+      "kind": "abbrev",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 37
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalCoordinateTransport",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 43
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalCoordinateTransport_chart",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 49
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalCoordinateTransport_readback",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 61
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalCell_transport",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 73
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.splitWellFormed_terminalCoordinateTransport",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 85
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalCell_cutAll_on_graftAll",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 96
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalCell_refinement_on_original",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 107
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.terminalDistributionMeasure_same_source",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 131
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.lintegral_terminalCoordinateTransport",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 143
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.wholeCutThen",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 166
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.CutStaged.wholeCutThenSplit",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "line": 176
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.incomingContactSupport",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 48
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.measurableSet_incomingContactSupport",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 51
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.mem_incomingContactSupport_iff",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 56
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.incomingContactTime",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 82
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.measurable_incomingContactTime",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 86
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.incomingContactTime_of_contact",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 91
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.overlapClockKernel_eq_dirac_of_contact",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 107
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.overlapClockKernel_eq_zero_of_not_contact",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 134
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.lintegral_overlapClockKernel_eq_contact_indicator",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 145
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.deletionContactSupport",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 173
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.measurableSet_deletionContactSupport",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 179
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.contactExpansion",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 188
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.measurable_contactExpansion",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 196
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.contactExpansion_phase",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 212
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.contactExpansion_retainedClock",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 219
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.stateTransport_contactExpansion",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 241
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.restoredObservable_step_eq_contact_indicator",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 251
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.restoredObservable_step_le_contactExpansion",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 278
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.contactExpansion_stateTransport_of_regular",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 294
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.prefixContactExpansion",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 333
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.measurable_prefixContactExpansion",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 344
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.prefixContactExpansion_phase",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 357
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.stateTransport_prefixContactExpansion",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 377
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.restoredObservable_le_prefixContactExpansion",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 397
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.restoredObservable_prefix_le",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 426
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.prefixContactExpansion_stateTransport_of_regular",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 440
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualODeletionContactReconstruction.lintegral_actualRegular_le_prefixContactExpansion",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "line": 467
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.measurableSet_cumulativeCell",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 42
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.branchOriginalReader",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 55
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.measurable_branchOriginalReader",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 66
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.branchOriginalReader_on_regular",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 77
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.branchOriginalQ",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 94
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.measurable_branchOriginalQ",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 102
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.branchOriginalCell",
+      "kind": "def",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 111
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.measurableSet_branchOriginalCell",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 122
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.branchOriginalInput_eq_mul_indicator",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 136
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.Staged.branchOriginalInput_eq_cutIndicator",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 155
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.literal_indicator_le_sum_sameOriginal",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 195
+    },
+    {
+      "name": "Boltzmann.Molecule.ActualProfileCutTree.P818.cutting_sequence_le_sameOriginal",
+      "kind": "theorem",
+      "path": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "line": 245
+    }
+  ],
+  "validation_status": "PASS: 17 production modules and both umbrella baselines built and strictly checked; unchanged canonical full verification passed on C854 and C855. Only completion documentation and provenance are finalized after the gate.",
+  "production_receipts": [
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "source_sha256": "7d965e62962be9b6f74d6400adec055e87030cc24f050596c6ae4df3d77ecd3f",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationLeaves"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 52.748,
+      "log": "tmp/fable-chapter8/logs/ActualOperationLeaves-build-1790316539492195000.log",
+      "log_sha256": "9ab95d36ab502f4c6071de16ba263afc270850f96be1e0bf9000e0a0519673a1",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "c72900ebc4ff9921bf40581e1a34da9abda0faf102a1fa185d4b781ae710ec4c"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationLeaves.lean",
+      "source_sha256": "7d965e62962be9b6f74d6400adec055e87030cc24f050596c6ae4df3d77ecd3f",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationLeaves.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 17.207,
+      "log": "tmp/fable-chapter8/logs/ActualOperationLeaves-strict-1790316592262336000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "c72900ebc4ff9921bf40581e1a34da9abda0faf102a1fa185d4b781ae710ec4c"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "source_sha256": "66b56d1a398719227ecdc9bc48f2cf4f49aa5e8fc5a9e1955911f100bbc86143",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualSplittingOperationTree"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 5.953,
+      "log": "tmp/fable-chapter8/logs/ActualSplittingOperationTree-build-1790316609489314000.log",
+      "log_sha256": "4a1ddecaecf4b7675dbbaeb06353aee33d856b4d9dcce92723d1c66edcbd69e8",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "156346e3f985f7f9ce3da1d8b4999f2ab9c1a6d1625657fb2af6ca43c37cf78f"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualSplittingOperationTree.lean",
+      "source_sha256": "66b56d1a398719227ecdc9bc48f2cf4f49aa5e8fc5a9e1955911f100bbc86143",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualSplittingOperationTree.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 3.986,
+      "log": "tmp/fable-chapter8/logs/ActualSplittingOperationTree-strict-1790316615460693000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "156346e3f985f7f9ce3da1d8b4999f2ab9c1a6d1625657fb2af6ca43c37cf78f"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "source_sha256": "d8da3b59e7e535b1cc1f2c5d62002d35c8c99433798dcb44e2c949de27e62e04",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationGraft"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 39.684,
+      "log": "tmp/fable-chapter8/logs/ActualOperationGraft-build-1790316619461396000.log",
+      "log_sha256": "8789596f5505ad7c80b16d3457ceee0187822e86363e8d147437970370f9c4bd",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "bbcbc45a00d5d60c63f88732ba123fd74a43f78e0239830294024a227ae8d35b"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationGraft.lean",
+      "source_sha256": "d8da3b59e7e535b1cc1f2c5d62002d35c8c99433798dcb44e2c949de27e62e04",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationGraft.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 17.233,
+      "log": "tmp/fable-chapter8/logs/ActualOperationGraft-strict-1790316659168079000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "bbcbc45a00d5d60c63f88732ba123fd74a43f78e0239830294024a227ae8d35b"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "source_sha256": "1315a3994a101ae8d2eca3ac89952205e7fa55ae203ed4e51a0b7dbe26308ba7",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationBranch"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 30.478,
+      "log": "tmp/fable-chapter8/logs/ActualOperationBranch-build-1790316676419156000.log",
+      "log_sha256": "5c54006f10a0c9be1f9fd1380fcac69c0c32593224aa7fb691a634436c7cafd3",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "7951786667a03987e437e376fd5ac627ed4f633712a653c4bbc12f2842d32449"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationBranch.lean",
+      "source_sha256": "1315a3994a101ae8d2eca3ac89952205e7fa55ae203ed4e51a0b7dbe26308ba7",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationBranch.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 17.649,
+      "log": "tmp/fable-chapter8/logs/ActualOperationBranch-strict-1790316706916128000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "7951786667a03987e437e376fd5ac627ed4f633712a653c4bbc12f2842d32449"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "source_sha256": "ff46e06b3768d047203e8d50640934ddf3ab48c0e1ad266d70cc7cc068d3e5f2",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationAssembly"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 44.761,
+      "log": "tmp/fable-chapter8/logs/ActualOperationAssembly-build-1790316724579939000.log",
+      "log_sha256": "638eacd66a76fb3c334a30c2965ea6645b725a7ac1d44592105cbcff48a603b4",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "7d33fe3398ae4fe0e80f7a2b00ff0d4abe15b5a25c884d32de66366bdfd35f9c"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationAssembly.lean",
+      "source_sha256": "ff46e06b3768d047203e8d50640934ddf3ab48c0e1ad266d70cc7cc068d3e5f2",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationAssembly.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 35.453,
+      "log": "tmp/fable-chapter8/logs/ActualOperationAssembly-strict-1790316769375065000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "7d33fe3398ae4fe0e80f7a2b00ff0d4abe15b5a25c884d32de66366bdfd35f9c"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "source_sha256": "0dc5e988f36f2c4b9bd8eeabc5a784b64a11ae8a7fcda51648b31e36f4424436",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationWord"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 65.12,
+      "log": "tmp/fable-chapter8/logs/ActualOperationWord-build-1790316804851872000.log",
+      "log_sha256": "43cb3d5a4140c4d9d049fc70499d672dd638da6e4522b9296a41d23530f454cd",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "219b140dc3a51028ab9d23e1b78102f6e5823cf5f59cbecc725ecd94ba9c7c0d"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationWord.lean",
+      "source_sha256": "0dc5e988f36f2c4b9bd8eeabc5a784b64a11ae8a7fcda51648b31e36f4424436",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationWord.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 26.001,
+      "log": "tmp/fable-chapter8/logs/ActualOperationWord-strict-1790316870009909000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "219b140dc3a51028ab9d23e1b78102f6e5823cf5f59cbecc725ecd94ba9c7c0d"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "source_sha256": "83d29f2e12d4c86fb51010c6cb9c7eae6937f214b6f9467f6a2fa620a604467b",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationRefinement"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 73.742,
+      "log": "tmp/fable-chapter8/logs/ActualOperationRefinement-build-1790316896090877000.log",
+      "log_sha256": "9a284ea3ad326ffde4993b88315023b07aede1a42de7a9e2852d46ce99376379",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "d7ec4449fac5579fa773f223c065dc1ce6fd2edcdb7025202ec8350a7cc3b8aa"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationRefinement.lean",
+      "source_sha256": "83d29f2e12d4c86fb51010c6cb9c7eae6937f214b6f9467f6a2fa620a604467b",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationRefinement.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 28.519,
+      "log": "tmp/fable-chapter8/logs/ActualOperationRefinement-strict-1790316969856032000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "d7ec4449fac5579fa773f223c065dc1ce6fd2edcdb7025202ec8350a7cc3b8aa"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "source_sha256": "f3a12289d06d6518def91a28273e84d30cce0f7e6e5d16348528a3d233d773ed",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationStaged"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 58.307,
+      "log": "tmp/fable-chapter8/logs/ActualOperationStaged-build-1790316998444934000.log",
+      "log_sha256": "72e2e5b2927a3af26e799dab9ba800a4c3903e06d0b666d7b31da6804087927b",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "a6d93c5312fd8ed8b3f7a04d0b04fc9e9ccb999fbd133091dab73d96be2821a6"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationStaged.lean",
+      "source_sha256": "f3a12289d06d6518def91a28273e84d30cce0f7e6e5d16348528a3d233d773ed",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationStaged.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 21.509,
+      "log": "tmp/fable-chapter8/logs/ActualOperationStaged-strict-1790317056772232000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "a6d93c5312fd8ed8b3f7a04d0b04fc9e9ccb999fbd133091dab73d96be2821a6"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "source_sha256": "2c02bca04fa51d1571b52d89b436bc9bcc6a7ccfc81f137fb7b3d7d784b7c9ff",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationReadback"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 32.086,
+      "log": "tmp/fable-chapter8/logs/ActualOperationReadback-build-1790317078301159000.log",
+      "log_sha256": "47cb51649b02f02eb5b4db0040bf2729d6e20e502d8a4ed9dd7887f2dbe6bc19",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "97693d9f78ca16c54b572f91b1d48d497195eb84c5519f3d858484ff6db0c40c"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationReadback.lean",
+      "source_sha256": "2c02bca04fa51d1571b52d89b436bc9bcc6a7ccfc81f137fb7b3d7d784b7c9ff",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationReadback.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 19.066,
+      "log": "tmp/fable-chapter8/logs/ActualOperationReadback-strict-1790317110406170000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "97693d9f78ca16c54b572f91b1d48d497195eb84c5519f3d858484ff6db0c40c"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "source_sha256": "d16128020bb9c81ecac47020117420cb6526f0daadbfd7b3bb39d0773b54aac9",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationFinal"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 43.537,
+      "log": "tmp/fable-chapter8/logs/ActualOperationFinal-build-1790317129497817000.log",
+      "log_sha256": "a49ecc59a8b2e45d3d63ca428bd9ba864e3750e1a8112d0a5645ed403dfbdce4",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "170e047b1a364e3df942d275cc2609cf78bcc1595a5d00c28827297d5ff6638d"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationFinal.lean",
+      "source_sha256": "d16128020bb9c81ecac47020117420cb6526f0daadbfd7b3bb39d0773b54aac9",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationFinal.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 21.963,
+      "log": "tmp/fable-chapter8/logs/ActualOperationFinal-strict-1790317173054040000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "170e047b1a364e3df942d275cc2609cf78bcc1595a5d00c28827297d5ff6638d"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "source_sha256": "78058c5cabbd76e901162e2cd7253257e12b710d2cd7b1ea9ad4ae3ce256617c",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualLowestOPortComparison"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 36.871,
+      "log": "tmp/fable-chapter8/logs/ActualLowestOPortComparison-build-1790317195093805000.log",
+      "log_sha256": "3ba2342e031d7d98135af16e8e1efa009b50b0ccc20ccda473ff632a080b765b",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "a4181cef997009fbca5db24318bff65cae8a5215fdb0928f6da3dafa5318a790"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualLowestOPortComparison.lean",
+      "source_sha256": "78058c5cabbd76e901162e2cd7253257e12b710d2cd7b1ea9ad4ae3ce256617c",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualLowestOPortComparison.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 24.016,
+      "log": "tmp/fable-chapter8/logs/ActualLowestOPortComparison-strict-1790317231985859000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "a4181cef997009fbca5db24318bff65cae8a5215fdb0928f6da3dafa5318a790"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "source_sha256": "888f9555130f8b07b5e65f96693a1d83d09906f2d3f0894b66dac7d3b7594729",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationObservable"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 45.727,
+      "log": "tmp/fable-chapter8/logs/ActualOperationObservable-build-1790317256048285000.log",
+      "log_sha256": "0e907f69a600b270558f599ff75d89a0909e105e605a0c31c3dda6b756779a3a",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "340ae4458dc12b24197f555eb9a14301d62e0aca53c49ab0446868dd2afcfd80"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationObservable.lean",
+      "source_sha256": "888f9555130f8b07b5e65f96693a1d83d09906f2d3f0894b66dac7d3b7594729",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationObservable.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 20.799,
+      "log": "tmp/fable-chapter8/logs/ActualOperationObservable-strict-1790317301798278000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "340ae4458dc12b24197f555eb9a14301d62e0aca53c49ab0446868dd2afcfd80"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "source_sha256": "4f1121dee06334fb7fb5ecfcd40b01251dd19aace382ea6213b1b91b7eb4a9fe",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationCutSequence"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 82.635,
+      "log": "tmp/fable-chapter8/logs/ActualOperationCutSequence-build-1790317322622420000.log",
+      "log_sha256": "51d8c4cce5e1bd63a3984a67a44ea0b391fb4e3385706f512fe3fb6bfe67ffc7",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "c988a0503eeedd520dad24189fd2fd8f86ad4ab3c26ea6909127a8e7e9601ecc"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationCutSequence.lean",
+      "source_sha256": "4f1121dee06334fb7fb5ecfcd40b01251dd19aace382ea6213b1b91b7eb4a9fe",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationCutSequence.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 40.231,
+      "log": "tmp/fable-chapter8/logs/ActualOperationCutSequence-strict-1790317405363732000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "c988a0503eeedd520dad24189fd2fd8f86ad4ab3c26ea6909127a8e7e9601ecc"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "source_sha256": "7b031c0382802e0fa10931966101494d44e8cd716994bf909ed293b32dca4240",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationWholeCuts"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 43.725,
+      "log": "tmp/fable-chapter8/logs/ActualOperationWholeCuts-build-1790317445622649000.log",
+      "log_sha256": "0f7623c090be9608ed31c87d8b2bb30b558ef4ee324e3942014811fa4dec216b",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "3dfe1f276f371082005a1db5bc4fd00b6ee32a0dd293e5750a0a5983fd7d0b01"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationWholeCuts.lean",
+      "source_sha256": "7b031c0382802e0fa10931966101494d44e8cd716994bf909ed293b32dca4240",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationWholeCuts.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 38.228,
+      "log": "tmp/fable-chapter8/logs/ActualOperationWholeCuts-strict-1790317489371749000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "3dfe1f276f371082005a1db5bc4fd00b6ee32a0dd293e5750a0a5983fd7d0b01"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "source_sha256": "7c0f1e99b5f2f9c57098395886ef2a514992670c7d5735796ce4cd7af38e02a7",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationWholeCutTransport"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 53.226,
+      "log": "tmp/fable-chapter8/logs/ActualOperationWholeCutTransport-build-1790317527618465000.log",
+      "log_sha256": "99f843a6ab388c840ea71eda58ccaca37bc1502be73f90839fdd78a9108e8eed",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "df39b18211f2b980f79f2a1753a2d6a585e716409ec6ead104e44e68bcc3908b"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean",
+      "source_sha256": "7c0f1e99b5f2f9c57098395886ef2a514992670c7d5735796ce4cd7af38e02a7",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 68.002,
+      "log": "tmp/fable-chapter8/logs/ActualOperationWholeCutTransport-strict-1790317580958138000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "df39b18211f2b980f79f2a1753a2d6a585e716409ec6ead104e44e68bcc3908b"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "source_sha256": "b52d6e2ce2b5c23b3f2c3fc3f0078f2376a7cadb0ee44a4e69fe8c303cdbed21",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualDeletionContactReconstruction"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 1,
+      "seconds": 57.385,
+      "log": "tmp/fable-chapter8/logs/ActualDeletionContactReconstruction-build-1790317665359695000.log",
+      "log_sha256": "110b860c4ed7509f6fef1aa457786864d13f7b82e7909b4e45dc2de4333bbac3",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "source_sha256": "d55b6ca2a7d5053886811ccb0cb6dbadc47b74fb7200cfa6cc2f6a69766096af",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualDeletionContactReconstruction"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 1,
+      "seconds": 54.475,
+      "log": "tmp/fable-chapter8/logs/ActualDeletionContactReconstruction-build-1790317747233116000.log",
+      "log_sha256": "cffff81087cec1a0d91229a3e716058c2295ea134af6c373188953471b59b46d",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "source_sha256": "d8305d69468a34c8e45f4ac19b85507110267091969ac2565e3f651b8a41059a",
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualDeletionContactReconstruction"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": null,
+      "interrupted": true,
+      "completion_evidence": "Turn interrupted; process no longer exists, log empty, no observed exit. Not counted as success.",
+      "log": "tmp/fable-chapter8/logs/ActualDeletionContactReconstruction-build-1790317831286457000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "source_sha256": "d8305d69468a34c8e45f4ac19b85507110267091969ac2565e3f651b8a41059a",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualDeletionContactReconstruction"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 57.027,
+      "log": "tmp/fable-chapter8/logs/ActualDeletionContactReconstruction-build-1790317956059889000.log",
+      "log_sha256": "78ef2382712818e731f987c59b032efd4663564d6ffacbb1eb4ca5a748dcb2a9",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "72aa598f7d3e1441fe2aa3b94f5eb39c8908a720c5316cb32334bc59bb2f5dab"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean",
+      "source_sha256": "d8305d69468a34c8e45f4ac19b85507110267091969ac2565e3f651b8a41059a",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 20.864,
+      "log": "tmp/fable-chapter8/logs/ActualDeletionContactReconstruction-strict-1790318013109629000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "72aa598f7d3e1441fe2aa3b94f5eb39c8908a720c5316cb32334bc59bb2f5dab"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "source_sha256": "27e2e1598023a2c578cb86eefb2aee2bb9e18166f81a15268378ae490ecb9654",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationSameObservable"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 1,
+      "seconds": 38.178,
+      "log": "tmp/fable-chapter8/logs/ActualOperationSameObservable-build-1790318033999882000.log",
+      "log_sha256": "9e7f028733d2ab3904a60d9f8d85fbd43cad14384b6fdc2e1b9e05888ba84f15",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "source_sha256": "824f38b514b1ee6ec99c2212602c96c69192e40104663027e92c5ca97f72f47d",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann.Molecule.ActualOperationSameObservable"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 66.834,
+      "log": "tmp/fable-chapter8/logs/ActualOperationSameObservable-build-1790318293909070000.log",
+      "log_sha256": "576630fa9428f48d5a2b3fa9c506e10beecdc631934c091aed3b314a54bfe269",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "72f4c6d76548b3f710ec72e0a1b1750dc1539a8060746cf1a4334beb28a84cfd"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann/Molecule/ActualOperationSameObservable.lean",
+      "source_sha256": "824f38b514b1ee6ec99c2212602c96c69192e40104663027e92c5ca97f72f47d",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann/Molecule/ActualOperationSameObservable.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 49.279,
+      "log": "tmp/fable-chapter8/logs/ActualOperationSameObservable-strict-1790318360857730000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "72f4c6d76548b3f710ec72e0a1b1750dc1539a8060746cf1a4334beb28a84cfd"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann.lean",
+      "source_sha256": "96a10466dfebb0b55c86a0c8ebe4d45eba5ae28c14451cc3b8007f451b193605",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 74.349,
+      "log": "tmp/fable-chapter8/logs/Boltzmann-build-1790318410204082000.log",
+      "log_sha256": "7b16b7ae02e2beff153d35f22c995d88119eb69b797e77b22ff57df31faecde4",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "e72524daa876499f8ae9e5cf6d7435c4b435043fb9bcbc1290bc1de6530c3bae"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann.lean",
+      "source_sha256": "96a10466dfebb0b55c86a0c8ebe4d45eba5ae28c14451cc3b8007f451b193605",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 43.629,
+      "log": "tmp/fable-chapter8/logs/Boltzmann-strict-1790318484576358000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+      "olean_sha256": "e72524daa876499f8ae9e5cf6d7435c4b435043fb9bcbc1290bc1de6530c3bae"
+    },
+    {
+      "mode": "build",
+      "source": "Boltzmann.lean",
+      "source_sha256": "ac7c6bfd47e35a782d62d544a6ea3dee8d43a620c3b48014fa9f6d36a342262a",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "build",
+        "+Boltzmann"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 176.545,
+      "log": "tmp/fable-chapter8/logs/Boltzmann-build-1790318816839726000.log",
+      "log_sha256": "de0d8e0d07dc7e14f548c5b36f6257b970e764590a9a6519784d0d1b35820c14",
+      "head": "9a3ad42f916ae103042901c9e36b3873ba94997f",
+      "olean_sha256": "80f9c21453782902ce8af5dfd0f4b71b804bc393bf91b4e3068bbbf823361ff5"
+    },
+    {
+      "mode": "strict",
+      "source": "Boltzmann.lean",
+      "source_sha256": "ac7c6bfd47e35a782d62d544a6ea3dee8d43a620c3b48014fa9f6d36a342262a",
+      "source_unchanged": true,
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "lake",
+        "env",
+        "lean",
+        "--trust=0",
+        "-DwarningAsError=true",
+        "-DautoImplicit=false",
+        "-j1",
+        "Boltzmann.lean"
+      ],
+      "environment": {
+        "LEAN_NUM_THREADS": "1"
+      },
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 40.233,
+      "log": "tmp/fable-chapter8/logs/Boltzmann-strict-1790318993412272000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "9a3ad42f916ae103042901c9e36b3873ba94997f",
+      "olean_sha256": "80f9c21453782902ce8af5dfd0f4b71b804bc393bf91b4e3068bbbf823361ff5"
+    }
+  ],
+  "independent_reviews": {
+    "semantic": "PASS, with strict incoming regular-source and joint-distribution scope.",
+    "record_sha256": "a3c181c8685328777c936018f7dd58c83c5f8004939f16b0d8665ddcc8f1113a",
+    "receipt_qa": "PASS: all 42 production receipts (38 successful, 3 failed, 1 interrupted), both canonical gates, source and log hashes, 17 source-to-production mappings, 42 dependencies, 373 unique registrations, C855 additive merge and the first four completion-document checks independently verified. Historical and subsequent author-draft observations are distinguished.",
+    "final_scope_qa": "PASS: closure remains within the existing strict incoming regular-source and Remark 8.15 joint-distribution interpretation; no physical/every-fixed or remote-publication claim.",
+    "cache_provenance_path": "tmp/fable-chapter8/cache-provenance.json",
+    "cache_provenance_sha256": "d18689167b73f6ed922daf9bc422e0ec16305fc576d05d8a6a770bdbee47f00e",
+    "final_version_wording_qa": "PASS: historical 563-line conditional route and subsequent 829-line image route correctly distinguished; the handoff observation is attributed only to the first inspection.",
+    "final_scope_document_sha256": "18bbf49ad3fb20f0e74d603b50c178f5a40d76b8389969fa0bd5a287e0c2aa85"
+  },
+  "local_evidence_root": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration/tmp/fable-chapter8",
+  "publication_status": "Local validation record; remote main publication is confirmed separately by the sole main integration owner.",
+  "initial_baseline": {
+    "checkpoint": "C854",
+    "commit": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+    "tree": "ab334891b82a38307080dc5ba3ff050d5fa45a73"
+  },
+  "baseline": {
+    "checkpoint": "C855",
+    "commit": "b86fe7f3ecf29de1aa3cd3f644d29bbc16334c55",
+    "tree": "f65af3a27098fa80f668829a1950e782b04b90e9"
+  },
+  "canonical_gate_C854": {
+    "command": [
+      "nice",
+      "-n",
+      "10",
+      "bash",
+      "scripts/verify.sh"
+    ],
+    "environment": {
+      "LEAN_NUM_THREADS": "1"
+    },
+    "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+    "exit": 0,
+    "seconds": 221.494,
+    "log": "tmp/fable-chapter8/logs/full-gate-1790318534521127000.log",
+    "log_sha256": "88467c75961ab8a53020d15e362d2fe7519cf9c375bb78f3d2a1ea7e9b17fd7e",
+    "source_tree_unchanged": true,
+    "changed_paths": [],
+    "baseline_head": "e338415ad3b1b8a6c63efb5af47b7a25ce277047",
+    "receipt_sha256": "10e92d86e6429299076235a815b4ff556a666dd937e94265d4c585d09976e7c3",
+    "receipt_path": "tmp/fable-chapter8/full-gate-C854-receipt.json",
+    "validated_files_count": 7288,
+    "validated_integration_files": {
+      "Boltzmann.lean": "96a10466dfebb0b55c86a0c8ebe4d45eba5ae28c14451cc3b8007f451b193605",
+      "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean": "d8305d69468a34c8e45f4ac19b85507110267091969ac2565e3f651b8a41059a",
+      "Boltzmann/Molecule/ActualLowestOPortComparison.lean": "78058c5cabbd76e901162e2cd7253257e12b710d2cd7b1ea9ad4ae3ce256617c",
+      "Boltzmann/Molecule/ActualOperationAssembly.lean": "ff46e06b3768d047203e8d50640934ddf3ab48c0e1ad266d70cc7cc068d3e5f2",
+      "Boltzmann/Molecule/ActualOperationBranch.lean": "1315a3994a101ae8d2eca3ac89952205e7fa55ae203ed4e51a0b7dbe26308ba7",
+      "Boltzmann/Molecule/ActualOperationCutSequence.lean": "4f1121dee06334fb7fb5ecfcd40b01251dd19aace382ea6213b1b91b7eb4a9fe",
+      "Boltzmann/Molecule/ActualOperationFinal.lean": "d16128020bb9c81ecac47020117420cb6526f0daadbfd7b3bb39d0773b54aac9",
+      "Boltzmann/Molecule/ActualOperationGraft.lean": "d8da3b59e7e535b1cc1f2c5d62002d35c8c99433798dcb44e2c949de27e62e04",
+      "Boltzmann/Molecule/ActualOperationLeaves.lean": "7d965e62962be9b6f74d6400adec055e87030cc24f050596c6ae4df3d77ecd3f",
+      "Boltzmann/Molecule/ActualOperationObservable.lean": "888f9555130f8b07b5e65f96693a1d83d09906f2d3f0894b66dac7d3b7594729",
+      "Boltzmann/Molecule/ActualOperationReadback.lean": "2c02bca04fa51d1571b52d89b436bc9bcc6a7ccfc81f137fb7b3d7d784b7c9ff",
+      "Boltzmann/Molecule/ActualOperationRefinement.lean": "83d29f2e12d4c86fb51010c6cb9c7eae6937f214b6f9467f6a2fa620a604467b",
+      "Boltzmann/Molecule/ActualOperationSameObservable.lean": "824f38b514b1ee6ec99c2212602c96c69192e40104663027e92c5ca97f72f47d",
+      "Boltzmann/Molecule/ActualOperationStaged.lean": "f3a12289d06d6518def91a28273e84d30cce0f7e6e5d16348528a3d233d773ed",
+      "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean": "7c0f1e99b5f2f9c57098395886ef2a514992670c7d5735796ce4cd7af38e02a7",
+      "Boltzmann/Molecule/ActualOperationWholeCuts.lean": "7b031c0382802e0fa10931966101494d44e8cd716994bf909ed293b32dca4240",
+      "Boltzmann/Molecule/ActualOperationWord.lean": "0dc5e988f36f2c4b9bd8eeabc5a784b64a11ae8a7fcda51648b31e36f4424436",
+      "Boltzmann/Molecule/ActualSplittingOperationTree.lean": "66b56d1a398719227ecdc9bc48f2cf4f49aa5e8fc5a9e1955911f100bbc86143",
+      "blueprint/lean_decls": "8d1954d54a1adcb7aa72db14659117d53d5cc14d58ac54dcf4c9834a52a60290",
+      "scripts/AxiomAudit.lean": "04f3e59faef28a69eef579ddde5e6fc54bd872f2a44a391893ebfcf46f085eb4"
+    }
+  },
+  "canonical_gate_C855": {
+    "command": [
+      "nice",
+      "-n",
+      "10",
+      "bash",
+      "scripts/verify.sh"
+    ],
+    "environment": {
+      "LEAN_NUM_THREADS": "1"
+    },
+    "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+    "exit": 0,
+    "seconds": 269.668,
+    "log": "tmp/fable-chapter8/logs/full-gate-1790319040060903000.log",
+    "log_sha256": "39f12c10f0b885421edc431e9088da6dcf2b0de6c7859123da2fdfd33cff3389",
+    "source_tree_unchanged": true,
+    "changed_paths": [],
+    "baseline_head": "9a3ad42f916ae103042901c9e36b3873ba94997f",
+    "receipt_sha256": "8acae8c56911eb1a8ba8705c7c2e8408f71e4794bb9ebece01197225ebe847b6",
+    "receipt_path": "tmp/fable-chapter8/full-gate-C855-receipt.json",
+    "validated_files_count": 7292,
+    "validated_integration_files": {
+      "Boltzmann/Molecule/ActualOperationLeaves.lean": "7d965e62962be9b6f74d6400adec055e87030cc24f050596c6ae4df3d77ecd3f",
+      "Boltzmann/Molecule/ActualSplittingOperationTree.lean": "66b56d1a398719227ecdc9bc48f2cf4f49aa5e8fc5a9e1955911f100bbc86143",
+      "Boltzmann/Molecule/ActualOperationGraft.lean": "d8da3b59e7e535b1cc1f2c5d62002d35c8c99433798dcb44e2c949de27e62e04",
+      "Boltzmann/Molecule/ActualOperationBranch.lean": "1315a3994a101ae8d2eca3ac89952205e7fa55ae203ed4e51a0b7dbe26308ba7",
+      "Boltzmann/Molecule/ActualOperationAssembly.lean": "ff46e06b3768d047203e8d50640934ddf3ab48c0e1ad266d70cc7cc068d3e5f2",
+      "Boltzmann/Molecule/ActualOperationWord.lean": "0dc5e988f36f2c4b9bd8eeabc5a784b64a11ae8a7fcda51648b31e36f4424436",
+      "Boltzmann/Molecule/ActualOperationRefinement.lean": "83d29f2e12d4c86fb51010c6cb9c7eae6937f214b6f9467f6a2fa620a604467b",
+      "Boltzmann/Molecule/ActualOperationStaged.lean": "f3a12289d06d6518def91a28273e84d30cce0f7e6e5d16348528a3d233d773ed",
+      "Boltzmann/Molecule/ActualOperationReadback.lean": "2c02bca04fa51d1571b52d89b436bc9bcc6a7ccfc81f137fb7b3d7d784b7c9ff",
+      "Boltzmann/Molecule/ActualOperationFinal.lean": "d16128020bb9c81ecac47020117420cb6526f0daadbfd7b3bb39d0773b54aac9",
+      "Boltzmann/Molecule/ActualLowestOPortComparison.lean": "78058c5cabbd76e901162e2cd7253257e12b710d2cd7b1ea9ad4ae3ce256617c",
+      "Boltzmann/Molecule/ActualOperationObservable.lean": "888f9555130f8b07b5e65f96693a1d83d09906f2d3f0894b66dac7d3b7594729",
+      "Boltzmann/Molecule/ActualOperationCutSequence.lean": "4f1121dee06334fb7fb5ecfcd40b01251dd19aace382ea6213b1b91b7eb4a9fe",
+      "Boltzmann/Molecule/ActualOperationWholeCuts.lean": "7b031c0382802e0fa10931966101494d44e8cd716994bf909ed293b32dca4240",
+      "Boltzmann/Molecule/ActualOperationWholeCutTransport.lean": "7c0f1e99b5f2f9c57098395886ef2a514992670c7d5735796ce4cd7af38e02a7",
+      "Boltzmann/Molecule/ActualDeletionContactReconstruction.lean": "d8305d69468a34c8e45f4ac19b85507110267091969ac2565e3f651b8a41059a",
+      "Boltzmann/Molecule/ActualOperationSameObservable.lean": "824f38b514b1ee6ec99c2212602c96c69192e40104663027e92c5ca97f72f47d",
+      "Boltzmann.lean": "ac7c6bfd47e35a782d62d544a6ea3dee8d43a620c3b48014fa9f6d36a342262a",
+      "blueprint/lean_decls": "ee7bbc26aae8c2d6976ac77ceb0dfd69bbee53500e9477451719d34f2e2e70ce",
+      "scripts/AxiomAudit.lean": "8ddeca8aacbe0c8d404e98f3c45686002c2b567fbc9f7cc4ec30a4d6c8d6f858"
+    },
+    "summary_lines": [
+      "[1/10] Full build",
+      "Build completed successfully (14848 jobs).",
+      "[2/10] Generated umbrella imports",
+      "Umbrella import check passed (6192 modules).",
+      "[3/10] Incomplete-proof and trust audit",
+      "Trust audit passed (6193 Lean files).",
+      "[4/10] Import DAG and layer boundaries",
+      "Import-layer check passed (6192 modules, 13606 internal edges).",
+      "[5/10] Public theorem axiom audit",
+      "Axiom audit passed (37475 declarations; permitted axioms used: Classical.choice, Quot.sound, propext).",
+      "[6/10] English-only project documentation",
+      "English-documentation check passed (375 files).",
+      "[7/10] Documentation links and declaration deep links",
+      "Documentation-link check passed (380 files, 6522 local links).",
+      "[8/10] Blueprint declaration existence",
+      "Blueprint declaration check passed (39627 declarations).",
+      "[9/10] Explicit trust-device compilation",
+      "No Boltzmann/Examples.lean yet; skipping the explicit examples target.",
+      "[10/10] Generated and dependency-file cleanliness",
+      "All local verification checks passed."
+    ]
+  },
+  "later_author_draft_comparison": {
+    "file": "ScratchFableP818KernelFree.lean",
+    "sha256_start_and_end": "a251cb193d1de36d9b66b0eb5a0fb703379f0c683f5c18c8d83539e2b9e7c981",
+    "lines": 563,
+    "handoff_sha256_start_and_end": "f5f3ccf91bc0b18189ddb4d0609a96bd40a979b11a72a29f52b0ed73de72279f",
+    "reviewer": "semantic_delta_qa",
+    "mode": "read-only; no compilation, writes or cache access",
+    "relationship": "Historical inspected 563-line revision: separate conditional target-literal route requiring event descent. This judgment is not applied to later appended endpoints.",
+    "evidence_lines": {
+      "hdesc": [
+        296,
+        299
+      ],
+      "Descending_split_clause": [
+        466,
+        469
+      ],
+      "final_Descending_premise": 543
+    },
+    "delivery_input": "Frozen fourth-version sources plus the three independently reviewed integration producers; later author draft excluded.",
+    "snapshot_path": "tmp/fable-chapter8/author-KernelFree-historical-a251cb193d1d.lean",
+    "snapshot_reconstruction": "The unchanged first 560 lines of the later snapshot plus the original closing ends reproduce this historical hash exactly."
+  },
+  "post_gate_document_checks": [
+    {
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "python3",
+        "scripts/check_english_docs.py"
+      ],
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 0.333,
+      "log": "tmp/fable-chapter8/logs/postdocs-0-1790319558059348000.log",
+      "log_sha256": "1375939a2b7329866d72f72e43a2b6f4187f6f9a7bccd91eb8c34fada6faf2db"
+    },
+    {
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "python3",
+        "scripts/check_doc_links.py"
+      ],
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 4.894,
+      "log": "tmp/fable-chapter8/logs/postdocs-1-1790319558392960000.log",
+      "log_sha256": "aa13fb721710fdaffe4745b397a48d4f3d9a2908f3bfa8994e2e4880f94d91b0"
+    },
+    {
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "git",
+        "diff",
+        "--check"
+      ],
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 0.034,
+      "log": "tmp/fable-chapter8/logs/postdocs-2-1790319563287620000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 0.022,
+      "log": "tmp/fable-chapter8/logs/postdocs-3-1790319563322309000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "subsequent_author_draft_observation": {
+    "file": "ScratchFableP818KernelFree.lean",
+    "sha256_start_and_end": "06ac4fbaf3bc449061b2891ce88278669557b529196ef9926e1c6ac88a090330",
+    "lines": 829,
+    "snapshot_path": "tmp/fable-chapter8/author-KernelFree-observed-06ac4fbaf3bc.lean",
+    "reviewer": "semantic_delta_qa",
+    "mode": "read-only endpoint-contract comparison; no compilation or proof re-audit",
+    "added_endpoints": [
+      "literal_indicator_le_sum_image",
+      "literal_le_sum_image"
+    ],
+    "scope": "Target-literal upper bounds on direct-image/projected original events, without descent. They do not provide image-event measurability or replace the same-source-Q Dirac-or-zero reconstruction contracts validated in this integration.",
+    "historical_body_preserved": true,
+    "further_live_edits": "Outside this pinned observation; neither draft is a production input."
+  },
+  "post_gate_document_checks_before_author_version_clarification": [
+    {
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "python3",
+        "scripts/check_english_docs.py"
+      ],
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 0.267,
+      "log": "tmp/fable-chapter8/logs/postdocs-0-1790319318041974000.log",
+      "log_sha256": "1375939a2b7329866d72f72e43a2b6f4187f6f9a7bccd91eb8c34fada6faf2db"
+    },
+    {
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "python3",
+        "scripts/check_doc_links.py"
+      ],
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 4.755,
+      "log": "tmp/fable-chapter8/logs/postdocs-1-1790319318309733000.log",
+      "log_sha256": "aa13fb721710fdaffe4745b397a48d4f3d9a2908f3bfa8994e2e4880f94d91b0"
+    },
+    {
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "git",
+        "diff",
+        "--check"
+      ],
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 0.038,
+      "log": "tmp/fable-chapter8/logs/postdocs-2-1790319323065179000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "nice",
+        "-n",
+        "10",
+        "git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "cwd": "/Users/alan/Documents/lean/Boltzmann/boltzmann-fable-chapter8-integration",
+      "exit": 0,
+      "seconds": 0.022,
+      "log": "tmp/fable-chapter8/logs/postdocs-3-1790319323103355000.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

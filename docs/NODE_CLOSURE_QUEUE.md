@@ -1,5 +1,37 @@
 # Node closure queue and reviewer handoff
 
+## C857: Chapter 8 actual same-original-Q operation chain
+
+Chapter 8 is closed in the accepted strict incoming regular-source and
+Remark8.15 joint-distribution/native-word interpretation. This status is
+not an unrestricted physical or every-fixed-parameter classical claim.
+Frozen Fable delivery ce235dc34aa579241aab96b82ed4e76b78aab9b5 is merged
+on verified C856 c6013ce31bbc8133652b656160be9c9063288793, preserving
+all seventeen production files byte for byte and both registration sets.
+The real incoming radial-time law times its original single flux is
+Dirac at the unique measurable incoming contact time, or zero off contact.
+Its reverse-prefix reconstruction retains every original phase and clock.
+The final actual staged consumer uses the SAME literal Q and SAME event,
+including deleted-clock dependence, with one measurable branch indicator.
+No event-descent or renamed restored-observable premise remains.
+Full terminal charts retain fixed parameters and isolated empty edges;
+free-before-fixed order is each actual tree's native order, not an inferred
+cross-tree permutation of nonempty atom blocks. Splitting at any current
+stage is admitted, with deletions before cuts as Definition8.10 requires.
+[Production declarations, scope and evidence](FABLE_CHAPTER8_MAIN_C857.md).
+C857 combined build completed actual0 in 259.291s; ROOT umbrella
+and full 37479-declaration audit strict checks exited0 in
+23.164s/60.051s. Exact seventeen delivered source
+strict receipts are reused, not rerun. Combined completion SHA256
+e69d2115b536426de47f1cfc72728bcce6fa539994df56d7bb2bb23f617cc29a. Final unchanged full verification and publication follow
+this stable evidence snapshot; no remote publication is claimed here.
+C856 is COMPLETE and ACTUALLY PUSHED at c6013ce31bbc8133652b656160be9c9063288793;
+build162.875s/all6strict219.273s/full162.070s actual0. Historical Chapter8
+same-Q/operation pending entries below are superseded within this scope.
+Downstream P9.7 classification and actual finite Section9 estimates still
+feed P6.2; no P6.2 or Theorem1 closure is inferred. In particular an
+unlocalized clock/cap-only native trace is not automatically finite.
+
 ## C856: actual FIRST/LAST-C native clock and unit bounds
 
 Paper (9.14), Definition9.4(3a)/(9.46), and (9.77)(i): four actual

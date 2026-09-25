@@ -2892,6 +2892,7 @@ import Boltzmann.Molecule.ActualDeletedRegularExtensions
 import Boltzmann.Molecule.ActualDeletedSelectedOrder
 import Boltzmann.Molecule.ActualDeletedSelectedPortFiber
 import Boltzmann.Molecule.ActualDeletionClockRecombination
+import Boltzmann.Molecule.ActualDeletionContactReconstruction
 import Boltzmann.Molecule.ActualDeletionPrefixCutConsumer
 import Boltzmann.Molecule.ActualDeletionSplitTerminalConsumer
 import Boltzmann.Molecule.ActualDescendantEnergyTelescoping
@@ -3005,6 +3006,7 @@ import Boltzmann.Molecule.ActualLiteralSelectedFreeSpineAngular
 import Boltzmann.Molecule.ActualLiteralTopCAngular
 import Boltzmann.Molecule.ActualLiteralTopCNativeAngular
 import Boltzmann.Molecule.ActualLiteralTwoNormalThreeAngular
+import Boltzmann.Molecule.ActualLowestOPortComparison
 import Boltzmann.Molecule.ActualMarkedMixedSelectedSource
 import Boltzmann.Molecule.ActualMaskCausalReadback
 import Boltzmann.Molecule.ActualMaskHistoryPacking
@@ -3162,6 +3164,20 @@ import Boltzmann.Molecule.ActualOneFixedTopTimeWindowBound
 import Boltzmann.Molecule.ActualOpenGapHeadTimeMatching
 import Boltzmann.Molecule.ActualOpenGapTerminalWord
 import Boltzmann.Molecule.ActualOpenGapWordRelabeling
+import Boltzmann.Molecule.ActualOperationAssembly
+import Boltzmann.Molecule.ActualOperationBranch
+import Boltzmann.Molecule.ActualOperationCutSequence
+import Boltzmann.Molecule.ActualOperationFinal
+import Boltzmann.Molecule.ActualOperationGraft
+import Boltzmann.Molecule.ActualOperationLeaves
+import Boltzmann.Molecule.ActualOperationObservable
+import Boltzmann.Molecule.ActualOperationReadback
+import Boltzmann.Molecule.ActualOperationRefinement
+import Boltzmann.Molecule.ActualOperationSameObservable
+import Boltzmann.Molecule.ActualOperationStaged
+import Boltzmann.Molecule.ActualOperationWholeCutTransport
+import Boltzmann.Molecule.ActualOperationWholeCuts
+import Boltzmann.Molecule.ActualOperationWord
 import Boltzmann.Molecule.ActualOrderedComplementZero
 import Boltzmann.Molecule.ActualOrderedDistributionRealization
 import Boltzmann.Molecule.ActualOrderedLiteralIntegral
@@ -3253,6 +3269,7 @@ import Boltzmann.Molecule.ActualSmallTerminalThree
 import Boltzmann.Molecule.ActualSpectatorProfilePairing
 import Boltzmann.Molecule.ActualSplitDeletionClock
 import Boltzmann.Molecule.ActualSplitDeletionForest
+import Boltzmann.Molecule.ActualSplittingOperationTree
 import Boltzmann.Molecule.ActualTerminalAllEdgeOrigin
 import Boltzmann.Molecule.ActualTerminalAtomBudget
 import Boltzmann.Molecule.ActualTerminalAtomPartition
