@@ -81,6 +81,7 @@ import Boltzmann.Estimates.ActualCCrossPositionPairBound
 import Boltzmann.Estimates.ActualCPositionPairLogGain
 import Boltzmann.Estimates.ActualCSectorTrace
 import Boltzmann.Estimates.ActualCSerialPositionPairBound
+import Boltzmann.Estimates.ActualCappedAngularSupremum
 import Boltzmann.Estimates.ActualCappedSectorConsumer
 import Boltzmann.Estimates.ActualCharacteristicL1Continuity
 import Boltzmann.Estimates.ActualClusterEnergyFrontier
@@ -216,6 +217,7 @@ import Boltzmann.Estimates.ActualMixedGraphVolumeSupremum
 import Boltzmann.Estimates.ActualMixedLiteralDyadicClockVolume
 import Boltzmann.Estimates.ActualMixedOFixedSharpAmbientNorm
 import Boltzmann.Estimates.ActualMixedRetainedGaussian
+import Boltzmann.Estimates.ActualMixedTwoBoxTrace
 import Boltzmann.Estimates.ActualMultilayerBoundaryGaussian
 import Boltzmann.Estimates.ActualMultilayerFeedbackPrefactor
 import Boltzmann.Estimates.ActualMultilayerGaussianClock
@@ -300,6 +302,7 @@ import Boltzmann.Estimates.ActualRhoGammaLocalCapClock
 import Boltzmann.Estimates.ActualRhoLogAbsorption
 import Boltzmann.Estimates.ActualRootedProposition98
 import Boltzmann.Estimates.ActualSameSideComponentJointNorm
+import Boltzmann.Estimates.ActualSameSideTwoBoxTrace
 import Boltzmann.Estimates.ActualSecondCrossVelocityLogGain
 import Boltzmann.Estimates.ActualSecondSerialVelocityLogGain
 import Boltzmann.Estimates.ActualSelectedCBoxTrace
@@ -350,6 +353,7 @@ import Boltzmann.Estimates.ActualWeakVelocityUnionGain
 import Boltzmann.Estimates.ActualWeightedExternalAmbientNormGain
 import Boltzmann.Estimates.ActualWeightedPositionPairAmbientNormGain
 import Boltzmann.Estimates.ActualWholeEndEnergyBalance
+import Boltzmann.Estimates.ActualWordBoxUniformBound
 import Boltzmann.Estimates.AllBottomStrongCloseJointBound
 import Boltzmann.Estimates.AllVelocityCollisionCongruence
 import Boltzmann.Estimates.AllVelocityPointwiseDuhamel
@@ -3064,6 +3068,7 @@ import Boltzmann.Molecule.ActualMixedTwoNativeInsertion
 import Boltzmann.Molecule.ActualMixedTwoNoExtra
 import Boltzmann.Molecule.ActualMixedTwoSourceInsertion
 import Boltzmann.Molecule.ActualMixedTwoStateRecovery
+import Boltzmann.Molecule.ActualMixedTwoUnitKernel
 import Boltzmann.Molecule.ActualMixedUnweightedTrace
 import Boltzmann.Molecule.ActualNamedAngularProduct
 import Boltzmann.Molecule.ActualNativeBottomRootPair
@@ -3239,6 +3244,7 @@ import Boltzmann.Molecule.ActualRootClockVolume
 import Boltzmann.Molecule.ActualRootMaskedCompactLimit
 import Boltzmann.Molecule.ActualRootedDescendantPartition
 import Boltzmann.Molecule.ActualSameSideTwoNativeSource
+import Boltzmann.Molecule.ActualSameSideTwoUnitKernel
 import Boltzmann.Molecule.ActualScheduledResidualRows
 import Boltzmann.Molecule.ActualScheduledStepTransport
 import Boltzmann.Molecule.ActualSecondUnionAllocation

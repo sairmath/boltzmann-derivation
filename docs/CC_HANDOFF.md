@@ -1,5 +1,33 @@
 # CC handoff: Boltzmann formalization
 
+## C861: uniform actual capped-word remainder and named angular supremum
+
+The SAME existing Selection now includes the actual same-side-two and
+mixed-two O kernels: their own zero/Dirac fiber laws prove normalized
+mass at most one and retain the literal copied input and epsilon factor.
+Both actual box consumers preserve the next graph, composed current
+fields, complete signed clocks and all-edge cap without ambient-AE
+transfer. All seven constructors yield ONE finite bound chosen BEFORE
+choices, orientations, selected parameters, presentations and events.
+The SAME actual capped C855 input has a bound also independent of n.
+The original terminal-named time/partner supremum is then bounded BEFORE
+integrating the original unnormalized finite sphere product, including
+its empty product; even the supremum over dyadic n remains finite.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_WORD_UNIFORM_REMAINDER_C861.md).
+C861 production completed: build 108.578s; six actual
+sources, umbrella and complete public-only audit all strict exit0 in
+200.008s. Strict-results SHA256 11a31fa06ce498d9a8ad76f3a0848560f337fce923623b5a8619902de54c40e0.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C861 commit/push remain pending in this frozen record.
+C860 is COMPLETE and ACTUALLY PUSHED at a7573c8ee5a83e7c4e57c97c53f895b0294656e2; unchanged full verify
+exited 0 in 147.797s. Earlier spatial support and accepted
+Chapter8 closure are preserved. This is the coarse finite bridge in
+(9.74)/(9.77), not sharp epsilon/log gains or physical-sequence coverage.
+Initial links and earlier P6.1/standing hypotheses remain unchanged.
+Uncapped coverage, spatial/dyadic sums, sharp(9.77), P6.2 and Theorem1
+remain separate; empty terminal coordinates and inverse epsilon powers
+are retained. C2506's pointwise prototype is not promoted.
+
 ## C860: finite actual normal C/O words in transported boxes
 
 The original spatial support from C859 now feeds the SAME existing
