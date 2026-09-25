@@ -1,5 +1,32 @@
 # CC handoff: Boltzmann formalization
 
+## C853: actual bottom-localized clock-volume consumer
+
+Paper Section9.2, printed87 property(3): every ORIGINAL edge energy is
+bounded by ALL original bottom energy with coefficient ONE, using the
+actual causal frontier and regular C/O conservation. Same-layer bonds,
+isolated empty edges and zero-atom cases are retained. On the OWN original
+regular source, intersecting the literal event with its measurable
+all-edge cap preserves the actual associated lower integral and epsilon.
+On readbackGraph, original regular contact is a POINTWISE conjunct, so
+the complete original/capped native tests agree without any AE transfer.
+The actual downstream original_real_scale_bottom_localized_dyadic_clock_volume_bound
+applies C852 and preserves its SAME B, choices, original J, compensation,
+all clocks and both dyadic source bounds. Its ALL-raw edge-cutoff premise
+is removed and replaced by localized original bottom-energy support.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_BOTTOM_LOCALIZED_CLOCK_VOLUME_C853.md).
+C853 production completed: build 71.917s; three actual
+sources, umbrella and complete public-only audit all strict exit0 in
+121.339s. Strict-results SHA256 ab46dd64503143b6030666887bd1154def601deed10a52d52b5906bbdc0a2989.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C853 commit/push remain pending in this frozen record.
+C852 is COMPLETE and ACTUALLY PUSHED at 542e76c5807afc65e0bd959177d691b2da21af6c; its unchanged full
+verify exited0 in145.134s. Historical pending entries below are superseded.
+Genuine localization weights/tails and their fixed logarithmic exponent,
+actual P9.7 elementary classification and full legal-operation coverage
+remain internal. Existing full-root/Selection/scale hypotheses remain.
+No full P8.18, P6.2 or Theorem1 closure is claimed.
+
 ## C852: actual literal mixed dyadic clock-volume consumer
 
 Local actual-input consumer proved in the existing mixed co-singleton

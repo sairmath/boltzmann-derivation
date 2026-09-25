@@ -66,6 +66,7 @@ import Boltzmann.Estimates.ActualAncestorEnergyOnlyPrefactor
 import Boltzmann.Estimates.ActualAncestorGaussianProduct
 import Boltzmann.Estimates.ActualAncestorSubquadraticProduct
 import Boltzmann.Estimates.ActualBlockClockPrefactor
+import Boltzmann.Estimates.ActualBottomLocalizedClockVolume
 import Boltzmann.Estimates.ActualBottomPositionLogGain
 import Boltzmann.Estimates.ActualBottomPositionTubeBound
 import Boltzmann.Estimates.ActualBoundedTestDuhamel
@@ -193,6 +194,7 @@ import Boltzmann.Estimates.ActualLayerLocalCapPrefactor
 import Boltzmann.Estimates.ActualLayerProjectedClockProduct
 import Boltzmann.Estimates.ActualLayerRecollisionBudget
 import Boltzmann.Estimates.ActualLayerVelocityTransport
+import Boltzmann.Estimates.ActualLiteralCapEvent
 import Boltzmann.Estimates.ActualLiteralSelectedClockConsumer
 import Boltzmann.Estimates.ActualLocalMassContinuity
 import Boltzmann.Estimates.ActualMixedComponentSharpNorm
@@ -258,6 +260,7 @@ import Boltzmann.Estimates.ActualOneFixedTopWeightedExternalNormGain
 import Boltzmann.Estimates.ActualOneFixedTopWeightedExternalPositionLogGain
 import Boltzmann.Estimates.ActualOneFixedWeightedExternalPositionLogGain
 import Boltzmann.Estimates.ActualOneFixedWeightedPositionPairLogGain
+import Boltzmann.Estimates.ActualOriginalEdgeEnergy
 import Boltzmann.Estimates.ActualOutgoingDescendantProduct
 import Boltzmann.Estimates.ActualOutgoingPositionPairBound
 import Boltzmann.Estimates.ActualOverlapVelocityImage
