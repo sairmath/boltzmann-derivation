@@ -1,5 +1,30 @@
 # Progress log
 
+## C866: actual whole-word clock product and original source application
+
+The existing seven-constructor Selection now has a proved whole-word
+native trace bound, consuming actual owned windows and retaining all
+windows with both endpoints surviving each actual cut. Its terminal
+factor is internally constructed from the actual leaf bottom-box law.
+Actual capped sectors and original associated-source sector sums consume
+this bound with the SAME factory, original clocks, epsilon and initial
+links. No finite-tail or source-matching estimate is assumed. The exact
+product splits into ordinary-time factors and consumed real exponents;
+a dimension-only threshold gives their explicit epsilon/log powers.
+[Exact declarations, assumptions, consumers and evidence](ACTUAL_WHOLE_WORD_CLOCK_PRODUCT_C866.md).
+C866 production completed: build 168.136s; ten actual
+sources, umbrella and complete public-only audit all strict exit0 in
+265.36s. Strict-results SHA256 3c60d33a132f5c83aadbe6783d8a3f9ffdd80714a60eb7b98a5d24c6110a14ae.
+Independent receipt QA passed; exact scratch checks were reused. Unchanged
+full verification and C866 commit/push remain pending in this frozen record.
+C865 is COMPLETE and ACTUALLY PUSHED at 615228f6cafdacfe94a58333441427361f03f280; unchanged full
+verification exited0/165.762s. Its actual clock-family and classified
+individual four/empty leaf results are reused without modification.
+The terminal factor can depend on epsilon and retain inverse powers.
+Physical good-count/window coverage, sharp classified terminal costs,
+initial-link matching, uniform support and uncapped/uncovered tails
+remain before full (9.77)--(9.79), P6.2 or Theorem1 closure.
+
 ## C865: retained clock families and actual elementary leaf costs
 
 Actual normal O and FIRST/LAST C steps retain EVERY future-clock window

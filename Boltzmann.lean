@@ -90,6 +90,12 @@ import Boltzmann.Estimates.ActualCappedSourceSectorSum
 import Boltzmann.Estimates.ActualCharacteristicL1Continuity
 import Boltzmann.Estimates.ActualClockCoefficientProduct
 import Boltzmann.Estimates.ActualClockSectorGain
+import Boltzmann.Estimates.ActualClockWindowDescent
+import Boltzmann.Estimates.ActualClockWindowFiniteFamily
+import Boltzmann.Estimates.ActualClockWordLogGain
+import Boltzmann.Estimates.ActualClockWordProduct
+import Boltzmann.Estimates.ActualClockWordSectorGain
+import Boltzmann.Estimates.ActualClockWordSourceGain
 import Boltzmann.Estimates.ActualClusterEnergyFrontier
 import Boltzmann.Estimates.ActualClusterFeedbackEnergySum
 import Boltzmann.Estimates.ActualCompositeFiberParameterNormGain
@@ -287,6 +293,8 @@ import Boltzmann.Estimates.ActualOneFixedTopWeightedExternalNormGain
 import Boltzmann.Estimates.ActualOneFixedTopWeightedExternalPositionLogGain
 import Boltzmann.Estimates.ActualOneFixedWeightedExternalPositionLogGain
 import Boltzmann.Estimates.ActualOneFixedWeightedPositionPairLogGain
+import Boltzmann.Estimates.ActualOrdinaryCClockFamily
+import Boltzmann.Estimates.ActualOrdinaryOClockFamily
 import Boltzmann.Estimates.ActualOriginalClockHorizon
 import Boltzmann.Estimates.ActualOriginalEdgeEnergy
 import Boltzmann.Estimates.ActualOriginalEdgePositionTube
@@ -319,6 +327,7 @@ import Boltzmann.Estimates.ActualSameSideTwoBoxTrace
 import Boltzmann.Estimates.ActualSecondCrossVelocityLogGain
 import Boltzmann.Estimates.ActualSecondSerialVelocityLogGain
 import Boltzmann.Estimates.ActualSelectedCBoxTrace
+import Boltzmann.Estimates.ActualSelectedClockFamily
 import Boltzmann.Estimates.ActualSelectedOBoxTrace
 import Boltzmann.Estimates.ActualSelectedSourceContraction
 import Boltzmann.Estimates.ActualSelectedSourceEnergy
@@ -359,6 +368,7 @@ import Boltzmann.Estimates.ActualSupportLogPowers
 import Boltzmann.Estimates.ActualTerminalSpatialBox
 import Boltzmann.Estimates.ActualThirtyThreeAComponentSharpGain
 import Boltzmann.Estimates.ActualTwoClockBoxGain
+import Boltzmann.Estimates.ActualTwoClockFamily
 import Boltzmann.Estimates.ActualTwoClockSectorGain
 import Boltzmann.Estimates.ActualTwoClockSourceGain
 import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
