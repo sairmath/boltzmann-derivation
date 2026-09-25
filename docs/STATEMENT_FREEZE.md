@@ -1,5 +1,36 @@
 # Statement review and freeze ledger
 
+## C851: actual mixed terminal graph support
+
+On the EXISTING mixed co-singleton FREE-spine/FIXED-leaf Selection,
+literal original-atom parameter coordinates agree with the actual
+terminal-named clock, partner and C normal (O normal is irrelevant).
+The SAME source choices and O incoming witnesses are retained.
+Actual selected-terminal factory F and SAME-normal C reflection / O
+copying are derived on original regular states. The existing Y and
+unchanged volume bound now apply on the SAME parameter graph, fixing
+omega and ALL-original-end X before Y and all times/partners afterward.
+Unselected elementary-or-empty classification and original velocity
+cutoffs remain explicit. Nonzero complete literal Q supplies the actual
+projected signed-clock domain, with omitted clocks existential.
+Normal-first source and Gaussian consumers retain the graph, current
+native kernels, all clocks, original order and every epsilon factor.
+[Actual producers and residuals](ACTUAL_MIXED_TERMINAL_GRAPH_SUPPORT_C851.md).
+Completed R2 production receipts: build 42.082s / three fresh actual-path strict checks 89.119s.
+Fresh moved Gaussian, umbrella and complete public-only audit passed; six unchanged v1 source checks are reused, not rerun or merged into a fictitious nine-check run.
+R2 production tree 00813e982fa83f01a04432e49141c391caba75ff; strict-results SHA256 29347e5b0b21157af2d5ebc73aaf5b1e85427932b0103cf94b6040bab7d72546.
+Independent production receipt QA precedes this evidence. New unchanged full verification and C851 commit/push remain pending; the first failed full receipt is preserved.
+C850 was verified and actually pushed at 8c91e957078ccca6688057878a54e4938dc40c26; it is not repeated.
+Full well-formed root and positive d/epsilon source scope are retained;
+the Gaussian consumer keeps all its original scale/layer/cutoff
+hypotheses and ONE common B controlling all omitted-clock domains.
+No source/matching law, extra factory/normal graph premise, density
+cancellation, unweighted AE transfer or kernel permutation is assumed.
+SAME-word T/Y restriction and volume-times-supremum assembly, actual
+cutoff/classification producers, chronological paper R, arbitrary-tree
+coverage, full (9.66)/(9.74), P8.18, P6.2 and Theorem 1 remain open.
+All other original-statement residuals in NODE_CLOSURE_QUEUE remain.
+
 ## C850: actual mixed selected parameter graph
 
 On the EXISTING mixed co-singleton FREE-spine/FIXED-leaf Selection,

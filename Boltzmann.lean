@@ -196,6 +196,8 @@ import Boltzmann.Estimates.ActualLayerVelocityTransport
 import Boltzmann.Estimates.ActualLiteralSelectedClockConsumer
 import Boltzmann.Estimates.ActualLocalMassContinuity
 import Boltzmann.Estimates.ActualMixedComponentSharpNorm
+import Boltzmann.Estimates.ActualMixedGraphGaussian
+import Boltzmann.Estimates.ActualMixedGraphVelocityImage
 import Boltzmann.Estimates.ActualMixedOFixedSharpAmbientNorm
 import Boltzmann.Estimates.ActualMixedRetainedGaussian
 import Boltzmann.Estimates.ActualMultilayerBoundaryGaussian
@@ -3002,11 +3004,14 @@ import Boltzmann.Molecule.ActualMixedComponentSharpProfilePairing
 import Boltzmann.Molecule.ActualMixedFixedClockKernel
 import Boltzmann.Molecule.ActualMixedFixedPortPresentation
 import Boltzmann.Molecule.ActualMixedFluxObservation
+import Boltzmann.Molecule.ActualMixedGraphClockDomain
 import Boltzmann.Molecule.ActualMixedNormalAngularPrefix
 import Boltzmann.Molecule.ActualMixedNormalFirstDomination
+import Boltzmann.Molecule.ActualMixedNormalFirstGraph
 import Boltzmann.Molecule.ActualMixedOFixedSharpProfilePairing
 import Boltzmann.Molecule.ActualMixedOSimplePairChart
 import Boltzmann.Molecule.ActualMixedOTargetKernel
+import Boltzmann.Molecule.ActualMixedParameterCoordinates
 import Boltzmann.Molecule.ActualMixedParameterGraphMajorant
 import Boltzmann.Molecule.ActualMixedParameterObservation
 import Boltzmann.Molecule.ActualMixedParameterReader
@@ -3016,6 +3021,7 @@ import Boltzmann.Molecule.ActualMixedSelectedSource
 import Boltzmann.Molecule.ActualMixedSelectedSpine
 import Boltzmann.Molecule.ActualMixedSelectedTerminalMap
 import Boltzmann.Molecule.ActualMixedSingleComponentPresentation
+import Boltzmann.Molecule.ActualMixedTerminalReadback
 import Boltzmann.Molecule.ActualMixedTwoAnchorReadback
 import Boltzmann.Molecule.ActualMixedTwoClockSource
 import Boltzmann.Molecule.ActualMixedTwoFactoryConsumer
@@ -3187,6 +3193,7 @@ import Boltzmann.Molecule.ActualSecondUnionAllocation
 import Boltzmann.Molecule.ActualSecondUnionChainProduct
 import Boltzmann.Molecule.ActualSelectedAngularFreeReadback
 import Boltzmann.Molecule.ActualSelectedAngularSiteOrder
+import Boltzmann.Molecule.ActualSelectedCTerminalReadback
 import Boltzmann.Molecule.ActualSelectedCompatibleSource
 import Boltzmann.Molecule.ActualSelectedCutPortFiber
 import Boltzmann.Molecule.ActualSelectedEnergyLedger
