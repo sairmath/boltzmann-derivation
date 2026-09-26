@@ -39331,3 +39331,4 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_actual_free_atomIn_equiv
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_free_sameBondComponent_iff
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_free_sameLowerComponent_iff
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_free_connections
