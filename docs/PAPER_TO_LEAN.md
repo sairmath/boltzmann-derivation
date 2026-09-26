@@ -1,5 +1,57 @@
 # Paper-to-Lean crosswalk
 
+## C885: actual finite original-layer budget and 2R consumer
+
+C884 COMPLETE and ACTUALLY PUSHED a9edc456d957c89cf45e813435be739817bb3b61;
+unchanged repaired full actual0/140.438s. Do not repeat completed gates.
+The first full layer-path failure and all earlier source failures are retained.
+
+The actual off-layer auxiliary graph and temporal-cut line graph are now
+identified internally. Their forest and ORIGINAL integer-rho consequences
+propagate through the SAME actual refining prefix. A nonrepeating ORIGINAL
+layer list constructs actual completed blocks by the existing one-layer
+producer, retaining exact append factorization and every block's own terminal
+separation. No given successful run or global budget is substituted.
+
+The actual full regular/error-source consumer constructs ONE labelled target
+and trace BEFORE every below-top query. Clause C supplies original forests;
+the original list-rho sum is bounded by the exact original total R using
+nonnegativity/readback. For every upper<ell, ONE original-line exception set
+BEFORE every target index satisfies the printed 2R bound and literal thin
+boundary identity. Original labels, empty lines and replacement bonds remain.
+[Exact declarations, paper hypotheses, consumers and residuals](ACTUAL_FINITE_REFINEMENT_C885.md).
+
+P12.9(8): ACTUAL_COMPLETED_DELETION_PHASE_CONSUMER_PROVED. Final simultaneous
+terminality and globally valid thin indices still require actual transport;
+the universal index identity is not a thin-quality theorem. Original fullness
+remains explicit. Full P12.9 and Chapter12 are not labelled closed.
+
+Frozen Explanation50--52 prove own native unit-Four/original part shape,
+the SAME original SELECT Run's Four<=Y.card, and actual cleanup attachment
+preserving its own Four, all thirteen cleanup clauses, actual UD/properness
+and post-SELECT good connections. Complete original Tally and later gain
+remain internal. Frontend13 supplies genuine-dynamics raw AL-prime factors
+and actual equation-(5.29) operator without an everywhere context builder;
+actual dynamics realization, pair factorization and P3.25 remain internal.
+
+All seven final ROOT draft strict checks completed with actual0; three
+failed attempts are preserved. C885 production session31118 completed and
+was reaped with actual0: build121.945s, all seven current strict checks156.927s.
+The five translated sources, umbrella and full ordered audit passed with
+trust0/warnings-as-errors/autoImplicitfalse. Two exact ROOT and four frozen
+worker source successes are reused separately, not counted as fresh checks.
+Audit38650 ordered declarations:215 axiom-free, otherwise only std3.
+Production tree4c7de22fc3d1eaef32721e7c4d7e9a79e8c4f5aa;
+completion00f39e8c7310db3cc4b32d6fd63e9cefbccc7050a66b87f81bf2df1bf0ebc6ee.
+ROOT production QA f7b8701c and independent receipt QA1ae1964e FULLREAD PASS.
+Only these six evidence documents change; all source/freeze pins remain.
+Unchanged final full and verified publication remain pending.
+
+Chapter12 ACTIVE; necessary13 serves12, then whole13/14/15 sequentially.
+Only agreed Alexander/BFK certificates are external. No Chapter12/13/P3.25/
+Theorem1 closure or new14/15 proof work is claimed.
+
+
 ## C884: actual single-root prefix exceptions and original SELECT run
 
 C884 final full FIRST18381 failed with actual1/36.282s at stage4:
