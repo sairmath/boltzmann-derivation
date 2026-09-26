@@ -2668,8 +2668,10 @@ import Boltzmann.HardSphere.Section4PrecollisionalRuleTransport
 import Boltzmann.HardSphere.Section5ActualHistoryReplayNaturality
 import Boltzmann.HardSphere.Section5ActualReductionReplayAgreement
 import Boltzmann.HardSphere.Section5ActualReductionReplayView
+import Boltzmann.HardSphere.Section5ActualSourcePieceBottom
 import Boltzmann.HardSphere.Section5ActualSourcePieceComposition
 import Boltzmann.HardSphere.Section5ActualSourcePieceState
+import Boltzmann.HardSphere.Section5ActualSourcePieceSupport
 import Boltzmann.HardSphere.Section5ActualSourcePieceTrajectory
 import Boltzmann.HardSphere.Section5ActualTrajectoryRestart
 import Boltzmann.HardSphere.Section5AlexanderLabeledSupportOperator
@@ -2692,6 +2694,7 @@ import Boltzmann.HardSphere.Section5CausalReplayAtomLineTransport
 import Boltzmann.HardSphere.Section5CausalReplayCertificateTransport
 import Boltzmann.HardSphere.Section5CausalReplayGoverning
 import Boltzmann.HardSphere.Section5CausalReplayGoverningNaturality
+import Boltzmann.HardSphere.Section5CoherentMarkedInterfaces
 import Boltzmann.HardSphere.Section5ComposedTrajectoryAEContext
 import Boltzmann.HardSphere.Section5ComposedTrajectoryAdmissibility
 import Boltzmann.HardSphere.Section5ComposedTrajectoryEventRegularity
@@ -3792,6 +3795,7 @@ import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveCleanupReflection
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveOvComponents
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveTwoMarks
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveX0Cleanup
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedBounded
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
@@ -4721,6 +4725,7 @@ import Boltzmann.Molecule.Cutting.ToyModelIILower
 import Boltzmann.Molecule.Cutting.ToyModelIIOutputs
 import Boltzmann.Molecule.Cutting.ToyModelIIUpper
 import Boltzmann.Molecule.Cutting.ToyModels
+import Boltzmann.Molecule.Cutting.ToyNativeWindowPairedBonds
 import Boltzmann.Molecule.Cutting.ToyNoTwoEndpoints
 import Boltzmann.Molecule.Cutting.ToyPathCandidate
 import Boltzmann.Molecule.Cutting.ToyPathCandidateAtomEvents
