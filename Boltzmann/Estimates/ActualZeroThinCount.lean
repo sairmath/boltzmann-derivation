@@ -96,13 +96,27 @@ private theorem c2624_mapped_cut_owner (M N : LabeledMolecule)
   exact definition57320_componentOfLine_eq_componentOfAtom_of_atomOnLine
     (N.layerCut finalLayer) atom _ cutOn
 
-/-- The zero fiber of the already constructed actual assignment has at
-most the ORIGINAL physical layer's atom-bond component count. The supplied
-criterion is exactly the proved output of the actual thin-layer producer;
-closedness and the representative injection are proved here, not assumed. -/
-theorem actual_zeroThin_bondComponentNumber_le_original
+/-- Reuse the actual zero-fiber atom-component injection under exactly its
+needed transport premise: from a mapped zero owner, ORIGINAL connectivity
+maps forward along the SAME prefix line equivalence. Original zero
+reflection and reverse connectivity are not required by this count proof.
+Closedness and the representative injection remain proved here. Actual
+single-layer and completed multi-layer consumers discharge the transport
+premise with their already proved zero-component preservation laws. -/
+theorem actual_zeroThin_bondComponentNumber_le_original_of_zeroFiber
     (M N : LabeledMolecule) (trace : ODeletionPrefix M.data N.data)
-    (layer : AtomLayer M.data.layers.bounds) (refines : trace.IsExactLayerRefining layer)
+    (layer : AtomLayer M.data.layers.bounds)
+    (zeroFiber : ∀ a : M.data.ExactLayerLine layer,
+      (¬ ∃ cluster ∈ N.data.exactLayerClustersInComponent
+          (AtomLayer.cast trace.bounds_eq layer)
+          (N.data.exactLayerComponentOfLine (AtomLayer.cast trace.bounds_eq layer)
+            (trace.exactLayerLineEquiv layer a)),
+        0 < N.data.exactLayerClusterRecollisionNumber N.wellFormed
+          (AtomLayer.cast trace.bounds_eq layer) cluster) →
+      ∀ b : M.data.ExactLayerLine layer,
+        M.data.ExactSameLayerComponent layer a b →
+          N.data.ExactSameLayerComponent (AtomLayer.cast trace.bounds_eq layer)
+            (trace.exactLayerLineEquiv layer a) (trace.exactLayerLineEquiv layer b))
     (index : (N.layerCut (AtomLayer.cast trace.bounds_eq layer)).data.incidence.Atom → ℕ)
     (zeroCriterion : ∀ atom, index atom = 0 ↔
       ¬ ∃ cluster ∈ N.data.exactLayerClustersInComponent
@@ -158,8 +172,7 @@ theorem actual_zeroThin_bondComponentNumber_le_original
           (c2624_readAtom M N trace layer y).property,
           c2624_originalLine_incident M N trace layer x,
           c2624_originalLine_incident M N trace layer y, sourcePath⟩
-    have fiber := trace.exactLayer_zero_component_preserved layer refines a targetZero
-    have targetPath := (fiber.2 b).mp
+    have targetPath := zeroFiber a targetZero b
       ((M.data.exactLayerComponentOfLine_eq_iff layer a b).mp sourceOwner)
     have targetOwner := (N.data.exactLayerComponentOfLine_eq_iff finalLayer _ _).mpr targetPath
     have cutOwner := congrArg (layerCutDefinition57ComponentEquiv N finalLayer) targetOwner
@@ -181,6 +194,31 @@ theorem actual_zeroThin_bondComponentNumber_le_original
           closed (Quotient.out c').property).symm
   simp only [RawIncidence.bondComponentNumber, Fintype.card_eq_nat_card]
   exact Nat.card_le_card_of_injective toOriginal injective
+
+/-- The zero fiber of the already constructed actual assignment has at
+most the ORIGINAL physical layer's atom-bond component count. The supplied
+criterion is exactly the proved output of the actual thin-layer producer;
+closedness and the representative injection are proved here, not assumed. -/
+theorem actual_zeroThin_bondComponentNumber_le_original
+    (M N : LabeledMolecule) (trace : ODeletionPrefix M.data N.data)
+    (layer : AtomLayer M.data.layers.bounds) (refines : trace.IsExactLayerRefining layer)
+    (index : (N.layerCut (AtomLayer.cast trace.bounds_eq layer)).data.incidence.Atom → ℕ)
+    (zeroCriterion : ∀ atom, index atom = 0 ↔
+      ¬ ∃ cluster ∈ N.data.exactLayerClustersInComponent
+          (AtomLayer.cast trace.bounds_eq layer)
+          ((layerCutDefinition57ComponentEquiv N (AtomLayer.cast trace.bounds_eq layer)).symm
+            ((N.layerCut (AtomLayer.cast trace.bounds_eq layer)).data.incidence.moleculeComponentOfAtom
+              (N.layerCut (AtomLayer.cast trace.bounds_eq layer)).wellFormed.atomsHaveTwoBottomPorts
+              atom)),
+        0 < N.data.exactLayerClusterRecollisionNumber N.wellFormed
+          (AtomLayer.cast trace.bounds_eq layer) cluster) :
+    (N.layerCut (AtomLayer.cast trace.bounds_eq layer)).data.incidence.bondComponentNumber
+        (Finset.univ.filter fun atom => index atom = 0) ≤
+      M.data.incidence.bondComponentNumber (M.data.layers.atomsAt layer) := by
+  exact actual_zeroThin_bondComponentNumber_le_original_of_zeroFiber M N trace layer
+    (fun a targetZero b connected =>
+      ((trace.exactLayer_zero_component_preserved layer refines a targetZero).2 b).mp connected)
+    index zeroCriterion
 
 /-- The original full regular source constructs the SAME actual thin
 assignment with all earlier conclusions and now the original zero-thin

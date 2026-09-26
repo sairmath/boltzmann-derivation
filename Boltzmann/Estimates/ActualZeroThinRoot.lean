@@ -67,16 +67,26 @@ private theorem c2626_cut_owner_of_incident (N : LabeledMolecule)
   exact (N.data.layerCutRawIncidence_atomOnLine_naming_iff N.wellFormed layer
     (N.data.layerCutInitialLinkCount layer) atom line).mpr incident
 
-/-- Every actual zero-thin atom-bond component meets a SAME original
-crossing root, through a real zero-index atom in that exact queried class.
-Original regular/error membership supplies the root internally; the
-already-proved zero criterion supplies closedness, not a new hypothesis. -/
-theorem actual_zeroThin_component_meets_original_root
+/-- The SAME queried zero-thin class contains a genuine atom on an
+original crossing root. The only prefix input used from zero preservation
+is forward transport of its actual line fiber; the root is constructed. -/
+theorem actual_zeroThin_component_meets_original_root_of_zeroFiber
     {parameters : MoleculeData.Definition320Parameters}
     (M N : LabeledMolecule) (trace : ODeletionPrefix M.data N.data)
     (member : MoleculeData.ExactIsFRepresentative parameters M ∨
       MoleculeData.ExactIsFErrorRepresentative parameters M)
-    (layer : AtomLayer M.data.layers.bounds) (refines : trace.IsExactLayerRefining layer)
+    (layer : AtomLayer M.data.layers.bounds)
+    (zeroFiber : ∀ a : M.data.ExactLayerLine layer,
+      (¬ ∃ cluster ∈ N.data.exactLayerClustersInComponent
+          (AtomLayer.cast trace.bounds_eq layer)
+          (N.data.exactLayerComponentOfLine (AtomLayer.cast trace.bounds_eq layer)
+            (trace.exactLayerLineEquiv layer a)),
+        0 < N.data.exactLayerClusterRecollisionNumber N.wellFormed
+          (AtomLayer.cast trace.bounds_eq layer) cluster) →
+      ∀ b : M.data.ExactLayerLine layer,
+        M.data.ExactSameLayerComponent layer a b →
+          N.data.ExactSameLayerComponent (AtomLayer.cast trace.bounds_eq layer)
+            (trace.exactLayerLineEquiv layer a) (trace.exactLayerLineEquiv layer b))
     (index : (N.layerCut (AtomLayer.cast trace.bounds_eq layer)).data.incidence.Atom → ℕ)
     (zeroCriterion : ∀ atom, index atom = 0 ↔
       ¬ ∃ cluster ∈ N.data.exactLayerClustersInComponent
@@ -119,8 +129,9 @@ theorem actual_zeroThin_component_meets_original_root
     rw [← anchorOwner, Equiv.symm_apply_apply] at criterion
     exact criterion
   obtain ⟨root, crosses, ⟨targetAtom, inLayer, onRoot⟩, path⟩ :=
-    trace.exists_original_root_incident_of_zero_component M member layer refines anchor
-      ⟨current.val, (N.data.layers.mem_atomsAt _ _).mp current.property, anchorOn⟩ zero
+    trace.exists_original_root_incident_of_componentFiber M member layer anchor
+      ⟨current.val, (N.data.layers.mem_atomsAt _ _).mp current.property, anchorOn⟩
+      (zeroFiber anchor zero)
   let rootAtom : N.data.incidence.AtomIn (N.data.layers.atomsAt finalLayer) :=
     ⟨targetAtom, (N.data.layers.mem_atomsAt _ _).mpr inLayer⟩
   let y := N.data.layerCutAtomEquivIdentity finalLayer rootAtom
@@ -169,6 +180,41 @@ theorem actual_zeroThin_component_meets_original_root
     exact (N.data.layerCutRawIncidence_atomOnLine_naming_iff N.wellFormed finalLayer
       (N.data.layerCutInitialLinkCount finalLayer) rootAtom
       (trace.exactLayerLineEquiv layer root)).mpr rootOn
+
+/-- Every actual zero-thin atom-bond component meets a SAME original
+crossing root, through a real zero-index atom in that exact queried class.
+Original regular/error membership supplies the root internally; the
+already-proved zero criterion supplies closedness, not a new hypothesis. -/
+theorem actual_zeroThin_component_meets_original_root
+    {parameters : MoleculeData.Definition320Parameters}
+    (M N : LabeledMolecule) (trace : ODeletionPrefix M.data N.data)
+    (member : MoleculeData.ExactIsFRepresentative parameters M ∨
+      MoleculeData.ExactIsFErrorRepresentative parameters M)
+    (layer : AtomLayer M.data.layers.bounds) (refines : trace.IsExactLayerRefining layer)
+    (index : (N.layerCut (AtomLayer.cast trace.bounds_eq layer)).data.incidence.Atom → ℕ)
+    (zeroCriterion : ∀ atom, index atom = 0 ↔
+      ¬ ∃ cluster ∈ N.data.exactLayerClustersInComponent
+          (AtomLayer.cast trace.bounds_eq layer)
+          ((layerCutDefinition57ComponentEquiv N (AtomLayer.cast trace.bounds_eq layer)).symm
+            ((N.layerCut (AtomLayer.cast trace.bounds_eq layer)).data.incidence.moleculeComponentOfAtom
+              (N.layerCut (AtomLayer.cast trace.bounds_eq layer)).wellFormed.atomsHaveTwoBottomPorts
+              atom)),
+        0 < N.data.exactLayerClusterRecollisionNumber N.wellFormed
+          (AtomLayer.cast trace.bounds_eq layer) cluster)
+    (component : (N.layerCut (AtomLayer.cast trace.bounds_eq layer)).data.incidence.BondComponent
+      (Finset.univ.filter fun atom => index atom = 0)) :
+    ∃ root : M.data.ExactLayerLine layer, root.val ∈ M.data.layers.linesCrossingAt layer ∧
+      ∃ atom : (N.layerCut (AtomLayer.cast trace.bounds_eq layer)).data.incidence.AtomIn
+          (Finset.univ.filter fun atom => index atom = 0),
+        (N.layerCut (AtomLayer.cast trace.bounds_eq layer)).data.incidence.atomBondComponent
+            (Finset.univ.filter fun atom => index atom = 0) atom = component ∧
+        (N.layerCut (AtomLayer.cast trace.bounds_eq layer)).data.incidence.AtomOnLine atom.val
+          (N.data.layerCutLineEquivIdentity (AtomLayer.cast trace.bounds_eq layer)
+            (trace.exactLayerLineEquiv layer root)) := by
+  exact actual_zeroThin_component_meets_original_root_of_zeroFiber M N trace member layer
+    (fun a targetZero b connected =>
+      ((trace.exactLayer_zero_component_preserved layer refines a targetZero).2 b).mp connected)
+    index zeroCriterion component
 
 /-- The original full regular source constructs one SAME actual thin
 assignment with its original zero count and a crossing root incident to

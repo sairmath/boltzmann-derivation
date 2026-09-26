@@ -1,5 +1,62 @@
 # Paper-to-Lean crosswalk
 
+## C888: SAME global zero-thin counts, roots and original per-layer exceptions
+
+C887 is verified and actually published at
+e5dfb7c157f73f1879d956637d3274c421818dcb; do not repeat its gates.
+Chapter12 remains active, with necessary13 serving12 and later chapters sequential.
+
+The actual full regular-F construction now retains ONE final molecule, completed
+original-layer trace and index family through all zero-count, class-exact original
+crossing-root and line-alternative conclusions. The mixed-prefix zero-fiber law
+discharges the old single-layer transport requirement internally. A genuine atom
+in the SAME raw zero class witnesses root incidence; component counts are not
+substituted for that correspondence.
+
+For each original query, only its own refinement block contributes exceptional
+lines. Actual off-layer atom retention and exact original-rho preservation prove
+the integer 2*rho_original(query) bound. Original Section10 clause B and actual
+prefix readers put the surviving atom in the SAME raw thin fiber at zero or
+1<=k<=Gamma+1. No total-R replacement, target-F, survival or desired-count premise.
+P12.9 label: ACTUAL_ALL_LAYER_ZERO_COUNT_ROOT_AND_LINE_ALTERNATIVES_PROVED
+in the original full regular all-layer scope, not full printed P12.9 or Chapter12.
+
+Frozen Explanation57 supplies the actual lower-boundary UP operation on its full
+upper component. Frozen Frontend16 identifies the finite isolated causal subsystem
+with its independent local certificate through the original closed prefix.
+Their full Stage4/P12.18 and realization/factorization/P3.25 residuals stay internal.
+Only agreed Alexander/BFK certificates are external.
+
+Seven ROOT final sources have exact strict0 receipts at default budgets; two
+typing failures are retained, not reported as successes.
+
+C888 production session56774 completed and was reaped with actual exit0:
+build116.392s; both current strict checks82.318s in total (umbrella20.173s,
+audit59.402s). The complete ordered38691 audit has215 axiom-free entries;
+all others use only Classical.choice, Quot.sound and propext. Seven exact
+ROOT source successes and two frozen worker source successes are reused
+SEPARATELY; zero individual source checks were repeated in this batch.
+Production tree6e601ef9b367542f51c32dc54809ffb02ee5a8f6 and all source pins
+remain unchanged. Completion SHA256
+1df336e7de807ae9d12349075646ad72f5e21f8c4732bd258e469d1d2614f35b;
+ROOT production QA12d4e6f3 and independent completed receipt QAb704a422
+were fully read and passed. The pre-QA absolute-runner-argv literal correction
+changed no source, runner or actual gate; no QA failure is claimed.
+
+Only the six evidence documents now change. Unchanged final stable-index
+full verification, final QA and ordinary verified publication remain pending
+at this evidence freeze. No complete P12.9/P12.18/Chapter12/Theorem1 claim.
+
+Next actual P12.11 use must keep its distinguished cyclic bottom unrefined:
+constant-zero index there is not a forest assertion. Reuse arbitrary-list local
+construction/caps and the already-proved clause-(8) prefix consumer on the SAME
+trace; supply only the required upper-fiber forest and global parent-order laws.
+Original source-relative exceptions cannot be erased by view.deleted=empty.
+Selected/error-top application, P12.18, Chapter12 and Theorem1 remain open.
+Explanation58/Frontend17 are outside this fixed cohort.
+
+[Declarations, original hypotheses, downstream calls, residuals and evidence](ACTUAL_GLOBAL_ZERO_THIN_C888.md).
+
 ## C887: one actual global thin assignment and completed zero fibers
 
 C886 is COMPLETE and ACTUALLY PUSHED at

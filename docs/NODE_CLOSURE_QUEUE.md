@@ -1,5 +1,45 @@
 # Node closure queue and reviewer handoff
 
+## C888: SAME actual global zero count, roots and line alternatives
+
+C887 is verified and actually published at e5dfb7c157f73f1879d956637d3274c421818dcb;
+final unchanged full0/136.081s and ordinary publication/readback0. Do not repeat.
+P12.9 label: ACTUAL_ALL_LAYER_ZERO_COUNT_ROOT_AND_LINE_ALTERNATIVES_PROVED: the SAME final
+regular-F molecule/trace/index family retains all C887 conclusions and satisfies
+the ORIGINAL physical-layer zero-component count, exact original root incidence
+and original per-query 2rho raw thin-fiber line alternatives. Completed mixed-prefix
+preservation supplies the transport internally, without a single-layer trace
+premise. Seven final ROOT source checks and two frozen worker checks are actual0,
+reused separately; two original typing failures remain retained. No C888 whole
+checkpoint yet. Isolated empty lines remain in their separate original carrier.
+
+Explanation57 supplies an actual Stage4(iii) upper-component UP operation, not
+complete Stage4 iteration. Frontend16 proves finite actual subsystem prefix
+agreement, not dynamics realization or P3.25. The distinguished cyclic unrefined-bottom
+application, special error top layer and complete P12.9/P12.18 remain
+internal. Chapter12 is not closed; whole13/14/15 follow sequentially.
+Next extract the actual P12.11 consumer's needed upper-fiber forest and parent
+order without assuming an unrefined cyclic bottom is acyclic. Clause-(8)'s
+original prefix exceptions already have a producer: reuse it on the SAME trace.
+[Actual declarations, paper inputs, downstream use and evidence](ACTUAL_GLOBAL_ZERO_THIN_C888.md).
+
+C888 production session56774 completed and was reaped with actual exit0:
+build116.392s; both current strict checks82.318s in total (umbrella20.173s,
+audit59.402s). The complete ordered38691 audit has215 axiom-free entries;
+all others use only Classical.choice, Quot.sound and propext. Seven exact
+ROOT source successes and two frozen worker source successes are reused
+SEPARATELY; zero individual source checks were repeated in this batch.
+Production tree6e601ef9b367542f51c32dc54809ffb02ee5a8f6 and all source pins
+remain unchanged. Completion SHA256
+1df336e7de807ae9d12349075646ad72f5e21f8c4732bd258e469d1d2614f35b;
+ROOT production QA12d4e6f3 and independent completed receipt QAb704a422
+were fully read and passed. The pre-QA absolute-runner-argv literal correction
+changed no source, runner or actual gate; no QA failure is claimed.
+
+Only the six evidence documents now change. Unchanged final stable-index
+full verification, final QA and ordinary verified publication remain pending
+at this evidence freeze. No complete P12.9/P12.18/Chapter12/Theorem1 claim.
+
 ## C887: one actual global thin assignment and completed zero fibers
 
 C886 is COMPLETE and ACTUALLY PUSHED at
