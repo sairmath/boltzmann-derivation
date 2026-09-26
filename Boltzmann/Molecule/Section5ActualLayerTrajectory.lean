@@ -307,5 +307,379 @@ theorem actualReduction_nativeLayer_regularTrajectory
   · intro time before particle
     simp only [historyFreeContinuation, dif_pos before, restrictTrajectory, rawTrajectoryTimeShift]
 
+private theorem timeShift_pair_iff
+    {d N : ℕ} {epsilon : ℝ} {gamma : RawTrajectory d N}
+    (admissible : AdmissibleTrajectory epsilon gamma) (start : ℝ≥0)
+    (noCollision : ¬ CollisionAt epsilon gamma start)
+    (time : ℝ≥0) (first second : Fin N) :
+    (∃ normal, CollisionAtPair epsilon (rawTrajectoryTimeShift gamma start) time first second normal) ↔
+      ∃ normal, CollisionAtPair epsilon gamma (time + start) first second normal := by
+  constructor
+  · rintro ⟨normal, collision⟩
+    obtain ⟨left, right, direction, original⟩ := admissible.collisionLaw
+      ⟨first, Section5ActualTrajectoryRestart.velocityDiscontinuousAt_source first start time
+        collision.discontinuities.first⟩
+    have positive : 0 < time := by
+      apply pos_iff_ne_zero.mpr
+      intro atZero
+      apply noCollision
+      exact ⟨left, right, direction, by simpa only [atZero, zero_add] using original⟩
+    have shifted := original.timeShift_of_pos start time positive
+    rcases collision.eq_or_swap shifted with same | swapped
+    · exact ⟨direction, by simpa only [same.1, same.2] using original⟩
+    · exact ⟨-direction, by simpa only [swapped.1, swapped.2] using original.swap⟩
+  · rintro ⟨normal, collision⟩
+    have positive : 0 < time := by
+      apply pos_iff_ne_zero.mpr
+      intro atZero
+      apply noCollision
+      exact ⟨first, second, normal, by simpa only [atZero, zero_add] using collision⟩
+    exact ⟨normal, collision.timeShift_of_pos start time positive⟩
+
+private abbrev layerStart (layer : AtomLayer data.layers.bounds) : ℝ≥0 :=
+  ((layer.1 - data.layers.bounds.ellLo : ℕ) : ℝ≥0) * tau.1
+
+private abbrev layerPath (layer : AtomLayer data.layers.bounds)
+    (labels : NormalizedLineLabeling (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence) :
+    RawTrajectory d (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence.lineCount :=
+  fun time particle => historyFreeContinuation
+    (restrictTrajectory (rawTrajectoryTimeShift gamma (layerStart (tau := tau) layer)) tau.1) time
+    (particleEmbedding data r.moleculeWellFormed layer labels r.lineParticleEquiv particle)
+
+include domain in
+private theorem layerPath_pair_iff
+    (admissible : AdmissibleTrajectory epsilon gamma)
+    (layer : AtomLayer data.layers.bounds)
+    (labels : NormalizedLineLabeling (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence)
+    (time : ℝ≥0) (before : time < tau.1)
+    (first second : Fin (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence.lineCount) :
+    (∃ normal, CollisionAtPair epsilon (layerPath r layer labels) time first second normal) ↔
+      ∃ normal, CollisionAtPair epsilon gamma (time + layerStart (tau := tau) layer)
+        (particleEmbedding data r.moleculeWellFormed layer labels r.lineParticleEquiv first)
+        (particleEmbedding data r.moleculeWellFormed layer labels r.lineParticleEquiv second) normal := by
+  let start := layerStart (tau := tau) layer
+  let embedding := particleEmbedding data r.moleculeWellFormed layer labels r.lineParticleEquiv
+  have startBound : start ≤ associatedTransportTime data tau.1 :=
+    (le_add_of_nonneg_left zero_le).trans (layer_finish_bound (tau := tau) layer)
+  have noCollision := no_collision_at_grid r domain (layer.1 - data.layers.bounds.ellLo) startBound
+  have shiftedAdmissible := admissible.timeShift_of_not_collisionAt start noCollision
+  let ambient := historyFreeContinuation (restrictTrajectory (rawTrajectoryTimeShift gamma start) tau.1)
+  have ambientAdmissible := admissibleTrajectory_historyFreeContinuation shiftedAdmissible tau.1
+  have history : TrajectoryPrefixEquivalent tau.1 ambient (rawTrajectoryTimeShift gamma start) :=
+    restrictTrajectory_historyFreeContinuation (restrictTrajectory (rawTrajectoryTimeShift gamma start) tau.1)
+  rw [← timeShift_pair_iff admissible start noCollision time (embedding first) (embedding second)]
+  constructor
+  · intro collision
+    obtain ⟨normal, reflected⟩ := subsystem_collision_reflect ambientAdmissible embedding
+      time first second collision
+    exact ⟨normal, (history.collisionAtPair_iff_of_lt before epsilon
+      (embedding first) (embedding second) normal).mp reflected⟩
+  · rintro ⟨normal, collision⟩
+    exact ⟨normal, subsystem_collision_restrict embedding
+      ((history.collisionAtPair_iff_of_lt before epsilon
+        (embedding first) (embedding second) normal).mpr collision)⟩
+
+include domain in
+private theorem layer_collision_supplies_atom
+    (admissible : AdmissibleTrajectory epsilon gamma)
+    (layer : AtomLayer data.layers.bounds)
+    (labels : NormalizedLineLabeling (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence)
+    (time : ℝ≥0) (before : time < tau.1)
+    (pair : DistinctParticlePair (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence.lineCount)
+    (collision : ParticlePairCollisionAt epsilon (layerPath r layer labels) time pair) :
+    ∃ atom : (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence.Atom,
+      r.events.eventTime (((data.layerCutAtomEquivIdentity layer).symm atom).1) =
+          time + layerStart (tau := tau) layer ∧
+      IsEnabledNextCollisionAtom (data.layerCutMoleculeData r.moleculeWellFormed layer)
+        (localCompletedBefore data r.moleculeWellFormed layer r
+          (time + layerStart (tau := tau) layer)) atom ∧
+      NormalizedParticlePairIntersectsAtAtom (data.layerCutMoleculeData r.moleculeWellFormed layer)
+        labels pair atom := by
+  let start := layerStart (tau := tau) layer
+  let embedding := particleEmbedding data r.moleculeWellFormed layer labels r.lineParticleEquiv
+  obtain ⟨first, second, normal, pairEq, actual⟩ := collision
+  obtain ⟨direction, original⟩ := (layerPath_pair_iff r domain admissible layer labels
+    time before first second).mp ⟨normal, actual⟩
+  have finishBound := layer_finish_bound (tau := tau) layer
+  have bounded : time + start ≤ associatedTransportTime data tau.1 :=
+    ((add_le_add_iff_right start).mpr before.le).trans finishBound
+  have afterLower : start < time + start := by
+    apply lt_add_of_pos_left
+    apply pos_iff_ne_zero.mpr
+    intro atZero
+    apply no_collision_at_grid r domain (layer.1 - data.layers.bounds.ellLo)
+      ((le_add_of_nonneg_left zero_le).trans finishBound)
+    exact ⟨embedding first, embedding second, direction,
+      by simpa only [atZero, zero_add] using original⟩
+  have beforeUpper : time + start <
+      ((layer.1 - data.layers.bounds.ellLo + 1 : ℕ) : ℝ≥0) * tau.1 := by
+    simpa only [start, layerStart, Nat.cast_add, Nat.cast_one, add_mul, one_mul, add_comm]
+      using add_lt_add_right before start
+  let event : CollisionOccurrenceOn epsilon gamma (associatedTransportTime data tau.1) :=
+    ⟨time + start, ⟨⟨zero_le, bounded⟩, ⟨embedding first, embedding second, direction, original⟩⟩⟩
+  let atom := r.events.collisionEquiv.symm event
+  have timeEq : r.events.eventTime atom.1 = time + start := by
+    rw [r.events.collision_time]
+    exact congrArg (fun event : CollisionOccurrenceOn epsilon gamma
+      (associatedTransportTime data tau.1) => event.time)
+      (r.events.collisionEquiv.apply_symm_apply event)
+  have current := atom_layer_eq_of_eventTime_mem_interior data layer r
+    (time + start) afterLower beforeUpper atom.1 timeEq
+  let retained : data.incidence.AtomIn (data.layers.atomsAt layer) :=
+    ⟨atom.1, (data.layers.mem_atomsAt layer atom.1).mpr current⟩
+  let presentation := r.moleculeWellFormed.definition73AtomBranchPresentationFamily atom.1
+  obtain ⟨canonicalNormal, canonical⟩ :=
+    r.exists_collisionAtPair_incomingPieceParticles presentation atom.2
+  rw [timeEq, r.segmentPiece_particle_eq_lineParticle,
+    r.segmentPiece_particle_eq_lineParticle] at canonical
+  have ambientIntersects : NormalizedParticlePairIntersectsAtAtom data r.lineParticleEquiv
+      (particlePair data r.moleculeWellFormed layer labels r.lineParticleEquiv pair) atom.1 := by
+    refine ⟨_, _, ?_, ⟨presentation.bottomFirst,
+      ((data.incidence.mem_bottomPortsAt atom.1 _).mp presentation.bottomFirst_mem).1, rfl⟩,
+      ⟨presentation.bottomSecond,
+      ((data.incidence.mem_bottomPortsAt atom.1 _).mp presentation.bottomSecond_mem).1, rfl⟩⟩
+    change Sym2.map embedding pair.1 = _
+    rw [pairEq, Sym2.map_mk]
+    exact Sym2.eq_iff.mpr (original.eq_or_swap canonical)
+  refine ⟨data.layerCutAtomEquivIdentity layer retained, ?_, ?_, ?_⟩
+  · simpa only [Equiv.symm_apply_apply] using timeEq
+  · apply (enabledNextCollisionAtom_completedBefore_naming_iff data r.moleculeWellFormed
+      layer r (time + start) afterLower beforeUpper.le retained).mpr
+    rw [← timeEq]
+    exact r.isEnabledNextCollisionAtom_completedBefore atom
+  · exact (normalizedPairIntersectsAtAtom_iff data r.moleculeWellFormed layer
+      labels r.lineParticleEquiv pair retained).mpr ambientIntersects
+
+include domain in
+private theorem layer_atom_supplies_collision
+    (admissible : AdmissibleTrajectory epsilon gamma)
+    (onlyC : data.IsCMolecule)
+    (layer : AtomLayer data.layers.bounds)
+    (labels : NormalizedLineLabeling (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence)
+    (atom : (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence.Atom) :
+    ∃ event : CollisionOccurrenceOn epsilon (layerPath r layer labels) tau.1,
+      event.time < tau.1 ∧ event.time + layerStart (tau := tau) layer =
+        r.events.eventTime (((data.layerCutAtomEquivIdentity layer).symm atom).1) := by
+  let start := layerStart (tau := tau) layer
+  let embedding := particleEmbedding data r.moleculeWellFormed layer labels r.lineParticleEquiv
+  let retained := (data.layerCutAtomEquivIdentity layer).symm atom
+  let collisionAtom : data.incidence.CollisionAtom := ⟨retained.1, onlyC retained.1⟩
+  let original := r.events.collisionEquiv collisionAtom
+  have timeEq : original.time = r.events.eventTime retained.1 :=
+    (r.events.collision_time collisionAtom).symm
+  have current := (data.layers.mem_atomsAt layer retained.1).mp retained.2
+  have bounds := event_local_bounds r domain retained.1
+  rw [current] at bounds
+  have afterLower : start < original.time := by rw [timeEq]; exact bounds.1
+  have beforeUpper : original.time <
+      ((layer.1 - data.layers.bounds.ellLo + 1 : ℕ) : ℝ≥0) * tau.1 := by
+    rw [timeEq]; exact bounds.2
+  let time := original.time - start
+  have cancel : time + start = original.time := tsub_add_cancel_of_le afterLower.le
+  have before : time < tau.1 := by
+    apply (add_lt_add_iff_right start).mp
+    rw [cancel]
+    simpa only [start, layerStart, Nat.cast_add, Nat.cast_one, add_mul, one_mul, add_comm]
+      using beforeUpper
+  obtain ⟨first, second, normal, collision⟩ := original.collisionAt
+  have pairEq := original.particlePair_eq_of_collisionAtPair collision
+  obtain ⟨localFirst, firstEq⟩ := event_particles_in_layer r layer labels original afterLower
+    beforeUpper first (by rw [pairEq, Sym2.mem_iff]; exact Or.inl rfl)
+  obtain ⟨localSecond, secondEq⟩ := event_particles_in_layer r layer labels original afterLower
+    beforeUpper second (by rw [pairEq, Sym2.mem_iff]; exact Or.inr rfl)
+  obtain ⟨localNormal, localCollision⟩ :=
+    (layerPath_pair_iff r domain admissible layer labels time before localFirst localSecond).mpr
+      ⟨normal, by rw [cancel, firstEq, secondEq]; exact collision⟩
+  exact ⟨⟨time, ⟨⟨zero_le, before.le⟩, ⟨localFirst, localSecond, localNormal, localCollision⟩⟩⟩,
+    before, cancel.trans timeEq⟩
+
+private theorem prefixReplay_append
+    {data : MoleculeData} {labels : NormalizedLineLabeling data.incidence}
+    {initial middle final : AtomSubmolecule data}
+    {first second : List (DistinctParticlePair data.incidence.lineCount)}
+    (left : Section5PrescribedAtomReplay data labels initial first middle)
+    (right : Section5PrescribedAtomReplay data labels middle second final) :
+    Section5PrescribedAtomReplay data labels initial (first ++ second) final := by
+  induction left with
+  | nil => exact right
+  | cons pair atom ready intersects rest ih =>
+      exact .cons pair atom ready intersects (ih right)
+
+private theorem prefixReplay_ofFn_of_steps
+    {data : MoleculeData} {labels : NormalizedLineLabeling data.incidence} {count : ℕ}
+    (pairs : Fin count → DistinctParticlePair data.incidence.lineCount)
+    (completed : ℕ → AtomSubmolecule data)
+    (step : ∀ index : Fin count,
+      Section5PrescribedAtomReplay data labels (completed index.val) [pairs index]
+        (completed (index.val + 1))) :
+    Section5PrescribedAtomReplay data labels (completed 0) (List.ofFn pairs)
+      (completed count) := by
+  have prefixReplay (length : ℕ) (bounded : length ≤ count) :
+      Section5PrescribedAtomReplay data labels (completed 0)
+        (List.ofFn fun index : Fin length =>
+          pairs ⟨index.val, Nat.lt_of_lt_of_le index.isLt bounded⟩) (completed length) := by
+    induction length with
+    | zero => simpa only [List.ofFn_zero] using
+        (Section5PrescribedAtomReplay.nil (data := data) (labels := labels) (completed 0))
+    | succ length ih =>
+        rw [List.ofFn_succ', List.concat_eq_append]
+        exact prefixReplay_append (ih (by omega)) (step ⟨length, by omega⟩)
+  simpa only using prefixReplay count le_rfl
+
+
+include domain in
+private theorem layerPath_replays
+    (admissible : AdmissibleTrajectory epsilon gamma)
+    (onlyC : data.IsCMolecule)
+    (layer : AtomLayer data.layers.bounds)
+    (labels : NormalizedLineLabeling (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence)
+    {query : ℝ≥0} (queryBound : query ≤ tau.1)
+    (regular : RegularTrajectoryOn epsilon (layerPath r layer labels) query) :
+    regular.Section5ReplaysTo labels
+      (localCompletedBefore data r.moleculeWellFormed layer r (query + layerStart (tau := tau) layer)) := by
+  classical
+  let cut := data.layerCutMoleculeData r.moleculeWellFormed layer
+  let start := layerStart (tau := tau) layer
+  let decode : cut.incidence.Atom → data.incidence.Atom :=
+    fun atom => ((data.layerCutAtomEquivIdentity layer).symm atom).1
+  let pairAt : Fin regular.strictPastCollisionCount → DistinctParticlePair cut.incidence.lineCount :=
+    fun index => distinctParticlePair (regular.strictPastCollisionOrderedPair index).1.1
+      (regular.strictPastCollisionOrderedPair index).1.2 (regular.strictPastCollisionOrderedPair index).2
+  have atomExists (index : Fin regular.strictPastCollisionCount) :
+      ∃ atom : cut.incidence.Atom,
+        r.events.eventTime (decode atom) = regular.strictPastCollisionTime index + start ∧
+        IsEnabledNextCollisionAtom cut
+          (localCompletedBefore data r.moleculeWellFormed layer r
+            (regular.strictPastCollisionTime index + start)) atom ∧
+        NormalizedParticlePairIntersectsAtAtom cut labels (pairAt index) atom := by
+    apply layer_collision_supplies_atom r domain admissible layer labels _
+      ((regular.strictPastCollisionTime_spec index).2.trans_le queryBound) (pairAt index)
+    exact (particlePairCollisionAt_distinctParticlePair_iff
+      (regular.strictPastCollisionOrderedPair index).2).mpr
+      (regular.strictPastCollisionOrderedPair_collision index)
+  let atomAt : Fin regular.strictPastCollisionCount → cut.incidence.Atom :=
+    fun index => (atomExists index).choose
+  have atomTime (index : Fin regular.strictPastCollisionCount) :
+      r.events.eventTime (decode (atomAt index)) = regular.strictPastCollisionTime index + start :=
+    (atomExists index).choose_spec.1
+  have atomReady (index : Fin regular.strictPastCollisionCount) :
+      IsEnabledNextCollisionAtom cut
+        (localCompletedBefore data r.moleculeWellFormed layer r
+          (regular.strictPastCollisionTime index + start)) (atomAt index) :=
+    (atomExists index).choose_spec.2.1
+  have atomPair (index : Fin regular.strictPastCollisionCount) :
+      NormalizedParticlePairIntersectsAtAtom cut labels (pairAt index) (atomAt index) :=
+    (atomExists index).choose_spec.2.2
+  have timeInjective : Function.Injective (fun atom : cut.incidence.Atom => r.events.eventTime (decode atom)) := by
+    intro first second equal
+    apply (data.layerCutAtomEquivIdentity layer).symm.injective
+    apply Subtype.ext
+    have same : (⟨decode first, onlyC (decode first)⟩ : data.incidence.CollisionAtom) =
+        ⟨decode second, onlyC (decode second)⟩ := by
+      apply r.events.collisionEquiv.injective
+      apply Subtype.ext
+      exact (r.events.collision_time ⟨decode first, onlyC (decode first)⟩).symm.trans
+        (equal.trans (r.events.collision_time ⟨decode second, onlyC (decode second)⟩))
+    exact congrArg (fun atom : data.incidence.CollisionAtom => atom.1) same
+  have coverage (time : ℝ≥0) (bounded : time ≤ query) (atom : cut.incidence.Atom) :
+      atom ∈ localCompletedBefore data r.moleculeWellFormed layer r (time + start) ↔
+        ∃ index : Fin regular.strictPastCollisionCount,
+          atomAt index = atom ∧ regular.strictPastCollisionTime index < time := by
+    simp only [localCompletedBefore, Finset.mem_filter, Finset.mem_univ, true_and]
+    change r.events.eventTime (decode atom) < time + start ↔ _
+    constructor
+    · intro before
+      obtain ⟨event, _beforeTau, eventTime⟩ :=
+        layer_atom_supplies_collision r domain admissible onlyC layer labels atom
+      have beforeTime : event.time < time := by
+        apply (add_lt_add_iff_right start).mp
+        rw [eventTime]
+        exact before
+      obtain ⟨index, same⟩ := regular.exists_strictPastCollisionTime_iff.mpr
+        ⟨event.collisionAt, beforeTime.trans_le bounded⟩
+      refine ⟨index, timeInjective ?_, ?_⟩
+      · change r.events.eventTime (decode (atomAt index)) = r.events.eventTime (decode atom)
+        rw [atomTime, same]
+        exact eventTime
+      · rw [same]
+        exact beforeTime
+    · rintro ⟨index, same, before⟩
+      rw [← same, atomTime]
+      exact (add_lt_add_iff_right start).mpr before
+  let completed (count : ℕ) : AtomSubmolecule cut :=
+    (Finset.univ.filter (fun index : Fin regular.strictPastCollisionCount => index.val < count)).image atomAt
+  have initial : completed 0 = ∅ := by simp [completed]
+  have atEvent (index : Fin regular.strictPastCollisionCount) :
+      completed index.val = localCompletedBefore data r.moleculeWellFormed layer r
+        (regular.strictPastCollisionTime index + start) := by
+    ext atom
+    rw [coverage _ (regular.strictPastCollisionTime_spec index).2.le atom]
+    simp only [completed, Finset.mem_image, Finset.mem_filter, Finset.mem_univ, true_and]
+    constructor
+    · rintro ⟨earlier, before, same⟩
+      exact ⟨earlier, same, regular.strictMono_strictPastCollisionTime before⟩
+    · rintro ⟨earlier, same, before⟩
+      exact ⟨earlier, regular.strictMono_strictPastCollisionTime.lt_iff_lt.mp before, same⟩
+  have stepSet (index : Fin regular.strictPastCollisionCount) :
+      completed (index.val + 1) = insert (atomAt index) (completed index.val) := by
+    ext atom
+    simp only [completed, Finset.mem_image, Finset.mem_filter, Finset.mem_univ, true_and,
+      Finset.mem_insert]
+    constructor
+    · rintro ⟨earlier, before, same⟩
+      by_cases equal : earlier.val = index.val
+      · have indices : earlier = index := Fin.ext equal
+        exact Or.inl (same.symm.trans (congrArg atomAt indices))
+      · exact Or.inr ⟨earlier, by omega, same⟩
+    · rintro (same | ⟨earlier, before, same⟩)
+      · exact ⟨index, by omega, same.symm⟩
+      · exact ⟨earlier, by omega, same⟩
+  have final : completed regular.strictPastCollisionCount =
+      localCompletedBefore data r.moleculeWellFormed layer r (query + start) := by
+    ext atom
+    rw [coverage _ le_rfl atom]
+    simp only [completed, Finset.mem_image, Finset.mem_filter, Finset.mem_univ, true_and]
+    constructor
+    · rintro ⟨index, _before, same⟩
+      exact ⟨index, same, (regular.strictPastCollisionTime_spec index).2⟩
+    · rintro ⟨index, same, _before⟩
+      exact ⟨index, index.isLt, same⟩
+  have steps (index : Fin regular.strictPastCollisionCount) :
+      Section5PrescribedAtomReplay cut labels (completed index.val) [pairAt index]
+        (completed (index.val + 1)) := by
+    rw [stepSet]
+    apply Section5PrescribedAtomReplay.cons (pairAt index) (atomAt index)
+    · rw [atEvent]
+      exact atomReady index
+    · exact atomPair index
+    · exact .nil _
+  have replay := prefixReplay_ofFn_of_steps pairAt completed steps
+  rw [initial, final] at replay
+  unfold RegularTrajectoryOn.Section5ReplaysTo RegularTrajectoryOn.section5DistinctCollisionWord
+    RegularTrajectoryOn.strictPastCollisionOrderedPairs
+  rw [List.map_ofFn]
+  exact replay
+
+include domain in
+/-- Every prefix of the ACTUAL restarted native C-layer trajectory replays
+its own chronological collision events to exactly its actual strictly-past
+cut atoms. Both local regularity and the full replay are constructed. -/
+theorem actualReduction_nativeLayer_prefix_replay
+    (admissible : AdmissibleTrajectory epsilon gamma)
+    (onlyC : data.IsCMolecule)
+    (layer : AtomLayer data.layers.bounds)
+    (labels : NormalizedLineLabeling (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence)
+    (query : ℝ≥0) (queryBound : query ≤ tau.1) :
+    let start : ℝ≥0 := ((layer.1 - data.layers.bounds.ellLo : ℕ) : ℝ≥0) * tau.1
+    let embedding := particleEmbedding data r.moleculeWellFormed layer labels r.lineParticleEquiv
+    let candidate : RawTrajectory d (data.layerCutMoleculeData r.moleculeWellFormed layer).incidence.lineCount :=
+      fun time particle => historyFreeContinuation
+        (restrictTrajectory (rawTrajectoryTimeShift gamma start) tau.1) time (embedding particle)
+    ∃ regular : RegularTrajectoryOn epsilon candidate query,
+      regular.Section5ReplaysTo labels
+        (localCompletedBefore data r.moleculeWellFormed layer r (query + start)) := by
+  let regular := ((actualReduction_nativeLayer_regularTrajectory r domain admissible layer labels).1).mono queryBound
+  exact ⟨regular, layerPath_replays r domain admissible onlyC layer labels queryBound regular⟩
+
 end
 end Boltzmann.Molecule.AssociatedTopologicalReduction.Section5LocalLayerTrajectory
