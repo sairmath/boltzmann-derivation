@@ -3795,6 +3795,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFullPotential
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIntactVisibility
+import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedIncidence
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourLowerBoundaryUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourNativeLayerComponents
