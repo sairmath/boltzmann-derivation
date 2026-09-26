@@ -1,5 +1,48 @@
 # Paper-to-Lean crosswalk
 
+## C879: actual fixed-layer separating deletion and terminating prefix
+
+The actual canonical O-deletion now separates two original distinct cluster
+owners in the SAME physical layer. Its target auxiliary graph is proved
+isomorphic to the erased original graph, so the forest hypothesis propagates.
+The actual recursive consumer constructs a finite legal deletion prefix:
+each step separates two then-current positive-rank clusters; at termination
+each complete component has at most one such current cluster. Target,
+splice admissibility, forest preservation and termination are produced,
+not supplied as desired-result certificates.
+[Exact declarations, original hypotheses, consumers and residuals](ACTUAL_LAYER_SEPARATING_DELETION_C879.md).
+Two exact reviewed frontend deliveries construct actual retained raw-edge
+readers, oriented allowed-prime pairs and the existing equation-(5.29)
+boundary; dynamics and the genuine interaction-context builder remain inputs.
+Original-cluster C-skeleton/rank preservation, the original deletion-count
+bound and thin-layer assignment remain internal. This is NOT complete
+Definition 12.8/P12.9, full P12.18/P3.25, or Theorem 1.
+Chapter12 is ACTIVE, NOT CLOSED; necessary13 serves12, then whole13/14/15
+in order. C878 was fully verified and actually pushed at
+45edf4585734d3f209300142d10c330fa46d65d7.
+C879 production completed with actual exit zero: combined build 107.488s
+and nine current strict checks 189.346s (seven ROOT sources, umbrella and
+public audit). Two exact worker source checks are separately reused.
+Completion SHA256 4873d77fdfcbfd80ec1d8c20112033bb64294fbf296dd27f4e28cf65e353eaff;
+independent receipt QA PASS 12ea53201c46cfa7399781da2b1010526d94a5117e8f6f25a66beb426e248d68.
+The complete ordered 38,546-entry audit contains only standard Lean axioms.
+Unchanged final full verification and commit/push remain pending at this record.
+The first unchanged full gate exited 1 after 36.013s at the import-layer
+check: the forest separator's initial file location imported a higher layer.
+The unchanged proof was relocated into Molecule/Cutting; only its consumer's
+import and generated/source-map paths changed. No verification policy changed.
+The failed full log is retained at SHA256
+a902827ecfde2ad09e5df1e5ea25e65fcc2336b97fa4af56172b176929beb047.
+Corrected production completed with actual exit zero: build 61.854s and
+four fresh strict checks 95.397s (two affected sources, umbrella, public audit).
+Five unchanged ROOT source checks and two worker source checks are reused
+separately, not relabeled as fresh corrected-tree checks. Completion SHA256
+c8ae1b85d9c47e517fb3de73bba977fd06f67ed23b11ac89a6e546e2ccf708a0;
+independent corrected receipt QA PASS
+6ab87ba8a4ba895adf64d9380107c28d7f0a0b01f8bd3e3c8caabfac160fe4f3.
+The complete ordered audit remains standard-axiom-only. Corrected unchanged
+full verification and verified publication remain pending at this record.
+
 ## C878: selected-source consumers and actual native DOWN
 
 Actual S2 selection now supplies capture, Y closure and partner separation;

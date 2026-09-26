@@ -2670,6 +2670,8 @@ import Boltzmann.HardSphere.Section5PhysicalAllowedMultiplierReconstruction
 import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
 import Boltzmann.HardSphere.Section5PhysicalInteractionFactorNaturality
 import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
+import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimePair
+import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
 import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
 import Boltzmann.HardSphere.Section5PrescribedReplaySubmolecule
 import Boltzmann.HardSphere.SelectedOAtomOwnerRegion
@@ -3055,6 +3057,7 @@ import Boltzmann.Molecule.ActualLayerClusterRankBudget
 import Boltzmann.Molecule.ActualLayerCycleReflection
 import Boltzmann.Molecule.ActualLayerFeedbackInputs
 import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
+import Boltzmann.Molecule.ActualLayerRefinementPrefix
 import Boltzmann.Molecule.ActualLineSkeletonBondCount
 import Boltzmann.Molecule.ActualLiteralBottomAngularPrefix
 import Boltzmann.Molecule.ActualLiteralComplementSource
@@ -3208,6 +3211,7 @@ import Boltzmann.Molecule.ActualOCompositeWeakEvent
 import Boltzmann.Molecule.ActualODeletionClockBlock
 import Boltzmann.Molecule.ActualODeletionPrefix
 import Boltzmann.Molecule.ActualODeletionPrefixClockBlock
+import Boltzmann.Molecule.ActualODeletionPrefixReaders
 import Boltzmann.Molecule.ActualODeletionReducedSource
 import Boltzmann.Molecule.ActualODeletionRetainedContact
 import Boltzmann.Molecule.ActualODeletionZeroExpansion
@@ -3604,6 +3608,7 @@ import Boltzmann.Molecule.Cutting.Down
 import Boltzmann.Molecule.Cutting.Elementary
 import Boltzmann.Molecule.Cutting.EntryExit
 import Boltzmann.Molecule.Cutting.EntryExitSimpleWalk
+import Boltzmann.Molecule.Cutting.FiniteMultigraphForestSeparatingEdge
 import Boltzmann.Molecule.Cutting.ForestUnion
 import Boltzmann.Molecule.Cutting.FourCount
 import Boltzmann.Molecule.Cutting.GainBranches
@@ -6058,6 +6063,10 @@ import Boltzmann.Molecule.ODeletionDistinctAtomSecondSteps
 import Boltzmann.Molecule.ODeletionDoubleOverlapCompositeEdgeForms
 import Boltzmann.Molecule.ODeletionEdgeDisjointTargetIso
 import Boltzmann.Molecule.ODeletionEndTransport
+import Boltzmann.Molecule.ODeletionExactLayerAuxiliaryGraph
+import Boltzmann.Molecule.ODeletionExactLayerComponents
+import Boltzmann.Molecule.ODeletionExactLayerReaders
+import Boltzmann.Molecule.ODeletionExactLayerSeparation
 import Boltzmann.Molecule.ODeletionFullNormalization
 import Boltzmann.Molecule.ODeletionGlobalConfluence
 import Boltzmann.Molecule.ODeletionInsideComponentRestriction
