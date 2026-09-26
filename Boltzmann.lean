@@ -6500,6 +6500,7 @@ import Boltzmann.Molecule.Section15TransversalValence
 import Boltzmann.Molecule.Section15UpperClosureBoundary
 import Boltzmann.Molecule.Section15WordComponentBounds
 import Boltzmann.Molecule.Section15WordComponentTopClause
+import Boltzmann.Molecule.Section5ActualLayerCollisionWord
 import Boltzmann.Molecule.Section5ActualLifespanShears
 import Boltzmann.Molecule.Section5ActualReductionCollisionGate
 import Boltzmann.Molecule.Section5AssociatedReductionActualReplay

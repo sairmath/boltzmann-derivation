@@ -39343,3 +39343,4 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_full_component_potential
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_actual_fixed_down_tally_potential
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_actual_fixed_up_tally_potential
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.actualReduction_layer_collisionWord
