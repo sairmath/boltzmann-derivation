@@ -17,7 +17,8 @@ namespace Boltzmann.Molecule.RawIncidence
 
 variable {M : RawIncidence}
 
-private theorem fixedUpper_incoming_noBottom
+/-- Fullness and a unique incoming boundary bond produce the local fixed-side DOWN condition. -/
+theorem p1218_stageFour_incoming_noBottom
     (hpath : M.LinePathWellFormed)
     (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
     {hbond : M.BondOrientationWellFormed}
@@ -266,7 +267,7 @@ theorem p1218_stageFour_fixed_upper_down_branch
   classical
   have subset : A ⊆ W.state := inside.trans (proposition1217_upper_subset_state W)
   obtain ⟨nonempty, complementNonempty, noBottom⟩ :=
-    fixedUpper_incoming_noBottom hpath htop hbottom subset full boundary incoming
+    p1218_stageFour_incoming_noBottom hpath htop hbottom subset full boundary incoming
   let st : DownState M := ⟨A, ∅, ∅⟩
   have inv : M.DownInvariant st :=
     ⟨Finset.empty_subset _, Or.inl ⟨rfl, rfl⟩,

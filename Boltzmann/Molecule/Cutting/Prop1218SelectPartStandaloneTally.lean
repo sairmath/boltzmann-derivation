@@ -16,7 +16,8 @@ namespace Boltzmann.Molecule.RawIncidence
 
 open MoleculeData.GeneralCutComponents
 
-private theorem standalone_trace_run {M : RawIncidence} (initial : DownState M)
+/-- Serialize the supplied native trace using its proved reachable-state invariants and shapes. -/
+theorem p1218_downTrace_elementary_run {M : RawIncidence} (initial : DownState M)
     (invariant : ∀ st, M.DownReaches initial st → M.DownInvariant st)
     (shape : ∀ st next B, M.DownReaches initial st → M.DownStep st B next → B.Nonempty →
       M.PieceIsElementary st.remaining B ∧ ¬ M.PieceIsFortyFour st.remaining B ∧
@@ -113,7 +114,7 @@ theorem p1218_selectPart_standalone_tally
   let st0 : DownState G.incidence := ⟨Finset.univ, ∅, ∅⟩
   obtain ⟨_, fin, t, f, p, run, trace, empty, allStates, shapes⟩ :=
     p1218_selectPart_standalone_countedRun data wf regular noTwo canonical output part
-  obtain ⟨R, start, finish, count, excluded⟩ := standalone_trace_run st0
+  obtain ⟨R, start, finish, count, excluded⟩ := p1218_downTrace_elementary_run st0
     (fun st reach => (allStates st reach).1) shapes trace Relation.ReflTransGen.refl
   let tally : G.incidence.proposition1217Tally :=
     { toproposition1217Run := R

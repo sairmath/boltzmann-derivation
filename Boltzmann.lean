@@ -2672,6 +2672,7 @@ import Boltzmann.HardSphere.Section5ActualTrajectoryRestart
 import Boltzmann.HardSphere.Section5AlexanderLabeledSupportOperator
 import Boltzmann.HardSphere.Section5AlexanderReplayLiteralIntegral
 import Boltzmann.HardSphere.Section5AlexanderReplayReductionSupport
+import Boltzmann.HardSphere.Section5AllOLiteralFinalRootIntegral
 import Boltzmann.HardSphere.Section5AllOReplayFinalRootIntegral
 import Boltzmann.HardSphere.Section5AllOReplayIntegral
 import Boltzmann.HardSphere.Section5AllOReplayReduction
@@ -3763,6 +3764,7 @@ import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneOriginalRun
 import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
 import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
+import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedPorts
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedUp
