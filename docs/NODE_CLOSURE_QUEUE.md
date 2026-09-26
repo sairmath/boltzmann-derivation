@@ -1,5 +1,47 @@
 # Node closure queue and reviewer handoff
 
+## C881: actual original deletion budget and component Gamma consumer
+
+For an ORIGINAL full exact regular-F molecule, the SAME constructed legal
+O-deletion prefix now retains every original physical label, has step count
+bounded by the original physical-layer recollision number, and yields
+Gamma-bounded EVERY complete component of its actual temporal cut. The
+actual singleton-restriction rank equation and terminal owner-fiber sum
+supply the component bound; target rank/count/forest are not new premises.
+[Exact declarations, paper hypotheses, downstream calls and remaining scope](ACTUAL_REFINEMENT_BUDGET_C881.md).
+The original forest and Gamma cap are consumed from Definition3.20 and
+Section10. Fullness remains explicit. This is the actual regular-source
+P12.9(1)--(2) application, NOT all P12.9 or Chapter12 closure. Actual thin
+layers, original exception counts, error-top application and P12.18 remain.
+Frozen Explanation42 supplies actual current-cut fixed-event/degree laws;
+frontend10 supplies SAME original AL-prime factor/product independence,
+retaining the genuine context/time-disjointness realization boundaries.
+Chapter12 ACTIVE; necessary13 serves12, then whole13/14/15 sequentially.
+C880 COMPLETE and ACTUALLY PUSHED25e512d805aad65d7db5f520d47656957c635f77,
+unchanged full actual0/179.417s. Never repeat its completed gates.
+C881 combined production, unchanged final full and publication are pending;
+completed source proofs are not yet a completed checkpoint.
+
+### Completed production evidence (before final full gate)
+
+Sole ROOT production session57337 was reaped with actual exit zero:
+combined build137.791s, then seven fresh strict checks169.654s. Five
+import-renamed sources, umbrella and full public audit all exited zero under
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`, with default budgets.
+One exact ROOT and two exact worker source checks were reused separately.
+The complete ordered audit covers38583 declarations,215 axiom-free, and
+only `Classical.choice`, `Quot.sound`, `propext`.
+ROOT and independent completed-receipt QA passed on production tree
+`b04935d0bb40d0b048324f5aff5fcf66d4c54814`.
+Completion SHA256:
+`c633be824b463f6c7551bd3b0d043c99e031b443b0e18ff083326cbc8ff0f211`.
+Independent receipt QA SHA256:
+`7ceb8ce9f2d9fafba50ce62eeaeca1d9873e764f98704aad5af61669ea291166`.
+This evidence-only update supersedes the pending-production sentence above.
+The unchanged final full gate, final QA and ordinary verified publication
+remain pending at this record. Mathematical scope and residuals are unchanged.
+
+
 ## C880: original cluster ranks on the SAME actual prefix
 
 The actual one-step C-skeleton isomorphism preserves every original exact

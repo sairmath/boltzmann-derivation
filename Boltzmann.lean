@@ -66,6 +66,7 @@ import Boltzmann.Estimates.ActualAncestorEnergyOnlyPrefactor
 import Boltzmann.Estimates.ActualAncestorGaussianProduct
 import Boltzmann.Estimates.ActualAncestorSubquadraticProduct
 import Boltzmann.Estimates.ActualApproximationBolBound
+import Boltzmann.Estimates.ActualAuxiliaryRankDecomposition
 import Boltzmann.Estimates.ActualBlockClockPrefactor
 import Boltzmann.Estimates.ActualBottomCapPartition
 import Boltzmann.Estimates.ActualBottomGaussianCompensation
@@ -98,6 +99,7 @@ import Boltzmann.Estimates.ActualClockWordSectorGain
 import Boltzmann.Estimates.ActualClockWordSourceGain
 import Boltzmann.Estimates.ActualClusterEnergyFrontier
 import Boltzmann.Estimates.ActualClusterFeedbackEnergySum
+import Boltzmann.Estimates.ActualComponentClusterRank
 import Boltzmann.Estimates.ActualCompositeFiberParameterNormGain
 import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
 import Boltzmann.Estimates.ActualCompositeSupportedAmbientNormGain
@@ -324,6 +326,8 @@ import Boltzmann.Estimates.ActualPositionPairLogGain
 import Boltzmann.Estimates.ActualPositiveGainLossRepresentation
 import Boltzmann.Estimates.ActualProposition98RealScale
 import Boltzmann.Estimates.ActualRealScaleLocalCap
+import Boltzmann.Estimates.ActualRefinedComponentBound
+import Boltzmann.Estimates.ActualRefiningPrefixCount
 import Boltzmann.Estimates.ActualRegularDescendantVelocityProduct
 import Boltzmann.Estimates.ActualRegularSelectedFluxGaussian
 import Boltzmann.Estimates.ActualRemainingVelocityLogGain
@@ -377,6 +381,7 @@ import Boltzmann.Estimates.ActualSourceSelectedFluxGaussian
 import Boltzmann.Estimates.ActualSpatialDyadicRemainder
 import Boltzmann.Estimates.ActualSplitDeletionEnergy
 import Boltzmann.Estimates.ActualSupportLogPowers
+import Boltzmann.Estimates.ActualTerminalClusterBudget
 import Boltzmann.Estimates.ActualTerminalSpatialBox
 import Boltzmann.Estimates.ActualThirtyThreeAComponentSharpGain
 import Boltzmann.Estimates.ActualTwoClockBoxGain
@@ -2673,6 +2678,7 @@ import Boltzmann.HardSphere.Section5PhysicalAllowedMultiplierReconstruction
 import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
 import Boltzmann.HardSphere.Section5PhysicalInteractionFactorNaturality
 import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
+import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimeFactorIndependence
 import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimePair
 import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
 import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
@@ -3079,6 +3085,7 @@ import Boltzmann.Molecule.ActualLiteralTopCAngular
 import Boltzmann.Molecule.ActualLiteralTopCNativeAngular
 import Boltzmann.Molecule.ActualLiteralTwoNormalThreeAngular
 import Boltzmann.Molecule.ActualLowestOPortComparison
+import Boltzmann.Molecule.ActualMarkedComponentIncrease
 import Boltzmann.Molecule.ActualMarkedMixedSelectedSource
 import Boltzmann.Molecule.ActualMaskCausalReadback
 import Boltzmann.Molecule.ActualMaskHistoryPacking
@@ -3689,6 +3696,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageOneSeeds
 import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutCForms
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDegree
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDeletion
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutDown
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutInitial
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectBoundary
