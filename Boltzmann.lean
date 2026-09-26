@@ -3803,6 +3803,8 @@ import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveCarrier
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveCleanupReflection
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveComponentIsolation
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveComponentUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstCut
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstCutSource
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstMono
@@ -3813,8 +3815,10 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseComplete
 import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseInvariant
 import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseMono
 import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseRun
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionLoop
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveSelection
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveSelectionSource
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveSingleComponents
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveTwoMarks
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveX0Cleanup
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedBounded

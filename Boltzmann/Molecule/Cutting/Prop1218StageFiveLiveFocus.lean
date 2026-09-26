@@ -31,16 +31,16 @@ theorem p1218_precedes_of_liveDown {S : Finset M.Atom} {a b : M.Atom}
   | single edge => exact Relation.TransGen.single (M.p1218_parent_of_liveParent edge)
   | tail _ edge ih => exact ih.tail (M.p1218_parent_of_liveParent edge)
 
-/-- The actual first anchor and its fixed live focus are produced from a
-selected region. All other focus atoms are full in the same current state. -/
-theorem p1218_stageFive_region_anchor
+/-- Any nonempty current marked part of a child-closed region supplies a
+lowest marked anchor. All other live-focus atoms are full in that state. -/
+theorem p1218_stageFive_next_anchor
     (path : M.LinePathWellFormed) (acyclic : M.ParentAcyclic)
     (regular : M.IsRegular) (top : M.AtomsHaveTwoTopPorts)
     (bottom : M.AtomsHaveTwoBottomPorts) {S A : Finset M.Atom}
     (inside : A ⊆ S) (noTop : M.NoCTopFixedEndIn S S)
     (noTwo : ∀ a ∈ S, M.degreeIn S a ≠ 2)
     (closed : ∀ x ∈ A, ∀ y ∈ S, M.proposition1218LiveParent S x y → y ∈ A)
-    (twoMarks : (A ∩ M.proposition1218StageTwoDegreeThree S S).card = 2) :
+    (nonempty : (A ∩ M.proposition1218StageTwoDegreeThree S S).Nonempty) :
     ∃ n : M.Atom, n ∈ A ∧ M.degreeIn S n = 3 ∧
       M.IsLowestIn (A ∩ M.proposition1218StageTwoDegreeThree S S) n ∧
       n ∈ M.proposition1218StageFiveLiveFocus S n ∧
@@ -49,10 +49,6 @@ theorem p1218_stageFive_region_anchor
       M.NoCBottomFixedEndIn S (M.proposition1218StageFiveLiveFocus S n \ {n}) ∧
       M.NoCTopFixedEndIn S (S \ (M.proposition1218StageFiveLiveFocus S n \ {n})) := by
   classical
-  have nonempty : (A ∩ M.proposition1218StageTwoDegreeThree S S).Nonempty := by
-    apply Finset.card_pos.mp
-    rw [twoMarks]
-    decide
   obtain ⟨n, lowest⟩ := M.exists_isLowestIn acyclic nonempty
   obtain ⟨inA, marked⟩ := Finset.mem_inter.mp lowest.1
   have degree := (Finset.mem_filter.mp marked).2
@@ -85,5 +81,27 @@ theorem p1218_stageFive_region_anchor
   have fixedMember := (M.mem_fixedPortsIn S (M.portAtom p) p).mpr ⟨rfl, fixed⟩
   rw [empty] at fixedMember
   exact Finset.notMem_empty p fixedMember
+
+/-- The original two-mark source region supplies the first anchor. -/
+theorem p1218_stageFive_region_anchor
+    (path : M.LinePathWellFormed) (acyclic : M.ParentAcyclic)
+    (regular : M.IsRegular) (top : M.AtomsHaveTwoTopPorts)
+    (bottom : M.AtomsHaveTwoBottomPorts) {S A : Finset M.Atom}
+    (inside : A ⊆ S) (noTop : M.NoCTopFixedEndIn S S)
+    (noTwo : ∀ a ∈ S, M.degreeIn S a ≠ 2)
+    (closed : ∀ x ∈ A, ∀ y ∈ S, M.proposition1218LiveParent S x y → y ∈ A)
+    (twoMarks : (A ∩ M.proposition1218StageTwoDegreeThree S S).card = 2) :
+    ∃ n : M.Atom, n ∈ A ∧ M.degreeIn S n = 3 ∧
+      M.IsLowestIn (A ∩ M.proposition1218StageTwoDegreeThree S S) n ∧
+      n ∈ M.proposition1218StageFiveLiveFocus S n ∧
+      M.proposition1218StageFiveLiveFocus S n ⊆ A ∧
+      (∀ m ∈ M.proposition1218StageFiveLiveFocus S n \ {n}, M.degreeIn S m = 4) ∧
+      M.NoCBottomFixedEndIn S (M.proposition1218StageFiveLiveFocus S n \ {n}) ∧
+      M.NoCTopFixedEndIn S (S \ (M.proposition1218StageFiveLiveFocus S n \ {n})) := by
+  have nonempty : (A ∩ M.proposition1218StageTwoDegreeThree S S).Nonempty := by
+    apply Finset.card_pos.mp
+    rw [twoMarks]
+    decide
+  exact p1218_stageFive_next_anchor path acyclic regular top bottom inside noTop noTwo closed nonempty
 
 end Boltzmann.Molecule.RawIncidence

@@ -1,4 +1,4 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseCleanup
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveSingleComponents
 
 /-!
 # An actual Stage 5 phase appended to the same cleanup Run
@@ -8,8 +8,10 @@ first single/pair cut. The partner may leave the selected two-mark region
 but stays in its selected whole component. The exact original one-step
 Run is appended to the same cleanup Run, with literal lists and counters.
 The same first cut is completed by its fixed-focus sweep and subsequent
-degree-two cleanup, then appended to the original cleanup Run. No component
-is discarded by restriction, and no complete 3COMPUP gain is asserted.
+degree-two cleanup, then repeated phases exhaust that same original region.
+Current single-three components of the original selected hull are then
+removed by actual component UP phases. Every list is appended to the original
+cleanup Run, and its exterior is retained. No 3COMPUP gain is asserted.
 -/
 
 set_option autoImplicit false
@@ -115,7 +117,34 @@ theorem p1218_stageFive_upper_cleanup_first_cut
           W.fourCount = 0 ∧ W.thirtyThreeACount = P.thirtyThreeACount ∧
           W.thirtyThreeACount = W.steps.countP (fun sa => decide (sa.2.card = 2)) ∧
           G.start = R.start ∧ G.steps = R.steps ++ W.steps ∧ G.remaining = W.remaining ∧
-          G.fourCount = 0 ∧ G.thirtyThreeACount = R.thirtyThreeACount + W.thirtyThreeACount) := by
+          G.fourCount = 0 ∧ G.thirtyThreeACount = R.thirtyThreeACount + W.thirtyThreeACount ∧
+          ∃ D J : M.proposition1217Run,
+            D.start = W.remaining ∧
+            M.proposition1218StageFiveRegionTrace R.remaining A W.remaining D.steps D.remaining ∧
+            D.remaining ⊆ W.remaining ∧ A ∩ D.remaining = ∅ ∧
+            M.NoCTopFixedEndIn D.remaining D.remaining ∧
+            (∀ m ∈ D.remaining, M.degreeIn D.remaining m ≠ 2) ∧
+            (∀ sa ∈ D.steps, M.PieceIsTwo sa.1 sa.2 ∨ M.PieceIsThree sa.1 sa.2 ∨
+              M.PieceIsThirtyThreeA sa.1 sa.2) ∧
+            D.fourCount = 0 ∧
+            D.thirtyThreeACount = D.steps.countP (fun sa => decide (sa.2.card = 2)) ∧
+            J.start = R.start ∧ J.steps = G.steps ++ D.steps ∧ J.remaining = D.remaining ∧
+            J.fourCount = 0 ∧ J.thirtyThreeACount = G.thirtyThreeACount + D.thirtyThreeACount ∧
+            (∀ sa ∈ W.steps ++ D.steps, sa.2 ⊆ H) ∧ D.remaining \ H = R.remaining \ H ∧
+            ∃ V K : M.proposition1217Run,
+              V.start = D.remaining ∧ V.remaining ⊆ D.remaining ∧
+              M.proposition1218StageFiveSingleComponentsTrace R.remaining H
+                D.remaining V.steps V.remaining ∧
+              (∀ sa ∈ V.steps, sa.2 ⊆ H) ∧ V.remaining \ H = D.remaining \ H ∧
+              M.NoCTopFixedEndIn V.remaining V.remaining ∧
+              (∀ m ∈ V.remaining, M.degreeIn V.remaining m ≠ 2) ∧
+              M.proposition1218StageTwoNoSingleComponents V.remaining V.remaining H ∧
+              (∀ sa ∈ V.steps, M.PieceIsTwo sa.1 sa.2 ∨ M.PieceIsThree sa.1 sa.2 ∨
+                M.PieceIsThirtyThreeA sa.1 sa.2) ∧
+              V.fourCount = 0 ∧
+              V.thirtyThreeACount = V.steps.countP (fun sa => decide (sa.2.card = 2)) ∧
+              K.start = R.start ∧ K.steps = J.steps ++ V.steps ∧ K.remaining = V.remaining ∧
+              K.fourCount = 0 ∧ K.thirtyThreeACount = J.thirtyThreeACount + V.thirtyThreeACount) := by
   classical
   obtain ⟨cuts, R, trace, nodup, start, remaining, steps, shapes, four, noTopFinal,
     terminal, x0, x1, components, seeds, selected, inside, ports, degrees,
@@ -126,7 +155,7 @@ theorem p1218_stageFive_upper_cleanup_first_cut
     terminal, x0, x1, components, seeds, selected, inside, ports, degrees,
     noTopH, noTwoH, componentEq, twoMarks, marked, count, regions, ?_⟩
   intro a member
-  obtain ⟨A, inH, _, connected, closed, marks⟩ := regions a member
+  obtain ⟨A, inH, inComponent, connected, closed, marks⟩ := regions a member
   obtain ⟨n, inA, degree, lowest, inFocus, focusInside, focusFour, focusBottom, outsideTop⟩ :=
     p1218_stageFive_region_anchor path acyclic regular top bottom (inH.trans inside)
       noTopFinal terminal closed marks
@@ -160,11 +189,69 @@ theorem p1218_stageFive_upper_cleanup_first_cut
       proposition1218_stageFive_phase_cleanup_of_firstCut path acyclic regular top bottom
         noTwoSegments noTopFinal (inside (inH inA)) degree focusFour cut
     let G := R.appendRun W wStart
+    have gFour : G.fourCount = 0 := by
+      change (R.appendRun W wStart).fourCount = 0
+      rw [proposition1217Run.appendRun_fourCount, four, wFour, Nat.zero_add]
+    have gRest : G.remaining = W.remaining := R.appendRun_remaining W wStart
     refine ⟨P, W, G, cleanupCuts, pStart, pHead, pTrace, exhausted, cleanup, cleanNodup,
       wStart, wSteps, wRest, wSubset, terminalW, noTopW, wShapes, wFour, wPair, wCount,
-      rfl, rfl, R.appendRun_remaining W wStart, ?_, ?_⟩
-    · change (R.appendRun W wStart).fourCount = 0
-      rw [proposition1217Run.appendRun_fourCount, four, wFour, Nat.zero_add]
-    · exact R.appendRun_thirtyThreeACount W wStart
+      rfl, rfl, gRest, gFour, R.appendRun_thirtyThreeACount W wStart, ?_⟩
+    have removed : (A \ W.remaining).Nonempty := by
+      refine ⟨n, Finset.mem_sdiff.mpr ⟨inA, ?_⟩⟩
+      intro alive
+      have bad := Finset.mem_inter.mpr ⟨inFocus, cleanup.remaining_subset alive⟩
+      rw [exhausted] at bad
+      exact Finset.notMem_empty n bad
+    obtain ⟨D, dStart, dTrace, dSubset, done, noTopD, terminalD, dShapes, dFour, dCount⟩ :=
+      proposition1218_stageFive_region_continue_exists path acyclic regular top bottom
+        noTwoSegments R.remaining A connected closed W.remaining wSubset noTopW terminalW removed
+    have compatible : D.start = G.remaining := dStart.trans gRest.symm
+    let J := G.appendRun D compatible
+    have jRest : J.remaining = D.remaining := G.appendRun_remaining D compatible
+    have jFour : J.fourCount = 0 := by
+      change (G.appendRun D compatible).fourCount = 0
+      rw [proposition1217Run.appendRun_fourCount, gFour, dFour, Nat.zero_add]
+    obtain ⟨pCuts, pSubset, pKeep⟩ := p1218_stageFive_phaseTrace_component_local path
+      (focusInside.trans inComponent) pTrace (Finset.Subset.refl R.remaining)
+    obtain ⟨cleanCuts, wKeep⟩ := p1218_stageFive_cleanup_component_local path terminal
+      pSubset cleanup pSubset pKeep
+    obtain ⟨dCuts, _, dKeep⟩ := p1218_stageFive_regionTrace_component_local path
+      inComponent terminal dTrace wKeep
+    have componentInH : M.proposition1218StageTwoLowerComponent R.remaining R.remaining a ⊆
+        M.proposition1218StageFiveCarrier U R.remaining :=
+      p1218_lowerComponent_subset_componentHull member
+    have prefixCuts : ∀ sa ∈ W.steps ++ D.steps,
+        sa.2 ⊆ M.proposition1218StageFiveCarrier U R.remaining := by
+      intro sa entry
+      rcases List.mem_append.mp entry with entry | entry
+      · rw [wSteps] at entry
+        rcases List.mem_append.mp entry with entry | entry
+        · exact (pCuts sa entry).trans componentInH
+        · exact (cleanCuts sa entry).trans componentInH
+      · exact (dCuts sa entry).trans componentInH
+    have outside : D.remaining \ M.proposition1218StageFiveCarrier U R.remaining =
+        R.remaining \ M.proposition1218StageFiveCarrier U R.remaining := by
+      apply Finset.Subset.antisymm
+      · intro b hb
+        exact Finset.mem_sdiff.mpr
+          ⟨wSubset (dSubset (Finset.mem_sdiff.mp hb).1), (Finset.mem_sdiff.mp hb).2⟩
+      · intro b hb
+        obtain ⟨alive, notH⟩ := Finset.mem_sdiff.mp hb
+        exact Finset.mem_sdiff.mpr
+          ⟨dKeep (Finset.mem_sdiff.mpr ⟨alive, fun inC => notH (componentInH inC)⟩), notH⟩
+    refine ⟨D, J, dStart, dTrace, dSubset, done, noTopD, terminalD, dShapes, dFour, dCount,
+      rfl, rfl, jRest, jFour, G.appendRun_thirtyThreeACount D compatible, prefixCuts, outside, ?_⟩
+    obtain ⟨V, vStart, vSubset, vTrace, vCuts, vOutside, noTopV, terminalV, noSingles,
+        vShapes, vFour, vCount⟩ :=
+      proposition1218_stageFive_single_components_exists path acyclic regular top bottom
+        noTwoSegments R.remaining (M.proposition1218MainudX1 U) D.remaining
+          (dSubset.trans wSubset) noTopD terminalD
+    have compatibleV : V.start = J.remaining := vStart.trans jRest.symm
+    let K := J.appendRun V compatibleV
+    refine ⟨V, K, vStart, vSubset, vTrace, vCuts, vOutside, noTopV, terminalV, noSingles,
+      vShapes, vFour, vCount, rfl, rfl, J.appendRun_remaining V compatibleV, ?_,
+      J.appendRun_thirtyThreeACount V compatibleV⟩
+    change (J.appendRun V compatibleV).fourCount = 0
+    rw [proposition1217Run.appendRun_fourCount, jFour, vFour, Nat.zero_add]
 
 end Boltzmann.Molecule.RawIncidence
