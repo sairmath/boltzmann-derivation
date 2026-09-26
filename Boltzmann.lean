@@ -3773,7 +3773,9 @@ import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
 import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
+import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedIteration
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedPotential
+import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedStep
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourBoundaryPaths
 import Boltzmann.Molecule.Cutting.Prop1218StageFourComplementComponents
