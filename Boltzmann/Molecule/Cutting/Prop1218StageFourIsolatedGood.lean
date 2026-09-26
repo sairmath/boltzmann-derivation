@@ -17,7 +17,8 @@ namespace Boltzmann.Molecule.RawIncidence
 
 open Classical MoleculeData.GeneralCutComponents
 
-private theorem isolated_bond_range
+/-- Exact retained-bond range for the literal isolated-output injection. -/
+theorem p1218_stageFour_isolated_bond_range
     (data : MoleculeData) (wf : data.WellFormed)
     (hbond : data.incidence.BondOrientationWellFormed)
     (A : Finset data.incidence.Atom)
@@ -141,7 +142,7 @@ private theorem isolated_connections
           ∃ r, data.incidence.proposition1217SameLowerComponent U r q ∧ data.incidence.degreeIn U.state r = 3) := by
   classical
   intro free atoms ports native W
-  obtain ⟨bonds, parents, children, literal, range⟩ := isolated_bond_range data wf hbond A boundary
+  obtain ⟨bonds, parents, children, literal, range⟩ := p1218_stageFour_isolated_bond_range data wf hbond A boundary
   have injective : Function.Injective (fun a : free.incidence.Atom => (atoms a).val) :=
     fun _ _ equal => atoms.injective (Subtype.ext equal)
   have lowerLift (q : data.incidence.Atom) (outside : q ∉ A) :

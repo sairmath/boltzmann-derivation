@@ -1,4 +1,4 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourFullLowerBudget
+import Boltzmann.Molecule.Cutting.Prop1218StageFourCleanupUpperBoundary
 
 /-!
 # The same source-generated Stage 4 execution and detached cleanup
@@ -74,7 +74,11 @@ theorem p1218_stageFour_complete_source
         free.incidence.definition1216WeakDegeneracyCount freeD W.lower = 0 ∧
         (free.incidence.proposition1217FullComponentNumber W : ℝ) ≤ 10 * cFive⁻¹ * rho3 ∧
         rho3 / 6 - 20 * cFive⁻¹ * rho3 ≤ ((free.incidence.proposition1218GoodUDConnections W).card : ℝ) ∧
-        rho3 / 7 ≤ ((free.incidence.proposition1218GoodUDConnections W).card : ℝ) := by
+        rho3 / 7 ≤ ((free.incidence.proposition1218GoodUDConnections W).card : ℝ) ∧
+        (∀ B ⊆ W.upper, free.incidence.r106IsFullIn Finset.univ B → ∀ e : free.incidence.BondEdge,
+          free.incidence.udIntactBondsBetween native Finset.univ B (Finset.univ \ B) ≠ {e}) ∧
+        (∀ B ⊆ W.upper, B.Nonempty →
+          free.incidence.udIntactBondsBetween native Finset.univ B (Finset.univ \ B) ≠ ∅) := by
   classical
   obtain ⟨middle, wfMiddle, V, tallies, n, middleD, trace, physical, middleWhole,
       regMiddle, noTwoMiddle, udMiddle, noTopMiddle, properMiddle, terminal, noIsolated,
@@ -105,9 +109,13 @@ theorem p1218_stageFour_complete_source
       ((free.incidence.proposition1218GoodUDConnections W).card : ℝ) := Nat.cast_le.mpr goodRetained
   have finalFull : (free.incidence.proposition1217FullComponentNumber W : ℝ) ≤ 10 * cFive⁻¹ * rho3 :=
     (Nat.cast_le.mpr fullRetained).trans fullBound
+  have isolated := (p1218_stageFour_detached_lower_carrier_properties middle.incidence
+    wfMiddle.linePathWellFormed.bondOrientation V.lower).2.2
+  obtain ⟨terminalFree, noIsolatedFree⟩ := p1218_isolated_actual_upper_terminal middle wfMiddle
+    wfMiddle.linePathWellFormed.bondOrientation V middleWhole A isolated terminal noIsolated
   exact ⟨middle, wfMiddle, V, middleWhole, tallies, n, middleD, trace, physical, valid,
     terminal, noIsolated, fullBudget, cleanup, start, noB, no44, costReal, totalCost,
     regFree, noTwoFree, udFree, noTopFree, noConnectionsFree, properFree, connected,
-    weakFree, finalFull, exactMiddle.trans goodReal, goodMiddle.trans goodReal⟩
+    weakFree, finalFull, exactMiddle.trans goodReal, goodMiddle.trans goodReal, terminalFree, noIsolatedFree⟩
 
 end Boltzmann.Molecule.RawIncidence

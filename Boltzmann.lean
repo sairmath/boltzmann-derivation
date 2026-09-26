@@ -2668,6 +2668,7 @@ import Boltzmann.HardSphere.Section4PrecollisionalRuleTransport
 import Boltzmann.HardSphere.Section5ActualHistoryReplayNaturality
 import Boltzmann.HardSphere.Section5ActualReductionReplayAgreement
 import Boltzmann.HardSphere.Section5ActualReductionReplayView
+import Boltzmann.HardSphere.Section5ActualSourcePieceTrajectory
 import Boltzmann.HardSphere.Section5ActualTrajectoryRestart
 import Boltzmann.HardSphere.Section5AlexanderLabeledSupportOperator
 import Boltzmann.HardSphere.Section5AlexanderReplayLiteralIntegral
@@ -3794,6 +3795,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIteration
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualSource
 import Boltzmann.Molecule.Cutting.Prop1218StageFourBoundaryPaths
+import Boltzmann.Molecule.Cutting.Prop1218StageFourCleanupUpperBoundary
 import Boltzmann.Molecule.Cutting.Prop1218StageFourComplementComponents
 import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteSource
 import Boltzmann.Molecule.Cutting.Prop1218StageFourConvexPhase
@@ -6539,6 +6541,7 @@ import Boltzmann.Molecule.Section15UpperClosureBoundary
 import Boltzmann.Molecule.Section15WordComponentBounds
 import Boltzmann.Molecule.Section15WordComponentTopClause
 import Boltzmann.Molecule.Section5ActualAllOComposition
+import Boltzmann.Molecule.Section5ActualAllOLayerReplay
 import Boltzmann.Molecule.Section5ActualLayerCollisionWord
 import Boltzmann.Molecule.Section5ActualLayerComposition
 import Boltzmann.Molecule.Section5ActualLayerLocalWord
