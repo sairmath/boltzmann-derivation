@@ -3742,10 +3742,13 @@ import Boltzmann.Molecule.Cutting.Prop1217Proof
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
 import Boltzmann.Molecule.Cutting.Prop1218ActualLargeResidual
+import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
+import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneDown
+import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
 import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
