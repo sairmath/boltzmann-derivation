@@ -39519,3 +39519,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFive_terminal_degrees
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFive_component_two_marks
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFive_upper_cleanup_two_marks
+#print axioms Boltzmann.Molecule.RawIncidence.proposition1218StageFiveCarrier
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_whole_componentHull_segmentIntact
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_whole_componentHull_portForm
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_whole_componentHull_degree
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_whole_componentHull_component
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFive_upper_cleanup_carrier
