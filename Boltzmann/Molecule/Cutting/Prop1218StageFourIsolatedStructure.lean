@@ -196,6 +196,36 @@ private theorem isolated_free_lower_proper
       ((degree a).symm.trans aThree) ((degree b).symm.trans bThree) originalNear
 
 /-- The actual isolated free remainder retains the full source structural
+invariants for removal in either layer, with no native certificate input. -/
+theorem p1218_isolated_free_structure
+    (data : MoleculeData) (wf : data.WellFormed)
+    (regular : data.incidence.IsRegular) (noTwo : data.incidence.NoTwoOvSegments)
+    (hbond : data.incidence.BondOrientationWellFormed)
+    (U : data.incidence.proposition1217UD) (whole : U.state = Finset.univ)
+    (ud : data.incidence.proposition1217IsUDMolecule hbond U)
+    (noTop : data.incidence.NoCTopFixedEndIn U.state U.upper)
+    (proper : data.incidence.proposition1218StageThreeOvProper hbond U.state U.lower)
+    (A : Finset data.incidence.Atom)
+    (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = ∅) :
+    let free := generalCutOutputData data wf Aᶜ true
+    let native := (generalCutOutputData_wellFormed data wf Aᶜ true).linePathWellFormed.bondOrientation
+    let W := p1218_stageFour_free_partition data wf U whole A
+    free.incidence.IsRegular ∧ free.incidence.NoTwoOvSegments ∧
+      free.incidence.proposition1217IsUDMolecule native W ∧
+      free.incidence.NoCTopFixedEndIn W.state W.upper ∧
+      free.incidence.proposition1218StageThreeOvProper native W.state W.lower := by
+  classical
+  intro free native W
+  obtain ⟨_, noReverse, nativeNoTop, upperDegrees, lowerDegrees⟩ :=
+    p1218_actual_free_partition_local_invariants data wf U whole ud noTop A
+  refine ⟨GeneralCutOutputRegular.generalCutOutputData_isRegular data wf Aᶜ regular true,
+    p1218_actual_output_noTwoOvSegments data wf noTwo Aᶜ true,
+    ⟨isolated_free_forest data wf hbond A boundary U.upper ud.1,
+      isolated_free_forest data wf hbond A boundary U.lower ud.2.1,
+      upperDegrees, lowerDegrees, noReverse⟩, nativeNoTop,
+    isolated_free_lower_proper data wf hbond U whole proper A boundary⟩
+
+/-- The actual isolated free remainder retains the full source structural
 invariants needed by the next Stage 4 step, with no native certificate input. -/
 theorem p1218_stageFour_isolated_free_structure
     (data : MoleculeData) (wf : data.WellFormed)

@@ -2732,6 +2732,8 @@ import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
 import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
 import Boltzmann.HardSphere.Section5PrescribedReplaySubmolecule
 import Boltzmann.HardSphere.Section5StructuralPieceAllOParent
+import Boltzmann.HardSphere.Section5StructuralPieceAllOReplay
+import Boltzmann.HardSphere.Section5StructuralPieceAllOReplayAE
 import Boltzmann.HardSphere.Section5StructuralPieceReplay
 import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
 import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
@@ -3793,7 +3795,9 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIteration
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualSource
 import Boltzmann.Molecule.Cutting.Prop1218StageFourBoundaryPaths
 import Boltzmann.Molecule.Cutting.Prop1218StageFourComplementComponents
+import Boltzmann.Molecule.Cutting.Prop1218StageFourCompleteSource
 import Boltzmann.Molecule.Cutting.Prop1218StageFourConvexPhase
+import Boltzmann.Molecule.Cutting.Prop1218StageFourDetachedCleanup
 import Boltzmann.Molecule.Cutting.Prop1218StageFourDetachedLower
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedPorts
@@ -3807,6 +3811,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeForest
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeGoodLoss
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
+import Boltzmann.Molecule.Cutting.Prop1218StageFourFullLowerBudget
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFullPotential
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFullUpperBudget
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIntactVisibility

@@ -48,17 +48,15 @@ noncomputable def p1218_stageFour_free_partition
       Finset.disjoint_left.mp U.disjoint_parts
         (Finset.mem_filter.mp upper).2 (Finset.mem_filter.mp lower).2) }
 
-/-- The actual free complement preserves the original degree at every
-retained atom, the upper no-top condition, absence of degree two in both
-layers, and the lower-to-upper direction prohibition. The lower atom
-equivalence is the literal actual-output decoder. -/
-theorem p1218_stageFour_free_partition_direction_degrees
+/-- Local UD direction, degrees, and upper fixed-end invariants on any
+actual free selection, including lower-component cleanup. -/
+theorem p1218_actual_free_partition_local_invariants
     (data : MoleculeData) (wf : data.WellFormed)
     {hbond : data.incidence.BondOrientationWellFormed}
     (U : data.incidence.proposition1217UD) (whole : U.state = Finset.univ)
     (ud : data.incidence.proposition1217IsUDMolecule hbond U)
     (noTop : data.incidence.NoCTopFixedEndIn U.state U.upper)
-    (A : Finset data.incidence.Atom) (inside : A ⊆ U.upper) :
+    (A : Finset data.incidence.Atom) :
     let free := generalCutOutputData data wf Aᶜ true
     let atoms := generalCutOutputAtomEquiv data wf Aᶜ true
     let W := p1218_stageFour_free_partition data wf U whole A
@@ -67,10 +65,7 @@ theorem p1218_stageFour_free_partition_direction_degrees
     (∀ a ∈ W.lower, ∀ b ∈ W.upper, ¬ free.incidence.Parent a b) ∧
     free.incidence.NoCTopFixedEndIn W.state W.upper ∧
     (∀ a ∈ W.upper, free.incidence.degreeIn W.state a ≠ 2) ∧
-    (∀ a ∈ W.lower, free.incidence.degreeIn W.state a ≠ 2) ∧
-    ∃ lowerEquiv : {a : free.incidence.Atom // a ∈ W.lower} ≃
-        {a : data.incidence.Atom // a ∈ U.lower},
-      ∀ a, (lowerEquiv a).val = (atoms a.val).val := by
+    (∀ a ∈ W.lower, free.incidence.degreeIn W.state a ≠ 2) := by
   classical
   let M := data.incidence
   let free := generalCutOutputData data wf Aᶜ true
@@ -126,33 +121,66 @@ theorem p1218_stageFour_free_partition_direction_degrees
       simpa only [Finset.notMem_empty, not_false_eq_true, Finset.filter_true,
         Finset.sdiff_empty] using law
     exact noTop (ports p).val originalMember originalKind originalSide originalFixed
-  refine ⟨degree, noReverse, nativeNoTop, ?_, ?_, ?_⟩
+  refine ⟨degree, noReverse, nativeNoTop, ?_, ?_⟩
   · intro a member
     rw [degree]
     exact ud.2.2.1 _ ((upper a).mp member)
   · intro a member
     rw [degree]
     exact ud.2.2.2.1 _ ((lower a).mp member)
-  · let decode : {a : free.incidence.Atom // a ∈ W.lower} →
-        {a : M.Atom // a ∈ U.lower} :=
-      fun a => ⟨(atoms a.val).val, (lower a.val).mp a.property⟩
-    have injective : Function.Injective decode := by
-      intro a b equal
-      apply Subtype.ext
-      apply atoms.injective
-      apply Subtype.ext
-      have same := congrArg (fun c : {a : M.Atom // a ∈ U.lower} => c.val) equal
-      exact same
-    have surjective : Function.Surjective decode := by
-      intro b
-      have retained : decide (b.val ∈ Aᶜ) = true := by
-        apply decide_eq_true
-        exact Finset.mem_compl.mpr (fun removed =>
-          Finset.disjoint_left.mp U.disjoint_parts (inside removed) b.property)
-      let a := atoms.symm ⟨b.val, retained⟩
-      have same : (atoms a).val = b.val := congrArg Subtype.val (atoms.apply_symm_apply _)
-      have member : a ∈ W.lower := (lower a).mpr (same.symm ▸ b.property)
-      exact ⟨⟨a, member⟩, Subtype.ext same⟩
-    exact ⟨Equiv.ofBijective decode ⟨injective, surjective⟩, fun _ => rfl⟩
+
+/-- The actual free complement preserves the original degree at every
+retained atom, the upper no-top condition, absence of degree two in both
+layers, and the lower-to-upper direction prohibition. The lower atom
+equivalence is the literal actual-output decoder. -/
+theorem p1218_stageFour_free_partition_direction_degrees
+    (data : MoleculeData) (wf : data.WellFormed)
+    {hbond : data.incidence.BondOrientationWellFormed}
+    (U : data.incidence.proposition1217UD) (whole : U.state = Finset.univ)
+    (ud : data.incidence.proposition1217IsUDMolecule hbond U)
+    (noTop : data.incidence.NoCTopFixedEndIn U.state U.upper)
+    (A : Finset data.incidence.Atom) (inside : A ⊆ U.upper) :
+    let free := generalCutOutputData data wf Aᶜ true
+    let atoms := generalCutOutputAtomEquiv data wf Aᶜ true
+    let W := p1218_stageFour_free_partition data wf U whole A
+    (∀ a : free.incidence.Atom,
+      free.incidence.degreeIn W.state a = data.incidence.degreeIn U.state (atoms a).val) ∧
+    (∀ a ∈ W.lower, ∀ b ∈ W.upper, ¬ free.incidence.Parent a b) ∧
+    free.incidence.NoCTopFixedEndIn W.state W.upper ∧
+    (∀ a ∈ W.upper, free.incidence.degreeIn W.state a ≠ 2) ∧
+    (∀ a ∈ W.lower, free.incidence.degreeIn W.state a ≠ 2) ∧
+    ∃ lowerEquiv : {a : free.incidence.Atom // a ∈ W.lower} ≃
+        {a : data.incidence.Atom // a ∈ U.lower},
+      ∀ a, (lowerEquiv a).val = (atoms a.val).val := by
+  classical
+  intro free atoms W
+  let M := data.incidence
+  have lower (a : free.incidence.Atom) : a ∈ W.lower ↔ (atoms a).val ∈ U.lower := by
+    change a ∈ Finset.univ.filter (fun b => (atoms b).val ∈ U.lower) ↔ _
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and]
+  obtain ⟨degree, noReverse, nativeNoTop, upperDegrees, lowerDegrees⟩ :=
+    p1218_actual_free_partition_local_invariants data wf U whole ud noTop A
+  refine ⟨degree, noReverse, nativeNoTop, upperDegrees, lowerDegrees, ?_⟩
+  let decode : {a : free.incidence.Atom // a ∈ W.lower} →
+      {a : M.Atom // a ∈ U.lower} :=
+    fun a => ⟨(atoms a.val).val, (lower a.val).mp a.property⟩
+  have injective : Function.Injective decode := by
+    intro a b equal
+    apply Subtype.ext
+    apply atoms.injective
+    apply Subtype.ext
+    have same := congrArg (fun c : {a : M.Atom // a ∈ U.lower} => c.val) equal
+    exact same
+  have surjective : Function.Surjective decode := by
+    intro b
+    have retained : decide (b.val ∈ Aᶜ) = true := by
+      apply decide_eq_true
+      exact Finset.mem_compl.mpr (fun removed =>
+        Finset.disjoint_left.mp U.disjoint_parts (inside removed) b.property)
+    let a := atoms.symm ⟨b.val, retained⟩
+    have same : (atoms a).val = b.val := congrArg Subtype.val (atoms.apply_symm_apply _)
+    have member : a ∈ W.lower := (lower a).mpr (same.symm ▸ b.property)
+    exact ⟨⟨a, member⟩, Subtype.ext same⟩
+  exact ⟨Equiv.ofBijective decode ⟨injective, surjective⟩, fun _ => rfl⟩
 
 end Boltzmann.Molecule.RawIncidence

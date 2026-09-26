@@ -69,7 +69,7 @@ private theorem retained_layer_component_iff
 
 /-- Exact connectivity in an actual retained layer, with the original
 comparison constrained to the same original layer. -/
-private theorem isolated_layer_component_iff
+theorem p1218_stageFour_isolated_layer_component_iff
     (data : MoleculeData) (wf : data.WellFormed)
     (hbond : data.incidence.BondOrientationWellFormed)
     (S A : Finset data.incidence.Atom)
@@ -149,13 +149,13 @@ noncomputable def p1218_stageFour_isolated_layer_component_original
       (by
         intro a b connected
         exact (data.incidence.bondComponentMk_eq_iff S _ _).mpr
-          ((isolated_layer_component_iff data wf hbond S A boundary a b).mp connected))
+          ((p1218_stageFour_isolated_layer_component_iff data wf hbond S A boundary a b).mp connected))
   refine ⟨map, ?_⟩
   intro c d
   refine Quotient.inductionOn₂ c d ?_
   intro a b equal
   apply (free.incidence.bondComponentMk_eq_iff B a b).mpr
-  apply (isolated_layer_component_iff data wf hbond S A boundary a b).mpr
+  apply (p1218_stageFour_isolated_layer_component_iff data wf hbond S A boundary a b).mpr
   exact (data.incidence.bondComponentMk_eq_iff S _ _).mp equal
 
 private theorem isolated_whole_component_iff
@@ -173,7 +173,7 @@ private theorem isolated_whole_component_iff
     (atoms a).val ∈ (Finset.univ : Finset data.incidence.Atom))
   have all (q : free.incidence.Atom) : q ∈ B :=
     Finset.mem_filter.mpr ⟨Finset.mem_univ _, Finset.mem_univ _⟩
-  have result := isolated_layer_component_iff data wf hbond Finset.univ A boundary
+  have result := p1218_stageFour_isolated_layer_component_iff data wf hbond Finset.univ A boundary
     ⟨a.val, all a.val⟩ ⟨b.val, all b.val⟩
   constructor
   · intro connected

@@ -1,10 +1,10 @@
-import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedStructure
+import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedPotential
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeGoodLoss
 
 /-!
-# Good UD connections survive an actual isolated-upper removal
+# Good UD connections survive actual isolated removal in either layer
 
-The unchanged lower atoms and their exact induced components retain all
+The retained lower components and their exact original identities retain all
 lower witnesses. Empty boundary forces every original UD bond to remain,
 including every companion of a good connection. The actual native good
 connections therefore retain the complete original count.
@@ -50,57 +50,13 @@ private theorem isolated_bond_range
     rw [bottom]
     exact hbond.portEdge_portOnSide original .bottom
 
-private theorem isolated_sameBondComponent_iff
-    (data : MoleculeData) (wf : data.WellFormed)
-    (hbond : data.incidence.BondOrientationWellFormed)
-    (A : Finset data.incidence.Atom)
-    (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = ∅)
-    (S : Finset data.incidence.Atom) (inside : S ⊆ Aᶜ) :
-    let free := generalCutOutputData data wf Aᶜ true
-    let atoms := generalCutOutputAtomEquiv data wf Aᶜ true
-    let B := Finset.univ.filter (fun a => (atoms a).val ∈ S)
-    let equiv := p1218_actual_free_atomIn_equiv data wf Aᶜ S inside
-    ∀ a b : free.incidence.AtomIn B,
-      free.incidence.SameBondComponentWithin B a b ↔
-        data.incidence.SameBondComponentWithin S (equiv a) (equiv b) := by
-  classical
-  intro free atoms B equiv a b
-  have adjacent (a b : free.incidence.AtomIn B) :
-      free.incidence.BondAdjacent a.val b.val ↔ data.incidence.BondAdjacent (equiv a).val (equiv b).val := by
-    change (free.incidence.Parent a.val b.val ∨ free.incidence.Parent b.val a.val) ↔
-      (data.incidence.Parent (atoms a.val).val (atoms b.val).val ∨
-        data.incidence.Parent (atoms b.val).val (atoms a.val).val)
-    rw [p1218_stageFour_isolated_parent_iff data wf hbond A boundary,
-      p1218_stageFour_isolated_parent_iff data wf hbond A boundary]
-  constructor
-  · intro connected
-    induction connected with
-    | rel a b edge => exact Relation.EqvGen.rel _ _ ((adjacent a b).mp edge)
-    | refl a => exact Relation.EqvGen.refl _
-    | symm a b _ ih => exact Relation.EqvGen.symm _ _ ih
-    | trans a b c _ _ first last => exact Relation.EqvGen.trans _ _ _ first last
-  · have reverse : ∀ c d : data.incidence.AtomIn S,
-        data.incidence.SameBondComponentWithin S c d →
-          free.incidence.SameBondComponentWithin B (equiv.symm c) (equiv.symm d) := by
-      intro c d connected
-      induction connected with
-      | rel c d edge =>
-          apply Relation.EqvGen.rel
-          apply (adjacent (equiv.symm c) (equiv.symm d)).mpr
-          simpa only [Equiv.apply_symm_apply] using edge
-      | refl c => exact Relation.EqvGen.refl _
-      | symm c d _ ih => exact Relation.EqvGen.symm _ _ ih
-      | trans c d f _ _ first last => exact Relation.EqvGen.trans _ _ _ first last
-    intro connected
-    simpa only [Equiv.symm_apply_apply] using reverse (equiv a) (equiv b) connected
-
-/-- Upper fixed removal preserves exactly the lower-component relation
-of the actual native UD partition. -/
+/-- Isolated removal preserves the original induced lower relation on all
+retained endpoints, even when whole lower components are removed. -/
 private theorem isolated_sameLowerComponent_iff
     (data : MoleculeData) (wf : data.WellFormed)
     (hbond : data.incidence.BondOrientationWellFormed)
     (U : data.incidence.proposition1217UD) (whole : U.state = Finset.univ)
-    (A : Finset data.incidence.Atom) (inside : A ⊆ U.upper)
+    (A : Finset data.incidence.Atom)
     (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = ∅) :
     let free := generalCutOutputData data wf Aᶜ true
     let atoms := generalCutOutputAtomEquiv data wf Aᶜ true
@@ -108,20 +64,17 @@ private theorem isolated_sameLowerComponent_iff
     ∀ a b : free.incidence.Atom,
       free.incidence.proposition1217SameLowerComponent W a b ↔
         data.incidence.proposition1217SameLowerComponent U (atoms a).val (atoms b).val := by
-  classical
   intro free atoms W a b
-  have retained : U.lower ⊆ Aᶜ := fun q member => Finset.mem_compl.mpr
-    (fun removed => Finset.disjoint_left.mp U.disjoint_parts (inside removed) member)
   constructor
   · rintro ⟨first, last, connected⟩
     exact ⟨(Finset.mem_filter.mp first).2, (Finset.mem_filter.mp last).2,
-      (isolated_sameBondComponent_iff data wf hbond A boundary U.lower retained
+      (p1218_stageFour_isolated_layer_component_iff data wf hbond U.lower A boundary
         ⟨a, first⟩ ⟨b, last⟩).mp connected⟩
   · rintro ⟨first, last, connected⟩
     have firstNative : a ∈ W.lower := Finset.mem_filter.mpr ⟨Finset.mem_univ _, first⟩
     have lastNative : b ∈ W.lower := Finset.mem_filter.mpr ⟨Finset.mem_univ _, last⟩
     exact ⟨firstNative, lastNative,
-      (isolated_sameBondComponent_iff data wf hbond A boundary U.lower retained
+      (p1218_stageFour_isolated_layer_component_iff data wf hbond U.lower A boundary
         ⟨a, firstNative⟩ ⟨b, lastNative⟩).mpr connected⟩
 
 private theorem parentVia_endpoints_iff {M : RawIncidence}
@@ -165,7 +118,7 @@ private theorem isolated_connections
     (data : MoleculeData) (wf : data.WellFormed)
     (hbond : data.incidence.BondOrientationWellFormed)
     (U : data.incidence.proposition1217UD) (whole : U.state = Finset.univ)
-    (A : Finset data.incidence.Atom) (inside : A ⊆ U.upper)
+    (A : Finset data.incidence.Atom)
     (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = ∅) :
     let free := generalCutOutputData data wf Aᶜ true
     let atoms := generalCutOutputAtomEquiv data wf Aᶜ true
@@ -191,11 +144,17 @@ private theorem isolated_connections
   obtain ⟨bonds, parents, children, literal, range⟩ := isolated_bond_range data wf hbond A boundary
   have injective : Function.Injective (fun a : free.incidence.Atom => (atoms a).val) :=
     fun _ _ equal => atoms.injective (Subtype.ext equal)
-  have lowerLift (q : data.incidence.Atom) (member : q ∈ U.lower) :
+  have lowerLift (q : data.incidence.Atom) (outside : q ∉ A) :
       ∃ p : free.incidence.Atom, (atoms p).val = q := by
-    have retained : decide (q ∈ Aᶜ) = true := decide_eq_true (Finset.mem_compl.mpr
-      (fun removed => Finset.disjoint_left.mp U.disjoint_parts (inside removed) member))
+    have retained : decide (q ∈ Aᶜ) = true := decide_eq_true (Finset.mem_compl.mpr outside)
     exact ⟨atoms.symm ⟨q, retained⟩, congrArg Subtype.val (atoms.apply_symm_apply _)⟩
+  have endpointOutside (b : free.incidence.BondEdge) (q : data.incidence.Atom)
+      (endpoint : data.incidence.proposition1217LowerEndpoint U (bonds b).val q) : q ∉ A := by
+    obtain ⟨_, ⟨_, same⟩ | ⟨_, same⟩⟩ := (lowerEndpoint_endpoints_iff hbond U (bonds b) q).mp endpoint
+    · rw [same, ← children]
+      exact Finset.mem_compl.mp (of_decide_eq_true (atoms (native.childAtom b)).property)
+    · rw [same, ← parents]
+      exact Finset.mem_compl.mp (of_decide_eq_true (atoms (native.parentAtom b)).property)
   have lowerEndpoint (b : free.incidence.BondEdge) (q : free.incidence.Atom) :
       free.incidence.proposition1217LowerEndpoint W b.val q ↔
         data.incidence.proposition1217LowerEndpoint U (bonds b).val (atoms q).val := by
@@ -217,7 +176,7 @@ private theorem isolated_connections
     · rintro ⟨q, member⟩
       exact ⟨(atoms q).val, (lowerEndpoint b q).mp member⟩
     · rintro ⟨q, member⟩
-      obtain ⟨p, decoded⟩ := lowerLift q member.1
+      obtain ⟨p, decoded⟩ := lowerLift q (endpointOutside b q member)
       exact ⟨p, (lowerEndpoint b p).mpr (decoded.symm ▸ member)⟩
   have connected (b c : free.incidence.BondEdge) :
       free.incidence.proposition1217ConnectedViaLower W b.val c.val ↔
@@ -225,13 +184,13 @@ private theorem isolated_connections
     constructor
     · rintro ⟨p, q, first, last, path⟩
       exact ⟨(atoms p).val, (atoms q).val, (lowerEndpoint b p).mp first, (lowerEndpoint c q).mp last,
-        (isolated_sameLowerComponent_iff data wf hbond U whole A inside boundary p q).mp path⟩
+        (isolated_sameLowerComponent_iff data wf hbond U whole A boundary p q).mp path⟩
     · rintro ⟨p, q, first, last, path⟩
-      obtain ⟨pNative, pDecode⟩ := lowerLift p first.1
-      obtain ⟨qNative, qDecode⟩ := lowerLift q last.1
+      obtain ⟨pNative, pDecode⟩ := lowerLift p (endpointOutside b p first)
+      obtain ⟨qNative, qDecode⟩ := lowerLift q (endpointOutside c q last)
       refine ⟨pNative, qNative, (lowerEndpoint b pNative).mpr (pDecode.symm ▸ first),
         (lowerEndpoint c qNative).mpr (qDecode.symm ▸ last), ?_⟩
-      apply (isolated_sameLowerComponent_iff data wf hbond U whole A inside boundary pNative qNative).mpr
+      apply (isolated_sameLowerComponent_iff data wf hbond U whole A boundary pNative qNative).mpr
       change data.incidence.proposition1217SameLowerComponent U (atoms pNative).val (atoms qNative).val
       rw [pDecode, qDecode]
       exact path
@@ -246,13 +205,17 @@ private theorem isolated_connections
   constructor
   · rintro ⟨q, endpoint, r, path, three⟩
     exact ⟨(atoms q).val, (lowerEndpoint b q).mp endpoint, (atoms r).val,
-      (isolated_sameLowerComponent_iff data wf hbond U whole A inside boundary r q).mp path,
+      (isolated_sameLowerComponent_iff data wf hbond U whole A boundary r q).mp path,
       (degree r).symm.trans three⟩
   · rintro ⟨q, endpoint, r, path, three⟩
-    obtain ⟨qNative, qDecode⟩ := lowerLift q endpoint.1
-    obtain ⟨rNative, rDecode⟩ := lowerLift r path.1
+    obtain ⟨qNative, qDecode⟩ := lowerLift q (endpointOutside b q endpoint)
+    have rOutside : r ∉ A := by
+      have same := p1218_stageFour_isolated_component_membership data.incidence hbond U.lower A boundary
+        ⟨r, path.1⟩ ⟨q, path.2.1⟩ path.2.2
+      exact fun removed => endpointOutside b q endpoint (same.mp removed)
+    obtain ⟨rNative, rDecode⟩ := lowerLift r rOutside
     refine ⟨qNative, (lowerEndpoint b qNative).mpr (qDecode.symm ▸ endpoint), rNative, ?_, ?_⟩
-    · apply (isolated_sameLowerComponent_iff data wf hbond U whole A inside boundary rNative qNative).mpr
+    · apply (isolated_sameLowerComponent_iff data wf hbond U whole A boundary rNative qNative).mpr
       change data.incidence.proposition1217SameLowerComponent U (atoms rNative).val (atoms qNative).val
       rw [rDecode, qDecode]
       exact path
@@ -276,13 +239,13 @@ private theorem good_bond_card {M : RawIncidence} (U : M.proposition1217UD) :
     have good := (Finset.mem_filter.mp member).2
     exact ⟨⟨e, ud_bond_form good.1⟩, Finset.mem_filter.mpr ⟨Finset.mem_univ _, good⟩, rfl⟩
 
-/-- Removing an isolated upper subset loses no GoodUD connections on the
+/-- Removing an isolated subset contained in either layer loses no GoodUD connections on the
 actual standalone free output. Every original companion survives too. -/
-theorem p1218_stageFour_isolated_goodUD_le
+theorem p1218_isolated_one_layer_goodUD_le
     (data : MoleculeData) (wf : data.WellFormed)
     (hbond : data.incidence.BondOrientationWellFormed)
     (U : data.incidence.proposition1217UD) (whole : U.state = Finset.univ)
-    (A : Finset data.incidence.Atom) (inside : A ⊆ U.upper)
+    (A : Finset data.incidence.Atom) (inside : A ⊆ U.upper ∨ A ⊆ U.lower)
     (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = ∅) :
     let free := generalCutOutputData data wf Aᶜ true
     let W := p1218_stageFour_free_partition data wf U whole A
@@ -292,23 +255,21 @@ theorem p1218_stageFour_isolated_goodUD_le
   intro free W
   let M := data.incidence
   obtain ⟨bonds, _, range, _, ud, connected, degreeThree⟩ :=
-    isolated_connections data wf hbond U whole A inside boundary
+    isolated_connections data wf hbond U whole A boundary
   have retained (c : M.BondEdge) (connection : M.proposition1217IsUDConnection U c.val) :
       ∃ b, bonds b = c := by
     apply (range c).mpr
     obtain ⟨intact, p, upper, q, lower, via⟩ := connection
-    have qOutside : q ∉ A := fun removed => Finset.disjoint_left.mp U.disjoint_parts (inside removed) lower
+    have adjacent : M.BondAdjacent p q :=
+      via.elim (fun h => Or.inl ⟨c.val, h⟩) (fun h => Or.inr ⟨c.val, h⟩)
+    have same := p1218_stageFour_isolated_component_membership M hbond Finset.univ A boundary
+      ⟨p, Finset.mem_univ _⟩ ⟨q, Finset.mem_univ _⟩ (Relation.EqvGen.rel _ _ adjacent)
     have pOutside : p ∉ A := by
       intro removed
-      have member : c ∈ M.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) := by
-        apply (M.ud_mem_udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) c).mpr
-        refine ⟨?_, whole ▸ intact⟩
-        rcases via with via | via
-        · rw [← hbond.eq_parentAtom_of_parentVia via, ← hbond.eq_childAtom_of_parentVia via]
-          exact Or.inl ⟨removed, Finset.mem_sdiff.mpr ⟨Finset.mem_univ _, qOutside⟩⟩
-        · rw [← hbond.eq_parentAtom_of_parentVia via, ← hbond.eq_childAtom_of_parentVia via]
-          exact Or.inr ⟨Finset.mem_sdiff.mpr ⟨Finset.mem_univ _, qOutside⟩, removed⟩
-      exact Finset.notMem_empty c (boundary ▸ member)
+      rcases inside with upperA | lowerA
+      · exact Finset.disjoint_left.mp U.disjoint_parts (upperA (same.mp removed)) lower
+      · exact Finset.disjoint_left.mp U.disjoint_parts upper (lowerA removed)
+    have qOutside : q ∉ A := fun removed => pOutside (same.mpr removed)
     rcases via with via | via
     · rw [← hbond.eq_parentAtom_of_parentVia via, ← hbond.eq_childAtom_of_parentVia via]
       exact ⟨Finset.mem_compl.mpr pOutside, Finset.mem_compl.mpr qOutside⟩
@@ -339,5 +300,19 @@ theorem p1218_stageFour_isolated_goodUD_le
     _ ≤ (fresh.map bonds).card := Finset.card_le_card saved
     _ = fresh.card := Finset.card_map bonds
     _ = (free.incidence.proposition1218GoodUDConnections W).card := good_bond_card W
+
+/-- Removing an isolated upper subset loses no GoodUD connections on the
+actual standalone free output. Every original companion survives too. -/
+theorem p1218_stageFour_isolated_goodUD_le
+    (data : MoleculeData) (wf : data.WellFormed)
+    (hbond : data.incidence.BondOrientationWellFormed)
+    (U : data.incidence.proposition1217UD) (whole : U.state = Finset.univ)
+    (A : Finset data.incidence.Atom) (inside : A ⊆ U.upper)
+    (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = ∅) :
+    let free := generalCutOutputData data wf Aᶜ true
+    let W := p1218_stageFour_free_partition data wf U whole A
+    (data.incidence.proposition1218GoodUDConnections U).card ≤
+      (free.incidence.proposition1218GoodUDConnections W).card := by
+  exact p1218_isolated_one_layer_goodUD_le data wf hbond U whole A (Or.inl inside) boundary
 
 end Boltzmann.Molecule.RawIncidence

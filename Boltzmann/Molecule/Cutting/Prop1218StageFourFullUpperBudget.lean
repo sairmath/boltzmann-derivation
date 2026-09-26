@@ -50,6 +50,46 @@ private theorem retained_full_atom
   rw [whole, ← decoded]
   exact exactDegree.symm.trans (full b nativeMember)
 
+/-- The full-upper count cannot increase under a fixed full-subset cut.
+This restriction of the literal component injection needs no location
+assumption on the removed subset and therefore also applies with layers exchanged. -/
+theorem p1218_stageFour_free_full_upper_le
+    (data : MoleculeData) (wf : data.WellFormed)
+    (hbond : data.incidence.BondOrientationWellFormed)
+    (U : data.incidence.proposition1217UD) (whole : U.state = Finset.univ)
+    (A : Finset data.incidence.Atom)
+    (fullA : data.incidence.r106IsFullIn Finset.univ A) {e : data.incidence.BondEdge}
+    (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = {e}) :
+    let free := generalCutOutputData data wf Aᶜ true
+    let W := p1218_stageFour_free_partition data wf U whole A
+    free.incidence.proposition1217FullComponentNumber W ≤
+      data.incidence.proposition1217FullComponentNumber U := by
+  classical
+  intro free W
+  let atoms := generalCutOutputAtomEquiv data wf Aᶜ true
+  let components : free.incidence.BondComponent W.upper ↪ data.incidence.BondComponent U.upper :=
+    p1218_stageFour_free_layer_component_original data wf hbond U.upper A boundary
+  have commutes (q : free.incidence.AtomIn W.upper) :
+      components (free.incidence.atomBondComponent W.upper q) =
+        data.incidence.atomBondComponent U.upper
+          ⟨(atoms q.val).val, (Finset.mem_filter.mp q.property).2⟩ := rfl
+  let source := {c : free.incidence.BondComponent W.upper //
+    ∀ b ∈ free.incidence.componentOfClass W.upper c, free.incidence.degreeIn W.state b = 4}
+  let target := {c : data.incidence.BondComponent U.upper //
+    ∀ a ∈ data.incidence.componentOfClass U.upper c, data.incidence.degreeIn U.state a = 4}
+  have originalFull (c : source) :
+      ∀ a ∈ data.incidence.componentOfClass U.upper (components c.val),
+        data.incidence.degreeIn U.state a = 4 := by
+    intro a member
+    by_cases removed : a ∈ A
+    · rw [whole]
+      exact fullA a removed
+    · exact retained_full_atom data wf U whole A components commutes c.val c.property a member removed
+  let map : source ↪ target := ⟨fun c => ⟨components c.val, originalFull c⟩,
+    fun c d equal => Subtype.ext (components.injective (congrArg Subtype.val equal))⟩
+  change Nat.card source ≤ Nat.card target
+  exact Nat.card_le_card_of_injective map map.injective
+
 /-- Every fixed UD-boundary operation consumes one original full upper
 component, with surviving native full components charged disjointly. -/
 theorem p1218_stageFour_free_full_upper_potential
