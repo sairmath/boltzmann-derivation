@@ -39413,3 +39413,6 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_actual_output_splittingData_phase
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_actual_free_convex_weak_count_le
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_physical_weak_count_le
+#print axioms Boltzmann.Molecule.RawIncidence.proposition1218StageFourPhysicalTrace
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_actual_trace_physical
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_actual_iteration_physical
