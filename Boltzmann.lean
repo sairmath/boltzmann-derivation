@@ -4885,6 +4885,7 @@ import Boltzmann.Molecule.Cutting.UpSigma
 import Boltzmann.Molecule.Cutting.UpSigmaComponent
 import Boltzmann.Molecule.Definition317ActualChronologicalAtomReadiness
 import Boltzmann.Molecule.Definition317ActualGridRelativePrefix
+import Boltzmann.Molecule.Definition317ActualPositiveBandPrefix
 import Boltzmann.Molecule.Definition317CausalAtomDecoder
 import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.Definition320AtomFreeClusterPremiseFreeObstruction
