@@ -1,5 +1,31 @@
 # Paper-to-Lean crosswalk
 
+## C878: selected-source consumers and actual native DOWN
+
+Actual S2 selection now supplies capture, Y closure and partner separation;
+the ordinary-branch consumer relocates the p endpoint and applies C877 to
+the SAME original q witness and cleanup R. Actual twice-cut SELECT-part
+fixed status, degree and initial no-bottom laws are supplied by frozen38.
+Frozen39 consumes them to construct an actual SAME-N1 counted DOWN run to
+empty remainder, with invariant/MONO at every reachable native state.
+Five reviewed frontend deliveries add actual replay/support transport and
+a finite-classical initial-density ONE-H0 cumulant consumer.
+[Exact declarations, paper scope, consumers and residuals](ACTUAL_SELECTED_SOURCE_NATIVE_DOWN_C878.md).
+Chapter12 remains ACTIVE, NOT CLOSED. In particular, `Opt1Geometry` is still
+supplied: its all-original-port closures lack an actual refinement/cut
+realizer. The no-middle/direct-U and exceptional partner branches require
+native replacement-edge/carrier alignment, not a new target assumption.
+S3 count, later native Run/Tally/Four, full P12.18/P3.25/P6.2/T1 remain open.
+C877 is COMPLETE and ACTUALLY PUSHED at c32b455c63b4ba32018ac1576eb8838fa70d872a.
+
+C878 production completed with actual exit zero: combined build 145.893s and
+five current strict checks 132.319s (three ROOT sources, umbrella and public audit).
+Seven exact worker source strict checks are separately reused, not new ROOT rows.
+Completion SHA256 268411c7f2d45a128b74452e747b7b599962242422f752245f47e8139e4cb681;
+independent receipt QA PASS e75f07886cc38ad0187e20cb11c402aed17456ae9ee98fea6e50eb60c4e12b64.
+The complete ordered 38,515-entry public audit contains only standard Lean axioms.
+Unchanged final full verification and commit/push remain pending at this record.
+
 ## C877: actual partner boundary count and native cut state
 
 The ordinary partner consumer derives its walk, SAME indexed crossing pair
