@@ -1,5 +1,45 @@
 # Statement review and freeze ledger
 
+## C880: original cluster ranks on the SAME actual prefix
+
+The actual one-step C-skeleton isomorphism preserves every original exact
+cluster rank. Its composed line/cluster maps now feed C879's constructed
+terminating prefix, deriving terminal uniqueness for ORIGINAL positive
+cluster owners. The separate literal cyclic-cluster count is bounded by
+the SAME original physical-layer recollision number using the existing
+total-rank estimate. No rank correspondence or target budget is assumed.
+[Declarations, paper hypotheses, actual calls and residuals](ACTUAL_ORIGINAL_CLUSTER_RANK_C880.md).
+Frozen Explanation40/41 supply actual selected-class/carrier and later
+N1-to-N0 fixed-event laws. Frontend8/9 produce actual composed admissibility;
+the ninth removes union discreteness, retaining semantic-context realization
+and full-axis time disjointness. Worker dependencies/ancestry are preserved.
+Actual marked-component strict growth and deletion count, component-rank/
+Gamma, thin layers, later Run/Tally/Four and full P12.18 remain internal.
+Chapter12 is ACTIVE, NOT CLOSED; necessary13 serves12, then whole13/14/15.
+No full P12.9/P3.25/P6.2/Theorem1 closure is claimed.
+C879 is COMPLETE and ACTUALLY PUSHED at
+7f96b80f162815f3985928f1868eb5355c9b1b34. Its corrected unchanged full gate
+exited zero in 140.627s. C880's combined production/full gates and publication
+are pending; accepted source receipts are not a completed checkpoint.
+
+### Completed production evidence (before final full gate)
+
+Sole ROOT production session 34035 was reaped with actual exit zero:
+combined build 152.361s, then five fresh strict checks 159.373s. The three
+import-renamed sources, umbrella and public audit all exited zero under
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`, with default budgets.
+The complete ordered audit covers 38565 declarations, 215 axiom-free,
+and only `Classical.choice`, `Quot.sound`, `propext`. Two exact ROOT and four
+exact worker source checks were reused separately, not rerun or counted
+as fresh checks. ROOT production QA and independent completed-receipt QA
+both passed on production tree `2f0132a812de61cc10592b03113b0b120db68280`.
+Completion SHA256: `47c5d75ea07ce2f15f9742fa4d72d50b9e18e2bd71956c48883e735f289814a8`.
+Independent receipt QA SHA256: `a876946a9a6e66b98b08b19739964d0be2b824af5916ae61aad7bf096d5a4048`.
+Only this evidence block changes after that production tree. The unchanged
+final full gate, final QA and ordinary verified publication are still pending
+at this record. All mathematical scope and remaining premises above are unchanged.
+
+
 ## C879: actual fixed-layer separating deletion and terminating prefix
 
 The actual canonical O-deletion now separates two original distinct cluster

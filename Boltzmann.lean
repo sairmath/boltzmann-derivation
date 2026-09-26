@@ -224,6 +224,7 @@ import Boltzmann.Estimates.ActualLayerBoundaryCopyCount
 import Boltzmann.Estimates.ActualLayerBoundaryWeightSum
 import Boltzmann.Estimates.ActualLayerClockPrefactorProduct
 import Boltzmann.Estimates.ActualLayerCutEnergyFrontier
+import Boltzmann.Estimates.ActualLayerCyclicClusterCount
 import Boltzmann.Estimates.ActualLayerEnergyFrontier
 import Boltzmann.Estimates.ActualLayerFeedbackPrefactor
 import Boltzmann.Estimates.ActualLayerLocalCapPrefactor
@@ -2641,6 +2642,8 @@ import Boltzmann.HardSphere.Section5CausalReplayAlexanderTransport
 import Boltzmann.HardSphere.Section5CausalReplayCertificateTransport
 import Boltzmann.HardSphere.Section5CausalReplayGoverning
 import Boltzmann.HardSphere.Section5CausalReplayGoverningNaturality
+import Boltzmann.HardSphere.Section5ComposedTrajectoryAdmissibility
+import Boltzmann.HardSphere.Section5ComposedTrajectoryEventRegularity
 import Boltzmann.HardSphere.Section5ConstructedHistoryReplayView
 import Boltzmann.HardSphere.Section5ConstructedReplayViewNaturality
 import Boltzmann.HardSphere.Section5Equation561CompleteFiberOrder
@@ -3274,6 +3277,7 @@ import Boltzmann.Molecule.ActualPartnerClockAngular
 import Boltzmann.Molecule.ActualPartnerEarlierState
 import Boltzmann.Molecule.ActualPrefixAngularMeasure
 import Boltzmann.Molecule.ActualPrefixClockMarginal
+import Boltzmann.Molecule.ActualPrefixClusterRank
 import Boltzmann.Molecule.ActualPrefixFreshness
 import Boltzmann.Molecule.ActualPrefixJointDensity
 import Boltzmann.Molecule.ActualPrefixPolarAppend
@@ -3702,6 +3706,8 @@ import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSeparation
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSource
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutClasses
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutDeletion
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutState
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupLower
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupReplay
@@ -6064,7 +6070,10 @@ import Boltzmann.Molecule.ODeletionDoubleOverlapCompositeEdgeForms
 import Boltzmann.Molecule.ODeletionEdgeDisjointTargetIso
 import Boltzmann.Molecule.ODeletionEndTransport
 import Boltzmann.Molecule.ODeletionExactLayerAuxiliaryGraph
+import Boltzmann.Molecule.ODeletionExactLayerBonds
+import Boltzmann.Molecule.ODeletionExactLayerClusterRank
 import Boltzmann.Molecule.ODeletionExactLayerComponents
+import Boltzmann.Molecule.ODeletionExactLayerOvSegments
 import Boltzmann.Molecule.ODeletionExactLayerReaders
 import Boltzmann.Molecule.ODeletionExactLayerSeparation
 import Boltzmann.Molecule.ODeletionFullNormalization
