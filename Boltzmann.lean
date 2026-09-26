@@ -2727,6 +2727,8 @@ import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimePair
 import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
 import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
 import Boltzmann.HardSphere.Section5PrescribedReplaySubmolecule
+import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
+import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
 import Boltzmann.HardSphere.SelectedOAtomOwnerRegion
 import Boltzmann.HardSphere.SelectedPairEuclideanTable
 import Boltzmann.HardSphere.SeparatedProfileFirstTime
@@ -3750,6 +3752,7 @@ import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
+import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
 import Boltzmann.Molecule.Cutting.Prop1218ActualLargeResidual
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
@@ -3776,6 +3779,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedPorts
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondEmbedding
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondPorts
+import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeComponents
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeForest
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
