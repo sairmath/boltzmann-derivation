@@ -18,7 +18,8 @@ namespace Boltzmann.Molecule.RawIncidence
 
 open Classical MoleculeData.GeneralCutComponents
 
-private theorem ud_boundary_removes_upper_component
+/-- A unique UD boundary removes a whole original upper component. -/
+theorem p1218_stageFour_ud_boundary_removes_upper_component
     (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
     (U : M.proposition1217UD) (A : Finset M.Atom) (inside : A ⊆ U.upper) {e : M.BondEdge}
     (boundary : M.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = {e})
@@ -93,7 +94,7 @@ theorem p1218_stageFour_free_upper_component_potential
     p1218_stageFour_free_layer_component_original data wf hbond U.upper A boundary
   by_cases connection : data.incidence.proposition1217IsUDConnection U e.val
   · rw [if_pos connection]
-    obtain ⟨removed, contained⟩ := ud_boundary_removes_upper_component data.incidence hbond U A inside boundary connection
+    obtain ⟨removed, contained⟩ := p1218_stageFour_ud_boundary_removes_upper_component data.incidence hbond U A inside boundary connection
     have absent : removed ∉ Set.range components := by
       rintro ⟨c, equal⟩
       let representative : free.incidence.AtomIn W.upper := Quotient.out c

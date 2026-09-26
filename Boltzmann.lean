@@ -3783,6 +3783,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIsolatedStep
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIteration
+import Boltzmann.Molecule.Cutting.Prop1218StageFourActualSource
 import Boltzmann.Molecule.Cutting.Prop1218StageFourBoundaryPaths
 import Boltzmann.Molecule.Cutting.Prop1218StageFourComplementComponents
 import Boltzmann.Molecule.Cutting.Prop1218StageFourConvexPhase
@@ -3799,6 +3800,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeGoodLoss
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFullPotential
+import Boltzmann.Molecule.Cutting.Prop1218StageFourFullUpperBudget
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIntactVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedGood
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedIncidence

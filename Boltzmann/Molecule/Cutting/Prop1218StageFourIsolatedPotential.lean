@@ -16,7 +16,8 @@ namespace Boltzmann.Molecule.RawIncidence
 
 open Classical MoleculeData.GeneralCutComponents
 
-private theorem component_membership
+/-- Empty boundary makes removed membership constant in every induced component. -/
+theorem p1218_stageFour_isolated_component_membership
     (M : RawIncidence) (hbond : M.BondOrientationWellFormed) (S A : Finset M.Atom)
     (boundary : M.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = ∅)
     (a b : M.AtomIn S) (connected : M.SameBondComponentWithin S a b) :
@@ -61,7 +62,7 @@ private theorem retained_layer_component_iff
       | symm x y _ ih => exact fun hx hy => Relation.EqvGen.symm _ _ (ih hy hx)
       | trans x y z first _ firstIH lastIH =>
           intro hx hz
-          have hy : y.val ∉ A := fun member => hx ((component_membership M hbond S A boundary x y first).mpr member)
+          have hy : y.val ∉ A := fun member => hx ((p1218_stageFour_isolated_component_membership M hbond S A boundary x y first).mpr member)
           exact Relation.EqvGen.trans _ _ _ (firstIH hx hy) (lastIH hy hz)
     intro connected
     exact restrict _ _ connected (Finset.mem_sdiff.mp a.property).2 (Finset.mem_sdiff.mp b.property).2
@@ -234,7 +235,7 @@ private theorem isolated_full_component_original
     have original : M.atomBondComponent Finset.univ ⟨a, Finset.mem_univ _⟩ = components c :=
       (M.toy_mem_bondComponentAtoms Finset.univ (components c) ⟨a, Finset.mem_univ _⟩).mp member
     have path := (M.bondComponentMk_eq_iff Finset.univ _ _).mp (original.trans decoded.symm)
-    have same := component_membership M hbond Finset.univ A boundary _ _ path
+    have same := p1218_stageFour_isolated_component_membership M hbond Finset.univ A boundary _ _ path
     exact fun removed => (Finset.mem_compl.mp (of_decide_eq_true (atoms r.val).property)) (same.mp removed)
   constructor
   · intro a member
