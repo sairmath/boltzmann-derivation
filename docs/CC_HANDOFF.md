@@ -1,5 +1,49 @@
 # CC handoff: Boltzmann formalization
 
+## C883: actual zero-layer count and original crossing roots
+
+The SAME original full regular-F thin assignment now has its zero-thin
+component count bounded by ORIGINAL layer components and an actual atom
+in EVERY queried zero class on its SAME transported original crossing root.
+The complete zero line fiber is preserved by the actual refining prefix;
+no zero-count/root/survival/target-F certificate is supplied at the endpoint.
+All prior C882 conclusions, fixed labels and empty components are preserved.
+[Actual declarations, paper hypotheses, downstream calls and residuals](ACTUAL_ZERO_LAYER_CONSUMER_C883.md).
+
+Exact frozen Explanation45 supplies original ThirtyThreeA pair shape.
+Frontend11's actual equation-(5.29) factor consumer removes BOTH complete
+carrierBoundary_eq premises via proved boundary-choice independence; actual
+dynamics/context/covariance/precedence realization boundaries remain.
+These are real local producers, NOT full P12.9/P12.18/P3.25 or chapter closure.
+Multilayer/error-top applications and original exception bounds remain.
+Chapter12 ACTIVE; necessary13 serves12, then whole13/14/15 in sequence.
+
+All five ROOT scratch sources strictly passed, with failures retained.
+One exact ROOT and three exact worker source checks are reused; four
+import-translated ROOT sources plus umbrella/audit await current strict.
+Combined production is complete with actual zero; unchanged final full
+and publication remain pending.
+C882 COMPLETE and ACTUALLY PUSHED5062dab70d05f72f1f99f95e30058de17693ffb3,
+final full actual0/166.78s. Never repeat completed C882 checks/publication.
+
+
+### Completed production evidence; final full pending
+
+Sole ROOT session80226 REAPED actual0: build137.594s, followed by all
+six current strict checks176.113s. Four import-renamed sources, umbrella
+and complete ordered audit pass trust0/warningsAsErrors/autoImplicitfalse
+with default budgets. One exact ROOT and three exact worker source strict
+checks are separately reused, not reported as current executions.
+Audit38603 declarations/215 axiom-free uses only Classical.choice,
+Quot.sound and propext. Source and registry pins remained unchanged.
+Production tree6578f5b5fde7506a9fcb928b0b0a26ab840ab4e4.
+Completion4b6b21b6ac52f02c2c62d5bab3a18feb6305e491d9d67b3b292a0a00f874ceee.
+ROOT and independent completed receipt QA PASS;
+independent receipt7ea29a112674cd2e80c3c7e007614a7f6d75c8fedf4c9ef038d2d61e0cb39194.
+Only these six evidence documents change before the unchanged final full
+stable-index gate. No source/registry, mathematical scope or premise changes.
+Final full verification and verified publication remain pending.
+
 ## C882: actual regular-source thin-layer application
 
 The SAME original full exact-F source now produces one legal refinement,

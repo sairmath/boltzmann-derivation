@@ -1,5 +1,6 @@
 import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalBoundedOrientedDocking
 import Boltzmann.HardSphere.ExactPenroseEquation529BoundedSupportRelativeNaturality
+import Boltzmann.HardSphere.ExactPenroseEquation510BoundaryChoiceIndependence
 
 /-!
 # Truncated-factor naturality on the regular physical split image
@@ -11,14 +12,16 @@ chosen complete equation-(5.10) boundary and truncated dynamics.  Equality
 of ambient realizations alone does not identify its cluster reconstructions
 or joined-pair presentations.
 
-The alignment structure below records exactly the additional structural
-identification used here: equality with the complete canonical split
-boundary, equality of the modified rule, and equality of the dependent
-truncated realization after transport along that rule equality.  Under this
-alignment at two regular split endpoints, partial-dynamics covariance and
-local governing-event equivariance imply covariance of the complete
-normalized equation-(5.10) multiplier.  This is precisely the truncated
-component required by
+The original alignment structure below retains equality with the complete
+canonical split boundary, equality of the modified rule, and equality of
+the dependent truncated realization after transport along that rule
+equality.  The weaker common-dynamics consumer instead uses certified
+boundary-choice independence and the automatic ambient equality.  It
+requires only the rule and dependent truncated-realization equalities at
+each endpoint.  Partial-dynamics covariance and local governing-event
+equivariance still supply covariance of the complete normalized
+equation-(5.10) multiplier.  This is precisely the truncated component
+required by
 `Definition510Equation529BoundedRetainedDatumPairNaturality`.
 
 No associated-flow covariance, `AL'(F)` covariance, static exact-`F`
@@ -182,12 +185,13 @@ private theorem canonicalEquation510TruncatedIndicator_covariant
             hcovariant relabeling sourceBoundary.ambient
               targetBoundary.ambient targetAmbientZ).symm
 
-/-- The minimal alignment making a linked regular physical split boundary's
-truncated multiplier subject to canonical endpoint docking.
+/-- The original complete-boundary alignment making a linked regular
+physical split boundary's truncated multiplier subject to canonical docking.
 
 The first field is equality of the complete equation-(5.10) carrier
 boundary.  The automatic equality of ambient realizations supplied by the
-link is strictly weaker and does not suffice for this result. -/
+link does not identify that complete boundary.  The common-dynamics consumer
+below instead uses proved independence of the certified indicator. -/
 structure Definition510Equation529PhysicalRegularSplitRetainedTruncatedAlignment
     {d N ell s : ℕ} {parameters : Definition57Parameters}
     {s_le_N : s ≤ N}
@@ -240,6 +244,46 @@ private theorem retainedDatumTruncatedIndicator_eq_outer
   change realization.equation510Boundary = outerBoundary at boundary_eq
   cases boundary_eq
   rfl
+
+private theorem retainedDatumTruncatedIndicator_eq_outer_of_ambient
+    {d N ell Lambda Gamma : ℕ} {two_le_Lambda : 2 ≤ Lambda}
+    {epsilon : ℝ} {tau : PositiveLayerWidth}
+    {M : Definition57BoundedOneLayerMolecule N ell}
+    {datum : Definition510Equation529BoundedRetainedAllowedPrimeDatum
+      d N ell Lambda Gamma two_le_Lambda epsilon tau M}
+    {outerRule : Definition51ModifiedEvolutionRule d N epsilon}
+    {outerTruncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau.1 Lambda Gamma outerRule}
+    {outerBoundary : Definition57ExactEquation510CarrierBoundary N ell M.1}
+    (ambient_eq : datum.carrierBoundary.ambient = outerBoundary.ambient)
+    (rule_eq : datum.realization.rule = outerRule)
+    (truncated_eq : datum.truncatedAtRule outerRule rule_eq = outerTruncated)
+    (z : Boltzmann.Configuration d
+      M.1.molecule.data.incidence.lineCount) :
+    datum.toCarrierExactPresentationAt.truncatedIndicator z =
+      definition57ExactEquation510NormalizeAmbientFactor outerBoundary
+        (definition57ExactTruncatedMoleculeIndicator outerTruncated M.1
+          outerBoundary) z := by
+  have own := retainedDatumTruncatedIndicator_eq_outer
+    (datum := datum) (outerBoundary := datum.carrierBoundary)
+    rfl rule_eq truncated_eq z
+  refine own.trans ?_
+  calc
+    definition57ExactEquation510NormalizeAmbientFactor datum.carrierBoundary
+        (definition57ExactTruncatedMoleculeIndicator outerTruncated M.1
+          datum.carrierBoundary) z =
+        definition57ExactEquation510NormalizeAmbientFactor datum.carrierBoundary
+          (definition57ExactTruncatedMoleculeIndicator outerTruncated M.1
+            outerBoundary) z := by
+      unfold definition57ExactEquation510NormalizeAmbientFactor
+      exact definition57ExactTruncatedMoleculeIndicator_boundary_eq
+        outerTruncated M.1 datum.carrierBoundary outerBoundary _
+    _ = definition57ExactEquation510NormalizeAmbientFactor outerBoundary
+          (definition57ExactTruncatedMoleculeIndicator outerTruncated M.1
+            outerBoundary) z := by
+      simp only [definition57ExactEquation510NormalizeAmbientFactor,
+        definition57ExactEquation510CarrierChart]
+      rw [ambient_eq]
 
 /-- Complete canonical-boundary alignment at two regular physical split
 outputs, together with covariance of their common truncated dynamics,
@@ -338,6 +382,105 @@ theorem
           sourceAlignment.truncated_eq
           (definition57MoleculeDataIsoConfigurationEquiv (d := d)
             relabeling.dataIso targetZ)).symm
+
+/-- Common rule and truncated dynamics suffice for covariance of the complete
+normalized certified equation-(5.10) multiplier on two linked regular split
+outputs.  Their stored carrier boundaries may use independent reconstruction
+choices; no equality with the complete canonical boundaries is required.
+
+Partial-dynamics relabel covariance and local governing equivariance remain
+inputs, as in the original complete-boundary alignment consumer. -/
+theorem
+    definition510Equation529PhysicalRegularSplitRetained_truncatedIndicator_covariant_of_commonDynamics
+    {d N ell s : ℕ} {parameters : Definition57Parameters}
+    {s_le_N : s ≤ N}
+    (sourceSplit targetSplit :
+      Definition510Equation525526PhysicalSplitBoundary
+        N ell s parameters s_le_N)
+    (sourceRegular : Definition57PhysicalExactIsFRepresentative
+      parameters ell s
+      sourceSplit.realization.retainedWithExternalRoots)
+    (targetRegular : Definition57PhysicalExactIsFRepresentative
+      parameters ell s
+      targetSplit.realization.retainedWithExternalRoots)
+    {epsilon : ℝ} {tau : PositiveLayerWidth}
+    (sourceLink :
+      Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink
+        (d := d) sourceSplit sourceRegular epsilon tau)
+    (targetLink :
+      Definition510Equation529PhysicalRegularSplitRetainedBoundaryLink
+        (d := d) targetSplit targetRegular epsilon tau)
+    (outerRule : Definition51ModifiedEvolutionRule d N epsilon)
+    (outerTruncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau.1 parameters.Lambda parameters.Gamma outerRule)
+    (sourceRuleEq : sourceLink.realization.rule = outerRule)
+    (sourceTruncatedEq :
+      (sourceLink.toDatum (d := d)).truncatedAtRule outerRule sourceRuleEq =
+        outerTruncated)
+    (targetRuleEq : targetLink.realization.rule = outerRule)
+    (targetTruncatedEq :
+      (targetLink.toDatum (d := d)).truncatedAtRule outerRule targetRuleEq =
+        outerTruncated)
+    (relabeling : Definition57BoundedOrderPreservingNonrootRelabeling
+      (definition510Equation529PhysicalRegularSplitRetainedBoundedMolecule
+        sourceSplit sourceRegular)
+      (definition510Equation529PhysicalRegularSplitRetainedBoundedMolecule
+        targetSplit targetRegular))
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      outerTruncated.partialDynamics)
+    (localGoverning : Definition57ExactEquation510LocalGoverningEquivariance
+      (ell := ell) outerTruncated hcovariant)
+    (targetZ : Boltzmann.Configuration d
+      (definition510Equation529PhysicalRegularSplitRetainedBoundedMolecule
+        targetSplit targetRegular).1.molecule.data.incidence.lineCount) :
+    ((targetLink.toDatum (d := d)).toCarrierExactPresentationAt).truncatedIndicator
+        targetZ =
+      ((sourceLink.toDatum (d := d)).toCarrierExactPresentationAt).truncatedIndicator
+          (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+            relabeling.dataIso targetZ) := by
+  let sourceM :=
+    definition510Equation529PhysicalRegularSplitRetainedBoundedMolecule
+      sourceSplit sourceRegular
+  let targetM :=
+    definition510Equation529PhysicalRegularSplitRetainedBoundedMolecule
+      targetSplit targetRegular
+  let sourceBoundary :=
+    definition510Equation526PhysicalRegularSplitRetainedCanonicalBoundary
+      sourceSplit sourceRegular
+  let targetBoundary :=
+    definition510Equation526PhysicalRegularSplitRetainedCanonicalBoundary
+      targetSplit targetRegular
+  calc
+    ((targetLink.toDatum (d := d)).toCarrierExactPresentationAt).truncatedIndicator
+          targetZ =
+        definition57ExactEquation510NormalizeAmbientFactor targetBoundary
+          (definition57ExactTruncatedMoleculeIndicator outerTruncated
+            targetM.1 targetBoundary) targetZ :=
+      retainedDatumTruncatedIndicator_eq_outer_of_ambient
+        (datum := targetLink.toDatum (d := d)) (outerBoundary := targetBoundary)
+        targetLink.canonicalAmbient_eq targetRuleEq targetTruncatedEq targetZ
+    _ = definition57ExactEquation510NormalizeAmbientFactor sourceBoundary
+          (definition57ExactTruncatedMoleculeIndicator outerTruncated
+            sourceM.1 sourceBoundary)
+          (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+            relabeling.dataIso targetZ) := by
+      exact canonicalEquation510TruncatedIndicator_covariant
+        outerTruncated hcovariant localGoverning
+        (definition57BoundedOneLayerMolecule_labelBounds sourceM)
+        (definition57BoundedOneLayerMolecule_labelBounds targetM)
+        sourceM.1.molecule.labels.injective
+        targetM.1.molecule.labels.injective relabeling
+        (definition510Equation526PhysicalRegularSplitRetainedCanonicalDockingWitnessAt
+          sourceSplit targetSplit sourceRegular targetRegular relabeling)
+        targetZ
+    _ = ((sourceLink.toDatum (d := d)).toCarrierExactPresentationAt).truncatedIndicator
+            (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+              relabeling.dataIso targetZ) :=
+      (retainedDatumTruncatedIndicator_eq_outer_of_ambient
+        (datum := sourceLink.toDatum (d := d)) (outerBoundary := sourceBoundary)
+        sourceLink.canonicalAmbient_eq sourceRuleEq sourceTruncatedEq
+        (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+          relabeling.dataIso targetZ)).symm
 
 end
 

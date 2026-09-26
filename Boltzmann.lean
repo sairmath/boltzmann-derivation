@@ -404,6 +404,8 @@ import Boltzmann.Estimates.ActualWeightedExternalAmbientNormGain
 import Boltzmann.Estimates.ActualWeightedPositionPairAmbientNormGain
 import Boltzmann.Estimates.ActualWholeEndEnergyBalance
 import Boltzmann.Estimates.ActualWordBoxUniformBound
+import Boltzmann.Estimates.ActualZeroThinCount
+import Boltzmann.Estimates.ActualZeroThinRoot
 import Boltzmann.Estimates.AllBottomStrongCloseJointBound
 import Boltzmann.Estimates.AllVelocityCollisionCongruence
 import Boltzmann.Estimates.AllVelocityPointwiseDuhamel
@@ -1805,6 +1807,7 @@ import Boltzmann.HardSphere.ExactLayerComponentDefinition319Bridge
 import Boltzmann.HardSphere.ExactPenroseClusters
 import Boltzmann.HardSphere.ExactPenroseEquation510
 import Boltzmann.HardSphere.ExactPenroseEquation510BottomEndTransport
+import Boltzmann.HardSphere.ExactPenroseEquation510BoundaryChoiceIndependence
 import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
 import Boltzmann.HardSphere.ExactPenroseEquation510CMoleculeEdgeOnLine
 import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalAlignedPairDocking
@@ -3484,6 +3487,9 @@ import Boltzmann.Molecule.ActualVectorRootBasisTransport
 import Boltzmann.Molecule.ActualVectorSourceProfileFactors
 import Boltzmann.Molecule.ActualWholeNativePrefixIntegral
 import Boltzmann.Molecule.ActualWholeThreeAngularSource
+import Boltzmann.Molecule.ActualZeroComponentPrefix
+import Boltzmann.Molecule.ActualZeroComponentPreservation
+import Boltzmann.Molecule.ActualZeroComponentRootIncidence
 import Boltzmann.Molecule.AllLineAtomPrefixAssembledMotion
 import Boltzmann.Molecule.AllLineAtomPrefixBondOrientation
 import Boltzmann.Molecule.AllLineAtomPrefixBottomInput
@@ -3705,6 +3711,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDeletion
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutDown
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutInitial
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeLiveSees
+import Boltzmann.Molecule.Cutting.Prop1218StageThreePairShape
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectBoundary
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCarrier
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCharge
