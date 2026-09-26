@@ -2668,6 +2668,7 @@ import Boltzmann.HardSphere.Section4PrecollisionalRuleTransport
 import Boltzmann.HardSphere.Section5ActualHistoryReplayNaturality
 import Boltzmann.HardSphere.Section5ActualReductionReplayAgreement
 import Boltzmann.HardSphere.Section5ActualReductionReplayView
+import Boltzmann.HardSphere.Section5ActualSourcePieceComposition
 import Boltzmann.HardSphere.Section5ActualSourcePieceTrajectory
 import Boltzmann.HardSphere.Section5ActualTrajectoryRestart
 import Boltzmann.HardSphere.Section5AlexanderLabeledSupportOperator
@@ -3773,6 +3774,7 @@ import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
 import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
+import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneCleanupLoss

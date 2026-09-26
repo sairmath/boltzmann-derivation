@@ -1,4 +1,5 @@
 import Boltzmann.Molecule.Cutting.Prop1218StageFourCleanupUpperBoundary
+import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
 
 /-!
 # The same source-generated Stage 4 execution and detached cleanup
@@ -78,7 +79,9 @@ theorem p1218_stageFour_complete_source
         (∀ B ⊆ W.upper, free.incidence.r106IsFullIn Finset.univ B → ∀ e : free.incidence.BondEdge,
           free.incidence.udIntactBondsBetween native Finset.univ B (Finset.univ \ B) ≠ {e}) ∧
         (∀ B ⊆ W.upper, B.Nonempty →
-          free.incidence.udIntactBondsBetween native Finset.univ B (Finset.univ \ B) ≠ ∅) := by
+          free.incidence.udIntactBondsBetween native Finset.univ B (Finset.univ \ B) ≠ ∅) ∧
+        (∀ (S B : Finset free.incidence.Atom), B ⊆ W.lower →
+          free.incidence.PieceIsThirtyThreeB S B → free.incidence.IsGoodPiece S B freeD) := by
   classical
   obtain ⟨middle, wfMiddle, V, tallies, n, middleD, trace, physical, middleWhole,
       regMiddle, noTwoMiddle, udMiddle, noTopMiddle, properMiddle, terminal, noIsolated,
@@ -116,6 +119,11 @@ theorem p1218_stageFour_complete_source
   exact ⟨middle, wfMiddle, V, middleWhole, tallies, n, middleD, trace, physical, valid,
     terminal, noIsolated, fullBudget, cleanup, start, noB, no44, costReal, totalCost,
     regFree, noTwoFree, udFree, noTopFree, noConnectionsFree, properFree, connected,
-    weakFree, finalFull, exactMiddle.trans goodReal, goodMiddle.trans goodReal, terminalFree, noIsolatedFree⟩
+    weakFree, finalFull, exactMiddle.trans goodReal, goodMiddle.trans goodReal, terminalFree, noIsolatedFree,
+    fun _ _ inside shape => p1218_lower_thirtyThreeB_isGoodPiece
+      (generalCutOutputData_wellFormed middle wfMiddle Aᶜ true).linePathWellFormed
+      (generalCutOutputData_wellFormed middle wfMiddle Aᶜ true).parentAcyclic
+      regFree noTwoFree (generalCutOutputData_wellFormed middle wfMiddle Aᶜ true).atomsHaveTwoTopPorts
+      _ weakFree inside shape⟩
 
 end Boltzmann.Molecule.RawIncidence
