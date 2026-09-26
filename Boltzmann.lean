@@ -100,6 +100,7 @@ import Boltzmann.Estimates.ActualClockWordSourceGain
 import Boltzmann.Estimates.ActualClusterEnergyFrontier
 import Boltzmann.Estimates.ActualClusterFeedbackEnergySum
 import Boltzmann.Estimates.ActualCompletedLayerCaps
+import Boltzmann.Estimates.ActualCompletedZeroPreservation
 import Boltzmann.Estimates.ActualComponentClusterRank
 import Boltzmann.Estimates.ActualCompositeFiberParameterNormGain
 import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
@@ -137,6 +138,7 @@ import Boltzmann.Estimates.ActualFeedbackBlockComponent
 import Boltzmann.Estimates.ActualFeedbackCommonClockPrefactor
 import Boltzmann.Estimates.ActualFeedbackRawClockWitness
 import Boltzmann.Estimates.ActualFeedbackWholeClock
+import Boltzmann.Estimates.ActualFinalThinLocal
 import Boltzmann.Estimates.ActualFiniteLayerRefinement
 import Boltzmann.Estimates.ActualFiniteRefinementSingleRoot
 import Boltzmann.Estimates.ActualFirstSerialVelocityLogGain
@@ -219,6 +221,7 @@ import Boltzmann.Estimates.ActualGammaMultilayerGaussianClock
 import Boltzmann.Estimates.ActualGaussianAngularDomain
 import Boltzmann.Estimates.ActualGaussianVelocityScaling
 import Boltzmann.Estimates.ActualGivenTerminalBlockCap
+import Boltzmann.Estimates.ActualGlobalThinAssembly
 import Boltzmann.Estimates.ActualIncidentEndGaussian
 import Boltzmann.Estimates.ActualIncomingPositionPairBound
 import Boltzmann.Estimates.ActualIncomingVelocityLogGain
@@ -333,6 +336,7 @@ import Boltzmann.Estimates.ActualPointwiseLayerClockProduct
 import Boltzmann.Estimates.ActualPointwiseWholeClock
 import Boltzmann.Estimates.ActualPositionPairLogGain
 import Boltzmann.Estimates.ActualPositiveGainLossRepresentation
+import Boltzmann.Estimates.ActualPrefixTotalRankBudget
 import Boltzmann.Estimates.ActualProposition98RealScale
 import Boltzmann.Estimates.ActualRealScaleLocalCap
 import Boltzmann.Estimates.ActualRefinedComponentBound
@@ -2646,6 +2650,7 @@ import Boltzmann.HardSphere.Section15WordEventBridge
 import Boltzmann.HardSphere.Section4ActualAEProposition47
 import Boltzmann.HardSphere.Section4ActualCapAgreement
 import Boltzmann.HardSphere.Section4ActualHistoryGate
+import Boltzmann.HardSphere.Section4CausalSubsystemGate
 import Boltzmann.HardSphere.Section4IncomingHistoryGateInvariant
 import Boltzmann.HardSphere.Section4LiteralOriginalReduction
 import Boltzmann.HardSphere.Section4OriginalAETruncatedDomain
@@ -3090,6 +3095,7 @@ import Boltzmann.Molecule.ActualLayerCycleReflection
 import Boltzmann.Molecule.ActualLayerFeedbackInputs
 import Boltzmann.Molecule.ActualLayerRawRecollisionTransport
 import Boltzmann.Molecule.ActualLayerRefinementPrefix
+import Boltzmann.Molecule.ActualLayerThinFiberTransport
 import Boltzmann.Molecule.ActualLineSkeletonBondCount
 import Boltzmann.Molecule.ActualLiteralBottomAngularPrefix
 import Boltzmann.Molecule.ActualLiteralComplementSource
@@ -3723,6 +3729,8 @@ import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
+import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
+import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageOne
 import Boltzmann.Molecule.Cutting.Prop1218StageOneCharge

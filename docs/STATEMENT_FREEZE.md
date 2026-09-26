@@ -1,5 +1,68 @@
 # Statement review and freeze ledger
 
+## C887: one actual global thin assignment and completed zero fibers
+
+C886 is COMPLETE and ACTUALLY PUSHED at
+aa19ba9707c5ee5a647b9c2acecd4839387692d9; final unchanged full actual0/151.587s.
+Do not repeat its gates. Chapter12 remains the current chapter; necessary13
+serves12, followed by whole13/14/15 sequentially.
+
+One actual full regular-F construction now supplies the SAME final N,
+completed original-layer trace and ONE index family for ALL original physical
+layers. Exact induced selected-fiber bond graphs transport the local laws
+to the actual raw fibers: finite disjoint cover, forests, positive component
+counts bounded by the ORIGINAL queried-layer integer rho, and parent
+lexicographic order. Original labels, Gamma and total integer deletion budget
+are preserved. Fixed/empty lines and parallel/replacement bonds are retained.
+Original fullness is still explicit, not inferred from regular-F membership.
+
+The SAME chosen local indices also characterize zero by absence of positive
+exact clusters. Completed mixed-layer prefixes now reflect that zero condition
+and preserve the complete occurring-line connectivity fiber via the SAME line
+map. This removes the whole-trace single-layer-refinement requirement from
+that preservation step. It does not yet give the final global zero-count/root
+consumer; the existing C883 argument is the next reuse target.
+P12.9 label: ACTUAL_GLOBAL_THIN_FOREST_POSITIVE_COUNT_ORDER_PROVED in this
+full regular-F scope; not full printed P12.9, error top-layer or chapter closure.
+
+Frozen Explanation55/56 construct both actual fixed-upper single-boundary
+UP/DOWN operations, deriving their respective local boundary conditions,
+legality and exact elementary emissions internally. Each retains the literal
+free complement; entire Stage4 iteration, retained-port transport, good-UD
+loss/charging, Tally, P12.18 and Chapter12 remain internal.
+Frontend15 constructs the regular isolated causal-subsystem candidate and
+actual Boolean-gate equality, without a local regularity or component-alignment
+premise. Independent local dynamics identification, realization, physical
+factorization and P3.25 remain separate.
+
+[Exact declarations, paper hypotheses, downstream uses and residuals](ACTUAL_GLOBAL_THIN_ASSEMBLY_C887.md).
+
+All five final ROOT scratch sources passed strict trust0/warningError/
+autoImplicitfalse at default budgets; original failed attempts are retained.
+Two byte-identical ROOT successes and three frozen owner source successes
+will be reused separately from the three import-translated current checks
+plus umbrella/audit.
+
+C887 production session96552 completed and was reaped with actual0:
+build115.196s and all five current strict checks128.089s on stable tree
+9ff717e5fe3f9c44fc12ffadb84aff4a39e7f996. The three translated sources passed
+15.280s/15.260s/15.478s; umbrella20.296s and audit58.707s. All commands retain
+trust0, warningError, autoImplicitfalse and default budgets.
+The exact ordered38681 audit has215 axiom-free entries; others use only
+Classical.choice, Quot.sound and propext. Two exact ROOT and three frozen
+worker source successes are reused SEPARATELY, not counted as current checks.
+
+Completionf2b4ad4431d99b13597e6f1a889de1b26bd9ca14ecd107b2452154fc96726a12;
+resultsd331276b84aeb1823159e2d0f1b519f1c8237c0ba63c8d6d1aaee1d755658f08;
+strictresults4c9cfe319d4c3842577f5ec9ebd30fc5cd4de092390a10631d4d057f515cfc5f.
+ROOT completed QA365ee5eb and independent receipt QAb2cc5acf FULLREAD PASS.
+Only these six evidence documents change; all source/freeze pins remain.
+Unchanged final full verification, final QA and ordinary verified publication
+are pending at this evidence-freeze point; none is preclaimed complete.
+Only agreed Alexander/BFK certificates are external; no P12.18/Chapter12/
+P3.25/Theorem1 closure label is claimed. Explanation57 and C2660 remain outside
+this exact eighteen-path cohort.
+
 ## C886: SAME final component caps and actual source consumers
 
 C885 is COMPLETE and ACTUALLY PUSHED at
