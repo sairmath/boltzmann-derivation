@@ -21,7 +21,8 @@ open OvSegment.GeneralCutLinePath
 
 variable {M : RawIncidence}
 
-private theorem selectFamily_assemble_original_runs
+/-- Rebase and concatenate the supplied original part runs, retaining their exact counters. -/
+theorem p1218_selectFamily_assemble_original_runs
     (hpath : M.LinePathWellFormed)
     {S H : Finset M.Atom} {G : Finset (Finset M.Atom)}
     (family : M.proposition1218StageThreeSelectFamily S H G)
@@ -153,7 +154,7 @@ theorem p1218_selectFamily_original_run
     exact ⟨(chosen A part).1, (chosen A part).2.1,
       (chosen A part).2.2.1, (chosen A part).2.2.2.1⟩
   obtain ⟨R, start, remaining, four, shapes⟩ :=
-    selectFamily_assemble_original_runs hpath family terminal Q f parts G
+    p1218_selectFamily_assemble_original_runs hpath family terminal Q f parts G
       (fun _ member => member)
   refine ⟨R, f, start, remaining, four, shapes, ?_⟩
   intro A part

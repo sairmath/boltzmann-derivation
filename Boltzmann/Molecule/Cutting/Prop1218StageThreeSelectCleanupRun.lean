@@ -18,18 +18,23 @@ namespace Boltzmann.Molecule.RawIncidence
 
 variable {M : RawIncidence}
 
-/-- Append one actual upper cleanup to the same bounded SELECT-family Run.
-Keep its complete cleanup record, original steps and own Four count, and
-derive the terminal UD and lower properness properties internally. -/
-theorem p1218_selectFamily_cleanup_original_run
+/-- Append upper cleanup to the supplied original SELECT-family Run.
+The source proves the terminal geometry; the supplied Run and its counters
+are retained throughout the chronological concatenation. -/
+theorem p1218_selectFamily_cleanup_from_run
     (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
     (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
     (hbottom : M.AtomsHaveTwoBottomPorts) (hNoTwo : M.NoTwoOvSegments)
     {hbond : M.BondOrientationWellFormed} {U : M.proposition1217UD}
     (canonical : M.proposition1217IsCanonicalUD hbond U)
     {Y : Finset M.Atom} {G : Finset (Finset M.Atom)} {n : Nat}
-    (output : M.proposition1218StageThreeSelectOutput U Y G n) :
-    ∃ (cuts : List M.Atom) (Q K R : M.proposition1217Run),
+    (output : M.proposition1218StageThreeSelectOutput U Y G n)
+    (Q : M.proposition1217Run) (qstart : Q.start = U.state)
+    (qremaining : Q.remaining = U.state \ G.biUnion id) (qfour : Q.fourCount ≤ Y.card)
+    (qshapes : ∀ sa ∈ Q.steps,
+      M.PieceIsTwo sa.1 sa.2 ∨ M.PieceIsThree sa.1 sa.2 ∨
+        M.PieceIsFour sa.1 sa.2 ∨ M.PieceIsThirtyThreeA sa.1 sa.2) :
+    ∃ (cuts : List M.Atom) (K R : M.proposition1217Run),
       let V := U.afterFreeCut (G.biUnion id)
       let W := V.afterFreeCut cuts.toFinset
       (M.Section15MaintrDegreeTwoRun V.upper V.state cuts W.state ∧
@@ -58,9 +63,6 @@ theorem p1218_selectFamily_cleanup_original_run
       (M.proposition1218GoodUDConnections V).card ≤
         (M.proposition1218GoodUDConnections W).card := by
   classical
-  obtain ⟨Q, qstart, qremaining, qfour, qshapes⟩ :=
-    p1218_selectFamily_original_run_four_bound hpath hacyclic hreg htop hbottom
-      hNoTwo canonical output
   let C := G.biUnion id
   let V := U.afterFreeCut C
   have invariant := proposition1218StageOneInvariant_of_canonical canonical
@@ -111,7 +113,7 @@ theorem p1218_selectFamily_cleanup_original_run
     intro a member
     have degree := properAfter.2.1 a member
     omega
-  refine ⟨cuts, Q, K, R, cleanup.1, qstart, qremaining, ?_, ?_, rfl,
+  refine ⟨cuts, K, R, cleanup.1, qstart, qremaining, ?_, ?_, rfl,
     sameFour, sameFour.le.trans qfour, ?_, ud, properAfter, cleanup.2.2.1,
     cleanup.2.2.2.1, cleanup.2.2.2.2⟩
   · exact (Q.appendRun_start K middle).trans qstart
@@ -121,5 +123,52 @@ theorem p1218_selectFamily_cleanup_original_run
     rcases List.mem_append.mp member with selected | cleaned
     · exact qshapes sa selected
     · exact Or.inl (kshapes sa cleaned)
+
+
+/-- Append one actual upper cleanup to the same bounded SELECT-family Run.
+Keep its complete cleanup record, original steps and own Four count, and
+derive the terminal UD and lower properness properties internally. -/
+theorem p1218_selectFamily_cleanup_original_run
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (hNoTwo : M.NoTwoOvSegments)
+    {hbond : M.BondOrientationWellFormed} {U : M.proposition1217UD}
+    (canonical : M.proposition1217IsCanonicalUD hbond U)
+    {Y : Finset M.Atom} {G : Finset (Finset M.Atom)} {n : Nat}
+    (output : M.proposition1218StageThreeSelectOutput U Y G n) :
+    ∃ (cuts : List M.Atom) (Q K R : M.proposition1217Run),
+      let V := U.afterFreeCut (G.biUnion id)
+      let W := V.afterFreeCut cuts.toFinset
+      (M.Section15MaintrDegreeTwoRun V.upper V.state cuts W.state ∧
+        cuts.Nodup ∧
+        W.lower = V.lower ∧ W.upper = V.upper \ cuts.toFinset ∧
+        M.NoCTopFixedEndIn W.state W.upper ∧
+        (∀ a ∈ W.lower, ∀ b ∈ W.upper, ¬ M.Parent a b) ∧
+        (∀ a ∈ W.upper, M.degreeIn W.state a ≠ 2) ∧
+        K.start = V.state ∧ K.remaining = W.state ∧
+        K.steps = M.proposition1218DegreeTwoSteps V.state cuts ∧
+        (∀ sa ∈ K.steps, M.PieceIsTwo sa.1 sa.2) ∧ K.fourCount = 0 ∧
+        (∀ (e : M.Edge) (q : M.Atom), q ∈ V.lower → q ∈ M.segmentAtoms e →
+          (M.SegmentIntact W.state e ↔ M.SegmentIntact V.state e))) ∧
+      Q.start = U.state ∧ Q.remaining = V.state ∧
+      R.start = U.state ∧ R.remaining = W.state ∧
+      R.steps = Q.steps ++ K.steps ∧ R.fourCount = Q.fourCount ∧
+      R.fourCount ≤ Y.card ∧
+      (∀ sa ∈ R.steps,
+        M.PieceIsTwo sa.1 sa.2 ∨ M.PieceIsThree sa.1 sa.2 ∨
+          M.PieceIsFour sa.1 sa.2 ∨ M.PieceIsThirtyThreeA sa.1 sa.2) ∧
+      M.proposition1217IsUDMolecule hbond W ∧
+      M.proposition1218StageThreeOvProper hbond W.state W.lower ∧
+      M.proposition1218GoodUDConnections V ⊆ M.proposition1218GoodUDConnections W ∧
+      (∀ e ∈ M.proposition1218GoodUDConnections V,
+        M.proposition1218PostCutGoodUDConnection W e) ∧
+      (M.proposition1218GoodUDConnections V).card ≤
+        (M.proposition1218GoodUDConnections W).card := by
+  obtain ⟨Q, qstart, qremaining, qfour, qshapes⟩ :=
+    p1218_selectFamily_original_run_four_bound hpath hacyclic hreg htop hbottom
+      hNoTwo canonical output
+  obtain ⟨cuts, K, R, result⟩ := p1218_selectFamily_cleanup_from_run
+    hpath hacyclic hreg htop hbottom hNoTwo canonical output Q qstart qremaining qfour qshapes
+  exact ⟨cuts, Q, K, R, result⟩
 
 end Boltzmann.Molecule.RawIncidence

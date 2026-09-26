@@ -2672,6 +2672,7 @@ import Boltzmann.HardSphere.Section5ActualTrajectoryRestart
 import Boltzmann.HardSphere.Section5AlexanderLabeledSupportOperator
 import Boltzmann.HardSphere.Section5AlexanderReplayLiteralIntegral
 import Boltzmann.HardSphere.Section5AlexanderReplayReductionSupport
+import Boltzmann.HardSphere.Section5AllOReplayFinalRootIntegral
 import Boltzmann.HardSphere.Section5AllOReplayIntegral
 import Boltzmann.HardSphere.Section5AllOReplayReduction
 import Boltzmann.HardSphere.Section5AllOReplayResidualIntegral
@@ -3348,6 +3349,7 @@ import Boltzmann.Molecule.ActualProjectedRootClockSections
 import Boltzmann.Molecule.ActualProjectedRootClockVolume
 import Boltzmann.Molecule.ActualRawTerminalFreeDescent
 import Boltzmann.Molecule.ActualRecoveredClockCapDescent
+import Boltzmann.Molecule.ActualReductionSupportTransferIntegral
 import Boltzmann.Molecule.ActualRegularLocalEnergy
 import Boltzmann.Molecule.ActualResidualSliceApproximation
 import Boltzmann.Molecule.ActualResidualSliceJointLimit
@@ -3752,9 +3754,12 @@ import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
+import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneCleanupLoss
 import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneFour
+import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneOriginalRun
 import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneDown
 import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneFour
+import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneOriginalRun
 import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
 import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
