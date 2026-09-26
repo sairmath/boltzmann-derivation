@@ -1,5 +1,24 @@
 # Statement review and freeze ledger
 
+## C877: actual partner boundary count and native cut state
+
+The ordinary partner consumer derives its walk, SAME indexed crossing pair
+and original two-boundary-edge count, then retains the SAME attached entry
+through the supplied actual cleanup. Frozen36/37 prove native selected-cut
+state and actual complement-cut C fixed-status/degree correspondence.
+[Exact statements, original hypotheses, consumers and residuals](ACTUAL_PARTNER_NATIVE_CUT_C877.md).
+Chapter12 is ACTIVE, NOT CLOSED; necessary13 serves12, then whole13/14/15
+in order. Original S3/Y source alignment, direct-thin-U/cycle branches,
+rhoThird/4, native later-state Run/Tally/Four and full P12.18 remain internal.
+C876 is COMPLETE and ACTUALLY PUSHED at dfebc04bc31ad57167b37a4bf48a861b815a02fa.
+C877 production completed with actual exit zero: combined build 98.755s and
+six current strict checks 94.934s (four ROOT sources, umbrella and public audit).
+Three exact worker source strict checks are separately reused, not new ROOT rows.
+Completion SHA256 d66a07868d3d5c110a732c049818842e0a69d1478afe09d362e400bab5de7f79;
+independent receipt QA PASS 3cd71431f5a861620c5ed671b484e1e335d29221e0c0dd6e0c081697a6932d18.
+The complete ordered public audit contains only standard Lean axioms.
+Unchanged final full verification and commit/push remain pending at this record.
+
 ## C876: original G count and SAME SELECT cleanup
 
 The SAME actual lower cleanup now retains the original G count in both

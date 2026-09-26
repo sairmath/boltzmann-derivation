@@ -39002,3 +39002,13 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_countedComponent_cleanupSeed
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_cleanup_originalComponentCounts
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_actualOption1_currentStrongCleanup_counted
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_originalCountedBond_cleanupSurvives
+#print axioms Boltzmann.Molecule.RawIncidence.ee_reachable_nodup_walk_within
+#print axioms Boltzmann.Molecule.RawIncidence.tc15_exists_indexed_attached_crossing_of_nodup
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_originalPartner_cleanupBond
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_selectedCut_segmentIntact
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_selectedCut_portForm
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_selectedCut_degree
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_currentCut_segmentIntact_on_remainder
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_currentCut_cPort_fixed_iff
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_currentCut_degree

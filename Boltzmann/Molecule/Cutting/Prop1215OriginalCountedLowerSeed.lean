@@ -1,3 +1,4 @@
+import Boltzmann.Molecule.Cutting.UpSigma
 import Boltzmann.Molecule.Cutting.Prop1215ThreeC
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 
@@ -171,5 +172,70 @@ theorem q1215_originalCountedComponent_has_survivingLowerBond
   · rw [opt1_downSet_eq C hgeom band]
     exact Finset.mem_sdiff.mpr ⟨Finset.mem_inter.mpr ⟨intact ends.2, child⟩,
       c2584_countedComponent_not_added hpath htop hbottom band c counted oriented.2⟩
+
+end Boltzmann.Molecule.RawIncidence
+
+namespace Boltzmann.Molecule.RawIncidence
+
+variable {M : RawIncidence}
+
+/-- A specified original upper bond into a counted thin-D component remains
+intact in the SAME supplied cleanup run. The upper and lower sets remain
+the OLD finished Option 1 partition; only the lower set is restricted to
+the cleanup remainder. The supplied bond is never replaced by a witness. -/
+theorem q1215_originalCountedBond_cleanupSurvives
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (hfull : M.IsFull)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
+    {st : Opt1State M} (reaches : M.Opt1Reaches C (opt1Start C) st)
+    (finished : st.stage = .finished) (R : M.proposition1217Run)
+    (keep : C.upSet st.remaining ⊆ R.remaining)
+    (forms : ∀ p : M.Port, M.portAtom p ∈ R.remaining →
+      M.portForm R.remaining p = M.portForm st.remaining p)
+    (e : M.BondEdge)
+    (c : M.BondComponent (C.refinement.atomsAtThin C.zetaD))
+    (parent : C.hbond.parentAtom e ∈ C.upTarget)
+    (child : C.hbond.childAtom e ∈
+      M.componentOfClass (C.refinement.atomsAtThin C.zetaD) c)
+    (counted : 2 ≤ (M.udBondsBetween C.hbond
+      (M.componentOfClass (C.refinement.atomsAtThin C.zetaD) c)
+      (C.refinement.atomsAtThin C.zetaU ∪
+        C.refinement.atomsThinIoo C.zetaD C.zetaU)).card) :
+    M.SegmentIntact R.remaining e.1 ∧
+      C.hbond.parentAtom e ∈ C.upSet st.remaining ∧
+      C.hbond.childAtom e ∈ C.downSet st.remaining ∩ R.remaining := by
+  classical
+  have hinit : M.Opt1MonoInvariant C (opt1Start C) :=
+    ⟨M.yfe_noCTopFixedEndIn_start hfull hgeom,
+      M.yfe_noCBottomFixedEndIn_start hfull hgeom⟩
+  have hinv := opt1_invariant_of_reaches reaches (opt1_invariant_start C)
+  have band := opt1_remaining_subset_band C hinv
+    (Or.inr (Or.inr (Or.inr finished)))
+  have childThin := M.componentOfClass_subset
+    (C.refinement.atomsAtThin C.zetaD) c child
+  have intact := c2584_originalUpperBond_intact hpath hacyclic hreg htop hbottom
+    hgeom hinit reaches parent childThin
+  have ends := M.r106_mem_segmentAtoms_of_parentVia (C.hbond.parentVia_endpoints e)
+  have oldParent : C.hbond.parentAtom e ∈ C.upSet st.remaining := by
+    rw [opt1_upSet_eq]
+    exact Finset.mem_union_left _ (Finset.mem_inter.mpr ⟨intact ends.1, parent⟩)
+  have oldChild : C.hbond.childAtom e ∈ C.downSet st.remaining := by
+    rw [opt1_downSet_eq C hgeom band]
+    exact Finset.mem_sdiff.mpr ⟨Finset.mem_inter.mpr ⟨intact ends.2, childThin⟩,
+      c2584_countedComponent_not_added hpath htop hbottom band c counted child⟩
+  have oldPortIntact : M.SegmentIntact st.remaining
+      (M.portEdge (C.hbond.portOnSide e .bottom)) := by
+    simpa only [C.hbond.portEdge_portOnSide] using intact
+  have oldForm : M.portForm st.remaining (C.hbond.portOnSide e .bottom) = .bond := by
+    rw [M.portForm_of_intact oldPortIntact, C.hbond.portEdge_portOnSide]
+    exact e.2
+  have currentForm : M.portForm R.remaining (C.hbond.portOnSide e .bottom) = .bond :=
+    (forms _ (keep oldParent)).trans oldForm
+  have currentIntact : M.SegmentIntact R.remaining e.1 := by
+    have bond := (M.portForm_eq_bond_iff R.remaining
+      (C.hbond.portOnSide e .bottom)).mp currentForm
+    simpa only [C.hbond.portEdge_portOnSide] using bond.1
+  exact ⟨currentIntact, oldParent, Finset.mem_inter.mpr ⟨oldChild, currentIntact ends.2⟩⟩
 
 end Boltzmann.Molecule.RawIncidence
