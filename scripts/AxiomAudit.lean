@@ -39489,3 +39489,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFive_retained_x1_three
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFive_upper_cleanup_x0
 #print axioms Boltzmann.HardSphere.Section15StructuralEngine.Section5SourcePieceComposition.sourcePieceAllO_supported_weighted_transport
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFive_o_two_segment
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFive_cleanup_C_cuts
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFive_cleanup_degreeThree_C_iff
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFive_upper_cleanup_classification
