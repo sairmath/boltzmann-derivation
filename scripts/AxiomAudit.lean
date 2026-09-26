@@ -39347,3 +39347,4 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_actual_fixed_step
 #print axioms Boltzmann.Molecule.RawIncidence.proposition1218StageFourActualFixedTrace
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_actual_fixed_iteration
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.Section5LocalLayerWord.actualReduction_nativeLayer_collisionWord
