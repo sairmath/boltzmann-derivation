@@ -3769,9 +3769,11 @@ import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
+import Boltzmann.Molecule.Cutting.Prop1218StageFourBoundaryPaths
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedPorts
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedUp
+import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondPorts
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIntactVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
