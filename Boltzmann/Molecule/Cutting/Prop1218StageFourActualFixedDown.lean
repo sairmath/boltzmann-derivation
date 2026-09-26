@@ -1,5 +1,7 @@
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
 import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
+import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
+import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
 
 /-!
 # Stage 4 DOWN on the actual standalone fixed output
@@ -42,7 +44,7 @@ theorem p1218_fixedCut_free_remainder_card
 elementary tally on the actual fixed output, with the exact native Four
 counter and no ThirtyThreeB or FortyFour pieces. The other actual output
 is the strictly smaller free complement for the next Stage 4 step. -/
-theorem p1218_stageFour_actual_fixed_down_tally
+theorem p1218_stageFour_actual_fixed_down_tally_four_bound
     (data : MoleculeData) (wf : data.WellFormed)
     (regular : data.incidence.IsRegular) (noTwo : data.incidence.NoTwoOvSegments)
     {hbond : data.incidence.BondOrientationWellFormed}
@@ -60,7 +62,11 @@ theorem p1218_stageFour_actual_fixed_down_tally
         (tally : fixed.incidence.proposition1217Tally),
       fixed.incidence.DownCountedRun st0 fin t f p ∧ fin.remaining = ∅ ∧
       tally.start = Finset.univ ∧ tally.fourCount = f ∧
-      tally.thirtyThreeBCount = 0 ∧ tally.fortyFourCount = 0 := by
+      tally.thirtyThreeBCount = 0 ∧ tally.fortyFourCount = 0 ∧
+      f ≤ (Finset.univ.filter (fun c : data.incidence.BondComponent Finset.univ =>
+        (∀ a ∈ data.incidence.toyBondComponentAtoms Finset.univ c,
+          data.incidence.degreeIn Finset.univ a = 4) ∧
+        data.incidence.toyBondComponentAtoms Finset.univ c ⊆ A)).card := by
   classical
   let M := data.incidence
   let fixed := generalCutOutputData data wf Aᶜ false
@@ -135,8 +141,16 @@ theorem p1218_stageFour_actual_fixed_down_tally
   let tally : fixed.incidence.proposition1217Tally :=
     { toproposition1217Run := R
       complete := finish.trans empty }
+  have nativeBound := fixed.incidence.p1218_downTrace_count_le_full_components
+    wfFixed.linePathWellFormed wfFixed.parentAcyclic regularFixed wfFixed.atomsHaveTwoTopPorts
+    wfFixed.atomsHaveTwoBottomPorts trace invariant mono
+  have bound : f ≤ (Finset.univ.filter (fun c : M.BondComponent Finset.univ =>
+      (∀ a ∈ M.toyBondComponentAtoms Finset.univ c, M.degreeIn Finset.univ a = 4) ∧
+      M.toyBondComponentAtoms Finset.univ c ⊆ A)).card := by
+    apply le_trans ?_ (p1218_actual_fixed_full_components_card_le data wf regular A)
+    simpa only [st0, Finset.subset_univ, and_true] using nativeBound
   obtain ⟨card, shrink⟩ := p1218_fixedCut_free_remainder_card data wf A nonempty
-  refine ⟨card, shrink, fin, t, f, p, tally, run, empty, start, count, ?_, ?_⟩
+  refine ⟨card, shrink, fin, t, f, p, tally, run, empty, start, count, ?_, ?_, bound⟩
   · change R.steps.countP (fun sa => decide (fixed.incidence.PieceIsThirtyThreeB sa.1 sa.2)) = 0
     rw [List.countP_eq_zero]
     intro sa member
@@ -145,5 +159,30 @@ theorem p1218_stageFour_actual_fixed_down_tally
     rw [List.countP_eq_zero]
     intro sa member
     simpa only [decide_eq_true_eq] using (excluded sa member).1
+
+/-- The original Stage 4 incoming producer, retaining its public interface. -/
+theorem p1218_stageFour_actual_fixed_down_tally
+    (data : MoleculeData) (wf : data.WellFormed)
+    (regular : data.incidence.IsRegular) (noTwo : data.incidence.NoTwoOvSegments)
+    {hbond : data.incidence.BondOrientationWellFormed}
+    {A : Finset data.incidence.Atom}
+    (full : data.incidence.r106IsFullIn Finset.univ A)
+    {e : data.incidence.BondEdge}
+    (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = {e})
+    (incoming : hbond.childAtom e ∈ A) :
+    let fixed := generalCutOutputData data wf Aᶜ false
+    let free := generalCutOutputData data wf Aᶜ true
+    let st0 : DownState fixed.incidence := ⟨Finset.univ, ∅, ∅⟩
+    Fintype.card free.incidence.Atom = Aᶜ.card ∧
+      Fintype.card free.incidence.Atom < Fintype.card data.incidence.Atom ∧
+    ∃ (fin : DownState fixed.incidence) (t f p : ℕ)
+        (tally : fixed.incidence.proposition1217Tally),
+      fixed.incidence.DownCountedRun st0 fin t f p ∧ fin.remaining = ∅ ∧
+      tally.start = Finset.univ ∧ tally.fourCount = f ∧
+      tally.thirtyThreeBCount = 0 ∧ tally.fortyFourCount = 0 := by
+  classical
+  obtain ⟨card, shrink, fin, t, f, p, tally, run, empty, start, count, no33B, no44, _⟩ :=
+    p1218_stageFour_actual_fixed_down_tally_four_bound data wf regular noTwo full boundary incoming
+  exact ⟨card, shrink, fin, t, f, p, tally, run, empty, start, count, no33B, no44⟩
 
 end Boltzmann.Molecule.RawIncidence

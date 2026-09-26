@@ -21,7 +21,7 @@ open MoleculeData.GeneralCutComponents GeneralCutOutputRegular
 /-- The outgoing Stage 4 source produces a complete tally on the actual
 fixed output. It records precisely the nonempty cuts of the same native UP
 run and preserves its Four and Good counters, with no exceptional pieces. -/
-theorem p1218_stageFour_actual_fixed_up_tally
+theorem p1218_stageFour_actual_fixed_up_tally_four_bound
     (data : MoleculeData) (wf : data.WellFormed)
     (regular : data.incidence.IsRegular) (noTwo : data.incidence.NoTwoOvSegments)
     {hbond : data.incidence.BondOrientationWellFormed}
@@ -41,6 +41,10 @@ theorem p1218_stageFour_actual_fixed_up_tally
       tally.start = Finset.univ ∧ tally.steps = fixed.incidence.proposition1218UpCutSteps steps ∧
       tally.fourCount = fixed.incidence.toyUpCount fixed.incidence.PieceIsFour steps ∧
       tally.thirtyThreeBCount = 0 ∧ tally.fortyFourCount = 0 ∧
+      tally.fourCount ≤ (Finset.univ.filter (fun c : data.incidence.BondComponent Finset.univ =>
+        (∀ a ∈ data.incidence.toyBondComponentAtoms Finset.univ c,
+          data.incidence.degreeIn Finset.univ a = 4) ∧
+        data.incidence.toyBondComponentAtoms Finset.univ c ⊆ A)).card ∧
       ∀ (d : ℕ) (D : fixed.incidence.SplittingData d),
         tally.goodCount D =
           fixed.incidence.toyUpCount (fun S B => fixed.incidence.IsGoodPiece S B D) steps := by
@@ -93,7 +97,45 @@ theorem p1218_stageFour_actual_fixed_up_tally
   obtain ⟨no33B, no44⟩ := proposition1218_upRun_tally_exceptionalCounts_eq_zero
     wfFixed.linePathWellFormed wfFixed.parentAcyclic regularFixed wfFixed.atomsHaveTwoTopPorts
     wfFixed.atomsHaveTwoBottomPorts noTwoFixed trace invariant mono recorded
+  have nativeBound := fixed.incidence.toyUpTrace_count_le_full_components
+    wfFixed.linePathWellFormed wfFixed.parentAcyclic regularFixed wfFixed.atomsHaveTwoTopPorts
+    wfFixed.atomsHaveTwoBottomPorts trace.upTrace invariant mono
+  have bound : tally.fourCount ≤ (Finset.univ.filter (fun c : M.BondComponent Finset.univ =>
+      (∀ a ∈ M.toyBondComponentAtoms Finset.univ c, M.degreeIn Finset.univ a = 4) ∧
+      M.toyBondComponentAtoms Finset.univ c ⊆ A)).card := by
+    rw [four]
+    apply le_trans ?_ (p1218_actual_fixed_full_components_card_le data wf regular A)
+    simpa only [st0, Finset.subset_univ, and_true] using nativeBound
   obtain ⟨card, shrink⟩ := p1218_fixedCut_free_remainder_card data wf A nonempty
+  exact ⟨card, shrink, steps, fin, tally, trace, empty, start, recorded, four, no33B, no44, bound, good⟩
+
+/-- The original Stage 4 outgoing producer, retaining its public interface. -/
+theorem p1218_stageFour_actual_fixed_up_tally
+    (data : MoleculeData) (wf : data.WellFormed)
+    (regular : data.incidence.IsRegular) (noTwo : data.incidence.NoTwoOvSegments)
+    {hbond : data.incidence.BondOrientationWellFormed}
+    {A : Finset data.incidence.Atom}
+    (full : data.incidence.r106IsFullIn Finset.univ A)
+    {e : data.incidence.BondEdge}
+    (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = {e})
+    (outgoing : hbond.parentAtom e ∈ A) :
+    let fixed := generalCutOutputData data wf Aᶜ false
+    let free := generalCutOutputData data wf Aᶜ true
+    let st0 : UpState fixed.incidence := ⟨Finset.univ, ∅, ∅⟩
+    Fintype.card free.incidence.Atom = Aᶜ.card ∧
+      Fintype.card free.incidence.Atom < Fintype.card data.incidence.Atom ∧
+    ∃ (steps : List (UpState fixed.incidence × Finset fixed.incidence.Atom))
+        (fin : UpState fixed.incidence) (tally : fixed.incidence.proposition1217Tally),
+      fixed.incidence.ToyUpRun st0 steps fin ∧ fin.remaining = ∅ ∧
+      tally.start = Finset.univ ∧ tally.steps = fixed.incidence.proposition1218UpCutSteps steps ∧
+      tally.fourCount = fixed.incidence.toyUpCount fixed.incidence.PieceIsFour steps ∧
+      tally.thirtyThreeBCount = 0 ∧ tally.fortyFourCount = 0 ∧
+      ∀ (d : ℕ) (D : fixed.incidence.SplittingData d),
+        tally.goodCount D =
+          fixed.incidence.toyUpCount (fun S B => fixed.incidence.IsGoodPiece S B D) steps := by
+  classical
+  obtain ⟨card, shrink, steps, fin, tally, trace, empty, start, recorded, four, no33B, no44, _, good⟩ :=
+    p1218_stageFour_actual_fixed_up_tally_four_bound data wf regular noTwo full boundary outgoing
   exact ⟨card, shrink, steps, fin, tally, trace, empty, start, recorded, four, no33B, no44, good⟩
 
 end Boltzmann.Molecule.RawIncidence

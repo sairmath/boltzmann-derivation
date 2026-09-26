@@ -22,71 +22,6 @@ open OvSegment.GeneralCutLinePath OvSegment.GeneralCutRegular
 
 variable {M : RawIncidence}
 
-private theorem downStep_allDegreeFour_of_pieceIsFour
-    {N : RawIncidence}
-    (hpath : N.LinePathWellFormed) (hacyclic : N.ParentAcyclic)
-    (hreg : N.IsRegular) (htop : N.AtomsHaveTwoTopPorts)
-    (hbottom : N.AtomsHaveTwoBottomPorts)
-    {st st' : DownState N} {C : Finset N.Atom}
-    (step : N.DownStep st C st') (inv : N.DownInvariant st)
-    (mono : N.MonoDownProperty st) (four : N.PieceIsFour st.remaining C) :
-    st.remaining.Nonempty ∧ N.AllDegreeFour st.remaining := by
-  classical
-  obtain ⟨x, singleton, pieceDegree⟩ := four
-  have survives : x ∈ st.remaining :=
-    N.downMem_remaining_of_mem_cut step inv (by rw [singleton]; simp)
-  have degree : N.degreeIn st.remaining x = 4 := by
-    rw [← pieceDegree, N.pieceDegree_eq_degreeIn hpath hreg
-      (by rw [singleton]; simp)]
-  refine ⟨⟨x, survives⟩, ?_⟩
-  cases step with
-  | @degTwo n _ _ degreeTwo =>
-      exfalso
-      have equal : x = n := by
-        have same := singleton
-        rw [Finset.singleton_inj] at same
-        exact same.symm
-      subst equal
-      omega
-  | chooseDegThree _ _ _ =>
-      exact absurd singleton.symm (Finset.singleton_ne_empty x)
-  | chooseAny _ _ _ _ =>
-      exact absurd singleton.symm (Finset.singleton_ne_empty x)
-  | @cutSingle m lowest _ =>
-      have equal : x = m := by
-        have same := singleton
-        rw [Finset.singleton_inj] at same
-        exact same.symm
-      subst equal
-      obtain ⟨n, anchor, focus⟩ : ∃ n : N.Atom, st.anchor = {n} ∧
-          st.focus = N.ancestorsIn st.remaining n := by
-        rcases inv.anchor_spec with ⟨_, emptyFocus⟩ | specified
-        · exact absurd (emptyFocus ▸ lowest.1) (Finset.notMem_empty x)
-        · exact specified
-      by_cases anchorSurvives : n ∈ st.remaining
-      · have equal : x = n := N.eq_anchor_of_isLowestIn inv anchor anchorSurvives lowest
-        subst equal
-        rcases inv.anchor_degree x anchor anchorSurvives with three | excludes
-        · exfalso
-          omega
-        · intro a member
-          have lower := N.two_le_degreeIn_of_monoDownProperty hpath hacyclic
-            hreg htop hbottom mono member
-          have upper := N.degreeIn_add_card_fixedPortsIn htop hbottom st.remaining a
-          have omitted := excludes a member
-          omega
-      · exfalso
-        have current : x ∈ st.remaining := inv.focus_subset lowest.1
-        have upper := N.downDegreeIn_le_three_of_ne_anchor hpath htop hbottom
-          (focus ▸ lowest) (fun equal => anchorSurvives (by rw [← equal]; exact current))
-        omega
-  | @cutPair m k _ _ _ different _ _ =>
-      exfalso
-      have pairCard : ({m, k} : Finset N.Atom).card = 2 :=
-        Finset.card_pair (Ne.symm different)
-      rw [singleton] at pairCard
-      simp at pairCard
-
 private theorem currentFreeCut_four_step_original_full
     (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
     (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
@@ -123,8 +58,11 @@ private theorem currentFreeCut_four_step_original_full
     N1.DownStep st C st' → N1.PieceIsFour st.remaining C →
       st.remaining = A ∧ (∀ a ∈ A, M.degreeIn S a = 4)
   intro st st' C inside inv mono step four
-  obtain ⟨nonempty, allFour⟩ := downStep_allDegreeFour_of_pieceIsFour
+  have allFour := N1.downStep_allDegreeFour_of_pieceIsFour
     path1 acyclic1 regular1 top1 bottom1 step inv mono four
+  have nonempty : st.remaining.Nonempty := by
+    obtain ⟨x, singleton, _⟩ := four
+    exact ⟨x, N1.downMem_remaining_of_mem_cut step inv (by rw [singleton]; simp)⟩
   let B : Finset M.Atom := st.remaining
   let T : Finset M.Atom := A \ B
   have current : A \ T = B := by

@@ -3744,6 +3744,7 @@ import Boltzmann.Molecule.Cutting.Prop1217
 import Boltzmann.Molecule.Cutting.Prop1217ActualResidualReductionOne
 import Boltzmann.Molecule.Cutting.Prop1217ActualUDReductionTransport
 import Boltzmann.Molecule.Cutting.Prop1217Proof
+import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
@@ -3751,6 +3752,7 @@ import Boltzmann.Molecule.Cutting.Prop1218ActualLargeResidual
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
 import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
+import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally

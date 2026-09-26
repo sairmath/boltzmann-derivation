@@ -297,6 +297,64 @@ theorem downTrace_count_le_one (M : RawIncidence)
         (M.monoDownProperty_step hpath hacyclic hreg htop hbottom hstep hinv
           hmono)
 
+/-- A Four cut in native DOWN forces all current degrees to be four.
+This local conclusion does not require global connectedness. -/
+theorem downStep_allDegreeFour_of_pieceIsFour (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts)
+    {st : DownState M} {A : Finset M.Atom} {st' : DownState M}
+    (hstep : M.DownStep st A st') (hinv : M.DownInvariant st)
+    (hmono : M.MonoDownProperty st) (hfour : M.PieceIsFour st.remaining A) :
+    M.AllDegreeFour st.remaining := by
+  classical
+  obtain ⟨x, hAx, hdegx⟩ := hfour
+  have hdeg : M.degreeIn st.remaining x = 4 := by
+    rw [← hdegx, M.pieceDegree_eq_degreeIn hpath hreg (by rw [hAx]; simp)]
+  cases hstep with
+  | @degTwo n _ _ hdeg2 =>
+      exfalso
+      have hxn : x = n := by
+        have := hAx; rw [Finset.singleton_inj] at this; exact this.symm
+      subst hxn
+      omega
+  | chooseDegThree _ _ _ =>
+      exact absurd hAx.symm (Finset.singleton_ne_empty x)
+  | chooseAny _ _ _ _ =>
+      exact absurd hAx.symm (Finset.singleton_ne_empty x)
+  | @cutSingle m hlow _ =>
+      have hxm : x = m := by
+        have := hAx; rw [Finset.singleton_inj] at this; exact this.symm
+      subst hxm
+      obtain ⟨n, hanchor, hfocus⟩ : ∃ n : M.Atom, st.anchor = {n} ∧
+          st.focus = M.ancestorsIn st.remaining n := by
+        rcases hinv.anchor_spec with ⟨_, hfe⟩ | h
+        · exact absurd (hfe ▸ hlow.1) (Finset.notMem_empty x)
+        · exact h
+      by_cases hn : n ∈ st.remaining
+      · have hxn : x = n := M.eq_anchor_of_isLowestIn hinv hanchor hn hlow
+        subst hxn
+        rcases hinv.anchor_degree x hanchor hn with h3 | hallne
+        · exfalso; omega
+        · intro a' ha'
+          have h2 := M.two_le_degreeIn_of_monoDownProperty hpath hacyclic
+            hreg htop hbottom hmono ha'
+          have hsum := M.degreeIn_add_card_fixedPortsIn htop hbottom
+            st.remaining a'
+          have := hallne a' ha'
+          omega
+      · exfalso
+        have hxrem : x ∈ st.remaining := hinv.focus_subset hlow.1
+        have hle := M.downDegreeIn_le_three_of_ne_anchor hpath htop hbottom
+          (hfocus ▸ hlow) (fun hEq => hn (by rw [← hEq]; exact hxrem))
+        omega
+  | @cutPair m k _ _ _ hkm _ _ =>
+      exfalso
+      have hcard : ({m, k} : Finset M.Atom).card = 2 :=
+        Finset.card_pair (Ne.symm hkm)
+      rw [hAx] at hcard
+      simp at hcard
+
 /-- **Proposition 12.2(2) for DOWN, the forward implication.**  If an
 execution of DOWN produces a `{4}` molecule then the molecule is full. -/
 theorem downIsFull_of_pieceIsFour (M : RawIncidence)
@@ -312,53 +370,8 @@ theorem downIsFull_of_pieceIsFour (M : RawIncidence)
     hbottom hconn hstep hinv hmono hfour
   refine (M.forall_degree_eq_four_iff_isFull hpath hacyclic htop hbottom).mp ?_
   intro a
-  obtain ⟨x, hAx, hdegx⟩ := hfour
-  have hdeg : M.degreeIn st.remaining x = 4 := by
-    rw [← hdegx, M.pieceDegree_eq_degreeIn hpath hreg (by rw [hAx]; simp)]
-  have hall : M.AllDegreeFour st.remaining := by
-    cases hstep with
-    | @degTwo n _ _ hdeg2 =>
-        exfalso
-        have hxn : x = n := by
-          have := hAx; rw [Finset.singleton_inj] at this; exact this.symm
-        subst hxn
-        omega
-    | chooseDegThree _ _ _ =>
-        exact absurd hAx.symm (Finset.singleton_ne_empty x)
-    | chooseAny _ _ _ _ =>
-        exact absurd hAx.symm (Finset.singleton_ne_empty x)
-    | @cutSingle m hlow _ =>
-        have hxm : x = m := by
-          have := hAx; rw [Finset.singleton_inj] at this; exact this.symm
-        subst hxm
-        obtain ⟨n, hanchor, hfocus⟩ : ∃ n : M.Atom, st.anchor = {n} ∧
-            st.focus = M.ancestorsIn st.remaining n := by
-          rcases hinv.anchor_spec with ⟨_, hfe⟩ | h
-          · exact absurd (hfe ▸ hlow.1) (Finset.notMem_empty x)
-          · exact h
-        by_cases hn : n ∈ st.remaining
-        · have hxn : x = n := M.eq_anchor_of_isLowestIn hinv hanchor hn hlow
-          subst hxn
-          rcases hinv.anchor_degree x hanchor hn with h3 | hallne
-          · exfalso; omega
-          · intro a' ha'
-            have h2 := M.two_le_degreeIn_of_monoDownProperty hpath hacyclic
-              hreg htop hbottom hmono ha'
-            have hsum := M.degreeIn_add_card_fixedPortsIn htop hbottom
-              st.remaining a'
-            have := hallne a' ha'
-            omega
-        · exfalso
-          have hxrem : x ∈ st.remaining := hinv.focus_subset hlow.1
-          have hle := M.downDegreeIn_le_three_of_ne_anchor hpath htop hbottom
-            (hfocus ▸ hlow) (fun hEq => hn (by rw [← hEq]; exact hxrem))
-          omega
-    | @cutPair m k _ _ _ hkm _ _ =>
-        exfalso
-        have hcard : ({m, k} : Finset M.Atom).card = 2 :=
-          Finset.card_pair (Ne.symm hkm)
-        rw [hAx] at hcard
-        simp at hcard
+  have hall := M.downStep_allDegreeFour_of_pieceIsFour hpath hacyclic hreg htop
+    hbottom hstep hinv hmono hfour
   have hfinal := hall a (huniv ▸ Finset.mem_univ a)
   rw [huniv] at hfinal
   rw [← M.degreeIn_univ_eq_degree hpath hacyclic a]
