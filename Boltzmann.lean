@@ -3777,6 +3777,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondEmbedding
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeBondPorts
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeForest
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFreePartition
+import Boltzmann.Molecule.Cutting.Prop1218StageFourFreeProper
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIntactVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourLowerBoundaryUp

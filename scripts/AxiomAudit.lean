@@ -39319,3 +39319,5 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_free_forest
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_free_partition_isUD
 #print axioms Boltzmann.HardSphere.Section15StructuralEngine.Section5ErrorSplice.actualErrorTerminalSplice_exactErrorRepresentativeBounded
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_actual_free_ovParent_iff
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_free_lower_proper
