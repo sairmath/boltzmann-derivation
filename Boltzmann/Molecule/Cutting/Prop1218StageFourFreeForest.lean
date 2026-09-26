@@ -19,7 +19,8 @@ namespace Boltzmann.Molecule.RawIncidence
 
 open Boltzmann.Combinatorics MoleculeData.GeneralCutComponents
 
-private theorem forest_of_embeddings
+/-- A literal vertex and edge injection preserving endpoints reflects a forest. -/
+theorem p1218_forest_of_embeddings
     {V E W F : Type*} [Fintype V] [Fintype E] [Fintype W] [Fintype F]
     (source : FiniteUndirectedMultigraph V E) (target : FiniteUndirectedMultigraph W F)
     (vertices : V ↪ W) (edges : E ↪ F)
@@ -94,7 +95,7 @@ theorem p1218_stageFour_free_forest
   have sourceForest : (M.inducedBondMultigraph hbond S).IsForest := by
     apply (M.inducedBondMultigraph hbond S).circuitRank_eq_zero_iff_isForest.mp
     exact (M.inducedBondMultigraph_circuitRank_eq_recollisionNumber hbond S).trans forest
-  have nativeForest := forest_of_embeddings
+  have nativeForest := p1218_forest_of_embeddings
     (free.incidence.inducedBondMultigraph native B) (M.inducedBondMultigraph hbond S)
     vertices edges endpoints sourceForest
   exact (free.incidence.inducedBondMultigraph_circuitRank_eq_recollisionNumber native B).symm.trans

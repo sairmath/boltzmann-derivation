@@ -39377,3 +39377,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_isolated_weak_atom
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_isolated_weak_pair
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_isolated_weak_count_le
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_forest_of_embeddings
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_isolated_bond_embedding
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_isolated_parent_iff
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_isolated_free_structure
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_isolated_goodUD_le
