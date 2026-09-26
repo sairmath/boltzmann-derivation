@@ -1,5 +1,29 @@
 # Node closure queue and reviewer handoff
 
+## C875: actual strong cleanup and SAME SELECT loss
+
+Actual Option1 lower cleanup now supplies a SAME-Run strong attachment
+alternative, with zero Four cost and exact survivor transport.
+Frozen30/31 supply original segment charge and actual connection
+loss/retention immediately after the SAME SELECT free cut.
+[Exact sources, original premises, consumers and evidence](ACTUAL_CLEANUP_SELECT_LOSS_C875.md).
+Chapter12 is ACTIVE, NOT CLOSED. Necessary Chapter13 remains on
+its critical path; Chapters14 and15 remain queued.
+C875 production completed: combined ROOT build 150.986s;
+four exact worker source strict checks reused after frozen source/environment/
+dependency validation. Eight promoted ROOT sources, SelectLossSource, umbrella
+and complete public-only audit (eleven current checks) strict exit0 in
+197.313s. ROOT strict-results SHA256 00c5020837eaa6c38dd6b96766c4688a31e1e90655e0edca324d965d42ae9845.
+Independent receipt QA passed. Frozen30 validates303rows/project302 and
+reuses300 entire29 project rows. Frozen31 validates309rows/project308 and
+reuses302 entire30 rows plus four restored29 properness rows preserved at
+its parent30; those four are not part of the narrower30 receipt.
+These worker receipts are not new ROOT wider-closure checks.
+Unchanged full verification and C875 commit/push remain pending in this record.
+C874 is COMPLETE and ACTUALLY PUSHED at 657640c9bd66ac7b4e0dc1852fc1fd05e226969f. All 305 existing
+dependencies remain unchanged. Only the exact twelve-source cohort
+enters integration; owner32/33 and all other drafts are excluded.
+
 ## C874: actual SELECT properness and same-execution full-upper bound
 
 Frozen28 derives exact boundary degree loss and all remaining lower
