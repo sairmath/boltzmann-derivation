@@ -182,7 +182,8 @@ private theorem isolated_whole_component_iff
   · intro connected
     exact toy_sameBondComponent_mono (Finset.subset_univ B) (result.mpr connected)
 
-private noncomputable def isolated_component_original
+/-- Literal original identity of each actual isolated whole component. -/
+noncomputable def p1218_stageFour_isolated_component_original
     (data : MoleculeData) (wf : data.WellFormed)
     (hbond : data.incidence.BondOrientationWellFormed)
     (A : Finset data.incidence.Atom)
@@ -208,13 +209,13 @@ private noncomputable def isolated_component_original
 
 /-- A full native free component has its literal original full component,
 and that original component is not wholly contained in the removed set. -/
-private theorem isolated_full_component_original
+theorem p1218_stageFour_isolated_full_component_original
     (data : MoleculeData) (wf : data.WellFormed)
     (hbond : data.incidence.BondOrientationWellFormed)
     (A : Finset data.incidence.Atom)
     (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = ∅) :
     let free := generalCutOutputData data wf Aᶜ true
-    let components := isolated_component_original data wf hbond A boundary
+    let components := p1218_stageFour_isolated_component_original data wf hbond A boundary
     ∀ c : free.incidence.BondComponent Finset.univ,
       (∀ a ∈ free.incidence.toyBondComponentAtoms Finset.univ c, free.incidence.degreeIn Finset.univ a = 4) →
       (∀ a ∈ data.incidence.toyBondComponentAtoms Finset.univ (components c),
@@ -278,11 +279,11 @@ private theorem isolated_full_components_card_le
       ¬ data.incidence.toyBondComponentAtoms Finset.univ c ⊆ A)).card := by
   classical
   intro free
-  let components := isolated_component_original data wf hbond A boundary
+  let components := p1218_stageFour_isolated_component_original data wf hbond A boundary
   apply Finset.card_le_card_of_injOn components
   · intro c member
     exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,
-      isolated_full_component_original data wf hbond A boundary c (Finset.mem_filter.mp member).2⟩
+      p1218_stageFour_isolated_full_component_original data wf hbond A boundary c (Finset.mem_filter.mp member).2⟩
   · intro c _ d _ equal
     exact components.injective equal
 
