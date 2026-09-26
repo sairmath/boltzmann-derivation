@@ -18,7 +18,8 @@ namespace Boltzmann.Molecule.RawIncidence
 open OvSegment OvSegment.GeneralCutRaw OvSegment.GeneralCutLinePath
 open MoleculeData.GeneralCutComponents
 
-private theorem actualOutput_decoder (data : MoleculeData)
+/-- Literal atom and port decoding laws of either constructed standalone output. -/
+theorem p1218_actual_output_literal_decoders (data : MoleculeData)
     (wf : data.WellFormed) (selection : Finset data.incidence.Atom) (side : Bool) :
     let M := data.incidence
     let N0 := OvSegment.GeneralCutLinePath.generalCutIncidence
@@ -194,8 +195,8 @@ theorem p1218_stageFour_second_free_port_correspondence
   let portsG := generalCutOutputPortEquiv F wfF T true
   obtain ⟨corr, owner, form, sameC, sameIntact, _, paired, samePair⟩ :=
     p1218_stageFour_fixed_state_port_correspondence data wf regular S
-  obtain ⟨kindF, _, _, _, _⟩ := actualOutput_decoder data wf Sᶜ false
-  obtain ⟨kindG, ownerG, formG, sideG, pairG⟩ := actualOutput_decoder F wfF T true
+  obtain ⟨kindF, _, _, _, _⟩ := p1218_actual_output_literal_decoders data wf Sᶜ false
+  obtain ⟨kindG, ownerG, formG, sideG, pairG⟩ := p1218_actual_output_literal_decoders F wfF T true
   have decodedInjective : Function.Injective (fun a : F.incidence.Atom =>
       (atomsF a).val) := fun _ _ equal => atomsF.injective (Subtype.ext equal)
   have pieceForm (p : F.incidence.Port) :
