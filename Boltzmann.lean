@@ -131,6 +131,7 @@ import Boltzmann.Estimates.ActualEmptyWeightedAmbientNormGain
 import Boltzmann.Estimates.ActualEmptyWeightedLogGain
 import Boltzmann.Estimates.ActualEndDyadicGaussian
 import Boltzmann.Estimates.ActualEndDyadicSupremum
+import Boltzmann.Estimates.ActualExceptionalLineSurvival
 import Boltzmann.Estimates.ActualFeedbackBlockComponent
 import Boltzmann.Estimates.ActualFeedbackCommonClockPrefactor
 import Boltzmann.Estimates.ActualFeedbackRawClockWitness
@@ -374,6 +375,7 @@ import Boltzmann.Estimates.ActualSingleFixedOWeightedNativeGain
 import Boltzmann.Estimates.ActualSingleFixedOWeightedPairNativeGain
 import Boltzmann.Estimates.ActualSingleLayerFeedbackForest
 import Boltzmann.Estimates.ActualSingleLayerFeedbackVelocity
+import Boltzmann.Estimates.ActualSingleRootPrefix
 import Boltzmann.Estimates.ActualSingletonOAngularImage
 import Boltzmann.Estimates.ActualSingletonOProjectedAngularImage
 import Boltzmann.Estimates.ActualSolutionCharacteristicL1
@@ -386,6 +388,7 @@ import Boltzmann.Estimates.ActualSplitDeletionEnergy
 import Boltzmann.Estimates.ActualSupportLogPowers
 import Boltzmann.Estimates.ActualTerminalClusterBudget
 import Boltzmann.Estimates.ActualTerminalSpatialBox
+import Boltzmann.Estimates.ActualThinLayerLineAlternatives
 import Boltzmann.Estimates.ActualThirtyThreeAComponentSharpGain
 import Boltzmann.Estimates.ActualTwoClockBoxGain
 import Boltzmann.Estimates.ActualTwoClockFamily
@@ -2653,6 +2656,7 @@ import Boltzmann.HardSphere.Section5CausalReplayAlexanderTransport
 import Boltzmann.HardSphere.Section5CausalReplayCertificateTransport
 import Boltzmann.HardSphere.Section5CausalReplayGoverning
 import Boltzmann.HardSphere.Section5CausalReplayGoverningNaturality
+import Boltzmann.HardSphere.Section5ComposedTrajectoryAEContext
 import Boltzmann.HardSphere.Section5ComposedTrajectoryAdmissibility
 import Boltzmann.HardSphere.Section5ComposedTrajectoryEventRegularity
 import Boltzmann.HardSphere.Section5ConstructedHistoryReplayView
@@ -2905,6 +2909,9 @@ import Boltzmann.Molecule.ActualCOnlyForestDeletion
 import Boltzmann.Molecule.ActualCSelectedParameterReadback
 import Boltzmann.Molecule.ActualCStepOriginalFlux
 import Boltzmann.Molecule.ActualClockOrientationReversal
+import Boltzmann.Molecule.ActualClosedPrefixConnection
+import Boltzmann.Molecule.ActualClosedPrefixCycle
+import Boltzmann.Molecule.ActualClosedPrefixDeletionGraph
 import Boltzmann.Molecule.ActualCollisionBranchPartialEquiv
 import Boltzmann.Molecule.ActualCollisionContactSelector
 import Boltzmann.Molecule.ActualCollisionForwardNullImage
@@ -3290,10 +3297,12 @@ import Boltzmann.Molecule.ActualPartitionProjectedClockVolume
 import Boltzmann.Molecule.ActualPartnerClockAngular
 import Boltzmann.Molecule.ActualPartnerEarlierState
 import Boltzmann.Molecule.ActualPrefixAngularMeasure
+import Boltzmann.Molecule.ActualPrefixBondGraph
 import Boltzmann.Molecule.ActualPrefixClockMarginal
 import Boltzmann.Molecule.ActualPrefixClusterRank
 import Boltzmann.Molecule.ActualPrefixFreshness
 import Boltzmann.Molecule.ActualPrefixJointDensity
+import Boltzmann.Molecule.ActualPrefixLineGraph
 import Boltzmann.Molecule.ActualPrefixPolarAppend
 import Boltzmann.Molecule.ActualPrefixPolarCoordinate
 import Boltzmann.Molecule.ActualProjectedClockBound
@@ -3357,6 +3366,7 @@ import Boltzmann.Molecule.ActualSingleFixedComponentJointKernel
 import Boltzmann.Molecule.ActualSingleFixedComponentPresentation
 import Boltzmann.Molecule.ActualSingleFixedNativeChart
 import Boltzmann.Molecule.ActualSingleFixedNativeReadback
+import Boltzmann.Molecule.ActualSingleRootDeletion
 import Boltzmann.Molecule.ActualSingletonClockReadback
 import Boltzmann.Molecule.ActualSingletonComplementEmpty
 import Boltzmann.Molecule.ActualSingletonProjectedClock
@@ -3711,12 +3721,16 @@ import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDeletion
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutDown
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutInitial
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeLiveSees
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeOriginalRun
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeOriginalRunRebase
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeOtherPartsIsolation
 import Boltzmann.Molecule.Cutting.Prop1218StageThreePairShape
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectBoundary
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCarrier
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCharge
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCleanupSource
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectDegree
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectFamilyRun
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectHighest
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectInitial
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectLoss

@@ -1,5 +1,60 @@
 # Paper-to-Lean crosswalk
 
+## C884: actual single-root prefix exceptions and original SELECT run
+
+C884 final full FIRST18381 failed with actual1/36.282s at stage4:
+the survival estimate's module path was below its Estimates import.
+No theorem body failed and no checkpoint was published. The exact88-line
+source is moved to Estimates; only its consumer import and generated import
+are adjusted. Source theorem names and both registries remain unchanged.
+The original successful production and failed full receipts are preserved.
+Repaired production session52654 completed and was reaped with actual0:
+build58.213s and all four current strict checks103.156s on repaired tree
+bb47db1423aacdef9414daf73a083ac41645691f. Two affected sources were checked;
+seven exact ROOT and five exact worker source successes were reused.
+Current audit remains38625 ordered declarations,215 axiom-free, std3 only.
+ROOT repaired production QA54347f7d and independent receipt QAefb03cde
+FULLREAD PASS. These supersede the original production status below without
+erasing its successful receipts or the failed first full. Only these six
+evidence documents change; unchanged repaired final full and publication
+remain pending. No chapter or Theorem1 closure is claimed.
+
+The actual one-O-deletion two-component count now feeds a SAME-trace
+induction and original regular/error-source exception consumer. Original
+Section10 alternatives prove the source single set empty internally;
+the target exceptions retain ORIGINAL line identities. The refining
+application uses the ORIGINAL integer single-layer recollision budget.
+The actual single-layer P12.9(7) consumer also retains every prior thin
+assignment conclusion on the SAME constructed molecule/trace/index.
+[Actual declarations, original hypotheses, consumers and residuals](ACTUAL_PREFIX_SINGLE_ROOT_C884.md).
+
+Frozen Explanation46--49 construct and rebase original-Q part runs, then
+one whole SELECT-family original run with its OWN sum of native Four counts.
+The sharp quantitative Four/seed bound and later cleanup remain internal.
+Frontend12 proves original-volume AE all-molecule composed admissibility
+and genuine-context Nonempty, not an everywhere builder or arbitrary
+AE transport through a singular measure. P3.25 realization remains internal.
+
+P12.9: LOCAL_PROOF_AND_ACTUAL_SINGLE_LAYER_APPLICATION; whole original
+multilayer budget and thin lexicographic-domain assembly remain.
+P12.18: LOCAL_ORIGINAL_SELECT_RUN_PROVED; sharp gain and full endpoint remain.
+Chapter12 ACTIVE, not closed; necessary13 serves12, then whole13/14/15
+sequentially. No Chapter12/13/P3.25/Theorem1 closure is claimed.
+
+C883 COMPLETE and ACTUALLY PUSHED e55b01233abdc52e8b33c184cd5c3cc48ab8c8cd,
+unchanged full actual0/187.271s. Historical pending prose below is superseded.
+C884 combined production session33883 completed and was reaped with actual0:
+build171.006s and all six current strict checks151.398s, on production tree
+da4df1d164262360a3f09c5a2998fdfc01d4146f. All source pins stayed unchanged.
+Five exact ROOT and five exact worker source checks were reused separately;
+all nine ROOT draft successes and earlier failed receipts remain recorded.
+Current public audit covers38625 ordered declarations,215 axiom-free, only
+Classical.choice/Quot.sound/propext otherwise. ROOT completed receipt QA and
+independent receipt QA8f076fa7 FULLREAD PASS. These are verification facts,
+not Chapter12 closure. Only this six-document evidence update follows;
+unchanged final full verification and verified publication remain pending.
+
+
 ## C883: actual zero-layer count and original crossing roots
 
 The SAME original full regular-F thin assignment now has its zero-thin
