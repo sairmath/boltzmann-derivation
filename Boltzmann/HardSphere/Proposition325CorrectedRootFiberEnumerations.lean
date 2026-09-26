@@ -12,9 +12,11 @@ certified T-error use their corrected carriers.  The two F-error fields
 instead enumerate explicitly bounded subcarriers: top-layer retained caps
 and truncation per-cluster caps are additional predicate conjuncts.
 The record is inhabited without further numerical hypotheses because its
-fields already use those restricted carriers.  It is not an inhabitant of
-the legacy full-family record, and no equality or surjectivity bridge from
-the bounded error subcarriers to the full error carriers is supplied.
+fields already use those restricted carriers. It is not an inhabitant of
+the legacy full-family record. `Proposition325TruncationCarrierCoverage`
+separately proves that the truncation caps follow from the full corrected
+predicate, with equality of the literal fixed-root fibers. The F-error
+carrier's additional top-layer caps remain a separate coverage obligation.
 
 Two deliberate differences from the legacy record.
 
@@ -29,7 +31,8 @@ Two deliberate differences from the legacy record.
 
 This is the class-enumeration half of Proposition 3.25 only.  It constructs no
 integral realization, proves no equation (3.16)-(3.20), no `L1` finiteness, no
-Proposition 3.25 formula or existence statement, and no estimate or rate.  Remaining dependencies include the full-error-carrier coverage and physical
+Proposition 3.25 formula or existence statement, and no estimate or rate.
+Remaining dependencies include the F-error-carrier coverage and physical
 source identifications as well as `MoleculeClassIntegralRealization` and the
 Section 4--5 integral/formula proofs.  None is discharged by this record.
 -/

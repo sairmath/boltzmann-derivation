@@ -18,12 +18,12 @@ the proof below consumes the explicit per-cluster conjunct
 root ends outside the connected atom-bearing part; thus a complete
 line-based layer must not simply be identified with one C-skeleton cluster.
 The correspondence between complete-layer and per-cluster caps, including
-those empty root ends, is not derived here.
+those empty root ends, is proved separately in
+`Proposition325TruncationCarrierCoverage`.
 `ExactIsFTruncationErrorRepresentativeBounded` is the existing corrected
-predicate conjoined with those caps.  It refines that predicate but is not
-proved equal to it.  Consumers of the full predicate apply to this
-subcarrier; its enumeration does not cover the full predicate without a
-separate coverage theorem.
+predicate conjoined with those caps. The separate coverage theorem proves
+equality with the full predicate and its literal fixed-root fibers, so this
+enumeration covers that full corrected family after the proved transport.
 
 For this bounded subcarrier all five raw carriers are bounded.  Below the top layer the
 regular clauses (1a)-(1c) give the regular bounds.  At the top layer the

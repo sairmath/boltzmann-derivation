@@ -2283,6 +2283,7 @@ import Boltzmann.HardSphere.ProfilePostCollisionExtension
 import Boltzmann.HardSphere.ProjectedComponentStrictTimedWord
 import Boltzmann.HardSphere.Proposition325CorrectedRootFiberEnumerations
 import Boltzmann.HardSphere.Proposition325CorrectedRootFiberFormula
+import Boltzmann.HardSphere.Proposition325TruncationCarrierCoverage
 import Boltzmann.HardSphere.Proposition45
 import Boltzmann.HardSphere.Proposition45AlexanderAERegularityInput
 import Boltzmann.HardSphere.Proposition45AppendixAInputs
@@ -2669,6 +2670,10 @@ import Boltzmann.HardSphere.Section5ActualReductionReplayAgreement
 import Boltzmann.HardSphere.Section5ActualReductionReplayView
 import Boltzmann.HardSphere.Section5ActualTrajectoryRestart
 import Boltzmann.HardSphere.Section5AlexanderLabeledSupportOperator
+import Boltzmann.HardSphere.Section5AlexanderReplayLiteralIntegral
+import Boltzmann.HardSphere.Section5AlexanderReplayReductionSupport
+import Boltzmann.HardSphere.Section5AssembledReplayIdentification
+import Boltzmann.HardSphere.Section5CausalAEComponentComparison
 import Boltzmann.HardSphere.Section5CausalPairSubsystemNoCross
 import Boltzmann.HardSphere.Section5CausalReductionCollisionLaw
 import Boltzmann.HardSphere.Section5CausalReplayAETransport
@@ -3741,8 +3746,11 @@ import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedPorts
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedUp
+import Boltzmann.Molecule.Cutting.Prop1218StageFourIntactVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourLowerBoundaryUp
+import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
+import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondOutputEdges
 import Boltzmann.Molecule.Cutting.Prop1218StageOne
 import Boltzmann.Molecule.Cutting.Prop1218StageOneCharge
 import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
@@ -3828,6 +3836,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageTwoLinearBudget
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoLinearSource
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoLiveOrder
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoLiveParents
+import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerComplete
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerComponentFinish
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullCost
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoLowerFullFinish
