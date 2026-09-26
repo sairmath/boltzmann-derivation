@@ -2721,6 +2721,7 @@ import Boltzmann.HardSphere.Section5Equation591NativeInputFactors
 import Boltzmann.HardSphere.Section5Equation591NativeUnsignedQ
 import Boltzmann.HardSphere.Section5ErrorSpliceLiteralForest
 import Boltzmann.HardSphere.Section5ErrorSpliceTopClusters
+import Boltzmann.HardSphere.Section5FullBoundedIteratedSupport
 import Boltzmann.HardSphere.Section5FullBoundedMarkedClassSum
 import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
 import Boltzmann.HardSphere.Section5PhysicalAllowedMultiplierReconstruction
@@ -2733,6 +2734,7 @@ import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimePair
 import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
 import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
 import Boltzmann.HardSphere.Section5PrescribedReplaySubmolecule
+import Boltzmann.HardSphere.Section5SourcePieceSupportedTransport
 import Boltzmann.HardSphere.Section5StructuralPieceAllOParent
 import Boltzmann.HardSphere.Section5StructuralPieceAllOReplay
 import Boltzmann.HardSphere.Section5StructuralPieceAllOReplayAE
@@ -3775,6 +3777,7 @@ import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
 import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
+import Boltzmann.Molecule.Cutting.Prop1218MainudSets
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneCleanupLoss
@@ -3786,6 +3789,7 @@ import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneOriginalRun
 import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
 import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveX0Cleanup
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedBounded
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedIteration
