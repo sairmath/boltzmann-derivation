@@ -3,20 +3,28 @@ import Boltzmann.HardSphere.Equation510ArbitraryReconstructionCanonicalIso
 import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalDockingWitnessAtNaturality
 import Boltzmann.Molecule.ODeletionGlobalConfluence
 import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
+import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimeDynamics
+import Boltzmann.HardSphere.ExactPenroseEquation510BoundaryChoiceIndependence
+import Boltzmann.HardSphere.SameLabelPairInteractionExistence
 
 /-!
-# Actual retained AL-prime factors do not depend on reconstruction choices
+# Actual retained AL-prime factors and operators do not depend on boundary choices
 
 For one actual physical split, the original oriented AL-prime source edges
-determine the retained deleted endpoints and their cluster owners. Complete
+identify the retained deleted endpoints and their cluster owners. Complete
 all-O confluence compares the independently stored reconstruction targets.
 The resulting full data isomorphisms preserve physical labels and the actual
-raw interaction edges. Same-label dynamics and reduction-witness independence
-then compare the original conditional factors, including their neutral values
-off cluster support, and hence their literal equation-(5.29) product.
+raw interaction edges. The two original consumers compare the conditional
+factors and their finite product with both supplied global context builders.
 
-Both original event-conditional context builders remain inputs. This does not
-construct composed admissibility, compare different splits or prove (5.15).
+The three raw consumers instead transport genuine interaction-context
+existence through those same-label isomorphisms. They compare the actual
+factor and complete product at every full configuration without a global
+builder. Equality of the certified equation-(5.10) indicator, exact ambient
+chart and complete complement-preserving lift then compares the full raw
+equation-(5.29) operator with the same associated transport. The proof uses
+pointwise equality of the entire input function and does not invoke AE
+context existence, compare different splits or prove equation (5.15).
 -/
 
 set_option autoImplicit false
@@ -295,6 +303,197 @@ theorem retainedEquation529Boundary_allowedPrimeNoninteractionMultiplier_eq
   intro index _
   exact split.retainedEquation529Boundary_allowedPrimeNoninteractionFactor_eq
     regular small boundary₁ boundary₂ rule truncated associated context₁ context₂ index z0
+
+end Definition510Equation525526PhysicalSplitBoundary
+
+end
+
+end Boltzmann.HardSphere
+
+namespace Boltzmann.HardSphere
+
+open Boltzmann.Molecule Boltzmann.Combinatorics
+open scoped BigOperators NNReal
+
+noncomputable section
+
+private theorem rawBoundaryChoice_ambient_eq
+    {N ell : ℕ} {M : Definition57OneLayerMolecule ell}
+    (first second : Definition57ExactAmbientRealization N M) :
+    first = second := by
+  have particleSet_eq : first.particleSet = second.particleSet := by
+    ext label
+    constructor
+    · intro hfirst
+      obtain ⟨line, hline⟩ := first.lineLabelEquiv.surjective ⟨label, hfirst⟩
+      have label_eq : (second.lineLabelEquiv line).1 = label := by
+        apply Subtype.ext
+        calc
+          (second.lineLabelEquiv line).1.1 = M.molecule.labels line :=
+            second.label_eq line
+          _ = (first.lineLabelEquiv line).1.1 := (first.label_eq line).symm
+          _ = label.1 := congrArg (fun value => value.1.1) hline
+      rw [← label_eq]
+      exact (second.lineLabelEquiv line).2
+    · intro hsecond
+      obtain ⟨line, hline⟩ := second.lineLabelEquiv.surjective ⟨label, hsecond⟩
+      have label_eq : (first.lineLabelEquiv line).1 = label := by
+        apply Subtype.ext
+        calc
+          (first.lineLabelEquiv line).1.1 = M.molecule.labels line :=
+            first.label_eq line
+          _ = (second.lineLabelEquiv line).1.1 := (second.label_eq line).symm
+          _ = label.1 := congrArg (fun value => value.1.1) hline
+      rw [← label_eq]
+      exact (first.lineLabelEquiv line).2
+  cases first with
+  | mk firstParticleSet firstEquiv firstLabelEq =>
+    cases second with
+    | mk secondParticleSet secondEquiv secondLabelEq =>
+      dsimp only at particleSet_eq
+      subst secondParticleSet
+      have equiv_eq : firstEquiv = secondEquiv := by
+        apply Equiv.ext
+        intro line
+        apply Subtype.ext
+        apply Subtype.ext
+        exact (firstLabelEq line).trans (secondLabelEq line).symm
+      subst secondEquiv
+      rfl
+
+namespace Definition510Equation525526PhysicalSplitBoundary
+
+variable {N ell s d : ℕ} {parameters : Definition57Parameters}
+  {s_le_N : s ≤ N} {epsilon : ℝ} {tau : PositiveLayerWidth}
+  (split : Definition510Equation525526PhysicalSplitBoundary
+    N ell s parameters s_le_N)
+  (regular : Definition57PhysicalExactIsFRepresentative parameters ell s
+    split.realization.retainedWithExternalRoots)
+  (small : (definition510RootedTruncatedPenroseData
+    (definition510Equation525PhysicalUnderlyingBase split.source.1) s_le_N).AllRootComponentsSmall
+      parameters.Lambda split.source.2.1.1)
+  (boundary₁ boundary₂ : Definition57ExactEquation510CarrierBoundary N ell
+    (definition510Equation526PhysicalRegularSplitRetainedOneLayerMolecule
+      split regular))
+  {rule : Definition51ModifiedEvolutionRule d N epsilon}
+  (truncated : Definition53TruncatedPartialDynamicsRealization
+    d N epsilon tau.1 parameters.Lambda parameters.Gamma rule)
+
+/-- The actual raw AL-prime factor is independent of both supplied carrier
+boundaries, without any everywhere-defined interaction-context choice. -/
+theorem retainedAllowedPrimeNoninteractionFactorOfDynamics_boundary_eq
+    (index : Definition510AllowedPrimeIndex
+      (definition510Equation525PhysicalUnderlyingBase split.source.1) s_le_N
+      parameters.Lambda split.two_le_Lambda split.source.2.1)
+    (z0 : Definition51FullConfiguration d N) :
+    split.retainedAllowedPrimeNoninteractionFactorOfDynamics
+        regular small boundary₁ truncated index z0 =
+      split.retainedAllowedPrimeNoninteractionFactorOfDynamics
+        regular small boundary₂ truncated index z0 := by
+  classical
+  let pair₁ := split.retainedAllowedPrimePair regular small boundary₁.clusters index
+  let pair₂ := split.retainedAllowedPrimePair regular small boundary₂.clusters index
+  obtain ⟨iso₁, labels₁, edge₁⟩ := retainedFactor_reconstruction_iso
+    (boundary₁.clusters.realizes pair₁.first.1)
+    (boundary₂.clusters.realizes pair₂.first.1) pair₁.firstEdge pair₂.firstEdge (by
+      rw [pair₁.firstEdge_eq, pair₂.firstEdge_eq]
+      apply split.retainedSourceDeletedEdgeEmbedding.injective
+      exact (split.retainedAllowedPrimePair_first_source regular small boundary₁.clusters index).trans
+        (split.retainedAllowedPrimePair_first_source regular small boundary₂.clusters index).symm)
+  obtain ⟨iso₂, labels₂, edge₂⟩ := retainedFactor_reconstruction_iso
+    (boundary₁.clusters.realizes pair₁.second.1)
+    (boundary₂.clusters.realizes pair₂.second.1) pair₁.secondEdge pair₂.secondEdge (by
+      rw [pair₁.secondEdge_eq, pair₂.secondEdge_eq]
+      apply split.retainedSourceDeletedEdgeEmbedding.injective
+      exact (split.retainedAllowedPrimePair_second_source regular small boundary₁.clusters index).trans
+        (split.retainedAllowedPrimePair_second_source regular small boundary₂.clusters index).symm)
+  have set₁ := section5ParticleSet_eq_of_labelMap iso₁ labels₁
+  have set₂ := section5ParticleSet_eq_of_labelMap iso₂ labels₂
+  have events := definition53_exists_edgeInteraction_isoMap_iff_sameLabels
+    (truncated := truncated) iso₁ set₁ labels₁ iso₂ set₂ labels₂ z0
+    pair₁.firstEdge pair₁.secondEdge
+  rw [edge₁, edge₂] at events
+  change
+    1 - penroseEventIndicator
+      (∃ context : Definition57FixedInteractionContext truncated
+        (boundary₁.clusters.molecule pair₁.first.1)
+        (boundary₁.clusters.molecule pair₁.second.1) z0,
+        Definition53EdgeInteraction context.toDefinition53InteractionContext
+          pair₁.firstEdge pair₁.secondEdge) =
+    1 - penroseEventIndicator
+      (∃ context : Definition57FixedInteractionContext truncated
+        (boundary₂.clusters.molecule pair₂.first.1)
+        (boundary₂.clusters.molecule pair₂.second.1) z0,
+        Definition53EdgeInteraction context.toDefinition53InteractionContext
+          pair₂.firstEdge pair₂.secondEdge)
+  rw [propext events]
+
+/-- The complete original raw AL-prime product is independent of carrier
+boundary choices at every full initial configuration. -/
+theorem retainedAllowedPrimeNoninteractionMultiplierOfDynamics_boundary_eq
+    (z0 : Definition51FullConfiguration d N) :
+    split.retainedAllowedPrimeNoninteractionMultiplierOfDynamics
+        regular small boundary₁ truncated z0 =
+      split.retainedAllowedPrimeNoninteractionMultiplierOfDynamics
+        regular small boundary₂ truncated z0 := by
+  classical
+  unfold retainedAllowedPrimeNoninteractionMultiplierOfDynamics
+  apply Finset.prod_congr rfl
+  intro index _
+  exact split.retainedAllowedPrimeNoninteractionFactorOfDynamics_boundary_eq
+    regular small boundary₁ boundary₂ truncated index z0
+
+/-- With the same associated transport, the full raw equation-(5.29)
+operator is independent of supplied carrier-boundary choices pointwise. -/
+theorem retainedEquation529OperatorOfDynamics_boundary_eq
+    (associated : Definition57AssociatedTransportRealization d ell
+      (definition510Equation526PhysicalRegularSplitRetainedOneLayerMolecule
+        split regular) epsilon tau)
+    (f : Definition57Function (Definition51FullConfiguration d N))
+    (z0 : Definition51FullConfiguration d N) :
+    split.retainedEquation529OperatorOfDynamics
+        regular small boundary₁ truncated associated f z0 =
+      split.retainedEquation529OperatorOfDynamics
+        regular small boundary₂ truncated associated f z0 := by
+  let M := definition510Equation526PhysicalRegularSplitRetainedOneLayerMolecule
+    split regular
+  let transport : Definition57ExactAmbientRealization N M →
+      Definition57LinearOperator (Definition51FullConfiguration d N) :=
+    fun ambient =>
+      let chart := finiteLabelConfigurationEquiv
+        (ambient.lineLabelEquiv.symm.trans Identity.equivFin)
+      Definition510Equation529RetainedBoundary.liftPartialLinearOperator
+        ambient.particleSet
+        (definition57ConjugateLinearOperator chart.symm
+          associated.transportOperator)
+  have transports : transport boundary₁.ambient = transport boundary₂.ambient :=
+    congrArg transport (rawBoundaryChoice_ambient_eq boundary₁.ambient boundary₂.ambient)
+  have inputs :
+      (fun z => definition57ExactTruncatedMoleculeIndicator truncated M boundary₁ z *
+        (split.retainedAllowedPrimeNoninteractionMultiplierOfDynamics
+          regular small boundary₁ truncated z * f z)) =
+      (fun z => definition57ExactTruncatedMoleculeIndicator truncated M boundary₂ z *
+        (split.retainedAllowedPrimeNoninteractionMultiplierOfDynamics
+          regular small boundary₂ truncated z * f z)) := by
+    funext z
+    rw [definition57ExactTruncatedMoleculeIndicator_boundary_eq
+      truncated M boundary₁ boundary₂ z,
+      split.retainedAllowedPrimeNoninteractionMultiplierOfDynamics_boundary_eq
+        regular small boundary₁ boundary₂ truncated z]
+  change (-1 : ℝ) ^ split.source.2.1.1.card *
+      transport boundary₁.ambient
+        (fun z => definition57ExactTruncatedMoleculeIndicator truncated M boundary₁ z *
+          (split.retainedAllowedPrimeNoninteractionMultiplierOfDynamics
+            regular small boundary₁ truncated z * f z)) z0 =
+    (-1 : ℝ) ^ split.source.2.1.1.card *
+      transport boundary₂.ambient
+        (fun z => definition57ExactTruncatedMoleculeIndicator truncated M boundary₂ z *
+          (split.retainedAllowedPrimeNoninteractionMultiplierOfDynamics
+            regular small boundary₂ truncated z * f z)) z0
+  rw [transports]
+  exact congrArg
+    (fun input => (-1 : ℝ) ^ split.source.2.1.1.card *
+      transport boundary₂.ambient input z0) inputs
 
 end Definition510Equation525526PhysicalSplitBoundary
 

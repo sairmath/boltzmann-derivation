@@ -1,5 +1,58 @@
 # Node closure queue and reviewer handoff
 
+## C886: SAME final component caps and actual source consumers
+
+C885 is COMPLETE and ACTUALLY PUSHED at
+ed1d96ba57516e47c9bde7794d43b32c5470ce28; final unchanged full actual0/134.746s.
+Do not repeat completed gates. This cohort targets the P12.9 construction
+needed on the Chapter12 critical path; necessary Chapter13 feeds12.
+
+The actual full regular-F source now constructs ONE finite nonrepeating
+completed original-layer refinement. The SAME final target has every
+requested actual temporal-cut component rank bounded by the original Gamma,
+retaining original integer list-sum rho budget, physical labels and fullness.
+Individual cluster ranks and off-layer complete-component ranks are proved
+before transporting caps. The literal completed block supplies its OWN
+terminal separation; later off-layer blocks preserve its cap. Intermediate
+caps/forests and final caps are derived, not supplied by the actual consumer.
+Empty lines/components and replacement bonds remain in the actual carriers.
+
+Label: P12.9 ACTUAL_FINAL_REQUESTED_COMPONENT_CAPS_PROVED, not full P12.9.
+The next consumer is Definition12.8 thin-index construction on these SAME
+final cuts. Global selected-fiber transport, original positive/zero counts,
+mixed-prefix root accounting and error top-layer scope remain separate.
+Original fullness is explicit; the proof does not infer it from regular-F.
+
+Frozen Explanation53 supplies original Tally from a completed legal branch
+with actual final elementary outputs; it does not construct that entire run.
+Explanation54 constructs the actual zero-boundary Stage4(i) UP branch,
+deriving its owned-port correspondence and local no-top, with SAME trace,
+ordered elementary outputs and exact fixed complement. Later Stage4
+directions/iteration/retention and P12.18 remain internal obligations.
+Frontend14 removes raw allowed-prime context choice in its actual factor,
+multiplier and equation-(5.29) operator by pointwise whole-input equality.
+Actual dynamics realization, pair factorization and P3.25 remain internal.
+
+[Exact declarations, original hypotheses, consumers and remaining premises](ACTUAL_FINAL_COMPONENT_CAPS_C886.md).
+
+C886 production95396 completed and was reaped with actual0: build120.529s
+and all five current strict checks127.040s on tree8041a90fa34226a99c88222038b464c36e91aa5e.
+The three translated sources passed14.784s/15.309s/15.212s; umbrella20.258s,
+audit58.571s. Commands use trust0/warnings-as-errors/autoImplicitfalse and
+the pinned Lean4.32.1. Ordered38664audit:215 axiom-free, otherwise std3 only.
+Three exact ROOT and three exact frozen owner source successes are reused
+SEPARATELY; none is counted as one of these five current checks.
+
+Completion4db11e5a7075a9e399656bf60bae756de4b76b1b42f5e0f88a14e0b26b3bf242;
+resultsf6c18091c354a1e4f49ed763589700bc9f9ee7f751dfa3a533d0a4aaabb6d073;
+strict-results93204aec0388d12ecd9a7310431ecdb2623f752db7d0cd920ff510e7592709d0.
+ROOT completed QA26f5a3c6 and independent receipt QA1beb8116 were FULLREAD PASS.
+Only these six evidence documents change; all source/freeze pins remain.
+At this evidence-freeze point, unchanged final full, final QA and ordinary
+verified publication are still pending. No chapter/Theorem1 closure claim.
+Only agreed Alexander/BFK certificates are external. Chapter12 ACTIVE;
+whole13/14/15 sequential; no Chapter12/P3.25/Theorem1 closure label.
+
 ## C885: actual finite original-layer budget and 2R consumer
 
 C884 COMPLETE and ACTUALLY PUSHED a9edc456d957c89cf45e813435be739817bb3b61;

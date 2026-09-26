@@ -99,6 +99,7 @@ import Boltzmann.Estimates.ActualClockWordSectorGain
 import Boltzmann.Estimates.ActualClockWordSourceGain
 import Boltzmann.Estimates.ActualClusterEnergyFrontier
 import Boltzmann.Estimates.ActualClusterFeedbackEnergySum
+import Boltzmann.Estimates.ActualCompletedLayerCaps
 import Boltzmann.Estimates.ActualComponentClusterRank
 import Boltzmann.Estimates.ActualCompositeFiberParameterNormGain
 import Boltzmann.Estimates.ActualCompositeSharpAmbientNormGain
@@ -217,6 +218,7 @@ import Boltzmann.Estimates.ActualFullWeightedPositionPairLogGain
 import Boltzmann.Estimates.ActualGammaMultilayerGaussianClock
 import Boltzmann.Estimates.ActualGaussianAngularDomain
 import Boltzmann.Estimates.ActualGaussianVelocityScaling
+import Boltzmann.Estimates.ActualGivenTerminalBlockCap
 import Boltzmann.Estimates.ActualIncidentEndGaussian
 import Boltzmann.Estimates.ActualIncomingPositionPairBound
 import Boltzmann.Estimates.ActualIncomingVelocityLogGain
@@ -270,6 +272,7 @@ import Boltzmann.Estimates.ActualOCrossPositionPairBound
 import Boltzmann.Estimates.ActualOCrossPositionPairLogGain
 import Boltzmann.Estimates.ActualOOutputPositionLogGain
 import Boltzmann.Estimates.ActualOOutputPositionTubeBound
+import Boltzmann.Estimates.ActualOffLayerPrefixCap
 import Boltzmann.Estimates.ActualOneFixedOriginalSupportLogBound
 import Boltzmann.Estimates.ActualOneFixedTimeLogGain
 import Boltzmann.Estimates.ActualOneFixedTopBottomPositionPairBound
@@ -3248,6 +3251,8 @@ import Boltzmann.Molecule.ActualODeletionZeroExpansion
 import Boltzmann.Molecule.ActualOKeptClockCapTrace
 import Boltzmann.Molecule.ActualOProfilePolarPairing
 import Boltzmann.Molecule.ActualOffLayerAuxiliary
+import Boltzmann.Molecule.ActualOffLayerClusterRank
+import Boltzmann.Molecule.ActualOffLayerComponentRank
 import Boltzmann.Molecule.ActualOffLayerRecollision
 import Boltzmann.Molecule.ActualOneAtomFixedTopSharpProfilePairing
 import Boltzmann.Molecule.ActualOneAtomMixedFixedNormalization
@@ -3307,6 +3312,7 @@ import Boltzmann.Molecule.ActualPartnerEarlierState
 import Boltzmann.Molecule.ActualPrefixAngularMeasure
 import Boltzmann.Molecule.ActualPrefixBondGraph
 import Boltzmann.Molecule.ActualPrefixClockMarginal
+import Boltzmann.Molecule.ActualPrefixClusterCap
 import Boltzmann.Molecule.ActualPrefixClusterRank
 import Boltzmann.Molecule.ActualPrefixFreshness
 import Boltzmann.Molecule.ActualPrefixJointDensity
@@ -3714,8 +3720,10 @@ import Boltzmann.Molecule.Cutting.Prop1217Proof
 import Boltzmann.Molecule.Cutting.Prop1218ActualLargeResidual
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
+import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
+import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageOne
 import Boltzmann.Molecule.Cutting.Prop1218StageOneCharge
 import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
