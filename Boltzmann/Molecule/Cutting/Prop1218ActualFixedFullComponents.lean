@@ -78,7 +78,9 @@ theorem p1218_actual_fixed_state_degree
         wf.parentAcyclic Aᶜ).degreeIn T (decode a)) state
   exact native.trans (rawState.symm.trans original)
 
-private theorem actual_output_parent_original_path
+/-- Every parent bond of either actual output decodes to a genuine nonempty
+original parent path, including newly joined bonds through skipped O-atoms. -/
+theorem p1218_actual_output_parent_original_path
     (data : MoleculeData) (wf : data.WellFormed)
     (A : Finset data.incidence.Atom) (side : Bool) :
     let output := generalCutOutputData data wf A side
@@ -111,9 +113,9 @@ private theorem actual_output_same_component_original
   induction same with
   | rel a b adjacent =>
       rcases adjacent with forward | backward
-      · exact path (actual_output_parent_original_path data wf A side a.val b.val forward)
+      · exact path (p1218_actual_output_parent_original_path data wf A side a.val b.val forward)
       · exact Relation.EqvGen.symm _ _
-          (path (actual_output_parent_original_path data wf A side b.val a.val backward))
+          (path (p1218_actual_output_parent_original_path data wf A side b.val a.val backward))
   | refl => exact Relation.EqvGen.refl _
   | symm _ _ _ ih => exact Relation.EqvGen.symm _ _ ih
   | trans _ _ _ _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
