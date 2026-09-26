@@ -3632,12 +3632,14 @@ import Boltzmann.Molecule.Cutting.PLExceptions
 import Boltzmann.Molecule.Cutting.PieceShape
 import Boltzmann.Molecule.Cutting.PostCutAdjacency
 import Boltzmann.Molecule.Cutting.Prop1213Bounds
+import Boltzmann.Molecule.Cutting.Prop1215ActualCleanupComponentCount
 import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpComponents
 import Boltzmann.Molecule.Cutting.Prop1215ActualOption1StrongCleanup
 import Boltzmann.Molecule.Cutting.Prop1215ActualOption1ZeroCleanup
 import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedFullUp
 import Boltzmann.Molecule.Cutting.Prop1215ActualYAttachment
 import Boltzmann.Molecule.Cutting.Prop1215CleanupCanonicalTransport
+import Boltzmann.Molecule.Cutting.Prop1215CleanupSeedTransport
 import Boltzmann.Molecule.Cutting.Prop1215Counting
 import Boltzmann.Molecule.Cutting.Prop1215CurrentOneAttachmentMark
 import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroCleanup
@@ -3645,6 +3647,7 @@ import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentIsolation
 import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentMark
 import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentTransport
 import Boltzmann.Molecule.Cutting.Prop1215Options
+import Boltzmann.Molecule.Cutting.Prop1215OriginalCountedLowerSeed
 import Boltzmann.Molecule.Cutting.Prop1215OriginalYSource
 import Boltzmann.Molecule.Cutting.Prop1215ThreeB
 import Boltzmann.Molecule.Cutting.Prop1215ThreeC
@@ -3667,6 +3670,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageOneSource
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectBoundary
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCarrier
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCharge
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCleanupSource
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectDegree
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectHighest
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectInitial
@@ -3678,6 +3682,12 @@ import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectProper
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSeparation
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectSource
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupLower
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupReplay
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupRetention
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupStep
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupStructure
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupTerminal
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeedSource
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeeds
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoAmbientSeedCount

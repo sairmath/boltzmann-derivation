@@ -1,5 +1,31 @@
 # CC handoff: Boltzmann formalization
 
+## C876: original G count and SAME SELECT cleanup
+
+The SAME actual lower cleanup now retains the original G count in both
+current and ambient lower component bounds, proved by separate injections.
+Frozen32--35 construct actual upper degree-two cleanup and apply it once
+after the SAME SELECT, retaining original good edges and count bounds.
+[Exact sources, original premises, consumers and evidence](ACTUAL_G_COUNT_SELECT_CLEANUP_C876.md).
+Chapter12 is ACTIVE, NOT CLOSED. Necessary Chapter13 remains on
+its critical path; Chapters14 and15 remain queued.
+C876 production completed: combined ROOT build 132.072s;
+seven exact worker source strict checks reused after frozen source/environment/
+dependency validation. Three promoted ROOT sources, SelectCleanupSource, umbrella
+and complete public-only audit (six current checks) strict exit0 in
+128.449s. ROOT strict-results SHA256 283e351530eba1db7ca600b92bfaadb49fbb49a1a7fd6b9c05e9332e9556c6da.
+Independent receipt QA passed. Frozen32 validates307rows/project306 and reuses304
+whole31 rows. Frozen33 validates205rows/project204 and reuses202 whole32 rows.
+Frozen34 validates310rows/project309 and reuses204 whole33 plus103 restored32
+rows preserved at parent33. Frozen35 validates315rows/project314 and reuses309
+whole34 plus four restored31 SELECT rows preserved at parent34. Narrower
+intermediate receipts do not contain those restored rows. These worker
+receipts are not new ROOT wider-closure checks. Unchanged full verification
+and C876 commit/push remain pending in this record.
+C875 is COMPLETE and ACTUALLY PUSHED at d29674cbc5105645ee7cab7c114d5d067dc0a1e0. All 325 existing
+dependencies remain unchanged. Only the exact ten-source cohort
+enters integration; owner36 and all other drafts are excluded.
+
 ## C875: actual strong cleanup and SAME SELECT loss
 
 Actual Option1 lower cleanup now supplies a SAME-Run strong attachment
