@@ -3778,6 +3778,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedIteration
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedPotential
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedStep
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
+import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourBoundaryPaths
 import Boltzmann.Molecule.Cutting.Prop1218StageFourComplementComponents
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown

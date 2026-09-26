@@ -17,7 +17,7 @@ namespace Boltzmann.Molecule.RawIncidence
 
 variable {M : RawIncidence}
 
-private theorem isolated_upper_segmentIntact
+theorem p1218_stageFour_isolated_segmentIntact
     (hpath : M.LinePathWellFormed) (S A : Finset M.Atom) (inside : A ⊆ S)
     (isolated : ∀ a ∈ A, ∀ b ∈ S \ A, ¬ M.PostCutBondAdjacent S a b)
     {e : M.Edge} {a : M.Atom} (intact : M.SegmentIntact S e)
@@ -53,7 +53,7 @@ private theorem isolated_upper_segmentIntact
     intact (x := ⟨a, inside member⟩) (y := ⟨b, intact hb⟩) onSegment hb
   exact (preserves _ _ path).mp member
 
-private theorem isolated_upper_noTop_equiv
+theorem p1218_stageFour_isolated_noTop_equiv
     (hpath : M.LinePathWellFormed) {W : M.proposition1217UD}
     (ambientNoTop : M.NoCTopFixedEndIn W.state W.upper)
     {A : Finset M.Atom} (inside : A ⊆ W.upper)
@@ -70,7 +70,7 @@ private theorem isolated_upper_noTop_equiv
     constructor
     · exact fun h => h.mono subset
     · intro h
-      exact isolated_upper_segmentIntact hpath W.state A subset isolated h hp
+      exact p1218_stageFour_isolated_segmentIntact hpath W.state A subset isolated h hp
         (M.portAtom_mem_segmentAtoms p)
   have forms : ∀ p : M.Port, M.portAtom p ∈ A →
       M.portForm A p = M.portForm W.state p := by
@@ -256,7 +256,7 @@ theorem p1218_stageFour_isolated_upper_up_branch
       List.Forall₂ CutComponent.Equiv outputs (M.upRunPieces steps) ∧
       (∀ C ∈ outputs, C.IsElementary) := by
   classical
-  obtain ⟨noTop, equiv⟩ := isolated_upper_noTop_equiv hpath ambientNoTop inside isolated
+  obtain ⟨noTop, equiv⟩ := p1218_stageFour_isolated_noTop_equiv hpath ambientNoTop inside isolated
   let st : UpState M := ⟨A, ∅, ∅⟩
   have inv : M.UpInvariant st :=
     ⟨Finset.empty_subset _, Or.inl ⟨rfl, rfl⟩,

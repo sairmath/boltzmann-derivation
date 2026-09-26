@@ -18,18 +18,14 @@ namespace Boltzmann.Molecule.RawIncidence
 
 open MoleculeData.GeneralCutComponents GeneralCutOutputRegular
 
-/-- The outgoing Stage 4 source produces a complete tally on the actual
-fixed output. It records precisely the nonempty cuts of the same native UP
-run and preserves its Four and Good counters, with no exceptional pieces. -/
-theorem p1218_stageFour_actual_fixed_up_tally_four_bound
+/-- A nonempty original subset with the source no-top condition produces
+a complete tally on its actual fixed output. The tally records the same
+native UP cuts and counters, charged to original full components inside A. -/
+theorem p1218_actual_fixed_up_tally_of_noTop
     (data : MoleculeData) (wf : data.WellFormed)
     (regular : data.incidence.IsRegular) (noTwo : data.incidence.NoTwoOvSegments)
-    {hbond : data.incidence.BondOrientationWellFormed}
     {A : Finset data.incidence.Atom}
-    (full : data.incidence.r106IsFullIn Finset.univ A)
-    {e : data.incidence.BondEdge}
-    (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = {e})
-    (outgoing : hbond.parentAtom e ∈ A) :
+    (nonempty : A.Nonempty) (sourceNoTop : data.incidence.NoCTopFixedEndIn A A) :
     let fixed := generalCutOutputData data wf Aᶜ false
     let free := generalCutOutputData data wf Aᶜ true
     let st0 : UpState fixed.incidence := ⟨Finset.univ, ∅, ∅⟩
@@ -54,9 +50,6 @@ theorem p1218_stageFour_actual_fixed_up_tally_four_bound
   let wfFixed := generalCutOutputData_wellFormed data wf Aᶜ false
   let ports := generalCutOutputPortEquiv data wf Aᶜ false
   let st0 : UpState fixed.incidence := ⟨Finset.univ, ∅, ∅⟩
-  obtain ⟨nonempty, _, sourceNoTop⟩ := p1218_stageFour_outgoing_noTop
-    wf.linePathWellFormed wf.atomsHaveTwoTopPorts wf.atomsHaveTwoBottomPorts
-    (Finset.subset_univ A) full boundary outgoing
   obtain ⟨corr, owner, form, sameC, _, _, _, _⟩ :=
     p1218_stageFour_fixed_state_port_correspondence data wf regular A
   obtain ⟨kind, literalOwner, _, _, _⟩ :=
@@ -108,6 +101,40 @@ theorem p1218_stageFour_actual_fixed_up_tally_four_bound
     simpa only [st0, Finset.subset_univ, and_true] using nativeBound
   obtain ⟨card, shrink⟩ := p1218_fixedCut_free_remainder_card data wf A nonempty
   exact ⟨card, shrink, steps, fin, tally, trace, empty, start, recorded, four, no33B, no44, bound, good⟩
+
+/-- The outgoing Stage 4 source produces the same complete native UP tally
+and original full-component charge as the source no-top producer. -/
+theorem p1218_stageFour_actual_fixed_up_tally_four_bound
+    (data : MoleculeData) (wf : data.WellFormed)
+    (regular : data.incidence.IsRegular) (noTwo : data.incidence.NoTwoOvSegments)
+    {hbond : data.incidence.BondOrientationWellFormed}
+    {A : Finset data.incidence.Atom}
+    (full : data.incidence.r106IsFullIn Finset.univ A)
+    {e : data.incidence.BondEdge}
+    (boundary : data.incidence.udIntactBondsBetween hbond Finset.univ A (Finset.univ \ A) = {e})
+    (outgoing : hbond.parentAtom e ∈ A) :
+    let fixed := generalCutOutputData data wf Aᶜ false
+    let free := generalCutOutputData data wf Aᶜ true
+    let st0 : UpState fixed.incidence := ⟨Finset.univ, ∅, ∅⟩
+    Fintype.card free.incidence.Atom = Aᶜ.card ∧
+      Fintype.card free.incidence.Atom < Fintype.card data.incidence.Atom ∧
+    ∃ (steps : List (UpState fixed.incidence × Finset fixed.incidence.Atom))
+        (fin : UpState fixed.incidence) (tally : fixed.incidence.proposition1217Tally),
+      fixed.incidence.ToyUpRun st0 steps fin ∧ fin.remaining = ∅ ∧
+      tally.start = Finset.univ ∧ tally.steps = fixed.incidence.proposition1218UpCutSteps steps ∧
+      tally.fourCount = fixed.incidence.toyUpCount fixed.incidence.PieceIsFour steps ∧
+      tally.thirtyThreeBCount = 0 ∧ tally.fortyFourCount = 0 ∧
+      tally.fourCount ≤ (Finset.univ.filter (fun c : data.incidence.BondComponent Finset.univ =>
+        (∀ a ∈ data.incidence.toyBondComponentAtoms Finset.univ c,
+          data.incidence.degreeIn Finset.univ a = 4) ∧
+        data.incidence.toyBondComponentAtoms Finset.univ c ⊆ A)).card ∧
+      ∀ (d : ℕ) (D : fixed.incidence.SplittingData d),
+        tally.goodCount D =
+          fixed.incidence.toyUpCount (fun S B => fixed.incidence.IsGoodPiece S B D) steps := by
+  obtain ⟨nonempty, _, sourceNoTop⟩ := p1218_stageFour_outgoing_noTop
+    wf.linePathWellFormed wf.atomsHaveTwoTopPorts wf.atomsHaveTwoBottomPorts
+    (Finset.subset_univ A) full boundary outgoing
+  exact p1218_actual_fixed_up_tally_of_noTop data wf regular noTwo nonempty sourceNoTop
 
 /-- The original Stage 4 outgoing producer, retaining its public interface. -/
 theorem p1218_stageFour_actual_fixed_up_tally
