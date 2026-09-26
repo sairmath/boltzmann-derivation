@@ -111,6 +111,8 @@ import Boltzmann.Estimates.ActualCrossLayerGaussianAbsorption
 import Boltzmann.Estimates.ActualCrossVelocityLogGain
 import Boltzmann.Estimates.ActualCrossingLogThreshold
 import Boltzmann.Estimates.ActualCrossingRhoBudget
+import Boltzmann.Estimates.ActualCutCyclicClusterCriterion
+import Boltzmann.Estimates.ActualCutTotalRankBudget
 import Boltzmann.Estimates.ActualDeletionBoundarySubquadratic
 import Boltzmann.Estimates.ActualDescendantGaussianProduct
 import Boltzmann.Estimates.ActualDescendantVelocityProduct
@@ -330,6 +332,7 @@ import Boltzmann.Estimates.ActualRefinedComponentBound
 import Boltzmann.Estimates.ActualRefiningPrefixCount
 import Boltzmann.Estimates.ActualRegularDescendantVelocityProduct
 import Boltzmann.Estimates.ActualRegularSelectedFluxGaussian
+import Boltzmann.Estimates.ActualRegularThinLayerConsumer
 import Boltzmann.Estimates.ActualRemainingVelocityLogGain
 import Boltzmann.Estimates.ActualRetainedCClockFamily
 import Boltzmann.Estimates.ActualRetainedClockFamily
@@ -2932,6 +2935,7 @@ import Boltzmann.Molecule.ActualComplementScheduleVolume
 import Boltzmann.Molecule.ActualComplementVectorTransport
 import Boltzmann.Molecule.ActualComplementZeroRowDecoder
 import Boltzmann.Molecule.ActualComplementZeroRowPrefix
+import Boltzmann.Molecule.ActualComponentTreeSplitting
 import Boltzmann.Molecule.ActualCompositeWeakEvent
 import Boltzmann.Molecule.ActualConsumedResidualSlice
 import Boltzmann.Molecule.ActualContactClockBoundary
@@ -3413,6 +3417,7 @@ import Boltzmann.Molecule.ActualTerminalSourceRecovery
 import Boltzmann.Molecule.ActualTerminalStarBlocks
 import Boltzmann.Molecule.ActualTerminalStepTransport
 import Boltzmann.Molecule.ActualTerminalUncutClass
+import Boltzmann.Molecule.ActualThinComponentOwner
 import Boltzmann.Molecule.ActualThirtyThreeAComponentEdgeCount
 import Boltzmann.Molecule.ActualThreeComplementStrand
 import Boltzmann.Molecule.ActualThreeNativeOConsumer
@@ -3699,6 +3704,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDegree
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeCurrentCutDeletion
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutDown
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeFreeCutInitial
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeLiveSees
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectBoundary
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCarrier
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectCharge
@@ -3717,6 +3723,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectTrace
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutClasses
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutDeletion
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeSelectedCutState
+import Boltzmann.Molecule.Cutting.Prop1218StageThreeSingletonShape
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupLower
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupReplay
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeUpperCleanupRetention

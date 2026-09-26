@@ -1,5 +1,42 @@
 # Node closure queue and reviewer handoff
 
+## C882: actual regular-source thin-layer application
+
+The SAME original full exact-F source now produces one legal refinement,
+its original labels/count/forest, and a bounded disjoint thin-index cover
+on the actual temporal cut. Every atom fiber is a forest; positive-fiber
+atom-bond component counts are bounded by ORIGINAL R. Actual parents never
+point upward in index. Zero is exactly absence of a positive exact cluster
+in the SAME current owner fiber, via a proved componentwise rank equation.
+[Actual declarations, original assumptions, downstream calls and residuals](ACTUAL_THIN_LAYER_CONSUMER_C882.md).
+This consumes the C881 component cap; no target rank, index, successful-run
+record or legacy ambient-deletion assumption is supplied. Isolated empty
+components remain in the actual target; atom-fiber counts retain their scope.
+Frozen Explanation43/44 supply actual original singleton shape and live
+visibility. Original pair shape, Run/Tally/Four and full P12.18 remain separate.
+Original zero-component count, multilayer exceptions and Chapter12 closure
+are NOT claimed. Chapter12 ACTIVE; necessary13 serves12, then whole13/14/15.
+C881 COMPLETE and ACTUALLY PUSHED5ef95c2845fdccd1ddcd6ba5a0ebb48b88ee3d01,
+unchanged full actual0/171.994s. Never repeat its completed checks/publication.
+C882 combined production is complete with actual exit zero. Unchanged
+final full verification and publication remain pending.
+
+### Completed production evidence (before final full gate)
+
+Sole ROOT session58224 was REAPED with actual exit0: build130.064s,
+then four current strict checks116.271s. Two import-renamed sources,
+umbrella and public audit all passed with trust0, warnings as errors,
+autoImplicit false and default budgets. Three exact ROOT and two exact
+worker source checks were separately reused, not counted as fresh runs.
+The ordered audit covers38593 declarations,215 axiom-free, using only
+Classical.choice, Quot.sound and propext. Source/index pins were unchanged.
+Production tree: d032b067ff739360c19c911e743b2d4c57aec12a.
+Completion SHA256: b45227181a71498fa67c7c1d9a51a5001b017b47932b42bfd258c3c1ef1fa2bf.
+Independent receipt QA SHA256: 7cf4e5e7f8669ca9c5524df663c5bd0523414304379aa5b67fac7b48ffb35884.
+ROOT and independent receipt review PASS. Only these six evidence documents
+change before the final stable-index gate; no source or registry is changed.
+
+
 ## C881: actual original deletion budget and component Gamma consumer
 
 For an ORIGINAL full exact regular-F molecule, the SAME constructed legal
