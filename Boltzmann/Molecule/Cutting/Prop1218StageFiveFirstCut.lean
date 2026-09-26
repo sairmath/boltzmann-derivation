@@ -31,11 +31,11 @@ inductive proposition1218StageFiveFirstCut (M : RawIncidence)
 
 /-- A no-C-top degree-three parent/child pair has its original 33A shape.
 The degree-two test erases the child and retains the parent. -/
-theorem p1218_pieceIsThirtyThreeA_of_upper_ovParent
+theorem p1218_pieceIsThirtyThreeA_of_upper_ovParent_in
     (path : M.LinePathWellFormed) (acyclic : M.ParentAcyclic)
     (regular : M.IsRegular) (noTwo : M.NoTwoOvSegments)
-    {S : Finset M.Atom} (noTop : M.NoCTopFixedEndIn S S)
-    {m k : M.Atom} (parentDegree : M.degreeIn S m = 3)
+    {S L : Finset M.Atom} (noTop : M.NoCTopFixedEndIn S L)
+    {m k : M.Atom} (member : m ∈ L) (parentDegree : M.degreeIn S m = 3)
     (childDegree : M.degreeIn S k = 3) (parent : M.OvParentIn S m k) :
     M.PieceIsThirtyThreeA S {m, k} := by
   classical
@@ -72,10 +72,21 @@ theorem p1218_pieceIsThirtyThreeA_of_upper_ovParent
   · rw [side]
     cases zSide : M.portSide z with
     | bottom => rfl
-    | top => exact False.elim (noTop z (zOwner ▸ alive) (zOwner ▸ kind) zSide old)
+    | top => exact False.elim (noTop z (zOwner ▸ member) (zOwner ▸ kind) zSide old)
   · have member := (M.mem_newlyFixedPortsAt S (S.erase k) m z).mpr ⟨zOwner, old, fixed⟩
     have equal : z = r := Finset.card_le_one.mp atMost z member r newly
     rw [equal, isC kind]
+
+/-- The whole-state special case retains the original first-cut interface. -/
+theorem p1218_pieceIsThirtyThreeA_of_upper_ovParent
+    (path : M.LinePathWellFormed) (acyclic : M.ParentAcyclic)
+    (regular : M.IsRegular) (noTwo : M.NoTwoOvSegments)
+    {S : Finset M.Atom} (noTop : M.NoCTopFixedEndIn S S)
+    {m k : M.Atom} (parentDegree : M.degreeIn S m = 3)
+    (childDegree : M.degreeIn S k = 3) (parent : M.OvParentIn S m k) :
+    M.PieceIsThirtyThreeA S {m, k} :=
+  p1218_pieceIsThirtyThreeA_of_upper_ovParent_in path acyclic regular noTwo
+    noTop (M.mem_of_ovParentIn parent).1 parentDegree childDegree parent
 
 /-- Both branches of the actual first cut have their original elementary
 shape, measured before any other atom is removed. -/
