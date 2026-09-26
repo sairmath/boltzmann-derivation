@@ -3778,7 +3778,9 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedIteration
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedPotential
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedStep
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedUp
+import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIsolatedStep
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIsolatedUp
+import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIteration
 import Boltzmann.Molecule.Cutting.Prop1218StageFourBoundaryPaths
 import Boltzmann.Molecule.Cutting.Prop1218StageFourComplementComponents
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
@@ -3798,6 +3800,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourIntactVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedGood
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedIncidence
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedOutputEdges
+import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedPotential
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedStructure
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedWeakDegeneracy
@@ -6513,7 +6516,9 @@ import Boltzmann.Molecule.Section15UpperClosureBoundary
 import Boltzmann.Molecule.Section15WordComponentBounds
 import Boltzmann.Molecule.Section15WordComponentTopClause
 import Boltzmann.Molecule.Section5ActualLayerCollisionWord
+import Boltzmann.Molecule.Section5ActualLayerComposition
 import Boltzmann.Molecule.Section5ActualLayerLocalWord
+import Boltzmann.Molecule.Section5ActualLayerReplayAE
 import Boltzmann.Molecule.Section5ActualLayerTrajectory
 import Boltzmann.Molecule.Section5ActualLifespanShears
 import Boltzmann.Molecule.Section5ActualReductionCollisionGate
