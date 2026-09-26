@@ -39315,3 +39315,6 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_complement_parent_convex
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_generalCut_convex_bond_original_ports
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_free_bond_original_ports
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_free_bond_embedding
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_free_forest
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_stageFour_free_partition_isUD
