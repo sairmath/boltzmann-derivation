@@ -16,6 +16,31 @@ namespace Boltzmann.Molecule.RawIncidence
 
 open MoleculeData.GeneralCutComponents OvSegment.GeneralCutLinePath
 
+/-- A segment in the same actual free output remains intact after a
+selected deletion exactly when the corresponding source segment does. -/
+theorem p1218_actual_free_output_segmentIntact_sdiff_iff
+    (data : MoleculeData) (wf : data.WellFormed)
+    (A D : Finset data.incidence.Atom) (inside : D ⊆ A) :
+    let F := generalCutOutputData data wf A true
+    let atoms := generalCutOutputAtomEquiv data wf A true
+    let ports := generalCutOutputPortEquiv data wf A true
+    ∀ p : F.incidence.Port,
+      F.incidence.SegmentIntact (Finset.univ.filter (fun a => (atoms a).val ∉ D))
+          (F.incidence.portEdge p) ↔
+        data.incidence.SegmentIntact (Finset.univ \ D)
+          (data.incidence.portEdge (ports p).val) := by
+  classical
+  intro F atoms ports p
+  have state : (Finset.univ.filter (fun a : F.incidence.Atom => (atoms a).val ∉ D)) =
+      Finset.univ.filter (fun a => (atoms a).val ∈ A \ D) := by
+    ext a
+    have selected : (atoms a).val ∈ A := of_decide_eq_true (atoms a).property
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_sdiff,
+      selected, true_and]
+  rw [state, p1218_actual_output_state_segmentIntact data wf A (A \ D) true]
+  exact p1218_selectedCut_segmentIntact_sdiff_iff wf.linePathWellFormed wf.parentAcyclic
+    A D inside (of_decide_eq_true (ports p).property)
+
 /-- Later deletions on the actual free output have exactly the source
 fixed predicate under its literal port decoder. -/
 theorem p1218_actual_free_output_fixed_sdiff_iff

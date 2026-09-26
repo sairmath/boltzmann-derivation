@@ -90,6 +90,40 @@ private theorem selectFamily_sum_le_seed_card
     _ = P.card := by simp
     _ ≤ C.card := cardBound
 
+/-- Charge any family of unit Four counters to the original SELECT seeds.
+The positive-count degree consequence excludes every degree-three seed;
+the existing merge trace and disjointness make the charge injective. -/
+theorem p1218_selectOutput_fourCounts_le_seed_card
+    {U : M.proposition1217UD}
+    {Y : Finset M.Atom} {G : Finset (Finset M.Atom)} {n : Nat}
+    (output : M.proposition1218StageThreeSelectOutput U Y G n)
+    (f : Finset M.Atom → Nat)
+    (bounds : ∀ A ∈ G, f A ≤ 1 ∧
+      (0 < f A → ∀ a ∈ A, M.degreeIn U.state a = 4)) :
+    G.sum f ≤ Y.card := by
+  classical
+  let Z := M.proposition1218StageTwoZ U.state U.lower Y
+  let C := Y \ Z
+  let B := Z ∪ C
+  obtain ⟨_, _, _, _, trace, family, _⟩ := output
+  have hits : ∀ A ∈ G, ∃ a ∈ A, a ∈ B :=
+    selectTrace_parts_hit_seed trace
+      (fun A part => selectInitialFamily_parts_hit_seed U.state B A part)
+  have positiveHits : ∀ A ∈ G, 0 < f A → ∃ a ∈ A, a ∈ C := by
+    intro A part positive
+    obtain ⟨a, inA, inB⟩ := hits A part
+    have degreeFour := (bounds A part).2 positive a inA
+    have notZ : a ∉ Z := by
+      intro inZ
+      have degreeThree := (p1218_mem_stageTwoDegreeThree U.state U.lower a).mp
+        (p1218_stageTwoZ_subset_degreeThree U.state U.lower Y inZ)
+      omega
+    exact ⟨a, inA, (Finset.mem_union.mp inB).resolve_left notZ⟩
+  have sumBound : G.sum f ≤ C.card :=
+    selectFamily_sum_le_seed_card G C f family.2
+      (fun A part => (bounds A part).1) positiveHits
+  exact sumBound.trans (Finset.card_le_card Finset.sdiff_subset)
+
 /-- Bound the original SELECT-family Run's own Four count by its seed
 budget. The once-produced Run, native executions and original piece
 classification are retained throughout the seed charge. -/
@@ -118,28 +152,8 @@ theorem p1218_selectFamily_original_run_four_bound
     obtain ⟨fin, t, p, native, _finished⟩ := natives A part
     exact p1218_selectPart_native_four_bound hpath hacyclic hreg htop hbottom
       canonical output part native
-  let Z := M.proposition1218StageTwoZ U.state U.lower Y
-  let C := Y \ Z
-  let B := Z ∪ C
-  obtain ⟨_, _, _, _, trace, family, _⟩ := output
-  have hits : ∀ A ∈ G, ∃ a ∈ A, a ∈ B :=
-    selectTrace_parts_hit_seed trace
-      (fun A part => selectInitialFamily_parts_hit_seed U.state B A part)
-  have positiveHits : ∀ A ∈ G, 0 < f A → ∃ a ∈ A, a ∈ C := by
-    intro A part positive
-    obtain ⟨a, inA, inB⟩ := hits A part
-    have degreeFour := (bounds A part).2 positive a inA
-    have notZ : a ∉ Z := by
-      intro inZ
-      have degreeThree := (p1218_mem_stageTwoDegreeThree U.state U.lower a).mp
-        (p1218_stageTwoZ_subset_degreeThree U.state U.lower Y inZ)
-      omega
-    exact ⟨a, inA, (Finset.mem_union.mp inB).resolve_left notZ⟩
-  have sumBound : G.sum f ≤ C.card :=
-    selectFamily_sum_le_seed_card G C f family.2
-      (fun A part => (bounds A part).1) positiveHits
   refine ⟨R, start, remaining, ?_, shapes⟩
   rw [four]
-  exact sumBound.trans (Finset.card_le_card Finset.sdiff_subset)
+  exact p1218_selectOutput_fourCounts_le_seed_card output f bounds
 
 end Boltzmann.Molecule.RawIncidence

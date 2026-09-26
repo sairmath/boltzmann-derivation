@@ -100,6 +100,27 @@ private theorem restriction_portForm {source target : MoleculeData}
     R.edgeForm_map, R.portAtom_map, R.atomKind_map, R.portSide_map]
   rfl
 
+/-- Pulling an arbitrary state back to the actual standalone output
+preserves intactness of every incident maximal segment. -/
+theorem p1218_actual_output_state_segmentIntact
+    (data : MoleculeData) (wf : data.WellFormed)
+    (selection B : Finset data.incidence.Atom) (side : Bool) :
+    let N := generalCutIncidence wf.linePathWellFormed wf.parentAcyclic selection
+    let F := generalCutOutputData data wf selection side
+    let atoms := generalCutOutputAtomEquiv data wf selection side
+    let ports := generalCutOutputPortEquiv data wf selection side
+    ∀ p : F.incidence.Port,
+      F.incidence.SegmentIntact (Finset.univ.filter (fun a => (atoms a).val ∈ B))
+          (F.incidence.portEdge p) ↔
+        N.SegmentIntact B (N.portEdge (ports p).val) := by
+  classical
+  intro N F atoms ports p
+  let R := generalCutOutputRealization data wf selection side
+  have edge : F.incidence.portEdge p = R.edgeEquiv (R.portEquiv.symm p).edge := by
+    simpa only [Equiv.apply_symm_apply] using R.portEdge_map (R.portEquiv.symm p)
+  rw [edge]
+  exact restriction_segmentIntact R B (R.portEquiv.symm p).edge
+
 /-- Pulling an arbitrary atom state back to either actual standalone
 output preserves the port forms of the constructed whole-cut incidence. -/
 theorem p1218_actual_output_state_portForm
