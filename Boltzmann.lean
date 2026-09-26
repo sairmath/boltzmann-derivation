@@ -3772,6 +3772,7 @@ import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneOriginalRun
 import Boltzmann.Molecule.Cutting.Prop1218SelectPartStandaloneTally
 import Boltzmann.Molecule.Cutting.Prop1218SelectedCutVisibility
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
+import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedBounded
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedDown
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedIteration
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedPotential
@@ -3807,6 +3808,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
 import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeShapes
 import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeTwo
 import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondOutputEdges
+import Boltzmann.Molecule.Cutting.Prop1218StageFourUpperPotential
 import Boltzmann.Molecule.Cutting.Prop1218StageOne
 import Boltzmann.Molecule.Cutting.Prop1218StageOneCharge
 import Boltzmann.Molecule.Cutting.Prop1218StageOneCleanup
@@ -6506,6 +6508,7 @@ import Boltzmann.Molecule.Section15WordComponentBounds
 import Boltzmann.Molecule.Section15WordComponentTopClause
 import Boltzmann.Molecule.Section5ActualLayerCollisionWord
 import Boltzmann.Molecule.Section5ActualLayerLocalWord
+import Boltzmann.Molecule.Section5ActualLayerTrajectory
 import Boltzmann.Molecule.Section5ActualLifespanShears
 import Boltzmann.Molecule.Section5ActualReductionCollisionGate
 import Boltzmann.Molecule.Section5AssociatedReductionActualReplay
