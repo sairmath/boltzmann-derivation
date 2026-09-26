@@ -413,6 +413,7 @@ import Boltzmann.Estimates.ActualTwoClockSourceGain
 import Boltzmann.Estimates.ActualTwoComponentNativeSharpBound
 import Boltzmann.Estimates.ActualTwoFixedSharpOwnNorm
 import Boltzmann.Estimates.ActualUniformSpatialSectors
+import Boltzmann.Estimates.ActualUnselectedLayerGraph
 import Boltzmann.Estimates.ActualUnspentEmptyLogFiber
 import Boltzmann.Estimates.ActualUnspentInitialLinks
 import Boltzmann.Estimates.ActualVelocityBoxCover
@@ -2668,6 +2669,7 @@ import Boltzmann.HardSphere.Section5ActualReductionReplayAgreement
 import Boltzmann.HardSphere.Section5ActualReductionReplayView
 import Boltzmann.HardSphere.Section5ActualTrajectoryRestart
 import Boltzmann.HardSphere.Section5AlexanderLabeledSupportOperator
+import Boltzmann.HardSphere.Section5CausalPairSubsystemNoCross
 import Boltzmann.HardSphere.Section5CausalReductionCollisionLaw
 import Boltzmann.HardSphere.Section5CausalReplayAETransport
 import Boltzmann.HardSphere.Section5CausalReplayAlexanderTransport
@@ -3253,6 +3255,7 @@ import Boltzmann.Molecule.ActualNormalizedBottomAngularPrefix
 import Boltzmann.Molecule.ActualNormalizedParameterizedProfileLimit
 import Boltzmann.Molecule.ActualOCompositeWeakEvent
 import Boltzmann.Molecule.ActualODeletionClockBlock
+import Boltzmann.Molecule.ActualODeletionNoTwo
 import Boltzmann.Molecule.ActualODeletionPrefix
 import Boltzmann.Molecule.ActualODeletionPrefixClockBlock
 import Boltzmann.Molecule.ActualODeletionPrefixReaders
@@ -3728,6 +3731,7 @@ import Boltzmann.Molecule.Cutting.Prop1217
 import Boltzmann.Molecule.Cutting.Prop1217ActualResidualReductionOne
 import Boltzmann.Molecule.Cutting.Prop1217ActualUDReductionTransport
 import Boltzmann.Molecule.Cutting.Prop1217Proof
+import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
 import Boltzmann.Molecule.Cutting.Prop1218ActualLargeResidual
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
@@ -3735,6 +3739,7 @@ import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
+import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedPorts
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourLowerBoundaryUp

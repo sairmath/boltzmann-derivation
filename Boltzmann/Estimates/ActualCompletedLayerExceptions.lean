@@ -240,6 +240,18 @@ theorem exists_exceptionalLines_retainedLayerAtoms_of_completed
           ∃ finalAtom : target.incidence.Atom, trace.retainedAtomEmbedding finalAtom = atom :=
   c2664_completed layers trace rfl completed nodup query
 
+/-- A layer absent from the actual completed ORIGINAL list loses no atom.
+The preimage uses the SAME prefix's actual retained-atom decoder. No
+Nodup, fullness, forest, zero-component or count hypothesis is needed. -/
+theorem retainedLayerAtom_survives_of_completed_not_mem
+    {source target : MoleculeData} (trace : ODeletionPrefix source target)
+    (layers : List (AtomLayer source.layers.bounds))
+    (completed : trace.IsCompletedOriginalLayerRefinement rfl layers)
+    (query : AtomLayer source.layers.bounds) (absent : query ∉ layers)
+    (atom : source.incidence.Atom) (member : source.layers.atomLayer atom = query) :
+    ∃ finalAtom : target.incidence.Atom, trace.retainedAtomEmbedding finalAtom = atom :=
+  c2664_off_list layers trace rfl completed query absent atom member
+
 end
 
 end Boltzmann.Molecule.ODeletionPrefix

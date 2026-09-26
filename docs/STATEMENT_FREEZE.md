@@ -1,5 +1,43 @@
 # Statement review and freeze ledger
 
+## C889: actual selected-bottom statements under development
+
+C889 production session14171 completed and was reaped with actual exit0:
+build166.707s; the two current strict checks85.298s in total
+(umbrella22.179s, full explicit audit60.066s). All38702 ordered audit entries
+were checked:215 are axiom-free, all others use only Classical.choice,
+Quot.sound and propext. Five exact ROOT source successes and three frozen
+worker source successes are reused SEPARATELY; no individual source check
+was repeated. No failed source attempt was discarded.
+
+The actual production tree is e1d9110c2aa07438f22a23f66b6c081be12ecf17;
+all source/registry/manifest pins are unchanged. Completion SHA256
+553a28afe2b9189f48ae2576d45875a9aba02e322206c5575e0f930df1592396.
+ROOT completed QA17601c07 and independent receipt QA15c48b58 were fully
+read and passed, following accepted source/tool/staged reviews.
+Only these six evidence documents change after production.
+Final unchanged full verification, final independent QA and ordinary verified
+publication remain pending at this evidence freeze. This is not full
+P12.9/P12.11/P12.18/Chapter12/P3.25/Theorem1 closure.
+
+Five ROOT sources have accepted strict0 hashes in
+[source manifest](ACTUAL_SELECTED_BOTTOM_C889_SHA256.txt). Eight new explicit
+public declarations are registered once; four new private graph helpers are
+excluded. Three original-module overlays preserve every old public statement.
+The final eight-source freeze additionally includes exact Explanation58/59
+and Frontend17 deliveries, one new public declaration each and ten private
+helpers excluded. All eleven new public names are exact-once; current source
+scope has seventeen explicit public and twenty-three private declarations.
+Five ROOT and three worker source successes are reused separately.
+The selected construction asserts forests ONLY on selected layers, not the
+unrefined cyclic bottom. The graph map uses the actual retained-atom inverse,
+not a count-selected equivalence. NoTwo is derived on the SAME actual prefix.
+The new marked count has only upper-forest/order refinement inputs; original
+fullness, NoTwo, cyclic seeds and actual range split are not silently removed.
+The old endpoint already consumes it with unchanged original1 and1/4 counts.
+[Proof, original scope, remaining inputs and evidence](ACTUAL_SELECTED_BOTTOM_C889.md).
+C888 published974ac84c; C889 production passed, final checkpoint still pending.
+
 ## C888: SAME global zero-thin counts, roots and original per-layer exceptions
 
 C887 is verified and actually published at

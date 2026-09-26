@@ -1,5 +1,40 @@
 # Paper-to-Lean crosswalk
 
+## C889: Definition12.8 and actual Proposition12.11 application
+
+C889 production session14171 completed and was reaped with actual exit0:
+build166.707s; the two current strict checks85.298s in total
+(umbrella22.179s, full explicit audit60.066s). All38702 ordered audit entries
+were checked:215 are axiom-free, all others use only Classical.choice,
+Quot.sound and propext. Five exact ROOT source successes and three frozen
+worker source successes are reused SEPARATELY; no individual source check
+was repeated. No failed source attempt was discarded.
+
+The actual production tree is e1d9110c2aa07438f22a23f66b6c081be12ecf17;
+all source/registry/manifest pins are unchanged. Completion SHA256
+553a28afe2b9189f48ae2576d45875a9aba02e322206c5575e0f930df1592396.
+ROOT completed QA17601c07 and independent receipt QA15c48b58 were fully
+read and passed, following accepted source/tool/staged reviews.
+Only these six evidence documents change after production.
+Final unchanged full verification, final independent QA and ordinary verified
+publication remain pending at this evidence freeze. This is not full
+P12.9/P12.11/P12.18/Chapter12/P3.25/Theorem1 closure.
+
+Printed137 and140–142: refine only original layers above the cyclic bottom.
+The selected constructor, literal unselected graph transport, actual-prefix
+NoTwo and single-upper-forest (12.21) now have strictly checked producers.
+The old marked-count endpoint consumes the new one without changing its
+statement or selecting a second actual UP run. Original constants1 and1/4,
+SAME target and trace, selected integer sum-rho and empty lines are retained.
+Bottom cyclic-seed/count identification and PL/(12.20)/gain remain separate.
+The same checkpoint integrates accepted Stage4 fixed-state port laws and
+literal actual free-cut port-form correspondence (Explanation58/59), plus
+the finite causal pair-subsystem no-cross implication for Lemma5.6 part3
+(Frontend17). These remove their stated local premises, not whole Stage4,
+full physical factorization, P12.18 or P3.25.
+[Exact declarations and hypothesis-to-consumer map](ACTUAL_SELECTED_BOTTOM_C889.md).
+C888 was actually published974ac84c; C889 integrated checkpoint still pending.
+
 ## C888: SAME global zero-thin counts, roots and original per-layer exceptions
 
 C887 is verified and actually published at

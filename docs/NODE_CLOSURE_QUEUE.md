@@ -1,5 +1,51 @@
 # Node closure queue and reviewer handoff
 
+## C889: selected layers, unchanged cyclic bottom and actual (12.21)
+
+C889 production session14171 completed and was reaped with actual exit0:
+build166.707s; the two current strict checks85.298s in total
+(umbrella22.179s, full explicit audit60.066s). All38702 ordered audit entries
+were checked:215 are axiom-free, all others use only Classical.choice,
+Quot.sound and propext. Five exact ROOT source successes and three frozen
+worker source successes are reused SEPARATELY; no individual source check
+was repeated. No failed source attempt was discarded.
+
+The actual production tree is e1d9110c2aa07438f22a23f66b6c081be12ecf17;
+all source/registry/manifest pins are unchanged. Completion SHA256
+553a28afe2b9189f48ae2576d45875a9aba02e322206c5575e0f930df1592396.
+ROOT completed QA17601c07 and independent receipt QA15c48b58 were fully
+read and passed, following accepted source/tool/staged reviews.
+Only these six evidence documents change after production.
+Final unchanged full verification, final independent QA and ordinary verified
+publication remain pending at this evidence freeze. This is not full
+P12.9/P12.11/P12.18/Chapter12/P3.25/Theorem1 closure.
+
+C888 is verified and actually published at
+974ac84ca2199a21c46eee5bd899019ca1e3afd4; unchanged full0/136.25s and
+guarded ordinary publication/readback0. Do not repeat those gates.
+
+P12.11 label: ACTUAL_SELECTED_REFINEMENT_AND_UPPER_FOREST_COUNT_PROVED.
+The actual constructor now refines exactly the requested original layers,
+retains SAME N/trace/selected-sum-rho budget/labels/fullness/partition/order,
+and leaves unselected layers at zero WITHOUT claiming they are forests.
+The unselected actual cut graph is identified by literal retained atom and
+line maps. Actual (12.21) requires only ONE upper-fiber forest; its old
+public consumer now calls the new proof. Actual O-deletion/prefix NoTwo
+transport supplies SAME-target NoTwo without target-F or intermediate oracles.
+All five touched ROOT sources passed strict checks, with one retained typing
+failure before the selected overlay's single-equality repair.
+Exact Explanation58/59 and Frontend17 frozen deliveries are included with
+three separately reused worker strict successes and no dependency overwrites.
+Stage4 fixed-port/actual-free-cut correspondence and finite pair-subsystem
+no-cross are locally proved; their full original-scope applications remain
+internal obligations, not external assumptions.
+
+Original-bottom cyclic seeds and N_bottom=N, transition/PL ascent, outside-Y
+(12.20), and final gain remain actual application obligations. P12.18 Stage4
+remains original-owner work. Chapter12 is NOT closed; 13/14/15 remain sequential.
+Production verification passed; final C889 checkpoint and publication are pending.
+[Declarations, original hypotheses, real consumers, residuals and evidence](ACTUAL_SELECTED_BOTTOM_C889.md).
+
 ## C888: SAME actual global zero count, roots and line alternatives
 
 C887 is verified and actually published at e5dfb7c157f73f1879d956637d3274c421818dcb;

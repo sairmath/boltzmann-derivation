@@ -1,5 +1,42 @@
 # Progress log
 
+## C889: actual selected-bottom route
+
+C889 production session14171 completed and was reaped with actual exit0:
+build166.707s; the two current strict checks85.298s in total
+(umbrella22.179s, full explicit audit60.066s). All38702 ordered audit entries
+were checked:215 are axiom-free, all others use only Classical.choice,
+Quot.sound and propext. Five exact ROOT source successes and three frozen
+worker source successes are reused SEPARATELY; no individual source check
+was repeated. No failed source attempt was discarded.
+
+The actual production tree is e1d9110c2aa07438f22a23f66b6c081be12ecf17;
+all source/registry/manifest pins are unchanged. Completion SHA256
+553a28afe2b9189f48ae2576d45875a9aba02e322206c5575e0f930df1592396.
+ROOT completed QA17601c07 and independent receipt QA15c48b58 were fully
+read and passed, following accepted source/tool/staged reviews.
+Only these six evidence documents change after production.
+Final unchanged full verification, final independent QA and ordinary verified
+publication remain pending at this evidence freeze. This is not full
+P12.9/P12.11/P12.18/Chapter12/P3.25/Theorem1 closure.
+
+C888 COMPLETE and ACTUALLY PUSHED 974ac84ca2199a21c46eee5bd899019ca1e3afd4,
+unchanged full actual0/136.25s, guarded publication/readback0. Reuse its gates.
+Current selected refinement preserves the SAME target, actual completed trace
+and original selected-sum-rho budget, without a bottom-forest assumption.
+The unselected cut graph and actual prefix NoTwo are proved; the old marked
+count consumer now invokes the new single-upper-forest (12.21) endpoint.
+Five ROOT sources strict0; selected first failure retained, no statement change.
+Three exact frozen owner sources (Explanation58/59 and Frontend17) are also
+integrated with their accepted source successes reused separately; all needed
+dependencies are unchanged. Their Stage4 and causal-component applications
+remain scoped as in the source map. Eight sources, eleven new public names;
+no individual source check is repeated in the combined checkpoint.
+Bottom cyclic-seed/transition identification, PL and (12.20) still need real
+producers. No Chapter12/P12.18/Theorem1 closure; no new14/15 development.
+Final C889 unchanged full verification and publication remain pending.
+[Exact scope and evidence](ACTUAL_SELECTED_BOTTOM_C889.md).
+
 ## C888: SAME global zero-thin counts, roots and original per-layer exceptions
 
 C887 is verified and actually published at
