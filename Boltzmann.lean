@@ -2674,6 +2674,7 @@ import Boltzmann.HardSphere.Section5AlexanderReplayLiteralIntegral
 import Boltzmann.HardSphere.Section5AlexanderReplayReductionSupport
 import Boltzmann.HardSphere.Section5AllOReplayIntegral
 import Boltzmann.HardSphere.Section5AllOReplayReduction
+import Boltzmann.HardSphere.Section5AllOReplayResidualMass
 import Boltzmann.HardSphere.Section5AssembledReplayIdentification
 import Boltzmann.HardSphere.Section5CausalAEComponentComparison
 import Boltzmann.HardSphere.Section5CausalPairSubsystemNoCross
@@ -3740,9 +3741,12 @@ import Boltzmann.Molecule.Cutting.Prop1217ActualResidualReductionOne
 import Boltzmann.Molecule.Cutting.Prop1217ActualUDReductionTransport
 import Boltzmann.Molecule.Cutting.Prop1217Proof
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
+import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
 import Boltzmann.Molecule.Cutting.Prop1218ActualLargeResidual
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
+import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
@@ -3759,6 +3763,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourLowerBoundaryUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeBonds
 import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeDegree
+import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeLaterState
 import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreePorts
 import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondOutputEdges
 import Boltzmann.Molecule.Cutting.Prop1218StageOne
