@@ -3798,6 +3798,8 @@ import Boltzmann.Molecule.Cutting.Prop1218StageBounds
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveCarrier
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveCleanupReflection
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveOvComponents
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveSelection
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveSelectionSource
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveTwoMarks
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveX0Cleanup
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualFixedBounded
