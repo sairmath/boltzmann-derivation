@@ -3641,6 +3641,7 @@ import Boltzmann.Molecule.Clusters
 import Boltzmann.Molecule.CollisionEventClusterRank
 import Boltzmann.Molecule.CompatibleRouteLinearSpace
 import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
+import Boltzmann.Molecule.CompletedPrescribedReduction
 import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
 import Boltzmann.Molecule.ComponentRestriction
 import Boltzmann.Molecule.ComponentRestrictionBondGraph
@@ -3756,6 +3757,7 @@ import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
 import Boltzmann.Molecule.Cutting.Prop1218ActualLargeResidual
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
+import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
 import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
 import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
@@ -3783,6 +3785,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourActualIteration
 import Boltzmann.Molecule.Cutting.Prop1218StageFourBoundaryPaths
 import Boltzmann.Molecule.Cutting.Prop1218StageFourComplementComponents
+import Boltzmann.Molecule.Cutting.Prop1218StageFourConvexPhase
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedDown
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedPorts
 import Boltzmann.Molecule.Cutting.Prop1218StageFourFixedUp
@@ -3806,6 +3809,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourIsolatedWeakDegeneracy
 import Boltzmann.Molecule.Cutting.Prop1218StageFourLowerBoundaryUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourNativeLayerComponents
+import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalWeakDegeneracy
 import Boltzmann.Molecule.Cutting.Prop1218StageFourRetainedLayerComponents
 import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeBonds
 import Boltzmann.Molecule.Cutting.Prop1218StageFourSecondFreeConnected
@@ -4920,9 +4924,11 @@ import Boltzmann.Molecule.Cutting.UpRunSequence
 import Boltzmann.Molecule.Cutting.UpSigma
 import Boltzmann.Molecule.Cutting.UpSigmaComponent
 import Boltzmann.Molecule.Definition317ActualChronologicalAtomReadiness
+import Boltzmann.Molecule.Definition317ActualFirstBandPrefix
 import Boltzmann.Molecule.Definition317ActualGridRelativePrefix
 import Boltzmann.Molecule.Definition317ActualPositiveBandPrefix
 import Boltzmann.Molecule.Definition317CausalAtomDecoder
+import Boltzmann.Molecule.Definition317FirstBandPrefixGeometry
 import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.Definition320AtomFreeClusterPremiseFreeObstruction
 import Boltzmann.Molecule.Definition320AtomFreeFixedRootFiberObstruction
@@ -6515,6 +6521,7 @@ import Boltzmann.Molecule.Section15TransversalValence
 import Boltzmann.Molecule.Section15UpperClosureBoundary
 import Boltzmann.Molecule.Section15WordComponentBounds
 import Boltzmann.Molecule.Section15WordComponentTopClause
+import Boltzmann.Molecule.Section5ActualAllOComposition
 import Boltzmann.Molecule.Section5ActualLayerCollisionWord
 import Boltzmann.Molecule.Section5ActualLayerComposition
 import Boltzmann.Molecule.Section5ActualLayerLocalWord
