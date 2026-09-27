@@ -3794,6 +3794,7 @@ import Boltzmann.Molecule.AssociatedReductionContactConstraints
 import Boltzmann.Molecule.AssociatedReductionFiniteCollisionReachability
 import Boltzmann.Molecule.AssociatedReductionFinitePredecessors
 import Boltzmann.Molecule.AssociatedReductionInitialBottomPhases
+import Boltzmann.Molecule.AssociatedReductionInitialLineFlight
 import Boltzmann.Molecule.AssociatedReductionIsoTransport
 import Boltzmann.Molecule.AssociatedReductionLineParticleEquiv
 import Boltzmann.Molecule.AssociatedReductionNormalizedInitialCoordinates
@@ -3922,6 +3923,7 @@ import Boltzmann.Molecule.Cutting.PLExceptions
 import Boltzmann.Molecule.Cutting.PieceShape
 import Boltzmann.Molecule.Cutting.PostCutAdjacency
 import Boltzmann.Molecule.Cutting.Prop1213Bounds
+import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
 import Boltzmann.Molecule.Cutting.Prop1215ActualCleanupComponentCount
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeFullComponents
@@ -3989,6 +3991,7 @@ import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
+import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceBond
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeReplayLower
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
@@ -5506,6 +5509,7 @@ import Boltzmann.Molecule.Definition317RelativePrefixEvents
 import Boltzmann.Molecule.Definition317RelativePrefixLayerReadback
 import Boltzmann.Molecule.Definition317RelativePrefixPairs
 import Boltzmann.Molecule.Definition317ResidualActiveLines
+import Boltzmann.Molecule.Definition317ResidualInitialFlight
 import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.Definition320AtomFreeClusterPremiseFreeObstruction
 import Boltzmann.Molecule.Definition320AtomFreeFixedRootFiberObstruction
