@@ -2804,7 +2804,11 @@ import Boltzmann.HardSphere.Section5GeometricCSourceNaturality
 import Boltzmann.HardSphere.Section5GeometricCSourceWeight
 import Boltzmann.HardSphere.Section5GeometricFlowInjection
 import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
+import Boltzmann.HardSphere.Section5GeometricOperatorProduct
+import Boltzmann.HardSphere.Section5GeometricOperatorReadback
+import Boltzmann.HardSphere.Section5GeometricPieceOperators
 import Boltzmann.HardSphere.Section5GeometricSourceAEPropagation
+import Boltzmann.HardSphere.Section5GeometricSourceNullImages
 import Boltzmann.HardSphere.Section5GeometricSourceStages
 import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
 import Boltzmann.HardSphere.Section5GeometricSpliceInitialReadback
@@ -4340,6 +4344,7 @@ import Boltzmann.Molecule.Cutting.Prop132CrowdedForestBudget
 import Boltzmann.Molecule.Cutting.Prop132CrowdedRun
 import Boltzmann.Molecule.Cutting.Prop132CrowdedSegmentLabels
 import Boltzmann.Molecule.Cutting.Prop132CrowdedSegments
+import Boltzmann.Molecule.Cutting.Prop132DirectionReverse
 import Boltzmann.Molecule.Cutting.Prop132FocusCutHistory
 import Boltzmann.Molecule.Cutting.Prop132FocusFixedTop
 import Boltzmann.Molecule.Cutting.Prop132FocusForest
@@ -4358,6 +4363,7 @@ import Boltzmann.Molecule.Cutting.Prop132OneConnectionCount
 import Boltzmann.Molecule.Cutting.Prop132OneConnectionLabels
 import Boltzmann.Molecule.Cutting.Prop132OriginalCharge
 import Boltzmann.Molecule.Cutting.Prop132OriginalComplete
+import Boltzmann.Molecule.Cutting.Prop132OriginalDualGain
 import Boltzmann.Molecule.Cutting.Prop132OriginalGain
 import Boltzmann.Molecule.Cutting.Prop132OriginalGoodGain
 import Boltzmann.Molecule.Cutting.Prop132OutsideTwoCharge
@@ -4367,6 +4373,12 @@ import Boltzmann.Molecule.Cutting.Prop132PendingTwoConnections
 import Boltzmann.Molecule.Cutting.Prop132Postprocessing
 import Boltzmann.Molecule.Cutting.Prop132Preprocessing
 import Boltzmann.Molecule.Cutting.Prop132PreprocessingLabels
+import Boltzmann.Molecule.Cutting.Prop132ReverseCanonical
+import Boltzmann.Molecule.Cutting.Prop132ReverseElementary
+import Boltzmann.Molecule.Cutting.Prop132ReverseOneConnections
+import Boltzmann.Molecule.Cutting.Prop132ReversePiecePorts
+import Boltzmann.Molecule.Cutting.Prop132ReverseSource
+import Boltzmann.Molecule.Cutting.Prop132ReverseTally
 import Boltzmann.Molecule.Cutting.Prop132SegmentDegreeCharge
 import Boltzmann.Molecule.Cutting.Prop132TwoConnectionLabels
 import Boltzmann.Molecule.Cutting.Prop132TwoConnections
