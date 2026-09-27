@@ -3800,6 +3800,7 @@ import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
 import Boltzmann.Molecule.Cutting.Prop1218MainudSets
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
+import Boltzmann.Molecule.Cutting.Prop1218RegionActionBarrier
 import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneCleanupLoss
 import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneFour
 import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneOriginalRun
@@ -3816,6 +3817,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFiveComponentUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstCut
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstCutSource
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveFirstMono
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveGoodClosure
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveHullPotential
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargeLoop
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargeSource
@@ -3829,10 +3831,13 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseMono
 import Boltzmann.Molecule.Cutting.Prop1218StageFivePhaseRun
 import Boltzmann.Molecule.Cutting.Prop1218StageFivePositivePair
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionActions
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionClosure
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionCycle
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionLoop
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionPrefix
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionReselect
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveRegionRestoration
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveRemoteContact
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveSelection
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveSelectionSource
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveSingleComponents
