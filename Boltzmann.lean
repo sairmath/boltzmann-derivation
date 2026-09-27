@@ -1692,12 +1692,14 @@ import Boltzmann.HardSphere.Equation571InitialForestCount
 import Boltzmann.HardSphere.Equation571InitialForestNaturality
 import Boltzmann.HardSphere.Equation571InitialForestUniqueness
 import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
+import Boltzmann.HardSphere.Equation587OriginalChoiceNaturality
 import Boltzmann.HardSphere.Equation587OriginalClassDeletion
 import Boltzmann.HardSphere.Equation587OriginalClassSections
 import Boltzmann.HardSphere.Equation587OriginalRecursiveCanonicalWeight
 import Boltzmann.HardSphere.Equation587OriginalRecursiveChoices
 import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
 import Boltzmann.HardSphere.Equation587OriginalRootRelabeling
+import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
 import Boltzmann.HardSphere.Equation587OriginalWeightedFibers
 import Boltzmann.HardSphere.Equation587RegularSequenceTransport
 import Boltzmann.HardSphere.Equation588AllEligiblePortRedirection
@@ -4314,6 +4316,7 @@ import Boltzmann.Molecule.Cutting.Prop132CrowdedForestBudget
 import Boltzmann.Molecule.Cutting.Prop132CrowdedRun
 import Boltzmann.Molecule.Cutting.Prop132CrowdedSegmentLabels
 import Boltzmann.Molecule.Cutting.Prop132CrowdedSegments
+import Boltzmann.Molecule.Cutting.Prop132FocusForest
 import Boltzmann.Molecule.Cutting.Prop132FourBudget
 import Boltzmann.Molecule.Cutting.Prop132IncidenceForestCount
 import Boltzmann.Molecule.Cutting.Prop132LowerDown
@@ -4325,6 +4328,8 @@ import Boltzmann.Molecule.Cutting.Prop132SegmentDegreeCharge
 import Boltzmann.Molecule.Cutting.Prop132TwoConnectionLabels
 import Boltzmann.Molecule.Cutting.Prop132TwoConnections
 import Boltzmann.Molecule.Cutting.Prop132UpperAnchor
+import Boltzmann.Molecule.Cutting.Prop132UpperBreakSeparation
+import Boltzmann.Molecule.Cutting.Prop132UpperBrokenLabels
 import Boltzmann.Molecule.Cutting.Prop132UpperCut
 import Boltzmann.Molecule.Cutting.Prop132UpperCutGeometry
 import Boltzmann.Molecule.Cutting.Prop132UpperFocusRun
