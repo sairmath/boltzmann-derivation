@@ -4108,6 +4108,9 @@ import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpRun
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
+import Boltzmann.Molecule.Cutting.Prop1218UpperLowerSegment
+import Boltzmann.Molecule.Cutting.Prop1218UpperPairLowerGeometry
+import Boltzmann.Molecule.Cutting.Prop1218UpperSingleLowerGeometry
 import Boltzmann.Molecule.Cutting.Prop122
 import Boltzmann.Molecule.Cutting.Prop122Component
 import Boltzmann.Molecule.Cutting.Prop122Down
