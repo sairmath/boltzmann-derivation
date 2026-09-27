@@ -4403,6 +4403,11 @@ import Boltzmann.Molecule.Cutting.Prop132UpperPhaseComplete
 import Boltzmann.Molecule.Cutting.Prop132UpperPhaseGeometry
 import Boltzmann.Molecule.Cutting.Prop132UpperRound
 import Boltzmann.Molecule.Cutting.Prop133ConnectionComponents
+import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeActualMarks
+import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeComponentCount
+import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeFirstMark
+import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeNoTwo
+import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeSourceMarks
 import Boltzmann.Molecule.Cutting.Prop133ConnectionOriginalPowers
 import Boltzmann.Molecule.Cutting.Prop133ConnectionPowerConstants
 import Boltzmann.Molecule.Cutting.Prop133DetachedUpperGeometry
@@ -4417,6 +4422,7 @@ import Boltzmann.Molecule.Cutting.Prop133ManyUpperConnections
 import Boltzmann.Molecule.Cutting.Prop133PreprocessedDualGain
 import Boltzmann.Molecule.Cutting.Prop133UpperConnectionOriginalPowers
 import Boltzmann.Molecule.Cutting.Prop133UpperConnectionPowerConstants
+import Boltzmann.Molecule.Cutting.Prop133UpperCutFixedPorts
 import Boltzmann.Molecule.Cutting.Proposition104
 import Boltzmann.Molecule.Cutting.Proposition1124
 import Boltzmann.Molecule.Cutting.Proposition1210
@@ -5376,6 +5382,10 @@ import Boltzmann.Molecule.Definition317GeometricPrefixCollisionEmbedding
 import Boltzmann.Molecule.Definition317GeometricPrefixTruncatedGate
 import Boltzmann.Molecule.Definition317GeometricPrescription
 import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
+import Boltzmann.Molecule.Definition317RelativeActualPrefixEvents
+import Boltzmann.Molecule.Definition317RelativeActualPrefixPairs
+import Boltzmann.Molecule.Definition317RelativePrefixEvents
+import Boltzmann.Molecule.Definition317RelativePrefixPairs
 import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.Definition320AtomFreeClusterPremiseFreeObstruction
 import Boltzmann.Molecule.Definition320AtomFreeFixedRootFiberObstruction
