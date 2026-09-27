@@ -4354,6 +4354,7 @@ import Boltzmann.Molecule.Cutting.Prop132OneConnectionLabels
 import Boltzmann.Molecule.Cutting.Prop132OriginalCharge
 import Boltzmann.Molecule.Cutting.Prop132OriginalComplete
 import Boltzmann.Molecule.Cutting.Prop132OriginalGain
+import Boltzmann.Molecule.Cutting.Prop132OriginalGoodGain
 import Boltzmann.Molecule.Cutting.Prop132OutsideTwoCharge
 import Boltzmann.Molecule.Cutting.Prop132PairRetention
 import Boltzmann.Molecule.Cutting.Prop132PendingAccounting
@@ -4376,6 +4377,11 @@ import Boltzmann.Molecule.Cutting.Prop132UpperLoopPendingCharge
 import Boltzmann.Molecule.Cutting.Prop132UpperPhaseComplete
 import Boltzmann.Molecule.Cutting.Prop132UpperPhaseGeometry
 import Boltzmann.Molecule.Cutting.Prop132UpperRound
+import Boltzmann.Molecule.Cutting.Prop133ConnectionComponents
+import Boltzmann.Molecule.Cutting.Prop133ConnectionOriginalPowers
+import Boltzmann.Molecule.Cutting.Prop133ConnectionPowerConstants
+import Boltzmann.Molecule.Cutting.Prop133LowerConnected
+import Boltzmann.Molecule.Cutting.Prop133ManyConnectionComponents
 import Boltzmann.Molecule.Cutting.Proposition104
 import Boltzmann.Molecule.Cutting.Proposition1124
 import Boltzmann.Molecule.Cutting.Proposition1210
