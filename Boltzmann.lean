@@ -1694,6 +1694,7 @@ import Boltzmann.HardSphere.Equation571InitialForestUniqueness
 import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
 import Boltzmann.HardSphere.Equation587OriginalClassSections
 import Boltzmann.HardSphere.Equation587OriginalRecursiveChoices
+import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
 import Boltzmann.HardSphere.Equation587RegularSequenceTransport
 import Boltzmann.HardSphere.Equation588AllEligiblePortRedirection
 import Boltzmann.HardSphere.Equation588AllRootSequenceInheritedKernel
@@ -4316,6 +4317,9 @@ import Boltzmann.Molecule.Cutting.Prop132TwoConnectionLabels
 import Boltzmann.Molecule.Cutting.Prop132TwoConnections
 import Boltzmann.Molecule.Cutting.Prop132UpperAnchor
 import Boltzmann.Molecule.Cutting.Prop132UpperCut
+import Boltzmann.Molecule.Cutting.Prop132UpperCutGeometry
+import Boltzmann.Molecule.Cutting.Prop132UpperFocusRun
+import Boltzmann.Molecule.Cutting.Prop132UpperPhaseGeometry
 import Boltzmann.Molecule.Cutting.Proposition104
 import Boltzmann.Molecule.Cutting.Proposition1124
 import Boltzmann.Molecule.Cutting.Proposition1210
