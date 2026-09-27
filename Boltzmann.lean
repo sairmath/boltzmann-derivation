@@ -3930,8 +3930,12 @@ import Boltzmann.Molecule.Cutting.PieceShape
 import Boltzmann.Molecule.Cutting.PostCutAdjacency
 import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
 import Boltzmann.Molecule.Cutting.Prop1213Bounds
+import Boltzmann.Molecule.Cutting.Prop1213ThinBoundaryBonds
 import Boltzmann.Molecule.Cutting.Prop1213YComponents
 import Boltzmann.Molecule.Cutting.Prop1213YForest
+import Boltzmann.Molecule.Cutting.Prop1213YPhysicalBoundary
+import Boltzmann.Molecule.Cutting.Prop1213YUniqueAttachment
+import Boltzmann.Molecule.Cutting.Prop1213YUpperAttachment
 import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
 import Boltzmann.Molecule.Cutting.Prop1215ActualBandFullGoodGain
 import Boltzmann.Molecule.Cutting.Prop1215ActualBandGCount
@@ -4006,6 +4010,7 @@ import Boltzmann.Molecule.Cutting.Prop1215IsolatedSweepEntry
 import Boltzmann.Molecule.Cutting.Prop1215Options
 import Boltzmann.Molecule.Cutting.Prop1215OriginalCountedLowerSeed
 import Boltzmann.Molecule.Cutting.Prop1215OriginalPartnerCleanup
+import Boltzmann.Molecule.Cutting.Prop1215OriginalSelectedYCleanup
 import Boltzmann.Molecule.Cutting.Prop1215OriginalYLine
 import Boltzmann.Molecule.Cutting.Prop1215OriginalYSource
 import Boltzmann.Molecule.Cutting.Prop1215SelectedPartnerCleanup
