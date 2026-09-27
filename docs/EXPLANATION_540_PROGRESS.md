@@ -1,0 +1,5 @@
+# Explanation batch 540: Construct original and native Reduction Two from one actual source
+
+Generate one actual N, trace and canonical indices, retaining all batch-536 source laws. For a genuine same-view selection with upper/lower physical layers among the selected refinement, derive the forests and generate one actual inner prefix and dense cleanup. Construct its current Reduction 2 internally, materialize that same V once, and derive native Reduction 2 and the original layer-G lower-count bound. No second cleanup, separately chosen indices, final count oracle or upstream Reduction 2 is supplied. Original Opt1Geometry, actual regularity/no-two-segment data, selector and original numeric constants/reduction assumptions remain explicit. The numerical original Four budget and full original-D (12.11) composition remain open.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

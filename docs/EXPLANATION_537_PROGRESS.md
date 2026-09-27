@@ -1,0 +1,5 @@
+# Explanation batch 537: Construct Reduction Two on the same actual dense cleanup
+
+Generate batch 521's actual original-selected-Y cleanup once. Bound its literal full-upper count using the actual numerical upper thin estimate from batch 535; use the same concrete good family with its 0.8 rhoThird density to obtain rhoThird/4. All four Reduction 2 fields are constructed on the same retained V, retaining all original cost, G, exact density and chronology conclusions. Actual source fiber laws, forests, regularity/no-two-segment data, genuine selector, original Reduction 1/constants and original Opt1Geometry remain explicit. No final numerical upper-bound or Reduction 2 oracle is an input. The numerical original Four budget and whole (12.11) remain open.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

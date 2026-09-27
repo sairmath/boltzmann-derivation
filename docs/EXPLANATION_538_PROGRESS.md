@@ -1,0 +1,5 @@
+# Explanation batch 538: Generate one actual source and its Reduction Two cleanup
+
+Generate the batch-536 actual N, trace and canonical indices once, retaining its complete structural and numerical contract. For any genuine same-view selector with upper/lower physical layers among the requested refined layers, derive both thin forests from those same indices. Apply batch 537 with the same internally obtained fiber laws and original deletion budget. The actual cleanup, full original component/cost conclusions, concrete dense family and complete Reduction 2 are generated internally. Selector, original Opt1Geometry, actual regularity/no-two-segment data and original reduction/constant inputs remain explicit; no assumed count, forest, successful run or Reduction 2 is introduced.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

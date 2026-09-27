@@ -41238,3 +41238,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1213_actual_selected_steps_le_total_recollisions
 #print axioms Boltzmann.HardSphere.q1213_actual_selected_upper_component_bound
 #print axioms Boltzmann.HardSphere.q1213_exists_actual_selected_numeric_source
+#print axioms Boltzmann.HardSphere.q1215_actual_original_reduction_two_cleanup
+#print axioms Boltzmann.HardSphere.q1215_exists_actual_original_reduction_two_source
+#print axioms Boltzmann.HardSphere.q1218_actual_current_native_entry
+#print axioms Boltzmann.HardSphere.q1218_exists_actual_original_native_source
