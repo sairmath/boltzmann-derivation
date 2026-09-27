@@ -1,0 +1,5 @@
+# Explanation batch 608: Actual selected Y survives both boundary sweeps
+
+On the same two boundary-only traces, derives the initial Y freedom from literal Definition 12.13 and actual thin order, preserves it through the first sweep and isolated selection, then through the closing sweep. All actual Y atoms remain, all their ports have no fixed ends, every Y atom has degree four, and the original two-zone Opt1MonoInvariant holds at the same terminal state. Empty deletion is derived from the whole-band identity. No Opt1Geometry, all-port segment-zone premise, assumed Y survival or fixed-end invariant is used. The literal Y equality is a source identification; transport of this identification through an earlier free-band cut remains separate.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
