@@ -3957,6 +3957,7 @@ import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownSourceBudget
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeAttachments
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeBoundaryCount
+import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentBoundary
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexForest
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
@@ -3970,6 +3971,9 @@ import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeVTransport
 import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpComponents
 import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpperBound
+import Boltzmann.Molecule.Cutting.Prop1215ActualGivenGoodBondFamily
+import Boltzmann.Molecule.Cutting.Prop1215ActualGoodBondSurvival
+import Boltzmann.Molecule.Cutting.Prop1215ActualGoodConnectionDensity
 import Boltzmann.Molecule.Cutting.Prop1215ActualInnerPrefix
 import Boltzmann.Molecule.Cutting.Prop1215ActualIsolatedDownEntry
 import Boltzmann.Molecule.Cutting.Prop1215ActualOption1IsolatedDownTrace
@@ -4018,11 +4022,13 @@ import Boltzmann.Molecule.Cutting.Prop1215LowerComponentLineExit
 import Boltzmann.Molecule.Cutting.Prop1215OneBoundaryLineOwner
 import Boltzmann.Molecule.Cutting.Prop1215Options
 import Boltzmann.Molecule.Cutting.Prop1215OriginalCountedLowerSeed
+import Boltzmann.Molecule.Cutting.Prop1215OriginalDenseCleanup
 import Boltzmann.Molecule.Cutting.Prop1215OriginalPartnerCleanup
 import Boltzmann.Molecule.Cutting.Prop1215OriginalSelectedYCleanup
 import Boltzmann.Molecule.Cutting.Prop1215OriginalYLine
 import Boltzmann.Molecule.Cutting.Prop1215OriginalYSource
 import Boltzmann.Molecule.Cutting.Prop1215SelectedComponentLower
+import Boltzmann.Molecule.Cutting.Prop1215SelectedGoodBondFamily
 import Boltzmann.Molecule.Cutting.Prop1215SelectedLineCrossing
 import Boltzmann.Molecule.Cutting.Prop1215SelectedLineTarget
 import Boltzmann.Molecule.Cutting.Prop1215SelectedOriginalBond
