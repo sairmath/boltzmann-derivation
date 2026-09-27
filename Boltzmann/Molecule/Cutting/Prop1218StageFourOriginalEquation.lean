@@ -29,6 +29,11 @@ private theorem dimension_upsilon_bound (d : ℕ) : (d : ℝ) * upsilon d ≤ 1 
   rw [upsilon_eq]
   exact (mul_inv_le_iff₀ (by positivity : (0 : ℝ) < (3 : ℝ) ^ (d + 1))).mpr (by simpa using power)
 
+/-- The dimension-weighted upsilon bound used in both terminal and early
+large-branch arithmetic. -/
+theorem p1218_dimension_mul_upsilon_le_one (d : ℕ) : (d : ℝ) * upsilon d ≤ 1 :=
+  dimension_upsilon_bound d
+
 private theorem stageFour_original_small_arithmetic
     (d : ℕ) {rho cThree cFour cFive G F H X K : ℝ}
     (rhoNonneg : 0 ≤ rho) (cThreeNonneg : 0 ≤ cThree⁻¹)
