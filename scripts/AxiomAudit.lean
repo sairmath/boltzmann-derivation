@@ -41171,3 +41171,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.q1213_thin_boundary_bond_line_injective
 #print axioms Boltzmann.Molecule.RawIncidence.q1213_actual_Y_unique_upper_attachment
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_original_selected_Y_canonical_cleanup
+#print axioms Boltzmann.Molecule.RawIncidence.q1213_actual_Y_captures_S2
+#print axioms Boltzmann.Molecule.RawIncidence.q1213_actual_Y_captures_S3
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_selected_lines_source
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_S3_component_meets_lower
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_line_crosses_from_lower_to_upper
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_S3_original_attached_bond
