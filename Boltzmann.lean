@@ -2751,6 +2751,7 @@ import Boltzmann.HardSphere.Section5ActualGeometricPrefix
 import Boltzmann.HardSphere.Section5ActualHistoryReplayNaturality
 import Boltzmann.HardSphere.Section5ActualReductionReplayAgreement
 import Boltzmann.HardSphere.Section5ActualReductionReplayView
+import Boltzmann.HardSphere.Section5ActualResidualCurrentLayer
 import Boltzmann.HardSphere.Section5ActualSourcePieceBottom
 import Boltzmann.HardSphere.Section5ActualSourcePieceComposition
 import Boltzmann.HardSphere.Section5ActualSourcePieceState
@@ -2919,6 +2920,7 @@ import Boltzmann.HardSphere.Section5TopologicalInteractions
 import Boltzmann.HardSphere.Section5TopologicalPaperTimeChoice
 import Boltzmann.HardSphere.Section5TopologicalPaperWeight
 import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+import Boltzmann.HardSphere.Section5WholeResidualSourcePair
 import Boltzmann.HardSphere.SelectedOAtomOwnerRegion
 import Boltzmann.HardSphere.SelectedPairEuclideanTable
 import Boltzmann.HardSphere.SeparatedProfileFirstTime
@@ -3759,6 +3761,7 @@ import Boltzmann.Molecule.AllLineAtomPrefixSubmoleculeRealization
 import Boltzmann.Molecule.AllLineAtomPrefixTraversal
 import Boltzmann.Molecule.AllLineAtomPrefixTraversalCoverage
 import Boltzmann.Molecule.AllLineAtomPrefixValence
+import Boltzmann.Molecule.AllODeletionCurrentLayerLines
 import Boltzmann.Molecule.AllODeletionEndDecoration
 import Boltzmann.Molecule.AllODeletionLayerParent
 import Boltzmann.Molecule.AllODeletionLocalClockCoordinates
@@ -3920,6 +3923,7 @@ import Boltzmann.Molecule.Cutting.PostCutAdjacency
 import Boltzmann.Molecule.Cutting.Prop1213Bounds
 import Boltzmann.Molecule.Cutting.Prop1215ActualCleanupComponentCount
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
+import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeFullComponents
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeUpRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
@@ -5496,6 +5500,7 @@ import Boltzmann.Molecule.Definition317RelativePrefixEarlyTimeCut
 import Boltzmann.Molecule.Definition317RelativePrefixEvents
 import Boltzmann.Molecule.Definition317RelativePrefixLayerReadback
 import Boltzmann.Molecule.Definition317RelativePrefixPairs
+import Boltzmann.Molecule.Definition317ResidualActiveLines
 import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.Definition320AtomFreeClusterPremiseFreeObstruction
 import Boltzmann.Molecule.Definition320AtomFreeFixedRootFiberObstruction
