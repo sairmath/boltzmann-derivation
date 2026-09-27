@@ -41217,3 +41217,14 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1213_original_physical_component_crossing
 #print axioms Boltzmann.HardSphere.q1213_original_physical_line_crossing
 #print axioms Boltzmann.HardSphere.q1213_original_physical_component_count
+#print axioms Boltzmann.HardSphere.q1213_actual_prefix_line_occurs
+#print axioms Boltzmann.HardSphere.q1213_actual_prefix_line_crosses
+#print axioms Boltzmann.HardSphere.q1213_actual_prefix_crossing_lines
+#print axioms Boltzmann.HardSphere.q1213_actual_prefix_crossing_count
+#print axioms Boltzmann.HardSphere.q1213_actual_prefix_root_count
+#print axioms Boltzmann.HardSphere.q1213_physical_recollision_eq_cluster_sum
+#print axioms Boltzmann.HardSphere.q1213_actual_prefix_physical_recollision_eq
+#print axioms Boltzmann.HardSphere.q1213_actual_prefix_layer_recollisions_eq
+#print axioms Boltzmann.HardSphere.q1213_actual_prefix_total_recollisions_eq
+#print axioms Boltzmann.HardSphere.q1213_actual_prefix_rho_eq
+#print axioms Boltzmann.HardSphere.q1213_actual_prefix_layer_selection_reduction
