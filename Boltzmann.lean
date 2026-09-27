@@ -1347,6 +1347,7 @@ import Boltzmann.HardSphere.Contact
 import Boltzmann.HardSphere.ContactBoundaryNull
 import Boltzmann.HardSphere.ContactTubeHalfThresholdGain
 import Boltzmann.HardSphere.ContactTubeRealPowerGain
+import Boltzmann.HardSphere.Definition322323ActualOperatorIntegral
 import Boltzmann.HardSphere.Definition43ActualAllComponentBounds
 import Boltzmann.HardSphere.Definition43ActualTerminalComponentBounds
 import Boltzmann.HardSphere.Definition43CanonicalWordGate
