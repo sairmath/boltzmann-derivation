@@ -91,7 +91,7 @@ private theorem p1218_pair_region_card_le
     omega
 
 /-- Pure aggregation of a capacity on this same assignment and step list. -/
-private theorem p1218_pairContactWeight_le_of_capacity
+theorem p1218_pairContactWeight_le_of_capacity
     {ι : Type*} [Fintype ι] (A : Finset M.Atom)
     (R : M.proposition1217Run)
     (events : ι → Finset M.Atom × Finset M.Atom)
@@ -126,7 +126,7 @@ private theorem p1218_pairContactWeight_le_of_capacity
 
 /-- Exceptional weight is bounded by all actual Two records inside A,
 without restricting that counter to atoms of old degree four. -/
-private theorem p1218_exceptionContactWeight_le_of_capacity
+theorem p1218_exceptionContactWeight_le_of_capacity
     (hpath : M.LinePathWellFormed) (hreg : M.IsRegular)
     {ι : Type*} [Fintype ι] (S L A : Finset M.Atom)
     (R : M.proposition1217Run)
