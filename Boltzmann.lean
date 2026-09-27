@@ -4309,6 +4309,8 @@ import Boltzmann.Molecule.Cutting.Prop124Sequence
 import Boltzmann.Molecule.Cutting.Prop125Choice1
 import Boltzmann.Molecule.Cutting.Prop125Choice3
 import Boltzmann.Molecule.Cutting.Prop129Transfer
+import Boltzmann.Molecule.Cutting.Prop132ActualCrossingDegree
+import Boltzmann.Molecule.Cutting.Prop132ActualPairCharge
 import Boltzmann.Molecule.Cutting.Prop132BoundaryCounts
 import Boltzmann.Molecule.Cutting.Prop132BrokenCrossingSegments
 import Boltzmann.Molecule.Cutting.Prop132CleanupRetention
@@ -4316,10 +4318,14 @@ import Boltzmann.Molecule.Cutting.Prop132CrowdedForestBudget
 import Boltzmann.Molecule.Cutting.Prop132CrowdedRun
 import Boltzmann.Molecule.Cutting.Prop132CrowdedSegmentLabels
 import Boltzmann.Molecule.Cutting.Prop132CrowdedSegments
+import Boltzmann.Molecule.Cutting.Prop132FocusCutHistory
+import Boltzmann.Molecule.Cutting.Prop132FocusFixedTop
 import Boltzmann.Molecule.Cutting.Prop132FocusForest
+import Boltzmann.Molecule.Cutting.Prop132FocusStepGeometry
 import Boltzmann.Molecule.Cutting.Prop132FourBudget
 import Boltzmann.Molecule.Cutting.Prop132IncidenceForestCount
 import Boltzmann.Molecule.Cutting.Prop132LowerDown
+import Boltzmann.Molecule.Cutting.Prop132LowerPairTrigger
 import Boltzmann.Molecule.Cutting.Prop132OriginalComplete
 import Boltzmann.Molecule.Cutting.Prop132PairRetention
 import Boltzmann.Molecule.Cutting.Prop132Postprocessing
