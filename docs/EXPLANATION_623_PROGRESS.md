@@ -1,0 +1,5 @@
+# Explanation batch 623: Original selector produces the same canonical strong cleanup
+
+Construct batch 618's original-selector actual free-band prefix exactly once, then append batch 622's zero-Four cleanup on that precise terminal state. Preserve both literal boundary traces, every four-block endpoint and exact step list, original outside/isolated cost bounds, the unchanged original Y preimage and its free ports/degree four. The appended run has the same Four count. Derive canonicality before and after cleanup, full-upper component bounds against the original pre-band source, and the strong final lower-component alternative plus its original lower-component condition. No Opt1Geometry, output Y reselection, final Reduction 2 premise or assumed final numerical bound is used. The G and good-connection density interfaces remain open.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
