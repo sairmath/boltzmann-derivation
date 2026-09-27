@@ -3842,6 +3842,7 @@ import Boltzmann.Molecule.CollisionEventClusterRank
 import Boltzmann.Molecule.CompatibleRouteLinearSpace
 import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
 import Boltzmann.Molecule.CompletedCandidateInitialBottomPhases
+import Boltzmann.Molecule.CompletedCandidateTerminalPieces
 import Boltzmann.Molecule.CompletedPrescribedReduction
 import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
 import Boltzmann.Molecule.ComponentRestriction
@@ -3924,6 +3925,7 @@ import Boltzmann.Molecule.Cutting.PieceShape
 import Boltzmann.Molecule.Cutting.PostCutAdjacency
 import Boltzmann.Molecule.Cutting.Prop1213Bounds
 import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
+import Boltzmann.Molecule.Cutting.Prop1215ActualBandOriginalGoodGain
 import Boltzmann.Molecule.Cutting.Prop1215ActualCleanupComponentCount
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeFullComponents
@@ -5473,6 +5475,7 @@ import Boltzmann.Molecule.Definition317ActualGridRelativePrefix
 import Boltzmann.Molecule.Definition317ActualPositiveBandPrefix
 import Boltzmann.Molecule.Definition317ActualRelativePrefix
 import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
+import Boltzmann.Molecule.Definition317CandidateBoundaryCarriers
 import Boltzmann.Molecule.Definition317CausalAtomDecoder
 import Boltzmann.Molecule.Definition317EndDecoration
 import Boltzmann.Molecule.Definition317FirstBandPrefixGeometry
@@ -7158,6 +7161,7 @@ import Boltzmann.Molecule.TotalRetainedBottomSource
 import Boltzmann.Molecule.TrajectoryInitialMaximalPiece
 import Boltzmann.Molecule.TrajectoryInitialPieceNoOutgoingCollision
 import Boltzmann.Molecule.TrajectoryMaximalPieceThroughTime
+import Boltzmann.Molecule.TrajectoryPieceClosedHistoryCarrier
 import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
 import Boltzmann.Molecule.TrajectoryPieceEmbedding
 import Boltzmann.Molecule.TrajectoryPieceIntervalMaximality
