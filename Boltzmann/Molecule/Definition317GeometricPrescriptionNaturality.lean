@@ -264,25 +264,26 @@ private theorem historyContinuation_conjugate
 mapped atom subset and reindexed closed history. This retains the full
 all-line realization, induced edge forms, seriality, clipped layers and
 partial first band; no regularity or reachable-prefix premise is needed. -/
-theorem definition317GeometricPrefix_map_iff
+theorem definition317GeometricPrefix_particles_iff
     {d : ℕ} {epsilon : ℝ} (tau : ℝ≥0)
     (sourceLabels : NormalizedLineLabeling source.incidence)
     (targetLabels : NormalizedLineLabeling target.incidence)
-    (compatible : iso.NormalizedLineLabelingCompatible sourceLabels targetLabels)
+    (particles : Fin source.incidence.lineCount ≃ Fin target.incidence.lineCount)
+    (compatible : ∀ line, targetLabels (iso.incidenceIso.lineEquiv line) = particles (sourceLabels line))
     {terminal : ℝ≥0} (history : TrajectoryHistory d source.incidence.lineCount terminal)
     (completed : AtomSubmolecule source) :
     Definition317GeometricPrefix (epsilon := epsilon) tau targetLabels
-        (finiteLabelHistoryEquiv iso.lineFinEquiv terminal history)
+        (finiteLabelHistoryEquiv particles terminal history)
         (completed.map iso.incidenceIso.atomEquiv.toEmbedding) ↔
       Definition317GeometricPrefix (epsilon := epsilon) tau sourceLabels history completed := by
-  have conjugate := historyContinuation_conjugate iso.lineFinEquiv history
+  have conjugate := historyContinuation_conjugate particles history
   constructor
   · intro hprefix
     have inverseCompatible : ∀ line,
         sourceLabels (iso.symm.incidenceIso.lineEquiv line) =
-          iso.lineFinEquiv.symm (targetLabels line) := by
+          particles.symm (targetLabels line) := by
       intro line
-      apply iso.lineFinEquiv.injective
+      apply particles.injective
       rw [Equiv.apply_symm_apply]
       have h := compatible (iso.incidenceIso.lineEquiv.symm line)
       rw [Equiv.apply_symm_apply] at h
@@ -298,9 +299,97 @@ theorem definition317GeometricPrefix_map_iff
     simpa only [back] using transported
   · exact iso.geometricPrefix_transport sourceLabels targetLabels compatible conjugate
 
+/-- The finite next-atom gate uses the actual physical particle chart. -/
+private theorem prescribedGate_particles_iff
+    (sourceLabels : NormalizedLineLabeling source.incidence)
+    (targetLabels : NormalizedLineLabeling target.incidence)
+    (particles : Fin source.incidence.lineCount ≃ Fin target.incidence.lineCount)
+    (naming : ∀ line, targetLabels (iso.incidenceIso.lineEquiv line) = particles (sourceLabels line))
+    (completed : AtomSubmolecule source) (pair : DistinctParticlePair source.incidence.lineCount) :
+    MoleculePrescribedGate target targetLabels (completed.map iso.incidenceIso.atomEquiv.toEmbedding)
+        (distinctLabelPairCongr particles pair) ↔
+      MoleculePrescribedGate source sourceLabels completed pair := by
+  have intersects (atom : source.incidence.Atom) :
+      NormalizedParticlePairIntersectsAtAtom target targetLabels
+          (distinctLabelPairCongr particles pair) (iso.incidenceIso.atomEquiv atom) ↔
+        NormalizedParticlePairIntersectsAtAtom source sourceLabels pair atom := by
+    constructor
+    · rintro ⟨first, second, hpair, hfirst, hsecond⟩
+      obtain ⟨first, rfl⟩ := iso.incidenceIso.lineEquiv.surjective first
+      obtain ⟨second, rfl⟩ := iso.incidenceIso.lineEquiv.surjective second
+      refine ⟨first, second, ?_,
+        (iso.incidenceIso.atomOnLine_iff atom first).mp hfirst,
+        (iso.incidenceIso.atomOnLine_iff atom second).mp hsecond⟩
+      apply (sym2CongrEquiv particles).injective
+      change Sym2.map particles pair.1 =
+        Sym2.map particles (Sym2.mk (sourceLabels first) (sourceLabels second))
+      simpa only [distinctLabelPairCongr_coe, Sym2.map_mk, naming first, naming second] using hpair
+    · rintro ⟨first, second, hpair, hfirst, hsecond⟩
+      refine ⟨iso.incidenceIso.lineEquiv first, iso.incidenceIso.lineEquiv second, ?_,
+        iso.incidenceIso.atomOnLine hfirst, iso.incidenceIso.atomOnLine hsecond⟩
+      change Sym2.map particles pair.1 = _
+      rw [hpair, Sym2.map_mk, naming first, naming second]
+  constructor
+  · rintro ⟨atom, ready, onLines⟩
+    obtain ⟨atom, rfl⟩ := iso.incidenceIso.atomEquiv.surjective atom
+    exact ⟨atom, (iso.isEnabledNextCollisionAtom_map_iff completed atom).mp ready,
+      (intersects atom).mp onLines⟩
+  · rintro ⟨atom, ready, onLines⟩
+    exact ⟨iso.incidenceIso.atomEquiv atom,
+      (iso.isEnabledNextCollisionAtom_map_iff completed atom).mpr ready,
+      (intersects atom).mpr onLines⟩
+
 /-- The genuine geometric governing Boolean is covariant under the
 complete molecule-data isomorphism and compatible physical line charts.
 This holds for every admissible closed history and every queried pair. -/
+theorem definition317GeometricGoverning_particles
+    {d : ℕ} {epsilon : ℝ} (tau : ℝ≥0)
+    (sourceLabels : NormalizedLineLabeling source.incidence)
+    (targetLabels : NormalizedLineLabeling target.incidence)
+    (particles : Fin source.incidence.lineCount ≃ Fin target.incidence.lineCount)
+    (compatible : ∀ line, targetLabels (iso.incidenceIso.lineEquiv line) = particles (sourceLabels line))
+    (terminal : ℝ≥0) (history : AdmissibleHistory d source.incidence.lineCount epsilon terminal)
+    (pair : DistinctParticlePair source.incidence.lineCount) :
+    definition317GeometricGoverning tau sourceLabels terminal history pair =
+      definition317GeometricGoverning tau targetLabels terminal
+        (admissibleHistoryEquiv particles epsilon terminal history)
+        (distinctLabelPairCongr particles pair) := by
+  apply Bool.eq_iff_iff.mpr
+  rw [definition317GeometricGoverning_eq_true_iff,
+    definition317GeometricGoverning_eq_true_iff]
+  constructor
+  · rintro ⟨completed, hp, hg⟩
+    exact ⟨completed.map iso.incidenceIso.atomEquiv.toEmbedding,
+      (iso.definition317GeometricPrefix_particles_iff tau sourceLabels targetLabels particles compatible
+        history.1 completed).mpr hp,
+      (iso.prescribedGate_particles_iff sourceLabels targetLabels particles compatible completed pair).mpr hg⟩
+  · rintro ⟨completed, hp, hg⟩
+    let original := completed.map iso.incidenceIso.atomEquiv.symm.toEmbedding
+    have mapped : original.map iso.incidenceIso.atomEquiv.toEmbedding = completed := by
+      ext atom
+      simp only [original, Finset.mem_map_equiv, Equiv.symm_symm, Equiv.apply_symm_apply]
+    rw [← mapped] at hp hg
+    exact ⟨original,
+      (iso.definition317GeometricPrefix_particles_iff tau sourceLabels targetLabels particles compatible
+        history.1 original).mp hp,
+      (iso.prescribedGate_particles_iff sourceLabels targetLabels particles compatible original pair).mp hg⟩
+
+/-- Specialization to the finite-coordinate chart induced by the molecule isomorphism. -/
+theorem definition317GeometricPrefix_map_iff
+    {d : ℕ} {epsilon : ℝ} (tau : ℝ≥0)
+    (sourceLabels : NormalizedLineLabeling source.incidence)
+    (targetLabels : NormalizedLineLabeling target.incidence)
+    (compatible : iso.NormalizedLineLabelingCompatible sourceLabels targetLabels)
+    {terminal : ℝ≥0} (history : TrajectoryHistory d source.incidence.lineCount terminal)
+    (completed : AtomSubmolecule source) :
+    Definition317GeometricPrefix (epsilon := epsilon) tau targetLabels
+        (finiteLabelHistoryEquiv iso.lineFinEquiv terminal history)
+        (completed.map iso.incidenceIso.atomEquiv.toEmbedding) ↔
+      Definition317GeometricPrefix (epsilon := epsilon) tau sourceLabels history completed :=
+  iso.definition317GeometricPrefix_particles_iff tau sourceLabels targetLabels
+    iso.lineFinEquiv compatible history completed
+
+/-- The original isomorphism-chart API is unchanged. -/
 theorem definition317GeometricGoverning_iso
     {d : ℕ} {epsilon : ℝ} (tau : ℝ≥0)
     (sourceLabels : NormalizedLineLabeling source.incidence)
@@ -311,26 +400,9 @@ theorem definition317GeometricGoverning_iso
     definition317GeometricGoverning tau sourceLabels terminal history pair =
       definition317GeometricGoverning tau targetLabels terminal
         (admissibleHistoryEquiv iso.lineFinEquiv epsilon terminal history)
-        (distinctLabelPairCongr iso.lineFinEquiv pair) := by
-  apply Bool.eq_iff_iff.mpr
-  rw [definition317GeometricGoverning_eq_true_iff,
-    definition317GeometricGoverning_eq_true_iff]
-  constructor
-  · rintro ⟨completed, hp, hg⟩
-    exact ⟨completed.map iso.incidenceIso.atomEquiv.toEmbedding,
-      (iso.definition317GeometricPrefix_map_iff tau sourceLabels targetLabels compatible
-        history.1 completed).mpr hp,
-      (iso.moleculePrescribedGate_map_iff sourceLabels targetLabels compatible completed pair).mpr hg⟩
-  · rintro ⟨completed, hp, hg⟩
-    let original := completed.map iso.incidenceIso.atomEquiv.symm.toEmbedding
-    have mapped : original.map iso.incidenceIso.atomEquiv.toEmbedding = completed := by
-      ext atom
-      simp only [original, Finset.mem_map_equiv, Equiv.symm_symm, Equiv.apply_symm_apply]
-    rw [← mapped] at hp hg
-    exact ⟨original,
-      (iso.definition317GeometricPrefix_map_iff tau sourceLabels targetLabels compatible
-        history.1 original).mp hp,
-      (iso.moleculePrescribedGate_map_iff sourceLabels targetLabels compatible original pair).mp hg⟩
+        (distinctLabelPairCongr iso.lineFinEquiv pair) :=
+  iso.definition317GeometricGoverning_particles tau sourceLabels targetLabels
+    iso.lineFinEquiv compatible terminal history pair
 
 end MoleculeDataIso
 
