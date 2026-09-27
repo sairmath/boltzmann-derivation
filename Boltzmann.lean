@@ -2802,6 +2802,7 @@ import Boltzmann.HardSphere.Section5FullBoundedMarkedClassSum
 import Boltzmann.HardSphere.Section5FullBoundedMarkedSupport
 import Boltzmann.HardSphere.Section5GeometricCSourceNaturality
 import Boltzmann.HardSphere.Section5GeometricCSourceWeight
+import Boltzmann.HardSphere.Section5GeometricCompletedSplit
 import Boltzmann.HardSphere.Section5GeometricFlowInjection
 import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
 import Boltzmann.HardSphere.Section5GeometricOperatorProduct
@@ -2813,6 +2814,10 @@ import Boltzmann.HardSphere.Section5GeometricSourceStages
 import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
 import Boltzmann.HardSphere.Section5GeometricSpliceInitialReadback
 import Boltzmann.HardSphere.Section5GeometricSupportAssembly
+import Boltzmann.HardSphere.Section5GeometricSupportClockReadback
+import Boltzmann.HardSphere.Section5GeometricSupportHistory
+import Boltzmann.HardSphere.Section5GeometricSupportedAssembly
+import Boltzmann.HardSphere.Section5GeometricSupportedStages
 import Boltzmann.HardSphere.Section5InitialForestRelabeling
 import Boltzmann.HardSphere.Section5LiteralForestAllODomain
 import Boltzmann.HardSphere.Section5LiteralForestPieceWeightIntrinsic
@@ -4364,6 +4369,7 @@ import Boltzmann.Molecule.Cutting.Prop132OneConnectionLabels
 import Boltzmann.Molecule.Cutting.Prop132OriginalCharge
 import Boltzmann.Molecule.Cutting.Prop132OriginalComplete
 import Boltzmann.Molecule.Cutting.Prop132OriginalDualGain
+import Boltzmann.Molecule.Cutting.Prop132OriginalDualGoodGain
 import Boltzmann.Molecule.Cutting.Prop132OriginalGain
 import Boltzmann.Molecule.Cutting.Prop132OriginalGoodGain
 import Boltzmann.Molecule.Cutting.Prop132OutsideTwoCharge
@@ -4397,8 +4403,18 @@ import Boltzmann.Molecule.Cutting.Prop132UpperRound
 import Boltzmann.Molecule.Cutting.Prop133ConnectionComponents
 import Boltzmann.Molecule.Cutting.Prop133ConnectionOriginalPowers
 import Boltzmann.Molecule.Cutting.Prop133ConnectionPowerConstants
+import Boltzmann.Molecule.Cutting.Prop133DetachedUpperGeometry
+import Boltzmann.Molecule.Cutting.Prop133DetachedUpperPreprocessing
+import Boltzmann.Molecule.Cutting.Prop133DetachedUpperTerminal
+import Boltzmann.Molecule.Cutting.Prop133IsolatedContextRun
+import Boltzmann.Molecule.Cutting.Prop133IsolatedContextShapes
+import Boltzmann.Molecule.Cutting.Prop133IsolatedUpperRemainder
 import Boltzmann.Molecule.Cutting.Prop133LowerConnected
 import Boltzmann.Molecule.Cutting.Prop133ManyConnectionComponents
+import Boltzmann.Molecule.Cutting.Prop133ManyUpperConnections
+import Boltzmann.Molecule.Cutting.Prop133PreprocessedDualGain
+import Boltzmann.Molecule.Cutting.Prop133UpperConnectionOriginalPowers
+import Boltzmann.Molecule.Cutting.Prop133UpperConnectionPowerConstants
 import Boltzmann.Molecule.Cutting.Proposition104
 import Boltzmann.Molecule.Cutting.Proposition1124
 import Boltzmann.Molecule.Cutting.Proposition1210
