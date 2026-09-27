@@ -41180,3 +41180,10 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_S3_original_bond_embedding
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_S3_original_bond_count
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_free_selected_bond_family
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_thin_selected_bond_family
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_selected_bond_family_cleanup_survives
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_lower_component_line_exit
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_S3_lower_physical_lt
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_not_S1_meets_upper_middle
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_one_boundary_lower_component_line_owner
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_noncounted_lower_boundary_singleton

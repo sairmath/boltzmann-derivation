@@ -3978,6 +3978,8 @@ import Boltzmann.Molecule.Cutting.Prop1215ActualOption1StrongCleanup
 import Boltzmann.Molecule.Cutting.Prop1215ActualOption1ZeroCleanup
 import Boltzmann.Molecule.Cutting.Prop1215ActualOutputSegmentZones
 import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
+import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedBondFamily
+import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedBondSurvival
 import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedFullUp
 import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedLines
 import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedYCleanup
@@ -4010,6 +4012,8 @@ import Boltzmann.Molecule.Cutting.Prop1215InnerTraceStrongCleanup
 import Boltzmann.Molecule.Cutting.Prop1215InnerTraceYAttachment
 import Boltzmann.Molecule.Cutting.Prop1215IsolatedCutGuards
 import Boltzmann.Molecule.Cutting.Prop1215IsolatedSweepEntry
+import Boltzmann.Molecule.Cutting.Prop1215LowerComponentLineExit
+import Boltzmann.Molecule.Cutting.Prop1215OneBoundaryLineOwner
 import Boltzmann.Molecule.Cutting.Prop1215Options
 import Boltzmann.Molecule.Cutting.Prop1215OriginalCountedLowerSeed
 import Boltzmann.Molecule.Cutting.Prop1215OriginalPartnerCleanup
@@ -4018,6 +4022,7 @@ import Boltzmann.Molecule.Cutting.Prop1215OriginalYLine
 import Boltzmann.Molecule.Cutting.Prop1215OriginalYSource
 import Boltzmann.Molecule.Cutting.Prop1215SelectedComponentLower
 import Boltzmann.Molecule.Cutting.Prop1215SelectedLineCrossing
+import Boltzmann.Molecule.Cutting.Prop1215SelectedLineTarget
 import Boltzmann.Molecule.Cutting.Prop1215SelectedOriginalBond
 import Boltzmann.Molecule.Cutting.Prop1215SelectedOriginalBondCount
 import Boltzmann.Molecule.Cutting.Prop1215SelectedPartnerCleanup
