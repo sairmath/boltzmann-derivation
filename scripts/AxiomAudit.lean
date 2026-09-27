@@ -41312,3 +41312,5 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1215_actual_selected_original_cost_bound
 #print axioms Boltzmann.HardSphere.q1215_actual_original_numeric_four_cleanup
 #print axioms Boltzmann.HardSphere.q1218_exists_actual_original_numeric_native_source
+#print axioms Boltzmann.HardSphere.q1215_actual_selected_outer_cost_bound
+#print axioms Boltzmann.HardSphere.q1215_actual_selected_whole_good_composition
