@@ -58,6 +58,9 @@ an assertion that an arbitrary untransported global boundary family is
 label invariant: the queried target conventions are explicitly constructed
 through the actual edge maps. Entries at other leaves are irrelevant to
 the particular tree's original recursive weight, as proved by readback.
+The subsequent [contact-null boundary independence](CHAPTER5_ORIGINAL_FIXED_BOUNDARY_PROGRESS.md)
+derives AE comparisons for arbitrary specified fixed families on both sides;
+that extension uses a new null-event argument, not pointwise invariance.
 
 `sectionDeletions` constructs every target representative's actual deletion
 from the supplied original family on the EXISTING class quotients. The
