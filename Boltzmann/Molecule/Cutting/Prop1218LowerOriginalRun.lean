@@ -158,6 +158,50 @@ private theorem lower_tally_original_run
     obtain ⟨b, _, rfl⟩ := Finset.mem_image.mp alive
     exact selected b
 
+/-- The existing actual free MD algorithm and literal chronological replay
+use only source geometry. The same original full-component budget pays its
+Four outputs; physical goodness can be established after further replay. -/
+theorem p1218_lower_actual_free_raw_original_run
+    (data : MoleculeData) (wf : data.WellFormed)
+    (regular : data.incidence.IsRegular) (noTwo : data.incidence.NoTwoOvSegments)
+    (hbond : data.incidence.BondOrientationWellFormed)
+    (U : data.incidence.proposition1217UD) (whole : U.state = Finset.univ)
+    (noReverse : ∀ a ∈ U.lower, ∀ b ∈ U.upper, ¬ data.incidence.Parent a b)
+    (proper : data.incidence.proposition1218StageThreeOvProper hbond U.state U.lower) :
+    let free := generalCutOutputData data wf U.lower true
+    let native := (generalCutOutputData_wellFormed data wf U.lower true).linePathWellFormed.bondOrientation
+    let atoms := generalCutOutputAtomEquiv data wf U.lower true
+    let decode := fun a : free.incidence.Atom => (atoms a).val
+    ∃ (T : free.incidence.proposition1217Tally) (P : data.incidence.proposition1217Run),
+      T.start = Finset.univ ∧ free.incidence.proposition1218LowerFinishTrace native Finset.univ T.steps ∧
+      (∀ sa ∈ T.steps, free.incidence.PieceIsThree sa.1 sa.2 ∨ free.incidence.PieceIsFour sa.1 sa.2 ∨
+        free.incidence.PieceIsThirtyThree sa.1 sa.2) ∧
+      T.fourCount ≤ Nat.card {c : data.incidence.BondComponent U.lower //
+        data.incidence.r106IsFullIn U.state (data.incidence.componentOfClass U.lower c)} ∧
+      P.start = U.state ∧ P.remaining = U.upper ∧
+      P.steps = T.steps.map (fun sa => (Finset.univ \ (U.lower \ sa.1.image decode), sa.2.image decode)) ∧
+      P.fourCount = T.fourCount ∧
+      P.fourCount ≤ Nat.card {c : data.incidence.BondComponent U.lower //
+        data.incidence.r106IsFullIn U.state (data.incidence.componentOfClass U.lower c)} ∧
+      (∀ sa ∈ P.steps, data.incidence.PieceIsThree sa.1 sa.2 ∨ data.incidence.PieceIsFour sa.1 sa.2 ∨
+        data.incidence.PieceIsThirtyThree sa.1 sa.2) ∧
+      (∀ sa ∈ P.steps, sa.2 ⊆ U.lower) := by
+  intro free native atoms decode
+  let wfFree := generalCutOutputData_wellFormed data wf U.lower true
+  obtain ⟨T, start, trace, shapes, nativeBudget, _degrees⟩ :=
+    p1218_lower_finish_original_budget wfFree.linePathWellFormed wfFree.parentAcyclic
+      (GeneralCutOutputRegular.generalCutOutputData_isRegular data wf U.lower regular true)
+      (p1218_actual_output_noTwoOvSegments data wf noTwo U.lower true)
+      wfFree.atomsHaveTwoTopPorts wfFree.atomsHaveTwoBottomPorts native
+      (p1218_lower_actual_free_proper data wf hbond U whole noReverse proper)
+  have originalBudget := nativeBudget.trans (p1218_lower_actual_free_full_budget data wf hbond U whole noReverse)
+  obtain ⟨P, pStart, pEnd, pSteps, pFour, pShapes, pInside⟩ :=
+    lower_tally_original_run data wf regular U.lower T start shapes
+  refine ⟨T, P, start, trace, shapes, originalBudget, pStart.trans whole.symm, ?_,
+    pSteps, pFour, pFour.le.trans originalBudget, pShapes, pInside⟩
+  rw [pEnd, ← whole]
+  exact p1218_state_sdiff_lower U
+
 /-- Stage 5's actual free lower output is completely cut by the original
 algorithm with its actual physical D, trace, Four budget and good 33B.
 The source UD properness and weak count generate all native prerequisites,
