@@ -2737,6 +2737,7 @@ import Boltzmann.HardSphere.Section5OriginalAllOReplayNaturality
 import Boltzmann.HardSphere.Section5OriginalUnsignedIntegralNaturality
 import Boltzmann.HardSphere.Section5OriginalUnsignedOperatorNaturality
 import Boltzmann.HardSphere.Section5PhysicalAllowedMultiplierReconstruction
+import Boltzmann.HardSphere.Section5PhysicalClusterProductTrajectory
 import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
 import Boltzmann.HardSphere.Section5PhysicalCreatedCarrierConstruction
 import Boltzmann.HardSphere.Section5PhysicalCreatedIndicatorReadback
@@ -3811,6 +3812,9 @@ import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
 import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
+import Boltzmann.Molecule.Cutting.Prop1218LowerFinish
+import Boltzmann.Molecule.Cutting.Prop1218LowerFinishCycle
+import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
 import Boltzmann.Molecule.Cutting.Prop1218LowerFullBudget
 import Boltzmann.Molecule.Cutting.Prop1218LowerFullNormalize
 import Boltzmann.Molecule.Cutting.Prop1218LowerFullSingle
