@@ -4417,7 +4417,11 @@ import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeComponentCount
 import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeComponentDown
 import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeFamilyDown
 import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeFirstMark
+import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeLowerComplete
+import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeNativeGain
 import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeNoTwo
+import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeOriginalPowers
+import Boltzmann.Molecule.Cutting.Prop133ConnectionFreePowerConstants
 import Boltzmann.Molecule.Cutting.Prop133ConnectionFreeSourceMarks
 import Boltzmann.Molecule.Cutting.Prop133ConnectionOriginalPowers
 import Boltzmann.Molecule.Cutting.Prop133ConnectionPowerConstants
@@ -4425,6 +4429,7 @@ import Boltzmann.Molecule.Cutting.Prop133DetachedUpperGeometry
 import Boltzmann.Molecule.Cutting.Prop133DetachedUpperPreprocessing
 import Boltzmann.Molecule.Cutting.Prop133DetachedUpperTerminal
 import Boltzmann.Molecule.Cutting.Prop133DownCountedReplay
+import Boltzmann.Molecule.Cutting.Prop133FreeTallyNoExceptional
 import Boltzmann.Molecule.Cutting.Prop133IsolatedContextRun
 import Boltzmann.Molecule.Cutting.Prop133IsolatedContextShapes
 import Boltzmann.Molecule.Cutting.Prop133IsolatedUpperRemainder
@@ -4433,11 +4438,16 @@ import Boltzmann.Molecule.Cutting.Prop133ManyConnectionComponents
 import Boltzmann.Molecule.Cutting.Prop133ManyUpperConnections
 import Boltzmann.Molecule.Cutting.Prop133NativeFixedGeometry
 import Boltzmann.Molecule.Cutting.Prop133NativeFixedPairReplay
+import Boltzmann.Molecule.Cutting.Prop133NativeManyLower
 import Boltzmann.Molecule.Cutting.Prop133NativeMarkedDown
+import Boltzmann.Molecule.Cutting.Prop133NativeOriginal
 import Boltzmann.Molecule.Cutting.Prop133PreprocessedDualGain
+import Boltzmann.Molecule.Cutting.Prop133UnifiedPowerThreshold
 import Boltzmann.Molecule.Cutting.Prop133UpperConnectionOriginalPowers
 import Boltzmann.Molecule.Cutting.Prop133UpperConnectionPowerConstants
 import Boltzmann.Molecule.Cutting.Prop133UpperCutFixedPorts
+import Boltzmann.Molecule.Cutting.Prop133UpperFreeUp
+import Boltzmann.Molecule.Cutting.Prop133UpperNativeBudget
 import Boltzmann.Molecule.Cutting.Proposition104
 import Boltzmann.Molecule.Cutting.Proposition1124
 import Boltzmann.Molecule.Cutting.Proposition1210
@@ -5401,6 +5411,9 @@ import Boltzmann.Molecule.Definition317GeometricPrescription
 import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
 import Boltzmann.Molecule.Definition317RelativeActualPrefixEvents
 import Boltzmann.Molecule.Definition317RelativeActualPrefixPairs
+import Boltzmann.Molecule.Definition317RelativeLineBoundary
+import Boltzmann.Molecule.Definition317RelativeLineInterval
+import Boltzmann.Molecule.Definition317RelativeLineSegment
 import Boltzmann.Molecule.Definition317RelativePrefixEarlyClockAE
 import Boltzmann.Molecule.Definition317RelativePrefixEarlyCoverage
 import Boltzmann.Molecule.Definition317RelativePrefixEarlyIdentity
