@@ -2920,6 +2920,7 @@ import Boltzmann.HardSphere.Section5TopologicalInteractions
 import Boltzmann.HardSphere.Section5TopologicalPaperTimeChoice
 import Boltzmann.HardSphere.Section5TopologicalPaperWeight
 import Boltzmann.HardSphere.Section5TopologicalPenroseSource
+import Boltzmann.HardSphere.Section5WholeResidualLocalContact
 import Boltzmann.HardSphere.Section5WholeResidualSourcePair
 import Boltzmann.HardSphere.SelectedOAtomOwnerRegion
 import Boltzmann.HardSphere.SelectedPairEuclideanTable
@@ -3924,8 +3925,12 @@ import Boltzmann.Molecule.Cutting.Prop1213Bounds
 import Boltzmann.Molecule.Cutting.Prop1215ActualCleanupComponentCount
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeFullComponents
+import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeSourceBudget
+import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeSourceRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeUpRun
+import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
 import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownRun
+import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownSourceBudget
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeDownRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
