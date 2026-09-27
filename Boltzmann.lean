@@ -746,6 +746,7 @@ import Boltzmann.Estimates.Prop1213ActualComponentReflection
 import Boltzmann.Estimates.Prop1213ActualComponentSource
 import Boltzmann.Estimates.Prop1213ActualIntrinsicThinCount
 import Boltzmann.Estimates.Prop1213ActualIntrinsicThinSource
+import Boltzmann.Estimates.Prop1213ActualLineExceptions
 import Boltzmann.Estimates.Prop1213ActualNumericSource
 import Boltzmann.Estimates.Prop1213ActualPrefixAtomLoss
 import Boltzmann.Estimates.Prop1213ActualPrefixCrossing
@@ -759,8 +760,10 @@ import Boltzmann.Estimates.Prop1213ActualTotalComponentGrowth
 import Boltzmann.Estimates.Prop1213ActualTotalRootDefect
 import Boltzmann.Estimates.Prop1213ActualUpperNumeric
 import Boltzmann.Estimates.Prop1213ActualZeroFiber
+import Boltzmann.Estimates.Prop1213ClosedSubsetOwners
 import Boltzmann.Estimates.Prop1213OriginalPhysicalCrossing
 import Boltzmann.Estimates.Prop1213PhysicalCompleteCount
+import Boltzmann.Estimates.Prop1213PhysicalOwnerConnection
 import Boltzmann.Estimates.Prop1215ActualReductionTwoCleanup
 import Boltzmann.Estimates.Prop1215ActualReductionTwoSource
 import Boltzmann.Estimates.Prop1215ActualSelectedThinSource
