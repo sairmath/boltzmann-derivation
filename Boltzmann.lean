@@ -3975,6 +3975,7 @@ import Boltzmann.Molecule.Cutting.Prop1218ActualLargeResidual
 import Boltzmann.Molecule.Cutting.Prop1218ActualOption1CompleteGain
 import Boltzmann.Molecule.Cutting.Prop1218ActualOption1NativeEntry
 import Boltzmann.Molecule.Cutting.Prop1218ActualOption1OriginalNativeEntry
+import Boltzmann.Molecule.Cutting.Prop1218ActualOption1PrefixEquation
 import Boltzmann.Molecule.Cutting.Prop1218ActualOption1SourceGain
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
@@ -4074,6 +4075,7 @@ import Boltzmann.Molecule.Cutting.Prop1218MainudX1Components
 import Boltzmann.Molecule.Cutting.Prop1218NativeAlternativeDichotomy
 import Boltzmann.Molecule.Cutting.Prop1218NativeOriginalGainReplay
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
+import Boltzmann.Molecule.Cutting.Prop1218OptionOnePowerConstants
 import Boltzmann.Molecule.Cutting.Prop1218OriginalPowerConstants
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 import Boltzmann.Molecule.Cutting.Prop1218RegionActionBarrier
