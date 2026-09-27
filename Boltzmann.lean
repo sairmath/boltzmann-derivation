@@ -2824,6 +2824,7 @@ import Boltzmann.HardSphere.Section5GeometricOperatorProduct
 import Boltzmann.HardSphere.Section5GeometricOperatorReadback
 import Boltzmann.HardSphere.Section5GeometricPieceOperators
 import Boltzmann.HardSphere.Section5GeometricSourceAEPropagation
+import Boltzmann.HardSphere.Section5GeometricSourceGateCompatibility
 import Boltzmann.HardSphere.Section5GeometricSourceNullImages
 import Boltzmann.HardSphere.Section5GeometricSourceStages
 import Boltzmann.HardSphere.Section5GeometricSourceStagesAE
@@ -2832,6 +2833,7 @@ import Boltzmann.HardSphere.Section5GeometricSupportAssembly
 import Boltzmann.HardSphere.Section5GeometricSupportClockReadback
 import Boltzmann.HardSphere.Section5GeometricSupportHistory
 import Boltzmann.HardSphere.Section5GeometricSupportedAssembly
+import Boltzmann.HardSphere.Section5GeometricSupportedGate
 import Boltzmann.HardSphere.Section5GeometricSupportedPrefix
 import Boltzmann.HardSphere.Section5GeometricSupportedStages
 import Boltzmann.HardSphere.Section5GeometricSupportedTail
@@ -3915,6 +3917,9 @@ import Boltzmann.Molecule.Cutting.PieceShape
 import Boltzmann.Molecule.Cutting.PostCutAdjacency
 import Boltzmann.Molecule.Cutting.Prop1213Bounds
 import Boltzmann.Molecule.Cutting.Prop1215ActualCleanupComponentCount
+import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeUpRun
+import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
+import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpComponents
 import Boltzmann.Molecule.Cutting.Prop1215ActualOption1StrongCleanup
 import Boltzmann.Molecule.Cutting.Prop1215ActualOption1ZeroCleanup
@@ -3960,6 +3965,7 @@ import Boltzmann.Molecule.Cutting.Prop1218ActualFixedOriginalPairGood
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPairClassification
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPartition
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
+import Boltzmann.Molecule.Cutting.Prop1218ActualFixedRunReplay
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedTallyReplay
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUDGeometry
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUpperTwoCount
