@@ -1,0 +1,5 @@
+# Explanation batch 642: Actual physical source uses the original V alternative
+
+The same generated original cutoff, actual refinement trace, current molecule N, thin indices, selector and literal original SplittingData transport now accept the printed Proposition 12.17 remaining alternative on original Definition 12.14 V. The terminal alternative is derived through batch 641; the same boundary-only prefix, strong cleanup, native Reduction 2, density family and whole-tally equation are retained. No terminal weak-count bound, Opt1Geometry or replacement D/Y is assumed. This is still conditional on the present-lower case, the standing current Reduction 1 and the printed alternative; the complementary weak case and absent-lower case remain open.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
