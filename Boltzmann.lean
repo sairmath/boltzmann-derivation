@@ -3809,6 +3809,11 @@ import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
 import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
+import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
+import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperCut
+import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperPair
+import Boltzmann.Molecule.Cutting.Prop1218LowerPairRun
+import Boltzmann.Molecule.Cutting.Prop1218LowerProperSingle
 import Boltzmann.Molecule.Cutting.Prop1218MainudSets
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
