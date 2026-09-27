@@ -41327,3 +41327,11 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1213_actual_selected_terminal_avoidance_bound
 #print axioms Boltzmann.HardSphere.q1213_actual_selected_definition1212_exists
 #print axioms Boltzmann.HardSphere.q1218_exists_actual_selectable_equation_source
+#print axioms Boltzmann.HardSphere.q1218_exists_actual_regular_selectable_equation_source
+#print axioms Boltzmann.HardSphere.q1218_actual_oDeletion_noTwo
+#print axioms Boltzmann.HardSphere.q1218_actual_prefix_noTwo
+#print axioms Boltzmann.HardSphere.q1218_exists_actual_original_noTwo_equation_source
+#print axioms Boltzmann.HardSphere.q1218_actual_prefix_clock
+#print axioms Boltzmann.HardSphere.q1218_actual_prefix_regularContact
+#print axioms Boltzmann.HardSphere.q1218_actual_prefix_phase
+#print axioms Boltzmann.HardSphere.q1218_actual_prefix_strictParentOrder
