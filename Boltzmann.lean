@@ -3766,6 +3766,9 @@ import Boltzmann.Molecule.BareModifiedFiniteHistoryNullImage
 import Boltzmann.Molecule.CMoleculeCSkeleton
 import Boltzmann.Molecule.CMoleculeCollisionLineGraph
 import Boltzmann.Molecule.CMoleculeReduction
+import Boltzmann.Molecule.CanonicalCReductionIncidence
+import Boltzmann.Molecule.CanonicalCReductionIncidenceIso
+import Boltzmann.Molecule.CanonicalCReductionUniqueness
 import Boltzmann.Molecule.CanonicalComponentRestrictionAllRecovery
 import Boltzmann.Molecule.CanonicalComponentRestrictionFlattening
 import Boltzmann.Molecule.CanonicalComponentRestrictionFlatteningPhysical
@@ -4311,6 +4314,8 @@ import Boltzmann.Molecule.Cutting.Prop132Preprocessing
 import Boltzmann.Molecule.Cutting.Prop132SegmentDegreeCharge
 import Boltzmann.Molecule.Cutting.Prop132TwoConnectionLabels
 import Boltzmann.Molecule.Cutting.Prop132TwoConnections
+import Boltzmann.Molecule.Cutting.Prop132UpperAnchor
+import Boltzmann.Molecule.Cutting.Prop132UpperCut
 import Boltzmann.Molecule.Cutting.Proposition104
 import Boltzmann.Molecule.Cutting.Proposition1124
 import Boltzmann.Molecule.Cutting.Proposition1210
