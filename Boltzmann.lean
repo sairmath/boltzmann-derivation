@@ -3842,6 +3842,7 @@ import Boltzmann.Molecule.Clusters
 import Boltzmann.Molecule.CollisionEventClusterRank
 import Boltzmann.Molecule.CompatibleRouteLinearSpace
 import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
+import Boltzmann.Molecule.CompletedCandidateClosedCollisionIncidence
 import Boltzmann.Molecule.CompletedCandidateClosedPieceEquiv
 import Boltzmann.Molecule.CompletedCandidateInitialBottomPhases
 import Boltzmann.Molecule.CompletedCandidateTerminalPieces
@@ -4010,6 +4011,7 @@ import Boltzmann.Molecule.Cutting.Prop1218ActualOption1NativeEntry
 import Boltzmann.Molecule.Cutting.Prop1218ActualOption1OriginalNativeEntry
 import Boltzmann.Molecule.Cutting.Prop1218ActualOption1PrefixEquation
 import Boltzmann.Molecule.Cutting.Prop1218ActualOption1SourceGain
+import Boltzmann.Molecule.Cutting.Prop1218ActualOutputGoodHistory
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
@@ -7167,6 +7169,7 @@ import Boltzmann.Molecule.TrajectoryInitialMaximalPiece
 import Boltzmann.Molecule.TrajectoryInitialPieceNoOutgoingCollision
 import Boltzmann.Molecule.TrajectoryMaximalPieceThroughTime
 import Boltzmann.Molecule.TrajectoryPieceClosedHistoryCarrier
+import Boltzmann.Molecule.TrajectoryPieceClosedHistoryGerms
 import Boltzmann.Molecule.TrajectoryPieceCollisionSideBounds
 import Boltzmann.Molecule.TrajectoryPieceEmbedding
 import Boltzmann.Molecule.TrajectoryPieceIntervalMaximality
