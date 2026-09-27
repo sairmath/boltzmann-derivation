@@ -1,5 +1,7 @@
 # Chapters 4–5: completed work, reuse points and remaining proofs
 
+> **Chapter 4 audit update (2026-09-27).** The [complete Chapter 4 source-to-proof audit](CHAPTER4_CLOSURE_AUDIT.md) covers all five parts of Proposition 4.5, the original Proposition 4.7 domain, and (4.9)–(4.18)/(3.14). Its actual proof route is closed under the paper's AE convention and the confirmed particle-count reading of (4.2). All 25 modules in that audit are present unchanged in published main `9a8b430031d25b88016268eec3ecdfd5c72bed21`. The earlier documentation batch described below is now published in C1051, including the two formerly missing notes.
+
 Status audited on 2026-09-27 against published main and its remote readback
 `9eb5c3226277fdff06392436e82ec7116b1f5a2c`. The author snapshot was
 `792b64cd918583b0ef9f6e8feeb612d4cf9abab1`. All 38 scoped proof modules

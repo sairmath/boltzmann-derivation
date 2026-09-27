@@ -1,5 +1,7 @@
 # Actual Chapter 4 correlations and the pending Chapter 13 integration
 
+> **Whole-chapter audit (2026-09-27).** [Chapter 4 closure audit](CHAPTER4_CLOSURE_AUDIT.md) now records every source item, including all five parts of Proposition 4.5. The actual Chapter 4 route is closed; the qualifications below preserve AE scope and separate Chapter 5 obligations.
+
 > **Completion audit update (2026-09-27).** C991 passed integration review and was published at `f1b57a54dbb543abe15b1efb59ea6f74c492ee16`. Its Chapter 4 actual construction remains present byte-for-byte in the audited published main. See [current completion and reuse status](CHAPTER45_COMPLETION_AND_REUSE_STATUS.md); the final publication sentence below is a historical pre-publication condition, now satisfied.
 
 ## Actual Chapter 4 construction
