@@ -3837,10 +3837,12 @@ import Boltzmann.Molecule.CanonicalRestrictionFlatteningEdgeReader
 import Boltzmann.Molecule.CanonicalSelectedCutPortFiber
 import Boltzmann.Molecule.ChronologicalStrictPastPrefix
 import Boltzmann.Molecule.Classification
+import Boltzmann.Molecule.ClosedHistoryMaximalPieceEquiv
 import Boltzmann.Molecule.Clusters
 import Boltzmann.Molecule.CollisionEventClusterRank
 import Boltzmann.Molecule.CompatibleRouteLinearSpace
 import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
+import Boltzmann.Molecule.CompletedCandidateClosedPieceEquiv
 import Boltzmann.Molecule.CompletedCandidateInitialBottomPhases
 import Boltzmann.Molecule.CompletedCandidateTerminalPieces
 import Boltzmann.Molecule.CompletedPrescribedReduction
@@ -3942,6 +3944,8 @@ import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpComponents
 import Boltzmann.Molecule.Cutting.Prop1215ActualOption1StrongCleanup
 import Boltzmann.Molecule.Cutting.Prop1215ActualOption1ZeroCleanup
 import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedFullUp
+import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandComposition
+import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
 import Boltzmann.Molecule.Cutting.Prop1215ActualUpDownComposition
 import Boltzmann.Molecule.Cutting.Prop1215ActualYAttachment
 import Boltzmann.Molecule.Cutting.Prop1215CleanupCanonicalTransport
@@ -3995,6 +3999,7 @@ import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceBond
+import Boltzmann.Molecule.Cutting.Prop1218ActualFreePieceForms
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeReplayGoodB
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeReplayLower
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
