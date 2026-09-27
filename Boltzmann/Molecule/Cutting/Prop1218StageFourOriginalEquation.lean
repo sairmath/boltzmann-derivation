@@ -61,6 +61,30 @@ private theorem stageFour_original_small_arithmetic
   have positiveScale : 0 ≤ upsilon d * rho := mul_nonneg positive rhoNonneg
   nlinarith
 
+/-- The same small-branch arithmetic pays an additional source prefix
+cost. The coefficient is explicit and requires no sign assumption on it. -/
+theorem p1218_stageFour_small_arithmetic_with_prefix
+    (d : ℕ) {rho cThree cFour cFive earlier G F H X K : ℝ}
+    (rhoNonneg : 0 ≤ rho) (cThreeNonneg : 0 ≤ cThree⁻¹)
+    (fourBound : F ≤ (earlier + 2 * cThree⁻¹ + 20 * cFive⁻¹ + upsilon d ^ 2 / 1000000) * rho)
+    (crossings : rho / 7 ≤ K) (weakBound : K ≤ 6 * G + 2 * (H + X))
+    (fullBound : H ≤ 10 * cFive⁻¹ * rho)
+    (small : X ≤ upsilon d ^ 2 / 1000000 * rho)
+    (stageFourConstants : 20 * cFive⁻¹ * rho ≤ rho / 42)
+    (constants : cFour⁻¹ ≤ upsilon d / 2 * (upsilon d ^ 2 / 10000000) -
+      (d : ℝ) * (earlier + 3 * cThree⁻¹ + 20 * cFive⁻¹)) :
+    cFour⁻¹ * rho ≤ upsilon d / 2 * G - (d : ℝ) * F := by
+  have adjustedCost : F - earlier * rho ≤
+      (2 * cThree⁻¹ + 20 * cFive⁻¹ + upsilon d ^ 2 / 1000000) * rho := by nlinarith
+  have adjustedConstants : ((cFour⁻¹ + (d : ℝ) * earlier)⁻¹)⁻¹ ≤
+      upsilon d / 2 * (upsilon d ^ 2 / 10000000) - (d : ℝ) * (3 * cThree⁻¹ + 20 * cFive⁻¹) := by
+    rw [inv_inv]
+    nlinarith
+  have result := stageFour_original_small_arithmetic d rhoNonneg cThreeNonneg adjustedCost
+    crossings weakBound fullBound small stageFourConstants adjustedConstants
+  rw [inv_inv] at result
+  nlinarith
+
 /-- Starting from the Stage 4 source assumptions, construct an actual
 original-input tally satisfying (12.26), with every preprocessing Four
 charged under the displayed hierarchy and with the same original D. -/

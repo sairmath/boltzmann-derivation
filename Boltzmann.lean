@@ -3965,6 +3965,8 @@ import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218OriginalPowerConstants
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 import Boltzmann.Molecule.Cutting.Prop1218RegionActionBarrier
+import Boltzmann.Molecule.Cutting.Prop1218RetainedPrefixEquation
+import Boltzmann.Molecule.Cutting.Prop1218RetainedStageFourDichotomy
 import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneCleanupLoss
 import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneFour
 import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneOriginalRun
@@ -4225,6 +4227,7 @@ import Boltzmann.Molecule.Cutting.Prop1218StageTwoTwoMarks
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpRun
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpShapes
 import Boltzmann.Molecule.Cutting.Prop1218StageTwoUpper
+import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixSmallSource
 import Boltzmann.Molecule.Cutting.Prop1218StagesOneThreePhysicalSource
 import Boltzmann.Molecule.Cutting.Prop1218UpperLowerCycle
 import Boltzmann.Molecule.Cutting.Prop1218UpperLowerSegment
