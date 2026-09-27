@@ -41307,3 +41307,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1213_actual_trimmed_middle_eq
 #print axioms Boltzmann.HardSphere.q1213_actual_selected_band_PL_ascents
 #print axioms Boltzmann.HardSphere.q1213_actual_has_eta_of_some
+#print axioms Boltzmann.HardSphere.q1213_actual_selected_closed_component_bound
+#print axioms Boltzmann.HardSphere.q1213_actual_selected_middle_without_Y_bound
+#print axioms Boltzmann.HardSphere.q1215_actual_selected_original_cost_bound
+#print axioms Boltzmann.HardSphere.q1215_actual_original_numeric_four_cleanup

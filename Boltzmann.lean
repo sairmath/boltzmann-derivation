@@ -743,6 +743,7 @@ import Boltzmann.Estimates.ProjectedClockLogLoss
 import Boltzmann.Estimates.Prop1213ActualAscentContext
 import Boltzmann.Estimates.Prop1213ActualAscentInventory
 import Boltzmann.Estimates.Prop1213ActualBandPLAscent
+import Boltzmann.Estimates.Prop1213ActualClosedNumeric
 import Boltzmann.Estimates.Prop1213ActualCompletedIntrinsicIndex
 import Boltzmann.Estimates.Prop1213ActualComponentGrowth
 import Boltzmann.Estimates.Prop1213ActualComponentReflection
@@ -752,6 +753,7 @@ import Boltzmann.Estimates.Prop1213ActualIntervalRegion
 import Boltzmann.Estimates.Prop1213ActualIntrinsicThinCount
 import Boltzmann.Estimates.Prop1213ActualIntrinsicThinSource
 import Boltzmann.Estimates.Prop1213ActualLineExceptions
+import Boltzmann.Estimates.Prop1213ActualMiddleNumeric
 import Boltzmann.Estimates.Prop1213ActualNumericSource
 import Boltzmann.Estimates.Prop1213ActualPLAscent
 import Boltzmann.Estimates.Prop1213ActualPrefixAtomLoss
@@ -777,6 +779,8 @@ import Boltzmann.Estimates.Prop1213DisjointRootDefects
 import Boltzmann.Estimates.Prop1213OriginalPhysicalCrossing
 import Boltzmann.Estimates.Prop1213PhysicalCompleteCount
 import Boltzmann.Estimates.Prop1213PhysicalOwnerConnection
+import Boltzmann.Estimates.Prop1215ActualFourSourceBudget
+import Boltzmann.Estimates.Prop1215ActualNumericFourCleanup
 import Boltzmann.Estimates.Prop1215ActualReductionTwoCleanup
 import Boltzmann.Estimates.Prop1215ActualReductionTwoSource
 import Boltzmann.Estimates.Prop1215ActualSelectedThinSource
