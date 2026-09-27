@@ -3873,6 +3873,7 @@ import Boltzmann.Molecule.Cutting.Prop1218MainudAnchorCount
 import Boltzmann.Molecule.Cutting.Prop1218MainudClassified
 import Boltzmann.Molecule.Cutting.Prop1218MainudCleanupGeometry
 import Boltzmann.Molecule.Cutting.Prop1218MainudComplete
+import Boltzmann.Molecule.Cutting.Prop1218MainudCompletePotential
 import Boltzmann.Molecule.Cutting.Prop1218MainudComponentBounds
 import Boltzmann.Molecule.Cutting.Prop1218MainudCycleMono
 import Boltzmann.Molecule.Cutting.Prop1218MainudFocusClassification
@@ -3883,9 +3884,15 @@ import Boltzmann.Molecule.Cutting.Prop1218MainudFourAnchorX1
 import Boltzmann.Molecule.Cutting.Prop1218MainudHighestCycle
 import Boltzmann.Molecule.Cutting.Prop1218MainudLocalCycle
 import Boltzmann.Molecule.Cutting.Prop1218MainudLowerFinish
+import Boltzmann.Molecule.Cutting.Prop1218MainudLowerMarks
 import Boltzmann.Molecule.Cutting.Prop1218MainudLowerMono
 import Boltzmann.Molecule.Cutting.Prop1218MainudLowerNoFull
+import Boltzmann.Molecule.Cutting.Prop1218MainudLowerPotential
+import Boltzmann.Molecule.Cutting.Prop1218MainudPotentialTrace
+import Boltzmann.Molecule.Cutting.Prop1218MainudRepairPotential
 import Boltzmann.Molecule.Cutting.Prop1218MainudSets
+import Boltzmann.Molecule.Cutting.Prop1218MainudSinglePotential
+import Boltzmann.Molecule.Cutting.Prop1218MainudSurvivingConnections
 import Boltzmann.Molecule.Cutting.Prop1218MainudTraceGeometry
 import Boltzmann.Molecule.Cutting.Prop1218MainudTraceSelection
 import Boltzmann.Molecule.Cutting.Prop1218MainudUpperClassification
