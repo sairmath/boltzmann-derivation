@@ -1,0 +1,5 @@
+# Explanation batch 617: Same original-Y free-band canonical prefix and original costs
+
+Constructs ONE four-block boundary prefix on the actual free closed band using the unchanged original-Y preimage. Transports genuine source component selection, three forests and upper attachment clauses; derives same-terminal canonical UD, retained/free/degree-four Y and current Y attachment. Every exact chronological block and both sweep traces are preserved; outside and isolated Four costs are bounded by original pre-band-cut source counts, and the upper-component charge also returns to the original source. No Opt1Geometry or output Y reselection. Original Y source properties are explicit here and are discharged by the next original-selector adapter.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

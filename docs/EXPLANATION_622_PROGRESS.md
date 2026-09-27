@@ -1,0 +1,5 @@
+# Explanation batch 622: Actual boundary strong zero-Four cleanup
+
+From the literal terminal band partition, construct one actual current-component DOWN cleanup using the zero-attachment degree-three marks of batch 620. Its retained degrees permit the one-attachment marks of batch 621 on the same remaining state. Every final lower component has at least two intact bonds to the unchanged upper set, or exactly one such bond and a degree-three atom. The same run has zero Four cost, only Two/Three/33A pieces, unchanged retained port forms and degrees, and each removed piece belongs to an original zero-attachment current lower component. No Opt1Geometry premise, assumed final mark, replacement Y, or final numerical bound is introduced. The prefix composition and G/good-connection density bound remain subsequent work.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

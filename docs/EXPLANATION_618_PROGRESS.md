@@ -1,0 +1,5 @@
+# Explanation batch 618: Original selector drives the unchanged-Y actual free-band prefix
+
+Starts with the original Definition 12.12 upper selector, its original literal Definition 12.13 Y, actual thin order and the two original boundary forests. Derives Y middle containment, component closure, forest and both upper attachment clauses from the selector and genuine physical lifespan readers. ONE617 produces the same actual free-band prefix with unchanged Y preimage, original-source costs, exact four-block traces/chronology, whole-state terminality, Y invariants, canonical partition and current Y attachment. No old source Opt1Geometry, native Y reselection, Y forest or attachment assumptions. Strong cleanup, later good-density accounting, Red1/RemainingAlternative and global positive whole remain further work.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
