@@ -48,11 +48,15 @@ private theorem self_selected_reduction
   simp only [labelEq, definition73RealAssociatedStateTransport] at built
   exact built
 
-private theorem ae_selected_reduction_history
+/-- On one original initial conull set, every named mixed reduction agrees
+with the constructed AllO replay throughout its closed transport window.
+The source may start at any positive layer; the original clock origin is
+retained by the actual bottom-state transport. -/
+theorem ae_actualReduction_allO_selected_history
     {source target : MoleculeData} {d : ℕ}
     (deletion : AllODeletion source target) (hd : 2 ≤ d)
     {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
-    (lowest : source.layers.bounds.ellLo = 1)
+    (lowest : 1 ≤ source.layers.bounds.ellLo)
     (labels : NormalizedLineLabeling source.incidence)
     (presentations : source.incidence.Definition73AtomBranchPresentationFamily)
     (schedule : source.incidence.Definition73AtomLinearization) :
@@ -73,7 +77,7 @@ private theorem ae_selected_reduction_history
   let realization := alexanderModifiedDynamicsRegularRealization hd positive
     (section5CausalReplayGoverning (d := d) (epsilon := epsilon) targetLabels)
   let horizon := associatedTransportTime target tau.1
-  have targetLowest : target.layers.bounds.ellLo = 1 := by
+  have targetLowest : 1 ≤ target.layers.bounds.ellLo := by
     simpa only [← deletion.bounds_eq] using lowest
   have dimension : 0 < d := lt_of_lt_of_le (by decide : 0 < 2) hd
   have targetGood : ∀ᵐ z : Configuration d target.incidence.lineCount ∂volume,
@@ -207,7 +211,7 @@ theorem ae_actualReduction_allO_nativeLayer_selectedReplay
         (fun _ : Fin target.incidence.lineCount => PhasePoint d) (finCongr deletion.lineCount_eq)
   have dimension : 0 < d := lt_of_lt_of_le (by decide : 0 < 2) hd
   filter_upwards
-    [ae_selected_reduction_history deletion hd positive tau lowest labels presentations schedule,
+    [ae_actualReduction_allO_selected_history deletion hd positive tau (by omega) labels presentations schedule,
      chart.quasiMeasurePreserving.ae
        (ae_actualCertifiedReduction_all_nativeLayer_selectedReplay target dimension positive tau deletion.target_isCMolecule)]
     with initial lifted native

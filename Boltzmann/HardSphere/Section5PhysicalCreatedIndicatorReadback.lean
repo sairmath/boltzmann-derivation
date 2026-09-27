@@ -1,6 +1,7 @@
 import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525SourceOperator
 import Boltzmann.HardSphere.Section5AllOReplayReduction
 import Boltzmann.HardSphere.Section5OriginalAllOReplayNaturality
+import Boltzmann.Molecule.Section5ActualAllOLayerReplay
 
 /-!
 # Actual source-indicator readback on the original AllO replay
@@ -158,6 +159,51 @@ theorem ae_definition510PhysicalCreatedIndicator_originalAllO_readback
       Set.mem_singleton _⟩
   obtain ⟨actual, named, sameTimes⟩ := (readback {schedule.reduction.absoluteClockAtomTimes}).mp original
   exact ⟨schedule, actual, named, Set.mem_singleton_iff.mp sameTimes⟩
+
+/-- On the support of the EXISTING multiplier, the actual truncated
+partial trajectory and the constructed original AllO replay agree on the
+entire closed one-layer interval, including its terminal configuration.
+One physical-input conull set precedes all supported inputs and all times.
+The independently supplied legacy source flow is not used. -/
+theorem ae_definition510PhysicalCreatedIndicator_originalAllO_history
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    {rule : Definition51ModifiedEvolutionRule d N epsilon}
+    (truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau.1 parameters.Lambda parameters.Gamma rule)
+    (target : Definition510Equation525PhysicalCreatedRepresentative N ell s parameters s_le_N)
+    (boundary : Definition510Equation525PhysicalCreatedCarrierBoundary target) :
+    ∀ᵐ z0 : Definition51FullConfiguration d N ∂volume,
+      definition57ExactTruncatedMoleculeIndicator truncated
+        (definition510Equation525PhysicalCreatedTargetOneLayerMolecule target)
+        boundary.toExactBoundary z0 ≠ 0 →
+      ∀ query ≤ tau.1,
+        originalAllOReplay boundary.clusters.globalDeletion Identity.equivFin hd positive
+            (definition510PhysicalCreatedCanonicalInputEquiv target d z0) query =
+          definition57ExactMoleculePartialTrajectory truncated
+            (definition510Equation525PhysicalCreatedTargetOneLayerMolecule target)
+            (definition510Equation525PhysicalCreatedTargetExactAmbientRealization target) z0 query := by
+  let deleted := boundary.clusters.globalDeletion
+  let wf := target.1.wellFormed
+  have lowest : 1 ≤ target.1.data.layers.bounds.ellLo := by
+    rw [(definition510Equation525PhysicalCreatedTarget_isSingleLayerAt target).1]
+    exact definition510Equation525PhysicalCreatedTarget_layerPositive target
+  have selected := AllODeletion.Section5ActualLayer.ae_actualReduction_allO_selected_history
+    deleted.deletion hd positive tau lowest Identity.equivFin
+    wf.definition73AtomBranchPresentationFamily wf.parentAcyclic.definition73AtomLinearization
+  filter_upwards
+    [ae_definition510PhysicalCreatedIndicator_originalAllO_readback hd positive tau truncated target boundary,
+     (canonicalInput_preserves target d).quasiMeasurePreserving.ae selected]
+    with z0 support history
+  intro active query bounded
+  obtain ⟨schedule, _⟩ := support active
+  obtain ⟨_, _, _, _, same⟩ := history _ schedule.reduction
+    (partial_initial truncated target z0) (schedule_labels schedule)
+  have horizon : associatedTransportTime target.1.data tau.1 = tau.1 := by
+    simp only [associatedTransportTime, associatedLayerCount,
+      (definition510Equation525PhysicalCreatedTarget_isSingleLayerAt target).1,
+      (definition510Equation525PhysicalCreatedTarget_isSingleLayerAt target).2,
+      Nat.sub_self, zero_add, Nat.cast_one, one_mul]
+  exact funext (same query (horizon.symm ▸ bounded))
 
 end
 end Boltzmann.HardSphere
