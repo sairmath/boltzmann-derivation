@@ -55,10 +55,11 @@ old family. Arbitrary unchanged boundary families are not declared invariant.
 The complete original source carrier, leaf realization, actual boundary
 conventions, nested weight, genuine glued output, finite output image and
 complete weighted fibers now have the transport laws stated above. The
-existence of the original deletion family on the unrestricted domain,
-coverage of all target classes by the original source map, and reduction
-of each complete weighted fiber to the required single target contribution
-remain separate obligations. This batch does not prove (5.88), change its
+subsequent [faithful target coverage](CHAPTER5_ORIGINAL_TARGET_COVERAGE_PROGRESS.md)
+constructs original source witnesses for all original target classes. The
+existence of the original deletion family on the unrestricted domain and
+evaluation of each complete weighted fiber as the required target
+contribution remain separate obligations. This batch does not prove (5.88), change its
 coefficients, impose Full/consumed-free restrictions, add a source quotient,
 or infer vanishing of any original term.
 

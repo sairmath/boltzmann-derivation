@@ -68,9 +68,11 @@ family on the unrestricted domain is still not asserted.
 Complete recursive carrier, forest-realization, edge-boundary and nested
 weight reindexing are now proved in the scopes above. The subsequent
 [actual glued-output and complete fiber transport](CHAPTER5_ORIGINAL_GLUED_NATURALITY_PROGRESS.md)
-proves the genuine output law under this map. Target coverage and the total
-weighted contribution of each genuine glued fiber still need to be
-identified before the unit-coefficient target sum in (5.88) follows.
+proves the genuine output law under this map.
+[Faithful original target coverage](CHAPTER5_ORIGINAL_TARGET_COVERAGE_PROGRESS.md)
+now follows from actual cuts and source encoding. The total weighted
+contribution of each genuine glued fiber still has to be evaluated before
+the unit-coefficient target sum in (5.88) follows.
 No new quotient, Full/consumed-free restriction, changed original
 coefficient, vanishing term or family-existence claim is introduced.
 
