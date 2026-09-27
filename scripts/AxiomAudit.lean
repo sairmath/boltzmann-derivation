@@ -41320,3 +41320,6 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1218_actual_free_goodThirtyThreeA_reflect
 #print axioms Boltzmann.HardSphere.q1218_actual_free_original_reductionOne
 #print axioms Boltzmann.HardSphere.q1218_exists_actual_original_whole_gain_source
+#print axioms Boltzmann.HardSphere.q1213_actual_selected_original_density
+#print axioms Boltzmann.HardSphere.q1218_exists_actual_current_equation_source
+#print axioms Boltzmann.HardSphere.q1213_definition1212_of_upper
