@@ -743,6 +743,7 @@ import Boltzmann.Estimates.ProjectedClockLogLoss
 import Boltzmann.Estimates.Prop1213ActualAscentContext
 import Boltzmann.Estimates.Prop1213ActualAscentInventory
 import Boltzmann.Estimates.Prop1213ActualBandPLAscent
+import Boltzmann.Estimates.Prop1213ActualChosenLayers
 import Boltzmann.Estimates.Prop1213ActualClosedNumeric
 import Boltzmann.Estimates.Prop1213ActualCompletedIntrinsicIndex
 import Boltzmann.Estimates.Prop1213ActualComponentGrowth
@@ -758,6 +759,7 @@ import Boltzmann.Estimates.Prop1213ActualMiddleNumeric
 import Boltzmann.Estimates.Prop1213ActualNumericSource
 import Boltzmann.Estimates.Prop1213ActualOriginalDensity
 import Boltzmann.Estimates.Prop1213ActualPLAscent
+import Boltzmann.Estimates.Prop1213ActualPhysicalCutoff
 import Boltzmann.Estimates.Prop1213ActualPrefixAtomLoss
 import Boltzmann.Estimates.Prop1213ActualPrefixCrossing
 import Boltzmann.Estimates.Prop1213ActualPrefixExactCounts
@@ -813,6 +815,7 @@ import Boltzmann.Estimates.Prop1218ActualRealizedEquationSource
 import Boltzmann.Estimates.Prop1218ActualRealizedSplittingData
 import Boltzmann.Estimates.Prop1218ActualRegularSelectableSource
 import Boltzmann.Estimates.Prop1218ActualSelectableEquationSource
+import Boltzmann.Estimates.Prop1218ActualSelectedPhysicalSource
 import Boltzmann.Estimates.Prop1218ActualWholeGainSource
 import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
 import Boltzmann.Estimates.Proposition325CommonPageSixtyTwo
