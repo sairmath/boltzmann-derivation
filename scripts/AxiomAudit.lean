@@ -41101,3 +41101,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_option1_upZone_noTop_after_middle
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_option1_upZone_noTop_erase_two
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_option1_inner_degreeTwo_run_two
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_isolated_of_lower_descendant
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_option1_lower_noBottom_after_isolated
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_option1_guards_after_isolated
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_option1_inner_prefix
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_output_segment_atoms_original
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_output_segment_zone
