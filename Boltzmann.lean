@@ -2739,6 +2739,7 @@ import Boltzmann.HardSphere.Section5ActualGeometricAnchoredLines
 import Boltzmann.HardSphere.Section5ActualGeometricAnchoredPortPhases
 import Boltzmann.HardSphere.Section5ActualGeometricBoundary
 import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
+import Boltzmann.HardSphere.Section5ActualGeometricEarlyCutReadback
 import Boltzmann.HardSphere.Section5ActualGeometricEarlyTimeCut
 import Boltzmann.HardSphere.Section5ActualGeometricPrefix
 import Boltzmann.HardSphere.Section5ActualHistoryReplayNaturality
@@ -3964,9 +3965,12 @@ import Boltzmann.Molecule.Cutting.Prop1218ActualFreeReplayLower
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeSelectedBonds
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeTallyReplay
 import Boltzmann.Molecule.Cutting.Prop1218ActualLargeResidual
+import Boltzmann.Molecule.Cutting.Prop1218ActualOption1NativeEntry
+import Boltzmann.Molecule.Cutting.Prop1218ActualOption1SourceGain
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputNoTwo
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputSplittingData
 import Boltzmann.Molecule.Cutting.Prop1218ActualOutputState
+import Boltzmann.Molecule.Cutting.Prop1218CleanupGainComposition
 import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
 import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
@@ -4049,6 +4053,7 @@ import Boltzmann.Molecule.Cutting.Prop1218MainudWeakerCrossingBound
 import Boltzmann.Molecule.Cutting.Prop1218MainudX1Child
 import Boltzmann.Molecule.Cutting.Prop1218MainudX1Components
 import Boltzmann.Molecule.Cutting.Prop1218NativeAlternativeDichotomy
+import Boltzmann.Molecule.Cutting.Prop1218NativeOriginalGainReplay
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218OriginalPowerConstants
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
@@ -4324,7 +4329,9 @@ import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixSmallSource
 import Boltzmann.Molecule.Cutting.Prop1218StagesOneSixSource
 import Boltzmann.Molecule.Cutting.Prop1218StagesOneThreePhysicalSource
 import Boltzmann.Molecule.Cutting.Prop1218SurvivorConnections
+import Boltzmann.Molecule.Cutting.Prop1218SurvivorNativeReduction
 import Boltzmann.Molecule.Cutting.Prop1218SurvivorUDGeometry
+import Boltzmann.Molecule.Cutting.Prop1218SurvivorUpperTwo
 import Boltzmann.Molecule.Cutting.Prop1218UpperLowerCycle
 import Boltzmann.Molecule.Cutting.Prop1218UpperLowerSegment
 import Boltzmann.Molecule.Cutting.Prop1218UpperPairLowerGeometry
@@ -5429,6 +5436,7 @@ import Boltzmann.Molecule.Definition317RelativeAnchoredLineClocks
 import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefix
 import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefixAE
 import Boltzmann.Molecule.Definition317RelativeAnchoredPortPhases
+import Boltzmann.Molecule.Definition317RelativeEarlyCutPhases
 import Boltzmann.Molecule.Definition317RelativeLineBoundary
 import Boltzmann.Molecule.Definition317RelativeLineInterval
 import Boltzmann.Molecule.Definition317RelativeLineSegment
