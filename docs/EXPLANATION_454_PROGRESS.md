@@ -1,0 +1,11 @@
+# Explanation batch 454: actual selected refinement supplies same-target band geometry
+
+The published exists_actualSelectedThinRefinement_of_exactF constructor is invoked once, producing the same actual N and ODeletionPrefix from the exact-F original source. Its entire selected-layer contract is retained: completed blocks, fullness, original sum-rho deletion budget, labels through the prefix line equivalence, index cap, physical-layer partitions, disjoint thin fibers, parent order, unchosen zero-fiber semantics, selected forests, original positive-fiber component budgets, and exact zero-cluster criterion.
+
+On that same N and index family, the theorem derives every closed-band complement partition, complementary UP/DOWN no-fixed-side guard, and parent-convexity. No old erased carrier is identified with the actual O-deletion result. No forest law is asserted for unchosen layers. Source root/line exceptions, full Proposition 12.13 selection bounds and the inner Option 1 execution remain separate; whole (12.11) and general (13.13) remain open.
+
+Validation uses the fixed dependency packet supplied for ActualGlobalThinAssembly and ActualODeletionPrefixReaders. All 835 source hashes were verified. The 291 missing dependency modules were compiled with pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets in the author workspace tmp/actual-thin-dependencies; every output hash and all existing local dependency artifact hashes were verified afterward. Existing author artifacts are read through local symlinks only. No shared cache or other worktree was written. The strict new target and isolated public audit pass with this local dependency overlay, with std3 only.
+
+Layer correction: the synthesis module is located at Boltzmann/Estimates/Prop1215ActualSelectedThinSource.lean so that it may import the layer-7 actual thin producer. The proof source and public namespace are byte-for-byte unchanged by this move.
+
+Moved target and moved-import public audit pass strict/std3. The unmodified import-layer checker passes in an isolated source view containing current author sources plus the 45 pinned missing source files from the approved actual-thin packet. The raw author source tree alone cannot resolve those packet-only imports; no checker change or producer downgrade was made.
