@@ -41159,3 +41159,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_thin_band_original_G_cleanup
 #print axioms Boltzmann.Molecule.RawIncidence.q1213_actual_Y_isForest
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_selected_Y_canonical_cleanup
+#print axioms Boltzmann.Molecule.RawIncidence.q1213_actual_Y_component_closed
+#print axioms Boltzmann.Molecule.RawIncidence.q1213_actual_Y_component_selected
+#print axioms Boltzmann.Molecule.RawIncidence.q1213_actual_Y_meets_unique_line
+#print axioms Boltzmann.Molecule.RawIncidence.q1213_actual_thin_line_convex
+#print axioms Boltzmann.Molecule.RawIncidence.q1213_actual_half_open_line_convex
+#print axioms Boltzmann.Molecule.RawIncidence.q1213_actual_middle_line_convex

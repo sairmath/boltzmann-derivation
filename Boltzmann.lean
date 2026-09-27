@@ -3928,7 +3928,9 @@ import Boltzmann.Molecule.Cutting.PLAscentRecursion
 import Boltzmann.Molecule.Cutting.PLExceptions
 import Boltzmann.Molecule.Cutting.PieceShape
 import Boltzmann.Molecule.Cutting.PostCutAdjacency
+import Boltzmann.Molecule.Cutting.Prop1213ActualThinLineConvex
 import Boltzmann.Molecule.Cutting.Prop1213Bounds
+import Boltzmann.Molecule.Cutting.Prop1213YComponents
 import Boltzmann.Molecule.Cutting.Prop1213YForest
 import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
 import Boltzmann.Molecule.Cutting.Prop1215ActualBandFullGoodGain
