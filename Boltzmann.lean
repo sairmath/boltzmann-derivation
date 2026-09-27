@@ -2702,6 +2702,8 @@ import Boltzmann.HardSphere.Section5ActualAEGeometricHistory
 import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
 import Boltzmann.HardSphere.Section5ActualAETopologicalCaps
 import Boltzmann.HardSphere.Section5ActualAETopologicalEvent
+import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricGate
+import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricHistory
 import Boltzmann.HardSphere.Section5ActualCompressionPhases
 import Boltzmann.HardSphere.Section5ActualHistoryReplayNaturality
 import Boltzmann.HardSphere.Section5ActualReductionReplayAgreement
@@ -4276,7 +4278,9 @@ import Boltzmann.Molecule.Cutting.Prop124Sequence
 import Boltzmann.Molecule.Cutting.Prop125Choice1
 import Boltzmann.Molecule.Cutting.Prop125Choice3
 import Boltzmann.Molecule.Cutting.Prop129Transfer
+import Boltzmann.Molecule.Cutting.Prop132BrokenCrossingSegments
 import Boltzmann.Molecule.Cutting.Prop132CrowdedRun
+import Boltzmann.Molecule.Cutting.Prop132CrowdedSegmentLabels
 import Boltzmann.Molecule.Cutting.Prop132CrowdedSegments
 import Boltzmann.Molecule.Cutting.Prop132Preprocessing
 import Boltzmann.Molecule.Cutting.Prop132TwoConnections
