@@ -9,8 +9,12 @@ foundation are also implemented, including exact maximal oriented path/class
 equivalence, component-preserving path representatives, and Remark 3.14's
 nonnegativity theorem. Definition 3.19's four connectivity predicates are
 implemented over the induced bond components. Definition 3.10 has a certified
-one-step deletion relation and its exact reverse creation relation, with all
-unsupported boundary cases kept out of the source-facing constructors.
+one-step deletion relation and its exact reverse creation relation. Complete
+O-deletion is constructed on its exact splice domain: no fixed end is incident
+to an O-atom. On well-formed data this condition is necessary and sufficient
+for the existing certified all-O-deletion relation. Full molecules satisfy it;
+fixed ends at C-atoms remain allowed. Section 2.6 records this domain and its
+proved normalization and cluster-transport interfaces.
 Definition 3.20's five molecule classes are implemented as exact
 representative predicates and Definition-3.3 quotients over edge-identity
 multigraph layer structures.
@@ -503,6 +507,11 @@ components `(M_1,...,M_k)` of the resulting molecule are the clusters of the
 original molecule. Definition 3.12 calls a molecule with only C-atoms a
 C-molecule and states that clusters are C-molecules.
 
+The certified realization of this deletion construction uses the exact domain
+in Section 2.6. The existing cluster equivalences preserve edge and particle-line
+identities through each certified deletion; the construction does not require
+an additional external existence assumption on that domain.
+
 An O-atom `o` joins clusters `M_j` and `M_j'` when the two particle lines at
 `o` connect to C-atoms in those respective clusters. The auxiliary cluster
 graph has:
@@ -802,25 +811,55 @@ injective: one bottom end may occur in several distinct links. Proposition
 10.1 and Proposition 10.4(8) later explicitly use degree-one and degree-two
 initial-link incidence, so a matching invariant would be incorrect.
 
-### 2.6 Underspecified boundary cases in O-operations
+### 2.6 Exact deletion domain and creation boundary data
 
 Definition 3.10 explicitly handles a missing external atom when an incident
 edge is a free end, and Figure 6 states that every displayed external atom
 may be absent. The implemented splice relation therefore sends a serial pair
-of two free ends to one empty end. The source still does not explicitly
-describe:
+of two free ends to one empty end.
 
-- a fixed end incident to the O-atom;
-- the layer assigned to a newly created O-atom;
-- whether the two selected edges for creation may coincide;
-- whether creation is allowed when it would violate parent acyclicity.
+For the surgery specified with bonds and free ends in Definition 3.10, the
+source-facing deletion domain is now explicit and proved:
 
-The statement that particle lines and ov-segments are not broken determines
-the intended strand reconnection, but it does not settle every boundary case
-above. Lean should make creation a partial operation with explicit inputs and
-well-formedness proofs. For deletion, cases not justified by the paper should
-be hypotheses or separately reviewed extensions, not arbitrary behavior
-hidden inside a total function.
+```text
+NoFixedEndIncidentToOAtom M
+  iff every automatic O-deletion site has admissible splice forms
+  iff Nonempty (AllODeletedCMolecule M), assuming M.WellFormed.
+```
+
+This is the exact domain of the implemented `OSpliceEdgeForms` and certified
+deletion relation. It does not assert that no differently specified operation
+could handle a fixed end at an O-atom. The printed definition does not specify
+such an extension, so none is silently inserted here. Fixed ends incident only
+to C-atoms are permitted; requiring the whole molecule to be full would impose
+a stronger condition than the construction needs.
+
+The proof interfaces are in
+[ODeletionAdmissibleNormalization.lean](../Boltzmann/Molecule/ODeletionAdmissibleNormalization.lean):
+
+- `noFixedEndIncidentToOAtom_iff_automaticSiteSpliceAdmissible` derives the
+  admissibility of every automatically selected site from this local condition;
+- `ODeletion.target_noFixedEndIncidentToOAtom` preserves it through each step,
+  and `allODeletedCMolecule_nonempty_of_noFixedEndIncidentToOAtom` constructs a
+  complete chain by decreasing the number of O-atoms;
+- `ODeletion.source_noFixedEndIncidentToOAtom` reflects the condition through
+  a step, giving the converse in
+  `allODeletedCMolecule_nonempty_iff_noFixedEndIncidentToOAtom`;
+- `noFixedEndIncidentToOAtom_of_full` supplies the condition automatically for
+  full molecules.
+
+[OCreationDeletedClusters.lean](../Boltzmann/Molecule/OCreationDeletedClusters.lean)
+provides `ODeletion.deletedClusterEquiv` and its reverse
+`OCreation.deletedClusterEquiv`. The deletion equivalence preserves the exact
+cluster carrier at each step of a complete chain, including clusters carried
+by atom-free particle lines. Thus the Chapter 3 deletion-domain clarification
+is complete on the stated domain.
+
+Creation remains a partial operation: its supplied site fixes two eligible
+edges, the new atom layer, and the required well-formedness data. The inverse
+relation checks the inherited serial strands and parent acyclicity. The source
+does not prescribe a total operation on coincident edges or an arbitrary new
+layer, so those unsupported inputs are not assigned invented outputs.
 
 The free/free-to-empty case is the unique result compatible with the particle
 line convention and Figure 6. It is formalized as an explicit constructor,
