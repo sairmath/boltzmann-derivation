@@ -39770,3 +39770,11 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_finish_exists
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_finish_original_budget
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_finish_sameD
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_parent_convex
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_actual_free_proper
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_actual_free_noWeak
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_actual_free_finish
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_actual_free_component_iff
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_actual_free_component_original
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_actual_free_full_budget
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_actual_free_finish_original_budget
