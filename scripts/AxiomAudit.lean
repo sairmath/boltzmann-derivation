@@ -41323,3 +41323,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1213_actual_selected_original_density
 #print axioms Boltzmann.HardSphere.q1218_exists_actual_current_equation_source
 #print axioms Boltzmann.HardSphere.q1213_definition1212_of_upper
+#print axioms Boltzmann.HardSphere.q1213_actual_crossing_threshold_nonempty
+#print axioms Boltzmann.HardSphere.q1213_actual_selected_terminal_avoidance_bound
+#print axioms Boltzmann.HardSphere.q1213_actual_selected_definition1212_exists
+#print axioms Boltzmann.HardSphere.q1218_exists_actual_selectable_equation_source

@@ -748,6 +748,7 @@ import Boltzmann.Estimates.Prop1213ActualCompletedIntrinsicIndex
 import Boltzmann.Estimates.Prop1213ActualComponentGrowth
 import Boltzmann.Estimates.Prop1213ActualComponentReflection
 import Boltzmann.Estimates.Prop1213ActualComponentSource
+import Boltzmann.Estimates.Prop1213ActualCrossingSelector
 import Boltzmann.Estimates.Prop1213ActualEta
 import Boltzmann.Estimates.Prop1213ActualIntervalRegion
 import Boltzmann.Estimates.Prop1213ActualIntrinsicThinCount
@@ -765,6 +766,8 @@ import Boltzmann.Estimates.Prop1213ActualRootDefect
 import Boltzmann.Estimates.Prop1213ActualRootNumeric
 import Boltzmann.Estimates.Prop1213ActualSelectedZeroSource
 import Boltzmann.Estimates.Prop1213ActualSelectionBudgets
+import Boltzmann.Estimates.Prop1213ActualSelectorExistence
+import Boltzmann.Estimates.Prop1213ActualTerminalAvoidance
 import Boltzmann.Estimates.Prop1213ActualThinConvexity
 import Boltzmann.Estimates.Prop1213ActualThinRangeCount
 import Boltzmann.Estimates.Prop1213ActualTotalComponentGrowth
@@ -797,6 +800,7 @@ import Boltzmann.Estimates.Prop1218ActualNumericCompleteSource
 import Boltzmann.Estimates.Prop1218ActualNumericOriginalSource
 import Boltzmann.Estimates.Prop1218ActualNumericPrefixAppend
 import Boltzmann.Estimates.Prop1218ActualOriginalNativeSource
+import Boltzmann.Estimates.Prop1218ActualSelectableEquationSource
 import Boltzmann.Estimates.Prop1218ActualWholeGainSource
 import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
 import Boltzmann.Estimates.Proposition325CommonPageSixtyTwo
