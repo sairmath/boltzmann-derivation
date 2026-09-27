@@ -23,7 +23,10 @@ open Section5OriginalAllOReplayNaturality
 open scoped NNReal ENNReal
 noncomputable section
 
-private theorem ae_raw_fibers_of_supported_null_images
+/-- Supported endpoint agreement upgrades to the literal output fibers
+after removing both actual null images. The resulting output conull set
+precedes every density; finite supported predecessors give summability. -/
+theorem ae_raw_fibers_of_supported_null_images
     {X : Type*} [MeasureSpace X] (first second : X → X) (firstSupport secondSupport : Set X)
     (good : ∀ᵐ initial ∂volume,
       (initial ∈ firstSupport ↔ initial ∈ secondSupport) ∧

@@ -2740,6 +2740,7 @@ import Boltzmann.HardSphere.Section5PhysicalAllowedMultiplierReconstruction
 import Boltzmann.HardSphere.Section5PhysicalComponentPresentation
 import Boltzmann.HardSphere.Section5PhysicalCreatedCarrierConstruction
 import Boltzmann.HardSphere.Section5PhysicalCreatedIndicatorReadback
+import Boltzmann.HardSphere.Section5PhysicalCreatedUnsignedBound
 import Boltzmann.HardSphere.Section5PhysicalInteractionFactorNaturality
 import Boltzmann.HardSphere.Section5PhysicalNormalizedSourceDeletion
 import Boltzmann.HardSphere.Section5PhysicalPenroseAllowedNaturality
@@ -3814,8 +3815,14 @@ import Boltzmann.Molecule.Cutting.Prop1218LowerGoodThirtyThreeB
 import Boltzmann.Molecule.Cutting.Prop1218LowerNearProper
 import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperCut
 import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperPair
+import Boltzmann.Molecule.Cutting.Prop1218LowerNearProperTriple
+import Boltzmann.Molecule.Cutting.Prop1218LowerNormalization
 import Boltzmann.Molecule.Cutting.Prop1218LowerPairRun
+import Boltzmann.Molecule.Cutting.Prop1218LowerPairSelection
 import Boltzmann.Molecule.Cutting.Prop1218LowerProperSingle
+import Boltzmann.Molecule.Cutting.Prop1218LowerRepairStep
+import Boltzmann.Molecule.Cutting.Prop1218LowerTripleRun
+import Boltzmann.Molecule.Cutting.Prop1218LowerTripleStep
 import Boltzmann.Molecule.Cutting.Prop1218MainudSets
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
