@@ -2687,6 +2687,7 @@ import Boltzmann.HardSphere.Section4OriginalDomainRepresentative
 import Boltzmann.HardSphere.Section4OriginalInitialL1
 import Boltzmann.HardSphere.Section4OriginalPartitionAgreement
 import Boltzmann.HardSphere.Section4PrecollisionalRuleTransport
+import Boltzmann.HardSphere.Section5ActualAEClusterSupport
 import Boltzmann.HardSphere.Section5ActualAEPartialDynamics
 import Boltzmann.HardSphere.Section5ActualCompressionPhases
 import Boltzmann.HardSphere.Section5ActualHistoryReplayNaturality
@@ -3937,6 +3938,7 @@ import Boltzmann.Molecule.Cutting.Prop1218MainudX1Child
 import Boltzmann.Molecule.Cutting.Prop1218MainudX1Components
 import Boltzmann.Molecule.Cutting.Prop1218NativeAlternativeDichotomy
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
+import Boltzmann.Molecule.Cutting.Prop1218OriginalPowerConstants
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
 import Boltzmann.Molecule.Cutting.Prop1218RegionActionBarrier
 import Boltzmann.Molecule.Cutting.Prop1218SelectFamilyStandaloneCleanupLoss
@@ -4040,6 +4042,8 @@ import Boltzmann.Molecule.Cutting.Prop1218StageFourLowerBoundaryUp
 import Boltzmann.Molecule.Cutting.Prop1218StageFourMainud
 import Boltzmann.Molecule.Cutting.Prop1218StageFourNativeLayerComponents
 import Boltzmann.Molecule.Cutting.Prop1218StageFourNoTwoConnections
+import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalDichotomy
+import Boltzmann.Molecule.Cutting.Prop1218StageFourOriginalEquation
 import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalIteration
 import Boltzmann.Molecule.Cutting.Prop1218StageFourPhysicalWeakDegeneracy
 import Boltzmann.Molecule.Cutting.Prop1218StageFourRetainedLayerComponents
@@ -4200,6 +4204,7 @@ import Boltzmann.Molecule.Cutting.Prop1218UpperPairNormalize
 import Boltzmann.Molecule.Cutting.Prop1218UpperPairRun
 import Boltzmann.Molecule.Cutting.Prop1218UpperSingleLowerGeometry
 import Boltzmann.Molecule.Cutting.Prop1218UpperSingleNormalize
+import Boltzmann.Molecule.Cutting.Prop1218WholeFullLayerBudget
 import Boltzmann.Molecule.Cutting.Prop122
 import Boltzmann.Molecule.Cutting.Prop122Component
 import Boltzmann.Molecule.Cutting.Prop122Down
