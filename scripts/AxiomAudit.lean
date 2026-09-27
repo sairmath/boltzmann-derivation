@@ -39752,3 +39752,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_repair_step_exists
 #print axioms Boltzmann.Molecule.RawIncidence.proposition1218LowerRepairTrace
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_normalization_exists
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_single_normalize_exists
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_fullComponents_subset_of_state_subset
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_fullComponents_drop_of_removed_full_atom
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_proper_single_nearProper_of_boundary_four
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_full_single_nearProper
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_full_normalize_exists
