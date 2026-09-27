@@ -1,0 +1,5 @@
+# Explanation batch 567: Generate one actual native source with its numerical Four cost
+
+Generate one original selected source via batch 536, read its actual parent-thin order and all-current zero closure through literal layer casts, and call batch 566 once. Preserve all batch-540 source/run/current/native Reduction 2 outputs and original-G-to-native-lower inequality, adding (SAME Q.fourCount : Real) <= 20 C5^-1 rhoThird. The native partition is the literal fixed materialization of the SAME retained V. No external fiber, forest, cleanup, Four-count, Reduction 2 or PL oracle is introduced. Genuine selector, original source Opt1Geometry, actual regular/noTwo and original constant/reduction assumptions remain explicit.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
