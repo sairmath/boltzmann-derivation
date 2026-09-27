@@ -18,19 +18,23 @@ proved normalization and cluster-transport interfaces.
 Definition 3.20's five molecule classes are implemented as exact
 representative predicates and Definition-3.3 quotients over edge-identity
 multigraph layer structures.
-Definition 3.17's shifted-window certificates and combinatorial governing gate
-are implemented, including its zero-layer and all-O-deletion branches. A
-strong semantic soundness target specifies how every genuine reduction of
-every admissible extension would have to classify into one
-extension-independent relative view. No inhabitant is constructed, and the
-terminal event primitives still inspect an outgoing germ, so this target is
-not yet a completed history-local semantics bridge.
-Definition 3.22's prescribed transport, reduction indicator, signed operator,
-and unsigned operator and Definition 3.23's associated integrals are
-implemented with explicit typed dynamics and convergence inputs. A fixed
-local-clock shifted reduction certificate is defined, but its carrier-level
-renumbering equivalence to Definition 3.8 remains open; equation (3.9)'s
-printed boundary overlap is retained exactly.
+The current Definition 3.17 interface tests the literal incoming closed
+history against complete geometric C-prefix witnesses. It retains induced
+atom/edge/port incidence, every physical line, the clipped original local
+layers, the authorized partial first layer, and the empty prefix at zero.
+Acceptance and rejection are exact geometric conditions. Arbitrary input
+histories are not required to be descendant closed. The actual geometric
+prescription is constructed by the existing Alexander theorem; its collision
+law and uniqueness hold on one original initial conull set before all layer
+widths and query times. No relative-reduction oracle is supplied.
+Definitions 3.22--3.23 now also have an interface using this same constructed
+geometric trajectory: the original mixed reduction indicator, raw preimage
+sum, O-atom sign, literal Q, and root/nonroot integrals. Supported fibers are
+finite and their real series are absolutely summable. The signed integral
+does not assert integrability at every root; the unsigned ENNReal integral
+retains infinity. Equation (3.9)'s printed boundary overlap is retained.
+The older time-blind replay and conditional oracle APIs remain separate
+interfaces, not premises of this chapter-local construction.
 Proposition 3.25's equations (3.14)-(3.20) are implemented as a single exact
 specification over the five Definition-3.20 quotient families, with all
 existence, finiteness, oracle, and integer-interpretation dependencies kept
@@ -1295,14 +1299,29 @@ and proves that its molecule contains only C-atoms. Candidate isomorphism uses
 the complete carrier-renaming structure, and the file proves that pairwise
 isomorphism is equivalent to the quotient being subsingleton.
 
-The public `Remark39CMoleculeReductionClaim` is a proposition, not a proved
-declaration. Constructing the finite maximal-piece molecule and proving
-rigidity remain open. The literal whole-molecule reading also preserves
-initial links, which Definition 3.8 does not constrain; this gap is recorded
-rather than hidden behind an ad hoc link-erasing equivalence. Closed adjacent
-layer windows create a second explicit boundary-rigidity obligation.
+The public `Remark39CMoleculeReductionClaim` in that legacy module remains
+an unproved, stronger whole-data proposition. It preserves initial links,
+which Definition 3.8 does not determine, and layer choices at closed grid
+ties. It is not the uniqueness assertion used by the current history rule.
+Actual canonical collision-word reductions have since been constructed.
+`Definition39PhysicalReductionIdentification` proves the unique atom
+identification retaining the actual collision clock and the unique maximal
+segment identification retaining the whole physical maximal piece. Equal
+closed histories also have identical strict chronological event times and
+unordered physical collision words. These statements retain collision-free
+lines without asserting uniqueness of ambient embeddings or extra links.
 
 ### 3.12 Molecule-prescribed governing gate
+
+The current construction is in `Definition317GeometricPrescription` and
+`Definition317ActualGeometricDynamics`. Its total history property uses the
+incoming free continuation and genuine completed relative geometry, then
+tests the original next-atom gate. The Alexander realization is constructed
+for that concrete property, with the actual AllO deletion and original
+physical coordinates. Its all-query collision iff and unique certified
+trajectory are proved on one initial conull set. The following paragraphs
+describe the retained legacy oracle interface, not an additional obligation
+for this direct construction.
 
 `Molecule/Governing.lean` records Footnote 6 with closed overlapping terminal
 bands, a separate exact zero-layer certificate, and the positive-layer
@@ -1343,6 +1362,14 @@ hidden theorem.
 
 ### 3.13 Associated transport operators
 
+The current direct interface is
+`HardSphere/Definition322323GeometricDynamicsIntegral.lean`.
+`geometricAllOTrajectory_eq` identifies its flow pointwise with the constructed
+geometric trajectory whose actual collision law is proved. Its mixed support
+and signed/unsigned raw sums therefore use that same prescription. Every
+supported output fiber is finite by the physical predecessor theorem, giving
+absolute summability for every real input without a convergence premise.
+
 `Molecule/AssociatedTransport.lean` implements Definition 3.22(1), equation
 (3.8), and equation (3.10). The number of particle coordinates is the exact
 particle-line count, transported through a normalized labeling. The duration
@@ -1351,8 +1378,8 @@ factor `(-1)^|M|_O`. The notation with outer bars is implemented as the
 unsigned transport of `1_M * f`, not as an additional pointwise absolute
 value.
 
-The construction remains honest about its dependencies. The Definition-3.17
-oracle context and total flow realization are supplied as typed inputs.
+In this legacy conditional API, the Definition-3.17 oracle context and total
+flow realization are supplied as typed inputs.
 The real preimage series also carries an explicit fiberwise summability proof.
 None of these inputs is replaced by an existence assertion.
 
@@ -1363,11 +1390,20 @@ correspondence, side incidence, strict event order, and particle ownership,
 but translates physical layer `r` to the local closed window
 `[(r-ellLo)*tau,(r-ellLo+1)*tau]` on the exact associated horizon. For
 `ellLo=1`, both the horizon and every layer window are proved equal to the
-ordinary Definition-3.8 versions. A carrier-level renumbering construction is
-still open, as is equivalence with the original Definition-3.8 certificate;
-therefore the module does not by itself close the Definition-3.22 bridge.
+ordinary Definition-3.8 versions. The direct geometric interface uses this
+literal elapsed-clock reduction, with the original lowest layer translated
+to local layer one in its prefix condition. Its dynamics is constructed
+separately as described above, rather than inferred from this certificate's
+type alone.
 
 ### 3.14 Associated integrals
+
+The direct geometric interface above instantiates these same Q and coordinate
+definitions on its actual prescribed operator. Its unsigned integral is an
+extended nonnegative integral, and its signed Bochner integral has the usual
+totalization outside the integrability domain. Neither finite supported
+fibers nor the definition of the integral is claimed to prove integrability
+at every fixed root.
 
 `Molecule/AssociatedIntegral.lean` implements equations (3.11)-(3.13). A
 proved coordinate equivalence splits the normalized full configuration into
@@ -1382,8 +1418,8 @@ The input `Q` retains the product over all particle lines, the time
 `x'_p + (ell1[p]-ellLo) * tau * v'_p`. The domain proof `1 <= ellLo` prevents
 natural-number subtraction from silently saturating. An admissible initial
 link factor is a measurable selection from the exact relational semantics of
-equation (3.9), and all real fiber sums and Bochner integrals carry explicit
-convergence data.
+equation (3.9). The legacy conditional API additionally carries explicit
+convergence data for its real fiber sums and Bochner integrals.
 
 ### 3.15 Definition 8.1(3) atom-incidence realization
 
@@ -1406,8 +1442,12 @@ ambient and target layer bounds is asserted.
 `CMoleculeReductionRealizesAtomSubmolecule` packages this core with a genuine
 C-molecule reduction candidate. It derives that every selected ambient atom
 is a C-atom and that the selected-atom cardinality equals the target atom
-count. Constructing such a realization for the history-local oracle in
-Definition 3.17 remains open.
+count. The current geometric history predicate uses this exact incidence
+core together with the physical all-line map and clipped layer conditions.
+Actual full, lowest-layer-one reductions also produce complete first-band
+and positive-band relative witnesses. Those construction hypotheses are
+not hypotheses of the general geometric governing property or its Alexander
+dynamics construction.
 
 ### 3.16 Proposition 3.25 formula specification
 
@@ -1421,11 +1461,13 @@ Every quotient-class integral is supplied for all representatives together
 with signed and unsigned representative-independence proofs. The molecule
 sums therefore use descended class values rather than an arbitrary chosen
 representative. The governing oracle in each representative realization
-remains a conditional input. The fixed local-clock
-`AssociatedTopologicalReduction` records the intended Definition-3.22
-interpretation, but its carrier-renumbering equivalence is not yet proved. The
-strong Definition-3.17 soundness target above likewise has no constructed
-inhabitant; convergence remains explicit data.
+remains a conditional input in that legacy formula API. The fixed local-clock
+`AssociatedTopologicalReduction` records the Definition-3.22 elapsed-time
+interpretation. The strong legacy Definition-3.17 soundness target above has no
+constructed inhabitant; convergence remains explicit data in this older
+formula API. Instantiating the global quotient-class expansion and proving
+the existence assertion belong to the original proof in Chapters 4--5,
+not to the chapter-local translation of the statement.
 
 `Proposition325Equation314` through `Proposition325Equation320` encode the
 seven displayed relations, and `Proposition325Formulae` collects them with
