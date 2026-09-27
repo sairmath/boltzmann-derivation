@@ -1816,6 +1816,7 @@ import Boltzmann.HardSphere.Equation588PiecewiseRootLabels
 import Boltzmann.HardSphere.Equation588PiecewiseTaggedCarriers
 import Boltzmann.HardSphere.Equation588SourceEndConsumption
 import Boltzmann.HardSphere.Equation588TaggedLinePushout
+import Boltzmann.HardSphere.Equation588TerminalAnchoredCanonicalWeight
 import Boltzmann.HardSphere.Equation589PieceBirthDecomposition
 import Boltzmann.HardSphere.EuclideanCollisionSpeed
 import Boltzmann.HardSphere.EuclideanConfigurationCollisionReflection
@@ -2683,6 +2684,7 @@ import Boltzmann.HardSphere.Section4ActualPositiveIteration
 import Boltzmann.HardSphere.Section4ActualTruncationGateAgreement
 import Boltzmann.HardSphere.Section4CausalSubsystemFlow
 import Boltzmann.HardSphere.Section4CausalSubsystemGate
+import Boltzmann.HardSphere.Section4ComponentCapsEmbedding
 import Boltzmann.HardSphere.Section4IncomingHistoryGateInvariant
 import Boltzmann.HardSphere.Section4LiteralOriginalReduction
 import Boltzmann.HardSphere.Section4OriginalAETruncatedDomain
@@ -2771,6 +2773,7 @@ import Boltzmann.HardSphere.Section5GeometricCSourceNaturality
 import Boltzmann.HardSphere.Section5GeometricCSourceWeight
 import Boltzmann.HardSphere.Section5GeometricMixedSourceWeight
 import Boltzmann.HardSphere.Section5GeometricSourceAEPropagation
+import Boltzmann.HardSphere.Section5InitialForestRelabeling
 import Boltzmann.HardSphere.Section5LiteralForestAllODomain
 import Boltzmann.HardSphere.Section5LiteralForestPieceWeightIntrinsic
 import Boltzmann.HardSphere.Section5LiteralForestPieceWeightNaturality
@@ -2833,6 +2836,8 @@ import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
 import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
 import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
 import Boltzmann.HardSphere.Section5StructuralSpliceState
+import Boltzmann.HardSphere.Section5TerminalAnchoredCoordinates
+import Boltzmann.HardSphere.Section5TerminalAnchoredNestedWeight
 import Boltzmann.HardSphere.Section5TerminalAnchoredRegularSequence
 import Boltzmann.HardSphere.Section5TerminalAnchoredSourceStep
 import Boltzmann.HardSphere.SelectedOAtomOwnerRegion
@@ -4271,6 +4276,10 @@ import Boltzmann.Molecule.Cutting.Prop124Sequence
 import Boltzmann.Molecule.Cutting.Prop125Choice1
 import Boltzmann.Molecule.Cutting.Prop125Choice3
 import Boltzmann.Molecule.Cutting.Prop129Transfer
+import Boltzmann.Molecule.Cutting.Prop132CrowdedRun
+import Boltzmann.Molecule.Cutting.Prop132CrowdedSegments
+import Boltzmann.Molecule.Cutting.Prop132Preprocessing
+import Boltzmann.Molecule.Cutting.Prop132TwoConnections
 import Boltzmann.Molecule.Cutting.Proposition104
 import Boltzmann.Molecule.Cutting.Proposition1124
 import Boltzmann.Molecule.Cutting.Proposition1210
@@ -5226,6 +5235,8 @@ import Boltzmann.Molecule.Definition317ActualRelativePrefixAE
 import Boltzmann.Molecule.Definition317CausalAtomDecoder
 import Boltzmann.Molecule.Definition317EndDecoration
 import Boltzmann.Molecule.Definition317FirstBandPrefixGeometry
+import Boltzmann.Molecule.Definition317GeometricPrefixCollisionEmbedding
+import Boltzmann.Molecule.Definition317GeometricPrefixTruncatedGate
 import Boltzmann.Molecule.Definition317GeometricPrescription
 import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
 import Boltzmann.Molecule.Definition320
