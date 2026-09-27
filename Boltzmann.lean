@@ -2734,6 +2734,7 @@ import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricGate
 import Boltzmann.HardSphere.Section5ActualAETopologicalGeometricHistory
 import Boltzmann.HardSphere.Section5ActualCompressionPhases
 import Boltzmann.HardSphere.Section5ActualGeometricAbsorption
+import Boltzmann.HardSphere.Section5ActualGeometricAnchoredLineClocks
 import Boltzmann.HardSphere.Section5ActualGeometricAnchoredLines
 import Boltzmann.HardSphere.Section5ActualGeometricBoundary
 import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
@@ -3944,7 +3945,9 @@ import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGeneralReplay
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGoodCount
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLayerFull
+import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLowerAlternative
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedNoUpperTwo
+import Boltzmann.Molecule.Cutting.Prop1218ActualFixedOriginalPairGood
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPairClassification
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPartition
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
@@ -4383,6 +4386,7 @@ import Boltzmann.Molecule.Cutting.Prop132OriginalDualGain
 import Boltzmann.Molecule.Cutting.Prop132OriginalDualGoodGain
 import Boltzmann.Molecule.Cutting.Prop132OriginalGain
 import Boltzmann.Molecule.Cutting.Prop132OriginalGoodGain
+import Boltzmann.Molecule.Cutting.Prop132OriginalPairGain
 import Boltzmann.Molecule.Cutting.Prop132OutsideTwoCharge
 import Boltzmann.Molecule.Cutting.Prop132PairRetention
 import Boltzmann.Molecule.Cutting.Prop132PendingAccounting
@@ -4445,7 +4449,9 @@ import Boltzmann.Molecule.Cutting.Prop133NativeFixedPairReplay
 import Boltzmann.Molecule.Cutting.Prop133NativeManyLower
 import Boltzmann.Molecule.Cutting.Prop133NativeMarkedDown
 import Boltzmann.Molecule.Cutting.Prop133NativeOriginal
+import Boltzmann.Molecule.Cutting.Prop133NativePairGain
 import Boltzmann.Molecule.Cutting.Prop133PreprocessedDualGain
+import Boltzmann.Molecule.Cutting.Prop133PreprocessedPairGain
 import Boltzmann.Molecule.Cutting.Prop133UnifiedPowerThreshold
 import Boltzmann.Molecule.Cutting.Prop133UpperConnectionOriginalPowers
 import Boltzmann.Molecule.Cutting.Prop133UpperConnectionPowerConstants
@@ -5416,6 +5422,7 @@ import Boltzmann.Molecule.Definition317GeometricPrescriptionNaturality
 import Boltzmann.Molecule.Definition317RelativeActualLineEvents
 import Boltzmann.Molecule.Definition317RelativeActualPrefixEvents
 import Boltzmann.Molecule.Definition317RelativeActualPrefixPairs
+import Boltzmann.Molecule.Definition317RelativeAnchoredLineClocks
 import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefix
 import Boltzmann.Molecule.Definition317RelativeAnchoredLinePrefixAE
 import Boltzmann.Molecule.Definition317RelativeLineBoundary
