@@ -3932,6 +3932,7 @@ import Boltzmann.Molecule.Cutting.Prop1213Bounds
 import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
 import Boltzmann.Molecule.Cutting.Prop1215ActualBandFullGoodGain
 import Boltzmann.Molecule.Cutting.Prop1215ActualBandOriginalGoodGain
+import Boltzmann.Molecule.Cutting.Prop1215ActualBandSetup
 import Boltzmann.Molecule.Cutting.Prop1215ActualCleanupComponentCount
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeFullComponents
@@ -3945,8 +3946,13 @@ import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentUpDownComposition
 import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownRun
 import Boltzmann.Molecule.Cutting.Prop1215ActualFixedDownSourceBudget
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeComponentCount
+import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexRegions
+import Boltzmann.Molecule.Cutting.Prop1215ActualFreeConvexV
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeDownRun
+import Boltzmann.Molecule.Cutting.Prop1215ActualFreeIsolatedFamily
+import Boltzmann.Molecule.Cutting.Prop1215ActualFreeRegionComponents
 import Boltzmann.Molecule.Cutting.Prop1215ActualFreeUpRun
+import Boltzmann.Molecule.Cutting.Prop1215ActualFreeVTransport
 import Boltzmann.Molecule.Cutting.Prop1215ActualFullUpComponents
 import Boltzmann.Molecule.Cutting.Prop1215ActualInnerPrefix
 import Boltzmann.Molecule.Cutting.Prop1215ActualIsolatedDownEntry
@@ -3959,6 +3965,8 @@ import Boltzmann.Molecule.Cutting.Prop1215ActualOutputThinView
 import Boltzmann.Molecule.Cutting.Prop1215ActualSelectedFullUp
 import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandComposition
 import Boltzmann.Molecule.Cutting.Prop1215ActualThinBandGeometry
+import Boltzmann.Molecule.Cutting.Prop1215ActualThinInnerPrefix
+import Boltzmann.Molecule.Cutting.Prop1215ActualThinOption1Run
 import Boltzmann.Molecule.Cutting.Prop1215ActualUpDownComposition
 import Boltzmann.Molecule.Cutting.Prop1215ActualYAttachment
 import Boltzmann.Molecule.Cutting.Prop1215CleanupCanonicalTransport
@@ -3970,7 +3978,12 @@ import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentIsolation
 import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentMark
 import Boltzmann.Molecule.Cutting.Prop1215CurrentZeroComponentTransport
 import Boltzmann.Molecule.Cutting.Prop1215IndexedPartner
+import Boltzmann.Molecule.Cutting.Prop1215InnerPrefixYInvariant
 import Boltzmann.Molecule.Cutting.Prop1215InnerSweepTwoReplay
+import Boltzmann.Molecule.Cutting.Prop1215InnerTraceBondSurvival
+import Boltzmann.Molecule.Cutting.Prop1215InnerTraceComponentCounts
+import Boltzmann.Molecule.Cutting.Prop1215InnerTraceCountedSeed
+import Boltzmann.Molecule.Cutting.Prop1215InnerTraceStrongCleanup
 import Boltzmann.Molecule.Cutting.Prop1215IsolatedCutGuards
 import Boltzmann.Molecule.Cutting.Prop1215IsolatedSweepEntry
 import Boltzmann.Molecule.Cutting.Prop1215Options
@@ -4040,6 +4053,8 @@ import Boltzmann.Molecule.Cutting.Prop1218CurrentCutLaterState
 import Boltzmann.Molecule.Cutting.Prop1218DownFullComponents
 import Boltzmann.Molecule.Cutting.Prop1218FullComponents
 import Boltzmann.Molecule.Cutting.Prop1218GoodConnections
+import Boltzmann.Molecule.Cutting.Prop1218InnerTraceCompleteGain
+import Boltzmann.Molecule.Cutting.Prop1218InnerTraceOriginalNativeEntry
 import Boltzmann.Molecule.Cutting.Prop1218LowerFinish
 import Boltzmann.Molecule.Cutting.Prop1218LowerFinishCycle
 import Boltzmann.Molecule.Cutting.Prop1218LowerFinishGood
