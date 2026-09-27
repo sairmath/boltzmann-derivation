@@ -39729,3 +39729,5 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_nearProper_cut_connected
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_pieceIsThirtyThree_of_ovAdjacent
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_lower_nearProper_pair_run
+#print axioms Boltzmann.HardSphere.definition510PhysicalCreatedCanonicalInputEquiv
+#print axioms Boltzmann.HardSphere.ae_definition510PhysicalCreatedIndicator_originalAllO_readback
