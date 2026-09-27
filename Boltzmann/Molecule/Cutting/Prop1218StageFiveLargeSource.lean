@@ -1,4 +1,5 @@
 import Boltzmann.Molecule.Cutting.Prop1218StageFiveLargeLoop
+import Boltzmann.Molecule.Cutting.Prop1218StageFiveHullPotential
 
 /-!
 # The same Stage 5 source cleanup followed by the complete fixed-H loop
@@ -70,7 +71,10 @@ theorem p1218_stageFive_upper_cleanup_large_run
           M.PieceIsThirtyThreeA sa.1 sa.2) ∧ Q.fourCount = 0 ∧
         Q.thirtyThreeACount = Q.steps.countP (fun sa => decide (sa.2.card = 2)) ∧
         E.start = R.start ∧ E.steps = R.steps ++ Q.steps ∧ E.remaining = Q.remaining ∧
-        E.fourCount = 0 ∧ E.thirtyThreeACount = R.thirtyThreeACount + Q.thirtyThreeACount := by
+        E.fourCount = 0 ∧ E.thirtyThreeACount = R.thirtyThreeACount + Q.thirtyThreeACount ∧
+        (M.proposition1218OvComponentNumber U.state (M.proposition1218MainudX1 U) : ℝ) / 10 ≤
+          M.proposition1218StageTwoPotential R.remaining R.remaining -
+            M.proposition1218StageTwoPotential Q.remaining Q.remaining := by
   classical
   obtain ⟨cuts, R, trace, nodup, start, remaining, steps, shapes, four, noTopFinal,
     terminal, x0, x1, components, seeds, selected, inside, ports, degrees,
@@ -85,8 +89,22 @@ theorem p1218_stageFive_upper_cleanup_large_run
     terminal, x0, x1, components, seeds, selected, inside, ports, degrees, noTopH,
     noTwoH, componentEq, twoMarks, marked, count, Q, E, qStart, qEnd, qTrace, qCuts,
     qNoTop, qTerminal, qShapes, qFour, qCount, rfl, rfl, R.appendRun_remaining Q qStart,
-    ?_, R.appendRun_thirtyThreeACount Q qStart⟩
-  change (R.appendRun Q qStart).fourCount = 0
-  rw [proposition1217Run.appendRun_fourCount, four, qFour, Nat.zero_add]
+    ?_, R.appendRun_thirtyThreeACount Q qStart, ?_⟩
+  · change (R.appendRun Q qStart).fourCount = 0
+    rw [proposition1217Run.appendRun_fourCount, four, qFour, Nat.zero_add]
+  · have marked : (M.proposition1218OvComponentNumber U.state
+        (M.proposition1218MainudX1 U) : ℝ) ≤
+        (M.proposition1218OvComponentNumber
+          (M.proposition1218StageFiveCarrier U R.remaining)
+          (M.proposition1218StageTwoDegreeThree
+            (M.proposition1218StageFiveCarrier U R.remaining)
+            (M.proposition1218StageFiveCarrier U R.remaining)) : ℝ) := by
+      exact_mod_cast count
+    have drop := p1218_stageFive_hull_potential_drop path R.remaining
+      (M.proposition1218MainudX1 U)
+    dsimp only at drop
+    unfold proposition1218StageFiveCarrier at marked
+    rw [qEnd]
+    linarith
 
 end Boltzmann.Molecule.RawIncidence
