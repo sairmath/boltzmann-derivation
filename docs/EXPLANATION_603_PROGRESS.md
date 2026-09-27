@@ -1,0 +1,5 @@
+# Explanation batch 603: Actual four-block inner prefix without segment-zone geometry
+
+Constructs one actual middle-outside free UP, a boundary-only degree-two sweep, actual current-free isolated DOWN, and a closing boundary-only sweep. Both exact recorded sweep traces and every original run remain visible. Their concatenation has the literal four-block step list, genuine elementary shapes, exact terminal state, Four equal to the sum of the two bulk blocks, and original component-count budgets derived from those actual executions. Only genuine full/regular/NoTwo source, thin order, strict lower/upper order and whole closed-band identity are used; Opt1Geometry and all-port segment-zone hypotheses are absent. Terminality and final guards concern the boundaries only. Y retention/freedom, attachment survival, canonical completion and the positive-density whole bound remain further work.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
