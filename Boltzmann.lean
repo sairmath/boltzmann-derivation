@@ -3841,7 +3841,9 @@ import Boltzmann.Molecule.Cutting.Prop1217ActualUDReductionTransport
 import Boltzmann.Molecule.Cutting.Prop1217Proof
 import Boltzmann.Molecule.Cutting.Prop1218ActualCutTallyComposition
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedFullComponents
+import Boltzmann.Molecule.Cutting.Prop1218ActualFixedGeneralReplay
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedLaterGeometry
+import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPairClassification
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedPieceShapes
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedTallyReplay
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
@@ -4204,6 +4206,7 @@ import Boltzmann.Molecule.Cutting.Prop1218UpperPairNormalize
 import Boltzmann.Molecule.Cutting.Prop1218UpperPairRun
 import Boltzmann.Molecule.Cutting.Prop1218UpperSingleLowerGeometry
 import Boltzmann.Molecule.Cutting.Prop1218UpperSingleNormalize
+import Boltzmann.Molecule.Cutting.Prop1218WeakSeedGoodness
 import Boltzmann.Molecule.Cutting.Prop1218WholeFullLayerBudget
 import Boltzmann.Molecule.Cutting.Prop122
 import Boltzmann.Molecule.Cutting.Prop122Component
