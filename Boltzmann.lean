@@ -742,10 +742,13 @@ import Boltzmann.Estimates.PositiveTimeCommonContextFamilyConstruction
 import Boltzmann.Estimates.ProjectedClockLogLoss
 import Boltzmann.Estimates.Prop1213ActualAscentContext
 import Boltzmann.Estimates.Prop1213ActualAscentInventory
+import Boltzmann.Estimates.Prop1213ActualBandPLAscent
 import Boltzmann.Estimates.Prop1213ActualCompletedIntrinsicIndex
 import Boltzmann.Estimates.Prop1213ActualComponentGrowth
 import Boltzmann.Estimates.Prop1213ActualComponentReflection
 import Boltzmann.Estimates.Prop1213ActualComponentSource
+import Boltzmann.Estimates.Prop1213ActualEta
+import Boltzmann.Estimates.Prop1213ActualIntervalRegion
 import Boltzmann.Estimates.Prop1213ActualIntrinsicThinCount
 import Boltzmann.Estimates.Prop1213ActualIntrinsicThinSource
 import Boltzmann.Estimates.Prop1213ActualLineExceptions
@@ -763,6 +766,7 @@ import Boltzmann.Estimates.Prop1213ActualThinConvexity
 import Boltzmann.Estimates.Prop1213ActualThinRangeCount
 import Boltzmann.Estimates.Prop1213ActualTotalComponentGrowth
 import Boltzmann.Estimates.Prop1213ActualTotalRootDefect
+import Boltzmann.Estimates.Prop1213ActualTrimmedIntervals
 import Boltzmann.Estimates.Prop1213ActualUpperNumeric
 import Boltzmann.Estimates.Prop1213ActualUpperRegions
 import Boltzmann.Estimates.Prop1213ActualZeroFiber

@@ -41300,3 +41300,10 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1213_actual_survivors_ascent_region
 #print axioms Boltzmann.HardSphere.q1213_actual_upper_tail_ascent_region
 #print axioms Boltzmann.HardSphere.q1213_actual_selected_root_component_bounds
+#print axioms Boltzmann.HardSphere.q1213AscentAtoms
+#print axioms Boltzmann.HardSphere.q1213_mem_ascent_atoms
+#print axioms Boltzmann.HardSphere.q1213_actual_interval_ascent_region
+#print axioms Boltzmann.HardSphere.q1213_actual_trimmed_closed_eq
+#print axioms Boltzmann.HardSphere.q1213_actual_trimmed_middle_eq
+#print axioms Boltzmann.HardSphere.q1213_actual_selected_band_PL_ascents
+#print axioms Boltzmann.HardSphere.q1213_actual_has_eta_of_some
