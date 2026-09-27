@@ -3845,6 +3845,7 @@ import Boltzmann.Molecule.CompleteComponentLineGraphCarriers
 import Boltzmann.Molecule.CompletedCandidateClosedCollisionIncidence
 import Boltzmann.Molecule.CompletedCandidateClosedPieceEquiv
 import Boltzmann.Molecule.CompletedCandidateInitialBottomPhases
+import Boltzmann.Molecule.CompletedCandidateLargerHorizonPieces
 import Boltzmann.Molecule.CompletedCandidateTerminalPieces
 import Boltzmann.Molecule.CompletedPrescribedReduction
 import Boltzmann.Molecule.ComponentRecollisionLineGraphRank
@@ -3928,6 +3929,7 @@ import Boltzmann.Molecule.Cutting.PieceShape
 import Boltzmann.Molecule.Cutting.PostCutAdjacency
 import Boltzmann.Molecule.Cutting.Prop1213Bounds
 import Boltzmann.Molecule.Cutting.Prop1215ActualBandComposition
+import Boltzmann.Molecule.Cutting.Prop1215ActualBandFullGoodGain
 import Boltzmann.Molecule.Cutting.Prop1215ActualBandOriginalGoodGain
 import Boltzmann.Molecule.Cutting.Prop1215ActualCleanupComponentCount
 import Boltzmann.Molecule.Cutting.Prop1215ActualCurrentFreeDownRun
@@ -3996,6 +3998,9 @@ import Boltzmann.Molecule.Cutting.Prop1218ActualFixedUpperTwoCount
 import Boltzmann.Molecule.Cutting.Prop1218ActualFixedWeakSeedReplay
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeCutPortForm
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodB
+import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodCount
+import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodFour
+import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOriginalGoodThree
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputDeletion
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreeOutputVisibility
 import Boltzmann.Molecule.Cutting.Prop1218ActualFreePairClassification
@@ -5486,6 +5491,7 @@ import Boltzmann.Molecule.Definition317CandidateBoundaryCarriers
 import Boltzmann.Molecule.Definition317CausalAtomDecoder
 import Boltzmann.Molecule.Definition317EndDecoration
 import Boltzmann.Molecule.Definition317FirstBandPrefixGeometry
+import Boltzmann.Molecule.Definition317FreeTailExtension
 import Boltzmann.Molecule.Definition317FullHistoryAbsorption
 import Boltzmann.Molecule.Definition317GeometricGateNormalForm
 import Boltzmann.Molecule.Definition317GeometricPrefixBoundaryRigidity
