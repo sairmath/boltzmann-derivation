@@ -65,6 +65,44 @@ private theorem original_abs_mul_le
       support.indicator (fun initial => |density initial|) initial.1
   simpa only [Real.norm_eq_abs] using tsum_of_norm_bounded summable.hasSum pointwise
 
+/-- An additional unit-bounded input multiplier is retained before the
+SAME raw product transport and bounded using the original unsigned operator. -/
+theorem ae_definition510PhysicalCreatedPaper_originalUnsigned_bound_of_multiplier
+    {N ell s : ℕ} {parameters : Definition57Parameters} {s_le_N : s ≤ N}
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    {rule : Definition51ModifiedEvolutionRule d N epsilon}
+    (truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau.1 parameters.Lambda parameters.Gamma rule)
+    (target : Definition510Equation525PhysicalCreatedRepresentative N ell s parameters s_le_N)
+    (indexing : Definition57ExactPaperOAtomIndexing
+      (definition510Equation525PhysicalCreatedTargetOneLayerMolecule target))
+    (multiplier : Definition51FullConfiguration d N → ℝ)
+    (bounded : ∀ initial, |multiplier initial| ≤ 1) :
+    let boundary := definition510PhysicalCreatedCanonicalCarrierBoundary target
+    let M := definition510Equation525PhysicalCreatedTargetOneLayerMolecule target
+    let chart := definition510PhysicalCreatedCanonicalInputEquiv target d
+    let indicator := fun initial =>
+      definition57ExactTotalPaperIndicatorProduct truncated M boundary.toExactBoundary initial indexing
+    ∀ᵐ output : Definition51FullConfiguration d N ∂volume,
+      ∀ density : Definition51FullConfiguration d N → ℝ,
+        |∑' initial : {initial // definition51AmbientComposedPartialFlowMap truncated.partialDynamics
+            (definition57PhysicalClusterSubsets M boundary.toExactBoundary) tau.1 initial = output},
+          indicator initial.1 * (multiplier initial.1 * density initial.1)| ≤
+        originalUnsignedOperator boundary.clusters.globalDeletion Identity.equivFin hd positive tau
+          (fun initial => |density (chart.symm initial)|) (chart output) := by
+  dsimp only
+  filter_upwards [ae_definition510PhysicalCreatedPaper_originalUnsigned_fibers
+    hd positive tau truncated target indexing] with output equality
+  intro density
+  rw [equality (fun initial => multiplier initial * density initial)]
+  simp only [← mul_assoc]
+  apply original_abs_mul_le
+  intro initial
+  rw [abs_mul, abs_of_nonneg (definition57ExactTotalPaperIndicatorProduct_nonneg truncated _ _ _ indexing)]
+  exact (mul_le_mul_of_nonneg_right
+    (definition57ExactTotalPaperIndicatorProduct_le_one truncated _ _ _ indexing)
+    (abs_nonneg _)).trans ((one_mul _).le.trans (bounded _))
+
 /-- The actual PAPER cluster-product source is bounded by the ORIGINAL
 unsigned mixed operator, simultaneously for every real density on one
 original physical-output conull set. -/
@@ -89,15 +127,8 @@ theorem ae_definition510PhysicalCreatedPaper_originalUnsigned_bound
           indicator initial.1 * density initial.1| ≤
         originalUnsignedOperator boundary.clusters.globalDeletion Identity.equivFin hd positive tau
           (fun initial => |density (chart.symm initial)|) (chart output) := by
-  dsimp only
-  filter_upwards [ae_definition510PhysicalCreatedPaper_originalUnsigned_fibers
-    hd positive tau truncated target indexing] with output equality
-  intro density
-  rw [equality density]
-  apply original_abs_mul_le
-  intro initial
-  rw [abs_of_nonneg (definition57ExactTotalPaperIndicatorProduct_nonneg truncated _ _ _ indexing)]
-  exact definition57ExactTotalPaperIndicatorProduct_le_one truncated _ _ _ indexing
+  simpa only [one_mul] using ae_definition510PhysicalCreatedPaper_originalUnsigned_bound_of_multiplier
+    hd positive tau truncated target indexing (fun _ => 1) (fun _ => by norm_num)
 
 end
 end Boltzmann.HardSphere
