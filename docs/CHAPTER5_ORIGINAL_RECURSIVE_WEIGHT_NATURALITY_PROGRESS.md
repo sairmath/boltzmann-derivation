@@ -66,8 +66,9 @@ second independent deletion-family premise. Existence of the original
 family on the unrestricted domain is still not asserted.
 
 Complete recursive carrier, forest-realization, edge-boundary and nested
-weight reindexing are now proved in the scopes above. The actual glued
-output law under this map remains open. Target coverage and the total
+weight reindexing are now proved in the scopes above. The subsequent
+[actual glued-output and complete fiber transport](CHAPTER5_ORIGINAL_GLUED_NATURALITY_PROGRESS.md)
+proves the genuine output law under this map. Target coverage and the total
 weighted contribution of each genuine glued fiber still need to be
 identified before the unit-coefficient target sum in (5.88) follows.
 No new quotient, Full/consumed-free restriction, changed original

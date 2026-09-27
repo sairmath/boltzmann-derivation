@@ -26,7 +26,8 @@ private def zeroIndex (layer : ℕ) : CumulantLayerIndex layer :=
 private def terminalIndex (layer : ℕ) : CumulantLayerIndex layer :=
   ⟨layer, Finset.mem_Icc.mpr ⟨Nat.zero_le layer, le_rfl⟩⟩
 
-private def rootsAt : {layer : ℕ} → {roots : Finset ℕ} → Tree selectors layer roots →
+/-- The literal boundary reader on every original recursive tree. -/
+def rootsAt : {layer : ℕ} → {roots : Finset ℕ} → Tree selectors layer roots →
     CumulantLayerIndex layer → Finset ℕ
   | 0, roots, _, _ => roots
   | layer + 1, roots, tree, index =>
@@ -34,7 +35,8 @@ private def rootsAt : {layer : ℕ} → {roots : Finset ℕ} → Tree selectors 
         rootsAt tree.2 ⟨index.1, Finset.mem_Icc.mpr ⟨Nat.zero_le _, lower⟩⟩
       else roots
 
-private theorem rootsAt_terminal {layer : ℕ} {roots : Finset ℕ} (tree : Tree selectors layer roots) :
+/-- Reading the final boundary recovers the specified literal root set. -/
+theorem rootsAt_terminal {layer : ℕ} {roots : Finset ℕ} (tree : Tree selectors layer roots) :
     rootsAt selectors tree (terminalIndex layer) = roots := by
   cases layer with
   | zero => rfl
@@ -42,7 +44,8 @@ private theorem rootsAt_terminal {layer : ℕ} {roots : Finset ℕ} (tree : Tree
       change (if lower : layer + 1 ≤ layer then _ else roots) = roots
       rw [dif_neg (by omega)]
 
-private def pieceAt : {layer : ℕ} → {roots : Finset ℕ} → Tree selectors layer roots →
+/-- The actual selected molecule at a specified positive layer. -/
+def pieceAt : {layer : ℕ} → {roots : Finset ℕ} → Tree selectors layer roots →
     PositiveCumulantLayerIndex layer → LabeledMolecule
   | 0, _, _, piece => False.elim (by have bounds := Finset.mem_Icc.mp piece.2; omega)
   | layer + 1, roots, tree, piece =>

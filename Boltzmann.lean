@@ -1697,12 +1697,15 @@ import Boltzmann.HardSphere.Equation587OriginalChoiceNaturality
 import Boltzmann.HardSphere.Equation587OriginalChoiceWeight
 import Boltzmann.HardSphere.Equation587OriginalClassDeletion
 import Boltzmann.HardSphere.Equation587OriginalClassSections
+import Boltzmann.HardSphere.Equation587OriginalFiberNaturality
+import Boltzmann.HardSphere.Equation587OriginalGluedNaturality
 import Boltzmann.HardSphere.Equation587OriginalRecursiveCanonicalWeight
 import Boltzmann.HardSphere.Equation587OriginalRecursiveChoices
 import Boltzmann.HardSphere.Equation587OriginalRecursiveRealization
 import Boltzmann.HardSphere.Equation587OriginalRecursiveWeightNaturality
 import Boltzmann.HardSphere.Equation587OriginalRootRelabeling
 import Boltzmann.HardSphere.Equation587OriginalTreeBoundaryWeight
+import Boltzmann.HardSphere.Equation587OriginalTreePieceTransport
 import Boltzmann.HardSphere.Equation587OriginalTreeRelabeling
 import Boltzmann.HardSphere.Equation587OriginalWeightedFibers
 import Boltzmann.HardSphere.Equation587RegularSequenceTransport
@@ -2859,6 +2862,7 @@ import Boltzmann.HardSphere.Section5StructuralSpliceInitialForestWeight
 import Boltzmann.HardSphere.Section5StructuralSpliceInputDensity
 import Boltzmann.HardSphere.Section5StructuralSpliceNonrootMeasure
 import Boltzmann.HardSphere.Section5StructuralSpliceState
+import Boltzmann.HardSphere.Section5TerminalAnchoredCoherentIso
 import Boltzmann.HardSphere.Section5TerminalAnchoredCoordinates
 import Boltzmann.HardSphere.Section5TerminalAnchoredNestedWeight
 import Boltzmann.HardSphere.Section5TerminalAnchoredRegularSequence
@@ -4318,7 +4322,9 @@ import Boltzmann.Molecule.Cutting.Prop132ActualPairCharge
 import Boltzmann.Molecule.Cutting.Prop132ActualRoundGeometry
 import Boltzmann.Molecule.Cutting.Prop132BoundaryCounts
 import Boltzmann.Molecule.Cutting.Prop132BrokenCrossingSegments
+import Boltzmann.Molecule.Cutting.Prop132ChargeableLabels
 import Boltzmann.Molecule.Cutting.Prop132CleanupRetention
+import Boltzmann.Molecule.Cutting.Prop132CleanupStepLabels
 import Boltzmann.Molecule.Cutting.Prop132CrowdedForestBudget
 import Boltzmann.Molecule.Cutting.Prop132CrowdedRun
 import Boltzmann.Molecule.Cutting.Prop132CrowdedSegmentLabels
@@ -4330,9 +4336,11 @@ import Boltzmann.Molecule.Cutting.Prop132FocusStepGeometry
 import Boltzmann.Molecule.Cutting.Prop132FocusTerminalGeometry
 import Boltzmann.Molecule.Cutting.Prop132FourBudget
 import Boltzmann.Molecule.Cutting.Prop132IncidenceForestCount
+import Boltzmann.Molecule.Cutting.Prop132InitialChargeableBound
 import Boltzmann.Molecule.Cutting.Prop132LabelAccounting
 import Boltzmann.Molecule.Cutting.Prop132LowerDown
 import Boltzmann.Molecule.Cutting.Prop132LowerPairTrigger
+import Boltzmann.Molecule.Cutting.Prop132OneBoundaryCharge
 import Boltzmann.Molecule.Cutting.Prop132OneConnectionCount
 import Boltzmann.Molecule.Cutting.Prop132OneConnectionLabels
 import Boltzmann.Molecule.Cutting.Prop132OriginalComplete
@@ -4349,6 +4357,7 @@ import Boltzmann.Molecule.Cutting.Prop132UpperCut
 import Boltzmann.Molecule.Cutting.Prop132UpperCutGeometry
 import Boltzmann.Molecule.Cutting.Prop132UpperFocusRun
 import Boltzmann.Molecule.Cutting.Prop132UpperLoop
+import Boltzmann.Molecule.Cutting.Prop132UpperLoopCharge
 import Boltzmann.Molecule.Cutting.Prop132UpperPhaseComplete
 import Boltzmann.Molecule.Cutting.Prop132UpperPhaseGeometry
 import Boltzmann.Molecule.Cutting.Prop132UpperRound
