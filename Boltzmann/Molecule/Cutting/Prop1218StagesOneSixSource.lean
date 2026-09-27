@@ -1,5 +1,5 @@
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeAfterStageOne
-import Boltzmann.Molecule.Cutting.Prop1218RetainedPrefixEquation
+import Boltzmann.Molecule.Cutting.Prop1218RetainedPrefixOriginalEquation
 import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeedSource
 
 /-!
@@ -8,7 +8,8 @@ import Boltzmann.Molecule.Cutting.Prop1218StageThreeWeakSeedSource
 The source producer supplies one R/V and its actual complete large branch.
 Test that same V. If small, continue the same R/V through actual SELECT,
 Stage 4 and one terminal branch, replay under the original D and append the
-same prefix. No independently produced Stage 1 witnesses are identified.
+same prefix. The small MAINUD branch uses its proved original rho/35
+bound. No independently produced Stage 1 witnesses are identified.
 -/
 
 set_option autoImplicit false
@@ -78,7 +79,7 @@ theorem p1218_stagesOneSix_source_equation1226
         M.r106IsFullIn W.state (M.componentOfClass W.lower c)} : ℝ) ≤ cThree⁻¹ * rho3 :=
       (Nat.cast_le.mpr lowerFull).trans lowerSmall.le
     obtain ⟨tail, T, _tailStart, tStart, tSteps, _cost, no44, goodB, equation, conclusion⟩ :=
-      p1218_retained_prefix_equation1226 data wf regular noTwo hbond U W (wInside.trans vInside)
+      p1218_retained_prefix_original_equation1226 data wf regular noTwo hbond U W (wInside.trans vInside)
         P pStart pEnd pShapes ud noTop proper wNone D V.state V.lower wInside outside reductionOne
         prefixCost wGood wFull lowerBudget stageFourConstants rhoNonneg cThreeNonneg hierarchy
     refine ⟨R, V, T, rStart, rEnd, vInside, canonical, tStart, ?_, no44,

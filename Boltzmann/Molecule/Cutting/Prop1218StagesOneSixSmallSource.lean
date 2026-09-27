@@ -1,5 +1,5 @@
 import Boltzmann.Molecule.Cutting.Prop1218StagesOneThreePhysicalSource
-import Boltzmann.Molecule.Cutting.Prop1218RetainedPrefixEquation
+import Boltzmann.Molecule.Cutting.Prop1218RetainedPrefixOriginalEquation
 
 /-!
 # One original source execution through the Stage 2 small branch
@@ -20,7 +20,7 @@ open Classical MoleculeData.GeneralCutComponents
 
 /-- The original reduced source constructs one chronological complete
 cutting satisfying (12.26) when its produced Stage 2 test is small. The
-small MAINUD estimate used inside remains the separate six-and-two bound. -/
+small MAINUD branch uses its original source-specific rho/35 gain bound. -/
 theorem p1218_stagesOneSix_small_source_equation1226
     (data : MoleculeData) (wf : data.WellFormed)
     (regular : data.incidence.IsRegular) (noTwo : data.incidence.NoTwoOvSegments)
@@ -74,7 +74,7 @@ theorem p1218_stagesOneSix_small_source_equation1226
         M.r106IsFullIn W.state (M.componentOfClass W.lower c)} : ℝ) ≤ cThree⁻¹ * rho3 :=
       (Nat.cast_le.mpr lowerFull).trans lowerSmall
     refine ⟨prefixCost, ?_⟩
-    exact p1218_retained_prefix_equation1226 data wf regular noTwo hbond U W (wInside.trans vInside)
+    exact p1218_retained_prefix_original_equation1226 data wf regular noTwo hbond U W (wInside.trans vInside)
       P pStart pEnd pShapes ud noTop proper none D V.state V.lower wInside outside reductionOne
       prefixCost good full lowerBudget stageFourConstants rhoNonneg cThreeNonneg hierarchy
 
