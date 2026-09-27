@@ -1,5 +1,7 @@
 # Chapter 5: complete finite-source transport and actual weighted fibers
 
+> **Completion audit update (2026-09-27).** Full coverage of the original target carrier and the corresponding complete target sum were subsequently proved in `Equation587OriginalTargetCoverage.lean` and `Equation587OriginalCompleteTargetSum.lean`. The historical noncoverage limitation below is superseded; evaluation of each full weighted fiber is still open. See [current completion and reuse status](CHAPTER45_COMPLETION_AND_REUSE_STATUS.md).
+
 The complete original finite source sum now agrees almost everywhere on
 the original H volume with the sum of its actual canonical-cut weights.
 Both sums retain one contribution for every original class/subset/forest

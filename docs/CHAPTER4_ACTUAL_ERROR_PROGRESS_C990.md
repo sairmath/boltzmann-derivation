@@ -1,5 +1,7 @@
 # Actual Chapter 4 error transport and Chapter 5 geometric covariance
 
+> **Completion audit update (2026-09-27).** The actual ordered iteration and original grand-canonical marginal consumers listed below as remaining work were completed and published in C991. See [current completion and reuse status](CHAPTER45_COMPLETION_AND_REUSE_STATUS.md) for their proof entry points and exact hypotheses.
+
 ## Source convention
 
 The user explicitly confirmed that equation (4.2) is to be interpreted

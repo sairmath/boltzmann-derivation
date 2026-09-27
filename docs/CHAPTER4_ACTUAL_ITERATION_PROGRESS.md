@@ -1,5 +1,7 @@
 # Actual ordered iteration for equations (4.13)--(4.16)
 
+> **Completion audit update (2026-09-27).** The original-law, positive/signed marginal and grand-canonical consumers (4.17)–(4.18), including the actual (3.14), were completed and published in C991. The consumer boundary below records the state at this batch only; use [current completion and reuse status](CHAPTER45_COMPLETION_AND_REUSE_STATUS.md) before scheduling work.
+
 Locked source: arXiv:2408.07818v3, Section 4.3, printed pages 36–37.
 The user has confirmed that (4.2) is interpreted using particle count.
 

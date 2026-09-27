@@ -1,5 +1,7 @@
 # Actual Chapter 4 truncation gate and flow agreement
 
+> **Completion audit update (2026-09-27).** The actual (4.11)–(4.18) and (3.14) consumers described below as subsequent work were completed and published in C990–C991. Reuse the actual modules listed in [current completion and reuse status](CHAPTER45_COMPLETION_AND_REUSE_STATUS.md); the historical remaining-work paragraph is not the current backlog.
+
 Source: arXiv:2408.07818v3, Definition 4.3 and Proposition 4.5,
 printed page 35; the original-domain consumer is Proposition 4.7,
 printed pages 35–36.

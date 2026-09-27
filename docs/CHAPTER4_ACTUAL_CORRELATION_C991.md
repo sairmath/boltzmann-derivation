@@ -1,5 +1,7 @@
 # Actual Chapter 4 correlations and the pending Chapter 13 integration
 
+> **Completion audit update (2026-09-27).** C991 passed integration review and was published at `f1b57a54dbb543abe15b1efb59ea6f74c492ee16`. Its Chapter 4 actual construction remains present byte-for-byte in the audited published main. See [current completion and reuse status](CHAPTER45_COMPLETION_AND_REUSE_STATUS.md); the final publication sentence below is a historical pre-publication condition, now satisfied.
+
 ## Actual Chapter 4 construction
 
 The user-confirmed particle-count reading of (4.2) remains in force.

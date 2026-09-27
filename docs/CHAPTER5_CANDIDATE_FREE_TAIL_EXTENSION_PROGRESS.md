@@ -1,5 +1,7 @@
 # Chapter 5: genuine relative candidate extension along its own free tail
 
+> **Completion audit update (2026-09-27).** This batch passed independent review and full integration checks, and was published in C1046 at `4fa07bfae5f404612dcd3bc3e3b815d812f433d9`. The extension remains limited to the candidate's own history free continuation within the same final band; see [current completion and reuse status](CHAPTER45_COMPLETION_AND_REUSE_STATUS.md).
+
 An existing genuine geometric candidate now extends to a later observation
 of its OWN literal history free continuation, with the same final layer
 index and its original completed band. The resulting witness preserves

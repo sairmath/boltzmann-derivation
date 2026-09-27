@@ -1,5 +1,7 @@
 # Almost-everywhere causal comparison with component trajectories
 
+> **Completion audit update (2026-09-27).** This actual common-conull comparison is already proved and published. Actual partial trajectories and the supported cluster-to-geometric-history bridge also exist; see [current completion and reuse status](CHAPTER45_COMPLETION_AND_REUSE_STATUS.md). The broad original molecule-event partition and complete Lemma 5.6/operator consumers remain separate.
+
 The module is
 `Boltzmann/HardSphere/Section5CausalAEComponentComparison.lean`. Its one public
 theorem compares the selected causal trajectory of each component with the
