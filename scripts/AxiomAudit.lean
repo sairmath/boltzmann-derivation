@@ -39824,3 +39824,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_upper_pair_no_remaining_lower_neighbour
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_upper_pair_lower_degree_eq_single
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_upper_pair_lower_nearProper
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_upper_single_normalize_exists
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_upper_pair_run
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_upper_pair_normalize_exists
+#print axioms Boltzmann.Molecule.RawIncidence.proposition1218UpperLowerCycle
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_upper_lower_cycle_exists
