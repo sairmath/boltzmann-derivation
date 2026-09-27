@@ -39838,3 +39838,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.definition57ExactCanonicalCluster_cAtom_incidentAtOnSide_iff
 #print axioms Boltzmann.HardSphere.ae_definition57CanonicalClusterProduct_collisionEquiv_incidence
 #print axioms Boltzmann.HardSphere.ae_definition57CanonicalClusterProduct_associatedReduction
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_lower_child_mem_fixed_sets
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_lower_cut_mono
+#print axioms Boltzmann.Molecule.RawIncidence.proposition1218MainudCandidates
+#print axioms Boltzmann.Molecule.RawIncidence.proposition1218MainudFocus
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_next_anchor
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_highest_lower_cut_mono

@@ -3858,6 +3858,9 @@ import Boltzmann.Molecule.Cutting.Prop1218LowerRepairStep
 import Boltzmann.Molecule.Cutting.Prop1218LowerSingleNormalize
 import Boltzmann.Molecule.Cutting.Prop1218LowerTripleRun
 import Boltzmann.Molecule.Cutting.Prop1218LowerTripleStep
+import Boltzmann.Molecule.Cutting.Prop1218MainudAnchor
+import Boltzmann.Molecule.Cutting.Prop1218MainudCycleMono
+import Boltzmann.Molecule.Cutting.Prop1218MainudLowerMono
 import Boltzmann.Molecule.Cutting.Prop1218MainudSets
 import Boltzmann.Molecule.Cutting.Prop1218OperationBranchTally
 import Boltzmann.Molecule.Cutting.Prop1218PostCutComponents
