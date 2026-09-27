@@ -740,6 +740,7 @@ import Boltzmann.Estimates.PointwiseCollisionSpatialLipschitz
 import Boltzmann.Estimates.PositiveTimeCommonContextFamily
 import Boltzmann.Estimates.PositiveTimeCommonContextFamilyConstruction
 import Boltzmann.Estimates.ProjectedClockLogLoss
+import Boltzmann.Estimates.Prop1213ActualAscentInventory
 import Boltzmann.Estimates.Prop1213ActualCompletedIntrinsicIndex
 import Boltzmann.Estimates.Prop1213ActualComponentGrowth
 import Boltzmann.Estimates.Prop1213ActualComponentReflection
@@ -760,7 +761,10 @@ import Boltzmann.Estimates.Prop1213ActualTotalComponentGrowth
 import Boltzmann.Estimates.Prop1213ActualTotalRootDefect
 import Boltzmann.Estimates.Prop1213ActualUpperNumeric
 import Boltzmann.Estimates.Prop1213ActualZeroFiber
+import Boltzmann.Estimates.Prop1213ActualZeroSplit
 import Boltzmann.Estimates.Prop1213ClosedSubsetOwners
+import Boltzmann.Estimates.Prop1213ComponentAtomSelection
+import Boltzmann.Estimates.Prop1213DisjointRootDefects
 import Boltzmann.Estimates.Prop1213OriginalPhysicalCrossing
 import Boltzmann.Estimates.Prop1213PhysicalCompleteCount
 import Boltzmann.Estimates.Prop1213PhysicalOwnerConnection
