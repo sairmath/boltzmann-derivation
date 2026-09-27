@@ -3868,9 +3868,11 @@ import Boltzmann.Molecule.Cutting.Prop1218LowerSingleNormalize
 import Boltzmann.Molecule.Cutting.Prop1218LowerTripleRun
 import Boltzmann.Molecule.Cutting.Prop1218LowerTripleStep
 import Boltzmann.Molecule.Cutting.Prop1218MainudAnchor
+import Boltzmann.Molecule.Cutting.Prop1218MainudClassified
 import Boltzmann.Molecule.Cutting.Prop1218MainudCleanupGeometry
 import Boltzmann.Molecule.Cutting.Prop1218MainudComplete
 import Boltzmann.Molecule.Cutting.Prop1218MainudCycleMono
+import Boltzmann.Molecule.Cutting.Prop1218MainudFocusClassification
 import Boltzmann.Molecule.Cutting.Prop1218MainudFocusDegree
 import Boltzmann.Molecule.Cutting.Prop1218MainudFocusSweep
 import Boltzmann.Molecule.Cutting.Prop1218MainudHighestCycle
@@ -3879,6 +3881,9 @@ import Boltzmann.Molecule.Cutting.Prop1218MainudLowerFinish
 import Boltzmann.Molecule.Cutting.Prop1218MainudLowerMono
 import Boltzmann.Molecule.Cutting.Prop1218MainudLowerNoFull
 import Boltzmann.Molecule.Cutting.Prop1218MainudSets
+import Boltzmann.Molecule.Cutting.Prop1218MainudTraceGeometry
+import Boltzmann.Molecule.Cutting.Prop1218MainudTraceSelection
+import Boltzmann.Molecule.Cutting.Prop1218MainudUpperClassification
 import Boltzmann.Molecule.Cutting.Prop1218MainudUpperCleanup
 import Boltzmann.Molecule.Cutting.Prop1218MainudUpperDegree
 import Boltzmann.Molecule.Cutting.Prop1218MainudUpperLoop

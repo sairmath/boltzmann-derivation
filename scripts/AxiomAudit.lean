@@ -39892,3 +39892,11 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.proposition1218MainudLowerTrace
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_lower_finish_exists
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_complete_exists
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_lowerLayer_repairTrace_geometry
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_localTrace_geometry
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_localTrace_thirtyThreeB_lower
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_focusTrace_thirtyThreeB_lower
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_cleanupTrace_geometry
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_chosen_anchor_geometry
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_upperTrace_thirtyThreeB_lower
+#print axioms Boltzmann.Molecule.RawIncidence.p1218_mainud_complete_classified
