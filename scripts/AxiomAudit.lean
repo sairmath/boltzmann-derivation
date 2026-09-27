@@ -41294,3 +41294,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1213_actual_ascent_charge_bound
 #print axioms Boltzmann.HardSphere.q1213_actual_selected_PL_ascent
 #print axioms Boltzmann.HardSphere.q1213_actual_selected_ascent_component_count
+#print axioms Boltzmann.HardSphere.q1213_actual_thin_order_between
+#print axioms Boltzmann.HardSphere.q1213_actual_thin_region_line_convex
+#print axioms Boltzmann.HardSphere.q1213_actual_thin_region_remark105
+#print axioms Boltzmann.HardSphere.q1213_actual_survivors_ascent_region
+#print axioms Boltzmann.HardSphere.q1213_actual_upper_tail_ascent_region
+#print axioms Boltzmann.HardSphere.q1213_actual_selected_root_component_bounds
