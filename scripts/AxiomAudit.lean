@@ -40552,3 +40552,11 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.Equation587OriginalRootRelabeling.relabeledPreviousEquiv
 #print axioms Boltzmann.HardSphere.Equation587OriginalRootRelabeling.sectionPreviousEquiv
 #print axioms Boltzmann.HardSphere.Equation587OriginalRootRelabeling.rootChoicePreviousEquiv
+#print axioms Boltzmann.Molecule.RawIncidence.p132_no_full_component_in_lower_remainder
+#print axioms Boltzmann.Molecule.RawIncidence.p132_lower_down_exists
+#print axioms Boltzmann.Molecule.RawIncidence.p132_postprocessing_exists
+#print axioms Boltzmann.Molecule.RawIncidence.p132_original_threshold_ge_two
+#print axioms Boltzmann.Molecule.RawIncidence.p132_original_exists_complete
+#print axioms Boltzmann.Molecule.RawIncidence.p132_lower_degreeTwo_not_mem_upper_segment
+#print axioms Boltzmann.Molecule.RawIncidence.p132_lower_degreeTwo_preserves_upper_segment
+#print axioms Boltzmann.Molecule.RawIncidence.p132_pair_breaks_segment_only_at_upper

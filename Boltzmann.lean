@@ -4316,6 +4316,10 @@ import Boltzmann.Molecule.Cutting.Prop132CrowdedSegmentLabels
 import Boltzmann.Molecule.Cutting.Prop132CrowdedSegments
 import Boltzmann.Molecule.Cutting.Prop132FourBudget
 import Boltzmann.Molecule.Cutting.Prop132IncidenceForestCount
+import Boltzmann.Molecule.Cutting.Prop132LowerDown
+import Boltzmann.Molecule.Cutting.Prop132OriginalComplete
+import Boltzmann.Molecule.Cutting.Prop132PairRetention
+import Boltzmann.Molecule.Cutting.Prop132Postprocessing
 import Boltzmann.Molecule.Cutting.Prop132Preprocessing
 import Boltzmann.Molecule.Cutting.Prop132SegmentDegreeCharge
 import Boltzmann.Molecule.Cutting.Prop132TwoConnectionLabels
