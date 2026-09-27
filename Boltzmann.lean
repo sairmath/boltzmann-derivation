@@ -3992,6 +3992,8 @@ import Boltzmann.Molecule.Cutting.Prop1215ActualThinOriginalGCleanup
 import Boltzmann.Molecule.Cutting.Prop1215ActualThinTraceGeometry
 import Boltzmann.Molecule.Cutting.Prop1215ActualUpDownComposition
 import Boltzmann.Molecule.Cutting.Prop1215ActualYAttachment
+import Boltzmann.Molecule.Cutting.Prop1215AttachedLowerClosure
+import Boltzmann.Molecule.Cutting.Prop1215AttachedLowerForest
 import Boltzmann.Molecule.Cutting.Prop1215CleanupCanonicalTransport
 import Boltzmann.Molecule.Cutting.Prop1215CleanupSeedTransport
 import Boltzmann.Molecule.Cutting.Prop1215Counting
@@ -4027,6 +4029,8 @@ import Boltzmann.Molecule.Cutting.Prop1215SelectedOriginalBond
 import Boltzmann.Molecule.Cutting.Prop1215SelectedOriginalBondCount
 import Boltzmann.Molecule.Cutting.Prop1215SelectedPartnerCleanup
 import Boltzmann.Molecule.Cutting.Prop1215SelectedS2Capture
+import Boltzmann.Molecule.Cutting.Prop1215SelectedUpperBondCounted
+import Boltzmann.Molecule.Cutting.Prop1215SelectedYBondCounted
 import Boltzmann.Molecule.Cutting.Prop1215ThinLowerSweepGuard
 import Boltzmann.Molecule.Cutting.Prop1215ThreeB
 import Boltzmann.Molecule.Cutting.Prop1215ThreeC

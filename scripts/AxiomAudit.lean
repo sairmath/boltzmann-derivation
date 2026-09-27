@@ -41187,3 +41187,15 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_not_S1_meets_upper_middle
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_one_boundary_lower_component_line_owner
 #print axioms Boltzmann.Molecule.RawIncidence.q1215_noncounted_lower_boundary_singleton
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_S3_upper_crossing_counted
+#print axioms Boltzmann.Molecule.RawIncidence.q1215AttachedLowerPart
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_mem_attached_lower_part
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_attached_lower_part_subset
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_attached_lower_part_closed
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_attached_lower_boundary_returns
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_attached_lower_boundary_returns_child
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_attached_lower_union_forest
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_attached_lower_neighbor
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_attached_lower_union_closed
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_attached_lower_line_returns
+#print axioms Boltzmann.Molecule.RawIncidence.q1215_actual_S3_Y_crossing_counted
