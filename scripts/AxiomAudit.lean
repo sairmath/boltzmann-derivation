@@ -41289,3 +41289,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1213_unrooted_zero_atoms_subset
 #print axioms Boltzmann.HardSphere.q1213_rooted_zero_clause_six
 #print axioms Boltzmann.HardSphere.q1213_unrooted_zero_count_le
+#print axioms Boltzmann.HardSphere.q1213AscentRegion
+#print axioms Boltzmann.HardSphere.q1213ActualAscentContext
+#print axioms Boltzmann.HardSphere.q1213_actual_ascent_charge_bound
+#print axioms Boltzmann.HardSphere.q1213_actual_selected_PL_ascent
+#print axioms Boltzmann.HardSphere.q1213_actual_selected_ascent_component_count
