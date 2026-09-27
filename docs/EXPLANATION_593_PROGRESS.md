@@ -1,0 +1,5 @@
+# Explanation batch 593: Identify the same D with the actual realized physical state
+
+Keep the supplied original D unchanged. Literal diameter, every-edge phase, clock, physical-layer and actual-link equalities identify its readers with a genuine associated reduction. Nongrazing selected original O events then derive original-D regular contact. Under the SAME actual prefix, the transported D's ENTIRE phase-clock state equals the actual realization's stateTransport, its layer reader equals the actual target physical layer, and initial links and target regular contact are derived. The original cut history is preserved by batch 589 and is neither reassigned nor replaced. These are literal physical inputs, not assumed goodness, gain, current regularity or target alignment. Global original cutting realization and branch/geometry obligations remain open.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

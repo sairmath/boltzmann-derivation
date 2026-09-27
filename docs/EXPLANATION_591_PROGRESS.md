@@ -1,0 +1,5 @@
+# Explanation batch 591: Derive original and current NoTwo from the actual physical entry
+
+Use a genuine AssociatedTopologicalReduction and actual nongrazing of its selected original O events. Existing physical theorems derive its OWN absolute-clock Definition 7.3 regular contact state and original Proposition 10.4 NoTwo. Batch 584 and batch 586 propagate these along the SAME actual partial prefix, yielding current NoTwo, every-original-edge phase readback, literal retained clocks and regular contact for every final presentation. No original or target NoTwo, target regularity, phase alignment, all-C completion or new physical realization is assumed. Four unchanged Section10 physical dependencies were strictly compiled only in this worktree's private cache; no Section10 source was edited. This does not claim nongrazing almost everywhere or a complete original cutting operation.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

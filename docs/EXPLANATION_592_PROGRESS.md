@@ -1,0 +1,5 @@
+# Explanation batch 592: Supply the same whole-equation source from an actual realized entry
+
+Original NoTwo is no longer an input. A genuine associated reduction and nongrazing original selected O events derive it by batch 591, then the batch-590 source is generated ONCE. The SAME trace also returns the actual realization's every-original-edge phase and retained-clock readback and target regular contact for every final presentation. All source/selector/chronological/numerical and original-D whole-equation contracts remain. This source still quantifies separately over original D with regular contact and actual links; identification of that D with the particular realization is the next obligation. No target certificates, replaced phase assignment or all-C shortcut was introduced. Original geometry, branch selection, transported Reduction 1 and remaining alternative remain open.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
