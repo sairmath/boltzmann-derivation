@@ -769,6 +769,7 @@ import Boltzmann.Estimates.Prop1213ActualComponentSource
 import Boltzmann.Estimates.Prop1213ActualCrossingSelector
 import Boltzmann.Estimates.Prop1213ActualEta
 import Boltzmann.Estimates.Prop1213ActualHalfOpenNumeric
+import Boltzmann.Estimates.Prop1213ActualHalfTerminalAvoidance
 import Boltzmann.Estimates.Prop1213ActualIntervalRegion
 import Boltzmann.Estimates.Prop1213ActualIntrinsicThinCount
 import Boltzmann.Estimates.Prop1213ActualIntrinsicThinSource
@@ -806,6 +807,8 @@ import Boltzmann.Estimates.Prop1213OriginalBoundaryAvoidance
 import Boltzmann.Estimates.Prop1213OriginalBoundaryPrefix
 import Boltzmann.Estimates.Prop1213OriginalBoundarySource
 import Boltzmann.Estimates.Prop1213OriginalBoundaryThinCounts
+import Boltzmann.Estimates.Prop1213OriginalHalfBoundaryChoice
+import Boltzmann.Estimates.Prop1213OriginalHalfThreshold
 import Boltzmann.Estimates.Prop1213OriginalPhysicalCrossing
 import Boltzmann.Estimates.Prop1213OriginalRhoReduction
 import Boltzmann.Estimates.Prop1213PhysicalCompleteCount
@@ -909,6 +912,7 @@ import Boltzmann.Estimates.Prop1215OriginalSelectorFreePrefix
 import Boltzmann.Estimates.Prop1215OriginalSelectorStrongCleanup
 import Boltzmann.Estimates.Prop1215OriginalVComponents
 import Boltzmann.Estimates.Prop1217ActualBandWeakCount
+import Boltzmann.Estimates.Prop1217ActualBottomSegmentSweep
 import Boltzmann.Estimates.Prop1217ActualBoundaryWeakAlternative
 import Boltzmann.Estimates.Prop1217ActualBrokenPartnerGood
 import Boltzmann.Estimates.Prop1217ActualCloseSegmentsGoodStep

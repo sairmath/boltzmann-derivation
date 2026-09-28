@@ -42193,3 +42193,14 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_effective_bottom_pair_not_diag
 #print axioms Boltzmann.HardSphere.q1217_effective_original_bottom_partner
 #print axioms Boltzmann.HardSphere.q1217_exists_actual_effective_link_family
+#print axioms Boltzmann.HardSphere.q1217_intact_bottom_segment_ne_two
+#print axioms Boltzmann.HardSphere.q1217_degreeTwo_preserves_bottom_segment
+#print axioms Boltzmann.HardSphere.q1217_full_degreeTwo_preserves_bottom_segment
+#print axioms Boltzmann.HardSphere.q1213_original_half_threshold_nonempty
+#print axioms Boltzmann.HardSphere.q1213_original_half_threshold_maximum
+#print axioms Boltzmann.HardSphere.q1213_original_zero_boundary_counts
+#print axioms Boltzmann.HardSphere.q1213_half_threshold_rho_le
+#print axioms Boltzmann.HardSphere.q1213_half_top_constant
+#print axioms Boltzmann.HardSphere.q1213_half_threshold_below_top
+#print axioms Boltzmann.HardSphere.q1213_original_half_boundary_choice
+#print axioms Boltzmann.HardSphere.q1213_actual_half_boundary_terminal
