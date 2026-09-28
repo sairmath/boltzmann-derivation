@@ -94,5 +94,15 @@ theorem proposition72LayerForestChildEdges_card_le_four (M : LabeledMolecule)
     M.data.incidence.card_portsAtAtom M.wellFormed.atomsHaveTwoTopPorts
       M.wellFormed.atomsHaveTwoBottomPorts] using bound
 
+/-- The constructed parent-port embedding reads the same literal original
+edge. This exposes the existing private readback for the actual decoder. -/
+theorem proposition72LayerForestChildPortEmbedding_decode (M : LabeledMolecule)
+    (layer : AtomLayer M.data.layers.bounds)
+    (atom : M.data.incidence.AtomIn (M.data.layers.atomsAt layer))
+    (edge : Proposition72LayerForestChildEdges M layer atom) :
+    M.data.incidence.portEdge
+        (proposition72LayerForestChildPortEmbedding M layer atom edge).1 = edge.1.1.1.1 :=
+  childPort_decode M layer atom edge
+
 end
 end Boltzmann.HardSphere
