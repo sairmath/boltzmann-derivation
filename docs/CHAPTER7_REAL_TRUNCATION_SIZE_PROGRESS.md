@@ -24,3 +24,5 @@ The remaining truncation-family task is an actual complete-code injection and la
 ## Verification
 
 Two new modules passed strict Lean checks with trust zero, warnings as errors, no automatic implicit parameters and default resources. One public audit verified all six new declarations with only propext, Classical.choice and Quot.sound. One unchanged existing dependency had no local object file and was built once to supply the actual layer-count theorem. Both failed size-proof versions and their exact receipts remain preserved; final source hashes are registered in the declaration inventory. No new axiom, resource increase, linter suppression or target conclusion premise is introduced. Independent review and production integration remain pending.
+
+The subsequent [actual complete-code batch](CHAPTER7_REAL_TRUNCATION_CODE_PROGRESS.md) consumes these numerical bounds and constructs the real exceptional-top reader, including the original matching/link/root-label coordinates and the nontrivial zero-rho profile bound. Full original class injectivity remains open.
