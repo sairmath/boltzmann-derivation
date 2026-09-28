@@ -1,5 +1,7 @@
 # Chapter 7: actual full truncation code and zero-rho profile
 
+> **Subsequent completion.** The [complete edge and reader reconstruction](CHAPTER7_TRUNCATION_EDGE_RECONSTRUCTION_PROGRESS.md) now proves full original labeled reconstruction, actual full-reader recovery and the original real truncation class injection. The remaining numerical (7.2) assembly is separate. The historical batch boundary below records what that earlier batch established; it is superseded by this later result. C1199 is published at `54a790c3dba7703e93afd566e311062a8eb92466`.
+
 This batch consumes the [original real truncation-size bounds](CHAPTER7_REAL_TRUNCATION_SIZE_PROGRESS.md), fixed at `0df6ae38a7a49fda5be36fd242c0c0e472076ad4`. It constructs the actual original full graph-code reader, retaining the exceptional top, and handles its nontrivial zero-rho case. Whole-molecule labeled reconstruction and class injectivity remain open; the final truncation-family (7.2) count is not yet claimed.
 
 ## Actual constructions

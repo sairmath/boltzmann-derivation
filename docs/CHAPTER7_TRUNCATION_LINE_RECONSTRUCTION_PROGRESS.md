@@ -1,5 +1,7 @@
 # Chapter 7: original truncation carriers, lifespans and boundaries
 
+> **Subsequent completion.** The [complete edge and reader reconstruction](CHAPTER7_TRUNCATION_EDGE_RECONSTRUCTION_PROGRESS.md) now proves full original labeled reconstruction, actual full-reader recovery and the original real truncation class injection. The remaining numerical (7.2) assembly is separate. The historical batch boundary below records what that earlier batch established; it is superseded by this later result. C1199 is published at `54a790c3dba7703e93afd566e311062a8eb92466`.
+
 This batch consumes the actual complete truncation reader fixed at `720a17e6706f2c9426e0683778bf30e5e684e71f`, independently accepted and published as C1198. It supplies actual recovery results for the original real-scale exceptional-top source. It does not yet claim full raw-edge recovery, whole labeled reconstruction, class injection or the final truncation-family (7.2) count.
 
 ## Proved recovery
