@@ -42229,3 +42229,14 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217HalfNoneRetained
 #print axioms Boltzmann.HardSphere.q1217_half_none_retained_count
 #print axioms Boltzmann.HardSphere.q1217_half_none_retained_captured
+#print axioms Boltzmann.HardSphere.q1213_half_first_Y_empty
+#print axioms Boltzmann.HardSphere.q1213_half_Y_below_physical_upper
+#print axioms Boltzmann.HardSphere.q1213_half_Y_upper_bond_crossing_line
+#print axioms Boltzmann.HardSphere.q1213_half_Y_unique_upper_attachment
+#print axioms Boltzmann.HardSphere.q1213_half_Y_upper_forest
+#print axioms Boltzmann.HardSphere.q1217_actual_half_none_inner_prefix
+#print axioms Boltzmann.HardSphere.q1217_actual_half_none_complete_linked_tally
+#print axioms Boltzmann.HardSphere.q1217ActualOutputOriginalLine
+#print axioms Boltzmann.HardSphere.q1217_actual_output_original_line_port
+#print axioms Boltzmann.HardSphere.q1217_actual_half_selected_segment_intact
+#print axioms Boltzmann.HardSphere.q1217_actual_half_selected_bottom_exists

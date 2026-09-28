@@ -813,6 +813,8 @@ import Boltzmann.Estimates.Prop1213OriginalHalfDensity
 import Boltzmann.Estimates.Prop1213OriginalHalfLower
 import Boltzmann.Estimates.Prop1213OriginalHalfThreshold
 import Boltzmann.Estimates.Prop1213OriginalHalfUpper
+import Boltzmann.Estimates.Prop1213OriginalHalfYForest
+import Boltzmann.Estimates.Prop1213OriginalHalfYGeometry
 import Boltzmann.Estimates.Prop1213OriginalPhysicalCrossing
 import Boltzmann.Estimates.Prop1213OriginalRhoReduction
 import Boltzmann.Estimates.Prop1213PhysicalCompleteCount
@@ -928,6 +930,8 @@ import Boltzmann.Estimates.Prop1217ActualForestLinkedGain
 import Boltzmann.Estimates.Prop1217ActualFreeWeakAtoms
 import Boltzmann.Estimates.Prop1217ActualFreeWeakCount
 import Boltzmann.Estimates.Prop1217ActualFreeWeakPairs
+import Boltzmann.Estimates.Prop1217ActualHalfNoneInnerPrefix
+import Boltzmann.Estimates.Prop1217ActualHalfSelectedBottom
 import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
 import Boltzmann.Estimates.Prop1217ActualInitialLinkPositionGain
 import Boltzmann.Estimates.Prop1217ActualLinkSingletonGood
