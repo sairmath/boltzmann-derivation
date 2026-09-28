@@ -1,0 +1,5 @@
+# Explanation batch 684: Exact physical weak atom transport
+
+For any actual parent-convex free selection A, Definition 12.16 weak atom degeneracy on the physical output data is equivalent to weak atom degeneracy of the literal original atom under the same source D. The proof lifts the original two incident ports and derives native edge distinctness from actual output well-formedness; the existing physical phase reader supplies literal velocities without any diagonal assumption. This strengthens the previously available one-way no-new-degeneracy bound by proving the gain-relevant original-to-native direction. No source D, region, phase or weak count is replaced. Fixed-output physical weak gain and complete tally composition remain open.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

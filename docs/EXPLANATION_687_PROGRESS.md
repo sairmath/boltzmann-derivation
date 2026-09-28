@@ -1,0 +1,5 @@
+# Explanation batch 687: Literal actual-cut tally composition without exceptional pieces
+
+The given complete tallies on both actual outputs of one cut compose into one complete original tally, using exactly the existing free-first replay and fixed-output literal list map. The original tally retains exact additive Four count, no 33B or 44, and only Two/Three/Four/33A shapes. The new proof reflects any apparent original 33B back into a forbidden native 33B; no geometry, count, phase or gain oracle is assumed. Both literal branch maps and the concatenated chronological list are explicit in the public conclusion. This is a composition lemma for supplied actual output tallies; Option 2 trace recursion and physical weak gain are subsequent steps.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
