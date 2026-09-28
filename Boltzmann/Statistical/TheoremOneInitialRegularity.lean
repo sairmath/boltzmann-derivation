@@ -15,10 +15,10 @@ Spatial differentiability is required explicitly, so the totalized `fderiv`
 and `gradient` cannot silently supply zero at a nondifferentiability point.
 No differentiability in velocity or continuity of the derivative is imposed.
 
-The source uses the spatial-gradient notation without specifying a weak versus
-classical convention. This file implements its pointwise spatially
-differentiable representative reading. It does not claim that an arbitrary
-weakly differentiable representative has these pointwise properties.
+The author clarification confirms classical differentiability in position.
+The actual `DifferentiableAt` field below implements that convention and the
+existing joint density/gradient bound. No additional velocity regularity or
+continuity of the derivative is required.
 -/
 
 namespace Boltzmann.Statistical

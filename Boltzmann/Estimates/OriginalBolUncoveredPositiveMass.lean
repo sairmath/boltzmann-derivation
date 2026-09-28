@@ -4,7 +4,7 @@ import Mathlib.MeasureTheory.Measure.OpenPos
 /-!
 # Positive finite mass invisible to the original Euclidean Bol norm
 
-Locked source: arXiv:2408.07818v3, equation (1.15) and the conversion of
+Historical printed source, superseded by the author radius correction: arXiv:2408.07818v3, equation (1.15) and the conversion of
 the Bol bound to an L1 bound after equation (6.2), printed pages 6 and 62.
 The norm and lattice cells below are the EXISTING Euclidean closed-unit-ball
 definitions. No cube, refined lattice, changed radius, or auxiliary norm is
@@ -17,6 +17,9 @@ d/4, while an intersection would force distance less than 17/16. Take the
 indicator of that position ball times the open velocity unit ball. Its
 ordinary phase volume is positive and finite, but all original local
 suprema, and hence the original Bol norm, vanish for every real beta.
+
+This concerns only the explicitly named legacy unit-radius seminorm.
+The corrected radius-sqrt(d) Bol norm covers every dimension.
 
 This strengthens the existing cover obstruction to an actual measurable
 finite-mass counterexample to norm domination. It neither changes project
@@ -76,7 +79,7 @@ private theorem originalBolHoleCenter_lattice_norm_sq_lower
 original Euclidean closed-unit lattice cell in dimensions at least five. -/
 theorem originalBolUncoveredPhaseSet_disjoint_latticeCell
     {d : ℕ} (hd : 5 ≤ d) (k : Fin d → ℤ) :
-    Disjoint (originalBolUncoveredPhaseSet d) (latticeCell d k) := by
+    Disjoint (originalBolUncoveredPhaseSet d) (legacyUnitLatticeCell d k) := by
   refine Set.disjoint_left.mpr ?_
   intro z inside cell
   have close : dist (originalBolHoleCenter d) z.1 < (1 : ℝ) / 16 := by
@@ -136,9 +139,9 @@ theorem lintegral_originalBolUncoveredDensity_pos_lt_top (d : ℕ) :
 density. The conclusion holds for ALL real beta, not just positive beta. -/
 theorem bolNorm_originalBolUncoveredDensity_eq_zero
     {d : ℕ} (hd : 5 ≤ d) (beta : ℝ) :
-    bolNorm beta (originalBolUncoveredDensity d) = 0 := by
+    legacyUnitBolNorm beta (originalBolUncoveredDensity d) = 0 := by
   have localZero : ∀ k : Fin d → ℤ,
-      bolLocalSup beta (originalBolUncoveredDensity d) k = 0 := by
+      legacyUnitBolLocalSup beta (originalBolUncoveredDensity d) k = 0 := by
     intro k
     apply ENNReal.iSup_eq_zero.mpr
     intro z
@@ -148,7 +151,7 @@ theorem bolNorm_originalBolUncoveredDensity_eq_zero
     change maxwellianWeight beta z.1 *
       (originalBolUncoveredPhaseSet d).indicator (fun _ ↦ (1 : ℝ≥0∞)) z.1 = 0
     rw [Set.indicator_of_notMem outside, mul_zero]
-  change (∑' k : Fin d → ℤ, bolLocalSup beta (originalBolUncoveredDensity d) k) = 0
+  change (∑' k : Fin d → ℤ, legacyUnitBolLocalSup beta (originalBolUncoveredDensity d) k) = 0
   calc
     _ = ∑' _k : Fin d → ℤ, (0 : ℝ≥0∞) := tsum_congr localZero
     _ = 0 := tsum_zero
@@ -159,7 +162,7 @@ theorem exists_measurable_positive_finite_mass_zero_bolNorm
     {d : ℕ} (hd : 5 ≤ d) :
     ∃ g : Boltzmann.PhasePoint d → ℝ≥0∞,
       Measurable g ∧ 0 < (∫⁻ z, g z ∂volume) ∧
-        (∫⁻ z, g z ∂volume) < ⊤ ∧ ∀ beta : ℝ, bolNorm beta g = 0 := by
+        (∫⁻ z, g z ∂volume) < ⊤ ∧ ∀ beta : ℝ, legacyUnitBolNorm beta g = 0 := by
   refine ⟨originalBolUncoveredDensity d, measurable_originalBolUncoveredDensity d, ?_, ?_, ?_⟩
   · exact (lintegral_originalBolUncoveredDensity_pos_lt_top d).1
   · exact (lintegral_originalBolUncoveredDensity_pos_lt_top d).2

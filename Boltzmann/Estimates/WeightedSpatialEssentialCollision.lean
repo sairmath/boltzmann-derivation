@@ -68,16 +68,16 @@ theorem tsum_weighted_iSup_essSup_collisionOperator_characteristic_le
       ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦ maxwellianWeight betaTime (x, v) *
           ENNReal.ofReal |collisionOperator f (x - r • v) v (finite _ _)|)
-        (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) ≤
+        (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
       weightedSpatialCollisionCoefficient betaBase A c T d *
         ENNReal.ofReal (r ^ (-(1 / 2 : ℝ))) *
           ∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
             ⨆ v : Boltzmann.Velocity d, essSup
               (fun x : Boltzmann.Position d ↦ bolIntegrand betaEarlier f (x, v))
-              (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}) := by
+              (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) := by
   let L (k : Fin d → ℤ) : ℝ≥0∞ := ⨆ v : Boltzmann.Velocity d, essSup
     (fun x : Boltzmann.Position d ↦ bolIntegrand betaEarlier f (x, v))
-    (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})
+    (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})
   let W (n : ℕ) : ℝ≥0∞ :=
     ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2))
   let a (k : Fin d → ℤ) : ℝ≥0∞ := ENNReal.ofReal (latticeExponentialWeight lambda k)
@@ -87,10 +87,10 @@ theorem tsum_weighted_iSup_essSup_collisionOperator_characteristic_le
       (⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦ maxwellianWeight betaTime (x, v) *
           ENNReal.ofReal |collisionOperator f (x - r • v) v (finite _ _)|)
-        (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) ≤
+        (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
         C * ∑' n : ℕ, W n *
           ∑' j : {j : Fin d → ℤ //
-            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2}, L j.1 := by
+            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)}, L j.1 := by
     apply iSup_le
     intro v
     exact essSup_le_of_ae_le _
@@ -99,7 +99,7 @@ theorem tsum_weighted_iSup_essSup_collisionOperator_characteristic_le
   have hsum :
       (∑' k : Fin d → ℤ, a k * ∑' n : ℕ, W n *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2}, L j.1) ≤
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)}, L j.1) ≤
         weightedLatticeDyadicCoefficient (c / (8 * T)) d * ∑' k, a k * L k := by
     simp_rw [← ENNReal.tsum_mul_left]
     rw [ENNReal.tsum_comm]
@@ -109,11 +109,11 @@ theorem tsum_weighted_iSup_essSup_collisionOperator_characteristic_le
   calc
     _ ≤ ∑' k : Fin d → ℤ, a k * (C * ∑' n : ℕ, W n *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2}, L j.1) :=
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)}, L j.1) :=
       ENNReal.tsum_le_tsum fun k ↦ mul_le_mul' le_rfl (hlocal k)
     _ = C * (∑' k : Fin d → ℤ, a k * ∑' n : ℕ, W n *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2}, L j.1) := by
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)}, L j.1) := by
       simp only [mul_left_comm (a _) C, ENNReal.tsum_mul_left]
     _ ≤ C * (weightedLatticeDyadicCoefficient (c / (8 * T)) d *
         ∑' k, a k * L k) := mul_le_mul' le_rfl hsum

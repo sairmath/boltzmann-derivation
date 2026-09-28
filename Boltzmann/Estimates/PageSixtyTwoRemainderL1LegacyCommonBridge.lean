@@ -8,7 +8,7 @@ import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBounda
 Proposition 6.1 on printed page 61 states equations (6.1)--(6.2), and Step 3
 on printed page 62 consumes the resulting field-specific `L1` remainder
 boundary.  The legacy and common-context predicates preserve exactly the same
-phase-point carrier, measure, closed-unit-ball volume, Gaussian mass, and
+phase-point carrier, measure, closed-radius-sqrt(d)-ball volume, Gaussian mass, and
 epsilon exponent.  This module records that they are definitionally identical
 under the lossless flat/common-legacy context decomposition.
 
@@ -17,9 +17,8 @@ legacy predicate, and the context equivalence.  The bridge changes only a
 record presentation.  It constructs no legacy context from common or
 exact-root-fiber data, extends no fixed-root enumeration, reconstructs no
 formula package from a consumer view, and proves no all-dimensional remainder
-estimate.  In particular, it performs no aggregate-to-termwise inference and
-does not remove the separate lattice-cover obstruction in the legacy
-derivation from the printed `Bol` norm.
+estimate.  In particular, it performs no aggregate-to-termwise inference The author radius correction discharges the lattice-cover premise in every
+dimension through the separate geometric coverage theorem.
 -/
 
 set_option autoImplicit false

@@ -137,7 +137,7 @@ No finiteness or epsilon-rate claim is part of this definition. -/
 noncomputable def commonFinalLayerExplicitBudget
     (ctx : MainEstimateCommonContext d) (s : ℕ) (A : ℝ) : ℝ≥0∞ :=
   let oneParticleGap : ℝ≥0∞ :=
-    volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+    volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
       (gaussianMass (ctx.weight ctx.layerCount) d *
         ENNReal.ofReal
           (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))
@@ -213,7 +213,7 @@ private theorem finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1_of
     ⟨ctx.parameters.L,
       Finset.mem_Icc.mpr ⟨Nat.zero_le _, le_rfl⟩⟩
   let oneParticleGap : ℝ≥0∞ :=
-    volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+    volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
       (gaussianMass (ctx.weight ctx.layerCount) d *
         ENNReal.ofReal
           (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))

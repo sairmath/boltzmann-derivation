@@ -231,7 +231,7 @@ theorem exists_uniform_capped_literal_bound {d : ℕ}
   let center : data.incidence.Edge → Position d := fun edge => latticePosition
     (alpha (wf.linePathWellFormed.lineEnds.bottomEndOf (data.incidence.lineOfEdge edge)))
   let radius : data.incidence.Edge → ℝ := fun edge =>
-    originalLineTubeRadius data wf.linePathWellFormed ctx.parameters.tau L
+    originalLineTubeRadius d data wf.linePathWellFormed ctx.parameters.tau L
       (data.incidence.lineOfEdge edge)
   obtain ⟨boxBound, boxFinite, uniform⟩ := exists_uniform_box_trace_bound
     selection hd he ctx.parameters.tau L hL full center radius

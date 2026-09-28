@@ -48,10 +48,10 @@ private theorem signed_bolNorm_add_le {d : ℕ}
           simp only [bolIntegrand, mul_add]
       _ ≤ _ := add_le_add
           (le_iSup (fun w : {w : Boltzmann.PhasePoint d //
-            ‖w.1 - latticePosition k‖ ≤ 1} =>
+            ‖w.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} =>
               bolIntegrand beta (fun q => ENNReal.ofReal |f q|) w.1) z)
           (le_iSup (fun w : {w : Boltzmann.PhasePoint d //
-            ‖w.1 - latticePosition k‖ ≤ 1} =>
+            ‖w.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} =>
               bolIntegrand beta (fun q => ENNReal.ofReal |g q|) w.1) z)
   unfold bolNormReal bolNorm
   calc

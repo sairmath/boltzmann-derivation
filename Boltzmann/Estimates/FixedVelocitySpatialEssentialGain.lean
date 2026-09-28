@@ -72,26 +72,26 @@ private theorem ae_position_kernel_spatialEssential_bound
     (f : NonnegativePhaseDensity d) (k : Fin d → ℤ)
     (v v₁ u : Boltzmann.Velocity d) (ω : CollisionNormal d) :
     ∀ᵐ x : Boltzmann.Position d
-        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ 1},
+        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)},
       ENNReal.ofReal (collisionKernel v v₁ ω *
           Real.exp (-(c * r) * (‖v‖ ^ 2 + ‖v₁‖ ^ 2))) *
         bolIntegrand beta f (x - r • v, u) ≤
           ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
             ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
               ∑' j : {j : Fin d → ℤ //
-                ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                 ⨆ w : Boltzmann.Velocity d, essSup
                   (fun y : Boltzmann.Position d ↦ bolIntegrand beta f (y, w))
-                  (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ 1}) := by
+                  (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)}) := by
   obtain ⟨n, _, hshell, hshift, _⟩ := exists_incoming_dyadic_displacement_shell hr v v₁
   let W : ℕ → ℝ≥0∞ := fun m ↦
     ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ m) ^ 2))
   let N : ℕ → ℝ≥0∞ := fun m ↦
     ∑' j : {j : Fin d → ℤ //
-      ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ m + 2},
+      ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ m + 2 * ((d : ℝ) + 1)},
       ⨆ w : Boltzmann.Velocity d, essSup
         (fun y : Boltzmann.Position d ↦ bolIntegrand beta f (y, w))
-        (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ 1})
+        (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)})
   have hkernel : ENNReal.ofReal (collisionKernel v v₁ ω *
       Real.exp (-(c * r) * (‖v‖ ^ 2 + ‖v₁‖ ^ 2))) ≤
       ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) * W n := by
@@ -155,26 +155,26 @@ theorem forall_velocity_ae_position_maxwellianWeight_mul_collisionGain_character
       maxwellianWeight betaEarlier z * f z) volume ≤ ENNReal.ofReal A)
     (k : Fin d → ℤ) (v : Boltzmann.Velocity d) :
     ∀ᵐ x : Boltzmann.Position d
-        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ 1},
+        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)},
       maxwellianWeight betaTime (x, v) * collisionGain f (x - r • v) v ≤
         collisionLocalizationMass betaBase d * ENNReal.ofReal A *
           ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
             ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
               ∑' j : {j : Fin d → ℤ //
-                ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                 ⨆ w : Boltzmann.Velocity d, essSup
                   (fun y : Boltzmann.Position d ↦ bolIntegrand betaEarlier f (y, w))
-                  (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ 1}) := by
+                  (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)}) := by
   let L : ℝ≥0∞ :=
     ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
       ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           ⨆ w : Boltzmann.Velocity d, essSup
             (fun y : Boltzmann.Position d ↦ bolIntegrand betaEarlier f (y, w))
-            (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ 1})
+            (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)})
   let μ : Measure (Boltzmann.Position d) :=
-    volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}
+    volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}
   let ν : Measure (Boltzmann.Velocity d × CollisionNormal d) :=
     (volume : Measure (Boltzmann.Velocity d)).prod (collisionSphereMeasure d)
   let G : Boltzmann.Position d × (Boltzmann.Velocity d × CollisionNormal d) → ℝ≥0∞ :=

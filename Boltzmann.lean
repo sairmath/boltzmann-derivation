@@ -3246,6 +3246,7 @@ import Boltzmann.HardSphere.TruncatedDomainAEOfProposition45
 import Boltzmann.HardSphere.TruncatedDynamics
 import Boltzmann.HardSphere.UniformInitialCollisionExclusion
 import Boltzmann.HardSphere.UnitNormalCoordinateNullPullback
+import Boltzmann.Kinetic.BolLocalizationGeometry
 import Boltzmann.Kinetic.BolNorm
 import Boltzmann.Kinetic.CollisionDensityDifference
 import Boltzmann.Kinetic.CollisionJointMeasurable

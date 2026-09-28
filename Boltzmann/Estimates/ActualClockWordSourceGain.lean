@@ -136,7 +136,7 @@ theorem exists_original_clock_word_source_gain_bound {d : ℕ}
       ctx.parameters.epsilon_positive (ne_of_lt ctx.parameters.epsilon_lt_one)))).trans_le gammaLower
   have nonnegative : 0 ≤ L := Real.rpow_nonneg (abs_nonneg _) Cv
   let radius : M.data.incidence.Edge → ℝ := fun edge =>
-    originalLineTubeRadius M.data M.wellFormed.linePathWellFormed ctx.parameters.tau L
+    originalLineTubeRadius d M.data M.wellFormed.linePathWellFormed ctx.parameters.tau L
       (M.data.incidence.lineOfEdge edge)
   let tailBound := terminalBoxFactor selection d ctx.parameters.epsilon L full radius
   have tailFinite : tailBound < ∞ :=

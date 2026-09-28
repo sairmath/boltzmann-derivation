@@ -7,8 +7,8 @@ import Boltzmann.Estimates.BolLocalizationMultiplicity
 Source context: complete locked arXiv:2408.07818v3 Appendix A, printed
 pages 188--189, and the summation in lattice centers and dyadic displacement
 scales after (A.10). The nearby index remains the exact Euclidean lattice
-neighborhood of radius `2^n+2`; the summand remains the literal pointwise
-`bolLocalSup` of the original Euclidean unit-ball Bol norm.
+neighborhood of radius `2^n+2(d+1)`; the summand remains the literal pointwise
+`bolLocalSup` of the original Euclidean radius-sqrt(d) Bol norm.
 
 The proved neighborhood multiplicity/count and genuine dyadic Gaussian
 summability give an explicit finite coefficient for positive theta. The
@@ -31,20 +31,28 @@ noncomputable section
 variable {d : ℕ}
 
 /-- The exact Gaussian-weighted natural-count coefficient for the nearby
-radius `2^n+2`, with its literal dyadic index. -/
+radius `2^n+2(d+1)`, with its literal dyadic index. -/
 def dyadicBolLocalizationCoefficient (theta : ℝ) (d : ℕ) : ℝ≥0∞ :=
   ∑' n : ℕ, ENNReal.ofReal (Real.exp (-theta * ((2 : ℝ) ^ n) ^ 2)) *
-    (((2 * (2 ^ n + 2) + 1 : ℕ) : ℝ≥0∞) ^ d)
+    (((2 * (2 ^ n + 2 * (d + 1)) + 1 : ℕ) : ℝ≥0∞) ^ d)
 
 /-- Positive Gaussian decay makes the explicit coefficient genuinely finite. -/
 theorem dyadicBolLocalizationCoefficient_ne_top {theta : ℝ}
     (htheta : 0 < theta) (d : ℕ) :
-    dyadicBolLocalizationCoefficient theta d ≠ ⊤ :=
-  tsum_dyadicGaussian_mul_nearbyCount_ne_top htheta d
+    dyadicBolLocalizationCoefficient theta d ≠ ⊤ := by
+  have h := tsum_dyadicGaussian_mul_affine_pow_ne_top
+    (a := (2 : ℝ)) (b := 4 * ((d : ℝ) + 1) + 1) htheta (by norm_num) (by positivity) d
+  have count (n : ℕ) :
+      ENNReal.ofReal ((2 * (2 : ℝ) ^ n + (4 * ((d : ℝ) + 1) + 1)) ^ d) =
+        (((2 * (2 ^ n + 2 * (d + 1)) + 1 : ℕ) : ℝ≥0∞) ^ d) := by
+    have cast : 2 * (2 : ℝ) ^ n + (4 * ((d : ℝ) + 1) + 1) =
+        ((2 * (2 ^ n + 2 * (d + 1)) + 1 : ℕ) : ℝ) := by push_cast; ring
+    rw [cast, ← Nat.cast_pow, ENNReal.ofReal_natCast, Nat.cast_pow]
+  simpa only [dyadicBolLocalizationCoefficient, count] using h
 
-private theorem ceil_dyadic_radius_toNat (n : ℕ) :
-    (Int.ceil ((2 : ℝ) ^ n + 2)).toNat = 2 ^ n + 2 := by
-  have hreal : (2 : ℝ) ^ n + 2 = ((2 ^ n + 2 : ℕ) : ℝ) := by
+private theorem ceil_dyadic_radius_toNat (d n : ℕ) :
+    (Int.ceil ((2 : ℝ) ^ n + 2 * ((d : ℝ) + 1))).toNat = 2 ^ n + 2 * (d + 1) := by
+  have hreal : (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1) = ((2 ^ n + 2 * (d + 1) : ℕ) : ℝ) := by
     push_cast
     rfl
   rw [hreal, Int.ceil_natCast, Int.toNat_natCast]
@@ -56,7 +64,7 @@ theorem tsum_dyadic_neighborhood_bolLocalSup_le (theta beta : ℝ)
     (f : Boltzmann.PhasePoint d → ℝ≥0∞) :
     (∑' n : ℕ, ∑' k : Fin d → ℤ,
       ∑' j : {j : Fin d → ℤ //
-        ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+        ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
         ENNReal.ofReal (Real.exp (-theta * ((2 : ℝ) ^ n) ^ 2)) *
           bolLocalSup beta f j.1) ≤
       dyadicBolLocalizationCoefficient theta d * bolNorm beta f := by
@@ -64,24 +72,24 @@ theorem tsum_dyadic_neighborhood_bolLocalSup_le (theta beta : ℝ)
   have hnearby (n : ℕ) :
       (∑' k : Fin d → ℤ,
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup beta f j.1) ≤
-        (((2 * (2 ^ n + 2) + 1 : ℕ) : ℝ≥0∞) ^ d) * bolNorm beta f := by
+        (((2 * (2 ^ n + 2 * (d + 1)) + 1 : ℕ) : ℝ≥0∞) ^ d) * bolNorm beta f := by
     have h := tsum_neighborhood_bolLocalSup_le_polynomial_mul_bolNorm
-      beta (show 0 ≤ (2 : ℝ) ^ n + 2 by positivity) f
+      beta (show 0 ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1) by positivity) f
     simpa only [ceil_dyadic_radius_toNat, Nat.cast_pow] using h
   calc
     _ = ∑' n : ℕ, W n *
         (∑' k : Fin d → ℤ,
           ∑' j : {j : Fin d → ℤ //
-            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
             bolLocalSup beta f j.1) := by
       apply tsum_congr
       intro n
       simp_rw [ENNReal.tsum_mul_left]
       rfl
     _ ≤ ∑' n : ℕ, W n *
-        ((((2 * (2 ^ n + 2) + 1 : ℕ) : ℝ≥0∞) ^ d) * bolNorm beta f) := by
+        ((((2 * (2 ^ n + 2 * (d + 1)) + 1 : ℕ) : ℝ≥0∞) ^ d) * bolNorm beta f) := by
       apply ENNReal.tsum_le_tsum
       intro n
       exact mul_le_mul' le_rfl (hnearby n)

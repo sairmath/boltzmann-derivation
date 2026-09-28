@@ -92,7 +92,7 @@ private theorem maxwellian_mul_le_bolNorm_of_latticeBallsCover
     maxwellianWeight beta z * f z ≤ bolLocalSup beta f k :=
       le_iSup
         (fun w : {w : Boltzmann.PhasePoint d //
-          ‖w.1 - Boltzmann.Kinetic.latticePosition k‖ ≤ 1} ↦
+          ‖w.1 - Boltzmann.Kinetic.latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦
             bolIntegrand beta f w.1)
         ⟨z, hk⟩
     _ ≤ bolNorm beta f := ENNReal.le_tsum k

@@ -1,31 +1,13 @@
 import Boltzmann.Estimates.BolToL1
 
 /-!
-# The original Bol seminorm controls exactly the covered-region mass
+# Corrected Bol-norm control of the lattice-covered region
 
-Locked source: arXiv:2408.07818v3, equation (1.15) and Theorem 1,
-printed page 6; Proposition 6.1 and the subsequent Step-3 conversion,
-printed pages 61--62; and Appendix A, equations (A.9)--(A.10),
-printed pages 188--189. The complete corresponding paragraphs were read.
-
-Every ORIGINAL integer-centered closed Euclidean unit ball still gives
-the existing local Gaussian integral bound in every dimension. Summing
-those bounds controls the integral over their actual union, without
-asserting that the union is all of position space. Measurability of this
-countable union gives an exact mass decomposition with its complement.
-The full integral is therefore bounded by the SAME original Bol constant
-and seminorm PLUS the literal uncovered mass.
-
-All values are ENNReal. The statements need no positivity assumption on
-beta, measurability or integrability of the density, or finiteness of the
-right-hand side. Nonnegativity is supplied by the density's codomain;
-the signed corollary uses the ORIGINAL bolNormReal and absolute value.
-The phase carrier and its volume are unchanged, including dimension zero.
-
-There is no auxiliary norm, enlarged ball, refined lattice or representative
-change. No smallness, vanishing or bound for the uncovered mass is assumed
-or proved. Consequently this is not an all-dimensional closure of the
-Step-3 remainder estimate, nor a claim about the actual paper remainder.
+The author-corrected cells use Euclidean radius `sqrt(d)`. The existing
+covered/uncovered decomposition is retained as a general measure identity,
+with the radius-sqrt(d) ball volume in its quantitative coefficient.
+The separate all-dimensional coverage theorem shows that the uncovered
+region is empty for the corrected norm.
 -/
 
 set_option autoImplicit false
@@ -54,11 +36,11 @@ region in every dimension, with exactly the original ball/Gaussian factor. -/
 theorem lintegral_iUnion_latticeCell_le_bolNorm {beta : ℝ}
     (g : Boltzmann.PhasePoint d → ℝ≥0∞) :
     (∫⁻ z in ⋃ k : Fin d → ℤ, latticeCell d k, g z ∂volume) ≤
-      volume (closedBall (0 : Boltzmann.Position d) 1) *
+      volume (closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
         (gaussianMass beta d * bolNorm beta g) := by
   have cellBound : ∀ k : Fin d → ℤ,
       (∫⁻ z in latticeCell d k, g z ∂volume) ≤
-        volume (closedBall (0 : Boltzmann.Position d) 1) *
+        volume (closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass beta d * bolLocalSup beta g k) := by
     intro k
     refine (lintegral_latticeCell_le (beta := beta) g k).trans ?_
@@ -67,7 +49,7 @@ theorem lintegral_iUnion_latticeCell_le_bolNorm {beta : ℝ}
     _ ≤ ∑' k : Fin d → ℤ, ∫⁻ z in latticeCell d k, g z ∂volume :=
       lintegral_iUnion_le _ _
     _ ≤ ∑' k : Fin d → ℤ,
-        volume (closedBall (0 : Boltzmann.Position d) 1) *
+        volume (closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass beta d * bolLocalSup beta g k) :=
       ENNReal.tsum_le_tsum cellBound
     _ = _ := by
@@ -87,7 +69,7 @@ not assert the cover-dependent conclusion with that term removed. -/
 theorem lintegral_le_bolNorm_add_uncovered {beta : ℝ}
     (g : Boltzmann.PhasePoint d → ℝ≥0∞) :
     (∫⁻ z : Boltzmann.PhasePoint d, g z ∂volume) ≤
-      volume (closedBall (0 : Boltzmann.Position d) 1) *
+      volume (closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass beta d * bolNorm beta g) +
         ∫⁻ z in (⋃ k : Fin d → ℤ, latticeCell d k)ᶜ, g z ∂volume := by
   rw [lintegral_eq_latticeCells_add_uncovered g]
@@ -98,7 +80,7 @@ signed real function, using its original signed Bol seminorm. -/
 theorem lintegral_ofReal_abs_le_bolNormReal_add_uncovered {beta : ℝ}
     (f : Boltzmann.PhasePoint d → ℝ) :
     (∫⁻ z : Boltzmann.PhasePoint d, ENNReal.ofReal |f z| ∂volume) ≤
-      volume (closedBall (0 : Boltzmann.Position d) 1) *
+      volume (closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass beta d * bolNormReal beta f) +
         ∫⁻ z in (⋃ k : Fin d → ℤ, latticeCell d k)ᶜ,
           ENNReal.ofReal |f z| ∂volume :=

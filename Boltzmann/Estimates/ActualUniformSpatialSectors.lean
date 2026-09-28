@@ -264,7 +264,7 @@ theorem exists_uniform_all_spatial_sector_bound {d : ℕ}
         ⨆ n : ↥data.incidence.endEdges → ℕ,
           ∫⁻ omega, ⨆ time, ⨆ velocity, J alpha n omega time velocity ∂normals) < ∞ := by
   let radius : data.incidence.Edge → ℝ := fun edge =>
-    originalLineTubeRadius data wf.linePathWellFormed ctx.parameters.tau L
+    originalLineTubeRadius d data wf.linePathWellFormed ctx.parameters.tau L
       (data.incidence.lineOfEdge edge)
   obtain ⟨bound, finite, uniform⟩ := exists_center_uniform_box_trace_bound
     selection hd he ctx.parameters.tau L hL full radius

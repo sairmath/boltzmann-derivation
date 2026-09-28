@@ -2,9 +2,9 @@ import Boltzmann.Estimates.OriginalBolUncoveredPositiveMass
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
-# A real-valued positive-mass function invisible to the original Bol norm
+# Historical unit-radius example: a real-valued positive-mass function invisible to the original Bol norm
 
-Locked source: arXiv:2408.07818v3, equation (1.15) and the L1 conversion
+Historical printed source, superseded by the author radius correction: arXiv:2408.07818v3, equation (1.15) and the L1 conversion
 following (6.2), printed pages 6 and 62. The source norm includes the
 absolute value of a real or complex function. Here the function is an
 ACTUAL real-valued indicator of the same explicit position-hole times
@@ -16,6 +16,9 @@ the positive finite absolute mass. The real function is also genuinely
 Bochner integrable; its ordinary integral and absolute integral equal the
 positive real value of the same finite phase volume. No zero-by-default
 nonintegrable integral, modified norm, or converter hypothesis is used.
+
+This concerns only the explicitly named legacy unit-radius seminorm.
+The corrected radius-sqrt(d) Bol norm covers every dimension.
 
 This is a counterexample to mass detection by the printed Euclidean-ball
 norm in dimensions at least five. It is not asserted to satisfy all other
@@ -63,8 +66,8 @@ theorem measurable_originalBolUncoveredRealDensity (d : ℕ) :
 dimension at least five, using the PROVED pointwise absolute-value bridge. -/
 theorem bolNormReal_originalBolUncoveredRealDensity_eq_zero
     {d : ℕ} (hd : 5 ≤ d) (beta : ℝ) :
-    bolNormReal beta (originalBolUncoveredRealDensity d) = 0 := by
-  unfold bolNormReal
+    legacyUnitBolNormReal beta (originalBolUncoveredRealDensity d) = 0 := by
+  unfold legacyUnitBolNormReal
   simp_rw [ofReal_abs_originalBolUncoveredRealDensity]
   exact bolNorm_originalBolUncoveredDensity_eq_zero hd beta
 
@@ -118,7 +121,7 @@ theorem exists_integrable_positive_mass_zero_bolNormReal
     {d : ℕ} (hd : 5 ≤ d) :
     ∃ f : Boltzmann.PhasePoint d → ℝ,
       (∀ z, 0 ≤ f z) ∧ Integrable f volume ∧
-        0 < (∫ z, f z ∂volume) ∧ ∀ beta : ℝ, bolNormReal beta f = 0 := by
+        0 < (∫ z, f z ∂volume) ∧ ∀ beta : ℝ, legacyUnitBolNormReal beta f = 0 := by
   refine ⟨originalBolUncoveredRealDensity d,
     originalBolUncoveredRealDensity_nonneg d,
     integrable_originalBolUncoveredRealDensity d,

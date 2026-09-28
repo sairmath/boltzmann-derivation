@@ -5103,7 +5103,6 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Main.InitialSeriesZeroTimeCorrelationBound
 #print axioms Boltzmann.Main.zeroTimeCorrelationBound_iff_initialSeriesZeroTimeCorrelationBound
 #print axioms Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary
-#print axioms Boltzmann.Estimates.latticeBallsCover_iff_dimension_le_four
 #print axioms Boltzmann.Estimates.Proposition61L1RemainderBoundAt
 #print axioms Boltzmann.Estimates.proposition61L1RemainderBoundAt_of_latticeBallsCover
 #print axioms Boltzmann.Estimates.proposition61L1RemainderBoundAt_iff_difference
@@ -42077,3 +42076,17 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_tally_first_touch
 #print axioms Boltzmann.HardSphere.q1217_actual_first_segment_cut
 #print axioms Boltzmann.HardSphere.q1217_exists_actual_exact_stopping_physical_source
+#print axioms Boltzmann.Estimates.legacyUnitLatticeBallsCover_iff_dimension_le_four
+#print axioms Boltzmann.Estimates.LegacyUnitLatticeBallsCover
+#print axioms Boltzmann.Estimates.legacyUnitLatticeCell
+#print axioms Boltzmann.Estimates.legacyUnitBolLocalSup
+#print axioms Boltzmann.Estimates.legacyUnitBolNorm
+#print axioms Boltzmann.Estimates.legacyUnitBolNormReal
+#print axioms Boltzmann.Estimates.latticeBallsCover_all_dimensions
+#print axioms Boltzmann.Estimates.commonProposition61L1RemainderBoundAt_of_proposition61
+#print axioms Boltzmann.Kinetic.bolLocalizationOpenRadius
+#print axioms Boltzmann.Kinetic.bolLocalizationOpenRadius_pos
+#print axioms Boltzmann.Kinetic.bolLocalization_closedBall_eq_openRadius
+#print axioms Boltzmann.Kinetic.bolLocalization_closedBall_eq_closure
+#print axioms Boltzmann.Kinetic.bolLocalization_norm_lt_openRadius_le
+#print axioms Boltzmann.Kinetic.bolLocalization_sqrt_le_dimension_add_one

@@ -1,3 +1,4 @@
+import Boltzmann.Kinetic.BolLocalizationGeometry
 import Boltzmann.Kinetic.BolNorm
 import Boltzmann.Kinetic.FreeTransport
 import Boltzmann.Kinetic.IntervalClassicalSolution
@@ -14,8 +15,9 @@ printed pages 188--189 of locked arXiv:2408.07818v3. The ordinary supremum
 over every velocity remains outside the spatial essential supremum.
 
 Sequential closed-sublevel arguments use only countably many exceptional
-sets. The closed unit ball agrees spatial-almost-everywhere with its open
-ball, including dimension zero. An open moving cell, followed along true
+sets. The closed radius-sqrt(d) ball agrees spatial-almost-everywhere with its open
+ball in positive dimension. In dimension zero the whole one-point
+space is the auxiliary open carrier. An open moving cell, followed along true
 characteristics, has a lower semicontinuous zero extension in time.
 Consequently no spatial or velocity regularity is needed for this
 spatial-essential quantity. For actual finite-interval solutions the
@@ -67,26 +69,35 @@ private theorem lowerSemicontinuous_indicator_of_isOpen
     simpa only [indicator_of_mem hu] using hval
   · simp only [indicator_of_notMem ht, not_lt_zero] at hC
 
-private theorem restrict_spatial_closedUnitBall_eq_open (d : ℕ)
+private theorem restrict_spatial_closedBall_eq_open (d : ℕ)
     (a : Boltzmann.Position d) :
-    (volume : Measure (Boltzmann.Position d)).restrict {x | ‖x - a‖ ≤ 1} =
-      volume.restrict {x | ‖x - a‖ < 1} := by
-  have hnull : volume {x : Boltzmann.Position d | ‖x - a‖ = 1} = 0 := by
-    simpa only [sphere, dist_eq_norm] using
-      Measure.addHaar_sphere_of_ne_zero (volume : Measure (Boltzmann.Position d)) a one_ne_zero
-  have hne : ∀ᵐ x : Boltzmann.Position d ∂volume, ‖x - a‖ ≠ 1 := by
-    simpa only [ae_iff, not_not] using hnull
-  apply Measure.restrict_congr_set
-  filter_upwards [hne] with x hx
-  exact propext ⟨fun h => lt_of_le_of_ne h hx, fun h => h.le⟩
+    (volume : Measure (Boltzmann.Position d)).restrict {x | ‖x - a‖ ≤ Real.sqrt (d : ℝ)} =
+      volume.restrict {x | ‖x - a‖ < bolLocalizationOpenRadius d} := by
+  by_cases hd : d = 0
+  · subst d
+    congr 1
+    ext x
+    have same : x = a := Subsingleton.elim _ _
+    simp [same, bolLocalizationOpenRadius]
+  · have positive : 0 < (d : ℝ) := by exact_mod_cast Nat.pos_of_ne_zero hd
+    have nonzero : Real.sqrt (d : ℝ) ≠ 0 := (Real.sqrt_pos.mpr positive).ne'
+    simp only [bolLocalizationOpenRadius, if_neg hd]
+    have hnull : volume {x : Boltzmann.Position d | ‖x - a‖ = Real.sqrt (d : ℝ)} = 0 := by
+      simpa only [sphere, dist_eq_norm] using
+        Measure.addHaar_sphere_of_ne_zero (volume : Measure (Boltzmann.Position d)) a nonzero
+    have hne : ∀ᵐ x : Boltzmann.Position d ∂volume, ‖x - a‖ ≠ Real.sqrt (d : ℝ) := by
+      simpa only [ae_iff, not_not] using hnull
+    apply Measure.restrict_congr_set
+    filter_upwards [hne] with x hx
+    exact propext ⟨fun h => lt_of_le_of_ne h hx, fun h => h.le⟩
 
 private theorem essSup_moving_spatial_indicator_eq {d : ℕ}
     (g : Boltzmann.Position d → ℝ≥0∞) (a b : Boltzmann.Position d) :
     essSup (fun x : Boltzmann.Position d =>
-      if ‖x + b - a‖ < 1 then g (x + b) else 0) volume =
-      essSup g (volume.restrict {x : Boltzmann.Position d | ‖x - a‖ ≤ 1}) := by
+      if ‖x + b - a‖ < bolLocalizationOpenRadius d then g (x + b) else 0) volume =
+      essSup g (volume.restrict {x : Boltzmann.Position d | ‖x - a‖ ≤ Real.sqrt (d : ℝ)}) := by
   classical
-  let s := {x : Boltzmann.Position d | ‖x - a‖ < 1}
+  let s := {x : Boltzmann.Position d | ‖x - a‖ < bolLocalizationOpenRadius d}
   have hs : MeasurableSet s :=
     (isOpen_lt (continuous_norm.comp (continuous_id.sub continuous_const)) continuous_const).measurableSet
   have hmap := (Homeomorph.addRight b).isClosedEmbedding.measurableEmbedding.essSup_map_measure
@@ -94,7 +105,7 @@ private theorem essSup_moving_spatial_indicator_eq {d : ℕ}
   change essSup (s.indicator g) (Measure.map (fun x => x + b) volume) =
     essSup (fun x => s.indicator g (x + b)) volume at hmap
   rw [(measurePreserving_add_right volume b).map_eq] at hmap
-  rw [restrict_spatial_closedUnitBall_eq_open]
+  rw [restrict_spatial_closedBall_eq_open]
   rw [← ENNReal.essSup_indicator_eq_essSup_restrict hs, hmap]
   rfl
 
@@ -109,15 +120,15 @@ theorem lowerSemicontinuous_iSup_essSup_position_of_characteristic
     (k : Fin d → ℤ) :
     LowerSemicontinuous (fun t => ⨆ v : Boltzmann.Velocity d,
       essSup (fun x : Boltzmann.Position d => bolIntegrand (beta t) (f t) (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) := by
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) := by
   classical
   apply lowerSemicontinuous_iSup
   intro v
   let G (t : ι) (x : Boltzmann.Position d) : ℝ≥0∞ :=
-    if ‖x + τ t • v - latticePosition k‖ < 1 then
+    if ‖x + τ t • v - latticePosition k‖ < bolLocalizationOpenRadius d then
       bolIntegrand (beta t) (f t) (freeTransport (τ t) (x, v)) else 0
   have hG (x : Boltzmann.Position d) : LowerSemicontinuous (fun t => G t x) := by
-    have hopen : IsOpen {t : ι | ‖x + τ t • v - latticePosition k‖ < 1} := by
+    have hopen : IsOpen {t : ι | ‖x + τ t • v - latticePosition k‖ < bolLocalizationOpenRadius d} := by
       apply isOpen_lt _ continuous_const
       fun_prop
     exact lowerSemicontinuous_indicator_of_isOpen hopen (hchar (x, v))
@@ -125,7 +136,7 @@ theorem lowerSemicontinuous_iSup_essSup_position_of_characteristic
     (volume : Measure (Boltzmann.Position d)) G hG
   have heq (t : ι) : essSup (G t) volume =
       essSup (fun x : Boltzmann.Position d => bolIntegrand (beta t) (f t) (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1}) := by
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) := by
     exact essSup_moving_spatial_indicator_eq
       (fun x => bolIntegrand (beta t) (f t) (x, v)) (latticePosition k) (τ t • v)
   simpa only [heq] using h
@@ -170,7 +181,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.lowerSemicontinuous_iSup_essSup
     LowerSemicontinuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} =>
       ⨆ v : Boltzmann.Velocity d,
         essSup (fun x : Boltzmann.Position d => bolIntegrand (beta s.1) (f s.1) (x, v))
-          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) :=
+          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) :=
   Boltzmann.Estimates.lowerSemicontinuous_iSup_essSup_position_of_characteristic
     (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} => s.1)
     continuous_subtype_val (fun s => beta s.1) (fun s => f s.1)
@@ -185,7 +196,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.lowerSemicontinuous_tsum_iSup_e
     LowerSemicontinuous (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} =>
       ∑' k : Fin d → ℤ, ⨆ v : Boltzmann.Velocity d,
         essSup (fun x : Boltzmann.Position d => bolIntegrand (beta s.1) (f s.1) (x, v))
-          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) :=
+          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) :=
   lowerSemicontinuous_tsum fun k =>
     solution.lowerSemicontinuous_iSup_essSup_position_on_interval beta hbeta k
 

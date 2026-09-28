@@ -48,7 +48,7 @@ theorem bolNorm_le_liminf_of_bolIntegrand_le_liminf
     apply (hpoint z.1).trans
     exact liminf_le_liminf (Eventually.of_forall fun n ↦
       le_iSup (fun w : {w : Boltzmann.PhasePoint d //
-        ‖w.1 - latticePosition k‖ ≤ 1} ↦ bolIntegrand beta (u n) w.1) z)
+        ‖w.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦ bolIntegrand beta (u n) w.1) z)
   have hfatou : (∑' k : Fin d → ℤ,
       liminf (fun n : ℕ ↦ bolLocalSup beta (u n) k) atTop) ≤
         liminf (fun n : ℕ ↦ ∑' k : Fin d → ℤ, bolLocalSup beta (u n) k) atTop := by

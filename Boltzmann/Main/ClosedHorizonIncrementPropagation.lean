@@ -36,10 +36,10 @@ the actual local initial modulus. This argument uses no collision
 coefficient finiteness or real conversion of such a coefficient. -/
 theorem initialIncrementCoefficient_le_theoremOneSpatialIncrementBolCoefficient_zero
     (beta A B₀ : ℝ) (d : ℕ) :
-    (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ (3 : ℝ)} : ℝ≥0∞) *
+    (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ 1 + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
         ENNReal.ofReal B₀ ≤
       theoremOneSpatialIncrementBolCoefficient beta 0 A B₀ d := by
-  let F := (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ (3 : ℝ)} : ℝ≥0∞) *
+  let F := (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ 1 + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
     ENNReal.ofReal B₀
   have hF : F ≠ ⊤ := ENNReal.mul_ne_top (by simp) ENNReal.ofReal_ne_top
   have heq : theoremOneSpatialIncrementBolCoefficient beta 0 A B₀ d =
@@ -90,7 +90,7 @@ theorem theoremOneClassical_sameRepresentative_reserved_increment_le_of_nonneg
     apply hlocal.trans
     rw [mul_assoc]
     apply mul_le_mul' le_rfl
-    simpa only [show (1 : ℝ) + 2 = 3 by norm_num] using
+    exact
       initialIncrementCoefficient_le_theoremOneSpatialIncrementBolCoefficient_zero beta A B₀ d
   · exact theoremOneClassical_sameRepresentative_bolNorm_spatialDensityIncrement_le
       f₀ solution hd hcover hbeta (lt_of_le_of_ne hT (Ne.symm hzero))

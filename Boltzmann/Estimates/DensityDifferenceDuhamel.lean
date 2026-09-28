@@ -34,7 +34,7 @@ def densityDifferenceDuhamelDyadicMajorant {d : ℕ}
     ENNReal.ofReal ((2 / Real.sqrt (c * (t - s))) * Real.exp (c / (8 * T))) *
       ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup (eta s)
             (fun z : Boltzmann.PhasePoint d ↦
               ENNReal.ofReal |(f s z).toReal - (g s z).toReal|) j.1
@@ -121,7 +121,7 @@ theorem IntervalMildBoltzmannSolution.bolLocalSup_densityDifference_le_dyadic
         bolLocalSup (eta t) (transportDensity t
           (fun a : Boltzmann.PhasePoint d ↦ ENNReal.ofReal |(initialF a).toReal - (initialG a).toReal|)) k := by
     have hpoint := le_iSup (fun a : {a : Boltzmann.PhasePoint d //
-      ‖a.1 - latticePosition k‖ ≤ 1} ↦ bolIntegrand (eta t) (transportDensity t
+      ‖a.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦ bolIntegrand (eta t) (transportDensity t
         (fun a : Boltzmann.PhasePoint d ↦ ENNReal.ofReal |(initialF a).toReal - (initialG a).toReal|)) a.1)
       ⟨z, hz⟩
     simpa only [bolLocalSup, bolIntegrand, transportDensity_apply, freeTransport,

@@ -85,7 +85,7 @@ theorem exists_normalKeep_clock_sector_gain_bound {d : ℕ}
             HardSphere.collisionSphereMeasure d Set.univ *
             volume (Metric.closedBall (0 : Velocity d) L)) * tailBound := by
   let radius : source.incidence.Edge → ℝ := fun edge =>
-    originalLineTubeRadius source deletion.sourceWellFormed.linePathWellFormed
+    originalLineTubeRadius d source deletion.sourceWellFormed.linePathWellFormed
       ctx.parameters.tau L (source.incidence.lineOfEdge edge)
   obtain ⟨tailBound, finite, uniform⟩ := exists_center_uniform_box_trace_bound
     next hd he ctx.parameters.tau L hL

@@ -9,15 +9,15 @@ the genuine spatial localization (A.9) and lattice summation after (A.10).
 These are static preliminary bounds, not propagation or the gradient half
 of (A.5).
 
-A translation by `h` takes a closed unit cell into the exact neighboring
-carrier of radius `‖h‖ + 2`. Its actual finite Euclidean lattice cardinality
+A translation by `h` takes a closed radius-sqrt(d) cell into the exact neighboring
+carrier of radius `‖h‖ + 2 * ((d : ℝ) + 1)`. Its actual finite Euclidean lattice cardinality
 is the exact convolution multiplicity. For a finite-valued density, the
 absolute real increment is bounded by the sum of its two ORIGINAL density
 values; their finiteness is used before either `ofReal_toReal` inversion.
 The resulting increment norm is at most `(card + 1)` times the original norm,
 and thus genuinely finite whenever the original ordinary norm is finite.
 
-The original closed Euclidean unit-ball supremum and all velocities remain
+The original closed Euclidean radius-sqrt(d) supremum and all velocities remain
 unchanged. The literal covering premise is explicit. There is no velocity or
 spatial regularity, measurability, time evolution, desired increment-norm
 premise or inferred lattice summability from a position-uniform bound.
@@ -42,9 +42,9 @@ theorem bolNorm_spatialTranslate_le_card_mul
     {d : ℕ} {beta : ℝ} (hcover : LatticeBallsCover d)
     (q : NonnegativePhaseDensity d) (h : Position d) :
     bolNorm beta (fun z : PhasePoint d ↦ q (z.1 + h, z.2)) ≤
-      (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2} : ℝ≥0∞) *
+      (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
         bolNorm beta q := by
-  rw [← tsum_neighborhood_bolLocalSup_eq_card_mul_bolNorm beta (‖h‖ + 2) q]
+  rw [← tsum_neighborhood_bolLocalSup_eq_card_mul_bolNorm beta (‖h‖ + 2 * ((d : ℝ) + 1)) q]
   apply ENNReal.tsum_le_tsum
   intro k
   apply iSup_le
@@ -60,7 +60,7 @@ theorem bolNorm_spatialDensityIncrement_le_card_add_one_mul
     (h : Position d) :
     bolNorm beta (fun z : PhasePoint d ↦
       ENNReal.ofReal |spatialDensityIncrement q h z.1 z.2|) ≤
-      ((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2} : ℝ≥0∞) + 1) *
+      ((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) + 1) *
         bolNorm beta q := by
   have hdelta (z : PhasePoint d) :
       ENNReal.ofReal |spatialDensityIncrement q h z.1 z.2| ≤ q (z.1 + h, z.2) + q z := by
@@ -77,7 +77,7 @@ theorem bolNorm_spatialDensityIncrement_le_card_add_one_mul
   calc
     _ ≤ ∑' k : Fin d → ℤ, (
         (∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ ‖h‖ + 2}, bolLocalSup beta q j.1) +
+          ‖latticePosition j - latticePosition k‖ ≤ ‖h‖ + 2 * ((d : ℝ) + 1)}, bolLocalSup beta q j.1) +
             bolLocalSup beta q k) := by
       apply ENNReal.tsum_le_tsum
       intro k
@@ -90,9 +90,9 @@ theorem bolNorm_spatialDensityIncrement_le_card_add_one_mul
           mul_add _ _ _
         _ ≤ _ := add_le_add
           (bolIntegrand_shift_le_tsum_bolLocalSup hcover q k z.1.1 h z.1.2 z.2 le_rfl)
-          (le_iSup (fun w : {w : PhasePoint d // ‖w.1 - latticePosition k‖ ≤ 1} ↦
+          (le_iSup (fun w : {w : PhasePoint d // ‖w.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦
             bolIntegrand beta q w.1) z)
-    _ = (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2} : ℝ≥0∞) *
+    _ = (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
         bolNorm beta q + bolNorm beta q := by
       rw [ENNReal.tsum_add, tsum_neighborhood_bolLocalSup_eq_card_mul_bolNorm]
       rfl

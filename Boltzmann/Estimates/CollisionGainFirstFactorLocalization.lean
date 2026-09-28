@@ -42,7 +42,7 @@ theorem maxwellianWeight_mul_collisionGainIntegrand_characteristic_shift_le_dyad
     (f : NonnegativePhaseDensity d) (k : Fin d → ℤ)
     (x : Boltzmann.Position d) (v v₁ : Boltzmann.Velocity d)
     (ω : Boltzmann.HardSphere.CollisionNormal d)
-    (hx : ‖x - latticePosition k‖ ≤ 1)
+    (hx : ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ))
     (first_outgoing_weight_bound : bolIntegrand betaEarlier f
       (x - r • v, Boltzmann.HardSphere.postVelocity v v₁ ω) ≤ ENNReal.ofReal A) :
     maxwellianWeight betaTime (x, v) * collisionGainIntegrand f (x - r • v) v v₁ ω ≤
@@ -50,7 +50,7 @@ theorem maxwellianWeight_mul_collisionGainIntegrand_characteristic_shift_le_dyad
         ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
           ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
             ∑' j : {j : Fin d → ℤ //
-              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
               bolLocalSup betaEarlier f j.1 := by
   have hpartnerGaussian : ENNReal.ofReal (Real.exp (-betaTime * ‖v₁‖ ^ 2)) ≤
       ENNReal.ofReal (Real.exp (-betaBase * ‖v₁‖ ^ 2)) := by

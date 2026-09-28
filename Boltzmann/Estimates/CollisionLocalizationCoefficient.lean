@@ -68,7 +68,7 @@ theorem tsum_collisionLocalizationMajorant_le
         ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
           ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
             ∑' j : {j : Fin d → ℤ //
-              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
               bolLocalSup betaEarlier f j.1) ≤
       appendixACollisionLocalizationCoefficient betaBase A c T d *
         ENNReal.ofReal (r ^ (-(1 / 2 : ℝ))) * bolNorm betaEarlier f := by
@@ -77,7 +77,7 @@ theorem tsum_collisionLocalizationMajorant_le
   have hsum :
       (∑' k : Fin d → ℤ, ∑' n : ℕ, W n *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup betaEarlier f j.1) ≤
         dyadicBolLocalizationCoefficient (c / (8 * T)) d * bolNorm betaEarlier f := by
     rw [ENNReal.tsum_comm]
@@ -88,7 +88,7 @@ theorem tsum_collisionLocalizationMajorant_le
   calc
     _ = C * (∑' k : Fin d → ℤ, ∑' n : ℕ, W n *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup betaEarlier f j.1) := ENNReal.tsum_mul_left
     _ ≤ C * (dyadicBolLocalizationCoefficient (c / (8 * T)) d *
         bolNorm betaEarlier f) := mul_le_mul' le_rfl hsum

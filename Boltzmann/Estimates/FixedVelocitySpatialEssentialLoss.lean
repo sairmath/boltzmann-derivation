@@ -75,7 +75,7 @@ theorem ae_position_forall_partner_collisionKernel_mul_bolIntegrand_characterist
     (f : NonnegativePhaseDensity d) (k : Fin d → ℤ)
     (v u : Boltzmann.Velocity d) :
     ∀ᵐ x : Boltzmann.Position d
-        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ 1},
+        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)},
       ∀ v₁ : Boltzmann.Velocity d, ∀ ω : CollisionNormal d,
         ENNReal.ofReal (collisionKernel v v₁ ω *
             Real.exp (-(c * r) * (‖v‖ ^ 2 + ‖v₁‖ ^ 2))) *
@@ -83,27 +83,27 @@ theorem ae_position_forall_partner_collisionKernel_mul_bolIntegrand_characterist
             ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
               ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
                 ∑' j : {j : Fin d → ℤ //
-                  ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                  ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                   ⨆ w : Boltzmann.Velocity d, essSup
                     (fun y : Boltzmann.Position d ↦ bolIntegrand beta f (y, w))
-                    (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ 1}) := by
+                    (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)}) := by
   let W : ℕ → ℝ≥0∞ := fun n ↦
     ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2))
   let N : ℕ → ℝ≥0∞ := fun n ↦
     ∑' j : {j : Fin d → ℤ //
-      ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+      ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
       ⨆ w : Boltzmann.Velocity d, essSup
         (fun y : Boltzmann.Position d ↦ bolIntegrand beta f (y, w))
-        (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ 1})
+        (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)})
   have each (n : ℕ) : ∀ᵐ x : Boltzmann.Position d
-      ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ 1},
+      ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)},
       |r| * ‖v‖ ≤ (2 : ℝ) ^ n → bolIntegrand beta f (x - r • v, u) ≤ N n := by
     by_cases hn : |r| * ‖v‖ ≤ (2 : ℝ) ^ n
     · exact (ae_position_bolIntegrand_characteristic_shift_le_tsum_iSup_essSup_position
         hcover f k v u hn).mono fun _ hx _ ↦ hx
     · exact Filter.Eventually.of_forall fun _ hx ↦ (hn hx).elim
   have allScales : ∀ᵐ x : Boltzmann.Position d
-      ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ 1},
+      ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)},
       ∀ n : ℕ, |r| * ‖v‖ ≤ (2 : ℝ) ^ n → bolIntegrand beta f (x - r • v, u) ≤ N n :=
     ae_all_iff.mpr each
   filter_upwards [allScales] with x hx
@@ -140,26 +140,26 @@ theorem forall_velocity_ae_position_maxwellianWeight_mul_collisionLoss_character
       maxwellianWeight betaEarlier z * f z) volume ≤ ENNReal.ofReal A)
     (k : Fin d → ℤ) (v : Boltzmann.Velocity d) :
     ∀ᵐ x : Boltzmann.Position d
-        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ 1},
+        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)},
       maxwellianWeight betaTime (x, v) * collisionLoss f (x - r • v) v ≤
         collisionLocalizationMass betaBase d * ENNReal.ofReal A *
           ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
             ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
               ∑' j : {j : Fin d → ℤ //
-                ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                 ⨆ w : Boltzmann.Velocity d, essSup
                   (fun y : Boltzmann.Position d ↦ bolIntegrand betaEarlier f (y, w))
-                  (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ 1}) := by
+                  (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)}) := by
   let L : ℝ≥0∞ :=
     ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
       ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           ⨆ w : Boltzmann.Velocity d, essSup
             (fun y : Boltzmann.Position d ↦ bolIntegrand betaEarlier f (y, w))
-            (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ 1})
+            (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)})
   have hsource : ∀ᵐ x : Boltzmann.Position d
-      ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ 1},
+      ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)},
       ∀ᵐ v₁ : Boltzmann.Velocity d ∂volume,
         bolIntegrand betaEarlier f (x - r • v, v₁) ≤ ENNReal.ofReal A := ae_restrict_of_ae
     (forall_velocity_ae_position_ae_partner_weightedFactor_characteristic_le_of_essSup bound r v)
@@ -238,7 +238,7 @@ theorem forall_velocity_ae_position_maxwellianWeight_mul_ofReal_abs_collisionOpe
       maxwellianWeight betaEarlier z * f z) volume ≤ ENNReal.ofReal A)
     (k : Fin d → ℤ) (v : Boltzmann.Velocity d) :
     ∀ᵐ x : Boltzmann.Position d
-        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ 1},
+        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)},
       ∀ finite : CollisionIntegralsFinite f (x - r • v) v,
         maxwellianWeight betaTime (x, v) *
           ENNReal.ofReal |collisionOperator f (x - r • v) v finite| ≤
@@ -246,10 +246,10 @@ theorem forall_velocity_ae_position_maxwellianWeight_mul_ofReal_abs_collisionOpe
               ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
                 ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
                   ∑' j : {j : Fin d → ℤ //
-                    ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                    ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                     ⨆ w : Boltzmann.Velocity d, essSup
                       (fun y : Boltzmann.Position d ↦ bolIntegrand betaEarlier f (y, w))
-                      (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ 1}) := by
+                      (volume.restrict {y | ‖y - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)}) := by
   filter_upwards
     [forall_velocity_ae_position_maxwellianWeight_mul_collisionGain_characteristic_le_spatialEssential_dyadic_of_essSup
       hcover hc hr hrT hbetaBase hdecay hf bound k v,

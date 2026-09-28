@@ -1,25 +1,13 @@
 import Boltzmann.Estimates.PageSixtyTwo
 
 /-!
-# The explicit page-62 remainder `L1` boundary
+# The corrected page-62 remainder L1 boundary
 
-Page 62 uses equation (6.2) to pass from the `Bol`-norm remainder estimate to
-an `L1` estimate for `f^A - f`.  This module isolates the exact canonical
-`L1` statement needed by the existing Step-3 assembly.  Its right-hand side is
-unchanged: the volume of the closed Euclidean unit ball, the exact Gaussian
-mass at the layer weight, and the equation-(6.2) epsilon power.
-
-The current spatial-cover route proves this boundary from `Proposition61At`
-and `LatticeBallsCover`. By definition it is the paper-facing `L1` difference
-between the approximation and the solution. The
-boundary itself is meaningful in every dimension, but it is not asserted to
-follow automatically from the printed `Bol` norm in dimension five and above:
-the integer-centered Euclidean unit balls in (1.15) do not cover there.
-
-No spatial domain, normalization, constant, or exponent is changed.  This
-module neither repairs equation (1.15), proves the boundary unconditionally,
-performs epsilon absorption, nor changes the separate excluded-overlap
-estimate in Step 5.
+Equation (6.2) supplies the canonical remainder bound through the existing
+Bol-to-L1 conversion. The author-corrected radius `sqrt(d)` in equation
+(1.15) covers every dimension; the coefficient now retains the actual
+radius-sqrt(d) ball volume and the original Gaussian mass and epsilon power.
+The explicit covering-parameter entry remains for existing callers.
 -/
 
 namespace Boltzmann.Estimates
@@ -37,7 +25,7 @@ def Proposition61L1RemainderBoundAt
   (∫⁻ z : Boltzmann.PhasePoint d,
       ENNReal.ofReal
         |ctx.proposition61Remainder ell z| ∂volume) ≤
-    volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+    volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
       (gaussianMass (ctx.weight ell) d *
         ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell))
 
@@ -59,7 +47,7 @@ theorem proposition61L1RemainderBoundAt_iff_difference
           ENNReal.ofReal
             |ctx.data.fA (ctx.parameters.layerTime ell) z -
               (ctx.solution (ctx.time ell) z).toReal| ∂volume) ≤
-        volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ell)) := by

@@ -8,7 +8,7 @@ import Boltzmann.Molecule.ActualUnweightedFluxDomination
 
 Paper (9.63) to (9.77): transport the actual bottom-weight compensation
 bound through the full real chart, keeping the complete signed-clock
-indicator. On one original unit-cell sector, the original compensated
+indicator. On one original radius-sqrt(d) sector, the original compensated
 input is dominated by its SAME summable coefficient times the unit test.
 No global spatial coverage, source-AE transfer, tail deletion, changed
 epsilon normalization, or native local gain is inferred here.
@@ -52,7 +52,7 @@ theorem measurableSet_originalBottomCellSector {d : ℕ}
   change MeasurableSet {state : Definition73AllEdgeRealAssociatedVariables d data.incidence |
     ‖(state.1 bottom.1).1 -
         (definition73BottomEndStartTime lowest ctx.parameters.tau bottom : ℝ) •
-          (state.1 bottom.1).2 - latticePosition (alpha bottom)‖ ≤ 1}
+          (state.1 bottom.1).2 - latticePosition (alpha bottom)‖ ≤ Real.sqrt (d : ℝ)}
   apply measurableSet_le _ measurable_const
   fun_prop
 

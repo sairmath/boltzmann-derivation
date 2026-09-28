@@ -50,7 +50,7 @@ theorem theoremOneClassical_reserved_spatialEssential_density_tsum_le
     (∑' k : Fin d → ℤ, ⨆ v : Boltzmann.Velocity d, essSup
       (fun x : Boltzmann.Position d ↦
         bolIntegrand (theoremOneReservedWeight beta T t) (f t) (x, v))
-      (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) ≤
+      (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
       theoremOneSpatialEssentialDensityCoefficient beta T A B₀ d := by
   by_cases hzero : T = 0
   · have htzero : t = 0 := le_antisymm (ht.2.trans_eq hzero) ht.1
@@ -59,7 +59,7 @@ theorem theoremOneClassical_reserved_spatialEssential_density_tsum_le
     have hordinary : (∑' k : Fin d → ℤ, ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦
           bolIntegrand (theoremOneReservedWeight beta T 0) f₀ (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) ≤
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
           bolNorm (theoremOneReservedWeight beta T 0) f₀ := by
       simpa only [latticeExponentialWeight, neg_zero, zero_mul, Real.exp_zero,
         ENNReal.ofReal_one, one_mul] using

@@ -72,7 +72,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.exists_timeSlice_initialRegular
     let Kw := 4 * collisionLocalizationMass b d * ENNReal.ofReal A *
       ENNReal.ofReal ((2/Real.sqrt c)*Real.exp theta) * weightedLatticeDyadicCoefficient theta d
     let Ku := spatialIncrementBolCollisionCoefficient b c T (ENNReal.ofReal A) d
-    let N := (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ (3 : ℝ)} : ℝ≥0∞)
+    let N := (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ 1 + 2 * ((d : ℝ) + 1)} : ℝ≥0∞)
     let J := 2*F*ENNReal.ofReal (Real.exp ((1+2*Kw.toReal*Real.sqrt Real.pi)^2*T)) +
       (d : ℝ≥0∞)*2*F*N*ENNReal.ofReal (Real.exp ((1+2*Ku.toReal*Real.sqrt Real.pi)^2*T))
     J ≠ ⊤ ∧ ∀ t ∈ Icc 0 T,

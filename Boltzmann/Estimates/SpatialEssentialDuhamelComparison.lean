@@ -51,16 +51,16 @@ theorem FiniteIntervalClassicalBoltzmannSolution.essSup_position_duhamel_le_of_e
     (t : ℝ) (ht : t ∈ paperSolutionTimeInterval T) (betaTime : ℝ)
     (k : Fin d → ℤ) (v : Boltzmann.Velocity d) :
     essSup (fun x : Boltzmann.Position d ↦ bolIntegrand betaTime (f t) (x, v))
-        (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}) ≤
+        (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) ≤
       essSup (fun x : Boltzmann.Position d ↦
         bolIntegrand betaTime (transportDensity t initial) (x, v))
-        (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}) +
+        (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) +
       ∫⁻ s in Ioc 0 t, essSup (fun x : Boltzmann.Position d ↦
         maxwellianWeight betaTime (x, v) * ENNReal.ofReal
           |intervalDuhamelIntegrand T f solution.equation.collision_finite t (x, v) s|)
-        (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}) := by
+        (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) := by
   let ν : Measure (Boltzmann.Position d) :=
-    volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}
+    volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}
   let W : Boltzmann.Position d → ℝ≥0∞ := fun x ↦ maxwellianWeight betaTime (x, v)
   let H : ℝ × Boltzmann.Position d → ℝ := fun p ↦
     intervalDuhamelIntegrand T f solution.equation.collision_finite t (p.2, v) p.1
@@ -120,27 +120,27 @@ theorem FiniteIntervalClassicalBoltzmannSolution.iSup_essSup_position_duhamel_le
     (k : Fin d → ℤ) :
     (⨆ v : Boltzmann.Velocity d, essSup
       (fun x : Boltzmann.Position d ↦ bolIntegrand betaTime (f t) (x, v))
-      (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) ≤
+      (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
       (⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦ bolIntegrand betaTime (transportDensity t initial) (x, v))
-        (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) +
+        (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) +
       ∫⁻ s in Ioc 0 t, ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦ maxwellianWeight betaTime (x, v) * ENNReal.ofReal
           |intervalDuhamelIntegrand T f solution.equation.collision_finite t (x, v) s|)
-        (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}) := by
+        (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) := by
   apply iSup_le
   intro v
   apply (solution.essSup_position_duhamel_le_of_essSup hd hb bound t ht betaTime k v).trans
   apply add_le_add
   · exact le_iSup (fun w : Boltzmann.Velocity d ↦ essSup
       (fun x : Boltzmann.Position d ↦ bolIntegrand betaTime (transportDensity t initial) (x, w))
-      (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) v
+      (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) v
   · apply lintegral_mono
     intro s
     exact le_iSup (fun w : Boltzmann.Velocity d ↦ essSup
       (fun x : Boltzmann.Position d ↦ maxwellianWeight betaTime (x, w) * ENNReal.ofReal
         |intervalDuhamelIntegrand T f solution.equation.collision_finite t (x, w) s|)
-      (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) v
+      (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) v
 
 end
 

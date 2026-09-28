@@ -43,7 +43,7 @@ theorem tsum_weighted_iSup_essSup_position_le_bolNorm
     (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
       ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦ bolIntegrand beta f (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) ≤
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
       bolNorm beta f := by
   apply ENNReal.tsum_le_tsum
   intro k
@@ -54,17 +54,17 @@ theorem tsum_weighted_iSup_essSup_position_le_bolNorm
       (Finset.sum_nonneg fun _ _ ↦ abs_nonneg _)
   have hcell : (⨆ v : Boltzmann.Velocity d, essSup
       (fun x : Boltzmann.Position d ↦ bolIntegrand beta f (x, v))
-      (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) ≤
+      (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
         bolLocalSup beta f k := by
     apply iSup_le
     intro v
     refine essSup_le_of_ae_le _ ?_
-    have hclosed : MeasurableSet {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1} :=
+    have hclosed : MeasurableSet {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} :=
       (isClosed_le (continuous_norm.comp (continuous_id.sub continuous_const))
         continuous_const).measurableSet
     filter_upwards [ae_restrict_mem (μ := (volume : Measure (Boltzmann.Position d))) hclosed]
       with x hx
-    exact le_iSup (fun z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ 1} ↦
+    exact le_iSup (fun z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦
       bolIntegrand beta f z.1) ⟨(x, v), hx⟩
   exact (mul_le_mul' hweight hcell).trans_eq (one_mul _)
 
@@ -145,7 +145,7 @@ theorem theoremOneClassical_reserved_weightedSpatialEssential_freeTransport_le
         (fun x : Boltzmann.Position d ↦
           bolIntegrand (theoremOneReservedWeight beta T t)
             (transportDensity t f₀) (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) ≤
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
       theoremOneFreeTransportCoefficient beta T d * ENNReal.ofReal B₀ := by
   apply (tsum_weighted_iSup_essSup_position_le_bolNorm hlambda
     (theoremOneReservedWeight beta T t) (transportDensity t f₀)).trans

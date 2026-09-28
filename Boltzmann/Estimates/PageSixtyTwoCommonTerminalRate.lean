@@ -57,7 +57,7 @@ variable {d : ℕ}
 
 /-- The exact terminal one-particle gap on the common context. -/
 def commonFinalOneParticleGap (ctx : MainEstimateCommonContext d) : ℝ≥0∞ :=
-  volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+  volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
     (gaussianMass (ctx.weight ctx.layerCount) d *
       ENNReal.ofReal
         (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))

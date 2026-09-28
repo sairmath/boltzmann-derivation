@@ -44,7 +44,7 @@ theorem theoremOneClassical_ae_weighted_collisionOperator_characteristic_le_dyad
     {s t : ℝ} (hs : 0 ≤ s) (hst : s < t) (ht : t ≤ T)
     (k : Fin d → ℤ) :
     ∀ᵐ z : Boltzmann.PhasePoint d ∂volume,
-      ‖z.1 - latticePosition k‖ ≤ 1 →
+      ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ) →
         maxwellianWeight (theoremOneDecreasingWeight beta T t) z *
           ENNReal.ofReal |collisionOperator (f s) (z.1 - (t - s) • z.2) z.2
             (solution.equation.collision_finite s ⟨hs, hst.le.trans ht⟩
@@ -55,7 +55,7 @@ theorem theoremOneClassical_ae_weighted_collisionOperator_characteristic_le_dyad
                 ∑' n : ℕ, ENNReal.ofReal
                   (Real.exp (-((beta / (T + 1)) / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
                   ∑' j : {j : Fin d → ℤ //
-                    ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                    ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                     bolLocalSup (theoremOneDecreasingWeight beta T s) (f s) j.1 := by
   have hsIcc : s ∈ Set.Icc 0 T := ⟨hs, hst.le.trans ht⟩
   have htIcc : t ∈ Set.Icc 0 T := ⟨hs.trans hst.le, ht⟩

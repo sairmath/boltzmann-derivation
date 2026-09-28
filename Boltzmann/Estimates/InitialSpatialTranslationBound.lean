@@ -11,7 +11,7 @@ and its exact Euclidean gradient norm are retained. A real mean-value
 argument gives a uniform Maxwellian-weighted spatial translation modulus,
 without assuming any evolved regularity or ordinary norm bound.
 
-The literal unit-ball lattice cover stays explicit. No velocity regularity
+The literal radius-sqrt(d) lattice cover stays explicit. No velocity regularity
 or derivative continuity is assumed. The positive part of the real B0
 is used when no sign assumption on B0 is supplied. The final ENNReal
 bound uses exactly ofReal B0, including this same truncation convention.
@@ -42,7 +42,7 @@ theorem TheoremOneClassicalInitialRegularity.weighted_spatialDerivative_le
       (fun q => ENNReal.ofReal ‖theoremOneInitialSpatialDerivative f₀ q‖) z ≤
       bolLocalSup (2 * beta)
         (fun q => ENNReal.ofReal ‖theoremOneInitialSpatialDerivative f₀ q‖) k :=
-    le_iSup (fun q : {q : Boltzmann.PhasePoint d // ‖q.1 - latticePosition k‖ ≤ 1} =>
+    le_iSup (fun q : {q : Boltzmann.PhasePoint d // ‖q.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} =>
       bolIntegrand (2 * beta)
         (fun q => ENNReal.ofReal ‖theoremOneInitialSpatialDerivative f₀ q‖) q.1) ⟨z, hk⟩
   have hsum := hpoint.trans (ENNReal.le_tsum k)

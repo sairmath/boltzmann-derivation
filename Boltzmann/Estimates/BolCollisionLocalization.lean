@@ -12,9 +12,8 @@ or (A.5). The incoming velocities, actual positive collision kernel, and
 arbitrary outgoing velocity in the original pointwise local supremum
 are retained.
 
-The Euclidean unit-ball covering premise is explicit. It is available
-exactly in dimensions at most four and is false in higher dimensions;
-this theorem does not alter the source's unrestricted dimension range.
+The Euclidean radius-sqrt(d) covering premise is explicit and is proved
+in every dimension by the author-corrected lattice coverage theorem.
 No essential estimate is promoted to pointwise, and no finite Bol-norm,
 phase continuity, or desired density-product bound is assumed.
 
@@ -79,21 +78,21 @@ theorem collisionKernel_mul_bolIntegrand_characteristic_shift_le_dyadic
     (f : Boltzmann.PhasePoint d → ℝ≥0∞) (k : Fin d → ℤ)
     (x : Boltzmann.Position d) (v v₁ u : Boltzmann.Velocity d)
     (ω : Boltzmann.HardSphere.CollisionNormal d)
-    (hx : ‖x - latticePosition k‖ ≤ 1) :
+    (hx : ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)) :
     ENNReal.ofReal (collisionKernel v v₁ ω *
         Real.exp (-(c * r) * (‖v‖ ^ 2 + ‖v₁‖ ^ 2))) *
       bolIntegrand beta f (x - r • v, u) ≤
         ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
           ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
             ∑' j : {j : Fin d → ℤ //
-              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
               bolLocalSup beta f j.1 := by
   obtain ⟨n, _, hshell, hshift, _⟩ := exists_incoming_dyadic_displacement_shell hr v v₁
   let W : ℕ → ℝ≥0∞ := fun m =>
     ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ m) ^ 2))
   let N : ℕ → ℝ≥0∞ := fun m =>
     ∑' j : {j : Fin d → ℤ //
-      ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ m + 2}, bolLocalSup beta f j.1
+      ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ m + 2 * ((d : ℝ) + 1)}, bolLocalSup beta f j.1
   have hlocal : bolIntegrand beta f (x - r • v, u) ≤ N n :=
     bolIntegrand_characteristic_shift_le_tsum_bolLocalSup hcover f k x v u hx hshift
   have hkernel : ENNReal.ofReal (collisionKernel v v₁ ω *

@@ -1,3 +1,4 @@
+import Boltzmann.Kinetic.BolLocalizationGeometry
 import Boltzmann.Kinetic.BolNorm
 import Boltzmann.Kinetic.FreeTransport
 import Boltzmann.Kinetic.IntervalClassicalSolution
@@ -50,8 +51,8 @@ theorem lowerSemicontinuous_bolLocalSup_of_spatial_of_characteristic
     LowerSemicontinuous (fun t : ι => bolLocalSup (beta t) (f t) k) := by
   intro t C hC
   obtain ⟨z, hz⟩ := lt_iSup_iff.mp hC
-  have hclosure : z.1.1 ∈ closure (ball (latticePosition k) 1) := by
-    rw [closure_ball _ one_ne_zero]
+  have hclosure : z.1.1 ∈ closure (ball (latticePosition k) (bolLocalizationOpenRadius d)) := by
+    rw [← bolLocalization_closedBall_eq_closure k]
     simpa only [mem_closedBall, dist_eq_norm] using z.2
   have hopen : IsOpen
       {x : Boltzmann.Position d | C < bolIntegrand (beta t) (f t) (x, z.1.2)} :=
@@ -64,17 +65,17 @@ theorem lowerSemicontinuous_bolLocalSup_of_spatial_of_characteristic
     rw [hw]
     exact hyval
   have hmove : IsOpen
-      {u : ι | ‖(freeTransport (τ u) w).1 - latticePosition k‖ < 1} := by
+      {u : ι | ‖(freeTransport (τ u) w).1 - latticePosition k‖ < bolLocalizationOpenRadius d} := by
     apply isOpen_lt _ continuous_const
     unfold freeTransport
     fun_prop
-  have hinside : ‖(freeTransport (τ t) w).1 - latticePosition k‖ < 1 := by
+  have hinside : ‖(freeTransport (τ t) w).1 - latticePosition k‖ < bolLocalizationOpenRadius d := by
     rw [hw]
     simpa only [mem_ball, dist_eq_norm] using hyball
   filter_upwards [(hchar w) t C hvalue, hmove.mem_nhds hinside] with u hu hcell
   exact hu.trans_le (le_iSup (fun q : {q : Boltzmann.PhasePoint d //
-    ‖q.1 - latticePosition k‖ ≤ 1} => bolIntegrand (beta u) (f u) q.1)
-      ⟨freeTransport (τ u) w, hcell.le⟩)
+    ‖q.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} => bolIntegrand (beta u) (f u) q.1)
+      ⟨freeTransport (τ u) w, bolLocalization_norm_lt_openRadius_le hcell⟩)
 
 /-- The literal lattice sum inherits lower semicontinuity with no
 finite-value or finite-norm premise and no velocity regularity. -/

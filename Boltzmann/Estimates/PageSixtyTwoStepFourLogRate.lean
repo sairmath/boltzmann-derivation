@@ -55,7 +55,7 @@ noncomputable section
 variable {d : ℕ}
 
 private def stepFourGaussianConstant (d : ℕ) (beta : ℝ) : ℝ≥0∞ :=
-  volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+  volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
     gaussianMass (9 * beta / 20) d
 
 private theorem finalMassBound_eq_terminalFormula
@@ -80,7 +80,7 @@ theorem finalLayerStepFourTerminalBinomial_le_of_logCapScalar
       ENNReal.ofReal
           (ctx.parameters.epsilon ^ mainEstimateBaseExponent d) *
         (1 +
-            (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+            (volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
               gaussianMass (9 * ctx.beta / 20) d) *
               ENNReal.ofReal
                 (ctx.parameters.epsilon ^

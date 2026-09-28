@@ -46,10 +46,10 @@ theorem bolLocalSup_eq_iSup_essSup_position_of_continuous_representative
       q (x, v) = f (x, v)) :
     bolLocalSup beta q k = ⨆ v : Boltzmann.Velocity d,
       essSup (fun x : Boltzmann.Position d => bolIntegrand beta f (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1}) := by
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) := by
   have hreg (v : Boltzmann.Velocity d) :
       LowerSemicontinuousOn (fun x : Boltzmann.Position d => bolIntegrand beta q (x, v))
-        {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1} := by
+        {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} := by
     have hc : Continuous (fun x : Boltzmann.Position d => bolIntegrand beta q (x, v)) :=
       (ENNReal.continuous_const_mul
         (show ENNReal.ofReal (Real.exp (beta * ‖v‖ ^ 2)) ≠ ⊤ from ENNReal.ofReal_ne_top)).comp
@@ -72,7 +72,7 @@ theorem bolNorm_eq_tsum_iSup_essSup_position_of_continuous_representative
       q (x, v) = f (x, v)) :
     bolNorm beta q = ∑' k : Fin d → ℤ, ⨆ v : Boltzmann.Velocity d,
       essSup (fun x : Boltzmann.Position d => bolIntegrand beta f (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1}) := by
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) := by
   unfold bolNorm
   apply tsum_congr
   intro k

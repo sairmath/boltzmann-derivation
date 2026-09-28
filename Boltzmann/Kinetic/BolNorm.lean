@@ -7,12 +7,13 @@ Equation (1.15) defines, for functions on one-particle phase space,
 
 ```text
 ‖f‖_{Bol_beta} := sum over k in Z^d of
-                    sup over |x - k| <= 1 and v in R^d of e^{beta |v|^2} |f(x,v)|
+                    sup over |x - k| <= sqrt(d) and v in R^d of e^{beta |v|^2} |f(x,v)|
 ```
 
 a lattice sum of local suprema of a Maxwellian-weighted absolute value.  It is
 the norm in which the initial data bound (1.17) and the standing bound (1.29)
-are stated.
+are stated. The author clarification retains the Euclidean norm and corrects
+the printed unit radius to `sqrt(d)`; the integer lattice is unchanged.
 
 Following the plan, the value is extended nonnegative.  Both the supremum and
 the lattice sum can be infinite, and forcing a real value would mean either
@@ -50,11 +51,11 @@ def bolIntegrand (beta : ℝ) (f : Boltzmann.PhasePoint d → ℝ≥0∞)
     (z : Boltzmann.PhasePoint d) : ℝ≥0∞ :=
   maxwellianWeight beta z * f z
 
-/-- The local supremum of (1.15) over the closed unit ball around a lattice
-point, taken over all velocities. -/
+/-- The local supremum of the author-corrected (1.15) over the closed
+Euclidean ball of radius `sqrt(d)`, taken over all velocities. -/
 def bolLocalSup (beta : ℝ) (f : Boltzmann.PhasePoint d → ℝ≥0∞)
     (k : Fin d → ℤ) : ℝ≥0∞ :=
-  ⨆ z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ 1},
+  ⨆ z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)},
     bolIntegrand beta f z.1
 
 /-- The `Bol_beta` norm of equation (1.15), as an extended nonnegative value. -/

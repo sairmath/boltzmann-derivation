@@ -107,7 +107,7 @@ theorem exists_two_normalKeep_clock_sector_gain_bound (first : ODeletion source 
   let full₂ := generalCutOutput_free_isFull A second.sourceWellFormed
     (Finset.univ.erase second.site.atom) full₁
   let radius : source.incidence.Edge → ℝ := fun edge =>
-    originalLineTubeRadius source first.sourceWellFormed.linePathWellFormed
+    originalLineTubeRadius d source first.sourceWellFormed.linePathWellFormed
       ctx.parameters.tau L (source.incidence.lineOfEdge edge)
   let edge₁ := originalFreeEdge source first.sourceWellFormed
     (Finset.univ.erase first.site.atom) full

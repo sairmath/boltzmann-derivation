@@ -62,7 +62,7 @@ theorem bolLocalSup_eq_iSup_essSup_position_of_finite_weighted_lipschitz
     (beta : ℝ) (k : Fin d → ℤ) :
     bolLocalSup beta f k = ⨆ v : Boltzmann.Velocity d,
       essSup (fun x : Boltzmann.Position d ↦ bolIntegrand beta f (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1}) :=
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) :=
   bolLocalSup_eq_iSup_essSup_position_of_spatial_lowerSemicontinuousOn beta f k
     (fun v ↦ (continuous_bolIntegrand_spatial_of_finite_weighted_lipschitz
       finite spatial beta v).lowerSemicontinuous.lowerSemicontinuousOn _)
@@ -76,7 +76,7 @@ theorem bolNorm_eq_tsum_iSup_essSup_position_of_finite_weighted_lipschitz
     (beta : ℝ) :
     bolNorm beta f = ∑' k : Fin d → ℤ, ⨆ v : Boltzmann.Velocity d,
       essSup (fun x : Boltzmann.Position d ↦ bolIntegrand beta f (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1}) := by
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) := by
   unfold bolNorm
   apply tsum_congr
   intro k

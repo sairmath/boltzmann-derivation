@@ -167,7 +167,7 @@ theorem exists_pos_logCap_twoGapBinomial_le_epsilonPower
         (hle.trans (min_le_right _ _ |>.trans (min_le_right _ _)))
 
 private def commonStepFourGaussianConstant (d : ℕ) (beta : ℝ) : ℝ≥0∞ :=
-  volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+  volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
     gaussianMass (9 * beta / 20) d
 
 private theorem commonFinalMassBound_eq_terminalFormula
@@ -192,7 +192,7 @@ theorem commonFinalLayerStepFourTerminalBinomial_le_of_logCapScalar
       ENNReal.ofReal
           (ctx.parameters.epsilon ^ mainEstimateBaseExponent d) *
         (1 +
-            (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+            (volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
               gaussianMass (9 * ctx.beta / 20) d) *
               ENNReal.ofReal
                 (ctx.parameters.epsilon ^

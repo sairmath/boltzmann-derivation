@@ -185,7 +185,7 @@ theorem original_edge_position_tube
     simpa only [originalLineClockSum, dif_neg empty] using total
 
 /-- The literal minus-shift cell gives the actual original bottom radius
-`1 + |startTime| * L`; no replacement by an unshifted cell is made. -/
+`sqrt(d) + |startTime| * L`; no replacement by an unshifted cell is made. -/
 theorem original_bottom_position_le_of_sector
     (ctx : MainEstimateCommonContext d) (data : MoleculeData)
     (lowest : 1 ≤ data.layers.bounds.ellLo)
@@ -195,11 +195,11 @@ theorem original_bottom_position_le_of_sector
     (L : ℝ) (cap : ∀ edge : data.incidence.Edge, ‖(state.1 edge).2‖ ≤ L)
     (bottom : data.incidence.BottomEnd) :
     ‖(state.1 bottom.1).1 - latticePosition (alpha bottom)‖ ≤
-      1 + |(definition73BottomEndStartTime lowest ctx.parameters.tau bottom : ℝ)| * L := by
+      Real.sqrt (d : ℝ) + |(definition73BottomEndStartTime lowest ctx.parameters.tau bottom : ℝ)| * L := by
   have cell := sector bottom
   change ‖(state.1 bottom.1).1 -
       (definition73BottomEndStartTime lowest ctx.parameters.tau bottom : ℝ) •
-        (state.1 bottom.1).2 - latticePosition (alpha bottom)‖ ≤ 1 at cell
+        (state.1 bottom.1).2 - latticePosition (alpha bottom)‖ ≤ Real.sqrt (d : ℝ) at cell
   let start : ℝ := definition73BottomEndStartTime lowest ctx.parameters.tau bottom
   have displacement : ‖start • (state.1 bottom.1).2‖ ≤ |start| * L := by
     rw [norm_smul, Real.norm_eq_abs]
@@ -232,12 +232,12 @@ theorem original_edge_position_tube_of_sector
     let line := data.incidence.lineOfEdge edge
     let bottom := hpath.lineEnds.bottomEndOf line
     ‖(state.1 edge).1 - latticePosition (alpha bottom)‖ ≤
-      (1 + |(definition73BottomEndStartTime lowest ctx.parameters.tau bottom : ℝ)| * L) +
+      (Real.sqrt (d : ℝ) + |(definition73BottomEndStartTime lowest ctx.parameters.tau bottom : ℝ)| * L) +
         2 * L * originalLineClockSum hpath state.2 line := by
   exact original_edge_position_tube hpath presentations ctx.parameters.epsilon state
     hregular L hL cap
     (fun line => latticePosition (alpha (hpath.lineEnds.bottomEndOf line)))
-    (fun line => 1 +
+    (fun line => Real.sqrt (d : ℝ) +
       |(definition73BottomEndStartTime lowest ctx.parameters.tau
         (hpath.lineEnds.bottomEndOf line) : ℝ)| * L)
     (fun line => original_bottom_position_le_of_sector ctx data lowest alpha state

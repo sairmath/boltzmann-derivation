@@ -47,7 +47,7 @@ theorem theoremOneClassical_forall_velocity_ae_position_weighted_collisionOperat
     {s t : ℝ} (hs : 0 ≤ s) (hst : s < t) (ht : t ≤ T)
     (k : Fin d → ℤ) (v : Boltzmann.Velocity d) :
     ∀ᵐ x : Boltzmann.Position d ∂volume,
-      ‖x - latticePosition k‖ ≤ 1 →
+      ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ) →
         maxwellianWeight (theoremOneDecreasingWeight beta T t) (x, v) *
           ENNReal.ofReal |collisionOperator (f s) (x - (t - s) • v) v
             (solution.equation.collision_finite s ⟨hs, hst.le.trans ht⟩
@@ -58,7 +58,7 @@ theorem theoremOneClassical_forall_velocity_ae_position_weighted_collisionOperat
                 ∑' n : ℕ, ENNReal.ofReal
                   (Real.exp (-((beta / (T + 1)) / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
                   ∑' j : {j : Fin d → ℤ //
-                    ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                    ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                     bolLocalSup (theoremOneDecreasingWeight beta T s) (f s) j.1 := by
   have hsIcc : s ∈ Set.Icc 0 T := ⟨hs, hst.le.trans ht⟩
   have htIcc : t ∈ Set.Icc 0 T := ⟨hs.trans hst.le, ht⟩
@@ -94,7 +94,7 @@ theorem theoremOneClassical_bolLocalSup_collisionOperator_characteristic_le_dyad
           ENNReal.ofReal |collisionOperator (f s) (x - (t - s) • v) v
             (solution.equation.collision_finite s ⟨hs, hst.le.trans ht⟩
               (x - (t - s) • v, v))|)
-      {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1}) :
+      {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) :
     bolLocalSup (theoremOneDecreasingWeight beta T t)
       (fun z : Boltzmann.PhasePoint d ↦
         ENNReal.ofReal |collisionOperator (f s) (z.1 - (t - s) • z.2) z.2
@@ -106,7 +106,7 @@ theorem theoremOneClassical_bolLocalSup_collisionOperator_characteristic_le_dyad
               ∑' n : ℕ, ENNReal.ofReal
                 (Real.exp (-((beta / (T + 1)) / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
                 ∑' j : {j : Fin d → ℤ //
-                  ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                  ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                   bolLocalSup (theoremOneDecreasingWeight beta T s) (f s) j.1 := by
   apply bolLocalSup_le_of_forall_velocity_ae_position_le
     (theoremOneDecreasingWeight beta T t)
@@ -119,7 +119,7 @@ theorem theoremOneClassical_bolLocalSup_collisionOperator_characteristic_le_dyad
     theoremOneClassical_forall_velocity_ae_position_weighted_collisionOperator_characteristic_le_dyadic
       f₀ solution hcover hbeta hT bound hs hst ht k v
   have hclosed : MeasurableSet
-      {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1} :=
+      {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} :=
     (isClosed_le (continuous_norm.comp (continuous_id.sub continuous_const))
       continuous_const).measurableSet
   filter_upwards [ae_restrict_of_ae hae,

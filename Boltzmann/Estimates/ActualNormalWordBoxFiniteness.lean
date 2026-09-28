@@ -181,7 +181,7 @@ theorem normalWord_capped_literal_sector_lt_top {d : ℕ}
   let center : data.incidence.Edge → Position d := fun edge => latticePosition
     (alpha (wf.linePathWellFormed.lineEnds.bottomEndOf (data.incidence.lineOfEdge edge)))
   let radius : data.incidence.Edge → ℝ := fun edge =>
-    originalLineTubeRadius data wf.linePathWellFormed ctx.parameters.tau L
+    originalLineTubeRadius d data wf.linePathWellFormed ctx.parameters.tau L
       (data.incidence.lineOfEdge edge)
   let chart := definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv (d := d) full
   let boxed : Set (Definition73AllEdgeRealAssociatedVariables d data.incidence) :=

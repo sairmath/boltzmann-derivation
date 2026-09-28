@@ -1,3 +1,4 @@
+import Boltzmann.Kinetic.BolLocalizationGeometry
 import Boltzmann.Statistical.TheoremOneInitialRegularity
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 import Mathlib.MeasureTheory.Function.EssSup
@@ -12,7 +13,7 @@ and (1.17), and the local-supremum step on complete pages 188--189.
 The source differentiates the initial density only in position. Therefore
 each velocity remains fixed and universally quantified: an AE-position
 bound is NOT replaced by an AE-phase bound. The original closed Euclidean
-unit ball, all velocities, boundary points and dimension zero are retained.
+radius-sqrt(d) ball, all velocities, boundary points and dimension zero are retained.
 
 The general bridge has explicit spatial lower semicontinuity. For the
 actual repaired initial datum this regularity is genuinely derived from
@@ -35,36 +36,36 @@ variable {d : ℕ}
 
 private theorem le_on_spatialCell_of_ae_le_of_lowerSemicontinuousOn
     (g : Boltzmann.Position d → ℝ≥0∞) (k : Fin d → ℤ) (C : ℝ≥0∞)
-    (hreg : LowerSemicontinuousOn g {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})
+    (hreg : LowerSemicontinuousOn g {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})
     (hbound : ∀ᵐ x : Boltzmann.Position d
-        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}, g x ≤ C) :
-    ∀ x : Boltzmann.Position d, ‖x - latticePosition k‖ ≤ 1 → g x ≤ C := by
+        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}, g x ≤ C) :
+    ∀ x : Boltzmann.Position d, ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ) → g x ≤ C := by
   intro x hx
   by_contra! hbad
   obtain ⟨U, hU, heq⟩ := (lowerSemicontinuousOn_iff_preimage_Ioi.mp hreg) C
   have hxU : x ∈ U := by
-    have hmem : x ∈ {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1} ∩ U := by
+    have hmem : x ∈ {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ∩ U := by
       rw [← heq]
       exact ⟨hx, hbad⟩
     exact hmem.2
-  have hclosure : x ∈ closure (Metric.ball (latticePosition k) 1) := by
-    rw [closure_ball _ one_ne_zero]
+  have hclosure : x ∈ closure (Metric.ball (latticePosition k) (bolLocalizationOpenRadius d)) := by
+    rw [← bolLocalization_closedBall_eq_closure k]
     exact Metric.mem_closedBall.mpr (by simpa only [dist_eq_norm] using hx)
   have hnonempty := mem_closure_iff.mp hclosure U hU hxU
   have hpositive := (hU.inter Metric.isOpen_ball).measure_ne_zero
     (volume : Measure (Boltzmann.Position d)) hnonempty
   apply hpositive
-  have hclosed : MeasurableSet {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1} :=
+  have hclosed : MeasurableSet {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} :=
     (isClosed_le (continuous_norm.comp (continuous_id.sub continuous_const)) continuous_const).measurableSet
   have hnull : volume ({x : Boltzmann.Position d | ¬ g x ≤ C} ∩
-      {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1}) = 0 := by
+      {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) = 0 := by
     simpa only [ae_iff, Measure.restrict_apply' hclosed] using hbound
   apply measure_mono_null _ hnull
   intro y hy
-  have hycell : ‖y - latticePosition k‖ ≤ 1 :=
-    (show ‖y - latticePosition k‖ < 1 by
-      simpa only [Metric.mem_ball, dist_eq_norm] using hy.2).le
-  have hmem : y ∈ {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1} ∩ U :=
+  have hycell : ‖y - latticePosition k‖ ≤ Real.sqrt (d : ℝ) :=
+    bolLocalization_norm_lt_openRadius_le (by
+      simpa only [Metric.mem_ball, dist_eq_norm] using hy.2)
+  have hmem : y ∈ {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ∩ U :=
     ⟨hycell, hy.1⟩
   rw [← heq] at hmem
   exact ⟨not_le.mpr hmem.2, hycell⟩
@@ -76,9 +77,9 @@ theorem bolLocalSup_le_of_forall_velocity_ae_position_le
     (beta : ℝ) (f : Boltzmann.PhasePoint d → ℝ≥0∞) (k : Fin d → ℤ) (C : ℝ≥0∞)
     (hreg : ∀ v : Boltzmann.Velocity d,
       LowerSemicontinuousOn (fun x => bolIntegrand beta f (x, v))
-        {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})
+        {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})
     (hbound : ∀ v : Boltzmann.Velocity d, ∀ᵐ x : Boltzmann.Position d
-        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}, bolIntegrand beta f (x, v) ≤ C) :
+        ∂volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}, bolIntegrand beta f (x, v) ≤ C) :
     bolLocalSup beta f k ≤ C := by
   apply iSup_le
   intro z
@@ -92,10 +93,10 @@ theorem bolLocalSup_eq_iSup_essSup_position_of_spatial_lowerSemicontinuousOn
     (beta : ℝ) (f : Boltzmann.PhasePoint d → ℝ≥0∞) (k : Fin d → ℤ)
     (hreg : ∀ v : Boltzmann.Velocity d,
       LowerSemicontinuousOn (fun x => bolIntegrand beta f (x, v))
-        {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1}) :
+        {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) :
     bolLocalSup beta f k = ⨆ v : Boltzmann.Velocity d,
       essSup (fun x : Boltzmann.Position d => bolIntegrand beta f (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1}) := by
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) := by
   apply le_antisymm
   · apply bolLocalSup_le_of_forall_velocity_ae_position_le beta f k _ hreg
     intro v
@@ -103,14 +104,14 @@ theorem bolLocalSup_eq_iSup_essSup_position_of_spatial_lowerSemicontinuousOn
       with x hx
     exact hx.trans (le_iSup (fun u : Boltzmann.Velocity d =>
       essSup (fun y : Boltzmann.Position d => bolIntegrand beta f (y, u))
-        (volume.restrict {y : Boltzmann.Position d | ‖y - latticePosition k‖ ≤ 1})) v)
+        (volume.restrict {y : Boltzmann.Position d | ‖y - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) v)
   · apply iSup_le
     intro v
     refine essSup_le_of_ae_le _ ?_
-    have hclosed : MeasurableSet {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1} :=
+    have hclosed : MeasurableSet {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} :=
       (isClosed_le (continuous_norm.comp (continuous_id.sub continuous_const)) continuous_const).measurableSet
     filter_upwards [ae_restrict_mem (μ := (volume : Measure (Boltzmann.Position d))) hclosed] with x hx
-    exact le_iSup (fun z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ 1} =>
+    exact le_iSup (fun z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} =>
       bolIntegrand beta f z.1) ⟨(x, v), hx⟩
 
 end
@@ -157,7 +158,7 @@ theorem TheoremOneClassicalInitialRegularity.lowerSemicontinuousOn_bolIntegrand_
     (h : TheoremOneClassicalInitialRegularity beta B₀ f₀)
     (beta' : ℝ) (k : Fin d → ℤ) (v : Boltzmann.Velocity d) :
     LowerSemicontinuousOn (fun x => bolIntegrand beta' f₀ (x, v))
-      {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1} :=
+      {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} :=
   (h.continuous_bolIntegrand_spatial beta' v).lowerSemicontinuous.lowerSemicontinuousOn _
 
 /-- The original initial local supremum has an exact spatial-essential
@@ -167,7 +168,7 @@ theorem TheoremOneClassicalInitialRegularity.bolLocalSup_eq_iSup_essSup_position
     (h : TheoremOneClassicalInitialRegularity beta B₀ f₀) (beta' : ℝ) (k : Fin d → ℤ) :
     bolLocalSup beta' f₀ k = ⨆ v : Boltzmann.Velocity d,
       essSup (fun x : Boltzmann.Position d => bolIntegrand beta' f₀ (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1}) :=
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) :=
   Boltzmann.Estimates.bolLocalSup_eq_iSup_essSup_position_of_spatial_lowerSemicontinuousOn
     beta' f₀ k (h.lowerSemicontinuousOn_bolIntegrand_spatial beta' k)
 

@@ -140,7 +140,7 @@ theorem finalLayerCorrelationErrorL1_le_explicit_of_remainderL1
       maxwellianWeight (2 * ctx.beta) z *
         ctx.solution (ctx.time ctx.layerCount) z) volume ≤ ENNReal.ofReal A) :
     let oneParticleGap : ℝ≥0∞ :=
-      volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+      volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
         (gaussianMass (ctx.weight ctx.layerCount) d *
           ENNReal.ofReal
             (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))
@@ -180,7 +180,7 @@ theorem finalLayerCorrelationErrorL1_le_explicit_of_remainderL1
     ⟨ctx.parameters.L,
       Finset.mem_Icc.mpr ⟨Nat.zero_le _, le_rfl⟩⟩
   let oneParticleGap : ℝ≥0∞ :=
-    volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+    volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
       (gaussianMass (ctx.weight ctx.layerCount) d *
         ENNReal.ofReal
           (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))
@@ -383,7 +383,7 @@ theorem finalLayerCorrelationErrorL1_le_explicit
       maxwellianWeight (2 * ctx.beta) z *
         ctx.solution (ctx.time ctx.layerCount) z) volume ≤ ENNReal.ofReal A) :
     let oneParticleGap : ℝ≥0∞ :=
-      volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+      volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
         (gaussianMass (ctx.weight ctx.layerCount) d *
           ENNReal.ofReal
             (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))
@@ -435,7 +435,7 @@ final rate in Theorem 1. -/
 noncomputable def finalLayerExplicitBudget
     (ctx : MainEstimateContext d) (s : ℕ) (A : ℝ) : ℝ≥0∞ :=
   let oneParticleGap : ℝ≥0∞ :=
-    volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+    volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
       (gaussianMass (ctx.weight ctx.layerCount) d *
         ENNReal.ofReal
           (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))
@@ -479,7 +479,7 @@ theorem finalLayerExplicitBudget_eq
     (ctx : MainEstimateContext d) (s : ℕ) (A : ℝ) :
     finalLayerExplicitBudget ctx s A =
       (let oneParticleGap : ℝ≥0∞ :=
-        volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ctx.layerCount) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))
@@ -516,13 +516,13 @@ theorem finalLayerExplicitBudget_ne_top
     finalLayerExplicitBudget ctx s A ≠ ⊤ := by
   classical
   let oneParticleGap : ℝ≥0∞ :=
-    volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+    volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
       (gaussianMass (ctx.weight ctx.layerCount) d *
         ENNReal.ofReal
           (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))
   let massBound : ℝ≥0∞ := 1 + oneParticleGap
   have hball :
-      volume (Metric.closedBall (0 : Boltzmann.Position d) 1) ≠ ⊤ :=
+      volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) ≠ ⊤ :=
     measure_closedBall_lt_top.ne
   have hgaussian : gaussianMass (ctx.weight ctx.layerCount) d ≠ ⊤ :=
     gaussianMass_ne_top (ctx.weight_pos le_rfl) d

@@ -41,13 +41,13 @@ theorem ae_maxwellianWeight_mul_collisionGain_characteristic_shift_le_dyadic_of_
       maxwellianWeight betaEarlier z * f z) volume ≤ ENNReal.ofReal A)
     (k : Fin d → ℤ) :
     ∀ᵐ z : Boltzmann.PhasePoint d ∂volume,
-      ‖z.1 - latticePosition k‖ ≤ 1 →
+      ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ) →
         maxwellianWeight betaTime z * collisionGain f (z.1 - r • z.2) z.2 ≤
           collisionLocalizationMass betaBase d * ENNReal.ofReal A *
             ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
               ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
                 ∑' j : {j : Fin d → ℤ //
-                  ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                  ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                   bolLocalSup betaEarlier f j.1 := by
   filter_upwards
     [ae_ae_ae_maxwellianWeight_mul_collisionGainIntegrand_characteristic_shift_le_dyadic_of_essSup
@@ -57,7 +57,7 @@ theorem ae_maxwellianWeight_mul_collisionGain_characteristic_shift_le_dyadic_of_
     ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
       ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup betaEarlier f j.1
   have hw : maxwellianWeight betaTime z ≠ ⊤ := ENNReal.ofReal_ne_top
   have hmajor : ∀ᵐ v₁ : Boltzmann.Velocity d ∂volume,
@@ -86,13 +86,13 @@ theorem ae_maxwellianWeight_mul_collisionLoss_characteristic_shift_le_dyadic_of_
       maxwellianWeight betaEarlier z * f z) volume ≤ ENNReal.ofReal A)
     (k : Fin d → ℤ) :
     ∀ᵐ z : Boltzmann.PhasePoint d ∂volume,
-      ‖z.1 - latticePosition k‖ ≤ 1 →
+      ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ) →
         maxwellianWeight betaTime z * collisionLoss f (z.1 - r • z.2) z.2 ≤
           collisionLocalizationMass betaBase d * ENNReal.ofReal A *
             ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
               ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
                 ∑' j : {j : Fin d → ℤ //
-                  ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                  ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                   bolLocalSup betaEarlier f j.1 := by
   filter_upwards
     [ae_ae_ae_maxwellianWeight_mul_collisionLossIntegrand_characteristic_shift_le_dyadic_of_essSup
@@ -102,7 +102,7 @@ theorem ae_maxwellianWeight_mul_collisionLoss_characteristic_shift_le_dyadic_of_
     ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
       ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup betaEarlier f j.1
   have hw : maxwellianWeight betaTime z ≠ ⊤ := ENNReal.ofReal_ne_top
   have hmajor : ∀ᵐ v₁ : Boltzmann.Velocity d ∂volume,

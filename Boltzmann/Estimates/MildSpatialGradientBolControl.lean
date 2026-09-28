@@ -122,7 +122,7 @@ theorem IntervalMildBoltzmannSolution.bolNorm_genuine_spatialGradient_le_of_init
     let F := 1 + ENNReal.ofReal (Real.exp (c/(8*T))) *
       dyadicBolLocalizationCoefficient (c/(8*T)) d
     let K := spatialIncrementBolCollisionCoefficient b c T C d
-    let G := (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ (3 : ℝ)} : ℝ≥0∞) *
+    let G := (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ 1 + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
       ENNReal.ofReal B₀
     let L := ENNReal.ofReal
       (2*(F*G).toReal*Real.exp ((1+2*K.toReal*Real.sqrt Real.pi)^2*T))
@@ -140,13 +140,13 @@ theorem IntervalMildBoltzmannSolution.bolNorm_genuine_spatialGradient_le_of_init
           (gradient (fun x : Position d => (q t (x,z.2)).toReal) z.1) = D t z ∧
         ‖gradient (fun x : Position d => (q t (x,z.2)).toReal) z.1‖ = ‖D t z‖) := by
   dsimp only
-  let G : ℝ≥0∞ := (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ (3 : ℝ)} : ℝ≥0∞) *
+  let G : ℝ≥0∞ := (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ 1 + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
     ENNReal.ofReal B₀
   have hG : G ≠ ⊤ := ENNReal.mul_ne_top (by simp) ENNReal.ofReal_ne_top
   have initialModulus (h : Position d) (hh : ‖h‖ ≤ 1) :
       bolNorm beta0 (fun z : PhasePoint d =>
         ENNReal.ofReal |spatialDensityIncrement f₀ h z.1 z.2|) ≤ ENNReal.ofReal ‖h‖ * G := by
-    simpa only [G, show (1 : ℝ)+2=3 by norm_num, mul_assoc] using
+    simpa only [G, mul_assoc] using
       regularity.bolNorm_spatialDensityIncrement_le_card_mul_norm hcover hbeta0 h hh
   have hspatial (s : ℝ) (hs : s ∈ paperSolutionTimeInterval T) (v : Velocity d) :
       Continuous (fun x : Position d => (q s (x,v)).toReal) :=

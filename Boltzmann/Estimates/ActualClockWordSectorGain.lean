@@ -66,14 +66,14 @@ theorem capped_clock_word_sector_gain_bound {d : ℕ}
       bottomLocalizationCoefficient ctx data lowest alpha *
         clockWordProduct selection d ctx.parameters.epsilon ctx.parameters.tau L windows *
         terminalBoxFactor selection d ctx.parameters.epsilon L full
-          (fun edge => originalLineTubeRadius data wf.linePathWellFormed
+          (fun edge => originalLineTubeRadius d data wf.linePathWellFormed
             ctx.parameters.tau L (data.incidence.lineOfEdge edge)) := by
   let clockEvent : Set (Definition73RealAssociatedVariables d data.incidence) :=
     event ∩ {input | clockWindowsHold ctx.parameters.epsilon input.2 windows}
   let center : data.incidence.Edge → Position d := fun edge => latticePosition
     (alpha (wf.linePathWellFormed.lineEnds.bottomEndOf (data.incidence.lineOfEdge edge)))
   let radius : data.incidence.Edge → ℝ := fun edge =>
-    originalLineTubeRadius data wf.linePathWellFormed ctx.parameters.tau L
+    originalLineTubeRadius d data wf.linePathWellFormed ctx.parameters.tau L
       (data.incidence.lineOfEdge edge)
   let chart := definition73FullRealAssociatedVariablesAllEdgeMeasurableEquiv (d := d) full
   let whole := originalCappedSector ctx data wf full lowest alpha selection

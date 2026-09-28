@@ -49,14 +49,14 @@ theorem ae_ae_ae_maxwellianWeight_mul_collisionGainIntegrand_characteristic_shif
       ∀ᵐ v₁ : Boltzmann.Velocity d ∂volume,
         ∀ᵐ ω : Boltzmann.HardSphere.CollisionNormal d
             ∂Boltzmann.HardSphere.collisionSphereMeasure d,
-          ‖z.1 - latticePosition k‖ ≤ 1 →
+          ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ) →
             maxwellianWeight betaTime z *
               collisionGainIntegrand f (z.1 - r • z.2) z.2 v₁ ω ≤
                 ENNReal.ofReal (Real.exp (-betaBase * ‖v₁‖ ^ 2)) * ENNReal.ofReal A *
                   ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
                     ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
                       ∑' j : {j : Fin d → ℤ //
-                        ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                        ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                         bolLocalSup betaEarlier f j.1 := by
   filter_upwards [ae_phase_ae_ae_postCollision_weightedFactors_characteristic_le_of_essSup
     hf bound r] with z hz
@@ -81,14 +81,14 @@ theorem ae_ae_ae_maxwellianWeight_mul_collisionLossIntegrand_characteristic_shif
       ∀ᵐ v₁ : Boltzmann.Velocity d ∂volume,
         ∀ᵐ ω : Boltzmann.HardSphere.CollisionNormal d
             ∂Boltzmann.HardSphere.collisionSphereMeasure d,
-          ‖z.1 - latticePosition k‖ ≤ 1 →
+          ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ) →
             maxwellianWeight betaTime z *
               collisionLossIntegrand f (z.1 - r • z.2) z.2 v₁ ω ≤
                 ENNReal.ofReal (Real.exp (-betaBase * ‖v₁‖ ^ 2)) * ENNReal.ofReal A *
                   ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
                     ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
                       ∑' j : {j : Fin d → ℤ //
-                        ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                        ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                         bolLocalSup betaEarlier f j.1 := by
   filter_upwards [ae_phase_ae_ae_incoming_weightedFactors_characteristic_le_of_essSup
     hf bound r] with z hz

@@ -135,7 +135,7 @@ theorem lintegral_ofReal_abs_le_bolNormReal {beta : ℝ}
     (hcov : LatticeBallsCover d) (h : Boltzmann.PhasePoint d → ℝ) :
     (∫⁻ z : Boltzmann.PhasePoint d,
         ENNReal.ofReal |h z| ∂volume) ≤
-      volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+      volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
         (gaussianMass beta d * Boltzmann.Kinetic.bolNormReal beta h) :=
   lintegral_le_bolNorm hcov _
 
@@ -150,7 +150,7 @@ theorem lintegral_abs_proposition61Remainder_le
     (∫⁻ z : Boltzmann.PhasePoint d,
         ENNReal.ofReal
           |ctx.proposition61Remainder ell z| ∂volume) ≤
-      volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+      volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
         (gaussianMass (ctx.weight ell) d *
           ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell)) := by
   refine (lintegral_ofReal_abs_le_bolNormReal (beta := ctx.weight ell) hcov
@@ -166,7 +166,7 @@ theorem lintegral_abs_fA_sub_solution_le {ctx : MainEstimateContext d}
         ENNReal.ofReal
           |ctx.data.fA (ctx.parameters.layerTime ell) z -
             (ctx.solution (ctx.time ell) z).toReal| ∂volume) ≤
-      volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+      volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
         (gaussianMass (ctx.weight ell) d *
           ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell)) := by
   have hpt : ∀ z : Boltzmann.PhasePoint d,
@@ -206,7 +206,7 @@ theorem lintegral_abs_fA_le {ctx : MainEstimateContext d} {ell : ℕ}
         ENNReal.ofReal
           |ctx.data.fA (ctx.parameters.layerTime ell) z| ∂volume) ≤
       mass +
-        volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell)) := by
   have hpt : ∀ z : Boltzmann.PhasePoint d,
@@ -239,7 +239,7 @@ theorem lintegral_abs_fA_le {ctx : MainEstimateContext d} {ell : ℕ}
               |ctx.proposition61Remainder ell z| ∂volume :=
         lintegral_add_left' hmeasSol _
     _ ≤ mass +
-          volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+          volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
             (gaussianMass (ctx.weight ell) d *
               ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell)) :=
         add_le_add hmass (lintegral_abs_proposition61Remainder_le hcov h61)
@@ -271,7 +271,7 @@ theorem tensorPowerGap_le {ctx : MainEstimateContext d} {ell s : ℕ}
           |(∏ p, ctx.data.fA (ctx.parameters.layerTime ell) (z p)) -
             ∏ p, (ctx.solution (ctx.time ell) (z p)).toReal| ∂volume) ≤
       (s + 1 : ℕ) * M ^ s *
-        (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        (volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell))) := by
   refine (lintegral_prod_sub_le hmeasFA hmeasSolReal hfAM hsolM s).trans ?_
@@ -303,7 +303,7 @@ theorem paperConfigurationTensorPowerGap_le {d : ℕ}
             oneParticleTensorComplement
               (fun w ↦ (ctx.solution (ctx.time ell) w).toReal) ∅ z) ≤
       (s : ℕ) * M ^ (s - 1) *
-        (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        (volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell))) := by
   obtain ⟨n, rfl⟩ := Nat.exists_eq_succ_of_ne_zero (by omega : s ≠ 0)

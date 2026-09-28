@@ -54,7 +54,7 @@ theorem theoremOneClassical_reserved_weightedSpatialEssential_volterra
       ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦
           bolIntegrand (theoremOneReservedWeight beta T s) (f s) (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})
     let K := weightedSpatialCollisionCoefficient beta A (beta / (2 * (T + 1))) T d
     let B := theoremOneFreeTransportCoefficient beta T d * ENNReal.ofReal B₀
     N t ≤ B + ∫⁻ s in Ioc 0 t, K * ENNReal.ofReal ((t - s) ^ (-1 / 2 : ℝ)) * N s := by
@@ -97,7 +97,7 @@ theorem theoremOneClassical_reserved_weightedSpatialEssential_toReal_volterra_of
       ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦
           bolIntegrand (theoremOneReservedWeight beta T s) (f s) (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})
     let K := weightedSpatialCollisionCoefficient beta A (beta / (2 * (T + 1))) T d
     let B := theoremOneFreeTransportCoefficient beta T d * ENNReal.ofReal B₀
     (N t).toReal ≤ B.toReal + K.toReal *
@@ -107,7 +107,7 @@ theorem theoremOneClassical_reserved_weightedSpatialEssential_toReal_volterra_of
       ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦
           bolIntegrand (theoremOneReservedWeight beta T s) (f s) (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})
   let K := weightedSpatialCollisionCoefficient beta A (beta / (2 * (T + 1))) T d
   let B := theoremOneFreeTransportCoefficient beta T d * ENNReal.ofReal B₀
   have hp := theoremOneReservedWeight_properties hbeta hT.le
@@ -146,7 +146,7 @@ theorem theoremOneClassical_reserved_weightedSpatialEssential_toReal_le_exp_of_p
       ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦
           bolIntegrand (theoremOneReservedWeight beta T s) (f s) (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})
     let K := weightedSpatialCollisionCoefficient beta A (beta / (2 * (T + 1))) T d
     let B := theoremOneFreeTransportCoefficient beta T d * ENNReal.ofReal B₀
     (N t).toReal ≤ 2 * B.toReal * Real.exp ((1 + 2 * K.toReal * Real.sqrt Real.pi) ^ 2 * t) := by
@@ -155,7 +155,7 @@ theorem theoremOneClassical_reserved_weightedSpatialEssential_toReal_le_exp_of_p
       ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦
           bolIntegrand (theoremOneReservedWeight beta T s) (f s) (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})
   let K := weightedSpatialCollisionCoefficient beta A (beta / (2 * (T + 1))) T d
   let B := theoremOneFreeTransportCoefficient beta T d * ENNReal.ofReal B₀
   let C := ENNReal.ofReal B₀ + ENNReal.ofReal T *

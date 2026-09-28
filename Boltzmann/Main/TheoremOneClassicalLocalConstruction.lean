@@ -130,7 +130,7 @@ theorem theoremOneClassical_exists_pos_local_solution_density_gradient_bolNorm
           (let F := 1 + ENNReal.ofReal (Real.exp (beta/(8*T))) *
              dyadicBolLocalizationCoefficient (beta/(8*T)) d
            let K := spatialIncrementBolCollisionCoefficient beta beta T (ENNReal.ofReal A) d
-           let G := (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ (3 : ℝ)} : ℝ≥0∞) *
+           let G := (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ 1 + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
              ENNReal.ofReal Bsrc
            let L := ENNReal.ofReal
              (2*(F*G).toReal*Real.exp ((1+2*K.toReal*Real.sqrt Real.pi)^2*T))

@@ -45,7 +45,7 @@ theorem TheoremOneClassicalInitialRegularity.weighted_density_le
     maxwellianWeight (2 * beta) z * f₀ z ≤ ENNReal.ofReal B₀ := by
   obtain ⟨k, hk⟩ := hcover z.1
   have hpoint : bolIntegrand (2 * beta) f₀ z ≤ bolLocalSup (2 * beta) f₀ k :=
-    le_iSup (fun q : {q : Boltzmann.PhasePoint d // ‖q.1 - latticePosition k‖ ≤ 1} ↦
+    le_iSup (fun q : {q : Boltzmann.PhasePoint d // ‖q.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦
       bolIntegrand (2 * beta) f₀ q.1) ⟨z, hk⟩
   have hdensity : bolNorm (2 * beta) f₀ ≤ ENNReal.ofReal B₀ :=
     (le_add_right le_rfl).trans h.joint_bound
@@ -110,23 +110,23 @@ theorem theoremOneClassical_weightedSpatialEssential_preliminary
         (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
           ⨆ v : Boltzmann.Velocity d, essSup
             (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s.1) (f s.1) (x, v))
-            (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})).toReal) ∧
+            (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})).toReal) ∧
       (∀ s ∈ Icc 0 T,
         (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
           ⨆ v : Boltzmann.Velocity d, essSup
             (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s) (f s) (x, v))
-            (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) ≤
+            (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
           (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k)) * C ∧
         (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
           ⨆ v : Boltzmann.Velocity d, essSup
             (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s) (f s) (x, v))
-            (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) ≠ ⊤) ∧
+            (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≠ ⊤) ∧
       ∀ t ∈ Icc 0 T,
         IntervalIntegrable (fun s : ℝ ↦ (t - s) ^ (-1 / 2 : ℝ) *
           (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
             ⨆ v : Boltzmann.Velocity d, essSup
               (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s) (f s) (x, v))
-              (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})).toReal)
+              (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})).toReal)
           volume 0 t := by
   dsimp only
   obtain ⟨hC, hGaussian⟩ :=

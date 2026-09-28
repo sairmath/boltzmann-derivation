@@ -40,7 +40,7 @@ theorem iSup_essSup_position_bolIntegrand_le_of_forall_velocity_ae_gaussian
     (k : Fin d → ℤ) :
     (⨆ v : Boltzmann.Velocity d, essSup
       (fun x : Boltzmann.Position d ↦ bolIntegrand beta f (x, v))
-      (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) ≤
+      (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
         ENNReal.ofReal A := by
   apply iSup_le
   intro v
@@ -66,7 +66,7 @@ theorem tsum_weighted_iSup_essSup_position_le_of_forall_velocity_ae_gaussian
     (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
       ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦ bolIntegrand beta f (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) ≤
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
       (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k)) *
         ENNReal.ofReal A := by
   rw [← ENNReal.tsum_mul_right]
@@ -83,7 +83,7 @@ theorem tsum_weighted_iSup_essSup_position_ne_top_of_forall_velocity_ae_gaussian
     (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
       ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦ bolIntegrand beta f (x, v))
-        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) ≠ ⊤ :=
+        (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≠ ⊤ :=
   tsum_latticeExponentialWeight_mul_ne_top hlambda _
     (iSup_essSup_position_bolIntegrand_le_of_forall_velocity_ae_gaussian hbeta hf)
 
@@ -101,13 +101,13 @@ theorem intervalIntegrable_halfSingularKernel_weightedSpatialEssential_of_forall
       (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
         ⨆ v : Boltzmann.Velocity d, essSup
           (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s.1) (f s.1) (x, v))
-          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})).toReal))
+          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})).toReal))
     {t : ℝ} (ht : t ∈ Icc 0 T) :
     IntervalIntegrable (fun s : ℝ ↦ (t - s) ^ (-1 / 2 : ℝ) *
       (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
         ⨆ v : Boltzmann.Velocity d, essSup
           (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s) (f s) (x, v))
-          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})).toReal)
+          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})).toReal)
       volume 0 t := by
   let C : ℝ≥0∞ :=
     (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k)) *
@@ -118,7 +118,7 @@ theorem intervalIntegrable_halfSingularKernel_weightedSpatialEssential_of_forall
       (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
         ⨆ v : Boltzmann.Velocity d, essSup
           (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s) (f s) (x, v))
-          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})).toReal)
+          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})).toReal)
       (volume.restrict (Icc 0 T)) :=
     (aemeasurable_restrict_of_measurable_subtype measurableSet_Icc hmeas).aestronglyMeasurable
   apply intervalIntegrable_halfSingularKernel_mul_of_bounded hrestricted (M := C.toReal) _ ht
@@ -151,7 +151,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.lowerSemicontinuous_tsum_weight
       ∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
         ⨆ v : Boltzmann.Velocity d, essSup
           (fun x : Boltzmann.Position d ↦ bolIntegrand (beta s.1) (f s.1) (x, v))
-          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})) := by
+          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) := by
   apply lowerSemicontinuous_tsum
   intro k
   exact (ENNReal.continuous_const_mul
@@ -171,7 +171,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_tsum_weighted_iSup_e
       (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
         ⨆ v : Boltzmann.Velocity d, essSup
           (fun x : Boltzmann.Position d ↦ bolIntegrand (beta s.1) (f s.1) (x, v))
-          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ 1})).toReal) :=
+          (volume.restrict {x : Boltzmann.Position d | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})).toReal) :=
   ENNReal.measurable_toReal.comp
     (solution.lowerSemicontinuous_tsum_weighted_iSup_essSup_position_on_interval
       beta hbeta lambda).measurable

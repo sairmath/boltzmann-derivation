@@ -40,14 +40,14 @@ theorem TheoremOneClassicalInitialRegularity.bolLocalSup_spatialDensityIncrement
     bolLocalSup eta (fun z : Boltzmann.PhasePoint d ↦
       ENNReal.ofReal |spatialDensityIncrement f₀ h z.1 z.2|) k ≤
       ENNReal.ofReal ‖h‖ *
-        ∑' j : {j : Fin d → ℤ // ‖latticePosition j - latticePosition k‖ ≤ R + 2},
+        ∑' j : {j : Fin d → ℤ // ‖latticePosition j - latticePosition k‖ ≤ R + 2 * ((d : ℝ) + 1)},
           bolLocalSup (2 * beta)
             (fun z : Boltzmann.PhasePoint d ↦
               ENNReal.ofReal ‖theoremOneInitialSpatialDerivative f₀ z‖) j.1 := by
   let G : Boltzmann.PhasePoint d → ℝ≥0∞ := fun z ↦
     ENNReal.ofReal ‖theoremOneInitialSpatialDerivative f₀ z‖
   let S : ℝ≥0∞ := ∑' j : {j : Fin d → ℤ //
-    ‖latticePosition j - latticePosition k‖ ≤ R + 2}, bolLocalSup (2 * beta) G j.1
+    ‖latticePosition j - latticePosition k‖ ≤ R + 2 * ((d : ℝ) + 1)}, bolLocalSup (2 * beta) G j.1
   have hG : bolNorm (2 * beta) G ≤ ENNReal.ofReal B₀ :=
     (le_add_left le_rfl).trans regularity.joint_bound
   have hS : S ≠ ⊤ := ne_top_of_le_ne_top ENNReal.ofReal_ne_top
@@ -100,7 +100,7 @@ theorem TheoremOneClassicalInitialRegularity.bolNorm_spatialDensityIncrement_le_
     bolNorm eta (fun z : Boltzmann.PhasePoint d ↦
       ENNReal.ofReal |spatialDensityIncrement f₀ h z.1 z.2|) ≤
       ENNReal.ofReal ‖h‖ *
-        (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ R + 2} : ℝ≥0∞) *
+        (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ R + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
           ENNReal.ofReal B₀ := by
   have hG : bolNorm (2 * beta)
       (fun z : Boltzmann.PhasePoint d ↦
@@ -108,14 +108,14 @@ theorem TheoremOneClassicalInitialRegularity.bolNorm_spatialDensityIncrement_le_
     (le_add_left le_rfl).trans regularity.joint_bound
   calc
     _ ≤ ∑' k : Fin d → ℤ, ENNReal.ofReal ‖h‖ *
-        ∑' j : {j : Fin d → ℤ // ‖latticePosition j - latticePosition k‖ ≤ R + 2},
+        ∑' j : {j : Fin d → ℤ // ‖latticePosition j - latticePosition k‖ ≤ R + 2 * ((d : ℝ) + 1)},
           bolLocalSup (2 * beta)
             (fun z : Boltzmann.PhasePoint d ↦
               ENNReal.ofReal ‖theoremOneInitialSpatialDerivative f₀ z‖) j.1 :=
       ENNReal.tsum_le_tsum fun k ↦
         regularity.bolLocalSup_spatialDensityIncrement_le_neighborhood hcover heta h hh k
     _ = ENNReal.ofReal ‖h‖ *
-        ((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ R + 2} : ℝ≥0∞) *
+        ((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ R + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
           bolNorm (2 * beta)
             (fun z : Boltzmann.PhasePoint d ↦
               ENNReal.ofReal ‖theoremOneInitialSpatialDerivative f₀ z‖)) := by

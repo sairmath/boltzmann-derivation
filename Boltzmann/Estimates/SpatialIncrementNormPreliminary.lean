@@ -37,22 +37,22 @@ noncomputable section
 
 /-- The actual ordinary increment norm is bounded and genuinely finite
 before its exact nonnegative real bound is obtained. The bound uses the
-finite Euclidean neighborhood of radius `‖h‖ + 2`, not a global modulus. -/
+finite Euclidean neighborhood of radius `‖h‖ + 2 * ((d : ℝ) + 1)`, not a global modulus. -/
 theorem bolNorm_spatialDensityIncrement_finite_real_bounds_of_bolNorm_le
     {d : ℕ} {beta : ℝ} {q : NonnegativePhaseDensity d} {M : ℝ≥0∞}
     (hcover : LatticeBallsCover d) (hfinite : ∀ z : PhasePoint d, q z ≠ ⊤)
     (hM : M ≠ ⊤) (hnorm : bolNorm beta q ≤ M) (h : Position d) :
     let D := bolNorm beta (fun z : PhasePoint d ↦
       ENNReal.ofReal |spatialDensityIncrement q h z.1 z.2|)
-    D ≤ ((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2} : ℝ≥0∞) + 1) * M ∧
+    D ≤ ((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) + 1) * M ∧
       D ≠ ⊤ ∧ 0 ≤ D.toReal ∧
-        D.toReal ≤ ((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2} : ℝ) + 1) *
+        D.toReal ≤ ((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2 * ((d : ℝ) + 1)} : ℝ) + 1) *
           M.toReal := by
   dsimp only
   have hbound := (bolNorm_spatialDensityIncrement_le_card_add_one_mul hcover hfinite h).trans
     (mul_le_mul' le_rfl hnorm)
   have hcoefficient :
-      (((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2} : ℝ≥0∞) + 1) * M) ≠ ⊤ :=
+      (((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) + 1) * M) ≠ ⊤ :=
     ENNReal.mul_ne_top (by simp) hM
   refine ⟨hbound, ne_top_of_le_ne_top hcoefficient hbound, ENNReal.toReal_nonneg, ?_⟩
   simpa [ENNReal.toReal_mul, ENNReal.toReal_add] using ENNReal.toReal_mono hcoefficient hbound
@@ -98,7 +98,7 @@ theorem intervalIntegrable_halfSingularKernel_bolNorm_spatialDensityIncrement_of
         ENNReal.ofReal |spatialDensityIncrement (q s) h z.1 z.2|)).toReal) volume 0 t := by
   apply intervalIntegrable_halfSingularKernel_mul_of_bounded
     (aestronglyMeasurable_bolNorm_spatialDensityIncrement_toReal heta hspatial hchar h)
-    (M := ((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2} : ℝ) + 1) * M.toReal)
+    (M := ((Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ ‖h‖ + 2 * ((d : ℝ) + 1)} : ℝ) + 1) * M.toReal)
     _ ht
   intro s hs
   exact (bolNorm_spatialDensityIncrement_finite_real_bounds_of_bolNorm_le

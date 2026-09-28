@@ -50,7 +50,7 @@ noncomputable section
 variable {d : ℕ}
 
 private def finalStepThreeConstant (d : ℕ) (beta : ℝ) : ℝ≥0∞ :=
-  volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+  volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
     gaussianMass (9 * beta / 20) d
 
 private theorem finalOneParticleGap_eq_terminalFormula
@@ -75,13 +75,13 @@ theorem finalStepThreeBudget_terminal_le_of_logCapScalar
     (hscalar :
       (ctx.parameters.A ctx.layerCount : ℝ≥0∞) *
           (1 +
-              (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+              (volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
                 gaussianMass (9 * ctx.beta / 20) d) *
               ENNReal.ofReal
                 (ctx.parameters.epsilon ^
                   (9 / 10 * paperThetaZero d))) ^
             (ctx.parameters.A ctx.layerCount - 1) *
-          ((volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+          ((volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
               gaussianMass (9 * ctx.beta / 20) d) *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^

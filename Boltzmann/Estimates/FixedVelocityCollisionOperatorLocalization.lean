@@ -61,7 +61,7 @@ theorem forall_velocity_ae_position_maxwellianWeight_mul_ofReal_abs_collisionOpe
       maxwellianWeight betaEarlier z * f z) volume ≤ ENNReal.ofReal A)
     (k : Fin d → ℤ) (v : Boltzmann.Velocity d) :
     ∀ᵐ x : Boltzmann.Position d ∂volume,
-      ‖x - latticePosition k‖ ≤ 1 →
+      ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ) →
         ∀ finite : CollisionIntegralsFinite f (x - r • v) v,
           maxwellianWeight betaTime (x, v) *
             ENNReal.ofReal |collisionOperator f (x - r • v) v finite| ≤
@@ -69,7 +69,7 @@ theorem forall_velocity_ae_position_maxwellianWeight_mul_ofReal_abs_collisionOpe
                 ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
                   ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
                     ∑' j : {j : Fin d → ℤ //
-                      ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+                      ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
                       bolLocalSup betaEarlier f j.1 := by
   filter_upwards
     [forall_velocity_ae_position_maxwellianWeight_mul_collisionGain_characteristic_le_dyadic_of_essSup
@@ -81,7 +81,7 @@ theorem forall_velocity_ae_position_maxwellianWeight_mul_ofReal_abs_collisionOpe
     ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
       ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup betaEarlier f j.1
   calc
     _ ≤ maxwellianWeight betaTime (x, v) *

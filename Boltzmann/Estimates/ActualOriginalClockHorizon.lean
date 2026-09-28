@@ -102,17 +102,17 @@ theorem original_bottom_start_abs_le_horizon
 
 /-- An actual fixed line radius: original layer horizon, original complete
 path length, and the SAME speed cap. It has no state or alpha argument. -/
-def originalLineTubeRadius (data : MoleculeData)
+def originalLineTubeRadius (d : ℕ) (data : MoleculeData)
     (hpath : data.incidence.LinePathWellFormed) (tau : PositiveLayerWidth)
     (L : ℝ) (line : data.incidence.Line) : ℝ :=
-  1 + originalClockHorizon data tau * L +
+  Real.sqrt (d : ℝ) + originalClockHorizon data tau * L +
     2 * L * ((originalLineAtomCount hpath line : ℝ) * originalClockHorizon data tau)
 
-theorem originalLineTubeRadius_nonneg
+theorem originalLineTubeRadius_nonneg (d : ℕ)
     (data : MoleculeData) (hpath : data.incidence.LinePathWellFormed)
     (tau : PositiveLayerWidth) (L : ℝ) (hL : 0 ≤ L)
     (line : data.incidence.Line) :
-    0 ≤ originalLineTubeRadius data hpath tau L line := by
+    0 ≤ originalLineTubeRadius d data hpath tau L line := by
   unfold originalLineTubeRadius originalClockHorizon
   positivity
 
@@ -136,20 +136,20 @@ theorem original_edge_position_fixed_tube_of_sector {d : ℕ}
     (edge : data.incidence.Edge) :
     ‖(state.1 edge).1 - latticePosition
       (alpha (hpath.lineEnds.bottomEndOf (data.incidence.lineOfEdge edge)))‖ ≤
-        originalLineTubeRadius data hpath ctx.parameters.tau L
+        originalLineTubeRadius d data hpath ctx.parameters.tau L
           (data.incidence.lineOfEdge edge) := by
   let line := data.incidence.lineOfEdge edge
   let bottom := hpath.lineEnds.bottomEndOf line
   have original := original_edge_position_tube_of_sector ctx data hpath lowest
     alpha presentations state hregular sector L hL cap edge
   apply original.trans
-  change (1 + |(definition73BottomEndStartTime lowest ctx.parameters.tau bottom : ℝ)| * L) +
+  change (Real.sqrt (d : ℝ) + |(definition73BottomEndStartTime lowest ctx.parameters.tau bottom : ℝ)| * L) +
       2 * L * originalLineClockSum hpath state.2 line ≤
-    (1 + originalClockHorizon data ctx.parameters.tau * L) +
+    (Real.sqrt (d : ℝ) + originalClockHorizon data ctx.parameters.tau * L) +
       2 * L * ((originalLineAtomCount hpath line : ℝ) *
         originalClockHorizon data ctx.parameters.tau)
   exact add_le_add
-    (add_le_add (le_refl (1 : ℝ)) (mul_le_mul_of_nonneg_right
+    (add_le_add (le_refl (Real.sqrt (d : ℝ))) (mul_le_mul_of_nonneg_right
       (original_bottom_start_abs_le_horizon data ctx.parameters.tau lowest bottom) hL))
     (mul_le_mul_of_nonneg_left
       (original_line_clock_sum_le_horizon data hpath ctx.parameters.tau lowest

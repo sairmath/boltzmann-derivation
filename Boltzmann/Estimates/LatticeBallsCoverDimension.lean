@@ -2,30 +2,48 @@ import Mathlib.Algebra.Order.Round
 import Boltzmann.Estimates.BolToL1
 
 /-!
-# The exact dimension range of the lattice-ball cover
+# Author-corrected all-dimensional lattice coverage
 
-Equation (1.15) uses Euclidean closed unit balls centered at the integer
-lattice.  Rounding every coordinate to a nearest integer shows that their
-covering radius is at most `sqrt d / 2`, so they cover in dimensions at most
-four.  Conversely, when `5 <= d`, the center of an integer lattice cell has
-distance at least `sqrt d / 2 > 1` from every lattice point.  Thus the formal
-covering premise holds exactly when `d <= 4`.
+Equation (1.15) retains the Euclidean norm and, by author clarification,
+uses closed balls of radius `sqrt(d)` about the original integer lattice.
+Coordinatewise rounding proves coverage in every natural dimension.
 
-This result records the obstruction in the printed Euclidean-ball norm; it is
-not a repair of the paper's statement for every `d >= 2`.  In particular, it
-does not replace the balls by cubes, enlarge their radius, or refine the
-lattice.  It only allows the existing conditional estimate to discharge its
-covering premise in dimensions zero through four.
+The previous unit-ball obstruction is retained below only for explicitly
+named legacy unit-radius definitions. It does not describe the corrected
+`bolNorm` or its covering premise.
 -/
 
 namespace Boltzmann.Estimates
 
 open Boltzmann.Kinetic
+open scoped ENNReal
 
 noncomputable section
 
+/-- Historical unit-radius covering predicate, before the author correction. -/
+def LegacyUnitLatticeBallsCover (d : ℕ) : Prop :=
+  ∀ x : Boltzmann.Position d, ∃ k : Fin d → ℤ, ‖x - latticePosition k‖ ≤ 1
+
+/-- Historical unit-radius cell used only to retain the old counterexamples. -/
+def legacyUnitLatticeCell (d : ℕ) (k : Fin d → ℤ) : Set (Boltzmann.PhasePoint d) :=
+  {z | ‖z.1 - latticePosition k‖ ≤ 1}
+
+/-- Historical unit-radius local supremum; this is not corrected equation (1.15). -/
+def legacyUnitBolLocalSup {d : ℕ} (beta : ℝ)
+    (f : Boltzmann.PhasePoint d → ℝ≥0∞) (k : Fin d → ℤ) : ℝ≥0∞ :=
+  ⨆ z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ 1},
+    bolIntegrand beta f z.1
+
+/-- Historical unit-radius lattice sum, separate from the paper's corrected norm. -/
+def legacyUnitBolNorm {d : ℕ} (beta : ℝ) (f : Boltzmann.PhasePoint d → ℝ≥0∞) : ℝ≥0∞ :=
+  ∑' k : Fin d → ℤ, legacyUnitBolLocalSup beta f k
+
+/-- The signed historical unit-radius seminorm. -/
+def legacyUnitBolNormReal {d : ℕ} (beta : ℝ) (f : Boltzmann.PhasePoint d → ℝ) : ℝ≥0∞ :=
+  legacyUnitBolNorm beta (fun z ↦ ENNReal.ofReal |f z|)
+
 private theorem latticeBallsCover_of_dimension_le_four
-    {d : ℕ} (hd : d ≤ 4) : LatticeBallsCover d := by
+    {d : ℕ} (hd : d ≤ 4) : LegacyUnitLatticeBallsCover d := by
   intro x
   let k : Fin d → ℤ := fun i ↦ round (x i)
   refine ⟨k, ?_⟩
@@ -63,7 +81,7 @@ private theorem latticeBallsCover_of_dimension_le_four
   nlinarith [norm_nonneg (x - Boltzmann.Kinetic.latticePosition k)]
 
 private theorem not_latticeBallsCover_of_five_le
-    {d : ℕ} (hd : 5 ≤ d) : ¬ LatticeBallsCover d := by
+    {d : ℕ} (hd : 5 ≤ d) : ¬ LegacyUnitLatticeBallsCover d := by
   intro hcover
   let center : Boltzmann.Position d :=
     (WithLp.equiv 2 (Fin d → ℝ)).symm (fun _i ↦ (1 : ℝ) / 2)
@@ -107,13 +125,38 @@ private theorem not_latticeBallsCover_of_five_le
 
 /-- The Euclidean closed unit balls around the integer lattice cover position
 space exactly in dimensions at most four. -/
-theorem latticeBallsCover_iff_dimension_le_four {d : ℕ} :
-    LatticeBallsCover d ↔ d ≤ 4 := by
+theorem legacyUnitLatticeBallsCover_iff_dimension_le_four {d : ℕ} :
+    LegacyUnitLatticeBallsCover d ↔ d ≤ 4 := by
   constructor
   · intro hcover
     by_contra hd
     exact not_latticeBallsCover_of_five_le (by omega) hcover
   · exact latticeBallsCover_of_dimension_le_four
+
+/-- Rounding gives genuine coverage for the author-corrected Euclidean radius
+`sqrt(d)` in every dimension, including zero. -/
+theorem latticeBallsCover_all_dimensions (d : ℕ) : LatticeBallsCover d := by
+  intro x
+  let k : Fin d → ℤ := fun i ↦ round (x i)
+  refine ⟨k, ?_⟩
+  have hsum : ∑ i : Fin d, ((x - latticePosition k) i) ^ 2 ≤ (d : ℝ) := by
+    calc
+      _ ≤ ∑ _i : Fin d, ((1 : ℝ) / 2) ^ 2 := by
+        apply Finset.sum_le_sum
+        intro i _hi
+        have coordinate : |(x - latticePosition k) i| ≤ (1 : ℝ) / 2 := by
+          simpa [k, latticePosition] using abs_sub_round (x i)
+        nlinarith [sq_abs ((x - latticePosition k) i),
+          abs_nonneg ((x - latticePosition k) i)]
+      _ = (d : ℝ) / 4 := by
+        simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+        ring
+      _ ≤ (d : ℝ) := by linarith [Nat.cast_nonneg (α := ℝ) d]
+  have square : ‖x - latticePosition k‖ ^ 2 ≤ (d : ℝ) := by
+    rw [EuclideanSpace.real_norm_sq_eq]
+    exact hsum
+  nlinarith [Real.sq_sqrt (Nat.cast_nonneg d), Real.sqrt_nonneg (d : ℝ),
+    norm_nonneg (x - latticePosition k)]
 
 end
 

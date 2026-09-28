@@ -118,7 +118,7 @@ theorem bolNorm_totalized_spatialGradient_le_dim_mul_of_quotient_bound
       _ ≤ ∑ i : Fin d, bolLocalSup beta (fun z ↦ ENNReal.ofReal |G z i|) k := by
         apply Finset.sum_le_sum
         intro i _
-        exact le_iSup (fun w : {w : PhasePoint d // ‖w.1 - latticePosition k‖ ≤ 1} ↦
+        exact le_iSup (fun w : {w : PhasePoint d // ‖w.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦
           bolIntegrand beta (fun z ↦ ENNReal.ofReal |G z i|) w.1) z
   calc
     bolNorm beta (fun z ↦ ENNReal.ofReal ‖G z‖) ≤

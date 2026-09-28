@@ -28,11 +28,11 @@ Source map:
   equation-(3.19) factor is larger, so this module retains the factor `2` and
   does not claim the stronger page-62 display.
 * Step 3 uses equation (6.1) and an explicit common-context `L1` remainder
-  premise with the closed-unit-ball volume, Gaussian mass, and equation-(6.2)
-  epsilon power.  This boundary is stated directly for every dimension: the
-  existing lattice-unit-ball conversion is valid only in dimensions at most
-  four and therefore cannot establish the all-dimensional premise here.
-  Migrating that conditional compatibility is separate work.
+  premise with the closed-radius-sqrt(d)-ball volume, Gaussian mass, and equation-(6.2)
+  epsilon power.  The author-corrected Euclidean radius `sqrt(d)` gives
+  lattice coverage in every dimension.  The common remainder-boundary module
+  derives this premise from equation (6.2) using that coverage; this consumer
+  retains the resulting `L1` premise explicitly.
 * Step 4 combines equation (3.15), the empty-cumulant normalization, equation
   (6.3), and explicit measurability and one-particle mass hypotheses.  Its sum
   is exactly over nonempty paper-label subsets, with exponent
@@ -169,7 +169,7 @@ private theorem commonLintegral_abs_fA_sub_solution_le_of_remainderL1
       (∫⁻ z : Boltzmann.PhasePoint d,
           ENNReal.ofReal
             |ctx.proposition61Remainder ell z| ∂volume) ≤
-        volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ell))) :
@@ -177,7 +177,7 @@ private theorem commonLintegral_abs_fA_sub_solution_le_of_remainderL1
         ENNReal.ofReal
           |ctx.data.fA (ctx.parameters.layerTime ell) z -
             (ctx.solution (ctx.time ell) z).toReal| ∂volume) ≤
-      volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+      volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
         (gaussianMass (ctx.weight ell) d *
           ENNReal.ofReal
             (ctx.parameters.epsilon ^ ctx.exponent ell)) := by
@@ -198,7 +198,7 @@ private theorem commonTensorPowerGap_le_of_remainderL1
       (∫⁻ z : Boltzmann.PhasePoint d,
           ENNReal.ofReal
             |ctx.proposition61Remainder ell z| ∂volume) ≤
-        volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ell)))
@@ -217,7 +217,7 @@ private theorem commonTensorPowerGap_le_of_remainderL1
           |(∏ p, ctx.data.fA (ctx.parameters.layerTime ell) (z p)) -
             ∏ p, (ctx.solution (ctx.time ell) (z p)).toReal| ∂volume) ≤
       (s + 1 : ℕ) * M ^ s *
-        (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        (volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ell))) := by
@@ -234,7 +234,7 @@ private theorem commonPaperConfigurationTensorPowerGap_le_of_remainderL1
       (∫⁻ z : Boltzmann.PhasePoint d,
           ENNReal.ofReal
             |ctx.proposition61Remainder ell z| ∂volume) ≤
-        volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ell)))
@@ -255,7 +255,7 @@ private theorem commonPaperConfigurationTensorPowerGap_le_of_remainderL1
             oneParticleTensorComplement
               (fun w ↦ (ctx.solution (ctx.time ell) w).toReal) ∅ z) ≤
       (s : ℕ) * M ^ (s - 1) *
-        (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        (volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ell))) := by
@@ -276,7 +276,7 @@ theorem RepresentationNeutralMainEstimates.stepThree
       (∫⁻ z : Boltzmann.PhasePoint d,
           ENNReal.ofReal
             |ctx.proposition61Remainder ell z| ∂volume) ≤
-        volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ell)))
@@ -297,7 +297,7 @@ theorem RepresentationNeutralMainEstimates.stepThree
             oneParticleTensorComplement
               (fun w ↦ (ctx.solution (ctx.time ell) w).toReal) ∅ z) ≤
       (s : ℕ) * M ^ (s - 1) *
-        (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        (volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ell))) :=

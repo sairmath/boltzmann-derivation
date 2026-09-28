@@ -10,7 +10,7 @@ Source: complete locked arXiv:2408.07818v3 Appendix A, printed pages
 (A.10). The original function is evaluated at the exact free-transport
 shift; no AE representative or additional phase regularity is used.
 
-The explicit Euclidean unit-ball cover, positive time gap and weight
+The explicit Euclidean radius-sqrt(d) cover, positive time gap and weight
 decrease are retained. Actual dyadic displacement coverage, its Gaussian
 tail and the genuine lattice multiplicity yield a pointwise local bound
 and an ordinary Bol-norm bound. They allow infinite initial values/norms
@@ -49,12 +49,12 @@ theorem bolIntegrand_freeTransport_le_dyadic
     (hdecay : betaTime - betaInitial ≤ -(c * r))
     (f : NonnegativePhaseDensity d) (k : Fin d → ℤ)
     (x : Boltzmann.Position d) (v : Boltzmann.Velocity d)
-    (hx : ‖x - latticePosition k‖ ≤ 1) :
+    (hx : ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)) :
     bolIntegrand betaTime (fun z ↦ f (freeTransport (-r) z)) (x, v) ≤
       ENNReal.ofReal (Real.exp (c / (8 * T))) *
         ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
           ∑' j : {j : Fin d → ℤ //
-            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
             bolLocalSup betaInitial f j.1 := by
   obtain ⟨n, hshift, hgaussian⟩ :=
     exists_freeTransport_dyadic_displacement_gaussian_shell hc hr hrT v
@@ -62,7 +62,7 @@ theorem bolIntegrand_freeTransport_le_dyadic
     ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ m) ^ 2))
   let N : ℕ → ℝ≥0∞ := fun m ↦
     ∑' j : {j : Fin d → ℤ //
-      ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ m + 2},
+      ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ m + 2 * ((d : ℝ) + 1)},
       bolLocalSup betaInitial f j.1
   have hlocal : bolIntegrand betaInitial f (x - r • v, v) ≤ N n :=
     bolIntegrand_characteristic_shift_le_tsum_bolLocalSup hcover f k x v v hx hshift
@@ -101,7 +101,7 @@ theorem bolNorm_freeTransport_le
         ENNReal.ofReal (Real.exp (c / (8 * T))) *
           ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
             ∑' j : {j : Fin d → ℤ //
-              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
               bolLocalSup betaInitial f j.1 := by
     apply iSup_le
     intro z
@@ -111,7 +111,7 @@ theorem bolNorm_freeTransport_le
       (∑' k : Fin d → ℤ, ∑' n : ℕ,
         ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
           ∑' j : {j : Fin d → ℤ //
-            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
             bolLocalSup betaInitial f j.1) ≤
         dyadicBolLocalizationCoefficient (c / (8 * T)) d * bolNorm betaInitial f := by
     rw [ENNReal.tsum_comm]
@@ -121,13 +121,13 @@ theorem bolNorm_freeTransport_le
     _ ≤ ∑' k : Fin d → ℤ, ENNReal.ofReal (Real.exp (c / (8 * T))) *
         ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
           ∑' j : {j : Fin d → ℤ //
-            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
             bolLocalSup betaInitial f j.1 := ENNReal.tsum_le_tsum hlocal
     _ = ENNReal.ofReal (Real.exp (c / (8 * T))) *
         (∑' k : Fin d → ℤ, ∑' n : ℕ,
           ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
             ∑' j : {j : Fin d → ℤ //
-              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
               bolLocalSup betaInitial f j.1) := ENNReal.tsum_mul_left
     _ ≤ ENNReal.ofReal (Real.exp (c / (8 * T))) *
         (dyadicBolLocalizationCoefficient (c / (8 * T)) d * bolNorm betaInitial f) :=

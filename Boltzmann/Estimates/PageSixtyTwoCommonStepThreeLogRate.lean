@@ -161,7 +161,7 @@ theorem exists_pos_terminalTensorLogCap_le_epsilonPower
   · simpa [mul_assoc] using hdecay ε hε (hε₀.trans (min_le_right _ _))
 
 private def commonFinalStepThreeConstant (d : ℕ) (beta : ℝ) : ℝ≥0∞ :=
-  volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+  volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
     gaussianMass (9 * beta / 20) d
 
 private theorem commonFinalOneParticleGap_eq_terminalFormula
@@ -184,13 +184,13 @@ theorem commonFinalStepThreeBudget_terminal_le_of_logCapScalar
     (hscalar :
       (ctx.parameters.A ctx.layerCount : ℝ≥0∞) *
           (1 +
-              (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+              (volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
                 gaussianMass (9 * ctx.beta / 20) d) *
               ENNReal.ofReal
                 (ctx.parameters.epsilon ^
                   (9 / 10 * paperThetaZero d))) ^
             (ctx.parameters.A ctx.layerCount - 1) *
-          ((volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+          ((volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
               gaussianMass (9 * ctx.beta / 20) d) *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^

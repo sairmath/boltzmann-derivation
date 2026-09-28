@@ -125,7 +125,7 @@ theorem IntervalMildBoltzmannSolution.weighted_bolLocalSup_volterra_of_gaussian
     4 * collisionLocalizationMass b d * ENNReal.ofReal A *
       ENNReal.ofReal ((2/Real.sqrt (c*(t-s)))*Real.exp (c/(8*T))) *
         ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c/(8*T))*((2 : ℝ)^n)^2)) *
-          ∑' j : {j : Fin d → ℤ // ‖latticePosition j-latticePosition k‖ ≤ (2 : ℝ)^n+2},
+          ∑' j : {j : Fin d → ℤ // ‖latticePosition j-latticePosition k‖ ≤ (2 : ℝ)^n+2*((d : ℝ)+1)},
             bolLocalSup (eta s) (q s) j.1
   have hPm (k : Fin d → ℤ) : AEMeasurable (P k) (volume.restrict (Ioc 0 t)) := by
     have hm : Measurable (fun s : {s : ℝ // s ∈ Icc 0 T} => P k s.1) := by
@@ -145,10 +145,10 @@ theorem IntervalMildBoltzmannSolution.weighted_bolLocalSup_volterra_of_gaussian
     let C := 4 * collisionLocalizationMass b d * ENNReal.ofReal A *
       ENNReal.ofReal ((2/Real.sqrt (c*(t-s)))*Real.exp (c/(8*T)))
     let N : ℕ → (Fin d → ℤ) → ℝ≥0∞ := fun n k =>
-      ∑' j : {j : Fin d → ℤ // ‖latticePosition j-latticePosition k‖ ≤ (2 : ℝ)^n+2}, L j.1
+      ∑' j : {j : Fin d → ℤ // ‖latticePosition j-latticePosition k‖ ≤ (2 : ℝ)^n+2*((d : ℝ)+1)}, L j.1
     have hsum : (∑' k, W k * P k s) = C *
         (∑' n : ℕ, G n * ∑' k, W k *
-          ∑' j : {j : Fin d → ℤ // ‖latticePosition j-latticePosition k‖ ≤ (2 : ℝ)^n+2}, L j.1) := by
+          ∑' j : {j : Fin d → ℤ // ‖latticePosition j-latticePosition k‖ ≤ (2 : ℝ)^n+2*((d : ℝ)+1)}, L j.1) := by
       change (∑' k, W k * (C * ∑' n, G n * N n k)) =
         C * (∑' n, G n * ∑' k, W k * N n k)
       calc

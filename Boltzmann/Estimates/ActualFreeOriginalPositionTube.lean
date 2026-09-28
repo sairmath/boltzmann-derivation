@@ -81,7 +81,7 @@ def freeOriginalPositionBox {d : ℕ} (ctx : MainEstimateCommonContext d)
     ‖(state.1 edge).1 - latticePosition
       (alpha (wf.linePathWellFormed.lineEnds.bottomEndOf
         (data.incidence.lineOfEdge (originalFreeEdge data wf cut full edge))))‖ ≤
-      originalLineTubeRadius data wf.linePathWellFormed ctx.parameters.tau L
+      originalLineTubeRadius d data wf.linePathWellFormed ctx.parameters.tau L
         (data.incidence.lineOfEdge (originalFreeEdge data wf cut full edge))}
 
 /-- Original regular contact and the actual one-sector clock/cap test

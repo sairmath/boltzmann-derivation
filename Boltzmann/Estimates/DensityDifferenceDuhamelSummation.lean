@@ -45,7 +45,7 @@ theorem tsum_densityDifferenceDuhamelDyadicMajorant_le
   have hsum :
       (∑' k : Fin d → ℤ, ∑' n : ℕ, W n *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup (eta s) delta j.1) ≤
         dyadicBolLocalizationCoefficient (c / (8 * T)) d * bolNorm (eta s) delta := by
     rw [ENNReal.tsum_comm]
@@ -56,7 +56,7 @@ theorem tsum_densityDifferenceDuhamelDyadicMajorant_le
   calc
     _ = P * (∑' k : Fin d → ℤ, ∑' n : ℕ, W n *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup (eta s) delta j.1) := ENNReal.tsum_mul_left
     _ ≤ P * (dyadicBolLocalizationCoefficient (c / (8 * T)) d * bolNorm (eta s) delta) :=
       mul_le_mul' le_rfl hsum
@@ -85,7 +85,7 @@ private theorem measurable_densityDifferenceDuhamelDyadicMajorant_on_interval
   have hsum : Measurable (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦
       ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup (eta s.1) (fun z : Boltzmann.PhasePoint d ↦
             ENNReal.ofReal |(f s.1 z).toReal - (g s.1 z).toReal|) j.1) := by
     apply Measurable.tsum

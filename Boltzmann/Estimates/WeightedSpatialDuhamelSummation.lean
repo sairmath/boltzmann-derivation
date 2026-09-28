@@ -48,10 +48,10 @@ theorem tsum_weighted_spatialEssentialDuhamelDyadicMajorant_le
           ∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
             ⨆ v : Boltzmann.Velocity d, essSup
               (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s) (f s) (x, v))
-              (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}) := by
+              (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) := by
   let L (k : Fin d → ℤ) : ℝ≥0∞ := ⨆ v : Boltzmann.Velocity d, essSup
     (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s) (f s) (x, v))
-    (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})
+    (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})
   let W (n : ℕ) : ℝ≥0∞ :=
     ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2))
   let a (k : Fin d → ℤ) : ℝ≥0∞ := ENNReal.ofReal (latticeExponentialWeight lambda k)
@@ -60,7 +60,7 @@ theorem tsum_weighted_spatialEssentialDuhamelDyadicMajorant_le
   have hsum :
       (∑' k : Fin d → ℤ, a k * ∑' n : ℕ, W n *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2}, L j.1) ≤
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)}, L j.1) ≤
         weightedLatticeDyadicCoefficient (c / (8 * T)) d * ∑' k, a k * L k := by
     simp_rw [← ENNReal.tsum_mul_left]
     rw [ENNReal.tsum_comm]
@@ -70,10 +70,10 @@ theorem tsum_weighted_spatialEssentialDuhamelDyadicMajorant_le
   calc
     _ = C * (∑' k : Fin d → ℤ, a k * ∑' n : ℕ, W n *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2}, L j.1) := by
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)}, L j.1) := by
       change (∑' k : Fin d → ℤ, a k * (C * ∑' n : ℕ, W n *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2}, L j.1)) = _
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)}, L j.1)) = _
       simp only [mul_left_comm (a _) C, ENNReal.tsum_mul_left]
     _ ≤ C * (weightedLatticeDyadicCoefficient (c / (8 * T)) d * ∑' k, a k * L k) :=
       mul_le_mul' le_rfl hsum
@@ -111,7 +111,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.tsum_weighted_lintegral_spatial
           ∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
             ⨆ v : Boltzmann.Velocity d, essSup
               (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s) (f s) (x, v))
-              (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}) := by
+              (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) := by
   have hm (k : Fin d → ℤ) :
       AEMeasurable (spatialEssentialDuhamelDyadicMajorant eta f betaBase A c T t k)
         (volume.restrict (Ioc 0 t)) := by
@@ -164,22 +164,22 @@ theorem FiniteIntervalClassicalBoltzmannSolution.tsum_weighted_iSup_essSup_posit
     (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
       ⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦ bolIntegrand (eta t) (f t) (x, v))
-        (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) ≤
+        (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
       (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
         ⨆ v : Boltzmann.Velocity d, essSup
           (fun x : Boltzmann.Position d ↦ bolIntegrand (eta t) (transportDensity t initial) (x, v))
-          (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) +
+          (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) +
       ∫⁻ s in Ioc 0 t, weightedSpatialCollisionCoefficient betaBase A c T d *
         ENNReal.ofReal ((t - s) ^ (-(1 / 2 : ℝ))) *
           ∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
             ⨆ v : Boltzmann.Velocity d, essSup
               (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s) (f s) (x, v))
-              (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1}) := by
+              (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) := by
   calc
     _ ≤ ∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
         ((⨆ v : Boltzmann.Velocity d, essSup
           (fun x : Boltzmann.Position d ↦ bolIntegrand (eta t) (transportDensity t initial) (x, v))
-          (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) +
+          (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) +
           ∫⁻ s in Ioc 0 t, spatialEssentialDuhamelDyadicMajorant eta f betaBase A c T t k s) :=
       ENNReal.tsum_le_tsum fun k ↦ mul_le_mul' le_rfl
         (solution.iSup_essSup_position_duhamel_le_dyadic_of_essSup
@@ -187,7 +187,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.tsum_weighted_iSup_essSup_posit
     _ = (∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
         ⨆ v : Boltzmann.Velocity d, essSup
           (fun x : Boltzmann.Position d ↦ bolIntegrand (eta t) (transportDensity t initial) (x, v))
-          (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) +
+          (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) +
         ∑' k : Fin d → ℤ, ENNReal.ofReal (latticeExponentialWeight lambda k) *
           ∫⁻ s in Ioc 0 t, spatialEssentialDuhamelDyadicMajorant eta f betaBase A c T t k s := by
       simp only [mul_add, ENNReal.tsum_add]

@@ -67,9 +67,9 @@ theorem bolNorm_densityDifference_finite_real_bounds_of_bolNorm_le
       _ ≤ maxwellianWeight beta z.1 * (f z.1 + g z.1) := mul_le_mul' le_rfl (hpoint z.1)
       _ = bolIntegrand beta f z.1 + bolIntegrand beta g z.1 := mul_add _ _ _
       _ ≤ _ := add_le_add
-        (le_iSup (fun w : {w : PhasePoint d // ‖w.1 - latticePosition k‖ ≤ 1} ↦
+        (le_iSup (fun w : {w : PhasePoint d // ‖w.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦
           bolIntegrand beta f w.1) z)
-        (le_iSup (fun w : {w : PhasePoint d // ‖w.1 - latticePosition k‖ ≤ 1} ↦
+        (le_iSup (fun w : {w : PhasePoint d // ‖w.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦
           bolIntegrand beta g w.1) z)
   have hbound : bolNorm beta
       (fun z : PhasePoint d ↦ ENNReal.ofReal |(f z).toReal - (g z).toReal|) ≤ Mf + Mg := by

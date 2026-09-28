@@ -47,10 +47,10 @@ def spatialEssentialDuhamelDyadicMajorant {d : ℕ}
     ENNReal.ofReal ((2 / Real.sqrt (c * (t - s))) * Real.exp (c / (8 * T))) *
       ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           ⨆ v : Boltzmann.Velocity d, essSup
             (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s) (f s) (x, v))
-            (volume.restrict {x | ‖x - latticePosition j.1‖ ≤ 1})
+            (volume.restrict {x | ‖x - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)})
 
 end
 
@@ -79,7 +79,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.iSup_essSup_position_intervalDu
     (⨆ v : Boltzmann.Velocity d, essSup
       (fun x : Boltzmann.Position d ↦ maxwellianWeight (eta t) (x, v) * ENNReal.ofReal
         |intervalDuhamelIntegrand T f solution.equation.collision_finite t (x, v) s|)
-      (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) ≤
+      (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
       spatialEssentialDuhamelDyadicMajorant eta f betaBase A c T t k s := by
   have hsT : s ∈ paperSolutionTimeInterval T := ⟨hs.1.le, hs.2.le.trans htT⟩
   have hr : 0 < t - s := sub_pos.mpr hs.2
@@ -115,10 +115,10 @@ theorem FiniteIntervalClassicalBoltzmannSolution.iSup_essSup_position_duhamel_le
     (hdecay : ∀ s ∈ Ioo 0 t, eta t - eta s ≤ -(c * (t - s))) (k : Fin d → ℤ) :
     (⨆ v : Boltzmann.Velocity d, essSup
       (fun x : Boltzmann.Position d ↦ bolIntegrand (eta t) (f t) (x, v))
-      (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) ≤
+      (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) ≤
       (⨆ v : Boltzmann.Velocity d, essSup
         (fun x : Boltzmann.Position d ↦ bolIntegrand (eta t) (transportDensity t initial) (x, v))
-        (volume.restrict {x | ‖x - latticePosition k‖ ≤ 1})) +
+        (volume.restrict {x | ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)})) +
       ∫⁻ s in Ioc 0 t, spatialEssentialDuhamelDyadicMajorant eta f betaBase A c T t k s := by
   have hfixed : ∀ s ∈ paperSolutionTimeInterval T,
       essSup (fun z : Boltzmann.PhasePoint d ↦ maxwellianWeight b z * f s z)
@@ -152,19 +152,19 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_spatialEssentialDuha
       (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦
         ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
           ∑' j : {j : Fin d → ℤ //
-            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+            ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
             ⨆ v : Boltzmann.Velocity d, essSup
               (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s.1) (f s.1) (x, v))
-              (volume.restrict {x | ‖x - latticePosition j.1‖ ≤ 1})) := by
+              (volume.restrict {x | ‖x - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)})) := by
     apply lowerSemicontinuous_tsum
     intro n
     have hinner : LowerSemicontinuous
       (fun s : {s : ℝ // s ∈ paperSolutionTimeInterval T} ↦
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           ⨆ v : Boltzmann.Velocity d, essSup
             (fun x : Boltzmann.Position d ↦ bolIntegrand (eta s.1) (f s.1) (x, v))
-            (volume.restrict {x | ‖x - latticePosition j.1‖ ≤ 1})) :=
+            (volume.restrict {x | ‖x - latticePosition j.1‖ ≤ Real.sqrt (d : ℝ)})) :=
       lowerSemicontinuous_tsum fun j ↦
         solution.lowerSemicontinuous_iSup_essSup_position_on_interval eta heta j.1
     exact (ENNReal.continuous_const_mul

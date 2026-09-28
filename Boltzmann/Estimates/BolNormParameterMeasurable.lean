@@ -47,7 +47,7 @@ theorem measurable_bolLocalSup_of_lowerSemicontinuousOn
     (hf : ∀ z : Boltzmann.PhasePoint d, Measurable (fun t ↦ f t z))
     (k : Fin d → ℤ)
     (hreg : ∀ t : ι, LowerSemicontinuousOn (bolIntegrand (beta t) (f t))
-      {z : Boltzmann.PhasePoint d | ‖z.1 - latticePosition k‖ ≤ 1}) :
+      {z : Boltzmann.PhasePoint d | ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) :
     Measurable (fun t : ι ↦ bolLocalSup (beta t) (f t) k) := by
   have hweighted : ∀ z : Boltzmann.PhasePoint d,
       Measurable (fun t : ι ↦ bolIntegrand (beta t) (f t) z) := by
@@ -56,14 +56,14 @@ theorem measurable_bolLocalSup_of_lowerSemicontinuousOn
       ENNReal.measurable_ofReal.comp (hbeta.mul_const (‖z.2‖ ^ 2)).exp
     exact hweight.mul (hf z)
   have hrestricted : ∀ t : ι, LowerSemicontinuous
-      (fun z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ 1} ↦
+      (fun z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦
         bolIntegrand (beta t) (f t) z.1) :=
     fun t ↦ lowerSemicontinuous_restrict_iff.mpr (hreg t)
   have hsup := measurable_iSup_of_lowerSemicontinuous
-    (fun z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ 1} ↦
+    (fun z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦
       hweighted z.1) hrestricted
   have identification :
-      (⨆ z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ 1},
+      (⨆ z : {z : Boltzmann.PhasePoint d // ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)},
         fun t : ι ↦ bolIntegrand (beta t) (f t) z.1) =
       (fun t : ι ↦ bolLocalSup (beta t) (f t) k) := by
     funext t
@@ -79,7 +79,7 @@ theorem measurable_bolNorm_of_lowerSemicontinuousOn
     (hf : ∀ z : Boltzmann.PhasePoint d, Measurable (fun t ↦ f t z))
     (hreg : ∀ (t : ι) (k : Fin d → ℤ),
       LowerSemicontinuousOn (bolIntegrand (beta t) (f t))
-        {z : Boltzmann.PhasePoint d | ‖z.1 - latticePosition k‖ ≤ 1}) :
+        {z : Boltzmann.PhasePoint d | ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) :
     Measurable (fun t : ι ↦ bolNorm (beta t) (f t)) :=
   Measurable.tsum (fun k ↦ measurable_bolLocalSup_of_lowerSemicontinuousOn
     hbeta hf k (fun t ↦ hreg t k))
@@ -94,7 +94,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_bolLocalSup_on_inter
     (hbeta : Measurable beta) (k : Fin d → ℤ)
     (hreg : ∀ t : {t : ℝ // t ∈ paperSolutionTimeInterval T},
       LowerSemicontinuousOn (bolIntegrand (beta t) (f t.1))
-        {z : Boltzmann.PhasePoint d | ‖z.1 - latticePosition k‖ ≤ 1}) :
+        {z : Boltzmann.PhasePoint d | ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) :
     Measurable (fun t : {t : ℝ // t ∈ paperSolutionTimeInterval T} ↦
       bolLocalSup (beta t) (f t.1) k) := by
   apply measurable_bolLocalSup_of_lowerSemicontinuousOn hbeta _ k hreg
@@ -111,7 +111,7 @@ theorem FiniteIntervalClassicalBoltzmannSolution.measurable_bolNorm_on_interval_
     (hbeta : Measurable beta)
     (hreg : ∀ (t : {t : ℝ // t ∈ paperSolutionTimeInterval T}) (k : Fin d → ℤ),
       LowerSemicontinuousOn (bolIntegrand (beta t) (f t.1))
-        {z : Boltzmann.PhasePoint d | ‖z.1 - latticePosition k‖ ≤ 1}) :
+        {z : Boltzmann.PhasePoint d | ‖z.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)}) :
     Measurable (fun t : {t : ℝ // t ∈ paperSolutionTimeInterval T} ↦
       bolNorm (beta t) (f t.1)) :=
   Measurable.tsum (fun k ↦

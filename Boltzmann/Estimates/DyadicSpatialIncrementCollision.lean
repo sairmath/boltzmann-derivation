@@ -56,14 +56,14 @@ theorem maxwellianWeight_mul_collisionSpatialIncrementMajorant_characteristic_le
     (source : ∀ z : Boltzmann.PhasePoint d, maxwellianWeight betaEarlier z * q z ≤ C)
     (h : Boltzmann.Position d) (k : Fin d → ℤ) (x : Boltzmann.Position d)
     (v v₁ : Boltzmann.Velocity d) (ω : Boltzmann.HardSphere.CollisionNormal d)
-    (hx : ‖x - latticePosition k‖ ≤ 1) :
+    (hx : ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ)) :
     maxwellianWeight betaTime (x, v) *
         ENNReal.ofReal (collisionSpatialIncrementMajorant q h (x - r • v) v v₁ ω) ≤
       ENNReal.ofReal (Real.exp (-betaBase * ‖v₁‖ ^ 2)) *
         (4 * C * ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T)))) *
           ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
             ∑' j : {j : Fin d → ℤ //
-              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
               bolLocalSup betaEarlier
                 (fun z : Boltzmann.PhasePoint d => ENNReal.ofReal |spatialDensityIncrement q h z.1 z.2|) j.1 := by
   let delta : NonnegativePhaseDensity d := fun z => ENNReal.ofReal |spatialDensityIncrement q h z.1 z.2|
@@ -71,7 +71,7 @@ theorem maxwellianWeight_mul_collisionSpatialIncrementMajorant_characteristic_le
   let S : ℝ≥0∞ := ∑' n : ℕ,
     ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
       ∑' j : {j : Fin d → ℤ //
-        ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2}, bolLocalSup betaEarlier delta j.1
+        ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)}, bolLocalSup betaEarlier delta j.1
   let L : ℝ≥0∞ := ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T)))
   have hfactors : ∀ u ∈ ({v, v₁, Boltzmann.HardSphere.postVelocity v v₁ ω,
       Boltzmann.HardSphere.postPartnerVelocity v v₁ ω} : Set (Boltzmann.Velocity d)),
@@ -130,7 +130,7 @@ theorem maxwellianWeight_mul_abs_collisionOperator_spatial_sub_characteristic_le
     (source : ∀ z : Boltzmann.PhasePoint d,
       q z ≤ C * ENNReal.ofReal (Real.exp (-betaEarlier * ‖z.2‖ ^ 2)))
     (h : Boltzmann.Position d) (k : Fin d → ℤ) (x : Boltzmann.Position d)
-    (v : Boltzmann.Velocity d) (hx : ‖x - latticePosition k‖ ≤ 1)
+    (v : Boltzmann.Velocity d) (hx : ‖x - latticePosition k‖ ≤ Real.sqrt (d : ℝ))
     (finiteBase : CollisionIntegralsFinite q (x - r • v) v)
     (finiteShift : CollisionIntegralsFinite q (x - r • v + h) v) :
     maxwellianWeight betaTime (x, v) * ENNReal.ofReal
@@ -140,7 +140,7 @@ theorem maxwellianWeight_mul_abs_collisionOperator_spatial_sub_characteristic_le
         ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
           ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
             ∑' j : {j : Fin d → ℤ //
-              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+              ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
               bolLocalSup betaEarlier
                 (fun z : Boltzmann.PhasePoint d => ENNReal.ofReal |spatialDensityIncrement q h z.1 z.2|) j.1 := by
   have hweighted (z : Boltzmann.PhasePoint d) : maxwellianWeight betaEarlier z * q z ≤ C := by
@@ -158,7 +158,7 @@ theorem maxwellianWeight_mul_abs_collisionOperator_spatial_sub_characteristic_le
     ENNReal.ofReal ((2 / Real.sqrt (c * r)) * Real.exp (c / (8 * T))) *
       ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup betaEarlier
             (fun z : Boltzmann.PhasePoint d => ENNReal.ofReal |spatialDensityIncrement q h z.1 z.2|) j.1
   let M : Boltzmann.Velocity d × Boltzmann.HardSphere.CollisionNormal d → ℝ≥0∞ := fun p =>

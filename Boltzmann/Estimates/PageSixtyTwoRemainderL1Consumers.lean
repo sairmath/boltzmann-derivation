@@ -36,7 +36,7 @@ private theorem lintegral_abs_fA_sub_solution_le_of_remainderL1
         ENNReal.ofReal
           |ctx.data.fA (ctx.parameters.layerTime ell) z -
             (ctx.solution (ctx.time ell) z).toReal| ∂volume) ≤
-      volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+      volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
         (gaussianMass (ctx.weight ell) d *
           ENNReal.ofReal
             (ctx.parameters.epsilon ^ ctx.exponent ell)) := by
@@ -59,7 +59,7 @@ theorem lintegral_abs_fA_le_of_remainderL1
         ENNReal.ofReal
           |ctx.data.fA (ctx.parameters.layerTime ell) z| ∂volume) ≤
       mass +
-        volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ell)) := by
@@ -94,7 +94,7 @@ theorem lintegral_abs_fA_le_of_remainderL1
               |ctx.proposition61Remainder ell z| ∂volume :=
       lintegral_add_left' hmeasSol _
     _ ≤ mass +
-          volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+          volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
             (gaussianMass (ctx.weight ell) d *
               ENNReal.ofReal
                 (ctx.parameters.epsilon ^ ctx.exponent ell)) :=
@@ -122,7 +122,7 @@ theorem tensorPowerGap_le_of_remainderL1
           |(∏ p, ctx.data.fA (ctx.parameters.layerTime ell) (z p)) -
             ∏ p, (ctx.solution (ctx.time ell) (z p)).toReal| ∂volume) ≤
       (s + 1 : ℕ) * M ^ s *
-        (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        (volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ell))) := by
@@ -154,7 +154,7 @@ theorem paperConfigurationTensorPowerGap_le_of_remainderL1
             oneParticleTensorComplement
               (fun w ↦ (ctx.solution (ctx.time ell) w).toReal) ∅ z) ≤
       (s : ℕ) * M ^ (s - 1) *
-        (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        (volume (Metric.closedBall (0 : Boltzmann.Position d) (Real.sqrt (d : ℝ))) *
           (gaussianMass (ctx.weight ell) d *
             ENNReal.ofReal
               (ctx.parameters.epsilon ^ ctx.exponent ell))) := by

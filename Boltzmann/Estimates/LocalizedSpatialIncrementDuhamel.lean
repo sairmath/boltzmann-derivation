@@ -48,7 +48,7 @@ def spatialIncrementDuhamelDyadicMajorant {d : ℕ}
     ENNReal.ofReal ((2 / Real.sqrt (c * (t - s))) * Real.exp (c / (8 * T))) *
       ∑' n : ℕ, ENNReal.ofReal (Real.exp (-(c / (8 * T)) * ((2 : ℝ) ^ n) ^ 2)) *
         ∑' j : {j : Fin d → ℤ //
-          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2},
+          ‖latticePosition j - latticePosition k‖ ≤ (2 : ℝ) ^ n + 2 * ((d : ℝ) + 1)},
           bolLocalSup (eta s)
             (fun z : Boltzmann.PhasePoint d ↦ ENNReal.ofReal |spatialDensityIncrement (q s) h z.1 z.2|) j.1
 
@@ -132,7 +132,7 @@ theorem IntervalMildBoltzmannSolution.bolLocalSup_spatialDensityIncrement_le_dya
         bolLocalSup (eta t) (transportDensity t
           (fun a : Boltzmann.PhasePoint d ↦ ENNReal.ofReal |spatialDensityIncrement initial h a.1 a.2|)) k := by
     have hpoint := le_iSup (fun a : {a : Boltzmann.PhasePoint d //
-      ‖a.1 - latticePosition k‖ ≤ 1} ↦ bolIntegrand (eta t) (transportDensity t
+      ‖a.1 - latticePosition k‖ ≤ Real.sqrt (d : ℝ)} ↦ bolIntegrand (eta t) (transportDensity t
         (fun a : Boltzmann.PhasePoint d ↦ ENNReal.ofReal |spatialDensityIncrement initial h a.1 a.2|)) a.1)
       ⟨z, hz⟩
     simpa only [bolLocalSup, bolIntegrand, transportDensity_apply, freeTransport,

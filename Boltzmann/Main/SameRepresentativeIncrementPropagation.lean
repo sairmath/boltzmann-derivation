@@ -41,14 +41,14 @@ open scoped ENNReal
 
 noncomputable section
 
-/-- The numerical small-shift coefficient, using the literal radius-three
-lattice ball and the actual four-term collision coefficient. Finiteness of
+/-- The numerical small-shift coefficient, using the derived radius `1+2*(d+1)`
+lattice neighborhood and the actual four-term collision coefficient. Finiteness of
 the inner collision coefficient is established before its use below. -/
 def theoremOneSpatialIncrementBolCoefficient (beta T A B₀ : ℝ) (d : ℕ) : ℝ≥0∞ :=
   let C := ENNReal.ofReal B₀ + ENNReal.ofReal T *
     gaussianGainReserveCoefficient A (3 * beta / 2) (2 * beta) d
   let F := theoremOneFreeTransportCoefficient beta T d *
-    (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ (3 : ℝ)} : ℝ≥0∞) *
+    (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ 1 + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
       ENNReal.ofReal B₀
   let K := spatialIncrementBolCollisionCoefficient beta (beta / (2 * (T + 1))) T C d
   ENNReal.ofReal (2 * F.toReal * Real.exp ((1 + 2 * K.toReal * Real.sqrt Real.pi) ^ 2 * T))
@@ -91,7 +91,7 @@ theorem theoremOneClassical_sameRepresentative_bolNorm_spatialDensityIncrement_l
   let C := ENNReal.ofReal B₀ + ENNReal.ofReal T *
     gaussianGainReserveCoefficient A (3 * beta / 2) (2 * beta) d
   let F := theoremOneFreeTransportCoefficient beta T d *
-    (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ (3 : ℝ)} : ℝ≥0∞) *
+    (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ 1 + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
       ENNReal.ofReal B₀
   let K := spatialIncrementBolCollisionCoefficient beta c T C d
   let M := theoremOneSpatialEssentialDensityCoefficient beta T A B₀ d
@@ -158,7 +158,7 @@ theorem theoremOneClassical_sameRepresentative_bolNorm_spatialDensityIncrement_l
         ∫⁻ u in Ioc 0 s, K * ENNReal.ofReal ((s - u) ^ (-1 / 2 : ℝ)) * U u := by
       apply hext.trans
       apply add_le_add _ le_rfl
-      simpa only [show (1 : ℝ) + 2 = 3 by norm_num] using hfree
+      exact hfree
     have hreal := toReal_le_add_halfSingularIntegral_of_ennreal_le hK hU hs (htime s hs)
       (ENNReal.mul_ne_top ENNReal.ofReal_ne_top hF) hbound
     simpa only [ENNReal.toReal_mul, ENNReal.toReal_ofReal (norm_nonneg h)] using hreal

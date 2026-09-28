@@ -85,13 +85,13 @@ theorem theoremOneClassical_reserved_bolNorm_initialIncrement_freeTransport_le
           ENNReal.ofReal |spatialDensityIncrement f₀ h z.1 z.2|)) ≤
       ENNReal.ofReal ‖h‖ *
         (theoremOneFreeTransportCoefficient beta T d *
-          (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ R + 2} : ℝ≥0∞) *
+          (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ R + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
             ENNReal.ofReal B₀) := by
   apply (bolNorm_reserved_freeTransport_le hcover hbeta hT _ ht).trans
   calc
     _ ≤ theoremOneFreeTransportCoefficient beta T d *
         (ENNReal.ofReal ‖h‖ *
-          (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ R + 2} : ℝ≥0∞) *
+          (Nat.card {j : Fin d → ℤ // ‖latticePosition j‖ ≤ R + 2 * ((d : ℝ) + 1)} : ℝ≥0∞) *
             ENNReal.ofReal B₀) :=
       mul_le_mul' le_rfl
         (regularity.bolNorm_spatialDensityIncrement_le_card_mul_norm hcover le_rfl h hh)
