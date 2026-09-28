@@ -4528,3 +4528,61 @@ Source SHA-256: `371345900e1fbaaa8dcbb18bc767ba3c9e4a168188e43b393afc7be4f9bcb64
 Source SHA-256: `ff4e44a020a106e2a799273911bee816301d9c795bd6f00f40d88462d2ab0031`.
 
 - `Boltzmann.Molecule.RealTruncationSourceGaussian.original_real_scale_source_common_prefactor` — [source](../Boltzmann/Estimates/RealTruncationSourceGaussian.lean#L31)
+
+## AlexanderFiniteCanonicalSelection.lean
+
+Source SHA-256: `b48dc929a391bb3be872c9ae0837acaf4a51807ff9a1fc8f89146dc52f426aad`.
+
+- `Boltzmann.HardSphere.ae_exists_finite_modifiedDynamicsCertificate` — [source](../Boltzmann/HardSphere/AlexanderFiniteCanonicalSelection.lean#L28)
+- `Boltzmann.HardSphere.alexanderFiniteCanonicalSelection` — [source](../Boltzmann/HardSphere/AlexanderFiniteCanonicalSelection.lean#L41)
+- `Boltzmann.HardSphere.alexanderFiniteCanonicalSelection_finite` — [source](../Boltzmann/HardSphere/AlexanderFiniteCanonicalSelection.lean#L50)
+
+## Section15ConstructedPrescribedSelection.lean
+
+Source SHA-256: `302822f31352c0da327aff55d40235108d09befaefd0a5e4096b26d03e229cde`.
+
+- `Boltzmann.Molecule.MoleculeData.WellFormed.section15ConstructedPrescribedSelection_assembled` — [source](../Boltzmann/Molecule/Section15ConstructedPrescribedSelection.lean#L31)
+
+## Section15ConstructedMixedSelection.lean
+
+Source SHA-256: `0c2b0f09d42f1ab19e373e556493e915c7ffb1db31616395f52b5a8be1d38240`.
+
+- `Boltzmann.Molecule.AllODeletion.section15ConstructedMixedSelection_assembled` — [source](../Boltzmann/Molecule/Section15ConstructedMixedSelection.lean#L34)
+
+## Section15PrescribedReplayReconciliation.lean
+
+Source SHA-256: `7433cc5d526431fe4a3518a275d2381e943130acdd84be7a53e7194f887d8276`.
+
+- `Boltzmann.Molecule.section15PrescribedWordConsume_eq_some_iff_replay` — [source](../Boltzmann/Molecule/Section15PrescribedReplayReconciliation.lean#L30)
+- `Boltzmann.Molecule.section5FiniteReplayView_eq_section15PrescribedWordState` — [source](../Boltzmann/Molecule/Section15PrescribedReplayReconciliation.lean#L62)
+- `Boltzmann.Molecule.section5ReplayDecision_eq_true_iff_section15PrescribedWordState` — [source](../Boltzmann/Molecule/Section15PrescribedReplayReconciliation.lean#L83)
+- `Boltzmann.Molecule.section15PrescribedHistoryGoverning_eq_section5CausalReplayGoverning` — [source](../Boltzmann/Molecule/Section15PrescribedReplayReconciliation.lean#L104)
+
+## AlexanderFiniteSelectionAgreement.lean
+
+Source SHA-256: `f58b6ea2b38408f15c6ef9a162ce5671c0cc0d1f472508c3f6f8c80cd672e021`.
+
+- `Boltzmann.HardSphere.alexanderFiniteCanonicalSelection_agrees_of_notMem` — [source](../Boltzmann/HardSphere/AlexanderFiniteSelectionAgreement.lean#L29)
+- `Boltzmann.HardSphere.ae_alexanderFiniteCanonicalSelection_allGoverning_allTimes_allFallbacks` — [source](../Boltzmann/HardSphere/AlexanderFiniteSelectionAgreement.lean#L52)
+
+## Section15PrescribedReplayFlowAgreement.lean
+
+Source SHA-256: `649805d172f6cf9af0752ded624da27ca51b528a93f407661abb51479c88bd11`.
+
+- `Boltzmann.HardSphere.ae_section15ConstructedPrescribedSelection_eq_section5Replay` — [source](../Boltzmann/HardSphere/Section15PrescribedReplayFlowAgreement.lean#L25)
+
+## Section15PrescribedActualWord.lean
+
+Source SHA-256: `ec4ee70e9cc93fda9b11d03a518212c11eeae0f6351a9c06e3fe1d3a74de0e3d`.
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_actual_word_prefix_gate` — [source](../Boltzmann/HardSphere/Section15PrescribedActualWord.lean#L38)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_actual_word_success` — [source](../Boltzmann/HardSphere/Section15PrescribedActualWord.lean#L63)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_actual_replay_card` — [source](../Boltzmann/HardSphere/Section15PrescribedActualWord.lean#L98)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_actual_collisionCount_le` — [source](../Boltzmann/HardSphere/Section15PrescribedActualWord.lean#L110)
+
+## Section15PrescribedGlobalCollisionBound.lean
+
+Source SHA-256: `73d2b6463a6b41a3084f397875665ea31eb79982ea21c8fa26d93079d5e170fa`.
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_global_collision_bound` — [source](../Boltzmann/HardSphere/Section15PrescribedGlobalCollisionBound.lean#L28)
+- `Boltzmann.HardSphere.section15ConstructedPrescribedSelection_global_collision_bound` — [source](../Boltzmann/HardSphere/Section15PrescribedGlobalCollisionBound.lean#L64)
