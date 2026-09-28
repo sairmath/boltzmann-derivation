@@ -41969,3 +41969,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.Section10.RealScaleRegularFClauses.atomCount_eq_zero_of_rho_zero
 #print axioms Boltzmann.Molecule.Section10.RealScaleSequence.proposition72CountingExponent
 #print axioms Boltzmann.Molecule.Section10.proposition72RealRegular_counting
+#print axioms Boltzmann.HardSphere.q1215_option2_actual_step_tally_compose
+#print axioms Boltzmann.HardSphere.q1215_option2_actual_trace_tally_compose
+#print axioms Boltzmann.HardSphere.q1215_option2_actual_inner_tally_source_cost
+#print axioms Boltzmann.HardSphere.q1215_option2_actual_complete_tally_source_cost
+#print axioms Boltzmann.HardSphere.q1215_option2_actual_complete_tally_numeric

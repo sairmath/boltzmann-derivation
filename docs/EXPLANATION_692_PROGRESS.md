@@ -1,0 +1,5 @@
+# Explanation batch 692: Original numerical Four bound on one complete actual tally
+
+The original source N, genuine original Definition 12.12 selector and source budget assumptions construct ONE complete original Option 2 tally using batch 691. Its same Four count is at most original G + 30 cFive^-1 rhoThird, and hence at most the printed 100 cFive^-1 rhoThird + original G. It has no 33B/44 and only Two/Three/Four/33A pieces. The proof derives the numerical charges from batch 681 on the original regions; no complete tally or final cost is an input. The constants, algorithm, original Y and source are unchanged. The 30 bound is a stronger intermediate consequence; the exact printed 100 bound is also stated. Per-original-V-atom singleton shapes and physical-D weak gain still need proof, so full Prop12.15(2), whole (12.11) and general original (13.13) are not claimed.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

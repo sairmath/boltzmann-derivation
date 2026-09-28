@@ -1,0 +1,5 @@
+# Explanation batch 689: Single complete tally from the actual component trace
+
+A given genuine changing-carrier Option 2 component trace, together with the producer's Three/Four shapes and the given complete terminal tally without 33B/44, constructs one complete tally on its initial carrier. Induction composes each exact native component tally with its exact retained-output tally using batch 688; regularity follows from the actual output constructors. The original Four count equals the sum of every same native component Four count and the terminal count, with no 33B/44. The bare trace is not treated as implying singleton shapes or numerical cost. The projected public conclusion exposes complete start, exact total cost and no-exceptional fields, not a flattened trace-list relation or physical-D gain.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
