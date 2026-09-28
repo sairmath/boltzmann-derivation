@@ -1,0 +1,5 @@
+# Explanation batch 720: Discharge both actual some-lower physical branches
+
+Split on the original small-G/large-full-weak-count condition. The weak side uses the same actual Option 2 tally and its original physical weak gain; the complement uses the real boundary traces to derive the native remaining alternative, completes the nonweak algorithm with empty initial history, then records its true final history. Either side gives one complete whole-N tally with no 44, every 33 good and (12.11) at original rho. Exact original physical projections and actual tree/recorded-state port histories are public on that same tally. Neither branch condition nor RemainingAlternative nor history faithfulness is an input. Original physical Reduction 1 and selected some-lower source laws remain explicit; this does not claim absence-branch or whole original reduction closure.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

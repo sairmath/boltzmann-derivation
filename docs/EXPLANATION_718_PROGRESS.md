@@ -1,0 +1,5 @@
+# Explanation batch 718: Empty initial physical history safely extends to the actual final tally
+
+Before components are cut, both bookkeeping history fields are empty while eps/x/v/t/initialLink/layer and every weak atom/pair set remain literally the original physical values. A good piece proved with empty initial history cannot use a prior-component alternative; explicit Definition 9.4 case analysis proves it stays good under the same tally's actual generated order and cut-time port history. Thus that same tally's good count cannot decrease. A good 33A under original Reduction 1 is a physical Good33A and remains good with empty initial bookkeeping. These proofs allow an actual algorithm to choose its tally without circularly knowing final history or reading arbitrary input prior witnesses.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

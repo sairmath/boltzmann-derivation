@@ -1,0 +1,5 @@
+# Explanation batch 721: The complete some-lower equation on the original physical source
+
+Transport the original pre-deletion SplittingData through the actual O-deletion prefix and apply the proved weak/nonweak dichotomy on the same selected N. The output constructs a complete tally, excludes forty-four pieces, makes all thirty-three pieces good, and proves (12.11) at the original pre-deletion density. Original epsilon, edge and native-port phases, retained clocks and layers, and bottom initial links are proved exact. The tally generates its own actual cut order and port history. Neither the weak-case condition nor a native remaining alternative is assumed. The original physical Reduction 1 and the some-lower structural source remain standing assumptions. The pre-deletion M operation witness and absent-lower branch are not closed. Target and isolated audit both passed.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
