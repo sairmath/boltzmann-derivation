@@ -22,6 +22,12 @@ lines. External source scope and remaining proof obligations are recorded in
 
 | Module | SHA-256 |
 |---|---|
+| `Proposition72ActualMatchingOwnerRecovery.lean` | `971a42ed3d541c26c3d9a182a75a59c96ae096427eefa41b4f76ffc2de1f360b` |
+| `Proposition72TruncationOccurrenceRecovery.lean` | `1a965d649a720eb9e7cc9f2c62950a6cdf74e14b260d3845f511807a61236440` |
+| `Proposition72TruncationPrimitiveRecovery.lean` | `fbe5337004e9af77281cce7fcedb970556db49a4b916c2c853a155ddccffb1e0` |
+| `Proposition72TruncationLineIncidenceRecovery.lean` | `8462c1312e84cadc654887f0744cf4b9d74ca556f1cba583ed059387945f76b0` |
+| `Proposition72TruncationLifespanRecovery.lean` | `84990a4a6aaadcd5d94c7e8252240f010eb91b8552786ddc0d6eaf297e111948` |
+| `Proposition72TruncationBoundaryRecovery.lean` | `70e9cedcc4317cdcccf9a0e9fb7125412887b17acd65af523e40ae8bf1b968fc` |
 | `Proposition72TruncationCutCode.lean` | `f6e2ed731c92e5483765e981e44049a11d8ef4830264371439884edb2bdcc677` |
 | `Proposition72RealTruncationFiniteLayers.lean` | `8f2ab12764ccbbbf5f643d4a4de441c72df8ff3199ce2febbd6c4d4a817b514f` |
 | `Proposition72RealTruncationCompleteCode.lean` | `44e67e7b631b0ec0550ae3e09e4f23f30ed3f0fade2c614a8a6a1e74e6e9a84d` |
@@ -4317,3 +4323,60 @@ lines. External source scope and remaining proof obligations are recorded in
 - `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.atomProfile_terminal_eq_total_of_rho_zero` — [source](../Boltzmann/Estimates/Proposition72TruncationZeroProfile.lean#L69)
 - `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.atomProfile_eq_terminal_of_rho_zero` — [source](../Boltzmann/Estimates/Proposition72TruncationZeroProfile.lean#L84)
 - `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.zero_fullCodeChoices_card_le` — [source](../Boltzmann/Estimates/Proposition72TruncationZeroProfile.lean#L98)
+
+## Proposition72ActualMatchingOwnerRecovery.lean
+
+- `Boltzmann.HardSphere.proposition72ActualMatchingGraph_mem_iff_owner` — [source](../Boltzmann/HardSphere/Proposition72ActualMatchingOwnerRecovery.lean#L21)
+- `Boltzmann.HardSphere.proposition72ActualMatchingGraphs_eq_owner_iff` — [source](../Boltzmann/HardSphere/Proposition72ActualMatchingOwnerRecovery.lean#L68)
+
+## Proposition72TruncationOccurrenceRecovery.lean
+
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeFiber` — [source](../Boltzmann/Estimates/Proposition72TruncationOccurrenceRecovery.lean#L29)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeMatchingGraph` — [source](../Boltzmann/Estimates/Proposition72TruncationOccurrenceRecovery.lean#L33)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeOccurrenceDecode` — [source](../Boltzmann/Estimates/Proposition72TruncationOccurrenceRecovery.lean#L42)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeOccurrenceEquiv` — [source](../Boltzmann/Estimates/Proposition72TruncationOccurrenceRecovery.lean#L55)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeOccurrenceDecode_step_iff` — [source](../Boltzmann/Estimates/Proposition72TruncationOccurrenceRecovery.lean#L61)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeOccurrenceEquiv_step_iff` — [source](../Boltzmann/Estimates/Proposition72TruncationOccurrenceRecovery.lean#L103)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeOccurrenceEquiv_generated_iff` — [source](../Boltzmann/Estimates/Proposition72TruncationOccurrenceRecovery.lean#L130)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLineEquiv` — [source](../Boltzmann/Estimates/Proposition72TruncationOccurrenceRecovery.lean#L150)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLineEquiv_decode` — [source](../Boltzmann/Estimates/Proposition72TruncationOccurrenceRecovery.lean#L158)
+
+## Proposition72TruncationPrimitiveRecovery.lean
+
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codePieceIso` — [source](../Boltzmann/Estimates/Proposition72TruncationPrimitiveRecovery.lean#L32)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.cutAtomDecode` — [source](../Boltzmann/Estimates/Proposition72TruncationPrimitiveRecovery.lean#L40)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.cutPortDecode` — [source](../Boltzmann/Estimates/Proposition72TruncationPrimitiveRecovery.lean#L47)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeAtomEquiv` — [source](../Boltzmann/Estimates/Proposition72TruncationPrimitiveRecovery.lean#L54)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codePortEquiv` — [source](../Boltzmann/Estimates/Proposition72TruncationPrimitiveRecovery.lean#L61)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeAtomEquiv_decode` — [source](../Boltzmann/Estimates/Proposition72TruncationPrimitiveRecovery.lean#L68)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codePortEquiv_decode` — [source](../Boltzmann/Estimates/Proposition72TruncationPrimitiveRecovery.lean#L79)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeAtomEquiv_kind` — [source](../Boltzmann/Estimates/Proposition72TruncationPrimitiveRecovery.lean#L90)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeAtomEquiv_layer` — [source](../Boltzmann/Estimates/Proposition72TruncationPrimitiveRecovery.lean#L100)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codePortEquiv_side` — [source](../Boltzmann/Estimates/Proposition72TruncationPrimitiveRecovery.lean#L109)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codePortEquiv_atom` — [source](../Boltzmann/Estimates/Proposition72TruncationPrimitiveRecovery.lean#L119)
+
+## Proposition72TruncationLineIncidenceRecovery.lean
+
+- `Boltzmann.Molecule.MoleculeData.layerCutPortSigmaEquiv_owner` — [source](../Boltzmann/Estimates/Proposition72TruncationLineIncidenceRecovery.lean#L20)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLineEquiv_cut` — [source](../Boltzmann/Estimates/Proposition72TruncationLineIncidenceRecovery.lean#L56)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codePortEquiv_owner` — [source](../Boltzmann/Estimates/Proposition72TruncationLineIncidenceRecovery.lean#L74)
+
+## Proposition72TruncationLifespanRecovery.lean
+
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLayerLineEquiv` — [source](../Boltzmann/Estimates/Proposition72TruncationLifespanRecovery.lean#L34)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLayerLineEquiv_owner` — [source](../Boltzmann/Estimates/Proposition72TruncationLifespanRecovery.lean#L42)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLineEquiv_occurs_iff` — [source](../Boltzmann/Estimates/Proposition72TruncationLifespanRecovery.lean#L53)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLineEquiv_crosses_iff` — [source](../Boltzmann/Estimates/Proposition72TruncationLifespanRecovery.lean#L78)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLineEquiv_start` — [source](../Boltzmann/Estimates/Proposition72TruncationLifespanRecovery.lean#L110)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLineEquiv_finishIndex` — [source](../Boltzmann/Estimates/Proposition72TruncationLifespanRecovery.lean#L154)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLineEquiv_finish` — [source](../Boltzmann/Estimates/Proposition72TruncationLifespanRecovery.lean#L173)
+
+## Proposition72TruncationBoundaryRecovery.lean
+
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.firstLinkDecode` — [source](../Boltzmann/Estimates/Proposition72TruncationBoundaryRecovery.lean#L33)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.firstLinkDecode_pair` — [source](../Boltzmann/Estimates/Proposition72TruncationBoundaryRecovery.lean#L40)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLinkEquiv` — [source](../Boltzmann/Estimates/Proposition72TruncationBoundaryRecovery.lean#L58)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLinkEquiv_decode` — [source](../Boltzmann/Estimates/Proposition72TruncationBoundaryRecovery.lean#L64)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLinkEquiv_pair` — [source](../Boltzmann/Estimates/Proposition72TruncationBoundaryRecovery.lean#L77)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLineEquiv_root_iff` — [source](../Boltzmann/Estimates/Proposition72TruncationBoundaryRecovery.lean#L104)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeLineEquiv_rootLabel` — [source](../Boltzmann/Estimates/Proposition72TruncationBoundaryRecovery.lean#L116)
