@@ -942,7 +942,10 @@ import Boltzmann.Estimates.Prop1217ActualUpPhaseParents
 import Boltzmann.Estimates.Prop1217AttachedSourceComponentBudget
 import Boltzmann.Estimates.Prop1217NoneForestEntry
 import Boltzmann.Estimates.Prop1217NoneInnerPrefix
+import Boltzmann.Estimates.Prop1217NonePLAscent
 import Boltzmann.Estimates.Prop1217NoneSelectedLines
+import Boltzmann.Estimates.Prop1217NoneSmallCompleteNumeric
+import Boltzmann.Estimates.Prop1217NoneSmallMiddleNumeric
 import Boltzmann.Estimates.Prop1217NoneUpperSegmentSweep
 import Boltzmann.Estimates.Prop1217NoneUpperSweep
 import Boltzmann.Estimates.Prop1217OptionTwoActualEquation1211

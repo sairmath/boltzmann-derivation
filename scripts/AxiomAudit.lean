@@ -42140,3 +42140,7 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_contained_full_components_le_attached_base
 #print axioms Boltzmann.HardSphere.q1217_actual_none_full_component_budget
 #print axioms Boltzmann.HardSphere.q1217_actual_none_complete_linked_tally
+#print axioms Boltzmann.HardSphere.q1217_actual_trimmed_none_eq
+#print axioms Boltzmann.HardSphere.q1217_actual_none_PL_ascents
+#print axioms Boltzmann.HardSphere.q1217_actual_none_small_middle_bound
+#print axioms Boltzmann.HardSphere.q1217_actual_none_small_complete_numeric
