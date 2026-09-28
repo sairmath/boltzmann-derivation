@@ -2704,6 +2704,7 @@ import Boltzmann.HardSphere.Proposition516Equations567To569ClassAverageFactoriza
 import Boltzmann.HardSphere.Proposition72ActualAdjacentLayerMatching
 import Boltzmann.HardSphere.Proposition72ActualAtomDecorations
 import Boltzmann.HardSphere.Proposition72ActualCutEmptyCount
+import Boltzmann.HardSphere.Proposition72ActualCutEndDecoding
 import Boltzmann.HardSphere.Proposition72ActualCutLineDecoding
 import Boltzmann.HardSphere.Proposition72ActualDecoratedExtraBondCode
 import Boltzmann.HardSphere.Proposition72ActualDecoratedForest
@@ -7032,6 +7033,7 @@ import Boltzmann.Molecule.LineTraversalSplice
 import Boltzmann.Molecule.LineTraversalSpliceNodup
 import Boltzmann.Molecule.LineTraversalTransport
 import Boltzmann.Molecule.LocalAdmissibleCollisionContact
+import Boltzmann.Molecule.LocalPortIncidenceEnds
 import Boltzmann.Molecule.LocalPortIncidenceEquiv
 import Boltzmann.Molecule.MarkedOpposedThirtyThreeADispatch
 import Boltzmann.Molecule.MaskedOverlapResidualEvents

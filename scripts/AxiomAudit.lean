@@ -41723,3 +41723,10 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1215_option2_actual_fixed_forest_down
 #print axioms Boltzmann.HardSphere.q1215_option2_original_V_fixed_singleton_down
 #print axioms Boltzmann.HardSphere.q1215_option2_actual_singleton_component_family
+#print axioms Boltzmann.Molecule.LocalPortIncidenceEquiv.isEndOnSide_iff
+#print axioms Boltzmann.Molecule.LocalPortIncidenceEquiv.bottomEndOf_map
+#print axioms Boltzmann.Molecule.LocalPortIncidenceEquiv.topEndOf_map
+#print axioms Boltzmann.HardSphere.proposition72ActualCutLocalPortIncidenceEquiv_kind
+#print axioms Boltzmann.HardSphere.proposition72ActualCutLocalPortIncidenceEquiv_form
+#print axioms Boltzmann.HardSphere.proposition72ActualCutLineEquiv_bottomEnd
+#print axioms Boltzmann.HardSphere.proposition72ActualCutLineEquiv_topEnd
