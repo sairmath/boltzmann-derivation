@@ -1,0 +1,9 @@
+# Explanation batch 767: Construct the effective family from the original physical majorant
+
+Starting from original ExactIsF, its original initial-link forest, normalized labels, boundary choices, physical configuration and existing InitialLinkSupportSmall, construct the Proposition 10.1 effective family as an OUTPUT. Preserve its component partition and original factor majorant, and attach batch 766's degree<=2 on every original bottom end, non-diagonal pairs and distinct partners. The effective family uses its OWN pair identities; no old/new raw-Link equivalence and no change to M, physical D, Y or the original algorithm is asserted.
+
+The target passed in 17.421 seconds and the isolated public-theorem audit in 16.294 seconds. No full build was run. Existing Section10 infrastructure was compiled only into this worktree's local build/overlay, without editing its sources.
+
+Pause checkpoint requested by the user on 2026-09-27: finish this batch, then stop before starting batch 768. Next independent proof: show an initially intact nonempty original bottom segment in a full source survives the same real degree-two run with a global no-C-top-fixed guard. Use q1217_bottom_end_segment_port, serialPartner_fixed_of_degreeIn_two for O atoms, the bottom fixed-port count for C atoms, and opt1NoCTopFixedEndIn_erase along the actual trace. Batch 768 has not been written or compiled. Selected-line coverage, bounded fibers and the final good-piece count remain open. The original boundary-zero candidate-existence issue still requires the pending author clarification; do not change the original threshold or exponent.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
