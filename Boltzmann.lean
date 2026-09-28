@@ -769,6 +769,7 @@ import Boltzmann.Estimates.Prop1213ActualComponentSource
 import Boltzmann.Estimates.Prop1213ActualCrossingSelector
 import Boltzmann.Estimates.Prop1213ActualEta
 import Boltzmann.Estimates.Prop1213ActualHalfOpenNumeric
+import Boltzmann.Estimates.Prop1213ActualHalfSelectorDensity
 import Boltzmann.Estimates.Prop1213ActualHalfTerminalAvoidance
 import Boltzmann.Estimates.Prop1213ActualIntervalRegion
 import Boltzmann.Estimates.Prop1213ActualIntrinsicThinCount
@@ -808,7 +809,10 @@ import Boltzmann.Estimates.Prop1213OriginalBoundaryPrefix
 import Boltzmann.Estimates.Prop1213OriginalBoundarySource
 import Boltzmann.Estimates.Prop1213OriginalBoundaryThinCounts
 import Boltzmann.Estimates.Prop1213OriginalHalfBoundaryChoice
+import Boltzmann.Estimates.Prop1213OriginalHalfDensity
+import Boltzmann.Estimates.Prop1213OriginalHalfLower
 import Boltzmann.Estimates.Prop1213OriginalHalfThreshold
+import Boltzmann.Estimates.Prop1213OriginalHalfUpper
 import Boltzmann.Estimates.Prop1213OriginalPhysicalCrossing
 import Boltzmann.Estimates.Prop1213OriginalRhoReduction
 import Boltzmann.Estimates.Prop1213PhysicalCompleteCount
@@ -971,6 +975,7 @@ import Boltzmann.Estimates.Prop1217OptionTwoActualWeakAtomGain
 import Boltzmann.Estimates.Prop1217OptionTwoActualWeakCountGain
 import Boltzmann.Estimates.Prop1217OptionTwoOriginalPowerConstants
 import Boltzmann.Estimates.Prop1217OriginalFirstLayerGeometry
+import Boltzmann.Estimates.Prop1217OriginalHalfNoneLines
 import Boltzmann.Estimates.Prop1217OriginalWeakAtomCount
 import Boltzmann.Estimates.Prop1217OriginalWeakAtomGood
 import Boltzmann.Estimates.Prop1217OriginalWeakPairCharge
