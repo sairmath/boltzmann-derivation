@@ -24,22 +24,22 @@ lines. External source scope and remaining proof obligations are recorded in
 |---|---|
 | `Proposition72TruncationZeroClassEncoding.lean` | `2de3d2c506a0e3d8e35fb68eaa8bb2753c5039f3d7ffc203c364597575a35b7f` |
 | `Proposition72RealTruncationCounting.lean` | `77438fa9a8516f02dcb5d6ec955cda7a8ed448deffddab39559e2b05c9919ac6` |
-| `Proposition72TruncationEmptyEdgeRecovery.lean` | `5f1a26ead409462571e031c546a1ac5450f3ae624929376f2388d46f60a12c2c` |
+| `Proposition72TruncationEmptyEdgeRecovery.lean` | `ce40315d2453ac42910e5eb09325a0f6228cece00ffccf6ada783ce42d39bb9d` |
 | `Proposition72ActualLayerGapPorts.lean` | `3e19c2cf62244f91e8ce27f4ab037d6e3922ed3767468bc4028ee190c102c9c5` |
-| `Proposition72TruncationCrossLayerEdgeRecovery.lean` | `5009743dbb04765f4d5622dd85f4b27539a6e2b15f818a03960f16e6e84fa3e9` |
-| `Proposition72TruncationPortEdgeKernel.lean` | `4d5f57de6700407eb38f3e430d162a1af35a63e8348bc9cd1187541176c31152` |
-| `Proposition72TruncationEdgeRecovery.lean` | `883322a8db55519d3119320a0af175d71c0c6817066ec75ab80f985def36a457` |
-| `Proposition72TruncationEdgeForms.lean` | `09795c39d6d07dead458b6079b685847cba8b1ea3b6fb2353c3794ea3f9c06c2` |
-| `Proposition72TruncationMoleculeRecovery.lean` | `dff712739e3a727aff682137e49b232d590b5cc71143ff4b792486f37b1cc0f8` |
-| `Proposition72TruncationCodeRealization.lean` | `310c3cb77d4faa8ea25141b53aba3da355eacd9ab3c18ba5b759498d1e7220f5` |
-| `Proposition72TruncationProfiledRecovery.lean` | `25e44b74e7d6279a8bdff712d73a0bc678a6734e4904d9271c544c9eca5594ca` |
+| `Proposition72TruncationCrossLayerEdgeRecovery.lean` | `890deb18e88dbf9fb78cc7462ecd2e7ffaae21dae2682fd6f687174fb9ca96c1` |
+| `Proposition72TruncationPortEdgeKernel.lean` | `826985b2372fe9fbef6504e0c175a30fbdd87146ecdc04e3661c796cc78fc1bc` |
+| `Proposition72TruncationEdgeRecovery.lean` | `327395cd14f6e5320dca4a7190c4babcaa7767ddb8335062f0034972f7fd1faa` |
+| `Proposition72TruncationEdgeForms.lean` | `e5c46f711cb35a083b52c75881ccddd2a514889c8e96204e2ec37ca4e39bfc91` |
+| `Proposition72TruncationMoleculeRecovery.lean` | `d036fe4966fef70e4e5cbb0087b140fd071be5d59a8bb64a5d79511bc8582814` |
+| `Proposition72TruncationCodeRealization.lean` | `50854615f11b9aef1c5d6b0d9159e08e1dd4e1ff78a5e8182b72b6a9ec0d198f` |
+| `Proposition72TruncationProfiledRecovery.lean` | `6113458930d1b916d89b66f3bb889fdad886cd92deba0b0955114f1782fd6c19` |
 | `Proposition72TruncationClassEncoding.lean` | `0c7fba875112bd39e538330ee4f06c8a65b7052cffa94e565d576b85abfeb111` |
 | `Proposition72ActualMatchingOwnerRecovery.lean` | `971a42ed3d541c26c3d9a182a75a59c96ae096427eefa41b4f76ffc2de1f360b` |
-| `Proposition72TruncationOccurrenceRecovery.lean` | `1a965d649a720eb9e7cc9f2c62950a6cdf74e14b260d3845f511807a61236440` |
-| `Proposition72TruncationPrimitiveRecovery.lean` | `fbe5337004e9af77281cce7fcedb970556db49a4b916c2c853a155ddccffb1e0` |
-| `Proposition72TruncationLineIncidenceRecovery.lean` | `8462c1312e84cadc654887f0744cf4b9d74ca556f1cba583ed059387945f76b0` |
-| `Proposition72TruncationLifespanRecovery.lean` | `84990a4a6aaadcd5d94c7e8252240f010eb91b8552786ddc0d6eaf297e111948` |
-| `Proposition72TruncationBoundaryRecovery.lean` | `70e9cedcc4317cdcccf9a0e9fb7125412887b17acd65af523e40ae8bf1b968fc` |
+| `Proposition72TruncationOccurrenceRecovery.lean` | `ab1760b0c540687d4ac60add1600d8f5e2ce3bb004413fb8e4c07e4b7e78ce51` |
+| `Proposition72TruncationPrimitiveRecovery.lean` | `6fc3da1dca460ff78d55fad362b40dfeb6ba8de4a2282a73b63990e70c9da919` |
+| `Proposition72TruncationLineIncidenceRecovery.lean` | `e7e39483e18907268ca0d66b4347aed5fa5a762c350a69c84ddf35f4d1884fe6` |
+| `Proposition72TruncationLifespanRecovery.lean` | `9948d4e104c1a040575bde7fbb75c6dbd35d1abfcbb28214eb2711dba2ed4420` |
+| `Proposition72TruncationBoundaryRecovery.lean` | `2a9a8c21b654fbea75161799652eef35ef4d054045199e7c210a6472244416bf` |
 | `Proposition72TruncationCutCode.lean` | `f6e2ed731c92e5483765e981e44049a11d8ef4830264371439884edb2bdcc677` |
 | `Proposition72RealTruncationFiniteLayers.lean` | `8f2ab12764ccbbbf5f643d4a4de441c72df8ff3199ce2febbd6c4d4a817b514f` |
 | `Proposition72RealTruncationCompleteCode.lean` | `44e67e7b631b0ec0550ae3e09e4f23f30ed3f0fade2c614a8a6a1e74e6e9a84d` |
@@ -4890,3 +4890,25 @@ Source SHA-256: `b9689237df188e36ff63f9c69045586cefcfc19bba7032aca2e11aa7f9f1b79
 - `Boltzmann.Molecule.MoleculeData.WellFormed.section5FullRegularAssociatedLIntegral_equation78Plus_alexanderReplaySupport` — [source](../Boltzmann/HardSphere/Section5Equation78PlusReplayIntegral.lean#L28)
 - `Boltzmann.Molecule.MoleculeData.WellFormed.section5FullRegularAssociatedLIntegral_equation78Plus_rawFiber` — [source](../Boltzmann/HardSphere/Section5Equation78PlusReplayIntegral.lean#L90)
 - `Boltzmann.Molecule.MoleculeData.WellFormed.section5FullRegularAssociatedLIntegral_equation78Plus_rawFiber_absoluteInput` — [source](../Boltzmann/HardSphere/Section5Equation78PlusReplayIntegral.lean#L145)
+
+## Proposition72LayeredCodeCompatibility.lean
+
+Source SHA-256: `e78bd87be2620b6ba9c93240474b6408914ec68d1c08172316740c3cab9a4819`.
+
+- `Boltzmann.Molecule.Section10.realScaleTruncationLayeredCodeCoe` — [source](../Boltzmann/Estimates/Proposition72LayeredCodeCompatibility.lean#L17)
+- `Boltzmann.Molecule.Section10.realScaleErrorLayeredCodeCoe` — [source](../Boltzmann/Estimates/Proposition72LayeredCodeCompatibility.lean#L25)
+
+## Section5ActualLayerReplayAE.lean
+
+Source SHA-256: `f77091953506f2aadf1797e23b04fb214063a35e4f78fa16cfb428f5e08acf7c`.
+
+- `Boltzmann.Molecule.ae_actualCertifiedReduction_all_nativeLayer_selectedReplay` — [source](../Boltzmann/Molecule/Section5ActualLayerReplayAE.lean#L107)
+- `Boltzmann.Molecule.ae_actualReduction_physicalQuery_restrict` — [source](../Boltzmann/Molecule/Section5ActualLayerReplayAE.lean#L152)
+
+## Section5ActualBoundaryGeometry.lean
+
+Source SHA-256: `f3539264496f5cde15d0a20043dd003f54b3c74534cd6a994ab454e2d5b68610`.
+
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ActualBoundaryGeometry.ae_actualReduction_sourcePiece_boundary_properties` — [source](../Boltzmann/HardSphere/Section5ActualBoundaryGeometry.lean#L34)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ActualBoundaryGeometry.ae_actualReduction_sourcePiece_deleted_boundary_properties` — [source](../Boltzmann/HardSphere/Section5ActualBoundaryGeometry.lean#L78)
+- `Boltzmann.HardSphere.Section15StructuralEngine.Section5ActualBoundaryGeometry.ae_actualReduction_sourcePiece_geometric_gate_normalForm` — [source](../Boltzmann/HardSphere/Section5ActualBoundaryGeometry.lean#L108)

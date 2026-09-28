@@ -19,17 +19,17 @@ noncomputable section
 namespace RealScaleTruncationFClauses
 variable {scales : RealScaleSequence} {Gamma : ℕ}
 variable {ell : PositiveCumulantLayerIndex scales.layers} {M N : LabeledMolecule}
-variable (source : RealScaleTruncationFClauses scales Gamma ell M)
+variable (source : Proposition72LayeredCodeGeometry ell M)
 variable (codes : PositiveCumulantLayerIndex ell.1 → Proposition72RealizedIncidenceCode)
 variable (same : ∀ k, proposition72ActualCutIncidenceCode M (source.physicalLayer k) = (codes k).1)
-variable (target : RealScaleTruncationFClauses scales Gamma ell N)
+variable (target : Proposition72LayeredCodeGeometry ell N)
 variable (sameTarget : ∀ k, proposition72ActualCutIncidenceCode N (target.physicalLayer k) = (codes k).1)
-variable (sameLinks : ∀ k, (source.codeFiber codes same k).links = (target.codeFiber codes sameTarget k).links)
-variable (sameRoots : ∀ k, (source.codeFiber codes same k).roots = (target.codeFiber codes sameTarget k).roots)
+variable (sameLinks : ∀ k, ((codeFiber source) codes same k).links = ((codeFiber target) codes sameTarget k).links)
+variable (sameRoots : ∀ k, ((codeFiber source) codes same k).roots = ((codeFiber target) codes sameTarget k).roots)
 variable (graphs : ∀ (previous current : PositiveCumulantLayerIndex ell.1)
   (adjacent : previous.1 + 1 = current.1),
-  source.codeMatchingGraph codes same previous current adjacent =
-    target.codeMatchingGraph codes sameTarget previous current adjacent)
+  (codeMatchingGraph source) codes same previous current adjacent =
+    (codeMatchingGraph target) codes sameTarget previous current adjacent)
 
 include graphs in
 /-- Actual lower-top and upper-bottom ports of one original cross-layer
@@ -39,20 +39,20 @@ theorem codePortEquiv_crossLayerBond
     (lower upper : PositiveCumulantLayerIndex ell.1) (ordered : lower.1 < upper.1)
     (lowerPort : (M.layerCut (source.physicalLayer lower)).data.incidence.Port)
     (upperPort : (M.layerCut (source.physicalLayer upper)).data.incidence.Port)
-    (sameEdge : M.data.incidence.portEdge (source.cutPortDecode ⟨lower, lowerPort⟩) =
-      M.data.incidence.portEdge (source.cutPortDecode ⟨upper, upperPort⟩))
+    (sameEdge : M.data.incidence.portEdge ((cutPortDecode source) ⟨lower, lowerPort⟩) =
+      M.data.incidence.portEdge ((cutPortDecode source) ⟨upper, upperPort⟩))
     (bond : M.data.incidence.edgeForm
-      (M.data.incidence.portEdge (source.cutPortDecode ⟨lower, lowerPort⟩)) = .bond)
-    (lowerSide : M.data.incidence.portSide (source.cutPortDecode ⟨lower, lowerPort⟩) = .top)
-    (upperSide : M.data.incidence.portSide (source.cutPortDecode ⟨upper, upperPort⟩) = .bottom) :
-    N.data.incidence.portEdge (source.codePortEquiv codes same target sameTarget sameLinks sameRoots
-      (source.cutPortDecode ⟨lower, lowerPort⟩)) =
-    N.data.incidence.portEdge (source.codePortEquiv codes same target sameTarget sameLinks sameRoots
-      (source.cutPortDecode ⟨upper, upperPort⟩)) := by
+      (M.data.incidence.portEdge ((cutPortDecode source) ⟨lower, lowerPort⟩)) = .bond)
+    (lowerSide : M.data.incidence.portSide ((cutPortDecode source) ⟨lower, lowerPort⟩) = .top)
+    (upperSide : M.data.incidence.portSide ((cutPortDecode source) ⟨upper, upperPort⟩) = .bottom) :
+    N.data.incidence.portEdge ((codePortEquiv source) codes same target sameTarget sameLinks sameRoots
+      ((cutPortDecode source) ⟨lower, lowerPort⟩)) =
+    N.data.incidence.portEdge ((codePortEquiv source) codes same target sameTarget sameLinks sameRoots
+      ((cutPortDecode source) ⟨upper, upperPort⟩)) := by
   let lowerOriginal := (M.data.layerCutPortEquivIdentity (source.physicalLayer lower)).symm lowerPort
   let upperOriginal := (M.data.layerCutPortEquivIdentity (source.physicalLayer upper)).symm upperPort
-  let lowerPiece := (source.codePieceIso codes same target sameTarget sameLinks sameRoots lower).incidenceIso
-  let upperPiece := (source.codePieceIso codes same target sameTarget sameLinks sameRoots upper).incidenceIso
+  let lowerPiece := ((codePieceIso source) codes same target sameTarget sameLinks sameRoots lower).incidenceIso
+  let upperPiece := ((codePieceIso source) codes same target sameTarget sameLinks sameRoots upper).incidenceIso
   have upperOmitted : M.data.layers.atomLayer (M.data.incidence.portAtom upperOriginal.1) ≠
       source.physicalLayer lower := by
     intro equal
@@ -71,14 +71,14 @@ theorem codePortEquiv_crossLayerBond
     (source.physicalLayer upper) upperPort lowerOriginal.1 sameEdge.symm
     (by
       change M.data.incidence.edgeForm
-        (M.data.incidence.portEdge (source.cutPortDecode ⟨upper, upperPort⟩)) = .bond
+        (M.data.incidence.portEdge ((cutPortDecode source) ⟨upper, upperPort⟩)) = .bond
       rw [← sameEdge]
       exact bond) lowerOmitted
   change (M.layerCut (source.physicalLayer lower)).data.incidence.IsEndOnSide
-    (M.data.incidence.portSide (source.cutPortDecode ⟨lower, lowerPort⟩))
+    (M.data.incidence.portSide ((cutPortDecode source) ⟨lower, lowerPort⟩))
     ((M.layerCut (source.physicalLayer lower)).data.incidence.portEdge lowerPort) at lowerEnd
   change (M.layerCut (source.physicalLayer upper)).data.incidence.IsEndOnSide
-    (M.data.incidence.portSide (source.cutPortDecode ⟨upper, upperPort⟩))
+    (M.data.incidence.portSide ((cutPortDecode source) ⟨upper, upperPort⟩))
     ((M.layerCut (source.physicalLayer upper)).data.incidence.portEdge upperPort) at upperEnd
   rw [lowerSide] at lowerEnd
   rw [upperSide] at upperEnd
@@ -98,36 +98,36 @@ theorem codePortEquiv_crossLayerBond
       (M.data.incidence.edgeAtAtomOnSide_iff _ _ _).mpr ⟨lowerOriginal.1, rfl, lowerSide, rfl⟩⟩
   have noIntermediate (atom : N.data.incidence.Atom)
       (onLine : N.data.incidence.AtomOnLine atom
-        (source.codeLineEquiv codes same target sameTarget graphs owner)) :
+        ((codeLineEquiv source) codes same target sameTarget graphs owner)) :
       ¬ ((target.physicalLayer lower).1 < (N.data.layers.atomLayer atom).1 ∧
         (N.data.layers.atomLayer atom).1 < (target.physicalLayer upper).1) := by
     obtain ⟨original, rfl⟩ :=
-      (source.codeAtomEquiv codes same target sameTarget sameLinks sameRoots).surjective atom
-    have oldOn := (source.codeAtomEquiv_onLine_iff codes same target sameTarget
+      ((codeAtomEquiv source) codes same target sameTarget sameLinks sameRoots).surjective atom
+    have oldOn := ((codeAtomEquiv_onLine_iff source) codes same target sameTarget
       sameLinks sameRoots graphs original owner).mp onLine
     have outside := M.data.originalBond_noIntermediateAtomLayer M.wellFormed via original oldOn
     rw [lowerOriginal.2, upperOriginal.2] at outside
-    rw [source.codeAtomEquiv_layer]
+    rw [(codeAtomEquiv_layer source)]
     exact outside
   have lowerOwner : N.data.incidence.lineOfEdge (N.data.incidence.portEdge
-      (target.cutPortDecode ⟨lower, lowerPiece.portEquiv lowerPort⟩)) =
-      source.codeLineEquiv codes same target sameTarget graphs owner := by
-    have result := source.codePortEquiv_owner codes same target sameTarget sameLinks sameRoots graphs
-      (source.cutPortDecode ⟨lower, lowerPort⟩)
-    rw [source.codePortEquiv_decode] at result
+      ((cutPortDecode target) ⟨lower, lowerPiece.portEquiv lowerPort⟩)) =
+      (codeLineEquiv source) codes same target sameTarget graphs owner := by
+    have result := (codePortEquiv_owner source) codes same target sameTarget sameLinks sameRoots graphs
+      ((cutPortDecode source) ⟨lower, lowerPort⟩)
+    rw [(codePortEquiv_decode source)] at result
     exact result.symm
   have upperOwner : N.data.incidence.lineOfEdge (N.data.incidence.portEdge
-      (target.cutPortDecode ⟨upper, upperPiece.portEquiv upperPort⟩)) =
-      source.codeLineEquiv codes same target sameTarget graphs owner := by
-    have result := source.codePortEquiv_owner codes same target sameTarget sameLinks sameRoots graphs
-      (source.cutPortDecode ⟨upper, upperPort⟩)
-    rw [source.codePortEquiv_decode, ← sameEdge] at result
+      ((cutPortDecode target) ⟨upper, upperPiece.portEquiv upperPort⟩)) =
+      (codeLineEquiv source) codes same target sameTarget graphs owner := by
+    have result := (codePortEquiv_owner source) codes same target sameTarget sameLinks sameRoots graphs
+      ((cutPortDecode source) ⟨upper, upperPort⟩)
+    rw [(codePortEquiv_decode source), ← sameEdge] at result
     exact result.symm
   obtain ⟨_, _, lowerEqual, upperEqual⟩ := N.data.layerCutGapPorts_sharedOriginalBond N.wellFormed
     (target.physicalLayer lower) (target.physicalLayer upper) ordered
     (lowerPiece.portEquiv lowerPort) (upperPiece.portEquiv upperPort) targetLowerEnd targetUpperEnd
-    (source.codeLineEquiv codes same target sameTarget graphs owner) lowerOwner upperOwner noIntermediate
-  rw [source.codePortEquiv_decode, source.codePortEquiv_decode]
+    ((codeLineEquiv source) codes same target sameTarget graphs owner) lowerOwner upperOwner noIntermediate
+  rw [(codePortEquiv_decode source), (codePortEquiv_decode source)]
   exact lowerEqual.trans upperEqual.symm
 
 end RealScaleTruncationFClauses

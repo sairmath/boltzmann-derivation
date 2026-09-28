@@ -25,7 +25,7 @@ abbrev TruncationProfiledCodeRealization
       (proposition72InterfaceLower ell) (proposition72InterfaceUpper ell)
       (proposition72FirstLayer ell) (proposition72LastLayer ell) H)
     {M : LabeledMolecule} (source : RealScaleTruncationFClauses scales Gamma ell M) : Prop :=
-  TruncationFullCodeRealization code.2 source
+  TruncationFullCodeRealization code.2 source.codeGeometry
 
 namespace RealScaleTruncationFClauses
 variable {scales : RealScaleSequence} {Gamma : ℕ}

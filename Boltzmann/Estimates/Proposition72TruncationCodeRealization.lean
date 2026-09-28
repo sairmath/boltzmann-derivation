@@ -19,31 +19,31 @@ noncomputable section
 
 /-- Exact coordinate readbacks for the existing full finite carrier. -/
 structure TruncationFullCodeRealization
-    {scales : RealScaleSequence} {Gamma : ℕ}
+    {scales : RealScaleSequence}
     {ell : PositiveCumulantLayerIndex scales.layers}
     {m R s : PositiveCumulantLayerIndex ell.1 → ℕ} {P s0 : ℕ} {H : Finset ℕ}
     (code : Proposition72FullCodeChoices (PositiveCumulantLayerIndex ell.1)
       (Proposition72CodeInterface ell) m R s P
       (proposition72InterfaceLower ell) (proposition72InterfaceUpper ell)
       (proposition72FirstLayer ell) (proposition72LastLayer ell) s0 H)
-    {M : LabeledMolecule} (source : RealScaleTruncationFClauses scales Gamma ell M) : Prop where
+    {M : LabeledMolecule} (source : Proposition72LayeredCodeGeometry ell M) : Prop where
   rootSet : M.labels.rootLabelSet M.data.layers = H
   incidence : ∀ k, proposition72ActualCutIncidenceCode M (source.physicalLayer k) =
     (code.1 k).realized.1
-  roots : ∀ k, (source.codeFiber (fun j => (code.1 j).realized) incidence k).roots = (code.2.1 k).1
+  roots : ∀ k, ((RealScaleTruncationFClauses.codeFiber source) (fun j => (code.1 j).realized) incidence k).roots = (code.2.1 k).1
   initialLinks :
-    (source.codeFiber (fun j => (code.1 j).realized) incidence (proposition72FirstLayer ell)).links =
+    ((RealScaleTruncationFClauses.codeFiber source) (fun j => (code.1 j).realized) incidence (proposition72FirstLayer ell)).links =
       code.2.2.2.1.1
   matchingGraphs : ∀ boundary : Proposition72CodeInterface ell,
-    source.codeMatchingGraph (fun j => (code.1 j).realized) incidence
+    (RealScaleTruncationFClauses.codeMatchingGraph source) (fun j => (code.1 j).realized) incidence
       (proposition72InterfaceLower ell boundary) (proposition72InterfaceUpper ell boundary)
       (proposition72Interface_adjacent ell boundary) = (code.2.2.1 boundary).1
   terminalLabels :
-    (source.codeFiber (fun j => (code.1 j).realized) incidence (proposition72LastLayer ell)).rootLabelGraph =
+    ((RealScaleTruncationFClauses.codeFiber source) (fun j => (code.1 j).realized) incidence (proposition72LastLayer ell)).rootLabelGraph =
       code.2.2.2.2.1
 
 namespace TruncationFullCodeRealization
-variable {scales : RealScaleSequence} {Gamma : ℕ}
+variable {scales : RealScaleSequence}
 variable {ell : PositiveCumulantLayerIndex scales.layers}
 variable {m R s : PositiveCumulantLayerIndex ell.1 → ℕ} {P s0 : ℕ} {H : Finset ℕ}
 variable {code : Proposition72FullCodeChoices (PositiveCumulantLayerIndex ell.1)
@@ -51,14 +51,14 @@ variable {code : Proposition72FullCodeChoices (PositiveCumulantLayerIndex ell.1)
   (proposition72InterfaceLower ell) (proposition72InterfaceUpper ell)
   (proposition72FirstLayer ell) (proposition72LastLayer ell) s0 H}
 variable {M N : LabeledMolecule}
-variable {source : RealScaleTruncationFClauses scales Gamma ell M}
-variable {target : RealScaleTruncationFClauses scales Gamma ell N}
+variable {source : Proposition72LayeredCodeGeometry ell M}
+variable {target : Proposition72LayeredCodeGeometry ell N}
 
 /-- Noninitial link coordinates are genuinely empty on the actual original
 cut, in the same canonical code carrier used by the reader. -/
 theorem noninitialLinks_empty (realization : TruncationFullCodeRealization code source)
     (k : PositiveCumulantLayerIndex ell.1) (notFirst : k ≠ proposition72FirstLayer ell) :
-    (source.codeFiber (fun j => (code.1 j).realized) realization.incidence k).links = ∅ := by
+    ((RealScaleTruncationFClauses.codeFiber source) (fun j => (code.1 j).realized) realization.incidence k).links = ∅ := by
   apply Finset.card_eq_zero.mp
   rw [Proposition72PresentationOfCode.links_card]
   change M.data.layerCutInitialLinkCount (source.physicalLayer k) = 0
@@ -68,8 +68,8 @@ theorem noninitialLinks_empty (realization : TruncationFullCodeRealization code 
 
 private theorem links_eq (left : TruncationFullCodeRealization code source)
     (right : TruncationFullCodeRealization code target) (k : PositiveCumulantLayerIndex ell.1) :
-    (source.codeFiber (fun j => (code.1 j).realized) left.incidence k).links =
-      (target.codeFiber (fun j => (code.1 j).realized) right.incidence k).links := by
+    ((RealScaleTruncationFClauses.codeFiber source) (fun j => (code.1 j).realized) left.incidence k).links =
+      ((RealScaleTruncationFClauses.codeFiber target) (fun j => (code.1 j).realized) right.incidence k).links := by
   by_cases first : k = proposition72FirstLayer ell
   · subst k
     exact left.initialLinks.trans right.initialLinks.symm
@@ -78,15 +78,15 @@ private theorem links_eq (left : TruncationFullCodeRealization code source)
 private theorem graphs_eq (left : TruncationFullCodeRealization code source)
     (right : TruncationFullCodeRealization code target)
     (previous current : PositiveCumulantLayerIndex ell.1) (adjacent : previous.1 + 1 = current.1) :
-    source.codeMatchingGraph (fun j => (code.1 j).realized) left.incidence previous current adjacent =
-      target.codeMatchingGraph (fun j => (code.1 j).realized) right.incidence previous current adjacent := by
+    (RealScaleTruncationFClauses.codeMatchingGraph source) (fun j => (code.1 j).realized) left.incidence previous current adjacent =
+      (RealScaleTruncationFClauses.codeMatchingGraph target) (fun j => (code.1 j).realized) right.incidence previous current adjacent := by
   obtain ⟨boundary, rfl, rfl⟩ := proposition72Interface_covers ell previous current adjacent
   exact (left.matchingGraphs boundary).trans (right.matchingGraphs boundary).symm
 
 /-- Equal actual full readbacks recover the original labeled molecule. -/
 def originalLabeledIso (left : TruncationFullCodeRealization code source)
     (right : TruncationFullCodeRealization code target) : LabeledMoleculeIso M N :=
-  source.codeLabeledIso (fun k => (code.1 k).realized) left.incidence target right.incidence
+  (RealScaleTruncationFClauses.codeLabeledIso source) (fun k => (code.1 k).realized) left.incidence target right.incidence
     (links_eq left right) (fun k => (left.roots k).trans (right.roots k).symm)
     (graphs_eq left right) (left.terminalLabels.trans right.terminalLabels.symm)
 
@@ -106,22 +106,22 @@ private theorem actualIncidence (k : PositiveCumulantLayerIndex ell.1) :
   (source.finiteLayerFamily_readback dimension small k).symm
 
 private theorem actualRoots (k : PositiveCumulantLayerIndex ell.1) :
-    (source.codeFiber (fun j => ((source.fullCode dimension small rootSet).1 j).realized)
+    ((codeFiber source.codeGeometry) (fun j => ((source.fullCode dimension small rootSet).1 j).realized)
       (actualIncidence source dimension small rootSet) k).roots =
       ((source.fullCode dimension small rootSet).2.1 k).1 := rfl
 
 private theorem actualInitialLinks :
-    (source.codeFiber (fun j => ((source.fullCode dimension small rootSet).1 j).realized)
+    ((codeFiber source.codeGeometry) (fun j => ((source.fullCode dimension small rootSet).1 j).realized)
       (actualIncidence source dimension small rootSet) (proposition72FirstLayer ell)).links =
       (source.fullCode dimension small rootSet).2.2.2.1.1 := rfl
 
 private theorem actualLines (k : PositiveCumulantLayerIndex ell.1) :
-    (source.codeFiber (fun j => ((source.fullCode dimension small rootSet).1 j).realized)
+    ((codeFiber source.codeGeometry) (fun j => ((source.fullCode dimension small rootSet).1 j).realized)
       (actualIncidence source dimension small rootSet) k).lines =
       (source.finitePresentation dimension small k).lines := rfl
 
 private theorem actualMatching (boundary : Proposition72CodeInterface ell) :
-    source.codeMatchingGraph (fun j => ((source.fullCode dimension small rootSet).1 j).realized)
+    (codeMatchingGraph source.codeGeometry) (fun j => ((source.fullCode dimension small rootSet).1 j).realized)
       (actualIncidence source dimension small rootSet)
       (proposition72InterfaceLower ell boundary) (proposition72InterfaceUpper ell boundary)
       (proposition72Interface_adjacent ell boundary) =
@@ -131,7 +131,7 @@ private theorem actualMatching (boundary : Proposition72CodeInterface ell) :
   rfl
 
 private theorem actualTerminalLabels :
-    (source.codeFiber (fun j => ((source.fullCode dimension small rootSet).1 j).realized)
+    ((codeFiber source.codeGeometry) (fun j => ((source.fullCode dimension small rootSet).1 j).realized)
       (actualIncidence source dimension small rootSet) (proposition72LastLayer ell)).rootLabelGraph =
       (source.fullCode dimension small rootSet).2.2.2.2.1 := rfl
 
@@ -141,7 +141,7 @@ theorem fullCode_realization :
     TruncationFullCodeRealization
       (m := source.atomProfile) (R := source.extraProfile) (s := source.rootProfile)
       (P := scales.proposition72LineCap) (s0 := M.initialLinkParticleNumber) (H := H)
-      (source.fullCode dimension small rootSet) source where
+      (source.fullCode dimension small rootSet) source.codeGeometry where
   rootSet := rootSet
   incidence := actualIncidence source dimension small rootSet
   roots := actualRoots source dimension small rootSet

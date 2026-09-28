@@ -145,5 +145,23 @@ theorem ae_actualCertifiedReduction_all_nativeLayer_selectedReplay
     source r domain onlyC layer labels
   exact good layer source.trajectory r source.initial _ _
 
+/-- Transfer an ordinary conull property to a prescribed particle subset
+at a fixed bounded physical query of EVERY actual reduction. The original
+collision-word branches and particle projection supply the pullback; no
+selected-flow equality, boundary genericity or support identity is assumed. -/
+theorem ae_actualReduction_physicalQuery_restrict
+    {d K : ℕ} (data : MoleculeData) (hd : 0 < d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (tau query : ℝ≥0) (bounded : query ≤ associatedTransportTime data tau)
+    (embedding : Fin K ↪ Fin data.incidence.lineCount)
+    (property : Configuration d K → Prop)
+    (almost : ∀ᵐ phases ∂volume, property phases) :
+    ∀ᵐ initial : Configuration d data.incidence.lineCount ∂volume,
+      ∀ (gamma : RawTrajectory d data.incidence.lineCount)
+        (_r : AssociatedTopologicalReduction data epsilon gamma tau),
+        gamma 0 = initial → property (fun particle => gamma query (embedding particle)) :=
+  ae_actual_physical_query data hd positive tau query bounded
+    (fun phases => property (fun particle => phases (embedding particle)))
+    ((configuration_restrict_quasiMeasurePreserving embedding).ae almost)
+
 end
 end Boltzmann.Molecule

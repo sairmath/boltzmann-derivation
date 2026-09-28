@@ -36,30 +36,30 @@ theorem MoleculeData.layerCutPort_inheritedForm (data : MoleculeData) (wellForme
 namespace Section10.RealScaleTruncationFClauses
 variable {scales : RealScaleSequence} {Gamma : ℕ}
 variable {ell : PositiveCumulantLayerIndex scales.layers} {M N : LabeledMolecule}
-variable (source : RealScaleTruncationFClauses scales Gamma ell M)
+variable (source : Proposition72LayeredCodeGeometry ell M)
 variable (codes : PositiveCumulantLayerIndex ell.1 → Proposition72RealizedIncidenceCode)
 variable (same : ∀ k, proposition72ActualCutIncidenceCode M (source.physicalLayer k) = (codes k).1)
-variable (target : RealScaleTruncationFClauses scales Gamma ell N)
+variable (target : Proposition72LayeredCodeGeometry ell N)
 variable (sameTarget : ∀ k, proposition72ActualCutIncidenceCode N (target.physicalLayer k) = (codes k).1)
-variable (sameLinks : ∀ k, (source.codeFiber codes same k).links = (target.codeFiber codes sameTarget k).links)
-variable (sameRoots : ∀ k, (source.codeFiber codes same k).roots = (target.codeFiber codes sameTarget k).roots)
+variable (sameLinks : ∀ k, ((codeFiber source) codes same k).links = ((codeFiber target) codes sameTarget k).links)
+variable (sameRoots : ∀ k, ((codeFiber source) codes same k).roots = ((codeFiber target) codes sameTarget k).roots)
 variable (graphs : ∀ (previous current : PositiveCumulantLayerIndex ell.1)
   (adjacent : previous.1 + 1 = current.1),
-  source.codeMatchingGraph codes same previous current adjacent =
-    target.codeMatchingGraph codes sameTarget previous current adjacent)
+  (codeMatchingGraph source) codes same previous current adjacent =
+    (codeMatchingGraph target) codes sameTarget previous current adjacent)
 
 /-- For nonbond edges on both sides, the actual local inherited form and
 full local code recover fixed/free status pointwise. -/
 theorem codePortEquiv_nonbondForm (port : M.data.incidence.Port)
     (oldNotBond : M.data.incidence.edgeForm (M.data.incidence.portEdge port) ≠ .bond)
     (newNotBond : N.data.incidence.edgeForm
-      (N.data.incidence.portEdge (source.codePortEquiv codes same target sameTarget sameLinks sameRoots port)) ≠ .bond) :
+      (N.data.incidence.portEdge ((codePortEquiv source) codes same target sameTarget sameLinks sameRoots port)) ≠ .bond) :
     N.data.incidence.edgeForm
-      (N.data.incidence.portEdge (source.codePortEquiv codes same target sameTarget sameLinks sameRoots port)) =
+      (N.data.incidence.portEdge ((codePortEquiv source) codes same target sameTarget sameLinks sameRoots port)) =
       M.data.incidence.edgeForm (M.data.incidence.portEdge port) := by
-  obtain ⟨⟨k, original⟩, rfl⟩ := source.cutPortDecode.surjective port
-  rw [source.codePortEquiv_decode] at newNotBond ⊢
-  let piece := (source.codePieceIso codes same target sameTarget sameLinks sameRoots k).incidenceIso
+  obtain ⟨⟨k, original⟩, rfl⟩ := (cutPortDecode source).surjective port
+  rw [(codePortEquiv_decode source)] at newNotBond ⊢
+  let piece := ((codePieceIso source) codes same target sameTarget sameLinks sameRoots k).incidenceIso
   calc
     _ = (N.layerCut (target.physicalLayer k)).data.incidence.edgeForm
         ((N.layerCut (target.physicalLayer k)).data.incidence.portEdge (piece.portEquiv original)) :=
@@ -72,17 +72,17 @@ theorem codePortEquiv_nonbondForm (port : M.data.incidence.Port)
 /-- Every complete original edge form is recovered, including empty edges,
 parallel bonds and the separate fixed/free nonempty-end status. -/
 theorem codeEdgeEquiv_form (edge : M.data.incidence.Edge) :
-    N.data.incidence.edgeForm (source.codeEdgeEquiv codes same target sameTarget sameLinks sameRoots graphs edge) =
+    N.data.incidence.edgeForm ((codeEdgeEquiv source) codes same target sameTarget sameLinks sameRoots graphs edge) =
       M.data.incidence.edgeForm edge := by
-  have cardinal := source.codeEdgeEquiv_ports_card codes same target sameTarget sameLinks sameRoots graphs edge
+  have cardinal := (codeEdgeEquiv_ports_card source) codes same target sameTarget sameLinks sameRoots graphs edge
   cases oldForm : M.data.incidence.edgeForm edge with
   | emptyEnd =>
-    rw [source.codeEdgeEquiv_empty codes same target sameTarget sameLinks sameRoots graphs ⟨edge, oldForm⟩]
-    exact (source.codeEmptyEdgeEquiv codes same target sameTarget sameLinks sameRoots graphs ⟨edge, oldForm⟩).2
+    rw [(codeEdgeEquiv_empty source) codes same target sameTarget sameLinks sameRoots graphs ⟨edge, oldForm⟩]
+    exact ((codeEmptyEdgeEquiv source) codes same target sameTarget sameLinks sameRoots graphs ⟨edge, oldForm⟩).2
   | bond =>
     have two := M.wellFormed.bondOrientation.bondsHaveTwoPorts edge oldForm
     cases newForm : N.data.incidence.edgeForm
-      (source.codeEdgeEquiv codes same target sameTarget sameLinks sameRoots graphs edge) with
+      ((codeEdgeEquiv source) codes same target sameTarget sameLinks sameRoots graphs edge) with
     | bond => rfl
     | nonemptyEnd status =>
       have one := N.wellFormed.nonemptyEndsHaveOnePort _ status newForm
@@ -94,7 +94,7 @@ theorem codeEdgeEquiv_form (edge : M.data.incidence.Edge) :
       omega
   | nonemptyEnd status =>
     have newNotBond : N.data.incidence.edgeForm
-        (source.codeEdgeEquiv codes same target sameTarget sameLinks sameRoots graphs edge) ≠ .bond := by
+        ((codeEdgeEquiv source) codes same target sameTarget sameLinks sameRoots graphs edge) ≠ .bond := by
       intro targetBond
       have two := N.wellFormed.bondOrientation.bondsHaveTwoPorts _ targetBond
       have one := M.wellFormed.nonemptyEndsHaveOnePort edge status oldForm
@@ -104,11 +104,11 @@ theorem codeEdgeEquiv_form (edge : M.data.incidence.Edge) :
     obtain ⟨port, portEdge⟩ :=
       (M.data.incidence.edge_ne_emptyEnd_iff_exists_port M.wellFormed.linePathWellFormed edge).mp notEmpty
     have mapped : N.data.incidence.portEdge
-        (source.codePortEquiv codes same target sameTarget sameLinks sameRoots port) =
-        source.codeEdgeEquiv codes same target sameTarget sameLinks sameRoots graphs edge :=
-      (source.codeEdgeEquiv_portEdge codes same target sameTarget sameLinks sameRoots graphs port).trans
-        (congrArg (source.codeEdgeEquiv codes same target sameTarget sameLinks sameRoots graphs) portEdge)
-    have recovered := source.codePortEquiv_nonbondForm codes same target sameTarget sameLinks sameRoots port
+        ((codePortEquiv source) codes same target sameTarget sameLinks sameRoots port) =
+        (codeEdgeEquiv source) codes same target sameTarget sameLinks sameRoots graphs edge :=
+      ((codeEdgeEquiv_portEdge source) codes same target sameTarget sameLinks sameRoots graphs port).trans
+        (congrArg ((codeEdgeEquiv source) codes same target sameTarget sameLinks sameRoots graphs) portEdge)
+    have recovered := (codePortEquiv_nonbondForm source) codes same target sameTarget sameLinks sameRoots port
       (by rw [portEdge, oldForm]; simp) (by rw [mapped]; exact newNotBond)
     rw [mapped, portEdge, oldForm] at recovered
     exact recovered

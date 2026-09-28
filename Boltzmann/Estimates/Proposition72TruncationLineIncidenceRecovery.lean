@@ -39,57 +39,57 @@ theorem MoleculeData.layerCutPortSigmaEquiv_owner (data : MoleculeData)
 namespace Section10.RealScaleTruncationFClauses
 variable {scales : RealScaleSequence} {Gamma : ℕ}
 variable {ell : PositiveCumulantLayerIndex scales.layers} {M N : LabeledMolecule}
-variable (source : RealScaleTruncationFClauses scales Gamma ell M)
+variable (source : Proposition72LayeredCodeGeometry ell M)
 variable (codes : PositiveCumulantLayerIndex ell.1 → Proposition72RealizedIncidenceCode)
 variable (same : ∀ k, proposition72ActualCutIncidenceCode M (source.physicalLayer k) = (codes k).1)
-variable (target : RealScaleTruncationFClauses scales Gamma ell N)
+variable (target : Proposition72LayeredCodeGeometry ell N)
 variable (sameTarget : ∀ k, proposition72ActualCutIncidenceCode N (target.physicalLayer k) = (codes k).1)
-variable (sameLinks : ∀ k, (source.codeFiber codes same k).links = (target.codeFiber codes sameTarget k).links)
-variable (sameRoots : ∀ k, (source.codeFiber codes same k).roots = (target.codeFiber codes sameTarget k).roots)
+variable (sameLinks : ∀ k, ((codeFiber source) codes same k).links = ((codeFiber target) codes sameTarget k).links)
+variable (sameRoots : ∀ k, ((codeFiber source) codes same k).roots = ((codeFiber target) codes sameTarget k).roots)
 variable (graphs : ∀ (previous current : PositiveCumulantLayerIndex ell.1)
   (adjacent : previous.1 + 1 = current.1),
-  source.codeMatchingGraph codes same previous current adjacent =
-    target.codeMatchingGraph codes sameTarget previous current adjacent)
+  (codeMatchingGraph source) codes same previous current adjacent =
+    (codeMatchingGraph target) codes sameTarget previous current adjacent)
 
 /-- The full original line equivalence restricts to exactly the existing
 complete local cut isomorphism on every physical layer. -/
 theorem codeLineEquiv_cut (k : PositiveCumulantLayerIndex ell.1)
     (line : (M.layerCut (source.physicalLayer k)).data.incidence.Line) :
-    source.codeLineEquiv codes same target sameTarget graphs
+    (codeLineEquiv source) codes same target sameTarget graphs
       ((M.data.layerCutLineEquivIdentity (source.physicalLayer k)).symm line).1 =
     ((N.data.layerCutLineEquivIdentity (target.physicalLayer k)).symm
-      ((source.codePieceIso codes same target sameTarget sameLinks sameRoots k).incidenceIso.lineEquiv line)).1 := by
-  have result := source.codeLineEquiv_decode codes same target sameTarget graphs
-    ⟨k, (source.codeFiber codes same k).lines line⟩
-  change source.codeLineEquiv codes same target sameTarget graphs
+      (((codePieceIso source) codes same target sameTarget sameLinks sameRoots k).incidenceIso.lineEquiv line)).1 := by
+  have result := (codeLineEquiv_decode source) codes same target sameTarget graphs
+    ⟨k, ((codeFiber source) codes same k).lines line⟩
+  change (codeLineEquiv source) codes same target sameTarget graphs
       ((M.data.layerCutLineEquivIdentity (source.physicalLayer k)).symm
-        ((source.codeFiber codes same k).lines.symm ((source.codeFiber codes same k).lines line))).1 =
+        (((codeFiber source) codes same k).lines.symm (((codeFiber source) codes same k).lines line))).1 =
     ((N.data.layerCutLineEquivIdentity (target.physicalLayer k)).symm
-      ((target.codeFiber codes sameTarget k).lines.symm ((source.codeFiber codes same k).lines line))).1 at result
+      (((codeFiber target) codes sameTarget k).lines.symm (((codeFiber source) codes same k).lines line))).1 at result
   rw [Equiv.symm_apply_apply] at result
   exact result
 
 /-- Every original port is on the recovered original particle line. Both
 maps were derived from the actual common code, including empty-line slots. -/
 theorem codePortEquiv_owner (port : M.data.incidence.Port) :
-    source.codeLineEquiv codes same target sameTarget graphs
+    (codeLineEquiv source) codes same target sameTarget graphs
       (M.data.incidence.lineOfEdge (M.data.incidence.portEdge port)) =
     N.data.incidence.lineOfEdge (N.data.incidence.portEdge
-      (source.codePortEquiv codes same target sameTarget sameLinks sameRoots port)) := by
-  obtain ⟨⟨k, original⟩, rfl⟩ := source.cutPortDecode.surjective port
-  rw [source.codePortEquiv_decode]
-  let piece := (source.codePieceIso codes same target sameTarget sameLinks sameRoots k).incidenceIso
+      ((codePortEquiv source) codes same target sameTarget sameLinks sameRoots port)) := by
+  obtain ⟨⟨k, original⟩, rfl⟩ := (cutPortDecode source).surjective port
+  rw [(codePortEquiv_decode source)]
+  let piece := ((codePieceIso source) codes same target sameTarget sameLinks sameRoots k).incidenceIso
   calc
-    _ = source.codeLineEquiv codes same target sameTarget graphs
+    _ = (codeLineEquiv source) codes same target sameTarget graphs
       ((M.data.layerCutLineEquivIdentity (source.physicalLayer k)).symm
         ((M.layerCut (source.physicalLayer k)).data.incidence.lineOfEdge
           ((M.layerCut (source.physicalLayer k)).data.incidence.portEdge original))).1 :=
-      congrArg (source.codeLineEquiv codes same target sameTarget graphs)
+      congrArg ((codeLineEquiv source) codes same target sameTarget graphs)
         (M.data.layerCutPortSigmaEquiv_owner M.wellFormed (source.physicalLayer k) original).symm
     _ = ((N.data.layerCutLineEquivIdentity (target.physicalLayer k)).symm
         (piece.lineEquiv ((M.layerCut (source.physicalLayer k)).data.incidence.lineOfEdge
           ((M.layerCut (source.physicalLayer k)).data.incidence.portEdge original)))).1 :=
-      source.codeLineEquiv_cut codes same target sameTarget sameLinks sameRoots graphs k _
+      (codeLineEquiv_cut source) codes same target sameTarget sameLinks sameRoots graphs k _
     _ = ((N.data.layerCutLineEquivIdentity (target.physicalLayer k)).symm
         ((N.layerCut (target.physicalLayer k)).data.incidence.lineOfEdge
           ((N.layerCut (target.physicalLayer k)).data.incidence.portEdge (piece.portEquiv original)))).1 := by
