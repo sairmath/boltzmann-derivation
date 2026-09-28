@@ -1,0 +1,5 @@
+# Explanation batch 667: Terminating actual changing-carrier component chronology
+
+Construct a finite chronological chain of the actual component steps using strong induction on the strictly decreasing native atom cardinality. Every step's exact actual remainder is the next source. The chain exhausts lower, leaving the whole native upper carrier with the UP guard. It retains all native complete DOWN tallies with only Three/Four singletons and exact total Four equal to the chain's number of current free decisions. This is now a genuine changing-carrier execution, not the independent family of batch659. Identification of those current decisions and their counter with unchanged original G is still a separate open transport obligation.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
