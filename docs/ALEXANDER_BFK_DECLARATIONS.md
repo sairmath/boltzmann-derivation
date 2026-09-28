@@ -4475,3 +4475,56 @@ lines. External source scope and remaining proof obligations are recorded in
 ## Proposition72RealTruncationCounting.lean
 
 - `Boltzmann.Molecule.Section10.proposition72RealTruncation_counting` — [source](../Boltzmann/Estimates/Proposition72RealTruncationCounting.lean#L59)
+
+## Proposition72RealTruncationRootFiber.lean
+
+Source SHA-256: `1f65d867aa5af2b91247f15cc7f51f875a0659ad189a14867347bb9f237b8b5b`.
+
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFRootFiber` — [source](../Boltzmann/Estimates/Proposition72RealTruncationRootFiber.lean#L20)
+- `Boltzmann.Molecule.Section10.RealScaleSequence.proposition72RhoCap` — [source](../Boltzmann/Estimates/Proposition72RealTruncationRootFiber.lean#L25)
+- `Boltzmann.Molecule.Section10.RealScaleSequence.proposition72SizeRhoIndex` — [source](../Boltzmann/Estimates/Proposition72RealTruncationRootFiber.lean#L30)
+- `Boltzmann.Molecule.Section10.proposition72TruncationRootToSizeRho` — [source](../Boltzmann/Estimates/Proposition72RealTruncationRootFiber.lean#L40)
+- `Boltzmann.Molecule.Section10.proposition72TruncationRootToSizeRho_injective` — [source](../Boltzmann/Estimates/Proposition72RealTruncationRootFiber.lean#L54)
+- `Boltzmann.Molecule.Section10.proposition72TruncationRootFiber_finite` — [source](../Boltzmann/Estimates/Proposition72RealTruncationRootFiber.lean#L63)
+- `Boltzmann.Molecule.Section10.proposition72TruncationRootEnumeration` — [source](../Boltzmann/Estimates/Proposition72RealTruncationRootFiber.lean#L73)
+
+## Proposition72RealTruncationWeightedSum.lean
+
+Source SHA-256: `5d081015f4b07437bb0f92c33d80e2e7f73189f53a7c24184568e05ece89fdda`.
+
+- `Boltzmann.Molecule.Section10.proposition72RealTruncation_weighted_sum_le` — [source](../Boltzmann/Estimates/Proposition72RealTruncationWeightedSum.lean#L22)
+
+## Proposition72RealTruncationIntegralSum.lean
+
+Source SHA-256: `5fedf713e977da887e163b8182e4e0f6facc394055f6a95c39beadc79f097ad9`.
+
+- `Boltzmann.Molecule.Section10.realScaleTruncationClassL1` — [source](../Boltzmann/Estimates/Proposition72RealTruncationIntegralSum.lean#L30)
+- `Boltzmann.Molecule.Section10.realScaleTruncationEnumeratedL1Sum` — [source](../Boltzmann/Estimates/Proposition72RealTruncationIntegralSum.lean#L39)
+- `Boltzmann.Molecule.Section10.realScaleTruncationEnumeratedL1Sum_eq_tsum` — [source](../Boltzmann/Estimates/Proposition72RealTruncationIntegralSum.lean#L49)
+- `Boltzmann.Molecule.Section10.proposition72RealTruncation_integral_sum_le` — [source](../Boltzmann/Estimates/Proposition72RealTruncationIntegralSum.lean#L63)
+
+## RealTruncationGaussianSource.lean
+
+Source SHA-256: `9fe1cb6a38052b63d07e2d4f503f82310717ad6e11406644fde036ce591b761d`.
+
+- `Boltzmann.Molecule.MoleculeData.exactLayerClusterGraphIsForest_of_onlyC` — [source](../Boltzmann/Estimates/RealTruncationGaussianSource.lean#L23)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.auxiliaryForests` — [source](../Boltzmann/Estimates/RealTruncationGaussianSource.lean#L52)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.clusterRecollisions_le_twiceGamma` — [source](../Boltzmann/Estimates/RealTruncationGaussianSource.lean#L67)
+
+## RealTruncationGaussianClock.lean
+
+Source SHA-256: `7352067b492f6a9e3f12a84ed0dce0406cf569d1fc99622c3eee4f8e8a4449d5`.
+
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.exists_gaussian_clock_prefactor` — [source](../Boltzmann/Estimates/RealTruncationGaussianClock.lean#L72)
+
+## RealTruncationUniformGaussianClock.lean
+
+Source SHA-256: `371345900e1fbaaa8dcbb18bc767ba3c9e4a168188e43b393afc7be4f9bcb645`.
+
+- `Boltzmann.Molecule.RealTruncationUniformGaussianClock.original_real_scale_common_prefactor` — [source](../Boltzmann/Estimates/RealTruncationUniformGaussianClock.lean#L32)
+
+## RealTruncationSourceGaussian.lean
+
+Source SHA-256: `ff4e44a020a106e2a799273911bee816301d9c795bd6f00f40d88462d2ab0031`.
+
+- `Boltzmann.Molecule.RealTruncationSourceGaussian.original_real_scale_source_common_prefactor` — [source](../Boltzmann/Estimates/RealTruncationSourceGaussian.lean#L31)

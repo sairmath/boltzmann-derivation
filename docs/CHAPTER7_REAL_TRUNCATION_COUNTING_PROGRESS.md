@@ -1,5 +1,7 @@
 # Chapter 7: original real truncation-family Proposition 7.2
 
+> **Subsequent consumer.** The [original real integral-sum batch](CHAPTER6_REAL_TRUNCATION_SUM_PROGRESS.md) now uses this count to prove full literal-root fiber finiteness, construct its enumeration, and bound the associated-integral class sum. The analytic per-class estimates remain separate.
+
 The original real truncation-family fixed-root, fixed-size/rho bound is now proved, including empty fibers and rho zero. It consumes the original full-reader class injection fixed in `146538b9833726faa9d6cbeb2cedceb9b8e152d7`, which is undergoing independent review as C1200. The source retains the literal real thresholds, original complete carriers, original Definition-7.1 rho and strict disjunctive truncation trigger. No top B/D or zero-total-atoms condition is added.
 
 ## Exact result
