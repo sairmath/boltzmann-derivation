@@ -4586,3 +4586,76 @@ Source SHA-256: `73d2b6463a6b41a3084f397875665ea31eb79982ea21c8fa26d93079d5e170f
 
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_global_collision_bound` — [source](../Boltzmann/HardSphere/Section15PrescribedGlobalCollisionBound.lean#L28)
 - `Boltzmann.HardSphere.section15ConstructedPrescribedSelection_global_collision_bound` — [source](../Boltzmann/HardSphere/Section15PrescribedGlobalCollisionBound.lean#L64)
+
+## ActualHistoryWordFilter.lean
+
+Source SHA-256: `3246a2e88c70bb02816790af456a93209b929942234a7782f01a1eb7b46fe198`.
+
+- `Boltzmann.Molecule.Definition73HistoryWordRule` — [source](../Boltzmann/Molecule/ActualHistoryWordFilter.lean#L26)
+- `Boltzmann.Molecule.definition73HistoryWordOpenGap` — [source](../Boltzmann/Molecule/ActualHistoryWordFilter.lean#L31)
+- `Boltzmann.Molecule.measurableSet_definition73HistoryWordOpenGap_joint` — [source](../Boltzmann/Molecule/ActualHistoryWordFilter.lean#L41)
+- `Boltzmann.Molecule.definition73HistoryWordFilter` — [source](../Boltzmann/Molecule/ActualHistoryWordFilter.lean#L72)
+- `Boltzmann.Molecule.measurableSet_definition73HistoryWordFilter_joint` — [source](../Boltzmann/Molecule/ActualHistoryWordFilter.lean#L89)
+- `Boltzmann.Molecule.definition73HistoryWordGate` — [source](../Boltzmann/Molecule/ActualHistoryWordFilter.lean#L119)
+- `Boltzmann.Molecule.measurableSet_definition73HistoryWordGate_joint` — [source](../Boltzmann/Molecule/ActualHistoryWordFilter.lean#L128)
+
+## ActualHistoryWordBranch.lean
+
+Source SHA-256: `b7623242898231198838d281ce049906de4a1027196ffda44c20dd1bb00a6f49`.
+
+- `Boltzmann.Molecule.definition73HistoryWordBranch` — [source](../Boltzmann/Molecule/ActualHistoryWordBranch.lean#L30)
+- `Boltzmann.Molecule.definition73HistoryWordBranch_source` — [source](../Boltzmann/Molecule/ActualHistoryWordBranch.lean#L39)
+- `Boltzmann.Molecule.definition73HistoryWordBranch_measurableData` — [source](../Boltzmann/Molecule/ActualHistoryWordBranch.lean#L51)
+- `Boltzmann.Molecule.measurePreserving_definition73HistoryWordBranch_restrict` — [source](../Boltzmann/Molecule/ActualHistoryWordBranch.lean#L65)
+
+## Section15PrescribedWordBranch.lean
+
+Source SHA-256: `c00ad669231905a6032a0a86a9dccdb511e427b1f555b0c4c687c92badc19736`.
+
+- `Boltzmann.Molecule.section15PrescribedPhysicalWordOfLines` — [source](../Boltzmann/Molecule/Section15PrescribedWordBranch.lean#L26)
+- `Boltzmann.Molecule.section15PrescribedLineWordEnabled` — [source](../Boltzmann/Molecule/Section15PrescribedWordBranch.lean#L35)
+- `Boltzmann.Molecule.section15PrescribedLineWordEnabled_iff` — [source](../Boltzmann/Molecule/Section15PrescribedWordBranch.lean#L43)
+- `Boltzmann.Molecule.section15PrescribedWordBranch_measurable_volume` — [source](../Boltzmann/Molecule/Section15PrescribedWordBranch.lean#L60)
+
+## Section15PrescribedFreeGap.lean
+
+Source SHA-256: `e4270db6e10f6b6f6b6c6dcc51ca8dd2fb6390dcc14545ec9816eb7077c221ac`.
+
+- `Boltzmann.HardSphere.section15PrescribedHistoryGoverning_eq_on_free_gap` — [source](../Boltzmann/HardSphere/Section15PrescribedFreeGap.lean#L30)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_no_precollision_in_gap` — [source](../Boltzmann/HardSphere/Section15PrescribedFreeGap.lean#L50)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_no_strictContact_of_gap_reader` — [source](../Boltzmann/HardSphere/Section15PrescribedFreeGap.lean#L76)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_gap_reader_and_no_strictContact` — [source](../Boltzmann/HardSphere/Section15PrescribedFreeGap.lean#L107)
+
+## Section15PrescribedLineGap.lean
+
+Source SHA-256: `7dac0abe3e69daa8f6492f2ad0115fed4682e1515d1a08ddde39949ea28b4c72`.
+
+- `Boltzmann.Molecule.section15PrescribedPhysicalWordOfLines_physicalWordLines` — [source](../Boltzmann/HardSphere/Section15PrescribedLineGap.lean#L27)
+- `Boltzmann.Molecule.section15PrescribedLineWordEnabled_actual_iff` — [source](../Boltzmann/HardSphere/Section15PrescribedLineGap.lean#L37)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribedLineGap_of_reader` — [source](../Boltzmann/HardSphere/Section15PrescribedLineGap.lean#L69)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_canonicalEvent_enabled` — [source](../Boltzmann/HardSphere/Section15PrescribedLineGap.lean#L96)
+
+## Section15PrescribedCanonicalWordGaps.lean
+
+Source SHA-256: `ac724f3c6a9c30a1644ef9a06e3b5eb63a2085b656bf4470e4d69c4e6b7ac191`.
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_canonical_empty_gap` — [source](../Boltzmann/HardSphere/Section15PrescribedCanonicalWordGaps.lean#L34)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_canonical_initial_gap` — [source](../Boltzmann/HardSphere/Section15PrescribedCanonicalWordGaps.lean#L63)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_canonical_adjacent_gap` — [source](../Boltzmann/HardSphere/Section15PrescribedCanonicalWordGaps.lean#L81)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_canonical_terminal_gap` — [source](../Boltzmann/HardSphere/Section15PrescribedCanonicalWordGaps.lean#L98)
+
+## Section15PrescribedCanonicalWord.lean
+
+Source SHA-256: `f9144c70abf56f05b1d6c3541eabbe0b11d95577f1c4a4f61815d4ca44fb74b3`.
+
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_canonical_suffix_filter` — [source](../Boltzmann/HardSphere/Section15PrescribedCanonicalWord.lean#L34)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_canonical_word_filter` — [source](../Boltzmann/HardSphere/Section15PrescribedCanonicalWord.lean#L79)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_canonical_word_gate` — [source](../Boltzmann/HardSphere/Section15PrescribedCanonicalWord.lean#L112)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.section15_prescribed_canonical_word_source_output` — [source](../Boltzmann/HardSphere/Section15PrescribedCanonicalWord.lean#L123)
+
+## Section15PrescribedSelectedWordCoverage.lean
+
+Source SHA-256: `67f189a3cbc73933c04d5349e3208700c0014059cce907dc629ada51505b22ae`.
+
+- `Boltzmann.HardSphere.section15ConstructedPrescribedSelection_word_source_output` — [source](../Boltzmann/HardSphere/Section15PrescribedSelectedWordCoverage.lean#L28)
+- `Boltzmann.HardSphere.ae_section15ConstructedPrescribedSelection_word_source_output` — [source](../Boltzmann/HardSphere/Section15PrescribedSelectedWordCoverage.lean#L61)
