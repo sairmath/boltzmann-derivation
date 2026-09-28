@@ -107,9 +107,12 @@ reasons to rebuild the actual construction.
    are already done. Original source classes, fixed/free ends, coefficients
    and all preimages remain; no singleton-fiber or vanishing assumption is
    available. See the [source audit](SECTION5_ENDPOINT_SOURCE_AUDIT.md).
-4. **Remaining analytic consumers.** Prove the actual nested nonroot
-   integration and required infinite-sum interchanges on their legitimate
-   integrability domains. The completed Chapter 4 factorial tails and finite
+4. **Remaining analytic consumers.** The [consecutive-source Fubini batch](CHAPTER5_NESTED_GEOMETRIC_INTEGRAL.md)
+   proves two-step joint nonroot integration in the actual `iteratedSourceWeight`
+   on its explicit AE-section and joint-L1 domains; review/publication are pending.
+   Prove those source-specific domain bounds, complete the required longer
+   integrations, and prove the required infinite-sum interchanges. The completed
+   Chapter 4 factorial tails and finite
    Chapter 5 fiber sums are not the same obligations.
 5. **Actual mixed/Penrose consumers.** Complete O-deletion on every full
    well-formed source is already proved; the new full-source gluing consumers

@@ -4927,3 +4927,23 @@ Source SHA-256: `9cf53f059737bcf477d3644e6965c376cc8399cba045593b88bf129962f842d
 
 - `Boltzmann.HardSphere.Section5FullSourceGeometricConsumers.ae_fullSource_geometricPieceSupport_whole_support` — [source](../Boltzmann/HardSphere/Section5FullSourceGeometricConsumers.lean#L34)
 - `Boltzmann.HardSphere.Section5FullSourceGeometricConsumers.ae_fullSource_geometricOperatorProduct_with_piece_indicator` — [source](../Boltzmann/HardSphere/Section5FullSourceGeometricConsumers.lean#L63)
+
+## Section5GeometricFiberIntegral.lean
+
+Source SHA-256: `a65b30330bd4c9c78e15466fe65ed51e807eaf91664ea31171c181b5a5cc2de0`.
+
+- `Boltzmann.HardSphere.Section5GeometricNestedIntegral.geometricUnsignedOperator_integral` — [source](../Boltzmann/HardSphere/Section5GeometricFiberIntegral.lean#L31)
+- `Boltzmann.HardSphere.Section5GeometricNestedIntegral.ae_geometricUnsignedOperator_integral` — [source](../Boltzmann/HardSphere/Section5GeometricFiberIntegral.lean#L79)
+
+## Section5GeometricNestedIntegral.lean
+
+Source SHA-256: `5e13f76c98d45b6a19cf695986875d67efadc1be274d8af78f0d1589436066ae`.
+
+- `Boltzmann.HardSphere.Section5GeometricNestedIntegral.sourceStepKernel` — [source](../Boltzmann/HardSphere/Section5GeometricNestedIntegral.lean#L24)
+- `Boltzmann.HardSphere.Section5GeometricNestedIntegral.ae_sourceStep_twoStep` — [source](../Boltzmann/HardSphere/Section5GeometricNestedIntegral.lean#L128)
+
+## Section5IteratedSourceNestedIntegral.lean
+
+Source SHA-256: `f5634ba50204f1fa36bca504d9437245614036d4cfddf0b0be3c425cd540f4da`.
+
+- `Boltzmann.HardSphere.Section5GeometricNestedIntegral.ae_iteratedSourceWeight_twoStep` — [source](../Boltzmann/HardSphere/Section5IteratedSourceNestedIntegral.lean#L26)

@@ -854,3 +854,13 @@ neither is relabeled a proof of a false source statement. Therefore the
 corrected BFK collision theorem and this convention audit are complete,
 while literal proof of EVERY sentence of the unchanged BFK.tex is
 impossible and is not claimed.
+
+## Chapter 5 consecutive geometric source integrals (2026-09-28)
+
+The original `iteratedSourceWeight` at any consecutive pair of layers now
+has its actual joint nonroot integral formula on the displayed section-integrability
+and joint-L1 domains. Both birth factors, epsilon factors, literal roots,
+and original mixed geometric supports remain. This supplies two-step Fubini,
+not the domain estimates, an infinite source-sum interchange, unmasked (5.88),
+or Chapter 5 closure. No later-chapter result is used.
+[Exact scope and reused inputs](CHAPTER5_NESTED_GEOMETRIC_INTEGRAL.md).
