@@ -117,7 +117,7 @@ def freeTailLineRealization (later : ℝ≥0) (after : query ≤ later)
 
 include admissible in
 /-- The original selected ambient atoms, atom/edge/port maps, line owners
-and clipped layer formula all survive the genuine free-tail extension. -/
+and exact inherited atom layers all survive the genuine free-tail extension. -/
 def freeTailSubmoleculeRealization {completed : AtomSubmolecule ambient}
     (relative : CompletedPrescribedCandidateSubmoleculeRealization labels candidate completed)
     (later : ℝ≥0) (after : query ≤ later)

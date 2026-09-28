@@ -7387,6 +7387,7 @@ import Boltzmann.Molecule.PiCoordinateEventTransport
 import Boltzmann.Molecule.PointwiseNondegenerateSerialSupport
 import Boltzmann.Molecule.PortAtAtomEdgeInjective
 import Boltzmann.Molecule.PrefixAngularPacking
+import Boltzmann.Molecule.PrescribedLayerBand
 import Boltzmann.Molecule.PrescribedReductionIsoTransport
 import Boltzmann.Molecule.PrescribedReductionLineParticleEquiv
 import Boltzmann.Molecule.PrintedIncomingContactAlmostEverywhere

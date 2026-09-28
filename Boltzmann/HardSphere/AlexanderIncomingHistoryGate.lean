@@ -15,7 +15,7 @@ count and terminal. No later observation of the original path, terminal
 collision freedom, source reduction, parse or gate-soundness premise is
 assumed. The concrete truncated theorem also derives incoming finiteness.
 This does not identify the printed atom-count alternative or validate the
-zero-layer first-band interface.
+separate zero-time interface.
 -/
 
 set_option autoImplicit false
@@ -45,9 +45,7 @@ theorem ModifiedDynamicsCertificate.finiteIncoming_exists_positiveHistoryGate
       ∀ (Lambda Gamma : ℕ) (pair : DistinctParticlePair N),
         Definition43ClusterGate .particleLineCount Lambda Gamma (.positiveLayers view) pair ↔
           alexanderTruncatedHistoryGoverningProperty Lambda Gamma T (certificate.history T) pair = true := by
-  have positiveIndex : 0 < (ell : ℝ≥0) := by
-    exact_mod_cast (lt_of_lt_of_le Nat.zero_lt_one positive)
-  have positiveTime : 0 < T := (mul_pos positiveIndex duration).trans_le band.1
+  have positiveTime : 0 < T := band.terminal_pos positive
   obtain ⟨stopped, history, carrier⟩ := certificate.exists_incomingFreeContinuation positiveTime finite
   have allFinite : (collisionTimes ε stopped.trajectory).Finite := by rwa [carrier]
   obtain ⟨word, actual, _length⟩ := exists_actualBackwardCollisionWord_of_finite (T + 1)

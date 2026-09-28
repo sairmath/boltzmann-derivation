@@ -13,8 +13,9 @@ import Boltzmann.Molecule.Definition73LocalClockRebaseDomain
 The genuine all-line atom prefix keeps inherited fixed/free ends and every
 original empty particle line. Its regular restricted state constructs an
 auxiliary reduction of width equal to the actual query. Only the displayed
-layers are then changed to the original local layers clipped at the final
-prescribed layer. The original clock shift is applied to phases and times.
+layers are then changed to the original local layers. The auxiliary clamp
+is proved inactive from the same original atoms' strict time windows and
+the query's upper endpoint. The original clock shift applies to phases and times.
 No fullness or consumed-free-end assumption is imposed on the source.
 -/
 
@@ -302,6 +303,18 @@ theorem regularState_geometricPrefix {d : ℕ} {data : MoleculeData}
             (tau.1 : ℝ) :=
     (definition73AllEdgeClockOrigin_symm_time_mem_localWindows data tau state domain
       ((data.allLineAtomPrefixAtomEquivIdentity selected).symm atom).1).1
+  have retainedLayers (atom : prefixData.incidence.Atom) :
+      (prefixData.layers.atomLayer atom).1 - prefixData.layers.bounds.ellLo + 1 ≤ ell := by
+    by_contra outside
+    have index : ell ≤ (prefixData.layers.atomLayer atom).1 - prefixData.layers.bounds.ellLo := by
+      omega
+    have scaled : (ell : ℝ) * (tau.1 : ℝ) ≤
+        (((prefixData.layers.atomLayer atom).1 - prefixData.layers.bounds.ellLo : ℕ) : ℝ) *
+          (tau.1 : ℝ) :=
+      mul_le_mul_of_nonneg_right (by exact_mod_cast index) (NNReal.coe_nonneg _)
+    have upper : (query.1 : ℝ) ≤ (ell : ℝ) * (tau.1 : ℝ) := by
+      exact_mod_cast band.2.2
+    exact (not_lt_of_ge upper) ((scaled.trans_lt (windows atom).1).trans (times atom).2)
   obtain ⟨reduction, owners⟩ := exists_completedClippedReduction prefixWF hd labels readers he
     restricted restrictedRegular ordered restrictedInjective query times tau windows ell positive band
   have history := wf.definition73AssembledGeneralAssociatedReduction_completedBefore_history
@@ -334,7 +347,12 @@ theorem regularState_geometricPrefix {d : ℕ} {data : MoleculeData}
       (((data.allLineAtomPrefixOriginalBoundsLayerData selected).atomLayer
         (data.allLineAtomPrefixAtomEquivIdentity selected atom)).1 - data.layers.bounds.ellLo + 1) = _
     rw [data.allLineAtomPrefixOriginalBoundsLayerData_atomLayer_naming]
-    rfl
+    apply min_eq_right
+    have bound := retainedLayers (data.allLineAtomPrefixAtomEquivIdentity selected atom)
+    change (((data.allLineAtomPrefixOriginalBoundsLayerData selected).atomLayer
+      (data.allLineAtomPrefixAtomEquivIdentity selected atom)).1 -
+        data.layers.bounds.ellLo + 1) ≤ ell at bound
+    simpa only [data.allLineAtomPrefixOriginalBoundsLayerData_atomLayer_naming] using bound
 
 end
 end Boltzmann.Molecule.Definition317ActualRelativePrefix

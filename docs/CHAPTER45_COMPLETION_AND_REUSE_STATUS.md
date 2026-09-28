@@ -1,5 +1,17 @@
 # Chapters 4–5: completed work, reuse points and remaining proofs
 
+> **Author feedback supersedes the historical scope notes (2026-09-28).**
+> Definition 3.17 uses the positive ceiling band `(n-1)*tau < t <= n*tau`,
+> including the first partial layer; see [the migration status](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+> The author has also resolved the former (5.2) question: the molecules satisfy
+> all C-molecule requirements and have no fixed ends; use forgotten roots, or
+> one fixed root set `[s]`, without an extra sum over root markings. The actual
+> Fig. 11 gluing in (5.87)--(5.88) likewise has no fixed ends. For (5.92),
+> nonzero support on either side must produce the genuine whole/piece dynamics,
+> (5.94), the other indicator equal to one, and the same substitution. These
+> scope clarifications do not prove those remaining geometric or weighted
+> identities; the completed reuse results below remain available.
+
 > **Chapter 4 audit update (2026-09-27).** The [complete Chapter 4 source-to-proof audit](CHAPTER4_CLOSURE_AUDIT.md) covers all five parts of Proposition 4.5, the original Proposition 4.7 domain, and (4.9)–(4.18)/(3.14). Its actual proof route is closed under the paper's AE convention and the confirmed particle-count reading of (4.2). All 25 modules in that audit are present unchanged in published main `9a8b430031d25b88016268eec3ecdfd5c72bed21`. The earlier documentation batch described below is now published in C1051, including the two formerly missing notes.
 
 Status audited on 2026-09-27 against published main and its remote readback

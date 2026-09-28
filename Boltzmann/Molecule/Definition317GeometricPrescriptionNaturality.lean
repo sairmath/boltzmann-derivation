@@ -242,12 +242,12 @@ private theorem geometricPrefix_transport
         (r.submoleculeRealization.atomEquiv ((iso.retainedAtomEquiv completed).symm
           (iso.retainedAtomEquiv completed atom)))).1 = _
       rw [Equiv.symm_apply_apply, r.atomLayer_map]
-      change min _ ((source.layers.atomLayer atom.1).1 - source.layers.bounds.ellLo + 1) =
-        min _ ((target.layers.atomLayer (iso.incidenceIso.atomEquiv atom.1)).1 -
-          target.layers.bounds.ellLo + 1)
+      change (source.layers.atomLayer atom.1).1 - source.layers.bounds.ellLo + 1 =
+        (target.layers.atomLayer (iso.incidenceIso.atomEquiv atom.1)).1 -
+          target.layers.bounds.ellLo + 1
       rw [iso.atomLayer_map]
-      exact congrArg (fun lowest => min candidate.data.layers.bounds.ellHi
-        ((source.layers.atomLayer atom.1).1 - lowest + 1)) iso.ellLo_eq
+      exact congrArg (fun lowest =>
+        (source.layers.atomLayer atom.1).1 - lowest + 1) iso.ellLo_eq
     · intro line
       exact congrArg iso.incidenceIso.lineEquiv (r.atomIncidentLine_map line)
 
@@ -262,7 +262,7 @@ private theorem historyContinuation_conjugate
 
 /-- The literal completed prefix transports in both directions on the
 mapped atom subset and reindexed closed history. This retains the full
-all-line realization, induced edge forms, seriality, clipped layers and
+all-line realization, induced edge forms, seriality, exact inherited layers and
 partial first band; no regularity or reachable-prefix premise is needed. -/
 theorem definition317GeometricPrefix_particles_iff
     {d : ℕ} {epsilon : ℝ} (tau : ℝ≥0)

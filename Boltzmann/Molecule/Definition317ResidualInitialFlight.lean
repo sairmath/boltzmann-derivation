@@ -11,8 +11,7 @@ candidate final layer. The actual layer-time bounds and original bottom
 edge reader give free initial flight through the START of that final layer.
 
 The cut is not the terminal query or the current source-piece boundary.
-The candidate's original final/final+1 alternatives and overlapping closed
-terminal bands are unchanged. No geometric candidate transfer is asserted.
+The candidate's final-layer start uses the author-corrected physical count. No geometric candidate transfer is asserted.
 -/
 
 set_option autoImplicit false
@@ -67,13 +66,8 @@ theorem omitted_past_line_free_initial
     (time : ℝ≥0)
     (early : time ≤ ((candidate.data.layers.bounds.ellHi - 1 : ℕ) : ℝ≥0) * tau.1) :
     gamma time (labels line) = Kinetic.freeTransport (time : ℝ) (gamma 0 (labels line)) := by
-  have finalStartBefore : ((candidate.data.layers.bounds.ellHi - 1 : ℕ) : ℝ≥0) * tau.1 ≤ query := by
-    rcases candidate.reduction.terminal_in_band with band | first
-    · exact (mul_le_mul_of_nonneg_right
-        (by exact_mod_cast Nat.sub_le candidate.data.layers.bounds.ellHi 1)
-        (zero_le : (0 : ℝ≥0) ≤ tau.1)).trans band.1
-    · rw [first.1]
-      simp only [Nat.sub_self, Nat.cast_zero, zero_mul, zero_le]
+  have finalStartBefore : ((candidate.data.layers.bounds.ellHi - 1 : ℕ) : ℝ≥0) * tau.1 ≤ query :=
+    candidate.reduction.terminal_in_band.2.1.le
   have noPrior (other : ambient.incidence.Atom)
       (otherOn : ambient.incidence.AtomOnLine other line) : time ≤ whole.events.eventTime other := by
     have lower := omitted_past_line_localLayer_lower_bound admissible relative whole onlyC bounded

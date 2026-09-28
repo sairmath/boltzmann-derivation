@@ -57,11 +57,8 @@ def section15LocalPrescribedReduction :
   epsilon_pos := reduction.epsilon_pos
   tau_pos := reduction.tau_pos
   terminal_in_band := by
-    unfold InPrescribedTerminalBand InPrescribedLayerBand
-    change (associatedLayerCount data : ℝ≥0) * tau ≤ (associatedLayerCount data : ℝ≥0) * tau ∧
-      (associatedLayerCount data : ℝ≥0) * tau ≤ ((associatedLayerCount data + 1 : ℕ) : ℝ≥0) * tau
-    refine ⟨le_rfl, mul_le_mul_of_nonneg_right ?_ (show 0 ≤ tau from bot_le)⟩
-    exact_mod_cast Nat.le_succ (associatedLayerCount data)
+    apply InPrescribedLayerBand.of_grid _ reduction.tau_pos
+    exact data.section15LocalLayers.layers.bounds.nonempty
   moleculeWellFormed := data.section15LocalLayers_wellFormed reduction.moleculeWellFormed
   trajectoryAdmissible := reduction.trajectoryAdmissible
   segmentPieceEquiv := reduction.segmentPieceEquiv

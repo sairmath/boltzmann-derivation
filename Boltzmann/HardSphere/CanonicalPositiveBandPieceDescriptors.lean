@@ -20,7 +20,7 @@ by `CanonicalPositiveBandLiteralLabels`.
 Empty lines and initial gaps remain included. The trajectory is the
 history-free continuation of the incoming closed history, not the original
 unrestricted future. The positive-band and positive-index hypotheses are
-unchanged; no first-band repair, noGrid, terminal noncollision, supplied
+unchanged; no zero-time construction, noGrid, terminal noncollision, supplied
 descriptor alignment, local oracle acceptance, or operator closure is
 asserted or assumed.
 -/
@@ -139,7 +139,7 @@ private theorem strictPastCollisionWordPositiveBandReduction_segmentPiece_descri
   have ellPos : 0 < (ell : ℝ≥0) := by
     exact_mod_cast (lt_of_lt_of_le Nat.zero_lt_one ellPositive)
   let width : PositiveLayerWidth :=
-    ⟨query / (ell : ℝ≥0), div_pos ((mul_pos ellPos tau.2).trans_le band.1) ellPos⟩
+    ⟨query / (ell : ℝ≥0), div_pos (band.terminal_pos ellPositive) ellPos⟩
   have horizon : (ell : ℝ≥0) * width.1 = query :=
     mul_div_cancel₀ query (ne_of_gt ellPos)
   let source := regular.strictPastCollisionWordMoleculeData ell ellPositive width horizon.symm.le

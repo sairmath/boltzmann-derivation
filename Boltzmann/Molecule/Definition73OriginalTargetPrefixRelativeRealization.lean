@@ -25,7 +25,7 @@ bound as a sufficient specialization; no unconditional multilayer claim is
 made. Empty retained sets and atom-free particle lines remain included.
 
 The trajectory is the actual closed history's incoming free continuation,
-and the candidate uses the original tau and the printed positive band.
+and the candidate uses the original tau and the author-corrected positive band.
 This does not select or validate a history oracle, solve the zero-layer
 first band, identify the original unrestricted future, or assert a full
 molecule-data isomorphism preserving original links and line lifetimes.
@@ -85,10 +85,7 @@ def definition73OriginalTargetPrefixPrescribedCandidate_lineRealization :
     Definition317PositiveCandidateLineRealization labels Candidate := by
   refine { lineEquiv := LineEquiv, particleLabel_map := ?_ }
   intro segment
-  have queryPositive : 0 < query := by
-    have ellPositive : 0 < (prescribedEll : ℝ≥0) := by
-      exact_mod_cast (Nat.zero_lt_one.trans_le positive)
-    exact (mul_pos ellPositive tau.2).trans_le band.1
+  have queryPositive : 0 < query := band.terminal_pos positive
   have owner := (definition73OriginalTargetPrefixWordReduction_segmentPieceEquiv_spec
     hWF hC firstLayer labels presentations tau hepsilon state hregular hD hinjective query
       hd queryPositive segment).1

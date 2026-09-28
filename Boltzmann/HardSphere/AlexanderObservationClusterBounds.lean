@@ -53,10 +53,7 @@ theorem observation_clusterBounds_of_wordInvariant
   have gridAfter : reductionHorizon auxiliary T < S := by rwa [horizon]
   have gridBand : InPrescribedLayerBand 1 T (reductionHorizon auxiliary T) := by
     rw [horizon]
-    constructor
-    · simp
-    · norm_num
-      nlinarith [show (0 : ℝ≥0) ≤ T from zero_le]
+    exact InPrescribedLayerBand.of_first positiveTime le_rfl
   let prescribed : PrescribedTopologicalReduction auxiliary ε certificate.trajectory T
       (reductionHorizon auxiliary T) :=
     observationPrescribedReduction certificate actual parsed source 1 (Nat.le_refl 1) T

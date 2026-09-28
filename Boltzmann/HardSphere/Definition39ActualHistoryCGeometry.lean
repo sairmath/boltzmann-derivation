@@ -7,14 +7,13 @@ import Boltzmann.HardSphere.Definition317ActualGeometricDynamics
 
 For every genuine modified-dynamics certificate with a regular history,
 the SAME canonical chronological physical collision word admits a complete
-geometric C-reduction of the incoming continuation. All printed positive
-bands use the existing construction. The authorized partial first layer
+geometric C-reduction of the incoming continuation. All corrected positive
+bands use the existing construction. The partial first layer
 is obtained from its genuine closed word reduction, with unchanged event
 clocks, maximal pieces and side incidences at the original width.
 
-The terminal is never rounded to a grid. A floor is used privately only
-to exhibit an allowed positive band when the query exceeds the first
-width; no tie-breaking condition is imposed on the geometric predicate.
+The terminal is never rounded to a grid. Its unique positive layer count
+is the ceiling of query/width, as required by the author correction.
 No ambient molecule embedding, replay acceptance or molecule-data
 uniqueness is assumed or concluded. The zero query is the separate empty
 strict-history branch of Definition317GeometricPrefix.
@@ -54,7 +53,9 @@ def strictPastCollisionWordFirstBandCompletedReduction :
     norm_num [auxiliary]
   refine reduction.toCompletedPrescribedWithLayers target.layers target.links tau.1 query rfl tau.2
     horizon (regular.strictPastCollisionWordPrescribedMoleculeData_wellFormed 1 (by omega) tau)
-    (Or.inr ⟨rfl, queryPos, beforeGrid⟩) ?_
+    (by
+      change InCompletedPrescribedLayerBand 1 tau.1 query
+      exact ⟨le_rfl, by simpa using queryPos, by simpa using beforeGrid⟩) ?_
   intro atom
   rw [certificate.strictPastCollisionWordClosedReduction_eventTime]
   exact regular.strictPastCollisionWordPrescribedMoleculeData_layer_time 1 (by omega) tau atom
@@ -79,22 +80,13 @@ theorem exists_strictPastCollisionWordCompletedReduction :
         (regular.strictPastCollisionWordPrescribedMoleculeData ell positive tau) epsilon
         (historyFreeContinuation (restrictTrajectory certificate.trajectory query)) tau.1 query),
       ∀ atom, reduction.events.eventTime atom = regular.strictPastCollisionWordAtomTime atom := by
-  by_cases first : query ≤ tau.1
-  · exact ⟨1, by omega,
-      certificate.strictPastCollisionWordFirstBandCompletedReduction regular tau queryPos first,
-      certificate.strictPastCollisionWordFirstBandCompletedReduction_eventTime regular tau queryPos first⟩
-  · let ell := Nat.floor (query / tau.1)
-    have oneLe : (1 : ℝ≥0) ≤ query / tau.1 :=
-      (le_div_iff₀ tau.2).mpr (by simpa only [one_mul] using (le_of_not_ge first))
-    have positive : 1 ≤ ell := Nat.le_floor (by simpa only [Nat.cast_one] using oneLe)
-    have band : InPrescribedLayerBand ell tau.1 query := by
-      constructor
-      · exact (le_div_iff₀ tau.2).mp (Nat.floor_le (bot_le : 0 ≤ query / tau.1))
-      · have upper := (div_lt_iff₀ tau.2).mp (Nat.lt_floor_add_one (query / tau.1))
-        simpa only [Nat.cast_add, Nat.cast_one] using upper.le
-    exact ⟨ell, positive,
-      (certificate.strictPastCollisionWordPositiveBandReduction regular ell positive tau band).toCompleted,
-      certificate.strictPastCollisionWordPositiveBandReduction_eventTime regular ell positive tau band⟩
+  let ell : ℕ := ⌈query / tau.1⌉₊
+  have positiveBand := InPrescribedPositiveLayerBand.ceil tau.1 query tau.2 queryPos
+  have positive : 1 ≤ ell := positiveBand.1
+  have band : InPrescribedLayerBand ell tau.1 query := Or.inr positiveBand
+  exact ⟨ell, positive,
+    (certificate.strictPastCollisionWordPositiveBandReduction regular ell positive tau band).toCompleted,
+    certificate.strictPastCollisionWordPositiveBandReduction_eventTime regular ell positive tau band⟩
 
 end
 end Boltzmann.HardSphere.ModifiedDynamicsCertificate

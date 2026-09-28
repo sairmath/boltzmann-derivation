@@ -1,5 +1,14 @@
 # Molecule finite-combinatorics scope
 
+> **Definition 3.17 author correction (2026-09-28).** The earlier printed-band
+> and clipped-layer descriptions in this historical scope record are superseded:
+> positive queries use the unique `n >= 1` with `(n-1)*tau < t <= n*tau`,
+> candidate atoms inherit their original local layers exactly, and zero time
+> remains a separate repository convention. Event windows themselves remain
+> closed. The corrected source migration and verification status are recorded
+> in [the current correction note](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md);
+> earlier validation receipts apply only to their original source versions.
+
 Status: source semantics frozen; finite incidence identities, edge forms,
 oriented particle-line paths, line-end bijections, parent reachability,
 physical layer/root data, initial links, finite particle-line labelings, and
@@ -20,8 +29,8 @@ representative predicates and Definition-3.3 quotients over edge-identity
 multigraph layer structures.
 The current Definition 3.17 interface tests the literal incoming closed
 history against complete geometric C-prefix witnesses. It retains induced
-atom/edge/port incidence, every physical line, the clipped original local
-layers, the authorized partial first layer, and the empty prefix at zero.
+atom/edge/port incidence, every physical line, exact original local layers,
+the corrected positive ceiling band, and the separate empty prefix at zero.
 Acceptance and rejection are exact geometric conditions. Arbitrary input
 histories are not required to be descendant closed. The actual geometric
 prescription is constructed by the existing Alexander theorem; its collision

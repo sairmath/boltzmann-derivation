@@ -13,7 +13,7 @@ history has a genuine existing prescribed candidate on its incoming free
 continuation. Its unchanged strong relative certificate realizes EXACTLY
 the original reduction's strictly completed atoms, with every physical line
 and original atom layer retained. Its highest layer is the specified grid
-index, including a closed-band tie.
+index, with the author-corrected unique grid index.
 
 The original regular state and whole strict domain are obtained from actual
 initial genericity. The grid derives the retained-layer bound. Actual
@@ -22,7 +22,7 @@ history before taking its incoming continuation, so a collision at the
 query is never incorrectly inserted into the completed set.
 
 This is an actual relative candidate, not an oracle or a classification of
-every candidate. Nongrid positive bands and the zero-layer first band are
+every candidate. Nongrid positive bands and the separate zero-time branch are
 not asserted. There is no replacement of relative geometry by a replay
 success flag, no global future identification, and no fixed-root AE claim.
 -/
@@ -85,7 +85,7 @@ theorem ae_actualReduction_positiveGrid_relativePrefix
     exact actual.symm
   have band : InPrescribedLayerBand ell tau.1 query := by
     rw [grid]
-    exact ⟨le_rfl, mul_le_mul_of_nonneg_right (by exact_mod_cast Nat.le_succ ell) (bot_le)⟩
+    exact InPrescribedLayerBand.of_grid positive tau.2
   let candidate := wellFormed.definition73OriginalTargetPrefixPrescribedCandidate
     onlyC firstLayer labels presentations tau he state regular domain injective query
     r.dimension_at_least_two ell positive band

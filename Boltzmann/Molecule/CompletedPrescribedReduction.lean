@@ -2,18 +2,13 @@ import Boltzmann.Molecule.AssociatedPrescribedRelayer
 import Boltzmann.Molecule.Clusters
 
 /-!
-# The prescribed prefix convention including a partial first layer
+# Complete prescribed geometry with the author-corrected positive band
 
-Definition 3.17 and Footnote 6, arXiv:2408.07818v3, p.30. The printed
-positive bands are retained. A positive query before the first grid may
-also carry one physical layer, whose event window is [0,query]. This
-explicit completion of the first-band convention does not force a history
-with earlier collisions into the collision-free zero-layer alternative.
-
-The certificate retains every geometric field of the printed prescribed
-reduction, at the original width and actual query. Only its allowed band
-is extended. In particular it is not a replay-success certificate. The
-legacy printed-band definitions and their obstruction theorems are intact.
+The existing geometric certificate now uses exactly (ell-1)*tau < t <=
+ell*tau, including the unfinished first layer. Its event maps, maximal
+pieces, side incidence, particle ownership and closed event windows are
+unchanged. The historical `Completed` API is retained to reuse these
+constructions; it no longer extends a different printed-band convention.
 -/
 
 set_option autoImplicit false
@@ -26,11 +21,9 @@ open scoped NNReal
 
 noncomputable section
 
-/-- The printed band, or the positive partial first layer. Zero time is
-not inserted into the positive first-layer alternative. -/
-def InCompletedPrescribedLayerBand (ell : ℕ) (tau terminal : ℝ≥0) : Prop :=
-  InPrescribedLayerBand ell tau terminal ∨
-    (ell = 1 ∧ 0 < terminal ∧ terminal ≤ tau)
+/-- The corrected positive band. The historical API name is retained. -/
+abbrev InCompletedPrescribedLayerBand (ell : ℕ) (tau terminal : ℝ≥0) : Prop :=
+  InPrescribedPositiveLayerBand ell tau terminal
 
 /-- The complete prescribed geometry with the partial first layer allowed.
 Events, maximal pieces, side incidence, ownership and clocks are unchanged. -/
@@ -67,7 +60,7 @@ structure CompletedPrescribedTopologicalReduction {d N : ℕ} (data : MoleculeDa
     events.eventTime atom ∈
       prescribedLayerTimeWindow data tau terminal (data.layers.atomLayer atom)
 
-/-- Every existing printed-band reduction is retained with identical maps. -/
+/-- Every corrected positive reduction is retained with identical maps. -/
 def PrescribedTopologicalReduction.toCompleted {d N : ℕ} {data : MoleculeData}
     {epsilon : ℝ} {gamma : RawTrajectory d N} {tau terminal : ℝ≥0}
     (r : PrescribedTopologicalReduction data epsilon gamma tau terminal) :
@@ -76,7 +69,7 @@ def PrescribedTopologicalReduction.toCompleted {d N : ℕ} {data : MoleculeData}
   firstLayer_eq_one := r.firstLayer_eq_one
   epsilon_pos := r.epsilon_pos
   tau_pos := r.tau_pos
-  terminal_in_band := Or.inl r.terminal_in_band
+  terminal_in_band := r.positive_band
   moleculeWellFormed := r.moleculeWellFormed
   trajectoryAdmissible := r.trajectoryAdmissible
   segmentPieceEquiv := r.segmentPieceEquiv
@@ -86,6 +79,41 @@ def PrescribedTopologicalReduction.toCompleted {d N : ℕ} {data : MoleculeData}
   parent_time_order := r.parent_time_order
   sameLine_sameParticle := r.sameLine_sameParticle
   layer_time := r.layer_time
+
+/-- The former completion is now genuine prescribed geometry under the
+same author-corrected band. Every map and every geometric field is retained. -/
+def CompletedPrescribedTopologicalReduction.toPrescribed {d N : ℕ} {data : MoleculeData}
+    {epsilon : ℝ} {gamma : RawTrajectory d N} {tau terminal : ℝ≥0}
+    (r : CompletedPrescribedTopologicalReduction data epsilon gamma tau terminal) :
+    PrescribedTopologicalReduction data epsilon gamma tau terminal where
+  dimension_at_least_two := r.dimension_at_least_two
+  firstLayer_eq_one := r.firstLayer_eq_one
+  epsilon_pos := r.epsilon_pos
+  tau_pos := r.tau_pos
+  terminal_in_band := Or.inr r.terminal_in_band
+  moleculeWellFormed := r.moleculeWellFormed
+  trajectoryAdmissible := r.trajectoryAdmissible
+  segmentPieceEquiv := r.segmentPieceEquiv
+  events := r.events
+  collision_incidence := r.collision_incidence
+  overlap_incidence := r.overlap_incidence
+  parent_time_order := r.parent_time_order
+  sameLine_sameParticle := r.sameLine_sameParticle
+  layer_time := r.layer_time
+
+/-- Passing through the historical completed API changes no prescribed data. -/
+theorem PrescribedTopologicalReduction.toCompleted_toPrescribed
+    {d N : ℕ} {data : MoleculeData} {epsilon : ℝ}
+    {gamma : RawTrajectory d N} {tau terminal : ℝ≥0}
+    (r : PrescribedTopologicalReduction data epsilon gamma tau terminal) :
+    r.toCompleted.toPrescribed = r := rfl
+
+/-- Passing back to the completed API changes no geometric data. -/
+theorem CompletedPrescribedTopologicalReduction.toPrescribed_toCompleted
+    {d N : ℕ} {data : MoleculeData} {epsilon : ℝ}
+    {gamma : RawTrajectory d N} {tau terminal : ℝ≥0}
+    (r : CompletedPrescribedTopologicalReduction data epsilon gamma tau terminal) :
+    r.toPrescribed.toCompleted = r := rfl
 
 /-- Relayer a genuine associated reduction using the original physical
 clock and all its geometric maps, with only the horizon equality cast. -/

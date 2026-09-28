@@ -6,8 +6,8 @@ import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 
 ONE original-input conull set and ONE fixed actual named globally admissible
 C-reader give the exhaustive enabled-atom alternative for all candidates.
-The remaining initial-past branch has one of the two literal final local
-layers and a DIFFERENT retained original atom on the SAME unordered line
+The remaining initial-past branch lies in the literal final local
+layer and a DIFFERENT retained original atom on the SAME unordered line
 pair, with candidate event time equal to the original initial atom's clock.
 This necessary witness is not a bad-trajectory or nonzero-weight claim.
 -/
@@ -52,8 +52,7 @@ theorem ae_actualReduction_allO_final_initial_alias
         IsEnabledNextCollisionAtom deleted.target completed atom →
           IsEnabledNextCollisionAtom deleted.target (actual.completedBefore query) atom ∨
       (properDescendantsOf deleted.target atom = ∅ ∧ atom ∈ actual.completedBefore query ∧
-        ((deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi ∨
-          (deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi + 1) ∧
+        (deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi ∧
         ∃ other : RetainedSubmoleculeAtom deleted.target completed,
           other.1 ≠ atom ∧
           deleted.target.incidence.lineEndpoints actual.moleculeWellFormed.atomsHaveTwoBottomPorts other.1 =
@@ -95,8 +94,7 @@ theorem ae_actualReduction_allO_final_initial_alias
         IsEnabledNextCollisionAtom deleted.target completed atom →
           IsEnabledNextCollisionAtom deleted.target (actual.completedBefore query) atom ∨
       (properDescendantsOf deleted.target atom = ∅ ∧ atom ∈ actual.completedBefore query ∧
-        ((deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi ∨
-          (deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi + 1) ∧
+        (deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi ∧
         ∃ other : RetainedSubmoleculeAtom deleted.target completed,
           other.1 ≠ atom ∧
           deleted.target.incidence.lineEndpoints actual.moleculeWellFormed.atomsHaveTwoBottomPorts other.1 =

@@ -730,16 +730,14 @@ immutable evidence and all source hashes are retained in the source/handoff
 record. This closes the analytic argument for the specified concrete rule,
 not the remaining source carrier identification or prescribed constraints.
 
-The subsequent first-band obstruction has nine public declarations and
-passes all three actual-path strict checks, its individual real build and
-the unchanged full ten-check gate. Immutable evidence is in the
-source/handoff record. In particular,
-[`not_nonempty_semanticallyCertified_twoParticle_truncationContext`](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L156)
-has no supplied oracle or trajectory premise: it constructs the genuine
-two-particle collision and refutes the current context for every threshold.
-This establishes an exact contract obstruction rather than merely naming
-a missing semantic theorem. The proof does not modify the first-band
-definition or decide the independent atom/particle counting discrepancy.
+The historical first-band obstruction batch had nine public declarations
+and passed its original checks. Its former context-refutation declaration
+`not_nonempty_semanticallyCertified_twoParticle_truncationContext` is retired
+by the author's corrected positive band `(n-1)*tau < t <= n*tau`; the first
+partial layer is now layer one. See the [correction and retirement record](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+The genuine [two-particle admissible collision witness](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L92)
+remains proved. The historical check receipts certify their original
+versions, not a contradiction of the corrected positive-band context.
 
 ## BFK source aggregation and counting convention
 

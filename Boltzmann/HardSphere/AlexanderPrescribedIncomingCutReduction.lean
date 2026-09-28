@@ -39,13 +39,12 @@ theorem ModifiedDynamicsCertificate.parsedPrescribed_exists_incomingCutReduction
     (certificate : ModifiedDynamicsCertificate ε
       (alexanderPrescribedHistoryGoverningProperty data labels) Z)
     (source : data.WellFormed) (ell : ℕ) (positive : 1 ≤ ell)
-    (tau T : ℝ≥0) (duration : 0 < tau) (band : InPrescribedLayerBand ell tau T)
-    (aboveLower : (ell : ℝ≥0) * tau < T) :
+    (tau T : ℝ≥0) (duration : 0 < tau) (band : InPrescribedLayerBand ell tau T) :
     ∃ (U : ℝ≥0) (word : List (AlexanderBackwardPair data.incidence.lineCount))
         (completed : AtomSubmolecule data)
         (actual : ActualBackwardCollisionWord ε certificate.trajectory T word)
         (parsed : AlexanderPrescribedWordParse data labels word completed),
-      (ell : ℝ≥0) * tau < U ∧ U < T ∧ ¬ Boltzmann.HardSphere.CollisionAt ε certificate.trajectory U ∧
+      ((ell - 1 : ℕ) : ℝ≥0) * tau < U ∧ U < T ∧ ¬ Boltzmann.HardSphere.CollisionAt ε certificate.trajectory U ∧
       (∀ t : ℝ≥0, Boltzmann.HardSphere.CollisionAt ε certificate.trajectory t → (t < T ↔ t ≤ U)) ∧
       (observationMolecule actual parsed source ell positive tau).IsCMolecule ∧
       Nonempty (AtomSubmoleculeRealization data
@@ -56,9 +55,11 @@ theorem ModifiedDynamicsCertificate.parsedPrescribed_exists_incomingCutReduction
         alexanderPrescribedHistoryGoverningProperty data labels U (certificate.history U) pair =
           alexanderPrescribedHistoryGoverningProperty data labels T (certificate.history T) pair := by
   obtain ⟨U, after, earlier, free, exactLaw⟩ :=
-    certificate.parsedPrescribed_exists_incomingClosedCut aboveLower
+    certificate.parsedPrescribed_exists_incomingClosedCut
+      (band.positive_of_index_pos positive).2.1
   obtain ⟨word, completed, actual, parsed⟩ := certificate.parsedPrescribed_exists_actualPrefix T
-  have cutBand : InPrescribedLayerBand ell tau U := ⟨after.le, earlier.le.trans band.2⟩
+  have cutBand : InPrescribedLayerBand ell tau U :=
+    Or.inr ⟨positive, after, earlier.le.trans band.upper⟩
   exact ⟨U, word, completed, actual, parsed, after, earlier, free, exactLaw,
     observationMolecule_isCMolecule actual parsed source ell positive tau,
     ⟨observationRealization actual parsed source ell positive tau⟩,

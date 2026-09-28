@@ -1,5 +1,13 @@
 # Alexander and BFK source formalization
 
+> Definition 3.17 author correction verified on the author source snapshot:
+> the positive ceiling count and exact original local-layer inheritance supersede
+> the historical first-band obstructions and clipped predicate below. All 719
+> required strict checks, 348 public declaration audits and five boundary consumers
+> pass. See [the correction and exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+> Earlier receipts certify their original versions. Independent integration is
+> pending; Chapter 5 support identities and the proof of Proposition 3.25 remain separate.
+
 ## Superseding objective: both supplied TeX files in full
 
 The user corrected the scope after checkpoint `2ba3c40`: ordinary external

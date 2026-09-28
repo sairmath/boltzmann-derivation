@@ -46,17 +46,13 @@ theorem all_early_layers_mem
     (ambient.layers.atomLayer atom).1 - ambient.layers.bounds.ellLo + 1 < candidate.data.layers.bounds.ellHi
   have actualPast (a : ambient.incidence.Atom) (earlier : early a) : a ∈ whole.completedBefore query := by
     have eventUpper := (whole.layer_time a).2
-    have queryAfter : (candidate.data.layers.bounds.ellHi : ℝ≥0) * tau.1 ≤ query := by
-      rcases candidate.reduction.terminal_in_band with band | firstBand
-      · exact band.1
-      · have localPositive : 1 ≤ (ambient.layers.atomLayer a).1 - ambient.layers.bounds.ellLo + 1 := by omega
-        change _ < candidate.data.layers.bounds.ellHi at earlier
-        rw [firstBand.1] at earlier
-        omega
-    have layerBound : ((((ambient.layers.atomLayer a).1 - ambient.layers.bounds.ellLo + 1 : ℕ) : ℝ≥0) * tau.1) <
-        (candidate.data.layers.bounds.ellHi : ℝ≥0) * tau.1 :=
-      mul_lt_mul_of_pos_right (by exact_mod_cast earlier) tau.2
-    have timeBefore := eventUpper.trans_lt (layerBound.trans_le queryAfter)
+    have queryAfter := candidate.reduction.terminal_in_band.2.1
+    have layerBound : ((((ambient.layers.atomLayer a).1 - ambient.layers.bounds.ellLo + 1 : ℕ) : ℝ≥0) * tau.1) ≤
+        ((candidate.data.layers.bounds.ellHi - 1 : ℕ) : ℝ≥0) * tau.1 :=
+      mul_le_mul_of_nonneg_right (by exact_mod_cast (show
+        (ambient.layers.atomLayer a).1 - ambient.layers.bounds.ellLo + 1 ≤
+          candidate.data.layers.bounds.ellHi - 1 by change _ < _ at earlier; omega)) zero_le
+    have timeBefore := eventUpper.trans_lt (layerBound.trans_lt queryAfter)
     simpa only [AssociatedTopologicalReduction.completedBefore, Finset.mem_filter,
       Finset.mem_univ, true_and] using timeBefore
   let events := atomEquivActualCompleted admissible relative whole onlyC bounded

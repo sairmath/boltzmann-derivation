@@ -1,5 +1,14 @@
 # Hard-sphere trajectory scope
 
+> **Definition 3.17 author correction (2026-09-28).** The earlier printed-band
+> and clipped-layer descriptions in this historical scope record are superseded:
+> positive queries use the unique `n >= 1` with `(n-1)*tau < t <= n*tau`,
+> candidate atoms inherit their original local layers exactly, and zero time
+> remains a separate repository convention. Event windows themselves remain
+> closed. The corrected source migration and verification status are recorded
+> in [the current correction note](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md);
+> earlier validation receipts apply only to their original source versions.
+
 Status: source semantics frozen; the original, modified, extended, and
 conditional truncated-dynamics interfaces, Proposition 4.5 specification,
 Definition-4.6/Proposition-4.7 domain interface, partial dynamics, and

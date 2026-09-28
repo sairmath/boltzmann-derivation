@@ -84,9 +84,8 @@ theorem ModifiedDynamicsCertificate.parsedPrescribed_exists_fixedLayerCandidate
         (candidate : CMoleculeReductionCandidate d data.incidence.lineCount ell ε certificate.trajectory tau),
       candidate.data.incidence = incidence data completed ∧
       Nonempty (AtomSubmoleculeRealization data candidate.data completed) := by
-  have band : InPrescribedLayerBand ell tau ((ell : ℝ≥0) * tau) := by
-    refine ⟨le_rfl, mul_le_mul_of_nonneg_right ?_ zero_le⟩
-    exact_mod_cast Nat.le_succ ell
+  have band : InPrescribedLayerBand ell tau ((ell : ℝ≥0) * tau) :=
+    InPrescribedLayerBand.of_grid positive duration
   obtain ⟨S, word, completed, actual, parsed, _after, isC, realization, ⟨reduction⟩⟩ :=
     certificate.parsedPrescribed_exists_observationReduction source ell positive tau
       ((ell : ℝ≥0) * tau) duration band

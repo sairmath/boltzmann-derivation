@@ -7,9 +7,9 @@ import Boltzmann.HardSphere.Section5ActualGeometricEarlyCoverage
 ONE original-input conull set and ONE named globally admissible actual
 C-reader precede every query, candidate and enabled original atom. Every
 such atom is actually enabled, or is already past, has no proper original
-descendants, and its original local layer is the candidate's final layer
-or the next one. The strict domain is derived from the actual original
-physical theorem. Neither allowed terminal band choice is removed.
+descendants, and its original local layer is the candidate's final layer.
+The strict domain is derived from the actual original physical theorem,
+and the layer count uses the author-corrected unique positive band.
 -/
 
 set_option autoImplicit false
@@ -21,8 +21,8 @@ open Definition317RelativeFinalInitialGate
 open scoped NNReal
 noncomputable section
 
-/-- The exhaustive enabled-atom alternative is localized to its two
-possible final original local layers on ONE original-input conull set,
+/-- The exhaustive enabled-atom alternative is localized to the
+final original local layer on ONE original-input conull set,
 after fixing ONE actual named C-reader before all candidate choices.
 The residual initial-past branch remains explicit. -/
 theorem ae_actualReduction_allO_final_initial_gate
@@ -52,8 +52,7 @@ theorem ae_actualReduction_allO_final_initial_gate
         IsEnabledNextCollisionAtom deleted.target completed atom →
           IsEnabledNextCollisionAtom deleted.target (actual.completedBefore query) atom ∨
       (properDescendantsOf deleted.target atom = ∅ ∧ atom ∈ actual.completedBefore query ∧
-        ((deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi ∨
-          (deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi + 1)) := by
+        (deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi) := by
   let sourceWF := deleted.deletion.source_wellFormed
   let targetLabels := deleted.deletion.transportNormalizedLineLabeling labels
   let selected := alexanderModifiedDynamicsRegularRealization hd positive
@@ -89,8 +88,7 @@ theorem ae_actualReduction_allO_final_initial_gate
         IsEnabledNextCollisionAtom deleted.target completed atom →
           IsEnabledNextCollisionAtom deleted.target (actual.completedBefore query) atom ∨
       (properDescendantsOf deleted.target atom = ∅ ∧ atom ∈ actual.completedBefore query ∧
-        ((deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi ∨
-          (deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi + 1)) := by
+        (deleted.target.layers.atomLayer atom).1 - deleted.target.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi) := by
     subst history
     intro candidate completed relative atom ready
     exact enabled_actual_or_final_initial_past admissible relative actual deleted.isCMolecule

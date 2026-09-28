@@ -11,7 +11,9 @@ induced incidence therefore retains every descendant path below an early
 atom. Strict candidate clocks preserve those paths. Induction on the finite
 physical event order and uniqueness of an enabled atom for a given pair
 then fixes the exact original identity of every early matched atom.
-The final clipped layer and higher ambient layers remain unrestricted.
+This theorem asserts identity only in earlier layers. The corrected
+relative predicate excludes higher-layer aliases, while atom identities
+inside the final partial layer require a separate argument.
 -/
 
 set_option autoImplicit false

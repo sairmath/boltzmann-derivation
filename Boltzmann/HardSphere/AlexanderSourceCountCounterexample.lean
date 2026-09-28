@@ -109,7 +109,7 @@ theorem exists_threeParticle_positiveHistory_countGate_discrepancy
     rw [carrier]
     exact (Set.finite_singleton 1).inter_of_left (Iio 2)
   obtain ⟨view, witness, comparisons⟩ := certificate.finiteIncoming_exists_positiveHistoryGate
-    finite 1 (by norm_num) 1 (by norm_num) (by norm_num [InPrescribedLayerBand])
+    finite 2 (by norm_num) 1 (by norm_num) (by norm_num [InPrescribedLayerBand, InPrescribedPositiveLayerBand])
   have comparison (cap Gamma : ℕ) :
       Definition43ClusterGate .particleLineCount cap Gamma (.positiveLayers view)
         (distinctParticlePair 0 2 (by decide)) ↔ 3 ≤ cap :=

@@ -1,5 +1,13 @@
 # Statement review and freeze ledger
 
+> Definition 3.17 author correction verified on the author source snapshot:
+> the positive ceiling count and exact original local-layer inheritance supersede
+> the historical first-band obstructions and clipped predicate below. All 719
+> required strict checks, 348 public declaration audits and five boundary consumers
+> pass. See [the correction and exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+> Earlier receipts certify their original versions. Independent integration is
+> pending; Chapter 5 support identities and the proof of Proposition 3.25 remain separate.
+
 ## C889: actual selected-bottom statements under development
 
 C889 production session14171 completed and was reaped with actual exit0:

@@ -17,9 +17,10 @@ atom-submolecule certificates realize the original STRICT completed set,
 agree on every atom-incident line, and retain the exact clipped layer
 formula at the SAME original atom. No grid assumption is used.
 
-The formula is min ell originalLayer. It does not assert the uncapped field
-of Definition317PositiveCandidateSubmoleculeRealization: that stronger field
-need not hold at a nongrid query. No new relative-view record is introduced.
+This helper exposes the formula min ell originalLayer. The corrected band
+puts the query at or before ell*tau, so the actual geometric-prefix reader
+derives that the clamp is inactive from these same original atoms' times.
+No new relative-view record is introduced.
 This constructs the actual candidate and its geometry, not a history oracle,
 arbitrary-candidate uniqueness, a zero-layer first-band reduction, or a
 fixed-root AE statement. A query collision remains outside the strict set.

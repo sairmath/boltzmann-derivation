@@ -23,7 +23,7 @@ noncomputable section
 
 /-- Every residual gate identifies a concrete different retained original
 atom on the same original pair, whose candidate clock is the initial atom's
-actual clock. The original final-layer alternatives and every original
+actual clock. The corrected final-layer equality and every original
 identity remain visible; no nonzero physical weight or failure is asserted. -/
 theorem enabled_actual_or_final_initial_alias
     {d : ℕ} {ambient : MoleculeData} {epsilon : ℝ} {tau : PositiveLayerWidth} {query : ℝ≥0}
@@ -42,8 +42,7 @@ theorem enabled_actual_or_final_initial_alias
     (ready : IsEnabledNextCollisionAtom ambient completed atom) :
     IsEnabledNextCollisionAtom ambient (whole.completedBefore query) atom ∨
       (properDescendantsOf ambient atom = ∅ ∧ atom ∈ whole.completedBefore query ∧
-        ((ambient.layers.atomLayer atom).1 - ambient.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi ∨
-          (ambient.layers.atomLayer atom).1 - ambient.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi + 1) ∧
+        (ambient.layers.atomLayer atom).1 - ambient.layers.bounds.ellLo + 1 = candidate.data.layers.bounds.ellHi ∧
         ∃ other : RetainedSubmoleculeAtom ambient completed,
           other.1 ≠ atom ∧
           ambient.incidence.lineEndpoints whole.moleculeWellFormed.atomsHaveTwoBottomPorts other.1 =

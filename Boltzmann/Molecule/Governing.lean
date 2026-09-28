@@ -1,4 +1,4 @@
-import Boltzmann.Molecule.AssociatedTransport
+import Boltzmann.Molecule.PrescribedLayerBand
 import Boltzmann.Molecule.CMoleculeReduction
 import Boltzmann.Molecule.OSurgery
 import Boltzmann.Molecule.Submolecule
@@ -30,11 +30,11 @@ There are two deliberately visible construction boundaries.
   the responsibility of the supplied reduction relation, not an extra field
   silently inserted into the gate.
 
-Footnote 6 changes Definition 3.8's last layer window.  The structures below
-spell out that change: when the terminal time belongs to
-`[ell * tau, (ell + 1) * tau]`, all earlier layers retain their usual closed
-windows, while the final layer uses `[(ell - 1) * tau, terminal]`.  Both ends
-of the printed band are inclusive, so no boundary convention is invented.
+The author corrected Footnote 6: at positive time the highest physical
+layer n satisfies (n-1) * tau < terminal <= n * tau. Earlier layers keep
+their usual closed windows, and the final layer is [(n-1)*tau,terminal].
+A positive grid time k*tau has exactly k layers. Zero time remains a
+separate repository convention, not a newly asserted author clarification.
 
 Finally, the last paragraph of Definition 3.17 is represented by the typed
 relation `AllODeletion`: a general molecule delegates its prescription to a
@@ -56,39 +56,19 @@ noncomputable section
 def prescribedReductionTimeWindow (terminal : ℝ≥0) : Set ℝ≥0 :=
   Set.Icc 0 terminal
 
-/-- Footnote 6's closed band for an explicitly supplied number of completed
-layers.
-
-The layer count is a relational witness, not a floor function of time.  This
-matters at `terminal = k * tau`, where the printed closed intervals overlap. -/
-def InPrescribedLayerBand (layerCount : ℕ) (tau terminal : ℝ≥0) : Prop :=
-  ((layerCount : ℝ≥0) * tau) ≤ terminal ∧
-    terminal ≤ (((layerCount + 1 : ℕ) : ℝ≥0) * tau)
-
-/-- An explicit admissible prefix-layer index.  No canonical index is chosen
-at the overlapping endpoints of Footnote 6. -/
+/-- The unique admissible physical prefix index, with a separate zero-time case. -/
 abbrev PrescribedPrefixLayerIndex (tau terminal : ℝ≥0) :=
   {layerCount : ℕ // InPrescribedLayerBand layerCount tau terminal}
 
-/-- Footnote 6's hypothesis that `terminal` lies in the time band belonging
-to the displayed highest layer of the partial C-molecule.
-
-The relation is intentionally closed at both endpoints, exactly as printed.
-At a multiple of `tau`, adjacent layer counts may both satisfy a closed-band
-statement; this definition makes no unprinted tie-breaking choice. -/
+/-- The author-corrected terminal band for the displayed highest physical layer. -/
 def InPrescribedTerminalBand (data : MoleculeData) (tau terminal : ℝ≥0) :
     Prop :=
   InPrescribedLayerBand data.layers.bounds.ellHi tau terminal
 
-/-- The zero-layer alternative in Footnote 6, needed on the first band
-`[0,tau]` before any collision has entered the C-reduction.
-
-`LayerBounds` cannot represent zero physical layers.  This separate
-full-trajectory certificate therefore records the zero-layer case without
-fabricating a nonempty layer interval.  Absence of C-atoms is expressed as
-absence of collision occurrences; overlaps need not be absent because a
-C-reduction ignores them.  As with the positive-layer structure below, a
-history-local terminal-endpoint bridge is not claimed. -/
+/-- The separate zero-time alternative. `LayerBounds` cannot represent
+zero physical layers. This full-trajectory certificate retains the closed
+collision and maximal-piece fields of the existing zero-time convention;
+positive first-layer histories use the positive reduction below. -/
 structure ZeroLayerPrescribedTopologicalReduction {d N : ℕ}
     (epsilon : ℝ) (gamma : RawTrajectory d N) (tau terminal : ℝ≥0) where
   dimension_at_least_two : 2 ≤ d
@@ -104,6 +84,12 @@ structure ZeroLayerPrescribedTopologicalReduction {d N : ℕ}
     (linePieceEquiv particle).1.particle = particle
 
 namespace ZeroLayerPrescribedTopologicalReduction
+
+/-- A zero-layer certificate is confined to the zero-time branch. -/
+theorem terminal_eq_zero {d N : ℕ} {epsilon : ℝ}
+    {gamma : RawTrajectory d N} {tau terminal : ℝ≥0}
+    (reduction : ZeroLayerPrescribedTopologicalReduction epsilon gamma tau terminal) :
+    terminal = 0 := InPrescribedLayerBand.zero_iff.mp reduction.terminal_in_band
 
 /-- A zero-layer prefix has no collision occurrence in its closed history
 window. -/
@@ -278,6 +264,21 @@ theorem one_le_highestLayer {d N : ℕ} {data : MoleculeData}
     1 ≤ data.layers.bounds.ellHi := by
   rw [← reduction.firstLayer_eq_one]
   exact data.layers.bounds.nonempty
+
+/-- The actual positive reduction carries the corrected positive band. -/
+theorem positive_band {d N : ℕ} {data : MoleculeData}
+    {epsilon : ℝ} {gamma : RawTrajectory d N} {tau terminal : ℝ≥0}
+    (reduction : PrescribedTopologicalReduction data epsilon gamma tau terminal) :
+    InPrescribedPositiveLayerBand data.layers.bounds.ellHi tau terminal :=
+  InPrescribedLayerBand.positive_of_index_pos reduction.terminal_in_band
+    reduction.one_le_highestLayer
+
+/-- A positive reduction has the unique ceiling layer count. -/
+theorem highestLayer_eq_ceil {d N : ℕ} {data : MoleculeData}
+    {epsilon : ℝ} {gamma : RawTrajectory d N} {tau terminal : ℝ≥0}
+    (reduction : PrescribedTopologicalReduction data epsilon gamma tau terminal) :
+    data.layers.bounds.ellHi = ⌈terminal / tau⌉₊ :=
+  InPrescribedLayerBand.index_eq_ceil reduction.terminal_in_band reduction.tau_pos
 
 /-- Every recorded event lies in the literal prefix `[0,terminal]`. -/
 theorem eventTime_mem_prefix {d N : ℕ} {data : MoleculeData}

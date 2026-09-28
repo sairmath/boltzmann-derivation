@@ -9,8 +9,9 @@ Locked source: Definitions 3.8--3.9 and 3.17, including Footnote 6,
 arXiv:2408.07818v3, pp.28--30. This uses the authorized partial first
 layer and the literal incoming-history continuation. A relative witness
 contains the EXISTING full geometric reduction, all-particle line map and
-induced atom/edge/port realization. Its atom layers are the original local
-layers clipped only at the candidate's final layer.
+induced atom/edge/port realization. Its atom layers are exactly the original
+local layers. Definition 8.1(3)'s induced subset retains each original
+atom's layer; it does not move future atoms into the current last layer.
 
 The predicate ranges over every geometric relative witness. In particular
 it does not impose descendant closure on an arbitrary input history, or
@@ -34,8 +35,8 @@ open scoped NNReal
 
 noncomputable section
 
-/-- Relative geometry with the completed Footnote-6 convention. The
-induced incidence is unchanged; only the last displayed layer is clipped.
+/-- Relative geometry with the corrected Footnote-6 convention. The
+induced incidence and original atom layers are inherited exactly.
 The original lowest layer is translated to local layer one. -/
 structure CompletedPrescribedCandidateSubmoleculeRealization
     {d : ℕ} {ambient : MoleculeData} {epsilon : ℝ} {tau terminal : ℝ≥0}
@@ -48,13 +49,43 @@ structure CompletedPrescribedCandidateSubmoleculeRealization
   ambientLowestLayerPositive : 1 ≤ ambient.layers.bounds.ellLo
   atomLayer_map : ∀ atom : RetainedSubmoleculeAtom ambient completed,
     (candidate.data.layers.atomLayer (submoleculeRealization.atomEquiv atom)).1 =
-      min candidate.data.layers.bounds.ellHi
-        ((ambient.layers.atomLayer atom.1).1 - ambient.layers.bounds.ellLo + 1)
+      (ambient.layers.atomLayer atom.1).1 - ambient.layers.bounds.ellLo + 1
   atomIncidentLine_map : ∀ line : AtomIncidentTargetLine candidate.data,
     lineRealization.lineEquiv line.1 = submoleculeRealization.lineSource line
 
+/-- Exact layer inheritance excludes every future-layer alias, for every
+relative witness admitted by the actual geometric gate. -/
+theorem CompletedPrescribedCandidateSubmoleculeRealization.retained_localLayer_le
+    {d : ℕ} {ambient : MoleculeData} {epsilon : ℝ} {tau terminal : ℝ≥0}
+    {labels : NormalizedLineLabeling ambient.incidence}
+    {gamma : RawTrajectory d ambient.incidence.lineCount}
+    {candidate : CompletedPrescribedCMoleculeReductionCandidate epsilon gamma tau terminal}
+    {completed : AtomSubmolecule ambient}
+    (relative : CompletedPrescribedCandidateSubmoleculeRealization labels candidate completed)
+    (atom : RetainedSubmoleculeAtom ambient completed) :
+    (ambient.layers.atomLayer atom.1).1 - ambient.layers.bounds.ellLo + 1 ≤
+      candidate.data.layers.bounds.ellHi := by
+  rw [← relative.atomLayer_map atom]
+  exact (candidate.data.layers.atomLayer (relative.submoleculeRealization.atomEquiv atom)).le_upper
+
+/-- The earlier clipped readback follows from exact inheritance because
+the clamp is inactive. The former wider predicate is not asserted equivalent. -/
+theorem CompletedPrescribedCandidateSubmoleculeRealization.atomLayer_map_clipped
+    {d : ℕ} {ambient : MoleculeData} {epsilon : ℝ} {tau terminal : ℝ≥0}
+    {labels : NormalizedLineLabeling ambient.incidence}
+    {gamma : RawTrajectory d ambient.incidence.lineCount}
+    {candidate : CompletedPrescribedCMoleculeReductionCandidate epsilon gamma tau terminal}
+    {completed : AtomSubmolecule ambient}
+    (relative : CompletedPrescribedCandidateSubmoleculeRealization labels candidate completed)
+    (atom : RetainedSubmoleculeAtom ambient completed) :
+    (candidate.data.layers.atomLayer (relative.submoleculeRealization.atomEquiv atom)).1 =
+      min candidate.data.layers.bounds.ellHi
+        ((ambient.layers.atomLayer atom.1).1 - ambient.layers.bounds.ellLo + 1) := by
+  rw [min_eq_right (relative.retained_localLayer_le atom)]
+  exact relative.atomLayer_map atom
+
 /-- Keep an existing positive-band candidate with every geometric map
-unchanged. The wider convention also admits the partial first layer. -/
+unchanged. Both APIs use the same corrected physical-layer convention. -/
 def PrescribedCMoleculeReductionCandidate.toCompleted
     {d N : ℕ} {epsilon : ℝ} {gamma : RawTrajectory d N} {tau terminal : ℝ≥0}
     (candidate : PrescribedCMoleculeReductionCandidate epsilon gamma tau terminal) :
@@ -74,6 +105,28 @@ def Definition317PositiveCandidateLineRealization.toCompleted
   lineEquiv := lines.lineEquiv
   particleLabel_map := lines.particleLabel_map
 
+/-- The original exact relative certificate supplies the corrected
+geometric gate with all incidence, line and layer maps unchanged. -/
+def Definition317PositiveCandidateSubmoleculeRealization.toCompleted
+    {d : ℕ} {ambient : MoleculeData} {epsilon : ℝ} {tau terminal : ℝ≥0}
+    {labels : NormalizedLineLabeling ambient.incidence}
+    {gamma : RawTrajectory d ambient.incidence.lineCount}
+    {candidate : PrescribedCMoleculeReductionCandidate epsilon gamma tau terminal}
+    {completed : AtomSubmolecule ambient}
+    (relative : Definition317PositiveCandidateSubmoleculeRealization labels candidate completed) :
+    CompletedPrescribedCandidateSubmoleculeRealization labels candidate.toCompleted completed where
+  lineRealization := relative.lineRealization.toCompleted
+  submoleculeRealization := relative.submoleculeRealization
+  ambientLowestLayerPositive := relative.ambientLowestLayerPositive
+  atomLayer_map := by
+    intro atom
+    have inherited := relative.atomLayer_map atom
+    have lowest := relative.ambientLowestLayerPositive
+    have lower := (ambient.layers.atomLayer atom.1).lower_le
+    change (candidate.data.layers.atomLayer (relative.submoleculeRealization.atomEquiv atom)).1 = _
+    omega
+  atomIncidentLine_map := relative.atomIncidentLine_map
+
 /-- A genuine completed positive candidate necessarily has positive query
 time. This does not force a colliding first-band history to be empty. -/
 theorem CompletedPrescribedTopologicalReduction.terminal_pos
@@ -81,14 +134,7 @@ theorem CompletedPrescribedTopologicalReduction.terminal_pos
     {gamma : RawTrajectory d N} {tau terminal : ℝ≥0}
     (reduction : CompletedPrescribedTopologicalReduction data epsilon gamma tau terminal) :
     0 < terminal := by
-  rcases reduction.terminal_in_band with band | first
-  · have highest : 1 ≤ data.layers.bounds.ellHi := by
-      rw [← reduction.firstLayer_eq_one]
-      exact data.layers.bounds.nonempty
-    have positive : 0 < (data.layers.bounds.ellHi : ℝ≥0) := by
-      exact_mod_cast (Nat.zero_lt_one.trans_le highest)
-    exact (mul_pos positive reduction.tau_pos).trans_le band.1
-  · exact first.2.1
+  exact reduction.terminal_in_band.terminal_pos
 
 /-- The literal relative C-prefix relation on a supplied closed history.
 At a positive time the witness is full geometry, never a replay flag.

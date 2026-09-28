@@ -5,12 +5,12 @@ import Boltzmann.Molecule.Definition317FirstBandPrefixGeometry
 /-!
 # Actual reductions supply the corrected geometric relative prefix
 
-The existing actual positive-band construction has precisely the clipped
-atom layers required by the geometric prescription. The partial first
-layer uses the existing first-band reduction with the existing induced
-atom/edge/port realization. All physical lines, including untouched ones,
-are retained. This strengthens the atom-only first-band reader to a full
-relative incidence witness when the original molecule is full.
+The existing actual positive-band construction preserves the original atom
+layers: every retained original event is strictly before the query, which
+is at most the final grid endpoint. Its auxiliary layer clamp is therefore
+inactive. The partial first layer specializes this same construction.
+All physical lines, including untouched ones, and the existing induced
+atom/edge/port realization are retained.
 
 One ordinary initial-volume conull set precedes every actual reduction,
 query and band. Fullness and original lowest layer one are explicit in
@@ -29,8 +29,8 @@ open scoped NNReal
 
 noncomputable section
 
-/-- Actual positive-band geometry satisfies the corrected relative
-predicate, including its exact original clipped layer at each atom. -/
+/-- Actual positive-band geometry satisfies exact original layer
+inheritance, derived from the same retained original atoms' event times. -/
 theorem ae_actualReduction_positiveBand_geometricPrefix
     {data : MoleculeData} {d : ℕ}
     (schedule : data.incidence.Definition73AtomLinearization)
@@ -51,7 +51,7 @@ theorem ae_actualReduction_positiveBand_geometricPrefix
   filter_upwards [schedule.ae_actualReduction_positiveBand_prefixGeometry
     wellFormed onlyC full firstLayer labels presentations hd he tau] with initial geometry
   intro gamma r initialized named query ell positive band bounded
-  obtain ⟨candidate, highest, lines, atoms, layers, owners⟩ :=
+  obtain ⟨candidate, _, lines, atoms, layers, owners⟩ :=
     geometry gamma r initialized named query ell positive band bounded
   refine Or.inr ⟨candidate.toCompleted, ⟨{
     lineRealization := lines.toCompleted
@@ -64,11 +64,22 @@ theorem ae_actualReduction_positiveBand_geometricPrefix
     simpa only [firstLayer] using (data.layers.atomLayer atom.1).lower_le
   have offset : (data.layers.atomLayer atom.1).1 - data.layers.bounds.ellLo + 1 =
       (data.layers.atomLayer atom.1).1 := by omega
-  exact (layers atom).trans (congrArg₂ min highest.symm offset.symm)
+  have bound : (data.layers.atomLayer atom.1).1 ≤ ell := by
+    by_contra outside
+    have index : ell ≤ (data.layers.atomLayer atom.1).1 - data.layers.bounds.ellLo := by
+      omega
+    have past : r.events.eventTime atom.1 < query := by
+      simpa only [AssociatedTopologicalReduction.completedBefore, Finset.mem_filter,
+        Finset.mem_univ, true_and] using atom.2
+    have lower := (r.layer_time atom.1).1
+    have scaled : (ell : ℝ≥0) * tau.1 ≤
+        (((data.layers.atomLayer atom.1).1 - data.layers.bounds.ellLo : ℕ) : ℝ≥0) * tau.1 :=
+      mul_le_mul_of_nonneg_right (by exact_mod_cast index) zero_le
+    exact (not_lt_of_ge (scaled.trans lower)) (past.trans_le band.upper)
+  exact (layers atom).trans ((min_eq_right bound).trans offset.symm)
 
-/-- The partial first band also has the COMPLETE induced atom/edge/port
-geometry on the same physical history. Only the old positive-band lower
-bound is replaced by the authorized partial-first-layer convention. -/
+/-- The partial first band specializes the same complete geometric
+construction, with the same original incidence and physical history. -/
 theorem ae_actualReduction_firstBand_geometricPrefix
     {data : MoleculeData} {d : ℕ}
     (schedule : data.incidence.Definition73AtomLinearization)
@@ -85,57 +96,11 @@ theorem ae_actualReduction_firstBand_geometricPrefix
           query ≤ associatedTransportTime data tau.1 →
           Definition317GeometricPrefix (epsilon := epsilon) tau.1 labels
             (restrictTrajectory gamma query) (r.completedBefore query) := by
-  filter_upwards
-    [schedule.ae_definition73PhysicalInitial_actualReduction_regularContact_domain_injective
-      wellFormed.linePathWellFormed presentations hd he tau] with initial generic
-  intro gamma r initialized labelEq query queryPos beforeGrid queryBound
-  obtain ⟨regular, domain, injective⟩ := generic gamma r initialized
-  let state := (r.absoluteClockEdgePhase, r.absoluteClockAtomTimes)
-  let assembly := wellFormed.linePathWellFormed.definition73AssembledTrajectory
-    labels state.1 state.2
-  have originZero : r.realClockOrigin = 0 := by
-    simp only [AssociatedTopologicalReduction.realClockOrigin, firstLayer,
-      Nat.cast_one, sub_self, zero_mul]
-  have phases : r.absoluteClockEdgePhase = r.localClockEdgePhase := by
-    funext edge
-    simp only [AssociatedTopologicalReduction.absoluteClockEdgePhase,
-      originZero, neg_zero, Kinetic.freeTransport_zero]
-  have times : r.absoluteClockAtomTimes = fun atom => (r.events.eventTime atom : ℝ) := by
-    funext atom
-    simp only [AssociatedTopologicalReduction.absoluteClockAtomTimes, originZero, add_zero]
-  have historyEq : restrictTrajectory assembly query = restrictTrajectory gamma query := by
-    funext time
-    have actual := r.eqOn_definition73AssembledTrajectory_localClock
-      ⟨time.property.1, time.property.2.trans queryBound⟩
-    rw [labelEq, ← phases, ← times] at actual
-    exact actual.symm
-  have completed : Finset.univ.filter (fun atom : data.incidence.Atom =>
-      state.2 atom < (query : ℝ)) = r.completedBefore query := by
-    simp only [state, times, AssociatedTopologicalReduction.completedBefore, NNReal.coe_lt_coe]
-  rw [← historyEq, ← completed]
-  let candidate := wellFormed.firstBandOriginalTargetPrefixCandidate
-    onlyC firstLayer labels presentations tau he state regular domain injective query
-      r.dimension_at_least_two queryPos beforeGrid
-  let atoms := wellFormed.definition73OriginalTargetPrefixSubmoleculeRealization
-    onlyC firstLayer labels presentations tau he state regular domain injective query
-      full 1 (by omega)
-  refine Or.inr ⟨candidate, ⟨{
-    lineRealization := wellFormed.firstBandOriginalTargetPrefixCandidate_lineRealization
-      onlyC firstLayer labels presentations tau he state regular domain injective query
-        r.dimension_at_least_two queryPos beforeGrid
-    submoleculeRealization := atoms
-    ambientLowestLayerPositive := by omega
-    atomLayer_map := ?_
-    atomIncidentLine_map := by intro line; rfl }⟩⟩
-  intro atom
-  have originalPositive : 1 ≤ (data.layers.atomLayer atom.1).1 := by
-    simpa only [firstLayer] using (data.layers.atomLayer atom.1).lower_le
-  have targetOne : (candidate.data.layers.atomLayer (atoms.atomEquiv atom)).1 = 1 :=
-    Nat.le_antisymm (candidate.data.layers.atomLayer (atoms.atomEquiv atom)).le_upper
-      (candidate.data.layers.atomLayer (atoms.atomEquiv atom)).lower_le
-  have localPositive : 1 ≤
-      (data.layers.atomLayer atom.1).1 - data.layers.bounds.ellLo + 1 := by omega
-  exact targetOne.trans (min_eq_left localPositive).symm
+  filter_upwards [schedule.ae_actualReduction_positiveBand_geometricPrefix
+    wellFormed onlyC full firstLayer labels presentations hd he tau] with initial geometry
+  intro gamma r initialized named query positive bounded horizon
+  exact geometry gamma r initialized named query 1 (by omega)
+    (InPrescribedLayerBand.of_first positive bounded) horizon
 
 end
 end Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization

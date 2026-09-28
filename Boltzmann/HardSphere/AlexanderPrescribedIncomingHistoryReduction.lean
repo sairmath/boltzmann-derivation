@@ -53,9 +53,7 @@ theorem ModifiedDynamicsCertificate.parsedPrescribed_exists_incomingHistoryReduc
         (observationMolecule actual parsed source ell positive tau) ε stopped.trajectory tau T) ∧
       Nonempty (Definition43HistoryReductionWitness (tau := tau) (certificate.history T)
         (.positiveLayers (observationPrefixView actual parsed source ell positive tau))) := by
-  have positiveIndex : 0 < (ell : ℝ≥0) := by
-    exact_mod_cast (lt_of_lt_of_le Nat.zero_lt_one positive)
-  have positiveTime : 0 < T := (mul_pos positiveIndex duration).trans_le band.1
+  have positiveTime : 0 < T := band.terminal_pos positive
   obtain ⟨stopped, history, carrier⟩ := certificate.exists_incomingFreeContinuation positiveTime
     (certificate.parsedPrescribedCollisionCount_le_without_exceptionalPremise.1.inter_of_left (Iio T))
   obtain ⟨word, completed, incoming, parsed⟩ := certificate.parsedPrescribed_exists_actualPrefix T

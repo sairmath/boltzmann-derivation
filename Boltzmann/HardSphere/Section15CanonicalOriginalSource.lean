@@ -66,14 +66,11 @@ private def originalGridPrescribedReduction
       parent_time_order := reduction.parent_time_order
       sameLine_sameParticle := reduction.sameLine_sameParticle
       layer_time := ?_ }
-  · unfold InPrescribedTerminalBand InPrescribedLayerBand
+  · unfold InPrescribedTerminalBand
     rw [associatedTransportTime_eq_reductionHorizon_of_ellLo_eq_one firstLayer]
-    change (data.layers.bounds.ellHi : ℝ≥0) * tau ≤
-        (data.layers.bounds.ellHi : ℝ≥0) * tau ∧
-      (data.layers.bounds.ellHi : ℝ≥0) * tau ≤
-        ((data.layers.bounds.ellHi + 1 : ℕ) : ℝ≥0) * tau
-    refine ⟨le_rfl, mul_le_mul_of_nonneg_right ?_ (show 0 ≤ tau from bot_le)⟩
-    exact_mod_cast Nat.le_succ data.layers.bounds.ellHi
+    apply InPrescribedLayerBand.of_grid _ reduction.tau_pos
+    rw [← firstLayer]
+    exact data.layers.bounds.nonempty
   · intro atom
     rw [originalGrid_prescribedLayerTimeWindow firstLayer]
     rw [← associatedLayerTimeWindow_eq_layerTimeWindow_of_ellLo_eq_one firstLayer]

@@ -49,9 +49,7 @@ theorem ModifiedDynamicsCertificate.finiteIncoming_exists_incomingHistoryReducti
       collisionTimes ε stopped.trajectory = collisionTimes ε certificate.trajectory ∩ Iio T ∧
       ∃ reduction : PrescribedTopologicalReduction view.data ε stopped.trajectory tau T,
         Definition43PositiveParticleLabelAgreement view reduction := by
-  have positiveIndex : 0 < (ell : ℝ≥0) := by
-    exact_mod_cast (lt_of_lt_of_le Nat.zero_lt_one positive)
-  have positiveTime : 0 < T := (mul_pos positiveIndex duration).trans_le band.1
+  have positiveTime : 0 < T := band.terminal_pos positive
   obtain ⟨stopped, history, carrier⟩ := certificate.exists_incomingFreeContinuation positiveTime finite
   have allFinite : (collisionTimes ε stopped.trajectory).Finite := by rwa [carrier]
   obtain ⟨word, actual, _length⟩ := exists_actualBackwardCollisionWord_of_finite (T + 1)

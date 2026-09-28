@@ -10,17 +10,17 @@ Definition 5.14.
 
 Both molecule data are independently constructed from their actual strict
 collision words. On the SAME supplied positive band, their stored atom
-layers are min prescribedEll (max 1 (ceil (time / layerWidth))), not the
-unclipped closed layers when the query exceeds prescribedEll*layerWidth.
+layers are min prescribedEll (max 1 (ceil (time / layerWidth))), equal to the
+unclipped closed layers for every event in the corrected query band.
 The exact raw incidence isomorphism already proved for the closed words is
-reused at the larger auxiliary horizon (prescribedEll+1)*layerWidth; this
+reused at the same grid horizon prescribedEll*layerWidth; this
 does not replace either prescribed molecule's actual layer data.
 
 The full realization includes every selected word component, atom, edge,
 port, line, endpoint and empty link carrier, with the SAME literal atom and
 gap-edge decoders. Untouched lines, empty words, time-zero collisions and
 closed grid ties are retained. Query-time events remain outside both strict
-words. No zero-layer first-band construction, independent local-oracle
+words. No separate zero-time construction, independent local-oracle
 compatibility, semantic reduction acceptance or original O-owner/word
 identification is asserted.
 -/
@@ -74,8 +74,8 @@ local notation "AtomEquiv" => definition514GeneralProjectedComponentWordAtomEqui
 local notation "EdgeEquiv" => definition514GeneralProjectedComponentWordEdgeEquiv M Hprev
   context ambientLabels z0 certificate part componentLabels regular
 local notation "ClosedDataIso" => definition514GeneralProjectedWordRestrictionDataIso M Hprev
-  context ambientLabels z0 certificate part componentLabels regular (prescribedEll + 1)
-  (Nat.succ_le_succ (Nat.zero_le prescribedEll)) layerWidth (And.right band)
+  context ambientLabels z0 certificate part componentLabels regular prescribedEll
+  prescribedEllPositive layerWidth (InPrescribedLayerBand.upper band)
 
 private def projectedPrescribedWordRawIso :
     RawIncidenceIso (LocalData).incidence (RestrictionData).incidence :=
@@ -88,8 +88,8 @@ private theorem projectedPrescribedWordRawIso_atom (atom : (LocalIncidence).Atom
     ((componentRestrictionAtomNaming AmbientData Components).symm
       ((RawIso).atomEquiv atom)).1 = ((AtomEquiv) atom).1 :=
   definition514GeneralProjectedWordRestriction_atom M Hprev context ambientLabels z0
-    certificate part componentLabels regular (prescribedEll + 1)
-    (Nat.succ_le_succ (Nat.zero_le prescribedEll)) layerWidth band.2 atom
+    certificate part componentLabels regular prescribedEll
+    prescribedEllPositive layerWidth band.upper atom
 
 /-- Exact data isomorphism to the canonical ambient WORD restriction, using
 the actual clipped Footnote-6 layers on both independently constructed words. -/
@@ -135,8 +135,8 @@ theorem definition514GeneralProjectedPrescribedWordRestriction_edge
     (edge : (LocalIncidence).Edge) :
     ((Restriction).edgeEquiv.symm edge).1 = ((EdgeEquiv) edge).1 :=
   definition514GeneralProjectedWordRestriction_edge M Hprev context ambientLabels z0
-    certificate part componentLabels regular (prescribedEll + 1)
-    (Nat.succ_le_succ (Nat.zero_le prescribedEll)) layerWidth band.2 edge
+    certificate part componentLabels regular prescribedEll
+    prescribedEllPositive layerWidth band.upper edge
 
 /-- The full prescribed realization retains the SAME actual occurrence
 decoder; changing stored layers does not change the raw atom correspondence. -/

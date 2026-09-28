@@ -22,7 +22,7 @@ The reduced path is the literal incoming-history free continuation. An
 original collision at query is permitted; actual zero and grid collisions
 strictly before query remain. Isolated physical lines and empty words remain.
 There is no noGrid/strict-D premise, arbitrary future identity, zero-layer
-first-band repair, selected history oracle, layer uniqueness or AE claim.
+zero-time construction, selected history oracle or AE claim.
 -/
 
 set_option autoImplicit false
@@ -97,7 +97,7 @@ private def positiveBandAuxiliaryWidth
     (query : ℝ≥0) (band : InPrescribedLayerBand ell tau.1 query) : PositiveLayerWidth := by
   have ellPos : 0 < (ell : ℝ≥0) := by
     exact_mod_cast (lt_of_lt_of_le Nat.zero_lt_one ellPositive)
-  have queryPos : 0 < query := (mul_pos ellPos tau.2).trans_le band.1
+  have queryPos : 0 < query := band.terminal_pos ellPositive
   exact ⟨query / (ell : ℝ≥0), div_pos queryPos ellPos⟩
 
 private theorem positiveBandAuxiliaryWidth_horizon

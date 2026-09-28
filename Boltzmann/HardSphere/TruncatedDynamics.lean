@@ -470,7 +470,7 @@ theorem uniqueUpToIso {d N : ℕ} {epsilon : ℝ} {tau : ℝ≥0}
       (oracle.selected terminal history) :=
   oracle.selected_unique terminal history candidate hCandidate
 
-/-- The selected Footnote-6 index satisfies its literal closed time band. -/
+/-- The selected index satisfies the corrected band or the separate zero-time branch. -/
 theorem selectedLayerIndex_mem_band {d N : ℕ} {epsilon : ℝ} {tau : ℝ≥0}
     (oracle :
       SemanticallyUnresolvedUniqueCMoleculePrefixReductionOracle

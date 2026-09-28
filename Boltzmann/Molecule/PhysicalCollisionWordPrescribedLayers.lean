@@ -6,7 +6,7 @@ import Boltzmann.Molecule.Governing
 
 Locked source: arXiv:2408.07818v3, Definitions 3.1, 3.8 and 3.15--3.17,
 including COMPLETE Footnote 6, printed pages 25--30. On a supplied positive
-band ell * tau <= query <= (ell+1) * tau, keep the ORIGINAL raw word and
+band (ell-1) * tau < query <= ell * tau, keep the ORIGINAL raw word and
 all physical particle lines, and choose min ell (max 1 (ceil (time/tau))).
 Earlier layers have their original closed windows; the last layer ends at
 the actual query. Both grid ties and time zero are retained.
@@ -14,13 +14,13 @@ the actual query. Both grid ties and time zero are retained.
 Clipping gives valid layer data without storing query or event-bound proofs.
 Chronological actual times prove the complete molecule well-formedness.
 The prescribed event-window theorem uses only the actual event upper bound;
-the separately supplied printed band is retained by an exact band reader.
+the separately supplied corrected band is retained by an exact band reader.
 Every line has lifespan [1,ell+1], all ends remain free, all atoms are C,
 and initial links remain empty, exactly on the existing raw carriers.
 
 This is an existence construction for POSITIVE layer counts, not uniqueness
-of layers/links, a trajectory reduction, a governing oracle, or a repair of
-the zero-layer first-band interface. No strict-domain or AE claim is made.
+of layers/links, a trajectory reduction, a governing oracle, or a construction of
+the separate zero-time interface. No strict-domain or AE claim is made.
 -/
 
 set_option autoImplicit false
@@ -57,6 +57,15 @@ theorem physicalCollisionWordPrescribedLayer_eq_closedLayer
     physicalCollisionWordPrescribedLayer tau ell time =
       physicalCollisionWordClosedLayer tau time :=
   min_eq_right (physicalCollisionWordClosedLayer_bounds ell ellPositive tau time bounded).2
+
+/-- Every event in the corrected prefix band uses its original closed layer;
+the final-layer clamp is inactive on the actual history. -/
+theorem physicalCollisionWordPrescribedLayer_eq_closedLayer_of_band
+    (ell : ℕ) (ellPositive : 1 ≤ ell) (tau : PositiveLayerWidth) (query time : ℝ≥0)
+    (band : InPrescribedLayerBand ell tau.1 query) (bounded : time ≤ query) :
+    physicalCollisionWordPrescribedLayer tau ell time = physicalCollisionWordClosedLayer tau time :=
+  physicalCollisionWordPrescribedLayer_eq_closedLayer ell ellPositive tau time
+    (bounded.trans band.upper)
 
 variable {N : ℕ}
 variable (word : List {pair : Fin N × Fin N // pair.1 ≠ pair.2})

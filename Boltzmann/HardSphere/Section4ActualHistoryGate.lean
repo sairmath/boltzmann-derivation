@@ -469,7 +469,7 @@ theorem section4OneLayerIncomingGate_iff
     regular 1 (by omega) ⟨query, queryPositive⟩ (by simp)
     reading Lambda Gamma first second
 
-/-- Wherever the ORIGINAL fixed width has a positive printed band, the
+/-- Wherever the ORIGINAL fixed width has a corrected positive band, the
 auxiliary one-layer carrier gives precisely the same (4.2) decision.
 No equality of the differently layered molecule data is asserted. -/
 theorem section4OneLayerIncomingGate_iff_positiveBand
@@ -521,10 +521,7 @@ theorem section4CausalHistoryGoverning_iff_positiveBandGate
       Definition43ClusterGate reading Lambda Gamma
         (.positiveLayers (certificate.strictPastCollisionWordPositiveBandView
           regular ell ellPositive tau band)) pair := by
-  have oneLe : (1 : ℝ≥0) ≤ (ell : ℝ≥0) := by exact_mod_cast ellPositive
-  have widthLe : tau.1 ≤ (ell : ℝ≥0) * tau.1 := by
-    simpa only [one_mul] using mul_le_mul_of_nonneg_right oneLe (show 0 ≤ tau.1 from zero_le)
-  have queryPositive : 0 < query := tau.2.trans_le (widthLe.trans band.1)
+  have queryPositive : 0 < query := band.terminal_pos ellPositive
   rw [certificate.section4CausalHistoryGoverning_iff_oneLayerIncomingGate
     regular queryPositive reading Lambda Gamma pair]
   unfold Definition43ClusterGate

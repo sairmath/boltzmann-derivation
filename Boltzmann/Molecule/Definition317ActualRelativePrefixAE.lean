@@ -10,16 +10,8 @@ noncomputable section
 
 private theorem exists_completedBand (tau query : PositiveLayerWidth) :
     ∃ ell : ℕ, 1 ≤ ell ∧ InCompletedPrescribedLayerBand ell tau.1 query.1 := by
-  let ell : ℕ := ⌊query.1 / tau.1⌋₊
-  have lower : (ell : ℝ≥0) * tau.1 ≤ query.1 :=
-    (le_div_iff₀ tau.2).mp (Nat.floor_le (show 0 ≤ query.1 / tau.1 from bot_le))
-  have upper : query.1 < ((ell : ℝ≥0) + 1) * tau.1 :=
-    (div_lt_iff₀ tau.2).mp (Nat.lt_floor_add_one (query.1 / tau.1))
-  by_cases positive : 1 ≤ ell
-  · exact ⟨ell, positive, Or.inl ⟨lower, by simpa only [Nat.cast_add, Nat.cast_one] using upper.le⟩⟩
-  · have zero : ell = 0 := by omega
-    have first : query.1 ≤ tau.1 := by simpa only [zero, Nat.cast_zero, zero_add, one_mul] using upper.le
-    exact ⟨1, le_rfl, Or.inr ⟨rfl, query.2, first⟩⟩
+  have band := InPrescribedPositiveLayerBand.ceil tau.1 query.1 tau.2 query.2
+  exact ⟨⌈query.1 / tau.1⌉₊, band.1, band⟩
 
 /-- ONE physical-initial conull set precedes EVERY genuine normalized
 associated C-reduction and EVERY query in its original CLOSED horizon.

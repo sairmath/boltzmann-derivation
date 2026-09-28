@@ -19,10 +19,10 @@ tau, prescribed final layer count and query. No ModifiedDynamicsCertificate,
 target reduction, contact separation, slot alignment, source fullness or
 source one-layer upper bound is assumed. Dimension at least two, original
 lowest layer one, complete regular original D, injective source clocks and
-the printed positive band remain explicit.
+the author-corrected positive band remain explicit.
 
 This is not acceptance by a supplied history-reduction oracle, the original
-trajectory's unrestricted future, a repair of the zero-layer first band, or
+trajectory's unrestricted future, a construction of the separate zero-time branch, or
 a physical prescription-indicator identity. Initial links and layers of the
 candidate are those of the exact prescribed-word constructor, not an
 assertion that the whole original source is isomorphic to that word.
@@ -41,9 +41,7 @@ noncomputable section
 private theorem query_pos_of_positive_band
     (ell : ℕ) (positive : 1 ≤ ell) (tau : PositiveLayerWidth)
     (query : ℝ≥0) (band : InPrescribedLayerBand ell tau.1 query) : 0 < query := by
-  have ellPositive : 0 < (ell : ℝ≥0) := by
-    exact_mod_cast (Nat.zero_lt_one.trans_le positive)
-  exact (mul_pos ellPositive tau.2).trans_le band.1
+  exact band.terminal_pos positive
 
 variable {target : MoleculeData} {d : ℕ}
     (hWF : target.WellFormed) (hC : target.IsCMolecule)

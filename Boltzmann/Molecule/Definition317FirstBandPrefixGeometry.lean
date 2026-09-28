@@ -10,8 +10,8 @@ collision and every original physical line. The genuine associated word
 reduction is relayered at the ORIGINAL tau, with all event windows [0,query]
 and with its actual clock, maximal pieces and incidences unchanged.
 
-This supplies real geometry for the first band. It does not assert that the
-old printed zero-layer oracle can represent a colliding first-band history.
+This supplies real geometry for the corrected positive first band,
+including histories with earlier collisions; zero time remains separate.
 -/
 
 set_option autoImplicit false
@@ -66,7 +66,9 @@ def firstBandOriginalTargetPrefixReduction :
     (definition73OriginalTargetPrefixWordReduction_horizon hWF labels presentations
       tau hepsilon state hregular hD hinjective query queryPos)
     ((Regular).strictPastCollisionWordPrescribedMoleculeData_wellFormed 1 (by omega) tau)
-    (Or.inr ⟨rfl, queryPos, beforeGrid⟩) ?_
+    (by
+      change InCompletedPrescribedLayerBand 1 tau.1 query
+      exact ⟨le_rfl, by simpa using queryPos, by simpa using beforeGrid⟩) ?_
   intro atom
   rw [definition73OriginalTargetPrefixWordReduction_eventTime hWF hC firstLayer labels presentations
     tau hepsilon state hregular hD hinjective query hd queryPos atom]

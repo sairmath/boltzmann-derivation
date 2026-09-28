@@ -16,7 +16,7 @@ The terminal is explicitly collision-free for this generic comparison.
 The incoming stopped continuation derives that condition in the next
 module without assuming that the original terminal is collision-free.
 Only the particle-line-count gate is compared, not the printed atom-count
-alternative or the refuted zero-layer first-band oracle.
+alternative or a construction of the global semantic oracle.
 -/
 
 set_option autoImplicit false
@@ -64,10 +64,7 @@ theorem observation_orderedGate_iff_history
   have gridAfter : reductionHorizon auxiliary T < S := by rwa [horizon]
   have gridBand : InPrescribedLayerBand 1 T (reductionHorizon auxiliary T) := by
     rw [horizon]
-    constructor
-    · simp
-    · norm_num
-      nlinarith [show (0 : ℝ≥0) ≤ T from zero_le]
+    exact InPrescribedLayerBand.of_first positiveTime le_rfl
   let prescribed : PrescribedTopologicalReduction auxiliary ε certificate.trajectory T
       (reductionHorizon auxiliary T) :=
     observationPrescribedReduction certificate actual parsed source 1 (Nat.le_refl 1) T

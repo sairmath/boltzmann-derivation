@@ -1,5 +1,13 @@
 # Chapter 3 geometric prescription — first fixed batch
 
+> Definition 3.17 author correction verified on the author source snapshot:
+> the positive ceiling count and exact original local-layer inheritance supersede
+> the historical first-band obstructions and clipped predicate below. All 719
+> required strict checks, 348 public declaration audits and five boundary consumers
+> pass. See [the correction and exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+> Earlier receipts certify their original versions. Independent integration is
+> pending; Chapter 5 support identities and the proof of Proposition 3.25 remain separate.
+
 Locked source: arXiv:2408.07818v3, Definitions 3.8–3.9 and 3.17, including Footnote 6, pp.28–30. The user-authorized partial first layer is retained.
 
 `Definition317GeometricPrescription` defines the relative history test using the existing completed geometric reduction, full physical line map and induced atom/edge/port realization. Candidate atom layers equal the clipped original local layer. It imposes no descendant-closure condition on arbitrary input histories. The original empty strict history at time zero is included explicitly. Acceptance and rejection are exact existential/universal specifications over geometric witnesses, and equal closed histories have identical classifications.

@@ -1,5 +1,13 @@
 # Alexander and BFK declaration and source inventory
 
+> Definition 3.17 author correction verified on the author source snapshot:
+> the positive ceiling count and exact original local-layer inheritance supersede
+> the historical first-band obstructions and clipped predicate below. All 719
+> required strict checks, 348 public declaration audits and five boundary consumers
+> pass. See [the correction and exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+> Earlier receipts certify their original versions. Independent integration is
+> pending; Chapter 5 support identities and the proof of Proposition 3.25 remain separate.
+
 This inventory lists explicit public declarations in the task-owned modules,
 including named instances and explicitly written inductive constructors.
 Automatically generated structure fields and recursors are not additional
@@ -908,8 +916,8 @@ lines. External source scope and remaining proof obligations are recorded in
 ## AlexanderFiniteIncomingReduction.lean
 
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.finiteIncoming_exists_incomingHistoryReduction` — [source](../Boltzmann/HardSphere/AlexanderFiniteIncomingReduction.lean#L40)
-- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.finiteIncoming_exists_positiveHistoryWitness` — [source](../Boltzmann/HardSphere/AlexanderFiniteIncomingReduction.lean#L88)
-- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedHistory_exists_positiveHistoryWitness` — [source](../Boltzmann/HardSphere/AlexanderFiniteIncomingReduction.lean#L106)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.finiteIncoming_exists_positiveHistoryWitness` — [source](../Boltzmann/HardSphere/AlexanderFiniteIncomingReduction.lean#L86)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedHistory_exists_positiveHistoryWitness` — [source](../Boltzmann/HardSphere/AlexanderFiniteIncomingReduction.lean#L104)
 
 ## AlexanderFiniteLocalDiffeomorphism.lean
 
@@ -1196,7 +1204,7 @@ lines. External source scope and remaining proof obligations are recorded in
 ## AlexanderIncomingHistoryGate.lean
 
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.finiteIncoming_exists_positiveHistoryGate` — [source](../Boltzmann/HardSphere/AlexanderIncomingHistoryGate.lean#L36)
-- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedHistory_exists_positiveHistoryGate` — [source](../Boltzmann/HardSphere/AlexanderIncomingHistoryGate.lean#L96)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.truncatedHistory_exists_positiveHistoryGate` — [source](../Boltzmann/HardSphere/AlexanderIncomingHistoryGate.lean#L94)
 
 ## AlexanderIncomingMaximalFlight.lean
 
@@ -1774,7 +1782,7 @@ lines. External source scope and remaining proof obligations are recorded in
 ## AlexanderObservationGate.lean
 
 - `Boltzmann.Molecule.AlexanderPrescribedPrefix.observation_orderedGate_iff_history` — [source](../Boltzmann/HardSphere/AlexanderObservationGate.lean#L51)
-- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observation_clusterGate_iff_history` — [source](../Boltzmann/HardSphere/AlexanderObservationGate.lean#L103)
+- `Boltzmann.Molecule.AlexanderPrescribedPrefix.observation_clusterGate_iff_history` — [source](../Boltzmann/HardSphere/AlexanderObservationGate.lean#L100)
 
 ## AlexanderObservationLayers.lean
 
@@ -2510,15 +2518,15 @@ lines. External source scope and remaining proof obligations are recorded in
 
 ## AlexanderPrefixZeroLayerObstruction.lean
 
-- `Boltzmann.HardSphere.prescribedLayerIndex_eq_zero_of_lt_tau` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L29)
-- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.eventuallyEq_of_lt` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L41)
-- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.velocityContinuousAt_iff_of_lt` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L49)
-- `Boltzmann.HardSphere.not_zeroLayer_historyReductionWitness_of_interior_collision` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L61)
-- `Boltzmann.HardSphere.not_semanticallySound_prefixOracle_of_firstBand_collision` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L82)
-- `Boltzmann.HardSphere.BFK.FiniteTrajectory.unitDiameterPhysical` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L101)
-- `Boltzmann.HardSphere.exists_twoParticle_admissible_collision_at_one` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L122)
-- `Boltzmann.HardSphere.not_semanticallySound_twoParticle_prefixOracle` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L145)
-- `Boltzmann.HardSphere.not_nonempty_semanticallyCertified_twoParticle_truncationContext` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L156)
+- `Boltzmann.HardSphere.prescribedLayerIndex_eq_zero_of_lt_tau` — retired by the author correction; see [the exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.eventuallyEq_of_lt` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L31)
+- `Boltzmann.HardSphere.TrajectoryPrefixEquivalent.velocityContinuousAt_iff_of_lt` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L39)
+- `Boltzmann.HardSphere.not_zeroLayer_historyReductionWitness_of_interior_collision` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L51)
+- `Boltzmann.HardSphere.not_semanticallySound_prefixOracle_of_firstBand_collision` — retired by the author correction; see [the exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+- `Boltzmann.HardSphere.BFK.FiniteTrajectory.unitDiameterPhysical` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L71)
+- `Boltzmann.HardSphere.exists_twoParticle_admissible_collision_at_one` — [source](../Boltzmann/HardSphere/AlexanderPrefixZeroLayerObstruction.lean#L92)
+- `Boltzmann.HardSphere.not_semanticallySound_twoParticle_prefixOracle` — retired by the author correction; see [the exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+- `Boltzmann.HardSphere.not_nonempty_semanticallyCertified_twoParticle_truncationContext` — retired by the author correction; see [the exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
 
 ## AlexanderPrescribedAtomInsertion.lean
 
@@ -2624,7 +2632,7 @@ lines. External source scope and remaining proof obligations are recorded in
 ## AlexanderPrescribedIncomingHistoryReduction.lean
 
 - `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribed_exists_incomingHistoryReduction` — [source](../Boltzmann/HardSphere/AlexanderPrescribedIncomingHistoryReduction.lean#L32)
-- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribed_exists_positiveHistoryWitness` — [source](../Boltzmann/HardSphere/AlexanderPrescribedIncomingHistoryReduction.lean#L89)
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.parsedPrescribed_exists_positiveHistoryWitness` — [source](../Boltzmann/HardSphere/AlexanderPrescribedIncomingHistoryReduction.lean#L87)
 
 ## AlexanderPrescribedObservationMolecule.lean
 
@@ -2660,12 +2668,12 @@ lines. External source scope and remaining proof obligations are recorded in
 
 ## AlexanderPrescribedPrefixCoverageObstruction.lean
 
-- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_view_eq_empty_of_lt_tau` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L32)
-- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_completed_eq_empty_of_lt_tau` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L42)
-- `Boltzmann.Molecule.alexander_no_incomingCollisionEmbedding_of_completed_empty` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L54)
-- `Boltzmann.Molecule.alexander_no_realized_prescribedReduction_of_completed_empty` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L66)
-- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_no_incomingCollisionEmbedding_before_tau` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L80)
-- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_no_realized_prefix_covering_collision_before_tau` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L95)
+- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_view_eq_empty_of_lt_tau` — retired by the author correction; see [the exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_completed_eq_empty_of_lt_tau` — retired by the author correction; see [the exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+- `Boltzmann.Molecule.alexander_no_incomingCollisionEmbedding_of_completed_empty` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L44)
+- `Boltzmann.Molecule.alexander_no_realized_prescribedReduction_of_completed_empty` — [source](../Boltzmann/HardSphere/AlexanderPrescribedPrefixCoverageObstruction.lean#L56)
+- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_no_incomingCollisionEmbedding_before_tau` — retired by the author correction; see [the exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
+- `Boltzmann.Molecule.UniqueCMoleculePrefixReductionOracle.alexander_no_realized_prefix_covering_collision_before_tau` — retired by the author correction; see [the exact retirement map](AUTHOR_317_LAYER_CORRECTION_PROGRESS.md).
 
 ## AlexanderPrescribedPrefixCutBonds.lean
 
