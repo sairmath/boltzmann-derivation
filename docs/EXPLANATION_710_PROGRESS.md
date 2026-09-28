@@ -1,0 +1,5 @@
+# Explanation batch 710: Actual original weak branch derives the cFour net gain
+
+The genuine selected source constructs the same complete Option 2 tally before physical data or weak witnesses. Under the printed small-original-G and large-original-weak-count branch assumptions, the proved original weakCount ≤ 2 good bound gives good ≥ cTwo inverse rhoThird / 2. Its independently proved Four ≤ original G + 100 cFive inverse rhoThird bound and batch 709's original hundredth-power estimate yield (12.26) with cFour. The actual tree and port histories are constructed on this same tally while physical data stays identical. No final tally, good-count, fibre, history faithfulness or net-coefficient oracle is supplied. This is the complete post-deletion N weak branch; other branches and a combined original M operation witness remain separate.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

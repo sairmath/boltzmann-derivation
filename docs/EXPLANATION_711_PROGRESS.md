@@ -1,0 +1,5 @@
+# Explanation batch 711: Actual weak branch reaches (12.11) at the original density
+
+The same complete original N Option 2 tally's cFour inverse rhoThird gain is transferred to the original pre-deletion M density by the proved actual selector density theorem. Under the original cEight scale domination and cNine=cEight^100, cTen=cNine^100, cEleven=cTen^100, an elementary reciprocal comparison supplies the final coefficient. No rhoThird lower bound or net coefficient is assumed. The theorem returns both (12.26) and (12.11) for this one tally, with generated actual history and unchanged supplied physical variables, in the printed small-G/large-original-weak-count branch. The tally is on N after the real deletion prefix; this does not close other branches or assert a combined pre-deletion M operation tally.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
