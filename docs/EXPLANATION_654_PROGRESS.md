@@ -1,0 +1,5 @@
+# Explanation batch 654: Actual Option 2 component DOWN family with exact Four sum
+
+Construct a dependent family of actual fixed/free outputs for the unchanged original V components inside the same actual first free molecule. The choice is exactly the printed original one-bond predicate. Each family member retains its own complete original DownCountedRun and DownRecordedRun, literal original atom reader, and zero ThirtyThreeB/FortyFour counts. Fixed members contribute zero Four; free members contribute exactly one Four and have only Three/Four pieces with zero Two/pair counters. Summing the actual constructed tallies gives exactly unchanged original G. This is a family of individual component executions, not yet a chronological concatenation of all Option 2 cuts. Fixed singleton shapes, whole chronology and weak gain remain open.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
