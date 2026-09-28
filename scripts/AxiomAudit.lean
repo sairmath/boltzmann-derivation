@@ -42240,3 +42240,13 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_actual_output_original_line_port
 #print axioms Boltzmann.HardSphere.q1217_actual_half_selected_segment_intact
 #print axioms Boltzmann.HardSphere.q1217_actual_half_selected_bottom_exists
+#print axioms Boltzmann.HardSphere.q1217EffectivePartners
+#print axioms Boltzmann.HardSphere.q1217_effective_partner_card
+#print axioms Boltzmann.HardSphere.q1217_effective_exception_partner_card
+#print axioms Boltzmann.HardSphere.q1217_effective_exception_charges
+#print axioms Boltzmann.HardSphere.q1217_half_none_initial_link_within_Y
+#print axioms Boltzmann.HardSphere.q1217_half_none_effective_link_within_Y
+#print axioms Boltzmann.HardSphere.q1217_half_retained_connected_eq
+#print axioms Boltzmann.HardSphere.q1217_half_retained_support_unique
+#print axioms Boltzmann.HardSphere.q1217HalfLinkedRetained
+#print axioms Boltzmann.HardSphere.q1217_half_effective_retained_charges

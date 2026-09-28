@@ -932,6 +932,7 @@ import Boltzmann.Estimates.Prop1217ActualFreeWeakCount
 import Boltzmann.Estimates.Prop1217ActualFreeWeakPairs
 import Boltzmann.Estimates.Prop1217ActualHalfNoneInnerPrefix
 import Boltzmann.Estimates.Prop1217ActualHalfSelectedBottom
+import Boltzmann.Estimates.Prop1217ActualHalfSupportCharges
 import Boltzmann.Estimates.Prop1217ActualInheritedLinkReader
 import Boltzmann.Estimates.Prop1217ActualInitialLinkPositionGain
 import Boltzmann.Estimates.Prop1217ActualLinkSingletonGood
@@ -964,6 +965,7 @@ import Boltzmann.Estimates.Prop1217ActualUpForestSegmentTally
 import Boltzmann.Estimates.Prop1217ActualUpPhaseParents
 import Boltzmann.Estimates.Prop1217AttachedSourceComponentBudget
 import Boltzmann.Estimates.Prop1217EffectiveLinkEndpointDegree
+import Boltzmann.Estimates.Prop1217EffectivePartnerCharges
 import Boltzmann.Estimates.Prop1217NoneForestEntry
 import Boltzmann.Estimates.Prop1217NoneInnerPrefix
 import Boltzmann.Estimates.Prop1217NonePLAscent
@@ -979,6 +981,7 @@ import Boltzmann.Estimates.Prop1217OptionTwoActualWeakAtomGain
 import Boltzmann.Estimates.Prop1217OptionTwoActualWeakCountGain
 import Boltzmann.Estimates.Prop1217OptionTwoOriginalPowerConstants
 import Boltzmann.Estimates.Prop1217OriginalFirstLayerGeometry
+import Boltzmann.Estimates.Prop1217OriginalHalfInitialSupport
 import Boltzmann.Estimates.Prop1217OriginalHalfNoneLines
 import Boltzmann.Estimates.Prop1217OriginalWeakAtomCount
 import Boltzmann.Estimates.Prop1217OriginalWeakAtomGood
