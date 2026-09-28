@@ -4826,3 +4826,67 @@ Source SHA-256: `a99deee15db3b4023b9492f84bf088a53291bcaea7a84802db03797b7144924
 - `Boltzmann.Molecule.Section10.realScaleErrorRootFiberCode_injective` — [source](../Boltzmann/Estimates/Proposition72RealErrorRootFiber.lean#L52)
 - `Boltzmann.Molecule.Section10.realScaleErrorFRootFiber_finite` — [source](../Boltzmann/Estimates/Proposition72RealErrorRootFiber.lean#L70)
 - `Boltzmann.Molecule.Section10.realScaleErrorFRootEnumeration` — [source](../Boltzmann/Estimates/Proposition72RealErrorRootFiber.lean#L80)
+
+## Section10RealScaleSize.lean
+
+Source SHA-256: `af36491ccb4ae1398c5c75eb0d548708a48abff32649160217bc7940081ca724`.
+
+- `Boltzmann.Molecule.Section10.realScale_layer_index_bound` — [source](../Boltzmann/Estimates/Section10RealScaleSize.lean#L26)
+- `Boltzmann.Molecule.Section10.ceilParameter_line_bound` — [source](../Boltzmann/Estimates/Section10RealScaleSize.lean#L36)
+- `Boltzmann.Molecule.Section10.ceilParameter_atom_bound` — [source](../Boltzmann/Estimates/Section10RealScaleSize.lean#L53)
+
+## Section10RealErrorSize.lean
+
+Source SHA-256: `aecbfc1f10306a239b8ec715f05aef0e7860ead31148bfec93a027007d14b08e`.
+
+- `Boltzmann.Molecule.Section10.realScaleErrorF_lineCount_cast_le_log_pow` — [source](../Boltzmann/Estimates/Section10RealErrorSize.lean#L23)
+- `Boltzmann.Molecule.Section10.realScaleErrorF_atomCount_cast_le_log_pow` — [source](../Boltzmann/Estimates/Section10RealErrorSize.lean#L46)
+- `Boltzmann.Molecule.Section10.proposition104_realScale_error_size` — [source](../Boltzmann/Estimates/Section10RealErrorSize.lean#L70)
+- `Boltzmann.Molecule.Section10.realScaleErrorF_rho_cast_le_log_pow` — [source](../Boltzmann/Estimates/Section10RealErrorSize.lean#L82)
+- `Boltzmann.Molecule.Section10.RealScaleErrorFClauses.lineCount_le_proposition72LineCap` — [source](../Boltzmann/Estimates/Section10RealErrorSize.lean#L102)
+- `Boltzmann.Molecule.Section10.realScaleErrorF_initialSupport_cast_le_log_pow` — [source](../Boltzmann/Estimates/Section10RealErrorSize.lean#L112)
+
+## Proposition72LayeredCodeGeometry.lean
+
+Source SHA-256: `8b894eeec07abc59bb2e1e0ede1e9f1918856416f66fecda28e583a6a4844999`.
+
+- `Boltzmann.Molecule.Section10.Proposition72LayeredCodeGeometry` — [source](../Boltzmann/Estimates/Proposition72LayeredCodeGeometry.lean#L22)
+- `Boltzmann.Molecule.Section10.Proposition72LayeredCodeGeometry.physicalLayer` — [source](../Boltzmann/Estimates/Proposition72LayeredCodeGeometry.lean#L33)
+- `Boltzmann.Molecule.Section10.Proposition72LayeredCodeGeometry.physicalLayerEquiv` — [source](../Boltzmann/Estimates/Proposition72LayeredCodeGeometry.lean#L37)
+- `Boltzmann.Molecule.Section10.Proposition72LayeredCodeGeometry.physicalLayer_terminal` — [source](../Boltzmann/Estimates/Proposition72LayeredCodeGeometry.lean#L45)
+- `Boltzmann.Molecule.Section10.Proposition72LayeredCodeGeometry.physicalLayer_first` — [source](../Boltzmann/Estimates/Proposition72LayeredCodeGeometry.lean#L50)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeGeometry` — [source](../Boltzmann/Estimates/Proposition72LayeredCodeGeometry.lean#L57)
+- `Boltzmann.Molecule.Section10.RealScaleErrorFClauses.codeGeometry` — [source](../Boltzmann/Estimates/Proposition72LayeredCodeGeometry.lean#L65)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.codeGeometry_physicalLayer` — [source](../Boltzmann/Estimates/Proposition72LayeredCodeGeometry.lean#L73)
+
+## Definition73Equation78PlusInput.lean
+
+Source SHA-256: `4b7286ffb0b0dbf4694943ae52ba08f0cee331924704964e97115d184b2a2d90`.
+
+- `Boltzmann.Molecule.definition73Equation78PlusBottomWeight` — [source](../Boltzmann/Molecule/Definition73Equation78PlusInput.lean#L32)
+- `Boltzmann.Molecule.measurable_definition73Equation78PlusBottomWeight` — [source](../Boltzmann/Molecule/Definition73Equation78PlusInput.lean#L50)
+- `Boltzmann.Molecule.definition73Equation78PlusBottomWeight_nonneg` — [source](../Boltzmann/Molecule/Definition73Equation78PlusInput.lean#L69)
+- `Boltzmann.Molecule.definition73RealTimeZeroExtension_equation78Plus_eq_bottomWeight` — [source](../Boltzmann/Molecule/Definition73Equation78PlusInput.lean#L84)
+- `Boltzmann.Molecule.definition73RealTimeZeroExtension_equation78Plus_history` — [source](../Boltzmann/Molecule/Definition73Equation78PlusInput.lean#L129)
+
+## Definition73Equation78PlusIntegral.lean
+
+Source SHA-256: `f7c9429c0037753e992846ec0e4b13757652ee5cb9c3df1856d092f284fa3960`.
+
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedLIntegral_equation78Plus` — [source](../Boltzmann/Molecule/Definition73Equation78PlusIntegral.lean#L38)
+- `Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.definition73FullRegularAssociatedIntegral_equation78Plus` — [source](../Boltzmann/Molecule/Definition73Equation78PlusIntegral.lean#L106)
+
+## Definition73Equation78PlusInitialWeight.lean
+
+Source SHA-256: `8af5c48aa7bf8088199dee1ee56d1f4e04f16a73ac913865a79f0e8b931d8dc1`.
+
+- `Boltzmann.Molecule.definition73Equation78PlusBottomWeight_eq_absoluteAssociatedInputQ` — [source](../Boltzmann/Molecule/Definition73Equation78PlusInitialWeight.lean#L26)
+- `Boltzmann.Molecule.definition73Equation78Plus_initialWeight_eq_absoluteAssociatedInputQ` — [source](../Boltzmann/Molecule/Definition73Equation78PlusInitialWeight.lean#L54)
+
+## Section5Equation78PlusReplayIntegral.lean
+
+Source SHA-256: `b9689237df188e36ff63f9c69045586cefcfc19bba7032aca2e11aa7f9f1b797`.
+
+- `Boltzmann.Molecule.MoleculeData.WellFormed.section5FullRegularAssociatedLIntegral_equation78Plus_alexanderReplaySupport` — [source](../Boltzmann/HardSphere/Section5Equation78PlusReplayIntegral.lean#L28)
+- `Boltzmann.Molecule.MoleculeData.WellFormed.section5FullRegularAssociatedLIntegral_equation78Plus_rawFiber` — [source](../Boltzmann/HardSphere/Section5Equation78PlusReplayIntegral.lean#L90)
+- `Boltzmann.Molecule.MoleculeData.WellFormed.section5FullRegularAssociatedLIntegral_equation78Plus_rawFiber_absoluteInput` — [source](../Boltzmann/HardSphere/Section5Equation78PlusReplayIntegral.lean#L145)

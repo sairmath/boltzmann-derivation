@@ -23,7 +23,7 @@ noncomputable section
 def RealScaleSequence.sizeExponent (scales : RealScaleSequence) : ℕ :=
   scales.layers + scales.layerExponent + 2
 
-private theorem realScale_layer_index_bound (scales : RealScaleSequence)
+theorem realScale_layer_index_bound (scales : RealScaleSequence)
     (large : 2 ≤ |Real.log scales.epsilon|)
     (ell : PositiveCumulantLayerIndex scales.layers) :
     (ell.1 : ℝ) ≤ |Real.log scales.epsilon| ^ scales.layers := by
@@ -33,7 +33,7 @@ private theorem realScale_layer_index_bound (scales : RealScaleSequence)
     _ ≤ |Real.log scales.epsilon| ^ scales.layers :=
       pow_le_pow_left₀ (by norm_num) large _
 
-private theorem ceilParameter_line_bound (scales : RealScaleSequence)
+theorem ceilParameter_line_bound (scales : RealScaleSequence)
     (dimension : 1 ≤ scales.dimension) (large : 2 ≤ |Real.log scales.epsilon|)
     (Gamma : ℕ) (ell : PositiveCumulantLayerIndex scales.layers) :
     ((scales.ceilParameters Gamma ell).exactFLineBound : ℝ) ≤
@@ -50,7 +50,7 @@ private theorem ceilParameter_line_bound (scales : RealScaleSequence)
       exact bound
     _ = _ := by rw [Finset.sum_const, nsmul_eq_mul, Nat.card_Icc, Nat.add_sub_cancel]
 
-private theorem ceilParameter_atom_bound (scales : RealScaleSequence)
+theorem ceilParameter_atom_bound (scales : RealScaleSequence)
     (dimension : 1 ≤ scales.dimension) (large : 2 ≤ |Real.log scales.epsilon|)
     (Gamma : ℕ) (ell : PositiveCumulantLayerIndex scales.layers) :
     ((scales.ceilParameters Gamma ell).exactFAtomBound : ℝ) ≤
