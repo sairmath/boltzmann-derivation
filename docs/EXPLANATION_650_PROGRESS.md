@@ -1,0 +1,5 @@
+# Explanation batch 650: Printed original V fixed choice constructs actual first-output DOWN
+
+Transport the specified original V component and its printed one-bond boundary count through the actual Option 2 first free selection. The same native component has exactly one incoming bond to its whole complement; this is derived using literal component readers, exact boundary counts, the component partition and actual thin order. Apply batch 646 on that actual first output, constructing the corresponding retained fixed output and its recorded original DOWN with Four=0 and no 33B/44. No native boundary, cost or replacement component is assumed. Only-Three singleton shape of this fixed forest branch and full Option 2 concatenation remain open.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
