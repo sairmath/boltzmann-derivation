@@ -905,9 +905,14 @@ import Boltzmann.Estimates.Prop1215OriginalVComponents
 import Boltzmann.Estimates.Prop1217ActualFreeWeakAtoms
 import Boltzmann.Estimates.Prop1217ActualFreeWeakCount
 import Boltzmann.Estimates.Prop1217ActualFreeWeakPairs
+import Boltzmann.Estimates.Prop1217ActualTallyCutOrder
+import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
 import Boltzmann.Estimates.Prop1217OptionTwoActualWeakAtomGain
+import Boltzmann.Estimates.Prop1217OptionTwoActualWeakCountGain
 import Boltzmann.Estimates.Prop1217OriginalWeakAtomCount
 import Boltzmann.Estimates.Prop1217OriginalWeakAtomGood
+import Boltzmann.Estimates.Prop1217OriginalWeakPairCharge
+import Boltzmann.Estimates.Prop1217OriginalWeakPairCount
 import Boltzmann.Estimates.Prop1217RemovedCNeighbor
 import Boltzmann.Estimates.Prop1218ActualBoundaryCompleteBand
 import Boltzmann.Estimates.Prop1218ActualBoundaryOriginalVSource
@@ -1009,6 +1014,8 @@ import Boltzmann.Estimates.Proposition72RealScaleEmptyCounts
 import Boltzmann.Estimates.Proposition72RealScaleExtraBonds
 import Boltzmann.Estimates.Proposition72RealScaleInitialAndMatching
 import Boltzmann.Estimates.Proposition72RealScaleLayerMatchings
+import Boltzmann.Estimates.Proposition72RealTCounting
+import Boltzmann.Estimates.Proposition72TCodePowerBound
 import Boltzmann.Estimates.Proposition72ZeroBudget
 import Boltzmann.Estimates.RegularMarkedFortyFourSharpLogGain
 import Boltzmann.Estimates.RegularMarkedFortyFourStrongCloseDispatch
@@ -1017,6 +1024,7 @@ import Boltzmann.Estimates.Section10NaturalCapInitialLinks
 import Boltzmann.Estimates.Section10NaturalCapSize
 import Boltzmann.Estimates.Section10RealScaleInitialLinks
 import Boltzmann.Estimates.Section10RealScaleSize
+import Boltzmann.Estimates.Section10RealScaleTSize
 import Boltzmann.Estimates.Section14ActualRemainder
 import Boltzmann.Estimates.SeparateGainFrequencyDifference
 import Boltzmann.Estimates.SingletonVelocityCoordinates
@@ -2803,6 +2811,9 @@ import Boltzmann.HardSphere.Proposition72SingleLayerEdgeDecoding
 import Boltzmann.HardSphere.Proposition72SingleLayerLineDecoding
 import Boltzmann.HardSphere.Proposition72SingleLayerPortKernel
 import Boltzmann.HardSphere.Proposition72SingleLayerPortTransport
+import Boltzmann.HardSphere.Proposition72SingletonCoordinates
+import Boltzmann.HardSphere.Proposition72TCompleteCode
+import Boltzmann.HardSphere.Proposition72TNumericProfile
 import Boltzmann.HardSphere.PuncturedCompactAnnularExtension
 import Boltzmann.HardSphere.ReductionWitnessComparison
 import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
@@ -7384,6 +7395,7 @@ import Boltzmann.Molecule.Section10.Proposition101Uniform
 import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
 import Boltzmann.Molecule.Section10.RealScaleBounds
 import Boltzmann.Molecule.Section10.RealScaleSource
+import Boltzmann.Molecule.Section10.RealScaleTSource
 import Boltzmann.Molecule.Section10.RegularClosedPrefixCycle
 import Boltzmann.Molecule.Section10.RegularClosedPrefixPaths
 import Boltzmann.Molecule.Section10.RemainingCarriers
