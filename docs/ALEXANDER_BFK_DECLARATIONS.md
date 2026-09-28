@@ -4912,3 +4912,18 @@ Source SHA-256: `f3539264496f5cde15d0a20043dd003f54b3c74534cd6a994ab454e2d5b6861
 - `Boltzmann.HardSphere.Section15StructuralEngine.Section5ActualBoundaryGeometry.ae_actualReduction_sourcePiece_boundary_properties` — [source](../Boltzmann/HardSphere/Section5ActualBoundaryGeometry.lean#L34)
 - `Boltzmann.HardSphere.Section15StructuralEngine.Section5ActualBoundaryGeometry.ae_actualReduction_sourcePiece_deleted_boundary_properties` — [source](../Boltzmann/HardSphere/Section5ActualBoundaryGeometry.lean#L78)
 - `Boltzmann.HardSphere.Section15StructuralEngine.Section5ActualBoundaryGeometry.ae_actualReduction_sourcePiece_geometric_gate_normalForm` — [source](../Boltzmann/HardSphere/Section5ActualBoundaryGeometry.lean#L108)
+
+## Section5FullSourceDeletion.lean
+
+Source SHA-256: `b2ddb171cac1369babe56e1252406dd2bf9366f98ba6548ab01f11d9767d74df`.
+
+- `Boltzmann.HardSphere.Section15StructuralEngine.equation588CandidateMoleculeData_isFull` — [source](../Boltzmann/HardSphere/Section5FullSourceDeletion.lean#L25)
+- `Boltzmann.HardSphere.Section15StructuralEngine.section5FullSourcePieceDeletion` — [source](../Boltzmann/HardSphere/Section5FullSourceDeletion.lean#L42)
+- `Boltzmann.HardSphere.Section15StructuralEngine.section5FullSourceWholeDeletion` — [source](../Boltzmann/HardSphere/Section5FullSourceDeletion.lean#L52)
+
+## Section5FullSourceGeometricConsumers.lean
+
+Source SHA-256: `9cf53f059737bcf477d3644e6965c376cc8399cba045593b88bf129962f842d6`.
+
+- `Boltzmann.HardSphere.Section5FullSourceGeometricConsumers.ae_fullSource_geometricPieceSupport_whole_support` — [source](../Boltzmann/HardSphere/Section5FullSourceGeometricConsumers.lean#L34)
+- `Boltzmann.HardSphere.Section5FullSourceGeometricConsumers.ae_fullSource_geometricOperatorProduct_with_piece_indicator` — [source](../Boltzmann/HardSphere/Section5FullSourceGeometricConsumers.lean#L63)

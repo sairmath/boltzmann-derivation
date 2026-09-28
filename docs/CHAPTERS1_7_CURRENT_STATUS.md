@@ -31,3 +31,5 @@ C1216–18, including error size, common geometry and the [approved plus batch](
 The user has requested completing all Chapter 5 obligations independent of later chapters first. Reuse the published Chapter 3/4 results and Chapter 5 piece-to-whole direction; finish the actual whole-to-piece geometry, original weighted fibers and their legitimate integral consumers. Chapter 7 sharp error-profile counting is deferred while this Chapter 5 priority is active.
 
 The [true-boundary geometry batch](CHAPTER5_ACTUAL_BOUNDARY_GEOMETRY.md) now supplies the legitimate original-initial conull normal form at actual piece boundaries. It keeps the local initial-past residual explicit; proving its contact implication is still the next substantive reverse-support obligation.
+
+The [full-source deletion consumers](CHAPTER5_FULL_SOURCE_DELETION.md) reuse the already proved no-fixed-end normalization and construct the original Figure-11 whole/piece deletions. Deletion existence on this confirmed full scope is discharged; actual Penrose/dynamical consumers and reverse support remain.

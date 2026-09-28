@@ -1,5 +1,7 @@
 # Chapters 4–5: completed work, reuse points and remaining proofs
 
+> **Chapter 5 full-source deletion inputs discharged (2026-09-28).** The [full-source deletion batch](CHAPTER5_FULL_SOURCE_DELETION.md) proves that the literal Figure-11 gluing of original full pieces is full, then constructs the original whole and piece deletions using the existing normalization theorem. The published forward geometric support and piece-indicator operator formula now have consumers without supplied deletion chains. Fullness was already the source hypothesis of those theorems. This closes deletion existence on that confirmed scope; reverse support, removing the piece indicator, full weighted (5.88), Penrose and legitimate integral consumers remain. Independent integration is pending.
+
 > **Chapter 5 true-boundary geometry (2026-09-28).** The [actual boundary batch](CHAPTER5_ACTUAL_BOUNDARY_GEOMETRY.md) transfers ordinary local conull properties through existing physical collision-word branches to ALL true original piece starts of EVERY actual whole reduction, on one original-initial conull set. Its genuine AllO C-reader has the original geometric gate normal form at these starts, with the initial-past residual retained. This establishes legitimate boundary use of the local theorem; it neither assumes geometric stage alignment nor proves reverse support. The remaining residual contact implication, complete (5.92)/(5.94), weighted (5.88) and legitimate integration remain the active Chapter 5 priority. Independent integration is pending.
 
 > **Current publication and source scope (2026-09-28).** The earlier C1182–C1195 milestones below are now included in accepted main through `805315f3867491933070280bb876c6cdce6b1cd9`; their former integration-pending status is superseded. Chapter 4 remains closed. The (5.2), Footnote 6, layer and (7.8) source choices are resolved; remaining Chapter-5 geometric and weighted implications still require proof. See [current Chapters 1–7 status](CHAPTERS1_7_CURRENT_STATUS.md).
@@ -109,11 +111,14 @@ reasons to rebuild the actual construction.
    integration and required infinite-sum interchanges on their legitimate
    integrability domains. The completed Chapter 4 factorial tails and finite
    Chapter 5 fiber sums are not the same obligations.
-5. **Original mixed-source deletion and Penrose consumers.** Complete
-   O-deletion is proved on its stated splice domain; unrestricted existence
-   on every original source representative is not supplied. The actual
-   supported subset/cluster results do not establish the broad (5.2)
-   partition, full Penrose expansion or all original weighted consumers.
+5. **Actual mixed/Penrose consumers.** Complete O-deletion on every full
+   well-formed source is already proved; the new full-source gluing consumers
+   construct both whole and piece deletions. Existing full bounded (5.15)
+   also removes deletion and label-range inputs on its stated domain.
+   Its remaining dynamical/covariance/factor inputs, the actual (5.2)
+   partition, full Penrose expansion and weighted consumers still require
+   their own proofs. The broader fixed-end carrier is not silently
+   identified with the confirmed full Section-5 domain.
 
 ## Source conventions kept explicit
 
