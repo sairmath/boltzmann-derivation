@@ -42626,3 +42626,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217ActualFreeEffectivePairs
 #print axioms Boltzmann.HardSphere.q1217_actual_free_effective_whole_pair
 #print axioms Boltzmann.HardSphere.q1217_actual_free_effective_degree
+#print axioms Boltzmann.Molecule.Section10.RealScaleTruncationFClauses
+#print axioms Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.lineCount_le_floor_log_pow
+#print axioms Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.lowerExactClauseA
+#print axioms Boltzmann.Molecule.Section10.realScaleTruncationF_atomCount_cast_le_log_pow
+#print axioms Boltzmann.Molecule.Section10.realScaleTruncationF_lineCount_cast_le_log_pow
+#print axioms Boltzmann.Molecule.Section10.realScaleTruncationF_rho_cast_le_log_pow

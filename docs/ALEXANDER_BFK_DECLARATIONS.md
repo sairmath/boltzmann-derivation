@@ -22,6 +22,8 @@ lines. External source scope and remaining proof obligations are recorded in
 
 | Module | SHA-256 |
 |---|---|
+| `RealScaleTruncationSource.lean` | `39795f67c8991297c482309c96f9adbd0ebeca5301118575a08fa824907956c4` |
+| `Section10RealScaleTruncationSize.lean` | `ca1ef02f5cf53e3655bd2b301cc5c1eb6c198359b9302a34c9694233a80fdaf3` |
 | `Section5GeometricCompositionFibers.lean` | `a8ffb26f2b42cf4db7d60a9d3015cea30bb967e8a22cf17a6e4dc02a7777452f` |
 | `Section5GeometricOperatorPieceIndicator.lean` | `d196806e9ddacc6774e2b11cf1de6ebafc78d913904cd3a904167bca20d68913` |
 | `AssociatedReductionStrictDomainBoundary.lean` | `0f746b6c15166203631f1e6f01ff3e7d4808876e99d75ad5869aeef39d3d26e3` |
@@ -4254,3 +4256,15 @@ lines. External source scope and remaining proof obligations are recorded in
 ## Section5GeometricOperatorPieceIndicator.lean
 
 - `Boltzmann.HardSphere.Section5GeometricOperatorPieceIndicator.ae_geometricOperatorProduct_eq_whole_with_piece_indicator` — [source](../Boltzmann/HardSphere/Section5GeometricOperatorPieceIndicator.lean#L30)
+
+## RealScaleTruncationSource.lean
+
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses` — [source](../Boltzmann/Molecule/Section10/RealScaleTruncationSource.lean#L21)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.lowerExactClauseA` — [source](../Boltzmann/Molecule/Section10/RealScaleTruncationSource.lean#L58)
+
+## Section10RealScaleTruncationSize.lean
+
+- `Boltzmann.Molecule.Section10.realScaleTruncationF_lineCount_cast_le_log_pow` — [source](../Boltzmann/Estimates/Section10RealScaleTruncationSize.lean#L157)
+- `Boltzmann.Molecule.Section10.realScaleTruncationF_atomCount_cast_le_log_pow` — [source](../Boltzmann/Estimates/Section10RealScaleTruncationSize.lean#L177)
+- `Boltzmann.Molecule.Section10.realScaleTruncationF_rho_cast_le_log_pow` — [source](../Boltzmann/Estimates/Section10RealScaleTruncationSize.lean#L198)
+- `Boltzmann.Molecule.Section10.RealScaleTruncationFClauses.lineCount_le_floor_log_pow` — [source](../Boltzmann/Estimates/Section10RealScaleTruncationSize.lean#L208)

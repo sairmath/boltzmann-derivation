@@ -65,3 +65,5 @@ successful receipts, source hashes, unchanged dependency rebuild receipts
 and scoped English/link/registration checks are frozen in
 `tmp/CHAPTER7_REAL_T_COUNTING_BATCH/review_manifest.json`.
 Independent integration review remains separate from author checks.
+
+The [original real truncation-size batch](CHAPTER7_REAL_TRUNCATION_SIZE_PROGRESS.md) reuses these completed results and supplies the remaining truncation family's complete atom/line/rho bounds and the same line cap. Its full exceptional-top encoding and quantitative count remain open.

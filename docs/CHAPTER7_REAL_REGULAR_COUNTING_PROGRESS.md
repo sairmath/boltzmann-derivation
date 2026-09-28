@@ -2,8 +2,10 @@
 
 Source: Proposition 7.2, printed page 63, regular-F case, using the
 original Definition 7.1 atom count and rho and the original real equation
-(1.32) scales. This completes the regular-F counting chain. The other
-three families and Proposition 7.5 remain separate unfinished work.
+(1.32) scales. This completes the regular-F counting chain. The [T count](CHAPTER7_REAL_T_COUNTING_PROGRESS.md)
+is also complete. The two error-family counts and Proposition 7.5 remain unfinished.
+The [original truncation-size batch](CHAPTER7_REAL_TRUNCATION_SIZE_PROGRESS.md) supplies
+that error family's actual numerical inputs but not yet its complete encoding.
 
 [Proposition72ProfileUnionPowerBound](../Boltzmann/Estimates/Proposition72ProfileUnionPowerBound.lean)
 bounds the WHOLE finite dependent union over all numerical profiles. Every

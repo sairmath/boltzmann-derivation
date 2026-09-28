@@ -1123,6 +1123,7 @@ import Boltzmann.Estimates.Section10NaturalCapSize
 import Boltzmann.Estimates.Section10RealScaleInitialLinks
 import Boltzmann.Estimates.Section10RealScaleSize
 import Boltzmann.Estimates.Section10RealScaleTSize
+import Boltzmann.Estimates.Section10RealScaleTruncationSize
 import Boltzmann.Estimates.Section14ActualRemainder
 import Boltzmann.Estimates.SeparateGainFrequencyDifference
 import Boltzmann.Estimates.SingletonVelocityCoordinates
@@ -7554,6 +7555,7 @@ import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
 import Boltzmann.Molecule.Section10.RealScaleBounds
 import Boltzmann.Molecule.Section10.RealScaleSource
 import Boltzmann.Molecule.Section10.RealScaleTSource
+import Boltzmann.Molecule.Section10.RealScaleTruncationSource
 import Boltzmann.Molecule.Section10.RegularClosedPrefixCycle
 import Boltzmann.Molecule.Section10.RegularClosedPrefixPaths
 import Boltzmann.Molecule.Section10.RemainingCarriers
