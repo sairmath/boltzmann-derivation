@@ -1,0 +1,5 @@
+# Explanation batch 724: Actual absent-lower exceptional and retained lines
+
+The literal original connected-line set at the lowest thin layer is the exceptional set; its cardinal is exactly the original vStar. Prove from the original thin cap that the strict lower region equals the lowest-to-zetaZero interval. Every selected line outside these actual exceptions has all its middle atoms in the original Definition 12.13 Y. The retained and exceptional cardinalities add exactly to rhoThird. Under the printed small-vStar stopping test and its pure constant comparison, the retained set has at least rhoThird/2 lines. No exception set, Y-capture certificate or line-count oracle is supplied. This handles the first selection count in the small-stop absent-lower subcase; bottom-stop, initial-link partner count, UP gain and whole absent-lower equation remain open.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

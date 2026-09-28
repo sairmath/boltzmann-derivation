@@ -800,6 +800,7 @@ import Boltzmann.Estimates.Prop1213ActualZeroSplit
 import Boltzmann.Estimates.Prop1213ClosedSubsetOwners
 import Boltzmann.Estimates.Prop1213ComponentAtomSelection
 import Boltzmann.Estimates.Prop1213DisjointRootDefects
+import Boltzmann.Estimates.Prop1213ExactStoppingSelector
 import Boltzmann.Estimates.Prop1213LowerSelectorConstruction
 import Boltzmann.Estimates.Prop1213OriginalPhysicalCrossing
 import Boltzmann.Estimates.Prop1213PhysicalCompleteCount
@@ -904,6 +905,8 @@ import Boltzmann.Estimates.Prop1215OriginalSelectorStrongCleanup
 import Boltzmann.Estimates.Prop1215OriginalVComponents
 import Boltzmann.Estimates.Prop1217ActualBandWeakCount
 import Boltzmann.Estimates.Prop1217ActualBoundaryWeakAlternative
+import Boltzmann.Estimates.Prop1217ActualExactStoppingPhysicalSource
+import Boltzmann.Estimates.Prop1217ActualFirstSegmentCut
 import Boltzmann.Estimates.Prop1217ActualFreeWeakAtoms
 import Boltzmann.Estimates.Prop1217ActualFreeWeakCount
 import Boltzmann.Estimates.Prop1217ActualFreeWeakPairs
@@ -916,6 +919,7 @@ import Boltzmann.Estimates.Prop1217ActualSomeLowerOriginalPhysical
 import Boltzmann.Estimates.Prop1217ActualSomeLowerPhysicalEquation
 import Boltzmann.Estimates.Prop1217ActualTallyCutOrder
 import Boltzmann.Estimates.Prop1217ActualTallyPhysicalHistory
+import Boltzmann.Estimates.Prop1217NoneSelectedLines
 import Boltzmann.Estimates.Prop1217OptionTwoActualEquation1211
 import Boltzmann.Estimates.Prop1217OptionTwoActualEquation1226
 import Boltzmann.Estimates.Prop1217OptionTwoActualOriginalPhysicalSource

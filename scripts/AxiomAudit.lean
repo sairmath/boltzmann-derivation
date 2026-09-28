@@ -42068,3 +42068,12 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.q1217_actual_some_lower_physical_equation
 #print axioms Boltzmann.HardSphere.q1217_actual_some_lower_original_physical_equation
 #print axioms Boltzmann.HardSphere.q1217_exists_actual_selected_some_lower_physical_equation_source
+#print axioms Boltzmann.HardSphere.q1213_definition1212_with_exact_stopping
+#print axioms Boltzmann.HardSphere.q1213_actual_selected_exact_stopping_exists
+#print axioms Boltzmann.HardSphere.q1217_none_middle_interval
+#print axioms Boltzmann.HardSphere.q1217_none_selected_line_captured
+#print axioms Boltzmann.HardSphere.q1217_none_selected_line_count
+#print axioms Boltzmann.HardSphere.q1217_none_selected_line_half_density
+#print axioms Boltzmann.HardSphere.q1217_tally_first_touch
+#print axioms Boltzmann.HardSphere.q1217_actual_first_segment_cut
+#print axioms Boltzmann.HardSphere.q1217_exists_actual_exact_stopping_physical_source
