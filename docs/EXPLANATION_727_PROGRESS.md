@@ -1,0 +1,5 @@
+# Explanation batch 727: Read original segment position support at actual singleton cuts
+
+Regular contact states identify the exact original position on every original maximal ov-segment. Prove an intact full-source segment gives a free port in a singleton, including a segment entirely inside that atom. Derive Three/Four goodness from the actual same-piece or earlier-piece spatial alternative, constructing earlier membership and free/bond history from the same complete tally. The O-serial restrictions and fixed-end exclusions are proved. Original initialLink is not extended from bottom ends to internal ports, and no physical field is changed. This is a local gain producer from original distance support; actual source link coverage and UP first-cut shapes remain open.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
