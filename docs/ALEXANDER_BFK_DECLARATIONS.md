@@ -4743,3 +4743,86 @@ Source SHA-256: `6837acc7b437b0dd64077e7530bdec46681038c79a49926966f19a8734d001d
 - `Boltzmann.HardSphere.ae_section15PrescribedFlowExtension_eq_section5Replay_allQueries` — [source](../Boltzmann/HardSphere/Section5PrescribedReplayMeasurable.lean#L25)
 - `Boltzmann.HardSphere.aemeasurable_section5CausalReplayFlowMap` — [source](../Boltzmann/HardSphere/Section5PrescribedReplayMeasurable.lean#L41)
 - `Boltzmann.HardSphere.aemeasurable_section5CausalReplayFlowMap_joint` — [source](../Boltzmann/HardSphere/Section5PrescribedReplayMeasurable.lean#L54)
+
+## Section15PrescribedRawTransferIntegral.lean
+
+Source SHA-256: `36be6a75145bfb8d9281c5c6c027da062447c3c91c4d36c9e84ddb0e4166f067`.
+
+- `Boltzmann.HardSphere.section15_prescribed_rawFiber_transfer_integrable_and_integral` — [source](../Boltzmann/HardSphere/Section15PrescribedRawTransferIntegral.lean#L35)
+- `Boltzmann.HardSphere.section15_integral_abs_prescribed_rawFiber_transfer_le` — [source](../Boltzmann/HardSphere/Section15PrescribedRawTransferIntegral.lean#L58)
+
+## RegularRealizationAEAdapter.lean
+
+Source SHA-256: `024bd886911cd984cf828d5239abaac1eba09cfd0502d1517dd7d61f3669d8e0`.
+
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.asAERealization` — [source](../Boltzmann/HardSphere/RegularRealizationAEAdapter.lean#L22)
+- `Boltzmann.HardSphere.ModifiedDynamicsRegularRealization.asAERealization_flowMap` — [source](../Boltzmann/HardSphere/RegularRealizationAEAdapter.lean#L31)
+
+## Section5PrescribedReplayRawTransfer.lean
+
+Source SHA-256: `941c97a6b8e19521305b80140187c60d785bfe5f8045cf6b19a1b4c810760daf`.
+
+- `Boltzmann.HardSphere.section5_prescribedReplay_rawFiber_transfer_integrable_and_integral` — [source](../Boltzmann/HardSphere/Section5PrescribedReplayRawTransfer.lean#L33)
+- `Boltzmann.HardSphere.section5_integral_abs_prescribedReplay_rawFiber_transfer_le` — [source](../Boltzmann/HardSphere/Section5PrescribedReplayRawTransfer.lean#L68)
+
+## PartialEquivSourceFiberLIntegral.lean
+
+Source SHA-256: `ed742af0e5e674098bd1b03e2746bbec4e9ffc2b3e04caaaf95a4bdf4f65d96d`.
+
+- `Boltzmann.Molecule.tsum_ennreal_partialEquivSourceFiber_eq_inverseIndicator` — [source](../Boltzmann/Molecule/PartialEquivSourceFiberLIntegral.lean#L22)
+- `Boltzmann.Molecule.aemeasurable_tsum_ennreal_partialEquivSourceFiber` — [source](../Boltzmann/Molecule/PartialEquivSourceFiberLIntegral.lean#L42)
+- `Boltzmann.Molecule.lintegral_tsum_ennreal_partialEquivSourceFiber` — [source](../Boltzmann/Molecule/PartialEquivSourceFiberLIntegral.lean#L60)
+
+## RawFiberPartitionLIntegral.lean
+
+Source SHA-256: `6204d5d4e84865087615c2b4aefa8bcac4c81c8df38dbec8b14ebdd7b6fa9ce6`.
+
+- `Boltzmann.Molecule.rawFiber_aemeasurable_and_lintegral_of_full_branchPartition` — [source](../Boltzmann/Molecule/RawFiberPartitionLIntegral.lean#L24)
+
+## ModifiedAEConditionalRawLIntegral.lean
+
+Source SHA-256: `2e608b512c469c4f077bbd72c7511ee61673fb0bce6a28d08795e10f6210ca99`.
+
+- `Boltzmann.HardSphere.ModifiedDynamicsAERealization.rawFiber_aemeasurable_and_lintegral_of_aemeasurable_of_finiteCollisions` — [source](../Boltzmann/HardSphere/ModifiedAEConditionalRawLIntegral.lean#L23)
+
+## Section5PrescribedReplayRawLIntegral.lean
+
+Source SHA-256: `4527534f20b7b3c2e5c830e4a6517a3f995fb3f51387949e905953621623e8cb`.
+
+- `Boltzmann.HardSphere.section5_prescribedReplay_rawFiber_aemeasurable_and_lintegral` — [source](../Boltzmann/HardSphere/Section5PrescribedReplayRawLIntegral.lean#L22)
+
+## Section5ReplayLiteralRawFiberIntegral.lean
+
+Source SHA-256: `8daeed24e1abb607d64edb8340043adf999f357cbc929259bad0f5fed8416428`.
+
+- `Boltzmann.Molecule.MoleculeData.WellFormed.section5_nullMeasurableSet_alexanderReplayReductionSupport` — [source](../Boltzmann/HardSphere/Section5ReplayLiteralRawFiberIntegral.lean#L30)
+- `Boltzmann.Molecule.MoleculeData.WellFormed.section5_lintegral_rawFiber_reductionSupport` — [source](../Boltzmann/HardSphere/Section5ReplayLiteralRawFiberIntegral.lean#L58)
+- `Boltzmann.Molecule.MoleculeData.WellFormed.section5FullRegularAssociatedLIntegral_literalEquation78_rawFiber` — [source](../Boltzmann/HardSphere/Section5ReplayLiteralRawFiberIntegral.lean#L93)
+
+## Section15PrescribedReplayRawFiberAgreement.lean
+
+Source SHA-256: `caaf70ac85263be46bb6eb584fc236b1bcb6d1d176dc7cf63d1627cb195569a4`.
+
+- `Boltzmann.HardSphere.ae_section15Prescribed_rawFiber_equiv_section5Replay` — [source](../Boltzmann/HardSphere/Section15PrescribedReplayRawFiberAgreement.lean#L29)
+- `Boltzmann.HardSphere.ae_section15Prescribed_rawFiber_weights_eq_section5Replay` — [source](../Boltzmann/HardSphere/Section15PrescribedReplayRawFiberAgreement.lean#L74)
+- `Boltzmann.HardSphere.section15Prescribed_lintegral_rawFiber_eq_section5Replay` — [source](../Boltzmann/HardSphere/Section15PrescribedReplayRawFiberAgreement.lean#L111)
+
+## RealScaleErrorSource.lean
+
+Source SHA-256: `f1f55425f7d75f6e2798e41ea2f972ff3228b2af4758fba805db19aab363918c`.
+
+- `Boltzmann.Molecule.Section10.RealScaleErrorFClauses` — [source](../Boltzmann/Molecule/Section10/RealScaleErrorSource.lean#L30)
+- `Boltzmann.Molecule.Section10.RealScaleErrorFClauses.exists_unique_top_ceil_saturated` — [source](../Boltzmann/Molecule/Section10/RealScaleErrorSource.lean#L60)
+- `Boltzmann.Molecule.Section10.RealScaleErrorFClauses.toExactBoundedRepresentative` — [source](../Boltzmann/Molecule/Section10/RealScaleErrorSource.lean#L79)
+- `Boltzmann.Molecule.Section10.RealScaleErrorFClauses.exactLayerCarrierBounded` — [source](../Boltzmann/Molecule/Section10/RealScaleErrorSource.lean#L117)
+
+## Proposition72RealErrorRootFiber.lean
+
+Source SHA-256: `a99deee15db3b4023b9492f84bf088a53291bcaea7a84802db03797b7144924b`.
+
+- `Boltzmann.Molecule.Section10.RealScaleErrorFRootFiber` — [source](../Boltzmann/Estimates/Proposition72RealErrorRootFiber.lean#L24)
+- `Boltzmann.Molecule.Section10.realScaleError_rootLabelSet_out_eq` — [source](../Boltzmann/Estimates/Proposition72RealErrorRootFiber.lean#L29)
+- `Boltzmann.Molecule.Section10.realScaleErrorRootFiberCode` — [source](../Boltzmann/Estimates/Proposition72RealErrorRootFiber.lean#L41)
+- `Boltzmann.Molecule.Section10.realScaleErrorRootFiberCode_injective` — [source](../Boltzmann/Estimates/Proposition72RealErrorRootFiber.lean#L52)
+- `Boltzmann.Molecule.Section10.realScaleErrorFRootFiber_finite` — [source](../Boltzmann/Estimates/Proposition72RealErrorRootFiber.lean#L70)
+- `Boltzmann.Molecule.Section10.realScaleErrorFRootEnumeration` — [source](../Boltzmann/Estimates/Proposition72RealErrorRootFiber.lean#L80)

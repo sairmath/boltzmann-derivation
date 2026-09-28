@@ -1,0 +1,15 @@
+# Actual prescribed and existing replay raw-transfer integral laws
+
+[Section15PrescribedRawTransferIntegral](../Boltzmann/HardSphere/Section15PrescribedRawTransferIntegral.lean) directly applies the already proved generic raw-transfer integral theorem to the actual finite canonical selector. Its finite-history and map-measurability inputs are now supplied by proved results. The original identity-fallback map and its literal physical output fibers remain unchanged. For every integrable real density, the raw fiber is absolutely summable at almost every output; its signed sum and absolute-density sum are integrable and preserve the corresponding integrals. The signed transfer satisfies the original L1 contraction.
+
+[RegularRealizationAEAdapter](../Boltzmann/HardSphere/RegularRealizationAEAdapter.lean) provides a public generic adapter from the existing regular realization to its AE interface. It keeps exactly the same exceptional set and certificate fields and forgets only uniqueness. The two identity-fallback flow maps agree at EVERY initial input. This pointwise equality, including exceptional inputs, supports equality of literal physical fibers. Input-AE map equality alone would not suffice.
+
+[Section5PrescribedReplayRawTransfer](../Boltzmann/HardSphere/Section5PrescribedReplayRawTransfer.lean) applies the same generic integral theorem to the SAME existing Chapter-5 Alexander replay. Its original regular certificates supply finite histories, the preceding measurable-flow batch supplies AE measurability, and the exact adapter equality transports literal fibers. It proves the same absolute convergence, signed and absolute-density integral preservation and signed L1 contraction without introducing a second flow implementation.
+
+## Reuse and verification
+
+The generic partition, forward null-image, absolute convergence and integral arguments are reused from the existing modified-transfer theorem; none is rebuilt. Three new modules, totaling 215 lines, pass strict trust-zero checks with default resources, warnings as errors and no automatic implicit parameters. All six public declarations pass the standard-three-axiom audit. The original prescribed and replay first-attempt failures, sources and logs were saved before repairs: explicitly retaining proof-only well-formedness, and using a typed function equality to rewrite dependent fibers.
+
+Evidence is in `tmp/CHAPTER7_PRESCRIBED_RAW_TRANSFER_BATCH`. Existing local dependency objects were reused after verifying 309 recursive sources and matching toolchain/manifest files against accepted integration commit `538100c0b8c688802c358bf9f1cda35d09ca8962`. No old proof was recompiled or compiled object copied.
+
+These are whole-flow raw-transfer laws for the computed prescribed rule and its established replay counterpart. Original geometric Definition-3.17 support, molecular-indicator identification, the printed (7.8) sign, geometric error gains and the full Proposition-7.5 formula remain separate. Signed L1 equality and chapter closure are not asserted. Independent review and integration are pending.

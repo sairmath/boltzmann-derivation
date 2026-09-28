@@ -1106,6 +1106,7 @@ import Boltzmann.Estimates.Proposition72ActualLayerGapPorts
 import Boltzmann.Estimates.Proposition72CompleteCodePowerBound
 import Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
 import Boltzmann.Estimates.Proposition72ProfileUnionPowerBound
+import Boltzmann.Estimates.Proposition72RealErrorRootFiber
 import Boltzmann.Estimates.Proposition72RealRegularCounting
 import Boltzmann.Estimates.Proposition72RealScaleCanonicalLineCap
 import Boltzmann.Estimates.Proposition72RealScaleClassEncoding
@@ -2537,6 +2538,7 @@ import Boltzmann.HardSphere.MassConservation
 import Boltzmann.HardSphere.MeasurableNormalReflection
 import Boltzmann.HardSphere.ModifiedAEBackwardNullPreservation
 import Boltzmann.HardSphere.ModifiedAECanonicalReductionCoverage
+import Boltzmann.HardSphere.ModifiedAEConditionalRawLIntegral
 import Boltzmann.HardSphere.ModifiedAEConditionalRawTransferIntegral
 import Boltzmann.HardSphere.ModifiedAEConditionalWordPartition
 import Boltzmann.HardSphere.ModifiedAECountableRawFiber
@@ -2946,6 +2948,7 @@ import Boltzmann.HardSphere.Proposition72TNumericProfile
 import Boltzmann.HardSphere.Proposition72TruncationCutCode
 import Boltzmann.HardSphere.PuncturedCompactAnnularExtension
 import Boltzmann.HardSphere.ReductionWitnessComparison
+import Boltzmann.HardSphere.RegularRealizationAEAdapter
 import Boltzmann.HardSphere.RegularStrictCollisionEventEnumeration
 import Boltzmann.HardSphere.RegularTrajectory
 import Boltzmann.HardSphere.RegularTrajectoryStrictPastCollisionEnumeration
@@ -3082,7 +3085,9 @@ import Boltzmann.HardSphere.Section15PrescribedFlowMeasurable
 import Boltzmann.HardSphere.Section15PrescribedFreeGap
 import Boltzmann.HardSphere.Section15PrescribedGlobalCollisionBound
 import Boltzmann.HardSphere.Section15PrescribedLineGap
+import Boltzmann.HardSphere.Section15PrescribedRawTransferIntegral
 import Boltzmann.HardSphere.Section15PrescribedReplayFlowAgreement
+import Boltzmann.HardSphere.Section15PrescribedReplayRawFiberAgreement
 import Boltzmann.HardSphere.Section15PrescribedSelectedWordCoverage
 import Boltzmann.HardSphere.Section15PrescribedWordHistory
 import Boltzmann.HardSphere.Section15PrescribedWordRigidity
@@ -3304,7 +3309,10 @@ import Boltzmann.HardSphere.Section5PhysicalSplitAllowedPrimePair
 import Boltzmann.HardSphere.Section5PhysicalSplitRetainedBoundary
 import Boltzmann.HardSphere.Section5PrescribedHistoryReplay
 import Boltzmann.HardSphere.Section5PrescribedReplayMeasurable
+import Boltzmann.HardSphere.Section5PrescribedReplayRawLIntegral
+import Boltzmann.HardSphere.Section5PrescribedReplayRawTransfer
 import Boltzmann.HardSphere.Section5PrescribedReplaySubmolecule
+import Boltzmann.HardSphere.Section5ReplayLiteralRawFiberIntegral
 import Boltzmann.HardSphere.Section5ResidualContactCoordinates
 import Boltzmann.HardSphere.Section5SelectedGeometricMixedSupport
 import Boltzmann.HardSphere.Section5ShiftedPieceCollision
@@ -7485,6 +7493,7 @@ import Boltzmann.Molecule.OriginalWeakVelocityEvent
 import Boltzmann.Molecule.OvSegment
 import Boltzmann.Molecule.OverlapSingleSerialAdjoint
 import Boltzmann.Molecule.Parent
+import Boltzmann.Molecule.PartialEquivSourceFiberLIntegral
 import Boltzmann.Molecule.PartialEquivSourceFiberTransfer
 import Boltzmann.Molecule.ParticleLine
 import Boltzmann.Molecule.PhysicalChronologicalCollisionWordBranch
@@ -7529,6 +7538,7 @@ import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 import Boltzmann.Molecule.Proposition325RetainedDensityTensorBridge
 import Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerationBoundary
 import Boltzmann.Molecule.RawComposedFiberEquivalence
+import Boltzmann.Molecule.RawFiberPartitionLIntegral
 import Boltzmann.Molecule.RawFiberPartitionTransferIntegral
 import Boltzmann.Molecule.Recollision
 import Boltzmann.Molecule.RecollisionComponentBound
@@ -7602,6 +7612,7 @@ import Boltzmann.Molecule.Section10.Proposition101Molecule
 import Boltzmann.Molecule.Section10.Proposition101Uniform
 import Boltzmann.Molecule.Section10.Proposition72AuxiliaryStructuralCaps
 import Boltzmann.Molecule.Section10.RealScaleBounds
+import Boltzmann.Molecule.Section10.RealScaleErrorSource
 import Boltzmann.Molecule.Section10.RealScaleSource
 import Boltzmann.Molecule.Section10.RealScaleTSource
 import Boltzmann.Molecule.Section10.RealScaleTruncationSource
