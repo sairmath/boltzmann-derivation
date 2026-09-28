@@ -1,0 +1,5 @@
+# Explanation batch 697: Whole actual trace preserves original lower singletons
+
+For a genuine component trace with producer-supplied Three/Four entries and a terminal complete tally having regional singleton shape on its native lower labels, recursive actual-cut composition constructs a single complete tally on the initial carrier. It retains Three/Four singleton shape on the ORIGINAL initial lower region, exact Four sum of the same entries and terminal tally, and no 33B/44. The regional property is derived one step at a time from actual output label decoders. For the exhausted actual producer the terminal lower region is empty, so its terminal regional hypothesis will be discharged rather than supplied as a final source-shape oracle.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
