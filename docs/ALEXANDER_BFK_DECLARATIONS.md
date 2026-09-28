@@ -22,6 +22,42 @@ lines. External source scope and remaining proof obligations are recorded in
 
 | Module | SHA-256 |
 |---|---|
+| `Section5GeometricCompositionFibers.lean` | `a8ffb26f2b42cf4db7d60a9d3015cea30bb967e8a22cf17a6e4dc02a7777452f` |
+| `Section5GeometricOperatorPieceIndicator.lean` | `d196806e9ddacc6774e2b11cf1de6ebafc78d913904cd3a904167bca20d68913` |
+| `AssociatedReductionStrictDomainBoundary.lean` | `0f746b6c15166203631f1e6f01ff3e7d4808876e99d75ad5869aeef39d3d26e3` |
+| `Section5SelectedGeometricMixedSupport.lean` | `d5ed470a62677959eb5a9306bbd0a03ee78a78ba0b9d278664dff4328ffe2069` |
+| `Section5OriginalPieceWholeGeometricSupport.lean` | `8cfeb3bba13d07b2fdcd595ad939c82cb3d2c33d6e68dcaf110a2aec8ff6c0a2` |
+| `Section5ResidualContactCoordinates.lean` | `84085e130a0d502ad28fd02b6e3fe2db578414c2d62115d7dd08aabc03e3099c` |
+| `Section5OriginalPieceGateCompatibility.lean` | `a90c33477c0019ebee3a9d3fd4a1afde02116056c782cf78afeef63694e693d4` |
+| `Section5GeometricHistoryFromGateCompatibility.lean` | `16164f7d3e6ab58a40c9da320c1c7fd1b50c49a82c4750d6763cdf1236d612ac` |
+| `Section5OriginalPieceSelectedWholeHistory.lean` | `98f34c8ed264618da9bf2e6ba21c6f9de630d62f39955fba1af6b8ee6488e0b7` |
+| `OriginalPieceGeometricContact.lean` | `a4931b5a33a66205d250c1aae9047bd72ea89b423f2f57ee818c14dbd3a9ffb2` |
+| `Section5OriginalPiecePhysicalCharts.lean` | `1536ecae1b46b555c6354bf174a623d2dc073a78528fa8033aef46e59a4d8952` |
+| `Section5OriginalPieceHistoryRelabel.lean` | `ff78a9a8d99d0e6e4fc55c98df608402c63be014354b798b8f7b66d681aef9e3` |
+| `Section5OriginalPiecePairCharts.lean` | `dc81fae9fcf48271447f8c7be294044bc7d5fee0b257258cb74faf2c42e1b2af` |
+| `Section5OriginalPieceResidualPhysicalGate.lean` | `30036d3c7d503f4962cee6bac763de599a34b37ac01bb333feaab2bc41699620` |
+| `Section5OriginalPieceResidualCollision.lean` | `9417350624c6b67ff1915c7e3dd064195e8d543f2cd8ec3dcd76ae990c69a998` |
+| `AllODeletionSourcePieceCutComparison.lean` | `742b4152a7f7038d6a43615ea1093c8468d9ef2236b7f84036fcf9c5503d717a` |
+| `Section5OriginalPieceCutAllOComparison.lean` | `913fa22f95727b195a74965223fdfcb1c4b4aeaaacf42b8c8c177dc990beb1fb` |
+| `Definition317ResidualSourcePieceGate.lean` | `d7953e699b4f5bc8eca36cf2d31132540c2af04ffe75269010dc9cc92be5dbc6` |
+| `Section5OriginalPieceCutAllOHistory.lean` | `db3d8dfc57270c54943a50a8dc3e93edcfe0696893a0fdc572c26ed64fd672e2` |
+| `Section5OriginalPieceResidualGeometricGate.lean` | `59219dedf87176f8a72e0c7773b57e3ce30e37f5e701067a4b0e33e52fb51b22` |
+| `AllODeletionLayerCutAssemblyHistory.lean` | `68419d3bb3e61c520739bccad08ae46301a7b782fd5496d93d1235ae9da4b721` |
+| `AllODeletionLocalCutTargetHistory.lean` | `f59a189ba266c7a8c704c04bb3aa741cb0beb17baab44df1ea5ee55b52995623` |
+| `AllODeletionTwoTargetActualReductions.lean` | `fd29afbd6bc9d0b7644dcaeed4d38e096bb1a7ecccca3d9be6ff64e97dd51c9e` |
+| `AllODeletionTwoTargetTrajectory.lean` | `bb1ed63edef2071c15250cc8cf8064d88da363a4fb371fc34a8eb514d2401ab6` |
+| `AllODeletionConstructedLayerCutComparison.lean` | `c0a63e6590c1cd690f70fe3dde3e55b7dc7fa3fea3f54df9e59eee4c1b6326f4` |
+| `ComponentRestrictionAssociatedHistory.lean` | `d86dbefa0f238a94e04f1a85e499f6f0d850811cb5725ee56253b8e6d943b214` |
+| `Definition317CandidateLayerCarrier.lean` | `516255eec50b22e3993f4fd1040efdc43b993dffee8f99364f0c286f7bdddf9b` |
+| `AtomFreeSpectatorRestriction.lean` | `1962c1db7152b6cbb1dd2f9344138ff98a6385c2ae0c8fd66bee562c247c1d35` |
+| `Definition317CandidateSourceParticles.lean` | `23e18293dae56329677816140e162644bfe09c694f5d4891a1c67afc1d37820c` |
+| `LayerCutSubmoleculeRealization.lean` | `ee47508bffa5a308da2c1b1de142969ff43423e32dbb2a8b2d383ebdbfb091c0` |
+| `CompletedCandidateGridAssociated.lean` | `936a27bee3770bc6cdfe07ea535b61d7341bb667ea532b43267618286df2ff4d` |
+| `LayerCutAssociatedState.lean` | `a22817e6d7e7552566713430fd29f798bc77eee0158b6c21c709974509d13a09` |
+| `Definition317CandidateAllLineLayers.lean` | `b3ac56aef87f1f80c6235ed7138024f79ca7703a797db9e6ad584f04c90f5617` |
+| `LayerCutAssociatedTimeCells.lean` | `7d40be089ab2fe48a61d6c6ee9f5d1781cf29764ec389751c44779530bb0a498` |
+| `LayerCutAssociatedMotion.lean` | `44d8dddc0e27b7577c1f0cef898dae43348bfd6bef90d90486e93568997826bf` |
+| `LayerCutAssociatedHistory.lean` | `a755d8c60b99c0aeb7b00b04a0f468528390e2d8a619ea7428352db8b2eb1fdd` |
 | `AlexanderActiveContactEnumeration.lean` | `c19c647a48260ac7b681fa234cb3fa2ad495e0caed556905dc2b3419824fc852` |
 | `AlexanderActualScatteringTails.lean` | `2d7c3431536ba9e539553cd3654cb31cd7498e6e0a6952361154b068d792dc77` |
 | `AlexanderBFKEuclideanFlow.lean` | `112da7b4da7966845d9938299b928b6b960bc7f74a6ccd01cead7f35b4cb0589` |
@@ -3878,3 +3914,343 @@ lines. External source scope and remaining proof obligations are recorded in
 ## BFKZeroDeflectionTagCounterexample.lean
 
 - `Boltzmann.HardSphere.BFK.exists_arbitrarily_many_zeroDeflection_contact_tags` — [source](../Boltzmann/HardSphere/BFKZeroDeflectionTagCounterexample.lean#L32)
+
+## CompletedCandidateGridAssociated.lean
+
+- `Boltzmann.Molecule.prescribedLayerTimeWindow_eq_associated_at_grid` — [source](../Boltzmann/Molecule/CompletedCandidateGridAssociated.lean#L26)
+- `Boltzmann.Molecule.CompletedPrescribedTopologicalReduction.toAssociatedAtGrid` — [source](../Boltzmann/Molecule/CompletedCandidateGridAssociated.lean#L42)
+- `Boltzmann.Molecule.CompletedPrescribedTopologicalReduction.toAssociatedAtGrid_eventTime` — [source](../Boltzmann/Molecule/CompletedCandidateGridAssociated.lean#L76)
+- `Boltzmann.Molecule.CompletedPrescribedTopologicalReduction.toAssociatedAtGrid_segmentPieceEquiv` — [source](../Boltzmann/Molecule/CompletedCandidateGridAssociated.lean#L91)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateLineRealization.freeTailAssociatedAtGrid` — [source](../Boltzmann/Molecule/CompletedCandidateGridAssociated.lean#L119)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateLineRealization.freeTailAssociatedAtGrid_eventTime` — [source](../Boltzmann/Molecule/CompletedCandidateGridAssociated.lean#L129)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateLineRealization.freeTailAssociatedAtGrid_absoluteClockAtomTimes` — [source](../Boltzmann/Molecule/CompletedCandidateGridAssociated.lean#L138)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateLineRealization.freeTailAssociatedAtGrid_regularState` — [source](../Boltzmann/Molecule/CompletedCandidateGridAssociated.lean#L151)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.freeTailAssociatedAtGrid_timeDomain` — [source](../Boltzmann/Molecule/CompletedCandidateGridAssociated.lean#L171)
+
+## LayerCutAssociatedState.lean
+
+- `Boltzmann.Molecule.MoleculeData.layerCutAssociatedState` — [source](../Boltzmann/Molecule/LayerCutAssociatedState.lean#L27)
+- `Boltzmann.Molecule.MoleculeData.layerCutAssociatedState_port` — [source](../Boltzmann/Molecule/LayerCutAssociatedState.lean#L38)
+- `Boltzmann.Molecule.MoleculeData.layerCutAssociatedState_empty` — [source](../Boltzmann/Molecule/LayerCutAssociatedState.lean#L54)
+- `Boltzmann.Molecule.MoleculeData.layerCutAssociatedState_atom_injective` — [source](../Boltzmann/Molecule/LayerCutAssociatedState.lean#L64)
+- `Boltzmann.Molecule.MoleculeData.layerCutAssociatedState_timeDomain` — [source](../Boltzmann/Molecule/LayerCutAssociatedState.lean#L72)
+- `Boltzmann.Molecule.MoleculeData.layerCutAssociatedState_time_injective` — [source](../Boltzmann/Molecule/LayerCutAssociatedState.lean#L92)
+- `Boltzmann.Molecule.MoleculeData.layerCutAssociatedState_regular` — [source](../Boltzmann/Molecule/LayerCutAssociatedState.lean#L200)
+- `Boltzmann.Molecule.MoleculeData.layerCutAssociatedState_assembledReduction` — [source](../Boltzmann/Molecule/LayerCutAssociatedState.lean#L225)
+
+## Definition317CandidateAllLineLayers.lean
+
+- `Boltzmann.Molecule.MoleculeData.allLineLayerCompletion` — [source](../Boltzmann/Molecule/Definition317CandidateAllLineLayers.lean#L30)
+- `Boltzmann.Molecule.MoleculeData.allLineLayerCompletion_wellFormed` — [source](../Boltzmann/Molecule/Definition317CandidateAllLineLayers.lean#L41)
+- `Boltzmann.Molecule.MoleculeData.allLineLayerCompletion_line_occurs` — [source](../Boltzmann/Molecule/Definition317CandidateAllLineLayers.lean#L59)
+- `Boltzmann.Molecule.MoleculeData.allLineLayerCompletion_cutLineEquiv` — [source](../Boltzmann/Molecule/Definition317CandidateAllLineLayers.lean#L68)
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.allLineLayerCompletion` — [source](../Boltzmann/Molecule/Definition317CandidateAllLineLayers.lean#L86)
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.allLineLayerCompletion_segmentPieceEquiv` — [source](../Boltzmann/Molecule/Definition317CandidateAllLineLayers.lean#L101)
+- `Boltzmann.Molecule.CompletedPrescribedTopologicalReduction.allLineLayerCompletion` — [source](../Boltzmann/Molecule/Definition317CandidateAllLineLayers.lean#L109)
+- `Boltzmann.Molecule.CompletedPrescribedCMoleculeReductionCandidate.allLineLayerCompletion` — [source](../Boltzmann/Molecule/Definition317CandidateAllLineLayers.lean#L125)
+- `Boltzmann.Molecule.CompletedPrescribedCMoleculeReductionCandidate.allLineLayerCompletion_readers` — [source](../Boltzmann/Molecule/Definition317CandidateAllLineLayers.lean#L135)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.allLineLayerCompletion` — [source](../Boltzmann/Molecule/Definition317CandidateAllLineLayers.lean#L146)
+
+## LayerCutAssociatedTimeCells.lean
+
+- `Boltzmann.Molecule.MoleculeData.layerIncidentEdge_top_layer_le` — [source](../Boltzmann/Molecule/LayerCutAssociatedTimeCells.lean#L27)
+- `Boltzmann.Molecule.MoleculeData.layerIncidentEdge_layer_le_bottom` — [source](../Boltzmann/Molecule/LayerCutAssociatedTimeCells.lean#L52)
+- `Boltzmann.Molecule.MoleculeData.layerCutAssociatedState_retained_timeCell_iff` — [source](../Boltzmann/Molecule/LayerCutAssociatedTimeCells.lean#L77)
+
+## LayerCutAssociatedMotion.lean
+
+- `Boltzmann.Molecule.MoleculeData.layerCutBoundaryPhases` — [source](../Boltzmann/Molecule/LayerCutAssociatedMotion.lean#L38)
+- `Boltzmann.Molecule.MoleculeData.layerCut_emptyLine_motion` — [source](../Boltzmann/Molecule/LayerCutAssociatedMotion.lean#L43)
+- `Boltzmann.Molecule.MoleculeData.layerCutAssociatedState_assembledTrajectory` — [source](../Boltzmann/Molecule/LayerCutAssociatedMotion.lean#L106)
+
+## LayerCutAssociatedHistory.lean
+
+- `Boltzmann.Molecule.MoleculeData.layerCutAssociatedState_localHistory` — [source](../Boltzmann/Molecule/LayerCutAssociatedHistory.lean#L30)
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.exists_layerCutAssociatedHistory_of_isCMolecule` — [source](../Boltzmann/Molecule/LayerCutAssociatedHistory.lean#L76)
+
+## ComponentRestrictionAssociatedHistory.lean
+
+- `Boltzmann.Molecule.ComponentRestrictionRealization.pullbackAllEdgeRealAssociatedState_edgeTimeCell_iff` — [source](../Boltzmann/Molecule/ComponentRestrictionAssociatedHistory.lean#L37)
+- `Boltzmann.Molecule.ComponentRestrictionRealization.pullbackAllEdgeRealAssociatedState_assembledTrajectory` — [source](../Boltzmann/Molecule/ComponentRestrictionAssociatedHistory.lean#L77)
+- `Boltzmann.Molecule.ComponentRestrictionRealization.pullbackAllEdgeRealAssociatedState_localHistory` — [source](../Boltzmann/Molecule/ComponentRestrictionAssociatedHistory.lean#L118)
+- `Boltzmann.Molecule.ComponentRestrictionRealization.exists_pullbackAllEdgeRealAssociatedState_associatedHistory` — [source](../Boltzmann/Molecule/ComponentRestrictionAssociatedHistory.lean#L148)
+
+## Definition317CandidateLayerCarrier.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.cutAtoms_at_layer_eq_inter` — [source](../Boltzmann/Molecule/Definition317CandidateLayerCarrier.lean#L40)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.layer_intersects_implies_original_line_occurs` — [source](../Boltzmann/Molecule/Definition317CandidateLayerCarrier.lean#L72)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.outside_original_layer_has_no_candidate_layer_atom` — [source](../Boltzmann/Molecule/Definition317CandidateLayerCarrier.lean#L88)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.layerPort_original_owner_occurs` — [source](../Boltzmann/Molecule/Definition317CandidateLayerCarrier.lean#L99)
+
+## AtomFreeSpectatorRestriction.lean
+
+- `Boltzmann.Molecule.MoleculeData.atomFreeSpectatorRestrictionComponents` — [source](../Boltzmann/Molecule/AtomFreeSpectatorRestriction.lean#L31)
+- `Boltzmann.Molecule.MoleculeData.mem_atomFreeSpectatorRestrictionLines_iff` — [source](../Boltzmann/Molecule/AtomFreeSpectatorRestriction.lean#L46)
+- `Boltzmann.Molecule.MoleculeData.mem_atomFreeSpectatorRestrictionAtoms` — [source](../Boltzmann/Molecule/AtomFreeSpectatorRestriction.lean#L68)
+- `Boltzmann.Molecule.MoleculeData.atomFreeSpectatorRestrictionLineEquiv` — [source](../Boltzmann/Molecule/AtomFreeSpectatorRestriction.lean#L89)
+- `Boltzmann.Molecule.MoleculeData.atomFreeSpectatorRestrictionAtomEquiv` — [source](../Boltzmann/Molecule/AtomFreeSpectatorRestriction.lean#L104)
+- `Boltzmann.Molecule.MoleculeData.outside_atomFreeSpectatorRestriction_empty` — [source](../Boltzmann/Molecule/AtomFreeSpectatorRestriction.lean#L122)
+
+## Definition317CandidateSourceParticles.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerOriginalLineEquiv` — [source](../Boltzmann/Molecule/Definition317CandidateSourceParticles.lean#L52)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerOriginalParticles` — [source](../Boltzmann/Molecule/Definition317CandidateSourceParticles.lean#L59)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayer_allIncident_originalParticles` — [source](../Boltzmann/Molecule/Definition317CandidateSourceParticles.lean#L65)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceRestriction` — [source](../Boltzmann/Molecule/Definition317CandidateSourceParticles.lean#L91)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceRestriction_wellFormed` — [source](../Boltzmann/Molecule/Definition317CandidateSourceParticles.lean#L99)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceLineEquiv` — [source](../Boltzmann/Molecule/Definition317CandidateSourceParticles.lean#L106)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceAtomEquiv` — [source](../Boltzmann/Molecule/Definition317CandidateSourceParticles.lean#L119)
+
+## LayerCutSubmoleculeRealization.lean
+
+- `Boltzmann.Molecule.MoleculeData.layerCutAtomSubmoleculeRealization` — [source](../Boltzmann/Molecule/LayerCutSubmoleculeRealization.lean#L66)
+
+## SubmoleculeRealizationComposition.lean
+
+- `Boltzmann.Molecule.AtomSubmoleculeRealization.sourceIncidentLine` — [source](../Boltzmann/Molecule/SubmoleculeRealizationComposition.lean#L28)
+- `Boltzmann.Molecule.AtomSubmoleculeRealization.compose` — [source](../Boltzmann/Molecule/SubmoleculeRealizationComposition.lean#L57)
+
+## ComponentRestrictionSubmoleculeRealization.lean
+
+- `Boltzmann.Molecule.ComponentRestrictionRealization.toAtomSubmoleculeRealization` — [source](../Boltzmann/Molecule/ComponentRestrictionSubmoleculeRealization.lean#L80)
+
+## CompletedCandidateCountNormalization.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateLineRealization.lineCount_eq` — [source](../Boltzmann/Molecule/CompletedCandidateCountNormalization.lean#L30)
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.castParticleCount` — [source](../Boltzmann/Molecule/CompletedCandidateCountNormalization.lean#L46)
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.castParticleCount_absoluteClockEdgePhase` — [source](../Boltzmann/Molecule/CompletedCandidateCountNormalization.lean#L54)
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.castParticleCount_absoluteClockAtomTimes` — [source](../Boltzmann/Molecule/CompletedCandidateCountNormalization.lean#L61)
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.castParticleCount_lineParticle` — [source](../Boltzmann/Molecule/CompletedCandidateCountNormalization.lean#L69)
+
+## Definition317CandidateSourceIncidence.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceAmbientRealization` — [source](../Boltzmann/Molecule/Definition317CandidateSourceIncidence.lean#L42)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceRestriction_isCMolecule` — [source](../Boltzmann/Molecule/Definition317CandidateSourceIncidence.lean#L83)
+
+## LayerCutSubmoleculeRebase.lean
+
+- `Boltzmann.Molecule.MoleculeData.rebaseSubmoleculeRealizationToLayerCut` — [source](../Boltzmann/Molecule/LayerCutSubmoleculeRebase.lean#L76)
+
+## Definition317CandidateSourceLocalIncidence.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerOriginalCompletedAtoms` — [source](../Boltzmann/Molecule/Definition317CandidateSourceLocalIncidence.lean#L36)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerOriginalCompletedAtoms_pullback` — [source](../Boltzmann/Molecule/Definition317CandidateSourceLocalIncidence.lean#L43)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceLocalRealization` — [source](../Boltzmann/Molecule/Definition317CandidateSourceLocalIncidence.lean#L74)
+
+## LayerCutComponentAssociatedHistory.lean
+
+- `Boltzmann.Molecule.MoleculeData.layerCutComponentState_localHistory` — [source](../Boltzmann/Molecule/LayerCutComponentAssociatedHistory.lean#L35)
+- `Boltzmann.Molecule.MoleculeData.exists_layerCutComponentAssociatedHistory` — [source](../Boltzmann/Molecule/LayerCutComponentAssociatedHistory.lean#L72)
+
+## Definition73AssembledFreeTail.lean
+
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_top_of_gt_all` — [source](../Boltzmann/Molecule/Definition73AssembledFreeTail.lean#L34)
+- `Boltzmann.Molecule.RawIncidence.LinePathWellFormed.definition73AssembledTrajectory_eq_historyFreeContinuation_of_all_before` — [source](../Boltzmann/Molecule/Definition73AssembledFreeTail.lean#L48)
+
+## CompletedCandidateGridParticleReadback.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedTopologicalReduction.toAssociatedAtGrid_lineParticle` — [source](../Boltzmann/Molecule/CompletedCandidateGridParticleReadback.lean#L26)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateLineRealization.freeTailAssociatedAtGrid_lineParticle` — [source](../Boltzmann/Molecule/CompletedCandidateGridParticleReadback.lean#L51)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateLineRealization.normalizedFreeTailAssociatedAtGrid` — [source](../Boltzmann/Molecule/CompletedCandidateGridParticleReadback.lean#L75)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateLineRealization.normalizedFreeTailAssociatedAtGrid_lineParticle` — [source](../Boltzmann/Molecule/CompletedCandidateGridParticleReadback.lean#L83)
+
+## SingleLayerCandidateAssembly.lean
+
+- `Boltzmann.Molecule.MoleculeData.singleLayerCandidateData` — [source](../Boltzmann/Molecule/SingleLayerCandidateAssembly.lean#L27)
+- `Boltzmann.Molecule.MoleculeData.singleLayerCandidateData_wellFormed` — [source](../Boltzmann/Molecule/SingleLayerCandidateAssembly.lean#L38)
+- `Boltzmann.Molecule.AtomSubmoleculeRealization.singleLayerCandidateData` — [source](../Boltzmann/Molecule/SingleLayerCandidateAssembly.lean#L55)
+- `Boltzmann.Molecule.MoleculeData.exists_singleLayerCandidateAssociatedReduction` — [source](../Boltzmann/Molecule/SingleLayerCandidateAssembly.lean#L65)
+
+## SingleLayerPrescribedAssembly.lean
+
+- `Boltzmann.Molecule.MoleculeData.exists_singleLayerPrescribedAssembly` — [source](../Boltzmann/Molecule/SingleLayerPrescribedAssembly.lean#L38)
+
+## Definition317CandidateSourceLineReadback.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceAmbientRealization_lineSource` — [source](../Boltzmann/Molecule/Definition317CandidateSourceLineReadback.lean#L41)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceLocalRealization_lineSource` — [source](../Boltzmann/Molecule/Definition317CandidateSourceLineReadback.lean#L99)
+
+## CompletedCandidateMixedTimeDomain.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCMoleculeReductionCandidate.eventTimes_mem_realAssociatedTimeDomain_of_actualReduction` — [source](../Boltzmann/Molecule/CompletedCandidateMixedTimeDomain.lean#L69)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateLineRealization.freeTailAssociatedAtGrid_timeDomain_of_actualReduction` — [source](../Boltzmann/Molecule/CompletedCandidateMixedTimeDomain.lean#L130)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateLineRealization.normalizedFreeTailAssociatedAtGrid_timeDomain_of_actualReduction` — [source](../Boltzmann/Molecule/CompletedCandidateMixedTimeDomain.lean#L149)
+
+## CompletedPrescribedCountTransport.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedTopologicalReduction.castParticleCount` — [source](../Boltzmann/Molecule/CompletedPrescribedCountTransport.lean#L26)
+- `Boltzmann.Molecule.CompletedPrescribedTopologicalReduction.castParticleCount_eventTime` — [source](../Boltzmann/Molecule/CompletedPrescribedCountTransport.lean#L35)
+- `Boltzmann.Molecule.CompletedPrescribedTopologicalReduction.castParticleCount_segmentPiece_particle` — [source](../Boltzmann/Molecule/CompletedPrescribedCountTransport.lean#L45)
+
+## Definition317CandidateSourceState.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceComponentRealization` — [source](../Boltzmann/Molecule/Definition317CandidateSourceState.lean#L58)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceState` — [source](../Boltzmann/Molecule/Definition317CandidateSourceState.lean#L65)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceState_atom` — [source](../Boltzmann/Molecule/Definition317CandidateSourceState.lean#L72)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceState_regular` — [source](../Boltzmann/Molecule/Definition317CandidateSourceState.lean#L85)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceState_timeDomain` — [source](../Boltzmann/Molecule/Definition317CandidateSourceState.lean#L107)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerSourceState_time_injective` — [source](../Boltzmann/Molecule/Definition317CandidateSourceState.lean#L122)
+
+## Definition317CandidateSourceHistory.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.exists_candidateLayerSourceAssociatedHistory` — [source](../Boltzmann/Molecule/Definition317CandidateSourceHistory.lean#L64)
+
+## Definition317CandidateSourcePrescribed.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.exists_candidateFinalLayerSourcePrescribed` — [source](../Boltzmann/Molecule/Definition317CandidateSourcePrescribed.lean#L40)
+
+## Definition317CandidateSourceRelativeHistory.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.exists_candidateFinalLayerSourceRelativeHistory` — [source](../Boltzmann/Molecule/Definition317CandidateSourceRelativeHistory.lean#L49)
+
+## Definition317CandidateSourceGate.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateLayerOriginalCompletedAtoms_gate_of_current` — [source](../Boltzmann/Molecule/Definition317CandidateSourceGate.lean#L36)
+
+## Definition317CandidateLocalGeometricGate.lean
+
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateFinalLayerSource_geometricPrefix` — [source](../Boltzmann/Molecule/Definition317CandidateLocalGeometricGate.lean#L46)
+- `Boltzmann.Molecule.CompletedPrescribedCandidateSubmoleculeRealization.candidateFinalLayerSource_geometricNext` — [source](../Boltzmann/Molecule/Definition317CandidateLocalGeometricGate.lean#L95)
+
+## Definition317ResidualLocalGeometricGate.lean
+
+- `Boltzmann.Molecule.Definition317GeometricGateNormalForm.initialPastResidual_local_geometricNext` — [source](../Boltzmann/Molecule/Definition317ResidualLocalGeometricGate.lean#L35)
+
+## FullIncidenceReconstructionWithLinks.lean
+
+- `Boltzmann.Molecule.fullRawIncidenceIsoOfIncidenceWithLinks` — [source](../Boltzmann/Molecule/FullIncidenceReconstructionWithLinks.lean#L91)
+
+## ActualCReductionIncidenceComparison.lean
+
+- `Boltzmann.Molecule.exists_actualFullC_incidenceIso` — [source](../Boltzmann/Molecule/ActualCReductionIncidenceComparison.lean#L46)
+
+## AllODeletionLayerCutDecoration.lean
+
+- `Boltzmann.Molecule.AllODeletion.lineCrossesAt_lineEquiv_iff` — [source](../Boltzmann/Molecule/AllODeletionLayerCutDecoration.lean#L27)
+- `Boltzmann.Molecule.AllODeletion.layerCutOriginalLineEquiv` — [source](../Boltzmann/Molecule/AllODeletionLayerCutDecoration.lean#L68)
+- `Boltzmann.Molecule.AllODeletion.layerCutOriginalLinkEquiv` — [source](../Boltzmann/Molecule/AllODeletionLayerCutDecoration.lean#L78)
+- `Boltzmann.Molecule.AllODeletion.layerCutOriginalLineEquiv_source` — [source](../Boltzmann/Molecule/AllODeletionLayerCutDecoration.lean#L88)
+- `Boltzmann.Molecule.AllODeletion.layerCutOriginalLineEquiv_finishCode` — [source](../Boltzmann/Molecule/AllODeletionLayerCutDecoration.lean#L102)
+- `Boltzmann.Molecule.AllODeletion.linkLines_lineEquiv` — [source](../Boltzmann/Molecule/AllODeletionLayerCutDecoration.lean#L143)
+- `Boltzmann.Molecule.AllODeletion.layerCutOriginalLinkEquiv_linkLines` — [source](../Boltzmann/Molecule/AllODeletionLayerCutDecoration.lean#L159)
+
+## AllODeletionLayerCutPhysicalComparison.lean
+
+- `Boltzmann.Molecule.AllODeletion.exists_actualLayerCut_sourceAllO_dataIso` — [source](../Boltzmann/Molecule/AllODeletionLayerCutPhysicalComparison.lean#L44)
+
+## AllODeletionLayerCutAssemblyHistory.lean
+
+- `Boltzmann.Molecule.MoleculeData.layerCutLocalAssembly` — [source](../Boltzmann/Molecule/AllODeletionLayerCutAssemblyHistory.lean#L26)
+- `Boltzmann.Molecule.AllODeletion.layerCutLocalAssembly_eq_on_originalLines` — [source](../Boltzmann/Molecule/AllODeletionLayerCutAssemblyHistory.lean#L44)
+
+## AllODeletionLocalCutTargetHistory.lean
+
+- `Boltzmann.Molecule.MoleculeData.layerCutDeletedLocalAssembly` — [source](../Boltzmann/Molecule/AllODeletionLocalCutTargetHistory.lean#L26)
+- `Boltzmann.Molecule.MoleculeData.layerCutDeletedLocalAssembly_eq_on_originalLines` — [source](../Boltzmann/Molecule/AllODeletionLocalCutTargetHistory.lean#L46)
+- `Boltzmann.Molecule.AllODeletion.layerCut_twoTargets_commonHistory` — [source](../Boltzmann/Molecule/AllODeletionLocalCutTargetHistory.lean#L91)
+
+## AllODeletionTwoTargetActualReductions.lean
+
+- `Boltzmann.Molecule.AllODeletion.exists_layerCut_twoTarget_actualReductions` — [source](../Boltzmann/Molecule/AllODeletionTwoTargetActualReductions.lean#L29)
+
+## AllODeletionTwoTargetTrajectory.lean
+
+- `Boltzmann.Molecule.MoleculeData.layerCutLocalAssembly_eq_historyFreeContinuation` — [source](../Boltzmann/Molecule/AllODeletionTwoTargetTrajectory.lean#L46)
+- `Boltzmann.Molecule.MoleculeData.layerCutDeletedLocalAssembly_eq_historyFreeContinuation` — [source](../Boltzmann/Molecule/AllODeletionTwoTargetTrajectory.lean#L66)
+- `Boltzmann.Molecule.AllODeletion.layerCutTwoTargetParticleEquiv` — [source](../Boltzmann/Molecule/AllODeletionTwoTargetTrajectory.lean#L91)
+- `Boltzmann.Molecule.AllODeletion.layerCut_twoTargets_trajectoryConjugate` — [source](../Boltzmann/Molecule/AllODeletionTwoTargetTrajectory.lean#L109)
+
+## AllODeletionConstructedLayerCutComparison.lean
+
+- `Boltzmann.Molecule.AllODeletion.exists_layerCut_sourceAllO_constructed_dataIso` — [source](../Boltzmann/Molecule/AllODeletionConstructedLayerCutComparison.lean#L54)
+
+## AllODeletionSourcePieceCutComparison.lean
+
+- `Boltzmann.Molecule.AllODeletion.transportSourceIso_linkEquiv_map` — [source](../Boltzmann/Molecule/AllODeletionSourcePieceCutComparison.lean#L24)
+- `Boltzmann.Molecule.AllODeletion.exists_originalSourcePiece_cutAllO_dataIso` — [source](../Boltzmann/Molecule/AllODeletionSourcePieceCutComparison.lean#L38)
+
+## Section5OriginalPieceCutAllOComparison.lean
+
+- `Boltzmann.HardSphere.section5OriginalPieceCutAllO_dataIso` — [source](../Boltzmann/HardSphere/Section5OriginalPieceCutAllOComparison.lean#L35)
+
+## Definition317ResidualSourcePieceGate.lean
+
+- `Boltzmann.Molecule.Definition317GeometricGateNormalForm.initialPastResidual_sourcePiece_geometricNext` — [source](../Boltzmann/Molecule/Definition317ResidualSourcePieceGate.lean#L29)
+
+## Section5OriginalPieceCutAllOHistory.lean
+
+- `Boltzmann.HardSphere.section5OriginalPieceCutAllO_lineReader` — [source](../Boltzmann/HardSphere/Section5OriginalPieceCutAllOHistory.lean#L40)
+- `Boltzmann.HardSphere.section5OriginalPieceCutAllO_historyReader` — [source](../Boltzmann/HardSphere/Section5OriginalPieceCutAllOHistory.lean#L68)
+
+## Section5OriginalPieceResidualGeometricGate.lean
+
+- `Boltzmann.HardSphere.section5OriginalPieceResidual_geometricNext` — [source](../Boltzmann/HardSphere/Section5OriginalPieceResidualGeometricGate.lean#L33)
+
+## OriginalPieceGeometricContact.lean
+
+- `Boltzmann.Molecule.originalPiece_geometricNext_of_canonical` — [source](../Boltzmann/Molecule/OriginalPieceGeometricContact.lean#L30)
+- `Boltzmann.Molecule.originalPiece_collision_of_canonicalGeometricNext` — [source](../Boltzmann/Molecule/OriginalPieceGeometricContact.lean#L73)
+
+## Section5OriginalPiecePhysicalCharts.lean
+
+- `Boltzmann.HardSphere.section5OriginalPieceNativeParticles` — [source](../Boltzmann/HardSphere/Section5OriginalPiecePhysicalCharts.lean#L34)
+- `Boltzmann.HardSphere.section5OriginalPieceNativeParticles_ambient` — [source](../Boltzmann/HardSphere/Section5OriginalPiecePhysicalCharts.lean#L44)
+- `Boltzmann.HardSphere.section5OriginalPieceNativeParticles_target` — [source](../Boltzmann/HardSphere/Section5OriginalPiecePhysicalCharts.lean#L66)
+
+## Section5OriginalPieceHistoryRelabel.lean
+
+- `Boltzmann.HardSphere.section5OriginalPieceHistory_arbitraryLabels` — [source](../Boltzmann/HardSphere/Section5OriginalPieceHistoryRelabel.lean#L44)
+- `Boltzmann.HardSphere.section5OriginalPiece_geometricNext_arbitraryLabels` — [source](../Boltzmann/HardSphere/Section5OriginalPieceHistoryRelabel.lean#L71)
+
+## Section5OriginalPiecePairCharts.lean
+
+- `Boltzmann.HardSphere.section5OriginalPieceNativePair_ambient` — [source](../Boltzmann/HardSphere/Section5OriginalPiecePairCharts.lean#L31)
+- `Boltzmann.HardSphere.section5OriginalPieceNativePair_target` — [source](../Boltzmann/HardSphere/Section5OriginalPiecePairCharts.lean#L54)
+
+## Section5OriginalPieceResidualPhysicalGate.lean
+
+- `Boltzmann.HardSphere.section5OriginalPieceResidual_physicalGeometricNext` — [source](../Boltzmann/HardSphere/Section5OriginalPieceResidualPhysicalGate.lean#L28)
+
+## Section5OriginalPieceResidualCollision.lean
+
+- `Boltzmann.HardSphere.Section5OriginalPieceResidualCollision.ae_geometricPieceSupport_residual_collision` — [source](../Boltzmann/HardSphere/Section5OriginalPieceResidualCollision.lean#L32)
+
+## Section5ResidualContactCoordinates.lean
+
+- `Boltzmann.HardSphere.section5_initialPastResidual_query_pos` — [source](../Boltzmann/HardSphere/Section5ResidualContactCoordinates.lean#L24)
+- `Boltzmann.HardSphere.section5_exists_originalPiece_partialQuery` — [source](../Boltzmann/HardSphere/Section5ResidualContactCoordinates.lean#L40)
+- `Boltzmann.HardSphere.section5_collision_of_closed_physical_reader` — [source](../Boltzmann/HardSphere/Section5ResidualContactCoordinates.lean#L66)
+
+## Section5OriginalPieceGateCompatibility.lean
+
+- `Boltzmann.HardSphere.Section5OriginalPieceGateCompatibility.ae_geometricPieceSupport_gate_compatibility` — [source](../Boltzmann/HardSphere/Section5OriginalPieceGateCompatibility.lean#L33)
+
+## Section5GeometricHistoryFromGateCompatibility.lean
+
+- `Boltzmann.HardSphere.ae_actualReduction_geometric_history_of_gate_compatibility` — [source](../Boltzmann/HardSphere/Section5GeometricHistoryFromGateCompatibility.lean#L31)
+
+## Section5OriginalPieceSelectedWholeHistory.lean
+
+- `Boltzmann.HardSphere.Section5OriginalPieceSelectedWholeHistory.ae_geometricPieceSupport_selected_whole_history` — [source](../Boltzmann/HardSphere/Section5OriginalPieceSelectedWholeHistory.lean#L30)
+
+## AssociatedReductionStrictDomainBoundary.lean
+
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.eventTime_lt_associatedHorizon_of_realDomain` — [source](../Boltzmann/Molecule/AssociatedReductionStrictDomainBoundary.lean#L28)
+- `Boltzmann.Molecule.AssociatedTopologicalReduction.noCollisionAt_associatedHorizon_of_realDomain` — [source](../Boltzmann/Molecule/AssociatedReductionStrictDomainBoundary.lean#L48)
+
+## Section5SelectedGeometricMixedSupport.lean
+
+- `Boltzmann.HardSphere.Section5SelectedGeometricMixedSupport.ae_actualReduction_selected_geometric_reduction_of_closed_history` — [source](../Boltzmann/HardSphere/Section5SelectedGeometricMixedSupport.lean#L42)
+
+## Section5OriginalPieceWholeGeometricSupport.lean
+
+- `Boltzmann.HardSphere.Section5OriginalPieceWholeGeometricSupport.ae_geometricPieceSupport_whole_geometric_support` — [source](../Boltzmann/HardSphere/Section5OriginalPieceWholeGeometricSupport.lean#L28)
+
+## Section5GeometricCompositionFibers.lean
+
+- `Boltzmann.HardSphere.Section5GeometricCompositionFibers.originalPieceSupport` — [source](../Boltzmann/HardSphere/Section5GeometricCompositionFibers.lean#L33)
+- `Boltzmann.HardSphere.Section5GeometricCompositionFibers.ae_originalPieceSupport_geometric_raw_fibers` — [source](../Boltzmann/HardSphere/Section5GeometricCompositionFibers.lean#L48)
+
+## Section5GeometricOperatorPieceIndicator.lean
+
+- `Boltzmann.HardSphere.Section5GeometricOperatorPieceIndicator.ae_geometricOperatorProduct_eq_whole_with_piece_indicator` — [source](../Boltzmann/HardSphere/Section5GeometricOperatorPieceIndicator.lean#L30)
