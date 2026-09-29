@@ -5201,3 +5201,28 @@ Source SHA-256: `b76cbe0785333d6fcfa39e4bfb0687d519dab5cf9adebd62bb9e1ca662b2463
 Source SHA-256: `b140f0658cd030c223322668105cc41017763cfd33b57f3b253881764e8419ae`.
 
 - `Boltzmann.HardSphere.Section5ActualAE.ae_physicalSourceWeight_geometricOperator_presentation_eq` — [source](../Boltzmann/HardSphere/Section5ActualAEGeometricOperatorPresentation.lean#L24)
+
+## Section5TopologicalMoleculePresentation.lean
+
+Source SHA-256: `462c045658a3397dfaacca724d9491ed744474250bcbbd5e3bf277b2873e121e`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ActualMoleculeWitness.physicalIsoMap` — [source](../Boltzmann/HardSphere/Section5TopologicalMoleculePresentation.lean#L22)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTopologicalMoleculeEvent_physicalIso_iff` — [source](../Boltzmann/HardSphere/Section5TopologicalMoleculePresentation.lean#L47)
+
+## Section5TopologicalPhysicalUniqueness.lean
+
+Source SHA-256: `91c8dd9325f508ce6f2de2f9ad0fef2b044b7bfcd580601753fdc8e22f97d0f5`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTopologicalMoleculeEvent_normalized_unique` — [source](../Boltzmann/HardSphere/Section5TopologicalPhysicalUniqueness.lean#L73)
+
+## Section5TopologicalNormalizedPartition.lean
+
+Source SHA-256: `8146c798a0d3d1dc54445c6677adad2fe4d463ec4e44bc8f5c1b37cce569ae1d`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.NormalizedPhysicalCRepresentative` — [source](../Boltzmann/HardSphere/Section5TopologicalNormalizedPartition.lean#L28)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedPhysicalCSetoid` — [source](../Boltzmann/HardSphere/Section5TopologicalNormalizedPartition.lean#L33)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedPhysicalC_equivalent_iff_paper` — [source](../Boltzmann/HardSphere/Section5TopologicalNormalizedPartition.lean#L43)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.NormalizedPhysicalCClass` — [source](../Boltzmann/HardSphere/Section5TopologicalNormalizedPartition.lean#L54)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.normalizedPhysicalCClassEvent` — [source](../Boltzmann/HardSphere/Section5TopologicalNormalizedPartition.lean#L58)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_existsUnique_normalizedPhysicalCClass` — [source](../Boltzmann/HardSphere/Section5TopologicalNormalizedPartition.lean#L71)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_normalizedPhysicalCClass_indicator_sum` — [source](../Boltzmann/HardSphere/Section5TopologicalNormalizedPartition.lean#L97)

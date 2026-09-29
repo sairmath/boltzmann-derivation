@@ -61506,3 +61506,15 @@ before all densities, with absolute summability. Existing original geometric
 readbacks identify the corresponding complete mixed-indicator operators,
 retaining both canonical deletions/charts, original forest sign and full AL.
 [Exact output scope and reuse](CHAPTER5_ACTUAL_OUTPUT_PRESENTATION.md).
+
+## Chapter 5 actual body-event class partition (2026-09-28)
+
+Under the resolved free-end, single-fixed-root-marking convention, the
+complete marking [N] gives an actual Definition 5.3 BODY-event partition.
+Existing canonical existence, original caps and normalized same-trajectory
+C-uniqueness are consumed. Physical witness transport gives class descent;
+actual same-input uniqueness gives exactly one active paper class almost
+everywhere. The class indicator series is summable and equals one, without
+a partition, unique-reduction, enumeration or total-dynamics hypothesis.
+The separate stronger Footnote-7 event is not substituted for the body event.
+[Exact carrier, reuse and remaining body/source consumers](CHAPTER5_ACTUAL_BODY_PARTITION.md).

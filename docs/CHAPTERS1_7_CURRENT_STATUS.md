@@ -26,6 +26,22 @@ C1212–15 are published in main/origin/remote `805315f3867491933070280bb876c6cd
 
 C1216–18, including error size, common geometry and the [approved plus batch](CHAPTER7_EQUATION78_PLUS_PROGRESS.md), are published in main/origin/remote `c422bd6e6088111ebe15a8b1cc812b0287320faf`, tree `6d8edfbe436c32c7c2f5bf06944272bad248a987`, after one actual combined incremental build, the 29-public standard-axiom audit and eight gates. C1219 common-geometry recovery and C1220 actual Chapter 5 boundary geometry are published at `ee9649fe0e23243c22143f5323710baa05c9ea7f`, after independent review, the actual incremental build and the combined 74-declaration standard-axiom audit. C1221 full-source deletion is published at `d66ea38162b112801b3f867e9b38dd28987976a9`, after its separate actual incremental build, five-declaration standard-axiom audit and required integration checks. No statement that all Chapters 1–7 are closed follows from the resolved source conventions.
 
+## Actual body-event partition checkpoint
+
+The [actual body partition](CHAPTER5_ACTUAL_BODY_PARTITION.md) now consumes
+published canonical existence, original caps and normalized C-reduction
+uniqueness to prove the Definition 5.3 body-event class partition with the
+single complete root marking [N]. The no-fixed-end convention is retained;
+no root markings are summed over. The class indicator series is proved
+summable with value one on the original input conull set.
+
+The recent complete physical weight/output presentation results use the
+separate stronger Footnote-7 witness. Their event-independent geometry is
+reusable, but those event-dependent conclusions are not automatically body
+conclusions. C1003 already supplies the body support/weight chain. Complete
+body source/output and Penrose consumers still need their explicit adapters;
+Chapter 5 remains open.
+
 ## Current work priority
 
 The user has requested completing all Chapter 5 obligations independent of later chapters first. Reuse the published Chapter 3/4 results and Chapter 5 piece-to-whole direction; finish the actual whole-to-piece geometry, original weighted fibers and their legitimate integral consumers. Chapter 7 sharp error-profile counting is deferred while this Chapter 5 priority is active.

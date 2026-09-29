@@ -165,9 +165,14 @@ reasons to rebuild the actual construction.
    now adds pointwise cluster-product identity and, using both supported null
    images, equality of complete raw-fiber sums and original geometric operators
    on one output conull set before all densities. Both source series are
-   absolutely summable. The actual (5.2) partition, full Penrose expansion and
-   weighted consumers still require
-   their own proofs. The broader fixed-end carrier is not silently
+   absolutely summable. Those event-dependent weight/output statements use
+   the existing stronger Footnote-7 event; they are not identified with the
+   body's event. The [actual body partition](CHAPTER5_ACTUAL_BODY_PARTITION.md)
+   now proves a unique actual paper class and a summable unit indicator sum
+   under the confirmed free-end convention with the one complete marking [N].
+   The published C1003 body support chain is reused. Remaining body interaction,
+   complete source/output, full Penrose expansion and weighted consumers still
+   require their own adapters and proofs. The broader fixed-end carrier is not silently
    identified with the confirmed full Section-5 domain.
 
 ## Source conventions kept explicit
