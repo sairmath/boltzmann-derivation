@@ -68,3 +68,27 @@ The user has requested completing all Chapter 5 obligations independent of later
 The [true-boundary geometry batch](CHAPTER5_ACTUAL_BOUNDARY_GEOMETRY.md) now supplies the legitimate original-initial conull normal form at actual piece boundaries. It keeps the local initial-past residual explicit; proving its contact implication is still the next substantive reverse-support obligation.
 
 The [full-source deletion consumers](CHAPTER5_FULL_SOURCE_DELETION.md) reuse the already proved no-fixed-end normalization and construct the original Figure-11 whole/piece deletions. Deletion existence on this confirmed full scope is discharged; actual Penrose/dynamical consumers and reverse support remain.
+
+## Chapter 5 actual body events at fixed external roots (2026-09-29)
+
+The EXISTING single-layer rerooting now preserves the actual Definition-5.3
+BODY event pointwise, with the same trajectory, collision clocks and every
+physical label. Existing canonical bounded existence and all-root uniqueness
+therefore give an actual representative at ANY specified external root set
+and uniqueness preserving ALL physical names, on one original input conull
+set before all layers/root sets. This includes [s], without a root marking
+sum or a new quotient. It does not claim fixed-input invariance under
+arbitrary nonroot renaming or discharge later paper-class averaging.
+[Exact actual root transport, uniqueness and scope](CHAPTER5_ACTUAL_FIXED_ROOT_BODY.md).
+
+## Chapter 5 actual truncated operator consumes the body partition (2026-09-29)
+
+The SAME actual causal truncated transfer now equals its complete body-event
+class series on ONE physical OUTPUT conull set before ALL densities. Actual
+null-image control and finite physical fibers justify the joint summation;
+both absolute-density and signed class series are summable without a class
+finiteness, integrability or partition premise. The index is the existing
+single-[N]-marking partition. Replacing each restricted full-flow term with
+the component-product/noninteraction expression in Lemma 5.6, subsequent
+Penrose evaluation and paper-class averaging remain separate.
+[Exact actual flow, summation and remaining scope](CHAPTER5_ACTUAL_TRUNCATED_PARTITION_OPERATOR.md).

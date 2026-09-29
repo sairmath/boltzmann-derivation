@@ -5394,3 +5394,28 @@ Source SHA-256: `82d87127be6fdfcef23c3e33b6a5d26c92b271aa26319565a08b8b7c09a1661
 - `Boltzmann.HardSphere.Equation588OriginalFullWeightedReindexing.full_fiber_eq_singleton` — [source](../Boltzmann/HardSphere/Equation588OriginalFullWeightedReindexing.lean#L72)
 - `Boltzmann.HardSphere.Equation588OriginalFullWeightedReindexing.full_weighted_fiber` — [source](../Boltzmann/HardSphere/Equation588OriginalFullWeightedReindexing.lean#L90)
 - `Boltzmann.HardSphere.Equation588OriginalFullWeightedReindexing.full_source_sum_eq_target_sum` — [source](../Boltzmann/HardSphere/Equation588OriginalFullWeightedReindexing.lean#L102)
+
+## Section5TopologicalRerooting.lean
+
+Source SHA-256: `2b4e5a5b58b397c5fae342ee17414db719ea67f407463f44590a774f0c2760a5`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.rerootFullC` — [source](../Boltzmann/HardSphere/Section5TopologicalRerooting.lean#L27)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.rerootFullC_rootLabelSet` — [source](../Boltzmann/HardSphere/Section5TopologicalRerooting.lean#L40)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTopologicalMoleculeEvent_rerootFullC_iff` — [source](../Boltzmann/HardSphere/Section5TopologicalRerooting.lean#L105)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.rerootBoundedPhysicalC` — [source](../Boltzmann/HardSphere/Section5TopologicalRerooting.lean#L116)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_exists_boundedPhysical_withRoots` — [source](../Boltzmann/HardSphere/Section5TopologicalRerooting.lean#L124)
+
+## Section5TopologicalFixedRootUniqueness.lean
+
+Source SHA-256: `ed03826e063b13743387794834ffd3dea99f4b6078bba292a0ebf5f3038a83e1`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalIso_reroot` — [source](../Boltzmann/HardSphere/Section5TopologicalFixedRootUniqueness.lean#L26)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTopologicalMoleculeEvent_fixedRoots_unique` — [source](../Boltzmann/HardSphere/Section5TopologicalFixedRootUniqueness.lean#L51)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_exists_unique_physical_withRoots` — [source](../Boltzmann/HardSphere/Section5TopologicalFixedRootUniqueness.lean#L90)
+
+## Section5ActualTruncatedPartitionOperator.lean
+
+Source SHA-256: `eda4a9e514a298019049275d92ff7190d6b3e9714fd59981d2188cb00656003e`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.actualTruncatedClassOperator` — [source](../Boltzmann/HardSphere/Section5ActualTruncatedPartitionOperator.lean#L67)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTruncatedOperator_eq_class_sum` — [source](../Boltzmann/HardSphere/Section5ActualTruncatedPartitionOperator.lean#L84)
