@@ -220,32 +220,27 @@ theorem clusterSupportIndicator_ne_zero_iff {d : ℕ} (hd : 2 ≤ d) {epsilon : 
   rw [definition55_finiteIndicatorProduct_eq_indicator_forall]
   split_ifs <;> simp_all
 
-variable {N ell s : ℕ} {parameters : Definition57Parameters} {s_le_N : s ≤ N}
-
-/-- On ONE original full-input conull set, nonzero actual cluster-event
-support identifies the geometric selected trajectory with the same actual
-subset product through the original closed one-layer endpoint. All source
-reductions and rule compatibility are constructed; there is no TOTAL
-partial-dynamics or semantic oracle parameter. This is the first-factor
-support theorem, not the full paper multiplier or a partition theorem. -/
-theorem ae_physicalCreatedClusterSupport_geometric_history
-    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
-    (target : Definition510Equation525PhysicalCreatedRepresentative N ell s parameters s_le_N) :
-    let boundary := definition510PhysicalCreatedCanonicalCarrierBoundary target
-    let M := definition510Equation525PhysicalCreatedTargetOneLayerMolecule target
-    let chart := definition510PhysicalCreatedCanonicalInputEquiv target d
+/-- The existing closed-history comparison in arbitrary physical subset
+coordinates. The chart and static caps are explicit; the retained-source
+application constructs both from its original labels and deletion. -/
+theorem ae_canonicalClusterSupport_geometric_history
+    {N ell : ℕ} (M : Definition57OneLayerMolecule ell)
+    (deleted : AllODeletedCMolecule M.molecule.data)
+    (bounds : ∀ line, M.molecule.labels line ∈ Finset.Icc 1 N)
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
+    (Lambda Gamma : ℕ) (tau : PositiveLayerWidth)
+    (chart : Definition51FullConfiguration d N → Configuration d M.molecule.data.incidence.lineCount)
+    (chartLine : ∀ initial line, chart initial (Identity.equivFin line) =
+      initial ⟨M.molecule.labels line, bounds line⟩)
+    (preserving : Measure.QuasiMeasurePreserving chart volume volume)
+    (caps : (deleted.target.incidence.lineCollisionGraph deleted.wellFormed.atomsHaveTwoBottomPorts).Section4ComponentCaps Lambda Gamma) :
+    let boundary := definition57ExactCanonicalCarrierBoundary_of_labels M deleted bounds M.molecule.labels.injective
     ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
-      clusterSupportIndicator M boundary.toExactBoundary hd positive
-        parameters.Lambda parameters.Gamma tau.1 initial ≠ 0 →
+      clusterSupportIndicator M boundary hd positive Lambda Gamma tau.1 initial ≠ 0 →
       ∀ query ≤ tau.1,
-        geometricTrajectory boundary.clusters.globalDeletion Identity.equivFin hd positive tau
-          (chart initial) query =
-        physicalClusterProductTrajectory M boundary.toExactBoundary hd positive
-          parameters.Lambda parameters.Gamma initial query := by
-  let boundary := definition510PhysicalCreatedCanonicalCarrierBoundary target
-  let M := definition510Equation525PhysicalCreatedTargetOneLayerMolecule target
-  let chart := definition510PhysicalCreatedCanonicalInputEquiv target d
-  let deleted := boundary.clusters.globalDeletion
+        geometricTrajectory deleted Identity.equivFin hd positive tau (chart initial) query =
+          physicalClusterProductTrajectory M boundary hd positive Lambda Gamma initial query := by
+  let boundary := definition57ExactCanonicalCarrierBoundary_of_labels M deleted bounds M.molecule.labels.injective
   let targetLabels := deleted.deletion.transportNormalizedLineLabeling Identity.equivFin
   let old := alexanderModifiedDynamicsRegularRealization hd positive
     (reindexGoverningPropertyParticleCount deleted.deletion.lineCount_eq
@@ -254,23 +249,16 @@ theorem ae_physicalCreatedClusterSupport_geometric_history
     (section5CausalReplayGoverning (d := d) (epsilon := epsilon) targetLabels)
   let new := geometricRealization deleted Identity.equivFin hd positive tau
   have dimension : 0 < d := by omega
-  have bounds : ∀ line : target.1.data.incidence.Line, target.1.labels line ∈ Finset.Icc 1 N := by
-    intro line
-    apply definition510Equation525PhysicalCreatedTarget_labels_subset target
-    exact (target.1.labels.mem_labelSet _).mpr ⟨line, rfl⟩
   have lowest : 1 ≤ deleted.target.layers.bounds.ellLo := by
     rw [← deleted.deletion.bounds_eq]
-    change 1 ≤ M.molecule.data.layers.bounds.ellLo
     rw [M.lowestLayer_eq]
     exact M.layer_positive
   have productReduction := ae_canonicalClusterProduct_deletedReduction M deleted bounds
-    target.1.labels.injective hd positive parameters.Lambda parameters.Gamma tau
-  rw [← definition510PhysicalCreatedCanonicalCarrierBoundary_eq_of_labels target bounds] at productReduction
-  have sourceHorizon : associatedTransportTime target.1.data tau.1 = tau.1 :=
+    M.molecule.labels.injective hd positive Lambda Gamma tau
+  have sourceHorizon : associatedTransportTime M.molecule.data tau.1 = tau.1 :=
     definition57ExactAssociatedTransportTime_eq M tau.1
   have targetHorizon : associatedTransportTime deleted.target tau.1 = tau.1 :=
     (associatedTransportTime_eq_of_bounds deleted.deletion.bounds_eq tau.1).symm.trans sourceHorizon
-  have preserving := measurePreserving_definition510PhysicalCreatedCanonicalInputEquiv target d
   have deletionPreserving : MeasurePreserving (deleted.deletion.definition73PhysicalConfigurationMeasurableEquiv d)
       volume volume := volume_measurePreserving_piCongrLeft
         (fun _ : Fin deleted.target.incidence.lineCount => PhasePoint d) (finCongr deleted.deletion.lineCount_eq)
@@ -280,20 +268,20 @@ theorem ae_physicalCreatedClusterSupport_geometric_history
   have oldHistory := ae_C_reduction_selected_history deleted.wellFormed deleted.isCMolecule
     hd positive tau lowest targetLabels
   filter_upwards [productReduction,
-    preserving.quasiMeasurePreserving.ae (deletionPreserving.quasiMeasurePreserving.ae oldHistory),
-    preserving.quasiMeasurePreserving.ae (deletionPreserving.quasiMeasurePreserving.ae targetGeometry),
-    preserving.quasiMeasurePreserving.ae (measure_eq_zero_iff_ae_notMem.mp
-      (volume_alexanderDynamicalExceptionalSet (d := d) (N := target.1.data.incidence.lineCount) positive)),
-    ae_product_collision_of_sameCluster_finiteGate M boundary.toExactBoundary hd positive
-      parameters.Lambda parameters.Gamma tau.1]
+    preserving.ae (deletionPreserving.quasiMeasurePreserving.ae oldHistory),
+    preserving.ae (deletionPreserving.quasiMeasurePreserving.ae targetGeometry),
+    preserving.ae (measure_eq_zero_iff_ae_notMem.mp
+      (volume_alexanderDynamicalExceptionalSet (d := d) (N := M.molecule.data.incidence.lineCount) positive)),
+    ae_product_collision_of_sameCluster_finiteGate M boundary hd positive
+      Lambda Gamma tau.1]
       with initial reduced selected geometry outside reverse
   intro active
-  have events := (clusterSupportIndicator_ne_zero_iff M boundary.toExactBoundary hd positive
-    parameters.Lambda parameters.Gamma tau.1 initial).mp active
+  have events := (clusterSupportIndicator_ne_zero_iff M boundary hd positive
+    Lambda Gamma tau.1 initial).mp active
   let witnesses := fun cluster => Classical.choice (events cluster)
   obtain ⟨productReduction, productParticles⟩ := reduced witnesses
-  let product := physicalClusterProductTrajectory M boundary.toExactBoundary hd positive
-    parameters.Lambda parameters.Gamma initial
+  let product := physicalClusterProductTrajectory M boundary hd positive
+    Lambda Gamma initial
   let targetProduct : RawTrajectory d deleted.target.incidence.lineCount :=
     fun time particle => product time ((finCongr deleted.deletion.lineCount_eq).symm particle)
   let castReduction : AssociatedTopologicalReduction deleted.target epsilon targetProduct tau.1 :=
@@ -306,11 +294,11 @@ theorem ae_physicalCreatedClusterSupport_geometric_history
     rfl
   have productZero : product 0 = chart initial := by
     funext particle
-    obtain ⟨line, rfl⟩ := (Identity.equivFin : target.1.data.incidence.Line ≃
-      Fin target.1.data.incidence.lineCount).surjective particle
-    exact (physicalClusterProductTrajectory_zero M boundary.toExactBoundary hd positive
-      parameters.Lambda parameters.Gamma initial line).trans
-        (definition510PhysicalCreatedCanonicalInputEquiv_apply_line target d initial line).symm
+    obtain ⟨line, rfl⟩ := (Identity.equivFin : M.molecule.data.incidence.Line ≃
+      Fin M.molecule.data.incidence.lineCount).surjective particle
+    exact (physicalClusterProductTrajectory_zero M boundary hd positive
+      Lambda Gamma initial line).trans
+        (chartLine initial line).symm
   let targetInitial := deleted.deletion.definition73PhysicalConfigurationMeasurableEquiv d (chart initial)
   have targetProductZero : targetProduct 0 = targetInitial := by
     funext particle
@@ -320,7 +308,7 @@ theorem ae_physicalCreatedClusterSupport_geometric_history
   obtain ⟨actual, actualLabels, productHistory⟩ := selected targetProduct castReduction targetProductZero castLabels
   have actualGeometry := geometry (targetOld.trajectory targetInitial) actual
     (targetOld.trajectory_zero targetInitial) actualLabels
-  have oldRead (time : ℝ≥0) (particle : Fin target.1.data.incidence.lineCount) :
+  have oldRead (time : ℝ≥0) (particle : Fin M.molecule.data.incidence.lineCount) :
       old.trajectory (chart initial) time particle =
         targetOld.trajectory targetInitial time (finCongr deleted.deletion.lineCount_eq particle) :=
     selected_count_readback deleted.deletion.lineCount_eq _ hd positive (chart initial) time particle
@@ -360,19 +348,18 @@ theorem ae_physicalCreatedClusterSupport_geometric_history
       obtain ⟨completed, prefixGeometry, gate⟩ :=
         (allOGeometricGoverning_eq_true_iff deleted Identity.equivFin tau query
           (admissibleHistoryOfTrajectory oldCertificate.trajectory candidateRegular.admissible query) pair).mp enabled
-      have caps := physicalCreated_deleted_componentCaps target deleted
       have queryRegular := oldCertificate.regularTrajectoryOn_of_notMem_exceptional outside query
       have finiteGate := finiteGate_of_counted_geometry deleted.deletion.lineCount_eq
         deleted.wellFormed targetLabels caps queryRegular prefixGeometry pair gate
       obtain ⟨cluster, first, second, pairEq⟩ := geometric_pair_in_original_cluster
-        M boundary.toExactBoundary tau query
+        M boundary tau query
         (admissibleHistoryOfTrajectory oldCertificate.trajectory candidateRegular.admissible query) pair enabled
       have different : Identity.equivFin first ≠ Identity.equivFin second := by
         intro equal
         apply pair.2
         rw [pairEq, equal]
         exact Sym2.mk_isDiag_iff.mpr rfl
-      let embedding := clusterParticleEmbedding M boundary.toExactBoundary cluster
+      let embedding := clusterParticleEmbedding M boundary cluster
       have displayed : pair = distinctParticlePair (embedding (Identity.equivFin first))
           (embedding (Identity.equivFin second)) (embedding.injective.ne different) := Subtype.ext pairEq
       rw [displayed] at finiteGate precollision ⊢
@@ -401,6 +388,43 @@ theorem ae_physicalCreatedClusterSupport_geometric_history
   exact (congrFun selectedNew query).trans
     (((trajectoryPrefixEquivalent_iff.mp equal) query bounded).trans
       ((trajectoryPrefixEquivalent_iff.mp sameProduct) query bounded))
+
+variable {N ell s : ℕ} {parameters : Definition57Parameters} {s_le_N : s ≤ N}
+
+/-- On ONE original full-input conull set, nonzero actual cluster-event
+support identifies the geometric selected trajectory with the same actual
+subset product through the original closed one-layer endpoint. All source
+reductions and rule compatibility are constructed; there is no TOTAL
+partial-dynamics or semantic oracle parameter. This is the first-factor
+support theorem, not the full paper multiplier or a partition theorem. -/
+theorem ae_physicalCreatedClusterSupport_geometric_history
+    {d : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon) (tau : PositiveLayerWidth)
+    (target : Definition510Equation525PhysicalCreatedRepresentative N ell s parameters s_le_N) :
+    let boundary := definition510PhysicalCreatedCanonicalCarrierBoundary target
+    let M := definition510Equation525PhysicalCreatedTargetOneLayerMolecule target
+    let chart := definition510PhysicalCreatedCanonicalInputEquiv target d
+    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
+      clusterSupportIndicator M boundary.toExactBoundary hd positive
+        parameters.Lambda parameters.Gamma tau.1 initial ≠ 0 →
+      ∀ query ≤ tau.1,
+        geometricTrajectory boundary.clusters.globalDeletion Identity.equivFin hd positive tau
+          (chart initial) query =
+        physicalClusterProductTrajectory M boundary.toExactBoundary hd positive
+          parameters.Lambda parameters.Gamma initial query := by
+  let M := definition510Equation525PhysicalCreatedTargetOneLayerMolecule target
+  let deleted := (definition510PhysicalCreatedCanonicalCarrierBoundary target).clusters.globalDeletion
+  have bounds : ∀ line : target.1.data.incidence.Line, target.1.labels line ∈ Finset.Icc 1 N := by
+    intro line
+    apply definition510Equation525PhysicalCreatedTarget_labels_subset target
+    exact (target.1.labels.mem_labelSet _).mpr ⟨line, rfl⟩
+  have result := ae_canonicalClusterSupport_geometric_history M deleted bounds hd positive
+    parameters.Lambda parameters.Gamma tau (definition510PhysicalCreatedCanonicalInputEquiv target d)
+    (definition510PhysicalCreatedCanonicalInputEquiv_apply_line target d)
+    (measurePreserving_definition510PhysicalCreatedCanonicalInputEquiv target d).quasiMeasurePreserving
+    (physicalCreated_deleted_componentCaps target deleted)
+  rw [← definition510PhysicalCreatedCanonicalCarrierBoundary_eq_of_labels target bounds] at result
+  exact result
+
 
 
 end

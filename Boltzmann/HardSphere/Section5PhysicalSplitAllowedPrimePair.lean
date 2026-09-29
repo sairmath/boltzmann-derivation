@@ -262,7 +262,8 @@ private theorem reconstructedRawEdge_source
       (reconstruction.targetEdgeEquiv_source _).symm
     _ = _ := reconstruction.targetEdgeEquiv.apply_symm_apply _
 
-private theorem allowedPrime_baseComponents
+/-- Both endpoints of a regular AL-prime pair are original retained clusters. -/
+theorem allowedPrime_baseComponents
     (small : (definition510RootedTruncatedPenroseData (definition510Equation525PhysicalUnderlyingBase split.source.1) s_le_N).AllRootComponentsSmall parameters.Lambda split.source.2.1.1)
     (index : (Definition510AllowedPrimeIndex (definition510Equation525PhysicalUnderlyingBase split.source.1) s_le_N parameters.Lambda split.two_le_Lambda split.source.2.1)) :
     (definition510Equation525PhysicalUnderlyingBase split.source.1).1.data.incidence.moleculeComponentOfEdge index.1.firstEdge ∈

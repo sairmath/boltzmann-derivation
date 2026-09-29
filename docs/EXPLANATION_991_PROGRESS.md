@@ -1,0 +1,9 @@
+# Explanation batch 991: Count actual Remark 10.2 good pieces on the none band
+
+Construct the actual internal OWN endpoint-pair relation along literal ov-segments, without changing any field of original D. The source geometry chooses one permitted-shape complete free-band tally before every D and candidate. Its actual first-cut witnesses from 991 supply a Remark 10.2 good step for every supported effective pair with NO near-distance restriction. Endpoint injection and the existing elementary-piece capacity derive actual fibers of size at most eight, hence supported pairs <=8 times the real List.countP of witnessed good pieces. Only OWN degree two is used; no raw-link degree, supplied fiber/count, far-count renaming, or integral construction. The source-density and original constant absorption are in the next batch. Failed target attempts were only implicit proof-argument inference and tactic subgoal order; both logs are preserved. Strict target exit 0 seconds 16.631.
+
+Batch 991 uses ONE isolated public audit tmp/AuditExplanation991.lean: exit 0 seconds 155.264, the public declaration use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
+
+No new published dependency link was required in991. Prior exact source/olean provenance and unchanged PASS evidence were reused. No external writes, full build, protected-file edit, budget changes or old-module reruns.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

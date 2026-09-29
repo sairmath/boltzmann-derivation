@@ -43785,3 +43785,343 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 
 -- Explanation batch 989: Proposition 12.18 combinatorial core
 #print axioms Boltzmann.Molecule.RawIncidence.p1218_combinatorial_core
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ActualFullRealizedPair
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualRealizedPairSplit
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualRealizedPairSplit_createdProjection
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualRealizedPairSplit_hasPaperRoots
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualRealizedPairRetainedPhysicalIso
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualRealizedPairIsRegular
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualRealizedPairDiscardedOperator
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRealizedPairOperator_eq_source
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRealizedPairOperator_eq_retained_comp_discarded
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualRealizedPairOperator_abs_le_retained_comp_discarded
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualRegularPairTerm
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualErrorPairTerm
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualErrorPairMajorant
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualPair_regular_error_decomposition
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_actualTruncatedOperator_eq_regular_plus_error
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalSourceClassOperator_abs_le_actualRetained_comp_discarded
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalOwnedRawEdge
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalOwnedRawEdge_source
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalOwnedEdgeBundle
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.edgeBundleInteraction
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualOwnedPairInteraction_iff
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalOwnedEdgeBundle_creationTrace
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.paperOrderedContactEvent
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_paperWeight_eq_body_mul_orderedContact
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.PaperOverlapTimeRealization.canonicalPhysicalMap
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.paperOrderedContactEvent_canonicalPhysical_iff
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalPhysical_paperWeight_eq
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.physicalInducedPermutation_clusterLabel
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalPhysical_clusterSupport_eq
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalPhysical_joinedPairTimedEvent_iff
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedUnsignedFactor
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceUnsignedSplitFactors_nonneg
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedForestFactor_abs_le
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedUnsignedFactor_discardedFlow
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualForestOperator_abs_le_retained_comp_discarded
+#print axioms Boltzmann.HardSphere.Section5ActualAE.moleculePartialTrajectory_input_congr
+#print axioms Boltzmann.HardSphere.Section5ActualAE.actualTopologicalMoleculeEvent_input_congr
+#print axioms Boltzmann.HardSphere.Section5ActualAE.composedUnionTrajectory_input_congr
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.existsEdgeInteraction_input_congr
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.existsTimedEdgeInteraction_input_congr
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.possibleOverlapNoninteractionFactor_input_congr
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.originalOrderedContactEvent
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.originalOrderedContactEvent_iff_paper
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.originalOrderedContactEvent_selected
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_tracePaperWeight_eq_body_mul_order
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOrderedContactEvent
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalSourceWeight_eq_forest_mul_order
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOrderedContactEvent_discardedFlow
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedOrderedFactor
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalSourceWeight_eq_ordered_retained_mul_discarded
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedOrderedFactor_discardedFlow
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalSourceClassOperator_eq_ordered_retained_comp_discarded
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceComponentBodyFactor
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedForestFactor
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceDiscardedForestFactor
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualPenroseForestWeight_eq_retained_mul_discarded
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceDiscardedGeometricFlow_retainedComponent
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceDiscardedGeometricFlow_retainedEdge
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedForestFactor_discardedFlow
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.actualRegularForestOperator_eq_retained_comp_discarded
+#print axioms Boltzmann.HardSphere.Section5ActualAE.componentGeometricProduct_partition
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedComponentIndices
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedGeometricFlow
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceDiscardedGeometricFlow
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceSplitGeometricFlow_finite_fibers
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalSourceClassOperator_eq_splitGeometricRaw
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualOneLayer
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualCluster
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualClusterDataIso
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActual_labelBounds
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualClusterDataIso_particleLabel
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualClusterEvent_iff
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualClusterDataIso_edge_source
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualClusterTrajectory_conjugate
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualClusterSupport_eq
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualJoinedPairTimedEvent_iff
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualGlobalBoundary
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualLocalBoundary
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualClusterDataIso_deletedEdge_source
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.restrictedActualClusterDataIso_rawEdge_eq
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedActualPenroseWeight
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedActualPenroseOperator
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedActualPenroseWeight_eq_canonical
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_sourceRetainedOperator_eq_actualPenrose
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalSourceClassOperator_eq_actualRetained_comp_discarded
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.originalCBaseOneLayer
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.originalCBaseEmptyTrace
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCBaseOneLayer
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCBaseDeletion
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCBaseBoundary
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedPhysicalNoninteractionFactor
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedPhysicalNoninteractionFactor_eq_original
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedPhysicalAllowedMultiplier
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedPhysicalAllowedMultiplier_eq_original
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedBaseOriginal
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedBaseRegion
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedPhysicalBase
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedBaseRestriction
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedBase_labels
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedPhysicalSelectionForest
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedPhysicalAllowedPrime
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedPhysicalPairEmbedding
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedPhysicalAllowedPrime_map
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOriginal_terminal_eq_base
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOriginal_retained_edge_iff
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonical_terminalComponentSet
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalTerminalPhysicalIso
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOriginal_clusterComponent_read
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOriginalClusterIndexEquiv
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOriginalClusterIndex_mem_retained_iff
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOriginalSelectedClusterIndexEquiv
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOriginal_reconstruction_eq_component
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonical_body_eq_original
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalDeleted_componentCaps_of_reconstructedBounds
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonical_deleted_componentCaps
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalSourceSplit
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOriginalOneLayer
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalOneLayer
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalDeletion
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonical_labelBounds
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalBoundary
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalIndex
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalOAtomEquiv
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonical_overlapOrder_iff
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonical_joinedPair_original
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonical_timedContact_iff
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOrderedContactEvent_iff_retainedCanonical
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalClusterIndexEquiv
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonical_clusterParticleSet
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedCanonical_partialProduct_eq_sourceGeometric
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalPhysicalInputEmbedding
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalPhysicalInput
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalPhysicalInput_quasiMeasurePreserving
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalPhysicalInput_line
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedCanonical_geometric_history
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalGeometricUpdate
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalGeometricUpdate_line
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalGeometricUpdate_outside
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalGeometricUpdate_eq_partial_of_history
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedCanonicalGeometricUpdate_eq_sourceRetained
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalGeometricUpdate_null_image
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.canonicalGeometricUpdate_finite_fiber
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalSignedWeight
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalSignedWeight_ne_zero_body
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_sourceRetainedWeightedOperator_eq_canonical
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_sourceRetainedOperator_eq_canonical
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedUnsignedOrderedFactor
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedUnsignedOrderedFactor_nonneg
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedOrderedFactor_abs_le
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceRetainedUnsignedOrderedFactor_discardedFlow
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_sourceRetainedUnsignedOrderedFactor_eq_paper
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedCanonicalUnsignedOperator
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_sourceRetainedUnsignedOperator_eq_canonical
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_retainedCanonical_paperWeight_eq_original_body_order
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_sourceRetainedOrderedFactor_eq_canonicalPaper
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.oAtomsShareMaximalOvSegment_restriction_iff
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedOriginalOneLayer
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedOriginalOAtomEquiv
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedOriginal_overlapOrder_iff
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.retainedOriginalOrderedContactEvent
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.sourceOrderedContactEvent_iff_retainedOriginal
+#print axioms Boltzmann.HardSphere.Section5ActualAE.partial_value_congr
+#print axioms Boltzmann.HardSphere.Section5ActualAE.ae_componentPartialTrajectory_eq_geometricTrajectory
+#print axioms Boltzmann.HardSphere.Section5ActualAE.fold_null
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.lineGraphIso
+#print axioms Boltzmann.HardSphere.Definition510Equation525526PhysicalSplitBoundary.allowedPrime_baseComponents
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.ae_canonicalClusterSupport_geometric_history
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.MoleculeEdge
+#print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.reconstruction_edgeBundle_deleted
+#print axioms Boltzmann.Molecule.configuration_restrict_quasiMeasurePreserving
+
+-- Explanation batch 990: Construct actual forest witnesses for Remark 10.2 links
+#print axioms Boltzmann.HardSphere.q1217Remark102GoodThree
+#print axioms Boltzmann.HardSphere.q1217Remark102GoodFour
+#print axioms Boltzmann.HardSphere.q1217Remark102IsGoodPiece
+#print axioms Boltzmann.HardSphere.q1217_remark102_original_links
+#print axioms Boltzmann.HardSphere.q1217_exists_remark102_forest_linked_tally
+
+-- Explanation batch 991: Count actual Remark 10.2 good pieces on the none band
+#print axioms Boltzmann.HardSphere.q1217Remark102Links
+#print axioms Boltzmann.HardSphere.q1217Remark102GoodCount
+#print axioms Boltzmann.HardSphere.q1217ActualSupportedEffectiveEdges
+#print axioms Boltzmann.HardSphere.q1217_actual_half_none_remark102_count
+
+-- Explanation batch 992: Derive the original none-band gain from actual Remark 10.2 good pieces
+#print axioms Boltzmann.HardSphere.q1217_actual_half_none_remark102_original_gain
+
+-- Explanation batch 993: Preserve actual history under free-band replay
+#print axioms Boltzmann.HardSphere.q1217_actual_free_replay_prior
+
+-- Explanation batch 994: Preserve Remark 10.2 singleton goodness in the whole replay
+#print axioms Boltzmann.HardSphere.q1217_actual_free_remark102_goodThree
+#print axioms Boltzmann.HardSphere.q1217_actual_free_remark102_goodFour
+
+-- Explanation batch 995: Count actual Remark 10.2 good pieces in the whole replay
+#print axioms Boltzmann.HardSphere.q1217_actual_free_remark102_goodCount
+
+-- Explanation batch 996: Reflect actual native OWN links to the original OWN relation
+#print axioms Boltzmann.HardSphere.q1217_actual_free_remark102_original_links
+
+-- Explanation batch 997: Derive the corrected half-selector outer Four source budget
+#print axioms Boltzmann.HardSphere.q1213_actual_half_none_outer_budget
+
+-- Explanation batch 998: Complete the actual whole none branch with original gain constants
+#print axioms Boltzmann.HardSphere.q1217_actual_half_none_remark102_whole_gain
+
+-- Explanation batch 999: Close the original none-branch combinatorial core with original powers
+#print axioms Boltzmann.HardSphere.q1217_actual_half_none_original_combinatorial_core
+
+-- Explanation batch 1000: Derive corrected half-selector numerical inputs from original full rho
+#print axioms Boltzmann.HardSphere.q1213_half_original_numeric_inputs
+
+-- Explanation batch 1001: Identify the genuine physical boundary in the present lower branch
+#print axioms Boltzmann.HardSphere.q1213_half_some_below_physical_upper
+#print axioms Boltzmann.HardSphere.q1213_half_some_original_boundary
+
+-- Explanation batch 1002: Pay the actual corrected half-selector half-open component budget
+#print axioms Boltzmann.HardSphere.q1213_actual_half_some_half_open_component_bound
+
+-- Explanation batch 1003: Pay corrected half-selector whole and outer component charges
+#print axioms Boltzmann.HardSphere.q1213_actual_half_root_component_bounds
+#print axioms Boltzmann.HardSphere.q1215_actual_half_outer_cost_bound
+
+-- Explanation batch 1004: Construct the actual corrected half-selector Option 2 tally
+#print axioms Boltzmann.HardSphere.q1215_option2_actual_half_singleton_tally_numeric
+
+-- Explanation batch 1005: Close corrected half-selector Option 2 weak gain at full original rho
+#print axioms Boltzmann.HardSphere.q1217_option2_actual_half_original_gain
+
+-- Explanation batch 1006: Factor the original selected-line counting through its thin hypotheses
+#print axioms Boltzmann.HardSphere.q1215ThinUpper
+#print axioms Boltzmann.HardSphere.q1215ThinUpper.zetaU
+#print axioms Boltzmann.HardSphere.q1215ThinUpper.rhoPrime
+#print axioms Boltzmann.HardSphere.q1215ThinUpper.lineSet
+#print axioms Boltzmann.HardSphere.q1215ThinUpper.rhoSecond
+#print axioms Boltzmann.HardSphere.q1215ThinUpper.zetaZero
+#print axioms Boltzmann.HardSphere.q1215ThinUpper.vStar
+#print axioms Boltzmann.HardSphere.q1215ThinUpper.rhoSecond_le_rhoPrime
+#print axioms Boltzmann.HardSphere.q1215ThinUpper.vStar_le_rhoSecond
+#print axioms Boltzmann.HardSphere.q1215ThinUpper.zetaZero_lt
+#print axioms Boltzmann.HardSphere.q1215ThinChoice
+#print axioms Boltzmann.HardSphere.q1215ThinChoice.rhoThird
+#print axioms Boltzmann.HardSphere.q1215ThinChoice.rhoThird_le_rhoSecond
+#print axioms Boltzmann.HardSphere.q1215_thin_u_chain
+#print axioms Boltzmann.HardSphere.q1215_thin_v_chain
+#print axioms Boltzmann.HardSphere.q1215CoreS1
+#print axioms Boltzmann.HardSphere.q1215Corecard_S1
+#print axioms Boltzmann.HardSphere.q1215Corenot_mem_S1_of_mem_lineSet
+#print axioms Boltzmann.HardSphere.q1215Coredisjoint_S1_lineSet
+#print axioms Boltzmann.HardSphere.q1215Corecard_S1_lt_cSix
+#print axioms Boltzmann.HardSphere.q1215CorerhoThird_eq
+#print axioms Boltzmann.HardSphere.q1215Coreten_cFive_mul_card_S1_lt
+#print axioms Boltzmann.HardSphere.q1215Corecard_S1_lt_rhoThird
+#print axioms Boltzmann.HardSphere.q1215Corecard_S1_le_tenth
+#print axioms Boltzmann.HardSphere.q1215CoreConnectedSet
+#print axioms Boltzmann.HardSphere.q1215Coremem_connectedSet
+#print axioms Boltzmann.HardSphere.q1215CoreconnectedSet_subset
+#print axioms Boltzmann.HardSphere.q1215Corecard_connectedSet
+#print axioms Boltzmann.HardSphere.q1215CoreS2
+#print axioms Boltzmann.HardSphere.q1215Coremem_S2
+#print axioms Boltzmann.HardSphere.q1215CoreS2_subset_lineSet
+#print axioms Boltzmann.HardSphere.q1215Coredisjoint_S1_S2
+#print axioms Boltzmann.HardSphere.q1215CoreS2_eq_sdiff
+#print axioms Boltzmann.HardSphere.q1215Corecard_S2_ge
+#print axioms Boltzmann.HardSphere.q1215CorePartner
+#print axioms Boltzmann.HardSphere.q1215Corepartner_spec
+#print axioms Boltzmann.HardSphere.q1215CoreS3
+#print axioms Boltzmann.HardSphere.q1215Coremem_S3
+#print axioms Boltzmann.HardSphere.q1215CoreS3_subset_S2
+#print axioms Boltzmann.HardSphere.q1215Corenot_S3_property
+#print axioms Boltzmann.HardSphere.q1215Coreexists_partner
+#print axioms Boltzmann.HardSphere.q1215Corepartner_mem_S1
+#print axioms Boltzmann.HardSphere.q1215Corepartner_injOn
+#print axioms Boltzmann.HardSphere.q1215Corecard_S2_le_card_S1_add_card_S3
+#print axioms Boltzmann.HardSphere.q1215Corecard_S3_ge
+
+-- Explanation batch 1007: Construct the thin counting inputs from the actual half selector
+#print axioms Boltzmann.HardSphere.q1215_actual_half_thin_choice
+
+-- Explanation batch 1008: Replay the actual good S3 bond family on thin inputs
+#print axioms Boltzmann.HardSphere.q1215Core_q1213_actual_Y_captures_S2
+#print axioms Boltzmann.HardSphere.q1215Core_q1213_actual_Y_captures_S3
+#print axioms Boltzmann.HardSphere.q1215Core_q1215_S3_lower_physical_lt
+#print axioms Boltzmann.HardSphere.q1215Core_q1215_not_S1_meets_upper_middle
+#print axioms Boltzmann.HardSphere.q1215Core_q1215_actual_S3_upper_crossing_counted
+#print axioms Boltzmann.HardSphere.q1215Core_q1215_actual_S3_Y_crossing_counted
+#print axioms Boltzmann.HardSphere.q1215Core_q1215_actual_S3_good_original_bond
+#print axioms Boltzmann.HardSphere.q1215Core_q1215_actual_S3_good_bond_embedding
+#print axioms Boltzmann.HardSphere.q1215Core_q1215_actual_selected_lines_source
+
+-- Explanation batch 1009: Preserve the original S3 density through the same actual strong cleanup
+#print axioms Boltzmann.HardSphere.q1215Thin_q1215_original_selector_free_canonical_prefix
+#print axioms Boltzmann.HardSphere.q1215Thin_q1215_original_selector_free_strong_cleanup
+#print axioms Boltzmann.HardSphere.q1215Thin_q1215_original_selector_counted_strong_cleanup
+#print axioms Boltzmann.HardSphere.q1215Thin_q1215_actual_boundary_good_bond_family_cleanup_survives
+#print axioms Boltzmann.HardSphere.q1215Thin_q1215_actual_boundary_cleanup_good_connection_density
+#print axioms Boltzmann.HardSphere.q1215Thin_q1215_original_selection_dense_strong_cleanup
+
+-- Explanation batch 1010: Supply all thin numerical inputs from original full-rho source data
+#print axioms Boltzmann.HardSphere.q1215ThinNumericInputs
+#print axioms Boltzmann.HardSphere.q1215_actual_half_thin_numeric_choice
+
+-- Explanation batch 1011: Pay actual component and Option 1 prefix charges from thin inputs
+#print axioms Boltzmann.HardSphere.q1215Thin_b1213EtaGood
+#print axioms Boltzmann.HardSphere.q1215Thin_b1213HasEta
+#print axioms Boltzmann.HardSphere.q1215Thin_b1213EtaData_some
+#print axioms Boltzmann.HardSphere.q1215Thin_b1213EtaData_of_middle_empty
+#print axioms Boltzmann.HardSphere.q1215Thin_b1213Isolated_le_closedBelow
+#print axioms Boltzmann.HardSphere.q1215Thin_q1213_actual_has_eta_of_some
+#print axioms Boltzmann.HardSphere.q1215Thin_q1213_actual_selected_upper_component_bound
+#print axioms Boltzmann.HardSphere.q1215Thin_q1213_actual_selected_closed_component_bound
+#print axioms Boltzmann.HardSphere.q1215Thin_q1213_actual_selected_middle_without_Y_bound
+#print axioms Boltzmann.HardSphere.q1215Thin_q1215_actual_selected_original_cost_bound
+#print axioms Boltzmann.HardSphere.q1215Thin_q1213_actual_half_root_component_bounds
+#print axioms Boltzmann.HardSphere.q1215Thin_q1215_actual_half_outer_cost_bound
+
+-- Explanation batch 1012: Complete the same actual Option 1 whole tally through the accepted tail
+#print axioms Boltzmann.HardSphere.q1215Thin_q1215_actual_boundary_numeric_four_cleanup
+#print axioms Boltzmann.HardSphere.q1215Thin_q1215_actual_selected_whole_good_composition
+#print axioms Boltzmann.HardSphere.q1215Thin_q1218_actual_boundary_complete_band
+#print axioms Boltzmann.HardSphere.q1215Thin_q1218_actual_boundary_whole_gain
+
+-- Explanation batch 1013: Derive the nonweak alternative and attach the actual tally history
+#print axioms Boltzmann.HardSphere.q1215Thin_q1217_actual_nonweak_boundary_whole_equation
+#print axioms Boltzmann.HardSphere.q1215Thin_q1217_actual_nonweak_generated_history_equation
+
+-- Explanation batch 1014: Close both corrected-half some-lower branches at full original rho
+#print axioms Boltzmann.HardSphere.q1217_actual_half_some_original_combinatorial_core
+
+-- Explanation batch 1015: Supply original uniform constants at the corrected boundary index
+#print axioms Boltzmann.HardSphere.q1213_half_uniform_original_constants
+
+-- Explanation batch 1016: Complete the original O-prefix and actual some-lower operation
+#print axioms Boltzmann.HardSphere.q1217_actual_half_some_original_operation
+
+-- Explanation batch 1017: Complete the original O-prefix and actual none-lower operation
+#print axioms Boltzmann.HardSphere.q1217_actual_half_none_original_operation
+
+-- Explanation batch 1018: Close the agreed original core combinatorial operation
+#print axioms Boltzmann.HardSphere.q1217_actual_original_combinatorial_operation

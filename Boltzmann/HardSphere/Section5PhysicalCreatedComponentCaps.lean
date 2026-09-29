@@ -30,7 +30,8 @@ private theorem mem_lineEndpoints_iff {data : MoleculeData}
     Finset.mem_insert, Finset.mem_singleton]
   exact Sym2.mem_iff
 
-private def lineGraphIso {source target : MoleculeData}
+/-- The existing full incidence isomorphism also identifies the actual line collision multigraphs. -/
+def lineGraphIso {source target : MoleculeData}
     (sourceWF : source.WellFormed) (targetWF : target.WellFormed)
     (iso : MoleculeDataIso source target) :
     FiniteUndirectedMultigraphIso

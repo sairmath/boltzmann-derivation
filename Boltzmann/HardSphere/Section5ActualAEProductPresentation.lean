@@ -16,7 +16,8 @@ open Classical Boltzmann.Molecule
 open scoped NNReal
 noncomputable section
 
-private theorem partial_value_congr
+/-- Equal physical particle sets read the same actual selected partial value. -/
+theorem partial_value_congr
     {d N : ℕ} (hd : 2 ≤ d) {epsilon : ℝ} (positive : 0 < epsilon)
     (Lambda Gamma : ℕ) (first second : Definition51ParticleSubset N)
     (same : first = second) (time : ℝ≥0) (initial : Definition51FullConfiguration d N)

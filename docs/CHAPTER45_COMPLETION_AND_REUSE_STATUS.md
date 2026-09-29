@@ -376,3 +376,21 @@ complement dynamics, non-root averaging/marginalization, reverse (5.94),
 full (5.92), and the remaining (5.88) integral consumer are not claimed.
 Chapter 5 remains open; Chapters 6 and 7 are deferred.
 [Exact endpoint and remaining producers](CHAPTER5_ACTUAL_CREATED_PAIR_EXPANSION.md).
+
+## Chapter 5 actual retained factorization and regular/error sum (2026-09-29)
+
+The actual regular pair term now uses the retained molecule's own geometric
+update, complete chronological paper weight, O sign and full local AL-prime.
+The retained terminal C-base and every local interaction factor are proved
+to agree with the original retained construction. The actual error terms,
+and their complete sum, are bounded through the retained molecule's own
+unsigned chronological operator. The final truncated-dynamics identity
+retains the exact free-ended, fixed-[s]-root realized pair image and one
+output conull set before all densities. Existing deletion, history, finite
+fiber and null-image results are reused.
+
+Remaining work includes discarded-presentation independence and correct
+broader pair coverage, the complement-dynamics sum in (5.30), actual non-root
+averaging/marginalization, and reverse (5.94) -> (5.92) -> (5.88). Chapter 5
+is still open; Chapters 6 and 7 remain deferred.
+[Exact proved scope and remaining work](CHAPTER5_ACTUAL_RETAINED_PAIR_FACTORIZATION.md).

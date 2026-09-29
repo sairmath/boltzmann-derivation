@@ -29,7 +29,8 @@ open Classical MeasureTheory MeasureTheory.Measure Set Boltzmann.HardSphere
 open scoped NNReal
 noncomputable section
 
-private theorem configuration_restrict_quasiMeasurePreserving
+/-- Finite physical coordinate restriction pulls back every volume-null set. -/
+theorem configuration_restrict_quasiMeasurePreserving
     {d N K : ℕ} (embedding : Fin K ↪ Fin N) :
     QuasiMeasurePreserving (fun phases : Configuration d N => fun i => phases (embedding i))
       volume volume := by

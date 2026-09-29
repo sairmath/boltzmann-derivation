@@ -125,7 +125,8 @@ theorem componentGeometricProductFlow_eq_foldr (query : ℝ≥0) :
           (family.componentAtFin index) query state) initial :=
   product_eq_fold hd positive tau family query
 
-private theorem fold_null (query : ℝ≥0) (indices : List (Fin k))
+/-- The existing null-image law for every actual component subproduct. -/
+theorem fold_null (query : ℝ≥0) (indices : List (Fin k))
     (bad : Set (Definition51FullConfiguration d N)) (null : volume bad = 0) :
     volume (foldProduct hd positive tau family query indices '' bad) = 0 := by
   induction indices with

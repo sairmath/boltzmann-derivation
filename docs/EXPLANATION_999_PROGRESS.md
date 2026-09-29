@@ -1,0 +1,9 @@
+# Explanation batch 999: Close the original none-branch combinatorial core with original powers
+
+Eliminate the root-scale inequality using the actual C8 scale and original successive hundredth powers through C12. The same complete whole-N tally has no44, Four<=6/C5 rhoThird, exact unchanged original physical readers, genuine tree order and actual earlier free/bond ports. For every OWN replacement candidate on this same tally, all 33 pairs are good and the actual Remark 10.2 good count yields original rhoThird/C4 and original pre-M definition71Rho/C11. The intermediate good density is explicitly 1/64, sufficient for the original final constants; no claim of printed auxiliary 1/8. This closes the selected no-lower-layer combinatorial branch only. Some-lower corrected-half/full-rho input alignment, whole (12.11) all-branch assembly, and general 13.13 remain open; standalone98912.18 does not depend on the last. Strict target exit 0 seconds 25.731.
+
+Batches 996-999 uses ONE isolated public audit tmp/AuditExplanation996-999.lean: exit 0 seconds 51.831, the public declaration use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
+
+No new published dependency link was required in 996-999. Prior exact source/olean provenance and unchanged PASS evidence were reused. No external writes, full build, protected-file edit, budget changes or old-module reruns.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.

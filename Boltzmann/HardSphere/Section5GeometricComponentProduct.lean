@@ -86,6 +86,34 @@ theorem componentGeometricUpdate_outside (M : Definition53OneLayerCMolecule N el
   rw [Section5GeometricFlowInjection.injectedFlow, dif_neg outside]
   exact congrArg initial ((definition46ParticleLabelEquivFin N).symm_apply_apply label)
 
+/-- The existing actual BODY history comparison for one component,
+exposed for products over a proper subset of the original components. -/
+theorem ae_componentPartialTrajectory_eq_geometricTrajectory
+    (M : Definition53OneLayerCMolecule N ell)
+    (Lambda Gamma : ℕ) (capPositive : 1 ≤ Lambda) :
+    ∀ᵐ initial : Definition51FullConfiguration d N ∂volume,
+      actualTopologicalMoleculeEvent hd positive Lambda Gamma tau.1 M initial →
+      ∀ query ≤ tau.1,
+        componentGeometricTrajectory hd positive tau M initial query =
+          moleculePartialTrajectory hd positive Lambda Gamma M initial query := by
+  filter_upwards [ae_topologicalMolecule_geometric_history hd positive Lambda Gamma capPositive tau
+    M] with initial same
+  intro event query bounded
+  have result := same event query bounded
+  have input : (fun particle => initial (M.particleLabel
+      (Identity.equivFin.symm particle))) =
+      moleculePartialTrajectory hd positive Lambda Gamma M initial 0 := by
+    funext particle
+    have read := moleculePartialTrajectory_zero_line hd positive Lambda Gamma
+      M initial (Identity.equivFin.symm particle)
+    simpa only [Equiv.apply_symm_apply] using read.symm
+  change (alexanderModifiedDynamicsRegularRealization hd positive
+    (definition317GeometricGoverning tau.1 Identity.equivFin)).trajectory
+    (fun particle => initial (M.particleLabel
+      (Identity.equivFin.symm particle))) query = _
+  rw [input]
+  exact result
+
 variable {k : ℕ} {IsComponent : Definition55ComponentRealizationPredicate N ell}
   {ambient : Definition55FullOneLayerCMolecule N ell}
   (family : Definition55IndexedComponentFamily (k := k) IsComponent ambient)
@@ -128,23 +156,8 @@ theorem ae_componentPartialProduct_eq_geometricProduct
             moleculePartialTrajectory hd positive Lambda Gamma (family.componentAtFin index) initial query := by
     rw [ae_all_iff]
     intro index
-    filter_upwards [ae_topologicalMolecule_geometric_history hd positive Lambda Gamma capPositive tau
-      (family.componentAtFin index)] with initial same
-    intro event query bounded
-    have result := same event query bounded
-    have input : (fun particle => initial ((family.componentAtFin index).particleLabel
-        (Identity.equivFin.symm particle))) =
-        moleculePartialTrajectory hd positive Lambda Gamma (family.componentAtFin index) initial 0 := by
-      funext particle
-      have read := moleculePartialTrajectory_zero_line hd positive Lambda Gamma
-        (family.componentAtFin index) initial (Identity.equivFin.symm particle)
-      simpa only [Equiv.apply_symm_apply] using read.symm
-    change (alexanderModifiedDynamicsRegularRealization hd positive
-      (definition317GeometricGoverning tau.1 Identity.equivFin)).trajectory
-      (fun particle => initial ((family.componentAtFin index).particleLabel
-        (Identity.equivFin.symm particle))) query = _
-    rw [input]
-    exact result
+    exact ae_componentPartialTrajectory_eq_geometricTrajectory hd positive tau
+      (family.componentAtFin index) Lambda Gamma capPositive
   filter_upwards [all] with initial factors
   intro supported query bounded
   funext label

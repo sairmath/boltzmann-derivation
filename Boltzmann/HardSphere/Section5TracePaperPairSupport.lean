@@ -15,7 +15,8 @@ open Classical Boltzmann.Molecule Boltzmann.Molecule.ComponentRestrictionConstru
 open scoped NNReal
 noncomputable section
 
-private abbrev MoleculeEdge (N ell : ℕ) :=
+/-- A complete component molecule together with one of its actual raw edges. -/
+abbrev MoleculeEdge (N ell : ℕ) :=
   Σ molecule : Definition53OneLayerCMolecule N ell, molecule.data.incidence.Edge
 
 variable {N ell : ℕ} (base : Definition55FullOneLayerCMolecule N ell)
@@ -77,7 +78,8 @@ private theorem reconstruction_edgeBundle
   erw [Equiv.apply_symm_apply] at reader
   exact reader
 
-private theorem reconstruction_edgeBundle_deleted
+/-- The existing exact molecule-and-edge reader for any reconstructed owned segment. -/
+theorem reconstruction_edgeBundle_deleted
     (cluster : Definition57ExactCluster M.molecule)
     (edge : ((definition510CreationTrace_carrierBoundary M trace).clusters.molecule cluster).data.incidence.Edge) :
     (⟨(definition510CreationTrace_carrierBoundary M trace).clusters.molecule cluster, edge⟩ : MoleculeEdge N ell) =
