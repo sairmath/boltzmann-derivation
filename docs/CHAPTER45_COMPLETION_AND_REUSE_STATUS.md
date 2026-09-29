@@ -1,5 +1,8 @@
 # Chapters 4–5: completed work, reuse points and remaining proofs
 
+> **Chapter 5 original full-source multiplicity closed (2026-09-29).** The [original full-source batch](CHAPTER5_ORIGINAL_FULL_SOURCE_MULTIPLICITY.md) recovers actual classes, previous subsets and the original leaf forest from coherent piece maps, then proves the original full-source/full-target bijection using existing native cut recovery and target coverage. Every actual full fiber is a singleton; complete nested geometric weights with constructed O-deletions reindex with coefficient one. This supersedes older open multiplicity statements on precisely the confirmed no-fixed-end domain. Identifying that nested term with the whole geometric operator, reverse (5.94), Penrose/dynamics and legitimate analytic consumers remain open. Chapter 5 is not declared closed.
+
+
 > **Chapter 5 full-source deletion inputs discharged (2026-09-28).** The [full-source deletion batch](CHAPTER5_FULL_SOURCE_DELETION.md) proves that the literal Figure-11 gluing of original full pieces is full, then constructs the original whole and piece deletions using the existing normalization theorem. The published forward geometric support and piece-indicator operator formula now have consumers without supplied deletion chains. Fullness was already the source hypothesis of those theorems. This closes deletion existence on that confirmed scope; reverse support, removing the piece indicator, full weighted (5.88), Penrose and legitimate integral consumers remain. C1221 is independently accepted and published at `d66ea38162b112801b3f867e9b38dd28987976a9`.
 
 > **Chapter 5 true-boundary geometry (2026-09-28).** The [actual boundary batch](CHAPTER5_ACTUAL_BOUNDARY_GEOMETRY.md) transfers ordinary local conull properties through existing physical collision-word branches to ALL true original piece starts of EVERY actual whole reduction, on one original-initial conull set. Its genuine AllO C-reader has the original geometric gate normal form at these starts, with the initial-past residual retained. This establishes legitimate boundary use of the local theorem; it neither assumes geometric stage alignment nor proves reverse support. The remaining residual contact implication, complete (5.92)/(5.94), weighted (5.88) and legitimate integration remain the active Chapter 5 priority. C1220 is independently accepted and published with C1219 at `ee9649fe0e23243c22143f5323710baa05c9ea7f`.
@@ -188,8 +191,10 @@ reasons to rebuild the actual construction.
    The [complete body class sum](CHAPTER5_ACTUAL_BODY_SOURCE_CLASS_SUM.md) is now
    pointwise summable by proved source-class finiteness, with an absolutely
    summable joint original raw readback for any representative section.
-   Penrose evaluation, paper-root averaging and weighted consumers remain
-   separate. The broader fixed-end carrier is not silently
+   The [actual complete (5.25) reindexing](CHAPTER5_ACTUAL_BODY_CREATED_CLASS_SUM.md)
+   now constructs the full target weight and compares source/created sums,
+   including the fixed paper-root set [s]. Preceding Penrose evaluation,
+   later root averaging and weighted consumers remain separate. The broader fixed-end carrier is not silently
    identified with the confirmed full Section-5 domain.
 
 ## Source conventions kept explicit

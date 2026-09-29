@@ -39,7 +39,9 @@ reused without old compilation or copying.
 
 This completes finite indexing, unconditional source-class convergence and
 the full raw readback for the [concrete class operators](CHAPTER5_ACTUAL_BODY_SOURCE_CLASS_OPERATOR.md).
-Evaluation by the Penrose identity, the fixed paper-root sum and later root
-averaging remain separate. The full weighted (5.88) coefficient, reverse
+The later [actual complete (5.25) reindexing](CHAPTER5_ACTUAL_BODY_CREATED_CLASS_SUM.md)
+now constructs the target full weight and compares the sums on both the
+broad carrier and the fixed paper-root set [s]. Evaluation by the preceding
+Penrose identity and later root averaging remain separate. The full weighted (5.88) coefficient, reverse
 (5.94)/(5.92), actual analytic domains and legitimate infinite interchanges
 remain open. Chapter 5 is not closed.

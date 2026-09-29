@@ -1,5 +1,8 @@
 # Current Chapters 1–7 completion and reuse status
 
+> **Chapter 5 original full-source multiplicity closed (2026-09-29).** The [original full-source batch](CHAPTER5_ORIGINAL_FULL_SOURCE_MULTIPLICITY.md) recovers actual classes, previous subsets and the original leaf forest from coherent piece maps, then proves the original full-source/full-target bijection using existing native cut recovery and target coverage. Every actual full fiber is a singleton; complete nested geometric weights with constructed O-deletions reindex with coefficient one. This supersedes older open multiplicity statements on precisely the confirmed no-fixed-end domain. Identifying that nested term with the whole geometric operator, reverse (5.94), Penrose/dynamics and legitimate analytic consumers remain open. Chapter 5 is not declared closed.
+
+
 Updated 2026-09-28 from fixed author results and the coordinator's verified publication records. This current view supersedes older progress notes that still say an author answer or a published batch is pending. Historical proof receipts and literal-minus proofs are retained unchanged.
 
 | Chapter | Current state | Actual remaining obligation |
@@ -53,8 +56,10 @@ now gives the genuine linear map and original geometric/raw readbacks for
 every representative. The [complete body source-class sum](CHAPTER5_ACTUAL_BODY_SOURCE_CLASS_SUM.md)
 now has proved finite indexing and joint raw absolute summability, with one
 output conull set before every density and arbitrary section readback.
-Penrose evaluation and paper-root averaging remain separate. Chapter 5
-remains open.
+The [actual complete (5.25) source-to-created reindexing](CHAPTER5_ACTUAL_BODY_CREATED_CLASS_SUM.md)
+now includes the fixed paper root set [s], the target O-atom sign, literal
+paper factors and entire reconstructed AL. Preceding Penrose evaluation and
+later root averaging remain separate. Chapter 5 remains open.
 
 ## Current work priority
 

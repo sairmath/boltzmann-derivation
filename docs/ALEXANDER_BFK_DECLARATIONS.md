@@ -5310,3 +5310,87 @@ Source SHA-256: `d3852500e65ad2b313af92bb45724f2b54d45afe8e5b6a7ac9853efef79e7d4
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalSourceClassSum` — [source](../Boltzmann/HardSphere/Section5TopologicalSourceClassSum.lean#L51)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalSourceClassSum_eq_sectionRaw` — [source](../Boltzmann/HardSphere/Section5TopologicalSourceClassSum.lean#L60)
 - `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalSourceClassSum_eq_raw` — [source](../Boltzmann/HardSphere/Section5TopologicalSourceClassSum.lean#L103)
+
+## Section5TopologicalCreatedWeight.lean
+
+Source SHA-256: `c331e4e32849b5c84612b4e25a2c63de3d04f62d9b6497b61c45e2d4ef65646a`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalSourceAllowed_eq_of_targetIso` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedWeight.lean#L32)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalCreatedAllowedMultiplier` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedWeight.lean#L48)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalSourceAllowed_eq_created` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedWeight.lean#L58)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalCreatedWeight` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedWeight.lean#L71)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalSourceWeight_eq_createdWeight` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedWeight.lean#L84)
+
+## Section5TopologicalCreatedClassSum.lean
+
+Source SHA-256: `9d03c4edc7e5ed32915128a200f84585ce5b4c4f596af16980d6a8a6ebd80291`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalCreatedGeometricLinearOperator` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedClassSum.lean#L30)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalSourceGeometricLinearOperator_eq_created` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedClassSum.lean#L41)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalCreatedGeometricLinearOperator_presentation_eq` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedClassSum.lean#L52)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalCreatedClassOperator` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedClassSum.lean#L76)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalCreatedClassOperator_eq_geometric` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedClassSum.lean#L83)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalClassOperators_source_created` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedClassSum.lean#L96)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalCreatedClassSum` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedClassSum.lean#L120)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalSourceClassSum_eq_createdClassSum` — [source](../Boltzmann/HardSphere/Section5TopologicalCreatedClassSum.lean#L131)
+
+## Section5TopologicalPaperRootClassSum.lean
+
+Source SHA-256: `822ced311687d3f5afcf11f1407d8e44e9847ee40c75950835ec1fcd42537e57`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalSourceClass_paperRoots_iff` — [source](../Boltzmann/HardSphere/Section5TopologicalPaperRootClassSum.lean#L28)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalPaperRootSourceClassSum` — [source](../Boltzmann/HardSphere/Section5TopologicalPaperRootClassSum.lean#L42)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.physicalPaperRootCreatedClassSum` — [source](../Boltzmann/HardSphere/Section5TopologicalPaperRootClassSum.lean#L56)
+- `Boltzmann.HardSphere.Section5ActualAE.Topological.ae_physicalPaperRootSourceClassSum_eq_createdClassSum` — [source](../Boltzmann/HardSphere/Section5TopologicalPaperRootClassSum.lean#L69)
+
+## Equation587OriginalSectionRigidity.lean
+
+Source SHA-256: `37400cb1ee5aaaa5e08b672282b97f89145f0e4c62012cb5acae74cad46eea35`.
+
+- `Boltzmann.HardSphere.Equation587OriginalSectionRigidity.regular_line_fixed` — [source](../Boltzmann/HardSphere/Equation587OriginalSectionRigidity.lean#L23)
+- `Boltzmann.HardSphere.Equation587OriginalSectionRigidity.chosen_labels_fixed` — [source](../Boltzmann/HardSphere/Equation587OriginalSectionRigidity.lean#L35)
+- `Boltzmann.HardSphere.Equation587OriginalSectionRigidity.chosen_labels_fixed_across_roots` — [source](../Boltzmann/HardSphere/Equation587OriginalSectionRigidity.lean#L53)
+
+## Equation587OriginalCoherentRigidity.lean
+
+Source SHA-256: `92c4ca3b6b2ee075567524a5b7277952f5a44c4d7d4df365f1704e3dba2442e6`.
+
+- `Boltzmann.HardSphere.Equation587OriginalCoherentRigidity.coherent_piece_labels` — [source](../Boltzmann/HardSphere/Equation587OriginalCoherentRigidity.lean#L94)
+- `Boltzmann.HardSphere.Equation587OriginalCoherentRigidity.coherent_piece_eq` — [source](../Boltzmann/HardSphere/Equation587OriginalCoherentRigidity.lean#L132)
+- `Boltzmann.HardSphere.Equation587OriginalCoherentRigidity.coherent_roots_eq` — [source](../Boltzmann/HardSphere/Equation587OriginalCoherentRigidity.lean#L141)
+
+## Equation587OriginalSourceFaithfulness.lean
+
+Source SHA-256: `bd8f477fe04c2c405fcc0e09dfdffb9495308e1f658c19d32956d92631e01f78`.
+
+- `Boltzmann.HardSphere.Equation587OriginalSourceFaithfulness.sourceChoice_eq_of_readers` — [source](../Boltzmann/HardSphere/Equation587OriginalSourceFaithfulness.lean#L85)
+- `Boltzmann.HardSphere.Equation587OriginalSourceFaithfulness.sourceChoice_eq_of_coherent` — [source](../Boltzmann/HardSphere/Equation587OriginalSourceFaithfulness.lean#L95)
+
+## Equation588OriginalFullSourceInjectivity.lean
+
+Source SHA-256: `0fcff5fca9432fa8c610c969c698d1a13889e5a94da40fca5b623af2a4d651e3`.
+
+- `Boltzmann.HardSphere.Equation588OriginalFullSourceInjectivity.consumedFreeInput` — [source](../Boltzmann/HardSphere/Equation588OriginalFullSourceInjectivity.lean#L34)
+- `Boltzmann.HardSphere.Equation588OriginalFullSourceInjectivity.consumedFreeInput_glued` — [source](../Boltzmann/HardSphere/Equation588OriginalFullSourceInjectivity.lean#L49)
+- `Boltzmann.HardSphere.Equation588OriginalFullSourceInjectivity.glued_injective_of_full` — [source](../Boltzmann/HardSphere/Equation588OriginalFullSourceInjectivity.lean#L62)
+
+## Equation588OriginalFullSourceEquiv.lean
+
+Source SHA-256: `7b62e6e1dd980e616dfdbf7dad138babc50020dad88cb0557d030bdc3d06b4b9`.
+
+- `Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv.targetIsFull` — [source](../Boltzmann/HardSphere/Equation588OriginalFullSourceEquiv.lean#L32)
+- `Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv.ofInput_full` — [source](../Boltzmann/HardSphere/Equation588OriginalFullSourceEquiv.lean#L42)
+- `Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv.ofMolecule_full` — [source](../Boltzmann/HardSphere/Equation588OriginalFullSourceEquiv.lean#L55)
+- `Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv.glued_target_full` — [source](../Boltzmann/HardSphere/Equation588OriginalFullSourceEquiv.lean#L68)
+- `Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv.fullTarget_unique_source` — [source](../Boltzmann/HardSphere/Equation588OriginalFullSourceEquiv.lean#L77)
+- `Boltzmann.HardSphere.Equation588OriginalFullSourceEquiv.fullSourceEquivTarget` — [source](../Boltzmann/HardSphere/Equation588OriginalFullSourceEquiv.lean#L100)
+
+## Equation588OriginalFullWeightedReindexing.lean
+
+Source SHA-256: `82d87127be6fdfcef23c3e33b6a5d26c92b271aa26319565a08b8b7c09a16614`.
+
+- `Boltzmann.HardSphere.Equation588OriginalFullWeightedReindexing.fullSourceWeight` — [source](../Boltzmann/HardSphere/Equation588OriginalFullWeightedReindexing.lean#L52)
+- `Boltzmann.HardSphere.Equation588OriginalFullWeightedReindexing.targetNestedWeight` — [source](../Boltzmann/HardSphere/Equation588OriginalFullWeightedReindexing.lean#L66)
+- `Boltzmann.HardSphere.Equation588OriginalFullWeightedReindexing.full_fiber_eq_singleton` — [source](../Boltzmann/HardSphere/Equation588OriginalFullWeightedReindexing.lean#L72)
+- `Boltzmann.HardSphere.Equation588OriginalFullWeightedReindexing.full_weighted_fiber` — [source](../Boltzmann/HardSphere/Equation588OriginalFullWeightedReindexing.lean#L90)
+- `Boltzmann.HardSphere.Equation588OriginalFullWeightedReindexing.full_source_sum_eq_target_sum` — [source](../Boltzmann/HardSphere/Equation588OriginalFullWeightedReindexing.lean#L102)

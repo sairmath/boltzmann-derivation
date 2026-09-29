@@ -1095,3 +1095,30 @@ Any representative section gives the same AE readback. This retains the
 existing broad all-physical-label carrier; the fixed paper-root restriction,
 Penrose evaluation and later root averaging are not asserted.
 [Finite classes, complete sum and remaining identities](CHAPTER5_ACTUAL_BODY_SOURCE_CLASS_SUM.md).
+
+## Chapter 5 actual complete (5.25) source-to-created reindexing (2026-09-29)
+
+The proved structural reconstruction now supplies actual BODY full-AL
+choice independence. The created target has its original O-atom sign,
+literal paper factors and reconstructed entire AL; every source has exactly
+that weight on its own literal target. Actual geometric operators and finite
+original quotients give the complete source/created sum equality on ONE
+output conull set before ALL densities. The fixed [s] source restriction
+reads exactly as the raw base-root condition, and the target sum uses the
+EXISTING paper-root created subtype. This closes that complete reindexing
+step, not the preceding Penrose evaluation or later root averaging.
+[Exact actual weight, quotient, fixed-root and remaining scope](CHAPTER5_ACTUAL_BODY_CREATED_CLASS_SUM.md).
+
+## Chapter 5 original full-source multiplicity closed (2026-09-29)
+
+The actual original class/subset/forest choices are now proved faithful:
+rooted component rigidity fixes all chosen piece labels backwards through
+the native interface squares. Complete native cut recovery then proves
+original gluing injective on the confirmed no-fixed-end source domain.
+Actual full target cuts give surjectivity, hence a bijection with ALL full
+classes of the existing target quotient. Constructed full O-deletions give
+the complete original nested geometric weight; every actual full fiber is
+a singleton and the entire finite sum reindexes with coefficient one.
+This closes the original full-domain multiplicity and nested reindexing,
+not the remaining whole-operator identification or reverse (5.94) support.
+[Exact domains, reused proofs and remaining scope](CHAPTER5_ORIGINAL_FULL_SOURCE_MULTIPLICITY.md).
