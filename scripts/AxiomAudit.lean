@@ -44499,3 +44499,17 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.relabeledPhysicalBase
 #print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.regularRelabeledSplit
 #print axioms Boltzmann.HardSphere.Section5ActualAE.Topological.regularRelabeledSplit_small
+
+-- Explanation batch 1019: actual Proposition 14.2 kind-changing involution
+#print axioms Boltzmann.Molecule.RawIncidence.section14TwistAt
+#print axioms Boltzmann.Molecule.RawIncidence.section14TwistAt_involution
+#print axioms Boltzmann.Molecule.RawIncidence.section14TwistAt_linePath
+#print axioms Boltzmann.Molecule.RawIncidence.section14TwistAt_overlap_count
+#print axioms Boltzmann.Molecule.RawIncidence.section14TwistAt_sign
+#print axioms Boltzmann.Molecule.RawIncidence.section14_highest_outside_has_no_parent
+#print axioms Boltzmann.Molecule.RawIncidence.section14_exists_highest_outside
+#print axioms Boltzmann.Molecule.RawIncidence.section14HighestOutside
+#print axioms Boltzmann.Molecule.RawIncidence.section14HighestOutside_spec
+#print axioms Boltzmann.Molecule.RawIncidence.section14HighestOutside_twist_eq
+#print axioms Boltzmann.Molecule.MoleculeData.section14TwistAt
+#print axioms Boltzmann.Molecule.MoleculeData.section14TwistAt_wellFormed
