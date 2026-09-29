@@ -44541,3 +44541,36 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.regular_anchor_faithful
 #print axioms Boltzmann.HardSphere.regular_placement_card_eq_factorial
 #print axioms Boltzmann.HardSphere.regular_placement_tsum_eq_permutationSum
+
+-- Explanation batch 1020: actual local Proposition 14.2 input and cancellation
+#print axioms Boltzmann.Molecule.section14Twist_timeMarginal_eq
+#print axioms Boltzmann.Molecule.section14Twist_closedWindow_lintegral_eq
+#print axioms Boltzmann.Molecule.section14Twist_setIntegral_eq
+#print axioms Boltzmann.Molecule.section14Twist_closedWindow_integral_eq
+#print axioms Boltzmann.Molecule.RawIncidence.section14_topEdge_is_nonemptyEnd_of_no_parent
+#print axioms Boltzmann.Molecule.RawIncidence.section14_highest_outside_topEdge_free
+#print axioms Boltzmann.Molecule.RawIncidence.section14_highest_outside_topEdgesIntegrated
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.section14Twist
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.section14RetainOtherEdges
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.section14RetainOtherEdges_measurable
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.section14RetainOtherEdges_update
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomBranchPresentation.section14Twist_rawState_retainedMeasure_eq
+#print axioms Boltzmann.Molecule.MoleculeData.section14InputQ
+#print axioms Boltzmann.Molecule.MoleculeData.section14InputQ_measurable
+#print axioms Boltzmann.Molecule.MoleculeData.section14InputQ_twist_eq
+#print axioms Boltzmann.Molecule.MoleculeData.section14InputQ_eq_of_bottom_and_times
+#print axioms Boltzmann.Molecule.MoleculeData.section14InputQ_update_pair_eq
+#print axioms Boltzmann.Molecule.MoleculeData.section14InputQ_rawAtom_integral_twist_eq
+#print axioms Boltzmann.Molecule.MoleculeData.section14InputQ_signed_local_pair_cancels
+
+-- Explanation batch 1021: whole actual raw composition and signed input cancellation
+#print axioms Boltzmann.Molecule.RawIncidence.section14Twist_incoming_eq_of_retained
+#print axioms Boltzmann.Molecule.RawIncidence.section14Twist_wholeRaw_retainedMeasure_eq
+#print axioms Boltzmann.Molecule.MoleculeData.section14InputQ_wholeRaw_integral_twist_eq
+#print axioms Boltzmann.Molecule.MoleculeData.section14InputQ_highest_outside_wholeRaw_pair_cancels
+
+-- Explanation batch 1022: actual bottom volume and complete time domain
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.section14Twist
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.section14Twist_rawBottom_retainedMeasure_eq
+#print axioms Boltzmann.Molecule.RawIncidence.Definition73AtomLinearization.section14Twist_joint_retainedMeasure_eq
+#print axioms Boltzmann.Molecule.MoleculeData.section14Twist_joint_timeDomain_retainedMeasure_eq
