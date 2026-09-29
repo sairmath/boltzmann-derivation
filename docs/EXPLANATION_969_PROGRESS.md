@@ -1,0 +1,9 @@
+# Explanation batch 969: Recover actual native integrability from finite source truncations
+
+The bounded Borel test is exhausted on the genuine original sigma-finite source finite spanning sets. The weighted measure of EACH absolute-test truncation is proved finite by its explicit amplitude and finite original-source support, and hence its mapped RN density is finite almost everywhere. The same native kernel weighted-RN identity and uniform normalized bounds then bound its truncated absolute lower integrals. A countable AE intersection and monotone convergence yield a finite full absolute integral, real test integrability and the full normalized signed integral bound. No finite ALL-fixed marginal, caller kernel L1, normalization, ambient essential-norm trace or inference from the real value of an infinite RN density is used. This generic bridge explicitly consumes a native weighted-RN law and uniform finite-truncation bounds; batch970 supplies both for actual 33A geometry. Strict target exit 0 seconds 14.269.
+
+Batch 969–970 uses ONE isolated public audit tmp/AuditExplanation969970.lean: exit 0 seconds 15.145, both public declarations use only propext, Classical.choice and Quot.sound. Pinned Lean 4.32.1, trust=0, warningAsError, autoImplicit=false and default budgets. Reused all unchanged target/dependency PASS evidence; no full build or old-module reruns.
+
+No new published dependency link was required in969–970; the 970 missing-import check recorded zero links. Prior exact source/olean provenance and unchanged PASS evidence were reused. No external writes, full build, protected-file edit, budget changes or old-module reruns.
+
+Strict actual-thin target and isolated audits of all public theorems pass pinned Lean 4.32.1, trust=0, warnings as errors, autoImplicit=false and default budgets. All use only propext, Classical.choice and Quot.sound. Whole (12.11) and general original (13.13) remain open.
