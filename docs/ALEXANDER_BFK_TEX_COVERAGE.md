@@ -886,3 +886,15 @@ layers, molecule presentations, times and event widths. The full reduction,
 particle-line matching and Footnote 7 condition are transported in both
 directions. No total realization or event-equality premise is used.
 [Scope and remaining actual interaction connections](CHAPTER5_ACTUAL_MOLECULE_RELABEL.md).
+
+## Chapter 5 actual interaction relabeling (2026-09-28)
+
+The actual raw truncation Boolean is physically natural, including its
+nonregular-extension fallback. The actual disjoint composition and union
+trajectory supply the same guard on the corresponding original edge pair.
+Both genuine component witnesses then transport the complete existential
+Definition 5.3 interaction, retaining the closed contact windows and
+neutral off-component-support case. One original full-initial conull set
+precedes all permutations, components, windows and represented edges.
+Canonical source-component/index matching and actual Penrose product/output
+consumers remain separate. [Exact scope and reuse](CHAPTER5_ACTUAL_INTERACTION_RELABEL.md).

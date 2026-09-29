@@ -4962,3 +4962,23 @@ Source SHA-256: `147009de85c1f88dbf3086821c3d9aefbe712a08553ebb707ca3c8da33ecaad
 
 - `Boltzmann.HardSphere.Section5ActualAE.ae_moleculePartialTrajectory_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEMoleculeRelabel.lean#L36)
 - `Boltzmann.HardSphere.Section5ActualAE.ae_actualMoleculeEvent_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEMoleculeRelabel.lean#L84)
+
+## Section5ActualAERawGateRelabel.lean
+
+Source SHA-256: `a6725aa2f4bc3340e08a887289148faf0a97ff186b6515a85bf90bb49fc74cbe`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.rawCausalGoverningValue_conjugate` — [source](../Boltzmann/HardSphere/Section5ActualAERawGateRelabel.lean#L114)
+
+## Section5ActualAEComposedRelabel.lean
+
+Source SHA-256: `984355abe6f2a0d71449db2ddd1a847412558250b5ad0f6498a9d5edb04dbe1c`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_ambientComposedPartialFlowMap_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEComposedRelabel.lean#L27)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_composedUnionTrajectory_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEComposedRelabel.lean#L83)
+- `Boltzmann.HardSphere.Section5ActualAE.ae_composedRawCausalGoverningValue_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEComposedRelabel.lean#L119)
+
+## Section5ActualAEInteractionRelabel.lean
+
+Source SHA-256: `ae18d9608d566d8b6d3848598b0c2819549217e78e6249d74b8cbfaa3d52b2e4`.
+
+- `Boltzmann.HardSphere.Section5ActualAE.ae_exists_edgeInteraction_relabel` — [source](../Boltzmann/HardSphere/Section5ActualAEInteractionRelabel.lean#L84)
